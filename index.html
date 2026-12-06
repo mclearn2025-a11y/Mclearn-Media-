@@ -171,6 +171,7 @@
     .mc-badge--live { border-color: var(--mc-live); background: var(--mc-live-soft); color: var(--mc-live); }
     .mc-badge--progress { border-color: var(--mc-progress); background: var(--mc-progress-soft); color: var(--mc-progress); }
     .mc-badge--planned { border-color: var(--mc-line); background: var(--mc-surface-2); color: var(--mc-muted-strong); }
+    a.mc-card, a.mc-card:visited { text-decoration: none; color: inherit; }
     .mc-badge--plain::before { display: none; }
 
     /* ---------- Topbar ---------- */
@@ -657,6 +658,11 @@
           <svg class="mc-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M10.5 3h3v2.5H16v3h-2.5V11h-3V8.5H8v-3h2.5z" /><path d="M7 21h10M8 21l1.5-7h5L16 21M9.5 14 9 11h6l-.5 3" /></svg>
           <span>McLearn Arena</span>
           <span class="mc-badge mc-badge--live mc-nav-tail">Live</span>
+        </a>
+        <a class="mc-nav" href="/podcast/">
+          <svg class="mc-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" /><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8 21h8" /></svg>
+          <span>Podcast Network</span>
+          <span class="mc-badge mc-badge--live mc-nav-tail">New</span>
         </a>
       </div>
 
@@ -1212,6 +1218,7 @@
           <a href="legal.html">Privacy &amp; Terms</a>
           <a href="legal.html#accessibility">Accessibility</a>
           <a href="listen.html">Listen</a>
+          <a href="/podcast/">Podcast</a>
         </nav>
         <p class="mc-footer-note">
           McLearn Media LLC · Brandon, Mississippi. McLearn Central is open and ungated: no accounts, no logins, no stored visitor records. Vault answers live in your browser and nowhere else.
@@ -1297,6 +1304,7 @@
     { room:'mall',       name:'The Mall',           state:'progress', note:'One title opening first. Checkout being connected.' },
     { room:'buildlog',   name:'Build Log',          state:'progress', note:'Structure ready. First entries pending.' },
     { room:'apphouse',   name:'App House',          state:'planned',  note:'Four tools specified. Nothing licensed yet.' },
+    { room:null, href:'/podcast/', name:'Podcast Network', state:'live', note:'Plan shows, record episodes and export an RSS feed. Drafts stay in your browser.' },
     { room:null,         name:'McLearn Hub',        state:'planned',  note:'Member accounts are specified and deliberately not built. The campus stays open.' }
   ];
 
@@ -1723,6 +1731,7 @@ function mcQRSvg(text, px) {
     { cat:'Room', title:'Build Log', desc:'The working record', room:'buildlog' },
     { cat:'Room', title:'Executive Suite', desc:'Advisory inquiries', room:'exec' },
     { cat:'Room', title:'McLearn Arena', desc:'Game hub: 34 games — 3-D chess, Spades, Dominoes, Pool, Solitaire, Sudoku — plus a Daily Table of three puzzles', href:'/arena/', keys:'games play game hub board cards card table' },
+    { cat:'Room', title:'Podcast Network', desc:'Plan shows, record episodes, export an RSS feed', href:'/podcast/', keys:'podcast podcasts episode episodes show shows rss record microphone interview' },
     { cat:'Game', title:'Chess', desc:'3-D board, five AI levels, puzzles, championship', href:'/arena/?game=chess', keys:'chess grandmaster checkmate puzzles drills elo ladder' },
     { cat:'Game', title:'Checkers', desc:'American rules, three AI levels, 3-D', href:'/arena/?game=checkers', keys:'checkers draughts' },
     { cat:'Game', title:'Spades', desc:'You and an AI partner, nil bids, bid coach', href:'/arena/?game=spades', keys:'spades cards card game bid nil' },
@@ -1867,7 +1876,8 @@ function mcQRSvg(text, px) {
   (function renderBoard() {
     const root = $('#mcStatusBoard');
     STATUS_BOARD.forEach(item => {
-      const card = el(item.room ? 'button' : 'article', 'mc-card');
+      const card = el(item.room ? 'button' : item.href ? 'a' : 'article', 'mc-card');
+      if (item.href) { card.href = item.href; card.setAttribute('aria-label', 'Open ' + item.name); }
       if (item.room) {
         card.type = 'button';
         card.dataset.roomLink = item.room;
@@ -1875,9 +1885,10 @@ function mcQRSvg(text, px) {
         card.addEventListener('click', () => setRoom(item.room));
       }
       const head = el('p', 'mc-card-eyebrow', 'Campus wing');
-      const title = el(item.room ? 'span' : 'h4', 'mc-card-title', item.name);
-      const body = el(item.room ? 'span' : 'p', 'mc-card-body', item.note);
-      const foot = el(item.room ? 'span' : 'p', 'mc-card-foot');
+      const inline = item.room || item.href;
+      const title = el(inline ? 'span' : 'h4', 'mc-card-title', item.name);
+      const body = el(inline ? 'span' : 'p', 'mc-card-body', item.note);
+      const foot = el(inline ? 'span' : 'p', 'mc-card-foot');
       foot.appendChild(badge(item.state));
       card.append(head, title, body, foot);
       root.appendChild(card);

@@ -1,0 +1,9 @@
+{
+  "name": "McLearn Media Podcast Network",
+  "short_name": "McLearn Podcasts",
+  "start_url": "/podcast/",
+  "scope": "/podcast/",
+  "display": "standalone",
+  "background_color": "#FDFBF7",
+  "theme_color": "#1A1A1A"
+}
