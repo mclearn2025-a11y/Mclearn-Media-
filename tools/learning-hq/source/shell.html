@@ -3,13 +3,27 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#8a3a1a">
+<meta name="theme-color" content="#8a3a1a" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#161412" media="(prefers-color-scheme: dark)">
+<meta name="color-scheme" content="light dark">
+<meta name="format-detection" content="telephone=no">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="description" content="McLearn Media Learning Headquarters: academic learning, exam preparation and original McLearn Media courses, with progress saved on your device.">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="McLearn HQ">
+<meta name="application-name" content="McLearn HQ">
+<meta name="msapplication-TileColor" content="#8a3a1a">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon-192.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script>
+/* Before first paint: match the device's light/dark setting and the learner's saved text size; detect iPhone/iPad and installed mode. */
+(function(){try{var d=document.documentElement,s=JSON.parse(localStorage.getItem('mclearn_learning_headquarters_v1')||'{}')||{},t=s.theme||'system',mm=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;
+d.setAttribute('data-theme',t==='dark'||(t==='system'&&mm)?'dark':'light');if(s.textSize==='large'||s.textSize==='xlarge')d.setAttribute('data-text',s.textSize);
+if(/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1))d.className+=' ios';
+if((window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||navigator.standalone)d.className+=' installed';}catch(e){}})();
+</script>
 <title>McLearn Media Learning HQ</title>
 <style>
 /*CSS*/
@@ -27,7 +41,7 @@
 <div>
   <header class="top">
     <div class="tools"><button class="ibtn menu" id="menuBtn" aria-label="Open navigation" aria-controls="side" aria-expanded="false"></button><span class="crumb" id="crumb">Learning Headquarters</span></div>
-    <div class="tools"><button class="ibtn" id="themeBtn" aria-label="Switch light or dark appearance"></button><a class="who" id="who" href="#preferences" aria-label="Profile and settings"></a></div>
+    <div class="tools"><span class="offline-badge">Offline</span><button class="ibtn" id="themeBtn" aria-label="Switch light or dark appearance"></button><a class="who" id="who" href="#preferences" aria-label="Profile and settings"></a></div>
   </header>
   <main id="main" tabindex="-1"><p>Loading your learning headquarters…</p></main>
   <footer class="foot">© <span id="year"></span> McLearn Media. Learning for knowledge, growth and opportunity.<br>

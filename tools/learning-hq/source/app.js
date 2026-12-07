@@ -110,7 +110,7 @@ const VERIFY_STEPS = [
 /* ===================== State ===================== */
 function fresh(){
   return {version:2, name:'', since:new Date().toISOString(), progress:{}, completedLessons:[], lessonDates:{}, questionAttempts:0, correctAnswers:0,
-    estimatedMinutes:0, goals:[], notes:[], lessonNotes:{}, lastCourse:null, theme:'system', activity:[], interests:[], path:null,
+    estimatedMinutes:0, goals:[], notes:[], lessonNotes:{}, lastCourse:null, theme:'system', textSize:'device', speechRate:1, voice:'', keepAwake:true, vibrate:true, activity:[], interests:[], path:null,
     practiceHistory:[], qLast:{}, projects:[], lastBackup:null, courseVersion:{}, examHistory:[], plan:{}, examLive:null,
     regionalPlan:{regionType:'us_state', jurisdictionName:'', targetCredential:'', localBenchmark:'', bundledCourses:[], checked:{}}};
 }
@@ -125,6 +125,9 @@ function normalize(p){
   if (!o.regionalPlan.checked || typeof o.regionalPlan.checked !== 'object') o.regionalPlan.checked = {};
   ['questionAttempts','correctAnswers','estimatedMinutes'].forEach(k => o[k] = Number.isFinite(+o[k]) ? +o[k] : 0);
   if (!['light','dark','system'].includes(o.theme)) o.theme = 'system';
+  if (!['device','large','xlarge'].includes(o.textSize)) o.textSize = 'device';
+  o.speechRate = [0.75, 1, 1.25, 1.5, 1.75].includes(+o.speechRate) ? +o.speechRate : 1;
+  o.voice = typeof o.voice === 'string' ? o.voice : ''; o.keepAwake = o.keepAwake !== false; o.vibrate = o.vibrate !== false;
   o.name = String(o.name || '').slice(0, 40);
   o.version = 2;
   return o;
@@ -487,6 +490,7 @@ V.preferences = () => `<h1 tabindex="-1">Settings and backup</h1>
   ${storageOK ? '' : '<p class="note">This browser is not saving your progress right now. Download or copy a backup before you close the page.</p>'}
   <section class="band"><h2>Profile and appearance</h2><form data-form="name" class="form"><div><label for="sn">Your name</label><input id="sn" name="name" maxlength="40" value="${esc(S.name)}" autocomplete="given-name"></div><div style="align-self:end"><button class="btn quiet">Save name</button></div></form>
   <div style="margin-top:14px;max-width:320px"><label for="th">Appearance</label><select id="th" data-act="theme">${opt('system', S.theme, 'Match my device')}${opt('light', S.theme, 'Light')}${opt('dark', S.theme, 'Dark')}</select></div></section>
+  ${deviceSettings()}
   <section class="band"><h2>Back up your progress</h2><p>Your progress lives only in this browser on this device. Clearing browser data, or not visiting for a while on iPhone and iPad, can erase it. Keep a backup file, especially before switching devices.</p>
   <p class="muted small">Last backup: ${S.lastBackup ? esc(fmtDate(S.lastBackup)) : 'never'}</p>
   <div class="row"><button class="btn" data-act="exportDl">Download backup file</button><button class="btn quiet" data-act="exportCopy">Copy backup text</button></div>
@@ -528,6 +532,7 @@ function render(){
   closeMenu();
   if (render.ready) { window.scrollTo(0, 0); const h1 = main.querySelector('h1'); if (h1) h1.focus({preventScroll:true}); }
   render.ready = true;
+  afterRender();
 }
 const redraw = () => { const y = window.scrollY; const f = document.activeElement && document.activeElement.id; render.ready = false; render(); render.ready = true; window.scrollTo(0, y); if (f && document.getElementById(f)) document.getElementById(f).focus({preventScroll:true}); };
 
@@ -555,7 +560,7 @@ function restoreFrom(text){
   let parsed; try { parsed = JSON.parse(text); } catch (e) { toast('That is not valid backup text.'); return; }
   const d = parsed && (parsed.data || parsed);
   if (!d || typeof d !== 'object' || typeof d.progress !== 'object' || !Array.isArray(d.completedLessons)) { toast('This does not look like a McLearn learning backup.'); return; }
-  ask('Restoring replaces the progress saved in this browser.', () => { S = normalize(d); save(); applyTheme(); redraw(); toast('Backup restored.'); }, 'Restore backup');
+  ask('Restoring replaces the progress saved in this browser.', () => { S = normalize(d); save(); applyTheme(); applyTextSize(); redraw(); toast('Backup restored.'); }, 'Restore backup');
 }
 
 /* ===================== Actions ===================== */
@@ -654,6 +659,8 @@ document.addEventListener('keydown', e => {
   if (n >= 0 && btns[n] && !btns[n].disabled) btns[n].click();
 });
 
+/*DEVICE*/
+
 /* ===================== Boot ===================== */
 $('#nav').innerHTML = `<div class="navh">Learning center</div><div class="nav">${NAV.slice(0, 4).map(([k, t]) => `<a href="#${k}">${ico(k === 'preferences' ? 'settings' : k)}${t}</a>`).join('')}</div>
   <div class="navh">My learning</div><div class="nav">${NAV.slice(4).map(([k, t]) => `<a href="#${k}">${ico(k === 'preferences' ? 'settings' : k)}${t}</a>`).join('')}</div>`;
@@ -666,6 +673,6 @@ if (window.matchMedia) matchMedia('(prefers-color-scheme: dark)').addEventListen
 window.addEventListener('hashchange', render);
 $('#year').textContent = new Date().getFullYear();
 if (S.examLive) P = S.examLive;
-applyTheme(); render(); if (S.activity.length) persist();
+applyTheme(); applyTextSize(); render(); if (S.activity.length) persist();
 if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol) && window.self === window.top) navigator.serviceWorker.register('./sw.js').catch(() => {});
 }
