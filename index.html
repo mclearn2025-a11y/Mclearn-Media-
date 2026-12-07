@@ -664,6 +664,11 @@
           <span>Podcast Network</span>
           <span class="mc-badge mc-badge--live mc-nav-tail">New</span>
         </a>
+        <a class="mc-nav" href="/learn/">
+          <svg class="mc-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z" /><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5M22 9v6" /></svg>
+          <span>Learning HQ</span>
+          <span class="mc-badge mc-badge--live mc-nav-tail">New</span>
+        </a>
       </div>
 
       <div class="mc-navgroup">
@@ -776,6 +781,16 @@
             <span class="mc-card-body">3-D chess, checkers, Spades, a Blackjack strategy trainer and Parcheesi &mdash; free to play, with a coach at every table.</span>
           </span>
           <span class="mc-btn mc-btn--primary">Enter the Arena &rarr;</span>
+        </a>
+
+        <a class="mc-arena" href="/learn/">
+          <span class="mc-arena-art" aria-hidden="true">&#127891;</span>
+          <span class="mc-arena-text">
+            <span class="mc-card-eyebrow">New &middot; Learning HQ <span class="mc-badge mc-badge--live" style="margin-left:6px">Live</span></span>
+            <span class="mc-card-title">Study at the McLearn Learning HQ</span>
+            <span class="mc-card-body">Complete Praxis prep courses with timed practice exams in the real test format, a readiness check and an eight-week study plan &mdash; free, with progress saved in your browser. More courses are being added.</span>
+          </span>
+          <span class="mc-btn mc-btn--primary">Start learning &rarr;</span>
         </a>
 
         <p class="mc-lede">
@@ -1219,6 +1234,7 @@
           <a href="legal.html#accessibility">Accessibility</a>
           <a href="listen.html">Listen</a>
           <a href="/podcast/">Podcast</a>
+          <a href="/learn/">Learning HQ</a>
         </nav>
         <p class="mc-footer-note">
           McLearn Media LLC · Brandon, Mississippi. McLearn Central is open and ungated: no accounts, no logins, no stored visitor records. Vault answers live in your browser and nowhere else.
@@ -1305,6 +1321,7 @@
     { room:'buildlog',   name:'Build Log',          state:'progress', note:'Structure ready. First entries pending.' },
     { room:'apphouse',   name:'App House',          state:'planned',  note:'Four tools specified. Nothing licensed yet.' },
     { room:null, href:'/podcast/', name:'Podcast Network', state:'live', note:'Plan shows, record episodes and export an RSS feed. Drafts stay in your browser.' },
+    { room:null, href:'/learn/', name:'Learning HQ', state:'live', note:'Two complete Praxis courses with timed practice exams. More courses being written.' },
     { room:null,         name:'McLearn Hub',        state:'planned',  note:'Member accounts are specified and deliberately not built. The campus stays open.' }
   ];
 
@@ -1732,6 +1749,7 @@ function mcQRSvg(text, px) {
     { cat:'Room', title:'Executive Suite', desc:'Advisory inquiries', room:'exec' },
     { cat:'Room', title:'McLearn Arena', desc:'Game hub: 34 games — 3-D chess, Spades, Dominoes, Pool, Solitaire, Sudoku — plus a Daily Table of three puzzles', href:'/arena/', keys:'games play game hub board cards card table' },
     { cat:'Room', title:'Podcast Network', desc:'Plan shows, record episodes, export an RSS feed', href:'/podcast/', keys:'podcast podcasts episode episodes show shows rss record microphone interview' },
+    { cat:'Room', title:'Learning HQ', desc:'Courses, Praxis prep and timed practice exams', href:'/learn/', keys:'learn learning courses course study praxis exam test prep sat act teacher education school university'},
     { cat:'Game', title:'Chess', desc:'3-D board, five AI levels, puzzles, championship', href:'/arena/?game=chess', keys:'chess grandmaster checkmate puzzles drills elo ladder' },
     { cat:'Game', title:'Checkers', desc:'American rules, three AI levels, 3-D', href:'/arena/?game=checkers', keys:'checkers draughts' },
     { cat:'Game', title:'Spades', desc:'You and an AI partner, nil bids, bid coach', href:'/arena/?game=spades', keys:'spades cards card game bid nil' },
