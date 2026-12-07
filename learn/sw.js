@@ -1,7 +1,7 @@
 "use strict";
 // Offline support for McLearn Media Learning HQ. Bump VERSION on every release.
-const VERSION = "mclearn-hq-v15-2026-12-07-film";
-const CORE = ["./", "./index.html", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "./courses/praxis5358.json", "./courses/praxis5412.json", "./courses/praxis5362.json", "./courses/praxis5355.json", "./courses/act.json", "./courses/sat.json", "./courses/entrepreneurship.json", "./courses/filmmaking.json"];
+const VERSION = "mclearn-hq-v16-2026-12-07-music";
+const CORE = ["./", "./index.html", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "./courses/praxis5358.json", "./courses/praxis5412.json", "./courses/praxis5362.json", "./courses/praxis5355.json", "./courses/act.json", "./courses/sat.json", "./courses/entrepreneurship.json", "./courses/filmmaking.json", "./courses/music.json"];
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
