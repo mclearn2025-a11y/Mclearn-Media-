@@ -20,3 +20,10 @@
 /arena/manifest.webmanifest
   Content-Type: application/manifest+json
   Cache-Control: public, max-age=3600
+
+/learn/sw.js
+  Cache-Control: no-cache
+  Service-Worker-Allowed: /learn/
+
+/learn/courses/*
+  Cache-Control: public, max-age=0, must-revalidate

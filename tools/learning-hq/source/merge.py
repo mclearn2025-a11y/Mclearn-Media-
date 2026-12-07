@@ -1,0 +1,79 @@
+#!/usr/bin/env python3
+"""Assemble a complete course from src<ID>/ into out/courses/<id>.json.
+
+Usage: python3 merge.py 5358
+Each src folder holds meta.py (META), unit1.py..unitN.py (UNIT) and
+bank*.py (CAT/Q and optional CAT2/Q2, CAT3/Q3).
+"""
+import importlib.util, json, os, random, sys, glob
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+
+
+def load(folder, name):
+    spec = importlib.util.spec_from_file_location(name, os.path.join(folder, name + '.py'))
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def build(tag):
+    folder = os.path.join(HERE, 'src' + tag)
+    meta = load(folder, 'meta').META
+    n = len(glob.glob(os.path.join(folder, 'unit*.py')))
+    units = [load(folder, 'unit%d' % i).UNIT for i in range(1, n + 1)]
+
+    bank = []
+    for path in sorted(glob.glob(os.path.join(folder, 'bank*.py'))):
+        m = load(folder, os.path.basename(path)[:-3])
+        for suffix in ('', '2', '3', '4'):
+            items = getattr(m, 'Q' + suffix, None)
+            if not items:
+                continue
+            cat = getattr(m, 'CAT' + suffix, '')
+            for q, choices, answer, why in items:
+                bank.append({'q': q, 'choices': list(choices), 'answer': answer,
+                             'explanation': why, 'category': cat})
+
+    # Spread correct-answer positions evenly so the stored file carries no letter bias.
+    for i, item in enumerate(bank):
+        target = i % len(item['choices'])
+        if target != item['answer']:
+            ch = item['choices']
+            ch[item['answer']], ch[target] = ch[target], ch[item['answer']]
+            item['answer'] = target
+    random.Random(int(tag)).shuffle(bank)
+
+    course = dict(meta)
+    course['units'] = units
+    course['questions'] = bank
+
+    out = os.path.join(HERE, '..', '..', '..', 'learn', 'courses', meta['id'] + '.json')
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    with open(out, 'w') as f:
+        json.dump(course, f, ensure_ascii=False, separators=(',', ':'))
+
+    lessons = sum(len(u['lessons']) for u in units)
+    quick = sum(len(l.get('quiz', [])) for u in units for l in u['lessons'])
+    words = sum(len(l['content'].split()) + len(l.get('example', '').split())
+                for u in units for l in u['lessons'])
+    cats, pos, seen = {}, {}, set()
+    dupes = 0
+    for item in bank:
+        cats[item['category']] = cats.get(item['category'], 0) + 1
+        pos[item['answer']] = pos.get(item['answer'], 0) + 1
+        if item['q'] in seen:
+            dupes += 1
+        seen.add(item['q'])
+        assert 0 <= item['answer'] < len(item['choices']), item['q']
+        assert item['explanation'] and len(item['choices']) >= 3, item['q']
+    print('%s: units %d, lessons %d, words %d, quick checks %d, bank %d, dupes %d'
+          % (meta['id'], len(units), lessons, words, quick, len(bank), dupes))
+    print('  categories:', cats)
+    print('  answer positions:', pos, '| bytes:', os.path.getsize(out))
+    return meta['id'], lessons, len(bank)
+
+
+if __name__ == '__main__':
+    for tag in sys.argv[1:]:
+        build(tag)

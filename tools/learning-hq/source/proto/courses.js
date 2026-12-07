@@ -1,0 +1,1209 @@
+const courses = [
+  {
+    id:"praxis5358",
+    division:"academic",
+    category:"Educator preparation",
+    title:"Praxis 5358: Gifted Education",
+    description:"Explore gifted learner characteristics, identification, differentiation, learning environments, and professional responsibilities.",
+    level:"Intermediate",
+    duration:10,
+    lessons:[
+      {
+        title:"Development, asynchronous growth, and overexcitabilities",
+        content:`Gifted learners often develop at uneven rates across cognitive, emotional, physical, and social domains—a pattern known as asynchronous development. A student may reason at a high-school level while reacting to peer conflict or sudden changes at their chronological age.
+
+Educators also watch for heightened intellectual, emotional, or sensory intensity alongside perfectionism. Avoiding assumptions based solely on compliance or neatness helps prevent overlooking capable learners.`,
+        objective:"Explain how asynchronous development and intensity affect gifted learners."
+      },
+      {
+        title:"Twice-exceptional (2e) learners and underachievement",
+        content:`A learner can be both gifted and have a disability such as ADHD, dyslexia, dysgraphia, or autism spectrum traits. High ability can mask a disability, while an unsupported disability can mask high intellectual potential.
+
+Underachievement frequently stems from a mismatch between curriculum rigor and learner readiness rather than a lack of ability. Addressing both strength development and targeted accommodations supports balanced growth.`,
+        objective:"Identify how twice-exceptionality and underachievement appear in classrooms."
+      },
+      {
+        title:"Identification, assessment, and equity",
+        content:`Responsible identification uses multiple sources of evidence—quantitative ability or achievement measures alongside portfolios, performance tasks, nonverbal tools, and structured teacher or family observations.
+
+Relying on a single cutoff score or uncalibrated referrals can under-identify multilingual, low-income, or culturally diverse learners. Assessment data should always be interpreted in context.`,
+        objective:"Describe the value of multiple measures and equitable screening practices."
+      },
+      {
+        title:"Instruction, compacting, and differentiation",
+        content:`Effective instruction differentiates content (complexity, depth, abstractness), process (open-ended inquiry, pacing), and product (authentic audiences and formats).
+
+Curriculum compacting uses pre-assessment to verify mastered skills so redundant drills are replaced with deeper inquiry or acceleration. Teaching metacognition also helps learners monitor their own thinking strategies.`,
+        objective:"Apply curriculum compacting, differentiation, and metacognitive strategies."
+      },
+      {
+        title:"Learning environments and professional practice",
+        content:`Programs typically offer a continuum of services—such as cluster grouping, pull-out enrichment, subject or grade acceleration, honors coursework, and mentorships—matched to individual readiness.
+
+Professional practice includes following state and district guidelines, protecting confidentiality, partnering clearly with families, and anchoring advocacy in evidence and standards.`,
+        objective:"Match service options to student readiness and uphold professional standards."
+      }
+    ],
+    questions:[
+      {
+        q:"What does asynchronous development describe?",
+        choices:[
+          "Identical development in every area",
+          "Different rates of development across cognitive, social, and emotional areas",
+          "A learner who never needs emotional support",
+          "A fixed grade-level placement"
+        ],
+        answer:1,
+        explanation:"Asynchronous development refers to uneven development across areas, such as advanced intellectual reasoning paired with age-typical emotional regulation."
+      },
+      {
+        q:"Why should multiple measures be considered during identification?",
+        choices:[
+          "One test always provides a complete picture",
+          "They eliminate the need for professional judgment",
+          "They reduce bias and provide a broader view of learner strengths",
+          "They guarantee identical results across all schools"
+        ],
+        answer:2,
+        explanation:"Multiple measures—including nonverbal, performance, and observational evidence—provide a fuller picture than relying on a single score."
+      },
+      {
+        q:"What is curriculum compacting?",
+        choices:[
+          "Removing all challenging material",
+          "Reducing already-mastered material to make room for deeper or accelerated learning",
+          "Giving every student the exact same worksheet",
+          "Eliminating pre-assessment"
+        ],
+        answer:1,
+        explanation:"Curriculum compacting streamlines material a learner has already demonstrated mastery of and replaces it with purposeful challenge."
+      },
+      {
+        q:"How should an educator support a twice-exceptional (2e) student who excels in verbal reasoning but struggles with written organization?",
+        choices:[
+          "Withhold advanced topics until handwriting matches grade norms",
+          "Provide both advanced intellectual challenge and explicit executive-function or writing scaffolds",
+          "Assume high verbal skill means no accommodations are needed",
+          "Focus exclusively on repetitive spelling drills"
+        ],
+        answer:1,
+        explanation:"Twice-exceptional learners thrive when programs nurture their advanced strengths while simultaneously supporting areas of challenge."
+      },
+      {
+        q:"A student demonstrates math readiness two grade levels ahead of peers while reading on grade level. Which placement option fits best?",
+        choices:[
+          "Subject-specific math acceleration paired with grade-level reading",
+          "Holding back math enrichment until reading is also two years ahead",
+          "Assigning double the number of identical grade-level math worksheets",
+          "Removing the student from all peer interaction"
+        ],
+        answer:0,
+        explanation:"Subject-specific acceleration aligns challenge with domain readiness without misplacing the learner in other subjects."
+      }
+    ]
+  },
+
+  {
+    id:"praxis5412",
+    division:"academic",
+    category:"Educator preparation",
+    title:"Praxis 5412: Educational Leadership",
+    description:"Study instructional leadership, school culture, legal and ethical compliance, categorical budgets, and district program administration.",
+    level:"Advanced",
+    duration:12,
+    lessons:[
+      {
+        title:"Vision, leadership, and school culture",
+        content:`Educational leadership involves establishing a shared vision, communicating clear expectations, supporting staff growth, and fostering safe, inclusive conditions for learning.
+
+A constructive school culture rests on trust, consistent conduct, shared accountability, and collaborative problem-solving.`,
+        objective:"Explain how leadership shapes school culture and shared direction."
+      },
+      {
+        title:"Instructional leadership and supervision",
+        content:`Instructional leaders strengthen teaching and learning through classroom observation, actionable feedback, job-embedded professional learning, curriculum alignment, and responsible data use.
+
+Evidence should be used to diagnose instructional needs and support teachers rather than merely ranking classrooms.`,
+        objective:"Identify leadership practices that improve classroom instruction."
+      },
+      {
+        title:"Ethics, civil rights, and special program compliance",
+        content:`School and district leaders must uphold student privacy, civil-rights protections, IDEA procedural safeguards (FAPE in the Least Restrictive Environment), Section 504, and English learner mandates.
+
+Leaders also audit referral patterns to prevent mistaking second-language acquisition for a learning disability or overlooking twice-exceptional learners.`,
+        objective:"Recognize legal and ethical duties across general and specialized programs."
+      },
+      {
+        title:"Resource stewardship and master scheduling",
+        content:`Managing school and district resources requires aligning budgets, staffing, and master schedules with student priorities.
+
+Categorical funds—such as federal Title III (EL) or IDEA Part B (Special Education)—typically must supplement rather than supplant core local funding owed to all students.`,
+        objective:"Apply sound budgeting and scheduling principles across programs."
+      },
+      {
+        title:"School improvement and family partnerships",
+        content:`Continuous school improvement follows a clear cycle: analyze multiple data sources, set measurable goals, implement evidence-based strategies, monitor progress, and adjust.
+
+Engaging families and community partners with transparent, accessible communication builds shared trust around student growth.`,
+        objective:"Describe the continuous improvement cycle and family engagement practices."
+      }
+    ],
+    questions:[
+      {
+        q:"What is a central purpose of instructional leadership?",
+        choices:[
+          "Eliminate teacher collaboration",
+          "Support stronger teaching and student learning",
+          "Focus exclusively on facility maintenance",
+          "Avoid reviewing classroom evidence"
+        ],
+        answer:1,
+        explanation:"Instructional leadership centers on improving conditions, feedback, and support for teaching and learning."
+      },
+      {
+        q:"What should guide an effective school improvement plan?",
+        choices:[
+          "Unverified assumptions",
+          "A single informal opinion",
+          "Multiple data sources, clear goals, implementation, and ongoing review",
+          "A static document that is never revisited"
+        ],
+        answer:2,
+        explanation:"Effective improvement planning relies on evidence, measurable goals, structured execution, and regular monitoring."
+      },
+      {
+        q:"A principal asks to use federal Title III (EL) funds to buy baseline core math textbooks used by every student in a grade. How should a program leader respond?",
+        choices:[
+          "Approve it because some English learners take that math class",
+          "Deny it because categorical funds generally must supplement, not supplant, core materials provided to all students",
+          "Move the funds into an athletics supply account",
+          "Approve it only if gifted students do not receive books"
+        ],
+        answer:1,
+        explanation:"Federal categorical grants like Title III are designed to provide supplemental language support rather than replace baseline general-education funding."
+      },
+      {
+        q:"When emergent bilingual students are referred for special education evaluations at disproportionately high rates due to low English reading scores, what is a strong leadership step?",
+        choices:[
+          "Ban all special education evaluations for English learners",
+          "Audit pre-referral interventions and establish a joint EL and special education review process",
+          "Exit students from English learner services immediately",
+          "Ignore the referral pattern across schools"
+        ],
+        answer:1,
+        explanation:"Reviewing pre-referral supports and coordinating EL and special education expertise helps distinguish language acquisition from a true disability without violating Child Find duties."
+      }
+    ]
+  },
+
+  {
+    id:"praxis5362",
+    division:"academic",
+    category:"Educator preparation",
+    title:"Praxis 5362: ESOL Foundations",
+    description:"Explore language acquisition, sheltered instruction, WIDA/language standards, fair assessment, and family partnerships.",
+    level:"Intermediate",
+    duration:10,
+    lessons:[
+      {
+        title:"Second-language acquisition: BICS and CALP",
+        content:`Language development spans listening, speaking, reading, and writing, often progressing at uneven speeds.
+
+Basic Interpersonal Communicative Skills (BICS)—everyday social conversation—often develop faster than Cognitive Academic Language Proficiency (CALP), which involves complex vocabulary, syntax, and discourse required for academic subjects.`,
+        objective:"Distinguish conversational language (BICS) from academic language (CALP)."
+      },
+      {
+        title:"Sheltered instruction and scaffolding",
+        content:`Sheltered instruction makes grade-level content comprehensible while advancing English language development.
+
+Effective scaffolds include visual anchors, explicit vocabulary instruction, sentence frames, modeling, structured peer interaction, and clear content plus language objectives.`,
+        objective:"Design scaffolds that support both content mastery and language growth."
+      },
+      {
+        title:"Fair assessment and avoiding misidentification",
+        content:`Assessments should distinguish content knowledge from English proficiency so educators know whether a learner needs language scaffolding or concept reteaching.
+
+Normal second-language transfer or silent periods should never be mistaken for a lack of intelligence or an automatic learning disability.`,
+        objective:"Evaluate assessment practices for linguistic and cultural fairness."
+      },
+      {
+        title:"Culturally responsive family and community engagement",
+        content:`Partnering with multilingual families involves providing translated communications or qualified interpreters, honoring home languages as cognitive assets, and explaining school programs clearly.`,
+        objective:"Identify strategies for welcoming and informing multilingual families."
+      }
+    ],
+    questions:[
+      {
+        q:"A learner speaks comfortably with friends at lunch but struggles to write evidence-based science explanations. What does this illustrate?",
+        choices:[
+          "Conversational fluency (BICS) and academic language (CALP) develop on different timelines",
+          "The learner cannot grasp scientific concepts",
+          "The learner should stop using their home language",
+          "Language scaffolding is no longer needed"
+        ],
+        answer:0,
+        explanation:"Social communication develops earlier than discipline-specific academic language, so academic scaffolds remain vital."
+      },
+      {
+        q:"Which strategy supports access to rigorous academic content for English learners?",
+        choices:[
+          "Removing all visual aids and word banks",
+          "Using visuals, modeling, explicit vocabulary, and structured peer discussion",
+          "Assigning isolated copying drills without interaction",
+          "Lowering grade-level conceptual expectations"
+        ],
+        answer:1,
+        explanation:"Visuals, modeling, and structured interaction keep rigor high while making language comprehensible."
+      },
+      {
+        q:"When communicating important program decisions to families whose primary language is not English, what is best practice?",
+        choices:[
+          "Rely on a younger sibling to translate complex policy details",
+          "Provide qualified interpretation or translated materials in a language families understand",
+          "Send English-only notices and assume silence means agreement",
+          "Avoid scheduling family conferences"
+        ],
+        answer:1,
+        explanation:"Qualified interpreters and translated documents ensure accurate, respectful two-way communication with families."
+      }
+    ]
+  },
+
+  {
+    id:"praxis5355",
+    division:"academic",
+    category:"Educator preparation",
+    title:"Praxis 5355: Special Education Foundations",
+    description:"Review IDEA principles, IEP development, accommodations vs. modifications, behavior supports, and inclusive collaboration.",
+    level:"Intermediate",
+    duration:10,
+    lessons:[
+      {
+        title:"Foundations of IDEA, FAPE, and LRE",
+        content:`The Individuals with Disabilities Education Act (IDEA) establishes federal protections for eligible students with disabilities, including a Free Appropriate Public Education (FAPE) delivered in the Least Restrictive Environment (LRE).
+
+Placement decisions are made by the IEP team based on individual needs rather than convenience or disability label alone.`,
+        objective:"Explain FAPE, LRE, and core IDEA principles."
+      },
+      {
+        title:"Accommodations versus modifications",
+        content:`An accommodation changes how a student accesses material or demonstrates learning (such as extended time, audio text, or preferential seating) without lowering grade-level standards.
+
+A modification alters what the student is expected to learn or changes the underlying curriculum standard. Both must follow the student's documented plan.`,
+        objective:"Distinguish accommodations from curriculum modifications."
+      },
+      {
+        title:"IEP goals, progress monitoring, and behavior supports",
+        content:`Measurable IEP goals specify baseline performance, target skill, conditions, and criteria for mastery, backed by regular data collection.
+
+When behavior interferes with learning, teams use Functional Behavioral Assessments (FBA) to identify the function of the behavior and build positive Behavior Intervention Plans (BIP).`,
+        objective:"Describe measurable IEP progress monitoring and positive behavior supports."
+      },
+      {
+        title:"Co-teaching and family collaboration",
+        content:`Inclusive classrooms benefit from structured co-teaching models (such as station teaching, parallel teaching, and alternative teaching) and consistent communication with families as equal IEP team partners.`,
+        objective:"Identify collaborative practices that support inclusive education."
+      }
+    ],
+    questions:[
+      {
+        q:"Which is an example of an accommodation rather than a modification?",
+        choices:[
+          "Reducing eighth-grade algebra standards to basic addition",
+          "Providing text-to-speech audio and extended time on the same grade-level history assessment",
+          "Removing core grade-level learning objectives",
+          "Replacing science coursework with ungraded study hall"
+        ],
+        answer:1,
+        explanation:"Audio access and extended time remove barriers while holding the learner to the same grade-level expectation."
+      },
+      {
+        q:"What is the primary purpose of a Functional Behavioral Assessment (FBA)?",
+        choices:[
+          "To assign punitive suspensions automatically",
+          "To identify triggers and the underlying function maintaining a behavior so positive supports can be taught",
+          "To replace academic IEP goals",
+          "To exclude families from behavior planning"
+        ],
+        answer:1,
+        explanation:"An FBA examines antecedents, behaviors, and consequences to guide proactive, skill-building behavior interventions."
+      },
+      {
+        q:"Under the Least Restrictive Environment (LRE) principle, how should placement decisions be made?",
+        choices:[
+          "By placing every student with an IEP in a separate building",
+          "By educating students with peers without disabilities to the maximum extent appropriate with supplementary aids and services",
+          "By basing placement solely on administrative scheduling ease",
+          "By waiting until high school to offer inclusion"
+        ],
+        answer:1,
+        explanation:"LRE requires considering general education settings with appropriate supplementary aids and services before more restrictive placements."
+      }
+    ]
+  },
+
+  {
+    id:"for890",
+    division:"academic",
+    category:"Educator preparation",
+    title:"Foundations of Reading (Test 890)",
+    description:"Build mastery in phonological and phonemic awareness, phonics, fluency, vocabulary, reading comprehension, and diagnostic reading assessment.",
+    level:"Intermediate",
+    duration:12,
+    lessons:[
+      {
+        title:"Phonological and phonemic awareness",
+        content:`Phonological awareness is the broad ability to recognize and manipulate spoken parts of words, including rhymes, syllables, and onset-rime units.
+
+Phonemic awareness is the most advanced subset—identifying, blending, segmenting, and substituting individual speech sounds (phonemes) in spoken words before print is introduced. Explicit, systematic oral practice builds the foundation for decoding.`,
+        objective:"Distinguish broad phonological awareness from phoneme-level manipulation."
+      },
+      {
+        title:"Phonics, decoding, and word analysis",
+        content:`Phonics connects spoken phonemes to written letters and spelling patterns (graphemes). Systematic, explicit phonics instruction progresses from simple consonant-vowel-consonant (CVC) words to blends, digraphs, vowel teams, syllable division patterns, and structural analysis (prefixes, suffixes, and roots).
+
+Decodable texts reinforce newly taught sound-spelling correspondences rather than encouraging guessing from pictures.`,
+        objective:"Sequence systematic phonics, syllable types, and morphemic word analysis."
+      },
+      {
+        title:"Reading fluency and vocabulary development",
+        content:`Reading fluency combines accuracy, automaticity (appropriate rate), and prosody (expression and phrasing). Fluent word recognition frees cognitive attention for understanding meaning.
+
+Vocabulary grows through rich oral language, explicit instruction in high-utility academic words (Tier 2), domain-specific terms (Tier 3), and word-learning strategies using context and morphology.`,
+        objective:"Connect reading fluency and tiered vocabulary instruction to comprehension."
+      },
+      {
+        title:"Comprehension of literary and informational texts",
+        content:`Reading comprehension requires active meaning-making across narrative and informational structures. Effective instruction models predicting, questioning, summarizing, identifying main ideas and text structures, and citing textual evidence.
+
+Background knowledge and academic language play central roles in helping readers interpret complex texts.`,
+        objective:"Apply explicit comprehension strategies across literary and informational genres."
+      },
+      {
+        title:"Diagnostic reading assessment and targeted intervention",
+        content:`Educators use universal screening, diagnostic phonics/phonemic inventories, running records, and progress monitoring to pinpoint specific reading gaps.
+
+Data informs flexible small-group instruction—matching intervention directly to whether a learner needs phonemic blending, decoding patterns, fluency practice, or comprehension scaffolding.`,
+        objective:"Use reading assessment data to design targeted small-group interventions."
+      }
+    ],
+    questions:[
+      {
+        q:"A first-grade student can clap syllables in spoken words and identify rhyming pairs, but struggles to isolate the first sound in 'ship' or blend /k/ /a/ /t/. Which skill area needs targeted instruction?",
+        choices:[
+          "Phonemic awareness",
+          "Figurative language analysis",
+          "Silent sustained reading speed",
+          "Greek and Latin root etymology"
+        ],
+        answer:0,
+        explanation:"Isolating and blending individual speech sounds (phonemes) are core phonemic awareness skills that bridge spoken language to phonics."
+      },
+      {
+        q:"Which classroom practice best supports systematic phonics instruction for beginning readers?",
+        choices:[
+          "Encouraging students to guess unfamiliar words using cover illustrations",
+          "Teaching explicit letter-sound correspondences in a planned sequence and practicing with decodable texts",
+          "Skipping consonant digraphs and starting with multisyllabic academic vocabulary",
+          "Avoiding oral blending and segmenting routines"
+        ],
+        answer:1,
+        explanation:"Systematic, explicit phonics pairs direct instruction in sound-spelling patterns with decodable reading practice so students rely on print rather than guessing."
+      },
+      {
+        q:"Why is automatic word recognition important for reading comprehension?",
+        choices:[
+          "It eliminates the need to learn vocabulary",
+          "It frees working memory so the reader can focus on meaning rather than sounding out every word",
+          "It replaces background knowledge",
+          "It means prosody and expression are unnecessary"
+        ],
+        answer:1,
+        explanation:"When word decoding becomes accurate and automatic, cognitive energy shifts from word-by-word effort to comprehension."
+      },
+      {
+        q:"An assessment shows a third-grade student reads grade-level passages accurately at an appropriate pace but struggles to summarize main ideas and infer cause-and-effect relationships. What should instruction prioritize?",
+        choices:[
+          "Letter-name recognition drills",
+          "Explicit comprehension modeling, text-structure analysis, and guided questioning",
+          "Only timed nonsense-word fluency drills",
+          "Eliminating informational texts"
+        ],
+        answer:1,
+        explanation:"Because decoding and fluency are intact, instruction should target higher-order comprehension strategies and text structure."
+      }
+    ]
+  },
+
+  {
+    id:"praxis_plt",
+    division:"academic",
+    category:"Educator preparation",
+    title:"Principles of Learning and Teaching (PLT: 5621–5624)",
+    description:"Study human development, learning theories, instructional planning, classroom management, assessment, and professional reflection across K–12 grade bands.",
+    level:"Intermediate",
+    duration:12,
+    lessons:[
+      {
+        title:"Students as learners: cognitive, social, and moral development",
+        content:`Effective instruction aligns with how learners grow cognitively, socially, emotionally, and physically across Early Childhood (5621), K–6 (5622), Grades 5–9 (5623), and Grades 7–12 (5624).
+
+Key frameworks include Piaget's stages of cognitive development, Vygotsky's Zone of Proximal Development (ZPD) and scaffolding, Erikson's psychosocial stages, and Bandura's social learning theory.`,
+        objective:"Apply developmental and learning theories to classroom scenarios."
+      },
+      {
+        title:"Instructional design, standards, and active engagement",
+        content:`Backward design begins with clear, measurable learning objectives aligned to standards, followed by aligned assessments and engaging learning activities.
+
+Instructional strategies range from direct instruction and modeling to inquiry, cooperative learning, and differentiated tasks that adjust content, process, or product for varied readiness levels.`,
+        objective:"Align measurable objectives, instructional strategies, and differentiation."
+      },
+      {
+        title:"Classroom environment, motivation, and routines",
+        content:`Productive learning environments rely on clear expectations, consistent routines, smooth transitions, and respectful relationships that foster intrinsic motivation and student ownership.
+
+Proactive classroom management prevents disruptions through clear directions, active supervision, and positive reinforcement rather than reactive punishment alone.`,
+        objective:"Design proactive routines and motivating classroom environments."
+      },
+      {
+        title:"Formative, summative, and standardized assessment literacy",
+        content:`Formative assessments (exit tickets, observations, questioning) guide daily instructional adjustments during learning. Summative assessments evaluate mastery at the end of a unit or course.
+
+Educators also interpret reliability, validity, norm-referenced versus criterion-referenced scores, and rubric design to give fair, actionable feedback.`,
+        objective:"Distinguish formative and summative assessments and interpret score concepts."
+      },
+      {
+        title:"Professional development, ethics, and family partnerships",
+        content:`Reflective practitioners analyze lesson outcomes, seek peer coaching and professional learning, uphold legal and ethical responsibilities (such as mandated reporting, student privacy, and equity), and build two-way partnerships with families and communities.`,
+        objective:"Demonstrate reflective practice, ethical compliance, and family collaboration."
+      }
+    ],
+    questions:[
+      {
+        q:"According to Vygotsky's concept of the Zone of Proximal Development (ZPD), where does the most productive learning occur?",
+        choices:[
+          "On tasks the student has already mastered completely without effort",
+          "On tasks just beyond independent mastery that the student can accomplish with targeted teacher or peer scaffolding",
+          "On tasks far above the student's current readiness even with support",
+          "Through unguided memorization without feedback"
+        ],
+        answer:1,
+        explanation:"The ZPD represents the range between what a learner can do alone and what they can achieve with structured guidance and scaffolding."
+      },
+      {
+        q:"During a lesson, a teacher uses quick white-board checks and exit tickets to see whether students understand fractions before moving to the next topic. What type of assessment is this?",
+        choices:[
+          "Norm-referenced standardized testing",
+          "Formative assessment used to guide immediate instructional adjustments",
+          "Final end-of-course summative grading",
+          "Aptitude placement testing"
+        ],
+        answer:1,
+        explanation:"Formative assessment happens during instruction to diagnose understanding and adjust teaching in real time."
+      },
+      {
+        q:"Which statement accurately distinguishes criterion-referenced tests from norm-referenced tests?",
+        choices:[
+          "Criterion-referenced tests measure mastery against specific learning standards, whereas norm-referenced tests compare a student's performance to a peer group",
+          "Norm-referenced tests never use percentiles",
+          "Criterion-referenced tests rank students solely against national averages",
+          "Both terms mean the exact same thing"
+        ],
+        answer:0,
+        explanation:"Criterion-referenced assessments evaluate mastery of defined criteria/standards; norm-referenced assessments compare performance relative to a norming sample."
+      },
+      {
+        q:"What is the strongest proactive approach to minimizing transition delays between classroom activities?",
+        choices:[
+          "Wait until students become off-task and then assign detention",
+          "Teach, model, and practice clear transition routines with brief time cues before giving materials",
+          "Give multi-step directions after students have already started moving around the room",
+          "Eliminate all collaborative activities"
+        ],
+        answer:1,
+        explanation:"Explicitly taught routines and clear signals before movement keep transitions orderly and maximize instructional time."
+      }
+    ]
+  },
+
+  {
+    id:"praxis5752",
+    division:"academic",
+    category:"Educator preparation",
+    title:"Praxis Core Academic Skills (5752: Reading, Writing & Math)",
+    description:"Build foundational skills across Reading (5713), Writing (5723), and Mathematics (5733) for educator preparation and basic-skills requirements.",
+    level:"Beginner to intermediate",
+    duration:14,
+    lessons:[
+      {
+        title:"Reading (5713): main ideas, inference, and synthesis",
+        content:`The Reading subtest evaluates how well you understand literal and implied meaning across literary and informational passages, paired texts, and visual data such as charts or tables.
+
+Strong answers stay anchored in what the text explicitly states or logically supports rather than bringing in outside assumptions or overreaching generalizations.`,
+        objective:"Identify main ideas, textual evidence, and valid inferences across passages and data."
+      },
+      {
+        title:"Writing (5723): conventions, revision, and essays",
+        content:`The Writing subtest pairs selected-response items on grammar, usage, sentence structure, and revision with extended written responses (such as argumentative and source-based essays).
+
+Clear thesis statements, logical paragraph transitions, accurate evidence integration, and clean sentence mechanics strengthen both selected-response accuracy and essay scores.`,
+        objective:"Apply grammar conventions, revision strategies, and structured essay organization."
+      },
+      {
+        title:"Mathematics (5733): number sense, algebra, geometry, and data",
+        content:`The Mathematics subtest covers number and quantity (fractions, ratios, percentages, rates), algebra and geometry (equations, inequalities, area/volume, angles), and data interpretation, statistics, and probability (mean, median, range, likelihood).
+
+Read each problem carefully to confirm what quantity is requested, check units, and verify whether calculations make practical sense.`,
+        objective:"Solve foundational quantitative, algebraic, geometric, and data-interpretation problems."
+      },
+      {
+        title:"Test-day pacing and state cut-score awareness",
+        content:`Praxis Core (5752) combines three subtests that are scored individually, and passing scores or basic-skills exemptions (such as qualifying ACT, SAT, or GPA rules) depend on your state department of education and educator preparation program.
+
+Confirm current subtest cut scores, testing rules, and score-reporting details with ETS and your local licensing authority before test day.`,
+        objective:"Plan subtest pacing and verify current state or program requirements."
+      }
+    ],
+    questions:[
+      {
+        q:"A passage states that a district expanded tutoring hours for ninth graders and saw improved pass rates in Algebra I, while noting that attendance incentives were introduced the same semester. Which conclusion is most supported by the passage?",
+        choices:[
+          "Tutoring alone caused every student's grade to increase",
+          "Tutoring expansion coincided with improved Algebra I pass rates, alongside another concurrent program change",
+          "Attendance incentives had zero effect on student outcomes",
+          "Tenth-grade geometry scores declined as a result"
+        ],
+        answer:1,
+        explanation:"Careful reading distinguishes observed co-occurrence and multiple concurrent factors from unsupported single-cause claims."
+      },
+      {
+        q:"Which revision best fixes a comma splice in the sentence: 'The study group met every Tuesday, they reviewed practice questions together.'?",
+        choices:[
+          "The study group met every Tuesday they reviewed practice questions together.",
+          "The study group met every Tuesday, and they reviewed practice questions together.",
+          "The study group met every Tuesday, reviewing practice questions together, too.",
+          "The study group met every Tuesday; reviewing practice questions together."
+        ],
+        answer:1,
+        explanation:"Joining two independent clauses with a comma plus a coordinating conjunction ('and')—or using a semicolon or period—resolves a comma splice cleanly."
+      },
+      {
+        q:"A workshop participant scores 78, 84, 90, and 88 on four practice sets. What score is needed on the fifth practice set to reach an average (mean) of 85?",
+        choices:[
+          "83",
+          "85",
+          "87",
+          "90"
+        ],
+        answer:1,
+        explanation:"To average 85 across 5 sets, the total must be 5 × 85 = 425. The first four scores sum to 78 + 84 + 90 + 88 = 340, leaving 425 − 340 = 85."
+      },
+      {
+        q:"A jacket originally priced at $80 is discounted by 20%. What is the sale price?",
+        choices:[
+          "$60",
+          "$64",
+          "$72",
+          "$96"
+        ],
+        answer:1,
+        explanation:"Twenty percent of $80 is 0.20 × 80 = $16. Subtracting the discount gives $80 − $16 = $64."
+      }
+    ]
+  },
+
+  {
+    id:"act",
+    division:"academic",
+    category:"Exam preparation",
+    title:"ACT Enhanced Preparation",
+    description:"Build skills in English, mathematics, and reading—plus optional science and pacing habits—through structured study and practice.",
+    level:"Beginner to advanced",
+    duration:14,
+    lessons:[
+      {
+        title:"Understanding the enhanced ACT structure",
+        content:`The ACT measures college-readiness skills in English, Mathematics, and Reading, with optional Science and Writing sections. Check the official ACT website before registering to confirm current timing, calculator rules, and test-date policies.
+
+Knowing how sections are paced helps you allocate steady attention without rushing.`,
+        objective:"Understand the structure of the ACT and verify current official testing rules."
+      },
+      {
+        title:"English: grammar, punctuation, and rhetoric",
+        content:`English items test sentence boundaries (avoiding comma splices and fragments), subject-verb agreement, modifier placement, concise wording, and logical transitions.
+
+When two choices are grammatically correct, the clearer, more concise option that fits the passage tone is usually stronger.`,
+        objective:"Apply grammar, conciseness, and transition rules in English passages."
+      },
+      {
+        title:"Mathematics: problem setup and quantitative reasoning",
+        content:`Mathematics covers algebra, functions, geometry, statistics, probability, and modeling.
+
+Write down given values, circle what the question actually asks for (such as 2x instead of x), check units, and estimate to catch unreasonable answers.`,
+        objective:"Use structured problem setup and estimation on math items."
+      },
+      {
+        title:"Reading: passage mapping and evidence",
+        content:`Reading questions ask about central ideas, author purpose, detail location, inference, and vocabulary in context.
+
+Anchor every answer in specific lines from the passage and eliminate choices that introduce outside assumptions or extreme wording.`,
+        objective:"Practice evidence-based reading and elimination strategies."
+      },
+      {
+        title:"Pacing, flagging, and review habits",
+        content:`Because there is no penalty for guessing, answer every question before time expires. Move through direct items smoothly, flag multi-step problems that stall you, and return with remaining minutes.`,
+        objective:"Execute disciplined time management across timed sections."
+      }
+    ],
+    questions:[
+      {
+        q:"A mathematics problem gives several facts and asks for the value of 3x rather than x. What should you do first?",
+        choices:[
+          "Guess immediately without reading",
+          "Identify the known information and underline the exact target (3x)",
+          "Solve for x and stop immediately",
+          "Choose the largest number in the choices"
+        ],
+        answer:1,
+        explanation:"Marking the exact target quantity prevents stopping one step early after solving for x."
+      },
+      {
+        q:"What is the strongest basis for answering a reading comprehension question?",
+        choices:[
+          "Personal opinion alone",
+          "Direct evidence and relationships stated or implied in the passage",
+          "The longest answer choice",
+          "Outside trivia not mentioned in the text"
+        ],
+        answer:1,
+        explanation:"Every defensible reading answer must be supported by the text itself."
+      },
+      {
+        q:"On an ACT English question where two choices are grammatically sound and convey the same meaning, which is generally preferred?",
+        choices:[
+          "The wordier, repetitive phrasing",
+          "The clearer, more concise phrasing that fits the passage style",
+          "The choice with extra commas around every noun",
+          "A sentence fragment"
+        ],
+        answer:1,
+        explanation:"Standard English conventions favor clear, concise expression without redundancy."
+      }
+    ]
+  },
+
+  {
+    id:"sat",
+    division:"academic",
+    category:"Exam preparation",
+    title:"Digital SAT Preparation",
+    description:"Practice multistage adaptive Reading & Writing, Math, Desmos graphing strategies, and pacing.",
+    level:"Beginner to advanced",
+    duration:14,
+    lessons:[
+      {
+        title:"Understanding the multistage adaptive Digital SAT",
+        content:`The Digital SAT uses a two-module adaptive structure in both Reading & Writing and Math. Strong accuracy in Module 1 routes you into a higher-difficulty Module 2 with access to the upper 400-1600 score band.
+
+Check current College Board guidelines for Bluebook app setup, approved devices, and test rules.`,
+        objective:"Understand multistage adaptive routing and pacing on the Digital SAT."
+      },
+      {
+        title:"Reading and writing: craft, structure, and conventions",
+        content:`Short single-paragraph passages test vocabulary in context, central ideas, command of textual/quantitative evidence, rhetorical synthesis (student notes), and Standard English conventions.
+
+Read the question stem first on rhetorical synthesis items so you match the exact goal requested.`,
+        objective:"Strengthen evidence-based reading, synthesis, and grammar skills."
+      },
+      {
+        title:"Mathematics: algebra, functions, and graphing",
+        content:`Digital SAT Math emphasizes linear equations, systems, nonlinear functions, ratios/percentages, data analysis, and geometry/trigonometry.
+
+Knowing when to solve algebraically versus graphing intersections or checking tables in the built-in calculator saves valuable time.`,
+        objective:"Combine algebraic reasoning with graphing verification."
+      },
+      {
+        title:"Accuracy habits and Module 1 discipline",
+        content:`There is no guessing penalty on the Digital SAT. Double-check units, negative signs, and question constraints during Module 1 so avoidable slips do not lower your Module 2 routing.`,
+        objective:"Apply verification habits to protect accuracy."
+      }
+    ],
+    questions:[
+      {
+        q:"What is a useful strategy on Digital SAT rhetorical synthesis ('student notes') questions?",
+        choices:[
+          "Pick the longest bullet point without reading the prompt",
+          "Read the question prompt first to see the exact goal (e.g., emphasizing a contrast or similarity) and match the choice that fulfills it",
+          "Ignore all the bulleted notes",
+          "Choose an option that contradicts the notes"
+        ],
+        answer:1,
+        explanation:"Rhetorical synthesis items reward selecting the option that accurately accomplishes the specific communicative goal stated in the prompt."
+      },
+      {
+        q:"What is a strong approach to a challenging multi-step math question?",
+        choices:[
+          "Break the problem into known relationships, solve step by step, and verify the result",
+          "Skip reading the units or constraints",
+          "Leave the question blank because of a guessing penalty",
+          "Assume every equation is linear"
+        ],
+        answer:0,
+        explanation:"Step-by-step setup and checking constraints prevent careless errors, and there is no guessing penalty."
+      },
+      {
+        q:"Why does careful pacing in Module 1 matter on the Digital SAT?",
+        choices:[
+          "Module 1 is unscored warm-up practice",
+          "Module 1 performance determines whether you advance to the higher-difficulty Module 2 needed for top scores",
+          "Module 2 has no math questions",
+          "Calculator tools are disabled in Module 1"
+        ],
+        answer:1,
+        explanation:"In adaptive testing, reaching the upper-difficulty Module 2 unlocks access to the highest score range."
+      }
+    ]
+  },
+
+  {
+    id:"entrepreneurship",
+    division:"original",
+    category:"Business",
+    title:"Entrepreneurship & Small Business",
+    description:"Validate customer needs, design offers, manage cash flow, and build repeatable small-business operations.",
+    level:"Beginner",
+    duration:8,
+    lessons:[
+      {
+        title:"Finding and validating a real customer problem",
+        content:`A sustainable business begins with a clear problem, need, or outcome that a specific group of people values enough to pay for.
+
+Before spending heavily, test assumptions through customer conversations, small pilot offers, and observation.`,
+        objective:"Validate customer demand before making large upfront investments."
+      },
+      {
+        title:"Understanding customers and positioning",
+        content:`Customer research clarifies who buys, what triggers their purchase, what alternatives they compare, and what builds trust.
+
+Clear positioning explains in plain words who you serve, what problem you solve, and why your approach is reliable.`,
+        objective:"Define target customers and clear value positioning."
+      },
+      {
+        title:"Practical business planning and unit economics",
+        content:`A living business plan outlines your offer, pricing, customer acquisition channels, operating costs, and break-even math.
+
+Tracking revenue, direct costs, overhead, and cash flow helps you price profitably rather than guessing.`,
+        objective:"Connect pricing, costs, and cash flow in a practical plan."
+      },
+      {
+        title:"Marketing, delivery, and customer retention",
+        content:`Marketing earns attention; reliable delivery earns repeat business and referrals.
+
+Documenting simple standard operating procedures (SOPs) and follow-up checklists keeps service quality consistent as you grow.`,
+        objective:"Build repeatable service delivery and customer trust."
+      }
+    ],
+    questions:[
+      {
+        q:"What should a business owner investigate before investing heavily in a new idea?",
+        choices:[
+          "Whether real customers experience the problem and will pay for the solution",
+          "Only decorative logo colors",
+          "How to avoid talking to potential buyers",
+          "How to ignore operating expenses"
+        ],
+        answer:0,
+        explanation:"Validating real customer demand reduces the risk of building an offer without a paying market."
+      },
+      {
+        q:"What is a practical purpose of a business plan?",
+        choices:[
+          "Guarantee automatic profit",
+          "Organize the offer, target market, operations, and financial assumptions for ongoing decisions",
+          "Replace customer feedback permanently",
+          "Prevent adapting when market facts change"
+        ],
+        answer:1,
+        explanation:"A business plan clarifies assumptions, pricing, and operations so you can measure and adjust—though no plan can guarantee outcomes."
+      },
+      {
+        q:"Why is understanding break-even math important when pricing a service?",
+        choices:[
+          "It shows how many sales or hours are needed to cover fixed and variable costs before profit begins",
+          "It eliminates taxes and overhead",
+          "It means you never need to track expenses",
+          "It guarantees every customer buys immediately"
+        ],
+        answer:0,
+        explanation:"Knowing your break-even point keeps pricing grounded in actual costs and sustainable margins."
+      }
+    ]
+  },
+
+  {
+    id:"filmmaking",
+    division:"original",
+    category:"Film and media",
+    title:"Filmmaking & Screenwriting",
+    description:"Learn story development, screenplay formatting, visual storytelling, sound, and production planning.",
+    level:"Beginner",
+    duration:10,
+    lessons:[
+      {
+        title:"Story premise, character goals, and conflict",
+        content:`Strong stories center on a relatable protagonist pursuing a clear goal against escalating obstacles with meaningful stakes.
+
+Start with a concise logline or premise that identifies who the character is, what they want, what stands in the way, and what happens if they fail.`,
+        objective:"Draft a focused story premise with clear goals and stakes."
+      },
+      {
+        title:"Screenplay structure and scene craft",
+        content:`A screenplay shows what the audience can see and hear using standard sluglines (INT./EXT. LOCATION - DAY/NIGHT), concise present-tense action lines, character cues, and purposeful dialogue.
+
+Every scene should turn on a change—moving the plot forward, revealing character, or raising tension.`,
+        objective:"Apply standard screenplay elements and purposeful scene design."
+      },
+      {
+        title:"Visual storytelling, lighting, and sound",
+        content:`Framing, lens choice, camera movement, lighting contrast, and production design communicate mood and subtext without over-explaining in dialogue.
+
+Clean location audio is equally vital—viewers forgive modest camera gear far more readily than muffled or noisy dialogue.`,
+        objective:"Align camera, lighting, and audio choices with story meaning."
+      },
+      {
+        title:"Pre-production planning and post-production workflow",
+        content:`Pre-production covers script breakdowns, shot lists, schedules, location releases, cast/crew agreements, and safety checks.
+
+In post-production, organize footage bins cleanly, lock picture before final sound mix and color grading, and back up project files in multiple locations.`,
+        objective:"Coordinate pre-production logistics and organized post-production."
+      }
+    ],
+    questions:[
+      {
+        q:"What is a strong starting point for developing a film story?",
+        choices:[
+          "A clear premise, protagonist goal, and escalating conflict",
+          "A random list of camera transitions",
+          "Designing end credits before writing scenes",
+          "Skipping story structure"
+        ],
+        answer:0,
+        explanation:"Character goal, obstacle, and stakes anchor every scene that follows."
+      },
+      {
+        q:"What should guide a camera movement or framing choice?",
+        choices:[
+          "Using the flashiest rig on every shot",
+          "Supporting story emotion, clarity, and audience focus",
+          "Making setup take as long as possible",
+          "Avoiding shot lists"
+        ],
+        answer:1,
+        explanation:"Camera choices serve the story by directing attention and reinforcing emotional tone."
+      },
+      {
+        q:"Why is recording clean production audio on set so critical?",
+        choices:[
+          "Audience comprehension and immersion depend heavily on clear dialogue and sound",
+          "Sound never matters in visual storytelling",
+          "Background noise always improves dramatic scenes",
+          "Audio cannot be monitored during filming"
+        ],
+        answer:0,
+        explanation:"Clear dialogue and clean room tone are foundational to professional storytelling and smooth editing."
+      }
+    ]
+  },
+
+  {
+    id:"music",
+    division:"original",
+    category:"Music production",
+    title:"Music Production & Creative Business",
+    description:"Explore songwriting, recording, arrangement, mixing, rights administration, and independent release workflows.",
+    level:"Beginner",
+    duration:10,
+    lessons:[
+      {
+        title:"Songwriting, hooks, and song architecture",
+        content:`Effective songs pair memorable melodic and lyrical hooks with dynamic contrast across verses, pre-choruses, choruses, and bridges.
+
+Leaving rhythmic and harmonic space for the lead vocal keeps emotional delivery front and center.`,
+        objective:"Structure song sections for dynamic contrast and vocal clarity."
+      },
+      {
+        title:"Recording fundamentals and gain staging",
+        content:`Clean tracks start with strong performance, room control, appropriate mic placement, and healthy gain staging—leaving headroom so peaks never clip.
+
+Capturing clean dry takes gives you maximum flexibility during editing and mixing.`,
+        objective:"Apply clean recording and gain-staging habits."
+      },
+      {
+        title:"Arrangement, mixing, and mastering basics",
+        content:`Arrangement decides which instruments play when so frequencies do not collide. Mixing balances volume, EQ, compression, stereo panning, and spatial effects.
+
+Mastering prepares the final stereo mix for consistent playback across streaming platforms and sound systems.`,
+        objective:"Distinguish arrangement, mixing, and mastering roles."
+      },
+      {
+        title:"Copyrights, splits, PROs, and release metadata",
+        content:`Every recorded song involves two primary copyrights: the musical composition (lyrics and melody) and the sound recording (master).
+
+Document writer/producer split sheets early, register works with your Performing Rights Organization (PRO) and mechanical/digital royalty societies, and keep accurate ISRC and ISWC metadata.`,
+        objective:"Organize split sheets, registrations, and release metadata."
+      }
+    ],
+    questions:[
+      {
+        q:"What is a primary purpose of mixing?",
+        choices:[
+          "Balance levels, frequencies, dynamics, and space across recorded tracks",
+          "Write initial song lyrics",
+          "Replace split-sheet agreements",
+          "Guarantee chart placement"
+        ],
+        answer:0,
+        explanation:"Mixing blends and shapes the recorded elements so every part sits clearly in the stereo field."
+      },
+      {
+        q:"Why should songwriters and producers sign split sheets and keep accurate records?",
+        choices:[
+          "To document ownership percentages, credits, and royalty responsibilities clearly",
+          "To avoid registering compositions",
+          "To guarantee viral streaming numbers",
+          "To skip reviewing distribution terms"
+        ],
+        answer:0,
+        explanation:"Written split agreements prevent disputes and ensure accurate royalty administration."
+      },
+      {
+        q:"What are the two distinct copyrights associated with a released song?",
+        choices:[
+          "The album cover and the concert ticket",
+          "The musical composition (underlying song) and the sound recording (master)",
+          "The microphone cable and the studio monitor",
+          "The playlist title and the social media handle"
+        ],
+        answer:1,
+        explanation:"Music rights separate the underlying composition (writers/publishers) from the specific recorded master (artists/labels)."
+      }
+    ]
+  },
+
+  {
+    id:"publishing",
+    division:"original",
+    category:"Writing and publishing",
+    title:"Writing, Publishing & Storytelling",
+    description:"Build writing routines, outline manuscripts, revise structurally, proofread cleanly, and prepare books for publication.",
+    level:"Beginner",
+    duration:8,
+    lessons:[
+      {
+        title:"Clarifying purpose, genre, and reader promise",
+        content:`Every strong book or guide makes a clear promise to a specific reader—whether delivering page-turning tension in fiction or actionable clarity in nonfiction.
+
+Defining your audience and core premise early keeps chapters focused.`,
+        objective:"Define reader audience, genre conventions, and core book premise."
+      },
+      {
+        title:"Outlining, drafting, and scene momentum",
+        content:`Outlines, chapter summaries, and character or topic trackers help you finish drafts without losing the thread midway.
+
+Separate drafting from perfectionism: getting a complete first draft onto the page gives you raw material to shape.`,
+        objective:"Use chapter planning to complete full drafts."
+      },
+      {
+        title:"Structural revision versus line editing and proofreading",
+        content:`Revision tackles big-picture structure, pacing, character motivation, and clarity. Line editing refines sentence rhythm and word choice, while proofreading catches typos, punctuation, and formatting slips.
+
+Reading aloud or using beta readers reveals rough spots your eyes skim past.`,
+        objective:"Sequence structural revision, line editing, and proofreading effectively."
+      },
+      {
+        title:"Formatting, metadata, and publishing workflows",
+        content:`Preparing a manuscript for print and digital publication includes clean interior layout, high-contrast cover typography, accurate book descriptions, BISAC categories, and ISBN/rights verification.
+
+Always review platform terms and keep master source files archived.`,
+        objective:"Prepare clean files and metadata for independent publishing."
+      }
+    ],
+    questions:[
+      {
+        q:"What is the main focus of structural revision?",
+        choices:[
+          "Improving overall organization, pacing, clarity, and narrative or logical flow",
+          "Changing only the margin width",
+          "Skipping feedback from readers",
+          "Picking a cover font before writing chapters"
+        ],
+        answer:0,
+        explanation:"Structural revision strengthens the foundation and flow of the manuscript before fine-grained proofreading."
+      },
+      {
+        q:"What does proofreading focus on near the end of book preparation?",
+        choices:[
+          "Inventing a new plot twist",
+          "Catching spelling, punctuation, grammar, and layout errors",
+          "Replacing the target audience",
+          "Writing a first outline"
+        ],
+        answer:1,
+        explanation:"Proofreading is the final quality check for surface correctness and clean formatting."
+      },
+      {
+        q:"Why is separating rough drafting from heavy editing helpful?",
+        choices:[
+          "It builds momentum so you finish the full manuscript before polishing sentence-level details",
+          "It means editing is never required",
+          "It eliminates the need for outlines",
+          "It prevents saving backup copies"
+        ],
+        answer:0,
+        explanation:"Drafting first and editing in dedicated passes prevents getting stuck on page one."
+      }
+    ]
+  },
+
+  {
+    id:"ai",
+    division:"original",
+    category:"Technology",
+    title:"AI & Digital Productivity",
+    description:"Master clear prompting, source verification, digital organization, offline backups, and responsible AI habits.",
+    level:"Beginner",
+    duration:6,
+    lessons:[
+      {
+        title:"How generative AI works—and where it falls short",
+        content:`Generative AI tools recognize patterns in language, code, and media to draft text, summarize notes, or brainstorm options.
+
+Because AI models predict plausible patterns rather than verifying truth automatically, they can generate confident-sounding errors or outdated details.`,
+        objective:"Explain practical strengths and limitations of generative AI."
+      },
+      {
+        title:"Writing clear, structured prompts",
+        content:`Strong prompts specify four elements: role/goal, relevant context, clear constraints (length, tone, format), and examples when helpful.
+
+Iterating in follow-up steps produces cleaner, more accurate work than vague one-line requests.`,
+        objective:"Construct clear prompts with context and formatting constraints."
+      },
+      {
+        title:"Verification, privacy, and responsible use",
+        content:`Verify dates, legal or policy claims, math, and citations against primary sources before relying on them.
+
+Protect privacy by never pasting passwords, Social Security numbers, student records, or confidential client data into public AI tools.`,
+        objective:"Apply verification and data-privacy safeguards."
+      },
+      {
+        title:"Digital file organization and local-first backups",
+        content:`Use consistent file naming (project-name-YYYY-MM-DD), keep structured folders, and maintain regular offline or exported backups so your work remains accessible even without internet access.`,
+        objective:"Maintain organized files and reliable backups."
+      }
+    ],
+    questions:[
+      {
+        q:"What should you do with important facts, dates, or policy rules generated by an AI tool?",
+        choices:[
+          "Assume they are automatically verified",
+          "Check them against reliable primary or official sources",
+          "Publish them without reading",
+          "Treat them as formal legal certification"
+        ],
+        answer:1,
+        explanation:"AI outputs can contain inaccuracies; checking important facts against authoritative sources keeps your work trustworthy."
+      },
+      {
+        q:"What makes a prompt produce more reliable results?",
+        choices:[
+          "A clear goal, relevant context, and explicit format constraints",
+          "One vague word with no context",
+          "Contradictory instructions",
+          "Pasting private passwords"
+        ],
+        answer:0,
+        explanation:"Clear task definition, context, and output constraints guide the tool toward useful results."
+      },
+      {
+        q:"Which privacy habit is essential when using online AI tools?",
+        choices:[
+          "Never paste sensitive personal, financial, or confidential records into open tools",
+          "Upload private student IDs for formatting",
+          "Share login credentials in prompts",
+          "Disable all local backups"
+        ],
+        answer:0,
+        explanation:"Keeping confidential and personally identifiable data out of open prompts protects privacy and compliance."
+      }
+    ]
+  },
+
+  {
+    id:"leadership",
+    division:"original",
+    category:"Personal development",
+    title:"Leadership & Communication",
+    description:"Build clear communication, structured decision-making, team accountability, and calm conflict resolution.",
+    level:"Beginner",
+    duration:6,
+    lessons:[
+      {
+        title:"Practical leadership and trust",
+        content:`Leadership is demonstrated through reliability, fairness, listening, and helping a team move toward a shared goal—regardless of formal title.
+
+People trust leaders whose actions match their stated standards.`,
+        objective:"Identify everyday habits that build leadership credibility."
+      },
+      {
+        title:"Active listening and clear communication",
+        content:`Clear communication pairs direct, respectful language with active listening—paraphrasing key points, asking clarifying questions, and confirming next steps in writing when stakes are high.`,
+        objective:"Practice active listening and clear follow-through."
+      },
+      {
+        title:"Structured decision-making under pressure",
+        content:`A calm decision framework defines the real problem, gathers verified facts, weighs realistic options and risks, commits to an action, and reviews outcomes honestly.`,
+        objective:"Apply a step-by-step decision process."
+      },
+      {
+        title:"Constructive feedback and conflict resolution",
+        content:`Address issues early and privately, focus on observable behaviors and shared goals rather than personal attacks, and agree on concrete next steps.`,
+        objective:"Navigate disagreements constructively."
+      }
+    ],
+    questions:[
+      {
+        q:"Which habit strengthens communication on complex or important tasks?",
+        choices:[
+          "Active listening and confirming shared understanding of next steps",
+          "Interrupting before the other person finishes",
+          "Leaving deadlines unspoken",
+          "Using vague instructions"
+        ],
+        answer:0,
+        explanation:"Listening carefully and confirming key takeaways prevents misunderstandings and wasted effort."
+      },
+      {
+        q:"What is a sound first step in structured decision-making?",
+        choices:[
+          "Define the core problem or decision clearly before jumping to solutions",
+          "React impulsively without checking facts",
+          "Ignore potential consequences",
+          "Refuse to consider alternatives"
+        ],
+        answer:0,
+        explanation:"Defining the exact problem ensures you solve the right issue rather than a symptom."
+      },
+      {
+        q:"When giving constructive feedback to a team member, what approach works best?",
+        choices:[
+          "Focus on specific observable actions, explain the impact, and align on clear improvements",
+          "Criticize publicly in front of unrelated peers",
+          "Use vague personal labels without examples",
+          "Wait months until frustration boils over"
+        ],
+        answer:0,
+        explanation:"Timely, specific, respectful feedback keeps focus on growth and shared standards."
+      }
+    ]
+  }
+];

@@ -1,0 +1,199 @@
+/* ===================== Real-exam simulation, readiness and study plans ===================== */
+/* Exam specs gathered 2026-12-07 from search results that quote the official ETS, ACT and College Board pages.
+   They were not read from the official PDFs themselves (ets.org is unreachable from the build environment).
+   Each section lists [label shown to learners, real question count, bank categories that feed it]. */
+const EXAMS = {
+  praxis5358:{name:'Praxis Gifted Education (5358)', scale:'Scaled score from 100 to 200', pass:'Each state sets its own passing score. Check the ETS score requirements page for your state.',
+    sections:[{name:'Gifted Education', count:120, minutes:120, cats:[
+      ['Instruction of Gifted Students', 33, ['Instruction']],
+      ['Development and Characteristics', 25, ['Development and Characteristics']],
+      ['Learning Environment', 23, ['Learning Environment']],
+      ['Identification and Assessment', 22, ['Identification and Assessment']],
+      ['Professionalism', 17, ['Professionalism']]]}]},
+  praxis5412:{name:'Praxis Educational Leadership: Administration and Supervision (5412)', scale:'Scaled score from 100 to 200', pass:'Each state sets its own passing score. 146 is a commonly reported requirement. Check the ETS score requirements page for your state.',
+    sections:[{name:'Educational Leadership', count:120, minutes:165, cats:[
+      ['Strategic Leadership', 20, ['Strategic leadership']],
+      ['Instructional Leadership', 27, ['Instructional leadership']],
+      ['Climate and Cultural Leadership', 22, ['Climate and cultural leadership']],
+      ['Ethical Leadership', 19, ['Ethical leadership', 'Law, policy and governance']],
+      ['Organizational Leadership', 16, ['Organizational leadership', 'Law, policy and governance']],
+      ['Community Engagement Leadership', 16, ['Community engagement']]]}]},
+  praxis5362:{name:'Praxis English to Speakers of Other Languages (5362)', scale:'Scaled score from 100 to 200', pass:'Each state sets its own passing score, commonly reported between 149 and 155. Check your state.',
+    sections:[{name:'ESOL', count:120, minutes:120, cats:[
+      ['Foundations of Linguistics', 22, ['Foundations of Linguistics']],
+      ['Foundations of Language Learning', 26, ['Foundations of Language Learning']],
+      ['Planning and Implementing Instruction', 28, ['Planning and Implementing Instruction']],
+      ['Assessment and Evaluation', 18, ['Assessment and Evaluation']],
+      ['Culture', 13, ['Culture']],
+      ['Professionalism and Advocacy', 13, ['Professionalism and Advocacy']]]}], note:'The real test includes listening questions with audio throughout. This practice version uses written transcripts for those.'},
+  praxis5355:{name:'Praxis Special Education: Foundational Knowledge (5355)', scale:'Scaled score from 100 to 200', pass:'ETS recommended a passing score of 145, and states set their own. Check your state.',
+    sections:[{name:'Special Education Foundations', count:120, minutes:120, cats:[
+      ['Human Development and Individual Learning Differences', 32, ['Human Development and Individual Learning Differences']],
+      ['Planning, Instruction and Learning Environments', 38, ['Planning, Instruction and Learning Environments']],
+      ['Assessment', 27, ['Assessment']],
+      ['Professional Learning, Practice and Collaboration', 23, ['Professional Learning, Practice and Collaboration']]]}]},
+  act:{name:'ACT (enhanced format)', scale:'Composite score from 1 to 36', pass:'There is no pass mark. Colleges publish the score ranges they look for.', noPass:true,
+    sections:[{name:'English', count:50, minutes:35, match:['English']}, {name:'Math', count:45, minutes:50, match:['Math']}, {name:'Reading', count:36, minutes:40, match:['Reading']}, {name:'Science (optional)', count:40, minutes:40, match:['Science'], optional:true}],
+    note:'The composite uses English, Math and Reading. Science is optional on the enhanced ACT.'},
+  sat:{name:'Digital SAT', scale:'Total score from 400 to 1600', pass:'There is no pass mark. Colleges publish the score ranges they look for.', noPass:true,
+    sections:[{name:'Reading and Writing, module 1', count:27, minutes:32, match:['Reading and Writing']}, {name:'Reading and Writing, module 2', count:27, minutes:32, match:['Reading and Writing']},
+      {name:'Math, module 1', count:22, minutes:35, match:['Math']}, {name:'Math, module 2', count:22, minutes:35, match:['Math']}],
+    note:'On the real SAT the second module of each section gets harder or easier depending on how you did on the first. This practice version does not adapt yet. There is a 10-minute break between Reading and Writing and Math.'}
+};
+const TARGET = 70, CLOSE = 60, CAT_MIN = 10;
+const examQ = E => E.sections.filter(s => !s.optional).reduce((n, s) => n + s.count, 0);
+const examMin = E => E.sections.filter(s => !s.optional).reduce((n, s) => n + s.minutes, 0);
+const lc = s => String(s || '').toLowerCase();
+const inCat = (q, names) => names.some(n => lc(q.category) === lc(n));
+const inMatch = (q, names) => !names || names.some(n => lc(q.category).includes(lc(n)));
+
+/* Build a timed exam from the bank, in the real proportions. Returns null when the bank is too small. */
+function buildExam(c, half){
+  const E = EXAMS[c.id], f = half ? .5 : 1, used = new Set(), list = [], secs = [];
+  const take = (pred, k, label) => shuffle(c.questions.map((q, i) => i).filter(i => !used.has(i) && pred(c.questions[i]))).slice(0, k).map(i => { used.add(i); return {c:c.id, qi:i, cat:label || c.questions[i].category || ''}; });
+  for (const s of E.sections) {
+    if (s.optional && half) continue;
+    const want = Math.round(s.count * f), from = list.length;
+    let got;
+    if (s.cats) { const tot = s.cats.reduce((a, x) => a + x[1], 0); got = s.cats.flatMap(([label, k, names]) => take(q => inCat(q, names), Math.max(1, Math.round(k * want / tot)), label)); got = shuffle(got).slice(0, want); }
+    else got = take(q => inMatch(q, s.match), want, s.name.replace(/, module \d/, ''));
+    if (got.length < want) return null;
+    list.push(...got);
+    secs.push({name:s.name, from, to:list.length, minutes:Math.max(1, Math.round(s.minutes * f))});
+  }
+  return {list:list.map(x => ({...x, order:shuffle(c.questions[x.qi].choices.map((_, k) => k))})), secs};
+}
+const examAvailable = c => !!(EXAMS[c.id] && (c.full || !FULL[c.id]) && buildExam(c, false));
+
+function startExam(c, half){
+  const b = buildExam(c, half); if (!b) return null;
+  P = {key:c.slug, exam:{half, secs:b.secs, sec:0, secStart:Date.now(), started:Date.now(), used:0, timeUp:false}, list:b.list, answers:b.list.map(() => null), flags:[], i:0, done:false};
+  S.examLive = P; save(); return P;
+}
+const secLeft = () => { const x = P.exam, s = x.secs[x.sec]; return Math.max(0, Math.round(s.minutes * 60 - (Date.now() - x.secStart) / 1000)); };
+const clock = t => `${Math.floor(t / 3600) ? Math.floor(t / 3600) + ':' : ''}${String(Math.floor(t / 60) % 60).padStart(Math.floor(t / 3600) ? 2 : 1, '0')}:${String(t % 60).padStart(2, '0')}`;
+
+function endSection(auto){
+  const x = P.exam; x.used += Math.min(x.secs[x.sec].minutes * 60, Math.round((Date.now() - x.secStart) / 1000)); if (auto) x.timeUp = true;
+  if (x.sec + 1 < x.secs.length) { x.sec++; x.secStart = Date.now(); P.i = x.secs[x.sec].from; S.examLive = P; save(); if (auto) toast('Time is up for that section. The next section has started.'); render(); return; }
+  finishExam(auto);
+}
+function finishExam(auto){
+  const c = bySlug(P.key), cats = {};
+  let score = 0; P.missed = [];
+  P.list.forEach((it, n) => { const q = c.questions[it.qi], ok = P.answers[n] === q.answer; if (ok) score++; else P.missed.push({c:it.c, qi:it.qi, n});
+    S.qLast[it.c + ':' + it.qi] = ok ? 1 : 0; const k = it.cat || 'General'; cats[k] = cats[k] || [0, 0]; cats[k][1]++; if (ok) cats[k][0]++; });
+  S.questionAttempts += P.list.length; S.correctAnswers += score;
+  const rec = {course:c.id, date:new Date().toISOString(), half:P.exam.half, score, total:P.list.length, cats, used:P.exam.used, allowed:P.exam.secs.reduce((n, s) => n + s.minutes * 60, 0), timeUp:P.exam.timeUp, unanswered:P.answers.filter(a => a === null).length};
+  S.examHistory.unshift(rec); S.examHistory = S.examHistory.slice(0, 100);
+  S.practiceHistory.unshift({course:c.id, date:rec.date, score, total:rec.total}); S.practiceHistory = S.practiceHistory.slice(0, 200);
+  S.examLive = null; P.done = true; P.score = score; P.result = rec; startCourse(c);
+  log(`${P.exam.half ? 'Half-length' : 'Full-length'} timed exam: ${c.title}, ${score}/${rec.total}`);
+  save(); if (auto) toast('Time is up. Your exam was submitted.'); render();
+}
+setInterval(() => {
+  if (!P || !P.exam || P.done) return;
+  const t = secLeft(), el = document.getElementById('timer');
+  if (el) { el.textContent = clock(t); el.classList.toggle('low', t <= 300); }
+  if (t <= 0) endSection(true);
+}, 1000);
+
+V.exam = () => {
+  const c = bySlug(P.key), E = EXAMS[c.id], x = P.exam, s = x.secs[x.sec], it = P.list[P.i], q = c.questions[it.qi], pick = P.answers[P.i];
+  const inSec = [...Array(s.to - s.from)].map((_, k) => s.from + k), left = inSec.filter(n => P.answers[n] === null).length, last = x.sec + 1 === x.secs.length;
+  return `<div class="band qbox exam"><div class="row" style="justify-content:space-between;align-items:center">
+    <div><span class="tag warn">Timed ${x.half ? 'half-length' : 'full-length'} practice exam</span><div class="muted small" style="margin-top:6px">${esc(E.name)}${x.secs.length > 1 ? ' · Section ' + (x.sec + 1) + ' of ' + x.secs.length + ': ' + esc(s.name) : ''}</div></div>
+    <div class="timer" aria-live="off"><span class="sr">Time left in this section</span><b id="timer">${clock(secLeft())}</b></div></div>
+    <div class="row" style="justify-content:space-between;margin-top:10px"><span class="muted small">Question ${P.i - s.from + 1} of ${s.to - s.from}</span><span class="muted small">${left} unanswered in this section</span></div>
+    ${meter(pct(P.i - s.from, s.to - s.from))}
+    <h1 class="qtext" tabindex="-1">${esc(q.q)}</h1>
+    <div class="opts" role="radiogroup" aria-label="Answer choices">${it.order.map((k, n) => `<button class="opt ${pick === k ? 'sel' : ''}" role="radio" aria-checked="${pick === k}" data-act="examPick" data-k="${k}"><span class="k">${'ABCD'[n]}</span><span>${esc(q.choices[k])}</span></button>`).join('')}</div>
+    <div class="row" style="margin-top:14px"><button class="btn quiet" data-act="examMove" data-d="-1" ${P.i === s.from ? 'disabled' : ''}>Previous</button>
+      <button class="btn quiet" data-act="examFlag" aria-pressed="${P.flags.includes(P.i)}">${P.flags.includes(P.i) ? '⚑ Flagged' : 'Flag for review'}</button>
+      ${P.i + 1 < s.to ? `<button class="btn" data-act="examMove" data-d="1">Next</button>` : ''}
+      <button class="btn ${P.i + 1 < s.to ? 'ghost' : ''}" data-act="examEnd">${last ? 'Submit exam' : 'Finish this section'}</button></div>
+    <details style="margin-top:16px"><summary>Review screen: all questions in this section</summary><div class="qgrid">${inSec.map(n => `<button class="${P.answers[n] !== null ? 'done' : ''} ${P.flags.includes(n) ? 'flag' : ''} ${n === P.i ? 'cur' : ''}" data-act="examGo" data-i="${n}" aria-label="Question ${n - s.from + 1}${P.answers[n] !== null ? ', answered' : ''}${P.flags.includes(n) ? ', flagged' : ''}">${n - s.from + 1}</button>`).join('')}</div>
+      <p class="tiny muted">Filled boxes are answered. ⚑ marks flagged questions.</p></details>
+    <p class="tiny muted" style="margin-top:12px">Like the real test: no feedback until you submit, and the clock keeps running if you leave this page. Unanswered questions count as wrong, and there is no penalty for guessing. This is independent practice, not an official ${esc(c.publisher || '')} test or score.</p></div>`;
+};
+V.examResult = () => {
+  const c = bySlug(P.key), r = P.result, p = pct(r.score, r.total), E = EXAMS[c.id], band = p >= TARGET ? 'good' : p >= CLOSE ? 'mid' : 'low';
+  return `<p class="small"><a href="#course-${c.slug}">${esc(c.title)}</a></p><div class="band qbox"><h1 tabindex="-1">Practice exam submitted</h1><p class="muted">${esc(E.name)} · ${r.half ? 'half-length' : 'full-length'} · ${r.total} questions</p>
+    <div class="score">${r.score}/${r.total}</div><p><b>${p}% correct.</b> ${E.noPass ? '' : band === 'good' ? `That is at or above the ${TARGET}% target this program uses for "on track".` : band === 'mid' ? `That is close. The program target is ${TARGET}%.` : `That is below the ${CLOSE}% "close" line. Use the category results to plan your next week.`}</p>
+    <p class="small">Time used: ${fmtMin(r.used / 60)} of ${fmtMin(r.allowed / 60)}${r.timeUp ? ' (time ran out)' : ''}. ${r.unanswered ? r.unanswered + ' left unanswered.' : 'Every question answered.'}</p>
+    <table class="stack"><thead><tr><th>Category</th><th class="num">Right</th><th class="num">Score</th></tr></thead><tbody>${Object.entries(r.cats).map(([k, [a, b]]) => `<tr><td>${esc(k)}</td><td class="num" data-l="Right">${a}/${b}</td><td class="num" data-l="Score">${pct(a, b)}%</td></tr>`).join('')}</tbody></table>
+    <p class="tiny muted">Practice estimate only. Real exams convert raw points to a scaled score that differs by test form and state. This is not an official score.</p>
+    <div class="row">${P.missed.length ? `<button class="btn" data-act="retrySet">Practice the ${P.missed.length} you missed</button>` : ''}<a class="btn quiet" href="#course-${c.slug}">See my readiness</a></div></div>
+    ${P.missed.length ? `<section class="sec qbox"><h2>Review every miss</h2><p class="muted small">For each one, write down why you missed it: you didn't know the content, misread the question, picked a good answer that wasn't the first step, or missed a legal trigger.</p>${P.missed.map(m => { const q = c.questions[m.qi], a = P.answers[m.n]; return `<details><summary>${esc(q.q)}</summary><p style="margin-top:10px"><b>Your answer:</b> ${a === null ? 'No answer' : esc(q.choices[a])}</p><p><b>Correct answer:</b> ${esc(q.choices[q.answer])}</p><p>${esc(q.explanation)}</p></details>`; }).join('')}</section>` : ''}`;
+};
+
+/* Readiness: the learner's most recent answer to each bank question, weighted to the real test's categories. */
+function readiness(c){
+  const E = EXAMS[c.id]; if (!E) return null;
+  const qs = c.questions.map((q, i) => ({q, r:S.qLast[c.id + ':' + i]}));
+  const sec = E.sections.find(s => s.cats);
+  const groups = sec ? sec.cats.map(([label, w, names]) => ({label, w, rows:qs.filter(x => inCat(x.q, names))}))
+    : E.sections.filter(s => !s.optional && !/module 2/.test(s.name)).map(s => ({label:s.name.replace(/, module \d/, ''), w:s.count, rows:qs.filter(x => inMatch(x.q, s.match))}));
+  groups.forEach(g => { const a = g.rows.filter(x => x.r !== undefined); g.answered = a.length; g.right = a.filter(x => x.r === 1).length; g.acc = a.length ? pct(g.right, a.length) : null; });
+  const counted = groups.filter(g => g.answered >= CAT_MIN), wsum = counted.reduce((n, g) => n + g.w, 0);
+  const est = wsum ? Math.round(counted.reduce((n, g) => n + g.w * g.right / g.answered, 0) / wsum * 100) : null;
+  const exams = S.examHistory.filter(h => h.course === c.id), full = exams.filter(h => !h.half);
+  return {E, groups, est, covered:counted.length === groups.length, exams, full, bestFull:full.length ? Math.max(...full.map(h => pct(h.score, h.total))) : null};
+}
+function readinessView(c){
+  const R = readiness(c); if (!R) return '';
+  const E = R.E, p = prog(c.id), plan = S.plan[c.id] || [], weeks = c.full ? studyPlan(c).length : 0;
+  const status = R.est === null ? ['Not enough practice yet', 'low', `Answer at least ${CAT_MIN} questions in a category to see an estimate.`]
+    : !R.covered ? [`${R.est}% so far, not every category practiced`, 'mid', `Practice at least ${CAT_MIN} questions in every category for a full estimate.`]
+    : R.est >= TARGET ? ['On track', 'good', ''] : R.est >= CLOSE ? ['Close', 'mid', ''] : ['Not yet', 'low', ''];
+  const avail = examAvailable(c);
+  const checks = [
+    [`Finish every lesson (${p.completed.length} of ${c.lessons.length})`, c.lessons.length && p.completed.length === c.lessons.length],
+    [`Practice at least ${CAT_MIN} questions in every ${R.groups.length > 1 ? 'category' : 'section'}`, R.groups.every(g => g.answered >= CAT_MIN)],
+    [`Reach ${TARGET}% in every ${R.groups.length > 1 ? 'category' : 'section'}`, R.groups.every(g => g.answered >= CAT_MIN && g.acc >= TARGET)],
+    ['Take a timed full-length practice exam', R.full.length > 0],
+    [`Score ${TARGET}% or better on a full-length exam`, R.bestFull !== null && R.bestFull >= TARGET],
+    ['Finish a full-length exam inside the time limit', R.full.some(h => !h.timeUp)],
+    ...(weeks ? [[`Complete the study plan (${plan.length} of ${weeks} weeks)`, plan.length >= weeks]] : [])];
+  const live = S.examLive && S.examLive.key === c.slug;
+  return `<section class="sec band" id="exam"><h2>The real exam, and whether you're ready for it</h2>
+    <dl class="facts"><div><dt>Questions</dt><dd>${examQ(E)}${E.sections.some(s => s.optional) ? ' + optional' : ''}</dd></div><div><dt>Time</dt><dd>${fmtMin(examMin(E))}</dd></div>
+      <div><dt>Sections</dt><dd>${E.sections.length}</dd></div><div><dt>Scoring</dt><dd>${esc(E.scale)}</dd></div></dl>
+    ${E.sections.length > 1 ? `<table class="stack"><thead><tr><th>Section</th><th class="num">Questions</th><th class="num">Time</th></tr></thead><tbody>${E.sections.map(s => `<tr><td>${esc(s.name)}</td><td class="num" data-l="Questions">${s.count}</td><td class="num" data-l="Time">${s.minutes} min</td></tr>`).join('')}</tbody></table>` : ''}
+    <p class="small">${esc(E.pass)} ${E.note ? esc(E.note) : ''}</p>
+    <p class="tiny muted">These details come from public summaries of the official test pages as of December 2026. Confirm them with ${esc(c.publisher || 'the test publisher')} before you register.</p>
+    <h3>Timed practice exam</h3>
+    ${avail ? `<p>Same number of questions, same time limit, the same mix of categories${E.sections.length > 1 ? ' and the same sections in order' : ''}. No answers are shown until you submit.</p>
+      <div class="row">${live ? `<a class="btn" href="#practice-${c.slug}">Resume the exam in progress</a>` : `<button class="btn" data-act="startExam" data-k="${c.slug}">Start the full-length exam (${examQ(E)} questions, ${fmtMin(examMin(E))})</button><button class="btn quiet" data-act="startExam" data-k="${c.slug}" data-half="1">Half-length (${Math.round(examQ(E) / 2)} questions, ${fmtMin(examMin(E) / 2)})</button>`}</div>`
+      : `<div class="empty">The full-length timed exam opens once the complete version of this course is built, because it needs at least ${examQ(E)} questions in the right mix. This course has ${nQuestions(c)} right now.</div>`}
+    <h3>Readiness estimate</h3>
+    <div class="ready ${status[1]}"><b>${esc(status[0])}</b>${R.est !== null ? meter(R.est) : ''}<span class="small">${esc(status[2])}</span></div>
+    <table class="stack"><thead><tr><th>${R.groups.length > 1 ? 'Category on the real test' : 'Section'}</th><th class="num">Real-test questions</th><th class="num">You've answered</th><th class="num">Your accuracy</th></tr></thead><tbody>
+    ${R.groups.map(g => `<tr><td>${esc(g.label)}</td><td class="num" data-l="Real-test questions">${g.w}</td><td class="num" data-l="You've answered">${g.answered} of ${g.rows.length}</td><td class="num" data-l="Your accuracy">${g.acc === null ? '–' : g.acc + '%'}</td></tr>`).join('')}</tbody></table>
+    <p class="tiny muted">How this works: your most recent answer to each practice question, weighted by how many questions each category has on the real test. ${E.noPass ? '' : `Testing programs don't publish a fixed percentage needed to pass, and the cut differs by state and test form. For one Praxis test, ETS's recommended cut was about 56% of raw points. This program uses ${TARGET}% as a safe target and ${CLOSE}% as close.`} It is an estimate, not a predicted official score.</p>
+    <h3>Readiness checklist</h3><ul class="checks">${checks.map(([t, ok]) => `<li class="${ok ? 'ok' : ''}"><span aria-hidden="true">${ok ? '✓' : '○'}</span> ${esc(t)}<span class="sr">${ok ? ' (done)' : ' (not yet)'}</span></li>`).join('')}</ul>
+    ${R.exams.length ? `<h3>My practice exams</h3><table class="stack"><thead><tr><th>Date</th><th>Length</th><th class="num">Score</th><th class="num">Time used</th></tr></thead><tbody>${R.exams.slice(0, 8).map(h => `<tr><td>${esc(fmtDate(h.date))}</td><td data-l="Length">${h.half ? 'Half' : 'Full'}</td><td class="num" data-l="Score">${h.score}/${h.total} (${pct(h.score, h.total)}%)</td><td class="num" data-l="Time used">${fmtMin(h.used / 60)}${h.timeUp ? ', ran out' : ''}</td></tr>`).join('')}</tbody></table>` : ''}
+  </section>`;
+}
+
+/* An eight-week plan sized like real test prep, built from the course's own units. */
+function studyPlan(c){
+  const units = c.units || [{title:'All lessons', lessons:c.lessons}], E = EXAMS[c.id];
+  const hrs = ls => Math.max(1, Math.round((ls.reduce((n, l) => n + (l.min || 10), 0) + 150) / 60 * 2) / 2);
+  const rest = units.slice(1), per = Math.ceil(rest.length / 4) || 1, chunks = [];
+  for (let k = 0; k < 4; k++) chunks.push(rest.slice(k * per, (k + 1) * per));
+  let u = 1; const W = [];
+  W.push({t:'Baseline and first unit', tasks:[`Take the half-length timed exam cold, before studying, to see where you stand`, `Unit 1: ${units[0].title}`, 'Do every quick check as you read'], h:hrs(units[0].lessons) + 1.5});
+  chunks.forEach(ch => { if (!ch.length) return; W.push({t:ch.map(x => 'Unit ' + (++u)).join(' and '), tasks:[...ch.map((x, k) => `Unit ${u - ch.length + 1 + k}: ${x.title}`), 'Do every quick check, then 25 practice questions from the bank', 'Write your applied task for at least one lesson each week'], h:hrs(ch.flatMap(x => x.lessons))}); });
+  while (W.length < 5) W.push({t:'Catch-up and spaced review', tasks:['Finish any unit you fell behind on', 'Retry every question you missed so far'], h:3});
+  W.push({t:'Practice every category', tasks:[`Get at least ${CAT_MIN} answers in every category in the readiness table`, 'Retry missed questions until each category is at 70%', 'Build a one-page sheet of the terms and rules you keep forgetting'], h:4});
+  W.push({t:'Full-length timed exam', tasks:[`Take the full-length exam under real conditions: ${examQ(E)} questions in ${fmtMin(examMin(E))}, no notes, no breaks you wouldn't get on test day`, 'Review every miss and write why you missed it', 'Re-read the lessons behind your two weakest categories'], h:Math.round(examMin(E) / 60 + 3)});
+  W.push({t:'Final review and test week', tasks:['Targeted review of the pattern in your misses', 'Take a second full-length or half-length timed exam', 'Confirm your test date, ID and location with the official registration', 'Rest the day before the test'], h:Math.round(examMin(E) / 60 + 2)});
+  return W;
+}
+function planView(c){
+  if (!EXAMS[c.id] || !c.full) return '';
+  const W = studyPlan(c), done = S.plan[c.id] || [], total = W.reduce((n, w) => n + w.h, 0);
+  return `<section class="sec band" id="plan"><h2>Eight-week study plan</h2><p class="muted">About ${Math.round(total)} hours in all, or ${Math.round(total / 8)} to ${Math.ceil(total / 6)} hours a week. With less time, do two weeks per week and keep the full-length exam. Tick a week when you finish it.</p>
+    <ol class="plan">${W.map((w, k) => `<li class="${done.includes(k) ? 'done' : ''}"><label><input type="checkbox" data-act="planWeek" data-c="${c.id}" data-w="${k}" ${done.includes(k) ? 'checked' : ''}> <b>Week ${k + 1}: ${esc(w.t)}</b> <span class="muted small">· about ${w.h} hours</span></label><ul>${w.tasks.map(t => `<li>${esc(t)}</li>`).join('')}</ul></li>`).join('')}</ol></section>`;
+}
