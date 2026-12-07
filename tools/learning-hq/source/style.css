@@ -323,3 +323,50 @@ html.offline .ai-offline{display:block}
 html.offline .aigo{opacity:.5;pointer-events:none}
 .askai{margin:0 0 14px}
 .fb .askai{margin:0}
+
+/* ===== Study coach, professor, counselor, legal (coach.js, professor.js, info.js) ===== */
+.flash{border:2px solid var(--line);border-radius:18px;padding:clamp(18px,4vw,34px);margin:14px 0;background:var(--bg);min-height:9rem;display:grid;gap:14px}
+.flash .front h2{margin:6px 0 0}
+.flash.on{border-color:var(--sage)}
+.flash .back{border-top:1px dashed var(--line);padding-top:14px}
+.flash .back p{margin:0;font-size:1.0625rem}
+.rate .btn b{display:inline-block;min-width:1.2em;opacity:.7}
+.conf{gap:8px;margin:6px 0 10px;align-items:center}
+.conf .chip{min-height:36px;padding:6px 12px}
+.opt.sel{border-color:var(--brand);background:var(--brand-soft)}
+.heat{display:grid;grid-template-rows:repeat(7,1fr);grid-auto-flow:column;gap:3px;width:max-content;max-width:100%;overflow-x:auto;margin:6px 0}
+.heat i{width:0.875rem;height:0.875rem;border-radius:3px;background:var(--clay)}
+.heat i.h1{background:color-mix(in srgb,var(--sage) 35%,var(--clay))}.heat i.h2{background:color-mix(in srgb,var(--sage) 60%,var(--clay))}
+.heat i.h3{background:color-mix(in srgb,var(--sage) 80%,var(--clay))}.heat i.h4{background:var(--sage)}
+.spark{width:min(100%,260px);height:auto;display:block;margin:6px 0}
+.spark polyline{fill:none;stroke:var(--brand);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.spark .tgt{stroke:var(--sage);stroke-dasharray:4 4;stroke-width:1.5}
+.lvl{display:inline-block;padding:2px 10px;border-radius:99px;font-size:0.8125rem;background:var(--clay);color:var(--muted)}
+.lvl.l1{background:var(--bad-soft);color:var(--ink)}.lvl.l2{background:var(--warn-soft);color:var(--ink)}
+.lvl.l3{background:var(--sage-soft);color:var(--sage)}.lvl.l4{background:var(--sage);color:#fff}
+.ans{border-left:4px solid var(--line);padding:4px 0 4px 14px;margin:14px 0}
+.ans.top{border-left-color:var(--brand)}
+.ans p{margin:6px 0}
+.planbox{border-top:1px solid var(--line);padding:14px 0}
+.planbox:first-of-type{border-top:0}
+.planbox h3{margin:0 0 8px}
+.planbox .row{align-items:center}
+.today .checks{margin:6px 0 12px}
+.tools .capgrid{margin-top:10px}
+.legal h2{font-size:1.25rem;margin-top:22px}
+.link.ilink{padding:0;font-weight:inherit}
+.foot a{color:inherit}
+@media print{.flash{break-inside:avoid}}
+
+/* ===== Learning science layer (science.js) ===== */
+.preview summary,.recall h2{cursor:pointer}
+.preview{padding-top:14px;padding-bottom:14px}
+.why{margin:4px 0 4px}.why .chip{min-height:36px;padding:6px 12px}
+.gloss{display:grid;grid-template-columns:minmax(8rem,14rem) 1fr;gap:6px 16px;font-size:0.9375rem;margin:10px 0 18px}
+.gloss dt{font-weight:600}.gloss dd{margin:0}
+.guide h3{margin-top:20px}
+.cert{max-width:760px;margin:0 auto;text-align:center;border:3px double var(--brand);border-radius:18px;padding:clamp(24px,6vw,60px);background:var(--paper)}
+.cert .cname{font:clamp(1.75rem,4vw,2.5rem) var(--serif);margin:10px 0}
+.cert .ctitle{font:clamp(1.25rem,3vw,1.75rem) var(--serif);color:var(--brand);margin:10px 0 18px}
+@media (max-width:600px){.gloss{grid-template-columns:1fr}.gloss dd{margin-bottom:8px}}
+@media print{.guide,.cert{break-inside:auto;box-shadow:none}.guide h3{break-after:avoid}.cert{border-color:#000}}

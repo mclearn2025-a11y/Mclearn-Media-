@@ -1,6 +1,6 @@
 import sys
 sh=open('shell.html').read()
-data=open('proto/courses.js').read()+"\n"+open('data.js').read()+"\n"+open('app.js').read().replace('/*EXAM*/', open('exam.js').read()).replace('/*DEVICE*/', open('device.js').read() + '\n' + open('help.js').read())
+data=open('proto/courses.js').read()+"\n"+open('data.js').read()+"\n"+open('app.js').read().replace('/*EXAM*/', open('exam.js').read()).replace('/*DEVICE*/', '\n'.join(open(f).read() for f in ['device.js','help.js','coach.js','professor.js','info.js','science.js'] if __import__('os').path.exists(f)))
 out=sh.replace('/*CSS*/',open('style.css').read()).replace('/*DATA*/',data)
 open(sys.argv[1],'w').write(out)
 print(len(out))

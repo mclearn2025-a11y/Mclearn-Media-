@@ -352,6 +352,53 @@ html.offline .aigo{opacity:.5;pointer-events:none}
 .askai{margin:0 0 14px}
 .fb .askai{margin:0}
 
+/* ===== Study coach, professor, counselor, legal (coach.js, professor.js, info.js) ===== */
+.flash{border:2px solid var(--line);border-radius:18px;padding:clamp(18px,4vw,34px);margin:14px 0;background:var(--bg);min-height:9rem;display:grid;gap:14px}
+.flash .front h2{margin:6px 0 0}
+.flash.on{border-color:var(--sage)}
+.flash .back{border-top:1px dashed var(--line);padding-top:14px}
+.flash .back p{margin:0;font-size:1.0625rem}
+.rate .btn b{display:inline-block;min-width:1.2em;opacity:.7}
+.conf{gap:8px;margin:6px 0 10px;align-items:center}
+.conf .chip{min-height:36px;padding:6px 12px}
+.opt.sel{border-color:var(--brand);background:var(--brand-soft)}
+.heat{display:grid;grid-template-rows:repeat(7,1fr);grid-auto-flow:column;gap:3px;width:max-content;max-width:100%;overflow-x:auto;margin:6px 0}
+.heat i{width:0.875rem;height:0.875rem;border-radius:3px;background:var(--clay)}
+.heat i.h1{background:color-mix(in srgb,var(--sage) 35%,var(--clay))}.heat i.h2{background:color-mix(in srgb,var(--sage) 60%,var(--clay))}
+.heat i.h3{background:color-mix(in srgb,var(--sage) 80%,var(--clay))}.heat i.h4{background:var(--sage)}
+.spark{width:min(100%,260px);height:auto;display:block;margin:6px 0}
+.spark polyline{fill:none;stroke:var(--brand);stroke-width:3;stroke-linejoin:round;stroke-linecap:round}
+.spark .tgt{stroke:var(--sage);stroke-dasharray:4 4;stroke-width:1.5}
+.lvl{display:inline-block;padding:2px 10px;border-radius:99px;font-size:0.8125rem;background:var(--clay);color:var(--muted)}
+.lvl.l1{background:var(--bad-soft);color:var(--ink)}.lvl.l2{background:var(--warn-soft);color:var(--ink)}
+.lvl.l3{background:var(--sage-soft);color:var(--sage)}.lvl.l4{background:var(--sage);color:#fff}
+.ans{border-left:4px solid var(--line);padding:4px 0 4px 14px;margin:14px 0}
+.ans.top{border-left-color:var(--brand)}
+.ans p{margin:6px 0}
+.planbox{border-top:1px solid var(--line);padding:14px 0}
+.planbox:first-of-type{border-top:0}
+.planbox h3{margin:0 0 8px}
+.planbox .row{align-items:center}
+.today .checks{margin:6px 0 12px}
+.tools .capgrid{margin-top:10px}
+.legal h2{font-size:1.25rem;margin-top:22px}
+.link.ilink{padding:0;font-weight:inherit}
+.foot a{color:inherit}
+@media print{.flash{break-inside:avoid}}
+
+/* ===== Learning science layer (science.js) ===== */
+.preview summary,.recall h2{cursor:pointer}
+.preview{padding-top:14px;padding-bottom:14px}
+.why{margin:4px 0 4px}.why .chip{min-height:36px;padding:6px 12px}
+.gloss{display:grid;grid-template-columns:minmax(8rem,14rem) 1fr;gap:6px 16px;font-size:0.9375rem;margin:10px 0 18px}
+.gloss dt{font-weight:600}.gloss dd{margin:0}
+.guide h3{margin-top:20px}
+.cert{max-width:760px;margin:0 auto;text-align:center;border:3px double var(--brand);border-radius:18px;padding:clamp(24px,6vw,60px);background:var(--paper)}
+.cert .cname{font:clamp(1.75rem,4vw,2.5rem) var(--serif);margin:10px 0}
+.cert .ctitle{font:clamp(1.25rem,3vw,1.75rem) var(--serif);color:var(--brand);margin:10px 0 18px}
+@media (max-width:600px){.gloss{grid-template-columns:1fr}.gloss dd{margin-bottom:8px}}
+@media print{.guide,.cert{break-inside:auto;box-shadow:none}.guide h3{break-after:avoid}.cert{border-color:#000}}
+
 </style>
 </head>
 <body>
@@ -370,7 +417,7 @@ html.offline .aigo{opacity:.5;pointer-events:none}
   </header>
   <main id="main" tabindex="-1"><p>Loading your learning headquarters…</p></main>
   <footer class="foot">© <span id="year"></span> McLearn Media. Learning for knowledge, growth and opportunity.<br>
-  Educational content is for learning and preparation. Exam programs are independent study materials, not affiliated with or endorsed by ETS, Pearson, ACT or College Board. Requirements and standards change; confirm them with the official organization. Completion records are personal, not certifications, licenses or academic credit.</footer>
+  Educational content is for learning and preparation. Exam programs are independent study materials, not affiliated with or endorsed by ETS, Pearson, ACT or College Board. Requirements and standards change; confirm them with the official organization. Completion records are personal, not certifications, licenses or academic credit. No score or pass is guaranteed.<br><a href="#terms">Terms of Use</a> · <a href="#privacy">Privacy</a> · <a href="#request">Request a class</a> · <a href="#help">Help</a></footer>
 </div>
 </div>
 <nav class="tabs" id="tabs" aria-label="Quick navigation"></nav>
@@ -2052,13 +2099,14 @@ function fresh(){
   return {version:2, name:'', since:new Date().toISOString(), progress:{}, completedLessons:[], lessonDates:{}, questionAttempts:0, correctAnswers:0,
     estimatedMinutes:0, goals:[], notes:[], lessonNotes:{}, lastCourse:null, theme:'system', textSize:'device', speechRate:1, voice:'', keepAwake:true, vibrate:true, activity:[], interests:[], path:null,
     practiceHistory:[], qLast:{}, projects:[], lastBackup:null, courseVersion:{}, examHistory:[], plan:{}, examLive:null,
+    srs:{}, examDate:{}, diag:{}, conf:[], errs:{}, requests:[], tdChecked:{}, reviewDays:[], recall:{},
     regionalPlan:{regionType:'us_state', jurisdictionName:'', targetCredential:'', localBenchmark:'', bundledCourses:[], checked:{}}};
 }
 function normalize(p){
   const b = fresh(), o = {...b, ...(p && typeof p === 'object' ? p : {})};
   const arr = k => Array.isArray(o[k]) ? o[k] : b[k], obj = k => (o[k] && typeof o[k] === 'object' && !Array.isArray(o[k])) ? o[k] : b[k];
-  ['completedLessons','goals','notes','activity','interests','practiceHistory','projects','examHistory'].forEach(k => o[k] = arr(k));
-  ['progress','lessonNotes','qLast','lessonDates','courseVersion','plan'].forEach(k => o[k] = obj(k));
+  ['completedLessons','goals','notes','activity','interests','practiceHistory','projects','examHistory','conf','requests','reviewDays'].forEach(k => o[k] = arr(k));
+  ['progress','lessonNotes','qLast','lessonDates','courseVersion','plan','srs','examDate','diag','errs','tdChecked','recall'].forEach(k => o[k] = obj(k));
   const L = o.examLive; o.examLive = L && typeof L === 'object' && L.exam && Array.isArray(L.list) && Array.isArray(L.answers) && Array.isArray(L.exam.secs) ? L : null;
   o.regionalPlan = {...b.regionalPlan, ...obj('regionalPlan')};
   if (!Array.isArray(o.regionalPlan.bundledCourses)) o.regionalPlan.bundledCourses = [];
@@ -2646,14 +2694,16 @@ V.preferences = () => `<h1 tabindex="-1">Settings and backup</h1>
 
 /* ===================== Router ===================== */
 const NAV = [['home','Home'],['explore','Explore'],['academic','Academic & exam prep'],['original','McLearn originals'],['learning','My learning'],['practice','Practice lab'],['pathway','My pathway'],['portfolio','My portfolio'],['preferences','Settings']];
-const TABS = ['home','explore','practice','pathway','portfolio'];
+const TABS = ['home','explore','coach','practice','portfolio'];
+const CV = {};   // course tools reached as #<name>-<course slug>, such as #cards-praxis5358
+const courseRoute = h => { const m = h.match(/^course-(.+)$/) || h.match(/^lesson-(.+)-\d+$/) || h.match(/^practice-(.+)$/); if (m) return m[1]; const t = h.match(/^([a-z]+)-(.+)$/); return t && CV[t[1]] ? t[2] : null; };
 function render(){
   const h = decodeURIComponent(location.hash.slice(1)) || 'home';
   let html, nav = h, title;
   let m;
   if (V[h] && !['course','lesson','practice'].includes(h)) { html = V[h](); }
   else if (h === 'practice') html = V.practiceHome();
-  else if ((m = h.match(/^course-(.+)$/) || h.match(/^lesson-(.+)-\d+$/) || h.match(/^practice-(.+)$/)) && bySlug(m[1]) && FULL[bySlug(m[1]).id] && !bySlug(m[1]).full) {
+  else if ((m = [0, courseRoute(h)]) && m[1] && bySlug(m[1]) && FULL[bySlug(m[1]).id] && !bySlug(m[1]).full) {
     const c = bySlug(m[1]); nav = c.division; title = c.title;
     html = `<div class="band"><h1 tabindex="-1">${esc(c.title)}</h1><p class="muted" role="status">Opening the full course…</p>${meter(40)}</div>`;
     const p = ensureFull(c); if (p) p.then(() => render(), () => { $('#main').innerHTML = `<div class="band"><h1 tabindex="-1">${esc(c.title)}</h1><p class="note">This course could not be loaded. Check your connection and try again.</p><div class="row"><button class="btn" onclick="location.reload()">Try again</button><a class="btn quiet" href="#explore">Back to courses</a></div></div>`; });
@@ -2661,6 +2711,7 @@ function render(){
   else if ((m = h.match(/^course-(.+)$/)) && bySlug(m[1])) { const c = bySlug(m[1]); html = V.course(c); nav = c.division; title = c.title; }
   else if ((m = h.match(/^lesson-(.+)-(\d+)$/)) && bySlug(m[1]) && bySlug(m[1]).lessons[+m[2]]) { const c = bySlug(m[1]); startCourse(c); html = V.lesson(c, +m[2]); nav = c.division; title = c.title; }
   else if ((m = h.match(/^practice-(.+)$/)) && (m[1] === 'mixed' || bySlug(m[1]))) { html = V.practice(m[1]); nav = 'practice'; }
+  else if ((m = h.match(/^([a-z]+)-(.+)$/)) && CV[m[1]] && bySlug(m[2])) { const c = bySlug(m[2]); html = CV[m[1]](c); nav = m[1] === 'professor' ? 'professor' : 'coach'; title = c.title; }
   else { html = V.home(); nav = 'home'; }
   const main = $('#main'); main.innerHTML = html;
   document.querySelectorAll('.nav a,.tabs a').forEach(a => a.getAttribute('href') === '#' + nav ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
@@ -2944,6 +2995,8 @@ function afterRender(){
   }
   syncWake();
   helpAfterRender();
+  if (typeof coachAfterRender === 'function') coachAfterRender();
+  if (typeof scienceAfterRender === 'function') scienceAfterRender();
 }
 if (DEV.speech && speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', () => { if (location.hash === '#preferences' && !document.activeElement.closest('select')) redraw(); });
 addEventListener('pagehide', () => { if (SPK.on) speakStop(); });
@@ -3094,11 +3147,739 @@ function helpAfterRender(){
   }
 }
 
+/* ===================== Study coach: spaced review, flashcards, diagnostic, planner, insights =====================
+   Everything runs on the device. Review items use a Leitner-style schedule: each correct recall moves an item
+   to a longer gap (1, 3, 7, 16, 35, 80 days); a miss sends it back to the start. Item keys:
+   q|course|bank index   l|course|lesson|quiz index   t|course|lesson|term index */
+I.coach = '<path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><circle cx="12" cy="12" r="5"/><path d="M12 9.5V12l1.8 1.2"/>';
+I.review = '<path d="M20 12a8 8 0 1 1-2.3-5.6"/><path d="M20 4v5h-5"/>';
+I.insights = '<path d="M4 19h16"/><path d="M6 15l4-5 3 3 5-7"/>';
+I.cards = '<rect x="3" y="6" width="14" height="12" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v10"/>';
+NAV.push(['coach', 'Study coach'], ['review', 'Daily review'], ['insights', 'Insights']);
+
+const GAPS = [0, 1, 3, 7, 16, 35, 80];           // days to wait in each box
+const REVIEW_MAX = 20;                            // items per review session
+const DAY = 864e5;
+const today0 = () => { const d = new Date(); d.setHours(0, 0, 0, 0); return d.getTime(); };
+const daysUntil = ymd => Math.round((new Date(ymd + 'T00:00').getTime() - today0()) / DAY);
+
+function srsGrade(key, g){ // g: 0 again, 1 hard, 2 good, 3 easy
+  const it = S.srs[key] || {b:0, n:0, l:0};
+  if (g === 0) { it.b = 0; it.l++; } else if (g === 1) it.b = Math.max(1, it.b); else it.b = Math.min(GAPS.length - 1, it.b + (g === 3 ? 2 : 1));
+  it.n++; it.last = Date.now();
+  it.due = g === 0 ? Date.now() : today0() + Math.max(1, Math.round(GAPS[it.b] * (g === 1 ? 0.6 : 1))) * DAY;
+  S.srs[key] = it;
+}
+/* Turn a key into something we can show. Returns null when its course is not loaded yet. */
+function srsItem(key){
+  const [k, cid, a, b] = key.split('|'), c = byId(cid); if (!c || (FULL[cid] && !c.full)) return null;
+  if (k === 'q') { const q = c.questions[+a]; return q ? {key, kind:'q', c, q, src:q.category || 'Question bank'} : null; }
+  const l = c.lessons[+a]; if (!l) return null;
+  if (k === 'l') { const q = l.quiz && l.quiz[+b]; return q ? {key, kind:'q', c, q, src:'Lesson ' + (+a + 1) + ': ' + l.title, li:+a} : null; }
+  if (k === 't') { const t = l.terms && l.terms[+b]; return t ? {key, kind:'t', c, t, src:'Lesson ' + (+a + 1) + ': ' + l.title, li:+a} : null; }
+  return null;
+}
+/* Everything due now: scheduled items whose time has come, plus bank questions answered wrong that are not scheduled yet. */
+function dueKeys(cid){
+  const now = Date.now(), keys = Object.entries(S.srs).filter(([k, v]) => v.due <= now && (!cid || k.split('|')[1] === cid)).sort((a, b) => a[1].due - b[1].due).map(([k]) => k);
+  Object.entries(S.qLast).forEach(([k, v]) => { if (v !== 0) return; const [c, i] = k.split(':'), key = `q|${c}|${i}`; if ((!cid || c === cid) && !S.srs[key]) keys.push(key); });
+  return keys;
+}
+const dueCount = cid => dueKeys(cid).length;
+const srsCourses = () => [...new Set([...Object.keys(S.srs), ...Object.keys(S.qLast).filter(k => S.qLast[k] === 0).map(k => 'q|' + k.split(':')[0])].map(k => k.split('|')[1]))].filter(byId);
+/* Load any complete course that a list of keys needs, then redraw. Returns true while loading. */
+function needCourses(ids){
+  const waits = ids.map(byId).filter(c => c && FULL[c.id] && !c.full).map(c => ensureFull(c)).filter(Boolean);
+  if (!waits.length) return false;
+  Promise.allSettled(waits).then(() => render());
+  return true;
+}
+
+/* ---------- Category groups for a course, from the real exam's categories ---------- */
+function catGroups(c){
+  const E = EXAMS[c.id]; if (!E) return [];
+  const sec = E.sections.find(s => s.cats);
+  const all = c.questions.map((q, i) => ({q, i}));
+  return sec ? sec.cats.map(([label, w, names]) => ({label, w, idx:all.filter(x => inCat(x.q, names)).map(x => x.i)}))
+    : E.sections.filter(s => !s.optional && !/module 2/.test(s.name)).map(s => ({label:s.name.replace(/, module \d/, ''), w:s.count, idx:all.filter(x => inMatch(x.q, s.match)).map(x => x.i)}));
+}
+function catStats(c, g){
+  const a = g.idx.filter(i => S.qLast[c.id + ':' + i] !== undefined), r = a.filter(i => S.qLast[c.id + ':' + i] === 1).length;
+  return {answered:a.length, right:r, acc:a.length ? pct(r, a.length) : null};
+}
+/* Mastery levels, similar to what learners know from mastery-based sites. */
+function mastery(st, total){
+  if (!st.answered) return ['Not started', 0];
+  if (st.answered < Math.min(5, total)) return ['Attempted', 1];
+  if (st.acc >= 85 && st.answered >= Math.min(CAT_MIN, total)) return ['Mastered', 4];
+  if (st.acc >= 70) return ['Proficient', 3];
+  if (st.acc >= 50) return ['Familiar', 2];
+  return ['Attempted', 1];
+}
+const LEVEL_CLS = ['', 'low', 'mid', 'good', 'good'];
+/* Which units teach a category, read from the course's blueprint ("Units 5 and 6"). */
+function unitsFor(c, label){
+  if (!c.blueprint || !c.units) return [];
+  const words = s => lc(s).split(/[^a-z]+/).filter(w => w.length > 3);
+  const lw = words(label); let best = null, bs = 0;
+  c.blueprint.forEach(b => { const s = words(b.category).filter(w => lw.includes(w)).length; if (s > bs) { bs = s; best = b; } });
+  if (!best) return [];
+  return (String(best.units).match(/\d+/g) || []).map(n => +n - 1).filter(n => c.units[n]);
+}
+const firstLessonOfUnit = (c, u) => c.units.slice(0, u).reduce((n, x) => n + x.lessons.length, 0);
+
+/* ---------- Practice hooks: misses go into review; a category-only set ---------- */
+const CONF = {v:null, at:''};
+const _answer = A.answer;
+A.answer = (b, e) => {
+  if (!P || P.picked !== null || P.exam) return _answer(b, e);
+  const it = P.list[P.i], q = byId(it.c).questions[it.qi], key = `q|${it.c}|${it.qi}`, ok = +b.dataset.k === q.answer, sure = CONF.v;
+  if (!ok) srsGrade(key, 0); else if (sure === 'guess') srsGrade(key, 1); else if (S.srs[key]) srsGrade(key, 2);
+  if (sure) { S.conf.unshift({c:it.c, sure:sure === 'sure', ok, d:Date.now()}); S.conf = S.conf.slice(0, 1000); }
+  _answer(b, e);
+};
+const _lessonAnswer = A.lessonAnswer;
+A.lessonAnswer = (b, e) => {
+  const key = b.dataset.key; if (LQ[key] !== undefined) return;
+  const c = byId(b.dataset.c), q = c.lessons[+b.dataset.i].quiz[+b.dataset.k], sk = `l|${c.id}|${b.dataset.i}|${b.dataset.k}`;
+  if (+b.dataset.n !== q.answer) srsGrade(sk, 0); else if (S.srs[sk]) srsGrade(sk, 2);
+  _lessonAnswer(b, e);
+};
+Object.assign(A, {
+  practiceCat(b){ const c = bySlug(b.dataset.c), g = catGroups(c)[+b.dataset.g]; if (!g || !g.idx.length) return;
+    const unseen = shuffle(g.idx.filter(i => S.qLast[c.id + ':' + i] === undefined)), rest = shuffle(g.idx.filter(i => S.qLast[c.id + ':' + i] !== undefined));
+    P = newSession(c.slug, [...unseen, ...rest].slice(0, +b.dataset.n || 15).map(qi => ({c:c.id, qi}))); const h = '#practice-' + c.slug; if (location.hash === h) redraw(); else location.hash = h; },
+  conf(b){ CONF.v = CONF.v === b.dataset.v ? null : b.dataset.v; document.querySelectorAll('.conf [data-v]').forEach(x => x.setAttribute('aria-pressed', String(x.dataset.v === CONF.v))); }
+});
+
+/* ---------- Daily review ---------- */
+let RV = null;
+function newReview(cid){
+  const keys = dueKeys(cid), items = keys.map(srsItem).filter(Boolean);
+  // Interleave: alternate courses and kinds instead of blocking them.
+  const byGroup = {}; items.forEach(x => (byGroup[x.c.id + x.kind] = byGroup[x.c.id + x.kind] || []).push(x));
+  const lists = Object.values(byGroup), out = [];
+  while (out.length < REVIEW_MAX && lists.some(l => l.length)) lists.forEach(l => { if (l.length && out.length < REVIEW_MAX) out.push(l.shift()); });
+  return {cid:cid || null, list:out.map(x => ({...x, order:x.kind === 'q' ? shuffle(x.q.choices.map((_, k) => k)) : null})), i:0, shown:false, picked:null, right:0, again:0, done:!out.length};
+}
+V.review = () => {
+  const ids = srsCourses(); if (needCourses(ids)) return `<div class="band"><h1 tabindex="-1">Daily review</h1><p class="muted" role="status">Gathering your review cards…</p>${meter(40)}</div>`;
+  if (!RV || RV.stale) RV = newReview(RV && RV.cid);
+  const head = `<h1 tabindex="-1">Daily review</h1><p class="muted reading">Short, spaced reviews are one of the best-proven ways to remember for test day. Each item comes back after a longer gap every time you get it right, and sooner when you miss it. Questions you miss anywhere in the app, and flashcards you study, land here.</p>`;
+  if (RV.done) {
+    const n = dueCount(), next = Object.values(S.srs).filter(v => v.due > Date.now()).sort((a, b) => a.due - b.due)[0];
+    return `${head}<div class="band qbox">${RV.list.length ? `<h2>Review done</h2><div class="score">${RV.right}/${RV.list.length}</div><p>${RV.again ? `${RV.again} missed item${RV.again === 1 ? '' : 's'} can be relearned right away.` : 'Everything you reviewed moved to a longer gap.'}</p>` : `<h2>Nothing is due right now</h2>`}
+      <p class="muted">${n ? `${n} more item${n === 1 ? ' is' : 's are'} due.` : next ? `Your next review is due ${esc(new Date(next.due).toLocaleString(undefined, {weekday:'long', hour:'numeric', minute:'2-digit'}))}.` : 'Study flashcards or answer practice questions to fill your review deck.'}</p>
+      <div class="row">${n ? `<button class="btn" data-act="reviewAgain">Review ${Math.min(n, REVIEW_MAX)} more</button>` : ''}<a class="btn quiet" href="#coach">Back to my study coach</a></div></div>
+      ${memoryTable()}`;
+  }
+  const it = RV.list[RV.i];
+  const top = `${head}<div class="band qbox"><div class="row" style="justify-content:space-between"><span class="muted small">Item ${RV.i + 1} of ${RV.list.length} · ${esc(it.c.title)}</span><span class="muted small">${esc(it.src)}</span></div>${meter(pct(RV.i, RV.list.length))}`;
+  if (it.kind === 't') return `${top}<p class="tiny muted" style="margin-top:8px">Say or write the meaning before you turn the card. Trying to recall is what builds memory.</p>
+    <div class="flash ${RV.shown ? 'on' : ''}"><div class="front"><span class="tag">Term</span><h2 class="qtext" tabindex="-1">${esc(it.t.t)}</h2></div>${RV.shown ? `<div class="back"><p>${esc(it.t.d)}</p></div>` : ''}</div>
+    ${RV.shown ? rateRow('rvRate') : `<button class="btn" data-act="rvShow" id="rvshow">Show the answer</button>`}</div>`;
+  const q = it.q, ans = RV.picked !== null;
+  return `${top}<h2 class="qtext" tabindex="-1" style="margin-top:12px">${esc(q.q)}</h2>
+    <div class="opts" role="group" aria-label="Answer choices">${it.order.map((k, n) => { const cls = ans ? (k === q.answer ? 'right' : k === RV.picked ? 'wrong' : '') : ''; return `<button class="opt ${cls}" data-act="rvPick" data-k="${k}" ${ans ? 'disabled' : ''}><span class="k">${'ABCD'[n]}</span><span>${esc(q.choices[k])}</span></button>`; }).join('')}</div>
+    ${ans ? `<div class="fb ${RV.picked === q.answer ? 'good' : 'bad'}" role="status"><b>${RV.picked === q.answer ? 'Correct.' : 'Not quite.'}</b> ${RV.picked === q.answer ? '' : 'The answer is ' + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 12px">${esc(q.explanation)}</p>
+      ${RV.picked === q.answer ? `<div class="row"><button class="btn" data-act="rvNext" data-g="2" id="rvnext">Next</button><button class="btn quiet" data-act="rvNext" data-g="1">I got it, but it was a guess</button><button class="btn quiet" data-act="rvNext" data-g="3">Too easy</button></div>` : `<button class="btn" data-act="rvNext" data-g="0" id="rvnext">Next</button>`}
+      ${it.li !== undefined ? ` <a class="small" href="#lesson-${it.c.slug}-${it.li}">Reread the lesson</a>` : ''}</div>` : ''}</div>`;
+};
+const rateRow = act => `<p class="small muted" style="margin:12px 0 6px">How well did you remember it?</p><div class="row rate" role="group" aria-label="How well did you remember it?">
+  <button class="btn quiet" data-act="${act}" data-g="0"><b>1</b> Didn't know</button><button class="btn quiet" data-act="${act}" data-g="1"><b>2</b> Hard</button><button class="btn" data-act="${act}" data-g="2" id="rategood"><b>3</b> Knew it</button><button class="btn quiet" data-act="${act}" data-g="3"><b>4</b> Easy</button></div>`;
+function rvAdvance(g){
+  const it = RV.list[RV.i]; srsGrade(it.key, g); if (g >= 1) RV.right++; else { RV.again++; }
+  S.questionAttempts += it.kind === 'q' ? 1 : 0; if (it.kind === 'q' && g >= 1) S.correctAnswers++;
+  if (it.kind === 'q' && it.key[0] === 'q') S.qLast[it.c.id + ':' + it.key.split('|')[2]] = g >= 1 ? 1 : 0;
+  RV.i++; RV.shown = false; RV.picked = null;
+  if (RV.i >= RV.list.length) { RV.done = true; S.reviewDays = [...new Set([localDay(), ...(S.reviewDays || [])])].slice(0, 400); log(`Daily review: ${RV.right} of ${RV.list.length} remembered`); }
+  save(); render();
+}
+Object.assign(A, {
+  rvShow(){ RV.shown = true; redraw(); const g = $('#rategood'); if (g) g.focus(); },
+  rvRate(b){ rvAdvance(+b.dataset.g); },
+  rvPick(b){ if (RV.picked !== null) return; RV.picked = +b.dataset.k; redraw(); const n = $('#rvnext'); if (n) n.focus(); },
+  rvNext(b){ rvAdvance(+b.dataset.g); },
+  reviewAgain(){ RV = newReview(RV && RV.cid); render(); },
+  startReview(b){ RV = newReview(b.dataset.c || null); if (location.hash === '#review') render(); else location.hash = 'review'; }
+});
+function memoryTable(){
+  const rows = {}; Object.entries(S.srs).forEach(([k, v]) => { const c = k.split('|')[1]; rows[c] = rows[c] || [0, 0, 0]; rows[c][v.b <= 1 ? 0 : v.b <= 3 ? 1 : 2]++; });
+  const ids = Object.keys(rows).filter(byId); if (!ids.length) return '';
+  return `<section class="sec band"><h2>My memory bank</h2><p class="muted small">Learning: seen recently or missed. Strengthening: remembered across days. Long-term: remembered after a week or more.</p><table class="stack"><thead><tr><th>Course</th><th class="num">Learning</th><th class="num">Strengthening</th><th class="num">Long-term</th><th class="num">Due now</th></tr></thead><tbody>
+    ${ids.map(id => `<tr><td>${esc(byId(id).title)}</td><td class="num" data-l="Learning">${rows[id][0]}</td><td class="num" data-l="Strengthening">${rows[id][1]}</td><td class="num" data-l="Long-term">${rows[id][2]}</td><td class="num" data-l="Due now">${dueCount(id) || '–'}</td></tr>`).join('')}</tbody></table></section>`;
+}
+
+/* ---------- Flashcards (built from each lesson's key terms; older courses use their questions) ---------- */
+const FC = {cid:null, unit:'all', mode:'study', i:0, shown:false, list:[], quiz:null};
+function deck(c, unit){
+  const out = [];
+  c.lessons.forEach((l, li) => { if (unit !== 'all' && l.unit !== unit) return; (l.terms || []).forEach((t, k) => out.push({key:`t|${c.id}|${li}|${k}`, front:t.t, back:t.d, li})); });
+  if (!out.length && unit === 'all') c.questions.forEach((q, i) => out.push({key:`q|${c.id}|${i}`, front:q.q, back:q.choices[q.answer] + '. ' + (q.explanation || ''), li:null}));
+  return out;
+}
+function fcStart(c, unit, mode){
+  const d = deck(c, unit);
+  // New cards and cards due come first; then the rest, so a session is always useful.
+  const pri = x => { const s = S.srs[x.key]; return !s ? 0 : s.due <= Date.now() ? 1 : 2; };
+  Object.assign(FC, {cid:c.id, unit, mode, i:0, shown:false, right:0, list:shuffle(d).sort((a, b) => pri(a) - pri(b)).slice(0, 20), quiz:null, picked:null, all:d});
+  if (mode === 'quiz') FC.list = FC.list.map(x => { const others = shuffle(d.filter(y => y.key !== x.key)).slice(0, 3); const ch = shuffle([x, ...others]); return {...x, choices:ch.map(y => y.back), answer:ch.indexOf(x)}; });
+}
+CV.cards = c => {
+  if (FC.cid !== c.id) fcStart(c, 'all', 'study');
+  const units = c.units ? c.units.map(u => u.title) : [], d = deck(c, 'all'), known = d.filter(x => S.srs[x.key] && S.srs[x.key].b >= 2).length;
+  const head = `<p class="small"><a href="#course-${c.slug}">${esc(c.title)}</a></p><h1 tabindex="-1">Flashcards</h1>
+    <p class="muted reading">${d.length} cards from the key terms in every lesson. ${known} are in your long-term memory bank. Cards you rate go into your daily review on a spaced schedule.</p>
+    <div class="band row" style="padding:14px 18px"><div style="flex:2 1 220px"><label for="fcu">Cards from</label><select id="fcu" data-act="fcUnit">${opt('all', FC.unit, 'Every unit')}${units.map((u, k) => opt(u, FC.unit, 'Unit ' + (k + 1) + ': ' + u)).join('')}</select></div>
+    <div class="row" role="group" aria-label="Mode" style="align-self:end"><button class="chip" data-act="fcMode" data-m="study" aria-pressed="${FC.mode === 'study'}">Flip cards</button><button class="chip" data-act="fcMode" data-m="quiz" aria-pressed="${FC.mode === 'quiz'}">Quiz me</button></div></div>`;
+  if (!FC.list.length) return head + '<div class="empty">No cards here yet.</div>';
+  if (FC.i >= FC.list.length) return `${head}<div class="band qbox"><h2>Set complete</h2><div class="score">${FC.right}/${FC.list.length}</div><p>Cards you found hard will come back first in your daily review.</p><div class="row"><button class="btn" data-act="fcRestart">Another 20 cards</button><a class="btn quiet" href="#review">Go to daily review</a><a class="btn ghost" href="#course-${c.slug}">Back to the course</a></div></div>`;
+  const x = FC.list[FC.i], top = `${head}<div class="band qbox"><div class="row" style="justify-content:space-between"><span class="muted small">Card ${FC.i + 1} of ${FC.list.length}</span>${x.li !== null ? `<a class="small" href="#lesson-${c.slug}-${x.li}">From lesson ${x.li + 1}</a>` : ''}</div>${meter(pct(FC.i, FC.list.length))}`;
+  if (FC.mode === 'quiz') { const ans = FC.picked !== null;
+    return `${top}<h2 class="qtext" tabindex="-1">${esc(x.front)}</h2><p class="muted small">Choose its meaning.</p>
+    <div class="opts">${x.choices.map((t, n) => `<button class="opt ${ans ? (n === x.answer ? 'right' : n === FC.picked ? 'wrong' : '') : ''}" data-act="fcPick" data-n="${n}" ${ans ? 'disabled' : ''}><span class="k">${'ABCD'[n]}</span><span>${esc(t)}</span></button>`).join('')}</div>
+    ${ans ? `<div class="fb ${FC.picked === x.answer ? 'good' : 'bad'}"><b>${FC.picked === x.answer ? 'Correct.' : 'Not quite.'}</b><div class="row" style="margin-top:10px"><button class="btn" data-act="fcNext" id="fcnext">Next card</button></div></div>` : ''}</div>`; }
+  return `${top}<p class="tiny muted" style="margin-top:8px">Recall the meaning out loud or in your head, then turn the card. Keyboard: space turns the card, 1 to 4 rates it.</p>
+    <div class="flash ${FC.shown ? 'on' : ''}"><div class="front"><span class="tag">Term</span><h2 class="qtext" tabindex="-1">${esc(x.front)}</h2></div>${FC.shown ? `<div class="back"><p>${esc(x.back)}</p></div>` : ''}</div>
+    ${FC.shown ? rateRow('fcRate') : `<button class="btn" data-act="fcShow" id="fcshow">Turn the card</button>`}</div>`;
+};
+Object.assign(A, {
+  fcShow(){ FC.shown = true; redraw(); const g = $('#rategood'); if (g) g.focus(); },
+  fcRate(b){ const g = +b.dataset.g; srsGrade(FC.list[FC.i].key, g); if (g >= 2) FC.right++; FC.i++; FC.shown = false; if (FC.i >= FC.list.length) log(`Flashcards: ${FC.right} of ${FC.list.length} known, ${byId(FC.cid).title}`); save(); render(); },
+  fcPick(b){ if (FC.picked !== null) return; FC.picked = +b.dataset.n; const ok = FC.picked === FC.list[FC.i].answer; if (ok) FC.right++; srsGrade(FC.list[FC.i].key, ok ? 2 : 0); S.questionAttempts++; if (ok) S.correctAnswers++; save(); redraw(); const n = $('#fcnext'); if (n) n.focus(); },
+  fcNext(){ FC.i++; FC.picked = null; if (FC.i >= FC.list.length) log(`Flashcard quiz: ${FC.right} of ${FC.list.length}, ${byId(FC.cid).title}`); render(); },
+  fcRestart(){ fcStart(byId(FC.cid), FC.unit, FC.mode); render(); },
+  fcMode(b){ fcStart(byId(FC.cid), FC.unit, b.dataset.m); render(); },
+  fcUnit(t){ fcStart(byId(FC.cid), t.value, FC.mode); render(); }
+});
+
+/* ---------- Diagnostic: a short, untimed check across every category, then a personal starting plan ---------- */
+let DG = null;
+function newDiag(c){
+  const groups = catGroups(c), total = groups.reduce((n, g) => n + g.w, 0), list = [];
+  groups.forEach((g, gi) => { const n = Math.max(2, Math.round(g.w / total * 20)); shuffle(g.idx).slice(0, n).forEach(qi => list.push({qi, g:gi})); });
+  return {cid:c.id, list:shuffle(list).map(x => ({...x, order:shuffle(c.questions[x.qi].choices.map((_, k) => k))})), i:0, ans:[], done:false, groups};
+}
+CV.diagnostic = c => {
+  if (!EXAMS[c.id] || !catGroups(c).some(g => g.idx.length)) return `<div class="band"><h1 tabindex="-1">Diagnostic</h1><p>A diagnostic is available for exam courses once their full question bank is built.</p><a class="btn" href="#course-${c.slug}">Back to the course</a></div>`;
+  const back = `<p class="small"><a href="#course-${c.slug}">${esc(c.title)}</a></p>`;
+  if (!DG || DG.cid !== c.id) {
+    const prev = S.diag[c.id];
+    return `${back}<div class="band reading"><h1 tabindex="-1">Diagnostic: where should you start?</h1>
+      <p>About 20 questions spread across every category of the real test, in proportion to how much each counts. It is untimed and you won't see answers until the end, so it measures what you already know.</p>
+      <p>You'll get a result for each category and a starting plan: which units to study first and which you can move through faster. Taking it before you study is normal, so don't worry about the score.</p>
+      ${prev ? `<p class="ok">You took the diagnostic on ${esc(fmtDate(prev.date))}. Taking it again shows how far you've come.</p>` : ''}
+      <div class="row"><button class="btn" data-act="dgStart" data-c="${c.slug}">Start the diagnostic</button><a class="btn quiet" href="#course-${c.slug}">Not now</a></div></div>`;
+  }
+  if (DG.done) return back + diagResult(c, S.diag[c.id]);
+  const it = DG.list[DG.i], q = c.questions[it.qi], a = DG.ans[DG.i];
+  return `${back}<div class="band qbox"><div class="row" style="justify-content:space-between"><span class="muted small">Diagnostic question ${DG.i + 1} of ${DG.list.length}</span><span class="muted small">${esc(DG.groups[it.g].label)}</span></div>${meter(pct(DG.i, DG.list.length))}
+    <h1 class="qtext" tabindex="-1">${esc(q.q)}</h1><div class="opts">${it.order.map((k, n) => `<button class="opt ${a === k ? 'sel' : ''}" data-act="dgPick" data-k="${k}" aria-pressed="${a === k}"><span class="k">${'ABCD'[n]}</span><span>${esc(q.choices[k])}</span></button>`).join('')}</div>
+    <div class="row" style="margin-top:14px"><button class="btn" data-act="dgNext" ${a === undefined ? 'disabled' : ''}>${DG.i + 1 === DG.list.length ? 'See my results' : 'Next'}</button><button class="btn ghost" data-act="dgSkip">I don't know this yet</button></div></div>`;
+};
+function diagResult(c, R){
+  const rows = R.cats.map(x => ({...x, p:x.t ? pct(x.r, x.t) : 0})).sort((a, b) => a.p - b.p);
+  const units = l => unitsFor(c, l).map(u => `<a href="#lesson-${c.slug}-${firstLessonOfUnit(c, u)}">Unit ${u + 1}</a>`).join(', ');
+  return `<div class="band"><h1 tabindex="-1">Your diagnostic results</h1><div class="score">${R.r}/${R.t}</div><p class="muted">Taken ${esc(fmtDate(R.date))}. A short diagnostic is a starting point, not a prediction.</p>
+    <table class="stack"><thead><tr><th>Category</th><th class="num">Correct</th><th>Where to start</th></tr></thead><tbody>
+    ${rows.map(x => `<tr><td>${esc(x.label)}</td><td class="num" data-l="Correct">${x.r}/${x.t}</td><td data-l="Where to start">${x.p < 50 ? '<b>Study first.</b> ' : x.p < 75 ? 'Study, then practice. ' : 'Move faster; practice to confirm. '}${units(x.label)}</td></tr>`).join('')}</tbody></table>
+    <h2>Your starting plan</h2><ol>${rows.slice(0, 2).map(x => `<li>Start with <b>${esc(x.label)}</b>${units(x.label) ? ' (' + units(x.label) + ')' : ''}. Read the lessons, do every quick check, then practice 15 questions in this category.</li>`).join('')}
+    <li>Set your test date so the coach can spread the rest of the course over the days you have.</li><li>Do your daily review each day. The questions you missed here are already in it.</li></ol>
+    <div class="row"><a class="btn" href="#coach">Set my test date</a><a class="btn quiet" href="#review">Review what I missed</a><a class="btn ghost" href="#course-${c.slug}">Back to the course</a></div></div>`;
+}
+Object.assign(A, {
+  dgStart(b){ DG = newDiag(bySlug(b.dataset.c)); render(); },
+  dgPick(b){ DG.ans[DG.i] = +b.dataset.k; redraw(); },
+  dgSkip(){ DG.ans[DG.i] = -1; A.dgNext(); },
+  dgNext(){ if (DG.ans[DG.i] === undefined) return; DG.i++;
+    if (DG.i >= DG.list.length) { const c = byId(DG.cid), cats = DG.groups.map(g => ({label:g.label, r:0, t:0})); let r = 0;
+      DG.list.forEach((it, n) => { const ok = DG.ans[n] === c.questions[it.qi].answer; cats[it.g].t++; if (ok) { cats[it.g].r++; r++; } S.qLast[c.id + ':' + it.qi] = ok ? 1 : 0; if (!ok) srsGrade(`q|${c.id}|${it.qi}`, 0); });
+      S.questionAttempts += DG.list.length; S.correctAnswers += r;
+      S.diag[c.id] = {date:new Date().toISOString(), r, t:DG.list.length, cats:cats.filter(x => x.t)}; DG.done = true; startCourse(c); log(`Diagnostic: ${c.title}, ${r}/${DG.list.length}`); save(); }
+    render(); }
+});
+
+/* ---------- Test-date planner: spreads what's left over the days until the test ---------- */
+function planFor(c){
+  const ymd = S.examDate[c.id]; if (!ymd) return null;
+  const days = daysUntil(ymd); if (days < 0) return {days, past:true};
+  const left = c.lessons.map((l, i) => i).filter(i => !done(c, i));
+  const reserve = days > 21 ? 7 : days > 10 ? 4 : days > 4 ? 2 : 0, studyDays = Math.max(1, days - reserve), per = Math.ceil(left.length / studyDays);
+  const weak = (() => { const g = catGroups(c).map(g => ({g, s:catStats(c, g)})).filter(x => x.g.idx.length).sort((a, b) => (a.s.acc ?? -1) - (b.s.acc ?? -1)); return g[0] ? g[0].g.label : null; })();
+  const sched = [];
+  for (let k = 0; k <= Math.min(days, 13); k++) {
+    const t = [], ls = left.slice(k * per, (k + 1) * per), d = new Date(today0() + k * DAY);
+    if (k === days) t.push(['Test day. Eat, arrive early, bring your ID, and trust your preparation.', 0]);
+    else if (k === days - 1) t.push(['Light review of your one-page sheet only. Confirm your test time, location and ID. Sleep well.', 30]);
+    else {
+      ls.forEach(i => t.push([`Lesson ${i + 1}: ${c.lessons[i].title}`, c.lessons[i].min, `#lesson-${c.slug}-${i}`]));
+      t.push(['Daily review (spaced flashcards and missed questions)', 15, '#review']);
+      if (EXAMS[c.id] && days >= 10 && k === days - 7) t.push([`Full-length timed practice exam (${fmtMin(examMin(EXAMS[c.id]))}), then review every miss`, examMin(EXAMS[c.id]) + 30, `#course-${c.slug}`]);
+      else if (EXAMS[c.id] && days >= 4 && k === days - 3) t.push(['Half-length timed practice exam, then review every miss', examMin(EXAMS[c.id]) / 2 + 20, `#course-${c.slug}`]);
+      else if (!ls.length || k % 3 === 2) t.push([weak ? `Practice 15 questions in your weakest category: ${weak}` : 'Practice 15 mixed questions', 25, `#course-${c.slug}`]);
+    }
+    sched.push({d, k, t, min:t.reduce((n, x) => n + x[1], 0)});
+  }
+  const avg = Math.round(sched.filter(s => s.k < days - 1).reduce((n, s) => n + s.min, 0) / Math.max(1, sched.filter(s => s.k < days - 1).length));
+  return {days, left:left.length, per, sched, avg, weak};
+}
+function todayTasks(){
+  const out = [], n = dueCount();
+  if (n) out.push([`Daily review: ${n} item${n === 1 ? '' : 's'} due`, Math.min(30, Math.ceil(n * 0.75)), '#review']);
+  courses.filter(c => S.examDate[c.id]).forEach(c => { const p = planFor(c); if (!p || p.past || !p.sched.length) return; p.sched[0].t.filter(x => x[2] !== '#review').forEach(x => out.push([`${c.title}: ${x[0]}`, x[1], x[2]])); });
+  if (!out.length) { const r = recommend(); if (r) out.push([r.label, 20, r.practice ? `#practice-${r.c.slug}` : `#lesson-${r.c.slug}-${r.i}`]); }
+  return out;
+}
+
+/* ---------- Focus timer: a simple study block that logs its own time ---------- */
+const FT = {end:0, min:0, t:null};
+function ftTick(){ const el = document.getElementById('ft'); const left = Math.max(0, Math.round((FT.end - Date.now()) / 1000));
+  if (el) el.textContent = FT.end ? `${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')}` : '';
+  if (FT.end && left <= 0) { S.estimatedMinutes += FT.min; log(`Focus session: ${FT.min} minutes`); save(); toast(`Focus session done. ${FT.min} minutes added to your study time. Take a short break.`); if (S.vibrate && DEV.vibrate) try { navigator.vibrate([200, 100, 200]); } catch (e) {} FT.end = 0; clearInterval(FT.t); if (location.hash === '#coach') redraw(); } }
+Object.assign(A, {
+  ftStart(b){ FT.min = +b.dataset.m; FT.end = Date.now() + FT.min * 6e4; clearInterval(FT.t); FT.t = setInterval(ftTick, 1000); redraw(); toast(`Focus session started: ${FT.min} minutes.`); },
+  ftStop(){ const used = Math.round((Date.now() - (FT.end - FT.min * 6e4)) / 6e4); FT.end = 0; clearInterval(FT.t); if (used > 0) { S.estimatedMinutes += used; log(`Focus session: ${used} minutes`); save(); } redraw(); toast(used > 0 ? `Stopped. ${used} minutes added.` : 'Stopped.'); },
+  setExamDate(t){ const id = t.dataset.c; if (t.value) { S.examDate[id] = t.value; log(`Set test date for ${byId(id).title}: ${t.value}`); } else delete S.examDate[id]; save(); redraw(); }
+});
+
+/* ---------- Study coach page ---------- */
+V.coach = () => {
+  const tasks = todayTasks(), mins = tasks.reduce((n, t) => n + t[1], 0), n = dueCount();
+  const exams = courses.filter(c => c.division === 'academic' && (prog(c.id).started || S.examDate[c.id] || S.regionalPlan.bundledCourses.includes(c.id)));
+  const pending = exams.map(c => c.id); if (needCourses(pending)) return `<div class="band"><h1 tabindex="-1">My study coach</h1><p class="muted" role="status">Building today's plan…</p>${meter(40)}</div>`;
+  return `<h1 tabindex="-1">My study coach</h1><p class="muted reading">Today's plan, spaced review, flashcards and a focus timer in one place. Set a test date and the coach spreads what's left over the days you have.</p>
+  <section class="band"><div class="sech"><div><h2>Today</h2><p>${tasks.length ? `About ${fmtMin(mins)} of study` : 'Nothing scheduled yet'}</p></div>${n ? `<button class="btn" data-act="startReview">Start daily review (${n})</button>` : ''}</div>
+    ${tasks.length ? `<ul class="checks">${tasks.map(t => `<li><span aria-hidden="true">○</span> ${t[2] ? `<a href="${t[2]}">${esc(t[0])}</a>` : esc(t[0])}${t[1] ? ` <small class="muted">· ${fmtMin(t[1])}</small>` : ''}</li>`).join('')}</ul>` : '<p class="muted">Pick a course and set a test date below, or use the <a href="#counselor">course counselor</a> to choose one.</p>'}</section>
+  <section class="sec two"><div class="band"><h2>Focus timer</h2><p class="muted small">Study in short, focused blocks with breaks. When the timer ends, the time is added to your study record.</p>
+    ${FT.end ? `<div class="score" id="ft" role="timer" aria-live="off"></div><button class="btn quiet" data-act="ftStop">Stop and log time</button>` : `<div class="row">${[25, 45, 60].map(m => `<button class="btn ${m === 25 ? '' : 'quiet'}" data-act="ftStart" data-m="${m}">${m} minutes</button>`).join('')}</div>`}</div>
+    <div class="band"><h2>Memory</h2><p>${n ? `<b>${n}</b> item${n === 1 ? ' is' : 's are'} due for review.` : 'Nothing is due right now.'} ${Object.keys(S.srs).length} item${Object.keys(S.srs).length === 1 ? '' : 's'} in your memory bank.</p><p class="muted small">You have reviewed on ${(S.reviewDays || []).length} day${(S.reviewDays || []).length === 1 ? '' : 's'}. A few minutes every day beats one long session.</p><a class="btn quiet" href="#review">Open daily review</a></div></section>
+  <section class="sec band"><h2>Test dates and plans</h2>${exams.length ? exams.map(c => { const p = c.full || !FULL[c.id] ? planFor(c) : null; return `<div class="planbox"><h3><a href="#course-${c.slug}">${esc(c.title)}</a></h3>
+    <div class="row"><label for="ed-${c.id}" style="margin:0">My test date</label><input id="ed-${c.id}" type="date" data-act="setExamDate" data-c="${c.id}" value="${esc(S.examDate[c.id] || '')}" min="${localDay()}" style="max-width:200px">
+    ${EXAMS[c.id] ? `<a class="btn sm quiet" href="#diagnostic-${c.slug}">${S.diag[c.id] ? 'Retake' : 'Take'} the diagnostic</a>` : ''}<a class="btn sm quiet" href="#cards-${c.slug}">Flashcards</a><a class="btn sm quiet" href="#professor-${c.slug}">Ask the professor</a></div>
+    ${!p ? '' : p.past ? '<p class="note small">That date has passed. Set your next test date, or clear it.</p>' : `<p class="small">${p.days} day${p.days === 1 ? '' : 's'} to go · ${p.left} lesson${p.left === 1 ? '' : 's'} left${p.left ? ` · about ${p.per} a day` : ''} · about <b>${fmtMin(p.avg)}</b> a day.${p.avg > 150 ? ' <span class="tag warn">That is a heavy load. Consider a later test date if you can.</span>' : ''}</p>
+    <details><summary>Next ${p.sched.length} days</summary><ol class="plan">${p.sched.map(s => `<li><b>${esc(s.d.toLocaleDateString(undefined, {weekday:'short', month:'short', day:'numeric'}))}</b>${s.min ? ` <span class="muted small">· ${fmtMin(s.min)}</span>` : ''}<ul>${s.t.map(x => `<li>${x[2] ? `<a href="${x[2]}">${esc(x[0])}</a>` : esc(x[0])}</li>`).join('')}</ul></li>`).join('')}</ol></details>`}</div>`; }).join('')
+    : '<div class="empty">Start an exam course, or add one to your plan with the <a href="#counselor">course counselor</a>, to set a test date.</div>'}</section>
+  ${memoryTable()}`;
+};
+
+/* ---------- Insights ---------- */
+const spark = vals => { if (vals.length < 2) return ''; const w = 220, h = 60, mx = 100, pts = vals.map((v, i) => `${Math.round(i / (vals.length - 1) * w)},${Math.round(h - v / mx * h)}`).join(' ');
+  return `<svg class="spark" viewBox="-4 -4 ${w + 8} ${h + 8}" role="img" aria-label="Scores over time: ${vals.join('%, ')}%"><line x1="0" x2="${w}" y1="${h - TARGET / 100 * h}" y2="${h - TARGET / 100 * h}" class="tgt"/><polyline points="${pts}"/></svg>`; };
+function heatmap(){
+  const days = {}; S.activity.forEach(a => { const d = localDay(a.date); days[d] = (days[d] || 0) + 1; }); Object.values(S.lessonDates).forEach(x => { const d = localDay(x); days[d] = (days[d] || 0) + 1; });
+  const start = new Date(today0() - 83 * DAY); start.setDate(start.getDate() - start.getDay());
+  const cells = []; for (let t = start.getTime(); t <= today0(); t += DAY) { const d = localDay(new Date(t)), n = days[d] || 0; cells.push(`<i class="h${n ? Math.min(4, Math.ceil(n / 2)) : 0}" title="${esc(d)}: ${n} action${n === 1 ? '' : 's'}"></i>`); }
+  const active = Object.keys(days).filter(d => d >= localDay(start)).length;
+  return `<div class="heat" role="img" aria-label="Study activity over the last 12 weeks: active on ${active} days">${cells.join('')}</div><p class="muted small">Active on ${active} of the last 84 days. Darker squares mean more study actions.</p>`;
+}
+V.insights = () => {
+  const list = courses.filter(c => EXAMS[c.id] && (prog(c.id).started || S.diag[c.id]));
+  if (needCourses(list.map(c => c.id))) return `<div class="band"><h1 tabindex="-1">Insights</h1><p class="muted" role="status">Crunching your results…</p>${meter(40)}</div>`;
+  return `<h1 tabindex="-1">Insights</h1><p class="muted reading">What your practice says about what you know. Categories use your most recent answer to each question, so retrying a miss counts.</p>
+  <section class="band"><h2>Study rhythm</h2>${heatmap()}<div class="stats"><div class="stat"><span>Day streak</span><b>${streak()}</b><small>days in a row</small></div><div class="stat"><span>Memory bank</span><b>${Object.keys(S.srs).length}</b><small>${Object.values(S.srs).filter(v => v.b >= 4).length} long-term</small></div><div class="stat"><span>Accuracy</span><b>${S.questionAttempts ? accuracy() + '%' : '–'}</b><small>${S.questionAttempts} answers</small></div><div class="stat"><span>Study time</span><b>${fmtMin(totalMin())}</b><small>estimated</small></div></div></section>
+  ${list.length ? list.map(c => { const gs = catGroups(c).filter(g => g.idx.length), ex = S.examHistory.filter(h => h.course === c.id).slice().reverse();
+    return `<section class="sec band"><div class="sech"><div><h2>${esc(c.title)}</h2><p>Mastery by category on the real test</p></div><a class="link" href="#course-${c.slug}">Open course</a></div>
+    <table class="stack"><thead><tr><th>Category</th><th class="num">Answered</th><th class="num">Accuracy</th><th>Level</th><th></th></tr></thead><tbody>
+    ${gs.map(g => { const s = catStats(c, g), m = mastery(s, g.idx.length), gi = catGroups(c).indexOf(g); return `<tr><td>${esc(g.label)}</td><td class="num" data-l="Answered">${s.answered} of ${g.idx.length}</td><td class="num" data-l="Accuracy">${s.acc === null ? '–' : s.acc + '%'}</td><td data-l="Level"><span class="lvl l${m[1]}">${m[0]}</span></td><td class="num" data-l=""><button class="btn sm quiet" data-act="practiceCat" data-c="${c.slug}" data-g="${gi}">Practice 15</button></td></tr>`; }).join('')}</tbody></table>
+    ${ex.length ? `<h3>Timed exam scores</h3>${spark(ex.map(h => pct(h.score, h.total)))}<p class="muted small">${ex.length} exam${ex.length === 1 ? '' : 's'}. The line across is the ${TARGET}% target.</p>` : '<p class="muted small">Take a timed practice exam to see your score trend.</p>'}</section>`; }).join('')
+  : '<div class="empty">Start an exam course or take a diagnostic to see your category mastery.</div>'}`;
+};
+
+/* ---------- Put the new tools on existing screens ---------- */
+const _home = V.home;
+V.home = () => { const html = _home(), t = todayTasks(), n = dueCount();
+  if (!S.activity.length) return html;
+  const band = `<section class="band today"><div class="sech"><div><h2>Today's study</h2><p>${t.length ? `About ${fmtMin(t.reduce((a, x) => a + x[1], 0))}` : 'Your coach is ready'}</p></div><a class="link" href="#coach">Study coach</a></div>
+    <ul class="checks">${t.slice(0, 4).map(x => `<li><span aria-hidden="true">○</span> ${x[2] ? `<a href="${x[2]}">${esc(x[0])}</a>` : esc(x[0])}</li>`).join('')}</ul>${n ? `<button class="btn sm" data-act="startReview">Review ${Math.min(n, REVIEW_MAX)} now</button>` : ''}</section>`;
+  return html.replace('<div class="stats">', band + '<div class="stats">'); };
+const _course = V.course;
+V.course = c => { const html = _course(c), ex = !!EXAMS[c.id] && c.full, gs = ex ? catGroups(c).filter(g => g.idx.length) : [];
+  const tools = `<section class="band tools"><h2>Study tools for this course</h2><div class="capgrid">
+    <a class="cap" href="#professor-${c.slug}"><b>Virtual professor</b><span>Ask a question; get the lesson passage that answers it</span></a>
+    <a class="cap" href="#cards-${c.slug}"><b>Flashcards</b><span>${deck(c, 'all').length} cards with spaced review</span></a>
+    ${ex ? `<a class="cap" href="#diagnostic-${c.slug}"><b>Diagnostic</b><span>${S.diag[c.id] ? 'Last: ' + S.diag[c.id].r + '/' + S.diag[c.id].t : 'Find where to start'}</span></a>` : ''}
+    <a class="cap" href="#coach"><b>Test date plan</b><span>${S.examDate[c.id] ? daysUntil(S.examDate[c.id]) + ' days to go' : 'Set your test date'}</span></a>
+    ${dueCount(c.id) ? `<button class="cap" data-act="startReview" data-c="${c.id}"><b>Review</b><span>${dueCount(c.id)} due now</span></button>` : ''}</div>
+    ${gs.length ? `<h3>Practice one category</h3><div class="row">${gs.map(g => `<button class="btn sm quiet" data-act="practiceCat" data-c="${c.slug}" data-g="${catGroups(c).indexOf(g)}">${esc(g.label)}</button>`).join('')}</div>` : ''}</section>`;
+  return html.replace('<div class="capgrid">', tools + '<div class="capgrid">'); };
+
+/* Confidence before answering a practice question (not in timed exams). */
+function coachAfterRender(){
+  const qt = document.querySelector('#main .qbox .qtext'), opts = document.querySelector('#main .qbox .opts');
+  if (P && !P.exam && !P.done && /^#practice-/.test(location.hash) && qt && opts && P.picked === null && !document.querySelector('.conf')) {
+    const at = P.key + ':' + P.i + ':' + P.list.length; if (CONF.at !== at) { CONF.at = at; CONF.v = null; }
+    opts.insertAdjacentHTML('beforebegin', `<div class="conf row noprint" role="group" aria-label="Before you answer, how sure are you?"><span class="small muted">Before you answer:</span><button class="chip" data-act="conf" data-v="sure" aria-pressed="${CONF.v === 'sure'}">I know this</button><button class="chip" data-act="conf" data-v="guess" aria-pressed="${CONF.v === 'guess'}">I'd be guessing</button></div>`);
+  }
+  if (location.hash === '#coach' && FT.end) ftTick();
+}
+document.addEventListener('keydown', e => {
+  if (/INPUT|TEXTAREA|SELECT/.test(e.target.tagName) || e.altKey || e.ctrlKey || e.metaKey) return;
+  const h = location.hash;
+  if (/^#(cards-|review$)/.test(h)) {
+    const show = $('#fcshow') || $('#rvshow');
+    if (e.key === ' ' && show) { e.preventDefault(); show.click(); return; }
+    const r = document.querySelectorAll('.rate .btn'); if (/^[1-4]$/.test(e.key) && r.length) { e.preventDefault(); r[+e.key - 1].click(); return; }
+    const n = 'abcd'.indexOf(e.key.toLowerCase()), o = document.querySelectorAll('#main .opt'); if (n >= 0 && o[n] && !o[n].disabled) o[n].click();
+  }
+  if (/^#diagnostic-/.test(h) && DG && !DG.done) { const n = 'abcd'.indexOf(e.key.toLowerCase()), o = document.querySelectorAll('#main .opt'); if (n >= 0 && o[n]) o[n].click(); if (e.key === 'Enter' && !/BUTTON|A/.test(e.target.tagName)) { const b = document.querySelector('[data-act=dgNext]'); if (b && !b.disabled) b.click(); } }
+});
+document.addEventListener('change', e => { if (e.target.dataset.act === 'setExamDate') A.setExamDate(e.target); });
+
+/* ===================== Virtual professor and course counselor =====================
+   The professor answers from the course's own lessons, examples, key terms and explanations, so it works
+   offline and never makes things up. When a question is outside the course, it offers the free Ask AI hand-off.
+   The counselor matches a goal and a state to courses, and links to the official places to confirm requirements. */
+I.professor = '<path d="M3 8l9-4 9 4-9 4z"/><path d="M7 10v5c2.5 2 7.5 2 10 0v-5"/><path d="M21 8v6"/>';
+I.counselor = '<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/>';
+NAV.push(['counselor', 'Course counselor'], ['professor', 'Virtual professor']);
+
+const STOP = new Set('a an and are as at be been but by can do does for from has have how i if in into is it its me my of on or our should so than that the their them then there these they this to was what when where which who why will with would you your about also more most other such not no only same very just'.split(' '));
+const stem = w => w.length > 5 && w.endsWith('ies') ? w.slice(0, -3) + 'y' : w.length > 5 && w.endsWith('ing') ? w.slice(0, -3) : w.length > 4 && w.endsWith('ed') ? w.slice(0, -2) : w.length > 4 && w.endsWith('es') ? w.slice(0, -2) : w.length > 3 && w.endsWith('s') && !w.endsWith('ss') ? w.slice(0, -1) : w;
+const toks = t => lc(t).replace(/[^a-z0-9\s-]/g, ' ').split(/[\s-]+/).filter(w => w.length > 1 && !STOP.has(w)).map(stem);
+const firstSentence = p => (String(p).match(/^[\s\S]*?[.!?](?=\s|$)/) || [p])[0].trim();
+/* "Lesson in 60 seconds": the opening sentence of each paragraph, which is where these lessons put the main idea. */
+const keyIdeas = (l, n) => String(l.content || '').split(/\n\s*\n/).map(p => p.trim()).filter(p => p.length > 60).map(firstSentence).slice(0, n || 6);
+
+const PIDX = {};
+function profIndex(c){
+  if (PIDX[c.id] && PIDX[c.id].n === c.lessons.length + c.questions.length) return PIDX[c.id];
+  const docs = [];
+  c.lessons.forEach((l, li) => {
+    String(l.content || '').split(/\n\s*\n/).forEach(p => p.trim() && docs.push({kind:'Lesson', li, text:p.trim(), title:l.title}));
+    if (l.example) docs.push({kind:'Worked example', li, text:String(l.example).replace(/\n\s*\n/g, ' '), title:l.title});
+    (l.terms || []).forEach(t => docs.push({kind:'Key term', li, text:`${t.t}: ${t.d}`, title:l.title, boost:1.4}));
+  });
+  c.questions.forEach((q, qi) => q.explanation && docs.push({kind:'Practice explanation', qi, text:`${q.q} Answer: ${q.choices[q.answer]}. ${q.explanation}`, title:q.category || 'Question bank', boost:0.8}));
+  const df = {}; docs.forEach(d => { d.tt = new Set(toks(d.kind === 'Key term' ? d.text.split(':')[0] : d.title)); d.tk = toks(d.title + ' ' + d.text); d.tf = {}; d.tk.forEach(w => d.tf[w] = (d.tf[w] || 0) + 1); Object.keys(d.tf).forEach(w => df[w] = (df[w] || 0) + 1); });
+  const avg = docs.reduce((n, d) => n + d.tk.length, 0) / Math.max(1, docs.length);
+  return PIDX[c.id] = {docs, df, avg, N:docs.length, n:c.lessons.length + c.questions.length};
+}
+function profSearch(c, query, k){
+  const X = profIndex(c), qt = [...new Set(toks(query))]; if (!qt.length) return [];
+  const scored = X.docs.map(d => { let s = 0, hit = 0;
+    qt.forEach(w => { const f = d.tf[w]; if (!f) return; hit++; const idf = Math.log(1 + (X.N - X.df[w] + 0.5) / (X.df[w] + 0.5)); s += idf * f * 2.2 / (f + 1.2 * (0.25 + 0.75 * d.tk.length / X.avg)); });
+    const th = qt.filter(w => d.tt.has(w)).length; return {d, s:s * (d.boost || 1) * (0.5 + hit / qt.length) * (1 + th / qt.length)}; }).filter(x => x.s > 0).sort((a, b) => b.s - a.s);
+  const out = [], seen = new Set();
+  for (const x of scored) { const key = x.d.kind + (x.d.li ?? 'q' + x.d.qi) + x.d.text.slice(0, 40); if (seen.has(key)) continue; seen.add(key); out.push(x); if (out.length >= (k || 4)) break; }
+  return out;
+}
+
+const PROF = {cid:null, q:'', res:null};
+CV.professor = c => {
+  if (PROF.cid !== c.id) Object.assign(PROF, {cid:c.id, q:'', res:null});
+  const R = PROF.res, strong = R && R.length && R[0].s > 4;
+  const gs = EXAMS[c.id] && c.full ? catGroups(c).filter(g => g.idx.length).map(g => ({g, s:catStats(c, g)})) : [];
+  const weak = gs.filter(x => x.s.answered >= 5).sort((a, b) => a.s.acc - b.s.acc)[0];
+  const n = nextLesson(c);
+  const advice = [
+    n === null ? 'You have finished every lesson. Now your job is retrieval: daily review, category practice and timed exams.' : `Your next lesson is <a href="#lesson-${c.slug}-${n}">Lesson ${n + 1}: ${esc(c.lessons[n].title)}</a>. Read it once for the big picture, then do the quick check before you reread.`,
+    weak ? `Your weakest category right now is <b>${esc(weak.g.label)}</b> at ${weak.s.acc}%. ${unitsFor(c, weak.g.label).length ? 'It is taught in ' + unitsFor(c, weak.g.label).map(u => `<a href="#lesson-${c.slug}-${firstLessonOfUnit(c, u)}">Unit ${u + 1}</a>`).join(' and ') + '. ' : ''}Reread those lessons, then <button class="link ilink" data-act="practiceCat" data-c="${c.slug}" data-g="${catGroups(c).indexOf(weak.g)}">practice 15 questions in it</button>.`
+      : gs.length ? `Once you have answered at least 5 questions in a category, I'll tell you which one needs the most work. ${S.diag[c.id] ? '' : `The <a href="#diagnostic-${c.slug}">diagnostic</a> is the fastest way to find out.`}` : '',
+    dueCount(c.id) ? `You have ${dueCount(c.id)} review item${dueCount(c.id) === 1 ? '' : 's'} due in this course. <button class="link ilink" data-act="startReview" data-c="${c.id}">Review them now</button>. Spaced review is how today's learning lasts until test day.` : ''
+  ].filter(Boolean);
+  return `<p class="small"><a href="#course-${c.slug}">${esc(c.title)}</a></p><h1 tabindex="-1">Virtual professor</h1>
+  <p class="muted reading">Ask anything about this course. The professor answers from the course's own lessons, worked examples, key terms and practice explanations, and shows you where to read more. It works offline. For questions the course doesn't cover, you can hand the question to a free AI assistant when you're online.</p>
+  <section class="band"><h2>Office hours: my advice for you</h2><ul class="list">${advice.map(a => `<li>${a}</li>`).join('')}</ul></section>
+  <section class="band" id="ask"><h2>Ask the professor</h2><form data-form="prof" class="row"><label class="sr" for="pq">Your question</label><input id="pq" name="q" maxlength="300" value="${esc(PROF.q)}" placeholder="For example: what is the difference between acceleration and enrichment?" style="flex:3 1 260px" enterkeyhint="search"><button class="btn">Ask</button></form>
+  <div class="chips" style="margin-top:10px">${c.lessons.flatMap(l => (l.terms || []).slice(0, 1).map(t => t.t)).slice(0, 6).map(t => `<button class="chip" data-act="profAsk" data-q="What is ${esc(t)}?">What is ${esc(t)}?</button>`).join('')}</div>
+  <div id="profans" aria-live="polite">${R ? (R.length ? `${strong ? '' : '<p class="note small">I found only loosely related material in this course. If it doesn\'t answer you, try other words or use Ask AI below.</p>'}
+    <div class="row noprint" style="margin:12px 0">${DEV.speech ? `<button class="btn sm quiet" data-act="profListen">${PLAY}Listen to the answer</button>` : ''}</div>
+    ${R.map((x, k) => `<article class="ans ${k ? '' : 'top'}"><span class="tag ${x.d.kind === 'Key term' ? 'acad' : ''}">${esc(x.d.kind)}</span>${paras(x.d.text)}<p class="small muted">${x.d.li !== undefined ? `From <a href="#lesson-${c.slug}-${x.d.li}">Lesson ${x.d.li + 1}: ${esc(x.d.title)}</a>` : `From the question bank (${esc(x.d.title)})`}</p></article>`).join('')}
+    ${(() => { const qs = R.filter(x => x.d.qi !== undefined).map(x => x.d.qi), more = profSearch(c, PROF.q, 12).filter(x => x.d.qi !== undefined).map(x => x.d.qi); const ids = [...new Set([...qs, ...more])].slice(0, 5);
+      return ids.length ? `<p><button class="btn sm" data-act="profPractice" data-c="${c.slug}" data-ids="${ids.join(',')}">Practice ${ids.length} related question${ids.length === 1 ? '' : 's'}</button></p>` : ''; })()}`
+    : `<p class="note">This course doesn't cover that directly. Try different words, browse the review below, or ask an AI assistant.</p>`) : ''}
+  ${R ? `<details style="margin-top:12px"><summary>Ask AI for a different explanation</summary>${aiPanel(`I am studying ${c.title}. ${PROF.q} Please explain simply with an example.`, 'pai')}</details>` : ''}</div></section>
+  <section class="sec band"><h2>Lecture review: every lesson in 60 seconds</h2><p class="muted small">The main idea of each paragraph, the key terms and the objective. Use it to preview a lesson before reading, or to review after. Try to recall each lesson's ideas before you open it.</p>
+  ${(c.units || [{title:'Lessons', lessons:c.lessons}]).map((u, ui) => { const base = c.units ? firstLessonOfUnit(c, ui) : 0; return `<h3>${c.units ? 'Unit ' + (ui + 1) + ': ' : ''}${esc(u.title)}</h3>${u.lessons.map((l, k) => { const i = base + k, ideas = keyIdeas(l); return `<details><summary>Lesson ${i + 1}: ${esc(l.title)}${done(c, i) ? ' ✓' : ''}</summary>
+    <p class="small" style="margin-top:10px"><b>Objective:</b> ${esc(l.objective)}</p>${ideas.length ? `<ul>${ideas.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : paras(l.content)}
+    ${l.terms && l.terms.length ? `<p class="small"><b>Key terms:</b> ${l.terms.map(t => esc(t.t)).join(' · ')}</p>` : ''}<a class="btn sm quiet" href="#lesson-${c.slug}-${i}">Open the full lesson</a></details>`; }).join('')}`; }).join('')}</section>`;
+};
+V.professor = () => `<h1 tabindex="-1">Virtual professor</h1><p class="muted reading">Pick a course. The professor answers your questions from that course's lessons, gives you personal study advice, and walks you through every lesson in 60 seconds.</p>
+  <div class="grid">${courses.slice().sort((a, b) => !!FULL[b.id] - !!FULL[a.id]).map(c => `<article class="card"><div>${divTag(c)}</div><h3>${esc(c.title)}</h3><p>${FULL[c.id] ? 'Complete course' : 'Starter course'} · ${nLessons(c)} lessons</p><a class="btn quiet" href="#professor-${c.slug}">Ask the professor</a></article>`).join('')}</div>`;
+Object.assign(A, {
+  profAsk(b){ PROF.q = b.dataset.q; PROF.res = profSearch(byId(PROF.cid), PROF.q); log(`Asked the professor: ${PROF.q.slice(0, 80)}`); redraw(); const a = $('#profans'); if (a) a.scrollIntoView({block:'start'}); },
+  profListen(){ if (SPK.on) { speakStop(); return; } speakStart(() => [...document.querySelectorAll('#profans .ans p:not(.small)')]); },
+  profPractice(b){ const c = bySlug(b.dataset.c); P = newSession(c.slug, b.dataset.ids.split(',').map(qi => ({c:c.id, qi:+qi}))); location.hash = 'practice-' + c.slug; }
+});
+document.addEventListener('submit', e => { if (e.target.dataset.form !== 'prof') return; const q = String(new FormData(e.target).get('q') || '').trim(); if (!q) { toast('Type a question first.'); return; }
+  A.profAsk({dataset:{q}}); });
+
+/* ---------- Course counselor ---------- */
+const GOALS = [
+  {id:'teach', label:'Earn my first teaching license', courses:['praxis5752', 'praxis_plt', 'for890'], exam:true,
+    why:'Most states that use Praxis ask new teachers for a basic skills test (or an approved alternative, such as qualifying ACT or SAT scores), a content test for the subject and grade you will teach, and often a teaching-principles test. Elementary and reading licenses often add a reading test such as Foundations of Reading.'},
+  {id:'gifted', label:'Add a gifted education endorsement', courses:['praxis5358'], exam:true, why:'Praxis 5358 is the test many Praxis states use for a gifted and talented endorsement. Some states require coursework or experience instead of, or as well as, a test.'},
+  {id:'esol', label:'Teach English learners (ESOL or ESL)', courses:['praxis5362'], exam:true, why:'Praxis 5362 is used by many states for an ESOL or ESL endorsement or license.'},
+  {id:'sped', label:'Teach special education', courses:['praxis5355'], exam:true, why:'Praxis 5355 covers foundational special education knowledge. Many states also require a separate test for the specific special education area or a reading test.'},
+  {id:'lead', label:'Become a principal or school administrator', courses:['praxis5412', 'leadership'], exam:true, why:'Praxis 5412 is used by many states for school leader or administrator licensure, usually alongside a master\'s degree and years of teaching experience.'},
+  {id:'college', label:'Get into college (ACT or SAT)', courses:['sat', 'act', 'publishing'], exam:false, why:'Most colleges accept either the SAT or the ACT, and many are test-optional. Check the admissions page of each college on your list for what it requires and the score range it admits.'},
+  {id:'business', label:'Start or grow a creative business', courses:['entrepreneurship', 'music', 'filmmaking', 'ai'], exam:false, why:'These McLearn originals are project-based: you finish with a plan and real work in your portfolio.'},
+  {id:'write', label:'Write and publish', courses:['publishing', 'ai'], exam:false, why:'Start with storytelling and publishing, then use AI tools to speed up research and editing, carefully.'},
+  {id:'career', label:'Grow at work (leadership, AI, communication)', courses:['leadership', 'ai', 'entrepreneurship'], exam:false, why:'Practical skills you can apply this week, each ending with an applied project.'}
+];
+const STATES = ['Alabama','Alaska','Arizona','Arkansas','California','Colorado','Connecticut','Delaware','District of Columbia','Florida','Georgia','Hawaii','Idaho','Illinois','Indiana','Iowa','Kansas','Kentucky','Louisiana','Maine','Maryland','Massachusetts','Michigan','Minnesota','Mississippi','Missouri','Montana','Nebraska','Nevada','New Hampshire','New Jersey','New Mexico','New York','North Carolina','North Dakota','Ohio','Oklahoma','Oregon','Pennsylvania','Rhode Island','South Carolina','South Dakota','Tennessee','Texas','Utah','Vermont','Virginia','Washington','West Virginia','Wisconsin','Wyoming','Guam','Puerto Rico','U.S. Virgin Islands'];
+/* States widely known to run their own educator test programs for most licenses. Others may too: always confirm. */
+const OWN_TESTS = {Arizona:'the AEPA/NES tests', California:'CBEST, CSET and RICA', Florida:'the FTCE tests', Georgia:'the GACE tests', Illinois:'the ILTS tests', Massachusetts:'the MTEL tests', Michigan:'the MTTC tests', 'New York':'the NYSTCE tests', Oklahoma:'the OSAT, OGET and OPTE tests', Texas:'the TExES tests', Washington:'the WEST tests'};
+const OFFICIAL = {
+  ets:['ETS: find your state\'s Praxis requirements', 'https://praxis.ets.org/state-requirements.html'],
+  scores:['ETS: compare Praxis passing scores by state', 'https://praxis.ets.org/scores'],
+  act:['ACT: official test information', 'https://www.act.org/'],
+  sat:['College Board: official SAT information', 'https://satsuite.collegeboard.org/sat']
+};
+const CS = {goal:'', state:'', date:'', hours:6};
+function courseHours(c){ return Math.round(((c.readMin || 0) + nQuestions(c) * Q_MIN + (EXAMS[c.id] ? examMin(EXAMS[c.id]) * 2 : 0) + (FULL[c.id] ? FULL[c.id].lessons * 25 : 0)) / 60); }
+V.counselor = () => {
+  const g = GOALS.find(x => x.id === CS.goal), list = g ? g.courses.map(byId).filter(Boolean) : [];
+  const hrs = list.reduce((n, c) => n + courseHours(c), 0), weeks = CS.date ? Math.max(0, Math.round(daysUntil(CS.date) / 7)) : null, need = weeks ? Math.ceil(hrs / Math.max(1, weeks)) : null;
+  const own = OWN_TESTS[CS.state];
+  return `<h1 tabindex="-1">Course counselor</h1><p class="muted reading">Tell me what you're working toward. I'll suggest the courses that fit, estimate the study time, and point you to the official places to confirm what your state or school requires. I can't confirm licensing rules for you: they change, and only your state or school can say for sure.</p>
+  <section class="band"><form data-form="counsel" class="form">
+    <div style="grid-column:1/-1"><label for="cg">What is your goal?</label><select id="cg" name="goal" required>${opt('', CS.goal, 'Choose a goal')}${GOALS.map(x => opt(x.id, CS.goal, x.label)).join('')}</select></div>
+    <div><label for="cst">Where will you use it?</label><select id="cst" name="state">${opt('', CS.state, 'Choose a state or territory')}${STATES.map(s => opt(s, CS.state, s)).join('')}${opt('Outside the U.S.', CS.state, 'Outside the U.S.')}</select></div>
+    <div><label for="cdt">Target test or finish date (optional)</label><input id="cdt" name="date" type="date" value="${esc(CS.date)}" min="${localDay()}"></div>
+    <div><label for="chr">Hours a week I can study</label><input id="chr" name="hours" type="number" min="1" max="60" value="${esc(CS.hours)}"></div>
+    <div style="align-self:end"><button class="btn">Get my recommendation</button></div></form></section>
+  ${g ? `<section class="sec band" id="crec" tabindex="-1"><h2>My recommendation</h2><p>${esc(g.why)}</p>
+    <ol class="steps">${list.map((c, k) => `<li class="${k ? '' : 'cur'}"><span class="dot">${k + 1}</span><span><b>${esc(c.title)}</b><br><span class="tiny muted">${FULL[c.id] ? 'Complete course' : 'Starter course'} · about ${courseHours(c)} hours with practice</span></span><a class="btn sm quiet" href="#course-${c.slug}">Open</a></li>`).join('')}</ol>
+    <p>All together: about <b>${hrs} hours</b> of study. ${need !== null ? (weeks < 1 ? 'Your date is less than a week away: focus on the diagnostic, your weakest category and one timed practice exam.' : `With ${weeks} week${weeks === 1 ? '' : 's'} to go, that is about <b>${need} hours a week</b>${need > CS.hours ? `, more than the ${CS.hours} you have. Consider a later date, or start with the first course only.` : `, which fits the ${CS.hours} you have.`}`) : `At ${CS.hours} hours a week, that is about ${Math.ceil(hrs / Math.max(1, CS.hours))} weeks.`}</p>
+    ${g.exam ? `<h3>Confirm with the official sources${CS.state ? ' for ' + esc(CS.state) : ''}</h3>
+      ${own ? `<p class="note small">${esc(CS.state)} is known for using its own educator tests (${esc(own)}) for many licenses, so Praxis may not be what you need. Check with the state before you register for anything.</p>` : ''}
+      ${CS.state === 'Outside the U.S.' ? '<p class="small">Outside the U.S., teaching requirements are set by each country\'s ministry or licensing body. Praxis scores are sometimes accepted for international schools: ask the school or authority directly.</p>' : ''}
+      <ul>${[OFFICIAL.ets, OFFICIAL.scores].map(([t, u]) => `<li><a href="${u}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join('')}
+      ${CS.state && CS.state !== 'Outside the U.S.' ? `<li><a href="https://www.google.com/search?q=${encodeURIComponent(CS.state + ' department of education educator certification requirements')}" target="_blank" rel="noopener">Search for the ${esc(CS.state)} educator certification office</a> (look for the official state .gov site)</li>` : ''}</ul>`
+      : g.id === 'college' ? `<h3>Official sources</h3><ul>${[OFFICIAL.sat, OFFICIAL.act].map(([t, u]) => `<li><a href="${u}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join('')}</ul>` : ''}
+    <p class="tiny muted">Guidance only. McLearn Media is not affiliated with ETS, ACT or College Board, and does not decide eligibility, licensure or admission.</p>
+    <div class="row"><button class="btn" data-act="counselSave">Make this my plan</button><a class="btn quiet" href="#testday">Get the test-day toolkit</a></div></section>` : ''}`;
+};
+document.addEventListener('submit', e => { if (e.target.dataset.form !== 'counsel') return; const d = Object.fromEntries(new FormData(e.target));
+  Object.assign(CS, {goal:d.goal, state:d.state, date:d.date, hours:Math.min(60, Math.max(1, +d.hours || 6))}); redraw(); const r = $('#crec'); if (r) { r.scrollIntoView(); r.focus({preventScroll:true}); } });
+A.counselSave = () => { const g = GOALS.find(x => x.id === CS.goal); if (!g) return; const rp = S.regionalPlan;
+  rp.regionType = g.id === 'college' ? 'admissions' : CS.state === 'Outside the U.S.' ? 'international' : 'us_state';
+  rp.jurisdictionName = CS.state && CS.state !== 'Outside the U.S.' ? CS.state : rp.jurisdictionName; rp.targetCredential = g.label;
+  rp.bundledCourses = [...new Set([...rp.bundledCourses, ...g.courses.filter(byId)])];
+  if (CS.date) { const first = g.courses.map(byId).find(c => c && EXAMS[c.id]); if (first) S.examDate[first.id] = CS.date; }
+  if (!S.goals.some(x => x.text === g.label)) S.goals.unshift({id:uid(), text:g.label, due:CS.date || '', done:false, created:new Date().toISOString()});
+  log('Counselor plan: ' + g.label + (CS.state ? ', ' + CS.state : '')); save(); toast('Saved to your pathway, goals and study coach.'); location.hash = 'coach'; };
+
+/* ===================== Test-day toolkit, Request a class, Terms of Use, Privacy =====================
+   Plain text that McLearn Media can edit here. REQUEST_EMAIL: put the address class requests should go to
+   between the quotes. While it is empty, requests are saved on the learner's device and can be copied or shared. */
+const REQUEST_EMAIL = '';
+const LEGAL_DATE = 'December 7, 2026';
+I.testday = '<rect x="4" y="4" width="16" height="17" rx="2"/><path d="M8 2v4M16 2v4M4 10h16M9 15l2 2 4-4"/>';
+I.request = '<path d="M4 4h16v12H8l-4 4z"/><path d="M12 7v6M9 10h6"/>';
+I.legal = '<path d="M7 3h8l4 4v14H7z"/><path d="M15 3v4h4M10 12h6M10 16h6"/>';
+NAV.push(['testday', 'Test-day toolkit'], ['request', 'Request a class'], ['terms', 'Terms of Use'], ['privacy', 'Privacy']);
+
+/* ---------- Test-day toolkit ---------- */
+const STRATEGIES = [
+  ['Answer every question', 'Praxis, the ACT and the SAT count only right answers. A wrong answer costs nothing extra, so never leave a question blank. Guess, flag it, and come back if time allows.'],
+  ['Read the last line of the question first', 'Long scenario questions bury the actual question at the end. Read it first so you know what to look for, then read the scenario.'],
+  ['Predict, then look', 'Before you read the choices, say what the answer should be. Then pick the choice closest to your prediction. This stops tempting wrong answers from steering you.'],
+  ['Eliminate', 'Cross out choices that are clearly wrong. Watch for absolute words like always and never, for choices that are true but don\'t answer this question, and for two choices that say the same thing (both are usually wrong).'],
+  ['Look for the first or best step', 'Many educator questions ask what to do first or what is most appropriate. Several choices may be good ideas; pick the one that should happen first, follows the law, or centers the student.'],
+  ['Keep moving', 'If a question takes more than about twice your per-question time, choose your best guess, flag it and move on. One hard question is worth the same as an easy one.'],
+  ['Change an answer only for a reason', 'Change it when you find evidence you misread or misremembered, not because of a vague feeling.'],
+  ['Use your checkpoints', 'Know where you should be at each quarter of the time (see the pacing calculator). If you are behind, speed up on long passages, not on short questions.']
+];
+const CALM = [
+  ['Box breathing', 'Breathe in for 4 counts, hold for 4, out for 4, hold for 4. Repeat four times. Slow breathing calms the body\'s stress response within a minute.'],
+  ['Write your worries down', 'Before the test, spend about 10 minutes writing what you are worried about. Studies of students before exams found this freed up attention and improved scores for anxious test takers.'],
+  ['Call it excitement', 'A racing heart is your body getting ready to perform. Telling yourself "I\'m excited" works better than "calm down" for many people.'],
+  ['Reset in the room', 'If your mind goes blank, put the pencil down, take three slow breaths, flag the question and go to the next one. Memory often returns once you settle.'],
+  ['Practice under pressure', 'Taking timed full-length practice exams makes the real one feel familiar, which lowers anxiety on the day.']
+];
+const TESTDAY_CHECK = [
+  'One week before: confirm your test date, time and location (or online testing setup) in your official account.',
+  'One week before: check the ID rules on the official site. The name on your ID must match your registration exactly.',
+  'Two nights before: get a full night of sleep. Sleep two nights out matters as much as the night before.',
+  'The day before: light review only. Pack ID, admission ticket if required, approved calculator if allowed, water and a snack for the break.',
+  'Online test: run the official equipment check, clear your desk and close other apps.',
+  'Test morning: eat a normal breakfast and arrive 30 minutes early, or log in early for online testing.',
+  'After the test: write down the topics that felt hardest while they are fresh, in case you retest.'
+];
+V.testday = () => {
+  const ex = courses.filter(c => EXAMS[c.id]), cur = byId(TD.cid) || ex.find(c => prog(c.id).started) || ex[0], E = EXAMS[cur.id];
+  const secs = E.sections.filter(s => !s.optional);
+  return `<h1 tabindex="-1">Test-day toolkit</h1><p class="muted reading">Strategy, pacing and calm. Knowing the content is most of the work; these habits make sure the score shows it.</p>
+  <section class="band"><h2>Pacing calculator</h2><label for="tdc">My test</label><select id="tdc" data-act="tdPick" style="max-width:420px">${ex.map(c => opt(c.id, cur.id, EXAMS[c.id].name)).join('')}</select>
+    <table class="stack" style="margin-top:12px"><thead><tr><th>Section</th><th class="num">Questions</th><th class="num">Time</th><th class="num">Per question</th><th>Checkpoints</th></tr></thead><tbody>
+    ${secs.map(s => { const per = s.minutes * 60 / s.count; return `<tr><td>${esc(s.name)}</td><td class="num" data-l="Questions">${s.count}</td><td class="num" data-l="Time">${s.minutes} min</td><td class="num" data-l="Per question">${per >= 60 ? Math.floor(per / 60) + ' min ' + Math.round(per % 60) + ' s' : Math.round(per) + ' s'}</td>
+      <td data-l="Checkpoints">${[0.25, 0.5, 0.75].map(f => `question ${Math.round(s.count * f)} by ${Math.round(s.minutes * f)} min`).join('; ')}</td></tr>`; }).join('')}</tbody></table>
+    <p class="tiny muted">From the official format summaries used for this program's timed exams. Confirm the current format with ${esc(cur.publisher || 'the test publisher')}.</p></section>
+  <section class="sec band"><h2>Question strategies</h2>${STRATEGIES.map(([t, d]) => `<details><summary>${esc(t)}</summary><p style="margin-top:10px">${esc(d)}</p></details>`).join('')}</section>
+  <section class="sec band"><h2>Calm under pressure</h2>${CALM.map(([t, d]) => `<details><summary>${esc(t)}</summary><p style="margin-top:10px">${esc(d)}</p></details>`).join('')}</section>
+  <section class="sec band"><h2>Test-week checklist</h2>${TESTDAY_CHECK.map((t, k) => `<label class="check"><input type="checkbox" data-act="tdCheck" data-k="${k}" ${S.tdChecked[k] ? 'checked' : ''}><span>${esc(t)}</span></label>`).join('')}</section>`;
+};
+const TD = {cid:null};
+Object.assign(A, { tdPick(t){ TD.cid = t.value; redraw(); }, tdCheck(t){ S.tdChecked[t.dataset.k] = t.checked; save(); } });
+
+/* ---------- Request a class ---------- */
+const reqText = r => `Class request for McLearn Media Learning HQ\n\nClass or exam: ${r.topic}\nType: ${r.kind}\nLevel: ${r.level || 'Not given'}\nDetails: ${r.why || 'None'}\n${r.name ? 'From: ' + r.name + '\n' : ''}${r.contact ? 'Contact: ' + r.contact + '\n' : ''}Date: ${fmtDate(r.date)}`;
+V.request = () => `<h1 tabindex="-1">Request a class</h1><p class="muted reading">Tell McLearn Media what you want to learn next: a certification exam, a school subject, a creative skill or a career topic. Requests help decide which courses get built first.</p>
+  <section class="band"><form data-form="request" class="form">
+    <div style="grid-column:1/-1"><label for="rqt">What class or exam do you want?</label><input id="rqt" name="topic" maxlength="120" required placeholder="For example: Praxis 5205 Teaching Reading, or podcast production"></div>
+    <div><label for="rqk">Type</label><select id="rqk" name="kind">${['Certification or exam prep', 'School or college subject', 'Creative skill', 'Career or business skill', 'Other'].map(k => opt(k, '', k)).join('')}</select></div>
+    <div><label for="rql">Level</label><select id="rql" name="level">${['', 'Beginner', 'Intermediate', 'Advanced'].map(k => opt(k, '', k || 'Any level')).join('')}</select></div>
+    <div style="grid-column:1/-1"><label for="rqw">Anything we should know? (optional)</label><textarea id="rqw" name="why" maxlength="1000" placeholder="Your goal, your test date, the state you're in, what other courses were missing"></textarea></div>
+    <div><label for="rqn">Your name (optional)</label><input id="rqn" name="name" maxlength="60" autocomplete="name"></div>
+    <div><label for="rqc">Email or phone for a reply (optional)</label><input id="rqc" name="contact" maxlength="100" autocomplete="email"></div>
+    <div style="grid-column:1/-1"><button class="btn">${REQUEST_EMAIL ? 'Save and email my request' : 'Save my request'}</button></div></form>
+  <p class="tiny muted" style="margin-top:10px">${REQUEST_EMAIL ? 'Your request is saved on this device and opens in your own email app, addressed to McLearn Media. Nothing is sent until you press send there.' : 'Your request is saved on this device. Use Share or Copy below to send it to McLearn Media.'} See the <a href="#privacy">privacy notice</a>.</p></section>
+  ${S.requests.length ? `<section class="sec band"><h2>My requests</h2><ul class="list">${S.requests.map(r => `<li><b>${esc(r.topic)}</b> <span class="muted tiny">· ${esc(r.kind)} · ${esc(fmtDate(r.date))}</span>
+    <div class="row" style="margin-top:6px">${REQUEST_EMAIL ? `<button class="btn sm quiet" data-act="reqMail" data-id="${esc(r.id)}">Email</button>` : ''}${navigator.share ? `<button class="btn sm quiet" data-act="reqShare" data-id="${esc(r.id)}">Share</button>` : ''}<button class="btn sm quiet" data-act="reqCopy" data-id="${esc(r.id)}">Copy</button><button class="btn sm ghost" data-act="reqDel" data-id="${esc(r.id)}">Delete</button></div></li>`).join('')}</ul></section>` : ''}`;
+const reqById = id => S.requests.find(r => r.id === id);
+const reqMail = r => { location.href = `mailto:${REQUEST_EMAIL}?subject=${encodeURIComponent('Class request: ' + r.topic)}&body=${encodeURIComponent(reqText(r))}`; };
+Object.assign(A, {
+  reqMail(b){ const r = reqById(b.dataset.id); if (r) reqMail(r); },
+  reqShare(b){ const r = reqById(b.dataset.id); if (r) navigator.share({title:'Class request', text:reqText(r)}).catch(() => {}); },
+  reqCopy(b){ const r = reqById(b.dataset.id); if (r) copy(reqText(r), 'Request copied.'); },
+  reqDel(b){ ask('Delete this request from this device?', () => { S.requests = S.requests.filter(r => r.id !== b.dataset.id); save(); redraw(); }, 'Delete request'); }
+});
+document.addEventListener('submit', e => { if (e.target.dataset.form !== 'request') return; const d = Object.fromEntries(new FormData(e.target));
+  const r = {id:uid(), topic:String(d.topic).trim(), kind:d.kind, level:d.level, why:String(d.why || '').trim(), name:String(d.name || '').trim(), contact:String(d.contact || '').trim(), date:new Date().toISOString()};
+  if (!r.topic) return; S.requests.unshift(r); S.requests = S.requests.slice(0, 50); log('Requested a class: ' + r.topic); save(); redraw(); toast('Request saved. Thank you.'); if (REQUEST_EMAIL) reqMail(r); });
+
+/* ---------- Terms of Use and Privacy ---------- */
+const legalPage = (title, intro, items) => `<article class="band reading legal"><h1 tabindex="-1">${title}</h1><p class="muted">Effective ${LEGAL_DATE}</p><p>${intro}</p>${items.map(([h, t]) => `<h2>${h}</h2>${paras(t)}`).join('')}
+  <p class="small muted" style="margin-top:20px">See also: <a href="#terms">Terms of Use</a> · <a href="#privacy">Privacy notice</a> · <a href="#request">Request a class</a></p></article>`;
+V.terms = () => legalPage('Terms of Use', 'These terms apply to McLearn Media Learning Headquarters (the "app"), a free learning app from McLearn Media. By using the app you agree to them.', [
+  ['Educational use', 'The app provides lessons, practice questions, flashcards, study plans and related tools for learning and test preparation. It is for personal, non-commercial educational use. You may print or save your own portfolio and notes.'],
+  ['Not affiliated with testing organizations', 'McLearn Media is independent. The app is not affiliated with, endorsed by or sponsored by ETS, Pearson, ACT, Inc. or College Board. Praxis is a registered trademark of ETS. ACT is a registered trademark of ACT Education Corp. SAT is a registered trademark of College Board. These names are used only to describe the tests our courses help you prepare for.\n\nPractice questions are original McLearn Media questions written to match the published topics and format of each test. They are not real test questions.'],
+  ['No guarantee of results', 'Practice scores, readiness estimates, diagnostics and study plans are estimates to guide your study. They are not official scores and do not predict or guarantee any result on an official exam, admission decision or license. McLearn Media does not offer a pass guarantee.'],
+  ['Not a credential', 'Completing a course or earning a completion record in the app is a personal learning record. It is not a license, certification, endorsement, transcript or academic credit, and should not be presented as one.'],
+  ['Check official requirements', 'Test formats, passing scores and licensing rules change and differ by state, country and institution. Always confirm requirements with the official testing organization, your state licensing office or your school. Links to outside sites are provided for convenience; McLearn Media does not control them.'],
+  ['Accuracy', 'We work to keep content accurate and up to date, and we review it against official sources. Mistakes can still happen. If you find one, please tell us through Request a class. The app is provided "as is", without warranties of any kind, to the extent the law allows.'],
+  ['AI hand-off', 'Ask AI buttons open a question you typed in an outside service you choose, such as a search engine or an AI assistant. That service\'s own terms and privacy policy apply. AI answers can be wrong; check them against your lessons and official sources.'],
+  ['Your content', 'Notes, projects, goals and requests you write stay yours and stay on your device unless you choose to copy, share, print or email them.'],
+  ['Acceptable use', 'Please do not copy and resell the course content, try to break the app, or use it to harm others. McLearn Media content is protected by copyright.'],
+  ['Young learners', 'Learners under 13 should use the app with a parent, guardian or teacher.'],
+  ['Changes', 'We may update the app and these terms. The effective date above shows the latest version. Continuing to use the app after a change means you accept the updated terms.']
+]);
+V.privacy = () => legalPage('Privacy notice', 'Short version: the app has no accounts, and your learning data stays on your device. McLearn Media does not collect, see, sell or share it.', [
+  ['What the app stores, and where', 'Your name (if you enter one), progress, practice answers, notes, projects, goals, study plans, flashcard schedule, class requests and settings are saved in your browser\'s local storage on this device. They are not sent to McLearn Media or anyone else. Course files are cached on your device so the app works offline.'],
+  ['What we do not do', 'The app does not use advertising, tracking cookies, analytics trackers or third-party tracking scripts, and it does not create accounts or collect payment information.'],
+  ['Hosting', 'The app is delivered by our web host, Cloudflare. Like any website host, it processes technical information such as your IP address and browser type to deliver the pages and protect the site from attacks. See Cloudflare\'s privacy policy for details.'],
+  ['When you choose to share', 'Information leaves your device only when you choose: downloading or copying a backup, printing your portfolio, sharing or emailing a class request, or opening Ask AI in an outside service. Those services handle the information under their own privacy policies.'],
+  ['Your control', 'You can view and change everything you entered inside the app. To delete it all, use Settings, then Erase everything, or clear this site\'s data in your browser. Because we never receive your data, we cannot recover it for you: keep a backup if it matters to you.'],
+  ['Children', 'The app does not knowingly collect personal information from anyone, including children under 13. Learners under 13 should use it with a parent, guardian or teacher.'],
+  ['Contact and changes', 'Questions about privacy can be sent through Request a class. If this notice changes, the effective date above will change too.']
+]);
+
+/* ===================== Learning science layer (makeover round 2) =====================
+   Each tool here applies a well-studied way of learning:
+   - Advance organizer and pretesting: preview the main ideas, and try questions before reading.
+   - Free recall ("explain it back") and elaborative questions after reading.
+   - Unit quizzes from the lesson quick checks, scheduled for spaced retrieval.
+   - Interleaved practice that mixes categories, which helps learners tell problem types apart.
+   - Error log and confidence calibration, so learners see why they miss questions and when they are overconfident.
+   - A printable study guide and a personal completion record. */
+const ERR = [['know', 'I didn\'t know the content', 'Reread the lesson behind it and add the key term to your flashcards. Content gaps close with study, then spaced review.'],
+  ['misread', 'I misread the question', 'Read the last line of the question first, and underline words like NOT, FIRST, MOST and EXCEPT before you look at the choices.'],
+  ['two', 'I narrowed it to two and picked wrong', 'Ask which choice answers exactly what was asked, happens first, or follows the law or policy. Compare the two choices word by word.'],
+  ['slip', 'Careless slip', 'Slow down on the final check: predict the answer before reading choices, then confirm your pick matches your prediction.'],
+  ['rush', 'I rushed or ran out of time', 'Use the pacing checkpoints in the test-day toolkit and practice timed sets.']];
+
+/* ---------- Lessons: preview before, recall after ---------- */
+const _lesson = V.lesson;
+V.lesson = (c, i) => {
+  const html = _lesson(c, i), l = c.lessons[i], key = c.id + ':' + i, ideas = keyIdeas(l), r = S.recall[key];
+  const pre = ideas.length > 2 ? `<section class="band reading preview noprint"><details ${done(c, i) ? '' : 'open'}><summary><b>Lesson in 60 seconds</b> <span class="muted small">· preview the main ideas before you read</span></summary>
+    <ul style="margin-top:10px">${ideas.map(t => `<li>${esc(t)}</li>`).join('')}</ul>
+    ${l.quiz && l.quiz.length ? `<p class="small">Try the quick check <i>before</i> you read: <a href="#qc" data-act="jump" data-id="qc">go to the quick check</a>. Guessing first, even wrongly, helps you notice and remember the answers when you meet them in the lesson.</p>` : ''}</details></section>` : '';
+  const post = ideas.length > 2 ? `<section class="band reading recall noprint" id="recall"><h2>Explain it back</h2>
+    <p>Close the lesson in your mind and write the main ideas from memory, in your own words. Recalling is harder than rereading, and that effort is what makes it stick.</p>
+    <label class="sr" for="rc">What I remember from this lesson</label><textarea id="rc" data-recall="${esc(key)}" maxlength="4000" placeholder="Write what you remember, without looking back.">${esc(r ? r.text : '')}</textarea>
+    <div class="row" style="margin-top:8px"><button class="btn sm" data-act="recallCheck" data-c="${c.id}" data-i="${i}">Check against the main ideas</button></div>
+    ${r && r.checked ? `<div class="ok" style="margin-top:12px"><p class="small" style="margin-top:0"><b>Tick each idea you got.</b> Missed ideas are your study list.</p>${ideas.map((t, k) => `<label class="check"><input type="checkbox" data-act="recallTick" data-key="${esc(key)}" data-k="${k}" ${r.got && r.got.includes(k) ? 'checked' : ''}><span>${esc(t)}</span></label>`).join('')}
+      <p class="small" style="margin-bottom:0">${r.got ? `You recalled ${r.got.length} of ${ideas.length}.` : ''} ${r.got && r.got.length < ideas.length ? 'Reread the parts you missed, then try again tomorrow.' : ''}</p></div>` : ''}
+    <h3>Think deeper</h3><ul class="small"><li>Why is this true, and what would happen if it were ignored? Answer in one or two sentences.</li><li>How does this connect to a lesson you finished earlier?</li><li>Describe a real situation where you would use this. ${c.division === 'academic' ? 'Test questions are often written as exactly that kind of scenario.' : ''}</li></ul></section>` : '';
+  return html.replace('<article class="band reading">', pre + '<article class="band reading">').replace('<section class="band reading"><h2>My notes</h2>', post + '<section class="band reading"><h2>My notes</h2>');
+};
+document.addEventListener('input', e => { const k = e.target.dataset.recall; if (!k) return; S.recall[k] = {...(S.recall[k] || {}), text:e.target.value, d:Date.now()}; clearTimeout(noteTimer); noteTimer = setTimeout(save, 400); });
+A.recallTick = t => { const r = S.recall[t.dataset.key]; if (!r) return; const k = +t.dataset.k;
+  r.got = (r.got || []).filter(x => x !== k); if (t.checked) r.got.push(k); save(); redraw(); };
+A.recallCheck = b => { const key = b.dataset.c + ':' + b.dataset.i, t = ($('#rc') || {}).value || '';
+  if (t.trim().length < 20) { toast('Write what you remember first. A few sentences is enough.'); $('#rc').focus(); return; }
+  S.recall[key] = {...(S.recall[key] || {}), text:t, checked:true, got:(S.recall[key] && S.recall[key].got) || [], d:Date.now()};
+  log('Explained back: ' + byId(b.dataset.c).lessons[+b.dataset.i].title); save(); redraw(); const r = $('#recall .ok'); if (r) r.scrollIntoView({block:'nearest'}); };
+
+/* ---------- Error log: why did you miss it? (practice only, not timed exams) ---------- */
+A.errWhy = b => { const it = P && P.list[P.i]; if (!it) return; S.errs[`${it.c}|${it.qi}`] = {r:b.dataset.r, d:Date.now()}; save();
+  document.querySelectorAll('.why [data-r]').forEach(x => x.setAttribute('aria-pressed', String(x.dataset.r === b.dataset.r)));
+  const tip = document.querySelector('.why .tip'), e = ERR.find(x => x[0] === b.dataset.r); if (tip && e) tip.textContent = e[2]; };
+
+/* ---------- Interleaved practice and unit quizzes ---------- */
+Object.assign(A, {
+  practiceMix(b){ const c = bySlug(b.dataset.c), gs = catGroups(c).filter(g => g.idx.length).map(g => shuffle(g.idx)), out = [];
+    while (out.length < 20 && gs.some(g => g.length)) gs.forEach(g => { if (g.length && out.length < 20) out.push(g.shift()); });
+    P = newSession(c.slug, out.map(qi => ({c:c.id, qi}))); const h = '#practice-' + c.slug; if (location.hash === h) redraw(); else location.hash = h; },
+  unitQuiz(b){ const c = bySlug(b.dataset.c), u = +b.dataset.u, from = firstLessonOfUnit(c, u), keys = [];
+    c.units[u].lessons.forEach((l, k) => (l.quiz || []).forEach((_, n) => keys.push(`l|${c.id}|${from + k}|${n}`)));
+    const items = shuffle(keys.map(srsItem).filter(Boolean));
+    RV = {cid:c.id, list:items.map(x => ({...x, order:shuffle(x.q.choices.map((_, k) => k))})), i:0, shown:false, picked:null, right:0, again:0, done:!items.length, title:`Unit ${u + 1} quiz`};
+    if (location.hash === '#review') render(); else location.hash = 'review'; }
+});
+
+/* ---------- Printable study guide ---------- */
+CV.guide = c => `<p class="small noprint"><a href="#course-${c.slug}">${esc(c.title)}</a></p><div class="sech"><div><h1 tabindex="-1">${esc(c.title)}: study guide</h1><p>Every lesson's objective, main ideas and key terms in one place.</p></div>
+  <div class="row noprint"><button class="btn quiet" data-act="print">Print or save PDF</button></div></div>
+  <p class="note small">Use it actively: cover the main ideas and try to recall them from each objective, then check. Rereading alone feels productive but builds less memory than recalling.</p>
+  ${(c.units || [{title:'Lessons', lessons:c.lessons}]).map((u, ui) => { const base = c.units ? firstLessonOfUnit(c, ui) : 0; return `<section class="band guide"><h2>${c.units ? 'Unit ' + (ui + 1) + ': ' : ''}${esc(u.title)}</h2>${u.summary ? `<p class="muted">${esc(u.summary)}</p>` : ''}
+    ${u.lessons.map((l, k) => { const ideas = keyIdeas(l, 8); return `<h3>${base + k + 1}. ${esc(l.title)}</h3><p class="small"><b>Objective:</b> ${esc(l.objective)}</p>${ideas.length ? `<ul>${ideas.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : paras(l.content)}
+      ${l.terms && l.terms.length ? `<dl class="gloss">${l.terms.map(t => `<dt>${esc(t.t)}</dt><dd>${esc(t.d)}</dd>`).join('')}</dl>` : ''}`; }).join('')}</section>`; }).join('')}
+  <p class="tiny muted">McLearn Media study guide. Independent study material, not affiliated with or endorsed by ${esc(c.publisher || 'any testing organization')}.</p>`;
+
+/* ---------- Personal completion record (printable) ---------- */
+CV.certificate = c => { if (!isDone(c)) return `<div class="band"><h1 tabindex="-1">Completion record</h1><p>Finish all ${c.lessons.length} lessons in ${esc(c.title)} to print your personal completion record.</p><a class="btn" href="#course-${c.slug}">Back to the course</a></div>`;
+  const ds = c.lessons.map((_, i) => S.lessonDates[c.id + ':' + i]).filter(Boolean).sort(), best = S.examHistory.filter(h => h.course === c.id && !h.half).map(h => pct(h.score, h.total));
+  return `<div class="row noprint" style="justify-content:flex-end;margin-bottom:12px"><button class="btn" data-act="print">Print or save PDF</button></div>
+  <div class="cert"><p class="small">McLearn Media Learning Headquarters</p><h1 tabindex="-1">Record of course completion</h1><p>This records that</p><p class="cname">${esc(S.name || 'Learner')}</p>
+  <p>completed all ${c.lessons.length} lessons of</p><p class="ctitle">${esc(c.title)}</p>
+  <p class="small">${ds.length ? `Studied ${esc(fmtDate(ds[0]))} to ${esc(fmtDate(ds[ds.length - 1]))}. ` : ''}${best.length ? `Best full-length practice exam: ${Math.max(...best)}%. ` : ''}About ${fmtMin(c.readMin)} of lessons.</p>
+  <p class="tiny muted">A personal learning record kept on the learner's own device. It is not a license, certification, endorsement, transcript or academic credit, and it is not issued or endorsed by ${esc(c.publisher || 'any testing or licensing organization')}.</p></div>`; };
+
+/* ---------- Course page: add the round-2 tools to the study tools band ---------- */
+const _course2 = V.course;
+V.course = c => { const html = _course2(c), ex = !!EXAMS[c.id] && c.full && catGroups(c).filter(g => g.idx.length).length > 1;
+  const extra = `<h3>Learn it deeper</h3><div class="row">
+    ${ex ? `<button class="btn sm" data-act="practiceMix" data-c="${c.slug}">Interleaved set: 20 questions mixing every category</button>` : ''}
+    <a class="btn sm quiet" href="#guide-${c.slug}">Printable study guide</a>${isDone(c) ? `<a class="btn sm quiet" href="#certificate-${c.slug}">My completion record</a>` : ''}</div>
+    ${c.units && c.units.some(u => u.lessons.some(l => l.quiz && l.quiz.length)) ? `<h3>Unit quizzes</h3><p class="muted small">Quick checks from a whole unit, mixed up. Take one a few days after finishing a unit: spaced retrieval beats rereading.</p><div class="row">${c.units.map((u, k) => `<button class="btn sm quiet" data-act="unitQuiz" data-c="${c.slug}" data-u="${k}" title="${esc(u.title)}">Unit ${k + 1}</button>`).join('')}</div>` : ''}</section>`;
+  return html.replace(/(<section class="band tools">[\s\S]*?)<\/section>/, (m, a) => a + extra); };
+
+/* ---------- Insights: calibration and error patterns ---------- */
+const _insights = V.insights;
+V.insights = () => { const html = _insights(); if (html.includes('role="status"')) return html;
+  const sure = S.conf.filter(x => x.sure), guess = S.conf.filter(x => !x.sure), acc = a => a.length ? pct(a.filter(x => x.ok).length, a.length) : null;
+  const errs = Object.values(S.errs), counts = ERR.map(([k, t, tip]) => ({k, t, tip, n:errs.filter(e => e.r === k).length})).filter(x => x.n).sort((a, b) => b.n - a.n);
+  const cal = S.conf.length >= 10 ? `<p>When you said <b>"I know this"</b>, you were right <b>${acc(sure) ?? '–'}%</b> of the time (${sure.length} answers). When you said <b>"I'd be guessing"</b>, you were right <b>${acc(guess) ?? '–'}%</b> (${guess.length} answers).</p>
+    <p class="small">${acc(sure) !== null && acc(sure) < 80 ? '<b>Watch for overconfidence.</b> Some things you feel sure about are wrong. Those are the most dangerous misses on test day, so review them first and read explanations even when you get a question right.' : acc(sure) !== null ? 'Your confidence is well calibrated: when you feel sure, you are usually right.' : ''}
+    ${acc(guess) !== null && acc(guess) >= 60 ? ' You know more than you think when guessing; trust your first reasoned pick.' : ''}</p>` : `<p class="muted">Tap "I know this" or "I'd be guessing" before answering practice questions. After 10 answers, you'll see how well your confidence matches your accuracy.</p>`;
+  return html + `<section class="sec two"><div class="band"><h2>Confidence check</h2>${cal}</div>
+    <div class="band"><h2>Why I miss questions</h2>${counts.length ? `<ul class="list">${counts.map(x => `<li><b>${esc(x.t)}</b>: ${x.n}<br><span class="small muted">${esc(x.tip)}</span></li>`).join('')}</ul>` : '<p class="muted">After a wrong practice answer, tap the reason you missed it. Your pattern and what to do about it appear here.</p>'}</div></section>
+    <section class="sec band"><h2>How McLearn helps you remember</h2><ul class="small">
+    <li><b>Retrieval practice:</b> quick checks, flashcards, unit quizzes and "explain it back" make you pull ideas from memory, which strengthens them far more than rereading.</li>
+    <li><b>Spacing:</b> daily review brings each item back just as you are about to forget it, at longer and longer gaps.</li>
+    <li><b>Interleaving:</b> mixed sets make you decide what kind of question each one is, as the real test does.</li>
+    <li><b>Feedback and reflection:</b> every answer is explained, and the error log and confidence check show your patterns.</li>
+    <li><b>Preview and elaboration:</b> "Lesson in 60 seconds" and "Think deeper" connect new ideas to what you already know.</li></ul></section>`; };
+
+function scienceAfterRender(){
+  const fb = document.querySelector('#main .qbox .fb.bad'), next = document.getElementById('nextq');
+  if (fb && next && P && !P.exam && /^#practice-/.test(location.hash) && !fb.querySelector('.why')) {
+    const it = P.list[P.i], cur = S.errs[`${it.c}|${it.qi}`], e = cur && ERR.find(x => x[0] === cur.r);
+    next.insertAdjacentHTML('beforebegin', `<div class="why noprint" role="group" aria-label="Why did you miss it?"><p class="small" style="margin:0 0 6px"><b>Why did you miss it?</b> <span class="muted">Optional. It builds your error log.</span></p><div class="row">${ERR.map(([k, t]) => `<button class="chip" data-act="errWhy" data-r="${k}" aria-pressed="${!!cur && cur.r === k}">${esc(t)}</button>`).join('')}</div><p class="small tip" style="margin:8px 0 12px">${e ? esc(e[2]) : ''}</p></div>`);
+  }
+  if (location.hash === '#review' && RV && RV.title && !RV.done) { const h = document.querySelector('#main h1'); if (h && !h.dataset.t) { h.dataset.t = 1; h.textContent = RV.title; } }
+}
+
 
 /* ===================== Boot ===================== */
-$('#nav').innerHTML = `<div class="navh">Learning center</div><div class="nav">${NAV.slice(0, 4).map(([k, t]) => `<a href="#${k}">${ico(k === 'preferences' ? 'settings' : k)}${t}</a>`).join('')}</div>
-  <div class="navh">My learning</div><div class="nav">${NAV.slice(4).map(([k, t]) => `<a href="#${k}">${ico(k === 'preferences' ? 'settings' : k)}${t}</a>`).join('')}</div>`;
-$('#tabs').innerHTML = TABS.map(k => `<a href="#${k}">${ico(k)}${({home:'Home',explore:'Explore',practice:'Practice',pathway:'Pathway',portfolio:'Portfolio'})[k]}</a>`).join('');
+const NAVG = [['Learning center', ['home','explore','counselor','academic','original','professor']], ['Study', ['coach','review','practice','insights','testday']], ['My learning', ['learning','pathway','portfolio']], ['Help and info', ['help','request','terms','privacy','preferences']]];
+const navLabel = k => (NAV.find(n => n[0] === k) || [k, k])[1];
+$('#nav').innerHTML = NAVG.map(([h, ks]) => `<div class="navh">${h}</div><div class="nav">${ks.filter(k => NAV.some(n => n[0] === k)).map(k => `<a href="#${k}">${ico(k === 'preferences' ? 'settings' : I[k] ? k : ['terms','privacy'].includes(k) ? 'legal' : 'home')}${navLabel(k)}</a>`).join('')}</div>`).join('');
+$('#tabs').innerHTML = TABS.map(k => `<a href="#${k}">${ico(k)}${({home:'Home',explore:'Explore',coach:'Today',practice:'Practice',pathway:'Pathway',portfolio:'Portfolio'})[k]}</a>`).join('');
 $('#menuBtn').innerHTML = ico('menu'); $('#themeBtn').innerHTML = ico('moon');
 $('#menuBtn').addEventListener('click', () => { const o = !$('#side').classList.contains('open'); $('#side').classList.toggle('open', o); $('#scrim').classList.toggle('open', o); $('#menuBtn').setAttribute('aria-expanded', String(o)); });
 $('#scrim').addEventListener('click', closeMenu);

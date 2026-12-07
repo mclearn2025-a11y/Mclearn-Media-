@@ -144,6 +144,8 @@ function afterRender(){
   }
   syncWake();
   helpAfterRender();
+  if (typeof coachAfterRender === 'function') coachAfterRender();
+  if (typeof scienceAfterRender === 'function') scienceAfterRender();
 }
 if (DEV.speech && speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', () => { if (location.hash === '#preferences' && !document.activeElement.closest('select')) redraw(); });
 addEventListener('pagehide', () => { if (SPK.on) speakStop(); });

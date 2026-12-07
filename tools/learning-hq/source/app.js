@@ -112,13 +112,14 @@ function fresh(){
   return {version:2, name:'', since:new Date().toISOString(), progress:{}, completedLessons:[], lessonDates:{}, questionAttempts:0, correctAnswers:0,
     estimatedMinutes:0, goals:[], notes:[], lessonNotes:{}, lastCourse:null, theme:'system', textSize:'device', speechRate:1, voice:'', keepAwake:true, vibrate:true, activity:[], interests:[], path:null,
     practiceHistory:[], qLast:{}, projects:[], lastBackup:null, courseVersion:{}, examHistory:[], plan:{}, examLive:null,
+    srs:{}, examDate:{}, diag:{}, conf:[], errs:{}, requests:[], tdChecked:{}, reviewDays:[], recall:{},
     regionalPlan:{regionType:'us_state', jurisdictionName:'', targetCredential:'', localBenchmark:'', bundledCourses:[], checked:{}}};
 }
 function normalize(p){
   const b = fresh(), o = {...b, ...(p && typeof p === 'object' ? p : {})};
   const arr = k => Array.isArray(o[k]) ? o[k] : b[k], obj = k => (o[k] && typeof o[k] === 'object' && !Array.isArray(o[k])) ? o[k] : b[k];
-  ['completedLessons','goals','notes','activity','interests','practiceHistory','projects','examHistory'].forEach(k => o[k] = arr(k));
-  ['progress','lessonNotes','qLast','lessonDates','courseVersion','plan'].forEach(k => o[k] = obj(k));
+  ['completedLessons','goals','notes','activity','interests','practiceHistory','projects','examHistory','conf','requests','reviewDays'].forEach(k => o[k] = arr(k));
+  ['progress','lessonNotes','qLast','lessonDates','courseVersion','plan','srs','examDate','diag','errs','tdChecked','recall'].forEach(k => o[k] = obj(k));
   const L = o.examLive; o.examLive = L && typeof L === 'object' && L.exam && Array.isArray(L.list) && Array.isArray(L.answers) && Array.isArray(L.exam.secs) ? L : null;
   o.regionalPlan = {...b.regionalPlan, ...obj('regionalPlan')};
   if (!Array.isArray(o.regionalPlan.bundledCourses)) o.regionalPlan.bundledCourses = [];
@@ -507,14 +508,16 @@ V.preferences = () => `<h1 tabindex="-1">Settings and backup</h1>
 
 /* ===================== Router ===================== */
 const NAV = [['home','Home'],['explore','Explore'],['academic','Academic & exam prep'],['original','McLearn originals'],['learning','My learning'],['practice','Practice lab'],['pathway','My pathway'],['portfolio','My portfolio'],['preferences','Settings']];
-const TABS = ['home','explore','practice','pathway','portfolio'];
+const TABS = ['home','explore','coach','practice','portfolio'];
+const CV = {};   // course tools reached as #<name>-<course slug>, such as #cards-praxis5358
+const courseRoute = h => { const m = h.match(/^course-(.+)$/) || h.match(/^lesson-(.+)-\d+$/) || h.match(/^practice-(.+)$/); if (m) return m[1]; const t = h.match(/^([a-z]+)-(.+)$/); return t && CV[t[1]] ? t[2] : null; };
 function render(){
   const h = decodeURIComponent(location.hash.slice(1)) || 'home';
   let html, nav = h, title;
   let m;
   if (V[h] && !['course','lesson','practice'].includes(h)) { html = V[h](); }
   else if (h === 'practice') html = V.practiceHome();
-  else if ((m = h.match(/^course-(.+)$/) || h.match(/^lesson-(.+)-\d+$/) || h.match(/^practice-(.+)$/)) && bySlug(m[1]) && FULL[bySlug(m[1]).id] && !bySlug(m[1]).full) {
+  else if ((m = [0, courseRoute(h)]) && m[1] && bySlug(m[1]) && FULL[bySlug(m[1]).id] && !bySlug(m[1]).full) {
     const c = bySlug(m[1]); nav = c.division; title = c.title;
     html = `<div class="band"><h1 tabindex="-1">${esc(c.title)}</h1><p class="muted" role="status">Opening the full course…</p>${meter(40)}</div>`;
     const p = ensureFull(c); if (p) p.then(() => render(), () => { $('#main').innerHTML = `<div class="band"><h1 tabindex="-1">${esc(c.title)}</h1><p class="note">This course could not be loaded. Check your connection and try again.</p><div class="row"><button class="btn" onclick="location.reload()">Try again</button><a class="btn quiet" href="#explore">Back to courses</a></div></div>`; });
@@ -522,6 +525,7 @@ function render(){
   else if ((m = h.match(/^course-(.+)$/)) && bySlug(m[1])) { const c = bySlug(m[1]); html = V.course(c); nav = c.division; title = c.title; }
   else if ((m = h.match(/^lesson-(.+)-(\d+)$/)) && bySlug(m[1]) && bySlug(m[1]).lessons[+m[2]]) { const c = bySlug(m[1]); startCourse(c); html = V.lesson(c, +m[2]); nav = c.division; title = c.title; }
   else if ((m = h.match(/^practice-(.+)$/)) && (m[1] === 'mixed' || bySlug(m[1]))) { html = V.practice(m[1]); nav = 'practice'; }
+  else if ((m = h.match(/^([a-z]+)-(.+)$/)) && CV[m[1]] && bySlug(m[2])) { const c = bySlug(m[2]); html = CV[m[1]](c); nav = m[1] === 'professor' ? 'professor' : 'coach'; title = c.title; }
   else { html = V.home(); nav = 'home'; }
   const main = $('#main'); main.innerHTML = html;
   document.querySelectorAll('.nav a,.tabs a').forEach(a => a.getAttribute('href') === '#' + nav ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
@@ -662,9 +666,10 @@ document.addEventListener('keydown', e => {
 /*DEVICE*/
 
 /* ===================== Boot ===================== */
-$('#nav').innerHTML = `<div class="navh">Learning center</div><div class="nav">${NAV.slice(0, 4).map(([k, t]) => `<a href="#${k}">${ico(k === 'preferences' ? 'settings' : k)}${t}</a>`).join('')}</div>
-  <div class="navh">My learning</div><div class="nav">${NAV.slice(4).map(([k, t]) => `<a href="#${k}">${ico(k === 'preferences' ? 'settings' : k)}${t}</a>`).join('')}</div>`;
-$('#tabs').innerHTML = TABS.map(k => `<a href="#${k}">${ico(k)}${({home:'Home',explore:'Explore',practice:'Practice',pathway:'Pathway',portfolio:'Portfolio'})[k]}</a>`).join('');
+const NAVG = [['Learning center', ['home','explore','counselor','academic','original','professor']], ['Study', ['coach','review','practice','insights','testday']], ['My learning', ['learning','pathway','portfolio']], ['Help and info', ['help','request','terms','privacy','preferences']]];
+const navLabel = k => (NAV.find(n => n[0] === k) || [k, k])[1];
+$('#nav').innerHTML = NAVG.map(([h, ks]) => `<div class="navh">${h}</div><div class="nav">${ks.filter(k => NAV.some(n => n[0] === k)).map(k => `<a href="#${k}">${ico(k === 'preferences' ? 'settings' : I[k] ? k : ['terms','privacy'].includes(k) ? 'legal' : 'home')}${navLabel(k)}</a>`).join('')}</div>`).join('');
+$('#tabs').innerHTML = TABS.map(k => `<a href="#${k}">${ico(k)}${({home:'Home',explore:'Explore',coach:'Today',practice:'Practice',pathway:'Pathway',portfolio:'Portfolio'})[k]}</a>`).join('');
 $('#menuBtn').innerHTML = ico('menu'); $('#themeBtn').innerHTML = ico('moon');
 $('#menuBtn').addEventListener('click', () => { const o = !$('#side').classList.contains('open'); $('#side').classList.toggle('open', o); $('#scrim').classList.toggle('open', o); $('#menuBtn').setAttribute('aria-expanded', String(o)); });
 $('#scrim').addEventListener('click', closeMenu);
