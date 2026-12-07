@@ -143,6 +143,7 @@ function afterRender(){
     if (SPK.on && !SPK.paused) { const it = SPK.q[SPK.i], el = it && SPK.collect()[it.b]; if (el) el.classList.add('speaking'); }
   }
   syncWake();
+  helpAfterRender();
 }
 if (DEV.speech && speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', () => { if (location.hash === '#preferences' && !document.activeElement.closest('select')) redraw(); });
 addEventListener('pagehide', () => { if (SPK.on) speakStop(); });

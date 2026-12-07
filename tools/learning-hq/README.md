@@ -13,6 +13,7 @@ Exam programs are independent study materials. They are not affiliated with or e
 | `source/` | Everything used to build `learn/` (at the repository root). Edit here, then rebuild. |
 | `source/src<test>/` | One course's content: `meta.py` (title, objectives, sources), `unit1.py` … `unit7.py` (lessons), `bank*.py` (practice questions by category). |
 | `source/device.js` | Device support: read-aloud with the device's own voices and volume, text size, screen wake during exams, install help for each platform, offline notice. Styles for device settings (dark mode, contrast, notches, touch) are at the end of `source/style.css`. |
+| `source/help.js` | The Help and how-to page: the step-by-step guide (`GUIDE`), questions and answers (`FAQ`) and the Ask AI services (`AI`). Edit the text there and rebuild. Works offline. |
 | `source/exam.js` | Real exam formats: question counts, time limits, sections, scoring and passing notes. Update this when a testing company changes its format. |
 | `tests/` | Headless browser checks used before each release. |
 

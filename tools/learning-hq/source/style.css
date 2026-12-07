@@ -314,3 +314,12 @@ main{padding-left:max(clamp(16px,3vw,36px),env(safe-area-inset-left));padding-ri
 .offline-badge{display:none;font-size:0.8125rem;padding:4px 10px;border-radius:99px;background:var(--warn-soft);color:var(--warn)}
 html.offline .offline-badge{display:inline-block}
 html.installed .install-only-browser{display:none}
+/* Help and Ask AI */
+[hidden]{display:none!important}
+.guide{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.guide>li{margin:0}.guide ul{margin:6px 0 0;padding-left:20px}.guide ul li{margin:4px 0}
+.ai-offline{display:none;margin:8px 0 0}
+html.offline .ai-offline{display:block}
+html.offline .aigo{opacity:.5;pointer-events:none}
+.askai{margin:0 0 14px}
+.fb .askai{margin:0}
