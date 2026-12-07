@@ -50,7 +50,8 @@ const FULL = {
   sat:{file:'courses/sat.json', version:2, lessons:34, questions:110},
   entrepreneurship:{file:'courses/entrepreneurship.json', version:2, lessons:24, questions:72},
   filmmaking:{file:'courses/filmmaking.json', version:2, lessons:24, questions:72},
-  music:{file:'courses/music.json', version:2, lessons:24, questions:72}
+  music:{file:'courses/music.json', version:2, lessons:24, questions:72},
+  publishing:{file:'courses/publishing.json', version:2, lessons:24, questions:72}
 };
 const loading = {};
 function applyFull(c, d){
