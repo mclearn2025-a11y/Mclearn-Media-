@@ -47,7 +47,8 @@ const FULL = {
   praxis5362:{file:'courses/praxis5362.json', version:2, lessons:34, questions:168},
   praxis5355:{file:'courses/praxis5355.json', version:2, lessons:34, questions:162},
   act:{file:'courses/act.json', version:2, lessons:34, questions:196},
-  sat:{file:'courses/sat.json', version:2, lessons:34, questions:110}
+  sat:{file:'courses/sat.json', version:2, lessons:34, questions:110},
+  entrepreneurship:{file:'courses/entrepreneurship.json', version:2, lessons:24, questions:72}
 };
 const loading = {};
 function applyFull(c, d){
