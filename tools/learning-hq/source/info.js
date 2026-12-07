@@ -1,7 +1,7 @@
 /* ===================== Test-day toolkit, Request a class, Terms of Use, Privacy =====================
    Plain text that McLearn Media can edit here. REQUEST_EMAIL: put the address class requests should go to
    between the quotes. While it is empty, requests are saved on the learner's device and can be copied or shared. */
-const REQUEST_EMAIL = '';
+const REQUEST_EMAIL = 'mclearn2025@gmail.com';
 const LEGAL_DATE = 'December 7, 2026';
 I.testday = '<rect x="4" y="4" width="16" height="17" rx="2"/><path d="M8 2v4M16 2v4M4 10h16M9 15l2 2 4-4"/>';
 I.request = '<path d="M4 4h16v12H8l-4 4z"/><path d="M12 7v6M9 10h6"/>';

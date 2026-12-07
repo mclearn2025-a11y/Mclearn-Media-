@@ -1,6 +1,6 @@
 "use strict";
 // Offline support for McLearn Media Learning HQ. Bump VERSION on every release.
-const VERSION = "mclearn-hq-v8-2026-12-07-makeover";
+const VERSION = "mclearn-hq-v9-2026-12-07-requests";
 const CORE = ["./", "./index.html", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "./courses/praxis5358.json", "./courses/praxis5412.json"];
 
 self.addEventListener("install", e => {
