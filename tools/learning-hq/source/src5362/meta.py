@@ -50,4 +50,5 @@ META = {
     "finalTest": {"count": 60, "note": "Superseded by the timed full-length exam."},
     "legalNotice": {"date": "December 2026", "text": "This lesson summarizes U.S. federal law and guidance as of {date}. Statutes, regulations, court decisions and agency guidance change, and states add their own rules. It is study material for the exam, not legal advice. Before applying any procedure with real students, check current federal and state rules and your district's policies, and ask your district's legal counsel when in doubt.",
         "lessons": ['Identification, placement and exit', 'Legal foundations of English learner education']},
+    "bankSegments": [168, 476],
 }
