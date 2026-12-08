@@ -23,6 +23,19 @@ def build(tag):
     n = len(glob.glob(os.path.join(folder, 'unit*.py')))
     units = [load(folder, 'unit%d' % i).UNIT for i in range(1, n + 1)]
 
+    # Optional depth files deep*.py hold DEEP = {lesson title: {deeper, practice, sources}}.
+    # They add a Go deeper section, exercises with model answers and cited sources.
+    by_title = {l['title']: l for u in units for l in u['lessons']}
+    for path in sorted(glob.glob(os.path.join(folder, 'deep*.py'))):
+        deep = load(folder, os.path.basename(path)[:-3]).DEEP
+        for title, extra in deep.items():
+            assert title in by_title, 'deep file names an unknown lesson: ' + title
+            for p in extra.get('practice', []):
+                assert p.get('task') and p.get('answer'), title
+            for s in extra.get('sources', []):
+                assert len(s) == 2 and s[1].startswith('https://'), title
+            by_title[title].update(extra)
+
     bank = []
     for path in sorted(glob.glob(os.path.join(folder, 'bank*.py'))):
         m = load(folder, os.path.basename(path)[:-3])
@@ -56,7 +69,13 @@ def build(tag):
     lessons = sum(len(u['lessons']) for u in units)
     quick = sum(len(l.get('quiz', [])) for u in units for l in u['lessons'])
     words = sum(len(l['content'].split()) + len(l.get('example', '').split())
+                + len(l.get('deeper', '').split())
+                + sum(len((p['task'] + ' ' + p['answer']).split()) for p in l.get('practice', []))
                 for u in units for l in u['lessons'])
+    deep_n = sum(1 for u in units for l in u['lessons'] if l.get('practice'))
+    srcs = sum(len(l.get('sources', [])) for u in units for l in u['lessons'])
+    print('  deepened lessons %d, exercises %d, lesson sources %d' % (
+        deep_n, sum(len(l.get('practice', [])) for u in units for l in u['lessons']), srcs))
     cats, pos, seen = {}, {}, set()
     dupes = 0
     for item in bank:

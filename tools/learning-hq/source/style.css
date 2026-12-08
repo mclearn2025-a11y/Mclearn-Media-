@@ -143,6 +143,8 @@ main:focus{outline:none}
 .lessons small{display:block;color:var(--muted);font-size:0.875rem}
 .reading{max-width:70ch}
 .reading p{font-size:1.0625rem;line-height:1.75}
+.lesson-list{margin:0 0 14px;padding-left:1.4em;font-size:1.0625rem;line-height:1.7}
+.lesson-list li{margin:4px 0}
 .objective{border-left:4px solid var(--sage);padding:8px 14px;background:var(--sage-soft);border-radius:0 12px 12px 0;margin:12px 0 20px}
 .lessonnav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:22px}
 .capgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}

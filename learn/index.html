@@ -171,6 +171,8 @@ main:focus{outline:none}
 .lessons small{display:block;color:var(--muted);font-size:0.875rem}
 .reading{max-width:70ch}
 .reading p{font-size:1.0625rem;line-height:1.75}
+.lesson-list{margin:0 0 14px;padding-left:1.4em;font-size:1.0625rem;line-height:1.7}
+.lesson-list li{margin:4px 0}
 .objective{border-left:4px solid var(--sage);padding:8px 14px;background:var(--sage-soft);border-radius:0 12px 12px 0;margin:12px 0 20px}
 .lessonnav{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:22px}
 .capgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:18px 0}
@@ -2058,7 +2060,7 @@ function applyFull(c, d){
   c.reviewed = d.reviewed || c.reviewed;
   c.projects = d.units.flatMap(u => u.lessons.filter(l => l.apply).map(l => ({title:l.title, prompt:l.apply})));
   c.examples = [];
-  const lmin = l => Math.max(3, Math.round((l.content || '').split(/\s+/).length / 150) + 3);
+  const lmin = l => Math.max(3, Math.round(((l.content || '') + ' ' + (l.deeper || '')).split(/\s+/).length / 150) + 3 + 4 * (l.practice || []).length);
   d.units.forEach(u => u.lessons.forEach(l => l.min = lmin(l)));
   c.lessons.forEach(l => l.min = lmin(l));
   c.readMin = c.lessons.reduce((n, l) => n + l.min, 0);
@@ -2139,7 +2141,20 @@ function log(message){ if (S.activity.length === 0) persist(); S.activity.unshif
 /* ===================== Helpers ===================== */
 const $ = s => document.querySelector(s);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
-const paras = t => String(t || '').split(/\n\s*\n/).map(p => `<p>${esc(p.trim())}</p>`).join('');
+// Paragraphs split on blank lines; lines starting "- " become a bulleted list and "1. " a numbered list.
+const paras = t => String(t || '').split(/\n\s*\n/).map(block => {
+  let out = '', text = [], list = null, items = [];
+  const flushText = () => { if (text.length) out += `<p>${esc(text.join(' '))}</p>`; text = []; };
+  const flushList = () => { if (list) out += `<${list} class="lesson-list">${items.map(i => `<li>${esc(i)}</li>`).join('')}</${list}>`; list = null; items = []; };
+  block.trim().split('\n').forEach(line => {
+    const b = line.match(/^\s*[-•]\s+(.*)$/), n = line.match(/^\s*\d+[.)]\s+(.*)$/);
+    const kind = b ? 'ul' : n ? 'ol' : null;
+    if (kind) { flushText(); if (list !== kind) flushList(); list = kind; items.push((b || n)[1].trim()); }
+    else if (line.trim()) { flushList(); text.push(line.trim()); }
+  });
+  flushText(); flushList();
+  return out;
+}).join('');
 const pct = (a, b) => b ? Math.round(a / b * 100) : 0;
 const localDay = d => { d = d ? new Date(d) : new Date(); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; };
 const fmtDate = d => new Date(d).toLocaleDateString(undefined, {month:'short', day:'numeric', year:'numeric'});
@@ -2359,13 +2374,17 @@ V.lesson = (c, i) => {
     <div class="objective"><b>Learning objective:</b> ${esc(l.objective)}</div>
     <h2 class="sr">Teach me</h2>${paras(l.content)}
     ${l.example ? `<section class="ok" style="margin:22px 0"><h2 style="margin-top:0">Show me</h2>${paras(l.example)}</section>` : ''}
+    ${l.deeper ? `<section style="margin:22px 0"><h2>Go deeper</h2>${paras(l.deeper)}</section>` : ''}
     ${l.terms && l.terms.length ? `<section style="margin:22px 0"><h2>Key terms</h2><ul class="list">${l.terms.map(t => `<li><b>${esc(t.t)}</b> — ${esc(t.d)}</li>`).join('')}</ul></section>` : ''}
+    ${l.practice && l.practice.length ? `<section style="margin:22px 0"><h2>Practice exercises</h2><p class="muted small">Work each one on paper or in your notes below, then open the model answer to check your thinking.</p>
+      ${l.practice.map((p, k) => `<div class="band" style="box-shadow:none;margin-bottom:10px"><p style="font-weight:600">Exercise ${k + 1}</p>${paras(p.task)}<details><summary>Show the model answer</summary><div style="margin-top:8px">${paras(p.answer)}</div></details></div>`).join('')}</section>` : ''}
     ${l.quiz && l.quiz.length ? `<section style="margin:22px 0" id="qc"><h2>Quick check</h2><p class="muted small">Answer to see the explanation. These count toward your practice total.</p>
       ${l.quiz.map((q, k) => { const picked = LQ[key + ':' + k]; return `<div class="band" style="box-shadow:none;margin-bottom:10px"><p style="font-weight:600">${k + 1}. ${esc(q.q)}</p><div class="opts">
       ${q.choices.map((ch, n) => { const cls = picked === undefined ? '' : (n === q.answer ? 'right' : n === picked ? 'wrong' : ''); return `<button class="opt ${cls}" data-act="lessonAnswer" data-key="${esc(key + ':' + k)}" data-n="${n}" data-c="${c.id}" data-i="${i}" data-k="${k}" ${picked === undefined ? '' : 'disabled'}><span class="k">${'ABCD'[n]}</span><span>${esc(ch)}</span></button>`; }).join('')}</div>
       ${picked === undefined ? '' : `<div class="fb ${picked === q.answer ? 'good' : 'bad'}"><b>${picked === q.answer ? 'Correct.' : 'Not quite.'}</b> ${picked === q.answer ? '' : 'The answer is ' + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 0">${esc(q.explanation)}</p></div>`}</div>`; }).join('')}</section>` : ''}
     ${l.apply ? `<section style="margin:22px 0"><h2>Apply it</h2><p>${esc(l.apply)}</p><label class="sr" for="ap">My work for this task</label><textarea id="ap" data-note="apply:${esc(key)}" maxlength="5000" placeholder="Write your work here. It saves on this device.">${esc(S.lessonNotes['apply:' + key] || '')}</textarea>
       <div class="row" style="margin-top:8px"><button class="btn sm quiet" data-act="saveApply" data-c="${c.id}" data-i="${i}">Save to my portfolio</button></div></section>` : ''}
+    ${l.sources && l.sources.length ? `<section style="margin:22px 0"><h2>Sources and further reading</h2><ul class="list small">${l.sources.map(s => `<li><a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a></li>`).join('')}</ul></section>` : ''}
     <div class="row" style="margin-top:18px"><button class="btn ${d ? 'quiet' : ''}" data-act="toggleLesson" data-c="${c.id}" data-i="${i}" aria-pressed="${d}">${d ? '✓ Completed (undo)' : 'Mark lesson complete'}</button>
     ${l.quiz && l.quiz.length ? '' : `<button class="btn ghost" data-act="startSet" data-k="${c.slug}" data-n="3">Quick check: 3 questions</button>`}</div>
     <p class="tiny muted" style="margin-top:8px">You record your own progress. This does not verify attendance or mastery.${l.quiz && l.quiz.length ? '' : ' The quick check draws from this course\'s question bank.'}</p></article>

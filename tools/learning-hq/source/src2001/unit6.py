@@ -105,7 +105,7 @@ Options for help:
 - Interns, with care: unpaid internships at for-profit businesses must meet strict legal tests under the Fair Labor Standards Act; when in doubt, pay them.
 - Outsourcing whole functions, such as payroll or fulfillment.
 
-Employee or contractor? The difference matters legally. Employers control how, when and where employees work, provide tools and training and pay taxes on their wages. Contractors control how they do the work, often have multiple clients and use their own tools. The IRS and the Department of Labor look at the whole relationship; misclassifying an employee as a contractor can lead to back taxes and penalties. Contractors who earn $600 or more in a year typically receive a Form 1099 from the business (check current IRS thresholds).
+Employee or contractor? The difference matters legally. Employers control how, when and where employees work, provide tools and training and pay taxes on their wages. Contractors control how they do the work, often have multiple clients and use their own tools. The IRS and the Department of Labor look at the whole relationship; misclassifying an employee as a contractor can lead to back taxes and penalties. A business that pays a contractor $2,000 or more for services in a year generally must file Form 1099-NEC and send the contractor a copy. That threshold rose from $600 for payments made in 2026 and is indexed for inflation from 2027, so check the current IRS instructions each year.
 
 Basic employer responsibilities:
 - Get an EIN, verify work eligibility with Form I-9, and have employees complete Form W-4.
