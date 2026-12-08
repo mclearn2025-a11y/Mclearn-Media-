@@ -97,5 +97,5 @@ META = {
          "notes": "Strong responses quote the clues Darnell missed (the frown, the patches). Vocabulary ('worn') can be part of the analysis, but the clearest significant need is inference about character feelings, motives and theme."},
     ],
     "finalTest": {"count": 60, "note": "Superseded by the timed full-length exam."},
-    "bankSegments": [483, 583],
+    "bankSegments": [483, 583, 683],
 }
