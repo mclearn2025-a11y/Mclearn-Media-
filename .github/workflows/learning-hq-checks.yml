@@ -1,0 +1,59 @@
+# Learning HQ checks: run on every push and pull request. Free (GitHub Actions minutes on a public repo).
+#  1. Content: answer keys, choices, explanations, exam categories, course files (fails the check on errors).
+#  2. Build: learn/index.html matches the sources, the app script has no syntax errors, offline files exist.
+#  3. Links: every external link in the courses and the app (report only; sites that block robots are skipped).
+# Results appear in the Actions tab; a red check means something needs fixing before learners see it.
+name: Learning HQ checks
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 9 * * 1'   # weekly link check, Mondays
+jobs:
+  content:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Content checks (questions, answer keys, categories)
+        run: python3 -I tools/learning-hq/tests/check_content.py
+      - name: Items worth a human look (never fails)
+        run: |
+          python3 -I tools/learning-hq/tests/check_content.py --warnings > review.txt || true
+          { echo '### Learning HQ content review'; echo; echo '```'; tail -n 60 review.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Build checks (page matches sources, offline files, course counts)
+        run: python3 -I tools/learning-hq/tests/check_build.py
+      - name: App script syntax
+        run: node --check /tmp/learnhq-app.js
+  links:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect links
+        run: python3 -I tools/learning-hq/tests/list_links.py > links.txt && wc -l links.txt
+      - name: Check links
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress --max-concurrency 8 --timeout 25 --max-retries 2
+            --accept 200..=299,401,403,405,429,999
+            --user-agent "Mozilla/5.0 (compatible; McLearn link check)"
+            links.txt
+          output: lychee-report.md
+          fail: false
+          jobSummary: true
+      - name: Flag broken links
+        run: |
+          if grep -q '\[ERROR\]\|\[404\]\|\[410\]' lychee-report.md 2>/dev/null; then
+            echo "::warning::Some course links look broken. Open the job summary for the list."
+          fi

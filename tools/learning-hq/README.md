@@ -47,3 +47,19 @@ Open the app at `#studio`, choose a course, and use each lesson's script to reco
 ## Cloud features (free tier)
 
 Accounts, sync, groups, classes, certificates and portfolios are served by Cloudflare Pages Functions with a D1 database, configured in `wrangler.toml` at the repository root. The tables are created automatically on first use. If the cloud part ever fails to deploy, the workflow publishes the static app anyway, and the app keeps working offline without accounts. The cloud tutor uses Workers AI (Gemma) and is capped in code at 200 questions a day for the whole site and 25 per visitor, which stays inside Cloudflare's free daily allowance.
+
+## Automatic checks on every push
+
+`.github/workflows/learning-hq-checks.yml` runs on every push (free on GitHub Actions). Open the **Actions** tab to see results.
+
+- **Content** (`tests/check_content.py`): every question has a valid answer key, distinct choices, an explanation and an exam category; no question appears twice with different answers. A red check means fix it before learners see it. Items that only deserve a human look (for example, an explanation that quotes a different choice) are listed in the job summary and never fail.
+- **Build** (`tests/check_build.py`): `learn/index.html` matches the sources, the app script has no syntax errors, offline files and icons exist, and question counts in `FULL` match the course files.
+- **Links** (`tests/list_links.py` + lychee): every external link in the courses and the app, also weekly on Mondays. Report only; sites that block robots are skipped.
+
+Run them yourself from the repository root: `python3 -I tools/learning-hq/tests/check_content.py --warnings` and `python3 -I tools/learning-hq/tests/check_build.py`.
+
+## Worked math solutions, glossary, printing and reports (`source/quality.js`)
+
+- **Step-by-step solutions:** `src<test>/steps*.py` holds `STEPS = {exact question text: [step, step, ...]}`. `merge.py` attaches them to matching bank questions and quick checks.
+- **Glossary** (`#glossary-<course>`) is built from each lesson's key terms; **Practice on paper** (`#printset-<course>`) prints a set with an answer key.
+- **Report a problem** saves the report on the learner's device and opens an email to `REQUEST_EMAIL` (in `info.js`).
