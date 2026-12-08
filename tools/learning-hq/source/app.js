@@ -402,7 +402,7 @@ V.lesson = (c, i) => {
     ${l.quiz && l.quiz.length ? `<section style="margin:22px 0" id="qc"><h2>Quick check</h2><p class="muted small">Answer to see the explanation. These count toward your practice total.</p>
       ${l.quiz.map((q, k) => { const picked = LQ[key + ':' + k]; return `<div class="band" style="box-shadow:none;margin-bottom:10px"><p style="font-weight:600">${k + 1}. ${esc(q.q)}</p><div class="opts">
       ${q.choices.map((ch, n) => { const cls = picked === undefined ? '' : (n === q.answer ? 'right' : n === picked ? 'wrong' : ''); return `<button class="opt ${cls}" data-act="lessonAnswer" data-key="${esc(key + ':' + k)}" data-n="${n}" data-c="${c.id}" data-i="${i}" data-k="${k}" ${picked === undefined ? '' : 'disabled'}><span class="k">${'ABCD'[n]}</span><span>${esc(ch)}</span></button>`; }).join('')}</div>
-      ${picked === undefined ? '' : `<div class="fb ${picked === q.answer ? 'good' : 'bad'}" role="status" tabindex="-1"><b>${picked === q.answer ? 'Correct.' : 'Not quite.'}</b> ${picked === q.answer ? '' : 'The answer is ' + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 0">${esc(q.explanation)}</p></div>`}</div>`; }).join('')}</section>` : ''}
+      ${picked === undefined ? '' : `<div class="fb ${picked === q.answer ? 'good' : 'bad'}" role="status" tabindex="-1"><b>${picked === q.answer ? 'Correct.' : 'Not quite.'}</b> ${picked === q.answer ? '' : 'The answer is ' + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 0">${esc(q.explanation)}</p>${solveHTML(q)}</div>`}</div>`; }).join('')}</section>` : ''}
     ${l.apply ? `<section style="margin:22px 0"><h2>Apply it</h2><p>${esc(l.apply)}</p><label class="sr" for="ap">My work for this task</label><textarea id="ap" data-note="apply:${esc(key)}" maxlength="5000" placeholder="Write your work here. It saves on this device.">${esc(S.lessonNotes['apply:' + key] || '')}</textarea>
       <div class="row" style="margin-top:8px"><button class="btn sm quiet" data-act="saveApply" data-c="${c.id}" data-i="${i}">Save to my portfolio</button></div></section>` : ''}
     ${l.sources && l.sources.length ? `<section style="margin:22px 0"><h2>Sources and further reading</h2><ul class="list small">${l.sources.map(s => `<li><a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a></li>`).join('')}</ul></section>` : ''}
@@ -442,7 +442,7 @@ V.practice = key => {
     <div class="score">${P.score}/${P.list.length}</div><p>${p}% correct. ${p >= 80 ? 'Strong work. Try a new course or a mixed review next.' : p >= 50 ? 'Good progress. Review the missed questions below, then retry them.' : 'Revisit the lessons, then retry the questions you missed.'}</p>
     <p class="tiny muted">Informal practice result. Not an official exam score or a measure of professional qualification.</p>
     <div class="row">${P.missed.length ? `<button class="btn" data-act="retrySet">Retry ${P.missed.length} missed</button>` : ''}<button class="btn quiet" data-act="restartSet">Start a new set</button><a class="btn ghost" href="${back}">Done</a></div></div>
-    ${P.missed.length ? `<section class="sec qbox"><h2>Review what you missed</h2>${P.missed.map(m => { const q = byId(m.c).questions[m.qi]; return `<details><summary>${esc(q.q)}</summary><p style="margin-top:10px"><b>Answer:</b> ${esc(q.choices[q.answer])}</p><p>${esc(q.explanation)}</p></details>`; }).join('')}</section>` : ''}`;
+    ${P.missed.length ? `<section class="sec qbox"><h2>Review what you missed</h2>${P.missed.map(m => { const q = byId(m.c).questions[m.qi]; return `<details><summary>${esc(q.q)}</summary><p style="margin-top:10px"><b>Answer:</b> ${esc(q.choices[q.answer])}</p><p>${esc(q.explanation)}</p>${solveHTML(q)}</details>`; }).join('')}</section>` : ''}`;
   }
   const it = P.list[P.i], c = byId(it.c), q = c.questions[it.qi], ans = P.picked !== null;
   return `<p class="small"><a href="${back}">${key === 'mixed' ? 'Practice lab' : esc(title)}</a></p><div class="band qbox">
@@ -451,7 +451,7 @@ V.practice = key => {
     <p class="tiny muted kbd" style="margin:8px 0 0">Tip: on a keyboard, press A, B, C or D to answer.</p>
     ${psg(c, q)}<h1 class="qtext" tabindex="-1">${esc(q.q)}</h1>
     <div class="opts" role="group" aria-label="Answer choices">${it.order.map((k, n) => { const cls = ans ? (k === q.answer ? 'right' : k === P.picked ? 'wrong' : '') : ''; return `<button class="opt ${cls}" data-act="answer" data-k="${k}" ${ans ? 'disabled' : ''}><span class="k">${'ABCD'[n]}</span><span>${esc(q.choices[k])}</span></button>`; }).join('')}</div>
-    ${ans ? `<div class="fb ${P.picked === q.answer ? 'good' : 'bad'}" role="status"><b>${P.picked === q.answer ? 'Correct.' : 'Not quite.'}</b> ${P.picked === q.answer ? '' : 'The answer is ' + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 12px">${esc(q.explanation)}</p>
+    ${ans ? `<div class="fb ${P.picked === q.answer ? 'good' : 'bad'}" role="status"><b>${P.picked === q.answer ? 'Correct.' : 'Not quite.'}</b> ${P.picked === q.answer ? '' : 'The answer is ' + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 12px">${esc(q.explanation)}</p>${solveHTML(q)}
     <button class="btn" data-act="nextQ" id="nextq">${P.i + 1 === P.list.length ? 'See results' : 'Next question'}</button></div>` : ''}</div>`;
 };
 

@@ -89,6 +89,19 @@ def build(tag):
         start = end
     bank[:] = out_bank
 
+    # Optional steps*.py hold STEPS = {exact question text: [step, step, ...]}: a worked, step-by-step
+    # solution shown after the explanation. They match bank questions and lesson quick checks by text.
+    step_map = {}
+    for path in sorted(glob.glob(os.path.join(folder, 'steps*.py'))):
+        step_map.update(load(folder, os.path.basename(path)[:-3]).STEPS)
+    if step_map:
+        used = set()
+        for q in bank + [q for u in units for l in u['lessons'] for q in (l.get('quiz') or [])]:
+            if q['q'] in step_map:
+                q['steps'] = list(step_map[q['q']]); used.add(q['q'])
+        missing = set(step_map) - used
+        assert not missing, 'steps file names unknown questions: ' + '; '.join(sorted(missing))[:500]
+        print('  worked solutions:', len(used))
     course = dict(meta)
     course['units'] = units
     course['questions'] = bank

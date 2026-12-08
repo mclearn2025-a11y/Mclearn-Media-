@@ -123,3 +123,10 @@ function reportAfterRender(){
   if (h === 'request' && reportList().length && !document.getElementById('myreports')) main.insertAdjacentHTML('beforeend', `<section class="sec band" id="myreports"><h2>My problem reports</h2><p class="muted small">Saved on this device. Email or copy one again if it didn't send.</p><ul class="list">${reportList().map(r => `<li><b>${esc(r.kind)}</b> <span class="muted tiny">· ${esc(r.course)} · ${esc(fmtDate(r.date))}</span>${r.note ? `<p class="small" style="margin:4px 0">${esc(r.note)}</p>` : ''}
     <div class="row" style="margin-top:6px">${REQUEST_EMAIL ? `<button class="btn sm quiet" data-act="rptMail" data-id="${esc(r.id)}">Email</button>` : ''}<button class="btn sm quiet" data-act="rptCopy" data-id="${esc(r.id)}">Copy</button><button class="btn sm ghost" data-act="rptDel" data-id="${esc(r.id)}">Delete</button></div></li>`).join('')}</ul></section>`);
 }
+
+/* ===================== Step-by-step solutions =====================
+   Questions with a "steps" list (from src<test>/steps*.py) show a worked solution under the explanation. */
+function solveHTML(q){
+  if (!q || !Array.isArray(q.steps) || !q.steps.length) return '';
+  return `<details class="steps-sol"><summary>Show the step-by-step solution</summary><ol>${q.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol></details>`;
+}
