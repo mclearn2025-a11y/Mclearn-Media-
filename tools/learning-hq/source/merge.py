@@ -55,6 +55,11 @@ def build(tag):
             for n, (q, choices, answer, why) in enumerate(ps['qs']):
                 bank.append({'q': q, 'choices': list(choices), 'answer': answer, 'explanation': why,
                              'category': ps['cat'], 'p': ps['id'], 'pn': n})
+        # LISTEN = [(category, recording, q, choices, answer, why)] adds listening items: the app reads the
+        # recording aloud with the device's voice and offers a transcript.
+        for cat, audio, q, choices, answer, why in getattr(m, 'LISTEN', []):
+            bank.append({'q': q, 'choices': list(choices), 'answer': answer, 'explanation': why,
+                         'category': cat, 'audio': audio})
         for suffix in ('', '2', '3', '4'):
             items = getattr(m, 'Q' + suffix, None)
             if not items:
@@ -118,6 +123,10 @@ def build(tag):
     print('%s: units %d, lessons %d, words %d, quick checks %d, bank %d, dupes %d'
           % (meta['id'], len(units), lessons, words, quick, len(bank), dupes))
     print('  categories:', cats)
+    if passages:
+        pass
+    if any(b.get('audio') for b in bank):
+        print('  listening items %d' % sum(1 for b in bank if b.get('audio')))
     if passages:
         print('  passage sets %d, passage questions %d' % (len(passages), sum(1 for b in bank if b.get('p'))))
     print('  answer positions:', pos, '| bytes:', os.path.getsize(out))

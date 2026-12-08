@@ -159,3 +159,20 @@ document.addEventListener('keydown', e => {
 });
 if (DEV.installed()) document.documentElement.classList.add('installed');
 netState();
+
+/* Play a listening item. Lines that start with a speaker label are read in turn; when the device has a second
+   English voice, the second speaker uses it, so a conversation sounds like two people. */
+Object.assign(A, {
+  playAudio(b){
+    if (!DEV.speech) return;
+    speakStop(); speechSynthesis.cancel();
+    const parts = b.dataset.a.split(/(?=\b(?:Teacher|Student(?: \d)?|Parent|Colleague|Counselor|Speaker):)/).map(x => x.trim()).filter(Boolean);
+    const vs = voiceList(), mine = S.voice && vs.find(v => v.voiceURI === S.voice), v1 = mine || vs[0], v2 = vs.find(v => v !== v1 && v.lang === (v1 && v1.lang)) || vs.find(v => v !== v1) || v1, who = [];
+    parts.forEach(p => { const m = p.match(/^([A-Z][a-z]+(?: \d)?):\s*/), name = m ? m[1] : '', text = (m ? p.slice(m[0].length) : p).replace(/\[[^\]]*\]/g, ' ').replace(/\.\.\./g, ', ');
+      if (name && !who.includes(name)) who.push(name);
+      const u = new SpeechSynthesisUtterance(text), v = who.indexOf(name) % 2 === 1 ? v2 : v1;
+      if (v) { u.voice = v; u.lang = v.lang; } else u.lang = 'en-US';
+      u.rate = Math.min(1, S.speechRate || 1); speechSynthesis.speak(u); });
+    b.textContent = '▶ Play it again';
+  }
+});

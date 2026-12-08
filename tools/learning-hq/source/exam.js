@@ -25,7 +25,7 @@ const EXAMS = {
       ['Planning and Implementing Instruction', 28, ['Planning and Implementing Instruction']],
       ['Assessment and Evaluation', 18, ['Assessment and Evaluation']],
       ['Culture', 13, ['Culture']],
-      ['Professionalism and Advocacy', 13, ['Professionalism and Advocacy']]]}], note:'The real test includes listening questions with audio throughout. This practice version uses written transcripts for those.'},
+      ['Professionalism and Advocacy', 13, ['Professionalism and Advocacy']]]}], note:'The real test includes questions with an audio component. Listening questions here play a recording with your device\'s read-aloud voice, and each has a transcript if you can\'t use audio.'},
   praxis5355:{name:'Praxis Special Education: Foundational Knowledge (5355)', scale:'Scaled score from 100 to 200', pass:'ETS recommended a passing score of 145, and states set their own. Check your state.',
     sections:[{name:'Special Education Foundations', count:120, minutes:120, cats:[
       ['Human Development and Individual Learning Differences', 32, ['Human Development and Individual Learning Differences']],

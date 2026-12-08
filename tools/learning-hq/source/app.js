@@ -44,7 +44,7 @@ courses.forEach(c => {
 const FULL = {
   praxis5358:{file:'courses/praxis5358.json', version:2, lessons:34, questions:474},
   praxis5412:{file:'courses/praxis5412.json', version:2, lessons:34, questions:486},
-  praxis5362:{file:'courses/praxis5362.json', version:2, lessons:34, questions:476},
+  praxis5362:{file:'courses/praxis5362.json', version:2, lessons:34, questions:516},
   praxis5355:{file:'courses/praxis5355.json', version:2, lessons:34, questions:478},
   act:{file:'courses/act.json', version:2, lessons:34, questions:631},
   sat:{file:'courses/sat.json', version:2, lessons:34, questions:465},
@@ -183,7 +183,10 @@ const missedIn = c => c.questions.map((q, i) => i).filter(i => S.qLast[c.id + ':
 /* Passage-based questions (q.p names a passage in c.passages): the passage shows above the question.
    Blocks are split on blank lines; a block whose lines start with | is a table (first row is the header). */
 const psgBody = t => t.split(/\n\s*\n/).map((b, n) => /^\s*\|/.test(b) ? `<div class="tblwrap"><table class="psgt">${b.trim().split('\n').map((r, k) => `<tr>${r.trim().replace(/^\||\|$/g, '').split('|').map(x => k ? `<td>${esc(x.trim())}</td>` : `<th>${esc(x.trim())}</th>`).join('')}</tr>`).join('')}</table></div>` : /^#{1,3} /.test(b) ? `<h3>${esc(b.replace(/^#+ /, ''))}</h3>` : `<p>${esc(b.trim())}</p>`).join('');
-const psg = (c, q) => { const x = q && q.p && c && c.passages && c.passages[q.p]; return x ? `<details class="passage" open><summary>${esc(x.title)}</summary><div class="psgtext" tabindex="0">${psgBody(x.text)}</div></details>` : ''; };
+const psg = (c, q) => { const x = q && q.p && c && c.passages && c.passages[q.p]; return (x ? `<details class="passage" open><summary>${esc(x.title)}</summary><div class="psgtext" tabindex="0">${psgBody(x.text)}</div></details>` : '') + (q && q.audio ? audioBox(q.audio) : ''); };
+/* Listening items (q.audio): played with the device's read-aloud voice; the transcript is there for anyone who can't use audio. */
+const audioBox = t => `<div class="passage listen"><div class="row" style="align-items:center;padding:10px 14px">${'speechSynthesis' in window ? `<button class="btn" data-act="playAudio" data-a="${esc(t)}">▶ Play the recording</button><span class="small muted">Listen first, then answer. You can play it again.</span>` : `<span class="small">This device can't play the recording. Read the transcript below.</span>`}</div>
+  <details style="padding:0 14px 10px"${'speechSynthesis' in window ? '' : ' open'}><summary class="small">Show the transcript</summary><div class="psgtext">${t.split(/(?=\b(?:Teacher|Student(?: \d)?|Parent|Colleague|Counselor|Speaker):)/).map(l => `<p>${esc(l.trim())}</p>`).join('')}</div></details></div>`;
 /* Keep the questions of one passage together and in order, wherever the set landed. */
 const keepSets = (list, c) => { const seen = {}, out = []; list.forEach(x => { const p = c.questions[x.qi].p; if (!p) out.push(x); else if (!seen[p]) { seen[p] = list.filter(y => c.questions[y.qi].p === p).sort((a, b) => c.questions[a.qi].pn - c.questions[b.qi].pn); out.push(...seen[p]); } }); return out; };
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
