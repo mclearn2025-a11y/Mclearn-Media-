@@ -186,6 +186,6 @@ function studyAfterRender(){
   const h = location.hash.slice(1), m = h.match(/^course-(.+)$/) || h.match(/^guide-(.+)$/);
   if (!m || !bySlug(m[1]) || !bySlug(m[1]).full) return;
   const c = bySlug(m[1]);
-  if (h.startsWith('course-')) { const g = document.querySelector(`#main a[href="#guide-${c.slug}"]`); if (g && !document.querySelector(`#main a[href="#glossary-${c.slug}"]`)) g.insertAdjacentHTML('afterend', `<a class="btn sm quiet" href="#glossary-${c.slug}">Glossary A to Z</a><a class="btn sm quiet" href="#printset-${c.slug}">Practice on paper</a>`); }
-  else { const r = document.querySelector('#main .sech .row'); if (r && !r.querySelector('[href^="#glossary-"]')) r.insertAdjacentHTML('beforeend', `<a class="btn quiet" href="#glossary-${c.slug}">Glossary A to Z</a><a class="btn quiet" href="#printset-${c.slug}">Practice on paper</a>`); }
+  if (h.startsWith('course-')) { const g = document.querySelector(`#main a[href="#guide-${c.slug}"]`); if (g && !document.querySelector(`#main a[href="#glossary-${c.slug}"]`)) g.insertAdjacentHTML('afterend', `<a class="btn sm quiet" href="#glossary-${c.slug}">Glossary A to Z</a><a class="btn sm quiet" href="#printset-${c.slug}">Practice on paper</a><a class="btn sm quiet" href="#pack-${c.slug}">Study pack</a>`); }
+  else { const r = document.querySelector('#main .sech .row'); if (r && !r.querySelector('[href^="#glossary-"]')) r.insertAdjacentHTML('beforeend', `<a class="btn quiet" href="#glossary-${c.slug}">Glossary A to Z</a><a class="btn quiet" href="#printset-${c.slug}">Practice on paper</a><a class="btn quiet" href="#pack-${c.slug}">Study pack</a>`); }
 }

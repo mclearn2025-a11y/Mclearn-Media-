@@ -17,7 +17,7 @@ const ES = {
   'Today':'Hoy', 'Practice':'Práctica', 'Portfolio':'Portafolio', 'Pathway':'Ruta', 'Help':'Ayuda', 'Request a class':'Pedir una clase',
   'Terms of Use':'Términos de uso', 'Privacy':'Privacidad', 'Virtual professor':'Profesor virtual', 'Course counselor':'Consejero de cursos',
   'AI tutor':'Tutor de IA', 'Daily review':'Repaso diario', 'Insights':'Análisis', 'Test-day toolkit':'Kit para el día del examen',
-  'Groups and classes':'Grupos y clases', 'School and district':'Escuela y distrito', 'Help and how-to':'Ayuda y guía', 'Account and sync':'Cuenta y sincronización', 'Study coach':'Entrenador de estudio',
+  'Groups and classes':'Grupos y clases', 'School and district':'Escuela y distrito', 'Study packs':'Paquetes de estudio', 'Help and how-to':'Ayuda y guía', 'Account and sync':'Cuenta y sincronización', 'Study coach':'Entrenador de estudio',
   'Skip to content':'Saltar al contenido', 'Learning Headquarters':'Centro de Aprendizaje', 'Learning center':'Centro de aprendizaje', 'Study':'Estudiar',
   'Streaks and badges':'Rachas e insignias', 'Help and info':'Ayuda e información', 'Video studio':'Estudio de video',
   'Learn something. Build something. Move forward.':'Aprende algo. Construye algo. Sigue adelante.', 'Offline':'Sin conexión', 'Learner':'Estudiante',
