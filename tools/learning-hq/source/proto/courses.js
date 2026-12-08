@@ -630,6 +630,23 @@ Confirm current subtest cut scores, testing rules, and score-reporting details w
   },
 
   {
+    id:"workkeys",
+    division:"academic",
+    category:"Career readiness",
+    title:"ACT WorkKeys Trainer (NCRC)",
+    description:"Train for the three ACT WorkKeys tests behind the National Career Readiness Certificate: Applied Math, Graphic Literacy and Workplace Documents, plus Workplace Observation and Applied Technology trainers.",
+    level:"Beginner to advanced",
+    duration:12,
+    lessons:[
+      {
+        title:"What ACT WorkKeys is and who uses it",
+        content:`ACT WorkKeys tests measure workplace skills. Scoring level 3 or higher on Applied Math, Graphic Literacy and Workplace Documents earns the National Career Readiness Certificate at the Bronze, Silver, Gold or Platinum level.`,
+        objective:"Describe the WorkKeys tests and how the NCRC levels are earned."
+      }
+    ]
+  },
+
+  {
     id:"act",
     division:"academic",
     category:"Exam preparation",

@@ -1322,6 +1322,23 @@ Confirm current subtest cut scores, testing rules, and score-reporting details w
   },
 
   {
+    id:"workkeys",
+    division:"academic",
+    category:"Career readiness",
+    title:"ACT WorkKeys Trainer (NCRC)",
+    description:"Train for the three ACT WorkKeys tests behind the National Career Readiness Certificate: Applied Math, Graphic Literacy and Workplace Documents, plus Workplace Observation and Applied Technology trainers.",
+    level:"Beginner to advanced",
+    duration:12,
+    lessons:[
+      {
+        title:"What ACT WorkKeys is and who uses it",
+        content:`ACT WorkKeys tests measure workplace skills. Scoring level 3 or higher on Applied Math, Graphic Literacy and Workplace Documents earns the National Career Readiness Certificate at the Bronze, Silver, Gold or Platinum level.`,
+        objective:"Describe the WorkKeys tests and how the NCRC levels are earned."
+      }
+    ]
+  },
+
+  {
     id:"act",
     division:"academic",
     category:"Exam preparation",
@@ -2276,8 +2293,10 @@ const APP_NAME = 'McLearn Media Learning Headquarters';
 const LESSON_MIN = 5;           // fallback minutes for a lesson with no text
 const Q_MIN = 1.5;              // estimated minutes credited per practice question
 const ID_MAP = {'praxis-5358':'praxis5358','praxis-5412':'praxis5412','praxis-5362':'praxis5362','praxis-5355':'praxis5355','act-prep':'act','sat-prep':'sat','entrepreneurship':'entrepreneurship','filmmaking':'filmmaking','music':'music','writing':'publishing','ai-productivity':'ai','leadership':'leadership'};
-const PUBLISHER = {praxis5358:'ETS',praxis5412:'ETS',praxis5362:'ETS',praxis5355:'ETS',praxis_plt:'ETS',praxis5752:'ETS',praxis5205:'ETS',for890:'Pearson',act:'ACT, Inc.',sat:'College Board'};
+const PUBLISHER = {praxis5358:'ETS',praxis5412:'ETS',praxis5362:'ETS',praxis5355:'ETS',praxis_plt:'ETS',praxis5752:'ETS',praxis5205:'ETS',for890:'Pearson',act:'ACT, Inc.',sat:'College Board',workkeys:'ACT, Inc.'};
 const EXTRA_DEFAULTS = {
+  workkeys:{tags:['career','workforce','math','reading'],refs:[['ACT WorkKeys assessments','https://www.act.org/content/act/en/products-and-services/act-workkeys/act-workkeys-assessments.html'],['ACT WorkKeys National Career Readiness Certificate','https://www.act.org/certificate/'],['CareerOneStop: find an American Job Center','https://www.careeronestop.org/']],
+    projects:[{title:'Job posting match',prompt:'Find three job postings you want that mention WorkKeys or the NCRC. Write the level each asks for, your current practice estimate on each test, and the gap you will close first.'},{title:'Workplace math from a real project',prompt:'Plan a real task (painting a room, ordering supplies, a delivery route). Write a level 6 or 7 problem with two options and at least two unit conversions, solve it, and show every step.'},{title:'Read and apply a policy',prompt:'Take a real policy from work or school. Write three situations it does not describe directly and decide each one using its wording and purpose, as in Unit 6.'}]},
   praxis5205:{tags:['teaching','educator','reading'],refs:[['ETS Praxis Teaching Reading: Elementary (5205)','https://praxis.ets.org/test/5205.html'],['What Works Clearinghouse: Foundational reading skills practice guide','https://ies.ed.gov/ncee/wwc/PracticeGuide/21']],
     projects:[{title:'Analyze a running record',prompt:'Take a running record of a student (or use one from the course). Calculate accuracy, group the errors by pattern, and write one need and one strategy with steps.'},{title:'Vocabulary routine',prompt:'Choose three Tier 2 words from a read-aloud. Write student-friendly definitions, two examples each and one activity where students use the words.'},{title:'Writing conference plan',prompt:'Read a student writing sample. Name one strength with a quote, the most important need, and the minilesson you would teach next.'}]},
   for890:{tags:['teaching','educator'],refs:[['Pearson Evaluation Systems: Foundations of Reading (find your state\'s testing site)','https://www.evaluationsystems.pearson.com/'],['What Works Clearinghouse: Foundational reading skills practice guide','https://ies.ed.gov/ncee/wwc/PracticeGuide/21']],
@@ -2330,7 +2349,8 @@ const FULL = {
   for890:{file:'courses/for890.json', version:2, lessons:34, questions:1000},
   praxis_plt:{file:'courses/praxis_plt.json', version:2, lessons:34, questions:1000},
   praxis5752:{file:'courses/praxis5752.json', version:2, lessons:34, questions:1000},
-  praxis5205:{file:'courses/praxis5205.json', version:2, lessons:34, questions:1000}
+  praxis5205:{file:'courses/praxis5205.json', version:2, lessons:34, questions:1000},
+  workkeys:{file:'courses/workkeys.json', version:1, lessons:34, questions:572}
 };
 const loading = {};
 function applyFull(c, d){
@@ -2383,6 +2403,7 @@ const PATHS = [
   {id:'college', name:'College Bound', who:'Students preparing for entrance tests and college writing', steps:['sat','act','publishing','ai'], tags:['college']},
   {id:'creator', name:'Creator Entrepreneur', who:'Artists turning creative work into a business', steps:['entrepreneurship','music','filmmaking','ai'], tags:['business','music','film']},
   {id:'storyteller', name:'Storyteller', who:'Writers and filmmakers developing their voice', steps:['publishing','filmmaking','entrepreneurship','leadership'], tags:['writing','film']},
+  {id:'career-ready', name:'Career Ready (WorkKeys NCRC)', who:'Job seekers, career changers and students earning a National Career Readiness Certificate', steps:['workkeys','ai','leadership','entrepreneurship'], tags:['career','workforce']},
   {id:'future-ready', name:'Future-Ready Professional', who:'Anyone building modern workplace skills', steps:['ai','leadership','entrepreneurship'], tags:['technology','leadership','business']}
 ];
 const VERIFY_STEPS = [
@@ -2432,7 +2453,8 @@ const $ = s => document.querySelector(s);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 // Paragraphs split on blank lines; lines starting "- " become a bulleted list and "1. " a numbered list.
 const paras = t => String(t || '').split(/\n\s*\n/).map(block => {
-  if (/^\s*\|/.test(block)) return psgBody(block);
+  if (/^\s*(\||%chart)/.test(block)) return psgBody(block);
+  if (/^\s*#{1,3} [^\n]+\s*$/.test(block)) return `<h3>${esc(block.trim().replace(/^#+ /, ''))}</h3>`;
   let out = '', text = [], list = null, items = [];
   const flushText = () => { if (text.length) out += `<p>${esc(text.join(' '))}</p>`; text = []; };
   const flushList = () => { if (list) out += `<${list} class="lesson-list">${items.map(i => `<li>${esc(i)}</li>`).join('')}</${list}>`; list = null; items = []; };
@@ -2462,7 +2484,14 @@ const accuracy = () => pct(S.correctAnswers, S.questionAttempts);
 const missedIn = c => c.questions.map((q, i) => i).filter(i => S.qLast[c.id + ':' + i] === 0);
 /* Passage-based questions (q.p names a passage in c.passages): the passage shows above the question.
    Blocks are split on blank lines; a block whose lines start with | is a table (first row is the header). */
-const psgBody = t => t.split(/\n\s*\n/).map((b, n) => /^\s*\|/.test(b) ? `<div class="tblwrap"><table class="psgt">${b.trim().split('\n').map((r, k) => `<tr>${r.trim().replace(/^\||\|$/g, '').split('|').map(x => k ? `<td>${esc(x.trim())}</td>` : `<th>${esc(x.trim())}</th>`).join('')}</tr>`).join('')}</table></div>` : /^#{1,3} /.test(b) ? `<h3>${esc(b.replace(/^#+ /, ''))}</h3>` : `<p>${esc(b.trim())}</p>`).join('');
+/* Passage blocks: "%chart ..." draws a chart (charts.js); lines starting with | form a table; "# " is a heading; other lines are text, and a single line break inside a block is kept. */
+const psgTable = rows => `<div class="tblwrap"><table class="psgt">${rows.map((r, k) => `<tr>${r.trim().replace(/^\||\|$/g, '').split('|').map(x => k ? `<td>${esc(x.trim())}</td>` : `<th>${esc(x.trim())}</th>`).join('')}</tr>`).join('')}</table></div>`;
+const psgBody = t => t.split(/\n\s*\n/).map(b => { if (/^\s*%chart/.test(b)) return chartSvg(b);
+  const out = [], lines = b.trim().split('\n'); let run = [], kind = null;
+  const flush = () => { if (run.length) out.push(kind === 't' ? psgTable(run) : `<p>${run.map(esc).join('<br>')}</p>`); run = []; };
+  lines.forEach(l => { const ln = l.trim(); if (/^#{1,3} /.test(ln)) { flush(); out.push(`<h3>${esc(ln.replace(/^#+ /, ''))}</h3>`); kind = null; return; }
+    const k = /^\|/.test(ln) ? 't' : 'p'; if (k !== kind) flush(); kind = k; run.push(ln); });
+  flush(); return out.join(''); }).join('');
 const psg = (c, q) => { const x = q && q.p && c && c.passages && c.passages[q.p]; return (x ? `<details class="passage" open><summary>${esc(x.title)}</summary><div class="psgtext" tabindex="0">${psgBody(x.text)}</div></details>` : '') + (q && q.audio ? audioBox(q.audio) : ''); };
 /* Listening items (q.audio): played with the device's read-aloud voice; the transcript is there for anyone who can't use audio. */
 const audioBox = t => `<div class="passage listen"><div class="row" style="align-items:center;padding:10px 14px">${'speechSynthesis' in window ? `<button class="btn" data-act="playAudio" data-a="${esc(t)}">▶ Play the recording</button><span class="small muted">Listen first, then answer. You can play it again.</span>` : `<span class="small">This device can't play the recording. Read the transcript below.</span>`}</div>
@@ -2822,6 +2851,21 @@ const EXAMS = {
       ['Official test framework and open-response scoring (NES study guide)', 'https://www.il.nesinc.com/Content/StudyGuide/SA_SG_CRI_890.htm', 'How the open responses are scored: the 4-point scale and the four performance characteristics.'],
       ['Pearson Evaluation Systems: find your state\'s testing site', 'https://www.evaluationsystems.pearson.com/', 'Registration, testing policies and your state\'s passing score.']],
     note:'Multiple choice is about 80% of the score and the two open-response assignments about 20%. Question counts per subarea are approximate.'},
+  workkeys:{name:'ACT WorkKeys NCRC tests (Applied Math, Graphic Literacy, Workplace Documents)', scale:'Each test reports a level score from 3 to 7 (or below 3) plus a scale score', pass:'There is no pass mark. The lowest of your three level scores sets your NCRC level: 3 Bronze, 4 Silver, 5 Gold, 6 Platinum. Employers and programs set the levels they want.', noPass:true,
+    sections:[{name:'Applied Math', count:34, minutes:55, cats:[['Applied Math', 34, ['Applied Math']]]},
+      {name:'Graphic Literacy', count:38, minutes:55, cats:[['Graphic Literacy', 38, ['Graphic Literacy']]]},
+      {name:'Workplace Documents', count:35, minutes:55, cats:[['Workplace Documents', 35, ['Workplace Documents']]]}],
+    /* Trainers for the other WorkKeys tests: practice by category, not part of the timed NCRC exam. */
+    extraCats:[['Workplace Observation (trainer)', 0, ['Workplace Observation']], ['Applied Technology (trainer)', 0, ['Applied Technology']]],
+    levels:{range:[3, 4, 5, 6, 7], cut:.75, floor:.6, tiers:[['Platinum', 6], ['Gold', 5], ['Silver', 4], ['Bronze', 3]],
+      note:'Your certificate level is set by your LOWEST test: Platinum needs level 6 or higher on all three, Gold 5, Silver 4, Bronze 3. Raise your weakest test first.',
+      how:'How the estimate works: each practice question is tagged with the WorkKeys level its skills match (McLearn\'s own tagging from ACT\'s published skill descriptions). You reach a level when you get at least 75% of the questions from level 3 up to that level right, and at least 60% of that level\'s own questions. ACT scores the real test differently, so treat this as a rough guide, never a promise of a level or certificate.'},
+    official:[['ACT WorkKeys: information for examinees', 'https://www.act.org/content/act/en/products-and-services/act-workkeys/workkeys-info-for-examinees.html', 'Official test lengths, what to bring, accommodations and how to find a test site. Testing is usually arranged through a school, college, workforce center or employer.'],
+      ['ACT WorkKeys assessments (all tests)', 'https://www.act.org/content/act/en/products-and-services/act-workkeys/act-workkeys-assessments.html', 'ACT\'s list of current WorkKeys assessments and what each measures.'],
+      ['National Career Readiness Certificate (NCRC)', 'https://www.act.org/certificate/', 'How the Bronze, Silver, Gold and Platinum levels are earned, plus the certificate FAQ and how to verify or share a certificate.'],
+      ['ACT WorkKeys NCRC levels graphic (PDF)', 'https://act.org/content/dam/act/unsecured/documents/ACT-WorkKeys-NCRC-Levels-Graphic.pdf', 'One-page summary of the certificate levels.'],
+      ['ACT WorkKeys online practice test scoring key (PDF)', 'https://www.act.org/content/dam/act/unsecured/documents/WorkKeys-Online-Practice-Test-Scoring-Key.pdf', 'Goes with ACT\'s free online practice tests. Ask your test site or workforce center how to open them.']],
+    note:'Real WorkKeys tests are taken one at a time, 55 minutes each in English (70 minutes for the Spanish versions), usually online, with a calculator and formula sheet allowed on Applied Math. You can take them on different days. This practice runs all three back to back; take a break between sections if you like.'},
   act:{name:'ACT (enhanced format)', scale:'Composite score from 1 to 36', pass:'There is no pass mark. Colleges publish the score ranges they look for.', noPass:true,
     sections:[{name:'English', count:50, minutes:35, match:['English']}, {name:'Math', count:45, minutes:50, match:['Math']}, {name:'Reading', count:36, minutes:40, match:['Reading']}, {name:'Science (optional)', count:40, minutes:40, match:['Science'], optional:true}],
     note:'The composite uses English, Math and Reading. Science is optional on the enhanced ACT.'},
@@ -2845,6 +2889,8 @@ function buildExam(c, half){
     idx.forEach(i => { const p = c.questions[i].p; if (p) (sets[p] = sets[p] || []).push(i); else one.push(i); });
     for (const s of shuffle(Object.values(sets))) if (out.length + s.length <= k) out.push(...s.sort((a, b) => c.questions[a].pn - c.questions[b].pn));
     for (const i of shuffle(one)) if (out.length < k) out.push(i);
+    /* Still short (every item belongs to a set, e.g. WorkKeys Graphic Literacy): finish with the first questions of an unused set, in order. */
+    for (const st of shuffle(Object.values(sets))) { if (out.length >= k) break; if (st.some(i => out.includes(i))) continue; out.push(...st.sort((a, b) => c.questions[a].pn - c.questions[b].pn).slice(0, k - out.length)); }
     return out.map(i => { used.add(i); return {c:c.id, qi:i, cat:label || c.questions[i].category || ''}; }); };
   for (const s of E.sections) {
     if (s.optional && half) continue;
@@ -2909,6 +2955,8 @@ function finishExam(auto){
   if ((P.wr || []).length) { rec.wr = P.wr.map((t, k) => ({t, title:c.written[t].title, words:wordCount(P.wrText[k]), score:null, points:c.written[t].points}));
     /* Keep each timed response in the portfolio so the learner can revise it later. */
     P.wr.forEach((t, k) => { const text = (P.wrText[k] || '').trim(); if (text) S.projects.unshift({id:uid(), course:c.id, title:'Timed written response: ' + c.written[t].title, text, date:rec.date}); }); }
+  /* Level-scored tests (WorkKeys): tally right answers by test and by the item's level (q.d, 3 to 7). */
+  const EX = EXAMS[c.id]; if (EX && EX.levels) { rec.levels = {}; P.list.forEach((it, n) => { const q = c.questions[it.qi]; if (!q.d) return; const k = it.cat || 'General', t = rec.levels[k] = rec.levels[k] || {}; t[q.d] = t[q.d] || [0, 0]; t[q.d][1]++; if (P.answers[n] === q.answer) t[q.d][0]++; }); }
   S.examHistory.unshift(rec); S.examHistory = S.examHistory.slice(0, 100);
   S.practiceHistory.unshift({course:c.id, date:rec.date, score, total:rec.total}); S.practiceHistory = S.practiceHistory.slice(0, 200);
   S.examLive = null; P.done = true; P.score = score; P.result = rec; startCourse(c);
@@ -2948,6 +2996,7 @@ V.examResult = () => {
     ${r.route ? `<p class="small">${Object.entries(r.route).map(([k, v]) => `${esc(k)}: you answered ${v.right} of ${v.of} right in module 1, so module 2 was the <b>${v.hard ? 'harder' : 'easier'}</b> version.`).join(' ')}${Object.values(r.route).some(v => !v.hard) ? ` On the real SAT, the highest scores need the harder second module, which you reach by getting about ${Math.round(ADAPT_CUT * 100)}% or more right in module 1 here.` : ''}</p>` : ''}
     <p class="small">Time used: ${fmtMin(r.used / 60)} of ${fmtMin(r.allowed / 60)}${r.timeUp ? ' (time ran out)' : ''}. ${r.unanswered ? r.unanswered + ' left unanswered.' : 'Every question answered.'}</p>
     <table class="stack"><thead><tr><th>Category</th><th class="num">Right</th><th class="num">Score</th></tr></thead><tbody>${Object.entries(r.cats).map(([k, [a, b]]) => `<tr><td>${esc(k)}</td><td class="num" data-l="Right">${a}/${b}</td><td class="num" data-l="Score">${pct(a, b)}%</td></tr>`).join('')}</tbody></table>
+    ${r.levels && E.levels ? levelView(r, E) : ''}
     <p class="tiny muted">Practice estimate only. Real exams convert raw points to a scaled score that differs by test form and state. This is not an official score.</p>
     <div class="row">${P.missed.length ? `<button class="btn" data-act="retrySet">Practice the ${P.missed.length} you missed</button>` : ''}<a class="btn quiet" href="#course-${c.slug}">See my readiness</a></div></div>
     ${r.wr ? writtenResultView(c, r) : ''}
@@ -2958,7 +3007,8 @@ V.examResult = () => {
 function readiness(c){
   const E = EXAMS[c.id]; if (!E) return null;
   const qs = c.questions.map((q, i) => ({q, r:S.qLast[c.id + ':' + i]}));
-  const sec = E.sections.find(s => s.cats);
+  /* Every scored section's categories count (multi-test exams like Core and WorkKeys), not just the first section's. */
+  const sec = E.sections.some(s => s.cats) ? {cats:E.sections.filter(s => s.cats && !s.optional).flatMap(s => s.cats)} : null;
   const groups = sec ? sec.cats.map(([label, w, names]) => ({label, w, rows:qs.filter(x => inCat(x.q, names))}))
     : E.sections.filter(s => !s.optional && !/module 2/.test(s.name)).map(s => ({label:s.name.replace(/, module \d/, ''), w:s.count, rows:qs.filter(x => inMatch(x.q, s.match))}));
   groups.forEach(g => { const a = g.rows.filter(x => x.r !== undefined); g.answered = a.length; g.right = a.filter(x => x.r === 1).length; g.acc = a.length ? pct(g.right, a.length) : null; });
@@ -3162,6 +3212,18 @@ document.addEventListener('input', e => { const t = e.target, d = t.dataset || {
 document.addEventListener('change', e => { const t = e.target, d = t.dataset || {};
   if (d.wrs !== undefined && P && P.done && P.result && P.result.wr) { const w = P.result.wr[+d.wrs]; w.score = t.value === '' ? null : +t.value; save(); redraw(); }
   else if (d.wrself) { S.wrSelf = S.wrSelf || {}; if (t.value === '') delete S.wrSelf[d.wrself]; else S.wrSelf[d.wrself] = +t.value; save(); } });
+
+/* WorkKeys-style level estimate: the highest level L at which the learner got at least E.levels.cut of all questions at
+   levels 3 to L right, and at least E.levels.floor of the level-L questions themselves. A rough McLearn practice rule, not ACT's scoring method. */
+function levelEstimate(t, E){ let best = null, r = 0, n = 0; for (const L of E.levels.range) { const x = t[L]; if (!x || !x[1]) continue; r += x[0]; n += x[1]; if (r / n >= E.levels.cut && x[0] / x[1] >= E.levels.floor) best = L; else break; } return best; }
+function levelView(r, E){
+  const rows = Object.entries(r.levels).map(([k, t]) => ({k, t, est:levelEstimate(t, E)}));
+  const low = rows.every(x => x.est !== null) ? Math.min(...rows.map(x => x.est)) : null, tier = E.levels.tiers.find(([, L]) => low !== null && low >= L);
+  return `<h2 style="margin-top:18px">Estimated level on each test</h2>
+    <table class="stack"><thead><tr><th>Test</th>${E.levels.range.map(L => `<th class="num">Level ${L}</th>`).join('')}<th class="num">Estimate</th></tr></thead><tbody>${rows.map(x => `<tr><td>${esc(x.k)}</td>${E.levels.range.map(L => `<td class="num" data-l="Level ${L}">${x.t[L] ? x.t[L][0] + '/' + x.t[L][1] : '–'}</td>`).join('')}<td class="num" data-l="Estimate"><b>${x.est === null ? 'Below ' + E.levels.range[0] : 'Level ' + x.est}</b></td></tr>`).join('')}</tbody></table>
+    ${rows.length === E.sections.filter(s => !s.optional).length ? `<p class="small"><b>${tier ? 'Certificate estimate: ' + esc(tier[0]) : 'Certificate estimate: not yet at Bronze'}.</b> ${esc(E.levels.note)}</p>` : ''}
+    <p class="tiny muted">${esc(E.levels.how)}</p>`;
+}
 
 V.learning = () => {
   const days = [...Array(7)].map((_, k) => { const d = new Date(); d.setDate(d.getDate() - (6 - k)); return d; });
@@ -3596,6 +3658,59 @@ Object.assign(A, {
   }
 });
 
+/* ===================== Charts inside passages (Graphic Literacy and any course) =====================
+   A passage block that starts with "%chart bar", "%chart line" or "%chart pie" is drawn as an SVG chart.
+   Lines after the first:  title: ...   y: axis label   series: A, B   then one data row per line, "Label: 12, 15".
+   Every chart also carries the same numbers as a hidden table for screen readers. Course authors edit the
+   numbers as plain text in the bank files, so a chart is as easy to update as a table. */
+const CHART_COLORS = ['#2f6fb3', '#d9822b', '#3a9a5b', '#8a5cc2'];
+const CHART_DASH = ['', '6 4', '2 3', '10 3 2 3'];
+function chartSvg(block){
+  const lines = block.trim().split('\n').map(x => x.trim()).filter(Boolean), type = (lines[0].split(/\s+/)[1] || 'bar').toLowerCase();
+  let title = '', yl = '', series = [];
+  const rows = [];
+  lines.slice(1).forEach(l => { const m = l.match(/^(title|y|series):\s*(.*)$/i);
+    if (m) { const k = m[1].toLowerCase(); if (k === 'title') title = m[2]; else if (k === 'y') yl = m[2]; else series = m[2].split(',').map(s => s.trim()); return; }
+    const i = l.lastIndexOf(':'); if (i < 0) return;
+    rows.push({label:l.slice(0, i).trim(), v:l.slice(i + 1).split(',').map(s => parseFloat(s.replace(/[^\d.\-]/g, '')) || 0)}); });
+  if (!rows.length) return `<p>${esc(block)}</p>`;
+  const ns = Math.max(...rows.map(r => r.v.length)); if (!series.length) series = ns > 1 ? [...Array(ns)].map((_, k) => 'Series ' + (k + 1)) : [];
+  const fmt = n => (Math.round(n * 100) / 100).toLocaleString('en-US');
+  const table = `<table class="sr"><caption>${esc(title)}${yl ? ' (' + esc(yl) + ')' : ''}</caption><tr><th>Item</th>${(series.length ? series : ['Value']).map(s => `<th>${esc(s)}</th>`).join('')}</tr>${rows.map(r => `<tr><td>${esc(r.label)}</td>${r.v.map(v => `<td>${fmt(v)}</td>`).join('')}</tr>`).join('')}</table>`;
+  const legend = series.length > 1 ? `<div class="chartkey">${series.map((s, k) => `<span><i style="background:${CHART_COLORS[k % 4]}"></i>${esc(s)}</span>`).join('')}</div>` : '';
+  let svg = '';
+  if (type === 'pie') {
+    const tot = rows.reduce((n, r) => n + r.v[0], 0) || 1; let a0 = -Math.PI / 2;
+    const cx = 120, cy = 120, R = 100, parts = rows.map((r, k) => { const a1 = a0 + 2 * Math.PI * r.v[0] / tot, big = a1 - a0 > Math.PI ? 1 : 0;
+      const p = `M${cx},${cy} L${(cx + R * Math.cos(a0)).toFixed(1)},${(cy + R * Math.sin(a0)).toFixed(1)} A${R},${R} 0 ${big} 1 ${(cx + R * Math.cos(a1)).toFixed(1)},${(cy + R * Math.sin(a1)).toFixed(1)} Z`;
+      a0 = a1; return `<path d="${p}" fill="${CHART_COLORS[k % 4]}" fill-opacity="${1 - Math.floor(k / 4) * .35}" stroke="var(--paper,#fff)" stroke-width="2"/>`; });
+    const key = rows.map((r, k) => `<g transform="translate(260,${30 + k * 26})"><rect width="14" height="14" fill="${CHART_COLORS[k % 4]}" fill-opacity="${1 - Math.floor(k / 4) * .35}"/><text x="20" y="12">${esc(r.label)}: ${fmt(r.v[0])}${/%/.test(yl) ? '%' : ''}</text></g>`).join('');
+    svg = `<svg viewBox="0 0 560 ${Math.max(250, 40 + rows.length * 26)}" class="chart" aria-hidden="true">${parts.join('')}${key}</svg>`;
+  } else {
+    const W = 560, H = 300, L = 56, B = 52, T = 14, Rr = 12, max0 = Math.max(...rows.flatMap(r => r.v), 0), min0 = Math.min(...rows.flatMap(r => r.v), 0);
+    const step = (() => { const raw = (max0 - min0) / 5 || 1, p = Math.pow(10, Math.floor(Math.log10(raw))); return [1, 2, 2.5, 5, 10].map(m => m * p).find(s => s >= raw); })();
+    const lo = Math.floor(min0 / step) * step, hi = Math.ceil(max0 / step) * step || step, y = v => T + (H - T - B) * (1 - (v - lo) / (hi - lo));
+    const pw = W - L - Rr, bw = pw / rows.length;
+    let g = '';
+    for (let v = lo; v <= hi + 1e-9; v += step) g += `<line x1="${L}" x2="${W - Rr}" y1="${y(v).toFixed(1)}" y2="${y(v).toFixed(1)}" class="grid"/><text x="${L - 6}" y="${(y(v) + 4).toFixed(1)}" text-anchor="end">${fmt(v)}</text>`;
+    const xl = rows.map((r, k) => `<text x="${(L + bw * (k + .5)).toFixed(1)}" y="${H - B + 18}" text-anchor="middle">${esc(r.label)}</text>`).join('');
+    let marks = '';
+    if (type === 'line') {
+      for (let s = 0; s < ns; s++) { const pts = rows.map((r, k) => [L + bw * (k + .5), y(r.v[s] || 0)]);
+        marks += `<polyline points="${pts.map(p => p.map(n => n.toFixed(1)).join(',')).join(' ')}" fill="none" stroke="${CHART_COLORS[s % 4]}" stroke-width="3" stroke-dasharray="${CHART_DASH[s % 4]}"/>` + pts.map(p => `<circle cx="${p[0].toFixed(1)}" cy="${p[1].toFixed(1)}" r="4" fill="${CHART_COLORS[s % 4]}"/>`).join(''); }
+    } else {
+      const gw = bw * .72, one = gw / ns;
+      rows.forEach((r, k) => r.v.forEach((v, s) => { const x = L + bw * k + (bw - gw) / 2 + one * s, y0 = y(Math.max(0, lo)), y1 = y(v);
+        marks += `<rect x="${x.toFixed(1)}" y="${Math.min(y0, y1).toFixed(1)}" width="${(one - 2).toFixed(1)}" height="${Math.abs(y0 - y1).toFixed(1)}" fill="${CHART_COLORS[s % 4]}"/>`; }));
+    }
+    svg = `<svg viewBox="0 0 ${W} ${H}" class="chart" aria-hidden="true">${g}<line x1="${L}" x2="${W - Rr}" y1="${y(Math.max(0, lo)).toFixed(1)}" y2="${y(Math.max(0, lo)).toFixed(1)}" class="axis"/>${marks}${xl}${yl ? `<text x="14" y="${(H - B) / 2}" transform="rotate(-90 14 ${(H - B) / 2})" text-anchor="middle" class="yl">${esc(yl)}</text>` : ''}</svg>`;
+  }
+  return `<figure class="chartbox" role="img" aria-label="${esc((type === 'pie' ? 'Pie chart' : type === 'line' ? 'Line graph' : 'Bar graph') + ': ' + title + '. The data table follows.')}">${title ? `<figcaption>${esc(title)}</figcaption>` : ''}${legend}${svg}${table}</figure>`;
+}
+(() => { const st = document.createElement('style'); st.textContent = `.chartbox{margin:.4em 0 1em;font-family:var(--sans,inherit)}.chartbox figcaption{font-weight:700;font-size:.95rem;margin-bottom:4px}
+.chart{width:100%;max-width:620px;height:auto;display:block}.chart text{font-size:12px;fill:currentColor}.chart .grid{stroke:var(--line,#ccc);stroke-width:1}.chart .axis{stroke:currentColor;stroke-width:1.5}.chart .yl{font-weight:600}
+.chartkey{display:flex;flex-wrap:wrap;gap:12px;font-size:.85rem;margin:2px 0 4px}.chartkey i{display:inline-block;width:12px;height:12px;margin-right:5px;vertical-align:-1px}`; document.head.appendChild(st); })();
+
 /* ===================== Help: how-to guide, questions and answers, Ask AI =====================
    Everything here is part of the page, so it works offline. Ask AI hands the learner's question to a
    free tool of their choosing in their own browser or apps; nothing is sent until they choose one. */
@@ -3784,7 +3899,7 @@ function needCourses(ids){
 /* ---------- Category groups for a course, from the real exam's categories ---------- */
 function catGroups(c){
   const E = EXAMS[c.id]; if (!E) return [];
-  const sec = E.sections.find(s => s.cats);
+  const sec = E.sections.some(s => s.cats) ? {cats:E.sections.filter(s => s.cats && !s.optional).flatMap(s => s.cats).concat(E.extraCats || [])} : null;
   const all = c.questions.map((q, i) => ({q, i}));
   return sec ? sec.cats.map(([label, w, names]) => ({label, w, idx:all.filter(x => inCat(x.q, names)).map(x => x.i)}))
     : E.sections.filter(s => !s.optional && !/module 2/.test(s.name)).map(s => ({label:s.name.replace(/, module \d/, ''), w:s.count, idx:all.filter(x => inMatch(x.q, s.match)).map(x => x.i)}));
@@ -4130,7 +4245,7 @@ const stem = w => w.length > 5 && w.endsWith('ies') ? w.slice(0, -3) + 'y' : w.l
 const toks = t => lc(t).replace(/[^a-z0-9\s-]/g, ' ').split(/[\s-]+/).filter(w => w.length > 1 && !STOP.has(w)).map(stem);
 const firstSentence = p => (String(p).match(/^[\s\S]*?[.!?](?=\s|$)/) || [p])[0].trim();
 /* "Lesson in 60 seconds": the opening sentence of each paragraph, which is where these lessons put the main idea. */
-const keyIdeas = (l, n) => String(l.content || '').split(/\n\s*\n/).map(p => p.trim()).filter(p => p.length > 60).map(firstSentence).slice(0, n || 6);
+const keyIdeas = (l, n) => String(l.content || '').split(/\n\s*\n/).map(p => p.trim()).filter(p => p.length > 60 && !/^(%chart|\||#)/.test(p)).map(firstSentence).slice(0, n || 6);
 
 const PIDX = {};
 function profIndex(c){
@@ -7078,6 +7193,10 @@ const COVERS = {
     <path d="M90 150c28-10 56-10 84 0V70c-28-10-56-10-84 0z" ${W} opacity=".85"/><path d="M174 150c28-10 56-10 84 0V70c-28-10-56-10-84 0z" ${W} opacity=".6"/>
     <g transform="translate(290 82)"><circle r="36" ${WS} stroke-width="8" stroke="${a}"/><circle r="36" fill="#fff" opacity=".18"/><path d="M26 26l34 34" stroke="${a}" stroke-width="12" stroke-linecap="round"/></g>
     <text x="276" y="92" font-family="Georgia,serif" font-size="26" ${W}>ab</text>`},
+  workkeys:{c:['#12404a','#2a9d8f'], a:'#ffd166', code:'WorkKeys', art:a => `
+    <g transform="translate(70 70)"><rect width="150" height="96" rx="8" ${W} opacity=".9"/>${[22,46,34,64,52].map((h, i) => `<rect x="${16 + i * 26}" y="${84 - h}" width="16" height="${h}" fill="${i === 3 ? a : '#2a9d8f'}" opacity="${i === 3 ? 1 : .75}"/>`).join('')}</g>
+    <g transform="translate(300 98)"><circle r="44" fill="${a}"/><circle r="32" fill="none" stroke="#12404a" stroke-width="3" opacity=".5"/><path d="M-14 2l10 10 20-22" fill="none" stroke="#12404a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M-26 38l-8 34 22-12 12 22 6-40" fill="#fff" opacity=".75"/></g>
+    <text x="250" y="40" font-family="Georgia,serif" font-size="24" ${W} opacity=".7">3–7</text>`},
   act:{c:['#7d1424','#e0553b'], a:'#ffd36e', code:'ACT', art:a => `
     <g transform="translate(300 100)">${[70,52,34,16].map((r, i) => `<circle r="${r}" fill="${i % 2 ? '#fff' : 'none'}" ${i % 2 ? 'opacity=".2"' : `${WS} stroke-width="3" opacity=".7"`}/>`).join('')}<circle r="8" fill="${a}"/>
     <path d="M-6 6 70-70" ${WS} stroke-width="4"/><path d="M58-74l14 2 2 14" ${WS} stroke-width="4"/></g>

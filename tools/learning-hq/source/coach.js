@@ -49,7 +49,7 @@ function needCourses(ids){
 /* ---------- Category groups for a course, from the real exam's categories ---------- */
 function catGroups(c){
   const E = EXAMS[c.id]; if (!E) return [];
-  const sec = E.sections.find(s => s.cats);
+  const sec = E.sections.some(s => s.cats) ? {cats:E.sections.filter(s => s.cats && !s.optional).flatMap(s => s.cats).concat(E.extraCats || [])} : null;
   const all = c.questions.map((q, i) => ({q, i}));
   return sec ? sec.cats.map(([label, w, names]) => ({label, w, idx:all.filter(x => inCat(x.q, names)).map(x => x.i)}))
     : E.sections.filter(s => !s.optional && !/module 2/.test(s.name)).map(s => ({label:s.name.replace(/, module \d/, ''), w:s.count, idx:all.filter(x => inMatch(x.q, s.match)).map(x => x.i)}));

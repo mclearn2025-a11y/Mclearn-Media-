@@ -85,3 +85,11 @@ Who can publish: accounts with role `owner` or `instructor`, or usernames in `ST
 ## Spanish course content
 
 Original courses can be read fully in Spanish. Translations live in `source/src<TAG>/es/` (meta.py, unit1-6.py, bank*.py; see the header of `source/es_build.py` for the format). Build the overlay with `python3 -I es_build.py <course id> <TAG>` from `source/`, which writes `learn/courses/<id>.es.json`, then add the course to `ES_COURSES` in `source/i18n.js` and rebuild the page. The overlay holds text only; answer keys always come from the English course, so a translation can never change which answer is right. Anything missing falls back to English. `tests/check_content.py` checks that every overlay lines up with its English course.
+
+## ACT WorkKeys trainer (`source/src7000/`, course id `workkeys`)
+
+- Units 1-7 (`unit1.py` to `unit7.py`) use the small helper in `lesson.py`: `L(title, objective, content, example, terms, apply, quiz, deeper, practice, sources)`.
+- Banks: `bank1.py` Applied Math (generated, every key computed), `bank2.py` Graphic Literacy (generated chart and table sets), `bank3.py` Workplace Documents, `bank4.py` Workplace Observation trainer, `bank5.py` Applied Technology trainer. Each bank has `LEVELS = {question: 3..7}`; `difficulty.py` copies the tag into each question (`d`), and the timed exam uses it for the per-level results and the certificate estimate (`EXAMS.workkeys.levels` in `exam.js`).
+- To add questions later, add a new bank file (bank6.py ...) with `LEVELS`, append the new total to `bankSegments` in `meta.py`, and update `questions` for `workkeys` in FULL (app.js). Never reorder published items.
+- Charts in any passage or lesson: a block that starts with `%chart bar`, `%chart line` or `%chart pie`, then `title: ...`, optional `y: axis label`, optional `series: A, B`, then rows like `Mon: 40, 35`. Drawn by `source/charts.js`, with a hidden data table for screen readers.
+- Test: `tests/run13-workkeys.js` (serve `learn/` on :8765).

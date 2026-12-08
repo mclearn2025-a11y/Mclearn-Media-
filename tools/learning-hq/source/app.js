@@ -5,8 +5,10 @@ const APP_NAME = 'McLearn Media Learning Headquarters';
 const LESSON_MIN = 5;           // fallback minutes for a lesson with no text
 const Q_MIN = 1.5;              // estimated minutes credited per practice question
 const ID_MAP = {'praxis-5358':'praxis5358','praxis-5412':'praxis5412','praxis-5362':'praxis5362','praxis-5355':'praxis5355','act-prep':'act','sat-prep':'sat','entrepreneurship':'entrepreneurship','filmmaking':'filmmaking','music':'music','writing':'publishing','ai-productivity':'ai','leadership':'leadership'};
-const PUBLISHER = {praxis5358:'ETS',praxis5412:'ETS',praxis5362:'ETS',praxis5355:'ETS',praxis_plt:'ETS',praxis5752:'ETS',praxis5205:'ETS',for890:'Pearson',act:'ACT, Inc.',sat:'College Board'};
+const PUBLISHER = {praxis5358:'ETS',praxis5412:'ETS',praxis5362:'ETS',praxis5355:'ETS',praxis_plt:'ETS',praxis5752:'ETS',praxis5205:'ETS',for890:'Pearson',act:'ACT, Inc.',sat:'College Board',workkeys:'ACT, Inc.'};
 const EXTRA_DEFAULTS = {
+  workkeys:{tags:['career','workforce','math','reading'],refs:[['ACT WorkKeys assessments','https://www.act.org/content/act/en/products-and-services/act-workkeys/act-workkeys-assessments.html'],['ACT WorkKeys National Career Readiness Certificate','https://www.act.org/certificate/'],['CareerOneStop: find an American Job Center','https://www.careeronestop.org/']],
+    projects:[{title:'Job posting match',prompt:'Find three job postings you want that mention WorkKeys or the NCRC. Write the level each asks for, your current practice estimate on each test, and the gap you will close first.'},{title:'Workplace math from a real project',prompt:'Plan a real task (painting a room, ordering supplies, a delivery route). Write a level 6 or 7 problem with two options and at least two unit conversions, solve it, and show every step.'},{title:'Read and apply a policy',prompt:'Take a real policy from work or school. Write three situations it does not describe directly and decide each one using its wording and purpose, as in Unit 6.'}]},
   praxis5205:{tags:['teaching','educator','reading'],refs:[['ETS Praxis Teaching Reading: Elementary (5205)','https://praxis.ets.org/test/5205.html'],['What Works Clearinghouse: Foundational reading skills practice guide','https://ies.ed.gov/ncee/wwc/PracticeGuide/21']],
     projects:[{title:'Analyze a running record',prompt:'Take a running record of a student (or use one from the course). Calculate accuracy, group the errors by pattern, and write one need and one strategy with steps.'},{title:'Vocabulary routine',prompt:'Choose three Tier 2 words from a read-aloud. Write student-friendly definitions, two examples each and one activity where students use the words.'},{title:'Writing conference plan',prompt:'Read a student writing sample. Name one strength with a quote, the most important need, and the minilesson you would teach next.'}]},
   for890:{tags:['teaching','educator'],refs:[['Pearson Evaluation Systems: Foundations of Reading (find your state\'s testing site)','https://www.evaluationsystems.pearson.com/'],['What Works Clearinghouse: Foundational reading skills practice guide','https://ies.ed.gov/ncee/wwc/PracticeGuide/21']],
@@ -59,7 +61,8 @@ const FULL = {
   for890:{file:'courses/for890.json', version:2, lessons:34, questions:1000},
   praxis_plt:{file:'courses/praxis_plt.json', version:2, lessons:34, questions:1000},
   praxis5752:{file:'courses/praxis5752.json', version:2, lessons:34, questions:1000},
-  praxis5205:{file:'courses/praxis5205.json', version:2, lessons:34, questions:1000}
+  praxis5205:{file:'courses/praxis5205.json', version:2, lessons:34, questions:1000},
+  workkeys:{file:'courses/workkeys.json', version:1, lessons:34, questions:572}
 };
 const loading = {};
 function applyFull(c, d){
@@ -112,6 +115,7 @@ const PATHS = [
   {id:'college', name:'College Bound', who:'Students preparing for entrance tests and college writing', steps:['sat','act','publishing','ai'], tags:['college']},
   {id:'creator', name:'Creator Entrepreneur', who:'Artists turning creative work into a business', steps:['entrepreneurship','music','filmmaking','ai'], tags:['business','music','film']},
   {id:'storyteller', name:'Storyteller', who:'Writers and filmmakers developing their voice', steps:['publishing','filmmaking','entrepreneurship','leadership'], tags:['writing','film']},
+  {id:'career-ready', name:'Career Ready (WorkKeys NCRC)', who:'Job seekers, career changers and students earning a National Career Readiness Certificate', steps:['workkeys','ai','leadership','entrepreneurship'], tags:['career','workforce']},
   {id:'future-ready', name:'Future-Ready Professional', who:'Anyone building modern workplace skills', steps:['ai','leadership','entrepreneurship'], tags:['technology','leadership','business']}
 ];
 const VERIFY_STEPS = [
@@ -161,7 +165,8 @@ const $ = s => document.querySelector(s);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 // Paragraphs split on blank lines; lines starting "- " become a bulleted list and "1. " a numbered list.
 const paras = t => String(t || '').split(/\n\s*\n/).map(block => {
-  if (/^\s*\|/.test(block)) return psgBody(block);
+  if (/^\s*(\||%chart)/.test(block)) return psgBody(block);
+  if (/^\s*#{1,3} [^\n]+\s*$/.test(block)) return `<h3>${esc(block.trim().replace(/^#+ /, ''))}</h3>`;
   let out = '', text = [], list = null, items = [];
   const flushText = () => { if (text.length) out += `<p>${esc(text.join(' '))}</p>`; text = []; };
   const flushList = () => { if (list) out += `<${list} class="lesson-list">${items.map(i => `<li>${esc(i)}</li>`).join('')}</${list}>`; list = null; items = []; };
@@ -191,7 +196,14 @@ const accuracy = () => pct(S.correctAnswers, S.questionAttempts);
 const missedIn = c => c.questions.map((q, i) => i).filter(i => S.qLast[c.id + ':' + i] === 0);
 /* Passage-based questions (q.p names a passage in c.passages): the passage shows above the question.
    Blocks are split on blank lines; a block whose lines start with | is a table (first row is the header). */
-const psgBody = t => t.split(/\n\s*\n/).map((b, n) => /^\s*\|/.test(b) ? `<div class="tblwrap"><table class="psgt">${b.trim().split('\n').map((r, k) => `<tr>${r.trim().replace(/^\||\|$/g, '').split('|').map(x => k ? `<td>${esc(x.trim())}</td>` : `<th>${esc(x.trim())}</th>`).join('')}</tr>`).join('')}</table></div>` : /^#{1,3} /.test(b) ? `<h3>${esc(b.replace(/^#+ /, ''))}</h3>` : `<p>${esc(b.trim())}</p>`).join('');
+/* Passage blocks: "%chart ..." draws a chart (charts.js); lines starting with | form a table; "# " is a heading; other lines are text, and a single line break inside a block is kept. */
+const psgTable = rows => `<div class="tblwrap"><table class="psgt">${rows.map((r, k) => `<tr>${r.trim().replace(/^\||\|$/g, '').split('|').map(x => k ? `<td>${esc(x.trim())}</td>` : `<th>${esc(x.trim())}</th>`).join('')}</tr>`).join('')}</table></div>`;
+const psgBody = t => t.split(/\n\s*\n/).map(b => { if (/^\s*%chart/.test(b)) return chartSvg(b);
+  const out = [], lines = b.trim().split('\n'); let run = [], kind = null;
+  const flush = () => { if (run.length) out.push(kind === 't' ? psgTable(run) : `<p>${run.map(esc).join('<br>')}</p>`); run = []; };
+  lines.forEach(l => { const ln = l.trim(); if (/^#{1,3} /.test(ln)) { flush(); out.push(`<h3>${esc(ln.replace(/^#+ /, ''))}</h3>`); kind = null; return; }
+    const k = /^\|/.test(ln) ? 't' : 'p'; if (k !== kind) flush(); kind = k; run.push(ln); });
+  flush(); return out.join(''); }).join('');
 const psg = (c, q) => { const x = q && q.p && c && c.passages && c.passages[q.p]; return (x ? `<details class="passage" open><summary>${esc(x.title)}</summary><div class="psgtext" tabindex="0">${psgBody(x.text)}</div></details>` : '') + (q && q.audio ? audioBox(q.audio) : ''); };
 /* Listening items (q.audio): played with the device's read-aloud voice; the transcript is there for anyone who can't use audio. */
 const audioBox = t => `<div class="passage listen"><div class="row" style="align-items:center;padding:10px 14px">${'speechSynthesis' in window ? `<button class="btn" data-act="playAudio" data-a="${esc(t)}">▶ Play the recording</button><span class="small muted">Listen first, then answer. You can play it again.</span>` : `<span class="small">This device can't play the recording. Read the transcript below.</span>`}</div>

@@ -11,7 +11,7 @@ const stem = w => w.length > 5 && w.endsWith('ies') ? w.slice(0, -3) + 'y' : w.l
 const toks = t => lc(t).replace(/[^a-z0-9\s-]/g, ' ').split(/[\s-]+/).filter(w => w.length > 1 && !STOP.has(w)).map(stem);
 const firstSentence = p => (String(p).match(/^[\s\S]*?[.!?](?=\s|$)/) || [p])[0].trim();
 /* "Lesson in 60 seconds": the opening sentence of each paragraph, which is where these lessons put the main idea. */
-const keyIdeas = (l, n) => String(l.content || '').split(/\n\s*\n/).map(p => p.trim()).filter(p => p.length > 60).map(firstSentence).slice(0, n || 6);
+const keyIdeas = (l, n) => String(l.content || '').split(/\n\s*\n/).map(p => p.trim()).filter(p => p.length > 60 && !/^(%chart|\||#)/.test(p)).map(firstSentence).slice(0, n || 6);
 
 const PIDX = {};
 function profIndex(c){

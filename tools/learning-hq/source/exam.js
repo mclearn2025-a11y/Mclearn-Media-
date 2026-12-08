@@ -85,6 +85,21 @@ const EXAMS = {
       ['Official test framework and open-response scoring (NES study guide)', 'https://www.il.nesinc.com/Content/StudyGuide/SA_SG_CRI_890.htm', 'How the open responses are scored: the 4-point scale and the four performance characteristics.'],
       ['Pearson Evaluation Systems: find your state\'s testing site', 'https://www.evaluationsystems.pearson.com/', 'Registration, testing policies and your state\'s passing score.']],
     note:'Multiple choice is about 80% of the score and the two open-response assignments about 20%. Question counts per subarea are approximate.'},
+  workkeys:{name:'ACT WorkKeys NCRC tests (Applied Math, Graphic Literacy, Workplace Documents)', scale:'Each test reports a level score from 3 to 7 (or below 3) plus a scale score', pass:'There is no pass mark. The lowest of your three level scores sets your NCRC level: 3 Bronze, 4 Silver, 5 Gold, 6 Platinum. Employers and programs set the levels they want.', noPass:true,
+    sections:[{name:'Applied Math', count:34, minutes:55, cats:[['Applied Math', 34, ['Applied Math']]]},
+      {name:'Graphic Literacy', count:38, minutes:55, cats:[['Graphic Literacy', 38, ['Graphic Literacy']]]},
+      {name:'Workplace Documents', count:35, minutes:55, cats:[['Workplace Documents', 35, ['Workplace Documents']]]}],
+    /* Trainers for the other WorkKeys tests: practice by category, not part of the timed NCRC exam. */
+    extraCats:[['Workplace Observation (trainer)', 0, ['Workplace Observation']], ['Applied Technology (trainer)', 0, ['Applied Technology']]],
+    levels:{range:[3, 4, 5, 6, 7], cut:.75, floor:.6, tiers:[['Platinum', 6], ['Gold', 5], ['Silver', 4], ['Bronze', 3]],
+      note:'Your certificate level is set by your LOWEST test: Platinum needs level 6 or higher on all three, Gold 5, Silver 4, Bronze 3. Raise your weakest test first.',
+      how:'How the estimate works: each practice question is tagged with the WorkKeys level its skills match (McLearn\'s own tagging from ACT\'s published skill descriptions). You reach a level when you get at least 75% of the questions from level 3 up to that level right, and at least 60% of that level\'s own questions. ACT scores the real test differently, so treat this as a rough guide, never a promise of a level or certificate.'},
+    official:[['ACT WorkKeys: information for examinees', 'https://www.act.org/content/act/en/products-and-services/act-workkeys/workkeys-info-for-examinees.html', 'Official test lengths, what to bring, accommodations and how to find a test site. Testing is usually arranged through a school, college, workforce center or employer.'],
+      ['ACT WorkKeys assessments (all tests)', 'https://www.act.org/content/act/en/products-and-services/act-workkeys/act-workkeys-assessments.html', 'ACT\'s list of current WorkKeys assessments and what each measures.'],
+      ['National Career Readiness Certificate (NCRC)', 'https://www.act.org/certificate/', 'How the Bronze, Silver, Gold and Platinum levels are earned, plus the certificate FAQ and how to verify or share a certificate.'],
+      ['ACT WorkKeys NCRC levels graphic (PDF)', 'https://act.org/content/dam/act/unsecured/documents/ACT-WorkKeys-NCRC-Levels-Graphic.pdf', 'One-page summary of the certificate levels.'],
+      ['ACT WorkKeys online practice test scoring key (PDF)', 'https://www.act.org/content/dam/act/unsecured/documents/WorkKeys-Online-Practice-Test-Scoring-Key.pdf', 'Goes with ACT\'s free online practice tests. Ask your test site or workforce center how to open them.']],
+    note:'Real WorkKeys tests are taken one at a time, 55 minutes each in English (70 minutes for the Spanish versions), usually online, with a calculator and formula sheet allowed on Applied Math. You can take them on different days. This practice runs all three back to back; take a break between sections if you like.'},
   act:{name:'ACT (enhanced format)', scale:'Composite score from 1 to 36', pass:'There is no pass mark. Colleges publish the score ranges they look for.', noPass:true,
     sections:[{name:'English', count:50, minutes:35, match:['English']}, {name:'Math', count:45, minutes:50, match:['Math']}, {name:'Reading', count:36, minutes:40, match:['Reading']}, {name:'Science (optional)', count:40, minutes:40, match:['Science'], optional:true}],
     note:'The composite uses English, Math and Reading. Science is optional on the enhanced ACT.'},
@@ -108,6 +123,8 @@ function buildExam(c, half){
     idx.forEach(i => { const p = c.questions[i].p; if (p) (sets[p] = sets[p] || []).push(i); else one.push(i); });
     for (const s of shuffle(Object.values(sets))) if (out.length + s.length <= k) out.push(...s.sort((a, b) => c.questions[a].pn - c.questions[b].pn));
     for (const i of shuffle(one)) if (out.length < k) out.push(i);
+    /* Still short (every item belongs to a set, e.g. WorkKeys Graphic Literacy): finish with the first questions of an unused set, in order. */
+    for (const st of shuffle(Object.values(sets))) { if (out.length >= k) break; if (st.some(i => out.includes(i))) continue; out.push(...st.sort((a, b) => c.questions[a].pn - c.questions[b].pn).slice(0, k - out.length)); }
     return out.map(i => { used.add(i); return {c:c.id, qi:i, cat:label || c.questions[i].category || ''}; }); };
   for (const s of E.sections) {
     if (s.optional && half) continue;
@@ -172,6 +189,8 @@ function finishExam(auto){
   if ((P.wr || []).length) { rec.wr = P.wr.map((t, k) => ({t, title:c.written[t].title, words:wordCount(P.wrText[k]), score:null, points:c.written[t].points}));
     /* Keep each timed response in the portfolio so the learner can revise it later. */
     P.wr.forEach((t, k) => { const text = (P.wrText[k] || '').trim(); if (text) S.projects.unshift({id:uid(), course:c.id, title:'Timed written response: ' + c.written[t].title, text, date:rec.date}); }); }
+  /* Level-scored tests (WorkKeys): tally right answers by test and by the item's level (q.d, 3 to 7). */
+  const EX = EXAMS[c.id]; if (EX && EX.levels) { rec.levels = {}; P.list.forEach((it, n) => { const q = c.questions[it.qi]; if (!q.d) return; const k = it.cat || 'General', t = rec.levels[k] = rec.levels[k] || {}; t[q.d] = t[q.d] || [0, 0]; t[q.d][1]++; if (P.answers[n] === q.answer) t[q.d][0]++; }); }
   S.examHistory.unshift(rec); S.examHistory = S.examHistory.slice(0, 100);
   S.practiceHistory.unshift({course:c.id, date:rec.date, score, total:rec.total}); S.practiceHistory = S.practiceHistory.slice(0, 200);
   S.examLive = null; P.done = true; P.score = score; P.result = rec; startCourse(c);
@@ -211,6 +230,7 @@ V.examResult = () => {
     ${r.route ? `<p class="small">${Object.entries(r.route).map(([k, v]) => `${esc(k)}: you answered ${v.right} of ${v.of} right in module 1, so module 2 was the <b>${v.hard ? 'harder' : 'easier'}</b> version.`).join(' ')}${Object.values(r.route).some(v => !v.hard) ? ` On the real SAT, the highest scores need the harder second module, which you reach by getting about ${Math.round(ADAPT_CUT * 100)}% or more right in module 1 here.` : ''}</p>` : ''}
     <p class="small">Time used: ${fmtMin(r.used / 60)} of ${fmtMin(r.allowed / 60)}${r.timeUp ? ' (time ran out)' : ''}. ${r.unanswered ? r.unanswered + ' left unanswered.' : 'Every question answered.'}</p>
     <table class="stack"><thead><tr><th>Category</th><th class="num">Right</th><th class="num">Score</th></tr></thead><tbody>${Object.entries(r.cats).map(([k, [a, b]]) => `<tr><td>${esc(k)}</td><td class="num" data-l="Right">${a}/${b}</td><td class="num" data-l="Score">${pct(a, b)}%</td></tr>`).join('')}</tbody></table>
+    ${r.levels && E.levels ? levelView(r, E) : ''}
     <p class="tiny muted">Practice estimate only. Real exams convert raw points to a scaled score that differs by test form and state. This is not an official score.</p>
     <div class="row">${P.missed.length ? `<button class="btn" data-act="retrySet">Practice the ${P.missed.length} you missed</button>` : ''}<a class="btn quiet" href="#course-${c.slug}">See my readiness</a></div></div>
     ${r.wr ? writtenResultView(c, r) : ''}
@@ -221,7 +241,8 @@ V.examResult = () => {
 function readiness(c){
   const E = EXAMS[c.id]; if (!E) return null;
   const qs = c.questions.map((q, i) => ({q, r:S.qLast[c.id + ':' + i]}));
-  const sec = E.sections.find(s => s.cats);
+  /* Every scored section's categories count (multi-test exams like Core and WorkKeys), not just the first section's. */
+  const sec = E.sections.some(s => s.cats) ? {cats:E.sections.filter(s => s.cats && !s.optional).flatMap(s => s.cats)} : null;
   const groups = sec ? sec.cats.map(([label, w, names]) => ({label, w, rows:qs.filter(x => inCat(x.q, names))}))
     : E.sections.filter(s => !s.optional && !/module 2/.test(s.name)).map(s => ({label:s.name.replace(/, module \d/, ''), w:s.count, rows:qs.filter(x => inMatch(x.q, s.match))}));
   groups.forEach(g => { const a = g.rows.filter(x => x.r !== undefined); g.answered = a.length; g.right = a.filter(x => x.r === 1).length; g.acc = a.length ? pct(g.right, a.length) : null; });
@@ -425,3 +446,15 @@ document.addEventListener('input', e => { const t = e.target, d = t.dataset || {
 document.addEventListener('change', e => { const t = e.target, d = t.dataset || {};
   if (d.wrs !== undefined && P && P.done && P.result && P.result.wr) { const w = P.result.wr[+d.wrs]; w.score = t.value === '' ? null : +t.value; save(); redraw(); }
   else if (d.wrself) { S.wrSelf = S.wrSelf || {}; if (t.value === '') delete S.wrSelf[d.wrself]; else S.wrSelf[d.wrself] = +t.value; save(); } });
+
+/* WorkKeys-style level estimate: the highest level L at which the learner got at least E.levels.cut of all questions at
+   levels 3 to L right, and at least E.levels.floor of the level-L questions themselves. A rough McLearn practice rule, not ACT's scoring method. */
+function levelEstimate(t, E){ let best = null, r = 0, n = 0; for (const L of E.levels.range) { const x = t[L]; if (!x || !x[1]) continue; r += x[0]; n += x[1]; if (r / n >= E.levels.cut && x[0] / x[1] >= E.levels.floor) best = L; else break; } return best; }
+function levelView(r, E){
+  const rows = Object.entries(r.levels).map(([k, t]) => ({k, t, est:levelEstimate(t, E)}));
+  const low = rows.every(x => x.est !== null) ? Math.min(...rows.map(x => x.est)) : null, tier = E.levels.tiers.find(([, L]) => low !== null && low >= L);
+  return `<h2 style="margin-top:18px">Estimated level on each test</h2>
+    <table class="stack"><thead><tr><th>Test</th>${E.levels.range.map(L => `<th class="num">Level ${L}</th>`).join('')}<th class="num">Estimate</th></tr></thead><tbody>${rows.map(x => `<tr><td>${esc(x.k)}</td>${E.levels.range.map(L => `<td class="num" data-l="Level ${L}">${x.t[L] ? x.t[L][0] + '/' + x.t[L][1] : '–'}</td>`).join('')}<td class="num" data-l="Estimate"><b>${x.est === null ? 'Below ' + E.levels.range[0] : 'Level ' + x.est}</b></td></tr>`).join('')}</tbody></table>
+    ${rows.length === E.sections.filter(s => !s.optional).length ? `<p class="small"><b>${tier ? 'Certificate estimate: ' + esc(tier[0]) : 'Certificate estimate: not yet at Bronze'}.</b> ${esc(E.levels.note)}</p>` : ''}
+    <p class="tiny muted">${esc(E.levels.how)}</p>`;
+}
