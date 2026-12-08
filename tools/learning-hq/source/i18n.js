@@ -172,6 +172,7 @@ const ES_COURSES = {
   entrepreneurship:{title:'Emprendimiento y pequeños negocios', tagline:'De la idea a un pequeño negocio que funciona y deja ganancias.'},
   filmmaking:{title:'Cine y escritura de guion', tagline:'Desarrolla, escribe, filma, edita y comparte tu propio cortometraje.'},
   music:{title:'Producción musical y negocio creativo', tagline:'Escribe, graba, mezcla, lanza y sé dueño de tu música.'},
+  publishing:{title:'Escritura, publicación y narración', tagline:'Desarrolla tu libro desde la primera idea hasta la obra publicada.'},
 };
 const uiLang = () => (LANGS.some(l => l[0] === S.lang) ? S.lang : ((navigator.language || 'en').toLowerCase().startsWith('es') ? 'es' : 'en'));
 /* Where course content lives: these stay in English (marked lang="en") until the courses are translated. */
