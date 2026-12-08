@@ -122,14 +122,14 @@ function fresh(){
   return {version:2, name:'', since:new Date().toISOString(), progress:{}, completedLessons:[], lessonDates:{}, questionAttempts:0, correctAnswers:0,
     estimatedMinutes:0, goals:[], notes:[], lessonNotes:{}, lastCourse:null, theme:'system', textSize:'device', speechRate:1, voice:'', keepAwake:true, vibrate:true, activity:[], interests:[], path:null,
     practiceHistory:[], qLast:{}, projects:[], lastBackup:null, courseVersion:{}, examHistory:[], plan:{}, examLive:null,
-    srs:{}, examDate:{}, diag:{}, conf:[], errs:{}, requests:[], tdChecked:{}, reviewDays:[], recall:{},
+    srs:{}, examDate:{}, passScore:{}, diag:{}, conf:[], errs:{}, requests:[], tdChecked:{}, reviewDays:[], recall:{},
     regionalPlan:{regionType:'us_state', jurisdictionName:'', targetCredential:'', localBenchmark:'', bundledCourses:[], checked:{}}};
 }
 function normalize(p){
   const b = fresh(), o = {...b, ...(p && typeof p === 'object' ? p : {})};
   const arr = k => Array.isArray(o[k]) ? o[k] : b[k], obj = k => (o[k] && typeof o[k] === 'object' && !Array.isArray(o[k])) ? o[k] : b[k];
   ['completedLessons','goals','notes','activity','interests','practiceHistory','projects','examHistory','conf','requests','reviewDays'].forEach(k => o[k] = arr(k));
-  ['progress','lessonNotes','qLast','lessonDates','courseVersion','plan','srs','examDate','diag','errs','tdChecked','recall'].forEach(k => o[k] = obj(k));
+  ['progress','lessonNotes','qLast','lessonDates','courseVersion','plan','srs','examDate','passScore','diag','errs','tdChecked','recall'].forEach(k => o[k] = obj(k));
   const L = o.examLive; o.examLive = L && typeof L === 'object' && L.exam && Array.isArray(L.list) && Array.isArray(L.answers) && Array.isArray(L.exam.secs) ? L : null;
   o.regionalPlan = {...b.regionalPlan, ...obj('regionalPlan')};
   if (!Array.isArray(o.regionalPlan.bundledCourses)) o.regionalPlan.bundledCourses = [];

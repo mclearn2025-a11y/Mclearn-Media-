@@ -2113,14 +2113,14 @@ function fresh(){
   return {version:2, name:'', since:new Date().toISOString(), progress:{}, completedLessons:[], lessonDates:{}, questionAttempts:0, correctAnswers:0,
     estimatedMinutes:0, goals:[], notes:[], lessonNotes:{}, lastCourse:null, theme:'system', textSize:'device', speechRate:1, voice:'', keepAwake:true, vibrate:true, activity:[], interests:[], path:null,
     practiceHistory:[], qLast:{}, projects:[], lastBackup:null, courseVersion:{}, examHistory:[], plan:{}, examLive:null,
-    srs:{}, examDate:{}, diag:{}, conf:[], errs:{}, requests:[], tdChecked:{}, reviewDays:[], recall:{},
+    srs:{}, examDate:{}, passScore:{}, diag:{}, conf:[], errs:{}, requests:[], tdChecked:{}, reviewDays:[], recall:{},
     regionalPlan:{regionType:'us_state', jurisdictionName:'', targetCredential:'', localBenchmark:'', bundledCourses:[], checked:{}}};
 }
 function normalize(p){
   const b = fresh(), o = {...b, ...(p && typeof p === 'object' ? p : {})};
   const arr = k => Array.isArray(o[k]) ? o[k] : b[k], obj = k => (o[k] && typeof o[k] === 'object' && !Array.isArray(o[k])) ? o[k] : b[k];
   ['completedLessons','goals','notes','activity','interests','practiceHistory','projects','examHistory','conf','requests','reviewDays'].forEach(k => o[k] = arr(k));
-  ['progress','lessonNotes','qLast','lessonDates','courseVersion','plan','srs','examDate','diag','errs','tdChecked','recall'].forEach(k => o[k] = obj(k));
+  ['progress','lessonNotes','qLast','lessonDates','courseVersion','plan','srs','examDate','passScore','diag','errs','tdChecked','recall'].forEach(k => o[k] = obj(k));
   const L = o.examLive; o.examLive = L && typeof L === 'object' && L.exam && Array.isArray(L.list) && Array.isArray(L.answers) && Array.isArray(L.exam.secs) ? L : null;
   o.regionalPlan = {...b.regionalPlan, ...obj('regionalPlan')};
   if (!Array.isArray(o.regionalPlan.bundledCourses)) o.regionalPlan.bundledCourses = [];
@@ -2614,6 +2614,7 @@ function readinessView(c){
       <div><dt>Sections</dt><dd>${E.sections.length}</dd></div><div><dt>Scoring</dt><dd>${esc(E.scale)}</dd></div></dl>
     ${E.sections.length > 1 ? `<table class="stack"><thead><tr><th>Section</th><th class="num">Questions</th><th class="num">Time</th></tr></thead><tbody>${E.sections.map(s => `<tr><td>${esc(s.name)}</td><td class="num" data-l="Questions">${s.count}</td><td class="num" data-l="Time">${s.minutes} min</td></tr>`).join('')}</tbody></table>` : ''}
     <p class="small">${esc(E.pass)} ${E.note ? esc(E.note) : ''}</p>
+    ${/^praxis/.test(c.id) ? passScoreView(c) : ''}
     <p class="tiny muted">These details come from public summaries of the official test pages as of December 2026. Confirm them with ${esc(c.publisher || 'the test publisher')} before you register.</p>
     <h3>Timed practice exam</h3>
     ${avail ? `<p>Same number of questions, same time limit, the same mix of categories${E.sections.length > 1 ? ' and the same sections in order' : ''}. No answers are shown until you submit.</p>
@@ -2650,6 +2651,23 @@ function planView(c){
   return `<section class="sec band" id="plan"><h2>Eight-week study plan</h2><p class="muted">About ${Math.round(total)} hours in all, or ${Math.round(total / 8)} to ${Math.ceil(total / 6)} hours a week. With less time, do two weeks per week and keep the full-length exam. Tick a week when you finish it.</p>
     <ol class="plan">${W.map((w, k) => `<li class="${done.includes(k) ? 'done' : ''}"><label><input type="checkbox" data-act="planWeek" data-c="${c.id}" data-w="${k}" ${done.includes(k) ? 'checked' : ''}> <b>Week ${k + 1}: ${esc(w.t)}</b> <span class="muted small">· about ${w.h} hours</span></label><ul>${w.tasks.map(t => `<li>${esc(t)}</li>`).join('')}</ul></li>`).join('')}</ol></section>`;
 }
+
+/* Each state sets its own Praxis passing score, and they change. The app stores none of them: the learner
+   looks theirs up on the official ETS page and saves it here, so it is never out of date or guessed. */
+const US_STATES = ['Alabama','Alaska','Arizona','Arkansas','California','Colorado','Connecticut','Delaware','District of Columbia','Florida','Georgia','Guam','Hawaii','Idaho','Illinois','Indiana','Iowa','Kansas','Kentucky','Louisiana','Maine','Maryland','Massachusetts','Michigan','Minnesota','Mississippi','Missouri','Montana','Nebraska','Nevada','New Hampshire','New Jersey','New Mexico','New York','North Carolina','North Dakota','Ohio','Oklahoma','Oregon','Pennsylvania','Puerto Rico','Rhode Island','South Carolina','South Dakota','Tennessee','Texas','U.S. Virgin Islands','Utah','Vermont','Virginia','Washington','West Virginia','Wisconsin','Wyoming','Department of Defense Education Activity','Other or not sure'];
+function passScoreView(c){
+  S.passScore = S.passScore || {}; const m = S.passScore[c.id] || {};
+  return `<div class="band" style="padding:14px 18px;margin:12px 0"><h3 style="margin-top:0">Your state's passing score</h3>
+    <p class="small">Each state or licensing agency sets its own passing score for this test, and scores change, so this app doesn't guess them. Look yours up on the official <a href="https://praxis.ets.org/scores" target="_blank" rel="noopener">ETS Passing Score Requirements page</a> (choose this test and your state), confirm it with your state's educator licensing office, then save it here.</p>
+    <div class="row"><div style="flex:2 1 200px"><label for="ps-st">State or agency</label><select id="ps-st" data-ps="state" data-c="${c.id}"><option value="">Choose…</option>${US_STATES.map(x => `<option ${m.state === x ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select></div>
+      <div style="flex:1 1 120px"><label for="ps-sc">Passing scaled score</label><input id="ps-sc" type="number" min="100" max="200" step="1" inputmode="numeric" data-ps="score" data-c="${c.id}" value="${m.score || ''}" placeholder="100 to 200"></div></div>
+    ${m.score ? `<p class="small ok" style="margin-top:10px"><b>Saved:</b> ${esc(m.state || 'your state')} requires a scaled score of ${esc(String(m.score))}. Scaled scores can't be converted exactly from a percent correct, because the conversion differs by test form, so use the readiness range below as your guide and aim for its low end to clear ${TARGET}%.</p>` : ''}</div>`;
+}
+document.addEventListener('change', e => { const t = e.target, k = t.dataset && t.dataset.ps; if (!k) return;
+  S.passScore = S.passScore || {}; const m = S.passScore[t.dataset.c] = S.passScore[t.dataset.c] || {};
+  if (k === 'score') { const v = Math.round(+t.value); if (t.value === '') delete m.score; else if (v >= 100 && v <= 200) m.score = v; else { toast('Praxis scaled scores run from 100 to 200.'); return; } }
+  else m.state = t.value;
+  save(); redraw(); });
 
 V.learning = () => {
   const days = [...Array(7)].map((_, k) => { const d = new Date(); d.setDate(d.getDate() - (6 - k)); return d; });
