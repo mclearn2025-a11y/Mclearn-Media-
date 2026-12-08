@@ -43,8 +43,8 @@ courses.forEach(c => {
 /* Complete courses live in their own JSON file and load when a learner opens them. */
 const FULL = {
   praxis5358:{file:'courses/praxis5358.json', version:2, lessons:34, questions:574},
-  praxis5412:{file:'courses/praxis5412.json', version:2, lessons:34, questions:486},
-  praxis5362:{file:'courses/praxis5362.json', version:2, lessons:34, questions:516},
+  praxis5412:{file:'courses/praxis5412.json', version:2, lessons:34, questions:586},
+  praxis5362:{file:'courses/praxis5362.json', version:2, lessons:34, questions:616},
   praxis5355:{file:'courses/praxis5355.json', version:2, lessons:34, questions:578},
   act:{file:'courses/act.json', version:2, lessons:34, questions:631},
   sat:{file:'courses/sat.json', version:2, lessons:34, questions:565},
