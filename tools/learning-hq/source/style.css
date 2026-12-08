@@ -355,6 +355,7 @@ html.offline .aigo{opacity:.5;pointer-events:none}
 .planbox h3{margin:0 0 8px}
 .planbox .row{align-items:center}
 .today .checks{margin:6px 0 12px}
+section.band.tools{display:block}
 .tools .capgrid{margin-top:10px}
 .legal h2{font-size:1.25rem;margin-top:22px}
 .link.ilink{padding:0;font-weight:inherit}
