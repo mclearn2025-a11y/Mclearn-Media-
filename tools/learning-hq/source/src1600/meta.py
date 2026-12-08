@@ -44,5 +44,5 @@ META = {
     "reviewed": "2026-12-08",
     "reviewStatus": "Complete course written to the published outline for the digital SAT. Section lengths, timing, domains and scoring follow the College Board's published SAT Suite information (linked under Sources), checked on the date below. Every lesson lists its sources. No experienced SAT instructor has reviewed it yet; an independent expert review is planned, and reported errors are corrected as they come in. This is independent study preparation, not affiliated with or endorsed by the College Board, and practice scores here are not official scores.",
     "finalTest": {"count": 60, "note": "Superseded by the timed full-length exam."},
-    "bankSegments": [110, 465, 565, 665],
+    "bankSegments": [110, 465, 565, 665, 765],
 }
