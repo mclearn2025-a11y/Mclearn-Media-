@@ -49,5 +49,5 @@ META = {
     "finalTest": {"count": 60, "note": "Superseded by the timed full-length exam."},
     "legalNotice": {"date": "December 2026", "text": "This lesson summarizes U.S. federal law and guidance as of {date}. Statutes, regulations, court decisions and agency guidance change, and states add their own rules. It is study material for the exam, not legal advice. Before applying any procedure with real students, check current federal and state rules and your district's policies, and ask your district's legal counsel when in doubt.",
         "lessons": ["IDEA's disability categories at a glance", 'Accommodations, modifications and Section 504 plans', 'The IEP and measurable annual goals', 'Least restrictive environment and the continuum of placements', 'Social skills, self-determination and transition planning', 'Discipline under IDEA, crisis response and restraint', 'Referral, evaluation and eligibility', 'Test accommodations, alternate assessments and communicating results', 'Federal laws that shape special education', 'Landmark court cases', 'Procedural safeguards and dispute resolution']},
-    "bankSegments": [162, 478, 578],
+    "bankSegments": [162, 478, 578, 678],
 }
