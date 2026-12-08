@@ -53,7 +53,8 @@ const FULL = {
   music:{file:'courses/music.json', version:2, lessons:24, questions:72},
   publishing:{file:'courses/publishing.json', version:2, lessons:24, questions:72},
   ai:{file:'courses/ai.json', version:2, lessons:24, questions:72},
-  leadership:{file:'courses/leadership.json', version:2, lessons:24, questions:72}
+  leadership:{file:'courses/leadership.json', version:2, lessons:24, questions:72},
+  for890:{file:'courses/for890.json', version:2, lessons:34, questions:483}
 };
 const loading = {};
 function applyFull(c, d){
@@ -67,6 +68,7 @@ function applyFull(c, d){
   c.outline = d.outline || null;
   c.blueprint = d.blueprint || null;
   c.finalTest = d.finalTest || null;
+  c.written = d.written || null;
   c.reviewStatus = d.reviewStatus || c.reviewStatus;
   c.reviewed = d.reviewed || c.reviewed;
   c.projects = d.units.flatMap(u => u.lessons.filter(l => l.apply).map(l => ({title:l.title, prompt:l.apply})));
@@ -366,7 +368,7 @@ V.course = c => {
       <div><a href="#lesson-${c.slug}-${i}">${esc(l.title)}</a><small>${esc(l.objective)}</small></div><span class="tiny muted">${l.min} min</span></li>`; }).join('')}</ol></details>`; }).join(''); })()
     : `<ol class="lessons">${c.lessons.map((l, i) => `<li class="${done(c, i) ? 'done' : ''}"><span class="n" aria-hidden="true">${done(c, i) ? '✓' : i + 1}</span>
     <div><a href="#lesson-${c.slug}-${i}">${esc(l.title)}</a><small>${esc(l.objective)}</small></div><span class="tiny muted">${done(c, i) ? 'Completed' : 'Not started'}</span></li>`).join('')}</ol>`}</section>
-  ${EXAMS[c.id] ? readinessView(c) + planView(c) : c.finalTest ? `<section class="sec band"><h2>Final practice test</h2><p>${esc(c.finalTest.note)}</p><button class="btn" data-act="startSet" data-k="${c.slug}" data-n="${c.finalTest.count}">Start the ${c.finalTest.count}-question practice test</button></section>` : ''}
+  ${EXAMS[c.id] ? readinessView(c) + writtenView(c) + planView(c) : c.finalTest ? `<section class="sec band"><h2>Final practice test</h2><p>${esc(c.finalTest.note)}</p><button class="btn" data-act="startSet" data-k="${c.slug}" data-n="${c.finalTest.count}">Start the ${c.finalTest.count}-question practice test</button></section>` : ''}
   ${c.full ? `<section class="sec" id="examples"><h2>Show me</h2><div class="empty">Every lesson in this course contains a worked example, shown after the explanation. Open any lesson above.</div></section>`
     : c.examples.length ? `<section class="sec" id="examples"><h2>Show me: worked examples</h2>${c.examples.map(e => `<details><summary>${esc(e.title)}</summary><p style="margin-top:10px">${esc(e.text)}</p></details>`).join('')}</section>`
     : `<section class="sec" id="examples"><h2>Show me</h2><div class="empty">Worked examples for this course are planned for the Phase 2 content update.</div></section>`}
@@ -630,6 +632,11 @@ const A = {
   examFlag(){ P.flags = P.flags.includes(P.i) ? P.flags.filter(x => x !== P.i) : [...P.flags, P.i]; save(); redraw(); },
   examEnd(){ const x = P.exam, s = x.secs[x.sec], last = x.sec + 1 === x.secs.length, left = P.answers.slice(s.from, s.to).filter(a => a === null).length;
     ask(`${left ? left + ' question' + (left === 1 ? ' is' : 's are') + ' still unanswered and will count as wrong. ' : ''}${last ? 'Submit the exam and see your results?' : 'You cannot come back to this section once you move on.'}`, () => endSection(false), last ? 'Submit exam' : 'Finish this section'); },
+  saveWritten(b){ const c = byId(b.dataset.c), i = +b.dataset.i, T = c.written[i], text = ((S.wrDraft || {})[c.id + ':' + i] || '').trim();
+    if (!text) { toast('Write something first.'); return; }
+    const title = 'Written response: ' + T.title, ex = S.projects.find(x => x.course === c.id && x.title === title);
+    if (ex) { ex.text = text; ex.date = new Date().toISOString(); } else { S.projects.unshift({id:uid(), course:c.id, title, text, date:new Date().toISOString()}); log('Saved written response: ' + T.title); }
+    save(); toast('Saved to your portfolio.'); },
   planWeek(t){ const id = t.dataset.c, w = +t.dataset.w, a = (S.plan[id] || []).filter(x => x !== w); if (t.checked) { a.push(w); log(`Finished study plan week ${w + 1}: ${byId(id).title}`); } S.plan[id] = a; save(); redraw(); },
   startSet(b){ P = newSession(b.dataset.k, null, +b.dataset.n || 0); const h = '#practice-' + b.dataset.k; if (location.hash === h) redraw(); else location.hash = h; },
   lessonAnswer(b){ const key = b.dataset.key, n = +b.dataset.n, c = byId(b.dataset.c), l = c.lessons[+b.dataset.i], q = l.quiz[+b.dataset.k];

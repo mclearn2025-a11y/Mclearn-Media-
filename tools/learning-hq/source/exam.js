@@ -32,6 +32,17 @@ const EXAMS = {
       ['Planning, Instruction and Learning Environments', 38, ['Planning, Instruction and Learning Environments']],
       ['Assessment', 27, ['Assessment']],
       ['Professional Learning, Practice and Collaboration', 23, ['Professional Learning, Practice and Collaboration']]]}]},
+  for890:{name:'Foundations of Reading (890)', scale:'Scaled score from 100 to 300', pass:'Each state sets its own passing score. 240 is a common requirement (Maryland, for example, lists 240). Check your state\'s requirement on its NES or Pearson testing site.',
+    sections:[{name:'Multiple choice', count:100, minutes:180, cats:[
+      ['Subarea I: Foundations of Reading Development', 44, ['Foundations of Reading Development']],
+      ['Subarea II: Development of Reading Comprehension', 34, ['Development of Reading Comprehension']],
+      ['Subarea III: Reading Assessment and Instruction', 22, ['Reading Assessment and Instruction']]]}],
+    written:{name:'Open-response assignments', minutes:60, slots:[['Foundational reading skills', 'foundational'], ['Reading comprehension', 'comprehension']], weight:.2,
+      note:'Write about 150 to 300 words for each. On the real test you get one 4-hour session for everything and manage your own time; this practice gives 3 hours for multiple choice and 1 hour for the two open responses.'},
+    official:[['Official Foundations of Reading (890) practice test (PDF)', 'https://docs.nesinc.com/SA/NT890_FOR_PT.pdf', 'Free, from the test maker: a full-length practice test with multiple-choice questions, two open-response assignments, answer explanations and sample scored responses. Take it under timed conditions near the end of your study.'],
+      ['Official test framework and open-response scoring (NES study guide)', 'https://www.il.nesinc.com/Content/StudyGuide/SA_SG_CRI_890.htm', 'How the open responses are scored: the 4-point scale and the four performance characteristics.'],
+      ['Pearson Evaluation Systems: find your state\'s testing site', 'https://www.evaluationsystems.pearson.com/', 'Registration, testing policies and your state\'s passing score.']],
+    note:'Multiple choice is about 80% of the score and the two open-response assignments about 20%. Question counts per subarea are approximate.'},
   act:{name:'ACT (enhanced format)', scale:'Composite score from 1 to 36', pass:'There is no pass mark. Colleges publish the score ranges they look for.', noPass:true,
     sections:[{name:'English', count:50, minutes:35, match:['English']}, {name:'Math', count:45, minutes:50, match:['Math']}, {name:'Reading', count:36, minutes:40, match:['Reading']}, {name:'Science (optional)', count:40, minutes:40, match:['Science'], optional:true}],
     note:'The composite uses English, Math and Reading. Science is optional on the enhanced ACT.'},
@@ -42,7 +53,7 @@ const EXAMS = {
 };
 const TARGET = 70, CLOSE = 60, CAT_MIN = 10, READY_MIN = 40;
 const examQ = E => E.sections.filter(s => !s.optional).reduce((n, s) => n + s.count, 0);
-const examMin = E => E.sections.filter(s => !s.optional).reduce((n, s) => n + s.minutes, 0);
+const examMin = E => E.sections.filter(s => !s.optional).reduce((n, s) => n + s.minutes, 0) + (E.written ? E.written.minutes : 0);
 const lc = s => String(s || '').toLowerCase();
 const inCat = (q, names) => names.some(n => lc(q.category) === lc(n));
 const inMatch = (q, names) => !names || names.some(n => lc(q.category).includes(lc(n)));
@@ -66,14 +77,21 @@ function buildExam(c, half){
     list.push(...got);
     secs.push({name:s.name, from, to:list.length, minutes:Math.max(1, Math.round(s.minutes * f))});
   }
-  return {list:list.map(x => ({...x, order:shuffle(c.questions[x.qi].choices.map((_, k) => k))})), secs};
+  /* Written responses (open response, constructed response, essays) come last, one task per slot, drawn from c.written. */
+  const W = E.written, wr = [];
+  if (W && (c.written || []).length) {
+    const slots = half ? W.slots.slice(0, Math.ceil(W.slots.length / 2)) : W.slots;
+    for (const [, kind] of slots) { const pool = shuffle(c.written.map((t, i) => i).filter(i => c.written[i].kind === kind && !wr.includes(i))); if (!pool.length) return null; wr.push(pool[0]); }
+    secs.push({name:W.name, from:list.length, to:list.length, minutes:Math.max(1, Math.round(W.minutes * (half ? slots.length / W.slots.length : 1))), wr:true});
+  }
+  return {list:list.map(x => ({...x, order:shuffle(c.questions[x.qi].choices.map((_, k) => k))})), secs, wr};
 }
 const examAvailable = c => !!(EXAMS[c.id] && (c.full || !FULL[c.id]) && buildExam(c, false));
 
 function startExam(c, half){
   const b = buildExam(c, half); if (!b) return null;
   const xt = typeof extTime === 'function' ? extTime() : 1; if (xt !== 1) b.secs.forEach(s => s.minutes = Math.round(s.minutes * xt));
-  P = {key:c.slug, exam:{half, secs:b.secs, sec:0, secStart:Date.now(), started:Date.now(), used:0, timeUp:false}, list:b.list, answers:b.list.map(() => null), flags:[], i:0, done:false};
+  P = {key:c.slug, exam:{half, secs:b.secs, sec:0, secStart:Date.now(), started:Date.now(), used:0, timeUp:false}, list:b.list, answers:b.list.map(() => null), flags:[], i:0, done:false, wr:b.wr, wrText:b.wr.map(() => '')};
   S.examLive = P; save(); return P;
 }
 const secLeft = () => { const x = P.exam, s = x.secs[x.sec]; return Math.max(0, Math.round(s.minutes * 60 - (Date.now() - x.secStart) / 1000)); };
@@ -109,6 +127,9 @@ function finishExam(auto){
     S.qLast[it.c + ':' + it.qi] = ok ? 1 : 0; const k = it.cat || 'General'; cats[k] = cats[k] || [0, 0]; cats[k][1]++; if (ok) cats[k][0]++; });
   S.questionAttempts += P.list.length; S.correctAnswers += score;
   const rec = {course:c.id, date:new Date().toISOString(), half:P.exam.half, score, total:P.list.length, cats, used:P.exam.used, allowed:P.exam.secs.reduce((n, s) => n + s.minutes * 60, 0), timeUp:P.exam.timeUp, unanswered:P.answers.filter(a => a === null).length, route:P.exam.route || null};
+  if ((P.wr || []).length) { rec.wr = P.wr.map((t, k) => ({t, title:c.written[t].title, words:wordCount(P.wrText[k]), score:null, points:c.written[t].points}));
+    /* Keep each timed response in the portfolio so the learner can revise it later. */
+    P.wr.forEach((t, k) => { const text = (P.wrText[k] || '').trim(); if (text) S.projects.unshift({id:uid(), course:c.id, title:'Timed written response: ' + c.written[t].title, text, date:rec.date}); }); }
   S.examHistory.unshift(rec); S.examHistory = S.examHistory.slice(0, 100);
   S.practiceHistory.unshift({course:c.id, date:rec.date, score, total:rec.total}); S.practiceHistory = S.practiceHistory.slice(0, 200);
   S.examLive = null; P.done = true; P.score = score; P.result = rec; startCourse(c);
@@ -123,6 +144,7 @@ setInterval(() => {
 }, 1000);
 
 V.exam = () => {
+  if (P.exam.secs[P.exam.sec].wr) return writtenExamView();
   const c = bySlug(P.key), E = EXAMS[c.id], x = P.exam, s = x.secs[x.sec], it = P.list[P.i], q = c.questions[it.qi], pick = P.answers[P.i];
   const inSec = [...Array(s.to - s.from)].map((_, k) => s.from + k), left = inSec.filter(n => P.answers[n] === null).length, last = x.sec + 1 === x.secs.length;
   return `<div class="band qbox exam"><div class="row" style="justify-content:space-between;align-items:center">
@@ -149,6 +171,7 @@ V.examResult = () => {
     <table class="stack"><thead><tr><th>Category</th><th class="num">Right</th><th class="num">Score</th></tr></thead><tbody>${Object.entries(r.cats).map(([k, [a, b]]) => `<tr><td>${esc(k)}</td><td class="num" data-l="Right">${a}/${b}</td><td class="num" data-l="Score">${pct(a, b)}%</td></tr>`).join('')}</tbody></table>
     <p class="tiny muted">Practice estimate only. Real exams convert raw points to a scaled score that differs by test form and state. This is not an official score.</p>
     <div class="row">${P.missed.length ? `<button class="btn" data-act="retrySet">Practice the ${P.missed.length} you missed</button>` : ''}<a class="btn quiet" href="#course-${c.slug}">See my readiness</a></div></div>
+    ${r.wr ? writtenResultView(c, r) : ''}
     ${P.missed.length ? `<section class="sec qbox"><h2>Review every miss</h2><p class="muted small">For each one, write down why you missed it: you didn't know the content, misread the question, picked a good answer that wasn't the first step, or missed a legal trigger.</p>${P.missed.map(m => { const q = c.questions[m.qi], a = P.answers[m.n]; return `<details><summary>${esc(q.q)}</summary><p style="margin-top:10px"><b>Your answer:</b> ${a === null ? 'No answer' : esc(q.choices[a])}</p><p><b>Correct answer:</b> ${esc(q.choices[q.answer])}</p><p>${esc(q.explanation)}</p>${solveHTML(q)}</details>`; }).join('')}</section>` : ''}`;
 };
 
@@ -196,7 +219,7 @@ function readinessView(c){
     ...(weeks ? [[`Complete the study plan (${plan.length} of ${weeks} weeks)`, plan.length >= weeks]] : [])];
   const live = S.examLive && S.examLive.key === c.slug;
   return `<section class="sec band" id="exam"><h2>The real exam, and whether you're ready for it</h2>
-    <dl class="facts"><div><dt>Questions</dt><dd>${examQ(E)}${E.sections.some(s => s.optional) ? ' + optional' : ''}</dd></div><div><dt>Time</dt><dd>${fmtMin(examMin(E))}</dd></div>
+    <dl class="facts"><div><dt>Questions</dt><dd>${examQ(E)}${E.sections.some(s => s.optional) ? ' + optional' : ''}${E.written ? ' + ' + E.written.slots.length + ' written' : ''}</dd></div><div><dt>Time</dt><dd>${fmtMin(examMin(E))}</dd></div>
       <div><dt>Sections</dt><dd>${E.sections.length}</dd></div><div><dt>Scoring</dt><dd>${esc(E.scale)}</dd></div></dl>
     ${E.sections.length > 1 ? `<table class="stack"><thead><tr><th>Section</th><th class="num">Questions</th><th class="num">Time</th></tr></thead><tbody>${E.sections.map(s => `<tr><td>${esc(s.name)}</td><td class="num" data-l="Questions">${s.count}</td><td class="num" data-l="Time">${s.minutes} min</td></tr>`).join('')}</tbody></table>` : ''}
     <p class="small">${esc(E.pass)} ${E.note ? esc(E.note) : ''}</p>
@@ -300,3 +323,63 @@ document.addEventListener('change', e => { const t = e.target, k = t.dataset && 
   if (k === 'score') { const v = Math.round(+t.value); if (t.value === '') delete m.score; else if (v >= 100 && v <= 200) m.score = v; else { toast('Praxis scaled scores run from 100 to 200.'); return; } }
   else m.state = t.value;
   save(); redraw(); });
+
+
+/* ===================== Written responses (open response, constructed response, essays) =====================
+   A course lists its tasks in meta "written": [{kind, title, prompt, minutes, points, guide:[[points, text]], model, notes}].
+   EXAMS[id].written = {name, minutes, slots:[[label, kind]], weight, note} adds a timed written section after the
+   multiple-choice sections. Nobody scores the writing automatically: the learner scores it with the official-style
+   guide, then compares it with a model response. */
+const wordCount = t => (String(t || '').trim().match(/\S+/g) || []).length;
+function writtenExamView(){
+  const c = bySlug(P.key), E = EXAMS[c.id], x = P.exam, W = E.written;
+  return `<div class="band qbox exam"><div class="row" style="justify-content:space-between;align-items:center">
+    <div><span class="tag warn">Timed ${x.half ? 'half-length' : 'full-length'} practice exam</span><div class="muted small" style="margin-top:6px">${esc(E.name)} · Section ${x.sec + 1} of ${x.secs.length}: ${esc(W.name)}</div></div>
+    <div class="timer" aria-live="off"><span class="sr">Time left in this section</span><b id="timer">${clock(secLeft())}</b></div></div>
+    <h1 class="qtext" tabindex="-1">${esc(W.name)}</h1>
+    <p class="small">${P.wr.length} written ${P.wr.length === 1 ? 'task' : 'tasks'}. Your writing is saved as you type. ${W.note ? esc(W.note) : ''}</p>
+    ${P.wr.map((t, k) => { const T = c.written[t]; return `<section class="band" style="box-shadow:none;margin:16px 0"><h2 style="margin-top:0">${esc(T.title)}</h2>${paras(T.prompt)}
+      <label for="wr-${k}">Your response</label><textarea id="wr-${k}" rows="14" data-wr="${k}" spellcheck="false">${esc(P.wrText[k] || '')}</textarea>
+      <p class="tiny muted" id="wc-${k}">${wordCount(P.wrText[k])} words</p></section>`; }).join('')}
+    <div class="row"><button class="btn" data-act="examEnd">Submit exam</button></div>
+    <p class="tiny muted" style="margin-top:12px">Spell-check is off, as on the real test. After you submit, you'll score each response yourself with the scoring guide and compare it with a model response. This is independent practice, not an official ${esc(c.publisher || '')} test or score.</p></div>`;
+}
+function guideTable(T){
+  return `<table class="stack"><thead><tr><th class="num">Score</th><th>A response at this level</th></tr></thead><tbody>${T.guide.map(([p, d]) => `<tr><td class="num" data-l="Score">${p}</td><td data-l="Description">${esc(d)}</td></tr>`).join('')}</tbody></table>`;
+}
+function writtenResultView(c, r){
+  const E = EXAMS[c.id], W = E.written, all = r.wr.every(w => w.score !== null);
+  const got = r.wr.reduce((n, w) => n + (w.score || 0), 0), max = r.wr.reduce((n, w) => n + w.points, 0);
+  const mc = r.score / r.total, comb = all && W.weight ? Math.round(((1 - W.weight) * mc + W.weight * got / max) * 100) : null;
+  return `<section class="sec qbox"><h2>Score your written responses</h2>
+    <p class="muted small">Read the scoring guide, then give each response the score a strict scorer would. Only then open the model response. Be honest: the score only helps you if it's accurate.</p>
+    ${r.wr.map((w, k) => { const T = c.written[w.t]; return `<div class="band" style="box-shadow:none;margin:14px 0"><h3 style="margin-top:0">${esc(T.title)}</h3>
+      <details><summary>The task</summary>${paras(T.prompt)}</details>
+      <p><b>Your response</b> <span class="muted small">(${w.words} words)</span></p>${P.wrText && P.wrText[k] ? paras(P.wrText[k]) : '<p class="muted">No response was written.</p>'}
+      <h4>Scoring guide</h4>${guideTable(T)}
+      <label for="wrs-${k}">My score</label><select id="wrs-${k}" data-wrs="${k}"><option value="">Choose…</option>${[...Array(T.points + 1)].map((_, p) => `<option value="${p}" ${w.score === p ? 'selected' : ''}>${p} of ${T.points}</option>`).join('')}</select>
+      <details style="margin-top:10px"><summary>Show the model response</summary>${paras(T.model)}${T.notes ? `<p class="small"><b>What scorers look for:</b> ${esc(T.notes)}</p>` : ''}</details></div>`; }).join('')}
+    ${all ? `<p><b>Written score: ${got} of ${max}.</b>${comb !== null ? ` Weighting multiple choice at ${Math.round((1 - W.weight) * 100)}% and the written part at ${Math.round(W.weight * 100)}%, as the real test does, your combined practice result is about <b>${comb}%</b>.` : ''}</p>` : ''}
+    <p class="tiny muted">Self-scored practice, not an official score.</p></section>`;
+}
+/* Untimed practice with every written task in the course, shown on the course page. */
+function writtenView(c){
+  if (!c.full || !(c.written || []).length) return '';
+  S.wrDraft = S.wrDraft || {}; S.wrSelf = S.wrSelf || {};
+  return `<section class="sec band" id="written"><h2>Written-response practice</h2>
+    <p class="muted">The real test includes written responses. Practice each one here without a clock or with your own timer: write first, score yourself with the guide, then read the model. Drafts save on this device.</p>
+    ${c.written.map((T, i) => { const key = c.id + ':' + i, d = S.wrDraft[key] || '', sc = S.wrSelf[key]; return `<details class="band" style="box-shadow:none;margin:10px 0"><summary><b>${esc(T.title)}</b> <span class="muted small">· about ${T.minutes} minutes${sc !== undefined ? ` · my score ${sc} of ${T.points}` : ''}</span></summary>
+      ${paras(T.prompt)}
+      <label for="wd-${i}">Your response</label><textarea id="wd-${i}" rows="12" data-wrd="${esc(key)}">${esc(d)}</textarea>
+      <p class="tiny muted" id="wdc-${i}">${wordCount(d)} words</p>
+      <div class="row"><button class="btn quiet" data-act="saveWritten" data-c="${c.id}" data-i="${i}">Save to my portfolio</button></div>
+      <h4>Scoring guide</h4>${guideTable(T)}
+      <label for="wds-${i}">My score</label><select id="wds-${i}" data-wrself="${esc(key)}"><option value="">Choose…</option>${[...Array(T.points + 1)].map((_, p) => `<option value="${p}" ${sc === p ? 'selected' : ''}>${p} of ${T.points}</option>`).join('')}</select>
+      <details style="margin-top:10px"><summary>Show the model response (write yours first)</summary>${paras(T.model)}${T.notes ? `<p class="small"><b>What scorers look for:</b> ${esc(T.notes)}</p>` : ''}</details></details>`; }).join('')}</section>`;
+}
+document.addEventListener('input', e => { const t = e.target, d = t.dataset || {};
+  if (d.wr !== undefined && P && P.exam && !P.done) { P.wrText[+d.wr] = t.value; S.examLive = P; save(); const w = document.getElementById('wc-' + d.wr); if (w) w.textContent = wordCount(t.value) + ' words'; }
+  else if (d.wrd) { S.wrDraft = S.wrDraft || {}; S.wrDraft[d.wrd] = t.value; save(); const w = document.getElementById('wdc-' + d.wrd.split(':').pop()); if (w) w.textContent = wordCount(t.value) + ' words'; } });
+document.addEventListener('change', e => { const t = e.target, d = t.dataset || {};
+  if (d.wrs !== undefined && P && P.done && P.result && P.result.wr) { const w = P.result.wr[+d.wrs]; w.score = t.value === '' ? null : +t.value; save(); redraw(); }
+  else if (d.wrself) { S.wrSelf = S.wrSelf || {}; if (t.value === '') delete S.wrSelf[d.wrself]; else S.wrSelf[d.wrself] = +t.value; save(); } });
