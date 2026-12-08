@@ -62,7 +62,7 @@ META = {
     "reviewed": "2026-12-08",
     "reviewStatus": "Complete course written to the published outlines for Praxis Core Reading 5713, Writing 5723 and Mathematics 5733. The question counts, times and category shares were checked on the date below against search results quoting ETS's test pages and Study Companions; ets.org itself could not be opened from the build environment, so confirm the details there. Every lesson lists its sources. No licensed teacher or test-development expert has reviewed this course yet; an independent expert review is planned, and reported errors are corrected as they come in. The essay scores you give yourself are practice estimates, not ETS scores. This is independent study preparation, not affiliated with or endorsed by ETS, and practice scores here are not official scores.",
     "finalTest": {"count": 60, "note": "Superseded by the timed full-length exam."},
-    "bankSegments": [480, 580, 680, 780],
+    "bankSegments": [480, 580, 680, 780, 880],
     "written": [
         {"kind": "argument", "title": "Argumentative essay: Homework in elementary school",
          "minutes": 30, "points": 6,
