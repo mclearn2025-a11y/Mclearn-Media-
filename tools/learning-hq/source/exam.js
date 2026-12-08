@@ -38,7 +38,7 @@ const EXAMS = {
   sat:{name:'Digital SAT', scale:'Total score from 400 to 1600', pass:'There is no pass mark. Colleges publish the score ranges they look for.', noPass:true,
     sections:[{name:'Reading and Writing, module 1', count:27, minutes:32, match:['Reading and Writing']}, {name:'Reading and Writing, module 2', count:27, minutes:32, match:['Reading and Writing']},
       {name:'Math, module 1', count:22, minutes:35, match:['Math']}, {name:'Math, module 2', count:22, minutes:35, match:['Math']}],
-    note:'On the real SAT the second module of each section gets harder or easier depending on how you did on the first. This practice version does not adapt yet. There is a 10-minute break between Reading and Writing and Math.'}
+    adaptive:true, note:'Like the real SAT, the second module of each section adapts: do well on module 1 and module 2 is harder; otherwise it is easier. Top scores need the harder module. Difficulty levels here are McLearn estimates, not College Board ratings, and this practice exam reports a percent correct, not a 400 to 1600 score. There is a 10-minute break between Reading and Writing and Math.'}
 };
 const TARGET = 70, CLOSE = 60, CAT_MIN = 10, READY_MIN = 40;
 const examQ = E => E.sections.filter(s => !s.optional).reduce((n, s) => n + s.count, 0);
@@ -79,9 +79,27 @@ function startExam(c, half){
 const secLeft = () => { const x = P.exam, s = x.secs[x.sec]; return Math.max(0, Math.round(s.minutes * 60 - (Date.now() - x.secStart) / 1000)); };
 const clock = t => `${Math.floor(t / 3600) ? Math.floor(t / 3600) + ':' : ''}${String(Math.floor(t / 60) % 60).padStart(Math.floor(t / 3600) ? 2 : 1, '0')}:${String(t % 60).padStart(2, '0')}`;
 
+/* Adaptive exams (E.adaptive, questions tagged d: 1 easier, 2 medium, 3 harder): when a "module 2" section starts,
+   its questions are chosen from the harder or easier mix, depending on the score on the module before it. */
+const ADAPT_CUT = 0.6;
+function adaptModule(){
+  const c = bySlug(P.key), E = EXAMS[c.id], x = P.exam, s = x.secs[x.sec], prev = x.secs[x.sec - 1];
+  if (!E.adaptive || !/module 2/.test(s.name) || !prev) return;
+  let right = 0; for (let n = prev.from; n < prev.to; n++) if (P.answers[n] === c.questions[P.list[n].qi].answer) right++;
+  const hard = right / (prev.to - prev.from) >= ADAPT_CUT, sec = E.sections.find(z => z.name === s.name), want = s.to - s.from;
+  const used = new Set(P.list.filter((_, n) => n < s.from || n >= s.to).map(it => it.qi));
+  const pool = lv => shuffle(c.questions.map((q, i) => i).filter(i => !used.has(i) && inMatch(c.questions[i], sec.match) && (c.questions[i].d || 2) === lv));
+  const mix = hard ? [[3, .6], [2, .4]] : [[1, .5], [2, .5]], got = [];
+  mix.forEach(([lv, f]) => pool(lv).slice(0, Math.round(want * f)).forEach(i => { if (got.length < want) { got.push(i); used.add(i); } }));
+  for (const lv of hard ? [2, 3, 1] : [2, 1, 3]) for (const i of pool(lv)) if (got.length < want) { got.push(i); used.add(i); }
+  if (got.length < want) return;
+  shuffle(got).forEach((i, k) => { const n = s.from + k; P.list[n] = {c:c.id, qi:i, cat:P.list[n].cat, order:shuffle(c.questions[i].choices.map((_, j) => j))}; P.answers[n] = null; });
+  P.flags = P.flags.filter(n => n < s.from || n >= s.to);
+  x.route = x.route || {}; x.route[s.name.replace(/, module 2/, '')] = {hard, right, of:prev.to - prev.from};
+}
 function endSection(auto){
   const x = P.exam; x.used += Math.min(x.secs[x.sec].minutes * 60, Math.round((Date.now() - x.secStart) / 1000)); if (auto) x.timeUp = true;
-  if (x.sec + 1 < x.secs.length) { x.sec++; x.secStart = Date.now(); P.i = x.secs[x.sec].from; S.examLive = P; save(); if (auto) toast('Time is up for that section. The next section has started.'); render(); return; }
+  if (x.sec + 1 < x.secs.length) { x.sec++; adaptModule(); x.secStart = Date.now(); P.i = x.secs[x.sec].from; S.examLive = P; save(); if (auto) toast('Time is up for that section. The next section has started.'); render(); return; }
   finishExam(auto);
 }
 function finishExam(auto){
@@ -90,7 +108,7 @@ function finishExam(auto){
   P.list.forEach((it, n) => { const q = c.questions[it.qi], ok = P.answers[n] === q.answer; if (ok) score++; else P.missed.push({c:it.c, qi:it.qi, n});
     S.qLast[it.c + ':' + it.qi] = ok ? 1 : 0; const k = it.cat || 'General'; cats[k] = cats[k] || [0, 0]; cats[k][1]++; if (ok) cats[k][0]++; });
   S.questionAttempts += P.list.length; S.correctAnswers += score;
-  const rec = {course:c.id, date:new Date().toISOString(), half:P.exam.half, score, total:P.list.length, cats, used:P.exam.used, allowed:P.exam.secs.reduce((n, s) => n + s.minutes * 60, 0), timeUp:P.exam.timeUp, unanswered:P.answers.filter(a => a === null).length};
+  const rec = {course:c.id, date:new Date().toISOString(), half:P.exam.half, score, total:P.list.length, cats, used:P.exam.used, allowed:P.exam.secs.reduce((n, s) => n + s.minutes * 60, 0), timeUp:P.exam.timeUp, unanswered:P.answers.filter(a => a === null).length, route:P.exam.route || null};
   S.examHistory.unshift(rec); S.examHistory = S.examHistory.slice(0, 100);
   S.practiceHistory.unshift({course:c.id, date:rec.date, score, total:rec.total}); S.practiceHistory = S.practiceHistory.slice(0, 200);
   S.examLive = null; P.done = true; P.score = score; P.result = rec; startCourse(c);
@@ -126,6 +144,7 @@ V.examResult = () => {
   const c = bySlug(P.key), r = P.result, p = pct(r.score, r.total), E = EXAMS[c.id], band = p >= TARGET ? 'good' : p >= CLOSE ? 'mid' : 'low';
   return `<p class="small"><a href="#course-${c.slug}">${esc(c.title)}</a></p><div class="band qbox"><h1 tabindex="-1">Practice exam submitted</h1><p class="muted">${esc(E.name)} · ${r.half ? 'half-length' : 'full-length'} · ${r.total} questions</p>
     <div class="score">${r.score}/${r.total}</div><p><b>${p}% correct.</b> ${E.noPass ? '' : band === 'good' ? `That is at or above the ${TARGET}% target this program uses for "on track".` : band === 'mid' ? `That is close. The program target is ${TARGET}%.` : `That is below the ${CLOSE}% "close" line. Use the category results to plan your next week.`}</p>
+    ${r.route ? `<p class="small">${Object.entries(r.route).map(([k, v]) => `${esc(k)}: you answered ${v.right} of ${v.of} right in module 1, so module 2 was the <b>${v.hard ? 'harder' : 'easier'}</b> version.`).join(' ')}${Object.values(r.route).some(v => !v.hard) ? ` On the real SAT, the highest scores need the harder second module, which you reach by getting about ${Math.round(ADAPT_CUT * 100)}% or more right in module 1 here.` : ''}</p>` : ''}
     <p class="small">Time used: ${fmtMin(r.used / 60)} of ${fmtMin(r.allowed / 60)}${r.timeUp ? ' (time ran out)' : ''}. ${r.unanswered ? r.unanswered + ' left unanswered.' : 'Every question answered.'}</p>
     <table class="stack"><thead><tr><th>Category</th><th class="num">Right</th><th class="num">Score</th></tr></thead><tbody>${Object.entries(r.cats).map(([k, [a, b]]) => `<tr><td>${esc(k)}</td><td class="num" data-l="Right">${a}/${b}</td><td class="num" data-l="Score">${pct(a, b)}%</td></tr>`).join('')}</tbody></table>
     <p class="tiny muted">Practice estimate only. Real exams convert raw points to a scaled score that differs by test form and state. This is not an official score.</p>

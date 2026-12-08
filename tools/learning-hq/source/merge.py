@@ -102,6 +102,14 @@ def build(tag):
         missing = set(step_map) - used
         assert not missing, 'steps file names unknown questions: ' + '; '.join(sorted(missing))[:500]
         print('  worked solutions:', len(used))
+
+    # Optional difficulty.py with level(position, item) -> 1, 2 or 3 tags items for adaptive exams.
+    if os.path.exists(os.path.join(folder, 'difficulty.py')):
+        lv = load(folder, 'difficulty').level
+        for i, item in enumerate(bank):
+            item['d'] = lv(i, item)
+        print('  difficulty levels:', {k: sum(1 for b in bank if b['d'] == k) for k in (1, 2, 3)})
+
     course = dict(meta)
     course['units'] = units
     course['questions'] = bank
