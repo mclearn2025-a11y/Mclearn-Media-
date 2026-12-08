@@ -33,7 +33,7 @@ Q = [
 
 CAT2 = "Planning, Instruction and Learning Environments"
 Q2 = [
-("Explicit instruction for a new math skill begins with", ["a clear goal and teacher modeling with think-alouds", "independent practice", "a test", "group discovery with no guidance"], 0, "Explicit instruction: state the goal, model, guided practice, then independent practice."),
+("Explicit instruction for a new math skill begins with", ["a clear goal and teacher modeling with think-alouds", "independent practice", "a test", "group discovery with no guidance"], 0, "Explicit instruction opens by stating the goal and modeling the skill with think-alouds; guided and then independent work follow."),
 ("Which practice best supports a student with a reading disability during a science lesson?", ["Providing the text in audio form and pre-teaching key vocabulary", "Requiring the student to read aloud to the class", "Removing the student from science", "Grading spelling in lab notes"], 0, "Audio access and vocabulary pre-teaching give access to content."),
 ("A teacher uses 'I do, we do, you do'. The 'we do' step is", ["guided practice with teacher support", "independent practice", "the teacher modeling alone", "the final test"], 0, "'We do' is guided practice with feedback."),
 ("A student with a learning disability takes the same grade-level science test as classmates. Which change keeps it an accommodation?", ["Having the test read aloud, except for items that measure reading", "Removing the hardest questions", "Replacing the test with an easier one", "Grading the test on a lower standard"], 0, "Accommodations change how a student learns or shows learning; modifications change what is expected."),
