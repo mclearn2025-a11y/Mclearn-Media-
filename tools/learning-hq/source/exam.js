@@ -202,6 +202,7 @@ function readinessView(c){
     <p class="small">${esc(E.pass)} ${E.note ? esc(E.note) : ''}</p>
     ${/^praxis/.test(c.id) ? passScoreView(c) : ''}
     <p class="tiny muted">These details come from public summaries of the official test pages as of December 2026. Confirm them with ${esc(c.publisher || 'the test publisher')} before you register.</p>
+    ${officialView(c, E)}
     <h3>Timed practice exam</h3>
     ${avail ? `<p>Same number of questions, same time limit, the same mix of categories${E.sections.length > 1 ? ' and the same sections in order' : ''}. No answers are shown until you submit.</p>
       <div class="row">${live ? `<a class="btn" href="#practice-${c.slug}">Resume the exam in progress</a>` : `<button class="btn" data-act="startExam" data-k="${c.slug}">Start the full-length exam (${examQ(E)} questions, ${fmtMin(examMin(E))})</button><button class="btn quiet" data-act="startExam" data-k="${c.slug}" data-half="1">Half-length (${Math.round(examQ(E) / 2)} questions, ${fmtMin(examMin(E) / 2)})</button>`}</div>`
@@ -237,6 +238,51 @@ function planView(c){
   return `<section class="sec band" id="plan"><h2>Eight-week study plan</h2><p class="muted">About ${Math.round(total)} hours in all, or ${Math.round(total / 8)} to ${Math.ceil(total / 6)} hours a week. With less time, do two weeks per week and keep the full-length exam. Tick a week when you finish it.</p>
     <ol class="plan">${W.map((w, k) => `<li class="${done.includes(k) ? 'done' : ''}"><label><input type="checkbox" data-act="planWeek" data-c="${c.id}" data-w="${k}" ${done.includes(k) ? 'checked' : ''}> <b>Week ${k + 1}: ${esc(w.t)}</b> <span class="muted small">· about ${w.h} hours</span></label><ul>${w.tasks.map(t => `<li>${esc(t)}</li>`).join('')}</ul></li>`).join('')}</ol></section>`;
 }
+
+/* Free official practice from the test makers. Praxis links are built from the test code; E.official adds or
+   replaces links for other tests: [[label, https url, note], ...]. Checked by web search, December 2026. */
+function officialLinks(c, E){
+  if (E.official) return E.official;
+  const m = /^praxis(\d{4})$/.exec(c.id);
+  if (m) return [[`ETS test page for ${m[1]}`, `https://praxis.ets.org/test/${m[1]}.html`, 'The official content outline, format and registration. When you register for the test, ETS includes one free interactive practice test for that subject.'],
+    [`Official Study Companion (PDF)`, `https://www.ets.org/content/dam/ets-org/pdfs/praxis/${m[1]}.pdf`, 'Free. The official topic list and sample questions with answers. Read it before your last two weeks of study.'],
+    ['ETS score requirements by state', 'https://praxis.ets.org/scores', 'Look up the passing score your state or agency requires.']];
+  if (c.id === 'act') return [['ACT free test prep', 'https://www.act.org/freetestprep', 'Free official full-length practice tests (digital, timed or untimed, or paper) and short QuizMe quizzes. Check that you take the enhanced-format test.']];
+  if (c.id === 'sat') return [['Bluebook app', 'https://bluebook.collegeboard.org/', 'Free full-length adaptive practice tests on the same app the real test uses. Take at least two before test day.'],
+    ['College Board practice and preparation', 'https://satsuite.collegeboard.org/sat/practice-preparation', 'Official guidance, sample questions and score reports for your practice tests.'],
+    ['Official Digital SAT Prep on Khan Academy', 'https://www.khanacademy.org/test-prep/digital-sat', 'Free lessons and practice. Use your Bluebook results to choose what to study.']];
+  return [];
+}
+function officialView(c, E){
+  const L = officialLinks(c, E); if (!L.length) return '';
+  const r = (S.realScores || {})[c.id];
+  return `<div class="band" style="padding:14px 18px;margin:12px 0"><h3 style="margin-top:0">Free official practice</h3>
+    <p class="small">Practice here, then also practice with the test maker's own materials: their questions are the closest match to test day. These open on the official sites.</p>
+    <ul class="small">${L.map(([t, u, n]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a>. ${esc(n)}</li>`).join('')}</ul>
+    <details style="margin-top:8px"><summary>Took the real test? Share your score with McLearn Media (optional)</summary>
+      <p class="small">It helps us check how well this course predicts real results. Nothing is sent automatically: your answers are saved on this device, and if you choose to, your own email app opens with a message to McLearn Media that you can edit or delete before sending.</p>
+      <form data-form="realscore" data-c="${c.id}" class="row" style="align-items:flex-end">
+        <div style="flex:1 1 140px"><label for="rs-d">Test date</label><input id="rs-d" name="date" type="month" value="${esc(r ? r.date : '')}"></div>
+        <div style="flex:1 1 120px"><label for="rs-s">Your official score</label><input id="rs-s" name="score" inputmode="numeric" maxlength="12" value="${esc(r ? r.score : '')}" placeholder="${c.id === 'act' ? '1 to 36' : c.id === 'sat' ? '400 to 1600' : '100 to 200'}"></div>
+        ${E.noPass ? '' : `<div style="flex:1 1 140px"><label for="rs-p">Result</label><select id="rs-p" name="passed"><option value="">Choose…</option>${['Passed', 'Did not pass', 'Not sure yet'].map(x => `<option ${r && r.passed === x ? 'selected' : ''}>${x}</option>`).join('')}</select></div>`}
+        <div style="flex:1 1 100%"><label><input type="checkbox" name="consent" ${r && r.consent ? 'checked' : ''} style="width:auto"> I agree to share this score with McLearn Media to improve the course. My name and email are only included if I add them in my email app.</label></div>
+        <div style="flex:1 1 100%"><button class="btn">${typeof REQUEST_EMAIL !== 'undefined' && REQUEST_EMAIL ? 'Save, and open my email to share it' : 'Save on this device'}</button></div></form>
+      ${r ? `<p class="small ok" style="margin-top:8px">Saved on this device: ${esc(r.score)}${r.date ? ', ' + esc(r.date) : ''}${r.passed ? ', ' + esc(r.passed) : ''}.</p>` : ''}</details></div>`;
+}
+document.addEventListener('submit', e => {
+  const f = e.target; if (!f.dataset || f.dataset.form !== 'realscore') return; e.preventDefault();
+  const d = Object.fromEntries(new FormData(f)), c = byId(f.dataset.c), score = String(d.score || '').trim().slice(0, 12);
+  if (!score) { toast('Enter your official score first.'); return; }
+  S.realScores = S.realScores || {}; S.realScores[c.id] = {score, date:d.date || '', passed:d.passed || '', consent:!!d.consent, saved:new Date().toISOString()};
+  const bestPractice = (S.examHistory || []).filter(h => h.course === c.id && !h.half).map(h => Math.round(h.score / h.total * 100));
+  log(`Saved real ${c.title} score`); save(); redraw();
+  if (!d.consent) { toast('Saved on this device. Tick the box if you want to share it.'); return; }
+  if (typeof REQUEST_EMAIL === 'undefined' || !REQUEST_EMAIL) { toast('Saved on this device.'); return; }
+  const body = [`Course: ${c.title}`, `Official score: ${score}`, d.date ? `Test date: ${d.date}` : '', d.passed ? `Result: ${d.passed}` : '',
+    `Full-length practice exams taken here: ${bestPractice.length}${bestPractice.length ? ` (best ${Math.max(...bestPractice)}% correct, last ${bestPractice[0]}% correct)` : ''}`,
+    '', 'I agree to share this score with McLearn Media to improve the course.'].filter((x, k) => x || k === 5).join('\n');
+  location.href = `mailto:${REQUEST_EMAIL}?subject=${encodeURIComponent('Real score report: ' + c.title)}&body=${encodeURIComponent(body)}`;
+});
 
 /* Each state sets its own Praxis passing score, and they change. The app stores none of them: the learner
    looks theirs up on the official ETS page and saves it here, so it is never out of date or guessed. */
