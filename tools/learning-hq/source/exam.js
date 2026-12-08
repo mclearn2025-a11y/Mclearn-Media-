@@ -44,6 +44,26 @@ const EXAMS = {
       ['Official PLT K-6 Study Companion (PDF)', 'https://www.ets.org/pdfs/praxis/5622.pdf', 'Free. The topic list, sample questions and a sample case history with scored responses. The 5623 and 5624 companions follow the same pattern (replace 5622 in the link).'],
       ['ETS score requirements by state', 'https://praxis.ets.org/scores', 'Look up the passing score your state requires for your grade band.']],
     note:'Selected response is about 75% of the score and the four constructed responses about 25%. Category question counts are approximate and come from summaries of the Study Companions.'},
+  praxis5752:{name:'Praxis Core Academic Skills for Educators (Reading 5713, Writing 5723, Mathematics 5733)', scale:'Each test has its own scaled score from 100 to 200', pass:'Each state or program sets its own passing score for each of the three tests. Look up yours on the ETS score requirements page.',
+    sections:[{name:'Reading (5713)', count:56, minutes:85, cats:[
+      ['Key Ideas and Details', 20, ['Reading: Key Ideas and Details']],
+      ['Craft, Structure and Language Skills', 17, ['Reading: Craft, Structure and Language Skills']],
+      ['Integration of Knowledge and Ideas', 19, ['Reading: Integration of Knowledge and Ideas']]]},
+      {name:'Writing (5723): selected response', count:40, minutes:40, cats:[
+      ['Text Types, Purposes and Production', 9, ['Writing: Text Types, Purposes and Production']],
+      ['Language and Research Skills for Writing', 31, ['Writing: Language and Research Skills']]]},
+      {name:'Mathematics (5733)', count:56, minutes:90, cats:[
+      ['Number and Quantity', 20, ['Math: Number and Quantity']],
+      ['Algebra and Geometry', 18, ['Math: Algebra and Geometry']],
+      ['Data Interpretation, Statistics and Probability', 18, ['Math: Data Interpretation, Statistics and Probability']]]}],
+    written:{name:'Writing (5723): essays', minutes:60, slots:[['Argumentative essay', 'argument'], ['Source-based essay', 'source']], weight:.15,
+      note:'Two 30-minute essays, each scored 1 to 6 with the guide. On the real Writing test the essays and the 40 selected-response questions together make one score; here the combined result weights the essays at about 15% of the whole three-test exam. Real tests are taken separately or together, and each gets its own score.'},
+    official:[['ETS test page: Praxis Core Reading (5713)', 'https://praxis.ets.org/test/5713.html', 'Official format, content outline and registration. When you register for a test, ETS includes one free interactive practice test for it.'],
+      ['ETS test page: Praxis Core Writing (5723)', 'https://praxis.ets.org/test/5723.html', 'Includes the essay types and how they are scored.'],
+      ['ETS test page: Praxis Core Mathematics (5733)', 'https://praxis.ets.org/test/5733.html', 'Includes the on-screen calculator and the question types.'],
+      ['Official Study Companions (PDF): Reading, Writing, Math', 'https://www.ets.org/pdfs/praxis/5713.pdf', 'Free. Sample questions with answers and, for Writing, scored sample essays. For Writing and Math, replace 5713 in the link with 5723 or 5733.'],
+      ['ETS score requirements by state', 'https://praxis.ets.org/scores', 'Look up the passing score your state or program requires for each test.']],
+    note:'Category counts are approximate. The full-length practice runs Reading, then Writing, then Math, then the two essays, about 4 hours 35 minutes in all; a half-length version is shorter.'},
   for890:{name:'Foundations of Reading (890)', scale:'Scaled score from 100 to 300', pass:'Each state sets its own passing score. 240 is a common requirement (Maryland, for example, lists 240). Check your state\'s requirement on its NES or Pearson testing site.',
     sections:[{name:'Multiple choice', count:100, minutes:180, cats:[
       ['Subarea I: Foundations of Reading Development', 44, ['Foundations of Reading Development']],
