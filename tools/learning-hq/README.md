@@ -25,6 +25,8 @@ Exam programs are independent study materials. They are not affiliated with or e
 | `source/cert.js` | Shareable certificates (`#cert/<id>`, Add to LinkedIn) and the public portfolio (`#p/<username>`). |
 | `source/guide.js` | First-time tour (`TOUR` text) and the "Next step" bar on every screen. |
 | `functions/api/[[path]].js` (repository root) | The free cloud API: accounts, sync, groups, classes, certificates, portfolios and the cloud tutor (capped at 200 questions a day to stay inside the free allowance). Database: Cloudflare D1 `mclearn_learn`, set in `wrangler.toml`. |
+| `source/art.js` | The visual layer: original cover art for every course (`COVERS`, keyed by course id; a new course without an entry gets a generated cover), the dashboard picture, progress rings, the readiness gauge, mastery bars and stat icons. All hand-made SVG, no image files. |
+| `source/premium.css` | The look: colors, type, shadows, motion. `buildpage.py` places it just before the accessibility block in `style.css`, so accessibility rules always win. Fonts are Fraunces and Inter (SIL Open Font License), self-hosted in `learn/fonts/` so they work offline. |
 | `source/exam.js` | Real exam formats: question counts, time limits, sections, scoring and passing notes. Update this when a testing company changes its format. |
 | `tests/` | Headless browser checks used before each release. |
 

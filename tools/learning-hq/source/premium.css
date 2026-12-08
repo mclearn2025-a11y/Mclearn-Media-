@@ -1,0 +1,179 @@
+/* ===== PREMIUM VISUAL SYSTEM (premium.css, art.js) =====
+   Built into the page just before the accessibility block, so accessibility rules still win.
+   Fonts: Fraunces (headings) and Inter (body), both SIL Open Font License, self-hosted in learn/fonts
+   so they work offline. If a font cannot load, the system fonts below take over. */
+@font-face{font-family:"Fraunces Variable";src:url(fonts/fraunces-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Inter Variable";src:url(fonts/inter-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+:root{
+  --serif:"Fraunces Variable",Georgia,"Times New Roman",serif;
+  --sans:"Inter Variable",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  --bg:#f8f4ee;--paper:#fffdfa;
+  --brand-deep:#6c2a10;--sage-deep:#2f5640;--gold:#c98a1b;
+  --sky1:#fde9da;--sky2:#f7efe4;--sun:#f6b24a;--hill:#e5dccd;--win:#fff6e6;--path:#ead7bf;
+  --shadow:0 1px 2px rgba(60,38,22,.06),0 6px 20px -6px rgba(60,38,22,.14);
+  --shadow-lift:0 2px 4px rgba(60,38,22,.06),0 18px 40px -12px rgba(60,38,22,.24);
+  --r:20px;--ease:cubic-bezier(.2,.8,.2,1);
+}
+:root[data-theme=dark]{
+  --bg:#13110f;--paper:#1d1a17;
+  --brand-deep:#b65a35;--sage-deep:#5e9a74;--gold:#e7b04f;
+  --sky1:#2a211c;--sky2:#1f1b18;--sun:#e7a64a;--hill:#2b2520;--win:#f5e3c4;--path:#3a3029;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px -8px rgba(0,0,0,.5);
+  --shadow-lift:0 2px 4px rgba(0,0,0,.3),0 20px 44px -12px rgba(0,0,0,.6);
+}
+body{font-family:var(--sans);font-feature-settings:"cv11","ss01";-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;
+  background:radial-gradient(1200px 600px at 100% -10%,color-mix(in srgb,var(--brand-soft) 55%,transparent),transparent 60%),radial-gradient(900px 500px at -10% 30%,color-mix(in srgb,var(--sage-soft) 45%,transparent),transparent 60%),var(--bg);background-attachment:fixed}
+h1,h2,h3,.brand b,.top .crumb,.stat b,.score,.qtext,.cap b{font-family:var(--serif);font-optical-sizing:auto}
+h1{font-weight:600;letter-spacing:-.02em}
+h2{font-weight:600;letter-spacing:-.01em}
+h3{font-weight:600}
+.qtext{font-weight:500}
+
+/* Brand mark and sidebar */
+.mark{background:linear-gradient(145deg,var(--brand),var(--brand-deep));font-weight:700;box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 4px 12px -4px color-mix(in srgb,var(--brand) 70%,transparent)}
+:root[data-theme=dark] .mark{color:#1b0f09}
+.brand b{font-weight:600;letter-spacing:-.01em}
+.side{background:color-mix(in srgb,var(--paper) 92%,transparent)}
+.navh{font-size:.75rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;margin-top:10px}
+.nav a{position:relative;transition:background-color .2s var(--ease),color .2s var(--ease)}
+.nav a[aria-current=page]::before{content:"";position:absolute;left:-14px;top:10px;bottom:10px;width:4px;border-radius:0 4px 4px 0;background:var(--brand)}
+.nav a[aria-current=page] svg{stroke-width:2.2}
+.top{box-shadow:0 1px 0 var(--line)}
+.av{background:linear-gradient(145deg,var(--sage),var(--sage-deep));color:#fff;box-shadow:0 0 0 2px var(--paper),0 0 0 3px var(--line)}
+:root[data-theme=dark] .av{color:#10180f}
+
+/* Surfaces */
+.band,.card,.stat,.hero,.div{border-color:color-mix(in srgb,var(--line) 80%,transparent);box-shadow:var(--shadow)}
+.band{border-radius:var(--r)}
+
+/* Buttons: depth, press feedback */
+.btn{border-radius:12px;box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 1px 2px rgba(60,38,22,.12);transition:transform .15s var(--ease),box-shadow .2s var(--ease),background-color .2s var(--ease),border-color .2s var(--ease)}
+.btn:not(.ghost):not(.quiet){background:linear-gradient(180deg,color-mix(in srgb,var(--brand) 88%,#fff),var(--brand))}
+:root[data-theme=dark] .btn:not(.ghost):not(.quiet){background:linear-gradient(180deg,color-mix(in srgb,var(--brand) 92%,#fff),var(--brand))}
+.btn.ghost,.btn.quiet{box-shadow:none}
+.btn:hover:not(:disabled){box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 6px 16px -6px color-mix(in srgb,var(--brand) 60%,transparent)}
+.btn.quiet:hover:not(:disabled){background:var(--clay)}
+.btn:active:not(:disabled),.chip:active,.opt:active:not(:disabled),.cap:active{transform:scale(.97)}
+.chip{transition:background-color .2s var(--ease),border-color .2s var(--ease),transform .15s var(--ease)}
+.tag{font-weight:600;letter-spacing:.01em}
+
+/* Course cards with cover art */
+.card.has-cover{padding:0;overflow:hidden;gap:0;transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.card.has-cover:hover{transform:translateY(-3px);box-shadow:var(--shadow-lift)}
+.card.has-cover:hover .cover svg{transform:scale(1.04)}
+.card-body{display:flex;flex-direction:column;gap:8px;padding:16px 18px 18px;flex:1}
+.cover{position:relative;aspect-ratio:2/1;max-height:150px;width:100%;overflow:hidden;background:linear-gradient(135deg,var(--c1),var(--c2));isolation:isolate}
+.cover::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 10%,rgba(255,255,255,.28),transparent 45%),radial-gradient(rgba(255,255,255,.12) 1px,transparent 1.2px) 0 0/14px 14px;z-index:-1}
+.cover svg{position:absolute;inset:0;width:100%;height:100%;transition:transform .6s var(--ease)}
+.cover-code{position:absolute;left:12px;bottom:10px;padding:3px 10px;border-radius:99px;background:rgba(18,12,9,.66);color:#fff;font-size:.75rem;font-weight:700;letter-spacing:.03em;backdrop-filter:blur(4px)}
+.cover.wide{aspect-ratio:auto;max-height:none;height:clamp(120px,18vw,190px);border-radius:14px;grid-column:1/-1;margin-bottom:4px}
+.cover.wide .cover-code{font-size:.8125rem;left:16px;bottom:14px}
+:root[data-theme=dark] .cover{filter:saturate(.92) brightness(.92)}
+.card .meta{align-items:center}
+.card-body>.tag{align-self:flex-start}
+.meta-ring{display:inline-flex}
+
+/* Progress rings */
+.ring{width:44px;height:44px;flex:none}
+.ring.sm{width:44px;height:44px}
+.ring.lg{width:72px;height:72px}
+.ring .trk{fill:none;stroke:var(--clay);stroke-width:7}
+.ring .val{fill:none;stroke:var(--sage);stroke-width:7;stroke-linecap:round;animation:ringIn 1s var(--ease) both}
+.ring text{font:700 15px var(--sans);fill:var(--ink)}
+.ring.sm text{font-size:17px}
+.ring.lg text{font-size:15px}
+@keyframes ringIn{from{stroke-dashoffset:var(--full)}}
+.facts .prog-row{align-items:center}.facts .prog-row dd{line-height:0}
+.chead.has-cover{row-gap:18px}
+
+/* Meters */
+.meter{height:10px;background:var(--clay)}
+.meter i{background:linear-gradient(90deg,var(--sage),color-mix(in srgb,var(--sage) 70%,var(--gold)));transform-origin:left;animation:growX .8s var(--ease) both}
+@keyframes growX{from{transform:scaleX(0)}}
+
+/* Dashboard hero */
+.hero-premium{position:relative;overflow:hidden;border-radius:28px;background:linear-gradient(135deg,var(--paper),color-mix(in srgb,var(--brand-soft) 50%,var(--paper)))}
+.hero-premium h1{font-size:clamp(1.875rem,4.2vw,2.75rem)}
+.hero .heroart{width:100%;height:auto;max-height:300px;filter:drop-shadow(0 18px 30px rgba(60,38,22,.14))}
+.next{background:var(--paper);border:1px solid var(--line);box-shadow:var(--shadow);border-left:5px solid var(--brand)}
+
+/* Stat tiles */
+.stat{position:relative;border-radius:18px;transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.stat:hover{transform:translateY(-2px);box-shadow:var(--shadow-lift)}
+.stat .stat-ico{display:grid;place-items:center;width:38px;height:38px;border-radius:12px;background:var(--brand-soft);color:var(--brand);margin-bottom:8px}
+.stat:nth-child(2n) .stat-ico{background:var(--sage-soft);color:var(--sage)}
+.stat .stat-ico svg{width:20px;height:20px}
+.stat b{font-weight:600;letter-spacing:-.02em}
+
+/* Division tiles and headers */
+.div{position:relative;overflow:hidden;transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.div:hover{transform:translateY(-2px);box-shadow:var(--shadow-lift)}
+.div.acad{background:linear-gradient(160deg,color-mix(in srgb,var(--brand-soft) 70%,var(--paper)),var(--paper) 60%)}
+.div.orig{background:linear-gradient(160deg,color-mix(in srgb,var(--sage-soft) 70%,var(--paper)),var(--paper) 60%)}
+.divhead{display:flex;gap:16px;align-items:center;margin-bottom:6px}
+.divhead h1{margin:0}
+.divico{display:grid;place-items:center;width:56px;height:56px;border-radius:16px;flex:none;color:#fff;background:linear-gradient(145deg,var(--brand),var(--brand-deep));box-shadow:var(--shadow)}
+.divhead.orig .divico{background:linear-gradient(145deg,var(--sage),var(--sage-deep))}
+:root[data-theme=dark] .divico{color:#14100d}
+.divico svg{width:28px;height:28px}
+
+/* Capability tiles */
+.cap{transition:border-color .2s var(--ease),transform .2s var(--ease),box-shadow .2s var(--ease)}
+.cap:hover{box-shadow:var(--shadow)}
+.cap b{font-weight:600}
+
+/* Readiness gauge */
+.gauge{width:min(100%,280px);height:auto;display:block;margin:4px 0}
+.gauge path{fill:none;stroke-width:14}
+.gauge .g-low{stroke:var(--bad);opacity:.28}.gauge .g-mid{stroke:var(--warn);opacity:.32}.gauge .g-good{stroke:var(--sage);opacity:.32}
+.gauge .g-range{stroke:var(--brand);stroke-width:18;stroke-linecap:round}
+.gauge .g-tgt{stroke:var(--ink);stroke-width:3;stroke-linecap:round}
+.gauge .g-big{font:600 26px var(--serif);fill:var(--ink)}
+.gauge .g-small{font:500 10px var(--sans);fill:var(--muted)}
+
+/* Mastery bars */
+.mbars{display:grid;gap:10px;margin:6px 0 16px}
+.mb{display:grid;grid-template-columns:minmax(8rem,16rem) minmax(0,1fr) 3.2rem;gap:12px;align-items:center;font-size:.875rem}
+.mb-t{position:relative;height:12px;border-radius:99px;background:var(--clay)}
+.mb-t i{position:absolute;left:0;top:0;bottom:0;border-radius:99px;background:var(--muted);transform-origin:left;animation:growX .8s var(--ease) both}
+.mb-t i.good{background:var(--sage)}.mb-t i.mid{background:var(--warn)}.mb-t i.low{background:var(--bad)}
+.mb-t b{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--ink);opacity:.6;border-radius:2px}
+.mb-v{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+@media (max-width:600px){.mb{grid-template-columns:minmax(0,1fr) 3rem}.mb-l{grid-column:1/-1}}
+
+/* Weekly bars */
+.bars i{background:linear-gradient(180deg,color-mix(in srgb,var(--brand) 75%,var(--gold)),var(--brand));transform-origin:bottom;animation:growY .8s var(--ease) both}
+@keyframes growY{from{transform:scaleY(0)}}
+
+/* Practice feedback */
+.opt{transition:border-color .2s var(--ease),background-color .2s var(--ease),transform .15s var(--ease)}
+.opt .k{transition:background-color .2s var(--ease),color .2s var(--ease)}
+.opt.right{animation:pop .35s var(--ease)}
+.opt.wrong{animation:nudge .35s var(--ease)}
+.opt.right .k{background:var(--sage);color:#fff}
+.opt.wrong .k{background:var(--bad);color:#fff}
+:root[data-theme=dark] .opt.right .k,:root[data-theme=dark] .opt.wrong .k{color:#14100d}
+@keyframes pop{50%{transform:scale(1.015)}}
+@keyframes nudge{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.lessons .done .n{background:linear-gradient(145deg,var(--sage),var(--sage-deep))}
+
+/* Page entrance and toast */
+#main>*{animation:rise .45s var(--ease) both}
+#main>*:nth-child(2){animation-delay:.04s}#main>*:nth-child(3){animation-delay:.08s}#main>*:nth-child(4){animation-delay:.12s}#main>*:nth-child(n+5){animation-delay:.16s}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}}
+.toast{animation:toastIn .3s var(--ease) both;border-radius:14px;box-shadow:var(--shadow-lift)}
+@keyframes toastIn{from{opacity:0;transform:translate(-50%,10px)}}
+
+/* Phone tab bar */
+@media (max-width:700px){
+  .tabs{background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(12px);box-shadow:0 -6px 20px -10px rgba(60,38,22,.2)}
+  .tabs a[aria-current=page] svg{background:var(--brand-soft);border-radius:10px;padding:2px 10px;width:44px;box-sizing:content-box}
+  .hero .heroart{max-height:210px;order:-1}
+  .cover{max-height:130px}
+}
+@media (max-height:500px) and (orientation:landscape){.hero .heroart{max-height:150px}}
+@media (prefers-reduced-transparency:reduce){.tabs{background:var(--paper);backdrop-filter:none}.cover-code{backdrop-filter:none}}
+@media (forced-colors:active){.cover{forced-color-adjust:none;border:1px solid CanvasText}.ring .val,.gauge .g-range,.mb-t i{forced-color-adjust:none}.mb-t{border:1px solid CanvasText}}
+@media print{body{background:#fff}.cover,.heroart{display:none}#main>*{animation:none}}
+/* Reduced motion: style.css already turns off every animation and transition; also stop hover lifts. */
+@media (prefers-reduced-motion:reduce){.card.has-cover:hover,.stat:hover,.div:hover{transform:none}.card.has-cover:hover .cover svg{transform:none}}

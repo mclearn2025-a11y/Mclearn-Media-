@@ -1,0 +1,216 @@
+/* ===================== Visual layer (art.js) =====================
+   Original McLearn Media artwork: course covers, the dashboard picture, progress rings,
+   readiness gauge, mastery charts and stat icons. Everything is hand-made SVG and CSS:
+   no images to download, no outside services, works offline. Styles: source/premium.css.
+   To give a new course its own cover, add an entry to COVERS keyed by the course id;
+   courses without one get a cover generated from their division and title. */
+
+Object.assign(I, {
+  book:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21a2 2 0 0 1 2-2h13v2"/><path d="M8 7h7"/>',
+  clock:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  target:'<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/>',
+  flag:'<path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/>',
+  flame:'<path d="M12 3c1 3 5 5 5 10a5 5 0 0 1-10 0c0-2 1-3.5 2-4.5 0 1.5 1 2.5 2 2.5-1-3 0-6 1-8z"/>',
+  check:'<circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/>',
+  spark:'<path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/>',
+  trophy:'<path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 21h8M9 17h6"/>',
+  brain:'<path d="M9 4a3 3 0 0 0-3 3 3 3 0 0 0-2 5 3 3 0 0 0 2 5 3 3 0 0 0 3 3h1V4z"/><path d="M15 4a3 3 0 0 1 3 3 3 3 0 0 1 2 5 3 3 0 0 1-2 5 3 3 0 0 1-3 3h-1V4z"/>',
+  sun:'<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>'
+});
+
+/* ---------- Course covers ---------- */
+const W = 'fill="#fff"', WS = 'fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"';
+const COVERS = {
+  praxis5358:{c:['#2a2466','#6b4fd8'], a:'#ffd36e', code:'Praxis 5358', art:a => `
+    <g ${WS} stroke-width="2" opacity=".55"><path d="M70 150 120 96 178 120 236 62 300 86 350 40"/></g>
+    ${[[70,150,5],[120,96,6],[178,120,5],[236,62,7],[300,86,5],[350,40,9]].map(([x,y,r]) => `<circle cx="${x}" cy="${y}" r="${r}" ${W}/>`).join('')}
+    <path d="M350 18l5 15 16 1-12 10 4 16-13-9-13 9 4-16-12-10 16-1z" fill="${a}"/>
+    ${[[40,40],[96,30],[150,52],[208,26],[270,150],[330,140],[380,110],[30,110]].map(([x,y]) => `<circle cx="${x}" cy="${y}" r="1.8" ${W} opacity=".7"/>`).join('')}`},
+  praxis5412:{c:['#0d3b4f','#1f8a8a'], a:'#ffcf73', code:'Praxis 5412', art:a => `
+    <path d="M150 170V96l60-36 60 36v74z" ${W} opacity=".16"/><path d="M150 96l60-36 60 36" ${WS} stroke-width="3" opacity=".7"/>
+    <g ${W} opacity=".5">${[0,1,2].map(i => `<rect x="${166 + i * 30}" y="108" width="16" height="22" rx="3"/>`).join('')}<rect x="196" y="140" width="28" height="30" rx="14"/></g>
+    <g transform="translate(318 66)"><circle r="34" ${WS} stroke-width="2.5" opacity=".7"/><path d="M0-26 8 0 0 26-8 0z" fill="${a}"/><path d="M0 26-8 0" fill="#fff" opacity=".5"/>
+    <path d="M-26 0h-6M32 0h-6M0-32v6" ${WS} stroke-width="2.5" opacity=".7"/></g>
+    <path d="M210 60V30h26l-7 7 7 7h-26" fill="${a}"/>`},
+  praxis5362:{c:['#9c2f2a','#f08a4b'], a:'#ffe08a', code:'Praxis 5362', art:a => `
+    <path d="M110 40h120a18 18 0 0 1 18 18v44a18 18 0 0 1-18 18h-70l-30 26v-26h-20a18 18 0 0 1-18-18V58a18 18 0 0 1 18-18z" ${W} opacity=".22"/>
+    <path d="M220 86h110a16 16 0 0 1 16 16v38a16 16 0 0 1-16 16h-12v22l-26-22h-72a16 16 0 0 1-16-16v-38a16 16 0 0 1 16-16z" fill="${a}" opacity=".9"/>
+    <text x="150" y="94" font-family="Georgia,serif" font-size="38" ${W}>Aa</text>
+    <text x="246" y="136" font-family="Georgia,serif" font-size="30" fill="#7a2620">¡Hola!</text>
+    <g ${W} opacity=".55"><circle cx="60" cy="150" r="5"/><circle cx="78" cy="150" r="5"/><circle cx="96" cy="150" r="5"/></g>`},
+  praxis5355:{c:['#164a3c','#3f9b78'], a:'#ffd88a', code:'Praxis 5355', art:a => `
+    <g ${WS} stroke-width="3" opacity=".75"><circle cx="150" cy="92" r="40"/><circle cx="200" cy="92" r="40"/><circle cx="175" cy="132" r="40"/></g>
+    <circle cx="175" cy="105" r="10" fill="${a}"/>
+    <g ${W} opacity=".35"><rect x="262" y="140" width="40" height="30" rx="4"/><rect x="302" y="110" width="40" height="60" rx="4"/><rect x="342" y="80" width="40" height="90" rx="4"/></g>
+    <path d="M270 128l26-24 34-28 34-22" ${WS} stroke-width="2.5" stroke-dasharray="2 8"/><path d="M362 46l10 6-8 9" ${WS} stroke-width="2.5"/>`},
+  for890:{c:['#7a3412','#e0913a'], a:'#fff1c9', code:'Test 890', art:a => `
+    <path d="M110 150c30-12 60-12 90 0V62c-30-12-60-12-90 0z" ${W} opacity=".9"/><path d="M200 150c30-12 60-12 90 0V62c-30-12-60-12-90 0z" fill="${a}"/>
+    <path d="M200 62v88" stroke="#7a3412" stroke-width="2" opacity=".4"/>
+    <g stroke="#7a3412" stroke-width="3" stroke-linecap="round" opacity=".35"><path d="M124 82h60M124 98h52M124 114h60M214 82h60M214 98h48M214 114h56"/></g>
+    ${[['A',56,62,'#fff'],['b',40,118,a],['c',336,54,a],['D',352,120,'#fff']].map(([t,x,y,f]) => `<g transform="translate(${x} ${y})"><rect width="34" height="34" rx="8" fill="${f}" opacity=".95"/><text x="17" y="25" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#7a3412">${t}</text></g>`).join('')}`},
+  praxis_plt:{c:['#4b1d52','#b5487a'], a:'#ffd36e', code:'PLT', art:a => `
+    <rect x="70" y="44" width="180" height="110" rx="10" ${W} opacity=".16"/><rect x="70" y="44" width="180" height="110" rx="10" ${WS} stroke-width="3" opacity=".6"/>
+    <g ${WS} stroke-width="3" opacity=".7"><path d="M92 76h80M92 98h120M92 120h64"/><path d="M182 124l12 12 22-26"/></g>
+    <g transform="translate(316 92)"><circle cy="-10" r="34" fill="${a}"/><path d="M-12 26h24M-9 36h18" ${WS} stroke-width="4"/><path d="M-8 6l8-14 8 14" fill="none" stroke="#4b1d52" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M-50-40l-10-8M50-40l10-8M-56 0h-12M56 0h12" ${WS} stroke-width="3" opacity=".7"/></g>`},
+  praxis5752:{c:['#1c3a6b','#3aa0c8'], a:'#ffd36e', code:'Core 5752', art:a => `
+    <g transform="rotate(-24 200 100)"><rect x="70" y="86" width="220" height="30" rx="4" ${W} opacity=".9"/><g stroke="#1c3a6b" stroke-width="2" opacity=".5">${[...Array(21)].map((_, i) => `<path d="M${80 + i * 10} 86v${i % 5 ? 8 : 14}"/>`).join('')}</g></g>
+    <g transform="rotate(30 300 90)"><rect x="236" y="80" width="130" height="20" rx="3" fill="${a}"/><path d="M366 80l22 10-22 10z" fill="#ffe9c4"/><rect x="226" y="80" width="12" height="20" rx="3" fill="#ff9c8a"/></g>
+    <text x="48" y="60" font-family="Georgia,serif" font-size="34" ${W} opacity=".8">∑</text><text x="330" y="176" font-family="Georgia,serif" font-size="28" ${W} opacity=".7">¾</text>
+    <text x="60" y="176" font-family="Georgia,serif" font-size="26" ${W} opacity=".6">x²</text>`},
+  praxis5205:{c:['#1f4d2e','#58a65c'], a:'#ffe08a', code:'Praxis 5205', art:a => `
+    <path d="M90 150c28-10 56-10 84 0V70c-28-10-56-10-84 0z" ${W} opacity=".85"/><path d="M174 150c28-10 56-10 84 0V70c-28-10-56-10-84 0z" ${W} opacity=".6"/>
+    <g transform="translate(290 82)"><circle r="36" ${WS} stroke-width="8" stroke="${a}"/><circle r="36" fill="#fff" opacity=".18"/><path d="M26 26l34 34" stroke="${a}" stroke-width="12" stroke-linecap="round"/></g>
+    <text x="276" y="92" font-family="Georgia,serif" font-size="26" ${W}>ab</text>`},
+  act:{c:['#7d1424','#e0553b'], a:'#ffd36e', code:'ACT', art:a => `
+    <g transform="translate(300 100)">${[70,52,34,16].map((r, i) => `<circle r="${r}" fill="${i % 2 ? '#fff' : 'none'}" ${i % 2 ? 'opacity=".2"' : `${WS} stroke-width="3" opacity=".7"`}/>`).join('')}<circle r="8" fill="${a}"/>
+    <path d="M-6 6 70-70" ${WS} stroke-width="4"/><path d="M58-74l14 2 2 14" ${WS} stroke-width="4"/></g>
+    ${[0,1,2,3].map(r => `<g>${['A','B','C','D'].map((t, k) => `<circle cx="${60 + k * 30}" cy="${52 + r * 32}" r="10" ${(r + k) % 3 === 1 ? `fill="${a}"` : `${WS} stroke-width="2" opacity=".7"`}/>`).join('')}</g>`).join('')}`},
+  sat:{c:['#16205e','#3d5bd9'], a:'#7ee0c3', code:'Digital SAT', art:a => `
+    <rect x="96" y="32" width="208" height="140" rx="14" ${W} opacity=".14"/><rect x="96" y="32" width="208" height="140" rx="14" ${WS} stroke-width="3" opacity=".7"/>
+    <g ${WS} stroke-width="2" opacity=".35"><path d="M120 140h160M120 110h160M120 80h160"/></g>
+    <path d="M120 140l36-22 30 10 36-38 28 8 30-36" fill="none" stroke="${a}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    ${[[156,118],[186,128],[222,90],[250,98],[280,62]].map(([x,y]) => `<circle cx="${x}" cy="${y}" r="5" ${W}/>`).join('')}
+    <g ${W} opacity=".6"><circle cx="50" cy="60" r="10"/><circle cx="350" cy="150" r="14"/><circle cx="356" cy="52" r="6"/></g>`},
+  entrepreneurship:{c:['#0e4d3a','#25a56f'], a:'#ffd36e', code:'McLearn Original', art:a => `
+    <rect x="70" y="96" width="150" height="76" rx="4" ${W} opacity=".2"/><path d="M62 76h166l-10 26H72z" fill="${a}"/>
+    <g fill="#0e4d3a" opacity=".25">${[0,1,2,3,4].map(i => `<path d="M${72 + i * 30} 76h15l-3 26h-12z"/>`).join('')}</g>
+    <rect x="128" y="120" width="34" height="52" rx="3" ${W} opacity=".7"/><rect x="82" y="112" width="34" height="28" rx="3" ${W} opacity=".5"/><rect x="174" y="112" width="34" height="28" rx="3" ${W} opacity=".5"/>
+    <g ${W} opacity=".85"><rect x="262" y="130" width="22" height="40" rx="3"/><rect x="294" y="108" width="22" height="62" rx="3"/><rect x="326" y="80" width="22" height="90" rx="3"/></g>
+    <path d="M256 110 300 76l22 14 44-50" ${WS} stroke-width="4"/><path d="M350 38h18v18" ${WS} stroke-width="4"/>`},
+  filmmaking:{c:['#1b1420','#8e2b46'], a:'#ffcf73', code:'McLearn Original', art:a => `
+    <path d="M330 0 210 200h-90L300 0z" fill="${a}" opacity=".14"/>
+    <g transform="translate(96 70)"><rect y="30" width="150" height="90" rx="8" ${W} opacity=".92"/><g transform="rotate(-14)"><rect width="150" height="26" rx="5" fill="${a}"/>
+    <g fill="#1b1420">${[0,1,2,3,4].map(i => `<path d="M${10 + i * 30} 0h14l-10 26H0z" transform="translate(6 0)"/>`).join('')}</g></g>
+    <g stroke="#1b1420" stroke-width="3" opacity=".35"><path d="M16 56h118M16 76h80M16 96h100"/></g></g>
+    <g transform="translate(286 118)"><rect width="100" height="56" rx="6" ${W} opacity=".2"/>${[0,1,2,3].map(i => `<rect x="${8 + i * 24}" y="6" width="14" height="8" rx="2" ${W} opacity=".7"/><rect x="${8 + i * 24}" y="42" width="14" height="8" rx="2" ${W} opacity=".7"/>`).join('')}</g>`},
+  music:{c:['#3d1466','#c23fa3'], a:'#7ee0e8', code:'McLearn Original', art:a => `
+    <g transform="translate(0 70)" fill="#fff" opacity=".9">${[...Array(36)].map((_, i) => { const h = 8 + Math.abs(Math.sin(i * .55) * 34 + Math.sin(i * 1.7) * 12); return `<rect x="${28 + i * 10}" y="${-h / 2}" width="5" height="${h}" rx="2.5" ${i > 12 && i < 24 ? `fill="${a}"` : ''}/>`; }).join('')}</g>
+    <g transform="translate(60 128)"><rect width="280" height="52" rx="6" ${W}/>${[...Array(13)].map((_, i) => `<path d="M${i * 21.5} 0v52" stroke="#3d1466" stroke-width="1.5" opacity=".35"/>`).join('')}
+    <g fill="#3d1466">${[1,2,4,5,6,8,9,11,12].map(i => `<rect x="${i * 21.5 - 6}" width="12" height="32" rx="2"/>`).join('')}</g></g>`},
+  publishing:{c:['#1d2b4f','#b0573a'], a:'#ffd9a0', code:'McLearn Original', art:a => `
+    <g><rect x="80" y="140" width="150" height="24" rx="4" ${W} opacity=".9"/><rect x="92" y="116" width="128" height="24" rx="4" fill="${a}"/><rect x="74" y="92" width="140" height="24" rx="4" ${W} opacity=".55"/>
+    <g stroke="#1d2b4f" stroke-width="2" opacity=".3"><path d="M100 152h90M110 128h70M90 104h80"/></g></g>
+    <g transform="translate(296 118) rotate(32)"><path d="M0-96c26 22 30 60 10 92L0 8l-10-12c-20-32-16-70 10-92z" ${W} opacity=".92"/><path d="M0-80V0" stroke="#1d2b4f" stroke-width="2" opacity=".4"/><path d="M-4 8 0 30 4 8" fill="${a}"/></g>
+    <path d="M250 172c20-10 40 6 60-4s30-8 50 0" ${WS} stroke-width="3" opacity=".6"/>`},
+  ai:{c:['#0b1a3a','#1d8fb0'], a:'#8ef0d0', code:'McLearn Original', art:a => { const L = [[[90,50],[90,100],[90,150]],[[180,36],[180,82],[180,128],[180,170]],[[270,60],[270,140]],[[340,100]]];
+    let s = '<g stroke="#fff" stroke-width="1.5" opacity=".35">'; for (let i = 0; i < L.length - 1; i++) L[i].forEach(p => L[i + 1].forEach(q => { s += `<path d="M${p[0]} ${p[1]}L${q[0]} ${q[1]}"/>`; })); s += '</g>';
+    return s + L.map((col, i) => col.map(([x, y], k) => `<circle cx="${x}" cy="${y}" r="${i === 3 ? 16 : 10}" ${i === 3 || (i + k) % 3 === 0 ? `fill="${a}"` : W}/>`).join('')).join('')
+      + `<g ${W} opacity=".5"><rect x="26" y="40" width="30" height="6" rx="3"/><rect x="26" y="96" width="22" height="6" rx="3"/><rect x="26" y="146" width="30" height="6" rx="3"/></g>`; }},
+  leadership:{c:['#5a2a10','#d68a2e'], a:'#fff1c9', code:'McLearn Original', art:a => `
+    <path d="M30 180 140 70l46 46 54-74 140 138z" ${W} opacity=".22"/><path d="M200 70 240 42l32 44" fill="${a}" opacity=".9"/>
+    <path d="M240 42V8" ${WS} stroke-width="3"/><path d="M240 8h34l-8 9 8 9h-34" fill="${a}"/>
+    <path d="M70 180c30-30 70-20 90-46s60-30 80-92" ${WS} stroke-width="3" stroke-dasharray="3 9"/>
+    ${[[96,170],[150,140],[200,110]].map(([x,y], i) => `<g transform="translate(${x} ${y})"><circle cy="-14" r="7" ${W}/><path d="M-10 6c0-10 4-14 10-14s10 4 10 14z" ${W}/></g>`).join('')}`}
+};
+function hashN(s){ let h = 7; for (const ch of String(s)) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return h; }
+const FALLBACK = [['#2a2466','#6b4fd8'],['#0d3b4f','#1f8a8a'],['#7a3412','#e0913a'],['#164a3c','#3f9b78'],['#1c3a6b','#3aa0c8']];
+function coverFor(c){
+  const k = COVERS[c.id]; if (k) return k;
+  const pal = FALLBACK[hashN(c.id) % FALLBACK.length], acad = c.division === 'academic', m = /^(Praxis [0-9]+|[A-Z]{2,}[^:]*?)(?::|\s\()/.exec(c.title || '');
+  return {c:pal, a:'#ffd36e', code: acad ? (m ? m[1] : 'Exam prep') : 'McLearn Original', art:a => `
+    <path d="M120 150c30-12 60-12 90 0V62c-30-12-60-12-90 0z" ${W} opacity=".85"/><path d="M210 150c30-12 60-12 90 0V62c-30-12-60-12-90 0z" ${W} opacity=".55"/>
+    <path d="M330 40l6 18 18 2-14 11 5 18-15-10-15 10 5-18-14-11 18-2z" fill="${a}"/>`};
+}
+/* The art is decorative (the course title is always printed beside it), so it is hidden from screen readers. */
+function cover(c, size){
+  const k = coverFor(c);
+  return `<div class="cover ${size || ''}" style="--c1:${k.c[0]};--c2:${k.c[1]}" aria-hidden="true"><svg viewBox="0 0 400 200" preserveAspectRatio="${size === 'wide' ? 'xMaxYMid meet' : 'xMidYMid slice'}" focusable="false">${k.art(k.a)}</svg><span class="cover-code">${esc(k.code)}</span></div>`;
+}
+
+/* ---------- Charts ---------- */
+/* Progress ring: role=img with a spoken label. */
+function ring(p, label, size){
+  const r = 26, C = +(2 * Math.PI * r).toFixed(1), v = Math.max(0, Math.min(100, p || 0));
+  return `<svg class="ring ${size || ''}" viewBox="0 0 64 64" role="img" aria-label="${esc(label || v + '% complete')}"><circle class="trk" cx="32" cy="32" r="${r}"/>
+  <circle class="val" cx="32" cy="32" r="${r}" style="--full:${C};stroke-dasharray:${C};stroke-dashoffset:${(C * (1 - v / 100)).toFixed(1)}" transform="rotate(-90 32 32)"/>
+  <text x="32" y="37" text-anchor="middle">${v}%</text></svg>`;
+}
+/* Readiness gauge: a half dial from 0 to 100% with the likely range shaded and the target marked. */
+function gauge(lo, hi){
+  const pt = (v, r) => { const a = Math.PI * (1 - v / 100); return [(100 + r * Math.cos(a)).toFixed(1), (100 - r * Math.sin(a)).toFixed(1)]; };
+  const arc = (a, b, r) => { const [x1, y1] = pt(a, r), [x2, y2] = pt(b, r); return `M${x1} ${y1}A${r} ${r} 0 0 1 ${x2} ${y2}`; };
+  const T = typeof TARGET === 'number' ? TARGET : 70, Cl = typeof CLOSE === 'number' ? CLOSE : 60, [tx1, ty1] = pt(T, 64), [tx2, ty2] = pt(T, 96);
+  return `<svg class="gauge" viewBox="0 0 200 116" role="img" aria-label="Likely range ${lo} to ${hi} percent. Target ${T} percent.">
+  <path class="g-low" d="${arc(0, Cl, 80)}"/><path class="g-mid" d="${arc(Cl, T, 80)}"/><path class="g-good" d="${arc(T, 100, 80)}"/>
+  <path class="g-range" d="${arc(lo, Math.max(lo + 1, hi), 80)}"/>
+  <path class="g-tgt" d="M${tx1} ${ty1}L${tx2} ${ty2}"/>
+  <text x="100" y="92" text-anchor="middle" class="g-big">${lo}–${hi}%</text><text x="100" y="110" text-anchor="middle" class="g-small">likely range · target ${T}%</text></svg>`;
+}
+/* Horizontal mastery bars per test category. */
+function masteryChart(rows){
+  const T = typeof TARGET === 'number' ? TARGET : 70;
+  return `<div class="mbars" role="img" aria-label="Accuracy by category. ${rows.map(r => `${r.label}: ${r.acc === null ? 'not practiced yet' : r.acc + '%'}`).join('. ')}">
+  ${rows.map(r => `<div class="mb"><span class="mb-l">${esc(r.label)}</span><span class="mb-t"><i class="${r.acc === null ? '' : r.acc >= T ? 'good' : r.acc >= T - 10 ? 'mid' : 'low'}" style="width:${r.acc || 0}%"></i><b style="left:${T}%"></b></span><span class="mb-v">${r.acc === null ? '–' : r.acc + '%'}</span></div>`).join('')}</div>`;
+}
+
+/* ---------- Dashboard picture ---------- */
+const HERO = `<svg class="heroart" viewBox="0 0 440 300" role="img" aria-label="Illustration of the McLearn Media learning headquarters: an academic wing and an originals wing joined by a central tower, with a path leading to the door">
+<defs><linearGradient id="hqSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky1)"/><stop offset="1" stop-color="var(--sky2)"/></linearGradient>
+<linearGradient id="hqTower" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--brand)"/><stop offset="1" stop-color="var(--brand-deep)"/></linearGradient></defs>
+<rect x="8" y="8" width="424" height="284" rx="28" fill="url(#hqSky)"/>
+<circle cx="350" cy="74" r="30" fill="var(--sun)"/><circle cx="350" cy="74" r="44" fill="var(--sun)" opacity=".25"/>
+<g fill="var(--paper)" opacity=".85"><path d="M64 70a16 16 0 0 1 30-6 12 12 0 0 1 18 10H52a12 12 0 0 1 12-4z"/><path d="M262 48a12 12 0 0 1 22-4 9 9 0 0 1 14 8h-44a9 9 0 0 1 8-4z"/></g>
+<path d="M8 220c70-24 150-26 214-10s140 14 210-8v62a28 28 0 0 1-28 28H36a28 28 0 0 1-28-28z" fill="var(--hill)"/>
+<g><rect x="40" y="134" width="124" height="92" rx="8" fill="var(--brand)"/><path d="M34 138l68-30 68 30z" fill="var(--brand-deep)"/>
+<g fill="var(--win)">${[0,1,2,3].map(i => [0,1].map(j => `<rect x="${54 + i * 26}" y="${150 + j * 30}" width="16" height="20" rx="3"/>`).join('')).join('')}</g></g>
+<g><rect x="276" y="134" width="124" height="92" rx="8" fill="var(--sage)"/><path d="M270 138l68-30 68 30z" fill="var(--sage-deep)"/>
+<g fill="var(--win)">${[0,1,2,3].map(i => [0,1].map(j => `<rect x="${290 + i * 26}" y="${150 + j * 30}" width="16" height="20" rx="3"/>`).join('')).join('')}</g></g>
+<rect x="160" y="66" width="120" height="164" rx="10" fill="url(#hqTower)"/>
+<path d="M220 66V30" stroke="var(--ink)" stroke-width="3"/><path d="M220 30h34l-9 9 9 9h-34z" fill="var(--gold)"/>
+<circle cx="220" cy="98" r="18" fill="var(--paper)"/><text x="220" y="106" text-anchor="middle" font-family="Fraunces Variable,Georgia,serif" font-size="22" font-weight="700" fill="var(--brand)">M</text>
+<g fill="var(--win)">${[0,1,2].map(i => [0,1].map(j => `<rect x="${178 + i * 30}" y="${128 + j * 30}" width="20" height="20" rx="3"/>`).join('')).join('')}</g>
+<rect x="202" y="190" width="36" height="40" rx="18" fill="var(--paper)"/>
+<path d="M220 230c-6 18-40 28-36 62h72c4-34-30-44-36-62z" fill="var(--path)"/>
+<g fill="var(--sage-deep)"><circle cx="30" cy="214" r="14"/><circle cx="418" cy="212" r="16"/><circle cx="252" cy="246" r="7"/></g>
+<g font-family="Inter Variable,system-ui,sans-serif" font-size="12" font-weight="600" fill="var(--ink)" text-anchor="middle"><text x="102" y="250">Academic</text><text x="338" y="250">Originals</text></g>
+<g fill="var(--gold)"><path d="M120 40l3 8 8 1-6 5 2 8-7-5-7 5 2-8-6-5 8-1z"/><circle cx="160" cy="28" r="3"/><circle cx="300" cy="104" r="2.5"/></g>
+</svg>`;
+
+/* ---------- Put the artwork on the screens ---------- */
+const _card = card;
+card = c => { const html = _card(c), p = cpct(c);
+  return html.replace('<article class="card">', `<article class="card has-cover">${cover(c)}<div class="card-body">`)
+    .replace(/<div class="meter"[\s\S]*?<\/div>\s*<div class="meta">/, `<div class="meta">`)
+    .replace(/<div class="meta">([\s\S]*?)<\/div>/, (m, inner) => `<div class="meta"><span class="meta-ring">${ring(p, p + '% of ' + c.title + ' complete', 'sm')}</span>${inner.replace(/<span>\d+%<\/span>$/, '')}</div>`)
+    .replace(/<\/article>$/, '</div></article>'); };
+
+const _homeArt = V.home;
+V.home = () => _homeArt().replace(HQ, HERO).replace('<section class="hero">', '<section class="hero hero-premium">');
+
+const _courseArt = V.course;
+V.course = c => _courseArt(c).replace('<div class="band chead">', `<div class="band chead has-cover">${cover(c, 'wide')}`)
+  .replace(/<div><dt>Progress<\/dt><dd>(\d+)%[\s\S]*?<\/dd><\/div>/, (m, p) => `<div class="prog-row"><dt>Progress</dt><dd>${ring(+p, p + '% of this course complete', 'lg')}</dd></div>`);
+
+const _divArt = divisionView;
+divisionView = d => _divArt(d).replace('<h1 tabindex="-1">', `<div class="divhead ${d === 'academic' ? 'acad' : 'orig'}"><span class="divico" aria-hidden="true">${ico(d)}</span><div><h1 tabindex="-1">`).replace(/(<\/h1>)/, '$1</div></div>');
+
+if (typeof readinessView === 'function') {
+  const _ready = readinessView;
+  readinessView = c => _ready(c).replace(/<div class="meter" role="img" aria-label="Likely range (\d+) to (\d+) percent">[\s\S]*?<\/i><\/div>/, (m, lo, hi) => gauge(+lo, +hi));
+}
+
+if (V.insights) {
+  const _ins = V.insights;
+  V.insights = () => { let html = _ins();
+    if (typeof catGroups !== 'function' || typeof catStats !== 'function') return html;
+    courses.filter(c => EXAMS[c.id] && c.full).forEach(c => {
+      const mark = `<h2>${esc(c.title)}</h2><p>Mastery by category on the real test</p>`, at = html.indexOf(mark); if (at < 0) return;
+      const t = html.indexOf('<table class="stack">', at); if (t < 0) return;
+      const rows = catGroups(c).filter(g => g.idx.length).map(g => ({label:g.label, acc:catStats(c, g).acc}));
+      html = html.slice(0, t) + masteryChart(rows) + html.slice(t);
+    });
+    return html; };
+}
+
+/* Icons for the stat tiles, chosen from each tile's label. */
+const STAT_ICONS = [[/lesson/i, 'book'], [/time/i, 'clock'], [/question|answer|accuracy/i, 'target'], [/goal/i, 'flag'], [/streak/i, 'flame'], [/memory|review/i, 'brain'], [/course/i, 'academic'], [/exam|score/i, 'trophy']];
+function artAfterRender(){
+  document.querySelectorAll('#main .stat:not(.iced)').forEach(s => {
+    const l = s.querySelector('span'); if (!l) return; const hit = STAT_ICONS.find(([re]) => re.test(l.textContent));
+    s.classList.add('iced'); if (hit) s.insertAdjacentHTML('afterbegin', `<span class="stat-ico" aria-hidden="true">${ico(hit[1])}</span>`);
+  });
+}
+const _afterRenderArt = afterRender;
+afterRender = function(){ _afterRenderArt.apply(this, arguments); artAfterRender(); };
+if (/[?&]arttest\b/.test(location.search)) window.__art = {gauge, masteryChart, ring, cover};  // used by tests/run-art.js only
