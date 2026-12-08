@@ -287,7 +287,7 @@ Q2 = [
  "34 CFR 300.504."),
 ("A resolution meeting must be held within",
  ["15 days of the district receiving a parent's due process complaint, unless waived or mediation is used", "30 days", "60 days", "One year"], 0,
- "The resolution period is 30 days."),
+ "IDEA requires a resolution meeting within 15 days of the district receiving the due process complaint, unless both sides waive it in writing or choose mediation. The whole resolution period is 30 days."),
 ("Stay-put means that during due process proceedings the student",
  ["Remains in the current educational placement unless the parties agree otherwise", "Must be home-schooled", "Moves to the proposed placement", "Stays out of school"], 0,
  "Exceptions apply for certain discipline-related IAES placements."),

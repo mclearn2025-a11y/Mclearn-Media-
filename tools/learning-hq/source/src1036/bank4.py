@@ -58,7 +58,7 @@ Q = [
 ("A sound wave's frequency is 440 Hz. Frequency measures",
  ["Wave height", "Number of cycles per second", "Wave speed", "Loudness only"], 1, "Hertz means cycles per second."),
 ("In a food chain, grass → rabbits → foxes, the rabbits are",
- ["Producers", "Primary consumers", "Secondary consumers", "Decomposers"], 1, "Rabbits eat producers."),
+ ["Producers", "Primary consumers", "Secondary consumers", "Decomposers"], 1, "Rabbits eat grass, a producer, so they are primary consumers. Foxes eat rabbits, so they are secondary consumers."),
 ("Which process do plants use to convert light energy into chemical energy?",
  ["Respiration", "Photosynthesis", "Fermentation", "Transpiration"], 1, "Photosynthesis stores energy in sugars."),
 ("Heat moves naturally from",

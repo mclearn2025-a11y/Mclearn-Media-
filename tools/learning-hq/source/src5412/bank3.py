@@ -103,8 +103,8 @@ Q = [
  ["Notify the family and ensure administration resumes immediately",
   "Review the health plan with the nurse",
   "Document the lapse for the district",
-  "Reassign medication duties"], 1,
- "A health requirement unmet is an immediate obligation; review and documentation follow."),
+  "Reassign medication duties"], 0,
+ "A student's unmet health need comes first: tell the family and make sure the medication is given again right away. Reviewing the health plan with the nurse, documenting the lapse and fixing duties all follow."),
 
 ("The ASCA model recommends that school counselors spend the majority of their time",
  ["Coordinating testing and scheduling",

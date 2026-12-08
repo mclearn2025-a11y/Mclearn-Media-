@@ -161,10 +161,10 @@ Q2 = [
 
 ("Providing an interpreter for a parent conference with a limited-English-proficient family is",
  ["A courtesy to be offered on request",
-  "A federal obligation under Title VI and the EEOA",
+  "A federal civil rights obligation under Title VI",
   "Required only for special education meetings",
   "A district-level decision"], 1,
- "Districts must communicate with limited-English-proficient families in a language they understand, without waiting for a request."),
+ "Title VI of the Civil Rights Act (as applied in Lau v. Nichols) requires districts to communicate essential school information to limited-English-proficient parents in a language they understand, without waiting for a request. The duty comes from the law itself, so it stands even though some federal guidance documents have been withdrawn."),
 
 ("Translating a report card into a family's language but using technical score terminology most likely",
  ["Satisfies the school's communication obligation fully",
