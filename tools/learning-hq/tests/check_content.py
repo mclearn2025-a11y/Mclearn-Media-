@@ -59,6 +59,7 @@ def check_q(where, q):
 cats = exam_cats()
 for f in sorted(glob.glob(os.path.join(COURSES, '*.json'))):
     name = os.path.basename(f)
+    if name.endswith('.es.json'): continue
     try: d = json.load(open(f, encoding='utf-8'))
     except Exception as e: errors.append(f'{name}: not valid JSON ({e})'); continue
     cid = d.get('id') or name[:-5]
@@ -78,6 +79,20 @@ for f in sorted(glob.glob(os.path.join(COURSES, '*.json'))):
     pos = collections.Counter(q.get('answer') for q in d.get('questions', []))
     tot = sum(pos.values())
     if tot >= 40 and max(pos.values()) / tot > 0.4: warns.append(f'{name}: {max(pos.values())} of {tot} answers sit in the same position (shuffled on screen, so learners are not affected)')
+
+# Spanish overlays (<id>.es.json): text only, and every item must line up with the English course.
+for f in sorted(glob.glob(os.path.join(COURSES, '*.es.json'))):
+    name = os.path.basename(f)
+    try: o = json.load(open(f, encoding='utf-8')); d = json.load(open(f[:-8] + '.json', encoding='utf-8'))
+    except Exception as e: errors.append(f'{name}: cannot load it or its English course ({e})'); continue
+    if len(o.get('units', [])) != len(d.get('units', [])): errors.append(f'{name}: unit count differs from the English course'); continue
+    for ui, (ou, u) in enumerate(zip(o['units'], d['units'])):
+        if len(ou.get('lessons', [])) != len(u.get('lessons', [])): errors.append(f'{name} unit {ui + 1}: lesson count differs'); continue
+        for li, (ol, l) in enumerate(zip(ou['lessons'], u['lessons'])):
+            for k, (oq, q) in enumerate(zip(ol.get('quiz', []) or [], l.get('quiz', []) or [])):
+                if 'answer' in oq or len(oq.get('choices', [])) != len(q.get('choices', [])): errors.append(f'{name} unit {ui + 1} lesson {li + 1} quick check {k + 1}: does not line up with English')
+    for i, (oq, q) in enumerate(zip(o.get('bank', []), d.get('questions', []))):
+        if 'answer' in oq or len(oq.get('choices', [])) != len(q.get('choices', [])): errors.append(f'{name} bank #{i + 1}: does not line up with English')
 
 sw = open(os.path.join(ROOT, 'learn', 'sw.js'), encoding='utf-8').read()
 for path in re.findall(r'"\./(courses/[^"]+)"', sw):

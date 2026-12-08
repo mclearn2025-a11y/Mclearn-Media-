@@ -1,7 +1,8 @@
 /* ===================== Languages (i18n.js) =====================
    The app interface in Spanish (Español). Course content (lessons, questions, explanations) stays in
-   English for now and is marked lang="en" so screen readers pronounce it correctly; see
-   tools/learning-hq/TRANSLATION-PLAN.md for how course content will be translated.
+   English unless the course has a Spanish overlay (ES_COURSES below), and is marked with its language so
+   screen readers and read-aloud pronounce it correctly. Overlays: learn/courses/<id>.es.json, built by
+   es_build.py from src<TAG>/es/. The overlay holds text only; answer keys always come from the English course.
 
    How it works: after each screen is drawn, every piece of interface text that exactly matches an entry
    in ES (or a pattern in ES_PATTERNS) is replaced. Anything not listed stays in English, so a missing
@@ -9,6 +10,7 @@
    To add another language later, add a dictionary like ES and an entry to LANGS. */
 const LANGS = [['en', 'English'], ['es', 'Español']];
 const ES = {
+  'Translation (Spanish wording)':'Traducción (redacción en español)',
   // Navigation, header, footer
   'Home':'Inicio', 'Explore':'Explorar', 'Academic & exam prep':'Académico y preparación de exámenes', 'McLearn originals':'Originales de McLearn',
   'My learning':'Mi aprendizaje', 'Practice lab':'Laboratorio de práctica', 'My pathway':'Mi ruta', 'My portfolio':'Mi portafolio', 'Settings':'Configuración',
@@ -92,7 +94,7 @@ const ES = {
   "You've answered":'Has respondido', 'Your accuracy':'Tu precisión', 'Readiness checklist':'Lista de preparación', 'Eight-week study plan':'Plan de estudio de ocho semanas',
   'Your state\'s passing score':'Puntaje de aprobación de tu estado', 'State or agency':'Estado o agencia', 'Choose…':'Elegir…', 'Passing scaled score':'Puntaje escalado de aprobación', 'Other or not sure':'Otro o no estoy seguro',
   // Lesson
-  'Learning objective:':'Objetivo de aprendizaje:', 'Go deeper':'Profundiza', 'Key terms':'Términos clave', 'Practice exercises':'Ejercicios de práctica', 'Quick check':'Comprobación rápida',
+  'Learning objective:':'Objetivo de aprendizaje:', '2-minute audio summary':'Resumen en audio de 2 minutos', 'Go deeper':'Profundiza', 'Key terms':'Términos clave', 'Practice exercises':'Ejercicios de práctica', 'Quick check':'Comprobación rápida',
   'Show the model answer':'Ver la respuesta modelo', 'My work for this task':'Mi trabajo para esta tarea', 'Save to my portfolio':'Guardar en mi portafolio', 'Sources and further reading':'Fuentes y lecturas adicionales',
   'Mark lesson complete':'Marcar la lección como completada', 'Notes for this lesson':'Notas de esta lección', 'Next lesson':'Siguiente lección', 'Previous lesson':'Lección anterior', 'Lesson navigation':'Navegación de lecciones',
   'Practice this course':'Practicar este curso', 'Listen to this lesson':'Escuchar esta lección', 'Reading speed':'Velocidad de lectura', 'Normal speed':'Velocidad normal', 'Ask AI about this lesson':'Preguntar a la IA sobre esta lección',
@@ -164,9 +166,36 @@ const ES_PATTERNS = [
   [/^(.+): study guide$/, (m, a) => `${a}: guía de estudio`], [/^(.+): glossary$/, (m, a) => `${a}: glosario`], [/^(.+): practice on paper$/, (m, a) => `${a}: práctica en papel`]
 ];
 const DICTS = {es:{words:ES, patterns:ES_PATTERNS}};
+/* Courses with full Spanish content (draft translations, not yet reviewed by a bilingual educator).
+   Add a course here once its overlay file is built. Catalog title and tagline show in Spanish. */
+const ES_COURSES = {
+  entrepreneurship:{title:'Emprendimiento y pequeños negocios', tagline:'De la idea a un pequeño negocio que funciona y deja ganancias.'},
+};
 const uiLang = () => (LANGS.some(l => l[0] === S.lang) ? S.lang : ((navigator.language || 'en').toLowerCase().startsWith('es') ? 'es' : 'en'));
 /* Where course content lives: these stay in English (marked lang="en") until the courses are translated. */
 const CONTENT_SEL = 'article.reading p, article.reading li, article.reading .objective, article.reading h1, article.reading h3, .qtext, .opts, .fb p, .card h3, .card p, .gloss, .pset, .pkey, .steps-sol ol, .lessons a, .lessons small, .chead h1, .chead p, .chead ul, .guide h3, .guide ul, details summary + p, .psgtext';
+function withLang(c, d){
+  if (uiLang() !== 'es' || !ES_COURSES[c.id]) return d;
+  return fetch('courses/' + c.id + '.es.json').then(r => r.ok ? r.json() : null).then(o => o ? mergeEs(d, o) : d, () => d);
+}
+function mergeEs(d, o){
+  const put = (t, s, keys) => keys.forEach(k => { if (s && s[k] != null && String(s[k]).trim() && t[k] != null) t[k] = s[k]; });
+  if (!Array.isArray(o.units) || o.units.length !== d.units.length) return d;
+  d.units.forEach((u, i) => { const ou = o.units[i]; if (!ou || ou.lessons.length !== u.lessons.length) return; put(u, ou, ['title', 'summary']);
+    u.lessons.forEach((l, k) => { const ol = ou.lessons[k]; put(l, ol, ['title', 'objective', 'content', 'example', 'apply', 'deeper', 'legal']);
+      ['quiz', 'practice', 'terms'].forEach(key => (l[key] || []).forEach((x, j) => { const y = (ol[key] || [])[j]; if (!y) return;
+        if (key === 'quiz') { if (y.choices && y.choices.length === x.choices.length) Object.assign(x, {q:y.q, choices:y.choices, explanation:y.explanation}); }
+        else Object.assign(x, key === 'practice' ? {task:y.task, answer:y.answer} : {t:y.t, d:y.d}); }));
+      l.lang = 'es'; }); });
+  d.questions.forEach((q, i) => { const y = (o.bank || [])[i]; if (y && y.choices.length === q.choices.length) Object.assign(q, {q:y.q, choices:y.choices, explanation:y.explanation, lang:'es'}); });
+  put(d, o, ['tagline', 'description', 'reviewStatus']); if (Array.isArray(o.objectives) && o.objectives.length) d.objectives = o.objectives;
+  if (d.finalTest && o.finalNote) d.finalTest = {...d.finalTest, note:o.finalNote};
+  if (o.cats) Object.keys(o.cats).forEach(k => { if (!ES[k] && o.cats[k]) ES[k] = o.cats[k]; });
+  d.lang = 'es'; return d;
+}
+if (uiLang() === 'es') courses.forEach(c => { const e = ES_COURSES[c.id]; if (e) Object.assign(c, {title:e.title, tagline:e.tagline, lang:'es'}); });
+const esCourse = c => !!(c && ES_COURSES[c.id] && uiLang() === 'es');
+const routeCourse = () => { const r = courseRoute(decodeURIComponent(location.hash.slice(1))); return r ? bySlug(r) : null; };
 function trText(s, d){
   const t = s.trim(); if (!t) return null;
   if (Object.prototype.hasOwnProperty.call(d.words, t)) return s.replace(t, d.words[t]);
@@ -177,9 +206,11 @@ function translateTree(root){
   const lang = uiLang(), d = DICTS[lang];
   document.documentElement.lang = lang;
   if (!d || !root) return;
-  root.querySelectorAll(CONTENT_SEL).forEach(el => el.setAttribute('lang', 'en'));
+  const rc = routeCourse(), here = esCourse(rc) && rc.full ? 'es' : 'en';
+  root.querySelectorAll(CONTENT_SEL).forEach(el => { const card = el.closest('.card'), a = card && card.querySelector('a[href^="#course-"]');
+    const lg = card ? (a && esCourse(bySlug(a.getAttribute('href').slice(8))) ? 'es' : 'en') : here; el.setAttribute('lang', lg); el.setAttribute('data-ct', ''); });
   const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT); let n; const todo = [];
-  while ((n = w.nextNode())) { const p = n.parentElement; if (!p || p.closest('script,style,textarea,[lang="en"]')) continue; const r = trText(n.nodeValue, d); if (r !== null && r !== n.nodeValue) todo.push([n, r]); }
+  while ((n = w.nextNode())) { const p = n.parentElement; if (!p || p.closest('script,style,textarea,[lang="en"],[data-ct]')) continue; const r = trText(n.nodeValue, d); if (r !== null && r !== n.nodeValue) todo.push([n, r]); }
   todo.forEach(([node, r]) => node.nodeValue = r);
   root.querySelectorAll('[placeholder],[aria-label],[title]').forEach(el => ['placeholder', 'aria-label', 'title'].forEach(a => { const v = el.getAttribute(a); if (!v) return; const r = trText(v, d); if (r !== null) el.setAttribute(a, r); }));
 }
@@ -190,7 +221,9 @@ function i18nAfterRender(){
     translateTree(document.body);
     if (uiLang() === 'es') {
       const main = $('#main');
-      if (main && !document.getElementById('esnote') && !/^#(practice-|lesson-|glossary-|printset-|guide-)/.test(location.hash)) main.insertAdjacentHTML('afterbegin', `<p class="note small" id="esnote" lang="es">${ES['Spanish interface (beta). Lessons and questions are in English for now; Spanish course content is on the way.']}</p>`);
+      const rc = routeCourse();
+      if (main && !document.getElementById('esnote') && esCourse(rc) && rc.full) main.insertAdjacentHTML('afterbegin', `<p class="note small" id="esnote" lang="es">Traducción al español (borrador): este curso está en español y aún no lo ha revisado un educador bilingüe. Si algo no se entiende, usa «Reportar un problema» y elige «Traducción (redacción en español)». <button class="link" data-act="toggleLang" lang="en">Read in English</button></p>`);
+      else if (main && !document.getElementById('esnote') && !/^#(practice-|lesson-|glossary-|printset-|guide-)/.test(location.hash)) main.insertAdjacentHTML('afterbegin', `<p class="note small" id="esnote" lang="es">${Object.keys(ES_COURSES).length ? 'Interfaz en español (beta). Los cursos originales marcados en español tienen todo su contenido traducido; los demás cursos siguen en inglés por ahora.' : ES['Spanish interface (beta). Lessons and questions are in English for now; Spanish course content is on the way.']}</p>`);
       if (!document.getElementById('langlink')) document.querySelector('.foot').insertAdjacentHTML('beforeend', ' · <button class="link" id="langlink" data-act="toggleLang" lang="en">English</button>');
       document.title = document.title.replace(/· McLearn Media Learning HQ$/, '· McLearn Media Centro de Aprendizaje');
     }
@@ -202,5 +235,5 @@ if (window.MutationObserver) new MutationObserver(ms => { if (i18nBusy || uiLang
   try { ms.forEach(m => m.addedNodes.forEach(nd => { if (nd.nodeType === 1 && (nd.classList.contains('toast') || nd.classList.contains('modal'))) translateTree(nd); })); } finally { i18nBusy = false; } })
   .observe(document.body, {childList:true});
 A.toggleLang = () => { S.lang = uiLang() === 'es' ? 'en' : 'es'; save(); location.reload(); };
-A.setLang = t => { S.lang = t.value; save(); if (S.lang === 'en') { location.reload(); return; } redraw(); };
+A.setLang = t => { S.lang = t.value; save(); location.reload(); };
 const langSetting = () => `<div class="form" style="margin-bottom:10px"><div><label for="uilang">Language</label><select id="uilang" data-act="setLang" lang="">${LANGS.map(([v, t]) => `<option value="${v}" lang="${v}" ${uiLang() === v ? 'selected' : ''}>${t}</option>`).join('')}</select></div></div>`;

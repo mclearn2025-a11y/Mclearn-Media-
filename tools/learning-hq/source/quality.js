@@ -69,7 +69,7 @@ function qualityAfterRender(){
 /* ===================== Report a problem =====================
    Free and simple: the report is saved on the learner's device and opens in their own email app,
    addressed to REQUEST_EMAIL (info.js) and filled in. Nothing is sent until the learner presses send. */
-const REPORT_KINDS = ['The marked answer is wrong', 'Two answers could be right', 'The explanation does not match the answer', 'Typo, unclear wording or a missing word', 'A link does not work', 'Hard to use with my device, screen reader or keyboard', 'Something else'];
+const REPORT_KINDS = ['The marked answer is wrong', 'Two answers could be right', 'The explanation does not match the answer', 'Typo, unclear wording or a missing word', 'A link does not work', 'Hard to use with my device, screen reader or keyboard', 'Translation (Spanish wording)', 'Something else'];
 const reportList = () => Array.isArray(S.reports) ? S.reports : (S.reports = []);
 function reportBtn(where, data){
   const attrs = Object.entries(data).map(([k, v]) => `data-${k}="${esc(v)}"`).join(' ');

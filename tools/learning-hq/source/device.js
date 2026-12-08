@@ -39,8 +39,9 @@ function speakNext(){
   const item = SPK.q[SPK.i], el = SPK.collect()[item.b];
   if (el) { el.classList.add('speaking'); const r = el.getBoundingClientRect(); if (r.top < 70 || r.bottom > innerHeight - 70) el.scrollIntoView({block:'center', behavior:mq('(prefers-reduced-motion: reduce)') ? 'auto' : 'smooth'}); }
   const u = new SpeechSynthesisUtterance(item.text);
-  const v = S.voice && speechSynthesis.getVoices().find(x => x.voiceURI === S.voice);
-  if (v) { u.voice = v; u.lang = v.lang; } else u.lang = /^en/i.test(DEV.lang) ? DEV.lang : 'en-US';
+  const v = S.voice && speechSynthesis.getVoices().find(x => x.voiceURI === S.voice), lt = el && el.closest('[lang]'), lg = ((lt && lt.getAttribute('lang')) || 'en').toLowerCase();
+  if (lg.startsWith('es')) { const sv = v && /^es/i.test(v.lang) ? v : speechSynthesis.getVoices().find(x => /^es/i.test(x.lang)); if (sv) { u.voice = sv; u.lang = sv.lang; } else u.lang = 'es-US'; }   // Spanish text: a Spanish voice
+  else if (v) { u.voice = v; u.lang = v.lang; } else u.lang = /^en/i.test(DEV.lang) ? DEV.lang : 'en-US';
   u.rate = S.speechRate; // volume is never set: the device's own volume and mute apply
   u.onend = () => { if (g !== SPK.gen) return; SPK.i++; speakNext(); };
   u.onerror = e => { if (g !== SPK.gen || /interrupted|canceled/.test(e.error)) return; speakStop(); toast('This device could not read aloud. Check its speech or text-to-speech settings.'); };

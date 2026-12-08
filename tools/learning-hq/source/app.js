@@ -95,7 +95,7 @@ function applyFull(c, d){
 function ensureFull(c){
   if (!FULL[c.id] || c.full) return null;
   if (!loading[c.id]) loading[c.id] = fetch(FULL[c.id].file).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-    .then(d => applyFull(c, d)).catch(e => { loading[c.id] = null; throw e; });
+    .then(d => typeof withLang === 'function' ? withLang(c, d) : d).then(d => applyFull(c, d)).catch(e => { loading[c.id] = null; throw e; });
   return loading[c.id];
 }
 const nLessons = c => c.full || !FULL[c.id] ? c.lessons.length : FULL[c.id].lessons;
@@ -400,13 +400,13 @@ V.lesson = (c, i) => {
   ${meter(pct(i, c.lessons.length))}
   <article class="band reading"><h1 tabindex="-1">${esc(l.title)}</h1>
     ${l.legal ? `<div class="legal-note" role="note"><b>Legal accuracy notice:</b> ${esc(l.legal)}</div>` : ''}
-    <div class="objective"><b>Learning objective:</b> ${esc(l.objective)}</div>
+    <div class="objective"><b>${l.lang === 'es' ? 'Objetivo de aprendizaje:' : 'Learning objective:'}</b> ${esc(l.objective)}</div>
     <h2 class="sr">Teach me</h2>${paras(l.content)}
     ${l.example ? `<section class="ok" style="margin:22px 0"><h2 style="margin-top:0">Show me</h2>${paras(l.example)}</section>` : ''}
     ${l.deeper ? `<section style="margin:22px 0"><h2>Go deeper</h2>${paras(l.deeper)}</section>` : ''}
     ${l.terms && l.terms.length ? `<section style="margin:22px 0"><h2>Key terms</h2><ul class="list">${l.terms.map(t => `<li><b>${esc(t.t)}</b> — ${esc(t.d)}</li>`).join('')}</ul></section>` : ''}
     ${l.practice && l.practice.length ? `<section style="margin:22px 0"><h2>Practice exercises</h2><p class="muted small">Work each one on paper or in your notes below, then open the model answer to check your thinking.</p>
-      ${l.practice.map((p, k) => `<div class="band" style="box-shadow:none;margin-bottom:10px"><p style="font-weight:600">Exercise ${k + 1}</p>${paras(p.task)}<details><summary>Show the model answer</summary><div style="margin-top:8px">${paras(p.answer)}</div></details></div>`).join('')}</section>` : ''}
+      ${l.practice.map((p, k) => `<div class="band" style="box-shadow:none;margin-bottom:10px"><p style="font-weight:600">${l.lang === 'es' ? 'Ejercicio' : 'Exercise'} ${k + 1}</p>${paras(p.task)}<details><summary>Show the model answer</summary><div style="margin-top:8px">${paras(p.answer)}</div></details></div>`).join('')}</section>` : ''}
     ${l.quiz && l.quiz.length ? `<section style="margin:22px 0" id="qc"><h2>Quick check</h2><p class="muted small">Answer to see the explanation. These count toward your practice total.</p>
       ${l.quiz.map((q, k) => { const picked = LQ[key + ':' + k]; return `<div class="band" style="box-shadow:none;margin-bottom:10px"><p style="font-weight:600">${k + 1}. ${esc(q.q)}</p><div class="opts">
       ${q.choices.map((ch, n) => { const cls = picked === undefined ? '' : (n === q.answer ? 'right' : n === picked ? 'wrong' : ''); return `<button class="opt ${cls}" data-act="lessonAnswer" data-key="${esc(key + ':' + k)}" data-n="${n}" data-c="${c.id}" data-i="${i}" data-k="${k}" ${picked === undefined ? '' : 'disabled'}><span class="k">${'ABCD'[n]}</span><span>${esc(ch)}</span></button>`; }).join('')}</div>
