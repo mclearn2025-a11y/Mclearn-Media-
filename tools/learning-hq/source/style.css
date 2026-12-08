@@ -416,6 +416,18 @@ tr.me td{background:var(--brand-soft)}
 .tour [role=dialog]{max-width:460px}.tourdots{display:flex;gap:6px;margin:8px 0 14px}.tourdots i{width:8px;height:8px;border-radius:50%;background:var(--line)}.tourdots i.on{background:var(--brand)}
 @media print{.nextstep,.watch,#lessontutor,.tutorx{display:none!important}}
 
+/* ===== Class kit, rewards, Mississippi, study record (classkit.js, rewards.js, records.js) ===== */
+.foot .contact{margin:0 0 8px;font-size:1.05em}
+.gift{border:2px solid var(--brand);background:linear-gradient(160deg,var(--brand-soft),var(--paper) 70%)}
+.giftbar{display:block;margin:0 0 14px;padding:10px 14px;border-radius:12px;background:var(--brand-soft);color:var(--brand);font-weight:600;text-decoration:none;border:1px solid var(--brand)}
+.giftbar:hover{text-decoration:underline}
+:root[data-accent=ocean]{--brand:#1f5f8b;--brand-soft:#e0edf6;--brand-deep:#154466}
+:root[data-accent=forest]{--brand:#2e6b3f;--brand-soft:#e2efe5;--brand-deep:#1f4d2c}
+:root[data-accent=plum]{--brand:#7a2f6e;--brand-soft:#f3e3ef;--brand-deep:#5a2151}
+:root[data-theme=dark][data-accent=ocean]{--brand:#6db3e6;--brand-ink:#0d1a24;--brand-soft:#1c2a35;--brand-deep:#4f95c8}
+:root[data-theme=dark][data-accent=forest]{--brand:#77c28d;--brand-ink:#0d1a12;--brand-soft:#1d2e22;--brand-deep:#5aa572}
+:root[data-theme=dark][data-accent=plum]{--brand:#d690c8;--brand-ink:#1f0d1b;--brand-soft:#33202f;--brand-deep:#b86fa9}
+
 /* ===== ACCESSIBILITY (WCAG 2.2 AA) — quality.js. Keep this block last so it wins. ===== */
 :root{--field:#8f8072}
 :root[data-theme=dark]{--field:#857668}

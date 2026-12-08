@@ -7,7 +7,7 @@ I.groups = '<circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="
 NAV.push(['achievements', 'Streaks and badges'], ['groups', 'Groups and classes']);
 
 /* ---------- Streaks ---------- */
-const activeDays = () => new Set([...S.activity.map(a => localDay(a.date)), ...(S.reviewDays || [])]);
+const activeDays = () => new Set([...S.activity.map(a => localDay(a.date)), ...(S.reviewDays || []), ...(S.shieldDays || [])]);
 function bestStreak(){ const ds = [...activeDays()].sort(); let best = 0, run = 0, prev = null;
   ds.forEach(d => { const t = +new Date(d + 'T12:00'); run = prev !== null && Math.round((t - prev) / 864e5) === 1 ? run + 1 : 1; prev = t; best = Math.max(best, run); }); return best; }
 const todayCount = () => S.activity.filter(a => localDay(a.date) === localDay()).length;

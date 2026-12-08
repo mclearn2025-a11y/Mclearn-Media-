@@ -182,7 +182,8 @@ const prog = id => S.progress[id] || {started:false, completed:[], startedAt:nul
 const done = (c, i) => prog(c.id).completed.includes(i);
 const cpct = c => pct(prog(c.id).completed.length, nLessons(c));
 const isDone = c => prog(c.id).completed.length >= nLessons(c) && nLessons(c) > 0;
-const nextLesson = c => { for (let i = 0; i < c.lessons.length; i++) if (!done(c, i)) return i; return null; };
+const nextLesson = c => { for (let i = 0; i < nLessons(c); i++) if (!done(c, i)) return i; return null; };
+const lessonTitle = (c, i) => (c.lessons[i] || {title:'Lesson ' + (i + 1)}).title;
 const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
 const autoMin = () => S.completedLessons.reduce((n, k) => { const [cid, i] = k.split(':'), c = byId(cid), l = c && c.lessons[+i]; return n + (l ? l.min : LESSON_MIN); }, 0) + S.questionAttempts * Q_MIN;
 const totalMin = () => autoMin() + S.estimatedMinutes;
@@ -202,7 +203,7 @@ const meter = p => `<div class="meter" role="progressbar" aria-valuenow="${p}" a
 const divTag = c => `<span class="tag ${c.division === 'academic' ? 'acad' : 'orig'}">${c.division === 'academic' ? 'Academic' : 'McLearn original'}</span>`;
 function bestScore(id){ const h = S.practiceHistory.filter(x => x.course === id); return h.length ? Math.max(...h.map(x => pct(x.score, x.total))) : null; }
 function streak(){
-  const days = new Set(S.activity.map(a => localDay(a.date))); let n = 0; const d = new Date();
+  const days = new Set([...S.activity.map(a => localDay(a.date)), ...(S.shieldDays || [])]); let n = 0; const d = new Date();
   if (!days.has(localDay(d))) d.setDate(d.getDate() - 1);
   while (days.has(localDay(d))) { n++; d.setDate(d.getDate() - 1); }
   return n;
@@ -216,11 +217,11 @@ function startCourse(c){
 /* What should I learn next? */
 function recommend(){
   const last = S.lastCourse && byId(S.lastCourse);
-  if (last && !isDone(last)) { const i = nextLesson(last); return {c:last, i, why:`Continue ${last.title}`, label:`Lesson ${i+1}: ${last.lessons[i].title}`}; }
+  if (last && !isDone(last)) { const i = nextLesson(last); return {c:last, i, why:`Continue ${last.title}`, label:`Lesson ${i+1}: ${lessonTitle(last, i)}`}; }
   const path = PATHS.find(p => p.id === S.path);
   if (path) { const c = path.steps.map(byId).find(c => c && !isDone(c)); if (c) { const i = nextLesson(c); return {c, i, why:`Next on your ${path.name} pathway`, label:`${c.title}, lesson ${i+1}`}; } }
   const inProg = courses.find(c => prog(c.id).started && !isDone(c));
-  if (inProg) { const i = nextLesson(inProg); return {c:inProg, i, why:`Pick up ${inProg.title}`, label:`Lesson ${i+1}: ${inProg.lessons[i].title}`}; }
+  if (inProg) { const i = nextLesson(inProg); return {c:inProg, i, why:`Pick up ${inProg.title}`, label:`Lesson ${i+1}: ${lessonTitle(inProg, i)}`}; }
   const fin = courses.find(c => isDone(c) && bestScore(c.id) === null);
   if (fin) return {c:fin, practice:true, why:'You finished the lessons. Now check yourself', label:`Practice ${fin.title}`};
   const pool = courses.filter(c => !prog(c.id).started);
@@ -572,7 +573,7 @@ function render(){
   else if ((m = h.match(/^lesson-(.+)-(\d+)$/)) && bySlug(m[1]) && bySlug(m[1]).lessons[+m[2]]) { const c = bySlug(m[1]); startCourse(c); html = V.lesson(c, +m[2]); nav = c.division; title = c.title; }
   else if ((m = h.match(/^practice-(.+)$/)) && (m[1] === 'mixed' || bySlug(m[1]))) { html = V.practice(m[1]); nav = 'practice'; }
   else if ((m = h.match(/^([a-z]+)-(.+)$/)) && CV[m[1]] && bySlug(m[2])) { const c = bySlug(m[2]); html = CV[m[1]](c); nav = m[1] === 'professor' ? 'professor' : ['tutor','voicequiz'].includes(m[1]) ? 'tutor' : 'coach'; title = c.title; }
-  else if ((m = h.match(/^([a-z]+)\/(.+)$/)) && PV[m[1]]) { html = PV[m[1]](m[2]); nav = ({group:'groups', join:'groups', org:'school', orgjoin:'school', cert:'achievements', p:'portfolio', instructor:'instructor'})[m[1]] || 'home'; }
+  else if ((m = h.match(/^([a-z]+)\/(.+)$/)) && PV[m[1]]) { html = PV[m[1]](m[2]); nav = ({group:'groups', join:'groups', org:'school', orgjoin:'school', cert:'achievements', bonus:'rewards', p:'portfolio', instructor:'instructor'})[m[1]] || 'home'; }
   else { html = V.home(); nav = 'home'; }
   const main = $('#main'); main.innerHTML = html;
   document.querySelectorAll('.nav a,.tabs a').forEach(a => a.getAttribute('href') === '#' + nav ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
@@ -718,7 +719,7 @@ document.addEventListener('keydown', e => {
 /*DEVICE*/
 
 /* ===================== Boot ===================== */
-const NAVG = [['Learning center', ['home','explore','counselor','academic','original','tutor','professor']], ['Study', ['coach','review','practice','insights','testday']], ['My learning', ['learning','achievements','pathway','portfolio','groups']], ['Help and info', ['help','account','request','studio','instructor','terms','privacy','preferences']]];
+const NAVG = [['Learning center', ['home','explore','counselor','academic','original','mississippi','tutor','professor']], ['Study', ['coach','review','practice','insights','testday']], ['My learning', ['learning','rewards','achievements','record','pathway','portfolio','groups']], ['Help and info', ['help','account','request','classkit','studio','instructor','terms','privacy','preferences']]];
 const navLabel = k => (NAV.find(n => n[0] === k) || [k, k])[1];
 $('#nav').innerHTML = NAVG.map(([h, ks]) => `<div class="navh">${h}</div><div class="nav">${ks.filter(k => NAV.some(n => n[0] === k)).map(k => `<a href="#${k}">${ico(k === 'preferences' ? 'settings' : I[k] ? k : ['terms','privacy'].includes(k) ? 'legal' : 'home')}${navLabel(k)}</a>`).join('')}</div>`).join('');
 $('#tabs').innerHTML = TABS.map(k => `<a href="#${k}">${ico(k)}${({home:'Home',explore:'Explore',coach:'Today',practice:'Practice',pathway:'Pathway',portfolio:'Portfolio'})[k]}</a>`).join('');
