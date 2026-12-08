@@ -372,3 +372,5 @@ html.offline .aigo{opacity:.5;pointer-events:none}
 .cert .ctitle{font:clamp(1.25rem,3vw,1.75rem) var(--serif);color:var(--brand);margin:10px 0 18px}
 @media (max-width:600px){.gloss{grid-template-columns:1fr}.gloss dd{margin-bottom:8px}}
 @media print{.guide,.cert{break-inside:auto;box-shadow:none}.guide h3{break-after:avoid}.cert{border-color:#000}}
+
+.legal-note{border-left:4px solid var(--clay);background:var(--card,transparent);padding:10px 14px;margin:0 0 16px;font-size:.92em;border-radius:6px}

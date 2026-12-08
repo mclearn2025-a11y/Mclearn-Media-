@@ -38,6 +38,7 @@ META = {
         {"category": "Law and policy, which runs through every category", "share": "embedded", "units": "Unit 7"},
     ],
     "refs": [
+        ["ETS: Official Praxis 5412 test page, with its Study Companion", "https://praxis.ets.org/test/5412.html"],
         ["ETS: Praxis Educational Leadership: Administration and Supervision (5412)", "https://www.ets.org/praxis.html"],
         ["Professional Standards for Educational Leaders (NPBEA)", "https://www.npbea.org/psel/"],
         ["U.S. Department of Education: IDEA", "https://sites.ed.gov/idea/"],
@@ -45,13 +46,8 @@ META = {
         ["U.S. Department of Education Office for Civil Rights", "https://www.ed.gov/about/offices/list/ocr"],
         ["What Works Clearinghouse: evidence reviews for school practices", "https://ies.ed.gov/ncee/wwc/"],
     ],
-    "reviewed": "2026-12-07",
-    "reviewStatus": (
-        "Complete draft written to the published test outline. Still awaiting review by a practicing school "
-        "administrator and verification of the category weights against the current ETS Study Companion. This is "
-        "independent study preparation. It is not affiliated with or endorsed by ETS, and practice scores here are "
-        "not official scores. Nothing in this course is legal advice; consult your district's counsel on legal matters."
-    ),
+    "reviewed": "2026-12-08",
+    "reviewStatus": 'Complete course written to the published outline for Praxis 5412. The category names and approximate question counts come from public summaries of the ETS Study Companion and have not yet been checked line by line against the official document (linked under Sources), so confirm exact figures there. Every lesson lists its sources. No practicing school administrator has reviewed it yet; an independent expert review is planned, and reported errors are corrected as they come in. Lessons on law and policy carry a dated notice; laws and rules change, so confirm current federal and state requirements before acting on them. This is independent study preparation, not affiliated with or endorsed by ETS, and practice scores here are not official scores.',
     "finalTest": {
         "count": 60,
         "note": (
@@ -60,4 +56,6 @@ META = {
             "content knowledge rather than a score prediction."
         ),
     },
+    "legalNotice": {"date": "December 2026", "text": "This lesson summarizes U.S. federal law and guidance as of {date}. Statutes, regulations, court decisions and agency guidance change, and states add their own rules. It is study material for the exam, not legal advice. Before applying any procedure with real students, check current federal and state rules and your district's policies, and ask your district's legal counsel when in doubt.",
+        "lessons": ['Student privacy, records and confidentiality', "Students' rights and constitutional law in schools", 'Special education and English learner law for leaders', 'Policy, governance and the district context']},
 }

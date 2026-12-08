@@ -14,7 +14,7 @@ const EXTRA_DEFAULTS = {
   praxis5752:{tags:['teaching','educator','college'],refs:[['ETS Praxis Core Academic Skills for Educators','https://www.ets.org/praxis.html']],
     projects:[{title:'Error log',prompt:'Take a timed set of 15 mixed questions. Log each miss by skill (for example, percent, inference, comma use) and the fix you will practice.'},{title:'Argument paragraph',prompt:'Write a 250-word argument with a clear claim, two reasons and evidence. Then revise it for transitions and sentence boundaries.'},{title:'Formula sheet from memory',prompt:'Write every math formula you expect to need from memory, then check it against a trusted source and correct it.'}]}
 };
-const REVIEW_STATUS = 'Starter draft. Awaiting subject-expert review and official-source verification.';
+const REVIEW_STATUS = 'Starter outline. A complete course is planned. This outline has not been checked against official sources yet.';
 const REVIEWED_ON = '2026-12-07';
 
 // Fix a garbled scoring claim in the prototype's SAT lesson.
@@ -345,7 +345,7 @@ V.course = c => {
       <div><dt>Practice questions</dt><dd>${c.questions.length}</dd></div>
       <div><dt>Best practice score</dt><dd>${best === null ? 'Not yet' : best + '%'}</dd></div>
       <div><dt>Level</dt><dd>${esc(c.level)}</dd></div>
-      <div><dt>Last reviewed</dt><dd>${esc(fmtDate(c.reviewed + 'T12:00'))}</dd></div></dl></div>
+      <div><dt>Last checked</dt><dd>${esc(fmtDate(c.reviewed + 'T12:00'))}</dd></div></dl></div>
   <div class="capgrid">
     <button class="cap" data-act="jump" data-id="lessons"><b>Teach me</b><span>${c.lessons.length} guided lessons</span></button>
     <button class="cap" data-act="jump" data-id="examples"><b>Show me</b><span>${c.full ? 'A worked example in every lesson' : c.examples.length ? c.examples.length + ' worked examples' : 'Coming in the next content update'}</span></button>
@@ -372,7 +372,7 @@ V.course = c => {
     <h3>What completion means</h3><p>${acad ? `Completing this program means you recorded every lesson as finished on this device. It is a personal study record. It is not an official score, license, certification, endorsement or academic credit, and McLearn Media is not affiliated with ${esc(c.publisher || 'the test publisher')}.` : 'Completing this course means you recorded every lesson as finished and can show your applied projects in your portfolio. It is a personal learning record from McLearn Media, not a certification, license or academic credit.'}</p>
     ${c.blueprint ? `<h3>How this course maps to the test</h3><p class="muted small">${esc(c.outline || '')}</p><table class="stack"><thead><tr><th>Official content category</th><th class="num">Share of the test</th><th>Units here</th></tr></thead><tbody>
     ${c.blueprint.map(b => `<tr><td>${esc(b.category)}</td><td class="num" data-l="Share of the test">${esc(b.share)}</td><td data-l="Units here">${esc(b.units)}</td></tr>`).join('')}</tbody></table>` : ''}
-    <h3>Content status</h3><p>${esc(c.reviewStatus)} Last reviewed ${esc(fmtDate(c.reviewed + 'T12:00'))}.</p>
+    <h3>Content status</h3><p>${esc(c.reviewStatus)}</p><p class="small"><b>Last checked against official sources:</b> ${esc(fmtDate(c.reviewed + 'T12:00'))}.</p>
     <h3>Sources and official information</h3>${c.refs.length ? `<ul>${c.refs.map(([t, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join('')}</ul>` : '<p class="muted">Sources will be added during content review.</p>'}
   </section>`;
 };
@@ -382,6 +382,7 @@ V.lesson = (c, i) => {
   return `<p class="small"><a href="#course-${c.slug}">${esc(c.title)}</a>${l.unit ? ' · ' + esc(l.unit) : ''} · Lesson ${i + 1} of ${c.lessons.length} · about ${l.min} min</p>
   ${meter(pct(i, c.lessons.length))}
   <article class="band reading"><h1 tabindex="-1">${esc(l.title)}</h1>
+    ${l.legal ? `<div class="legal-note" role="note"><b>Legal accuracy notice:</b> ${esc(l.legal)}</div>` : ''}
     <div class="objective"><b>Learning objective:</b> ${esc(l.objective)}</div>
     <h2 class="sr">Teach me</h2>${paras(l.content)}
     ${l.example ? `<section class="ok" style="margin:22px 0"><h2 style="margin-top:0">Show me</h2>${paras(l.example)}</section>` : ''}

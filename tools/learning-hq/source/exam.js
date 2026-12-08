@@ -40,7 +40,7 @@ const EXAMS = {
       {name:'Math, module 1', count:22, minutes:35, match:['Math']}, {name:'Math, module 2', count:22, minutes:35, match:['Math']}],
     note:'On the real SAT the second module of each section gets harder or easier depending on how you did on the first. This practice version does not adapt yet. There is a 10-minute break between Reading and Writing and Math.'}
 };
-const TARGET = 70, CLOSE = 60, CAT_MIN = 10;
+const TARGET = 70, CLOSE = 60, CAT_MIN = 10, READY_MIN = 40;
 const examQ = E => E.sections.filter(s => !s.optional).reduce((n, s) => n + s.count, 0);
 const examMin = E => E.sections.filter(s => !s.optional).reduce((n, s) => n + s.minutes, 0);
 const lc = s => String(s || '').toLowerCase();
@@ -138,14 +138,28 @@ function readiness(c){
   const counted = groups.filter(g => g.answered >= CAT_MIN), wsum = counted.reduce((n, g) => n + g.w, 0);
   const est = wsum ? Math.round(counted.reduce((n, g) => n + g.w * g.right / g.answered, 0) / wsum * 100) : null;
   const exams = S.examHistory.filter(h => h.course === c.id), full = exams.filter(h => !h.half);
-  return {E, groups, est, covered:counted.length === groups.length, exams, full, bestFull:full.length ? Math.max(...full.map(h => pct(h.score, h.total))) : null};
+  /* Honest range: no estimate until there is enough evidence (READY_MIN answers and one full-length exam).
+     Then blend practice accuracy with the latest full exam and report a 95% interval, widened a little
+     because real test forms differ. It is a range, never a single predicted score. */
+  const answered = groups.reduce((n, g) => n + g.answered, 0), lastFull = full[0] || null;
+  let range = null;
+  if (answered >= READY_MIN && lastFull) {
+    const pm = lastFull.score / lastFull.total, pp = est === null ? pm : est / 100, mid = (pp + pm) / 2, n = answered + lastFull.total;
+    const half = 1.96 * Math.sqrt(mid * (1 - mid) / n) + 0.03;
+    range = {lo:Math.max(0, Math.round((mid - half) * 100)), hi:Math.min(100, Math.round((mid + half) * 100)), mid:Math.round(mid * 100)};
+  }
+  return {E, groups, est, range, answered, covered:counted.length === groups.length, exams, full, bestFull:full.length ? Math.max(...full.map(h => pct(h.score, h.total))) : null};
 }
 function readinessView(c){
   const R = readiness(c); if (!R) return '';
   const E = R.E, p = prog(c.id), plan = S.plan[c.id] || [], weeks = c.full ? studyPlan(c).length : 0;
-  const status = R.est === null ? ['Not enough practice yet', 'low', `Answer at least ${CAT_MIN} questions in a category to see an estimate.`]
-    : !R.covered ? [`${R.est}% so far, not every category practiced`, 'mid', `Practice at least ${CAT_MIN} questions in every category for a full estimate.`]
-    : R.est >= TARGET ? ['On track', 'good', ''] : R.est >= CLOSE ? ['Close', 'mid', ''] : ['Not yet', 'low', ''];
+  const need = [R.answered < READY_MIN ? `answer ${READY_MIN - R.answered} more practice questions (${R.answered} of ${READY_MIN} so far)` : '', R.full.length ? '' : 'take one timed full-length practice exam'].filter(Boolean);
+  const g = R.range;
+  const status = !g ? ['No estimate yet', 'low', `An estimate needs enough evidence to mean something. To unlock it, ${need.join(' and ')}.`]
+    : g.lo >= TARGET ? [`On track: likely ${g.lo}% to ${g.hi}%`, 'good', '']
+    : g.hi < CLOSE ? [`Not yet: likely ${g.lo}% to ${g.hi}%`, 'low', '']
+    : [`Close: likely ${g.lo}% to ${g.hi}%`, 'mid', g.lo < CLOSE ? 'The range still crosses the "close" line, so more practice will sharpen it.' : ''];
+  const cover = g && !R.covered ? ` Some categories have fewer than ${CAT_MIN} answers, so practice those before trusting the range.` : '';
   const avail = examAvailable(c);
   const checks = [
     [`Finish every lesson (${p.completed.length} of ${c.lessons.length})`, c.lessons.length && p.completed.length === c.lessons.length],
@@ -167,10 +181,10 @@ function readinessView(c){
       <div class="row">${live ? `<a class="btn" href="#practice-${c.slug}">Resume the exam in progress</a>` : `<button class="btn" data-act="startExam" data-k="${c.slug}">Start the full-length exam (${examQ(E)} questions, ${fmtMin(examMin(E))})</button><button class="btn quiet" data-act="startExam" data-k="${c.slug}" data-half="1">Half-length (${Math.round(examQ(E) / 2)} questions, ${fmtMin(examMin(E) / 2)})</button>`}</div>`
       : `<div class="empty">The full-length timed exam opens once the complete version of this course is built, because it needs at least ${examQ(E)} questions in the right mix. This course has ${nQuestions(c)} right now.</div>`}
     <h3>Readiness estimate</h3>
-    <div class="ready ${status[1]}"><b>${esc(status[0])}</b>${R.est !== null ? meter(R.est) : ''}<span class="small">${esc(status[2])}</span></div>
+    <div class="ready ${status[1]}"><b>${esc(status[0])}</b>${g ? `<div class="meter" role="img" aria-label="Likely range ${g.lo} to ${g.hi} percent"><i style="margin-left:${g.lo}%;width:${Math.max(2, g.hi - g.lo)}%"></i></div>` : ''}<span class="small">${esc(status[2] + cover)}</span></div>
     <table class="stack"><thead><tr><th>${R.groups.length > 1 ? 'Category on the real test' : 'Section'}</th><th class="num">Real-test questions</th><th class="num">You've answered</th><th class="num">Your accuracy</th></tr></thead><tbody>
     ${R.groups.map(g => `<tr><td>${esc(g.label)}</td><td class="num" data-l="Real-test questions">${g.w}</td><td class="num" data-l="You've answered">${g.answered} of ${g.rows.length}</td><td class="num" data-l="Your accuracy">${g.acc === null ? '–' : g.acc + '%'}</td></tr>`).join('')}</tbody></table>
-    <p class="tiny muted">How this works: your most recent answer to each practice question, weighted by how many questions each category has on the real test. ${E.noPass ? '' : `Testing programs don't publish a fixed percentage needed to pass, and the cut differs by state and test form. For one Praxis test, ETS's recommended cut was about 56% of raw points. This program uses ${TARGET}% as a safe target and ${CLOSE}% as close.`} It is an estimate, not a predicted official score.</p>
+    <p class="tiny muted">How this works: no estimate appears until you have answered at least ${READY_MIN} practice questions and taken one full-length timed exam. Then it blends your most recent answer to each practice question (weighted by how many questions each category has on the real test) with your latest full-length exam, and shows a likely range rather than one number, because a few dozen answers can't pin down a score exactly. ${E.noPass ? '' : `Testing programs don't publish a fixed percentage needed to pass, and the cut differs by state and test form. For one Praxis test, ETS's recommended cut was about 56% of raw points. This program uses ${TARGET}% as a cautious target and ${CLOSE}% as close, so a range at or above ${TARGET}% leaves a margin for a harder test form.`} It is an estimate, not a predicted official score.</p>
     <h3>Readiness checklist</h3><ul class="checks">${checks.map(([t, ok]) => `<li class="${ok ? 'ok' : ''}"><span aria-hidden="true">${ok ? '✓' : '○'}</span> ${esc(t)}<span class="sr">${ok ? ' (done)' : ' (not yet)'}</span></li>`).join('')}</ul>
     ${R.exams.length ? `<h3>My practice exams</h3><table class="stack"><thead><tr><th>Date</th><th>Length</th><th class="num">Score</th><th class="num">Time used</th></tr></thead><tbody>${R.exams.slice(0, 8).map(h => `<tr><td>${esc(fmtDate(h.date))}</td><td data-l="Length">${h.half ? 'Half' : 'Full'}</td><td class="num" data-l="Score">${h.score}/${h.total} (${pct(h.score, h.total)}%)</td><td class="num" data-l="Time used">${fmtMin(h.used / 60)}${h.timeUp ? ', ran out' : ''}</td></tr>`).join('')}</tbody></table>` : ''}
   </section>`;

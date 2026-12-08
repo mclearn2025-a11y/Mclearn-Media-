@@ -52,7 +52,7 @@ const { chromium } = require('/tmp/pw/node_modules/playwright-core');
   await p.goto(U+'#course-praxis5358'); await p.waitForTimeout(800);
   console.log('5358 exam btn:', await p.$eval('#exam .btn', e=>e.textContent));
   await p.goto(U+'#course-act'); await p.waitForTimeout(400);
-  console.log('ACT:', await p.$eval('#exam .empty', e=>e.textContent.slice(0,90)), '| sections rows', await p.$$eval('#exam table:first-of-type tbody tr', r=>r.length));
+  console.log('ACT:', await p.$eval('#exam .btn', e=>e.textContent.slice(0,90)), '| sections rows', await p.$$eval('#exam table:first-of-type tbody tr', r=>r.length));
   await p.goto(U+'#course-sat'); await p.waitForTimeout(400);
   console.log('SAT facts:', await p.$$eval('#exam .facts dd', d=>d.map(x=>x.textContent).join(' | ')));
   // phone

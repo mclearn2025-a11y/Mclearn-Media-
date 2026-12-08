@@ -29,12 +29,13 @@ META = {
         "confirm them in the current Study Companion at ets.org before you rely on them."
     ),
     "blueprint": [
-        {"category": "Human Development and Individual Learning Differences", "share": "32 questions, about 27%", "units": "Units 1 and 2"},
-        {"category": "Planning, Instruction and Learning Environments", "share": "38 questions, about 32%", "units": "Units 3, 4 and 5"},
-        {"category": "Assessment", "share": "27 questions, about 22%", "units": "Unit 6"},
-        {"category": "Professional Learning, Practice and Collaboration", "share": "23 questions, about 19%", "units": "Unit 7"},
+        {"category": "Human Development and Individual Learning Differences", "share": "about 32 questions, 26%", "units": "Units 1 and 2"},
+        {"category": "Planning, Instruction and Learning Environments", "share": "about 38 questions, 32%", "units": "Units 3, 4 and 5"},
+        {"category": "Assessment", "share": "about 27 questions, 23%", "units": "Unit 6"},
+        {"category": "Professional Learning, Practice and Collaboration", "share": "about 23 questions, 19%", "units": "Unit 7"},
     ],
     "refs": [
+        ["ETS: Official Study Companion for Praxis 5355 (PDF)", "https://www.ets.org/pdfs/praxis/5355.pdf"],
         ["ETS: Praxis Special Education: Foundational Knowledge (5355)", "https://www.ets.org/praxis.html"],
         ["U.S. Department of Education: Individuals with Disabilities Education Act", "https://sites.ed.gov/idea/"],
         ["Council for Exceptional Children: ethics and professional standards", "https://exceptionalchildren.org/"],
@@ -43,12 +44,9 @@ META = {
         ["CAST: Universal Design for Learning guidelines", "https://udlguidelines.cast.org/"],
         ["IRIS Center, Vanderbilt University: free special education modules", "https://iris.peabody.vanderbilt.edu/"],
     ],
-    "reviewed": "2026-12-07",
-    "reviewStatus": (
-        "Complete draft written to the published test outline. Still awaiting review by a practicing special "
-        "educator and verification of the category counts against the current ETS Study Companion. Laws and "
-        "regulations change, so check current federal and state rules before acting on them. This is independent "
-        "study preparation. It is not affiliated with or endorsed by ETS, and practice scores here are not official scores."
-    ),
+    "reviewed": "2026-12-08",
+    "reviewStatus": 'Complete course written to the published outline for Praxis 5355. The category names and their approximate share of the test match the opening pages of the ETS Study Companion (linked under Sources), checked on the date below; confirm exact counts there. Every lesson lists its sources. No licensed special educator has reviewed it yet; an independent expert review is planned, and reported errors are corrected as they come in. Lessons on law and policy carry a dated notice; laws and rules change, so confirm current federal and state requirements before acting on them. This is independent study preparation, not affiliated with or endorsed by ETS, and practice scores here are not official scores.',
     "finalTest": {"count": 60, "note": "Superseded by the timed full-length exam."},
+    "legalNotice": {"date": "December 2026", "text": "This lesson summarizes U.S. federal law and guidance as of {date}. Statutes, regulations, court decisions and agency guidance change, and states add their own rules. It is study material for the exam, not legal advice. Before applying any procedure with real students, check current federal and state rules and your district's policies, and ask your district's legal counsel when in doubt.",
+        "lessons": ["IDEA's disability categories at a glance", 'Accommodations, modifications and Section 504 plans', 'The IEP and measurable annual goals', 'Least restrictive environment and the continuum of placements', 'Social skills, self-determination and transition planning', 'Discipline under IDEA, crisis response and restraint', 'Referral, evaluation and eligibility', 'Test accommodations, alternate assessments and communicating results', 'Federal laws that shape special education', 'Landmark court cases', 'Procedural safeguards and dispute resolution']},
 }

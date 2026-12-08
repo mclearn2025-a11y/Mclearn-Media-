@@ -33,4 +33,6 @@ META = {
         "or a qualified professional, before you act."
     ),
     "finalTest": {"count": 30, "note": "A 30-question mixed review of the whole course. Aim for 80 percent before you call the course done."},
+    "legalNotice": {"date": "December 2026", "text": 'This lesson gives general U.S. information as of {date}. Laws, tax rules and fees change and differ by state and city. It is not legal, tax or financial advice. Check the official government sources linked in the lesson, or a qualified professional, before you act.',
+        "lessons": ['Choosing a legal structure', 'Registration, licenses and taxes', 'Hiring and leading a team']},
 }

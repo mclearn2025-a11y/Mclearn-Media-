@@ -208,7 +208,12 @@ Object.assign(A, {
 let DG = null;
 function newDiag(c){
   const groups = catGroups(c), total = groups.reduce((n, g) => n + g.w, 0), list = [];
-  groups.forEach((g, gi) => { const n = Math.max(2, Math.round(g.w / total * 20)); shuffle(g.idx).slice(0, n).forEach(qi => list.push({qi, g:gi})); });
+  /* About 36 questions, each category sampled in proportion to its weight on the real test (at least 3 each),
+     so every category gets a score of its own. Questions already used in the learner's last diagnostic go last,
+     so a retake is mostly new questions. */
+  const seen = new Set(((S.diag[c.id] || {}).qs) || []), N = 36;
+  groups.forEach((g, gi) => { const n = Math.min(g.idx.length, Math.max(3, Math.round(g.w / total * N)));
+    const pool = shuffle(g.idx); pool.sort((a, b) => seen.has(a) - seen.has(b)); pool.slice(0, n).forEach(qi => list.push({qi, g:gi})); });
   return {cid:c.id, list:shuffle(list).map(x => ({...x, order:shuffle(c.questions[x.qi].choices.map((_, k) => k))})), i:0, ans:[], done:false, groups};
 }
 CV.diagnostic = c => {
@@ -217,8 +222,8 @@ CV.diagnostic = c => {
   if (!DG || DG.cid !== c.id) {
     const prev = S.diag[c.id];
     return `${back}<div class="band reading"><h1 tabindex="-1">Diagnostic: where should you start?</h1>
-      <p>About 20 questions spread across every category of the real test, in proportion to how much each counts. It is untimed and you won't see answers until the end, so it measures what you already know.</p>
-      <p>You'll get a result for each category and a starting plan: which units to study first and which you can move through faster. Taking it before you study is normal, so don't worry about the score.</p>
+      <p>About 36 questions spread across every category of the real test, in proportion to how much each counts on the real exam, with at least 3 from each category. It is untimed and you won't see answers until the end, so it measures what you already know. It takes most people 30 to 45 minutes.</p>
+      <p>You'll get a score for each category and a study order, weakest category first, with the units to open for each. Taking it before you study is normal, so don't worry about the score.</p>
       ${prev ? `<p class="ok">You took the diagnostic on ${esc(fmtDate(prev.date))}. Taking it again shows how far you've come.</p>` : ''}
       <div class="row"><button class="btn" data-act="dgStart" data-c="${c.slug}">Start the diagnostic</button><a class="btn quiet" href="#course-${c.slug}">Not now</a></div></div>`;
   }
@@ -229,13 +234,14 @@ CV.diagnostic = c => {
     <div class="row" style="margin-top:14px"><button class="btn" data-act="dgNext" ${a === undefined ? 'disabled' : ''}>${DG.i + 1 === DG.list.length ? 'See my results' : 'Next'}</button><button class="btn ghost" data-act="dgSkip">I don't know this yet</button></div></div>`;
 };
 function diagResult(c, R){
-  const rows = R.cats.map(x => ({...x, p:x.t ? pct(x.r, x.t) : 0})).sort((a, b) => a.p - b.p);
+  const rows = R.cats.map(x => ({...x, p:x.t ? pct(x.r, x.t) : 0})).sort((a, b) => a.p - b.p || b.w - a.w);
   const units = l => unitsFor(c, l).map(u => `<a href="#lesson-${c.slug}-${firstLessonOfUnit(c, u)}">Unit ${u + 1}</a>`).join(', ');
-  return `<div class="band"><h1 tabindex="-1">Your diagnostic results</h1><div class="score">${R.r}/${R.t}</div><p class="muted">Taken ${esc(fmtDate(R.date))}. A short diagnostic is a starting point, not a prediction.</p>
-    <table class="stack"><thead><tr><th>Category</th><th class="num">Correct</th><th>Where to start</th></tr></thead><tbody>
-    ${rows.map(x => `<tr><td>${esc(x.label)}</td><td class="num" data-l="Correct">${x.r}/${x.t}</td><td data-l="Where to start">${x.p < 50 ? '<b>Study first.</b> ' : x.p < 75 ? 'Study, then practice. ' : 'Move faster; practice to confirm. '}${units(x.label)}</td></tr>`).join('')}</tbody></table>
-    <h2>Your starting plan</h2><ol>${rows.slice(0, 2).map(x => `<li>Start with <b>${esc(x.label)}</b>${units(x.label) ? ' (' + units(x.label) + ')' : ''}. Read the lessons, do every quick check, then practice 15 questions in this category.</li>`).join('')}
-    <li>Set your test date so the coach can spread the rest of the course over the days you have.</li><li>Do your daily review each day. The questions you missed here are already in it.</li></ol>
+  const level = p => p < 50 ? '<b>Study first.</b> Read the lessons closely.' : p < 75 ? 'Study, then practice.' : 'Move faster; practice to confirm.';
+  return `<div class="band"><h1 tabindex="-1">Your diagnostic results</h1><div class="score">${R.r}/${R.t}</div><p class="muted">Taken ${esc(fmtDate(R.date))}. With 3 to 10 questions per category, each category score is a rough signal, good for choosing where to start but not a prediction of your test score.</p>
+    <table class="stack"><thead><tr><th>Category</th><th class="num">Correct</th><th class="num">Score</th><th>What to do</th></tr></thead><tbody>
+    ${rows.map(x => `<tr><td>${esc(x.label)}</td><td class="num" data-l="Correct">${x.r}/${x.t}</td><td class="num" data-l="Score">${x.p}%</td><td data-l="What to do">${level(x.p)} ${units(x.label)}</td></tr>`).join('')}</tbody></table>
+    <h2>Your study order</h2><p class="muted small">Weakest category first. When two categories tie, the one with more questions on the real test comes first.</p><ol>${rows.map(x => `<li><b>${esc(x.label)}</b> (${x.p}%)${units(x.label) ? ': ' + units(x.label) : ''}. ${x.p < 75 ? 'Read the lessons, do every quick check and exercise, then practice 15 questions in this category.' : 'Skim the lessons, then practice 15 questions to confirm.'}</li>`).join('')}</ol>
+    <p>Then set your test date so the coach can spread the rest over the days you have, and do your daily review. The questions you missed here are already in it.</p>
     <div class="row"><a class="btn" href="#coach">Set my test date</a><a class="btn quiet" href="#review">Review what I missed</a><a class="btn ghost" href="#course-${c.slug}">Back to the course</a></div></div>`;
 }
 Object.assign(A, {
@@ -243,10 +249,10 @@ Object.assign(A, {
   dgPick(b){ DG.ans[DG.i] = +b.dataset.k; redraw(); },
   dgSkip(){ DG.ans[DG.i] = -1; A.dgNext(); },
   dgNext(){ if (DG.ans[DG.i] === undefined) return; DG.i++;
-    if (DG.i >= DG.list.length) { const c = byId(DG.cid), cats = DG.groups.map(g => ({label:g.label, r:0, t:0})); let r = 0;
+    if (DG.i >= DG.list.length) { const c = byId(DG.cid), cats = DG.groups.map(g => ({label:g.label, w:g.w, r:0, t:0})); let r = 0;
       DG.list.forEach((it, n) => { const ok = DG.ans[n] === c.questions[it.qi].answer; cats[it.g].t++; if (ok) { cats[it.g].r++; r++; } S.qLast[c.id + ':' + it.qi] = ok ? 1 : 0; if (!ok) srsGrade(`q|${c.id}|${it.qi}`, 0); });
       S.questionAttempts += DG.list.length; S.correctAnswers += r;
-      S.diag[c.id] = {date:new Date().toISOString(), r, t:DG.list.length, cats:cats.filter(x => x.t)}; DG.done = true; startCourse(c); log(`Diagnostic: ${c.title}, ${r}/${DG.list.length}`); save(); }
+      S.diag[c.id] = {date:new Date().toISOString(), r, t:DG.list.length, cats:cats.filter(x => x.t), qs:DG.list.map(it => it.qi)}; DG.done = true; startCourse(c); log(`Diagnostic: ${c.title}, ${r}/${DG.list.length}`); save(); }
     render(); }
 });
 

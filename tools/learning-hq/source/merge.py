@@ -36,6 +36,14 @@ def build(tag):
                 assert len(s) == 2 and s[1].startswith('https://'), title
             by_title[title].update(extra)
 
+    # Optional meta['legalNotice'] = {'date', 'text', 'lessons': [titles]} puts a dated legal accuracy
+    # notice at the top of each named lesson.
+    ln = meta.get('legalNotice')
+    if ln:
+        for title in ln['lessons']:
+            assert title in by_title, 'legalNotice names an unknown lesson: ' + title
+            by_title[title]['legal'] = ln['text'].replace('{date}', ln['date'])
+
     bank = []
     for path in sorted(glob.glob(os.path.join(folder, 'bank*.py'))):
         m = load(folder, os.path.basename(path)[:-3])

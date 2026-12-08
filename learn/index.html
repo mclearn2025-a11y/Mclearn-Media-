@@ -401,6 +401,8 @@ html.offline .aigo{opacity:.5;pointer-events:none}
 @media (max-width:600px){.gloss{grid-template-columns:1fr}.gloss dd{margin-bottom:8px}}
 @media print{.guide,.cert{break-inside:auto;box-shadow:none}.guide h3{break-after:avoid}.cert{border-color:#000}}
 
+.legal-note{border-left:4px solid var(--clay);background:var(--card,transparent);padding:10px 14px;margin:0 0 16px;font-size:.92em;border-radius:6px}
+
 </style>
 </head>
 <body>
@@ -419,7 +421,7 @@ html.offline .aigo{opacity:.5;pointer-events:none}
   </header>
   <main id="main" tabindex="-1"><p>Loading your learning headquarters…</p></main>
   <footer class="foot">© <span id="year"></span> McLearn Media. Learning for knowledge, growth and opportunity.<br>
-  Educational content is for learning and preparation. Exam programs are independent study materials, not affiliated with or endorsed by ETS, Pearson, ACT or College Board. Requirements and standards change; confirm them with the official organization. Completion records are personal, not certifications, licenses or academic credit. No score or pass is guaranteed.<br><a href="#terms">Terms of Use</a> · <a href="#privacy">Privacy</a> · <a href="#request">Request a class</a> · <a href="#help">Help</a></footer>
+  Educational content is for learning and preparation. Exam programs are independent study materials, not affiliated with or endorsed by ETS, Pearson, ACT or College Board. Praxis is a registered trademark of ETS, ACT of ACT Education Corp. and SAT of College Board; all trademarks belong to their owners. Requirements and standards change; confirm them with the official organization. Completion records are personal, not certifications, licenses or academic credit. No score or pass is guaranteed.<br><a href="#terms">Terms of Use</a> · <a href="#privacy">Privacy</a> · <a href="#request">Request a class</a> · <a href="#help">Help</a></footer>
 </div>
 </div>
 <nav class="tabs" id="tabs" aria-label="Quick navigation"></nav>
@@ -2003,7 +2005,7 @@ const EXTRA_DEFAULTS = {
   praxis5752:{tags:['teaching','educator','college'],refs:[['ETS Praxis Core Academic Skills for Educators','https://www.ets.org/praxis.html']],
     projects:[{title:'Error log',prompt:'Take a timed set of 15 mixed questions. Log each miss by skill (for example, percent, inference, comma use) and the fix you will practice.'},{title:'Argument paragraph',prompt:'Write a 250-word argument with a clear claim, two reasons and evidence. Then revise it for transitions and sentence boundaries.'},{title:'Formula sheet from memory',prompt:'Write every math formula you expect to need from memory, then check it against a trusted source and correct it.'}]}
 };
-const REVIEW_STATUS = 'Starter draft. Awaiting subject-expert review and official-source verification.';
+const REVIEW_STATUS = 'Starter outline. A complete course is planned. This outline has not been checked against official sources yet.';
 const REVIEWED_ON = '2026-12-07';
 
 // Fix a garbled scoring claim in the prototype's SAT lesson.
@@ -2334,7 +2336,7 @@ V.course = c => {
       <div><dt>Practice questions</dt><dd>${c.questions.length}</dd></div>
       <div><dt>Best practice score</dt><dd>${best === null ? 'Not yet' : best + '%'}</dd></div>
       <div><dt>Level</dt><dd>${esc(c.level)}</dd></div>
-      <div><dt>Last reviewed</dt><dd>${esc(fmtDate(c.reviewed + 'T12:00'))}</dd></div></dl></div>
+      <div><dt>Last checked</dt><dd>${esc(fmtDate(c.reviewed + 'T12:00'))}</dd></div></dl></div>
   <div class="capgrid">
     <button class="cap" data-act="jump" data-id="lessons"><b>Teach me</b><span>${c.lessons.length} guided lessons</span></button>
     <button class="cap" data-act="jump" data-id="examples"><b>Show me</b><span>${c.full ? 'A worked example in every lesson' : c.examples.length ? c.examples.length + ' worked examples' : 'Coming in the next content update'}</span></button>
@@ -2361,7 +2363,7 @@ V.course = c => {
     <h3>What completion means</h3><p>${acad ? `Completing this program means you recorded every lesson as finished on this device. It is a personal study record. It is not an official score, license, certification, endorsement or academic credit, and McLearn Media is not affiliated with ${esc(c.publisher || 'the test publisher')}.` : 'Completing this course means you recorded every lesson as finished and can show your applied projects in your portfolio. It is a personal learning record from McLearn Media, not a certification, license or academic credit.'}</p>
     ${c.blueprint ? `<h3>How this course maps to the test</h3><p class="muted small">${esc(c.outline || '')}</p><table class="stack"><thead><tr><th>Official content category</th><th class="num">Share of the test</th><th>Units here</th></tr></thead><tbody>
     ${c.blueprint.map(b => `<tr><td>${esc(b.category)}</td><td class="num" data-l="Share of the test">${esc(b.share)}</td><td data-l="Units here">${esc(b.units)}</td></tr>`).join('')}</tbody></table>` : ''}
-    <h3>Content status</h3><p>${esc(c.reviewStatus)} Last reviewed ${esc(fmtDate(c.reviewed + 'T12:00'))}.</p>
+    <h3>Content status</h3><p>${esc(c.reviewStatus)}</p><p class="small"><b>Last checked against official sources:</b> ${esc(fmtDate(c.reviewed + 'T12:00'))}.</p>
     <h3>Sources and official information</h3>${c.refs.length ? `<ul>${c.refs.map(([t, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join('')}</ul>` : '<p class="muted">Sources will be added during content review.</p>'}
   </section>`;
 };
@@ -2371,6 +2373,7 @@ V.lesson = (c, i) => {
   return `<p class="small"><a href="#course-${c.slug}">${esc(c.title)}</a>${l.unit ? ' · ' + esc(l.unit) : ''} · Lesson ${i + 1} of ${c.lessons.length} · about ${l.min} min</p>
   ${meter(pct(i, c.lessons.length))}
   <article class="band reading"><h1 tabindex="-1">${esc(l.title)}</h1>
+    ${l.legal ? `<div class="legal-note" role="note"><b>Legal accuracy notice:</b> ${esc(l.legal)}</div>` : ''}
     <div class="objective"><b>Learning objective:</b> ${esc(l.objective)}</div>
     <h2 class="sr">Teach me</h2>${paras(l.content)}
     ${l.example ? `<section class="ok" style="margin:22px 0"><h2 style="margin-top:0">Show me</h2>${paras(l.example)}</section>` : ''}
@@ -2476,7 +2479,7 @@ const EXAMS = {
       {name:'Math, module 1', count:22, minutes:35, match:['Math']}, {name:'Math, module 2', count:22, minutes:35, match:['Math']}],
     note:'On the real SAT the second module of each section gets harder or easier depending on how you did on the first. This practice version does not adapt yet. There is a 10-minute break between Reading and Writing and Math.'}
 };
-const TARGET = 70, CLOSE = 60, CAT_MIN = 10;
+const TARGET = 70, CLOSE = 60, CAT_MIN = 10, READY_MIN = 40;
 const examQ = E => E.sections.filter(s => !s.optional).reduce((n, s) => n + s.count, 0);
 const examMin = E => E.sections.filter(s => !s.optional).reduce((n, s) => n + s.minutes, 0);
 const lc = s => String(s || '').toLowerCase();
@@ -2574,14 +2577,28 @@ function readiness(c){
   const counted = groups.filter(g => g.answered >= CAT_MIN), wsum = counted.reduce((n, g) => n + g.w, 0);
   const est = wsum ? Math.round(counted.reduce((n, g) => n + g.w * g.right / g.answered, 0) / wsum * 100) : null;
   const exams = S.examHistory.filter(h => h.course === c.id), full = exams.filter(h => !h.half);
-  return {E, groups, est, covered:counted.length === groups.length, exams, full, bestFull:full.length ? Math.max(...full.map(h => pct(h.score, h.total))) : null};
+  /* Honest range: no estimate until there is enough evidence (READY_MIN answers and one full-length exam).
+     Then blend practice accuracy with the latest full exam and report a 95% interval, widened a little
+     because real test forms differ. It is a range, never a single predicted score. */
+  const answered = groups.reduce((n, g) => n + g.answered, 0), lastFull = full[0] || null;
+  let range = null;
+  if (answered >= READY_MIN && lastFull) {
+    const pm = lastFull.score / lastFull.total, pp = est === null ? pm : est / 100, mid = (pp + pm) / 2, n = answered + lastFull.total;
+    const half = 1.96 * Math.sqrt(mid * (1 - mid) / n) + 0.03;
+    range = {lo:Math.max(0, Math.round((mid - half) * 100)), hi:Math.min(100, Math.round((mid + half) * 100)), mid:Math.round(mid * 100)};
+  }
+  return {E, groups, est, range, answered, covered:counted.length === groups.length, exams, full, bestFull:full.length ? Math.max(...full.map(h => pct(h.score, h.total))) : null};
 }
 function readinessView(c){
   const R = readiness(c); if (!R) return '';
   const E = R.E, p = prog(c.id), plan = S.plan[c.id] || [], weeks = c.full ? studyPlan(c).length : 0;
-  const status = R.est === null ? ['Not enough practice yet', 'low', `Answer at least ${CAT_MIN} questions in a category to see an estimate.`]
-    : !R.covered ? [`${R.est}% so far, not every category practiced`, 'mid', `Practice at least ${CAT_MIN} questions in every category for a full estimate.`]
-    : R.est >= TARGET ? ['On track', 'good', ''] : R.est >= CLOSE ? ['Close', 'mid', ''] : ['Not yet', 'low', ''];
+  const need = [R.answered < READY_MIN ? `answer ${READY_MIN - R.answered} more practice questions (${R.answered} of ${READY_MIN} so far)` : '', R.full.length ? '' : 'take one timed full-length practice exam'].filter(Boolean);
+  const g = R.range;
+  const status = !g ? ['No estimate yet', 'low', `An estimate needs enough evidence to mean something. To unlock it, ${need.join(' and ')}.`]
+    : g.lo >= TARGET ? [`On track: likely ${g.lo}% to ${g.hi}%`, 'good', '']
+    : g.hi < CLOSE ? [`Not yet: likely ${g.lo}% to ${g.hi}%`, 'low', '']
+    : [`Close: likely ${g.lo}% to ${g.hi}%`, 'mid', g.lo < CLOSE ? 'The range still crosses the "close" line, so more practice will sharpen it.' : ''];
+  const cover = g && !R.covered ? ` Some categories have fewer than ${CAT_MIN} answers, so practice those before trusting the range.` : '';
   const avail = examAvailable(c);
   const checks = [
     [`Finish every lesson (${p.completed.length} of ${c.lessons.length})`, c.lessons.length && p.completed.length === c.lessons.length],
@@ -2603,10 +2620,10 @@ function readinessView(c){
       <div class="row">${live ? `<a class="btn" href="#practice-${c.slug}">Resume the exam in progress</a>` : `<button class="btn" data-act="startExam" data-k="${c.slug}">Start the full-length exam (${examQ(E)} questions, ${fmtMin(examMin(E))})</button><button class="btn quiet" data-act="startExam" data-k="${c.slug}" data-half="1">Half-length (${Math.round(examQ(E) / 2)} questions, ${fmtMin(examMin(E) / 2)})</button>`}</div>`
       : `<div class="empty">The full-length timed exam opens once the complete version of this course is built, because it needs at least ${examQ(E)} questions in the right mix. This course has ${nQuestions(c)} right now.</div>`}
     <h3>Readiness estimate</h3>
-    <div class="ready ${status[1]}"><b>${esc(status[0])}</b>${R.est !== null ? meter(R.est) : ''}<span class="small">${esc(status[2])}</span></div>
+    <div class="ready ${status[1]}"><b>${esc(status[0])}</b>${g ? `<div class="meter" role="img" aria-label="Likely range ${g.lo} to ${g.hi} percent"><i style="margin-left:${g.lo}%;width:${Math.max(2, g.hi - g.lo)}%"></i></div>` : ''}<span class="small">${esc(status[2] + cover)}</span></div>
     <table class="stack"><thead><tr><th>${R.groups.length > 1 ? 'Category on the real test' : 'Section'}</th><th class="num">Real-test questions</th><th class="num">You've answered</th><th class="num">Your accuracy</th></tr></thead><tbody>
     ${R.groups.map(g => `<tr><td>${esc(g.label)}</td><td class="num" data-l="Real-test questions">${g.w}</td><td class="num" data-l="You've answered">${g.answered} of ${g.rows.length}</td><td class="num" data-l="Your accuracy">${g.acc === null ? '–' : g.acc + '%'}</td></tr>`).join('')}</tbody></table>
-    <p class="tiny muted">How this works: your most recent answer to each practice question, weighted by how many questions each category has on the real test. ${E.noPass ? '' : `Testing programs don't publish a fixed percentage needed to pass, and the cut differs by state and test form. For one Praxis test, ETS's recommended cut was about 56% of raw points. This program uses ${TARGET}% as a safe target and ${CLOSE}% as close.`} It is an estimate, not a predicted official score.</p>
+    <p class="tiny muted">How this works: no estimate appears until you have answered at least ${READY_MIN} practice questions and taken one full-length timed exam. Then it blends your most recent answer to each practice question (weighted by how many questions each category has on the real test) with your latest full-length exam, and shows a likely range rather than one number, because a few dozen answers can't pin down a score exactly. ${E.noPass ? '' : `Testing programs don't publish a fixed percentage needed to pass, and the cut differs by state and test form. For one Praxis test, ETS's recommended cut was about 56% of raw points. This program uses ${TARGET}% as a cautious target and ${CLOSE}% as close, so a range at or above ${TARGET}% leaves a margin for a harder test form.`} It is an estimate, not a predicted official score.</p>
     <h3>Readiness checklist</h3><ul class="checks">${checks.map(([t, ok]) => `<li class="${ok ? 'ok' : ''}"><span aria-hidden="true">${ok ? '✓' : '○'}</span> ${esc(t)}<span class="sr">${ok ? ' (done)' : ' (not yet)'}</span></li>`).join('')}</ul>
     ${R.exams.length ? `<h3>My practice exams</h3><table class="stack"><thead><tr><th>Date</th><th>Length</th><th class="num">Score</th><th class="num">Time used</th></tr></thead><tbody>${R.exams.slice(0, 8).map(h => `<tr><td>${esc(fmtDate(h.date))}</td><td data-l="Length">${h.half ? 'Half' : 'Full'}</td><td class="num" data-l="Score">${h.score}/${h.total} (${pct(h.score, h.total)}%)</td><td class="num" data-l="Time used">${fmtMin(h.used / 60)}${h.timeUp ? ', ran out' : ''}</td></tr>`).join('')}</tbody></table>` : ''}
   </section>`;
@@ -3386,7 +3403,12 @@ Object.assign(A, {
 let DG = null;
 function newDiag(c){
   const groups = catGroups(c), total = groups.reduce((n, g) => n + g.w, 0), list = [];
-  groups.forEach((g, gi) => { const n = Math.max(2, Math.round(g.w / total * 20)); shuffle(g.idx).slice(0, n).forEach(qi => list.push({qi, g:gi})); });
+  /* About 36 questions, each category sampled in proportion to its weight on the real test (at least 3 each),
+     so every category gets a score of its own. Questions already used in the learner's last diagnostic go last,
+     so a retake is mostly new questions. */
+  const seen = new Set(((S.diag[c.id] || {}).qs) || []), N = 36;
+  groups.forEach((g, gi) => { const n = Math.min(g.idx.length, Math.max(3, Math.round(g.w / total * N)));
+    const pool = shuffle(g.idx); pool.sort((a, b) => seen.has(a) - seen.has(b)); pool.slice(0, n).forEach(qi => list.push({qi, g:gi})); });
   return {cid:c.id, list:shuffle(list).map(x => ({...x, order:shuffle(c.questions[x.qi].choices.map((_, k) => k))})), i:0, ans:[], done:false, groups};
 }
 CV.diagnostic = c => {
@@ -3395,8 +3417,8 @@ CV.diagnostic = c => {
   if (!DG || DG.cid !== c.id) {
     const prev = S.diag[c.id];
     return `${back}<div class="band reading"><h1 tabindex="-1">Diagnostic: where should you start?</h1>
-      <p>About 20 questions spread across every category of the real test, in proportion to how much each counts. It is untimed and you won't see answers until the end, so it measures what you already know.</p>
-      <p>You'll get a result for each category and a starting plan: which units to study first and which you can move through faster. Taking it before you study is normal, so don't worry about the score.</p>
+      <p>About 36 questions spread across every category of the real test, in proportion to how much each counts on the real exam, with at least 3 from each category. It is untimed and you won't see answers until the end, so it measures what you already know. It takes most people 30 to 45 minutes.</p>
+      <p>You'll get a score for each category and a study order, weakest category first, with the units to open for each. Taking it before you study is normal, so don't worry about the score.</p>
       ${prev ? `<p class="ok">You took the diagnostic on ${esc(fmtDate(prev.date))}. Taking it again shows how far you've come.</p>` : ''}
       <div class="row"><button class="btn" data-act="dgStart" data-c="${c.slug}">Start the diagnostic</button><a class="btn quiet" href="#course-${c.slug}">Not now</a></div></div>`;
   }
@@ -3407,13 +3429,14 @@ CV.diagnostic = c => {
     <div class="row" style="margin-top:14px"><button class="btn" data-act="dgNext" ${a === undefined ? 'disabled' : ''}>${DG.i + 1 === DG.list.length ? 'See my results' : 'Next'}</button><button class="btn ghost" data-act="dgSkip">I don't know this yet</button></div></div>`;
 };
 function diagResult(c, R){
-  const rows = R.cats.map(x => ({...x, p:x.t ? pct(x.r, x.t) : 0})).sort((a, b) => a.p - b.p);
+  const rows = R.cats.map(x => ({...x, p:x.t ? pct(x.r, x.t) : 0})).sort((a, b) => a.p - b.p || b.w - a.w);
   const units = l => unitsFor(c, l).map(u => `<a href="#lesson-${c.slug}-${firstLessonOfUnit(c, u)}">Unit ${u + 1}</a>`).join(', ');
-  return `<div class="band"><h1 tabindex="-1">Your diagnostic results</h1><div class="score">${R.r}/${R.t}</div><p class="muted">Taken ${esc(fmtDate(R.date))}. A short diagnostic is a starting point, not a prediction.</p>
-    <table class="stack"><thead><tr><th>Category</th><th class="num">Correct</th><th>Where to start</th></tr></thead><tbody>
-    ${rows.map(x => `<tr><td>${esc(x.label)}</td><td class="num" data-l="Correct">${x.r}/${x.t}</td><td data-l="Where to start">${x.p < 50 ? '<b>Study first.</b> ' : x.p < 75 ? 'Study, then practice. ' : 'Move faster; practice to confirm. '}${units(x.label)}</td></tr>`).join('')}</tbody></table>
-    <h2>Your starting plan</h2><ol>${rows.slice(0, 2).map(x => `<li>Start with <b>${esc(x.label)}</b>${units(x.label) ? ' (' + units(x.label) + ')' : ''}. Read the lessons, do every quick check, then practice 15 questions in this category.</li>`).join('')}
-    <li>Set your test date so the coach can spread the rest of the course over the days you have.</li><li>Do your daily review each day. The questions you missed here are already in it.</li></ol>
+  const level = p => p < 50 ? '<b>Study first.</b> Read the lessons closely.' : p < 75 ? 'Study, then practice.' : 'Move faster; practice to confirm.';
+  return `<div class="band"><h1 tabindex="-1">Your diagnostic results</h1><div class="score">${R.r}/${R.t}</div><p class="muted">Taken ${esc(fmtDate(R.date))}. With 3 to 10 questions per category, each category score is a rough signal, good for choosing where to start but not a prediction of your test score.</p>
+    <table class="stack"><thead><tr><th>Category</th><th class="num">Correct</th><th class="num">Score</th><th>What to do</th></tr></thead><tbody>
+    ${rows.map(x => `<tr><td>${esc(x.label)}</td><td class="num" data-l="Correct">${x.r}/${x.t}</td><td class="num" data-l="Score">${x.p}%</td><td data-l="What to do">${level(x.p)} ${units(x.label)}</td></tr>`).join('')}</tbody></table>
+    <h2>Your study order</h2><p class="muted small">Weakest category first. When two categories tie, the one with more questions on the real test comes first.</p><ol>${rows.map(x => `<li><b>${esc(x.label)}</b> (${x.p}%)${units(x.label) ? ': ' + units(x.label) : ''}. ${x.p < 75 ? 'Read the lessons, do every quick check and exercise, then practice 15 questions in this category.' : 'Skim the lessons, then practice 15 questions to confirm.'}</li>`).join('')}</ol>
+    <p>Then set your test date so the coach can spread the rest over the days you have, and do your daily review. The questions you missed here are already in it.</p>
     <div class="row"><a class="btn" href="#coach">Set my test date</a><a class="btn quiet" href="#review">Review what I missed</a><a class="btn ghost" href="#course-${c.slug}">Back to the course</a></div></div>`;
 }
 Object.assign(A, {
@@ -3421,10 +3444,10 @@ Object.assign(A, {
   dgPick(b){ DG.ans[DG.i] = +b.dataset.k; redraw(); },
   dgSkip(){ DG.ans[DG.i] = -1; A.dgNext(); },
   dgNext(){ if (DG.ans[DG.i] === undefined) return; DG.i++;
-    if (DG.i >= DG.list.length) { const c = byId(DG.cid), cats = DG.groups.map(g => ({label:g.label, r:0, t:0})); let r = 0;
+    if (DG.i >= DG.list.length) { const c = byId(DG.cid), cats = DG.groups.map(g => ({label:g.label, w:g.w, r:0, t:0})); let r = 0;
       DG.list.forEach((it, n) => { const ok = DG.ans[n] === c.questions[it.qi].answer; cats[it.g].t++; if (ok) { cats[it.g].r++; r++; } S.qLast[c.id + ':' + it.qi] = ok ? 1 : 0; if (!ok) srsGrade(`q|${c.id}|${it.qi}`, 0); });
       S.questionAttempts += DG.list.length; S.correctAnswers += r;
-      S.diag[c.id] = {date:new Date().toISOString(), r, t:DG.list.length, cats:cats.filter(x => x.t)}; DG.done = true; startCourse(c); log(`Diagnostic: ${c.title}, ${r}/${DG.list.length}`); save(); }
+      S.diag[c.id] = {date:new Date().toISOString(), r, t:DG.list.length, cats:cats.filter(x => x.t), qs:DG.list.map(it => it.qi)}; DG.done = true; startCourse(c); log(`Diagnostic: ${c.title}, ${r}/${DG.list.length}`); save(); }
     render(); }
 });
 
