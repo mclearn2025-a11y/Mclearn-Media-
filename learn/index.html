@@ -1115,6 +1115,23 @@ Data informs flexible small-group instruction—matching intervention directly t
   },
 
   {
+    id:"praxis5205",
+    division:"academic",
+    category:"Educator preparation",
+    title:"Praxis Teaching Reading: Elementary (5205)",
+    description:"Prepare for Praxis 5205: phonological awareness, phonics, fluency, vocabulary, comprehension, writing and data-based reading instruction.",
+    level:"Intermediate",
+    duration:16,
+    lessons:[
+      {
+        title:"Foundations of reading instruction",
+        content:`Praxis 5205 tests how well you can teach reading in the elementary grades: phonological and phonemic awareness, phonics, fluency, vocabulary, comprehension and writing, plus how to use assessment data to plan instruction.`,
+        objective:"Describe the components of evidence-based reading instruction tested on Praxis 5205."
+      }
+    ]
+  },
+
+  {
     id:"praxis_plt",
     division:"academic",
     category:"Educator preparation",
@@ -2246,8 +2263,10 @@ const APP_NAME = 'McLearn Media Learning Headquarters';
 const LESSON_MIN = 5;           // fallback minutes for a lesson with no text
 const Q_MIN = 1.5;              // estimated minutes credited per practice question
 const ID_MAP = {'praxis-5358':'praxis5358','praxis-5412':'praxis5412','praxis-5362':'praxis5362','praxis-5355':'praxis5355','act-prep':'act','sat-prep':'sat','entrepreneurship':'entrepreneurship','filmmaking':'filmmaking','music':'music','writing':'publishing','ai-productivity':'ai','leadership':'leadership'};
-const PUBLISHER = {praxis5358:'ETS',praxis5412:'ETS',praxis5362:'ETS',praxis5355:'ETS',praxis_plt:'ETS',praxis5752:'ETS',for890:'Pearson',act:'ACT, Inc.',sat:'College Board'};
+const PUBLISHER = {praxis5358:'ETS',praxis5412:'ETS',praxis5362:'ETS',praxis5355:'ETS',praxis_plt:'ETS',praxis5752:'ETS',praxis5205:'ETS',for890:'Pearson',act:'ACT, Inc.',sat:'College Board'};
 const EXTRA_DEFAULTS = {
+  praxis5205:{tags:['teaching','educator','reading'],refs:[['ETS Praxis Teaching Reading: Elementary (5205)','https://praxis.ets.org/test/5205.html'],['What Works Clearinghouse: Foundational reading skills practice guide','https://ies.ed.gov/ncee/wwc/PracticeGuide/21']],
+    projects:[{title:'Analyze a running record',prompt:'Take a running record of a student (or use one from the course). Calculate accuracy, group the errors by pattern, and write one need and one strategy with steps.'},{title:'Vocabulary routine',prompt:'Choose three Tier 2 words from a read-aloud. Write student-friendly definitions, two examples each and one activity where students use the words.'},{title:'Writing conference plan',prompt:'Read a student writing sample. Name one strength with a quote, the most important need, and the minilesson you would teach next.'}]},
   for890:{tags:['teaching','educator'],refs:[['Pearson Evaluation Systems: Foundations of Reading (find your state\'s testing site)','https://www.evaluationsystems.pearson.com/'],['What Works Clearinghouse: Foundational reading skills practice guide','https://ies.ed.gov/ncee/wwc/PracticeGuide/21']],
     projects:[{title:'Phonemic awareness routine',prompt:'Plan a 10-minute oral phonemic awareness routine for a small group: blending, segmenting and substituting sounds. List the exact words you would use.'},{title:'Decodable text check',prompt:'Choose a decodable text and list three sound-spelling patterns it practices. Note one word a student would have to guess, and how you would pre-teach it.'},{title:'Diagnose and plan',prompt:'Describe a reader who is accurate but slow. Name the likely need, the assessment you would use to confirm it, and a 3-week intervention plan.'}]},
   praxis_plt:{tags:['teaching','educator'],refs:[['ETS Praxis: Principles of Learning and Teaching','https://www.ets.org/praxis.html']],
@@ -2297,7 +2316,8 @@ const FULL = {
   leadership:{file:'courses/leadership.json', version:2, lessons:24, questions:72},
   for890:{file:'courses/for890.json', version:2, lessons:34, questions:483},
   praxis_plt:{file:'courses/praxis_plt.json', version:2, lessons:34, questions:474},
-  praxis5752:{file:'courses/praxis5752.json', version:2, lessons:34, questions:480}
+  praxis5752:{file:'courses/praxis5752.json', version:2, lessons:34, questions:480},
+  praxis5205:{file:'courses/praxis5205.json', version:2, lessons:34, questions:478}
 };
 const loading = {};
 function applyFull(c, d){
@@ -2345,7 +2365,7 @@ const DIV = {
   original:{name:'Original McLearn Media Learning', short:'McLearn Media originals', blurb:'Courses created and owned by McLearn Media: entrepreneurship, filmmaking, music, publishing, AI and leadership, built around real projects.'}
 };
 const PATHS = [
-  {id:'teacher-start', name:'Teacher Certification Starter', who:'Future teachers working toward their first license', steps:['praxis5752','praxis_plt','for890','praxis5355'], tags:['teaching']},
+  {id:'teacher-start', name:'Teacher Certification Starter', who:'Future teachers working toward their first license', steps:['praxis5752','praxis_plt','for890','praxis5205','praxis5355'], tags:['teaching']},
   {id:'educator', name:'Educator Advancement', who:'Teachers adding endorsements or moving into leadership', steps:['praxis5362','praxis5358','praxis5412','leadership'], tags:['teaching','leadership']},
   {id:'college', name:'College Bound', who:'Students preparing for entrance tests and college writing', steps:['sat','act','publishing','ai'], tags:['college']},
   {id:'creator', name:'Creator Entrepreneur', who:'Artists turning creative work into a business', steps:['entrepreneurship','music','filmmaking','ai'], tags:['business','music','film']},
@@ -2399,6 +2419,7 @@ const $ = s => document.querySelector(s);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 // Paragraphs split on blank lines; lines starting "- " become a bulleted list and "1. " a numbered list.
 const paras = t => String(t || '').split(/\n\s*\n/).map(block => {
+  if (/^\s*\|/.test(block)) return psgBody(block);
   let out = '', text = [], list = null, items = [];
   const flushText = () => { if (text.length) out += `<p>${esc(text.join(' '))}</p>`; text = []; };
   const flushList = () => { if (list) out += `<${list} class="lesson-list">${items.map(i => `<li>${esc(i)}</li>`).join('')}</${list}>`; list = null; items = []; };
@@ -2746,6 +2767,16 @@ const EXAMS = {
       ['Official PLT K-6 Study Companion (PDF)', 'https://www.ets.org/pdfs/praxis/5622.pdf', 'Free. The topic list, sample questions and a sample case history with scored responses. The 5623 and 5624 companions follow the same pattern (replace 5622 in the link).'],
       ['ETS score requirements by state', 'https://praxis.ets.org/scores', 'Look up the passing score your state requires for your grade band.']],
     note:'Selected response is about 75% of the score and the four constructed responses about 25%. Category question counts are approximate and come from summaries of the Study Companions.'},
+  praxis5205:{name:'Praxis Teaching Reading: Elementary (5205)', scale:'Scaled score from 100 to 200', pass:'Each state sets its own passing score. Look up yours on the ETS score requirements page.',
+    sections:[{name:'Selected response', count:90, minutes:110, cats:[
+      ['Phonological and Phonemic Awareness, Including Emergent Literacy', 14, ['Phonological and Phonemic Awareness and Emergent Literacy']],
+      ['Phonics and Decoding', 18, ['Phonics and Decoding']],
+      ['Vocabulary and Fluency', 21, ['Vocabulary and Fluency']],
+      ['Comprehension of Literary and Informational Text', 21, ['Comprehension of Literary and Informational Text']],
+      ['Written Expression', 16, ['Written Expression']]]}],
+    written:{name:'Constructed response: assessment and instructional decision making', minutes:40, slots:[['Foundational skills task', 'foundational'], ['Comprehension task', 'comprehension'], ['Writing task', 'writing']], weight:.25,
+      note:'Three tasks based on student data, about 13 minutes each. Score yourself with the McLearn 0-3 practice guide; it is not the ETS scale, so check the Study Companion for the official scoring guide. On the real test, the 90 selected-response questions and 3 constructed responses share one 150-minute session and you manage your own time; this practice gives 110 minutes for selected response and 40 for the written tasks.'},
+    note:'Selected response is about 75% of the score and the three constructed responses about 25%. Category question counts are approximate and come from summaries of the Study Companion.'},
   praxis5752:{name:'Praxis Core Academic Skills for Educators (Reading 5713, Writing 5723, Mathematics 5733)', scale:'Each test has its own scaled score from 100 to 200', pass:'Each state or program sets its own passing score for each of the three tests. Look up yours on the ETS score requirements page.',
     sections:[{name:'Reading (5713)', count:56, minutes:85, cats:[
       ['Key Ideas and Details', 20, ['Reading: Key Ideas and Details']],
@@ -4152,7 +4183,7 @@ document.addEventListener('submit', e => { if (e.target.dataset.form !== 'prof')
 
 /* ---------- Course counselor ---------- */
 const GOALS = [
-  {id:'teach', label:'Earn my first teaching license', courses:['praxis5752', 'praxis_plt', 'for890'], exam:true,
+  {id:'teach', label:'Earn my first teaching license', courses:['praxis5752', 'praxis_plt', 'for890', 'praxis5205'], exam:true,
     why:'Most states that use Praxis ask new teachers for a basic skills test (or an approved alternative, such as qualifying ACT or SAT scores), a content test for the subject and grade you will teach, and often a teaching-principles test. Elementary and reading licenses often add a reading test such as Foundations of Reading.'},
   {id:'gifted', label:'Add a gifted education endorsement', courses:['praxis5358'], exam:true, why:'Praxis 5358 is the test many Praxis states use for a gifted and talented endorsement. Some states require coursework or experience instead of, or as well as, a test.'},
   {id:'esol', label:'Teach English learners (ESOL or ESL)', courses:['praxis5362'], exam:true, why:'Praxis 5362 is used by many states for an ESOL or ESL endorsement or license.'},

@@ -5,8 +5,10 @@ const APP_NAME = 'McLearn Media Learning Headquarters';
 const LESSON_MIN = 5;           // fallback minutes for a lesson with no text
 const Q_MIN = 1.5;              // estimated minutes credited per practice question
 const ID_MAP = {'praxis-5358':'praxis5358','praxis-5412':'praxis5412','praxis-5362':'praxis5362','praxis-5355':'praxis5355','act-prep':'act','sat-prep':'sat','entrepreneurship':'entrepreneurship','filmmaking':'filmmaking','music':'music','writing':'publishing','ai-productivity':'ai','leadership':'leadership'};
-const PUBLISHER = {praxis5358:'ETS',praxis5412:'ETS',praxis5362:'ETS',praxis5355:'ETS',praxis_plt:'ETS',praxis5752:'ETS',for890:'Pearson',act:'ACT, Inc.',sat:'College Board'};
+const PUBLISHER = {praxis5358:'ETS',praxis5412:'ETS',praxis5362:'ETS',praxis5355:'ETS',praxis_plt:'ETS',praxis5752:'ETS',praxis5205:'ETS',for890:'Pearson',act:'ACT, Inc.',sat:'College Board'};
 const EXTRA_DEFAULTS = {
+  praxis5205:{tags:['teaching','educator','reading'],refs:[['ETS Praxis Teaching Reading: Elementary (5205)','https://praxis.ets.org/test/5205.html'],['What Works Clearinghouse: Foundational reading skills practice guide','https://ies.ed.gov/ncee/wwc/PracticeGuide/21']],
+    projects:[{title:'Analyze a running record',prompt:'Take a running record of a student (or use one from the course). Calculate accuracy, group the errors by pattern, and write one need and one strategy with steps.'},{title:'Vocabulary routine',prompt:'Choose three Tier 2 words from a read-aloud. Write student-friendly definitions, two examples each and one activity where students use the words.'},{title:'Writing conference plan',prompt:'Read a student writing sample. Name one strength with a quote, the most important need, and the minilesson you would teach next.'}]},
   for890:{tags:['teaching','educator'],refs:[['Pearson Evaluation Systems: Foundations of Reading (find your state\'s testing site)','https://www.evaluationsystems.pearson.com/'],['What Works Clearinghouse: Foundational reading skills practice guide','https://ies.ed.gov/ncee/wwc/PracticeGuide/21']],
     projects:[{title:'Phonemic awareness routine',prompt:'Plan a 10-minute oral phonemic awareness routine for a small group: blending, segmenting and substituting sounds. List the exact words you would use.'},{title:'Decodable text check',prompt:'Choose a decodable text and list three sound-spelling patterns it practices. Note one word a student would have to guess, and how you would pre-teach it.'},{title:'Diagnose and plan',prompt:'Describe a reader who is accurate but slow. Name the likely need, the assessment you would use to confirm it, and a 3-week intervention plan.'}]},
   praxis_plt:{tags:['teaching','educator'],refs:[['ETS Praxis: Principles of Learning and Teaching','https://www.ets.org/praxis.html']],
@@ -56,7 +58,8 @@ const FULL = {
   leadership:{file:'courses/leadership.json', version:2, lessons:24, questions:72},
   for890:{file:'courses/for890.json', version:2, lessons:34, questions:483},
   praxis_plt:{file:'courses/praxis_plt.json', version:2, lessons:34, questions:474},
-  praxis5752:{file:'courses/praxis5752.json', version:2, lessons:34, questions:480}
+  praxis5752:{file:'courses/praxis5752.json', version:2, lessons:34, questions:480},
+  praxis5205:{file:'courses/praxis5205.json', version:2, lessons:34, questions:478}
 };
 const loading = {};
 function applyFull(c, d){
@@ -104,7 +107,7 @@ const DIV = {
   original:{name:'Original McLearn Media Learning', short:'McLearn Media originals', blurb:'Courses created and owned by McLearn Media: entrepreneurship, filmmaking, music, publishing, AI and leadership, built around real projects.'}
 };
 const PATHS = [
-  {id:'teacher-start', name:'Teacher Certification Starter', who:'Future teachers working toward their first license', steps:['praxis5752','praxis_plt','for890','praxis5355'], tags:['teaching']},
+  {id:'teacher-start', name:'Teacher Certification Starter', who:'Future teachers working toward their first license', steps:['praxis5752','praxis_plt','for890','praxis5205','praxis5355'], tags:['teaching']},
   {id:'educator', name:'Educator Advancement', who:'Teachers adding endorsements or moving into leadership', steps:['praxis5362','praxis5358','praxis5412','leadership'], tags:['teaching','leadership']},
   {id:'college', name:'College Bound', who:'Students preparing for entrance tests and college writing', steps:['sat','act','publishing','ai'], tags:['college']},
   {id:'creator', name:'Creator Entrepreneur', who:'Artists turning creative work into a business', steps:['entrepreneurship','music','filmmaking','ai'], tags:['business','music','film']},
@@ -158,6 +161,7 @@ const $ = s => document.querySelector(s);
 const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 // Paragraphs split on blank lines; lines starting "- " become a bulleted list and "1. " a numbered list.
 const paras = t => String(t || '').split(/\n\s*\n/).map(block => {
+  if (/^\s*\|/.test(block)) return psgBody(block);
   let out = '', text = [], list = null, items = [];
   const flushText = () => { if (text.length) out += `<p>${esc(text.join(' '))}</p>`; text = []; };
   const flushList = () => { if (list) out += `<${list} class="lesson-list">${items.map(i => `<li>${esc(i)}</li>`).join('')}</${list}>`; list = null; items = []; };

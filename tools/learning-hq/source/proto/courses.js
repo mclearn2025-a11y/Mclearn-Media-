@@ -436,6 +436,23 @@ Data informs flexible small-group instruction—matching intervention directly t
   },
 
   {
+    id:"praxis5205",
+    division:"academic",
+    category:"Educator preparation",
+    title:"Praxis Teaching Reading: Elementary (5205)",
+    description:"Prepare for Praxis 5205: phonological awareness, phonics, fluency, vocabulary, comprehension, writing and data-based reading instruction.",
+    level:"Intermediate",
+    duration:16,
+    lessons:[
+      {
+        title:"Foundations of reading instruction",
+        content:`Praxis 5205 tests how well you can teach reading in the elementary grades: phonological and phonemic awareness, phonics, fluency, vocabulary, comprehension and writing, plus how to use assessment data to plan instruction.`,
+        objective:"Describe the components of evidence-based reading instruction tested on Praxis 5205."
+      }
+    ]
+  },
+
+  {
     id:"praxis_plt",
     division:"academic",
     category:"Educator preparation",

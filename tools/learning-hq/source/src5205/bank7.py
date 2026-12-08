@@ -1,0 +1,131 @@
+# Comprehension of literary and informational text (part 1), with passage sets for teaching decisions
+CAT = "Comprehension of Literary and Informational Text"
+
+PASSAGES = [
+{"id": "r5205-fox", "title": "A fable for a second-grade read-aloud", "cat": CAT, "text": """A fox saw a bunch of ripe grapes hanging high on a vine. "Those will make a fine lunch," he said. He jumped, but he could not reach them. He jumped again and again until his legs were tired.
+
+At last the fox turned away with his nose in the air. "Those grapes are probably sour anyway," he said. "I didn't want them.\"""",
+ "qs": [
+ ("A teacher asks, 'Why did the fox say the grapes were sour?' This question requires students to", ["Recall a stated detail", "Make an inference about the character's motive", "Define a vocabulary word", "Identify the setting"], 1, "The text doesn't say why; students infer he is covering his disappointment."),
+ ("Which question best helps second graders identify the theme?", ["What color were the grapes?", "What lesson can we learn from the fox?", "How many times did the fox jump?", "Where did the grapes hang?"], 1, "Theme is the lesson or message, inferred from the story."),
+ ("A student says, 'The fox really didn't want the grapes.' The best teacher response is to", ["Accept the answer", "Ask the student to look at what the fox did first and whether his actions match his words", "Move on to the next student", "Tell the student the answer is wrong without explanation"], 1, "Prompting students to compare actions with words teaches inference from text evidence."),
+ ("The fable's structure is best described as", ["Problem, attempts and resolution, followed by a moral implied by the ending", "Compare and contrast", "Chronological steps in a process", "Cause and effect in a scientific system"], 0, "Narrative structure: a character's problem, attempts and an outcome."),
+ ]},
+{"id": "r5205-bees", "title": "An informational passage for grade 4", "cat": CAT, "text": """# Why Honeybees Dance
+
+When a honeybee finds a good patch of flowers, she flies back to the hive to tell the other bees. She can't talk, so she dances. If the flowers are close to the hive, she performs a round dance, circling first one way and then the other.
+
+If the flowers are far away, she performs a waggle dance. She runs in a straight line while shaking her body, then circles back and repeats. The direction of the straight run shows the direction of the flowers compared with the sun. The longer she waggles, the farther away the flowers are.
+
+Scientists learned about these dances through the work of Karl von Frisch, who won a Nobel Prize in 1973 for his research on bee communication.""",
+ "qs": [
+ ("The second paragraph is organized mainly by", ["Chronological order of events in history", "Explaining how a behavior communicates information", "Comparing honeybees with wasps", "Stating a problem and solutions"], 1, "It explains how parts of the waggle dance convey direction and distance."),
+ ("Which graphic organizer would best support students in comparing the round dance and the waggle dance?", ["A timeline", "A Venn diagram or two-column chart", "A story map", "A flow chart of the water cycle"], 1, "Comparing two things fits a Venn diagram or T-chart."),
+ ("Which text feature in the passage helps readers predict the topic?", ["The heading", "A glossary", "An index", "A caption"], 0, "The heading 'Why Honeybees Dance' signals the topic."),
+ ("A question that requires students to integrate information across the passage is", ["What does a bee do in a round dance?", "How would a bee tell other bees about flowers that are far away in the direction of the sun?", "Who won a Nobel Prize?", "In what year was the prize awarded?"], 1, "It requires combining details about the waggle run, its direction and its length."),
+ ]},
+{"id": "r5205-poem", "title": "A short poem for grade 3", "cat": CAT, "text": """The wind is a wild horse
+galloping over the hill,
+tossing its gray mane of clouds,
+never standing still.""",
+ "qs": [
+ ("The poem is built on which kind of figurative language?", ["Metaphor", "Onomatopoeia", "Alliteration only", "Hyperbole"], 0, "It says the wind is a wild horse, a direct comparison without like or as."),
+ ("Which question would best help students analyze the poet's word choice?", ["How many lines does the poem have?", "Why might the poet describe clouds as a 'gray mane'?", "What is the title?", "What rhymes with 'hill'?"], 1, "It asks students to think about how specific words create an image."),
+ ("Which words in the poem rhyme?", ["Hill and still", "Wind and wild", "Horse and clouds", "Mane and never"], 0, "Hill and still are the end rhymes of lines 2 and 4."),
+ ("The best way to build third graders' understanding of the metaphor is to", ["Have students list how wind and a wild horse are alike", "Have students count syllables", "Ask students to memorize the poem silently", "Skip the poem"], 0, "Listing shared qualities makes the comparison explicit."),
+ ]},
+{"id": "r5205-recycle", "title": "An argument written for grade 5", "cat": CAT, "text": """Our school should start a composting program in the cafeteria. Every day, students throw away bags of fruit peels and leftover vegetables. In landfills, this food waste produces methane, a gas that traps heat in the atmosphere.
+
+Composting turns food scraps into rich soil. Our school garden could use that soil instead of buying fertilizer. Some people worry that compost bins will smell, but bins with lids that are emptied twice a week do not attract pests or create odors.
+
+Starting a composting program would reduce waste, save money and teach us to care for the environment.""",
+ "qs": [
+ ("The author's main claim is that", ["Methane traps heat", "The school should start a composting program in the cafeteria", "The school garden needs soil", "Compost bins smell"], 1, "The first sentence states the claim, restated at the end."),
+ ("Which sentence addresses a counterargument?", ["'Composting turns food scraps into rich soil.'", "'Some people worry that compost bins will smell, but bins with lids that are emptied twice a week do not attract pests or create odors.'", "'Every day, students throw away bags of fruit peels.'", "'Our school should start a composting program.'"], 1, "It names an objection and responds to it."),
+ ("A teacher wants students to evaluate the argument. The best question is", ["What is the first word?", "Which reason is best supported with evidence, and what evidence would make the argument stronger?", "How many paragraphs are there?", "What does compost look like?"], 1, "Evaluating evidence and reasoning is a higher-level task."),
+ ("This passage would be a good mentor text for teaching students to", ["Write a narrative with dialogue", "Write an opinion piece with reasons and a response to an objection", "Write a poem", "Write a how-to procedure"], 1, "It models claim, reasons and counterargument."),
+ ]},
+]
+
+Q = [
+("The simple view of reading states that reading comprehension is the product of",
+ ["Decoding and language comprehension", "Fluency and spelling", "Phonics and handwriting", "Vocabulary and speed"], 0, "Gough and Tunmer (1986): RC = D × LC."),
+("Under the simple view of reading, a student with strong decoding but poor language comprehension will",
+ ["Still have poor reading comprehension", "Comprehend well", "Have no reading problems", "Only struggle with spelling"], 0, "Because the formula multiplies the two, weakness in either limits comprehension."),
+("Which strands make up the language comprehension part of Scarborough's reading rope?",
+ ["Background knowledge, vocabulary, language structures, verbal reasoning and literacy knowledge", "Phonological awareness, decoding and sight recognition", "Handwriting and spelling", "Rate and accuracy"], 0, "Word recognition strands are phonological awareness, decoding and sight recognition."),
+("Background knowledge supports comprehension because",
+ ["Readers use what they know to fill gaps and make inferences", "It replaces decoding", "It is only needed for fiction", "It makes texts shorter"], 0, "Knowledge lets readers connect and infer."),
+("The 'baseball study' (Recht and Leslie, 1988) found that",
+ ["Students' knowledge of baseball affected comprehension more than their general reading ability", "Strong readers always understand everything", "Baseball builds fluency", "Knowledge doesn't matter"], 0, "Weak readers with high knowledge outperformed strong readers with low knowledge."),
+("Schema theory holds that",
+ ["Readers organize knowledge into mental frameworks that help them understand new information", "Readers memorize texts", "Reading is visual only", "Knowledge doesn't affect reading"], 0, "Activating schema supports comprehension."),
+("Kintsch's construction-integration model distinguishes between the textbase and",
+ ["The situation model, which integrates the text with the reader's knowledge", "The phoneme level", "The spelling level", "The handwriting level"], 0, "A situation model is a deeper understanding than the literal textbase."),
+("Which is a literal comprehension question about 'Goldilocks and the Three Bears'?",
+ ["Whose porridge was too hot?", "Why do you think Goldilocks went into the house?", "What would you have done?", "What lesson does the story teach?"], 0, "The answer is stated directly in the story."),
+("Which question requires evaluative (critical) comprehension?",
+ ["Was it right for Goldilocks to go into the bears' house? Why?", "What did Goldilocks eat?", "How many bears were there?", "Whose bed was just right?"], 0, "Evaluating requires judgment supported by reasons."),
+("Question-Answer Relationships (QAR) teaches students that 'Right There' questions",
+ ["Have answers stated directly in one place in the text", "Require background knowledge only", "Have no answer", "Require combining text and knowledge"], 0, "QAR categories: Right There, Think and Search, Author and Me, On My Own."),
+("A 'Think and Search' question in QAR requires",
+ ["Combining information from different parts of the text", "Only personal experience", "A single stated sentence", "No reading"], 0, "The answer is in the text but spread across places."),
+("An 'Author and Me' question requires",
+ ["Combining text information with the reader's own knowledge to infer", "Copying a sentence", "Skipping the text", "Defining a word"], 0, "It's an inference question."),
+("Reciprocal teaching (Palincsar and Brown) uses which four strategies?",
+ ["Predicting, questioning, clarifying and summarizing", "Decoding, spelling, writing and reading", "Skimming, scanning, copying and reviewing", "Phonics, fluency, vocabulary and grammar"], 0, "Students take turns leading discussion with these strategies."),
+("In reciprocal teaching, responsibility for leading the discussion",
+ ["Gradually shifts from the teacher to students", "Stays with the teacher", "Is given to the strongest reader only", "Is not used"], 0, "Gradual release is central to the approach."),
+("Comprehension monitoring means",
+ ["Noticing when understanding breaks down and using fix-up strategies", "Timing reading speed", "Counting words", "Copying text"], 0, "Good readers monitor and repair understanding."),
+("Which is a fix-up strategy when meaning breaks down?",
+ ["Rereading the confusing part", "Skipping the rest of the text", "Reading faster", "Closing the book"], 0, "Rereading, reading ahead and asking questions are fix-up strategies."),
+("A think-aloud is a teaching technique in which the teacher",
+ ["Verbalizes the thinking a skilled reader uses while reading", "Reads silently", "Assigns questions", "Gives a test"], 0, "Think-alouds make invisible strategies visible."),
+("The WWC practice guide on improving reading comprehension in K-3 recommends teaching students",
+ ["To use comprehension strategies, identify text structure and engage in discussion of text", "Only phonics", "To read silently with no discussion", "To guess from pictures"], 0, "Recommendations include strategies, text structure, discussion, purposeful text selection and motivation."),
+("Summarizing a text requires students to",
+ ["Identify the most important ideas and state them briefly in their own words", "Retell every detail", "Copy the first sentence", "Give their opinion"], 0, "Summaries are concise and focus on main ideas."),
+("A retell differs from a summary because a retell",
+ ["Includes more details in sequence, often for narrative text", "Is shorter", "Includes only the main idea", "Uses no details"], 0, "Retells are detailed; summaries are condensed."),
+("Story grammar elements include",
+ ["Characters, setting, problem, events and resolution", "Headings and captions", "Cause and effect only", "Glossary and index"], 0, "Narrative structure is described by story grammar."),
+("A story map helps students",
+ ["Identify and organize narrative elements", "Spell words", "Read faster", "Learn letter names"], 0, "It visualizes story structure."),
+("Which informational text structure uses signal words such as 'because,' 'as a result' and 'therefore'?",
+ ["Cause and effect", "Sequence", "Description", "Compare and contrast"], 0, "These words signal causes and effects."),
+("Which signal words indicate compare and contrast structure?",
+ ["Similarly, however, unlike, both", "First, next, finally", "For example, such as", "Because, so"], 0, "These words show similarities and differences."),
+("Which signal words indicate sequence or chronological structure?",
+ ["First, then, next, finally", "However, although", "As a result", "In contrast"], 0, "Sequence words show order."),
+("A text that describes a problem with pollution and then explains ways to solve it uses which structure?",
+ ["Problem and solution", "Description", "Chronological", "Compare and contrast"], 0, "The organization moves from problem to solutions."),
+("Teaching text structure improves comprehension of informational text because",
+ ["Students can anticipate how ideas are organized and connected", "It replaces reading", "It shortens texts", "It teaches phonics"], 0, "Research shows structure instruction improves recall and comprehension."),
+("Which text feature helps readers find the page where a topic is discussed?",
+ ["Index", "Caption", "Bold print", "Heading"], 0, "The index lists topics with page numbers."),
+("A caption",
+ ["Explains a photograph or illustration", "Lists chapters", "Defines words", "Shows page numbers"], 0, "Captions describe images."),
+("A sidebar in an informational text",
+ ["Gives related extra information set apart from the main text", "Is the main idea", "Is the title", "Is a glossary"], 0, "Sidebars add supplementary details."),
+("Theme in a literary text is",
+ ["The central message or lesson about life", "The setting", "The plot sequence", "The main character"], 0, "Themes are usually inferred, not stated."),
+("Which is stated as a theme rather than a topic?",
+ ["True friends help each other in hard times.", "Friendship", "Dogs", "School"], 0, "A theme is a complete statement of a message."),
+("Point of view in narrative text refers to",
+ ["Who tells the story and how much the narrator knows", "The setting", "The theme", "The main idea"], 0, "First person, third person limited and omniscient are common points of view."),
+("A story told by a narrator who uses 'I' and is a character is told in",
+ ["First-person point of view", "Third-person omniscient", "Second person", "Third-person objective"], 0, "First person uses 'I.'"),
+("A narrator who knows the thoughts and feelings of all characters uses",
+ ["Third-person omniscient point of view", "First person", "Third-person limited", "Second person"], 0, "Omniscient means all-knowing."),
+("Which genre features talking animals and a moral?",
+ ["Fable", "Biography", "Myth", "Realistic fiction"], 0, "Fables are short stories with a moral."),
+("Myths typically",
+ ["Explain natural phenomena or beliefs through stories of gods or heroes", "Describe real people's lives", "Give scientific instructions", "Are always funny"], 0, "Myths explain the world through traditional stories."),
+("Which is an example of a biography?",
+ ["A book about Harriet Tubman's life written by another person", "A story by Harriet Tubman about herself", "A fairy tale", "A poem"], 0, "A biography is written by someone else; an autobiography by the subject."),
+("Realistic fiction differs from fantasy because realistic fiction",
+ ["Could happen in real life", "Has magic", "Is always true", "Has talking animals"], 0, "Realistic fiction is invented but plausible."),
+("Personification gives",
+ ["Human qualities to nonhuman things", "Exaggeration for effect", "Comparisons using like or as", "Repetition of initial sounds"], 0, "'The sun smiled down' is personification."),
+]
