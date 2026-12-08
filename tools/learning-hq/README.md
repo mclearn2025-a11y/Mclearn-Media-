@@ -1,6 +1,6 @@
 # McLearn Media Learning Headquarters
 
-A free, offline-capable learning app from McLearn Media. It has complete exam-prep and original courses, timed practice exams in the real test format, readiness estimates, study plans, a portfolio and progress tracking. Everything runs in the browser, and progress is saved on the learner's device. It has no server, no accounts and no paid services.
+A free, offline-capable learning app from McLearn Media. It has complete exam-prep and original courses, timed practice exams in the real test format, readiness estimates, study plans, a portfolio and progress tracking. Everything runs in the browser, and progress is saved on the learner's device. Optional free accounts (cloud sync, study groups, classes, shareable certificates, public portfolios) and an optional cloud tutor run on Cloudflare's free tier. Nothing needs a paid service.
 
 Exam programs are independent study materials. They are not affiliated with or endorsed by ETS, Pearson, ACT or College Board, and practice results are not official scores.
 
@@ -18,6 +18,13 @@ Exam programs are independent study materials. They are not affiliated with or e
 | `source/professor.js` | Virtual professor (answers from the course's own lessons, offline) and the course counselor. Counselor goals, states and official links are lists at the top, easy to edit. |
 | `source/info.js` | Test-day toolkit, Request a class, Terms of Use and Privacy notice. Put the address for class requests in `REQUEST_EMAIL` at the top. Legal text is plain text here. |
 | `source/science.js` | Learning-science tools: lesson preview, explain it back, error log, confidence check, interleaved sets, unit quizzes, printable study guide and completion record. |
+| `source/tutor.js` | AI tutor: chat on any course or lesson, "Explain my mistake" in practice, quiz me, and the voice quiz (reads questions aloud, answers by voice). Uses the browser's built-in AI when available, the free cloud tutor if the learner turns it on, and otherwise answers offline from the course. |
+| `source/media.js` | Video and audio for every lesson, the 2-minute audio summary, and the Video studio (`#studio`) with a ready-to-record script for every lesson. Video links live in `learn/media.json` (edit on GitHub, no rebuild). |
+| `source/cloud.js` | Optional free accounts and cloud sync. |
+| `source/social.js` | Streaks, daily goal, badges (`BADGES` list), study groups, and classes (teachers assign lessons and see progress). |
+| `source/cert.js` | Shareable certificates (`#cert/<id>`, Add to LinkedIn) and the public portfolio (`#p/<username>`). |
+| `source/guide.js` | First-time tour (`TOUR` text) and the "Next step" bar on every screen. |
+| `functions/api/[[path]].js` (repository root) | The free cloud API: accounts, sync, groups, classes, certificates, portfolios and the cloud tutor (capped at 200 questions a day to stay inside the free allowance). Database: Cloudflare D1 `mclearn_learn`, set in `wrangler.toml`. |
 | `source/exam.js` | Real exam formats: question counts, time limits, sections, scoring and passing notes. Update this when a testing company changes its format. |
 | `tests/` | Headless browser checks used before each release. |
 
@@ -32,3 +39,11 @@ Exam programs are independent study materials. They are not affiliated with or e
 Changing a course's `version` number in the `FULL` list resets learners' saved progress for that course only. Do this only for a major rewrite.
 
 Long term, the Instructor Studio (Phase 3) will provide a screen for all of this.
+
+## Adding lesson videos
+
+Open the app at `#studio`, choose a course, and use each lesson's script to record. Upload to YouTube, paste the link next to the lesson, press **Copy media file**, and paste it into `learn/media.json` on GitHub. Videos appear within a minute; no rebuild. Optional per-lesson fields: `captions` (true when YouTube captions are edited), `mp4` + `vtt` (self-hosted video with WebVTT captions), `transcript`.
+
+## Cloud features (free tier)
+
+Accounts, sync, groups, classes, certificates and portfolios are served by Cloudflare Pages Functions with a D1 database, configured in `wrangler.toml` at the repository root. The tables are created automatically on first use. If the cloud part ever fails to deploy, the workflow publishes the static app anyway, and the app keeps working offline without accounts. The cloud tutor uses Workers AI (Gemma) and is capped in code at 200 questions a day for the whole site and 25 per visitor, which stays inside Cloudflare's free daily allowance.

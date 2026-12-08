@@ -547,6 +547,7 @@ V.preferences = () => `<h1 tabindex="-1">Settings and backup</h1>
 const NAV = [['home','Home'],['explore','Explore'],['academic','Academic & exam prep'],['original','McLearn originals'],['learning','My learning'],['practice','Practice lab'],['pathway','My pathway'],['portfolio','My portfolio'],['preferences','Settings']];
 const TABS = ['home','explore','coach','practice','portfolio'];
 const CV = {};   // course tools reached as #<name>-<course slug>, such as #cards-praxis5358
+const PV = {};   // screens with a parameter, reached as #<name>/<value>, such as #group/abc or #cert/123
 const courseRoute = h => { const m = h.match(/^course-(.+)$/) || h.match(/^lesson-(.+)-\d+$/) || h.match(/^practice-(.+)$/); if (m) return m[1]; const t = h.match(/^([a-z]+)-(.+)$/); return t && CV[t[1]] ? t[2] : null; };
 function render(){
   const h = decodeURIComponent(location.hash.slice(1)) || 'home';
@@ -562,7 +563,8 @@ function render(){
   else if ((m = h.match(/^course-(.+)$/)) && bySlug(m[1])) { const c = bySlug(m[1]); html = V.course(c); nav = c.division; title = c.title; }
   else if ((m = h.match(/^lesson-(.+)-(\d+)$/)) && bySlug(m[1]) && bySlug(m[1]).lessons[+m[2]]) { const c = bySlug(m[1]); startCourse(c); html = V.lesson(c, +m[2]); nav = c.division; title = c.title; }
   else if ((m = h.match(/^practice-(.+)$/)) && (m[1] === 'mixed' || bySlug(m[1]))) { html = V.practice(m[1]); nav = 'practice'; }
-  else if ((m = h.match(/^([a-z]+)-(.+)$/)) && CV[m[1]] && bySlug(m[2])) { const c = bySlug(m[2]); html = CV[m[1]](c); nav = m[1] === 'professor' ? 'professor' : 'coach'; title = c.title; }
+  else if ((m = h.match(/^([a-z]+)-(.+)$/)) && CV[m[1]] && bySlug(m[2])) { const c = bySlug(m[2]); html = CV[m[1]](c); nav = m[1] === 'professor' ? 'professor' : ['tutor','voicequiz'].includes(m[1]) ? 'tutor' : 'coach'; title = c.title; }
+  else if ((m = h.match(/^([a-z]+)\/(.+)$/)) && PV[m[1]]) { html = PV[m[1]](m[2]); nav = ({group:'groups', join:'groups', cert:'achievements', p:'portfolio'})[m[1]] || 'home'; }
   else { html = V.home(); nav = 'home'; }
   const main = $('#main'); main.innerHTML = html;
   document.querySelectorAll('.nav a,.tabs a').forEach(a => a.getAttribute('href') === '#' + nav ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
@@ -703,7 +705,7 @@ document.addEventListener('keydown', e => {
 /*DEVICE*/
 
 /* ===================== Boot ===================== */
-const NAVG = [['Learning center', ['home','explore','counselor','academic','original','professor']], ['Study', ['coach','review','practice','insights','testday']], ['My learning', ['learning','pathway','portfolio']], ['Help and info', ['help','request','terms','privacy','preferences']]];
+const NAVG = [['Learning center', ['home','explore','counselor','academic','original','tutor','professor']], ['Study', ['coach','review','practice','insights','testday']], ['My learning', ['learning','achievements','pathway','portfolio','groups']], ['Help and info', ['help','account','request','studio','terms','privacy','preferences']]];
 const navLabel = k => (NAV.find(n => n[0] === k) || [k, k])[1];
 $('#nav').innerHTML = NAVG.map(([h, ks]) => `<div class="navh">${h}</div><div class="nav">${ks.filter(k => NAV.some(n => n[0] === k)).map(k => `<a href="#${k}">${ico(k === 'preferences' ? 'settings' : I[k] ? k : ['terms','privacy'].includes(k) ? 'legal' : 'home')}${navLabel(k)}</a>`).join('')}</div>`).join('');
 $('#tabs').innerHTML = TABS.map(k => `<a href="#${k}">${ico(k)}${({home:'Home',explore:'Explore',coach:'Today',practice:'Practice',pathway:'Pathway',portfolio:'Portfolio'})[k]}</a>`).join('');

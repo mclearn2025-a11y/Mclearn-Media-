@@ -1,0 +1,234 @@
+/* McLearn Learning HQ cloud API (Cloudflare Pages Functions, free tier).
+   Bindings (see wrangler.toml at the repository root):
+     DB  D1 database "mclearn_learn"  accounts, sync, groups, classes, certificates, portfolios
+     AI  Workers AI (optional)        the cloud tutor, capped well inside the free daily allowance
+   The app works fully offline without any of this; every route answers 503 when its binding is missing. */
+
+const TUTOR_MODEL = '@cf/google/gemma-4-26b-a4b-it';
+const TUTOR_DAILY_TOTAL = 200;   // whole site per day (about 7,000 of the 10,000 free neurons at most)
+const TUTOR_DAILY_PER_IP = 25;   // per visitor per day
+const MAX_SYNC_BYTES = 1500000;
+const SESSION_DAYS = 60;
+
+const SCHEMA = [
+  `CREATE TABLE IF NOT EXISTS users (id TEXT PRIMARY KEY, handle TEXT UNIQUE NOT NULL, name TEXT NOT NULL, pw TEXT NOT NULL, role TEXT NOT NULL DEFAULT 'learner', created INTEGER NOT NULL, data TEXT, data_at INTEGER DEFAULT 0, summary TEXT, portfolio TEXT, portfolio_on INTEGER DEFAULT 0)`,
+  `CREATE TABLE IF NOT EXISTS sessions (token TEXT PRIMARY KEY, user_id TEXT NOT NULL, expires INTEGER NOT NULL)`,
+  `CREATE TABLE IF NOT EXISTS groups (id TEXT PRIMARY KEY, code TEXT UNIQUE NOT NULL, name TEXT NOT NULL, kind TEXT NOT NULL, owner TEXT NOT NULL, created INTEGER NOT NULL)`,
+  `CREATE TABLE IF NOT EXISTS members (group_id TEXT NOT NULL, user_id TEXT NOT NULL, role TEXT NOT NULL, joined INTEGER NOT NULL, PRIMARY KEY (group_id, user_id))`,
+  `CREATE TABLE IF NOT EXISTS assignments (id TEXT PRIMARY KEY, group_id TEXT NOT NULL, course TEXT NOT NULL, kind TEXT NOT NULL, target INTEGER, title TEXT NOT NULL, due TEXT, created INTEGER NOT NULL)`,
+  `CREATE TABLE IF NOT EXISTS posts (id TEXT PRIMARY KEY, group_id TEXT NOT NULL, user_id TEXT NOT NULL, text TEXT NOT NULL, created INTEGER NOT NULL)`,
+  `CREATE TABLE IF NOT EXISTS certs (id TEXT PRIMARY KEY, user_id TEXT NOT NULL, course TEXT NOT NULL, title TEXT NOT NULL, name TEXT NOT NULL, issued TEXT NOT NULL, lessons INTEGER, hours REAL, UNIQUE (user_id, course))`,
+  `CREATE TABLE IF NOT EXISTS usage (day TEXT NOT NULL, k TEXT NOT NULL, n INTEGER NOT NULL, PRIMARY KEY (day, k))`,
+  `CREATE INDEX IF NOT EXISTS members_user ON members (user_id)`,
+  `CREATE INDEX IF NOT EXISTS posts_group ON posts (group_id, created)`,
+  `CREATE INDEX IF NOT EXISTS assign_group ON assignments (group_id)`
+];
+let ready = false;
+async function init(DB){ if (ready) return; await DB.batch(SCHEMA.map(s => DB.prepare(s))); ready = true; }
+
+const J = (o, s = 200) => new Response(JSON.stringify(o), {status:s, headers:{'content-type':'application/json; charset=utf-8', 'cache-control':'no-store'}});
+const err = (s, m) => J({error:m}, s);
+const now = () => Date.now();
+const today = () => new Date().toISOString().slice(0, 10);
+const rid = (n = 16) => [...crypto.getRandomValues(new Uint8Array(n))].map(b => b.toString(16).padStart(2, '0')).join('');
+const CODE_CHARS = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
+const code = () => [...crypto.getRandomValues(new Uint8Array(6))].map(b => CODE_CHARS[b % CODE_CHARS.length]).join('');
+const hex = buf => [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('');
+const sha = async t => hex(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)));
+const clean = (v, n) => String(v ?? '').replace(/[\u0000-\u001f\u007f]/g, ' ').trim().slice(0, n);
+
+async function hashPw(pw, salt){
+  salt = salt || rid(16);
+  const key = await crypto.subtle.importKey('raw', new TextEncoder().encode(pw), 'PBKDF2', false, ['deriveBits']);
+  const bits = await crypto.subtle.deriveBits({name:'PBKDF2', hash:'SHA-256', salt:new TextEncoder().encode(salt), iterations:100000}, key, 256);
+  return `pbkdf2$${salt}$${hex(bits)}`;
+}
+async function checkPw(pw, stored){ const [, salt] = String(stored).split('$'); const h = await hashPw(pw, salt);
+  if (h.length !== stored.length) return false; let d = 0; for (let i = 0; i < h.length; i++) d |= h.charCodeAt(i) ^ stored.charCodeAt(i); return d === 0; }
+
+async function bump(DB, k, limit){
+  const day = today();
+  const row = await DB.prepare('INSERT INTO usage (day, k, n) VALUES (?, ?, 1) ON CONFLICT (day, k) DO UPDATE SET n = n + 1 RETURNING n').bind(day, k).first();
+  return row.n <= limit;
+}
+async function newSession(DB, uid){
+  const t = rid(32); await DB.prepare('INSERT INTO sessions (token, user_id, expires) VALUES (?, ?, ?)').bind(await sha(t), uid, now() + SESSION_DAYS * 864e5).run(); return t;
+}
+async function auth(req, DB){
+  const h = req.headers.get('authorization') || '', t = h.startsWith('Bearer ') ? h.slice(7) : ''; if (!t) return null;
+  return DB.prepare('SELECT u.id, u.handle, u.name, u.role, u.data_at, u.portfolio_on FROM sessions s JOIN users u ON u.id = s.user_id WHERE s.token = ? AND s.expires > ?').bind(await sha(t), now()).first();
+}
+const pub = u => ({id:u.id, handle:u.handle, name:u.name, role:u.role, dataAt:u.data_at || 0, portfolioOn:!!u.portfolio_on});
+const body = async req => { try { const t = await req.text(); if (t.length > MAX_SYNC_BYTES + 10000) return null; return JSON.parse(t || '{}'); } catch (e) { return null; } };
+const parse = t => { try { return JSON.parse(t || 'null'); } catch (e) { return null; } };
+
+async function groupFor(DB, gid, uid){
+  const g = await DB.prepare('SELECT g.*, m.role AS myrole FROM groups g JOIN members m ON m.group_id = g.id AND m.user_id = ? WHERE g.id = ?').bind(uid, gid).first();
+  return g;
+}
+
+/* ---------- Tutor ---------- */
+const TUTOR_SYSTEM = `You are the McLearn tutor inside McLearn Media Learning Headquarters, a free study app.
+Teach like a patient, encouraging expert teacher. Use plain language, short paragraphs and, when useful, a small example.
+Ground every answer in the COURSE PASSAGES provided. If the passages do not cover the question, say so briefly, then give a careful general explanation and tell the learner to confirm it with official sources.
+Never invent facts about tests, passing scores, laws or requirements. Never claim to be affiliated with ETS, Pearson, ACT or College Board.
+When explaining a wrong answer, name the misconception kindly, explain why the right answer is right, and end with one quick self-check question.
+Keep answers under 220 words unless the learner asks for more.`;
+
+async function tutor(req, env){
+  if (!env.AI) return err(503, 'The cloud tutor is not switched on.');
+  const b = await body(req); if (!b) return err(400, 'Bad request.');
+  const ip = req.headers.get('cf-connecting-ip') || 'anon';
+  if (env.DB) { await init(env.DB);
+    if (!await bump(env.DB, 'tutor-ip-' + await sha(ip).then(x => x.slice(0, 16)), TUTOR_DAILY_PER_IP)) return err(429, 'You have used today\'s cloud tutor questions. The offline tutor still works, and the cloud tutor resets at midnight UTC.');
+    if (!await bump(env.DB, 'tutor-all', TUTOR_DAILY_TOTAL)) return err(429, 'The free cloud tutor has reached today\'s limit for the whole site. The offline tutor still works, and it resets at midnight UTC.');
+  }
+  const ctx = clean(b.context, 6000), hist = Array.isArray(b.messages) ? b.messages.slice(-6) : [];
+  const messages = [{role:'system', content:TUTOR_SYSTEM + (b.course ? `\nCourse: ${clean(b.course, 120)}` : '') + (ctx ? `\n\nCOURSE PASSAGES:\n${ctx}` : '')}]
+    .concat(hist.map(m => ({role:m.role === 'assistant' ? 'assistant' : 'user', content:clean(m.content, 1500)})).filter(m => m.content));
+  if (messages.length < 2) return err(400, 'Ask a question first.');
+  try {
+    const r = await env.AI.run(TUTOR_MODEL, {messages, max_tokens:700, temperature:0.4});
+    const text = (r && (r.response || (r.choices && r.choices[0] && r.choices[0].message && r.choices[0].message.content))) || '';
+    if (!text) return err(502, 'The cloud tutor did not answer. Try again, or use the offline tutor.');
+    return J({answer:String(text).trim(), model:'Gemma (Cloudflare Workers AI)'});
+  } catch (e) { return err(502, 'The cloud tutor is busy right now. The offline tutor still works.'); }
+}
+
+/* ---------- Router ---------- */
+export async function onRequest(ctx){
+  const {request:req, env, params} = ctx, M = req.method, path = '/' + [].concat(params.path || []).join('/');
+  try {
+    if (path === '/status') return J({cloud:!!env.DB, tutor:!!env.AI, tutorModel:env.AI ? 'Gemma' : null});
+    if (path === '/tutor' && M === 'POST') return tutor(req, env);
+    const DB = env.DB; if (!DB) return err(503, 'Cloud accounts are not switched on yet.');
+    await init(DB);
+
+    /* Public pages: certificate check and published portfolios */
+    let m;
+    if ((m = path.match(/^\/certs\/([a-f0-9]{8,40})$/)) && M === 'GET') {
+      const c = await DB.prepare('SELECT id, course, title, name, issued, lessons, hours FROM certs WHERE id = ?').bind(m[1]).first();
+      return c ? J({cert:c}) : err(404, 'No certificate has this number.');
+    }
+    if ((m = path.match(/^\/portfolio\/([a-z0-9_.-]{3,24})$/)) && M === 'GET') {
+      const u = await DB.prepare('SELECT id, name, handle, portfolio, portfolio_on FROM users WHERE handle = ?').bind(m[1]).first();
+      if (!u || !u.portfolio_on) return err(404, 'This portfolio is private or does not exist.');
+      const certs = (await DB.prepare('SELECT id, course, title, issued FROM certs WHERE user_id = ? ORDER BY issued DESC').bind(u.id).all()).results;
+      return J({name:u.name, handle:u.handle, portfolio:parse(u.portfolio) || {}, certs});
+    }
+
+    if (path === '/signup' && M === 'POST') {
+      const b = await body(req); if (!b) return err(400, 'Bad request.');
+      const handle = clean(b.handle, 24).toLowerCase(), name = clean(b.name, 40), pw = String(b.password || ''), role = b.role === 'teacher' ? 'teacher' : 'learner';
+      if (!/^[a-z0-9_.-]{3,24}$/.test(handle)) return err(400, 'Usernames use 3 to 24 letters, numbers, dots, dashes or underscores.');
+      if (pw.length < 8 || pw.length > 200) return err(400, 'Use a password of at least 8 characters.');
+      if (!b.agree) return err(400, 'Please confirm the age and terms box.');
+      const ip = req.headers.get('cf-connecting-ip') || 'anon';
+      if (!await bump(DB, 'signup-' + (await sha(ip)).slice(0, 16), 20)) return err(429, 'Too many new accounts from this network today. Try again tomorrow.');
+      if (await DB.prepare('SELECT 1 FROM users WHERE handle = ?').bind(handle).first()) return err(409, 'That username is taken. Try another.');
+      const id = rid(12);
+      await DB.prepare('INSERT INTO users (id, handle, name, pw, role, created) VALUES (?, ?, ?, ?, ?, ?)').bind(id, handle, name || handle, await hashPw(pw), role, now()).run();
+      const u = await DB.prepare('SELECT * FROM users WHERE id = ?').bind(id).first();
+      return J({token:await newSession(DB, id), user:pub(u)});
+    }
+    if (path === '/login' && M === 'POST') {
+      const b = await body(req); if (!b) return err(400, 'Bad request.');
+      const handle = clean(b.handle, 24).toLowerCase(), ip = (await sha(req.headers.get('cf-connecting-ip') || 'anon')).slice(0, 12);
+      if (!await bump(DB, 'login-' + handle + '-' + ip, 30)) return err(429, 'Too many sign-in attempts for this username today. Try again tomorrow.');
+      const u = await DB.prepare('SELECT * FROM users WHERE handle = ?').bind(handle).first();
+      if (!u || !await checkPw(String(b.password || ''), u.pw)) return err(401, 'That username and password do not match.');
+      return J({token:await newSession(DB, u.id), user:pub(u)});
+    }
+
+    const me = await auth(req, DB);
+    if (!me) return err(401, 'Please sign in again.');
+
+    if (path === '/me' && M === 'GET') return J({user:pub(me)});
+    if (path === '/logout' && M === 'POST') { const t = (req.headers.get('authorization') || '').slice(7); await DB.prepare('DELETE FROM sessions WHERE token = ?').bind(await sha(t)).run(); return J({ok:true}); }
+    if (path === '/me' && M === 'PATCH') { const b = await body(req) || {};
+      if (b.name) await DB.prepare('UPDATE users SET name = ? WHERE id = ?').bind(clean(b.name, 40), me.id).run();
+      if (b.role === 'teacher' || b.role === 'learner') await DB.prepare('UPDATE users SET role = ? WHERE id = ?').bind(b.role, me.id).run();
+      if (b.newPassword) { if (String(b.newPassword).length < 8) return err(400, 'Use a password of at least 8 characters.');
+        const u = await DB.prepare('SELECT pw FROM users WHERE id = ?').bind(me.id).first(); if (!await checkPw(String(b.password || ''), u.pw)) return err(401, 'Your current password is not right.');
+        await DB.prepare('UPDATE users SET pw = ? WHERE id = ?').bind(await hashPw(String(b.newPassword)), me.id).run(); }
+      return J({user:pub(await DB.prepare('SELECT * FROM users WHERE id = ?').bind(me.id).first())}); }
+    if (path === '/me' && M === 'DELETE') {
+      const owned = (await DB.prepare('SELECT id FROM groups WHERE owner = ?').bind(me.id).all()).results.map(g => g.id);
+      const st = [DB.prepare('DELETE FROM sessions WHERE user_id = ?').bind(me.id), DB.prepare('DELETE FROM members WHERE user_id = ?').bind(me.id), DB.prepare('DELETE FROM posts WHERE user_id = ?').bind(me.id),
+        DB.prepare('DELETE FROM certs WHERE user_id = ?').bind(me.id), DB.prepare('DELETE FROM users WHERE id = ?').bind(me.id)];
+      owned.forEach(g => st.push(DB.prepare('DELETE FROM groups WHERE id = ?').bind(g), DB.prepare('DELETE FROM members WHERE group_id = ?').bind(g), DB.prepare('DELETE FROM assignments WHERE group_id = ?').bind(g), DB.prepare('DELETE FROM posts WHERE group_id = ?').bind(g)));
+      await DB.batch(st); return J({ok:true});
+    }
+
+    /* Sync: the learner's whole saved state, last write wins with a version check */
+    if (path === '/sync' && M === 'GET') { const u = await DB.prepare('SELECT data, data_at FROM users WHERE id = ?').bind(me.id).first(); return J({data:parse(u.data), at:u.data_at || 0}); }
+    if (path === '/sync' && M === 'PUT') {
+      const b = await body(req); if (!b || typeof b.data !== 'object') return err(400, 'Bad request.');
+      const txt = JSON.stringify(b.data); if (txt.length > MAX_SYNC_BYTES) return err(413, 'Your saved data is too large to sync. Download a backup file instead.');
+      if (!b.force && +b.base !== (me.data_at || 0)) return J({conflict:true, at:me.data_at}, 409);
+      const at = Math.max(now(), (me.data_at || 0) + 1);
+      await DB.prepare('UPDATE users SET data = ?, data_at = ?, summary = ? WHERE id = ?').bind(txt, at, JSON.stringify(b.summary || {}).slice(0, 20000), me.id).run();
+      return J({at});
+    }
+
+    /* Certificates: issued only when the synced record shows every lesson complete */
+    if (path === '/certs' && M === 'GET') return J({certs:(await DB.prepare('SELECT * FROM certs WHERE user_id = ? ORDER BY issued DESC').bind(me.id).all()).results});
+    if (path === '/certs' && M === 'POST') {
+      const b = await body(req) || {}, cid = clean(b.course, 40);
+      const u = await DB.prepare('SELECT name, summary FROM users WHERE id = ?').bind(me.id).first(), s = parse(u.summary) || {}, c = s.courses && s.courses[cid];
+      if (!c || !c.total || c.done < c.total) return err(400, 'Sync first: your cloud record must show every lesson in this course complete.');
+      const old = await DB.prepare('SELECT * FROM certs WHERE user_id = ? AND course = ?').bind(me.id, cid).first(); if (old) return J({cert:old});
+      const cert = {id:rid(10), course:cid, title:clean(c.title, 120), name:clean(b.name || u.name, 60), issued:today(), lessons:c.total, hours:Math.round((+c.hours || 0) * 10) / 10};
+      await DB.prepare('INSERT INTO certs (id, user_id, course, title, name, issued, lessons, hours) VALUES (?, ?, ?, ?, ?, ?, ?, ?)').bind(cert.id, me.id, cert.course, cert.title, cert.name, cert.issued, cert.lessons, cert.hours).run();
+      return J({cert});
+    }
+    if (path === '/portfolio' && M === 'PUT') { const b = await body(req) || {};
+      await DB.prepare('UPDATE users SET portfolio = ?, portfolio_on = ? WHERE id = ?').bind(JSON.stringify(b.portfolio || {}).slice(0, 60000), b.on ? 1 : 0, me.id).run(); return J({ok:true}); }
+
+    /* Study groups and classes */
+    if (path === '/groups' && M === 'GET') return J({groups:(await DB.prepare(`SELECT g.id, g.name, g.kind, g.code, g.owner = ? AS mine, m.role, (SELECT COUNT(*) FROM members x WHERE x.group_id = g.id) AS n
+      FROM groups g JOIN members m ON m.group_id = g.id AND m.user_id = ? ORDER BY g.created DESC`).bind(me.id, me.id).all()).results});
+    if (path === '/groups' && M === 'POST') { const b = await body(req) || {}, kind = b.kind === 'class' ? 'class' : 'study', name = clean(b.name, 60);
+      if (!name) return err(400, 'Give it a name.'); if (kind === 'class' && me.role !== 'teacher') return err(403, 'Switch your account to a teacher account to create a class.');
+      const n = await DB.prepare('SELECT COUNT(*) AS n FROM groups WHERE owner = ?').bind(me.id).first(); if (n.n >= 30) return err(400, 'You can lead up to 30 groups and classes.');
+      const id = rid(10); let cd = code(); for (let k = 0; k < 5 && await DB.prepare('SELECT 1 FROM groups WHERE code = ?').bind(cd).first(); k++) cd = code();
+      await DB.batch([DB.prepare('INSERT INTO groups (id, code, name, kind, owner, created) VALUES (?, ?, ?, ?, ?, ?)').bind(id, cd, name, kind, me.id, now()), DB.prepare('INSERT INTO members (group_id, user_id, role, joined) VALUES (?, ?, ?, ?)').bind(id, me.id, 'owner', now())]);
+      return J({id, code:cd}); }
+    if (path === '/groups/join' && M === 'POST') { const b = await body(req) || {}, cd = clean(b.code, 10).toUpperCase().replace(/[^A-Z0-9]/g, '');
+      const g = await DB.prepare('SELECT * FROM groups WHERE code = ?').bind(cd).first(); if (!g) return err(404, 'No group or class has that code. Check it with whoever shared it.');
+      const n = await DB.prepare('SELECT COUNT(*) AS n FROM members WHERE group_id = ?').bind(g.id).first(); if (n.n >= (g.kind === 'class' ? 200 : 50)) return err(400, 'This group is full.');
+      await DB.prepare('INSERT OR IGNORE INTO members (group_id, user_id, role, joined) VALUES (?, ?, ?, ?)').bind(g.id, me.id, 'member', now()).run(); return J({id:g.id, kind:g.kind, name:g.name}); }
+    if ((m = path.match(/^\/groups\/([a-f0-9]{20})(\/.*)?$/))) {
+      const g = await groupFor(DB, m[1], me.id); if (!g) return err(404, 'You are not in this group.');
+      const sub = m[2] || '', owner = g.owner === me.id;
+      if (!sub && M === 'GET') {
+        const mem = (await DB.prepare('SELECT u.id, u.name, u.handle, m.role, m.joined, u.summary FROM members m JOIN users u ON u.id = m.user_id WHERE m.group_id = ? ORDER BY m.joined').bind(g.id).all()).results;
+        const showAll = g.kind === 'study' || owner;
+        const members = mem.filter(x => showAll || x.id === me.id || x.role === 'owner').map(x => { const s = parse(x.summary) || {};
+          const base = {id:x.id, name:x.name, handle:x.handle, role:x.role, me:x.id === me.id, streak:s.streak || 0, week:s.week || {}, badges:(s.badges || []).length, lastActive:s.lastActive || null};
+          return g.kind === 'class' && (owner || x.id === me.id) ? {...base, courses:s.courses || {}, lessons:s.lessons || 0, questions:s.questions || 0, accuracy:s.accuracy ?? null, minutes:s.minutes || 0} : base; });
+        const assignments = (await DB.prepare('SELECT * FROM assignments WHERE group_id = ? ORDER BY due IS NULL, due, created').bind(g.id).all()).results;
+        const posts = (await DB.prepare('SELECT p.id, p.text, p.created, u.name, p.user_id = ? AS mine FROM posts p JOIN users u ON u.id = p.user_id WHERE p.group_id = ? ORDER BY p.created DESC LIMIT 50').bind(me.id, g.id).all()).results;
+        return J({group:{id:g.id, name:g.name, kind:g.kind, code:g.code, owner, n:mem.length}, members, assignments, posts});
+      }
+      if (sub === '/leave' && M === 'POST') { if (owner) return err(400, 'You lead this group. Delete it instead.'); await DB.prepare('DELETE FROM members WHERE group_id = ? AND user_id = ?').bind(g.id, me.id).run(); return J({ok:true}); }
+      if (!sub && M === 'DELETE') { if (!owner) return err(403, 'Only the leader can delete it.');
+        await DB.batch(['groups WHERE id', 'members WHERE group_id', 'assignments WHERE group_id', 'posts WHERE group_id'].map(t => DB.prepare(`DELETE FROM ${t} = ?`).bind(g.id))); return J({ok:true}); }
+      if (sub === '/posts' && M === 'POST') { const b = await body(req) || {}, text = clean(b.text, 500); if (!text) return err(400, 'Write a message first.');
+        if (g.kind === 'class' && !owner) return err(403, 'Only the teacher can post class announcements.');
+        if (!await bump(DB, 'post-' + me.id, 100)) return err(429, 'That is a lot of messages for one day. Try again tomorrow.');
+        await DB.prepare('INSERT INTO posts (id, group_id, user_id, text, created) VALUES (?, ?, ?, ?, ?)').bind(rid(10), g.id, me.id, text, now()).run(); return J({ok:true}); }
+      if ((m = sub.match(/^\/posts\/([a-f0-9]{20})$/)) && M === 'DELETE') { await DB.prepare('DELETE FROM posts WHERE id = ? AND group_id = ? AND (user_id = ? OR ? = 1)').bind(m[1], g.id, me.id, owner ? 1 : 0).run(); return J({ok:true}); }
+      if (sub === '/assign' && M === 'POST') { if (!owner) return err(403, 'Only the leader can assign work.'); const b = await body(req) || {};
+        const kind = ['lesson', 'practice', 'course', 'exam'].includes(b.kind) ? b.kind : 'lesson', title = clean(b.title, 140), course = clean(b.course, 40);
+        if (!course || !title) return err(400, 'Choose a course and what to do.');
+        const due = /^\d{4}-\d{2}-\d{2}$/.test(b.due || '') ? b.due : null;
+        await DB.prepare('INSERT INTO assignments (id, group_id, course, kind, target, title, due, created) VALUES (?, ?, ?, ?, ?, ?, ?, ?)').bind(rid(10), g.id, course, kind, Number.isFinite(+b.target) ? +b.target : null, title, due, now()).run(); return J({ok:true}); }
+      if ((m = sub.match(/^\/assign\/([a-f0-9]{20})$/)) && M === 'DELETE') { if (!owner) return err(403, 'Only the leader can remove work.'); await DB.prepare('DELETE FROM assignments WHERE id = ? AND group_id = ?').bind(m[1], g.id).run(); return J({ok:true}); }
+      if ((m = sub.match(/^\/members\/([a-f0-9]{24})$/)) && M === 'DELETE') { if (!owner || m[1] === me.id) return err(403, 'Only the leader can remove members.'); await DB.prepare('DELETE FROM members WHERE group_id = ? AND user_id = ?').bind(g.id, m[1]).run(); return J({ok:true}); }
+    }
+    return err(404, 'Not found.');
+  } catch (e) {
+    return err(500, 'Something went wrong on the server. Your progress is still safe on your device.');
+  }
+}

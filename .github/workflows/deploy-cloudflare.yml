@@ -41,8 +41,24 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ env.CF_ACCOUNT }}
           command: pages project create ${{ env.PROJECT }} --production-branch=main
-      - name: Deploy
+      - name: Deploy (site plus cloud functions)
+        id: full
         if: ${{ env.HAS_TOKEN == 'true' }}
+        continue-on-error: true
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ env.CF_ACCOUNT }}
+          command: pages deploy public --project-name=${{ env.PROJECT }} --branch=main --commit-dirty=true
+      # If the cloud functions or their bindings are refused, still publish the static site,
+      # which works fully offline without accounts.
+      - name: Fall back to the static site only
+        if: ${{ env.HAS_TOKEN == 'true' && steps.full.outcome == 'failure' }}
+        run: |
+          echo "::warning::Full deploy failed; publishing the static site without cloud functions."
+          mkdir -p /tmp/aside && mv functions wrangler.toml /tmp/aside/ 2>/dev/null || true
+      - name: Deploy static site
+        if: ${{ env.HAS_TOKEN == 'true' && steps.full.outcome == 'failure' }}
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}

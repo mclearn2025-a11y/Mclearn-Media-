@@ -410,6 +410,39 @@ html.offline .aigo{opacity:.5;pointer-events:none}
 @media print{.psgtext{max-height:none}}
 .tblwrap{overflow-x:auto}
 
+/* ===== Tutor, media, streaks, groups, certificates, guide (tutor.js, media.js, social.js, cert.js, guide.js) ===== */
+.chat{display:flex;flex-direction:column;gap:10px;max-height:min(60vh,560px);overflow-y:auto;padding:2px}
+.msg{max-width:min(46rem,92%);border-radius:16px;padding:10px 14px}
+.msg p{margin:.4em 0}.msg ul{margin:.4em 0;padding-left:1.2em}
+.msg.me{align-self:flex-end;background:var(--brand);color:var(--brand-ink);border-bottom-right-radius:4px}
+.msg.ai{align-self:flex-start;background:var(--clay);border-bottom-left-radius:4px}
+.msg.ai .muted,.msg.ai .tiny{color:var(--muted)}
+.tutorx{margin:6px 0 12px}.tutorbox{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-top:8px}
+.tutorbox p{margin:.4em 0}
+.link.ilink{display:inline;padding:0;min-height:0;font-size:inherit}
+.watch{margin:16px 0;display:grid;gap:8px}
+.yt{position:relative;aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#000}
+.yt iframe,.yt img{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}
+.ytplay{all:unset;cursor:pointer;position:absolute;inset:0;display:grid;place-items:center}
+.ytplay span{position:relative;width:72px;height:72px;border-radius:50%;background:rgba(138,58,26,.92);color:#fff;display:grid;place-items:center}
+.ytplay span svg{width:34px;height:34px}.ytplay:focus-visible span{outline:3px solid #fff;outline-offset:3px}
+pre.script{white-space:pre-wrap;background:var(--clay);border-radius:12px;padding:12px;font:0.875rem/1.5 var(--sans);max-height:420px;overflow:auto}
+.streak{display:inline-flex;align-items:center;gap:6px;margin:0 0 14px;padding:8px 14px;border-radius:99px;background:var(--brand-soft);color:var(--ink);text-decoration:none;font-size:0.95rem}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:5px;max-width:280px}
+.cal i{aspect-ratio:1;border-radius:5px;background:var(--clay);border:1px solid var(--line)}.cal i.on{background:var(--sage);border-color:var(--sage)}
+.badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.badge{display:grid;gap:4px;justify-items:center;text-align:center;padding:16px 12px;border-radius:var(--r);background:var(--paper);border:1px solid var(--line);opacity:.62}
+.badge svg{width:40px;height:40px;color:var(--muted)}.badge b{font-family:var(--serif)}.badge span{font-size:0.8rem;color:var(--muted)}.badge small{font-size:0.75rem}
+.badge.on{opacity:1;border-color:var(--sage);background:var(--sage-soft)}.badge.on svg{color:var(--sage)}
+.code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:1.2rem;letter-spacing:.12em;background:var(--clay);padding:2px 8px;border-radius:8px}
+tr.me td{background:var(--brand-soft)}
+.tablewrap{overflow-x:auto}.matrix{border-collapse:collapse;width:100%;font-size:0.875rem}
+.matrix th,.matrix td{border-bottom:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
+.matrix td.done{background:var(--sage-soft)}.matrix td.late{background:var(--bad-soft)}
+.nextstep{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin:0 0 16px;padding:10px 14px;border-radius:14px;background:var(--sage-soft);border-left:4px solid var(--sage);font-size:0.95rem}
+.tour [role=dialog]{max-width:460px}.tourdots{display:flex;gap:6px;margin:8px 0 14px}.tourdots i{width:8px;height:8px;border-radius:50%;background:var(--line)}.tourdots i.on{background:var(--brand)}
+@media print{.nextstep,.watch,#lessontutor,.tutorx{display:none!important}}
+
 /* ===== ACCESSIBILITY (WCAG 2.2 AA) — quality.js. Keep this block last so it wins. ===== */
 :root{--field:#8f8072}
 :root[data-theme=dark]{--field:#857668}
@@ -2807,6 +2840,7 @@ V.preferences = () => `<h1 tabindex="-1">Settings and backup</h1>
 const NAV = [['home','Home'],['explore','Explore'],['academic','Academic & exam prep'],['original','McLearn originals'],['learning','My learning'],['practice','Practice lab'],['pathway','My pathway'],['portfolio','My portfolio'],['preferences','Settings']];
 const TABS = ['home','explore','coach','practice','portfolio'];
 const CV = {};   // course tools reached as #<name>-<course slug>, such as #cards-praxis5358
+const PV = {};   // screens with a parameter, reached as #<name>/<value>, such as #group/abc or #cert/123
 const courseRoute = h => { const m = h.match(/^course-(.+)$/) || h.match(/^lesson-(.+)-\d+$/) || h.match(/^practice-(.+)$/); if (m) return m[1]; const t = h.match(/^([a-z]+)-(.+)$/); return t && CV[t[1]] ? t[2] : null; };
 function render(){
   const h = decodeURIComponent(location.hash.slice(1)) || 'home';
@@ -2822,7 +2856,8 @@ function render(){
   else if ((m = h.match(/^course-(.+)$/)) && bySlug(m[1])) { const c = bySlug(m[1]); html = V.course(c); nav = c.division; title = c.title; }
   else if ((m = h.match(/^lesson-(.+)-(\d+)$/)) && bySlug(m[1]) && bySlug(m[1]).lessons[+m[2]]) { const c = bySlug(m[1]); startCourse(c); html = V.lesson(c, +m[2]); nav = c.division; title = c.title; }
   else if ((m = h.match(/^practice-(.+)$/)) && (m[1] === 'mixed' || bySlug(m[1]))) { html = V.practice(m[1]); nav = 'practice'; }
-  else if ((m = h.match(/^([a-z]+)-(.+)$/)) && CV[m[1]] && bySlug(m[2])) { const c = bySlug(m[2]); html = CV[m[1]](c); nav = m[1] === 'professor' ? 'professor' : 'coach'; title = c.title; }
+  else if ((m = h.match(/^([a-z]+)-(.+)$/)) && CV[m[1]] && bySlug(m[2])) { const c = bySlug(m[2]); html = CV[m[1]](c); nav = m[1] === 'professor' ? 'professor' : ['tutor','voicequiz'].includes(m[1]) ? 'tutor' : 'coach'; title = c.title; }
+  else if ((m = h.match(/^([a-z]+)\/(.+)$/)) && PV[m[1]]) { html = PV[m[1]](m[2]); nav = ({group:'groups', join:'groups', cert:'achievements', p:'portfolio'})[m[1]] || 'home'; }
   else { html = V.home(); nav = 'home'; }
   const main = $('#main'); main.innerHTML = html;
   document.querySelectorAll('.nav a,.tabs a').forEach(a => a.getAttribute('href') === '#' + nav ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
@@ -3109,6 +3144,7 @@ function afterRender(){
   if (typeof coachAfterRender === 'function') coachAfterRender();
   if (typeof scienceAfterRender === 'function') scienceAfterRender();
   if (typeof qualityAfterRender === 'function') qualityAfterRender();
+  if (typeof extraAfterRender === 'function') extraAfterRender();
 }
 if (DEV.speech && speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', () => { if (location.hash === '#preferences' && !document.activeElement.closest('select')) redraw(); });
 addEventListener('pagehide', () => { if (SPK.on) speakStop(); });
@@ -3800,7 +3836,7 @@ A.counselSave = () => { const g = GOALS.find(x => x.id === CS.goal); if (!g) ret
    Plain text that McLearn Media can edit here. REQUEST_EMAIL: put the address class requests should go to
    between the quotes. While it is empty, requests are saved on the learner's device and can be copied or shared. */
 const REQUEST_EMAIL = 'mclearn2025@gmail.com';
-const LEGAL_DATE = 'December 7, 2026';
+const LEGAL_DATE = 'December 8, 2026';
 I.testday = '<rect x="4" y="4" width="16" height="17" rx="2"/><path d="M8 2v4M16 2v4M4 10h16M9 15l2 2 4-4"/>';
 I.request = '<path d="M4 4h16v12H8l-4 4z"/><path d="M12 7v6M9 10h6"/>';
 I.legal = '<path d="M7 3h8l4 4v14H7z"/><path d="M15 3v4h4M10 12h6M10 16h6"/>';
@@ -3885,19 +3921,25 @@ V.terms = () => legalPage('Terms of Use', 'These terms apply to McLearn Media Le
   ['Not a credential', 'Completing a course or earning a completion record in the app is a personal learning record. It is not a license, certification, endorsement, transcript or academic credit, and should not be presented as one.'],
   ['Check official requirements', 'Test formats, passing scores and licensing rules change and differ by state, country and institution. Always confirm requirements with the official testing organization, your state licensing office or your school. Links to outside sites are provided for convenience; McLearn Media does not control them.'],
   ['Accuracy', 'We work to keep content accurate and up to date, and we review it against official sources. Mistakes can still happen. If you find one, please tell us through Request a class. The app is provided "as is", without warranties of any kind, to the extent the law allows.'],
+  ['AI tutor', 'The AI tutor is a study aid. It answers from the course\'s own lessons, either on your device or, if you turn it on, through McLearn\'s free cloud tutor. Its answers can be wrong or incomplete. Check important facts against your lessons and official sources, and do not rely on it for legal, medical or licensing decisions.'],
+  ['Optional accounts', 'You can use the app without an account. If you create one, keep your password private; accounts have no email, so a lost password cannot be recovered. Teachers and group leaders are responsible for following their school\'s rules, including any parent consent their school requires for students under 13. Messages in groups must be respectful and must not include personal information. McLearn Media may remove content or accounts that break these terms.'],
+  ['Certificates', 'A McLearn certificate records that the learner completed every lesson of a McLearn Media course, as recorded in their account. It is a certificate of course completion only: not a professional certification, license, endorsement, transcript or academic credit.'],
   ['AI hand-off', 'Ask AI buttons open a question you typed in an outside service you choose, such as a search engine or an AI assistant. That service\'s own terms and privacy policy apply. AI answers can be wrong; check them against your lessons and official sources.'],
   ['Your content', 'Notes, projects, goals and requests you write stay yours and stay on your device unless you choose to copy, share, print or email them.'],
   ['Acceptable use', 'Please do not copy and resell the course content, try to break the app, or use it to harm others. McLearn Media content is protected by copyright.'],
   ['Young learners', 'Learners under 13 should use the app with a parent, guardian or teacher.'],
   ['Changes', 'We may update the app and these terms. The effective date above shows the latest version. Continuing to use the app after a change means you accept the updated terms.']
 ]);
-V.privacy = () => legalPage('Privacy notice', 'Short version: the app has no accounts, and your learning data stays on your device. McLearn Media does not collect, see, sell or share it.', [
+V.privacy = () => legalPage('Privacy notice', 'Short version: without an account, your learning data stays on your device and McLearn Media never sees it. If you choose to create a free account or turn on the cloud tutor, only what is described below is stored or sent. We never sell or share it for advertising.', [
   ['What the app stores, and where', 'Your name (if you enter one), progress, practice answers, notes, projects, goals, study plans, flashcard schedule, class requests and settings are saved in your browser\'s local storage on this device. They are not sent to McLearn Media or anyone else. Course files are cached on your device so the app works offline.'],
-  ['What we do not do', 'The app does not use advertising, tracking cookies, analytics trackers or third-party tracking scripts, and it does not create accounts or collect payment information.'],
+  ['Optional account', 'If you create a free account, McLearn Media stores your username, display name, a hashed (scrambled) password, and a copy of your learning data so it can sync between your devices. It does not ask for an email, phone number or payment details. Groups and classes you join show their members your display name and username; study groups also show your weekly effort, streak and badge count; a class teacher also sees your progress in their assigned courses. Certificates you claim and a portfolio you publish are public to anyone with the link. You can unpublish your portfolio, leave groups and delete your whole account at any time from the Account page, which removes this data from our database.'],
+  ['AI tutor', 'The tutor works offline from the course content. If your browser has a built-in AI model, it runs on your device and nothing is sent. If you turn on the free cloud tutor, your question and the related lesson text are sent to McLearn\'s server and processed by Cloudflare Workers AI to write the answer; they are not stored by McLearn Media. Voice answers use your browser\'s speech recognition, which in some browsers (such as Chrome) sends audio to the browser maker to turn it into text.'],
+  ['Videos', 'Lesson videos are hosted on YouTube and load only when you press play, using YouTube\'s privacy-enhanced mode. YouTube\'s privacy policy applies once a video plays.'],
+  ['What we do not do', 'The app does not use advertising, tracking cookies, analytics trackers or third-party tracking scripts, and it does not collect payment information.'],
   ['Hosting', 'The app is delivered by our web host, Cloudflare. Like any website host, it processes technical information such as your IP address and browser type to deliver the pages and protect the site from attacks. See Cloudflare\'s privacy policy for details.'],
   ['When you choose to share', 'Information leaves your device only when you choose: downloading or copying a backup, printing your portfolio, sharing or emailing a class request, or opening Ask AI in an outside service. Those services handle the information under their own privacy policies.'],
-  ['Your control', 'You can view and change everything you entered inside the app. To delete it all, use Settings, then Erase everything, or clear this site\'s data in your browser. Because we never receive your data, we cannot recover it for you: keep a backup if it matters to you.'],
-  ['Children', 'The app does not knowingly collect personal information from anyone, including children under 13. Learners under 13 should use it with a parent, guardian or teacher.'],
+  ['Your control', 'You can view and change everything you entered inside the app. To delete it from this device, use Settings, then Erase everything, or clear this site\'s data in your browser. To delete your account and its cloud copy, use Account, then Delete my account. Without an account we never receive your data and cannot recover it for you: keep a backup if it matters to you.'],
+  ['Children', 'Learners under 13 should use the app with a parent, guardian or teacher, and should create an account only with their permission. Accounts collect no email or contact details. A parent or teacher can delete a child\'s account at any time from the Account page, or ask us through Request a class.'],
   ['Contact and changes', 'Questions about privacy can be sent through Request a class. If this notice changes, the effective date above will change too.']
 ]);
 
@@ -4135,9 +4177,830 @@ function reportAfterRender(){
     <div class="row" style="margin-top:6px">${REQUEST_EMAIL ? `<button class="btn sm quiet" data-act="rptMail" data-id="${esc(r.id)}">Email</button>` : ''}<button class="btn sm quiet" data-act="rptCopy" data-id="${esc(r.id)}">Copy</button><button class="btn sm ghost" data-act="rptDel" data-id="${esc(r.id)}">Delete</button></div></li>`).join('')}</ul></section>`);
 }
 
+/* ===================== AI tutor =====================
+   Answers questions on any lesson, explains wrong answers and quizzes by voice. Free in every mode:
+   1. On-device AI: Chrome's built-in model (Gemini Nano) when the learner's computer supports it. Nothing leaves the device.
+   2. Free cloud tutor: Gemma on Cloudflare Workers AI through /api/tutor, capped inside the free daily allowance.
+      Used only after the learner allows it once.
+   3. Offline tutor: always available. It answers from the course's own lessons, examples, key terms and explanations.
+   Every answer is grounded in passages found by the virtual professor's search (professor.js). */
+I.tutor = '<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/>';
+I.voicequiz = '<rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/>';
+NAV.push(['tutor', 'AI tutor']);
+const AFTER = [];   // functions run after every screen is drawn (see afterRender in device.js)
+function extraAfterRender(){ AFTER.forEach(f => { try { f(); } catch (e) { console.error(e); } }); }
+const API = '/api/';
+const apiStatus = (() => { let p = null, t = 0; return (fresh) => { if (!navigator.onLine) return Promise.resolve({cloud:false, tutor:false});
+  if (!p || fresh || Date.now() - t > 300000) { t = Date.now(); p = fetch(API + 'status', {cache:'no-store'}).then(r => r.ok ? r.json() : {}).then(j => ({cloud:!!j.cloud, tutor:!!j.tutor})).catch(() => ({cloud:false, tutor:false})); } return p; }; })();
+
+const TUT = {cid:null, msgs:[], busy:false, device:null, cloud:false, ready:false, lesson:null, quiz:null, pending:null};
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition || null;
+
+/* ---------- Engines ---------- */
+async function deviceAvail(){
+  if (TUT.device !== null) return TUT.device;
+  try { if ('LanguageModel' in self) { const a = await self.LanguageModel.availability({expectedInputs:[{type:'text', languages:['en']}], expectedOutputs:[{type:'text', languages:['en']}]}); TUT.device = a === 'unavailable' ? false : a; return TUT.device; } } catch (e) {}
+  return TUT.device = false;
+}
+async function tutorEngines(){ const [d, s] = await Promise.all([deviceAvail(), apiStatus()]); TUT.cloud = s.tutor; TUT.ready = true; return {device:d, cloud:s.tutor}; }
+const engineName = () => S.tutorMode === 'offline' ? 'offline' : TUT.device === 'available' ? 'device' : TUT.cloud && navigator.onLine && S.tutorCloud ? 'cloud' : TUT.device ? 'device-dl' : 'offline';
+const ENGINE_LABEL = {device:'On-device AI (built into this browser, private and free)', 'device-dl':'On-device AI (downloads once, then private and free)', cloud:'Free cloud tutor (Gemma on Cloudflare)', offline:'Offline tutor (answers from this course)'};
+
+const TUTOR_RULES = 'You are the McLearn tutor, a patient expert teacher in a free study app. Use plain language, short paragraphs and a small example when it helps. Base your answer on the COURSE PASSAGES. If they do not cover the question, say so, give a careful general answer and suggest checking official sources. Never invent test rules, passing scores or laws. Keep it under 200 words.';
+let LM = null;
+async function askDevice(sys, prompt){
+  if (!LM) LM = await self.LanguageModel.create({initialPrompts:[{role:'system', content:TUTOR_RULES}], expectedInputs:[{type:'text', languages:['en']}], expectedOutputs:[{type:'text', languages:['en']}],
+    monitor(m){ m.addEventListener('downloadprogress', e => { const s = $('#tstat'); if (s) s.textContent = `Downloading the on-device AI: ${Math.round(e.loaded * 100)}%`; }); }});
+  const s = await LM.clone(); try { return await s.prompt(sys + '\n\n' + prompt); } finally { s.destroy && s.destroy(); }
+}
+async function askCloud(c, ctx, msgs){
+  const r = await fetch(API + 'tutor', {method:'POST', headers:{'content-type':'application/json'}, body:JSON.stringify({course:c ? c.title : '', context:ctx, messages:msgs})});
+  const j = await r.json().catch(() => ({})); if (!r.ok) throw new Error(j.error || 'The cloud tutor is unavailable.'); return j.answer;
+}
+function passages(c, q, n){ return c ? profSearch(c, q, n || 5) : []; }
+const ctxText = R => R.map(x => `[${x.d.kind}${x.d.li !== undefined ? ', Lesson ' + (x.d.li + 1) + ': ' + x.d.title : ''}] ${x.d.text}`).join('\n\n').slice(0, 5000);
+
+/* The offline tutor: a teacher-style answer built from the course's own words. */
+function offlineAnswer(c, q, R){
+  if (!R.length) return {html:`<p>I couldn't find that in ${c ? esc(c.title) : 'this course'}. Try other words (a key term usually works best), or ask a free AI assistant below.</p>`, src:[]};
+  const top = R[0], more = R.slice(1, 3).filter(x => x.s > top.s * 0.45);
+  const terms = R.filter(x => x.d.kind === 'Key term').slice(0, 2);
+  let h = `<p>Here's what your course teaches about that${top.d.li !== undefined ? ` in <a href="#lesson-${c.slug}-${top.d.li}">Lesson ${top.d.li + 1}: ${esc(top.d.title)}</a>` : ''}:</p>${paras(top.d.text)}`;
+  more.forEach(x => { if (x.d.kind !== 'Key term') h += `<p><b>${x.d.kind === 'Worked example' ? 'For example' : 'It also helps to know'}:</b> ${esc(x.d.kind === 'Practice explanation' ? x.d.text.split(' Answer: ')[1] || x.d.text : x.d.text).slice(0, 700)}</p>`; });
+  if (terms.length && top.d.kind !== 'Key term') h += `<p><b>Key term${terms.length > 1 ? 's' : ''}:</b> ${terms.map(x => esc(x.d.text)).join(' · ')}</p>`;
+  h += `<p class="small muted">Check yourself: close this page and explain it in one sentence, then <button class="link ilink" data-act="tutorQuiz">let me quiz you on it</button>.</p>`;
+  return {html:h, src:R};
+}
+const mdToHtml = t => esc(String(t || '').trim()).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').split(/\n\s*\n/).map(b => /^\s*([-*•]|\d+\.)\s/.test(b) ? `<ul>${b.split('\n').filter(x => x.trim()).map(x => `<li>${x.replace(/^\s*([-*•]|\d+\.)\s*/, '')}</li>`).join('')}</ul>` : `<p>${b.replace(/\n/g, '<br>')}</p>`).join('');
+
+async function tutorAnswer(c, q, extra){
+  const R = passages(c, q + ' ' + (extra || ''), 5), eng = engineName(), ctx = ctxText(R);
+  const hist = TUT.msgs.filter(m => m.text).slice(-4).map(m => ({role:m.who === 'ai' ? 'assistant' : 'user', content:m.text}));
+  try {
+    if (eng === 'device' || eng === 'device-dl') { const t = await askDevice(`COURSE: ${c ? c.title : ''}\nCOURSE PASSAGES:\n${ctx}`, `${extra ? extra + '\n' : ''}Learner: ${q}`); return {html:mdToHtml(t), text:t, src:R, eng:'device'}; }
+    if (eng === 'cloud') { const t = await askCloud(c, ctx + (extra ? '\n\n' + extra : ''), [...hist, {role:'user', content:q}]); return {html:mdToHtml(t), text:t, src:R, eng:'cloud'}; }
+  } catch (e) { const o = offlineAnswer(c, q, R); o.note = (e && e.message ? e.message + ' ' : '') + 'Here is the offline answer instead.'; o.eng = 'offline'; return o; }
+  const o = offlineAnswer(c, q, R); o.eng = 'offline'; return o;
+}
+
+/* ---------- Chat page: #tutor-<course> ---------- */
+const srcLine = (c, R) => { const ls = [...new Set(R.filter(x => x.d.li !== undefined).map(x => x.d.li))].slice(0, 3); return ls.length ? `<p class="tiny muted">Read more: ${ls.map(li => `<a href="#lesson-${c.slug}-${li}">Lesson ${li + 1}: ${esc(c.lessons[li].title)}</a>`).join(' · ')}</p>` : ''; };
+function chatHTML(c){
+  return TUT.msgs.map((m, k) => m.who === 'me' ? `<div class="msg me"><p>${esc(m.text)}</p></div>`
+    : `<div class="msg ai" ${k === TUT.msgs.length - 1 ? 'id="tlast"' : ''}>${m.html}${m.note ? `<p class="tiny note">${esc(m.note)}</p>` : ''}${m.src ? srcLine(c, m.src) : ''}${m.eng ? `<p class="tiny muted">${m.eng === 'offline' ? 'Offline tutor' : m.eng === 'device' ? 'On-device AI' : 'Free cloud tutor'}${m.eng === 'offline' ? '' : ' · AI can be wrong: check it against your lesson'}</p>` : ''}</div>`).join('')
+    + (TUT.busy ? '<div class="msg ai"><p class="muted">Thinking…</p></div>' : '');
+}
+CV.tutor = c => {
+  if (TUT.cid !== c.id) Object.assign(TUT, {cid:c.id, msgs:[], quiz:null, lesson:null});
+  if (!TUT.ready) tutorEngines().then(() => { if (location.hash === '#tutor-' + c.slug) redraw(); });
+  if (TUT.pending) { const p = TUT.pending; TUT.pending = null; setTimeout(() => p.quiz ? A.tutorQuiz() : tutorSend(p.q, p.extra), 0); }
+  const n = nextLesson(c), l = TUT.lesson !== null ? c.lessons[TUT.lesson] : null, eng = engineName();
+  const starters = [l ? `Explain "${l.title}" simply` : n !== null ? `Explain "${c.lessons[n].title}" simply` : `What are the most important ideas in this course?`,
+    ...c.lessons.flatMap(x => (x.terms || []).slice(0, 1).map(t => `What is ${t.t}?`)).sort(() => Math.random() - 0.5).slice(0, 3)];
+  return `<p class="small"><a href="#course-${c.slug}">${esc(c.title)}</a>${l ? ` · <a href="#lesson-${c.slug}-${TUT.lesson}">Lesson ${TUT.lesson + 1}</a>` : ''}</p><h1 tabindex="-1">AI tutor</h1>
+  <p class="muted reading">Ask anything about ${l ? `<b>${esc(l.title)}</b> or ` : ''}this course. The tutor teaches from the course's own lessons and shows you where to read more. It can also quiz you and explain your mistakes.</p>
+  <section class="band"><p class="small" style="margin:0" id="tstat">${TUT.ready ? `<b>Tutor:</b> ${esc(ENGINE_LABEL[eng])}` : 'Checking which free tutor this device can use…'}</p>
+  ${TUT.ready && eng === 'offline' && TUT.cloud && S.tutorMode !== 'offline' && !S.tutorCloud ? `<div class="note small" style="margin-top:10px"><b>Want fuller, conversational answers?</b> Turn on the free cloud tutor. Your question and the related lesson text go to McLearn's server and Cloudflare's AI to write the answer. Nothing else is sent, and nothing is used for advertising. <div class="row" style="margin-top:8px"><button class="btn sm" data-act="tutorCloudOn">Turn on the cloud tutor</button></div></div>` : ''}
+  <div class="row" style="margin-top:10px"><label class="small" for="tmode">Tutor mode</label><select id="tmode" data-act="tutorMode" style="width:auto">${opt('auto', S.tutorMode, 'Best free option')}${opt('offline', S.tutorMode, 'Offline only')}</select>
+  ${S.tutorCloud ? '<button class="btn sm ghost" data-act="tutorCloudOff">Turn off the cloud tutor</button>' : ''}</div></section>
+  <section class="band" id="tchatwrap"><div class="chat" id="tchat" aria-live="polite">${TUT.msgs.length ? chatHTML(c) : '<p class="muted">Start with a question, or tap one of these:</p>'}</div>
+  ${TUT.quiz && !TUT.quiz.done ? quizCard(c) : ''}
+  <div class="chips" style="margin:10px 0">${starters.map(s => `<button class="chip" data-act="tutorAsk" data-q="${esc(s)}">${esc(s)}</button>`).join('')}<button class="chip" data-act="tutorQuiz">Quiz me</button></div>
+  <form data-form="tutor" class="row"><label class="sr" for="tq">Your question</label><input id="tq" name="q" maxlength="500" placeholder="Ask the tutor…" style="flex:3 1 240px" enterkeyhint="send" autocomplete="off">
+  ${SR ? '<button type="button" class="btn quiet" data-act="tutorMic" aria-label="Ask by voice">🎤 Speak</button>' : ''}<button class="btn">Ask</button></form>
+  <div class="row" style="margin-top:10px">${DEV.speech && TUT.msgs.some(m => m.who === 'ai') ? `<button class="btn sm quiet" data-act="tutorListen">${PLAY}Read the last answer aloud</button>` : ''}<a class="btn sm quiet" href="#voicequiz-${c.slug}">Voice quiz</a>${TUT.msgs.length ? '<button class="btn sm ghost" data-act="tutorClear">Clear chat</button>' : ''}</div>
+  <details style="margin-top:12px"><summary>Ask a different AI assistant</summary>${aiPanel(`I am studying ${c.title}. ${(TUT.msgs.filter(m => m.who === 'me').pop() || {text:''}).text}`, 'tai')}</details></section>
+  <p class="tiny muted">The tutor is a study aid. It can be wrong, and it is not an official source for any test, license or requirement.</p>`;
+};
+V.tutor = () => `<h1 tabindex="-1">AI tutor</h1><p class="muted reading">Pick a course. The tutor answers your questions from that course's lessons, explains the questions you miss, and quizzes you, by voice if you like. It is free and works offline.</p>
+  <div class="grid">${courses.slice().sort((a, b) => !!prog(b.id).started - !!prog(a.id).started || !!FULL[b.id] - !!FULL[a.id]).map(c => `<article class="card"><div>${divTag(c)}</div><h3>${esc(c.title)}</h3><p>${nLessons(c)} lessons${prog(c.id).started ? ' · ' + cpct(c) + '% done' : ''}</p><div class="row"><a class="btn quiet" href="#tutor-${c.slug}">Ask the tutor</a><a class="btn ghost sm" href="#voicequiz-${c.slug}">Voice quiz</a></div></article>`).join('')}</div>`;
+
+async function tutorSend(q, extra){
+  const c = byId(TUT.cid); if (!c || TUT.busy) return; q = String(q || '').trim(); if (!q) return;
+  TUT.msgs.push({who:'me', text:q}); TUT.busy = true; drawChat();
+  if (!TUT.ready) await tutorEngines();
+  const a = await tutorAnswer(c, q, extra); TUT.busy = false; TUT.msgs.push({who:'ai', ...a}); TUT.msgs = TUT.msgs.slice(-30);
+  log(`Asked the tutor: ${q.slice(0, 80)}`); drawChat(); const el = $('#tlast'); if (el) el.scrollIntoView({block:'nearest'});
+}
+function drawChat(){ const el = $('#tchat'); if (!el) return redraw(); const c = byId(TUT.cid); el.innerHTML = chatHTML(c); const l = $('#tlast'); if (l) l.scrollIntoView({block:'nearest'}); }
+
+/* ---------- Quiz me (in the chat) ---------- */
+function pickQuizItem(c){
+  const lastQ = TUT.msgs.filter(m => m.who === 'me').pop(), R = lastQ ? passages(c, lastQ.text, 12).filter(x => x.d.qi !== undefined) : [];
+  const missed = missedIn(c), pool = R.length ? R.map(x => x.d.qi) : missed.length ? missed : c.questions.map((_, i) => i);
+  return pool[Math.floor(Math.random() * pool.length)];
+}
+function quizCard(c){ const Z = TUT.quiz, q = c.questions[Z.qi];
+  return `<div class="band qbox tquiz" style="box-shadow:none"><p class="small muted" style="margin:0">Quick quiz</p><p style="font-weight:600">${esc(q.q)}</p><div class="opts">${q.choices.map((ch, n) => { const cls = Z.picked === undefined ? '' : n === q.answer ? 'right' : n === Z.picked ? 'wrong' : '';
+    return `<button class="opt ${cls}" data-act="tutorPick" data-n="${n}" ${Z.picked === undefined ? '' : 'disabled'}><span class="k">${'ABCD'[n]}</span><span>${esc(ch)}</span></button>`; }).join('')}</div></div>`; }
+function recordAnswer(cid, qi, ok){ S.questionAttempts++; if (ok) S.correctAnswers++; S.qLast[cid + ':' + qi] = ok ? 1 : 0;
+  if (typeof srsGrade === 'function') { const k = `q|${cid}|${qi}`; if (!ok) srsGrade(k, 0); else if (S.srs[k]) srsGrade(k, 2); } save(); }
+
+/* ---------- Explain my mistake (practice, review, diagnostics; never in timed exams) ---------- */
+async function explainMistake(c, qi, picked, box){
+  const q = c.questions[qi], right = q.choices[q.answer], mine = q.choices[picked];
+  const R = passages(c, `${q.q} ${right}`, 4), eng = TUT.ready ? engineName() : (await tutorEngines(), engineName());
+  box.innerHTML = '<p class="muted small">The tutor is looking at your answer…</p>';
+  const ask = `The learner answered a practice question wrongly. Question: ${q.q}\nChoices: ${q.choices.map((x, n) => 'ABCD'[n] + ') ' + x).join(' ')}\nLearner chose: ${mine}\nCorrect answer: ${right}\nOfficial explanation: ${q.explanation}\nExplain kindly why their choice is tempting but wrong, why the correct answer is right, and give one memory tip. End with one short self-check question.`;
+  let html, used = 'offline';
+  try {
+    if (eng === 'device' || eng === 'device-dl') { html = mdToHtml(await askDevice('COURSE PASSAGES:\n' + ctxText(R), ask)); used = 'device'; }
+    else if (eng === 'cloud') { html = mdToHtml(await askCloud(c, ctxText(R), [{role:'user', content:ask}])); used = 'cloud'; }
+  } catch (e) { html = null; }
+  if (!html) {
+    const lesson = R.find(x => x.d.li !== undefined && x.d.kind !== 'Practice explanation');
+    html = `<p><b>Why "${esc(mine)}" is tempting:</b> it ${/all|always|never|only/i.test(mine) ? 'uses an absolute word, and absolutes are rarely right in this field' : q.choices.indexOf(mine) >= 0 && mine.length > right.length + 20 ? 'sounds thorough, but extra detail does not make it answer this question' : 'is related to the topic, but it does not answer exactly what was asked'}. Reread the last line of the question and ask: which choice does that, first and best?</p>
+    <p><b>Why "${esc(right)}" is right:</b> ${esc(q.explanation)}</p>
+    ${lesson ? `<p><b>From your lesson</b> (<a href="#lesson-${c.slug}-${lesson.d.li}">Lesson ${lesson.d.li + 1}: ${esc(lesson.d.title)}</a>): ${esc(lesson.d.text.length > 500 ? lesson.d.text.slice(0, 500) + '…' : lesson.d.text)}</p>` : ''}
+    <p class="small"><b>Memory tip:</b> say the rule in your own words, out loud, then write it on a flashcard. This question is now in your spaced review, so it will come back right before you would forget it.</p>`;
+  }
+  box.innerHTML = `<div class="tutorbox"><p class="small" style="margin:0 0 6px"><b>Tutor:</b> <span class="muted">${used === 'offline' ? 'from your course' : used === 'device' ? 'on-device AI' : 'free cloud tutor'}</span></p>${html}
+    <div class="row" style="margin-top:8px"><a class="btn sm quiet" href="#tutor-${c.slug}" data-act="tutorFollow" data-c="${c.id}" data-q="${esc(q.q.slice(0, 200))}">Ask a follow-up</a>${DEV.speech ? `<button class="btn sm ghost" data-act="tutorReadBox">${PLAY}Read aloud</button>` : ''}</div></div>`;
+}
+AFTER.push(() => {
+  const fb = document.querySelector('#main .qbox .fb.bad'), next = document.getElementById('nextq');
+  if (fb && next && P && !P.exam && !P.done && /^#practice-/.test(location.hash) && !fb.querySelector('.tutorx')) {
+    next.insertAdjacentHTML('beforebegin', `<div class="tutorx noprint"><button class="btn sm quiet" data-act="tutorExplain">Explain my mistake</button></div>`);
+  }
+  const art = document.querySelector('#main article.reading'), m = location.hash.match(/^#lesson-(.+)-(\d+)$/);
+  if (art && m && !document.getElementById('lessontutor')) {
+    const c = bySlug(m[1]), i = +m[2];
+    art.insertAdjacentHTML('afterend', `<section class="band reading noprint" id="lessontutor"><h2>Ask the tutor about this lesson</h2><form data-form="lessonTutor" data-c="${c.slug}" data-i="${i}" class="row"><label class="sr" for="ltq">Your question about this lesson</label><input id="ltq" name="q" maxlength="500" placeholder="What part is unclear?" style="flex:3 1 240px"><button class="btn">Ask</button></form>
+      <div class="chips" style="margin-top:8px"><button class="chip" data-act="lessonTutorAsk" data-c="${c.slug}" data-i="${i}" data-q="Explain this lesson simply, like I'm new to it.">Explain it simply</button><button class="chip" data-act="lessonTutorAsk" data-c="${c.slug}" data-i="${i}" data-q="Give me a new real-world example of this lesson's main idea.">Another example</button><button class="chip" data-act="lessonTutorQuiz" data-c="${c.slug}" data-i="${i}">Quiz me on it</button></div></section>`);
+  }
+});
+document.addEventListener('submit', e => { const f = e.target, d = f.dataset.form;
+  if (d === 'tutor') { e.preventDefault(); const q = String(new FormData(f).get('q') || '').trim(); if (!q) { toast('Type a question first.'); return; } f.reset(); tutorSend(q); }
+  if (d === 'lessonTutor') { e.preventDefault(); const q = String(new FormData(f).get('q') || '').trim(); if (!q) { toast('Type a question first.'); return; } A.lessonTutorAsk({dataset:{c:f.dataset.c, i:f.dataset.i, q}}); }
+});
+function listenOnce(onText, onEnd){
+  const r = new SR(); r.lang = /^en/i.test(DEV.lang) ? DEV.lang : 'en-US'; r.interimResults = false; r.maxAlternatives = 3;
+  r.onresult = e => onText([...e.results[0]].map(x => x.transcript)); r.onerror = e => onEnd && onEnd(e.error); r.onend = () => onEnd && onEnd(); r.start(); return r;
+}
+Object.assign(A, {
+  tutorAsk(b){ tutorSend(b.dataset.q); },
+  tutorClear(){ TUT.msgs = []; TUT.quiz = null; redraw(); },
+  tutorMode(t){ S.tutorMode = t.value === 'offline' ? 'offline' : 'auto'; save(); redraw(); },
+  tutorCloudOn(){ S.tutorCloud = true; save(); toast('The free cloud tutor is on. You can turn it off here at any time.'); redraw(); },
+  tutorCloudOff(){ S.tutorCloud = false; save(); redraw(); },
+  tutorListen(){ if (SPK.on) { speakStop(); return; } speakStart(() => [...document.querySelectorAll('#tlast :is(p, li):not(.tiny)')]); },
+  tutorReadBox(b){ if (SPK.on) { speakStop(); return; } const box = b.closest('.tutorbox'); speakStart(() => [...box.querySelectorAll(':scope > p:not(.small), :scope li')]); },
+  tutorMic(b){ if (!SR) return; b.disabled = true; b.textContent = '🎤 Listening…';
+    try { listenOnce(t => { const i = $('#tq'); if (i) i.value = t[0]; tutorSend(t[0]); }, () => { b.disabled = false; b.textContent = '🎤 Speak'; }); } catch (e) { b.disabled = false; toast('This browser could not use the microphone.'); } },
+  tutorQuiz(){ const c = byId(TUT.cid); if (!c) return; TUT.quiz = {qi:pickQuizItem(c)}; redraw(); const z = document.querySelector('.tquiz'); if (z) z.scrollIntoView({block:'center'}); },
+  tutorPick(b){ const c = byId(TUT.cid), Z = TUT.quiz; if (!Z || Z.picked !== undefined) return; Z.picked = +b.dataset.n; const q = c.questions[Z.qi], ok = Z.picked === q.answer; recordAnswer(c.id, Z.qi, ok);
+    TUT.msgs.push({who:'me', text:`Quiz: ${q.q}  My answer: ${q.choices[Z.picked]}`});
+    TUT.msgs.push({who:'ai', html:`<p><b>${ok ? 'Correct!' : 'Not quite.'}</b> ${ok ? '' : `The answer is <b>${esc(q.choices[q.answer])}</b>.`}</p><p>${esc(q.explanation)}</p><p class="small"><button class="link ilink" data-act="tutorQuiz">Another question</button>${ok ? '' : ` · <button class="link ilink" data-act="tutorWhy" data-qi="${Z.qi}" data-n="${Z.picked}">Explain my mistake in more depth</button>`}</p>`, text:(ok ? 'Correct. ' : 'Not quite. ') + q.explanation});
+    TUT.quiz = null; redraw(); const l = $('#tlast'); if (l) l.scrollIntoView({block:'center'}); },
+  tutorWhy(b){ const c = byId(TUT.cid); TUT.msgs.push({who:'ai', html:'<div class="tw"></div>', text:''}); redraw(); const el = [...document.querySelectorAll('#tchat .tw')].pop(); explainMistake(c, +b.dataset.qi, +b.dataset.n, el).then(() => { TUT.msgs[TUT.msgs.length - 1].html = el.innerHTML; }); },
+  tutorExplain(b){ if (!P || P.picked === null) return; const it = P.list[P.i], c = byId(it.c); b.disabled = true; explainMistake(c, it.qi, P.picked, b.closest('.tutorx')); },
+  tutorFollow(b, e){ const c = byId(b.dataset.c); TUT.cid = c.id; TUT.msgs = []; TUT.lesson = null; TUT.quiz = null; TUT.pending = {q:`I missed this question: "${b.dataset.q}". Can you explain the idea behind it another way?`}; location.hash = 'tutor-' + c.slug; },
+  lessonTutorAsk(b){ const c = bySlug(b.dataset.c), i = +b.dataset.i; Object.assign(TUT, {cid:c.id, msgs:[], quiz:null, lesson:i, pending:{q:b.dataset.q, extra:`The learner is reading Lesson ${i + 1}: ${c.lessons[i].title}. Objective: ${c.lessons[i].objective}`}}); location.hash = 'tutor-' + c.slug; },
+  lessonTutorQuiz(b){ const c = bySlug(b.dataset.c), i = +b.dataset.i; Object.assign(TUT, {cid:c.id, msgs:[{who:'me', text:`Quiz me on ${c.lessons[i].title}`}], lesson:i, quiz:null, pending:{quiz:true}}); location.hash = 'tutor-' + c.slug; }
+});
+
+/* ---------- Voice quiz: #voicequiz-<course>. Hands-free where the browser can listen; tap to answer anywhere. ---------- */
+const VQ = {cid:null, list:[], i:0, score:0, picked:null, on:false, heard:'', rec:null, gen:0};
+function say(text){ return new Promise(res => { if (!DEV.speech) return res(); const u = new SpeechSynthesisUtterance(text);
+  const v = S.voice && speechSynthesis.getVoices().find(x => x.voiceURI === S.voice); if (v) { u.voice = v; u.lang = v.lang; } else u.lang = /^en/i.test(DEV.lang) ? DEV.lang : 'en-US';
+  u.rate = S.speechRate; u.onend = u.onerror = () => res(); speechSynthesis.speak(u); }); }
+function parseChoice(alts, q){
+  for (const raw of alts) { const t = ' ' + lc(raw).replace(/[^a-z0-9 ]/g, ' ') + ' ';
+    if (/\b(stop|quit|end|finish)\b/.test(t)) return 'stop'; if (/\b(repeat|again|say that)\b/.test(t)) return 'repeat'; if (/\b(skip|pass|next)\b/.test(t)) return 'skip';
+    const m = t.match(/\b(?:option|answer|letter|choice|it s|its|is)?\s*(a|b|c|d|ay|eh|bee|be|see|sea|si|dee|de)\b/); const W = {a:0, ay:0, eh:0, b:1, bee:1, be:1, c:2, see:2, sea:2, si:2, d:3, dee:3, de:3};
+    const o = t.match(/\b(first|one|second|two|third|three|fourth|four|last)\b/); const O = {first:0, one:0, second:1, two:1, third:2, three:2, fourth:3, four:3, last:q.choices.length - 1};
+    if (m && W[m[1]] !== undefined && W[m[1]] < q.choices.length && t.trim().split(' ').length <= 4) return W[m[1]];
+    if (o) return O[o[1]];
+    const tw = new Set(toks(raw)); let best = -1, bs = 0; q.choices.forEach((ch, n) => { const ct = toks(ch), hit = ct.filter(w => tw.has(w)).length / Math.max(1, ct.length); if (hit > bs) { bs = hit; best = n; } }); if (bs >= 0.5) return best;
+    if (m && W[m[1]] !== undefined && W[m[1]] < q.choices.length) return W[m[1]]; }
+  return null;
+}
+const vqQ = () => { const it = VQ.list[VQ.i]; return it && byId(it.c).questions[it.qi]; };
+CV.voicequiz = c => {
+  if (VQ.cid !== c.id) Object.assign(VQ, {cid:c.id, list:[], i:0, score:0, picked:null, on:false});
+  const q = vqQ(), done = VQ.list.length && VQ.i >= VQ.list.length;
+  return `<p class="small"><a href="#course-${c.slug}">${esc(c.title)}</a> · <a href="#tutor-${c.slug}">AI tutor</a></p><h1 tabindex="-1">Voice quiz</h1>
+  <p class="muted reading">The tutor reads each question and its choices aloud. ${SR ? 'Say the letter (for example "B") or the answer itself. You can also say "repeat", "skip" or "stop".' : 'Tap your answer. (This browser can read aloud but cannot listen; Chrome, Edge and Safari can.)'} Great for practicing on a walk, in the car as a passenger, or with tired eyes.</p>
+  ${!VQ.list.length ? `<section class="band"><h2>Start a voice quiz</h2><div class="row">${[5, 10, 20].map(n => `<button class="btn ${n === 10 ? '' : 'quiet'}" data-act="vqStart" data-n="${n}">${n} questions</button>`).join('')}${missedIn(c).length ? `<button class="btn ghost" data-act="vqStart" data-n="10" data-missed="1">My missed questions</button>` : ''}</div>
+    ${DEV.speech ? '' : '<p class="note small">This device cannot read aloud, so the quiz will show the questions on screen.</p>'}</section>`
+  : done ? `<section class="band qbox"><h2>Voice quiz complete</h2><div class="score">${VQ.score}/${VQ.list.length}</div><p>${pct(VQ.score, VQ.list.length)}% correct. Missed questions are now in your spaced review.</p><div class="row"><button class="btn" data-act="vqReset">Another voice quiz</button><a class="btn quiet" href="#tutor-${c.slug}">Talk it over with the tutor</a></div></section>`
+  : `<section class="band qbox"><div class="row" style="justify-content:space-between"><span class="muted small">Question ${VQ.i + 1} of ${VQ.list.length}</span><span class="muted small">${VQ.score} correct</span></div>${meter(pct(VQ.i, VQ.list.length))}
+    <h2 class="qtext">${esc(q.q)}</h2><div class="opts">${q.choices.map((ch, n) => { const cls = VQ.picked === null ? '' : n === q.answer ? 'right' : n === VQ.picked ? 'wrong' : ''; return `<button class="opt ${cls}" data-act="vqPick" data-n="${n}" ${VQ.picked === null ? '' : 'disabled'}><span class="k">${'ABCD'[n]}</span><span>${esc(ch)}</span></button>`; }).join('')}</div>
+    ${VQ.picked !== null ? `<div class="fb ${VQ.picked === q.answer ? 'good' : 'bad'}"><b>${VQ.picked === q.answer ? 'Correct.' : 'Not quite.'}</b> ${VQ.picked === q.answer ? '' : 'The answer is ' + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 0">${esc(q.explanation)}</p></div>` : ''}
+    <p class="small" role="status" id="vqstat">${VQ.heard ? 'Heard: "' + esc(VQ.heard) + '"' : ''}</p>
+    <div class="row">${VQ.on ? '<button class="btn quiet" data-act="vqStop">Pause voice</button>' : DEV.speech ? `<button class="btn" data-act="vqGo">${PLAY}${VQ.i || VQ.picked !== null ? 'Resume voice' : 'Start voice'}</button>` : ''}
+    ${SR && !VQ.on ? '<button class="btn quiet" data-act="vqListen">🎤 Answer by voice</button>' : ''}${VQ.picked !== null ? '<button class="btn quiet" data-act="vqNext" id="vqnext">Next question</button>' : ''}<button class="btn ghost" data-act="vqReset">End quiz</button></div></section>`}`;
+};
+async function vqRun(){
+  const g = ++VQ.gen;
+  while (VQ.on && g === VQ.gen && VQ.i < VQ.list.length) {
+    const q = vqQ(); if (!q) break;
+    if (VQ.picked === null) {
+      await say(`Question ${VQ.i + 1}. ${q.q}`); if (!VQ.on || g !== VQ.gen) return;
+      for (let n = 0; n < q.choices.length; n++) { await say(`${'ABCD'[n]}. ${q.choices[n]}`); if (!VQ.on || g !== VQ.gen) return; }
+      if (!SR) { VQ.on = false; redraw(); return; }
+      const r = await vqHear(q); if (!VQ.on || g !== VQ.gen) return;
+      if (r === 'stop') { VQ.on = false; await say('Pausing the quiz. Tap resume when you are ready.'); redraw(); return; }
+      if (r === 'repeat') continue;
+      if (r === 'skip') { VQ.i++; VQ.picked = null; redraw(); continue; }
+      if (r === null) { await say('I did not catch that. Say A, B, C or D. Or say repeat.'); const r2 = await vqHear(q); if (!VQ.on || g !== VQ.gen) return; if (typeof r2 !== 'number') { VQ.on = false; await say('Pausing. Tap your answer, or tap resume.'); redraw(); return; } vqAnswer(r2); }
+      else vqAnswer(r);
+    }
+    const ok = VQ.picked === q.answer;
+    await say(ok ? `Correct. ${q.explanation}` : `Not quite. The answer is ${'ABCD'[q.answer]}, ${q.choices[q.answer]}. ${q.explanation}`); if (!VQ.on || g !== VQ.gen) return;
+    VQ.i++; VQ.picked = null; VQ.heard = ''; redraw();
+  }
+  if (VQ.i >= VQ.list.length && VQ.on) { VQ.on = false; finishVQ(); await say(`Quiz complete. You got ${VQ.score} out of ${VQ.list.length}.`); }
+}
+function vqHear(q){ return new Promise(res => { let got = null; const st = $('#vqstat'); if (st) st.textContent = '🎤 Listening… say A, B, C or D';
+  try { VQ.rec = listenOnce(t => { VQ.heard = t[0]; got = parseChoice(t, q); }, () => { VQ.rec = null; res(got); }); } catch (e) { res('stop'); } }); }
+function vqAnswer(n){ const it = VQ.list[VQ.i], q = vqQ(); if (VQ.picked !== null || !q) return; VQ.picked = n; const ok = n === q.answer; if (ok) VQ.score++; recordAnswer(it.c, it.qi, ok); redraw(); }
+function finishVQ(){ const c = byId(VQ.cid); S.practiceHistory.unshift({course:c.id, date:new Date().toISOString(), score:VQ.score, total:VQ.list.length}); log(`Voice quiz: ${c.title}, ${VQ.score}/${VQ.list.length}`); save(); redraw(); }
+Object.assign(A, {
+  vqStart(b){ const c = byId(VQ.cid), n = +b.dataset.n, pool = b.dataset.missed ? missedIn(c) : c.questions.map((_, i) => i); Object.assign(VQ, {list:shuffle(pool).slice(0, n).map(qi => ({c:c.id, qi})), i:0, score:0, picked:null, heard:''});
+    startCourse(c); if (DEV.speech) { VQ.on = true; redraw(); vqRun(); } else redraw(); },
+  vqGo(){ VQ.on = true; redraw(); vqRun(); },
+  vqStop(){ VQ.on = false; VQ.gen = (VQ.gen || 0) + 1; if (DEV.speech) speechSynthesis.cancel(); if (VQ.rec) try { VQ.rec.abort(); } catch (e) {} redraw(); },
+  vqPick(b){ if (VQ.on) { VQ.gen++; speechSynthesis.cancel(); if (VQ.rec) try { VQ.rec.abort(); } catch (e) {} } vqAnswer(+b.dataset.n); if (VQ.on) vqRun(); },
+  vqNext(){ VQ.i++; VQ.picked = null; VQ.heard = ''; if (VQ.i >= VQ.list.length) finishVQ(); else redraw(); },
+  vqListen(){ const q = vqQ(); if (!q) return; vqHear(q).then(r => { if (typeof r === 'number') vqAnswer(r); else { const st = $('#vqstat'); if (st) st.textContent = VQ.heard ? `Heard "${VQ.heard}", but couldn't match it to a choice. Try saying just the letter.` : 'Nothing heard. Check the microphone permission.'; } }); },
+  vqReset(){ A.vqStop(); Object.assign(VQ, {list:[], i:0, score:0, picked:null}); redraw(); }
+});
+addEventListener('hashchange', () => { if (VQ.on && !location.hash.startsWith('#voicequiz-')) A.vqStop(); });
+
+/* ===================== Video and audio for every lesson =====================
+   Videos live free on YouTube (McLearn Media's channel). Each lesson shows its video when one is listed, and every lesson
+   can always be heard with the device's own voice (full lesson or a 2-minute summary).
+
+   HOW TO ADD A VIDEO (no rebuild needed):
+   1. Record the lesson using the script from the Video studio page (#studio), and upload it to YouTube
+      (Public or Unlisted).
+   2. In the Video studio, paste the YouTube link next to the lesson, then press "Copy media file".
+   3. On GitHub, open learn/media.json, replace its text with what you copied, and commit. It is live in about a minute.
+   A lesson can also carry "video" (a YouTube link or ID) and "audio" (an .mp3 link) in its course source file.
+
+   ACCESSIBILITY FIELDS (optional, per lesson in media.json):
+     "captions": true          the YouTube video has edited (not only automatic) captions
+     "mp4": "https://…mp4"     a self-hosted video instead of YouTube, played with the browser's own controls
+     "vtt": "https://…vtt"     WebVTT captions for the mp4 (shown by default)
+     "transcript": "text"      a full transcript, shown under the video or audio
+   Nothing ever plays by itself: videos load only when the learner presses play. */
+I.studio = '<rect x="3" y="6" width="13" height="12" rx="2"/><path d="M16 10l5-3v10l-5-3z"/>';
+NAV.push(['studio', 'Video studio']);
+const MEDIA = {data:{}, loaded:false, draft:null};
+function loadMedia(){ return fetch('media.json', {cache:'no-cache'}).then(r => r.ok ? r.json() : {}).catch(() => ({})).then(j => { MEDIA.data = j && typeof j === 'object' ? j : {}; MEDIA.loaded = true; }); }
+loadMedia().then(() => { if (/^#(lesson-|studio)/.test(location.hash)) redraw(); });
+const ytId = v => { v = String(v || '').trim(); const m = v.match(/(?:youtu\.be\/|v=|embed\/|shorts\/|live\/)([A-Za-z0-9_-]{11})/); return m ? m[1] : /^[A-Za-z0-9_-]{11}$/.test(v) ? v : ''; };
+function lessonMedia(c, i){ const l = c.lessons[i] || {}, m = (MEDIA.data[c.id] || {})[i] || {};
+  const https = v => /^https:\/\//.test(v || '') ? v : '';
+  return {yt:ytId(m.youtube || m.video || l.video), audio:https(m.audio || l.audio), mp4:https(m.mp4), vtt:https(m.vtt), captions:!!m.captions || !!https(m.vtt), transcript:String(m.transcript || l.transcript || ''), title:m.title || ''}; }
+
+AFTER.push(() => {
+  const m = location.hash.match(/^#lesson-(.+)-(\d+)$/), art = document.querySelector('#main article.reading'); if (!m || !art || document.getElementById('watch')) return;
+  const c = bySlug(m[1]), i = +m[2], md = lessonMedia(c, i), anchor = art.querySelector('.objective'); if (!anchor) return;
+  anchor.insertAdjacentHTML('afterend', `<section class="watch noprint" id="watch" aria-label="Watch or listen">
+    ${md.mp4 ? `<video controls preload="none" playsinline style="width:100%;border-radius:14px" title="Video: ${esc(c.lessons[i].title)}"><source src="${esc(md.mp4)}" type="video/mp4">${md.vtt ? `<track kind="captions" srclang="en" label="English" src="${esc(md.vtt)}" default>` : ''}</video>`
+      : md.yt ? `<div class="yt" data-yt="${md.yt}"><button class="ytplay" data-act="ytPlay" data-id="${md.yt}" aria-label="Play the video for this lesson: ${esc(c.lessons[i].title)}"><img src="https://i.ytimg.com/vi/${md.yt}/hqdefault.jpg" alt="" loading="lazy"><span aria-hidden="true">${PLAY}</span></button></div>` : ''}
+    ${md.mp4 || md.yt ? `<p class="tiny muted">${md.yt && !md.mp4 ? `Video plays from YouTube${navigator.onLine ? '' : ' and needs a connection'}. ` : ''}${md.captions ? 'Captions are on by default.' : md.yt ? 'Captions coming soon; YouTube\'s automatic captions are on in the meantime.' : 'Captions coming soon.'}</p>` : ''}
+    ${md.audio ? `<audio controls preload="none" src="${esc(md.audio)}" style="width:100%" title="Audio: ${esc(c.lessons[i].title)}"></audio>` : ''}
+    ${md.yt || md.mp4 || md.audio ? `<details><summary>Transcript</summary>${md.transcript ? paras(md.transcript) : '<p class="small">A word-for-word transcript is coming soon. The full lesson text on this page covers everything in the recording.</p>'}</details>` : ''}
+    <div class="row">${DEV.speech ? `<button class="btn sm quiet" data-act="listenSummary" data-c="${c.slug}" data-i="${i}">${PLAY}2-minute audio summary</button>` : ''}
+    ${md.yt ? '' : '<span class="tiny muted">Video for this lesson is coming. Until then, listen with your device\'s voice.</span>'}</div></section>`);
+});
+function summaryText(c, i){ const l = c.lessons[i], ideas = keyIdeas(l, 7);
+  return [`Lesson ${i + 1}: ${l.title}. In two minutes.`, `By the end, you should be able to ${String(l.objective || '').replace(/^[A-Z]/, x => x.toLowerCase())}`, ...ideas,
+    (l.terms || []).length ? 'Key terms: ' + l.terms.slice(0, 5).map(t => t.t + ', ' + firstSentence(t.d)).join('. ') + '.' : '', 'Now try the quick check to lock it in.'].filter(Boolean); }
+
+/* ---------- Video scripts, written from each lesson ---------- */
+const wordsIn = t => String(t || '').split(/\s+/).filter(Boolean).length;
+function videoScript(c, i){
+  const l = c.lessons[i], ideas = keyIdeas(l, 8), ex = String(l.example || '').split(/\n\s*\n/).map(p => p.trim()).filter(Boolean), q = (l.quiz || [])[0], nx = c.lessons[i + 1];
+  const S1 = [];
+  S1.push(['TITLE CARD', `McLearn Media · ${c.title}\nLesson ${i + 1}: ${l.title}`]);
+  S1.push(['HOOK (about 15 seconds)', `Welcome back to McLearn Media. In this lesson, "${l.title}," you'll learn to ${String(l.objective || '').replace(/^[A-Z]/, x => x.toLowerCase()).replace(/\.$/, '')}. ${c.division === 'academic' ? 'This shows up on the test, so stay with me.' : 'Let\'s get into it.'}`]);
+  ideas.forEach((t, k) => { const term = (l.terms || []).find(x => lc(t).includes(lc(x.t)));
+    S1.push([`TEACH ${k + 1}`, `${t}${term ? `\n[ON SCREEN: ${term.t}: ${term.d}]` : `\n[ON SCREEN: ${t.split(/[,:;]/)[0].slice(0, 70)}]`}`]); });
+  if (ex.length) S1.push(['SHOW ME: WORKED EXAMPLE', ex.slice(0, 3).join('\n\n') + '\n[ON SCREEN: walk through each step as you say it]']);
+  if ((l.terms || []).length) S1.push(['KEY TERMS RECAP', l.terms.map(t => `${t.t}: ${t.d}`).join('\n')]);
+  if (q) S1.push(['CHECK YOURSELF', `Pause the video and answer this:\n${q.q}\n${q.choices.map((x, n) => 'ABCD'[n] + ') ' + x).join('\n')}\n[PAUSE 3 SECONDS]\nThe answer is ${'ABCD'[q.answer]}: ${q.choices[q.answer]}. ${q.explanation}`]);
+  S1.push(['CLOSE (about 15 seconds)', `That's ${l.title}. Open the McLearn Learning HQ app to do the quick check, try the practice exercises and ask the AI tutor anything you're unsure about.${nx ? ` Next up: "${nx.title}."` : ' You have reached the end of this course. Take the final practice test next.'} See you there.`]);
+  const words = S1.reduce((n, s) => n + wordsIn(s[1].replace(/\[[^\]]*\]/g, '')), 0);
+  return {parts:S1, words, min:Math.max(1, Math.round(words / 140))};
+}
+const scriptText = (c, i) => { const s = videoScript(c, i); return `VIDEO SCRIPT · ${c.title} · Lesson ${i + 1}: ${c.lessons[i].title}\nAbout ${s.min} minute${s.min === 1 ? '' : 's'} at a relaxed pace (${s.words} words). Lines in [brackets] are on-screen or production notes, not spoken.\n\n` + s.parts.map(([h, t]) => `== ${h} ==\n${t}`).join('\n\n') + `\n\nSuggested YouTube title: ${c.lessons[i].title} | ${c.title} | McLearn Media\nSuggested description: ${c.lessons[i].objective} Free lesson, practice and AI tutor: https://mclearn-media.pages.dev/learn/#lesson-${c.slug}-${i}${c.division === 'academic' ? '\nIndependent study material. Not affiliated with or endorsed by ' + (c.publisher || 'the test publisher') + '.' : ''}`; };
+function dl(name, text, type){ const blob = new Blob([text], {type:type || 'text/plain'}), url = URL.createObjectURL(blob), a = document.createElement('a'); a.href = url; a.download = name; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 1000); }
+
+const ST = {cid:null, open:null};
+V.studio = () => {
+  const c = byId(ST.cid) || courses.find(x => FULL[x.id]) || courses[0]; ST.cid = c.id;
+  if (FULL[c.id] && !c.full) { ensureFull(c).then(() => location.hash === '#studio' && redraw()); return `<h1 tabindex="-1">Video studio</h1><p class="muted">Opening ${esc(c.title)}…</p>`; }
+  const D = MEDIA.draft || (MEDIA.draft = JSON.parse(JSON.stringify(MEDIA.data || {}))), cm = D[c.id] || {}, have = c.lessons.filter((_, i) => lessonMedia(c, i).yt).length;
+  return `<h1 tabindex="-1">Video studio</h1><p class="muted reading">For McLearn Media staff. Every lesson has a ready-to-record video script written from the lesson itself. Record it, upload it free to YouTube, then paste the link here so the video appears at the top of the lesson for every learner.</p>
+  <section class="band"><div class="row"><label for="stc">Course</label><select id="stc" data-act="studioCourse" style="width:auto">${courses.filter(x => FULL[x.id]).map(x => opt(x.id, c.id, x.title)).join('')}</select>
+    <button class="btn sm quiet" data-act="studioAll">Download all ${c.lessons.length} scripts</button></div>
+    <p class="small" style="margin-top:10px">${have} of ${c.lessons.length} lessons have a video. Learners can always listen to any lesson with their device's voice.</p></section>
+  <section class="band"><h2>Lessons</h2><ol class="lessons">${c.lessons.map((l, i) => { const md = lessonMedia(c, i), s = videoScript(c, i), cur = (cm[i] || {}).youtube || '';
+    return `<li class="${md.yt ? 'done' : ''}"><span class="n" aria-hidden="true">${md.yt ? '▶' : i + 1}</span><div><b>${esc(l.title)}</b><small>Script: about ${s.min} min · ${md.yt ? 'video live' : 'no video yet'}</small>
+      <div class="row" style="margin-top:6px"><label class="sr" for="yt${i}">YouTube link for lesson ${i + 1}</label><input id="yt${i}" data-yt="${i}" value="${esc(cur)}" placeholder="Paste YouTube link" style="flex:2 1 200px">
+      <button class="btn sm quiet" data-act="studioScript" data-i="${i}">${ST.open === i ? 'Hide script' : 'Script'}</button><button class="btn sm ghost" data-act="studioDl" data-i="${i}">Download</button></div>
+      ${ST.open === i ? `<pre class="script">${esc(scriptText(c, i))}</pre><button class="btn sm quiet" data-act="studioCopy" data-i="${i}">Copy script</button>` : ''}</div></li>`; }).join('')}</ol></section>
+  <section class="band"><h2>Publish the videos</h2><p>When you have pasted links, copy the media file and paste it into <code>learn/media.json</code> on GitHub (open the file, press the pencil, replace everything, then "Commit changes"). The site updates in about a minute. No rebuild is needed.</p>
+    <div class="row"><button class="btn" data-act="studioCopyMedia">Copy media file</button><button class="btn quiet" data-act="studioDlMedia">Download media.json</button>
+    <a class="btn ghost" href="https://github.com/mclearn2025-a11y/Mclearn-Media-/edit/main/learn/media.json" target="_blank" rel="noopener">Open media.json on GitHub</a></div>
+    <h3>Recording tips</h3><ul class="small"><li>Keep each video 3 to 7 minutes. The script's timing assumes a relaxed 140 words a minute.</li><li>Turn on YouTube's automatic captions, then correct them; captions help every learner and are needed for accessibility.</li><li>Use the lesson title in the video title so learners can find it, and link back to the lesson (the script includes a description).</li><li>For exam courses, keep the line saying the course is independent and not affiliated with the test publisher.</li></ul></section>`;
+};
+document.addEventListener('input', e => { const k = e.target.dataset.yt; if (k === undefined || !MEDIA.draft || e.target.tagName !== 'INPUT') return; const cid = ST.cid, id = ytId(e.target.value);
+  MEDIA.draft[cid] = MEDIA.draft[cid] || {}; if (id) MEDIA.draft[cid][k] = {...(MEDIA.draft[cid][k] || {}), youtube:'https://youtu.be/' + id}; else if (!e.target.value.trim() && MEDIA.draft[cid][k]) delete MEDIA.draft[cid][k].youtube;
+  e.target.setAttribute('aria-invalid', String(!!e.target.value.trim() && !id)); });
+const mediaJSON = () => { const D = MEDIA.draft || MEDIA.data, out = {}; Object.keys(D).sort().forEach(cid => { const x = {}; Object.keys(D[cid] || {}).sort((a, b) => a - b).forEach(i => { const v = D[cid][i]; if (v && (v.youtube || v.audio)) x[i] = v; }); if (Object.keys(x).length) out[cid] = x; }); return JSON.stringify(out, null, 2) + '\n'; };
+Object.assign(A, {
+  ytPlay(b){ const w = b.closest('.yt'); w.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${b.dataset.id}?autoplay=1&rel=0&cc_load_policy=1&cc_lang_pref=en" title="Lesson video: ${esc(b.getAttribute('aria-label').replace(/^Play the video for this lesson: /, ''))}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>`; },
+  listenSummary(b){ if (SPK.on) { speakStop(); return; } const c = bySlug(b.dataset.c), lines = summaryText(c, +b.dataset.i); speakStart(() => lines.map(t => { const p = document.createElement('p'); p.textContent = t; return p; })); },
+  studioCourse(t){ ST.cid = t.value; ST.open = null; redraw(); },
+  studioScript(b){ ST.open = ST.open === +b.dataset.i ? null : +b.dataset.i; redraw(); },
+  studioDl(b){ const c = byId(ST.cid), i = +b.dataset.i; dl(`${c.id}-lesson-${String(i + 1).padStart(2, '0')}-script.txt`, scriptText(c, i)); },
+  studioCopy(b){ copy(scriptText(byId(ST.cid), +b.dataset.i), 'Script copied.'); },
+  studioAll(){ const c = byId(ST.cid); dl(`${c.id}-all-video-scripts.txt`, c.lessons.map((_, i) => scriptText(c, i)).join('\n\n' + '='.repeat(60) + '\n\n')); },
+  studioCopyMedia(){ copy(mediaJSON(), 'Media file copied. Paste it into learn/media.json on GitHub.'); },
+  studioDlMedia(){ dl('media.json', mediaJSON(), 'application/json'); }
+});
+
+/* ===================== Optional accounts and cloud sync =====================
+   The app never needs an account: everything works offline on the device. Signing in (free) adds:
+   progress synced across devices, study groups, classes, verifiable certificates and a public portfolio.
+   Server: functions/api/[[path]].js on Cloudflare Pages Functions + D1 (free tier).
+   The sign-in token is kept apart from the learning data (key CLOUD_KEY), so backups never contain it. */
+I.account = '<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4.5-6 8-6s7 2 8 6"/><path d="M18 3l3 3-3 3"/>';
+NAV.push(['account', 'Account and sync']);
+const CLOUD_KEY = 'mclearn_cloud_v1';
+const CL = (() => { try { return {token:null, user:null, base:0, dirty:false, last:null, ...JSON.parse(localStorage.getItem(CLOUD_KEY) || '{}')}; } catch (e) { return {token:null, user:null, base:0, dirty:false, last:null}; } })();
+CL.busy = false; CL.err = ''; CL.avail = null;
+const clSave = () => { try { const {busy, err, avail, ...k} = CL; localStorage.setItem(CLOUD_KEY, JSON.stringify(k)); } catch (e) {} };
+const signedIn = () => !!(CL.token && CL.user);
+apiStatus().then(s => { CL.avail = s.cloud; if (location.hash === '#account') redraw(); });
+
+async function api(path, o){
+  o = o || {}; if (!navigator.onLine) { const e = new Error('You are offline. Your progress is safe on this device and will sync when you are back online.'); e.status = 0; throw e; }
+  let r; try { r = await fetch(API + path, {method:o.method || 'GET', cache:'no-store', headers:{'content-type':'application/json', ...(CL.token ? {authorization:'Bearer ' + CL.token} : {})}, body:o.body ? JSON.stringify(o.body) : undefined}); }
+  catch (e) { const x = new Error('The McLearn server could not be reached. Your progress is safe on this device.'); x.status = 0; throw x; }
+  const j = await r.json().catch(() => ({}));
+  if (r.status === 401 && CL.token && !/^(login|signup)$/.test(path)) { Object.assign(CL, {token:null, user:null}); clSave(); toast('Please sign in again to keep syncing.'); }
+  if (!r.ok && r.status !== 409) { const e = new Error(j.error || (r.status === 404 || r.status === 405 ? 'Cloud accounts are not available on this copy of the app.' : 'The server could not finish that. Try again.')); e.status = r.status; throw e; }
+  j._status = r.status; return j;
+}
+
+/* ---------- What the server needs to show groups, classes and certificates ---------- */
+function cloudSummary(){
+  const wk = Date.now() - 7 * 864e5, cs = {};
+  courses.forEach(c => { const p = prog(c.id); if (!p.started && !p.completed.length) return;
+    const ex = S.examHistory.filter(h => h.course === c.id && !h.half).map(h => pct(h.score, h.total));
+    cs[c.id] = {title:c.title, done:p.completed.length, total:nLessons(c), list:p.completed.slice(0, 200), best:bestScore(c.id), exam:ex.length ? Math.max(...ex) : null,
+      sets:S.practiceHistory.filter(h => h.course === c.id).length, hours:Math.round((c.full ? c.readMin : nLessons(c) * 20) / 6) / 10}; });
+  const recentL = Object.values(S.lessonDates).filter(d => +new Date(d) > wk).length, recentQ = S.practiceHistory.filter(h => +new Date(h.date) > wk).reduce((n, h) => n + h.total, 0);
+  return {courses:cs, lessons:S.completedLessons.length, questions:S.questionAttempts, accuracy:S.questionAttempts ? accuracy() : null, minutes:Math.round(totalMin()), streak:streak(),
+    week:{lessons:recentL, questions:recentQ, days:new Set(S.activity.filter(a => +new Date(a.date) > wk).map(a => localDay(a.date))).size},
+    badges:typeof earnedBadges === 'function' ? earnedBadges().map(b => b.id) : [], lastActive:S.activity[0] ? S.activity[0].date : null};
+}
+
+/* ---------- Merge two saved states without losing work ---------- */
+function mergeState(a, b){
+  a = normalize(a); b = normalize(b); const o = {...b, ...a};
+  const uni = (x, y, key) => { const m = new Map(); [...(y || []), ...(x || [])].forEach(v => m.set(key ? key(v) : JSON.stringify(v), v)); return [...m.values()]; };
+  o.completedLessons = uni(a.completedLessons, b.completedLessons, v => v);
+  o.progress = {...b.progress}; Object.entries(a.progress).forEach(([k, p]) => { const q = o.progress[k]; o.progress[k] = q ? {...q, ...p, started:p.started || q.started, completed:[...new Set([...(q.completed || []), ...(p.completed || [])])].sort((x, y) => x - y), startedAt:[p.startedAt, q.startedAt].filter(Boolean).sort()[0] || null} : p; });
+  o.lessonDates = {...b.lessonDates}; Object.entries(a.lessonDates).forEach(([k, d]) => { if (!o.lessonDates[k] || d < o.lessonDates[k]) o.lessonDates[k] = d; });
+  ['questionAttempts', 'correctAnswers', 'estimatedMinutes'].forEach(k => o[k] = Math.max(a[k], b[k]));
+  o.activity = uni(a.activity, b.activity, v => v.date + v.message).sort((x, y) => y.date < x.date ? -1 : 1).slice(0, 300);
+  o.practiceHistory = uni(a.practiceHistory, b.practiceHistory, v => v.date + v.course).sort((x, y) => y.date < x.date ? -1 : 1).slice(0, 200);
+  o.examHistory = uni(a.examHistory, b.examHistory, v => (v.date || '') + v.course + v.score).sort((x, y) => (y.date || '') < (x.date || '') ? -1 : 1);
+  ['goals', 'projects', 'notes', 'requests'].forEach(k => o[k] = uni(a[k], b[k], v => v.id || JSON.stringify(v)));
+  o.lessonNotes = {...b.lessonNotes}; Object.entries(a.lessonNotes).forEach(([k, v]) => { if (!o.lessonNotes[k] || String(v).length >= String(o.lessonNotes[k]).length) o.lessonNotes[k] = v; });
+  ['qLast', 'srs', 'errs', 'recall', 'diag', 'examDate', 'passScore', 'plan', 'tdChecked', 'courseVersion'].forEach(k => o[k] = {...b[k], ...a[k]});
+  if (Array.isArray(a.badgesSeen) || Array.isArray(b.badgesSeen)) o.badgesSeen = [...new Set([...(a.badgesSeen || []), ...(b.badgesSeen || [])])];
+  o.since = [a.since, b.since].filter(Boolean).sort()[0]; o.name = a.name || b.name;
+  return normalize(o);
+}
+const realSave = save;
+const applyState = d => { S = normalize(d); realSave(); applyTheme(); applyTextSize(); };
+
+/* ---------- Sync ---------- */
+let syncTimer = null;
+save = function(){ realSave(); if (signedIn()) { CL.dirty = true; clSave(); clearTimeout(syncTimer); syncTimer = setTimeout(() => syncNow(false), 4000); } };
+async function syncNow(manual){
+  if (!signedIn() || CL.busy) return; if (!navigator.onLine) { if (manual) toast('You are offline. Sync will run when you reconnect.'); return; }
+  CL.busy = true; CL.err = '';
+  try {
+    if (CL.dirty) {
+      let r = await api('sync', {method:'PUT', body:{data:S, base:CL.base, summary:cloudSummary()}});
+      if (r._status === 409) { const srv = await api('sync'); if (srv.data) applyState(mergeState(S, srv.data)); r = await api('sync', {method:'PUT', body:{data:S, base:srv.at, summary:cloudSummary()}}); if (r._status === 409) throw new Error('Another device is syncing at the same moment. Try again in a minute.'); if (srv.data) redraw(); }
+      CL.base = r.at; CL.dirty = false;
+      if (S.pfOn && typeof portfolioPayload === 'function') api('portfolio', {method:'PUT', body:{on:true, portfolio:portfolioPayload()}}).catch(() => {});
+    } else {
+      const srv = await api('sync');
+      if (srv.at > CL.base && srv.data) { applyState(srv.data); CL.base = srv.at; redraw(); if (manual) toast('Updated with your latest progress from the cloud.'); }
+      else if (!srv.at) { const r = await api('sync', {method:'PUT', body:{data:S, base:0, summary:cloudSummary()}}); if (r.at) CL.base = r.at; }
+    }
+    CL.last = new Date().toISOString(); if (manual) toast('Synced. Your progress is saved in your account.');
+  } catch (e) { CL.err = e.message; if (manual) toast(e.message); }
+  CL.busy = false; clSave(); if (location.hash === '#account') redraw();
+}
+async function afterSignIn(j, isNew){
+  Object.assign(CL, {token:j.token, user:j.user, base:0, dirty:false}); clSave();
+  try { const srv = await api('sync');
+    if (srv.data) { const merged = S.activity.length ? mergeState(S, srv.data) : normalize(srv.data); applyState(merged); CL.base = srv.at; CL.dirty = !!S.activity.length; }
+    else CL.dirty = true;
+  } catch (e) { CL.dirty = true; }
+  clSave(); await syncNow(false); if (!S.name && CL.user.name) { S.name = CL.user.name; realSave(); }
+  log(isNew ? 'Created a McLearn account' : 'Signed in to McLearn'); redraw(); toast(isNew ? 'Account created. Your progress now syncs.' : 'Signed in. Your progress is synced.');
+}
+addEventListener('online', () => signedIn() && syncNow(false));
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && signedIn()) syncNow(false); else if (document.visibilityState === 'hidden' && signedIn() && CL.dirty) syncNow(false); });
+if (signedIn()) setTimeout(() => syncNow(false), 800);
+
+/* ---------- Account page ---------- */
+const AC = {tab:'in'};
+V.account = () => {
+  const off = CL.avail === false;
+  if (!signedIn()) return `<h1 tabindex="-1">Account and sync</h1>
+  <p class="muted reading">An account is free and optional. Everything in the app works without one, offline. With an account your progress syncs across your phone, tablet and computer, and you can join study groups and classes, earn certificates you can share and publish a portfolio.</p>
+  ${off ? `<p class="note">${navigator.onLine ? 'Cloud accounts are not available on this copy of the app right now. Your progress keeps saving on this device.' : 'You are offline. Connect to sign in. Your progress keeps saving on this device.'}</p>` : ''}
+  <section class="band" style="max-width:560px"><div class="row" role="tablist"><button class="btn ${AC.tab === 'in' ? '' : 'quiet'}" role="tab" aria-selected="${AC.tab === 'in'}" data-act="acTab" data-t="in">Sign in</button><button class="btn ${AC.tab === 'up' ? '' : 'quiet'}" role="tab" aria-selected="${AC.tab === 'up'}" data-act="acTab" data-t="up">Create a free account</button></div>
+  ${AC.tab === 'in' ? `<form data-form="signin" class="form" style="margin-top:14px"><div><label for="ah">Username</label><input id="ah" name="handle" autocomplete="username" autocapitalize="none" spellcheck="false" required></div>
+    <div><label for="ap1">Password</label><input id="ap1" name="password" type="password" autocomplete="current-password" required></div><div style="grid-column:1/-1"><button class="btn" ${CL.busy ? 'disabled' : ''}>Sign in</button></div></form>
+    <p class="tiny muted">Forgot your password? Accounts have no email, so a teacher or McLearn cannot reset it. Make a new account and restore a backup file, or keep the password in your device's password manager.</p>`
+  : `<form data-form="signup" class="form" style="margin-top:14px"><div><label for="nh">Username</label><input id="nh" name="handle" autocomplete="username" autocapitalize="none" spellcheck="false" pattern="[A-Za-z0-9_.\\-]{3,24}" maxlength="24" required><p class="tiny muted">3 to 24 letters, numbers, dots, dashes or underscores. Don't use your full name or email.</p></div>
+    <div><label for="nn">Display name</label><input id="nn" name="name" maxlength="40" value="${esc(S.name)}" placeholder="First name or nickname"></div>
+    <div><label for="np1">Password</label><input id="np1" name="password" type="password" minlength="8" autocomplete="new-password" required><p class="tiny muted">At least 8 characters.</p></div>
+    <div><label for="nr">I am a</label><select id="nr" name="role">${opt('learner', 'learner', 'Learner')}${opt('teacher', 'learner', 'Teacher or group leader (can create classes)')}</select></div>
+    <label class="check" style="grid-column:1/-1"><input type="checkbox" name="agree" required><span class="small">I am 13 or older, or my parent, guardian or teacher is setting this up with me with permission. I agree to the <a href="#terms">Terms of Use</a> and <a href="#privacy">Privacy notice</a>.</span></label>
+    <div style="grid-column:1/-1"><button class="btn" ${CL.busy ? 'disabled' : ''}>Create my free account</button></div></form>`}
+  ${CL.err ? `<p class="note small" role="alert">${esc(CL.err)}</p>` : ''}</section>
+  <section class="band"><h2>What an account stores</h2><p class="small">Your username, display name, a scrambled (hashed) password and a copy of your learning data (progress, notes, projects and settings) so it can sync. No email, phone number, payment or advertising data. You can delete the account and everything in it at any time.</p></section>`;
+  const u = CL.user;
+  return `<h1 tabindex="-1">Account and sync</h1>
+  <section class="band"><div class="sech"><div><h2>${esc(u.name)}</h2><p>@${esc(u.handle)} · ${u.role === 'teacher' ? 'Teacher account' : 'Learner account'}</p></div><button class="btn quiet" data-act="signOut">Sign out</button></div>
+  <p class="small" role="status">${CL.busy ? 'Syncing…' : CL.err ? '<span class="note">' + esc(CL.err) + '</span>' : CL.last ? `Last synced ${esc(new Date(CL.last).toLocaleString())}.${CL.dirty ? ' Changes waiting to sync.' : ''}` : 'Not synced yet.'}</p>
+  <div class="row"><button class="btn" data-act="syncNow" ${CL.busy ? 'disabled' : ''}>Sync now</button><a class="btn quiet" href="#groups">Study groups and classes</a><a class="btn quiet" href="#achievements">My badges and certificates</a></div></section>
+  <section class="band"><h2>Profile</h2><form data-form="acName" class="row"><label class="sr" for="an">Display name</label><input id="an" name="name" maxlength="40" value="${esc(u.name)}" style="flex:2 1 200px"><button class="btn quiet">Save name</button></form>
+  <p class="small" style="margin-top:12px">${u.role === 'teacher' ? 'Teacher accounts can create classes, assign lessons and see class progress.' : 'Are you a teacher or tutor? Switch to a teacher account to create classes.'} <button class="link ilink" data-act="acRole" data-r="${u.role === 'teacher' ? 'learner' : 'teacher'}">${u.role === 'teacher' ? 'Switch to a learner account' : 'Switch to a teacher account'}</button></p></section>
+  <section class="band"><h2>Change password</h2><form data-form="acPw" class="form"><div><label for="op">Current password</label><input id="op" name="password" type="password" autocomplete="current-password" required></div><div><label for="npw">New password</label><input id="npw" name="newPassword" type="password" minlength="8" autocomplete="new-password" required></div><div style="align-self:end"><button class="btn quiet">Change password</button></div></form></section>
+  <section class="band"><h2>Delete my account</h2><p class="muted small">Deletes your account, the cloud copy of your learning data, your certificates, your published portfolio and any groups or classes you lead. The progress saved on this device stays until you erase it in Settings.</p><button class="btn ghost" data-act="acDelete">Delete my account</button></section>`;
+};
+const formObj = f => Object.fromEntries(new FormData(f).entries());
+document.addEventListener('submit', async e => { const f = e.target, d = f.dataset.form; if (!['signin', 'signup', 'acName', 'acPw'].includes(d)) return; e.preventDefault();
+  const o = formObj(f); CL.err = '';
+  try {
+    if (d === 'signin' || d === 'signup') { CL.busy = true; redraw();
+      const j = await api(d === 'signin' ? 'login' : 'signup', {method:'POST', body:d === 'signin' ? {handle:o.handle, password:o.password} : {handle:o.handle, name:o.name, password:o.password, role:o.role, agree:!!o.agree}});
+      CL.busy = false; await afterSignIn(j, d === 'signup'); return; }
+    if (d === 'acName') { const j = await api('me', {method:'PATCH', body:{name:o.name}}); CL.user = j.user; clSave(); toast('Name saved.'); }
+    if (d === 'acPw') { await api('me', {method:'PATCH', body:{password:o.password, newPassword:o.newPassword}}); toast('Password changed.'); f.reset(); }
+  } catch (x) { CL.err = x.message; toast(x.message); }
+  CL.busy = false; redraw(); });
+Object.assign(A, {
+  acTab(b){ AC.tab = b.dataset.t; CL.err = ''; redraw(); },
+  syncNow(){ CL.dirty = CL.dirty || !CL.base; syncNow(true); redraw(); },
+  async signOut(){ if (CL.dirty) await syncNow(false); try { await api('logout', {method:'POST'}); } catch (e) {} Object.assign(CL, {token:null, user:null, base:0, dirty:false, last:null}); clSave(); toast('Signed out. Your progress stays on this device.'); redraw(); },
+  async acRole(b){ try { const j = await api('me', {method:'PATCH', body:{role:b.dataset.r}}); CL.user = j.user; clSave(); redraw(); } catch (e) { toast(e.message); } },
+  acDelete(){ ask('This permanently deletes your McLearn account, its cloud data, certificates, portfolio and the groups you lead. It cannot be undone.', async () => {
+    try { await api('me', {method:'DELETE'}); Object.assign(CL, {token:null, user:null, base:0, dirty:false, last:null}); clSave(); toast('Your account was deleted.'); redraw(); } catch (e) { toast(e.message); } }, 'Delete my account'); }
+});
+/* Settings page: point to the account */
+const _prefs = V.preferences;
+V.preferences = () => _prefs().replace('<section class="band"><h2>Back up your progress</h2>', `<section class="band"><h2>Account and cloud sync</h2><p>${signedIn() ? `Signed in as <b>@${esc(CL.user.handle)}</b>. Your progress syncs across your devices.` : 'Optional and free: sign in to sync your progress across devices and join study groups and classes.'}</p><a class="btn quiet" href="#account">${signedIn() ? 'Manage account' : 'Sign in or create an account'}</a></section><section class="band"><h2>Back up your progress</h2>`)
+  .replace('Everything runs in your browser; nothing is sent to a server.', 'Everything runs in your browser. Nothing is sent to a server unless you sign in to an account or turn on the cloud tutor.');
+
+/* ===================== Streaks, badges, study groups and classes =====================
+   Badges and streaks are computed from the learner's own saved data, so they work offline.
+   Study groups and classes need a free account (cloud.js). A study group shares only weekly effort
+   (lessons, questions, days active, streak, badges). In a class, the teacher also sees course progress. */
+I.achievements = '<circle cx="12" cy="9" r="6"/><path d="M9 14l-2 8 5-3 5 3-2-8"/>';
+I.groups = '<circle cx="8" cy="9" r="3"/><circle cx="16" cy="9" r="3"/><path d="M2 20c.8-3 3.2-5 6-5s5.2 2 6 5M14 15.3c.6-.2 1.3-.3 2-.3 2.8 0 5.2 2 6 5"/>';
+NAV.push(['achievements', 'Streaks and badges'], ['groups', 'Groups and classes']);
+
+/* ---------- Streaks ---------- */
+const activeDays = () => new Set([...S.activity.map(a => localDay(a.date)), ...(S.reviewDays || [])]);
+function bestStreak(){ const ds = [...activeDays()].sort(); let best = 0, run = 0, prev = null;
+  ds.forEach(d => { const t = +new Date(d + 'T12:00'); run = prev !== null && Math.round((t - prev) / 864e5) === 1 ? run + 1 : 1; prev = t; best = Math.max(best, run); }); return best; }
+const todayCount = () => S.activity.filter(a => localDay(a.date) === localDay()).length;
+const dailyGoal = () => [3, 5, 10].includes(+S.dailyGoal) ? +S.dailyGoal : 3;
+
+/* ---------- Badges: [id, name, how to earn, test] ---------- */
+const nRecall = () => Object.values(S.recall || {}).filter(r => r && r.checked).length;
+const fullExams = () => S.examHistory.filter(h => !h.half);
+const BADGES = [
+  ['first-step', 'First step', 'Complete your first lesson.', () => S.completedLessons.length >= 1],
+  ['lessons-10', 'Ten down', 'Complete 10 lessons.', () => S.completedLessons.length >= 10],
+  ['lessons-50', 'Deep diver', 'Complete 50 lessons.', () => S.completedLessons.length >= 50],
+  ['lessons-100', 'Century', 'Complete 100 lessons.', () => S.completedLessons.length >= 100],
+  ['course-1', 'Course finisher', 'Finish every lesson in a course.', () => courses.some(isDone)],
+  ['course-3', 'Triple threat', 'Finish three courses.', () => courses.filter(isDone).length >= 3],
+  ['q-100', 'Practice habit', 'Answer 100 practice questions.', () => S.questionAttempts >= 100],
+  ['q-500', 'Question crusher', 'Answer 500 practice questions.', () => S.questionAttempts >= 500],
+  ['q-1000', 'Thousand club', 'Answer 1,000 practice questions.', () => S.questionAttempts >= 1000],
+  ['sharp-80', 'Sharpshooter', 'Keep 80% accuracy over at least 100 answers.', () => S.questionAttempts >= 100 && accuracy() >= 80],
+  ['streak-3', 'Warming up', 'Study 3 days in a row.', () => bestStreak() >= 3],
+  ['streak-7', 'One-week streak', 'Study 7 days in a row.', () => bestStreak() >= 7],
+  ['streak-30', 'Unstoppable', 'Study 30 days in a row.', () => bestStreak() >= 30],
+  ['exam-1', 'Test drive', 'Finish a full-length timed practice exam.', () => fullExams().length >= 1],
+  ['exam-80', 'Exam ready', 'Score 80% or higher on a full-length practice exam.', () => fullExams().some(h => pct(h.score, h.total) >= 80)],
+  ['review-7', 'Memory builder', 'Do spaced review on 7 different days.', () => (S.reviewDays || []).length >= 7],
+  ['recall-10', 'Explainer', 'Use "Explain it back" in 10 lessons.', () => nRecall() >= 10],
+  ['tutor', 'Curious mind', 'Ask the AI tutor a question.', () => S.activity.some(a => /^Asked the (tutor|professor)/.test(a.message))],
+  ['voice', 'Hands-free', 'Finish a voice quiz.', () => S.activity.some(a => /^Voice quiz/.test(a.message))],
+  ['builder', 'Builder', 'Save a project to your portfolio.', () => S.projects.length >= 1],
+  ['goal', 'Goal getter', 'Complete a learning goal.', () => S.goals.some(g => g.done)],
+  ['team', 'Team player', 'Join or start a study group or class.', () => !!S.joinedGroup]
+];
+const earnedBadges = () => BADGES.filter(b => { try { return b[3](); } catch (e) { return false; } }).map(b => ({id:b[0], name:b[1]}));
+const BADGE_ICON = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="9" r="6"/><path d="M9 14l-2 8 5-3 5 3-2-8"/></svg>';
+AFTER.push(() => {
+  const got = earnedBadges().map(b => b.id);
+  if (!Array.isArray(S.badgesSeen)) { S.badgesSeen = got; realSave(); return; }
+  const fresh = got.filter(id => !S.badgesSeen.includes(id)); if (!fresh.length) return;
+  S.badgesSeen = [...S.badgesSeen, ...fresh]; fresh.forEach(id => { const b = BADGES.find(x => x[0] === id); log(`Earned the badge: ${b[1]}`); }); save();
+  const b = BADGES.find(x => x[0] === fresh[0]); toast(`New badge: ${b[1]}! ${fresh.length > 1 ? `(+${fresh.length - 1} more) ` : ''}See it in Streaks and badges.`);
+  if (S.vibrate && DEV.vibrate && navigator.userActivation && navigator.userActivation.hasBeenActive) try { navigator.vibrate([30, 40, 30]); } catch (e) {}
+});
+
+V.achievements = () => {
+  const st = streak(), best = bestStreak(), days = activeDays(), got = new Set(earnedBadges().map(b => b.id)), tc = todayCount(), goal = dailyGoal();
+  const cal = [...Array(35)].map((_, k) => { const d = new Date(); d.setDate(d.getDate() - (34 - k)); const ld = localDay(d); return `<i class="${days.has(ld) ? 'on' : ''}" title="${esc(d.toLocaleDateString())}${days.has(ld) ? ': studied' : ''}"></i>`; }).join('');
+  return `<h1 tabindex="-1">Streaks and badges</h1><p class="muted reading">Small, steady study beats cramming. Study a little every day to grow your streak, and earn badges for the habits that help most.</p>
+  <div class="stats"><div class="stat"><span>Current streak</span><b>${st} day${st === 1 ? '' : 's'}</b><small>${tc ? 'You studied today' : st ? 'Study today to keep it' : 'Start one today'}</small></div>
+  <div class="stat"><span>Best streak</span><b>${best} day${best === 1 ? '' : 's'}</b><small>${days.size} study day${days.size === 1 ? '' : 's'} in all</small></div>
+  <div class="stat"><span>Today</span><b>${Math.min(tc, goal)}/${goal}</b><small>learning actions toward your daily goal</small></div>
+  <div class="stat"><span>Badges</span><b>${got.size}/${BADGES.length}</b><small>earned</small></div></div>
+  <section class="sec two"><div class="band"><h2>Last 5 weeks</h2><div class="cal" role="img" aria-label="${days.size} study days. Filled squares are days you studied.">${cal}</div><p class="tiny muted">Each square is a day; filled squares are days you studied. Spaced review counts too.</p></div>
+  <div class="band"><h2>Daily goal</h2><p class="small">A learning action is finishing a lesson, a practice set, a review session, asking the tutor and similar steps.</p>${meter(pct(Math.min(tc, goal), goal))}
+    <div class="row" style="margin-top:10px">${[3, 5, 10].map(n => `<button class="chip" data-act="setDaily" data-n="${n}" aria-pressed="${goal === n}">${n} a day</button>`).join('')}</div>
+    <p class="small" style="margin-top:10px">${tc >= goal ? 'Goal met today. Nice work.' : `Next step: <a href="#coach">open today's study plan</a>.`}</p></div></section>
+  <section class="sec"><h2>Badges</h2><div class="badges">${BADGES.map(([id, name, how]) => `<div class="badge ${got.has(id) ? 'on' : ''}">${BADGE_ICON}<b>${esc(name)}</b><span>${esc(how)}</span><small>${got.has(id) ? 'Earned' : 'Not yet'}</small></div>`).join('')}</div></section>
+  ${typeof certSection === 'function' ? certSection() : ''}`;
+};
+A.setDaily = b => { S.dailyGoal = +b.dataset.n; save(); redraw(); };
+
+/* ---------- Groups and classes ---------- */
+const G = {list:null, cur:null, err:'', busy:false};
+async function loadGroups(){ try { G.list = (await api('groups')).groups; G.err = ''; if (G.list.length && !S.joinedGroup) { S.joinedGroup = true; save(); } } catch (e) { G.err = e.message; } }
+async function loadGroup(id){ try { G.cur = await api('groups/' + id); G.err = ''; } catch (e) { G.cur = null; G.err = e.message; } }
+const needSignIn = what => `<section class="band"><p>${what} need a free account, so everyone's progress can be shared safely.</p><div class="row"><a class="btn" href="#account">Sign in or create a free account</a></div><p class="tiny muted">Everything else in the app works without an account.</p></section>`;
+V.groups = () => {
+  if (!signedIn()) return `<h1 tabindex="-1">Groups and classes</h1><p class="muted reading">Study with friends in a study group, or join your teacher's class with a code.</p>${needSignIn('Study groups and classes')}`;
+  if (G.list === null) { loadGroups().then(() => location.hash === '#groups' && redraw()); return `<h1 tabindex="-1">Groups and classes</h1><p class="muted" role="status">Loading your groups…</p>`; }
+  const teacher = CL.user.role === 'teacher', cls = G.list.filter(g => g.kind === 'class'), grp = G.list.filter(g => g.kind === 'study');
+  const item = g => `<li><a href="#group/${g.id}"><b>${esc(g.name)}</b></a> <span class="tag">${g.kind === 'class' ? (g.mine ? 'My class' : 'Class') : 'Study group'}</span><br><span class="muted small">${g.n} member${g.n === 1 ? '' : 's'}${g.mine ? ` · join code <b>${esc(g.code)}</b>` : ''}</span></li>`;
+  return `<h1 tabindex="-1">Groups and classes</h1><p class="muted reading">Study groups keep friends on track together: see each other's weekly effort and cheer each other on. Classes let a teacher assign lessons and see progress.</p>
+  ${G.err ? `<p class="note">${esc(G.err)}</p>` : ''}
+  <section class="sec two"><div class="band"><h2>Join with a code</h2><form data-form="gJoin" class="row"><label class="sr" for="gc">Join code</label><input id="gc" name="code" maxlength="8" placeholder="For example K7M2QX" autocapitalize="characters" style="flex:1 1 140px;text-transform:uppercase"><button class="btn">Join</button></form>
+    <p class="tiny muted">Get the code from your group leader or teacher.</p></div>
+  <div class="band"><h2>Start a ${teacher ? 'class or study group' : 'study group'}</h2><form data-form="gNew" class="row"><label class="sr" for="gn">Name</label><input id="gn" name="name" maxlength="60" placeholder="${teacher ? 'For example: Period 3 ACT prep' : 'For example: Praxis study buddies'}" style="flex:2 1 180px">
+    ${teacher ? `<label class="sr" for="gk">Type</label><select id="gk" name="kind" style="width:auto">${opt('class', 'class', 'Class')}${opt('study', '', 'Study group')}</select>` : ''}<button class="btn quiet">Create</button></form>
+    ${teacher ? '' : '<p class="tiny muted">Teachers: switch to a teacher account on the <a href="#account">Account</a> page to create classes.</p>'}</div></section>
+  ${cls.length ? `<section class="sec band"><h2>Classes</h2><ul class="list">${cls.map(item).join('')}</ul></section>` : ''}
+  <section class="sec band"><h2>Study groups</h2>${grp.length ? `<ul class="list">${grp.map(item).join('')}</ul>` : '<p class="muted">You are not in a study group yet. Start one and share the code with a friend.</p>'}</section>`;
+};
+const ago = t => { if (!t) return 'not yet'; const d = Math.floor((Date.now() - +new Date(t)) / 864e5); return d <= 0 ? 'today' : d === 1 ? 'yesterday' : d + ' days ago'; };
+function assignStatus(a, m){ const c = (m.courses || {})[a.course]; if (!c) return [false, 'Not started'];
+  if (a.kind === 'lesson') return (c.list || []).includes(+a.target) ? [true, 'Done'] : [false, `${c.done}/${c.total} lessons`];
+  if (a.kind === 'course') return c.done >= c.total ? [true, 'Done'] : [false, `${c.done}/${c.total} lessons`];
+  if (a.kind === 'exam') return c.exam !== null && c.exam !== undefined ? [true, `Best ${c.exam}%`] : [false, 'No exam yet'];
+  return c.sets ? [true, `${c.sets} set${c.sets === 1 ? '' : 's'}, best ${c.best ?? '–'}%`] : [false, 'No practice yet']; }
+function assignLink(a){ const c = byId(a.course); if (!c) return ''; return a.kind === 'lesson' ? `#lesson-${c.slug}-${a.target}` : a.kind === 'practice' ? `#practice-${c.slug}` : `#course-${c.slug}`; }
+PV.group = id => {
+  if (!signedIn()) return `<h1 tabindex="-1">Group</h1>${needSignIn('Groups')}`;
+  if (!G.cur || G.cur.group.id !== id) { loadGroup(id).then(() => location.hash === '#group/' + id && redraw()); return `<p class="small"><a href="#groups">Groups and classes</a></p><h1 tabindex="-1">Loading…</h1>${G.err ? `<p class="note">${esc(G.err)}</p>` : ''}`; }
+  const {group:g, members, assignments:as, posts} = G.cur, cls = g.kind === 'class', me = members.find(m => m.me) || {};
+  const link = `https://mclearn-media.pages.dev/learn/#join/${g.code}`;
+  const board = members.slice().sort((a, b) => (b.week.lessons || 0) + (b.week.questions || 0) / 10 - (a.week.lessons || 0) - (a.week.questions || 0) / 10);
+  return `<p class="small"><a href="#groups">Groups and classes</a></p><div class="sech"><div><h1 tabindex="-1">${esc(g.name)}</h1><p>${cls ? 'Class' : 'Study group'} · ${g.n} member${g.n === 1 ? '' : 's'}</p></div>
+    <div class="row"><button class="btn sm quiet" data-act="gRefresh" data-id="${g.id}">Refresh</button>${g.owner ? `<button class="btn sm ghost" data-act="gDelete" data-id="${g.id}">Delete</button>` : `<button class="btn sm ghost" data-act="gLeave" data-id="${g.id}">Leave</button>`}</div></div>
+  ${g.owner ? `<section class="band"><h2>Invite ${cls ? 'students' : 'friends'}</h2><p>Join code: <b class="code">${esc(g.code)}</b></p><div class="row"><button class="btn sm" data-act="gCopy" data-t="${esc(link)}">Copy invite link</button>${navigator.share ? `<button class="btn sm quiet" data-act="gShare" data-t="${esc(link)}" data-n="${esc(g.name)}">Share</button>` : ''}</div>
+    <p class="tiny muted">Anyone with the code can join after creating a free account. ${cls ? 'Students should use a username, not their full name. Check your school\'s rules on student accounts before inviting students under 13.' : ''}</p></section>` : ''}
+  ${cls ? classBody(g, members, as) : `<section class="band"><h2>This week</h2><table class="stack"><thead><tr><th>Member</th><th class="num">Lessons</th><th class="num">Questions</th><th class="num">Days active</th><th class="num">Streak</th><th class="num">Badges</th></tr></thead><tbody>
+    ${board.map((m, k) => `<tr${m.me ? ' class="me"' : ''}><td>${k < 3 && (m.week.lessons || m.week.questions) ? ['🥇', '🥈', '🥉'][k] + ' ' : ''}${esc(m.name)}${m.me ? ' (you)' : ''}${m.role === 'owner' ? ' <span class="tag">Leader</span>' : ''}<br><span class="tiny muted">Last active ${ago(m.lastActive)}</span></td><td class="num" data-l="Lessons">${m.week.lessons || 0}</td><td class="num" data-l="Questions">${m.week.questions || 0}</td><td class="num" data-l="Days active">${m.week.days || 0}/7</td><td class="num" data-l="Streak">${m.streak}</td><td class="num" data-l="Badges">${m.badges}</td></tr>`).join('')}</tbody></table>
+    <p class="tiny muted">Members see only weekly effort, streaks and badge counts. Numbers update when each member's app syncs.</p></section>`}
+  <section class="band"><h2>${cls ? 'Announcements' : 'Message board'}</h2>${!cls || g.owner ? `<form data-form="gPost" data-id="${g.id}" class="row"><label class="sr" for="gp">Message</label><input id="gp" name="text" maxlength="500" placeholder="${cls ? 'Post an announcement for the class' : 'Cheer someone on, or plan a study session'}" style="flex:3 1 220px"><button class="btn quiet">Post</button></form>` : ''}
+    ${posts.length ? `<ul class="list" style="margin-top:12px">${posts.map(p => `<li><b>${esc(p.name)}</b> <span class="tiny muted">${esc(new Date(p.created).toLocaleString())}</span>${p.mine || g.owner ? ` <button class="link tiny" data-act="gDelPost" data-id="${g.id}" data-p="${p.id}">Delete</button>` : ''}<br>${esc(p.text)}</li>`).join('')}</ul>` : '<p class="muted small">No messages yet.</p>'}
+    <p class="tiny muted">Be kind. Don't share personal information such as phone numbers, addresses or full names.</p></section>`;
+};
+function classBody(g, members, as){
+  const studs = members.filter(m => m.role !== 'owner');
+  if (!g.owner) { const me = members.find(m => m.me) || {};
+    return `<section class="band"><h2>My assignments</h2>${as.length ? `<ul class="list">${as.map(a => { const [ok, t] = assignStatus(a, me); return `<li><span aria-hidden="true">${ok ? '✓' : '○'}</span> <a href="${assignLink(a)}"><b>${esc(a.title)}</b></a>${a.due ? ` <span class="tag ${!ok && a.due < localDay() ? 'warn' : ''}">Due ${esc(fmtDate(a.due + 'T12:00'))}</span>` : ''}<br><span class="small muted">${esc((byId(a.course) || {title:a.course}).title)} · ${ok ? 'Done' : esc(t)}</span></li>`; }).join('')}</ul>` : '<p class="muted">No assignments yet.</p>'}
+    <p class="tiny muted">Your teacher sees your progress in assigned courses after your app syncs. <button class="link ilink" data-act="syncNow">Sync now</button></p></section>`; }
+  const full = courses.filter(c => FULL[c.id]);
+  { const sc = byId(G.ac || full[0].id); if (FULL[sc.id] && !sc.full) ensureFull(sc).then(() => /^#group\//.test(location.hash) && redraw()).catch(() => {}); }
+  return `<section class="band"><h2>Assign work</h2><form data-form="gAssign" data-id="${g.id}" class="form"><div><label for="ac">Course</label><select id="ac" name="course" data-act="gAssignCourse">${full.map(c => opt(c.id, G.ac || full[0].id, c.title)).join('')}</select></div>
+    <div><label for="ak">What to do</label><select id="ak" name="kind" data-act="gAssignKind">${opt('lesson', G.ak || 'lesson', 'Read a lesson')}${opt('practice', G.ak, 'Do a practice set')}${opt('course', G.ak, 'Finish the whole course')}${EXAMS[G.ac || full[0].id] ? opt('exam', G.ak, 'Take a full practice exam') : ''}</select></div>
+    ${(G.ak || 'lesson') === 'lesson' ? (() => { const c = byId(G.ac || full[0].id); return `<div style="grid-column:span 2"><label for="al">Lesson</label><select id="al" name="target">${c.full ? c.lessons.map((l, i) => opt(String(i), '', `${i + 1}. ${l.title}`)).join('') : [...Array(nLessons(c))].map((_, i) => opt(String(i), '', 'Lesson ' + (i + 1))).join('')}</select></div>`; })() : ''}
+    <div><label for="ad">Due date (optional)</label><input id="ad" name="due" type="date"></div><div style="align-self:end"><button class="btn">Assign</button></div></form></section>
+  <section class="band"><h2>Class progress</h2>${!studs.length ? '<p class="muted">No students yet. Share the join code above.</p>' : `<div class="tablewrap"><table class="matrix"><thead><tr><th>Student</th>${as.map(a => `<th title="${esc(a.title)}">${esc(a.title.length > 28 ? a.title.slice(0, 26) + '…' : a.title)}${a.due ? `<br><span class="tiny muted">due ${esc(a.due.slice(5))}</span>` : ''}<br><button class="link tiny" data-act="gUnassign" data-id="${g.id}" data-a="${a.id}">remove</button></th>`).join('')}<th class="num">Lessons</th><th class="num">Accuracy</th><th>Last active</th><th></th></tr></thead>
+    <tbody>${studs.map(m => `<tr><td><b>${esc(m.name)}</b><br><span class="tiny muted">@${esc(m.handle)}</span></td>${as.map(a => { const [ok, t] = assignStatus(a, m); return `<td class="${ok ? 'done' : a.due && a.due < localDay() ? 'late' : ''}">${ok ? '✓ ' : ''}<span class="tiny">${esc(t)}</span></td>`; }).join('')}
+      <td class="num">${m.lessons || 0}</td><td class="num">${m.accuracy === null || m.accuracy === undefined ? '–' : m.accuracy + '%'}</td><td class="small">${ago(m.lastActive)}</td><td><button class="link tiny" data-act="gRemove" data-id="${g.id}" data-u="${m.id}">Remove</button></td></tr>`).join('')}</tbody></table></div>
+    <div class="row" style="margin-top:10px"><button class="btn sm quiet" data-act="gCsv">Download as a spreadsheet (CSV)</button></div>
+    <p class="tiny muted">Progress comes from each student's synced app and is self-recorded (students mark lessons complete). Practice and exam scores are informal and not official.</p>`}</section>`;
+}
+document.addEventListener('submit', async e => { const f = e.target, d = f.dataset.form; if (!['gJoin', 'gNew', 'gPost', 'gAssign'].includes(d)) return; e.preventDefault(); const o = formObj(f);
+  try {
+    if (d === 'gJoin') { const j = await api('groups/join', {method:'POST', body:{code:o.code}}); S.joinedGroup = true; save(); G.list = null; toast(`You joined ${j.name}.`); location.hash = 'group/' + j.id; return; }
+    if (d === 'gNew') { if (!String(o.name || '').trim()) { toast('Give it a name first.'); return; } const j = await api('groups', {method:'POST', body:{name:o.name, kind:o.kind || 'study'}}); S.joinedGroup = true; save(); G.list = null; location.hash = 'group/' + j.id; return; }
+    if (d === 'gPost') { await api(`groups/${f.dataset.id}/posts`, {method:'POST', body:{text:o.text}}); }
+    if (d === 'gAssign') { const c = byId(o.course), k = o.kind, i = +o.target || 0;
+      const title = k === 'lesson' ? `${c.full ? c.lessons[i].title : 'Lesson ' + (i + 1)}` : k === 'practice' ? `Practice set: ${c.title}` : k === 'course' ? `Finish ${c.title}` : `Full practice exam: ${c.title}`;
+      await api(`groups/${f.dataset.id}/assign`, {method:'POST', body:{course:c.id, kind:k, target:i, title, due:o.due}}); toast('Assigned.'); }
+    await loadGroup(f.dataset.id); redraw();
+  } catch (x) { toast(x.message); } });
+Object.assign(A, {
+  async gRefresh(b){ await loadGroup(b.dataset.id); redraw(); },
+  gCopy(b){ copy(b.dataset.t, 'Invite link copied.'); },
+  gShare(b){ navigator.share({title:'Join ' + b.dataset.n + ' on McLearn', text:'Join my group on McLearn Learning HQ:', url:b.dataset.t}).catch(() => {}); },
+  gLeave(b){ ask('Leave this group? You can rejoin later with the code.', async () => { try { await api(`groups/${b.dataset.id}/leave`, {method:'POST'}); G.list = null; G.cur = null; location.hash = 'groups'; } catch (e) { toast(e.message); } }, 'Leave group'); },
+  gDelete(b){ ask('Delete this group for everyone? Its members, assignments and messages are removed.', async () => { try { await api(`groups/${b.dataset.id}`, {method:'DELETE'}); G.list = null; G.cur = null; location.hash = 'groups'; } catch (e) { toast(e.message); } }, 'Delete'); },
+  async gDelPost(b){ try { await api(`groups/${b.dataset.id}/posts/${b.dataset.p}`, {method:'DELETE'}); await loadGroup(b.dataset.id); redraw(); } catch (e) { toast(e.message); } },
+  async gUnassign(b){ try { await api(`groups/${b.dataset.id}/assign/${b.dataset.a}`, {method:'DELETE'}); await loadGroup(b.dataset.id); redraw(); } catch (e) { toast(e.message); } },
+  gRemove(b){ ask('Remove this student from the class?', async () => { try { await api(`groups/${b.dataset.id}/members/${b.dataset.u}`, {method:'DELETE'}); await loadGroup(b.dataset.id); redraw(); } catch (e) { toast(e.message); } }, 'Remove'); },
+  gAssignCourse(t){ G.ac = t.value; const c = byId(t.value); if (FULL[c.id] && !c.full) ensureFull(c).then(redraw); else redraw(); },
+  gAssignKind(t){ G.ak = t.value; redraw(); },
+  gCsv(){ const {group:g, members, assignments:as} = G.cur, q = v => `"${String(v ?? '').replace(/"/g, '""')}"`;
+    const rows = [['Student', 'Username', ...as.map(a => a.title), 'Lessons completed', 'Questions answered', 'Accuracy %', 'Last active'].map(q).join(',')];
+    members.filter(m => m.role !== 'owner').forEach(m => rows.push([m.name, m.handle, ...as.map(a => assignStatus(a, m)[1]), m.lessons, m.questions, m.accuracy ?? '', m.lastActive ? localDay(m.lastActive) : ''].map(q).join(',')));
+    dl(`${g.name.replace(/[^a-z0-9]+/gi, '-')}-progress-${localDay()}.csv`, rows.join('\n'), 'text/csv'); }
+});
+/* Invite links: #join/CODE */
+PV.join = code => { if (!signedIn()) { sessionStorage.setItem('mclearn_join', code); return `<h1 tabindex="-1">Join a group</h1><p>You've been invited to join a McLearn study group or class with the code <b>${esc(code)}</b>.</p>${needSignIn('Groups')}`; }
+  api('groups/join', {method:'POST', body:{code}}).then(j => { S.joinedGroup = true; save(); G.list = null; location.replace('#group/' + j.id); }).catch(e => { $('#main').innerHTML = `<div class="band"><h1 tabindex="-1">Join a group</h1><p class="note">${esc(e.message)}</p><a class="btn" href="#groups">Groups and classes</a></div>`; });
+  return `<h1 tabindex="-1">Joining…</h1>`; };
+AFTER.push(() => { const code = sessionStorage.getItem('mclearn_join'); if (code && signedIn()) { sessionStorage.removeItem('mclearn_join'); location.hash = 'join/' + code; } });
+
+/* Home: assignments due from classes, and the streak */
+const HOMECLS = {t:0, items:[]};
+async function loadHomeAssignments(){ if (!signedIn() || Date.now() - HOMECLS.t < 120000) return; HOMECLS.t = Date.now();
+  try { const gs = (await api('groups')).groups.filter(g => g.kind === 'class' && !g.mine); const items = [];
+    for (const g of gs.slice(0, 5)) { const d = await api('groups/' + g.id), me = d.members.find(m => m.me) || {}; d.assignments.forEach(a => { if (!assignStatus(a, me)[0]) items.push({...a, cls:g.name}); }); }
+    HOMECLS.items = items.sort((a, b) => (a.due || '9') < (b.due || '9') ? -1 : 1); if (location.hash === '#home' || !location.hash) redraw(); } catch (e) {} }
+const _home2 = V.home;
+V.home = () => { loadHomeAssignments(); const html = _home2(), st = streak(), tc = todayCount(), goal = dailyGoal();
+  const asg = signedIn() && HOMECLS.items.length ? `<section class="band"><div class="sech"><div><h2>Class assignments</h2><p>${HOMECLS.items.length} to do</p></div><a class="link" href="#groups">My classes</a></div><ul class="list">${HOMECLS.items.slice(0, 4).map(a => `<li><a href="${assignLink(a)}"><b>${esc(a.title)}</b></a> <span class="muted small">· ${esc(a.cls)}${a.due ? ' · due ' + esc(fmtDate(a.due + 'T12:00')) : ''}</span></li>`).join('')}</ul></section>` : '';
+  const strk = S.activity.length ? `<a class="streak" href="#achievements" aria-label="${st}-day streak. Today ${Math.min(tc, goal)} of ${goal} learning actions."><span aria-hidden="true">🔥</span> <b>${st}</b> day streak <span class="muted small">· today ${Math.min(tc, goal)}/${goal}</span></a>` : '';
+  return html.replace('<div class="stats">', strk + asg + '<div class="stats">'); };
+
+/* ===================== Shareable certificates and the public portfolio =====================
+   Signed-in learners who finish every lesson of a course can claim a certificate of completion with its own
+   web address (#cert/<id>) that anyone can open to check it, and add it to LinkedIn. Learners can also publish
+   a portfolio page (#p/<username>) with only the items they choose. Both are optional and can be removed. */
+const CERT = {mine:null, view:{}, err:''};
+const certUrl = id => `https://mclearn-media.pages.dev/learn/#cert/${id}`;
+const pfUrl = h => `https://mclearn-media.pages.dev/learn/#p/${h}`;
+async function loadCerts(){ try { CERT.mine = (await api('certs')).certs; } catch (e) { CERT.mine = []; CERT.err = e.message; } }
+function linkedInAdd(c){ const d = new Date(c.issued + 'T12:00');
+  return 'https://www.linkedin.com/profile/add?' + new URLSearchParams({startTask:'CERTIFICATION_NAME', name:`${c.title} (course completion)`, organizationName:'McLearn Media', issueYear:String(d.getFullYear()), issueMonth:String(d.getMonth() + 1), certUrl:certUrl(c.id), certId:c.id}).toString(); }
+const linkedInShare = url => 'https://www.linkedin.com/sharing/share-offsite/?url=' + encodeURIComponent(url);
+
+function certSection(){
+  const fin = courses.filter(isDone);
+  if (!signedIn()) return `<section class="sec band"><h2>Shareable certificates</h2><p>${fin.length ? `You have finished ${fin.length} course${fin.length === 1 ? '' : 's'}. ` : ''}Sign in to a free account to turn each finished course into a certificate with its own web link that anyone can check, and add it to your LinkedIn profile.</p><a class="btn quiet" href="#account">Sign in or create a free account</a>
+    ${fin.length ? `<p class="small" style="margin-top:10px">Or print your personal completion record: ${fin.map(c => `<a href="#certificate-${c.slug}">${esc(c.title)}</a>`).join(' · ')}</p>` : ''}</section>`;
+  if (CERT.mine === null) { loadCerts().then(() => /^#(achievements|portfolio)$/.test(location.hash) && redraw()); return '<section class="sec band"><h2>Shareable certificates</h2><p class="muted">Loading…</p></section>'; }
+  const has = new Set(CERT.mine.map(c => c.course)), claim = fin.filter(c => !has.has(c.id));
+  return `<section class="sec band"><h2>Shareable certificates</h2>
+    ${CERT.mine.length ? `<ul class="list">${CERT.mine.map(c => `<li><a href="#cert/${c.id}"><b>${esc(c.title)}</b></a> <span class="muted small">· issued ${esc(fmtDate(c.issued + 'T12:00'))}</span><br><div class="row" style="margin-top:6px"><a class="btn sm" href="${esc(linkedInAdd(c))}" target="_blank" rel="noopener">Add to LinkedIn profile</a><button class="btn sm quiet" data-act="certCopy" data-id="${c.id}">Copy link</button></div></li>`).join('')}</ul>` : ''}
+    ${claim.length ? `<h3>Ready to claim</h3><ul class="list">${claim.map(c => `<li><b>${esc(c.title)}</b><br><button class="btn sm" data-act="certClaim" data-c="${c.id}" style="margin-top:6px">Get my certificate</button></li>`).join('')}</ul>` : ''}
+    ${!CERT.mine.length && !claim.length ? '<p class="muted">Finish every lesson in a course to claim a certificate for it.</p>' : ''}
+    <p class="tiny muted">McLearn certificates record that you completed every lesson of a McLearn Media course, as recorded in your account. They are not professional certifications, licenses or academic credit.</p></section>`;
+}
+PV.cert = id => {
+  const v = CERT.view[id];
+  if (!v) { api('certs/' + id).then(j => { CERT.view[id] = j.cert; }).catch(e => { CERT.view[id] = {error:e.message}; }).then(() => location.hash === '#cert/' + id && redraw()); return '<h1 tabindex="-1">Checking certificate…</h1>'; }
+  if (v.error) return `<div class="band"><h1 tabindex="-1">Certificate not found</h1><p>${esc(v.error)}</p><p class="small">Check that the link was copied in full.</p><a class="btn quiet" href="#home">Go to McLearn Learning HQ</a></div>`;
+  const c = byId(v.course), mine = CERT.mine && CERT.mine.some(x => x.id === v.id);
+  return `<div class="row noprint" style="justify-content:space-between;margin-bottom:12px"><span class="ok small">✓ Verified: this certificate is on record at McLearn Media.</span><div class="row">${mine ? `<a class="btn sm" href="${esc(linkedInAdd(v))}" target="_blank" rel="noopener">Add to LinkedIn</a><a class="btn sm quiet" href="${esc(linkedInShare(certUrl(v.id)))}" target="_blank" rel="noopener">Share on LinkedIn</a>` : ''}<button class="btn sm quiet" data-act="certCopy" data-id="${v.id}">Copy link</button><button class="btn sm quiet" data-act="print">Print or save PDF</button></div></div>
+  <div class="cert"><p class="small">McLearn Media Learning Headquarters</p><h1 tabindex="-1">Certificate of Completion</h1><p>This certifies that</p><p class="cname">${esc(v.name)}</p>
+  <p>completed all ${v.lessons} lessons of the McLearn Media course</p><p class="ctitle">${esc(v.title)}</p>
+  <p class="small">Issued ${esc(fmtDate(v.issued + 'T12:00'))}${v.hours ? ` · about ${v.hours} hours of lessons` : ''}</p>
+  <p class="small">Certificate number <b>${esc(v.id)}</b> · check it at ${esc(certUrl(v.id))}</p>
+  <p class="tiny muted">Completion is recorded by the learner in their McLearn account. This is a certificate of course completion, not a professional certification, license, endorsement or academic credit.${c && c.division === 'academic' ? ` The course is independent study material, not affiliated with or endorsed by ${esc(c.publisher || 'the test publisher')}.` : ''}</p></div>
+  <p class="noprint small" style="margin-top:14px"><a href="#explore">Explore free McLearn courses</a></p>`;
+};
+Object.assign(A, {
+  async certClaim(b){ b.disabled = true; try { CL.dirty = true; await syncNow(false); const j = await api('certs', {method:'POST', body:{course:b.dataset.c, name:S.name || CL.user.name}}); CERT.mine = null; log(`Earned a certificate: ${j.cert.title}`); toast('Certificate issued.'); location.hash = 'cert/' + j.cert.id; } catch (e) { toast(e.message); b.disabled = false; } },
+  certCopy(b){ copy(certUrl(b.dataset.id), 'Certificate link copied.'); }
+});
+/* Completion record page: offer the shareable version */
+const _certRec = CV.certificate;
+CV.certificate = c => { const html = _certRec(c); if (!isDone(c)) return html;
+  return html.replace('<div class="cert">', `<p class="note noprint" style="margin-bottom:12px">${signedIn() ? `Want a certificate with a link anyone can check, for LinkedIn or a resume? <button class="link ilink" data-act="certClaim" data-c="${c.id}">Get my shareable certificate</button>` : 'Want a certificate with a link anyone can check, for LinkedIn or a resume? <a href="#account">Sign in to a free account</a>, then return here.'}</p><div class="cert">`); };
+
+/* ---------- Public portfolio ---------- */
+const PF = {view:{}};
+function portfolioPayload(){
+  const pick = new Set(S.pfProjects || []);
+  return {headline:String(S.pfHeadline || '').slice(0, 120), bio:String(S.pfBio || '').slice(0, 800),
+    courses:courses.filter(isDone).map(c => ({id:c.id, title:c.title, division:c.division})),
+    progress:courses.filter(c => prog(c.id).started && !isDone(c)).map(c => ({title:c.title, pct:cpct(c)})),
+    projects:S.projects.filter(p => pick.has(p.id)).map(p => ({title:p.title, text:String(p.text).slice(0, 3000), course:(byId(p.course) || {title:''}).title, date:p.date})),
+    stats:{lessons:S.completedLessons.length, questions:S.questionAttempts, hours:Math.round(totalMin() / 6) / 10, streak:bestStreak(), badges:earnedBadges().map(b => b.name)}};
+}
+function publishSection(){
+  if (!signedIn()) return `<section class="sec band noprint"><h2>Share your portfolio online</h2><p>Sign in to a free account to publish a portfolio page with a link you can put on a resume or LinkedIn. You choose exactly what it shows.</p><a class="btn quiet" href="#account">Sign in or create a free account</a></section>`;
+  const on = !!S.pfOn, pick = new Set(S.pfProjects || []);
+  return `<section class="sec band noprint"><h2>Share your portfolio online</h2><p>Publish a page that shows your finished courses, certificates, badges and the projects you pick. Your notes, scores by question and anything you don't tick stay private.</p>
+    <form data-form="pf" class="form"><div style="grid-column:1/-1"><label for="pfh">Headline</label><input id="pfh" name="headline" maxlength="120" value="${esc(S.pfHeadline || '')}" placeholder="For example: Future special education teacher | Filmmaker"></div>
+    <div style="grid-column:1/-1"><label for="pfb">About me (optional)</label><textarea id="pfb" name="bio" maxlength="800">${esc(S.pfBio || '')}</textarea></div>
+    ${S.projects.length ? `<fieldset style="grid-column:1/-1"><legend class="small">Projects to show</legend>${S.projects.map(p => `<label class="check"><input type="checkbox" name="p" value="${esc(p.id)}" ${pick.has(p.id) ? 'checked' : ''}><span>${esc(p.title)}</span></label>`).join('')}</fieldset>` : ''}
+    <div style="grid-column:1/-1" class="row"><button class="btn">${on ? 'Update my public page' : 'Publish my portfolio'}</button>${on ? '<button type="button" class="btn ghost" data-act="pfOff">Make it private</button>' : ''}</div></form>
+    ${on ? `<p class="ok small" style="margin-top:12px">Live at <a href="#p/${esc(CL.user.handle)}">${esc(pfUrl(CL.user.handle))}</a> <button class="link ilink" data-act="pfCopy">Copy link</button> · <a href="${esc(linkedInShare(pfUrl(CL.user.handle)))}" target="_blank" rel="noopener">Share on LinkedIn</a></p>` : ''}</section>`;
+}
+const _pf = V.portfolio;
+V.portfolio = () => _pf() + (typeof certSection === 'function' ? certSection() : '') + publishSection();
+document.addEventListener('submit', async e => { const f = e.target; if (f.dataset.form !== 'pf') return; e.preventDefault(); const fd = new FormData(f);
+  S.pfHeadline = String(fd.get('headline') || ''); S.pfBio = String(fd.get('bio') || ''); S.pfProjects = fd.getAll('p'); S.pfOn = true; save();
+  try { await api('portfolio', {method:'PUT', body:{on:true, portfolio:portfolioPayload()}}); toast('Your portfolio page is live.'); log('Published my portfolio'); } catch (x) { S.pfOn = false; save(); toast(x.message); } redraw(); });
+Object.assign(A, {
+  async pfOff(){ try { await api('portfolio', {method:'PUT', body:{on:false, portfolio:{}}}); S.pfOn = false; save(); toast('Your portfolio is private again.'); } catch (e) { toast(e.message); } redraw(); },
+  pfCopy(){ copy(pfUrl(CL.user.handle), 'Portfolio link copied.'); }
+});
+PV.p = h => {
+  const v = PF.view[h];
+  if (!v) { api('portfolio/' + encodeURIComponent(h)).then(j => { PF.view[h] = j; }).catch(e => { PF.view[h] = {error:e.message}; }).then(() => location.hash === '#p/' + h && redraw()); return '<h1 tabindex="-1">Opening portfolio…</h1>'; }
+  if (v.error) return `<div class="band"><h1 tabindex="-1">Portfolio not available</h1><p>${esc(v.error)}</p><a class="btn quiet" href="#home">Go to McLearn Learning HQ</a></div>`;
+  const p = v.portfolio || {}, s = p.stats || {};
+  return `<div class="band"><p class="small muted">McLearn Media learning portfolio</p><h1 tabindex="-1">${esc(v.name)}</h1>${p.headline ? `<p><b>${esc(p.headline)}</b></p>` : ''}${p.bio ? paras(p.bio) : ''}
+    <div class="stats" style="margin-top:14px"><div class="stat"><span>Courses completed</span><b>${(p.courses || []).length}</b></div><div class="stat"><span>Lessons</span><b>${s.lessons || 0}</b></div><div class="stat"><span>Practice questions</span><b>${s.questions || 0}</b></div><div class="stat"><span>Study time</span><b>${s.hours || 0} h</b></div></div></div>
+  ${v.certs && v.certs.length ? `<section class="sec band"><h2>Certificates</h2><ul class="list">${v.certs.map(c => `<li><a href="#cert/${c.id}"><b>${esc(c.title)}</b></a> <span class="muted small">· ${esc(fmtDate(c.issued + 'T12:00'))} · verified</span></li>`).join('')}</ul></section>` : ''}
+  ${(p.courses || []).length ? `<section class="sec band"><h2>Completed courses</h2><ul class="list">${p.courses.map(c => `<li>${esc(c.title)}</li>`).join('')}</ul></section>` : ''}
+  ${(p.projects || []).length ? `<section class="sec band"><h2>Projects</h2>${p.projects.map(x => `<article style="margin-bottom:16px"><h3>${esc(x.title)}</h3><p class="small muted">${esc(x.course || 'Independent project')}${x.date ? ' · ' + esc(fmtDate(x.date)) : ''}</p>${paras(x.text)}</article>`).join('')}</section>` : ''}
+  ${(s.badges || []).length ? `<section class="sec band"><h2>Badges</h2><div class="chips">${s.badges.map(b => `<span class="chip">${esc(b)}</span>`).join('')}</div>${s.streak ? `<p class="small">Best study streak: ${s.streak} days</p>` : ''}</section>` : ''}
+  <p class="tiny muted">A personal learning portfolio published by the learner. Course records are not transcripts, certifications, licenses or academic credit. <a href="#explore">Explore free McLearn courses</a></p>`;
+};
+
+/* ===================== First-time walkthrough and "what to do next" =====================
+   A short tour opens once for new learners (and any time from Help or Settings). Every main screen shows one
+   clear next step at the top, so a learner always knows what to do. Edit the TOUR text freely. */
+const TOUR = [
+  ['Welcome to McLearn Learning HQ', 'Free courses for exam prep and real-world skills. Everything works on this device, even offline. No account is needed.', 'home'],
+  ['1. Pick a course', 'Open Explore, choose a course, and press Start lesson 1. Each course is a clear path of short lessons.', 'explore'],
+  ['2. Learn one lesson at a time', 'Read or listen to the lesson, look at the worked example, then answer the quick check. Stuck? Ask the AI tutor right under the lesson. When you finish, press Mark lesson complete.', null],
+  ['3. Practice and review', 'The Today tab plans your study each day: new lessons, practice questions and quick reviews of what you are about to forget. Wrong answers come with an explanation, and the tutor can explain your mistake.', 'coach'],
+  ['4. Watch your progress grow', 'Keep a daily streak, earn badges, and collect certificates and projects in your portfolio. Sign in (free, optional) to sync across devices or join a class.', 'achievements'],
+  ['You are ready', 'Look for the "Next step" bar at the top of each screen. It always tells you the best thing to do next.', null]
+];
+const TR = {i:0};
+function tourOpen(i){
+  TR.i = i || 0; document.querySelectorAll('.modal.tour').forEach(m => m.remove());
+  const [h, t, go] = TOUR[TR.i], last = TR.i === TOUR.length - 1, m = document.createElement('div'); m.className = 'modal tour';
+  m.innerHTML = `<div role="dialog" aria-modal="true" aria-labelledby="tourh"><p class="tiny muted" style="margin:0">Quick tour · ${TR.i + 1} of ${TOUR.length}</p><h2 id="tourh">${esc(h)}</h2><p>${esc(t)}</p>
+    <div class="tourdots" aria-hidden="true">${TOUR.map((_, k) => `<i class="${k === TR.i ? 'on' : ''}"></i>`).join('')}</div>
+    <div class="row"><button class="btn" data-t="next">${last ? 'Start learning' : 'Next'}</button>${TR.i ? '<button class="btn quiet" data-t="back">Back</button>' : ''}${last ? '' : '<button class="btn ghost" data-t="skip">Skip the tour</button>'}${go && !last ? `<a class="link small" href="#${go}" data-t="skip">Show me this screen</a>` : ''}</div></div>`;
+  const close = () => { m.remove(); document.removeEventListener('keydown', key); S.tourDone = true; save(); };
+  const key = e => { if (e.key === 'Escape') close(); };
+  m.addEventListener('click', e => { const b = e.target.closest('[data-t]'); if (!b) return; const t = b.dataset.t;
+    if (t === 'next') { if (last) { close(); if (!prog(courses[0].id).started && !S.activity.length) location.hash = 'explore'; } else { document.removeEventListener('keydown', key); tourOpen(TR.i + 1); } }
+    if (t === 'back') { document.removeEventListener('keydown', key); tourOpen(TR.i - 1); } if (t === 'skip') close(); });
+  document.addEventListener('keydown', key); document.body.appendChild(m); m.querySelector('[data-t=next]').focus();
+}
+A.tour = () => tourOpen(0);
+setTimeout(() => { if (!S.tourDone && !S.activity.length && /^(#home|#explore)?$/.test(location.hash) && !document.querySelector('.modal')) tourOpen(0); }, 700);
+
+/* ---------- Next step: one clear action for the current screen ---------- */
+function nextStep(){
+  const h = decodeURIComponent(location.hash.slice(1)) || 'home'; let m;
+  const r = recommend(), due = typeof dueCount === 'function' ? dueCount() : 0, last = byId(S.lastCourse);
+  const general = () => {
+    if (!S.activity.length && !courses.some(c => prog(c.id).started)) return ['Choose your first course. Most learners start with the course closest to their next test or goal.', '#explore', 'Explore courses'];
+    if (due >= 10) return [`You have ${due} review items due. A quick review keeps what you learned.`, '#review', 'Start review'];
+    if (r && !r.practice) return [`${prog(r.c.id).started ? 'Continue' : 'Start'} ${r.c.title}: Lesson ${r.i + 1}, ${r.c.lessons[r.i] ? r.c.lessons[r.i].title : ''}.`, `#lesson-${r.c.slug}-${r.i}`, prog(r.c.id).started ? 'Continue' : 'Start'];
+    if (r && r.practice) return [`Practice ${r.c.title} to lock in what you learned.`, `#practice-${r.c.slug}`, 'Practice'];
+    if (due) return [`You have ${due} review item${due === 1 ? '' : 's'} due.`, '#review', 'Review now'];
+    return ['Pick a new course or take a practice exam to stay sharp.', '#explore', 'Explore courses'];
+  };
+  if ((m = h.match(/^lesson-(.+)-(\d+)$/)) && bySlug(m[1])) { const c = bySlug(m[1]), i = +m[2], l = c.lessons[i];
+    if (!l) return null;
+    if (!done(c, i)) return [`Read this lesson${l.quiz && l.quiz.length ? ', answer the quick check' : ''}, then press Mark lesson complete at the bottom.`, '#qc', l.quiz && l.quiz.length ? 'Go to the quick check' : null];
+    return i + 1 < c.lessons.length ? [`Lesson complete. Next: Lesson ${i + 2}, ${c.lessons[i + 1].title}.`, `#lesson-${c.slug}-${i + 1}`, 'Next lesson'] : ['You finished the last lesson. Now test yourself with practice.', `#practice-${c.slug}`, 'Practice this course']; }
+  if ((m = h.match(/^course-(.+)$/)) && bySlug(m[1])) { const c = bySlug(m[1]), n = nextLesson(c);
+    if (n === null) return isDone(c) ? [`You finished every lesson. ${EXAMS[c.id] ? 'Take a full timed practice exam' : 'Take the final practice test'}, then claim your certificate.`, `#certificate-${c.slug}`, 'My certificate'] : null;
+    return [prog(c.id).started ? `Pick up where you left off: Lesson ${n + 1}, ${c.lessons[n].title}.` : 'Start with Lesson 1. Each lesson takes about 15 to 25 minutes.', `#lesson-${c.slug}-${n}`, prog(c.id).started ? 'Continue' : 'Start lesson 1']; }
+  if ((m = h.match(/^practice-(.+)$/))) { if (P && P.exam && !P.done) return null; if (P && P.done && P.missed.length) return ['Review the questions you missed below, then retry them. Missed questions also come back in your daily review.', null, null]; if (P && P.done) return general(); return ['Answer, then read the explanation, even when you are right.', null, null]; }
+  if (/^(tutor|voicequiz|professor|cards|diagnostic|guide|certificate)-/.test(h)) return null;
+  if (h === 'coach') return due ? [`Start with your ${due} review item${due === 1 ? '' : 's'}, then do today's lesson.`, '#review', 'Start review'] : general();
+  if (h === 'portfolio') return S.projects.length ? general() : ['Save your work from any lesson\'s "Apply it" task to build your portfolio.', last ? `#course-${last.slug}` : '#explore', last ? 'Open my course' : 'Explore courses'];
+  if (h === 'account' && !signedIn()) return ['An account is optional. Create one only if you want to sync devices or join a group or class.', null, null];
+  if (/^(cert|p|join|group)\//.test(h) || ['terms', 'privacy', 'studio', 'preferences', 'help', 'request'].includes(h)) return null;
+  return general();
+}
+AFTER.push(() => {
+  const main = $('#main'); if (!main || main.querySelector('.nextstep')) return; const n = nextStep(); if (!n) return;
+  const [t, href, label] = n;
+  main.insertAdjacentHTML('afterbegin', `<div class="nextstep noprint" role="note"><span><b>Next step:</b> ${esc(t)}</span>${href && label ? (href.startsWith('#') && href.length > 1 && !href.startsWith('#qc') ? `<a class="btn sm" href="${esc(href)}">${esc(label)}</a>` : `<a class="btn sm quiet" href="${esc(href)}" data-act="jump" data-id="${esc(href.slice(1))}">${esc(label)}</a>`) : ''}</div>`);
+});
+/* Help and Settings: replay the tour */
+AFTER.push(() => { if (!/^#(help|preferences)$/.test(location.hash) || document.getElementById('tourbtn')) return; const h1 = $('#main h1');
+  if (h1) h1.insertAdjacentHTML('afterend', '<p id="tourbtn" class="noprint"><button class="btn sm quiet" data-act="tour">Take the quick tour</button></p>'); });
+
 
 /* ===================== Boot ===================== */
-const NAVG = [['Learning center', ['home','explore','counselor','academic','original','professor']], ['Study', ['coach','review','practice','insights','testday']], ['My learning', ['learning','pathway','portfolio']], ['Help and info', ['help','request','terms','privacy','preferences']]];
+const NAVG = [['Learning center', ['home','explore','counselor','academic','original','tutor','professor']], ['Study', ['coach','review','practice','insights','testday']], ['My learning', ['learning','achievements','pathway','portfolio','groups']], ['Help and info', ['help','account','request','studio','terms','privacy','preferences']]];
 const navLabel = k => (NAV.find(n => n[0] === k) || [k, k])[1];
 $('#nav').innerHTML = NAVG.map(([h, ks]) => `<div class="navh">${h}</div><div class="nav">${ks.filter(k => NAV.some(n => n[0] === k)).map(k => `<a href="#${k}">${ico(k === 'preferences' ? 'settings' : I[k] ? k : ['terms','privacy'].includes(k) ? 'legal' : 'home')}${navLabel(k)}</a>`).join('')}</div>`).join('');
 $('#tabs').innerHTML = TABS.map(k => `<a href="#${k}">${ico(k)}${({home:'Home',explore:'Explore',coach:'Today',practice:'Practice',pathway:'Pathway',portfolio:'Portfolio'})[k]}</a>`).join('');
