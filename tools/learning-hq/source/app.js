@@ -58,7 +58,7 @@ const FULL = {
   leadership:{file:'courses/leadership.json', version:2, lessons:24, questions:72},
   for890:{file:'courses/for890.json', version:2, lessons:34, questions:1000},
   praxis_plt:{file:'courses/praxis_plt.json', version:2, lessons:34, questions:1000},
-  praxis5752:{file:'courses/praxis5752.json', version:2, lessons:34, questions:880},
+  praxis5752:{file:'courses/praxis5752.json', version:2, lessons:34, questions:1000},
   praxis5205:{file:'courses/praxis5205.json', version:2, lessons:34, questions:878}
 };
 const loading = {};
