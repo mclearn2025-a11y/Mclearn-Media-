@@ -572,7 +572,7 @@ function render(){
   else if ((m = h.match(/^lesson-(.+)-(\d+)$/)) && bySlug(m[1]) && bySlug(m[1]).lessons[+m[2]]) { const c = bySlug(m[1]); startCourse(c); html = V.lesson(c, +m[2]); nav = c.division; title = c.title; }
   else if ((m = h.match(/^practice-(.+)$/)) && (m[1] === 'mixed' || bySlug(m[1]))) { html = V.practice(m[1]); nav = 'practice'; }
   else if ((m = h.match(/^([a-z]+)-(.+)$/)) && CV[m[1]] && bySlug(m[2])) { const c = bySlug(m[2]); html = CV[m[1]](c); nav = m[1] === 'professor' ? 'professor' : ['tutor','voicequiz'].includes(m[1]) ? 'tutor' : 'coach'; title = c.title; }
-  else if ((m = h.match(/^([a-z]+)\/(.+)$/)) && PV[m[1]]) { html = PV[m[1]](m[2]); nav = ({group:'groups', join:'groups', cert:'achievements', p:'portfolio', instructor:'instructor'})[m[1]] || 'home'; }
+  else if ((m = h.match(/^([a-z]+)\/(.+)$/)) && PV[m[1]]) { html = PV[m[1]](m[2]); nav = ({group:'groups', join:'groups', org:'school', orgjoin:'school', cert:'achievements', p:'portfolio', instructor:'instructor'})[m[1]] || 'home'; }
   else { html = V.home(); nav = 'home'; }
   const main = $('#main'); main.innerHTML = html;
   document.querySelectorAll('.nav a,.tabs a').forEach(a => a.getAttribute('href') === '#' + nav ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));

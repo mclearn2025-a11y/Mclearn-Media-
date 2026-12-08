@@ -414,7 +414,7 @@ function writtenView(c){
       ${paras(T.prompt)}
       <label for="wd-${i}">Your response</label><textarea id="wd-${i}" rows="12" data-wrd="${esc(key)}">${esc(d)}</textarea>
       <p class="tiny muted" id="wdc-${i}">${wordCount(d)} words</p>
-      <div class="row"><button class="btn quiet" data-act="saveWritten" data-c="${c.id}" data-i="${i}">Save to my portfolio</button></div>
+      <div class="row"><button class="btn quiet" data-act="saveWritten" data-c="${c.id}" data-i="${i}">Save to my portfolio</button>${typeof sendToTeacher === 'function' ? sendToTeacher(c, i) : ''}</div>
       <h4>Scoring guide</h4>${guideTable(T)}
       <label for="wds-${i}">My score</label><select id="wds-${i}" data-wrself="${esc(key)}"><option value="">Choose…</option>${[...Array(T.points + 1)].map((_, p) => `<option value="${p}" ${sc === p ? 'selected' : ''}>${p} of ${T.points}</option>`).join('')}</select>
       <details style="margin-top:10px"><summary>Show the model response (write yours first)</summary>${paras(T.model)}${T.notes ? `<p class="small"><b>What scorers look for:</b> ${esc(T.notes)}</p>` : ''}</details></details>`; }).join('')}</section>`;

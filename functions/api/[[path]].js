@@ -1,6 +1,7 @@
 /* McLearn Learning HQ cloud API (Cloudflare Pages Functions, free tier).
    Bindings (see wrangler.toml at the repository root):
-     DB  D1 database "mclearn_learn"  accounts, sync, groups, classes, certificates, portfolios
+     DB  D1 database "mclearn_learn"  accounts, sync, groups, classes, certificates, portfolios,
+                                      schools and districts (orgs), written work sent to teachers (submissions)
      AI  Workers AI (optional)        the cloud tutor, capped well inside the free daily allowance
    Instructor Studio publishing (table "studio"): published McLearn courses, readable by everyone, written only by
    publishers. A publisher is an account with role 'owner' or 'instructor', or a username listed in the
@@ -23,7 +24,14 @@ const SCHEMA = [
   `CREATE TABLE IF NOT EXISTS certs (id TEXT PRIMARY KEY, user_id TEXT NOT NULL, course TEXT NOT NULL, title TEXT NOT NULL, name TEXT NOT NULL, issued TEXT NOT NULL, lessons INTEGER, hours REAL, UNIQUE (user_id, course))`,
   `CREATE TABLE IF NOT EXISTS usage (day TEXT NOT NULL, k TEXT NOT NULL, n INTEGER NOT NULL, PRIMARY KEY (day, k))`,
   `CREATE TABLE IF NOT EXISTS studio (id TEXT PRIMARY KEY, replaces TEXT, title TEXT NOT NULL, meta TEXT NOT NULL, data TEXT NOT NULL, version INTEGER NOT NULL, author TEXT NOT NULL, updated INTEGER NOT NULL)`,
+  `CREATE TABLE IF NOT EXISTS orgs (id TEXT PRIMARY KEY, code TEXT UNIQUE NOT NULL, name TEXT NOT NULL, kind TEXT NOT NULL, owner TEXT NOT NULL, created INTEGER NOT NULL)`,
+  `CREATE TABLE IF NOT EXISTS org_members (org_id TEXT NOT NULL, user_id TEXT NOT NULL, role TEXT NOT NULL, joined INTEGER NOT NULL, PRIMARY KEY (org_id, user_id))`,
+  `CREATE TABLE IF NOT EXISTS org_classes (org_id TEXT NOT NULL, group_id TEXT NOT NULL, added INTEGER NOT NULL, PRIMARY KEY (org_id, group_id))`,
+  `CREATE TABLE IF NOT EXISTS submissions (id TEXT PRIMARY KEY, group_id TEXT NOT NULL, user_id TEXT NOT NULL, course TEXT NOT NULL, task INTEGER NOT NULL, title TEXT NOT NULL, text TEXT NOT NULL, points INTEGER NOT NULL, created INTEGER NOT NULL, score INTEGER, feedback TEXT, graded_at INTEGER)`,
   `CREATE INDEX IF NOT EXISTS members_user ON members (user_id)`,
+  `CREATE INDEX IF NOT EXISTS orgm_user ON org_members (user_id)`,
+  `CREATE INDEX IF NOT EXISTS orgc_group ON org_classes (group_id)`,
+  `CREATE INDEX IF NOT EXISTS subs_group ON submissions (group_id, created)`,
   `CREATE INDEX IF NOT EXISTS posts_group ON posts (group_id, created)`,
   `CREATE INDEX IF NOT EXISTS assign_group ON assignments (group_id)`
 ];
@@ -161,6 +169,82 @@ async function studio(req, env, DB, me, path, M){
   return err(404, 'Not found.');
 }
 
+/* ---------- Schools and districts ---------- */
+const ORG_MAX_CLASSES = 60;
+const STAFF_ROLES = ['teacher', 'owner', 'instructor'];
+function dropGroup(DB, gid){ return ['groups WHERE id', 'members WHERE group_id', 'assignments WHERE group_id', 'posts WHERE group_id', 'submissions WHERE group_id', 'org_classes WHERE group_id'].map(t => DB.prepare(`DELETE FROM ${t} = ?`).bind(gid)); }
+function dropOrg(DB, oid){ return ['orgs WHERE id', 'org_members WHERE org_id', 'org_classes WHERE org_id'].map(t => DB.prepare(`DELETE FROM ${t} = ?`).bind(oid)); }
+function assignDone(a, s){ const c = (s.courses || {})[a.course]; if (!c) return false;
+  if (a.kind === 'lesson') return (c.list || []).includes(+a.target); if (a.kind === 'course') return c.total > 0 && c.done >= c.total;
+  if (a.kind === 'exam') return c.exam !== null && c.exam !== undefined; return !!c.sets; }
+function rollup(sums, as){
+  const wk = now() - 7 * 864e5, r = {students:sums.length, active:0, lessons:0, questions:0, accuracy:null, completion:null, assignments:as.length}; let accW = 0, accS = 0, cells = 0, done = 0;
+  for (const s of sums) { if (s.lastActive && +new Date(s.lastActive) > wk) r.active++; r.lessons += +s.lessons || 0; r.questions += +s.questions || 0;
+    if (s.accuracy !== null && s.accuracy !== undefined && s.questions) { accS += s.accuracy * s.questions; accW += s.questions; }
+    for (const a of as) { cells++; if (assignDone(a, s)) done++; } }
+  if (accW) r.accuracy = Math.round(accS / accW); if (cells) r.completion = Math.round(done / cells * 100); return r;
+}
+async function orgs(req, DB, me, path, M){
+  const staff = STAFF_ROLES.includes(me.role); let m;
+  if (path === '/orgs' && M === 'GET') return J({orgs:(await DB.prepare(`SELECT o.id, o.name, o.kind, om.role, (SELECT COUNT(*) FROM org_members x WHERE x.org_id = o.id) AS staff, (SELECT COUNT(*) FROM org_classes c WHERE c.org_id = o.id) AS classes
+    FROM orgs o JOIN org_members om ON om.org_id = o.id AND om.user_id = ? ORDER BY o.created DESC`).bind(me.id).all()).results});
+  if (path === '/orgs' && M === 'POST') { if (!staff) return err(403, 'Switch your account to a teacher account to set up a school or district.');
+    const b = await body(req) || {}, name = clean(b.name, 80), kind = b.kind === 'district' ? 'district' : 'school'; if (!name) return err(400, 'Give it a name.');
+    const n = await DB.prepare('SELECT COUNT(*) AS n FROM orgs WHERE owner = ?').bind(me.id).first(); if (n.n >= 5) return err(400, 'You can set up 5 schools or districts.');
+    const id = rid(10); let cd = code(); for (let k = 0; k < 5 && await DB.prepare('SELECT 1 FROM orgs WHERE code = ?').bind(cd).first(); k++) cd = code();
+    await DB.batch([DB.prepare('INSERT INTO orgs (id, code, name, kind, owner, created) VALUES (?, ?, ?, ?, ?, ?)').bind(id, cd, name, kind, me.id, now()), DB.prepare('INSERT INTO org_members (org_id, user_id, role, joined) VALUES (?, ?, ?, ?)').bind(id, me.id, 'admin', now())]);
+    return J({id, code:cd}); }
+  if (path === '/orgs/join' && M === 'POST') { if (!staff) return err(403, 'Only teacher accounts can join a school or district. Switch your account type on the Account page.');
+    const b = await body(req) || {}, cd = clean(b.code, 10).toUpperCase().replace(/[^A-Z0-9]/g, '');
+    const o = await DB.prepare('SELECT * FROM orgs WHERE code = ?').bind(cd).first(); if (!o) return err(404, 'No school or district has that staff code. Check it with your administrator.');
+    const n = await DB.prepare('SELECT COUNT(*) AS n FROM org_members WHERE org_id = ?').bind(o.id).first(); if (n.n >= 300) return err(400, 'This school or district has reached 300 staff.');
+    await DB.prepare('INSERT OR IGNORE INTO org_members (org_id, user_id, role, joined) VALUES (?, ?, ?, ?)').bind(o.id, me.id, 'teacher', now()).run(); return J({id:o.id, name:o.name, kind:o.kind}); }
+  if (!(m = path.match(/^\/orgs\/([a-f0-9]{20})(\/.*)?$/))) return err(404, 'Not found.');
+  const o = await DB.prepare('SELECT o.*, om.role AS myrole FROM orgs o JOIN org_members om ON om.org_id = o.id AND om.user_id = ? WHERE o.id = ?').bind(me.id, m[1]).first();
+  if (!o) return err(404, 'You are not on the staff of this school or district.');
+  const sub = m[2] || '', admin = o.myrole === 'admin';
+  if (!sub && M === 'GET') {
+    const staffRows = (await DB.prepare('SELECT u.id, u.name, u.handle, om.role, om.joined FROM org_members om JOIN users u ON u.id = om.user_id WHERE om.org_id = ? ORDER BY om.role, u.name').bind(o.id).all()).results;
+    const cls = (await DB.prepare('SELECT g.id, g.name, g.owner, u.name AS teacher FROM org_classes oc JOIN groups g ON g.id = oc.group_id JOIN users u ON u.id = g.owner WHERE oc.org_id = ? ORDER BY u.name, g.name').bind(o.id).all()).results;
+    const ids = cls.map(c => c.id), ph = ids.map(() => '?').join(',');
+    const studs = ids.length ? (await DB.prepare(`SELECT m.group_id, m.user_id, u.summary FROM members m JOIN users u ON u.id = m.user_id WHERE m.role != 'owner' AND m.group_id IN (${ph})`).bind(...ids).all()).results : [];
+    const asg = ids.length ? (await DB.prepare(`SELECT group_id, course, kind, target FROM assignments WHERE group_id IN (${ph})`).bind(...ids).all()).results : [];
+    const subs = ids.length ? (await DB.prepare(`SELECT group_id, SUM(score IS NULL) AS pending, SUM(score IS NOT NULL) AS graded, AVG(CASE WHEN score IS NOT NULL THEN score * 100.0 / points END) AS avg FROM submissions WHERE group_id IN (${ph}) GROUP BY group_id`).bind(...ids).all()).results : [];
+    const sumOf = {}, byClass = {}; studs.forEach(x => { const s = sumOf[x.user_id] || (sumOf[x.user_id] = parse(x.summary) || {}); (byClass[x.group_id] = byClass[x.group_id] || []).push(s); });
+    const asOf = {}; asg.forEach(a => (asOf[a.group_id] = asOf[a.group_id] || []).push(a));
+    const subOf = {}; subs.forEach(x => subOf[x.group_id] = {pending:+x.pending || 0, graded:+x.graded || 0, avg:x.avg === null ? null : Math.round(x.avg)});
+    const rows = cls.map(c => ({id:c.id, name:c.name, teacher:c.teacher, mine:c.owner === me.id, ...rollup(byClass[c.id] || [], asOf[c.id] || []), written:subOf[c.id] || {pending:0, graded:0, avg:null}}));
+    const all = Object.values(sumOf), tot = rollup(all, []); let cells = 0, done = 0;
+    rows.forEach(r => { if (r.completion !== null) { const n = r.students * r.assignments; cells += n; done += r.completion * n / 100; } });
+    const totals = {...tot, classes:rows.length, teachers:new Set(cls.map(c => c.owner)).size, completion:cells ? Math.round(done / cells * 100) : null,
+      written:{pending:rows.reduce((n, r) => n + r.written.pending, 0), graded:rows.reduce((n, r) => n + r.written.graded, 0)}};
+    const cmap = {}; all.forEach(s => Object.entries(s.courses || {}).forEach(([id, c]) => { const x = cmap[id] || (cmap[id] = {id, title:clean(c.title, 120), learners:0, finished:0, pct:0, exams:[]});
+      x.learners++; if (c.total && c.done >= c.total) x.finished++; x.pct += c.total ? Math.min(100, c.done / c.total * 100) : 0; if (c.exam !== null && c.exam !== undefined) x.exams.push(+c.exam); }));
+    const courses = Object.values(cmap).map(x => ({id:x.id, title:x.title, learners:x.learners, finished:x.finished, avgProgress:Math.round(x.pct / x.learners), exams:x.exams.length, avgExam:x.exams.length ? Math.round(x.exams.reduce((a, b) => a + b, 0) / x.exams.length) : null})).sort((a, b) => b.learners - a.learners);
+    const myClasses = (await DB.prepare("SELECT id, name FROM groups WHERE owner = ? AND kind = 'class' ORDER BY created DESC").bind(me.id).all()).results.map(c => ({...c, linked:ids.includes(c.id)}));
+    return J({org:{id:o.id, name:o.name, kind:o.kind, code:admin ? o.code : null, admin}, staff:staffRows.map(x => ({...x, me:x.id === me.id, classes:cls.filter(c => c.owner === x.id).length})),
+      classes:admin ? rows : rows.filter(r => r.mine), hidden:admin ? 0 : rows.filter(r => !r.mine).length, totals, courses, myClasses, maxClasses:ORG_MAX_CLASSES});
+  }
+  if (sub === '/classes' && M === 'POST') { const b = await body(req) || {}, gid = clean(b.group, 20);
+    const g = await DB.prepare("SELECT id FROM groups WHERE id = ? AND owner = ? AND kind = 'class'").bind(gid, me.id).first(); if (!g) return err(400, 'Choose one of your own classes.');
+    const n = await DB.prepare('SELECT COUNT(*) AS n FROM org_classes WHERE org_id = ?').bind(o.id).first(); if (n.n >= ORG_MAX_CLASSES) return err(400, `A school or district can link up to ${ORG_MAX_CLASSES} classes on the free plan.`);
+    await DB.prepare('INSERT OR IGNORE INTO org_classes (org_id, group_id, added) VALUES (?, ?, ?)').bind(o.id, g.id, now()).run(); return J({ok:true}); }
+  if ((m = sub.match(/^\/classes\/([a-f0-9]{20})$/)) && M === 'DELETE') {
+    const g = await DB.prepare('SELECT owner FROM groups WHERE id = ?').bind(m[1]).first(); if (!admin && (!g || g.owner !== me.id)) return err(403, 'Only the class teacher or an admin can unlink a class.');
+    await DB.prepare('DELETE FROM org_classes WHERE org_id = ? AND group_id = ?').bind(o.id, m[1]).run(); return J({ok:true}); }
+  if ((m = sub.match(/^\/members\/([a-f0-9]{24})$/))) {
+    if (!admin) return err(403, 'Only an admin can change staff.'); if (m[1] === o.owner) return err(400, 'The person who set this up stays an admin.');
+    if (M === 'DELETE') { const own = (await DB.prepare('SELECT g.id FROM org_classes oc JOIN groups g ON g.id = oc.group_id WHERE oc.org_id = ? AND g.owner = ?').bind(o.id, m[1]).all()).results;
+      await DB.batch([DB.prepare('DELETE FROM org_members WHERE org_id = ? AND user_id = ?').bind(o.id, m[1]), ...own.map(g => DB.prepare('DELETE FROM org_classes WHERE org_id = ? AND group_id = ?').bind(o.id, g.id))]); return J({ok:true}); }
+    if (M === 'PATCH') { const b = await body(req) || {}, role = b.role === 'admin' ? 'admin' : 'teacher'; await DB.prepare('UPDATE org_members SET role = ? WHERE org_id = ? AND user_id = ?').bind(role, o.id, m[1]).run(); return J({ok:true}); }
+  }
+  if (sub === '/leave' && M === 'POST') { if (o.owner === me.id) return err(400, 'You set this up. Delete it instead, or make someone else an admin first.');
+    const own = (await DB.prepare('SELECT g.id FROM org_classes oc JOIN groups g ON g.id = oc.group_id WHERE oc.org_id = ? AND g.owner = ?').bind(o.id, me.id).all()).results;
+    await DB.batch([DB.prepare('DELETE FROM org_members WHERE org_id = ? AND user_id = ?').bind(o.id, me.id), ...own.map(g => DB.prepare('DELETE FROM org_classes WHERE org_id = ? AND group_id = ?').bind(o.id, g.id))]); return J({ok:true}); }
+  if (!sub && M === 'DELETE') { if (o.owner !== me.id) return err(403, 'Only the person who set this up can delete it.'); await DB.batch(dropOrg(DB, o.id)); return J({ok:true}); }
+  return err(404, 'Not found.');
+}
+
 /* ---------- Router ---------- */
 export async function onRequest(ctx){
   const {request:req, env, params} = ctx, M = req.method, path = '/' + [].concat(params.path || []).join('/');
@@ -232,8 +316,9 @@ export async function onRequest(ctx){
     if (path === '/me' && M === 'DELETE') {
       const owned = (await DB.prepare('SELECT id FROM groups WHERE owner = ?').bind(me.id).all()).results.map(g => g.id);
       const st = [DB.prepare('DELETE FROM sessions WHERE user_id = ?').bind(me.id), DB.prepare('DELETE FROM members WHERE user_id = ?').bind(me.id), DB.prepare('DELETE FROM posts WHERE user_id = ?').bind(me.id),
-        DB.prepare('DELETE FROM certs WHERE user_id = ?').bind(me.id), DB.prepare('DELETE FROM users WHERE id = ?').bind(me.id)];
-      owned.forEach(g => st.push(DB.prepare('DELETE FROM groups WHERE id = ?').bind(g), DB.prepare('DELETE FROM members WHERE group_id = ?').bind(g), DB.prepare('DELETE FROM assignments WHERE group_id = ?').bind(g), DB.prepare('DELETE FROM posts WHERE group_id = ?').bind(g)));
+        DB.prepare('DELETE FROM certs WHERE user_id = ?').bind(me.id), DB.prepare('DELETE FROM submissions WHERE user_id = ?').bind(me.id), DB.prepare('DELETE FROM org_members WHERE user_id = ?').bind(me.id), DB.prepare('DELETE FROM users WHERE id = ?').bind(me.id)];
+      owned.forEach(g => st.push(...dropGroup(DB, g)));
+      (await DB.prepare('SELECT id FROM orgs WHERE owner = ?').bind(me.id).all()).results.forEach(o => st.push(...dropOrg(DB, o.id)));
       await DB.batch(st); return J({ok:true});
     }
 
@@ -288,9 +373,10 @@ export async function onRequest(ctx){
         const posts = (await DB.prepare('SELECT p.id, p.text, p.created, u.name, p.user_id = ? AS mine FROM posts p JOIN users u ON u.id = p.user_id WHERE p.group_id = ? ORDER BY p.created DESC LIMIT 50').bind(me.id, g.id).all()).results;
         return J({group:{id:g.id, name:g.name, kind:g.kind, code:g.code, owner, n:mem.length}, members, assignments, posts});
       }
-      if (sub === '/leave' && M === 'POST') { if (owner) return err(400, 'You lead this group. Delete it instead.'); await DB.prepare('DELETE FROM members WHERE group_id = ? AND user_id = ?').bind(g.id, me.id).run(); return J({ok:true}); }
+      if (sub === '/leave' && M === 'POST') { if (owner) return err(400, 'You lead this group. Delete it instead.');
+        await DB.batch([DB.prepare('DELETE FROM members WHERE group_id = ? AND user_id = ?').bind(g.id, me.id), DB.prepare('DELETE FROM submissions WHERE group_id = ? AND user_id = ?').bind(g.id, me.id)]); return J({ok:true}); }
       if (!sub && M === 'DELETE') { if (!owner) return err(403, 'Only the leader can delete it.');
-        await DB.batch(['groups WHERE id', 'members WHERE group_id', 'assignments WHERE group_id', 'posts WHERE group_id'].map(t => DB.prepare(`DELETE FROM ${t} = ?`).bind(g.id))); return J({ok:true}); }
+        await DB.batch(dropGroup(DB, g.id)); return J({ok:true}); }
       if (sub === '/posts' && M === 'POST') { const b = await body(req) || {}, text = clean(b.text, 500); if (!text) return err(400, 'Write a message first.');
         if (g.kind === 'class' && !owner) return err(403, 'Only the teacher can post class announcements.');
         if (!await bump(DB, 'post-' + me.id, 100)) return err(429, 'That is a lot of messages for one day. Try again tomorrow.');
@@ -302,8 +388,43 @@ export async function onRequest(ctx){
         const due = /^\d{4}-\d{2}-\d{2}$/.test(b.due || '') ? b.due : null;
         await DB.prepare('INSERT INTO assignments (id, group_id, course, kind, target, title, due, created) VALUES (?, ?, ?, ?, ?, ?, ?, ?)').bind(rid(10), g.id, course, kind, Number.isFinite(+b.target) ? +b.target : null, title, due, now()).run(); return J({ok:true}); }
       if ((m = sub.match(/^\/assign\/([a-f0-9]{20})$/)) && M === 'DELETE') { if (!owner) return err(403, 'Only the leader can remove work.'); await DB.prepare('DELETE FROM assignments WHERE id = ? AND group_id = ?').bind(m[1], g.id).run(); return J({ok:true}); }
-      if ((m = sub.match(/^\/members\/([a-f0-9]{24})$/)) && M === 'DELETE') { if (!owner || m[1] === me.id) return err(403, 'Only the leader can remove members.'); await DB.prepare('DELETE FROM members WHERE group_id = ? AND user_id = ?').bind(g.id, m[1]).run(); return J({ok:true}); }
+      if ((m = sub.match(/^\/members\/([a-f0-9]{24})$/)) && M === 'DELETE') { if (!owner || m[1] === me.id) return err(403, 'Only the leader can remove members.'); await DB.batch([DB.prepare('DELETE FROM members WHERE group_id = ? AND user_id = ?').bind(g.id, m[1]), DB.prepare('DELETE FROM submissions WHERE group_id = ? AND user_id = ?').bind(g.id, m[1])]); return J({ok:true}); }
+
+      /* Written work: a student sends a written response to the class teacher, who scores it and writes feedback */
+      if (sub === '/submissions' && M === 'GET') {
+        if (g.kind !== 'class') return err(400, 'Written work is only for classes.');
+        const rows = (await DB.prepare(`SELECT s.id, s.user_id, s.course, s.task, s.title, s.text, s.points, s.created, s.score, s.feedback, s.graded_at, u.name, u.handle FROM submissions s JOIN users u ON u.id = s.user_id
+          WHERE s.group_id = ? AND (? = 1 OR s.user_id = ?) ORDER BY s.score IS NOT NULL, s.created DESC LIMIT 300`).bind(g.id, owner ? 1 : 0, me.id).all()).results;
+        return J({submissions:rows.map(r => ({...r, mine:r.user_id === me.id}))});
+      }
+      if (sub === '/submissions' && M === 'POST') {
+        if (g.kind !== 'class') return err(400, 'Written work is only for classes.'); if (owner) return err(400, 'Teachers grade written work; students send it.');
+        const b = await body(req) || {}, course = clean(b.course, 40), title = clean(b.title, 160), text = String(b.text || '').replace(/\u0000/g, '').trim().slice(0, 20000), task = Math.max(0, Math.min(99, parseInt(b.task, 10) || 0)), points = Math.max(1, Math.min(10, parseInt(b.points, 10) || 4));
+        if (!course || !title) return err(400, 'Choose a written task first.'); if (text.length < 20) return err(400, 'Write a little more before sending it to your teacher.');
+        if (!await bump(DB, 'submit-' + me.id, 40)) return err(429, 'That is a lot of written work for one day. Try again tomorrow.');
+        const old = await DB.prepare('SELECT id FROM submissions WHERE group_id = ? AND user_id = ? AND course = ? AND task = ? AND score IS NULL').bind(g.id, me.id, course, task).first();
+        if (old) { await DB.prepare('UPDATE submissions SET text = ?, title = ?, points = ?, created = ? WHERE id = ?').bind(text, title, points, now(), old.id).run(); return J({id:old.id, updated:true}); }
+        const n = await DB.prepare('SELECT COUNT(*) AS n FROM submissions WHERE group_id = ? AND user_id = ?').bind(g.id, me.id).first(); if (n.n >= 100) return err(400, 'You have sent 100 pieces of written work to this class. Ask your teacher to clear some.');
+        const id = rid(10); await DB.prepare('INSERT INTO submissions (id, group_id, user_id, course, task, title, text, points, created) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)').bind(id, g.id, me.id, course, task, title, text, points, now()).run();
+        return J({id});
+      }
+      if ((m = sub.match(/^\/submissions\/([a-f0-9]{20})\/grade$/)) && M === 'POST') {
+        if (!owner) return err(403, 'Only the teacher can score written work.');
+        const s0 = await DB.prepare('SELECT points FROM submissions WHERE id = ? AND group_id = ?').bind(m[1], g.id).first(); if (!s0) return err(404, 'That written work is gone.');
+        const b = await body(req) || {}, clear = b.score === null || b.score === '', sc = parseInt(b.score, 10);
+        if (!clear && !(sc >= 0 && sc <= s0.points)) return err(400, `Choose a score from 0 to ${s0.points}.`);
+        await DB.prepare('UPDATE submissions SET score = ?, feedback = ?, graded_at = ? WHERE id = ?').bind(clear ? null : sc, clean(b.feedback, 2000) || null, clear ? null : now(), m[1]).run();
+        return J({ok:true});
+      }
+      if ((m = sub.match(/^\/submissions\/([a-f0-9]{20})$/)) && M === 'DELETE') {
+        await DB.prepare('DELETE FROM submissions WHERE id = ? AND group_id = ? AND ((user_id = ? AND score IS NULL) OR ? = 1)').bind(m[1], g.id, me.id, owner ? 1 : 0).run(); return J({ok:true});
+      }
     }
+
+    /* Schools and districts: staff join with a staff code, teachers link their classes, and everyone sees
+       totals across classes. Only an admin sees every class's row; teachers see their own rows. No student
+       names leave a class: the school view shows counts and averages only. */
+    if (path.startsWith('/orgs')) return orgs(req, DB, me, path, M);
     return err(404, 'Not found.');
   } catch (e) {
     return err(500, 'Something went wrong on the server. Your progress is still safe on your device.');

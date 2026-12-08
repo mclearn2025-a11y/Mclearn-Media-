@@ -116,7 +116,7 @@ function classBody(g, members, as){
   const studs = members.filter(m => m.role !== 'owner');
   if (!g.owner) { const me = members.find(m => m.me) || {};
     return `<section class="band"><h2>My assignments</h2>${as.length ? `<ul class="list">${as.map(a => { const [ok, t] = assignStatus(a, me); return `<li><span aria-hidden="true">${ok ? '✓' : '○'}</span> <a href="${assignLink(a)}"><b>${esc(a.title)}</b></a>${a.due ? ` <span class="tag ${!ok && a.due < localDay() ? 'warn' : ''}">Due ${esc(fmtDate(a.due + 'T12:00'))}</span>` : ''}<br><span class="small muted">${esc((byId(a.course) || {title:a.course}).title)} · ${ok ? 'Done' : esc(t)}</span></li>`; }).join('')}</ul>` : '<p class="muted">No assignments yet.</p>'}
-    <p class="tiny muted">Your teacher sees your progress in assigned courses after your app syncs. <button class="link ilink" data-act="syncNow">Sync now</button></p></section>`; }
+    <p class="tiny muted">Your teacher sees your progress in assigned courses after your app syncs. <button class="link ilink" data-act="syncNow">Sync now</button></p></section>${typeof writtenWork === 'function' ? writtenWork(g) : ''}`; }
   const full = courses.filter(c => FULL[c.id]);
   { const sc = byId(G.ac || full[0].id); if (FULL[sc.id] && !sc.full) ensureFull(sc).then(() => /^#group\//.test(location.hash) && redraw()).catch(() => {}); }
   return `<section class="band"><h2>Assign work</h2><form data-form="gAssign" data-id="${g.id}" class="form"><div><label for="ac">Course</label><select id="ac" name="course" data-act="gAssignCourse">${full.map(c => opt(c.id, G.ac || full[0].id, c.title)).join('')}</select></div>
@@ -127,7 +127,7 @@ function classBody(g, members, as){
     <tbody>${studs.map(m => `<tr><td><b>${esc(m.name)}</b><br><span class="tiny muted">@${esc(m.handle)}</span></td>${as.map(a => { const [ok, t] = assignStatus(a, m); return `<td class="${ok ? 'done' : a.due && a.due < localDay() ? 'late' : ''}">${ok ? '✓ ' : ''}<span class="tiny">${esc(t)}</span></td>`; }).join('')}
       <td class="num">${m.lessons || 0}</td><td class="num">${m.accuracy === null || m.accuracy === undefined ? '–' : m.accuracy + '%'}</td><td class="small">${ago(m.lastActive)}</td><td><button class="link tiny" data-act="gRemove" data-id="${g.id}" data-u="${m.id}">Remove</button></td></tr>`).join('')}</tbody></table></div>
     <div class="row" style="margin-top:10px"><button class="btn sm quiet" data-act="gCsv">Download as a spreadsheet (CSV)</button></div>
-    <p class="tiny muted">Progress comes from each student's synced app and is self-recorded (students mark lessons complete). Practice and exam scores are informal and not official.</p>`}</section>`;
+    <p class="tiny muted">Progress comes from each student's synced app and is self-recorded (students mark lessons complete). Practice and exam scores are informal and not official.</p>`}</section>${typeof writtenWork === 'function' ? writtenWork(g) : ''}`;
 }
 document.addEventListener('submit', async e => { const f = e.target, d = f.dataset.form; if (!['gJoin', 'gNew', 'gPost', 'gAssign'].includes(d)) return; e.preventDefault(); const o = formObj(f);
   try {
@@ -140,7 +140,7 @@ document.addEventListener('submit', async e => { const f = e.target, d = f.datas
     await loadGroup(f.dataset.id); redraw();
   } catch (x) { toast(x.message); } });
 Object.assign(A, {
-  async gRefresh(b){ await loadGroup(b.dataset.id); redraw(); },
+  async gRefresh(b){ if (typeof SD !== 'undefined') delete SD.subs[b.dataset.id]; await loadGroup(b.dataset.id); redraw(); },
   gCopy(b){ copy(b.dataset.t, 'Invite link copied.'); },
   gShare(b){ navigator.share({title:'Join ' + b.dataset.n + ' on McLearn', text:'Join my group on McLearn Learning HQ:', url:b.dataset.t}).catch(() => {}); },
   gLeave(b){ ask('Leave this group? You can rejoin later with the code.', async () => { try { await api(`groups/${b.dataset.id}/leave`, {method:'POST'}); G.list = null; G.cur = null; location.hash = 'groups'; } catch (e) { toast(e.message); } }, 'Leave group'); },
