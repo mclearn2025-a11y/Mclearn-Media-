@@ -2295,7 +2295,8 @@ const FULL = {
   publishing:{file:'courses/publishing.json', version:2, lessons:24, questions:72},
   ai:{file:'courses/ai.json', version:2, lessons:24, questions:72},
   leadership:{file:'courses/leadership.json', version:2, lessons:24, questions:72},
-  for890:{file:'courses/for890.json', version:2, lessons:34, questions:483}
+  for890:{file:'courses/for890.json', version:2, lessons:34, questions:483},
+  praxis_plt:{file:'courses/praxis_plt.json', version:2, lessons:34, questions:474}
 };
 const loading = {};
 function applyFull(c, d){
@@ -2732,6 +2733,18 @@ const EXAMS = {
       ['Planning, Instruction and Learning Environments', 38, ['Planning, Instruction and Learning Environments']],
       ['Assessment', 27, ['Assessment']],
       ['Professional Learning, Practice and Collaboration', 23, ['Professional Learning, Practice and Collaboration']]]}]},
+  praxis_plt:{name:'Praxis Principles of Learning and Teaching (5621, 5622, 5623, 5624)', scale:'Scaled score from 100 to 200', pass:'Each state sets its own passing score, and it differs by grade band. Look up yours on the ETS score requirements page.',
+    sections:[{name:'Selected response', count:70, minutes:80, cats:[
+      ['Students as Learners', 21, ['Students as Learners']],
+      ['Instructional Process', 21, ['Instructional Process']],
+      ['Assessment', 14, ['Assessment']],
+      ['Professional Development, Leadership and Community', 14, ['Professional Development, Leadership and Community']]]}],
+    written:{name:'Constructed response: case histories', minutes:40, slots:[['Case history 1', 'case'], ['Case history 2', 'case']], weight:.25,
+      note:'Each practice case asks two questions, like the real test, where each answer is scored 0, 1 or 2. On the real test, all 70 selected-response questions and 4 constructed responses share one 2-hour block and you manage your own time; this practice gives 80 minutes for selected response and 40 minutes for the two case histories.'},
+    official:[['ETS test page: PLT Grades K-6 (5622)', 'https://praxis.ets.org/test/5622.html', 'Official format, content outline and registration. Pages also exist for Early Childhood (5621), Grades 5-9 (5623) and Grades 7-12 (5624). When you register, ETS includes one free interactive practice test.'],
+      ['Official PLT K-6 Study Companion (PDF)', 'https://www.ets.org/pdfs/praxis/5622.pdf', 'Free. The topic list, sample questions and a sample case history with scored responses. The 5623 and 5624 companions follow the same pattern (replace 5622 in the link).'],
+      ['ETS score requirements by state', 'https://praxis.ets.org/scores', 'Look up the passing score your state requires for your grade band.']],
+    note:'Selected response is about 75% of the score and the four constructed responses about 25%. Category question counts are approximate and come from summaries of the Study Companions.'},
   for890:{name:'Foundations of Reading (890)', scale:'Scaled score from 100 to 300', pass:'Each state sets its own passing score. 240 is a common requirement (Maryland, for example, lists 240). Check your state\'s requirement on its NES or Pearson testing site.',
     sections:[{name:'Multiple choice', count:100, minutes:180, cats:[
       ['Subarea I: Foundations of Reading Development', 44, ['Foundations of Reading Development']],
