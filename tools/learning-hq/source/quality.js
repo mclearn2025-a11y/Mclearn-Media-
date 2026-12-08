@@ -50,6 +50,7 @@ Object.assign(A, {
   ulinks(t){ S.ulinks = t.checked; save(); applyA11y(); }
 });
 const a11ySettings = () => `<section class="band" id="a11y"><h2>Accessibility</h2>
+  ${typeof langSetting === 'function' ? langSetting() : ''}
   <p class="muted small">These settings stay on this device. The app also follows your device's own settings for text size, dark mode, reduced motion, high contrast and screen readers.</p>
   <div class="form"><div><label for="extTime">Extra time on timed exams</label><select id="extTime" data-act="extTime">${EXT_TIME.map(([v, t]) => opt(v, extTime(), t)).join('')}</select>
   <p class="tiny muted" style="margin-top:6px">Use this if you have, or plan to request, testing accommodations. The real test gives extra time only when the testing company approves it, so practice at the time you will actually get.</p></div></div>

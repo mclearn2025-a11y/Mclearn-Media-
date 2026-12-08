@@ -3303,6 +3303,7 @@ function afterRender(){
   if (typeof scienceAfterRender === 'function') scienceAfterRender();
   if (typeof qualityAfterRender === 'function') qualityAfterRender();
   if (typeof extraAfterRender === 'function') extraAfterRender();
+  if (typeof i18nAfterRender === 'function') i18nAfterRender();   // last: translates the finished screen
 }
 if (DEV.speech && speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', () => { if (location.hash === '#preferences' && !document.activeElement.closest('select')) redraw(); });
 addEventListener('pagehide', () => { if (SPK.on) speakStop(); });
@@ -4261,6 +4262,7 @@ Object.assign(A, {
   ulinks(t){ S.ulinks = t.checked; save(); applyA11y(); }
 });
 const a11ySettings = () => `<section class="band" id="a11y"><h2>Accessibility</h2>
+  ${typeof langSetting === 'function' ? langSetting() : ''}
   <p class="muted small">These settings stay on this device. The app also follows your device's own settings for text size, dark mode, reduced motion, high contrast and screen readers.</p>
   <div class="form"><div><label for="extTime">Extra time on timed exams</label><select id="extTime" data-act="extTime">${EXT_TIME.map(([v, t]) => opt(v, extTime(), t)).join('')}</select>
   <p class="tiny muted" style="margin-top:6px">Use this if you have, or plan to request, testing accommodations. The real test gives extra time only when the testing company approves it, so practice at the time you will actually get.</p></div></div>
@@ -4399,6 +4401,213 @@ function studyAfterRender(){
   if (h.startsWith('course-')) { const g = document.querySelector(`#main a[href="#guide-${c.slug}"]`); if (g && !document.querySelector(`#main a[href="#glossary-${c.slug}"]`)) g.insertAdjacentHTML('afterend', `<a class="btn sm quiet" href="#glossary-${c.slug}">Glossary A to Z</a><a class="btn sm quiet" href="#printset-${c.slug}">Practice on paper</a>`); }
   else { const r = document.querySelector('#main .sech .row'); if (r && !r.querySelector('[href^="#glossary-"]')) r.insertAdjacentHTML('beforeend', `<a class="btn quiet" href="#glossary-${c.slug}">Glossary A to Z</a><a class="btn quiet" href="#printset-${c.slug}">Practice on paper</a>`); }
 }
+
+/* ===================== Languages (i18n.js) =====================
+   The app interface in Spanish (Español). Course content (lessons, questions, explanations) stays in
+   English for now and is marked lang="en" so screen readers pronounce it correctly; see
+   tools/learning-hq/TRANSLATION-PLAN.md for how course content will be translated.
+
+   How it works: after each screen is drawn, every piece of interface text that exactly matches an entry
+   in ES (or a pattern in ES_PATTERNS) is replaced. Anything not listed stays in English, so a missing
+   entry never breaks the app. To translate a new button or heading, add its exact English text here.
+   To add another language later, add a dictionary like ES and an entry to LANGS. */
+const LANGS = [['en', 'English'], ['es', 'Español']];
+const ES = {
+  // Navigation, header, footer
+  'Home':'Inicio', 'Explore':'Explorar', 'Academic & exam prep':'Académico y preparación de exámenes', 'McLearn originals':'Originales de McLearn',
+  'My learning':'Mi aprendizaje', 'Practice lab':'Laboratorio de práctica', 'My pathway':'Mi ruta', 'My portfolio':'Mi portafolio', 'Settings':'Configuración',
+  'Today':'Hoy', 'Practice':'Práctica', 'Portfolio':'Portafolio', 'Pathway':'Ruta', 'Help':'Ayuda', 'Request a class':'Pedir una clase',
+  'Terms of Use':'Términos de uso', 'Privacy':'Privacidad', 'Virtual professor':'Profesor virtual', 'Course counselor':'Consejero de cursos',
+  'AI tutor':'Tutor de IA', 'Daily review':'Repaso diario', 'Insights':'Análisis', 'Test-day toolkit':'Kit para el día del examen',
+  'Groups and classes':'Grupos y clases', 'Help and how-to':'Ayuda y guía', 'Account and sync':'Cuenta y sincronización', 'Study coach':'Entrenador de estudio',
+  'Skip to content':'Saltar al contenido', 'Learning Headquarters':'Centro de Aprendizaje', 'Learning center':'Centro de aprendizaje', 'Study':'Estudiar',
+  'Streaks and badges':'Rachas e insignias', 'Help and info':'Ayuda e información', 'Video studio':'Estudio de video',
+  'Learn something. Build something. Move forward.':'Aprende algo. Construye algo. Sigue adelante.', 'Offline':'Sin conexión', 'Learner':'Estudiante',
+  'Main navigation':'Navegación principal', 'Open navigation':'Abrir navegación', 'Switch light or dark appearance':'Cambiar entre modo claro y oscuro',
+  'Quick navigation':'Navegación rápida', 'Learner: profile and settings':'Estudiante: perfil y configuración',
+  'McLearn Media. Learning for knowledge, growth and opportunity.':'McLearn Media. Aprender para el conocimiento, el crecimiento y la oportunidad.',
+  'Educational content is for learning and preparation. Exam programs are independent study materials, not affiliated with or endorsed by ETS, Pearson, ACT or College Board. Praxis is a registered trademark of ETS, ACT of ACT Education Corp. and SAT of College Board; all trademarks belong to their owners. Requirements and standards change; confirm them with the official organization. Completion records are personal, not certifications, licenses or academic credit. No score or pass is guaranteed.':
+    'El contenido educativo es para aprender y prepararse. Los programas de exámenes son materiales de estudio independientes, sin afiliación ni respaldo de ETS, Pearson, ACT o College Board. Praxis es marca registrada de ETS, ACT de ACT Education Corp. y SAT de College Board; todas las marcas pertenecen a sus dueños. Los requisitos y estándares cambian; confírmalos con la organización oficial. Los registros de finalización son personales, no certificaciones, licencias ni créditos académicos. No se garantiza ningún puntaje ni aprobación.',
+  // Home and explore
+  'Welcome to your learning headquarters.':'Te damos la bienvenida a tu centro de aprendizaje.', 'Your first name':'Tu nombre', 'Save':'Guardar', 'A good place to start':'Un buen lugar para empezar',
+  'Start':'Empezar', 'See my pathway':'Ver mi ruta', 'Original':'Original', 'Academic':'Académico', 'Estimated study time':'Tiempo de estudio estimado', 'Start a streak today':'Empieza una racha hoy',
+  'None answered yet':'Aún no hay respuestas', 'completed':'completados', 'Get started in three steps':'Empieza en tres pasos', 'Tell us your name':'Dinos tu nombre',
+  'Use the box at the top of this page.':'Usa el cuadro en la parte superior de esta página.', 'Choose what you want to do':'Elige lo que quieres hacer',
+  "We'll match courses and a pathway.":'Te sugerimos cursos y una ruta.', 'Choose interests':'Elegir intereses', 'Pick a pathway or a first course':'Elige una ruta o un primer curso',
+  'You can change it any time.':'Puedes cambiarlo cuando quieras.', 'See pathways':'Ver rutas', 'Recommended for you':'Recomendado para ti',
+  'Tell us your interests on the Explore page for better picks.':'Cuéntanos tus intereses en la página Explorar para mejores sugerencias.', 'Full catalog':'Catálogo completo',
+  'Two learning divisions':'Dos divisiones de aprendizaje', 'One headquarters, two ways to grow.':'Un centro, dos maneras de crecer.', 'My goals':'Mis metas', 'All goals':'Todas las metas',
+  'Open':'Abrir', 'Recent activity':'Actividad reciente', 'Your activity will appear here.':'Tu actividad aparecerá aquí.', 'What should we call you?':'¿Cómo te llamamos?',
+  'Explore learning':'Explorar el aprendizaje', 'What do you want to do?':'¿Qué quieres hacer?', 'Advance my teaching career':'Avanzar en mi carrera docente',
+  'Prepare for college entrance tests':'Prepararme para exámenes de admisión universitaria', 'Start or grow a business':'Iniciar o hacer crecer un negocio', 'Make films':'Hacer películas',
+  'Make and release music':'Crear y publicar música', 'Write and publish a book':'Escribir y publicar un libro', 'Use AI and digital tools':'Usar IA y herramientas digitales',
+  'Lead people and communicate':'Liderar personas y comunicar', 'Search courses':'Buscar cursos', 'Division':'División', 'All divisions':'Todas las divisiones', 'Category':'Categoría',
+  'All categories':'Todas las categorías', 'Sort':'Ordenar', 'Default order':'Orden predeterminado', 'Best match for me':'Lo mejor para mí', 'My progress':'Mi progreso', 'A to Z':'De la A a la Z',
+  'Your interests':'Tus intereses', 'Search courses, subjects or skills':'Busca cursos, materias o habilidades', 'View course':'Ver curso', 'Complete course':'Curso completo',
+  'Next step:':'Siguiente paso:', 'McLearn original':'Original de McLearn', 'Educator preparation':'Preparación docente', 'Explore courses':'Explorar cursos', 'Exam preparation':'Preparación de exámenes',
+  'Continue':'Continuar', 'Business':'Negocios', 'Film and media':'Cine y medios', 'Writing and publishing':'Escritura y publicación', 'Technology':'Tecnología', 'Personal development':'Desarrollo personal',
+  'Music production':'Producción musical', 'Beginner':'Principiante', 'Intermediate':'Intermedio', 'Advanced':'Avanzado', 'Beginner to advanced':'De principiante a avanzado', 'Take the quick tour':'Hacer el recorrido rápido',
+  // My learning, practice, pathway, portfolio
+  'Study time':'Tiempo de estudio', 'Courses started':'Cursos iniciados', 'Lessons completed':'Lecciones completadas', 'credited at reading time':'según el tiempo de lectura', 'Practice accuracy':'Precisión en la práctica',
+  'This week':'Esta semana', 'Learning actions per day':'Acciones de aprendizaje por día', 'Log study time':'Registrar tiempo de estudio', 'Add':'Agregar', 'Minutes':'Minutos', 'Course progress':'Progreso del curso',
+  'You have not started a course yet.':'Aún no has empezado un curso.', 'Notes you write in lessons collect here.':'Las notas que escribes en las lecciones se reúnen aquí.', 'Practice history':'Historial de práctica',
+  'No practice sets yet.':'Aún no hay prácticas.', 'Activity':'Actividad', 'No activity yet.':'Aún no hay actividad.', 'My notes':'Mis notas', 'Mixed review':'Repaso mixto', 'Course':'Curso', 'Questions':'Preguntas',
+  'Best':'Mejor', 'To retry':'Para repetir', '10 questions':'10 preguntas', '20 questions':'20 preguntas', '40 questions':'40 preguntas', 'Choose a pathway':'Elige una ruta', 'Follow this pathway':'Seguir esta ruta',
+  'Current pathway':'Ruta actual', 'Leave pathway':'Dejar la ruta', 'Switch pathway':'Cambiar de ruta', 'Next step':'Siguiente paso', 'Review':'Repasar', 'Learning goals':'Metas de aprendizaje',
+  'No goals yet. A goal with a date is easier to keep.':'Aún no hay metas. Una meta con fecha es más fácil de cumplir.', 'New learning goal':'Nueva meta de aprendizaje', 'Target date':'Fecha objetivo', 'Add goal':'Agregar meta',
+  'Add a learning goal, such as: finish ESOL lessons by March':'Agrega una meta, por ejemplo: terminar las lecciones de ESOL para marzo', 'Credential and admissions planner':'Planificador de credenciales y admisiones',
+  'Planning for':'Planeando para', 'U.S. state or territory license':'Licencia de un estado o territorio de EE. UU.', 'Country or ministry requirement':'Requisito de un país o ministerio',
+  'College or university admission':'Admisión a college o universidad', 'Career skill growth':'Desarrollo de habilidades profesionales', 'State, country or institution':'Estado, país o institución',
+  'Target credential or goal':'Credencial o meta', 'Official target score (from the authority)':'Puntaje oficial requerido (según la autoridad)', 'Save plan':'Guardar plan', 'Courses in my plan':'Cursos en mi plan',
+  'Official verification checklist':'Lista de verificación oficial', 'Optional':'Opcional', 'My learning portfolio':'Mi portafolio de aprendizaje', 'Copy summary':'Copiar resumen', 'Course records':'Registros de cursos',
+  'Projects':'Proyectos', 'applied work':'trabajo aplicado', 'questions answered':'preguntas respondidas', 'Course completion records':'Registros de cursos completados',
+  'Finish every lesson in a course to add a record here.':'Termina todas las lecciones de un curso para agregar un registro aquí.', 'Projects and applied work':'Proyectos y trabajo aplicado',
+  'Add an independent project':'Agregar un proyecto independiente', 'Title':'Título', 'Related course':'Curso relacionado', 'None':'Ninguno', 'Description':'Descripción', 'Add project':'Agregar proyecto',
+  'Goals achieved':'Metas logradas', 'Completed goals will appear here.':'Las metas cumplidas aparecerán aquí.', 'Practice summary':'Resumen de práctica', 'Complete a practice set to see results.':'Completa una práctica para ver resultados.',
+  // Settings
+  'Settings and backup':'Configuración y copia de seguridad', 'Profile and appearance':'Perfil y apariencia', 'Your name':'Tu nombre', 'Save name':'Guardar nombre', 'Appearance':'Apariencia', 'Light':'Claro', 'Dark':'Oscuro',
+  'Match my device':'Igual que mi dispositivo', 'This device':'Este dispositivo', 'Text size':'Tamaño del texto', 'Larger':'Más grande', 'Largest':'El más grande',
+  "Your device's text size and zoom always apply too.":'El tamaño de texto y el zoom de tu dispositivo también se aplican siempre.', 'Read-aloud voice':'Voz de lectura en voz alta', 'My device default':'La predeterminada de mi dispositivo',
+  'Read-aloud speed':'Velocidad de lectura en voz alta', 'Slower':'Más lento', 'Normal':'Normal', 'Fast':'Rápido', 'Faster':'Más rápido', 'Fastest':'Lo más rápido', 'Test the voice':'Probar la voz',
+  'Keep the screen on during timed exams and while listening':'Mantener la pantalla encendida durante exámenes cronometrados y al escuchar', 'Install as an app':'Instalar como aplicación', 'Install app':'Instalar la aplicación', 'Install':'Instalar',
+  'Add to Home screen':'Agregar a la pantalla de inicio', 'Accessibility':'Accesibilidad', 'Extra time on timed exams':'Tiempo adicional en exámenes cronometrados', 'Standard time':'Tiempo estándar',
+  'Time and a quarter (1.25×)':'Tiempo y cuarto (1.25×)', 'Time and a half (1.5×)':'Tiempo y medio (1.5×)', 'Double time (2×)':'Doble tiempo (2×)', 'Extra text spacing':'Espaciado de texto adicional',
+  'Underline all links':'Subrayar todos los enlaces', 'Makes links easy to spot without relying on color.':'Hace que los enlaces se vean fácilmente sin depender del color.',
+  'More space between lines, words and letters. Helpful for dyslexia and low vision.':'Más espacio entre líneas, palabras y letras. Útil para la dislexia y la baja visión.',
+  'These settings stay on this device. The app also follows your device\'s own settings for text size, dark mode, reduced motion, high contrast and screen readers.':'Esta configuración se guarda en este dispositivo. La aplicación también sigue la configuración de tu dispositivo para el tamaño del texto, el modo oscuro, el movimiento reducido, el alto contraste y los lectores de pantalla.',
+  'Use this if you have, or plan to request, testing accommodations. The real test gives extra time only when the testing company approves it, so practice at the time you will actually get.':'Úsalo si tienes, o piensas pedir, adaptaciones para el examen. El examen real da tiempo adicional solo si la empresa evaluadora lo aprueba, así que practica con el tiempo que de verdad tendrás.',
+  'Language':'Idioma', 'Tell us':'Cuéntanos', 'or use Report a problem.':'o usa Informar un problema.', 'Account and cloud sync':'Cuenta y sincronización en la nube', 'Sign in or create an account':'Inicia sesión o crea una cuenta',
+  'Back up your progress':'Haz una copia de tu progreso', 'Last backup: never':'Última copia: nunca', 'Download backup file':'Descargar archivo de copia', 'Copy backup text':'Copiar texto de la copia',
+  'Restore from a backup':'Restaurar desde una copia', 'Choose a backup file':'Elegir un archivo de copia', 'Or paste backup text':'O pega el texto de la copia', 'Restore pasted backup':'Restaurar la copia pegada',
+  'Course content file':'Archivo de contenido de cursos', 'Download course content':'Descargar contenido de cursos', 'Copy course content':'Copiar contenido de cursos', 'Start over':'Empezar de nuevo', 'Erase everything':'Borrar todo', 'About':'Acerca de',
+  'Erase all progress, goals, notes and projects in this browser.':'Borra todo el progreso, las metas, las notas y los proyectos de este navegador.',
+  // Course page
+  'You will be able to':'Podrás', 'Quick 5':'5 rápidas', 'Progress':'Progreso', 'Lessons':'Lecciones', 'Reading time':'Tiempo de lectura', 'Practice questions':'Preguntas de práctica', 'Best practice score':'Mejor puntaje de práctica',
+  'Not yet':'Todavía no', 'Level':'Nivel', 'Last checked':'Última revisión', 'Teach me':'Enséñame', 'Show me':'Muéstrame', 'Let me practice':'Déjame practicar', 'Apply it':'Aplícalo', 'Course outline':'Temario del curso',
+  'Apply it: projects':'Aplícalo: proyectos', 'About this course':'Acerca de este curso', 'What completion means':'Qué significa completar', 'Content status':'Estado del contenido',
+  'Last checked against official sources:':'Última revisión con fuentes oficiales:', 'Sources and official information':'Fuentes e información oficial', 'How this course maps to the test':'Cómo se relaciona este curso con el examen',
+  'Official content category':'Categoría oficial del contenido', 'Share of the test':'Parte del examen', 'Units here':'Unidades aquí', 'Study tools for this course':'Herramientas de estudio para este curso',
+  'Learn it deeper':'Apréndelo a fondo', 'Printable study guide':'Guía de estudio imprimible', 'Unit quizzes':'Cuestionarios por unidad', 'Glossary A to Z':'Glosario de la A a la Z', 'Practice on paper':'Practicar en papel',
+  'Study prep · not an official exam product':'Preparación de estudio · no es un producto oficial del examen', 'Flashcards':'Tarjetas de memoria', 'Diagnostic':'Diagnóstico', 'Find where to start':'Descubre dónde empezar',
+  'Practice one category':'Practicar una categoría', 'Test date plan':'Plan para la fecha del examen', 'Set your test date':'Fija la fecha de tu examen', 'Ask the professor':'Preguntar al profesor', 'Ask the tutor':'Preguntar al tutor',
+  'Voice quiz':'Cuestionario por voz', 'Final practice test':'Examen final de práctica', 'Course overview':'Resumen del curso',
+  'The real exam, and whether you\'re ready for it':'El examen real y si estás listo para él', 'Sections':'Secciones', 'Scoring':'Puntuación', 'Timed practice exam':'Examen de práctica cronometrado',
+  'Readiness estimate':'Estimación de preparación', 'No estimate yet':'Aún no hay estimación', 'Category on the real test':'Categoría en el examen real', 'Real-test questions':'Preguntas en el examen real',
+  "You've answered":'Has respondido', 'Your accuracy':'Tu precisión', 'Readiness checklist':'Lista de preparación', 'Eight-week study plan':'Plan de estudio de ocho semanas',
+  'Your state\'s passing score':'Puntaje de aprobación de tu estado', 'State or agency':'Estado o agencia', 'Choose…':'Elegir…', 'Passing scaled score':'Puntaje escalado de aprobación', 'Other or not sure':'Otro o no estoy seguro',
+  // Lesson
+  'Learning objective:':'Objetivo de aprendizaje:', 'Go deeper':'Profundiza', 'Key terms':'Términos clave', 'Practice exercises':'Ejercicios de práctica', 'Quick check':'Comprobación rápida',
+  'Show the model answer':'Ver la respuesta modelo', 'My work for this task':'Mi trabajo para esta tarea', 'Save to my portfolio':'Guardar en mi portafolio', 'Sources and further reading':'Fuentes y lecturas adicionales',
+  'Mark lesson complete':'Marcar la lección como completada', 'Notes for this lesson':'Notas de esta lección', 'Next lesson':'Siguiente lección', 'Previous lesson':'Lección anterior', 'Lesson navigation':'Navegación de lecciones',
+  'Practice this course':'Practicar este curso', 'Listen to this lesson':'Escuchar esta lección', 'Reading speed':'Velocidad de lectura', 'Normal speed':'Velocidad normal', 'Ask AI about this lesson':'Preguntar a la IA sobre esta lección',
+  'Go to the quick check':'Ir a la comprobación rápida', 'Lesson in 60 seconds':'La lección en 60 segundos', 'Explain it back':'Explícalo con tus palabras', 'Check against the main ideas':'Comparar con las ideas principales',
+  'Think deeper':'Piensa más a fondo', 'Watch or listen':'Ver o escuchar', 'Write your work here. It saves on this device.':'Escribe tu trabajo aquí. Se guarda en este dispositivo.',
+  'Write what you want to remember. Notes save automatically on this device.':'Escribe lo que quieres recordar. Las notas se guardan automáticamente en este dispositivo.',
+  'Write what you remember, without looking back.':'Escribe lo que recuerdas, sin volver a mirar.', 'What I remember from this lesson':'Lo que recuerdo de esta lección',
+  'Ask the tutor about this lesson':'Preguntar al tutor sobre esta lección', 'Your question about this lesson':'Tu pregunta sobre esta lección', 'Ask':'Preguntar', 'Explain it simply':'Explícalo de forma sencilla',
+  'Another example':'Otro ejemplo', 'Quiz me on it':'Hazme preguntas', 'What part is unclear?':'¿Qué parte no está clara?', 'Report a problem with this lesson':'Informar un problema con esta lección',
+  'Report a problem with this question':'Informar un problema con esta pregunta', 'Show the step-by-step solution':'Ver la solución paso a paso',
+  'Answer to see the explanation. These count toward your practice total.':'Responde para ver la explicación. Estas cuentan para tu total de práctica.',
+  // Practice and exams
+  'Tip: on a keyboard, press A, B, C or D to answer.':'Consejo: con un teclado, presiona A, B, C o D para responder.', 'Read question aloud':'Leer la pregunta en voz alta', 'Stop reading':'Dejar de leer',
+  'Answer choices':'Opciones de respuesta', 'Correct.':'Correcto.', 'Not quite.':'No exactamente.', 'Next question':'Siguiente pregunta', 'See results':'Ver resultados', 'Practice set complete':'Práctica terminada',
+  'Start a new set':'Empezar otra práctica', 'Done':'Listo', 'Review what you missed':'Repasa lo que fallaste', 'Answer:':'Respuesta:', 'Before you answer:':'Antes de responder:', 'I know this':'Lo sé',
+  "I'd be guessing":'Estaría adivinando', 'Before you answer, how sure are you?':'Antes de responder, ¿qué tan seguro estás?', 'Flag for review':'Marcar para revisar', '⚑ Flagged':'⚑ Marcada',
+  'Time left in this section':'Tiempo restante en esta sección', 'Start the clock':'Iniciar el reloj', 'Cancel':'Cancelar', 'Are you sure?':'¿Estás seguro?', 'Yes, continue':'Sí, continuar',
+  'Informal practice result. Not an official exam score or a measure of professional qualification.':'Resultado de práctica informal. No es un puntaje oficial ni una medida de calificación profesional.',
+  'Five minutes left in this section.':'Quedan cinco minutos en esta sección.', 'One minute left in this section.':'Queda un minuto en esta sección.',
+  // Report a problem
+  'What is wrong?':'¿Qué está mal?', 'Details (optional)':'Detalles (opcional)', 'Save and email report':'Guardar y enviar el informe por correo', 'Save report':'Guardar el informe',
+  'The marked answer is wrong':'La respuesta marcada es incorrecta', 'Two answers could be right':'Dos respuestas podrían ser correctas', 'The explanation does not match the answer':'La explicación no coincide con la respuesta',
+  'Typo, unclear wording or a missing word':'Error de escritura, redacción confusa o falta una palabra', 'A link does not work':'Un enlace no funciona',
+  'Hard to use with my device, screen reader or keyboard':'Difícil de usar con mi dispositivo, lector de pantalla o teclado', 'Something else':'Otra cosa', 'Report saved. Thank you.':'Informe guardado. Gracias.',
+  'My problem reports':'Mis informes de problemas', 'Email':'Correo', 'Copy':'Copiar', 'Delete':'Eliminar', 'Share':'Compartir',
+  // Study tools
+  'Print or save PDF':'Imprimir o guardar en PDF', 'Study guide':'Guía de estudio', 'Find a term':'Buscar un término', 'Glossary letters':'Letras del glosario', 'Number of questions':'Número de preguntas',
+  'Answer key':'Clave de respuestas', 'My study coach':'Mi entrenador de estudio', 'Focus timer':'Temporizador de concentración', '25 minutes':'25 minutos', '45 minutes':'45 minutos', '60 minutes':'60 minutos',
+  'Memory':'Memoria', 'Open daily review':'Abrir el repaso diario', 'Test dates and plans':'Fechas de examen y planes', 'Nothing is due right now':'No hay nada pendiente ahora', 'Back to my study coach':'Volver a mi entrenador de estudio',
+  'Study rhythm':'Ritmo de estudio', 'Day streak':'Racha de días', 'days in a row':'días seguidos', 'Memory bank':'Banco de memoria', 'Accuracy':'Precisión', 'Confidence check':'Control de confianza',
+  'Why I miss questions':'Por qué fallo preguntas', 'How McLearn helps you remember':'Cómo McLearn te ayuda a recordar', 'Pacing calculator':'Calculadora de ritmo', 'My test':'Mi examen', 'Per question':'Por pregunta',
+  'Checkpoints':'Puntos de control', 'Question strategies':'Estrategias para preguntas', 'Calm under pressure':'Calma bajo presión', 'Test-week checklist':'Lista para la semana del examen',
+  'Cards from':'Tarjetas de', 'Every unit':'Todas las unidades', 'Flip cards':'Voltear tarjetas', 'Quiz me':'Hazme preguntas', 'Turn the card':'Voltear la tarjeta', 'Mode':'Modo',
+  'Diagnostic: where should you start?':'Diagnóstico: ¿por dónde empezar?', 'Start the diagnostic':'Empezar el diagnóstico', 'Not now':'Ahora no',
+  // Help and request
+  'Search help':'Buscar en la ayuda', 'How to use the app':'Cómo usar la aplicación', 'Questions and answers':'Preguntas y respuestas', 'Ask AI':'Preguntar a la IA', 'Your question':'Tu pregunta',
+  'Search McLearn help':'Buscar en la ayuda de McLearn', 'Copy question':'Copiar la pregunta', 'Help sections':'Secciones de ayuda', 'What class or exam do you want?':'¿Qué clase o examen quieres?', 'Type':'Tipo',
+  'Certification or exam prep':'Certificación o preparación de exámenes', 'School or college subject':'Materia escolar o universitaria', 'Creative skill':'Habilidad creativa', 'Career or business skill':'Habilidad profesional o de negocios',
+  'Other':'Otro', 'Any level':'Cualquier nivel', 'Anything we should know? (optional)':'¿Algo que debamos saber? (opcional)', 'Your name (optional)':'Tu nombre (opcional)',
+  'Email or phone for a reply (optional)':'Correo o teléfono para responderte (opcional)', 'Save and email my request':'Guardar y enviar mi solicitud por correo', 'privacy notice':'aviso de privacidad', 'My requests':'Mis solicitudes',
+  'What is your goal?':'¿Cuál es tu meta?', 'Choose a goal':'Elige una meta', 'Where will you use it?':'¿Dónde lo usarás?', 'Choose a state or territory':'Elige un estado o territorio', 'Outside the U.S.':'Fuera de EE. UU.',
+  'Target test or finish date (optional)':'Fecha del examen o de terminación (opcional)', 'Hours a week I can study':'Horas por semana que puedo estudiar', 'Get my recommendation':'Ver mi recomendación',
+  'Privacy notice':'Aviso de privacidad', 'Sign in':'Iniciar sesión', 'Create a free account':'Crear una cuenta gratis', 'Username':'Nombre de usuario', 'Password':'Contraseña',
+  'Sign in or create a free account':'Inicia sesión o crea una cuenta gratis', 'Wed':'mié', 'Thu':'jue', 'Fri':'vie', 'Sat':'sáb', 'Sun':'dom', 'Mon':'lun', 'Tue':'mar',
+  'Choose your first course. Most learners start with the course closest to their next test or goal.':'Elige tu primer curso. La mayoría empieza con el curso más cercano a su próximo examen o meta.',
+  'Start with Lesson 1. Each lesson takes about 15 to 25 minutes.':'Empieza con la lección 1. Cada lección toma entre 15 y 25 minutos.',
+  'Read this lesson, answer the quick check, then press Mark lesson complete at the bottom.':'Lee esta lección, responde la comprobación rápida y luego presiona Marcar la lección como completada al final.',
+  'Answer, then read the explanation, even when you are right.':'Responde y luego lee la explicación, incluso cuando aciertes.',
+  'Discover what to learn, follow a clear path, practice with explanations and keep a record of what you build.':'Descubre qué aprender, sigue una ruta clara, practica con explicaciones y guarda un registro de lo que construyes.',
+  'Not sure where to start? Choose what you want to do, and we\'ll point you to courses and a pathway.':'¿No sabes por dónde empezar? Elige lo que quieres hacer y te indicaremos cursos y una ruta.',
+  'Your progress, practice and study time, saved on this device.':'Tu progreso, práctica y tiempo de estudio, guardados en este dispositivo.',
+  'Add time you spent studying away from the app, such as reading or practice tests.':'Agrega el tiempo que estudiaste fuera de la aplicación, como lecturas o exámenes de práctica.',
+  'Your work saves on this device and appears in your portfolio.':'Tu trabajo se guarda en este dispositivo y aparece en tu portafolio.',
+  'Academic Learning & Exam Readiness':'Aprendizaje académico y preparación para exámenes', 'Original McLearn Media Learning':'Aprendizaje original de McLearn Media',
+  'Spanish interface (beta). Lessons and questions are in English for now; Spanish course content is on the way.':'Interfaz en español (beta). Por ahora las lecciones y preguntas están en inglés; el contenido de los cursos en español está en camino.'
+};
+const ES_PATTERNS = [
+  [/^(\d+) lessons · (\d+) questions( · (\d+)% done)?$/, (m, a, b, c, d) => `${a} lecciones · ${b} preguntas${c ? ` · ${d}% hecho` : ''}`],
+  [/^(\d+)% complete$/, (m, a) => `${a}% completado`], [/^Question (\d+) of (\d+)$/, (m, a, b) => `Pregunta ${a} de ${b}`], [/^(\d+) correct so far$/, (m, a) => `${a} correctas hasta ahora`],
+  [/^Lesson (\d+) of (\d+)$/, (m, a, b) => `Lección ${a} de ${b}`], [/^Unit (\d+)$/, (m, a) => `Unidad ${a}`], [/^Unit (\d+): (.+)$/, (m, a, b) => `Unidad ${a}: ${b}`],
+  [/^Practice all (\d+)$/, (m, a) => `Practicar las ${a}`], [/^(\d+) questions$/, (m, a) => `${a} preguntas`], [/^All (\d+) questions$/, (m, a) => `Las ${a} preguntas`], [/^about (\d+) min$/, (m, a) => `unos ${a} min`],
+  [/^Browse (\d+) courses$/, (m, a) => `Ver ${a} cursos`], [/^(\d+) of (\d+) courses$/, (m, a, b) => `${a} de ${b} cursos`], [/^Week (\d+): (.+)$/, (m, a, b) => `Semana ${a}: ${b}`],
+  [/^Start lesson 1$/, () => 'Empezar la lección 1'], [/^Continue with lesson (\d+)$/, (m, a) => `Continuar con la lección ${a}`], [/^Retry (\d+) missed$/, (m, a) => `Repetir ${a} falladas`],
+  [/^Terms starting with (.+)$/, (m, a) => a === 'a number' ? 'Términos que empiezan con un número' : `Términos que empiezan con ${a}`], [/^(\d+) guided lessons$/, (m, a) => `${a} lecciones guiadas`],
+  [/^(\d+) questions with explanations$/, (m, a) => `${a} preguntas con explicaciones`], [/^(\d+) applied tasks?$/, (m, a) => `${a} tareas aplicadas`], [/^(\d+) cards with spaced review$/, (m, a) => `${a} tarjetas con repaso espaciado`],
+  [/^(\d+) answered$/, (m, a) => `${a} respondidas`], [/^(\d+) completed$/, (m, a) => `${a} completados`], [/^Exercise (\d+)$/, (m, a) => `Ejercicio ${a}`], [/^Card (\d+) of (\d+)$/, (m, a, b) => `Tarjeta ${a} de ${b}`],
+  [/^(\d+) of (\d+)$/, (m, a, b) => `${a} de ${b}`], [/^\+(\d+) min$/, (m, a) => `+${a} min`], [/^Start the (\d+)-question practice test$/, (m, a) => `Empezar el examen de práctica de ${a} preguntas`],
+  [/^Continue (.+): Lesson (\d+), (.+)\.$/, (m, a, b, c) => `Continúa ${a}: lección ${b}, ${c}.`], [/^Start (.+)$/, (m, a) => `Empezar ${a}`],
+  [/^(.+): study guide$/, (m, a) => `${a}: guía de estudio`], [/^(.+): glossary$/, (m, a) => `${a}: glosario`], [/^(.+): practice on paper$/, (m, a) => `${a}: práctica en papel`]
+];
+const DICTS = {es:{words:ES, patterns:ES_PATTERNS}};
+const uiLang = () => (LANGS.some(l => l[0] === S.lang) ? S.lang : ((navigator.language || 'en').toLowerCase().startsWith('es') ? 'es' : 'en'));
+/* Where course content lives: these stay in English (marked lang="en") until the courses are translated. */
+const CONTENT_SEL = 'article.reading p, article.reading li, article.reading .objective, article.reading h1, article.reading h3, .qtext, .opts, .fb p, .card h3, .card p, .gloss, .pset, .pkey, .steps-sol ol, .lessons a, .lessons small, .chead h1, .chead p, .chead ul, .guide h3, .guide ul, details summary + p, .psgtext';
+function trText(s, d){
+  const t = s.trim(); if (!t) return null;
+  if (Object.prototype.hasOwnProperty.call(d.words, t)) return s.replace(t, d.words[t]);
+  for (const [re, fn] of d.patterns) { const m = t.match(re); if (m) return s.replace(t, fn(...m)); }
+  return null;
+}
+function translateTree(root){
+  const lang = uiLang(), d = DICTS[lang];
+  document.documentElement.lang = lang;
+  if (!d || !root) return;
+  root.querySelectorAll(CONTENT_SEL).forEach(el => el.setAttribute('lang', 'en'));
+  const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT); let n; const todo = [];
+  while ((n = w.nextNode())) { const p = n.parentElement; if (!p || p.closest('script,style,textarea,[lang="en"]')) continue; const r = trText(n.nodeValue, d); if (r !== null && r !== n.nodeValue) todo.push([n, r]); }
+  todo.forEach(([node, r]) => node.nodeValue = r);
+  root.querySelectorAll('[placeholder],[aria-label],[title]').forEach(el => ['placeholder', 'aria-label', 'title'].forEach(a => { const v = el.getAttribute(a); if (!v) return; const r = trText(v, d); if (r !== null) el.setAttribute(a, r); }));
+}
+let i18nBusy = false;
+function i18nAfterRender(){
+  i18nBusy = true;
+  try {
+    translateTree(document.body);
+    if (uiLang() === 'es') {
+      const main = $('#main');
+      if (main && !document.getElementById('esnote') && !/^#(practice-|lesson-|glossary-|printset-|guide-)/.test(location.hash)) main.insertAdjacentHTML('afterbegin', `<p class="note small" id="esnote" lang="es">${ES['Spanish interface (beta). Lessons and questions are in English for now; Spanish course content is on the way.']}</p>`);
+      if (!document.getElementById('langlink')) document.querySelector('.foot').insertAdjacentHTML('beforeend', ' · <button class="link" id="langlink" data-act="toggleLang" lang="en">English</button>');
+      document.title = document.title.replace(/· McLearn Media Learning HQ$/, '· McLearn Media Centro de Aprendizaje');
+    }
+    else if (!document.getElementById('langlink')) document.querySelector('.foot').insertAdjacentHTML('beforeend', ' · <button class="link" id="langlink" data-act="toggleLang" lang="es">Español</button>');
+  } finally { i18nBusy = false; }
+}
+/* Toasts and dialogs appear after a screen is drawn: translate them as they arrive. */
+if (window.MutationObserver) new MutationObserver(ms => { if (i18nBusy || uiLang() === 'en') return; i18nBusy = true;
+  try { ms.forEach(m => m.addedNodes.forEach(nd => { if (nd.nodeType === 1 && (nd.classList.contains('toast') || nd.classList.contains('modal'))) translateTree(nd); })); } finally { i18nBusy = false; } })
+  .observe(document.body, {childList:true});
+A.toggleLang = () => { S.lang = uiLang() === 'es' ? 'en' : 'es'; save(); location.reload(); };
+A.setLang = t => { S.lang = t.value; save(); if (S.lang === 'en') { location.reload(); return; } redraw(); };
+const langSetting = () => `<div class="form" style="margin-bottom:10px"><div><label for="uilang">Language</label><select id="uilang" data-act="setLang" lang="">${LANGS.map(([v, t]) => `<option value="${v}" lang="${v}" ${uiLang() === v ? 'selected' : ''}>${t}</option>`).join('')}</select></div></div>`;
 
 /* ===================== AI tutor =====================
    Answers questions on any lesson, explains wrong answers and quizzes by voice. Free in every mode:

@@ -148,6 +148,7 @@ function afterRender(){
   if (typeof scienceAfterRender === 'function') scienceAfterRender();
   if (typeof qualityAfterRender === 'function') qualityAfterRender();
   if (typeof extraAfterRender === 'function') extraAfterRender();
+  if (typeof i18nAfterRender === 'function') i18nAfterRender();   // last: translates the finished screen
 }
 if (DEV.speech && speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', () => { if (location.hash === '#preferences' && !document.activeElement.closest('select')) redraw(); });
 addEventListener('pagehide', () => { if (SPK.on) speakStop(); });
