@@ -2,7 +2,14 @@
 # These are McLearn Media's own estimates, not College Board difficulty ratings.
 # Math levels are hand-assigned by question position in the published bank (positions never move).
 # Reading and Writing levels come from the question type and the vocabulary of the answer.
-import re
+import glob, importlib.util, os, re
+
+# Later bank files carry their own LEVELS = {question text: level}.
+STEM_LEVELS = {}
+for _path in sorted(glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'bank*.py'))):
+    _spec = importlib.util.spec_from_file_location('lv_' + os.path.basename(_path)[:-3], _path)
+    _m = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(_m)
+    STEM_LEVELS.update(getattr(_m, 'LEVELS', {}))
 
 MATH_HARD = {4, 14, 30, 50, 64, 79, 83, 113, 118, 132, 139, 186, 194, 202, 219, 229, 234, 237, 247, 265,
              273, 283, 295, 300, 307, 318, 326, 332, 333, 344, 351, 353, 363, 374, 381, 388, 398, 402, 408,
@@ -21,6 +28,8 @@ EASY_TRANSITIONS = {'for example', 'however', 'additionally', 'as a result', 'la
 
 
 def level(i, q):
+    if q['q'] in STEM_LEVELS:
+        return STEM_LEVELS[q['q']]
     if q['category'] == 'Math':
         return 3 if i in MATH_HARD else 1 if i in MATH_EASY else 2
     stem, ans = q['q'], q['choices'][q['answer']].strip().lower().rstrip('.')
