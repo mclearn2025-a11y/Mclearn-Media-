@@ -3,7 +3,7 @@
 
 Usage: python3 merge.py 5358
 Each src folder holds meta.py (META), unit1.py..unitN.py (UNIT) and
-bank*.py (CAT/Q and optional CAT2/Q2, CAT3/Q3).
+bank*.py (CAT/Q and optional CAT2/Q2 ... CAT8/Q8).
 """
 import importlib.util, json, os, random, sys, glob
 
@@ -60,7 +60,7 @@ def build(tag):
         for cat, audio, q, choices, answer, why in getattr(m, 'LISTEN', []):
             bank.append({'q': q, 'choices': list(choices), 'answer': answer, 'explanation': why,
                          'category': cat, 'audio': audio})
-        for suffix in ('', '2', '3', '4', '5', '6'):
+        for suffix in ('', '2', '3', '4', '5', '6', '7', '8'):
             items = getattr(m, 'Q' + suffix, None)
             if not items:
                 continue
