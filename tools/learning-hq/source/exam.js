@@ -72,6 +72,7 @@ const examAvailable = c => !!(EXAMS[c.id] && (c.full || !FULL[c.id]) && buildExa
 
 function startExam(c, half){
   const b = buildExam(c, half); if (!b) return null;
+  const xt = typeof extTime === 'function' ? extTime() : 1; if (xt !== 1) b.secs.forEach(s => s.minutes = Math.round(s.minutes * xt));
   P = {key:c.slug, exam:{half, secs:b.secs, sec:0, secStart:Date.now(), started:Date.now(), used:0, timeUp:false}, list:b.list, answers:b.list.map(() => null), flags:[], i:0, done:false};
   S.examLive = P; save(); return P;
 }

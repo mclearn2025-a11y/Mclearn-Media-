@@ -345,7 +345,7 @@ V.course = c => {
     <h3>You will be able to</h3><ul>${c.objectives.map(o => `<li>${esc(o)}</li>`).join('')}</ul>
     <div class="row" style="margin-top:14px">${n === null ? `<a class="btn" href="#practice-${c.slug}">Practice this course</a>` : `<a class="btn" href="#lesson-${c.slug}-${n}">${p.started ? 'Continue with lesson ' + (n + 1) : 'Start lesson 1'}</a>`}
     <button class="btn quiet" data-act="startSet" data-k="${c.slug}">Practice all ${c.questions.length}</button><button class="btn quiet" data-act="startSet" data-k="${c.slug}" data-n="5">Quick 5</button>${miss ? `<button class="btn ghost" data-act="practiceMissed" data-c="${c.slug}">Retry ${miss} missed</button>` : ''}</div></div>
-    <dl class="facts"><div><dt>Progress</dt><dd>${cpct(c)}%</dd></div>${meter(cpct(c))}
+    <dl class="facts"><div><dt>Progress</dt><dd>${cpct(c)}%${meter(cpct(c))}</dd></div>
       <div><dt>Lessons</dt><dd>${p.completed.length} of ${c.lessons.length}</dd></div>
       <div><dt>Reading time</dt><dd>about ${c.readMin} min</dd></div>
       <div><dt>Practice questions</dt><dd>${c.questions.length}</dd></div>
@@ -399,7 +399,7 @@ V.lesson = (c, i) => {
     ${l.quiz && l.quiz.length ? `<section style="margin:22px 0" id="qc"><h2>Quick check</h2><p class="muted small">Answer to see the explanation. These count toward your practice total.</p>
       ${l.quiz.map((q, k) => { const picked = LQ[key + ':' + k]; return `<div class="band" style="box-shadow:none;margin-bottom:10px"><p style="font-weight:600">${k + 1}. ${esc(q.q)}</p><div class="opts">
       ${q.choices.map((ch, n) => { const cls = picked === undefined ? '' : (n === q.answer ? 'right' : n === picked ? 'wrong' : ''); return `<button class="opt ${cls}" data-act="lessonAnswer" data-key="${esc(key + ':' + k)}" data-n="${n}" data-c="${c.id}" data-i="${i}" data-k="${k}" ${picked === undefined ? '' : 'disabled'}><span class="k">${'ABCD'[n]}</span><span>${esc(ch)}</span></button>`; }).join('')}</div>
-      ${picked === undefined ? '' : `<div class="fb ${picked === q.answer ? 'good' : 'bad'}"><b>${picked === q.answer ? 'Correct.' : 'Not quite.'}</b> ${picked === q.answer ? '' : 'The answer is ' + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 0">${esc(q.explanation)}</p></div>`}</div>`; }).join('')}</section>` : ''}
+      ${picked === undefined ? '' : `<div class="fb ${picked === q.answer ? 'good' : 'bad'}" role="status" tabindex="-1"><b>${picked === q.answer ? 'Correct.' : 'Not quite.'}</b> ${picked === q.answer ? '' : 'The answer is ' + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 0">${esc(q.explanation)}</p></div>`}</div>`; }).join('')}</section>` : ''}
     ${l.apply ? `<section style="margin:22px 0"><h2>Apply it</h2><p>${esc(l.apply)}</p><label class="sr" for="ap">My work for this task</label><textarea id="ap" data-note="apply:${esc(key)}" maxlength="5000" placeholder="Write your work here. It saves on this device.">${esc(S.lessonNotes['apply:' + key] || '')}</textarea>
       <div class="row" style="margin-top:8px"><button class="btn sm quiet" data-act="saveApply" data-c="${c.id}" data-i="${i}">Save to my portfolio</button></div></section>` : ''}
     ${l.sources && l.sources.length ? `<section style="margin:22px 0"><h2>Sources and further reading</h2><ul class="list small">${l.sources.map(s => `<li><a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a></li>`).join('')}</ul></section>` : ''}
@@ -479,7 +479,7 @@ V.pathway = () => {
   ${cur ? (() => { const firstOpen = cur.steps.findIndex(id => !isDone(byId(id))); return `<section class="band"><div class="sech"><div><h2>${esc(cur.name)}</h2><p>${esc(cur.who)}</p></div><button class="link" data-act="setPath" data-id="">Leave pathway</button></div>
     ${meter(pct(cur.steps.filter(id => isDone(byId(id))).length, cur.steps.length))}
     <ol class="steps">${cur.steps.map((id, k) => { const c = byId(id), d = isDone(c); return `<li class="${d ? 'done' : k === firstOpen ? 'cur' : ''}"><span class="dot">${d ? '✓' : k + 1}</span><span><b>${esc(c.title)}</b><br><span class="tiny muted">${cpct(c)}% complete</span></span><a class="btn sm ${k === firstOpen ? '' : 'quiet'}" href="#course-${c.slug}">${d ? 'Review' : k === firstOpen ? 'Next step' : 'Open'}</a></li>`; }).join('')}</ol></section>`; })() : ''}
-  <section class="sec"><h2>${cur ? 'Switch pathway' : 'Choose a pathway'}</h2><div class="grid">${PATHS.map(p => `<article class="card pathcard" aria-pressed="${p.id === S.path}"><h3>${esc(p.name)}</h3><p>${esc(p.who)}</p>
+  <section class="sec"><h2>${cur ? 'Switch pathway' : 'Choose a pathway'}</h2><div class="grid">${PATHS.map(p => `<article class="card pathcard${p.id === S.path ? ' cur' : ''}"><h3>${esc(p.name)}</h3><p>${esc(p.who)}</p>
     <p class="tiny">${p.steps.map(id => esc(byId(id).title)).join(' → ')}</p><button class="btn ${p.id === S.path ? 'quiet' : ''}" data-act="setPath" data-id="${p.id}" ${p.id === S.path ? 'disabled' : ''}>${p.id === S.path ? 'Current pathway' : 'Follow this pathway'}</button></article>`).join('')}</div></section>
   <section class="sec band"><h2>Learning goals</h2>${goalList()}${goalForm()}</section>
   <section class="sec band"><h2>Credential and admissions planner</h2><p class="muted">Record your own target and bundle the courses that help you prepare. McLearn Media does not look up official requirements for you: rules differ by state, country and institution, so confirm everything with the official authority.</p>
@@ -566,13 +566,13 @@ function render(){
   const label = (NAV.find(n => n[0] === nav) || [0, ''])[1];
   $('#crumb').textContent = title || label || 'Learning Headquarters';
   document.title = (title || label || 'Home') + ' · McLearn Media Learning HQ';
-  $('#who').innerHTML = `<span class="av" aria-hidden="true">${esc((S.name || 'L')[0].toUpperCase())}</span><span>${esc(S.name || 'Learner')}</span>`;
+  $('#who').innerHTML = `<span class="av" aria-hidden="true">${esc((S.name || 'L')[0].toUpperCase())}</span><span>${esc(S.name || 'Learner')}</span>`; $('#who').setAttribute('aria-label', (S.name || 'Learner') + ': profile and settings');
   closeMenu();
   if (render.ready) { window.scrollTo(0, 0); const h1 = main.querySelector('h1'); if (h1) h1.focus({preventScroll:true}); }
   render.ready = true;
   afterRender();
 }
-const redraw = () => { const y = window.scrollY; const f = document.activeElement && document.activeElement.id; render.ready = false; render(); render.ready = true; window.scrollTo(0, y); if (f && document.getElementById(f)) document.getElementById(f).focus({preventScroll:true}); };
+const redraw = () => { const y = window.scrollY, a = document.activeElement, f = a && a.id, sig = !f && typeof focusSig === 'function' ? focusSig(a) : null; render.ready = false; render(); render.ready = true; window.scrollTo(0, y); if (f && document.getElementById(f)) document.getElementById(f).focus({preventScroll:true}); else if (sig) refocus(sig); };
 
 /* ===================== UI chrome ===================== */
 function toast(msg){ const t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role', 'status'); t.textContent = msg; document.body.appendChild(t); setTimeout(() => t.remove(), 3200); }
@@ -617,8 +617,8 @@ const A = {
   nextQ(){ P.i++; P.picked = null; if (P.i >= P.list.length) { P.done = true; S.practiceHistory.unshift({course:P.key === 'mixed' ? 'mixed' : bySlug(P.key).id, date:new Date().toISOString(), score:P.score, total:P.list.length}); S.practiceHistory = S.practiceHistory.slice(0, 200); if (P.key !== 'mixed') startCourse(bySlug(P.key));
     log(`Practice: ${P.key === 'mixed' ? 'Mixed review' : bySlug(P.key).title}, ${P.score}/${P.list.length}`); }
     save(); render(); },
-  startExam(b){ const c = bySlug(b.dataset.k), half = !!b.dataset.half, E = EXAMS[c.id], n = half ? Math.round(examQ(E) / 2) : examQ(E), m = half ? examMin(E) / 2 : examMin(E);
-    ask(`This is timed like the real test: ${n} questions in ${fmtMin(m)}. The clock keeps running if you leave this page, and answers are shown only after you submit.`, () => { if (!startExam(c, half)) { toast('There are not enough questions for this exam yet.'); return; } const h = '#practice-' + c.slug; if (location.hash === h) render(); else location.hash = h; }, 'Start the clock'); },
+  startExam(b){ const c = bySlug(b.dataset.k), half = !!b.dataset.half, E = EXAMS[c.id], n = half ? Math.round(examQ(E) / 2) : examQ(E), m = (half ? examMin(E) / 2 : examMin(E)) * (typeof extTime === 'function' ? extTime() : 1);
+    ask(`This is timed like the real test${typeof extTime === 'function' && extTime() !== 1 ? ', with your ' + extTime() + '× extra-time setting' : ''}: ${n} questions in ${fmtMin(m)}. The clock keeps running if you leave this page, and answers are shown only after you submit.`, () => { if (!startExam(c, half)) { toast('There are not enough questions for this exam yet.'); return; } const h = '#practice-' + c.slug; if (location.hash === h) render(); else location.hash = h; }, 'Start the clock'); },
   examPick(b){ if (!P || !P.exam || P.done) return; P.answers[P.i] = +b.dataset.k; save(); redraw(); },
   examMove(b){ const s = P.exam.secs[P.exam.sec]; P.i = Math.min(s.to - 1, Math.max(s.from, P.i + +b.dataset.d)); save(); render(); },
   examGo(b){ const s = P.exam.secs[P.exam.sec], n = +b.dataset.i; if (n >= s.from && n < s.to) { P.i = n; save(); render(); } },

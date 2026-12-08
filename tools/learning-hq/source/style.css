@@ -185,7 +185,7 @@ td.num,th.num{text-align:right;white-space:nowrap}
 .steps .done .dot{background:var(--sage);border-color:var(--sage);color:#fff}
 .steps .cur{border-color:var(--brand)}
 .steps .cur .dot{border-color:var(--brand)}
-.pathcard[aria-pressed=true]{outline:3px solid var(--brand)}
+.pathcard.cur{outline:3px solid var(--brand)}
 .goal{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:center}
 .goal input[type=checkbox]{width:24px;height:24px;accent-color:var(--sage)}
 .goal .t.done{text-decoration:line-through;color:var(--muted)}
@@ -381,3 +381,28 @@ html.offline .aigo{opacity:.5;pointer-events:none}
 .psgt{font-family:var(--sans,inherit);font-size:.9rem;margin:.4em 0 1em}.psgt th,.psgt td{padding:4px 8px;border-bottom:1px solid var(--line);text-align:left}
 @media print{.psgtext{max-height:none}}
 .tblwrap{overflow-x:auto}
+
+/* ===== ACCESSIBILITY (WCAG 2.2 AA) — quality.js. Keep this block last so it wins. ===== */
+:root{--field:#8f8072}
+:root[data-theme=dark]{--field:#857668}
+/* 1.4.11 non-text contrast: form fields and answer choices need a 3:1 boundary */
+input,select,textarea,.opt,.btn.quiet{border-color:var(--field)}
+.opt.right{border-color:var(--sage)}.opt.wrong{border-color:var(--bad)}.opt.sel{border-color:var(--brand)}
+/* 1.4.1 use of color: say right and wrong in words, not only color */
+.opt.right::after,.opt.wrong::after{margin-left:auto;padding-left:10px;font-size:0.8125rem;font-weight:700;white-space:nowrap;align-self:center}
+.opt.right::after{content:"✓ Correct answer";color:var(--sage)}
+.opt.wrong::after{content:"✗ Your answer";color:var(--bad)}
+/* 2.4.11 focus not obscured: keep focused items clear of the sticky header and the phone tab bar */
+@media (max-width:900px){html{scroll-padding-bottom:96px}}
+.fb:focus{outline:3px solid var(--brand);outline-offset:2px}
+/* 1.4.12 text spacing (learner setting) */
+html.spacious body{line-height:1.9;letter-spacing:.06em;word-spacing:.16em}
+html.spacious p,html.spacious li{margin-bottom:1.6em}
+html.spacious h1,html.spacious h2,html.spacious h3{letter-spacing:.02em;line-height:1.35}
+/* Underline links (learner setting) */
+html.ulinks #main a:not(.btn):not(.cap),html.ulinks .foot a{text-decoration:underline;text-underline-offset:3px}
+/* Report a problem */
+.rpt{background:none;border:0;padding:8px 2px;min-height:24px;color:var(--muted);font-size:0.8125rem;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.rpt:hover{color:var(--brand)}
+.steps-sol{margin:10px 0 0}.steps-sol ol{margin:8px 0 0;padding-left:1.4em}.steps-sol li{margin-bottom:6px}
+@media print{.rpt{display:none}}

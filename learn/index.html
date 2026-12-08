@@ -213,7 +213,7 @@ td.num,th.num{text-align:right;white-space:nowrap}
 .steps .done .dot{background:var(--sage);border-color:var(--sage);color:#fff}
 .steps .cur{border-color:var(--brand)}
 .steps .cur .dot{border-color:var(--brand)}
-.pathcard[aria-pressed=true]{outline:3px solid var(--brand)}
+.pathcard.cur{outline:3px solid var(--brand)}
 .goal{display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:10px;align-items:center}
 .goal input[type=checkbox]{width:24px;height:24px;accent-color:var(--sage)}
 .goal .t.done{text-decoration:line-through;color:var(--muted)}
@@ -409,6 +409,31 @@ html.offline .aigo{opacity:.5;pointer-events:none}
 .psgt{font-family:var(--sans,inherit);font-size:.9rem;margin:.4em 0 1em}.psgt th,.psgt td{padding:4px 8px;border-bottom:1px solid var(--line);text-align:left}
 @media print{.psgtext{max-height:none}}
 .tblwrap{overflow-x:auto}
+
+/* ===== ACCESSIBILITY (WCAG 2.2 AA) — quality.js. Keep this block last so it wins. ===== */
+:root{--field:#8f8072}
+:root[data-theme=dark]{--field:#857668}
+/* 1.4.11 non-text contrast: form fields and answer choices need a 3:1 boundary */
+input,select,textarea,.opt,.btn.quiet{border-color:var(--field)}
+.opt.right{border-color:var(--sage)}.opt.wrong{border-color:var(--bad)}.opt.sel{border-color:var(--brand)}
+/* 1.4.1 use of color: say right and wrong in words, not only color */
+.opt.right::after,.opt.wrong::after{margin-left:auto;padding-left:10px;font-size:0.8125rem;font-weight:700;white-space:nowrap;align-self:center}
+.opt.right::after{content:"✓ Correct answer";color:var(--sage)}
+.opt.wrong::after{content:"✗ Your answer";color:var(--bad)}
+/* 2.4.11 focus not obscured: keep focused items clear of the sticky header and the phone tab bar */
+@media (max-width:900px){html{scroll-padding-bottom:96px}}
+.fb:focus{outline:3px solid var(--brand);outline-offset:2px}
+/* 1.4.12 text spacing (learner setting) */
+html.spacious body{line-height:1.9;letter-spacing:.06em;word-spacing:.16em}
+html.spacious p,html.spacious li{margin-bottom:1.6em}
+html.spacious h1,html.spacious h2,html.spacious h3{letter-spacing:.02em;line-height:1.35}
+/* Underline links (learner setting) */
+html.ulinks #main a:not(.btn):not(.cap),html.ulinks .foot a{text-decoration:underline;text-underline-offset:3px}
+/* Report a problem */
+.rpt{background:none;border:0;padding:8px 2px;min-height:24px;color:var(--muted);font-size:0.8125rem;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.rpt:hover{color:var(--brand)}
+.steps-sol{margin:10px 0 0}.steps-sol ol{margin:8px 0 0;padding-left:1.4em}.steps-sol li{margin-bottom:6px}
+@media print{.rpt{display:none}}
 
 </style>
 </head>
@@ -2343,7 +2368,7 @@ V.course = c => {
     <h3>You will be able to</h3><ul>${c.objectives.map(o => `<li>${esc(o)}</li>`).join('')}</ul>
     <div class="row" style="margin-top:14px">${n === null ? `<a class="btn" href="#practice-${c.slug}">Practice this course</a>` : `<a class="btn" href="#lesson-${c.slug}-${n}">${p.started ? 'Continue with lesson ' + (n + 1) : 'Start lesson 1'}</a>`}
     <button class="btn quiet" data-act="startSet" data-k="${c.slug}">Practice all ${c.questions.length}</button><button class="btn quiet" data-act="startSet" data-k="${c.slug}" data-n="5">Quick 5</button>${miss ? `<button class="btn ghost" data-act="practiceMissed" data-c="${c.slug}">Retry ${miss} missed</button>` : ''}</div></div>
-    <dl class="facts"><div><dt>Progress</dt><dd>${cpct(c)}%</dd></div>${meter(cpct(c))}
+    <dl class="facts"><div><dt>Progress</dt><dd>${cpct(c)}%${meter(cpct(c))}</dd></div>
       <div><dt>Lessons</dt><dd>${p.completed.length} of ${c.lessons.length}</dd></div>
       <div><dt>Reading time</dt><dd>about ${c.readMin} min</dd></div>
       <div><dt>Practice questions</dt><dd>${c.questions.length}</dd></div>
@@ -2397,7 +2422,7 @@ V.lesson = (c, i) => {
     ${l.quiz && l.quiz.length ? `<section style="margin:22px 0" id="qc"><h2>Quick check</h2><p class="muted small">Answer to see the explanation. These count toward your practice total.</p>
       ${l.quiz.map((q, k) => { const picked = LQ[key + ':' + k]; return `<div class="band" style="box-shadow:none;margin-bottom:10px"><p style="font-weight:600">${k + 1}. ${esc(q.q)}</p><div class="opts">
       ${q.choices.map((ch, n) => { const cls = picked === undefined ? '' : (n === q.answer ? 'right' : n === picked ? 'wrong' : ''); return `<button class="opt ${cls}" data-act="lessonAnswer" data-key="${esc(key + ':' + k)}" data-n="${n}" data-c="${c.id}" data-i="${i}" data-k="${k}" ${picked === undefined ? '' : 'disabled'}><span class="k">${'ABCD'[n]}</span><span>${esc(ch)}</span></button>`; }).join('')}</div>
-      ${picked === undefined ? '' : `<div class="fb ${picked === q.answer ? 'good' : 'bad'}"><b>${picked === q.answer ? 'Correct.' : 'Not quite.'}</b> ${picked === q.answer ? '' : 'The answer is ' + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 0">${esc(q.explanation)}</p></div>`}</div>`; }).join('')}</section>` : ''}
+      ${picked === undefined ? '' : `<div class="fb ${picked === q.answer ? 'good' : 'bad'}" role="status" tabindex="-1"><b>${picked === q.answer ? 'Correct.' : 'Not quite.'}</b> ${picked === q.answer ? '' : 'The answer is ' + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 0">${esc(q.explanation)}</p></div>`}</div>`; }).join('')}</section>` : ''}
     ${l.apply ? `<section style="margin:22px 0"><h2>Apply it</h2><p>${esc(l.apply)}</p><label class="sr" for="ap">My work for this task</label><textarea id="ap" data-note="apply:${esc(key)}" maxlength="5000" placeholder="Write your work here. It saves on this device.">${esc(S.lessonNotes['apply:' + key] || '')}</textarea>
       <div class="row" style="margin-top:8px"><button class="btn sm quiet" data-act="saveApply" data-c="${c.id}" data-i="${i}">Save to my portfolio</button></div></section>` : ''}
     ${l.sources && l.sources.length ? `<section style="margin:22px 0"><h2>Sources and further reading</h2><ul class="list small">${l.sources.map(s => `<li><a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a></li>`).join('')}</ul></section>` : ''}
@@ -2524,6 +2549,7 @@ const examAvailable = c => !!(EXAMS[c.id] && (c.full || !FULL[c.id]) && buildExa
 
 function startExam(c, half){
   const b = buildExam(c, half); if (!b) return null;
+  const xt = typeof extTime === 'function' ? extTime() : 1; if (xt !== 1) b.secs.forEach(s => s.minutes = Math.round(s.minutes * xt));
   P = {key:c.slug, exam:{half, secs:b.secs, sec:0, secStart:Date.now(), started:Date.now(), used:0, timeUp:false}, list:b.list, answers:b.list.map(() => null), flags:[], i:0, done:false};
   S.examLive = P; save(); return P;
 }
@@ -2713,7 +2739,7 @@ V.pathway = () => {
   ${cur ? (() => { const firstOpen = cur.steps.findIndex(id => !isDone(byId(id))); return `<section class="band"><div class="sech"><div><h2>${esc(cur.name)}</h2><p>${esc(cur.who)}</p></div><button class="link" data-act="setPath" data-id="">Leave pathway</button></div>
     ${meter(pct(cur.steps.filter(id => isDone(byId(id))).length, cur.steps.length))}
     <ol class="steps">${cur.steps.map((id, k) => { const c = byId(id), d = isDone(c); return `<li class="${d ? 'done' : k === firstOpen ? 'cur' : ''}"><span class="dot">${d ? '✓' : k + 1}</span><span><b>${esc(c.title)}</b><br><span class="tiny muted">${cpct(c)}% complete</span></span><a class="btn sm ${k === firstOpen ? '' : 'quiet'}" href="#course-${c.slug}">${d ? 'Review' : k === firstOpen ? 'Next step' : 'Open'}</a></li>`; }).join('')}</ol></section>`; })() : ''}
-  <section class="sec"><h2>${cur ? 'Switch pathway' : 'Choose a pathway'}</h2><div class="grid">${PATHS.map(p => `<article class="card pathcard" aria-pressed="${p.id === S.path}"><h3>${esc(p.name)}</h3><p>${esc(p.who)}</p>
+  <section class="sec"><h2>${cur ? 'Switch pathway' : 'Choose a pathway'}</h2><div class="grid">${PATHS.map(p => `<article class="card pathcard${p.id === S.path ? ' cur' : ''}"><h3>${esc(p.name)}</h3><p>${esc(p.who)}</p>
     <p class="tiny">${p.steps.map(id => esc(byId(id).title)).join(' → ')}</p><button class="btn ${p.id === S.path ? 'quiet' : ''}" data-act="setPath" data-id="${p.id}" ${p.id === S.path ? 'disabled' : ''}>${p.id === S.path ? 'Current pathway' : 'Follow this pathway'}</button></article>`).join('')}</div></section>
   <section class="sec band"><h2>Learning goals</h2>${goalList()}${goalForm()}</section>
   <section class="sec band"><h2>Credential and admissions planner</h2><p class="muted">Record your own target and bundle the courses that help you prepare. McLearn Media does not look up official requirements for you: rules differ by state, country and institution, so confirm everything with the official authority.</p>
@@ -2800,13 +2826,13 @@ function render(){
   const label = (NAV.find(n => n[0] === nav) || [0, ''])[1];
   $('#crumb').textContent = title || label || 'Learning Headquarters';
   document.title = (title || label || 'Home') + ' · McLearn Media Learning HQ';
-  $('#who').innerHTML = `<span class="av" aria-hidden="true">${esc((S.name || 'L')[0].toUpperCase())}</span><span>${esc(S.name || 'Learner')}</span>`;
+  $('#who').innerHTML = `<span class="av" aria-hidden="true">${esc((S.name || 'L')[0].toUpperCase())}</span><span>${esc(S.name || 'Learner')}</span>`; $('#who').setAttribute('aria-label', (S.name || 'Learner') + ': profile and settings');
   closeMenu();
   if (render.ready) { window.scrollTo(0, 0); const h1 = main.querySelector('h1'); if (h1) h1.focus({preventScroll:true}); }
   render.ready = true;
   afterRender();
 }
-const redraw = () => { const y = window.scrollY; const f = document.activeElement && document.activeElement.id; render.ready = false; render(); render.ready = true; window.scrollTo(0, y); if (f && document.getElementById(f)) document.getElementById(f).focus({preventScroll:true}); };
+const redraw = () => { const y = window.scrollY, a = document.activeElement, f = a && a.id, sig = !f && typeof focusSig === 'function' ? focusSig(a) : null; render.ready = false; render(); render.ready = true; window.scrollTo(0, y); if (f && document.getElementById(f)) document.getElementById(f).focus({preventScroll:true}); else if (sig) refocus(sig); };
 
 /* ===================== UI chrome ===================== */
 function toast(msg){ const t = document.createElement('div'); t.className = 'toast'; t.setAttribute('role', 'status'); t.textContent = msg; document.body.appendChild(t); setTimeout(() => t.remove(), 3200); }
@@ -2851,8 +2877,8 @@ const A = {
   nextQ(){ P.i++; P.picked = null; if (P.i >= P.list.length) { P.done = true; S.practiceHistory.unshift({course:P.key === 'mixed' ? 'mixed' : bySlug(P.key).id, date:new Date().toISOString(), score:P.score, total:P.list.length}); S.practiceHistory = S.practiceHistory.slice(0, 200); if (P.key !== 'mixed') startCourse(bySlug(P.key));
     log(`Practice: ${P.key === 'mixed' ? 'Mixed review' : bySlug(P.key).title}, ${P.score}/${P.list.length}`); }
     save(); render(); },
-  startExam(b){ const c = bySlug(b.dataset.k), half = !!b.dataset.half, E = EXAMS[c.id], n = half ? Math.round(examQ(E) / 2) : examQ(E), m = half ? examMin(E) / 2 : examMin(E);
-    ask(`This is timed like the real test: ${n} questions in ${fmtMin(m)}. The clock keeps running if you leave this page, and answers are shown only after you submit.`, () => { if (!startExam(c, half)) { toast('There are not enough questions for this exam yet.'); return; } const h = '#practice-' + c.slug; if (location.hash === h) render(); else location.hash = h; }, 'Start the clock'); },
+  startExam(b){ const c = bySlug(b.dataset.k), half = !!b.dataset.half, E = EXAMS[c.id], n = half ? Math.round(examQ(E) / 2) : examQ(E), m = (half ? examMin(E) / 2 : examMin(E)) * (typeof extTime === 'function' ? extTime() : 1);
+    ask(`This is timed like the real test${typeof extTime === 'function' && extTime() !== 1 ? ', with your ' + extTime() + '× extra-time setting' : ''}: ${n} questions in ${fmtMin(m)}. The clock keeps running if you leave this page, and answers are shown only after you submit.`, () => { if (!startExam(c, half)) { toast('There are not enough questions for this exam yet.'); return; } const h = '#practice-' + c.slug; if (location.hash === h) render(); else location.hash = h; }, 'Start the clock'); },
   examPick(b){ if (!P || !P.exam || P.done) return; P.answers[P.i] = +b.dataset.k; save(); redraw(); },
   examMove(b){ const s = P.exam.secs[P.exam.sec]; P.i = Math.min(s.to - 1, Math.max(s.from, P.i + +b.dataset.d)); save(); render(); },
   examGo(b){ const s = P.exam.secs[P.exam.sec], n = +b.dataset.i; if (n >= s.from && n < s.to) { P.i = n; save(); render(); } },
@@ -3079,6 +3105,7 @@ function afterRender(){
   helpAfterRender();
   if (typeof coachAfterRender === 'function') coachAfterRender();
   if (typeof scienceAfterRender === 'function') scienceAfterRender();
+  if (typeof qualityAfterRender === 'function') qualityAfterRender();
 }
 if (DEV.speech && speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', () => { if (location.hash === '#preferences' && !document.activeElement.closest('select')) redraw(); });
 addEventListener('pagehide', () => { if (SPK.on) speakStop(); });
@@ -3960,6 +3987,72 @@ function scienceAfterRender(){
     next.insertAdjacentHTML('beforebegin', `<div class="why noprint" role="group" aria-label="Why did you miss it?"><p class="small" style="margin:0 0 6px"><b>Why did you miss it?</b> <span class="muted">Optional. It builds your error log.</span></p><div class="row">${ERR.map(([k, t]) => `<button class="chip" data-act="errWhy" data-r="${k}" aria-pressed="${!!cur && cur.r === k}">${esc(t)}</button>`).join('')}</div><p class="small tip" style="margin:8px 0 12px">${e ? esc(e[2]) : ''}</p></div>`);
   }
   if (location.hash === '#review' && RV && RV.title && !RV.done) { const h = document.querySelector('#main h1'); if (h && !h.dataset.t) { h.dataset.t = 1; h.textContent = RV.title; } }
+}
+
+/* ===================== Quality and accessibility (quality.js) =====================
+   Added after science.js by buildpage.py. Holds:
+   - Accessibility helpers (WCAG 2.2 AA): focus kept in place after an answer, arrow keys in answer groups,
+     timed-exam warnings for screen readers, extended exam time, extra text spacing, underlined links.
+   - Report a problem (see REPORT_KINDS below).
+   - Step-by-step solutions (questions with a "steps" list) and the course glossary (#glossary-<slug>). */
+
+/* ---------- Focus: put keyboard and screen reader users back where they were after a screen redraw ---------- */
+function focusSig(el){
+  if (!el || el === document.body || !el.dataset) return null;
+  const d = {...el.dataset}; if (!Object.keys(d).length) return null;
+  return {tag:el.tagName, d};
+}
+function refocus(sig){
+  if (!sig) return;
+  const same = [...document.querySelectorAll(`#main ${sig.tag}[data-act]`)].find(e => Object.keys(sig.d).every(k => e.dataset[k] === sig.d[k]));
+  if (same && !same.disabled) { same.focus({preventScroll:true}); return; }
+  const box = same && same.closest('.band, .qbox'), fb = box && box.querySelector('.fb');
+  const target = fb || document.getElementById('nextq');
+  if (target) { if (!target.hasAttribute('tabindex') && !/BUTTON|A/.test(target.tagName)) target.setAttribute('tabindex', '-1'); target.focus({preventScroll:true}); }
+}
+
+/* ---------- Arrow keys move between answer choices in a radio group (timed exams) ---------- */
+document.addEventListener('keydown', e => {
+  const g = e.target.closest && e.target.closest('[role=radiogroup]'); if (!g || e.altKey || e.ctrlKey || e.metaKey) return;
+  const d = {ArrowDown:1, ArrowRight:1, ArrowUp:-1, ArrowLeft:-1}[e.key]; if (!d) return;
+  const r = [...g.querySelectorAll('[role=radio]')], i = r.indexOf(e.target); if (i < 0) return;
+  e.preventDefault(); e.stopImmediatePropagation(); r[(i + d + r.length) % r.length].click();
+}, true);
+
+/* ---------- Timed exams: spoken warnings, and extended time for learners who need it ---------- */
+const EXT_TIME = [[1, 'Standard time'], [1.25, 'Time and a quarter (1.25×)'], [1.5, 'Time and a half (1.5×)'], [2, 'Double time (2×)']];
+const extTime = () => EXT_TIME.some(x => x[0] === S.extTime) ? S.extTime : 1;
+let examWarned = '';
+setInterval(() => {
+  if (!P || !P.exam || P.done || typeof secLeft !== 'function') return;
+  const t = secLeft(), key = P.exam.sec + ':' + (t <= 60 ? 1 : t <= 300 ? 5 : 0);
+  if ((t <= 300 && t > 295) || (t <= 60 && t > 55)) { if (examWarned !== key) { examWarned = key; toast(t <= 60 ? 'One minute left in this section.' : 'Five minutes left in this section.'); } }
+}, 1000);
+
+/* ---------- Reading settings: extra text spacing (WCAG 1.4.12) and underlined links ---------- */
+function applyA11y(){
+  const d = document.documentElement;
+  d.classList.toggle('spacious', !!S.spacious);
+  d.classList.toggle('ulinks', !!S.ulinks);
+}
+Object.assign(A, {
+  extTime(t){ S.extTime = +t.value; save(); toast(S.extTime === 1 ? 'Timed exams use the standard time.' : `Timed exams now give ${S.extTime}× the standard time.`); },
+  spacious(t){ S.spacious = t.checked; save(); applyA11y(); },
+  ulinks(t){ S.ulinks = t.checked; save(); applyA11y(); }
+});
+const a11ySettings = () => `<section class="band" id="a11y"><h2>Accessibility</h2>
+  <p class="muted small">These settings stay on this device. The app also follows your device's own settings for text size, dark mode, reduced motion, high contrast and screen readers.</p>
+  <div class="form"><div><label for="extTime">Extra time on timed exams</label><select id="extTime" data-act="extTime">${EXT_TIME.map(([v, t]) => opt(v, extTime(), t)).join('')}</select>
+  <p class="tiny muted" style="margin-top:6px">Use this if you have, or plan to request, testing accommodations. The real test gives extra time only when the testing company approves it, so practice at the time you will actually get.</p></div></div>
+  <label class="check"><input type="checkbox" data-act="spacious" ${S.spacious ? 'checked' : ''}><span><b>Extra text spacing</b><br><span class="muted small">More space between lines, words and letters. Helpful for dyslexia and low vision.</span></span></label>
+  <label class="check"><input type="checkbox" data-act="ulinks" ${S.ulinks ? 'checked' : ''}><span><b>Underline all links</b><br><span class="muted small">Makes links easy to spot without relying on color.</span></span></label>
+  <p class="small" style="margin-top:10px">Keyboard: Tab moves between controls, Enter or Space presses a button, A to D answers a practice question, arrow keys move between answer choices and between timed-exam questions, and Escape closes menus and dialogs. Something hard to use? <a href="#request">Tell us</a> or use Report a problem.</p></section>`;
+
+function qualityAfterRender(){
+  applyA11y();
+  const h = location.hash.slice(1) || 'home';
+  if (h === 'preferences' && !document.getElementById('a11y')) { const dv = [...document.querySelectorAll('#main h2')].find(x => x.textContent === 'This device'), sec = dv && dv.closest('section'); if (sec) sec.insertAdjacentHTML('afterend', a11ySettings()); else $('#main').insertAdjacentHTML('beforeend', a11ySettings()); }
+  if (typeof reportAfterRender === 'function') reportAfterRender();
 }
 
 
