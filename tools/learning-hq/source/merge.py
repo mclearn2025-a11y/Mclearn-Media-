@@ -44,9 +44,17 @@ def build(tag):
             assert title in by_title, 'legalNotice names an unknown lesson: ' + title
             by_title[title]['legal'] = ln['text'].replace('{date}', ln['date'])
 
-    bank = []
+    bank, passages = [], {}
     for path in sorted(glob.glob(os.path.join(folder, 'bank*.py'))):
         m = load(folder, os.path.basename(path)[:-3])
+        # PASSAGES = [{id, title, cat, text, qs:[(q, choices, answer, why), ...]}] adds passage-based sets:
+        # every question in a set shares one passage (stored once) and keeps its place in the set (pn).
+        for ps in getattr(m, 'PASSAGES', []):
+            assert ps['id'] not in passages, 'duplicate passage id ' + ps['id']
+            passages[ps['id']] = {'title': ps['title'], 'text': ps['text'].strip()}
+            for n, (q, choices, answer, why) in enumerate(ps['qs']):
+                bank.append({'q': q, 'choices': list(choices), 'answer': answer, 'explanation': why,
+                             'category': ps['cat'], 'p': ps['id'], 'pn': n})
         for suffix in ('', '2', '3', '4'):
             items = getattr(m, 'Q' + suffix, None)
             if not items:
@@ -79,6 +87,8 @@ def build(tag):
     course = dict(meta)
     course['units'] = units
     course['questions'] = bank
+    if passages:
+        course['passages'] = passages
 
     out = os.path.join(HERE, '..', '..', '..', 'learn', 'courses', meta['id'] + '.json')
     os.makedirs(os.path.dirname(out), exist_ok=True)
@@ -108,6 +118,8 @@ def build(tag):
     print('%s: units %d, lessons %d, words %d, quick checks %d, bank %d, dupes %d'
           % (meta['id'], len(units), lessons, words, quick, len(bank), dupes))
     print('  categories:', cats)
+    if passages:
+        print('  passage sets %d, passage questions %d' % (len(passages), sum(1 for b in bank if b.get('p'))))
     print('  answer positions:', pos, '| bytes:', os.path.getsize(out))
     return meta['id'], lessons, len(bank)
 

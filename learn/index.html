@@ -402,6 +402,13 @@ html.offline .aigo{opacity:.5;pointer-events:none}
 @media print{.guide,.cert{break-inside:auto;box-shadow:none}.guide h3{break-after:avoid}.cert{border-color:#000}}
 
 .legal-note{border-left:4px solid var(--clay);background:var(--card,transparent);padding:10px 14px;margin:0 0 16px;font-size:.92em;border-radius:6px}
+.passage{border:1px solid var(--line);border-radius:10px;margin:12px 0;background:var(--paper)}
+.passage>summary{padding:10px 14px;font-weight:600;cursor:pointer}
+.psgtext{max-height:55vh;overflow:auto;padding:0 16px 12px;font:1rem/1.6 var(--serif)}
+.psgtext p{margin:0 0 .8em}.psgtext h3{font-size:1rem;margin:.8em 0 .4em}
+.psgt{font-family:var(--sans,inherit);font-size:.9rem;margin:.4em 0 1em}.psgt th,.psgt td{padding:4px 8px;border-bottom:1px solid var(--line);text-align:left}
+@media print{.psgtext{max-height:none}}
+.tblwrap{overflow-x:auto}
 
 </style>
 </head>
@@ -2037,7 +2044,7 @@ const FULL = {
   praxis5412:{file:'courses/praxis5412.json', version:2, lessons:34, questions:486},
   praxis5362:{file:'courses/praxis5362.json', version:2, lessons:34, questions:476},
   praxis5355:{file:'courses/praxis5355.json', version:2, lessons:34, questions:478},
-  act:{file:'courses/act.json', version:2, lessons:34, questions:479},
+  act:{file:'courses/act.json', version:2, lessons:34, questions:555},
   sat:{file:'courses/sat.json', version:2, lessons:34, questions:465},
   entrepreneurship:{file:'courses/entrepreneurship.json', version:2, lessons:24, questions:72},
   filmmaking:{file:'courses/filmmaking.json', version:2, lessons:24, questions:72},
@@ -2050,7 +2057,7 @@ const loading = {};
 function applyFull(c, d){
   c.units = d.units;
   c.lessons = d.units.flatMap(u => u.lessons.map(l => ({...l, unit:u.title})));
-  c.questions = d.questions;
+  c.questions = d.questions; c.passages = d.passages || null;
   c.objectives = d.objectives || c.objectives;
   c.description = d.description || c.description;
   c.tagline = d.tagline || c.tagline;
@@ -2171,6 +2178,12 @@ const autoMin = () => S.completedLessons.reduce((n, k) => { const [cid, i] = k.s
 const totalMin = () => autoMin() + S.estimatedMinutes;
 const accuracy = () => pct(S.correctAnswers, S.questionAttempts);
 const missedIn = c => c.questions.map((q, i) => i).filter(i => S.qLast[c.id + ':' + i] === 0);
+/* Passage-based questions (q.p names a passage in c.passages): the passage shows above the question.
+   Blocks are split on blank lines; a block whose lines start with | is a table (first row is the header). */
+const psgBody = t => t.split(/\n\s*\n/).map((b, n) => /^\s*\|/.test(b) ? `<div class="tblwrap"><table class="psgt">${b.trim().split('\n').map((r, k) => `<tr>${r.trim().replace(/^\||\|$/g, '').split('|').map(x => k ? `<td>${esc(x.trim())}</td>` : `<th>${esc(x.trim())}</th>`).join('')}</tr>`).join('')}</table></div>` : /^#{1,3} /.test(b) ? `<h3>${esc(b.replace(/^#+ /, ''))}</h3>` : `<p>${esc(b.trim())}</p>`).join('');
+const psg = (c, q) => { const x = q && q.p && c && c.passages && c.passages[q.p]; return x ? `<details class="passage" open><summary>${esc(x.title)}</summary><div class="psgtext" tabindex="0">${psgBody(x.text)}</div></details>` : ''; };
+/* Keep the questions of one passage together and in order, wherever the set landed. */
+const keepSets = (list, c) => { const seen = {}, out = []; list.forEach(x => { const p = c.questions[x.qi].p; if (!p) out.push(x); else if (!seen[p]) { seen[p] = list.filter(y => c.questions[y.qi].p === p).sort((a, b) => c.questions[a.qi].pn - c.questions[b.qi].pn); out.push(...seen[p]); } }); return out; };
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const meter = p => `<div class="meter" role="progressbar" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100" aria-label="${p}% complete"><i style="width:${p}%"></i></div>`;
 const divTag = c => `<span class="tag ${c.division === 'academic' ? 'acad' : 'orig'}">${c.division === 'academic' ? 'Academic' : 'McLearn original'}</span>`;
@@ -2431,7 +2444,7 @@ V.practice = key => {
     <div class="row" style="justify-content:space-between"><span class="muted small">Question ${P.i + 1} of ${P.list.length}${key === 'mixed' ? ' · ' + esc(c.title) : ''}</span><span class="muted small">${P.score} correct so far</span></div>
     ${meter(pct(P.i, P.list.length))}
     <p class="tiny muted kbd" style="margin:8px 0 0">Tip: on a keyboard, press A, B, C or D to answer.</p>
-    <h1 class="qtext" tabindex="-1">${esc(q.q)}</h1>
+    ${psg(c, q)}<h1 class="qtext" tabindex="-1">${esc(q.q)}</h1>
     <div class="opts" role="group" aria-label="Answer choices">${it.order.map((k, n) => { const cls = ans ? (k === q.answer ? 'right' : k === P.picked ? 'wrong' : '') : ''; return `<button class="opt ${cls}" data-act="answer" data-k="${k}" ${ans ? 'disabled' : ''}><span class="k">${'ABCD'[n]}</span><span>${esc(q.choices[k])}</span></button>`; }).join('')}</div>
     ${ans ? `<div class="fb ${P.picked === q.answer ? 'good' : 'bad'}" role="status"><b>${P.picked === q.answer ? 'Correct.' : 'Not quite.'}</b> ${P.picked === q.answer ? '' : 'The answer is ' + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 12px">${esc(q.explanation)}</p>
     <button class="btn" data-act="nextQ" id="nextq">${P.i + 1 === P.list.length ? 'See results' : 'Next question'}</button></div>` : ''}</div>`;
@@ -2489,12 +2502,17 @@ const inMatch = (q, names) => !names || names.some(n => lc(q.category).includes(
 /* Build a timed exam from the bank, in the real proportions. Returns null when the bank is too small. */
 function buildExam(c, half){
   const E = EXAMS[c.id], f = half ? .5 : 1, used = new Set(), list = [], secs = [];
-  const take = (pred, k, label) => shuffle(c.questions.map((q, i) => i).filter(i => !used.has(i) && pred(c.questions[i]))).slice(0, k).map(i => { used.add(i); return {c:c.id, qi:i, cat:label || c.questions[i].category || ''}; });
+  /* Passage sets come whole, like the real test: fit as many complete sets as the section holds, then fill with single questions. */
+  const take = (pred, k, label) => { const idx = c.questions.map((q, i) => i).filter(i => !used.has(i) && pred(c.questions[i])), sets = {}, one = [], out = [];
+    idx.forEach(i => { const p = c.questions[i].p; if (p) (sets[p] = sets[p] || []).push(i); else one.push(i); });
+    for (const s of shuffle(Object.values(sets))) if (out.length + s.length <= k) out.push(...s.sort((a, b) => c.questions[a].pn - c.questions[b].pn));
+    for (const i of shuffle(one)) if (out.length < k) out.push(i);
+    return out.map(i => { used.add(i); return {c:c.id, qi:i, cat:label || c.questions[i].category || ''}; }); };
   for (const s of E.sections) {
     if (s.optional && half) continue;
     const want = Math.round(s.count * f), from = list.length;
     let got;
-    if (s.cats) { const tot = s.cats.reduce((a, x) => a + x[1], 0); got = s.cats.flatMap(([label, k, names]) => take(q => inCat(q, names), Math.max(1, Math.round(k * want / tot)), label)); got = shuffle(got).slice(0, want); }
+    if (s.cats) { const tot = s.cats.reduce((a, x) => a + x[1], 0); got = s.cats.flatMap(([label, k, names]) => take(q => inCat(q, names), Math.max(1, Math.round(k * want / tot)), label)); got = keepSets(shuffle(got).slice(0, want), c); }
     else got = take(q => inMatch(q, s.match), want, s.name.replace(/, module \d/, ''));
     if (got.length < want) return null;
     list.push(...got);
@@ -2545,7 +2563,7 @@ V.exam = () => {
     <div class="timer" aria-live="off"><span class="sr">Time left in this section</span><b id="timer">${clock(secLeft())}</b></div></div>
     <div class="row" style="justify-content:space-between;margin-top:10px"><span class="muted small">Question ${P.i - s.from + 1} of ${s.to - s.from}</span><span class="muted small">${left} unanswered in this section</span></div>
     ${meter(pct(P.i - s.from, s.to - s.from))}
-    <h1 class="qtext" tabindex="-1">${esc(q.q)}</h1>
+    ${psg(c, q)}<h1 class="qtext" tabindex="-1">${esc(q.q)}</h1>
     <div class="opts" role="radiogroup" aria-label="Answer choices">${it.order.map((k, n) => `<button class="opt ${pick === k ? 'sel' : ''}" role="radio" aria-checked="${pick === k}" data-act="examPick" data-k="${k}"><span class="k">${'ABCD'[n]}</span><span>${esc(q.choices[k])}</span></button>`).join('')}</div>
     <div class="row" style="margin-top:14px"><button class="btn quiet" data-act="examMove" data-d="-1" ${P.i === s.from ? 'disabled' : ''}>Previous</button>
       <button class="btn quiet" data-act="examFlag" aria-pressed="${P.flags.includes(P.i)}">${P.flags.includes(P.i) ? '⚑ Flagged' : 'Flag for review'}</button>
@@ -3343,7 +3361,7 @@ V.review = () => {
     <div class="flash ${RV.shown ? 'on' : ''}"><div class="front"><span class="tag">Term</span><h2 class="qtext" tabindex="-1">${esc(it.t.t)}</h2></div>${RV.shown ? `<div class="back"><p>${esc(it.t.d)}</p></div>` : ''}</div>
     ${RV.shown ? rateRow('rvRate') : `<button class="btn" data-act="rvShow" id="rvshow">Show the answer</button>`}</div>`;
   const q = it.q, ans = RV.picked !== null;
-  return `${top}<h2 class="qtext" tabindex="-1" style="margin-top:12px">${esc(q.q)}</h2>
+  return `${top}${psg(it.c, q)}<h2 class="qtext" tabindex="-1" style="margin-top:12px">${esc(q.q)}</h2>
     <div class="opts" role="group" aria-label="Answer choices">${it.order.map((k, n) => { const cls = ans ? (k === q.answer ? 'right' : k === RV.picked ? 'wrong' : '') : ''; return `<button class="opt ${cls}" data-act="rvPick" data-k="${k}" ${ans ? 'disabled' : ''}><span class="k">${'ABCD'[n]}</span><span>${esc(q.choices[k])}</span></button>`; }).join('')}</div>
     ${ans ? `<div class="fb ${RV.picked === q.answer ? 'good' : 'bad'}" role="status"><b>${RV.picked === q.answer ? 'Correct.' : 'Not quite.'}</b> ${RV.picked === q.answer ? '' : 'The answer is ' + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 12px">${esc(q.explanation)}</p>
       ${RV.picked === q.answer ? `<div class="row"><button class="btn" data-act="rvNext" data-g="2" id="rvnext">Next</button><button class="btn quiet" data-act="rvNext" data-g="1">I got it, but it was a guess</button><button class="btn quiet" data-act="rvNext" data-g="3">Too easy</button></div>` : `<button class="btn" data-act="rvNext" data-g="0" id="rvnext">Next</button>`}
@@ -3443,7 +3461,7 @@ CV.diagnostic = c => {
   if (DG.done) return back + diagResult(c, S.diag[c.id]);
   const it = DG.list[DG.i], q = c.questions[it.qi], a = DG.ans[DG.i];
   return `${back}<div class="band qbox"><div class="row" style="justify-content:space-between"><span class="muted small">Diagnostic question ${DG.i + 1} of ${DG.list.length}</span><span class="muted small">${esc(DG.groups[it.g].label)}</span></div>${meter(pct(DG.i, DG.list.length))}
-    <h1 class="qtext" tabindex="-1">${esc(q.q)}</h1><div class="opts">${it.order.map((k, n) => `<button class="opt ${a === k ? 'sel' : ''}" data-act="dgPick" data-k="${k}" aria-pressed="${a === k}"><span class="k">${'ABCD'[n]}</span><span>${esc(q.choices[k])}</span></button>`).join('')}</div>
+    ${psg(c, q)}<h1 class="qtext" tabindex="-1">${esc(q.q)}</h1><div class="opts">${it.order.map((k, n) => `<button class="opt ${a === k ? 'sel' : ''}" data-act="dgPick" data-k="${k}" aria-pressed="${a === k}"><span class="k">${'ABCD'[n]}</span><span>${esc(q.choices[k])}</span></button>`).join('')}</div>
     <div class="row" style="margin-top:14px"><button class="btn" data-act="dgNext" ${a === undefined ? 'disabled' : ''}>${DG.i + 1 === DG.list.length ? 'See my results' : 'Next'}</button><button class="btn ghost" data-act="dgSkip">I don't know this yet</button></div></div>`;
 };
 function diagResult(c, R){

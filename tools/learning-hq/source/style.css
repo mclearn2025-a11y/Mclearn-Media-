@@ -374,3 +374,10 @@ html.offline .aigo{opacity:.5;pointer-events:none}
 @media print{.guide,.cert{break-inside:auto;box-shadow:none}.guide h3{break-after:avoid}.cert{border-color:#000}}
 
 .legal-note{border-left:4px solid var(--clay);background:var(--card,transparent);padding:10px 14px;margin:0 0 16px;font-size:.92em;border-radius:6px}
+.passage{border:1px solid var(--line);border-radius:10px;margin:12px 0;background:var(--paper)}
+.passage>summary{padding:10px 14px;font-weight:600;cursor:pointer}
+.psgtext{max-height:55vh;overflow:auto;padding:0 16px 12px;font:1rem/1.6 var(--serif)}
+.psgtext p{margin:0 0 .8em}.psgtext h3{font-size:1rem;margin:.8em 0 .4em}
+.psgt{font-family:var(--sans,inherit);font-size:.9rem;margin:.4em 0 1em}.psgt th,.psgt td{padding:4px 8px;border-bottom:1px solid var(--line);text-align:left}
+@media print{.psgtext{max-height:none}}
+.tblwrap{overflow-x:auto}

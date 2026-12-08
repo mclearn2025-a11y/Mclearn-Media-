@@ -46,7 +46,7 @@ const FULL = {
   praxis5412:{file:'courses/praxis5412.json', version:2, lessons:34, questions:486},
   praxis5362:{file:'courses/praxis5362.json', version:2, lessons:34, questions:476},
   praxis5355:{file:'courses/praxis5355.json', version:2, lessons:34, questions:478},
-  act:{file:'courses/act.json', version:2, lessons:34, questions:479},
+  act:{file:'courses/act.json', version:2, lessons:34, questions:555},
   sat:{file:'courses/sat.json', version:2, lessons:34, questions:465},
   entrepreneurship:{file:'courses/entrepreneurship.json', version:2, lessons:24, questions:72},
   filmmaking:{file:'courses/filmmaking.json', version:2, lessons:24, questions:72},
@@ -59,7 +59,7 @@ const loading = {};
 function applyFull(c, d){
   c.units = d.units;
   c.lessons = d.units.flatMap(u => u.lessons.map(l => ({...l, unit:u.title})));
-  c.questions = d.questions;
+  c.questions = d.questions; c.passages = d.passages || null;
   c.objectives = d.objectives || c.objectives;
   c.description = d.description || c.description;
   c.tagline = d.tagline || c.tagline;
@@ -180,6 +180,12 @@ const autoMin = () => S.completedLessons.reduce((n, k) => { const [cid, i] = k.s
 const totalMin = () => autoMin() + S.estimatedMinutes;
 const accuracy = () => pct(S.correctAnswers, S.questionAttempts);
 const missedIn = c => c.questions.map((q, i) => i).filter(i => S.qLast[c.id + ':' + i] === 0);
+/* Passage-based questions (q.p names a passage in c.passages): the passage shows above the question.
+   Blocks are split on blank lines; a block whose lines start with | is a table (first row is the header). */
+const psgBody = t => t.split(/\n\s*\n/).map((b, n) => /^\s*\|/.test(b) ? `<div class="tblwrap"><table class="psgt">${b.trim().split('\n').map((r, k) => `<tr>${r.trim().replace(/^\||\|$/g, '').split('|').map(x => k ? `<td>${esc(x.trim())}</td>` : `<th>${esc(x.trim())}</th>`).join('')}</tr>`).join('')}</table></div>` : /^#{1,3} /.test(b) ? `<h3>${esc(b.replace(/^#+ /, ''))}</h3>` : `<p>${esc(b.trim())}</p>`).join('');
+const psg = (c, q) => { const x = q && q.p && c && c.passages && c.passages[q.p]; return x ? `<details class="passage" open><summary>${esc(x.title)}</summary><div class="psgtext" tabindex="0">${psgBody(x.text)}</div></details>` : ''; };
+/* Keep the questions of one passage together and in order, wherever the set landed. */
+const keepSets = (list, c) => { const seen = {}, out = []; list.forEach(x => { const p = c.questions[x.qi].p; if (!p) out.push(x); else if (!seen[p]) { seen[p] = list.filter(y => c.questions[y.qi].p === p).sort((a, b) => c.questions[a.qi].pn - c.questions[b.qi].pn); out.push(...seen[p]); } }); return out; };
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const meter = p => `<div class="meter" role="progressbar" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100" aria-label="${p}% complete"><i style="width:${p}%"></i></div>`;
 const divTag = c => `<span class="tag ${c.division === 'academic' ? 'acad' : 'orig'}">${c.division === 'academic' ? 'Academic' : 'McLearn original'}</span>`;
@@ -440,7 +446,7 @@ V.practice = key => {
     <div class="row" style="justify-content:space-between"><span class="muted small">Question ${P.i + 1} of ${P.list.length}${key === 'mixed' ? ' · ' + esc(c.title) : ''}</span><span class="muted small">${P.score} correct so far</span></div>
     ${meter(pct(P.i, P.list.length))}
     <p class="tiny muted kbd" style="margin:8px 0 0">Tip: on a keyboard, press A, B, C or D to answer.</p>
-    <h1 class="qtext" tabindex="-1">${esc(q.q)}</h1>
+    ${psg(c, q)}<h1 class="qtext" tabindex="-1">${esc(q.q)}</h1>
     <div class="opts" role="group" aria-label="Answer choices">${it.order.map((k, n) => { const cls = ans ? (k === q.answer ? 'right' : k === P.picked ? 'wrong' : '') : ''; return `<button class="opt ${cls}" data-act="answer" data-k="${k}" ${ans ? 'disabled' : ''}><span class="k">${'ABCD'[n]}</span><span>${esc(q.choices[k])}</span></button>`; }).join('')}</div>
     ${ans ? `<div class="fb ${P.picked === q.answer ? 'good' : 'bad'}" role="status"><b>${P.picked === q.answer ? 'Correct.' : 'Not quite.'}</b> ${P.picked === q.answer ? '' : 'The answer is ' + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 12px">${esc(q.explanation)}</p>
     <button class="btn" data-act="nextQ" id="nextq">${P.i + 1 === P.list.length ? 'See results' : 'Next question'}</button></div>` : ''}</div>`;

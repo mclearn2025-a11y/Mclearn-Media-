@@ -50,12 +50,17 @@ const inMatch = (q, names) => !names || names.some(n => lc(q.category).includes(
 /* Build a timed exam from the bank, in the real proportions. Returns null when the bank is too small. */
 function buildExam(c, half){
   const E = EXAMS[c.id], f = half ? .5 : 1, used = new Set(), list = [], secs = [];
-  const take = (pred, k, label) => shuffle(c.questions.map((q, i) => i).filter(i => !used.has(i) && pred(c.questions[i]))).slice(0, k).map(i => { used.add(i); return {c:c.id, qi:i, cat:label || c.questions[i].category || ''}; });
+  /* Passage sets come whole, like the real test: fit as many complete sets as the section holds, then fill with single questions. */
+  const take = (pred, k, label) => { const idx = c.questions.map((q, i) => i).filter(i => !used.has(i) && pred(c.questions[i])), sets = {}, one = [], out = [];
+    idx.forEach(i => { const p = c.questions[i].p; if (p) (sets[p] = sets[p] || []).push(i); else one.push(i); });
+    for (const s of shuffle(Object.values(sets))) if (out.length + s.length <= k) out.push(...s.sort((a, b) => c.questions[a].pn - c.questions[b].pn));
+    for (const i of shuffle(one)) if (out.length < k) out.push(i);
+    return out.map(i => { used.add(i); return {c:c.id, qi:i, cat:label || c.questions[i].category || ''}; }); };
   for (const s of E.sections) {
     if (s.optional && half) continue;
     const want = Math.round(s.count * f), from = list.length;
     let got;
-    if (s.cats) { const tot = s.cats.reduce((a, x) => a + x[1], 0); got = s.cats.flatMap(([label, k, names]) => take(q => inCat(q, names), Math.max(1, Math.round(k * want / tot)), label)); got = shuffle(got).slice(0, want); }
+    if (s.cats) { const tot = s.cats.reduce((a, x) => a + x[1], 0); got = s.cats.flatMap(([label, k, names]) => take(q => inCat(q, names), Math.max(1, Math.round(k * want / tot)), label)); got = keepSets(shuffle(got).slice(0, want), c); }
     else got = take(q => inMatch(q, s.match), want, s.name.replace(/, module \d/, ''));
     if (got.length < want) return null;
     list.push(...got);
@@ -106,7 +111,7 @@ V.exam = () => {
     <div class="timer" aria-live="off"><span class="sr">Time left in this section</span><b id="timer">${clock(secLeft())}</b></div></div>
     <div class="row" style="justify-content:space-between;margin-top:10px"><span class="muted small">Question ${P.i - s.from + 1} of ${s.to - s.from}</span><span class="muted small">${left} unanswered in this section</span></div>
     ${meter(pct(P.i - s.from, s.to - s.from))}
-    <h1 class="qtext" tabindex="-1">${esc(q.q)}</h1>
+    ${psg(c, q)}<h1 class="qtext" tabindex="-1">${esc(q.q)}</h1>
     <div class="opts" role="radiogroup" aria-label="Answer choices">${it.order.map((k, n) => `<button class="opt ${pick === k ? 'sel' : ''}" role="radio" aria-checked="${pick === k}" data-act="examPick" data-k="${k}"><span class="k">${'ABCD'[n]}</span><span>${esc(q.choices[k])}</span></button>`).join('')}</div>
     <div class="row" style="margin-top:14px"><button class="btn quiet" data-act="examMove" data-d="-1" ${P.i === s.from ? 'disabled' : ''}>Previous</button>
       <button class="btn quiet" data-act="examFlag" aria-pressed="${P.flags.includes(P.i)}">${P.flags.includes(P.i) ? '⚑ Flagged' : 'Flag for review'}</button>
