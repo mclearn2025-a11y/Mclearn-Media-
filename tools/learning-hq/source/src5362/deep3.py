@@ -68,7 +68,7 @@ Formative assessment tools: exit tickets with visuals and frames, whiteboards, o
 "answer": """Dated samples across domains: writing samples (early and later drafts), recorded oral presentations or retellings, reading logs and comprehension responses, vocabulary journal, rubric scores aligned with WIDA levels, teacher observation notes, and student self-reflections with goals. A strong portfolio shows growth over time and informs instruction and family conferences."""}
 ],
 "sources": [
-["Abedi, Psychometric issues in the ELL assessment and special education eligibility (Teachers College Record, 2006)", "https://doi.org/10.1111/j.1467-9620.2006.00749.x"],
+["Abedi, Psychometric issues in the ELL assessment and special education eligibility (Teachers College Record, 2006)", "https://doi.org/10.1111/j.1467-9620.2006.00782.x"],
 ["WIDA: Proficiency Level Descriptors", "https://wida.wisc.edu/teach/standards/eld"],
 ["Colorín Colorado: Assessment of ELLs", "https://www.colorincolorado.org/"],
 ["Center for Applied Linguistics: Assessment resources", "https://www.cal.org/"]

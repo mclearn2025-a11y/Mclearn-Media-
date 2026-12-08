@@ -79,7 +79,7 @@ Timing practice. Practice with a timer from the beginning, take at least three o
 ],
 "sources": [
 ["ACT: Test-taking strategies (official)", "https://www.act.org/content/act/en/students-and-parents/high-school-success/testing-advice-for-the-act.html"],
-["Benjamin, Cavell and Shallenberger, Staying with initial answers on objective tests (Teaching of Psychology, 1984)", "https://doi.org/10.1207/s15328023top1103_1"],
+["Benjamin, Cavell and Shallenberger, Staying with initial answers on objective tests (Teaching of Psychology, 1984)", "https://doi.org/10.1177/009862838401100303"],
 ["Khan Academy: Test-taking and study skills", "https://www.khanacademy.org/"],
 ["ACT: Free practice test", "https://www.act.org/content/dam/act/unsecured/documents/ACT-UserHandbook.pdf"]
 ]

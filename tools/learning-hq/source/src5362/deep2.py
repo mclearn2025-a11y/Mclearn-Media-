@@ -31,7 +31,7 @@ Choosing a model depends on student demographics (number and languages of ELs), 
 ],
 "sources": [
 ["U.S. Department of Education: English Learner Tool Kit (Chapter 2, language assistance programs)", "https://ncela.ed.gov/"],
-["RAND: Effects of dual-language immersion programs on student achievement (Steele et al., 2017)", "https://www.rand.org/pubs/research_reports/RR2004.html"],
+["RAND: Dual-language immersion programs raise student achievement in English (Steele et al., 2017)", "https://www.rand.org/pubs/research_briefs/RB9903.html"],
 ["Umansky and Reardon, Reclassification patterns among Latino English learner students in bilingual, dual immersion, and English immersion classrooms (AERJ, 2014)", "https://doi.org/10.3102/0002831214545110"],
 ["Center for Applied Linguistics: Guiding Principles for Dual Language Education", "https://www.cal.org/"]
 ]

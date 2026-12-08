@@ -334,7 +334,7 @@ Board and public meetings. Principals may present to boards or community forums.
 "sources": [
 ["CDC: Crisis and Emergency Risk Communication (CERC)", "https://emergency.cdc.gov/cerc/"],
 ["National School Public Relations Association", "https://www.nspra.org/"],
-["REMS TA Center: Communications and warning annex", "https://rems.ed.gov/"],
+["SchoolSafety.gov: Emergency planning and communications resources", "https://www.schoolsafety.gov/"],
 ["U.S. Department of Education: FERPA and school safety guidance", "https://studentprivacy.ed.gov/"]
 ]
 },

@@ -34,7 +34,7 @@ Edgar Schein's model notes that culture has visible artifacts, espoused values a
 "sources": [
 ["National School Climate Center", "https://schoolclimate.org/"],
 ["University of Chicago Consortium on School Research: Five Essentials", "https://consortium.uchicago.edu/"],
-["U.S. Department of Education: National Center on Safe Supportive Learning Environments (school climate)", "https://safesupportivelearning.ed.gov/"],
+["U.S. Department of Education: Safe school environments (school climate)", "https://www.ed.gov/teaching-and-administration/safe-learning-environments/safe-school-environments"],
 ["Kraft, Marinell and Yee, School organizational contexts, teacher turnover, and student achievement (American Educational Research Journal, 2016)", "https://doi.org/10.3102/0002831216667478"]
 ]
 },
@@ -135,7 +135,7 @@ Everyday safety: visitor management, supervision, bullying prevention, cyber saf
 "answer": """Plain language ("Lockdown! Locks, lights, out of sight") is understood immediately by everyone, including substitutes, visitors, new students and first responders. Codes vary between schools and may be forgotten under stress, creating confusion. Federal guidance and protocols such as the Standard Response Protocol recommend plain language."""}
 ],
 "sources": [
-["REMS Technical Assistance Center: Guide for Developing High-Quality School Emergency Operations Plans", "https://rems.ed.gov/"],
+["SchoolSafety.gov: Federal school safety and emergency planning resources (the REMS TA Center closed in Sept. 2025)", "https://www.schoolsafety.gov/"],
 ["U.S. Secret Service National Threat Assessment Center: Enhancing school safety", "https://www.secretservice.gov/protection/ntac"],
 ["The I Love U Guys Foundation: Standard Response Protocol", "https://iloveuguys.org/"],
 ["Comprehensive School Threat Assessment Guidelines (Dewey Cornell)", "https://www.schoolta.com/"]

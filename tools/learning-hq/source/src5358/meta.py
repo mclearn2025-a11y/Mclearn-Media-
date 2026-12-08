@@ -38,7 +38,7 @@ META = {
     "refs": [
         ["ETS: Official Praxis 5358 test page, with its Study Companion", "https://praxis.ets.org/test/5358.html"],
         ["ETS: Praxis Gifted Education (5358) test page and Study Companion", "https://www.ets.org/praxis.html"],
-        ["NAGC: 2019 Pre-K to Grade 12 Gifted Programming Standards", "https://nagc.org/page/gifted-programming-standards"],
+        ["NAGC: 2019 Pre-K to Grade 12 Gifted Programming Standards", "https://www.nagc.org/national-standards-in-gifted-and-talented-education"],
         ["NAGC-CEC teacher preparation standards in gifted and talented education", "https://exceptionalchildren.org/standards"],
         ["A Nation Empowered: evidence on academic acceleration (Belin-Blank Center)", "https://belinblank.education.uiowa.edu/"],
         ["U.S. Department of Education: Javits Gifted and Talented Students Education Program", "https://www.ed.gov/"],

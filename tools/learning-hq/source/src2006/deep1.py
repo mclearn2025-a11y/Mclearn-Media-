@@ -256,7 +256,7 @@ Accessibility. Use large, high-contrast text, describe key visuals aloud, provid
 "answer": """A strong story is specific: "Last spring, Dana, our newest volunteer, spent her first shift alone at the front desk because no one had shown her the sign-in process. Families waited 20 minutes. She almost quit. The next week, we paired her with an experienced volunteer for one shift. Wait times dropped to five minutes, and Dana now trains new volunteers herself. That's why I'm proposing a buddy system for every new volunteer." It has a real person, a problem, an action and a measurable result tied to the point."""}
 ],
 "sources": [
-["Richard E. Mayer, Multimedia Learning principles (Cambridge University Press)", "https://www.cambridge.org/core/books/multimedia-learning/"],
+["Richard E. Mayer, Multimedia Learning principles (Cambridge University Press)", "https://www.cambridge.org/9781316638088"],
 ["Brooks, Get excited: reappraising pre-performance anxiety as excitement (J Exp Psychol Gen, 2014)", "https://doi.org/10.1037/a0035325"],
 ["Heath Brothers: Made to Stick resources", "https://heathbrothers.com/"],
 ["W3C: Making presentations accessible", "https://www.w3.org/WAI/teach-advocate/accessible-presentations/"]
@@ -330,7 +330,7 @@ Check the conditions. Effective feedback depends on trust, clear expectations an
 ["Kluger and DeNisi, The effects of feedback interventions on performance (Psychological Bulletin, 1996)", "https://doi.org/10.1037/0033-2909.119.2.254"],
 ["Yeager et al., Breaking the cycle of mistrust: wise interventions to provide critical feedback across the racial divide (J Exp Psychol Gen, 2014)", "https://doi.org/10.1037/a0033906"],
 ["Center for Creative Leadership: Use the SBI model to understand intent", "https://www.ccl.org/"],
-["Marshall Goldsmith: Try feedforward instead of feedback", "https://marshallgoldsmith.com/articles/try-feedforward-instead-feedback/"]
+["Marshall Goldsmith (Inc.): Instead of feedback, try feedforward", "https://www.inc.com/marshall-goldsmith/power-of-feedforward.html"]
 ]
 },
 

@@ -434,7 +434,7 @@ Use free expert help. SCORE offers free mentoring by experienced business people
 ["SCORE: Free business mentoring", "https://www.score.org/"],
 ["SBA: Small Business Development Centers", "https://www.sba.gov/local-assistance/resource-partners/small-business-development-centers-sbdc"],
 ["FTC: Franchise Rule compliance guide", "https://www.ftc.gov/business-guidance/resources/franchise-rule-compliance-guide"],
-["Harvard Business Review: Strategies for Diversification (Ansoff, 1957)", "https://hbr.org/1957/09/strategies-for-diversification"]
+["Ansoff matrix overview, from Ansoff, Strategies for Diversification (Harvard Business Review, 1957)", "https://en.wikipedia.org/wiki/Ansoff_matrix"]
 ]
 },
 

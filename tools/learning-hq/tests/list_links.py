@@ -13,6 +13,8 @@ for f in glob.glob(os.path.join(ROOT, 'learn', 'courses', '*.json')):
 for f in glob.glob(os.path.join(ROOT, 'tools', 'learning-hq', 'source', '*.js')):
     links |= set(URL.findall(open(f, encoding='utf-8').read()))
 skip = ('${', 'example.com', 'fonts.g', 'cdn.', 'api.', 'accounts.', 'claude.ai/new?q', 'perplexity.ai/search?q', 'chatgpt.com/?q', 'google.com/search?q', 'workers.dev')
+# ftc.gov answers 404 to automated checkers (GitHub runners) even for live pages, so it is checked by hand.
+skip = skip + ('ftc.gov/',)
 for u in sorted(links):
     u = u.rstrip('.,;:')
     while u.endswith(')') and u.count(')') > u.count('('): u = u[:-1].rstrip('.,;:')
