@@ -5817,6 +5817,21 @@ if (V.insights) {
     return html; };
 }
 
+/* Spanish interface: the visual layer's own words (i18n.js translates them after each screen is drawn). */
+if (typeof ES === 'object' && typeof ES_PATTERNS === 'object') {
+  Object.assign(ES, {
+    'McLearn Original':'Original de McLearn', 'Test 890':'Prueba 890', 'Originals':'Originales', 'Exam prep':'Preparación de exámenes',
+    'Illustration of the McLearn Media learning headquarters: an academic wing and an originals wing joined by a central tower, with a path leading to the door':
+      'Ilustración del centro de aprendizaje de McLearn Media: un ala académica y un ala de originales unidas por una torre central, con un camino hasta la puerta'
+  });
+  ES_PATTERNS.push(
+    [/^likely range · target (\d+)%$/, (m, a) => `rango probable · meta ${a}%`],
+    [/^Likely range (\d+) to (\d+) percent\. Target (\d+) percent\.$/, (m, a, b, c) => `Rango probable: de ${a} a ${b} por ciento. Meta: ${c} por ciento.`],
+    [/^(\d+)% of (.+) complete$/, (m, a, b) => `${a}% de ${b === 'this course' ? 'este curso' : b} completado`],
+    [/^Accuracy by category\. ([\s\S]*)$/, (m, a) => `Precisión por categoría. ${a.replace(/not practiced yet/g, 'aún sin practicar')}`]
+  );
+}
+
 /* Icons for the stat tiles, chosen from each tile's label. */
 const STAT_ICONS = [[/lesson/i, 'book'], [/time/i, 'clock'], [/question|answer|accuracy/i, 'target'], [/goal/i, 'flag'], [/streak/i, 'flame'], [/memory|review/i, 'brain'], [/course/i, 'academic'], [/exam|score/i, 'trophy']];
 function artAfterRender(){
