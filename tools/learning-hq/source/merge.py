@@ -60,7 +60,7 @@ def build(tag):
         for cat, audio, q, choices, answer, why in getattr(m, 'LISTEN', []):
             bank.append({'q': q, 'choices': list(choices), 'answer': answer, 'explanation': why,
                          'category': cat, 'audio': audio})
-        for suffix in ('', '2', '3', '4'):
+        for suffix in ('', '2', '3', '4', '5', '6'):
             items = getattr(m, 'Q' + suffix, None)
             if not items:
                 continue
