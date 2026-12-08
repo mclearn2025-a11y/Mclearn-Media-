@@ -439,3 +439,6 @@ html.ulinks #main a:not(.btn):not(.cap),html.ulinks .foot a{text-decoration:unde
 .rpt:hover{color:var(--brand)}
 .steps-sol{margin:10px 0 0}.steps-sol ol{margin:8px 0 0;padding-left:1.4em}.steps-sol li{margin-bottom:6px}
 @media print{.rpt{display:none}}
+.printonly{display:none}@media print{.printonly{display:inline}.pkey{break-before:page}.pset>li{break-inside:avoid}}
+.pset{padding-left:1.6em}.pset>li{margin-bottom:14px}.pset ol{margin:6px 0 0;padding-left:1.6em}
+.glterm[hidden],.glgroup[hidden]{display:none}

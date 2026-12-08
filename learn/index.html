@@ -467,6 +467,9 @@ html.ulinks #main a:not(.btn):not(.cap),html.ulinks .foot a{text-decoration:unde
 .rpt:hover{color:var(--brand)}
 .steps-sol{margin:10px 0 0}.steps-sol ol{margin:8px 0 0;padding-left:1.4em}.steps-sol li{margin-bottom:6px}
 @media print{.rpt{display:none}}
+.printonly{display:none}@media print{.printonly{display:inline}.pkey{break-before:page}.pset>li{break-inside:avoid}}
+.pset{padding-left:1.6em}.pset>li{margin-bottom:14px}.pset ol{margin:6px 0 0;padding-left:1.6em}
+.glterm[hidden],.glgroup[hidden]{display:none}
 
 </style>
 </head>
@@ -4134,6 +4137,7 @@ function qualityAfterRender(){
   const h = location.hash.slice(1) || 'home';
   if (h === 'preferences' && !document.getElementById('a11y')) { const dv = [...document.querySelectorAll('#main h2')].find(x => x.textContent === 'This device'), sec = dv && dv.closest('section'); if (sec) sec.insertAdjacentHTML('afterend', a11ySettings()); else $('#main').insertAdjacentHTML('beforeend', a11ySettings()); }
   if (typeof reportAfterRender === 'function') reportAfterRender();
+  if (typeof studyAfterRender === 'function') studyAfterRender();
 }
 
 /* ===================== Report a problem =====================
@@ -4201,6 +4205,63 @@ function reportAfterRender(){
 function solveHTML(q){
   if (!q || !Array.isArray(q.steps) || !q.steps.length) return '';
   return `<details class="steps-sol"><summary>Show the step-by-step solution</summary><ol>${q.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol></details>`;
+}
+
+/* ===================== Glossary and printable practice pack (offline and paper use) =====================
+   #glossary-<slug>: every key term in the course, A to Z, searchable, each linked to its lesson.
+   #printset-<slug>: a printable practice set with an answer key (explanations and worked steps) at the end. */
+function glossaryTerms(c){
+  const seen = new Map();
+  c.lessons.forEach((l, i) => (l.terms || []).forEach(t => { const k = String(t.t || '').trim().toLowerCase(); if (k && !seen.has(k)) seen.set(k, {t:String(t.t).trim(), d:t.d, i, lesson:l.title}); }));
+  return [...seen.values()].sort((a, b) => a.t.localeCompare(b.t, undefined, {sensitivity:'base'}));
+}
+const glossLetter = t => { const ch = t.t.normalize('NFD').replace(/[^A-Za-z0-9]/g, '').charAt(0).toUpperCase(); return /[A-Z]/.test(ch) ? ch : '#'; };
+CV.glossary = c => {
+  const terms = glossaryTerms(c), groups = {};
+  terms.forEach(t => (groups[glossLetter(t)] = groups[glossLetter(t)] || []).push(t));
+  const letters = Object.keys(groups).sort();
+  return `<p class="small noprint"><a href="#course-${c.slug}">${esc(c.title)}</a></p><div class="sech"><div><h1 tabindex="-1">${esc(c.title)}: glossary</h1><p>${terms.length} key terms from the course, A to Z. Each one links to the lesson that teaches it.</p></div>
+    <div class="row noprint"><button class="btn quiet" data-act="print">Print or save PDF</button><a class="btn quiet" href="#guide-${c.slug}">Study guide</a></div></div>
+    ${terms.length ? `<div class="noprint" style="margin:10px 0 16px"><label for="glq">Find a term</label><input id="glq" type="search" data-gloss autocomplete="off" placeholder="Type a word, such as ${esc(terms[Math.floor(terms.length / 2)].t)}">
+    <p class="small muted" id="glcount" aria-live="polite" style="margin-top:6px"></p>
+    <nav aria-label="Glossary letters" class="row" style="gap:4px;margin-top:8px">${letters.map(L => `<a class="btn sm quiet" href="#glossary-${c.slug}" data-act="jump" data-id="gl-${L}" aria-label="Terms starting with ${L === '#' ? 'a number' : L}">${L}</a>`).join('')}</nav></div>
+    ${letters.map(L => `<section class="band guide glgroup" id="gl-${L}"><h2>${L}</h2><dl class="gloss">${groups[L].map(t => `<div class="glterm" data-t="${esc((t.t + ' ' + t.d).toLowerCase())}"><dt>${esc(t.t)}</dt><dd>${esc(t.d)} <a class="small noprint" href="#lesson-${c.slug}-${t.i}">Lesson ${t.i + 1}: ${esc(t.lesson)}</a><span class="printonly small"> (Lesson ${t.i + 1})</span></dd></div>`).join('')}</dl></section>`).join('')}`
+    : '<div class="empty">This course has no key terms yet.</div>'}
+    <p class="tiny muted">McLearn Media glossary. Independent study material${c.publisher ? `, not affiliated with or endorsed by ${esc(c.publisher)}` : ''}.</p>`;
+};
+document.addEventListener('input', e => {
+  if (!e.target.matches('[data-gloss]')) return;
+  const q = e.target.value.trim().toLowerCase(); let n = 0;
+  document.querySelectorAll('.glterm').forEach(el => { const hit = !q || el.dataset.t.includes(q); el.hidden = !hit; if (hit) n++; });
+  document.querySelectorAll('.glgroup').forEach(g => g.hidden = !g.querySelector('.glterm:not([hidden])'));
+  const out = document.getElementById('glcount'); if (out) out.textContent = q ? `${n} term${n === 1 ? '' : 's'} found` : '';
+});
+
+const PS = {n:20};
+function printSet(c, n){
+  const pool = c.questions.map((q, i) => ({q, i})).filter(x => !x.q.p), cats = {};
+  pool.forEach(x => (cats[x.q.category || 'General'] = cats[x.q.category || 'General'] || []).push(x));
+  const keys = Object.keys(cats), pick = [], seed = new Date().getDate();
+  for (let r = 0; pick.length < Math.min(n, pool.length); r++) keys.forEach(k => { const a = cats[k], x = a[(r * 7 + seed) % a.length]; if (pick.length < n && r < a.length && !pick.includes(x)) pick.push(x); });
+  return pick;
+}
+CV.printset = c => {
+  const n = PS.n, set = printSet(c, n === 'all' ? Infinity : n), total = c.questions.filter(q => !q.p).length;
+  return `<p class="small noprint"><a href="#course-${c.slug}">${esc(c.title)}</a></p><div class="sech"><div><h1 tabindex="-1">${esc(c.title)}: practice on paper</h1><p>${set.length} questions with an answer key at the end. Print it, or save it as a PDF to use offline.</p></div>
+    <div class="row noprint"><label class="sr" for="psn">Number of questions</label><select id="psn" data-act="psSize" style="width:auto">${[10, 20, 40].map(v => opt(v, n, v + ' questions')).join('')}${opt('all', n, 'All ' + total + ' questions')}</select><button class="btn" data-act="print">Print or save PDF</button></div></div>
+    <p class="note small noprint">Answer on paper first, then check the key. Mark the ones you miss and practice them again in the app. ${c.questions.some(q => q.p) ? 'Reading-passage sets are left out here; practice them in the app.' : ''}</p>
+    <section class="band guide"><p class="small">Name: ____________________ &nbsp; Date: ____________ &nbsp; Score: ______ / ${set.length}</p>
+    <ol class="pset">${set.map(({q}) => `<li><p>${esc(q.q)}</p><ol type="A">${q.choices.map(ch => `<li>${esc(ch)}</li>`).join('')}</ol></li>`).join('')}</ol></section>
+    <section class="band guide pkey"><h2>Answer key</h2><ol>${set.map(({q}) => `<li><b>${'ABCDE'[q.answer]}. ${esc(q.choices[q.answer])}</b> ${esc(q.explanation)}${q.steps ? `<ol class="small">${q.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol>` : ''}</li>`).join('')}</ol></section>
+    <p class="tiny muted">McLearn Media practice set. Practice results are not official scores.${c.publisher ? ` Not affiliated with or endorsed by ${esc(c.publisher)}.` : ''}</p>`;
+};
+A.psSize = t => { PS.n = t.value === 'all' ? 'all' : +t.value; redraw(); };
+function studyAfterRender(){
+  const h = location.hash.slice(1), m = h.match(/^course-(.+)$/) || h.match(/^guide-(.+)$/);
+  if (!m || !bySlug(m[1]) || !bySlug(m[1]).full) return;
+  const c = bySlug(m[1]);
+  if (h.startsWith('course-')) { const g = document.querySelector(`#main a[href="#guide-${c.slug}"]`); if (g && !document.querySelector(`#main a[href="#glossary-${c.slug}"]`)) g.insertAdjacentHTML('afterend', `<a class="btn sm quiet" href="#glossary-${c.slug}">Glossary A to Z</a><a class="btn sm quiet" href="#printset-${c.slug}">Practice on paper</a>`); }
+  else { const r = document.querySelector('#main .sech .row'); if (r && !r.querySelector('[href^="#glossary-"]')) r.insertAdjacentHTML('beforeend', `<a class="btn quiet" href="#glossary-${c.slug}">Glossary A to Z</a><a class="btn quiet" href="#printset-${c.slug}">Practice on paper</a>`); }
 }
 
 /* ===================== AI tutor =====================
