@@ -64,6 +64,12 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ env.CF_ACCOUNT }}
           command: pages deploy public --project-name=${{ env.PROJECT }} --branch=main --commit-dirty=true
+      - name: Check the cloud API (accounts, sync, tutor)
+        if: ${{ env.HAS_TOKEN == 'true' }}
+        continue-on-error: true
+        run: |
+          sleep 20
+          echo "API status: $(curl -s -m 20 https://${{ env.PROJECT }}.pages.dev/api/status)"
       - name: Setup reminder
         if: ${{ env.HAS_TOKEN != 'true' }}
         run: echo "::warning::Add CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID repository secrets to enable deploys."
