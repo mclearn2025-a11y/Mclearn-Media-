@@ -59,7 +59,7 @@ const FULL = {
   for890:{file:'courses/for890.json', version:2, lessons:34, questions:583},
   praxis_plt:{file:'courses/praxis_plt.json', version:2, lessons:34, questions:574},
   praxis5752:{file:'courses/praxis5752.json', version:2, lessons:34, questions:580},
-  praxis5205:{file:'courses/praxis5205.json', version:2, lessons:34, questions:478}
+  praxis5205:{file:'courses/praxis5205.json', version:2, lessons:34, questions:578}
 };
 const loading = {};
 function applyFull(c, d){
