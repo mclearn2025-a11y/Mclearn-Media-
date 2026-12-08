@@ -6,7 +6,7 @@ Collects https links from every course file (sources, references, lessons) and f
 import glob, json, os, re
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..'))
-URL = re.compile(r'https://[^\s"\'<>`)\]\\]+')
+URL = re.compile(r'https://[^\s"\'<>`\]\\…]+')
 links = set()
 for f in glob.glob(os.path.join(ROOT, 'learn', 'courses', '*.json')):
     links |= set(URL.findall(json.dumps(json.load(open(f, encoding='utf-8')), ensure_ascii=False)))
@@ -15,5 +15,6 @@ for f in glob.glob(os.path.join(ROOT, 'tools', 'learning-hq', 'source', '*.js'))
 skip = ('${', 'example.com', 'fonts.g', 'cdn.', 'api.', 'accounts.', 'claude.ai/new?q', 'perplexity.ai/search?q', 'chatgpt.com/?q', 'google.com/search?q', 'workers.dev')
 for u in sorted(links):
     u = u.rstrip('.,;:')
+    while u.endswith(')') and u.count(')') > u.count('('): u = u[:-1].rstrip('.,;:')
     if not any(s in u for s in skip):
         print(u)
