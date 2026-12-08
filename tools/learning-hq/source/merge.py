@@ -63,7 +63,18 @@ def build(tag):
             ch = item['choices']
             ch[item['answer']], ch[target] = ch[target], ch[item['answer']]
             item['answer'] = target
-    random.Random(int(tag)).shuffle(bank)
+    # Learner history is stored by question position, so positions must never move once published.
+    # meta['bankSegments'] lists the bank size after each release, e.g. [162, 478]. The first segment is
+    # shuffled exactly as before; each later segment is shuffled on its own and appended.
+    segs = meta.get('bankSegments') or [len(bank)]
+    assert segs[-1] == len(bank), 'bankSegments must end at the bank size (%d); add it to meta.py' % len(bank)
+    out_bank, start = [], 0
+    for k, end in enumerate(segs):
+        part = bank[start:end]
+        random.Random(int(tag) if k == 0 else int(tag) * 1000 + k).shuffle(part)
+        out_bank += part
+        start = end
+    bank[:] = out_bank
 
     course = dict(meta)
     course['units'] = units
