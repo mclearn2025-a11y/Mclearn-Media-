@@ -47,7 +47,7 @@ const FULL = {
   praxis5362:{file:'courses/praxis5362.json', version:2, lessons:34, questions:616},
   praxis5355:{file:'courses/praxis5355.json', version:2, lessons:34, questions:578},
   act:{file:'courses/act.json', version:2, lessons:34, questions:731},
-  sat:{file:'courses/sat.json', version:2, lessons:34, questions:565},
+  sat:{file:'courses/sat.json', version:2, lessons:34, questions:665},
   entrepreneurship:{file:'courses/entrepreneurship.json', version:2, lessons:24, questions:72},
   filmmaking:{file:'courses/filmmaking.json', version:2, lessons:24, questions:72},
   music:{file:'courses/music.json', version:2, lessons:24, questions:72},
