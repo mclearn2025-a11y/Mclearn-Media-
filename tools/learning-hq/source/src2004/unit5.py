@@ -134,7 +134,7 @@ Click-through rates on her ads double after the change.""",
 
 Royalties on major platforms (examples; check current terms):
 - Amazon KDP ebooks: 70 percent royalty option for ebooks priced roughly between $2.99 and $9.99 in many markets, minus a small delivery fee based on file size; 35 percent outside that range.
-- KDP paperbacks: about 60 percent of list price on Amazon, minus printing cost.
+- KDP paperbacks: 60 percent of list price on Amazon.com for books priced at $9.99 or more, and 50 percent below that (a change made in June 2025), minus printing cost.
 - Aggregators keep a percentage of the retailer's payment.
 - IngramSpark print: you set a wholesale discount for retailers (often 40 to 55 percent for bookstores) and receive the remainder after print cost.
 - Kindle Unlimited pays per page read from a shared monthly fund.
