@@ -692,7 +692,7 @@ document.addEventListener('submit', e => {
   if (k === 'project') { S.projects.unshift({id:uid(), course:d.course || null, title:String(d.title).trim(), text:String(d.text).trim(), date:new Date().toISOString()}); log('Added project: ' + d.title); redraw(); toast('Project added.'); }
 });
 document.addEventListener('keydown', e => {
-  if (!location.hash.startsWith('#practice-') || !P || P.done || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) return;
+  if (!location.hash.startsWith('#practice-') || !P || P.done || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName) || document.querySelector('.modal')) return;
   const n = 'abcd'.indexOf(e.key.toLowerCase()); const btns = document.querySelectorAll('.opt');
   if (n >= 0 && btns[n] && !btns[n].disabled) btns[n].click();
 });
