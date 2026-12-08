@@ -65,3 +65,19 @@ Run them yourself from the repository root: `python3 -I tools/learning-hq/tests/
 - **Step-by-step solutions:** `src<test>/steps*.py` holds `STEPS = {exact question text: [step, step, ...]}`. `merge.py` attaches them to matching bank questions and quick checks.
 - **Glossary** (`#glossary-<course>`) is built from each lesson's key terms; **Practice on paper** (`#printset-<course>`) prints a set with an answer key.
 - **Report a problem** saves the report on the learner's device and opens an email to `REQUEST_EMAIL` (in `info.js`).
+
+## Instructor Studio (write and publish courses without code)
+
+Open the app at `#instructor`. Start a new course, **Edit this course** (a draft that replaces a live course when published), **Copy as a new course**, or import a course file. Drafts save on the device as you type (localStorage `mclearn_studio_v1`, separate from learner backups). Lessons take plain text: blank line = new paragraph, `- ` = bullet. Questions can be pasted in bulk:
+
+```
+Q: question text
+A) choice
+*B) correct choice
+Why: explanation
+Category: optional
+```
+
+**Review and publish** runs the COURSE-STANDARD.md checklist (red items block publishing) and publishes to the server (`functions/api/[[path]].js`, D1 table `studio`). Every visitor's app reads `GET /api/studio/courses` on start (cached for offline) and either adds the course to the catalog or loads it in place of the built-in course it updates. Unpublishing brings the built-in course back. Live banks keep question positions: fix questions in place and add new ones at the end.
+
+Who can publish: accounts with role `owner` or `instructor`, or usernames in `STUDIO_PUBLISHERS` (wrangler.toml `[vars]`). The first owner claims the role once with the setup code whose SHA-256 is `STUDIO_SETUP_HASH`; the owner then adds instructors by username on the studio page. **Download course file** gives the same JSON as `learn/courses/<id>.json` for a permanent home in the repository. Test: `tests/run9-studio.js` (needs `wrangler pages dev` on :8788 and `STUDIO_CODE`).

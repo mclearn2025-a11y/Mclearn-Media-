@@ -15,3 +15,9 @@ database_id = "b189a5bd-48ea-4eb9-b5c9-e4f4346ff18a"
 
 [ai]
 binding = "AI"
+
+# Instructor Studio publishing. STUDIO_PUBLISHERS: optional comma-separated usernames allowed to publish courses.
+# STUDIO_SETUP_HASH: SHA-256 of the one-time owner setup code (the code itself is never stored here).
+[vars]
+STUDIO_PUBLISHERS = ""
+STUDIO_SETUP_HASH = "67f7783e0690a8dd215572c8ebf466e8e2b6ed32c62daddef9958b59b3fb3ab7"

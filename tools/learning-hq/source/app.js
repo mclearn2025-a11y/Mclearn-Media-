@@ -545,7 +545,7 @@ V.preferences = () => `<h1 tabindex="-1">Settings and backup</h1>
   <label for="rf">Choose a backup file</label><input id="rf" type="file" accept="application/json,.json" data-act="restoreFile">
   <label for="rtxt" style="margin-top:12px">Or paste backup text</label><textarea id="rtxt" placeholder='{"application": "McLearn Media Learning Headquarters", ...}'></textarea>
   <div class="row" style="margin-top:8px"><button class="btn quiet" data-act="restoreText">Restore pasted backup</button></div></section>
-  <section class="band"><h2>Course content file</h2><p class="muted">For McLearn Media staff: a copy of every course, lesson and question in one file. The future Instructor Studio will read and write this format.</p>
+  <section class="band"><h2>Course content file</h2><p class="muted">For McLearn Media staff: a copy of every course, lesson and question in one file. To write or edit courses, use the <a href="#instructor">Instructor Studio</a>.</p>
   <div class="row"><button class="btn quiet" data-act="exportCatalog">Download course content</button><button class="btn quiet" data-act="copyCatalog">Copy course content</button></div></section>
   <section class="band"><h2>Start over</h2><p class="muted">Erase all progress, goals, notes and projects in this browser.</p><button class="btn ghost" data-act="reset">Erase everything</button></section>
   <section class="band"><h2>About</h2><p>${APP_NAME}. Phase 1 foundation. Everything runs in your browser; nothing is sent to a server.</p>
@@ -572,7 +572,7 @@ function render(){
   else if ((m = h.match(/^lesson-(.+)-(\d+)$/)) && bySlug(m[1]) && bySlug(m[1]).lessons[+m[2]]) { const c = bySlug(m[1]); startCourse(c); html = V.lesson(c, +m[2]); nav = c.division; title = c.title; }
   else if ((m = h.match(/^practice-(.+)$/)) && (m[1] === 'mixed' || bySlug(m[1]))) { html = V.practice(m[1]); nav = 'practice'; }
   else if ((m = h.match(/^([a-z]+)-(.+)$/)) && CV[m[1]] && bySlug(m[2])) { const c = bySlug(m[2]); html = CV[m[1]](c); nav = m[1] === 'professor' ? 'professor' : ['tutor','voicequiz'].includes(m[1]) ? 'tutor' : 'coach'; title = c.title; }
-  else if ((m = h.match(/^([a-z]+)\/(.+)$/)) && PV[m[1]]) { html = PV[m[1]](m[2]); nav = ({group:'groups', join:'groups', cert:'achievements', p:'portfolio'})[m[1]] || 'home'; }
+  else if ((m = h.match(/^([a-z]+)\/(.+)$/)) && PV[m[1]]) { html = PV[m[1]](m[2]); nav = ({group:'groups', join:'groups', cert:'achievements', p:'portfolio', instructor:'instructor'})[m[1]] || 'home'; }
   else { html = V.home(); nav = 'home'; }
   const main = $('#main'); main.innerHTML = html;
   document.querySelectorAll('.nav a,.tabs a').forEach(a => a.getAttribute('href') === '#' + nav ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
@@ -718,7 +718,7 @@ document.addEventListener('keydown', e => {
 /*DEVICE*/
 
 /* ===================== Boot ===================== */
-const NAVG = [['Learning center', ['home','explore','counselor','academic','original','tutor','professor']], ['Study', ['coach','review','practice','insights','testday']], ['My learning', ['learning','achievements','pathway','portfolio','groups']], ['Help and info', ['help','account','request','studio','terms','privacy','preferences']]];
+const NAVG = [['Learning center', ['home','explore','counselor','academic','original','tutor','professor']], ['Study', ['coach','review','practice','insights','testday']], ['My learning', ['learning','achievements','pathway','portfolio','groups']], ['Help and info', ['help','account','request','studio','instructor','terms','privacy','preferences']]];
 const navLabel = k => (NAV.find(n => n[0] === k) || [k, k])[1];
 $('#nav').innerHTML = NAVG.map(([h, ks]) => `<div class="navh">${h}</div><div class="nav">${ks.filter(k => NAV.some(n => n[0] === k)).map(k => `<a href="#${k}">${ico(k === 'preferences' ? 'settings' : I[k] ? k : ['terms','privacy'].includes(k) ? 'legal' : 'home')}${navLabel(k)}</a>`).join('')}</div>`).join('');
 $('#tabs').innerHTML = TABS.map(k => `<a href="#${k}">${ico(k)}${({home:'Home',explore:'Explore',coach:'Today',practice:'Practice',pathway:'Pathway',portfolio:'Portfolio'})[k]}</a>`).join('');

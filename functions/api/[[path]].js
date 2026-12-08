@@ -2,6 +2,9 @@
    Bindings (see wrangler.toml at the repository root):
      DB  D1 database "mclearn_learn"  accounts, sync, groups, classes, certificates, portfolios
      AI  Workers AI (optional)        the cloud tutor, capped well inside the free daily allowance
+   Instructor Studio publishing (table "studio"): published McLearn courses, readable by everyone, written only by
+   publishers. A publisher is an account with role 'owner' or 'instructor', or a username listed in the
+   STUDIO_PUBLISHERS variable. The first owner claims the role with the setup code whose SHA-256 is STUDIO_SETUP_HASH.
    The app works fully offline without any of this; every route answers 503 when its binding is missing. */
 
 const TUTOR_MODEL = '@cf/google/gemma-4-26b-a4b-it';
@@ -19,6 +22,7 @@ const SCHEMA = [
   `CREATE TABLE IF NOT EXISTS posts (id TEXT PRIMARY KEY, group_id TEXT NOT NULL, user_id TEXT NOT NULL, text TEXT NOT NULL, created INTEGER NOT NULL)`,
   `CREATE TABLE IF NOT EXISTS certs (id TEXT PRIMARY KEY, user_id TEXT NOT NULL, course TEXT NOT NULL, title TEXT NOT NULL, name TEXT NOT NULL, issued TEXT NOT NULL, lessons INTEGER, hours REAL, UNIQUE (user_id, course))`,
   `CREATE TABLE IF NOT EXISTS usage (day TEXT NOT NULL, k TEXT NOT NULL, n INTEGER NOT NULL, PRIMARY KEY (day, k))`,
+  `CREATE TABLE IF NOT EXISTS studio (id TEXT PRIMARY KEY, replaces TEXT, title TEXT NOT NULL, meta TEXT NOT NULL, data TEXT NOT NULL, version INTEGER NOT NULL, author TEXT NOT NULL, updated INTEGER NOT NULL)`,
   `CREATE INDEX IF NOT EXISTS members_user ON members (user_id)`,
   `CREATE INDEX IF NOT EXISTS posts_group ON posts (group_id, created)`,
   `CREATE INDEX IF NOT EXISTS assign_group ON assignments (group_id)`
@@ -95,6 +99,68 @@ async function tutor(req, env){
   } catch (e) { return err(502, 'The cloud tutor is busy right now. The offline tutor still works.'); }
 }
 
+/* ---------- Instructor Studio ---------- */
+const STUDIO_MAX = 1400000;
+const isPublisher = (env, me) => me.role === 'owner' || me.role === 'instructor' || String(env.STUDIO_PUBLISHERS || '').toLowerCase().split(/[\s,]+/).filter(Boolean).includes(me.handle);
+function checkCourse(c){
+  if (!c || typeof c !== 'object') return 'The course file is missing.';
+  if (!clean(c.title, 140)) return 'Give the course a title.';
+  if (!Array.isArray(c.units) || !c.units.length) return 'Add at least one unit with lessons.';
+  let n = 0;
+  for (const u of c.units) { if (!u || !Array.isArray(u.lessons)) return 'A unit has no lesson list.'; for (const l of u.lessons) { n++; if (!l || !clean(l.title, 200) || !String(l.content || '').trim()) return `Lesson ${n} needs a title and lesson text.`; } }
+  if (!n) return 'Add at least one lesson.';
+  if (!Array.isArray(c.questions)) return 'The question bank is missing.';
+  for (let i = 0; i < c.questions.length; i++) { const q = c.questions[i];
+    if (!q || !String(q.q || '').trim() || !Array.isArray(q.choices) || q.choices.length < 2 || q.choices.some(x => !String(x).trim()) || !(q.answer >= 0 && q.answer < q.choices.length)) return `Question ${i + 1} needs a question, at least two choices and a correct answer.`; }
+  return null;
+}
+async function studio(req, env, DB, me, path, M){
+  const pubr = isPublisher(env, me);
+  if (path === '/studio/me' && M === 'GET') {
+    const owner = await DB.prepare("SELECT 1 FROM users WHERE role = 'owner' LIMIT 1").first();
+    return J({publisher:pubr, owner:me.role === 'owner', claimable:!owner && !!env.STUDIO_SETUP_HASH});
+  }
+  if (path === '/studio/claim' && M === 'POST') {
+    const b = await body(req) || {};
+    if (!env.STUDIO_SETUP_HASH) return err(400, 'Owner setup is not switched on for this site.');
+    if (await DB.prepare("SELECT 1 FROM users WHERE role = 'owner' LIMIT 1").first()) return err(409, 'This site already has an owner. Ask the owner to add you as an instructor.');
+    if (!await bump(DB, 'claim-' + me.id, 10)) return err(429, 'Too many tries today. Try again tomorrow.');
+    if (await sha(clean(b.code, 80).toUpperCase().replace(/[^A-Z0-9]/g, '')) !== String(env.STUDIO_SETUP_HASH).toLowerCase()) return err(403, 'That setup code is not right.');
+    await DB.prepare("UPDATE users SET role = 'owner' WHERE id = ?").bind(me.id).run();
+    return J({ok:true});
+  }
+  if (!pubr) return err(403, 'Only McLearn instructors can do that. Ask the site owner to add your username.');
+  if (path === '/studio/publishers' && M === 'GET') return J({people:(await DB.prepare("SELECT handle, name, role FROM users WHERE role IN ('owner', 'instructor') ORDER BY role DESC, handle").all()).results});
+  if (path === '/studio/publishers' && (M === 'POST' || M === 'DELETE')) {
+    if (me.role !== 'owner') return err(403, 'Only the site owner can change who publishes.');
+    const b = await body(req) || {}, h = clean(b.handle, 24).toLowerCase();
+    const u = await DB.prepare('SELECT id, role FROM users WHERE handle = ?').bind(h).first();
+    if (!u) return err(404, 'No account has that username.');
+    if (u.role === 'owner') return err(400, 'That is the owner account.');
+    await DB.prepare('UPDATE users SET role = ? WHERE id = ?').bind(M === 'POST' ? 'instructor' : 'learner', u.id).run();
+    return J({ok:true});
+  }
+  if (path === '/studio/courses' && M === 'POST') {
+    const b = await body(req); if (!b) return err(400, 'That course is too large to publish (about 1.4 MB at most).');
+    const c = b.course, bad = checkCourse(c); if (bad) return err(400, bad);
+    const replaces = /^[a-z0-9_]{2,30}$/.test(b.replaces || '') ? b.replaces : null;
+    let id = replaces || (/^st[a-z0-9]{6,16}$/.test(b.id || '') ? b.id : 'st' + rid(5));
+    c.id = id; const data = JSON.stringify(c); if (data.length > STUDIO_MAX) return err(413, 'That course is too large to publish (about 1.4 MB at most).');
+    if (!await bump(DB, 'publish-' + me.id, 60)) return err(429, 'That is a lot of publishing for one day. Try again tomorrow.');
+    const old = await DB.prepare('SELECT version FROM studio WHERE id = ?').bind(id).first();
+    const version = old ? old.version + (b.resetProgress ? 1 : 0) : 1;
+    const lessons = c.units.flatMap(u => u.lessons.map(l => clean(l.title, 160)));
+    const meta = {division:c.division === 'academic' ? 'academic' : 'original', category:clean(c.category, 60), level:clean(c.level, 40), tagline:clean(c.tagline, 200),
+      description:clean(c.description, 1200), tags:(Array.isArray(c.tags) ? c.tags : []).map(t => clean(t, 30)).slice(0, 12), lessons:lessons.length, questions:c.questions.length, lessonTitles:lessons.slice(0, 80)};
+    await DB.prepare('INSERT INTO studio (id, replaces, title, meta, data, version, author, updated) VALUES (?, ?, ?, ?, ?, ?, ?, ?) ON CONFLICT (id) DO UPDATE SET replaces = excluded.replaces, title = excluded.title, meta = excluded.meta, data = excluded.data, version = excluded.version, author = excluded.author, updated = excluded.updated')
+      .bind(id, replaces, clean(c.title, 140), JSON.stringify(meta), data, version, me.id, now()).run();
+    return J({id, version, updated:now()});
+  }
+  let m;
+  if ((m = path.match(/^\/studio\/courses\/([a-z0-9_]{2,40})$/)) && M === 'DELETE') { await DB.prepare('DELETE FROM studio WHERE id = ?').bind(m[1]).run(); return J({ok:true}); }
+  return err(404, 'Not found.');
+}
+
 /* ---------- Router ---------- */
 export async function onRequest(ctx){
   const {request:req, env, params} = ctx, M = req.method, path = '/' + [].concat(params.path || []).join('/');
@@ -115,6 +181,16 @@ export async function onRequest(ctx){
       if (!u || !u.portfolio_on) return err(404, 'This portfolio is private or does not exist.');
       const certs = (await DB.prepare('SELECT id, course, title, issued FROM certs WHERE user_id = ? ORDER BY issued DESC').bind(u.id).all()).results;
       return J({name:u.name, handle:u.handle, portfolio:parse(u.portfolio) || {}, certs});
+    }
+
+    /* Instructor Studio: published courses are public */
+    if (path === '/studio/courses' && M === 'GET') {
+      const rows = (await DB.prepare('SELECT id, replaces, title, meta, version, updated FROM studio ORDER BY updated DESC').all()).results;
+      return J({courses:rows.map(r => ({...(parse(r.meta) || {}), id:r.id, replaces:r.replaces || null, title:r.title, version:r.version, updated:r.updated}))});
+    }
+    if ((m = path.match(/^\/studio\/courses\/([a-z0-9_]{2,40})$/)) && M === 'GET') {
+      const r = await DB.prepare('SELECT data FROM studio WHERE id = ?').bind(m[1]).first();
+      return r ? new Response(r.data, {headers:{'content-type':'application/json; charset=utf-8', 'cache-control':'public, max-age=60'}}) : err(404, 'This course is not published.');
     }
 
     if (path === '/signup' && M === 'POST') {
@@ -143,6 +219,7 @@ export async function onRequest(ctx){
     const me = await auth(req, DB);
     if (!me) return err(401, 'Please sign in again.');
 
+    if (path.startsWith('/studio/')) return studio(req, env, DB, me, path, M);
     if (path === '/me' && M === 'GET') return J({user:pub(me)});
     if (path === '/logout' && M === 'POST') { const t = (req.headers.get('authorization') || '').slice(7); await DB.prepare('DELETE FROM sessions WHERE token = ?').bind(await sha(t)).run(); return J({ok:true}); }
     if (path === '/me' && M === 'PATCH') { const b = await body(req) || {};
