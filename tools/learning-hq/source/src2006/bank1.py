@@ -37,7 +37,7 @@ Q3 = [
 ("Radical candor combines", ["Care and direct challenge", "Silence and criticism", "Praise only", "Aggression and avoidance"], 0, "Care personally, challenge directly."),
 ("A relationship trigger occurs when you react mainly to", ["The accuracy of feedback", "Who is giving the feedback", "Your identity", "The time of day"], 1, "Stone and Heen's triggers."),
 ("Asking What should I start, stop and continue? is a way to", ["Avoid feedback", "Seek specific feedback", "Give orders", "Run a meeting"], 1, "Specific questions get useful answers."),
-("In the GROW model, the O stands for", ["Outcomes", "Options", "Obstacles", "Orders"], 1, "Exploring options."),
+("In the GROW model, the O stands for", ["Outcomes", "Options", "Opinions", "Orders"], 1, "Goal, Reality, Options, Will (or Way forward). O is for exploring options."),
 ("The advice monster refers to", ["A helpful mentor", "The urge to jump in with solutions instead of asking", "A difficult employee", "A feedback form"], 1, "Coaching means asking more."),
 ("A sponsor", ["Only gives advice", "Uses influence to advocate for someone's advancement", "Evaluates performance", "Is always external"], 1, "Sponsors advocate."),
 ("Effective recognition is", ["Generic and annual", "Specific, timely and matched to the person", "Always public", "Only financial"], 1, "Personal and specific works best."),
