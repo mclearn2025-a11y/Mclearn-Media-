@@ -177,3 +177,15 @@ h3{font-weight:600}
 @media print{body{background:#fff}.cover,.heroart{display:none}#main>*{animation:none}}
 /* Reduced motion: style.css already turns off every animation and transition; also stop hover lifts. */
 @media (prefers-reduced-motion:reduce){.card.has-cover:hover,.stat:hover,.div:hover{transform:none}.card.has-cover:hover .cover svg{transform:none}}
+
+/* ===== Readiness report (report.js) ===== */
+.rp-est{border-left:4px solid var(--gold);padding-left:10px}
+.rp-rank{padding-left:1.4em}.rp-rank>li{margin:0 0 16px;break-inside:avoid}
+.rp-bar{position:relative;height:10px;border-radius:99px;background:var(--clay);overflow:hidden;margin-top:6px}
+.rp-bar i{position:absolute;left:0;top:0;bottom:0;display:block;border-radius:99px;background:var(--brand-deep)}
+.rp-bar i.rp-share{background:color-mix(in srgb,var(--sage) 45%,transparent)}
+.rp-bar i.rp-lost{background:var(--brand-deep)}
+.rp-brow{display:grid;grid-template-columns:minmax(120px,38%) 1fr;gap:10px;align-items:center;margin:6px 0;font-size:.9em}
+@media (max-width:560px){.rp-brow{grid-template-columns:1fr}}
+@media (forced-colors:active){.rp-bar{forced-color-adjust:none;background:Canvas;border:1px solid CanvasText}.rp-bar i{background:Highlight}.rp-bar i.rp-share{background:GrayText}}
+@media print{.rp-bar{print-color-adjust:exact;-webkit-print-color-adjust:exact}}

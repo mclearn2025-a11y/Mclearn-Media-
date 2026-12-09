@@ -28,6 +28,7 @@ Exam programs are independent study materials. They are not affiliated with or e
 | `source/art.js` | The visual layer: original cover art for every course (`COVERS`, keyed by course id; a new course without an entry gets a generated cover), the dashboard picture, progress rings, the readiness gauge, mastery bars and stat icons. All hand-made SVG, no image files. |
 | `source/premium.css` | The look: colors, type, shadows, motion. `buildpage.py` places it just before the accessibility block in `style.css`, so accessibility rules always win. Fonts are Fraunces and Inter (SIL Open Font License), self-hosted in `learn/fonts/` so they work offline. |
 | `source/exam.js` | Real exam formats: question counts, time limits, sections, scoring and passing notes. Update this when a testing company changes its format. |
+| `source/report.js` | The readiness report: each official category ranked by the real-test questions it is likely costing the learner, with study tips, lesson links, the learner's saved state passing score, and a copy/print version at `#report-<course slug>`. Weights come from `EXAMS` or, for tests split by section (ACT, SAT), from the official ranges in each course's `crosswalk.py`. It never shows a scaled score or an invented cut score. |
 | `tests/` | Headless browser checks used before each release. |
 
 ## Adding or updating content
