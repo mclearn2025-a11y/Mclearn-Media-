@@ -236,9 +236,9 @@ WHY = {
   'that was sorta called': 'Too casual.',
 },
 'For the sake of logic and cohesion, Paragraph 3 is best placed:': {
-  'after Paragraph 4.': "It follows the van's route years.",
-  'before Paragraph 1.': "It is about the van's years in service.",
-  'after Paragraph 5.': 'It belongs in the middle.',
+  'after Paragraph 4.': 'Paragraph 4 ends the route in 1974; the flood story belongs to the years it ran.',
+  'before Paragraph 1.': 'The bookmobile must be introduced first.',
+  'after Paragraph 5.': 'Paragraph 5 is the ending.',
 },
 'Miller Creek passage, portion (1): Which transition is most logical here?': {
   'Similarly,': 'Nothing similar comes before.',
