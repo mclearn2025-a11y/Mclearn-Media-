@@ -37,7 +37,7 @@ Q = [
 ("Which pair of letters is often separated in instruction because they are easily confused visually?",
  ["b and d", "m and s", "a and t", "f and r"], 0,
  "Reversible letters like b and d are taught apart to reduce confusion."),
-("In Ehri's phases, a child who reads 'yellow' by noticing it has two l's like 'ball' but cannot decode new words is in the",
+("In Ehri's phases, a child who reads 'bed' as 'bad,' using the first and last letter sounds but not the vowel, and cannot yet fully decode new words, is in the",
  ["Full alphabetic phase", "Pre-alphabetic phase", "Consolidated alphabetic phase", "Partial alphabetic phase"], 3,
  "Partial alphabetic readers use some letter cues, often first and last letters, without full decoding."),
 ("Orthographic mapping refers to",
