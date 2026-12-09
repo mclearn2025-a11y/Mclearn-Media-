@@ -141,7 +141,7 @@ WHY = {
   'No bass were ever found': 'Bass were found.',
 },
 'According to the table, at 20°C which salt is more soluble?': {
-  'KNO₃': '31.6 g vs 36.0 g.',
+  'KNO₃': "KNO₃ dissolves 32 g, less than NaCl's 36.0 g.",
   'They are equally soluble': 'They differ.',
   'Neither dissolves': 'Both dissolve.',
 },
