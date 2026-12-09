@@ -127,7 +127,7 @@ Carlos Mendez, Finance Director""",
 [(4, 'According to the email, how will expense reimbursements be submitted after July 1?', ['Through the ExpenseNow app', 'On paper forms', 'By email to Finance', 'At the front desk'], 'Starting July 1, all reimbursements go through the ExpenseNow app.'),
  (5, 'An employee submits a $48 lunch expense with only a credit card slip. What will most likely happen?', ['It will not be accepted, because an itemized receipt is required', 'It will be approved by the manager', 'Finance will approve it in 3 days', 'It will be paid in cash'], 'Credit card slips without item details will not be accepted.'),
  (5, 'Who must approve a $90 expense?', ['The manager and Finance', 'The manager only', 'Finance only', 'Carlos Mendez only'], 'Expenses of $75 or more need the manager and Finance.'),
- (5, 'A purchase was made on May 20. What is the last day to submit it under the new rules?', ['June 19', 'July 1', 'June 30', 'May 30'], 'Within 30 days of the purchase: May 20 + 30 days = June 19.'),
+ (5, 'A purchase was made on July 10. What is the last day to submit it under the new rules?', ['August 9', 'August 10', 'July 31', 'August 31'], 'Submit within 30 days of the purchase. July has 31 days, so July 10 + 30 days = August 9.'),
  (6, 'An employee mails a paper form on July 2. Based on the email, what is the most likely outcome?', ['The form will be returned', 'It will be processed more slowly', 'Finance will enter it into the app', 'It will be paid in the next paycheck'], 'Paper forms submitted after June 30 will be returned.')]),
 
 ('wd-11', 'Policy: Customer refunds at the service desk', """SERVICE DESK REFUND POLICY
