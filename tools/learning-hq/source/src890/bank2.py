@@ -23,7 +23,7 @@ Q = [
  ["Coin", "Coat", "Cot", "Cone"], 0,
  "The oi in 'coin' glides from one vowel position to another."),
 ("Which word contains a consonant digraph?",
- ["Stop", "Phone", "Black", "Grin"], 1,
+ ["Stop", "Phone", "Blast", "Grin"], 1,
  "Ph represents one sound, /f/."),
 ("Which word ends with a trigraph?",
  ["Catch", "Cat", "Cast", "Cart"], 0,
