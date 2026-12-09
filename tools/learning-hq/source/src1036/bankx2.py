@@ -89,7 +89,7 @@ For engineers designing soft robots, the octopus offers an attractive model: a b
 Dishes were kept at 5 different temperatures. Table 1 shows the percent of seeds germinated after 3 days and after 7 days.
 
 | Temperature (°C) | Germinated after 3 days (%) | Germinated after 7 days (%) |
-| 5 | 0 | 12 |
+| 5 | 0 | 20 |
 | 10 | 8 | 54 |
 | 20 | 62 | 94 |
 | 30 | 70 | 90 |
@@ -112,7 +112,7 @@ In the 40 mL dishes, seeds sat in standing water, and many of them began to rot.
 ("According to Table 1, at which temperature was the percent of seeds germinated after 3 days greatest?",
  ["30°C", "20°C", "10°C", "40°C"], 0, "70% at 30°C is the highest 3-day value."),
 ("Based on Table 1, between which two temperatures did the 7-day germination percent increase the most?",
- ["10°C and 20°C", "5°C and 10°C", "20°C and 30°C", "30°C and 40°C"], 0, "From 54% to 94% is an increase of 40 points, the largest."),
+ ["10°C and 20°C", "5°C and 10°C", "20°C and 30°C", "30°C and 40°C"], 0, "From 54% to 94% is an increase of 40 points, the largest (5°C to 10°C rises 34 points)."),
 ("If the student had tested seeds at 25°C, the 7-day germination would most likely have been about:",
  ["92%", "10%", "50%", "30%"], 0, "Between 94% at 20°C and 90% at 30°C, about 92% is reasonable."),
 ("In Experiment 2, which variable was held constant?",
@@ -243,7 +243,7 @@ Q2 = [
 ("What is the area of a circle with diameter 10?", ["25π", "100π", "10π", "5π"], 0, "Radius 5, so area = π(5²) = 25π."),
 ("Solve for x: x² − 9x + 20 = 0.", ["x = 4 or x = 5", "x = −4 or x = −5", "x = 2 or x = 10", "x = 9 or x = 20"], 0, "(x − 4)(x − 5) = 0, so x = 4 or x = 5."),
 ("A shirt costs $40 after a 20% discount. What was the original price?", ["$50", "$48", "$32", "$60"], 0, "0.80p = 40, so p = $50."),
-("What is the median of 3, 9, 4, 7, 12?", ["7", "4", "9", "35/5"], 0, "Ordered: 3, 4, 7, 9, 12. The middle value is 7."),
+("What is the median of 3, 9, 4, 7, 12?", ["7", "4", "9", "8"], 0, "Ordered: 3, 4, 7, 9, 12. The middle value is 7."),
 ("What is the value of 2³ × 2⁴?", ["128", "64", "2⁷²", "4⁷"], 0, "2³ × 2⁴ = 2⁷ = 128."),
 ("A right triangle has legs 6 and 8. What is the hypotenuse?", ["10", "14", "48", "√14"], 0, "√(36 + 64) = √100 = 10."),
 ("What is the sum of the interior angles of a heptagon (7 sides)?", ["900°", "1,260°", "720°", "1,080°"], 0, "(7 − 2) × 180° = 900°."),
