@@ -97,7 +97,7 @@ WHY = {
 },
 'Scientists 1 and 3 would most likely agree that:': {
   'the Moon formed far from Earth.': 'Scientist 3 says the Moon formed near Earth.',
-  'the Moon has a large iron core.': 'Neither predicts a large core for this reason.',
+  'the Moon has a large iron core.': 'Scientist 1 says nothing about the core.',
   'Earth and the Moon have different compositions.': 'Scientist 3 expects similar compositions.',
 },
 "Which new finding would most strengthen Scientist 1's hypothesis?": {

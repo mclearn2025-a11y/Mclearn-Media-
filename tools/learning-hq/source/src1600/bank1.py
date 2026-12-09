@@ -67,7 +67,7 @@ Q = [
  ["find", "had found", "have found", "will find"], 1, "Past perfect for an action before another past action."),
 ("The ___ reports were submitted on time. (There are several scientists.) Which choice conforms to the conventions of Standard English?",
  ["scientist's", "scientists'", "scientists", "scientist"], 1, "Plural possessive: scientists'."),
-("The mathematician ___ developed a new proof of the theorem in 2019. Which choice conforms to the conventions of Standard English?",
+("The mathematician ___ became the first woman to win the Fields Medal in 2014. Which choice conforms to the conventions of Standard English?",
  [", Maryam Mirzakhani,", " Maryam Mirzakhani", ", Maryam Mirzakhani", " Maryam Mirzakhani,"], 1, "The name identifies which mathematician, so no commas, and no comma before the verb."),
 ("The team tested the new battery at extreme temperatures. ___, the battery held its charge even at −30 °C. Which choice completes the text with the most logical transition?",
  ["However", "Remarkably", "Similarly", "For example"], 1, "Remarkably emphasizes a surprising positive result; no contrast or comparison is needed."),
