@@ -63,6 +63,22 @@ def main(cid, tag):
                 if not t.get('t') or not t.get('d'):
                     errs.append('%s: term %d needs t and d' % (where, j + 1))
         units.append(u)
+    # Optional es/aids.py: AIDS in the same shape as the English aids.py (same units, table size, anchor and video
+    # counts), stored on each Spanish unit as unit['aids'] with lang 'es'.
+    if os.path.exists(os.path.join(folder, 'aids.py')):
+        for a in load(folder, 'aids').AIDS:
+            k = a['unit']
+            ea = en['units'][k - 1].get('aids') if 1 <= k <= len(en['units']) else None
+            if not ea or k > len(units):
+                errs.append('es/aids.py: unit %r has no English study aids' % k); continue
+            t, et = a['table'], ea['table']
+            if not t.get('title') or len(t['head']) != len(et['head']) or len(t['rows']) != len(et['rows']) or any(len(r) != len(t['head']) or not all(str(c).strip() for c in r) for r in t['rows']):
+                errs.append('es/aids.py unit %d: table must match the English table size, with no empty cells' % k)
+            if len(a['anchors']) != len(ea['anchors']) or not all(len(x) == 2 and x[0].strip() and x[1].strip() for x in a['anchors']):
+                errs.append('es/aids.py unit %d: anchors must match the English count' % k)
+            if len(a['videos']) != len(ea['videos']) or any('://' in v or not v.strip() for v in a['videos']):
+                errs.append('es/aids.py unit %d: videos must be search topics, same count as English' % k)
+            units[k - 1]['aids'] = {'lang': 'es', 'table': t, 'anchors': a['anchors'], 'videos': a['videos']}
     if n != len(en['units']):
         errs.append('%d Spanish units, %d English' % (n, len(en['units'])))
     bank = []

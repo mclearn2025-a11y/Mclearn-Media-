@@ -186,7 +186,7 @@ function withLang(c, d){
 function mergeEs(d, o){
   const put = (t, s, keys) => keys.forEach(k => { if (s && s[k] != null && String(s[k]).trim() && t[k] != null) t[k] = s[k]; });
   if (!Array.isArray(o.units) || o.units.length !== d.units.length) return d;
-  d.units.forEach((u, i) => { const ou = o.units[i]; if (!ou || ou.lessons.length !== u.lessons.length) return; put(u, ou, ['title', 'summary']);
+  d.units.forEach((u, i) => { const ou = o.units[i]; if (!ou || ou.lessons.length !== u.lessons.length) return; put(u, ou, ['title', 'summary']); if (u.aids && ou.aids && ou.aids.table && ou.aids.table.rows.length === u.aids.table.rows.length) u.aids = ou.aids;
     u.lessons.forEach((l, k) => { const ol = ou.lessons[k]; put(l, ol, ['title', 'objective', 'content', 'example', 'apply', 'deeper', 'legal']);
       ['quiz', 'practice', 'terms'].forEach(key => (l[key] || []).forEach((x, j) => { const y = (ol[key] || [])[j]; if (!y) return;
         if (key === 'quiz') { if (y.choices && y.choices.length === x.choices.length) Object.assign(x, {q:y.q, choices:y.choices, explanation:y.explanation}); }

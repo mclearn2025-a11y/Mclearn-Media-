@@ -102,7 +102,7 @@ AIDS = [
    ["Customer lifetime value (CLV)", "Total revenue expected from a customer over the relationship"],
    ["Churn", "Share of customers who stop buying in a period"],
    ["Net Promoter Score", "Loyalty based on how likely customers are to recommend you"],
-   ["Marketing funnel", "Awareness, interest, decision, purchase, loyalty"],
+   ["Marketing funnel", "Awareness, consideration, conversion, loyalty and advocacy"],
   ]},
  "anchors": [
   ["Lifetime value must beat acquisition cost", "If it costs more to win a customer than they bring in, growth loses money."],
