@@ -62,7 +62,7 @@ Q = [
 ("In a right triangle, tan A = 7/24. What is cos A?", ["24/25", "7/25", "24/7", "25/24"], 0, "7-24-25 triangle: cos A = 24/25."),
 ("The graph of y = (x − 3)(x + 5) crosses the x-axis at which points?", ["x = 3 and x = −5", "x = −3 and x = 5", "x = 3 and x = 5", "x = −15"], 0, "Set each factor to zero."),
 ("What is the minimum value of y = x² − 10x + 31?", ["6", "31", "5", "−6"], 0, "y = (x − 5)² + 6, so the minimum is 6."),
-("If a/b = 3/5 and b/c = 10/7, what is a/c?", ["6/7", "3/7", "30/35", "21/50"], 0, "(3/5)(10/7) = 30/35 = 6/7."),
+("If a/b = 3/5 and b/c = 10/7, what is a/c?", ["6/7", "3/7", "13/12", "21/50"], 0, "(3/5)(10/7) = 30/35 = 6/7."),
 ("A circle's equation is (x − 1)² + (y + 4)² = 49. Which point lies on the circle?", ["(8, −4)", "(1, 4)", "(7, −4)", "(0, 0)"], 0, "(8 − 1)² + 0 = 49."),
 ("The sum of the solutions of 2x² − 7x + 3 = 0 is", ["7/2", "3/2", "−7/2", "7"], 0, "Sum = −b/a = 7/2."),
 ("For what value of c does the system 3x − 2y = 12 and 6x − 4y = c have infinitely many solutions?", ["24", "12", "6", "36"], 0, "The second equation must be 2 times the first, so c = 24."),
