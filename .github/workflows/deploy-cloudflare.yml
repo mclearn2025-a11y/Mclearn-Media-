@@ -72,6 +72,14 @@ jobs:
         run: |
           sleep 20
           echo "API status: $(curl -s -m 20 https://${{ env.PROJECT }}.pages.dev/api/status)"
+      - name: Check live security headers (HSTS, CSP, nosniff, frame and referrer rules)
+        if: ${{ env.HAS_TOKEN == 'true' }}
+        continue-on-error: true
+        run: |
+          h=$(curl -sI -m 20 https://${{ env.PROJECT }}.pages.dev/learn/ | tr -d '\r')
+          echo "$h" | grep -i '^strict-transport-security\|^content-security-policy\|^x-content-type-options\|^x-frame-options\|^referrer-policy\|^permissions-policy' | tee headers.txt
+          { echo '### Live security headers on /learn/'; echo; echo '```'; cat headers.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          for k in strict-transport-security content-security-policy x-content-type-options; do grep -qi "^$k" headers.txt || { echo "::warning::Live /learn/ is missing the $k header."; exit 1; }; done
       - name: Setup reminder
         if: ${{ env.HAS_TOKEN != 'true' }}
         run: echo "::warning::Add CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID repository secrets to enable deploys."

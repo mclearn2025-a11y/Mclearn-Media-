@@ -136,10 +136,10 @@ WHY = {
   "Attackers fit a clear profile": "The analyses found no useful profile.",
   "There were never warning signs": "Most showed concerning behavior.",
   "Only strangers commit attacks": "Most attackers were current or former students."},
-"Culturally responsive school leadership, as described by Khalifa, includes": {
-  "Colorblind policies": "Khalifa argues against colorblind approaches.",
-  "Ignoring culture": "Culture is central to his framework.",
-  "Assimilation": "The framework values students' identities."},
+"Under PSEL Standard 3 (Equity and Cultural Responsiveness), an effective leader": {
+  "treats every student identically regardless of need": "Equity means meeting different needs, not identical treatment.",
+  "leaves equity work to individual teachers": "PSEL makes equity a leader's job across the school.",
+  "judges equity only by schoolwide test averages": "Averages can hide gaps between student groups."},
 "An inclusive school culture for LGBTQ+ students is supported by": {
   "Ignoring harassment": "Harassment must be addressed.",
   "Banning discussion of identity": "This undermines inclusion.",

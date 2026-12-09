@@ -479,3 +479,5 @@ html.ulinks #main a:not(.btn):not(.cap),html.ulinks .foot a{text-decoration:unde
 .aids th[scope=row]{font-weight:600}
 @media (max-width:640px){.aids table.stack td{display:block;text-align:left}.aids table.stack td::before{display:block}}
 @media print{.aids{border:0}.aids>summary{display:none}}
+/* Form fields always show where keyboard focus is (date fields focus an inner part, which :focus-visible misses). */
+input:focus,input:focus-within,select:focus,textarea:focus{outline:3px solid var(--brand);outline-offset:2px}

@@ -4,9 +4,9 @@ CROSSWALK = {
  "note": "Reading and Writing shares come from College Board workshop material quoted in search results; Math shares are published by College Board in its test specifications and repeated by prep sources (the exact College Board page was not read here). Every practice question here is tagged with the domain it practices (McLearn's best fit from the question's text).",
  "rows": [
   {"cat": "Reading and Writing: Information and Ideas", "weight": "about 26%, 12-14 questions", "status": "College Board material", "bank": ["Reading and Writing: Information and Ideas"], "topics": [
-    ["Central ideas and details", ["central idea", "detail"]], ["Command of evidence: textual and quantitative", ["command of evidence", "quantitative"]], ["Inferences", ["inference"]]]},
+    ["Central ideas and details", ["central idea", "detail"]], ["Command of evidence: textual and quantitative", ["command of evidence", "quantitative", "best supports", "best illustrate", "data from", "table", "graph", "quotation"]], ["Inferences", ["inference"]]]},
   {"cat": "Reading and Writing: Craft and Structure", "weight": "about 28%, 13-15 questions", "status": "College Board material", "bank": ["Reading and Writing: Craft and Structure"], "topics": [
-    ["Words in context", ["words in context", "in context"]], ["Text structure and purpose", ["text structure", "purpose"]], ["Cross-text connections", ["cross-text", "text 1"]]]},
+    ["Words in context", ["words in context", "in context", "most logical and precise word", "word or phrase", "as used in", "most nearly means"]], ["Text structure and purpose", ["text structure", "purpose"]], ["Cross-text connections", ["cross-text", "text 1"]]]},
   {"cat": "Reading and Writing: Expression of Ideas", "weight": "about 20%, 8-12 questions", "status": "College Board material", "bank": ["Reading and Writing: Expression of Ideas"], "topics": [
     ["Rhetorical synthesis", ["rhetorical synthesis", "notes"]], ["Transitions", ["transition"]]]},
   {"cat": "Reading and Writing: Standard English Conventions", "weight": "about 26%, 11-15 questions", "status": "College Board material", "bank": ["Reading and Writing: Standard English Conventions"], "topics": [

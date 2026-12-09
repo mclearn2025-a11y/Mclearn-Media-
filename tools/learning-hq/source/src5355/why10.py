@@ -372,10 +372,10 @@ WHY = {
   "Brown v. Board of Education (1954)": "Brown addressed racial segregation.",
   "Plyler v. Doe (1982)": "Plyler addressed immigration status.",
   "Tinker v. Des Moines (1969)": "Tinker addressed student speech."},
-"Endrew F. v. Douglas County School District (2017) held that an IEP must": {
-  "provide the best possible education": "The Court did not require that.",
-  "be the same for all students": "IEPs are individual.",
-  "only meet minimum benefit": "The Court rejected that."},
+"Under IDEA's 'stay-put' provision, while a due process complaint about a change of placement is pending, the child usually": {
+  "moves to the placement the school proposed": "The proposed change waits while the dispute is decided.",
+  "stays home until a hearing officer decides": "The child keeps attending and receiving services.",
+  "is placed in a private school at public cost": "That needs an agreement or a ruling, not just a complaint."},
 "A state wants to test most students with disabilities using its regular assessment. Under ESSA, how are students with the most significant cognitive disabilities handled?": {
   "They are excluded from all state testing": "They must be assessed.",
   "They take no assessment until age 18": "They are assessed in tested grades.",

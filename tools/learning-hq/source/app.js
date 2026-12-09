@@ -307,7 +307,7 @@ function card(c){
   return `<article class="card"><div>${divTag(c)}<span class="tag">${esc(c.category)}</span></div>
   <h3>${esc(c.title)}</h3><p>${esc(c.tagline || c.description)}</p>${FULL[c.id] ? '<span class="tag orig">Complete course</span>' + statusBadge(c) : ''}${meter(p)}
   <div class="meta"><span>${nLessons(c)} lessons · ${nQuestions(c)} questions</span><span>${p}%</span></div>
-  <a class="btn ${st ? '' : 'quiet'}" href="#course-${c.slug}">${isDone(c) ? 'Review course' : st ? 'Continue' : 'View course'}</a></article>`;
+  <a class="btn ${st ? '' : 'quiet'}" href="#course-${c.slug}" aria-label="${isDone(c) ? 'Review course' : st ? 'Continue' : 'View course'}: ${esc(c.title)}">${isDone(c) ? 'Review course' : st ? 'Continue' : 'View course'}</a></article>`;
 }
 function goalForm(){ return `<form class="row" data-form="goal" style="margin-top:10px"><label class="sr" for="gText">New learning goal</label><input id="gText" name="text" maxlength="140" placeholder="Add a learning goal, such as: finish ESOL lessons by March" style="flex:3 1 220px" required><label class="sr" for="gDue">Target date</label><input id="gDue" name="due" type="date" style="flex:1 1 150px"><button class="btn">Add goal</button></form>`; }
 function goalList(limit){
@@ -674,11 +674,16 @@ function toast(msg){ const t = document.createElement('div'); t.className = 'toa
 function ask(msg, yes, label){
   const m = document.createElement('div'); m.className = 'modal';
   m.innerHTML = `<div role="dialog" aria-modal="true" aria-labelledby="mt"><h2 id="mt">Are you sure?</h2><p>${esc(msg)}</p><div class="row"><button class="btn" data-y>${esc(label || 'Yes, continue')}</button><button class="btn quiet" data-n>Cancel</button></div></div>`;
-  const close = () => { m.remove(); document.removeEventListener('keydown', key); };
-  const key = e => { if (e.key === 'Escape') close(); };
-  m.addEventListener('click', e => { if (e.target === m || e.target.closest('[data-n]')) close(); if (e.target.closest('[data-y]')) { close(); yes(); } });
+  const from = document.activeElement, close = back => { m.remove(); document.removeEventListener('keydown', key); if (back && from && from.isConnected) from.focus(); };
+  const key = e => { if (e.key === 'Escape') close(true); };
+  m.addEventListener('click', e => { if (e.target === m || e.target.closest('[data-n]')) close(true); if (e.target.closest('[data-y]')) { close(); yes(); } });
   document.addEventListener('keydown', key); document.body.appendChild(m); m.querySelector('[data-y]').focus();
 }
+/* Keyboard focus stays inside an open dialog (Tab and Shift+Tab wrap); Escape still closes it. */
+document.addEventListener('keydown', e => { if (e.key !== 'Tab') return; const ds = document.querySelectorAll('.modal [aria-modal="true"]'), d = ds[ds.length - 1]; if (!d) return;
+  const f = [...d.querySelectorAll('a[href],button:not([disabled]),input:not([disabled]),select,textarea,summary,[tabindex]:not([tabindex="-1"])')].filter(x => x.offsetParent !== null); if (!f.length) return;
+  const i = f.indexOf(document.activeElement);
+  if (e.shiftKey && i <= 0) { e.preventDefault(); f[f.length - 1].focus(); } else if (!e.shiftKey && (i === -1 || i === f.length - 1)) { e.preventDefault(); f[0].focus(); } });
 function applyTheme(){
   const dark = S.theme === 'dark' || (S.theme === 'system' && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
   document.documentElement.dataset.theme = dark ? 'dark' : 'light';

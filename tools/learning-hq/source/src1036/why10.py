@@ -305,10 +305,10 @@ WHY = {
   '36√2': 'Takes no square root of 36.',
   '2√6': 'That is √24.',
 },
-'What is the 10th term of the arithmetic sequence 3, 7, 11, ...?': {
-  '43': 'That is the 11th term.',
-  '40': '10 x 4 is not the rule.',
-  '35': 'That is the 9th term.',
+'What is the 12th term of the arithmetic sequence 5, 8, 11, ...?': {
+  '41': 'That is the 13th term: 5 + 12 × 3.',
+  '36': '12 × 3 ignores the first term, 5.',
+  '35': 'That is the 11th term: 5 + 10 × 3.',
 },
 'What is the sum of the interior angles of a hexagon?': {
   '540°': 'That is a pentagon.',

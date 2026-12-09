@@ -11,12 +11,12 @@ CROSSWALK = {
   {"cat": "Reading II. Craft, Structure and Language Skills", "weight": "14-19 of 56, 30%", "status": "confirmed in ETS excerpt", "bank": ["Reading: Craft, Structure and Language Skills"], "topics": [
     ["Author's purpose, point of view, tone and attitude", ["purpose", "point of view", "tone"]],
     ["Text organization and how parts relate", ["structure", "organization"]],
-    ["Words and phrases in context, figurative language", ["in context", "figurative"]],
+    ["Words and phrases in context, figurative language", ["in context", "figurative", "as used in", "most nearly means", "metaphor", "simile", "connotation"]],
     ["Fact versus opinion", ["fact", "opinion"]]]},
   {"cat": "Reading III. Integration of Knowledge and Ideas", "weight": "17-22 of 56, 35%", "status": "confirmed in ETS excerpt", "bank": ["Reading: Integration of Knowledge and Ideas"], "topics": [
     ["Information in diverse formats (charts, graphs, tables)", ["chart", "graph", "table"]],
     ["Evaluating arguments: claims, evidence, assumptions and reasoning", ["assumption", "evidence", "flaw", "strengthen", "weaken"]],
-    ["Comparing two texts on the same topic", ["paired", "two texts", "both passages"]],
+    ["Comparing two texts on the same topic", ["paired", "two texts", "both passages", "two passages", "passage 1", "passage 2", "both authors"]],
     ["Applying ideas and drawing conclusions", ["conclusion", "apply"]]]},
   {"cat": "Writing I. Text Types, Purposes and Production", "weight": "6-12 of 40 selected-response plus 2 essays, 60%", "status": "summaries mostly agree", "bank": ["Writing: Text Types, Purposes and Production"], "topics": [
     ["Revision in context: organization, transitions, cohesion", ["revision", "transition", "cohesion"]],

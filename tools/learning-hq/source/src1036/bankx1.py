@@ -67,7 +67,7 @@ Q2 = [
 ("A circle has diameter 14. What is its area?", ["49π", "14π", "196π", "28π"], 0, "Radius 7; area 49π."),
 ("What is the solution set of |x − 3| < 2?", ["1 < x < 5", "x < 5", "x > 1", "x < 1 or x > 5"], 0, "−2 < x − 3 < 2."),
 ("Simplify √72.", ["6√2", "8√3", "36√2", "2√6"], 0, "√(36 × 2) = 6√2."),
-("What is the 10th term of the arithmetic sequence 3, 7, 11, ...?", ["39", "43", "40", "35"], 0, "3 + 9 × 4 = 39."),
+("What is the 12th term of the arithmetic sequence 5, 8, 11, ...?", ["38", "41", "36", "35"], 0, "Each term adds 3, so the 12th term is 5 + 11 × 3 = 38."),
 ("What is the sum of the interior angles of a hexagon?", ["720°", "540°", "360°", "1,080°"], 0, "(6 − 2) × 180 = 720."),
 ("If log₂ x = 5, what is x?", ["32", "10", "25", "7"], 0, "2⁵ = 32."),
 ("What is (3 + 2i)(3 − 2i)?", ["13", "5", "9 − 4i", "9 + 4i"], 0, "9 − 4i² = 9 + 4 = 13."),

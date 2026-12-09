@@ -12,10 +12,10 @@ WHY = {
   "Easy versus hard grammar": "The axes are context and cognitive demand.",
   "Oral versus written": "Mode is not one of the axes.",
   "L1 versus L2": "The axes apply to tasks in any language."},
-"Swain's Output Hypothesis argues that producing language helps learners": {
-  "Only show what they know": "Swain says output also drives learning.",
-  "Lower their filter": "The affective filter is Krashen's idea.",
-  "Avoid errors": "Output helps learners notice and test errors."},
+"In Lyster and Ranta's classroom study of corrective feedback, which teacher move most often led students to correct their own errors (uptake)?": {
+  "Recasts, where the teacher quietly reformulates the error": "Recasts were the most common move but drew the least uptake.",
+  "Moving on without any feedback": "With no feedback there is nothing to take up.",
+  "Explicit correction that supplies the right form": "Giving the form leaves less for the student to produce; elicitation drew more uptake."},
 "Long's Interaction Hypothesis emphasizes": {
   "Silent reading": "It centers on conversation.",
   "Drills": "Drills lack negotiation of meaning.",

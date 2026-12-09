@@ -5,7 +5,7 @@ CROSSWALK = {
  "note": "All four categories, their names and shares were confirmed from the ETS Study Companion as quoted in search results (32, 38, 27 and 23 questions). Topic wording is McLearn's paraphrase.",
  "rows": [
   {"cat": "I. Human Development and Individual Learning Differences", "weight": "about 32 questions, 26%", "status": "confirmed in ETS excerpt", "bank": ["Human Development and Individual Learning Differences"], "topics": [
-    ["Typical developmental milestones and how they may differ for individuals with exceptionalities", ["milestone", "typical development"]],
+    ["Typical developmental milestones and how they may differ for individuals with exceptionalities", ["milestone", "typical development", "typically develop", "developmental", "months", "age-appropriate"]],
     ["Characteristics of the IDEA disability categories", ["specific learning disabilit", "autism", "intellectual disabilit", "emotional disturbance", "other health impair"]],
     ["Influence of culture, language and family on learning; disproportionality", ["disproportional", "culture", "famil"]],
     ["Giftedness and twice-exceptional learners", ["gifted", "twice-exceptional"]],

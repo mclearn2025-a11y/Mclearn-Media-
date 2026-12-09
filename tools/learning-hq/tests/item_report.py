@@ -52,7 +52,12 @@ def course_report(path):
     for r in (d.get('crosswalk') or {}).get('rows', []):
         for t in r.get('topics', []):
             topics += 1
-            if t.get('q', 0) < MIN_ITEMS: thin.append(f"{r['cat']}: {t['t']} ({t.get('q', 0)} items)")
+            if not r.get('bank') and not r.get('group'):
+                # Written-response rows (open response, constructed response, case histories) are practiced with the
+                # course's written tasks, not multiple-choice items: they need at least 2 written tasks.
+                nw = len(d.get('written') or [])
+                if nw < 2: thin.append(f"{r['cat']}: {t['t']} ({nw} written tasks)")
+            elif t.get('q', 0) < MIN_ITEMS: thin.append(f"{r['cat']}: {t['t']} ({t.get('q', 0)} items)")
             if not t.get('lessons'): nolesson.append(f"{r['cat']}: {t['t']}")
     return {'id': d.get('id') or os.path.basename(path)[:-5], 'title': d.get('title', ''), 'n': len(qs), 'rat': rat, 'full': full, 'near': near, 'topics': topics, 'thin': thin, 'nolesson': nolesson, 'qs': qs}
 

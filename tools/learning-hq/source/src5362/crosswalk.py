@@ -39,5 +39,5 @@ CROSSWALK = {
     ["Laws and court decisions for English learners (Title VI, Lau, Castaneda, Plyler, Title III)", ["lau v", "castañeda", "castaneda", "plyler", "title iii", "title vi"]],
     ["Advocacy for English learners and their families", ["advoca"]],
     ["Collaboration with content teachers and professional growth", ["collaborat", "professional development", "professional learning"]],
-    ["Ethical and legal responsibilities", ["ethic", "legal"]]]},
+    ["Ethical and legal responsibilities", ["ethic", "legal", "law", "lau v", "title vi", "plyler", "castañeda", "castaneda", "civil rights", "confidential", "ferpa", "equal access"]]]},
  ]}

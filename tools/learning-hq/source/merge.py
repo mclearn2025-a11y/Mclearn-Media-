@@ -206,12 +206,16 @@ def build(tag):
             names = [n.lower() for n in row.get('bank', [])]
             row['bankCount'] = sum(1 for b in bank if b['category'].lower() in names or b.get('rc', '').lower() in names)
             out_topics = []
-            for label, kws in row['topics']:
+            for topic in row['topics']:
+                # A topic is [label, [keywords]] or [label, [keywords], {"level": n}]; with a level, its practice
+                # items are the row's bank items tagged with that level (WorkKeys), not keyword matches.
+                label, kws, opt = topic[0], topic[1], (topic[2] if len(topic) > 2 else {})
                 # Test-strategy lessons mention everything; rank them last so a topic maps to the lesson that teaches it.
                 prep = re.compile(r'preparing for|study plan|test-day|test day|how the .* (works|test works)|how praxis|test strategy')
                 scored = sorted(((hits(t, kws) * (0.1 if prep.search(flat[i]['title'].lower()) else 1), i) for i, t in enumerate(lt)), reverse=True)
                 ls = [i for h, i in scored if h >= 2][:3] or [i for h, i in scored if h > 0][:2]
-                nq = sum(1 for t in qt if hits(t, kws))
+                nq = (sum(1 for x in bank if x.get('d') == opt['level'] and x['category'].lower() in names) if 'level' in opt
+                      else sum(1 for t in qt if hits(t, kws)))
                 if not ls:
                     gaps.append(row['cat'] + ' / ' + label)
                 out_topics.append({'t': label, 'lessons': ls, 'q': nq})
