@@ -39,6 +39,7 @@ courses.forEach(c => {
   c.objectives = c.objectives || c.lessons.map(l => l.objective);
   c.tags = c.tags || [];
   c.refs = c.refs || [];
+  c.questions = c.questions || []; // courses that exist only as full files have no starter questions until opened
   c.reviewed = REVIEWED_ON; c.reviewStatus = REVIEW_STATUS;
   c.publisher = PUBLISHER[c.id] || null;
   c.lessons.forEach(l => l.min = Math.max(2, Math.round((l.content || '').split(/\s+/).length / 150) + 2)); // reading at a study pace plus reflection
@@ -200,7 +201,10 @@ const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 
 const autoMin = () => S.completedLessons.reduce((n, k) => { const [cid, i] = k.split(':'), c = byId(cid), l = c && c.lessons[+i]; return n + (l ? l.min : LESSON_MIN); }, 0) + S.questionAttempts * Q_MIN;
 const totalMin = () => autoMin() + S.estimatedMinutes;
 const accuracy = () => pct(S.correctAnswers, S.questionAttempts);
-const missedIn = c => c.questions.map((q, i) => i).filter(i => S.qLast[c.id + ':' + i] === 0);
+// Missed questions are keyed by position in the full bank, so for a course not opened yet in this visit they come
+// from the saved results rather than the short starter list (which has different positions).
+const missedIn = c => c.full || !FULL[c.id] ? c.questions.map((q, i) => i).filter(i => S.qLast[c.id + ':' + i] === 0)
+  : Object.keys(S.qLast).filter(k => S.qLast[k] === 0 && k.slice(0, k.lastIndexOf(':')) === c.id).map(k => +k.slice(k.lastIndexOf(':') + 1)).sort((a, b) => a - b);
 /* Passage-based questions (q.p names a passage in c.passages): the passage shows above the question.
    Blocks are split on blank lines; a block whose lines start with | is a table (first row is the header). */
 /* Passage blocks: "%chart ..." draws a chart (charts.js); lines starting with | form a table; "# " is a heading; other lines are text, and a single line break inside a block is kept. */
@@ -477,7 +481,7 @@ V.lesson = (c, i) => {
       ${l.practice.map((p, k) => `<div class="band" style="box-shadow:none;margin-bottom:10px"><p style="font-weight:600">${l.lang === 'es' ? 'Ejercicio' : 'Exercise'} ${k + 1}</p>${paras(p.task)}<details><summary>Show the model answer</summary><div style="margin-top:8px">${paras(p.answer)}</div></details></div>`).join('')}</section>` : ''}
     ${l.quiz && l.quiz.length ? `<section style="margin:22px 0" id="qc"><h2>Quick check</h2><p class="muted small">Answer to see the explanation. These count toward your practice total.</p>
       ${l.quiz.map((q, k) => { const picked = LQ[key + ':' + k]; return `<div class="band" style="box-shadow:none;margin-bottom:10px"><p style="font-weight:600">${k + 1}. ${esc(q.q)}</p><div class="opts">
-      ${q.choices.map((ch, n) => { const cls = picked === undefined ? '' : (n === q.answer ? 'right' : n === picked ? 'wrong' : ''); return `<button class="opt ${cls}" data-act="lessonAnswer" data-key="${esc(key + ':' + k)}" data-n="${n}" data-c="${c.id}" data-i="${i}" data-k="${k}" ${picked === undefined ? '' : 'disabled'}><span class="k">${'ABCD'[n]}</span><span>${esc(ch)}</span></button>`; }).join('')}</div>
+      ${q.choices.map((ch, n) => { const cls = picked === undefined ? '' : (n === q.answer ? 'right' : n === picked ? 'wrong' : ''); return `<button class="opt ${cls}" data-act="lessonAnswer" data-key="${esc(key + ':' + k)}" data-n="${n}" data-c="${c.id}" data-i="${i}" data-k="${k}" ${picked === undefined ? '' : 'disabled'}><span class="k">${'ABCDE'[n]}</span><span>${esc(ch)}</span></button>`; }).join('')}</div>
       ${picked === undefined ? '' : `<div class="fb ${picked === q.answer ? 'good' : 'bad'}" role="status" tabindex="-1"><b>${picked === q.answer ? 'Correct.' : 'Not quite.'}</b> ${picked === q.answer ? '' : 'The answer is ' + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 0">${esc(q.explanation)}</p>${solveHTML(q)}</div>`}</div>`; }).join('')}</section>` : ''}
     ${l.apply ? `<section style="margin:22px 0"><h2>Apply it</h2><p>${esc(l.apply)}</p><label class="sr" for="ap">My work for this task</label><textarea id="ap" data-note="apply:${esc(key)}" maxlength="5000" placeholder="Write your work here. It saves on this device.">${esc(S.lessonNotes['apply:' + key] || '')}</textarea>
       <div class="row" style="margin-top:8px"><button class="btn sm quiet" data-act="saveApply" data-c="${c.id}" data-i="${i}">Save to my portfolio</button></div></section>` : ''}
@@ -527,7 +531,7 @@ V.practice = key => {
     ${meter(pct(P.i, P.list.length))}
     <p class="tiny muted kbd" style="margin:8px 0 0">Tip: on a keyboard, press A, B, C or D to answer.</p>
     ${psg(c, q)}<h1 class="qtext" tabindex="-1">${esc(q.q)}</h1>
-    <div class="opts" role="group" aria-label="Answer choices">${it.order.map((k, n) => { const cls = ans ? (k === q.answer ? 'right' : k === P.picked ? 'wrong' : '') : ''; return `<button class="opt ${cls}" data-act="answer" data-k="${k}" ${ans ? 'disabled' : ''}><span class="k">${'ABCD'[n]}</span><span>${esc(q.choices[k])}</span></button>`; }).join('')}</div>
+    <div class="opts" role="group" aria-label="Answer choices">${it.order.map((k, n) => { const cls = ans ? (k === q.answer ? 'right' : k === P.picked ? 'wrong' : '') : ''; return `<button class="opt ${cls}" data-act="answer" data-k="${k}" ${ans ? 'disabled' : ''}><span class="k">${'ABCDE'[n]}</span><span>${esc(q.choices[k])}</span></button>`; }).join('')}</div>
     ${ans ? `<div class="fb ${P.picked === q.answer ? 'good' : 'bad'}" role="status"><b>${P.picked === q.answer ? 'Correct.' : 'Not quite.'}</b> ${P.picked === q.answer ? '' : 'The answer is ' + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 12px">${esc(q.explanation)}</p>${solveHTML(q)}
     <button class="btn" data-act="nextQ" id="nextq">${P.i + 1 === P.list.length ? 'See results' : 'Next question'}</button></div>` : ''}</div>`;
 };
@@ -626,7 +630,16 @@ const TABS = ['home','explore','practice','learning','account'];
 const CV = {};   // course tools reached as #<name>-<course slug>, such as #cards-praxis5358
 const PV = {};   // screens with a parameter, reached as #<name>/<value>, such as #group/abc or #cert/123
 const courseRoute = h => { const m = h.match(/^course-(.+)$/) || h.match(/^lesson-(.+)-\d+$/) || h.match(/^practice-(.+)$/); if (m) return m[1]; const t = h.match(/^([a-z]+)-(.+)$/); return t && CV[t[1]] ? t[2] : null; };
+// A screen that fails to draw (for example, an exam link opened after the exam ended) shows a plain message with a
+// way out, instead of leaving the previous screen on view.
 function render(){
+  try { renderScreen(); }
+  catch (e) {
+    console.error(e); render.ready = true;
+    const m = $('#main'); if (m) m.innerHTML = `<div class="band"><h1 tabindex="-1">This page could not be opened</h1><p class="muted">The link may be out of date, or the page needs something you have not started yet. Your progress is safe.</p><div class="row"><a class="btn" href="#home">Go to Home</a><a class="btn quiet" href="#explore">Browse courses</a></div></div>`;
+  }
+}
+function renderScreen(){
   const h = decodeURIComponent(location.hash.slice(1)) || 'home';
   let html, nav = h, title;
   let m;
@@ -695,7 +708,7 @@ const A = {
     else { p.completed.push(i); if (!S.completedLessons.includes(key)) S.completedLessons.push(key); S.lessonDates[key] = new Date().toISOString(); log('Completed lesson: ' + c.lessons[i].title);
       if (isDone(c)) { log('Finished all lessons in ' + c.title); toast('Course lessons complete. A record was added to your portfolio.'); } else toast('Lesson recorded complete.'); }
     S.progress[c.id] = p; save(); redraw(); },
-  practiceMissed(b){ const c = bySlug(b.dataset.c); P = newSession(c.slug, missedIn(c).map(qi => ({c:c.id, qi}))); if (location.hash === '#practice-' + c.slug) redraw(); else location.hash = 'practice-' + c.slug; },
+  practiceMissed(b){ const c = bySlug(b.dataset.c), go = () => { P = newSession(c.slug, missedIn(c).map(qi => ({c:c.id, qi}))); if (location.hash === '#practice-' + c.slug) redraw(); else location.hash = 'practice-' + c.slug; }, w = ensureFull(c); if (w) w.then(go, () => toast('This course could not be loaded. Check your connection and try again.')); else go(); },
   answer(b){ if (!P || P.picked !== null) return; const it = P.list[P.i], q = byId(it.c).questions[it.qi], k = +b.dataset.k, ok = k === q.answer;
     P.picked = k; S.questionAttempts++; if (ok) { P.score++; S.correctAnswers++; } else P.missed.push({c:it.c, qi:it.qi}); S.qLast[it.c + ':' + it.qi] = ok ? 1 : 0; save(); redraw(); const n = $('#nextq'); if (n) n.focus(); },
   nextQ(){ P.i++; P.picked = null; if (P.i >= P.list.length) { P.done = true; S.practiceHistory.unshift({course:P.key === 'mixed' ? 'mixed' : bySlug(P.key).id, date:new Date().toISOString(), score:P.score, total:P.list.length}); S.practiceHistory = S.practiceHistory.slice(0, 200); if (P.key !== 'mixed') startCourse(bySlug(P.key));
@@ -715,7 +728,10 @@ const A = {
     if (ex) { ex.text = text; ex.date = new Date().toISOString(); } else { S.projects.unshift({id:uid(), course:c.id, title, text, date:new Date().toISOString()}); log('Saved written response: ' + T.title); }
     save(); toast('Saved to your portfolio.'); },
   planWeek(t){ const id = t.dataset.c, w = +t.dataset.w, a = (S.plan[id] || []).filter(x => x !== w); if (t.checked) { a.push(w); log(`Finished study plan week ${w + 1}: ${byId(id).title}`); } S.plan[id] = a; save(); redraw(); },
-  startSet(b){ P = newSession(b.dataset.k, null, +b.dataset.n || 0); const h = '#practice-' + b.dataset.k; if (location.hash === h) redraw(); else location.hash = h; },
+  startSet(b){ const k = b.dataset.k, go = () => { P = newSession(k, null, +b.dataset.n || 0); const h = '#practice-' + k; if (location.hash === h) redraw(); else location.hash = h; };
+    // Mixed review uses the full banks of the courses the learner has started, so load those first.
+    const waits = (k === 'mixed' ? courses.filter(c => prog(c.id).started) : [bySlug(k)]).map(c => c && ensureFull(c)).filter(Boolean);
+    if (waits.length) Promise.allSettled(waits).then(go); else go(); },
   lessonAnswer(b){ const key = b.dataset.key, n = +b.dataset.n, c = byId(b.dataset.c), l = c.lessons[+b.dataset.i], q = l.quiz[+b.dataset.k];
     if (LQ[key] !== undefined) return; LQ[key] = n; S.questionAttempts++; if (n === q.answer) S.correctAnswers++; save(); redraw(); },
   saveApply(b){ const c = byId(b.dataset.c), i = +b.dataset.i, l = c.lessons[i], ta = $('#ap'), text = ta.value.trim();
@@ -782,7 +798,7 @@ document.addEventListener('submit', e => {
 });
 document.addEventListener('keydown', e => {
   if (!location.hash.startsWith('#practice-') || !P || P.done || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName) || document.querySelector('.modal')) return;
-  const n = 'abcd'.indexOf(e.key.toLowerCase()); const btns = document.querySelectorAll('.opt');
+  const n = 'abcde'.indexOf(e.key.toLowerCase()); const btns = document.querySelectorAll('.opt');
   if (n >= 0 && btns[n] && !btns[n].disabled) btns[n].click();
 });
 

@@ -131,7 +131,7 @@ V.review = () => {
     ${RV.shown ? rateRow('rvRate') : `<button class="btn" data-act="rvShow" id="rvshow">Show the answer</button>`}</div>`;
   const q = it.q, ans = RV.picked !== null;
   return `${top}${psg(it.c, q)}<h2 class="qtext" tabindex="-1" style="margin-top:12px">${esc(q.q)}</h2>
-    <div class="opts" role="group" aria-label="Answer choices">${it.order.map((k, n) => { const cls = ans ? (k === q.answer ? 'right' : k === RV.picked ? 'wrong' : '') : ''; return `<button class="opt ${cls}" data-act="rvPick" data-k="${k}" ${ans ? 'disabled' : ''}><span class="k">${'ABCD'[n]}</span><span>${esc(q.choices[k])}</span></button>`; }).join('')}</div>
+    <div class="opts" role="group" aria-label="Answer choices">${it.order.map((k, n) => { const cls = ans ? (k === q.answer ? 'right' : k === RV.picked ? 'wrong' : '') : ''; return `<button class="opt ${cls}" data-act="rvPick" data-k="${k}" ${ans ? 'disabled' : ''}><span class="k">${'ABCDE'[n]}</span><span>${esc(q.choices[k])}</span></button>`; }).join('')}</div>
     ${ans ? `<div class="fb ${RV.picked === q.answer ? 'good' : 'bad'}" role="status"><b>${RV.picked === q.answer ? 'Correct.' : 'Not quite.'}</b> ${RV.picked === q.answer ? '' : 'The answer is ' + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 12px">${esc(q.explanation)}</p>${solveHTML(q)}
       ${RV.picked === q.answer ? `<div class="row"><button class="btn" data-act="rvNext" data-g="2" id="rvnext">Next</button><button class="btn quiet" data-act="rvNext" data-g="1">I got it, but it was a guess</button><button class="btn quiet" data-act="rvNext" data-g="3">Too easy</button></div>` : `<button class="btn" data-act="rvNext" data-g="0" id="rvnext">Next</button>`}
       ${it.li !== undefined ? ` <a class="small" href="#lesson-${it.c.slug}-${it.li}">Reread the lesson</a>` : ''}</div>` : ''}</div>`;
@@ -188,7 +188,7 @@ CV.cards = c => {
   const x = FC.list[FC.i], top = `${head}<div class="band qbox"><div class="row" style="justify-content:space-between"><span class="muted small">Card ${FC.i + 1} of ${FC.list.length}</span>${x.li !== null ? `<a class="small" href="#lesson-${c.slug}-${x.li}">From lesson ${x.li + 1}</a>` : ''}</div>${meter(pct(FC.i, FC.list.length))}`;
   if (FC.mode === 'quiz') { const ans = FC.picked !== null;
     return `${top}<h2 class="qtext" tabindex="-1">${esc(x.front)}</h2><p class="muted small">Choose its meaning.</p>
-    <div class="opts">${x.choices.map((t, n) => `<button class="opt ${ans ? (n === x.answer ? 'right' : n === FC.picked ? 'wrong' : '') : ''}" data-act="fcPick" data-n="${n}" ${ans ? 'disabled' : ''}><span class="k">${'ABCD'[n]}</span><span>${esc(t)}</span></button>`).join('')}</div>
+    <div class="opts">${x.choices.map((t, n) => `<button class="opt ${ans ? (n === x.answer ? 'right' : n === FC.picked ? 'wrong' : '') : ''}" data-act="fcPick" data-n="${n}" ${ans ? 'disabled' : ''}><span class="k">${'ABCDE'[n]}</span><span>${esc(t)}</span></button>`).join('')}</div>
     ${ans ? `<div class="fb ${FC.picked === x.answer ? 'good' : 'bad'}"><b>${FC.picked === x.answer ? 'Correct.' : 'Not quite.'}</b><div class="row" style="margin-top:10px"><button class="btn" data-act="fcNext" id="fcnext">Next card</button></div></div>` : ''}</div>`; }
   return `${top}<p class="tiny muted" style="margin-top:8px">Recall the meaning out loud or in your head, then turn the card. Keyboard: space turns the card, 1 to 4 rates it.</p>
     <div class="flash ${FC.shown ? 'on' : ''}"><div class="front"><span class="tag">Term</span><h2 class="qtext" tabindex="-1">${esc(x.front)}</h2></div>${FC.shown ? `<div class="back"><p>${esc(x.back)}</p></div>` : ''}</div>
@@ -230,7 +230,7 @@ CV.diagnostic = c => {
   if (DG.done) return back + diagResult(c, S.diag[c.id]);
   const it = DG.list[DG.i], q = c.questions[it.qi], a = DG.ans[DG.i];
   return `${back}<div class="band qbox"><div class="row" style="justify-content:space-between"><span class="muted small">Diagnostic question ${DG.i + 1} of ${DG.list.length}</span><span class="muted small">${esc(DG.groups[it.g].label)}</span></div>${meter(pct(DG.i, DG.list.length))}
-    ${psg(c, q)}<h1 class="qtext" tabindex="-1">${esc(q.q)}</h1><div class="opts">${it.order.map((k, n) => `<button class="opt ${a === k ? 'sel' : ''}" data-act="dgPick" data-k="${k}" aria-pressed="${a === k}"><span class="k">${'ABCD'[n]}</span><span>${esc(q.choices[k])}</span></button>`).join('')}</div>
+    ${psg(c, q)}<h1 class="qtext" tabindex="-1">${esc(q.q)}</h1><div class="opts">${it.order.map((k, n) => `<button class="opt ${a === k ? 'sel' : ''}" data-act="dgPick" data-k="${k}" aria-pressed="${a === k}"><span class="k">${'ABCDE'[n]}</span><span>${esc(q.choices[k])}</span></button>`).join('')}</div>
     <div class="row" style="margin-top:14px"><button class="btn" data-act="dgNext" ${a === undefined ? 'disabled' : ''}>${DG.i + 1 === DG.list.length ? 'See my results' : 'Next'}</button><button class="btn ghost" data-act="dgSkip">I don't know this yet</button></div></div>`;
 };
 function diagResult(c, R){
@@ -376,8 +376,8 @@ document.addEventListener('keydown', e => {
     const show = $('#fcshow') || $('#rvshow');
     if (e.key === ' ' && show) { e.preventDefault(); show.click(); return; }
     const r = document.querySelectorAll('.rate .btn'); if (/^[1-4]$/.test(e.key) && r.length) { e.preventDefault(); r[+e.key - 1].click(); return; }
-    const n = 'abcd'.indexOf(e.key.toLowerCase()), o = document.querySelectorAll('#main .opt'); if (n >= 0 && o[n] && !o[n].disabled) o[n].click();
+    const n = 'abcde'.indexOf(e.key.toLowerCase()), o = document.querySelectorAll('#main .opt'); if (n >= 0 && o[n] && !o[n].disabled) o[n].click();
   }
-  if (/^#diagnostic-/.test(h) && DG && !DG.done) { const n = 'abcd'.indexOf(e.key.toLowerCase()), o = document.querySelectorAll('#main .opt'); if (n >= 0 && o[n]) o[n].click(); if (e.key === 'Enter' && !/BUTTON|A/.test(e.target.tagName)) { const b = document.querySelector('[data-act=dgNext]'); if (b && !b.disabled) b.click(); } }
+  if (/^#diagnostic-/.test(h) && DG && !DG.done) { const n = 'abcde'.indexOf(e.key.toLowerCase()), o = document.querySelectorAll('#main .opt'); if (n >= 0 && o[n]) o[n].click(); if (e.key === 'Enter' && !/BUTTON|A/.test(e.target.tagName)) { const b = document.querySelector('[data-act=dgNext]'); if (b && !b.disabled) b.click(); } }
 });
 document.addEventListener('change', e => { if (e.target.dataset.act === 'setExamDate') A.setExamDate(e.target); });

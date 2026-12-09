@@ -1638,6 +1638,7 @@ courses.forEach(c => {
   c.objectives = c.objectives || c.lessons.map(l => l.objective);
   c.tags = c.tags || [];
   c.refs = c.refs || [];
+  c.questions = c.questions || []; // courses that exist only as full files have no starter questions until opened
   c.reviewed = REVIEWED_ON; c.reviewStatus = REVIEW_STATUS;
   c.publisher = PUBLISHER[c.id] || null;
   c.lessons.forEach(l => l.min = Math.max(2, Math.round((l.content || '').split(/\s+/).length / 150) + 2)); // reading at a study pace plus reflection
@@ -1799,7 +1800,10 @@ const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 
 const autoMin = () => S.completedLessons.reduce((n, k) => { const [cid, i] = k.split(':'), c = byId(cid), l = c && c.lessons[+i]; return n + (l ? l.min : LESSON_MIN); }, 0) + S.questionAttempts * Q_MIN;
 const totalMin = () => autoMin() + S.estimatedMinutes;
 const accuracy = () => pct(S.correctAnswers, S.questionAttempts);
-const missedIn = c => c.questions.map((q, i) => i).filter(i => S.qLast[c.id + ':' + i] === 0);
+// Missed questions are keyed by position in the full bank, so for a course not opened yet in this visit they come
+// from the saved results rather than the short starter list (which has different positions).
+const missedIn = c => c.full || !FULL[c.id] ? c.questions.map((q, i) => i).filter(i => S.qLast[c.id + ':' + i] === 0)
+  : Object.keys(S.qLast).filter(k => S.qLast[k] === 0 && k.slice(0, k.lastIndexOf(':')) === c.id).map(k => +k.slice(k.lastIndexOf(':') + 1)).sort((a, b) => a - b);
 /* Passage-based questions (q.p names a passage in c.passages): the passage shows above the question.
    Blocks are split on blank lines; a block whose lines start with | is a table (first row is the header). */
 /* Passage blocks: "%chart ..." draws a chart (charts.js); lines starting with | form a table; "# " is a heading; other lines are text, and a single line break inside a block is kept. */
@@ -2076,7 +2080,7 @@ V.lesson = (c, i) => {
       ${l.practice.map((p, k) => `<div class="band" style="box-shadow:none;margin-bottom:10px"><p style="font-weight:600">${l.lang === 'es' ? 'Ejercicio' : 'Exercise'} ${k + 1}</p>${paras(p.task)}<details><summary>Show the model answer</summary><div style="margin-top:8px">${paras(p.answer)}</div></details></div>`).join('')}</section>` : ''}
     ${l.quiz && l.quiz.length ? `<section style="margin:22px 0" id="qc"><h2>Quick check</h2><p class="muted small">Answer to see the explanation. These count toward your practice total.</p>
       ${l.quiz.map((q, k) => { const picked = LQ[key + ':' + k]; return `<div class="band" style="box-shadow:none;margin-bottom:10px"><p style="font-weight:600">${k + 1}. ${esc(q.q)}</p><div class="opts">
-      ${q.choices.map((ch, n) => { const cls = picked === undefined ? '' : (n === q.answer ? 'right' : n === picked ? 'wrong' : ''); return `<button class="opt ${cls}" data-act="lessonAnswer" data-key="${esc(key + ':' + k)}" data-n="${n}" data-c="${c.id}" data-i="${i}" data-k="${k}" ${picked === undefined ? '' : 'disabled'}><span class="k">${'ABCD'[n]}</span><span>${esc(ch)}</span></button>`; }).join('')}</div>
+      ${q.choices.map((ch, n) => { const cls = picked === undefined ? '' : (n === q.answer ? 'right' : n === picked ? 'wrong' : ''); return `<button class="opt ${cls}" data-act="lessonAnswer" data-key="${esc(key + ':' + k)}" data-n="${n}" data-c="${c.id}" data-i="${i}" data-k="${k}" ${picked === undefined ? '' : 'disabled'}><span class="k">${'ABCDE'[n]}</span><span>${esc(ch)}</span></button>`; }).join('')}</div>
       ${picked === undefined ? '' : `<div class="fb ${picked === q.answer ? 'good' : 'bad'}" role="status" tabindex="-1"><b>${picked === q.answer ? 'Correct.' : 'Not quite.'}</b> ${picked === q.answer ? '' : 'The answer is ' + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 0">${esc(q.explanation)}</p>${solveHTML(q)}</div>`}</div>`; }).join('')}</section>` : ''}
     ${l.apply ? `<section style="margin:22px 0"><h2>Apply it</h2><p>${esc(l.apply)}</p><label class="sr" for="ap">My work for this task</label><textarea id="ap" data-note="apply:${esc(key)}" maxlength="5000" placeholder="Write your work here. It saves on this device.">${esc(S.lessonNotes['apply:' + key] || '')}</textarea>
       <div class="row" style="margin-top:8px"><button class="btn sm quiet" data-act="saveApply" data-c="${c.id}" data-i="${i}">Save to my portfolio</button></div></section>` : ''}
@@ -2126,7 +2130,7 @@ V.practice = key => {
     ${meter(pct(P.i, P.list.length))}
     <p class="tiny muted kbd" style="margin:8px 0 0">Tip: on a keyboard, press A, B, C or D to answer.</p>
     ${psg(c, q)}<h1 class="qtext" tabindex="-1">${esc(q.q)}</h1>
-    <div class="opts" role="group" aria-label="Answer choices">${it.order.map((k, n) => { const cls = ans ? (k === q.answer ? 'right' : k === P.picked ? 'wrong' : '') : ''; return `<button class="opt ${cls}" data-act="answer" data-k="${k}" ${ans ? 'disabled' : ''}><span class="k">${'ABCD'[n]}</span><span>${esc(q.choices[k])}</span></button>`; }).join('')}</div>
+    <div class="opts" role="group" aria-label="Answer choices">${it.order.map((k, n) => { const cls = ans ? (k === q.answer ? 'right' : k === P.picked ? 'wrong' : '') : ''; return `<button class="opt ${cls}" data-act="answer" data-k="${k}" ${ans ? 'disabled' : ''}><span class="k">${'ABCDE'[n]}</span><span>${esc(q.choices[k])}</span></button>`; }).join('')}</div>
     ${ans ? `<div class="fb ${P.picked === q.answer ? 'good' : 'bad'}" role="status"><b>${P.picked === q.answer ? 'Correct.' : 'Not quite.'}</b> ${P.picked === q.answer ? '' : 'The answer is ' + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 12px">${esc(q.explanation)}</p>${solveHTML(q)}
     <button class="btn" data-act="nextQ" id="nextq">${P.i + 1 === P.list.length ? 'See results' : 'Next question'}</button></div>` : ''}</div>`;
 };
@@ -2350,7 +2354,7 @@ V.exam = () => {
     <div class="row" style="justify-content:space-between;margin-top:10px"><span class="muted small">Question ${P.i - s.from + 1} of ${s.to - s.from}</span><span class="muted small">${left} unanswered in this section</span></div>
     ${meter(pct(P.i - s.from, s.to - s.from))}
     ${psg(c, q)}<h1 class="qtext" tabindex="-1">${esc(q.q)}</h1>
-    <div class="opts" role="radiogroup" aria-label="Answer choices">${it.order.map((k, n) => `<button class="opt ${pick === k ? 'sel' : ''}" role="radio" aria-checked="${pick === k}" data-act="examPick" data-k="${k}"><span class="k">${'ABCD'[n]}</span><span>${esc(q.choices[k])}</span></button>`).join('')}</div>
+    <div class="opts" role="radiogroup" aria-label="Answer choices">${it.order.map((k, n) => `<button class="opt ${pick === k ? 'sel' : ''}" role="radio" aria-checked="${pick === k}" data-act="examPick" data-k="${k}"><span class="k">${'ABCDE'[n]}</span><span>${esc(q.choices[k])}</span></button>`).join('')}</div>
     <div class="row" style="margin-top:14px"><button class="btn quiet" data-act="examMove" data-d="-1" ${P.i === s.from ? 'disabled' : ''}>Previous</button>
       <button class="btn quiet" data-act="examFlag" aria-pressed="${P.flags.includes(P.i)}">${P.flags.includes(P.i) ? '⚑ Flagged' : 'Flag for review'}</button>
       ${P.i + 1 < s.to ? `<button class="btn" data-act="examMove" data-d="1">Next</button>` : ''}
@@ -2689,7 +2693,16 @@ const TABS = ['home','explore','practice','learning','account'];
 const CV = {};   // course tools reached as #<name>-<course slug>, such as #cards-praxis5358
 const PV = {};   // screens with a parameter, reached as #<name>/<value>, such as #group/abc or #cert/123
 const courseRoute = h => { const m = h.match(/^course-(.+)$/) || h.match(/^lesson-(.+)-\d+$/) || h.match(/^practice-(.+)$/); if (m) return m[1]; const t = h.match(/^([a-z]+)-(.+)$/); return t && CV[t[1]] ? t[2] : null; };
+// A screen that fails to draw (for example, an exam link opened after the exam ended) shows a plain message with a
+// way out, instead of leaving the previous screen on view.
 function render(){
+  try { renderScreen(); }
+  catch (e) {
+    console.error(e); render.ready = true;
+    const m = $('#main'); if (m) m.innerHTML = `<div class="band"><h1 tabindex="-1">This page could not be opened</h1><p class="muted">The link may be out of date, or the page needs something you have not started yet. Your progress is safe.</p><div class="row"><a class="btn" href="#home">Go to Home</a><a class="btn quiet" href="#explore">Browse courses</a></div></div>`;
+  }
+}
+function renderScreen(){
   const h = decodeURIComponent(location.hash.slice(1)) || 'home';
   let html, nav = h, title;
   let m;
@@ -2758,7 +2771,7 @@ const A = {
     else { p.completed.push(i); if (!S.completedLessons.includes(key)) S.completedLessons.push(key); S.lessonDates[key] = new Date().toISOString(); log('Completed lesson: ' + c.lessons[i].title);
       if (isDone(c)) { log('Finished all lessons in ' + c.title); toast('Course lessons complete. A record was added to your portfolio.'); } else toast('Lesson recorded complete.'); }
     S.progress[c.id] = p; save(); redraw(); },
-  practiceMissed(b){ const c = bySlug(b.dataset.c); P = newSession(c.slug, missedIn(c).map(qi => ({c:c.id, qi}))); if (location.hash === '#practice-' + c.slug) redraw(); else location.hash = 'practice-' + c.slug; },
+  practiceMissed(b){ const c = bySlug(b.dataset.c), go = () => { P = newSession(c.slug, missedIn(c).map(qi => ({c:c.id, qi}))); if (location.hash === '#practice-' + c.slug) redraw(); else location.hash = 'practice-' + c.slug; }, w = ensureFull(c); if (w) w.then(go, () => toast('This course could not be loaded. Check your connection and try again.')); else go(); },
   answer(b){ if (!P || P.picked !== null) return; const it = P.list[P.i], q = byId(it.c).questions[it.qi], k = +b.dataset.k, ok = k === q.answer;
     P.picked = k; S.questionAttempts++; if (ok) { P.score++; S.correctAnswers++; } else P.missed.push({c:it.c, qi:it.qi}); S.qLast[it.c + ':' + it.qi] = ok ? 1 : 0; save(); redraw(); const n = $('#nextq'); if (n) n.focus(); },
   nextQ(){ P.i++; P.picked = null; if (P.i >= P.list.length) { P.done = true; S.practiceHistory.unshift({course:P.key === 'mixed' ? 'mixed' : bySlug(P.key).id, date:new Date().toISOString(), score:P.score, total:P.list.length}); S.practiceHistory = S.practiceHistory.slice(0, 200); if (P.key !== 'mixed') startCourse(bySlug(P.key));
@@ -2778,7 +2791,10 @@ const A = {
     if (ex) { ex.text = text; ex.date = new Date().toISOString(); } else { S.projects.unshift({id:uid(), course:c.id, title, text, date:new Date().toISOString()}); log('Saved written response: ' + T.title); }
     save(); toast('Saved to your portfolio.'); },
   planWeek(t){ const id = t.dataset.c, w = +t.dataset.w, a = (S.plan[id] || []).filter(x => x !== w); if (t.checked) { a.push(w); log(`Finished study plan week ${w + 1}: ${byId(id).title}`); } S.plan[id] = a; save(); redraw(); },
-  startSet(b){ P = newSession(b.dataset.k, null, +b.dataset.n || 0); const h = '#practice-' + b.dataset.k; if (location.hash === h) redraw(); else location.hash = h; },
+  startSet(b){ const k = b.dataset.k, go = () => { P = newSession(k, null, +b.dataset.n || 0); const h = '#practice-' + k; if (location.hash === h) redraw(); else location.hash = h; };
+    // Mixed review uses the full banks of the courses the learner has started, so load those first.
+    const waits = (k === 'mixed' ? courses.filter(c => prog(c.id).started) : [bySlug(k)]).map(c => c && ensureFull(c)).filter(Boolean);
+    if (waits.length) Promise.allSettled(waits).then(go); else go(); },
   lessonAnswer(b){ const key = b.dataset.key, n = +b.dataset.n, c = byId(b.dataset.c), l = c.lessons[+b.dataset.i], q = l.quiz[+b.dataset.k];
     if (LQ[key] !== undefined) return; LQ[key] = n; S.questionAttempts++; if (n === q.answer) S.correctAnswers++; save(); redraw(); },
   saveApply(b){ const c = byId(b.dataset.c), i = +b.dataset.i, l = c.lessons[i], ta = $('#ap'), text = ta.value.trim();
@@ -2845,7 +2861,7 @@ document.addEventListener('submit', e => {
 });
 document.addEventListener('keydown', e => {
   if (!location.hash.startsWith('#practice-') || !P || P.done || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName) || document.querySelector('.modal')) return;
-  const n = 'abcd'.indexOf(e.key.toLowerCase()); const btns = document.querySelectorAll('.opt');
+  const n = 'abcde'.indexOf(e.key.toLowerCase()); const btns = document.querySelectorAll('.opt');
   if (n >= 0 && btns[n] && !btns[n].disabled) btns[n].click();
 });
 
@@ -3356,7 +3372,7 @@ V.review = () => {
     ${RV.shown ? rateRow('rvRate') : `<button class="btn" data-act="rvShow" id="rvshow">Show the answer</button>`}</div>`;
   const q = it.q, ans = RV.picked !== null;
   return `${top}${psg(it.c, q)}<h2 class="qtext" tabindex="-1" style="margin-top:12px">${esc(q.q)}</h2>
-    <div class="opts" role="group" aria-label="Answer choices">${it.order.map((k, n) => { const cls = ans ? (k === q.answer ? 'right' : k === RV.picked ? 'wrong' : '') : ''; return `<button class="opt ${cls}" data-act="rvPick" data-k="${k}" ${ans ? 'disabled' : ''}><span class="k">${'ABCD'[n]}</span><span>${esc(q.choices[k])}</span></button>`; }).join('')}</div>
+    <div class="opts" role="group" aria-label="Answer choices">${it.order.map((k, n) => { const cls = ans ? (k === q.answer ? 'right' : k === RV.picked ? 'wrong' : '') : ''; return `<button class="opt ${cls}" data-act="rvPick" data-k="${k}" ${ans ? 'disabled' : ''}><span class="k">${'ABCDE'[n]}</span><span>${esc(q.choices[k])}</span></button>`; }).join('')}</div>
     ${ans ? `<div class="fb ${RV.picked === q.answer ? 'good' : 'bad'}" role="status"><b>${RV.picked === q.answer ? 'Correct.' : 'Not quite.'}</b> ${RV.picked === q.answer ? '' : 'The answer is ' + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 12px">${esc(q.explanation)}</p>${solveHTML(q)}
       ${RV.picked === q.answer ? `<div class="row"><button class="btn" data-act="rvNext" data-g="2" id="rvnext">Next</button><button class="btn quiet" data-act="rvNext" data-g="1">I got it, but it was a guess</button><button class="btn quiet" data-act="rvNext" data-g="3">Too easy</button></div>` : `<button class="btn" data-act="rvNext" data-g="0" id="rvnext">Next</button>`}
       ${it.li !== undefined ? ` <a class="small" href="#lesson-${it.c.slug}-${it.li}">Reread the lesson</a>` : ''}</div>` : ''}</div>`;
@@ -3413,7 +3429,7 @@ CV.cards = c => {
   const x = FC.list[FC.i], top = `${head}<div class="band qbox"><div class="row" style="justify-content:space-between"><span class="muted small">Card ${FC.i + 1} of ${FC.list.length}</span>${x.li !== null ? `<a class="small" href="#lesson-${c.slug}-${x.li}">From lesson ${x.li + 1}</a>` : ''}</div>${meter(pct(FC.i, FC.list.length))}`;
   if (FC.mode === 'quiz') { const ans = FC.picked !== null;
     return `${top}<h2 class="qtext" tabindex="-1">${esc(x.front)}</h2><p class="muted small">Choose its meaning.</p>
-    <div class="opts">${x.choices.map((t, n) => `<button class="opt ${ans ? (n === x.answer ? 'right' : n === FC.picked ? 'wrong' : '') : ''}" data-act="fcPick" data-n="${n}" ${ans ? 'disabled' : ''}><span class="k">${'ABCD'[n]}</span><span>${esc(t)}</span></button>`).join('')}</div>
+    <div class="opts">${x.choices.map((t, n) => `<button class="opt ${ans ? (n === x.answer ? 'right' : n === FC.picked ? 'wrong' : '') : ''}" data-act="fcPick" data-n="${n}" ${ans ? 'disabled' : ''}><span class="k">${'ABCDE'[n]}</span><span>${esc(t)}</span></button>`).join('')}</div>
     ${ans ? `<div class="fb ${FC.picked === x.answer ? 'good' : 'bad'}"><b>${FC.picked === x.answer ? 'Correct.' : 'Not quite.'}</b><div class="row" style="margin-top:10px"><button class="btn" data-act="fcNext" id="fcnext">Next card</button></div></div>` : ''}</div>`; }
   return `${top}<p class="tiny muted" style="margin-top:8px">Recall the meaning out loud or in your head, then turn the card. Keyboard: space turns the card, 1 to 4 rates it.</p>
     <div class="flash ${FC.shown ? 'on' : ''}"><div class="front"><span class="tag">Term</span><h2 class="qtext" tabindex="-1">${esc(x.front)}</h2></div>${FC.shown ? `<div class="back"><p>${esc(x.back)}</p></div>` : ''}</div>
@@ -3455,7 +3471,7 @@ CV.diagnostic = c => {
   if (DG.done) return back + diagResult(c, S.diag[c.id]);
   const it = DG.list[DG.i], q = c.questions[it.qi], a = DG.ans[DG.i];
   return `${back}<div class="band qbox"><div class="row" style="justify-content:space-between"><span class="muted small">Diagnostic question ${DG.i + 1} of ${DG.list.length}</span><span class="muted small">${esc(DG.groups[it.g].label)}</span></div>${meter(pct(DG.i, DG.list.length))}
-    ${psg(c, q)}<h1 class="qtext" tabindex="-1">${esc(q.q)}</h1><div class="opts">${it.order.map((k, n) => `<button class="opt ${a === k ? 'sel' : ''}" data-act="dgPick" data-k="${k}" aria-pressed="${a === k}"><span class="k">${'ABCD'[n]}</span><span>${esc(q.choices[k])}</span></button>`).join('')}</div>
+    ${psg(c, q)}<h1 class="qtext" tabindex="-1">${esc(q.q)}</h1><div class="opts">${it.order.map((k, n) => `<button class="opt ${a === k ? 'sel' : ''}" data-act="dgPick" data-k="${k}" aria-pressed="${a === k}"><span class="k">${'ABCDE'[n]}</span><span>${esc(q.choices[k])}</span></button>`).join('')}</div>
     <div class="row" style="margin-top:14px"><button class="btn" data-act="dgNext" ${a === undefined ? 'disabled' : ''}>${DG.i + 1 === DG.list.length ? 'See my results' : 'Next'}</button><button class="btn ghost" data-act="dgSkip">I don't know this yet</button></div></div>`;
 };
 function diagResult(c, R){
@@ -3601,9 +3617,9 @@ document.addEventListener('keydown', e => {
     const show = $('#fcshow') || $('#rvshow');
     if (e.key === ' ' && show) { e.preventDefault(); show.click(); return; }
     const r = document.querySelectorAll('.rate .btn'); if (/^[1-4]$/.test(e.key) && r.length) { e.preventDefault(); r[+e.key - 1].click(); return; }
-    const n = 'abcd'.indexOf(e.key.toLowerCase()), o = document.querySelectorAll('#main .opt'); if (n >= 0 && o[n] && !o[n].disabled) o[n].click();
+    const n = 'abcde'.indexOf(e.key.toLowerCase()), o = document.querySelectorAll('#main .opt'); if (n >= 0 && o[n] && !o[n].disabled) o[n].click();
   }
-  if (/^#diagnostic-/.test(h) && DG && !DG.done) { const n = 'abcd'.indexOf(e.key.toLowerCase()), o = document.querySelectorAll('#main .opt'); if (n >= 0 && o[n]) o[n].click(); if (e.key === 'Enter' && !/BUTTON|A/.test(e.target.tagName)) { const b = document.querySelector('[data-act=dgNext]'); if (b && !b.disabled) b.click(); } }
+  if (/^#diagnostic-/.test(h) && DG && !DG.done) { const n = 'abcde'.indexOf(e.key.toLowerCase()), o = document.querySelectorAll('#main .opt'); if (n >= 0 && o[n]) o[n].click(); if (e.key === 'Enter' && !/BUTTON|A/.test(e.target.tagName)) { const b = document.querySelector('[data-act=dgNext]'); if (b && !b.disabled) b.click(); } }
 });
 document.addEventListener('change', e => { if (e.target.dataset.act === 'setExamDate') A.setExamDate(e.target); });
 
@@ -4043,7 +4059,7 @@ function reportBtn(where, data){
 function reportTarget(b){
   const c = byId(b.dataset.c); if (!c) return null;
   const d = b.dataset, L = ['Course: ' + c.title];
-  const qText = q => { L.push('Question: ' + q.q); q.choices.forEach((ch, n) => L.push(`  ${'ABCD'[n]}. ${ch}${n === q.answer ? '   <- marked correct' : ''}`)); };
+  const qText = q => { L.push('Question: ' + q.q); q.choices.forEach((ch, n) => L.push(`  ${'ABCDE'[n]}. ${ch}${n === q.answer ? '   <- marked correct' : ''}`)); };
   if (d.where === 'lesson') { const l = c.lessons[+d.i]; L.push(`Lesson ${+d.i + 1}: ${l ? l.title : ''}`); }
   if (d.where === 'bank') { const q = c.questions[+d.qi]; if (!q) return null; L.push(`Practice question #${+d.qi + 1}${q.category ? ' (' + q.category + ')' : ''}`); qText(q); }
   if (d.where === 'quiz') { const l = c.lessons[+d.i], q = l && l.quiz && l.quiz[+d.k]; if (!q) return null; L.push(`Lesson ${+d.i + 1} quick check, question ${+d.k + 1}: ${l.title}`); qText(q); }
@@ -4520,7 +4536,7 @@ function pickQuizItem(c){
 }
 function quizCard(c){ const Z = TUT.quiz, q = c.questions[Z.qi];
   return `<div class="band qbox tquiz" style="box-shadow:none"><p class="small muted" style="margin:0">Quick quiz</p><p style="font-weight:600">${esc(q.q)}</p><div class="opts">${q.choices.map((ch, n) => { const cls = Z.picked === undefined ? '' : n === q.answer ? 'right' : n === Z.picked ? 'wrong' : '';
-    return `<button class="opt ${cls}" data-act="tutorPick" data-n="${n}" ${Z.picked === undefined ? '' : 'disabled'}><span class="k">${'ABCD'[n]}</span><span>${esc(ch)}</span></button>`; }).join('')}</div></div>`; }
+    return `<button class="opt ${cls}" data-act="tutorPick" data-n="${n}" ${Z.picked === undefined ? '' : 'disabled'}><span class="k">${'ABCDE'[n]}</span><span>${esc(ch)}</span></button>`; }).join('')}</div></div>`; }
 function recordAnswer(cid, qi, ok){ S.questionAttempts++; if (ok) S.correctAnswers++; S.qLast[cid + ':' + qi] = ok ? 1 : 0;
   if (typeof srsGrade === 'function') { const k = `q|${cid}|${qi}`; if (!ok) srsGrade(k, 0); else if (S.srs[k]) srsGrade(k, 2); } save(); }
 
@@ -4529,7 +4545,7 @@ async function explainMistake(c, qi, picked, box){
   const q = c.questions[qi], right = q.choices[q.answer], mine = q.choices[picked];
   const R = passages(c, `${q.q} ${right}`, 4), eng = TUT.ready ? engineName() : (await tutorEngines(), engineName());
   box.innerHTML = '<p class="muted small">The tutor is looking at your answer…</p>';
-  const ask = `The learner answered a practice question wrongly. Question: ${q.q}\nChoices: ${q.choices.map((x, n) => 'ABCD'[n] + ') ' + x).join(' ')}\nLearner chose: ${mine}\nCorrect answer: ${right}\nOfficial explanation: ${q.explanation}\nExplain kindly why their choice is tempting but wrong, why the correct answer is right, and give one memory tip. End with one short self-check question.`;
+  const ask = `The learner answered a practice question wrongly. Question: ${q.q}\nChoices: ${q.choices.map((x, n) => 'ABCDE'[n] + ') ' + x).join(' ')}\nLearner chose: ${mine}\nCorrect answer: ${right}\nOfficial explanation: ${q.explanation}\nExplain kindly why their choice is tempting but wrong, why the correct answer is right, and give one memory tip. End with one short self-check question.`;
   let html, used = 'offline';
   try {
     if (eng === 'device' || eng === 'device-dl') { html = mdToHtml(await askDevice('COURSE PASSAGES:\n' + ctxText(R), ask)); used = 'device'; }
@@ -4614,7 +4630,7 @@ CV.voicequiz = c => {
     ${DEV.speech ? '' : '<p class="note small">This device cannot read aloud, so the quiz will show the questions on screen.</p>'}</section>`
   : done ? `<section class="band qbox"><h2>Voice quiz complete</h2><div class="score">${VQ.score}/${VQ.list.length}</div><p>${pct(VQ.score, VQ.list.length)}% correct. Missed questions are now in your spaced review.</p><div class="row"><button class="btn" data-act="vqReset">Another voice quiz</button><a class="btn quiet" href="#tutor-${c.slug}">Talk it over with the tutor</a></div></section>`
   : `<section class="band qbox"><div class="row" style="justify-content:space-between"><span class="muted small">Question ${VQ.i + 1} of ${VQ.list.length}</span><span class="muted small">${VQ.score} correct</span></div>${meter(pct(VQ.i, VQ.list.length))}
-    <h2 class="qtext">${esc(q.q)}</h2><div class="opts">${q.choices.map((ch, n) => { const cls = VQ.picked === null ? '' : n === q.answer ? 'right' : n === VQ.picked ? 'wrong' : ''; return `<button class="opt ${cls}" data-act="vqPick" data-n="${n}" ${VQ.picked === null ? '' : 'disabled'}><span class="k">${'ABCD'[n]}</span><span>${esc(ch)}</span></button>`; }).join('')}</div>
+    <h2 class="qtext">${esc(q.q)}</h2><div class="opts">${q.choices.map((ch, n) => { const cls = VQ.picked === null ? '' : n === q.answer ? 'right' : n === VQ.picked ? 'wrong' : ''; return `<button class="opt ${cls}" data-act="vqPick" data-n="${n}" ${VQ.picked === null ? '' : 'disabled'}><span class="k">${'ABCDE'[n]}</span><span>${esc(ch)}</span></button>`; }).join('')}</div>
     ${VQ.picked !== null ? `<div class="fb ${VQ.picked === q.answer ? 'good' : 'bad'}"><b>${VQ.picked === q.answer ? 'Correct.' : 'Not quite.'}</b> ${VQ.picked === q.answer ? '' : 'The answer is ' + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 0">${esc(q.explanation)}</p></div>` : ''}
     <p class="small" role="status" id="vqstat">${VQ.heard ? 'Heard: "' + esc(VQ.heard) + '"' : ''}</p>
     <div class="row">${VQ.on ? '<button class="btn quiet" data-act="vqStop">Pause voice</button>' : DEV.speech ? `<button class="btn" data-act="vqGo">${PLAY}${VQ.i || VQ.picked !== null ? 'Resume voice' : 'Start voice'}</button>` : ''}
@@ -4626,7 +4642,7 @@ async function vqRun(){
     const q = vqQ(); if (!q) break;
     if (VQ.picked === null) {
       await say(`Question ${VQ.i + 1}. ${q.q}`); if (!VQ.on || g !== VQ.gen) return;
-      for (let n = 0; n < q.choices.length; n++) { await say(`${'ABCD'[n]}. ${q.choices[n]}`); if (!VQ.on || g !== VQ.gen) return; }
+      for (let n = 0; n < q.choices.length; n++) { await say(`${'ABCDE'[n]}. ${q.choices[n]}`); if (!VQ.on || g !== VQ.gen) return; }
       if (!SR) { VQ.on = false; redraw(); return; }
       const r = await vqHear(q); if (!VQ.on || g !== VQ.gen) return;
       if (r === 'stop') { VQ.on = false; await say('Pausing the quiz. Tap resume when you are ready.'); redraw(); return; }
@@ -4636,7 +4652,7 @@ async function vqRun(){
       else vqAnswer(r);
     }
     const ok = VQ.picked === q.answer;
-    await say(ok ? `Correct. ${q.explanation}` : `Not quite. The answer is ${'ABCD'[q.answer]}, ${q.choices[q.answer]}. ${q.explanation}`); if (!VQ.on || g !== VQ.gen) return;
+    await say(ok ? `Correct. ${q.explanation}` : `Not quite. The answer is ${'ABCDE'[q.answer]}, ${q.choices[q.answer]}. ${q.explanation}`); if (!VQ.on || g !== VQ.gen) return;
     VQ.i++; VQ.picked = null; VQ.heard = ''; redraw();
   }
   if (VQ.i >= VQ.list.length && VQ.on) { VQ.on = false; finishVQ(); await say(`Quiz complete. You got ${VQ.score} out of ${VQ.list.length}.`); }
@@ -4711,7 +4727,7 @@ function videoScript(c, i){
     S1.push([`TEACH ${k + 1}`, `${t}${term ? `\n[ON SCREEN: ${term.t}: ${term.d}]` : `\n[ON SCREEN: ${t.split(/[,:;]/)[0].slice(0, 70)}]`}`]); });
   if (ex.length) S1.push(['SHOW ME: WORKED EXAMPLE', ex.slice(0, 3).join('\n\n') + '\n[ON SCREEN: walk through each step as you say it]']);
   if ((l.terms || []).length) S1.push(['KEY TERMS RECAP', l.terms.map(t => `${t.t}: ${t.d}`).join('\n')]);
-  if (q) S1.push(['CHECK YOURSELF', `Pause the video and answer this:\n${q.q}\n${q.choices.map((x, n) => 'ABCD'[n] + ') ' + x).join('\n')}\n[PAUSE 3 SECONDS]\nThe answer is ${'ABCD'[q.answer]}: ${q.choices[q.answer]}. ${q.explanation}`]);
+  if (q) S1.push(['CHECK YOURSELF', `Pause the video and answer this:\n${q.q}\n${q.choices.map((x, n) => 'ABCDE'[n] + ') ' + x).join('\n')}\n[PAUSE 3 SECONDS]\nThe answer is ${'ABCDE'[q.answer]}: ${q.choices[q.answer]}. ${q.explanation}`]);
   S1.push(['CLOSE (about 15 seconds)', `That's ${l.title}. Open the McLearn Media Learning Headquarters app to do the quick check, try the practice exercises and ask the AI tutor anything you're unsure about.${nx ? ` Next up: "${nx.title}."` : ' You have reached the end of this course. Take the final practice test next.'} See you there.`]);
   const words = S1.reduce((n, s) => n + wordsIn(s[1].replace(/\[[^\]]*\]/g, '')), 0);
   return {parts:S1, words, min:Math.max(1, Math.round(words / 140))};
@@ -7201,7 +7217,7 @@ CV.report = c => {
   <section class="sec band"><h2>By official category</h2>
     <p class="small">Ranked by the real-test questions each category is likely costing you. Categories with fewer than ${CAT_MIN} answers are listed last, because they can't be measured yet.</p>
     <table class="stack"><thead><tr><th class="num">Rank</th><th>Official category</th><th class="num">Share of the real test</th><th class="num">You've answered</th><th class="num">Your accuracy</th><th class="num">Real-test questions likely missed</th></tr></thead><tbody>
-    ${[...D.ranked, ...D.unmeasured].map((r, k) => `<tr><td class="num" data-l="Rank">${r.measured ? k + 1 : '–'}</td><td>${esc(r.label)}</td><td class="num" data-l="Share of the real test">${esc(r.shareText)} (about ${rpW(r.w)} questions)</td><td class="num" data-l="You've answered">${r.answered}</td><td class="num" data-l="Your accuracy">${r.acc === null ? '–' : r.acc + '%'}</td><td class="num" data-l="Real-test questions likely missed">${r.measured ? 'about ' + rpQ(r.lost) : 'not measured'}</td></tr>`).join('')}
+    ${[...D.ranked, ...D.unmeasured].map((r, k) => `<tr><td class="num" data-l="Rank">${r.measured ? k + 1 : '–'}</td><td>${esc(r.label)}</td><td class="num wrap" data-l="Share of the real test">${esc(r.shareText)} (about ${rpW(r.w)} questions)</td><td class="num" data-l="You've answered">${r.answered}</td><td class="num" data-l="Your accuracy">${r.acc === null ? '–' : r.acc + '%'}</td><td class="num" data-l="Real-test questions likely missed">${r.measured ? 'about ' + rpQ(r.lost) : 'not measured'}</td></tr>`).join('')}
     </tbody></table>
     <div class="rp-bars" aria-hidden="true">${[...D.ranked, ...D.unmeasured].map(r => `<div class="rp-brow"><span>${esc(r.label)}</span><div class="rp-bar"><i class="rp-share" style="width:${r.share}%"></i>${r.measured ? `<i class="rp-lost" style="width:${Math.max(1, r.share * (100 - r.acc) / 100)}%"></i>` : ''}</div></div>`).join('')}
       <p class="tiny muted">Light bar: the category's share of the real test. Dark bar: the part of that share you are likely missing now.</p></div>

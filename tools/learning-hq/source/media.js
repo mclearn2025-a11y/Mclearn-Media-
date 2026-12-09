@@ -52,7 +52,7 @@ function videoScript(c, i){
     S1.push([`TEACH ${k + 1}`, `${t}${term ? `\n[ON SCREEN: ${term.t}: ${term.d}]` : `\n[ON SCREEN: ${t.split(/[,:;]/)[0].slice(0, 70)}]`}`]); });
   if (ex.length) S1.push(['SHOW ME: WORKED EXAMPLE', ex.slice(0, 3).join('\n\n') + '\n[ON SCREEN: walk through each step as you say it]']);
   if ((l.terms || []).length) S1.push(['KEY TERMS RECAP', l.terms.map(t => `${t.t}: ${t.d}`).join('\n')]);
-  if (q) S1.push(['CHECK YOURSELF', `Pause the video and answer this:\n${q.q}\n${q.choices.map((x, n) => 'ABCD'[n] + ') ' + x).join('\n')}\n[PAUSE 3 SECONDS]\nThe answer is ${'ABCD'[q.answer]}: ${q.choices[q.answer]}. ${q.explanation}`]);
+  if (q) S1.push(['CHECK YOURSELF', `Pause the video and answer this:\n${q.q}\n${q.choices.map((x, n) => 'ABCDE'[n] + ') ' + x).join('\n')}\n[PAUSE 3 SECONDS]\nThe answer is ${'ABCDE'[q.answer]}: ${q.choices[q.answer]}. ${q.explanation}`]);
   S1.push(['CLOSE (about 15 seconds)', `That's ${l.title}. Open the McLearn Media Learning Headquarters app to do the quick check, try the practice exercises and ask the AI tutor anything you're unsure about.${nx ? ` Next up: "${nx.title}."` : ' You have reached the end of this course. Take the final practice test next.'} See you there.`]);
   const words = S1.reduce((n, s) => n + wordsIn(s[1].replace(/\[[^\]]*\]/g, '')), 0);
   return {parts:S1, words, min:Math.max(1, Math.round(words / 140))};

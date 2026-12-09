@@ -217,7 +217,7 @@ V.exam = () => {
     <div class="row" style="justify-content:space-between;margin-top:10px"><span class="muted small">Question ${P.i - s.from + 1} of ${s.to - s.from}</span><span class="muted small">${left} unanswered in this section</span></div>
     ${meter(pct(P.i - s.from, s.to - s.from))}
     ${psg(c, q)}<h1 class="qtext" tabindex="-1">${esc(q.q)}</h1>
-    <div class="opts" role="radiogroup" aria-label="Answer choices">${it.order.map((k, n) => `<button class="opt ${pick === k ? 'sel' : ''}" role="radio" aria-checked="${pick === k}" data-act="examPick" data-k="${k}"><span class="k">${'ABCD'[n]}</span><span>${esc(q.choices[k])}</span></button>`).join('')}</div>
+    <div class="opts" role="radiogroup" aria-label="Answer choices">${it.order.map((k, n) => `<button class="opt ${pick === k ? 'sel' : ''}" role="radio" aria-checked="${pick === k}" data-act="examPick" data-k="${k}"><span class="k">${'ABCDE'[n]}</span><span>${esc(q.choices[k])}</span></button>`).join('')}</div>
     <div class="row" style="margin-top:14px"><button class="btn quiet" data-act="examMove" data-d="-1" ${P.i === s.from ? 'disabled' : ''}>Previous</button>
       <button class="btn quiet" data-act="examFlag" aria-pressed="${P.flags.includes(P.i)}">${P.flags.includes(P.i) ? '⚑ Flagged' : 'Flag for review'}</button>
       ${P.i + 1 < s.to ? `<button class="btn" data-act="examMove" data-d="1">Next</button>` : ''}

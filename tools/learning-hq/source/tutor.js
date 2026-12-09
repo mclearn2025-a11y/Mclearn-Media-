@@ -113,7 +113,7 @@ function pickQuizItem(c){
 }
 function quizCard(c){ const Z = TUT.quiz, q = c.questions[Z.qi];
   return `<div class="band qbox tquiz" style="box-shadow:none"><p class="small muted" style="margin:0">Quick quiz</p><p style="font-weight:600">${esc(q.q)}</p><div class="opts">${q.choices.map((ch, n) => { const cls = Z.picked === undefined ? '' : n === q.answer ? 'right' : n === Z.picked ? 'wrong' : '';
-    return `<button class="opt ${cls}" data-act="tutorPick" data-n="${n}" ${Z.picked === undefined ? '' : 'disabled'}><span class="k">${'ABCD'[n]}</span><span>${esc(ch)}</span></button>`; }).join('')}</div></div>`; }
+    return `<button class="opt ${cls}" data-act="tutorPick" data-n="${n}" ${Z.picked === undefined ? '' : 'disabled'}><span class="k">${'ABCDE'[n]}</span><span>${esc(ch)}</span></button>`; }).join('')}</div></div>`; }
 function recordAnswer(cid, qi, ok){ S.questionAttempts++; if (ok) S.correctAnswers++; S.qLast[cid + ':' + qi] = ok ? 1 : 0;
   if (typeof srsGrade === 'function') { const k = `q|${cid}|${qi}`; if (!ok) srsGrade(k, 0); else if (S.srs[k]) srsGrade(k, 2); } save(); }
 
@@ -122,7 +122,7 @@ async function explainMistake(c, qi, picked, box){
   const q = c.questions[qi], right = q.choices[q.answer], mine = q.choices[picked];
   const R = passages(c, `${q.q} ${right}`, 4), eng = TUT.ready ? engineName() : (await tutorEngines(), engineName());
   box.innerHTML = '<p class="muted small">The tutor is looking at your answer…</p>';
-  const ask = `The learner answered a practice question wrongly. Question: ${q.q}\nChoices: ${q.choices.map((x, n) => 'ABCD'[n] + ') ' + x).join(' ')}\nLearner chose: ${mine}\nCorrect answer: ${right}\nOfficial explanation: ${q.explanation}\nExplain kindly why their choice is tempting but wrong, why the correct answer is right, and give one memory tip. End with one short self-check question.`;
+  const ask = `The learner answered a practice question wrongly. Question: ${q.q}\nChoices: ${q.choices.map((x, n) => 'ABCDE'[n] + ') ' + x).join(' ')}\nLearner chose: ${mine}\nCorrect answer: ${right}\nOfficial explanation: ${q.explanation}\nExplain kindly why their choice is tempting but wrong, why the correct answer is right, and give one memory tip. End with one short self-check question.`;
   let html, used = 'offline';
   try {
     if (eng === 'device' || eng === 'device-dl') { html = mdToHtml(await askDevice('COURSE PASSAGES:\n' + ctxText(R), ask)); used = 'device'; }
@@ -207,7 +207,7 @@ CV.voicequiz = c => {
     ${DEV.speech ? '' : '<p class="note small">This device cannot read aloud, so the quiz will show the questions on screen.</p>'}</section>`
   : done ? `<section class="band qbox"><h2>Voice quiz complete</h2><div class="score">${VQ.score}/${VQ.list.length}</div><p>${pct(VQ.score, VQ.list.length)}% correct. Missed questions are now in your spaced review.</p><div class="row"><button class="btn" data-act="vqReset">Another voice quiz</button><a class="btn quiet" href="#tutor-${c.slug}">Talk it over with the tutor</a></div></section>`
   : `<section class="band qbox"><div class="row" style="justify-content:space-between"><span class="muted small">Question ${VQ.i + 1} of ${VQ.list.length}</span><span class="muted small">${VQ.score} correct</span></div>${meter(pct(VQ.i, VQ.list.length))}
-    <h2 class="qtext">${esc(q.q)}</h2><div class="opts">${q.choices.map((ch, n) => { const cls = VQ.picked === null ? '' : n === q.answer ? 'right' : n === VQ.picked ? 'wrong' : ''; return `<button class="opt ${cls}" data-act="vqPick" data-n="${n}" ${VQ.picked === null ? '' : 'disabled'}><span class="k">${'ABCD'[n]}</span><span>${esc(ch)}</span></button>`; }).join('')}</div>
+    <h2 class="qtext">${esc(q.q)}</h2><div class="opts">${q.choices.map((ch, n) => { const cls = VQ.picked === null ? '' : n === q.answer ? 'right' : n === VQ.picked ? 'wrong' : ''; return `<button class="opt ${cls}" data-act="vqPick" data-n="${n}" ${VQ.picked === null ? '' : 'disabled'}><span class="k">${'ABCDE'[n]}</span><span>${esc(ch)}</span></button>`; }).join('')}</div>
     ${VQ.picked !== null ? `<div class="fb ${VQ.picked === q.answer ? 'good' : 'bad'}"><b>${VQ.picked === q.answer ? 'Correct.' : 'Not quite.'}</b> ${VQ.picked === q.answer ? '' : 'The answer is ' + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 0">${esc(q.explanation)}</p></div>` : ''}
     <p class="small" role="status" id="vqstat">${VQ.heard ? 'Heard: "' + esc(VQ.heard) + '"' : ''}</p>
     <div class="row">${VQ.on ? '<button class="btn quiet" data-act="vqStop">Pause voice</button>' : DEV.speech ? `<button class="btn" data-act="vqGo">${PLAY}${VQ.i || VQ.picked !== null ? 'Resume voice' : 'Start voice'}</button>` : ''}
@@ -219,7 +219,7 @@ async function vqRun(){
     const q = vqQ(); if (!q) break;
     if (VQ.picked === null) {
       await say(`Question ${VQ.i + 1}. ${q.q}`); if (!VQ.on || g !== VQ.gen) return;
-      for (let n = 0; n < q.choices.length; n++) { await say(`${'ABCD'[n]}. ${q.choices[n]}`); if (!VQ.on || g !== VQ.gen) return; }
+      for (let n = 0; n < q.choices.length; n++) { await say(`${'ABCDE'[n]}. ${q.choices[n]}`); if (!VQ.on || g !== VQ.gen) return; }
       if (!SR) { VQ.on = false; redraw(); return; }
       const r = await vqHear(q); if (!VQ.on || g !== VQ.gen) return;
       if (r === 'stop') { VQ.on = false; await say('Pausing the quiz. Tap resume when you are ready.'); redraw(); return; }
@@ -229,7 +229,7 @@ async function vqRun(){
       else vqAnswer(r);
     }
     const ok = VQ.picked === q.answer;
-    await say(ok ? `Correct. ${q.explanation}` : `Not quite. The answer is ${'ABCD'[q.answer]}, ${q.choices[q.answer]}. ${q.explanation}`); if (!VQ.on || g !== VQ.gen) return;
+    await say(ok ? `Correct. ${q.explanation}` : `Not quite. The answer is ${'ABCDE'[q.answer]}, ${q.choices[q.answer]}. ${q.explanation}`); if (!VQ.on || g !== VQ.gen) return;
     VQ.i++; VQ.picked = null; VQ.heard = ''; redraw();
   }
   if (VQ.i >= VQ.list.length && VQ.on) { VQ.on = false; finishVQ(); await say(`Quiz complete. You got ${VQ.score} out of ${VQ.list.length}.`); }

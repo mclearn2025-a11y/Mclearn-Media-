@@ -78,7 +78,7 @@ function reportBtn(where, data){
 function reportTarget(b){
   const c = byId(b.dataset.c); if (!c) return null;
   const d = b.dataset, L = ['Course: ' + c.title];
-  const qText = q => { L.push('Question: ' + q.q); q.choices.forEach((ch, n) => L.push(`  ${'ABCD'[n]}. ${ch}${n === q.answer ? '   <- marked correct' : ''}`)); };
+  const qText = q => { L.push('Question: ' + q.q); q.choices.forEach((ch, n) => L.push(`  ${'ABCDE'[n]}. ${ch}${n === q.answer ? '   <- marked correct' : ''}`)); };
   if (d.where === 'lesson') { const l = c.lessons[+d.i]; L.push(`Lesson ${+d.i + 1}: ${l ? l.title : ''}`); }
   if (d.where === 'bank') { const q = c.questions[+d.qi]; if (!q) return null; L.push(`Practice question #${+d.qi + 1}${q.category ? ' (' + q.category + ')' : ''}`); qText(q); }
   if (d.where === 'quiz') { const l = c.lessons[+d.i], q = l && l.quiz && l.quiz[+d.k]; if (!q) return null; L.push(`Lesson ${+d.i + 1} quick check, question ${+d.k + 1}: ${l.title}`); qText(q); }

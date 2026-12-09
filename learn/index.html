@@ -211,6 +211,7 @@ table{width:100%;border-collapse:collapse;font-size:0.9375rem}
 th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
 th{font-size:0.8125rem;color:var(--muted);font-weight:600}
 td.num,th.num{text-align:right;white-space:nowrap}
+td.num.wrap{white-space:normal;min-width:8em}
 
 /* pathway */
 .steps{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
@@ -262,6 +263,11 @@ td.num,th.num{text-align:right;white-space:nowrap}
   table.stack td::before{content:attr(data-l);color:var(--muted);font-size:0.8125rem;text-align:left}
   table.stack td:first-child{text-align:left;font-weight:600}
   table.stack td:first-child::before{content:none}
+  table.stack td{min-width:0;white-space:normal;overflow-wrap:anywhere}
+  table.stack td::before{flex:0 0 auto;max-width:55%}
+  table.stack td:first-child{justify-content:flex-start}
+  table.stack td:not([data-l]){justify-content:flex-start;text-align:left;font-weight:600}
+  .tabs a{text-align:center;line-height:1.15;white-space:normal;overflow-wrap:anywhere;padding:0 2px;font-size:0.6875rem}
 }
 @media (max-width:420px){.stats{gap:10px}.stat{padding:12px}.filters{grid-template-columns:minmax(0,1fr)}.capgrid{grid-template-columns:minmax(0,1fr)}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
@@ -756,6 +762,6 @@ html.ulinks #main a:not(.btn):not(.cap),html.ulinks .foot a{text-decoration:unde
 </div>
 </div>
 <nav class="tabs" id="tabs" aria-label="Quick navigation"></nav>
-<script src="app-925455bf13e3.js"></script>
+<script src="app-9362cc504c31.js"></script>
 </body>
 </html>
