@@ -129,8 +129,13 @@ function reportAfterRender(){
 /* ===================== Step-by-step solutions =====================
    Questions with a "steps" list (from src<test>/steps*.py) show a worked solution under the explanation. */
 function solveHTML(q){
-  if (!q || !Array.isArray(q.steps) || !q.steps.length) return '';
-  return `<details class="steps-sol"><summary>Show the step-by-step solution</summary><ol>${q.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol></details>`;
+  if (!q) return '';
+  /* q.whyNot = [[wrong choice text, why it is wrong], ...] (from src<tag>/why*.py). Keyed by choice text, so it stays
+     right when choices are shuffled on screen. */
+  const wn = Array.isArray(q.whyNot) ? q.whyNot.filter(x => x && x[1]) : [];
+  const why = wn.length ? `<div class="whynot"><p class="small" style="margin:0 0 4px"><b>Why the other choices are wrong</b></p><ul class="small" lang="en">${wn.map(([ch, w]) => `<li><i>${esc(ch)}</i>: ${esc(w)}</li>`).join('')}</ul></div>` : '';
+  if (!Array.isArray(q.steps) || !q.steps.length) return why;
+  return why + `<details class="steps-sol"><summary>Show the step-by-step solution</summary><ol>${q.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol></details>`;
 }
 
 /* ===================== Glossary and printable practice pack (offline and paper use) =====================

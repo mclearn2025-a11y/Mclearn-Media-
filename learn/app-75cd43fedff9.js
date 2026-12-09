@@ -1595,6 +1595,8 @@ const INTERESTS = [
 ];
 
 
+const CATALOG = {"act":{"categoryTagged":1243,"evidence":{"aligned":"2026-12-09","checked":"Section lengths and reporting-category ranges confirmed from ACT's Enhanced ACT FAQ and design framework.","reviews":[],"specCompared":null},"file":"courses/act.json","lessons":34,"listening":0,"media":0,"official":true,"passageSets":43,"questions":1243,"quickChecks":102,"rationales":0,"sources":141,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","The official specification compared line by line, with the date, document and who compared it","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer","A why-not explanation for every wrong choice (0 of 1243 questions done)"]},"topics":18,"topicsCovered":18,"topicsNoLesson":0,"units":7,"workedSolutions":127,"written":0},"ai":{"categoryTagged":72,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/ai.json","lessons":24,"listening":0,"media":0,"official":false,"passageSets":0,"questions":72,"quickChecks":72,"rationales":0,"sources":102,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"entrepreneurship":{"categoryTagged":72,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/entrepreneurship.json","lessons":24,"listening":0,"media":0,"official":false,"passageSets":0,"questions":72,"quickChecks":72,"rationales":0,"sources":106,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"filmmaking":{"categoryTagged":72,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/filmmaking.json","lessons":24,"listening":0,"media":0,"official":false,"passageSets":0,"questions":72,"quickChecks":72,"rationales":0,"sources":103,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"for890":{"categoryTagged":1000,"evidence":{"aligned":"2026-12-09","checked":"Subarea weights and the open-response scoring scale confirmed from the Pearson framework and study guide; objectives 0006 to 0009 are paraphrased from summaries.","reviews":[],"specCompared":null},"file":"courses/for890.json","lessons":34,"listening":0,"media":0,"official":true,"passageSets":0,"questions":1000,"quickChecks":102,"rationales":0,"sources":143,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","The official specification compared line by line, with the date, document and who compared it","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer","A why-not explanation for every wrong choice (0 of 1000 questions done)"]},"topics":11,"topicsCovered":11,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":4},"leadership":{"categoryTagged":72,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/leadership.json","lessons":24,"listening":0,"media":0,"official":false,"passageSets":0,"questions":72,"quickChecks":72,"rationales":0,"sources":100,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"music":{"categoryTagged":72,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/music.json","lessons":24,"listening":0,"media":0,"official":false,"passageSets":0,"questions":72,"quickChecks":72,"rationales":0,"sources":103,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"praxis5205":{"categoryTagged":1000,"evidence":{"aligned":"2026-12-09","checked":"Categories checked against public summaries of the Study Companion; the official PDF has not yet been compared line by line.","reviews":[],"specCompared":null},"file":"courses/praxis5205.json","lessons":34,"listening":0,"media":0,"official":true,"passageSets":4,"questions":1000,"quickChecks":102,"rationales":0,"sources":111,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","The official specification compared line by line, with the date, document and who compared it","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer","A why-not explanation for every wrong choice (0 of 1000 questions done)"]},"topics":28,"topicsCovered":28,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":6},"praxis5355":{"categoryTagged":1000,"evidence":{"aligned":"2026-12-09","checked":"Categories and question counts checked against public summaries of the Study Companion; the official PDF has not yet been compared line by line.","reviews":[],"specCompared":null},"file":"courses/praxis5355.json","lessons":34,"listening":0,"media":0,"official":true,"passageSets":0,"questions":1000,"quickChecks":102,"rationales":0,"sources":143,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","The official specification compared line by line, with the date, document and who compared it","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer","A why-not explanation for every wrong choice (0 of 1000 questions done)"]},"topics":21,"topicsCovered":21,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":0},"praxis5358":{"categoryTagged":1000,"evidence":{"aligned":"2026-12-09","checked":"Categories and topics checked against public summaries of the Study Companion; the official PDF has not yet been compared line by line.","reviews":[],"specCompared":null},"file":"courses/praxis5358.json","lessons":34,"listening":0,"media":0,"official":true,"passageSets":0,"questions":1000,"quickChecks":102,"rationales":0,"sources":141,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","The official specification compared line by line, with the date, document and who compared it","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer","A why-not explanation for every wrong choice (0 of 1000 questions done)"]},"topics":36,"topicsCovered":36,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":0},"praxis5362":{"categoryTagged":1000,"evidence":{"aligned":"2026-12-09","checked":"Categories and topics checked against public summaries of the Study Companion; the official PDF has not yet been compared line by line.","reviews":[],"specCompared":null},"file":"courses/praxis5362.json","lessons":34,"listening":114,"media":0,"official":true,"passageSets":0,"questions":1000,"quickChecks":102,"rationales":0,"sources":141,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","The official specification compared line by line, with the date, document and who compared it","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer","A why-not explanation for every wrong choice (0 of 1000 questions done)"]},"topics":30,"topicsCovered":30,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":0},"praxis5412":{"categoryTagged":1000,"evidence":{"aligned":"2026-12-09","checked":"Categories and topics checked against public summaries of the Study Companion; the official PDF has not yet been compared line by line.","reviews":[],"specCompared":null},"file":"courses/praxis5412.json","lessons":34,"listening":0,"media":0,"official":true,"passageSets":0,"questions":1000,"quickChecks":102,"rationales":0,"sources":141,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","The official specification compared line by line, with the date, document and who compared it","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer","A why-not explanation for every wrong choice (0 of 1000 questions done)"]},"topics":33,"topicsCovered":33,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":0},"praxis5752":{"categoryTagged":1000,"evidence":{"aligned":"2026-12-09","checked":"Mathematics format confirmed from ETS; Reading and Writing category shares come from public summaries.","reviews":[],"specCompared":null},"file":"courses/praxis5752.json","lessons":34,"listening":0,"media":0,"official":true,"passageSets":9,"questions":1000,"quickChecks":102,"rationales":0,"sources":111,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","The official specification compared line by line, with the date, document and who compared it","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer","A why-not explanation for every wrong choice (0 of 1000 questions done)"]},"topics":28,"topicsCovered":28,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":4},"praxis_plt":{"categoryTagged":1000,"evidence":{"aligned":"2026-12-09","checked":"Format and categories checked against the ETS test page and public summaries; category question counts are approximate.","reviews":[],"specCompared":null},"file":"courses/praxis_plt.json","lessons":34,"listening":0,"media":0,"official":true,"passageSets":0,"questions":1000,"quickChecks":102,"rationales":0,"sources":144,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","The official specification compared line by line, with the date, document and who compared it","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer","A why-not explanation for every wrong choice (0 of 1000 questions done)"]},"topics":21,"topicsCovered":21,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":4},"publishing":{"categoryTagged":72,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/publishing.json","lessons":24,"listening":0,"media":0,"official":false,"passageSets":0,"questions":72,"quickChecks":72,"rationales":0,"sources":103,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"sat":{"categoryTagged":1000,"evidence":{"aligned":"2026-12-09","checked":"Section format and content domains confirmed from College Board materials; Math domain shares are approximate; difficulty levels are McLearn estimates.","reviews":[],"specCompared":null},"file":"courses/sat.json","lessons":34,"listening":0,"media":0,"official":true,"passageSets":0,"questions":1000,"quickChecks":102,"rationales":0,"sources":141,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","The official specification compared line by line, with the date, document and who compared it","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer","Practice questions tagged to every official topic (12 of 14 covered)","A why-not explanation for every wrong choice (0 of 1000 questions done)"]},"topics":14,"topicsCovered":12,"topicsNoLesson":0,"units":7,"workedSolutions":213,"written":0},"workkeys":{"categoryTagged":572,"evidence":{"aligned":"2026-12-09","checked":"Test lengths and certificate levels confirmed from ACT's published pages; skill levels are McLearn's own tagging from ACT's skill descriptions.","reviews":[],"specCompared":null},"file":"courses/workkeys.json","lessons":34,"listening":0,"media":0,"official":true,"passageSets":84,"questions":572,"quickChecks":102,"rationales":0,"sources":100,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","The official specification compared line by line, with the date, document and who compared it","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer","Practice questions tagged to every official topic (10 of 14 covered)","A why-not explanation for every wrong choice (0 of 572 questions done)"]},"topics":14,"topicsCovered":10,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":0}};
+const EVIDENCE_NEXT_MONTHS = 6;
 {
 /* ===================== Setup & data merge ===================== */
 const STORAGE_KEY = 'mclearn_learning_headquarters_v1';
@@ -1641,26 +1643,31 @@ courses.forEach(c => {
   c.lessons.forEach(l => l.min = Math.max(2, Math.round((l.content || '').split(/\s+/).length / 150) + 2)); // reading at a study pace plus reflection
   c.readMin = c.lessons.reduce((n, l) => n + l.min, 0);
 });
-/* Complete courses live in their own JSON file and load when a learner opens them. */
-const FULL = {
-  praxis5358:{file:'courses/praxis5358.json', version:2, lessons:34, questions:1000},
-  praxis5412:{file:'courses/praxis5412.json', version:2, lessons:34, questions:1000},
-  praxis5362:{file:'courses/praxis5362.json', version:2, lessons:34, questions:1000},
-  praxis5355:{file:'courses/praxis5355.json', version:2, lessons:34, questions:1000},
-  act:{file:'courses/act.json', version:2, lessons:34, questions:1243},
-  sat:{file:'courses/sat.json', version:2, lessons:34, questions:1000},
-  entrepreneurship:{file:'courses/entrepreneurship.json', version:2, lessons:24, questions:72},
-  filmmaking:{file:'courses/filmmaking.json', version:2, lessons:24, questions:72},
-  music:{file:'courses/music.json', version:2, lessons:24, questions:72},
-  publishing:{file:'courses/publishing.json', version:2, lessons:24, questions:72},
-  ai:{file:'courses/ai.json', version:2, lessons:24, questions:72},
-  leadership:{file:'courses/leadership.json', version:2, lessons:24, questions:72},
-  for890:{file:'courses/for890.json', version:2, lessons:34, questions:1000},
-  praxis_plt:{file:'courses/praxis_plt.json', version:2, lessons:34, questions:1000},
-  praxis5752:{file:'courses/praxis5752.json', version:2, lessons:34, questions:1000},
-  praxis5205:{file:'courses/praxis5205.json', version:2, lessons:34, questions:1000},
-  workkeys:{file:'courses/workkeys.json', version:1, lessons:34, questions:572}
+/* Complete courses live in their own JSON file and load when a learner opens them.
+   COURSE_VERSIONS is the only hand-kept course data: list each complete course once, in display order. Bump a
+   course's version only when its lessons change in a way that should reset learners' lesson progress (adding bank
+   questions does not need a bump). Every count (lessons, questions, media, rationales, outline coverage) comes from
+   CATALOG, which buildpage.py generates from learn/courses/*.json, so counts can never drift from the course files. */
+const COURSE_VERSIONS = {
+  praxis5358:2,
+  praxis5412:2,
+  praxis5362:2,
+  praxis5355:2,
+  act:2,
+  sat:2,
+  entrepreneurship:2,
+  filmmaking:2,
+  music:2,
+  publishing:2,
+  ai:2,
+  leadership:2,
+  for890:2,
+  praxis_plt:2,
+  praxis5752:2,
+  praxis5205:2,
+  workkeys:1
 };
+const FULL = Object.fromEntries(Object.keys(COURSE_VERSIONS).filter(id => CATALOG[id]).map(id => [id, {file:CATALOG[id].file, version:COURSE_VERSIONS[id], lessons:CATALOG[id].lessons, questions:CATALOG[id].questions}]));
 const loading = {};
 function applyFull(c, d){
   c.units = d.units;
@@ -1893,7 +1900,7 @@ const HQ = `<svg viewBox="0 0 420 260" role="img" aria-label="Drawing of the McL
 function card(c){
   const p = cpct(c), st = prog(c.id).started;
   return `<article class="card"><div>${divTag(c)}<span class="tag">${esc(c.category)}</span></div>
-  <h3>${esc(c.title)}</h3><p>${esc(c.tagline || c.description)}</p>${FULL[c.id] ? '<span class="tag orig">Complete course</span>' : ''}${meter(p)}
+  <h3>${esc(c.title)}</h3><p>${esc(c.tagline || c.description)}</p>${FULL[c.id] ? '<span class="tag orig">Complete course</span>' + statusBadge(c) : ''}${meter(p)}
   <div class="meta"><span>${nLessons(c)} lessons · ${nQuestions(c)} questions</span><span>${p}%</span></div>
   <a class="btn ${st ? '' : 'quiet'}" href="#course-${c.slug}">${isDone(c) ? 'Review course' : st ? 'Continue' : 'View course'}</a></article>`;
 }
@@ -4086,8 +4093,13 @@ function reportAfterRender(){
 /* ===================== Step-by-step solutions =====================
    Questions with a "steps" list (from src<test>/steps*.py) show a worked solution under the explanation. */
 function solveHTML(q){
-  if (!q || !Array.isArray(q.steps) || !q.steps.length) return '';
-  return `<details class="steps-sol"><summary>Show the step-by-step solution</summary><ol>${q.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol></details>`;
+  if (!q) return '';
+  /* q.whyNot = [[wrong choice text, why it is wrong], ...] (from src<tag>/why*.py). Keyed by choice text, so it stays
+     right when choices are shuffled on screen. */
+  const wn = Array.isArray(q.whyNot) ? q.whyNot.filter(x => x && x[1]) : [];
+  const why = wn.length ? `<div class="whynot"><p class="small" style="margin:0 0 4px"><b>Why the other choices are wrong</b></p><ul class="small" lang="en">${wn.map(([ch, w]) => `<li><i>${esc(ch)}</i>: ${esc(w)}</li>`).join('')}</ul></div>` : '';
+  if (!Array.isArray(q.steps) || !q.steps.length) return why;
+  return why + `<details class="steps-sol"><summary>Show the step-by-step solution</summary><ol>${q.steps.map(s => `<li>${esc(s)}</li>`).join('')}</ol></details>`;
 }
 
 /* ===================== Glossary and printable practice pack (offline and paper use) =====================
@@ -4253,7 +4265,7 @@ const ES = {
   'Write what you remember, without looking back.':'Escribe lo que recuerdas, sin volver a mirar.', 'What I remember from this lesson':'Lo que recuerdo de esta lección',
   'Ask the tutor about this lesson':'Preguntar al tutor sobre esta lección', 'Your question about this lesson':'Tu pregunta sobre esta lección', 'Ask':'Preguntar', 'Explain it simply':'Explícalo de forma sencilla',
   'Another example':'Otro ejemplo', 'Quiz me on it':'Hazme preguntas', 'What part is unclear?':'¿Qué parte no está clara?', 'Report a problem with this lesson':'Informar un problema con esta lección',
-  'Report a problem with this question':'Informar un problema con esta pregunta', 'Show the step-by-step solution':'Ver la solución paso a paso',
+  'Report a problem with this question':'Informar un problema con esta pregunta', 'Show the step-by-step solution':'Ver la solución paso a paso', 'Why the other choices are wrong':'Por qué las otras opciones son incorrectas', 'Preview':'Versión preliminar', 'Reviewed':'Revisado', 'Verified Alignment':'Alineación verificada',
   'Answer to see the explanation. These count toward your practice total.':'Responde para ver la explicación. Estas cuentan para tu total de práctica.',
   // Practice and exams
   'Tip: on a keyboard, press A, B, C or D to answer.':'Consejo: con un teclado, presiona A, B, C o D para responder.', 'Read question aloud':'Leer la pregunta en voz alta', 'Stop reading':'Dejar de leer',
@@ -7528,39 +7540,38 @@ if (typeof ES_PATTERNS !== 'undefined') ES_PATTERNS.push(
   [/^Lesson (\d+): (.+)$/, (m, a, b) => `Lección ${a}: ${b}`]
 );
 
-/* ===================== Verification stamp on every course page =====================
-   "Aligned to [official spec, date]. Reviewed by [name]. Next review [date]."
-   Edit VERIFY when a course is re-checked. Rules:
-   - "checked" says honestly how far the alignment was confirmed. Never call a course fully verified until
-     the official document itself was compared line by line.
-   - "reviewer" stays empty until the owner supplies a real reviewer's name and credential. Never invent one.
-   - Every course is re-checked by its "next" date, and within 30 days of any official blueprint change. */
-const VERIFY_DEFAULT_NEXT_MONTHS = 6;
-const VERIFY = {
-  praxis5358:{aligned:'2026-12-09', checked:'Categories and topics checked against public summaries of the Study Companion; the official PDF has not yet been compared line by line.', reviewer:''},
-  praxis5412:{aligned:'2026-12-09', checked:'Categories and topics checked against public summaries of the Study Companion; the official PDF has not yet been compared line by line.', reviewer:''},
-  praxis5362:{aligned:'2026-12-09', checked:'Categories and topics checked against public summaries of the Study Companion; the official PDF has not yet been compared line by line.', reviewer:''},
-  praxis5355:{aligned:'2026-12-09', checked:'Categories and question counts checked against public summaries of the Study Companion; the official PDF has not yet been compared line by line.', reviewer:''},
-  praxis5205:{aligned:'2026-12-09', checked:'Categories checked against public summaries of the Study Companion; the official PDF has not yet been compared line by line.', reviewer:''},
-  praxis_plt:{aligned:'2026-12-09', checked:'Format and categories checked against the ETS test page and public summaries; category question counts are approximate.', reviewer:''},
-  praxis5752:{aligned:'2026-12-09', checked:'Mathematics format confirmed from ETS; Reading and Writing category shares come from public summaries.', reviewer:''},
-  for890:{aligned:'2026-12-09', checked:'Subarea weights and the open-response scoring scale confirmed from the Pearson framework and study guide; objectives 0006 to 0009 are paraphrased from summaries.', reviewer:''},
-  workkeys:{aligned:'2026-12-09', checked:'Test lengths and certificate levels confirmed from ACT\'s published pages; skill levels are McLearn\'s own tagging from ACT\'s skill descriptions.', reviewer:''},
-  act:{aligned:'2026-12-09', checked:'Section lengths and reporting-category ranges confirmed from ACT\'s Enhanced ACT FAQ and design framework.', reviewer:''},
-  sat:{aligned:'2026-12-09', checked:'Section format and content domains confirmed from College Board materials; Math domain shares are approximate; difficulty levels are McLearn estimates.', reviewer:''}
-};
-const ORIGINAL_STAMP = {aligned:'2026-12-09', checked:'Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.', reviewer:''};
+/* ===================== Course status and verification stamp on every course page =====================
+   Status is derived from evidence, never typed by hand. The evidence lives in source/evidence.json; catalog.py turns it
+   into CATALOG[id].status at build time:
+   - Preview: the content exists, but a dated, documented content review (naming the reviewer) is missing.
+   - Reviewed: a dated, documented content review exists.
+   - Verified Alignment (official exam prep only): the official specification was compared line by line, named and
+     qualified subject-matter and assessment reviews are recorded, every official topic maps to lessons and practice,
+     and every bank question explains why each wrong choice is wrong.
+   No reviewer is ever invented: blank reviews keep a course at Preview. Every course is re-checked by its next date,
+   and within 30 days of any official blueprint change. */
 const addMonths = (d, m) => { const x = new Date(d + 'T12:00'); x.setMonth(x.getMonth() + m); return x.toISOString().slice(0, 10); };
+var STATUS_INFO = {
+  'Preview':'Content is complete and checked by McLearn, but no documented outside review has been recorded yet.',
+  'Reviewed':'A dated, documented content review is on record.',
+  'Verified Alignment':'Checked line by line against the official specification, reviewed by named, qualified subject-matter and assessment reviewers, with every official topic covered.'
+};
 function verifyInfo(c){
-  const v = VERIFY[c.id] || (c.division === 'original' ? ORIGINAL_STAMP : null); if (!v) return null;
+  const k = CATALOG[c.id]; if (!k || !k.evidence || !k.status) return null; const v = k.evidence;
   const spec = c.crosswalk && c.crosswalk.source ? c.crosswalk.source : c.division === 'original' ? 'McLearn Media course syllabus and rubric' : (c.publisher ? `${c.publisher} published test outline` : 'Published course outline');
-  return {...v, spec, next:v.next || addMonths(v.aligned, VERIFY_DEFAULT_NEXT_MONTHS), due:new Date() > new Date((v.next || addMonths(v.aligned, VERIFY_DEFAULT_NEXT_MONTHS)) + 'T23:59')};
+  const next = v.next || addMonths(v.aligned, EVIDENCE_NEXT_MONTHS);
+  return {...v, spec, next, due:new Date() > new Date(next + 'T23:59'), status:k.status, stats:k};
 }
+function courseStatus(c){ return (CATALOG[c.id] && CATALOG[c.id].status) || null; }
+function statusBadge(c){ const s = courseStatus(c); return s ? `<span class="tag status-${s.level.split(' ')[0].toLowerCase()}" title="${esc(STATUS_INFO[s.level])}">${esc(s.level)}</span>` : ''; }
 const verifyStamp = c => { const v = verifyInfo(c); if (!v) return '';
+  const rv = (v.reviews || []).filter(r => r && r.by && r.date);
   return `<section class="sec band verify-stamp" aria-label="Verification status"><h2>Verification status</h2>
+    <p><b>Course status:</b> ${statusBadge(c)} ${esc(STATUS_INFO[v.status.level])}</p>
     <p><b>Aligned to:</b> ${esc(v.spec)}, as of ${esc(fmtDate(v.aligned + 'T12:00'))}.</p>
     <p class="small">${esc(v.checked)}</p>
-    <p class="small"><b>Expert review:</b> ${v.reviewer ? esc(v.reviewer) : 'Not yet reviewed by an outside subject-matter expert.'} <b>Next review:</b> ${esc(fmtDate(v.next + 'T12:00'))}${v.due ? ' (due now)' : ''}, or within 30 days of any change to the official outline.</p>
+    <p class="small"><b>Expert review:</b> ${rv.length ? rv.map(r => `${esc(r.by)}${r.credential ? ', ' + esc(r.credential) : ''} (${esc(r.kind || 'content')} review, ${esc(fmtDate(r.date + 'T12:00'))})${r.record ? ` <a href="${esc(r.record)}" target="_blank" rel="noopener">record</a>` : ''}`).join('; ') : 'Not yet reviewed by an outside subject-matter expert.'} <b>Next review:</b> ${esc(fmtDate(v.next + 'T12:00'))}${v.due ? ' (due now)' : ''}, or within 30 days of any change to the official outline.</p>
+    ${v.status.missing.length ? `<details class="small"><summary>What this course still needs for ${v.status.level === 'Preview' ? 'the next level' : 'Verified Alignment'}</summary><ul>${v.status.missing.map(m => `<li>${esc(m)}</li>`).join('')}</ul></details>` : ''}
     <p class="tiny muted">Spot an error? Use Report a problem on any lesson or question. Corrections are made as reports come in.</p></section>`; };
 const _courseVerify = V.course;
 V.course = c => { const html = _courseVerify(c), st = verifyStamp(c); if (!st) return html;

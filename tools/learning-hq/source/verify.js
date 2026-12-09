@@ -1,36 +1,35 @@
-/* ===================== Verification stamp on every course page =====================
-   "Aligned to [official spec, date]. Reviewed by [name]. Next review [date]."
-   Edit VERIFY when a course is re-checked. Rules:
-   - "checked" says honestly how far the alignment was confirmed. Never call a course fully verified until
-     the official document itself was compared line by line.
-   - "reviewer" stays empty until the owner supplies a real reviewer's name and credential. Never invent one.
-   - Every course is re-checked by its "next" date, and within 30 days of any official blueprint change. */
-const VERIFY_DEFAULT_NEXT_MONTHS = 6;
-const VERIFY = {
-  praxis5358:{aligned:'2026-12-09', checked:'Categories and topics checked against public summaries of the Study Companion; the official PDF has not yet been compared line by line.', reviewer:''},
-  praxis5412:{aligned:'2026-12-09', checked:'Categories and topics checked against public summaries of the Study Companion; the official PDF has not yet been compared line by line.', reviewer:''},
-  praxis5362:{aligned:'2026-12-09', checked:'Categories and topics checked against public summaries of the Study Companion; the official PDF has not yet been compared line by line.', reviewer:''},
-  praxis5355:{aligned:'2026-12-09', checked:'Categories and question counts checked against public summaries of the Study Companion; the official PDF has not yet been compared line by line.', reviewer:''},
-  praxis5205:{aligned:'2026-12-09', checked:'Categories checked against public summaries of the Study Companion; the official PDF has not yet been compared line by line.', reviewer:''},
-  praxis_plt:{aligned:'2026-12-09', checked:'Format and categories checked against the ETS test page and public summaries; category question counts are approximate.', reviewer:''},
-  praxis5752:{aligned:'2026-12-09', checked:'Mathematics format confirmed from ETS; Reading and Writing category shares come from public summaries.', reviewer:''},
-  for890:{aligned:'2026-12-09', checked:'Subarea weights and the open-response scoring scale confirmed from the Pearson framework and study guide; objectives 0006 to 0009 are paraphrased from summaries.', reviewer:''},
-  workkeys:{aligned:'2026-12-09', checked:'Test lengths and certificate levels confirmed from ACT\'s published pages; skill levels are McLearn\'s own tagging from ACT\'s skill descriptions.', reviewer:''},
-  act:{aligned:'2026-12-09', checked:'Section lengths and reporting-category ranges confirmed from ACT\'s Enhanced ACT FAQ and design framework.', reviewer:''},
-  sat:{aligned:'2026-12-09', checked:'Section format and content domains confirmed from College Board materials; Math domain shares are approximate; difficulty levels are McLearn estimates.', reviewer:''}
-};
-const ORIGINAL_STAMP = {aligned:'2026-12-09', checked:'Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.', reviewer:''};
+/* ===================== Course status and verification stamp on every course page =====================
+   Status is derived from evidence, never typed by hand. The evidence lives in source/evidence.json; catalog.py turns it
+   into CATALOG[id].status at build time:
+   - Preview: the content exists, but a dated, documented content review (naming the reviewer) is missing.
+   - Reviewed: a dated, documented content review exists.
+   - Verified Alignment (official exam prep only): the official specification was compared line by line, named and
+     qualified subject-matter and assessment reviews are recorded, every official topic maps to lessons and practice,
+     and every bank question explains why each wrong choice is wrong.
+   No reviewer is ever invented: blank reviews keep a course at Preview. Every course is re-checked by its next date,
+   and within 30 days of any official blueprint change. */
 const addMonths = (d, m) => { const x = new Date(d + 'T12:00'); x.setMonth(x.getMonth() + m); return x.toISOString().slice(0, 10); };
+var STATUS_INFO = {
+  'Preview':'Content is complete and checked by McLearn, but no documented outside review has been recorded yet.',
+  'Reviewed':'A dated, documented content review is on record.',
+  'Verified Alignment':'Checked line by line against the official specification, reviewed by named, qualified subject-matter and assessment reviewers, with every official topic covered.'
+};
 function verifyInfo(c){
-  const v = VERIFY[c.id] || (c.division === 'original' ? ORIGINAL_STAMP : null); if (!v) return null;
+  const k = CATALOG[c.id]; if (!k || !k.evidence || !k.status) return null; const v = k.evidence;
   const spec = c.crosswalk && c.crosswalk.source ? c.crosswalk.source : c.division === 'original' ? 'McLearn Media course syllabus and rubric' : (c.publisher ? `${c.publisher} published test outline` : 'Published course outline');
-  return {...v, spec, next:v.next || addMonths(v.aligned, VERIFY_DEFAULT_NEXT_MONTHS), due:new Date() > new Date((v.next || addMonths(v.aligned, VERIFY_DEFAULT_NEXT_MONTHS)) + 'T23:59')};
+  const next = v.next || addMonths(v.aligned, EVIDENCE_NEXT_MONTHS);
+  return {...v, spec, next, due:new Date() > new Date(next + 'T23:59'), status:k.status, stats:k};
 }
+function courseStatus(c){ return (CATALOG[c.id] && CATALOG[c.id].status) || null; }
+function statusBadge(c){ const s = courseStatus(c); return s ? `<span class="tag status-${s.level.split(' ')[0].toLowerCase()}" title="${esc(STATUS_INFO[s.level])}">${esc(s.level)}</span>` : ''; }
 const verifyStamp = c => { const v = verifyInfo(c); if (!v) return '';
+  const rv = (v.reviews || []).filter(r => r && r.by && r.date);
   return `<section class="sec band verify-stamp" aria-label="Verification status"><h2>Verification status</h2>
+    <p><b>Course status:</b> ${statusBadge(c)} ${esc(STATUS_INFO[v.status.level])}</p>
     <p><b>Aligned to:</b> ${esc(v.spec)}, as of ${esc(fmtDate(v.aligned + 'T12:00'))}.</p>
     <p class="small">${esc(v.checked)}</p>
-    <p class="small"><b>Expert review:</b> ${v.reviewer ? esc(v.reviewer) : 'Not yet reviewed by an outside subject-matter expert.'} <b>Next review:</b> ${esc(fmtDate(v.next + 'T12:00'))}${v.due ? ' (due now)' : ''}, or within 30 days of any change to the official outline.</p>
+    <p class="small"><b>Expert review:</b> ${rv.length ? rv.map(r => `${esc(r.by)}${r.credential ? ', ' + esc(r.credential) : ''} (${esc(r.kind || 'content')} review, ${esc(fmtDate(r.date + 'T12:00'))})${r.record ? ` <a href="${esc(r.record)}" target="_blank" rel="noopener">record</a>` : ''}`).join('; ') : 'Not yet reviewed by an outside subject-matter expert.'} <b>Next review:</b> ${esc(fmtDate(v.next + 'T12:00'))}${v.due ? ' (due now)' : ''}, or within 30 days of any change to the official outline.</p>
+    ${v.status.missing.length ? `<details class="small"><summary>What this course still needs for ${v.status.level === 'Preview' ? 'the next level' : 'Verified Alignment'}</summary><ul>${v.status.missing.map(m => `<li>${esc(m)}</li>`).join('')}</ul></details>` : ''}
     <p class="tiny muted">Spot an error? Use Report a problem on any lesson or question. Corrections are made as reports come in.</p></section>`; };
 const _courseVerify = V.course;
 V.course = c => { const html = _courseVerify(c), st = verifyStamp(c); if (!st) return html;

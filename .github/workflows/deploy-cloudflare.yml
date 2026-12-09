@@ -32,6 +32,8 @@ jobs:
             test -s "public/$f" || { echo "::error::missing $f"; exit 1; }
           done
           grep -q "34 games" public/arena/index.html || { echo "::error::Arena build is not the 34-game version"; exit 1; }
+          # Internal folders (tools/, plan/, drafts/, functions/ source, CI, notes, secrets) must never be public.
+          python3 -I tools/learning-hq/tests/check_public.py public || { echo "::error::Internal files would be published. Fix .assetsignore."; exit 1; }
           echo "Ready: $(find public -type f | wc -l) files, $(du -sh public | cut -f1)"
       - name: Create the Pages project if it does not exist yet
         if: ${{ env.HAS_TOKEN == 'true' }}

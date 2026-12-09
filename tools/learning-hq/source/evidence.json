@@ -1,0 +1,86 @@
+{
+ "_howTo": [
+  "Evidence behind each course's status. The app shows Preview, Reviewed or Verified Alignment from this file alone; nobody types a status by hand.",
+  "aligned: the date McLearn last checked the course against its outline. checked: an honest sentence on how far that check went.",
+  "specCompared: fill in only after the official document itself was compared line by line: {\"date\": \"YYYY-MM-DD\", \"document\": \"name and edition of the official document\", \"by\": \"who compared it\"}.",
+  "reviews: one entry per real, documented review: {\"kind\": \"content\" | \"subject\" | \"assessment\", \"date\": \"YYYY-MM-DD\", \"by\": \"reviewer's full name\", \"credential\": \"license, degree or role\", \"scope\": \"what they reviewed\", \"record\": \"optional https link to the signed review record\"}.",
+  "content = a dated, documented content review (makes a course Reviewed). subject = a qualified subject-matter expert. assessment = a qualified assessment reviewer who checked the question bank.",
+  "Verified Alignment needs ALL of: specCompared, a subject review and an assessment review that both name the reviewer and credential, a crosswalk where every official topic has a lesson and practice items, and a why-not rationale on every bank question.",
+  "Never enter a reviewer who has not actually reviewed the course. Leave reviews empty until a real review is done."
+ ],
+ "defaultNextMonths": 6,
+ "original": {
+  "aligned": "2026-12-09",
+  "checked": "Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.",
+  "specCompared": null,
+  "reviews": []
+ },
+ "courses": {
+  "praxis5358": {
+   "aligned": "2026-12-09",
+   "checked": "Categories and topics checked against public summaries of the Study Companion; the official PDF has not yet been compared line by line.",
+   "specCompared": null,
+   "reviews": []
+  },
+  "praxis5412": {
+   "aligned": "2026-12-09",
+   "checked": "Categories and topics checked against public summaries of the Study Companion; the official PDF has not yet been compared line by line.",
+   "specCompared": null,
+   "reviews": []
+  },
+  "praxis5362": {
+   "aligned": "2026-12-09",
+   "checked": "Categories and topics checked against public summaries of the Study Companion; the official PDF has not yet been compared line by line.",
+   "specCompared": null,
+   "reviews": []
+  },
+  "praxis5355": {
+   "aligned": "2026-12-09",
+   "checked": "Categories and question counts checked against public summaries of the Study Companion; the official PDF has not yet been compared line by line.",
+   "specCompared": null,
+   "reviews": []
+  },
+  "praxis5205": {
+   "aligned": "2026-12-09",
+   "checked": "Categories checked against public summaries of the Study Companion; the official PDF has not yet been compared line by line.",
+   "specCompared": null,
+   "reviews": []
+  },
+  "praxis_plt": {
+   "aligned": "2026-12-09",
+   "checked": "Format and categories checked against the ETS test page and public summaries; category question counts are approximate.",
+   "specCompared": null,
+   "reviews": []
+  },
+  "praxis5752": {
+   "aligned": "2026-12-09",
+   "checked": "Mathematics format confirmed from ETS; Reading and Writing category shares come from public summaries.",
+   "specCompared": null,
+   "reviews": []
+  },
+  "for890": {
+   "aligned": "2026-12-09",
+   "checked": "Subarea weights and the open-response scoring scale confirmed from the Pearson framework and study guide; objectives 0006 to 0009 are paraphrased from summaries.",
+   "specCompared": null,
+   "reviews": []
+  },
+  "workkeys": {
+   "aligned": "2026-12-09",
+   "checked": "Test lengths and certificate levels confirmed from ACT's published pages; skill levels are McLearn's own tagging from ACT's skill descriptions.",
+   "specCompared": null,
+   "reviews": []
+  },
+  "act": {
+   "aligned": "2026-12-09",
+   "checked": "Section lengths and reporting-category ranges confirmed from ACT's Enhanced ACT FAQ and design framework.",
+   "specCompared": null,
+   "reviews": []
+  },
+  "sat": {
+   "aligned": "2026-12-09",
+   "checked": "Section format and content domains confirmed from College Board materials; Math domain shares are approximate; difficulty levels are McLearn estimates.",
+   "specCompared": null,
+   "reviews": []
+  }
+ }
+}

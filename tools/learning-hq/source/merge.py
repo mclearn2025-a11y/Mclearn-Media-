@@ -103,6 +103,37 @@ def build(tag):
         assert not missing, 'steps file names unknown questions: ' + '; '.join(sorted(missing))[:500]
         print('  worked solutions:', len(used))
 
+    # Optional why*.py hold WHY = {exact question text: {wrong choice text: why it is wrong}}: a distractor
+    # rationale for every wrong choice, shown after the explanation as q['whyNot'] = [[choice, why], ...]. Keyed by
+    # text, so bank positions and answer shuffling never matter. Merge fails on an unknown question, a choice that
+    # is not a wrong choice of that question, or a question that leaves any wrong choice unexplained.
+    why_map = {}
+    for path in sorted(glob.glob(os.path.join(folder, 'why*.py'))):
+        w = load(folder, os.path.basename(path)[:-3]).WHY
+        dup = set(w) & set(why_map)
+        assert not dup, 'question explained in two why files: ' + '; '.join(sorted(dup))[:300]
+        why_map.update(w)
+    if why_map:
+        by_q = {}
+        for item in bank:
+            by_q.setdefault(item['q'], []).append(item)
+        bad = []
+        for stem, reasons in why_map.items():
+            items = by_q.get(stem)
+            if not items:
+                bad.append('unknown question: ' + stem[:80]); continue
+            if len(items) > 1:
+                bad.append('question text is used more than once, so it cannot be matched: ' + stem[:80]); continue
+            item = items[0]
+            wrong = [c for k, c in enumerate(item['choices']) if k != item['answer']]
+            extra = [c for c in reasons if c not in wrong]
+            missing = [c for c in wrong if not str(reasons.get(c, '')).strip()]
+            if extra: bad.append('not a wrong choice of "%s": %s' % (stem[:60], extra))
+            if missing: bad.append('wrong choice left unexplained in "%s": %s' % (stem[:60], missing))
+            item['whyNot'] = [[c, reasons[c].strip()] for c in item['choices'] if c in reasons]
+        assert not bad, 'why files: ' + ' | '.join(bad)[:1500]
+        print('  distractor rationales: %d of %d bank questions' % (len(why_map), len(bank)))
+
     # Optional difficulty.py with level(position, item) -> 1, 2 or 3 tags items for adaptive exams.
     if os.path.exists(os.path.join(folder, 'difficulty.py')):
         lv = load(folder, 'difficulty').level

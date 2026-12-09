@@ -37,6 +37,8 @@ jobs:
         run: node tools/learning-hq/tests/tutor-safety.mjs
       - name: Build checks (page matches sources, offline files, course counts)
         run: python3 -I tools/learning-hq/tests/check_build.py
+      - name: Deploy guard (internal folders never reach the public site)
+        run: python3 -I tools/learning-hq/tests/check_public.py --stage
       - name: App script syntax
         run: node --check /tmp/learnhq-app.js
   links:

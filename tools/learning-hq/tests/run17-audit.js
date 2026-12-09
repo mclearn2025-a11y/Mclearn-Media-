@@ -40,8 +40,8 @@ const fs = require('fs');
   await p.evaluate(() => { const s = JSON.parse(localStorage.getItem('mclearn_learning_headquarters_v1')); s.questionAttempts = 3; s.correctAnswers = 2; localStorage.setItem('mclearn_learning_headquarters_v1', JSON.stringify(s)); });
   await p.goto(U + '#home'); await p.reload(); await p.waitForTimeout(900); await noTour();
   const avail = await p.$eval('.stats .stat small', e => e.textContent);
-  const FULLSRC = fs.readFileSync(__dirname + '/../source/app.js', 'utf8').match(/const FULL = \{([\s\S]*?)\n\};/)[1];
-  const expect = [...FULLSRC.matchAll(/lessons:(\d+)/g)].reduce((n, m) => n + +m[1], 0);
+  const CDIR = __dirname + '/../../../learn/courses/';
+  const expect = fs.readdirSync(CDIR).filter(f => f.endsWith('.json') && !f.endsWith('.es.json')).reduce((n, f) => n + JSON.parse(fs.readFileSync(CDIR + f, 'utf8')).units.reduce((k, u) => k + u.lessons.length, 0), 0);
   ok('lessons available = sum of full courses', avail.includes(String(expect)) && expect > 400, { avail, expect });
 
   // Test length: labeled honestly
@@ -51,6 +51,7 @@ const fs = require('fs');
   ok('half-length labeled as shorter', /Half-length practice \(60 questions, shorter than the real test/.test(t), t.match(/Half-length[^\n]*/));
   ok('no 60-question "full-length" anywhere', !/full-length[^.]{0,40}60 questions|60-question practice test/i.test(t));
   ok('verification stamp shows spec, date and next review', /Verification status/.test(t) && /Aligned to: ETS Praxis Gifted Education \(5358\) Study Companion/.test(t) && /Next review:/.test(t) && /Not yet reviewed by an outside subject-matter expert/.test(t));
+  ok('course status is Preview while no review is recorded', /Course status: Preview/.test(t) && !/Verified Alignment\s*Checked line by line/.test(t) && /still needs for the next level/.test(t));
   await p.goto(U + '#course-filmmaking'); await p.waitForTimeout(2000); await noTour();
   ok('original course stamp says it has its own syllabus', /Original McLearn Media course, written to its own published syllabus/.test(await txt()));
 

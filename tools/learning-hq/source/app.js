@@ -44,26 +44,31 @@ courses.forEach(c => {
   c.lessons.forEach(l => l.min = Math.max(2, Math.round((l.content || '').split(/\s+/).length / 150) + 2)); // reading at a study pace plus reflection
   c.readMin = c.lessons.reduce((n, l) => n + l.min, 0);
 });
-/* Complete courses live in their own JSON file and load when a learner opens them. */
-const FULL = {
-  praxis5358:{file:'courses/praxis5358.json', version:2, lessons:34, questions:1000},
-  praxis5412:{file:'courses/praxis5412.json', version:2, lessons:34, questions:1000},
-  praxis5362:{file:'courses/praxis5362.json', version:2, lessons:34, questions:1000},
-  praxis5355:{file:'courses/praxis5355.json', version:2, lessons:34, questions:1000},
-  act:{file:'courses/act.json', version:2, lessons:34, questions:1243},
-  sat:{file:'courses/sat.json', version:2, lessons:34, questions:1000},
-  entrepreneurship:{file:'courses/entrepreneurship.json', version:2, lessons:24, questions:72},
-  filmmaking:{file:'courses/filmmaking.json', version:2, lessons:24, questions:72},
-  music:{file:'courses/music.json', version:2, lessons:24, questions:72},
-  publishing:{file:'courses/publishing.json', version:2, lessons:24, questions:72},
-  ai:{file:'courses/ai.json', version:2, lessons:24, questions:72},
-  leadership:{file:'courses/leadership.json', version:2, lessons:24, questions:72},
-  for890:{file:'courses/for890.json', version:2, lessons:34, questions:1000},
-  praxis_plt:{file:'courses/praxis_plt.json', version:2, lessons:34, questions:1000},
-  praxis5752:{file:'courses/praxis5752.json', version:2, lessons:34, questions:1000},
-  praxis5205:{file:'courses/praxis5205.json', version:2, lessons:34, questions:1000},
-  workkeys:{file:'courses/workkeys.json', version:1, lessons:34, questions:572}
+/* Complete courses live in their own JSON file and load when a learner opens them.
+   COURSE_VERSIONS is the only hand-kept course data: list each complete course once, in display order. Bump a
+   course's version only when its lessons change in a way that should reset learners' lesson progress (adding bank
+   questions does not need a bump). Every count (lessons, questions, media, rationales, outline coverage) comes from
+   CATALOG, which buildpage.py generates from learn/courses/*.json, so counts can never drift from the course files. */
+const COURSE_VERSIONS = {
+  praxis5358:2,
+  praxis5412:2,
+  praxis5362:2,
+  praxis5355:2,
+  act:2,
+  sat:2,
+  entrepreneurship:2,
+  filmmaking:2,
+  music:2,
+  publishing:2,
+  ai:2,
+  leadership:2,
+  for890:2,
+  praxis_plt:2,
+  praxis5752:2,
+  praxis5205:2,
+  workkeys:1
 };
+const FULL = Object.fromEntries(Object.keys(COURSE_VERSIONS).filter(id => CATALOG[id]).map(id => [id, {file:CATALOG[id].file, version:COURSE_VERSIONS[id], lessons:CATALOG[id].lessons, questions:CATALOG[id].questions}]));
 const loading = {};
 function applyFull(c, d){
   c.units = d.units;
@@ -296,7 +301,7 @@ const HQ = `<svg viewBox="0 0 420 260" role="img" aria-label="Drawing of the McL
 function card(c){
   const p = cpct(c), st = prog(c.id).started;
   return `<article class="card"><div>${divTag(c)}<span class="tag">${esc(c.category)}</span></div>
-  <h3>${esc(c.title)}</h3><p>${esc(c.tagline || c.description)}</p>${FULL[c.id] ? '<span class="tag orig">Complete course</span>' : ''}${meter(p)}
+  <h3>${esc(c.title)}</h3><p>${esc(c.tagline || c.description)}</p>${FULL[c.id] ? '<span class="tag orig">Complete course</span>' + statusBadge(c) : ''}${meter(p)}
   <div class="meta"><span>${nLessons(c)} lessons · ${nQuestions(c)} questions</span><span>${p}%</span></div>
   <a class="btn ${st ? '' : 'quiet'}" href="#course-${c.slug}">${isDone(c) ? 'Review course' : st ? 'Continue' : 'View course'}</a></article>`;
 }

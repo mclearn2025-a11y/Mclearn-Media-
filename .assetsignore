@@ -11,3 +11,7 @@ tools
 README.md
 *.md
 functions
+plan
+drafts
+.env*
+.dev.vars

@@ -35,11 +35,11 @@ Exam programs are independent study materials. They are not affiliated with or e
 
 1. **Edit a lesson or question.** Open the course's file in `source/src<test>/`, change the text, and keep the same structure.
 2. **Rebuild that course.** From `source/`, run `python3 -I merge.py 5412` (use the test number). This writes `learn/courses/<id>.json`.
-3. **Add a brand-new course.** Copy a `src<test>` folder as a template. Then add one line for it to the `FULL` list in `source/app.js`. For an exam course, also add its format to `EXAMS` in `source/exam.js`. Bank question categories must match the names used there.
+3. **Add a brand-new course.** Copy a `src<test>` folder as a template. Then add one line for it to `COURSE_VERSIONS` in `source/app.js` (just the id and version 1). Lesson, question and other counts are generated from the course file when the page is built, so you never type them. For an exam course, also add its format to `EXAMS` in `source/exam.js`. Bank question categories must match the names used there.
 4. **Rebuild the page.** From `source/`, run `python3 -I buildpage.py ../../../learn/index.html`. This writes the page and its script, `learn/app-<hash>.js` (the name changes with every change so browsers never mix old and new), removes the old script and points `learn/sw.js` at the new one.
 5. **Release.** Change the `VERSION` text in `learn/sw.js` so returning learners get the update, then push to `main`. Course files are not listed in `CORE`: each one is saved for offline use the first time a learner opens it (Settings also has Save every course for offline use), and saved courses carry over to each new version.
 
-Changing a course's `version` number in the `FULL` list resets learners' saved progress for that course only. Do this only for a major rewrite.
+Changing a course's number in `COURSE_VERSIONS` resets learners' saved progress for that course only. Do this only for a major rewrite.
 
 Long term, the Instructor Studio (Phase 3) will provide a screen for all of this.
 
@@ -56,10 +56,25 @@ Accounts, sync, groups, classes, certificates and portfolios are served by Cloud
 `.github/workflows/learning-hq-checks.yml` runs on every push (free on GitHub Actions). Open the **Actions** tab to see results.
 
 - **Content** (`tests/check_content.py`): every question has a valid answer key, distinct choices, an explanation and an exam category; no question appears twice with different answers. A red check means fix it before learners see it. Items that only deserve a human look (for example, an explanation that quotes a different choice) are listed in the job summary and never fail.
-- **Build** (`tests/check_build.py`): `learn/index.html` matches the sources, the app script has no syntax errors, offline files and icons exist, and question counts in `FULL` match the course files.
+- **Build** (`tests/check_build.py`): `learn/index.html` matches the sources, the app script has no syntax errors, offline files and icons exist, `COURSE_VERSIONS` names exactly the course files, and the generated catalog (counts and course status) inside the app matches the course files and `source/evidence.json`.
+- **Deploy guard** (`tests/check_public.py`): stages the site with `.assetsignore` and fails if `tools/`, `plan/`, `drafts/`, function source, CI files, notes or secrets would be published. The deploy workflow runs the same check before every deploy.
 - **Links** (`tests/list_links.py` + lychee): every external link in the courses and the app, also weekly on Mondays. Report only; sites that block robots are skipped.
 
 Run them yourself from the repository root: `python3 -I tools/learning-hq/tests/check_content.py --warnings` and `python3 -I tools/learning-hq/tests/check_build.py`.
+
+## Course status (`source/evidence.json`, `source/catalog.py`, `source/verify.js`)
+
+Every course page shows one status, worked out from evidence when the page is built. Nobody types a status.
+
+- **Preview:** the content exists, but no dated, documented content review that names the reviewer is on record.
+- **Reviewed:** a dated, documented content review is recorded in `evidence.json`.
+- **Verified Alignment** (official exam prep only): the official specification was compared line by line (`specCompared`), a subject-matter review and an assessment review are recorded with the reviewer's name and credential, every official topic maps to lessons and practice questions, and every bank question explains why each wrong choice is wrong.
+
+To record a real review, add it to the course's `reviews` list in `source/evidence.json` (instructions at the top of that file), rebuild the page and push. `check_content.py` rejects undated, future-dated or placeholder reviews and subject or assessment reviews without a credential. Never record a review that did not happen.
+
+## Why-not rationales (`src<test>/why*.py`)
+
+`WHY = {exact question text: {wrong choice text: why it is wrong}}`. `merge.py` attaches them as `whyNot` and fails on an unknown question, a choice that is not a wrong choice, or a question that leaves any wrong choice unexplained. Learners see "Why the other choices are wrong" after the explanation, in practice, review and exam review. Coverage per course is in `ITEM-QUALITY.md` (`tests/item_report.py --write`) and on each course's status panel.
 
 ## Worked math solutions, glossary, printing and reports (`source/quality.js`)
 
@@ -91,7 +106,7 @@ Original courses can be read fully in Spanish. Translations live in `source/src<
 
 - Units 1-7 (`unit1.py` to `unit7.py`) use the small helper in `lesson.py`: `L(title, objective, content, example, terms, apply, quiz, deeper, practice, sources)`.
 - Banks: `bank1.py` Applied Math (generated, every key computed), `bank2.py` Graphic Literacy (generated chart and table sets), `bank3.py` Workplace Documents, `bank4.py` Workplace Observation trainer, `bank5.py` Applied Technology trainer. Each bank has `LEVELS = {question: 3..7}`; `difficulty.py` copies the tag into each question (`d`), and the timed exam uses it for the per-level results and the certificate estimate (`EXAMS.workkeys.levels` in `exam.js`).
-- To add questions later, add a new bank file (bank6.py ...) with `LEVELS`, append the new total to `bankSegments` in `meta.py`, and update `questions` for `workkeys` in FULL (app.js). Never reorder published items.
+- To add questions later, add a new bank file (bank6.py ...) with `LEVELS`, append the new total to `bankSegments` in `meta.py`, and rebuild the page (counts update themselves). Never reorder published items.
 - Charts in any passage or lesson: a block that starts with `%chart bar`, `%chart line` or `%chart pie`, then `title: ...`, optional `y: axis label`, optional `series: A, B`, then rows like `Mon: 40, 35`. Drawn by `source/charts.js`, with a hidden data table for screen readers.
 - Test: `tests/run13-workkeys.js` (serve `learn/` on :8765).
 

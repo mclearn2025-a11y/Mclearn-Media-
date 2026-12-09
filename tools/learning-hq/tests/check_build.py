@@ -5,7 +5,8 @@ Fails when:
   - learn/index.html is not what the sources in tools/learning-hq/source build (someone edited the
     built page by hand, or forgot to run buildpage.py after changing a source file)
   - a file listed in learn/sw.js CORE, or an icon in learn/manifest.json, is missing
-  - a course listed in FULL (source/app.js) has no course file in learn/courses/
+  - COURSE_VERSIONS (source/app.js) and the course files in learn/courses/ disagree, or the CATALOG of counts and
+    course status built into the app no longer matches the course files and source/evidence.json
 Writes the app script (learn/app-<hash>.js) to /tmp/learnhq-app.js so the workflow can syntax-check it with node --check.
 """
 import json, os, re, subprocess, sys, tempfile
@@ -38,15 +39,35 @@ for path in re.findall(r'"\./([^"]+)"', sw):
 for icon in json.load(open(os.path.join(LEARN, 'manifest.json'), encoding='utf-8')).get('icons', []):
     if not os.path.exists(os.path.join(LEARN, icon['src'])): errors.append(f'manifest.json lists {icon["src"]}, which does not exist')
 
+# Catalog counts are generated from the course files (source/catalog.py), so they cannot drift. Check that the
+# hand-kept COURSE_VERSIONS list in app.js names exactly the complete courses that have a course file, and that the
+# CATALOG inside the published app script matches what the course files and evidence.json produce today.
+import importlib.util
+spec = importlib.util.spec_from_file_location('catalog', os.path.join(SRC, 'catalog.py'))
+catalog = importlib.util.module_from_spec(spec); spec.loader.exec_module(catalog)
+cat = catalog.build(LEARN, catalog.load_evidence(SRC))
 app = open(os.path.join(SRC, 'app.js'), encoding='utf-8').read()
-full = re.search(r'const FULL = \{(.*?)\n\};', app, re.S)
-for cid, body in re.findall(r"^\s*(\w+):\{([^}]*)\}", full.group(1) if full else '', re.M):
-    f = os.path.join(LEARN, 'courses', cid + '.json')
-    if not os.path.exists(f): errors.append(f'FULL lists course {cid}, but learn/courses/{cid}.json is missing'); continue
-    d, n = json.load(open(f, encoding='utf-8')), re.search(r'questions:(\d+)', body)
-    if n and int(n.group(1)) != len(d.get('questions', [])): errors.append(f'FULL says {cid} has {n.group(1)} questions, but its course file has {len(d.get("questions", []))}. Update FULL in app.js.')
-    nl, real = re.search(r'lessons:(\d+)', body), sum(len(u.get('lessons', [])) for u in d.get('units', []))
-    if nl and int(nl.group(1)) != real: errors.append(f'FULL says {cid} has {nl.group(1)} lessons, but its course file has {real}. Every count on the home page, catalog and course page comes from FULL, so fix it in app.js.')
+cv = re.search(r'const COURSE_VERSIONS = \{(.*?)\n\};', app, re.S)
+if not cv: errors.append('app.js has no COURSE_VERSIONS list')
+else:
+    listed = re.findall(r'^\s*(\w+):\d+', cv.group(1), re.M)
+    for cid in listed:
+        if cid not in cat: errors.append(f'COURSE_VERSIONS lists course {cid}, but learn/courses/{cid}.json is missing')
+    for cid in cat:
+        if cid not in listed: errors.append(f'learn/courses/{cid}.json exists but {cid} is not in COURSE_VERSIONS in app.js, so learners cannot open it')
+if src and os.path.exists(os.path.join(LEARN, src.group(1))):
+    m = re.search(r'^const CATALOG = (\{.*?\});$', open(os.path.join(LEARN, src.group(1)), encoding='utf-8').read(), re.M)
+    if not m: errors.append('the app script has no generated CATALOG. ' + REBUILD)
+    else:
+        live_cat = json.loads(m.group(1))
+        for cid in sorted(set(cat) | set(live_cat)):
+            a, b = live_cat.get(cid), cat.get(cid)
+            if a != b:
+                diff = [k for k in sorted(set(a or {}) | set(b or {})) if (a or {}).get(k) != (b or {}).get(k)]
+                errors.append(f'published catalog for {cid} disagrees with its course file or evidence ({", ".join(diff)}). ' + REBUILD)
+missing_ev = [cid for cid, s in cat.items() if s.get('official') and not s.get('evidence')]
+for cid in missing_ev: errors.append(f'{cid} is official exam prep but has no entry in source/evidence.json')
+print('Course status: ' + ', '.join(f'{cid} {s["status"]["level"]}' for cid, s in cat.items()))
 
 for e in errors: print('ERROR', e)
 print(f'Build checks: {len(errors)} errors.')

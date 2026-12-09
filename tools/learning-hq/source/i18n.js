@@ -104,7 +104,7 @@ const ES = {
   'Write what you remember, without looking back.':'Escribe lo que recuerdas, sin volver a mirar.', 'What I remember from this lesson':'Lo que recuerdo de esta lección',
   'Ask the tutor about this lesson':'Preguntar al tutor sobre esta lección', 'Your question about this lesson':'Tu pregunta sobre esta lección', 'Ask':'Preguntar', 'Explain it simply':'Explícalo de forma sencilla',
   'Another example':'Otro ejemplo', 'Quiz me on it':'Hazme preguntas', 'What part is unclear?':'¿Qué parte no está clara?', 'Report a problem with this lesson':'Informar un problema con esta lección',
-  'Report a problem with this question':'Informar un problema con esta pregunta', 'Show the step-by-step solution':'Ver la solución paso a paso',
+  'Report a problem with this question':'Informar un problema con esta pregunta', 'Show the step-by-step solution':'Ver la solución paso a paso', 'Why the other choices are wrong':'Por qué las otras opciones son incorrectas', 'Preview':'Versión preliminar', 'Reviewed':'Revisado', 'Verified Alignment':'Alineación verificada',
   'Answer to see the explanation. These count toward your practice total.':'Responde para ver la explicación. Estas cuentan para tu total de práctica.',
   // Practice and exams
   'Tip: on a keyboard, press A, B, C or D to answer.':'Consejo: con un teclado, presiona A, B, C o D para responder.', 'Read question aloud':'Leer la pregunta en voz alta', 'Stop reading':'Dejar de leer',
