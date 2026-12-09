@@ -15,8 +15,8 @@ const EXAMS = {
       ['Strategic Leadership', 20, ['Strategic leadership']],
       ['Instructional Leadership', 27, ['Instructional leadership']],
       ['Climate and Cultural Leadership', 22, ['Climate and cultural leadership']],
-      ['Ethical Leadership', 19, ['Ethical leadership', 'Law, policy and governance']],
-      ['Organizational Leadership', 16, ['Organizational leadership', 'Law, policy and governance']],
+      ['Ethical Leadership', 19, ['Ethical leadership']],
+      ['Organizational Leadership', 16, ['Organizational leadership']],
       ['Community Engagement Leadership', 16, ['Community engagement']]]}]},
   praxis5362:{name:'Praxis English to Speakers of Other Languages (5362)', scale:'Scaled score from 100 to 200', pass:'Each state sets its own passing score, commonly reported between 149 and 155. Check your state.',
     sections:[{name:'ESOL', count:120, minutes:120, cats:[
@@ -29,7 +29,7 @@ const EXAMS = {
   praxis5355:{name:'Praxis Special Education: Foundational Knowledge (5355)', scale:'Scaled score from 100 to 200', pass:'ETS recommended a passing score of 145, and states set their own. Check your state.',
     sections:[{name:'Special Education Foundations', count:120, minutes:120, cats:[
       ['Human Development and Individual Learning Differences', 32, ['Human Development and Individual Learning Differences']],
-      ['Planning, Instruction and Learning Environments', 38, ['Planning, Instruction and Learning Environments']],
+      ['Effective Planning and Instruction and Productive Learning Environments', 38, ['Planning, Instruction and Learning Environments']],
       ['Assessment', 27, ['Assessment']],
       ['Professional Learning, Practice and Collaboration', 23, ['Professional Learning, Practice and Collaboration']]]}]},
   praxis_plt:{name:'Praxis Principles of Learning and Teaching (5621, 5622, 5623, 5624)', scale:'Scaled score from 100 to 200', pass:'Each state sets its own passing score, and it differs by grade band. Look up yours on the ETS score requirements page.',
@@ -101,8 +101,8 @@ const EXAMS = {
       ['ACT WorkKeys online practice test scoring key (PDF)', 'https://www.act.org/content/dam/act/unsecured/documents/WorkKeys-Online-Practice-Test-Scoring-Key.pdf', 'Goes with ACT\'s free online practice tests. Ask your test site or workforce center how to open them.']],
     note:'Real WorkKeys tests are taken one at a time, 55 minutes each in English (70 minutes for the Spanish versions), usually online, with a calculator and formula sheet allowed on Applied Math. You can take them on different days. This practice runs all three back to back; take a break between sections if you like.'},
   act:{name:'ACT (enhanced format)', scale:'Composite score from 1 to 36', pass:'There is no pass mark. Colleges publish the score ranges they look for.', noPass:true,
-    sections:[{name:'English', count:50, minutes:35, match:['English']}, {name:'Math', count:45, minutes:50, match:['Math']}, {name:'Reading', count:36, minutes:40, match:['Reading']}, {name:'Science (optional)', count:40, minutes:40, match:['Science'], optional:true}],
-    note:'The composite uses English, Math and Reading. Science is optional on the enhanced ACT.'},
+    sections:[{name:'English', count:50, minutes:35, match:['English']}, {name:'Math', count:45, minutes:50, match:['Math'], rcs:[['Math: Number and Quantity', 5], ['Math: Algebra', 8], ['Math: Functions', 8], ['Math: Geometry', 8], ['Math: Statistics and Probability', 7], ['Math: Integrating Essential Skills', 9]]}, {name:'Reading', count:36, minutes:40, match:['Reading']}, {name:'Science (optional)', count:40, minutes:40, match:['Science'], optional:true}],
+    note:'The composite uses English, Math and Reading. Science is optional on the enhanced ACT. English comes as whole passages, like the real test, and Math is drawn in ACT\'s published proportions: about 80% Preparing for Higher Math and 20% Integrating Essential Skills.'},
   sat:{name:'Digital SAT', scale:'Total score from 400 to 1600', pass:'There is no pass mark. Colleges publish the score ranges they look for.', noPass:true,
     sections:[{name:'Reading and Writing, module 1', count:27, minutes:32, match:['Reading and Writing']}, {name:'Reading and Writing, module 2', count:27, minutes:32, match:['Reading and Writing']},
       {name:'Math, module 1', count:22, minutes:35, match:['Math']}, {name:'Math, module 2', count:22, minutes:35, match:['Math']}],
@@ -130,7 +130,9 @@ function buildExam(c, half){
     if (s.optional && half) continue;
     const want = Math.round(s.count * f), from = list.length;
     let got;
-    if (s.cats) { const tot = s.cats.reduce((a, x) => a + x[1], 0); got = s.cats.flatMap(([label, k, names]) => take(q => inCat(q, names), Math.max(1, Math.round(k * want / tot)), label)); got = keepSets(shuffle(got).slice(0, want), c); }
+    if (s.rcs) { const tot = s.rcs.reduce((a, x) => a + x[1], 0), lab = s.name.replace(/, module \d/, ''); got = s.rcs.flatMap(([rc, k]) => take(q => q.rc === rc, Math.max(1, Math.round(k * want / tot)), lab));
+      if (got.length < want) got.push(...take(q => inMatch(q, s.match), want - got.length, lab)); got = shuffle(got).slice(0, want); }
+    else if (s.cats) { const tot = s.cats.reduce((a, x) => a + x[1], 0); got = s.cats.flatMap(([label, k, names]) => take(q => inCat(q, names), Math.max(1, Math.round(k * want / tot)), label)); got = keepSets(shuffle(got).slice(0, want), c); }
     else got = take(q => inMatch(q, s.match), want, s.name.replace(/, module \d/, ''));
     if (got.length < want) return null;
     list.push(...got);
@@ -180,12 +182,13 @@ function endSection(auto){
   finishExam(auto);
 }
 function finishExam(auto){
-  const c = bySlug(P.key), cats = {};
+  const c = bySlug(P.key), cats = {}, rcs = {};
   let score = 0; P.missed = [];
   P.list.forEach((it, n) => { const q = c.questions[it.qi], ok = P.answers[n] === q.answer; if (ok) score++; else P.missed.push({c:it.c, qi:it.qi, n});
-    S.qLast[it.c + ':' + it.qi] = ok ? 1 : 0; const k = it.cat || 'General'; cats[k] = cats[k] || [0, 0]; cats[k][1]++; if (ok) cats[k][0]++; });
+    S.qLast[it.c + ':' + it.qi] = ok ? 1 : 0; const k = it.cat || 'General'; cats[k] = cats[k] || [0, 0]; cats[k][1]++; if (ok) cats[k][0]++;
+    if (q.rc) { rcs[q.rc] = rcs[q.rc] || [0, 0]; rcs[q.rc][1]++; if (ok) rcs[q.rc][0]++; } });
   S.questionAttempts += P.list.length; S.correctAnswers += score;
-  const rec = {course:c.id, date:new Date().toISOString(), half:P.exam.half, score, total:P.list.length, cats, used:P.exam.used, allowed:P.exam.secs.reduce((n, s) => n + s.minutes * 60, 0), timeUp:P.exam.timeUp, unanswered:P.answers.filter(a => a === null).length, route:P.exam.route || null};
+  const rec = {course:c.id, date:new Date().toISOString(), half:P.exam.half, score, total:P.list.length, cats, used:P.exam.used, allowed:P.exam.secs.reduce((n, s) => n + s.minutes * 60, 0), timeUp:P.exam.timeUp, unanswered:P.answers.filter(a => a === null).length, route:P.exam.route || null, rcs:Object.keys(rcs).length ? rcs : null};
   if ((P.wr || []).length) { rec.wr = P.wr.map((t, k) => ({t, title:c.written[t].title, words:wordCount(P.wrText[k]), score:null, points:c.written[t].points}));
     /* Keep each timed response in the portfolio so the learner can revise it later. */
     P.wr.forEach((t, k) => { const text = (P.wrText[k] || '').trim(); if (text) S.projects.unshift({id:uid(), course:c.id, title:'Timed written response: ' + c.written[t].title, text, date:rec.date}); }); }
@@ -230,6 +233,7 @@ V.examResult = () => {
     ${r.route ? `<p class="small">${Object.entries(r.route).map(([k, v]) => `${esc(k)}: you answered ${v.right} of ${v.of} right in module 1, so module 2 was the <b>${v.hard ? 'harder' : 'easier'}</b> version.`).join(' ')}${Object.values(r.route).some(v => !v.hard) ? ` On the real SAT, the highest scores need the harder second module, which you reach by getting about ${Math.round(ADAPT_CUT * 100)}% or more right in module 1 here.` : ''}</p>` : ''}
     <p class="small">Time used: ${fmtMin(r.used / 60)} of ${fmtMin(r.allowed / 60)}${r.timeUp ? ' (time ran out)' : ''}. ${r.unanswered ? r.unanswered + ' left unanswered.' : 'Every question answered.'}</p>
     <table class="stack"><thead><tr><th>Category</th><th class="num">Right</th><th class="num">Score</th></tr></thead><tbody>${Object.entries(r.cats).map(([k, [a, b]]) => `<tr><td>${esc(k)}</td><td class="num" data-l="Right">${a}/${b}</td><td class="num" data-l="Score">${pct(a, b)}%</td></tr>`).join('')}</tbody></table>
+    ${r.rcs ? `<h2 class="h3" style="margin-top:18px">By official reporting category</h2><p class="tiny muted">Each question is tagged with the ${esc(c.publisher || 'test maker')} reporting category it practices (McLearn's best fit). Use the weakest rows to plan practice.</p><table class="stack"><thead><tr><th>Reporting category</th><th class="num">Right</th><th class="num">Score</th></tr></thead><tbody>${Object.entries(r.rcs).sort().map(([k, [a, b]]) => `<tr><td>${esc(k)}</td><td class="num" data-l="Right">${a}/${b}</td><td class="num" data-l="Score">${pct(a, b)}%</td></tr>`).join('')}</tbody></table>` : ''}
     ${r.levels && E.levels ? levelView(r, E) : ''}
     <p class="tiny muted">Practice estimate only. Real exams convert raw points to a scaled score that differs by test form and state. This is not an official score.</p>
     <div class="row">${P.missed.length ? `<button class="btn" data-act="retrySet">Practice the ${P.missed.length} you missed</button>` : ''}<a class="btn quiet" href="#course-${c.slug}">See my readiness</a></div></div>

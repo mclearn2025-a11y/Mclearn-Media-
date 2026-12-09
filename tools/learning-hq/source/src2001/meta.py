@@ -26,7 +26,7 @@ META = {
         ["U.S. Patent and Trademark Office: trademark basics", "https://www.uspto.gov/trademarks/basics"],
         ["Strategyzer: Business Model Canvas", "https://www.strategyzer.com/library/the-business-model-canvas"],
     ],
-    "reviewed": "2026-12-07",
+    "reviewed": "2026-12-09",
     "reviewStatus": (
         "Complete McLearn Media course. Legal and tax rules differ by state and change over time; lessons give general "
         "U.S. information, not legal, tax or financial advice. Check your state's business office, the IRS and the SBA, "

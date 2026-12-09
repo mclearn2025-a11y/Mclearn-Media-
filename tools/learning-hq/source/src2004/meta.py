@@ -26,7 +26,7 @@ META = {
         ["Library of Congress: Preassigned Control Number program", "https://www.loc.gov/programs/preassigned-control-number/"],
         ["Purdue OWL: grammar, style and citation guides", "https://owl.purdue.edu/"],
     ],
-    "reviewed": "2026-12-07",
+    "reviewed": "2026-12-09",
     "reviewStatus": (
         "Complete McLearn Media course. Platform royalty rates, fees and policies change often; figures in the lessons "
         "are typical examples, not guarantees. Check each platform's current terms, and have contracts reviewed by an "

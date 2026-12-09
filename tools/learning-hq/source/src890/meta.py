@@ -48,7 +48,7 @@ META = {
         ["International Dyslexia Association: Knowledge and Practice Standards for Teachers of Reading", "https://dyslexiaida.org/knowledge-and-practices/"],
         ["Reading Rockets: research-based reading instruction for teachers and families", "https://www.readingrockets.org/"],
     ],
-    "reviewed": "2026-12-08",
+    "reviewed": "2026-12-09",
     "reviewStatus": "Complete course written to the published framework for the Foundations of Reading test (890). The subareas and their approximate shares of the score come from public summaries of the framework, including state adoption documents, and have not yet been checked line by line against the official Pearson framework (linked under Sources), so confirm exact figures there. Every lesson lists its sources. No licensed reading specialist has reviewed it yet; an independent expert review is planned, and reported errors are corrected as they come in. This is independent study preparation, not affiliated with or endorsed by Pearson Education or Evaluation Systems, and practice scores here are not official scores.",
     "written": [
         {"kind": "foundational", "title": "Open response 1: a first grader's word reading",

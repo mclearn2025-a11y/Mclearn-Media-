@@ -44,7 +44,7 @@ META = {
         ["CAST: Universal Design for Learning guidelines", "https://udlguidelines.cast.org/"],
         ["IRIS Center, Vanderbilt University: free special education modules", "https://iris.peabody.vanderbilt.edu/"],
     ],
-    "reviewed": "2026-12-08",
+    "reviewed": "2026-12-09",
     "reviewStatus": 'Complete course written to the published outline for Praxis 5355. The category names and their approximate share of the test match the opening pages of the ETS Study Companion (linked under Sources), checked on the date below; confirm exact counts there. Every lesson lists its sources. No licensed special educator has reviewed it yet; an independent expert review is planned, and reported errors are corrected as they come in. Lessons on law and policy carry a dated notice; laws and rules change, so confirm current federal and state requirements before acting on them. This is independent study preparation, not affiliated with or endorsed by ETS, and practice scores here are not official scores.',
     "finalTest": {"count": 60, "note": "Superseded by the timed full-length exam."},
     "legalNotice": {"date": "December 2026", "text": "This lesson summarizes U.S. federal law and guidance as of {date}. Statutes, regulations, court decisions and agency guidance change, and states add their own rules. It is study material for the exam, not legal advice. Before applying any procedure with real students, check current federal and state rules and your district's policies, and ask your district's legal counsel when in doubt.",

@@ -26,7 +26,7 @@ META = {
         ["U.S. ISRC agency", "https://usisrc.org/"],
         ["Audacity: free audio recording and editing software", "https://www.audacityteam.org/"],
     ],
-    "reviewed": "2026-12-07",
+    "reviewed": "2026-12-09",
     "reviewStatus": (
         "Complete McLearn Media course. Royalty rates, platform policies and collection societies change, and rules "
         "differ by country; lessons describe the U.S. system in general terms, not legal advice. Check the official "

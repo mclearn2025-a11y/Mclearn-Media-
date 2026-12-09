@@ -26,7 +26,7 @@ META = {
         ["U.S. Small Business Administration: managing employees", "https://www.sba.gov/business-guide/manage-your-business/hire-manage-employees"],
         ["MIT OpenCourseWare: leadership and organizational behavior courses", "https://ocw.mit.edu/"],
     ],
-    "reviewed": "2026-12-07",
+    "reviewed": "2026-12-09",
     "reviewStatus": (
         "Complete McLearn Media course. The frameworks taught here are widely used models from leadership and "
         "management research, presented as practical tools rather than fixed rules. Employment law and workplace "

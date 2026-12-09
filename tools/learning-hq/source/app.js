@@ -50,7 +50,7 @@ const FULL = {
   praxis5412:{file:'courses/praxis5412.json', version:2, lessons:34, questions:1000},
   praxis5362:{file:'courses/praxis5362.json', version:2, lessons:34, questions:1000},
   praxis5355:{file:'courses/praxis5355.json', version:2, lessons:34, questions:1000},
-  act:{file:'courses/act.json', version:2, lessons:34, questions:1000},
+  act:{file:'courses/act.json', version:2, lessons:34, questions:1243},
   sat:{file:'courses/sat.json', version:2, lessons:34, questions:1000},
   entrepreneurship:{file:'courses/entrepreneurship.json', version:2, lessons:24, questions:72},
   filmmaking:{file:'courses/filmmaking.json', version:2, lessons:24, questions:72},
@@ -75,6 +75,8 @@ function applyFull(c, d){
   c.refs = d.refs || c.refs;
   c.outline = d.outline || null;
   c.blueprint = d.blueprint || null;
+  c.crosswalk = d.crosswalk || null;
+  c.syllabus = d.syllabus || null;
   c.finalTest = d.finalTest || null;
   c.written = d.written || null;
   c.reviewStatus = d.reviewStatus || c.reviewStatus;
@@ -398,14 +400,45 @@ V.course = c => {
     : c.projects.map((pr, i) => { const ex = S.projects.find(x => x.course === c.id && x.title === pr.title); return `<details ${ex ? '' : ''}><summary>${esc(pr.title)}${ex ? ' · saved' : ''}</summary>
     <p style="margin-top:10px">${esc(pr.prompt)}</p><label for="pj${i}">My work</label><textarea id="pj${i}" maxlength="5000">${esc(ex ? ex.text : '')}</textarea>
     <div class="row" style="margin-top:8px"><button class="btn sm" data-act="saveProject" data-c="${c.id}" data-i="${i}">Save to portfolio</button></div></details>`; }).join('')}</section>
+  ${c.syllabus ? syllabusView(c) : ''}
   <section class="sec band"><h2>About this course</h2>
     <h3>What completion means</h3><p>${acad ? `Completing this program means you recorded every lesson as finished on this device. It is a personal study record. It is not an official score, license, certification, endorsement or academic credit, and McLearn Media is not affiliated with ${esc(c.publisher || 'the test publisher')}.` : 'Completing this course means you recorded every lesson as finished and can show your applied projects in your portfolio. It is a personal learning record from McLearn Media, not a certification, license or academic credit.'}</p>
-    ${c.blueprint ? `<h3>How this course maps to the test</h3><p class="muted small">${esc(c.outline || '')}</p><table class="stack"><thead><tr><th>Official content category</th><th class="num">Share of the test</th><th>Units here</th></tr></thead><tbody>
+    ${c.crosswalk ? crosswalkView(c) : c.blueprint ? `<h3>How this course maps to the test</h3><p class="muted small">${esc(c.outline || '')}</p><table class="stack"><thead><tr><th>Official content category</th><th class="num">Share of the test</th><th>Units here</th></tr></thead><tbody>
     ${c.blueprint.map(b => `<tr><td>${esc(b.category)}</td><td class="num" data-l="Share of the test">${esc(b.share)}</td><td data-l="Units here">${esc(b.units)}</td></tr>`).join('')}</tbody></table>` : ''}
     <h3>Content status</h3><p>${esc(c.reviewStatus)}</p><p class="small"><b>Last checked against official sources:</b> ${esc(fmtDate(c.reviewed + 'T12:00'))}.</p>
     <h3>Sources and official information</h3>${c.refs.length ? `<ul>${c.refs.map(([t, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join('')}</ul>` : '<p class="muted">Sources will be added during content review.</p>'}
   </section>`;
 };
+
+/* Syllabus for original courses: outcomes, a week-by-week schedule built from the units, how work is weighted,
+   the capstone project and its rubric (data in src<tag>/syllabus.py). */
+function syllabusView(c){
+  const Y = c.syllabus; let n = -1;
+  const weeks = c.units.map((u, k) => { const idx = u.lessons.map(() => ++n), min = idx.reduce((a, i) => a + (c.lessons[i].min || 0), 0);
+    return `<tr><td>Week ${k + 1}</td><td data-l="Unit"><b>${esc(u.title)}</b><br><span class="tiny">${idx.map(i => `<a href="#lesson-${c.slug}-${i}">${esc(c.lessons[i].title)}</a>`).join('; ')}</span></td><td class="num" data-l="Study time">about ${fmtMin(min)}</td></tr>`; });
+  weeks.push(`<tr><td>Week ${c.units.length + 1}</td><td data-l="Unit"><b>Capstone and final test</b><br><span class="tiny">Finish the capstone project, score it with the rubric, then take the ${c.finalTest ? c.finalTest.count : 30}-question final practice test.</span></td><td class="num" data-l="Study time">3 to 5 hours</td></tr>`);
+  return `<section class="sec band" id="syllabus"><h2>Syllabus and grading rubric</h2>
+    <h3>What you will be able to do</h3><ul class="list">${(c.objectives || []).map(o => `<li>${esc(o)}</li>`).join('')}</ul>
+    <h3>Schedule</h3><p class="muted small">One unit a week at about 3 to 5 hours a week. Go faster or slower as you like; your progress saves on this device.</p>
+    <table class="stack"><thead><tr><th>When</th><th>Unit and lessons</th><th class="num">Study time</th></tr></thead><tbody>${weeks.join('')}</tbody></table>
+    <h3>How your work is weighted</h3><table class="stack"><thead><tr><th>Part</th><th class="num">Weight</th><th>What it involves</th></tr></thead><tbody>${Y.assessment.map(([a, w, d]) => `<tr><td>${esc(a)}</td><td class="num" data-l="Weight">${esc(w)}</td><td data-l="What it involves">${esc(d)}</td></tr>`).join('')}</tbody></table>
+    <h3>Capstone project</h3><p>${esc(Y.capstone)}</p>
+    <h3>Capstone rubric</h3><div class="tablewrap"><table class="stack"><thead><tr><th>Criterion</th>${Y.levels.map(l => `<th>${esc(l)}</th>`).join('')}</tr></thead><tbody>${Y.rubric.map(([k, ds]) => `<tr><td><b>${esc(k)}</b></td>${ds.map((d, j) => `<td data-l="${esc(Y.levels[j])}">${esc(d)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>
+    <p class="tiny muted">${esc(Y.note)} Score each criterion from 1 to 4; ${Y.rubric.length * 3} of ${Y.rubric.length * 4} points or more meets the course standard.</p></section>`;
+}
+
+/* Official outline crosswalk: each official category with its share of the real test, the practice questions here
+   that are tagged to it, and each official topic with links to the lessons that teach it (built by merge.py). */
+function crosswalkView(c){
+  const X = c.crosswalk, n = c.questions.length, rows = X.rows.filter(r => !r.group), groups = [...new Set(X.rows.filter(r => r.group).map(r => r.group))];
+  const lk = t => t.lessons.map(i => c.lessons[i] ? `<a href="#lesson-${c.slug}-${i}">${esc(c.lessons[i].title)}</a>` : '').filter(Boolean).join('; ');
+  return `<h3 id="crosswalk">Official outline crosswalk</h3><p class="small"><b>Checked against:</b> ${esc(X.source)}.</p><p class="muted small">${esc(X.note)} McLearn Media is not affiliated with the test maker.</p>
+    <div class="tablewrap"><table class="stack"><thead><tr><th>Official category</th><th class="num">Share of the real test</th><th class="num">Practice questions here</th><th>Official topics and the lessons that teach them</th></tr></thead><tbody>
+    ${rows.map(r => `<tr><td><b>${esc(r.cat)}</b>${r.status ? `<br><span class="tiny muted">${esc(r.status)}</span>` : ''}</td><td class="num" data-l="Share of the real test">${esc(r.weight)}</td><td class="num" data-l="Practice questions here">${r.bank.length ? `${r.bankCount} (${pct(r.bankCount, n)}%)` : 'Written practice'}</td>
+      <td data-l="Topics and lessons"><ul class="list tight">${r.topics.map(t => `<li>${esc(t.t)}<br><span class="tiny">${lk(t) || '<span class="muted">No lesson yet</span>'}${t.q ? ` <span class="muted">· ${t.q} related questions</span>` : ''}</span></li>`).join('')}</ul></td></tr>`).join('')}</tbody></table></div>
+    ${groups.map(g => `<h4>Also aligned to: ${esc(g)}</h4><table class="stack"><thead><tr><th>Standard</th><th>Lessons that address it</th></tr></thead><tbody>${X.rows.filter(r => r.group === g).map(r => `<tr><td>${esc(r.cat)}</td><td data-l="Lessons">${r.topics.map(lk).join('; ')}</td></tr>`).join('')}</tbody></table>`).join('')}
+    <p class="tiny muted">"Related questions" counts practice items whose text mentions the topic's key terms, so one question can count toward more than one topic.</p>`;
+}
 
 V.lesson = (c, i) => {
   const l = c.lessons[i], d = done(c, i), key = c.id + ':' + i;

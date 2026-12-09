@@ -49,7 +49,7 @@ META = {
         ["Deans for Impact: The Science of Learning (free PDF)", "https://deansforimpact.org/resources/the-science-of-learning/"],
         ["Model Code of Ethics for Educators (NASDTEC)", "https://www.nasdtec.net/page/MCEE_Doc"],
     ],
-    "reviewed": "2026-12-08",
+    "reviewed": "2026-12-09",
     "reviewStatus": "Complete course written to the published format of the Praxis PLT tests. The categories and their approximate shares come from public summaries of the ETS Study Companions and have not been checked line by line against the official PDFs (linked under Sources), so confirm exact figures there. Every lesson lists its sources. No licensed teacher educator has reviewed it yet; an independent expert review is planned, and reported errors are corrected as they come in. Lessons on law carry a dated notice; laws change, so confirm current federal and state requirements. This is independent study preparation, not affiliated with or endorsed by ETS, and practice scores here are not official scores.",
     "finalTest": {"count": 60, "note": "Superseded by the timed full-length exam."},
     "bankSegments": [474, 574, 674, 774, 874, 1000],

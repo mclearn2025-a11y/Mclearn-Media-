@@ -110,11 +110,71 @@ def build(tag):
             item['d'] = lv(i, item)
         print('  difficulty levels:', {k: sum(1 for b in bank if b['d'] == k) for k in (1, 2, 3)})
 
+    # Optional reporting.py with tag(item) -> official reporting category (or None). It tags every bank item
+    # with item['rc'] so the app can score and count practice by the official reporting categories. If it also
+    # defines RETAG = True, a returned value replaces item['category'] (used to fold a non-official category
+    # into official ones). Tags come from the item's text, so bank positions never change.
+    if os.path.exists(os.path.join(folder, 'reporting.py')):
+        rep = load(folder, 'reporting')
+        for item in bank:
+            rc = rep.tag(item)
+            if rc:
+                if getattr(rep, 'RETAG', False):
+                    item['category'] = rc
+                else:
+                    item['rc'] = rc
+        if not getattr(rep, 'RETAG', False):
+            counts = {}
+            for item in bank:
+                counts[item.get('rc', '(untagged)')] = counts.get(item.get('rc', '(untagged)'), 0) + 1
+            assert '(untagged)' not in counts, 'reporting.py left items untagged'
+            print('  reporting categories:', counts)
+
     course = dict(meta)
     course['units'] = units
     course['questions'] = bank
     if passages:
         course['passages'] = passages
+
+    # Optional crosswalk.py: CROSSWALK = {'source', 'note', 'rows': [{'cat', 'weight', 'status', 'bank': [bank
+    # category or reporting category names], 'topics': [[official topic (paraphrased), [keywords]], ...]}]}.
+    # For each official topic, merge finds the lessons that teach it (keyword hits in the lesson text) and
+    # the bank items that practice it, and fails if any topic has no lesson: that is a coverage gap.
+    if os.path.exists(os.path.join(folder, 'crosswalk.py')):
+        import re
+        cw = load(folder, 'crosswalk').CROSSWALK
+        flat = [l for u in units for l in u['lessons']]
+        def ltext(l):
+            return ' '.join([l['title'], l.get('objective', ''), l['content'], l.get('example', ''), l.get('deeper', ''),
+                             ' '.join(t['t'] + ' ' + t['d'] for t in l.get('terms', []))]).lower()
+        lt = [ltext(l) for l in flat]
+        qt = [(b['q'] + ' ' + ' '.join(b['choices']) + ' ' + b['explanation']).lower() for b in bank]
+        def hits(text, kws):
+            return sum(len(re.findall(r'(?<![a-z])' + re.escape(k.lower()), text)) for k in kws)
+        gaps = []
+        for row in cw['rows']:
+            names = [n.lower() for n in row.get('bank', [])]
+            row['bankCount'] = sum(1 for b in bank if b['category'].lower() in names or b.get('rc', '').lower() in names)
+            out_topics = []
+            for label, kws in row['topics']:
+                # Test-strategy lessons mention everything; rank them last so a topic maps to the lesson that teaches it.
+                prep = re.compile(r'preparing for|study plan|test-day|test day|how the .* (works|test works)|how praxis|test strategy')
+                scored = sorted(((hits(t, kws) * (0.1 if prep.search(flat[i]['title'].lower()) else 1), i) for i, t in enumerate(lt)), reverse=True)
+                ls = [i for h, i in scored if h >= 2][:3] or [i for h, i in scored if h > 0][:2]
+                nq = sum(1 for t in qt if hits(t, kws))
+                if not ls:
+                    gaps.append(row['cat'] + ' / ' + label)
+                out_topics.append({'t': label, 'lessons': ls, 'q': nq})
+            row['topics'] = out_topics
+        assert not gaps, 'crosswalk topics with no lesson: ' + ' | '.join(gaps)
+        course['crosswalk'] = cw
+        print('  crosswalk: %d categories, %d topics, all covered' % (len(cw['rows']), sum(len(r['topics']) for r in cw['rows'])))
+
+    # Optional syllabus.py (original courses): SYLLABUS = {capstone, assessment, levels, rubric, note}.
+    if os.path.exists(os.path.join(folder, 'syllabus.py')):
+        syl = load(folder, 'syllabus').SYLLABUS
+        assert all(len(r[1]) == len(syl['levels']) for r in syl['rubric']), 'each rubric row needs one descriptor per level'
+        course['syllabus'] = syl
 
     out = os.path.join(HERE, '..', '..', '..', 'learn', 'courses', meta['id'] + '.json')
     os.makedirs(os.path.dirname(out), exist_ok=True)

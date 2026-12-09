@@ -429,6 +429,9 @@ tr.me td{background:var(--brand-soft)}
 :root[data-theme=dark][data-accent=forest]{--brand:#77c28d;--brand-ink:#0d1a12;--brand-soft:#1d2e22;--brand-deep:#5aa572}
 :root[data-theme=dark][data-accent=plum]{--brand:#d690c8;--brand-ink:#1f0d1b;--brand-soft:#33202f;--brand-deep:#b86fa9}
 
+/* Official outline crosswalk (course page) */
+.list.tight li{margin:3px 0;padding:0;border:0}
+#crosswalk + p + p + .tablewrap td{vertical-align:top}
 /* ===== ACCESSIBILITY (WCAG 2.2 AA) — quality.js. Keep this block last so it wins. ===== */
 :root{--field:#8f8072}
 :root[data-theme=dark]{--field:#857668}

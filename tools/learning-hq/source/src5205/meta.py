@@ -60,7 +60,7 @@ META = {
         ["International Dyslexia Association", "https://dyslexiaida.org/"],
         ["The Reading League: science of reading resources", "https://www.thereadingleague.org/"],
     ],
-    "reviewed": "2026-12-08",
+    "reviewed": "2026-12-09",
     "reviewStatus": "Complete course written to the published outline for Praxis Teaching Reading: Elementary (5205). The question count, time and category shares were checked on the date below against search results quoting ETS's test page and Study Companion; ets.org itself could not be opened from the build environment, so confirm the details there. The official constructed-response scoring scale was not confirmed, so written responses here use a McLearn 0-3 practice scale. Every lesson lists its sources. No licensed teacher, reading specialist or test-development expert has reviewed this course yet; an independent expert review is planned, and reported errors are corrected as they come in. This is independent study preparation, not affiliated with or endorsed by ETS, and practice scores here are not official scores.",
     "finalTest": {"count": 60, "note": "Superseded by the timed full-length exam."},
     "bankSegments": [478, 578, 678, 778, 878, 1000],

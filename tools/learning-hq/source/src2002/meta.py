@@ -26,7 +26,7 @@ META = {
         ["U.S. Copyright Office: registering a motion picture or screenplay", "https://www.copyright.gov/registration/performing-arts/"],
         ["Free Music Archive: music with clear licenses", "https://freemusicarchive.org/"],
     ],
-    "reviewed": "2026-12-07",
+    "reviewed": "2026-12-09",
     "reviewStatus": (
         "Complete McLearn Media course. Permit, labor and rights rules vary by city and state; lessons give general "
         "information, not legal advice. Check your local film office and the license terms of any music, footage or "

@@ -167,7 +167,7 @@ Case study reasoning (a common Praxis format): when presented with a student pro
 
 Two sets of NAGC standards:
 - NAGC Pre-K to Grade 12 Gifted Programming Standards (2019): six standards covering learning and development, assessment, curriculum planning and instruction, learning environments, programming, and professional learning. They focus on student outcomes and evidence-based practices.
-- NAGC-CEC Teacher Preparation Standards in Gifted Education (2013, with later updates): developed with the Council for Exceptional Children's gifted division, The Association for the Gifted (CEC-TAG), describing knowledge and skills for teachers: learner development and individual differences, learning environments, curricular content knowledge, assessment, instructional planning and strategies, professional learning and ethical practice, and collaboration. The Praxis 5358 content reflects these standards.
+- NAGC-CEC Teacher Preparation Standards in Gifted Education (2013; revised by CEC and NAGC in August 2024 as the Initial Practice-Based Professional Preparation Standards for Gifted Educators): developed with the Council for Exceptional Children's gifted division, The Association for the Gifted (CEC-TAG), describing knowledge and skills for teachers: learner development and individual differences, learning environments, curricular content knowledge, assessment, instructional planning and strategies, professional learning and ethical practice, and collaboration. The Praxis 5358 content reflects these standards.
 
 Ethical principles. The Council for Exceptional Children's Code of Ethics for Educators commits educators to:
 - Maintain challenging expectations for individuals with exceptionalities.

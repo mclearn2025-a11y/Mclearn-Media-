@@ -44,7 +44,7 @@ META = {
         ["U.S. Department of Education: Javits Gifted and Talented Students Education Program", "https://www.ed.gov/"],
         ["U.S. Department of Education: IDEA, for twice-exceptional learners", "https://sites.ed.gov/idea/"],
     ],
-    "reviewed": "2026-12-08",
+    "reviewed": "2026-12-09",
     "reviewStatus": 'Complete course written to the published outline for Praxis 5358. The category names and approximate question counts come from public summaries of the ETS Study Companion and have not yet been checked line by line against the official document (linked under Sources), so confirm exact figures there. Every lesson lists its sources. No licensed gifted-education specialist has reviewed it yet; an independent expert review is planned, and reported errors are corrected as they come in. Lessons on law and policy carry a dated notice; laws and rules change, so confirm current federal and state requirements before acting on them. This is independent study preparation, not affiliated with or endorsed by ETS, and practice scores here are not official scores.',
     "finalTest": {
         "count": 60,

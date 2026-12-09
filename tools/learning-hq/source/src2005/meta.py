@@ -26,7 +26,7 @@ META = {
         ["U.S. Copyright Office: copyright and artificial intelligence", "https://www.copyright.gov/ai/"],
         ["Elements of AI: free introductory course", "https://www.elementsofai.com/"],
     ],
-    "reviewed": "2026-12-07",
+    "reviewed": "2026-12-09",
     "reviewStatus": (
         "Complete McLearn Media course. AI tools, features, prices and policies change quickly, so lessons teach "
         "lasting skills rather than one product's buttons. Check your school's or employer's AI policy and each tool's "

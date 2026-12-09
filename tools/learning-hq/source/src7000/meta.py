@@ -52,7 +52,7 @@ META = {
         ["OpenStax: Prealgebra 2e (free textbook)", "https://openstax.org/details/books/prealgebra-2e"],
         ["NIST: unit conversion and the metric system", "https://www.nist.gov/pml/owm/metric-si/unit-conversion"],
     ],
-    "reviewed": "2026-12-08",
+    "reviewed": "2026-12-09",
     "reviewStatus": "Complete course written to ACT's published descriptions of the WorkKeys tests. Question counts, times, level ranges and certificate levels were checked on the date below against search results quoting ACT's WorkKeys and NCRC pages and ACT's online practice test scoring key; act.org itself could not be opened from the build environment, so confirm the details with ACT or your test site. Every math answer was computed and checked by script. The level tag on each question is McLearn Media's own estimate from ACT's skill descriptions, not an ACT rating. No workforce or test-development expert has reviewed this course yet, and reported errors are corrected as they come in. This is independent study preparation, not affiliated with or endorsed by ACT, Inc.; practice levels here are estimates, not official scores, and do not guarantee a level or certificate.",
     "finalTest": {"count": 60, "note": "Superseded by the timed full-length exam."},
 }
