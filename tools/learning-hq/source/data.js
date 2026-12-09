@@ -176,7 +176,7 @@ const EXTRAS = [
 {
   id:'entrepreneurship', div:'orig', code:'MM-ENT', title:'Entrepreneurship & Small Business', level:'Beginner',
   tagline:'Turn an idea into a business people will pay for.',
-  desc:'A practical Mclearn Media original course on starting and growing a small business, from finding a real customer problem to planning, pricing, marketing and operations.',
+  desc:'A practical McLearn Media original course on starting and growing a small business, from finding a real customer problem to planning, pricing, marketing and operations.',
   objectives:['Validate a business idea through customer conversations','Build a simple business model and break-even estimate','Plan marketing channels and track growth'],
   tags:['business'],
   refs:[['U.S. Small Business Administration: Plan your business','https://www.sba.gov/business-guide/plan-your-business'],['SCORE free small business mentoring','https://www.score.org/']],
@@ -204,7 +204,7 @@ const EXTRAS = [
 {
   id:'filmmaking', div:'orig', code:'MM-FILM', title:'Filmmaking & Screenwriting', level:'Beginner',
   tagline:'Develop, write and produce your story for the screen.',
-  desc:'A Mclearn Media original course that takes you from story idea to screenplay to production plan, with the basics of directing, cinematography and editing.',
+  desc:'A McLearn Media original course that takes you from story idea to screenplay to production plan, with the basics of directing, cinematography and editing.',
   objectives:['Develop a story with a clear logline and structure','Format scenes in standard screenplay style','Plan a shoot and apply core visual storytelling rules'],
   tags:['creative','film'],
   refs:[['Library of Congress: National Screening Room (film history examples)','https://www.loc.gov/collections/national-screening-room/']],
@@ -232,7 +232,7 @@ const EXTRAS = [
 {
   id:'music', div:'orig', code:'MM-MUSIC', title:'Music Production & Creative Business', level:'Beginner',
   tagline:'Write, record, release and own your music.',
-  desc:'A Mclearn Media original course covering songwriting, home recording and mixing basics, and the business side of music: rights, royalties, distribution and promotion.',
+  desc:'A McLearn Media original course covering songwriting, home recording and mixing basics, and the business side of music: rights, royalties, distribution and promotion.',
   objectives:['Structure a song around a strong hook','Apply basic recording and mixing techniques','Explain the rights and royalties a release creates'],
   tags:['creative','music','business'],
   refs:[['U.S. Copyright Office: Music and copyright','https://www.copyright.gov/music-modernization/'],['U.S. ISRC agency','https://usisrc.org/']],
@@ -260,7 +260,7 @@ const EXTRAS = [
 {
   id:'writing', div:'orig', code:'MM-WRITE', title:'Writing, Publishing & Storytelling', level:'Beginner',
   tagline:'Develop your book from first idea to published work.',
-  desc:'A Mclearn Media original course on developing ideas, drafting, revising and editing, and choosing between traditional and independent publishing.',
+  desc:'A McLearn Media original course on developing ideas, drafting, revising and editing, and choosing between traditional and independent publishing.',
   objectives:['Turn an idea into a premise and a working outline','Revise in the right order, from big picture to details','Compare publishing paths and prepare a manuscript'],
   tags:['creative','writing','college'],
   refs:[['U.S. ISBN Agency (Bowker)','https://www.myidentifiers.com/'],['U.S. Copyright Office','https://www.copyright.gov/']],
@@ -288,7 +288,7 @@ const EXTRAS = [
 {
   id:'ai-productivity', div:'orig', code:'MM-AI', title:'AI & Digital Productivity', level:'Beginner',
   tagline:'Use AI tools well, safely and responsibly.',
-  desc:'A Mclearn Media original course on AI literacy, effective prompting, responsible use, and simple ways to save time with digital tools.',
+  desc:'A McLearn Media original course on AI literacy, effective prompting, responsible use, and simple ways to save time with digital tools.',
   objectives:['Explain what AI language tools do well and where they fail','Write clear prompts and improve results by iterating','Protect privacy and verify AI output before using it'],
   tags:['technology','business','college'],
   refs:[['NIST AI Risk Management Framework','https://www.nist.gov/itl/ai-risk-management-framework']],
@@ -316,7 +316,7 @@ const EXTRAS = [
 {
   id:'leadership', div:'orig', code:'MM-LEAD', title:'Leadership & Communication', level:'All levels',
   tagline:'Lead yourself, communicate clearly and build strong teams.',
-  desc:'A Mclearn Media original course on personal accountability, clear communication, feedback, decision-making and collaboration.',
+  desc:'A McLearn Media original course on personal accountability, clear communication, feedback, decision-making and collaboration.',
   objectives:['Practice accountability and clear commitments','Give feedback that is specific and useful','Make decisions and build trust on a team'],
   tags:['leadership','business','educator'],
   refs:[['U.S. Office of Personnel Management: leadership development','https://www.opm.gov/policy-data-oversight/training-and-development/leadership-development/']],

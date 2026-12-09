@@ -239,6 +239,7 @@ function recommend(){
   const fin = courses.find(c => isDone(c) && bestScore(c.id) === null);
   if (fin) return {c:fin, practice:true, why:'You finished the lessons. Now check yourself', label:`Practice ${fin.title}`};
   const pool = courses.filter(c => !prog(c.id).started);
+  if (!S.interests.length && !S.aim && pool.length === courses.length) return null;
   const match = pool.find(c => c.tags.some(t => S.interests.includes(t))) || pool[0];
   if (match) return {c:match, i:0, why:S.interests.length ? 'Matches your interests' : 'A good place to start', label:`Start ${match.title}`};
   return null;
@@ -247,8 +248,22 @@ function recList(n){
   const started = new Set(courses.filter(c => prog(c.id).started).map(c => c.id));
   const path = PATHS.find(p => p.id === S.path);
   const score = c => (path && path.steps.includes(c.id) ? 3 : 0) + c.tags.filter(t => S.interests.includes(t)).length;
-  return courses.filter(c => !started.has(c.id)).sort((a, b) => score(b) - score(a)).slice(0, n);
+  const ranked = courses.filter(c => !started.has(c.id)).sort((a, b) => score(b) - score(a));
+  /* Without a pathway or goal, show both divisions side by side instead of a list of exam courses. */
+  if (path || ranked.length < 2 || score(ranked[0]) > 0) return ranked.slice(0, n);
+  const a = ranked.filter(c => c.division === 'academic'), o = ranked.filter(c => c.division !== 'academic'), out = [];
+  while (out.length < n && (a.length || o.length)) { if (o.length) out.push(o.shift()); if (out.length < n && a.length) out.push(a.shift()); }
+  return out;
 }
+/* Goal-first start: what the learner wants to accomplish, mapped to interests in both divisions. */
+const AIMS = [['academic', 'Academic success', 'College entrance tests and teacher licensing exams', ['college', 'teaching']],
+  ['career', 'Career preparation', 'Workplace skills, AI tools and leading people', ['career', 'technology', 'leadership']],
+  ['business', 'Business ownership', 'Start, run and grow a business', ['business', 'leadership']],
+  ['creative', 'Creative development', 'Film, music, writing and publishing', ['film', 'music', 'writing']]];
+const aimBox = () => { const a = AIMS.find(x => x[0] === S.aim);
+  if (a) return `<p class="small aim-now">Your goal: <b>${esc(a[1])}</b>. <button class="link ilink" data-act="aimClear">Change goal</button></p>`;
+  return `<section class="band aims" aria-labelledby="aimh"><h2 id="aimh">What would you like to accomplish?</h2><p class="muted">Choose a destination and we'll match courses from both divisions. You can change it any time.</p>
+    <div class="aimgrid">${AIMS.map(([k, t, d]) => `<button class="aim" data-act="aim" data-k="${k}"><b>${esc(t)}</b><span>${esc(d)}</span></button>`).join('')}</div></section>`; };
 
 /* ===================== Icons & picture ===================== */
 const I = {
@@ -301,18 +316,22 @@ V.home = () => {
   const nextBtn = r ? (r.practice ? `<a class="btn" href="#practice-${r.c.slug}">Start practice</a>` : `<a class="btn" href="#lesson-${r.c.slug}-${r.i}">${prog(r.c.id).started ? 'Continue' : 'Start'}</a>`) : '';
   const goalsDone = S.goals.filter(g => g.done).length;
   const daysSince = S.lastBackup ? (Date.now() - new Date(S.lastBackup)) / 864e5 : Infinity;
-  const remind = S.activity.length >= 5 && daysSince > 14;
+  const remind = S.activity.length >= 5 && daysSince > 14, isNew = !S.completedLessons.length && !S.questionAttempts;
+  const divs = `<section class="sec"><div class="sech"><div><h2>Two learning divisions</h2><p>One headquarters, two ways to grow.</p></div></div><div class="divs">
+    ${['academic','original'].map(d => `<div class="div ${d === 'academic' ? 'acad' : 'orig'}"><h3>${DIV[d].name}</h3><p>${DIV[d].blurb}</p><a class="btn quiet" href="#${d}">Browse ${courses.filter(c => c.division === d).length} courses</a></div>`).join('')}
+  </div></section>`;
   return `${remind ? `<p class="note row" style="justify-content:space-between;margin-bottom:16px"><span><b>Protect your progress.</b> ${S.lastBackup ? 'Your last backup was ' + Math.floor(daysSince) + ' days ago.' : 'You have not made a backup yet.'} Progress is saved only in this browser.</span><a class="btn sm" href="#preferences">Back up now</a></p>` : ''}<section class="hero"><div>
     <h1 tabindex="-1">${hi}</h1>
     <p class="muted">Discover what to learn, follow a clear path, practice with explanations and keep a record of what you build.</p>
     ${S.name ? '' : `<form class="namef" data-form="name"><label class="sr" for="nm">Your first name</label><input id="nm" name="name" maxlength="40" placeholder="What should we call you?" autocomplete="given-name"><button class="btn quiet">Save</button></form>`}
-    ${r ? `<div class="next"><b>${esc(r.why)}</b>${esc(r.label)}<div class="row">${nextBtn}<a class="btn ghost" href="#pathway">See my pathway</a></div></div>` : `<div class="next"><b>You've finished every course here.</b>Review your portfolio or retake practice sets to stay sharp.</div>`}
+    ${r ? `<div class="next"><b>${esc(r.why)}</b>${esc(r.label)}<div class="row">${nextBtn}<a class="btn ghost" href="#pathway">See my pathway</a></div></div>` : courses.some(c => !isDone(c)) ? `<div class="next"><b>Your next step: choose your goal</b>Tell us what you want to accomplish below, and we'll point you to your first lesson.</div>` : `<div class="next"><b>You've finished every course here.</b>Review your portfolio or retake practice sets to stay sharp.</div>`}
   </div>${HQ}</section>
-  <div class="stats">
-    <div class="stat"><span>Lessons completed</span><b>${S.completedLessons.length}</b><small>of ${courses.reduce((n, c) => n + c.lessons.length, 0)} available</small></div>
+  ${aimBox()}${isNew ? divs : ''}
+  <div class="stats">${isNew ? '' : `
+    <div class="stat"><span>Lessons completed</span><b>${S.completedLessons.length}</b><small>of ${courses.reduce((n, c) => n + nLessons(c), 0)} in ${courses.length} courses</small></div>
     <div class="stat"><span>Estimated study time</span><b>${fmtMin(totalMin())}</b><small>${streak() ? `${streak()}-day streak` : 'Start a streak today'}</small></div>
     <div class="stat"><span>Practice questions</span><b>${S.questionAttempts}</b><small>${S.questionAttempts ? accuracy() + '% correct' : 'None answered yet'}</small></div>
-    <div class="stat"><span>Learning goals</span><b>${goalsDone}/${S.goals.length}</b><small>completed</small></div>
+    <div class="stat"><span>Learning goals</span><b>${goalsDone}/${S.goals.length}</b><small>completed</small></div>`}
   </div>
   ${!S.activity.length ? `<section class="band"><h2>Get started in three steps</h2><ol class="steps">
     <li class="${S.name ? 'done' : 'cur'}"><span class="dot">${S.name ? '✓' : 1}</span><span><b>Tell us your name</b><br><span class="tiny muted">Use the box at the top of this page.</span></span><span></span></li>
@@ -320,9 +339,7 @@ V.home = () => {
     <li class="${S.path ? 'done' : ''}"><span class="dot">${S.path ? '✓' : 3}</span><span><b>Pick a pathway or a first course</b><br><span class="tiny muted">You can change it any time.</span></span><a class="btn sm quiet" href="#pathway">See pathways</a></li></ol></section>` : ''}
   ${started.length ? `<section class="sec"><div class="sech"><div><h2>Continue learning</h2><p>Pick up where you left off.</p></div><a class="link" href="#learning">My learning</a></div><div class="grid">${started.slice(0, 3).map(card).join('')}</div></section>` : ''}
   <section class="sec"><div class="sech"><div><h2>Recommended for you</h2><p>${S.path || S.interests.length ? 'Based on your pathway and interests.' : 'Tell us your interests on the Explore page for better picks.'}</p></div><a class="link" href="#explore">Full catalog</a></div><div class="grid">${recList(3).map(card).join('') || '<p class="muted">You have started every course.</p>'}</div></section>
-  <section class="sec"><div class="sech"><div><h2>Two learning divisions</h2><p>One headquarters, two ways to grow.</p></div></div><div class="divs">
-    ${['academic','original'].map(d => `<div class="div ${d === 'academic' ? 'acad' : 'orig'}"><h3>${DIV[d].name}</h3><p>${DIV[d].blurb}</p><a class="btn quiet" href="#${d}">Browse ${courses.filter(c => c.division === d).length} courses</a></div>`).join('')}
-  </div></section>
+  ${isNew ? '' : divs}
   <section class="sec two"><div class="band"><div class="sech"><h2>My goals</h2><a class="link" href="#pathway">All goals</a></div>${goalList(4)}${goalForm()}</div>
   <div class="band"><div class="sech"><h2>My portfolio</h2><a class="link" href="#portfolio">Open</a></div>
     <p>${courses.filter(isDone).length} course records · ${S.projects.length} project${S.projects.length === 1 ? '' : 's'} · ${S.practiceHistory.length} practice set${S.practiceHistory.length === 1 ? '' : 's'}</p>
@@ -372,14 +389,14 @@ V.course = c => {
     <div class="row" style="margin-top:14px">${n === null ? `<a class="btn" href="#practice-${c.slug}">Practice this course</a>` : `<a class="btn" href="#lesson-${c.slug}-${n}">${p.started ? 'Continue with lesson ' + (n + 1) : 'Start lesson 1'}</a>`}
     <button class="btn quiet" data-act="startSet" data-k="${c.slug}">Practice all ${c.questions.length}</button><button class="btn quiet" data-act="startSet" data-k="${c.slug}" data-n="5">Quick 5</button>${miss ? `<button class="btn ghost" data-act="practiceMissed" data-c="${c.slug}">Retry ${miss} missed</button>` : ''}</div></div>
     <dl class="facts"><div><dt>Progress</dt><dd>${cpct(c)}%${meter(cpct(c))}</dd></div>
-      <div><dt>Lessons</dt><dd>${p.completed.length} of ${c.lessons.length}</dd></div>
+      <div><dt>Lessons</dt><dd>${p.completed.length} of ${nLessons(c)}</dd></div>
       <div><dt>Reading time</dt><dd>about ${c.readMin} min</dd></div>
       <div><dt>Practice questions</dt><dd>${c.questions.length}</dd></div>
       <div><dt>Best practice score</dt><dd>${best === null ? 'Not yet' : best + '%'}</dd></div>
       <div><dt>Level</dt><dd>${esc(c.level)}</dd></div>
       <div><dt>Last checked</dt><dd>${esc(fmtDate(c.reviewed + 'T12:00'))}</dd></div></dl></div>
   <div class="capgrid">
-    <button class="cap" data-act="jump" data-id="lessons"><b>Teach me</b><span>${c.lessons.length} guided lessons</span></button>
+    <button class="cap" data-act="jump" data-id="lessons"><b>Teach me</b><span>${nLessons(c)} guided lessons</span></button>
     <button class="cap" data-act="jump" data-id="examples"><b>Show me</b><span>${c.full ? 'A worked example in every lesson' : c.examples.length ? c.examples.length + ' worked examples' : 'Coming in the next content update'}</span></button>
     <a class="cap" href="#practice-${c.slug}"><b>Let me practice</b><span>${c.questions.length} questions with explanations</span></a>
     <button class="cap" data-act="jump" data-id="projects"><b>Apply it</b><span>${c.projects.length} applied task${c.projects.length === 1 ? '' : 's'}</span></button></div>
@@ -395,7 +412,7 @@ V.course = c => {
     : `<section class="sec" id="examples"><h2>Show me</h2><div class="empty">Worked examples for this course are planned for the Phase 2 content update.</div></section>`}
   <section class="sec" id="projects"><h2>Apply it: projects</h2><p class="muted">Your work saves on this device and appears in your portfolio.</p>
     ${c.full ? (() => { const mine = S.projects.filter(p => p.course === c.id);
-      return `<div class="empty">Each of the ${c.lessons.length} lessons ends with an applied task. Open a lesson and write your work there.</div>
+      return `<div class="empty">Each of the ${nLessons(c)} lessons ends with an applied task. Open a lesson and write your work there.</div>
       ${mine.length ? `<h3 style="margin-top:16px">My saved work (${mine.length})</h3><ul class="list">${mine.map(p => `<li><b>${esc(p.title)}</b> <span class="muted tiny">· ${esc(fmtDate(p.date))}</span><br><a class="small" href="#portfolio">Open in my portfolio</a></li>`).join('')}</ul>` : ''}`; })()
     : c.projects.map((pr, i) => { const ex = S.projects.find(x => x.course === c.id && x.title === pr.title); return `<details ${ex ? '' : ''}><summary>${esc(pr.title)}${ex ? ' · saved' : ''}</summary>
     <p style="margin-top:10px">${esc(pr.prompt)}</p><label for="pj${i}">My work</label><textarea id="pj${i}" maxlength="5000">${esc(ex ? ex.text : '')}</textarea>
@@ -523,7 +540,7 @@ V.learning = () => {
   <div class="band"><h2>Log study time</h2><p class="muted small">Add time you spent studying away from the app, such as reading or practice tests.</p><div class="row">${[15, 30, 60].map(m => `<button class="btn quiet sm" data-act="addTime" data-m="${m}">+${m} min</button>`).join('')}</div>
   <form class="row" data-form="time" style="margin-top:10px"><label class="sr" for="tm">Minutes</label><input id="tm" name="m" type="number" min="1" max="600" placeholder="Minutes" style="flex:1 1 120px"><button class="btn sm">Add</button></form></div></section>
   <section class="sec band"><h2>Course progress</h2>${started.length ? `<table class="stack"><thead><tr><th>Course</th><th class="num">Lessons</th><th class="num">Best practice</th><th class="num">Started</th></tr></thead><tbody>
-  ${started.map(c => `<tr><td><a href="#course-${c.slug}">${esc(c.title)}</a></td><td class="num" data-l="Lessons">${prog(c.id).completed.length}/${c.lessons.length}</td><td class="num" data-l="Best practice">${bestScore(c.id) === null ? '–' : bestScore(c.id) + '%'}</td><td class="num" data-l="Started">${prog(c.id).startedAt ? esc(fmtDate(prog(c.id).startedAt)) : '–'}</td></tr>`).join('')}</tbody></table>` : '<div class="empty">You have not started a course yet. <a href="#explore">Explore courses</a></div>'}</section>
+  ${started.map(c => `<tr><td><a href="#course-${c.slug}">${esc(c.title)}</a></td><td class="num" data-l="Lessons">${prog(c.id).completed.length}/${nLessons(c)}</td><td class="num" data-l="Best practice">${bestScore(c.id) === null ? '–' : bestScore(c.id) + '%'}</td><td class="num" data-l="Started">${prog(c.id).startedAt ? esc(fmtDate(prog(c.id).startedAt)) : '–'}</td></tr>`).join('')}</tbody></table>` : '<div class="empty">You have not started a course yet. <a href="#explore">Explore courses</a></div>'}</section>
   <section class="sec band"><h2>My notes</h2>${(() => { const ns = Object.entries(S.lessonNotes).filter(([k, v]) => v && v.trim()); return ns.length ? `<ul class="list">${ns.map(([k, v]) => { const [cid, i] = k.split(':'), c = byId(cid); if (!c || !c.lessons[+i]) return ''; return `<li><a href="#lesson-${c.slug}-${i}">${esc(c.title)} · ${esc(c.lessons[+i].title)}</a><p class="small muted" style="margin:4px 0 0;white-space:pre-line">${esc(v.length > 280 ? v.slice(0, 280) + '…' : v)}</p></li>`; }).join('')}</ul>` : '<p class="muted">Notes you write in lessons collect here.</p>'; })()}</section>
   <section class="sec two"><div class="band"><h2>Practice history</h2>${S.practiceHistory.length ? `<ul class="list">${S.practiceHistory.slice(0, 10).map(h => `<li><b>${esc(h.course === 'mixed' ? 'Mixed review' : (byId(h.course) || {title:'Course'}).title)}</b>: ${h.score}/${h.total} (${pct(h.score, h.total)}%)<br><span class="muted tiny">${esc(fmtDate(h.date))}</span></li>`).join('')}</ul>` : '<p class="muted">No practice sets yet.</p>'}</div>
   <div class="band"><h2>Activity</h2>${S.activity.length ? `<ul class="list small">${S.activity.slice(0, 12).map(a => `<li>${esc(a.message)}<br><span class="muted tiny">${esc(new Date(a.date).toLocaleString())}</span></li>`).join('')}</ul>` : '<p class="muted">No activity yet.</p>'}</div></section>`;
@@ -566,7 +583,7 @@ V.portfolio = () => {
   <p class="note">This portfolio is a personal record saved on this device. It is not an official transcript, certification, license or academic credit.</p>
   <div class="stats" style="margin-top:16px"><div class="stat"><span>Course records</span><b>${fin.length}</b><small>${started.length} in progress</small></div><div class="stat"><span>Projects</span><b>${S.projects.length}</b><small>applied work</small></div>
   <div class="stat"><span>Practice</span><b>${S.questionAttempts}</b><small>${S.questionAttempts ? accuracy() + '% correct' : 'questions answered'}</small></div><div class="stat"><span>Study time</span><b>${fmtMin(totalMin())}</b><small>estimated</small></div></div>
-  <section class="sec band"><h2>Course completion records</h2>${fin.length ? `<ul class="list">${fin.map(c => { const ds = c.lessons.map((_, i) => S.lessonDates[c.id + ':' + i]).filter(Boolean).sort(); return `<li><b>${esc(c.title)}</b> ${divTag(c)}<br><span class="muted small">All ${c.lessons.length} lessons recorded${ds.length ? ' · finished ' + esc(fmtDate(ds[ds.length - 1])) : ''}${bestScore(c.id) !== null ? ' · best practice ' + bestScore(c.id) + '%' : ''}</span></li>`; }).join('')}</ul>` : '<p class="muted">Finish every lesson in a course to add a record here.</p>'}
+  <section class="sec band"><h2>Course completion records</h2>${fin.length ? `<ul class="list">${fin.map(c => { const ds = c.lessons.map((_, i) => S.lessonDates[c.id + ':' + i]).filter(Boolean).sort(); return `<li><b>${esc(c.title)}</b> ${divTag(c)}<br><span class="muted small">All ${nLessons(c)} lessons recorded${ds.length ? ' · finished ' + esc(fmtDate(ds[ds.length - 1])) : ''}${bestScore(c.id) !== null ? ' · best practice ' + bestScore(c.id) + '%' : ''}</span></li>`; }).join('')}</ul>` : '<p class="muted">Finish every lesson in a course to add a record here.</p>'}
   ${started.length ? `<h3>In progress</h3><ul class="list">${started.map(c => `<li><a href="#course-${c.slug}">${esc(c.title)}</a> <span class="muted small">· ${cpct(c)}%</span></li>`).join('')}</ul>` : ''}</section>
   <section class="sec band"><h2>Projects and applied work</h2>${S.projects.length ? S.projects.map(p => `<details><summary>${esc(p.title)} <span class="muted small">· ${esc((byId(p.course) || {title:'Independent project'}).title)} · ${esc(fmtDate(p.date))}</span></summary>
     <label class="sr" for="pe-${esc(p.id)}">Edit project</label><textarea id="pe-${esc(p.id)}" maxlength="5000" style="margin-top:10px">${esc(p.text)}</textarea>
@@ -594,12 +611,12 @@ V.preferences = () => `<h1 tabindex="-1">Settings and backup</h1>
   <section class="band"><h2>Course content file</h2><p class="muted">For McLearn Media staff: a copy of every course, lesson and question in one file. To write or edit courses, use the <a href="#instructor">Instructor Studio</a>.</p>
   <div class="row"><button class="btn quiet" data-act="exportCatalog">Download course content</button><button class="btn quiet" data-act="copyCatalog">Copy course content</button></div></section>
   <section class="band"><h2>Start over</h2><p class="muted">Erase all progress, goals, notes and projects in this browser.</p><button class="btn ghost" data-act="reset">Erase everything</button></section>
-  <section class="band"><h2>About</h2><p>${APP_NAME}. Phase 1 foundation. Everything runs in your browser; nothing is sent to a server.</p>
-  <p class="small muted">Exam preparation programs are independent study materials and are not affiliated with or endorsed by ETS, Pearson, ACT or College Board. Practice results are not official scores. Course completion records are personal records, not certifications, licenses or academic credit.</p></section>`;
+  <section class="band"><h2>About</h2><p>${APP_NAME}. Everything runs in your browser; nothing is sent to a server.</p>
+  <p class="small muted">Exam preparation programs are independent study materials and are not affiliated with or endorsed by ETS, Pearson, ACT or College Board. Practice results are not official scores. Course Completion Records are personal records from McLearn Media, which is not an accredited institution: they are not certifications, licenses or academic credit. McLearn Media Learning Headquarters is free and is not affiliated with other similarly named services or apps.</p></section>`;
 
 /* ===================== Router ===================== */
 const NAV = [['home','Home'],['explore','Explore'],['academic','Academic & exam prep'],['original','McLearn originals'],['learning','My learning'],['practice','Practice lab'],['pathway','My pathway'],['portfolio','My portfolio'],['preferences','Settings']];
-const TABS = ['home','explore','coach','practice','portfolio'];
+const TABS = ['home','explore','practice','learning','account'];
 const CV = {};   // course tools reached as #<name>-<course slug>, such as #cards-praxis5358
 const PV = {};   // screens with a parameter, reached as #<name>/<value>, such as #group/abc or #cert/123
 const courseRoute = h => { const m = h.match(/^course-(.+)$/) || h.match(/^lesson-(.+)-\d+$/) || h.match(/^practice-(.+)$/); if (m) return m[1]; const t = h.match(/^([a-z]+)-(.+)$/); return t && CV[t[1]] ? t[2] : null; };
@@ -624,7 +641,7 @@ function render(){
   document.querySelectorAll('.nav a,.tabs a').forEach(a => a.getAttribute('href') === '#' + nav ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   const label = (NAV.find(n => n[0] === nav) || [0, ''])[1];
   $('#crumb').textContent = title || label || 'Learning Headquarters';
-  document.title = (title || label || 'Home') + ' · McLearn Media Learning HQ';
+  document.title = (title || label || 'Home') + ' · McLearn Media Learning Headquarters';
   $('#who').innerHTML = `<span class="av" aria-hidden="true">${esc((S.name || 'L')[0].toUpperCase())}</span><span>${esc(S.name || 'Learner')}</span>`; $('#who').setAttribute('aria-label', (S.name || 'Learner') + ': profile and settings');
   closeMenu();
   if (render.ready) { window.scrollTo(0, 0); const h1 = main.querySelector('h1'); if (h1) h1.focus({preventScroll:true}); }
@@ -662,6 +679,8 @@ function restoreFrom(text){
 
 /* ===================== Actions ===================== */
 const A = {
+  aim(b){ const a = AIMS.find(x => x[0] === b.dataset.k); if (!a) return; S.aim = a[0]; S.interests = [...new Set([...S.interests, ...a[3]])]; UI.sort = 'interest'; log('Chose a goal: ' + a[1]); save(); redraw(); const r = $('.next'); if (r) r.scrollIntoView({block:'center'}); },
+  aimClear(){ S.aim = null; redraw(); },
   interest(b){ const k = b.dataset.k; S.interests = S.interests.includes(k) ? S.interests.filter(x => x !== k) : [...S.interests, k]; UI.sort = S.interests.length ? 'interest' : 'default'; save(); redraw(); },
   goal(b){ const g = S.goals.find(x => String(x.id) === b.dataset.id); if (!g) return; g.done = b.checked; if (g.done) log('Achieved goal: ' + g.text); save(); redraw(); },
   delgoal(b){ const g = S.goals.find(x => String(x.id) === b.dataset.id); ask(`Remove the goal "${g ? g.text : ''}"?`, () => { S.goals = S.goals.filter(x => String(x.id) !== b.dataset.id); save(); redraw(); }, 'Remove goal'); },
@@ -764,17 +783,23 @@ document.addEventListener('keydown', e => {
 /*DEVICE*/
 
 /* ===================== Boot ===================== */
-const NAVG = [['Learning center', ['home','explore','counselor','academic','original','mississippi','tutor','professor']], ['Study', ['coach','roadmap','review','practice','insights','testday']], ['My learning', ['learning','rewards','achievements','record','pathway','portfolio','groups']], ['Help and info', ['help','account','request','classkit','studio','instructor','terms','privacy','preferences']]];
+/* Five learner areas, then a separate instructor workspace (collapsed unless you are in it). */
+const NAVG = [['Home', ['home','coach','counselor']], ['Learn', ['explore','academic','original','pathway','mississippi','professor','packs']],
+  ['Practice', ['practice','review','roadmap','tutor','insights','testday']], ['My progress', ['learning','record','portfolio','achievements','rewards','groups']],
+  ['My account', ['account','preferences','help','request','privacy','terms']]];
+const NAVX = ['Instructor workspace', ['instructor','studio','classkit','school']];
 const navLabel = k => (NAV.find(n => n[0] === k) || [k, k])[1];
-$('#nav').innerHTML = NAVG.map(([h, ks]) => `<div class="navh">${h}</div><div class="nav">${ks.filter(k => NAV.some(n => n[0] === k)).map(k => `<a href="#${k}">${ico(k === 'preferences' ? 'settings' : I[k] ? k : ['terms','privacy'].includes(k) ? 'legal' : 'home')}${navLabel(k)}</a>`).join('')}</div>`).join('');
-$('#tabs').innerHTML = TABS.map(k => `<a href="#${k}">${ico(k)}${({home:'Home',explore:'Explore',coach:'Today',practice:'Practice',pathway:'Pathway',portfolio:'Portfolio'})[k]}</a>`).join('');
+const navLinks = ks => ks.filter(k => NAV.some(n => n[0] === k)).map(k => `<a href="#${k}">${ico(k === 'preferences' ? 'settings' : I[k] ? k : ['terms','privacy'].includes(k) ? 'legal' : 'home')}${navLabel(k)}</a>`).join('');
+$('#nav').innerHTML = NAVG.map(([h, ks]) => `<div class="navh">${h}</div><div class="nav">${navLinks(ks)}</div>`).join('')
+  + `<details class="navx"${NAVX[1].includes((location.hash.slice(1).split(/[\/-]/)[0]) || '') ? ' open' : ''}><summary class="navh">${NAVX[0]}</summary><p class="tiny muted navxp">For teachers, tutors and course authors</p><div class="nav">${navLinks(NAVX[1])}</div></details>`;
+$('#tabs').innerHTML = TABS.map(k => `<a href="#${k}">${ico(I[k] ? k : 'home')}${({home:'Home',explore:'Learn',practice:'Practice',learning:'My progress',account:'My account'})[k]}</a>`).join('');
 $('#menuBtn').innerHTML = ico('menu'); $('#themeBtn').innerHTML = ico('moon');
 $('#menuBtn').addEventListener('click', () => { const o = !$('#side').classList.contains('open'); $('#side').classList.toggle('open', o); $('#scrim').classList.toggle('open', o); $('#menuBtn').setAttribute('aria-expanded', String(o)); });
 $('#scrim').addEventListener('click', closeMenu);
 $('#themeBtn').addEventListener('click', () => { S.theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark'; save(); applyTheme(); if (location.hash === '#preferences') redraw(); });
 if (window.matchMedia) matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => S.theme === 'system' && applyTheme());
 window.addEventListener('hashchange', render);
-$('#year').textContent = new Date().getFullYear();
+$('#year').textContent = new Date().getFullYear(); $('.offline-badge').textContent = 'Offline';
 if (S.examLive) P = S.examLive;
 applyTheme(); applyTextSize(); render(); if (S.activity.length) persist();
 if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol) && window.self === window.top) navigator.serviceWorker.register('./sw.js').catch(() => {});

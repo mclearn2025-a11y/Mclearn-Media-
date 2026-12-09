@@ -63,11 +63,11 @@ CV.guide = c => `<p class="small noprint"><a href="#course-${c.slug}">${esc(c.ti
   <p class="tiny muted">McLearn Media study guide. Independent study material, not affiliated with or endorsed by ${esc(c.publisher || 'any testing organization')}.</p>`;
 
 /* ---------- Personal completion record (printable) ---------- */
-CV.certificate = c => { if (!isDone(c)) return `<div class="band"><h1 tabindex="-1">Completion record</h1><p>Finish all ${c.lessons.length} lessons in ${esc(c.title)} to print your personal completion record.</p><a class="btn" href="#course-${c.slug}">Back to the course</a></div>`;
+CV.certificate = c => { if (!isDone(c)) return `<div class="band"><h1 tabindex="-1">Completion record</h1><p>Finish all ${nLessons(c)} lessons in ${esc(c.title)} to print your personal completion record.</p><a class="btn" href="#course-${c.slug}">Back to the course</a></div>`;
   const ds = c.lessons.map((_, i) => S.lessonDates[c.id + ':' + i]).filter(Boolean).sort(), best = S.examHistory.filter(h => h.course === c.id && !h.half).map(h => pct(h.score, h.total));
   return `<div class="row noprint" style="justify-content:flex-end;margin-bottom:12px"><button class="btn" data-act="print">Print or save PDF</button></div>
-  <div class="cert"><p class="small">McLearn Media Learning Headquarters</p><h1 tabindex="-1">Record of course completion</h1><p>This records that</p><p class="cname">${esc(S.name || 'Learner')}</p>
-  <p>completed all ${c.lessons.length} lessons of</p><p class="ctitle">${esc(c.title)}</p>
+  <div class="cert"><p class="small">McLearn Media Learning Headquarters</p><h1 tabindex="-1">Course Completion Record</h1><p>This records that</p><p class="cname">${esc(S.name || 'Learner')}</p>
+  <p>completed all ${nLessons(c)} lessons of</p><p class="ctitle">${esc(c.title)}</p>
   <p class="small">${ds.length ? `Studied ${esc(fmtDate(ds[0]))} to ${esc(fmtDate(ds[ds.length - 1]))}. ` : ''}${best.length ? `Best full-length practice exam: ${Math.max(...best)}%. ` : ''}About ${fmtMin(c.readMin)} of lessons.</p>
   <p class="tiny muted">A personal learning record kept on the learner's own device. It is not a license, certification, endorsement, transcript or academic credit, and it is not issued or endorsed by ${esc(c.publisher || 'any testing or licensing organization')}.</p></div>`; };
 

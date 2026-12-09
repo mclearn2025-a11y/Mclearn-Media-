@@ -24,7 +24,7 @@ async function deviceAvail(){
   return TUT.device = false;
 }
 async function tutorEngines(){ const [d, s] = await Promise.all([deviceAvail(), apiStatus()]); TUT.cloud = s.tutor; TUT.ready = true; return {device:d, cloud:s.tutor}; }
-const engineName = () => S.tutorMode === 'offline' ? 'offline' : TUT.device === 'available' ? 'device' : TUT.cloud && navigator.onLine && S.tutorCloud ? 'cloud' : TUT.device ? 'device-dl' : 'offline';
+const engineName = () => S.tutorMode === 'offline' ? 'offline' : TUT.device === 'available' ? 'device' : TUT.cloud && navigator.onLine && S.tutorCloud && !(typeof isU13 === 'function' && isU13()) ? 'cloud' : TUT.device ? 'device-dl' : 'offline';
 const ENGINE_LABEL = {device:'On-device AI (built into this browser, private and free)', 'device-dl':'On-device AI (downloads once, then private and free)', cloud:'Free cloud tutor (Gemma on Cloudflare)', offline:'Offline tutor (answers from this course)'};
 
 const TUTOR_RULES = 'You are the McLearn tutor, a patient expert teacher in a free study app. Use plain language, short paragraphs and a small example when it helps. Base your answer on the COURSE PASSAGES. If they do not cover the question, say so, give a careful general answer and suggest checking official sources. Never invent test rules, passing scores or laws. Keep it under 200 words.';
@@ -35,7 +35,7 @@ async function askDevice(sys, prompt){
   const s = await LM.clone(); try { return await s.prompt(sys + '\n\n' + prompt); } finally { s.destroy && s.destroy(); }
 }
 async function askCloud(c, ctx, msgs){
-  const r = await fetch(API + 'tutor', {method:'POST', headers:{'content-type':'application/json'}, body:JSON.stringify({course:c ? c.title : '', context:ctx, messages:msgs})});
+  const r = await fetch(API + 'tutor', {method:'POST', headers:{'content-type':'application/json', ...(typeof CL !== 'undefined' && CL.token ? {authorization:'Bearer ' + CL.token} : {})}, body:JSON.stringify({course:c ? c.title : '', context:ctx, messages:msgs})});
   const j = await r.json().catch(() => ({})); if (!r.ok) throw new Error(j.error || 'The cloud tutor is unavailable.'); return j.answer;
 }
 function passages(c, q, n){ return c ? profSearch(c, q, n || 5) : []; }
@@ -81,7 +81,7 @@ CV.tutor = c => {
   return `<p class="small"><a href="#course-${c.slug}">${esc(c.title)}</a>${l ? ` · <a href="#lesson-${c.slug}-${TUT.lesson}">Lesson ${TUT.lesson + 1}</a>` : ''}</p><h1 tabindex="-1">AI tutor</h1>
   <p class="muted reading">Ask anything about ${l ? `<b>${esc(l.title)}</b> or ` : ''}this course. The tutor teaches from the course's own lessons and shows you where to read more. It can also quiz you and explain your mistakes.</p>
   <section class="band"><p class="small" style="margin:0" id="tstat">${TUT.ready ? `<b>Tutor:</b> ${esc(ENGINE_LABEL[eng])}` : 'Checking which free tutor this device can use…'}</p>
-  ${TUT.ready && eng === 'offline' && TUT.cloud && S.tutorMode !== 'offline' && !S.tutorCloud ? `<div class="note small" style="margin-top:10px"><b>Want fuller, conversational answers?</b> Turn on the free cloud tutor. Your question and the related lesson text go to McLearn's server and Cloudflare's AI to write the answer. Nothing else is sent, and nothing is used for advertising. <div class="row" style="margin-top:8px"><button class="btn sm" data-act="tutorCloudOn">Turn on the cloud tutor</button></div></div>` : ''}
+  ${TUT.ready && eng === 'offline' && TUT.cloud && S.tutorMode !== 'offline' && !S.tutorCloud && !(typeof isU13 === 'function' && isU13()) ? `<div class="note small" style="margin-top:10px"><b>Want fuller, conversational answers?</b> Turn on the free cloud tutor (ages 13 and up). Your question and the related lesson text go to McLearn's server and Cloudflare's AI to write the answer. Personal details are removed first, nothing is stored, and nothing is used for advertising. <div class="row" style="margin-top:8px"><button class="btn sm" data-act="tutorCloudOn">Turn on the cloud tutor</button></div></div>` : ''}
   <div class="row" style="margin-top:10px"><label class="small" for="tmode">Tutor mode</label><select id="tmode" data-act="tutorMode" style="width:auto">${opt('auto', S.tutorMode, 'Best free option')}${opt('offline', S.tutorMode, 'Offline only')}</select>
   ${S.tutorCloud ? '<button class="btn sm ghost" data-act="tutorCloudOff">Turn off the cloud tutor</button>' : ''}</div></section>
   <section class="band" id="tchatwrap"><div class="chat" id="tchat" aria-live="polite">${TUT.msgs.length ? chatHTML(c) : '<p class="muted">Start with a question, or tap one of these:</p>'}</div>
@@ -162,7 +162,8 @@ Object.assign(A, {
   tutorAsk(b){ tutorSend(b.dataset.q); },
   tutorClear(){ TUT.msgs = []; TUT.quiz = null; redraw(); },
   tutorMode(t){ S.tutorMode = t.value === 'offline' ? 'offline' : 'auto'; save(); redraw(); },
-  tutorCloudOn(){ S.tutorCloud = true; save(); toast('The free cloud tutor is on. You can turn it off here at any time.'); redraw(); },
+  tutorCloudOn(){ if (typeof isU13 === 'function' && isU13()) { toast('The cloud tutor is for learners 13 and older. The offline tutor still works.'); return; }
+    ask('The cloud tutor is for learners 13 and older. Your question and the related lesson text are sent to McLearn\'s server and Cloudflare Workers AI to write the answer. Personal details such as emails and phone numbers are removed first, and nothing is stored. Please don\'t type your full name, address or school.', () => { S.tutorCloud = true; save(); toast('The free cloud tutor is on. You can turn it off here at any time.'); redraw(); }, 'I am 13 or older. Turn it on'); },
   tutorCloudOff(){ S.tutorCloud = false; save(); redraw(); },
   tutorListen(){ if (SPK.on) { speakStop(); return; } speakStart(() => [...document.querySelectorAll('#tlast :is(p, li):not(.tiny)')]); },
   tutorReadBox(b){ if (SPK.on) { speakStop(); return; } const box = b.closest('.tutorbox'); speakStart(() => [...box.querySelectorAll(':scope > p:not(.small), :scope li')]); },

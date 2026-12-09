@@ -145,8 +145,8 @@ const PRINTS = [
   ['bookmarks', 'Study-tip bookmarks', 'Reach the Explorer level', p => p >= 100],
   ['stickers', 'My badge sticker sheet', 'Earn your first badge', () => typeof earnedBadges === 'function' && earnedBadges().length > 0],
   ['streakaward', 'Study streak award', 'Study 7 days in a row', () => typeof bestStreak === 'function' && bestStreak() >= 7],
-  ['levelaward', 'Level-up certificate', 'Reach the Achiever level', p => p >= 300],
-  ['halloffame', 'Hall of fame certificate', 'Reach the Master level', p => p >= 3000]
+  ['levelaward', 'Level-up award', 'Reach the Achiever level', p => p >= 300],
+  ['halloffame', 'Hall of fame award', 'Reach the Master level', p => p >= 3000]
 ];
 function rewardDoc(id){
   const nm = esc(S.name || 'Learner'), p = points(), lv = LEVELS[levelOf(p)][1], date = esc(new Date().toLocaleDateString(undefined, {year:'numeric', month:'long', day:'numeric'}));
@@ -155,8 +155,8 @@ function rewardDoc(id){
   if (id === 'bookmarks') return ['Study-tip bookmarks', `<div class="cards" style="grid-template-columns:repeat(4,1fr)">${TIPS.slice(0, 8).map((t, k) => `<div class="wcard" style="min-height:4.6in;justify-content:space-between"><b style="font-size:1.1em">McLearn</b><span>${esc(t)}</span><span class="tiny">Tip ${k + 1} · ${esc(CONTACT.web)}</span></div>`).join('')}</div>`, true];
   if (id === 'stickers') { const bs = earnedBadges(); return ['My badge sticker sheet', `<h1>${nm}'s badges</h1><p class="small">Cut out each badge, or print on sticker paper.</p><div class="stick">${bs.map(b => `<div><b>★</b><span>${esc(b.name)}</span></div>`).join('')}</div>`, false]; }
   if (id === 'streakaward') return ['Study streak award', award('Study Streak Award', `for studying ${bestStreak()} days in a row. Small steps, every day.`), true];
-  if (id === 'levelaward') return ['Level-up certificate', award(`${lv} Level`, `for earning ${p.toLocaleString()} learning points with McLearn Media`), true];
-  if (id === 'halloffame') return ['Hall of fame certificate', award('McLearn Hall of Fame', `for reaching the ${lv} level with ${p.toLocaleString()} learning points, ${S.completedLessons.length} lessons and ${S.questionAttempts.toLocaleString()} practice questions`), true];
+  if (id === 'levelaward') return ['Level-up award', award(`${lv} Level`, `for earning ${p.toLocaleString()} learning points with McLearn Media`), true];
+  if (id === 'halloffame') return ['Hall of fame award', award('McLearn Hall of Fame', `for reaching the ${lv} level with ${p.toLocaleString()} learning points, ${S.completedLessons.length} lessons and ${S.questionAttempts.toLocaleString()} practice questions`), true];
   return null;
 }
 

@@ -6,9 +6,9 @@ NAV.splice(NAV.findIndex(n => n[0] === 'preferences'), 0, ['help', 'Help and how
 
 const GUIDE = [
   ['Start here', 'Find your way around', [
-    'On a phone, use the tabs at the bottom of the screen, or the menu button (☰) at the top left for everything else. On a tablet or computer, the menu is on the left.',
+    'The app has five areas: Home, Learn, Practice, My progress and My account. On a phone they are the tabs at the bottom of the screen; the menu button (☰) at the top left lists everything in each area. On a tablet or computer, the menu is on the left. Teachers and course authors will find their tools under Instructor workspace at the bottom of the menu.',
     'Home is your dashboard. It shows your next step, your progress and the two learning divisions: Academic and exam prep, and McLearn originals.',
-    'Add your name in Settings if you want the app to greet you. You do not need an account, and nothing you do is sent to a server.']],
+    'Add your name in Settings if you want the app to greet you. You do not need an account. Without one, everything you do stays on this device. The one exception is the optional cloud tutor (ages 13 and up), which you switch on yourself: it sends your question and the related lesson text to McLearn\'s server and Cloudflare Workers AI to write an answer. See the Privacy notice.']],
   ['Discover and choose', 'Find a course', [
     'Open Explore to see every course. Type in the search box, or filter by division, level or topic.',
     'Pick the topics you care about on the Home page, and Explore will list matching courses first.',
@@ -22,7 +22,7 @@ const GUIDE = [
   ['Practice', 'Practice and take timed exams', [
     'Open the Practice lab to answer questions from any course, or choose Mixed review to practice across courses.',
     'After each answer you see whether it was right and why. On a keyboard, press A, B, C or D to answer.',
-    'Exam courses have a timed practice exam that copies the real test: the same number of questions, the same time limit and sections, and no feedback until you submit. The clock keeps running if you leave the page. On a keyboard, use the left and right arrow keys to move between questions.',
+    'Exam courses have a full-length timed practice exam with the same number of questions and sections as the real test and no feedback until you submit. There is also a half-length version, clearly labeled as shorter than the real test. Where the real test gives one shared time block for everything, the course page says how the practice splits that time. The clock keeps running if you leave the page. On a keyboard, use the left and right arrow keys to move between questions.',
     'After any practice set, choose Practice the ones you missed to review your weak spots.']],
   ['Apply', 'Build your portfolio', [
     'Most lessons end with an Apply it task. Write your work there and press Save to my portfolio.',
@@ -46,17 +46,17 @@ const GUIDE = [
 ];
 
 const FAQ = [
-  ['Is McLearn Learning HQ free?', 'Yes. There is no account, subscription or payment. Everything runs in your browser.'],
-  ['Where is my progress saved?', 'Only in this browser on this device. It is not sent anywhere. If you use another device or browser, it starts empty until you restore a backup there.'],
+  ['Is McLearn Media Learning Headquarters free?', 'Yes. There is no subscription and no payment, and you never need to enter card details. An account is optional and free. McLearn Media Learning Headquarters is not affiliated with other similarly named services or apps.'],
+  ['Where is my progress saved?', 'In this browser on this device. Without an account it is not sent anywhere. With a free account, a copy is kept in your account so it syncs between devices. If you use another device or browser, it starts empty until you restore a backup there.'],
   ['How do I move my progress to a new phone or computer?', 'On the old device, open Settings and press Download backup file (or Copy backup text). On the new device, open Settings and use Restore from a backup.'],
   ['My progress disappeared. What happened?', 'Progress is erased when browser data is cleared, in private or incognito windows, and on iPhone and iPad when a website is not visited for several weeks. Installing the app to your home screen protects it on iPhone and iPad. Restore your latest backup file from Settings.'],
-  ['Does it work without the internet?', 'Yes. After your first visit while online, the app, the courses and these help pages are saved on your device. Progress keeps saving offline. An Offline badge appears at the top while you are disconnected. Ask AI needs the internet.'],
+  ['Does it work without the internet?', 'Yes. After your first visit while online, the app and these help pages are saved on your device, and each course is saved the first time you open it. To save every course at once, open Settings and press Save every course for offline use. Progress keeps saving offline. An Offline badge appears at the top while you are disconnected. Ask AI needs the internet.'],
   ['How do I install it as an app?', 'Open Settings and look under This device, Install as an app. It shows the steps for your device: Share then Add to Home Screen on iPhone and iPad, Install in the menu on Android, Chromebook, Windows and Linux, and File then Add to Dock in Safari on a Mac.'],
   ['The read-aloud has no sound.', 'Turn up your device\'s volume and check the mute or silent switch. On iPhone, the ring/silent switch can silence it. Check that a voice is installed in your device\'s speech or text-to-speech settings, then try Test the voice in Settings.'],
   ['Can I change the reading voice or speed?', 'Yes. In Settings, This device, choose any voice installed on your device and a speed. You can also change the speed beside the Listen button in each lesson.'],
   ['The text is too small or too large.', 'The app follows your device\'s text size and zoom. You can also choose Larger or Largest under Settings, This device.'],
   ['How do I switch between light and dark?', 'The moon button at the top switches it. In Settings, Appearance, choose Match my device to follow your device again.'],
-  ['How do timed practice exams work?', 'They copy the real test\'s number of questions, time limit and sections. You can flag questions and move around within a section. Answers and explanations appear only after you submit. Unanswered questions count as wrong, and the clock keeps running if you leave the page. You get a warning with 5 minutes left.'],
+  ['How do timed practice exams work?', 'The full-length exam has the real test\'s number of questions and sections and a matching time limit; the half-length version is labeled as shorter. A few tests (PLT, Teaching Reading 5205 and Foundations of Reading) give one shared time block on test day, so the course page says how the practice splits it. You can flag questions and move around within a section. Answers and explanations appear only after you submit. Unanswered questions count as wrong, and the clock keeps running if you leave the page. You get a warning with 5 minutes left.'],
   ['Is my practice score my real exam score?', 'No. It is a practice estimate. Real exams convert points to a scaled score that changes by test form and state.'],
   ['Are these courses official or accredited?', 'No. Exam programs are independent study materials, not affiliated with or endorsed by ETS, Pearson, ACT or College Board. Completion records are personal records, not certifications, licenses or academic credit. Always confirm requirements with the official organization.'],
   ['How do I mark a lesson complete, or undo it?', 'Press Mark lesson complete at the end of the lesson. Press it again to undo.'],
@@ -64,6 +64,8 @@ const FAQ = [
   ['What keyboard shortcuts are there?', 'A, B, C and D answer a question. In a timed exam, the left and right arrow keys move between questions. Escape closes the menu or stops read-aloud. Tab moves between buttons and links.'],
   ['What happens when I use Ask AI?', 'Nothing is sent until you choose a service. Then your question opens in that service in your browser or app, under its own terms and privacy policy. Only the text in the box is sent, and you can edit it first. AI answers can be wrong, so check important facts against your lesson and official sources.'],
   ['Can I use Ask AI during a timed exam?', 'No. It is turned off during timed exams, as it would be on the real test. Use it while you study and after you check your answers.'],
+  ['I forgot my account password.', 'Open Account, press Forgot your password, and enter your username, one of the recovery codes you saved when you made the account, and a new password. Each code works once. You can make a new set of codes on the Account page at any time. Without a code, nobody can reset it, because accounts have no email: make a new account and restore a backup file.'],
+  ['Can children use the cloud tutor?', 'No. The cloud tutor is for learners 13 and older, and accounts made for children under 13 cannot turn it on. The offline tutor, which answers only from the course lessons and sends nothing, works for everyone.'],
   ['How do I start over?', 'Open Settings and press Erase everything. Download a backup first if you might want your progress later.']
 ];
 
@@ -98,7 +100,7 @@ function filterHelp(){
   const c = document.getElementById('hcount'); if (c) c.textContent = q ? (n ? `${n} result${n === 1 ? '' : 's'} for "${q}"` : `No results for "${q}". Try a shorter word${navigator.onLine === false ? '' : ', or use Ask AI below'}.`) : '';
 }
 V.help = () => `<h1 tabindex="-1">Help and how-to</h1>
-  <p class="muted">How to use McLearn Learning HQ, answers to common questions, and AI help. These pages work offline.</p>
+  <p class="muted">How to use McLearn Media Learning Headquarters, answers to common questions, and AI help. These pages work offline.</p>
   <div class="band" style="padding:14px 18px"><label for="hq">Search help</label><input id="hq" type="search" data-help="q" value="${esc(UIH.q)}" placeholder="For example: backup, timer, listen, install" autocomplete="off" enterkeyhint="search">
   <p id="hcount" class="small muted" role="status" style="margin:6px 0 0"></p></div>
   <nav class="chips" aria-label="Help sections" style="margin:4px 0 18px"><a class="chip" href="#help" data-jump="guide">How to use the app</a><a class="chip" href="#help" data-jump="faq">Questions and answers</a><a class="chip" href="#help" data-jump="askai">Ask AI</a></nav>

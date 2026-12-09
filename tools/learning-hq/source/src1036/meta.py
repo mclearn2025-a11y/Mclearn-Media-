@@ -45,6 +45,6 @@ META = {
     ],
     "reviewed": "2026-12-09",
     "reviewStatus": "Complete course written to the published outline for the enhanced ACT. Section lengths, timing and scoring follow ACT's published information on the enhanced ACT (linked under Sources), checked on the date below. Every lesson lists its sources. No experienced ACT instructor has reviewed it yet; an independent expert review is planned, and reported errors are corrected as they come in. This is independent study preparation, not affiliated with or endorsed by ACT, Inc., and practice scores here are not official scores.",
-    "finalTest": {"count": 60, "note": "Superseded by the timed full-length exam."},
+    "finalTest": {"count": 60, "note": "Not shown to learners. Exam courses use the timed practice exam instead, which has the same number of questions, time limit and sections as the real test; a half-length version is labeled as shorter."},
     "bankSegments": [196, 479, 555, 631, 731, 831, 931, 1000, 1243],
 }

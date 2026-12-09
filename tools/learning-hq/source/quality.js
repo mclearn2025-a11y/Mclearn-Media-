@@ -85,7 +85,7 @@ function reportTarget(b){
   return {c, text:L.join('\n'), label:d.where === 'lesson' ? 'lesson' : 'question'};
 }
 const reportMail = r => { if (REQUEST_EMAIL) location.href = `mailto:${REQUEST_EMAIL}?subject=${encodeURIComponent('Problem report: ' + r.course + ' (' + r.kind + ')')}&body=${encodeURIComponent(reportText(r))}`; };
-const reportText = r => `Problem: ${r.kind}\n\n${r.where}\n\nWhat I noticed:\n${r.note || '(no details given)'}\n\nPage: ${r.page}\nReported: ${new Date(r.date).toLocaleString()}\nSent from McLearn Media Learning HQ.`;
+const reportText = r => `Problem: ${r.kind}\n\n${r.where}\n\nWhat I noticed:\n${r.note || '(no details given)'}\n\nPage: ${r.page}\nReported: ${new Date(r.date).toLocaleString()}\nSent from McLearn Media Learning Headquarters.`;
 function reportDialog(b){
   const t = reportTarget(b); if (!t) return;
   const m = document.createElement('div'); m.className = 'modal';

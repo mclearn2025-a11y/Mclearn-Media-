@@ -295,7 +295,7 @@ function readinessView(c){
     ${officialView(c, E)}
     <h3>Timed practice exam</h3>
     ${avail ? `<p>Same number of questions, same time limit, the same mix of categories${E.sections.length > 1 ? ' and the same sections in order' : ''}. No answers are shown until you submit.</p>
-      <div class="row">${live ? `<a class="btn" href="#practice-${c.slug}">Resume the exam in progress</a>` : `<button class="btn" data-act="startExam" data-k="${c.slug}">Start the full-length exam (${examQ(E)} questions, ${fmtMin(examMin(E))})</button><button class="btn quiet" data-act="startExam" data-k="${c.slug}" data-half="1">Half-length (${Math.round(examQ(E) / 2)} questions, ${fmtMin(examMin(E) / 2)})</button>`}</div>`
+      <div class="row">${live ? `<a class="btn" href="#practice-${c.slug}">Resume the exam in progress</a>` : `<button class="btn" data-act="startExam" data-k="${c.slug}">Start the full-length exam (${examQ(E)} questions, ${fmtMin(examMin(E))})</button><button class="btn quiet" data-act="startExam" data-k="${c.slug}" data-half="1">Half-length practice (${Math.round(examQ(E) / 2)} questions, shorter than the real test)</button>`}</div>`
       : `<div class="empty">The full-length timed exam opens once the complete version of this course is built, because it needs at least ${examQ(E)} questions in the right mix. This course has ${nQuestions(c)} right now.</div>`}
     <h3>Readiness estimate</h3>
     <div class="ready ${status[1]}"><b>${esc(status[0])}</b>${g ? `<div class="meter" role="img" aria-label="Likely range ${g.lo} to ${g.hi} percent"><i style="margin-left:${g.lo}%;width:${Math.max(2, g.hi - g.lo)}%"></i></div>` : ''}<span class="small">${esc(status[2] + cover)}</span></div>

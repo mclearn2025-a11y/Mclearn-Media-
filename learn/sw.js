@@ -1,13 +1,28 @@
 "use strict";
 // Offline support for McLearn Media Learning HQ. Bump VERSION on every release.
-const VERSION = "mclearn-hq-v124-2026-12-09-roadmap";
-const CORE = ["./", "./index.html", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "./fonts/inter-latin-wght-normal.woff2", "./fonts/fraunces-latin-wght-normal.woff2", "./media.json", "./courses/praxis5358.json", "./courses/praxis5412.json", "./courses/praxis5362.json", "./courses/praxis5355.json", "./courses/act.json", "./courses/sat.json", "./courses/entrepreneurship.json", "./courses/filmmaking.json", "./courses/music.json", "./courses/publishing.json", "./courses/ai.json", "./courses/leadership.json", "./courses/for890.json", "./courses/praxis_plt.json", "./courses/praxis5752.json", "./courses/praxis5205.json", "./courses/workkeys.json"];
+const VERSION = "mclearn-hq-v125-2026-12-09-audit-fixes";
+const CORE = ["./", "./index.html", "./app-0c73becf6b10.js", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "./fonts/inter-latin-wght-normal.woff2", "./fonts/fraunces-latin-wght-normal.woff2", "./media.json"];
+// Course files are not downloaded at install. Each one is cached the first time a learner opens it, and courses
+// already cached are carried into the new cache on every update, so offline study keeps working.
 
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
 });
 self.addEventListener("activate", e => {
-  e.waitUntil(caches.keys().then(keys => Promise.all(keys.filter(k => k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim()));
+  e.waitUntil((async () => {
+    const keys = (await caches.keys()).filter(k => k !== VERSION), fresh = await caches.open(VERSION);
+    for (const k of keys) {
+      if (!k.startsWith("mclearn-hq-")) continue;
+      const old = await caches.open(k);
+      for (const req of await old.keys()) {
+        if (!/\/courses\/[^/]+\.json$/.test(new URL(req.url).pathname) || await fresh.match(req)) continue;
+        try { const r = await fetch(req, {cache: "no-store"}); if (r && r.ok) await fresh.put(req, r); else { const o = await old.match(req); if (o) await fresh.put(req, o); } }
+        catch (err) { const o = await old.match(req); if (o) await fresh.put(req, o); }
+      }
+    }
+    await Promise.all(keys.map(k => caches.delete(k)));
+    await self.clients.claim();
+  })());
 });
 // Network first for the page so updates arrive; cache first for everything else.
 self.addEventListener("fetch", e => {

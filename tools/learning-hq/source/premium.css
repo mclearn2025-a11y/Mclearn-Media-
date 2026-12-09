@@ -207,3 +207,23 @@ h3{font-weight:600}
 .rm-mini{padding:2px 10px;min-height:0}
 .rm-list{columns:2;gap:24px}@media (max-width:560px){.rm-list{columns:1}.rm-now{grid-template-columns:1fr}.rm-ladder{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (forced-colors:active){.rm-ladder .cur{border-color:Highlight}.rm-ladder .done .dot,.rm-ladder .cur .dot{forced-color-adjust:none;background:Highlight;color:HighlightText}}
+/* Instructor workspace: kept apart from the five learner areas */
+.navx{margin-top:14px;border-top:1px solid var(--line, rgba(0,0,0,.12));padding-top:8px}
+.navx > summary{cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;min-height:44px}
+.navx > summary::-webkit-details-marker{display:none}
+.navx > summary::after{content:"+";font-size:1rem}
+.navx[open] > summary::after{content:"–"}
+.navxp{padding:0 10px;margin:0 0 4px}
+.stats:empty{display:none}
+/* Goal-first home */
+.aims{margin-top:18px}
+.aimgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-top:12px}
+.aim{display:flex;flex-direction:column;gap:4px;text-align:left;min-height:88px;padding:14px 16px;border-radius:14px;border:1.5px solid var(--line, rgba(0,0,0,.14));background:var(--paper);color:var(--ink);font:inherit;cursor:pointer}
+.aim b{font-size:1.05rem}
+.aim span{color:var(--muted);font-size:.9rem}
+.aim:hover,.aim:focus-visible{border-color:var(--brand);background:var(--brand-soft)}
+.aim-now{margin:14px 0 0}
+.rec-codes .codes{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px;list-style:none;padding:0;margin:12px 0}
+.rec-codes code{font-size:1.05rem;letter-spacing:.06em}
+.cert-status{margin-top:8px}
+.verify-stamp{border-left:4px solid var(--brand);padding:10px 14px}

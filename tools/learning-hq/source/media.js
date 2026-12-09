@@ -53,7 +53,7 @@ function videoScript(c, i){
   if (ex.length) S1.push(['SHOW ME: WORKED EXAMPLE', ex.slice(0, 3).join('\n\n') + '\n[ON SCREEN: walk through each step as you say it]']);
   if ((l.terms || []).length) S1.push(['KEY TERMS RECAP', l.terms.map(t => `${t.t}: ${t.d}`).join('\n')]);
   if (q) S1.push(['CHECK YOURSELF', `Pause the video and answer this:\n${q.q}\n${q.choices.map((x, n) => 'ABCD'[n] + ') ' + x).join('\n')}\n[PAUSE 3 SECONDS]\nThe answer is ${'ABCD'[q.answer]}: ${q.choices[q.answer]}. ${q.explanation}`]);
-  S1.push(['CLOSE (about 15 seconds)', `That's ${l.title}. Open the McLearn Learning HQ app to do the quick check, try the practice exercises and ask the AI tutor anything you're unsure about.${nx ? ` Next up: "${nx.title}."` : ' You have reached the end of this course. Take the final practice test next.'} See you there.`]);
+  S1.push(['CLOSE (about 15 seconds)', `That's ${l.title}. Open the McLearn Media Learning Headquarters app to do the quick check, try the practice exercises and ask the AI tutor anything you're unsure about.${nx ? ` Next up: "${nx.title}."` : ' You have reached the end of this course. Take the final practice test next.'} See you there.`]);
   const words = S1.reduce((n, s) => n + wordsIn(s[1].replace(/\[[^\]]*\]/g, '')), 0);
   return {parts:S1, words, min:Math.max(1, Math.round(words / 140))};
 }
@@ -68,7 +68,7 @@ V.studio = () => {
   return `<h1 tabindex="-1">Video studio</h1><p class="muted reading">For McLearn Media staff. Every lesson has a ready-to-record video script written from the lesson itself. Record it, upload it free to YouTube, then paste the link here so the video appears at the top of the lesson for every learner.</p>
   <section class="band"><div class="row"><label for="stc">Course</label><select id="stc" data-act="studioCourse" style="width:auto">${courses.filter(x => FULL[x.id]).map(x => opt(x.id, c.id, x.title)).join('')}</select>
     <button class="btn sm quiet" data-act="studioAll">Download all ${c.lessons.length} scripts</button></div>
-    <p class="small" style="margin-top:10px">${have} of ${c.lessons.length} lessons have a video. Learners can always listen to any lesson with their device's voice.</p></section>
+    <p class="small" style="margin-top:10px">${have} of ${nLessons(c)} lessons have a video. Learners can always listen to any lesson with their device's voice.</p></section>
   <section class="band"><h2>Lessons</h2><ol class="lessons">${c.lessons.map((l, i) => { const md = lessonMedia(c, i), s = videoScript(c, i), cur = (cm[i] || {}).youtube || '';
     return `<li class="${md.yt ? 'done' : ''}"><span class="n" aria-hidden="true">${md.yt ? '▶' : i + 1}</span><div><b>${esc(l.title)}</b><small>Script: about ${s.min} min · ${md.yt ? 'video live' : 'no video yet'}</small>
       <div class="row" style="margin-top:6px"><label class="sr" for="yt${i}">YouTube link for lesson ${i + 1}</label><input id="yt${i}" data-yt="${i}" value="${esc(cur)}" placeholder="Paste YouTube link" style="flex:2 1 200px">

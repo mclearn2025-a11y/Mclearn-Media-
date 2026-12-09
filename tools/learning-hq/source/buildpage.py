@@ -1,10 +1,29 @@
 import sys
 sh=open('shell.html').read()
-data=open('proto/courses.js').read()+"\n"+open('data.js').read()+"\n"+open('app.js').read().replace('/*EXAM*/', open('exam.js').read()).replace('/*DEVICE*/', '\n'.join(open(f).read() for f in ['device.js','charts.js','help.js','coach.js','professor.js','info.js','science.js','quality.js','i18n.js','tutor.js','media.js','intro.js','cloud.js','social.js','district.js','pack.js','classkit.js','records.js','rewards.js','cert.js','instructor.js','guide.js','prices.js','art.js','report.js','roadmap.js'] if __import__('os').path.exists(f)))
+data=open('proto/courses.js').read()+"\n"+open('data.js').read()+"\n"+open('app.js').read().replace('/*EXAM*/', open('exam.js').read()).replace('/*DEVICE*/', '\n'.join(open(f).read() for f in ['device.js','charts.js','help.js','coach.js','professor.js','info.js','science.js','quality.js','i18n.js','tutor.js','media.js','intro.js','cloud.js','social.js','district.js','pack.js','classkit.js','records.js','rewards.js','cert.js','instructor.js','guide.js','prices.js','art.js','report.js','roadmap.js','verify.js','offline.js'] if __import__('os').path.exists(f)))
 css=open('style.css').read()
 if __import__('os').path.exists('premium.css'):
     prem=open('premium.css').read(); mk='/* ===== ACCESSIBILITY'
     css=css.replace(mk,prem+'\n'+mk,1) if mk in css else css+'\n'+prem
-out=sh.replace('/*CSS*/',css).replace('/*DATA*/',data)
+# The app script ships as its own file, app-<hash>.js, next to the page. The hash in the name changes with
+# every change, so browsers and the offline cache never mix an old script with a new page. Old copies are removed
+# and learn/sw.js is pointed at the new file. Pass --inline to build a single self-contained page instead.
+import hashlib, os, re, glob
+js='"use strict";\n'+data
+if '--inline' in sys.argv:
+    out=sh.replace('/*CSS*/',css).replace('/*DATA*/',data)
+else:
+    name='app-'+hashlib.sha256(js.encode('utf-8')).hexdigest()[:12]+'.js'
+    d=os.path.dirname(os.path.abspath(sys.argv[1]))
+    out=re.sub(r'<script>\s*"use strict";\s*/\*DATA\*/\s*</script>', '<script src="'+name+'"></script>', sh.replace('/*CSS*/',css))
+    assert name in out, 'shell.html must end with the /*DATA*/ script block'
+    for old in glob.glob(os.path.join(d,'app-*.js')):
+        if os.path.basename(old)!=name: os.remove(old)
+    open(os.path.join(d,name),'w').write(js)
+    sw=os.path.join(d,'sw.js')
+    if os.path.exists(sw):
+        t=open(sw).read()
+        t2=re.sub(r'"\./app-[0-9a-f]+\.js"', '"./'+name+'"', t) if re.search(r'"\./app-[0-9a-f]+\.js"', t) else t.replace('"./index.html", ', '"./index.html", "./'+name+'", ',1)
+        if t2!=t: open(sw,'w').write(t2)
 open(sys.argv[1],'w').write(out)
 print(len(out))

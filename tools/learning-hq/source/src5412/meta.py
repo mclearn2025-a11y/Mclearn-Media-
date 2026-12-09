@@ -48,14 +48,7 @@ META = {
     ],
     "reviewed": "2026-12-09",
     "reviewStatus": 'Complete course written to the published outline for Praxis 5412. The category names and approximate question counts come from public summaries of the ETS Study Companion and have not yet been checked line by line against the official document (linked under Sources), so confirm exact figures there. Every lesson lists its sources. No practicing school administrator has reviewed it yet; an independent expert review is planned, and reported errors are corrected as they come in. Lessons on law and policy carry a dated notice; laws and rules change, so confirm current federal and state requirements before acting on them. This is independent study preparation, not affiliated with or endorsed by ETS, and practice scores here are not official scores.',
-    "finalTest": {
-        "count": 60,
-        "note": (
-            "A full-length practice test of 60 questions drawn from the course question bank, roughly in the "
-            "proportions of the published test categories. The real test is longer, so treat this as a check on your "
-            "content knowledge rather than a score prediction."
-        ),
-    },
+    "finalTest": {"count": 60, "note": "Not shown to learners. Exam courses use the timed practice exam instead, which has the same number of questions, time limit and sections as the real test; a half-length version is labeled as shorter."},
     "legalNotice": {"date": "December 2026", "text": "This lesson summarizes U.S. federal law and guidance as of {date}. Statutes, regulations, court decisions and agency guidance change, and states add their own rules. It is study material for the exam, not legal advice. Before applying any procedure with real students, check current federal and state rules and your district's policies, and ask your district's legal counsel when in doubt.",
         "lessons": ['Student privacy, records and confidentiality', "Students' rights and constitutional law in schools", 'Special education and English learner law for leaders', 'Policy, governance and the district context']},
     "bankSegments": [163, 486, 586, 686, 786, 886, 1000],

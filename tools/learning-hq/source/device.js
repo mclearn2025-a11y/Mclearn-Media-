@@ -88,10 +88,10 @@ addEventListener('offline', () => { netState(); toast('You are offline. Lessons 
 /* ---- Install on any platform ---- */
 let installEvt = null;
 addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvt = e; if (location.hash === '#preferences') redraw(); });
-addEventListener('appinstalled', () => { installEvt = null; document.documentElement.classList.add('installed'); toast('Installed. Open McLearn HQ from your home screen, dock or app list.'); });
+addEventListener('appinstalled', () => { installEvt = null; document.documentElement.classList.add('installed'); toast('Installed. Open McLearn Media from your home screen, dock or app list.'); });
 function installHelp(){
   if (DEV.installed()) return '<p class="ok">You are using the installed app. It opens from your home screen, dock or app list and works offline.</p>';
-  if (installEvt) return '<p>Add McLearn HQ to this device as an app, with its own icon and window. It works offline.</p><button class="btn" data-act="install">Install the app</button>';
+  if (installEvt) return '<p>Add McLearn Media to this device as an app, with its own icon and window. It works offline.</p><button class="btn" data-act="install">Install the app</button>';
   if (DEV.ios) return '<p><b>iPhone or iPad:</b> tap the <b>Share</b> button, then <b>Add to Home Screen</b>. This works in Safari, and in Chrome and Edge on iOS 16.4 or later.</p>';
   if (DEV.mac && DEV.safari) return '<p><b>Safari on a Mac:</b> choose <b>File</b>, then <b>Add to Dock</b> (macOS Sonoma or later).</p>';
   if (DEV.firefox && DEV.android) return '<p><b>Firefox on Android:</b> open the menu (⋮), then choose <b>Install</b> or <b>Add to Home screen</b>.</p>';
@@ -107,7 +107,7 @@ function deviceSettings(){
   if (mq('(forced-colors: active)')) sys.push('high contrast colors');
   sys.push(mq('(pointer: coarse)') ? 'touch screen' : 'mouse or trackpad');
   return `<section class="band"><h2>This device</h2>
-  <p class="muted small">McLearn HQ follows this device's own settings. Right now it is using: ${esc(sys.join(', '))}, and ${esc(DEV.lang)} for dates and times.</p>
+  <p class="muted small">McLearn Media follows this device's own settings. Right now it is using: ${esc(sys.join(', '))}, and ${esc(DEV.lang)} for dates and times.</p>
   <div class="form"><div><label for="tsz">Text size</label><select id="tsz" data-act="textSize">${opt('device', S.textSize, 'Match my device')}${opt('large', S.textSize, 'Larger')}${opt('xlarge', S.textSize, 'Largest')}</select>
   <p class="tiny muted" style="margin-top:6px">Your device's text size and zoom always apply too.</p></div>
   ${DEV.speech ? `<div><label for="vc">Read-aloud voice</label><select id="vc" data-act="voice">${opt('', S.voice, 'My device default')}${vs.map(v => opt(v.voiceURI, S.voice, v.name + ' (' + v.lang + ')')).join('')}</select></div>

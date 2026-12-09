@@ -51,7 +51,7 @@ META = {
     ],
     "reviewed": "2026-12-09",
     "reviewStatus": "Complete course written to the published format of the Praxis PLT tests. The categories and their approximate shares come from public summaries of the ETS Study Companions and have not been checked line by line against the official PDFs (linked under Sources), so confirm exact figures there. Every lesson lists its sources. No licensed teacher educator has reviewed it yet; an independent expert review is planned, and reported errors are corrected as they come in. Lessons on law carry a dated notice; laws change, so confirm current federal and state requirements. This is independent study preparation, not affiliated with or endorsed by ETS, and practice scores here are not official scores.",
-    "finalTest": {"count": 60, "note": "Superseded by the timed full-length exam."},
+    "finalTest": {"count": 60, "note": "Not shown to learners. Exam courses use the timed practice exam instead, which has the same number of questions, time limit and sections as the real test; a half-length version is labeled as shorter."},
     "bankSegments": [474, 574, 674, 774, 874, 1000],
     "legalNotice": {"date": "December 2026", "text": "This lesson summarizes U.S. federal law and guidance as of {date}. Laws, regulations, court decisions and agency guidance change, and states add their own rules. It is study material for the exam, not legal advice. Before acting in a real situation, check current federal and state rules and your district's policies.",
         "lessons": ["Disabilities, IDEA, Section 504 and accommodations", "Ethics, law and the teacher's legal responsibilities"]},

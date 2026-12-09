@@ -178,7 +178,7 @@ function introAuto(c){
   const acad = c.division === 'academic', obj = (c.objectives || []).slice(0, 4);
   return [`Welcome to ${c.title}, from McLearn Media.`, c.tagline || '', c.description || '',
     obj.length ? `By the end, you will be able to: ${obj.map(o => String(o).replace(/\.$/, '')).join('; ')}.` : '',
-    `How to use it: go through the ${c.lessons.length} lessons in order. Check yourself with the quick checks, then use the practice questions${acad ? ' and the timed practice exam' : ''} to lock it in.`,
+    `How to use it: go through the ${nLessons(c)} lessons in order. Check yourself with the quick checks, then use the practice questions${acad ? ' and the timed practice exam' : ''} to lock it in.`,
     acad ? `This is independent study material, not made by or connected to ${c.publisher || 'the test publisher'}, and it is not an official score or license.` : 'Finishing this course is a McLearn learning record, not a license or academic credit.',
     "Let's begin."].filter(Boolean).join('\n');
 }

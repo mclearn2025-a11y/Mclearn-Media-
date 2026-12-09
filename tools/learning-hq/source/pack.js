@@ -19,7 +19,7 @@ CV.pack = c => {
   <p class="muted reading">Download the course to study offline or on paper. Files are made on your device; nothing is sent anywhere.</p>
   <section class="sec band"><h2>Complete study pack</h2><p>One file with everything you choose below. Open it in any browser, even offline. To print or make a PDF, open it and use your browser's Print command.</p>
     <fieldset style="border:0;padding:0;margin:0"><legend class="small"><b>Include</b></legend>
-    ${box('lessons', 'All lessons', `${c.lessons.length} lessons with examples, key terms, practice and sources`)}
+    ${box('lessons', 'All lessons', `${nLessons(c)} lessons with examples, key terms, practice and sources`)}
     ${box('glossary', 'Glossary A to Z', `${terms.length} terms`)}
     ${(c.written || []).length ? box('written', 'Written-response practice', `${c.written.length} tasks with scoring guides and model answers`) : ''}
     ${box('questions', 'Practice questions with an answer key', 'mixed across every topic')}</fieldset>
@@ -40,7 +40,7 @@ dt{font-weight:bold;margin-top:8px}dd{margin:0 0 6px 0}ol.q>li{margin:0 0 14px}o
 function packHTML(c){
   const P = PK.parts, terms = glossaryTerms(c), qs = P.questions ? printSet(c, PK.n === 'all' ? Infinity : PK.n).map(x => x.q) : [], W = P.written ? c.written || [] : [];
   const L = 'ABCDEFGH', date = new Date().toLocaleDateString(undefined, {year:'numeric', month:'long', day:'numeric'});
-  const toc = [P.lessons && ['lessons', `Lessons (${c.lessons.length})`], P.glossary && terms.length && ['glossary', 'Glossary'], W.length && ['written', 'Written-response practice'], qs.length && ['practice', `Practice questions (${qs.length})`], qs.length && ['key', 'Answer key']].filter(Boolean);
+  const toc = [P.lessons && ['lessons', `Lessons (${nLessons(c)})`], P.glossary && terms.length && ['glossary', 'Glossary'], W.length && ['written', 'Written-response practice'], qs.length && ['practice', `Practice questions (${qs.length})`], qs.length && ['key', 'Answer key']].filter(Boolean);
   let last = null;
   const lessons = c.lessons.map((l, i) => { const u = l.unit && l.unit !== last ? `<h2 id="u${i}">${esc(l.unit)}</h2>` : ''; last = l.unit;
     return `${u}<section class="lesson" id="l${i}"><h3>Lesson ${i + 1}. ${esc(l.title)}</h3>${l.objective ? `<p class="muted"><b>Goal:</b> ${esc(l.objective)}</p>` : ''}${paras(l.content)}

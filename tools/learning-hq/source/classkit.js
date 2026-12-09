@@ -3,7 +3,7 @@
    every printable a teacher needs to run that course as a class: syllabus, pacing calendar, lesson plans,
    student handouts (guided notes), worksheets, word wall cards, unit organizers, unit quizzes, a final
    practice exam, exit tickets, rubrics, attendance and sign-in sheets, a gradebook, a progress checklist,
-   a family letter with a return slip, a tri-fold brochure, an enrollment flyer, certificates and awards.
+   a family letter with a return slip, a tri-fold brochure, an enrollment flyer, completion records and awards.
    Each one opens the browser's Print dialog (print or save as PDF) or downloads as one HTML file.
    Nothing is sent to a server. Teacher details are kept in S.kit on this device. */
 I.classkit = '<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>';
@@ -89,8 +89,8 @@ const KDOCS = [
   ['letter', 'Family letter with return slip', 'Welcome letter for families or employers, with a signed return slip.', 'Reach families and the community'],
   ['brochure', 'Tri-fold brochure', 'A two-sided, three-panel course pamphlet. Print landscape, double-sided, flip on short edge.', 'Reach families and the community'],
   ['flyer', 'Enrollment flyer', 'A one-page flyer with tear-off contact strips.', 'Reach families and the community'],
-  ['certificate', 'Certificate of completion', 'A blank certificate to fill in for each learner who finishes.', 'Celebrate'],
-  ['awards', 'Award certificates', 'Six classroom awards: perfect attendance, most improved, star learner, streak champion, top project and helping hand.', 'Celebrate']
+  ['certificate', 'Course Completion Record', 'A blank completion record to fill in for each learner who finishes.', 'Celebrate'],
+  ['awards', 'Classroom awards', 'Six classroom awards: perfect attendance, most improved, star learner, streak champion, top project and helping hand.', 'Celebrate']
 ];
 
 const KB = {};
@@ -113,7 +113,7 @@ KB.syllabus = c => { const k = kitSet(), ss = kitSessions(c), wk = Math.ceil(ss.
 KB.pacing = c => { const ss = kitSessions(c), ds = kitDates(ss.length), k = kitSet();
   return kHead(c, `${c.title}: pacing calendar`) + `<p class="small">${ss.length} sessions of about ${k.minutes} minutes, ${k.days} a week.${k.start ? '' : ' Set a start date in the class kit to fill in the dates.'} Each lesson session uses the lesson plan, handout, worksheet and exit ticket for that lesson.</p>
   <table class="grid"><thead><tr><th class="num">#</th><th>Date</th><th>Session</th><th>Materials</th><th class="chk">Done</th></tr></thead><tbody>
-  ${ss.map((s, n) => `<tr><td class="num">${n + 1}</td><td>${esc(kDate(ds[n])) || '<span class="u" style="min-width:6em"></span>'}</td><td>${s.kind === 'lesson' ? `Lesson ${s.i + 1}: ${esc(s.title)}` : `<b>${esc(s.title)}</b>`}</td><td class="small">${s.kind === 'lesson' ? 'Plan, handout, worksheet, exit ticket' : s.kind === 'review' ? 'Organizer, word wall, unit quiz' : s.kind === 'final' ? 'Final practice exam, certificates, awards' : 'Syllabus, family letter, K-W-L'}</td><td class="chk">☐</td></tr>`).join('')}</tbody></table>` + kFoot(c); };
+  ${ss.map((s, n) => `<tr><td class="num">${n + 1}</td><td>${esc(kDate(ds[n])) || '<span class="u" style="min-width:6em"></span>'}</td><td>${s.kind === 'lesson' ? `Lesson ${s.i + 1}: ${esc(s.title)}` : `<b>${esc(s.title)}</b>`}</td><td class="small">${s.kind === 'lesson' ? 'Plan, handout, worksheet, exit ticket' : s.kind === 'review' ? 'Organizer, word wall, unit quiz' : s.kind === 'final' ? 'Final practice exam, completion records, awards' : 'Syllabus, family letter, K-W-L'}</td><td class="chk">☐</td></tr>`).join('')}</tbody></table>` + kFoot(c); };
 
 KB.plans = (c, u) => { const k = kitSet(), M = +k.minutes || 60, ls = unitLessons(c, u);
   const t = {warm:kMin(M, .1), mini:kMin(M, .3), guided:kMin(M, .2), indep:kMin(M, .25), close:kMin(M, .15)};
@@ -233,21 +233,21 @@ KB.brochure = c => { const k = kitSet(), ss = kitSessions(c), ds = kitDates(1), 
     ${panel(`<div class="cover"><p class="small">${esc(CONTACT.org)} · ${esc(CONTACT.unit)}</p><h1>${esc(c.title)}</h1>${c.tagline ? `<p><i>${esc(c.tagline)}</i></p>` : ''}<div class="mark">M</div><p><b>${ss.length} sessions${ds[0] ? ` · starts ${esc(kDate(ds[0]))}` : ''}</b>${k.place ? `<br>${esc(k.place)}` : ''}</p><p class="small">Learn something. Build something. Move forward.</p></div>`)}</div>
   <div class="tri">${panel(`<h3>About the course</h3>${paras(String(c.description || '').split(/\n\s*\n/)[0])}`)}
     ${panel(`<h3>What you will learn</h3><ul>${(c.units || []).slice(0, 8).map(u => `<li>${esc(u.title)}</li>`).join('') || (c.objectives || []).slice(0, 6).map(o => `<li>${esc(o)}</li>`).join('')}</ul>`)}
-    ${panel(`<h3>How it works</h3><ol><li>Come to class ${k.days} time${k.days == 1 ? '' : 's'} a week.</li><li>Practice in the free app between classes.</li><li>Take a quiz at the end of each unit.</li><li>Finish with a full practice exam and a project.</li><li>Earn a completion certificate and class awards.</li></ol><p><b>Free to start.</b> Ask how to enroll.</p>`)}</div>`; };
+    ${panel(`<h3>How it works</h3><ol><li>Come to class ${k.days} time${k.days == 1 ? '' : 's'} a week.</li><li>Practice in the free app between classes.</li><li>Take a quiz at the end of each unit.</li><li>Finish with a full practice exam and a project.</li><li>Earn a course completion record and class awards.</li></ol><p><b>Free to start.</b> Ask how to enroll.</p>`)}</div>`; };
 
 KB.flyer = c => { const k = kitSet(), ds = kitDates(1);
   return `<div class="flyer"><p class="small">${esc(CONTACT.org)} · ${esc(CONTACT.unit)} · ${esc(CONTACT.city)}</p><h1 class="big">${esc(c.title)}</h1>${c.tagline ? `<p class="lead"><i>${esc(c.tagline)}</i></p>` : ''}
   <p class="lead">${ds[0] ? `Starts ${esc(kDate(ds[0]))} · ` : ''}${k.days} class${k.days == 1 ? '' : 'es'} a week${k.place ? ' · ' + esc(k.place) : ''}</p>
   <ul class="lead">${(c.objectives || []).slice(0, 4).map(o => `<li>${esc(o)}</li>`).join('')}</ul>
-  <p class="lead"><b>${c.lessons.length} lessons · ${nQuestions(c).toLocaleString()} practice questions · free study app</b></p>
+  <p class="lead"><b>${nLessons(c)} lessons · ${nQuestions(c).toLocaleString()} practice questions · free study app</b></p>
   <p>Questions or to enroll: <b>${esc(CONTACT.email)}</b> · <b>${esc(CONTACT.phone)}</b></p>${c.publisher ? `<p class="tiny">Independent preparation, not affiliated with or endorsed by ${esc(c.publisher)}.</p>` : ''}</div>
   <div class="tabs">${[...Array(8)].map(() => `<div>${esc(c.title)}<br>${esc(CONTACT.phone)}<br>${esc(CONTACT.email)}</div>`).join('')}</div>`; };
 
 const certBox = (title, line, c) => { const k = kitSet();
   return `<section class="page land"><div class="certp"><p class="small">${esc(CONTACT.org)} · ${esc(CONTACT.unit)}</p><h1>${esc(title)}</h1><p>This is presented to</p><p class="cline"></p><p>${line}</p>${c ? `<p class="ctitle">${esc(c.title)}</p>` : ''}
   <div class="sigs"><div><span class="u"></span><br>${esc(k.teacher) || 'Instructor'}</div><div><span class="u"></span><br>Date</div></div>
-  <p class="tiny">${title === 'Certificate of Completion' ? 'A certificate of course completion from McLearn Media. It is not a professional certification, license or academic credit.' : 'A classroom recognition from McLearn Media.'}</p></div></section>`; };
-KB.certificate = c => certBox('Certificate of Completion', 'for completing every lesson of the McLearn Media course', c);
+  <p class="tiny">${title === 'Course Completion Record' ? 'A course completion record from McLearn Media. It is not a professional certification, license or academic credit.' : 'A classroom recognition from McLearn Media.'}</p></div></section>`; };
+KB.certificate = c => certBox('Course Completion Record', 'for completing every lesson of the McLearn Media course', c);
 const AWARDS = [['Perfect Attendance', 'for showing up, every session, ready to learn'], ['Most Improved', 'for steady effort that turned into real growth'], ['Star Learner', 'for curiosity, hard work and excellent results'],
   ['Study Streak Champion', 'for studying day after day without giving up'], ['Top Project', 'for outstanding work that put learning into action'], ['Helping Hand', 'for lifting up classmates and making our class better']];
 KB.awards = c => AWARDS.map(([t, l]) => certBox(t, l, c)).join('');
@@ -291,7 +291,7 @@ function kitBinder(c){
   ['syllabus', 'pacing', 'letter', 'rubrics'].forEach(d => parts.push(KB[d](c)));
   for (let u = 0; u < nU; u++) per.forEach(d => parts.push(KB[d](c, u)));
   once.filter(d => !['syllabus', 'pacing', 'letter', 'rubrics', 'brochure', 'attendance', 'gradebook', 'certificate', 'awards'].includes(d)).forEach(d => parts.push(KB[d](c)));
-  return kitHTML(`${c.title}: complete teacher binder`, `<h1>${esc(c.title)}</h1><p class="lead">Complete teacher binder · ${esc(CONTACT.org)} ${esc(CONTACT.unit)}</p><p>Contents: syllabus, pacing calendar, family letter, rubrics, then for each unit the lesson plans, guided notes, worksheets with keys, unit organizer, word wall, exit tickets and unit quiz, then the final exam, sign-in sheet, progress checklist and study log. Print the brochure, attendance sheet, gradebook, certificates and awards separately (they print landscape).</p>` + parts.map(p => `<section class="page">${p}</section>`).join(''));
+  return kitHTML(`${c.title}: complete teacher binder`, `<h1>${esc(c.title)}</h1><p class="lead">Complete teacher binder · ${esc(CONTACT.org)} ${esc(CONTACT.unit)}</p><p>Contents: syllabus, pacing calendar, family letter, rubrics, then for each unit the lesson plans, guided notes, worksheets with keys, unit organizer, word wall, exit tickets and unit quiz, then the final exam, sign-in sheet, progress checklist and study log. Print the brochure, attendance sheet, gradebook, completion records and awards separately (they print landscape).</p>` + parts.map(p => `<section class="page">${p}</section>`).join(''));
 }
 function printHTML(html){
   const f = document.createElement('iframe'); f.setAttribute('aria-hidden', 'true'); f.tabIndex = -1; f.title = 'Print preview';
@@ -303,7 +303,7 @@ function printHTML(html){
 /* ---------- Screens ---------- */
 const kitCourses = () => courses.filter(c => FULL[c.id]);
 const kitForm = () => { const k = kitSet();
-  return `<section class="sec band"><h2>Your class details</h2><p class="small muted">These appear on syllabi, letters, flyers, certificates and calendars. They stay on this device.</p>
+  return `<section class="sec band"><h2>Your class details</h2><p class="small muted">These appear on syllabi, letters, flyers, completion records and calendars. They stay on this device.</p>
   <form data-form="kit" class="form"><div><label for="kt">Instructor name</label><input id="kt" name="teacher" maxlength="60" value="${esc(k.teacher)}" placeholder="For example: Ms. Rivera"></div>
   <div><label for="kc">Class name (optional)</label><input id="kc" name="className" maxlength="80" value="${esc(k.className)}" placeholder="For example: Saturday Praxis Prep"></div>
   <div><label for="kp">Where it meets (optional)</label><input id="kp" name="place" maxlength="80" value="${esc(k.place)}" placeholder="For example: Room 12 or online"></div>
@@ -312,7 +312,7 @@ const kitForm = () => { const k = kitSet();
   <div><label for="km">Minutes a session</label><select id="km" name="minutes">${[30, 45, 50, 60, 75, 90, 120].map(n => opt(String(n), String(k.minutes), n + ' minutes')).join('')}</select></div>
   <div><label for="kr">Rows on class sheets</label><select id="kr" name="rows">${[10, 15, 20, 25, 30, 35].map(n => opt(String(n), String(k.rows), n + ' learners')).join('')}</select></div>
   <div style="grid-column:1/-1"><button class="btn quiet">Save class details</button></div></form></section>`; };
-V.classkit = () => `<h1 tabindex="-1">Class kit: printables for a whole class</h1><p class="muted reading">Everything a teacher, tutor or group leader needs to run a McLearn course as a class, ready to print or save as a PDF: syllabus, pacing calendar, lesson plans, handouts, worksheets with answer keys, quizzes, exit tickets, rubrics, attendance and sign-in sheets, a family letter, a brochure, a flyer, certificates and awards. Free, and made on your device.</p>
+V.classkit = () => `<h1 tabindex="-1">Class kit: printables for a whole class</h1><p class="muted reading">Everything a teacher, tutor or group leader needs to run a McLearn course as a class, ready to print or save as a PDF: syllabus, pacing calendar, lesson plans, handouts, worksheets with answer keys, quizzes, exit tickets, rubrics, attendance and sign-in sheets, a family letter, a brochure, a flyer, completion records and awards. Free, and made on your device.</p>
   ${kitForm()}
   ${['academic', 'original'].map(dv => { const cs = kitCourses().filter(c => c.division === dv); return cs.length ? `<section class="sec band"><h2>${esc(DIV[dv].short)}</h2><ul class="list">${cs.map(c => `<li><a href="#kit-${c.slug}"><b>${esc(c.title)}</b></a><br><span class="muted small">${nLessons(c)} lessons · ${KDOCS.length} kinds of printables</span></li>`).join('')}</ul></section>` : ''; }).join('')}
   <section class="sec band"><h2>For any class or event</h2><div class="row">${['signin', 'studylog', 'awards'].map(d => `<button class="btn sm quiet" data-act="kitPrint" data-d="${d}">Print ${esc(KDOCS.find(x => x[0] === d)[1].toLowerCase())}</button>`).join('')}</div>
@@ -320,12 +320,12 @@ V.classkit = () => `<h1 tabindex="-1">Class kit: printables for a whole class</h
 CV.kit = c => { const nU = c.units ? c.units.length : 1, u = Math.min(KIT.unit, nU - 1), groups = [...new Set(KDOCS.map(x => x[3]))];
   return `<p class="small"><a href="#course-${c.slug}">${esc(c.title)}</a> · <a href="#classkit">All class kits</a></p><h1 tabindex="-1">${esc(c.title)}: class kit</h1>
   <p class="muted reading">Print any piece, or save it as a PDF from the Print window. Download keeps a copy you can open, print or edit later, even offline.</p>
-  <section class="sec band"><h2>Complete teacher binder</h2><p class="small">Everything for every unit in one file (${c.lessons.length} lesson plans, handouts, worksheets, quizzes and more). Large: allow a moment.</p><div class="row"><button class="btn" data-act="kitBinder" data-c="${c.id}">Download the teacher binder</button></div></section>
+  <section class="sec band"><h2>Complete teacher binder</h2><p class="small">Everything for every unit in one file (${nLessons(c)} lesson plans, handouts, worksheets, quizzes and more). Large: allow a moment.</p><div class="row"><button class="btn" data-act="kitBinder" data-c="${c.id}">Download the teacher binder</button></div></section>
   ${kitForm()}
   ${nU > 1 ? `<section class="sec band"><label for="kun"><b>Unit for lesson materials</b></label> <select id="kun" data-act="kitUnit" style="width:auto;max-width:100%">${c.units.map((x, k) => opt(String(k), String(u), `Unit ${k + 1}: ${x.title}`)).join('')}</select><p class="tiny muted">Items marked "by unit" use this unit.</p></section>` : ''}
   ${groups.map(g => `<section class="sec band"><h2>${esc(g)}</h2><ul class="list">${KDOCS.filter(x => x[3] === g).map(([d, label, what, , byU]) => `<li><b>${esc(label)}</b>${byU && nU > 1 ? ' <span class="tag">by unit</span>' : ''}<br><span class="small muted">${esc(what)}</span>
     <div class="row" style="margin-top:6px"><button class="btn sm" data-act="kitPrint" data-c="${c.id}" data-d="${d}">Print</button><button class="btn sm quiet" data-act="kitDl" data-c="${c.id}" data-d="${d}">Download</button></div></li>`).join('')}</ul></section>`).join('')}
-  <p class="tiny muted">Free to print and copy for teaching. ${c.publisher ? `Independent study material, not affiliated with or endorsed by ${esc(c.publisher)}. ` : ''}Certificates and awards are classroom recognitions, not professional certifications, licenses or academic credit.</p>`; };
+  <p class="tiny muted">Free to print and copy for teaching. ${c.publisher ? `Independent study material, not affiliated with or endorsed by ${esc(c.publisher)}. ` : ''}Completion records and awards are classroom recognitions, not professional certifications, licenses or academic credit.</p>`; };
 
 /* Course page: add the class kit next to the other printables */
 const _courseKit = V.course;

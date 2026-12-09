@@ -142,7 +142,7 @@ document.addEventListener('submit', async e => { const f = e.target, d = f.datas
 Object.assign(A, {
   async gRefresh(b){ if (typeof SD !== 'undefined') delete SD.subs[b.dataset.id]; await loadGroup(b.dataset.id); redraw(); },
   gCopy(b){ copy(b.dataset.t, 'Invite link copied.'); },
-  gShare(b){ navigator.share({title:'Join ' + b.dataset.n + ' on McLearn', text:'Join my group on McLearn Learning HQ:', url:b.dataset.t}).catch(() => {}); },
+  gShare(b){ navigator.share({title:'Join ' + b.dataset.n + ' on McLearn', text:'Join my group on McLearn Media Learning Headquarters:', url:b.dataset.t}).catch(() => {}); },
   gLeave(b){ ask('Leave this group? You can rejoin later with the code.', async () => { try { await api(`groups/${b.dataset.id}/leave`, {method:'POST'}); G.list = null; G.cur = null; location.hash = 'groups'; } catch (e) { toast(e.message); } }, 'Leave group'); },
   gDelete(b){ ask('Delete this group for everyone? Its members, assignments and messages are removed.', async () => { try { await api(`groups/${b.dataset.id}`, {method:'DELETE'}); G.list = null; G.cur = null; location.hash = 'groups'; } catch (e) { toast(e.message); } }, 'Delete'); },
   async gDelPost(b){ try { await api(`groups/${b.dataset.id}/posts/${b.dataset.p}`, {method:'DELETE'}); await loadGroup(b.dataset.id); redraw(); } catch (e) { toast(e.message); } },

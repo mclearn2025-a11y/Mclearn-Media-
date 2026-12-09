@@ -36,8 +36,8 @@ Exam programs are independent study materials. They are not affiliated with or e
 1. **Edit a lesson or question.** Open the course's file in `source/src<test>/`, change the text, and keep the same structure.
 2. **Rebuild that course.** From `source/`, run `python3 -I merge.py 5412` (use the test number). This writes `learn/courses/<id>.json`.
 3. **Add a brand-new course.** Copy a `src<test>` folder as a template. Then add one line for it to the `FULL` list in `source/app.js`. For an exam course, also add its format to `EXAMS` in `source/exam.js`. Bank question categories must match the names used there.
-4. **Rebuild the page.** From `source/`, run `python3 -I buildpage.py ../../../learn/index.html`.
-5. **Release.** Add the new course file to `CORE` in `learn/sw.js` and change its `VERSION` text, so returning learners get the update. Then push to `main`.
+4. **Rebuild the page.** From `source/`, run `python3 -I buildpage.py ../../../learn/index.html`. This writes the page and its script, `learn/app-<hash>.js` (the name changes with every change so browsers never mix old and new), removes the old script and points `learn/sw.js` at the new one.
+5. **Release.** Change the `VERSION` text in `learn/sw.js` so returning learners get the update, then push to `main`. Course files are not listed in `CORE`: each one is saved for offline use the first time a learner opens it (Settings also has Save every course for offline use), and saved courses carry over to each new version.
 
 Changing a course's `version` number in the `FULL` list resets learners' saved progress for that course only. Do this only for a major rewrite.
 
@@ -94,3 +94,14 @@ Original courses can be read fully in Spanish. Translations live in `source/src<
 - To add questions later, add a new bank file (bank6.py ...) with `LEVELS`, append the new total to `bankSegments` in `meta.py`, and update `questions` for `workkeys` in FULL (app.js). Never reorder published items.
 - Charts in any passage or lesson: a block that starts with `%chart bar`, `%chart line` or `%chart pie`, then `title: ...`, optional `y: axis label`, optional `series: A, B`, then rows like `Mon: 40, 35`. Drawn by `source/charts.js`, with a hidden data table for screen readers.
 - Test: `tests/run13-workkeys.js` (serve `learn/` on :8765).
+
+## Audit fixes (December 2026)
+
+- **Verification stamp** (`source/verify.js`): every course page shows what the course is aligned to, how far that was confirmed, the expert reviewer (blank until a real one is named: never invent one) and the next review date (6 months, or within 30 days of an official outline change). Update `VERIFY` after each re-check.
+- **Goal-first home and five areas**: Home asks what the learner wants to accomplish (`AIMS` in `source/app.js`) and shows both divisions; the menu is Home, Learn, Practice, My progress, My account, with a separate Instructor workspace (`NAVG`, `NAVX`).
+- **Course Completion Records**: the word "certificate" is used only for ACT's own NCRC. Records say plainly that McLearn Media is not accredited.
+- **Accounts**: 8 one-time recovery codes at sign-up (stored as hashes; `/api/recover` resets the password). Sign-up asks 13+ or under 13; under-13 accounts cannot use the cloud tutor, publish a portfolio or become teacher accounts. Support runbook: `ACCOUNT-SUPPORT.md`.
+- **Cloud tutor safety** (`functions/api/[[path]].js`, see `SAFETY.md`). Test: `node tools/learning-hq/tests/tutor-safety.mjs`.
+- **Security headers**: `_headers` at the repository root adds HSTS and a Content-Security-Policy for `/learn/*`. If you add a new outside service (for example a video host), add it to the policy.
+- **Item quality**: `python3 -I tools/learning-hq/tests/item_report.py --write` writes `ITEM-QUALITY.md` (distractor rationales, near-duplicates, outline coverage).
+- **Tests**: `node tools/learning-hq/tests/serve-learn.mjs` serves `learn/` with the real headers on :8765, then `node tools/learning-hq/tests/run17-audit.js` (set `AXE=/path/to/axe.min.js` to add an accessibility scan).
