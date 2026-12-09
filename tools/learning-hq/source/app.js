@@ -764,7 +764,7 @@ document.addEventListener('keydown', e => {
 /*DEVICE*/
 
 /* ===================== Boot ===================== */
-const NAVG = [['Learning center', ['home','explore','counselor','academic','original','mississippi','tutor','professor']], ['Study', ['coach','review','practice','insights','testday']], ['My learning', ['learning','rewards','achievements','record','pathway','portfolio','groups']], ['Help and info', ['help','account','request','classkit','studio','instructor','terms','privacy','preferences']]];
+const NAVG = [['Learning center', ['home','explore','counselor','academic','original','mississippi','tutor','professor']], ['Study', ['coach','roadmap','review','practice','insights','testday']], ['My learning', ['learning','rewards','achievements','record','pathway','portfolio','groups']], ['Help and info', ['help','account','request','classkit','studio','instructor','terms','privacy','preferences']]];
 const navLabel = k => (NAV.find(n => n[0] === k) || [k, k])[1];
 $('#nav').innerHTML = NAVG.map(([h, ks]) => `<div class="navh">${h}</div><div class="nav">${ks.filter(k => NAV.some(n => n[0] === k)).map(k => `<a href="#${k}">${ico(k === 'preferences' ? 'settings' : I[k] ? k : ['terms','privacy'].includes(k) ? 'legal' : 'home')}${navLabel(k)}</a>`).join('')}</div>`).join('');
 $('#tabs').innerHTML = TABS.map(k => `<a href="#${k}">${ico(k)}${({home:'Home',explore:'Explore',coach:'Today',practice:'Practice',pathway:'Pathway',portfolio:'Portfolio'})[k]}</a>`).join('');

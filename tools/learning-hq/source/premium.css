@@ -189,3 +189,21 @@ h3{font-weight:600}
 @media (max-width:560px){.rp-brow{grid-template-columns:1fr}}
 @media (forced-colors:active){.rp-bar{forced-color-adjust:none;background:Canvas;border:1px solid CanvasText}.rp-bar i{background:Highlight}.rp-bar i.rp-share{background:GrayText}}
 @media print{.rp-bar{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+
+/* ===== Study roadmap (roadmap.js) ===== */
+.rm-now{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:18px;align-items:start}
+.rm-level .lvl{font-size:1.05rem;padding:6px 16px;font-weight:700}
+.lvl.rm-l0{background:var(--clay);color:var(--muted)}.lvl.rm-l1{background:var(--bad-soft);color:var(--ink)}.lvl.rm-l2{background:var(--warn-soft);color:var(--ink)}
+.lvl.rm-l3{background:var(--sage-soft);color:var(--ink)}.lvl.rm-l4{background:var(--sage);color:#fff}
+.rm-ladder{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding:0;margin:16px 0 8px}
+.rm-ladder li{display:flex;flex-direction:column;align-items:center;gap:6px;padding:10px 6px;border-radius:12px;background:var(--bg);border:1px solid var(--line);text-align:center;font-size:.9rem}
+.rm-ladder .dot{width:28px;height:28px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center}
+.rm-ladder .done .dot{background:var(--sage);border-color:var(--sage);color:#fff}
+.rm-ladder .cur{border:2px solid var(--brand);background:var(--paper)}.rm-ladder .cur .dot{border-color:var(--brand);background:var(--brand);color:#fff}
+.rp-bar i.rm-good{background:var(--sage)}
+.rm-next{border-left:6px solid var(--brand)}
+.rm-set{gap:10px;align-items:center;margin-bottom:10px}
+.rm-weeks>li.cur{border-left:4px solid var(--brand);padding-left:10px}
+.rm-mini{padding:2px 10px;min-height:0}
+.rm-list{columns:2;gap:24px}@media (max-width:560px){.rm-list{columns:1}.rm-now{grid-template-columns:1fr}.rm-ladder{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (forced-colors:active){.rm-ladder .cur{border-color:Highlight}.rm-ladder .done .dot,.rm-ladder .cur .dot{forced-color-adjust:none;background:Highlight;color:HighlightText}}
