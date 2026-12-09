@@ -724,6 +724,15 @@ html.ulinks #main a:not(.btn):not(.cap),html.ulinks .foot a{text-decoration:unde
 .printonly{display:none}@media print{.printonly{display:inline}.pkey{break-before:page}.pset>li{break-inside:avoid}}
 .pset{padding-left:1.6em}.pset>li{margin-bottom:14px}.pset ol{margin:6px 0 0;padding-left:1.6em}
 .glterm[hidden],.glgroup[hidden]{display:none}
+/* Unit study aids (aids.js) */
+.aids{margin:12px 0 4px;border:1px solid var(--line);border-radius:10px;padding:8px 12px}
+.aids>summary{cursor:pointer}
+.aids h3{margin:14px 0 6px;font-size:1rem}
+.aids table{width:100%;border-collapse:collapse;font-size:0.9375rem}
+.aids th,.aids td{text-align:left;vertical-align:top;padding:6px 8px;border-bottom:1px solid var(--line)}
+.aids th[scope=row]{font-weight:600}
+@media (max-width:640px){.aids table.stack td{display:block;text-align:left}.aids table.stack td::before{display:block}}
+@media print{.aids{border:0}.aids>summary{display:none}}
 
 </style>
 </head>
@@ -747,6 +756,6 @@ html.ulinks #main a:not(.btn):not(.cap),html.ulinks .foot a{text-decoration:unde
 </div>
 </div>
 <nav class="tabs" id="tabs" aria-label="Quick navigation"></nav>
-<script src="app-f6992811e9c0.js"></script>
+<script src="app-216fa0aefcda.js"></script>
 </body>
 </html>

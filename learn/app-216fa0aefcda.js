@@ -2007,7 +2007,7 @@ V.course = c => {
   <section class="sec band" id="lessons"><h2>${c.units ? 'Course outline' : 'Lessons'}</h2>${c.units ? (() => { let n = -1; return c.units.map((u, ui) => { const idx = u.lessons.map(() => ++n), ud = idx.filter(i => done(c, i)).length;
     const nx = nextLesson(c); return `<details ${nx !== null && idx.includes(nx) ? 'open' : ''}><summary>Unit ${ui + 1}: ${esc(u.title)} <span class="muted small">· ${ud}/${idx.length} lessons</span></summary>
     <p class="muted small" style="margin:10px 0">${esc(u.summary || '')}</p><ol class="lessons">${u.lessons.map((l, k) => { const i = idx[k]; return `<li class="${done(c, i) ? 'done' : ''}"><span class="n" aria-hidden="true">${done(c, i) ? '✓' : i + 1}</span>
-      <div><a href="#lesson-${c.slug}-${i}">${esc(l.title)}</a><small>${esc(l.objective)}</small></div><span class="tiny muted">${l.min} min</span></li>`; }).join('')}</ol></details>`; }).join(''); })()
+      <div><a href="#lesson-${c.slug}-${i}">${esc(l.title)}</a><small>${esc(l.objective)}</small></div><span class="tiny muted">${l.min} min</span></li>`; }).join('')}</ol>${typeof aidsHTML === 'function' ? aidsHTML(c, u, ui, false) : ''}</details>`; }).join(''); })()
     : `<ol class="lessons">${c.lessons.map((l, i) => `<li class="${done(c, i) ? 'done' : ''}"><span class="n" aria-hidden="true">${done(c, i) ? '✓' : i + 1}</span>
     <div><a href="#lesson-${c.slug}-${i}">${esc(l.title)}</a><small>${esc(l.objective)}</small></div><span class="tiny muted">${done(c, i) ? 'Completed' : 'Not started'}</span></li>`).join('')}</ol>`}</section>
   ${EXAMS[c.id] ? readinessView(c) + writtenView(c) + planView(c) : c.finalTest ? `<section class="sec band"><h2>Final practice test</h2><p>${esc(c.finalTest.note)}</p><button class="btn" data-act="startSet" data-k="${c.slug}" data-n="${c.finalTest.count}">Start the ${c.finalTest.count}-question practice test</button></section>` : ''}
@@ -2080,6 +2080,7 @@ V.lesson = (c, i) => {
       ${picked === undefined ? '' : `<div class="fb ${picked === q.answer ? 'good' : 'bad'}" role="status" tabindex="-1"><b>${picked === q.answer ? 'Correct.' : 'Not quite.'}</b> ${picked === q.answer ? '' : 'The answer is ' + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 0">${esc(q.explanation)}</p>${solveHTML(q)}</div>`}</div>`; }).join('')}</section>` : ''}
     ${l.apply ? `<section style="margin:22px 0"><h2>Apply it</h2><p>${esc(l.apply)}</p><label class="sr" for="ap">My work for this task</label><textarea id="ap" data-note="apply:${esc(key)}" maxlength="5000" placeholder="Write your work here. It saves on this device.">${esc(S.lessonNotes['apply:' + key] || '')}</textarea>
       <div class="row" style="margin-top:8px"><button class="btn sm quiet" data-act="saveApply" data-c="${c.id}" data-i="${i}">Save to my portfolio</button></div></section>` : ''}
+    ${typeof lessonAidsHTML === 'function' ? lessonAidsHTML(c, i) : ''}
     ${l.sources && l.sources.length ? `<section style="margin:22px 0"><h2>Sources and further reading</h2><ul class="list small">${l.sources.map(s => `<li><a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a></li>`).join('')}</ul></section>` : ''}
     <div class="row" style="margin-top:18px"><button class="btn ${d ? 'quiet' : ''}" data-act="toggleLesson" data-c="${c.id}" data-i="${i}" aria-pressed="${d}">${d ? '✓ Completed (undo)' : 'Mark lesson complete'}</button>
     ${l.quiz && l.quiz.length ? '' : `<button class="btn ghost" data-act="startSet" data-k="${c.slug}" data-n="3">Quick check: 3 questions</button>`}</div>
@@ -7539,6 +7540,26 @@ if (typeof ES_PATTERNS !== 'undefined') ES_PATTERNS.push(
   [/^Practice 15 in (.+?)( \(now (\d+)%\)| \(not measured yet\)), then retry every miss$/, (m, a, b, n) => `Practica 15 de ${a}${n ? ` (ahora ${n}%)` : ' (sin medir)'} y repite cada error`],
   [/^Lesson (\d+): (.+)$/, (m, a, b) => `Lección ${a}: ${b}`]
 );
+
+/* Unit study aids (data in src<tag>/aids.py, stored as unit.aids by merge.py): a quick-reference table, memory
+   anchors and video search ideas for each unit. Shown inside each unit of the course outline and at the end of every
+   lesson in that unit. Video ideas are search topics that open a YouTube search; McLearn does not pick the videos. */
+function aidsHTML(c, u, ui, open){
+  const a = u && u.aids; if (!a) return '';
+  const t = a.table, yt = s => 'https://www.youtube.com/results?search_query=' + encodeURIComponent(s);
+  return `<details class="aids"${open ? ' open' : ''}><summary><b>Unit ${ui + 1} study aids</b> <span class="muted small">· quick-reference table, memory anchors, video ideas</span></summary>
+    <div class="aidsbody"><h3>${esc(t.title)}</h3>
+    <table class="stack"><thead><tr>${t.head.map(h => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r => `<tr>${r.map((v, k) => k ? `<td data-l="${esc(t.head[k])}">${esc(v)}</td>` : `<th scope="row">${esc(v)}</th>`).join('')}</tr>`).join('')}</tbody></table>
+    <h3>Memory anchors</h3><ul class="list">${a.anchors.map(([cue, m]) => `<li><b>${esc(cue)}</b>: ${esc(m)}</li>`).join('')}</ul>
+    <h3>Video topics to search</h3><p class="muted small">These open a YouTube search, so results come from YouTube, not McLearn. Check that a video is accurate and recent, and preview it before sharing with children.</p>
+    <ul class="list">${a.videos.map(v => `<li><a href="${esc(yt(v))}" target="_blank" rel="noopener">${esc(v)}</a></li>`).join('')}</ul></div></details>`;
+}
+function lessonAidsHTML(c, i){
+  if (!c.units) return '';
+  let n = 0;
+  for (let ui = 0; ui < c.units.length; ui++){ n += c.units[ui].lessons.length; if (i < n) return aidsHTML(c, c.units[ui], ui, false); }
+  return '';
+}
 
 /* ===================== Course status and verification stamp on every course page =====================
    Status is derived from evidence, never typed by hand. The evidence lives in source/evidence.json; catalog.py turns it

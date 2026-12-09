@@ -36,6 +36,25 @@ def build(tag):
                 assert len(s) == 2 and s[1].startswith('https://'), title
             by_title[title].update(extra)
 
+    # Optional aids.py: AIDS = [{unit: 1-based unit number, table: {title, head: [..], rows: [[..]]},
+    # anchors: [[memory cue, what it stands for]], videos: [search topic, ...]}, ...]: per-unit study aids
+    # (a quick-reference table, memory anchors and video search ideas). Video entries are search topics, never
+    # links to specific videos. Merge fails on an unknown unit, a ragged table row or an empty section.
+    if os.path.exists(os.path.join(folder, 'aids.py')):
+        aids = load(folder, 'aids').AIDS
+        seen_u = set()
+        for a in aids:
+            k = a['unit']
+            assert 1 <= k <= len(units) and k not in seen_u, 'aids.py: bad or repeated unit %r' % k
+            seen_u.add(k)
+            t = a['table']
+            assert t['title'] and len(t['head']) >= 2 and len(t['rows']) >= 3, 'aids.py unit %d: table needs a title, 2+ columns, 3+ rows' % k
+            assert all(len(r) == len(t['head']) and all(str(c).strip() for c in r) for r in t['rows']), 'aids.py unit %d: ragged or empty table row' % k
+            assert len(a['anchors']) >= 2 and all(len(x) == 2 and x[0].strip() and x[1].strip() for x in a['anchors']), 'aids.py unit %d: anchors' % k
+            assert len(a['videos']) >= 2 and all(v.strip() and '://' not in v for v in a['videos']), 'aids.py unit %d: videos are search topics, not links' % k
+            units[k - 1]['aids'] = {'table': t, 'anchors': a['anchors'], 'videos': a['videos']}
+        print('  study aids: %d of %d units' % (len(seen_u), len(units)))
+
     # Optional meta['legalNotice'] = {'date', 'text', 'lessons': [titles]} puts a dated legal accuracy
     # notice at the top of each named lesson.
     ln = meta.get('legalNotice')
