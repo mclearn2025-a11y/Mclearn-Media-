@@ -27,7 +27,7 @@ Q = [
 ("A cube has surface area 150 square units. What is its volume?", ["125", "25", "150", "216"], 0, "6s² = 150, s = 5, volume 125."),
 ("Which expression is equivalent to (x + 3)² − 9?", ["x² + 6x", "x² − 6", "x² + 6x + 18", "x²"], 0, "x² + 6x + 9 − 9 = x² + 6x."),
 ("The function f(x) = 2(x − 1)(x − 5) has its vertex at x =", ["3", "1", "5", "−3"], 0, "The vertex is midway between the zeros 1 and 5, at x = 3."),
-("For what value of k does the system y = 3x + k and y = 3x − 2 have no solution?", ["Any value except −2", "−2", "3", "0 only"], 0, "Same slope, different intercepts gives parallel lines with no solution; k = −2 would give the same line."),
+("Which describes all values of k for which the system y = 3x + k and y = 3x − 2 has no solution?", ["Any value except −2", "−2 only", "3 only", "0 only"], 0, "Same slope, different intercepts gives parallel lines with no solution; k = −2 would give the same line."),
 ("If √(x − 3) = x − 5, what is the solution?", ["7", "4", "4 and 7", "3"], 0, "Squaring gives x − 3 = x² − 10x + 25, x² − 11x + 28 = 0, x = 4 or 7. x = 4 gives √1 = −1, false, so only 7."),
 ("If (x − 4)² = 49, what is the sum of the possible values of x?", ["8", "14", "7", "11"], 0, "x − 4 = ±7, so x = 11 or −3; sum 8."),
 ("The graph of y = ax² + bx + c opens downward and has two x-intercepts. Which must be true?", ["a < 0 and b² − 4ac > 0", "a > 0 and b² − 4ac > 0", "a < 0 and b² − 4ac < 0", "a > 0 and c > 0"], 0, "Opening down needs a < 0; two real zeros need a positive discriminant."),
