@@ -12,7 +12,7 @@ Q = [
 ("How many graphemes are in 'knight'?",
  ["Six", "Three", "Four", "Five"], 1, "Knight has three graphemes: kn, igh, t, for three phonemes."),
 ("Which word contains a consonant digraph?",
- ["Chip", "Black", "Stop", "Frog"], 0, "Ch is a digraph: two letters for one sound. The others have blends."),
+ ["Chip", "Blast", "Stop", "Frog"], 0, "Ch is a digraph: two letters for one sound. The others have blends."),
 ("Which word contains a consonant blend?",
  ["Flat", "Ship", "Thin", "Phone"], 0, "Fl is a blend: each consonant keeps its own sound."),
 ("Which word contains a vowel digraph (vowel team)?",
