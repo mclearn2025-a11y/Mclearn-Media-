@@ -222,6 +222,8 @@ const audioBox = t => `<div class="passage listen"><div class="row" style="align
 /* Keep the questions of one passage together and in order, wherever the set landed. */
 const keepSets = (list, c) => { const seen = {}, out = []; list.forEach(x => { const p = c.questions[x.qi].p; if (!p) out.push(x); else if (!seen[p]) { seen[p] = list.filter(y => c.questions[y.qi].p === p).sort((a, b) => c.questions[a.qi].pn - c.questions[b.qi].pn); out.push(...seen[p]); } }); return out; };
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+// Answer order is shuffled, except that NO CHANGE stays first, as on the real ACT English test.
+const choiceOrder = q => { const o = shuffle(q.choices.map((_, k) => k)), i = o.findIndex(k => /^NO CHANGE$/i.test(q.choices[k])); if (i > 0) o.unshift(o.splice(i, 1)[0]); return o; };
 const meter = p => `<div class="meter" role="progressbar" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100" aria-label="${p}% complete"><i style="width:${p}%"></i></div>`;
 const divTag = c => `<span class="tag ${c.division === 'academic' ? 'acad' : 'orig'}">${c.division === 'academic' ? 'Academic' : 'McLearn original'}</span>`;
 function bestScore(id){ const h = S.practiceHistory.filter(x => x.course === id); return h.length ? Math.max(...h.map(x => pct(x.score, x.total))) : null; }
@@ -505,7 +507,7 @@ function newSession(key, items, n){
     else { const c = bySlug(key); list = shuffle(c.questions.map((q, i) => ({c:c.id, qi:i}))); }
   }
   if (n) list = list.slice(0, n);
-  return {key, list:list.map(x => ({...x, order:shuffle(byId(x.c).questions[x.qi].choices.map((_, k) => k))})), i:0, score:0, picked:null, missed:[], done:false};
+  return {key, list:list.map(x => ({...x, order:choiceOrder(byId(x.c).questions[x.qi])})), i:0, score:0, picked:null, missed:[], done:false};
 }
 V.practiceHome = () => `<h1 tabindex="-1">Practice lab</h1><p class="muted reading">Answer questions, get an explanation for every answer, and retry the ones you miss. Answer order is shuffled each time. Results are informal practice, not official exam scores.</p>
   <div class="band row" style="justify-content:space-between"><div><h2 style="margin:0">Mixed review</h2><p class="muted" style="margin:4px 0 0">Questions mixed from the courses you've started (or all courses if you haven't started one).</p></div><div class="row"><button class="btn" data-act="startSet" data-k="mixed" data-n="10">10 questions</button><button class="btn quiet" data-act="startSet" data-k="mixed" data-n="20">20 questions</button></div></div>

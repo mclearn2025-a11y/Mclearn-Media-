@@ -49,7 +49,7 @@ Object.assign(A, {
   unitQuiz(b){ const c = bySlug(b.dataset.c), u = +b.dataset.u, from = firstLessonOfUnit(c, u), keys = [];
     c.units[u].lessons.forEach((l, k) => (l.quiz || []).forEach((_, n) => keys.push(`l|${c.id}|${from + k}|${n}`)));
     const items = shuffle(keys.map(srsItem).filter(Boolean));
-    RV = {cid:c.id, list:items.map(x => ({...x, order:shuffle(x.q.choices.map((_, k) => k))})), i:0, shown:false, picked:null, right:0, again:0, done:!items.length, title:`Unit ${u + 1} quiz`};
+    RV = {cid:c.id, list:items.map(x => ({...x, order:choiceOrder(x.q)})), i:0, shown:false, picked:null, right:0, again:0, done:!items.length, title:`Unit ${u + 1} quiz`};
     if (location.hash === '#review') render(); else location.hash = 'review'; }
 });
 

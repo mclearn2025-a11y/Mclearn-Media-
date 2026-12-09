@@ -145,7 +145,7 @@ function buildExam(c, half){
     for (const [, kind] of slots) { const pool = shuffle(c.written.map((t, i) => i).filter(i => c.written[i].kind === kind && !wr.includes(i))); if (!pool.length) return null; wr.push(pool[0]); }
     secs.push({name:W.name, from:list.length, to:list.length, minutes:Math.max(1, Math.round(W.minutes * (half ? slots.length / W.slots.length : 1))), wr:true});
   }
-  return {list:list.map(x => ({...x, order:shuffle(c.questions[x.qi].choices.map((_, k) => k))})), secs, wr};
+  return {list:list.map(x => ({...x, order:choiceOrder(c.questions[x.qi])})), secs, wr};
 }
 const examAvailable = c => !!(EXAMS[c.id] && (c.full || !FULL[c.id]) && buildExam(c, false));
 
@@ -172,7 +172,7 @@ function adaptModule(){
   mix.forEach(([lv, f]) => pool(lv).slice(0, Math.round(want * f)).forEach(i => { if (got.length < want) { got.push(i); used.add(i); } }));
   for (const lv of hard ? [2, 3, 1] : [2, 1, 3]) for (const i of pool(lv)) if (got.length < want) { got.push(i); used.add(i); }
   if (got.length < want) return;
-  shuffle(got).forEach((i, k) => { const n = s.from + k; P.list[n] = {c:c.id, qi:i, cat:P.list[n].cat, order:shuffle(c.questions[i].choices.map((_, j) => j))}; P.answers[n] = null; });
+  shuffle(got).forEach((i, k) => { const n = s.from + k; P.list[n] = {c:c.id, qi:i, cat:P.list[n].cat, order:choiceOrder(c.questions[i])}; P.answers[n] = null; });
   P.flags = P.flags.filter(n => n < s.from || n >= s.to);
   x.route = x.route || {}; x.route[s.name.replace(/, module 2/, '')] = {hard, right, of:prev.to - prev.from};
 }

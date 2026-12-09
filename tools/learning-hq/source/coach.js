@@ -111,7 +111,7 @@ function newReview(cid){
   const byGroup = {}; items.forEach(x => (byGroup[x.c.id + x.kind] = byGroup[x.c.id + x.kind] || []).push(x));
   const lists = Object.values(byGroup), out = [];
   while (out.length < REVIEW_MAX && lists.some(l => l.length)) lists.forEach(l => { if (l.length && out.length < REVIEW_MAX) out.push(l.shift()); });
-  return {cid:cid || null, list:out.map(x => ({...x, order:x.kind === 'q' ? shuffle(x.q.choices.map((_, k) => k)) : null})), i:0, shown:false, picked:null, right:0, again:0, done:!out.length};
+  return {cid:cid || null, list:out.map(x => ({...x, order:x.kind === 'q' ? choiceOrder(x.q) : null})), i:0, shown:false, picked:null, right:0, again:0, done:!out.length};
 }
 V.review = () => {
   const ids = srsCourses(); if (needCourses(ids)) return `<div class="band"><h1 tabindex="-1">Daily review</h1><p class="muted" role="status">Gathering your review cards…</p>${meter(40)}</div>`;
@@ -214,7 +214,7 @@ function newDiag(c){
   const seen = new Set(((S.diag[c.id] || {}).qs) || []), N = 36;
   groups.forEach((g, gi) => { const n = Math.min(g.idx.length, Math.max(3, Math.round(g.w / total * N)));
     const pool = shuffle(g.idx); pool.sort((a, b) => seen.has(a) - seen.has(b)); pool.slice(0, n).forEach(qi => list.push({qi, g:gi})); });
-  return {cid:c.id, list:shuffle(list).map(x => ({...x, order:shuffle(c.questions[x.qi].choices.map((_, k) => k))})), i:0, ans:[], done:false, groups};
+  return {cid:c.id, list:shuffle(list).map(x => ({...x, order:choiceOrder(c.questions[x.qi])})), i:0, ans:[], done:false, groups};
 }
 CV.diagnostic = c => {
   if (!EXAMS[c.id] || !catGroups(c).some(g => g.idx.length)) return `<div class="band"><h1 tabindex="-1">Diagnostic</h1><p>A diagnostic is available for exam courses once their full question bank is built.</p><a class="btn" href="#course-${c.slug}">Back to the course</a></div>`;
