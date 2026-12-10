@@ -23,7 +23,11 @@ Task analysis and prerequisites. Before teaching, identify the prerequisite skil
 
 Grade-band notes. With young children, objectives often involve concrete performances and play-based demonstrations. Middle and high school objectives increasingly involve analysis, argument and disciplinary practices, such as evaluating sources in history or designing investigations in science.
 
-For the test, expect to identify the most measurable objective, classify tasks by Bloom's or DOK level and spot misalignment between objectives and assessments.""",
+For the test, expect to identify the most measurable objective, classify tasks by Bloom's or DOK level and spot misalignment between objectives and assessments.
+
+Objectives can target three domains. The cognitive domain covers knowledge and thinking (Bloom's taxonomy). The affective domain covers attitudes, values and feelings, such as willingness to consider another viewpoint. The psychomotor domain covers physical skills, such as handwriting, using lab equipment or a dance sequence. Whatever the domain, the objective should name an observable behavior and a measurable outcome.
+
+Scope is the breadth of what a course or unit covers: which topics and skills. Sequence is the order in which they are taught, so that each step builds on the last. Together, scope and sequence turn standards into a plan across a year. Thematic units organize several subjects around one theme (select a theme, design integrated activities, choose resources, design assessments), and interdisciplinary units link two or more disciplines through shared questions or skills.""",
 "example": """A sixth-grade science teacher revises 'Students will understand photosynthesis' to 'After the lab, students will explain in writing how light, water and carbon dioxide are used to produce glucose and oxygen, including all inputs and outputs.' Her exit ticket asks exactly that, and her lesson includes a model and a guided practice explanation, so objective, instruction and assessment are aligned.""",
 "terms": [
 {"t": "Measurable objective", "d": "A statement of what students will do (an observable verb), under what conditions and to what criterion."},

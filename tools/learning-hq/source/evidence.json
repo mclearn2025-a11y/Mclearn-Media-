@@ -51,9 +51,13 @@
    "reviews": []
   },
   "praxis_plt": {
-   "aligned": "2026-12-09",
-   "checked": "Format and categories checked against the ETS test page and public summaries; category question counts are approximate.",
-   "specCompared": null,
+   "aligned": "2026-12-10",
+   "checked": "Format (70 selected-response and 4 constructed-response questions in 2 hours, scored 0-2 each), the four categories with approximate counts and shares, the 25% case-history share and every topic in the test specifications were compared line by line with the official ETS Study Companion for PLT Grades K-6 (5622) on 2026-12-10; lessons and items were added for thin topics. The 5621, 5623 and 5624 companions were not compared.",
+   "specCompared": {
+    "date": "2026-12-10",
+    "document": "ETS, The Praxis Study Companion: Principles of Learning and Teaching: Grades K-6 (5622), PDF downloaded from praxis.ets.org on 2026-12-10 (5621, 5623, 5624 not compared)",
+    "by": "McLearn Media course team (AI-assisted comparison)"
+   },
    "reviews": []
   },
   "praxis5752": {

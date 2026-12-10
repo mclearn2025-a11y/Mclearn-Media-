@@ -37,7 +37,9 @@ Specific techniques that appear on the test:
 
 Grade-band notes. Early childhood relies heavily on play-based, hands-on learning and short direct teaching moments. Elementary classrooms mix explicit instruction for foundational skills with centers, inquiry and cooperative learning. Secondary classrooms add Socratic seminars, debates, labs, research projects and more independent work, while still using explicit instruction for new and complex material.
 
-For the test, expect to pick the strategy that best matches the objective, identify strategies from descriptions (concept attainment, Socratic seminar, jigsaw) and recognize when explicit instruction or inquiry fits better.""",
+For the test, expect to pick the strategy that best matches the objective, identify strategies from descriptions (concept attainment, Socratic seminar, jigsaw) and recognize when explicit instruction or inquiry fits better.
+
+Some strategies named in the ETS outline are worth knowing by example. Concept mapping (an indirect strategy) asks students to show how ideas connect with labeled links. A cloze procedure removes words from a passage for students to fill in, which checks comprehension and use of context. Learning contracts (independent) set out what a student will learn, how and by when, agreed with the teacher. Learning centers let students rotate through stations. Computer-mediated instruction and distance learning deliver instruction through technology, including online courses, and still need clear goals, interaction and feedback.""",
 "example": """To teach the concept of 'mammal,' a third-grade teacher shows pictures labeled yes (dog, whale, bat, human) and no (snake, shark, eagle, frog). Students propose attributes, test them against new examples and conclude that mammals have hair or fur, breathe air with lungs, are warm-blooded and nurse their young. This is concept attainment, followed by a short direct explanation to confirm the definition.""",
 "terms": [
 {"t": "Concept attainment", "d": "An inductive strategy in which students infer a concept's attributes from labeled examples and non-examples."},
@@ -143,7 +145,9 @@ Peer and self-feedback. Students can give useful feedback when taught with clear
 
 Praise. Praise is most useful when specific and sincere and when it describes effort, strategies or the work ('You revised your opening to hook the reader'), consistent with growth mindset research. Generic praise and praise for intelligence can undermine motivation.
 
-For the test, identify the most effective feedback statement, choose a better way to check for understanding, and explain how feedback should be used to adjust instruction.""",
+For the test, identify the most effective feedback statement, choose a better way to check for understanding, and explain how feedback should be used to adjust instruction.
+
+A teachable moment is an unplanned opportunity, such as a student's surprising question or a news event, that the teacher uses to deepen learning on the spot. Good teachers recognize these moments and decide quickly whether the detour serves the lesson's goals.""",
 "example": """After modeling how to find the main idea, a fourth-grade teacher asks every student to write the main idea of a new paragraph on a whiteboard. Twelve students write a detail instead. Rather than moving on, she shows two anonymous answers, asks the class which is the main idea and why, then reteaches with a 'which sentence do the others support?' test before independent practice.""",
 "terms": [
 {"t": "Hinge question", "d": "A diagnostic question at a pivotal point in a lesson whose answers show whether the class is ready to move on."},
@@ -247,7 +251,9 @@ Writing to communicate. Teacher writing (assignment sheets, rubrics, feedback, e
 
 Digital communication. Class websites and learning management systems can post assignments and resources. Communicate professionally and follow district policies on social media and messaging with students.
 
-For the test, choose the clearest directions or explanation, recognize active listening and effective teacher language, and select practices that make communication accessible to all students.""",
+For the test, choose the clearest directions or explanation, recognize active listening and effective teacher language, and select practices that make communication accessible to all students.
+
+When students struggle to put ideas into words, teachers can help them articulate their thinking with verbal and nonverbal prompting, restatement (repeating the idea back in clearer words), reflective listening statements ("So you're saying the character changed because..."), and wait time. Nonverbal communication matters as much as words: body language, eye contact, facial expression, gesture, personal space, and tone, stress and inflection all send messages, and their meaning can differ across cultures. Effective listening means attending to the speaker, asking questions and checking understanding.""",
 "example": """Before a group activity, a fifth-grade teacher says, 'In a moment, not yet, you'll move to your table groups. Step one: bring your notebook and pencil. Step two: read the card on your table. Step three: choose a recorder. You have two minutes. Maria, what's step two?' She posts the steps on the board, waits for Maria's answer, then says, 'Go.'""",
 "terms": [
 {"t": "Active listening", "d": "Listening with full attention, paraphrasing and asking clarifying questions to show understanding."},

@@ -23,7 +23,9 @@ Teacher leadership. Teachers lead by mentoring colleagues, leading PLCs or commi
 
 Self-care. Managing workload and stress, building supportive relationships with colleagues and maintaining boundaries help teachers sustain their effectiveness.
 
-For the test, identify reflection-in-action versus reflection-on-action, choose the most effective professional development option, recognize PLC practices and action research, and select credible sources of evidence.""",
+For the test, identify reflection-in-action versus reflection-on-action, choose the most effective professional development option, recognize PLC practices and action research, and select credible sources of evidence.
+
+Professional development can come from many sources: professional literature and associations, workshops and conferences, learning communities and study groups, graduate courses, independent research, internships and mentors. Activities that support reflective practice include a reflective journal, self and peer assessment, a portfolio, peer observation, a critical friend (a trusted colleague who asks hard questions and gives honest feedback), and incident analysis (looking closely at one classroom event to understand what happened and what to change).""",
 "example": """A second-year teacher notices her students' writing scores lag behind those of other classes. She joins her grade-level PLC to compare common writing assessments, observes a colleague's writing minilessons, reads the WWC practice guide on elementary writing, and tries daily 15-minute sentence-combining practice for six weeks, tracking results (action research). At the end she shares the data with the PLC.""",
 "terms": [
 {"t": "Reflection-on-action", "d": "Schön's term for analyzing a lesson after it happens to understand and improve practice."},
@@ -80,7 +82,9 @@ Copyright and fair use. Teachers may use limited portions of copyrighted works f
 
 Ethical decision making. When unsure, consider the student's best interest, laws and district policy, professional codes, and consult an administrator.
 
-For the test, identify the legally required response (report abuse, implement the IEP, protect records), apply landmark cases and choose the ethical action in dilemmas.""",
+For the test, identify the legally required response (report abuse, implement the IEP, protect records), apply landmark cases and choose the ethical action in dilemmas.
+
+The ETS outline lists the legal areas a beginning teacher should recognize: equal access, privacy and confidentiality, First Amendment issues (student and teacher speech and religion in schools), intellectual freedom (the right to read and explore ideas, which affects how challenges to books are handled), mandated reporting of child neglect or abuse, due process, liability, licensing and tenure (a teaching license is issued by the state; tenure, where it exists, gives due-process protection against dismissal but not a guarantee of a job), and copyright.""",
 "example": """A sixth grader tells her teacher that her stepfather hits her when he's angry and shows a bruise. The teacher listens calmly, thanks her for telling, doesn't promise to keep it secret, avoids leading questions and doesn't investigate. She reports immediately to child protective services as state law requires, informs the principal according to district policy, and documents what the student said in the student's words.""",
 "terms": [
 {"t": "Mandated reporter", "d": "A professional, including every teacher, legally required to report reasonable suspicion of child abuse or neglect."},
@@ -138,7 +142,9 @@ Community partnerships. Community organizations, businesses, libraries, museums,
 
 Advocacy. Teachers advocate for students' needs, for example by requesting resources, connecting families with services or raising equity concerns, through appropriate channels.
 
-For the test, choose the best way to communicate a concern to a family, identify the right specialist for a referral, apply Epstein's types and pick strategies that make engagement accessible to all families.""",
+For the test, choose the best way to communicate a concern to a family, identify the right specialist for a referral, apply Epstein's types and pick strategies that make engagement accessible to all families.
+
+Know the school support personnel who help students, teachers and families: guidance counselors, school psychologists, IEP team members, special education teachers, speech, physical and occupational therapists, library media specialists, teachers of the gifted and talented, and paraeducators. Successful collaboration has recognizable elements: identifying the stakeholders, agreeing on the purpose of the collaboration, developing an action plan, supporting effective communication and seeking support when needed.""",
 "example": """In September, a third-grade teacher sends a welcome letter in English and Spanish inviting families to share their child's interests through a short survey or a phone call. In October, before conferences, she calls each family with one specific positive observation. When a student's reading progress stalls, she meets with the family and the reading specialist, shares data, asks what they notice at home and agrees on a plan, including a home reading routine with books in the family's home language.""",
 "terms": [
 {"t": "Epstein's six types of involvement", "d": "Parenting, communicating, volunteering, learning at home, decision making and collaborating with the community."},

@@ -224,7 +224,9 @@ Teacher's role. Plan the task carefully, assign roles (facilitator, recorder, ma
 
 Benefits. Well-structured cooperative learning improves achievement, intergroup relations, self-esteem and acceptance of students with disabilities and different backgrounds. It supports English learners by increasing opportunities to speak.
 
-For the test, identify the structure described, recognize missing elements (usually individual accountability), and choose grouping arrangements that fit the goal.""",
+For the test, identify the structure described, recognize missing elements (usually individual accountability), and choose grouping arrangements that fit the goal.
+
+Know the main grouping options and why to choose each. Heterogeneous groups mix ability levels and suit cooperative tasks; homogeneous groups gather students with similar needs for targeted, often short-term, instruction; multi-age grouping puts students of different ages together by readiness or interest; and some schools try grouping by gender for particular purposes. Flexible grouping changes groups as needs change, so no student is stuck in one track.""",
 "example": """A fifth-grade class studies four regions of the United States using jigsaw. Each home group member is assigned a region, meets with the 'experts' on that region to read and take notes using a common organizer, then returns to teach the home group. Each student takes an individual quiz on all four regions, and the group processes how well they taught one another.""",
 "terms": [
 {"t": "Positive interdependence", "d": "Structuring a task so group members need one another to succeed."},

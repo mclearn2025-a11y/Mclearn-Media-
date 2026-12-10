@@ -34,17 +34,17 @@ const EXAMS = {
       ['Assessment', 27, ['Assessment']],
       ['Professional Learning, Practice and Collaboration', 23, ['Professional Learning, Practice and Collaboration']]]}]},
   praxis_plt:{name:'Praxis Principles of Learning and Teaching (5621, 5622, 5623, 5624)', scale:'Scaled score from 100 to 200', pass:'Each state sets its own passing score, and it differs by grade band. Look up yours on the ETS score requirements page.',
-    sections:[{name:'Selected response', count:70, minutes:80, cats:[
+    sections:[{name:'Selected response', count:70, minutes:70, cats:[
       ['Students as Learners', 21, ['Students as Learners']],
       ['Instructional Process', 21, ['Instructional Process']],
       ['Assessment', 14, ['Assessment']],
       ['Professional Development, Leadership and Community', 14, ['Professional Development, Leadership and Community']]]}],
-    written:{name:'Constructed response: case histories', minutes:40, slots:[['Case history 1', 'case'], ['Case history 2', 'case']], weight:.25,
-      note:'Each practice case asks two questions, like the real test, where each answer is scored 0, 1 or 2. On the real test, all 70 selected-response questions and 4 constructed responses share one 2-hour block and you manage your own time; this practice gives 80 minutes for selected response and 40 minutes for the two case histories.'},
+    written:{name:'Constructed response: case histories', minutes:50, slots:[['Case history 1', 'case'], ['Case history 2', 'case']], weight:.25,
+      note:'Each practice case asks two questions, like the real test, where each answer is scored 0, 1 or 2. On the real test, all 70 selected-response questions and 4 constructed responses share one 2-hour block and you manage your own time; this practice follows the Study Companion advice of about 70 minutes for selected response and about 50 minutes for the two case histories.'},
     official:[['ETS test page: PLT Grades K-6 (5622)', 'https://praxis.ets.org/test/5622.html', 'Official format, content outline and registration. Pages also exist for Early Childhood (5621), Grades 5-9 (5623) and Grades 7-12 (5624). When you register, ETS includes one free interactive practice test.'],
-      ['Official PLT K-6 Study Companion (PDF)', 'https://www.ets.org/pdfs/praxis/5622.pdf', 'Free. The topic list, sample questions and a sample case history with scored responses. The 5623 and 5624 companions follow the same pattern (replace 5622 in the link).'],
+      ['Official PLT K-6 Study Companion (PDF)', 'https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5622.pdf', 'Free. The topic list, sample questions and a sample case history with scored responses. The 5623 and 5624 companions follow the same pattern (replace 5622 in the link).'],
       ['ETS score requirements by state', 'https://praxis.ets.org/scores', 'Look up the passing score your state requires for your grade band.']],
-    note:'Selected response is about 75% of the score and the four constructed responses about 25%. Category question counts are approximate and come from summaries of the Study Companions.'},
+    note:'Selected response is about 75% of the score and the four constructed responses about 25%. Format, category counts and shares were checked against the official Grades K-6 (5622) Study Companion on 2026-12-10.'},
   praxis5205:{name:'Praxis Teaching Reading: Elementary (5205)', scale:'Scaled score from 100 to 200', pass:'Each state sets its own passing score. Look up yours on the ETS score requirements page.',
     sections:[{name:'Selected response', count:90, minutes:110, cats:[
       ['Phonological and Phonemic Awareness, Including Emergent Literacy', 14, ['Phonological and Phonemic Awareness and Emergent Literacy']],

@@ -133,7 +133,9 @@ Measures of central tendency and spread. Mean (average), median (middle score, l
 
 Standard error of measurement. Every score includes some error; reporting a confidence band (for example, the 60th to 72nd percentile) is more accurate than a single number.
 
-For the test, interpret percentiles and standard scores correctly, recognize misuse of grade equivalents, identify norm- versus criterion-referenced tests and calculate or compare mean, median and mode.""",
+For the test, interpret percentiles and standard scores correctly, recognize misuse of grade equivalents, identify norm- versus criterion-referenced tests and calculate or compare mean, median and mode.
+
+Several more testing terms appear in the outline. A raw score is the number of points earned. A scaled score converts raw scores to a common scale so different test forms can be compared fairly. Grade-equivalent and age-equivalent scores describe performance in terms of the grade or age whose typical student scored the same, and both are easy to misread: they do not mean the student can do work at that grade or age level.""",
 "example": """At a conference, a parent says, 'My son scored at the 60th percentile, so he only got 60 percent right?' The teacher explains, 'A percentile rank tells us how he compares with students nationally: he scored as well as or better than 60 out of 100 students his age. That's slightly above the middle. On the state test, which compares students with the standards, he scored Proficient.'""",
 "terms": [
 {"t": "Percentile rank", "d": "The percentage of the norm group scoring at or below a given score; not percent correct."},

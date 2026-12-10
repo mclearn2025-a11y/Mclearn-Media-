@@ -29,8 +29,10 @@ META = {
         "15%) and Professional Development, Leadership and Community (about 14, 15%). The constructed responses, "
         "Analysis of Instructional Scenarios, are about 25% of the score; each is scored 0, 1 or 2. The grade-band "
         "tests differ in the students and settings their questions describe, so this course gives notes for each "
-        "band. These figures come from summaries of the Study Companions, because ets.org could not be opened from "
-        "where this course was written. Confirm them in your test's current Study Companion before you rely on them."
+        "band. On 2026-12-10 these figures and the full topic outline were checked against the official ETS Study "
+        "Companion for Grades K-6 (5622), which also advises about 70 minutes for the selected-response questions and "
+        "about 50 minutes for the case histories in the one 2-hour block. The 5621, 5623 and 5624 companions were not "
+        "compared yet, so check yours before test day."
     ),
     "blueprint": [
         {"category": "Students as Learners", "share": "about 21 questions, 22.5% of the score", "units": "Units 1 and 2 (and Unit 3 on motivation and environment)"},
@@ -41,7 +43,7 @@ META = {
     ],
     "refs": [
         ["ETS: Principles of Learning and Teaching: Grades K-6 (5622)", "https://praxis.ets.org/test/5622.html"],
-        ["ETS: PLT Grades K-6 Study Companion (PDF)", "https://www.ets.org/pdfs/praxis/5622.pdf"],
+        ["ETS: PLT Grades K-6 Study Companion (PDF)", "https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5622.pdf"],
         ["CAST: Universal Design for Learning guidelines", "https://udlguidelines.cast.org/"],
         ["U.S. Department of Education: Individuals with Disabilities Education Act", "https://sites.ed.gov/idea/"],
         ["Center on PBIS", "https://www.pbis.org/"],
@@ -50,9 +52,9 @@ META = {
         ["Model Code of Ethics for Educators (NASDTEC)", "https://www.nasdtec.net/page/MCEE_Doc"],
     ],
     "reviewed": "2026-12-09",
-    "reviewStatus": "Complete course written to the published format of the Praxis PLT tests. The categories and their approximate shares come from public summaries of the ETS Study Companions and have not been checked line by line against the official PDFs (linked under Sources), so confirm exact figures there. Every lesson lists its sources. No licensed teacher educator has reviewed it yet; an independent expert review is planned, and reported errors are corrected as they come in. Lessons on law carry a dated notice; laws change, so confirm current federal and state requirements. This is independent study preparation, not affiliated with or endorsed by ETS, and practice scores here are not official scores.",
+    "reviewStatus": "Complete course written to the published format of the Praxis PLT tests. On 2026-12-10 the format, categories, approximate counts and shares, and every topic in the content outline were compared line by line with the official ETS Study Companion for Grades K-6 (5622), and lessons and practice items were added where coverage was thin. The Early Childhood, 5-9 and 7-12 companions have not been compared yet. Every lesson lists its sources. No licensed teacher educator has reviewed it yet; an independent expert review is planned, and reported errors are corrected as they come in. Lessons on law carry a dated notice; laws change, so confirm current federal and state requirements. This is independent study preparation, not affiliated with or endorsed by ETS, and practice scores here are not official scores.",
     "finalTest": {"count": 60, "note": "Not shown to learners. Exam courses use the timed practice exam instead, which has the same number of questions, time limit and sections as the real test; a half-length version is labeled as shorter."},
-    "bankSegments": [474, 574, 674, 774, 874, 1000],
+    "bankSegments": [474, 574, 674, 774, 874, 1000, 1029],
     "legalNotice": {"date": "December 2026", "text": "This lesson summarizes U.S. federal law and guidance as of {date}. Laws, regulations, court decisions and agency guidance change, and states add their own rules. It is study material for the exam, not legal advice. Before acting in a real situation, check current federal and state rules and your district's policies.",
         "lessons": ["Disabilities, IDEA, Section 504 and accommodations", "Ethics, law and the teacher's legal responsibilities"]},
     "written": [
