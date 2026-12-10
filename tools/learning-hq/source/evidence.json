@@ -37,9 +37,13 @@
    "reviews": []
   },
   "praxis5362": {
-   "aligned": "2026-12-09",
-   "checked": "Categories and topics checked against public summaries of the Study Companion; the official PDF has not yet been compared line by line.",
-   "specCompared": null,
+   "aligned": "2026-12-10",
+   "checked": "Test format (120 selected-response questions with embedded listening items, 2 hours), the six categories with approximate counts and shares, and every topic in the content outline were compared line by line with the official ETS Study Companion for 5362 on 2026-12-10; lessons and items were added for thin topics, and an unconfirmed passing-score range was removed.",
+   "specCompared": {
+    "date": "2026-12-10",
+    "document": "ETS, The Praxis Study Companion: English to Speakers of Other Languages (5362), PDF downloaded from praxis.ets.org on 2026-12-10",
+    "by": "McLearn Media course team (AI-assisted comparison)"
+   },
    "reviews": []
   },
   "praxis5355": {
@@ -60,10 +64,10 @@
   },
   "praxis_plt": {
    "aligned": "2026-12-10",
-   "checked": "Format (70 selected-response and 4 constructed-response questions in 2 hours, scored 0-2 each), the four categories with approximate counts and shares, the 25% case-history share and every topic in the test specifications were compared line by line with the official ETS Study Companion for PLT Grades K-6 (5622) on 2026-12-10; lessons and items were added for thin topics. The 5621, 5623 and 5624 companions were not compared.",
+   "checked": "Format (70 selected-response and 4 constructed-response questions in 2 hours, scored 0-2 each), the four categories with approximate counts and shares, the 25% case-history share and every topic in the test specifications were compared line by line with the official ETS Study Companion for Grades K-6 (5622) on 2026-12-10, and the Early Childhood (5621), Grades 5-9 (5623) and Grades 7-12 (5624) companions were checked the same day: same format, categories, counts and topic outline.",
    "specCompared": {
     "date": "2026-12-10",
-    "document": "ETS, The Praxis Study Companion: Principles of Learning and Teaching: Grades K-6 (5622), PDF downloaded from praxis.ets.org on 2026-12-10 (5621, 5623, 5624 not compared)",
+    "document": "ETS, The Praxis Study Companions: Principles of Learning and Teaching, Early Childhood (5621), Grades K-6 (5622), Grades 5-9 (5623) and Grades 7-12 (5624), PDFs downloaded from praxis.ets.org on 2026-12-10",
     "by": "McLearn Media course team (AI-assisted comparison)"
    },
    "reviews": []

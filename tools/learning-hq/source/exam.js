@@ -20,7 +20,8 @@ const EXAMS = {
       ['Ethical Leadership', 19, ['Ethical leadership']],
       ['Organizational Leadership', 16, ['Organizational leadership']],
       ['Community Engagement Leadership', 16, ['Community engagement']]]}]},
-  praxis5362:{name:'Praxis English to Speakers of Other Languages (5362)', scale:'Scaled score from 100 to 200', pass:'Each state sets its own passing score, commonly reported between 149 and 155. Check your state.',
+  /* 5362: count, time and category counts checked against the official ETS Study Companion PDF on 2026-12-10. */
+  praxis5362:{name:'Praxis English to Speakers of Other Languages (5362)', scale:'Scaled score from 100 to 200', pass:'Each state sets its own passing score. Check the ETS score requirements page for your state.',
     sections:[{name:'ESOL', count:120, minutes:120, cats:[
       ['Foundations of Linguistics', 22, ['Foundations of Linguistics']],
       ['Foundations of Language Learning', 26, ['Foundations of Language Learning']],

@@ -21,7 +21,9 @@ Identity and language. Language is closely tied to identity. Students may feel t
 
 Stereotyping and generalizing. Knowledge of cultural patterns is useful as a starting hypothesis, not a conclusion about a particular student. Within any culture there is enormous variety by family, region, class, religion, generation and personal experience. The best source of information about a student's culture is the student and the family.
 
-Teachers have culture too. U.S. school culture, and each teacher's own cultural background, shape expectations about behavior, participation and success. Reflecting on one's own assumptions is a necessary step toward teaching across cultures.""",
+Teachers have culture too. U.S. school culture, and each teacher's own cultural background, shape expectations about behavior, participation and success. Reflecting on one's own assumptions is a necessary step toward teaching across cultures.
+
+Ethnocentrism, judging other cultures by the standards of one's own, can show up in schools as stereotyping, cultural bias or bullying. Teachers counter it by learning about students' backgrounds, examining how their own cultural experiences shape their teaching style, and teaching all students to respect differences.""",
 "example": """A teacher writes in a referral that a newly arrived fifth grader is disrespectful because he won't look at her when she speaks to him and doesn't answer when called on.
 
 The ESL teacher talks with the student and his mother through an interpreter. In his previous school, looking directly at an adult who is correcting you was rude, and students answered only when asked specifically and individually, standing up.

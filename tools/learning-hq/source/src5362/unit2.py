@@ -97,7 +97,9 @@ Learning styles and strategies. Evidence does not support matching instruction t
 
 Context. Exposure and opportunity to use the language matter, as do the status of the learner's language and community, family circumstances, mobility, trauma and the school's climate toward multilingual students. Additive bilingualism, where the second language is added while the first is maintained, is associated with better outcomes than subtractive bilingualism, where the first language is lost.
 
-The practical conclusion: a slower rate of acquisition has many possible explanations, most of which are not disabilities, and a teacher should consider all of them before concluding anything about a student's ability.""",
+The practical conclusion: a slower rate of acquisition has many possible explanations, most of which are not disabilities, and a teacher should consider all of them before concluding anything about a student's ability.
+
+Children may become bilingual simultaneously (learning two languages from birth or very early) or sequentially (learning a second language after the first is established). Positive transfer happens when a feature of the first language helps with English, such as cognates; negative transfer, or interference, happens when it leads to errors, such as word order or pronunciation patterns carried over from the first language.""",
 "example": """Two ninth graders arrived the same month and speak the same first language. One is writing paragraphs by spring; the other is still building basic literacy.
 
 The ESOL teacher reviews their histories. The first student attended school continuously, read at grade level in her first language and studied algebra. The second had his schooling interrupted for three years by displacement and reads in his first language at an early elementary level.
@@ -175,7 +177,9 @@ Writing. English learners benefit from explicit instruction in the genres they m
 
 Home language literacy. Where possible, developing literacy in the home language supports English literacy through transfer. Bilingual programs, especially dual language programs, show strong long-term outcomes in research such as the longitudinal studies of Thomas and Collier. Even in English-medium programs, encouraging families to read in the home language is sound advice.
 
-Assessment cautions. Reading assessments normed on native speakers may underestimate English learners' abilities, and reading difficulties should be interpreted in light of language proficiency, schooling history and instruction received before any disability is suspected.""",
+Assessment cautions. Reading assessments normed on native speakers may underestimate English learners' abilities, and reading difficulties should be interpreted in light of language proficiency, schooling history and instruction received before any disability is suspected.
+
+Invented spelling (spelling words the way they sound, such as "becuz") is a normal stage in early writing and shows what a learner knows about sound-letter relationships; it can also reveal first-language influences. A print-rich classroom (labels, word walls, classroom libraries in English and home languages, student writing on display) and a balanced literacy approach that combines explicit phonics and word study with reading and writing for meaning both support English learners' literacy.""",
 "example": """A second grader who is an English learner decodes grade-level words accurately but cannot retell what she read.
 
 Her teacher recognizes the simple view of reading at work: decoding is strong, language comprehension is the gap. More phonics would not help.

@@ -21,12 +21,14 @@ META = {
         "Apply federal law and civil rights guidance and advocate for English learners as a professional",
     ],
     "outline": (
-        "This course is organized around the six content categories published for the Praxis English to Speakers of "
-        "Other Languages test (5362): Foundations of Linguistics, Foundations of Language Learning, Planning and "
-        "Implementing Instruction, Assessment and Evaluation, Culture, and Professionalism and Advocacy. ETS describes "
-        "the test as 120 selected-response questions in 2 hours, with listening questions throughout. The question "
-        "counts below come from preparation-provider summaries that agree with each other, not from the ETS Study "
-        "Companion itself, so confirm them in the current Study Companion at ets.org before you rely on them."
+        "This course covers the six content categories in the official ETS Study Companion for the Praxis English to Sp"
+        "eakers of Other Languages test (5362): I. Foundations of Linguistics (about 22 questions, 18%), II. Foundation"
+        "s of Language Learning (about 26, 22%), III. Planning and Implementing Instruction (about 28, 23%), IV. Assess"
+        "ment and Evaluation (about 18, 15%), V. Culture (about 13, 11%) and VI. Professionalism and Advocacy (about 13"
+        ", 11%). The test has 120 selected-response questions in 2 hours, with listening questions throughout that you "
+        "may replay as time allows. These figures were checked against the Study Companion on 2026-12-10; ETS can revis"
+        "e it, so check the current edition, and your state's passing score on the ETS score requirements page, before "
+        "test day."
     ),
     "blueprint": [
         {"category": "Foundations of Linguistics", "share": "22 questions, about 18%", "units": "Unit 1"},
@@ -37,7 +39,7 @@ META = {
         {"category": "Professionalism and Advocacy", "share": "13 questions, about 11%", "units": "Unit 7"},
     ],
     "refs": [
-        ["ETS: Official Study Companion for Praxis 5362 (PDF)", "https://www.ets.org/content/dam/ets-org/pdfs/praxis/5362.pdf"],
+        ["ETS: Official Study Companion for Praxis English to Speakers of Other Languages (5362) (PDF)", "https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5362.pdf"],
         ["ETS: Praxis English to Speakers of Other Languages (5362)", "https://www.ets.org/praxis.html"],
         ["U.S. Department of Education and Department of Justice: English Learner Tool Kit and 2015 Dear Colleague letter", "https://ncela.ed.gov/"],
         ["TESOL International Association: standards for P-12 teacher education", "https://www.tesol.org/"],
@@ -46,9 +48,9 @@ META = {
         ["U.S. Department of Education Office for Civil Rights: English learner students", "https://www.ed.gov/about/offices/list/ocr"],
     ],
     "reviewed": "2026-12-09",
-    "reviewStatus": 'Complete course written to the published outline for Praxis 5362. The category names and approximate question counts come from public summaries of the ETS Study Companion and have not yet been checked line by line against the official document (linked under Sources), so confirm exact figures there. Every lesson lists its sources. No licensed ESOL teacher has reviewed it yet; an independent expert review is planned, and reported errors are corrected as they come in. Lessons on law and policy carry a dated notice; laws and rules change, so confirm current federal and state requirements before acting on them. This is independent study preparation, not affiliated with or endorsed by ETS, and practice scores here are not official scores.',
+    "reviewStatus": 'Complete course written to the published outline for Praxis English to Speakers of Other Languages (5362). On 2026-12-10 the format, the content categories with their approximate counts and shares, and every topic in the content outline were compared line by line with the official ETS Study Companion (linked under Sources), and lessons and practice items were added where coverage was thin. Every lesson lists its sources. No licensed ESOL teacher has reviewed it yet; an independent expert review is planned, and reported errors are corrected as they come in. Lessons on law and policy carry a dated notice; laws and rules change, so confirm current federal and state requirements before acting on them. This is independent study preparation, not affiliated with or endorsed by ETS, and practice scores here are not official scores.',
     "finalTest": {"count": 60, "note": "Not shown to learners. Exam courses use the timed practice exam instead, which has the same number of questions, time limit and sections as the real test; a half-length version is labeled as shorter."},
     "legalNotice": {"date": "December 2026", "text": "This lesson summarizes U.S. federal law and guidance as of {date}. Statutes, regulations, court decisions and agency guidance change, and states add their own rules. It is study material for the exam, not legal advice. Before applying any procedure with real students, check current federal and state rules and your district's policies, and ask your district's legal counsel when in doubt.",
         "lessons": ['Identification, placement and exit', 'Legal foundations of English learner education']},
-    "bankSegments": [168, 476, 516, 616, 716, 816, 916, 1000],
+    "bankSegments": [168, 476, 516, 616, 716, 816, 916, 1000, 1016],
 }

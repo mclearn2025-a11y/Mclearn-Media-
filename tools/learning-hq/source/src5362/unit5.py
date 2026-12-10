@@ -64,7 +64,9 @@ For state content assessments, accommodations must be allowable under the state'
 
 Grading. Report-card grades for English learners raise real fairness questions. Grading on content mastery with appropriate support, reporting language growth separately, and using standards-based grading where possible all improve fairness. Grading English learners lower in content because of English proficiency penalizes them twice.
 
-Self-assessment and goal setting with can-do statements help learners track their own progress and build motivation.""",
+Self-assessment and goal setting with can-do statements help learners track their own progress and build motivation.
+
+Informal ways to assess listening, speaking, reading and writing include running records, checklists, anecdotal notes, rubrics, reading inventories, interest and attitude inventories and portfolios. The Student Oral Language Observation Matrix (SOLOM) is a teacher rating scale for oral language that rates comprehension, fluency, vocabulary, pronunciation and grammar. Classroom assessments can be adapted by letting English learners respond by drawing or orally, reducing the number of items, changing the format and scaffolding the language of the questions while keeping the content the same.""",
 "example": """A science test on ecosystems has fifteen questions. A level 2 English learner answers only three correctly.
 
 The ESL teacher and the science teacher look at the items. Many have long stems with negatives and unfamiliar words unrelated to science, such as Which of the following would NOT be an example of...

@@ -1,9 +1,9 @@
 # Official outline crosswalk for Praxis Principles of Learning and Teaching. Rows and topics follow the official ETS
-# Study Companion for Grades K-6 (5622), compared line by line on 2026-12-10; 5621, 5623 and 5624 use the same
-# categories but were not compared. Topic labels are McLearn's paraphrases, not ETS text.
+# Study Companion for Grades K-6 (5622), compared line by line on 2026-12-10; the 5621, 5623 and 5624 companions
+# were checked the same day and share the format, categories and topic outline. Topic labels are McLearn's paraphrases, not ETS text.
 CROSSWALK = {
  "source": "ETS Praxis PLT: Grades K-6 (5622) Study Companion, Test at a Glance and Test Specifications (5621, 5623, 5624 share the categories)",
- "note": "Format (70 selected-response and 4 constructed-response questions in 2 hours), category names, approximate counts and shares, and the topic outline were checked against the official 5622 Study Companion on 2026-12-10. Topic wording is McLearn's paraphrase, not ETS text.",
+ "note": "Format (70 selected-response and 4 constructed-response questions in 2 hours), category names, approximate counts and shares, and the topic outline were checked against the official 5622 Study Companion on 2026-12-10. The Early Childhood (5621), Grades 5-9 (5623) and Grades 7-12 (5624) companions were checked the same day and share the same format, categories and topics. Topic wording is McLearn's paraphrase, not ETS text.",
  "rows": [
   {"cat": "I. Students as Learners", "weight": "about 21 questions, 22.5%", "status": "checked against ETS Study Companion (5622)", "bank": ["Students as Learners"], "topics": [
     ["How students learn: constructing knowledge, acquiring skills, cognitive processes (metacognition, schema, transfer, self-regulation, ZPD)", ["metacogni", "schema", "transfer", "zone of proximal"]],

@@ -503,7 +503,7 @@ Self-care. Teachers serving students affected by trauma and inequity can experie
 "How to answer 5362 questions, including listening items": {
 "deeper": """The Praxis English to Speakers of Other Languages test (5362) is created by ETS. This course is independent preparation and is not affiliated with ETS; confirm current details on the official ETS Praxis website.
 
-Format. Public summaries describe 120 selected-response questions in 2 hours. Some questions are listening items: you hear audio (for example, recordings of English learners speaking, or of words and sentences for phonetic analysis) and answer questions about pronunciation, grammar errors or language development. Audio is typically played a limited number of times, so focus closely.
+Format. The official ETS Study Companion describes 120 selected-response questions in 2 hours, with listening questions embedded throughout. You hear audio (for example, recordings of English learners speaking, or of words and sentences for phonetic analysis) and answer questions about pronunciation, grammar errors or language development. You may replay a recording, but replays use your testing time, so listen closely the first time. Some questions ask you to choose more than one answer.
 
 Content categories (as described in ETS materials): foundations of linguistics; foundations of language learning; planning and implementing instruction; assessment and evaluation; culture; and professionalism and advocacy.
 
