@@ -21,7 +21,9 @@ The coordinate plane. Points are (x, y). Quadrant I (+, +), II (−, +), III (�
 
 Transformations. Translation (slide), reflection (flip over a line), rotation (turn about a point) and dilation (resize by a scale factor). Reflecting (3, 2) over the x-axis gives (3, −2); over the y-axis gives (−3, 2). Translations, reflections and rotations preserve size and shape; dilations preserve shape only.
 
-Symmetry. A figure has line symmetry if it can be folded onto itself; a square has 4 lines of symmetry.""",
+Symmetry. A figure has line symmetry if it can be folded onto itself; a square has 4 lines of symmetry.
+
+Classify triangles by sides (scalene, isosceles, equilateral) and by angles (acute, right, obtuse), and angles as acute, right, obtuse or straight. Quadrilaterals nest inside one another: every square is a rectangle and a rhombus, every rectangle and rhombus is a parallelogram, and a trapezoid has at least one pair of parallel sides (some textbooks say exactly one). Congruent figures have the same shape and size; similar figures have the same shape, with equal angles and proportional sides, so you can find a missing side with a proportion.""",
 "example": """Two angles are supplementary, and one is 40° more than the other. x + (x + 40) = 180 → 2x = 140 → x = 70. The angles are 70° and 110°.""",
 "terms": [
 {"t": "Supplementary angles", "d": "Two angles whose measures add to 180°."},
@@ -183,7 +185,9 @@ Working backward with means. If the mean of 5 tests is 82, their total is 410. T
 
 Distribution shape. Symmetric (mean ≈ median), skewed right (a long tail of high values; mean > median), skewed left (long tail of low values; mean < median).
 
-Samples and surveys. A sample should be random and representative to support conclusions about a population. Biased samples (only volunteers, only one school) limit conclusions. Larger random samples give more reliable estimates.""",
+Samples and surveys. A sample should be random and representative to support conclusions about a population. Biased samples (only volunteers, only one school) limit conclusions. Larger random samples give more reliable estimates.
+
+A random sample lets you draw inferences about a whole population: if 12 of 60 randomly chosen students walk to school, about 20 percent of all students probably do. The sample must be random and large enough; a sample of volunteers or of one class may be biased. When a scatterplot shows a linear pattern, a line of best fit (a linear model) can be used to predict values, best within the range of the data. A positive relationship slopes up and a negative one slopes down. A strong correlation still does not prove that one variable causes the other.""",
 "example": """Data: 2, 3, 3, 5, 7, 40. Mean = 60 ÷ 6 = 10. Median = (3 + 5)/2 = 4. Mode = 3. The outlier 40 pulls the mean far above the median, so the median better describes a typical value.""",
 "terms": [
 {"t": "Mean", "d": "The sum of the values divided by the number of values."},

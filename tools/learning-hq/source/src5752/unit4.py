@@ -78,7 +78,9 @@ Pronoun-antecedent agreement. A pronoun agrees in number with the noun it refers
 
 Pronoun reference. A pronoun must clearly refer to one antecedent. 'When Ana met Lucy, she was nervous' is ambiguous. 'They say...' with no antecedent is vague.
 
-Pronoun case. Subjects use I, he, she, we, they, who. Objects use me, him, her, us, them, whom. 'Between you and me' (object of preposition). 'She and I went' (subject). Test by removing the other person: 'Me went' is clearly wrong. After 'than' or 'as,' complete the clause: 'She is taller than I (am).' Who is a subject; whom is an object: 'Whom did you call?' ('You called him.')""",
+Pronoun case. Subjects use I, he, she, we, they, who. Objects use me, him, her, us, them, whom. 'Between you and me' (object of preposition). 'She and I went' (subject). Test by removing the other person: 'Me went' is clearly wrong. After 'than' or 'as,' complete the clause: 'She is taller than I (am).' Who is a subject; whom is an object: 'Whom did you call?' ('You called him.')
+
+Two more pronoun errors appear on the test. A vague pronoun has no clear antecedent: in "Maria told Ana that she had won," we cannot tell who won; fix it by naming the person. An intensive pronoun (myself, yourself, herself, ourselves) adds emphasis to a noun already in the sentence ("I myself checked it"); it cannot replace a subject or object, so "The principal and myself met" should be "The principal and I met." Usage questions on the test include a "No error" choice, so if every underlined part is correct, choose it rather than forcing a change.""",
 "example": """Usage item: "Neither of the reports [A] were finished [B] by the deadline, so the team [C] asked for [D] an extension. [E] No error." Answer: (A/B) 'were' should be 'was'; 'neither' is singular.""",
 "terms": [
 {"t": "Antecedent", "d": "The noun a pronoun refers to."},

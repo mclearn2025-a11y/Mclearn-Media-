@@ -21,7 +21,9 @@ Exponents and roots. 2⁵ = 32; 10³ = 1,000; √81 = 9. Scientific notation: 4.
 
 Number line and comparing. Negative numbers farther left are smaller: −5 < −2. Compare fractions and decimals by converting to the same form.
 
-Estimation and reasonableness. Round to compatible numbers: 398 × 21 ≈ 400 × 20 = 8,000. On multiple choice, estimation often eliminates wrong answers quickly.""",
+Estimation and reasonableness. Round to compatible numbers: 398 × 21 ≈ 400 × 20 = 8,000. On multiple choice, estimation often eliminates wrong answers quickly.
+
+Know the properties of whole numbers. A factor divides a number evenly; a multiple is the number times a whole number. A prime number has exactly two factors, 1 and itself (2, 3, 5, 7, 11...); 1 is not prime. Quick divisibility checks: a number is divisible by 2 if it is even, by 3 if its digits add to a multiple of 3, by 5 if it ends in 0 or 5, and by 9 if its digits add to a multiple of 9. Know the properties of operations too: commutative (a + b = b + a; ab = ba), associative ((a + b) + c = a + (b + c)) and distributive (a(b + c) = ab + ac). They let you spot equivalent expressions without calculating, for example that multiplying by 0.1 gives the same result as dividing by 10. Some questions ask you to follow a procedure, such as a flowchart or a rule that builds a sequence step by step (each term is 3 more than twice the last); do exactly what each step says, in order.""",
 "example": """Evaluate 3 × (4 + 2)² − 10 ÷ 5. Parentheses: 6. Exponent: 36. Multiply: 108. Divide: 2. Subtract: 106.""",
 "terms": [
 {"t": "Order of operations", "d": "The agreed sequence for evaluating expressions: parentheses, exponents, multiplication and division, addition and subtraction."},
@@ -120,7 +122,9 @@ Unit conversion. Multiply by conversion factors equal to 1, cancelling units: 90
 
 Converting rates: 60 miles per hour to feet per second: 60 × 5,280 ÷ 3,600 = 88 ft/s.
 
-Direct and inverse variation. If y varies directly with x, y = kx (doubling x doubles y). If inversely, y = k/x (doubling x halves y): more workers, less time.""",
+Direct and inverse variation. If y varies directly with x, y = kx (doubling x doubles y). If inversely, y = k/x (doubling x halves y): more workers, less time.
+
+A constant rate, such as miles per hour, gallons per mile or cubic feet per minute, means the quantity changes by the same amount for each unit of time or distance, so total = rate x time. Unit conversions work within and between the U.S. customary system (12 inches = 1 foot, 3 feet = 1 yard, 5,280 feet = 1 mile, 16 ounces = 1 pound, 4 quarts = 1 gallon) and the metric system (prefixes kilo- = 1,000, centi- = 1/100, milli- = 1/1,000). Multiply by a conversion fraction equal to 1 so the units you don't want cancel. The test gives an on-screen four-function calculator, so set up the conversion carefully and let the calculator do the arithmetic.""",
 "example": """A recipe uses 3 cups of flour for 24 cookies. How much flour for 40 cookies? 3/24 = x/40; 24x = 120; x = 5 cups.""",
 "terms": [
 {"t": "Ratio", "d": "A comparison of two quantities, written as a:b, a to b or a/b."},
@@ -170,7 +174,9 @@ Word problems with inequalities: 'A student has $40 and buys notebooks at $3 eac
 
 Systems of two equations may appear in word problems: 'Adult tickets cost $8 and child tickets $5; 20 tickets sold for $127.' a + c = 20; 8a + 5c = 127. Substitute a = 20 − c: 8(20 − c) + 5c = 127 → 160 − 3c = 127 → c = 11, a = 9. On multiple choice, testing the answer choices is often fastest.
 
-Exponent rules (basic): x² · x³ = x⁵; (x²)³ = x⁶; x⁵ / x² = x³; x⁰ = 1.""",
+Exponent rules (basic): x² · x³ = x⁵; (x²)³ = x⁶; x⁵ / x² = x³; x⁰ = 1.
+
+Simple quadratic equations can appear in forms such as x squared = 49. Take the square root of both sides and remember both answers: x = 7 or x = -7. Before solving, check whether the question asks for an expression (which you simplify) or an equation (which you solve), and translate word problems carefully into an equation that models the situation.""",
 "example": """Translate and solve: 'Four less than three times a number is 20.' 3n − 4 = 20 → 3n = 24 → n = 8. Check: 3(8) − 4 = 20.""",
 "terms": [
 {"t": "Like terms", "d": "Terms with the same variables raised to the same powers, which can be combined."},

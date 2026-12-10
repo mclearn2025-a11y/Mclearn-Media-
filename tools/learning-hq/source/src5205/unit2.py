@@ -93,7 +93,9 @@ A flexible strategy for long words:
 
 Stress and schwa. In multisyllabic words, unstressed syllables often have the schwa sound (a-BOUT, LEM-on). Flexing vowel sounds helps students land on the real pronunciation.
 
-Morphology overlaps with syllabication: prefixes and suffixes are often syllables, and recognizing them speeds reading of long words.""",
+Morphology overlaps with syllabication: prefixes and suffixes are often syllables, and recognizing them speeds reading of long words.
+
+Word solving and structural analysis means breaking a longer word into parts the reader already knows: syllables, prefixes, suffixes, base words and roots. Teach students a routine: look for affixes, find the vowels to count syllables, divide by syllable type, read each part, then blend and check that the word makes sense.""",
 "example": """Decoding 'unbelievable': set aside 'un-' and '-able,' leaving 'believ(e).' Read 'be' (open, long e) and 'lieve' (vowel team ie). Blend: un-be-liev-able. Check meaning: 'not able to be believed.'""",
 "terms": [
 {"t": "Closed syllable", "d": "A syllable ending in a consonant, usually with a short vowel."},
@@ -193,7 +195,9 @@ The heart word method:
 
 Avoid relying only on visual memorization (flash cards of whole shapes, 'look and say'), which is less effective than mapping sounds to letters. Practice to automaticity with brief review, and read the words in connected text.
 
-Sequence. Introduce high-frequency words as phonics patterns permit, and teach irregular ones gradually (a few per week) with cumulative review. Separate easily confused words (was/saw, of/for, where/were) in the teaching sequence.""",
+Sequence. Introduce high-frequency words as phonics patterns permit, and teach irregular ones gradually (a few per week) with cumulative review. Separate easily confused words (was/saw, of/for, where/were) in the teaching sequence.
+
+Multisensory approaches help students remember irregularly spelled words such as was, said, once, though and the. A common routine has the student say the word, tap or count its sounds, name the letters while tracing or writing them, mark the irregular part ("heart" part) and then read the word in a sentence. Seeing, saying, hearing and moving together give the memory several routes to the word.""",
 "example": """Teaching 'was': Say it in a sentence. Segment /w/ /u/ /z/ (in many dialects). Map: w = /w/ (regular), a = /u/ (heart part), s = /z/ (common for s). Children write it, tapping each sound, and draw a heart over 'a.' They read it in three decodable sentences.""",
 "terms": [
 {"t": "High-frequency word", "d": "A word that appears very often in text."},

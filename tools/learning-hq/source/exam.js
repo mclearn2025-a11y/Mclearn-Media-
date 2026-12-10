@@ -48,16 +48,18 @@ const EXAMS = {
       ['Official PLT K-6 Study Companion (PDF)', 'https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5622.pdf', 'Free. The topic list, sample questions and a sample case history with scored responses. The 5623 and 5624 companions follow the same pattern (replace 5622 in the link).'],
       ['ETS score requirements by state', 'https://praxis.ets.org/scores', 'Look up the passing score your state requires for your grade band.']],
     note:'Selected response is about 75% of the score and the four constructed responses about 25%. Format, category counts and shares were checked against the official Grades K-6 (5622) Study Companion on 2026-12-10.'},
+  /* 5205: format, counts and CR scoring checked against the official ETS Study Companion PDF on 2026-12-10. */
   praxis5205:{name:'Praxis Teaching Reading: Elementary (5205)', scale:'Scaled score from 100 to 200', pass:'Each state sets its own passing score. Look up yours on the ETS score requirements page.',
-    sections:[{name:'Selected response', count:90, minutes:110, cats:[
-      ['Phonological and Phonemic Awareness, Including Emergent Literacy', 14, ['Phonological and Phonemic Awareness and Emergent Literacy']],
+    sections:[{name:'Selected response', count:90, minutes:120, cats:[
+      ['Phonological and Phonemic Awareness and Emergent Literacy', 14, ['Phonological and Phonemic Awareness and Emergent Literacy']],
       ['Phonics and Decoding', 18, ['Phonics and Decoding']],
       ['Vocabulary and Fluency', 21, ['Vocabulary and Fluency']],
       ['Comprehension of Literary and Informational Text', 21, ['Comprehension of Literary and Informational Text']],
       ['Written Expression', 16, ['Written Expression']]]}],
-    written:{name:'Constructed response: assessment and instructional decision making', minutes:40, slots:[['Foundational skills task', 'foundational'], ['Comprehension task', 'comprehension'], ['Writing task', 'writing']], weight:.25,
-      note:'Three tasks based on student data, about 13 minutes each. Score yourself with the McLearn 0-3 practice guide; it is not the ETS scale, so check the Study Companion for the official scoring guide. On the real test, the 90 selected-response questions and 3 constructed responses share one 150-minute session and you manage your own time; this practice gives 110 minutes for selected response and 40 for the written tasks.'},
-    note:'Selected response is about 75% of the score and the three constructed responses about 25%. Category question counts are approximate and come from summaries of the Study Companion.'},
+    written:{name:'Constructed response: assessment and instructional decision making', minutes:30, slots:[['Foundational skills task', 'foundational'], ['Comprehension task', 'comprehension'], ['Writing task', 'writing']], weight:.25,
+      note:'Three tasks based on student data. ETS suggests about 10 minutes for each and scores each from 0 to 3; score yourself with the practice guide, which follows the ETS general scoring guide. On the real test, the 90 selected-response questions and 3 constructed responses share one 150-minute session and you manage your own time; this practice gives 120 minutes for selected response and 30 for the written tasks.'},
+    note:'Selected response is about 75% of the score and the three constructed responses about 25%. Format, category counts and shares were checked against the official ETS Study Companion on 2026-12-10.'},
+  /* Core 5713/5723/5733: formats and categories checked against the official ETS Study Companion PDFs on 2026-12-10. */
   praxis5752:{name:'Praxis Core Academic Skills for Educators (Reading 5713, Writing 5723, Mathematics 5733)', scale:'Each test has its own scaled score from 100 to 200', pass:'Each state or program sets its own passing score for each of the three tests. Look up yours on the ETS score requirements page.',
     sections:[{name:'Reading (5713)', count:56, minutes:85, cats:[
       ['Key Ideas and Details', 20, ['Reading: Key Ideas and Details']],
@@ -68,8 +70,8 @@ const EXAMS = {
       ['Language and Research Skills for Writing', 31, ['Writing: Language and Research Skills']]]},
       {name:'Mathematics (5733)', count:56, minutes:90, cats:[
       ['Number and Quantity', 20, ['Math: Number and Quantity']],
-      ['Algebra and Geometry', 18, ['Math: Algebra and Geometry']],
-      ['Data Interpretation, Statistics and Probability', 18, ['Math: Data Interpretation, Statistics and Probability']]]}],
+      ['Data Interpretation, Statistics and Probability', 18, ['Math: Data Interpretation, Statistics and Probability']],
+      ['Algebra and Geometry', 18, ['Math: Algebra and Geometry']]]}],
     written:{name:'Writing (5723): essays', minutes:60, slots:[['Argumentative essay', 'argument'], ['Source-based essay', 'source']], weight:.15,
       note:'Two 30-minute essays, each scored 1 to 6 with the guide. On the real Writing test the essays and the 40 selected-response questions together make one score; here the combined result weights the essays at about 15% of the whole three-test exam. Real tests are taken separately or together, and each gets its own score.'},
     official:[['ETS test page: Praxis Core Reading (5713)', 'https://praxis.ets.org/test/5713.html', 'Official format, content outline and registration. When you register for a test, ETS includes one free interactive practice test for it.'],

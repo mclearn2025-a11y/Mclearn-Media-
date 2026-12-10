@@ -140,7 +140,9 @@ Effective intervention features (IES practice guide on RTI and reading): explici
 
 Planning a small group: state the target skill from the data, use a warm-up review, explicit 'I do, we do, you do' instruction, practice in words, then connected text, then quick check.
 
-Collaboration: classroom teachers, reading specialists, special educators, ESL teachers and families share data and plan together. Communicate data to families in plain language with next steps they can use at home.""",
+Collaboration: classroom teachers, reading specialists, special educators, ESL teachers and families share data and plan together. Communicate data to families in plain language with next steps they can use at home.
+
+Use data to form flexible groups that change as students progress, rather than fixed ability groups. Differentiation applies to diverse learners: gifted readers need more complex texts, deeper questions and faster pacing, not more of the same work; English learners need language support alongside grade-level ideas; struggling readers and students with learning disabilities need more explicit, systematic instruction and practice. Assessments can be modified or accommodated for these learners too, and digital tools can speed up progress-monitoring and give quick feedback.""",
 "example": """Winter screening in first grade: 4 students below benchmark on nonsense word fluency. Diagnostic surveys show 3 struggle with short-vowel CVC words and 1 with consonant blends. The teacher forms a Tier 2 group for CVC blending (word chains, decodable texts) for 30 minutes four days a week and gives the fourth student blend practice in a different group. She monitors NWF every two weeks and changes the plan if four points fall below the aimline.""",
 "terms": [
 {"t": "MTSS", "d": "Multi-tiered system of supports: a framework that provides increasingly intensive instruction based on data."},
@@ -228,7 +230,7 @@ Multisensory evidence. Reviews (e.g., the Reading League, IDA) note that strong 
 {
 "title": "Writing the Praxis 5205 constructed responses",
 "objective": "Plan and write constructed responses that use student data to identify a need and describe evidence-based instruction.",
-"content": """Praxis 5205 includes 3 constructed-response (CR) items that count for about 25% of the score. They fall in the category Assessment and Instructional Decision Making. Each gives a scenario with student data (such as a running record, spelling sample, oral reading fluency results or a writing sample) and asks you to analyze it and plan instruction. Check the official Study Companion for the current task wording and scoring guide, because ETS may change them. This course uses a McLearn practice scale of 0-3 per task, so you can score your own responses; it is not the ETS scale.
+"content": """Praxis 5205 includes 3 constructed-response (CR) items that count for about 25% of the score. They fall in the category Assessment and Instructional Decision Making. Each gives a scenario with student data (such as a running record, spelling sample, oral reading fluency results or a writing sample) and asks you to analyze it and plan instruction. The official Study Companion scores each task from 0 to 3 with a general guide: a 3 answers all parts clearly and specifically for the situation described, shows strong knowledge, and gives strong supporting evidence and rationales; a 2 does this adequately; a 1 answers only some parts at a basic level or shows errors; a 0 shows no understanding. ETS suggests about 10 minutes per task. The practice guides in this course follow that 0-3 scale with task-specific details; check the current Study Companion, because ETS may change the wording.
 
 What strong responses usually do:
 1. Answer every part of the prompt. Prompts often have two or three parts: identify a strength, identify a need, describe an instructional strategy and explain how it addresses the need.

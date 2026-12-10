@@ -76,7 +76,9 @@ Author's craft: word choice, imagery, figurative language, dialogue, foreshadowi
 
 Comparing texts: stories in the same genre or by the same author, versions of a folktale from different cultures (Cinderella variants), and texts with similar themes.
 
-Questions should move beyond recall to analysis and evaluation, always asking for text evidence.""",
+Questions should move beyond recall to analysis and evaluation, always asking for text evidence.
+
+Literary devices include figurative language (simile, metaphor, personification, hyperbole, idiom), sound devices such as alliteration and onomatopoeia, and the nuance of word choice (connotation). Teach them by noticing them in a text, naming them, then discussing what the author achieves with them, so the device serves meaning rather than becoming a labeling exercise.""",
 "example": """After reading 'The Tortoise and the Hare,' a second-grade class completes a story map. The teacher asks, 'What lesson does the fable teach? What happened in the story that shows that?' Students state the theme in a sentence: 'Slow and steady effort can beat speed without effort,' citing the hare's nap and the tortoise's steady walk.""",
 "terms": [
 {"t": "Theme", "d": "The central message or insight about life in a literary work, usually implied."},
@@ -185,7 +187,9 @@ Multiple-strategy routines combine strategies:
 
 Cautions: strategies are tools for understanding, not ends in themselves. Strategy instruction shows benefits after a relatively short time; excessive time on strategies at the expense of reading and discussing content isn't needed (Willingham). Combine strategy instruction with knowledge building and discussion.
 
-Questioning by the teacher: ask questions that require thinking about the text's big ideas and evidence, not just recall. Text-dependent questions require students to return to the text.""",
+Questioning by the teacher: ask questions that require thinking about the text's big ideas and evidence, not just recall. Text-dependent questions require students to return to the text.
+
+Metacognition is thinking about one's own thinking. In reading, it means monitoring comprehension: noticing when meaning breaks down and using a fix-up strategy such as rereading, reading on, asking a question or checking a word. Teachers build it by thinking aloud while reading, then asking students to stop at set points and explain what they understand and what confuses them. Strategies also have a natural order: before reading (set a purpose, preview, activate background knowledge), during reading (self-monitor, question, visualize) and after reading (summarize, retell, respond). Annotating a text, by underlining key ideas and writing short margin notes, joins reading and writing and supports later summarizing.""",
 "example": """Think-aloud for summarizing: 'This paragraph tells about how penguins stay warm. The important details are their feathers, the fat layer and huddling. I don't need the detail about the scientist's name. So my summary: Penguins stay warm with feathers, fat and huddling together.' Then pairs summarize the next paragraph while the teacher listens and coaches.""",
 "terms": [
 {"t": "Think-aloud", "d": "A teacher verbalizes thinking while reading to model a strategy."},
@@ -232,7 +236,9 @@ Discussion. High-quality discussion of text (open-ended questions, students resp
 
 Writing about reading. Writing summaries, answering questions in writing, taking notes and writing extended responses (analyzing, arguing with evidence) improve comprehension (Graham and Hebert's Writing to Read meta-analysis, 2010). Students should cite evidence: 'On page 4, the author says...'
 
-Monitoring and assessment. Teachers check comprehension through retellings, discussion, written responses and questions at different levels (literal, inferential, evaluative), and use results to adjust instruction.""",
+Monitoring and assessment. Teachers check comprehension through retellings, discussion, written responses and questions at different levels (literal, inferential, evaluative), and use results to adjust instruction.
+
+Helping students choose appropriate texts themselves builds motivation and engagement: teach them to check interest, purpose and difficulty (for example, by reading a page and noticing how many words stop them) and give them access to a wide classroom library across genres and cultures. Digital literacy means evaluating online sources: who created the site, why, when it was updated, whether the information is accurate and supported by other sources, and whether it is useful for the task.""",
 "example": """Close reading of a poem in grade 4: First read for the gist ('What is the poem about?'). Second read: 'What words help you picture the storm? Why did the poet repeat "rolling"?' Third read: 'How does the speaker's feeling change from the first stanza to the last? Use two lines as evidence.' Students then write a short response citing lines.""",
 "terms": [
 {"t": "Text complexity", "d": "How challenging a text is, judged by quantitative measures, qualitative features and reader-task considerations."},

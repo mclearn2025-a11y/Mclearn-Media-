@@ -33,9 +33,9 @@ META = {
         "plus both essays) is about 60% of the score and Language and Research Skills for Writing (28 to 34 questions) "
         "about 40%. Mathematics 5733: 56 selected-response and numeric-entry questions in 90 minutes, with an on-screen "
         "four-function calculator, in three categories: Number and Quantity (about 36%), Data Interpretation and "
-        "Representation, Statistics and Probability (about 32%) and Algebra and Geometry (about 32%). These figures come "
-        "from ETS's test pages and Study Companions as quoted in search results, not from the PDFs themselves (ets.org is "
-        "unreachable from the build environment), so confirm them in the current Study Companions before you rely on them. "
+        "Representation, Statistics and Probability (about 32%) and Algebra and Geometry (about 32%). These figures were "
+        "checked against the three official ETS Study Companions on 2026-12-10; ETS can revise them, so check the current "
+        "editions before test day. "
         "Each test can be taken separately or together as the combined test 5752, and each state or program sets its "
         "own passing scores."
     ),
@@ -46,13 +46,14 @@ META = {
         {"category": "Writing: Text Types, Purposes and Production", "share": "6 to 12 of 40 questions plus both essays, 60% of the Writing score", "units": "Unit 5"},
         {"category": "Writing: Language and Research Skills", "share": "28 to 34 of 40 questions, 40% of the Writing score", "units": "Units 4 and 5"},
         {"category": "Math: Number and Quantity", "share": "about 20 of 56 Math questions, 36%", "units": "Unit 6"},
-        {"category": "Math: Algebra and Geometry", "share": "about 18 of 56, 32%", "units": "Units 6 and 7"},
         {"category": "Math: Data Interpretation, Statistics and Probability", "share": "about 18 of 56, 32%", "units": "Unit 7"},
+        {"category": "Math: Algebra and Geometry", "share": "about 18 of 56, 32%", "units": "Units 6 and 7"},
     ],
     "refs": [
         ["ETS: Praxis Core Academic Skills for Educators: Reading (5713)", "https://praxis.ets.org/test/5713.html"],
         ["ETS: Praxis Core Academic Skills for Educators: Writing (5723)", "https://praxis.ets.org/test/5723.html"],
         ["ETS: Praxis Core Academic Skills for Educators: Mathematics (5733)", "https://praxis.ets.org/test/5733.html"],
+        ["ETS: Official Study Companions for Core Reading, Writing and Math (PDF)", "https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5713.pdf"],
         ["ETS: Passing score requirements by state", "https://praxis.ets.org/scores"],
         ["Purdue Online Writing Lab: grammar, punctuation and essay writing", "https://owl.purdue.edu/"],
         ["Khan Academy: free math practice from arithmetic through algebra and statistics", "https://www.khanacademy.org/math"],
@@ -60,9 +61,9 @@ META = {
         ["OpenStax: free Prealgebra and Introductory Statistics textbooks", "https://openstax.org/subjects/math"],
     ],
     "reviewed": "2026-12-09",
-    "reviewStatus": "Complete course written to the published outlines for Praxis Core Reading 5713, Writing 5723 and Mathematics 5733. The question counts, times and category shares were checked on the date below against search results quoting ETS's test pages and Study Companions; ets.org itself could not be opened from the build environment, so confirm the details there. Every lesson lists its sources. No licensed teacher or test-development expert has reviewed this course yet; an independent expert review is planned, and reported errors are corrected as they come in. The essay scores you give yourself are practice estimates, not ETS scores. This is independent study preparation, not affiliated with or endorsed by ETS, and practice scores here are not official scores.",
+    "reviewStatus": "Complete course written to the published outlines for Praxis Core Reading 5713, Writing 5723 and Mathematics 5733. On 2026-12-10 the question counts, times, category shares, essay types and every topic in the content outlines were compared line by line with the three official ETS Study Companions, and lessons and practice items were added where coverage was thin. Every lesson lists its sources. No licensed teacher or test-development expert has reviewed this course yet; an independent expert review is planned, and reported errors are corrected as they come in. The essay scores you give yourself are practice estimates, not ETS scores. This is independent study preparation, not affiliated with or endorsed by ETS, and practice scores here are not official scores.",
     "finalTest": {"count": 60, "note": "Not shown to learners. Exam courses use the timed practice exam instead, which has the same number of questions, time limit and sections as the real test; a half-length version is labeled as shorter."},
-    "bankSegments": [480, 580, 680, 780, 880, 1000],
+    "bankSegments": [480, 580, 680, 780, 880, 1000, 1016],
     "written": [
         {"kind": "argument", "title": "Argumentative essay: Homework in elementary school",
          "minutes": 30, "points": 6,

@@ -176,7 +176,9 @@ Comparing text and graphic. Questions may ask whether the graphic supports, cont
 
 Change and rate. 'Increased the most' can mean the largest absolute change or the largest percent change; read the question carefully. Percent change = (new − old) ÷ old × 100.
 
-Misleading graphs. A vertical axis that doesn't start at zero can exaggerate small differences. Unequal intervals on an axis can distort trends.""",
+Misleading graphs. A vertical axis that doesn't start at zero can exaggerate small differences. Unequal intervals on an axis can distort trends.
+
+Reading questions may present information in diverse media and formats, such as a chart, graph, table or diagram paired with a passage. Read the title, labels, units and key first, then check whether the passage and the visual agree before choosing an interpretation.""",
 "example": """Table: Library visits (thousands): 2021: 40; 2022: 50; 2023: 55. Supported: visits increased each year. Not supported: visits will reach 60 in 2024 (extrapolation) or a new website caused the increase (causation not shown). Percent increase from 2021 to 2022: (50 − 40) ÷ 40 = 25%.""",
 "terms": [
 {"t": "Extrapolation", "d": "Extending a trend beyond the range of the data, which the data alone don't support."},

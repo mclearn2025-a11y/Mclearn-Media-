@@ -26,7 +26,9 @@ Self-Regulated Strategy Development (SRSD; Harris and Graham) is a well-research
 
 Writing workshop structures many classrooms: a minilesson, extended writing time with conferences, and sharing. Mentor texts are model texts that show specific craft moves for students to imitate.
 
-Interactive and shared writing in the early grades let teachers model composing and conventions while students contribute.""",
+Interactive and shared writing in the early grades let teachers model composing and conventions while students contribute.
+
+Two models explain what writing requires. The Simple View of Writing says writing depends on transcription (handwriting, keyboarding and spelling) and text generation (turning ideas into words, sentences and longer text). The Not So Simple View of Writing adds executive functions (planning, attention, reviewing and revising) and working memory, all supported by motivation. Both explain why weak transcription can hide good ideas, and why writing is taught as a recursive process that students plan, draft, revise and edit, returning to earlier steps as needed, with self-evaluation along the way. Digital tools support composing, collaborating and publishing.""",
 "example": """SRSD minilesson: The teacher models planning an opinion piece with TREE, thinking aloud: 'My topic sentence: Our school should have a garden. Reason 1: we can learn science. Explain: we could measure plant growth...' Students then plan their own pieces on a TREE graphic organizer, saying the mnemonic as self-talk.""",
 "terms": [
 {"t": "Revising", "d": "Improving a draft's content, organization and word choice."},

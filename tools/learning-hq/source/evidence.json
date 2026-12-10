@@ -57,9 +57,13 @@
    "reviews": []
   },
   "praxis5205": {
-   "aligned": "2026-12-09",
-   "checked": "Categories checked against public summaries of the Study Companion; the official PDF has not yet been compared line by line.",
-   "specCompared": null,
+   "aligned": "2026-12-10",
+   "checked": "Format (90 selected-response and 3 constructed-response questions in 150 minutes), the five selected-response categories with approximate counts and shares, the 25% constructed-response category and its 0-3 scoring guide, and every topic in the content outline were compared line by line with the official ETS Study Companion for 5205 on 2026-12-10; lessons and items were added for thin topics.",
+   "specCompared": {
+    "date": "2026-12-10",
+    "document": "ETS, The Praxis Study Companion: Teaching Reading: Elementary (5205), PDF downloaded from praxis.ets.org on 2026-12-10",
+    "by": "McLearn Media course team (AI-assisted comparison)"
+   },
    "reviews": []
   },
   "praxis_plt": {
@@ -73,9 +77,13 @@
    "reviews": []
   },
   "praxis5752": {
-   "aligned": "2026-12-09",
-   "checked": "Mathematics format confirmed from ETS; Reading and Writing category shares come from public summaries.",
-   "specCompared": null,
+   "aligned": "2026-12-10",
+   "checked": "Formats (Reading 56 questions in 85 minutes; Writing 40 selected-response questions in 40 minutes plus argumentative and informative/explanatory essays of 30 minutes each; Math 56 questions in 90 minutes with a four-function calculator), category names, ranges and shares, and every topic in the three content outlines were compared line by line with the official ETS Study Companions on 2026-12-10; the Math category order was corrected and lessons and items were added for thin topics.",
+   "specCompared": {
+    "date": "2026-12-10",
+    "document": "ETS, The Praxis Study Companions: Core Academic Skills for Educators: Reading (5713), Writing (5723) and Mathematics (5733), PDFs downloaded from praxis.ets.org on 2026-12-10",
+    "by": "McLearn Media course team (AI-assisted comparison)"
+   },
    "reviews": []
   },
   "for890": {
