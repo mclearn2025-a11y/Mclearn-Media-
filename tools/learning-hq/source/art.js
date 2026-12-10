@@ -62,6 +62,10 @@ const COVERS = {
     <path d="M90 150c28-10 56-10 84 0V70c-28-10-56-10-84 0z" ${W} opacity=".85"/><path d="M174 150c28-10 56-10 84 0V70c-28-10-56-10-84 0z" ${W} opacity=".6"/>
     <g transform="translate(290 82)"><circle r="36" ${WS} stroke-width="8" stroke="${a}"/><circle r="36" fill="#fff" opacity=".18"/><path d="M26 26l34 34" stroke="${a}" stroke-width="12" stroke-linecap="round"/></g>
     <text x="276" y="92" font-family="Georgia,serif" font-size="26" ${W}>ab</text>`},
+  nbpts_ens:{c:['#3b1f5c','#8a5cc2'], a:'#ffd36e', code:'NB ENS', art:a => `
+    <g transform="translate(110 100)"><circle r="56" ${W} opacity=".9"/><path d="M0-40l11 24 26 3-19 18 5 26-23-13-23 13 5-26-19-18 26-3z" fill="${a}"/></g>
+    <g transform="translate(250 60)" opacity=".85">${[0,1,2].map(i => `<rect x="${i * 44}" y="${70 - i * 24}" width="34" height="${30 + i * 24}" rx="4" ${W} opacity="${.6 + i * .15}"/>`).join('')}</g>
+    <text x="232" y="48" font-family="Georgia,serif" font-size="24" ${W} opacity=".75">I–XII</text>`},
   workkeys:{c:['#12404a','#2a9d8f'], a:'#ffd166', code:'WorkKeys', art:a => `
     <g transform="translate(70 70)"><rect width="150" height="96" rx="8" ${W} opacity=".9"/>${[22,46,34,64,52].map((h, i) => `<rect x="${16 + i * 26}" y="${84 - h}" width="16" height="${h}" fill="${i === 3 ? a : '#2a9d8f'}" opacity="${i === 3 ? 1 : .75}"/>`).join('')}</g>
     <g transform="translate(300 98)"><circle r="44" fill="${a}"/><circle r="32" fill="none" stroke="#12404a" stroke-width="3" opacity=".5"/><path d="M-14 2l10 10 20-22" fill="none" stroke="#12404a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M-26 38l-8 34 22-12 12 22 6-40" fill="#fff" opacity=".75"/></g>

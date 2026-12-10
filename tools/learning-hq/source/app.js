@@ -5,10 +5,12 @@ const APP_NAME = 'McLearn Media Learning Headquarters';
 const LESSON_MIN = 5;           // fallback minutes for a lesson with no text
 const Q_MIN = 1.5;              // estimated minutes credited per practice question
 const ID_MAP = {'praxis-5358':'praxis5358','praxis-5412':'praxis5412','praxis-5362':'praxis5362','praxis-5355':'praxis5355','act-prep':'act','sat-prep':'sat','entrepreneurship':'entrepreneurship','filmmaking':'filmmaking','music':'music','writing':'publishing','ai-productivity':'ai','leadership':'leadership'};
-const PUBLISHER = {praxis5358:'ETS',praxis5412:'ETS',praxis5362:'ETS',praxis5355:'ETS',praxis_plt:'ETS',praxis5752:'ETS',praxis5205:'ETS',for890:'Pearson',act:'ACT, Inc.',sat:'College Board',workkeys:'ACT, Inc.'};
+const PUBLISHER = {praxis5358:'ETS',praxis5412:'ETS',praxis5362:'ETS',praxis5355:'ETS',praxis_plt:'ETS',praxis5752:'ETS',praxis5205:'ETS',nbpts_ens:'NBPTS',for890:'Pearson',act:'ACT, Inc.',sat:'College Board',workkeys:'ACT, Inc.'};
 const EXTRA_DEFAULTS = {
   workkeys:{tags:['career','workforce','math','reading'],refs:[['ACT WorkKeys assessments','https://www.act.org/content/act/en/products-and-services/act-workkeys/act-workkeys-assessments.html'],['ACT WorkKeys National Career Readiness Certificate','https://www.act.org/certificate/'],['CareerOneStop: find an American Job Center','https://www.careeronestop.org/']],
     projects:[{title:'Job posting match',prompt:'Find three job postings you want that mention WorkKeys or the NCRC. Write the level each asks for, your current practice estimate on each test, and the gap you will close first.'},{title:'Workplace math from a real project',prompt:'Plan a real task (painting a room, ordering supplies, a delivery route). Write a level 6 or 7 problem with two options and at least two unit conversions, solve it, and show every step.'},{title:'Read and apply a policy',prompt:'Take a real policy from work or school. Write three situations it does not describe directly and decide each one using its wording and purpose, as in Unit 6.'}]},
+  nbpts_ens:{tags:['teaching','educator','special education','gifted'],refs:[['NBPTS: National Board Certification components','https://www.nbpts.org/certification/components/'],['NBPTS: Exceptional Needs Standards (PDF)','https://www.nbpts.org/wp-content/uploads/2021/09/ECYA-ENS.pdf'],['IRIS Center: free special education modules','https://iris.peabody.vanderbilt.edu/']],
+    projects:[{title:'Student profile for the written exercises',prompt:'Write a one-page profile of a real or composite student you teach: strengths, needs, interests, communication, and data you have. Then list which measurement concept, which behavior and which medical scenario you could write about for each of the three Component 1 exercises.'},{title:'Two-assessment comparison',prompt:'Choose a behavior that interferes with a student\'s learning. Pick two assessments, and write one advantage and one limitation of each for this student, then the information you expect to gain.'}]},
   praxis5205:{tags:['teaching','educator','reading'],refs:[['ETS Praxis Teaching Reading: Elementary (5205)','https://praxis.ets.org/test/5205.html'],['What Works Clearinghouse: Foundational reading skills practice guide','https://ies.ed.gov/ncee/wwc/PracticeGuide/21']],
     projects:[{title:'Analyze a running record',prompt:'Take a running record of a student (or use one from the course). Calculate accuracy, group the errors by pattern, and write one need and one strategy with steps.'},{title:'Vocabulary routine',prompt:'Choose three Tier 2 words from a read-aloud. Write student-friendly definitions, two examples each and one activity where students use the words.'},{title:'Writing conference plan',prompt:'Read a student writing sample. Name one strength with a quote, the most important need, and the minilesson you would teach next.'}]},
   for890:{tags:['teaching','educator'],refs:[['Pearson Evaluation Systems: Foundations of Reading (find your state\'s testing site)','https://www.evaluationsystems.pearson.com/'],['What Works Clearinghouse: Foundational reading skills practice guide','https://ies.ed.gov/ncee/wwc/PracticeGuide/21']],
@@ -67,7 +69,8 @@ const COURSE_VERSIONS = {
   praxis_plt:2,
   praxis5752:2,
   praxis5205:2,
-  workkeys:1
+  workkeys:1,
+  nbpts_ens:1
 };
 const FULL = Object.fromEntries(Object.keys(COURSE_VERSIONS).filter(id => CATALOG[id]).map(id => [id, {file:CATALOG[id].file, version:COURSE_VERSIONS[id], lessons:CATALOG[id].lessons, questions:CATALOG[id].questions}]));
 const loading = {};

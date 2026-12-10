@@ -453,6 +453,23 @@ Data informs flexible small-group instruction—matching intervention directly t
   },
 
   {
+    id:"nbpts_ens",
+    division:"academic",
+    category:"Educator preparation",
+    title:"National Board Exceptional Needs Specialist: Component 1",
+    description:"Prepare for Component 1 of National Board Certification in Exceptional Needs: the twelve standards, gifted and special education law, assessment, behavior, communication, numeracy and the three written exercises.",
+    level:"Advanced",
+    duration:20,
+    lessons:[
+      {
+        title:"How Component 1 works",
+        content:`Component 1 of National Board Certification in Exceptional Needs has about 45 selected-response items in 60 minutes and three 30-minute written exercises: Numeracy, Assessment and Collaboration.`,
+        objective:"Describe the format and scoring of Component 1 for Exceptional Needs."
+      }
+    ]
+  },
+
+  {
     id:"praxis_plt",
     division:"academic",
     category:"Educator preparation",
