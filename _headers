@@ -34,6 +34,7 @@
 
 # Learning HQ: content security policy. The app is one page with an inline script, so 'unsafe-inline' is needed for
 # scripts and styles; everything else is locked to this site, except YouTube (privacy-enhanced embeds and thumbnails)
-# and https media links that owners add for lesson audio and video.
+# and https media links that owners add for lesson audio and video. static.cloudflareinsights.com is Cloudflare Web
+# Analytics (cookieless visit counting, switched on in the Pages project); its beacon reports to 'self' (/cdn-cgi/rum).
 /learn/*
-  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://i.ytimg.com; font-src 'self'; connect-src 'self' https:; media-src 'self' blob: https:; frame-src https://www.youtube-nocookie.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-ancestors 'self'
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://i.ytimg.com; font-src 'self'; connect-src 'self' https:; media-src 'self' blob: https:; frame-src https://www.youtube-nocookie.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; frame-ancestors 'self'
