@@ -22,7 +22,7 @@ META = {
         "Reflect on practice, act ethically and legally, collaborate with colleagues and partner with families and the community",
     ],
     "outline": (
-        "The four PLT tests share one format. Public summaries of the ETS Study Companions describe 70 "
+        "The four PLT tests share one format. The official ETS Study Companion for Grades K-6 (5622) describes 70 "
         "selected-response questions and 4 constructed-response questions about two case histories, in 2 hours, "
         "scored on a scale of 100 to 200. The selected-response part covers four categories: Students as Learners "
         "(about 21 questions, 22.5% of the score), Instructional Process (about 21, 22.5%), Assessment (about 14, "

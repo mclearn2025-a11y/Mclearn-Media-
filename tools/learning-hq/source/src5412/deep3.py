@@ -546,7 +546,7 @@ PSEL as a lens. Many items are written around PSEL's ten standards. Ask yourself
 "Study plan and test-day preparation": {
 "deeper": """This course is independent preparation and is not affiliated with ETS. Confirm current details on the official ETS Praxis website and your state's licensure requirements before registering.
 
-Test overview. Public summaries of the ETS specifications describe the Educational Leadership: Administration and Supervision test (5412) as 120 selected-response questions with a testing time of about 2 hours and 45 minutes, across six content categories aligned with PSEL: strategic leadership; instructional leadership; climate and cultural leadership; ethical leadership; organizational leadership; and community engagement leadership. Instructional leadership is typically the largest category. Many states that use the test set a passing score around 146 on the 100-200 scale, but requirements vary, so check your state.
+Test overview. The official ETS Study Companion describes the Educational Leadership: Administration and Supervision test (5412) as 120 selected-response questions in 2 hours and 45 minutes, across six content categories aligned with PSEL: strategic leadership (about 20 questions); instructional leadership (about 27, the largest); climate and cultural leadership (about 22); ethical leadership (about 19); organizational leadership (about 16); and community engagement leadership (about 16). Each state sets its own passing score, so check your state on the ETS score requirements page.
 
 A study plan (eight to ten weeks):
 - Week 1: take a diagnostic practice test; read PSEL in full.

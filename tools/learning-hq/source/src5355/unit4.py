@@ -154,7 +154,9 @@ Self-regulation and self-management teach students to manage their own learning 
 
 Study and organizational skills include note-taking using guided notes or two-column notes, using planners, breaking long assignments into steps, organizing materials, managing time and test-taking strategies. Guided notes, teacher-prepared handouts with blanks for key points, improve note accuracy and achievement for students with disabilities.
 
-Generalization is the hardest part. Students often use a strategy in the special education setting but not in general education. Plan for it by teaching in multiple settings, coordinating with general education teachers so they prompt the strategy, using grade-level materials, and asking students to identify where else the strategy could help.""",
+Generalization is the hardest part. Students often use a strategy in the special education setting but not in general education. Plan for it by teaching in multiple settings, coordinating with general education teachers so they prompt the strategy, using grade-level materials, and asking students to identify where else the strategy could help.
+
+Metacognitive instruction teaches students to think about their own thinking: to plan how to attack a task, monitor whether a strategy is working and check their work. Explicit, systematic strategy instruction models the strategy by thinking aloud, gives guided practice with feedback, then fades support. Instructional scaffolding (temporary support that is gradually removed) helps students reach independence.""",
 "example": """A ninth grader with a learning disability writes opinion paragraphs with one sentence and no reasons. Her teacher uses SRSD with the TREE strategy, modeling it with a think-aloud and a self-talk sheet.
 
 She memorizes the steps, writes with support, sets a goal of three reasons per paragraph and graphs the number of parts she includes. The English teacher posts the TREE chart in class too. Within six weeks her paragraphs include all four parts in both classrooms.""",

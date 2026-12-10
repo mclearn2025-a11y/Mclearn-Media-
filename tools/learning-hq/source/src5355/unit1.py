@@ -192,7 +192,9 @@ Traumatic brain injury may affect memory, attention, processing speed, emotional
 
 Speech or language impairment includes articulation disorders, difficulty producing sounds; fluency disorders such as stuttering; voice disorders; and language disorders, difficulty understanding or using language. The speech-language pathologist provides direct services and consults with teachers. Classroom teachers support communication by giving wait time, modeling correct forms rather than demanding repetition, and reducing pressure on students who stutter.
 
-Across all of these, collaboration with related service providers and the school nurse, careful attention to the physical environment, and the use of assistive technology make access possible.""",
+Across all of these, collaboration with related service providers and the school nurse, careful attention to the physical environment, and the use of assistive technology make access possible.
+
+Some students need specialized health care supports at school, such as tube feeding, catheterization, seizure plans, medication or mobility equipment. These are planned with families, school nurses and related service providers and written into the student's IEP or health plan, so staff know who is trained to do what. Sensory, physical and health disabilities can also shape how a student interacts with family and community, which is why planning considers communication, independence and participation outside school too.""",
 "example": """A ninth grader with a moderate sensorineural hearing loss uses hearing aids and a remote microphone system. Her teachers wear the microphone during lectures, face the class when speaking, caption all videos and post written directions.
 
 During group work, background noise overwhelms the system, so the teacher moves her group to a quieter corner and passes the microphone among speakers. Her participation and grades improve without any change to the content she is expected to learn.""",

@@ -326,7 +326,7 @@ Sustainability. Programs dependent on one person or one grant are vulnerable. Em
 "Preparing for the Praxis 5358 test": {
 "deeper": """The Praxis Gifted Education test (5358) is designed by ETS for prospective teachers of gifted students. This course is independent preparation and is not affiliated with ETS. Always confirm current details on the official ETS Praxis website before you register.
 
-Format. Public summaries of the ETS test specifications describe about 120 selected-response questions in 2 hours, covering five content categories: development and characteristics of gifted learners; identification and assessment; learning environments; instruction (curriculum, instruction and services); and professionalism, ethics and collaboration. Instruction is typically the largest category. Passing scores are set by each state that uses the test, so check your state's requirement.
+Format. The official ETS Study Companion describes 120 selected-response questions in 2 hours, in five content categories: I. Development and Characteristics of Gifted Students (about 25 questions); II. Learning Environment for Gifted Students (about 23); III. Instruction of Gifted Students (about 33, the largest); IV. Identification and Assessment of Gifted Students (about 22); and V. Professionalism (about 17). Passing scores are set by each state that uses the test, so check your state's requirement.
 
 What the test emphasizes. Questions are mostly application and scenario based rather than simple recall. Expect to:
 - Interpret student profiles and test score information.

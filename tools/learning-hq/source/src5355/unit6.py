@@ -34,7 +34,9 @@ Other approaches:
 
 The professionals involved vary. School psychologists often give cognitive and some achievement tests; special educators give academic achievement and curriculum-based measures; speech-language pathologists assess communication; occupational and physical therapists assess motor skills; and others assess as needed. Each must be trained and knowledgeable to give the instruments they use.
 
-Good practice is to use multiple measures, from multiple sources, across settings, so that no single test drives a decision. IDEA itself requires this for eligibility, and good teaching requires it for instruction.""",
+Good practice is to use multiple measures, from multiple sources, across settings, so that no single test drives a decision. IDEA itself requires this for eligibility, and good teaching requires it for instruction.
+
+Assessments must be culturally and linguistically appropriate. Selecting a valid, reliable test normed on students like the one being tested, giving it in the student's strongest language or with a qualified interpreter, and combining it with observations and work samples all reduce the risk that language or culture is mistaken for disability.""",
 "example": """A district gives a reading screener to all first graders in the fall. A student scores in the at-risk range. The teacher does not conclude he has a disability. She gives a diagnostic phonics inventory, which shows he knows letter names but few letter sounds.
 
 She teaches letter sounds in a small group and monitors his progress weekly with a one-minute letter-sound fluency probe. Each tool answered a different question: who might be at risk, what exactly is the difficulty, and is the instruction working.""",
@@ -119,7 +121,9 @@ The IEP. If the child is eligible, an IEP meeting must be held within 30 calenda
 
 Reevaluation. A reevaluation must occur at least once every three years, unless the parent and district agree it is unnecessary, and not more than once a year unless they agree otherwise. A reevaluation is also required before determining that a student is no longer eligible, except when eligibility ends because the student graduates with a regular diploma or exceeds the age of eligibility. The team reviews existing data first and decides what, if any, new data are needed.
 
-Independent educational evaluation. If a parent disagrees with the district's evaluation, the parent may request an IEE at public expense, conducted by a qualified examiner not employed by the district. The district must either pay for it or file for a due process hearing to show its own evaluation was appropriate. The parent is entitled to only one IEE at public expense each time the district conducts an evaluation the parent disagrees with. A parent-obtained IEE at private expense must be considered by the team, though the team need not adopt its conclusions.""",
+Independent educational evaluation. If a parent disagrees with the district's evaluation, the parent may request an IEE at public expense, conducted by a qualified examiner not employed by the district. The district must either pay for it or file for a due process hearing to show its own evaluation was appropriate. The parent is entitled to only one IEE at public expense each time the district conducts an evaluation the parent disagrees with. A parent-obtained IEE at private expense must be considered by the team, though the team need not adopt its conclusions.
+
+Before a referral, most schools use prereferral interventions within a tiered system (RTI or MTSS): documented, evidence-based supports in general education with progress data. Policies and ethics require that these steps not be used to delay an evaluation when a disability is suspected; parents can request an evaluation at any time. Equity matters here too: cultural and linguistic bias in referral and testing can lead to overidentification of some groups for special education, so teams look closely at language background, opportunity to learn and the fairness of the measures used.""",
 "example": """A parent writes to the principal asking for her son to be evaluated for a learning disability. The school had planned more Tier 2 intervention first.
 
 Because a parent requested an evaluation and the school suspects a disability, the team sends a consent form and prior written notice the same week. The parent signs, and the 60-day timeline begins. The team continues the intervention during the evaluation and uses its progress data as one of several sources.""",
@@ -211,7 +215,9 @@ Communicating results. Assessment is only useful if understood. Good practice:
 - Give families the report in advance where possible, with time to ask questions, and arrange qualified interpreters when needed.
 - Protect confidentiality: discuss results only with those who have a legitimate educational interest.
 
-Ethical assessment also means knowing the limits of one's own training. Teachers give and interpret only the tests they are qualified to use, and a single test score never drives a high-stakes decision alone.""",
+Ethical assessment also means knowing the limits of one's own training. Teachers give and interpret only the tests they are qualified to use, and a single test score never drives a high-stakes decision alone.
+
+Interpreting data for stakeholders means explaining results in plain language to the audience at hand: parents, general education teachers, itinerant staff such as vision or hearing specialists, and related service providers. Explain what the scores mean, what they do not mean, how the student is progressing toward IEP goals and what will change in instruction as a result.""",
 "example": """A seventh grader with a learning disability in reading uses text-to-speech daily in science and social studies. For the state science test, her IEP lists text-to-speech for items and answer choices, which the state allows for science, and extended time.
 
 For the state reading test, text-to-speech for passages is not permitted because it would change what is measured, so her IEP lists a separate setting and extended time. Her teacher explains the difference to her family in a short note before testing week.""",

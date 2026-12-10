@@ -43,9 +43,13 @@
    "reviews": []
   },
   "praxis5355": {
-   "aligned": "2026-12-09",
-   "checked": "Categories and question counts checked against public summaries of the Study Companion; the official PDF has not yet been compared line by line.",
-   "specCompared": null,
+   "aligned": "2026-12-10",
+   "checked": "Test format (120 selected-response questions, 2 hours), the four categories with approximate counts and shares, and every subsection and topic in the content outline were compared line by line with the official ETS Study Companion for 5355 on 2026-12-10; lessons and items were added for thin topics, and an unconfirmed recommended passing score was removed.",
+   "specCompared": {
+    "date": "2026-12-10",
+    "document": "ETS, The Praxis Study Companion: Special Education: Foundational Knowledge (5355), PDF downloaded from praxis.ets.org on 2026-12-10",
+    "by": "McLearn Media course team (AI-assisted comparison)"
+   },
    "reviews": []
   },
   "praxis5205": {

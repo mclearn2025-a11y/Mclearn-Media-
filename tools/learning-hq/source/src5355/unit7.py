@@ -204,7 +204,9 @@ Test-day strategy:
 
 Study plan. Take the full-length timed practice exam in this course early to find your starting point, then use the readiness checklist and the eight-week study plan on the course page. Spend the most time on the categories with the most questions and the lowest scores, review missed questions until you understand the reasoning, and take a second full-length exam two weeks before your test date. Aim for 70 percent or better in every category on practice exams before sitting the real test.
 
-This course is independent study preparation. It is not affiliated with or endorsed by ETS, and practice scores here are not official scores.""",
+This course is independent study preparation. It is not affiliated with or endorsed by ETS, and practice scores here are not official scores.
+
+Professional growth comes from analyzing student learning, self-reflection on one's own practice and collaborating with other professionals. Knowing the foundations behind current practice also helps: Piaget's stages of cognitive development, Skinner's operant conditioning (the basis of applied behavior analysis) and Bandura's social learning theory (the basis of modeling and video self-modeling) still shape special education methods.""",
 "example": """A special educator learns that a math teacher has not been giving a student the extended time listed in his IEP because it seems unfair to others. She meets with the teacher, explains that the accommodation is a legal requirement and why it helps this student, and offers a quiet space for extended time.
 
 When the teacher still does not provide it the next week, she informs the assistant principal, documents the conversation and makes sure the student's accommodation is provided going forward.""",

@@ -28,12 +28,13 @@ const EXAMS = {
       ['Assessment and Evaluation', 18, ['Assessment and Evaluation']],
       ['Culture', 13, ['Culture']],
       ['Professionalism and Advocacy', 13, ['Professionalism and Advocacy']]]}], note:'The real test includes questions with an audio component. Listening questions here play a recording with your device\'s read-aloud voice, and each has a transcript if you can\'t use audio.'},
-  praxis5355:{name:'Praxis Special Education: Foundational Knowledge (5355)', scale:'Scaled score from 100 to 200', pass:'ETS recommended a passing score of 145, and states set their own. Check your state.',
+  /* 5355: count, time and category counts checked against the official ETS Study Companion PDF on 2026-12-10. */
+  praxis5355:{name:'Praxis Special Education: Foundational Knowledge (5355)', scale:'Scaled score from 100 to 200', pass:'Each state sets its own passing score. Check the ETS score requirements page for your state.',
     sections:[{name:'Special Education Foundations', count:120, minutes:120, cats:[
       ['Human Development and Individual Learning Differences', 32, ['Human Development and Individual Learning Differences']],
       ['Effective Planning and Instruction and Productive Learning Environments', 38, ['Planning, Instruction and Learning Environments']],
       ['Assessment', 27, ['Assessment']],
-      ['Professional Learning, Practice and Collaboration', 23, ['Professional Learning, Practice and Collaboration']]]}]},
+      ['Professional Learning, Practice, and Collaboration', 23, ['Professional Learning, Practice and Collaboration']]]}]},
   praxis_plt:{name:'Praxis Principles of Learning and Teaching (5621, 5622, 5623, 5624)', scale:'Scaled score from 100 to 200', pass:'Each state sets its own passing score, and it differs by grade band. Look up yours on the ETS score requirements page.',
     sections:[{name:'Selected response', count:70, minutes:70, cats:[
       ['Students as Learners', 21, ['Students as Learners']],

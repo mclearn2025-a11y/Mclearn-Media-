@@ -572,7 +572,7 @@ Common ethical situations: confidentiality of records and conversations; honest 
 
 Professional growth: CEC and its divisions, state associations, the IRIS Center's free modules, NCII, journals (Exceptional Children, TEACHING Exceptional Children), action research and mentoring. National Board Certification is available in Exceptional Needs.
 
-Test format. Public summaries of ETS's specifications describe the Special Education: Foundational Knowledge test (5355) as 120 selected-response questions in 2 hours, across four categories: development and characteristics of learners (about 32 questions); planning and the learning environment together with instruction (about 38); assessment (about 27); and foundations and professional responsibilities (about 23). Check the current specifications for exact weights. Passing scores are set by each state; ETS's recommended passing score is 145.
+Test format. The official ETS Study Companion describes the Special Education: Foundational Knowledge test (5355) as 120 selected-response questions in 2 hours, across four categories: Human Development and Individual Learning Differences (about 32 questions, 26%); Effective Planning and Instruction and Productive Learning Environments (about 38, 32%); Assessment (about 27, 23%); and Professional Learning, Practice, and Collaboration (about 23, 19%). It focuses on mild-to-moderate disabilities, often in general education settings. Each state sets its own passing score; look it up on the ETS score requirements page.
 
 Test-day strategy:
 - Pace at about one minute per question; flag and return.
