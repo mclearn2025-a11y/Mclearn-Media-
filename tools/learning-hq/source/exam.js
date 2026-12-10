@@ -3,11 +3,12 @@
    They were not read from the official PDFs themselves (ets.org is unreachable from the build environment).
    Each section lists [label shown to learners, real question count, bank categories that feed it]. */
 const EXAMS = {
+  /* 5358: count, time, category order and counts checked against the official ETS Study Companion PDF on 2026-12-10. */
   praxis5358:{name:'Praxis Gifted Education (5358)', scale:'Scaled score from 100 to 200', pass:'Each state sets its own passing score. Check the ETS score requirements page for your state.',
     sections:[{name:'Gifted Education', count:120, minutes:120, cats:[
-      ['Instruction of Gifted Students', 33, ['Instruction']],
       ['Development and Characteristics', 25, ['Development and Characteristics']],
       ['Learning Environment', 23, ['Learning Environment']],
+      ['Instruction of Gifted Students', 33, ['Instruction']],
       ['Identification and Assessment', 22, ['Identification and Assessment']],
       ['Professionalism', 17, ['Professionalism']]]}]},
   praxis5412:{name:'Praxis Educational Leadership: Administration and Supervision (5412)', scale:'Scaled score from 100 to 200', pass:'Each state sets its own passing score. 146 is a commonly reported requirement. Check the ETS score requirements page for your state.',

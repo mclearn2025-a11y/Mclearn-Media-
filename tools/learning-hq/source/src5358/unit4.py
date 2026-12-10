@@ -101,7 +101,9 @@ Physical and procedural supports. Access to advanced materials in the room, some
 
 The teacher's own stance matters. Studies of teacher attitudes find that some teachers experience advanced students' questions and corrections as challenges to authority. A teacher who can say I do not know, let us find out, who credits a student's correction, and who is visibly curious, creates a different room than one who cannot.
 
-Finally, climate includes what is said about ability in front of students. Comments such as you are my smart one, or this class is for the top students, build identity around status. Comments about effort, strategy, revision and interest build identity around work. The difference shows up years later in which students are willing to take a hard course.""",
+Finally, climate includes what is said about ability in front of students. Comments such as you are my smart one, or this class is for the top students, build identity around status. Comments about effort, strategy, revision and interest build identity around work. The difference shows up years later in which students are willing to take a hard course.
+
+Rapport with gifted students rests on clear, consistent expectations: for performance, such as building a project rubric with students so the standard is shared, and for behavior across settings, such as discussions, group work and independent study. Teachers adapt the environment using several kinds of input: pre-assessment, learning and interest inventories, interpretation of test results and work samples, and consultation with families, counselors and colleagues.""",
 "example": """Mr. Boone begins a unit by putting a problem on the board that he has not solved and saying so. The class works on it in groups for twenty minutes. No group solves it. He says that is normal and that they will come back to it in three weeks.
 
 He also keeps a Parking Lot board. Questions that are interesting but off-path go up with the asker's initials. Every Friday the class spends fifteen minutes on two of them, chosen by vote.

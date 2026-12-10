@@ -17,7 +17,9 @@ Asynchrony also reshapes the idea of a peer. A peer is not simply an age mate. G
 
 Families feel asynchrony first and often most acutely. Parents are told simultaneously that their child is advanced and that their child is behaving badly, and both can be true at once. Useful guidance for families follows the same logic as for teachers: hold age-appropriate behavioral expectations while providing intellectually appropriate conversation and material, and name the mismatch openly so the child does not conclude that something is wrong with them.
 
-The practical rule for the test and for the classroom is simple to state. Match the intellectual demand to the student's reasoning, match the behavioral and emotional support to the student's development, and never use evidence from one domain to make a decision about the other.""",
+The practical rule for the test and for the classroom is simple to state. Match the intellectual demand to the student's reasoning, match the behavioral and emotional support to the student's development, and never use evidence from one domain to make a decision about the other.
+
+Early indicators that often prompt a closer look include advanced verbal ability and vocabulary, unusual curiosity and imagination, reaching developmental milestones early, an ability to focus intensely on a topic of interest, and an accelerated rate of learning. Advanced development can show up in any domain: physical, social and emotional, cognitive, communicative or adaptive. None of these signs identifies a child alone, but together they are reasons to observe and assess. Stakeholders who support talent development include families, teachers, counselors, administrators, mentors and community programs.""",
 "example": """Elias is seven. He has read every book he can find about volcanoes, can explain plate tectonics using the right vocabulary, and asked his teacher whether the school is on a fault line.
 
 He also cried for ten minutes when his pencil broke during the volcano poster project.
@@ -181,7 +183,9 @@ What works in practice. Begin with a strength-based assessment rather than a def
 
 What does not work. Punishment and loss of privileges, removing the enrichment or advanced placement as a consequence for poor grades, lectures about wasted potential, raising the volume of the same unchallenging work, and promising that it will matter in college. Removing advanced placement is especially counterproductive, because the challenging class is often the only place the student is engaged.
 
-A related distinction is worth knowing. A selective consumer is a student who performs well in classes they find worthwhile and poorly in those they do not, which is a judgment about value rather than a global motivation problem. The response is to negotiate relevance explicitly, not to treat the pattern as defiance.""",
+A related distinction is worth knowing. A selective consumer is a student who performs well in classes they find worthwhile and poorly in those they do not, which is a judgment about value rather than a global motivation problem. The response is to negotiate relevance explicitly, not to treat the pattern as defiance.
+
+Causes named in professional outlines include cultural influences, pressure to conform to peers, fear of failure, low self-esteem, boredom with an unchallenging curriculum, an unsupportive school or family environment, and transience: students who move often lose continuity in services and may never be screened. Reversal strategies that teachers can use directly are giving students real choice in what and how they learn, setting small incremental goals so success becomes visible, building supportive partnerships between the student, family, teacher and a mentor, and recognizing genuine progress specifically rather than praising ability.""",
 "example": """Marcus, an eighth grader with strong ability scores, is failing English and earning an A in his elective robotics course.
 
 The team starts with what works. The robotics teacher reports that Marcus writes long, careful documentation for his builds. The English teacher had been assigning five-paragraph essays on assigned novels.

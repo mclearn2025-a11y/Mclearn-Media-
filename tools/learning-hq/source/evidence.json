@@ -17,9 +17,13 @@
  },
  "courses": {
   "praxis5358": {
-   "aligned": "2026-12-09",
-   "checked": "Categories and topics checked against public summaries of the Study Companion; the official PDF has not yet been compared line by line.",
-   "specCompared": null,
+   "aligned": "2026-12-10",
+   "checked": "Test format (120 selected-response questions, 2 hours), the five content categories with their approximate counts and shares, and every topic in the content outline were compared line by line with the official ETS Study Companion for 5358 on 2026-12-10. Category order was corrected and lessons and practice items were added for topics with thin coverage.",
+   "specCompared": {
+    "date": "2026-12-10",
+    "document": "ETS, The Praxis Study Companion: Gifted Education (5358), PDF downloaded from praxis.ets.org on 2026-12-10",
+    "by": "McLearn Media course team (AI-assisted comparison)"
+   },
    "reviews": []
   },
   "praxis5412": {

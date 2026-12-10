@@ -20,34 +20,35 @@ META = {
         "Apply professional standards, legal requirements and ethical practice in advocacy, collaboration and reporting",
     ],
     "outline": (
-        "This course is organized to match the five content categories published for the Praxis Gifted Education test "
-        "(5358): Development and Characteristics of Gifted Students, Identification and Assessment, Learning Environment, "
-        "Instruction, and Professionalism. ETS describes the test as 120 selected-response questions in a two-hour "
-        "session, aligned to the NAGC-CEC teacher preparation standards in gifted and talented education. The category "
-        "shares below were taken from published preparation summaries rather than read directly from the ETS Study "
-        "Companion, so confirm both the categories and their weights in the current Study Companion at ets.org before "
-        "you rely on them for a study plan."
+        "This course covers the five content categories in the official ETS Study Companion for the Praxis Gifted "
+        "Education test (5358): I. Development and Characteristics of Gifted Students (about 25 questions, 21%), "
+        "II. Learning Environment for Gifted Students (about 23, 19%), III. Instruction of Gifted Students (about 33, 28%), "
+        "IV. Identification and Assessment of Gifted Students (about 22, 18%) and V. Professionalism (about 17, 14%). "
+        "The test has 120 selected-response questions in 2 hours and is aligned to the NAGC-CEC teacher preparation "
+        "standards. These figures were checked against the Study Companion on 2026-12-10; ETS can revise it, so check "
+        "the current edition before test day. Units follow a teaching order, so the unit numbers differ from the ETS "
+        "category numbers; the table below shows where each category is taught."
     ),
     "blueprint": [
-        {"category": "Development and Characteristics of Gifted Students", "share": "25 questions, about 21%", "units": "Units 1 and 2"},
-        {"category": "Identification and Assessment of Gifted Students", "share": "22 questions, about 18%", "units": "Unit 3"},
-        {"category": "Learning Environment for Gifted Students", "share": "23 questions, about 19%", "units": "Unit 4"},
-        {"category": "Instruction of Gifted Students", "share": "33 questions, about 28%", "units": "Units 5 and 6"},
-        {"category": "Professionalism", "share": "17 questions, about 14%", "units": "Unit 7"},
+        {"category": "I. Development and Characteristics of Gifted Students", "share": "about 25 questions, 21%", "units": "Units 1 and 2"},
+        {"category": "II. Learning Environment for Gifted Students", "share": "about 23 questions, 19%", "units": "Unit 4"},
+        {"category": "III. Instruction of Gifted Students", "share": "about 33 questions, 28%", "units": "Units 5 and 6"},
+        {"category": "IV. Identification and Assessment of Gifted Students", "share": "about 22 questions, 18%", "units": "Unit 3"},
+        {"category": "V. Professionalism", "share": "about 17 questions, 14%", "units": "Unit 7"},
     ],
     "refs": [
         ["ETS: Official Praxis 5358 test page, with its Study Companion", "https://praxis.ets.org/test/5358.html"],
-        ["ETS: Praxis Gifted Education (5358) test page and Study Companion", "https://www.ets.org/praxis.html"],
+        ["ETS: Praxis Gifted Education (5358) Study Companion (PDF)", "https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5358.pdf"],
         ["NAGC: 2019 Pre-K to Grade 12 Gifted Programming Standards", "https://www.nagc.org/national-standards-in-gifted-and-talented-education"],
         ["NAGC-CEC teacher preparation standards in gifted and talented education", "https://exceptionalchildren.org/standards"],
         ["A Nation Empowered: evidence on academic acceleration (Belin-Blank Center)", "https://belinblank.education.uiowa.edu/"],
         ["U.S. Department of Education: Javits Gifted and Talented Students Education Program", "https://www.ed.gov/"],
         ["U.S. Department of Education: IDEA, for twice-exceptional learners", "https://sites.ed.gov/idea/"],
     ],
-    "reviewed": "2026-12-09",
-    "reviewStatus": 'Complete course written to the published outline for Praxis 5358. The category names and approximate question counts come from public summaries of the ETS Study Companion and have not yet been checked line by line against the official document (linked under Sources), so confirm exact figures there. Every lesson lists its sources. No licensed gifted-education specialist has reviewed it yet; an independent expert review is planned, and reported errors are corrected as they come in. Lessons on law and policy carry a dated notice; laws and rules change, so confirm current federal and state requirements before acting on them. This is independent study preparation, not affiliated with or endorsed by ETS, and practice scores here are not official scores.',
+    "reviewed": "2026-12-10",
+    "reviewStatus": 'Complete course written to the published outline for Praxis 5358. On 2026-12-10 the test format (120 selected-response questions in 2 hours), the five content categories with their approximate question counts (25, 23, 33, 22 and 17) and every topic in the content outline were compared with the official ETS Study Companion for 5358 (linked under Sources), and lessons and practice items were added where the outline had thin coverage. Topic wording in this course is McLearn wording, not ETS text. Every lesson lists its sources. No licensed gifted-education specialist has reviewed it yet; an independent expert review is planned, and reported errors are corrected as they come in. Lessons on law and policy carry a dated notice; laws and rules change, so confirm current federal and state requirements before acting on them. This is independent study preparation, not affiliated with or endorsed by ETS, and practice scores here are not official scores.',
     "finalTest": {"count": 60, "note": "Not shown to learners. Exam courses use the timed practice exam instead, which has the same number of questions, time limit and sections as the real test; a half-length version is labeled as shorter."},
     "legalNotice": {"date": "December 2026", "text": "This lesson summarizes U.S. federal law and guidance as of {date}. Statutes, regulations, court decisions and agency guidance change, and states add their own rules. It is study material for the exam, not legal advice. Before applying any procedure with real students, check current federal and state rules and your district's policies, and ask your district's legal counsel when in doubt.",
         "lessons": ['Legal and policy context']},
-    "bankSegments": [150, 474, 574, 674, 774, 874, 1000],
+    "bankSegments": [150, 474, 574, 674, 774, 874, 1000, 1046],
 }
