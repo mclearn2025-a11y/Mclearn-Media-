@@ -161,7 +161,7 @@ La sinopsis. Una sinopsis de una o dos páginas cuenta toda la historia, incluid
 },
 {
 "title": "Contratos editoriales y derechos",
-"objective": "Entender los términos clave de los contratos editoriales y los derechos que licencia un autor.",
+"objective": "Explicar los términos clave de un contrato editorial e identificar qué derechos licencia un autor.",
 "content": """Un contrato editorial licencia a la editorial derechos específicos sobre tu obra. Los agentes negocian la mayoría de los términos, pero los autores deben entender lo que firman. Esta lección es información general, no asesoría legal.
 
 Términos clave del contrato:

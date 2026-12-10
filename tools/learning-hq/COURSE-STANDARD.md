@@ -51,3 +51,9 @@ Every unit carries three study aids, shown in the course outline and at the end 
 
 ### How quality is checked
 Quality is checked by automated tests on every update (tests/check_content.py, check_build.py, item_report.py), not by an AI reviewing its own work. merge.py refuses a build when a study aid table is ragged, a video entry is a link, a why-not rationale is missing for a wrong choice, or an outline topic has no lesson.
+
+## Lesson goals, hints, mastery checks and feedback (added 2026-12-10, source/mastery.js)
+- **Lesson goals.** Every lesson opens with "By the end of this lesson, you will be able to…", built from the lesson's own objective, its key terms and its Apply it task, plus "How you will know" (all quick-check questions right without looking back). Objectives start with a measurable verb (describe, explain, identify, apply, solve…), never "understand" or "know". Spanish lessons show the same in Spanish.
+- **Hints.** Untimed practice questions offer up to two hints: the first worked step when the question has one, then ruling out a wrong choice with its why-not reason. A hint never names the right answer, never uses a reason that mentions it, and always leaves at least two choices. No hints in timed exams, the diagnostic or unit mastery checks.
+- **Unit mastery checks.** Each unit has a 10-question check (the unit's quick checks mixed with practice questions on the same topics); 80% masters it. A later unit recommends passing the earlier unit's check first, with "Continue with this unit anyway". It is a recommendation, never a lock.
+- **Was this lesson clear?** Yes / Partly / No after every lesson, saved on the device. A confusing lesson can be sent through Report a problem (saved in the learner's reports and opened in their own email app). Read these reports when revising a lesson.

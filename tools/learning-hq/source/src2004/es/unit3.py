@@ -258,7 +258,7 @@ Lo básico de la puntuación del diálogo. En el inglés de Estados Unidos, los 
 },
 {
 "title": "Trabajar con editores profesionales",
-"objective": "Entender los tipos de edición profesional y contratar editores con criterio.",
+"objective": "Distinguir los tipos de edición profesional y elegir el editor adecuado para un manuscrito.",
 "content": """Los libros publicados por la vía tradicional los edita el equipo de la editorial. Los autores autopublicados suelen contratar a los editores ellos mismos. Incluso los autores que buscan agente a veces contratan editores, aunque no es obligatorio.
 
 Tipos de edición profesional:

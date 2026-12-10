@@ -412,9 +412,9 @@ V.course = c => {
     <a class="cap" href="#practice-${c.slug}"><b>Let me practice</b><span>${c.questions.length} questions with explanations</span></a>
     <button class="cap" data-act="jump" data-id="projects"><b>Apply it</b><span>${c.projects.length} applied task${c.projects.length === 1 ? '' : 's'}</span></button></div>
   <section class="sec band" id="lessons"><h2>${c.units ? 'Course outline' : 'Lessons'}</h2>${c.units ? (() => { let n = -1; return c.units.map((u, ui) => { const idx = u.lessons.map(() => ++n), ud = idx.filter(i => done(c, i)).length;
-    const nx = nextLesson(c); return `<details ${nx !== null && idx.includes(nx) ? 'open' : ''}><summary>Unit ${ui + 1}: ${esc(u.title)} <span class="muted small">· ${ud}/${idx.length} lessons</span></summary>
+    const nx = nextLesson(c); return `<details ${nx !== null && idx.includes(nx) ? 'open' : ''}><summary>Unit ${ui + 1}: ${esc(u.title)} <span class="muted small">· ${ud}/${idx.length} lessons</span>${typeof masteryChip === 'function' ? masteryChip(c, ui) : ''}</summary>
     <p class="muted small" style="margin:10px 0">${esc(u.summary || '')}</p><ol class="lessons">${u.lessons.map((l, k) => { const i = idx[k]; return `<li class="${done(c, i) ? 'done' : ''}"><span class="n" aria-hidden="true">${done(c, i) ? '✓' : i + 1}</span>
-      <div><a href="#lesson-${c.slug}-${i}">${esc(l.title)}</a><small>${esc(l.objective)}</small></div><span class="tiny muted">${l.min} min</span></li>`; }).join('')}</ol>${typeof aidsHTML === 'function' ? aidsHTML(c, u, ui, false) : ''}</details>`; }).join(''); })()
+      <div><a href="#lesson-${c.slug}-${i}">${esc(l.title)}</a><small>${esc(l.objective)}</small></div><span class="tiny muted">${l.min} min</span></li>`; }).join('')}</ol>${typeof unitMasteryHTML === 'function' ? unitMasteryHTML(c, ui) : ''}${typeof aidsHTML === 'function' ? aidsHTML(c, u, ui, false) : ''}</details>`; }).join(''); })()
     : `<ol class="lessons">${c.lessons.map((l, i) => `<li class="${done(c, i) ? 'done' : ''}"><span class="n" aria-hidden="true">${done(c, i) ? '✓' : i + 1}</span>
     <div><a href="#lesson-${c.slug}-${i}">${esc(l.title)}</a><small>${esc(l.objective)}</small></div><span class="tiny muted">${done(c, i) ? 'Completed' : 'Not started'}</span></li>`).join('')}</ol>`}</section>
   ${EXAMS[c.id] ? readinessView(c) + writtenView(c) + planView(c) : c.finalTest ? `<section class="sec band"><h2>Final practice test</h2><p>${esc(c.finalTest.note)}</p><button class="btn" data-act="startSet" data-k="${c.slug}" data-n="${c.finalTest.count}">Start the ${c.finalTest.count}-question practice test</button></section>` : ''}
@@ -474,7 +474,8 @@ V.lesson = (c, i) => {
   ${meter(pct(i, c.lessons.length))}
   <article class="band reading"><h1 tabindex="-1">${esc(l.title)}</h1>
     ${l.legal ? `<div class="legal-note" role="note"><b>Legal accuracy notice:</b> ${esc(l.legal)}</div>` : ''}
-    <div class="objective"><b>${l.lang === 'es' ? 'Objetivo de aprendizaje:' : 'Learning objective:'}</b> ${esc(l.objective)}</div>
+    ${typeof masteryBanner === 'function' ? masteryBanner(c, i) : ''}
+    ${typeof goalsHTML === 'function' ? goalsHTML(c, l) : `<div class="objective"><b>${l.lang === 'es' ? 'Objetivo de aprendizaje:' : 'Learning objective:'}</b> ${esc(l.objective)}</div>`}
     <h2 class="sr">Teach me</h2>${paras(l.content)}
     ${l.example ? `<section class="ok" style="margin:22px 0"><h2 style="margin-top:0">Show me</h2>${paras(l.example)}</section>` : ''}
     ${l.deeper ? `<section style="margin:22px 0"><h2>Go deeper</h2>${paras(l.deeper)}</section>` : ''}
@@ -488,6 +489,7 @@ V.lesson = (c, i) => {
     ${l.apply ? `<section style="margin:22px 0"><h2>Apply it</h2><p>${esc(l.apply)}</p><label class="sr" for="ap">My work for this task</label><textarea id="ap" data-note="apply:${esc(key)}" maxlength="5000" placeholder="Write your work here. It saves on this device.">${esc(S.lessonNotes['apply:' + key] || '')}</textarea>
       <div class="row" style="margin-top:8px"><button class="btn sm quiet" data-act="saveApply" data-c="${c.id}" data-i="${i}">Save to my portfolio</button></div></section>` : ''}
     ${typeof lessonAidsHTML === 'function' ? lessonAidsHTML(c, i) : ''}
+    ${typeof lessonClearHTML === 'function' ? lessonClearHTML(c, i) : ''}
     ${l.sources && l.sources.length ? `<section style="margin:22px 0"><h2>Sources and further reading</h2><ul class="list small">${l.sources.map(s => `<li><a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a></li>`).join('')}</ul></section>` : ''}
     <div class="row" style="margin-top:18px"><button class="btn ${d ? 'quiet' : ''}" data-act="toggleLesson" data-c="${c.id}" data-i="${i}" aria-pressed="${d}">${d ? '✓ Completed (undo)' : 'Mark lesson complete'}</button>
     ${l.quiz && l.quiz.length ? '' : `<button class="btn ghost" data-act="startSet" data-k="${c.slug}" data-n="3">Quick check: 3 questions</button>`}</div>
@@ -534,7 +536,8 @@ V.practice = key => {
     <p class="tiny muted kbd" style="margin:8px 0 0">Tip: on a keyboard, press A, B, C or D to answer.</p>
     ${psg(c, q)}<h1 class="qtext" tabindex="-1">${esc(q.q)}</h1>
     <div class="opts" role="group" aria-label="Answer choices">${it.order.map((k, n) => { const cls = ans ? (k === q.answer ? 'right' : k === P.picked ? 'wrong' : '') : ''; return `<button class="opt ${cls}" data-act="answer" data-k="${k}" ${ans ? 'disabled' : ''}><span class="k">${'ABCDE'[n]}</span><span>${esc(q.choices[k])}</span></button>`; }).join('')}</div>
-    ${ans ? `<div class="fb ${P.picked === q.answer ? 'good' : 'bad'}" role="status"><b>${P.picked === q.answer ? 'Correct.' : 'Not quite.'}</b> ${P.picked === q.answer ? '' : 'The answer is ' + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 12px">${esc(q.explanation)}</p>${solveHTML(q)}
+    ${!ans && typeof hintHTML === 'function' ? hintHTML(q, it) : ''}
+    ${ans ? `<div class="fb ${P.picked === q.answer ? 'good' : 'bad'}" role="status"><b>${P.picked === q.answer ? 'Correct.' : 'Not quite.'}</b>${it.hint ? ` <span class="muted small">(${it.hint === 1 ? 'with 1 hint' : 'with ' + it.hint + ' hints'})</span>` : ''} ${P.picked === q.answer ? '' : 'The answer is ' + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 12px">${esc(q.explanation)}</p>${solveHTML(q)}
     <button class="btn" data-act="nextQ" id="nextq">${P.i + 1 === P.list.length ? 'See results' : 'Next question'}</button></div>` : ''}</div>`;
 };
 

@@ -94,7 +94,7 @@ The next batch of ten gets three requests for the full manuscript, and one leads
 },
 {
 "title": "Publishing contracts and rights",
-"objective": "Understand key terms in publishing contracts and the rights an author licenses.",
+"objective": "Explain key terms in a publishing contract and identify which rights an author licenses.",
 "content": """A publishing contract licenses specific rights in your work to the publisher. Agents negotiate most terms, but authors should understand what they sign. This lesson is general information, not legal advice.
 
 Key contract terms:

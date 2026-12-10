@@ -145,7 +145,7 @@ The revision cuts filler, filtering and adverbs, and uses strong verbs and sound
 },
 {
 "title": "Working with professional editors",
-"objective": "Understand types of professional editing and hire editors wisely.",
+"objective": "Distinguish the types of professional editing and choose the right editor for a manuscript.",
 "content": """Traditionally published books are edited by the publisher's team. Self-published authors usually hire editors themselves. Even authors seeking agents sometimes hire editors, though it isn't required.
 
 Types of professional editing:
