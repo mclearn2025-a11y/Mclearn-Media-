@@ -162,13 +162,14 @@ const ES = {
   'Business ownership':'Tener un negocio',
   'Creative development':'Desarrollo creativo',
   'College entrance tests and teacher licensing exams':'Exámenes de admisión universitaria y de licencia docente',
+  'College entrance tests, teacher licensing exams and high school history':'Exámenes de admisión universitaria, de licencia docente e historia de secundaria',
   'Workplace skills, AI tools and leading people':'Habilidades laborales, herramientas de IA y liderazgo de personas',
   'Start, run and grow a business':'Empezar, dirigir y hacer crecer un negocio',
   'Film, music, writing and publishing':'Cine, música, escritura y publicación',
   'Your goal:':'Tu meta:',
   'Change goal':'Cambiar meta',
   'School subjects, standardized test preparation, educator development and professional knowledge. Exam programs are independent study materials, not official exam products.':'Materias escolares, preparación para exámenes estandarizados, formación docente y conocimiento profesional. Los programas de examen son materiales de estudio independientes, no productos oficiales de los exámenes.',
-  'Courses created and owned by McLearn Media: entrepreneurship, filmmaking, music, publishing, AI and leadership, built around real projects.':'Cursos creados por McLearn Media y de su propiedad: emprendimiento, cine, música, publicación, IA y liderazgo, basados en proyectos reales.',
+  'Courses created and owned by McLearn Media: entrepreneurship, filmmaking, music, publishing, AI, leadership and Black history, built around real projects.':'Cursos creados por McLearn Media y de su propiedad: emprendimiento, cine, música, publicación, IA, liderazgo e historia afroamericana y africana, basados en proyectos reales.',
   'An account is optional. Create one only if you want to sync devices or join a group or class.':'La cuenta es opcional. Créala solo si quieres sincronizar dispositivos o unirte a un grupo o clase.',
   'An account is free and optional. Everything in the app works without one, offline. With an account your progress syncs across your phone, tablet and computer, and you can join study groups and classes, earn completion records you can share and publish a portfolio.':'La cuenta es gratuita y opcional. Todo en la aplicación funciona sin ella y sin conexión. Con una cuenta tu progreso se sincroniza entre tu teléfono, tableta y computadora, y puedes unirte a grupos de estudio y clases, obtener constancias de finalización para compartir y publicar un portafolio.',
   'Cloud accounts are not available on this copy of the app right now. Your progress keeps saving on this device.':'Las cuentas en la nube no están disponibles en esta copia de la aplicación por ahora. Tu progreso se sigue guardando en este dispositivo.',
@@ -253,6 +254,7 @@ const ES_COURSES = {
   publishing:{title:'Escritura, publicación y narración', tagline:'Desarrolla tu libro desde la primera idea hasta la obra publicada.'},
   ai:{title:'IA y productividad digital', tagline:'Usa la IA y las herramientas digitales bien, con seguridad y con responsabilidad.'},
   leadership:{title:'Liderazgo y comunicación', tagline:'Lidérate a ti mismo, comunícate con claridad y forma equipos sólidos.'},
+  black_history:{title:'Historia negra: Antes de Adán, más allá de las cadenas', tagline:'La historia de los pueblos africanos y de la diáspora, desde los orígenes humanos hasta hoy.'},
 };
 const uiLang = () => (LANGS.some(l => l[0] === S.lang) ? S.lang : ((navigator.language || 'en').toLowerCase().startsWith('es') ? 'es' : 'en'));
 /* Where course content lives: these stay in English (marked lang="en") until the courses are translated. */

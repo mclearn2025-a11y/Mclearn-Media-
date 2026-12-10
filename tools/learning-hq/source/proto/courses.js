@@ -1256,5 +1256,22 @@ People trust leaders whose actions match their stated standards.`,
         explanation:"Timely, specific, respectful feedback keeps focus on growth and shared standards."
       }
     ]
+  },
+
+  {
+    id:"black_history",
+    division:"original",
+    category:"History",
+    title:"Black History: Before Adam, Beyond the Chains",
+    description:"The story of African peoples and the diaspora from human origins in Africa to today: ancient Nile kingdoms, African science, empires, Africans in Europe and the Americas, the slave trade and its laws, Maroons, Haiti and Adwa, Reconstruction and Mississippi, and Pan-Africanism. Built from the book by Michael Shun McLaurin, fact-checked, with debated claims labeled.",
+    level:"High school",
+    duration:36,
+    lessons:[
+      {
+        title:"Africa, the cradle of humanity",
+        content:`Fossils such as those from Jebel Irhoud in Morocco, about 300,000 years old, and genetic evidence show that Homo sapiens evolved in Africa. Every person alive today has African ancestors.`,
+        objective:"Explain the fossil and genetic evidence that modern humans evolved in Africa."
+      }
+    ]
   }
 ];

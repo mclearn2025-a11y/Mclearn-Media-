@@ -9,6 +9,7 @@ const PUBLISHER = {praxis5358:'ETS',praxis5412:'ETS',praxis5362:'ETS',praxis5355
 const EXTRA_DEFAULTS = {
   workkeys:{tags:['career','workforce','math','reading'],refs:[['ACT WorkKeys assessments','https://www.act.org/content/act/en/products-and-services/act-workkeys/act-workkeys-assessments.html'],['ACT WorkKeys National Career Readiness Certificate','https://www.act.org/certificate/'],['CareerOneStop: find an American Job Center','https://www.careeronestop.org/']],
     projects:[{title:'Job posting match',prompt:'Find three job postings you want that mention WorkKeys or the NCRC. Write the level each asks for, your current practice estimate on each test, and the gap you will close first.'},{title:'Workplace math from a real project',prompt:'Plan a real task (painting a room, ordering supplies, a delivery route). Write a level 6 or 7 problem with two options and at least two unit conversions, solve it, and show every step.'},{title:'Read and apply a policy',prompt:'Take a real policy from work or school. Write three situations it does not describe directly and decide each one using its wording and purpose, as in Unit 6.'}]},
+  black_history:{tags:['history','social studies','high school','homeschool']},
   nbpts_ens:{tags:['teaching','educator','special education','gifted'],refs:[['NBPTS: National Board Certification components','https://www.nbpts.org/certification/components/'],['NBPTS: Exceptional Needs Standards (PDF)','https://www.nbpts.org/wp-content/uploads/2021/09/ECYA-ENS.pdf'],['IRIS Center: free special education modules','https://iris.peabody.vanderbilt.edu/']],
     projects:[{title:'Student profile for the written exercises',prompt:'Write a one-page profile of a real or composite student you teach: strengths, needs, interests, communication, and data you have. Then list which measurement concept, which behavior and which medical scenario you could write about for each of the three Component 1 exercises.'},{title:'Two-assessment comparison',prompt:'Choose a behavior that interferes with a student\'s learning. Pick two assessments, and write one advantage and one limitation of each for this student, then the information you expect to gain.'}]},
   praxis5205:{tags:['teaching','educator','reading'],refs:[['ETS Praxis Teaching Reading: Elementary (5205)','https://praxis.ets.org/test/5205.html'],['What Works Clearinghouse: Foundational reading skills practice guide','https://ies.ed.gov/ncee/wwc/PracticeGuide/21']],
@@ -70,7 +71,8 @@ const COURSE_VERSIONS = {
   praxis5752:2,
   praxis5205:2,
   workkeys:1,
-  nbpts_ens:1
+  nbpts_ens:1,
+  black_history:1
 };
 const FULL = Object.fromEntries(Object.keys(COURSE_VERSIONS).filter(id => CATALOG[id]).map(id => [id, {file:CATALOG[id].file, version:COURSE_VERSIONS[id], lessons:CATALOG[id].lessons, questions:CATALOG[id].questions}]));
 const loading = {};
@@ -120,7 +122,7 @@ const byId = id => courses.find(c => c.id === id);
 const bySlug = s => courses.find(c => c.slug === s);
 const DIV = {
   academic:{name:'Academic Learning & Exam Readiness', short:'Academic & exam prep', blurb:'School subjects, standardized test preparation, educator development and professional knowledge. Exam programs are independent study materials, not official exam products.'},
-  original:{name:'Original McLearn Media Learning', short:'McLearn Media originals', blurb:'Courses created and owned by McLearn Media: entrepreneurship, filmmaking, music, publishing, AI and leadership, built around real projects.'}
+  original:{name:'Original McLearn Media Learning', short:'McLearn Media originals', blurb:'Courses created and owned by McLearn Media: entrepreneurship, filmmaking, music, publishing, AI, leadership and Black history, built around real projects.'}
 };
 const PATHS = [
   {id:'teacher-start', name:'Teacher Certification Starter', who:'Future teachers working toward their first license', steps:['praxis5752','praxis_plt','for890','praxis5205','praxis5355'], tags:['teaching']},
@@ -282,7 +284,7 @@ function recList(n){
   return out;
 }
 /* Goal-first start: what the learner wants to accomplish, mapped to interests in both divisions. */
-const AIMS = [['academic', 'Academic success', 'College entrance tests and teacher licensing exams', ['college', 'teaching']],
+const AIMS = [['academic', 'Academic success', 'College entrance tests, teacher licensing exams and high school history', ['college', 'teaching', 'history']],
   ['career', 'Career preparation', 'Workplace skills, AI tools and leading people', ['career', 'technology', 'leadership']],
   ['business', 'Business ownership', 'Start, run and grow a business', ['business', 'leadership']],
   ['creative', 'Creative development', 'Film, music, writing and publishing', ['film', 'music', 'writing']]];

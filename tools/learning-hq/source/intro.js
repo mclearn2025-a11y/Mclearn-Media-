@@ -166,6 +166,13 @@ Así te ayuda: cada vez más empleadores esperan que la gente use bien estas her
 Cómo usarlo: avanza en orden, más o menos una unidad por semana. Cada lección tiene un ejemplo resuelto, una comprobación rápida y una tarea que aplicas a tu propio trabajo o estudios. Guarda tu trabajo en tu portafolio, usa las preguntas de práctica para fijar las ideas clave, termina el proyecto final con su rúbrica y haz el repaso final de 30 preguntas.
 Las herramientas cambian rápido, así que revisa siempre los términos y funciones actuales de una herramienta antes de depender de ella. Terminar este curso es un registro de aprendizaje de McLearn, no una licencia ni crédito académico. ¡Empecemos!`},
 
+  black_history:{en:`Welcome to Black History: Before Adam, Beyond the Chains, a McLearn Media original built from the book by Michael Shun McLaurin.
+This course is for high school students, homeschool families and adult learners who want the full story of African peoples and the diaspora, told with evidence.
+Ten units follow the book: human origins in Africa and the Nile kingdoms, African science and technology, kings, queens and empires, Africans in Europe and the medieval world, the Americas and Afro-Indigenous history, the laws behind the slave trade and colonization, hard truths and the wider diaspora, freedom won by Maroons, Haiti and Ethiopia, Reconstruction and Mississippi, and Pan-Africanism to today.
+Here is how it helps. You will learn the achievements that textbooks often skip, and you will learn to check every claim: who said it, when, and what the evidence shows. Where historians disagree, the lesson says so and shows both sides.
+How to use it: go in order, about three weeks per unit over a school year. Each lesson has a worked example, a quick check and an applied task, and each unit ends with an essay. Use the practice questions to lock in key facts, finish the Local-to-Global Archive Exhibit with its rubric, and take the 30-question final review.
+Finishing this course is a McLearn learning record, not a state-approved course or academic credit. A school or homeschool family can decide how to count it. Let's begin.`},
+
   leadership:{en:`Welcome to Leadership and Communication, a McLearn Media original.
 This course is for new and growing leaders in any setting: work, school, church, community and family. If people look to you, or you want them to, this course is for you. You do not need a title to lead.
 Six units cover leading yourself with self-awareness and accountability, communicating and presenting with clarity, giving and receiving feedback and coaching others, building teams people trust, making decisions and resolving conflict, and leading change ethically and inclusively.

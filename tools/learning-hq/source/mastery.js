@@ -41,7 +41,8 @@ const UNIT_CATS = {
   music:[['Music foundations'], ['Songwriting'], ['Recording'], ['Mixing and mastering'], ['Rights and royalties'], ['Release and career']],
   publishing:[['Storytelling craft'], ['Drafting and revision'], ['Drafting and revision'], ['Traditional publishing'], ['Self-publishing'], ['Author platform and marketing', 'Writing career and rights']],
   ai:[['Digital productivity'], ['Understanding AI'], ['Prompting'], ['AI at work and school'], ['Responsible AI'], ['Automation and workflows']],
-  leadership:[['Leading yourself'], ['Communication'], ['Feedback and coaching'], ['Teams and trust'], ['Decisions and conflict'], ['Leading change and growth']]
+  leadership:[['Leading yourself'], ['Communication'], ['Feedback and coaching'], ['Teams and trust'], ['Decisions and conflict'], ['Leading change and growth']],
+  black_history:[['Human origins and the Nile'], ['African science and technology'], ['Kings, queens and empires'], ['Africans in Europe and the medieval world'], ['The Americas and Afro-Indigenous history'], ['The paper trail: law, the slave trade and colonization'], ['Hard truths and the wider diaspora'], ['Freedom won: Maroons, Haiti and Adwa'], ['Resistance, Reconstruction and Mississippi'], ['Pan-Africanism, Mississippi frontlines and today']]
 };
 const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 function unitBank(c, u){
