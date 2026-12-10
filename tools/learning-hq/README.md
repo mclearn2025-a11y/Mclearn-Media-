@@ -124,3 +124,11 @@ Original courses can be read fully in Spanish. Translations live in `source/src<
 - **Offline upgrade test** (`tests/offline-upgrade.js`): a learner on version N opens a course, a new release ships, and the course still opens with no network; a course never opened shows a clear offline message.
 - **Keyboard walkthrough** (`tests/keyboard-walk.js`, needs serve-learn.mjs): tour, skip link, menu, course, lesson quick check, practice, timed exam (dialog focus trap, Escape, Next, Previous, Submit) and the account, age and recovery forms, with a visible focus ring at every stop.
 - **Live headers**: the deploy workflow checks HSTS, CSP and nosniff on the live `/learn/` after each deploy and writes them to the run summary.
+
+## Homeschool section (source/homeschool.js)
+
+`#homeschool` hub, `#hs/<child>` per-child plan, `#homelaw` Mississippi home school rules (checked 2026-12-10, with sources), `#homecover` subjects and gaps.
+Data lives in `S.home` (synced with the rest of `S`). The parent PIN is stored as a salted SHA-256 hash and only hides answer keys,
+grade entry and settings on a shared device. Course-to-subject mapping is `HS_MAP`; missing subjects are `HS_GAPS`. A course JSON may carry
+top-level `pacing: [{week, lessons:[flat lesson indexes], note}]`; the weekly plan uses it, otherwise lessons are spread over the chosen weeks.
+Printables reuse the class kit builders (`kitBuild`) and split student copies from answer keys. Test: `tests/run19-homeschool.js`.
