@@ -334,10 +334,10 @@ V.insights = () => {
   if (needCourses(list.map(c => c.id))) return `<div class="band"><h1 tabindex="-1">Insights</h1><p class="muted" role="status">Crunching your results…</p>${meter(40)}</div>`;
   return `<h1 tabindex="-1">Insights</h1><p class="muted reading">What your practice says about what you know. Categories use your most recent answer to each question, so retrying a miss counts.</p>
   <section class="band"><h2>Study rhythm</h2>${heatmap()}<div class="stats"><div class="stat"><span>Day streak</span><b>${streak()}</b><small>days in a row</small></div><div class="stat"><span>Memory bank</span><b>${Object.keys(S.srs).length}</b><small>${Object.values(S.srs).filter(v => v.b >= 4).length} long-term</small></div><div class="stat"><span>Accuracy</span><b>${S.questionAttempts ? accuracy() + '%' : '–'}</b><small>${S.questionAttempts} answers</small></div><div class="stat"><span>Study time</span><b>${fmtMin(totalMin())}</b><small>estimated</small></div></div></section>
-  ${list.length ? list.map(c => { const gs = catGroups(c).filter(g => g.idx.length), ex = S.examHistory.filter(h => h.course === c.id).slice().reverse();
+  ${list.length ? list.map(c => { const gs = catGroups(c).map((g, gi) => ({...g, gi})).filter(g => g.idx.length), ex = S.examHistory.filter(h => h.course === c.id).slice().reverse();
     return `<section class="sec band"><div class="sech"><div><h2>${esc(c.title)}</h2><p>Mastery by category on the real test</p></div><a class="link" href="#course-${c.slug}">Open course</a></div>
     <table class="stack"><thead><tr><th>Category</th><th class="num">Answered</th><th class="num">Accuracy</th><th>Level</th><th></th></tr></thead><tbody>
-    ${gs.map(g => { const s = catStats(c, g), m = mastery(s, g.idx.length), gi = catGroups(c).indexOf(g); return `<tr><td>${esc(g.label)}</td><td class="num" data-l="Answered">${s.answered} of ${g.idx.length}</td><td class="num" data-l="Accuracy">${s.acc === null ? '–' : s.acc + '%'}</td><td data-l="Level"><span class="lvl l${m[1]}">${m[0]}</span></td><td class="num" data-l=""><button class="btn sm quiet" data-act="practiceCat" data-c="${c.slug}" data-g="${gi}">Practice 15</button></td></tr>`; }).join('')}</tbody></table>
+    ${gs.map(g => { const s = catStats(c, g), m = mastery(s, g.idx.length), gi = g.gi; return `<tr><td>${esc(g.label)}</td><td class="num" data-l="Answered">${s.answered} of ${g.idx.length}</td><td class="num" data-l="Accuracy">${s.acc === null ? '–' : s.acc + '%'}</td><td data-l="Level"><span class="lvl l${m[1]}">${m[0]}</span></td><td class="num" data-l=""><button class="btn sm quiet" data-act="practiceCat" data-c="${c.slug}" data-g="${gi}">Practice 15</button></td></tr>`; }).join('')}</tbody></table>
     ${ex.length ? `<h3>Timed exam scores</h3>${spark(ex.map(h => pct(h.score, h.total)))}<p class="muted small">${ex.length} exam${ex.length === 1 ? '' : 's'}. The line across is the ${TARGET}% target.</p>` : '<p class="muted small">Take a timed practice exam to see your score trend.</p>'}</section>`; }).join('')
   : '<div class="empty">Start an exam course or take a diagnostic to see your category mastery.</div>'}`;
 };
@@ -350,14 +350,14 @@ V.home = () => { const html = _home(), t = todayTasks(), n = dueCount();
     <ul class="checks">${t.slice(0, 4).map(x => `<li><span aria-hidden="true">○</span> ${x[2] ? `<a href="${x[2]}">${esc(x[0])}</a>` : esc(x[0])}</li>`).join('')}</ul>${n ? `<button class="btn sm" data-act="startReview">Review ${Math.min(n, REVIEW_MAX)} now</button>` : ''}</section>`;
   return html.replace('<div class="stats">', band + '<div class="stats">'); };
 const _course = V.course;
-V.course = c => { const html = _course(c), ex = !!EXAMS[c.id] && c.full, gs = ex ? catGroups(c).filter(g => g.idx.length) : [];
+V.course = c => { const html = _course(c), ex = !!EXAMS[c.id] && c.full, gs = ex ? catGroups(c).map((g, gi) => ({...g, gi})).filter(g => g.idx.length) : [];
   const tools = `<section class="band tools"><h2>Study tools for this course</h2><div class="capgrid">
     <a class="cap" href="#professor-${c.slug}"><b>Virtual professor</b><span>Ask a question; get the lesson passage that answers it</span></a>
     <a class="cap" href="#cards-${c.slug}"><b>Flashcards</b><span>${deck(c, 'all').length} cards with spaced review</span></a>
     ${ex ? `<a class="cap" href="#diagnostic-${c.slug}"><b>Diagnostic</b><span>${S.diag[c.id] ? 'Last: ' + S.diag[c.id].r + '/' + S.diag[c.id].t : 'Find where to start'}</span></a>` : ''}
     <a class="cap" href="#coach"><b>Test date plan</b><span>${S.examDate[c.id] ? daysUntil(S.examDate[c.id]) + ' days to go' : 'Set your test date'}</span></a>
     ${dueCount(c.id) ? `<button class="cap" data-act="startReview" data-c="${c.id}"><b>Review</b><span>${dueCount(c.id)} due now</span></button>` : ''}</div>
-    ${gs.length ? `<h3>Practice one category</h3><div class="row">${gs.map(g => `<button class="btn sm quiet" data-act="practiceCat" data-c="${c.slug}" data-g="${catGroups(c).indexOf(g)}">${esc(g.label)}</button>`).join('')}</div>` : ''}</section>`;
+    ${gs.length ? `<h3>Practice one category</h3><div class="row">${gs.map(g => `<button class="btn sm quiet" data-act="practiceCat" data-c="${c.slug}" data-g="${g.gi}">${esc(g.label)}</button>`).join('')}</div>` : ''}</section>`;
   return html.replace('<div class="capgrid">', tools + '<div class="capgrid">'); };
 
 /* Confidence before answering a practice question (not in timed exams). */

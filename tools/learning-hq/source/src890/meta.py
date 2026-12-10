@@ -22,16 +22,16 @@ META = {
         "Choose and interpret screening, diagnostic and progress-monitoring assessments and write evidence-based instructional plans",
     ],
     "outline": (
-        "This course is organized around the published framework for the Foundations of Reading test, which Pearson "
-        "Evaluation Systems moved from test code 190 to code 890 in 2025, with content described as unchanged. "
-        "Public descriptions of the test list 100 multiple-choice questions and 2 open-response assignments. The "
-        "multiple-choice section covers three subareas: Foundations of Reading Development (about 35% of the total "
-        "score), Development of Reading Comprehension (about 27%) and Reading Assessment and Instruction (about 18%). "
-        "Two open-response assignments, one on foundational reading skills and one on reading comprehension, make up "
-        "the remaining 20%. These figures come from published summaries of the framework, including state adoption "
-        "documents, because the official Pearson pages could not be opened from where this course was written. "
-        "Confirm the current framework, testing time and your state's passing score on your state's NES or Pearson "
-        "testing site before you rely on them."
+        "This course is organized around Pearson's framework for the Foundations of Reading test (890), checked on "
+        "2026-12-10 against Pearson's official full-length practice test. The test has 100 multiple-choice questions "
+        "and 2 open-response assignments of about 150 to 300 words each, taken in one four-hour session. The "
+        "multiple-choice section covers three subareas: I. Foundations of Reading Development (objectives 0001 to "
+        "0004, about 35% of the total score), II. Development of Reading Comprehension (objectives 0005 to 0007, "
+        "about 27%) and III. Reading Assessment and Instruction (objectives 0008 and 0009, about 18%). Pearson's "
+        "practice test has 45, 33 and 22 questions in those subareas. The two open-response assignments, one on "
+        "foundational reading skills and one on reading comprehension, make up the remaining 20% and are scored on "
+        "a 4-point scale for purpose, subject knowledge, support and rationale. Scores are reported on a 100 to 300 "
+        "scale, and each state sets its own passing score: confirm yours on your state's NES or Pearson testing site."
     ),
     "blueprint": [
         {"category": "Subarea I: Foundations of Reading Development (multiple choice)", "share": "about 35% of the score", "units": "Units 1, 2 and 3"},
@@ -48,8 +48,8 @@ META = {
         ["International Dyslexia Association: Knowledge and Practice Standards for Teachers of Reading", "https://dyslexiaida.org/knowledge-and-practices/"],
         ["Reading Rockets: research-based reading instruction for teachers and families", "https://www.readingrockets.org/"],
     ],
-    "reviewed": "2026-12-09",
-    "reviewStatus": "Complete course written to the published framework for the Foundations of Reading test (890). The subareas and their approximate shares of the score come from public summaries of the framework, including state adoption documents, and have not yet been checked line by line against the official Pearson framework (linked under Sources), so confirm exact figures there. Every lesson lists its sources. No licensed reading specialist has reviewed it yet; an independent expert review is planned, and reported errors are corrected as they come in. This is independent study preparation, not affiliated with or endorsed by Pearson Education or Evaluation Systems, and practice scores here are not official scores.",
+    "reviewed": "2026-12-10",
+    "reviewStatus": "Complete course written to Pearson's framework for the Foundations of Reading test (890). On 2026-12-10 it was compared with Pearson's official full-length practice test (linked under Sources): the test length, the four-hour session, all nine objectives and the subareas they belong to, the 45, 33 and 22 multiple-choice questions per subarea, the open-response directions and the 4-point scoring rubric all match, and thinly covered topics (disciplinary literacy, academic language, assessment principles and differentiation) were expanded. Every lesson lists its sources. No licensed reading specialist has reviewed it yet; an independent expert review is planned, and reported errors are corrected as they come in. This is independent study preparation, not affiliated with or endorsed by Pearson Education or Evaluation Systems, and practice scores here are not official scores.",
     "written": [
         {"kind": "foundational", "title": "Open response 1: a first grader's word reading",
          "minutes": 30, "points": 4,
@@ -97,5 +97,5 @@ META = {
          "notes": "Strong responses quote the clues Darnell missed (the frown, the patches). Vocabulary ('worn') can be part of the analysis, but the clearest significant need is inference about character feelings, motives and theme."},
     ],
     "finalTest": {"count": 60, "note": "Not shown to learners. Exam courses use the timed practice exam instead, which has the same number of questions, time limit and sections as the real test; a half-length version is labeled as shorter."},
-    "bankSegments": [483, 583, 683, 783, 883, 1000],
+    "bankSegments": [483, 583, 683, 783, 883, 1000, 1024],
 }

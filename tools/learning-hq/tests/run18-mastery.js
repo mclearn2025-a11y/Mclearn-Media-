@@ -19,7 +19,7 @@ const { chromium } = require('/opt/node-tools/node_modules/playwright-core');
   const course = id => JSON.parse(fs.readFileSync(path.join(CDIR, id + '.json'), 'utf8'));
   const index = c => { const m = new Map(); c.units.forEach((u, ui) => u.lessons.forEach(l => (l.quiz || []).forEach(q => m.set(q.q, {q, t:'quiz', u:ui})))); c.questions.forEach(q => { if (!m.has(q.q)) m.set(q.q, {q, t:'bank'}); }); return m; };
   const shownQ = () => p.$eval('h1.qtext', e => e.textContent);
-  const clickChoice = async (want, right) => { const btns = await p.$$('[data-act=mAnswer], [data-act=answer]'); for (const bt of btns) { const t = await bt.$eval('span:last-child', e => e.textContent); if ((t === want) === right) { await bt.click(); return; } } throw new Error('choice not found: ' + want); };
+  const clickChoice = async (want, right) => { if (await p.$('form[data-form=spr]')) { await p.fill('form[data-form=spr] input', right ? String(want).replace(/\u2212/g, '-') : '999999'); await p.click('form[data-form=spr] button'); return; } const btns = await p.$$('[data-act=mAnswer], [data-act=answer]'); for (const bt of btns) { const t = await bt.$eval('span:last-child', e => e.textContent); if ((t === want) === right) { await bt.click(); return; } } throw new Error('choice not found: ' + want); };
   await p.goto(U); await p.waitForTimeout(1200); await noTour();
 
   // 1. Lesson goals

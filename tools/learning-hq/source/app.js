@@ -85,6 +85,7 @@ function applyFull(c, d){
   c.syllabus = d.syllabus || null;
   c.finalTest = d.finalTest || null;
   c.written = d.written || null;
+  c.writtenIntro = d.writtenIntro || null;
   c.reviewStatus = d.reviewStatus || c.reviewStatus;
   c.reviewed = d.reviewed || c.reviewed;
   c.projects = d.units.flatMap(u => u.lessons.filter(l => l.apply).map(l => ({title:l.title, prompt:l.apply})));
@@ -223,6 +224,16 @@ const audioBox = t => `<div class="passage listen"><div class="row" style="align
 const keepSets = (list, c) => { const seen = {}, out = []; list.forEach(x => { const p = c.questions[x.qi].p; if (!p) out.push(x); else if (!seen[p]) { seen[p] = list.filter(y => c.questions[y.qi].p === p).sort((a, b) => c.questions[a.qi].pn - c.questions[b.qi].pn); out.push(...seen[p]); } }); return out; };
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 // Answer order is shuffled, except that NO CHANGE stays first, as on the real ACT English test.
+/* Student-produced response (the SAT's "type your answer" questions): q.spr items show an answer box instead of
+   choices. The typed value is matched by numeric value to the keyed answer (an equal fraction or a decimal to three
+   places both count, as on the real test). A value that equals a wrong choice counts as that choice, so its "why not"
+   note still applies; anything else is stored as -1 (wrong). */
+const sprNum = t => { t = String(t == null ? '' : t).replace(/[\u2212\u2013]/g, '-').replace(/[\s,$%]/g, ''); const f = /^(-?\d*\.?\d+)\/(\d*\.?\d+)$/.exec(t); if (f) return +f[2] ? +f[1] / +f[2] : NaN; return t !== '' && isFinite(+t) ? +t : NaN; };
+const sprMatch = (q, t) => { const v = sprNum(t); if (isNaN(v)) return -1; const same = x => { const n = sprNum(x); return !isNaN(n) && Math.abs(n - v) <= Math.max(0.0011, Math.abs(n) * 1e-4); };
+  return same(q.choices[q.answer]) ? q.answer : q.choices.findIndex(same); };
+const sprBox = (mode, typed, locked) => `<form class="row spr" data-form="spr" data-mode="${mode}" style="margin-top:10px"><label for="sprIn">Your answer</label><input id="sprIn" name="v" inputmode="decimal" autocomplete="off" maxlength="6" value="${esc(typed || '')}" ${locked ? 'disabled' : ''} style="flex:1 1 140px"><button class="btn" ${locked ? 'disabled' : ''}>${mode === 'exam' ? 'Save answer' : 'Check'}</button></form>
+  <p class="tiny muted">Type your own answer, up to six characters (a negative sign counts as one): a whole number, a fraction such as 7/2 or a decimal such as 3.5. Equal fractions and decimals both count; if a decimal is too long, round or cut it off to fit (2/3 as .6666 or .6667).</p>`;
+const sprShown = (q, a, typed) => a === null || a === undefined ? 'No answer' : a >= 0 ? q.choices[a] : (typed || 'an answer that is not correct');
 const choiceOrder = q => { const o = shuffle(q.choices.map((_, k) => k)), i = o.findIndex(k => /^NO CHANGE$/i.test(q.choices[k])); if (i > 0) o.unshift(o.splice(i, 1)[0]); return o; };
 const meter = p => `<div class="meter" role="progressbar" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100" aria-label="${p}% complete"><i style="width:${p}%"></i></div>`;
 const divTag = c => `<span class="tag ${c.division === 'academic' ? 'acad' : 'orig'}">${c.division === 'academic' ? 'Academic' : 'McLearn original'}</span>`;
@@ -535,7 +546,7 @@ V.practice = key => {
     ${meter(pct(P.i, P.list.length))}
     <p class="tiny muted kbd" style="margin:8px 0 0">Tip: on a keyboard, press A, B, C or D to answer.</p>
     ${psg(c, q)}<h1 class="qtext" tabindex="-1">${esc(q.q)}</h1>
-    <div class="opts" role="group" aria-label="Answer choices">${it.order.map((k, n) => { const cls = ans ? (k === q.answer ? 'right' : k === P.picked ? 'wrong' : '') : ''; return `<button class="opt ${cls}" data-act="answer" data-k="${k}" ${ans ? 'disabled' : ''}><span class="k">${'ABCDE'[n]}</span><span>${esc(q.choices[k])}</span></button>`; }).join('')}</div>
+    ${q.spr ? sprBox('practice', ans ? P.typed : '', ans) : `<div class="opts" role="group" aria-label="Answer choices">${it.order.map((k, n) => { const cls = ans ? (k === q.answer ? 'right' : k === P.picked ? 'wrong' : '') : ''; return `<button class="opt ${cls}" data-act="answer" data-k="${k}" ${ans ? 'disabled' : ''}><span class="k">${'ABCDE'[n]}</span><span>${esc(q.choices[k])}</span></button>`; }).join('')}</div>`}
     ${!ans && typeof hintHTML === 'function' ? hintHTML(q, it) : ''}
     ${ans ? `<div class="fb ${P.picked === q.answer ? 'good' : 'bad'}" role="status"><b>${P.picked === q.answer ? 'Correct.' : 'Not quite.'}</b>${it.hint ? ` <span class="muted small">(${it.hint === 1 ? 'with 1 hint' : 'with ' + it.hint + ' hints'})</span>` : ''} ${P.picked === q.answer ? '' : 'The answer is ' + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 12px">${esc(q.explanation)}</p>${solveHTML(q)}
     <button class="btn" data-act="nextQ" id="nextq">${P.i + 1 === P.list.length ? 'See results' : 'Next question'}</button></div>` : ''}</div>`;
@@ -721,7 +732,7 @@ const A = {
   practiceMissed(b){ const c = bySlug(b.dataset.c), go = () => { P = newSession(c.slug, missedIn(c).map(qi => ({c:c.id, qi}))); if (location.hash === '#practice-' + c.slug) redraw(); else location.hash = 'practice-' + c.slug; }, w = ensureFull(c); if (w) w.then(go, () => toast('This course could not be loaded. Check your connection and try again.')); else go(); },
   answer(b){ if (!P || P.picked !== null) return; const it = P.list[P.i], q = byId(it.c).questions[it.qi], k = +b.dataset.k, ok = k === q.answer;
     P.picked = k; S.questionAttempts++; if (ok) { P.score++; S.correctAnswers++; } else P.missed.push({c:it.c, qi:it.qi}); S.qLast[it.c + ':' + it.qi] = ok ? 1 : 0; save(); redraw(); const n = $('#nextq'); if (n) n.focus(); },
-  nextQ(){ P.i++; P.picked = null; if (P.i >= P.list.length) { P.done = true; S.practiceHistory.unshift({course:P.key === 'mixed' ? 'mixed' : bySlug(P.key).id, date:new Date().toISOString(), score:P.score, total:P.list.length}); S.practiceHistory = S.practiceHistory.slice(0, 200); if (P.key !== 'mixed') startCourse(bySlug(P.key));
+  nextQ(){ P.i++; P.picked = null; P.typed = ''; if (P.i >= P.list.length) { P.done = true; S.practiceHistory.unshift({course:P.key === 'mixed' ? 'mixed' : bySlug(P.key).id, date:new Date().toISOString(), score:P.score, total:P.list.length}); S.practiceHistory = S.practiceHistory.slice(0, 200); if (P.key !== 'mixed') startCourse(bySlug(P.key));
     log(`Practice: ${P.key === 'mixed' ? 'Mixed review' : bySlug(P.key).title}, ${P.score}/${P.list.length}`); }
     save(); render(); },
   startExam(b){ const c = bySlug(b.dataset.k), half = !!b.dataset.half, E = EXAMS[c.id], n = half ? Math.round(examQ(E) / 2) : examQ(E), m = (half ? examMin(E) / 2 : examMin(E)) * (typeof extTime === 'function' ? extTime() : 1);
@@ -804,6 +815,9 @@ document.addEventListener('submit', e => {
   if (k === 'goal') { const text = String(d.text || '').trim(); if (!text) return; S.goals.unshift({id:uid(), text, due:d.due || '', done:false, created:new Date().toISOString()}); log('Added goal: ' + text); redraw(); toast('Goal added.'); }
   if (k === 'time') { const m = Math.round(+d.m); if (!(m > 0 && m <= 600)) { toast('Enter between 1 and 600 minutes.'); return; } S.estimatedMinutes += m; log(`Logged ${m} minutes of study`); redraw(); toast(`Added ${m} minutes.`); }
   if (k === 'plan') { Object.assign(S.regionalPlan, {regionType:d.regionType, jurisdictionName:String(d.jurisdictionName).trim(), targetCredential:String(d.targetCredential).trim(), localBenchmark:String(d.localBenchmark).trim()}); log('Saved credential plan'); redraw(); toast('Plan saved.'); }
+  if (k === 'spr' && P && !P.done) { const v = String(d.v || '').trim(); if (!v) { toast('Type an answer first.'); return; }
+    if (f.dataset.mode === 'exam' && P.exam) { const q = bySlug(P.key).questions[P.list[P.i].qi]; P.answers[P.i] = sprMatch(q, v); P.typed = P.typed || {}; P.typed[P.i] = v; save(); redraw(); toast('Answer saved.'); }
+    else if (P.picked === null) { const it = P.list[P.i], q = byId(it.c).questions[it.qi]; P.typed = v; A.answer({dataset:{k:sprMatch(q, v)}}); } }
   if (k === 'project') { S.projects.unshift({id:uid(), course:d.course || null, title:String(d.title).trim(), text:String(d.text).trim(), date:new Date().toISOString()}); log('Added project: ' + d.title); redraw(); toast('Project added.'); }
 });
 document.addEventListener('keydown', e => {

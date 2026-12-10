@@ -57,7 +57,7 @@ Inspection skills. Quality inspectors use checklists and compare work against a 
 L("Applied Technology trainer",
   "Reason about basic electrical, mechanical, fluid and thermal systems to troubleshoot workplace problems.",
   """
-The test. Applied Technology is a WorkKeys test of problem-solving with technology: electricity, mechanics, fluid dynamics and thermodynamics. Questions describe equipment and a problem and ask what is happening or what to try. You do not need advanced math or memorized formulas; you need sound reasoning about how systems work. It does not count toward the NCRC. Check with your test site whether it is offered and its current length.
+The test. Applied Technology is a WorkKeys test of problem-solving with technology: electricity, mechanics, fluid dynamics and thermodynamics. Questions describe equipment and a problem and ask what is happening or what to try. You do not need advanced math or memorized formulas; you need sound reasoning about how systems work. It does not count toward the NCRC. ACT's page (checked 2026-12-10) lists 34 questions in 55 minutes online or 45 minutes on paper, scored at four levels, 3 (least complex) to 6 (most complex); each level expects the basic principles of all four areas.
 
 Electricity basics.
 - A circuit needs a complete loop from the power source through the load and back. An open circuit (a break, an open switch, a blown fuse) stops current.
@@ -123,7 +123,7 @@ How to approach Talent and Fit.
 - Do not overthink; your first honest reaction is usually best.
 - You cannot "study" for them. Reflecting on your strengths and the kind of work you enjoy is the useful preparation.
 
-Business Writing. A writing test in which you respond to a workplace prompt, scored on organization, clarity, grammar and mechanics. ACT's assessments page still lists it, but at least one state education agency reported that ACT ended its online delivery in 2017. Ask your test site whether it is offered before you prepare. If it is, practice a clear structure: purpose first, supporting points, a closing action, all in correct, professional English.
+Business Writing. ACT's examinee page (checked 2026-12-10) lists Business Writing as an online test: 1 prompt, 30 minutes. You read a work-related situation and write an original response. A holistic score from 1 to 5 (0 for a blank, off-topic or inappropriate response) is used for matching job requirements, and five analytic scores give feedback: development of content; organization and focus; word choice, tone and style; grammar, usage and word form; and spelling, punctuation and capitalization. Not every test site offers it, so ask yours. To prepare, practice a clear structure: purpose first, supporting points with specific details, a closing action, all in correct, professional English. This course's Written-response practice includes two Business Writing prompts with a scoring guide.
 
 Essential Skills. ACT also lists WorkKeys Essential Skills on its assessments page. Read ACT's current description for its format and purpose before preparing.
 
@@ -139,9 +139,9 @@ A Talent-style statement: "I like to finish one task before starting another." A
   [("How should you approach the Talent assessment?",
     ["Pick the answer that sounds most impressive", "Answer honestly and consistently about how you behave at work", "Skip statements you do not like", "Agree with every statement"], 1,
     "There are no right answers. Honest, consistent responses give the most useful profile."),
-   ("Which WorkKeys assessment should you check is offered before preparing, because its delivery has changed?",
+   ("Which WorkKeys assessment asks you to write an original response to one workplace prompt in 30 minutes?",
     ["Applied Math", "Business Writing", "Workplace Documents", "Graphic Literacy"], 1,
-    "ACT still lists Business Writing, but a state agency reported ACT ended its online delivery in 2017, so confirm with your test site."),
+    "ACT lists Business Writing as an online test with 1 prompt and 30 minutes, scored at levels 1 to 5."),
    ("What does the Fit assessment measure?",
     ["Math skill", "Reading speed", "Interests and work values", "Typing accuracy"], 2, "Fit compares your interests and values with those typical of different jobs.")],
   """
@@ -149,7 +149,7 @@ Why employers use behavior and interest measures. Industrial and organizational 
 
 Self-knowledge pays off. Free tools such as the O*NET Interest Profiler (from the U.S. Department of Labor) help you match your interests to careers. Knowing your interests makes interviews easier too: you can explain why you want the job.
 
-Business writing as a lifelong skill. Even if Business Writing is not offered, short, clear workplace writing (emails, incident reports, shift notes) is valued in nearly every job. Purdue OWL's workplace writing pages are a good free start.
+Business writing as a lifelong skill. Whether or not you take the Business Writing test, short, clear workplace writing (emails, incident reports, shift notes) is valued in nearly every job. Purdue OWL's workplace writing pages are a good free start.
 """,
   [("Name the two WorkKeys questionnaires with no right answers.", "Talent and Fit."),
    ("Why might trying to give the \"best\" answers on Talent backfire?", "It can produce inconsistent answers across similar statements and a profile that does not reflect how you actually work."),

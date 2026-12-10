@@ -111,7 +111,7 @@ The task. You receive a prompt describing an issue and three perspectives on it.
 - Communicates effectively in standard written English.
 Your perspective may agree fully with one given perspective, partially agree, or be your own.
 
-Scoring. Two readers score the essay from 1 to 6 in four domains: Ideas and Analysis, Development and Support, Organization, and Language Use and Conventions. The domain scores combine into a Writing score from 2 to 12. The Writing score does not affect the Composite. An ELA score combining English, Reading and Writing is reported for students who take Writing.
+Scoring. ACT reports five Writing scores: a Writing score from 2 to 12 and four domain scores from an analytic rubric, for Ideas and Analysis, Development and Support, Organization, and Language Use and Conventions. The Writing score is the rounded average of the four domain scores (ACT's 2026-2027 guide). The Writing score does not affect your multiple-choice scores or your Composite.
 
 A 40-minute plan:
 - Minutes 0 to 8: read the prompt and perspectives, decide your position, and outline. Note one strength and one weakness of each perspective.
@@ -142,7 +142,7 @@ Her third body paragraph engages the perspective that devices distract students,
 "terms": [
 {"t": "Perspective analysis", "d": "Explaining how your view relates to, agrees with or differs from at least one given perspective."},
 {"t": "Writing domains", "d": "Ideas and Analysis, Development and Support, Organization, and Language Use and Conventions."},
-{"t": "ELA score", "d": "A score combining English, Reading and Writing for students who take the Writing test."}
+{"t": "Domain scores", "d": "The four analytic Writing scores; their rounded average is the 2 to 12 Writing score."}
 ],
 "apply": "Using a free official ACT Writing prompt, write a full essay in 40 minutes. Score it on each domain with the ACT rubric, and write one goal for your next essay.",
 "quiz": [

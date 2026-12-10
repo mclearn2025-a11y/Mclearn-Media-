@@ -18,9 +18,10 @@ function rpSectionWeight(E, row){
   const name = lc(row.bank[0] || ''), secs = E.sections.filter(s => s.match && s.match.some(m => name.startsWith(lc(m))));
   if (!secs.length) return null;
   const optional = secs.some(s => s.optional), total = secs.reduce((n, s) => n + s.count, 0);
-  const rc = secs.flatMap(s => s.rcs || []).find(([n]) => lc(n) === name);
+  /* Sections split into modules (SAT) each carry their own rcs list, so add the count across them. */
+  const rcw = secs.reduce((n, s) => n + ((s.rcs || []).find(([x]) => lc(x) === name) || [0, 0])[1], 0);
   const section = secs[0].name.replace(/, module \d/, '').replace(/ \(optional\)/, '');
-  if (rc) return {w:rc[1], optional, section, secTotal:total};
+  if (rcw) return {w:rcw, optional, section, secTotal:total};
   const m = /(\d+(?:\.\d+)?)(?:\s*-\s*(\d+(?:\.\d+)?))?%/.exec(row.weight || '');
   if (!m) return null;
   const mid = m[2] ? (+m[1] + +m[2]) / 2 : +m[1];

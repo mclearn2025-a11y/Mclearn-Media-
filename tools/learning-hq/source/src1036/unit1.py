@@ -14,7 +14,7 @@ The sections, in order:
 - Science, optional: 40 questions in 40 minutes. Despite its name, Science mostly tests reading graphs and tables, understanding experiments and comparing scientific viewpoints, not memorized facts.
 - Writing, optional: a 40-minute essay, scored separately.
 
-Without Science and Writing, the test takes about two hours and five minutes. Adding Science brings it to about two hours and forty-five minutes.
+English, Math and Reading add up to 125 minutes of testing. ACT's 2026-2027 practice guide plans about 2 hours 20 minutes for them, with a 10- to 15-minute break between Math and Reading, and about 3 hours if you add Science. Writing comes last and adds 40 minutes.
 
 Scoring. Each section is scored from 1 to 36. The Composite score is the average of English, Math and Reading, rounded to the nearest whole number. Science is reported separately, and a STEM score combines Math and Science for students who take Science. There is no penalty for wrong answers; your raw score is simply the number right, converted to a scale score. Because the scale is adjusted for each test form, the number of questions you can miss for a given score varies slightly from test to test.
 

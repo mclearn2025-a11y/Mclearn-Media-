@@ -119,7 +119,7 @@ function recordAnswer(cid, qi, ok){ S.questionAttempts++; if (ok) S.correctAnswe
 
 /* ---------- Explain my mistake (practice, review, diagnostics; never in timed exams) ---------- */
 async function explainMistake(c, qi, picked, box){
-  const q = c.questions[qi], right = q.choices[q.answer], mine = q.choices[picked];
+  const q = c.questions[qi], right = q.choices[q.answer], mine = picked >= 0 ? q.choices[picked] : 'a typed answer that matches none of the choices';
   const R = passages(c, `${q.q} ${right}`, 4), eng = TUT.ready ? engineName() : (await tutorEngines(), engineName());
   box.innerHTML = '<p class="muted small">The tutor is looking at your answer…</p>';
   const ask = `The learner answered a practice question wrongly. Question: ${q.q}\nChoices: ${q.choices.map((x, n) => 'ABCDE'[n] + ') ' + x).join(' ')}\nLearner chose: ${mine}\nCorrect answer: ${right}\nOfficial explanation: ${q.explanation}\nExplain kindly why their choice is tempting but wrong, why the correct answer is right, and give one memory tip. End with one short self-check question.`;

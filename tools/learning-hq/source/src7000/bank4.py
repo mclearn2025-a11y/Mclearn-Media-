@@ -85,4 +85,5 @@ At 9:00 she locks the front doors. She counts both registers and places the cash
 ]
 
 PASSAGES = [{'id': i, 'title': t, 'cat': CAT, 'text': x, 'qs': [(q, ch, 0, why) for lv, q, ch, why in qs]} for i, t, x, qs in _SETS]
-LEVELS = {q: lv for i, t, x, qs in _SETS for lv, q, ch, why in qs}
+# Levels follow ACT's Workplace Observation scale, 1 to 5 (checked 2026-12-10); the scenarios were first tagged 4 to 7.
+LEVELS = {q: lv - 2 for i, t, x, qs in _SETS for lv, q, ch, why in qs}

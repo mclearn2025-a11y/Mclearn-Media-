@@ -63,9 +63,26 @@ def build(tag):
             assert title in by_title, 'legalNotice names an unknown lesson: ' + title
             by_title[title]['legal'] = ln['text'].replace('{date}', ln['date'])
 
+    # Optional addenda.py: ADD = {exact lesson title: text}. The text is appended to that lesson's content as new
+    # paragraphs (used to fill topics that an official outline lists and the lesson covered thinly).
+    if os.path.exists(os.path.join(folder, 'addenda.py')):
+        add = load(folder, 'addenda').ADD
+        for title, text in add.items():
+            assert title in by_title, 'addenda.py names an unknown lesson: ' + title
+            by_title[title]['content'] = by_title[title]['content'].rstrip() + '\n\n' + text.strip()
+        print('  addenda: %d lessons extended' % len(add))
+
     bank, passages = [], {}
+    # A bank file (or spr.py) may list SPR = [question text, ...]: student-produced response items (SAT "type your
+    # answer"); the app shows an answer box and matches the typed number to the keyed choice. A bank file may also
+    # give RC = {question text: official reporting category} to set an item's category by hand instead of by rule.
+    spr_stems, rc_over = set(), {}
+    if os.path.exists(os.path.join(folder, 'spr.py')):
+        spr_stems.update(load(folder, 'spr').SPR)
     for path in sorted(glob.glob(os.path.join(folder, 'bank*.py'))):
         m = load(folder, os.path.basename(path)[:-3])
+        spr_stems.update(getattr(m, 'SPR', []))
+        rc_over.update(getattr(m, 'RC', {}))
         # PASSAGES = [{id, title, cat, text, qs:[(q, choices, answer, why), ...]}] adds passage-based sets:
         # every question in a set shares one passage (stored once) and keeps its place in the set (pn).
         for ps in getattr(m, 'PASSAGES', []):
@@ -173,12 +190,32 @@ def build(tag):
                     item['category'] = rc
                 else:
                     item['rc'] = rc
+        if rc_over:
+            names = {b.get('rc') for b in bank}
+            hit = 0
+            for item in bank:
+                if item['q'] in rc_over:
+                    assert rc_over[item['q']] in names, 'RC names an unknown reporting category: ' + rc_over[item['q']]
+                    item['rc'] = rc_over[item['q']]; hit += 1
+            assert hit == len(rc_over), 'RC lists %d question(s) not in the bank' % (len(rc_over) - hit)
         if not getattr(rep, 'RETAG', False):
             counts = {}
             for item in bank:
                 counts[item.get('rc', '(untagged)')] = counts.get(item.get('rc', '(untagged)'), 0) + 1
             assert '(untagged)' not in counts, 'reporting.py left items untagged'
             print('  reporting categories:', counts)
+
+    if spr_stems:
+        import re
+        num = re.compile(r'^-?\d*\.?\d+(/\d*\.?\d+)?$')
+        hit = 0
+        for item in bank:
+            if item['q'] in spr_stems:
+                key = item['choices'][item['answer']].replace('\u2212', '-').replace(',', '').replace(' ', '')
+                assert num.match(key), 'SPR item needs a plain number as its answer: ' + item['q'][:80]
+                item['spr'] = 1; hit += 1
+        assert hit == len(spr_stems), 'SPR lists %d question(s) not in the bank' % (len(spr_stems) - hit)
+        print('  type-your-answer (SPR) items:', hit)
 
     course = dict(meta)
     course['units'] = units

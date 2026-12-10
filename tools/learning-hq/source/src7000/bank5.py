@@ -40,4 +40,5 @@ _Q = [
 (4, 'A bicycle tire feels soft. What happens to its pressure when it is pumped up?', ['It increases', 'It decreases', 'It stays the same', 'It drops to zero'], 'Adding air to a fixed space increases pressure.'),
 ]
 Q = [(q, ch, 0, why) for lv, q, ch, why in _Q]
-LEVELS = {q: lv for lv, q, ch, why in _Q}
+# Applied Technology is scored at levels 3 to 6 (ACT, checked 2026-12-10); items first tagged 7 count as 6.
+LEVELS = {q: min(lv, 6) for lv, q, ch, why in _Q}

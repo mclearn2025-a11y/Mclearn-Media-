@@ -44,7 +44,7 @@ def tag(item):
         return 'Reading: Key Ideas and Details'
     if c == 'Science':
         if has(q, r'scientist|student [12]|hypothesis|viewpoint|model\b|models|theory|explanation|best explain|consistent with|agree|disagree|conclusion|supports?|weaken|claim|predict(ed|ion)? by'):
-            return 'Science: Evaluation of Models, Inferences and Experimental Results'
+            return 'Science: Evaluation of Scientific Arguments and Models with Evidence'
         if has(q, r'control', r'variable', r'design', r'procedure', r'method', r'why did', r'trial|repeated|average(d)? (results|across)', r'held constant', r'independent|dependent', r'tested|test whether|experiment', r'measure(d)? (by|with)', r'qualitative|quantitative', r'precision|error'):
             return 'Science: Scientific Investigation'
         return 'Science: Interpretation of Data'

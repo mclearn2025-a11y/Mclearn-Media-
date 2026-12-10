@@ -1,7 +1,12 @@
 /* ===================== Real-exam simulation, readiness and study plans ===================== */
-/* Exam specs gathered 2026-12-07 from search results that quote the official ETS, ACT and College Board pages.
-   They were not read from the official PDFs themselves (ets.org is unreachable from the build environment).
+/* Exam specs: the Praxis entries were checked against the official ETS Study Companions (2026-12-10); FoR 890 against
+   Pearson's official practice test, ACT against "Preparing for the ACT Test 2026-2027", the SAT against College Board's
+   Assessment Framework v4 (Sept 2026) and WorkKeys against ACT's WorkKeys pages and practice scoring key (2026-12-10).
    Each section lists [label shown to learners, real question count, bank categories that feed it]. */
+/* Digital SAT content domains per module (College Board Assessment Framework v4): shares and Reading and Writing order. */
+const RW_ORDER = ['Reading and Writing: Craft and Structure', 'Reading and Writing: Information and Ideas', 'Reading and Writing: Standard English Conventions', 'Reading and Writing: Expression of Ideas'];
+const RW_RCS = [['Reading and Writing: Craft and Structure', 7.5], ['Reading and Writing: Information and Ideas', 7], ['Reading and Writing: Standard English Conventions', 7], ['Reading and Writing: Expression of Ideas', 5.5]];
+const MATH_RCS = [['Math: Algebra', 8], ['Math: Advanced Math', 8], ['Math: Problem-Solving and Data Analysis', 3], ['Math: Geometry and Trigonometry', 3]];
 const EXAMS = {
   /* 5358: count, time, category order and counts checked against the official ETS Study Companion PDF on 2026-12-10. */
   praxis5358:{name:'Praxis Gifted Education (5358)', scale:'Scaled score from 100 to 200', pass:'Each state sets its own passing score. Check the ETS score requirements page for your state.',
@@ -80,17 +85,17 @@ const EXAMS = {
       ['Official Study Companions (PDF): Reading, Writing, Math', 'https://www.ets.org/pdfs/praxis/5713.pdf', 'Free. Sample questions with answers and, for Writing, scored sample essays. For Writing and Math, replace 5713 in the link with 5723 or 5733.'],
       ['ETS score requirements by state', 'https://praxis.ets.org/scores', 'Look up the passing score your state or program requires for each test.']],
     note:'Category counts are approximate. The full-length practice runs Reading, then Writing, then Math, then the two essays, about 4 hours 35 minutes in all; a half-length version is shorter.'},
-  for890:{name:'Foundations of Reading (890)', scale:'Scaled score from 100 to 300', pass:'Each state sets its own passing score. 240 is a common requirement (Maryland, for example, lists 240). Check your state\'s requirement on its NES or Pearson testing site.',
+  for890:{name:'Foundations of Reading (890)', scale:'Scaled score from 100 to 300', pass:'Each state sets its own passing score. Pearson\'s score reports call 240 the Foundations of Reading benchmark and say it does not necessarily decide whether you pass, so check your state\'s requirement on its NES or Pearson testing site.',
     sections:[{name:'Multiple choice', count:100, minutes:180, cats:[
-      ['Subarea I: Foundations of Reading Development', 44, ['Foundations of Reading Development']],
-      ['Subarea II: Development of Reading Comprehension', 34, ['Development of Reading Comprehension']],
+      ['Subarea I: Foundations of Reading Development', 45, ['Foundations of Reading Development']],
+      ['Subarea II: Development of Reading Comprehension', 33, ['Development of Reading Comprehension']],
       ['Subarea III: Reading Assessment and Instruction', 22, ['Reading Assessment and Instruction']]]}],
     written:{name:'Open-response assignments', minutes:60, slots:[['Foundational reading skills', 'foundational'], ['Reading comprehension', 'comprehension']], weight:.2,
       note:'Write about 150 to 300 words for each. On the real test you get one 4-hour session for everything and manage your own time; this practice gives 3 hours for multiple choice and 1 hour for the two open responses.'},
     official:[['Official Foundations of Reading (890) practice test (PDF)', 'https://docs.nesinc.com/SA/NT890_FOR_PT.pdf', 'Free, from the test maker: a full-length practice test with multiple-choice questions, two open-response assignments, answer explanations and sample scored responses. Take it under timed conditions near the end of your study.'],
       ['Official test framework and open-response scoring (NES study guide)', 'https://www.il.nesinc.com/Content/StudyGuide/SA_SG_CRI_890.htm', 'How the open responses are scored: the 4-point scale and the four performance characteristics.'],
       ['Pearson Evaluation Systems: find your state\'s testing site', 'https://www.evaluationsystems.pearson.com/', 'Registration, testing policies and your state\'s passing score.']],
-    note:'Multiple choice is about 80% of the score and the two open-response assignments about 20%. Question counts per subarea are approximate.'},
+    note:'Multiple choice is about 80% of the score and the two open-response assignments about 20%. The 45, 33 and 22 questions per subarea match Pearson\'s official full-length practice test (objectives 0001-0004, 0005-0007 and 0008-0009); a real form can differ by a question or two.'},
   workkeys:{name:'ACT WorkKeys NCRC tests (Applied Math, Graphic Literacy, Workplace Documents)', scale:'Each test reports a level score from 3 to 7 (or below 3) plus a scale score', pass:'There is no pass mark. The lowest of your three level scores sets your NCRC level: 3 Bronze, 4 Silver, 5 Gold, 6 Platinum. Employers and programs set the levels they want.', noPass:true,
     sections:[{name:'Applied Math', count:34, minutes:55, cats:[['Applied Math', 34, ['Applied Math']]]},
       {name:'Graphic Literacy', count:38, minutes:55, cats:[['Graphic Literacy', 38, ['Graphic Literacy']]]},
@@ -102,17 +107,24 @@ const EXAMS = {
       how:'How the estimate works: each practice question is tagged with the WorkKeys level its skills match (McLearn\'s own tagging from ACT\'s published skill descriptions). You reach a level when you get at least 75% of the questions from level 3 up to that level right, and at least 60% of that level\'s own questions. ACT scores the real test differently, so treat this as a rough guide, never a promise of a level or certificate.'},
     official:[['ACT WorkKeys: information for examinees', 'https://www.act.org/content/act/en/products-and-services/act-workkeys/workkeys-info-for-examinees.html', 'Official test lengths, what to bring, accommodations and how to find a test site. Testing is usually arranged through a school, college, workforce center or employer.'],
       ['ACT WorkKeys assessments (all tests)', 'https://www.act.org/content/act/en/products-and-services/act-workkeys/act-workkeys-assessments.html', 'ACT\'s list of current WorkKeys assessments and what each measures.'],
-      ['National Career Readiness Certificate (NCRC)', 'https://www.act.org/certificate/', 'How the Bronze, Silver, Gold and Platinum levels are earned, plus the certificate FAQ and how to verify or share a certificate.'],
+      ['National Career Readiness Certificate (NCRC)', 'https://www.act.org/content/act/en/products-and-services/act-workkeys/act-workkeys-ncrc.html', 'How the Bronze, Silver, Gold and Platinum levels are earned, plus the certificate FAQ and how to verify or share a certificate.'],
       ['ACT WorkKeys NCRC levels graphic (PDF)', 'https://act.org/content/dam/act/unsecured/documents/ACT-WorkKeys-NCRC-Levels-Graphic.pdf', 'One-page summary of the certificate levels.'],
       ['ACT WorkKeys online practice test scoring key (PDF)', 'https://www.act.org/content/dam/act/unsecured/documents/WorkKeys-Online-Practice-Test-Scoring-Key.pdf', 'Goes with ACT\'s free online practice tests. Ask your test site or workforce center how to open them.']],
-    note:'Real WorkKeys tests are taken one at a time, 55 minutes each in English (70 minutes for the Spanish versions), usually online, with a calculator and formula sheet allowed on Applied Math. You can take them on different days. This practice runs all three back to back; take a break between sections if you like.'},
-  act:{name:'ACT (enhanced format)', scale:'Composite score from 1 to 36', pass:'There is no pass mark. Colleges publish the score ranges they look for.', noPass:true,
-    sections:[{name:'English', count:50, minutes:35, match:['English']}, {name:'Math', count:45, minutes:50, match:['Math'], rcs:[['Math: Number and Quantity', 5], ['Math: Algebra', 8], ['Math: Functions', 8], ['Math: Geometry', 8], ['Math: Statistics and Probability', 7], ['Math: Integrating Essential Skills', 9]]}, {name:'Reading', count:36, minutes:40, match:['Reading']}, {name:'Science (optional)', count:40, minutes:40, match:['Science'], optional:true}],
-    note:'The composite uses English, Math and Reading. Science is optional on the enhanced ACT. English comes as whole passages, like the real test, and Math is drawn in ACT\'s published proportions: about 80% Preparing for Higher Math and 20% Integrating Essential Skills.'},
-  sat:{name:'Digital SAT', scale:'Total score from 400 to 1600', pass:'There is no pass mark. Colleges publish the score ranges they look for.', noPass:true,
-    sections:[{name:'Reading and Writing, module 1', count:27, minutes:32, match:['Reading and Writing']}, {name:'Reading and Writing, module 2', count:27, minutes:32, match:['Reading and Writing']},
-      {name:'Math, module 1', count:22, minutes:35, match:['Math']}, {name:'Math, module 2', count:22, minutes:35, match:['Math']}],
-    adaptive:true, note:'Like the real SAT, the second module of each section adapts: do well on module 1 and module 2 is harder; otherwise it is easier. Top scores need the harder module. Difficulty levels here are McLearn estimates, not College Board ratings, and this practice exam reports a percent correct, not a 400 to 1600 score. There is a 10-minute break between Reading and Writing and Math.'}
+    note:'Real WorkKeys tests are taken one at a time, 55 minutes each in English (70 minutes for the Spanish versions), online or on paper, with a calculator and the built-in formula sheet allowed on Applied Math. You can take them on different days. On ACT\'s official practice forms, Applied Math and Workplace Documents questions have five answer choices and Graphic Literacy questions four; most questions here have four, and the newest Applied Math set has five. This practice runs all three back to back; take a break between sections if you like.'},
+  act:{name:'ACT (enhanced format)', scale:'Composite score from 1 to 36 (the average of English, Math and Reading)', pass:'There is no pass mark. Colleges publish the score ranges they look for.', noPass:true,
+    sections:[{name:'English', count:50, minutes:35, match:['English'], rcs:[['English: Production of Writing', 20], ['English: Knowledge of Language', 10], ['English: Conventions of Standard English', 20]]},
+      {name:'Math', count:45, minutes:50, match:['Math'], rcs:[['Math: Number and Quantity', 5], ['Math: Algebra', 9], ['Math: Functions', 8], ['Math: Geometry', 8], ['Math: Statistics and Probability', 6], ['Math: Integrating Essential Skills', 9]]},
+      {name:'Reading', count:36, minutes:40, match:['Reading'], rcs:[['Reading: Key Ideas and Details', 17], ['Reading: Craft and Structure', 11], ['Reading: Integration of Knowledge and Ideas', 8]]},
+      {name:'Science (optional)', count:40, minutes:40, match:['Science'], optional:true, rcs:[['Science: Interpretation of Data', 18], ['Science: Scientific Investigation', 10], ['Science: Evaluation of Scientific Arguments and Models with Evidence', 12]]}],
+    official:[['Preparing for the ACT Test 2026-2027 (PDF)', 'https://www.act.org/content/dam/act/secured/documents/Preparing-for-the-ACT.pdf', 'Free, from ACT: a full-length retired practice test (English, math, reading, optional science and writing) with answer keys, reporting-category tags and scale-score tables. Take it timed near the end of your study.'],
+      ['ACT online practice test (screen-reader accessible)', 'https://practice.actdigitalservices.org/', 'ACT\'s free online practice in the format used for online testing.']],
+    note:'Same counts and times as the real ACT: English 50 in 35 minutes, Math 45 in 50, Reading 36 in 40, and optional Science 40 in 40. On the real test some questions in each section are unscored field-test items (ACT scores 40 English, 41 Math, 27 Reading and 34 Science); you cannot tell which, so treat every question as counting, as this practice does. Each section is drawn in ACT\'s published reporting-category shares: English and Reading come mostly as whole passages, topped up with single questions where a category runs short. The composite averages English, Math and Reading; Science and the optional 40-minute Writing essay are reported separately.'},
+  sat:{name:'Digital SAT', scale:'Total score from 400 to 1600 (two section scores from 200 to 800)', pass:'There is no pass mark. Colleges publish the score ranges they look for.', noPass:true,
+    sections:[{name:'Reading and Writing, module 1', count:27, minutes:32, match:['Reading and Writing'], rcs:RW_RCS, order:RW_ORDER}, {name:'Reading and Writing, module 2', count:27, minutes:32, match:['Reading and Writing'], rcs:RW_RCS, order:RW_ORDER},
+      {name:'Math, module 1', count:22, minutes:35, match:['Math'], rcs:MATH_RCS}, {name:'Math, module 2', count:22, minutes:35, match:['Math'], rcs:MATH_RCS}],
+    adaptive:true, official:[['Assessment Framework for the Digital SAT Suite (PDF, version 4, September 2026)', 'https://satsuite.collegeboard.org/media/pdf/assessment-framework-for-digital-sat-suite.pdf', 'College Board\'s full test specifications: module lengths and times, content domains and their shares, skills tested and sample questions.'],
+      ['Bluebook full-length practice tests', 'https://satsuite.collegeboard.org/practice/practice-tests', 'Free official adaptive practice tests in the Bluebook app, scored on the real 400 to 1600 scale.']],
+    note:'Same shape as the real SAT (College Board Assessment Framework, version 4): Reading and Writing is two 32-minute modules of 27 questions and Math two 35-minute modules of 22 questions, with a 10-minute break between sections. On the real test 2 questions in each module are unscored pretest items, so 50 Reading and Writing and 40 Math questions count. Questions follow College Board\'s domain shares, and Reading and Writing questions come in College Board\'s order: Craft and Structure, Information and Ideas, Standard English Conventions, then Expression of Ideas. About a quarter of Math questions ask you to type your own answer, as on the real test. The second module of each section adapts: do well on module 1 and module 2 is harder; otherwise it is easier. Difficulty levels here are McLearn estimates, not College Board ratings, and this practice exam reports a percent correct, not a 400 to 1600 score.'}
 };
 const TARGET = 70, CLOSE = 60, CAT_MIN = 10, READY_MIN = 40;
 const examQ = E => E.sections.filter(s => !s.optional).reduce((n, s) => n + s.count, 0);
@@ -132,12 +144,40 @@ function buildExam(c, half){
     /* Still short (every item belongs to a set, e.g. WorkKeys Graphic Literacy): finish with the first questions of an unused set, in order. */
     for (const st of shuffle(Object.values(sets))) { if (out.length >= k) break; if (st.some(i => out.includes(i))) continue; out.push(...st.sort((a, b) => c.questions[a].pn - c.questions[b].pn).slice(0, k - out.length)); }
     return out.map(i => { used.add(i); return {c:c.id, qi:i, cat:label || c.questions[i].category || ''}; }); };
+  /* Passage-based sections with official reporting-category targets (ACT English, Reading, Science): try many mixes
+     of whole passage sets, top up with single questions where a category is short, and keep the mix closest to
+     the official shares (a small cost per single question keeps the section mostly passages, like the real test). */
+  const takeBalanced = (s, want) => {
+    const tot = s.rcs.reduce((a, x) => a + x[1], 0), goal = {}, lab = s.name.replace(/, module \d/, ''), sets = {}, one = {};
+    s.rcs.forEach(([rc, k]) => goal[rc] = k * want / tot);
+    c.questions.forEach((q, i) => { if (used.has(i) || !inMatch(q, s.match)) return; if (q.p) (sets[q.p] = sets[q.p] || []).push(i); else if (q.rc in goal) (one[q.rc] = one[q.rc] || []).push(i); });
+    const all = Object.values(sets); let best = null;
+    for (let t = 0; t < 120; t++) {
+      const pick = []; let n = 0;
+      for (const st of shuffle(all.slice())) if (n + st.length <= want) { pick.push(st); n += st.length; }
+      for (let k = pick.length; k >= 0; k--) {
+        const chosen = pick.slice(0, k), cur = {}, fill = {}; let m = 0;
+        chosen.forEach(st => st.forEach(i => { const r = c.questions[i].rc; cur[r] = (cur[r] || 0) + 1; m++; }));
+        let left = want - m;
+        while (left > 0) { let br = null, bd = -Infinity; for (const r in goal) { if ((one[r] || []).length - (fill[r] || 0) <= 0) continue; const d = goal[r] - (cur[r] || 0); if (d > bd) { bd = d; br = r; } } if (!br) break; fill[br] = (fill[br] || 0) + 1; cur[br] = (cur[br] || 0) + 1; left--; }
+        if (left > 0) continue;
+        const err = Object.keys(goal).reduce((a, r) => a + Math.abs((cur[r] || 0) - goal[r]), 0) + 0.15 * (want - m);
+        if (!best || err < best.err) best = {err, chosen, fill};
+      }
+    }
+    if (!best) return [];
+    const out = [];
+    best.chosen.forEach(st => out.push(...st.slice().sort((a, b) => c.questions[a].pn - c.questions[b].pn)));
+    Object.entries(best.fill).forEach(([r, k]) => out.push(...shuffle(one[r].slice()).slice(0, k)));
+    return out.map(i => { used.add(i); return {c:c.id, qi:i, cat:lab}; });
+  };
   for (const s of E.sections) {
     if (s.optional && half) continue;
     const want = Math.round(s.count * f), from = list.length;
     let got;
-    if (s.rcs) { const tot = s.rcs.reduce((a, x) => a + x[1], 0), lab = s.name.replace(/, module \d/, ''); got = s.rcs.flatMap(([rc, k]) => take(q => q.rc === rc, Math.max(1, Math.round(k * want / tot)), lab));
-      if (got.length < want) got.push(...take(q => inMatch(q, s.match), want - got.length, lab)); got = shuffle(got).slice(0, want); }
+    if (s.rcs && c.questions.some((q, i) => q.p && !used.has(i) && inMatch(q, s.match))) got = takeBalanced(s, want);
+    else if (s.rcs) { const tot = s.rcs.reduce((a, x) => a + x[1], 0), lab = s.name.replace(/, module \d/, ''); got = s.rcs.flatMap(([rc, k]) => take(q => q.rc === rc && inMatch(q, s.match), Math.max(1, Math.round(k * want / tot)), lab));
+      if (got.length < want) got.push(...take(q => inMatch(q, s.match), want - got.length, lab)); got = shuffle(got).slice(0, want); if (s.order) got = rcOrder(got, s.order, c); }
     else if (s.cats) { const tot = s.cats.reduce((a, x) => a + x[1], 0); got = s.cats.flatMap(([label, k, names]) => take(q => inCat(q, names), Math.max(1, Math.round(k * want / tot)), label)); got = keepSets(shuffle(got).slice(0, want), c); }
     else got = take(q => inMatch(q, s.match), want, s.name.replace(/, module \d/, ''));
     if (got.length < want) return null;
@@ -153,6 +193,8 @@ function buildExam(c, half){
   }
   return {list:list.map(x => ({...x, order:choiceOrder(c.questions[x.qi])})), secs, wr};
 }
+/* SAT Reading and Writing: questions appear grouped by content domain in College Board's order (s.order). */
+const rcOrder = (got, order, c) => got.map((x, n) => [x, n]).sort((a, b) => (order.indexOf(c.questions[a[0].qi].rc) - order.indexOf(c.questions[b[0].qi].rc)) || a[1] - b[1]).map(a => a[0]);
 const examAvailable = c => !!(EXAMS[c.id] && (c.full || !FULL[c.id]) && buildExam(c, false));
 
 function startExam(c, half){
@@ -173,12 +215,17 @@ function adaptModule(){
   let right = 0; for (let n = prev.from; n < prev.to; n++) if (P.answers[n] === c.questions[P.list[n].qi].answer) right++;
   const hard = right / (prev.to - prev.from) >= ADAPT_CUT, sec = E.sections.find(z => z.name === s.name), want = s.to - s.from;
   const used = new Set(P.list.filter((_, n) => n < s.from || n >= s.to).map(it => it.qi));
-  const pool = lv => shuffle(c.questions.map((q, i) => i).filter(i => !used.has(i) && inMatch(c.questions[i], sec.match) && (c.questions[i].d || 2) === lv));
+  const pool = (lv, rc) => shuffle(c.questions.map((q, i) => i).filter(i => !used.has(i) && inMatch(c.questions[i], sec.match) && (!rc || c.questions[i].rc === rc) && (c.questions[i].d || 2) === lv));
   const mix = hard ? [[3, .6], [2, .4]] : [[1, .5], [2, .5]], got = [];
-  mix.forEach(([lv, f]) => pool(lv).slice(0, Math.round(want * f)).forEach(i => { if (got.length < want) { got.push(i); used.add(i); } }));
-  for (const lv of hard ? [2, 3, 1] : [2, 1, 3]) for (const i of pool(lv)) if (got.length < want) { got.push(i); used.add(i); }
+  /* Fill each official content domain in proportion (sec.rcs), harder or easier mix as routed, then top up. */
+  const part = (rc, k) => { const g = []; mix.forEach(([lv, f]) => pool(lv, rc).slice(0, Math.round(k * f)).forEach(i => { if (g.length < k) { g.push(i); used.add(i); } }));
+    for (const lv of hard ? [2, 3, 1] : [2, 1, 3]) for (const i of pool(lv, rc)) if (g.length < k) { g.push(i); used.add(i); } got.push(...g); };
+  if (sec.rcs) { const tot = sec.rcs.reduce((a, x) => a + x[1], 0); sec.rcs.forEach(([rc, k]) => part(rc, Math.round(k * want / tot))); }
+  if (got.length < want) part(null, want - got.length);
   if (got.length < want) return;
-  shuffle(got).forEach((i, k) => { const n = s.from + k; P.list[n] = {c:c.id, qi:i, cat:P.list[n].cat, order:choiceOrder(c.questions[i])}; P.answers[n] = null; });
+  let ord = shuffle(got.slice(0, want));
+  if (sec.order) ord = ord.slice().sort((a, b) => (sec.order.indexOf(c.questions[a].rc) - sec.order.indexOf(c.questions[b].rc)));
+  ord.forEach((i, k) => { const n = s.from + k; P.list[n] = {c:c.id, qi:i, cat:P.list[n].cat, order:choiceOrder(c.questions[i])}; P.answers[n] = null; });
   P.flags = P.flags.filter(n => n < s.from || n >= s.to);
   x.route = x.route || {}; x.route[s.name.replace(/, module 2/, '')] = {hard, right, of:prev.to - prev.from};
 }
@@ -223,7 +270,7 @@ V.exam = () => {
     <div class="row" style="justify-content:space-between;margin-top:10px"><span class="muted small">Question ${P.i - s.from + 1} of ${s.to - s.from}</span><span class="muted small">${left} unanswered in this section</span></div>
     ${meter(pct(P.i - s.from, s.to - s.from))}
     ${psg(c, q)}<h1 class="qtext" tabindex="-1">${esc(q.q)}</h1>
-    <div class="opts" role="radiogroup" aria-label="Answer choices">${it.order.map((k, n) => `<button class="opt ${pick === k ? 'sel' : ''}" role="radio" aria-checked="${pick === k}" data-act="examPick" data-k="${k}"><span class="k">${'ABCDE'[n]}</span><span>${esc(q.choices[k])}</span></button>`).join('')}</div>
+    ${q.spr ? sprBox('exam', (P.typed || {})[P.i], false) + (pick !== null ? '<p class="small" role="status">Answer saved. You can change it until you finish this section.</p>' : '') : `<div class="opts" role="radiogroup" aria-label="Answer choices">${it.order.map((k, n) => `<button class="opt ${pick === k ? 'sel' : ''}" role="radio" aria-checked="${pick === k}" data-act="examPick" data-k="${k}"><span class="k">${'ABCDE'[n]}</span><span>${esc(q.choices[k])}</span></button>`).join('')}</div>`}
     <div class="row" style="margin-top:14px"><button class="btn quiet" data-act="examMove" data-d="-1" ${P.i === s.from ? 'disabled' : ''}>Previous</button>
       <button class="btn quiet" data-act="examFlag" aria-pressed="${P.flags.includes(P.i)}">${P.flags.includes(P.i) ? '⚑ Flagged' : 'Flag for review'}</button>
       ${P.i + 1 < s.to ? `<button class="btn" data-act="examMove" data-d="1">Next</button>` : ''}
@@ -244,7 +291,7 @@ V.examResult = () => {
     <p class="tiny muted">Practice estimate only. Real exams convert raw points to a scaled score that differs by test form and state. This is not an official score.</p>
     <div class="row">${P.missed.length ? `<button class="btn" data-act="retrySet">Practice the ${P.missed.length} you missed</button>` : ''}<a class="btn quiet" href="#course-${c.slug}">See my readiness</a></div></div>
     ${r.wr ? writtenResultView(c, r) : ''}
-    ${P.missed.length ? `<section class="sec qbox"><h2>Review every miss</h2><p class="muted small">For each one, write down why you missed it: you didn't know the content, misread the question, picked a good answer that wasn't the first step, or missed a legal trigger.</p>${P.missed.map(m => { const q = c.questions[m.qi], a = P.answers[m.n]; return `<details><summary>${esc(q.q)}</summary><p style="margin-top:10px"><b>Your answer:</b> ${a === null ? 'No answer' : esc(q.choices[a])}</p><p><b>Correct answer:</b> ${esc(q.choices[q.answer])}</p><p>${esc(q.explanation)}</p>${solveHTML(q)}</details>`; }).join('')}</section>` : ''}`;
+    ${P.missed.length ? `<section class="sec qbox"><h2>Review every miss</h2><p class="muted small">For each one, write down why you missed it: you didn't know the content, misread the question, picked a good answer that wasn't the first step, or missed a legal trigger.</p>${P.missed.map(m => { const q = c.questions[m.qi], a = P.answers[m.n]; return `<details><summary>${esc(q.q)}</summary><p style="margin-top:10px"><b>Your answer:</b> ${esc(sprShown(q, a, (P.typed || {})[m.n]))}</p><p><b>Correct answer:</b> ${esc(q.choices[q.answer])}</p><p>${esc(q.explanation)}</p>${solveHTML(q)}</details>`; }).join('')}</section>` : ''}`;
 };
 
 /* Readiness: the learner's most recent answer to each bank question, weighted to the real test's categories. */
@@ -440,7 +487,7 @@ function writtenView(c){
   if (!c.full || !(c.written || []).length) return '';
   S.wrDraft = S.wrDraft || {}; S.wrSelf = S.wrSelf || {};
   return `<section class="sec band" id="written"><h2>Written-response practice</h2>
-    <p class="muted">The real test includes written responses. Practice each one here without a clock or with your own timer: write first, score yourself with the guide, then read the model. Drafts save on this device.</p>
+    <p class="muted">${esc(c.writtenIntro || 'The real test includes written responses.')} Practice each one here without a clock or with your own timer: write first, score yourself with the guide, then read the model. Drafts save on this device.</p>
     ${c.written.map((T, i) => { const key = c.id + ':' + i, d = S.wrDraft[key] || '', sc = S.wrSelf[key]; return `<details class="band" style="box-shadow:none;margin:10px 0"><summary><b>${esc(T.title)}</b> <span class="muted small">· about ${T.minutes} minutes${sc !== undefined ? ` · my score ${sc} of ${T.points}` : ''}</span></summary>
       ${paras(T.prompt)}
       <label for="wd-${i}">Your response</label><textarea id="wd-${i}" rows="12" data-wrd="${esc(key)}">${esc(d)}</textarea>
