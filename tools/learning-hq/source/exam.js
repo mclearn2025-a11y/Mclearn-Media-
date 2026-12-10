@@ -11,7 +11,8 @@ const EXAMS = {
       ['Instruction of Gifted Students', 33, ['Instruction']],
       ['Identification and Assessment', 22, ['Identification and Assessment']],
       ['Professionalism', 17, ['Professionalism']]]}]},
-  praxis5412:{name:'Praxis Educational Leadership: Administration and Supervision (5412)', scale:'Scaled score from 100 to 200', pass:'Each state sets its own passing score. 146 is a commonly reported requirement. Check the ETS score requirements page for your state.',
+  /* 5412: count, time and category counts checked against the official ETS Study Companion PDF on 2026-12-10. */
+  praxis5412:{name:'Praxis Educational Leadership: Administration and Supervision (5412)', scale:'Scaled score from 100 to 200', pass:'Each state sets its own passing score. Check the ETS score requirements page for your state.',
     sections:[{name:'Educational Leadership', count:120, minutes:165, cats:[
       ['Strategic Leadership', 20, ['Strategic leadership']],
       ['Instructional Leadership', 27, ['Instructional leadership']],

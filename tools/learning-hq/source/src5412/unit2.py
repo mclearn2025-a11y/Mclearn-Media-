@@ -19,7 +19,9 @@ Depth is part of alignment. A standard that requires students to construct and d
 
 Equity is also part of alignment. When different sections of the same course receive different content and different cognitive demand, the school has created a tracking system without deciding to. Reviewing task quality by section, and by the demographic composition of sections, makes that visible.
 
-Finally, alignment is not scripting. The goal is a shared destination and shared essentials, with professional judgment about how to get there. Leaders who confuse alignment with identical daily lessons lose teachers without gaining coherence.""",
+Finally, alignment is not scripting. The goal is a shared destination and shared essentials, with professional judgment about how to get there. Leaders who confuse alignment with identical daily lessons lose teachers without gaining coherence.
+
+Alignment runs in two directions. Horizontal alignment means teachers of the same grade or course teach the same essential standards to the same depth. Vertical alignment means each grade builds on the one before, so a leader works with teams across grades and with feeder schools (the elementary and middle schools that send students on) to keep the curriculum consistent and coherent. Curriculum, instruction, assessments, program evaluation and professional development should all link back to the same content standards in the school improvement plan.""",
 "example": """A principal collects one week of assignments from all five sections of Algebra I.
 
 Two sections are working on systems of equations with multi-step application problems. Two are completing procedural practice on the same topic. One is still on linear equations, three weeks behind.
@@ -56,7 +58,9 @@ Feedback is where most observation fails. Principles that hold up in practice: d
 
 The Situation-Behavior-Impact structure helps: describe when and where, describe what was observed, and describe the effect. In this morning's lesson, after you asked the question about causes, you waited about one second before calling on a student, and three students had their hands up. Compare that with it would be good to use more wait time.
 
-Several traps are common. The compliment sandwich, which teaches teachers to wait for the middle. The feedback list, which gives ten items and produces zero changes. Feedback on preference rather than impact, such as room arrangement, when learning evidence is available. And the leader who gives feedback on instruction without being able to teach the move themselves, which is why instructional leaders need to stay close to practice.""",
+Several traps are common. The compliment sandwich, which teaches teachers to wait for the middle. The feedback list, which gives ten items and produces zero changes. Feedback on preference rather than impact, such as room arrangement, when learning evidence is available. And the leader who gives feedback on instruction without being able to teach the move themselves, which is why instructional leaders need to stay close to practice.
+
+Feedback that changes practice is frequent, specific and tied to data. Common structures include classroom walkthroughs, peer coaching (colleagues observe each other and talk about practice without evaluation), co-teaching and collaborative analysis of student work and disaggregated scores. Leaders also model their own learning through self-reflection and peer collaboration, and they protect a healthy work-life balance for themselves and their staff, because exhausted teachers cannot improve.""",
 "example": """A principal visits a science class for twelve minutes and records: 9:14, teacher asks why the pressure increased; 9:14, one second pause, calls on first raised hand; 9:18, same pattern, four hands up, first one called; 9:22, two students at the back have not spoken or written anything.
 
 In the conversation she begins by asking what the teacher noticed about participation. The teacher names the same two students.

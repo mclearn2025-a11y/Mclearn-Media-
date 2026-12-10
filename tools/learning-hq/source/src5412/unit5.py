@@ -120,7 +120,9 @@ Artificial intelligence tools are now part of this landscape and raise specific 
 
 Emergency operations are covered in the climate unit. Routine operational systems deserve explicit design: arrival and dismissal, substitute coverage, visitor management, field trip approval, facility use, purchasing and reimbursement, and communication protocols. Each should be written, assigned to a person, and reviewed annually. A leader who personally handles operational exceptions daily has a system problem rather than a workload problem.
 
-Finally, systems thinking. Schools are interdependent; a change in one system produces effects in others. A new intervention block affects staffing, which affects the budget, which affects professional learning capacity. Before implementing a change, a leader should ask what else it touches, who must know, what might break and how it will be monitored.""",
+Finally, systems thinking. Schools are interdependent; a change in one system produces effects in others. A new intervention block affects staffing, which affects the budget, which affects professional learning capacity. Before implementing a change, a leader should ask what else it touches, who must know, what might break and how it will be monitored.
+
+Facilities work includes setting short-term and long-range priorities, following district policy for community use of school buildings, and keeping the building ready for required inspections, such as fire and safety inspections and emergency drills. Leaders plan for acquiring, maintaining and appropriately using equipment and technology, and they keep data and communication systems that deliver accurate, accountable information.""",
 "example": """A principal is handling fifteen to twenty operational exceptions a day: coverage gaps, field trip questions, purchase approvals, visitor issues.
 
 She maps each recurring exception to the system that should have handled it and finds four systems with no written process and no assigned owner.

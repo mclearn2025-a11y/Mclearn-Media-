@@ -54,7 +54,9 @@ Practical management. Designate a single internal coordinator, because partnersh
 
 Asset-based community development is a useful corrective to the deficit framing that often accompanies partnership talk. Communities, including low-income communities, hold cultural knowledge, networks, organizations, skills and institutions. A school that approaches its community as a source of need to be served misses those, and families notice the stance. Mapping community assets alongside needs changes both what partnerships are sought and how the school is regarded.
 
-Equity in partnership: unequal access to partnership resources across schools in a district is common, since schools in affluent areas attract more. District leaders should know the distribution; school leaders should know what their students are not getting.""",
+Equity in partnership: unequal access to partnership resources across schools in a district is common, since schools in affluent areas attract more. District leaders should know the distribution; school leaders should know what their students are not getting.
+
+Leaders identify the competing perspectives of staff, students, parents and community members before deciding, engage the community proactively by attending events and advocating for the school, and include diverse community representatives in school planning. Partnerships with businesses, faith-based, civic and service organizations should be mutually beneficial, documented and open on an equal basis to all groups as the law requires, and can include sharing resources such as buildings, fields, parks and health clinics.""",
 "example": """A high school's chronic absenteeism data shows a cluster of students missing school for unmanaged health conditions and medical appointments.
 
 The principal does not accept the three unrelated partnership offers on her desk. She approaches a federally qualified health center about a school-based clinic, with a specific proposal: space, two days a week, a defined referral process, consent forms, and a target population of the 94 students identified.

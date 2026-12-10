@@ -1,39 +1,34 @@
-# Official outline crosswalk for Praxis Educational Leadership: Administration and Supervision (5412).
-# Topic labels paraphrase the ETS Study Companion as quoted in search results; they are not ETS text.
+# Official outline crosswalk for Praxis Educational Leadership: Administration and Supervision (5412). Rows and topics
+# follow the official ETS Study Companion's content topics, compared line by line on 2026-12-10. Topic labels are
+# McLearn's paraphrases of the ETS subsections, not ETS text.
 G = "PSEL 2015 (the standards the 5412 is built on)"
 CROSSWALK = {
- "source": "ETS Praxis 5412 Study Companion (six content categories aligned to the 2015 Professional Standards for Educational Leaders)",
- "note": "Strategic Leadership (about 20 questions, 17%) and Community Engagement Leadership (about 16, 13%) and their topics were confirmed from the ETS Study Companion as quoted in search results; the other four shares match published summaries. Topic wording is McLearn's paraphrase.",
+ "source": "ETS Praxis Educational Leadership: Administration and Supervision (5412) Study Companion, Test at a Glance and Content Topics (aligned to the 2015 Professional Standards for Educational Leaders)",
+ "note": "Format (120 selected-response questions in 2 hours 45 minutes), the six categories, their approximate counts and shares, and the subsections and topics were checked against the official ETS Study Companion on 2026-12-10. Law items written as a separate topic are counted under the ETS category each one tests. Topic wording is McLearn's paraphrase.",
  "rows": [
-  {"cat": "I. Strategic Leadership", "weight": "about 20 questions, 17%", "status": "confirmed in ETS excerpt", "bank": ["Strategic leadership"], "topics": [
-    ["Mission, vision, goals and core values", ["mission", "vision", "core values"]],
-    ["Shared commitment to carry out the vision and goals", ["shared", "stakeholder", "buy-in", "distributed leadership"]],
-    ["Continuous improvement: data, planning, monitoring and change", ["continuous improvement", "improvement plan", "data", "change"]]]},
-  {"cat": "II. Instructional Leadership", "weight": "about 27 questions, 23%", "status": "summaries agree", "bank": ["Instructional leadership"], "topics": [
-    ["Curriculum, instruction and assessment aligned to standards", ["curriculum", "alignment", "guaranteed and viable"]],
-    ["Observation, feedback and teacher evaluation", ["observation", "feedback", "evaluation"]],
-    ["Professional learning, coaching and collaborative teams", ["professional learning", "coaching", "plc", "professional learning communit"]],
-    ["Using assessment data and tiered interventions (MTSS)", ["mtss", "intervention", "assessment"]]]},
-  {"cat": "III. Climate and Cultural Leadership", "weight": "about 22 questions, 18%", "status": "summaries agree", "bank": ["Climate and cultural leadership"], "topics": [
-    ["A safe, caring, supportive school culture", ["culture", "climate", "caring"]],
-    ["Equity, inclusion and culturally responsive practice", ["equity", "inclusi", "culturally responsive"]],
-    ["Student behavior systems, discipline and well-being", ["behavior", "discipline", "well-being", "pbis"]],
-    ["Safety, crisis and emergency planning", ["safety", "crisis", "emergency"]]]},
-  {"cat": "IV. Ethical Leadership", "weight": "about 19 questions, 16%", "status": "summaries agree", "bank": ["Ethical leadership"], "topics": [
-    ["Professional ethics and standards of conduct", ["ethic", "code of", "conduct"]],
-    ["Fairness, students' rights and the law (due process, equal access)", ["due process", "rights", "tinker", "goss", "equal"]],
-    ["Confidentiality and student records (FERPA)", ["ferpa", "confidential", "privacy"]],
-    ["Ethical use of data and transparent decisions", ["ethical use", "transparen", "integrity"]]]},
-  {"cat": "V. Organizational Leadership", "weight": "about 16 questions, 13%", "status": "summaries agree", "bank": ["Organizational leadership"], "topics": [
-    ["Budgets and allocating resources to priorities", ["budget", "resource"]],
-    ["Hiring, staffing, supervision and human capital", ["hiring", "staffing", "recruit", "retention"]],
-    ["Schedules, operations, facilities and technology", ["schedul", "facilit", "operation", "technology"]],
-    ["Policy, governance, compliance and contracts", ["policy", "board", "collective bargaining", "compliance"]]]},
-  {"cat": "VI. Community Engagement Leadership", "weight": "about 16 questions, 13%", "status": "confirmed in ETS excerpt", "bank": ["Community engagement"], "topics": [
-    ["Working with families and other community members", ["famil", "community members"]],
-    ["Understanding community interests and needs", ["community needs", "needs assessment", "cultural context", "survey"]],
-    ["Making use of community resources and partnerships", ["partnership", "community resources", "community partner"]],
-    ["Two-way communication with the public and the media", ["media", "communicat"]]]},
+  {"cat": "I. Strategic Leadership", "weight": "about 20 questions, 17%", "status": "checked against ETS Study Companion", "bank": ["Strategic leadership"], "topics": [
+    ["A. Mission, vision, goals and core values: data-based, SMART, aligned with district and policy", ["mission", "vision", "smart", "core values"]],
+    ["B. Shared commitments: engaging diverse stakeholders, consensus, delegation, communicating the vision", ["stakeholder", "consensus", "delegat"]],
+    ["C. Continuous improvement: needs analysis, data-driven decisions, managing change, strategic planning", ["needs assessment", "improvement plan", "uncertainty", "strategic plan"]]]},
+  {"cat": "II. Instructional Leadership", "weight": "about 27 questions, 23%", "status": "checked against ETS Study Companion", "bank": ["Instructional leadership"], "topics": [
+    ["A. Professional development and building capacity: job-embedded learning, feedback (walkthroughs, peer coaching, co-teaching), PLCs, teacher leadership, work-life balance", ["walkthrough", "peer coaching", "professional learning communit", "teacher leader", "work-life"]],
+    ["B. Rigorous curriculum and instruction: standards, horizontal and vertical alignment with feeder schools, differentiation, research-based practice", ["vertical", "horizontal", "feeder", "differentiat"]],
+    ["C. Assessment and accountability: disaggregated data, formative and summative assessment, valid classroom assessments, reporting progress", ["disaggregat", "formative", "summative", "valid"]]]},
+  {"cat": "III. Climate and Cultural Leadership", "weight": "about 22 questions, 18%", "status": "checked against ETS Study Companion", "bank": ["Climate and cultural leadership"], "topics": [
+    ["A. Community of care and support for teachers: trust, safe risk-taking, collaboration, accountability for climate", ["trust", "collaborat", "climate"]],
+    ["B. Equity and cultural responsiveness: culturally relevant practice, equitable access, fair discipline and investigations, confronting bias, cultural competence", ["culturally responsive", "opportunity gap", "bias", "cultural competence", "investigat"]],
+    ["C. Community of care and support for students: safe, healthy environment, academic and social supports, relationships, engagement", ["well-being", "safe", "engagement", "extracurricular"]]]},
+  {"cat": "IV. Ethical Leadership", "weight": "about 19 questions, 16%", "status": "checked against ETS Study Companion", "bank": ["Ethical leadership"], "topics": [
+    ["A. Ethical and legal behavior: integrity, fairness, rights and confidentiality, responsibility for each student, transparent decisions", ["ethic", "confidential", "ferpa", "transparen", "due process"]],
+    ["B. Ethical values and beliefs: self-reflection, ethical policy decisions, equitable hiring, moral direction, accountability, inclusion, addressing unethical behavior", ["self-reflection", "hiring", "moral", "inclusi"]]]},
+  {"cat": "V. Organizational Leadership", "weight": "about 16 questions, 13%", "status": "checked against ETS Study Companion", "bank": ["Organizational leadership"], "topics": [
+    ["A. Managing operational systems: facilities and community use, safety inspections, technology, operations, data and communication systems", ["facilit", "inspection", "technology", "operation"]],
+    ["B. Fiscal and human resources: allocating funds within regulations, recruiting and retaining staff, induction and mentoring, personnel assignments", ["budget", "allocat", "recruit", "induction", "retention"]],
+    ["C. Welfare and safety of students and staff: safety and security plans, health and counseling services, emergency personnel, communicating about safety", ["safety plan", "emergency", "counseling", "health services"]]]},
+  {"cat": "VI. Community Engagement Leadership", "weight": "about 16 questions, 13%", "status": "checked against ETS Study Companion", "bank": ["Community engagement"], "topics": [
+    ["A. Collaborating with families and community: removing barriers, families in decisions, two-way communication, celebrating success, the media", ["barriers to learning", "two-way", "media", "famil"]],
+    ["B. Community interests and needs: competing perspectives, proactive engagement and advocacy, diverse representatives, cultural sensitivity", ["competing perspectives", "advocat", "cultural context"]],
+    ["C. Maximizing community resources: agencies, mutually beneficial partnerships, sharing facilities, using community resources", ["partnership", "community resources", "community partner"]]]},
   {"group": G, "cat": "PSEL 1 Mission, Vision and Core Values", "weight": "", "status": "", "bank": [], "topics": [["Mission and vision", ["mission", "vision"]]]},
   {"group": G, "cat": "PSEL 2 Ethics and Professional Norms", "weight": "", "status": "", "bank": [], "topics": [["Ethics", ["ethic"]]]},
   {"group": G, "cat": "PSEL 3 Equity and Cultural Responsiveness", "weight": "", "status": "", "bank": [], "topics": [["Equity", ["equity", "culturally responsive"]]]},

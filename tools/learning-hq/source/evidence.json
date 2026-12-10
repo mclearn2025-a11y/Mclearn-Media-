@@ -27,9 +27,13 @@
    "reviews": []
   },
   "praxis5412": {
-   "aligned": "2026-12-09",
-   "checked": "Categories and topics checked against public summaries of the Study Companion; the official PDF has not yet been compared line by line.",
-   "specCompared": null,
+   "aligned": "2026-12-10",
+   "checked": "Test format (120 selected-response questions, 2 hours 45 minutes), the six categories with approximate counts and shares, and every subsection and topic in the content outline were compared line by line with the official ETS Study Companion for 5412 on 2026-12-10; lessons and items were added for thin topics, and an unconfirmed commonly reported passing score was removed.",
+   "specCompared": {
+    "date": "2026-12-10",
+    "document": "ETS, The Praxis Study Companion: Educational Leadership: Administration and Supervision (5412), PDF downloaded from praxis.ets.org on 2026-12-10",
+    "by": "McLearn Media course team (AI-assisted comparison)"
+   },
    "reviews": []
   },
   "praxis5362": {

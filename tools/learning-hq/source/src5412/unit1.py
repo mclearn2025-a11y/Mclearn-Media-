@@ -101,7 +101,9 @@ Participation. Plans written by an administrator alone are implemented by that a
 
 Alignment. The plan should connect to the vision, to the district's strategic plan, to the budget and to the schedule. A priority with no money and no time in the schedule is not a priority.
 
-Equity. Goals stated only as school averages allow a school to meet its target while the students furthest behind stand still. Setting subgroup-specific targets, or stating the goal in terms of closing a specific gap, prevents that.""",
+Equity. Goals stated only as school averages allow a school to meet its target while the students furthest behind stand still. Setting subgroup-specific targets, or stating the goal in terms of closing a specific gap, prevents that.
+
+Goals in an improvement plan should be SMART: specific, measurable, attainable, results-driven (often written as relevant) and time-bound. "Improve reading" is not a SMART goal; "Raise the share of third graders meeting the spring reading benchmark from 58 to 68 percent by May" is. Before writing or revising the mission, vision and goals, analyze several sources of data (achievement, attendance, discipline, climate surveys, staff and family input), align school goals with district goals and with local, state and federal policy, and check that expectations are rigorous and connected to the vision.""",
 "example": """A high school's plan has one goal for the year: raise the ninth-grade on-track rate, meaning students earning enough credits with no more than one F, from 71 to 85 percent by June.
 
 The adult actions are specified. Every ninth-grade teacher team meets weekly with a common roster list. A counselor runs a five-week check on every student with two or more Ds. Attendance calls happen the same day, not weekly. The master schedule puts all ninth-grade teachers on a common planning period, which cost two elective sections.
@@ -146,7 +148,9 @@ Expect and plan for resistance, and distinguish its kinds. Resistance from workl
 
 Build in monitoring of implementation, not just outcomes. If results are disappointing, the first question is whether the practice was actually implemented. Schools routinely abandon practices that were never used as designed.
 
-Anchor the change. An initiative is institutionalized when it appears in the schedule, the budget, the hiring criteria, the induction of new staff and the evaluation system. Until then it depends on the current principal, which means it will end when they leave.""",
+Anchor the change. An initiative is institutionalized when it appears in the schedule, the budget, the hiring criteria, the induction of new staff and the evaluation system. Until then it depends on the current principal, which means it will end when they leave.
+
+Change creates uncertainty and risk. A leader manages it by explaining why the change is needed, involving the people affected, supporting individuals through the process (training, time, coaching), naming barriers early and planning how to remove them, and reporting progress and results openly. Building consensus does not mean everyone agrees on every detail; it means the group has heard each view and can support the decision. Delegating responsibility means giving a person or team real authority and resources for a clear task, with agreed checkpoints, not handing off work without support.""",
 "example": """A middle school adopts common formative assessments in mathematics.
 
 The principal starts with four volunteer teachers in one grade, gives them a shared planning period and a half day to build the first assessments, and asks for nothing from anyone else for a semester.
