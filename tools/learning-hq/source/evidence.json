@@ -87,27 +87,43 @@
    "reviews": []
   },
   "for890": {
-   "aligned": "2026-12-09",
-   "checked": "Subarea weights and the open-response scoring scale confirmed from the Pearson framework and study guide; objectives 0006 to 0009 are paraphrased from summaries.",
-   "specCompared": null,
+   "aligned": "2026-12-10",
+   "checked": "Question counts by subarea and objective (45/33/22 of 100), the two open responses, the 4-hour session and the 4-point open-response rubric were compared with Pearson's official Foundations of Reading (890) practice test on 2026-12-10. Items were added for objectives 0006 to 0009; 240 is described as Pearson's benchmark, and states set passing scores.",
+   "specCompared": {
+    "date": "2026-12-10",
+    "document": "Pearson, Foundations of Reading (890) Practice Test, NT890_FOR_PT.pdf (docs.nesinc.com, downloaded 2026-12-10)",
+    "by": "McLearn Media course team (AI-assisted comparison)"
+   },
    "reviews": []
   },
   "workkeys": {
-   "aligned": "2026-12-09",
-   "checked": "Test lengths and certificate levels confirmed from ACT's published pages; skill levels are McLearn's own tagging from ACT's skill descriptions.",
-   "specCompared": null,
+   "aligned": "2026-12-10",
+   "checked": "Test lengths, delivery, level ranges and level descriptions for Applied Math, Graphic Literacy, Workplace Documents, Applied Technology, Business Writing and Workplace Observation, and the NCRC levels were compared with ACT's own WorkKeys pages and online practice scoring key on 2026-12-10. Business Writing, level ranges and answer-choice counts were corrected; skill levels are McLearn's own tagging from ACT's descriptions.",
+   "specCompared": {
+    "date": "2026-12-10",
+    "document": "ACT WorkKeys assessment pages on act.org (Applied Math, Graphic Literacy, Workplace Documents, Applied Technology, Business Writing, Workplace Observation, NCRC) and the WorkKeys Online Practice Test Scoring Key, read 2026-12-10",
+    "by": "McLearn Media course team (AI-assisted comparison)"
+   },
    "reviews": []
   },
   "act": {
-   "aligned": "2026-12-09",
-   "checked": "Section lengths and reporting-category ranges confirmed from ACT's Enhanced ACT FAQ and design framework.",
-   "specCompared": null,
+   "aligned": "2026-12-10",
+   "checked": "Section lengths, scored and field-test item counts, timing, every reporting category and its official range, Science passage formats and Writing scoring were compared with ACT's Preparing for the ACT 2026-2027 guide on 2026-12-10. The practice exam now draws each section in official category proportions; thin Math topics got new items and lesson text.",
+   "specCompared": {
+    "date": "2026-12-10",
+    "document": "ACT, Preparing for the ACT Test 2026-2027 (PDF from act.org, downloaded 2026-12-10)",
+    "by": "McLearn Media course team (AI-assisted comparison)"
+   },
    "reviews": []
   },
   "sat": {
-   "aligned": "2026-12-09",
-   "checked": "Section format and content domains confirmed from College Board materials; Math domain shares are approximate; difficulty levels are McLearn estimates.",
-   "specCompared": null,
+   "aligned": "2026-12-10",
+   "checked": "Module lengths and timing, the four Reading and Writing and four Math content domains with their shares and question ranges, question order and student-produced responses were compared with College Board's Assessment Framework for the Digital SAT Suite (version 4) on 2026-12-10. Domain mixes, typed Math answers and new items for thin domains were added; difficulty levels remain McLearn estimates.",
+   "specCompared": {
+    "date": "2026-12-10",
+    "document": "College Board, Assessment Framework for the Digital SAT Suite, version 4 (PDF from satsuite.collegeboard.org, downloaded 2026-12-10)",
+    "by": "McLearn Media course team (AI-assisted comparison)"
+   },
    "reviews": []
   }
  }
