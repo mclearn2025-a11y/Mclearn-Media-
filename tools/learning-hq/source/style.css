@@ -473,6 +473,25 @@ tr.me td{background:var(--brand-soft)}
 .btn[data-qb=prev]::before{content:"←" / "";margin-right:6px}.qbar .btn[data-qb=next]::after{content:"→" / "";margin-left:6px}
 @media (max-width:640px){.qbar .btn{flex:1 1 calc(50% - 8px);justify-content:center}.qnav .qgrid{grid-template-columns:repeat(auto-fill,minmax(48px,1fr))}.qgrid button{min-height:48px}}
 @media print{.qnav,.qbar{display:none}}
+/* ===== Take a break (rest.js) ===== */
+.brk-top{width:auto;padding:0 12px;gap:6px;display:inline-flex;align-items:center;text-decoration:none;color:var(--ink);font-weight:600;font-size:.875rem}
+.brk-top[aria-current]{background:var(--sage-soft);border-color:var(--sage)}
+@media (max-width:520px){.brk-top{width:44px;padding:0;justify-content:center}.brk-top span{display:none}}
+.brk-lead{font-size:1.0625rem;max-width:62ch}
+.brk-stage{display:flex;flex-direction:column;align-items:center;gap:14px;padding:18px 0 8px}
+.brk-orb{width:150px;height:150px;border-radius:50%;background:radial-gradient(circle at 40% 35%,var(--sage-soft),var(--sage));display:grid;place-items:center;transform:scale(.62);transition:transform 4s ease-in-out;box-shadow:0 0 0 10px var(--sage-soft)}
+.brk-orb.in,.brk-orb.hold.big{transform:scale(1)}
+.brk-orb.out{transform:scale(.62)}
+.brk-orb.still{transform:none!important;transition:none}
+.brk-orb span{font:600 2rem/1 var(--serif);color:var(--ink)}
+.brk-word{font:600 1.375rem/1.3 var(--serif);margin:0;min-height:1.5em;text-align:center}
+.brk-ctl{justify-content:center}
+.brk-tips{padding-left:1.2em;display:grid;gap:8px;max-width:70ch}
+.brk-faith{border-left:4px solid var(--brand)}
+.brk-care{border-left:4px solid var(--sage)}
+.brk-offer{display:flex;gap:12px;align-items:center;flex-wrap:wrap;background:var(--sage-soft);border:1px solid var(--sage);border-radius:12px;padding:12px 14px;margin:10px 0}
+.brk-offer svg{width:22px;height:22px;flex:none}
+.brk-offer p{margin:0;flex:1 1 240px}
 /* ===== ACCESSIBILITY (WCAG 2.2 AA) — quality.js. Keep this block last so it wins. ===== */
 :root{--field:#8f8072}
 :root[data-theme=dark]{--field:#857668}

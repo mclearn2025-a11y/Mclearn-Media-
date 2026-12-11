@@ -857,7 +857,7 @@ document.addEventListener('keydown', e => {
 
 /* ===================== Boot ===================== */
 /* Five learner areas, then a separate instructor workspace (collapsed unless you are in it). */
-const NAVG = [['Home', ['home','coach','counselor']], ['Learn', ['explore','academic','original','finance','moneytools','aidfinder','pathway','mississippi','homeschool','professor','packs']],
+const NAVG = [['Home', ['home','coach','counselor','break']], ['Learn', ['explore','academic','original','finance','moneytools','aidfinder','pathway','mississippi','homeschool','professor','packs']],
   ['Practice', ['practice','review','roadmap','tutor','insights','testday']], ['My progress', ['learning','record','portfolio','achievements','rewards','groups']],
   ['My account', ['account','preferences','help','request','privacy','terms']]];
 const NAVX = ['Instructor workspace', ['instructor','studio','classkit','school']];
