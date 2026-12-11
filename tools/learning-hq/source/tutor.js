@@ -34,8 +34,8 @@ async function askDevice(sys, prompt){
     monitor(m){ m.addEventListener('downloadprogress', e => { const s = $('#tstat'); if (s) s.textContent = `Downloading the on-device AI: ${Math.round(e.loaded * 100)}%`; }); }});
   const s = await LM.clone(); try { return await s.prompt(sys + '\n\n' + prompt); } finally { s.destroy && s.destroy(); }
 }
-async function askCloud(c, ctx, msgs){
-  const r = await fetch(API + 'tutor', {method:'POST', headers:{'content-type':'application/json', ...(typeof CL !== 'undefined' && CL.token ? {authorization:'Bearer ' + CL.token} : {})}, body:JSON.stringify({course:c ? c.title : '', context:ctx, messages:msgs})});
+async function askCloud(c, ctx, msgs, o){
+  const r = await fetch(API + 'tutor', {method:'POST', headers:{'content-type':'application/json', ...(typeof CL !== 'undefined' && CL.token ? {authorization:'Bearer ' + CL.token} : {})}, body:JSON.stringify({course:c ? c.title : '', context:ctx, messages:msgs, ...(o || {})})});
   const j = await r.json().catch(() => ({})); if (!r.ok) throw new Error(j.error || 'The cloud tutor is unavailable.'); return j.answer;
 }
 function passages(c, q, n){ return c ? profSearch(c, q, n || 5) : []; }

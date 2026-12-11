@@ -335,7 +335,7 @@ function enIcs(){
 /* ---------- The tutor follows the chosen teaching style ---------- */
 const enStyleNote = () => { const s = TSTYLES.find(x => x.id === S.tutorStyle); return s ? '\n\nTEACHING STYLE (chosen by the learner): ' + s.prompt : ''; };
 if (typeof askDevice === 'function') { const _ad = askDevice; askDevice = function(sys, prompt){ return _ad.call(this, sys + enStyleNote(), prompt); }; }
-if (typeof askCloud === 'function') { const _ac = askCloud; askCloud = function(c, ctx, msgs){ return _ac.call(this, c, (ctx || '') + enStyleNote(), msgs); }; }
+if (typeof askCloud === 'function') { const _ac = askCloud; askCloud = function(c, ctx, msgs, o){ return _ac.call(this, c, (ctx || '') + enStyleNote(), msgs, o); }; }
 
 /* ---------- Home and menu ---------- */
 /* Brand-new learners see "Start here" as the main step on Home; a learner part-way through sees "Continue";

@@ -42,6 +42,7 @@ jobs:
           npm install --no-save --prefix /tmp/wr wrangler@4 >/dev/null 2>&1
           WRANGLER=/tmp/wr/node_modules/wrangler node tools/learning-hq/tests/api-audit.mjs
           WRANGLER=/tmp/wr/node_modules/wrangler node tools/learning-hq/tests/api-groups.mjs
+          WRANGLER=/tmp/wr/node_modules/wrangler node tools/learning-hq/tests/api-askteacher.mjs
       - name: Build checks (page matches sources, offline files, course counts)
         run: python3 -I tools/learning-hq/tests/check_build.py
       - name: Deploy guard (internal folders never reach the public site)
