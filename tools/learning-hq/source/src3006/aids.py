@@ -8,6 +8,7 @@ AIDS = [
    ["Single brackets", "10% to $12,400; 12% to $50,400; 22% to $105,700; then 24, 32, 35, 37%"],
    ["Path to tax", "Income - adjustments = AGI; AGI - deductions = taxable income; brackets; minus credits"],
    ["Marginal vs effective", "Rate on the next dollar vs total tax / income"],
+   ["2027 figures (returns filed in 2028)", "Standard deduction $16,600 single, $33,200 joint, $24,925 head of household; single 10% to $12,800, 12% to $52,025, 22% to $109,125"],
    ["Mississippi income tax", "0% on first $10,000 of taxable income; 4% above (2026)"],
    ["Mississippi sales tax", "7% general; 5% groceries (since July 1, 2025)"],
   ]},

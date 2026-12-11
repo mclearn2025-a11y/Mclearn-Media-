@@ -49,3 +49,13 @@ ADD = {
 'Tax scams and identity theft': 'Talk about scams with family. Older relatives and young people filing their first returns are frequent targets. Share the warning signs in this lesson each January, agree that no one will pay any "IRS" demand without first checking with someone they trust, and help each other request IP PINs. A short family conversation can stop a scam before money is lost.',
 
 }
+
+# 2027 figures added 2026-12-11 after the person asked for all tax information to be current as of that date.
+# Source: Rev. Proc. 2026-35 (tax year 2027 inflation adjustments, November 2026) as reported by tax news services.
+def _more(title, text):
+    ADD[title] = (ADD.get(title, '') + '\n\n' + text).strip()
+_more('How federal income tax is figured', "Looking ahead to 2027. In November 2026 the IRS published the inflation-adjusted figures for tax year 2027 (returns filed in 2028) in Revenue Procedure 2026-35. The standard deduction rises to $16,600 for single filers, $33,200 for married couples filing jointly and $24,925 for heads of household. For single filers, the 10 percent bracket runs to $12,800, 12 percent to $52,025, 22 percent to $109,125, 24 percent to $208,325, 32 percent to $264,550 and 35 percent to $661,375, with 37 percent above that. For joint filers, 10 percent runs to $25,600, 12 percent to $104,050 and 22 percent to $218,250. This course's examples use 2026 figures, because those apply to the returns people file in early 2027.")
+_more('Reading a pay stub', "Looking ahead to 2027. The Social Security wage base rises to $192,300 in 2027, so the 6.2 percent Social Security tax applies to wages up to that amount. The Medicare rates do not change.")
+_more('Self-employment tax', "Looking ahead to 2027. The Social Security wage base rises to $192,300 for 2027, so the 12.4 percent Social Security part of self-employment tax applies to combined wages and net self-employment earnings up to that amount.")
+_more('Family credits: Child Tax Credit and child care', "Looking ahead to 2027. For tax year 2027, the Child Tax Credit rises to $2,300 per qualifying child, and up to $1,800 of it can be refunded as the Additional Child Tax Credit. The $200,000 and $400,000 phase-out thresholds stay the same, because the law does not adjust them for inflation.")
+_more('The Earned Income Tax Credit', "Looking ahead to 2027. For tax year 2027, the maximum EITC is $685 with no qualifying children, $4,573 with one, $7,552 with two and $8,496 with three or more, and the investment income limit rises to $12,600.")

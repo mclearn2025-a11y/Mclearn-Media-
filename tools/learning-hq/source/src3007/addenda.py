@@ -78,3 +78,11 @@ ADD = {
 'Capstone: your business financial plan': (
     "Present your plan. Practice explaining your plan in five minutes, using your key numbers. Being able to explain it clearly is a sign you understand it, and it prepares you for conversations with advisors, partners and lenders. Keep a copy of your plan and compare it with actual results after six and twelve months; the differences are your best lessons."),
 }
+
+# Figures added 2026-12-11: Mississippi LLC fee (Miss. Code 79-29-1203), 2026 Section 179 limits, 2027 plan limits
+# (IRS Notice 2026-66, November 2026).
+def _more(title, text):
+    ADD[title] = (ADD.get(title, '') + '\n\n' + text).strip()
+_more('Choosing a business structure', "What forming an LLC costs in Mississippi. Under state law (Mississippi Code section 79-29-1203), the Secretary of State's fee to file an LLC's certificate of formation is $50, and filing is done online through the Secretary of State's business services site, which may add a small online processing fee. Check the site for the current amount before you file, and remember that registered agent services, attorneys and other optional help cost extra.")
+_more('Deductions and records', "Section 179 limits for 2026. For tax years beginning in 2026, a business can generally expense up to $2,560,000 of qualifying equipment under Section 179. The limit shrinks dollar for dollar once qualifying purchases for the year pass $4,090,000. The deduction also cannot be more than the business's taxable income from active business, so a business with a loss may need to carry part of it forward. Most small businesses never come close to these limits.")
+_more('Retirement plans for business owners', "Looking ahead to 2027. In November 2026 the IRS announced the 2027 limits: the SEP and total solo 401(k) limit rises to $75,000, the 401(k) employee deferral to $25,500 (catch-up $8,500 at 50 or older, $11,750 at ages 60 to 63), and the SIMPLE IRA employee deferral to $17,500.")

@@ -45,3 +45,10 @@ ADD = {
 'How investments are taxed': "Keeping records. Save each year's Forms 1099 and your brokerage's year-end summary with your tax return, and keep records of any investment purchases your brokerage did not track (such as shares bought long ago or inherited). Good records make tax time simpler and help prove your cost basis.",
 
 }
+
+# 2027 limits added 2026-12-11 (IRS Notice 2026-66, IR-2026-136, November 12, 2026; HSA from Rev. Proc. 2026-24).
+def _more(title, text):
+    ADD[title] = (ADD.get(title, '') + '\n\n' + text).strip()
+_more('Workplace retirement plans and the employer match', "Looking ahead to 2027. In November 2026 the IRS announced the 2027 limits: employees may contribute up to $25,500 to a 401(k), 403(b), most 457 plans and the TSP. The catch-up for ages 50 and older rises to $8,500, and the higher catch-up for ages 60 to 63 rises to $11,750. The total limit on employee and employer contributions rises to $75,000.")
+_more('IRAs: traditional and Roth', "Looking ahead to 2027. The IRA contribution limit stays at $7,500 for 2027, and the extra catch-up for ages 50 and older stays at $1,100.")
+_more('Accounts for young people and families', "Looking ahead to 2027. HSA limits rise to $4,500 for self-only coverage and $9,000 for family coverage in 2027, and the extra $1,000 for ages 55 and older does not change.")

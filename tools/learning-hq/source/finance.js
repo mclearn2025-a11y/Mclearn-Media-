@@ -31,11 +31,31 @@ const FIN_LINKS = [
   ['StudentAid.gov: federal student aid', 'https://studentaid.gov/', 'The FAFSA, grants, loans, work-study and repayment, from the U.S. Department of Education.']
 ];
 
+/* Key tax figures by tax year, checked 2026-12-11 against the IRS releases named in the note below. */
+const FIN_TAX = [
+  ['Standard deduction: single / joint / head of household', '$16,100 / $32,200 / $24,150', '$16,600 / $33,200 / $24,925'],
+  ['Single filer brackets: 10% / 12% / 22% end at', '$12,400 / $50,400 / $105,700', '$12,800 / $52,025 / $109,125'],
+  ['Top 37% rate starts above (single / joint)', '$640,600 / $768,700', '$661,375 / $793,650'],
+  ['Child Tax Credit per child (refundable part)', '$2,200 ($1,700)', '$2,300 ($1,800)'],
+  ['Earned Income Tax Credit maximum: 0 / 1 / 2 / 3+ children', '$664 / $4,427 / $7,316 / $8,231', '$685 / $4,573 / $7,552 / $8,496'],
+  ['401(k) employee limit (catch-up 50+ / ages 60-63)', '$24,500 ($8,000 / $11,250)', '$25,500 ($8,500 / $11,750)'],
+  ['IRA limit (catch-up 50+)', '$7,500 ($1,100)', '$7,500 ($1,100)'],
+  ['SIMPLE IRA employee limit', '$17,000', '$17,500'],
+  ['SEP and total defined contribution limit', '$72,000', '$75,000'],
+  ['HSA limit: self-only / family', '$4,400 / $8,750', '$4,500 / $9,000'],
+  ['Social Security wage base', '$184,500', '$192,300'],
+  ['Section 179 expensing limit (phase-out starts)', '$2,560,000 ($4,090,000)', 'Not yet published'],
+  ['Mississippi income tax on taxable income over $10,000', '4%', '3.75% (scheduled)'],
+  ['Mississippi sales tax: general / groceries', '7% / 5%', '7% / 5%']
+];
+const FIN_TAX_NOTE = 'Tax year 2026 is the return most people file by April 15, 2027. Tax year 2027 figures come from IRS Revenue Procedure 2026-35 and Notice 2026-66 (November 2026) and apply to returns filed in 2028. Checked ' + 'December 11, 2026' + '. Always confirm on IRS.gov or dor.ms.gov before you act.';
+
 /* ---------- Division page: courses plus tools, finder and notice ---------- */
 V.finance = () => divisionView('finance').replace(/<div class="grid"/, `<p class="note"><b>Education, not financial advice.</b> ${esc(FIN_NOTICE.replace(/^Education, not financial advice\. /, ''))}</p>
   <section class="sec band"><h2>Free money tools</h2><p class="muted">Five calculators that run on your device. Your numbers stay on this device, are never sent anywhere and are not part of your account sync.</p>
   <div class="row"><a class="btn" href="#moneytools">Open the money tools</a><a class="btn quiet" href="#aidfinder">Grant and scholarship finder</a></div></section>
   <h2 class="sec">Courses</h2><div class="grid"`) + (courses.some(c => c.division === 'finance') ? '' : '<p class="muted">The first Financial Literacy courses are being written now. The tools and the finder guide are ready to use.</p>')
+  + `<section class="sec band"><h2>Key tax figures</h2><table class="mt"><caption>Education only. ${esc(FIN_TAX_NOTE)}</caption><thead><tr><th>Item</th><th>Tax year 2026</th><th>Tax year 2027</th></tr></thead><tbody>${FIN_TAX.map(r => `<tr>${r.map(x => `<td>${esc(x)}</td>`).join('')}</tr>`).join('')}</tbody></table></section>`
   + `<section class="sec band"><h2>Official sources we use</h2><ul class="list">${FIN_LINKS.map(([t, u, d]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener"><b>${esc(t)}</b></a><br><span class="small muted">${esc(d)}</span></li>`).join('')}</ul></section>`;
 
 /* Every Financial Literacy course page carries the same notice under its header. */

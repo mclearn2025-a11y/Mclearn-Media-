@@ -88,9 +88,9 @@ const COURSE_VERSIONS = {
   money_basics:2,
   credit_debt:1,
   college_pay:1,
-  investing_basics:1,
-  taxes101:1,
-  small_biz_money:1
+  investing_basics:2,
+  taxes101:2,
+  small_biz_money:2
 };
 const FULL = Object.fromEntries(Object.keys(COURSE_VERSIONS).filter(id => CATALOG[id]).map(id => [id, {file:CATALOG[id].file, version:COURSE_VERSIONS[id], lessons:CATALOG[id].lessons, questions:CATALOG[id].questions}]));
 const loading = {};

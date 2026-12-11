@@ -67,6 +67,9 @@ const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); if (!c) process
   ok(/Money for Small Business/.test(sb) && /not financial/i.test(sb) && /Business Financial Plan/i.test(sb), 'Small Business course page with notice and capstone');
   await go('lesson-small-biz-money-14'); await p.waitForTimeout(1500); const sl = await p.textContent('#main');
   ok(/Business credit and loans explained/.test(sl) && /December 11, 2026/.test(sl) && /does not recommend, match or connect/.test(sl), 'Small Business lesson opens with its dated notice');
+  await go('finance'); await p.waitForTimeout(800); const ft = await p.textContent('#main');
+  ok(/Key tax figures/.test(ft) && /\$16,600/.test(ft) && /\$192,300/.test(ft) && /Tax year 2027/.test(ft), 'Division page shows dated 2026 and 2027 tax figures');
+  await go('lesson-taxes101-1'); await p.waitForTimeout(1200); ok(/Looking ahead to 2027/.test(await p.textContent('#main')), 'Taxes 101 lesson shows 2027 figures');
   ok(!errs.length, 'no page errors ' + errs.join(' | '));
   await b.close();
 })();
