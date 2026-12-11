@@ -1341,5 +1341,22 @@ People trust leaders whose actions match their stated standards.`,
         objective:"Break down cost of attendance, distinguish sticker price from net price, and compare costs across community colleges, public and private universities and career training."
       }
     ]
+  },
+
+  {
+    id:"investing_basics",
+    division:"finance",
+    category:"Personal finance",
+    title:"Investing Basics: Grow Your Money for the Long Term",
+    description:"Compound growth, risk and return, stocks, bonds, Treasuries and funds, diversification and fees, 401(k)s, IRAs, HSAs and accounts for kids with 2026 limits, investment taxes, choosing help and avoiding fraud, ending with your own investment plan. Education only, no investment picks.",
+    level:"Beginner",
+    duration:12,
+    lessons:[
+      {
+        title:"Why invest: compound growth and inflation",
+        content:"Time in the market beats timing the market.",
+        objective:"Explain how compound growth builds wealth over time, how inflation erodes cash, and estimate growth with the Rule of 72."
+      }
+    ]
   }
 ];

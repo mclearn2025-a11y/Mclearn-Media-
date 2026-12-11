@@ -55,6 +55,10 @@ const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); if (!c) process
   ok(/Paying for College/.test(cpp) && /not financial advice/i.test(cpp) && /College Funding Plan/i.test(cpp), 'Paying for College course page with notice and capstone');
   await go('lesson-college-pay-13'); await p.waitForTimeout(1500); const pl = await p.textContent('#main');
   ok(/Parent PLUS, graduate loans and the 2026 changes/.test(pl) && /December 11, 2026/.test(pl), 'Paying for College lesson opens with its dated notice');
+  await go('course-investing-basics'); await p.waitForTimeout(1500); const ib = await p.textContent('#main');
+  ok(/Investing Basics/.test(ib) && /not financial advice/i.test(ib) && /Investment Plan/i.test(ib), 'Investing Basics course page with notice and capstone');
+  await go('lesson-investing-basics-9'); await p.waitForTimeout(1500); const il = await p.textContent('#main');
+  ok(/Fees and costs/.test(il) && /December 11, 2026/.test(il), 'Investing Basics lesson opens with its dated notice');
   ok(!errs.length, 'no page errors ' + errs.join(' | '));
   await b.close();
 })();

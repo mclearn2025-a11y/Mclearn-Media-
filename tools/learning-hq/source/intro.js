@@ -17,6 +17,13 @@
       learn/media.json on GitHub. Learners then hear your recording, with the device voice still offered as a backup.
       For a Spanish recording use the "Spanish intro recording" box. */
 const INTROS = {
+  investing_basics:{en:`Welcome to Investing Basics: Grow Your Money for the Long Term, a McLearn Media Financial Literacy course.
+It is for teens and adults who want to understand how investing works, from your first dollar to a retirement plan, without hype or sales pitches.
+Six units cover getting ready to invest, how stocks, bonds and funds work, building a diversified portfolio and keeping fees low, retirement accounts with 2026 limits, brokerage accounts, investment taxes and choosing help, and how to protect yourself from fraud and speculation.
+Every lesson has a worked example with real numbers, a quick check and a task that builds your own investment plan. Money math questions show step-by-step solutions, and the compound interest tool lets you try your own numbers, which never leave your device.
+Use estimates if you like, and never type account numbers, passwords or your Social Security number into the app.
+This course is education, not financial advice. It never recommends a specific investment, fund, company, app or provider, and investing always involves risk. Finishing it is a McLearn learning record, not academic credit. Let's begin.`},
+
   college_pay:{en:`Welcome to Paying for College: Aid, Scholarships and Smart Borrowing, a McLearn Media Financial Literacy course.
 It is for high school students, families and adults heading back to school who want to pay for college or career training without taking on more debt than they can handle.
 Six units cover the real cost of college, the FAFSA, federal grants, Mississippi state aid and scholarships, federal and private student loans after the July 2026 changes, repayment plans and forgiveness, and how to budget, avoid scams and finish on time.

@@ -36,6 +36,7 @@ function mUnitLessons(c, u){ let n = 0; for (let k = 0; k < u; k++) n += c.units
 /* Original courses: each bank category belongs to one unit (12 questions per unit topic). Exam courses: bank questions
    whose wording uses one of the unit's own key terms. Either way, the check also uses the unit's quick-check questions. */
 const UNIT_CATS = {
+  investing_basics:[['Getting Ready to Invest'], ['What You Can Invest In'], ['Building a Portfolio'], ['Retirement and Tax-Advantaged Accounts'], ['Investing in Practice'], ['Protecting Yourself and Your Plan']],
   college_pay:[['Planning for College Costs'], ['The FAFSA'], ['Grants and Scholarships'], ['Student Loans'], ['Repaying Student Loans'], ['Making College Work']],
   credit_debt:[['How Credit Works'], ['Building Credit From Scratch'], ['Credit Cards'], ['Loans and Borrowing'], ['Managing and Paying Off Debt'], ['Collections, Court and Recovery']],
   financial_literacy:[['Money Foundations and Budgeting'], ['Banking, Saving and Financial Services'], ['Credit and Borrowing'], ['Taxes, Paychecks and Benefits'], ['Investing and Retirement'], ['Protecting Your Money and Your Plan']],
