@@ -9579,7 +9579,7 @@ V.studyhelp = () => {
     .filter(([k]) => V[k]);
   return `<header class="pagehead"><h1 tabindex="-1">${esc(tx('Study help', 'Ayuda para estudiar'))}</h1><p class="muted lead">${esc(tx('Every helper in one place. Pick the one that fits what you need right now.', 'Todas las ayudas en un solo lugar. Elige la que necesitas ahora.'))}</p></header>
   <div class="helpgrid">${items.map(([k, t, d]) => `<a class="tile helpi" href="#${k}"><span class="stat-ico" aria-hidden="true">${ico(I[k] ? k : 'studyhelp')}</span><b>${esc((NAV.find(n => n[0] === k) || [k, t])[1])}</b><span class="muted small">${esc(d)}</span></a>`).join('')}</div>
-  <section class="sec" aria-labelledby="madeby"><h2 id="madeby" style="margin-top:28px">${esc(tx('Made by McLearn', 'Hecho por McLearn'))}</h2><p class="muted">${esc(tx('Free apps and music from McLearn Media that open in your browser.', 'Aplicaciones y música gratuitas de McLearn Media que se abren en el navegador.'))}</p>
+  <section class="sec" aria-labelledby="madeby"><h2 id="madeby" style="margin-top:28px">${esc(tx('Made by McLearn', 'Hecho por McLearn'))}</h2><p class="muted">${esc(tx('Free apps, music and books from McLearn Media that open in your browser.', 'Aplicaciones, música y libros de McLearn Media que se abren en el navegador.'))}</p>
   <div class="helpgrid">${MCLEARN_APPS.map(a => `<a class="tile helpi" href="${esc(a.url)}" target="_blank" rel="noopener"><b>${esc(tx(a.name, a.es_name || a.name))}</b><span class="muted small">${esc(tx(a.en, a.es))}</span><span class="sr"> ${esc(tx('(opens in a new tab)', '(se abre en una pestaña nueva)'))}</span></a>`).join('')}</div></section>`;
 };
 /* Made by McLearn: the person's own apps. Edit this list to add, rename or relink an app. */
@@ -9590,6 +9590,9 @@ const MCLEARN_APPS = [
   {name:'Music by MP', es_name:'Música de MP', url:'https://mclearn-songs.mclearn2025.workers.dev/',
    en:'Songs by MP and Michael McLaurin from McLearn Media: southern soul, gospel blues and trap-soul out of Brandon, Mississippi. Play 45-second snippets and find each song on streaming.',
    es:'Canciones de MP y Michael McLaurin de McLearn Media: soul sureño, gospel blues y trap-soul desde Brandon, Mississippi. Escucha fragmentos de 45 segundos y encuentra cada canción en streaming.'},
+  {name:'Books by Michael Shun McLaurin', es_name:'Libros de Michael Shun McLaurin', url:'https://mclearn-songs.mclearn2025.workers.dev/books/',
+   en:'Novels and books from McLearn Media Publishing, including the ones used as examples in the Writing and Publishing course.',
+   es:'Novelas y libros de McLearn Media Publishing, incluidos los que sirven de ejemplo en el curso de Escritura y Publicación.'},
   {name:'Faith, Your Way', url:'https://faith-your-way.netlify.app/', en:'Faith-based meditation by McLearn Media.', es:'Meditación basada en la fe de McLearn Media.'},
   {name:'McLearn Business Formation Portal', es_name:'Portal de formación de empresas de McLearn', url:'https://mclearn-formation-portal.mclearn2025.workers.dev/',
    en:'Starting a Mississippi LLC? Answer plain-language questions and McLearn Media prepares your LLC and EIN filing worksheets. Not legal or tax advice; you file at sos.ms.gov and IRS.gov.',
