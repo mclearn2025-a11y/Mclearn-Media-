@@ -88,8 +88,11 @@ const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/pla
   ok('focus moves to the new question so screen readers announce it', !!f && f.tag === 'H1', f);
   f = await tabTo(/^Previous/i, 40);
   ok('Tab reaches Previous', !!f, f);
-  f = await tabTo(/^Submit exam/i, 40);
-  ok('Tab reaches Finish exam', !!f, f);
+  f = await tabTo(/^Review and submit|^Review this section/i, 40);
+  ok('Tab reaches Review and submit', !!f, f);
+  if (f) { await p.keyboard.press('Enter'); await p.waitForTimeout(500); }
+  f = await tabTo(/^Submit exam|^Finish this section/i, 80);
+  ok('Tab reaches Submit exam on the review screen', !!f, f);
 
   // 5. Account: create-account form fields, age choice, and the recovery link
   await p.goto(U + '#account'); await p.waitForTimeout(1000);

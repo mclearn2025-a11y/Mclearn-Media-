@@ -24,6 +24,7 @@ const { chromium } = require('/opt/node-tools/node_modules/playwright-core');
   for (let s = 0; s < 4; s++) {
     const n = await p.evaluate(k => { const s = JSON.parse(localStorage.getItem(k)); const L = s.examLive; const x = L.exam.secs[L.exam.sec]; return x.to - x.from; }, K);
     for (let i = 0; i < n; i++) { await p.click('[data-act=examPick] >> nth=0'); if (i + 1 < n) await p.click('[data-act=examMove][data-d="1"]'); }
+    if (await p.$('[data-act=examReview]')) { await p.click('[data-act=examReview]'); await p.waitForTimeout(200); }
     await p.click('[data-act=examEnd]'); await p.waitForTimeout(250); const m = await p.$('.modal [data-y]'); if (m) { await m.click(); await p.waitForTimeout(300); }
   }
   await p.waitForTimeout(500);

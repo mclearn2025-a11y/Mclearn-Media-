@@ -33,7 +33,7 @@ const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/pla
   // answer 4 of every 5 correctly by script, then submit the remaining sections
   await p.evaluate(async k => { const s = JSON.parse(localStorage.getItem(k)); const d = await (await fetch('courses/workkeys.json')).json(); s.examLive.answers = s.examLive.list.map((x, i) => i % 7 === 6 ? null : d.questions[x.qi].answer); localStorage.setItem(k, JSON.stringify(s)); }, K);
   await p.reload(); await p.waitForTimeout(1500);
-  for (let i = 0; i < 4; i++) { const btn = await p.$('[data-act=examEnd]'); if (!btn) break; await btn.click(); await p.waitForTimeout(250); const y = await p.$('.modal [data-y]'); if (y) await y.click(); await p.waitForTimeout(600); }
+  for (let i = 0; i < 4; i++) { const rv = await p.$('[data-act=examReview]'); if (rv) { await rv.click(); await p.waitForTimeout(250); } const btn = await p.$('[data-act=examEnd]'); if (!btn) break; await btn.click(); await p.waitForTimeout(250); const y = await p.$('.modal [data-y]'); if (y) await y.click(); await p.waitForTimeout(600); }
   console.log('result h1:', await p.$eval('h1', e => e.textContent), '| score', await p.$eval('.score', e => e.textContent));
   console.log('level rows:', await p.$$eval('table.stack', t => { const x = t.find(tb => /Estimate/.test(tb.textContent)); return x ? [...x.querySelectorAll('tbody tr')].map(r => r.textContent.replace(/\s+/g, ' ').trim()) : []; }));
   console.log('certificate:', await p.$$eval('p.small b', b => b.map(x => x.textContent).filter(t => /Certificate/.test(t)).join(' | ')));

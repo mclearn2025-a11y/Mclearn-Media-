@@ -242,7 +242,7 @@ function adaptModule(){
   x.route = x.route || {}; x.route[s.name.replace(/, module 2/, '')] = {hard, right, of:prev.to - prev.from};
 }
 function endSection(auto){
-  const x = P.exam; x.used += Math.min(x.secs[x.sec].minutes * 60, Math.round((Date.now() - x.secStart) / 1000)); if (auto) x.timeUp = true;
+  const x = P.exam; P.review = false; x.used += Math.min(x.secs[x.sec].minutes * 60, Math.round((Date.now() - x.secStart) / 1000)); if (auto) x.timeUp = true;
   if (x.sec + 1 < x.secs.length) { x.sec++; adaptModule(); x.secStart = Date.now(); P.i = x.secs[x.sec].from; S.examLive = P; save(); if (auto) toast('Time is up for that section. The next section has started.'); render(); return; }
   finishExam(auto);
 }
@@ -274,6 +274,7 @@ setInterval(() => {
 
 V.exam = () => {
   if (P.exam.secs[P.exam.sec].wr) return writtenExamView();
+  if (P.review) return examReviewView();
   const c = bySlug(P.key), E = EXAMS[c.id], x = P.exam, s = x.secs[x.sec], it = P.list[P.i], q = c.questions[it.qi], pick = P.answers[P.i];
   const inSec = [...Array(s.to - s.from)].map((_, k) => s.from + k), left = inSec.filter(n => P.answers[n] === null).length, last = x.sec + 1 === x.secs.length;
   return `<div class="band qbox exam"><div class="row" style="justify-content:space-between;align-items:center">
@@ -283,14 +284,32 @@ V.exam = () => {
     ${meter(pct(P.i - s.from, s.to - s.from))}
     ${psg(c, q)}<h1 class="qtext" tabindex="-1">${esc(q.q)}</h1>
     ${q.spr ? sprBox('exam', (P.typed || {})[P.i], false) + (pick !== null ? '<p class="small" role="status">Answer saved. You can change it until you finish this section.</p>' : '') : `<div class="opts" role="radiogroup" aria-label="Answer choices">${it.order.map((k, n) => `<button class="opt ${pick === k ? 'sel' : ''}" role="radio" aria-checked="${pick === k}" data-act="examPick" data-k="${k}"><span class="k">${'ABCDE'[n]}</span><span>${esc(q.choices[k])}</span></button>`).join('')}</div>`}
-    <div class="row" style="margin-top:14px"><button class="btn quiet" data-act="examMove" data-d="-1" ${P.i === s.from ? 'disabled' : ''}>Previous</button>
-      <button class="btn quiet" data-act="examFlag" aria-pressed="${P.flags.includes(P.i)}">${P.flags.includes(P.i) ? '⚑ Flagged' : 'Flag for review'}</button>
-      ${P.i + 1 < s.to ? `<button class="btn" data-act="examMove" data-d="1">Next</button>` : ''}
-      <button class="btn ${P.i + 1 < s.to ? 'ghost' : ''}" data-act="examEnd">${last ? 'Submit exam' : 'Finish this section'}</button></div>
-    <details style="margin-top:16px"><summary>Review screen: all questions in this section</summary><div class="qgrid">${inSec.map(n => `<button class="${P.answers[n] !== null ? 'done' : ''} ${P.flags.includes(n) ? 'flag' : ''} ${n === P.i ? 'cur' : ''}" data-act="examGo" data-i="${n}" aria-label="Question ${n - s.from + 1}${P.answers[n] !== null ? ', answered' : ''}${P.flags.includes(n) ? ', flagged' : ''}">${n - s.from + 1}</button>`).join('')}</div>
-      <p class="tiny muted">Filled boxes are answered. ⚑ marks flagged questions.</p></details>
+    <div class="qbar noprint" role="group" aria-label="${tx('Move between questions', 'Moverse entre preguntas')}"><button class="btn quiet" data-act="examMove" data-d="-1" data-qb="prev" ${P.i === s.from ? 'disabled' : ''}>${tx('Previous', 'Anterior')}</button>
+      <button class="btn ghost qflag" data-act="examFlag" aria-pressed="${P.flags.includes(P.i)}">${P.flags.includes(P.i) ? '⚑ ' + tx('Marked for review', 'Marcada para revisar') : tx('Mark for review', 'Marcar para revisar')}</button>
+      ${P.i + 1 < s.to ? `<button class="btn" data-act="examMove" data-d="1" data-qb="next">${tx('Next', 'Siguiente')}</button>` : ''}
+      <button class="btn ${P.i + 1 < s.to ? 'ghost' : ''}" data-act="examReview" ${P.i + 1 < s.to ? '' : 'data-qb="next"'}>${last ? tx('Review and submit', 'Revisar y entregar') : tx('Review this section', 'Revisar esta sección')}</button></div>
+    ${examMap(s)}
     <p class="tiny muted" style="margin-top:12px">Like the real test: no feedback until you submit, and the clock keeps running if you leave this page. Unanswered questions count as wrong, and there is no penalty for guessing. This is independent practice, not an official ${esc(c.publisher || '')} test or score.</p></div>`;
 };
+/* The section's question navigator: any question in the current section or module, never an earlier one. */
+const examMap = s => qbMapHTML({n:s.to - s.from, cur:P.review ? -1 : P.i - s.from, act:'examGo', f:'', st:k => P.answers[s.from + k] !== null ? 'done' : '', flag:k => P.flags.includes(s.from + k), reach:() => true, legend:['done', 'open', 'flag']}).replace(/data-i="(\d+)"/g, (m, k) => `data-i="${s.from + +k}"`);
+/* Review screen before a section ends, like the real tests: what is answered, unanswered and marked. */
+function examReviewView(){
+  const c = bySlug(P.key), E = EXAMS[c.id], x = P.exam, s = x.secs[x.sec], last = x.sec + 1 === x.secs.length, idx = [...Array(s.to - s.from)].map((_, k) => s.from + k);
+  const open = idx.filter(n => P.answers[n] === null), fl = idx.filter(n => P.flags.includes(n)), ans = idx.length - open.length;
+  const jump = (list, lab) => list.length ? `<p class="small" style="margin:8px 0 4px"><b>${lab}:</b></p><div class="row qjump">${list.map(n => `<button class="btn sm quiet" data-act="examGo" data-i="${n}">${tx('Question', 'Pregunta')} ${n - s.from + 1}</button>`).join('')}</div>` : '';
+  const first = open[0] !== undefined ? open[0] : fl[0] !== undefined ? fl[0] : P.i;
+  return `<div class="band qbox exam"><div class="row" style="justify-content:space-between;align-items:center">
+    <div><span class="tag warn">${tx('Review screen', 'Pantalla de revisión')}</span><div class="muted small" style="margin-top:6px">${esc(E.name)}${x.secs.length > 1 ? ' · ' + tx('Section', 'Sección') + ' ' + (x.sec + 1) + ' ' + tx('of', 'de') + ' ' + x.secs.length + ': ' + esc(s.name) : ''}</div></div>
+    <div class="timer" aria-live="off"><span class="sr">${tx('Time left in this section', 'Tiempo restante en esta sección')}</span><b id="timer">${clock(secLeft())}</b></div></div>
+    <h1 tabindex="-1" style="margin-top:12px">${last ? tx('Review your answers before you submit', 'Revisa tus respuestas antes de entregar') : tx('Review this section before you move on', 'Revisa esta sección antes de seguir')}</h1>
+    <p class="muted">${tx('The clock is still running. Select any number to go back to that question and check or change your answer.', 'El reloj sigue corriendo. Elige cualquier número para volver a esa pregunta y revisar o cambiar tu respuesta.')}${last ? '' : ' ' + tx('Once you finish this section, you cannot come back to it, just as on the real test.', 'Cuando termines esta sección no podrás volver a ella, igual que en el examen real.')}</p>
+    ${qbCounts([[ans, tx('Answered', 'Respondidas'), 'done'], [open.length, tx('Not answered', 'Sin responder'), 'open'], [fl.length, tx('Marked for review', 'Marcadas'), 'flag']])}
+    ${open.length ? `<p class="small" role="status">${tx('Unanswered questions count as wrong, and there is no penalty for guessing, so answer every question.', 'Las preguntas sin responder cuentan como incorrectas y no hay penalización por adivinar, así que responde todas.')}</p>` : ''}
+    <div class="row" style="margin-top:12px">${open.length ? `<button class="btn quiet" data-act="examGo" data-i="${open[0]}">${tx('Go to the first unanswered question', 'Ir a la primera pregunta sin responder')} (${open[0] - s.from + 1})</button>` : ''}<button class="btn quiet" data-act="examGo" data-i="${first}">${tx('Return to the questions', 'Volver a las preguntas')}</button><button class="btn" data-act="examEnd">${last ? tx('Submit exam', 'Entregar examen') : tx('Finish this section', 'Terminar esta sección')}</button></div>
+    ${jump(fl, tx('Marked for review', 'Marcadas para revisar'))}
+    ${examMap(s)}</div>`;
+}
 V.examResult = () => {
   const c = bySlug(P.key), r = P.result, p = pct(r.score, r.total), E = EXAMS[c.id], band = p >= TARGET ? 'good' : p >= CLOSE ? 'mid' : 'low';
   return `<p class="small"><a href="#course-${c.slug}">${esc(c.title)}</a></p><div class="band qbox"><h1 tabindex="-1">Practice exam submitted</h1><p class="muted">${esc(E.name)} · ${r.half ? 'half-length' : 'full-length'} · ${r.total} questions</p>

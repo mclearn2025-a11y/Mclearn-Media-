@@ -19,7 +19,7 @@ const { chromium } = require('/tmp/pw/node_modules/playwright-core');
   // answer 5 using keyboard then next
   for (let i=0;i<5;i++){ await p.keyboard.press('b'); await p.waitForTimeout(80); await p.click('[data-act=examMove][data-d="1"]'); await p.waitForTimeout(80); }
   await p.click('[data-act=examFlag]'); await p.waitForTimeout(100);
-  await p.click('.exam details summary'); await p.click('.qgrid button[data-i="2"]'); await p.waitForTimeout(100);
+  await p.click('.qgrid button[data-i="2"]'); await p.waitForTimeout(100);
   console.log('after grid jump:', await p.$eval('.exam .row span.muted.small', e=>e.textContent), 'selected:', await p.$$eval('.opt.sel', x=>x.length));
   await p.screenshot({path:'/home/user/tests/shots/exam-q.png', fullPage:true});
   // reload resumes
@@ -40,7 +40,7 @@ const { chromium } = require('/tmp/pw/node_modules/playwright-core');
   await p.click('[data-act=startExam][data-half]'); await p.click('.modal [data-y]'); await p.waitForTimeout(400);
   console.log('half:', await p.$eval('.exam .row span.muted.small', e=>e.textContent), await p.$eval('#timer', e=>e.textContent));
   await p.keyboard.press('a'); await p.waitForTimeout(80);
-  await p.click('[data-act=examEnd]'); await p.waitForTimeout(150); console.log('confirm:', await p.$eval('.modal p', e=>e.textContent)); await p.click('.modal [data-y]'); await p.waitForTimeout(400);
+  await p.click('[data-act=examReview]'); await p.waitForTimeout(150); await p.click('[data-act=examEnd]'); await p.waitForTimeout(150); console.log('confirm:', await p.$eval('.modal p', e=>e.textContent)); await p.click('.modal [data-y]'); await p.waitForTimeout(400);
   console.log('result:', await p.$eval('h1', e=>e.textContent), await p.$eval('.score', e=>e.textContent), '| cats rows', await p.$$eval('.qbox table tbody tr', r=>r.length), '| misses', await p.$$eval('.sec.qbox details', d=>d.length));
   await p.screenshot({path:'/home/user/tests/shots/exam-result.png', fullPage:false});
   await p.click('[data-act=retrySet]'); await p.waitForTimeout(300); console.log('retry:', await p.$eval('.qbox .muted.small', e=>e.textContent));

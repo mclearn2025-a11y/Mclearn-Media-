@@ -546,12 +546,13 @@ V.practice = key => {
   if (S.examLive && S.examLive.key === key) { P = S.examLive; return V.exam(); }
   if (!P || P.key !== key || P.exam) P = newSession(key);
   const title = key === 'mixed' ? 'Mixed review' : bySlug(key).title, back = key === 'mixed' ? '#practice' : '#course-' + key;
+  if (P.view != null && P.list[P.view] && typeof qbPracticeView === 'function') return qbPracticeView(key, title, back);
   if (P.done) {
     const p = pct(P.score, P.list.length);
     return `<p class="small"><a href="${back}">${key === 'mixed' ? 'Practice lab' : esc(title)}</a></p><div class="band qbox"><h1 tabindex="-1">Practice set complete</h1><p class="muted">${esc(title)}</p>
     <div class="score">${P.score}/${P.list.length}</div><p>${p}% correct. ${p >= 80 ? 'Strong work. Try a new course or a mixed review next.' : p >= 50 ? 'Good progress. Review the missed questions below, then retry them.' : 'Revisit the lessons, then retry the questions you missed.'}</p>
     <p class="tiny muted">Informal practice result. Not an official exam score or a measure of professional qualification.</p>
-    <div class="row">${P.missed.length ? `<button class="btn" data-act="retrySet">Retry ${P.missed.length} missed</button>` : ''}<button class="btn quiet" data-act="restartSet">Start a new set</button><a class="btn ghost" href="${back}">Done</a></div></div>
+    <div class="row">${P.missed.length ? `<button class="btn" data-act="retrySet">Retry ${P.missed.length} missed</button>` : ''}<button class="btn quiet" data-act="restartSet">Start a new set</button><a class="btn ghost" href="${back}">Done</a></div>${typeof qbResults === 'function' ? qbResults('practice', P, x => byId(x.c).questions[x.qi]) : ''}</div>
     ${P.missed.length ? `<section class="sec qbox"><h2>Review what you missed</h2>${P.missed.map(m => { const q = byId(m.c).questions[m.qi]; return `<details><summary>${esc(q.q)}</summary><p style="margin-top:10px"><b>Answer:</b> ${esc(q.choices[q.answer])}</p><p>${esc(q.explanation)}</p>${solveHTML(q)}</details>`; }).join('')}</section>` : ''}`;
   }
   const it = P.list[P.i], c = byId(it.c), q = c.questions[it.qi], ans = P.picked !== null;
@@ -563,7 +564,8 @@ V.practice = key => {
     ${q.spr ? sprBox('practice', ans ? P.typed : '', ans) : `<div class="opts" role="group" aria-label="Answer choices">${it.order.map((k, n) => { const cls = ans ? (k === q.answer ? 'right' : k === P.picked ? 'wrong' : '') : ''; return `<button class="opt ${cls}" data-act="answer" data-k="${k}" ${ans ? 'disabled' : ''}><span class="k">${'ABCDE'[n]}</span><span>${esc(q.choices[k])}</span></button>`; }).join('')}</div>`}
     ${!ans && typeof hintHTML === 'function' ? hintHTML(q, it) : ''}
     ${ans ? `<div class="fb ${P.picked === q.answer ? 'good' : 'bad'}" role="status"><b>${P.picked === q.answer ? 'Correct.' : 'Not quite.'}</b>${it.hint ? ` <span class="muted small">(${it.hint === 1 ? 'with 1 hint' : 'with ' + it.hint + ' hints'})</span>` : ''} ${P.picked === q.answer ? '' : 'The answer is ' + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 12px">${esc(q.explanation)}</p>${solveHTML(q)}
-    <button class="btn" data-act="nextQ" id="nextq">${P.i + 1 === P.list.length ? 'See results' : 'Next question'}</button></div>` : ''}</div>`;
+    <button class="btn" data-act="nextQ" id="nextq" data-qb="next">${P.i + 1 === P.list.length ? 'See results' : 'Next question'}</button></div>` : ''}
+    ${typeof qbBar === 'function' ? qbBar('practice') + qbMap('practice') : ''}</div>`;
 };
 
 /*EXAM*/
@@ -745,15 +747,16 @@ const A = {
     S.progress[c.id] = p; save(); redraw(); },
   practiceMissed(b){ const c = bySlug(b.dataset.c), go = () => { P = newSession(c.slug, missedIn(c).map(qi => ({c:c.id, qi}))); if (location.hash === '#practice-' + c.slug) redraw(); else location.hash = 'practice-' + c.slug; }, w = ensureFull(c); if (w) w.then(go, () => toast('This course could not be loaded. Check your connection and try again.')); else go(); },
   answer(b){ if (!P || P.picked !== null) return; const it = P.list[P.i], q = byId(it.c).questions[it.qi], k = +b.dataset.k, ok = k === q.answer;
-    P.picked = k; S.questionAttempts++; if (ok) { P.score++; S.correctAnswers++; } else P.missed.push({c:it.c, qi:it.qi}); S.qLast[it.c + ':' + it.qi] = ok ? 1 : 0; save(); redraw(); const n = $('#nextq'); if (n) n.focus(); },
-  nextQ(){ P.i++; P.picked = null; P.typed = ''; if (P.i >= P.list.length) { P.done = true; S.practiceHistory.unshift({course:P.key === 'mixed' ? 'mixed' : bySlug(P.key).id, date:new Date().toISOString(), score:P.score, total:P.list.length}); S.practiceHistory = S.practiceHistory.slice(0, 200); if (P.key !== 'mixed') startCourse(bySlug(P.key));
+    P.picked = k; it.pk = k; it.tp = P.typed; S.questionAttempts++; if (ok) { P.score++; S.correctAnswers++; } else P.missed.push({c:it.c, qi:it.qi}); S.qLast[it.c + ':' + it.qi] = ok ? 1 : 0; save(); redraw(); const n = $('#nextq'); if (n) n.focus(); },
+  nextQ(){ P.i++; P.picked = null; P.view = null; P.typed = ''; if (P.i >= P.list.length) { P.done = true; S.practiceHistory.unshift({course:P.key === 'mixed' ? 'mixed' : bySlug(P.key).id, date:new Date().toISOString(), score:P.score, total:P.list.length}); S.practiceHistory = S.practiceHistory.slice(0, 200); if (P.key !== 'mixed') startCourse(bySlug(P.key));
     log(`Practice: ${P.key === 'mixed' ? 'Mixed review' : bySlug(P.key).title}, ${P.score}/${P.list.length}`); }
     save(); render(); },
   startExam(b){ const c = bySlug(b.dataset.k), half = !!b.dataset.half, E = EXAMS[c.id], n = half ? Math.round(examQ(E) / 2) : examQ(E), m = (half ? examMin(E) / 2 : examMin(E)) * (typeof extTime === 'function' ? extTime() : 1);
     ask(`This is timed like the real test${typeof extTime === 'function' && extTime() !== 1 ? ', with your ' + extTime() + '× extra-time setting' : ''}: ${n} questions in ${fmtMin(m)}. The clock keeps running if you leave this page, and answers are shown only after you submit.`, () => { if (!startExam(c, half)) { toast('There are not enough questions for this exam yet.'); return; } const h = '#practice-' + c.slug; if (location.hash === h) render(); else location.hash = h; }, 'Start the clock'); },
   examPick(b){ if (!P || !P.exam || P.done) return; P.answers[P.i] = +b.dataset.k; save(); redraw(); },
-  examMove(b){ const s = P.exam.secs[P.exam.sec]; P.i = Math.min(s.to - 1, Math.max(s.from, P.i + +b.dataset.d)); save(); render(); },
-  examGo(b){ const s = P.exam.secs[P.exam.sec], n = +b.dataset.i; if (n >= s.from && n < s.to) { P.i = n; save(); render(); } },
+  examReview(){ if (!P || !P.exam || P.done) return; P.review = true; save(); render(); },
+  examMove(b){ P.review = false; const s = P.exam.secs[P.exam.sec]; P.i = Math.min(s.to - 1, Math.max(s.from, P.i + +b.dataset.d)); save(); render(); },
+  examGo(b){ const s = P.exam.secs[P.exam.sec], n = +b.dataset.i; if (n >= s.from && n < s.to) { P.i = n; P.review = false; save(); render(); } },
   examFlag(){ P.flags = P.flags.includes(P.i) ? P.flags.filter(x => x !== P.i) : [...P.flags, P.i]; save(); redraw(); },
   examEnd(){ const x = P.exam, s = x.secs[x.sec], last = x.sec + 1 === x.secs.length, left = P.answers.slice(s.from, s.to).filter(a => a === null).length;
     ask(`${left ? left + ' question' + (left === 1 ? ' is' : 's are') + ' still unanswered and will count as wrong. ' : ''}${last ? 'Submit the exam and see your results?' : 'You cannot come back to this section once you move on.'}`, () => endSection(false), last ? 'Submit exam' : 'Finish this section'); },

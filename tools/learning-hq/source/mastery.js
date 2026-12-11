@@ -106,15 +106,16 @@ CV.mastery = c => {
       <p>${p}%. ${ok ? tx(`You reached ${MASTER_PCT}%. You're ready for the next unit.`, `Llegaste a ${MASTER_PCT}%. Estás listo para la siguiente unidad.`) : tx(`${MASTER_PCT}% masters the unit. Review the lessons below, then try the check again: you'll get a new mix of questions.`, `Con ${MASTER_PCT}% dominas la unidad. Repasa las lecciones de abajo y vuelve a intentarlo: tendrás una mezcla nueva de preguntas.`)}</p>
       ${!ok && weak.length ? `<h2>${tx('Lessons to review', 'Lecciones para repasar')}</h2><ul class="list">${weak.map(i => `<li><a href="#lesson-${c.slug}-${i}">${esc(c.lessons[i].title)}</a></li>`).join('')}</ul>` : ''}
       ${MC.missed.length ? `<h2>${tx('Review what you missed', 'Repasa lo que fallaste')}</h2>${MC.missed.map(x => { const q = mQ(c, x); return `<details><summary>${esc(q.q)}</summary><p style="margin-top:10px"><b>${tx('Answer', 'Respuesta')}:</b> ${esc(q.choices[q.answer])}</p><p>${esc(q.explanation)}</p>${typeof solveHTML === 'function' ? solveHTML(q) : ''}</details>`; }).join('')}` : ''}
-      <div class="row" style="margin-top:12px">${ok && nx !== null ? `<a class="btn" href="#lesson-${c.slug}-${nx}">${tx(`Start Unit ${MC.u + 2}`, `Empezar la unidad ${MC.u + 2}`)}</a>` : ''}<button class="btn ${ok ? 'quiet' : ''}" data-act="mStart" data-c="${c.slug}" data-u="${MC.u}">${tx('Try a new check', 'Intentar otra prueba')}</button><button class="btn ghost" data-act="mHome">${tx('All unit checks', 'Todas las pruebas')}</button></div>
+      <div class="row" style="margin-top:12px">${ok && nx !== null ? `<a class="btn" href="#lesson-${c.slug}-${nx}">${tx(`Start Unit ${MC.u + 2}`, `Empezar la unidad ${MC.u + 2}`)}</a>` : ''}<button class="btn ${ok ? 'quiet' : ''}" data-act="mStart" data-c="${c.slug}" data-u="${MC.u}">${tx('Try a new check', 'Intentar otra prueba')}</button><button class="btn ghost" data-act="mHome">${tx('All unit checks', 'Todas las pruebas')}</button></div>${typeof qbResults === 'function' ? qbResults('mastery', MC, x => mQ(c, x)) : ''}
       <p class="tiny muted">${tx('Informal practice result. Not an official score.', 'Resultado de práctica informal. No es una calificación oficial.')}</p></div>`;
   }
+  if (MC.view != null && MC.list[MC.view]) return qbMasteryView(c, head);
   const x = MC.list[MC.i], q = mQ(c, x), ans = MC.picked !== null;
   return head + `${meter(pct(MC.i, MC.list.length))}<p class="muted small">${tx('Question', 'Pregunta')} ${MC.i + 1} ${tx('of', 'de')} ${MC.list.length}</p>
     ${x.t === 'bank' && typeof psg === 'function' ? psg(c, q) : ''}<h1 class="qtext" tabindex="-1">${esc(q.q)}</h1>
     <div class="opts" role="group" aria-label="${tx('Answer choices', 'Opciones de respuesta')}">${x.order.map((k, n) => { const cls = ans ? (k === q.answer ? 'right' : k === MC.picked ? 'wrong' : '') : ''; return `<button class="opt ${cls}" data-act="mAnswer" data-k="${k}" ${ans ? 'disabled' : ''}><span class="k">${'ABCDE'[n]}</span><span>${esc(q.choices[k])}</span></button>`; }).join('')}</div>
     ${ans ? `<div class="fb ${MC.picked === q.answer ? 'good' : 'bad'}" role="status"><b>${MC.picked === q.answer ? tx('Correct.', 'Correcto.') : tx('Not quite.', 'No exactamente.')}</b> ${MC.picked === q.answer ? '' : tx('The answer is ', 'La respuesta es ') + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 12px">${esc(q.explanation)}</p>
-    <button class="btn" data-act="mNext" id="nextq">${MC.i + 1 === MC.list.length ? tx('See results', 'Ver resultados') : tx('Next question', 'Siguiente pregunta')}</button></div>` : ''}</div>`;
+    <button class="btn" data-act="mNext" id="nextq" data-qb="next">${MC.i + 1 === MC.list.length ? tx('See results', 'Ver resultados') : tx('Next question', 'Siguiente pregunta')}</button></div>` : ''}${typeof qbBar === 'function' ? qbBar('mastery') + qbMap('mastery') : ''}</div>`;
 };
 
 /* ---------- Hints for untimed practice ---------- */
@@ -165,8 +166,8 @@ Object.assign(A, {
     const w = ensureFull(c); if (w) w.then(go, () => toast(tx('This course could not be loaded. Check your connection and try again.', 'No se pudo cargar este curso. Revisa tu conexión e inténtalo de nuevo.'))); else go(); },
   mHome(){ MC = null; render(); },
   mAnswer(b){ if (!MC || MC.picked !== null) return; const c = byId(MC.cid), x = MC.list[MC.i], q = mQ(c, x), k = +b.dataset.k, ok = k === q.answer;
-    MC.picked = k; S.questionAttempts++; if (ok) { MC.score++; S.correctAnswers++; } else MC.missed.push(x); if (x.t === 'bank') S.qLast[c.id + ':' + x.qi] = ok ? 1 : 0; save(); redraw(); const n = $('#nextq'); if (n) n.focus(); },
-  mNext(){ const c = byId(MC.cid); MC.i++; MC.picked = null;
+    MC.picked = k; x.pk = k; S.questionAttempts++; if (ok) { MC.score++; S.correctAnswers++; } else MC.missed.push(x); if (x.t === 'bank') S.qLast[c.id + ':' + x.qi] = ok ? 1 : 0; save(); redraw(); const n = $('#nextq'); if (n) n.focus(); },
+  mNext(){ const c = byId(MC.cid); MC.i++; MC.picked = null; MC.view = null;
     if (MC.i >= MC.list.length) { MC.done = true; const p = pct(MC.score, MC.list.length), m = mObj('mastery'), k = mKey(c, MC.u), r = m[k] || {best:0, tries:0};
       m[k] = {best:Math.max(r.best, p), last:p, tries:r.tries + 1, date:new Date().toISOString()}; startCourse(c);
       log(`Unit ${MC.u + 1} mastery check (${c.title}): ${MC.score}/${MC.list.length}${p >= MASTER_PCT ? ', mastered' : ''}`); }

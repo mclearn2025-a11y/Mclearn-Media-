@@ -2213,12 +2213,13 @@ V.practice = key => {
   if (S.examLive && S.examLive.key === key) { P = S.examLive; return V.exam(); }
   if (!P || P.key !== key || P.exam) P = newSession(key);
   const title = key === 'mixed' ? 'Mixed review' : bySlug(key).title, back = key === 'mixed' ? '#practice' : '#course-' + key;
+  if (P.view != null && P.list[P.view] && typeof qbPracticeView === 'function') return qbPracticeView(key, title, back);
   if (P.done) {
     const p = pct(P.score, P.list.length);
     return `<p class="small"><a href="${back}">${key === 'mixed' ? 'Practice lab' : esc(title)}</a></p><div class="band qbox"><h1 tabindex="-1">Practice set complete</h1><p class="muted">${esc(title)}</p>
     <div class="score">${P.score}/${P.list.length}</div><p>${p}% correct. ${p >= 80 ? 'Strong work. Try a new course or a mixed review next.' : p >= 50 ? 'Good progress. Review the missed questions below, then retry them.' : 'Revisit the lessons, then retry the questions you missed.'}</p>
     <p class="tiny muted">Informal practice result. Not an official exam score or a measure of professional qualification.</p>
-    <div class="row">${P.missed.length ? `<button class="btn" data-act="retrySet">Retry ${P.missed.length} missed</button>` : ''}<button class="btn quiet" data-act="restartSet">Start a new set</button><a class="btn ghost" href="${back}">Done</a></div></div>
+    <div class="row">${P.missed.length ? `<button class="btn" data-act="retrySet">Retry ${P.missed.length} missed</button>` : ''}<button class="btn quiet" data-act="restartSet">Start a new set</button><a class="btn ghost" href="${back}">Done</a></div>${typeof qbResults === 'function' ? qbResults('practice', P, x => byId(x.c).questions[x.qi]) : ''}</div>
     ${P.missed.length ? `<section class="sec qbox"><h2>Review what you missed</h2>${P.missed.map(m => { const q = byId(m.c).questions[m.qi]; return `<details><summary>${esc(q.q)}</summary><p style="margin-top:10px"><b>Answer:</b> ${esc(q.choices[q.answer])}</p><p>${esc(q.explanation)}</p>${solveHTML(q)}</details>`; }).join('')}</section>` : ''}`;
   }
   const it = P.list[P.i], c = byId(it.c), q = c.questions[it.qi], ans = P.picked !== null;
@@ -2230,7 +2231,8 @@ V.practice = key => {
     ${q.spr ? sprBox('practice', ans ? P.typed : '', ans) : `<div class="opts" role="group" aria-label="Answer choices">${it.order.map((k, n) => { const cls = ans ? (k === q.answer ? 'right' : k === P.picked ? 'wrong' : '') : ''; return `<button class="opt ${cls}" data-act="answer" data-k="${k}" ${ans ? 'disabled' : ''}><span class="k">${'ABCDE'[n]}</span><span>${esc(q.choices[k])}</span></button>`; }).join('')}</div>`}
     ${!ans && typeof hintHTML === 'function' ? hintHTML(q, it) : ''}
     ${ans ? `<div class="fb ${P.picked === q.answer ? 'good' : 'bad'}" role="status"><b>${P.picked === q.answer ? 'Correct.' : 'Not quite.'}</b>${it.hint ? ` <span class="muted small">(${it.hint === 1 ? 'with 1 hint' : 'with ' + it.hint + ' hints'})</span>` : ''} ${P.picked === q.answer ? '' : 'The answer is ' + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 12px">${esc(q.explanation)}</p>${solveHTML(q)}
-    <button class="btn" data-act="nextQ" id="nextq">${P.i + 1 === P.list.length ? 'See results' : 'Next question'}</button></div>` : ''}</div>`;
+    <button class="btn" data-act="nextQ" id="nextq" data-qb="next">${P.i + 1 === P.list.length ? 'See results' : 'Next question'}</button></div>` : ''}
+    ${typeof qbBar === 'function' ? qbBar('practice') + qbMap('practice') : ''}</div>`;
 };
 
 /* ===================== Real-exam simulation, readiness and study plans ===================== */
@@ -2477,7 +2479,7 @@ function adaptModule(){
   x.route = x.route || {}; x.route[s.name.replace(/, module 2/, '')] = {hard, right, of:prev.to - prev.from};
 }
 function endSection(auto){
-  const x = P.exam; x.used += Math.min(x.secs[x.sec].minutes * 60, Math.round((Date.now() - x.secStart) / 1000)); if (auto) x.timeUp = true;
+  const x = P.exam; P.review = false; x.used += Math.min(x.secs[x.sec].minutes * 60, Math.round((Date.now() - x.secStart) / 1000)); if (auto) x.timeUp = true;
   if (x.sec + 1 < x.secs.length) { x.sec++; adaptModule(); x.secStart = Date.now(); P.i = x.secs[x.sec].from; S.examLive = P; save(); if (auto) toast('Time is up for that section. The next section has started.'); render(); return; }
   finishExam(auto);
 }
@@ -2509,6 +2511,7 @@ setInterval(() => {
 
 V.exam = () => {
   if (P.exam.secs[P.exam.sec].wr) return writtenExamView();
+  if (P.review) return examReviewView();
   const c = bySlug(P.key), E = EXAMS[c.id], x = P.exam, s = x.secs[x.sec], it = P.list[P.i], q = c.questions[it.qi], pick = P.answers[P.i];
   const inSec = [...Array(s.to - s.from)].map((_, k) => s.from + k), left = inSec.filter(n => P.answers[n] === null).length, last = x.sec + 1 === x.secs.length;
   return `<div class="band qbox exam"><div class="row" style="justify-content:space-between;align-items:center">
@@ -2518,14 +2521,32 @@ V.exam = () => {
     ${meter(pct(P.i - s.from, s.to - s.from))}
     ${psg(c, q)}<h1 class="qtext" tabindex="-1">${esc(q.q)}</h1>
     ${q.spr ? sprBox('exam', (P.typed || {})[P.i], false) + (pick !== null ? '<p class="small" role="status">Answer saved. You can change it until you finish this section.</p>' : '') : `<div class="opts" role="radiogroup" aria-label="Answer choices">${it.order.map((k, n) => `<button class="opt ${pick === k ? 'sel' : ''}" role="radio" aria-checked="${pick === k}" data-act="examPick" data-k="${k}"><span class="k">${'ABCDE'[n]}</span><span>${esc(q.choices[k])}</span></button>`).join('')}</div>`}
-    <div class="row" style="margin-top:14px"><button class="btn quiet" data-act="examMove" data-d="-1" ${P.i === s.from ? 'disabled' : ''}>Previous</button>
-      <button class="btn quiet" data-act="examFlag" aria-pressed="${P.flags.includes(P.i)}">${P.flags.includes(P.i) ? '⚑ Flagged' : 'Flag for review'}</button>
-      ${P.i + 1 < s.to ? `<button class="btn" data-act="examMove" data-d="1">Next</button>` : ''}
-      <button class="btn ${P.i + 1 < s.to ? 'ghost' : ''}" data-act="examEnd">${last ? 'Submit exam' : 'Finish this section'}</button></div>
-    <details style="margin-top:16px"><summary>Review screen: all questions in this section</summary><div class="qgrid">${inSec.map(n => `<button class="${P.answers[n] !== null ? 'done' : ''} ${P.flags.includes(n) ? 'flag' : ''} ${n === P.i ? 'cur' : ''}" data-act="examGo" data-i="${n}" aria-label="Question ${n - s.from + 1}${P.answers[n] !== null ? ', answered' : ''}${P.flags.includes(n) ? ', flagged' : ''}">${n - s.from + 1}</button>`).join('')}</div>
-      <p class="tiny muted">Filled boxes are answered. ⚑ marks flagged questions.</p></details>
+    <div class="qbar noprint" role="group" aria-label="${tx('Move between questions', 'Moverse entre preguntas')}"><button class="btn quiet" data-act="examMove" data-d="-1" data-qb="prev" ${P.i === s.from ? 'disabled' : ''}>${tx('Previous', 'Anterior')}</button>
+      <button class="btn ghost qflag" data-act="examFlag" aria-pressed="${P.flags.includes(P.i)}">${P.flags.includes(P.i) ? '⚑ ' + tx('Marked for review', 'Marcada para revisar') : tx('Mark for review', 'Marcar para revisar')}</button>
+      ${P.i + 1 < s.to ? `<button class="btn" data-act="examMove" data-d="1" data-qb="next">${tx('Next', 'Siguiente')}</button>` : ''}
+      <button class="btn ${P.i + 1 < s.to ? 'ghost' : ''}" data-act="examReview" ${P.i + 1 < s.to ? '' : 'data-qb="next"'}>${last ? tx('Review and submit', 'Revisar y entregar') : tx('Review this section', 'Revisar esta sección')}</button></div>
+    ${examMap(s)}
     <p class="tiny muted" style="margin-top:12px">Like the real test: no feedback until you submit, and the clock keeps running if you leave this page. Unanswered questions count as wrong, and there is no penalty for guessing. This is independent practice, not an official ${esc(c.publisher || '')} test or score.</p></div>`;
 };
+/* The section's question navigator: any question in the current section or module, never an earlier one. */
+const examMap = s => qbMapHTML({n:s.to - s.from, cur:P.review ? -1 : P.i - s.from, act:'examGo', f:'', st:k => P.answers[s.from + k] !== null ? 'done' : '', flag:k => P.flags.includes(s.from + k), reach:() => true, legend:['done', 'open', 'flag']}).replace(/data-i="(\d+)"/g, (m, k) => `data-i="${s.from + +k}"`);
+/* Review screen before a section ends, like the real tests: what is answered, unanswered and marked. */
+function examReviewView(){
+  const c = bySlug(P.key), E = EXAMS[c.id], x = P.exam, s = x.secs[x.sec], last = x.sec + 1 === x.secs.length, idx = [...Array(s.to - s.from)].map((_, k) => s.from + k);
+  const open = idx.filter(n => P.answers[n] === null), fl = idx.filter(n => P.flags.includes(n)), ans = idx.length - open.length;
+  const jump = (list, lab) => list.length ? `<p class="small" style="margin:8px 0 4px"><b>${lab}:</b></p><div class="row qjump">${list.map(n => `<button class="btn sm quiet" data-act="examGo" data-i="${n}">${tx('Question', 'Pregunta')} ${n - s.from + 1}</button>`).join('')}</div>` : '';
+  const first = open[0] !== undefined ? open[0] : fl[0] !== undefined ? fl[0] : P.i;
+  return `<div class="band qbox exam"><div class="row" style="justify-content:space-between;align-items:center">
+    <div><span class="tag warn">${tx('Review screen', 'Pantalla de revisión')}</span><div class="muted small" style="margin-top:6px">${esc(E.name)}${x.secs.length > 1 ? ' · ' + tx('Section', 'Sección') + ' ' + (x.sec + 1) + ' ' + tx('of', 'de') + ' ' + x.secs.length + ': ' + esc(s.name) : ''}</div></div>
+    <div class="timer" aria-live="off"><span class="sr">${tx('Time left in this section', 'Tiempo restante en esta sección')}</span><b id="timer">${clock(secLeft())}</b></div></div>
+    <h1 tabindex="-1" style="margin-top:12px">${last ? tx('Review your answers before you submit', 'Revisa tus respuestas antes de entregar') : tx('Review this section before you move on', 'Revisa esta sección antes de seguir')}</h1>
+    <p class="muted">${tx('The clock is still running. Select any number to go back to that question and check or change your answer.', 'El reloj sigue corriendo. Elige cualquier número para volver a esa pregunta y revisar o cambiar tu respuesta.')}${last ? '' : ' ' + tx('Once you finish this section, you cannot come back to it, just as on the real test.', 'Cuando termines esta sección no podrás volver a ella, igual que en el examen real.')}</p>
+    ${qbCounts([[ans, tx('Answered', 'Respondidas'), 'done'], [open.length, tx('Not answered', 'Sin responder'), 'open'], [fl.length, tx('Marked for review', 'Marcadas'), 'flag']])}
+    ${open.length ? `<p class="small" role="status">${tx('Unanswered questions count as wrong, and there is no penalty for guessing, so answer every question.', 'Las preguntas sin responder cuentan como incorrectas y no hay penalización por adivinar, así que responde todas.')}</p>` : ''}
+    <div class="row" style="margin-top:12px">${open.length ? `<button class="btn quiet" data-act="examGo" data-i="${open[0]}">${tx('Go to the first unanswered question', 'Ir a la primera pregunta sin responder')} (${open[0] - s.from + 1})</button>` : ''}<button class="btn quiet" data-act="examGo" data-i="${first}">${tx('Return to the questions', 'Volver a las preguntas')}</button><button class="btn" data-act="examEnd">${last ? tx('Submit exam', 'Entregar examen') : tx('Finish this section', 'Terminar esta sección')}</button></div>
+    ${jump(fl, tx('Marked for review', 'Marcadas para revisar'))}
+    ${examMap(s)}</div>`;
+}
 V.examResult = () => {
   const c = bySlug(P.key), r = P.result, p = pct(r.score, r.total), E = EXAMS[c.id], band = p >= TARGET ? 'good' : p >= CLOSE ? 'mid' : 'low';
   return `<p class="small"><a href="#course-${c.slug}">${esc(c.title)}</a></p><div class="band qbox"><h1 tabindex="-1">Practice exam submitted</h1><p class="muted">${esc(E.name)} · ${r.half ? 'half-length' : 'full-length'} · ${r.total} questions</p>
@@ -2941,15 +2962,16 @@ const A = {
     S.progress[c.id] = p; save(); redraw(); },
   practiceMissed(b){ const c = bySlug(b.dataset.c), go = () => { P = newSession(c.slug, missedIn(c).map(qi => ({c:c.id, qi}))); if (location.hash === '#practice-' + c.slug) redraw(); else location.hash = 'practice-' + c.slug; }, w = ensureFull(c); if (w) w.then(go, () => toast('This course could not be loaded. Check your connection and try again.')); else go(); },
   answer(b){ if (!P || P.picked !== null) return; const it = P.list[P.i], q = byId(it.c).questions[it.qi], k = +b.dataset.k, ok = k === q.answer;
-    P.picked = k; S.questionAttempts++; if (ok) { P.score++; S.correctAnswers++; } else P.missed.push({c:it.c, qi:it.qi}); S.qLast[it.c + ':' + it.qi] = ok ? 1 : 0; save(); redraw(); const n = $('#nextq'); if (n) n.focus(); },
-  nextQ(){ P.i++; P.picked = null; P.typed = ''; if (P.i >= P.list.length) { P.done = true; S.practiceHistory.unshift({course:P.key === 'mixed' ? 'mixed' : bySlug(P.key).id, date:new Date().toISOString(), score:P.score, total:P.list.length}); S.practiceHistory = S.practiceHistory.slice(0, 200); if (P.key !== 'mixed') startCourse(bySlug(P.key));
+    P.picked = k; it.pk = k; it.tp = P.typed; S.questionAttempts++; if (ok) { P.score++; S.correctAnswers++; } else P.missed.push({c:it.c, qi:it.qi}); S.qLast[it.c + ':' + it.qi] = ok ? 1 : 0; save(); redraw(); const n = $('#nextq'); if (n) n.focus(); },
+  nextQ(){ P.i++; P.picked = null; P.view = null; P.typed = ''; if (P.i >= P.list.length) { P.done = true; S.practiceHistory.unshift({course:P.key === 'mixed' ? 'mixed' : bySlug(P.key).id, date:new Date().toISOString(), score:P.score, total:P.list.length}); S.practiceHistory = S.practiceHistory.slice(0, 200); if (P.key !== 'mixed') startCourse(bySlug(P.key));
     log(`Practice: ${P.key === 'mixed' ? 'Mixed review' : bySlug(P.key).title}, ${P.score}/${P.list.length}`); }
     save(); render(); },
   startExam(b){ const c = bySlug(b.dataset.k), half = !!b.dataset.half, E = EXAMS[c.id], n = half ? Math.round(examQ(E) / 2) : examQ(E), m = (half ? examMin(E) / 2 : examMin(E)) * (typeof extTime === 'function' ? extTime() : 1);
     ask(`This is timed like the real test${typeof extTime === 'function' && extTime() !== 1 ? ', with your ' + extTime() + '× extra-time setting' : ''}: ${n} questions in ${fmtMin(m)}. The clock keeps running if you leave this page, and answers are shown only after you submit.`, () => { if (!startExam(c, half)) { toast('There are not enough questions for this exam yet.'); return; } const h = '#practice-' + c.slug; if (location.hash === h) render(); else location.hash = h; }, 'Start the clock'); },
   examPick(b){ if (!P || !P.exam || P.done) return; P.answers[P.i] = +b.dataset.k; save(); redraw(); },
-  examMove(b){ const s = P.exam.secs[P.exam.sec]; P.i = Math.min(s.to - 1, Math.max(s.from, P.i + +b.dataset.d)); save(); render(); },
-  examGo(b){ const s = P.exam.secs[P.exam.sec], n = +b.dataset.i; if (n >= s.from && n < s.to) { P.i = n; save(); render(); } },
+  examReview(){ if (!P || !P.exam || P.done) return; P.review = true; save(); render(); },
+  examMove(b){ P.review = false; const s = P.exam.secs[P.exam.sec]; P.i = Math.min(s.to - 1, Math.max(s.from, P.i + +b.dataset.d)); save(); render(); },
+  examGo(b){ const s = P.exam.secs[P.exam.sec], n = +b.dataset.i; if (n >= s.from && n < s.to) { P.i = n; P.review = false; save(); render(); } },
   examFlag(){ P.flags = P.flags.includes(P.i) ? P.flags.filter(x => x !== P.i) : [...P.flags, P.i]; save(); redraw(); },
   examEnd(){ const x = P.exam, s = x.secs[x.sec], last = x.sec + 1 === x.secs.length, left = P.answers.slice(s.from, s.to).filter(a => a === null).length;
     ask(`${left ? left + ' question' + (left === 1 ? ' is' : 's are') + ' still unanswered and will count as wrong. ' : ''}${last ? 'Submit the exam and see your results?' : 'You cannot come back to this section once you move on.'}`, () => endSection(false), last ? 'Submit exam' : 'Finish this section'); },
@@ -3531,27 +3553,29 @@ V.review = () => {
   const head = `<h1 tabindex="-1">Daily review</h1><p class="muted reading">Short, spaced reviews are one of the best-proven ways to remember for test day. Each item comes back after a longer gap every time you get it right, and sooner when you miss it. Questions you miss anywhere in the app, and flashcards you study, land here.</p>`;
   if (RV.done) {
     const n = dueCount(), next = Object.values(S.srs).filter(v => v.due > Date.now()).sort((a, b) => a.due - b.due)[0];
+    if (RV.view != null && RV.list[RV.view]) { const it = RV.list[RV.view]; return qbReviewView(`${head}<div class="band qbox"><div class="row" style="justify-content:space-between"><span class="muted small">Item ${RV.view + 1} of ${RV.list.length} · ${esc(it.c.title)}</span><span class="tag">${tx('Looking back', 'Revisando')}</span></div>`); }
     return `${head}<div class="band qbox">${RV.list.length ? `<h2>Review done</h2><div class="score">${RV.right}/${RV.list.length}</div><p>${RV.again ? `${RV.again} missed item${RV.again === 1 ? '' : 's'} can be relearned right away.` : 'Everything you reviewed moved to a longer gap.'}</p>` : `<h2>Nothing is due right now</h2>`}
       <p class="muted">${n ? `${n} more item${n === 1 ? ' is' : 's are'} due.` : next ? `Your next review is due ${esc(new Date(next.due).toLocaleString(undefined, {weekday:'long', hour:'numeric', minute:'2-digit'}))}.` : 'Study flashcards or answer practice questions to fill your review deck.'}</p>
-      <div class="row">${n ? `<button class="btn" data-act="reviewAgain">Review ${Math.min(n, REVIEW_MAX)} more</button>` : ''}<a class="btn quiet" href="#coach">Back to my study coach</a></div></div>
+      <div class="row">${n ? `<button class="btn" data-act="reviewAgain">Review ${Math.min(n, REVIEW_MAX)} more</button>` : ''}<a class="btn quiet" href="#coach">Back to my study coach</a></div>${RV.list.length > 1 ? qbResults('review', RV, x => x.kind === 'q' ? x.q : null) : ''}</div>
       ${memoryTable()}`;
   }
-  const it = RV.list[RV.i];
-  const top = `${head}<div class="band qbox"><div class="row" style="justify-content:space-between"><span class="muted small">Item ${RV.i + 1} of ${RV.list.length} · ${esc(it.c.title)}</span><span class="muted small">${esc(it.src)}</span></div>${meter(pct(RV.i, RV.list.length))}`;
+  const it = RV.list[RV.view != null ? RV.view : RV.i];
+  const top = `${head}<div class="band qbox"><div class="row" style="justify-content:space-between"><span class="muted small">Item ${(RV.view != null ? RV.view : RV.i) + 1} of ${RV.list.length} · ${esc(it.c.title)}</span>${RV.view != null ? `<span class="tag">${tx('Looking back', 'Revisando')}</span>` : `<span class="muted small">${esc(it.src)}</span>`}</div>${meter(pct(RV.i, RV.list.length))}`;
+  if (RV.view != null) return qbReviewView(top);
   if (it.kind === 't') return `${top}<p class="tiny muted" style="margin-top:8px">Say or write the meaning before you turn the card. Trying to recall is what builds memory.</p>
     <div class="flash ${RV.shown ? 'on' : ''}"><div class="front"><span class="tag">Term</span><h2 class="qtext" tabindex="-1">${esc(it.t.t)}</h2></div>${RV.shown ? `<div class="back"><p>${esc(it.t.d)}</p></div>` : ''}</div>
-    ${RV.shown ? rateRow('rvRate') : `<button class="btn" data-act="rvShow" id="rvshow">Show the answer</button>`}</div>`;
+    ${RV.shown ? rateRow('rvRate') : `<button class="btn" data-act="rvShow" id="rvshow">Show the answer</button>`}${qbBar('review')}${qbMap('review')}</div>`;
   const q = it.q, ans = RV.picked !== null;
   return `${top}${psg(it.c, q)}<h2 class="qtext" tabindex="-1" style="margin-top:12px">${esc(q.q)}</h2>
     <div class="opts" role="group" aria-label="Answer choices">${it.order.map((k, n) => { const cls = ans ? (k === q.answer ? 'right' : k === RV.picked ? 'wrong' : '') : ''; return `<button class="opt ${cls}" data-act="rvPick" data-k="${k}" ${ans ? 'disabled' : ''}><span class="k">${'ABCDE'[n]}</span><span>${esc(q.choices[k])}</span></button>`; }).join('')}</div>
     ${ans ? `<div class="fb ${RV.picked === q.answer ? 'good' : 'bad'}" role="status"><b>${RV.picked === q.answer ? 'Correct.' : 'Not quite.'}</b> ${RV.picked === q.answer ? '' : 'The answer is ' + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 12px">${esc(q.explanation)}</p>${solveHTML(q)}
-      ${RV.picked === q.answer ? `<div class="row"><button class="btn" data-act="rvNext" data-g="2" id="rvnext">Next</button><button class="btn quiet" data-act="rvNext" data-g="1">I got it, but it was a guess</button><button class="btn quiet" data-act="rvNext" data-g="3">Too easy</button></div>` : `<button class="btn" data-act="rvNext" data-g="0" id="rvnext">Next</button>`}
-      ${it.li !== undefined ? ` <a class="small" href="#lesson-${it.c.slug}-${it.li}">Reread the lesson</a>` : ''}</div>` : ''}</div>`;
+      ${RV.picked === q.answer ? `<div class="row"><button class="btn" data-act="rvNext" data-g="2" id="rvnext" data-qb="next">Next</button><button class="btn quiet" data-act="rvNext" data-g="1">I got it, but it was a guess</button><button class="btn quiet" data-act="rvNext" data-g="3">Too easy</button></div>` : `<button class="btn" data-act="rvNext" data-g="0" id="rvnext" data-qb="next">Next</button>`}
+      ${it.li !== undefined ? ` <a class="small" href="#lesson-${it.c.slug}-${it.li}">Reread the lesson</a>` : ''}</div>` : ''}${qbBar('review')}${qbMap('review')}</div>`;
 };
 const rateRow = act => `<p class="small muted" style="margin:12px 0 6px">How well did you remember it?</p><div class="row rate" role="group" aria-label="How well did you remember it?">
   <button class="btn quiet" data-act="${act}" data-g="0"><b>1</b> Didn't know</button><button class="btn quiet" data-act="${act}" data-g="1"><b>2</b> Hard</button><button class="btn" data-act="${act}" data-g="2" id="rategood"><b>3</b> Knew it</button><button class="btn quiet" data-act="${act}" data-g="3"><b>4</b> Easy</button></div>`;
 function rvAdvance(g){
-  const it = RV.list[RV.i]; srsGrade(it.key, g); if (g >= 1) RV.right++; else { RV.again++; }
+  const it = RV.list[RV.i]; it.g = g; if (RV.picked !== null) it.pk = RV.picked; srsGrade(it.key, g); if (g >= 1) RV.right++; else { RV.again++; }
   S.questionAttempts += it.kind === 'q' ? 1 : 0; if (it.kind === 'q' && g >= 1) S.correctAnswers++;
   if (it.kind === 'q' && it.key[0] === 'q') S.qLast[it.c.id + ':' + it.key.split('|')[2]] = g >= 1 ? 1 : 0;
   RV.i++; RV.shown = false; RV.picked = null;
@@ -3585,7 +3609,7 @@ function fcStart(c, unit, mode){
   const d = deck(c, unit);
   // New cards and cards due come first; then the rest, so a session is always useful.
   const pri = x => { const s = S.srs[x.key]; return !s ? 0 : s.due <= Date.now() ? 1 : 2; };
-  Object.assign(FC, {cid:c.id, unit, mode, i:0, shown:false, right:0, list:shuffle(d).sort((a, b) => pri(a) - pri(b)).slice(0, 20), quiz:null, picked:null, all:d});
+  Object.assign(FC, {cid:c.id, unit, mode, i:0, view:null, shown:false, right:0, list:shuffle(d).sort((a, b) => pri(a) - pri(b)).slice(0, 20), quiz:null, picked:null, all:d});
   if (mode === 'quiz') FC.list = FC.list.map(x => { const others = shuffle(d.filter(y => y.key !== x.key)).slice(0, 3); const ch = shuffle([x, ...others]); return {...x, choices:ch.map(y => y.back), answer:ch.indexOf(x)}; });
 }
 CV.cards = c => {
@@ -3596,20 +3620,21 @@ CV.cards = c => {
     <div class="band row" style="padding:14px 18px"><div style="flex:2 1 220px"><label for="fcu">Cards from</label><select id="fcu" data-act="fcUnit">${opt('all', FC.unit, 'Every unit')}${units.map((u, k) => opt(u, FC.unit, 'Unit ' + (k + 1) + ': ' + u)).join('')}</select></div>
     <div class="row" role="group" aria-label="Mode" style="align-self:end"><button class="chip" data-act="fcMode" data-m="study" aria-pressed="${FC.mode === 'study'}">Flip cards</button><button class="chip" data-act="fcMode" data-m="quiz" aria-pressed="${FC.mode === 'quiz'}">Quiz me</button></div></div>`;
   if (!FC.list.length) return head + '<div class="empty">No cards here yet.</div>';
-  if (FC.i >= FC.list.length) return `${head}<div class="band qbox"><h2>Set complete</h2><div class="score">${FC.right}/${FC.list.length}</div><p>Cards you found hard will come back first in your daily review.</p><div class="row"><button class="btn" data-act="fcRestart">Another 20 cards</button><a class="btn quiet" href="#review">Go to daily review</a><a class="btn ghost" href="#course-${c.slug}">Back to the course</a></div></div>`;
+  if (FC.view != null && FC.list[FC.view]) { const x = FC.list[FC.view]; return qbCardsView(`${head}<div class="band qbox"><div class="row" style="justify-content:space-between"><span class="muted small">Card ${FC.view + 1} of ${FC.list.length}</span><span class="tag">${tx('Looking back', 'Revisando')}</span></div>`); }
+  if (FC.i >= FC.list.length) return `${head}<div class="band qbox"><h2>Set complete</h2><div class="score">${FC.right}/${FC.list.length}</div><p>Cards you found hard will come back first in your daily review.</p><div class="row"><button class="btn" data-act="fcRestart">Another 20 cards</button><a class="btn quiet" href="#review">Go to daily review</a><a class="btn ghost" href="#course-${c.slug}">Back to the course</a></div>${qbResults('cards', FC, x => x.choices ? {q:x.front, choices:x.choices, answer:x.answer, explanation:x.back} : {q:x.front, choices:[x.back], answer:0})}</div>`;
   const x = FC.list[FC.i], top = `${head}<div class="band qbox"><div class="row" style="justify-content:space-between"><span class="muted small">Card ${FC.i + 1} of ${FC.list.length}</span>${x.li !== null ? `<a class="small" href="#lesson-${c.slug}-${x.li}">From lesson ${x.li + 1}</a>` : ''}</div>${meter(pct(FC.i, FC.list.length))}`;
   if (FC.mode === 'quiz') { const ans = FC.picked !== null;
     return `${top}<h2 class="qtext" tabindex="-1">${esc(x.front)}</h2><p class="muted small">Choose its meaning.</p>
     <div class="opts">${x.choices.map((t, n) => `<button class="opt ${ans ? (n === x.answer ? 'right' : n === FC.picked ? 'wrong' : '') : ''}" data-act="fcPick" data-n="${n}" ${ans ? 'disabled' : ''}><span class="k">${'ABCDE'[n]}</span><span>${esc(t)}</span></button>`).join('')}</div>
-    ${ans ? `<div class="fb ${FC.picked === x.answer ? 'good' : 'bad'}"><b>${FC.picked === x.answer ? 'Correct.' : 'Not quite.'}</b><div class="row" style="margin-top:10px"><button class="btn" data-act="fcNext" id="fcnext">Next card</button></div></div>` : ''}</div>`; }
+    ${ans ? `<div class="fb ${FC.picked === x.answer ? 'good' : 'bad'}"><b>${FC.picked === x.answer ? 'Correct.' : 'Not quite.'}</b><div class="row" style="margin-top:10px"><button class="btn" data-act="fcNext" id="fcnext" data-qb="next">Next card</button></div></div>` : ''}${qbBar('cards')}${qbMap('cards')}</div>`; }
   return `${top}<p class="tiny muted" style="margin-top:8px">Recall the meaning out loud or in your head, then turn the card. Keyboard: space turns the card, 1 to 4 rates it.</p>
     <div class="flash ${FC.shown ? 'on' : ''}"><div class="front"><span class="tag">Term</span><h2 class="qtext" tabindex="-1">${esc(x.front)}</h2></div>${FC.shown ? `<div class="back"><p>${esc(x.back)}</p></div>` : ''}</div>
-    ${FC.shown ? rateRow('fcRate') : `<button class="btn" data-act="fcShow" id="fcshow">Turn the card</button>`}</div>`;
+    ${FC.shown ? rateRow('fcRate') : `<button class="btn" data-act="fcShow" id="fcshow">Turn the card</button>`}${qbBar('cards')}${qbMap('cards')}</div>`;
 };
 Object.assign(A, {
   fcShow(){ FC.shown = true; redraw(); const g = $('#rategood'); if (g) g.focus(); },
-  fcRate(b){ const g = +b.dataset.g; srsGrade(FC.list[FC.i].key, g); if (g >= 2) FC.right++; FC.i++; FC.shown = false; if (FC.i >= FC.list.length) log(`Flashcards: ${FC.right} of ${FC.list.length} known, ${byId(FC.cid).title}`); save(); render(); },
-  fcPick(b){ if (FC.picked !== null) return; FC.picked = +b.dataset.n; const ok = FC.picked === FC.list[FC.i].answer; if (ok) FC.right++; srsGrade(FC.list[FC.i].key, ok ? 2 : 0); S.questionAttempts++; if (ok) S.correctAnswers++; save(); redraw(); const n = $('#fcnext'); if (n) n.focus(); },
+  fcRate(b){ const g = +b.dataset.g; FC.list[FC.i].g = g; srsGrade(FC.list[FC.i].key, g); if (g >= 2) FC.right++; FC.i++; FC.shown = false; if (FC.i >= FC.list.length) log(`Flashcards: ${FC.right} of ${FC.list.length} known, ${byId(FC.cid).title}`); save(); render(); },
+  fcPick(b){ if (FC.picked !== null) return; FC.picked = +b.dataset.n; FC.list[FC.i].pk = FC.picked; const ok = FC.picked === FC.list[FC.i].answer; if (ok) FC.right++; srsGrade(FC.list[FC.i].key, ok ? 2 : 0); S.questionAttempts++; if (ok) S.correctAnswers++; save(); redraw(); const n = $('#fcnext'); if (n) n.focus(); },
   fcNext(){ FC.i++; FC.picked = null; if (FC.i >= FC.list.length) log(`Flashcard quiz: ${FC.right} of ${FC.list.length}, ${byId(FC.cid).title}`); render(); },
   fcRestart(){ fcStart(byId(FC.cid), FC.unit, FC.mode); render(); },
   fcMode(b){ fcStart(byId(FC.cid), FC.unit, b.dataset.m); render(); },
@@ -3640,10 +3665,12 @@ CV.diagnostic = c => {
       <div class="row"><button class="btn" data-act="dgStart" data-c="${c.slug}">Start the diagnostic</button><a class="btn quiet" href="#course-${c.slug}">Not now</a></div></div>`;
   }
   if (DG.done) return back + diagResult(c, S.diag[c.id]);
+  if (DG.review) return dgReviewView(c);
   const it = DG.list[DG.i], q = c.questions[it.qi], a = DG.ans[DG.i];
   return `${back}<div class="band qbox"><div class="row" style="justify-content:space-between"><span class="muted small">Diagnostic question ${DG.i + 1} of ${DG.list.length}</span><span class="muted small">${esc(DG.groups[it.g].label)}</span></div>${meter(pct(DG.i, DG.list.length))}
     ${psg(c, q)}<h1 class="qtext" tabindex="-1">${esc(q.q)}</h1><div class="opts">${it.order.map((k, n) => `<button class="opt ${a === k ? 'sel' : ''}" data-act="dgPick" data-k="${k}" aria-pressed="${a === k}"><span class="k">${'ABCDE'[n]}</span><span>${esc(q.choices[k])}</span></button>`).join('')}</div>
-    <div class="row" style="margin-top:14px"><button class="btn" data-act="dgNext" ${a === undefined ? 'disabled' : ''}>${DG.i + 1 === DG.list.length ? 'See my results' : 'Next'}</button><button class="btn ghost" data-act="dgSkip">I don't know this yet</button></div></div>`;
+    <div class="row" style="margin-top:14px"><button class="btn" data-act="dgNext" data-qb="next" ${a === undefined ? 'disabled' : ''}>${DG.i + 1 === DG.list.length ? tx('Review my answers', 'Revisar mis respuestas') : tx('Next', 'Siguiente')}</button><button class="btn ghost" data-act="dgSkip">I don't know this yet</button></div>
+    ${dgBar()}${dgMap()}</div>`;
 };
 function diagResult(c, R){
   const rows = R.cats.map(x => ({...x, p:x.t ? pct(x.r, x.t) : 0})).sort((a, b) => a.p - b.p || b.w - a.w);
@@ -3660,7 +3687,9 @@ Object.assign(A, {
   dgStart(b){ DG = newDiag(bySlug(b.dataset.c)); render(); },
   dgPick(b){ DG.ans[DG.i] = +b.dataset.k; redraw(); },
   dgSkip(){ DG.ans[DG.i] = -1; A.dgNext(); },
-  dgNext(){ if (DG.ans[DG.i] === undefined) return; DG.i++;
+  dgNext(){ if (DG.ans[DG.i] === undefined) return;
+    if (DG.i + 1 >= DG.list.length && !DG.finish) { A.dgReview(); return; }
+    DG.i++;
     if (DG.i >= DG.list.length) { const c = byId(DG.cid), cats = DG.groups.map(g => ({label:g.label, w:g.w, r:0, t:0})); let r = 0;
       DG.list.forEach((it, n) => { const ok = DG.ans[n] === c.questions[it.qi].answer; cats[it.g].t++; if (ok) { cats[it.g].r++; r++; } S.qLast[c.id + ':' + it.qi] = ok ? 1 : 0; if (!ok) srsGrade(`q|${c.id}|${it.qi}`, 0); });
       S.questionAttempts += DG.list.length; S.correctAnswers += r;
@@ -3775,7 +3804,7 @@ V.course = c => { const html = _course(c), ex = !!EXAMS[c.id] && c.full, gs = ex
 /* Confidence before answering a practice question (not in timed exams). */
 function coachAfterRender(){
   const qt = document.querySelector('#main .qbox .qtext'), opts = document.querySelector('#main .qbox .opts');
-  if (P && !P.exam && !P.done && /^#practice-/.test(location.hash) && qt && opts && P.picked === null && !document.querySelector('.conf')) {
+  if (P && !P.exam && !P.done && P.view == null && /^#practice-/.test(location.hash) && qt && opts && P.picked === null && !document.querySelector('.conf')) {
     const at = P.key + ':' + P.i + ':' + P.list.length; if (CONF.at !== at) { CONF.at = at; CONF.v = null; }
     opts.insertAdjacentHTML('beforebegin', `<div class="conf row noprint" role="group" aria-label="Before you answer, how sure are you?"><span class="small muted">Before you answer:</span><button class="chip" data-act="conf" data-v="sure" aria-pressed="${CONF.v === 'sure'}">I know this</button><button class="chip" data-act="conf" data-v="guess" aria-pressed="${CONF.v === 'guess'}">I'd be guessing</button></div>`);
   }
@@ -8568,15 +8597,16 @@ CV.mastery = c => {
       <p>${p}%. ${ok ? tx(`You reached ${MASTER_PCT}%. You're ready for the next unit.`, `Llegaste a ${MASTER_PCT}%. Estás listo para la siguiente unidad.`) : tx(`${MASTER_PCT}% masters the unit. Review the lessons below, then try the check again: you'll get a new mix of questions.`, `Con ${MASTER_PCT}% dominas la unidad. Repasa las lecciones de abajo y vuelve a intentarlo: tendrás una mezcla nueva de preguntas.`)}</p>
       ${!ok && weak.length ? `<h2>${tx('Lessons to review', 'Lecciones para repasar')}</h2><ul class="list">${weak.map(i => `<li><a href="#lesson-${c.slug}-${i}">${esc(c.lessons[i].title)}</a></li>`).join('')}</ul>` : ''}
       ${MC.missed.length ? `<h2>${tx('Review what you missed', 'Repasa lo que fallaste')}</h2>${MC.missed.map(x => { const q = mQ(c, x); return `<details><summary>${esc(q.q)}</summary><p style="margin-top:10px"><b>${tx('Answer', 'Respuesta')}:</b> ${esc(q.choices[q.answer])}</p><p>${esc(q.explanation)}</p>${typeof solveHTML === 'function' ? solveHTML(q) : ''}</details>`; }).join('')}` : ''}
-      <div class="row" style="margin-top:12px">${ok && nx !== null ? `<a class="btn" href="#lesson-${c.slug}-${nx}">${tx(`Start Unit ${MC.u + 2}`, `Empezar la unidad ${MC.u + 2}`)}</a>` : ''}<button class="btn ${ok ? 'quiet' : ''}" data-act="mStart" data-c="${c.slug}" data-u="${MC.u}">${tx('Try a new check', 'Intentar otra prueba')}</button><button class="btn ghost" data-act="mHome">${tx('All unit checks', 'Todas las pruebas')}</button></div>
+      <div class="row" style="margin-top:12px">${ok && nx !== null ? `<a class="btn" href="#lesson-${c.slug}-${nx}">${tx(`Start Unit ${MC.u + 2}`, `Empezar la unidad ${MC.u + 2}`)}</a>` : ''}<button class="btn ${ok ? 'quiet' : ''}" data-act="mStart" data-c="${c.slug}" data-u="${MC.u}">${tx('Try a new check', 'Intentar otra prueba')}</button><button class="btn ghost" data-act="mHome">${tx('All unit checks', 'Todas las pruebas')}</button></div>${typeof qbResults === 'function' ? qbResults('mastery', MC, x => mQ(c, x)) : ''}
       <p class="tiny muted">${tx('Informal practice result. Not an official score.', 'Resultado de práctica informal. No es una calificación oficial.')}</p></div>`;
   }
+  if (MC.view != null && MC.list[MC.view]) return qbMasteryView(c, head);
   const x = MC.list[MC.i], q = mQ(c, x), ans = MC.picked !== null;
   return head + `${meter(pct(MC.i, MC.list.length))}<p class="muted small">${tx('Question', 'Pregunta')} ${MC.i + 1} ${tx('of', 'de')} ${MC.list.length}</p>
     ${x.t === 'bank' && typeof psg === 'function' ? psg(c, q) : ''}<h1 class="qtext" tabindex="-1">${esc(q.q)}</h1>
     <div class="opts" role="group" aria-label="${tx('Answer choices', 'Opciones de respuesta')}">${x.order.map((k, n) => { const cls = ans ? (k === q.answer ? 'right' : k === MC.picked ? 'wrong' : '') : ''; return `<button class="opt ${cls}" data-act="mAnswer" data-k="${k}" ${ans ? 'disabled' : ''}><span class="k">${'ABCDE'[n]}</span><span>${esc(q.choices[k])}</span></button>`; }).join('')}</div>
     ${ans ? `<div class="fb ${MC.picked === q.answer ? 'good' : 'bad'}" role="status"><b>${MC.picked === q.answer ? tx('Correct.', 'Correcto.') : tx('Not quite.', 'No exactamente.')}</b> ${MC.picked === q.answer ? '' : tx('The answer is ', 'La respuesta es ') + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 12px">${esc(q.explanation)}</p>
-    <button class="btn" data-act="mNext" id="nextq">${MC.i + 1 === MC.list.length ? tx('See results', 'Ver resultados') : tx('Next question', 'Siguiente pregunta')}</button></div>` : ''}</div>`;
+    <button class="btn" data-act="mNext" id="nextq" data-qb="next">${MC.i + 1 === MC.list.length ? tx('See results', 'Ver resultados') : tx('Next question', 'Siguiente pregunta')}</button></div>` : ''}${typeof qbBar === 'function' ? qbBar('mastery') + qbMap('mastery') : ''}</div>`;
 };
 
 /* ---------- Hints for untimed practice ---------- */
@@ -8627,8 +8657,8 @@ Object.assign(A, {
     const w = ensureFull(c); if (w) w.then(go, () => toast(tx('This course could not be loaded. Check your connection and try again.', 'No se pudo cargar este curso. Revisa tu conexión e inténtalo de nuevo.'))); else go(); },
   mHome(){ MC = null; render(); },
   mAnswer(b){ if (!MC || MC.picked !== null) return; const c = byId(MC.cid), x = MC.list[MC.i], q = mQ(c, x), k = +b.dataset.k, ok = k === q.answer;
-    MC.picked = k; S.questionAttempts++; if (ok) { MC.score++; S.correctAnswers++; } else MC.missed.push(x); if (x.t === 'bank') S.qLast[c.id + ':' + x.qi] = ok ? 1 : 0; save(); redraw(); const n = $('#nextq'); if (n) n.focus(); },
-  mNext(){ const c = byId(MC.cid); MC.i++; MC.picked = null;
+    MC.picked = k; x.pk = k; S.questionAttempts++; if (ok) { MC.score++; S.correctAnswers++; } else MC.missed.push(x); if (x.t === 'bank') S.qLast[c.id + ':' + x.qi] = ok ? 1 : 0; save(); redraw(); const n = $('#nextq'); if (n) n.focus(); },
+  mNext(){ const c = byId(MC.cid); MC.i++; MC.picked = null; MC.view = null;
     if (MC.i >= MC.list.length) { MC.done = true; const p = pct(MC.score, MC.list.length), m = mObj('mastery'), k = mKey(c, MC.u), r = m[k] || {best:0, tries:0};
       m[k] = {best:Math.max(r.best, p), last:p, tries:r.tries + 1, date:new Date().toISOString()}; startCourse(c);
       log(`Unit ${MC.u + 1} mastery check (${c.title}): ${MC.score}/${MC.list.length}${p >= MASTER_PCT ? ', mastered' : ''}`); }
@@ -8654,6 +8684,164 @@ function masteryAfterRender(){
 }
 const _afterRenderMastery = afterRender;
 afterRender = function(){ _afterRenderMastery.apply(this, arguments); masteryAfterRender(); };
+
+/* ===================== Going back: Previous, Mark for review, question navigator (review.js) =====================
+   Every question flow lets the learner step back one question, or jump straight to any earlier one, without
+   redoing anything.
+
+   Untimed flows that show feedback right after each answer (practice sets, course final tests, unit mastery checks,
+   daily review, unit quizzes, flashcard quizzes): earlier questions open read-only, with the learner's first answer,
+   the right answer and the explanation. The first answer is the one that counts, as on any graded check.
+   Each flow object keeps its own list; an answered item stores pk (the choice picked), tp (typed answer) and fl
+   (marked for review). F.view is the index being looked at, or null for the current question (or the results).
+
+   Flows where answers stay hidden until the end (diagnostic, timed exams) let the learner change answers, mark
+   questions and see a review screen before submitting. Timed exams follow the real test rule: you can move freely
+   inside the current section or module, never back into one you have finished (see exam.js). */
+
+const QB = {
+  practice: () => P && !P.exam ? {F:P, front:P.done ? P.list.length : P.i, done:P.done} : null,
+  mastery: () => MC ? {F:MC, front:MC.done ? MC.list.length : MC.i, done:MC.done} : null,
+  review: () => RV && !RV.done ? {F:RV, front:RV.i, done:false} : RV && RV.done ? {F:RV, front:RV.list.length, done:true} : null,
+  cards: () => FC && FC.list.length ? {F:FC, front:Math.min(FC.i, FC.list.length), done:FC.i >= FC.list.length} : null
+};
+const qbItem = (F, k) => F.list[k] || {};
+/* Status of question k in a feedback flow: right, wrong, or not answered yet. */
+function qbState(f, F, k){
+  const x = qbItem(F, k);
+  if (f === 'cards') { if (x.pk === undefined) return x.g === undefined ? '' : x.g >= 2 ? 'right' : 'wrong'; return x.pk === x.answer ? 'right' : 'wrong'; }
+  if (f === 'review' && x.kind === 't') return x.g === undefined ? '' : x.g >= 1 ? 'right' : 'wrong';
+  if (x.pk === undefined || x.pk === null) return '';
+  const q = f === 'practice' ? byId(x.c).questions[x.qi] : f === 'mastery' ? mQ(byId(MC.cid), x) : x.q;
+  return q && x.pk === q.answer ? 'right' : 'wrong';
+}
+const qbStateWord = s => s === 'right' ? tx('correct', 'correcta') : s === 'wrong' ? tx('missed', 'fallada') : s === 'done' ? tx('answered', 'respondida') : s === 'skip' ? tx('marked "I don\'t know"', 'marcada "No lo sé"') : tx('not answered yet', 'sin responder');
+
+/* The numbered navigator. st(k) gives the status class; reach(k) says whether the learner may open it. */
+function qbMapHTML(o){
+  const {n, cur, act, f, st, flag, reach, legend} = o, shown = Math.min(n, o.show || n);
+  const cells = [...Array(shown)].map((_, k) => { const s = st(k), fl = flag(k), ok = reach(k);
+    const lab = `${tx('Question', 'Pregunta')} ${k + 1}: ${qbStateWord(s)}${fl ? ', ' + tx('marked for review', 'marcada para revisar') : ''}${k === cur ? ', ' + tx('showing now', 'en pantalla') : ''}${ok ? '' : ', ' + tx('not reached yet', 'aún no llegas')}`;
+    return `<button type="button" class="${s} ${fl ? 'flag' : ''} ${k === cur ? 'cur' : ''} ${ok ? '' : 'todo'}" data-act="${act}" data-f="${f || ''}" data-i="${k}" aria-label="${esc(lab)}" ${k === cur ? 'aria-current="true"' : ''} ${ok ? '' : 'disabled'}>${k + 1}</button>`; }).join('');
+  return `<nav class="qnav noprint" aria-label="${tx('Question navigator', 'Navegador de preguntas')}"><div class="qnav-h"><b>${tx('Go to any question', 'Ir a cualquier pregunta')}</b>
+    <span class="qnav-key" aria-hidden="true">${(legend || ['right', 'wrong', 'flag', 'todo']).map(k => `<span class="qk ${k}">${({right:tx('Correct', 'Correcta'), wrong:tx('Missed', 'Fallada'), done:tx('Answered', 'Respondida'), open:tx('Not answered', 'Sin responder'), flag:tx('Marked', 'Marcada'), todo:tx('Not reached', 'Pendiente')})[k]}</span>`).join('')}</span></div>
+    <div class="qgrid">${cells}</div>${shown < n ? `<p class="tiny muted" style="margin:4px 0 0">${tx(`${n - shown} more question${n - shown === 1 ? '' : 's'} ahead in this set.`, `${n - shown} pregunta${n - shown === 1 ? '' : 's'} más por delante en esta serie.`)}</p>` : ''}</nav>`;
+}
+/* Navigator for a feedback flow: any answered question, and the current one, can be opened. */
+function qbMap(f){
+  const z = QB[f](); if (!z) return '';
+  const {F, front, done} = z, n = F.list.length, cur = F.view != null ? F.view : done ? -1 : front;
+  /* Long open-ended sets (a whole question bank) list only the questions reached so far. */
+  const show = n > 60 ? Math.min(n, front + 1) : n;
+  if (n < 2 || show < 2) return '';
+  return qbMapHTML({n, show, cur, act:'qbGo', f, st:k => qbState(f, F, k), flag:k => !!qbItem(F, k).fl, reach:k => k <= front && k < n});
+}
+/* Previous / Next / Mark for review row. In the current question (not yet viewing back), only Previous and the flag show;
+   the flow's own "Next question" button moves on after an answer. */
+function qbBar(f){
+  const z = QB[f](); if (!z) return '';
+  const {F, front, done} = z, k = F.view != null ? F.view : front, x = qbItem(F, k), back = F.view != null;
+  const nextLab = !back ? '' : k + 1 < front ? tx('Next', 'Siguiente') : done ? tx('Back to results', 'Volver a los resultados') : tx('Back to current question', 'Volver a la pregunta actual');
+  return `<div class="qbar noprint" role="group" aria-label="${tx('Move between questions', 'Moverse entre preguntas')}">
+    <button type="button" class="btn quiet" data-act="qbStep" data-f="${f}" data-d="-1" data-qb="prev" ${k === 0 ? 'disabled' : ''}>${tx('Previous', 'Anterior')}</button>
+    <button type="button" class="btn ghost qflag" data-act="qbFlag" data-f="${f}" aria-pressed="${!!x.fl}">${x.fl ? '⚑ ' + tx('Marked for review', 'Marcada para revisar') : tx('Mark for review', 'Marcar para revisar')}</button>
+    ${back ? `<button type="button" class="btn" data-act="qbStep" data-f="${f}" data-d="1" data-qb="next">${nextLab}</button>` : ''}
+    ${back && k + 1 < front && !done ? `<button type="button" class="btn ghost" data-act="qbExit" data-f="${f}">${tx('Return to current question', 'Volver a la pregunta actual')}</button>` : ''}</div>`;
+}
+const qbNote = () => `<p class="small qbnote" role="note">${tx('You are looking back at a question you already answered. Your first answer is the one that counts; read the explanation, then carry on.', 'Estás viendo una pregunta que ya respondiste. Cuenta tu primera respuesta; lee la explicación y continúa.')}</p>`;
+/* A question already answered, read-only, with the learner's answer marked. */
+function qbPast(c, q, order, pk, typed, h){
+  h = h || 'h1'; const ok = pk === q.answer, ord = order || q.choices.map((_, k) => k);
+  return `${c ? psg(c, q) : ''}<${h} class="qtext" tabindex="-1">${esc(q.q)}</${h}>
+    ${q.spr ? `<p style="margin-top:10px"><b>${tx('Your answer', 'Tu respuesta')}:</b> ${esc(typed || '–')}</p>` : `<div class="opts" role="group" aria-label="${tx('Answer choices', 'Opciones de respuesta')}">${ord.map((k, n) => `<button class="opt ${k === q.answer ? 'right' : k === pk ? 'wrong' : ''}" disabled><span class="k">${'ABCDE'[n]}</span><span>${esc(q.choices[k])}</span>${k === pk && k === q.answer ? `<span class="sr">${tx('Your answer', 'Tu respuesta')}</span>` : ''}</button>`).join('')}</div>`}
+    <div class="fb ${ok ? 'good' : 'bad'}"><b>${ok ? tx('You got this one right.', 'Acertaste esta.') : tx('You missed this one.', 'Fallaste esta.')}</b> ${ok ? '' : tx('The answer is ', 'La respuesta es ') + esc(q.choices[q.answer]) + '.'}${q.explanation ? `<p style="margin:8px 0 0">${esc(q.explanation)}</p>` : ''}${typeof solveHTML === 'function' ? solveHTML(q) : ''}</div>`;
+}
+/* After moving, show the question at the top of the screen and put keyboard focus on it. */
+function qbShow(){
+  render(); const box = document.querySelector('#main .qbox'), q = document.querySelector('#main .qbox .qtext');
+  if (box && box.getBoundingClientRect().top < 0 || box && box.getBoundingClientRect().top > window.innerHeight * 0.5) box.scrollIntoView({block:'start'});
+  if (q) q.focus({preventScroll:true});
+}
+Object.assign(A, {
+  qbGo(b){ const f = b.dataset.f, z = QB[f] && QB[f](); if (!z) return; const n = +b.dataset.i; if (n > z.front) return; z.F.view = n >= z.front && !z.done ? null : n; qbShow(); },
+  qbStep(b){ const f = b.dataset.f, z = QB[f] && QB[f](); if (!z) return; const cur = z.F.view != null ? z.F.view : z.front, n = cur + +b.dataset.d;
+    if (n < 0) return; z.F.view = n >= z.front ? null : n; qbShow(); },
+  qbExit(b){ const z = QB[b.dataset.f] && QB[b.dataset.f](); if (!z) return; z.F.view = null; qbShow(); },
+  qbFlag(b){ const z = QB[b.dataset.f] && QB[b.dataset.f](); if (!z) return; const k = z.F.view != null ? z.F.view : z.front, x = z.F.list[k]; if (!x) return; x.fl = !x.fl; redraw(); }
+});
+
+/* ---------- Practice sets and course final tests (P) ---------- */
+function qbPracticeView(key, title, back){
+  const k = P.view, it = P.list[k], c = byId(it.c), q = c.questions[it.qi];
+  return `<p class="small"><a href="${back}">${key === 'mixed' ? 'Practice lab' : esc(title)}</a></p><div class="band qbox">
+    <div class="row" style="justify-content:space-between"><span class="muted small">Question ${k + 1} of ${P.list.length}${key === 'mixed' ? ' · ' + esc(c.title) : ''}</span><span class="tag">${tx('Looking back', 'Revisando')}</span></div>
+    ${qbNote()}${qbPast(c, q, it.order, it.pk, it.tp)}${qbBar('practice')}${qbMap('practice')}</div>`;
+}
+/* Results page: open any question again, and list the ones marked for review. */
+function qbResults(f, F, getQ){
+  const marked = F.list.map((x, k) => [x, k]).filter(([x]) => x.fl);
+  return `<div class="row" style="margin-top:12px"><button class="btn quiet" data-act="qbGo" data-f="${f}" data-i="0">${tx('Go back through every question', 'Revisar cada pregunta')}</button></div>
+    ${qbMap(f)}
+    ${marked.length ? `<section class="sec"><h2>${tx('Marked for review', 'Marcadas para revisar')} (${marked.length})</h2>${marked.map(([x, k]) => { const q = getQ(x); return q ? `<details><summary>${tx('Question', 'Pregunta')} ${k + 1}: ${esc(q.q)}</summary><p style="margin-top:10px"><b>${tx('Answer', 'Respuesta')}:</b> ${esc(q.choices[q.answer])}</p>${q.explanation ? `<p>${esc(q.explanation)}</p>` : ''}${typeof solveHTML === 'function' ? solveHTML(q) : ''}</details>` : ''; }).join('')}</section>` : ''}`;
+}
+
+/* ---------- Unit mastery checks (MC) ---------- */
+function qbMasteryView(c, head){
+  const k = MC.view, x = MC.list[k], q = mQ(c, x);
+  return head + `${meter(pct(MC.done ? MC.list.length : MC.i, MC.list.length))}<div class="row" style="justify-content:space-between"><span class="muted small">${tx('Question', 'Pregunta')} ${k + 1} ${tx('of', 'de')} ${MC.list.length}</span><span class="tag">${tx('Looking back', 'Revisando')}</span></div>
+    ${qbNote()}${qbPast(x.t === 'bank' ? c : null, q, x.order, x.pk)}${qbBar('mastery')}${qbMap('mastery')}</div>`;
+}
+
+/* ---------- Daily review and unit quizzes (RV), flashcards (FC) ---------- */
+function qbReviewView(top){
+  const it = RV.list[RV.view];
+  if (it.kind === 't') return `${top}${qbNote()}<div class="flash on"><div class="front"><span class="tag">${tx('Term', 'Término')}</span><h2 class="qtext" tabindex="-1">${esc(it.t.t)}</h2></div><div class="back"><p>${esc(it.t.d)}</p></div></div>
+    <p class="small">${tx('You rated it', 'Lo calificaste')}: <b>${[tx("Didn't know", 'No lo sabía'), tx('Hard', 'Difícil'), tx('Knew it', 'Lo sabía'), tx('Easy', 'Fácil')][it.g] || '–'}</b></p>${qbBar('review')}${qbMap('review')}</div>`;
+  return `${top}${qbNote()}${qbPast(it.c, it.q, it.order, it.pk, null, 'h2')}${it.li !== undefined ? `<p class="small"><a href="#lesson-${it.c.slug}-${it.li}">${tx('Reread the lesson', 'Releer la lección')}</a></p>` : ''}${qbBar('review')}${qbMap('review')}</div>`;
+}
+function qbCardsView(top){
+  const x = FC.list[FC.view];
+  if (x.choices) return `${top}${qbNote()}${qbPast(null, {q:x.front, choices:x.choices, answer:x.answer, explanation:x.back}, null, x.pk, null, 'h2')}${qbBar('cards')}${qbMap('cards')}</div>`;
+  return `${top}${qbNote()}<div class="flash on"><div class="front"><span class="tag">${tx('Term', 'Término')}</span><h2 class="qtext" tabindex="-1">${esc(x.front)}</h2></div><div class="back"><p>${esc(x.back)}</p></div></div>
+    <p class="small">${tx('You rated it', 'Lo calificaste')}: <b>${[tx("Didn't know", 'No lo sabía'), tx('Hard', 'Difícil'), tx('Knew it', 'Lo sabía'), tx('Easy', 'Fácil')][x.g] || '–'}</b></p>${qbBar('cards')}${qbMap('cards')}</div>`;
+}
+
+/* ---------- Diagnostic (DG): answers hidden until the end, so they can be changed ---------- */
+function dgMap(){
+  return qbMapHTML({n:DG.list.length, cur:DG.review ? -1 : DG.i, act:'dgGo', f:'', st:k => DG.ans[k] === undefined ? '' : DG.ans[k] === -1 ? 'skip' : 'done', flag:k => !!(DG.fl || {})[k], reach:() => true, legend:['done', 'open', 'flag']});
+}
+function dgBar(){
+  const fl = !!(DG.fl || {})[DG.i], last = DG.i + 1 === DG.list.length;
+  return `<div class="qbar noprint" role="group" aria-label="${tx('Move between questions', 'Moverse entre preguntas')}">
+    <button type="button" class="btn quiet" data-act="dgPrev" data-qb="prev" ${DG.i === 0 ? 'disabled' : ''}>${tx('Previous', 'Anterior')}</button>
+    <button type="button" class="btn ghost qflag" data-act="dgFlag" aria-pressed="${fl}">${fl ? '⚑ ' + tx('Marked for review', 'Marcada para revisar') : tx('Mark for review', 'Marcar para revisar')}</button>
+    <button type="button" class="btn ${last ? '' : 'quiet'}" data-act="dgReview">${tx('Review my answers', 'Revisar mis respuestas')}</button></div>`;
+}
+function dgReviewView(c){
+  const n = DG.list.length, ans = DG.list.filter((_, k) => DG.ans[k] !== undefined && DG.ans[k] !== -1).length, skip = DG.list.filter((_, k) => DG.ans[k] === -1).length, open = n - ans - skip, fl = Object.keys(DG.fl || {}).filter(k => DG.fl[k]).length;
+  return `<p class="small"><a href="#course-${c.slug}">${esc(c.title)}</a></p><div class="band qbox"><h1 tabindex="-1">${tx('Review your answers', 'Revisa tus respuestas')}</h1>
+    <p class="muted">${tx('Check anything you are unsure of before you see your results. Select a number to go back to that question and change your answer.', 'Revisa lo que no tengas claro antes de ver tus resultados. Elige un número para volver a esa pregunta y cambiar tu respuesta.')}</p>
+    ${qbCounts([[ans, tx('Answered', 'Respondidas'), 'done'], [skip, tx('"I don\'t know"', '"No lo sé"'), 'skip'], [open, tx('Not answered', 'Sin responder'), 'open'], [fl, tx('Marked for review', 'Marcadas'), 'flag']])}
+    ${dgMap()}
+    ${open ? `<p class="small" role="status">${tx(`${open} question${open === 1 ? ' is' : 's are'} not answered yet. They will count as "I don't know".`, `${open} pregunta${open === 1 ? '' : 's'} sin responder. Contarán como "No lo sé".`)}</p>` : ''}
+    <div class="row" style="margin-top:12px"><button class="btn" data-act="dgSubmit">${tx('See my results', 'Ver mis resultados')}</button><button class="btn quiet" data-act="dgGo" data-i="${Math.max(0, DG.list.findIndex((_, k) => DG.ans[k] === undefined || (DG.fl || {})[k]))}">${tx('Back to the questions', 'Volver a las preguntas')}</button></div></div>`;
+}
+const qbCounts = rows => `<div class="qcounts">${rows.map(([v, l, k]) => `<div class="qcount ${k}"><b>${v}</b><span>${l}</span></div>`).join('')}</div>`;
+Object.assign(A, {
+  dgPrev(){ if (!DG || DG.i === 0) return; DG.review = false; DG.i--; qbShow(); },
+  dgGo(b){ if (!DG) return; DG.review = false; DG.i = Math.max(0, Math.min(DG.list.length - 1, +b.dataset.i)); qbShow(); },
+  dgFlag(){ DG.fl = DG.fl || {}; DG.fl[DG.i] = !DG.fl[DG.i]; redraw(); },
+  dgReview(){ DG.review = true; qbShow(); const h = document.querySelector('#main h1'); if (h) h.focus(); },
+  dgSubmit(){ DG.list.forEach((_, k) => { if (DG.ans[k] === undefined) DG.ans[k] = -1; }); DG.review = false; DG.finish = true; DG.i = DG.list.length - 1; A.dgNext(); }
+});
+
+/* ---------- Keyboard: P goes to the previous question, N to the next one, in every question flow ---------- */
+document.addEventListener('keydown', e => {
+  if (/INPUT|TEXTAREA|SELECT/.test(e.target.tagName) || e.target.isContentEditable || e.altKey || e.ctrlKey || e.metaKey || document.querySelector('.modal')) return;
+  if (!/^#(practice-|mastery-|review$|cards-|diagnostic-)/.test(location.hash)) return;
+  const k = e.key.toLowerCase(), b = k === 'p' ? document.querySelector('#main [data-qb=prev]') : k === 'n' ? document.querySelector('#main [data-qb=next]') : null;
+  if (b && !b.disabled) { e.preventDefault(); b.click(); }
+});
 
 /* ===================== Course status and verification stamp on every course page =====================
    Status is derived from evidence, never typed by hand. The evidence lives in source/evidence.json; catalog.py turns it
