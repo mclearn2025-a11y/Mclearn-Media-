@@ -17,6 +17,13 @@
       learn/media.json on GitHub. Learners then hear your recording, with the device voice still offered as a backup.
       For a Spanish recording use the "Spanish intro recording" box. */
 const INTROS = {
+  management:{en:`Welcome to the Advanced Management Accelerator, a McLearn Media original.
+It is for experienced managers, supervisors who lead other supervisors, department heads, and anyone getting ready for a general management role.
+Six units cover how the parts of a business connect and how to read the financial statements, strategy and the economics of pricing and investment, processes, Lean improvement, performance measures and budgets, leading managers, psychological safety and decisions under pressure, leading change, digital tools and AI, remote teams and partnerships, and a manager-as-coach practice track.
+The last unit puts it all together: a business case, a quarter-long management simulation, and a capstone project on a real challenge you choose.
+Every lesson has a worked example, practice exercises with model answers, a quick check and a task you can use at work. If you are new to leading people, start with the McLearn Leadership course first.
+This is an original McLearn course. It is not academic credit or an executive education credential, and no university or business school has reviewed or endorsed it. Finishing it earns a McLearn Course Completion Record. Let's begin.`},
+
   small_biz_money:{en:`Welcome to Money for Small Business: Start, Price, Fund and Protect, a McLearn Media Financial Literacy course.
 It is for teens and adults who want to start a business, or who already run one, and want the money side to work.
 Six units cover testing an idea and startup costs, business structures and registrations in Mississippi, pricing and break-even, managing cash, funding a business, business taxes and payroll, and protecting what you build.

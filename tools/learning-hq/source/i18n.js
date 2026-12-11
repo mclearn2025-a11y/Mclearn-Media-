@@ -264,6 +264,7 @@ const ES_COURSES = {
   publishing:{title:'Escritura, publicación y narración', tagline:'Desarrolla tu libro desde la primera idea hasta la obra publicada.'},
   ai:{title:'IA y productividad digital', tagline:'Usa la IA y las herramientas digitales bien, con seguridad y con responsabilidad.'},
   leadership:{title:'Liderazgo y comunicación', tagline:'Lidérate a ti mismo, comunícate con claridad y forma equipos sólidos.'},
+  management:{title:'Acelerador de gestión avanzada', tagline:'Dirige todo el negocio: finanzas, operaciones, personas, cambio y coaching para gerentes con experiencia.'},
   autism:{title:'Comprender y vivir con autismo', tagline:'Qué es el autismo, lo que la mayoría no sabe y cómo apoyar a las personas autistas en cada etapa.'},
   black_history:{title:'Historia negra: Antes de Adán, más allá de las cadenas', tagline:'La historia de los pueblos africanos y de la diáspora, desde los orígenes humanos hasta hoy.'},
 };

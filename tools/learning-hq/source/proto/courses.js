@@ -1409,5 +1409,22 @@ People trust leaders whose actions match their stated standards.`,
         objective:"Test whether customers will pay for an idea, estimate startup costs, and decide whether to start small as a side business."
       }
     ]
+  },
+
+  {
+    id:"management",
+    division:"original",
+    category:"Business and management",
+    title:"Advanced Management Accelerator",
+    description:"For experienced managers and future general managers: how finance, operations, people and strategy connect; financial statements and managerial economics; bottlenecks, Lean, scorecards and budgets; leading managers, psychological safety and decisions under pressure; change, digital strategy and responsible AI, remote teams and partnerships; a manager-as-coach track; and a management simulation and action learning capstone.",
+    level:"Advanced",
+    duration:16,
+    lessons:[
+      {
+        title:"How the parts of a business connect",
+        content:`Every organization promises value, delivers it, turns it into money and depends on people. These are four views of one system, so a decision in one function moves the others. Advanced managers trace each decision through all four before approving it.`,
+        objective:"Explain how decisions in one function (sales, operations, finance, people) create effects in the others, and trace one decision through the whole business before approving it."
+      }
+    ]
   }
 ];

@@ -145,6 +145,12 @@ const COVERS = {
     <path d="M250 196c10-30 40-40 30-70s20-44 40-58" ${WS} stroke-width="5" opacity=".5"/>
     <g ${WS} stroke-width="5"><rect x="268" y="138" width="34" height="20" rx="10"/><rect x="318" y="150" width="34" height="20" rx="10" transform="rotate(-24 335 160)" opacity=".8"/></g>
     <path d="M306 146l10 6" stroke="${a}" stroke-width="3"/>`},
+  management:{c:['#14213d','#3d5a80'], a:'#f4c95d', code:'McLearn Original', art:a => `
+    <g ${W} opacity=".22"><rect x="70" y="120" width="34" height="60" rx="3"/><rect x="118" y="96" width="34" height="84" rx="3"/><rect x="166" y="70" width="34" height="110" rx="3"/></g>
+    <path d="M70 112l48-26 48-24 40-28" ${WS} stroke-width="4" opacity=".75"/><path d="M196 34h14v14" ${WS} stroke-width="4" opacity=".75"/>
+    <g ${WS} stroke-width="4" opacity=".85"><circle cx="290" cy="64" r="14"/><path d="M290 78v22"/><path d="M250 132v-14h80v14"/><path d="M290 100v18"/></g>
+    ${[[250,148],[290,148],[330,148]].map(([x,y]) => `<circle cx="${x}" cy="${y}" r="12" fill="${a}" opacity=".9"/>`).join('')}
+    <path d="M230 180h120" ${WS} stroke-width="3" opacity=".5"/>`},
   autism:{c:['#0f2f4a','#2a7f9e'], a:'#ffd36e', code:'McLearn Original', art:a => `
     <g fill="none" stroke-width="12" stroke-linecap="round" opacity=".95">
       <path d="M200 100c-30-46-96-46-96 0s66 46 96 0 96-46 96 0-66 46-96 0" stroke="${a}"/>

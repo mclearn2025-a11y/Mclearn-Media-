@@ -17,6 +17,7 @@ const EXTRA_DEFAULTS = {
   workkeys:{tags:['career','workforce','math','reading'],refs:[['ACT WorkKeys assessments','https://www.act.org/content/act/en/products-and-services/act-workkeys/act-workkeys-assessments.html'],['ACT WorkKeys National Career Readiness Certificate','https://www.act.org/certificate/'],['CareerOneStop: find an American Job Center','https://www.careeronestop.org/']],
     projects:[{title:'Job posting match',prompt:'Find three job postings you want that mention WorkKeys or the NCRC. Write the level each asks for, your current practice estimate on each test, and the gap you will close first.'},{title:'Workplace math from a real project',prompt:'Plan a real task (painting a room, ordering supplies, a delivery route). Write a level 6 or 7 problem with two options and at least two unit conversions, solve it, and show every step.'},{title:'Read and apply a policy',prompt:'Take a real policy from work or school. Write three situations it does not describe directly and decide each one using its wording and purpose, as in Unit 6.'}]},
   black_history:{tags:['history','social studies','high school','homeschool']},
+  management:{tags:['management','leadership','business','operations','finance for managers','strategy','coaching','change management','AI']},
   autism:{tags:['autism','neurodiversity','special education','parents','teachers','AAC','disability rights','Mississippi','homeschool']},
   nbpts_ens:{tags:['teaching','educator','special education','gifted'],refs:[['NBPTS: National Board Certification components','https://www.nbpts.org/certification/components/'],['NBPTS: Exceptional Needs Standards (PDF)','https://www.nbpts.org/wp-content/uploads/2021/09/ECYA-ENS.pdf'],['IRIS Center: free special education modules','https://iris.peabody.vanderbilt.edu/']],
     projects:[{title:'Student profile for the written exercises',prompt:'Write a one-page profile of a real or composite student you teach: strengths, needs, interests, communication, and data you have. Then list which measurement concept, which behavior and which medical scenario you could write about for each of the three Component 1 exercises.'},{title:'Two-assessment comparison',prompt:'Choose a behavior that interferes with a student\'s learning. Pick two assessments, and write one advantage and one limitation of each for this student, then the information you expect to gain.'}]},
@@ -82,6 +83,7 @@ const COURSE_VERSIONS = {
   nbpts_ens:1,
   black_history:1,
   autism:1,
+  management:1,
   financial_literacy:1,
   money_basics:2,
   credit_debt:1,
@@ -138,7 +140,7 @@ const byId = id => courses.find(c => c.id === id);
 const bySlug = s => courses.find(c => c.slug === s);
 const DIV = {
   academic:{name:'Academic Learning & Exam Readiness', short:'Academic & exam prep', blurb:'School subjects, standardized test preparation, educator development and professional knowledge. Exam programs are independent study materials, not official exam products.'},
-  original:{name:'Original McLearn Media Learning', short:'McLearn Media originals', blurb:'Courses created and owned by McLearn Media: entrepreneurship, filmmaking, music, publishing, AI, leadership and Black history, built around real projects.'},
+  original:{name:'Original McLearn Media Learning', short:'McLearn Media originals', blurb:'Courses created and owned by McLearn Media: entrepreneurship, filmmaking, music, publishing, AI, leadership, advanced management and Black history, built around real projects.'},
   finance:{name:'Financial Literacy', short:'Financial literacy', blurb:'Money skills for real life: budgeting and saving, credit and debt, paying for college, investing basics, taxes and money for small business, with free calculators that run on your device. Education only, not financial, tax or legal advice.'}
 };
 const DIVCLS = d => d === 'academic' ? 'acad' : d === 'finance' ? 'fin' : 'orig';

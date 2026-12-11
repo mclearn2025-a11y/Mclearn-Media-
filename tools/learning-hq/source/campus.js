@@ -18,7 +18,7 @@ const SCHOOLS = [
     tools:[['aidfinder', 'Grant and scholarship finder'], ['mississippi', 'Mississippi pathways'], ['testday', 'Test-day toolkit']]},
   {id:'business', icon:'finance', tint:'s-biz', name:['School of Business and Money', 'Escuela de Negocios y Dinero'],
     blurb:['Start and lead a business, and manage money for life: budgets, credit, college, investing and taxes.', 'Empieza y dirige un negocio, y maneja tu dinero: presupuesto, crédito, universidad, inversión e impuestos.'],
-    ids:['entrepreneurship', 'leadership', 'small_biz_money', 'financial_literacy', 'money_basics', 'credit_debt', 'college_pay', 'investing_basics', 'taxes101'],
+    ids:['entrepreneurship', 'leadership', 'management', 'small_biz_money', 'financial_literacy', 'money_basics', 'credit_debt', 'college_pay', 'investing_basics', 'taxes101'],
     tools:[['moneytools', 'Money tools'], ['aidfinder', 'Grant and scholarship finder']]},
   {id:'arts', icon:'original', tint:'s-arts', name:['School of Creative Arts', 'Escuela de Artes Creativas'],
     blurb:['Film, music and writing, taught through real projects you can finish and share.', 'Cine, música y escritura, con proyectos reales que puedes terminar y compartir.'],
