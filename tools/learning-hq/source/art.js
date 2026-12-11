@@ -145,6 +145,13 @@ const COVERS = {
     <path d="M250 196c10-30 40-40 30-70s20-44 40-58" ${WS} stroke-width="5" opacity=".5"/>
     <g ${WS} stroke-width="5"><rect x="268" y="138" width="34" height="20" rx="10"/><rect x="318" y="150" width="34" height="20" rx="10" transform="rotate(-24 335 160)" opacity=".8"/></g>
     <path d="M306 146l10 6" stroke="${a}" stroke-width="3"/>`},
+  autism:{c:['#0f2f4a','#2a7f9e'], a:'#ffd36e', code:'McLearn Original', art:a => `
+    <g fill="none" stroke-width="12" stroke-linecap="round" opacity=".95">
+      <path d="M200 100c-30-46-96-46-96 0s66 46 96 0 96-46 96 0-66 46-96 0" stroke="${a}"/>
+    </g>
+    <path d="M200 100c-30-46-96-46-96 0s66 46 96 0" ${WS} stroke-width="3" opacity=".45"/>
+    ${[[60,44],[340,40],[54,160],[346,158],[120,24],[282,176]].map(([x,y], i) => `<circle cx="${x}" cy="${y}" r="${6 + (i % 3) * 3}" ${i % 2 ? W : `fill="${a}"`} opacity=".8"/>`).join('')}
+    <g ${WS} stroke-width="3" opacity=".6"><path d="M150 176h100"/><rect x="176" y="150" width="48" height="20" rx="6"/></g>`},
   leadership:{c:['#5a2a10','#d68a2e'], a:'#fff1c9', code:'McLearn Original', art:a => `
     <path d="M30 180 140 70l46 46 54-74 140 138z" ${W} opacity=".22"/><path d="M200 70 240 42l32 44" fill="${a}" opacity=".9"/>
     <path d="M240 42V8" ${WS} stroke-width="3"/><path d="M240 8h34l-8 9 8 9h-34" fill="${a}"/>

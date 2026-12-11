@@ -1276,6 +1276,23 @@ People trust leaders whose actions match their stated standards.`,
   },
 
   {
+    id:"autism",
+    division:"original",
+    category:"Health and human development",
+    title:"Understanding and Living with Autism",
+    description:"Everything to know, and what most people don't know, about autism and living with autism: diagnosis, history and myths, sensory needs, communication and AAC, supports and the ABA debate, school rights under IDEA and 504 with Mississippi contacts, and adult life. For families, teachers, autistic teens and adults. Education, not diagnosis.",
+    level:"Beginner to intermediate",
+    duration:12,
+    lessons:[
+      {
+        title:"Autism: a different way of developing",
+        content:`Autism is a lifelong neurodevelopmental condition. The CDC's 2022 data found about 1 in 31 eight-year-olds had been identified as autistic. Each autistic person has their own mix of strengths and support needs.`,
+        objective:"Describe autism as a lifelong neurodevelopmental difference and explain what spectrum means."
+      }
+    ]
+  },
+
+  {
     id:"financial_literacy",
     division:"finance",
     category:"Personal finance",

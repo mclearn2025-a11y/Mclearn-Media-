@@ -54,6 +54,7 @@ const HS_MAP = {
   ai:['Technology', '9-12', 'Using AI tools well and safely for school, work and projects.'],
   leadership:['Electives and life skills', '9-12', 'Leading yourself and others: goals, communication, teams and service.'],
   black_history:['Social studies and history', '9-12', 'Black history for high school, built from "Before Adam, Beyond the Chains", with its 36-week pacing.'],
+  autism:['parent', '', 'For the parent-teacher of an autistic child: diagnosis, communication and AAC, sensory needs, IEP and 504 rights, and planning for adult life.'],
   for890:['parent', '', 'For the parent-teacher: how reading develops and how to teach phonics, fluency, vocabulary and comprehension.'],
   praxis5205:['parent', '', 'For the parent-teacher: teaching reading in the elementary years.'],
   praxis_plt:['parent', '', 'For the parent-teacher: planning lessons, managing learning time and checking understanding.'],

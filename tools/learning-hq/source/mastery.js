@@ -49,6 +49,7 @@ const UNIT_CATS = {
   publishing:[['Storytelling craft'], ['Drafting and revision'], ['Drafting and revision'], ['Traditional publishing'], ['Self-publishing'], ['Author platform and marketing', 'Writing career and rights']],
   ai:[['Digital productivity'], ['Understanding AI'], ['Prompting'], ['AI at work and school'], ['Responsible AI'], ['Automation and workflows']],
   leadership:[['Leading yourself'], ['Communication'], ['Feedback and coaching'], ['Teams and trust'], ['Decisions and conflict'], ['Leading change and growth']],
+  autism:[['What autism is'], ['History, myths and ways of seeing autism'], ['Senses, stress and health'], ['Communication and connection'], ['Support, treatment and school rights'], ['Living with autism across a lifetime']],
   black_history:[['Human origins and the Nile'], ['African science and technology'], ['Kings, queens and empires'], ['Africans in Europe and the medieval world'], ['The Americas and Afro-Indigenous history'], ['The paper trail: law, the slave trade and colonization'], ['Hard truths and the wider diaspora'], ['Freedom won: Maroons, Haiti and Adwa'], ['Resistance, Reconstruction and Mississippi'], ['Pan-Africanism, Mississippi frontlines and today']]
 };
 const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
