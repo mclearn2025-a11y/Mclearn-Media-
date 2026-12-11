@@ -9610,7 +9610,7 @@ V.studyhelp = () => {
 };
 /* Made by McLearn: the person's own apps. Edit this list to add, rename or relink an app. */
 const MCLEARN_APPS = [
-  {name:"McLearn's AAC board (working name Speakeasy)", es_name:'Tablero de CAA de McLearn (nombre provisional Speakeasy)', url:'https://communara.mclearn2025.workers.dev/',
+  {name:"Communara, McLearn's AAC board", es_name:'Communara, el tablero de CAA de McLearn', url:'https://communara.mclearn2025.workers.dev/',
    en:'A communication board for people who do not speak or speak only part of the time: tap words and pictures and it speaks your message aloud.',
    es:'Un tablero de comunicación para personas que no hablan o hablan solo a veces: toca palabras e imágenes y dice tu mensaje en voz alta.'},
   {name:'Music by MP', es_name:'Música de MP', url:'https://mclearn-songs.mclearn2025.workers.dev/',

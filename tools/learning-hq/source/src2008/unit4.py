@@ -1,6 +1,6 @@
 UNIT = {
 "title": "Communication and connection",
-"summary": "How autistic people communicate, including echolalia, literal language and eye contact; augmentative and alternative communication (AAC) for nonspeaking and part-time speaking people, with McLearn's free Speakeasy board as a practice example; friendship, relationships and bullying; and practical communication supports for home, school and work.",
+"summary": "How autistic people communicate, including echolalia, literal language and eye contact; augmentative and alternative communication (AAC) for nonspeaking and part-time speaking people, with McLearn's free Communara board as a practice example; friendship, relationships and bullying; and practical communication supports for home, school and work.",
 "lessons": [
 {
 "title": "How autistic people communicate",
@@ -93,7 +93,7 @@ Aided language modeling. Children learn spoken language by hearing thousands of 
 
 Core vocabulary. Research on everyday speech finds that a few hundred common words make up most of what people say. These core words (I, want, more, go, stop, help, like, not, you, what, that) work in many situations. Fringe words (crackers, Grandma, dinosaur) are specific to topics. Strong AAC systems give quick access to core words in a consistent layout so motor memory builds, plus groups of fringe words. Many systems color-code words by type. A common system is the Fitzgerald key (and modified versions): for example, people words in yellow, action words in green, describing words in blue, and nouns in orange.
 
-A McLearn example: Speakeasy. McLearn Media's founder built Speakeasy, a free AAC board that runs in a web browser. It has a core word board, word groups, ready-made phrases, a keyboard for spelling, a message strip that speaks the sentence aloud, and Fitzgerald-style colors. You can open it from this lesson's sources to practice aided language modeling or to explore how AAC works. Like any app, it is a starting point: a speech-language pathologist (SLP) should lead an AAC evaluation to match the person to the right system and vocabulary.
+A McLearn example: Communara. McLearn Media's founder built Communara, a free AAC board that runs in a web browser. It has a core word board, word groups, ready-made phrases, a keyboard for spelling, a message strip that speaks the sentence aloud, and Fitzgerald-style colors. You can open it from this lesson's sources to practice aided language modeling or to explore how AAC works. Like any app, it is a starting point: a speech-language pathologist (SLP) should lead an AAC evaluation to match the person to the right system and vocabulary.
 
 Getting an AAC system. Steps: ask the school or a clinic for an AAC evaluation by an SLP; try systems before buying; ask about funding. Under IDEA, schools must consider whether a student needs assistive technology, and must provide it (including for home use, if the IEP team decides it is needed) when it is necessary for a free appropriate public education. Speech-generating devices can also be covered as durable medical equipment by Medicaid and many insurers, with an SLP evaluation and a doctor's prescription.
 
@@ -115,7 +115,7 @@ No one says "Show me!" or "Touch it!" Ezra is surrounded by models and every mes
 {"t": "Fitzgerald key", "d": "A color-coding system for word types on AAC boards, such as people words yellow and action words green."},
 {"t": "Authorship", "d": "Whether a message truly comes from the person, which can be tested by asking for information the partner does not know."},
 ],
-"apply": "Open a free AAC board (such as McLearn's Speakeasy, linked in this lesson's sources) or print a simple core word board. Practice aided language modeling during one real routine for a week (snack, play or getting dressed), logging the words you modeled and any messages the person sent.",
+"apply": "Open a free AAC board (such as McLearn's Communara, linked in this lesson's sources) or print a simple core word board. Practice aided language modeling during one real routine for a week (snack, play or getting dressed), logging the words you modeled and any messages the person sent.",
 "practice": [
 {"task": "A parent worries that using a tablet AAC app will stop their 3-year-old from talking. What does research say?", "answer": "Research reviews show AAC does not prevent speech, and some children speak more after starting AAC. There are no prerequisites, so starting early is recommended."},
 {"task": "A child uses single words on AAC. Write two models that are one step above that level.", "answer": "Examples: \"WANT JUICE,\" \"GO OUTSIDE,\" \"MORE BUBBLES\" (two-word phrases)."},
@@ -126,7 +126,7 @@ No one says "Show me!" or "Touch it!" Ezra is surrounded by models and every mes
 {"q": "Which is the best example of aided language modeling?", "choices": ["Saying \"Touch it!\" until the child presses a button", "Pointing to GO and OUTSIDE on the board while saying \"Let's go outside\"", "Taking the device away during dinner", "Waiting until the child can talk"], "answer": 1, "explanation": "Modeling means partners use the system while talking, without demands."},
 {"q": "Why did ASHA's 2018 position statements recommend against facilitated communication?", "choices": ["It costs too much", "Controlled tests showed messages came from facilitators, not the disabled person", "It uses tablets", "It is too new"], "answer": 1, "explanation": "Authorship tests repeatedly showed facilitator influence."},
 ],
-"sources": [["ASHA: Augmentative and alternative communication (Practice Portal)", "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/"], ["ASHA: Position statements on facilitated communication and the rapid prompting method", "https://www.asha.org/about/press-room/fc-and-rpm/"], ["Speakeasy: McLearn Media's free AAC board (web app)", "https://communara.mclearn2025.workers.dev/"]],
+"sources": [["ASHA: Augmentative and alternative communication (Practice Portal)", "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/"], ["ASHA: Position statements on facilitated communication and the rapid prompting method", "https://www.asha.org/about/press-room/fc-and-rpm/"], ["Communara: McLearn Media's free AAC board (web app)", "https://communara.mclearn2025.workers.dev/"]],
 },
 {
 "title": "Friendship, relationships and bullying",
