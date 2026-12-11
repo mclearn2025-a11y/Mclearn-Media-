@@ -1324,5 +1324,22 @@ People trust leaders whose actions match their stated standards.`,
         objective:"Define credit, compare revolving, installment and open credit, calculate the cost of borrowing, and explain who uses credit information and why."
       }
     ]
+  },
+
+  {
+    id:"college_pay",
+    division:"finance",
+    category:"Personal finance",
+    title:"Paying for College: Aid, Scholarships and Smart Borrowing",
+    description:"The real cost of college and training, the FAFSA, grants, Mississippi state aid and scholarships, federal and private student loans after the 2026 changes, repayment and forgiveness, and finishing on time, ending with your own college funding plan. Education only, not financial advice.",
+    level:"Beginner",
+    duration:12,
+    lessons:[
+      {
+        title:"The real cost of college and training",
+        content:"The cheapest degree is the one you finish.",
+        objective:"Break down cost of attendance, distinguish sticker price from net price, and compare costs across community colleges, public and private universities and career training."
+      }
+    ]
   }
 ];

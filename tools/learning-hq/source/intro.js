@@ -17,6 +17,13 @@
       learn/media.json on GitHub. Learners then hear your recording, with the device voice still offered as a backup.
       For a Spanish recording use the "Spanish intro recording" box. */
 const INTROS = {
+  college_pay:{en:`Welcome to Paying for College: Aid, Scholarships and Smart Borrowing, a McLearn Media Financial Literacy course.
+It is for high school students, families and adults heading back to school who want to pay for college or career training without taking on more debt than they can handle.
+Six units cover the real cost of college, the FAFSA, federal grants, Mississippi state aid and scholarships, federal and private student loans after the July 2026 changes, repayment plans and forgiveness, and how to budget, avoid scams and finish on time.
+Every lesson has a worked example with real numbers, a quick check and a task that builds your own college funding plan. Money math questions show step-by-step solutions, and the free aid finder and loan tools let you try your own numbers, which never leave your device.
+Use estimates if you like, and never type account numbers, passwords, your FSA ID or your Social Security number into the app.
+This course is education, not financial advice. It does not recommend schools or lenders or match you with loans. Finishing it is a McLearn learning record, not academic credit. Let's begin.`},
+
   credit_debt:{en:`Welcome to Credit and Debt: Build Credit, Borrow Wisely, Get Out of Debt, a McLearn Media Financial Literacy course.
 It is for anyone who wants to understand credit scores, avoid expensive borrowing, or get out of debt, whether you are starting with no credit or rebuilding after a setback.
 Six units cover how credit reports and scores work and your rights, building credit from scratch, credit cards and how their interest is figured, loans for cars, homes and emergencies, paying off debt with a plan, and dealing with collectors, lawsuits and recovery.
