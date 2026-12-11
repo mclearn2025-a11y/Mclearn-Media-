@@ -685,6 +685,20 @@ function render(){
     const m = $('#main'); if (m) m.innerHTML = `<div class="band"><h1 tabindex="-1">This page could not be opened</h1><p class="muted">The link may be out of date, or the page needs something you have not started yet. Your progress is safe.</p><div class="row"><a class="btn" href="#home">Go to Home</a><a class="btn quiet" href="#explore">Browse courses</a></div></div>`;
   }
 }
+/* A link that matches no screen (a typo, an old bookmark, a renamed course) gets a clear message instead of
+   silently showing Home. Only links shaped like a course or tool route (course-..., lesson-..., a course tool, group/...) count;
+   anything else, such as an in-page anchor, still falls back to Home as before. If it looks like a course link, the closest course is offered ("praxis-5355" finds
+   "praxis5355"). */
+V.notFound = h => {
+  const squash = s => String(s).toLowerCase().replace(/[^a-z0-9]/g, '');
+  const m = h.match(/^lesson-(.+)-\d+$/) || h.match(/^[a-z]+-(.+)$/), want = m ? squash(m[1]) : squash(h);
+  const guess = want.length > 2 && (courses.find(c => squash(c.slug) === want || squash(c.id) === want)
+    || courses.find(c => want.length > 4 && (squash(c.slug).includes(want) || want.includes(squash(c.slug)))));
+  return `<section class="band"><h1 tabindex="-1">Page not found</h1>
+    <p class="reading">We couldn't find the page <b>${esc(h)}</b>. The link may have a typo, or the page may have moved.</p>
+    ${guess ? `<p class="reading">Did you mean <a href="#course-${esc(guess.slug)}">${esc(guess.title)}</a>?</p>` : ''}
+    <div class="row"><a class="btn" href="#home">Go to Home</a><a class="btn quiet" href="#explore">Browse all courses</a></div></section>`;
+};
 function renderScreen(){
   const h = decodeURIComponent(location.hash.slice(1)) || 'home';
   let html, nav = h, title;
@@ -701,6 +715,7 @@ function renderScreen(){
   else if ((m = h.match(/^practice-(.+)$/)) && (m[1] === 'mixed' || bySlug(m[1]))) { html = V.practice(m[1]); nav = 'practice'; }
   else if ((m = h.match(/^([a-z]+)-(.+)$/)) && CV[m[1]] && bySlug(m[2])) { const c = bySlug(m[2]); html = CV[m[1]](c); nav = m[1] === 'professor' ? 'professor' : ['tutor','voicequiz'].includes(m[1]) ? 'tutor' : 'coach'; title = c.title; }
   else if ((m = h.match(/^([a-z]+)\/(.+)$/)) && PV[m[1]]) { html = PV[m[1]](m[2]); nav = ({group:'groups', join:'groups', org:'school', orgjoin:'school', cert:'achievements', bonus:'rewards', p:'portfolio', instructor:'instructor', hs:'homeschool'})[m[1]] || 'home'; }
+  else if (((m = h.match(/^([a-z]+)-./)) && (['course','lesson','practice'].includes(m[1]) || CV[m[1]])) || ((m = h.match(/^([a-z]+)\//)) && PV[m[1]])) { html = V.notFound(h); nav = ''; title = 'Page not found'; }
   else { html = V.home(); nav = 'home'; }
   const main = $('#main'); main.innerHTML = html;
   document.querySelectorAll('.nav a,.tabs a').forEach(a => a.getAttribute('href') === '#' + nav ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));

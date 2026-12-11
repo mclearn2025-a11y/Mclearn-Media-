@@ -200,7 +200,7 @@ function masteryChart(rows){
 }
 
 /* ---------- Dashboard picture ---------- */
-const HERO = `<svg class="heroart" viewBox="0 0 440 300" role="img" aria-label="Illustration of the McLearn Media learning headquarters: an academic wing and an originals wing joined by a central tower, with a path leading to the door">
+const HERO = `<svg class="heroart" viewBox="0 0 440 300" role="img" aria-label="Illustration of the McLearn Media learning headquarters: an academic wing, an originals wing and a central financial literacy tower, with a path leading to the door">
 <defs><linearGradient id="hqSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky1)"/><stop offset="1" stop-color="var(--sky2)"/></linearGradient>
 <linearGradient id="hqTower" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--brand)"/><stop offset="1" stop-color="var(--brand-deep)"/></linearGradient></defs>
 <rect x="8" y="8" width="424" height="284" rx="28" fill="url(#hqSky)"/>
@@ -218,7 +218,7 @@ const HERO = `<svg class="heroart" viewBox="0 0 440 300" role="img" aria-label="
 <rect x="202" y="190" width="36" height="40" rx="18" fill="var(--paper)"/>
 <path d="M220 230c-6 18-40 28-36 62h72c4-34-30-44-36-62z" fill="var(--path)"/>
 <g fill="var(--sage-deep)"><circle cx="30" cy="214" r="14"/><circle cx="418" cy="212" r="16"/><circle cx="252" cy="246" r="7"/></g>
-<g font-family="Inter Variable,system-ui,sans-serif" font-size="12" font-weight="600" fill="var(--ink)" text-anchor="middle"><text x="102" y="250">Academic</text><text x="338" y="250">Originals</text></g>
+<g font-family="Inter Variable,system-ui,sans-serif" font-size="12" font-weight="600" fill="var(--ink)" text-anchor="middle"><text x="102" y="250">Academic</text><text x="338" y="250">Originals</text><text x="220" y="284">Financial literacy</text></g>
 <g fill="var(--gold)"><path d="M120 40l3 8 8 1-6 5 2 8-7-5-7 5 2-8-6-5 8-1z"/><circle cx="160" cy="28" r="3"/><circle cx="300" cy="104" r="2.5"/></g>
 </svg>`;
 
@@ -261,9 +261,9 @@ if (V.insights) {
 /* Spanish interface: the visual layer's own words (i18n.js translates them after each screen is drawn). */
 if (typeof ES === 'object' && typeof ES_PATTERNS === 'object') {
   Object.assign(ES, {
-    'McLearn Original':'Original de McLearn', 'Test 890':'Prueba 890', 'Originals':'Originales', 'Exam prep':'Preparación de exámenes',
-    'Illustration of the McLearn Media learning headquarters: an academic wing and an originals wing joined by a central tower, with a path leading to the door':
-      'Ilustración del centro de aprendizaje de McLearn Media: un ala académica y un ala de originales unidas por una torre central, con un camino hasta la puerta'
+    'McLearn Original':'Original de McLearn', 'Test 890':'Prueba 890', 'Originals':'Originales', 'Financial literacy':'Educación financiera', 'Exam prep':'Preparación de exámenes',
+    'Illustration of the McLearn Media learning headquarters: an academic wing, an originals wing and a central financial literacy tower, with a path leading to the door':
+      'Ilustración del centro de aprendizaje de McLearn Media: un ala académica, un ala de originales y una torre central de educación financiera, con un camino hasta la puerta'
   });
   ES_PATTERNS.push(
     [/^likely range · target (\d+)%$/, (m, a) => `rango probable · meta ${a}%`],

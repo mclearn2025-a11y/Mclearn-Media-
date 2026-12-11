@@ -3002,6 +3002,20 @@ function render(){
     const m = $('#main'); if (m) m.innerHTML = `<div class="band"><h1 tabindex="-1">This page could not be opened</h1><p class="muted">The link may be out of date, or the page needs something you have not started yet. Your progress is safe.</p><div class="row"><a class="btn" href="#home">Go to Home</a><a class="btn quiet" href="#explore">Browse courses</a></div></div>`;
   }
 }
+/* A link that matches no screen (a typo, an old bookmark, a renamed course) gets a clear message instead of
+   silently showing Home. Only links shaped like a course or tool route (course-..., lesson-..., a course tool, group/...) count;
+   anything else, such as an in-page anchor, still falls back to Home as before. If it looks like a course link, the closest course is offered ("praxis-5355" finds
+   "praxis5355"). */
+V.notFound = h => {
+  const squash = s => String(s).toLowerCase().replace(/[^a-z0-9]/g, '');
+  const m = h.match(/^lesson-(.+)-\d+$/) || h.match(/^[a-z]+-(.+)$/), want = m ? squash(m[1]) : squash(h);
+  const guess = want.length > 2 && (courses.find(c => squash(c.slug) === want || squash(c.id) === want)
+    || courses.find(c => want.length > 4 && (squash(c.slug).includes(want) || want.includes(squash(c.slug)))));
+  return `<section class="band"><h1 tabindex="-1">Page not found</h1>
+    <p class="reading">We couldn't find the page <b>${esc(h)}</b>. The link may have a typo, or the page may have moved.</p>
+    ${guess ? `<p class="reading">Did you mean <a href="#course-${esc(guess.slug)}">${esc(guess.title)}</a>?</p>` : ''}
+    <div class="row"><a class="btn" href="#home">Go to Home</a><a class="btn quiet" href="#explore">Browse all courses</a></div></section>`;
+};
 function renderScreen(){
   const h = decodeURIComponent(location.hash.slice(1)) || 'home';
   let html, nav = h, title;
@@ -3018,6 +3032,7 @@ function renderScreen(){
   else if ((m = h.match(/^practice-(.+)$/)) && (m[1] === 'mixed' || bySlug(m[1]))) { html = V.practice(m[1]); nav = 'practice'; }
   else if ((m = h.match(/^([a-z]+)-(.+)$/)) && CV[m[1]] && bySlug(m[2])) { const c = bySlug(m[2]); html = CV[m[1]](c); nav = m[1] === 'professor' ? 'professor' : ['tutor','voicequiz'].includes(m[1]) ? 'tutor' : 'coach'; title = c.title; }
   else if ((m = h.match(/^([a-z]+)\/(.+)$/)) && PV[m[1]]) { html = PV[m[1]](m[2]); nav = ({group:'groups', join:'groups', org:'school', orgjoin:'school', cert:'achievements', bonus:'rewards', p:'portfolio', instructor:'instructor', hs:'homeschool'})[m[1]] || 'home'; }
+  else if (((m = h.match(/^([a-z]+)-./)) && (['course','lesson','practice'].includes(m[1]) || CV[m[1]])) || ((m = h.match(/^([a-z]+)\//)) && PV[m[1]])) { html = V.notFound(h); nav = ''; title = 'Page not found'; }
   else { html = V.home(); nav = 'home'; }
   const main = $('#main'); main.innerHTML = html;
   document.querySelectorAll('.nav a,.tabs a').forEach(a => a.getAttribute('href') === '#' + nav ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
@@ -3951,8 +3966,32 @@ const STOP = new Set('a an and are as at be been but by can do does for from has
 const stem = w => w.length > 5 && w.endsWith('ies') ? w.slice(0, -3) + 'y' : w.length > 5 && w.endsWith('ing') ? w.slice(0, -3) : w.length > 4 && w.endsWith('ed') ? w.slice(0, -2) : w.length > 4 && w.endsWith('es') ? w.slice(0, -2) : w.length > 3 && w.endsWith('s') && !w.endsWith('ss') ? w.slice(0, -1) : w;
 const toks = t => lc(t).replace(/[^a-z0-9\s-]/g, ' ').split(/[\s-]+/).filter(w => w.length > 1 && !STOP.has(w)).map(stem);
 const firstSentence = p => (String(p).match(/^[\s\S]*?[.!?](?=\s|$)/) || [p])[0].trim();
-/* "Lesson in 60 seconds": the opening sentence of each paragraph, which is where these lessons put the main idea. */
-const keyIdeas = (l, n) => String(l.content || '').split(/\n\s*\n/).map(p => p.trim()).filter(p => p.length > 60 && !/^(%chart|\||#)/.test(p)).map(firstSentence).slice(0, n || 6);
+/* "Lesson in 60 seconds": the main idea of each paragraph. Lessons usually open a paragraph with its main idea, but
+   many open with a short label ("Naming (1911 to 1944).", "Three common patterns.") or a lead-in that ends in a colon.
+   Those are skipped, and the first full sentence after them (a list item counts) is used instead. A paragraph with no
+   full sentence is left out, and repeated ideas are dropped. (No regex lookbehind: older iPhones cannot parse it.) */
+const ideaWords = t => t.split(/\s+/).filter(Boolean).length;
+const IDEA_ABBR = /\b(U\.S|e\.g|i\.e|vs|etc|Dr|Mr|Mrs|Ms|St|No|approx)\./g;
+const isListLine = x => /^\s*([-*\u2022]|\d+[.)])\s+/.test(x);
+/* A paragraph's sentences in order, as [sentence, isHeading]. The opening line counts as a heading when a list follows it. */
+function ideaSentences(p){
+  const lines = String(p).split('\n').filter(x => x.trim()), out = [];
+  lines.forEach((line, k) => {
+    const body = line.replace(/^\s*([-*\u2022]|\d+[.)])\s+/, '').replace(IDEA_ABBR, m => m.replace(/\./g, '\u2024')).replace(/(\d)\.(\d)/g, '$1\u2024$2').trim();
+    const parts = (body.match(/[^.!?]+[.!?]+["\u201d')\]]*|[^.!?]+$/g) || [body]).map(x => x.replace(/\u2024/g, '.').trim()).filter(Boolean);
+    const head = k === 0 && lines.length > 1 && isListLine(lines[1]) && parts.length === 1;
+    parts.forEach(t => out.push([t, head]));
+  });
+  return out;
+}
+const isLabel = ([t, head]) => head || ideaWords(t) < 6 || /:\s*$/.test(t) || (/\?["\u201d')]*$/.test(t) && ideaWords(t) < 10) || (ideaWords(t) <= 8 && t.includes(':') && (ideaWords(t.split(':')[0]) <= 3 || ideaWords(t.split(':').slice(1).join(':')) <= 3));
+function keyIdeas(l, n){
+  const seen = new Set();
+  return String(l.content || '').split(/\n\s*\n/).map(p => p.trim()).filter(p => p.length > 60 && !/^(%chart|\||#)/.test(p))
+    .map(p => (ideaSentences(p).find(x => !isLabel(x)) || [])[0])
+    .filter(t => t && !seen.has(t.toLowerCase()) && seen.add(t.toLowerCase()))
+    .slice(0, n || 6);
+}
 
 const PIDX = {};
 function profIndex(c){
@@ -4506,6 +4545,7 @@ function studyAfterRender(){
    To add another language later, add a dictionary like ES and an entry to LANGS. */
 const LANGS = [['en', 'English'], ['es', 'Español']];
 const ES = {
+  'Page not found':'Página no encontrada', "We couldn't find the page":'No encontramos la página', '. The link may have a typo, or the page may have moved.':'. Puede que el enlace tenga un error o que la página se haya movido.', 'Did you mean':'¿Quisiste decir', 'Go to Home':'Ir al inicio', 'Browse all courses':'Ver todos los cursos',
   'Translation (Spanish wording)':'Traducción (redacción en español)',
   // Navigation, header, footer
   'Home':'Inicio', 'Explore':'Explorar', 'Academic & exam prep':'Académico y preparación de exámenes', 'McLearn originals':'Originales de McLearn',
@@ -8251,7 +8291,7 @@ function masteryChart(rows){
 }
 
 /* ---------- Dashboard picture ---------- */
-const HERO = `<svg class="heroart" viewBox="0 0 440 300" role="img" aria-label="Illustration of the McLearn Media learning headquarters: an academic wing and an originals wing joined by a central tower, with a path leading to the door">
+const HERO = `<svg class="heroart" viewBox="0 0 440 300" role="img" aria-label="Illustration of the McLearn Media learning headquarters: an academic wing, an originals wing and a central financial literacy tower, with a path leading to the door">
 <defs><linearGradient id="hqSky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky1)"/><stop offset="1" stop-color="var(--sky2)"/></linearGradient>
 <linearGradient id="hqTower" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--brand)"/><stop offset="1" stop-color="var(--brand-deep)"/></linearGradient></defs>
 <rect x="8" y="8" width="424" height="284" rx="28" fill="url(#hqSky)"/>
@@ -8269,7 +8309,7 @@ const HERO = `<svg class="heroart" viewBox="0 0 440 300" role="img" aria-label="
 <rect x="202" y="190" width="36" height="40" rx="18" fill="var(--paper)"/>
 <path d="M220 230c-6 18-40 28-36 62h72c4-34-30-44-36-62z" fill="var(--path)"/>
 <g fill="var(--sage-deep)"><circle cx="30" cy="214" r="14"/><circle cx="418" cy="212" r="16"/><circle cx="252" cy="246" r="7"/></g>
-<g font-family="Inter Variable,system-ui,sans-serif" font-size="12" font-weight="600" fill="var(--ink)" text-anchor="middle"><text x="102" y="250">Academic</text><text x="338" y="250">Originals</text></g>
+<g font-family="Inter Variable,system-ui,sans-serif" font-size="12" font-weight="600" fill="var(--ink)" text-anchor="middle"><text x="102" y="250">Academic</text><text x="338" y="250">Originals</text><text x="220" y="284">Financial literacy</text></g>
 <g fill="var(--gold)"><path d="M120 40l3 8 8 1-6 5 2 8-7-5-7 5 2-8-6-5 8-1z"/><circle cx="160" cy="28" r="3"/><circle cx="300" cy="104" r="2.5"/></g>
 </svg>`;
 
@@ -8312,9 +8352,9 @@ if (V.insights) {
 /* Spanish interface: the visual layer's own words (i18n.js translates them after each screen is drawn). */
 if (typeof ES === 'object' && typeof ES_PATTERNS === 'object') {
   Object.assign(ES, {
-    'McLearn Original':'Original de McLearn', 'Test 890':'Prueba 890', 'Originals':'Originales', 'Exam prep':'Preparación de exámenes',
-    'Illustration of the McLearn Media learning headquarters: an academic wing and an originals wing joined by a central tower, with a path leading to the door':
-      'Ilustración del centro de aprendizaje de McLearn Media: un ala académica y un ala de originales unidas por una torre central, con un camino hasta la puerta'
+    'McLearn Original':'Original de McLearn', 'Test 890':'Prueba 890', 'Originals':'Originales', 'Financial literacy':'Educación financiera', 'Exam prep':'Preparación de exámenes',
+    'Illustration of the McLearn Media learning headquarters: an academic wing, an originals wing and a central financial literacy tower, with a path leading to the door':
+      'Ilustración del centro de aprendizaje de McLearn Media: un ala académica, un ala de originales y una torre central de educación financiera, con un camino hasta la puerta'
   });
   ES_PATTERNS.push(
     [/^likely range · target (\d+)%$/, (m, a) => `rango probable · meta ${a}%`],

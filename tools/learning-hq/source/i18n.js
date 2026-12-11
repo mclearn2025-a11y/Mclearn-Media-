@@ -10,6 +10,7 @@
    To add another language later, add a dictionary like ES and an entry to LANGS. */
 const LANGS = [['en', 'English'], ['es', 'Español']];
 const ES = {
+  'Page not found':'Página no encontrada', "We couldn't find the page":'No encontramos la página', '. The link may have a typo, or the page may have moved.':'. Puede que el enlace tenga un error o que la página se haya movido.', 'Did you mean':'¿Quisiste decir', 'Go to Home':'Ir al inicio', 'Browse all courses':'Ver todos los cursos',
   'Translation (Spanish wording)':'Traducción (redacción en español)',
   // Navigation, header, footer
   'Home':'Inicio', 'Explore':'Explorar', 'Academic & exam prep':'Académico y preparación de exámenes', 'McLearn originals':'Originales de McLearn',

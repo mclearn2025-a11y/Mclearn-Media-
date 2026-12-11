@@ -10,8 +10,32 @@ const STOP = new Set('a an and are as at be been but by can do does for from has
 const stem = w => w.length > 5 && w.endsWith('ies') ? w.slice(0, -3) + 'y' : w.length > 5 && w.endsWith('ing') ? w.slice(0, -3) : w.length > 4 && w.endsWith('ed') ? w.slice(0, -2) : w.length > 4 && w.endsWith('es') ? w.slice(0, -2) : w.length > 3 && w.endsWith('s') && !w.endsWith('ss') ? w.slice(0, -1) : w;
 const toks = t => lc(t).replace(/[^a-z0-9\s-]/g, ' ').split(/[\s-]+/).filter(w => w.length > 1 && !STOP.has(w)).map(stem);
 const firstSentence = p => (String(p).match(/^[\s\S]*?[.!?](?=\s|$)/) || [p])[0].trim();
-/* "Lesson in 60 seconds": the opening sentence of each paragraph, which is where these lessons put the main idea. */
-const keyIdeas = (l, n) => String(l.content || '').split(/\n\s*\n/).map(p => p.trim()).filter(p => p.length > 60 && !/^(%chart|\||#)/.test(p)).map(firstSentence).slice(0, n || 6);
+/* "Lesson in 60 seconds": the main idea of each paragraph. Lessons usually open a paragraph with its main idea, but
+   many open with a short label ("Naming (1911 to 1944).", "Three common patterns.") or a lead-in that ends in a colon.
+   Those are skipped, and the first full sentence after them (a list item counts) is used instead. A paragraph with no
+   full sentence is left out, and repeated ideas are dropped. (No regex lookbehind: older iPhones cannot parse it.) */
+const ideaWords = t => t.split(/\s+/).filter(Boolean).length;
+const IDEA_ABBR = /\b(U\.S|e\.g|i\.e|vs|etc|Dr|Mr|Mrs|Ms|St|No|approx)\./g;
+const isListLine = x => /^\s*([-*\u2022]|\d+[.)])\s+/.test(x);
+/* A paragraph's sentences in order, as [sentence, isHeading]. The opening line counts as a heading when a list follows it. */
+function ideaSentences(p){
+  const lines = String(p).split('\n').filter(x => x.trim()), out = [];
+  lines.forEach((line, k) => {
+    const body = line.replace(/^\s*([-*\u2022]|\d+[.)])\s+/, '').replace(IDEA_ABBR, m => m.replace(/\./g, '\u2024')).replace(/(\d)\.(\d)/g, '$1\u2024$2').trim();
+    const parts = (body.match(/[^.!?]+[.!?]+["\u201d')\]]*|[^.!?]+$/g) || [body]).map(x => x.replace(/\u2024/g, '.').trim()).filter(Boolean);
+    const head = k === 0 && lines.length > 1 && isListLine(lines[1]) && parts.length === 1;
+    parts.forEach(t => out.push([t, head]));
+  });
+  return out;
+}
+const isLabel = ([t, head]) => head || ideaWords(t) < 6 || /:\s*$/.test(t) || (/\?["\u201d')]*$/.test(t) && ideaWords(t) < 10) || (ideaWords(t) <= 8 && t.includes(':') && (ideaWords(t.split(':')[0]) <= 3 || ideaWords(t.split(':').slice(1).join(':')) <= 3));
+function keyIdeas(l, n){
+  const seen = new Set();
+  return String(l.content || '').split(/\n\s*\n/).map(p => p.trim()).filter(p => p.length > 60 && !/^(%chart|\||#)/.test(p))
+    .map(p => (ideaSentences(p).find(x => !isLabel(x)) || [])[0])
+    .filter(t => t && !seen.has(t.toLowerCase()) && seen.add(t.toLowerCase()))
+    .slice(0, n || 6);
+}
 
 const PIDX = {};
 function profIndex(c){
