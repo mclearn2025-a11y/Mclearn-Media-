@@ -11,7 +11,7 @@ const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/pla
   const go = async h => { await p.evaluate(h => location.hash = h, h); await p.waitForTimeout(1200); await p.evaluate(() => document.querySelectorAll('.modal.tour').forEach(x => x.remove())); };
   await go('#studyhelp');
   const apps = await p.$$eval('section[aria-labelledby=madeby] a', a => a.map(x => [x.href, x.target, x.textContent]));
-  ok('Made by McLearn shows two apps', apps.length === 2 && apps[0][0] === 'https://communara.mclearn2025.workers.dev/' && apps[0][1] === '_blank', apps);
+  ok('Made by McLearn lists the AAC board first', apps.length >= 2 && apps[0][0] === 'https://communara.mclearn2025.workers.dev/' && apps[0][1] === '_blank', apps);
   for (const [slug, title] of [['autism', 'AAC: every person has something to say'], ['praxis5355', 'Assistive technology'], ['nbpts_ens', 'Communication strategies and augmentative and alternative communication']]) {
     const sl = await p.evaluate(s => (courses.find(c => c.id === s || c.slug === s) || {}).slug, slug);
     await go('#course-' + sl); await p.waitForTimeout(1500);

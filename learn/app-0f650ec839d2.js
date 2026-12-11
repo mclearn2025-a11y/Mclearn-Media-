@@ -7425,7 +7425,7 @@ V.aidfinder = () => { const ck = (MT.aid && MT.aid.done) || {}, n = AID_STEPS.fi
   <section class="sec band"><h2>1. Federal aid: start with the FAFSA</h2>${aidList(AID_FED)}</section>
   <section class="sec band"><h2>2. Mississippi state aid</h2>${aidList(AID_MS)}<p class="small muted">The state has warned that award amounts can be reduced if program funding runs short, and Mississippi generally awards one state grant per student per term. Living in another state? Search your state's higher education agency on <a href="https://studentaid.gov/understand-aid/types/grants" target="_blank" rel="noopener">StudentAid.gov</a>.</p></section>
   <section class="sec band"><h2>3. Scholarships</h2>${aidList(AID_SCH)}</section>
-  <section class="sec band"><h2>4. Grants for organizations and small businesses</h2>${aidList(AID_ORG)}</section>
+  <section class="sec band"><h2>4. Grants for organizations and small businesses</h2>${aidList(AID_ORG)}<p class="small">Want to see a real grant search organized? The <a href="https://mclearn-grants.mclearn2025.workers.dev/" target="_blank" rel="noopener">McLearn Grant Portal<span class="sr"> (opens in a new tab)</span></a> is McLearn Media's own grant tracker, built around its own projects. It labels each grant by how well it was checked, drafts proposals and lists the steps to get ready, such as a free SAM.gov registration. Its listings were checked on October 17, 2026, so always open the funder's page before you apply.</p></section>
   <section class="sec band"><h2>Warning signs of a scam</h2><ul>${AID_SCAMS.map(s => `<li>${esc(s)}</li>`).join('')}</ul>
     <p class="small">Learn more from the <a href="https://consumer.ftc.gov/articles/how-avoid-scholarship-and-financial-aid-scams" target="_blank" rel="noopener">FTC on scholarship scams</a> and <a href="https://consumer.ftc.gov/articles/government-grant-scams" target="_blank" rel="noopener">government grant scams</a>. Report one at <a href="https://reportfraud.ftc.gov/" target="_blank" rel="noopener">ReportFraud.ftc.gov</a>.</p></section>
   <section class="sec band"><h2>My application checklist</h2><p class="muted">${n} of ${AID_STEPS.length} done. Saved only on this device.</p>
@@ -9587,7 +9587,13 @@ const MCLEARN_APPS = [
   {name:"McLearn's AAC board (working name Speakeasy)", es_name:'Tablero de CAA de McLearn (nombre provisional Speakeasy)', url:'https://communara.mclearn2025.workers.dev/',
    en:'A communication board for people who do not speak or speak only part of the time: tap words and pictures and it speaks your message aloud.',
    es:'Un tablero de comunicación para personas que no hablan o hablan solo a veces: toca palabras e imágenes y dice tu mensaje en voz alta.'},
-  {name:'Faith, Your Way', url:'https://faith-your-way.netlify.app/', en:'Faith-based meditation by McLearn Media.', es:'Meditación basada en la fe de McLearn Media.'}
+  {name:'Faith, Your Way', url:'https://faith-your-way.netlify.app/', en:'Faith-based meditation by McLearn Media.', es:'Meditación basada en la fe de McLearn Media.'},
+  {name:'McLearn Business Formation Portal', es_name:'Portal de formación de empresas de McLearn', url:'https://mclearn-formation-portal.mclearn2025.workers.dev/',
+   en:'Starting a Mississippi LLC? Answer plain-language questions and McLearn Media prepares your LLC and EIN filing worksheets. Not legal or tax advice; you file at sos.ms.gov and IRS.gov.',
+   es:'¿Vas a formar una LLC en Mississippi? Responde preguntas sencillas y McLearn Media prepara tus hojas para la LLC y el EIN. No es asesoría legal ni fiscal; se presenta en sos.ms.gov e IRS.gov.'},
+  {name:'McLearn Grant Portal', es_name:'Portal de subvenciones de McLearn', url:'https://mclearn-grants.mclearn2025.workers.dev/',
+   en:"McLearn Media's own grant tracker: grants sorted by project, a proposal draft builder and a get-ready checklist. Check each funder's page for current deadlines.",
+   es:'El buscador de subvenciones de McLearn Media: subvenciones por proyecto, un generador de borradores y una lista para prepararse. Revisa la página de cada financiador para ver las fechas actuales.'}
 ];
 
 /* ---------- Search palette: Ctrl+K, Cmd+K or / ---------- */

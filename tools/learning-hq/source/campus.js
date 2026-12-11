@@ -160,7 +160,13 @@ const MCLEARN_APPS = [
   {name:"McLearn's AAC board (working name Speakeasy)", es_name:'Tablero de CAA de McLearn (nombre provisional Speakeasy)', url:'https://communara.mclearn2025.workers.dev/',
    en:'A communication board for people who do not speak or speak only part of the time: tap words and pictures and it speaks your message aloud.',
    es:'Un tablero de comunicación para personas que no hablan o hablan solo a veces: toca palabras e imágenes y dice tu mensaje en voz alta.'},
-  {name:'Faith, Your Way', url:'https://faith-your-way.netlify.app/', en:'Faith-based meditation by McLearn Media.', es:'Meditación basada en la fe de McLearn Media.'}
+  {name:'Faith, Your Way', url:'https://faith-your-way.netlify.app/', en:'Faith-based meditation by McLearn Media.', es:'Meditación basada en la fe de McLearn Media.'},
+  {name:'McLearn Business Formation Portal', es_name:'Portal de formación de empresas de McLearn', url:'https://mclearn-formation-portal.mclearn2025.workers.dev/',
+   en:'Starting a Mississippi LLC? Answer plain-language questions and McLearn Media prepares your LLC and EIN filing worksheets. Not legal or tax advice; you file at sos.ms.gov and IRS.gov.',
+   es:'¿Vas a formar una LLC en Mississippi? Responde preguntas sencillas y McLearn Media prepara tus hojas para la LLC y el EIN. No es asesoría legal ni fiscal; se presenta en sos.ms.gov e IRS.gov.'},
+  {name:'McLearn Grant Portal', es_name:'Portal de subvenciones de McLearn', url:'https://mclearn-grants.mclearn2025.workers.dev/',
+   en:"McLearn Media's own grant tracker: grants sorted by project, a proposal draft builder and a get-ready checklist. Check each funder's page for current deadlines.",
+   es:'El buscador de subvenciones de McLearn Media: subvenciones por proyecto, un generador de borradores y una lista para prepararse. Revisa la página de cada financiador para ver las fechas actuales.'}
 ];
 
 /* ---------- Search palette: Ctrl+K, Cmd+K or / ---------- */
