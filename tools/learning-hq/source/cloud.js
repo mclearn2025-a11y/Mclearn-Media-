@@ -157,7 +157,7 @@ Object.assign(A, {
   acCodesPrint(){ window.print(); },
   acCodesDone(){ AC.codes = null; redraw(); },
   syncNow(){ CL.dirty = CL.dirty || !CL.base; syncNow(true); redraw(); },
-  async signOut(){ if (CL.dirty) await syncNow(false); try { await api('logout', {method:'POST'}); } catch (e) {} Object.assign(CL, {token:null, user:null, base:0, dirty:false, last:null}); AC.left = undefined; AC.codes = null; clSave(); toast('Signed out. Your progress stays on this device.'); redraw(); },
+  async signOut(){ if (CL.dirty) await syncNow(false); try { await api('logout', {method:'POST'}); } catch (e) {} Object.assign(CL, {token:null, user:null, base:0, dirty:false, last:null}); AC.left = undefined; AC.codes = null; clSave(); if (typeof GB_OUT !== 'undefined') { GB_OUT = true; if (location.hash === '#goodbye') redraw(); else location.hash = 'goodbye'; } else { toast('Signed out. Your progress stays on this device.'); redraw(); } },
   async acRole(b){ try { const j = await api('me', {method:'PATCH', body:{role:b.dataset.r}}); CL.user = j.user; clSave(); redraw(); } catch (e) { toast(e.message); } },
   acDelete(){ ask('This permanently deletes your McLearn account, its cloud data, completion records, portfolio and the groups you lead. It cannot be undone.', async () => {
     try { await api('me', {method:'DELETE'}); Object.assign(CL, {token:null, user:null, base:0, dirty:false, last:null}); clSave(); toast('Your account was deleted.'); redraw(); } catch (e) { toast(e.message); } }, 'Delete my account'); }

@@ -357,7 +357,7 @@ function goalList(limit){
 /* ===================== Views ===================== */
 const V = {};
 V.home = () => {
-  const r = recommend(), started = courses.filter(c => prog(c.id).started && !isDone(c)), hi = S.name ? `Welcome back, ${esc(S.name)}.` : 'Welcome to your learning headquarters.';
+  const r = recommend(), started = courses.filter(c => prog(c.id).started && !isDone(c)), gr = typeof greetHome === 'function' ? greetHome() : {h:S.name ? `Welcome back, ${esc(S.name)}.` : 'Welcome to your learning headquarters.', sub:''}, hi = gr.h;
   const nextBtn = r ? (r.practice ? `<a class="btn" href="#practice-${r.c.slug}">Start practice</a>` : `<a class="btn" href="#lesson-${r.c.slug}-${r.i}">${prog(r.c.id).started ? 'Continue' : 'Start'}</a>`) : '';
   const goalsDone = S.goals.filter(g => g.done).length;
   const daysSince = S.lastBackup ? (Date.now() - new Date(S.lastBackup)) / 864e5 : Infinity;
@@ -366,10 +366,11 @@ V.home = () => {
     ${['academic','original','finance'].map(d => `<div class="div ${DIVCLS(d)}"><h3>${DIV[d].name}</h3><p>${DIV[d].blurb}</p><a class="btn quiet" href="#${d}">Browse ${courses.filter(c => c.division === d).length} courses</a></div>`).join('')}
   </div></section>`;
   return `${remind ? `<p class="note row" style="justify-content:space-between;margin-bottom:16px"><span><b>Protect your progress.</b> ${S.lastBackup ? 'Your last backup was ' + Math.floor(daysSince) + ' days ago.' : 'You have not made a backup yet.'} Progress is saved only in this browser.</span><a class="btn sm" href="#preferences">Back up now</a></p>` : ''}<section class="hero"><div>
-    <h1 tabindex="-1">${hi}</h1>
+    <h1 tabindex="-1" class="greet">${hi}</h1>${gr.sub}
     <p class="muted">Discover what to learn, follow a clear path, practice with explanations and keep a record of what you build.</p>
     ${S.name ? '' : `<form class="namef" data-form="name"><label class="sr" for="nm">Your first name</label><input id="nm" name="name" maxlength="40" placeholder="What should we call you?" autocomplete="given-name"><button class="btn quiet">Save</button></form>`}
     ${r ? `<div class="next"><b>${esc(r.why)}</b>${esc(r.label)}<div class="row">${nextBtn}<a class="btn ghost" href="#pathway">See my pathway</a></div></div>` : courses.some(c => !isDone(c)) ? `<div class="next"><b>Your next step: choose your goal</b>Tell us what you want to accomplish below, and we'll point you to your first lesson.</div>` : `<div class="next"><b>You've finished every course here.</b>Review your portfolio or retake practice sets to stay sharp.</div>`}
+    ${S.activity.length && V.goodbye ? '<p class="byel"><a class="btn ghost sm" href="#goodbye">Done for today</a></p>' : ''}
   </div>${HQ}</section>
   ${aimBox()}${isNew ? divs : ''}
   <div class="stats">${isNew ? '' : `
@@ -857,7 +858,7 @@ document.addEventListener('keydown', e => {
 
 /* ===================== Boot ===================== */
 /* Five learner areas, then a separate instructor workspace (collapsed unless you are in it). */
-const NAVG = [['Home', ['home','coach','counselor','break']], ['Learn', ['explore','academic','original','finance','moneytools','aidfinder','pathway','mississippi','homeschool','professor','packs']],
+const NAVG = [['Home', ['home','coach','counselor','break','goodbye']], ['Learn', ['explore','academic','original','finance','moneytools','aidfinder','pathway','mississippi','homeschool','professor','packs']],
   ['Practice', ['practice','review','roadmap','tutor','insights','testday']], ['My progress', ['learning','record','portfolio','achievements','rewards','groups']],
   ['My account', ['account','preferences','help','request','privacy','terms']]];
 const NAVX = ['Instructor workspace', ['instructor','studio','classkit','school']];

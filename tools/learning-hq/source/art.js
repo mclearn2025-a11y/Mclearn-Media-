@@ -267,7 +267,7 @@ if (typeof ES === 'object' && typeof ES_PATTERNS === 'object') {
 }
 
 /* Icons for the stat tiles, chosen from each tile's label. */
-const STAT_ICONS = [[/lesson/i, 'book'], [/time/i, 'clock'], [/question|answer|accuracy/i, 'target'], [/goal/i, 'flag'], [/streak/i, 'flame'], [/memory|review/i, 'brain'], [/course/i, 'academic'], [/exam|score/i, 'trophy']];
+const STAT_ICONS = [[/lesson|lecci/i, 'book'], [/time|tiempo/i, 'clock'], [/question|answer|accuracy|pregunta/i, 'target'], [/point|punto/i, 'original'], [/goal/i, 'flag'], [/streak/i, 'flame'], [/memory|review/i, 'brain'], [/course/i, 'academic'], [/exam|score/i, 'trophy']];
 function artAfterRender(){
   document.querySelectorAll('#main .stat:not(.iced)').forEach(s => {
     const l = s.querySelector('span'); if (!l) return; const hit = STAT_ICONS.find(([re]) => re.test(l.textContent));

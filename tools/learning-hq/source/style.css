@@ -492,6 +492,12 @@ tr.me td{background:var(--brand-soft)}
 .brk-offer{display:flex;gap:12px;align-items:center;flex-wrap:wrap;background:var(--sage-soft);border:1px solid var(--sage);border-radius:12px;padding:12px 14px;margin:10px 0}
 .brk-offer svg{width:22px;height:22px;flex:none}
 .brk-offer p{margin:0;flex:1 1 240px}
+/* Greetings (greet.js): a gentle fade-in; the reduced-motion rule above switches it off. */
+.greet{animation:greetIn .6s ease-out both}
+.greet-sub{font-size:1.125rem;font-weight:500;color:var(--ink);margin:0 0 8px}
+.bye .row{margin-top:14px}
+.byel{margin:12px 0 0}
+@keyframes greetIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
 /* ===== ACCESSIBILITY (WCAG 2.2 AA) — quality.js. Keep this block last so it wins. ===== */
 :root{--field:#8f8072}
 :root[data-theme=dark]{--field:#857668}
