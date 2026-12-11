@@ -25,6 +25,8 @@ jobs:
           node-version: '22'
       - name: Content checks (questions, answer keys, categories)
         run: python3 -I tools/learning-hq/tests/check_content.py
+      - name: Answer balance (no giving the answer away by length; banks may only get better)
+        run: python3 -I tools/learning-hq/tests/check_balance.py --report
       - name: Items worth a human look (never fails)
         run: |
           python3 -I tools/learning-hq/tests/check_content.py --warnings > review.txt || true

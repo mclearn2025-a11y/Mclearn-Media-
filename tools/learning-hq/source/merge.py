@@ -116,6 +116,44 @@ def build(tag):
                 bank.append({'q': q, 'choices': list(choices), 'answer': answer,
                              'explanation': why, 'category': cat})
 
+    # Optional fix*.py hold FIX = [(old stem, new stem or None, new key text or None,
+    #   [(wrong choice, why it is wrong), ...], new explanation or None), ...]: a rewrite of an existing bank item in
+    # place (same position, same category), used to balance answer lengths and to turn recall items into classroom
+    # scenarios. The key keeps its slot; the wrong choices fill the other slots in order. The item's old why-not
+    # entry is replaced by the reasons given here, and reporting tags are still read from the original text so an
+    # item never changes reporting category. Merge fails on an unknown or repeated stem or a duplicated new stem.
+    fixes, fix_why, fix_orig = {}, {}, {}
+    for path in sorted(glob.glob(os.path.join(folder, 'fix*.py'))):
+        for row in load(folder, os.path.basename(path)[:-3]).FIX:
+            old, new, key, wrong, expl = row
+            assert old not in fixes, 'fix files: stem fixed twice: ' + old[:80]
+            fixes[old] = row
+    if fixes:
+        by_stem = {}
+        for item in bank:
+            by_stem.setdefault(item['q'], []).append(item)
+        bad = [s[:80] for s in fixes if len(by_stem.get(s, [])) != 1]
+        assert not bad, 'fix files name unknown or repeated stems: ' + ' | '.join(bad)[:1500]
+        for old, (o, new, key, wrong, expl) in fixes.items():
+            item = by_stem[old][0]
+            n = len(item['choices'])
+            assert len(wrong) == n - 1 and all(w.strip() and y.strip() for w, y in wrong), 'fix needs %d wrong choices with reasons: %s' % (n - 1, old[:80])
+            fix_orig[id(item)] = {'q': item['q'], 'choices': list(item['choices']), 'answer': item['answer'],
+                                  'explanation': item['explanation'], 'category': item['category']}
+            k = key or item['choices'][item['answer']]
+            rest = iter([w for w, y in wrong])
+            item['choices'] = [k if j == item['answer'] else next(rest) for j in range(n)]
+            assert len(set(c.strip().lower() for c in item['choices'])) == n, 'fix repeats a choice: ' + old[:80]
+            if new:
+                item['q'] = new
+            if expl:
+                item['explanation'] = expl
+            fix_why[item['q']] = {w: y for w, y in wrong}
+        from collections import Counter
+        dup = {s for s, c in Counter(b['q'] for b in bank).items() if c > 1 and s in fix_why}
+        assert not dup, 'fixed stem duplicates another question: ' + ' | '.join(sorted(dup))[:500]
+        print('  rewritten items (fix files): %d' % len(fixes))
+
     # Spread correct-answer positions evenly so the stored file carries no letter bias.
     for i, item in enumerate(bank):
         target = i % len(item['choices'])
@@ -160,6 +198,9 @@ def build(tag):
         dup = set(w) & set(why_map)
         assert not dup, 'question explained in two why files: ' + '; '.join(sorted(dup))[:300]
         why_map.update(w)
+    for old in fixes:
+        why_map.pop(old, None)
+    why_map.update(fix_why)
     if why_map:
         by_q = {}
         for item in bank:
@@ -195,7 +236,7 @@ def build(tag):
     if os.path.exists(os.path.join(folder, 'reporting.py')):
         rep = load(folder, 'reporting')
         for item in bank:
-            rc = rep.tag(item)
+            rc = rep.tag(fix_orig.get(id(item), item))
             if rc:
                 if getattr(rep, 'RETAG', False):
                     item['category'] = rc
@@ -205,9 +246,10 @@ def build(tag):
             names = {b.get('rc') for b in bank}
             hit = 0
             for item in bank:
-                if item['q'] in rc_over:
-                    assert rc_over[item['q']] in names, 'RC names an unknown reporting category: ' + rc_over[item['q']]
-                    item['rc'] = rc_over[item['q']]; hit += 1
+                oq = fix_orig.get(id(item), item)['q']
+                if oq in rc_over:
+                    assert rc_over[oq] in names, 'RC names an unknown reporting category: ' + rc_over[oq]
+                    item['rc'] = rc_over[oq]; hit += 1
             assert hit == len(rc_over), 'RC lists %d question(s) not in the bank' % (len(rc_over) - hit)
         if not getattr(rep, 'RETAG', False):
             counts = {}

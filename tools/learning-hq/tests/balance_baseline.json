@@ -1,0 +1,114 @@
+{
+ "act": {
+  "long": 26.0,
+  "scen": 55.6
+ },
+ "ai": {
+  "long": 58.3,
+  "scen": 1.4
+ },
+ "autism": {
+  "long": 56.9,
+  "scen": 13.9
+ },
+ "black_history": {
+  "long": 70.0,
+  "scen": 1.2
+ },
+ "college_pay": {
+  "long": 41.7,
+  "scen": 25.0
+ },
+ "credit_debt": {
+  "long": 33.3,
+  "scen": 18.1
+ },
+ "entrepreneurship": {
+  "long": 40.3,
+  "scen": 1.4
+ },
+ "filmmaking": {
+  "long": 72.2,
+  "scen": 0.0
+ },
+ "financial_literacy": {
+  "long": 37.5,
+  "scen": 23.6
+ },
+ "for890": {
+  "long": 70.1,
+  "scen": 19.4
+ },
+ "investing_basics": {
+  "long": 40.3,
+  "scen": 26.4
+ },
+ "leadership": {
+  "long": 69.4,
+  "scen": 0.0
+ },
+ "management": {
+  "long": 36.1,
+  "scen": 44.4
+ },
+ "money_basics": {
+  "long": 29.2,
+  "scen": 16.7
+ },
+ "music": {
+  "long": 55.6,
+  "scen": 0.0
+ },
+ "nbpts_ens": {
+  "long": 61.9,
+  "scen": 24.1
+ },
+ "praxis5205": {
+  "long": 67.9,
+  "scen": 14.1
+ },
+ "praxis5355": {
+  "long": 81.3,
+  "scen": 12.0
+ },
+ "praxis5358": {
+  "long": 90.3,
+  "scen": 15.3
+ },
+ "praxis5362": {
+  "long": 80.4,
+  "scen": 9.4
+ },
+ "praxis5412": {
+  "long": 90.6,
+  "scen": 14.5
+ },
+ "praxis5752": {
+  "long": 32.2,
+  "scen": 29.4
+ },
+ "praxis_plt": {
+  "long": 75.3,
+  "scen": 19.2
+ },
+ "publishing": {
+  "long": 59.7,
+  "scen": 0.0
+ },
+ "sat": {
+  "long": 21.1,
+  "scen": 49.0
+ },
+ "small_biz_money": {
+  "long": 25.0,
+  "scen": 26.4
+ },
+ "taxes101": {
+  "long": 29.2,
+  "scen": 18.1
+ },
+ "workkeys": {
+  "long": 18.8,
+  "scen": 90.7
+ }
+}
