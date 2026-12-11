@@ -30,12 +30,22 @@ const SCHEMA = [
   `CREATE TABLE IF NOT EXISTS submissions (id TEXT PRIMARY KEY, group_id TEXT NOT NULL, user_id TEXT NOT NULL, course TEXT NOT NULL, task INTEGER NOT NULL, title TEXT NOT NULL, text TEXT NOT NULL, points INTEGER NOT NULL, created INTEGER NOT NULL, score INTEGER, feedback TEXT, graded_at INTEGER)`,
   `CREATE TABLE IF NOT EXISTS recovery (user_id TEXT NOT NULL, hash TEXT NOT NULL, created INTEGER NOT NULL, PRIMARY KEY (user_id, hash))`,
   `CREATE TABLE IF NOT EXISTS user_flags (user_id TEXT PRIMARY KEY, under13 INTEGER NOT NULL DEFAULT 0)`,
+  `CREATE TABLE IF NOT EXISTS shares (id TEXT PRIMARY KEY, group_id TEXT NOT NULL, user_id TEXT NOT NULL, kind TEXT NOT NULL, title TEXT NOT NULL, course TEXT, data TEXT NOT NULL, due TEXT, created INTEGER NOT NULL)`,
+  `CREATE TABLE IF NOT EXISTS share_scores (share_id TEXT NOT NULL, user_id TEXT NOT NULL, score INTEGER NOT NULL, total INTEGER NOT NULL, created INTEGER NOT NULL, PRIMARY KEY (share_id, user_id))`,
+  `CREATE TABLE IF NOT EXISTS gsessions (id TEXT PRIMARY KEY, group_id TEXT NOT NULL, user_id TEXT NOT NULL, title TEXT NOT NULL, starts INTEGER NOT NULL, mins INTEGER NOT NULL, place TEXT, created INTEGER NOT NULL)`,
+  `CREATE TABLE IF NOT EXISTS rsvps (session_id TEXT NOT NULL, user_id TEXT NOT NULL, PRIMARY KEY (session_id, user_id))`,
+  `CREATE TABLE IF NOT EXISTS reports (id TEXT PRIMARY KEY, group_id TEXT NOT NULL, kind TEXT NOT NULL, item_id TEXT NOT NULL, user_id TEXT NOT NULL, reason TEXT, created INTEGER NOT NULL, resolved INTEGER NOT NULL DEFAULT 0, UNIQUE (kind, item_id, user_id))`,
+  `CREATE TABLE IF NOT EXISTS modstate (kind TEXT NOT NULL, item_id TEXT NOT NULL, group_id TEXT NOT NULL, state TEXT NOT NULL, PRIMARY KEY (kind, item_id))`,
+  `CREATE TABLE IF NOT EXISTS gsettings (group_id TEXT PRIMARY KEY, goal_lessons INTEGER NOT NULL DEFAULT 0, goal_questions INTEGER NOT NULL DEFAULT 0)`,
   `CREATE INDEX IF NOT EXISTS members_user ON members (user_id)`,
   `CREATE INDEX IF NOT EXISTS orgm_user ON org_members (user_id)`,
   `CREATE INDEX IF NOT EXISTS orgc_group ON org_classes (group_id)`,
   `CREATE INDEX IF NOT EXISTS subs_group ON submissions (group_id, created)`,
   `CREATE INDEX IF NOT EXISTS posts_group ON posts (group_id, created)`,
-  `CREATE INDEX IF NOT EXISTS assign_group ON assignments (group_id)`
+  `CREATE INDEX IF NOT EXISTS assign_group ON assignments (group_id)`,
+  `CREATE INDEX IF NOT EXISTS shares_group ON shares (group_id, created)`,
+  `CREATE INDEX IF NOT EXISTS gsess_group ON gsessions (group_id, starts)`,
+  `CREATE INDEX IF NOT EXISTS reports_group ON reports (group_id, resolved)`
 ];
 let ready = false;
 async function init(DB){ if (ready) return; await DB.batch(SCHEMA.map(s => DB.prepare(s))); ready = true; }
@@ -215,10 +225,160 @@ async function studio(req, env, DB, me, path, M){
   return err(404, 'Not found.');
 }
 
+/* ---------- Study groups: shared library, challenges, sessions, team goal and moderation ----------
+   Everything members write is checked by modText before it is saved: no personal contact details, no outside
+   links, no requests to move the chat elsewhere, no profanity or slurs, and nothing unsafe. Any member can
+   report an item. It is hidden at once for the person who reported it, and for everyone after two members
+   report it or the leader does. The leader reviews reports in the group; McLearn staff (owner or instructor
+   accounts) see every open report at /mod/reports. Study groups are closed to accounts flagged under 13. */
+const U13_GROUPS = 'Study groups are for learners 13 and older. Classes run by a teacher still work, and everything else in the app is open to you.';
+const MEET_HOSTS = /^https:\/\/((?:[a-z0-9-]+\.)?zoom\.us|meet\.google\.com|teams\.microsoft\.com|teams\.live\.com|meet\.jit\.si)\/[^\s<>"']*$/i;
+const MOD_RULES = [
+  [/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i, 'Take out the email address. To keep everyone safe, groups never share contact details.'],
+  [/(?:\+?1[\s.-]?)?\(?\b\d{3}\)?[\s.-]?\d{3}[\s.-]?\d{4}\b/, 'Take out the phone number. To keep everyone safe, groups never share contact details.'],
+  [/\b\d{1,6}\s+(?:[A-Z][a-z]+\s){1,3}(?:Street|St|Avenue|Ave|Road|Rd|Drive|Dr|Lane|Ln|Boulevard|Blvd|Court|Ct|Way|Circle|Cir)\b/, 'Take out the street address. Groups never share where people live.'],
+  [/\b(?:\d[ -]?){13,19}\b/, 'Take out that long number. Groups never share card or ID numbers.'],
+  [/\b(?:password|passcode)\s*(?:is|:)/i, 'Never share a password, even with friends.'],
+  [/\b(?:snap(?:chat)?|insta(?:gram)?|tik ?tok|discord|whats ?app|telegram|kik|facebook|fb|twitter|x\.com)\b[^.!?]{0,30}\b(?:me|add|dm|message|hit|follow|handle|is|@)/i, 'Keep group chat inside McLearn. Please don\'t ask people to move to other apps.'],
+  [/\b(?:dm|text|call|message|add) me (?:on|at)\b/i, 'Keep group chat inside McLearn. Please don\'t ask people to move to other apps.'],
+  [/(?:https?:\/\/|www\.)(?!mclearn-media\.pages\.dev)\S+|\b[a-z0-9-]+\.(?:com|net|org|io|gg|ly|co|me|tv|xyz)\b/i, 'Outside links can\'t be posted in groups. To share study material, use the Library tab.']
+];
+const MOD_WORDS = /\b(?:fuck\w*|f+u+c+k+|shit\w*|bullshit|bitch\w*|asshole\w*|cunt\w*|dickhead|cock(?:sucker)?|pussy|whore\w*|slut\w*|bastard\w*|motherf\w*|nigg\w*|n[i1]gg[ae]r\w*|fagg?\w*|retard\w*|tranny|spic|chink|kike|wetback|kys)\b/i;
+function modText(t){
+  t = String(t || '');
+  const flag = screen(t);
+  if (flag === 'self') return 'This can\'t be posted, but you matter. If you are going through something hard, please talk to a trusted adult right away. In the United States you can call or text 988 at any time, and if you are in danger, call 911.';
+  if (flag) return 'That can\'t be posted in a study group. Keep posts about learning.';
+  if (MOD_WORDS.test(t)) return 'Please keep it kind and clean. Take out the language that isn\'t allowed and try again.';
+  for (const [re, msg] of MOD_RULES) if (re.test(t)) return msg;
+  return null;
+}
+const isStaff = me => me.role === 'owner' || me.role === 'instructor';
+const MOD_KINDS = ['post', 'share', 'session'];
+const REASONS = {unkind:'Unkind or bullying', personal:'Shares personal information', unsafe:'Unsafe or upsetting', spam:'Spam or off-topic', wrong:'Wrong or misleading information', other:'Something else'};
+async function modView(DB, g, uid){
+  const hid = new Set((await DB.prepare("SELECT kind || ':' || item_id AS k FROM modstate WHERE group_id = ? AND state = 'hidden'").bind(g.id).all()).results.map(r => r.k));
+  const mine = new Set((await DB.prepare("SELECT kind || ':' || item_id AS k FROM reports WHERE group_id = ? AND user_id = ? AND resolved = 0").bind(g.id, uid).all()).results.map(r => r.k));
+  return {visible:(k, id) => !hid.has(k + ':' + id) && !mine.has(k + ':' + id)};
+}
+async function modItem(DB, kind, id){
+  if (!MOD_KINDS.includes(kind) || !/^[a-f0-9]{20}$/.test(String(id || ''))) return null;
+  if (kind === 'post') { const r = await DB.prepare('SELECT p.id, p.group_id, p.user_id, p.text, u.name AS author FROM posts p JOIN users u ON u.id = p.user_id WHERE p.id = ?').bind(id).first(); return r && {...r, kind}; }
+  if (kind === 'share') { const r = await DB.prepare('SELECT s.id, s.group_id, s.user_id, s.kind AS sk, s.title, s.data, u.name AS author FROM shares s JOIN users u ON u.id = s.user_id WHERE s.id = ?').bind(id).first(); if (!r) return null;
+    const d = parse(r.data) || {}, body = r.sk === 'note' ? d.text : r.sk === 'deck' ? (d.cards || []).map(c => c.f + ' = ' + c.b).join('\n') : 'Question set from a McLearn course';
+    return {id:r.id, group_id:r.group_id, user_id:r.user_id, author:r.author, kind, text:`${r.title}\n${String(body || '').slice(0, 1500)}`}; }
+  const r = await DB.prepare('SELECT s.id, s.group_id, s.user_id, s.title, s.place, u.name AS author FROM gsessions s JOIN users u ON u.id = s.user_id WHERE s.id = ?').bind(id).first();
+  return r && {id:r.id, group_id:r.group_id, user_id:r.user_id, author:r.author, kind, text:r.title + (r.place ? '\nWhere: ' + r.place : '')};
+}
+async function modQueue(DB, where, binds){
+  const rows = (await DB.prepare(`SELECT kind, item_id, group_id, COUNT(*) AS n, GROUP_CONCAT(reason, '|') AS reasons, MAX(created) AS last FROM reports WHERE resolved = 0 AND ${where} GROUP BY kind, item_id ORDER BY last DESC LIMIT 100`).bind(...binds).all()).results;
+  const out = [];
+  for (const r of rows) { const it = await modItem(DB, r.kind, r.item_id); if (!it) continue;
+    const st = await DB.prepare('SELECT state FROM modstate WHERE kind = ? AND item_id = ?').bind(r.kind, r.item_id).first(), gn = await DB.prepare('SELECT name FROM groups WHERE id = ?').bind(r.group_id).first();
+    out.push({kind:r.kind, id:r.item_id, group:r.group_id, groupName:gn ? gn.name : '', n:r.n, reasons:[...new Set(String(r.reasons || '').split('|').filter(Boolean))].map(x => REASONS[x] || x), text:it.text, author:it.author, hidden:!!(st && st.state === 'hidden'), last:r.last}); }
+  return out;
+}
+function dropItem(DB, kind, id){
+  const st = [DB.prepare('DELETE FROM reports WHERE kind = ? AND item_id = ?').bind(kind, id), DB.prepare('DELETE FROM modstate WHERE kind = ? AND item_id = ?').bind(kind, id)];
+  if (kind === 'post') st.push(DB.prepare('DELETE FROM posts WHERE id = ?').bind(id));
+  if (kind === 'share') st.push(DB.prepare('DELETE FROM share_scores WHERE share_id = ?').bind(id), DB.prepare('DELETE FROM shares WHERE id = ?').bind(id));
+  if (kind === 'session') st.push(DB.prepare('DELETE FROM rsvps WHERE session_id = ?').bind(id), DB.prepare('DELETE FROM gsessions WHERE id = ?').bind(id));
+  return st;
+}
+async function modAct(DB, it, action, staff){
+  if (action === 'restore') { await DB.batch([DB.prepare("INSERT OR REPLACE INTO modstate (kind, item_id, group_id, state) VALUES (?, ?, ?, 'ok')").bind(it.kind, it.id, it.group_id), DB.prepare('UPDATE reports SET resolved = 1 WHERE kind = ? AND item_id = ?').bind(it.kind, it.id)]); return {ok:true, done:'restored'}; }
+  if (action === 'delete') { await DB.batch(dropItem(DB, it.kind, it.id)); return {ok:true, done:'deleted'}; }
+  if (action === 'remove') { const g = await DB.prepare('SELECT owner FROM groups WHERE id = ?').bind(it.group_id).first();
+    if (g && g.owner === it.user_id) { if (!staff) return {error:'You lead this group.'}; await DB.batch(dropItem(DB, it.kind, it.id)); return {ok:true, done:'deleted', note:'The author leads this group, so only the item was removed.'}; }
+    await DB.batch([...dropItem(DB, it.kind, it.id), DB.prepare('DELETE FROM members WHERE group_id = ? AND user_id = ?').bind(it.group_id, it.user_id)]); return {ok:true, done:'removed'}; }
+  return {error:'Choose restore, delete or remove.'};
+}
+const sig = q => String(q || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 12);
+async function studyRoutes(req, DB, me, g, owner, sub, M){
+  const canShare = g.kind === 'study' || owner, m = x => sub.match(x);
+  let k;
+  if (sub === '/shares' && M === 'POST') {
+    if (!canShare) return err(403, 'In a class, only the teacher shares to the library.');
+    const b = await body(req) || {}, kind = ['note', 'deck', 'set'].includes(b.kind) ? b.kind : null, title = clean(b.title, 80), course = /^[a-z0-9_]{2,40}$/.test(b.course || '') ? b.course : null;
+    if (!kind) return err(400, 'Choose what to share.'); if (!title) return err(400, 'Give it a title.');
+    let data, check = title;
+    if (kind === 'note') { const text = String(b.text || '').replace(/\u0000/g, '').trim().slice(0, 4000); if (text.length < 10) return err(400, 'Write a little more in the note first.');
+      data = {text, lesson:Number.isInteger(b.lesson) && b.lesson >= 0 && b.lesson < 400 ? b.lesson : null}; check += '\n' + text; }
+    if (kind === 'deck') { const cards = (Array.isArray(b.cards) ? b.cards : []).map(c => ({f:clean(c && c.f, 160), b:clean(c && c.b, 500)})).filter(c => c.f && c.b).slice(0, 60);
+      if (cards.length < 2) return err(400, 'A deck needs at least 2 cards with a front and a back.'); data = {cards}; check += '\n' + cards.map(c => c.f + ' ' + c.b).join('\n'); }
+    if (kind === 'set') { if (!course) return err(400, 'Choose a course.'); const items = [...new Set((Array.isArray(b.items) ? b.items : []).map(x => parseInt(x, 10)).filter(x => x >= 0 && x < 5000))].slice(0, 40);
+      if (items.length < 3) return err(400, 'A question set needs at least 3 questions.'); data = {items, sigs:(Array.isArray(b.sigs) ? b.sigs : []).slice(0, 40).map(sig)}; }
+    const bad = modText(check); if (bad) return err(400, bad);
+    if (!await bump(DB, 'share-' + me.id, 60)) return err(429, 'That is a lot of sharing for one day. Try again tomorrow.');
+    const n = await DB.prepare('SELECT COUNT(*) AS n FROM shares WHERE group_id = ?').bind(g.id).first(); if (n.n >= 300) return err(400, 'This library is full (300 items). Ask the leader to clear out old items.');
+    const due = kind === 'set' && /^\d{4}-\d{2}-\d{2}$/.test(b.due || '') ? b.due : null, id = rid(10);
+    await DB.prepare('INSERT INTO shares (id, group_id, user_id, kind, title, course, data, due, created) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)').bind(id, g.id, me.id, kind, title, course, JSON.stringify(data), due, now()).run();
+    return J({id});
+  }
+  if ((k = m(/^\/shares\/([a-f0-9]{20})$/)) && M === 'GET') {
+    const s = await DB.prepare('SELECT s.*, u.name FROM shares s JOIN users u ON u.id = s.user_id WHERE s.id = ? AND s.group_id = ?').bind(k[1], g.id).first(); if (!s) return err(404, 'That item was removed.');
+    const all = g.kind === 'study' || owner, scores = s.kind === 'set' ? (await DB.prepare(`SELECT x.score, x.total, x.created, u.name, x.user_id = ? AS me FROM share_scores x JOIN users u ON u.id = x.user_id WHERE x.share_id = ? AND (? = 1 OR x.user_id = ?) ORDER BY x.score * 1.0 / x.total DESC, x.created LIMIT 200`).bind(me.id, s.id, all ? 1 : 0, me.id).all()).results : [];
+    return J({share:{id:s.id, kind:s.kind, title:s.title, course:s.course, due:s.due, created:s.created, name:s.name, mine:s.user_id === me.id, data:parse(s.data) || {}}, scores, board:all});
+  }
+  if ((k = m(/^\/shares\/([a-f0-9]{20})$/)) && M === 'DELETE') {
+    const s = await DB.prepare('SELECT user_id FROM shares WHERE id = ? AND group_id = ?').bind(k[1], g.id).first(); if (!s) return J({ok:true});
+    if (s.user_id !== me.id && !owner) return err(403, 'Only the person who shared it or the leader can remove it.'); await DB.batch(dropItem(DB, 'share', k[1])); return J({ok:true});
+  }
+  if ((k = m(/^\/shares\/([a-f0-9]{20})\/score$/)) && M === 'POST') {
+    const s = await DB.prepare("SELECT data FROM shares WHERE id = ? AND group_id = ? AND kind = 'set'").bind(k[1], g.id).first(); if (!s) return err(404, 'That question set was removed.');
+    const b = await body(req) || {}, total = parseInt(b.total, 10), score = parseInt(b.score, 10), n = ((parse(s.data) || {}).items || []).length;
+    if (!(total > 0 && total <= n && score >= 0 && score <= total)) return err(400, 'That score does not match this set.');
+    const r = await DB.prepare('INSERT OR IGNORE INTO share_scores (share_id, user_id, score, total, created) VALUES (?, ?, ?, ?, ?)').bind(k[1], me.id, score, total, now()).run();
+    return J({ok:true, first:!!(r.meta && r.meta.changes)});
+  }
+  if (sub === '/sessions' && M === 'POST') {
+    if (!canShare) return err(403, 'In a class, only the teacher plans sessions.');
+    const b = await body(req) || {}, title = clean(b.title, 80), starts = +b.starts, mins = Math.max(15, Math.min(240, parseInt(b.mins, 10) || 60)); let place = clean(b.place, 300);
+    if (!title) return err(400, 'Say what the session is about.'); if (!(starts > now() - 36e5 && starts < now() + 366 * 864e5)) return err(400, 'Choose a date and time in the coming year.');
+    if (place && /https?:|www\./i.test(place)) { if (!MEET_HOSTS.test(place)) return err(400, 'Video links can only be Google Meet, Zoom, Microsoft Teams or Jitsi meeting links. Or just write a place, like "the school library".'); }
+    const bad = modText(title + (place && !MEET_HOSTS.test(place) ? '\n' + place : '')); if (bad) return err(400, bad);
+    if (!await bump(DB, 'session-' + me.id, 30)) return err(429, 'That is a lot of sessions for one day. Try again tomorrow.');
+    const n = await DB.prepare('SELECT COUNT(*) AS n FROM gsessions WHERE group_id = ? AND starts > ?').bind(g.id, now()).first(); if (n.n >= 40) return err(400, 'This group already has 40 upcoming sessions.');
+    const id = rid(10); await DB.batch([DB.prepare('INSERT INTO gsessions (id, group_id, user_id, title, starts, mins, place, created) VALUES (?, ?, ?, ?, ?, ?, ?, ?)').bind(id, g.id, me.id, title, starts, mins, place || null, now()), DB.prepare('INSERT OR IGNORE INTO rsvps (session_id, user_id) VALUES (?, ?)').bind(id, me.id)]);
+    return J({id});
+  }
+  if ((k = m(/^\/sessions\/([a-f0-9]{20})$/)) && M === 'DELETE') {
+    const s = await DB.prepare('SELECT user_id FROM gsessions WHERE id = ? AND group_id = ?').bind(k[1], g.id).first(); if (!s) return J({ok:true});
+    if (s.user_id !== me.id && !owner) return err(403, 'Only the person who planned it or the leader can cancel it.'); await DB.batch(dropItem(DB, 'session', k[1])); return J({ok:true});
+  }
+  if ((k = m(/^\/sessions\/([a-f0-9]{20})\/rsvp$/)) && M === 'POST') {
+    if (!await DB.prepare('SELECT 1 FROM gsessions WHERE id = ? AND group_id = ?').bind(k[1], g.id).first()) return err(404, 'That session was cancelled.');
+    const b = await body(req) || {}; await DB.prepare(b.going === false ? 'DELETE FROM rsvps WHERE session_id = ? AND user_id = ?' : 'INSERT OR IGNORE INTO rsvps (session_id, user_id) VALUES (?, ?)').bind(k[1], me.id).run(); return J({ok:true});
+  }
+  if (sub === '/goal' && M === 'POST') {
+    if (!owner) return err(403, 'Only the leader sets the team goal.'); const b = await body(req) || {};
+    const l = Math.max(0, Math.min(1000, parseInt(b.lessons, 10) || 0)), q = Math.max(0, Math.min(10000, parseInt(b.questions, 10) || 0));
+    await DB.prepare('INSERT OR REPLACE INTO gsettings (group_id, goal_lessons, goal_questions) VALUES (?, ?, ?)').bind(g.id, l, q).run(); return J({ok:true});
+  }
+  if (sub === '/report' && M === 'POST') {
+    const b = await body(req) || {}, it = await modItem(DB, b.kind, b.id); if (!it || it.group_id !== g.id) return err(404, 'That item is gone.');
+    if (it.user_id === me.id) return err(400, 'You can delete your own post instead.');
+    if (!await bump(DB, 'report-' + me.id, 40)) return err(429, 'You have sent a lot of reports today. Thank you. Try again tomorrow.');
+    const reason = REASONS[b.reason] ? b.reason : 'other';
+    await DB.prepare('INSERT OR IGNORE INTO reports (id, group_id, kind, item_id, user_id, reason, created) VALUES (?, ?, ?, ?, ?, ?, ?)').bind(rid(10), g.id, it.kind, it.id, me.id, reason, now()).run();
+    await DB.prepare('UPDATE reports SET resolved = 0, reason = ?, created = ? WHERE kind = ? AND item_id = ? AND user_id = ?').bind(reason, now(), it.kind, it.id, me.id).run();
+    const n = (await DB.prepare('SELECT COUNT(*) AS n FROM reports WHERE kind = ? AND item_id = ? AND resolved = 0').bind(it.kind, it.id).first()).n;
+    const hide = owner || n >= 2 || reason === 'unsafe' || reason === 'personal';
+    if (hide) await DB.prepare("INSERT OR REPLACE INTO modstate (kind, item_id, group_id, state) VALUES (?, ?, ?, 'hidden')").bind(it.kind, it.id, g.id).run();
+    return J({ok:true, hidden:hide});
+  }
+  if (sub === '/mod' && M === 'POST') {
+    if (!owner) return err(403, 'Only the leader reviews reports in this group.'); const b = await body(req) || {}, it = await modItem(DB, b.kind, b.id);
+    if (!it || it.group_id !== g.id) return err(404, 'That item is gone.'); const r = await modAct(DB, it, b.action, false); return r.error ? err(400, r.error) : J(r);
+  }
+  return null;
+}
+
 /* ---------- Schools and districts ---------- */
 const ORG_MAX_CLASSES = 60;
 const STAFF_ROLES = ['teacher', 'owner', 'instructor'];
-function dropGroup(DB, gid){ return ['groups WHERE id', 'members WHERE group_id', 'assignments WHERE group_id', 'posts WHERE group_id', 'submissions WHERE group_id', 'org_classes WHERE group_id'].map(t => DB.prepare(`DELETE FROM ${t} = ?`).bind(gid)); }
+function dropGroup(DB, gid){ return [DB.prepare('DELETE FROM share_scores WHERE share_id IN (SELECT id FROM shares WHERE group_id = ?)').bind(gid), DB.prepare('DELETE FROM rsvps WHERE session_id IN (SELECT id FROM gsessions WHERE group_id = ?)').bind(gid),
+  ...['groups WHERE id', 'members WHERE group_id', 'assignments WHERE group_id', 'posts WHERE group_id', 'submissions WHERE group_id', 'org_classes WHERE group_id', 'shares WHERE group_id', 'gsessions WHERE group_id', 'reports WHERE group_id', 'modstate WHERE group_id', 'gsettings WHERE group_id'].map(t => DB.prepare(`DELETE FROM ${t} = ?`).bind(gid))]; }
 function dropOrg(DB, oid){ return ['orgs WHERE id', 'org_members WHERE org_id', 'org_classes WHERE org_id'].map(t => DB.prepare(`DELETE FROM ${t} = ?`).bind(oid)); }
 function assignDone(a, s){ const c = (s.courses || {})[a.course]; if (!c) return false;
   if (a.kind === 'lesson') return (c.list || []).includes(+a.target); if (a.kind === 'course') return c.total > 0 && c.done >= c.total;
@@ -383,7 +543,9 @@ export async function onRequest(ctx){
     if (path === '/me' && M === 'DELETE') {
       const owned = (await DB.prepare('SELECT id FROM groups WHERE owner = ?').bind(me.id).all()).results.map(g => g.id);
       const st = [DB.prepare('DELETE FROM sessions WHERE user_id = ?').bind(me.id), DB.prepare('DELETE FROM members WHERE user_id = ?').bind(me.id), DB.prepare('DELETE FROM posts WHERE user_id = ?').bind(me.id),
-        DB.prepare('DELETE FROM certs WHERE user_id = ?').bind(me.id), DB.prepare('DELETE FROM recovery WHERE user_id = ?').bind(me.id), DB.prepare('DELETE FROM user_flags WHERE user_id = ?').bind(me.id), DB.prepare('DELETE FROM submissions WHERE user_id = ?').bind(me.id), DB.prepare('DELETE FROM org_members WHERE user_id = ?').bind(me.id), DB.prepare('DELETE FROM users WHERE id = ?').bind(me.id)];
+        DB.prepare('DELETE FROM certs WHERE user_id = ?').bind(me.id), DB.prepare('DELETE FROM recovery WHERE user_id = ?').bind(me.id), DB.prepare('DELETE FROM user_flags WHERE user_id = ?').bind(me.id), DB.prepare('DELETE FROM submissions WHERE user_id = ?').bind(me.id), DB.prepare('DELETE FROM org_members WHERE user_id = ?').bind(me.id),
+        DB.prepare('DELETE FROM share_scores WHERE user_id = ? OR share_id IN (SELECT id FROM shares WHERE user_id = ?)').bind(me.id, me.id), DB.prepare('DELETE FROM shares WHERE user_id = ?').bind(me.id), DB.prepare('DELETE FROM rsvps WHERE user_id = ? OR session_id IN (SELECT id FROM gsessions WHERE user_id = ?)').bind(me.id, me.id), DB.prepare('DELETE FROM gsessions WHERE user_id = ?').bind(me.id), DB.prepare('DELETE FROM reports WHERE user_id = ?').bind(me.id),
+        DB.prepare('DELETE FROM users WHERE id = ?').bind(me.id)];
       owned.forEach(g => st.push(...dropGroup(DB, g)));
       (await DB.prepare('SELECT id FROM orgs WHERE owner = ?').bind(me.id).all()).results.forEach(o => st.push(...dropOrg(DB, o.id)));
       await DB.batch(st); return J({ok:true});
@@ -420,17 +582,30 @@ export async function onRequest(ctx){
       FROM groups g JOIN members m ON m.group_id = g.id AND m.user_id = ? ORDER BY g.created DESC`).bind(me.id, me.id).all()).results});
     if (path === '/groups' && M === 'POST') { const b = await body(req) || {}, kind = b.kind === 'class' ? 'class' : 'study', name = clean(b.name, 60);
       if (!name) return err(400, 'Give it a name.'); if (kind === 'class' && me.role !== 'teacher') return err(403, 'Switch your account to a teacher account to create a class.');
+      if (kind === 'study' && await isUnder13(DB, me.id)) return err(403, U13_GROUPS);
+      { const bad = modText(name); if (bad) return err(400, bad); }
       const n = await DB.prepare('SELECT COUNT(*) AS n FROM groups WHERE owner = ?').bind(me.id).first(); if (n.n >= 30) return err(400, 'You can lead up to 30 groups and classes.');
       const id = rid(10); let cd = code(); for (let k = 0; k < 5 && await DB.prepare('SELECT 1 FROM groups WHERE code = ?').bind(cd).first(); k++) cd = code();
       await DB.batch([DB.prepare('INSERT INTO groups (id, code, name, kind, owner, created) VALUES (?, ?, ?, ?, ?, ?)').bind(id, cd, name, kind, me.id, now()), DB.prepare('INSERT INTO members (group_id, user_id, role, joined) VALUES (?, ?, ?, ?)').bind(id, me.id, 'owner', now())]);
       return J({id, code:cd}); }
     if (path === '/groups/join' && M === 'POST') { const b = await body(req) || {}, cd = clean(b.code, 10).toUpperCase().replace(/[^A-Z0-9]/g, '');
       const g = await DB.prepare('SELECT * FROM groups WHERE code = ?').bind(cd).first(); if (!g) return err(404, 'No group or class has that code. Check it with whoever shared it.');
+      if (g.kind === 'study' && await isUnder13(DB, me.id)) return err(403, U13_GROUPS);
       const n = await DB.prepare('SELECT COUNT(*) AS n FROM members WHERE group_id = ?').bind(g.id).first(); if (n.n >= (g.kind === 'class' ? 200 : 50)) return err(400, 'This group is full.');
       await DB.prepare('INSERT OR IGNORE INTO members (group_id, user_id, role, joined) VALUES (?, ?, ?, ?)').bind(g.id, me.id, 'member', now()).run(); return J({id:g.id, kind:g.kind, name:g.name}); }
+    if (path === '/groups/upcoming' && M === 'GET') { const u13 = await isUnder13(DB, me.id);
+      const rows = (await DB.prepare(`SELECT s.id, s.group_id, s.title, s.starts, s.mins, s.place, g.name AS gname, g.kind, EXISTS (SELECT 1 FROM rsvps r WHERE r.session_id = s.id AND r.user_id = ?) AS rsvp
+        FROM gsessions s JOIN groups g ON g.id = s.group_id JOIN members m ON m.group_id = s.group_id AND m.user_id = ? WHERE s.starts + s.mins * 60000 > ? AND s.starts < ? ORDER BY s.starts LIMIT 30`).bind(me.id, me.id, now(), now() + 21 * 864e5).all()).results;
+      const hidden = new Set((await DB.prepare("SELECT item_id FROM modstate WHERE kind = 'session' AND state = 'hidden'").all()).results.map(r => r.item_id));
+      return J({sessions:rows.filter(r => !hidden.has(r.id) && !(u13 && r.kind === 'study'))}); }
+    if (path === '/mod/reports' && M === 'GET') { if (!isStaff(me)) return err(403, 'Only McLearn staff can see the site review queue.'); return J({items:await modQueue(DB, '1 = 1', [])}); }
+    if (path === '/mod/reports' && M === 'POST') { if (!isStaff(me)) return err(403, 'Only McLearn staff can review reports.'); const b = await body(req) || {};
+      const it = await modItem(DB, b.kind, b.id); if (!it) return err(404, 'That item is gone.');
+      return J(await modAct(DB, it, b.action, true)); }
     if ((m = path.match(/^\/groups\/([a-f0-9]{20})(\/.*)?$/))) {
       const g = await groupFor(DB, m[1], me.id); if (!g) return err(404, 'You are not in this group.');
       const sub = m[2] || '', owner = g.owner === me.id;
+      if (g.kind === 'study' && !(sub === '/leave' && M === 'POST') && await isUnder13(DB, me.id)) return err(403, U13_GROUPS);
       if (!sub && M === 'GET') {
         const mem = (await DB.prepare('SELECT u.id, u.name, u.handle, m.role, m.joined, u.summary FROM members m JOIN users u ON u.id = m.user_id WHERE m.group_id = ? ORDER BY m.joined').bind(g.id).all()).results;
         const showAll = g.kind === 'study' || owner;
@@ -438,14 +613,23 @@ export async function onRequest(ctx){
           const base = {id:x.id, name:x.name, handle:x.handle, role:x.role, me:x.id === me.id, streak:s.streak || 0, week:s.week || {}, badges:(s.badges || []).length, lastActive:s.lastActive || null};
           return g.kind === 'class' && (owner || x.id === me.id) ? {...base, courses:s.courses || {}, lessons:s.lessons || 0, questions:s.questions || 0, accuracy:s.accuracy ?? null, minutes:s.minutes || 0} : base; });
         const assignments = (await DB.prepare('SELECT * FROM assignments WHERE group_id = ? ORDER BY due IS NULL, due, created').bind(g.id).all()).results;
-        const posts = (await DB.prepare('SELECT p.id, p.text, p.created, u.name, p.user_id = ? AS mine FROM posts p JOIN users u ON u.id = p.user_id WHERE p.group_id = ? ORDER BY p.created DESC LIMIT 50').bind(me.id, g.id).all()).results;
-        return J({group:{id:g.id, name:g.name, kind:g.kind, code:g.code, owner, n:mem.length}, members, assignments, posts});
+        const mod = await modView(DB, g, me.id, owner), seen = (k, id) => mod.visible(k, id);
+        const posts = (await DB.prepare('SELECT p.id, p.text, p.created, u.name, p.user_id = ? AS mine FROM posts p JOIN users u ON u.id = p.user_id WHERE p.group_id = ? ORDER BY p.created DESC LIMIT 80').bind(me.id, g.id).all()).results.filter(p => seen('post', p.id)).slice(0, 50);
+        const shares = (await DB.prepare(`SELECT s.id, s.kind, s.title, s.course, s.due, s.created, s.user_id = ? AS mine, u.name, (SELECT COUNT(*) FROM share_scores x WHERE x.share_id = s.id) AS tries,
+          (SELECT score FROM share_scores x WHERE x.share_id = s.id AND x.user_id = ?) AS myScore, (SELECT total FROM share_scores x WHERE x.share_id = s.id AND x.user_id = ?) AS myTotal, length(s.data) AS size
+          FROM shares s JOIN users u ON u.id = s.user_id WHERE s.group_id = ? ORDER BY s.created DESC LIMIT 300`).bind(me.id, me.id, me.id, g.id).all()).results.filter(x => seen('share', x.id));
+        const sessions = (await DB.prepare(`SELECT s.id, s.title, s.starts, s.mins, s.place, s.user_id = ? AS mine, u.name, (SELECT COUNT(*) FROM rsvps r WHERE r.session_id = s.id) AS going,
+          EXISTS (SELECT 1 FROM rsvps r WHERE r.session_id = s.id AND r.user_id = ?) AS rsvp FROM gsessions s JOIN users u ON u.id = s.user_id WHERE s.group_id = ? AND s.starts + s.mins * 60000 > ? ORDER BY s.starts LIMIT 40`).bind(me.id, me.id, g.id, now() - 864e5).all()).results.filter(x => seen('session', x.id));
+        const st = await DB.prepare('SELECT goal_lessons, goal_questions FROM gsettings WHERE group_id = ?').bind(g.id).first();
+        return J({group:{id:g.id, name:g.name, kind:g.kind, code:g.code, owner, n:mem.length}, members, assignments, posts, shares, sessions,
+          goal:{lessons:st ? st.goal_lessons : 0, questions:st ? st.goal_questions : 0}, review:owner ? await modQueue(DB, 'group_id = ?', [g.id]) : []});
       }
       if (sub === '/leave' && M === 'POST') { if (owner) return err(400, 'You lead this group. Delete it instead.');
         await DB.batch([DB.prepare('DELETE FROM members WHERE group_id = ? AND user_id = ?').bind(g.id, me.id), DB.prepare('DELETE FROM submissions WHERE group_id = ? AND user_id = ?').bind(g.id, me.id)]); return J({ok:true}); }
       if (!sub && M === 'DELETE') { if (!owner) return err(403, 'Only the leader can delete it.');
         await DB.batch(dropGroup(DB, g.id)); return J({ok:true}); }
       if (sub === '/posts' && M === 'POST') { const b = await body(req) || {}, text = clean(b.text, 500); if (!text) return err(400, 'Write a message first.');
+        { const bad = modText(text); if (bad) return err(400, bad); }
         if (g.kind === 'class' && !owner) return err(403, 'Only the teacher can post class announcements.');
         if (!await bump(DB, 'post-' + me.id, 100)) return err(429, 'That is a lot of messages for one day. Try again tomorrow.');
         await DB.prepare('INSERT INTO posts (id, group_id, user_id, text, created) VALUES (?, ?, ?, ?, ?)').bind(rid(10), g.id, me.id, text, now()).run(); return J({ok:true}); }
@@ -457,6 +641,8 @@ export async function onRequest(ctx){
         await DB.prepare('INSERT INTO assignments (id, group_id, course, kind, target, title, due, created) VALUES (?, ?, ?, ?, ?, ?, ?, ?)').bind(rid(10), g.id, course, kind, Number.isFinite(+b.target) ? +b.target : null, title, due, now()).run(); return J({ok:true}); }
       if ((m = sub.match(/^\/assign\/([a-f0-9]{20})$/)) && M === 'DELETE') { if (!owner) return err(403, 'Only the leader can remove work.'); await DB.prepare('DELETE FROM assignments WHERE id = ? AND group_id = ?').bind(m[1], g.id).run(); return J({ok:true}); }
       if ((m = sub.match(/^\/members\/([a-f0-9]{24})$/)) && M === 'DELETE') { if (!owner || m[1] === me.id) return err(403, 'Only the leader can remove members.'); await DB.batch([DB.prepare('DELETE FROM members WHERE group_id = ? AND user_id = ?').bind(g.id, m[1]), DB.prepare('DELETE FROM submissions WHERE group_id = ? AND user_id = ?').bind(g.id, m[1])]); return J({ok:true}); }
+
+      { const r = await studyRoutes(req, DB, me, g, owner, sub, M); if (r) return r; }
 
       /* Written work: a student sends a written response to the class teacher, who scores it and writes feedback */
       if (sub === '/submissions' && M === 'GET') {

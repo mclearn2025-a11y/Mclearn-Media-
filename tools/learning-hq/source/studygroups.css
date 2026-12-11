@@ -1,0 +1,24 @@
+/* ===== Study groups (studygroups.js) ===== */
+.gtabs{display:flex;gap:4px;overflow-x:auto;margin:6px 0 18px;padding:4px;border-radius:14px;background:var(--clay);scrollbar-width:thin}
+.gtabs a{flex:0 0 auto;min-height:40px;display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:10px;color:var(--ink);text-decoration:none;font-weight:600;font-size:.9rem;white-space:nowrap}
+.gtabs a:hover{background:var(--paper)}
+.gtabs a[aria-current=page]{background:var(--paper);color:var(--brand);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.gcount{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 6px;border-radius:99px;background:var(--brand);color:#fff;font-size:.75rem}
+.sgrow{position:relative}
+.sgacts{display:inline-block;margin-left:8px}
+.sgform{margin:14px 0;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--bg)}
+.sgfeat{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.sgfeat .band{margin:0}.sgfeat b{font-size:1.05rem}
+.sgnote{white-space:pre-line;line-height:1.65;font-size:1.02rem;margin-top:10px}
+.sgses{display:flex;gap:14px;align-items:flex-start}
+.sgdate{flex:0 0 56px;text-align:center;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper)}
+.sgdate b{display:block;background:var(--brand);color:#fff;font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;padding:2px 0}
+.sgdate span{display:block;font-size:1.4rem;font-weight:700;padding:4px 0}
+.sgquote{margin:8px 0;padding:8px 12px;border-left:3px solid var(--line);background:var(--bg);white-space:pre-line;font-size:.92rem;max-height:12em;overflow:auto}
+.sgrules ul{margin:0}
+.sgitemacts{margin-top:10px}
+.sgwall li{line-height:1.5}
+.sgstart .steps li{grid-template-columns:28px minmax(0,1fr) auto}
+@media (max-width:600px){.sgses{gap:10px}.sgdate{flex-basis:46px}.sgstart .steps li{grid-template-columns:28px minmax(0,1fr)}.sgstart .steps li .btn{grid-column:2}}
+@media print{.gtabs,.sgitemacts{display:none}}
+.sgdeck .tag{color:var(--ink)}
