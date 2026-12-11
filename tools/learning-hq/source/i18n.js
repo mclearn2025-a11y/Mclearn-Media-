@@ -34,7 +34,7 @@ const ES = {
   "We'll match courses and a pathway.":'Te sugerimos cursos y una ruta.', 'Choose interests':'Elegir intereses', 'Pick a pathway or a first course':'Elige una ruta o un primer curso',
   'You can change it any time.':'Puedes cambiarlo cuando quieras.', 'See pathways':'Ver rutas', 'Recommended for you':'Recomendado para ti',
   'Tell us your interests on the Explore page for better picks.':'Cuéntanos tus intereses en la página Explorar para mejores sugerencias.', 'Full catalog':'Catálogo completo',
-  'Two learning divisions':'Dos divisiones de aprendizaje', 'One headquarters, two ways to grow.':'Un centro, dos maneras de crecer.', 'My goals':'Mis metas', 'All goals':'Todas las metas',
+  'Two learning divisions':'Dos divisiones de aprendizaje', 'One headquarters, two ways to grow.':'Un centro, dos maneras de crecer.', 'Three learning divisions':'Tres divisiones de aprendizaje', 'One headquarters, three ways to grow.':'Un centro, tres maneras de crecer.', 'Financial literacy':'Educación financiera', 'Financial Literacy':'Educación financiera', 'My goals':'Mis metas', 'All goals':'Todas las metas',
   'Open':'Abrir', 'Recent activity':'Actividad reciente', 'Your activity will appear here.':'Tu actividad aparecerá aquí.', 'What should we call you?':'¿Cómo te llamamos?',
   'Explore learning':'Explorar el aprendizaje', 'What do you want to do?':'¿Qué quieres hacer?', 'Advance my teaching career':'Avanzar en mi carrera docente',
   'Prepare for college entrance tests':'Prepararme para exámenes de admisión universitaria', 'Start or grow a business':'Iniciar o hacer crecer un negocio', 'Make films':'Hacer películas',
@@ -151,16 +151,17 @@ const ES = {
   'Academic Learning & Exam Readiness':'Aprendizaje académico y preparación para exámenes', 'Original McLearn Media Learning':'Aprendizaje original de McLearn Media',
   'Spanish interface (beta). Lessons and questions are in English for now; Spanish course content is on the way.':'Interfaz en español (beta). Por ahora las lecciones y preguntas están en inglés; el contenido de los cursos en español está en camino.',
   /* Audit screens (December 2026): goal picker, account, age, recovery codes, verification status */
-  'Start by choosing what you want to accomplish. We will match courses from both divisions.':'Empieza eligiendo lo que quieres lograr. Te sugeriremos cursos de las dos divisiones.',
+  'Start by choosing what you want to accomplish. We will match courses from all three divisions.':'Empieza eligiendo lo que quieres lograr. Te sugeriremos cursos de las tres divisiones.',
   'Choose my goal':'Elegir mi meta',
   'Your next step: choose your goal':'Tu siguiente paso: elige tu meta',
   'Tell us what you want to accomplish below, and we\'ll point you to your first lesson.':'Dinos abajo lo que quieres lograr y te llevaremos a tu primera lección.',
   'What would you like to accomplish?':'¿Qué te gustaría lograr?',
-  'Choose a destination and we\'ll match courses from both divisions. You can change it any time.':'Elige un destino y te sugeriremos cursos de las dos divisiones. Puedes cambiarlo cuando quieras.',
+  'Choose a destination and we\'ll match courses from all three divisions. You can change it any time.':'Elige un destino y te sugeriremos cursos de las tres divisiones. Puedes cambiarlo cuando quieras.',
   'Academic success':'Éxito académico',
   'Career preparation':'Preparación profesional',
   'Business ownership':'Tener un negocio',
   'Creative development':'Desarrollo creativo',
+  'Money skills':'Finanzas personales', 'Budgeting, credit, paying for college, investing and taxes':'Presupuesto, crédito, cómo pagar la universidad, inversión e impuestos', 'Manage my money':'Manejar mi dinero',
   'College entrance tests and teacher licensing exams':'Exámenes de admisión universitaria y de licencia docente',
   'College entrance tests, teacher licensing exams and high school history':'Exámenes de admisión universitaria, de licencia docente e historia de secundaria',
   'Workplace skills, AI tools and leading people':'Habilidades laborales, herramientas de IA y liderazgo de personas',
@@ -248,6 +249,7 @@ const DICTS = {es:{words:ES, patterns:ES_PATTERNS}};
 /* Courses with full Spanish content (draft translations, not yet reviewed by a bilingual educator).
    Add a course here once its overlay file is built. Catalog title and tagline show in Spanish. */
 const ES_COURSES = {
+  money_basics:{title:"Lo b\u00e1sico del dinero: presupuesto y ahorro", tagline:"Toma el control de cada d\u00f3lar: presupuesta, usa el banco, ahorra y protege tu dinero."},
   entrepreneurship:{title:'Emprendimiento y pequeños negocios', tagline:'De la idea a un pequeño negocio que funciona y deja ganancias.'},
   filmmaking:{title:'Cine y escritura de guion', tagline:'Desarrolla, escribe, filma, edita y comparte tu propio cortometraje.'},
   music:{title:'Producción musical y negocio creativo', tagline:'Escribe, graba, mezcla, lanza y sé dueño de tu música.'},

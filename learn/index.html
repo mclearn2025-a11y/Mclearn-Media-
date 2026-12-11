@@ -41,6 +41,7 @@ LAYOUT: sidebar on desktop, drawer + bottom tabs on phones; single readable colu
   --ink:#28231f;--muted:#5f554c;
   --brand:#8a3a1a;--brand-ink:#fff;--brand-soft:#f6e5db;
   --sage:#3f6b4f;--sage-soft:#e6f0e8;
+  --fin:#1d5f78;--fin-soft:#e1eff4;
   --warn:#8a5a00;--warn-soft:#fbf0d9;--bad:#a12a2a;--bad-soft:#fae3e1;
   --shadow:0 10px 30px rgba(55,38,25,.07);--r:18px;
   --serif:Georgia,"Times New Roman",serif;
@@ -52,6 +53,7 @@ LAYOUT: sidebar on desktop, drawer + bottom tabs on phones; single readable colu
   --ink:#f6efe6;--muted:#c4b7a9;
   --brand:#e07a52;--brand-ink:#1b0f09;--brand-soft:#3a251c;
   --sage:#8cc49e;--sage-soft:#1f3326;
+  --fin:#7cc3dc;--fin-soft:#173039;
   --warn:#f0c46a;--warn-soft:#3a2f17;--bad:#ff9b8f;--bad-soft:#3d1f1c;
   --shadow:0 10px 30px rgba(0,0,0,.25);
 }
@@ -115,6 +117,7 @@ main:focus{outline:none}
 .tag{display:inline-block;font-size:0.8125rem;padding:3px 10px;border-radius:99px;background:var(--clay);color:var(--muted);margin:0 6px 6px 0}
 .tag.acad{background:var(--brand-soft);color:var(--brand)}
 .tag.orig{background:var(--sage-soft);color:var(--sage)}
+.tag.fin{background:var(--fin-soft);color:var(--fin)}
 .tag.warn{background:var(--warn-soft);color:var(--warn)}
 .tag.ok{background:var(--sage-soft);color:var(--ink)}
 .tag.status-preview{background:var(--warn-soft);color:var(--warn)}
@@ -151,9 +154,9 @@ main:focus{outline:none}
 .stat small{font-size:0.8125rem;color:var(--muted)}
 
 /* divisions */
-.divs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.divs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
 .div{border-radius:var(--r);padding:22px;border:1px solid var(--line);background:var(--paper);display:flex;flex-direction:column;gap:8px}
-.div.acad{border-top:6px solid var(--brand)}.div.orig{border-top:6px solid var(--sage)}
+.div.acad{border-top:6px solid var(--brand)}.div.orig{border-top:6px solid var(--sage)}.div.fin{border-top:6px solid var(--fin)}
 .div p{color:var(--muted);margin:0}
 
 /* catalog */
@@ -584,10 +587,12 @@ h3{font-weight:600}
 .div:hover{transform:translateY(-2px);box-shadow:var(--shadow-lift)}
 .div.acad{background:linear-gradient(160deg,color-mix(in srgb,var(--brand-soft) 70%,var(--paper)),var(--paper) 60%)}
 .div.orig{background:linear-gradient(160deg,color-mix(in srgb,var(--sage-soft) 70%,var(--paper)),var(--paper) 60%)}
+.div.fin{background:linear-gradient(160deg,color-mix(in srgb,var(--fin-soft) 70%,var(--paper)),var(--paper) 60%)}
 .divhead{display:flex;gap:16px;align-items:center;margin-bottom:6px}
 .divhead h1{margin:0}
 .divico{display:grid;place-items:center;width:56px;height:56px;border-radius:16px;flex:none;color:#fff;background:linear-gradient(145deg,var(--brand),var(--brand-deep));box-shadow:var(--shadow)}
 .divhead.orig .divico{background:linear-gradient(145deg,var(--sage),var(--sage-deep))}
+.divhead.fin .divico{background:linear-gradient(145deg,var(--fin),color-mix(in srgb,var(--fin) 70%,#000))}
 :root[data-theme=dark] .divico{color:#14100d}
 .divico svg{width:28px;height:28px}
 
@@ -742,6 +747,23 @@ html.ulinks #main a:not(.btn):not(.cap),html.ulinks .foot a{text-decoration:unde
 /* Form fields always show where keyboard focus is (date fields focus an inner part, which :focus-visible misses). */
 input:focus,input:focus-within,select:focus,textarea:focus{outline:3px solid var(--brand);outline-offset:2px}
 
+/* Financial Literacy money tools (finance.js) */
+.mtgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px 14px;margin:10px 0}
+.mtgrid label{font-size:.875rem;font-weight:600}
+.mtout{margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.mtout .big{font:1.5rem/1.2 var(--serif);margin-bottom:6px}
+.mtbar{display:grid;grid-template-columns:minmax(120px,1.2fr) 3fr auto;gap:10px;align-items:center;margin:6px 0;font-size:.9375rem}
+.mtb{height:14px;border-radius:99px;background:var(--clay);overflow:hidden}.mtb i{display:block;height:100%;background:var(--fin);border-radius:99px}
+.mtb i.in{background:var(--sage)}.mtb i.want{background:var(--warn)}.mtb i.save{background:var(--brand)}
+table.mt{width:100%;border-collapse:collapse;margin:12px 0;font-size:.9375rem}table.mt caption{text-align:left;font-weight:600;margin-bottom:6px}
+table.mt th,table.mt td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}table.mt.mtin td{padding:4px}table.mt.mtin input{padding:8px}
+.mtchart{display:flex;align-items:flex-end;gap:6px;height:170px;margin:12px 0 4px}.mtcol{flex:1;display:flex;flex-direction:column;align-items:center;gap:4px;height:100%}
+.mtc{position:relative;flex:1;width:100%;max-width:42px}.mtc i{position:absolute;bottom:0;left:0;right:0;background:var(--fin-soft);border:1px solid var(--fin);border-radius:6px 6px 0 0}.mtc i.put{background:var(--fin);border:0}
+.mtcol small{font-size:.75rem;color:var(--muted)}
+.grid.two{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+label.chk{display:flex;gap:10px;align-items:flex-start;font-weight:normal}label.chk input{width:auto;margin-top:4px}
+@media (max-width:560px){.mtbar{grid-template-columns:1fr auto}.mtbar .mtb{grid-column:1/-1;grid-row:2}}
+
 </style>
 </head>
 <body>
@@ -764,6 +786,6 @@ input:focus,input:focus-within,select:focus,textarea:focus{outline:3px solid var
 </div>
 </div>
 <nav class="tabs" id="tabs" aria-label="Quick navigation"></nav>
-<script src="app-1d241baa3db7.js"></script>
+<script src="app-08da70ed841e.js"></script>
 </body>
 </html>

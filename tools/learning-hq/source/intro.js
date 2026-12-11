@@ -17,6 +17,13 @@
       learn/media.json on GitHub. Learners then hear your recording, with the device voice still offered as a backup.
       For a Spanish recording use the "Spanish intro recording" box. */
 const INTROS = {
+  money_basics:{en:`Welcome to Money Basics: Budgeting and Saving, a McLearn Media Financial Literacy course.
+This course is for teens, young adults, parents and anyone who wants to feel in control of their money, whatever your income.
+Six units take you from how money flows and how to read a paycheck, through three ways to budget (including on tips, gig or seasonal pay), checking and savings accounts and how deposit insurance works, emergency funds and compound interest, smart spending, scams and your consumer rights, to insurance, net worth and planning for life events.
+Here is how it helps. Every lesson has a worked example with real numbers, a quick check and a task that adds one piece to your own one-page money plan. The free money tools in this app let you try every idea with your own numbers, and those numbers never leave your device.
+How to use it: go in order, about two lessons a week. Estimates are fine in every task, and never type account numbers or passwords into the app.
+This course is education, not financial advice. It explains how money works and does not recommend products. Finishing it is a McLearn learning record, not academic credit. Let's begin.`},
+
   praxis5358:{en:`Welcome to Praxis 5358, Gifted Education, from McLearn Media.
 This course is for teachers who want to add gifted education to their license, and for anyone who wants to understand how gifted learners think, grow and get identified. Many states use the Praxis Gifted Education test for a gifted endorsement or add-on, so check your own state's requirement first.
 Here is what you will cover. Seven units walk through how giftedness is defined, how gifted learners develop, how students are identified and assessed, learning environments and service models, curriculum and instruction, serving underrepresented and twice-exceptional learners, and the laws, ethics and advocacy that come with the job.

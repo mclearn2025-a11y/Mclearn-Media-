@@ -7,7 +7,7 @@ NAV.splice(NAV.findIndex(n => n[0] === 'preferences'), 0, ['help', 'Help and how
 const GUIDE = [
   ['Start here', 'Find your way around', [
     'The app has five areas: Home, Learn, Practice, My progress and My account. On a phone they are the tabs at the bottom of the screen; the menu button (☰) at the top left lists everything in each area. On a tablet or computer, the menu is on the left. Teachers and course authors will find their tools under Instructor workspace at the bottom of the menu.',
-    'Home is your dashboard. It shows your next step, your progress and the two learning divisions: Academic and exam prep, and McLearn originals.',
+    'Home is your dashboard. It shows your next step, your progress and the three learning divisions: Academic and exam prep, McLearn originals, and Financial literacy.',
     'Add your name in Settings if you want the app to greet you. You do not need an account. Without one, everything you do stays on this device. The one exception is the optional cloud tutor (ages 13 and up), which you switch on yourself: it sends your question and the related lesson text to McLearn\'s server and Cloudflare Workers AI to write an answer. See the Privacy notice.']],
   ['Discover and choose', 'Find a course', [
     'Open Explore to see every course. Type in the search box, or filter by division, level or topic.',

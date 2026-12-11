@@ -5,7 +5,7 @@ _cat=importlib.util.module_from_spec(_spec); _spec.loader.exec_module(_cat)
 _here=_os.path.dirname(_os.path.abspath(__file__))
 catalog=_cat.js(_os.path.join(_here,'..','..','..','learn'), _here)
 sh=open('shell.html').read()
-data=open('proto/courses.js').read()+"\n"+open('data.js').read()+"\n"+catalog+open('app.js').read().replace('/*EXAM*/', open('exam.js').read()).replace('/*DEVICE*/', '\n'.join(open(f).read() for f in ['device.js','charts.js','help.js','coach.js','professor.js','info.js','science.js','quality.js','i18n.js','tutor.js','media.js','intro.js','cloud.js','social.js','district.js','pack.js','classkit.js','records.js','rewards.js','homeschool.js','cert.js','instructor.js','guide.js','prices.js','art.js','report.js','roadmap.js','aids.js','mastery.js','verify.js','offline.js'] if __import__('os').path.exists(f)))
+data=open('proto/courses.js').read()+"\n"+open('data.js').read()+"\n"+catalog+open('app.js').read().replace('/*EXAM*/', open('exam.js').read()).replace('/*DEVICE*/', '\n'.join(open(f).read() for f in ['device.js','charts.js','help.js','coach.js','professor.js','info.js','science.js','quality.js','i18n.js','tutor.js','media.js','intro.js','cloud.js','social.js','district.js','pack.js','classkit.js','records.js','rewards.js','homeschool.js','finance.js','cert.js','instructor.js','guide.js','prices.js','art.js','report.js','roadmap.js','aids.js','mastery.js','verify.js','offline.js'] if __import__('os').path.exists(f)))
 css=open('style.css').read()
 if __import__('os').path.exists('premium.css'):
     prem=open('premium.css').read(); mk='/* ===== ACCESSIBILITY'

@@ -10,7 +10,7 @@ NAV.push(['packs', 'Study packs']);
 const PK = {n:50, parts:{lessons:true, glossary:true, written:true, questions:true}};
 const packCourses = () => courses.filter(c => FULL[c.id]);
 V.packs = () => `<h1 tabindex="-1">Study packs</h1><p class="muted reading">Take a course with you. Each pack is one file you can open in any browser without the internet, print, or save as a PDF. You can also download flashcards for Anki or Quizlet and the practice questions as a spreadsheet. Everything is free and is built on your device.</p>
-  ${['academic', 'original'].map(dv => { const cs = packCourses().filter(c => c.division === dv); return cs.length ? `<section class="sec band"><h2>${esc(DIV[dv].short)}</h2><ul class="list">${cs.map(c => `<li><a href="#pack-${c.slug}"><b>${esc(c.title)}</b></a><br><span class="muted small">${nLessons(c)} lessons · ${nQuestions(c).toLocaleString()} practice questions</span></li>`).join('')}</ul></section>` : ''; }).join('')}`;
+  ${['academic', 'original', 'finance'].map(dv => { const cs = packCourses().filter(c => c.division === dv); return cs.length ? `<section class="sec band"><h2>${esc(DIV[dv].short)}</h2><ul class="list">${cs.map(c => `<li><a href="#pack-${c.slug}"><b>${esc(c.title)}</b></a><br><span class="muted small">${nLessons(c)} lessons · ${nQuestions(c).toLocaleString()} practice questions</span></li>`).join('')}</ul></section>` : ''; }).join('')}`;
 
 CV.pack = c => {
   const terms = glossaryTerms(c), total = c.questions.filter(q => !q.p).length, P = PK.parts;

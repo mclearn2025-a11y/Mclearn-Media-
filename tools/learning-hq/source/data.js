@@ -346,6 +346,6 @@ const EXTRAS = [
 const INTERESTS = [
   ['teaching','Advance my teaching career'],['college','Prepare for college entrance tests'],
   ['business','Start or grow a business'],['film','Make films'],['music','Make and release music'],
-  ['writing','Write and publish a book'],['technology','Use AI and digital tools'],['leadership','Lead people and communicate']
+  ['writing','Write and publish a book'],['technology','Use AI and digital tools'],['leadership','Lead people and communicate'],['finance','Manage my money']
 ];
 

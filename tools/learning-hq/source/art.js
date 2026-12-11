@@ -21,6 +21,10 @@ Object.assign(I, {
 /* ---------- Course covers ---------- */
 const W = 'fill="#fff"', WS = 'fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"';
 const COVERS = {
+  money_basics:{c:["#0f3d4c", "#1d7a8c"], a:"#f5c451", code:'McLearn Financial Literacy', art:a => `
+    <g opacity=".9">${[0,1,2,3].map(i => `<ellipse cx="110" cy="${160 - i * 16}" rx="46" ry="12" fill="${a}"/><path d="M64 ${160 - i * 16}v8c0 7 21 12 46 12s46-5 46-12v-8" fill="${a}" opacity=".75"/>`).join('')}</g>
+    <g ${WS} stroke-width="4" opacity=".7"><path d="M200 170h170"/><path d="M215 150l40-30 35 18 60-62"/><path d="M330 76h20v20"/></g>
+    <g ${W} opacity=".25"><rect x="220" y="130" width="22" height="40" rx="4"/><rect x="262" y="112" width="22" height="58" rx="4"/><rect x="304" y="96" width="22" height="74" rx="4"/></g>`},
   praxis5358:{c:['#2a2466','#6b4fd8'], a:'#ffd36e', code:'Praxis 5358', art:a => `
     <g ${WS} stroke-width="2" opacity=".55"><path d="M70 150 120 96 178 120 236 62 300 86 350 40"/></g>
     ${[[70,150,5],[120,96,6],[178,120,5],[236,62,7],[300,86,5],[350,40,9]].map(([x,y,r]) => `<circle cx="${x}" cy="${y}" r="${r}" ${W}/>`).join('')}
@@ -197,7 +201,7 @@ V.course = c => _courseArt(c).replace('<div class="band chead">', `<div class="b
   .replace(/<div><dt>Progress<\/dt><dd>(\d+)%[\s\S]*?<\/dd><\/div>/, (m, p) => `<div class="prog-row"><dt>Progress</dt><dd>${ring(+p, p + '% of this course complete', 'lg')}</dd></div>`);
 
 const _divArt = divisionView;
-divisionView = d => _divArt(d).replace('<h1 tabindex="-1">', `<div class="divhead ${d === 'academic' ? 'acad' : 'orig'}"><span class="divico" aria-hidden="true">${ico(d)}</span><div><h1 tabindex="-1">`).replace(/(<\/h1>)/, '$1</div></div>');
+divisionView = d => _divArt(d).replace('<h1 tabindex="-1">', `<div class="divhead ${DIVCLS(d)}"><span class="divico" aria-hidden="true">${ico(d)}</span><div><h1 tabindex="-1">`).replace(/(<\/h1>)/, '$1</div></div>');
 
 if (typeof readinessView === 'function') {
   const _ready = readinessView;

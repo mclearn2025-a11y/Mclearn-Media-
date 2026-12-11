@@ -3,7 +3,7 @@
    clear next step at the top, so a learner always knows what to do. Edit the TOUR text freely. */
 const TOUR = [
   ['Welcome to McLearn Media Learning Headquarters', 'Free courses for exam prep and real-world skills. Everything works on this device, even offline. No account is needed.', 'home'],
-  ['1. Choose your goal', 'On Home, pick what you want to accomplish, and we match courses from both divisions. Or open Learn to browse every course. Each course is a clear path of short lessons.', 'home'],
+  ['1. Choose your goal', 'On Home, pick what you want to accomplish, and we match courses from all three divisions. Or open Learn to browse every course. Each course is a clear path of short lessons.', 'home'],
   ['2. Learn one lesson at a time', 'Read or listen to the lesson, look at the worked example, then answer the quick check. Stuck? Ask the AI tutor right under the lesson. When you finish, press Mark lesson complete.', null],
   ['3. Practice and review', 'The Study coach (under Home) plans your study each day: new lessons, practice questions and quick reviews of what you are about to forget. Wrong answers come with an explanation, and the tutor can explain your mistake.', 'coach'],
   ['4. Watch your progress grow', 'Keep a daily streak, earn badges, and collect completion records and projects in your portfolio. Sign in (free, optional) to sync across devices or join a class.', 'achievements'],
@@ -31,7 +31,7 @@ function nextStep(){
   const h = decodeURIComponent(location.hash.slice(1)) || 'home'; let m;
   const r = recommend(), due = typeof dueCount === 'function' ? dueCount() : 0, last = byId(S.lastCourse);
   const general = () => {
-    if (!S.aim && !S.interests.length && !courses.some(c => prog(c.id).started)) return ['Start by choosing what you want to accomplish. We will match courses from both divisions.', h === 'home' ? '#aimh' : '#home', 'Choose my goal'];
+    if (!S.aim && !S.interests.length && !courses.some(c => prog(c.id).started)) return ['Start by choosing what you want to accomplish. We will match courses from all three divisions.', h === 'home' ? '#aimh' : '#home', 'Choose my goal'];
     if (!S.activity.length && !courses.some(c => prog(c.id).started)) return ['Choose your first course. Most learners start with the course closest to their next test or goal.', '#explore', 'Explore courses'];
     if (due >= 10) return [`You have ${due} review items due. A quick review keeps what you learned.`, '#review', 'Start review'];
     if (r && !r.practice) return [`${prog(r.c.id).started ? 'Continue' : 'Start'} ${r.c.title}: Lesson ${r.i + 1}, ${r.c.lessons[r.i] ? r.c.lessons[r.i].title : ''}.`, `#lesson-${r.c.slug}-${r.i}`, prog(r.c.id).started ? 'Continue' : 'Start'];

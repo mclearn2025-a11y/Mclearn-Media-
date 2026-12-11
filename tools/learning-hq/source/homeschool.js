@@ -33,10 +33,11 @@ const hsGate = () => { if (!hsLocked()) return true; toast('Unlock parent mode f
 const HS_GRADES = ['Pre-K', 'K', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12', 'Adult'];
 const hsGradeName = g => g === 'Pre-K' || g === 'K' || g === 'Adult' ? (g === 'K' ? 'Kindergarten' : g) : `Grade ${g}`;
 const hsHigh = k => ['9', '10', '11', '12'].includes(k.grade);
-const HS_AREAS = ['English language arts', 'Mathematics', 'Science', 'Social studies and history', 'Fine arts', 'Career and technical', 'Technology', 'World languages', 'Health and physical education', 'Electives and life skills', 'Test preparation'];
+const HS_AREAS = ['English language arts', 'Mathematics', 'Science', 'Social studies and history', 'Fine arts', 'Career and technical', 'Technology', 'World languages', 'Health and physical education', 'Electives and life skills', 'Personal finance', 'Test preparation'];
 
 /* Where each McLearn course fits in a home school, and for whom. 'parent' marks courses for the parent-teacher. */
 const HS_MAP = {
+  money_basics:["Personal finance", "9-12", "Budgeting, paychecks, banking, saving, consumer skills and insurance. Part of a full personal finance credit with the Financial Literacy foundation course."],
   act:['Test preparation', '10-12', 'ACT test preparation, with a timed practice exam. Often counted as an elective.'],
   sat:['Test preparation', '10-12', 'Digital SAT preparation with adaptive practice. Often counted as an elective.'],
   workkeys:['Career and technical', '11-12', 'Workplace math, reading and graphics skills for the ACT WorkKeys career readiness tests.'],
@@ -64,7 +65,7 @@ const HS_GAPS = [
   ['High school social studies', 'U.S. history, world history, U.S. government, economics and Mississippi studies. (McLearn\'s Black History course covers part of this.)'],
   ['World languages', 'Two years of one language, such as Spanish.'],
   ['Health and physical education', 'Health, nutrition, safety and physical activity.'],
-  ['Personal finance', 'Budgeting, credit, saving, taxes and insurance.']
+  ['Personal finance', 'Being added now in the Financial Literacy division: Money Basics is ready, and credit, college costs, investing and taxes courses follow. A family can count them together as a personal finance credit.']
 ];
 
 /* ---------- Dates, weeks, hours, grades ---------- */

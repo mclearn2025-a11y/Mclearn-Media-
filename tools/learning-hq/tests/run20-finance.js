@@ -1,0 +1,46 @@
+// Financial Literacy division: division page, five money tools (math checked), finder checklist and essay,
+// numbers kept outside the synced state. Needs the app served (node tools/learning-hq/tests/serve-learn.mjs; U=...).
+const { chromium } = require(process.env.PW || 'playwright');
+const U = process.env.U || 'http://127.0.0.1:8765/';
+const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); if (!c) process.exitCode = 1; };
+(async () => {
+  const b = await chromium.launch(), p = await (await b.newContext({viewport:{width:1280, height:900}})).newPage(), errs = [];
+  p.on('pageerror', e => errs.push(e.message));
+  await p.addInitScript(() => { if (!localStorage.getItem('mclearn_learning_headquarters_v1')) localStorage.setItem('mclearn_learning_headquarters_v1', JSON.stringify({tourDone:true, name:'Pat'})); localStorage.setItem('mclearn_tour_v1', '1'); });
+  const go = async h => { await p.goto(U + '#' + h); await p.waitForTimeout(1200); await p.evaluate(() => document.querySelectorAll('.modal.tour').forEach(m => m.remove())); };
+  await go('home'); ok(await p.$$eval('.divs .div', l => l.length) === 3, 'home shows three divisions');
+  ok(!!(await p.$('#nav a[href="#finance"]')) && !!(await p.$('#nav a[href="#moneytools"]')), 'Financial literacy and Money tools are in the menu');
+  await go('finance'); const fin = await p.textContent('#main');
+  ok(/Financial Literacy/.test(fin) && /Education, not financial advice/.test(fin), 'division page with notice');
+  await go('moneytools');
+  const out = async k => (await p.textContent('#mto-' + k)).replace(/\s+/g, ' ');
+  await p.fill('#mt-loan-amount', '10000'); await p.fill('#mt-loan-apr', '6'); await p.fill('#mt-loan-years', '5'); await p.fill('#mt-loan-extra', '0');
+  ok(/\$193\.33 a month/.test(await out('loan')), 'loan payment 10,000 at 6% for 5 years = $193.33');
+  await p.fill('#mt-goal-goal', '1200'); await p.fill('#mt-goal-have', '0'); await p.fill('#mt-goal-months', '12'); await p.fill('#mt-goal-rate', '0');
+  ok(/\$100\.00 a month/.test(await out('goal')), 'savings goal 1,200 in 12 months = $100 a month');
+  await p.fill('#mt-grow-start', '0'); await p.fill('#mt-grow-add', '100'); await p.fill('#mt-grow-rate', '0'); await p.fill('#mt-grow-years', '10');
+  ok(/\$12,000 after 10 years/.test(await out('grow')), 'compound at 0% = deposits');
+  await p.fill('#mt-budget-income', '2000'); await p.fill('#mt-budget-housing', '900'); await p.fill('#mt-budget-saving', '200');
+  ok(/\$900 left to assign/.test(await out('budget')) && /50\/30\/20/.test(await out('budget')), 'budget left over and 50/30/20 table');
+  for (const [k, v] of [['n1', 'Card'], ['b1', '1000'], ['r1', '24'], ['m1', '50'], ['n2', 'Loan'], ['b2', '3000'], ['r2', '6'], ['m2', '100']]) await p.fill('#mt-debt-' + k, v);
+  await p.fill('#mt-debt-extra', '100'); const d = await out('debt');
+  ok(/Snowball/.test(d) && /Avalanche/.test(d) && /Debt-free in/.test(d), 'debt payoff compares both methods');
+  const raw = await p.evaluate(() => [localStorage.getItem('mclearn_money_tools_v1'), localStorage.getItem('mclearn_learning_headquarters_v1')]);
+  await p.waitForTimeout(500);
+  const raw2 = await p.evaluate(() => [localStorage.getItem('mclearn_money_tools_v1'), localStorage.getItem('mclearn_learning_headquarters_v1')]);
+  ok(/10000/.test(raw2[0] || '') && !/10000/.test(raw2[1] || ''), 'tool numbers stored in their own key, not in the synced state');
+  await go('moneytools'); ok(await p.inputValue('#mt-loan-amount') === '10000', 'numbers kept on reload');
+  await p.click('[data-act=mtClear]'); await p.click('.modal [data-y]'); await p.waitForTimeout(500);
+  ok(await p.inputValue('#mt-loan-amount') !== '10000', 'clear my numbers');
+  await go('aidfinder'); const af = await p.textContent('#main');
+  ok(/HELP/.test(af) && /MTAG/.test(af) && /FAFSA/.test(af) && /scam/i.test(af), 'finder lists FAFSA, Mississippi aid and scam warnings');
+  await p.check('input[data-k=fafsa]'); await p.waitForTimeout(400); ok(/1 of 10 done/.test(await p.textContent('#main')), 'checklist counts');
+  await p.fill('#aidEssay', 'one two three'); ok(/3 words/.test(await p.textContent('#aidWc')), 'essay word count');
+  await go('finance'); ok(await p.$$eval('#main a[href="#course-money-basics"]', l => l.length) > 0, 'Money Basics listed in the division');
+  await go('course-money-basics'); await p.waitForTimeout(1500); const cp = await p.textContent('#main');
+  ok(/Money Basics/.test(cp) && /Education, not financial advice/.test(cp), 'course page opens with the notice');
+  await go('lesson-money-basics-2'); await p.waitForTimeout(1500); const lp = await p.textContent('#main');
+  ok(/Reading your paycheck/.test(lp) && /not financial advice/i.test(lp), 'lesson opens with its dated notice');
+  ok(!errs.length, 'no page errors ' + errs.join(' | '));
+  await b.close();
+})();

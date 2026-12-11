@@ -145,7 +145,7 @@ function stApplyList(list){
     let c = byId(e.id);
     if (!c) { c = {id:e.id, studio:true, examples:[], projects:[], refs:[], publisher:null, reviewed:'', reviewStatus:'', readMin:0}; courses.push(c); }
     if (c.full) { if (c.stSrc === e.updated) return; unload(c); }
-    Object.assign(c, {division:e.division === 'academic' ? 'academic' : 'original', category:e.category || 'McLearn original', title:e.title, description:e.description || '', tagline:e.tagline || '', level:e.level || '',
+    Object.assign(c, {division:['academic', 'finance'].includes(e.division) ? e.division : 'original', category:e.category || 'McLearn original', title:e.title, description:e.description || '', tagline:e.tagline || '', level:e.level || '',
       tags:e.tags || [], slug:e.id.replace(/_/g, '-'), lessons:(e.lessonTitles || []).map(t => ({title:t, content:'', objective:''})), questions:[], objectives:[]});
     FULL[e.id] = {file:null, version:e.version, lessons:e.lessons, questions:e.questions, studio:true};
   });
@@ -267,7 +267,7 @@ PV.instructor = arg => {
 function stDetails(d){
   return stHead(d) + stTabs(d, '') + `<section class="band"><h2>Course details</h2><div class="form">
     ${fld('Course title', 'title', d, {max:140, wide:true})}
-    ${fld('Division', 'division', d, {choices:[['original', 'McLearn originals'], ['academic', 'Academic & exam prep']]})}
+    ${fld('Division', 'division', d, {choices:[['original', 'McLearn originals'], ['academic', 'Academic & exam prep'], ['finance', 'Financial literacy']]})}
     ${fld('Category', 'category', d, {max:60, ph:'For example: Business, Educator preparation'})}
     ${fld('Level', 'level', d, {max:40, ph:'Beginner, Intermediate, High school…'})}
     ${fld('Tagline (one line on the course card)', 'tagline', d, {max:200, wide:true})}

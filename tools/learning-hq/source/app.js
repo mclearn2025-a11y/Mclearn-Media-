@@ -7,6 +7,7 @@ const Q_MIN = 1.5;              // estimated minutes credited per practice quest
 const ID_MAP = {'praxis-5358':'praxis5358','praxis-5412':'praxis5412','praxis-5362':'praxis5362','praxis-5355':'praxis5355','act-prep':'act','sat-prep':'sat','entrepreneurship':'entrepreneurship','filmmaking':'filmmaking','music':'music','writing':'publishing','ai-productivity':'ai','leadership':'leadership'};
 const PUBLISHER = {praxis5358:'ETS',praxis5412:'ETS',praxis5362:'ETS',praxis5355:'ETS',praxis_plt:'ETS',praxis5752:'ETS',praxis5205:'ETS',nbpts_ens:'NBPTS',for890:'Pearson',act:'ACT, Inc.',sat:'College Board',workkeys:'ACT, Inc.'};
 const EXTRA_DEFAULTS = {
+  money_basics:{tags:['finance', 'personal finance', 'budgeting', 'saving', 'high school', 'homeschool', 'career']},
   workkeys:{tags:['career','workforce','math','reading'],refs:[['ACT WorkKeys assessments','https://www.act.org/content/act/en/products-and-services/act-workkeys/act-workkeys-assessments.html'],['ACT WorkKeys National Career Readiness Certificate','https://www.act.org/certificate/'],['CareerOneStop: find an American Job Center','https://www.careeronestop.org/']],
     projects:[{title:'Job posting match',prompt:'Find three job postings you want that mention WorkKeys or the NCRC. Write the level each asks for, your current practice estimate on each test, and the gap you will close first.'},{title:'Workplace math from a real project',prompt:'Plan a real task (painting a room, ordering supplies, a delivery route). Write a level 6 or 7 problem with two options and at least two unit conversions, solve it, and show every step.'},{title:'Read and apply a policy',prompt:'Take a real policy from work or school. Write three situations it does not describe directly and decide each one using its wording and purpose, as in Unit 6.'}]},
   black_history:{tags:['history','social studies','high school','homeschool']},
@@ -72,7 +73,8 @@ const COURSE_VERSIONS = {
   praxis5205:2,
   workkeys:1,
   nbpts_ens:1,
-  black_history:1
+  black_history:1,
+  money_basics:1
 };
 const FULL = Object.fromEntries(Object.keys(COURSE_VERSIONS).filter(id => CATALOG[id]).map(id => [id, {file:CATALOG[id].file, version:COURSE_VERSIONS[id], lessons:CATALOG[id].lessons, questions:CATALOG[id].questions}]));
 const loading = {};
@@ -122,8 +124,10 @@ const byId = id => courses.find(c => c.id === id);
 const bySlug = s => courses.find(c => c.slug === s);
 const DIV = {
   academic:{name:'Academic Learning & Exam Readiness', short:'Academic & exam prep', blurb:'School subjects, standardized test preparation, educator development and professional knowledge. Exam programs are independent study materials, not official exam products.'},
-  original:{name:'Original McLearn Media Learning', short:'McLearn Media originals', blurb:'Courses created and owned by McLearn Media: entrepreneurship, filmmaking, music, publishing, AI, leadership and Black history, built around real projects.'}
+  original:{name:'Original McLearn Media Learning', short:'McLearn Media originals', blurb:'Courses created and owned by McLearn Media: entrepreneurship, filmmaking, music, publishing, AI, leadership and Black history, built around real projects.'},
+  finance:{name:'Financial Literacy', short:'Financial literacy', blurb:'Money skills for real life: budgeting and saving, credit and debt, paying for college, investing basics, taxes and money for small business, with free calculators that run on your device. Education only, not financial, tax or legal advice.'}
 };
+const DIVCLS = d => d === 'academic' ? 'acad' : d === 'finance' ? 'fin' : 'orig';
 const PATHS = [
   {id:'teacher-start', name:'Teacher Certification Starter', who:'Future teachers working toward their first license', steps:['praxis5752','praxis_plt','for890','praxis5205','praxis5355'], tags:['teaching']},
   {id:'educator', name:'Educator Advancement', who:'Teachers adding endorsements or moving into leadership', steps:['praxis5362','praxis5358','praxis5412','leadership'], tags:['teaching','leadership']},
@@ -242,7 +246,7 @@ const sprBox = (mode, typed, locked) => `<form class="row spr" data-form="spr" d
 const sprShown = (q, a, typed) => a === null || a === undefined ? 'No answer' : a >= 0 ? q.choices[a] : (typed || 'an answer that is not correct');
 const choiceOrder = q => { const o = shuffle(q.choices.map((_, k) => k)), i = o.findIndex(k => /^NO CHANGE$/i.test(q.choices[k])); if (i > 0) o.unshift(o.splice(i, 1)[0]); return o; };
 const meter = p => `<div class="meter" role="progressbar" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100" aria-label="${p}% complete"><i style="width:${p}%"></i></div>`;
-const divTag = c => `<span class="tag ${c.division === 'academic' ? 'acad' : 'orig'}">${c.division === 'academic' ? 'Academic' : 'McLearn original'}</span>`;
+const divTag = c => `<span class="tag ${DIVCLS(c.division)}">${c.division === 'academic' ? 'Academic' : c.division === 'finance' ? 'Financial literacy' : 'McLearn original'}</span>`;
 function bestScore(id){ const h = S.practiceHistory.filter(x => x.course === id); return h.length ? Math.max(...h.map(x => pct(x.score, x.total))) : null; }
 function streak(){
   const days = new Set([...S.activity.map(a => localDay(a.date)), ...(S.shieldDays || [])]); let n = 0; const d = new Date();
@@ -283,14 +287,15 @@ function recList(n){
   while (out.length < n && (a.length || o.length)) { if (o.length) out.push(o.shift()); if (out.length < n && a.length) out.push(a.shift()); }
   return out;
 }
-/* Goal-first start: what the learner wants to accomplish, mapped to interests in both divisions. */
+/* Goal-first start: what the learner wants to accomplish, mapped to interests in all three divisions. */
 const AIMS = [['academic', 'Academic success', 'College entrance tests, teacher licensing exams and high school history', ['college', 'teaching', 'history']],
   ['career', 'Career preparation', 'Workplace skills, AI tools and leading people', ['career', 'technology', 'leadership']],
   ['business', 'Business ownership', 'Start, run and grow a business', ['business', 'leadership']],
-  ['creative', 'Creative development', 'Film, music, writing and publishing', ['film', 'music', 'writing']]];
+  ['creative', 'Creative development', 'Film, music, writing and publishing', ['film', 'music', 'writing']],
+  ['money', 'Money skills', 'Budgeting, credit, paying for college, investing and taxes', ['finance']]];
 const aimBox = () => { const a = AIMS.find(x => x[0] === S.aim);
   if (a) return `<p class="small aim-now">Your goal: <b>${esc(a[1])}</b>. <button class="link ilink" data-act="aimClear">Change goal</button></p>`;
-  return `<section class="band aims" aria-labelledby="aimh"><h2 id="aimh">What would you like to accomplish?</h2><p class="muted">Choose a destination and we'll match courses from both divisions. You can change it any time.</p>
+  return `<section class="band aims" aria-labelledby="aimh"><h2 id="aimh">What would you like to accomplish?</h2><p class="muted">Choose a destination and we'll match courses from all three divisions. You can change it any time.</p>
     <div class="aimgrid">${AIMS.map(([k, t, d]) => `<button class="aim" data-act="aim" data-k="${k}"><b>${esc(t)}</b><span>${esc(d)}</span></button>`).join('')}</div></section>`; };
 
 /* ===================== Icons & picture ===================== */
@@ -345,8 +350,8 @@ V.home = () => {
   const goalsDone = S.goals.filter(g => g.done).length;
   const daysSince = S.lastBackup ? (Date.now() - new Date(S.lastBackup)) / 864e5 : Infinity;
   const remind = S.activity.length >= 5 && daysSince > 14, isNew = !S.completedLessons.length && !S.questionAttempts;
-  const divs = `<section class="sec"><div class="sech"><div><h2>Two learning divisions</h2><p>One headquarters, two ways to grow.</p></div></div><div class="divs">
-    ${['academic','original'].map(d => `<div class="div ${d === 'academic' ? 'acad' : 'orig'}"><h3>${DIV[d].name}</h3><p>${DIV[d].blurb}</p><a class="btn quiet" href="#${d}">Browse ${courses.filter(c => c.division === d).length} courses</a></div>`).join('')}
+  const divs = `<section class="sec"><div class="sech"><div><h2>Three learning divisions</h2><p>One headquarters, three ways to grow.</p></div></div><div class="divs">
+    ${['academic','original','finance'].map(d => `<div class="div ${DIVCLS(d)}"><h3>${DIV[d].name}</h3><p>${DIV[d].blurb}</p><a class="btn quiet" href="#${d}">Browse ${courses.filter(c => c.division === d).length} courses</a></div>`).join('')}
   </div></section>`;
   return `${remind ? `<p class="note row" style="justify-content:space-between;margin-bottom:16px"><span><b>Protect your progress.</b> ${S.lastBackup ? 'Your last backup was ' + Math.floor(daysSince) + ' days ago.' : 'You have not made a backup yet.'} Progress is saved only in this browser.</span><a class="btn sm" href="#preferences">Back up now</a></p>` : ''}<section class="hero"><div>
     <h1 tabindex="-1">${hi}</h1>
@@ -395,7 +400,7 @@ V.explore = () => {
     ${S.interests.length ? (() => { const p = PATHS.map(p => ({p, s:p.tags.filter(t => S.interests.includes(t)).length})).sort((a, b) => b.s - a.s)[0]; return p.s ? `<p style="margin-top:14px">Suggested pathway: <b>${esc(p.p.name)}</b>. ${esc(p.p.who)}. <a href="#pathway">See the pathway</a></p>` : ''; })() : ''}
   </div>
   <div class="filters"><div class="q"><label class="sr" for="fq">Search courses</label><input id="fq" type="search" data-ui="q" value="${esc(UI.q)}" placeholder="Search courses, subjects or skills"></div>
-    <div><label class="sr" for="fd">Division</label><select id="fd" data-ui="div">${opt('all', UI.div, 'All divisions')}${opt('academic', UI.div, 'Academic & exam prep')}${opt('original', UI.div, 'McLearn originals')}</select></div>
+    <div><label class="sr" for="fd">Division</label><select id="fd" data-ui="div">${opt('all', UI.div, 'All divisions')}${opt('academic', UI.div, 'Academic & exam prep')}${opt('original', UI.div, 'McLearn originals')}${opt('finance', UI.div, 'Financial literacy')}</select></div>
     <div><label class="sr" for="fc">Category</label><select id="fc" data-ui="cat">${opt('all', UI.cat, 'All categories')}${cats.map(c => opt(c, UI.cat, c)).join('')}</select></div>
     <div><label class="sr" for="fs">Sort</label><select id="fs" data-ui="sort">${opt('default', UI.sort, 'Default order')}${opt('interest', UI.sort, 'Best match for me')}${opt('progress', UI.sort, 'My progress')}${opt('az', UI.sort, 'A to Z')}</select></div></div>
   <div id="clist">${catalogList()}</div>`;
@@ -406,6 +411,7 @@ function divisionView(d){ const l = courses.filter(c => c.division === d);
   <div class="grid" style="margin-top:18px">${l.map(card).join('')}</div>`; }
 V.academic = () => divisionView('academic');
 V.original = () => divisionView('original');
+V.finance = () => divisionView('finance');
 
 V.course = c => {
   const p = prog(c.id), n = nextLesson(c), miss = missedIn(c).length, best = bestScore(c.id);
@@ -647,7 +653,7 @@ V.preferences = () => `<h1 tabindex="-1">Settings and backup</h1>
   <p class="small muted">Exam preparation programs are independent study materials and are not affiliated with or endorsed by ETS, Pearson, ACT or College Board. Practice results are not official scores. Course Completion Records are personal records from McLearn Media, which is not an accredited institution: they are not certifications, licenses or academic credit. McLearn Media Learning Headquarters is free and is not affiliated with other similarly named services or apps.</p></section>`;
 
 /* ===================== Router ===================== */
-const NAV = [['home','Home'],['explore','Explore'],['academic','Academic & exam prep'],['original','McLearn originals'],['learning','My learning'],['practice','Practice lab'],['pathway','My pathway'],['portfolio','My portfolio'],['preferences','Settings']];
+const NAV = [['home','Home'],['explore','Explore'],['academic','Academic & exam prep'],['original','McLearn originals'],['finance','Financial literacy'],['learning','My learning'],['practice','Practice lab'],['pathway','My pathway'],['portfolio','My portfolio'],['preferences','Settings']];
 const TABS = ['home','explore','practice','learning','account'];
 const CV = {};   // course tools reached as #<name>-<course slug>, such as #cards-praxis5358
 const PV = {};   // screens with a parameter, reached as #<name>/<value>, such as #group/abc or #cert/123
@@ -836,7 +842,7 @@ document.addEventListener('keydown', e => {
 
 /* ===================== Boot ===================== */
 /* Five learner areas, then a separate instructor workspace (collapsed unless you are in it). */
-const NAVG = [['Home', ['home','coach','counselor']], ['Learn', ['explore','academic','original','pathway','mississippi','homeschool','professor','packs']],
+const NAVG = [['Home', ['home','coach','counselor']], ['Learn', ['explore','academic','original','finance','moneytools','aidfinder','pathway','mississippi','homeschool','professor','packs']],
   ['Practice', ['practice','review','roadmap','tutor','insights','testday']], ['My progress', ['learning','record','portfolio','achievements','rewards','groups']],
   ['My account', ['account','preferences','help','request','privacy','terms']]];
 const NAVX = ['Instructor workspace', ['instructor','studio','classkit','school']];

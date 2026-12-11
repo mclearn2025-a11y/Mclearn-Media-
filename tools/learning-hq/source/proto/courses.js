@@ -1273,5 +1273,22 @@ People trust leaders whose actions match their stated standards.`,
         objective:"Explain the fossil and genetic evidence that modern humans evolved in Africa."
       }
     ]
+  },
+
+  {
+    id:"money_basics",
+    division:"finance",
+    category:"Personal finance",
+    title:"Money Basics: Budgeting and Saving",
+    description:"Budgeting, paychecks, banking, saving, smart spending, scams and insurance: the money skills everyone needs, with worked examples and your own one-page money plan. Education only, not financial advice.",
+    level:"Beginner",
+    duration:12,
+    lessons:[
+      {
+        title:"How money works in your life",
+        content:"Money comes in as income and goes out as expenses. Seeing that flow, and the trade-offs in every choice, is where financial literacy begins.",
+        objective:"Describe the flow of income and expenses in a household and explain needs, wants and opportunity cost with your own examples."
+      }
+    ]
   }
 ];
