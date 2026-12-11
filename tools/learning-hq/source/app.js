@@ -7,6 +7,7 @@ const Q_MIN = 1.5;              // estimated minutes credited per practice quest
 const ID_MAP = {'praxis-5358':'praxis5358','praxis-5412':'praxis5412','praxis-5362':'praxis5362','praxis-5355':'praxis5355','act-prep':'act','sat-prep':'sat','entrepreneurship':'entrepreneurship','filmmaking':'filmmaking','music':'music','writing':'publishing','ai-productivity':'ai','leadership':'leadership'};
 const PUBLISHER = {praxis5358:'ETS',praxis5412:'ETS',praxis5362:'ETS',praxis5355:'ETS',praxis_plt:'ETS',praxis5752:'ETS',praxis5205:'ETS',nbpts_ens:'NBPTS',for890:'Pearson',act:'ACT, Inc.',sat:'College Board',workkeys:'ACT, Inc.'};
 const EXTRA_DEFAULTS = {
+  financial_literacy:{tags:['finance', 'personal finance', 'budgeting', 'credit', 'taxes', 'investing', 'high school', 'homeschool']},
   money_basics:{tags:['finance', 'personal finance', 'budgeting', 'saving', 'high school', 'homeschool', 'career']},
   workkeys:{tags:['career','workforce','math','reading'],refs:[['ACT WorkKeys assessments','https://www.act.org/content/act/en/products-and-services/act-workkeys/act-workkeys-assessments.html'],['ACT WorkKeys National Career Readiness Certificate','https://www.act.org/certificate/'],['CareerOneStop: find an American Job Center','https://www.careeronestop.org/']],
     projects:[{title:'Job posting match',prompt:'Find three job postings you want that mention WorkKeys or the NCRC. Write the level each asks for, your current practice estimate on each test, and the gap you will close first.'},{title:'Workplace math from a real project',prompt:'Plan a real task (painting a room, ordering supplies, a delivery route). Write a level 6 or 7 problem with two options and at least two unit conversions, solve it, and show every step.'},{title:'Read and apply a policy',prompt:'Take a real policy from work or school. Write three situations it does not describe directly and decide each one using its wording and purpose, as in Unit 6.'}]},
@@ -74,6 +75,7 @@ const COURSE_VERSIONS = {
   workkeys:1,
   nbpts_ens:1,
   black_history:1,
+  financial_literacy:1,
   money_basics:1
 };
 const FULL = Object.fromEntries(Object.keys(COURSE_VERSIONS).filter(id => CATALOG[id]).map(id => [id, {file:CATALOG[id].file, version:COURSE_VERSIONS[id], lessons:CATALOG[id].lessons, questions:CATALOG[id].questions}]));

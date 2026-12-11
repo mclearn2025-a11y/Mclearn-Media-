@@ -17,6 +17,13 @@
       learn/media.json on GitHub. Learners then hear your recording, with the device voice still offered as a backup.
       For a Spanish recording use the "Spanish intro recording" box. */
 const INTROS = {
+  financial_literacy:{en:`Welcome to Financial Literacy: Build, Manage and Protect Your Money, the foundation course of the McLearn Media Financial Literacy division.
+It is for teens, college students, parents, workers and anyone who wants a complete picture of how money works in the United States, whatever your income.
+Six units take you through income and budgeting, money habits, banking and saving, credit and borrowing, taxes and workplace benefits, investing and retirement basics, and protecting your money from fraud, with insurance and your consumer rights.
+Every lesson has a worked example with real numbers, key terms, a quick check and an Apply it task. Money math questions come with step-by-step solutions, and the free money tools let you try every idea with your own numbers, which never leave your device.
+The course ends with your personal financial action plan. Use estimates or a sample household, and never type account numbers or passwords into the app.
+This course is education, not financial advice. It does not recommend products, and finishing it is a McLearn learning record, not academic credit. Let's begin.`},
+
   money_basics:{en:`Welcome to Money Basics: Budgeting and Saving, a McLearn Media Financial Literacy course.
 This course is for teens, young adults, parents and anyone who wants to feel in control of their money, whatever your income.
 Six units take you from how money flows and how to read a paycheck, through three ways to budget (including on tips, gig or seasonal pay), checking and savings accounts and how deposit insurance works, emergency funds and compound interest, smart spending, scams and your consumer rights, to insurance, net worth and planning for life events.

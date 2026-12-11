@@ -41,6 +41,12 @@ const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); if (!c) process
   ok(/Money Basics/.test(cp) && /Education, not financial advice/.test(cp), 'course page opens with the notice');
   await go('lesson-money-basics-2'); await p.waitForTimeout(1500); const lp = await p.textContent('#main');
   ok(/Reading your paycheck/.test(lp) && /not financial advice/i.test(lp), 'lesson opens with its dated notice');
+  await go('finance'); const order = await p.$$eval('#main a[href^="#course-"]', l => l.map(x => x.getAttribute('href')));
+  ok(order.indexOf('#course-financial-literacy') > -1 && order.indexOf('#course-financial-literacy') < order.indexOf('#course-money-basics'), 'foundation course listed first');
+  await go('course-financial-literacy'); await p.waitForTimeout(1500); const fp = await p.textContent('#main');
+  ok(/Build, Manage and Protect Your Money/.test(fp) && /Education, not financial advice/.test(fp) && /Personal financial action plan/i.test(fp), 'foundation course page with notice and capstone');
+  await go('lesson-financial-literacy-2'); await p.waitForTimeout(1500); const fl = await p.textContent('#main');
+  ok(/Building a realistic budget/.test(fl) && /December 11, 2026/.test(fl), 'foundation lesson opens with its dated notice');
   ok(!errs.length, 'no page errors ' + errs.join(' | '));
   await b.close();
 })();

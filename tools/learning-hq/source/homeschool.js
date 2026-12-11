@@ -37,6 +37,7 @@ const HS_AREAS = ['English language arts', 'Mathematics', 'Science', 'Social stu
 
 /* Where each McLearn course fits in a home school, and for whom. 'parent' marks courses for the parent-teacher. */
 const HS_MAP = {
+  financial_literacy:["Personal finance", "9-12", "Full high school personal finance course: budgeting, banking, credit, debt, taxes, benefits, investing, insurance and consumer protection, with a capstone financial action plan. Pair with Money Basics for extra depth."],
   money_basics:["Personal finance", "9-12", "Budgeting, paychecks, banking, saving, consumer skills and insurance. Part of a full personal finance credit with the Financial Literacy foundation course."],
   act:['Test preparation', '10-12', 'ACT test preparation, with a timed practice exam. Often counted as an elective.'],
   sat:['Test preparation', '10-12', 'Digital SAT preparation with adaptive practice. Often counted as an elective.'],
@@ -64,8 +65,7 @@ const HS_GAPS = [
   ['High school science', 'Biology, chemistry, physical science or physics, with lab work.'],
   ['High school social studies', 'U.S. history, world history, U.S. government, economics and Mississippi studies. (McLearn\'s Black History course covers part of this.)'],
   ['World languages', 'Two years of one language, such as Spanish.'],
-  ['Health and physical education', 'Health, nutrition, safety and physical activity.'],
-  ['Personal finance', 'Being added now in the Financial Literacy division: Money Basics is ready, and credit, college costs, investing and taxes courses follow. A family can count them together as a personal finance credit.']
+  ['Health and physical education', 'Health, nutrition, safety and physical activity.']
 ];
 
 /* ---------- Dates, weeks, hours, grades ---------- */

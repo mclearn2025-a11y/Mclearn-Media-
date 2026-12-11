@@ -1276,6 +1276,23 @@ People trust leaders whose actions match their stated standards.`,
   },
 
   {
+    id:"financial_literacy",
+    division:"finance",
+    category:"Personal finance",
+    title:"Financial Literacy: Build, Manage and Protect Your Money",
+    description:"The foundation course: budgeting, banking, saving, credit, debt, taxes, benefits, investing basics, fraud protection and insurance, ending with your own personal financial action plan. Also the high school personal finance course for homeschool. Education only, not financial advice.",
+    level:"Beginner",
+    duration:16,
+    lessons:[
+      {
+        title:"Understanding income, expenses and cash flow",
+        content:"Financial literacy begins with understanding where money comes from and where it goes.",
+        objective:"Distinguish income, expenses, assets, liabilities, net worth and cash flow, and calculate cash flow and net worth for a household."
+      }
+    ]
+  },
+
+  {
     id:"money_basics",
     division:"finance",
     category:"Personal finance",

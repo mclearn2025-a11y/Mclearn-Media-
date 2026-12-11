@@ -21,6 +21,11 @@ Object.assign(I, {
 /* ---------- Course covers ---------- */
 const W = 'fill="#fff"', WS = 'fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"';
 const COVERS = {
+  financial_literacy:{c:["#123a2e", "#2a7a5e"], a:"#f5c451", code:'McLearn Financial Literacy', art:a => `
+    <g ${WS} stroke-width="5" opacity=".85"><path d="M110 58l52 20v36c0 34-24 56-52 68-28-12-52-34-52-68V78z"/></g>
+    <g ${W} opacity=".9"><circle cx="110" cy="116" r="24" fill="${a}"/></g>
+    <g ${WS} stroke-width="4" opacity=".7"><path d="M210 170h160"/><path d="M222 152l38-26 34 14 64-58"/><path d="M336 82h22v22"/></g>
+    <g ${W} opacity=".25"><rect x="228" y="138" width="20" height="32" rx="4"/><rect x="268" y="120" width="20" height="50" rx="4"/><rect x="308" y="102" width="20" height="68" rx="4"/></g>`},
   money_basics:{c:["#0f3d4c", "#1d7a8c"], a:"#f5c451", code:'McLearn Financial Literacy', art:a => `
     <g opacity=".9">${[0,1,2,3].map(i => `<ellipse cx="110" cy="${160 - i * 16}" rx="46" ry="12" fill="${a}"/><path d="M64 ${160 - i * 16}v8c0 7 21 12 46 12s46-5 46-12v-8" fill="${a}" opacity=".75"/>`).join('')}</g>
     <g ${WS} stroke-width="4" opacity=".7"><path d="M200 170h170"/><path d="M215 150l40-30 35 18 60-62"/><path d="M330 76h20v20"/></g>
