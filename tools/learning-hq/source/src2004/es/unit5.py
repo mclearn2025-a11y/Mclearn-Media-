@@ -241,7 +241,7 @@ En los libros electrónicos, mantén la maquetación sencilla y flexible: los le
 "content": """Los precios, las regalías y los metadatos determinan cómo encuentran y compran tu libro los lectores y cuánto ganas.
 
 Regalías en las plataformas principales (ejemplos; revisa los términos vigentes):
-- Libros electrónicos de Amazon KDP: opción de regalías del 70 por ciento para libros electrónicos con precios de más o menos entre 2.99 y 9.99 dólares en muchos mercados, menos una pequeña tarifa de entrega según el tamaño del archivo; 35 por ciento fuera de ese rango.
+- Libros electrónicos de Amazon KDP: opción de regalías del 70 por ciento para libros electrónicos con precios de 2.99 a 12.99 dólares en Amazon.com (desde el 7 de julio de 2026; antes era de 2.99 a 9.99), con franjas similares en otros mercados, menos una pequeña tarifa de entrega según el tamaño del archivo; 35 por ciento fuera de ese rango.
 - Libros en rústica de KDP: el 60 por ciento del precio de lista en Amazon.com para libros con precio de 9.99 dólares o más, y el 50 por ciento por debajo de ese precio (un cambio de junio de 2025), menos el costo de impresión.
 - Los agregadores se quedan con un porcentaje del pago de la tienda.
 - Impresos de IngramSpark: fijas un descuento mayorista para las tiendas (a menudo del 40 al 55 por ciento para las librerías) y recibes el resto después del costo de impresión.
@@ -291,7 +291,7 @@ Elige dos categorías BISAC específicas, fantasía épica y fantasía de crecim
 "deeper": """Los precios y los metadatos son el terreno donde los autores autopublicados actúan como su propio departamento de ventas. Ambos deben investigarse, probarse y revisarse.
 
 Estructuras de regalías (revisa los términos vigentes, que cambian):
-- Libros electrónicos de KDP: una opción de regalías del 70 por ciento para libros electrónicos dentro de una franja de precios (durante mucho tiempo, de 2.99 a 9.99 dólares en los mercados principales), menos una tarifa de entrega por el tamaño del archivo; 35 por ciento fuera de esa franja.
+- Libros electrónicos de KDP: una opción de regalías del 70 por ciento para libros electrónicos dentro de una franja de precios (de 2.99 a 12.99 dólares en Amazon.com desde el 7 de julio de 2026, después de muchos años de 2.99 a 9.99), menos una tarifa de entrega por el tamaño del archivo; 35 por ciento fuera de esa franja.
 - Libros en rústica de KDP: desde junio de 2025, Amazon.com paga el 60 por ciento del precio de lista por los libros en rústica con precio de 9.99 dólares o más y el 50 por ciento por debajo de ese precio, menos los costos de impresión. La distribución ampliada a otras tiendas paga menos.
 - Impresos de IngramSpark: fijas un descuento mayorista (las librerías suelen esperar alrededor del 40 al 55 por ciento, a menudo con devoluciones permitidas); recibes el precio de lista menos el descuento y menos el costo de impresión.
 - Los agregadores se quedan con una parte del pago de la tienda (a menudo alrededor del 10 por ciento).

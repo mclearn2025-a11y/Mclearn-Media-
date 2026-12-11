@@ -10,7 +10,7 @@ Q = [
 ("A strong cover should be readable", ["Only in print", "Even as a small thumbnail", "Only up close", "Without a title"], 1, "Most shoppers see thumbnails first."),
 ("Extra image beyond the trim line on a print cover is", ["Bleed", "Gutter", "Kerning", "Spine"], 0, "Bleed prevents white edges."),
 ("The standard ebook file format is", ["PDF", "EPUB", "DOCX", "JPEG"], 1, "EPUB is the industry standard."),
-("On KDP, a 70 percent ebook royalty typically applies to prices roughly between", ["$0.99 and $1.99", "$2.99 and $9.99", "$20 and $30", "Any price"], 1, "Check current terms, but that's the usual range."),
+("On KDP, a 70 percent ebook royalty typically applies to prices roughly between", ["$0.99 and $1.99", "$2.99 and $12.99", "$20 and $30", "Any price"], 1, "Since July 7, 2026, the 70 percent band on Amazon.com runs from $2.99 to $12.99 (it was $2.99 to $9.99 before). Check current terms."),
 ("BISAC codes are", ["Royalty rates", "Standard subject categories for books", "ISBN prefixes", "Cover sizes"], 1, "They categorize books by subject."),
 ("Before releasing a print book, you should", ["Skip proofing", "Order and review a printed proof", "Remove page numbers", "Change the ISBN"], 1, "Proofs catch errors."),
 ]

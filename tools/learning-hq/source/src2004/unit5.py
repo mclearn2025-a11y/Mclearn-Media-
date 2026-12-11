@@ -133,7 +133,7 @@ Click-through rates on her ads double after the change.""",
 "content": """Pricing, royalties and metadata determine how readers find and buy your book and how much you earn.
 
 Royalties on major platforms (examples; check current terms):
-- Amazon KDP ebooks: 70 percent royalty option for ebooks priced roughly between $2.99 and $9.99 in many markets, minus a small delivery fee based on file size; 35 percent outside that range.
+- Amazon KDP ebooks: 70 percent royalty option for ebooks priced from $2.99 to $12.99 on Amazon.com (since July 7, 2026; it was $2.99 to $9.99 before), with matching bands in other markets, minus a small delivery fee based on file size; 35 percent outside that range.
 - KDP paperbacks: 60 percent of list price on Amazon.com for books priced at $9.99 or more, and 50 percent below that (a change made in June 2025), minus printing cost.
 - Aggregators keep a percentage of the retailer's payment.
 - IngramSpark print: you set a wholesale discount for retailers (often 40 to 55 percent for bookstores) and receive the remainder after print cost.

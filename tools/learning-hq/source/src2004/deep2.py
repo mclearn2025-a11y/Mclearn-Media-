@@ -279,7 +279,7 @@ For ebooks, keep formatting simple and flexible: readers change fonts and sizes,
 "deeper": """Pricing and metadata are where self-published authors act as their own sales department. Both should be researched, tested and revisited.
 
 Royalty structures (check current terms, which change):
-- KDP ebooks: a 70 percent royalty option for ebooks in a price band (long set at $2.99 to $9.99 in major markets), minus a delivery fee for file size; 35 percent outside that band.
+- KDP ebooks: a 70 percent royalty option for ebooks in a price band ($2.99 to $12.99 on Amazon.com since July 7, 2026, after many years at $2.99 to $9.99), minus a delivery fee for file size; 35 percent outside that band.
 - KDP paperbacks: since June 2025, Amazon.com pays 60 percent of list price for paperbacks priced at $9.99 or more and 50 percent below that, minus printing costs. Expanded distribution to other retailers pays less.
 - IngramSpark print: you set a wholesale discount (bookstores typically expect around 40 to 55 percent, often with returns allowed); you receive list price minus discount minus print cost.
 - Aggregators keep a share of the retailer's payment (often around 10 percent).
