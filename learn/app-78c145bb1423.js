@@ -2304,7 +2304,7 @@ V.lesson = (c, i) => {
     ${typeof goalsHTML === 'function' ? goalsHTML(c, l) : `<div class="objective"><b>${l.lang === 'es' ? 'Objetivo de aprendizaje:' : 'Learning objective:'}</b> ${esc(l.objective)}</div>`}
     <h2 class="sr">Teach me</h2>${paras(l.content)}
     ${l.example ? `<section class="ok" style="margin:22px 0"><h2 style="margin-top:0">Show me</h2>${paras(l.example)}</section>` : ''}
-    ${l.catalog && l.catalog.length ? l.catalog.map(cs => `<section class="band mclearn-case" style="margin:22px 0;box-shadow:none;border-left:4px solid var(--brand)"><p class="tiny muted" style="margin:0;letter-spacing:.08em;text-transform:uppercase;font-weight:700">${l.lang === 'es' ? 'Del catálogo McLearn' : 'From the McLearn catalog'}${cs.kind ? ' · ' + esc(cs.kind) : ''}</p><h2 style="margin-top:4px">${esc(cs.work)}</h2>${paras(cs.text)}<p><b>${l.lang === 'es' ? 'Pruébalo:' : 'Try it:'}</b> ${esc(cs.try)}</p>${cs.link ? `<p class="small"><a href="${esc(cs.link)}" target="_blank" rel="noopener">Listen to MP on the McLearn songs page</a></p>` : ''}<p class="tiny muted" style="margin-bottom:0">${l.lang === 'es' ? 'Obra original de McLearn Media, usada como ejemplo de enseñanza.' : "McLearn Media's own work, used as a teaching example."}</p></section>`).join('') : ''}
+    ${l.catalog && l.catalog.length ? l.catalog.map(cs => `<section class="band mclearn-case" style="margin:22px 0;box-shadow:none;border-left:4px solid var(--brand)"><p class="tiny muted" style="margin:0;letter-spacing:.08em;text-transform:uppercase;font-weight:700">${l.lang === 'es' ? 'Del catálogo McLearn' : 'From the McLearn catalog'}${cs.kind ? ' · ' + esc(cs.kind) : ''}</p><h2 style="margin-top:4px">${esc(cs.work)}</h2>${paras(cs.text)}<p><b>${l.lang === 'es' ? 'Pruébalo:' : 'Try it:'}</b> ${esc(cs.try)}</p>${cs.link ? `<p class="small"><a href="${esc(cs.link)}" target="_blank" rel="noopener">${esc(cs.label || 'Listen to MP on the McLearn songs page')}<span class="sr"> (opens in a new tab)</span></a></p>` : ''}<p class="tiny muted" style="margin-bottom:0">${l.lang === 'es' ? 'Obra original de McLearn Media, usada como ejemplo de enseñanza.' : "McLearn Media's own work, used as a teaching example."}</p></section>`).join('') : ''}
     ${l.deeper ? `<section style="margin:22px 0"><h2>Go deeper</h2>${paras(l.deeper)}</section>` : ''}
     ${l.terms && l.terms.length ? `<section style="margin:22px 0"><h2>Key terms</h2><ul class="list">${l.terms.map(t => `<li><b>${esc(t.t)}</b> — ${esc(t.d)}</li>`).join('')}</ul></section>` : ''}
     ${l.practice && l.practice.length ? `<section style="margin:22px 0"><h2>Practice exercises</h2><p class="muted small">Work each one on paper or in your notes below, then open the model answer to check your thinking.</p>
@@ -9578,8 +9578,17 @@ V.studyhelp = () => {
     ['insights', 'Insights', 'Charts of your accuracy and time by topic.'], ['testday', 'Test-day toolkit', 'Checklists and pacing for exam day.'], ['help', 'Help and how-to', 'How every part of McLearn works, with answers to common questions.']]
     .filter(([k]) => V[k]);
   return `<header class="pagehead"><h1 tabindex="-1">${esc(tx('Study help', 'Ayuda para estudiar'))}</h1><p class="muted lead">${esc(tx('Every helper in one place. Pick the one that fits what you need right now.', 'Todas las ayudas en un solo lugar. Elige la que necesitas ahora.'))}</p></header>
-  <div class="helpgrid">${items.map(([k, t, d]) => `<a class="tile helpi" href="#${k}"><span class="stat-ico" aria-hidden="true">${ico(I[k] ? k : 'studyhelp')}</span><b>${esc((NAV.find(n => n[0] === k) || [k, t])[1])}</b><span class="muted small">${esc(d)}</span></a>`).join('')}</div>`;
+  <div class="helpgrid">${items.map(([k, t, d]) => `<a class="tile helpi" href="#${k}"><span class="stat-ico" aria-hidden="true">${ico(I[k] ? k : 'studyhelp')}</span><b>${esc((NAV.find(n => n[0] === k) || [k, t])[1])}</b><span class="muted small">${esc(d)}</span></a>`).join('')}</div>
+  <section class="sec" aria-labelledby="madeby"><h2 id="madeby" style="margin-top:28px">${esc(tx('Made by McLearn', 'Hecho por McLearn'))}</h2><p class="muted">${esc(tx('Free apps from McLearn Media that open in your browser.', 'Aplicaciones gratuitas de McLearn Media que se abren en el navegador.'))}</p>
+  <div class="helpgrid">${MCLEARN_APPS.map(a => `<a class="tile helpi" href="${esc(a.url)}" target="_blank" rel="noopener"><b>${esc(tx(a.name, a.es_name || a.name))}</b><span class="muted small">${esc(tx(a.en, a.es))}</span><span class="sr"> ${esc(tx('(opens in a new tab)', '(se abre en una pestaña nueva)'))}</span></a>`).join('')}</div></section>`;
 };
+/* Made by McLearn: the person's own apps. Edit this list to add, rename or relink an app. */
+const MCLEARN_APPS = [
+  {name:"McLearn's AAC board (working name Speakeasy)", es_name:'Tablero de CAA de McLearn (nombre provisional Speakeasy)', url:'https://communara.mclearn2025.workers.dev/',
+   en:'A communication board for people who do not speak or speak only part of the time: tap words and pictures and it speaks your message aloud.',
+   es:'Un tablero de comunicación para personas que no hablan o hablan solo a veces: toca palabras e imágenes y dice tu mensaje en voz alta.'},
+  {name:'Faith, Your Way', url:'https://faith-your-way.netlify.app/', en:'Faith-based meditation by McLearn Media.', es:'Meditación basada en la fe de McLearn Media.'}
+];
 
 /* ---------- Search palette: Ctrl+K, Cmd+K or / ---------- */
 const PAL = {open:false, i:0, items:[], back:null};

@@ -134,3 +134,8 @@ Data lives in `S.home` (synced with the rest of `S`). The parent PIN is stored a
 grade entry and settings on a shared device. Course-to-subject mapping is `HS_MAP`; missing subjects are `HS_GAPS`. A course JSON may carry
 top-level `pacing: [{week, lessons:[flat lesson indexes], note}]`; the weekly plan uses it, otherwise lessons are spread over the chosen weeks.
 Printables reuse the class kit builders (`kitBuild`) and split student copies from answer keys. Test: `tests/run19-homeschool.js`.
+
+## McLearn's own apps
+
+- **Made by McLearn** (on the Study help page): edit `MCLEARN_APPS` in `source/campus.js` to add, rename or relink an app.
+- **"From the McLearn catalog" boxes** (`src<test>/catalog.py`): an optional `label` sets the link text. The AAC board (working name Speakeasy, https://communara.mclearn2025.workers.dev/) is featured in the autism, Praxis 5355 and National Board Exceptional Needs courses. Test: `tests/run24-aac.js`.

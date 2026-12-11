@@ -55,7 +55,7 @@ def build(tag):
             units[k - 1]['aids'] = {'table': t, 'anchors': a['anchors'], 'videos': a['videos']}
         print('  study aids: %d of %d units' % (len(seen_u), len(units)))
 
-    # Optional catalog.py: CASES = [{lesson: exact lesson title, kind, work, text, try, link (optional https)}].
+    # Optional catalog.py: CASES = [{lesson: exact lesson title, kind, work, text, try, link (optional https), label (optional link text)}].
     # "From the McLearn catalog" case studies drawn from McLearn Media's own songs, books, apps and films.
     if os.path.exists(os.path.join(folder, 'catalog.py')):
         cases = load(folder, 'catalog').CASES
@@ -63,7 +63,7 @@ def build(tag):
             assert cs['lesson'] in by_title, 'catalog.py names an unknown lesson: ' + cs['lesson']
             assert cs['work'].strip() and cs['text'].strip() and cs['try'].strip(), 'catalog.py: empty field in ' + cs['lesson']
             assert not cs.get('link') or cs['link'].startswith('https://'), 'catalog.py: link must be https'
-            by_title[cs['lesson']].setdefault('catalog', []).append({k: cs[k] for k in ('kind', 'work', 'text', 'try', 'link') if cs.get(k)})
+            by_title[cs['lesson']].setdefault('catalog', []).append({k: cs[k] for k in ('kind', 'work', 'text', 'try', 'link', 'label') if cs.get(k)})
         print('  McLearn catalog cases: %d' % len(cases))
 
     # Optional meta['legalNotice'] = {'date', 'text', 'lessons': [titles]} puts a dated legal accuracy

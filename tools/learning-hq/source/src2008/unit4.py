@@ -126,7 +126,7 @@ No one says "Show me!" or "Touch it!" Ezra is surrounded by models and every mes
 {"q": "Which is the best example of aided language modeling?", "choices": ["Saying \"Touch it!\" until the child presses a button", "Pointing to GO and OUTSIDE on the board while saying \"Let's go outside\"", "Taking the device away during dinner", "Waiting until the child can talk"], "answer": 1, "explanation": "Modeling means partners use the system while talking, without demands."},
 {"q": "Why did ASHA's 2018 position statements recommend against facilitated communication?", "choices": ["It costs too much", "Controlled tests showed messages came from facilitators, not the disabled person", "It uses tablets", "It is too new"], "answer": 1, "explanation": "Authorship tests repeatedly showed facilitator influence."},
 ],
-"sources": [["ASHA: Augmentative and alternative communication (Practice Portal)", "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/"], ["ASHA: Position statements on facilitated communication and the rapid prompting method", "https://www.asha.org/about/press-room/fc-and-rpm/"], ["Speakeasy: McLearn Media's free AAC board (web app)", "https://claude.ai/artifact/NQimwEtkDMzYUybUHLwGjw"]],
+"sources": [["ASHA: Augmentative and alternative communication (Practice Portal)", "https://www.asha.org/practice-portal/professional-issues/augmentative-and-alternative-communication/"], ["ASHA: Position statements on facilitated communication and the rapid prompting method", "https://www.asha.org/about/press-room/fc-and-rpm/"], ["Speakeasy: McLearn Media's free AAC board (web app)", "https://communara.mclearn2025.workers.dev/"]],
 },
 {
 "title": "Friendship, relationships and bullying",
