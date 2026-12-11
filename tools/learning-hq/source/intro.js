@@ -17,6 +17,13 @@
       learn/media.json on GitHub. Learners then hear your recording, with the device voice still offered as a backup.
       For a Spanish recording use the "Spanish intro recording" box. */
 const INTROS = {
+  small_biz_money:{en:`Welcome to Money for Small Business: Start, Price, Fund and Protect, a McLearn Media Financial Literacy course.
+It is for teens and adults who want to start a business, or who already run one, and want the money side to work.
+Six units cover testing an idea and startup costs, business structures and registrations in Mississippi, pricing and break-even, managing cash, funding a business, business taxes and payroll, and protecting what you build.
+Every lesson has a worked example with real numbers, a quick check and a task that builds your own business financial plan. Money math questions show step-by-step solutions.
+Use estimates if you like, and never type account numbers, passwords or Social Security numbers into the app.
+This course is education, not financial, tax or legal advice. It does not recommend or connect you with any lender, investor or product. Finishing it is a McLearn learning record, not academic credit. Let's begin.`},
+
   taxes101:{en:`Welcome to Taxes 101: Understand, File and Plan Your Taxes, a McLearn Media Financial Literacy course.
 It is for teens and adults who want to understand their paychecks, file their own returns with confidence, and keep more of what they earn, legally.
 Six units cover how federal and Mississippi taxes work, taxes on your paycheck and your first job, filing a return and finding free help, credits and refunds, side and gig income, and what to do about tax bills, IRS letters and scams.

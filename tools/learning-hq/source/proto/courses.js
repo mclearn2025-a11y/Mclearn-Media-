@@ -1375,5 +1375,22 @@ People trust leaders whose actions match their stated standards.`,
         objective:"Identify the main types of taxes individuals pay, what each one funds, and which level of government collects it."
       }
     ]
+  },
+
+  {
+    id:"small_biz_money",
+    division:"finance",
+    category:"Personal finance",
+    title:"Money for Small Business: Start, Price, Fund and Protect",
+    description:"The money side of starting and running a small business, with Mississippi rules: testing an idea and startup costs, structures and registrations, pricing, markup and margin, break-even and the P&L, cash flow and budgets, invoicing and inventory, funding from savings, grants, loans and investors (explained, never matched), business taxes, payroll and owner retirement plans, and insurance, contracts and fraud, ending with your own business financial plan. Education only, not financial, tax or legal advice.",
+    level:"Beginner",
+    duration:12,
+    lessons:[
+      {
+        title:"From idea to business: testing demand and startup costs",
+        content:"Customers first, equipment later.",
+        objective:"Test whether customers will pay for an idea, estimate startup costs, and decide whether to start small as a side business."
+      }
+    ]
   }
 ];
