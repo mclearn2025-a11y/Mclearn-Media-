@@ -65,6 +65,8 @@ const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); if (!c) process
   const k2 = await p.evaluate(() => JSON.parse(localStorage.getItem('mclearn_learning_headquarters_v1')).home.kids[0]);
   ok(k2.grade === '11' && k2.record.length === 2 && k2.record.some(r => r.letter === 'B'), 'finish year: grade 11 and 2 transcript rows');
 
+  // Since 2026-12-11 no state is assumed: a Mississippi family chooses Mississippi (Settings > My state).
+  await go('preferences'); await p.selectOption('#setpl', 'MS'); await p.click('#setplace button.btn'); await p.waitForTimeout(400);
   await go('homelaw'); const law = await p.textContent('#main');
   ok(/August 15/.test(law) && /37-13-91/.test(law) && /not legal advice/i.test(law), 'Mississippi rules page');
   ok((await p.$$eval('#main a[href^="https://"]', a => a.length)) >= 3, 'official sources linked');

@@ -139,3 +139,10 @@ Printables reuse the class kit builders (`kitBuild`) and split student copies fr
 
 - **Made by McLearn** (on the Study help page): edit `MCLEARN_APPS` in `source/campus.js` to add, rename or relink an app.
 - **"From the McLearn catalog" boxes** (`src<test>/catalog.py`): an optional `label` sets the link text. The AAC board (working name Speakeasy, https://communara.mclearn2025.workers.dev/) is featured in the autism, Praxis 5355 and National Board Exceptional Needs courses. Test: `tests/run24-aac.js`.
+
+## My state (states.js, 2026-12-11)
+McLearn assumes no state. The learner picks one (Home card once, Settings, Start here, #mystate); it is stored as
+S.place {code, asked, at}. PLACES in states.js holds official links for 50 states, DC and 5 territories; PRAXIS_PASS
+holds the passing scores ETS publishes (refresh: `cd source && python3 -I ets_scores.py`). Mississippi keeps its
+detailed pages (#mississippi, #homelaw, MS aid); other states get official links, never guessed numbers.
+Test: tests/run25-states.js.

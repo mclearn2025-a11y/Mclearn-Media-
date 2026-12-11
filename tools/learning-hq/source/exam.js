@@ -458,13 +458,19 @@ document.addEventListener('submit', e => {
   location.href = `mailto:${REQUEST_EMAIL}?subject=${encodeURIComponent('Real score report: ' + c.title)}&body=${encodeURIComponent(body)}`;
 });
 
-/* Each state sets its own Praxis passing score, and they change. The app stores none of them: the learner
-   looks theirs up on the official ETS page and saves it here, so it is never out of date or guessed. */
+/* Each state sets its own Praxis passing score, and they change. The app shows only the scores ETS itself publishes
+   (states.js, refreshed by ets_scores.py), and the learner can save the score their licensing office confirms. */
 const US_STATES = ['Alabama','Alaska','Arizona','Arkansas','California','Colorado','Connecticut','Delaware','District of Columbia','Florida','Georgia','Guam','Hawaii','Idaho','Illinois','Indiana','Iowa','Kansas','Kentucky','Louisiana','Maine','Maryland','Massachusetts','Michigan','Minnesota','Mississippi','Missouri','Montana','Nebraska','Nevada','New Hampshire','New Jersey','New Mexico','New York','North Carolina','North Dakota','Ohio','Oklahoma','Oregon','Pennsylvania','Puerto Rico','Rhode Island','South Carolina','South Dakota','Tennessee','Texas','U.S. Virgin Islands','Utah','Vermont','Virginia','Washington','West Virginia','Wisconsin','Wyoming','Department of Defense Education Activity','Other or not sure'];
 function passScoreView(c){
   S.passScore = S.passScore || {}; const m = S.passScore[c.id] || {};
-  return `<div class="band" style="padding:14px 18px;margin:12px 0"><h3 style="margin-top:0">Your state's passing score</h3>
-    <p class="small">Each state or licensing agency sets its own passing score for this test, and scores change, so this app doesn't guess them. Look yours up on the official <a href="https://praxis.ets.org/scores" target="_blank" rel="noopener">ETS Passing Score Requirements page</a> (choose this test and your state), confirm it with your state's educator licensing office, then save it here.</p>
+  /* ETS publishes each state's passing score (states.js PRAXIS_PASS). Show it for the learner's chosen state; the
+     learner's own saved score (confirmed with the licensing office) still wins. */
+  const mp = typeof myPlace === 'function' ? myPlace() : null, stName = m.state || (mp && !mp.out ? mp.name : ''), sp = typeof placeFind === 'function' ? placeFind(stName) : null;
+  const etsRows = sp && typeof passRows === 'function' ? passRows(c.id, sp.code) : [];
+  const etsLine = !etsRows.length ? '' : `<p class="small ok" style="margin:8px 0"><b>${esc(sp.name)}, from ETS:</b> ${etsRows.map(([t, n, s]) => `${esc(n)} (${t}) ${s !== null ? `passing score <b>${s}</b>` : 'no passing score listed for this state'}`).join('; ')}. <span class="tiny muted">${passSource()}</span></p>`;
+  if (!m.state && stName) m.state = stName;
+  return `<div class="band" style="padding:14px 18px;margin:12px 0"><h3 style="margin-top:0">Your state's passing score</h3>${etsLine}
+    <p class="small">Each state or licensing agency sets its own passing score for this test, and scores change. McLearn shows only the scores ETS publishes. Check yours on the official <a href="https://praxis.ets.org/scores" target="_blank" rel="noopener">ETS Passing Score Requirements page</a> (choose this test and your state), confirm it with your state's educator licensing office, then save it here.</p>
     <div class="row"><div style="flex:2 1 200px"><label for="ps-st">State or agency</label><select id="ps-st" data-ps="state" data-c="${c.id}"><option value="">Choose…</option>${US_STATES.map(x => `<option ${m.state === x ? 'selected' : ''}>${esc(x)}</option>`).join('')}</select></div>
       <div style="flex:1 1 120px"><label for="ps-sc">Passing scaled score</label><input id="ps-sc" type="number" min="100" max="200" step="1" inputmode="numeric" data-ps="score" data-c="${c.id}" value="${m.score || ''}" placeholder="100 to 200"></div></div>
     ${m.score ? `<p class="small ok" style="margin-top:10px"><b>Saved:</b> ${esc(m.state || 'your state')} requires a scaled score of ${esc(String(m.score))}. Scaled scores can't be converted exactly from a percent correct, because the conversion differs by test form, so use the readiness range below as your guide and aim for its low end to clear ${TARGET}%.</p>` : ''}</div>`;

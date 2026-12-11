@@ -32,6 +32,8 @@ const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); if (!c) process
   await go('moneytools'); ok(await p.inputValue('#mt-loan-amount') === '10000', 'numbers kept on reload');
   await p.click('[data-act=mtClear]'); await p.click('.modal [data-y]'); await p.waitForTimeout(500);
   ok(await p.inputValue('#mt-loan-amount') !== '10000', 'clear my numbers');
+  // Since 2026-12-11 state aid follows the learner's chosen state; Mississippi shows its own programs.
+  await go('preferences'); await p.selectOption('#setpl', 'MS'); await p.click('#setplace button.btn'); await p.waitForTimeout(400);
   await go('aidfinder'); const af = await p.textContent('#main');
   ok(/HELP/.test(af) && /MTAG/.test(af) && /FAFSA/.test(af) && /scam/i.test(af), 'finder lists FAFSA, Mississippi aid and scam warnings');
   await p.check('input[data-k=fafsa]'); await p.waitForTimeout(400); ok(/1 of 10 done/.test(await p.textContent('#main')), 'checklist counts');

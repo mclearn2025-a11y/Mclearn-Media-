@@ -15,7 +15,7 @@ const SCHOOLS = [
   {id:'prep', icon:'target', tint:'s-prep', name:['College and Career Prep', 'Preparación universitaria y profesional'],
     blurb:['ACT, Digital SAT, WorkKeys and the AI skills employers ask for.', 'ACT, SAT digital, WorkKeys y las habilidades de IA que piden los empleadores.'],
     ids:['act', 'sat', 'workkeys', 'ai'],
-    tools:[['aidfinder', 'Grant and scholarship finder'], ['mississippi', 'Mississippi pathways'], ['testday', 'Test-day toolkit']]},
+    tools:[['aidfinder', 'Grant and scholarship finder'], ['mystate', 'My state'], ['testday', 'Test-day toolkit']]},
   {id:'business', icon:'finance', tint:'s-biz', name:['School of Business and Money', 'Escuela de Negocios y Dinero'],
     blurb:['Start and lead a business, and manage money for life: budgets, credit, college, investing and taxes.', 'Empieza y dirige un negocio, y maneja tu dinero: presupuesto, crédito, universidad, inversión e impuestos.'],
     ids:['entrepreneurship', 'leadership', 'management', 'small_biz_money', 'financial_literacy', 'money_basics', 'credit_debt', 'college_pay', 'investing_basics', 'taxes101'],
@@ -29,7 +29,7 @@ const SCHOOLS = [
   {id:'family', icon:'family', tint:'s-fam', name:['Family and Homeschool', 'Familia y educación en casa'],
     blurb:['Plan a homeschool year, keep records and choose courses for the whole family.', 'Planifica un año de educación en casa, lleva registros y elige cursos para toda la familia.'],
     ids:[], picks:['money_basics', 'black_history', 'autism', 'publishing'],
-    tools:[['homeschool', 'Homeschool'], ['homelaw', 'Homeschool rules (Mississippi)'], ['homecover', 'Homeschool subjects and gaps'], ['packs', 'Study packs']]}
+    tools:[['homeschool', 'Homeschool'], ['homelaw', 'Homeschool rules by state'], ['homecover', 'Homeschool subjects and gaps'], ['packs', 'Study packs']]}
 ];
 const SCH_DEFAULT = {academic:'prep', original:'humanities', finance:'business'};
 const schName = s => tx(s.name[0], s.name[1]), schBlurb = s => tx(s.blurb[0], s.blurb[1]);

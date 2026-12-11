@@ -3,15 +3,15 @@
    #hs/<child>  one child: subjects (McLearn courses or the parent's own), the weekly lesson plan, a quick daily
                 log (attendance and hours), grades, work samples, printables with student copies and a
                 parent-only answer key, a report card, a high school transcript, and finishing the school year.
-   #homelaw     Mississippi home school requirements in plain language, with official sources (not legal advice).
+   #homelaw     home school rules: Mississippi in plain language; other states get official sources (states.js). Not legal advice.
    #homecover   which subjects and grades McLearn covers today, and the gaps.
    Everything lives in S.home on this device (and in the learner's own account copy if they sync). Nothing is
    sent anywhere else. The parent PIN only hides answer keys and grade editing from children on a shared device;
    it is not a security lock. Children are listed by first name or nickname and grade only. */
 I.homeschool = '<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/>';
-NAV.push(['homeschool', 'Homeschool'], ['homelaw', 'Homeschool rules (Mississippi)'], ['homecover', 'Homeschool subjects and gaps']);
+NAV.push(['homeschool', 'Homeschool'], ['homelaw', 'Homeschool rules by state'], ['homecover', 'Homeschool subjects and gaps']);
 
-const HS_DEF = {pinHash:'', pinSalt:'', school:{name:'', parent:'', state:'Mississippi', county:'', year:'', start:'', end:'', targetDays:180, cut:[90, 80, 70, 60], creditHours:120},
+const HS_DEF = {pinHash:'', pinSalt:'', school:{name:'', parent:'', state:'', county:'', year:'', start:'', end:'', targetDays:180, cut:[90, 80, 70, 60], creditHours:120},
   kids:[], logs:[], grades:[], samples:[], filed:{}};
 const HS = {open:false, loading:{}};
 function hsSet(){

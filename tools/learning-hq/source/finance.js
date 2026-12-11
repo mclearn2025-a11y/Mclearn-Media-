@@ -196,7 +196,7 @@ const AID_ORG = [
 const AID_SCAMS = ['You have to pay to apply, to get a "guaranteed" scholarship, or to "unlock" a grant.', 'Someone calls or messages to say you won a government grant you never applied for.', 'They ask for your bank account, card number or Social Security number to "deposit" your award.', 'They pressure you to act today or promise you will qualify.', 'A website charges to file the FAFSA. The real FAFSA at StudentAid.gov is free.'];
 const AID_STEPS = [
   ['ssn', 'Create your StudentAid.gov account (and a parent\'s, if a parent must contribute)'], ['tax', 'Gather tax returns, W-2s and records of savings for the FAFSA'], ['fafsa', 'Submit the FAFSA as early as you can'],
-  ['state', 'Apply for Mississippi state aid (or your state\'s) before its deadline'], ['list', 'List 10 scholarships with their deadlines and requirements'], ['rec', 'Ask two people for recommendation letters, at least three weeks ahead'],
+  ['state', 'Apply for your state\'s student aid before its deadline'], ['list', 'List 10 scholarships with their deadlines and requirements'], ['rec', 'Ask two people for recommendation letters, at least three weeks ahead'],
   ['essay', 'Draft a core essay you can adapt for several applications'], ['resume', 'Write a one-page activities and work resume'], ['offer', 'Compare financial aid offers: grants and scholarships first, then work, then loans'],
   ['renew', 'Put renewal rules on your calendar (GPA, credit hours, refiling the FAFSA each year)']
 ];
