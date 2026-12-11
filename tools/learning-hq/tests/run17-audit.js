@@ -29,8 +29,12 @@ const fs = require('fs');
   ok('choosing a goal points to a matching course', /Your goal: Creative development/.test(t) && /(Film|Music|Writing)/.test(await p.$eval('.next', e => e.textContent)), await p.$eval('.next', e => e.textContent));
 
   // Navigation: five areas + instructor workspace
-  const heads = await p.$$eval('#nav > .navh', l => l.map(x => x.textContent));
-  ok('sidebar has five learner areas', JSON.stringify(heads) === JSON.stringify(['Home', 'Learn', 'Practice', 'My progress', 'My account']), heads);
+  // 2028 campus menu: a short main menu, the five learner areas kept whole under More
+  const mainNav = await p.$$eval('#nav .navmain > a', l => l.map(x => x.textContent.trim()));
+  ok('main menu is short and names the schools', JSON.stringify(mainNav) === JSON.stringify(['Home', 'Schools', 'Course catalog', 'Practice', 'Study help', 'My progress', 'My account']), mainNav);
+  const heads = await p.$$eval('#nav .navmore > div.navh', l => l.map(x => x.textContent));
+  ok('More keeps all five learner areas', JSON.stringify(heads) === JSON.stringify(['Home', 'Learn', 'Practice', 'My progress', 'My account']), heads);
+  ok('six school links in the menu', await p.$$eval('#nav .navsub a', l => l.length) === 6);
   ok('instructor workspace is separate and collapsed', await p.$eval('#nav details.navx', d => !d.open && /Instructor workspace/.test(d.querySelector('summary').textContent) && !!d.querySelector('a[href="#instructor"]')));
   ok('mobile tabs are the five areas', JSON.stringify(await p.$$eval('#tabs a', l => l.map(a => a.textContent))) === JSON.stringify(['Home', 'Learn', 'Practice', 'My progress', 'My account']));
   await p.goto(U + '#instructor'); await p.waitForTimeout(600); await p.reload(); await p.waitForTimeout(900);

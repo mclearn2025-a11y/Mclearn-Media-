@@ -714,7 +714,7 @@ function renderScreen(){
   else if ((m = h.match(/^lesson-(.+)-(\d+)$/)) && bySlug(m[1]) && bySlug(m[1]).lessons[+m[2]]) { const c = bySlug(m[1]); startCourse(c); html = V.lesson(c, +m[2]); nav = c.division; title = c.title; }
   else if ((m = h.match(/^practice-(.+)$/)) && (m[1] === 'mixed' || bySlug(m[1]))) { html = V.practice(m[1]); nav = 'practice'; }
   else if ((m = h.match(/^([a-z]+)-(.+)$/)) && CV[m[1]] && bySlug(m[2])) { const c = bySlug(m[2]); html = CV[m[1]](c); nav = m[1] === 'professor' ? 'professor' : ['tutor','voicequiz'].includes(m[1]) ? 'tutor' : 'coach'; title = c.title; }
-  else if ((m = h.match(/^([a-z]+)\/(.+)$/)) && PV[m[1]]) { html = PV[m[1]](m[2]); nav = ({group:'groups', join:'groups', org:'school', orgjoin:'school', cert:'achievements', bonus:'rewards', p:'portfolio', instructor:'instructor', hs:'homeschool'})[m[1]] || 'home'; }
+  else if ((m = h.match(/^([a-z]+)\/(.+)$/)) && PV[m[1]]) { html = PV[m[1]](m[2]); nav = ({group:'groups', join:'groups', org:'school', orgjoin:'school', cert:'achievements', bonus:'rewards', schools:'schools', p:'portfolio', instructor:'instructor', hs:'homeschool'})[m[1]] || 'home'; }
   else if (((m = h.match(/^([a-z]+)-./)) && (['course','lesson','practice'].includes(m[1]) || CV[m[1]])) || ((m = h.match(/^([a-z]+)\//)) && PV[m[1]])) { html = V.notFound(h); nav = ''; title = 'Page not found'; }
   else { html = V.home(); nav = 'home'; }
   const main = $('#main'); main.innerHTML = html;
@@ -882,9 +882,9 @@ const NAVG = [['Home', ['home','coach','counselor','break','goodbye']], ['Learn'
 const NAVX = ['Instructor workspace', ['instructor','studio','classkit','school']];
 const navLabel = k => (NAV.find(n => n[0] === k) || [k, k])[1];
 const navLinks = ks => ks.filter(k => NAV.some(n => n[0] === k)).map(k => `<a href="#${k}">${ico(k === 'preferences' ? 'settings' : I[k] ? k : ['terms','privacy'].includes(k) ? 'legal' : 'home')}${navLabel(k)}</a>`).join('');
-$('#nav').innerHTML = NAVG.map(([h, ks]) => `<div class="navh">${h}</div><div class="nav">${navLinks(ks)}</div>`).join('')
-  + `<details class="navx"${NAVX[1].includes((location.hash.slice(1).split(/[\/-]/)[0]) || '') ? ' open' : ''}><summary class="navh">${NAVX[0]}</summary><p class="tiny muted navxp">For teachers, tutors and course authors</p><div class="nav">${navLinks(NAVX[1])}</div></details>`;
-$('#tabs').innerHTML = TABS.map(k => `<a href="#${k}">${ico(I[k] ? k : 'home')}${({home:'Home',explore:'Learn',practice:'Practice',learning:'My progress',account:'My account'})[k]}</a>`).join('');
+$('#nav').innerHTML = typeof campusNav === 'function' ? campusNav(NAVG, NAVX, navLinks) : NAVG.map(([h, ks]) => `<div class="navh">${h}</div><div class="nav">${navLinks(ks)}</div>`).join('')
+  + (typeof campusNav === 'function' ? '' : `<details class="navx"${NAVX[1].includes((location.hash.slice(1).split(/[\/-]/)[0]) || '') ? ' open' : ''}><summary class="navh">${NAVX[0]}</summary><p class="tiny muted navxp">For teachers, tutors and course authors</p><div class="nav">${navLinks(NAVX[1])}</div></details>`);
+$('#tabs').innerHTML = typeof campusTabs === 'function' ? campusTabs() : TABS.map(k => `<a href="#${k}">${ico(I[k] ? k : 'home')}${({home:'Home',explore:'Learn',practice:'Practice',learning:'My progress',account:'My account'})[k]}</a>`).join('');
 $('#menuBtn').innerHTML = ico('menu'); $('#themeBtn').innerHTML = ico('moon');
 $('#menuBtn').addEventListener('click', () => { const o = !$('#side').classList.contains('open'); $('#side').classList.toggle('open', o); $('#scrim').classList.toggle('open', o); $('#menuBtn').setAttribute('aria-expanded', String(o)); });
 $('#scrim').addEventListener('click', closeMenu);

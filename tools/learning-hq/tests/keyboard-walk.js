@@ -24,8 +24,11 @@ const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/pla
 
   // 1. The first-visit tour takes focus and Escape closes it; then the skip link is the first stop
   await p.goto(U + '#home'); await p.waitForTimeout(1500);
+  // 2028 layout: one welcome on Home, so the tour no longer pops up by itself; "Take the 1-minute tour" opens it
+  ok('no tour pops up by itself', await p.evaluate(() => !document.querySelector('.modal.tour')));
+  await p.focus('[data-act=tour]'); await p.keyboard.press('Enter'); await p.waitForTimeout(400);
   f = await focus();
-  ok('the first-visit tour receives focus', !!f && /Next|Start learning/.test(f.text), f);
+  ok('the tour opens from Home and receives focus', !!f && /Next|Start learning/.test(f.text), f);
   await p.keyboard.press('Escape'); await p.waitForTimeout(300);
   ok('Escape closes the tour', await p.evaluate(() => !document.querySelector('.modal.tour')));
   await p.reload(); await p.waitForTimeout(1200);
@@ -36,8 +39,8 @@ const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/pla
 
   // 2. Reach a course from the menu by keyboard
   await p.keyboard.press('Shift+Tab');
-  f = await tabTo(/^Explore$/, 80);
-  ok('menu reaches Explore', !!f, f);
+  f = await tabTo(/^Course catalog$/, 80);
+  ok('menu reaches the Course catalog', !!f, f);
   await p.keyboard.press('Enter'); await p.waitForTimeout(900);
   f = await tabTo(/^View course: Music/i, 300);
   ok('course links name their course for screen readers', !!f, f);
