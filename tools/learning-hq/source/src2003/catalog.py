@@ -1,5 +1,5 @@
 # "From the McLearn catalog" case studies from McLearn Media's own music (added 2026-12-11). See src2001/catalog.py.
-SONGS = 'https://claude.ai/artifact/7yYot9zLtNU4h4TMS2SQ7W'
+SONGS = 'https://mclearn-songs.mclearn2025.workers.dev/'
 CASES = [
     {'lesson': 'Song structure', 'kind': 'Song', 'work': '"Who Got Your Back" by MP',
      'text': "MP's \"Who Got Your Back\" is a full map of modern song form: intro, verse 1, pre-chorus, chorus, verse 2, a second pre-chorus, a hook section, a bridge, a final hook and a spoken outro.\n\nWatch how the title works. The question \"Who got your back when the night get cold?\" opens the song, closes the chorus and returns in the hook, so a listener knows it after one play. Each pre-chorus builds tension and ends on a question (\"Who you calling now?\") that launches the chorus. The bridge brings in a new question the song has not asked yet, and the outro drops to a low spoken line. Backing vocals and ad-libs answer the lead line in parentheses, a call-and-response that keeps the verses moving.",

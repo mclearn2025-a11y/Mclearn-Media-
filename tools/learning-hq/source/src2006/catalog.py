@@ -8,5 +8,5 @@ CASES = [
      'try': "Write a decision record for a choice you face: the evidence, at least three options, the choice, the date and the risk that remains."},
     {'lesson': 'Trust and psychological safety', 'kind': 'Song', 'work': '"Who Got Your Back" by MP',
      'text': "MP's song \"Who Got Your Back\" is about finding out who stays when things go wrong: \"When the crowd gone, that's when you see / Who love the throne and who love you for free.\" Teams learn the same thing. People trust a leader who shows up when a project fails, not only when it wins. Use the song as a discussion starter: what does a teammate do that tells you they have your back?",
-     'try': "List three things a leader can do in a bad week, not a good one, that build trust. Pick one to do this month.", 'link': 'https://claude.ai/artifact/7yYot9zLtNU4h4TMS2SQ7W'},
+     'try': "List three things a leader can do in a bad week, not a good one, that build trust. Pick one to do this month.", 'link': 'https://mclearn-songs.mclearn2025.workers.dev/'},
 ]

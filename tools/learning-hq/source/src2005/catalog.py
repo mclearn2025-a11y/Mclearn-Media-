@@ -8,5 +8,5 @@ CASES = [
      'try': "Take one answer an AI tool gave you. Add a date, a source link for each fact you keep, and a label on anything that is an estimate or needs an expert."},
     {'lesson': 'Bias and fairness', 'kind': 'App', 'work': "McLearn's AAC app: designing for every user",
      'text': "Fair design means testing with the people at the edges, not only the average user. McLearn's AAC app was checked on 15 screen sizes, from a 320-pixel phone to a 1920-pixel desktop, including a phone with large text. It has switch scanning for people who can't tap, large text and screen-reader labels, and Spanish words, with a review of all Spanish text by a native speaker on the launch checklist. The plan also notes what automated testing missed: it used one browser engine, so real iPhones, iPads and older Android phones still need checking by hand, and each device's voice must be heard by a tester.",
-     'try': "For a tool or AI feature you use, list three groups of people it might work less well for. How would you test it with each group?"},
+     'try': "For a tool or AI feature you use, list three groups of people it might work less well for. How would you test it with each group?", 'link': 'https://communara.mclearn2025.workers.dev/', 'label': "Try McLearn's AAC board"},
 ]
