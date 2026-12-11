@@ -1,0 +1,24 @@
+/* ===== Learning games (games.js) ===== */
+.gm-kinds{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0 18px}
+.gm-kinds .tile{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+.gm-card .btn{margin-top:4px}
+.gm-courses{columns:2 280px;column-gap:24px}.gm-courses li{break-inside:avoid;margin-bottom:6px}
+.gm-hud{gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.gm-clock{font-variant-numeric:tabular-nums;font-weight:700;font-size:1.25rem;padding:2px 12px;border-radius:999px;border:2px solid var(--sage);color:var(--ink)}
+.gm-clock.low{border-color:var(--brand);color:var(--brand)}
+.gm-h{font-size:1.15rem}
+.gm-match{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:12px;margin-top:10px}
+.gm-match [role=group]{display:flex;flex-direction:column;gap:8px}
+.gm-cell{min-height:48px;text-align:left;padding:10px 12px;border-radius:12px;border:2px solid var(--line);background:var(--paper);color:var(--ink);font:inherit;line-height:1.35;cursor:pointer}
+.gm-cell.term{font-weight:700}
+.gm-cell:hover:not(:disabled){border-color:var(--brand)}
+.gm-cell.on{border-color:var(--brand);background:var(--brand-soft)}
+.gm-cell.done{border-color:var(--sage);background:var(--sage-soft);opacity:.75;cursor:default}
+.gm-cell.done::before{content:'\2713  ';color:var(--sage)}
+.gm-msg{margin-top:10px}
+.gm-shown{display:flex;flex-direction:column;gap:4px;padding:14px 16px;margin:12px 0;border-radius:12px;border:2px dashed var(--line);background:var(--clay)}
+.gm-shown b{font-size:1.1rem}
+.gm-tf{gap:10px}.gm-tf .btn{flex:1 1 160px;min-height:52px}
+.gm-dl dt{font-weight:700;margin-top:10px}.gm-dl dd{margin:2px 0 0}
+.gm-arena .row{gap:10px;align-items:center;margin-bottom:10px}.gm-min{width:auto}
+@media (max-width:620px){.gm-match{grid-template-columns:1fr}}

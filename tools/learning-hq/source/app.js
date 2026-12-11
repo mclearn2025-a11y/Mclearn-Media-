@@ -879,7 +879,7 @@ document.addEventListener('keydown', e => {
 /* ===================== Boot ===================== */
 /* Five learner areas, then a separate instructor workspace (collapsed unless you are in it). */
 const NAVG = [['Home', ['home','enroll','schedule','coach','counselor','break','goodbye']], ['Learn', ['explore','academic','original','finance','moneytools','aidfinder','pathway','mystate','homeschool','professor','packs']],
-  ['Practice', ['practice','review','roadmap','tutor','insights','testday']], ['My progress', ['learning','record','portfolio','achievements','rewards','groups']],
+  ['Practice', ['practice','games','review','roadmap','tutor','insights','testday']], ['My progress', ['learning','record','portfolio','achievements','rewards','groups']],
   ['My account', ['account','preferences','help','request','privacy','terms']]];
 const NAVX = ['Instructor workspace', ['instructor','studio','classkit','school']];
 const navLabel = k => (NAV.find(n => n[0] === k) || [k, k])[1];

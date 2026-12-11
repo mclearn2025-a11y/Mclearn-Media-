@@ -14951,6 +14951,10 @@ const SOLO = (() => { try { return new URLSearchParams(location.search).get('sol
 if (SOLO) document.body.classList.add('solo');
 const views = ['lobby', 'challenges', 'leaders'].concat(GAMES.map(g => g.v)).filter(v => document.getElementById('view-' + v));
 const live = GAMES.filter(g => views.includes(g.v));
+// Study-break mode: opened from McLearn Learning HQ (?from=learn). The casino tables (practice chips) are hidden for the
+// rest of this tab's visit, so a study break only offers the board, card, puzzle and trivia games.
+const STUDY = (() => { try { if (new URLSearchParams(location.search).get('from') === 'learn') sessionStorage.setItem('mcl-study', '1'); return sessionStorage.getItem('mcl-study') === '1'; } catch (e) { return false; } })();
+const shown = g => !(STUDY && g.cats.includes('casino'));
 const byV = Object.fromEntries(live.map(g => [g.v, g]));
 SH.catalog = live;
 { const N = live.length; const q = $('lob-q'); if (q) q.placeholder = `Search ${N} games…`; const sl = document.querySelector('.sf-solo'); if (sl) sl.textContent = `▸ Play all ${N} games in the McLearn Arena`; }
@@ -15081,11 +15085,11 @@ function renderShelves() {
   $('lob-chips').innerHTML = [['all', 'All games']].concat(CATS.map(c => [c[0], c[1]])).map(([k, n]) => `<button role="tab" aria-selected="${cat === k}" class="${cat === k ? 'on' : ''}" data-cat="${k}">${n}</button>`).join('');
   let html = '';
   if (q || cat !== 'all') {
-    const list = live.filter(g => match(g, q) && (cat === 'all' || g.cats.includes(cat)));
+    const list = live.filter(g => shown(g) && match(g, q) && (cat === 'all' || g.cats.includes(cat)));
     const c = CATS.find(x => x[0] === cat);
     html = `<div class="shelf"><div class="sec-h"><h3>${q ? `Results for “${q.replace(/[<>&"]/g, '')}”` : c[1]}</h3><span>${list.length} game${list.length === 1 ? '' : 's'}${c && !q ? ' · ' + c[2] : ''}</span></div>${list.length ? `<div class="shelf-row" style="grid-auto-flow:row;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));overflow:visible">${list.map(tile).join('')}</div>` : '<p class="muted tiny" style="margin:4px">No games match — try “cards”, “partners” or “21”.</p>'}</div>`;
   } else {
-    html = CATS.map(([k, n, d]) => { const list = live.filter(g => g.cats.includes(k)); return list.length ? `<div class="shelf"><div class="sec-h"><h3>${n}</h3><span>${d}</span></div><div class="shelf-row">${list.map(tile).join('')}</div></div>` : ''; }).join('');
+    html = CATS.map(([k, n, d]) => { const list = live.filter(g => shown(g) && g.cats.includes(k)); return list.length ? `<div class="shelf"><div class="sec-h"><h3>${n}</h3><span>${d}</span></div><div class="shelf-row">${list.map(tile).join('')}</div></div>` : ''; }).join('');
   }
   $('shelves').innerHTML = html;
 }
@@ -15100,9 +15104,9 @@ $('lob-chips').addEventListener('click', e => { const b = e.target.closest('[dat
 function renderLauncher() {
   const q = ($('ln-q').value || '').trim().toLowerCase();
   const app = (g, i) => `<button class="ln-app" data-go="${g.v}" style="--i:${i}">${icon(g)}<span>${g.title}</span></button>`;
-  if (q) { const list = live.filter(g => match(g, q)); $('ln-grid').innerHTML = list.length ? `<div class="ln-grid">${list.map(app).join('')}</div>` : '<p class="muted">No games match that.</p>'; return; }
+  if (q) { const list = live.filter(g => shown(g) && match(g, q)); $('ln-grid').innerHTML = list.length ? `<div class="ln-grid">${list.map(app).join('')}</div>` : '<p class="muted">No games match that.</p>'; return; }
   let i = 0;
-  $('ln-grid').innerHTML = CATS.map(([k, n]) => { const list = live.filter(g => g.cats[0] === k); return list.length ? `<div class="ln-cat"><span class="label">${n}</span><div class="ln-grid">${list.map(g => app(g, i++)).join('')}</div></div>` : ''; }).join('');
+  $('ln-grid').innerHTML = CATS.map(([k, n]) => { const list = live.filter(g => shown(g) && g.cats[0] === k); return list.length ? `<div class="ln-cat"><span class="label">${n}</span><div class="ln-grid">${list.map(g => app(g, i++)).join('')}</div></div>` : ''; }).join('');
 }
 function openLauncher() { $('ln-q').value = ''; renderLauncher(); const L = $('launcher'); L.classList.remove('hidden'); L.classList.add('ln-anim'); setTimeout(() => $('ln-q').focus(), 50); setTab(); }
 function closeLauncher() { $('launcher').classList.add('hidden'); setTab(); }
@@ -15124,7 +15128,7 @@ function setTab() {
 
 // ---------- view switching ----------
 function go(v) {
-  if (!views.includes(v)) v = 'lobby';
+  if (!views.includes(v) || (byV[v] && !shown(byV[v]))) v = 'lobby';
   const prev = LS.get('view', 'lobby'); if (prev !== v && SH.games[prev] && SH.games[prev].onHide) SH.games[prev].onHide();
   closeLauncher();
   for (const x of views) $('view-' + x).classList.toggle('hidden', x !== v);
@@ -15147,6 +15151,41 @@ let qGame = null; try { qGame = new URLSearchParams(location.search).get('game')
 go(/^mcl-/.test(h) ? 'chess' : views.includes(qGame) ? qGame : LS.get('view', 'lobby'));
 })();
 
+</script>
+<script>
+/* McLearn study break: when McLearn Learning HQ opens the Arena with ?from=learn&break=<minutes>, a small timer shows how
+   much break is left, and when it runs out a card offers the way back to studying (or a moment to finish the game). */
+(function () {
+  let q; try { q = new URLSearchParams(location.search); } catch (e) { return; }
+  const KEY = 'mcl-break-until', min = Math.max(1, Math.min(30, parseInt(q.get('break'), 10) || 0));
+  try { if (q.get('from') === 'learn' && min) sessionStorage.setItem(KEY, String(Date.now() + min * 60000)); } catch (e) { /* storage off */ }
+  let until = 0; try { until = +sessionStorage.getItem(KEY) || 0; } catch (e) { /* storage off */ }
+  if (!until) return;
+  const st = document.createElement('style');
+  st.textContent = '.mcl-brk{position:fixed;right:12px;bottom:12px;z-index:130;display:flex;align-items:center;gap:10px;padding:8px 10px 8px 14px;border-radius:999px;background:rgba(22,0,6,.92);border:1px solid rgba(244,200,106,.45);color:#fff;font:600 13px/1.2 system-ui,sans-serif;box-shadow:0 10px 30px rgba(0,0,0,.5)}.mcl-brk b{font-variant-numeric:tabular-nums;color:#ffe6a8}.mcl-brk a,.mcl-brk button{color:#1e0007;background:linear-gradient(135deg,#ffe6a8,#e6b84a);border:0;border-radius:999px;padding:7px 12px;font:700 12px system-ui,sans-serif;text-decoration:none;cursor:pointer}.mcl-brk-card{position:fixed;inset:0;z-index:140;display:grid;place-items:center;background:rgba(8,0,2,.72);padding:16px}.mcl-brk-card>div{max-width:420px;padding:22px;border-radius:20px;background:#1e0007;border:1px solid rgba(244,200,106,.45);color:#f7f6f4;font:15px/1.5 system-ui,sans-serif;text-align:center}.mcl-brk-card h2{margin:0 0 6px;font-size:22px}.mcl-brk-card .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:14px}.mcl-brk-card a,.mcl-brk-card button{border-radius:999px;padding:10px 16px;font:700 14px system-ui,sans-serif;cursor:pointer;text-decoration:none}.mcl-brk-card a{background:linear-gradient(135deg,#ffe6a8,#e6b84a);color:#1e0007;border:0}.mcl-brk-card button{background:none;border:1px solid rgba(255,255,255,.35);color:#fff}@media (max-width:820px){.mcl-brk{bottom:auto;top:64px;right:8px}}';
+  document.head.appendChild(st);
+  const chip = document.createElement('div'); chip.className = 'mcl-brk'; chip.setAttribute('role', 'status');
+  chip.innerHTML = '<span>Study break <b id="mcl-brk-t"></b></span><a href="/learn/">Back to McLearn</a>';
+  document.body.appendChild(chip);
+  const t = chip.querySelector('#mcl-brk-t'); let shownCard = false;
+  const fmt = ms => { const s = Math.max(0, Math.ceil(ms / 1000)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
+  const back = e => { e.preventDefault(); try { sessionStorage.removeItem(KEY); } catch (x) { /* ignore */ } try { window.close(); } catch (x) { /* ignore */ } setTimeout(() => { location.href = '/learn/'; }, 150); };
+  chip.querySelector('a').addEventListener('click', back);
+  const tick = () => {
+    const left = until - Date.now();
+    t.textContent = left > 0 ? fmt(left) + ' left' : 'time is up';
+    if (left <= 0 && !shownCard) {
+      shownCard = true;
+      const c = document.createElement('div'); c.className = 'mcl-brk-card';
+      c.innerHTML = '<div role="dialog" aria-modal="true" aria-labelledby="mcl-brk-h"><h2 id="mcl-brk-h">Break time is up</h2><p>Nice break. Your McLearn studies are right where you left them.</p><div class="row"><a href="/learn/">Back to my studies</a><button type="button">Finish this game first</button></div></div>';
+      document.body.appendChild(c);
+      c.querySelector('a').addEventListener('click', back);
+      c.querySelector('button').addEventListener('click', () => c.remove());
+      c.querySelector('a').focus();
+    }
+  };
+  tick(); setInterval(tick, 1000);
+})();
 </script>
 </body>
 </html>

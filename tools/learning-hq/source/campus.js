@@ -145,7 +145,7 @@ PV.schools = id => {
 
 /* ---------- Study help: every helper in one place ---------- */
 V.studyhelp = () => {
-  const items = [['coach', 'Study coach', 'A plan for today, built from what you studied and what is due.'], ['review', 'Daily review', 'Quick spaced review of what you learned, so it sticks.'],
+  const items = [['coach', 'Study coach', 'A plan for today, built from what you studied and what is due.'], ['review', 'Daily review', 'Quick spaced review of what you learned, so it sticks.'], ['games', 'Learning games', 'Short games built from your course questions and key terms.'],
     ['roadmap', 'My exam roadmap', 'Your level, weakest and strongest areas and a weekly plan for an exam.'], ['tutor', 'AI tutor', 'Ask questions about a lesson and get step-by-step help.'],
     ['professor', 'Virtual professor', 'Short talks that explain a topic another way.'], ['counselor', 'Course counselor', 'Not sure what to take? Answer a few questions and get a plan.'],
     ['insights', 'Insights', 'Charts of your accuracy and time by topic.'], ['testday', 'Test-day toolkit', 'Checklists and pacing for exam day.'], ['help', 'Help and how-to', 'How every part of McLearn works, with answers to common questions.']]
