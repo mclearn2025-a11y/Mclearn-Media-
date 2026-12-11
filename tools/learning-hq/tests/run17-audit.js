@@ -31,7 +31,7 @@ const fs = require('fs');
   // Navigation: five areas + instructor workspace
   // 2028 campus menu: a short main menu, the five learner areas kept whole under More
   const mainNav = await p.$$eval('#nav .navmain > a', l => l.map(x => x.textContent.trim()));
-  ok('main menu is short and names the schools', JSON.stringify(mainNav) === JSON.stringify(['Home', 'Schools', 'Course catalog', 'Practice', 'Study help', 'My progress', 'My account']), mainNav);
+  ok('main menu is short and names the schools', JSON.stringify(mainNav) === JSON.stringify(['Home', 'Start here', 'Schools', 'Course catalog', 'Practice', 'Study help', 'My progress', 'My account']), mainNav);
   const heads = await p.$$eval('#nav .navmore > div.navh', l => l.map(x => x.textContent));
   ok('More keeps all five learner areas', JSON.stringify(heads) === JSON.stringify(['Home', 'Learn', 'Practice', 'My progress', 'My account']), heads);
   ok('six school links in the menu', await p.$$eval('#nav .navsub a', l => l.length) === 6);
