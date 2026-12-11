@@ -39,6 +39,7 @@ const HS_AREAS = ['English language arts', 'Mathematics', 'Science', 'Social stu
 const HS_MAP = {
   financial_literacy:["Personal finance", "9-12", "Full high school personal finance course: budgeting, banking, credit, debt, taxes, benefits, investing, insurance and consumer protection, with a capstone financial action plan. Pair with Money Basics for extra depth."],
   money_basics:["Personal finance", "9-12", "Budgeting, paychecks, banking, saving, consumer skills and insurance. Part of a full personal finance credit with the Financial Literacy foundation course."],
+  credit_debt:["Personal finance", "9-12", "Credit reports and scores, credit cards, loans, debt payoff and consumer rights. Adds depth to the Financial Literacy foundation course."],
   act:['Test preparation', '10-12', 'ACT test preparation, with a timed practice exam. Often counted as an elective.'],
   sat:['Test preparation', '10-12', 'Digital SAT preparation with adaptive practice. Often counted as an elective.'],
   workkeys:['Career and technical', '11-12', 'Workplace math, reading and graphics skills for the ACT WorkKeys career readiness tests.'],

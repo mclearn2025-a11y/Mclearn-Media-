@@ -21,6 +21,11 @@ Object.assign(I, {
 /* ---------- Course covers ---------- */
 const W = 'fill="#fff"', WS = 'fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"';
 const COVERS = {
+  credit_debt:{c:["#2b1d4c", "#5a3f9a"], a:"#f5c451", code:'McLearn Financial Literacy', art:a => `
+    <g ${WS} stroke-width="5" opacity=".85"><rect x="52" y="78" width="120" height="78" rx="10"/><path d="M52 100h120"/></g>
+    <g ${W} opacity=".9"><rect x="66" y="120" width="34" height="20" rx="4" fill="${a}"/></g>
+    <g ${WS} stroke-width="4" opacity=".7"><path d="M210 170h160"/><path d="M222 92l40 22 34 -6 62 56"/><path d="M340 164h20v-20"/></g>
+    <g ${W} opacity=".25"><rect x="228" y="110" width="20" height="60" rx="4"/><rect x="268" y="126" width="20" height="44" rx="4"/><rect x="308" y="144" width="20" height="26" rx="4"/></g>`},
   financial_literacy:{c:["#123a2e", "#2a7a5e"], a:"#f5c451", code:'McLearn Financial Literacy', art:a => `
     <g ${WS} stroke-width="5" opacity=".85"><path d="M110 58l52 20v36c0 34-24 56-52 68-28-12-52-34-52-68V78z"/></g>
     <g ${W} opacity=".9"><circle cx="110" cy="116" r="24" fill="${a}"/></g>

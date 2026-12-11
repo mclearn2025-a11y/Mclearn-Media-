@@ -249,6 +249,7 @@ const DICTS = {es:{words:ES, patterns:ES_PATTERNS}};
 /* Courses with full Spanish content (draft translations, not yet reviewed by a bilingual educator).
    Add a course here once its overlay file is built. Catalog title and tagline show in Spanish. */
 const ES_COURSES = {
+  credit_debt:{title:"Cr\u00e9dito y deudas: construye cr\u00e9dito, pide prestado con prudencia y sal de deudas", tagline:"Entiende tu cr\u00e9dito, pide prestado en tus t\u00e9rminos y sal de deudas para siempre."},
   financial_literacy:{title:"Educaci\u00f3n financiera: construye, administra y protege tu dinero", tagline:"Entiende tu dinero. Toma decisiones informadas. Construye un futuro financiero m\u00e1s s\u00f3lido."},
   money_basics:{title:"Lo b\u00e1sico del dinero: presupuesto y ahorro", tagline:"Toma el control de cada d\u00f3lar: presupuesta, usa el banco, ahorra y protege tu dinero."},
   entrepreneurship:{title:'Emprendimiento y pequeños negocios', tagline:'De la idea a un pequeño negocio que funciona y deja ganancias.'},

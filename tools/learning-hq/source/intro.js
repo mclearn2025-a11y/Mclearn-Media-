@@ -17,6 +17,13 @@
       learn/media.json on GitHub. Learners then hear your recording, with the device voice still offered as a backup.
       For a Spanish recording use the "Spanish intro recording" box. */
 const INTROS = {
+  credit_debt:{en:`Welcome to Credit and Debt: Build Credit, Borrow Wisely, Get Out of Debt, a McLearn Media Financial Literacy course.
+It is for anyone who wants to understand credit scores, avoid expensive borrowing, or get out of debt, whether you are starting with no credit or rebuilding after a setback.
+Six units cover how credit reports and scores work and your rights, building credit from scratch, credit cards and how their interest is figured, loans for cars, homes and emergencies, paying off debt with a plan, and dealing with collectors, lawsuits and recovery.
+Every lesson has a worked example with real numbers, a quick check and a task that builds your own credit and debt plan. Money math questions show step-by-step solutions, and the loan and debt payoff tools let you try your own numbers, which never leave your device.
+Use estimates if you like, and never type account numbers, passwords or your Social Security number into the app.
+This course is education, not financial or legal advice. It does not recommend lenders, match you with loans, or repair credit. Finishing it is a McLearn learning record, not academic credit. Let's begin.`},
+
   financial_literacy:{en:`Welcome to Financial Literacy: Build, Manage and Protect Your Money, the foundation course of the McLearn Media Financial Literacy division.
 It is for teens, college students, parents, workers and anyone who wants a complete picture of how money works in the United States, whatever your income.
 Six units take you through income and budgeting, money habits, banking and saving, credit and borrowing, taxes and workplace benefits, investing and retirement basics, and protecting your money from fraud, with insurance and your consumer rights.

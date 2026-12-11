@@ -47,6 +47,10 @@ const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); if (!c) process
   ok(/Build, Manage and Protect Your Money/.test(fp) && /Education, not financial advice/.test(fp) && /Personal financial action plan/i.test(fp), 'foundation course page with notice and capstone');
   await go('lesson-financial-literacy-2'); await p.waitForTimeout(1500); const fl = await p.textContent('#main');
   ok(/Building a realistic budget/.test(fl) && /December 11, 2026/.test(fl), 'foundation lesson opens with its dated notice');
+  await go('course-credit-debt'); await p.waitForTimeout(1500); const cd = await p.textContent('#main');
+  ok(/Credit and Debt/.test(cd) && /not financial or legal advice/i.test(cd) && /Credit and Debt Plan/i.test(cd), 'Credit and Debt course page with notice and capstone');
+  await go('lesson-credit-debt-9'); await p.waitForTimeout(1500); const cl = await p.textContent('#main');
+  ok(/How credit card interest is calculated/.test(cl) && /December 11, 2026/.test(cl), 'Credit and Debt lesson opens with its dated notice');
   ok(!errs.length, 'no page errors ' + errs.join(' | '));
   await b.close();
 })();

@@ -1307,5 +1307,22 @@ People trust leaders whose actions match their stated standards.`,
         objective:"Describe the flow of income and expenses in a household and explain needs, wants and opportunity cost with your own examples."
       }
     ]
+  },
+
+  {
+    id:"credit_debt",
+    division:"finance",
+    category:"Personal finance",
+    title:"Credit and Debt: Build Credit, Borrow Wisely, Get Out of Debt",
+    description:"Credit reports and scores, building credit from scratch, credit cards, car and home loans, high-cost credit, paying off debt, and your rights with collectors and courts, ending with your own credit and debt plan. Education only, not financial or legal advice.",
+    level:"Beginner",
+    duration:12,
+    lessons:[
+      {
+        title:"What credit is and why it matters",
+        content:"Credit is trust turned into money.",
+        objective:"Define credit, compare revolving, installment and open credit, calculate the cost of borrowing, and explain who uses credit information and why."
+      }
+    ]
   }
 ];
