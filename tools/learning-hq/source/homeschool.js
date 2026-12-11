@@ -42,6 +42,7 @@ const HS_MAP = {
   credit_debt:["Personal finance", "9-12", "Credit reports and scores, credit cards, loans, debt payoff and consumer rights. Adds depth to the Financial Literacy foundation course."],
   college_pay:["Personal finance", "11-12", "Paying for college or career training: FAFSA, grants, Mississippi aid, scholarships, student loans and repayment. Adds depth to the Financial Literacy foundation course."],
   investing_basics:["Personal finance", "10-12", "Investing and retirement basics: compound growth, risk, stocks, bonds and funds, retirement accounts, taxes and fraud protection. Adds depth to the Financial Literacy foundation course."],
+  taxes101:["Personal finance", "9-12", "Income, payroll, sales and property taxes, paychecks and W-4s, filing a return, credits, side income and tax scams, with Mississippi taxes. Adds depth to the Financial Literacy foundation course."],
   act:['Test preparation', '10-12', 'ACT test preparation, with a timed practice exam. Often counted as an elective.'],
   sat:['Test preparation', '10-12', 'Digital SAT preparation with adaptive practice. Often counted as an elective.'],
   workkeys:['Career and technical', '11-12', 'Workplace math, reading and graphics skills for the ACT WorkKeys career readiness tests.'],

@@ -1358,5 +1358,22 @@ People trust leaders whose actions match their stated standards.`,
         objective:"Explain how compound growth builds wealth over time, how inflation erodes cash, and estimate growth with the Rule of 72."
       }
     ]
+  },
+
+  {
+    id:"taxes101",
+    division:"finance",
+    category:"Personal finance",
+    title:"Taxes 101: Understand, File and Plan Your Taxes",
+    description:"How federal and Mississippi taxes work with 2026 brackets, paychecks and the W-4, first-job rules, the new tips and overtime deductions, filing and free help, the Child Tax Credit, EITC and education credits, side income and estimated taxes, IRS notices and scams, ending with your own year-round tax plan. Education only, not tax advice.",
+    level:"Beginner",
+    duration:12,
+    lessons:[
+      {
+        title:"Why we pay taxes and the main types",
+        content:"File on time, even if you can't pay.",
+        objective:"Identify the main types of taxes individuals pay, what each one funds, and which level of government collects it."
+      }
+    ]
   }
 ];

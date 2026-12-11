@@ -249,6 +249,7 @@ const DICTS = {es:{words:ES, patterns:ES_PATTERNS}};
 /* Courses with full Spanish content (draft translations, not yet reviewed by a bilingual educator).
    Add a course here once its overlay file is built. Catalog title and tagline show in Spanish. */
 const ES_COURSES = {
+  taxes101:{title:"Impuestos 101: entiende, declara y planifica tus impuestos", tagline:"Sabe a d\u00f3nde va tu dinero, reclama lo que te corresponde y declara con confianza."},
   investing_basics:{title:"Inversiones b\u00e1sicas: haz crecer tu dinero a largo plazo", tagline:"Entiende c\u00f3mo funciona invertir, mant\u00e9n los costos bajos y crea un plan que puedas seguir."},
   college_pay:{title:"C\u00f3mo pagar la universidad: ayuda financiera, becas y pr\u00e9stamos inteligentes", tagline:"Planifica el costo, busca primero el dinero gratis y pide prestado solo lo que puedas pagar."},
   credit_debt:{title:"Cr\u00e9dito y deudas: construye cr\u00e9dito, pide prestado con prudencia y sal de deudas", tagline:"Entiende tu cr\u00e9dito, pide prestado en tus t\u00e9rminos y sal de deudas para siempre."},

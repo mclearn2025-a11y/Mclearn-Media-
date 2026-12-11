@@ -21,6 +21,11 @@ Object.assign(I, {
 /* ---------- Course covers ---------- */
 const W = 'fill="#fff"', WS = 'fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round"';
 const COVERS = {
+  taxes101:{c:["#3b2a10", "#9a6b1f"], a:"#f5c451", code:'McLearn Financial Literacy', art:a => `
+    <g ${WS} stroke-width="5" opacity=".85"><rect x="70" y="64" width="96" height="122" rx="8"/><path d="M88 92h60M88 112h60M88 132h40"/></g>
+    <g ${W} opacity=".9"><circle cx="150" cy="160" r="10" fill="${a}"/></g>
+    <g ${WS} stroke-width="4" opacity=".7"><path d="M220 170h150"/><rect x="236" y="96" width="110" height="60" rx="8"/><path d="M252 116h20M252 134h44"/></g>
+    <g ${W} opacity=".25"><circle cx="318" cy="124" r="16"/></g>`},
   investing_basics:{c:["#0f3b2a", "#2e8b57"], a:"#f5c451", code:'McLearn Financial Literacy', art:a => `
     <g ${WS} stroke-width="5" opacity=".85"><path d="M56 170h132"/><path d="M70 170v-30M100 170v-48M130 170v-66M160 170v-90"/></g>
     <g ${W} opacity=".9"><circle cx="160" cy="76" r="8" fill="${a}"/></g>

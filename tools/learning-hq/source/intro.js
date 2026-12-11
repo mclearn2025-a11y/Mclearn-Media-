@@ -17,6 +17,13 @@
       learn/media.json on GitHub. Learners then hear your recording, with the device voice still offered as a backup.
       For a Spanish recording use the "Spanish intro recording" box. */
 const INTROS = {
+  taxes101:{en:`Welcome to Taxes 101: Understand, File and Plan Your Taxes, a McLearn Media Financial Literacy course.
+It is for teens and adults who want to understand their paychecks, file their own returns with confidence, and keep more of what they earn, legally.
+Six units cover how federal and Mississippi taxes work, taxes on your paycheck and your first job, filing a return and finding free help, credits and refunds, side and gig income, and what to do about tax bills, IRS letters and scams.
+Every lesson has a worked example with real 2026 numbers, a quick check and a task that builds your own year-round tax plan. Money math questions show step-by-step solutions.
+Use estimates if you like, and never type Social Security numbers, account numbers, IP PINs or passwords into the app.
+This course is education, not tax advice. It does not recommend any preparer or software. Finishing it is a McLearn learning record, not academic credit. Let's begin.`},
+
   investing_basics:{en:`Welcome to Investing Basics: Grow Your Money for the Long Term, a McLearn Media Financial Literacy course.
 It is for teens and adults who want to understand how investing works, from your first dollar to a retirement plan, without hype or sales pitches.
 Six units cover getting ready to invest, how stocks, bonds and funds work, building a diversified portfolio and keeping fees low, retirement accounts with 2026 limits, brokerage accounts, investment taxes and choosing help, and how to protect yourself from fraud and speculation.

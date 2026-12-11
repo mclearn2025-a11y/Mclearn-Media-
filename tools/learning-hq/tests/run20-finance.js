@@ -59,6 +59,10 @@ const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); if (!c) process
   ok(/Investing Basics/.test(ib) && /not financial advice/i.test(ib) && /Investment Plan/i.test(ib), 'Investing Basics course page with notice and capstone');
   await go('lesson-investing-basics-9'); await p.waitForTimeout(1500); const il = await p.textContent('#main');
   ok(/Fees and costs/.test(il) && /December 11, 2026/.test(il), 'Investing Basics lesson opens with its dated notice');
+  await go('course-taxes101'); await p.waitForTimeout(1500); const tx = await p.textContent('#main');
+  ok(/Taxes 101/.test(tx) && /not tax advice/i.test(tx) && /Tax Plan/i.test(tx), 'Taxes 101 course page with notice and capstone');
+  await go('lesson-taxes101-14'); await p.waitForTimeout(1500); const tl = await p.textContent('#main');
+  ok(/The Earned Income Tax Credit/.test(tl) && /December 11, 2026/.test(tl), 'Taxes 101 lesson opens with its dated notice');
   ok(!errs.length, 'no page errors ' + errs.join(' | '));
   await b.close();
 })();
