@@ -17,7 +17,8 @@
 <link rel="manifest" href="manifest.json">
 <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="icon" href="icon-192.png" type="image/png">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <script>
 /* Before first paint: match the device's light/dark setting and the learner's saved text size; detect iPhone/iPad and installed mode. */
@@ -1159,6 +1160,80 @@ a.tile:hover{transform:translateY(-3px);box-shadow:inset 0 1px 0 var(--glass-edg
 @media print{.gtabs,.sgitemacts{display:none}}
 .sgdeck .tag{color:var(--ink)}
 
+/* ===== Pictures, logo and slide videos (pictures.js, lessonvideo.js) ===== */
+.mark.logo{background:none;box-shadow:0 4px 12px -4px color-mix(in srgb,var(--brand) 60%,transparent);padding:0;overflow:hidden}
+.mark.logo svg{width:100%;height:100%;display:block}
+.pic{margin:24px 0;padding:14px 14px 10px;border:1px solid var(--line);border-radius:16px;background:var(--paper);container-type:inline-size}
+.pic-head{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.pic-head b{flex:1;font-family:var(--serif);font-size:1.125rem;font-weight:600;line-height:1.25}
+.pic-ico,.h-ico{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--brand-soft);color:var(--brand);flex:none}
+.pic-ico svg,.h-ico svg{width:18px;height:18px}
+.h-ico{width:28px;height:28px;margin-right:10px;vertical-align:-4px}
+.pic-zoom{display:inline-flex;align-items:center;gap:6px}.pic-zoom svg{width:16px;height:16px}
+.pic-art > div > svg,.pic-dlg-art > svg,.sv-pic > svg{width:100%;height:auto;display:block}
+.pic-art .pn{display:none}
+@container (max-width:520px){.pic-art.has-n .pw{display:none}.pic-art.has-n .pn{display:block}}
+.pic figcaption{margin-top:6px}
+.pic text,.pic-dlg text,.sv-pic text{font-family:var(--sans);fill:var(--ink)}
+.pic .tm,.pic-dlg .tm,.sv-pic .tm{fill:var(--muted)}
+.pic .tw,.pic-dlg .tw,.sv-pic .tw{fill:#fff}
+.pic .tb,.pic-dlg .tb,.sv-pic .tb{fill:var(--brand)}
+.pic .mono,.pic-dlg .mono{font-family:ui-monospace,"Courier New",monospace}
+:is(.pic,.pic-dlg,.sv-pic) .f0{fill:var(--brand-soft)} :is(.pic,.pic-dlg,.sv-pic) .f1{fill:var(--sage-soft)}
+:is(.pic,.pic-dlg,.sv-pic) .f2{fill:var(--fin-soft)} :is(.pic,.pic-dlg,.sv-pic) .f3{fill:var(--warn-soft)} :is(.pic,.pic-dlg,.sv-pic) .f4{fill:var(--clay)}
+:is(.pic,.pic-dlg,.sv-pic) .s0{stroke:var(--brand)} :is(.pic,.pic-dlg,.sv-pic) .s1{stroke:var(--sage)} :is(.pic,.pic-dlg,.sv-pic) .s2{stroke:var(--fin)} :is(.pic,.pic-dlg,.sv-pic) .s3{stroke:var(--warn)}
+:is(.pic,.pic-dlg,.sv-pic) path.s0,:is(.pic,.pic-dlg,.sv-pic) path.s1,:is(.pic,.pic-dlg,.sv-pic) path.s2,:is(.pic,.pic-dlg,.sv-pic) path.s3{fill-opacity:1}
+:is(.pic,.pic-dlg,.sv-pic) .k0{fill:#9a4320} :is(.pic,.pic-dlg,.sv-pic) .k1{fill:#3f6b4f} :is(.pic,.pic-dlg,.sv-pic) .k2{fill:#1d5f78} :is(.pic,.pic-dlg,.sv-pic) .k3{fill:#8a5a00} :is(.pic,.pic-dlg,.sv-pic) .k4{fill:#5b5a78}
+:is(.pic,.pic-dlg,.sv-pic) .ln{stroke:var(--muted);fill:none} :is(.pic,.pic-dlg,.sv-pic) .ar{fill:var(--muted)}
+:is(.pic,.pic-dlg,.sv-pic) .grid{stroke:var(--line);stroke-width:1}
+:is(.pic,.pic-dlg,.sv-pic) .pslice{stroke:var(--paper)}
+:is(.pic,.pic-dlg,.sv-pic) .paper{fill:var(--paper)} :is(.pic,.pic-dlg,.sv-pic) .blackkey{fill:var(--ink)}
+:is(.pic,.pic-dlg,.sv-pic) .hollow{fill:var(--paper);stroke:var(--ink)} :is(.pic,.pic-dlg,.sv-pic) .stem{stroke:var(--ink)} :is(.pic,.pic-dlg,.sv-pic) .eye{fill:#fff}
+:root[data-theme=dark] :is(.pic,.pic-dlg,.sv-pic) .k0{fill:#b5532a} :root[data-theme=dark] :is(.pic,.pic-dlg,.sv-pic) .k1{fill:#3f7a56}
+:root[data-theme=dark] :is(.pic,.pic-dlg,.sv-pic) .k2{fill:#22708c} :root[data-theme=dark] :is(.pic,.pic-dlg,.sv-pic) .k3{fill:#8f6410}
+.pic-map{background:linear-gradient(180deg,var(--paper),color-mix(in srgb,var(--brand-soft) 35%,var(--paper)))}
+.pic-dlg{width:min(1100px,96vw);max-height:94vh;border:0;border-radius:18px;padding:16px;background:var(--paper);color:var(--ink)}
+.pic-dlg::backdrop{background:rgba(10,8,6,.6)}
+.pic-dlg-bar{display:flex;align-items:center;gap:12px;margin-bottom:10px}.pic-dlg-bar b{flex:1;font-family:var(--serif);font-size:1.25rem}
+.pic-dlg-art{overflow:auto}.pic-dlg-art > svg{min-width:640px}
+/* Slide video */
+.sv{margin:0 0 12px;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--paper)}
+.sv-stage{position:relative;aspect-ratio:16/9;background:linear-gradient(135deg,#2b1a12,#5a2a14 55%,#8a3a1a);color:#fff7ee;overflow:hidden}
+.sv-stage.light{background:var(--paper);color:var(--ink)}
+.sv-slide{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;padding:4.5% 6%;gap:2%}
+.sv-slide h3{font-family:var(--serif);font-weight:600;margin:0;font-size:clamp(1.05rem,3.6cqi,2.2rem);line-height:1.15;color:inherit}
+.sv-slide p,.sv-slide li{margin:0;font-size:clamp(.82rem,2.3cqi,1.35rem);line-height:1.4}
+.sv-slide ul{margin:0;padding-left:1.2em;display:grid;gap:.35em}
+.sv-stage{container-type:inline-size}
+.sv-kicker{font-size:clamp(.66rem,1.6cqi,.95rem);letter-spacing:.12em;text-transform:uppercase;opacity:.85;font-weight:700}
+.sv-logo{position:absolute;right:3%;bottom:4%;width:7%;max-width:46px;opacity:.95}
+.sv-logo svg{width:100%;height:auto;display:block}
+.sv-term{display:inline-block;margin-top:.4em;padding:.4em .8em;border-radius:12px;background:rgba(255,255,255,.14);font-size:clamp(.75rem,1.9cqi,1.1rem)}
+.sv-pic{background:var(--paper);border-radius:12px;padding:1%;flex:1 1 auto;min-height:0;overflow:hidden;display:flex;align-items:center;justify-content:center}
+.sv-stage.light .sv-slide{padding:3% 4%;justify-content:flex-start}
+.sv-pic > svg{height:100%;width:100%;margin:auto}
+.sv-q .opt-l{display:block;padding:.25em .6em;border-radius:10px;background:rgba(255,255,255,.1);margin-top:.3em}
+.sv-q .opt-l.right{background:#3f7a56;color:#fff}
+.sv-num{position:absolute;left:3%;bottom:4%;font-size:clamp(.66rem,1.5cqi,.9rem);opacity:.8}
+.sv-cap{min-height:3.2em;padding:10px 14px;background:#141110;color:#fff;font-size:1rem;line-height:1.45}
+.sv-cap[hidden]{display:none}
+.sv-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 12px;border-top:1px solid var(--line)}
+.sv-bar .btn{min-width:44px}
+.sv-prog{flex:1 1 120px;height:6px;border-radius:3px;background:var(--line);overflow:hidden;min-width:80px}
+.sv-prog i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.sv-start{display:flex;gap:14px;align-items:center;flex-wrap:wrap;padding:14px;border:1px solid var(--line);border-radius:16px;background:var(--paper);margin-bottom:12px}
+.sv-thumb{position:relative;width:180px;max-width:42%;aspect-ratio:16/9;border-radius:12px;background:linear-gradient(135deg,#2b1a12,#8a3a1a);display:grid;place-items:center;flex:none}
+.sv-thumb svg{width:44px;height:44px;color:#fff}
+.sv-start .t{flex:1 1 200px}
+.sv-fade{animation:svIn .45s ease both}
+@keyframes svIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.sv-fade{animation:none}.sv-prog i{transition:none}}
+.sv:fullscreen{border-radius:0;display:flex;flex-direction:column;justify-content:center;background:#000}
+.sv:fullscreen .sv-stage{width:min(100vw,calc((100vh - 140px)*16/9));margin:0 auto}
+.vlinks{margin:12px 0 0}.vlinks li{margin-bottom:6px}
+@media print{.pic-zoom,.sv,.sv-start{display:none}}
+@media (forced-colors:active){.pic svg *{forced-color-adjust:auto}.sv-stage{background:Canvas;color:CanvasText}}
+
 /* ===== Learning games (games.js) ===== */
 .gm-kinds{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:12px 0 18px}
 .gm-kinds .tile{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
@@ -1247,7 +1322,7 @@ label.chk{display:flex;gap:10px;align-items:flex-start;font-weight:normal}label.
 <a class="skip" href="#main">Skip to content</a>
 <div class="app">
 <aside class="side" id="side" aria-label="Main navigation">
-  <a class="brand" href="#home"><span class="mark" aria-hidden="true">M</span><span><b>McLearn Media</b><small>Learning Headquarters</small></span></a>
+  <a class="brand" href="#home"><span class="mark logo" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="mlg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a84a20"/><stop offset="1" stop-color="#6a2a10"/></linearGradient></defs><rect width="64" height="64" rx="15" fill="url(#mlg)"/><path d="M16 41V19.5l16 17 16-17V41" fill="none" stroke="#fff8ee" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 48.5c7-3.6 14-3.6 21 .8 7-4.4 14-4.4 21-.8" fill="none" stroke="#fff8ee" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" opacity=".92"/><path d="M32 7.5l1.7 4.3 4.3 1.7-4.3 1.7L32 19.5l-1.7-4.3-4.3-1.7 4.3-1.7z" fill="#f5c451"/></svg></span><span><b>McLearn Media</b><small>Learning Headquarters</small></span></a>
   <nav id="nav"></nav>
   <div class="sidefoot">Learn something. Build something. Move forward.</div>
 </aside>
@@ -1263,6 +1338,6 @@ label.chk{display:flex;gap:10px;align-items:flex-start;font-weight:normal}label.
 </div>
 </div>
 <nav class="tabs" id="tabs" aria-label="Quick navigation"></nav>
-<script src="app-1c2906d4d475.js"></script>
+<script src="app-a57ca0dcb7fc.js"></script>
 </body>
 </html>

@@ -17,7 +17,8 @@
 <link rel="manifest" href="manifest.json">
 <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="icon" href="icon-192.png" type="image/png">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="icon" href="icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <script>
 /* Before first paint: match the device's light/dark setting and the learner's saved text size; detect iPhone/iPad and installed mode. */
@@ -35,7 +36,7 @@ if((window.matchMedia&&matchMedia('(display-mode: standalone)').matches)||naviga
 <a class="skip" href="#main">Skip to content</a>
 <div class="app">
 <aside class="side" id="side" aria-label="Main navigation">
-  <a class="brand" href="#home"><span class="mark" aria-hidden="true">M</span><span><b>McLearn Media</b><small>Learning Headquarters</small></span></a>
+  <a class="brand" href="#home"><span class="mark logo" aria-hidden="true"><svg viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="mlg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a84a20"/><stop offset="1" stop-color="#6a2a10"/></linearGradient></defs><rect width="64" height="64" rx="15" fill="url(#mlg)"/><path d="M16 41V19.5l16 17 16-17V41" fill="none" stroke="#fff8ee" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M11 48.5c7-3.6 14-3.6 21 .8 7-4.4 14-4.4 21-.8" fill="none" stroke="#fff8ee" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" opacity=".92"/><path d="M32 7.5l1.7 4.3 4.3 1.7-4.3 1.7L32 19.5l-1.7-4.3-4.3-1.7 4.3-1.7z" fill="#f5c451"/></svg></span><span><b>McLearn Media</b><small>Learning Headquarters</small></span></a>
   <nav id="nav"></nav>
   <div class="sidefoot">Learn something. Build something. Move forward.</div>
 </aside>

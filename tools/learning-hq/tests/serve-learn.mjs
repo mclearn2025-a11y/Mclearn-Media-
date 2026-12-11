@@ -11,7 +11,7 @@ for (const line of readFileSync(join(ROOT, '_headers'), 'utf8').split('\n')) {
   else if (cur && /^\s+\S/.test(line)) { const i = line.indexOf(':'); H[cur][line.slice(0, i).trim()] = line.slice(i + 1).trim(); }
 }
 const headers = { ...H['/*'], ...H['/learn/*'] }; delete headers['Strict-Transport-Security'];
-const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json', '.png': 'image/png', '.woff2': 'font/woff2', '.css': 'text/css', '.m4a': 'audio/mp4', '.mp3': 'audio/mpeg' };
+const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.json': 'application/json', '.png': 'image/png', '.woff2': 'font/woff2', '.css': 'text/css', '.svg': 'image/svg+xml', '.m4a': 'audio/mp4', '.mp3': 'audio/mpeg' };
 createServer((req, res) => {
   const p = decodeURIComponent(new URL(req.url, 'http://x').pathname);
   if (p.startsWith('/api/')) { res.writeHead(404, { 'content-type': 'application/json' }); return res.end('{"error":"no api in this test server"}'); }

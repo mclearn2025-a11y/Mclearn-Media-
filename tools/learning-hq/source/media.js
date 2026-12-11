@@ -35,7 +35,7 @@ AFTER.push(() => {
     ${md.audio ? `<audio controls preload="none" src="${esc(md.audio)}" style="width:100%" title="Audio: ${esc(c.lessons[i].title)}"></audio>` : ''}
     ${md.yt || md.mp4 || md.audio ? `<details><summary>Transcript</summary>${md.transcript ? paras(md.transcript) : '<p class="small">A word-for-word transcript is coming soon. The full lesson text on this page covers everything in the recording.</p>'}</details>` : ''}
     <div class="row">${DEV.speech ? `<button class="btn sm quiet" data-act="listenSummary" data-c="${c.slug}" data-i="${i}">${PLAY}2-minute audio summary</button>` : ''}
-    ${md.yt ? '' : '<span class="tiny muted">Video for this lesson is coming. Until then, listen with your device\'s voice.</span>'}</div></section>`);
+</div></section>`);
 });
 function summaryText(c, i){ const l = c.lessons[i], ideas = keyIdeas(l, 7);
   return [`Lesson ${i + 1}: ${l.title}. In two minutes.`, `By the end, you should be able to ${String(l.objective || '').replace(/^[A-Z]/, x => x.toLowerCase())}`, ...ideas,
