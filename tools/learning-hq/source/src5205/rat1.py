@@ -10,7 +10,7 @@ RAT = {
   'Headings, captions, glossary and index': 'Headings, captions, glossary and index are text features.',
   'Rhyme, rhythm, meter and stanzas': 'Rhyme, rhythm, meter and stanzas are poetry elements.',
  }),
- "In the word 'string,' the rime is": ('The rime is the vowel and everything after it. In "string," the onset is str and the rime is -ing.', {
+ "A first-grade teacher is teaching onset and rime with word families. In the word 'string,' the rime is": ('The rime is the vowel and everything after it. In "string," the onset is str and the rime is -ing.', {
   'str': '"Str" is the onset.',
   'st': '"St" is only part of the onset.',
   'ring': '"Ring" includes the r, which belongs to the onset.',
@@ -65,17 +65,17 @@ RAT = {
   'The shortest texts in the classroom library': 'Shortness is not the guidance.',
   'Texts chosen only by reading level numbers': 'Reading level numbers alone are too narrow a basis.',
  }),
- 'A text that describes a problem with pollution and then explains ways to solve it uses which structure?': ('A text that describes a pollution problem and then explains ways to solve it uses problem and solution structure.', {
+ 'A third-grade class reads an article about a polluted river and the steps a town took to clean it. A text like this uses which structure?': ('A text that describes a pollution problem and then explains ways to solve it uses problem and solution structure.', {
   'Compare and contrast': 'Nothing is compared.',
   'Description': 'Description lists features; this text offers solutions.',
   'Chronological': 'Chronological order follows time, which is not the organizing idea here.',
  }),
- 'Which word contains a consonant blend?': ('In a consonant blend, each consonant keeps its own sound. "Flat" begins with the blend fl.', {
+ 'A first-grade teacher is building a word sort for consonant blends. Which word contains a consonant blend?': ('In a consonant blend, each consonant keeps its own sound. "Flat" begins with the blend fl.', {
   'Ship': '"Sh" in "ship" is a digraph with one sound.',
   'Thin': '"Th" in "thin" is a digraph with one sound.',
   'Phone': '"Ph" in "phone" is a digraph with one sound.',
  }),
- "How many phonemes are in 'night'?": ('"Night" has three phonemes: /n/ /ī/ /t/. The igh spells one sound.', {
+ "A kindergarten teacher asks children to push a chip into a box for each sound they hear. How many phonemes are in 'night'?": ('"Night" has three phonemes: /n/ /ī/ /t/. The igh spells one sound.', {
   'Five': 'Five counts letters, not sounds; igh is one sound.',
   'Four': 'Four is too many; the sounds are /n/ /ī/ /t/.',
   'Two': 'Two leaves out a sound.',
@@ -85,7 +85,7 @@ RAT = {
   'Writing replaces the need to read the text': 'Writing about a text depends on reading it.',
   'Writing is easier to grade than talk': 'Ease of grading is not the reason.',
  }),
- "A teacher says 'pen' and 'cil' and asks for the whole word. This is": ('Combining the syllables "pen" and "cil" into "pencil" is syllable blending.', {
+ "During a phonological awareness warm-up, a teacher says 'pen' and 'cil' and asks for the whole word. This task is": ('Combining the syllables "pen" and "cil" into "pencil" is syllable blending.', {
   'Onset-rime segmentation': 'Segmentation breaks a word apart; here parts are joined.',
   'Phoneme blending': 'These are syllables, not single phonemes.',
   'Rhyme production': 'No rhyme is produced.',
@@ -100,7 +100,7 @@ RAT = {
   'The story hints at later events': 'Hinting at later events is foreshadowing.',
   'The story ends with a moral': 'Ending with a moral is not a flashback.',
  }),
- "The Latin root 'rupt' in 'erupt' and 'interrupt' means": ('The Latin root "rupt" means break or burst, as in "erupt" and "interrupt."', {
+ "A fourth-grade teacher teaches word parts using words from a science unit on volcanoes. The Latin root 'rupt' in 'erupt' and 'interrupt' means": ('The Latin root "rupt" means break or burst, as in "erupt" and "interrupt."', {
   'Pull': '"Pull" is tract.',
   'Write': '"Write" is scrib.',
   'Build': '"Build" is struct.',
@@ -145,7 +145,7 @@ RAT = {
   'Copying definitions': 'Copying definitions is passive.',
   'Silent reading with no talk': 'Silent reading without talk gives no chance to share words.',
  }),
- 'Which item assesses phoneme segmentation?': ('Phoneme segmentation means breaking a word into all its sounds: /m/ /a/ /t/.', {
+ 'A kindergarten teacher is choosing a quick check for the next skill on her phonological awareness plan. Which item assesses phoneme segmentation?': ('Phoneme segmentation means breaking a word into all its sounds: /m/ /a/ /t/.', {
   "Say 'mat' without /m/.": 'Saying "mat" without /m/ is phoneme deletion.',
   "Does 'mat' rhyme with 'sat'?": 'Judging rhyme is rhyme recognition.',
   "Clap the parts of 'matter.'": 'Clapping parts of "matter" is syllable work.',
@@ -190,7 +190,7 @@ RAT = {
   'Correct every error on the page in red': 'Correcting every error overwhelms the writer.',
   'Give a grade and move to the next child': 'Giving a grade and moving on is not a conference.',
  }),
- 'A student reads 92 words in one minute with 7 errors. The WCPM is': ('Words correct per minute = words read − errors: 92 − 7 = 85.', {
+ 'During a fluency check, a second grader reads 92 words in one minute with 7 errors. The WCPM is': ('Words correct per minute = words read − errors: 92 − 7 = 85.', {
   '78': '78 subtracts the errors twice.',
   '99': '99 adds the errors.',
   '92': '92 ignores the errors.',
@@ -205,7 +205,7 @@ RAT = {
   'They need no phonics instruction': 'They still need phonics instruction, adapted as needed.',
   'They should skip phonemic work entirely': 'Phoneme work can be adapted rather than skipped.',
  }),
- 'Which sentence uses an apostrophe correctly?': ('A singular possessive takes an apostrophe before the s: "the dog\'s bowl."', {
+ 'A third grader is learning to use apostrophes for possession during editing. Which sentence uses an apostrophe correctly?': ('A singular possessive takes an apostrophe before the s: "the dog\'s bowl."', {
   "The dogs' bowl's was empty.": '"Bowl\'s" wrongly adds an apostrophe to a non-possessive word.',
   "The dog bowl's was empty.": 'The apostrophe is misplaced on "bowl\'s."',
   "The do'gs bowl was empty.": 'An apostrophe never goes inside a word like "do\'gs."',
@@ -215,7 +215,7 @@ RAT = {
   'Has talking animals': 'Talking animals belong to fantasy.',
   'Is a true account': 'A true account is nonfiction.',
  }),
- 'The 6+1 Traits model includes ideas, organization, voice, word choice, sentence fluency, conventions and': ('The 6+1 Traits model adds presentation as the "+1" to ideas, organization, voice, word choice, sentence fluency and conventions.', {
+ 'A school adopts a common writing rubric based on traits of good writing. The 6+1 Traits model includes ideas, organization, voice, word choice, sentence fluency, conventions and': ('The 6+1 Traits model adds presentation as the "+1" to ideas, organization, voice, word choice, sentence fluency and conventions.', {
   'Handwriting speed': 'Handwriting speed is not a trait.',
   'Length': 'Length is not a trait.',
   'Spelling tests': 'Spelling tests are not a trait.',
@@ -230,7 +230,7 @@ RAT = {
   'Count every accent difference as an error': 'Counting accent differences as errors underestimates reading skill.',
   'Stop the reading assessment': 'The assessment can continue; the scoring accounts for the accent.',
  }),
- "The prefix 're-' in 'rebuild' means": ('The prefix re- means again or back, so "rebuild" means build again.', {
+ "A second-grade teacher teaches common prefixes using words from a story about building a treehouse. The prefix 're-' in 'rebuild' means": ('The prefix re- means again or back, so "rebuild" means build again.', {
   'Under': '"Under" is sub-.',
   'Not': '"Not" is un- or in-.',
   'Before': '"Before" is pre-.',
@@ -265,7 +265,7 @@ RAT = {
   'A summer camp by a lake.': '"A summer camp by a lake" is a setting.',
   'Two friends and a lost puppy.': '"Two friends and a lost puppy" is a topic.',
  }),
- "Which strand of Scarborough's reading rope includes vocabulary?": ("Vocabulary is part of the language comprehension strand of Scarborough's rope, with background knowledge, language structures, verbal reasoning and literacy knowledge.", {
+ "A reading specialist explains Scarborough's reading rope to new teachers. Which strand of the rope includes vocabulary?": ("Vocabulary is part of the language comprehension strand of Scarborough's rope, with background knowledge, language structures, verbal reasoning and literacy knowledge.", {
   'Word recognition': 'Word recognition is the other strand and does not include vocabulary.',
   'Phonological awareness': 'Phonological awareness belongs to word recognition.',
   'Sight recognition': 'Sight recognition belongs to word recognition.',
@@ -275,12 +275,12 @@ RAT = {
   'Memorize the whole shape': 'Memorizing shapes does not work for new words.',
   'Skip long words entirely': 'Skipping long words avoids the skill.',
  }),
- 'A student adds a sentence explaining why her second reason matters. This is': ('Adding a sentence to strengthen meaning is revising.', {
+ 'During writing workshop, a student adds a sentence explaining why her second reason matters. This step of the writing process is': ('Adding a sentence to strengthen meaning is revising.', {
   'Publishing': 'Publishing shares the final piece.',
   'Editing': 'Editing fixes conventions like spelling and punctuation.',
   'Prewriting': 'Prewriting happens before drafting.',
  }),
- 'The CUPS mnemonic for editing stands for': ('CUPS stands for Capitalization, Usage, Punctuation and Spelling, a common editing checklist.', {
+ 'A third-grade teacher gives students a checklist for the editing stage. The CUPS mnemonic for editing stands for': ('CUPS stands for Capitalization, Usage, Punctuation and Spelling, a common editing checklist.', {
   'Content, Unity, Purpose, Style': 'These words are not CUPS.',
   'Check, Underline, Print, Share': 'These words are not CUPS.',
   'Clarity, Understanding, Paragraphs, Sentences': 'These words are not CUPS.',
@@ -305,7 +305,7 @@ RAT = {
   'Decode new words': 'The cues support phrasing, not decoding.',
   'Read single letters': 'The cues work with phrases, not single letters.',
  }),
- "Which is a literal comprehension question about 'Goldilocks and the Three Bears'?": ('"Whose porridge was too hot?" has an answer stated directly in the story, so it is literal.', {
+ "A kindergarten teacher reads 'Goldilocks and the Three Bears' and plans questions at several levels. Which is a literal comprehension question?": ('"Whose porridge was too hot?" has an answer stated directly in the story, so it is literal.', {
   'Why do you think Goldilocks went into the house?': '"Why" questions require inference.',
   'What would you have done?': '"What would you have done?" asks for a personal response.',
   'What lesson does the story teach?': '"What lesson does the story teach?" asks for the theme.',
@@ -315,12 +315,12 @@ RAT = {
   'Third-person limited': "Third-person limited shows one character's mind.",
   'Second-person': 'Second person uses "you."',
  }),
- 'Which sequence reflects the typical order of phonological awareness development, from easiest to hardest?': ('Phonological awareness usually develops from larger units to smaller: words, then syllables, then onset-rime, then phonemes.', {
+ 'A kindergarten team is sequencing its phonological awareness lessons for the year. Which sequence reflects the typical order of development, from easiest to hardest?': ('Phonological awareness usually develops from larger units to smaller: words, then syllables, then onset-rime, then phonemes.', {
   'Phonemes, syllables, words': 'This order runs from hardest to easiest, backward.',
   'Onset-rime, words, phonemes, syllables': 'This order is mixed up.',
   'Syllables, phonemes, words': 'Phonemes are hardest and come last.',
  }),
- 'Which is a secondary source about the Civil War?': ('A secondary source interprets primary sources. A 2010 textbook chapter about the Civil War is secondary.', {
+ 'Fifth graders researching the Civil War gather several kinds of sources. Which is a secondary source about the Civil War?': ('A secondary source interprets primary sources. A 2010 textbook chapter about the Civil War is secondary.', {
   'A photograph of Gettysburg in 1863': 'A photograph from 1863 is a primary source.',
   "A soldier's letter from 1863": "A soldier's letter from 1863 is a primary source.",
   "Lincoln's original speech": "Lincoln's original speech is a primary source.",
@@ -340,17 +340,17 @@ RAT = {
   'How many bowls of porridge were there?': 'How many bowls there were is literal.',
   'Where did the three bears go for a walk?': 'Where the bears walked is literal.',
  }),
- "A teacher says /b/ /e/ /d/ and the student says 'bed.' The skill is": ('Combining the sounds /b/ /e/ /d/ into "bed" is phoneme blending.', {
+ 'During a phonological awareness game, a teacher says /b/ /e/ /d/ and a student answers with the word bed. The skill being practiced is': ('Combining the sounds /b/ /e/ /d/ into "bed" is phoneme blending.', {
   'Phoneme segmentation': 'Segmentation breaks a word into sounds.',
   'Phoneme substitution': 'Nothing is swapped.',
   'Phoneme deletion': 'Nothing is deleted.',
  }),
- "In 'garden,' the first syllable is": ('In "garden," the first syllable "gar" has an r-controlled vowel.', {
+ "A second-grade teacher is teaching syllable types with two-syllable words. In 'garden,' the first syllable is": ('In "garden," the first syllable "gar" has an r-controlled vowel.', {
   'Open': '"Gar" ends in r, so it is not open.',
   'Closed': 'The r changes the vowel, so it is not a simple closed syllable.',
   'Vowel team': 'There is no vowel team.',
  }),
- 'Which word contains a diphthong?': ('The oi in "coin" is a diphthong: the vowel glides from one position to another.', {
+ 'A first-grade teacher is planning a lesson on vowel sounds that glide within a syllable. Which word contains a diphthong?': ('The oi in "coin" is a diphthong: the vowel glides from one position to another.', {
   'Keen': '"Keen" has a steady long e.',
   'Cone': '"Cone" has a steady long o.',
   'Cane': '"Cane" has a steady long a.',
@@ -360,17 +360,17 @@ RAT = {
   'They read silently with no audio': 'Silent reading without audio is not assisted reading.',
   'They draw pictures while listening': 'Drawing while listening is not reading.',
  }),
- 'Which accommodation best supports an English learner at an early proficiency level in writing an informative paragraph?': ("Sentence frames, a word bank and a graphic organizer support an early English learner's language while keeping the same content goal.", {
+ 'A third grader at an early English proficiency level must write an informative paragraph about frogs. Which accommodation best supports her?': ("Sentence frames, a word bank and a graphic organizer support an early English learner's language while keeping the same content goal.", {
   'No support': 'No support is too little for an early learner.',
   'Translating the assignment only': 'Translation alone does not build English writing.',
   'Lowering the topic to drawing only for the whole year': 'Drawing only for a whole year limits language growth.',
  }),
- 'Which word contains a consonant digraph?': ('A consonant digraph is two letters for one sound. "Ch" in "chip" is a digraph.', {
+ 'A first-grade teacher plans a lesson on two letters that spell one sound. Which word contains a consonant digraph?': ('A consonant digraph is two letters for one sound. "Ch" in "chip" is a digraph.', {
   'Blast': '"Blast" has two blends, bl and st, and no digraph.',
   'Stop': '"St" in "stop" is a blend.',
   'Frog': '"Fr" in "frog" is a blend.',
  }),
- 'Which is a Tier 1 word?': ('Tier 1 words are basic everyday words like "table."', {
+ 'A teacher sorts vocabulary from a read-aloud into tiers to decide what to teach. Which is a Tier 1 word?': ('Tier 1 words are basic everyday words like "table."', {
   'Contradict': '"Contradict" is a Tier 2 academic word.',
   'Hypothesis': '"Hypothesis" is a Tier 3 domain word.',
   'Meander': '"Meander" is a Tier 2 word.',
@@ -380,7 +380,7 @@ RAT = {
   'Only on test days in the spring': 'Writing only on test days is far too little.',
   'Only when a report is due': 'Writing only when reports are due is far too little.',
  }),
- 'Which genre features talking animals and a moral?': ('A fable is a short story, often with talking animals, that teaches a moral.', {
+ 'A second-grade class is studying different kinds of traditional stories. Which genre features talking animals and a moral?': ('A fable is a short story, often with talking animals, that teaches a moral.', {
   'Biography': 'A biography is a true life story.',
   'Myth': 'A myth explains nature or beliefs, often with gods.',
   'Realistic fiction': 'Realistic fiction does not have talking animals.',
@@ -395,7 +395,7 @@ RAT = {
   'Has no effect on writing quality': 'The meta-analysis found positive effects.',
   'Works only with grades, not feedback': 'The effects came from feedback, not grades alone.',
  }),
- 'Which word has an r-controlled vowel?': ('The ir in "bird" is an r-controlled vowel.', {
+ 'A first-grade teacher is building a word sort for vowels followed by r. Which word has an r-controlled vowel?': ('The ir in "bird" is an r-controlled vowel.', {
   'Bid': '"Bid" has a short i.',
   'Bide': '"Bide" is VCe.',
   'Bead': '"Bead" has a vowel team.',
@@ -415,7 +415,7 @@ RAT = {
   'Retell a story in their own words': 'Retelling is a different measure.',
   'Answer questions after reading': 'Answering questions after reading is a different format.',
  }),
- 'Which phoneme is a continuous sound that is easier to stretch when modeling blending?': ('Continuous sounds like /m/, /s/ and /f/ can be held, which makes blending easier to model. Stop sounds cannot be stretched.', {
+ 'A teacher plans to model blending for kindergartners who are just beginning. Which phoneme is a continuous sound that is easier to stretch when modeling blending?': ('Continuous sounds like /m/, /s/ and /f/ can be held, which makes blending easier to model. Stop sounds cannot be stretched.', {
   '/b/': '/b/ is a stop sound and cannot be stretched.',
   '/t/': '/t/ is a stop sound and cannot be stretched.',
   '/k/': '/k/ is a stop sound and cannot be stretched.',
@@ -450,7 +450,7 @@ RAT = {
   'Model, then a test with no practice': 'Testing without practice skips "we do."',
   'Practice together, with no modeling': 'Practice without modeling skips "I do."',
  }),
- "In 'The arid desert, which receives almost no rain, supports few plants,' the clue to 'arid' is a": ('The phrase "which receives almost no rain" explains what arid means, so the clue is a definition or explanation in the same sentence.', {
+ "A fourth-grade class meets the word 'arid' in a passage about deserts. In 'The arid desert, which receives almost no rain, supports few plants,' the clue to 'arid' is a": ('The phrase "which receives almost no rain" explains what arid means, so the clue is a definition or explanation in the same sentence.', {
   'Contrast': 'No opposite idea such as "but" or "unlike" signals a contrast.',
   'Synonym from another paragraph': 'The clue is in the same sentence, not in another paragraph.',
   'Picture': 'No picture is given, and the words themselves explain the term.',
@@ -460,7 +460,7 @@ RAT = {
   'Phoneme substitution': 'Phoneme substitution swaps one sound for another; this removes a whole word.',
   'Rhyme production': 'Rhyme production means saying a rhyming word, which this task does not ask.',
  }),
- 'Which word has a soft g?': ('G usually says /j/ (soft g) before e, i or y, as in "gem."', {
+ 'A second-grade teacher is teaching the two sounds of g with a word sort. Which word has a soft g?': ('G usually says /j/ (soft g) before e, i or y, as in "gem."', {
   'Got': 'In "got," g comes before o, so it is hard /g/.',
   'Game': 'In "game," g comes before a, so it is hard /g/.',
   'Gum': 'In "gum," g comes before u, so it is hard /g/.',
@@ -470,7 +470,7 @@ RAT = {
   'They move talk away from the text': 'Talk that drifts away from the text does not help comprehension.',
   'They are personal and unrelated': 'A connection unrelated to the text distracts rather than helps.',
  }),
- 'The Concepts About Print assessment was developed by': ('Marie Clay, a New Zealand researcher, developed the Concepts About Print task, which checks book handling, directionality and print concepts.', {
+ 'A kindergarten teacher checks what children know about books, print and reading direction. The Concepts About Print assessment was developed by': ('Marie Clay, a New Zealand researcher, developed the Concepts About Print task, which checks book handling, directionality and print concepts.', {
   'Jeanne Chall': 'Jeanne Chall described stages of reading development.',
   'Louisa Moats': 'Louisa Moats is known for teacher knowledge of language (LETRS).',
   'Linnea Ehri': 'Linnea Ehri described phases of word reading.',
@@ -525,7 +525,7 @@ RAT = {
   'To write': '"To write" is scrib or script.',
   'To carry': '"To carry" is port.',
  }),
- 'Which word follows the CVCe (silent e) pattern?': ('"Bike" follows CVCe: vowel, consonant, then silent e, which makes the i long.', {
+ 'A first-grade teacher plans a lesson on words with a silent e at the end. Which word follows the CVCe (silent e) pattern?': ('"Bike" follows CVCe: vowel, consonant, then silent e, which makes the i long.', {
   'Big': '"Big" is CVC with a short vowel.',
   'Bait': '"Bait" uses the vowel team ai.',
   'Bin': '"Bin" is CVC with a short vowel.',
@@ -540,7 +540,7 @@ RAT = {
   "Memorize the author's main facts": 'Memorizing facts is not the goal of QtA.',
   'Write a letter to the author': 'Writing letters to the author is not part of QtA.',
  }),
- 'Which word has two syllables?': ('Each syllable has one vowel sound. "Bas-ket" has two.', {
+ 'A first-grade teacher has students clap syllables in words from a picnic story. Which word has two syllables?': ('Each syllable has one vowel sound. "Bas-ket" has two.', {
   'Strength': '"Strength" has one vowel sound, so one syllable.',
   'Through': '"Through" has one vowel sound, so one syllable.',
   'Banana': '"Ba-na-na" has three syllables.',
@@ -575,22 +575,22 @@ RAT = {
   'Vowel teams': 'Vowel teams come after short vowels and silent e.',
   'R-controlled vowels': 'R-controlled vowels come after short vowels.',
  }),
- 'Which sentence uses correct subject-verb agreement?': ('A plural subject takes a plural verb: "The students ... are." The phrase "in the class" does not change the subject.', {
+ "A third-grade teacher is teaching grammar within students' own writing. Which sentence uses correct subject-verb agreement?": ('A plural subject takes a plural verb: "The students ... are." The phrase "in the class" does not change the subject.', {
   'The class are ready to go home each are.': 'This sentence is jumbled and ungrammatical.',
   'The students in the class is ready.': '"Students" is plural, so it needs "are."',
   'The student are ready.': '"Student" is singular, so it needs "is."',
  }),
- "When adding -ing to 'hope,' the student should": ('Drop the silent e before adding a suffix that begins with a vowel: hope + ing = hoping.', {
+ "A second grader is writing about her weekend and needs to add -ing to the word hope. When adding -ing to 'hope,' the student should": ('Drop the silent e before adding a suffix that begins with a vowel: hope + ing = hoping.', {
   'Double the p': 'Doubling the final consonant is for short-vowel words like "hop" to "hopping."',
   'Keep the e: hopeing': '"Hopeing" keeps an e that should be dropped.',
   'Add -ping': '"Hopeping" is not a word form.',
  }),
- "A student writes 'hopeing' and 'runing.' The student is in which spelling stage?": ('Errors where syllables and suffixes join, like "hopeing" and "runing," show the syllables and affixes stage (Bear and colleagues\' Words Their Way).', {
+ "A teacher studies a student's writing samples and finds hopeing and runing. The student is in which spelling stage?": ('Errors where syllables and suffixes join, like "hopeing" and "runing," show the syllables and affixes stage (Bear and colleagues\' Words Their Way).', {
   'Emergent': 'Emergent spellers use scribbles and random letters.',
   'Letter name-alphabetic': 'Letter name-alphabetic spellers work on single-syllable sounds.',
   'Derivational relations': 'Derivational relations spellers work on meaning-related patterns, a later stage.',
  }),
- 'Which is a fix-up strategy when meaning breaks down?': ('When meaning breaks down, good readers use fix-up strategies: reread, read ahead, or ask a question.', {
+ "A fourth grader realizes halfway through a page that she doesn't understand what she just read. Which is a fix-up strategy when meaning breaks down?": ('When meaning breaks down, good readers use fix-up strategies: reread, read ahead, or ask a question.', {
   'Skipping the rest of the text': 'Skipping the rest of the text gives up on meaning.',
   'Reading faster': 'Reading faster usually makes confusion worse.',
   'Closing the book': 'Closing the book ends the reading.',
@@ -600,12 +600,12 @@ RAT = {
   'Students copy from the board': 'Copying from the board is not composing.',
   'No one writes anything': 'The teacher writes the shared text.',
  }),
- "Which suffix changes a verb into a noun meaning 'one who'?": ('The suffix -er (or -or) can mean "one who": teacher, runner, actor.', {
+ "A third-grade teacher is teaching common suffixes using words about community helpers. Which suffix changes a verb into a noun meaning 'one who'?": ('The suffix -er (or -or) can mean "one who": teacher, runner, actor.', {
   "-ed, as in 'walked'": '-ed marks past tense, as in "walked."',
   "-ly, as in 'quickly'": '-ly forms adverbs, as in "quickly."',
   "-ful, as in 'helpful'": '-ful forms adjectives, as in "helpful."',
  }),
- 'Which student would most benefit from repeated reading?': ('Repeated reading builds rate and prosody for a student who decodes accurately but reads slowly.', {
+ 'A teacher reviews fluency data for several second graders. Which student would most benefit from repeated reading?': ('Repeated reading builds rate and prosody for a student who decodes accurately but reads slowly.', {
   'A student with no phonemic awareness': 'A student without phonemic awareness needs sound work first.',
   "A student who can't name letters": "A student who can't name letters needs alphabet work first.",
   'A student who reads fluently with good comprehension': "A fluent reader with good comprehension doesn't need it.",
@@ -640,7 +640,7 @@ RAT = {
   'Grade more quickly': 'Speed is not the purpose; consistency is.',
   'Rank the students': 'The goal is consistent scores, not ranking students.',
  }),
- "In 'napkin,' the syllable division follows which pattern?": ('With two consonants between vowels, divide between them (VC/CV): nap-kin.', {
+ "A second-grade teacher is teaching students to divide two-syllable words. In 'napkin,' the syllable division follows which pattern?": ('With two consonants between vowels, divide between them (VC/CV): nap-kin.', {
   'VC/V': 'VC/V divides after one consonant, as in "cab-in."',
   'V/CV': 'V/CV divides before one consonant, as in "ti-ger."',
   'V/V': 'V/V divides two vowels, as in "li-on."',
@@ -670,12 +670,12 @@ RAT = {
   'Has fully mastered rhyming skills': 'Mastery would include producing rhymes.',
   'Has a hearing problem to refer': 'Nothing in this suggests a hearing problem.',
  }),
- 'When students quote a source directly, they should': ('A direct quotation needs quotation marks and credit to the source.', {
+ 'Fourth graders are writing short reports and using facts from library books. When students quote a source directly, they should': ('A direct quotation needs quotation marks and credit to the source.', {
   'Change the words': 'Changing the words makes it a paraphrase, which still needs credit.',
   'Omit the source': 'Leaving out the source is plagiarism.',
   'Underline it only': 'Underlining does not show it is a quotation or name the source.',
  }),
- 'Reciprocal teaching (Palincsar and Brown) uses which four strategies?': ('In reciprocal teaching (Palincsar and Brown, 1984), students take turns leading discussion with four strategies: predicting, questioning, clarifying and summarizing.', {
+ 'A fourth-grade teacher sets up small groups where students take turns leading discussion of a text. Reciprocal teaching (Palincsar and Brown) uses which four strategies?': ('In reciprocal teaching (Palincsar and Brown, 1984), students take turns leading discussion with four strategies: predicting, questioning, clarifying and summarizing.', {
   'Skimming, scanning, copying and reviewing': 'Skimming, scanning, copying and reviewing are not the four strategies.',
   'Decoding, spelling, writing and reading': 'Decoding, spelling, writing and reading are general skills, not the four strategies.',
   'Phonics, fluency, vocabulary and grammar': 'Phonics, fluency, vocabulary and grammar are reading components, not reciprocal teaching strategies.',
@@ -685,12 +685,12 @@ RAT = {
   'Copies the dictionary entry': 'Dictionary entries are often too dense for students.',
   'Gives only the spelling': 'Spelling a word does not explain its meaning.',
  }),
- "'Show, don't tell' instruction teaches students to": ('"Show, don\'t tell" teaches students to reveal feelings and events through actions, sensory details and dialogue, so readers experience the story.', {
+ "A third grader's story says only that the character was sad and scared. The teacher plans a mini-lesson. 'Show, don't tell' instruction teaches students to": ('"Show, don\'t tell" teaches students to reveal feelings and events through actions, sensory details and dialogue, so readers experience the story.', {
   'Avoid details': 'It adds vivid details; it does not remove them.',
   'Write only facts': 'It is about vivid narrative detail, not facts alone.',
   'Write shorter pieces': 'Length is not the point; specific detail is.',
  }),
- 'Paraphrasing means': ('Paraphrasing restates information in your own words and sentence structure while keeping the meaning. A paraphrase still credits the source.', {
+ 'Fourth graders are taking notes from an article about whales for a report. Paraphrasing means': ('Paraphrasing restates information in your own words and sentence structure while keeping the meaning. A paraphrase still credits the source.', {
   'Changing one word': 'Changing one word stays too close to the original and is still plagiarism.',
   'Copying exactly': 'Copying exactly is quoting, not paraphrasing.',
   'Adding opinions': "Adding opinions changes the author's meaning.",
@@ -700,7 +700,7 @@ RAT = {
   'A Venn diagram of two topics': 'A Venn diagram fits a compare-and-contrast text.',
   'A timeline of events in order': 'A timeline fits a sequence or chronological text.',
  }),
- "A student says 'sun' when asked to change the /f/ in 'fun' to /s/. This is": ('Changing /f/ in "fun" to /s/ to make "sun" replaces one phoneme with another, which is phoneme substitution, an advanced manipulation skill.', {
+ 'A teacher asks a student to change the /f/ in fun to /s/, and the student says sun. This task is': ('Changing /f/ in "fun" to /s/ to make "sun" replaces one phoneme with another, which is phoneme substitution, an advanced manipulation skill.', {
   'Phoneme isolation': 'Isolation names one sound in a word; here a sound is swapped.',
   'Rhyme recognition': 'Recognizing rhyme is not the task.',
   'Syllable blending': 'The task works with single sounds, not syllables.',
@@ -725,7 +725,7 @@ RAT = {
   "Drawing a map of the story's setting": 'A story map of the setting is a comprehension tool.',
   'Guessing a word from the picture': 'Guessing from pictures bypasses the letters.',
  }),
- 'A student reads 140 words in two minutes with 10 errors. The WCPM is': ('WCPM = (words read − errors) ÷ minutes = (140 − 10) ÷ 2 = 65.', {
+ 'A third grader reads 140 words in two minutes with 10 errors during a fluency check. The WCPM is': ('WCPM = (words read − errors) ÷ minutes = (140 − 10) ÷ 2 = 65.', {
   '70': '70 divides 140 by 2 but forgets to subtract errors.',
   '130': '130 subtracts errors but forgets to divide by 2 minutes.',
   '75': '75 adds the errors instead of subtracting them.',
@@ -750,17 +750,17 @@ RAT = {
   'Letter names and sounds': 'Letter names and sounds belong to the letter name-alphabetic stage.',
   'Greek and Latin roots': 'Greek and Latin roots belong to the derivational relations stage.',
  }),
- 'Keyboarding instruction becomes important because': ('Students increasingly write and take tests on computers, so fluent keyboarding frees attention for composing.', {
+ 'A district moves its state writing test to computers in grade 3. Keyboarding instruction becomes important because': ('Students increasingly write and take tests on computers, so fluent keyboarding frees attention for composing.', {
   'It teaches phonics': 'Keyboarding is a motor skill, not phonics.',
   'Handwriting is banned': 'Handwriting is still taught.',
   'It replaces reading': 'Keyboarding supports writing; it does not replace reading.',
  }),
- 'A second grader writes many ideas but no end punctuation. The best next step is': ('Teach sentence boundaries in a short minilesson, then have the student apply it to his own draft. Skills stick best in real writing.', {
+ 'A second grader writes many ideas but uses no end punctuation in her stories. The best next step is': ('Teach sentence boundaries in a short minilesson, then have the student apply it to his own draft. Skills stick best in real writing.', {
   'Spelling tests': "Spelling tests don't address end punctuation.",
   'Rewriting the piece for the student': 'Rewriting it for him removes his practice.',
   'Ignoring it': 'Ignoring it misses a clear need.',
  }),
- 'An appropriate accommodation for a student with dysgraphia is': ('For dysgraphia, speech-to-text or keyboarding reduces the burden of handwriting so the student can show ideas.', {
+ 'A fourth grader with dysgraphia struggles to write more than a few sentences by hand. An appropriate accommodation for this student is': ('For dysgraphia, speech-to-text or keyboarding reduces the burden of handwriting so the student can show ideas.', {
   'Lowering expectations for ideas': 'An accommodation keeps expectations for ideas the same.',
   'Requiring more handwriting': 'More handwriting adds to the barrier.',
   'Removing writing entirely': 'The student still needs to compose; the tool changes how.',
@@ -775,7 +775,7 @@ RAT = {
   'Once, in a single short lesson': 'One short lesson is not enough exposure.',
   'Only through silent reading': 'Silent reading alone does not teach academic words directly.',
  }),
- 'Why does handwriting fluency matter for composition?': ('When handwriting takes effort, it uses up working memory that students need for ideas and organization. Fluent transcription frees that capacity.', {
+ 'A third grader writes slowly and forms each letter with great effort, and her stories are very short. Why does handwriting fluency matter for composition?': ('When handwriting takes effort, it uses up working memory that students need for ideas and organization. Fluent transcription frees that capacity.', {
   'It replaces spelling': 'Handwriting does not replace spelling.',
   "It doesn't": 'Research shows handwriting fluency does affect composition.',
   'Neat writing earns more points only': 'The reason is freeing working memory, not neatness points.',
@@ -810,7 +810,7 @@ RAT = {
   'Replaces reading practice': "Dictation supports reading practice; it doesn't replace it.",
   'Keeps students quiet': 'Classroom management is not the reason.',
  }),
- 'The SRSD stages include developing background knowledge, discussing the strategy, modeling, memorizing, supporting and': ('Self-Regulated Strategy Development (Harris and Graham) moves from background knowledge, discussion, modeling, memorizing and support to independent performance.', {
+ 'A teacher uses SRSD to teach a planning strategy for opinion essays. The SRSD stages include developing background knowledge, discussing the strategy, modeling, memorizing, supporting and': ('Self-Regulated Strategy Development (Harris and Graham) moves from background knowledge, discussion, modeling, memorizing and support to independent performance.', {
   'Grading': 'Grading is not one of the stages.',
   'Skipping': 'Skipping is not one of the stages.',
   'Publishing only': 'Publishing is a writing step, not the last SRSD stage.',
@@ -820,12 +820,12 @@ RAT = {
   'Because, so, as a result': 'Because, so and as a result signal cause and effect.',
   'For example, such as': 'For example and such as signal examples.',
  }),
- 'Which is a phoneme deletion task?': ('Saying "blink" without /l/ ("bink") removes one phoneme, so it is phoneme deletion.', {
+ 'A first-grade teacher is choosing an advanced phonological awareness task for strong readers. Which is a phoneme deletion task?': ('Saying "blink" without /l/ ("bink") removes one phoneme, so it is phoneme deletion.', {
   "Say 'pancake' without 'pan.'": 'Removing "pan" from "pancake" deletes a whole word part, not a phoneme.',
   "Say the word that rhymes with 'pin.'": 'Saying a rhyming word is rhyme production.',
   "Tap the syllables in 'pencil.'": 'Tapping syllables is syllable segmentation.',
  }),
- 'Which digital tool use best supports revision?': ('Word processing makes adding, deleting and moving text easy, which supports revision.', {
+ 'A fourth-grade class is revising essays on laptops for the first time. Which digital tool use best supports revision?': ('Word processing makes adding, deleting and moving text easy, which supports revision.', {
   'Printing only': "Printing doesn't change the content.",
   'Using fonts': 'Fonts change appearance, not content.',
   'Clip art': 'Clip art adds pictures, not revisions.',
@@ -835,7 +835,7 @@ RAT = {
   'It speeds up decoding words': 'Background knowledge mainly helps understanding, not decoding speed.',
   'It matters only for fiction': 'Knowledge helps with nonfiction and fiction.',
  }),
- "Students who understand that 'predict,' 'prediction' and 'predictable' are related are using": ('Seeing that predict, prediction and predictable share a base with different suffixes is morphological awareness.', {
+ "A fifth-grade teacher notices that some students connect words built from the same base. Students who understand that 'predict,' 'prediction' and 'predictable' are related are using": ('Seeing that predict, prediction and predictable share a base with different suffixes is morphological awareness.', {
   'Concepts of print': 'Concepts of print are about how books and print work.',
   'Phonemic awareness': 'Phonemic awareness works with sounds, not meaningful parts.',
   'Prosody': 'Prosody is reading with expression.',
@@ -865,7 +865,7 @@ RAT = {
   'Letter names and their sounds': 'Letter names and sounds are learned in earlier stages.',
   'Initial consonant blends': 'Initial blends are learned in earlier stages.',
  }),
- "How many graphemes are in 'knight'?": ('"Knight" has three graphemes (kn, igh, t) for three phonemes (/n/ /ī/ /t/).', {
+ "A second-grade teacher explains that some letter groups spell one sound. How many graphemes are in 'knight'?": ('"Knight" has three graphemes (kn, igh, t) for three phonemes (/n/ /ī/ /t/).', {
   'Six': 'Six counts letters, not graphemes.',
   'Five': 'Five does not match the grapheme count.',
   'Four': 'Four splits one grapheme into two.',
@@ -885,7 +885,7 @@ RAT = {
   'Books use only simple words': 'Books use richer words, not only simple ones.',
   'Speech has more rare words': 'Everyday speech has fewer rare words than books.',
  }),
- 'A short research project in grade 3 should include': ("A short grade 3 research project includes a question, information from several sources, notes in the student's own words and a list of sources.", {
+ 'A third-grade class is starting short research projects on local animals. A short research project in grade 3 should include': ("A short grade 3 research project includes a question, information from several sources, notes in the student's own words and a list of sources.", {
   'Copying one source': 'Copying one source is not research.',
   'Only a poster': 'A poster alone shows no research process.',
   'Only an opinion': 'An opinion is not research.',
@@ -895,7 +895,7 @@ RAT = {
   'Rhyme, repeat or summarize': 'Rhyme, repeat and summarize are not purposes.',
   'Decode, spell or define': 'Decode, spell and define are skills, not purposes.',
  }),
- 'Which is a Spanish-English cognate pair?': ('Cognates share a root and look and mean alike in two languages: familia and family.', {
+ 'A second-grade teacher with many Spanish-speaking students teaches words that are similar in both languages. Which is a Spanish-English cognate pair?': ('Cognates share a root and look and mean alike in two languages: familia and family.', {
   'Casa / house': '"Casa" and "house" mean the same but share no root.',
   'Perro / dog': '"Perro" and "dog" mean the same but share no root.',
   'Libro / bread': '"Libro" means book, not bread.',
@@ -905,22 +905,22 @@ RAT = {
   'Finding topic page numbers': 'Page numbers for topics are found in an index.',
   'Finding chapter titles': 'Chapter titles are found in the table of contents.',
  }),
- 'Change y to i before adding -es in which word?': ('When a consonant comes before y, change y to i and add -es: baby → babies. When a vowel comes before y, just add -s.', {
+ 'A second-grade teacher is teaching spelling rules for plural endings. Change y to i before adding -es in which word?': ('When a consonant comes before y, change y to i and add -es: baby → babies. When a vowel comes before y, just add -s.', {
   'Key → kies': '"Key" has a vowel before y, so it becomes "keys."',
   'Play → plaies': '"Play" has a vowel before y, so it becomes "plays."',
   'Boy → boies': '"Boy" has a vowel before y, so it becomes "boys."',
  }),
- 'Choral reading means': ("In choral reading the whole class reads aloud together, so less fluent readers are supported by the group's model.", {
+ 'A first-grade teacher has the whole class read a short poem aloud together each morning. Choral reading means': ("In choral reading the whole class reads aloud together, so less fluent readers are supported by the group's model.", {
   'One student reads while others listen': 'One reader with listeners is round robin or a read-aloud.',
   'Students read silently': 'Silent reading is not choral.',
   'A teacher reads alone': 'The teacher reading alone is a read-aloud.',
  }),
- 'Which text feature helps readers find the page where a topic is discussed?': ('An index, at the back of a book, lists topics alphabetically with the pages where they are discussed.', {
+ 'A third grader is using a science book to find information about frogs for a report. Which text feature helps readers find the page where a topic is discussed?': ('An index, at the back of a book, lists topics alphabetically with the pages where they are discussed.', {
   'Caption': 'A caption explains a picture.',
   'Bold print': 'Bold print highlights important words.',
   'Heading': "A heading names a section but doesn't give page numbers.",
  }),
- 'Encoding refers to': ('Encoding is spelling: turning sounds into letters. Decoding is the reverse, turning letters into sounds.', {
+ 'A kindergarten teacher has children write words by saying each sound and writing a letter for it. Encoding refers to': ('Encoding is spelling: turning sounds into letters. Decoding is the reverse, turning letters into sounds.', {
   'Reading: translating letters into sounds': 'Turning letters into sounds is decoding.',
   'Comprehension': 'Comprehension is understanding meaning.',
   'Fluency': 'Fluency is reading accurately, smoothly and with expression.',
@@ -955,12 +955,12 @@ RAT = {
   'Spelling is easier than reading': 'Spelling is usually harder than reading.',
   'It saves time in the school day': 'The reason is shared knowledge, not saving time.',
  }),
- 'Which word would be the best choice for explicit instruction from a third-grade read-aloud?': ('"Reluctant" is a Tier 2 word: useful, found across many texts, and not yet known by most third graders.', {
+ 'A third-grade teacher reads aloud a chapter book and chooses words for explicit vocabulary instruction. Which word would be the best choice?': ('"Reluctant" is a Tier 2 word: useful, found across many texts, and not yet known by most third graders.', {
   'Run': '"Run" is a Tier 1 everyday word students already know.',
   'Igneous': '"Igneous" is a Tier 3 science word best taught in that unit.',
   'Mom': '"Mom" is a Tier 1 everyday word.',
  }),
- "The Latin root 'spect' in 'inspect' and 'spectator' means": ('The Latin root spect means look: inspect (look into), spectator (one who watches), spectacles.', {
+ "A fifth-grade teacher teaches Latin roots using words from a unit on detectives. The Latin root 'spect' in 'inspect' and 'spectator' means": ('The Latin root spect means look: inspect (look into), spectator (one who watches), spectacles.', {
   'Carry': '"Carry" is port.',
   'Hear': '"Hear" is aud.',
   'Break': '"Break" is rupt.',
@@ -970,12 +970,12 @@ RAT = {
   'Phonics drills with no connected text': 'FORI centered on connected text, not isolated drills.',
   'Round-robin reading to the class': 'FORI avoided round robin, which gives little practice.',
  }),
- 'Which step best helps students avoid plagiarism when taking notes?': ('Reading a section, covering the source and writing key ideas from memory forces students to use their own words, then they check accuracy.', {
+ 'Fourth graders are copying sentences straight from websites into their research notes. Which step best helps students avoid plagiarism when taking notes?': ('Reading a section, covering the source and writing key ideas from memory forces students to use their own words, then they check accuracy.', {
   'Skip sources': 'Research requires sources.',
   'Copy sentences': 'Copying sentences invites plagiarism.',
   'Highlight everything': 'Highlighting everything is not note-taking in your own words.',
  }),
- 'Writing summaries of texts was found in Writing to Read (Graham and Hebert) to': ("Graham and Hebert's Writing to Read report (2010) found that writing summaries of texts improves reading comprehension.", {
+ 'A school wants to strengthen reading comprehension through writing tasks. Writing summaries of texts was found in Writing to Read (Graham and Hebert) to': ("Graham and Hebert's Writing to Read report (2010) found that writing summaries of texts improves reading comprehension.", {
   'Harm reading': 'Summary writing helped reading, not harmed it.',
   'Have no effect': 'The report found a positive effect.',
   'Only improve handwriting': 'The benefit was in reading comprehension, not handwriting.',
@@ -995,7 +995,7 @@ RAT = {
   'Vocabulary depends only on phonics': 'Phonics helps read words but does not teach their meanings.',
   'Knowledge and words are unrelated': 'Words and knowledge are closely linked.',
  }),
- 'Which writing task best integrates reading and writing in grade 5?': ("Writing an essay comparing two authors' accounts, with evidence, requires reading closely and writing about it, which integrates both.", {
+ 'A fifth-grade team wants a writing task that connects reading and writing. Which writing task best integrates reading and writing in grade 5?': ("Writing an essay comparing two authors' accounts, with evidence, requires reading closely and writing about it, which integrates both.", {
   'Writing a list of favorite foods': 'A food list involves no reading.',
   'Copying a passage': 'Copying involves no thinking about the text.',
   'Writing spelling words five times': 'Writing spelling words is practice, not integration.',
@@ -1005,22 +1005,22 @@ RAT = {
   'Phoneme deletion': 'Phoneme deletion is advanced.',
   'Blend segmentation': 'Segmenting blends into separate phonemes is advanced.',
  }),
- 'The writing process is best described as': ('The writing process is recursive: writers move back and forth among planning, drafting, revising and editing as needed.', {
+ 'A third grader asks why she has to go back and change a draft she already finished. The writing process is best described as': ('The writing process is recursive: writers move back and forth among planning, drafting, revising and editing as needed.', {
   'Only for older students': 'All ages use the process.',
   'Strictly linear': "Writers don't move in a strict line through the stages.",
   'Only drafting': 'Drafting is just one stage.',
  }),
- 'Transcription skills include': ('Transcription is turning ideas into written text: handwriting, typing and spelling.', {
+ 'A second-grade teacher notices that some students have good ideas but write very little. Transcription skills include': ('Transcription is turning ideas into written text: handwriting, typing and spelling.', {
   'Voice and word choice': 'Voice and word choice are craft or composition skills.',
   'Planning and revising': 'Planning and revising are composing processes.',
   'Reading comprehension': 'Reading comprehension is a reading skill.',
  }),
- "English learners' writing may show transfer from the home language, such as": ('English learners may carry word order or spelling patterns from their first language into English writing. Recognizing transfer guides instruction.', {
+ "A teacher reviews writing from several English learners in her class. English learners' writing may show transfer from the home language, such as": ('English learners may carry word order or spelling patterns from their first language into English writing. Recognizing transfer guides instruction.', {
   'Perfect English spelling': 'Perfect spelling shows no transfer.',
   'No errors': 'Transfer shows up as patterned errors.',
   'Only handwriting issues': 'Transfer involves language, not only handwriting.',
  }),
- 'Which is the strongest topic sentence for a paragraph about the benefits of school gardens?': ('A strong topic sentence states the topic and previews the main points: science, healthy eating and teamwork.', {
+ 'A third-grade class is writing paragraphs about school gardens. Which is the strongest topic sentence for a paragraph about the benefits of school gardens?': ('A strong topic sentence states the topic and previews the main points: science, healthy eating and teamwork.', {
   'Gardens.': 'One word is not a sentence.',
   'I like gardens a lot.': "A personal preference doesn't state the benefits.",
   'There are gardens.': '"There are gardens" is too vague to guide a paragraph.',
@@ -1055,7 +1055,7 @@ RAT = {
   'Frustration level, alone': 'Frustration-level text read alone builds errors, not fluency.',
   'Any level, chosen at random': "Random levels ignore the student's needs.",
  }),
- "When dividing 'rabbit' into syllables, the rule is": ('Divide between double consonants (VC/CV): rab-bit. The first syllable is closed, so the a is short.', {
+ "A second-grade teacher is teaching students how to divide words with double consonants. When dividing 'rabbit' into syllables, the rule is": ('Divide between double consonants (VC/CV): rab-bit. The first syllable is closed, so the a is short.', {
   'Divide before the last letter': 'Dividing before the last letter is not a rule.',
   'Divide after the first vowel: ra-bbit': '"Ra-bbit" puts both b\'s together; they should be split.',
   "Don't divide": '"Rabbit" has two vowel sounds, so it has two syllables.',
@@ -1065,7 +1065,7 @@ RAT = {
   'Coat': 'In "coat," c comes before o, so it is hard /k/.',
   'Cut': 'In "cut," c comes before u, so it is hard /k/.',
  }),
- "Using the V/CV pattern, 'robot' is divided as": ('In V/CV, divide before the single consonant: ro-bot. The first syllable is open, so the o is long.', {
+ "A second-grade teacher teaches syllable patterns with the word robot from a science story. Using the V/CV pattern, 'robot' is divided as": ('In V/CV, divide before the single consonant: ro-bot. The first syllable is open, so the o is long.', {
   'robo-t': '"Robo-t" puts one letter alone, which is not a syllable.',
   'rob-ot': '"Rob-ot" is VC/V, which would make the o short.',
   'r-obot': '"R-obot" puts one letter alone.',
@@ -1075,12 +1075,12 @@ RAT = {
   'Weekly vocabulary lists alone': 'Weekly lists teach too few words to explain thousands learned a year.',
   'Dictionary copying tasks': 'Copying dictionary entries teaches very few words.',
  }),
- 'Vocabulary knowledge most directly supports which component of the simple view of reading?': ('In the Simple View of Reading, vocabulary is part of language comprehension, the factor multiplied with decoding.', {
+ 'A third grader decodes well but understands little of what she reads. Vocabulary knowledge most directly supports which component of the simple view of reading?': ('In the Simple View of Reading, vocabulary is part of language comprehension, the factor multiplied with decoding.', {
   'Decoding': 'Decoding is the other factor; it is word recognition.',
   'Handwriting': 'Handwriting is not part of the Simple View.',
   'Phonemic awareness': 'Phonemic awareness supports decoding.',
  }),
- 'The ARMS mnemonic for revising stands for': ('ARMS is a revision checklist: Add, Remove, Move, Substitute. (CUPS is for editing.)', {
+ 'A fourth-grade teacher gives students a mnemonic to guide revision. The ARMS mnemonic for revising stands for': ('ARMS is a revision checklist: Add, Remove, Move, Substitute. (CUPS is for editing.)', {
   'Arrange, Review, Model, Share': 'These are not the ARMS steps.',
   'Ask, Read, Mark, Spell': 'These are not the ARMS steps.',
   'Answer, Repeat, Match, Say': 'These are not the ARMS steps.',
@@ -1095,7 +1095,7 @@ RAT = {
   'Move on to the next student': 'Moving on misses a chance to teach.',
   'Tell the student the answer is wrong without explanation': 'Saying "wrong" without guidance doesn\'t teach how to find evidence.',
  }),
- 'Sentence expansion asks students to': ('Sentence expansion adds who, what, when, where, why and how details to a short sentence, which builds syntax.', {
+ "A second grader writes very short sentences such as 'The dog ran.' The teacher plans sentence expansion. Sentence expansion asks students to": ('Sentence expansion adds who, what, when, where, why and how details to a short sentence, which builds syntax.', {
   'Underline nouns': 'Underlining nouns is grammar identification.',
   'Shorten sentences': 'Expansion makes sentences longer, not shorter.',
   'Copy sentences': 'Copying adds nothing.',
@@ -1105,7 +1105,7 @@ RAT = {
   'Lists every source the author used': 'A list of sources is a bibliography.',
   'Defines words in alphabetical order': 'Words defined alphabetically are in a glossary.',
  }),
- "'Praise, question, polish' is a": ('"Praise, question, polish" is a peer feedback structure: a compliment, a question and a suggestion.', {
+ "A third-grade teacher sets up peer conferences during writing workshop using three steps. The routine called 'praise, question, polish' is a": ('"Praise, question, polish" is a peer feedback structure: a compliment, a question and a suggestion.', {
   'Fluency routine': 'It is a feedback routine, not a fluency routine.',
   'Spelling strategy': 'It is not a spelling strategy.',
   'Phonics routine': 'It is not a phonics routine.',
@@ -1130,17 +1130,17 @@ RAT = {
   '-ge, as in "page"': '-ge follows long vowels or consonants, as in "page" and "large."',
   '-gi, as in "magi"': '-gi is not an ending spelling for /j/.',
  }),
- "Goal setting in writing (for example, 'include three reasons') helps because it": ('Product goals like "include three reasons" focus effort and help students check their own work. Writing Next lists goal setting as an effective practice.', {
+ 'A fourth-grade teacher asks students to set a goal before drafting, such as including three reasons. Goal setting in writing helps because it': ('Product goals like "include three reasons" focus effort and help students check their own work. Writing Next lists goal setting as an effective practice.', {
   'Replaces feedback': "Goals work with feedback; they don't replace it.",
   'Limits creativity': "Goals guide writing; they don't limit creativity.",
   'Is only for grades': 'The purpose is better writing, not grading.',
  }),
- "Which word illustrates the 'tch' spelling for /ch/ after a short vowel?": ('After a short vowel in a one-syllable word, /ch/ is usually spelled tch: catch, match.', {
+ "A second-grade teacher is teaching spelling patterns for the /ch/ sound. Which word illustrates the 'tch' spelling for /ch/ after a short vowel?": ('After a short vowel in a one-syllable word, /ch/ is usually spelled tch: catch, match.', {
   'Coach': '"Coach" has the vowel team oa, so it uses ch.',
   'Beach': '"Beach" has the vowel team ea, so it uses ch.',
   'Lunch': '"Lunch" has a consonant before /ch/, so it uses ch.',
  }),
- 'A multidimensional fluency rubric (Rasinski and Zutell) rates': ("Rasinski and Zutell's Multidimensional Fluency Scale rates four dimensions: expression and volume, phrasing, smoothness and pace.", {
+ 'A reading coach shows teachers how to rate oral reading beyond speed and accuracy. A multidimensional fluency rubric (Rasinski and Zutell) rates': ("Rasinski and Zutell's Multidimensional Fluency Scale rates four dimensions: expression and volume, phrasing, smoothness and pace.", {
   'Spelling, punctuation, grammar and handwriting': 'Spelling, punctuation, grammar and handwriting are writing traits.',
   'Vocabulary only': 'The scale rates prosody and pace, not vocabulary.',
   'Comprehension questions': 'It rates how reading sounds, not comprehension answers.',
@@ -1175,7 +1175,7 @@ RAT = {
   'Words never taught': 'Decodable texts use only words students have been taught.',
   'Guessable words': 'Guessable words defeat the purpose of decodable text.',
  }),
- "Which syllable in 'teacher' is a vowel team syllable?": ('"Teach" has the vowel team ea. The second syllable, "er," is r-controlled.', {
+ "A second-grade teacher is teaching syllable types with familiar school words. Which syllable in 'teacher' is a vowel team syllable?": ('"Teach" has the vowel team ea. The second syllable, "er," is r-controlled.', {
   'Both': 'Only "teach" is a vowel team syllable.',
   'Er': '"Er" is r-controlled, not a vowel team.',
   'Neither': '"Teach" is a vowel team syllable.',
@@ -1185,12 +1185,12 @@ RAT = {
   'Have you ever had a pet pig at home or on a farm?': 'A question about owning a pig is personal, not text-based.',
   'Would you like to visit a county fair?': 'Visiting a fair is a personal question.',
  }),
- 'Which high-frequency word is fully decodable with short vowels?': ('"Did" is a regular CVC word with short i, so it is fully decodable.', {
+ 'A first-grade teacher is choosing high-frequency words that students can sound out. Which high-frequency word is fully decodable with short vowels?': ('"Did" is a regular CVC word with short i, so it is fully decodable.', {
   'Said': '"Said" has an irregular vowel spelling, ai for /ĕ/.',
   'Was': '"Was" has an irregular vowel sound.',
   'Of': '"Of" has an irregular vowel, and f says /v/.',
  }),
- 'Which skill is usually taught after VCe (silent e) words?': ('A common phonics sequence is short vowels, blends and digraphs, VCe, then vowel teams, r-controlled vowels and multisyllable words.', {
+ 'A first-grade teacher follows a phonics scope and sequence. Students have just mastered silent e words. Which skill is usually taught next?': ('A common phonics sequence is short vowels, blends and digraphs, VCe, then vowel teams, r-controlled vowels and multisyllable words.', {
   'Single consonants': 'Single consonants come before VCe.',
   'Short vowels': 'Short vowels come before VCe.',
   'Letter names': 'Letter names come before any phonics patterns.',
@@ -1200,7 +1200,7 @@ RAT = {
   'Reads quickly with no pausing at all': 'Reading without pausing gives no attention to print.',
   'Covers the words so children look at pictures': 'Covering words is the opposite of print referencing.',
  }),
- "A student reads 'chat' correctly but reads 'cheat' as 'chat.' The need is": ('He reads "ch" and short a correctly but ignores the vowel team ea, so "ea" is the need.', {
+ 'A first grader reads chat correctly but reads cheat as chat. This student needs instruction in': ('He reads "ch" and short a correctly but ignores the vowel team ea, so "ea" is the need.', {
   'The digraph ch': 'He reads the digraph ch correctly.',
   'Short a': 'Short a is correct in "chat."',
   'Blends': 'Neither word has a blend.',
@@ -1210,7 +1210,7 @@ RAT = {
   'Helped only older students': 'The effects were strongest for younger students.',
   'Harmed later comprehension': 'Phonics did not harm comprehension; it supported reading.',
  }),
- "Spelling errors such as 'mi' for 'my' and 'shuz' for 'shoes' in a first grader's writing show": ('"Mi" for "my" and "shuz" for "shoes" match each sound with a logical letter, showing phonetic spelling based on letter-sound knowledge.', {
+ "A first grader writes 'mi' for 'my' and 'shuz' for 'shoes' in a journal entry. These spelling errors show": ('"Mi" for "my" and "shuz" for "shoes" match each sound with a logical letter, showing phonetic spelling based on letter-sound knowledge.', {
   'Dyslexia for certain': 'A single writing sample cannot show dyslexia.',
   'Random letters': "The letters match the sounds, so they aren't random.",
   'Copying': 'Copied words would be spelled correctly.',
@@ -1220,7 +1220,7 @@ RAT = {
   'Faster reading rate': 'Reading speed is not the issue.',
   'Spelling practice': 'Spelling is not the issue.',
  }),
- 'Opinion writing in grades K-5 should include': ('K-5 opinion writing should state an opinion, give reasons supported by facts and details, use linking words and end with a conclusion.', {
+ 'A third-grade team is planning an opinion writing unit. Opinion writing in grades K-5 should include': ('K-5 opinion writing should state an opinion, give reasons supported by facts and details, use linking words and end with a conclusion.', {
   'Only a story': 'A story is narrative writing.',
   'Only facts': "Facts alone don't state an opinion.",
   'Dialogue': 'Dialogue belongs to narrative writing.',
@@ -1235,17 +1235,17 @@ RAT = {
   'Phoneme blending': 'Blending is a sound skill without print.',
   'Rhyme detection': 'Rhyme detection is a sound skill.',
  }),
- 'Which statement is an opinion?': ('An opinion expresses a judgment that can\'t be proven. "Best" makes "Summer is the best season" an opinion.', {
+ 'A second-grade teacher is teaching students to tell facts from opinions. Which statement is an opinion?': ('An opinion expresses a judgment that can\'t be proven. "Best" makes "Summer is the best season" an opinion.', {
   'Some days are longer in summer.': 'Longer summer days can be measured, so it is a fact.',
   'Summer begins in June in the Northern Hemisphere.': 'The start date of summer can be checked.',
   'Many schools close in summer.': 'School closings can be checked.',
  }),
- 'Collaborative writing (students planning or drafting together) was found to': ('Writing Next (Graham and Perin, 2007) found that collaborative writing improves writing quality.', {
+ 'A fourth-grade teacher has students plan and draft some pieces in pairs. Collaborative writing was found to': ('Writing Next (Graham and Perin, 2007) found that collaborative writing improves writing quality.', {
   'Only help spelling': 'The benefits went beyond spelling.',
   'Have no effect': 'The report found a positive effect.',
   'Harm writing': 'Collaborative writing helped writing quality.',
  }),
- 'Personification gives': ('Personification gives human qualities to nonhuman things: "The sun smiled down."', {
+ 'A third-grade class reads a poem in which the wind whispers and the trees dance. Personification gives': ('Personification gives human qualities to nonhuman things: "The sun smiled down."', {
   'Exaggeration for effect': 'Exaggeration for effect is hyperbole.',
   'Comparisons using like or as': 'Comparisons using like or as are similes.',
   'Repetition of initial sounds': 'Repeated beginning sounds are alliteration.',
@@ -1295,7 +1295,7 @@ RAT = {
   'Teach a moral with animal characters': 'A short story teaching a moral with animals is a fable.',
   'Report facts about a science topic': 'A report of science facts is informational text.',
  }),
- 'Teachers should respond to invented spelling in kindergarten and first grade by': ('Value the sound analysis in invented spelling while explicitly teaching conventional spelling patterns over time.', {
+ 'A kindergarten teacher sees children writing kat for cat and bot for boat in their journals. Teachers should respond to invented spelling in kindergarten and first grade by': ('Value the sound analysis in invented spelling while explicitly teaching conventional spelling patterns over time.', {
   'Ignoring spelling': 'Ignoring spelling leaves patterns untaught.',
   'Marking every error in red': 'Marking every error in red discourages young writers.',
   'Banning invented spelling': 'Banning invented spelling stops valuable sound practice.',
@@ -1305,7 +1305,7 @@ RAT = {
   'Using only personal experience': 'Using only personal experience is "On My Own."',
   'Searching several parts of the text': 'Searching several parts of the text is "Think and Search."',
  }),
- 'A science notebook entry that explains an observation and a conclusion is an example of': ('Explaining an observation and a conclusion is informative or explanatory writing in a content area.', {
+ 'Fourth graders write an entry in their science notebooks explaining what they observed and concluded. This entry is an example of': ('Explaining an observation and a conclusion is informative or explanatory writing in a content area.', {
   'Opinion only': "The entry explains; it doesn't argue an opinion.",
   'Narrative fiction': 'It reports a real observation, not fiction.',
   'Poetry': 'It is prose, not poetry.',
@@ -1320,7 +1320,7 @@ RAT = {
   'A flow chart of the water cycle': 'The water cycle is off topic.',
   'A story map': 'A story map is for narratives.',
  }),
- "A teacher asks, 'What word do you get when you put /m/ and /ap/ together?' This is": ('Joining an onset (/m/) and a rime (/ap/) to make "map" is onset-rime blending.', {
+ 'During a phonological awareness game, a teacher asks students what word they get from /m/ and /ap/. This task is': ('Joining an onset (/m/) and a rime (/ap/) to make "map" is onset-rime blending.', {
   'Rhyme production': 'No rhyming word is produced.',
   'Phoneme segmentation': 'Segmentation breaks a word apart; here parts are put together.',
   'Syllable deletion': 'Nothing is deleted.',
@@ -1345,7 +1345,7 @@ RAT = {
   'Test spelling accuracy': 'Listening tests do not measure spelling.',
   'Replace reading tests': "The listening test adds information; it doesn't replace reading tests.",
  }),
- 'Plot conflict in which a character struggles against nature is called': ('A conflict where a character struggles against nature, such as surviving a storm, is character versus nature.', {
+ 'A fourth-grade class reads a story about a family caught in a blizzard. Plot conflict in which a character struggles against nature is called': ('A conflict where a character struggles against nature, such as surviving a storm, is character versus nature.', {
   'Character versus self': 'Character versus self is an inner struggle.',
   'Character versus society': 'Character versus society is a struggle against a group or its rules.',
   'Character versus character': 'Character versus character is a struggle against another person.',
@@ -1355,17 +1355,17 @@ RAT = {
   'pre-, post-, anti- and semi-': 'Pre-, post-, anti- and semi- are useful but less common.',
   'tele-, micro-, photo- and bio-': 'Tele-, micro-, photo- and bio- are Greek combining forms, taught later.',
  }),
- 'Words correct per minute (WCPM) is calculated as': ('WCPM is the number of words read in one minute minus the errors.', {
+ 'A second-grade teacher is training an aide to score oral reading fluency checks. Words correct per minute (WCPM) is calculated as': ('WCPM is the number of words read in one minute minus the errors.', {
   'Errors per minute': 'Counting only errors does not measure fluency.',
   'Total words read divided by errors': 'Errors are subtracted, not divided.',
   'Words read in two minutes': 'WCPM is measured per one minute.',
  }),
- 'How many syllable types are commonly taught in English?': ('Six syllable types are commonly taught: closed, open, VCe (silent e), vowel team, r-controlled and consonant-le.', {
+ 'A second-grade teacher is planning a year of syllable instruction. How many syllable types are commonly taught in English?': ('Six syllable types are commonly taught: closed, open, VCe (silent e), vowel team, r-controlled and consonant-le.', {
   'Ten': 'Ten is more than the standard set.',
   'Three': 'Three leaves out several types.',
   'Four': 'Four leaves out two types.',
  }),
- 'Which linking words best connect an opinion with a reason?': ('"Because" and "since" link an opinion to a reason: "We should recycle because it saves resources."', {
+ "A third grader's opinion essay lists reasons without connecting them. The teacher plans a lesson on linking words. Which linking words best connect an opinion with a reason?": ('"Because" and "since" link an opinion to a reason: "We should recycle because it saves resources."', {
   'Once upon a time': '"Once upon a time" opens a story.',
   'Meanwhile': '"Meanwhile" shows time in a narrative.',
   'In conclusion only': '"In conclusion" ends a piece; it doesn\'t link a reason.',
@@ -1375,7 +1375,7 @@ RAT = {
   'Dyslexia only': 'Dyslexia mainly affects decoding; her listening is weak too.',
   'A comprehension-only difficulty': 'A comprehension-only difficulty has good decoding.',
  }),
- "The prefix 'mis-' in 'misunderstand' means": ('The prefix mis- means wrongly or badly: misunderstand, misspell, misbehave.', {
+ "A fourth-grade teacher teaches prefixes using words from a story about a mix-up at school. The prefix 'mis-' in 'misunderstand' means": ('The prefix mis- means wrongly or badly: misunderstand, misspell, misbehave.', {
   'Not able': '"Not able" is not the meaning of mis-.',
   'Again': '"Again" is re-.',
   'Before': '"Before" is pre-.',
@@ -1435,7 +1435,7 @@ RAT = {
   'Read only texts at their level': 'Reading only at their level keeps students from grade-level text.',
   'Skip complex texts until fluent': 'Skipping complex text limits access to grade-level content.',
  }),
- "How many phonemes are in the word 'ship'?": ('"Ship" has three phonemes: /sh/ /i/ /p/. The digraph sh spells one sound.', {
+ "A kindergarten teacher uses sound boxes with simple words. How many phonemes are in the word 'ship'?": ('"Ship" has three phonemes: /sh/ /i/ /p/. The digraph sh spells one sound.', {
   'Two': 'There are three sounds; /sh/ is one of them.',
   'Four': 'Counting letters gives four, but sh is one sound.',
   'Five': 'There are only three sounds.',
@@ -1445,7 +1445,7 @@ RAT = {
   'The phonological code of words': 'Phonological code is about sounds, not this model.',
   "The author's outline of the text": "The author's outline is not a level of the model.",
  }),
- 'Explicit handwriting instruction in grade 1 should include': ('Grade 1 handwriting instruction should model letter formation with consistent strokes and give brief daily practice to build automaticity.', {
+ 'A first-grade teacher notices that many students form letters in odd ways. Explicit handwriting instruction in grade 1 should include': ('Grade 1 handwriting instruction should model letter formation with consistent strokes and give brief daily practice to build automaticity.', {
   'Only copying pages': 'Copying pages without modeling is not explicit instruction.',
   'No instruction': 'Handwriting needs to be taught.',
   'Cursive only': 'Manuscript print comes before cursive.',
@@ -1455,12 +1455,12 @@ RAT = {
   'Names are always short and easy to spell': 'Names vary in length and difficulty.',
   'Names replace phonics instruction': "Name writing supports phonics; it doesn't replace it.",
  }),
- 'When modeling blending, teachers often begin with words that start with continuous sounds because': ('Continuous sounds like /m/ and /s/ can be held and connected smoothly to the next sound, which makes blending easier to model.', {
+ 'A kindergarten teacher plans her first blending lessons. When modeling blending, teachers often begin with words that start with continuous sounds because': ('Continuous sounds like /m/ and /s/ can be held and connected smoothly to the next sound, which makes blending easier to model.', {
   'They are more common in English': 'Frequency is not the reason.',
   'Students know them from songs': 'Songs are not the reason.',
   'They are silent': 'Continuous sounds are not silent.',
  }),
- 'Writing across the curriculum (in science, math and social studies) helps students': ('Writing in science, math and social studies helps students learn the content and practice the kinds of writing each subject uses.', {
+ 'A school asks teachers to add writing to science, math and social studies lessons. Writing across the curriculum helps students': ('Writing in science, math and social studies helps students learn the content and practice the kinds of writing each subject uses.', {
   'Avoid reading': 'Content writing usually involves reading.',
   'Only practice handwriting': 'It builds far more than handwriting.',
   'Only spell': 'It builds far more than spelling.',
@@ -1475,7 +1475,7 @@ RAT = {
   'A timeline of events': 'A timeline shows events in order.',
   'A word list to copy': 'Copying a list does not compare features.',
  }),
- "A student reads 'hat' for 'hate' and 'kit' for 'kite.' The most useful lesson is on": ('Reading "hat" for "hate" and "kit" for "kite" ignores the final e, so the lesson is the VCe (silent e) pattern.', {
+ 'A first grader reads hat for hate and kit for kite during a running record. The most useful lesson for this student is on': ('Reading "hat" for "hate" and "kit" for "kite" ignores the final e, so the lesson is the VCe (silent e) pattern.', {
   'Diphthongs': 'These words have no diphthongs.',
   'Consonant blends': 'These words have no blends.',
   'Inflectional endings': 'These words have no inflected endings.',
@@ -1505,7 +1505,7 @@ RAT = {
   'Long vowels': 'These words have short vowels, not long ones.',
   'Final digraphs': 'These words have no final digraphs.',
  }),
- 'Which is the smallest unit of meaning?': ('A morpheme is the smallest unit of meaning, such as un-, -ed or "cat."', {
+ 'A third-grade teacher introduces word parts during a vocabulary lesson. Which is the smallest unit of meaning?': ('A morpheme is the smallest unit of meaning, such as un-, -ed or "cat."', {
   'Phoneme': 'A phoneme is the smallest unit of sound.',
   'Syllable': 'A syllable is a unit of pronunciation.',
   'Grapheme': 'A grapheme is the letter or letters that spell a sound.',
@@ -1515,12 +1515,12 @@ RAT = {
   'A spelling inventory of story words': 'A spelling inventory measures spelling.',
   'A list of sight words read aloud': 'A sight word list measures word reading.',
  }),
- 'A student reads 250 words with 15 errors. The accuracy rate is': ('Accuracy = (words read − errors) ÷ words read = 235 ÷ 250 = 94%.', {
+ 'During a running record, a third grader reads a 250-word passage with 15 errors. The accuracy rate is': ('Accuracy = (words read − errors) ÷ words read = 235 ÷ 250 = 94%.', {
   '85%': '85% is too low; 235 ÷ 250 is 94%.',
   '90%': '90% is too low; 235 ÷ 250 is 94%.',
   '98%': '98% is too high; 235 ÷ 250 is 94%.',
  }),
- 'Informative/explanatory writing should include': ('Informative writing introduces a clear topic, groups facts and details, and ends with a conclusion.', {
+ 'A third-grade class is writing informative pieces about animals. Informative/explanatory writing should include': ('Informative writing introduces a clear topic, groups facts and details, and ends with a conclusion.', {
   'A personal opinion': 'Opinions belong in opinion writing.',
   'Dialogue': 'Dialogue belongs in narrative writing.',
   'A moral': 'A moral belongs in fables.',
@@ -1545,7 +1545,7 @@ RAT = {
   'Reading as fast as possible': 'Racing ignores expression.',
   'Pausing after every single word': 'Pausing after every word is choppy.',
  }),
- 'Dialogue in a narrative should be punctuated with': ('Spoken words in a narrative are set off with quotation marks.', {
+ "A third grader's story includes characters talking, but the dialogue isn't marked. Dialogue in a narrative should be punctuated with": ('Spoken words in a narrative are set off with quotation marks.', {
   'Parentheses': 'Parentheses add side information, not speech.',
   'Underlining': 'Underlining is not used for dialogue.',
   'Colons': 'Colons introduce lists, not dialogue in stories.',
@@ -1565,7 +1565,7 @@ RAT = {
   'Using only what the reader knows': 'Using only the reader\'s own knowledge is "On My Own."',
   'Guessing with no evidence at all': 'QAR answers are always based on evidence.',
  }),
- 'The POW mnemonic stands for': ("POW (Harris and Graham's SRSD) stands for Pick my idea, Organize my notes, Write and say more.", {
+ 'A second-grade teacher teaches a planning strategy before students write. The POW mnemonic stands for': ("POW (Harris and Graham's SRSD) stands for Pick my idea, Organize my notes, Write and say more.", {
   'Plan, Outline, Write': 'These are not the POW steps.',
   'Punctuate, Organize, Write': 'These are not the POW steps.',
   'Proofread, Observe, Write': 'These are not the POW steps.',
@@ -1580,7 +1580,7 @@ RAT = {
   'Test, then send home a worksheet': 'Testing first and sending work home skips teaching.',
   'Free choice of games only': 'Free choice of games has no explicit teaching.',
  }),
- 'Which is an example of phoneme reversal?': ('Saying "tip" backward reverses its sounds /t/ /i/ /p/ to /p/ /i/ /t/, making "pit." This is phoneme reversal, an advanced skill.', {
+ 'A teacher is choosing an advanced phonological awareness task for a strong reader. Which is an example of phoneme reversal?': ('Saying "tip" backward reverses its sounds /t/ /i/ /p/ to /p/ /i/ /t/, making "pit." This is phoneme reversal, an advanced skill.', {
   "Say 'tip' without /t/.": 'Removing /t/ is phoneme deletion.',
   "Clap 'tiptoe.'": 'Clapping "tiptoe" is syllable work.',
   "Name a word that rhymes with 'tip.'": 'Naming a rhyme is rhyme production.',
@@ -1595,12 +1595,12 @@ RAT = {
   'How many words a student knows': 'How many words a student knows is breadth.',
   'How a word is spelled': 'Spelling is orthographic knowledge.',
  }),
- 'A passage that uses emotional language to convince readers to adopt a pet has the purpose to': ('Emotional language aimed at convincing readers to adopt a pet shows the purpose is to persuade.', {
+ "A fourth-grade class reads a passage that uses emotional language to urge readers to adopt a shelter pet. The author's purpose is to": ('Emotional language aimed at convincing readers to adopt a pet shows the purpose is to persuade.', {
   'Inform only': 'Emotional language aims to convince, not just inform.',
   'Entertain only': 'The passage aims to change behavior, not only entertain.',
   'Describe a process': 'It does not explain the steps of a process.',
  }),
- 'Oral rehearsal before writing helps students because': ('Saying ideas aloud before writing organizes thinking and language, so students can focus on transcription when they write. It especially helps young writers and English learners.', {
+ 'A second-grade teacher has students tell their stories to a partner before writing. Oral rehearsal before writing helps students because': ('Saying ideas aloud before writing organizes thinking and language, so students can focus on transcription when they write. It especially helps young writers and English learners.', {
   'It replaces writing': "Oral rehearsal leads into writing; it doesn't replace it.",
   "It's only for older students": 'It helps writers of all ages.',
   'It slows writing': 'It usually makes writing go more smoothly.',
@@ -1630,17 +1630,17 @@ RAT = {
   'Reads by full decoding of all letters': 'Decoding all letters is the full alphabetic phase.',
   'Reads chunks like "-ing" as units': 'Reading chunks like -ing as units is the consolidated phase.',
  }),
- "A student's story has a clear sequence but says only 'it was fun' and 'it was good.' The need is": ('"It was fun" tells instead of shows. The student needs specific details and precise words.', {
+ "A third grader's story has a clear sequence of events, but every event is described only as fun or good. This writer most needs": ('"It was fun" tells instead of shows. The student needs specific details and precise words.', {
   'Handwriting': 'Handwriting is not the issue.',
   'Organization': 'The sequence is already clear.',
   'Punctuation': 'Punctuation is not the issue.',
  }),
- 'An analytic rubric differs from a holistic rubric because it': ('An analytic rubric scores separate traits such as ideas, organization and conventions, so it is more diagnostic.', {
+ 'A grade-level team is choosing between two kinds of rubric for scoring essays. An analytic rubric differs from a holistic rubric because it': ('An analytic rubric scores separate traits such as ideas, organization and conventions, so it is more diagnostic.', {
   'Gives one overall score': 'A single overall score is a holistic rubric.',
   'Has no criteria': 'Both kinds of rubric have criteria.',
   'Is only for spelling': 'Analytic rubrics cover many traits, not just spelling.',
  }),
- 'Which is a quantitative measure of text complexity?': ('Quantitative measures like Lexile use countable features such as word frequency and sentence length.', {
+ 'A teacher is choosing texts for a fourth-grade unit and checks how complex they are. Which is a quantitative measure of text complexity?': ('Quantitative measures like Lexile use countable features such as word frequency and sentence length.', {
   'Student motivation': 'Motivation is a reader and task factor.',
   'Knowledge demands': 'Knowledge demands are a qualitative measure.',
   'Levels of meaning': 'Levels of meaning are a qualitative measure.',
@@ -1660,7 +1660,7 @@ RAT = {
   'Always its very first sentence': "The first sentence isn't always the main idea.",
   'A single word naming the topic': 'A single word names the topic, not the main idea.',
  }),
- "The suffix '-less' in 'fearless' means": ('The suffix -less means without: fearless means without fear.', {
+ "A third-grade teacher teaches suffixes using words from a story about a brave knight. The suffix '-less' in 'fearless' means": ('The suffix -less means without: fearless means without fear.', {
   'Full of': '"Full of" is -ful.',
   'One who': '"One who" is -er or -or.',
   'More': '"More" is the comparative -er.',
@@ -1670,7 +1670,7 @@ RAT = {
   'Teaching new vowel patterns now': 'The need is speed with known patterns, not new patterns.',
   'Guessing from context clues': 'Guessing from context does not build automatic word recognition.',
  }),
- 'Which letters are commonly confused because of their reversed shapes?': ('b, d, p and q are the same shape turned different ways, so children often confuse them. Explicit formation instruction helps.', {
+ 'A first-grade teacher notices that several students reverse letters in their writing. Which letters are commonly confused because of their reversed shapes?': ('b, d, p and q are the same shape turned different ways, so children often confuse them. Explicit formation instruction helps.', {
   'm and s': 'm and s look very different.',
   't and o': 't and o look very different.',
   'a and k': 'a and k look very different.',
@@ -1690,7 +1690,7 @@ RAT = {
   'A vowel followed by an r': 'A vowel followed by r is r-controlled.',
   'Two vowels side by side': 'Two vowels together form a vowel team.',
  }),
- 'Which transition word best shows sequence in a narrative?': ('"Afterward" signals time order, which fits a sequence in a narrative.', {
+ "A second grader's personal narrative jumps between events with no time words. Which transition word best shows sequence in a narrative?": ('"Afterward" signals time order, which fits a sequence in a narrative.', {
   'For example': '"For example" introduces an example.',
   'However': '"However" shows contrast.',
   'Therefore': '"Therefore" shows a result.',
@@ -1705,7 +1705,7 @@ RAT = {
   'A comparison using like or as': 'A comparison using like or as is a simile.',
   'Repeated first sounds in words': 'Repeated first sounds is alliteration.',
  }),
- 'Expected spring WCPM for grade 4 (50th percentile in the 2017 norms) is about': ("Hasbrouck and Tindal's 2017 norms put the grade 4 spring 50th percentile at about 133 WCPM.", {
+ "A teacher compares her fourth graders' spring fluency scores with national norms. Expected spring WCPM for grade 4 (50th percentile in the 2017 norms) is about": ("Hasbrouck and Tindal's 2017 norms put the grade 4 spring 50th percentile at about 133 WCPM.", {
   '90': '90 is far below the grade 4 spring median.',
   '60': '60 is about the grade 1 spring median.',
   '200': '200 is far above any elementary median.',
@@ -1730,17 +1730,17 @@ RAT = {
   "Lists the book's chapters": 'Chapters are listed in the table of contents.',
   'Shows topic page numbers': 'Topic page numbers are in an index.',
  }),
- "A student fixes 'there' to 'their.' This is": ('Correcting "there" to "their" fixes word usage, which is editing.', {
+ 'While rereading his draft before publishing, a third grader changes there to their. This step is': ('Correcting "there" to "their" fixes word usage, which is editing.', {
   'Publishing': 'Publishing shares the final piece.',
   'Revising': 'Revising changes content and ideas.',
   'Prewriting': 'Prewriting is planning.',
  }),
- 'Which sentence uses a comma correctly in a series?': ('Commas separate items in a series: apples, pears, and grapes.', {
+ "A third-grade teacher is teaching commas through students' own writing. Which sentence uses a comma correctly in a series?": ('Commas separate items in a series: apples, pears, and grapes.', {
   'We bought apples pears and, grapes.': 'The commas are in the wrong places.',
   'We bought apples pears, and grapes.': 'A comma is missing after "apples."',
   'We bought, apples pears and grapes.': 'No comma belongs after "bought."',
  }),
- 'Which spelling usually represents /k/ at the end of a one-syllable word right after a short vowel?': ('After a short vowel at the end of a one-syllable word, /k/ is usually spelled -ck: back, sick, duck.', {
+ 'A first-grade teacher is teaching spelling patterns for the /k/ sound. Which spelling usually represents /k/ at the end of a one-syllable word right after a short vowel?': ('After a short vowel at the end of a one-syllable word, /k/ is usually spelled -ck: back, sick, duck.', {
   'ke': '-ke follows a long vowel, as in "bake."',
   'k': 'k alone usually follows a consonant or vowel team, as in "milk" or "book."',
   'c': 'c alone rarely ends a one-syllable word.',
@@ -1755,7 +1755,7 @@ RAT = {
   'Strategy drills on simple texts all year long': 'All-year strategy drills crowd out content.',
   'Cutting science time for test-prep reading': 'Cutting science lowers the knowledge students need.',
  }),
- 'Which word contains a prefix, a root and a suffix?': ('"Unhelpful" has a prefix (un-), a root (help) and a suffix (-ful).', {
+ 'A third-grade teacher is teaching students to break words into meaningful parts. Which word contains a prefix, a root and a suffix?': ('"Unhelpful" has a prefix (un-), a root (help) and a suffix (-ful).', {
   'Help': '"Help" is only a root.',
   'Helping': '"Helping" has a suffix but no prefix.',
   'Helper': '"Helper" has a suffix but no prefix.',
