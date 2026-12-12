@@ -20,7 +20,7 @@ RAT = {
   'Free meals at private schools only': 'CEP serves eligible schools in the national school meal programs, not only private schools.',
   'Higher meal prices to cover costs': "CEP makes meals free for all students; it doesn't raise prices.",
  }),
- 'When resources are limited, strategic leaders allocate them by': ('When money is short, strategic leaders fund what the improvement plan says matters most. Budgets show priorities in action.', {
+ 'A school has three times as many requests for funding as it has money. When resources are limited, strategic leaders allocate them by': ('When money is short, strategic leaders fund what the improvement plan says matters most. Budgets show priorities in action.', {
   "Funding last year's budget lines": 'Rollover ignores current priorities.',
   'Splitting funds equally among departments': 'Equal splits ignore priorities.',
   'Responding to the loudest request': 'Volume is not need.',
@@ -50,7 +50,7 @@ RAT = {
   'Stays in the office to handle urgent tasks': 'That gives up instructional time.',
   'Personally answers every parent call': 'That consumes leadership time.',
  }),
- 'A school improvement plan should begin with': ('A school improvement plan starts with a needs assessment that draws on several kinds of data. The needs it finds then drive the goals, strategies and resources.', {
+ 'A principal new to a school must write an improvement plan by October. A school improvement plan should begin with': ('A school improvement plan starts with a needs assessment that draws on several kinds of data. The needs it finds then drive the goals, strategies and resources.', {
   'Purchasing a new program': 'Buying a solution before defining the problem is backward.',
   'Rewriting the mission': 'The plan starts with understanding current needs.',
   'Changing the bell schedule': 'A schedule change is a solution, not a starting point.',
@@ -65,7 +65,7 @@ RAT = {
   'Replacing state education law': 'Contracts operate within law.',
   'Setting salaries but nothing else': 'They cover much more than pay.',
  }),
- "Program evaluation that asks 'Was it implemented as designed?' measures": ("Asking whether a program was carried out as designed measures fidelity of implementation. Without fidelity data, you can't tell whether weak results mean the program failed or wasn't really used.", {
+ "An evaluator asks whether teachers actually delivered a new math program the way it was designed. Program evaluation that asks 'Was it implemented as designed?' measures": ("Asking whether a program was carried out as designed measures fidelity of implementation. Without fidelity data, you can't tell whether weak results mean the program failed or wasn't really used.", {
   'Satisfaction': 'Satisfaction asks whether people liked it.',
   'Outcomes': 'Outcomes ask whether it worked.',
   'Cost': 'Cost asks what it took.',
@@ -110,7 +110,7 @@ RAT = {
   'Better mood, with no link to school results': 'Belonging is tied to engagement and learning results too.',
   'Friendships only, not attendance or grades': 'Research links belonging to attendance and achievement as well.',
  }),
- 'Sustaining a reform after the principal leaves depends most on': ('Reforms outlast a principal when teachers share ownership and the work is built into school structures. Hargreaves and Fink call this sustainable leadership.', {
+ 'A principal has led a successful reading reform for five years and plans to retire. Sustaining a reform after the principal leaves depends most on': ('Reforms outlast a principal when teachers share ownership and the work is built into school structures. Hargreaves and Fink call this sustainable leadership.', {
   "The principal's charisma": 'Charisma leaves with the principal.',
   'A single grant': 'Grants end.',
   'Outside consultants': 'Consultants leave too.',
@@ -130,7 +130,7 @@ RAT = {
   'Is less useful than an email update': 'A personal call builds more trust.',
   'Can seem unprofessional to some families': 'Positive calls are welcomed.',
  }),
- 'Stakeholder input during strategic planning is most useful when': ('Input is most useful when it comes from diverse groups and visibly shapes decisions. Token consultation, asking after decisions are made, erodes trust.', {
+ 'A district holds planning forums, but families say their comments never change anything. Stakeholder input during strategic planning is most useful when': ('Input is most useful when it comes from diverse groups and visibly shapes decisions. Token consultation, asking after decisions are made, erodes trust.', {
   'Only staff are asked': 'Diverse groups give a fuller picture.',
   'It is collected after decisions are made': 'Input must shape decisions.',
   'It comes from a single meeting': 'One meeting reaches few voices.',
@@ -140,12 +140,12 @@ RAT = {
   'A response only if the family files a lawsuit': 'Schools must act when they know of the harassment, lawsuit or not.',
   'State anti-bullying law, but never federal law': 'Federal civil rights laws can apply as well.',
  }),
- "In Kotter's model, short-term wins matter because they": ('Short-term wins show the change is working, which builds credibility and momentum. Kotter also warns that declaring victory too soon is a common error.', {
+ "A principal leading a two-year change celebrates the first-quarter rise in reading scores with staff. In Kotter's model, short-term wins matter because they": ('Short-term wins show the change is working, which builds credibility and momentum. Kotter also warns that declaring victory too soon is a common error.', {
   'End the change process': 'Kotter warns against declaring victory too soon.',
   'Replace the vision': 'Wins support the vision; they do not replace it.',
   'Prove the change is complete': 'Early wins are not completion.',
  }),
- 'A formative evaluation of a new program is conducted': ('Formative evaluation happens during implementation so the program can be improved along the way. Summative evaluation judges results at the end.', {
+ 'A school launches a new tutoring program in the fall and wants to improve it as it goes. A formative evaluation of a new program is conducted': ('Formative evaluation happens during implementation so the program can be improved along the way. Summative evaluation judges results at the end.', {
   'Only at the end': 'Evaluation done only at the end is summative, not formative.',
   'Only by the state': "Schools and districts run their own formative evaluations; it isn't only a state role.",
   'Before planning starts': 'Studying needs before planning begins is a needs assessment, not a formative evaluation.',
@@ -160,12 +160,12 @@ RAT = {
   'Police presence, cameras, locked doors and visitor badges': 'These are protection measures only, one part of a full plan.',
   'Staff training, parent letters and regular safety drills': 'These are activities, not the five areas a plan must cover.',
  }),
- 'Transformational leadership, as described by Leithwood, emphasizes': ('Leithwood describes transformational leadership as setting direction, developing people and redesigning the organization. Transactional leadership, by contrast, relies on exchanges of rewards and penalties.', {
+ 'A principal focuses on building a shared vision, developing teachers and restructuring teams. Transformational leadership, as described by Leithwood, emphasizes': ('Leithwood describes transformational leadership as setting direction, developing people and redesigning the organization. Transactional leadership, by contrast, relies on exchanges of rewards and penalties.', {
   'Close supervision of each task': 'That is closer to managerial control.',
   'Rewards and punishments only': 'That is transactional leadership.',
   'Avoiding change': 'Transformational leadership drives change.',
  }),
- 'A logic model for a school initiative links': ("A logic model links resources and activities to outputs and to short- and long-term outcomes. It makes the initiative's theory of action visible so it can be checked.", {
+ 'A team designing a new mentoring initiative wants to show how its work will lead to results. A logic model for a school initiative links': ("A logic model links resources and activities to outputs and to short- and long-term outcomes. It makes the initiative's theory of action visible so it can be checked.", {
   'Students to bus routes': 'Matching students to bus routes is a transportation task, not a logic model.',
   'Teachers to classrooms': 'Assigning teachers to classrooms is staffing, not a logic model.',
   'Budget lines to vendors': 'Matching budget lines to vendors is purchasing, not a logic model.',
@@ -230,7 +230,7 @@ RAT = {
   'It is less reliable than written translation': "The key problems are accuracy and the child's role.",
   'It is illegal in every circumstance': 'It is discouraged, not banned in all cases.',
  }),
- 'A vision statement differs from a mission statement in that a vision': ("A mission states the school's purpose now; a vision describes the future the school is working to create.", {
+ 'A planning team is drafting both a mission statement and a vision statement and keeps mixing them up. A vision statement differs from a mission statement in that a vision': ("A mission states the school's purpose now; a vision describes the future the school is working to create.", {
   'States the budget': 'A budget is not a vision.',
   'Lists daily procedures': 'Procedures are operational, not a vision.',
   "Summarizes last year's results": 'A vision looks forward, not back.',
@@ -250,12 +250,12 @@ RAT = {
   'Deciding each case by instinct to stay flexible': 'Inconsistency is unfair.',
   'Giving trusted staff more leeway': 'Favoritism is unfair.',
  }),
- 'An environmental scan in strategic planning examines': ("An environmental scan looks outside the school at trends such as demographics, policy and the economy. It supplies the 'opportunities and threats' in a SWOT analysis.", {
+ 'During strategic planning, a principal asks the team to look beyond the school building at what is changing in the area. An environmental scan in strategic planning examines': ("An environmental scan looks outside the school at trends such as demographics, policy and the economy. It supplies the 'opportunities and threats' in a SWOT analysis.", {
   'Only test scores': 'Test scores are internal data; an environmental scan looks at outside trends.',
   "The school's carpet": 'Facility details are internal; an environmental scan looks at outside trends.',
   'Teacher attendance only': 'Teacher attendance is internal data, not part of an environmental scan.',
  }),
- "A leader who builds 'relational trust' is relying on": ('Bryk and Schneider (2002) defined relational trust through four qualities among adults: respect, personal regard, competence and integrity. Schools with high relational trust were far more likely to improve.', {
+ "A new principal at a school with a history of conflict focuses on keeping commitments and showing respect to every staff member. A leader who builds 'relational trust' is relying on": ('Bryk and Schneider (2002) defined relational trust through four qualities among adults: respect, personal regard, competence and integrity. Schools with high relational trust were far more likely to improve.', {
   'Strict rules': "Rules can guide behavior, but they aren't the respect and regard that make up trust.",
   'Formal contracts': 'Contracts set formal duties; relational trust rests on how people treat each other.',
   'Test results': 'Test results are outcomes, not the relationships that build trust.',
@@ -280,7 +280,7 @@ RAT = {
   'Adapting quickly to whatever approach is popular': 'Authenticity means acting from stable values.',
   'Keeping personal feelings hidden from all staff': 'Authentic leaders are open, not guarded.',
  }),
- "Starratt's ethical framework includes the ethics of": ("Starratt's framework names three ethics: justice, care and critique. Shapiro and Stefkovich later added a fourth, the ethic of the profession.", {
+ "A principal weighing a hard discipline decision considers fairness, the needs of the student and who benefits from the current rules. Starratt's ethical framework includes the ethics of": ("Starratt's framework names three ethics: justice, care and critique. Shapiro and Stefkovich later added a fourth, the ethic of the profession.", {
   'Profit, loss and gain': 'Profit, loss and gain are business terms, not ethical frameworks.',
   'Power, authority and control': "Power, authority and control describe influence, not Starratt's ethics.",
   'Rules, rewards and punishment': "Rules, rewards and punishment are behaviorist terms, not Starratt's ethics.",
@@ -365,7 +365,7 @@ RAT = {
   'Textbooks are updated each year': 'New books do not ensure alignment.',
   "Tests match last year's format": 'Format alone is not alignment.',
  }),
- 'PSEL Standard 10 addresses': ('PSEL Standard 10, School Improvement, asks leaders to act as agents of continuous improvement.', {
+ 'A principal leads a cycle of data review, planning and adjusting strategies across the school. In the PSEL standards, this work falls under Standard 10, which addresses': ('PSEL Standard 10, School Improvement, asks leaders to act as agents of continuous improvement.', {
   'Ethics and professional norms': 'That is Standard 2.',
   'Professional community for teachers': 'That is Standard 7.',
   'Curriculum, instruction and assessment': 'That is Standard 4.',
@@ -380,7 +380,7 @@ RAT = {
   "Receiving the team's decisions after the meeting": 'Families are team members, not recipients.',
   'Signing consent forms when the plan is final': 'Signing is not participation.',
  }),
- 'A principal using distributed leadership would': ('Spillane describes leadership as distributed across people and situations. A principal using it develops teacher leaders and teams and shares real leadership work with them.', {
+ "A principal wants teachers to lead more of the school's improvement work. A principal using distributed leadership would": ('Spillane describes leadership as distributed across people and situations. A principal using it develops teacher leaders and teams and shares real leadership work with them.', {
   'Avoid teacher input': 'Distributed leadership depends on teacher input, so avoiding it is the opposite.',
   'Make every decision alone': 'Making every decision alone is the opposite of distributing leadership.',
   'Delegate only clerical tasks': 'Clerical work is not leadership.',
@@ -435,7 +435,7 @@ RAT = {
   'Schools post updates and families can read them': 'Posting is one-way.',
   'Schools send report cards each quarter': 'Report cards are one-way.',
  }),
- "Evaluating the impact of professional learning, Guskey's five levels end with": ("Guskey's five levels for evaluating professional learning are participants' reactions, participants' learning, organizational support, participants' use of new knowledge and, last, student learning outcomes.", {
+ "A district spent heavily on professional learning and wants to know whether it paid off. Guskey's five levels of evaluating professional learning end with": ("Guskey's five levels for evaluating professional learning are participants' reactions, participants' learning, organizational support, participants' use of new knowledge and, last, student learning outcomes.", {
   'Participant learning': 'This is level 2.',
   'Participant reactions': 'This is level 1.',
   'Organization support': 'This is level 3.',
@@ -480,7 +480,7 @@ RAT = {
   'Hosting college sports camps on campus': 'Sports camps are a minor benefit.',
   "Running the school's state testing": 'Colleges do not run state tests.',
  }),
- 'PSEL Standard 3 addresses': ('PSEL Standard 3, Equity and Cultural Responsiveness, asks leaders to strive for equity of educational opportunity and culturally responsive practices.', {
+ 'A principal reviews discipline and course-placement data for gaps between student groups. This work falls under PSEL Standard 3, which addresses': ('PSEL Standard 3, Equity and Cultural Responsiveness, asks leaders to strive for equity of educational opportunity and culturally responsive practices.', {
   'Ethics and professional norms': 'That is Standard 2.',
   'Operations and management': 'That is Standard 9.',
   'Meaningful engagement of families': 'That is Standard 8.',
@@ -490,7 +490,7 @@ RAT = {
   'The bookkeeper checks the deposits once a year': "A once-a-year check is too infrequent, and it doesn't separate the duties.",
   'The principal handles cash and records it later': 'The principal handling and recording cash is one person doing both jobs, with no separation.',
  }),
- "John Kotter's change model begins with": ("Kotter's eight-step model begins with creating a sense of urgency, followed by building a guiding coalition and forming a vision.", {
+ "A principal wants to overhaul the school's grading practices and is planning the first step. John Kotter's change model begins with": ("Kotter's eight-step model begins with creating a sense of urgency, followed by building a guiding coalition and forming a vision.", {
   'Removing obstacles': 'This comes after urgency, coalition and vision.',
   'Celebrating short-term wins': 'This is a later step.',
   'Anchoring change in culture': 'This is the final step.',
@@ -525,12 +525,12 @@ RAT = {
   'Writing a memo that explains the values': 'A memo describes; modeling is about actions.',
   'Hiring a consultant to train staff': "Training can help, but the leader's own conduct is the model.",
  }),
- "In a SWOT analysis, 'threats' refers to": ("In SWOT, strengths and weaknesses are internal, and opportunities and threats are external. Threats are outside factors, such as funding cuts or enrollment shifts, that could harm the school's progress.", {
+ "A planning team completes a SWOT analysis and lists a new charter school opening nearby. In a SWOT analysis, 'threats' refers to": ("In SWOT, strengths and weaknesses are internal, and opportunities and threats are external. Threats are outside factors, such as funding cuts or enrollment shifts, that could harm the school's progress.", {
   'Staff strengths': 'Staff strengths are internal; they are the S in SWOT.',
   'Internal weaknesses': 'Internal weaknesses are the W in SWOT, not threats.',
   'Student behavior': 'Student behavior is an internal factor; threats come from outside.',
  }),
- 'When teachers resist a new initiative, a strategic leader should first': ("Resistance often carries useful information about real implementation problems. A strategic leader first listens to understand teachers' concerns.", {
+ 'Several veteran teachers push back against a new literacy initiative in its first month. When teachers resist a new initiative, a strategic leader should first': ("Resistance often carries useful information about real implementation problems. A strategic leader first listens to understand teachers' concerns.", {
   'Ignore them': 'Ignoring misses real implementation problems.',
   'Discipline them': 'Punishment ignores possibly valid concerns.',
   'Abandon the initiative': 'Listening comes before deciding.',
@@ -545,7 +545,7 @@ RAT = {
   "The school board's legal counsel, reviewed every ten years": 'Students and families should help shape it, and it needs frequent review.',
   'A purchased template that stays unchanged for consistency': 'A code should fit the school and be revised over time.',
  }),
- 'A principal uses resource mapping to': ("Resource mapping lists all of a school's resources, including people, time, money and programs, and lines them up against priorities. It reveals overlaps and gaps.", {
+ 'A principal suspects the school has more support available than staff realize. A principal uses resource mapping to': ("Resource mapping lists all of a school's resources, including people, time, money and programs, and lines them up against priorities. It reveals overlaps and gaps.", {
   'Draw building maps': "Resource mapping charts assets and priorities, not the building's layout.",
   'Plan bus routes': 'Planning bus routes is transportation, not resource mapping.',
   'Count textbooks only': 'Resource mapping covers all resources, not only textbooks.',
@@ -555,12 +555,12 @@ RAT = {
   'A special education program for students with behavior disorders': 'PBIS is schoolwide and serves all students, not only special education.',
   'A packaged social-emotional curriculum taught in weekly lessons': 'PBIS is a framework for systems and practices, not one curriculum.',
  }),
- 'Which is an example of a technical problem?': ('Heifetz distinguishes technical problems, which experts can solve with known methods, from adaptive challenges, which require people to change beliefs and habits. Fixing a bus routing system is technical.', {
+ 'A principal sorts current problems into technical and adaptive ones. Which is an example of a technical problem?': ('Heifetz distinguishes technical problems, which experts can solve with known methods, from adaptive challenges, which require people to change beliefs and habits. Fixing a bus routing system is technical.', {
   'A culture of blame among staff': 'Changing culture is an adaptive challenge.',
   "Teachers' low expectations for some student groups": 'Changing beliefs is an adaptive challenge.',
   'Community distrust of the school': 'Rebuilding trust is an adaptive challenge.',
  }),
- 'Technology infrastructure decisions should be guided by': ('Technology should serve learning, so infrastructure decisions follow instructional goals, equal access for all students and data security.', {
+ 'A district must choose between several network and device plans for its schools. Technology infrastructure decisions should be guided by': ('Technology should serve learning, so infrastructure decisions follow instructional goals, equal access for all students and data security.', {
   'Cost only': 'Cost matters, but choosing on cost alone ignores learning and equity.',
   'Latest trends': "Following trends isn't the same as meeting instructional goals.",
   'Vendor marketing': "Vendors have a sales interest, so their marketing isn't a neutral guide.",
@@ -595,7 +595,7 @@ RAT = {
   'Whether students slept well before testing': 'That is not the first check.',
   "Whether teachers' grading is too generous": 'Grading is less likely than task rigor.',
  }),
- 'Site-based management gives schools': ('Site-based management moves decisions about budget, staffing or programs from the district to the school, with accountability for results.', {
+ 'A district gives each school control over part of its staffing and budget. Site-based management gives schools': ('Site-based management moves decisions about budget, staffing or programs from the district to the school, with accountability for results.', {
   'No authority': 'It gives schools more authority.',
   'Only paperwork': 'It shifts real decisions to schools.',
   'Federal funding': 'Funding source is unrelated.',
@@ -630,12 +630,12 @@ RAT = {
   'Rewrite it alone': 'Rewriting it alone repeats the lack of ownership that made it fade.',
   'Print new posters': "New posters display the mission but don't connect it to decisions.",
  }),
- 'A leader develops a culture of continuous improvement by': ('A culture of continuous improvement uses data routinely, treats failures as learning and celebrates progress. PSEL Standard 10 calls on leaders to build it.', {
+ "Teachers at a school hide lessons that don't go well for fear of criticism. A leader develops a culture of continuous improvement by": ('A culture of continuous improvement uses data routinely, treats failures as learning and celebrates progress. PSEL Standard 10 calls on leaders to build it.', {
   'Punishing poor results': 'Punishing poor results makes people hide problems instead of fixing them.',
   'Avoiding data discussions': 'Improvement depends on looking at data regularly.',
   'Changing goals every month': 'Changing goals every month keeps the school from making progress on any of them.',
  }),
- "A school's emergency operations plan should be": ('An emergency operations plan is developed with community partners such as police and fire, practiced through drills and reviewed regularly. FEMA and the federal school-safety guides on SchoolSafety.gov describe the process.', {
+ "A principal finds that the school's emergency plan was written years ago and never practiced. A school's emergency operations plan should be": ('An emergency operations plan is developed with community partners such as police and fire, practiced through drills and reviewed regularly. FEMA and the federal school-safety guides on SchoolSafety.gov describe the process.', {
   'Kept secret from staff': "Staff must know their roles, so the plan can't be kept from them.",
   'Written once': 'A plan written once goes out of date; it needs regular review.',
   'Only on paper': "A plan only on paper isn't ready; it must be practiced through drills.",
@@ -660,7 +660,7 @@ RAT = {
   'Grant money from local foundations': 'Grants are not funds of knowledge.',
   'Test scores a student brings from prior schools': 'Scores are not household knowledge.',
  }),
- 'Recommended ratio of students to school counselors by the American School Counselor Association is': ('The American School Counselor Association recommends one school counselor for every 250 students. Most states have higher ratios.', {
+ 'A high school with 1,200 students has two counselors, and the board asks what is recommended. The ratio of students to school counselors recommended by the American School Counselor Association is': ('The American School Counselor Association recommends one school counselor for every 250 students. Most states have higher ratios.', {
   '500 to 1': 'ASCA recommends 250 to 1.',
   '1,000 to 1': 'ASCA recommends 250 to 1.',
   '100 to 1': 'ASCA recommends 250 to 1.',
@@ -690,12 +690,12 @@ RAT = {
   'Change the decision to keep the peace': "Decisions should follow policy and students' needs.",
   'Limit contact until they calm down': 'Avoidance escalates conflict.',
  }),
- "Michael Fullan's 'implementation dip' refers to": ("Fullan's 'implementation dip' is the temporary drop in performance and confidence that happens while people learn new practices. Leaders should expect it and support staff through it.", {
+ "In the first months of a new math curriculum, scores dip and teachers feel less confident. Michael Fullan's 'implementation dip' refers to": ("Fullan's 'implementation dip' is the temporary drop in performance and confidence that happens while people learn new practices. Leaders should expect it and support staff through it.", {
   'Budget cuts during implementation': 'The dip is about performance and confidence, not money.',
   'The end of a program': 'The dip happens during implementation.',
   'A drop in enrollment': 'Enrollment is unrelated.',
  }),
- 'PSEL Standard 4 addresses': ('PSEL Standard 4 covers curriculum, instruction and assessment: leaders develop and support coherent systems of all three.', {
+ 'A principal leads teachers in aligning units, lessons and common assessments to state standards. This work falls under PSEL Standard 4, which addresses': ('PSEL Standard 4 covers curriculum, instruction and assessment: leaders develop and support coherent systems of all three.', {
   'School improvement': 'That is Standard 10.',
   'Operations and management': 'That is Standard 9.',
   'Professional capacity of school personnel': 'That is Standard 6.',
@@ -730,12 +730,12 @@ RAT = {
   "The school's mission statement and the core values it stands for": 'The mission and values are too general to guide specific action steps.',
   'The overall goal and the year it should be met by the school': 'The goal and target year say where to end up, not who does what along the way.',
  }),
- "Bolman and Deal's four frames are": ("Bolman and Deal's four frames are structural (roles and rules), human resource (people's needs), political (interests and power) and symbolic (meaning and culture). Looking through several frames, called reframing, helps leaders see a problem from more angles.", {
+ "A principal analyzes a staff conflict by looking at roles, people's needs, power and meaning. Bolman and Deal's four frames are": ("Bolman and Deal's four frames are structural (roles and rules), human resource (people's needs), political (interests and power) and symbolic (meaning and culture). Looking through several frames, called reframing, helps leaders see a problem from more angles.", {
   'Plan, do, study, act': 'That is the PDSA improvement cycle.',
   'Vision, mission, goals, values': 'These are planning elements.',
   'Input, process, output, outcome': 'These are logic model terms.',
  }),
- 'Systems thinking in school operations means': ('Systems thinking means seeing how the parts of a school connect, so a change in one area, like the bus schedule, can ripple into others, like attendance and the start of first period.', {
+ 'A principal notices that a change in bus schedules led to more tardies and lost instruction. Systems thinking in school operations means': ('Systems thinking means seeing how the parts of a school connect, so a change in one area, like the bus schedule, can ripple into others, like attendance and the start of first period.', {
   'Focusing on one department': 'Systems thinking looks at the whole.',
   'Ignoring connections': 'Connections are the focus.',
   'Making isolated changes': 'Isolated changes miss ripple effects.',
@@ -745,12 +745,12 @@ RAT = {
   'Making key decisions quickly and alone to save staff time': 'Excluding staff weakens ownership and culture.',
   'Keeping meetings short and cancelling most of them': 'Short meetings alone do not build a positive culture.',
  }),
- 'The Plan-Do-Study-Act (PDSA) cycle is used in improvement science to': ('The Plan-Do-Study-Act cycle tests a small change quickly, studies what happened and decides whether to adapt, adopt or drop it before scaling up. Bryk and colleagues brought improvement science into education.', {
+ 'A team wants to try a new attendance phone call in one grade for two weeks before using it schoolwide. The Plan-Do-Study-Act (PDSA) cycle is used in improvement science to': ('The Plan-Do-Study-Act cycle tests a small change quickly, studies what happened and decides whether to adapt, adopt or drop it before scaling up. Bryk and colleagues brought improvement science into education.', {
   'Plan the annual budget': 'PDSA tests changes, not budgets.',
   'Evaluate teachers': 'PDSA is not evaluation.',
   'Write the mission': 'PDSA is not for mission writing.',
  }),
- "Class size reduction research, such as Tennessee's STAR study, found": ("Tennessee's STAR study randomly assigned K-3 students to small or regular classes. Small classes helped, and the gains were larger for disadvantaged students.", {
+ "A district debates spending to lower class sizes in kindergarten through third grade. Class size reduction research, such as Tennessee's STAR study, found": ("Tennessee's STAR study randomly assigned K-3 students to small or regular classes. Small classes helped, and the gains were larger for disadvantaged students.", {
   'Effects only in high school': 'STAR studied the early grades.',
   'No effects': 'STAR found benefits.',
   'Harm to students': 'STAR found benefits.',
@@ -775,7 +775,7 @@ RAT = {
   'Let the vendors present and staff vote on the favorite': 'Presentations are not evidence-based review.',
   'Pilot one program in one class and then adopt it': 'A tiny pilot is weak evidence on its own.',
  }),
- 'Distinguishing leading from lagging indicators, a leading indicator': ('A leading indicator gives an early signal that predicts later results, such as monthly reading benchmarks. It lets leaders correct course before the year ends.', {
+ 'A principal wants early signs of whether a reading goal will be met by spring. Distinguishing leading from lagging indicators, a leading indicator': ('A leading indicator gives an early signal that predicts later results, such as monthly reading benchmarks. It lets leaders correct course before the year ends.', {
   'Is the end-of-year state test': 'That is lagging.',
   'Is graduation rate': 'That is lagging.',
   "Is last year's results": 'Past results are lagging.',
@@ -800,7 +800,7 @@ RAT = {
   'Teacher preference, parent request and state law': 'These are not the Castañeda prongs.',
   'Grades, attendance and behavior data': 'These are outcomes, not the three-part test.',
  }),
- 'Backward design (Wiggins and McTighe) begins with': ('Backward design (Wiggins and McTighe) starts with the desired results, then decides what evidence will show students reached them, and only then plans the learning activities.', {
+ 'A team plans a new ninth-grade course and starts by listing activities it likes. Backward design (Wiggins and McTighe) begins with': ('Backward design (Wiggins and McTighe) starts with the desired results, then decides what evidence will show students reached them, and only then plans the learning activities.', {
   'Selecting activities': 'Activities come last, in stage 3.',
   'Choosing a textbook': 'Materials follow the desired results.',
   'Planning a field trip': 'Activities follow results and evidence.',
@@ -815,12 +815,12 @@ RAT = {
   'Firm, consistent consequences teach students to manage their stress': 'Harsher discipline tends to increase stress responses.',
   'Trauma rarely affects school performance in any lasting way': 'Trauma can affect attention, memory and behavior.',
  }),
- 'A root cause analysis is used to': ('Root cause analysis looks beneath symptoms for underlying causes the school can control, using tools such as the five whys and fishbone diagrams. It studies systems, not individuals to blame.', {
+ 'Chronic absence keeps rising despite several quick fixes. A root cause analysis is used to': ('Root cause analysis looks beneath symptoms for underlying causes the school can control, using tools such as the five whys and fishbone diagrams. It studies systems, not individuals to blame.', {
   'Report scores to the state': 'Reporting is a separate task.',
   'Assign blame to individuals': 'Root cause analysis looks at systems, not blame.',
   'Rank teachers': 'Ranking is not its purpose.',
  }),
- 'Staffing decisions should consider': ('Staffing should be driven by student needs and teacher qualifications, and experienced teachers should be fairly distributed. ESSA requires states to address whether disadvantaged students are taught by ineffective, out-of-field or inexperienced teachers at higher rates.', {
+ 'A principal is assigning teachers for next year and has several new hires. Staffing decisions should consider': ('Staffing should be driven by student needs and teacher qualifications, and experienced teachers should be fairly distributed. ESSA requires states to address whether disadvantaged students are taught by ineffective, out-of-field or inexperienced teachers at higher rates.', {
   'Seniority alone': 'Seniority ignores student needs.',
   'Friendships': 'Favoritism is unfair.',
   'Teacher preferences only': 'Student needs come first.',
@@ -840,7 +840,7 @@ RAT = {
   'A recently retired teacher who has free time': 'Retirement does not ensure a good match.',
   'Any volunteer who has taught at least five years': 'Experience alone is not enough.',
  }),
- 'Student activity funds should be managed with': ('Student activity funds need internal controls: separation of duties, receipts for every transaction, secure deposits and regular audits. These prevent and detect fraud.', {
+ "A school's student council collects cash from a fundraiser, and one adviser counts and deposits it alone. Student activity funds should be managed with": ('Student activity funds need internal controls: separation of duties, receipts for every transaction, secure deposits and regular audits. These prevent and detect fraud.', {
   'Cash kept in a desk': 'Funds must be secured and deposited.',
   'One person handling everything': 'This removes checks.',
   'No records': 'Records are required.',
@@ -855,7 +855,7 @@ RAT = {
   'Student test scores alone': 'One measure is unreliable.',
   "The principal's overall impression": 'Opinion is not a sound measure.',
  }),
- 'The Concerns-Based Adoption Model (CBAM) helps leaders': ("The Concerns-Based Adoption Model (Hall and Hord) helps leaders track teachers' Stages of Concern and Levels of Use during a change, so support matches where each person is.", {
+ 'A principal rolling out a new teacher evaluation system wants to understand where each teacher is in the change. The Concerns-Based Adoption Model (CBAM) helps leaders': ("The Concerns-Based Adoption Model (Hall and Hord) helps leaders track teachers' Stages of Concern and Levels of Use during a change, so support matches where each person is.", {
   'Select textbooks': 'CBAM does not select materials.',
   'Evaluate the budget': "CBAM is about people's concerns during change.",
   'Schedule classes': 'CBAM is unrelated to scheduling.',
@@ -865,12 +865,12 @@ RAT = {
   'Knowing which students missed school': 'Attendance alone is narrow.',
   'Reading the state test score manual': 'Manuals alone do not build use.',
  }),
- 'Transportation and food service operations affect students by': ('Buses and school meals shape whether students arrive, are healthy and are ready to learn. Operations support learning.', {
+ 'A principal notices that students on one late bus route often miss breakfast and first period. Transportation and food service operations affect students by': ('Buses and school meals shape whether students arrive, are healthy and are ready to learn. Operations support learning.', {
   'Only costing money': 'They also affect readiness to learn.',
   'Having no effect': 'They affect attendance and health.',
   'Only affecting staff': 'Students are directly affected.',
  }),
- "Victoria Bernhardt's model of multiple measures includes four categories of data:": ("Victoria Bernhardt's multiple measures model uses four kinds of data: demographics, perceptions, student learning and school processes. Looking at where they intersect reveals more than any one alone.", {
+ "A data team relies only on test scores and wants a fuller picture of the school. Victoria Bernhardt's model of multiple measures includes four categories of data:": ("Victoria Bernhardt's multiple measures model uses four kinds of data: demographics, perceptions, student learning and school processes. Looking at where they intersect reveals more than any one alone.", {
   'State, district, school and classroom': "These are levels, not Bernhardt's categories.",
   'Attendance, grades, discipline and budget': "These are not Bernhardt's four categories.",
   'Input, output, process and context': 'This is a different evaluation framework.',
@@ -905,7 +905,7 @@ RAT = {
   'Buy new technology for every classroom': 'Tools alone do not change teaching.',
   'Add time to the school day': 'More time with the same teaching changes little.',
  }),
- 'Strategic leaders anticipate future needs by': ('Strategic leaders look several years ahead, studying enrollment projections, workforce trends and coming policy changes.', {
+ 'A principal is drafting a five-year plan for a growing suburban school. Strategic leaders anticipate future needs by': ('Strategic leaders look several years ahead, studying enrollment projections, workforce trends and coming policy changes.', {
   'Focusing only on the current week': 'This is not strategic.',
   "Repeating last year's plan": 'This ignores change.',
   'Avoiding data': 'Anticipation needs data.',
@@ -925,7 +925,7 @@ RAT = {
   'The partner provides funds and the school decides': 'Money alone is not partnership.',
   'Contact is limited to avoid overlap': 'Distance weakens partnerships.',
  }),
- "Everett Rogers' diffusion of innovations suggests leaders should": ("Rogers' diffusion of innovations shows that new practices spread through social networks over time. Leaders start with early adopters and respected opinion leaders.", {
+ "A principal wants a new feedback practice to spread across the staff. Everett Rogers' diffusion of innovations suggests leaders should": ("Rogers' diffusion of innovations shows that new practices spread through social networks over time. Leaders start with early adopters and respected opinion leaders.", {
   'Wait until all staff agree': 'Universal agreement rarely comes first.',
   'Mandate change for everyone at once': 'Rogers describes spread through adopters over time.',
   'Ignore resisters entirely': "Late adopters' concerns still matter.",
@@ -935,7 +935,7 @@ RAT = {
   'Focus on evaluation over growth': 'The model is about growth.',
   'Give feedback only when asked': 'Supervisors must engage.',
  }),
- "Peter Senge's concept of a 'learning organization' includes": ("Senge's learning organization rests on five disciplines: personal mastery, mental models, shared vision, team learning and systems thinking, which he calls the 'fifth discipline' that ties the others together.", {
+ "A principal wants the school to keep learning and adapting after an initiative ends. Peter Senge's concept of a 'learning organization' includes": ("Senge's learning organization rests on five disciplines: personal mastery, mental models, shared vision, team learning and systems thinking, which he calls the 'fifth discipline' that ties the others together.", {
   'Hierarchy, control and compliance': "This is the opposite of Senge's model.",
   'Testing, ranking and sorting': "These are not Senge's disciplines.",
   'Budgets, buildings and buses': 'These are operations.',
@@ -945,7 +945,7 @@ RAT = {
   'Mainly handle paperwork for the office': 'Teacher leaders do more than paperwork.',
   "Take over the principal's evaluation duties": 'Teacher leaders do not replace principals.',
  }),
- 'A principal delegates effectively by': ("Effective delegation matches tasks to people's strengths, gives clear expectations and real authority, and includes follow-up. It builds capacity.", {
+ 'A principal is overwhelmed and wants to hand off several projects to staff. A principal delegates effectively by': ("Effective delegation matches tasks to people's strengths, gives clear expectations and real authority, and includes follow-up. It builds capacity.", {
   'Never delegating': 'This overloads the principal.',
   'Delegating only unpleasant tasks': 'This is dumping, not delegation.',
   'Delegating without authority': 'Responsibility needs matching authority.',
@@ -985,7 +985,7 @@ RAT = {
   'Give the teacher a script to follow': 'Scripts are not the purpose.',
   'Agree on a likely rating in advance': 'Ratings come after evidence.',
  }),
- "In Bryk's Chicago research, schools strong in most of the five essential supports were": ('Bryk and colleagues found that Chicago schools strong in most of the five essential supports were far more likely to improve substantially in reading and math, while schools weak in them tended to stagnate.', {
+ "A district studies Chicago research while planning support for struggling schools. In Bryk's Chicago research, schools strong in most of the five essential supports were": ('Bryk and colleagues found that Chicago schools strong in most of the five essential supports were far more likely to improve substantially in reading and math, while schools weak in them tended to stagnate.', {
   'Less likely to improve': 'This is the opposite of the finding.',
   'No different from other schools': 'They were far more likely to improve.',
   'Only better at attendance': 'Gains were in reading and math.',
@@ -995,12 +995,12 @@ RAT = {
   'Reducing the number of standards taught': 'Unpacking does not remove standards.',
   'Rewriting standards in student-friendly words': 'Rewording is only a small part.',
  }),
- 'Educators have an ethical responsibility to maintain competence by': ('MCEE Principle II, responsibility for professional competence, calls on educators to keep their knowledge and skills current through ongoing learning.', {
+ 'A veteran teacher has not attended any professional learning in several years. Educators have an ethical responsibility to maintain competence by': ('MCEE Principle II, responsibility for professional competence, calls on educators to keep their knowledge and skills current through ongoing learning.', {
   'Relying on initial training': 'Knowledge must be updated.',
   'Avoiding new research': 'Research informs practice.',
   'Teaching outside certification without support': 'This risks incompetent practice.',
  }),
- "Pickering v. Board of Education (1968) balances a public employee's speech rights against": ("Pickering v. Board of Education (1968) balances a teacher's right to speak as a citizen on matters of public concern against the employer's interest in running its schools efficiently.", {
+ "A teacher writes a letter to the local newspaper criticizing the board's budget choices. Pickering v. Board of Education (1968) balances a public employee's speech rights against": ("Pickering v. Board of Education (1968) balances a teacher's right to speak as a citizen on matters of public concern against the employer's interest in running its schools efficiently.", {
   'Parental preferences': "The balance is with the employer's interests.",
   'Student opinions': 'Students are not the balancing party.',
   'Union rules': 'Unions are not the balancing party.',
@@ -1055,17 +1055,17 @@ RAT = {
   'The budget': 'The budget is a resource; the ethic centers on the best interests of the student.',
   'The school board': 'The board sets policy, but the ethic of the profession centers on the student.',
  }),
- 'Time management for principals is improved by': ('Principals protect time for instructional leadership by putting those priorities on the calendar first and building systems or delegating routine tasks. Studies find principals often lose much of their day to management.', {
+ 'A principal ends most days without having visited a single classroom. Time management for principals is improved by': ('Principals protect time for instructional leadership by putting those priorities on the calendar first and building systems or delegating routine tasks. Studies find principals often lose much of their day to management.', {
   'Avoiding calendars': 'Calendars protect priorities.',
   'Responding to every interruption': 'Interruptions crowd out priorities.',
   'Doing all tasks personally': 'This leaves no time for instructional leadership.',
  }),
- 'Records retention policies require schools to': ('State retention schedules set how long each kind of record must be kept. Schools keep records for those periods, store them securely and then dispose of them properly.', {
+ 'A school office runs out of storage space and asks whether old student files can be thrown out. Records retention policies require schools to': ('State retention schedules set how long each kind of record must be kept. Schools keep records for those periods, store them securely and then dispose of them properly.', {
   'Destroy records at will': 'Destruction follows schedules.',
   'Keep everything forever': 'Records have set retention periods.',
   'Store records anywhere': 'Storage must be secure.',
  }),
- 'A principal should communicate the school improvement plan by': ('Sharing the improvement plan in accessible formats with staff, families and the community, and reporting progress over time, builds ownership and accountability.', {
+ "A school has finished its improvement plan, and staff, families and partners all want to know what's in it. A principal should communicate the school improvement plan by": ('Sharing the improvement plan in accessible formats with staff, families and the community, and reporting progress over time, builds ownership and accountability.', {
   'Posting it once': 'Progress must be reported over time.',
   'Filing it with the district only': 'Stakeholders need to see it.',
   'Sharing it only with the leadership team': 'Everyone who carries it out needs it.',
@@ -1085,7 +1085,7 @@ RAT = {
   'Wait until students also report concerns': 'Waiting puts students at risk.',
   'Ask the teacher to keep an eye on it': 'The principal must act.',
  }),
- 'Which interview question is legally inappropriate?': ("Asking about plans to have children isn't job-related and can support a claim of sex or pregnancy discrimination. Interview questions should focus on the job.", {
+ 'A principal is training a hiring committee before interviews for a teaching job. Which interview question is legally inappropriate?': ("Asking about plans to have children isn't job-related and can support a claim of sex or pregnancy discrimination. Interview questions should focus on the job.", {
   'How do you build relationships with families?': 'This is job-related.',
   'How do you use assessment data?': 'This is job-related.',
   'Describe a lesson you taught that went well': 'This is job-related.',
@@ -1105,7 +1105,7 @@ RAT = {
   'Keeping all talk of identity out of school to avoid conflict among students': 'Silence does not prevent harassment or build inclusion.',
   'Placing LGBTQ+ students in separate groups and spaces for their safety': 'Separation is not inclusion.',
  }),
- "A school's data team meets monthly. The most productive focus is": ('A data team is most useful when it studies student work and data and plans specific instructional responses. Data meetings should lead to action.', {
+ "A school's data team meets monthly but mostly reviews charts and moves on. The most productive focus is": ('A data team is most useful when it studies student work and data and plans specific instructional responses. Data meetings should lead to action.', {
   'Discussing individual teacher blame': 'Blame shuts down honest data use.',
   'Reviewing compliance paperwork': 'Paperwork does not change instruction.',
   'Planning social events': 'Social events are not data work.',
@@ -1130,7 +1130,7 @@ RAT = {
   'Keeping struggling students home on test day': 'Excluding students is unethical.',
   'Reviewing answer sheets before they are sent': 'Handling answers invites tampering.',
  }),
- 'Which goal is written in SMART form?': ('A SMART goal is specific, measurable, achievable, relevant and time-bound. Raising grade 3 reading from 58% to 68% on the spring benchmark names the group, the measure, the baseline, the target and the deadline.', {
+ 'A reading team is drafting a goal for its improvement plan and wants it in SMART form. Which goal is written in SMART form?': ('A SMART goal is specific, measurable, achievable, relevant and time-bound. Raising grade 3 reading from 58% to 68% on the spring benchmark names the group, the measure, the baseline, the target and the deadline.', {
   'Improve reading': 'It has no measure, baseline or deadline.',
   'Help all students love reading': 'It is not measurable or time-bound.',
   'Work harder on literacy this year': 'It names effort, not a measurable result.',
@@ -1155,7 +1155,7 @@ RAT = {
   'Missing 10% or more of days without a valid excuse': 'Chronic absence counts all absences, excused or not.',
   'Arriving late to school on 10% or more of days': 'Tardies are tracked separately.',
  }),
- 'When data show achievement gaps between student groups, an equity-focused leader first': ("When gaps appear, an equity-focused leader breaks the data down further and examines the school's own practices and students' access to opportunities. PSEL Standard 3 addresses equity.", {
+ 'Data show a large math gap between two student groups at a middle school. When data show achievement gaps between student groups, an equity-focused leader first': ("When gaps appear, an equity-focused leader breaks the data down further and examines the school's own practices and students' access to opportunities. PSEL Standard 3 addresses equity.", {
   'Blames families': 'Blame ignores what the school controls.',
   'Hides the data': 'Hiding gaps prevents action.',
   'Lowers expectations for some groups': 'Lower expectations widen gaps.',
@@ -1255,7 +1255,7 @@ RAT = {
   'Only physical abuse showed lasting effects on health': 'Many kinds of adversity, not only physical abuse, were linked to outcomes.',
   'ACEs are rare in the general population': 'About two-thirds of adults in the study reported at least one ACE.',
  }),
- 'A theory of action is best expressed as': ("A theory of action states cause and effect: 'If we do X, then Y will happen, which leads to Z.' Writing it this way exposes assumptions that can be tested.", {
+ 'An improvement team is asked to explain why its new plan will work. A theory of action is best expressed as': ("A theory of action states cause and effect: 'If we do X, then Y will happen, which leads to Z.' Writing it this way exposes assumptions that can be tested.", {
   'A list of programs': 'A list has no causal logic.',
   'A budget': 'A budget has no causal logic.',
   'A mission statement': 'A mission states purpose, not cause and effect.',
@@ -1265,12 +1265,12 @@ RAT = {
   'Lectures on school policies for parents': 'APTT is interactive.',
   'Short individual updates by phone': 'APTT uses group meetings.',
  }),
- 'PSEL Standard 9 addresses': ("PSEL Standard 9, Operations and Management, asks leaders to manage school operations and resources to promote each student's success.", {
+ 'A principal redesigns bus, lunch and building schedules to protect learning time. This work falls under PSEL Standard 9, which addresses': ("PSEL Standard 9, Operations and Management, asks leaders to manage school operations and resources to promote each student's success.", {
   'Community of care and support': 'That is Standard 5.',
   'Curriculum, instruction and assessment': 'That is Standard 4.',
   'Ethics and professional norms': 'That is Standard 2.',
  }),
- 'Zero-based budgeting requires': ("Zero-based budgeting starts each cycle from zero, so every expense must be justified anew. Incremental budgeting, by contrast, adjusts last year's budget.", {
+ "A district tells principals to build next year's budget from scratch, without starting from last year's amounts. Zero-based budgeting requires": ("Zero-based budgeting starts each cycle from zero, so every expense must be justified anew. Incremental budgeting, by contrast, adjusts last year's budget.", {
   "Starting with last year's budget": 'That is incremental budgeting.',
   'Spending nothing': 'It justifies spending; it does not forbid it.',
   'Cutting all programs': 'Programs continue if justified.',
@@ -1295,7 +1295,7 @@ RAT = {
   'Replacing the need for formal evaluation': 'Recognition supports culture; it does not replace evaluation.',
   'Raising pay expectations among other staff': 'Recognition is not about pay; it signals what the school values.',
  }),
- "'Initiative overload' in schools is best addressed by": ('Initiative overload is solved by focusing on a few high-leverage priorities and stopping lower-value work. Coherence takes subtraction as well as addition.', {
+ 'Teachers say they are carrying out nine initiatives at once and none are going well. The problem of initiative overload in schools is best addressed by': ('Initiative overload is solved by focusing on a few high-leverage priorities and stopping lower-value work. Coherence takes subtraction as well as addition.', {
   'Eliminating all initiatives': 'Some focused priorities are needed.',
   'Adding more initiatives': 'This deepens the overload.',
   'Letting each teacher choose': 'This scatters effort.',
@@ -1315,7 +1315,7 @@ RAT = {
   'Spending all Title I funds on salaries': 'Spending category does not show compliance.',
   'Using funds only for buildings': 'Use category does not show compliance.',
  }),
- "A teacher in CBAM's early Stages of Concern most often asks": ('In CBAM, early Stages of Concern are self-focused: awareness, information and personal concerns. A teacher early in a change most often asks how it will affect them.', {
+ "A school introduces a new grading system, and teachers' first questions come up at a staff meeting. A teacher in CBAM's early Stages of Concern most often asks": ('In CBAM, early Stages of Concern are self-focused: awareness, information and personal concerns. A teacher early in a change most often asks how it will affect them.', {
   "What's the next innovation?": 'Refocusing is the final stage.',
   'How can I refine this to reach more students?': 'That is a later, impact-level concern.',
   'How do I collaborate with others on it?': 'Collaboration is a later stage.',
@@ -1340,7 +1340,7 @@ RAT = {
   'Detailed enough that teachers can adapt them to each classroom': 'Policies that vary by classroom are applied unfairly.',
   'Updated each quarter to respond to new behavior trends': 'Frequent changes confuse students and families.',
  }),
- "Under ESSA, 'strong evidence' comes from": ('ESSA sets four evidence tiers. Strong evidence needs at least one well-designed experimental study; moderate needs a quasi-experimental study; promising needs a correlational study with controls; the fourth tier only shows a rationale.', {
+ "A principal compares several programs that claim to be research-based. Under ESSA, 'strong evidence' comes from": ('ESSA sets four evidence tiers. Strong evidence needs at least one well-designed experimental study; moderate needs a quasi-experimental study; promising needs a correlational study with controls; the fourth tier only shows a rationale.', {
   'A logic model only': 'A logic model is the lowest tier, "demonstrates a rationale."',
   'Teacher testimonials': 'Testimonials are not studies.',
   'A vendor brochure': 'Marketing is not evidence.',
@@ -1380,17 +1380,17 @@ RAT = {
   'Building strict systems of compliance': 'That is not servant leadership.',
   'Leading through clear command and control': 'Command and control is close to the opposite of servant leadership.',
  }),
- 'The School Administration Manager (SAM) process aims to': ('The SAM process, supported by the Wallace Foundation, shifts management tasks to other staff so principals spend more time on instructional leadership.', {
+ 'A principal spends most of the day on buses, lunch and paperwork. The School Administration Manager (SAM) process aims to': ('The SAM process, supported by the Wallace Foundation, shifts management tasks to other staff so principals spend more time on instructional leadership.', {
   'Increase paperwork': 'SAM shifts management tasks away.',
   'Replace principals': 'SAM supports principals.',
   'Reduce teacher time': 'SAM is about principal time.',
  }),
- 'Block scheduling can benefit instruction by': ('Block scheduling gives longer periods for labs, projects and discussion, with fewer transitions. Teachers need professional learning to use the longer time well.', {
+ 'A high school is considering 90-minute blocks so science teachers can run full labs. Block scheduling can benefit instruction by': ('Block scheduling gives longer periods for labs, projects and discussion, with fewer transitions. Teachers need professional learning to use the longer time well.', {
   'Increasing class changes': 'Blocks reduce transitions.',
   'Reducing instructional time': 'Blocks do not reduce total time.',
   'Eliminating planning': 'Planning remains essential.',
  }),
- 'Cybersecurity practices for schools include': ('Schools are frequent ransomware targets. Strong authentication, phishing training, regular updates and backups are basic protections, and CISA publishes guidance for K-12.', {
+ "A neighboring district's systems were locked by ransomware last month. Cybersecurity practices for schools include": ('Schools are frequent ransomware targets. Strong authentication, phishing training, regular updates and backups are basic protections, and CISA publishes guidance for K-12.', {
   'Shared passwords': 'Shared passwords weaken security.',
   'No updates': 'Updates close vulnerabilities.',
   'Open networks': 'Open networks invite attacks.',
@@ -1400,7 +1400,7 @@ RAT = {
   'Staff celebrate often but have few clear goals for student learning': 'That culture may be unfocused, but it is not what Deal and Peterson call toxic.',
   'New initiatives arrive often and teachers feel tired from frequent change': 'Fatigue is a risk, but toxic culture is defined by negativity and blame.',
  }),
- 'Data systems in schools should ensure': ('Data governance keeps school data accurate, limits access to people who need it, protects privacy and makes the data useful for decisions.', {
+ 'A district is choosing a new student information system. Data systems in schools should ensure': ('Data governance keeps school data accurate, limits access to people who need it, protects privacy and makes the data useful for decisions.', {
   'Open access to all records': 'Access must be limited by need.',
   'Paper only': 'Paper-only records limit both analysis and security.',
   'No backup': 'Backups are essential to protect data from loss.',
@@ -1415,7 +1415,7 @@ RAT = {
   'Shared only when someone asks': 'Proactive sharing builds trust.',
   'Highly technical so it is accurate': 'Jargon hides meaning.',
  }),
- "Ceremonies, stories and rituals that express a school's values belong to Bolman and Deal's": ("Bolman and Deal's four frames are structural, human resource, political and symbolic. The symbolic frame focuses on meaning, culture, ceremonies and stories.", {
+ "A principal starts each year with a ceremony where students sign a pledge and hear stories of alumni. Ceremonies, stories and rituals that express a school's values belong to Bolman and Deal's": ("Bolman and Deal's four frames are structural, human resource, political and symbolic. The symbolic frame focuses on meaning, culture, ceremonies and stories.", {
   'Human resource frame': 'Human resources concerns needs and skills.',
   'Structural frame': 'Structure concerns roles and rules.',
   'Political frame': 'Politics concerns power and resources.',
@@ -1445,7 +1445,7 @@ RAT = {
   'Run the interview alone to be fair': 'The principal should not decide.',
   'Reject the relative automatically': 'Recusal, not automatic rejection, is required.',
  }),
- 'Title I districts must generally reserve at least what share of their allocation for parent and family engagement if the allocation exceeds $500,000?': ('Under Title I, a district with an allocation over $500,000 must reserve at least 1 percent for parent and family engagement, and send at least 90 percent of that reservation to schools.', {
+ 'A district receives $2 million in Title I funds and is planning its family engagement budget. Title I districts must generally reserve at least what share of their allocation for parent and family engagement if the allocation exceeds $500,000?': ('Under Title I, a district with an allocation over $500,000 must reserve at least 1 percent for parent and family engagement, and send at least 90 percent of that reservation to schools.', {
   '10 percent': 'The required reservation is 1 percent.',
   '25 percent': 'The required reservation is 1 percent.',
   'No set amount': 'The law sets a 1 percent minimum.',
@@ -1465,7 +1465,7 @@ RAT = {
   "Showing off the school's newest facilities": 'The message is about belonging, not new buildings.',
   'Giving visitors directions to the main office': 'Wayfinding is useful but is not how spaces shape climate.',
  }),
- 'Procurement rules in public schools generally require': ('Public procurement requires documented, competitive processes above set dollar thresholds. Purchases with federal funds must also follow the Uniform Guidance (2 CFR 200).', {
+ "A school needs new science lab furniture costing more than the district's bid threshold. Procurement rules in public schools generally require": ('Public procurement requires documented, competitive processes above set dollar thresholds. Purchases with federal funds must also follow the Uniform Guidance (2 CFR 200).', {
   'No documentation': 'Documentation is required.',
   'Buying from friends': 'Buying from friends is favoritism and breaks procurement rules.',
   'Cash payments': 'Cash payments undermine controls.',
@@ -1485,17 +1485,17 @@ RAT = {
   'A schoolwide literacy initiative': "Literacy work is broader; the focus here is students' identities.",
   'Data-driven instructional planning': 'The review is about representation, not data.',
  }),
- 'Which practice improves teacher retention?': ('Research on teacher turnover points to supportive leadership, strong induction and mentoring, and a collaborative culture as key reasons teachers stay.', {
+ 'A middle school loses about a third of its new teachers each year. Which practice improves teacher retention?': ('Research on teacher turnover points to supportive leadership, strong induction and mentoring, and a collaborative culture as key reasons teachers stay.', {
   'Frequent reassignments': 'Frequent reassignments create instability that drives teachers to leave.',
   'Isolating new teachers': 'Isolating new teachers is a known cause of early turnover.',
   'Heavier loads for new teachers': 'Heavier loads for new teachers lead to burnout and turnover.',
  }),
- 'Engaging community members in school decision making is valuable because it': ('Involving community members brings in different perspectives and builds public support, while the principal remains accountable for decisions.', {
+ 'A principal invites local residents, business owners and faith leaders onto a planning committee. Engaging community members in school decision making is valuable because it': ('Involving community members brings in different perspectives and builds public support, while the principal remains accountable for decisions.', {
   'slows everything unnecessarily': 'Engagement brings real benefits.',
   "replaces the principal's responsibilities": 'The principal remains responsible.',
   'is required for every decision': 'Not every decision requires it.',
  }),
- 'Student records must be stored to': ("FERPA protects the privacy of education records, and state retention schedules set how long they're kept. Records must be stored securely and accessed only by those who need them.", {
+ 'A school is moving its paper files to a new digital system. Student records must be stored to': ("FERPA protects the privacy of education records, and state retention schedules set how long they're kept. Records must be stored securely and accessed only by those who need them.", {
   'be destroyed immediately': "Records can't be destroyed early; retention rules set how long they're kept.",
   'be shared publicly': "Records are confidential under FERPA and can't be shared publicly.",
   'be kept only on personal devices': 'Personal devices are not secure storage.',
@@ -1515,17 +1515,17 @@ RAT = {
   'Measure success with end-of-year scores alone': 'Waiting a year misses problems.',
   'Trust teachers to adapt the materials freely': 'Fidelity needs support.',
  }),
- "The best way to communicate the school's improvement goals to families is": ('Families support goals they understand. Plain-language updates in several formats and home languages, with ways to respond, make communication two-way.', {
+ "A school has set new goals for the year, and many families speak languages other than English. The best way to communicate the school's improvement goals to families is": ('Families support goals they understand. Plain-language updates in several formats and home languages, with ways to respond, make communication two-way.', {
   'a staff-only email': 'A staff-only email leaves families out entirely.',
   'a technical report posted once': 'Jargon and one posting reach few families.',
   'no communication until results arrive': 'Families deserve to know the plan.',
  }),
- 'A student-led club wants to start a peer mediation program. The principal should': ('Peer mediation works when trained students lead it with adult advisors. Student voice plus support strengthens school climate.', {
+ 'A student-led club wants to start a peer mediation program to settle conflicts before they become fights. The principal should': ('Peer mediation works when trained students lead it with adult advisors. Student voice plus support strengthens school climate.', {
   'assign it only to teachers': 'This removes student leadership.',
   "refuse because students can't handle conflict": 'Trained students can mediate peer conflicts.',
   'let it run without guidance': 'Students need training and supervision.',
  }),
- 'Which strategy most helps a staff accept a major change?': ("Staff accept change more readily when they help plan it, understand why it's needed and get the training and support to carry it out.", {
+ 'A principal is about to move the school to a new schedule and grading system, and staff are anxious. Which strategy most helps a staff accept a major change?': ("Staff accept change more readily when they help plan it, understand why it's needed and get the training and support to carry it out.", {
   'Requiring compliance without discussion': 'Mandates without reasons breed resistance.',
   'Announcing the change by email': 'An email gives no reasons or support.',
   'Changing many initiatives at once': 'Overload makes acceptance harder.',
@@ -1555,7 +1555,7 @@ RAT = {
   'Apply a fixed suspension length to each offense so that every student is treated the same way': 'Fixed penalties do not address bias in who gets referred.',
   'Pause suspensions for all students until the district finishes rewriting the code of conduct': 'A blanket pause does not examine causes or build alternatives.',
  }),
- 'Which use of instructional time is most effective?': ('Protecting core instruction from interruptions, such as announcements, pull-outs and assemblies, adds up to many more hours of learning across a year.', {
+ 'Teachers report that announcements and office calls interrupt their classes several times a day. Which use of instructional time is most effective?': ('Protecting core instruction from interruptions, such as announcements, pull-outs and assemblies, adds up to many more hours of learning across a year.', {
   'Long transitions': 'Long transitions waste instructional time every day.',
   'Frequent assemblies during core classes': 'This erodes core time.',
   'Pulling students out during core instruction for non-academic tasks': 'This costs core learning.',
@@ -1565,12 +1565,12 @@ RAT = {
   'Give the tickets to staff as a reward': 'Passing them on still creates a conflict.',
   'Accept if the tickets are low in value': 'Value does not remove the conflict.',
  }),
- "Title I funds generally must 'supplement, not supplant,' meaning they": ("'Supplement, not supplant' means federal Title I money must add to the state and local funding a school would otherwise receive, not replace it.", {
+ "A district coordinator explains the Title I rule to new principals. Title I funds generally must 'supplement, not supplant,' meaning they": ("'Supplement, not supplant' means federal Title I money must add to the state and local funding a school would otherwise receive, not replace it.", {
   'replace local funding': 'This is supplanting.',
   'can be used for anything': 'Title I uses are restricted to allowable costs.',
   'must be returned each year': 'Carryover rules exist; return is not the meaning.',
  }),
- 'A master schedule should be built mainly around': ('A master schedule is a tool for student learning. It should build in intervention time and give students access to the courses they need.', {
+ "A principal starts building next year's master schedule in January. A master schedule should be built mainly around": ('A master schedule is a tool for student learning. It should build in intervention time and give students access to the courses they need.', {
   'teacher seniority preferences': 'Student needs come first.',
   'bus convenience only': 'Transportation is a constraint, not the driver.',
   "the previous year's schedule only": 'Rollover ignores current needs.',
@@ -1585,7 +1585,7 @@ RAT = {
   'Tell staff to use their own judgment': 'That undermines policy.',
   'Raise concerns in the media first': 'Proper channels come first.',
  }),
- 'A district adopts a new strategic plan. A principal should align the school plan by': ("School plans should connect to district priorities while addressing the school's own needs. Alignment with local adaptation keeps efforts coherent.", {
+ 'A district adopts a new strategic plan that focuses on early literacy and attendance. A principal should align the school plan by': ("School plans should connect to district priorities while addressing the school's own needs. Alignment with local adaptation keeps efforts coherent.", {
   'copying the district plan word for word': 'Local needs must be addressed too.',
   'ignoring the district plan': 'School plans should connect to district priorities.',
   'waiting a year': 'Waiting a year loses a year of aligned work.',
@@ -3970,7 +3970,7 @@ RAT = {
   "Posting each teacher's test scores": 'Public scores harm trust.',
   'A one-time lecture on questioning': 'One session rarely changes practice.',
  }),
- 'PSEL Standard 2 addresses': ("PSEL Standard 2, Ethics and Professional Norms, asks leaders to act ethically and according to professional norms to promote each student's success and well-being.", {
+ 'A principal faces pressure to change a grade and reflects on acting with integrity and fairness. This falls under PSEL Standard 2, which addresses': ("PSEL Standard 2, Ethics and Professional Norms, asks leaders to act ethically and according to professional norms to promote each student's success and well-being.", {
   'School improvement': 'That is Standard 10.',
   'Equity and cultural responsiveness': 'That is Standard 3.',
   'Operations and management': 'That is Standard 9.',
