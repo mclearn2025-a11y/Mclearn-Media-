@@ -80,7 +80,7 @@ const COURSE_VERSIONS = {
   praxis5752:2,
   praxis5205:2,
   workkeys:1,
-  nbpts_ens:1,
+  nbpts_ens:2,
   black_history:1,
   autism:1,
   management:1,
