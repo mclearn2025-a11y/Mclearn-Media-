@@ -252,6 +252,34 @@ def build(tag):
         assert not bad, 'why files: ' + ' | '.join(bad)[:1500]
         print('  distractor rationales: %d of %d bank questions' % (len(why_map), len(bank)))
 
+    # Optional rat*.py hold RAT = {exact question text: (fuller explanation or None, {wrong choice: why it is
+    # wrong})}: longer teaching explanations and fuller why-nots that replace the short ones. Matched by the final
+    # question text (after fix files). Merge fails on an unknown question or a wrong choice left unexplained.
+    rat = {}
+    for path in sorted(glob.glob(os.path.join(folder, 'rat*.py'))):
+        d = load(folder, os.path.basename(path)[:-3]).RAT
+        dup = set(d) & set(rat)
+        assert not dup, 'question explained in two rat files: ' + '; '.join(sorted(dup))[:300]
+        rat.update(d)
+    if rat:
+        by_q = {}
+        for item in bank:
+            by_q.setdefault(item['q'], []).append(item)
+        bad = []
+        for stem, (expl, reasons) in rat.items():
+            items = by_q.get(stem)
+            if not items or len(items) > 1:
+                bad.append('unknown or repeated question: ' + stem[:80]); continue
+            item = items[0]
+            wrong = [c for k, c in enumerate(item['choices']) if k != item['answer']]
+            if set(reasons) != set(wrong) or not all(str(y).strip() for y in reasons.values()):
+                bad.append('rat why-nots must cover exactly the wrong choices of: ' + stem[:80]); continue
+            if expl:
+                item['explanation'] = expl.strip()
+            item['whyNot'] = [[c, reasons[c].strip()] for c in item['choices'] if c in reasons]
+        assert not bad, 'rat files: ' + ' | '.join(bad)[:1500]
+        print('  fuller explanations (rat files): %d' % len(rat))
+
     # Optional difficulty.py with level(position, item) -> 1, 2 or 3 tags items for adaptive exams.
     if os.path.exists(os.path.join(folder, 'difficulty.py')):
         lv = load(folder, 'difficulty').level
