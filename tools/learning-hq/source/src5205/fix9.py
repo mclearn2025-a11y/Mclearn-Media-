@@ -1,0 +1,6 @@
+# Rewritten items (2026-12-12): plausible wrong choices without absolute words, fuller explanations.
+# Each row: (current stem, new stem or None, new key or None, [(wrong choice, why it is wrong)], new explanation or None).
+FIX = [
+('Self-Regulated Strategy Development (SRSD) includes teaching students', None, 'Writing strategies plus self-regulation such as goal setting and self-monitoring', [('Spelling patterns practiced through weekly word lists, sorts and spelling tests', 'Not SRSD.'), ('Grammar rules practiced through daily sentence correction drills and worksheets', 'Not SRSD.'), ('Handwriting practice to build speed and neatness in letter formation', 'Not SRSD.')], 'SRSD teaches explicit writing strategies along with self-regulation skills such as goal setting, self-monitoring and self-talk.'),
+("A student uses 'said' repeatedly in dialogue. The teacher could suggest", None, 'Varied dialogue tags or actions, when they help', [('Removing the dialogue from the story', 'Loses voice.'), ('Using "said" in each line of dialogue', 'The current problem.'), ('Writing the dialogue in capital letters', 'Not a fix.')], 'Writers can vary tags or use action beats when it helps clarity, though "said" is often fine; the goal is purposeful choices.'),
+]
