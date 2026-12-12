@@ -22,6 +22,8 @@ const { chromium } = require('/opt/node-tools/node_modules/playwright-core');
 
   // 1. New learner: the one-time question shows on Home; "Not now" hides it for good, national view.
   let { p, ctx } = await open(null);
+  ok('a brand-new learner is asked in Start here, not on Home', !(await p.$('.placecard')));
+  await ctx.close(); ({ p, ctx } = await open({questionAttempts:3, correctAnswers:2}));
   ok('home asks for the state once', !!(await p.$('.placecard select[name=code]')));
   await p.click('.placecard [data-act=placeLater]'); await p.waitForTimeout(300);
   ok('Not now hides the card', !(await p.$('.placecard')));
@@ -35,7 +37,7 @@ const { chromium } = require('/opt/node-tools/node_modules/playwright-core');
   await ctx.close();
 
   // 2. Choose Mississippi on the Home card: Mississippi keeps its detailed pages.
-  ({ p, ctx } = await open(null));
+  ({ p, ctx } = await open({questionAttempts:3, correctAnswers:2}));
   await p.selectOption('.placecard select', 'MS'); await p.click('.placecard button.btn:not(.quiet)'); await p.waitForTimeout(800);
   ok('saving goes to the state guide', (await p.evaluate(() => location.hash)) === '#mystate');
   t = await main(p);

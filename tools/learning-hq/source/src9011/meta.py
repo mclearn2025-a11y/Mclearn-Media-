@@ -5,7 +5,7 @@
 META = {
     "id": "nbpts_ens_portfolio",
     "schema": 2,
-    "title": "National Board for Gifted, Part 2: Portfolio Components 2, 3 and 4",
+    "title": "National Board for Gifted, Part 2: The Portfolio (Components 2 to 4)",
     "tagline": "Part 2 of McLearn's National Board for Gifted path: a step-by-step guide to the three portfolio components of National Board Certification in Exceptional Needs, written for teachers of gifted and talented students. There is no separate National Board gifted certificate: gifted and talented teachers earn the Exceptional Needs Specialist certificate, and this McLearn path focuses on the gifted and talented specialty area.",
     "description": (
         "A complete McLearn guide to the portfolio part of National Board Certification in Exceptional Needs "

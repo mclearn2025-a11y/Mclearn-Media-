@@ -38,6 +38,15 @@ function hdLocked(){
     || (/^#mastery-/.test(h) && typeof MC !== 'undefined' && MC && !MC.done)
     || (/^#diagnostic-/.test(h) && typeof DG !== 'undefined' && DG && !DG.done));
 }
+/* Course search for the chat. The learner's own words come first, so a question about another lesson is answered from
+   that lesson (asking about summative assessment while reading Lesson 1 finds the assessment lesson). The page on screen
+   is added only when the question is short or points at it ("explain this", "why?"). */
+function hdSearch(c, text, X){
+  const keep = R => R.filter(x => !(X.hintOnly && x.d.qi === X.qi)).slice(0, 5);
+  const ctx = `${text} ${X.lesson ? X.lesson.title : ''} ${X.q ? X.q.q : ''}`, words = toks(text);
+  if (words.length >= 2 && !/\b(this|that|it|here|esto|eso)\b/i.test(text)) { const R = keep(passages(c, text, 8)); if (R.length) return R; }
+  return keep(passages(c, ctx, 8));
+}
 function hdCtx(){
   let h = ''; try { h = decodeURIComponent(location.hash.slice(1)); } catch (e) {}
   const X = {c:null, li:null, lesson:null, q:null, qi:null, it:null, answered:false, picked:null, onPage:false};
@@ -156,7 +165,7 @@ async function hdAnswer(role, text){
   if (role === 'counselor') { const pl = hdPlan(); ctx = 'LEARNER PLAN:\n' + (pl.text || 'No classes chosen yet.'); if (c) ctx += `\nCourse on screen: ${c.title}`; }
   else {
     if (!c && role !== 'advisor') return {html:`<p>${esc(tx('Which course is this about? Pick one above and ask again.', '¿De qué curso se trata? Elige uno arriba y pregunta otra vez.'))}</p>`, eng:'offline', pick:true};
-    if (c) { R = passages(c, `${text} ${X.lesson ? X.lesson.title : ''} ${X.q ? X.q.q : ''}`, 6).filter(x => !(X.hintOnly && x.d.qi === X.qi)).slice(0, 5); ctx = ctxText(R); }
+    if (c) { R = hdSearch(c, text, X); ctx = ctxText(R); }
     if (X.lesson) extra += `The learner is reading Lesson ${X.li + 1}: ${X.lesson.title}.\n`;
     if (X.q && X.hintOnly) extra += `CURRENT PRACTICE QUESTION (not answered yet): ${X.q.q}\nChoices: ${X.q.choices.join(' | ')}\n`;
     if (X.q && !X.hintOnly) extra += `PRACTICE QUESTION THE LEARNER JUST ANSWERED: ${X.q.q}\nChoices: ${X.q.choices.join(' | ')}\nLearner chose: ${X.picked >= 0 ? X.q.choices[X.picked] : 'a typed answer'}\nCorrect answer: ${X.q.choices[X.q.answer]}\nExplanation: ${X.q.explanation}\n`;

@@ -13,7 +13,7 @@ NOTE = ("Score yourself from 4 (high) to 1 (low). NBPTS scores each exercise on 
 META = {
     "id": "nbpts_ens",
     "schema": 2,
-    "title": "National Board for Gifted, Part 1: Component 1 (Exceptional Needs Specialist)",
+    "title": "National Board for Gifted, Part 1: The Component 1 Test",
     "tagline": "Part 1 of McLearn's National Board for Gifted path: a complete study program for Component 1 of the Exceptional Needs Specialist certificate, with a gifted and talented focus. There is no separate National Board gifted certificate: gifted and talented teachers earn the Exceptional Needs Specialist certificate, and this McLearn path focuses on the gifted and talented specialty area.",
     "description": (
         "A complete, full-length study program for Component 1 (Content Knowledge) of National Board Certification in "

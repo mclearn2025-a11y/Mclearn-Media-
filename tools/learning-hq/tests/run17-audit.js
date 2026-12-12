@@ -19,7 +19,7 @@ const fs = require('fs');
   let t = await txt();
   ok('home asks the goal first', /What would you like to accomplish\?/.test(t));
   ok('home shows the five goals', await p.$$eval('.aim', l => l.length) === 5);
-  ok('home introduces all three divisions for a new learner', await p.$$eval('.divs .div', l => l.length) === 3);
+  ok('home shows the six schools, not the old divisions, for a new learner', await p.$$eval('.divs .div', l => l.length) === 0 && await p.$$eval('.schools .school', l => l.length) >= 6);
   ok('no zero counters for a new learner', await p.$$eval('.stats .stat', l => l.length) === 0);
   const recDivs = await p.$$eval('.grid .card', l => l.map(c => c.className));
   ok('recommendations include an original course', recDivs.some(c => /orig/.test(c)) || (await txt()).includes('McLearn original'), recDivs);
@@ -50,6 +50,7 @@ const fs = require('fs');
 
   // Test length: labeled honestly
   await p.goto(U + '#course-praxis5358'); await p.waitForTimeout(2500); await noTour();
+  await p.evaluate(() => document.querySelectorAll('details.wf-fold').forEach(d => d.open = true));   // walkfix.js folds reference sections
   t = await txt();
   ok('full-length exam is 120 questions', /Start the full-length exam \(120 questions/.test(t));
   ok('half-length labeled as shorter', /Half-length practice \(60 questions, shorter than the real test/.test(t), t.match(/Half-length[^\n]*/));
@@ -57,6 +58,7 @@ const fs = require('fs');
   ok('verification stamp shows spec, date and next review', /Verification status/.test(t) && /Aligned to: ETS Praxis Gifted Education \(5358\) Study Companion/.test(t) && /Next review:/.test(t) && /Not yet reviewed by an outside subject-matter expert/.test(t));
   ok('course status is Preview while no review is recorded', /Course status: Preview/.test(t) && !/Verified Alignment\s*Checked line by line/.test(t) && /still needs for the next level/.test(t));
   await p.goto(U + '#course-filmmaking'); await p.waitForTimeout(2000); await noTour();
+  await p.evaluate(() => document.querySelectorAll('details.wf-fold').forEach(d => d.open = true));
   ok('original course stamp says it has its own syllabus', /Original McLearn Media course, written to its own published syllabus/.test(await txt()));
 
   // Help, Privacy, Terms agree

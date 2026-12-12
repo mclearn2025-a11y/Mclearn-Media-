@@ -309,7 +309,7 @@ function recList(n){
   while (out.length < n && (a.length || o.length)) { if (o.length) out.push(o.shift()); if (out.length < n && a.length) out.push(a.shift()); }
   return out;
 }
-/* Goal-first start: what the learner wants to accomplish, mapped to interests in all three divisions. */
+/* Goal-first start: what the learner wants to accomplish, mapped to interests in every school. */
 const AIMS = [['academic', 'Academic success', 'College entrance tests, teacher licensing exams and high school history', ['college', 'teaching', 'history']],
   ['career', 'Career preparation', 'Workplace skills, AI tools and leading people', ['career', 'technology', 'leadership']],
   ['business', 'Business ownership', 'Start, run and grow a business', ['business', 'leadership']],
@@ -317,7 +317,7 @@ const AIMS = [['academic', 'Academic success', 'College entrance tests, teacher 
   ['money', 'Money skills', 'Budgeting, credit, paying for college, investing and taxes', ['finance']]];
 const aimBox = () => { const a = AIMS.find(x => x[0] === S.aim);
   if (a) return `<p class="small aim-now">Your goal: <b>${esc(a[1])}</b>. <button class="link ilink" data-act="aimClear">Change goal</button></p>`;
-  return `<section class="band aims" aria-labelledby="aimh"><h2 id="aimh">What would you like to accomplish?</h2><p class="muted">Choose a destination and we'll match courses from all three divisions. You can change it any time.</p>
+  return `<section class="band aims" aria-labelledby="aimh"><h2 id="aimh">What would you like to accomplish?</h2><p class="muted">Choose a destination and we'll match courses from every school. You can change it any time.</p>
     <div class="aimgrid">${AIMS.map(([k, t, d]) => `<button class="aim" data-act="aim" data-k="${k}"><b>${esc(t)}</b><span>${esc(d)}</span></button>`).join('')}</div></section>`; };
 
 /* ===================== Icons & picture ===================== */
