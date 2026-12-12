@@ -1,0 +1,16 @@
+# Generated from drafts/src9010-items (gen.py). National Board ENS Component 1 practice items, McLearn originals.
+CAT = 'Knowledge of Students and Knowledge of Philosophy, History, and Law'
+Q = [
+('A third grader finishes grade-level math assignments in a third of the time other students need and then distracts classmates. What is the most responsible first step for the teacher?',
+ ['Check accuracy and mastery, then gather evidence', 'Give the student extra worksheets of the same kind', 'Tell the family the student is probably gifted', 'Have the student tutor classmates every day'], 0, 'Before changing anything, check whether the work is accurate and already mastered, then gather evidence of readiness for more challenge.'),
+('A teacher writes four notes about a student. Which note is an observation rather than an inference or a judgment?',
+ ['He explained two different methods for problem eight', 'He clearly understands the whole unit already', 'He is bored by the pace of the class', 'He is one of the gifted kids in this room'], 0, 'An observation records what the student did or said in specific, measurable terms.'),
+('A fifth grader is still learning English and writes short, simple science reports, but she builds models and explains them with sophisticated reasoning. What should the teacher do?',
+ ['Gather evidence in several forms while supporting her English', 'Judge her science ability mainly by her written reports', 'Refer her at once for a gifted placement decision', 'Wait until her English is fluent before noticing strengths'], 0, 'Gather evidence through several ways of showing understanding while supporting language development; one modality is not the whole picture.'),
+('A seventh grader asks probing questions and argues about classroom rules. What can the teacher responsibly conclude from this behavior alone?',
+ ['It does not show giftedness or any diagnosis by itself', 'It shows the student is gifted and should be accelerated', 'It shows the student has oppositional defiant disorder', 'It shows the student should be removed from advanced work'], 0, 'Behavior alone establishes neither giftedness nor a diagnosis; investigate the task, the setting and the pattern over time.'),
+('A gifted student produces advanced work but becomes upset whenever the teacher corrects an error. Which response is most appropriate?',
+ ['Keep the challenge and teach ways to handle feedback', 'Stop correcting errors so the student stays calm', "Ignore the reaction because the student's work is advanced", 'Lower the difficulty of the work for several weeks'], 0, 'Keep the challenge and teach strategies for receiving feedback; lowering expectations or ignoring the emotional need both fail the student.'),
+("A teacher suspects a student with strong reasoning may also have a learning disability in reading. A colleague says, 'She can't have a disability; she's too smart.' The best response is that",
+ ['ability and disability can coexist, so both should be explored', 'the colleague is right, because strong reasoning rules it out', 'the teacher should diagnose the disability from work samples', 'the reading problem proves she is not gifted after all'], 0, 'Advanced ability and disability can coexist (twice-exceptional learners); each concern goes through the proper evaluation process.'),
+]

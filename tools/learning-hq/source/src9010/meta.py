@@ -81,7 +81,7 @@ META = {
     "legalNotice": {"date": "2026-12-10", "text": "Laws, regulations and federal guidance change. This lesson describes them as of the date shown; check the current text with your state and district before acting on it. It is study material, not legal advice.",
                     "lessons": ["History of special and gifted education and landmark cases", "IDEA principles, IEPs and procedural safeguards", "Section 504, the ADA, ESSA, discipline and gifted law", "Confidentiality, FERPA and ethical practice"]},
     "finalTest": {"count": 45, "note": "Not shown to learners. Exam courses use the timed practice exam instead, which has the same number of selected-response items, time limit and written exercises as the real component."},
-    "bankSegments": [257, 480],
+    "bankSegments": [257, 480, 486],
     "written": [
         {"kind": "numeracy", "title": "Measuring length with a second grader who is gifted and has dysgraphia",
          "minutes": 30, "points": 4,
