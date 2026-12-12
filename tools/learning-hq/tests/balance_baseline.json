@@ -110,5 +110,9 @@
  "workkeys": {
   "long": 18.8,
   "scen": 90.7
+ },
+ "nbpts_ens_portfolio": {
+  "long": 1.7,
+  "scen": 37.5
  }
 }

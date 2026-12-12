@@ -115,6 +115,12 @@ The real test has 90 selected-response questions and three written responses in 
 How to use it: take the diagnostic, then follow the lessons in order. Each one has a classroom example, a quick check and a task you can use with real readers. Practice the written tasks before test day, review what you miss every day, and take the full practice exam when your scores are steady.
 This is independent study material, not made by or connected to ETS, and it does not grant a license or an official score. Let's get reading.`},
 
+  nbpts_ens_portfolio:{en:`Welcome to the National Board Exceptional Needs portfolio guide, Components 2, 3 and 4, from McLearn Media.
+This course is for teachers working toward National Board Certification in Exceptional Needs, with examples from the Gifted and Talented specialty area. Together, the three portfolio components count for 60 percent of your score, and Component 3 alone counts for 30 percent.
+Eight units walk you through how the portfolio is scored, Component 2 on differentiating for one featured student, Component 3 on your two classroom videos, Component 4 on assessment, learning communities and reflection, and a plan for the whole year.
+Every lesson has examples, practice tasks and a quick check, and there is a 120-question review bank that explains every wrong answer.
+One rule matters a lot: the National Board does not let AI tools draft, translate or give feedback on your submissions. Use this course to learn the requirements, then write every word yourself, and never paste your drafts into McLearn's help chat or any other AI tool.
+This is independent study material, not made by or connected to the National Board for Professional Teaching Standards, and it does not grant certification or an official score. Let's begin.`},
   nbpts_ens:{en:`Welcome to National Board Exceptional Needs Specialist, Component 1, from McLearn Media.
 This course is for special educators and gifted education teachers working toward National Board Certification in Exceptional Needs. Component 1 is the content knowledge part, taken at a testing center.
 Eight units follow the twelve Exceptional Needs Standards: knowing your students, history and law, diversity and families, communication, social development and behavior, assessment, curriculum and numeracy, and collaboration and reflective practice.

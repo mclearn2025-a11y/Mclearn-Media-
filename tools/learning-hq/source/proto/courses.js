@@ -470,6 +470,23 @@ Data informs flexible small-group instruction—matching intervention directly t
   },
 
   {
+    id:"nbpts_ens_portfolio",
+    division:"academic",
+    category:"Educator preparation",
+    title:"National Board Exceptional Needs (Gifted): Portfolio Components 2, 3 and 4",
+    description:"A step-by-step guide to the National Board Exceptional Needs portfolio for teachers of gifted students: scoring and the 110 standard, Component 2 differentiation, Component 3 videos and Component 4 assessment and reflection.",
+    level:"Advanced",
+    duration:20,
+    lessons:[
+      {
+        title:"How the portfolio works",
+        content:`Components 2, 3 and 4 are portfolio entries you prepare in your own classroom. Component 2 counts for 15 percent, Component 3 for 30 percent and Component 4 for 15 percent of the total score.`,
+        objective:"Describe the weights and scoring of the three portfolio components."
+      }
+    ]
+  },
+
+  {
     id:"praxis_plt",
     division:"academic",
     category:"Educator preparation",
