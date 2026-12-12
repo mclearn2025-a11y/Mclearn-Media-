@@ -146,3 +146,8 @@ S.place {code, asked, at}. PLACES in states.js holds official links for 50 state
 holds the passing scores ETS publishes (refresh: `cd source && python3 -I ets_scores.py`). Mississippi keeps its
 detailed pages (#mississippi, #homelaw, MS aid); other states get official links, never guessed numbers.
 Test: tests/run25-states.js.
+
+## Front page and ad kit
+- `learn/welcome.html` is the McLearn front page (brand, six schools, featured courses, a real practice question, what prep costs, Made by McLearn). It is built by `source/welcome.py`, which `buildpage.py` runs on every build, so its counts always match the course files. Edit the headline, featured courses and McLearn's own products at the top of `welcome.py`.
+- First-time visitors (no saved McLearn data, no `#page` in the address) are sent there by the first-paint script in `shell.html`. Add `?app` to the address to skip it. Returning learners always land on their own Home.
+- Social banners: `python3 -I tools/learning-hq/adkit/adkit.py /tmp/ads && node tools/learning-hq/adkit/shoot.js /tmp/ads learn/brand`. Rerun after courses or prices change.

@@ -21,6 +21,11 @@
 <link rel="icon" href="icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <script>
+/* First visit: a device with no saved McLearn data that opens the bare app address goes to the McLearn front page
+   (welcome.html, built by welcome.py). Any #page, ?app, installed mode or an automated test browser skips this. */
+(function(){try{if(!location.hash&&!/[?&]app\b/.test(location.search)&&!navigator.webdriver&&!(window.matchMedia&&matchMedia('(display-mode: standalone)').matches)&&!navigator.standalone&&!localStorage.getItem('mclearn_learning_headquarters_v1')&&!localStorage.getItem('mclearn_welcomed'))location.replace('welcome.html');}catch(e){}})();
+</script>
+<script>
 /* Before first paint: match the device's light/dark setting and the learner's saved text size; detect iPhone/iPad and installed mode. */
 (function(){try{var d=document.documentElement,s=JSON.parse(localStorage.getItem('mclearn_learning_headquarters_v1')||'{}')||{},t=s.theme||'system',mm=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches;
 d.setAttribute('data-theme',t==='dark'||(t==='system'&&mm)?'dark':'light');if(s.textSize==='large'||s.textSize==='xlarge')d.setAttribute('data-text',s.textSize);
@@ -1471,7 +1476,7 @@ label.chk{display:flex;gap:10px;align-items:flex-start;font-weight:normal}label.
     <div class="tools"><span class="offline-badge" role="status"></span><button class="ibtn" id="themeBtn" aria-label="Switch light or dark appearance"></button><a class="who" id="who" href="#preferences" aria-label="Profile and settings"></a></div>
   </header>
   <main id="main" tabindex="-1"><p>Loading McLearn Media Learning Headquarters…</p><noscript><p>McLearn Media Learning Headquarters is a free learning app with academic and exam-prep courses and original McLearn Media courses. Please turn on JavaScript to use it.</p></noscript></main>
-  <footer class="foot"><p class="contact"><b>McLearn Media</b> · Learning Headquarters · Brandon, Mississippi<br><a href="mailto:mclearn2025@gmail.com">mclearn2025@gmail.com</a> · <a href="tel:+16017325049">601-732-5049</a></p>© <span id="year"></span> McLearn Media. All rights reserved. Learning for knowledge, growth and opportunity.<br>
+  <footer class="foot"><p class="contact"><b>McLearn Media</b> · Learning Headquarters · Brandon, Mississippi · <a href="welcome.html">About McLearn</a><br><a href="mailto:mclearn2025@gmail.com">mclearn2025@gmail.com</a> · <a href="tel:+16017325049">601-732-5049</a></p>© <span id="year"></span> McLearn Media. All rights reserved. Learning for knowledge, growth and opportunity.<br>
   Educational content is for learning and preparation. Exam programs are independent study materials, not affiliated with or endorsed by ETS, Pearson, ACT or College Board. Praxis is a registered trademark of ETS, ACT of ACT Education Corp. and SAT of College Board; all trademarks belong to their owners. Requirements and standards change; confirm them with the official organization. Course Completion Records are personal records, not accredited, and are not certifications, licenses or academic credit. No score or pass is guaranteed.<br><a href="#terms">Terms of Use</a> · <a href="#privacy">Privacy</a> · <a href="#request">Request a class</a> · <a href="#mississippi">Mississippi pathways</a> · <a href="#classkit">Class kit</a> · <a href="#help">Help</a></footer>
 </div>
 </div>

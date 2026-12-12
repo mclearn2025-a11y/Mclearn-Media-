@@ -1,7 +1,7 @@
 "use strict";
 // Offline support for McLearn Media Learning HQ. Bump VERSION on every release.
-const VERSION = "mclearn-hq-v258-2026-12-12-walkthrough-fixes";
-const CORE = ["./", "./index.html", "./app-891497acb5a9.js", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "./icon.svg", "./fonts/inter-latin-wght-normal.woff2", "./fonts/fraunces-latin-wght-normal.woff2", "./media.json"];
+const VERSION = "mclearn-hq-v259-2026-12-12-front-page";
+const CORE = ["./", "./index.html", "./welcome.html", "./app-891497acb5a9.js", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "./icon.svg", "./fonts/inter-latin-wght-normal.woff2", "./fonts/fraunces-latin-wght-normal.woff2", "./media.json"];
 // Course files are not downloaded at install. Each one is cached the first time a learner opens it, and courses
 // already cached are carried into the new cache on every update, so offline study keeps working.
 
@@ -35,8 +35,10 @@ self.addEventListener("fetch", e => {
     return;
   }
   if (req.mode === "navigate") {
-    e.respondWith(fetch(req).then(r => { const copy = r.clone(); caches.open(VERSION).then(c => c.put("./index.html", copy)); return r; })
-      .catch(() => caches.match("./index.html")));
+    // The front page (welcome.html, or /welcome once the host drops .html) is kept under its own name, never as the app.
+    const key = /\/welcome(\.html)?$/.test(url.pathname) ? "./welcome.html" : "./index.html";
+    e.respondWith(fetch(req).then(r => { if (r && r.ok && !r.redirected) { const copy = r.clone(); caches.open(VERSION).then(c => c.put(key, copy)); } return r; })
+      .catch(() => caches.match(key).then(hit => hit || caches.match("./index.html"))));
     return;
   }
   e.respondWith(caches.match(req).then(hit => hit || fetch(req).then(r => {

@@ -32,3 +32,7 @@ else:
         if t2!=t: open(sw,'w').write(t2)
 open(sys.argv[1],'w').write(out)
 print(len(out))
+# The McLearn front page (welcome.html) is rebuilt next to the app so its course counts always match.
+if '--inline' not in sys.argv and os.path.exists(os.path.join(_here,'welcome.py')):
+    _ws=importlib.util.spec_from_file_location('welcome', os.path.join(_here,'welcome.py')); _w=importlib.util.module_from_spec(_ws); _ws.loader.exec_module(_w)
+    _w.build(os.path.join(os.path.dirname(os.path.abspath(sys.argv[1])),'welcome.html'))
