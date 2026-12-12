@@ -3555,11 +3555,16 @@ const aiPanel = (text, id) => `<div class="aipanel"><label for="${id}">Your ques
   ${navigator.share ? '<button class="btn sm quiet aigo" data-act="aiShare">Send to an app on this device</button>' : ''}</div>
   <div class="row" style="margin-top:8px"><button class="btn sm ghost" data-act="aiHelp">Search McLearn help</button><button class="btn sm ghost" data-act="aiCopy">Copy question</button></div>
   <p class="tiny muted" style="margin-top:8px">Free and optional. Your question opens in the service you choose, in your own browser or app, under its terms. Nothing is sent before you choose. AI can be wrong: check important facts against your lesson and official sources.</p></div>`;
+/* National Board portfolio courses: NBPTS forbids AI drafting, translating or giving feedback on submissions. */
+const AI_NO_DRAFT = {nbpts_ens_portfolio:1};
+const aiNoDraft = c => !!(c && AI_NO_DRAFT[c.id]);
+const aiRuleNote = () => `<p class="note small hdrule"><b>${esc(tx('National Board rule:', 'Regla del National Board:'))}</b> ${esc(tx('AI may not draft, translate, edit or give feedback on your portfolio writing, forms or evidence. Never paste your drafts or student work into any AI tool, including this help chat. Asking about the requirements in this course is fine.', 'La IA no puede redactar, traducir, editar ni comentar tu portafolio, formularios o evidencia. Nunca pegues tus borradores ni trabajos de estudiantes en ninguna herramienta de IA, incluido este chat. Preguntar sobre los requisitos del curso sí está permitido.'))}</p>`;
+const aiHashCourse = () => { const m = location.hash.match(/^#[a-z]+-(.+?)(?:-\d+)?$/); return m && typeof bySlug === 'function' ? bySlug(m[1]) : null; };
 const aiText = b => { const t = b.closest('.aipanel') && b.closest('.aipanel').querySelector('.aiq'); return t ? t.value.trim() : ''; };
 function aiOnline(){ if (navigator.onLine === false) { toast('You are offline. Ask AI works when you are back online.'); return false; } return true; }
 function openAsk(text){
   const m = document.createElement('div'); m.className = 'modal';
-  m.innerHTML = `<div role="dialog" aria-modal="true" aria-labelledby="aih" style="max-width:560px"><h2 id="aih">Ask AI</h2>${aiPanel(text, 'aim')}<div class="row" style="margin-top:12px"><button class="btn quiet" data-close>Close</button></div></div>`;
+  m.innerHTML = `<div role="dialog" aria-modal="true" aria-labelledby="aih" style="max-width:560px"><h2 id="aih">Ask AI</h2>${aiNoDraft(aiHashCourse()) ? aiRuleNote() : ''}${aiPanel(text, 'aim')}<div class="row" style="margin-top:12px"><button class="btn quiet" data-close>Close</button></div></div>`;
   const prev = document.activeElement, close = () => { m.remove(); document.removeEventListener('keydown', key); if (prev && prev.focus) prev.focus({preventScroll:true}); };
   const key = e => { if (e.key === 'Escape') close(); };
   m.addEventListener('click', e => { if (e.target === m || e.target.closest('[data-close]')) close(); if (e.target.closest('[data-act=aiHelp]')) close(); });
@@ -11947,6 +11952,8 @@ const HD_DEVICE_ROLE = {
   advisor:'ROLE: You are an automated academic and career pathway advisor. Never state licensing rules, required tests or passing scores as fact unless the passages give them. Always end by naming the official place to confirm.'
 };
 const HD_HINT = 'The learner is in the middle of an unanswered practice question. Do NOT say which choice is correct, do not narrow it to one choice, and do not solve it for them, even if asked. Give one hint or one guiding question at a time.';
+const HD_DRAFT = /\b(write|draft|rewrite|re-write|edit|proofread|revise|improve|polish|fix|translate|review|critique|feedback|grade|score|evaluate|check)\b.{0,60}\b(my|our)\b.{0,40}\b(commentary|draft|entry|portfolio|profile|reflection|response|paragraph|essay|form|writing|analysis|section|answer|submission|evidence|component)\b|\b(redacta|escribe|reescribe|corrige|revisa|mejora|traduce|eval[uú]a|califica)\b.{0,60}\b(mi|mis)\b/i;
+const HD_PORTFOLIO = 'NATIONAL BOARD PORTFOLIO RULE: The learner is in a National Board portfolio course. The National Board forbids AI from drafting, rewriting, editing, translating, scoring or giving feedback on any portfolio writing, form, plan or evidence. Only explain the requirements and lesson content in general terms. If asked to write, improve, review or score any part of their submission, or if the message contains their draft, politely decline and suggest a colleague or candidate support provider.';
 async function hdAnswer(role, text){
   if (HD_SELF.test(text)) return {html:hdSafeReply(), eng:'safety'};
   const X = hdCtx(), c = X.c;
@@ -11963,6 +11970,11 @@ async function hdAnswer(role, text){
     if (X.q && !X.hintOnly) extra += `PRACTICE QUESTION THE LEARNER JUST ANSWERED: ${X.q.q}\nChoices: ${X.q.choices.join(' | ')}\nLearner chose: ${X.picked >= 0 ? X.q.choices[X.picked] : 'a typed answer'}\nCorrect answer: ${X.q.choices[X.q.answer]}\nExplanation: ${X.q.explanation}\n`;
     if (role === 'advisor' && typeof myPlaceName === 'function' && myPlaceName()) extra += `Learner's state or territory: ${myPlaceName()}.\n`;
     if (role === 'advisor' && c && typeof EXAMS !== 'undefined' && EXAMS[c.id]) { const E = EXAMS[c.id]; extra += `EXAM FACTS FROM THE COURSE: ${E.name || ''}. ${E.pass || ''} Official pages: ${(E.official || []).map(o => o[0] + ' ' + o[1]).join('; ')}\n`; }
+  }
+  /* National Board portfolio: decline drafting, editing, translating or critiquing portfolio writing (NBPTS rule). */
+  if (c && aiNoDraft(c)) {
+    if (HD_DRAFT.test(text) || text.length > 350) return {html:`<p>${esc(tx('I can\'t help with that one. The National Board does not allow AI to draft, rewrite, edit, translate or give feedback on portfolio writing, forms or evidence, so I won\'t look at or write any part of your submission.', 'No puedo ayudar con eso. El National Board no permite que la IA redacte, reescriba, edite, traduzca ni comente textos, formularios o evidencia del portafolio, así que no reviso ni escribo ninguna parte de tu entrega.'))}</p><p>${esc(tx('What I can do: explain a requirement, a rubric idea or a lesson in this course. For feedback on your draft, ask a colleague or a National Board candidate support provider, who must also follow the National Board\'s ethics rules.', 'Lo que sí puedo hacer: explicar un requisito, una idea de la rúbrica o una lección del curso. Para comentarios sobre tu borrador, pide ayuda a un colega o a un programa de apoyo a candidatos, que también debe seguir las reglas éticas del National Board.'))}</p>`, eng:'offline'};
+    extra += `${HD_PORTFOLIO}\n`;
   }
   /* Offline-first shortcuts: a hint request on an unanswered question always uses the course's own safe hints. */
   if (X.hintOnly && role === 'tutor' && /^(give me a )?hint|pista|another hint|otra pista/i.test(text.trim())) return {html:hdHint(X), eng:'offline'};
@@ -12025,6 +12037,7 @@ function hdBody(){
   return `<p class="hdintro small">${esc(tx(R.d[0], R.d[1]))}</p>
   ${here && HD.useCtx ? `<div class="hdctx small"><span>${esc(tx('Helping with', 'Ayudando con'))}: <b>${esc(here)}</b></span><button class="link tiny" data-act="hdCtxToggle">${esc(tx('Don\'t use this page', 'No usar esta página'))}</button></div>`
     : !HD.useCtx ? `<div class="hdctx small"><span>${esc(tx('Not using the page you are on.', 'Sin usar la página en la que estás.'))}</span><button class="link tiny" data-act="hdCtxToggle">${esc(tx('Use this page', 'Usar esta página'))}</button></div>` : ''}
+  ${X.c && aiNoDraft(X.c) && r !== 'teacher' ? aiRuleNote() : ''}
   ${(r === 'professor' || r === 'tutor' || r === 'advisor') && !(X.onPage && X.c) ? hdCoursePick(X) : ''}
   <div class="hdlog" id="hdlog" aria-live="polite" aria-relevant="additions">${L.length ? hdMsgs(r) : `<p class="muted small">${esc(tx('Ask anything, or tap a suggestion:', 'Pregunta lo que quieras o toca una sugerencia:'))}</p>`}</div>
   ${st.length ? `<div class="chips hdchips">${st.map(s => `<button class="chip" data-act="hdAsk" data-q="${esc(s)}">${esc(s)}</button>`).join('')}</div>` : ''}

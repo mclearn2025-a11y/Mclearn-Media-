@@ -81,11 +81,16 @@ const aiPanel = (text, id) => `<div class="aipanel"><label for="${id}">Your ques
   ${navigator.share ? '<button class="btn sm quiet aigo" data-act="aiShare">Send to an app on this device</button>' : ''}</div>
   <div class="row" style="margin-top:8px"><button class="btn sm ghost" data-act="aiHelp">Search McLearn help</button><button class="btn sm ghost" data-act="aiCopy">Copy question</button></div>
   <p class="tiny muted" style="margin-top:8px">Free and optional. Your question opens in the service you choose, in your own browser or app, under its terms. Nothing is sent before you choose. AI can be wrong: check important facts against your lesson and official sources.</p></div>`;
+/* National Board portfolio courses: NBPTS forbids AI drafting, translating or giving feedback on submissions. */
+const AI_NO_DRAFT = {nbpts_ens_portfolio:1};
+const aiNoDraft = c => !!(c && AI_NO_DRAFT[c.id]);
+const aiRuleNote = () => `<p class="note small hdrule"><b>${esc(tx('National Board rule:', 'Regla del National Board:'))}</b> ${esc(tx('AI may not draft, translate, edit or give feedback on your portfolio writing, forms or evidence. Never paste your drafts or student work into any AI tool, including this help chat. Asking about the requirements in this course is fine.', 'La IA no puede redactar, traducir, editar ni comentar tu portafolio, formularios o evidencia. Nunca pegues tus borradores ni trabajos de estudiantes en ninguna herramienta de IA, incluido este chat. Preguntar sobre los requisitos del curso sí está permitido.'))}</p>`;
+const aiHashCourse = () => { const m = location.hash.match(/^#[a-z]+-(.+?)(?:-\d+)?$/); return m && typeof bySlug === 'function' ? bySlug(m[1]) : null; };
 const aiText = b => { const t = b.closest('.aipanel') && b.closest('.aipanel').querySelector('.aiq'); return t ? t.value.trim() : ''; };
 function aiOnline(){ if (navigator.onLine === false) { toast('You are offline. Ask AI works when you are back online.'); return false; } return true; }
 function openAsk(text){
   const m = document.createElement('div'); m.className = 'modal';
-  m.innerHTML = `<div role="dialog" aria-modal="true" aria-labelledby="aih" style="max-width:560px"><h2 id="aih">Ask AI</h2>${aiPanel(text, 'aim')}<div class="row" style="margin-top:12px"><button class="btn quiet" data-close>Close</button></div></div>`;
+  m.innerHTML = `<div role="dialog" aria-modal="true" aria-labelledby="aih" style="max-width:560px"><h2 id="aih">Ask AI</h2>${aiNoDraft(aiHashCourse()) ? aiRuleNote() : ''}${aiPanel(text, 'aim')}<div class="row" style="margin-top:12px"><button class="btn quiet" data-close>Close</button></div></div>`;
   const prev = document.activeElement, close = () => { m.remove(); document.removeEventListener('keydown', key); if (prev && prev.focus) prev.focus({preventScroll:true}); };
   const key = e => { if (e.key === 'Escape') close(); };
   m.addEventListener('click', e => { if (e.target === m || e.target.closest('[data-close]')) close(); if (e.target.closest('[data-act=aiHelp]')) close(); });
