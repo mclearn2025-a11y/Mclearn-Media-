@@ -57,3 +57,13 @@ Quality is checked by automated tests on every update (tests/check_content.py, c
 - **Hints.** Untimed practice questions offer up to two hints: the first worked step when the question has one, then ruling out a wrong choice with its why-not reason. A hint never names the right answer, never uses a reason that mentions it, and always leaves at least two choices. No hints in timed exams, the diagnostic or unit mastery checks.
 - **Unit mastery checks.** Each unit has a 10-question check (the unit's quick checks mixed with practice questions on the same topics); 80% masters it. A later unit recommends passing the earlier unit's check first, with "Continue with this unit anyway". It is a recommendation, never a lock.
 - **Was this lesson clear?** Yes / Partly / No after every lesson, saved on the device. A confusing lesson can be sent through Report a problem (saved in the learner's reports and opened in their own email app). Read these reports when revising a lesson.
+
+## Teaching layer: talk, think, apply (added 2026-12-12, src<tag>/teach*.py, source/teach.js)
+Lessons must teach the way a good teacher talks, not read like a handbook. Every original course lesson carries:
+- **Let's talk**: a warm, second-person opener before Teach me. Why this matters to you, an everyday comparison, and the lesson's main jargon explained in plain words.
+- **Jargon helper**: the first use of each key term in Teach me is a tap-to-see plain definition (automatic from the lesson's key terms).
+- **Another real-life example**: a second, everyday example after Show me. People in examples are made-up composites; never invent real businesses, figures or quotes.
+- **Think it through**: two open "what do you think, and why?" questions with a private answer box and "What a strong answer includes", plus one **What would you do?** situation with three or four plausible choices (the best choice may not be the longest; merge.py checks this and rotates choice order).
+- **Apply it** adds a **You're done when** checklist (2+ criteria) and a **Reflect** question.
+- **Watch it done**: one YouTube search phrase per lesson (never a link to one video), with the check-accuracy note.
+- The narrated slide video talks through the opener, the second example, a pause-and-think question and the Apply task.

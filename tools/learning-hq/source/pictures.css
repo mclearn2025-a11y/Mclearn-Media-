@@ -71,3 +71,19 @@
 .vlinks{margin:12px 0 0}.vlinks li{margin-bottom:6px}
 @media print{.pic-zoom,.sv,.sv-start{display:none}}
 @media (forced-colors:active){.pic svg *{forced-color-adjust:auto}.sv-stage{background:Canvas;color:CanvasText}}
+
+/* ===== Teaching layer (teach.js): Let's talk, jargon helper, think it through, done-when checklist ===== */
+.teach-talk{margin:18px 0 22px;padding:16px 18px;border-radius:14px;background:var(--brand-soft, rgba(154,67,32,.08));border-left:4px solid var(--brand, #9a4320);font-size:1.04em}
+.teach-talk p:last-child{margin-bottom:0}
+.teach-kicker{margin:0 0 6px;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;color:var(--brand, #9a4320)}
+.term-tip .term-btn{all:unset;cursor:pointer;color:inherit;font-weight:600;border-bottom:2px dotted var(--brand, #9a4320);line-height:1.2}
+.term-tip .term-btn:focus-visible{outline:2px solid var(--brand, #9a4320);outline-offset:2px;border-radius:3px}
+.term-tip .term-def{color:var(--muted);font-style:italic}
+.teach-q textarea,.teach-apply textarea{width:100%;min-height:4.5em}
+.teach-decide{margin-top:12px}
+.teach-done{list-style:none;padding:0;margin:4px 0}
+.teach-done li{display:flex;gap:10px;align-items:flex-start;padding:6px 0;border-bottom:1px solid var(--line)}
+.teach-done input{width:1.15em;height:1.15em;margin-top:.2em;flex:none}
+.teach-apply{margin:12px 0}
+@media (forced-colors: active){.term-tip .term-btn{border-bottom-color:LinkText}.teach-talk{border-left-color:Highlight}}
+@media print{.teach-q textarea,.teach-apply textarea{display:none}}

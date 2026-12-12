@@ -83,6 +83,36 @@ def build(tag):
             by_title[title]['content'] = by_title[title]['content'].rstrip() + '\n\n' + text.strip()
         print('  addenda: %d lessons extended' % len(add))
 
+    # Optional teach*.py: TEACH = {exact lesson title: {talk, example2, think: [[question, what a strong answer
+    # includes], ...], decide: {q, choices, answer, why}, done: [criterion, ...], reflect, watch}}. The teaching
+    # layer: a conversational opener, a second real-life example, open thinking questions, a "What would you do?"
+    # situation, an Apply checklist and reflection, and a per-lesson video search phrase (never a link).
+    tcount = 0
+    for path in sorted(glob.glob(os.path.join(folder, 'teach*.py'))):
+        teach = load(folder, os.path.basename(path)[:-3]).TEACH
+        for title, t in teach.items():
+            assert title in by_title, os.path.basename(path) + ' names an unknown lesson: ' + title
+            assert 'teach' not in by_title[title], 'lesson taught twice: ' + title
+            for k in ('talk', 'example2', 'reflect', 'watch'):
+                assert str(t.get(k, '')).strip(), '%s: missing %s' % (title, k)
+            assert '://' not in t['watch'], title + ': watch is a search phrase, not a link'
+            assert len(t['think']) >= 2 and all(len(x) == 2 and x[0].strip().endswith('?') and x[1].strip() for x in t['think']), title + ': think needs 2+ [question?, strong answer]'
+            assert len(t['done']) >= 2 and all(str(x).strip() for x in t['done']), title + ': done needs 2+ criteria'
+            d = t['decide']; ch = d['choices']
+            assert d['q'].strip() and len(ch) in (3, 4) and 0 <= d['answer'] < len(ch) and d['why'].strip(), title + ': decide'
+            assert len(set(ch)) == len(ch), title + ': decide has repeated choices'
+            longest_wrong = max(len(c) for j, c in enumerate(ch) if j != d['answer'])
+            assert len(ch[d['answer']]) <= 1.25 * longest_wrong + 5, title + ': decide key gives itself away by length'
+            # Rotate the choices by a fixed amount per lesson so the best answer is not always in the same place.
+            r = sum(map(ord, title)) % len(ch)
+            order = list(range(len(ch)))[r:] + list(range(len(ch)))[:r]
+            d = dict(d, choices=[ch[j] for j in order], answer=order.index(d['answer']))
+            by_title[title]['teach'] = {k: t[k] for k in ('talk', 'example2', 'think', 'done', 'reflect', 'watch')}
+            by_title[title]['teach']['decide'] = d
+            tcount += 1
+    if tcount:
+        print('  teaching layer: %d of %d lessons' % (tcount, len(by_title)))
+
     bank, passages = [], {}
     # A bank file (or spr.py) may list SPR = [question text, ...]: student-produced response items (SAT "type your
     # answer"); the app shows an answer box and matches the typed number to the keyed choice. A bank file may also

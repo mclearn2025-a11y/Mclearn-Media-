@@ -19,6 +19,8 @@ function buildSlides(c, i){
   S2.push({kind:'title', html:`<p class="sv-kicker">${e(c.title)}</p><h3>${e(l.title)}</h3><p>${T('Lesson', 'Lección')} ${i + 1} ${T('of', 'de')} ${c.lessons.length}${l.min ? ' · ' + T('about', 'unos') + ' ' + l.min + ' min' : ''}</p>`,
     say:T(`Welcome to McLearn Media. ${c.title}. Lesson ${i + 1}: ${l.title}.`, `Bienvenido a McLearn Media. ${c.title}. Lección ${i + 1}: ${l.title}.`)});
   if (l.objective) S2.push({kind:'goal', html:`<p class="sv-kicker">${T('Your goal', 'Tu meta')}</p><h3>${e(T('By the end, you will be able to ', 'Al final podrás ') + lowerFirst(l.objective))}</h3>`, say:T('By the end of this lesson, you will be able to ', 'Al final de esta lección podrás ') + lowerFirst(l.objective)});
+  const TT = l.teach && !es ? l.teach : null;
+  if (TT) { const t = clip(plain(TT.talk), 600); S2.push({kind:'talk', html:`<p class="sv-kicker">Let's talk</p><p style="font-size:clamp(.82rem,2.2cqi,1.3rem)">${e(t)}</p>`, say:t}); }
   const ideas = (typeof keyIdeas === 'function' ? keyIdeas(l, 6) : []).map(plain).filter(Boolean);
   const usedT = new Set();
   ideas.forEach((t, k) => { const term = terms.find(x => x.t && !usedT.has(x.t) && String(t).toLowerCase().includes(String(x.t).toLowerCase().replace(/\s*\(.*\)$/, ''))); if (term) usedT.add(term.t);
@@ -31,12 +33,15 @@ function buildSlides(c, i){
   S2.splice(Math.min(S2.length, 4), 0, ...topic);
   const ex = String(l.example || '').split(/\n\s*\n/).map(p => plain(p).trim()).filter(p => p && !/^%chart/.test(p));
   if (ex.length) { const txt = clip(ex.slice(0, 2).join(' '), 520); S2.push({kind:'example', html:`<p class="sv-kicker">${T('Show me: an example', 'Muéstrame: un ejemplo')}</p><p style="font-size:clamp(.8rem,2.15cqi,1.25rem)">${e(txt)}</p>`, say:T('Here is an example. ', 'Aquí hay un ejemplo. ') + txt}); }
+  if (TT) { const t = clip(plain(TT.example2), 520); S2.push({kind:'example', html:`<p class="sv-kicker">Another real-life example</p><p style="font-size:clamp(.8rem,2.15cqi,1.25rem)">${e(t)}</p>`, say:'Here is another example from everyday life. ' + t}); }
   if (terms.length) { const tt = terms.slice(0, 5); S2.push({kind:'terms', html:`<p class="sv-kicker">${T('Key terms', 'Términos clave')}</p><ul>${tt.map(x => `<li><b>${e(x.t)}</b>: ${e(clip(x.d, 110))}</li>`).join('')}</ul>`, say:T('Key terms to know. ', 'Términos clave. ') + tt.map(x => x.t + ': ' + clip(x.d, 160)).join('. ')}); }
   S2.push(...map);
   const q = (l.quiz || [])[0];
   if (q) { const L = 'ABCDE';
     S2.push({kind:'check', pause:5, html:`<p class="sv-kicker">${T('Check yourself: pause and choose', 'Compruébalo: pausa y elige')}</p><h3 style="font-size:clamp(.95rem,2.8cqi,1.7rem)">${e(clip(q.q, 260))}</h3><div class="sv-q">${q.choices.map((ch, n) => `<span class="opt-l">${L[n]}) ${e(clip(ch, 120))}</span>`).join('')}</div>`, say:T('Check yourself. ', 'Compruébalo. ') + q.q + ' ' + q.choices.map((ch, n) => L[n] + ': ' + ch).join('. ') + T('. Pause the video if you need more time.', '. Pausa el video si necesitas más tiempo.')});
     S2.push({kind:'answer', html:`<p class="sv-kicker">${T('The answer', 'La respuesta')}</p><div class="sv-q">${q.choices.map((ch, n) => `<span class="opt-l${n === q.answer ? ' right' : ''}">${L[n]}) ${e(clip(ch, 120))}${n === q.answer ? ' ✓' : ''}</span>`).join('')}</div><p style="margin-top:.6em">${e(clip(q.explanation, 260))}</p>`, say:T(`The answer is ${L[q.answer]}: ${q.choices[q.answer]}. `, `La respuesta es ${L[q.answer]}: ${q.choices[q.answer]}. `) + (q.explanation || '')}); }
+  if (TT) { const q0 = TT.think[0][0]; S2.push({kind:'check', pause:8, html:`<p class="sv-kicker">Think about it: pause the video</p><h3 style="font-size:clamp(.95rem,2.8cqi,1.7rem)">${e(q0)}</h3><p>Say your answer out loud or jot it down. Then press play.</p>`, say:'Now I want you to think. ' + q0 + ' Pause the video and say your answer out loud, or jot it down.'});
+    if (l.apply) S2.push({kind:'apply', html:`<p class="sv-kicker">Your turn: apply it</p><p style="font-size:clamp(.8rem,2.15cqi,1.25rem)">${e(clip(l.apply, 360))}</p><p class="tiny">${e(clip(TT.reflect, 200))}</p>`, say:'Your turn. ' + clip(l.apply, 360) + ' When you finish, reflect on this: ' + TT.reflect}); }
   S2.push({kind:'end', html:`<p class="sv-kicker">${T('Nice work', 'Buen trabajo')}</p><h3>${e(T('That was ', 'Eso fue ') + l.title)}</h3><p>${e(nx ? T('Next: ' + nx.title, 'Siguiente: ' + nx.title) : T('You have reached the last lesson. Try the course practice next.', 'Llegaste a la última lección. Prueba la práctica del curso.'))}</p>`,
     say:T(`That's ${l.title}. Now scroll down to read the full lesson, try the practice exercises and the quick check.${nx ? ' Next up: ' + nx.title + '.' : ''}`, `Eso fue ${l.title}. Ahora baja para leer la lección completa, hacer los ejercicios y la comprobación rápida.${nx ? ' Siguiente: ' + nx.title + '.' : ''}`)});
   return S2;
@@ -126,7 +131,7 @@ AFTER.push(() => {
   const m = location.hash.match(/^#lesson-(.+)-(\d+)$/); if (!m || document.getElementById('svStart') || root()) return;
   const c = bySlug(m[1]), i = +m[2]; if (!c || !c.lessons || !c.lessons[i]) return;
   const w = document.getElementById('watch'), art = document.querySelector('#main article.reading'); if (!art) return;
-  const ov = c.lessons[i].lang === 'es' ? '' : officialVideos(c);
+  const ov = c.lessons[i].lang === 'es' ? '' : (typeof teachWatch === 'function' ? teachWatch(c, i) : '') + officialVideos(c);
   if (w) w.insertAdjacentHTML('afterbegin', startCard(c, i) + ov); else { const a = art.querySelector('.objective') || art.querySelector('h1'); a.insertAdjacentHTML('afterend', `<section class="watch noprint" id="watch" aria-label="Watch or listen">${startCard(c, i)}${ov}</section>`); }
 });
 })();

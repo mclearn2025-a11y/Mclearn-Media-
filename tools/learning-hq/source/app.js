@@ -516,8 +516,10 @@ V.lesson = (c, i) => {
     ${l.legal ? `<div class="legal-note" role="note"><b>Legal accuracy notice:</b> ${esc(l.legal)}</div>` : ''}
     ${typeof masteryBanner === 'function' ? masteryBanner(c, i) : ''}
     ${typeof goalsHTML === 'function' ? goalsHTML(c, l) : `<div class="objective"><b>${l.lang === 'es' ? 'Objetivo de aprendizaje:' : 'Learning objective:'}</b> ${esc(l.objective)}</div>`}
-    <h2 class="sr">Teach me</h2>${paras(l.content)}
+    ${typeof teachTalk === 'function' ? teachTalk(c, l) : ''}
+    <h2 class="sr">Teach me</h2><div class="teachme">${paras(l.content)}</div>
     ${l.example ? `<section class="ok" style="margin:22px 0"><h2 style="margin-top:0">Show me</h2>${paras(l.example)}</section>` : ''}
+    ${typeof teachExample2 === 'function' ? teachExample2(l) : ''}
     ${l.catalog && l.catalog.length ? l.catalog.map(cs => `<section class="band mclearn-case" style="margin:22px 0;box-shadow:none;border-left:4px solid var(--brand)"><p class="tiny muted" style="margin:0;letter-spacing:.08em;text-transform:uppercase;font-weight:700">${l.lang === 'es' ? 'Del catálogo McLearn' : 'From the McLearn catalog'}${cs.kind ? ' · ' + esc(cs.kind) : ''}</p><h2 style="margin-top:4px">${esc(cs.work)}</h2>${paras(cs.text)}<p><b>${l.lang === 'es' ? 'Pruébalo:' : 'Try it:'}</b> ${esc(cs.try)}</p>${cs.link ? `<p class="small"><a href="${esc(cs.link)}" target="_blank" rel="noopener">${esc(cs.label || 'Listen to MP on the McLearn songs page')}<span class="sr"> (opens in a new tab)</span></a></p>` : ''}<p class="tiny muted" style="margin-bottom:0">${l.lang === 'es' ? 'Obra original de McLearn Media, usada como ejemplo de enseñanza.' : "McLearn Media's own work, used as a teaching example."}</p></section>`).join('') : ''}
     ${l.deeper ? `<section style="margin:22px 0"><h2>Go deeper</h2>${paras(l.deeper)}</section>` : ''}
     ${l.terms && l.terms.length ? `<section style="margin:22px 0"><h2>Key terms</h2><ul class="list">${l.terms.map(t => `<li><b>${esc(t.t)}</b> — ${esc(t.d)}</li>`).join('')}</ul></section>` : ''}
@@ -527,7 +529,9 @@ V.lesson = (c, i) => {
       ${l.quiz.map((q, k) => { const picked = LQ[key + ':' + k]; return `<div class="band" style="box-shadow:none;margin-bottom:10px"><p style="font-weight:600">${k + 1}. ${esc(q.q)}</p><div class="opts">
       ${q.choices.map((ch, n) => { const cls = picked === undefined ? '' : (n === q.answer ? 'right' : n === picked ? 'wrong' : ''); return `<button class="opt ${cls}" data-act="lessonAnswer" data-key="${esc(key + ':' + k)}" data-n="${n}" data-c="${c.id}" data-i="${i}" data-k="${k}" ${picked === undefined ? '' : 'disabled'}><span class="k">${'ABCDE'[n]}</span><span>${esc(ch)}</span></button>`; }).join('')}</div>
       ${picked === undefined ? '' : `<div class="fb ${picked === q.answer ? 'good' : 'bad'}" role="status" tabindex="-1"><b>${picked === q.answer ? 'Correct.' : 'Not quite.'}</b> ${picked === q.answer ? '' : 'The answer is ' + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 0">${esc(q.explanation)}</p>${solveHTML(q)}</div>`}</div>`; }).join('')}</section>` : ''}
+    ${typeof teachThink === 'function' ? teachThink(c, i) : ''}
     ${l.apply ? `<section style="margin:22px 0"><h2>Apply it</h2><p>${esc(l.apply)}</p><label class="sr" for="ap">My work for this task</label><textarea id="ap" data-note="apply:${esc(key)}" maxlength="5000" placeholder="Write your work here. It saves on this device.">${esc(S.lessonNotes['apply:' + key] || '')}</textarea>
+      ${typeof teachApply === 'function' ? teachApply(c, i) : ''}
       <div class="row" style="margin-top:8px"><button class="btn sm quiet" data-act="saveApply" data-c="${c.id}" data-i="${i}">Save to my portfolio</button></div></section>` : ''}
     ${typeof lessonAidsHTML === 'function' ? lessonAidsHTML(c, i) : ''}
     ${typeof lessonClearHTML === 'function' ? lessonClearHTML(c, i) : ''}
