@@ -8,20 +8,20 @@
   "scen": 33.3
  },
  "autism": {
-  "long": 56.9,
-  "scen": 13.9
+  "long": 1.4,
+  "scen": 36.1
  },
  "black_history": {
   "long": 1.2,
   "scen": 33.8
  },
  "college_pay": {
-  "long": 41.7,
-  "scen": 25.0
+  "long": 0.0,
+  "scen": 40.3
  },
  "credit_debt": {
-  "long": 33.3,
-  "scen": 18.1
+  "long": 0.0,
+  "scen": 34.7
  },
  "entrepreneurship": {
   "long": 0.0,
@@ -32,28 +32,28 @@
   "scen": 36.1
  },
  "financial_literacy": {
-  "long": 37.5,
-  "scen": 23.6
+  "long": 0.0,
+  "scen": 38.9
  },
  "for890": {
   "long": 24.2,
   "scen": 33.3
  },
  "investing_basics": {
-  "long": 40.3,
-  "scen": 26.4
+  "long": 2.8,
+  "scen": 45.8
  },
  "leadership": {
   "long": 0.0,
   "scen": 34.7
  },
  "management": {
-  "long": 36.1,
-  "scen": 44.4
+  "long": 1.4,
+  "scen": 48.6
  },
  "money_basics": {
-  "long": 29.2,
-  "scen": 16.7
+  "long": 2.8,
+  "scen": 33.3
  },
  "music": {
   "long": 1.4,
@@ -100,12 +100,12 @@
   "scen": 49.0
  },
  "small_biz_money": {
-  "long": 25.0,
-  "scen": 26.4
+  "long": 0.0,
+  "scen": 34.7
  },
  "taxes101": {
-  "long": 29.2,
-  "scen": 18.1
+  "long": 2.8,
+  "scen": 34.7
  },
  "workkeys": {
   "long": 18.8,
