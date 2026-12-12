@@ -1,11 +1,11 @@
 # Fuller explanations and why-nots (see merge.py, rat*.py).
 RAT = {
- 'Total physical response, in which students respond physically to commands, is especially suited to learners in': ('In Total Physical Response (Asher), students act out commands, so beginners in the preproduction stage can show they understand without having to speak.', {
+ 'A newcomer in a first-grade class understands some English but does not yet speak. The teacher plans lessons where students respond to commands with actions. Total physical response is especially suited to learners in': ('In Total Physical Response (Asher), students act out commands, so beginners in the preproduction stage can show they understand without having to speak.', {
   'Advanced fluency': 'Advanced learners need more complex language tasks.',
   'The bridging level': 'Bridging learners need academic language tasks.',
   'Long-term English learner status': 'These students are usually socially fluent and need academic language work.',
  }),
- 'Which is a free morpheme?': ('A free morpheme can stand alone as a word, like "book." Prefixes and suffixes such as -ed, pre- and -ness are bound morphemes.', {
+ 'A teacher introduces morphology by having students split words into meaningful parts. Which is a free morpheme?': ('A free morpheme can stand alone as a word, like "book." Prefixes and suffixes such as -ed, pre- and -ness are bound morphemes.', {
   '-ed': '-ed must attach to a word.',
   'pre-': 'pre- must attach to a word.',
   '-ness': '-ness must attach to a word.',
@@ -30,12 +30,12 @@ RAT = {
   'Interlanguage system': "Interlanguage is Selinker's term for a learner's developing system.",
   'Affective filter': "The affective filter is Krashen's idea about emotions blocking input.",
  }),
- 'The word bank in river bank and savings bank is an example of': ('"Bank" (river) and "bank" (money) are unrelated words that share a form, which is homonymy.', {
+ 'Students are confused that bank means both the side of a river and a place for money. The word bank in river bank and savings bank is an example of': ('"Bank" (river) and "bank" (money) are unrelated words that share a form, which is homonymy.', {
   'Polysemy': 'Polysemy is one word with related senses; these senses are unrelated.',
   'Synonymy': 'Synonyms are different words with similar meanings.',
   'Hyponymy': 'Hyponymy is a category relationship.',
  }),
- 'An assessment that measures whether a student met course goals at the end of a unit is': ('An assessment at the end of a unit that measures whether goals were met is summative.', {
+ 'An ESL teacher gives quick checks during a unit and a final test that counts for a grade. An assessment that measures whether a student met course goals at the end of a unit is': ('An assessment at the end of a unit that measures whether goals were met is summative.', {
   'Formative': 'Formative checks happen during learning.',
   'Diagnostic': 'Diagnostic tests find specific needs before instruction.',
   'Placement': 'Placement tests decide where a student starts.',
@@ -45,7 +45,7 @@ RAT = {
   'Assessment bias': 'Assessment bias is unfairness in a test.',
   'Code-switching': 'Code-switching is alternating languages.',
  }),
- "The claim that learners acquire grammatical morphemes in a broadly predictable sequence is Krashen's": ("Krashen's natural order hypothesis, based on morpheme order studies, says learners acquire grammatical morphemes in a broadly predictable sequence.", {
+ "A teacher notices her students master -ing before the third-person -s, whatever she teaches first. The claim that learners acquire grammatical morphemes in a broadly predictable sequence is Krashen's": ("Krashen's natural order hypothesis, based on morpheme order studies, says learners acquire grammatical morphemes in a broadly predictable sequence.", {
   'Monitor hypothesis': 'That concerns editing with learned rules.',
   'Input hypothesis': 'That concerns comprehensible input.',
   'Acquisition-learning hypothesis': 'That separates acquiring from learning.',
@@ -60,12 +60,12 @@ RAT = {
   'Volunteers': 'The guidance called for qualified teachers.',
   'Paraprofessionals alone': 'Paraprofessionals may assist, not replace qualified teachers.',
  }),
- "Selinker's term for a learner's developing system, separate from both the first and target languages, is": ("Selinker's interlanguage is a learner's developing language system, separate from both the first language and the target language.", {
+ "An English learner's grammar follows patterns that match neither her first language nor English. Selinker's term for a learner's developing system, separate from both the first and target languages, is": ("Selinker's interlanguage is a learner's developing language system, separate from both the first language and the target language.", {
   'Pidgin': 'A pidgin is a contact language among groups.',
   'Interference': 'Interference is first language influence on the new language.',
   'Creole': 'A creole is a pidgin that became a first language.',
  }),
- 'English learners with disabilities are entitled to': ('English learners with disabilities are entitled to both language services and special education services, at the same time.', {
+ 'An English learner in fourth grade is also found to have a learning disability. English learners with disabilities are entitled to': ('English learners with disabilities are entitled to both language services and special education services, at the same time.', {
   'Only special education services': 'They need language services too.',
   'Only ESL services': 'They need special education too.',
   'Neither until they are proficient': 'Services cannot wait for proficiency.',
@@ -80,7 +80,7 @@ RAT = {
   'Adaptation': 'Adaptation comes later.',
   'Assimilation': 'Assimilation is giving up the home culture.',
  }),
- 'Using a word from Spanish in an otherwise English sentence during conversation with a bilingual friend is': ('Using Spanish words in an English sentence with a bilingual friend is code-switching, a normal bilingual skill.', {
+ 'Two bilingual students chat in English and drop in a Spanish word now and then. Using a word from Spanish in an otherwise English sentence during conversation with a bilingual friend is': ('Using Spanish words in an English sentence with a bilingual friend is code-switching, a normal bilingual skill.', {
   'Interference': 'Interference is unintended transfer; this is a deliberate bilingual skill.',
   'Fossilization': 'Fossilization is a stalled error.',
   'Overgeneralization': 'Overgeneralization stretches a rule too far.',
@@ -120,12 +120,12 @@ RAT = {
   'Removing the need for vocabulary': 'Students still need vocabulary.',
   'Avoiding speaking practice': 'Students still need speaking practice.',
  }),
- "Schools may not ask parents for a child's Social Security number or immigration documents as a condition of enrollment because": ('Requiring Social Security numbers or immigration papers to enroll can deny or discourage access protected by Plyler v. Doe, so federal guidance warns against it.', {
+ 'A school secretary asks a family for Social Security numbers and immigration papers at enrollment. Schools may not require these as a condition of enrollment because': ('Requiring Social Security numbers or immigration papers to enroll can deny or discourage access protected by Plyler v. Doe, so federal guidance warns against it.', {
   'It is slow': 'The issue is access, not speed.',
   'It is optional by law': 'Requiring it as a condition is the problem.',
   'It is required only in high school': 'No grade level is different.',
  }),
- 'Professional organizations such as TESOL International Association offer': ('Professional associations like TESOL International Association offer standards, research, conferences and professional development. States license teachers.', {
+ 'A new ESL teacher wants national standards, research and conferences in her field. Professional organizations such as TESOL International Association offer': ('Professional associations like TESOL International Association offer standards, research, conferences and professional development. States license teachers.', {
   'Licenses': 'States license teachers.',
   'State certification': 'States certify teachers.',
   'Testing services': 'TESOL does not run licensure testing.',
@@ -140,7 +140,7 @@ RAT = {
   'One to two years': 'One to two years is typical for social language (BICS).',
   'Ten to fifteen years': 'Ten to fifteen years is longer than research suggests.',
  }),
- 'Allowing English learners to use a word-to-word bilingual dictionary on a content test is': ('A word-to-word bilingual dictionary is an accommodation: it changes how the test is given, not what it measures. Check state policy for which are allowed.', {
+ 'English learners in a science class may use a word-to-word bilingual dictionary on the unit test. Allowing this on a content test is': ('A word-to-word bilingual dictionary is an accommodation: it changes how the test is given, not what it measures. Check state policy for which are allowed.', {
   'A modification that changes the content': 'The content measured stays the same.',
   'Cheating in all cases': 'It is a common allowed accommodation.',
   'Required for all students': 'It is for English learners who need it.',
@@ -150,7 +150,7 @@ RAT = {
   'Avoid reading altogether': 'Diverse books encourage reading.',
   'Prepare for state tests': 'Test prep is not the main aim.',
  }),
- 'Under ESSA, English language proficiency is': ('Under ESSA, progress in English proficiency is a required indicator in state accountability systems.', {
+ "A principal asks how English learners' progress counts in the school's rating. Under ESSA, English language proficiency is": ('Under ESSA, progress in English proficiency is a required indicator in state accountability systems.', {
   'Not part of accountability': 'ESSA made it a required indicator.',
   'Measured only for newcomers': 'All ELs are assessed annually.',
   'Optional': 'It is required.',
@@ -160,7 +160,7 @@ RAT = {
   'Practicality; the test takes too long': 'Length is not the problem.',
   'Washback; the test changes teaching': "Washback is a test's effect on teaching.",
  }),
- 'A learner who knows the rule makes a slip when tired and corrects it right away. This is': ('A slip a learner can correct, because they know the rule, is a mistake. An error reflects a gap in knowledge.', {
+ "During a presentation, a learner who knows the past tense rule says 'goed,' then immediately corrects it. This is": ('A slip a learner can correct, because they know the rule, is a mistake. An error reflects a gap in knowledge.', {
   'An error': 'An error reflects a gap in knowledge.',
   'Transfer': 'Nothing suggests first language influence.',
   'Fossilization': 'Fossilization is a persistent error.',
@@ -175,7 +175,7 @@ RAT = {
   'Copying model essays word for word': 'Copying model essays is not writing.',
   'Weekly spelling tests': 'Spelling tests are not a writing workshop.',
  }),
- 'Collaborating with content teachers is important for ESL professionals because': ('English learners spend most of the day in content classes, so ESL and content teachers plan together to integrate language and content.', {
+ 'An ESL teacher sees her students only one period a day. Collaborating with content teachers is important for ESL professionals because': ('English learners spend most of the day in content classes, so ESL and content teachers plan together to integrate language and content.', {
   'It reduces their workload': 'The reason is student learning.',
   'It is required for licensure only': 'Collaboration serves students.',
   'Content teachers grade ESL students': 'This is not the reason.',
@@ -185,7 +185,7 @@ RAT = {
   'The student needs special education': 'Nothing suggests a disability.',
   'The student is being defiant': 'Assuming defiance misreads a cultural norm.',
  }),
- 'How many morphemes are in unbelievable?': ('"Unbelievable" has three morphemes: un-, believe and -able.', {
+ 'A teacher asks students to break the word unbelievable into its meaningful parts. How many morphemes are in unbelievable?': ('"Unbelievable" has three morphemes: un-, believe and -able.', {
   'One': 'un-, believe and -able are separate morphemes.',
   'Two': 'There are three: un-, believe and -able.',
   'Four': 'There are three: un-, believe and -able.',
@@ -195,12 +195,12 @@ RAT = {
   'Fluency and motivation': "Fluency and motivation are not the model's factors.",
   'Vocabulary and grammar': 'Vocabulary and grammar are parts of language comprehension.',
  }),
- 'A student classified as an English learner for seven years who is fluent socially but struggles academically is best described as': ('A student who has been an English learner for many years (often six or more), is socially fluent and still struggles academically is a long-term English learner.', {
+ 'A ninth grader has been classified as an English learner since kindergarten. He is fluent socially but struggles with academic reading. This student is best described as': ('A student who has been an English learner for many years (often six or more), is socially fluent and still struggles academically is a long-term English learner.', {
   'A newcomer': 'Newcomers have recently arrived.',
   'A student who should exit immediately': 'Academic struggles show the student still needs support.',
   'A student with interrupted schooling': 'Nothing indicates gaps in schooling.',
  }),
- 'A student keeps the home culture and also takes part fully in the new culture. This is': ("In Berry's model, integration means keeping the heritage culture while taking part fully in the new one.", {
+ "A newcomer keeps her family's language and traditions while also joining school clubs and making new friends. This acculturation strategy is": ("In Berry's model, integration means keeping the heritage culture while taking part fully in the new one.", {
   'Assimilation': 'Assimilation gives up the home culture.',
   'Separation': 'Separation avoids the new culture.',
   'Marginalization': 'Marginalization loses connection to both.',
@@ -210,7 +210,7 @@ RAT = {
   'Lower the affective filter': "Lowering the affective filter is Krashen's idea.",
   'Memorize vocabulary': 'The claim is about noticing gaps, not memorizing words.',
  }),
- "A teacher uses exit tickets to adjust tomorrow's lesson. This is": ("Exit tickets used to adjust tomorrow's lesson are formative assessment.", {
+ "An ESL teacher reviews students' exit tickets and changes tomorrow's lesson based on them. This is": ("Exit tickets used to adjust tomorrow's lesson are formative assessment.", {
   'Summative assessment': 'Summative measures final learning.',
   'Norm-referenced testing': 'Exit tickets do not compare to a national sample.',
   'Screening': 'Screening identifies students for services.',
@@ -230,17 +230,17 @@ RAT = {
   'The monitor hypothesis': 'That concerns editing with learned rules.',
   'The critical period hypothesis': 'That concerns age.',
  }),
- 'Teaching the language of a content area, such as the passive voice in science lab reports, is an example of': ('Teaching the passive voice where it is used, in lab reports, is teaching grammar in context, which makes it meaningful and easier to transfer.', {
+ 'A science teacher shows English learners how lab reports use phrases such as the solution was heated. Teaching the language of a content area this way is an example of': ('Teaching the passive voice where it is used, in lab reports, is teaching grammar in context, which makes it meaningful and easier to transfer.', {
   'Teaching grammar in isolation': 'This grammar is tied to the content, not isolated.',
   'Avoiding grammar': 'Grammar is being taught.',
   'Error correction': 'This is planned teaching, not correcting errors.',
  }),
- 'Research on age and second language acquisition most strongly supports an early-start advantage for': ('Research shows the clearest early-start advantage for native-like pronunciation. Older learners often make faster early progress in vocabulary and grammar.', {
+ 'Parents ask whether their 12-year-old can still master English. Research on age and second language acquisition most strongly supports an early-start advantage for': ('Research shows the clearest early-start advantage for native-like pronunciation. Older learners often make faster early progress in vocabulary and grammar.', {
   'Vocabulary size': 'Older learners often gain vocabulary faster at first.',
   'Grammar learning speed': 'Older learners often learn grammar faster at first.',
   'Reading comprehension': 'Older learners can transfer first language literacy.',
  }),
- "Judging other cultures by the standards of one's own is": ("Ethnocentrism is judging other cultures by the standards of one's own.", {
+ "A teacher says a student's culture is wrong to value group answers over individual ones. Judging other cultures by the standards of one's own is": ("Ethnocentrism is judging other cultures by the standards of one's own.", {
   'Cultural relativism': 'Relativism understands cultures on their own terms.',
   'Integration': 'Integration keeps both cultures.',
   'Acculturation': 'Acculturation is adapting to a new culture.',
@@ -265,7 +265,7 @@ RAT = {
   'Handwriting practice daily': 'Handwriting practice was not a finding.',
   'Weekly spelling tests': 'Spelling tests were not a finding.',
  }),
- 'A student scores at level 5 in listening and level 2 in writing. This profile shows that': ('Language domains develop at different rates, so a student can be advanced in listening and still beginning in writing. Teach each domain.', {
+ "An English learner's test report shows level 5 in listening and level 2 in writing. This profile shows that": ('Language domains develop at different rates, so a student can be advanced in listening and still beginning in writing. Teach each domain.', {
   'The listening score is invalid': 'Uneven profiles across domains are common.',
   'The student has a learning disability': 'Uneven language domains alone do not indicate a disability.',
   'The student should exit services': 'Writing at level 2 still needs support.',
@@ -290,7 +290,7 @@ RAT = {
   'It replaces writing': 'It works alongside writing.',
   'It is a formal test': 'It is informal practice, not a test.',
  }),
- 'Speaking formally to a principal and casually to a friend shows control of': ('Register is the style of language suited to a situation and audience, like formal with a principal and casual with a friend.', {
+ 'An English learner speaks formally to the principal and casually with friends at lunch. This shows control of': ('Register is the style of language suited to a situation and audience, like formal with a principal and casual with a friend.', {
   'Phonotactics': 'Phonotactics are rules for sound combinations.',
   'Morphology': 'Morphology is word structure.',
   'Allophones': 'Allophones are sound variants.',
@@ -320,12 +320,12 @@ RAT = {
   'Avoiding history topics': "Avoiding topics doesn't fix bias.",
   'Using only English texts': 'The issue is perspective, not language.',
  }),
- 'Ongoing professional development for ESL teachers is best when it': ('Professional development works best when it is sustained, collaborative and tied to classroom practice.', {
+ 'A district plans professional development for its ESL teachers next year. Ongoing professional development for ESL teachers is best when it': ('Professional development works best when it is sustained, collaborative and tied to classroom practice.', {
   'Is a one-time workshop': 'One session rarely changes practice.',
   'Is optional reading only': 'Reading alone lacks practice.',
   'Focuses on test scores only': 'PD should improve practice.',
  }),
- 'Teaching Spanish speakers that -tion in English often corresponds to -ción in Spanish uses': ('Teaching that English -tion often matches Spanish -ción builds cognate awareness, a form of positive transfer.', {
+ 'A teacher shows Spanish speakers that nation and nación, education and educación are related. Teaching that -tion in English often corresponds to -ción in Spanish uses': ('Teaching that English -tion often matches Spanish -ción builds cognate awareness, a form of positive transfer.', {
   'Fluency drills': 'This is not fluency practice.',
   'Phonemic awareness': 'This is about word parts across languages, not sounds.',
   'Code-switching': 'Code-switching is alternating languages in speech.',
@@ -360,7 +360,7 @@ RAT = {
   'Grammar knowledge': "They don't target grammar knowledge.",
   'Cultural awareness': "They don't target cultural awareness.",
  }),
- "Canale and Swain's model of communicative competence includes grammatical, sociolinguistic, discourse and": ("Canale and Swain's communicative competence has four parts: grammatical, sociolinguistic, discourse and strategic. Strategic competence handles communication breakdowns.", {
+ "An English learner who doesn't know a word describes it with gestures and other words. Canale and Swain's model of communicative competence includes grammatical, sociolinguistic, discourse and": ("Canale and Swain's communicative competence has four parts: grammatical, sociolinguistic, discourse and strategic. Strategic competence handles communication breakdowns.", {
   'Phonological competence': 'Phonology falls within grammatical competence.',
   'Lexical competence': 'Vocabulary falls within grammatical competence.',
   'Cultural competence': 'Cultural norms fall within sociolinguistic competence.',
@@ -375,7 +375,7 @@ RAT = {
   'Formal testing of words': "It isn't a test.",
   'Pronunciation drills': "It isn't for pronunciation drills.",
  }),
- 'The vowel sound in the unstressed first syllable of about is called': ('Schwa is the reduced vowel in most unstressed English syllables, like the "a" in "about."', {
+ 'A teacher models the reduced vowel at the start of about and banana. The vowel sound in the unstressed first syllable of about is called': ('Schwa is the reduced vowel in most unstressed English syllables, like the "a" in "about."', {
   'A diphthong': 'A diphthong glides between two vowel qualities.',
   'A glide': 'A glide is a consonant like /w/ or /j/.',
   'A tense vowel': 'Schwa is a lax, reduced vowel.',
@@ -385,17 +385,17 @@ RAT = {
   'Give everyone a calculator': "Calculators don't address the language.",
   'Assign more computation': "More computation doesn't address the language.",
  }),
- 'Differences in how cultures view time, such as punctuality, are part of': ('Views of time and punctuality are values and norms, part of deep culture.', {
+ "A newcomer from another country doesn't understand why the class worries about arriving exactly on time. Differences in how cultures view time, such as punctuality, are part of": ('Views of time and punctuality are values and norms, part of deep culture.', {
   'Surface culture': 'Surface culture is visible items like food and dress.',
   'Phonology': 'Phonology is sound systems.',
   'Grammar': 'Grammar is language structure.',
  }),
- 'Words such as analyze, compare and evidence, used across many subjects, are': ('Words like analyze, compare and evidence appear across subjects. They are Tier 2 general academic words (Beck, McKeown and Kucan) and deserve explicit teaching.', {
+ 'An ESL teacher plans vocabulary lessons on words students meet in many classes. Words such as analyze, compare and evidence, used across many subjects, are': ('Words like analyze, compare and evidence appear across subjects. They are Tier 2 general academic words (Beck, McKeown and Kucan) and deserve explicit teaching.', {
   'Tier 1 words': 'Tier 1 words are everyday words.',
   'Tier 3 domain-specific words': 'Tier 3 words belong to one subject.',
   'Idioms': 'These are not idioms.',
  }),
- "WIDA's six proficiency levels, in order, are": ("WIDA's six levels are entering, emerging, developing, expanding, bridging and reaching.", {
+ "A district explains English proficiency scores to families using WIDA levels. WIDA's six proficiency levels, in order, are": ("WIDA's six levels are entering, emerging, developing, expanding, bridging and reaching.", {
   'Beginning, intermediate, advanced, proficient, fluent, native': "These are not WIDA's labels.",
   'Preproduction, early production, speech emergence, intermediate, advanced, proficient': "These are Krashen and Terrell's stages, not WIDA's levels.",
   'Novice, apprentice, practitioner, expert, master, native': "These are not WIDA's labels.",
@@ -405,7 +405,7 @@ RAT = {
   'A spelling activity': "It isn't spelling.",
   'A translation task': "It isn't translation.",
  }),
- 'A teacher has students rate their own speaking with a checklist. This is': ('Students rating their own speaking with a checklist is self-assessment.', {
+ 'After giving short oral presentations, students in an ESL class rate their own speaking with a checklist. This is': ('Students rating their own speaking with a checklist is self-assessment.', {
   'Norm-referenced testing': 'Students are not compared to a sample.',
   'Screening': 'This is not identification.',
   'Peer assessment': 'Students rate themselves, not peers.',
@@ -420,12 +420,12 @@ RAT = {
   'Retain the student in her grade': 'Retention is not supported by research.',
   'Remove her ESL services': 'Removing ESL takes away needed support.',
  }),
- 'A Venn diagram is especially useful for teaching the language function of': ('A Venn diagram fits the language function of comparing and contrasting.', {
+ 'A teacher plans a lesson on comparing two folktales. A Venn diagram is especially useful for teaching the language function of': ('A Venn diagram fits the language function of comparing and contrasting.', {
   'Sequencing': 'Sequencing uses timelines or flow charts.',
   'Persuading': 'Persuasion uses claim-evidence organizers.',
   'Describing a process': 'Process uses flow charts.',
  }),
- 'English basic word order is': ('English basic word order is subject-verb-object (SVO).', {
+ 'A Japanese speaker writes English sentences with the verb at the end. The teacher reviews typical English sentence structure. English basic word order is': ('English basic word order is subject-verb-object (SVO).', {
   'Subject-object-verb': 'That is the order of Japanese and Korean.',
   'Object-verb-subject': 'This order is very rare.',
   'Verb-subject-object': 'That is the order of languages such as Irish.',
@@ -450,22 +450,22 @@ RAT = {
   'Formative': 'Formative checks guide teaching.',
   'Performance-based': 'Performance tasks are a format, not a comparison type.',
  }),
- "Using a student's sibling to interpret a conference about the student's progress is discouraged because": ("Schools should use qualified interpreters. A sibling may interpret inaccurately, may hear things a child shouldn't, and is placed in an adult role.", {
+ "A teacher plans to have a student's older sister interpret at a conference about his progress. Using a student's sibling to interpret this conference is discouraged because": ("Schools should use qualified interpreters. A sibling may interpret inaccurately, may hear things a child shouldn't, and is placed in an adult role.", {
   'It costs too much': 'Cost is not the reason.',
   'Siblings are not allowed in school': 'This is not the reason.',
   'It is always illegal': 'It is discouraged, not always illegal.',
  }),
- 'Which consonant is a voiced labiodental fricative?': ('/v/ is a voiced labiodental fricative: lower lip against upper teeth, with friction and vocal cord vibration.', {
+ "An English learner says 'berry' for 'very,' and the teacher works on the /v/ sound. Which consonant is a voiced labiodental fricative?": ('/v/ is a voiced labiodental fricative: lower lip against upper teeth, with friction and vocal cord vibration.', {
   '/f/': '/f/ is labiodental but voiceless.',
   '/b/': '/b/ is a bilabial stop.',
   '/th/ as in think': 'This is a voiceless dental fricative.',
  }),
- 'Speaking more slowly, using gestures and visuals, and limiting idioms are examples of': ('Slower speech, gestures, visuals and fewer idioms make input comprehensible without lowering the content.', {
+ 'A science teacher with beginning English learners speaks more slowly, uses gestures and visuals and limits idioms. These are examples of': ('Slower speech, gestures, visuals and fewer idioms make input comprehensible without lowering the content.', {
   'Simplifying the curriculum': 'Content stays the same; delivery changes.',
   'Behavior management': 'These support comprehension, not behavior.',
   'Assessment accommodations only': 'These are instructional techniques.',
  }),
- 'Parents of an English learner decline language services. The school should': ("Parents may decline language services. The school must still meet the student's language needs in class and test English proficiency every year.", {
+ 'The parents of a newly identified English learner decline language services in writing at the start of the year. The school should': ("Parents may decline language services. The school must still meet the student's language needs in class and test English proficiency every year.", {
   'Expel the student': 'Declining services is a parent right.',
   'Force enrollment': 'Parents may decline.',
   "Ignore the student's needs": 'The school must still meet language needs.',
@@ -480,7 +480,7 @@ RAT = {
   'Communication tasks with grammar left for later years': 'That ignores form instead of focusing on it briefly.',
   'Correction of each error the moment a student speaks': 'Constant correction interrupts meaning.',
  }),
- 'At the speech emergence stage, learners typically': ('At the speech emergence stage, learners speak in simple sentences with a growing vocabulary and many errors.', {
+ 'An English learner in middle school now speaks in simple sentences with frequent errors. At the speech emergence stage, learners typically': ('At the speech emergence stage, learners speak in simple sentences with a growing vocabulary and many errors.', {
   'Respond only nonverbally': 'That is preproduction.',
   'Approach native-like academic proficiency': 'That is advanced fluency.',
   'Stop making errors': 'Errors are frequent at this stage.',
@@ -495,7 +495,7 @@ RAT = {
   'Only the final syllable is stressed': "English stress isn't fixed on the final syllable.",
   'Pitch, not stress, carries meaning': 'Pitch carrying word meaning describes tone languages.',
  }),
- 'A teacher who keeps the classroom low-stress so that input can be absorbed is applying': ("Krashen's affective filter hypothesis says anxiety and low motivation block input, so a low-stress classroom helps acquisition.", {
+ 'A teacher keeps her classroom calm and low-stress so nervous newcomers can take in English. She is applying': ("Krashen's affective filter hypothesis says anxiety and low motivation block input, so a low-stress classroom helps acquisition.", {
   'The natural order hypothesis': 'That concerns the sequence of acquisition.',
   'Behaviorism': 'Behaviorism centers on habits and reinforcement.',
   'The output hypothesis': 'That concerns producing language.',
@@ -505,7 +505,7 @@ RAT = {
   'Culture shock after a move': 'Culture shock is a reaction to a new culture.',
   'Ethnocentrism toward others': 'Ethnocentrism is judging others by her own culture; she is recognizing that tendency.',
  }),
- 'The first step in identifying a potential English learner in most states is': ('In most states, identifying an English learner starts with a home language survey at enrollment, which flags students for screening.', {
+ 'A family enrolls a new kindergartner, and the school must decide whether to assess her English. The first step in identifying a potential English learner in most states is': ('In most states, identifying an English learner starts with a home language survey at enrollment, which flags students for screening.', {
   'A proficiency test': 'The test follows the home language survey.',
   'A special education evaluation': 'This is unrelated to EL identification.',
   'A teacher referral': 'Identification starts at enrollment, not by referral.',
@@ -530,7 +530,7 @@ RAT = {
   'Skipped until the student is fluent': 'Waiting for fluency delays needed services.',
   'Based on a single test score': 'IDEA bars using one measure alone.',
  }),
- 'An oral retell of a story, scored with a rubric, is an example of': ('An oral retell scored with a rubric is a performance-based assessment: students produce language in an authentic task.', {
+ 'A teacher has an English learner retell a story aloud and scores it with a rubric. An oral retell scored with a rubric is an example of': ('An oral retell scored with a rubric is a performance-based assessment: students produce language in an authentic task.', {
   'A selected-response test': 'Students produce language rather than choose answers.',
   'A norm-referenced test': 'It is scored against a rubric.',
   'A cloze test': 'A cloze test fills blanks in a text.',
@@ -545,12 +545,12 @@ RAT = {
   'No clauses at all': 'There are two clauses.',
   'A compound sentence': 'A compound sentence joins two independent clauses.',
  }),
- "A teacher's assumption that all students from a country share the same beliefs is": ('Assuming everyone from a country shares the same beliefs is stereotyping. Students vary widely within any group.', {
+ 'A teacher assumes that all her students from one country share the same religious beliefs. This assumption is': ('Assuming everyone from a country shares the same beliefs is stereotyping. Students vary widely within any group.', {
   'Cultural awareness': 'Awareness recognizes variation within groups.',
   'Acculturation': 'Acculturation is adapting to a new culture.',
   'Culturally responsive': 'Responsiveness treats students as individuals.',
  }),
- 'Plyler v. Doe (1982) established that': ('Plyler v. Doe (1982) held that public schools may not deny education to children based on immigration status.', {
+ 'A district wants to require proof of legal status before enrolling children. Plyler v. Doe (1982) established that': ('Plyler v. Doe (1982) held that public schools may not deny education to children based on immigration status.', {
   'Schools may charge tuition to undocumented students': 'Plyler forbids denying free education.',
   'English is the official language': 'Plyler did not address this.',
   'Bilingual education is required': 'Plyler concerned access, not program type.',
@@ -575,7 +575,7 @@ RAT = {
   "A parent's request and nothing else": "Parents can decline services but can't end EL status on request.",
   "The student's age or grade": 'Age or grade is not the basis.',
  }),
- "The words however, therefore and in addition mainly contribute to a text's": ('Transitions like "however," "therefore" and "in addition" link sentences and create cohesion.', {
+ "An English learner's essay reads as a list of unrelated sentences. The teacher teaches linking words. The words however, therefore and in addition mainly contribute to a text's": ('Transitions like "however," "therefore" and "in addition" link sentences and create cohesion.', {
   'Phonology': 'These words link ideas, not sounds.',
   'Morphology': 'They do not affect word structure.',
   'Semantics of individual words': 'Their main role is connecting ideas across sentences.',
@@ -585,7 +585,7 @@ RAT = {
   'Epenthesis': 'Epenthesis adds a sound.',
   'Linking': 'Linking joins words; it does not drop a sound.',
  }),
- 'A test that measures whether a student mastered specific standards, regardless of how others did, is': ("A test that measures mastery of specific standards, regardless of others' scores, is criterion-referenced.", {
+ 'A district uses a test to see whether each English learner has mastered specific standards. A test that measures mastery regardless of how others did is': ("A test that measures mastery of specific standards, regardless of others' scores, is criterion-referenced.", {
   'Norm-referenced': 'Norm tests compare students to each other.',
   'An aptitude test': 'Aptitude tests predict future learning.',
   'A placement test': 'Placement tests decide starting level.',
@@ -615,7 +615,7 @@ RAT = {
   'Tier 2 academic words': 'Tier 2 words are academic words used across subjects.',
   'Function words like "the"': 'Function words carry grammar, not content.',
  }),
- 'The effect a test has on teaching and learning is called': ('Washback is the effect a test has on teaching and learning. It can be positive or negative.', {
+ 'Teachers at a school spend weeks drilling the format of the state English proficiency test. The effect a test has on teaching and learning is called': ('Washback is the effect a test has on teaching and learning. It can be positive or negative.', {
   'Validity': 'Validity is whether a test measures what it claims.',
   'Reliability': 'Reliability is consistency.',
   'Scaffolding': 'Scaffolding is instructional support.',
@@ -635,7 +635,7 @@ RAT = {
   'Teaching only about holidays': 'Holidays alone are superficial.',
   'Avoiding talk about culture': 'Avoiding culture is not responsive.',
  }),
- 'The difference between REcord as a noun and reCORD as a verb shows that English word stress can': ('Moving the stress (REcord vs. reCORD) changes the part of speech in many English noun-verb pairs.', {
+ 'A teacher shows students that REcord (a noun) and reCORD (a verb) are said differently. This difference shows that English word stress can': ('Moving the stress (REcord vs. reCORD) changes the part of speech in many English noun-verb pairs.', {
   'Never change meaning': 'This pair shows stress does change meaning.',
   'Be ignored by learners': 'Misplaced stress can confuse listeners.',
   'Only affect pronunciation in questions': 'Stress matters in all sentence types.',
@@ -655,7 +655,7 @@ RAT = {
   'Different morphemes': 'They are sounds, not morphemes.',
   'A minimal pair of words': "They aren't a pair of words that differ in meaning.",
  }),
- 'Title III of ESSA provides': ('Title III of ESSA funds language instruction programs for English learners and immigrant students.', {
+ 'A district receives federal money to support its growing number of English learners. Title III of ESSA provides': ('Title III of ESSA funds language instruction programs for English learners and immigrant students.', {
   'Special education funds': 'That is IDEA.',
   'School lunch funds': 'That is the school meals program.',
   'Teacher pensions': 'This is unrelated.',
@@ -665,7 +665,7 @@ RAT = {
   'Audiolingual instruction': 'That uses drills.',
   'Silent reading': 'This task requires interaction.',
  }),
- 'The Equal Educational Opportunities Act of 1974 requires schools to': ('The Equal Educational Opportunities Act (1974) requires schools to take appropriate action to overcome language barriers.', {
+ 'A district offers no language support to English learners in its high schools. The Equal Educational Opportunities Act of 1974 requires schools to': ('The Equal Educational Opportunities Act (1974) requires schools to take appropriate action to overcome language barriers.', {
   'Teach in the home language': 'The EEOA requires appropriate action, not a specific language.',
   'Use only ESL pull-out': 'No single model is required.',
   'Test all students in English': 'This is not the requirement.',
@@ -680,7 +680,7 @@ RAT = {
   'A special education referral': "A referral isn't warranted from these facts.",
   'Advanced placement classes': "Advanced classes aren't suitable yet.",
  }),
- 'A full language that develops when a pidgin becomes the first language of a community is called': ("A creole is a full language that develops when a pidgin becomes a community's first language.", {
+ 'A teacher explains how some contact languages develop over generations. A full language that develops when a pidgin becomes the first language of a community is called': ("A creole is a full language that develops when a pidgin becomes a community's first language.", {
   'A dialect': 'A dialect is a variety of an existing language.',
   'A register': 'A register is a style for a situation.',
   'An idiolect': "An idiolect is one person's language.",
@@ -690,7 +690,7 @@ RAT = {
   'Translate each word': 'Word-by-word translation loses the meaning.',
   'Test it without teaching': 'Testing without teaching is unfair.',
  }),
- 'A student learning English to qualify for a better job shows': ('Learning English for a better job is instrumental motivation: learning for practical gain (Gardner and Lambert).', {
+ 'An adult English learner says he is studying English to qualify for a better job. This shows': ('Learning English for a better job is instrumental motivation: learning for practical gain (Gardner and Lambert).', {
   'Integrative motivation': 'Integrative motivation is wanting to join the language community.',
   'Intrinsic aptitude': 'Aptitude is ability, not motivation.',
   'Acculturation': 'Acculturation is adapting to a new culture.',
@@ -710,7 +710,7 @@ RAT = {
   'A legal requirement': 'This is leadership, not a legal duty.',
   'Culture shock': 'This is unrelated.',
  }),
- 'Strong coffee is natural English but powerful coffee is not. This is a matter of': ('"Strong coffee" is a collocation, a habitual word pairing that rules don\'t predict. "Powerful coffee" sounds unnatural.', {
+ "An English learner writes about 'powerful coffee.' The teacher explains that strong coffee sounds natural. This is a matter of": ('"Strong coffee" is a collocation, a habitual word pairing that rules don\'t predict. "Powerful coffee" sounds unnatural.', {
   'Phonology': 'Both phrases are easy to pronounce.',
   'Morphology': 'No word parts differ.',
   'Syntax': 'Both phrases have the same structure.',
@@ -725,7 +725,7 @@ RAT = {
   'Produce output constantly': "Constant output is Swain's emphasis.",
   'Are corrected right away': "Krashen didn't make immediate correction central.",
  }),
- 'Adding English while maintaining the home language is called': ('Adding English while keeping the home language is additive bilingualism, linked to better cognitive and academic outcomes.', {
+ 'A school offers a program in which students add English while keeping their home language. Adding English while maintaining the home language is called': ('Adding English while keeping the home language is additive bilingualism, linked to better cognitive and academic outcomes.', {
   'Subtractive bilingualism': 'Subtractive means the home language is lost.',
   'Fossilization': 'Fossilization is stalled progress.',
   'Semilingualism': 'This is a disputed label for limited proficiency, not maintenance.',
@@ -755,7 +755,7 @@ RAT = {
   'Pronunciation of words': "Pronunciation isn't measured.",
   'Listening comprehension alone': 'It is a reading task, not listening.',
  }),
- 'A student literate in Arabic, which is written right to left, will most need explicit instruction in': ('Literacy skills transfer, but a student literate in Arabic needs explicit teaching of English left-to-right direction and letter forms.', {
+ 'A newcomer who is literate in Arabic is learning to write in English. Arabic is written right to left. This student will most need explicit instruction in': ('Literacy skills transfer, but a student literate in Arabic needs explicit teaching of English left-to-right direction and letter forms.', {
   'The idea that print carries meaning': 'Literate students already know this.',
   'Phonemic awareness in Arabic': 'The need is English, not Arabic.',
   'The value of reading': 'Literate students already value reading.',
@@ -775,12 +775,12 @@ RAT = {
   'Stages of culture shock': 'Culture shock is unrelated.',
   "Krashen's five hypotheses": "Krashen's hypotheses are a different model.",
  }),
- 'The words hot and cold are': ('"Hot" and "cold" are gradable antonyms: there are degrees between them, like warm and cool.', {
+ 'A teacher teaches word pairs such as hot and cold, which have degrees in between. The words hot and cold are': ('"Hot" and "cold" are gradable antonyms: there are degrees between them, like warm and cool.', {
   'Complementary antonyms': 'Complementary pairs have no middle, like alive/dead.',
   'Synonyms': 'They have opposite meanings.',
   'Hyponyms': 'Hyponyms are category members, like rose under flower.',
  }),
- 'After exiting English learner services, students must be monitored for': ('Federal guidance requires monitoring former English learners for at least two years after exit.', {
+ "A student exits English learner services after meeting the state's proficiency criteria. After exiting, students must be monitored for": ('Federal guidance requires monitoring former English learners for at least two years after exit.', {
   'Six months': 'Monitoring guidance calls for two years.',
   'Ten years': 'Monitoring guidance calls for two years.',
   'No time at all': 'Exited students must be monitored.',
@@ -795,7 +795,7 @@ RAT = {
   'A pronunciation problem': 'It is written word order, not pronunciation.',
   'Fossilization of a form': 'Nothing shows the error has stalled for years.',
  }),
- 'Thrifty and stingy have similar denotations but differ in': ('"Thrifty" and "stingy" share a basic meaning but differ in connotation: one is positive, the other negative.', {
+ "A student uses 'stingy' to praise a friend who saves money carefully. The teacher explains that thrifty and stingy have similar denotations but differ in": ('"Thrifty" and "stingy" share a basic meaning but differ in connotation: one is positive, the other negative.', {
   'Pronunciation': 'The difference is in feeling, not sound.',
   'Syntax': 'Both are adjectives used the same way.',
   'Morphology': 'Word structure is not the difference.',
@@ -810,7 +810,7 @@ RAT = {
   'Test scores from last year': 'Test scores are unrelated.',
   'Content in the textbook': 'Textbook content is school knowledge, not home knowledge.',
  }),
- "The 1974 Supreme Court case holding that equal facilities and curriculum are not enough if students can't understand English was": ("Lau v. Nichols (1974) held that equal facilities and curriculum are not enough if students can't understand English.", {
+ 'A teacher studying the history of EL rights reads about a 1974 Supreme Court case involving Chinese-speaking students in San Francisco. The case holding that equal facilities and curriculum are not enough is': ("Lau v. Nichols (1974) held that equal facilities and curriculum are not enough if students can't understand English.", {
   'Brown v. Board of Education': 'Brown (1954) addressed racial segregation.',
   'Plyler v. Doe': 'Plyler (1982) addressed immigration status.',
   'Castañeda v. Pickard': 'Castañeda (1981) was a federal appeals case, not a 1974 Supreme Court case.',
@@ -825,17 +825,17 @@ RAT = {
   'Asking the student to translate': 'Asking the student puts a child in an adult role.',
   'Skipping the meeting this year': 'Families have a right to the information.',
  }),
- 'FERPA mainly protects': ('FERPA protects the privacy of student education records.', {
+ "A volunteer asks to see English learners' test records to help with tutoring. FERPA mainly protects": ('FERPA protects the privacy of student education records.', {
   'Teacher salaries': 'FERPA concerns student records.',
   'Immigration status': 'Plyler-related protections address this.',
   'Curriculum choices': 'FERPA does not govern curriculum.',
  }),
- 'In a collectivist culture, students may prefer': ('Students from collectivist cultures may prefer group work and shared success over individual competition.', {
+ 'A teacher notices that newcomers from some cultures prefer to work together and share credit. In a collectivist culture, students may prefer': ('Students from collectivist cultures may prefer group work and shared success over individual competition.', {
   'Competition against classmates': 'Collectivist cultures often value group success.',
   'Working alone always': 'Collectivist cultures often value group work.',
   'Public individual praise': 'Being singled out may feel uncomfortable.',
  }),
- 'Smog, from smoke and fog, is an example of': ('"Smog" (smoke + fog) is a blend: parts of two words combined.', {
+ 'A teacher teaches word formation with examples from everyday English. Smog, from smoke and fog, is an example of': ('"Smog" (smoke + fog) is a blend: parts of two words combined.', {
   'Clipping': 'Clipping shortens one word, like ad from advertisement.',
   'Compounding': 'Compounding joins whole words, like sunflower.',
   'Borrowing': 'Borrowing takes a word from another language.',
@@ -870,7 +870,7 @@ RAT = {
   'Economic issues and nothing else': 'Their needs go beyond money.',
   'Typical, uninterrupted schooling': 'Schooling is often interrupted.',
  }),
- 'Inserting a vowel to break up a consonant cluster is called': ('Inserting a vowel to break up a consonant cluster is epenthesis, common when the first language has simpler syllables.', {
+ 'A Spanish-speaking learner pronounces school as eschool and Spain as Espain. Inserting a vowel to break up a consonant cluster is called': ('Inserting a vowel to break up a consonant cluster is epenthesis, common when the first language has simpler syllables.', {
   'Assimilation': 'Assimilation makes sounds more alike.',
   'Deletion': 'Deletion removes a sound.',
   'Metathesis': 'Metathesis swaps sound order.',
@@ -910,7 +910,7 @@ RAT = {
   'Forced speech from day one': 'It lets speech emerge on its own.',
   'Translation work': 'Translation is not the focus.',
  }),
- 'The SIOP Model has how many components?': ('SIOP has eight components: lesson preparation, building background, comprehensible input, strategies, interaction, practice and application, lesson delivery, and review and assessment.', {
+ 'A district trains teachers in the SIOP Model to plan lessons for English learners. The SIOP Model has how many components?': ('SIOP has eight components: lesson preparation, building background, comprehensible input, strategies, interaction, practice and application, lesson delivery, and review and assessment.', {
   'Twelve': 'SIOP has eight components (with 30 features).',
   'Four': 'SIOP has eight components.',
   'Six': 'SIOP has eight components.',
@@ -925,7 +925,7 @@ RAT = {
   "A society's main religion": "It isn't about religion.",
   "A society's official language": "It isn't about language.",
  }),
- 'An ESL teacher serving on an IEP team for an EL with a disability contributes': ('The ESL teacher brings expertise on language development and supports, so the IEP addresses language needs.', {
+ 'An ESL teacher is invited to the IEP meeting for an English learner with a disability. An ESL teacher serving on an IEP team for an EL with a disability contributes': ('The ESL teacher brings expertise on language development and supports, so the IEP addresses language needs.', {
   'Nothing': 'Language expertise is needed.',
   'Only paperwork': 'They add language expertise.',
   'The final decision alone': 'The team decides together.',
@@ -935,12 +935,12 @@ RAT = {
   'Long lectures without visuals': 'Long lectures without visuals are hard to follow.',
   'Fast, natural-speed speech': 'Fast speech lowers comprehension.',
  }),
- 'Advocating for ELs at the policy level may include': ('Policy-level advocacy includes giving input on district policies, serving on committees and sharing research.', {
+ 'A district is revising its policy on English learner placement. Advocating for ELs at the policy level may include': ('Policy-level advocacy includes giving input on district policies, serving on committees and sharing research.', {
   'Opposing all change': 'Advocacy is constructive.',
   'Avoiding policy': 'Policy advocacy engages policy.',
   'Lobbying only for salaries': 'Advocacy centers students.',
  }),
- 'WIDA level 3 is called': ('WIDA level 3 is Developing.', {
+ 'A teacher reads a WIDA score report that lists a new student at level 3 in all domains. WIDA level 3 is called': ('WIDA level 3 is Developing.', {
   'Emerging': 'That is level 2.',
   'Expanding': 'That is level 4.',
   'Bridging': 'That is level 5.',
@@ -985,7 +985,7 @@ RAT = {
   'Only school knowledge matters': 'It argued home knowledge matters.',
   'Homes are deficient': 'It rejected deficit views of homes.',
  }),
- "California's Proposition 227 (1998), later largely repealed by Proposition 58 (2016),": ("California's Proposition 227 (1998) restricted bilingual education in favor of structured English immersion. Proposition 58 (2016) restored local flexibility.", {
+ "A teacher in California studies the history of bilingual education in her state. California's Proposition 227 (1998), later largely repealed by Proposition 58 (2016),": ("California's Proposition 227 (1998) restricted bilingual education in favor of structured English immersion. Proposition 58 (2016) restored local flexibility.", {
   'Mandated bilingual education': 'It restricted bilingual education.',
   'Created dual language schools': 'It restricted bilingual programs.',
   'Banned ESL': 'It favored English immersion.',
@@ -1030,7 +1030,7 @@ RAT = {
   "Last year's class average": "Last year's average is not a criterion.",
   'Other students in a norm group': 'Comparing with a norm group is norm-referenced.',
  }),
- "TESOL International Association's 6 Principles for Exemplary Teaching of English Learners include": ("TESOL's 6 Principles include knowing your learners and creating conditions for language learning. The others are designing high-quality lessons, adapting delivery, monitoring and assessing, and engaging and collaborating.", {
+ "A district adopts a framework of principles for teaching English learners. TESOL International Association's 6 Principles for Exemplary Teaching of English Learners include": ("TESOL's 6 Principles include knowing your learners and creating conditions for language learning. The others are designing high-quality lessons, adapting delivery, monitoring and assessing, and engaging and collaborating.", {
   'Correct every error': 'That is not one of the principles.',
   'Use English only': "The principles value students' languages.",
   'Teach grammar first': 'That is not one of the principles.',
@@ -1125,7 +1125,7 @@ RAT = {
   'Textbooks': "Textbooks aren't real objects.",
   'Worksheets': "Worksheets aren't real objects.",
  }),
- "In Lyster and Ranta's classroom study of corrective feedback, which teacher move most often led students to correct their own errors (uptake)?": ("In Lyster and Ranta's 1997 study, elicitation led to student uptake every time, while recasts, the most common move, led to the least.", {
+ "A teacher wants students to correct their own errors more often. In Lyster and Ranta's classroom study of corrective feedback, which teacher move most often led students to correct their own errors (uptake)?": ("In Lyster and Ranta's 1997 study, elicitation led to student uptake every time, while recasts, the most common move, led to the least.", {
   'Explicit correction that supplies the right form': 'Giving the form leaves less for the student to produce; elicitation drew more uptake.',
   'Recasts, where the teacher quietly reformulates the error': 'Recasts were the most common move but drew the least uptake.',
   'Moving on without any feedback': 'With no feedback there is nothing to take up.',
@@ -1165,7 +1165,7 @@ RAT = {
   'Syllable-based writing systems': 'Syllable-based systems, like Japanese kana, use syllable symbols.',
   'Left to right with all vowels': 'These run right to left and often leave out vowels.',
  }),
- "WIDA's 2020 ELD Standards Framework identifies Key Language Uses:": ("WIDA's 2020 framework names four Key Language Uses: narrate, inform, explain and argue.", {
+ "A teacher plans units around the main ways students use language in school. WIDA's 2020 ELD Standards Framework identifies Key Language Uses:": ("WIDA's 2020 framework names four Key Language Uses: narrate, inform, explain and argue.", {
   'Read, write, speak and listen': 'Those are the language domains.',
   'Describe, compare, list and define': "These are not WIDA's Key Language Uses.",
   'Remember, understand, apply and analyze': "Those are Bloom's levels.",
@@ -1215,7 +1215,7 @@ RAT = {
   'L1 has no effect at all': 'It predicted strong first-language effects.',
   'Errors are random': 'It predicted errors from specific differences, not random ones.',
  }),
- 'English has how many inflectional suffixes?': ("English has eight inflectional suffixes: plural -s, possessive -'s, third-person -s, past -ed, past participle -en, progressive -ing, comparative -er and superlative -est.", {
+ 'A teacher plans grammar lessons on word endings such as -s, -ed and -ing. English has how many inflectional suffixes?': ("English has eight inflectional suffixes: plural -s, possessive -'s, third-person -s, past -ed, past participle -en, progressive -ing, comparative -er and superlative -est.", {
   'Twenty': 'English has eight.',
   'Two': 'English has eight.',
   'Over one hundred': 'That confuses inflection with derivation.',
@@ -1245,7 +1245,7 @@ RAT = {
   'Needs English and nothing else': 'They need more than English.',
   'Has a learning disability': 'Gaps from missed school are not a disability.',
  }),
- "The sounds /m/, /n/ and /ŋ/ (as in 'sing') are": ('/m/, /n/ and /ŋ/ are nasals: air flows through the nose.', {
+ "A teacher practices sounds made through the nose with beginning English learners. The sounds /m/, /n/ and /ŋ/ (as in 'sing') are": ('/m/, /n/ and /ŋ/ are nasals: air flows through the nose.', {
   'Fricatives': 'Fricatives create friction, like /f/ or /s/.',
   'Stops': 'Oral stops block all airflow, like /p/ or /t/.',
   'Glides': 'Glides are /w/ and /j/.',
@@ -1330,7 +1330,7 @@ RAT = {
   'Rejecting both cultures': 'Marginalization.',
   'Keeping only the old culture': 'Separation.',
  }),
- "Words such as 'ship' and 'sip' that differ in only one sound are called": ('Minimal pairs, like "ship" and "sip," differ in one sound and show that two sounds are separate phonemes.', {
+ 'A teacher uses word pairs such as ship and sip to practice pronunciation. Words that differ in only one sound are called': ('Minimal pairs, like "ship" and "sip," differ in one sound and show that two sounds are separate phonemes.', {
   'Cognates': 'Cognates are related words across languages.',
   'Homophones': 'Homophones sound the same.',
   'Allophones': 'Allophones are sound variants, not words.',
@@ -1340,7 +1340,7 @@ RAT = {
   'Remedial instruction': 'It keeps grade-level content, not remedial work.',
   'Instruction without content': 'It always teaches content.',
  }),
- 'ESL teachers can support content teachers by': ('ESL teachers support content teachers by co-planning, sharing strategies and writing language objectives.', {
+ 'A content teacher asks the ESL teacher how to help English learners in her history class. ESL teachers can support content teachers by': ('ESL teachers support content teachers by co-planning, sharing strategies and writing language objectives.', {
   'Avoiding their classes': 'Support requires contact.',
   'Grading their papers': 'Grading is not the support role.',
   'Teaching content alone': 'Collaboration is shared work.',
@@ -1360,7 +1360,7 @@ RAT = {
   'No support of any kind': 'They need support.',
   'Lectures full of idioms and slang': 'Idioms and slang confuse beginners.',
  }),
- 'The difference between /s/ and /z/ is': ('/s/ and /z/ are both alveolar fricatives. The difference is voicing: /z/ is voiced.', {
+ "A learner says 'bus' and 'buzz' the same way. The teacher points out the throat vibration in one. The difference between /s/ and /z/ is": ('/s/ and /z/ are both alveolar fricatives. The difference is voicing: /z/ is voiced.', {
   'Place of articulation': 'Both are alveolar.',
   'Manner of articulation': 'Both are fricatives.',
   'Nasality': 'Neither is nasal.',
@@ -1380,12 +1380,12 @@ RAT = {
   'No L1 exists': 'Everyone has a first language.',
   'The learner forgets L1': "Forgetting the first language isn't transfer.",
  }),
- 'Office for Civil Rights complaints about EL services may be filed when': ('OCR complaints may be filed when a district fails to give English learners meaningful access to instruction, a Title VI issue.', {
+ 'A family believes their district is not giving English learners real access to instruction. Office for Civil Rights complaints about EL services may be filed when': ('OCR complaints may be filed when a district fails to give English learners meaningful access to instruction, a Title VI issue.', {
   'Grades are low': 'Low grades alone are not a violation.',
   'A teacher is strict': 'Strictness is not a civil rights issue.',
   'A family dislikes a teacher': 'Dislike is not a violation.',
  }),
- 'When ELs are excluded from advanced courses, an ESL teacher should': ("An ESL teacher should raise the issue with data and advocate for access with supports. Language status shouldn't bar advanced courses.", {
+ 'An ESL teacher notices that no English learners are enrolled in advanced courses. When ELs are excluded from advanced courses, an ESL teacher should': ("An ESL teacher should raise the issue with data and advocate for access with supports. Language status shouldn't bar advanced courses.", {
   'Accept it': 'Exclusion should be challenged.',
   'Discourage applications': 'That deepens inequity.',
   'Wait': 'Delay harms students.',
@@ -1395,7 +1395,7 @@ RAT = {
   'Everyday conversation about weekend plans': 'That is social language.',
   'Spelling rules and patterns for common words': 'Too narrow.',
  }),
- "Words like 'taco' and 'kindergarten' entered English through": ('"Taco" (Spanish) and "kindergarten" (German) entered English through borrowing.', {
+ "A teacher shows students that many English words came from other languages. Words like 'taco' and 'kindergarten' entered English through": ('"Taco" (Spanish) and "kindergarten" (German) entered English through borrowing.', {
   'Coinage': 'These came from Spanish and German.',
   'Clipping': 'They are not shortened forms.',
   'Blending': 'They are not merged words.',
@@ -1415,7 +1415,7 @@ RAT = {
   'Spoken aloud in English during a conference': 'Limits beginners.',
   'Written in English as a short essay': 'Limits beginners.',
  }),
- 'Professional learning communities for ESL teachers allow': ('PLCs let ESL teachers analyze student data together and share strategies.', {
+ 'ESL teachers in a district meet monthly to review student writing together. Professional learning communities for ESL teachers allow': ('PLCs let ESL teachers analyze student data together and share strategies.', {
   'Isolation': 'PLCs are collaborative.',
   'Competition': 'PLCs are collaborative.',
   'Complaints only': 'PLCs analyze data.',
@@ -1500,7 +1500,7 @@ RAT = {
   'Translation into the L1': "Translation isn't metalinguistic feedback.",
   'Ignoring the error entirely': 'Ignoring the error gives no feedback.',
  }),
- 'The Bilingual Education Act of 1968 was': ("The Bilingual Education Act of 1968 was Title VII of the Elementary and Secondary Education Act, the first federal law to address English learners' needs. It funded programs.", {
+ 'A teacher studies the first federal law on English learners. The Bilingual Education Act of 1968 was': ("The Bilingual Education Act of 1968 was Title VII of the Elementary and Secondary Education Act, the first federal law to address English learners' needs. It funded programs.", {
   'A state law': 'It was federal.',
   'A court case': 'It was legislation.',
   'A 2015 law': 'It passed in 1968; ESSA is 2015.',
@@ -1530,7 +1530,7 @@ RAT = {
   'Only if the parent asks': 'Notice is required whether or not parents ask.',
   'Within one year of enrolling': 'A year is too late.',
  }),
- 'The Equal Educational Opportunities Act (EEOA) of 1974 requires': ('The Equal Educational Opportunities Act (1974) requires educational agencies to take appropriate action to overcome language barriers. Castañeda v. Pickard defined "appropriate action."', {
+ 'A district provides no support to help English learners understand instruction. The Equal Educational Opportunities Act (EEOA) of 1974 requires': ('The Equal Educational Opportunities Act (1974) requires educational agencies to take appropriate action to overcome language barriers. Castañeda v. Pickard defined "appropriate action."', {
   'Bilingual education everywhere': 'It does not mandate a program type.',
   'English-only instruction': 'It requires appropriate action, not a set method.',
   'Separate schools': 'It bars segregation.',
@@ -1560,7 +1560,7 @@ RAT = {
   'Ignored once given': 'Ignoring results wastes the data.',
   'Given in English with no supports': 'English-only with no supports may not be accessible to ELs.',
  }),
- 'A district provides no services to ELs because there are few of them. This is': ('Districts must serve every English learner, however few. Providing no services is a civil rights violation.', {
+ 'A small rural district has only three English learners and gives them no language services. This is': ('Districts must serve every English learner, however few. Providing no services is a civil rights violation.', {
   'Allowed under Lau': 'Lau requires meaningful access.',
   'Acceptable': 'Districts must serve every EL.',
   'Required by ESSA': 'ESSA requires services.',
@@ -1635,22 +1635,22 @@ RAT = {
   'A language disability': 'It is transfer, not a disability.',
   'A random, one-time error': 'It is systematic, not random.',
  }),
- 'Professional development for ESL teachers is supported by': ("TESOL, its state affiliates, conferences and journals such as TESOL Quarterly support ESL teachers' professional development.", {
+ 'A new ESL teacher wants to keep growing in her first years. Professional development for ESL teachers is supported by': ("TESOL, its state affiliates, conferences and journals such as TESOL Quarterly support ESL teachers' professional development.", {
   'Vendor ads': 'Ads are not professional learning.',
   'Avoiding research': 'Research guides practice.',
   'One-time training': 'Growth needs ongoing learning.',
  }),
- "'Edit' formed from 'editor' is an example of": ('"Edit" from "editor" is back-formation: a supposed suffix is removed to make a new word.', {
+ "A teacher shows how some English words were made by removing what looked like a suffix. The verb 'edit,' formed from 'editor,' is an example of": ('"Edit" from "editor" is back-formation: a supposed suffix is removed to make a new word.', {
   'Borrowing': 'Borrowing comes from another language.',
   'Clipping': 'Clipping shortens without changing word class.',
   'Compounding': 'Compounding joins words.',
  }),
- 'Advocacy for equitable resources for ELs might include': ('Advocating for equitable resources includes requesting multilingual materials, qualified staff and appropriate class sizes.', {
+ 'An ESL teacher notices that English learners have no materials in their languages and very large classes. Advocacy for equitable resources for ELs might include': ('Advocating for equitable resources includes requesting multilingual materials, qualified staff and appropriate class sizes.', {
   'Only fundraising': 'Advocacy targets district resources.',
   'Accepting what is given': 'Advocacy asks for what students need.',
   'Avoiding requests': 'Advocacy makes requests.',
  }),
- "Schools should avoid asking about students' immigration status because": ('Asking about immigration status can discourage enrollment, which Plyler v. Doe protects. Use documents only for age and residency, with alternatives allowed.', {
+ "A school wants to collect information on students' immigration status at enrollment. Schools should avoid asking about it because": ('Asking about immigration status can discourage enrollment, which Plyler v. Doe protects. Use documents only for age and residency, with alternatives allowed.', {
   'It helps planning': 'It is not needed for planning.',
   'It is required by law': 'No law requires asking.',
   'Families prefer it': 'It can deter enrollment.',
@@ -1700,7 +1700,7 @@ RAT = {
   'Grading only effort': "Effort alone isn't standards-based.",
   'The same grade for everyone': 'Identical grades are meaningless.',
  }),
- 'The Seal of Biliteracy recognizes': ('The Seal of Biliteracy recognizes high school graduates who show proficiency in two or more languages. All 50 states and DC now offer it.', {
+ 'A senior who is fluent in Spanish and English asks about recognition on her diploma. The Seal of Biliteracy recognizes': ('The Seal of Biliteracy recognizes high school graduates who show proficiency in two or more languages. All 50 states and DC now offer it.', {
   'Teachers who speak two languages': 'It recognizes graduating students.',
   'Schools with ELs': 'It recognizes students.',
   'Bilingual parents': 'It recognizes students.',
@@ -1790,7 +1790,7 @@ RAT = {
   'Resources to draw on': 'Seeing them as resources is the asset view.',
   'Strengths to build': 'Seeing them as strengths is the asset view.',
  }),
- "A learner whose first language is Japanese writes 'I the book read.' This reflects": ('Japanese uses subject-object-verb order, so "I the book read" is transfer of word order from the first language.', {
+ 'A newcomer whose first language is Japanese writes sentences such as I the book read. This error reflects': ('Japanese uses subject-object-verb order, so "I the book read" is transfer of word order from the first language.', {
   'A phonological error': 'This is written word order, not sound.',
   'A random error': 'It follows Japanese word order.',
   'A spelling issue': 'All words are spelled correctly.',
@@ -1815,7 +1815,7 @@ RAT = {
   'Being only for young children': 'They help all ages.',
   'Avoiding discussion': 'Discussion is central.',
  }),
- 'Rising intonation at the end of a sentence in English often signals': ('In English, rising intonation at the end often signals a yes/no question. Wh- questions usually fall.', {
+ 'A teacher models the intonation of questions such as Are you coming tonight with a rising voice. Rising intonation at the end of a sentence in English often signals': ('In English, rising intonation at the end often signals a yes/no question. Wh- questions usually fall.', {
   'An exclamation': 'Exclamations usually fall.',
   'A statement': 'Statements usually fall.',
   'A command': 'Commands usually fall.',
@@ -1825,7 +1825,7 @@ RAT = {
   'Are always fully objective tools': 'Scoring them can be subjective.',
   "Measure a student's IQ or aptitude": "They don't measure IQ.",
  }),
- 'Teachers can document their advocacy efforts by': ('Keeping records of meetings, data shared and outcomes documents advocacy and supports follow-through.', {
+ 'An ESL teacher has been raising concerns about EL access to advanced classes. Teachers can document their advocacy efforts by': ('Keeping records of meetings, data shared and outcomes documents advocacy and supports follow-through.', {
   'Telling students': 'Students are not the record.',
   'Keeping nothing': 'Records show what was done.',
   'Posting on social media': 'That risks privacy.',
@@ -1835,7 +1835,7 @@ RAT = {
   'Teacher opinions gathered from a staff survey': "Opinions alone aren't enough.",
   'Program cost per English learner each year': "Cost isn't effectiveness.",
  }),
- 'ESL teachers can support immigrant families by': ('ESL teachers support immigrant families by connecting them to resources and explaining how school works. Plyler v. Doe protects access to K-12 education.', {
+ "A family recently arrived from another country and doesn't know how school works here. ESL teachers can support immigrant families by": ('ESL teachers support immigrant families by connecting them to resources and explaining how school works. Plyler v. Doe protects access to K-12 education.', {
   'Reporting families': 'Teachers are not immigration agents.',
   'Asking about immigration status': 'Schools should avoid this.',
   'Avoiding contact': 'Families need connection.',
@@ -1885,7 +1885,7 @@ RAT = {
   'A learning disability': 'It is normal development.',
   'No learning at all': 'It shows the learner has learned a rule.',
  }),
- 'Universal screening for ELs in literacy should': ('Literacy screening for English learners should compare them with similar peers and take proficiency into account.', {
+ 'A school screens all students for reading problems, including English learners. Universal screening for ELs in literacy should': ('Literacy screening for English learners should compare them with similar peers and take proficiency into account.', {
   'Use only native-speaker norms': 'Comparisons should be with similar peers.',
   'Be skipped': 'ELs should be screened.',
   'Determine special education eligibility alone': 'Screening cannot set eligibility.',
@@ -1925,7 +1925,7 @@ RAT = {
   'No one speaks at all': 'A speech act involves speaking.',
   'It is used in writing only': 'It happens in speech, not only writing.',
  }),
- 'Reflective practice for ESL teachers involves': ("Reflective practice means examining one's teaching, collecting evidence and adjusting.", {
+ 'An ESL teacher notices her students rarely speak during lessons. Reflective practice for ESL teachers involves': ("Reflective practice means examining one's teaching, collecting evidence and adjusting.", {
   'Repeating the same lessons': 'Reflection drives change.',
   'Avoiding feedback': 'Feedback fuels reflection.',
   'Blaming students': 'Reflection examines teaching.',
@@ -1935,12 +1935,12 @@ RAT = {
   'They understand everything': "Silence doesn't mean understanding.",
   'They lack ability': 'Assuming low ability is unfair.',
  }),
- 'ESL teachers serve as cultural brokers when they': ("As cultural brokers, ESL teachers help families and schools understand each other's expectations.", {
+ "A family doesn't understand why the school wants them at conferences, and teachers think the family isn't interested. ESL teachers serve as cultural brokers when they": ("As cultural brokers, ESL teachers help families and schools understand each other's expectations.", {
   'Represent only the school': 'Brokers bridge both sides.',
   'Avoid families': 'Brokers connect with families.',
   'Translate everything': 'Brokering is about expectations, not only words.',
  }),
- 'Professional ethics require ESL teachers to': ('Professional ethics require decisions based on student needs and evidence.', {
+ 'An ESL teacher is deciding how to place a new student. Professional ethics require ESL teachers to': ('Professional ethics require decisions based on student needs and evidence.', {
   'Favor some students': 'Ethics require fairness.',
   'Follow trends': 'Decisions should rest on evidence.',
   'Ignore families': 'Families are partners.',
@@ -1955,7 +1955,7 @@ RAT = {
   'Rapid speech': "Rapid speech isn't comprehensible.",
   'Long written instructions': 'Long written instructions are too hard.',
  }),
- 'When schools need to communicate with families with limited English, they should': ('Title VI requires meaningful communication, so schools provide qualified interpreters and translated documents.', {
+ 'A school must tell a family with limited English about a serious discipline matter. When schools need to communicate with families with limited English, they should': ('Title VI requires meaningful communication, so schools provide qualified interpreters and translated documents.', {
   'Use students to interpret': 'Children should not interpret.',
   'Send English-only notices': 'Families need a language they understand.',
   'Avoid communication': 'Schools must communicate.',
@@ -2025,7 +2025,7 @@ RAT = {
   'Pull-out ESL produced the best results': 'Pull-out ESL had the weakest outcomes.',
   'English-only programs did the best': "English-only programs didn't do best.",
  }),
- 'ESL teachers should avoid': ("Children shouldn't interpret confidential or complex information. Qualified adult interpreters protect accuracy and keep students in a child's role.", {
+ "A teacher plans to have a student interpret at a meeting about his sister's special education evaluation. ESL teachers should avoid": ("Children shouldn't interpret confidential or complex information. Qualified adult interpreters protect accuracy and keep students in a child's role.", {
   'Using interpreters': 'Interpreters are appropriate.',
   'Translating documents': 'Translation is appropriate.',
   'Collaborating': 'Collaboration is good practice.',
@@ -2045,7 +2045,7 @@ RAT = {
   'Avoiding the first language': 'It uses the first language.',
   'Seeing code-switching as a deficit': 'It treats code-switching as a resource.',
  }),
- "'Exam' from 'examination' is an example of": ('"Exam" from "examination" is clipping: shortening a longer word.', {
+ "A teacher shows students that some English words are shortened forms of longer ones, such as exam and lab. The word 'exam,' from 'examination,' is an example of": ('"Exam" from "examination" is clipping: shortening a longer word.', {
   'Coinage': 'Coinage invents a new word.',
   'Blending': 'Blending merges two words.',
   'Back-formation': 'Back-formation removes a supposed affix.',
@@ -2060,7 +2060,7 @@ RAT = {
   'A system of hand signs': "It isn't a sign system.",
   'A pidgin with no speakers left': 'A creole has native speakers.',
  }),
- 'ESL teachers advocate for students by': ('ESL teachers advocate by ensuring access to programs, informing colleagues and families, and raising equity concerns.', {
+ 'An ESL teacher sees that English learners are left out of gifted testing. ESL teachers advocate for students by': ('ESL teachers advocate by ensuring access to programs, informing colleagues and families, and raising equity concerns.', {
   'Working in isolation': 'Advocacy needs collaboration.',
   'Avoiding conflicts': 'Advocacy may need hard talks.',
   'Accepting inequities': 'Advocacy challenges inequities.',
@@ -2070,12 +2070,12 @@ RAT = {
   'Exits EL status at once': "Opting out doesn't exit EL status.",
   'Is exempt from ELP testing': 'Yearly proficiency testing still applies.',
  }),
- 'ESSA moved English language proficiency accountability into': ('ESSA moved English proficiency accountability into Title I, making it part of state accountability systems. Under NCLB it was in Title III.', {
+ "A principal asks where English proficiency appears in the state's accountability system. ESSA moved English language proficiency accountability into": ('ESSA moved English proficiency accountability into Title I, making it part of state accountability systems. Under NCLB it was in Title III.', {
   'No title': 'It moved into Title I.',
   'Title IX': 'Title IX of the 1972 amendments covers sex discrimination.',
   'IDEA': 'IDEA is special education law.',
  }),
- "Combining two words into one, as in 'toothbrush', is": ('"Toothbrush" is compounding: two whole words joined.', {
+ "A teacher teaches compound words using examples from the classroom. Combining two words into one, as in 'toothbrush', is": ('"Toothbrush" is compounding: two whole words joined.', {
   'Blending': 'Blending merges parts of words.',
   'Clipping': 'Clipping shortens a word.',
   'Acronym formation': 'Acronyms use initial letters.',
@@ -2110,7 +2110,7 @@ RAT = {
   'Is always informal and ungraded': 'It is often formal.',
   'Guides daily teaching decisions': 'Guiding daily teaching is formative assessment.',
  }),
- 'Staying current in the field means ESL teachers should': ('ESL teachers stay current by reading research, attending professional development and reflecting on new evidence.', {
+ "An ESL teacher with ten years' experience wants to stay current. Staying current in the field means ESL teachers should": ('ESL teachers stay current by reading research, attending professional development and reflecting on new evidence.', {
   'Rely only on initial training': 'The field changes.',
   'Avoid change': 'Evidence evolves.',
   'Follow trends without evidence': 'Practice should be evidence-based.',
@@ -2135,7 +2135,7 @@ RAT = {
   "Appearance or a student's name": 'Appearance or name is discriminatory.',
   'A single test score alone': 'One score is too narrow.',
  }),
- 'Ethical practice for ESL teachers includes': ('Ethical ESL practice includes keeping records confidential (FERPA), avoiding bias and advocating for equitable access.', {
+ "An ESL teacher is asked by a colleague about a student's immigration status. Ethical practice for ESL teachers includes": ('Ethical ESL practice includes keeping records confidential (FERPA), avoiding bias and advocating for equitable access.', {
   'Sharing student information widely': 'Confidentiality is required.',
   'Lowering expectations': 'Expectations stay high.',
   'Using students as interpreters for sensitive matters': 'Qualified interpreters are needed.',
@@ -2175,7 +2175,7 @@ RAT = {
   'Two independent clauses and a conjunction': "That's compound.",
   'A phrase with no subject or verb': 'Not a sentence.',
  }),
- 'Collaboration with content teachers benefits ELs because': ('Collaboration integrates language and content instruction, so English learners get coherent support all day.', {
+ 'An ESL teacher and a science teacher co-plan a unit on ecosystems. Collaboration with content teachers benefits ELs because': ('Collaboration integrates language and content instruction, so English learners get coherent support all day.', {
   'It reduces support': 'It increases support.',
   'It replaces ESL': 'ESL services continue.',
   'It is required by Lau': 'Lau requires meaningful access, not a collaboration model.',
@@ -2190,7 +2190,7 @@ RAT = {
   'Biculturalism': 'Biculturalism is comfort in two cultures.',
   'Cultural respect': 'Cultural respect is the opposite.',
  }),
- 'A language in which pitch changes word meaning, such as Mandarin, is a': ('In a tone language, like Mandarin, pitch changes word meaning. Mandarin has four main tones plus a neutral tone.', {
+ 'A Mandarin-speaking student explains that one syllable can have several meanings depending on pitch. A language in which pitch changes word meaning is a': ('In a tone language, like Mandarin, pitch changes word meaning. Mandarin has four main tones plus a neutral tone.', {
   'Pidgin': 'A pidgin is a contact language.',
   'Stress-timed language': 'Stress timing is about rhythm, like English.',
   'Agglutinative language': 'This describes word building with many affixes.',
@@ -2200,7 +2200,7 @@ RAT = {
   'Ignore language needs': 'Language needs must be addressed.',
   'Ignore disability needs': 'Disability needs must be addressed.',
  }),
- 'EL exit criteria under ESSA must be': ('ESSA requires standardized, statewide exit criteria for English learner status.', {
+ 'Two neighboring districts use different rules to exit students from EL services. Under ESSA, EL exit criteria must be': ('ESSA requires standardized, statewide exit criteria for English learner status.', {
   'Based only on grades': 'They use standardized measures.',
   'Set by each teacher': 'Criteria are statewide.',
   'Optional': 'ESSA requires them.',
@@ -2260,7 +2260,7 @@ RAT = {
   'Reading grade-level text alone': 'Grade-level text alone is too hard.',
   'Leading a class debate': 'Leading a debate is too hard.',
  }),
- 'Building partnerships with community organizations helps ESL programs by': ('Community partners add tutoring, family services and cultural connections to ESL programs.', {
+ 'An ESL program partners with a library and a community center. Building partnerships with community organizations helps ESL programs by': ('Community partners add tutoring, family services and cultural connections to ESL programs.', {
   'Replacing teachers': 'Partners add services.',
   'Only fundraising': 'Partners offer much more.',
   'Creating competition': 'Partners collaborate.',
@@ -2420,12 +2420,12 @@ RAT = {
   'Memorize dates only': 'It shows relationships, not only dates.',
   'Skip vocabulary': 'Vocabulary still matters.',
  }),
- "How many morphemes are in the word 'unhelpfulness'?": ('"Unhelpfulness" has four morphemes: un + help + ful + ness.', {
+ "A teacher has students break 'unhelpfulness' into prefixes, roots and suffixes. How many morphemes are in the word 'unhelpfulness'?": ('"Unhelpfulness" has four morphemes: un + help + ful + ness.', {
   'Three': 'un + help + ful + ness makes four.',
   'Two': 'un + help + ful + ness makes four.',
   'Five': 'un + help + ful + ness makes four.',
  }),
- 'A student learns English mainly to pass a required test and get a job. This is': ('Learning English to pass a test and get a job is instrumental motivation.', {
+ 'An adult student says she is learning English mainly to pass a required test and get a job. This is': ('Learning English to pass a test and get a job is instrumental motivation.', {
   'integrative motivation': 'That is about joining a community.',
   'intrinsic curiosity': 'The goals are external.',
   'fossilization': 'That is about persistent errors.',
@@ -2440,7 +2440,7 @@ RAT = {
   'They help teachers plan lessons': 'Harmful.',
   'They do not affect learning': 'False.',
  }),
- "Adding -ed to 'walk' to form 'walked' is an example of": ('-ed on "walked" is inflectional: it marks tense without changing word class.', {
+ 'A teacher shows English learners how adding -ed to walk forms the past tense walked. Adding an ending that marks tense is an example of': ('-ed on "walked" is inflectional: it marks tense without changing word class.', {
   'derivational morphology': '-ed marks tense without making a new word.',
   'compounding': 'No two words are joined.',
   'borrowing': 'No word comes from another language.',
@@ -2450,7 +2450,7 @@ RAT = {
   'domain-specific Tier 3 words only': 'They cross subjects.',
   'idioms': 'Their meanings are literal.',
  }),
- 'Motivation that comes from wanting to join and communicate with a community of speakers is': ('Wanting to join and communicate with a language community is integrative motivation (Gardner and Lambert).', {
+ 'A teenager wants to learn English so she can make friends and join her new community. Motivation that comes from wanting to join and communicate with a community of speakers is': ('Wanting to join and communicate with a language community is integrative motivation (Gardner and Lambert).', {
   'amotivation': 'That is lack of motivation.',
   'instrumental motivation': 'That is for practical goals.',
   'extrinsic punishment': 'That is not a motivation type here.',
@@ -2470,7 +2470,7 @@ RAT = {
   'Any talk of culture in class': 'It adds talk about culture.',
   'Academic learning time': "Learning time isn't the issue.",
  }),
- "In 'The students who studied passed,' the clause 'who studied' is": ('"Who studied" is a relative clause: it modifies "students" and begins with a relative pronoun.', {
+ "A teacher analyzes the sentence 'The students who studied passed' with an advanced class. The clause 'who studied' is": ('"Who studied" is a relative clause: it modifies "students" and begins with a relative pronoun.', {
   'an infinitive': "Infinitives use 'to' plus a verb.",
   'an independent clause': 'It cannot stand alone.',
   'a prepositional phrase': 'It has a subject and verb.',
@@ -2480,7 +2480,7 @@ RAT = {
   'Simplifying the content standard': 'Simplifying the standard is a modification.',
   'Removing the hard questions': 'Removing questions is a modification.',
  }),
- "Including books by authors from students' cultures in the class library mainly": ("Books by authors from students' cultures support engagement and identity.", {
+ "An ESL teacher adds books by authors from students' home countries to the class library. Including these books mainly": ("Books by authors from students' cultures support engagement and identity.", {
   'is required only in high school': 'It helps at every level.',
   'lowers standards': 'Diverse books can be rigorous.',
   'replaces grade-level texts': 'It adds to them.',
@@ -2505,12 +2505,12 @@ RAT = {
   'Focus only on grammar': 'Grammar alone is too narrow.',
   'Be graded harshly': "Harsh grading isn't its purpose.",
  }),
- 'Which sentence is in the passive voice?': ('"The experiment was conducted by the students" is passive: the object becomes the subject, with be + past participle.', {
+ 'A science teacher shows English learners how lab reports often use the passive voice. Which sentence is in the passive voice?': ('"The experiment was conducted by the students" is passive: the object becomes the subject, with be + past participle.', {
   'The students are conducting the experiment.': 'This is active progressive.',
   'The students conducted the experiment.': 'The subject does the action, so it is active.',
   'The students will conduct an experiment.': 'This is active future.',
  }),
- 'Under federal law, schools may not': ('Schools may verify residency and age but may not require proof of citizenship in ways that bar or discourage enrollment (Plyler v. Doe).', {
+ 'A school wants to check citizenship papers for every new student. Under federal law, schools may not': ('Schools may verify residency and age but may not require proof of citizenship in ways that bar or discourage enrollment (Plyler v. Doe).', {
   'ask for proof of residency in the district': 'Residency checks are allowed.',
   'ask for age verification': 'Age checks are allowed.',
   'keep enrollment records': 'Records are required.',
@@ -2535,7 +2535,7 @@ RAT = {
   'code-switching': 'He is losing Spanish, not switching.',
   'a language disorder': 'Language loss is not a disorder.',
  }),
- 'Which is an example of a homophone pair?': ('"Their" and "there" are homophones: they sound alike but differ in spelling and meaning.', {
+ 'A teacher plans a spelling lesson on words that sound the same but are spelled differently. Which is an example of a homophone pair?': ('"Their" and "there" are homophones: they sound alike but differ in spelling and meaning.', {
   'lead (metal) / lead (guide)': 'These are spelled alike but sound different (homographs).',
   'big / large': 'These are synonyms.',
   'run / ran': 'These are verb forms.',
@@ -2600,7 +2600,7 @@ RAT = {
   'Spelling accuracy in writing': "Spelling isn't oral language.",
   'Silent reading speed': "Silent reading isn't oral language.",
  }),
- 'The affective filter hypothesis predicts that a learner who feels anxious in class will': ("Krashen's affective filter hypothesis predicts that an anxious learner takes in less input, because anxiety raises the filter.", {
+ 'A newcomer freezes and says little during whole-class activities. The affective filter hypothesis predicts that a learner who feels anxious in class will': ("Krashen's affective filter hypothesis predicts that an anxious learner takes in less input, because anxiety raises the filter.", {
   'forget the first language': 'The hypothesis is about input.',
   'learn faster': 'Anxiety slows acquisition.',
   'be unaffected': 'The filter blocks input.',
@@ -2620,7 +2620,7 @@ RAT = {
   'Phonemic awareness skills': "Phonemic awareness isn't the issue.",
   'Spelling and nothing else': "Spelling isn't the issue.",
  }),
- 'Research on how long it takes English learners to reach grade-level academic English most often reports': ('Research (Collier and Thomas; Hakuta) commonly reports about four to seven years to reach grade-level academic English.', {
+ 'A principal asks the ESL teacher how long it takes English learners to catch up academically. Research on how long it takes English learners to reach grade-level academic English most often reports': ('Research (Collier and Thomas; Hakuta) commonly reports about four to seven years to reach grade-level academic English.', {
   'a few months': 'That fits social language.',
   'one school year': 'Academic language takes years.',
   'more than fifteen years for all students': 'Most take about four to seven.',
@@ -2655,7 +2655,7 @@ RAT = {
   'Fossilized pronunciation errors': 'Pronunciation is about speech.',
   'Phonological transfer from L1': 'Phonological transfer is about sounds, not text structure.',
  }),
- 'Plyler v. Doe (1982) held that': ("Plyler v. Doe (1982) held that states can't deny free public education based on immigration status.", {
+ 'A district official proposes asking families for immigration papers before enrolling children. Plyler v. Doe (1982) held that': ("Plyler v. Doe (1982) held that states can't deny free public education based on immigration status.", {
   'schools must check immigration status': 'Plyler protects access regardless of status.',
   'undocumented students must pay tuition': 'Plyler struck down such barriers.',
   'only citizens may attend public school': 'Plyler guarantees access.',
@@ -2680,7 +2680,7 @@ RAT = {
   'Speak without any listening first': 'Krashen put listening input first.',
   'Translate word for word': "Translation isn't Krashen's view.",
  }),
- 'When errors persist for years despite instruction, they may be': ('Errors that persist for years despite instruction may be fossilized (Selinker).', {
+ 'An adult learner has made the same grammar errors for years despite instruction. When errors persist for years like this, they may be': ('Errors that persist for years despite instruction may be fossilized (Selinker).', {
   'random': 'Persistent errors are systematic.',
   'developmental': 'Developmental errors fade with growth.',
   'intentional': 'Learners do not choose them.',
@@ -2690,7 +2690,7 @@ RAT = {
   'Translating it word for word': "Word-for-word translation isn't adapting.",
   'Giving a different topic': "A different topic isn't adapting.",
  }),
- "The study of how context affects meaning, such as understanding 'Can you pass the salt?' as a request, is": ('Pragmatics studies how context affects meaning, like "Can you pass the salt?" as a request.', {
+ "A newcomer answers 'Yes, I can' when asked 'Can you pass the salt?' but doesn't pass it. The study of how context affects meaning is": ('Pragmatics studies how context affects meaning, like "Can you pass the salt?" as a request.', {
   'morphology': 'Morphology studies word parts.',
   'phonology': 'Phonology studies sound patterns.',
   'syntax': 'Syntax studies sentence structure.',
@@ -2705,7 +2705,7 @@ RAT = {
   'reliability': 'It does not reduce consistency.',
   'content validity': 'It improves validity.',
  }),
- 'Culture shock may cause a newcomer to': ('Culture shock can make a newcomer withdrawn, irritable or homesick. It is a common stage of adjustment.', {
+ 'A newcomer seemed happy at first but now is irritable and wants to go home. Culture shock may cause a newcomer to': ('Culture shock can make a newcomer withdrawn, irritable or homesick. It is a common stage of adjustment.', {
   'learn faster': 'Culture shock adds stress.',
   'have no reaction': 'Most people react.',
   'lose all first-language skills': 'Culture shock does not erase L1.',
@@ -2715,7 +2715,7 @@ RAT = {
   'A chance to copy answers': "Partners discuss; they don't copy.",
   'A break from math': 'It keeps students working on math.',
  }),
- "A teacher's own cultural assumptions can affect instruction. A useful step is to": ("Reflecting on one's own culture and possible biases helps reduce their effect on teaching.", {
+ "An ESL teacher realizes she expects students to make eye contact as a sign of respect. A teacher's own cultural assumptions can affect instruction. A useful step is to": ("Reflecting on one's own culture and possible biases helps reduce their effect on teaching.", {
   'treat every student identically regardless of need': 'Equity responds to need.',
   'assume one has none': 'Everyone has assumptions.',
   'avoid learning about students': 'Learning about students is essential.',
@@ -2740,7 +2740,7 @@ RAT = {
   'Never, unless a parent asks': 'Testing is required.',
   'Only in speaking': 'All four domains are tested.',
  }),
- 'An ESOL teacher notices that a student may be experiencing abuse. The teacher must': ('Teachers are mandated reporters and must follow reporting procedures for suspected abuse.', {
+ 'An English learner tells her ESL teacher about injuries from an adult at home. The teacher must': ('Teachers are mandated reporters and must follow reporting procedures for suspected abuse.', {
   'ask other students': 'Follow reporting procedures instead.',
   'wait for the family to explain': 'Reporting is required promptly.',
   'ignore it because of cultural differences': 'Culture does not excuse abuse.',
@@ -2750,7 +2750,7 @@ RAT = {
   'Applies only to children': 'It applies at any age.',
   'Means rejecting the new culture': 'Rejecting the new culture is separation.',
  }),
- 'Castañeda v. Pickard (1981) set a test requiring that programs for English learners be': ('Castañeda v. Pickard (1981) requires programs based on sound theory, implemented with adequate resources and evaluated for effectiveness.', {
+ 'A district wants to show its EL program meets federal requirements. Castañeda v. Pickard (1981) set a test requiring that programs for English learners be': ('Castañeda v. Pickard (1981) requires programs based on sound theory, implemented with adequate resources and evaluated for effectiveness.', {
   'optional': 'Programs are required.',
   'English-only': 'The test does not require a program type.',
   'bilingual only': 'The test does not require a program type.',
@@ -2820,7 +2820,7 @@ RAT = {
   'Copying slang and nothing else': "It isn't just slang.",
   'Unable to learn comparatives': 'The learner is learning comparatives.',
  }),
- "'Kick the bucket' meaning 'die' is": ('"Kick the bucket" is an idiom: its meaning isn\'t predictable from its words.', {
+ "A newcomer is puzzled when a classmate says his grandfather kicked the bucket. The expression 'kick the bucket' meaning 'die' is": ('"Kick the bucket" is an idiom: its meaning isn\'t predictable from its words.', {
   'a collocation only': 'Its meaning is not literal, so it is an idiom.',
   'a literal phrase': 'The meaning is figurative.',
   'a cognate': 'Cognates are words across languages.',
@@ -2830,7 +2830,7 @@ RAT = {
   'Classroom behavior': "It isn't about behavior.",
   'Test-taking skills': "It isn't about test-taking.",
  }),
- 'Lau v. Nichols (1974) held that schools must': ('Lau v. Nichols (1974) held that schools must take steps to help English learners overcome language barriers.', {
+ 'A district gives English learners the same textbooks and lessons as everyone else, with no language support. Lau v. Nichols (1974) held that schools must': ('Lau v. Nichols (1974) held that schools must take steps to help English learners overcome language barriers.', {
   'place English learners in special education': 'Lau is about language access.',
   'teach only in English': 'Lau said English-only instruction alone was not enough.',
   'provide bilingual education in every school': 'Lau did not require a set program.',
