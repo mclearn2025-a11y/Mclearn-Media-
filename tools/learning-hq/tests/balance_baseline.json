@@ -4,16 +4,16 @@
   "scen": 55.6
  },
  "ai": {
-  "long": 58.3,
-  "scen": 1.4
+  "long": 0.0,
+  "scen": 33.3
  },
  "autism": {
   "long": 56.9,
   "scen": 13.9
  },
  "black_history": {
-  "long": 70.0,
-  "scen": 1.2
+  "long": 1.2,
+  "scen": 33.8
  },
  "college_pay": {
   "long": 41.7,
@@ -24,12 +24,12 @@
   "scen": 18.1
  },
  "entrepreneurship": {
-  "long": 40.3,
-  "scen": 1.4
+  "long": 0.0,
+  "scen": 33.3
  },
  "filmmaking": {
-  "long": 72.2,
-  "scen": 0.0
+  "long": 0.0,
+  "scen": 36.1
  },
  "financial_literacy": {
   "long": 37.5,
@@ -44,8 +44,8 @@
   "scen": 26.4
  },
  "leadership": {
-  "long": 69.4,
-  "scen": 0.0
+  "long": 0.0,
+  "scen": 34.7
  },
  "management": {
   "long": 36.1,
@@ -56,8 +56,8 @@
   "scen": 16.7
  },
  "music": {
-  "long": 55.6,
-  "scen": 0.0
+  "long": 1.4,
+  "scen": 34.7
  },
  "nbpts_ens": {
   "long": 12.5,
@@ -92,8 +92,8 @@
   "scen": 33.3
  },
  "publishing": {
-  "long": 59.7,
-  "scen": 0.0
+  "long": 1.4,
+  "scen": 33.3
  },
  "sat": {
   "long": 21.1,
