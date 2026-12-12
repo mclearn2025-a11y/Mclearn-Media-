@@ -96,7 +96,7 @@ def build(tag):
             for k in ('talk', 'example2', 'reflect', 'watch'):
                 assert str(t.get(k, '')).strip(), '%s: missing %s' % (title, k)
             assert '://' not in t['watch'], title + ': watch is a search phrase, not a link'
-            assert len(t['think']) >= 2 and all(len(x) == 2 and x[0].strip().endswith('?') and x[1].strip() for x in t['think']), title + ': think needs 2+ [question?, strong answer]'
+            assert len(t['think']) >= 2 and all(len(x) == 2 and x[0].strip().rstrip('"\'\u201d\u2019').endswith('?') and x[1].strip() for x in t['think']), title + ': think needs 2+ [question?, strong answer]'
             assert len(t['done']) >= 2 and all(str(x).strip() for x in t['done']), title + ': done needs 2+ criteria'
             d = t['decide']; ch = d['choices']
             assert d['q'].strip() and len(ch) in (3, 4) and 0 <= d['answer'] < len(ch) and d['why'].strip(), title + ': decide'
