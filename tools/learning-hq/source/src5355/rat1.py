@@ -1,6 +1,6 @@
 # Fuller explanations and why-nots (see merge.py, rat*.py).
 RAT = {
- 'Providing a copy of class notes is': ('Giving a copy of class notes changes how the information reaches the student (presentation), while the content and the standard the student must meet stay the same. That makes it an accommodation, and the presentation category fits because it is about how material is delivered.', {
+ 'A student with a learning disability in writing struggles to copy notes from the board during science. Providing a copy of class notes is': ('Giving a copy of class notes changes how the information reaches the student (presentation), while the content and the standard the student must meet stay the same. That makes it an accommodation, and the presentation category fits because it is about how material is delivered.', {
   'A modification': 'A modification lowers or changes what the student must learn or how much. Notes give access to the same content, so nothing about the expectation changes.',
   'A setting accommodation': 'Setting accommodations change where or in what conditions the student works, such as a quiet room. Class notes change the delivery of material, not the location.',
   'A related service': 'Related services, such as speech therapy, OT or transportation, help a student benefit from special education. A copy of notes is a classroom support, not a related service.',
@@ -20,7 +20,7 @@ RAT = {
   'Copying model essays': 'SRSD does model good writing, but students learn to plan and write with a strategy. Copying model essays is not one of its self-regulation steps.',
   'Timed spelling tests': 'Timed spelling tests are a drill of a separate skill. SRSD focuses on planning, writing and self-regulation, not spelling quizzes.',
  }),
- 'A student substitutes w for r, saying wabbit for rabbit, at age 8. This is most likely': ('Replacing one speech sound with another (w for r) is a problem producing sounds, which is an articulation (speech sound) disorder. By age 8 most children produce r correctly, so the error is no longer typical development.', {
+ 'An 8-year-old in a second-grade class substitutes w for r, saying wabbit for rabbit. This is most likely': ('Replacing one speech sound with another (w for r) is a problem producing sounds, which is an articulation (speech sound) disorder. By age 8 most children produce r correctly, so the error is no longer typical development.', {
   'A fluency disorder': 'Fluency disorders, such as stuttering, affect the flow and rhythm of speech. The student speaks smoothly but makes a sound error.',
   'A voice disorder': 'Voice disorders affect pitch, loudness or vocal quality, such as hoarseness. Substituting one sound for another is not a voice problem.',
   'A language disorder': "Language disorders affect understanding or using words, meaning and grammar. The student's words and sentences are fine; only one sound is produced wrongly.",
@@ -35,7 +35,7 @@ RAT = {
   'Dyslexia': "Dyslexia is a specific learning disability in reading that IDEA's definition names. It is a reason to consider SLD, not an exclusion.",
   'Poor working memory': 'Working-memory weakness is a common cognitive profile in students with SLD. It is not one of the conditions that rule the category out.',
  }),
- 'The line on a progress graph connecting baseline to goal is the': ('On a progress-monitoring graph, the aimline (goal line) connects the baseline data point to the goal at the target date. It shows the rate of progress the student needs, so the team can compare actual data against it.', {
+ 'A teacher plots weekly reading scores for a student and draws a line from the starting score to the year-end target. The line on a progress graph connecting baseline to goal is the': ('On a progress-monitoring graph, the aimline (goal line) connects the baseline data point to the goal at the target date. It shows the rate of progress the student needs, so the team can compare actual data against it.', {
   'Trend line': "A trend line is drawn through the student's actual data points to show the real rate of progress. It is compared with the aimline, but it is not the line from baseline to goal.",
   'Phase line': 'A phase line is a vertical line marking a change in instruction or intervention. It separates phases; it does not connect baseline to goal.',
   'Mean line': 'A mean line shows the average of a set of data points. It does not show where the student needs to go by the goal date.',
@@ -55,7 +55,7 @@ RAT = {
   'Blocking the exit and arguing': 'Blocking the exit can make a student feel trapped, and arguing invites a power struggle. Both raise the risk of aggression.',
   'Threatening serious consequences': 'Threats during escalation add stress and often provoke defiance. Consequences are addressed later, once the student is calm.',
  }),
- 'An IEP team must consider assistive technology': ('IDEA lists assistive technology as a special factor the IEP team must consider for every child with an IEP. The team decides whether the student needs AT devices or services; the consideration itself is never optional.', {
+ 'A team is writing an IEP for a student with a mild reading disability and wonders whether assistive technology must be discussed. An IEP team must consider assistive technology': ('IDEA lists assistive technology as a special factor the IEP team must consider for every child with an IEP. The team decides whether the student needs AT devices or services; the consideration itself is never optional.', {
   'Only for students with physical disabilities': 'Physical disabilities are one reason a student might need AT, but IDEA requires the team to consider it for every student with an IEP.',
   'Only for students who are blind': 'Students who are blind may need AT, but so may students with many other disabilities. The duty to consider AT covers every IEP.',
   'Only when parents request it': 'Parents can ask about AT, but the team must consider it at every IEP meeting whether or not a parent requests it.',
@@ -70,7 +70,7 @@ RAT = {
   'Scheduling': 'Scheduling concerns times and services. Nothing in the situation involves when or where the student is served.',
   'Curriculum': 'Curriculum is what is taught. The concern is that private disability information was shared in public.',
  }),
- 'Stanines of 4, 5 and 6 represent': ('Stanines divide scores into nine bands with a mean of 5. Stanines 4, 5 and 6 are the average band, 1 to 3 are below average and 7 to 9 are above average.', {
+ "A parent asks what her son's stanine scores mean on a national reading test. Stanines of 4, 5 and 6 represent": ('Stanines divide scores into nine bands with a mean of 5. Stanines 4, 5 and 6 are the average band, 1 to 3 are below average and 7 to 9 are above average.', {
   'Below average': 'Below-average stanines are 1, 2 and 3. A 4 is the low end of the average range.',
   'Above average': 'Above-average stanines are 7, 8 and 9. A 6 is the high end of the average range.',
   'Gifted': 'Gifted identification uses several measures and criteria. Stanines 4 to 6 are average, not a gifted range.',
@@ -95,7 +95,7 @@ RAT = {
   'Highlighter tape on a page': 'Highlighter tape is an inexpensive, non-electronic support, so it is low-tech AT.',
   'A rubber pencil grip': 'A rubber pencil grip is a simple, non-electronic aid, so it is low-tech AT.',
  }),
- 'In differentiated instruction, using texts at different reading levels on the same topic differentiates': ("In Tomlinson's model, teachers differentiate content, process, product and learning environment. Offering texts at different reading levels on the same topic changes how students access the content, so it differentiates content.", {
+ 'A teacher gives students books at three reading levels, all about the water cycle. In differentiated instruction, using texts at different reading levels on the same topic differentiates': ("In Tomlinson's model, teachers differentiate content, process, product and learning environment. Offering texts at different reading levels on the same topic changes how students access the content, so it differentiates content.", {
   'Product': 'Product is what students make to show learning, such as a poster or a report. The texts are inputs, not the product.',
   'Environment': 'Learning environment is the classroom setting and climate, such as seating or quiet areas. Leveled texts do not change the setting.',
   'Grading': 'Grading is not one of the four elements of differentiation. Differentiation concerns teaching and learning, not the grading scale.',
@@ -105,7 +105,7 @@ RAT = {
   'The district superintendent': 'The district must send a representative who can commit resources, but that does not have to be the superintendent.',
   'A lawyer for the district': 'IDEA does not require a district lawyer on the IEP team, and having one can make meetings adversarial.',
  }),
- 'An end-of-unit test that counts toward the grade is': ('A summative assessment evaluates learning at the end of a unit or course and usually counts toward a grade. An end-of-unit test that counts is summative.', {
+ 'A teacher gives quick checks during a fractions unit and a graded test at the end. An end-of-unit test that counts toward the grade is': ('A summative assessment evaluates learning at the end of a unit or course and usually counts toward a grade. An end-of-unit test that counts is summative.', {
   'Formative': 'Formative assessment happens during learning to guide teaching, such as exit tickets. It usually does not count as a final grade.',
   'Screening': 'Screening is a brief check to flag students who may be at risk. It is not an end-of-unit graded test.',
   'Dynamic': 'Dynamic assessment uses a test-teach-retest approach to see how a student learns. An end-of-unit graded test does not include teaching during the test.',
@@ -115,12 +115,12 @@ RAT = {
   'Speech and articulation': 'Speech and articulation are speech-language areas. Dyscalculia is about numbers and math.',
   'Vision and eye tracking': 'Vision and eye tracking are sensory or visual issues. Dyscalculia is a learning disability in understanding numbers.',
  }),
- 'About what percentage of scores in a normal distribution fall within one standard deviation of the mean?': ('In a normal distribution, about 68 percent of scores fall within one standard deviation above or below the mean, about 95 percent within two and about 99.7 percent within three.', {
+ "A school psychologist explains a student's test results using a bell curve. About what percentage of scores in a normal distribution fall within one standard deviation of the mean?": ('In a normal distribution, about 68 percent of scores fall within one standard deviation above or below the mean, about 95 percent within two and about 99.7 percent within three.', {
   '34 percent': 'About 34 percent fall between the mean and one standard deviation on one side. Both sides together make about 68 percent.',
   '50 percent': 'Half of the scores fall below the mean, but the range within one standard deviation on both sides holds about 68 percent.',
   '95 percent': 'About 95 percent of scores fall within two standard deviations of the mean, not one.',
  }),
- 'Reinforcing a student for working quietly instead of calling out, a specific appropriate alternative, is': ('Differential reinforcement of an alternative behavior (DRA) rewards a specific, appropriate replacement behavior, here working quietly instead of calling out, while the problem behavior is not reinforced.', {
+ 'A student often calls out answers. The teacher praises him each time he raises his hand instead. Reinforcing a specific appropriate alternative behavior like this is': ('Differential reinforcement of an alternative behavior (DRA) rewards a specific, appropriate replacement behavior, here working quietly instead of calling out, while the problem behavior is not reinforced.', {
   'Extinction': 'Extinction withholds the reinforcer that kept the problem behavior going. It does not reinforce a specific replacement.',
   'DRO': 'DRO (differential reinforcement of other behavior) rewards the absence of the problem behavior for a time, not a specific alternative.',
   'DRL': 'DRL (differential reinforcement of lower rates) rewards the behavior happening less often, not a replacement behavior.',
@@ -140,7 +140,7 @@ RAT = {
   'Guarantees a separate placement': 'No diagnosis guarantees a separate placement. Placement is decided by the IEP team in the least restrictive environment.',
   'Ends eligibility': 'A medical diagnosis never ends eligibility. It is simply information the team considers.',
  }),
- "Erikson's stage for elementary-school children is": ("In Erikson's theory, children of elementary-school age (about 6 to 12) face industry versus inferiority. Success with schoolwork and skills builds competence; repeated failure can lead to feelings of inferiority.", {
+ "A special educator works with a third grader who is discouraged when he can't finish work like his peers. Erikson's stage for elementary-school children is": ("In Erikson's theory, children of elementary-school age (about 6 to 12) face industry versus inferiority. Success with schoolwork and skills builds competence; repeated failure can lead to feelings of inferiority.", {
   'Trust versus mistrust': 'Trust versus mistrust is the first stage, in infancy, when babies learn whether caregivers meet their needs.',
   'Intimacy versus isolation': 'Intimacy versus isolation belongs to young adulthood, when people form close relationships.',
   'Identity versus role confusion': 'Identity versus role confusion belongs to adolescence, when teens explore who they are.',
@@ -150,12 +150,12 @@ RAT = {
   'A vision problem': 'CP can occur alongside vision problems, but a vision problem does not cause it.',
   'A learning disability': 'A learning disability can co-occur with CP, but it is not the cause. CP results from early brain damage.',
  }),
- 'Mediation under IDEA is': ('IDEA mediation must be voluntary for both sides, led by a qualified and impartial mediator, kept confidential, and paid for by the state, not the parents. If the parties reach agreement, it is written down and is legally binding and enforceable in court.', {
+ 'A family and a district disagree about the amount of speech services in an IEP. Both are considering mediation. Mediation under IDEA is': ('IDEA mediation must be voluntary for both sides, led by a qualified and impartial mediator, kept confidential, and paid for by the state, not the parents. If the parties reach agreement, it is written down and is legally binding and enforceable in court.', {
   'Mandatory for parents': 'Mediation cannot be required of parents, and it cannot be used to delay or deny a due process hearing.',
   'Conducted by the principal': 'The mediator must be qualified, trained and impartial. A principal is an employee of the district, so cannot serve as the mediator.',
   'Only available after a hearing': 'Mediation is available whenever a dispute arises, including before or instead of a due process hearing, not only afterward.',
  }),
- 'Which ADHD presentation describes a student who is mostly distractible and forgetful but not hyperactive?': ('DSM-5 lists three ADHD presentations: predominantly inattentive, predominantly hyperactive-impulsive, and combined. A student who is mainly distractible and forgetful, without notable hyperactivity, fits the predominantly inattentive presentation.', {
+ 'A fourth grader often loses materials, forgets directions and drifts off, but stays seated and calm. Which ADHD presentation describes this student?': ('DSM-5 lists three ADHD presentations: predominantly inattentive, predominantly hyperactive-impulsive, and combined. A student who is mainly distractible and forgetful, without notable hyperactivity, fits the predominantly inattentive presentation.', {
   'Predominantly hyperactive-impulsive': 'The hyperactive-impulsive presentation is marked by fidgeting, restlessness and acting without thinking. This student is not hyperactive.',
   'Combined': 'The combined presentation includes both inattention and hyperactivity-impulsivity. Without hyperactivity, combined does not fit.',
   'Oppositional': 'Oppositional defiant disorder is a separate diagnosis about angry, defiant behavior. It is not one of the ADHD presentations.',
@@ -170,7 +170,7 @@ RAT = {
   'Learned helplessness': 'Learned helplessness is giving up after repeated failure, believing effort does not matter. It does not describe uneven development.',
   'Overgeneralization': 'Overgeneralization is applying a rule too widely, such as saying "goed." It is a language or thinking error, not a developmental pattern.',
  }),
- 'The CEC Code of Ethics commits special educators to': ("The Council for Exceptional Children's ethical principles include basing practice on evidence and data, protecting students' safety and well-being, keeping high expectations, partnering with families and taking part in professional growth.", {
+ "A new special educator is reading her professional association's ethics code. The CEC Code of Ethics commits special educators to": ("The Council for Exceptional Children's ethical principles include basing practice on evidence and data, protecting students' safety and well-being, keeping high expectations, partnering with families and taking part in professional growth.", {
   'Avoiding families': "CEC's principles call for respectful partnerships with families. Avoiding families goes against them.",
   'Avoiding professional organizations': 'CEC encourages active involvement in professional organizations and ongoing learning, not avoiding them.',
   'Using only one teaching method': 'CEC asks educators to choose evidence-based practices that fit each student, not to rely on a single method for everyone.',
@@ -200,17 +200,17 @@ RAT = {
   'A BIP': 'A behavior intervention plan addresses problem behavior. Nothing in the situation describes a behavior concern.',
   'No plan': 'The student does need supports at school, so having no plan would leave his health needs unmet and risk discrimination.',
  }),
- 'Which is the most restrictive placement on the continuum?': ('On the IDEA continuum, placements move from general education toward separate settings. Residential facilities, along with home or hospital instruction, are the most restrictive because the student is removed from the regular school entirely.', {
+ 'A team reviews the continuum of placements for a student with significant needs. Which is the most restrictive placement on the continuum?': ('On the IDEA continuum, placements move from general education toward separate settings. Residential facilities, along with home or hospital instruction, are the most restrictive because the student is removed from the regular school entirely.', {
   'Resource room': 'A resource room pulls the student out for part of the day, but he still spends most of the day in a regular school setting.',
   'General education with co-teaching': 'General education with co-teaching keeps the student in the regular class with two teachers, which is much less restrictive.',
   'General education with consultation': 'General education with consultation is the least restrictive option listed, because the student receives only indirect support.',
  }),
- 'To reduce prompt dependence, a teacher should': ('Prompt dependence develops when prompts stay in place too long. Planning from the start to fade prompts systematically, for example with most-to-least or least-to-most hierarchies or time delay, moves the student toward independence.', {
+ "A student with autism now waits for a teacher's verbal prompt before starting every task. To reduce prompt dependence, a teacher should": ('Prompt dependence develops when prompts stay in place too long. Planning from the start to fade prompts systematically, for example with most-to-least or least-to-most hierarchies or time delay, moves the student toward independence.', {
   'Never prompt': 'Prompts are a powerful teaching tool for new skills. Avoiding them entirely can lead to errors and frustration.',
   'Always use full physical prompts': 'Full physical prompts are the most intrusive. Using them all the time keeps the student relying on adult help.',
   'Prompt more over time': 'Adding more prompts over time does the opposite of fading and makes dependence worse.',
  }),
- 'Grading a student on a different, lower-level standard than classmates is a': ('Holding a student to a different, lower-level standard changes what the student is expected to learn, so it is a modification. Accommodations change how a student learns or shows learning but keep the same standard.', {
+ 'A team discusses grading for a student who is working on different, simpler goals than her classmates. Grading a student on a different, lower-level standard than classmates is a': ('Holding a student to a different, lower-level standard changes what the student is expected to learn, so it is a modification. Accommodations change how a student learns or shows learning but keep the same standard.', {
   'Accommodation': 'Accommodations, such as extra time, keep the grade-level standard the same. Lowering the standard is not an accommodation.',
   'Related service': 'Related services are supports such as speech, OT or counseling that help a student benefit from instruction. Grading standards are not a related service.',
   'Setting change': 'A setting change alters where a student works, such as a small group room. It does not change the grading standard.',
@@ -235,12 +235,12 @@ RAT = {
   'Removing math facts': 'Math facts stay important because fluent recall frees attention for harder problems. Removing them would leave a gap.',
   'Moving to new skills immediately': 'Moving on before facts are fluent can make later skills, such as multi-digit work, slow and error prone.',
  }),
- 'A child who looks for a toy after it is hidden under a blanket has developed': ('Object permanence is the understanding that objects still exist when out of sight. Piaget placed its development in the sensorimotor stage, roughly the first two years of life.', {
+ 'An infant in an early intervention program searches for a toy after it is hidden under a blanket. The child has developed': ('Object permanence is the understanding that objects still exist when out of sight. Piaget placed its development in the sensorimotor stage, roughly the first two years of life.', {
   'Conservation': 'Conservation is knowing that an amount stays the same when its shape changes, which develops in the concrete operational stage.',
   'Abstract reasoning': 'Abstract reasoning about hypothetical ideas develops in the formal operational stage, in adolescence.',
   'Theory of mind': 'Theory of mind is understanding that other people have their own thoughts and beliefs, usually around age 4. Searching for a hidden toy is about objects.',
  }),
- 'An in-depth assessment to find which phonics patterns a student has not mastered is': ('A diagnostic assessment is an in-depth tool used to pinpoint specific skill gaps, such as which phonics patterns a student has not mastered, so teaching can target them.', {
+ "A third grader is reading below grade level, and the teacher wants to know exactly which phonics patterns he hasn't mastered. An in-depth assessment for this purpose is": ('A diagnostic assessment is an in-depth tool used to pinpoint specific skill gaps, such as which phonics patterns a student has not mastered, so teaching can target them.', {
   'Screening': 'Screening is quick and broad, used to flag students at risk. It does not break skills down pattern by pattern.',
   'Summative': 'Summative assessment checks learning at the end of a unit or year. It does not usually pinpoint specific phonics gaps.',
   'Norm-referenced': 'Norm-referenced tests compare a student with peers. They rank performance rather than showing which patterns are missing.',
@@ -255,7 +255,7 @@ RAT = {
   'It is required by IDEA': 'IDEA does not require labeling families. It requires meaningful parent participation in decisions.',
   'It speeds up the meeting': "Even if it shortened a meeting, ignoring families' views would be a serious problem, not a benefit.",
  }),
- "Before ending a student's eligibility because she no longer needs services, the district must generally": ('Under IDEA, a district must reevaluate a student before deciding she is no longer eligible. The exceptions are graduation with a regular diploma or aging out of eligibility, which need a summary of performance instead.', {
+ "A student with an IEP has made strong progress, and her parents want to end special education. Before ending a student's eligibility because she no longer needs services, the district must generally": ('Under IDEA, a district must reevaluate a student before deciding she is no longer eligible. The exceptions are graduation with a regular diploma or aging out of eligibility, which need a summary of performance instead.', {
   'Simply stop services': "Stopping services without a reevaluation would violate IDEA's procedures for ending eligibility.",
   'Wait until graduation': 'Eligibility can end before graduation if a reevaluation shows the student no longer needs special education.',
   'Get a court order': 'No court order is needed. The team ends eligibility through a reevaluation with proper notice.',
@@ -275,17 +275,17 @@ RAT = {
   'Percentiles are too small to add together': 'Percentiles can be large numbers. The problem is that their units are unequal, not their size.',
   "Percentiles are confidential and can't be shared": 'Scores can be shared with the right people. Confidentiality is not why averaging them is wrong.',
  }),
- 'Which activity builds phonemic awareness?': ('Phonemic awareness is the ability to hear and work with individual sounds in spoken words. It is oral, with no letters involved, so saying the separate sounds /m/ /a/ /t/ out loud builds it.', {
+ 'A kindergarten teacher plans a short daily routine to build early reading skills. Which activity builds phonemic awareness?': ('Phonemic awareness is the ability to hear and work with individual sounds in spoken words. It is oral, with no letters involved, so saying the separate sounds /m/ /a/ /t/ out loud builds it.', {
   'Matching letters to sounds on cards': 'Matching letters to sounds connects print to speech, which is phonics, not phonemic awareness.',
   'Reading a decodable book': 'Reading a decodable book practices phonics and fluency with printed words.',
   'Copying spelling words': 'Copying spelling words practices spelling and handwriting with print, not the oral sound skills of phonemic awareness.',
  }),
- 'Backward design begins with': ("In Wiggins and McTighe's backward design, teachers first identify the desired results (goals and understandings), then decide what evidence will show learning, and only then plan the learning activities.", {
+ 'A special educator is designing a new unit on money skills for her students. Backward design begins with': ("In Wiggins and McTighe's backward design, teachers first identify the desired results (goals and understandings), then decide what evidence will show learning, and only then plan the learning activities.", {
   'Activities': 'Activities come last in backward design, after goals and assessment evidence are set.',
   'Seating charts': 'Seating charts are classroom management details, not a stage of backward design.',
   'Textbook chapters': 'Starting with textbook chapters lets materials drive planning, which backward design is meant to avoid.',
  }),
- 'In co-teaching, the model in which one teacher works with a small group for reteaching while the other teaches the rest is': ('In alternative teaching, one teacher takes a small group for a specific purpose, such as reteaching or enrichment, while the other teacher works with the larger group.', {
+ "Two co-teachers notice that a few students missed key ideas from yesterday's lesson. In co-teaching, the model in which one teacher works with a small group for reteaching while the other teaches the rest is": ('In alternative teaching, one teacher takes a small group for a specific purpose, such as reteaching or enrichment, while the other teacher works with the larger group.', {
   'Station teaching': 'Station teaching divides content into stations that groups rotate through, with each teacher leading one.',
   'Parallel teaching': 'Parallel teaching splits the class into two similar groups, and each teacher teaches the same lesson to one half.',
   'Team teaching': 'Team teaching has both teachers delivering one lesson to the whole class together.',
@@ -300,7 +300,7 @@ RAT = {
   'Retention in her grade': 'Retention does not address the reason for her difficulty, and research shows it usually does not help.',
   'An IQ test in English only': 'An IQ test given only in English would mostly measure her English, not her ability, which makes it biased.',
  }),
- 'Larry P. v. Riles addressed': ("Larry P. v. Riles (1979) found that California's use of certain IQ tests to place Black students in classes for students with intellectual disabilities was racially discriminatory, leading to limits on such testing.", {
+ 'A teacher studying special education law reads about a California case on testing and placement. Larry P. v. Riles addressed': ("Larry P. v. Riles (1979) found that California's use of certain IQ tests to place Black students in classes for students with intellectual disabilities was racially discriminatory, leading to limits on such testing.", {
   'Private schools': 'The case was about IQ testing bias in public school placement, not private schools.',
   'Speech therapy': 'The case did not address speech therapy. It addressed biased IQ tests for special education placement.',
   'Gifted education': 'The case concerned placement in classes for intellectual disability, not gifted education.',
@@ -315,27 +315,27 @@ RAT = {
   'Suspend the student': 'Suspension is a disciplinary action, not a step in the assessment process.',
   'Choose a reinforcer': "Choosing reinforcers comes later, when the plan is designed to match the behavior's function.",
  }),
- 'Which is a related service under IDEA?': ('IDEA lists occupational therapy as a related service, along with speech-language services, physical therapy, counseling, transportation and others that help a child benefit from special education.', {
+ 'An IEP team discusses services a student needs to benefit from special education. Which is a related service under IDEA?': ('IDEA lists occupational therapy as a related service, along with speech-language services, physical therapy, counseling, transportation and others that help a child benefit from special education.', {
   'Private tutoring': "Private tutoring is not one of IDEA's related services. Academic help is provided as part of special education itself.",
   'Summer camp': 'Summer camp is not a related service. Extended school year services are a separate, IEP-based decision.',
   'A personal car': 'Transportation can be a related service, but IDEA does not provide a personal car.',
  }),
- 'Which of these is NOT one of the 13 IDEA disability categories?': ("ADHD is not one of IDEA's 13 categories. A student with ADHD who needs special education is usually served under other health impairment, or sometimes another category such as SLD.", {
+ "A parent asks whether her son's diagnosis is one of the IDEA categories. Which of these is NOT one of the 13 IDEA disability categories?": ("ADHD is not one of IDEA's 13 categories. A student with ADHD who needs special education is usually served under other health impairment, or sometimes another category such as SLD.", {
   'Other health impairment': "Other health impairment is one of IDEA's 13 categories and is where ADHD is often served.",
   'Traumatic brain injury': "Traumatic brain injury is one of IDEA's 13 categories.",
   'Deaf-blindness': "Deaf-blindness is one of IDEA's 13 categories.",
  }),
- 'Parents may be reimbursed for a private school placement when': ('Under Burlington (1985), Carter (1993) and Forest Grove (2009), parents can be reimbursed for a private placement when the district failed to offer FAPE and the private placement is appropriate. Courts can also weigh equitable factors such as notice.', {
+ 'Parents move their son to a private school after a dispute and ask the district to pay. Parents may be reimbursed for a private school placement when': ('Under Burlington (1985), Carter (1993) and Forest Grove (2009), parents can be reimbursed for a private placement when the district failed to offer FAPE and the private placement is appropriate. Courts can also weigh equitable factors such as notice.', {
   'They prefer private school': 'Preference alone is not enough. Parents must show the district failed to offer FAPE.',
   'The private school is cheaper': 'Cost is not the legal test. Reimbursement depends on whether FAPE was denied and the private placement is appropriate.',
   'The student is gifted': 'Giftedness is not an IDEA category, and it does not by itself support reimbursement.',
  }),
- 'The optional IDEA category of developmental delay may be used for children ages': ('IDEA lets states use developmental delay for children ages 3 through 9, or a subset of that range, who show delays in physical, cognitive, communication, social-emotional or adaptive development.', {
+ 'A district wants to serve a young child with delays in several areas without naming a specific disability. The optional IDEA category of developmental delay may be used for children ages': ('IDEA lets states use developmental delay for children ages 3 through 9, or a subset of that range, who show delays in physical, cognitive, communication, social-emotional or adaptive development.', {
   'Birth to 2': 'Infants and toddlers from birth to age 2 are served under Part C, which has its own eligibility rules.',
   '5 through 12': "IDEA's age range for developmental delay is 3 through 9, not 5 through 12.",
   'Any age': 'The category has a set age range; it cannot be used at any age.',
  }),
- 'A teacher checks whether a student can identify all 26 letter sounds. This is': ('A criterion-referenced assessment compares performance with a defined set of skills, such as all 26 letter sounds. It shows which skills are mastered, not how the student ranks among peers.', {
+ 'A kindergarten teacher checks whether each student can identify all 26 letter sounds. A test like this is': ('A criterion-referenced assessment compares performance with a defined set of skills, such as all 26 letter sounds. It shows which skills are mastered, not how the student ranks among peers.', {
   'Norm-referenced': 'A norm-referenced test compares a student with a national sample. This check looks only at which sounds she knows.',
   'An IQ test': 'An IQ test measures general cognitive ability. Checking letter sounds is a skill check.',
   'Dynamic assessment': 'Dynamic assessment includes teaching during the test to see how a student learns. No teaching happens in this check.',
@@ -345,7 +345,7 @@ RAT = {
   'Caused by a head injury': 'Fragile X is inherited, not caused by a head injury. An injury could cause a traumatic brain injury instead.',
   'A form of ADHD': 'Attention problems are common in Fragile X, but it is a genetic syndrome, not a form of ADHD.',
  }),
- 'Reminding students right before lining up to walk quietly is': ('Precorrection is a proactive strategy: the teacher reminds students of the expected behavior just before a situation where errors are likely, such as lining up. It prevents problems before they happen.', {
+ 'Just before her class lines up for lunch, a teacher reminds students to walk quietly in the hall. Giving a reminder like this before the behavior is expected is': ('Precorrection is a proactive strategy: the teacher reminds students of the expected behavior just before a situation where errors are likely, such as lining up. It prevents problems before they happen.', {
   'Punishment': 'Punishment adds or removes something after a behavior to reduce it. A reminder before lining up comes first, not after.',
   'Negative reinforcement': 'Negative reinforcement removes something unpleasant after a behavior to increase it. A reminder removes nothing.',
   'Extinction': 'Extinction withholds the reinforcer that maintained a behavior. A reminder before lining up is not extinction.',
@@ -355,12 +355,12 @@ RAT = {
   'An early sign of giftedness': 'Nothing here suggests giftedness. Late talking with few words is a reason to screen for a delay, not a sign of advanced ability.',
   'A delay in motor skills': 'Combining words and vocabulary size are language milestones. Nothing in the description is about movement or motor skills.',
  }),
- 'Which explicit instruction sequence is correct?': ('Explicit instruction follows a gradual release: the teacher models the skill (I do), then guides students as they practice with support (we do), then students practice on their own (you do). Modeling first prevents students from practicing errors.', {
+ 'A special educator is planning an explicit lesson on a new math procedure. Which explicit instruction sequence is correct?': ('Explicit instruction follows a gradual release: the teacher models the skill (I do), then guides students as they practice with support (we do), then students practice on their own (you do). Modeling first prevents students from practicing errors.', {
   'Independent practice, model, guided practice': 'Starting with independent practice asks students to use a skill they have not yet seen modeled, which invites errors.',
   'Guided practice, independent practice, model': 'Modeling must come first. Guided practice before any demonstration leaves students without a clear example to follow.',
   'Independent practice only': 'Independent practice alone skips modeling and guided practice, which are the heart of explicit instruction.',
  }),
- 'In which co-teaching model do students rotate among groups taught by each teacher?': ('In station teaching, the lesson is split into parts at different stations. Small groups rotate through them, and each teacher leads a station, so every student works with both teachers.', {
+ 'Two co-teachers set up three groups, and students move between them during the period. In which co-teaching model do students rotate among groups taught by each teacher?': ('In station teaching, the lesson is split into parts at different stations. Small groups rotate through them, and each teacher leads a station, so every student works with both teachers.', {
   'Parallel teaching': 'In parallel teaching, the class is split into two groups, and each group stays with one teacher for the same lesson. There is no rotation.',
   'Team teaching': 'In team teaching, both teachers deliver one lesson to the whole class together. Students do not rotate.',
   'One teach, one observe': 'In one teach, one observe, one teacher leads the whole class while the other collects data. There are no rotating groups.',
@@ -375,7 +375,7 @@ RAT = {
   'Information provided by the parents': 'Information from parents is a required part of the evaluation, not a forbidden basis.',
   'Observations in the classroom': 'Classroom observations are a valuable, and for SLD a required, source of evaluation data.',
  }),
- 'A district has 60 days to complete an initial evaluation counting from': ("IDEA requires the initial evaluation to be completed within 60 days of receiving parental consent for it, or within the state's own timeline if the state sets one.", {
+ "A parent signs consent for her son's initial special education evaluation on March 1. Under IDEA, a district has 60 days to complete an initial evaluation counting from": ("IDEA requires the initial evaluation to be completed within 60 days of receiving parental consent for it, or within the state's own timeline if the state sets one.", {
   'The referral date': 'The clock starts when the district receives consent, not on the referral date.',
   'The IEP meeting': 'The IEP meeting comes after the evaluation, so it cannot start the evaluation clock.',
   'The first day of school': 'The timeline is tied to parental consent, not the start of the school year.',
@@ -390,12 +390,12 @@ RAT = {
   'Assigning grades for a marking period': 'Dynamic assessment is a diagnostic tool, not a way to give marking-period grades.',
   "Screening students' vision": 'Vision screening checks eyesight. Dynamic assessment looks at learning and responsiveness to teaching.',
  }),
- 'On a test with a mean of 100 and standard deviation of 15, a standard score of 115 is about the': ('On a scale with a mean of 100 and SD of 15, a score of 115 is one standard deviation above the mean. About 34 percent of scores lie between the mean and +1 SD, so 50 + 34 puts the score at about the 84th percentile.', {
+ 'A student earns a standard score of 115 on a test with a mean of 100 and standard deviation of 15. A standard score of 115 is about the': ('On a scale with a mean of 100 and SD of 15, a score of 115 is one standard deviation above the mean. About 34 percent of scores lie between the mean and +1 SD, so 50 + 34 puts the score at about the 84th percentile.', {
   '50th percentile': 'The 50th percentile is the mean, a score of 100. A 115 is one SD higher.',
   '98th percentile': 'About the 98th percentile is two SDs above the mean, a score of 130.',
   '16th percentile': 'About the 16th percentile is one SD below the mean, a score of 85.',
  }),
- 'A student knows how to ask peers to play but rarely does so because of anxiety. This is': ('A performance deficit means the student has the skill but does not use it, here because of anxiety. A skill deficit means the student has not learned the skill. The difference guides the intervention: motivation and support versus direct teaching.', {
+ 'A student with social anxiety knows how to ask peers to play but rarely does so at recess. This is': ('A performance deficit means the student has the skill but does not use it, here because of anxiety. A skill deficit means the student has not learned the skill. The difference guides the intervention: motivation and support versus direct teaching.', {
   'A skill deficit': 'A skill deficit means the student does not know how to do it. This student knows how to ask but rarely does.',
   'A learning disability': 'A learning disability affects academic skills such as reading or math. This is a social behavior problem tied to anxiety.',
   'A language disorder': 'A language disorder affects understanding or using language. The student is able to ask; anxiety stops her.',
@@ -405,17 +405,17 @@ RAT = {
   'Behavior plan': 'A behavior intervention plan addresses specific problem behaviors. It is not where the effect on the curriculum is described.',
   'Prior written notice': 'Prior written notice explains a decision the district proposes or refuses. It is a separate notice, not part of present levels.',
  }),
- 'Research warns that heavy reliance on one-to-one paraprofessionals can': ("Research on one-to-one paraprofessionals shows that constant adult proximity can reduce peer interaction, create dependence on the adult and sometimes separate the student from the teacher's instruction. Teams should plan for fading and independence.", {
+ 'A district assigns a full-time one-to-one aide to every student with significant needs. Research warns that heavy reliance on one-to-one paraprofessionals can': ("Research on one-to-one paraprofessionals shows that constant adult proximity can reduce peer interaction, create dependence on the adult and sometimes separate the student from the teacher's instruction. Teams should plan for fading and independence.", {
   'Always improve outcomes': 'Research does not show automatic gains; it warns of risks such as dependence and isolation when paras are relied on heavily.',
   'Eliminate the need for IEPs': 'A paraprofessional is a support written into an IEP. It does not remove the need for the IEP itself.',
   'Replace teachers': "Paraprofessionals work under a teacher's direction. They do not replace the certified teacher's role in instruction.",
  }),
- 'ESSA requires states to': ('ESSA (2015) requires states to test students in grades 3 to 8 and once in high school in reading and math, include students with disabilities in those assessments (with accommodations or alternate tests as needed), and report their results as a subgroup.', {
+ 'A principal asks whether students with disabilities must take the state tests. ESSA requires states to': ('ESSA (2015) requires states to test students in grades 3 to 8 and once in high school in reading and math, include students with disabilities in those assessments (with accommodations or alternate tests as needed), and report their results as a subgroup.', {
   'Exempt students with disabilities from testing': 'ESSA requires students with disabilities to take part in state assessments. It does not exempt them.',
   'Test only in high school': 'Testing covers grades 3 through 8 and once in high school, not only high school.',
   'End special education': 'ESSA is the main K-12 education law. It works alongside IDEA and does not end special education.',
  }),
- 'Intellectual disability requires deficits in intellectual functioning and in': ('Intellectual disability requires significant limits in intellectual functioning and in adaptive behavior (conceptual, social and practical skills), with onset during the developmental period.', {
+ 'A team is evaluating a student for intellectual disability and has her IQ scores. Intellectual disability requires deficits in intellectual functioning and in': ('Intellectual disability requires significant limits in intellectual functioning and in adaptive behavior (conceptual, social and practical skills), with onset during the developmental period.', {
   'Reading only': 'Adaptive behavior covers many daily skills, such as communication, self-care and social skills. It is not limited to reading.',
   'Vision': 'Vision is not part of the definition of intellectual disability.',
   'Motor skills only': 'Motor skills may be affected, but the second criterion is adaptive behavior across conceptual, social and practical areas.',
@@ -425,12 +425,12 @@ RAT = {
   'Predictive validity of the measure': 'Predictive validity is about how well a measure forecasts later outcomes. Agreement on call-outs says nothing about prediction.',
   'Bias in how one rater scores': 'Close agreement between observers suggests consistent scoring, which is the opposite of one rater being biased.',
  }),
- "Under IDEA, a district must respond to a parent's request to review records within no more than": ("IDEA requires districts to let parents inspect and review their child's records without unnecessary delay, before any IEP meeting or hearing, and in no case more than 45 days after the request.", {
+ "A parent writes to the school asking to see her daughter's special education records. Under IDEA, a district must respond to a parent's request to review records within no more than": ("IDEA requires districts to let parents inspect and review their child's records without unnecessary delay, before any IEP meeting or hearing, and in no case more than 45 days after the request.", {
   '10 days': "IDEA's outer limit is 45 days, not 10, though districts should respond sooner when possible.",
   '30 days': 'IDEA allows up to 45 days, not 30. (FERPA also uses 45 days.)',
   'One year': 'A year would be far too long. The limit is 45 days, and sooner before a meeting or hearing.',
  }),
- 'Which statement is true?': ('Reliability is consistency; validity is whether a test measures what it claims for its intended use. A test can give consistent scores and still measure the wrong thing, so it can be reliable without being valid.', {
+ "A school uses a test that gives consistent scores but doesn't measure the skill it claims to. Which statement is true?": ('Reliability is consistency; validity is whether a test measures what it claims for its intended use. A test can give consistent scores and still measure the wrong thing, so it can be reliable without being valid.', {
   'A test can be valid without being reliable': 'A test cannot be valid if its scores are inconsistent. Reliability is necessary, though not enough, for validity.',
   'Reliability and validity are the same': 'Reliability and validity are different qualities: one is consistency, the other is accuracy for a purpose.',
   'Validity does not depend on use': 'Validity is judged for a specific use. A test valid for one purpose may not be valid for another.',
@@ -445,7 +445,7 @@ RAT = {
   'Send home the score sheet without discussion': 'Score sheets without discussion leave families to interpret numbers alone, which can confuse or alarm them.',
   "Avoid discussing the child's needs": "Families need to hear about their child's needs to take part in planning. Avoiding them undermines the partnership.",
  }),
- 'Which co-teaching model is best for collecting focused data on student behavior during a lesson?': ("In one teach, one observe, one teacher leads the lesson while the other watches and records data, such as a student's behavior. It is the model designed for focused data collection.", {
+ 'A team wants detailed data on how often a student is off task during whole-group lessons. Which co-teaching model is best for collecting focused data on student behavior during a lesson?': ("In one teach, one observe, one teacher leads the lesson while the other watches and records data, such as a student's behavior. It is the model designed for focused data collection.", {
   'Team teaching': 'In team teaching, both teachers lead instruction together, leaving neither free to observe closely.',
   'Station teaching': 'In station teaching, both teachers lead a station, so neither is free to collect focused data.',
   'Parallel teaching': 'In parallel teaching, each teacher teaches half the class, so neither can observe closely.',
@@ -465,7 +465,7 @@ RAT = {
   'Behavior (read them aloud)': 'The behavior is stated: "read them aloud."',
   'Timeline (by June)': 'The timeline is stated: "by June."',
  }),
- 'FERPA gives parents the right to': ("FERPA gives parents the right to inspect and review their child's education records, ask for corrections, and limit disclosure of those records without consent. Rights pass to the student at age 18 or college entry.", {
+ "A parent asks what rights she has to her child's school records. FERPA gives parents the right to": ("FERPA gives parents the right to inspect and review their child's education records, ask for corrections, and limit disclosure of those records without consent. Rights pass to the student at age 18 or college entry.", {
   "Choose their child's teacher": "FERPA concerns education records. It does not let parents choose their child's teacher.",
   'Set the school budget': 'School budgets are set by boards and districts. FERPA has nothing to do with budgets.',
   'Select tests': 'FERPA does not let parents choose tests. Its rights concern access to and privacy of records.',
@@ -475,17 +475,17 @@ RAT = {
   'A broken or invalid measure': 'Nothing suggests the measure is broken. Consistent weekly data show a real, slow growth pattern.',
   'A sign of giftedness in math': 'Slow growth relative to peers is the opposite of the pattern that would suggest giftedness.',
  }),
- 'Reinforcing a student for each 10-minute interval with no hitting is': ('Differential reinforcement of other behavior (DRO) gives reinforcement when the problem behavior does not occur during a set interval, here 10 minutes with no hitting.', {
+ 'A student hits peers often. The teacher reinforces him at the end of each 10-minute interval with no hitting. This is': ('Differential reinforcement of other behavior (DRO) gives reinforcement when the problem behavior does not occur during a set interval, here 10 minutes with no hitting.', {
   'DRI': 'DRI reinforces a behavior that cannot happen at the same time as the problem behavior, such as keeping hands in pockets. It names a specific incompatible behavior.',
   'DRA': 'DRA reinforces a specific appropriate replacement behavior. Here the reinforcement depends only on hitting not occurring.',
   'DRL': 'DRL reinforces lower rates of a behavior that is acceptable in small amounts. Hitting is not acceptable at any rate.',
  }),
- 'Graduating with a regular high school diploma': ("Graduation with a regular high school diploma ends a student's eligibility under IDEA. A certificate of completion or other non-regular credential does not end eligibility, which can continue until the state's age limit.", {
+ 'A 19-year-old with an IEP is about to graduate. His parents ask what happens to his services. Graduating with a regular high school diploma': ("Graduation with a regular high school diploma ends a student's eligibility under IDEA. A certificate of completion or other non-regular credential does not end eligibility, which can continue until the state's age limit.", {
   'Has no effect on IDEA eligibility': 'A regular diploma does affect eligibility: it ends IDEA services.',
   'Extends services to age 26': 'IDEA does not extend services to age 26. Eligibility ends with a regular diploma or at the state age limit, usually 21 or 22.',
   'Requires reevaluation first': 'No reevaluation is needed for graduation with a regular diploma. The district must give a summary of performance instead.',
  }),
- 'Allowing a student to answer orally instead of in writing is a': ('A response accommodation changes how a student answers or shows learning, such as answering orally instead of writing. The content and standard stay the same.', {
+ 'A student with a writing disability is allowed to answer test questions orally. Allowing a student to answer orally instead of in writing is a': ('A response accommodation changes how a student answers or shows learning, such as answering orally instead of writing. The content and standard stay the same.', {
   'Presentation accommodation': 'Presentation accommodations change how information is given to the student, such as read-aloud or large print.',
   'Timing accommodation': 'Timing accommodations change how long the student has, such as extended time or breaks.',
   'Modification': 'A modification changes what is measured or expected. Answering orally keeps the same content.',
@@ -500,22 +500,22 @@ RAT = {
   'Poor handwriting': 'Poor handwriting may relate to dysgraphia or motor issues. It is not one of the ED characteristics.',
   'Speaking a language other than English': 'Speaking another language is not a disability characteristic of any kind.',
  }),
- 'T-scores have a mean of': ('T-scores are standard scores with a mean of 50 and a standard deviation of 10. They are common on behavior and personality rating scales.', {
+ "A psychologist reports a student's behavior rating as a T-score of 70. T-scores have a mean of": ('T-scores are standard scores with a mean of 50 and a standard deviation of 10. They are common on behavior and personality rating scales.', {
   '10': 'Ten is the standard deviation of T-scores, not the mean.',
   '0': 'Zero is the mean of z-scores, not T-scores.',
   '100': 'One hundred is the mean of standard scores used on IQ and achievement tests.',
  }),
- 'A state complaint alleging an IDEA violation must generally be resolved within': ('Under IDEA, a state education agency must resolve a written state complaint within 60 calendar days, with extensions allowed only in exceptional circumstances or when the parties agree to mediation.', {
+ "A parent files a state complaint saying the district hasn't provided IEP services. A state complaint alleging an IDEA violation must generally be resolved within": ('Under IDEA, a state education agency must resolve a written state complaint within 60 calendar days, with extensions allowed only in exceptional circumstances or when the parties agree to mediation.', {
   '10 days': 'Ten days is too short. IDEA sets 60 days for state complaints.',
   'One year': 'One year is the limit for filing a complaint about a violation, not for resolving it. Resolution must come within 60 days.',
   'Two years': 'Two years is the usual window for filing a due process complaint, not the time to resolve a state complaint.',
  }),
- 'Reporting that a student scored at the 25th percentile compared with same-age peers is typical of': ('Norm-referenced tests compare a student with a norm group of same-age or same-grade peers. Reporting a percentile, such as the 25th, shows where the student ranks in that group.', {
+ 'A report says a student scored at the 25th percentile compared with same-age peers nationwide. Reporting scores this way is typical of': ('Norm-referenced tests compare a student with a norm group of same-age or same-grade peers. Reporting a percentile, such as the 25th, shows where the student ranks in that group.', {
   'Criterion-referenced tests': 'Criterion-referenced tests compare performance with a set standard or skill list, not with peers.',
   'Checklists': 'Checklists track whether specific skills or behaviors are present. They do not produce percentile ranks.',
   'Portfolios': 'Portfolios show collections of student work over time, not ranks against peers.',
  }),
- 'Oral reading fluency is measured as': ('Oral reading fluency, a curriculum-based measure, is scored as words read correctly per minute (WCPM) on a short, grade-level passage, usually in a one-minute timing.', {
+ 'A teacher has a second grader read a passage aloud for one minute as a weekly check. Oral reading fluency is measured as': ('Oral reading fluency, a curriculum-based measure, is scored as words read correctly per minute (WCPM) on a short, grade-level passage, usually in a one-minute timing.', {
   'Pages read per day': 'Pages per day reflects reading volume, not fluency. ORF uses a timed one-minute sample.',
   'Books read per month': 'Books per month measures reading habits, not fluency.',
   'Percent of words spelled correctly': 'Spelling accuracy is a writing measure. Oral reading fluency is about reading aloud accurately and quickly.',
@@ -525,7 +525,7 @@ RAT = {
   'Phonics drills with partners': 'Phonics drills build decoding. Reciprocal teaching builds comprehension through discussion strategies.',
   'Timed tests on passages': 'Timed passage tests measure fluency or comprehension. Reciprocal teaching is a cooperative learning routine, not a test.',
  }),
- "Connecting a lesson to students' interests and offering choices applies UDL's principle of": ('UDL\'s engagement principle addresses the "why" of learning: interest, motivation and persistence. Connecting lessons to students\' interests and offering choices builds engagement.', {
+ "A teacher lets students choose topics tied to their interests for a writing project. Connecting a lesson to students' interests and offering choices applies UDL's principle of": ('UDL\'s engagement principle addresses the "why" of learning: interest, motivation and persistence. Connecting lessons to students\' interests and offering choices builds engagement.', {
   'Representation': 'Representation is about the "what" of learning: presenting content in several ways, such as text, audio or visuals.',
   'Action and expression': 'Action and expression is about the "how": giving students options to show what they know.',
   'Modification': "Modification is a special education term for changing expectations. It is not one of UDL's three principles.",
@@ -535,12 +535,12 @@ RAT = {
   'Delayed until she is fully fluent in English': 'IDEA does not require waiting for full English fluency. Students can be evaluated with appropriate language and tools.',
   'Skipped until she exits ESL services': 'Being in ESL services does not prevent a special education evaluation when a disability is suspected.',
  }),
- 'A z-score of minus 2 corresponds to a standard score (mean 100, SD 15) of': ('A z-score tells how many standard deviations a score is from the mean. A z of -2 is two SDs below 100, so 100 - (2 x 15) = 70.', {
+ "A student's test result is reported as a z-score of minus 2. A z-score of minus 2 corresponds to a standard score (mean 100, SD 15) of": ('A z-score tells how many standard deviations a score is from the mean. A z of -2 is two SDs below 100, so 100 - (2 x 15) = 70.', {
   '130': 'A score of 130 is two SDs above the mean, which is z = +2.',
   '85': 'A score of 85 is one SD below the mean, which is z = -1.',
   '100': 'A score of 100 is the mean, which is z = 0.',
  }),
- 'Endrew F. v. Douglas County (2017) held that IEPs must be': ("In Endrew F. v. Douglas County (2017), the Supreme Court held that an IEP must be reasonably calculated to enable a child to make progress appropriate in light of the child's circumstances. It rejected a standard of merely more than trivial (de minimis) progress.", {
+ "A parent argues that her son's IEP aims for too little progress. Endrew F. v. Douglas County (2017) held that IEPs must be": ("In Endrew F. v. Douglas County (2017), the Supreme Court held that an IEP must be reasonably calculated to enable a child to make progress appropriate in light of the child's circumstances. It rejected a standard of merely more than trivial (de minimis) progress.", {
   'Designed for minimal progress': 'The Court rejected an IEP aimed only at minimal progress. It required appropriately ambitious goals.',
   'Written by lawyers': 'The ruling set a standard for IEP content. It did not require lawyers to write IEPs.',
   'Identical for students in the same category': 'IEPs must be individualized. Students in the same category can have very different needs.',
@@ -550,17 +550,17 @@ RAT = {
   'A learning disability': 'A learning disability affects specific academic skills. Down syndrome is a genetic condition usually linked to intellectual disability.',
   'An emotional disturbance': 'Emotional disturbance is an IDEA category about emotional and behavioral problems. Down syndrome is a genetic condition.',
  }),
- 'Cedar Rapids v. Garret F. held that schools must provide': ('In Cedar Rapids v. Garret F. (1999), the Supreme Court held that continuous nursing services a student needs to attend school are related services the district must provide, as long as they do not require a physician. The cost of the services was not a valid defense.', {
+ 'A student who uses a ventilator needs a nurse with him all day to attend school. Cedar Rapids v. Garret F. held that schools must provide': ('In Cedar Rapids v. Garret F. (1999), the Supreme Court held that continuous nursing services a student needs to attend school are related services the district must provide, as long as they do not require a physician. The cost of the services was not a valid defense.', {
   'Only services under $10,000': 'The Court set no dollar cap. It held that cost does not excuse a school from providing required health services.',
   'Private school tuition': 'The case was about school nursing services for a student who used a ventilator, not private school tuition.',
   'Transportation only': 'The case concerned continuous nursing care during the school day, not only transportation.',
  }),
- 'Honig v. Doe concerned': ('In Honig v. Doe (1988), the Supreme Court held that schools cannot unilaterally expel or exclude students with disabilities for disability-related behavior for more than 10 days. The stay-put rule keeps the student in the current placement during disputes.', {
+ 'A teacher studying discipline law reads about a 1988 Supreme Court case involving two students. Honig v. Doe concerned': ('In Honig v. Doe (1988), the Supreme Court held that schools cannot unilaterally expel or exclude students with disabilities for disability-related behavior for more than 10 days. The stay-put rule keeps the student in the current placement during disputes.', {
   'Related services': 'Related-services cases include Irving ISD v. Tatro and Cedar Rapids v. Garret F., not Honig.',
   'Biased testing': 'Biased testing for placement was the issue in Larry P. v. Riles, not Honig.',
   'Tuition reimbursement': 'Tuition reimbursement for private placements was decided in Burlington and Carter, not Honig.',
  }),
- 'Teaching that the letters ph make the /f/ sound is': ('Phonics teaches the relationships between letters (or letter combinations) and the sounds they make. Teaching that "ph" spells /f/ is a phonics skill.', {
+ 'A first-grade teacher shows students that the letters ph make the /f/ sound in phone. Teaching this letter-sound pattern is': ('Phonics teaches the relationships between letters (or letter combinations) and the sounds they make. Teaching that "ph" spells /f/ is a phonics skill.', {
   'Phonemic awareness': 'Phonemic awareness is purely oral work with sounds, with no letters. Once letters are involved, it is phonics.',
   'Fluency': 'Fluency is reading with accuracy, speed and expression. Learning a letter-sound pattern is a decoding skill.',
   'Comprehension': 'Comprehension is understanding meaning. Learning what sound "ph" makes is about decoding words.',
@@ -570,7 +570,7 @@ RAT = {
   'Learning letter names': 'Accurate reading shows the student already knows letter names and sounds.',
   'Handwriting practice': 'Handwriting practice builds writing, not reading fluency.',
  }),
- "A teacher suspects neglect. The teacher's legal duty is to": ('Teachers are mandated reporters. When they have reasonable suspicion of abuse or neglect, they must report promptly to child protective services or law enforcement, following state law and school procedure. Proof is not required.', {
+ "A teacher notices that a student often comes to school hungry and in dirty clothes and suspects neglect. The teacher's legal duty is to": ('Teachers are mandated reporters. When they have reasonable suspicion of abuse or neglect, they must report promptly to child protective services or law enforcement, following state law and school procedure. Proof is not required.', {
   'Gather proof first': 'Reporters need only reasonable suspicion. Investigating is the job of child protective services, and waiting to gather proof can put the child at risk.',
   'Discuss with other parents': 'Sharing suspicions with other parents breaks confidentiality and could harm the child and family.',
   'Wait until the end of the year': 'Reports must be made promptly, often within 24 to 48 hours under state law. Waiting months is a violation.',
@@ -600,12 +600,12 @@ RAT = {
   'Ignore the comment': 'Ignoring the comment misses a chance to challenge a harmful belief about his ability.',
   'Give easier grades': 'Easier grades hide the problem and do not teach him that strategies lead to success.',
  }),
- "In Piaget's theory, a typical ten-year-old is in which stage?": ("Piaget's concrete operational stage runs from about age 7 to 11. Children reason logically about concrete objects and understand conservation but still struggle with abstract ideas.", {
+ "A special educator is planning hands-on math for a ten-year-old student. In Piaget's theory, a typical ten-year-old is in which stage?": ("Piaget's concrete operational stage runs from about age 7 to 11. Children reason logically about concrete objects and understand conservation but still struggle with abstract ideas.", {
   'Sensorimotor': 'The sensorimotor stage covers birth to about age 2, when infants learn through senses and movement.',
   'Preoperational': 'The preoperational stage covers about ages 2 to 7, marked by symbolic play and egocentric thinking.',
   'Formal operational': 'The formal operational stage begins around 11 or 12, when abstract and hypothetical reasoning develops.',
  }),
- 'Board of Education v. Rowley held that FAPE requires': ("Board of Education v. Rowley (1982) held that FAPE requires an IEP reasonably calculated to enable the child to receive educational benefit, along with following IDEA's procedures. Endrew F. (2017) later clarified that the benefit must be appropriately ambitious.", {
+ 'A teacher is studying the first Supreme Court case to interpret FAPE. Board of Education v. Rowley held that FAPE requires': ("Board of Education v. Rowley (1982) held that FAPE requires an IEP reasonably calculated to enable the child to receive educational benefit, along with following IDEA's procedures. Endrew F. (2017) later clarified that the benefit must be appropriately ambitious.", {
   "Maximizing each child's potential": "Rowley rejected the idea that schools must maximize each child's potential.",
   'A private school placement': 'FAPE does not require private school placement. Most students receive FAPE in public schools.',
   'A one-to-one aide': 'A one-to-one aide is provided only when the IEP team decides the student needs one. Rowley did not require it.',
@@ -620,12 +620,12 @@ RAT = {
   'Reading ability': 'Reading ability varies widely among autistic children and is not part of the diagnosis.',
   'Hearing differences': 'Hearing should be checked during evaluation, but hearing differences are not a core area of autism.',
  }),
- 'Prior written notice is required when the district': ("IDEA requires prior written notice whenever the district proposes or refuses to start or change a child's identification, evaluation, educational placement or provision of FAPE. The notice explains what and why.", {
+ 'A district decides to move a student to a more restrictive setting. Prior written notice is required when the district': ("IDEA requires prior written notice whenever the district proposes or refuses to start or change a child's identification, evaluation, educational placement or provision of FAPE. The notice explains what and why.", {
   'Changes the lunch menu': 'Lunch menus are not IDEA actions, so no prior written notice is required.',
   'Schedules a field trip': 'A routine field trip is not a change in identification, evaluation, placement or FAPE.',
   'Hires a teacher': 'Hiring staff is an employment decision, not an IDEA action about a child.',
  }),
- 'A test whose items match the skills taught in the curriculum shows strong': ("Content validity is how well a test's items represent the skills or knowledge in the domain it covers. A test that matches what was taught in the curriculum shows strong content validity.", {
+ 'A teacher checks whether a new reading test covers the skills her class was actually taught. A test whose items match the skills taught in the curriculum shows strong': ("Content validity is how well a test's items represent the skills or knowledge in the domain it covers. A test that matches what was taught in the curriculum shows strong content validity.", {
   'Predictive validity': 'Predictive validity is how well a test forecasts future performance, such as later grades.',
   'Test-retest reliability': 'Test-retest reliability is whether scores stay stable when a test is given twice. It is about consistency, not item match.',
   'Interrater reliability': 'Interrater reliability is how well different scorers agree. It says nothing about matching the curriculum.',
@@ -635,7 +635,7 @@ RAT = {
   'Notes copied from the board': 'Copying notes from the board is full note-taking with no structure. Guided notes give students an outline.',
   'A change to the content': 'Guided notes keep the same content and standard, so they are an accommodation, not a change to the content.',
  }),
- 'A hearing loss of 75 decibels is generally classified as': ('Hearing loss is classified by the softest sound a person can hear. Roughly: mild 26 to 40 dB, moderate 41 to 55, moderately severe 56 to 70, severe 71 to 90 and profound 91 or more. A 75 dB loss is severe.', {
+ 'An audiologist reports that a student has a 75-decibel hearing loss. A hearing loss of 75 decibels is generally classified as': ('Hearing loss is classified by the softest sound a person can hear. Roughly: mild 26 to 40 dB, moderate 41 to 55, moderately severe 56 to 70, severe 71 to 90 and profound 91 or more. A 75 dB loss is severe.', {
   'Mild': 'Mild hearing loss is about 26 to 40 dB. A 75 dB loss is much greater.',
   'Moderate': 'Moderate hearing loss is about 41 to 55 dB. A 75 dB loss falls in the severe range.',
   'Normal': 'Typical hearing is up to about 15 to 25 dB. A 75 dB loss is far beyond normal.',
@@ -665,7 +665,7 @@ RAT = {
   'Guess at the scoring': 'Guessing at scoring makes the results meaningless and could harm the student.',
   'Have a paraprofessional give it': 'A paraprofessional is not qualified to give cognitive tests either. The test must go to a trained professional.',
  }),
- 'Which law prohibits disability discrimination in programs receiving federal funds?': ('Section 504 of the Rehabilitation Act of 1973 is a civil rights law that bans disability discrimination in any program or activity receiving federal funds, including public schools.', {
+ 'A family says a private after-school program that gets federal funds turned their child away because of a disability. Which law prohibits disability discrimination in programs receiving federal funds?': ('Section 504 of the Rehabilitation Act of 1973 is a civil rights law that bans disability discrimination in any program or activity receiving federal funds, including public schools.', {
   'FERPA': 'FERPA protects the privacy of education records. It does not address disability discrimination.',
   'ESSA': 'ESSA is the main K-12 accountability law. It is not the law that bans disability discrimination.',
   'IDEA Part C': 'IDEA Part C funds early intervention services for infants and toddlers. It is not a civil rights law.',
@@ -675,12 +675,12 @@ RAT = {
   'Suspension as a step': 'Suspension is a disciplinary action. It is not a core part of a BIP and does not teach new skills.',
   'Restraint procedures': 'Restraint is an emergency safety step, not a planned teaching strategy, and many states restrict its use.',
  }),
- 'A twice-exceptional student is one who': ('A twice-exceptional (2e) student is gifted and also has a disability, such as a learning disability, ADHD or autism. Each can mask the other, so 2e students are often missed.', {
+ 'A student reads far above grade level but has severe difficulty with writing because of dysgraphia. A twice-exceptional student is one who': ('A twice-exceptional (2e) student is gifted and also has a disability, such as a learning disability, ADHD or autism. Each can mask the other, so 2e students are often missed.', {
   'Has two disabilities': 'Twice-exceptional means gifted plus a disability, not two disabilities.',
   'Repeated a grade twice': 'Repeating a grade is unrelated to the term twice-exceptional.',
   'Receives two related services': 'Receiving related services has nothing to do with the term; 2e describes giftedness plus a disability.',
  }),
- 'After a parent files a due process complaint, the district must hold a resolution meeting within': ('Under IDEA, after a parent files a due process complaint, the district must convene a resolution meeting within 15 days, unless both sides agree in writing to waive it or use mediation instead.', {
+ "A parent files a due process complaint about her son's placement. After a parent files a due process complaint, the district must hold a resolution meeting within": ('Under IDEA, after a parent files a due process complaint, the district must convene a resolution meeting within 15 days, unless both sides agree in writing to waive it or use mediation instead.', {
   '45 days': 'Forty-five days is the timeline for the hearing decision after the resolution period ends, not for the meeting.',
   '30 days': 'Thirty days is the full resolution period. The meeting itself must happen within the first 15 days.',
   '60 days': 'Sixty days is not the resolution meeting deadline. The meeting must be held within 15 days.',
@@ -695,7 +695,7 @@ RAT = {
   'Guess and check every time': 'Guess and check is a trial-and-error strategy, not schema-based instruction.',
   'Skip the hardest word problems': 'Skipping hard problems avoids the skill. Schema instruction gives students a way to tackle them.',
  }),
- 'Money skills, telling time and reading are part of which adaptive behavior domain?': ('The AAIDD groups adaptive behavior into conceptual, social and practical skills. Conceptual skills include language, reading and writing, money, time and number concepts.', {
+ 'A team is assessing adaptive behavior for a 12-year-old. Money skills, telling time and reading are part of which adaptive behavior domain?': ('The AAIDD groups adaptive behavior into conceptual, social and practical skills. Conceptual skills include language, reading and writing, money, time and number concepts.', {
   'Social': 'Social skills include relationships, responsibility, following rules and avoiding being victimized.',
   'Practical': 'Practical skills include daily living tasks, such as personal care, job skills, safety and using transportation.',
   'Sensory': 'Sensory is not one of the three adaptive behavior domains.',
@@ -705,7 +705,7 @@ RAT = {
   'Extinction of a behavior': 'Extinction withholds reinforcement for a behavior. Response cards are an engagement strategy.',
   'Modifications to content': 'Response cards change how students answer, not the content, so no modification is made.',
  }),
- 'Who is responsible for planning instruction for a student with an IEP?': ("Certified teachers are responsible for planning and directing instruction for students with IEPs. Paraprofessionals help carry out plans under a teacher's supervision.", {
+ 'A paraprofessional asks whether she should plan the lessons for a student with an IEP. Who is responsible for planning instruction for a student with an IEP?': ("Certified teachers are responsible for planning and directing instruction for students with IEPs. Paraprofessionals help carry out plans under a teacher's supervision.", {
   'The paraprofessional': 'Paraprofessionals support instruction under supervision. They do not have responsibility for planning it.',
   'The bus driver': 'A bus driver has no instructional role, though transportation may be part of the IEP.',
   'The student': 'Students can share goals and preferences, but teachers are responsible for planning instruction.',
@@ -715,7 +715,7 @@ RAT = {
   'Classroom tests only': 'Classroom tests are not state assessments and do not meet the requirement.',
   'The test for a lower grade': 'Testing a student at a lower grade level (out-of-level testing) is not allowed in place of the state assessment.',
  }),
- 'Using fraction tiles to show that two fourths equals one half is which stage of CRA?': ('In the concrete-representational-abstract (CRA) sequence, the concrete stage uses physical objects, such as fraction tiles. Students then move to drawings (representational) and finally to numbers and symbols (abstract).', {
+ 'A teacher uses concrete-representational-abstract teaching for fractions. Using fraction tiles to show that two fourths equals one half is which stage of CRA?': ('In the concrete-representational-abstract (CRA) sequence, the concrete stage uses physical objects, such as fraction tiles. Students then move to drawings (representational) and finally to numbers and symbols (abstract).', {
   'Representational': 'The representational stage uses pictures or drawings, such as sketching fraction bars.',
   'Abstract': 'The abstract stage uses only numbers and symbols, such as writing 2/4 = 1/2.',
   'Fluency': 'Fluency is not a CRA stage. CRA has three stages: concrete, representational and abstract.',
@@ -725,32 +725,32 @@ RAT = {
   'Driving a car': 'Driving may be part of a plan, but it is not a required goal area.',
   'Marriage and family': 'Marriage and family are not required postsecondary goal areas.',
  }),
- 'A special educator wants to stay current on evidence-based practices. A good source is': ('The What Works Clearinghouse reviews research on education practices, and professional groups such as CEC and its divisions publish reviewed guidance. These are reliable sources for evidence-based practices.', {
+ 'A special educator wants to stay current on evidence-based practices for reading. A good source is': ('The What Works Clearinghouse reviews research on education practices, and professional groups such as CEC and its divisions publish reviewed guidance. These are reliable sources for evidence-based practices.', {
   'Social media posts': 'Social media posts are not reviewed for quality and can spread popular but unsupported ideas.',
   'Advertisements': 'Advertisements are written to sell products, so they are biased sources of evidence.',
   'Unreviewed blogs only': 'Unreviewed blogs may be helpful, but relying on them alone risks using practices that lack evidence.',
  }),
- 'Parents revoke consent in writing for all special education services. The district must': ('Under IDEA, when parents revoke consent in writing for all special education services, the district must stop services after giving prior written notice. It may not use due process or mediation to override the revocation.', {
+ 'Parents revoke consent in writing for all special education services for their son. The district must': ('Under IDEA, when parents revoke consent in writing for all special education services, the district must stop services after giving prior written notice. It may not use due process or mediation to override the revocation.', {
   'Continue services anyway': 'The district must honor the written revocation; continuing services would violate IDEA.',
   'Expel the student': 'Revoking consent has nothing to do with discipline. Expelling a student for it would be unlawful.',
   'File for due process': "Districts may not file for due process to override a parent's revocation of consent for services.",
  }),
- 'Observing how a student functions in the classroom, cafeteria and community, and the demands of each, is': ("Ecological assessment looks at how a student functions across real settings, such as the classroom, cafeteria and community, and what each setting demands. It helps teams plan supports that fit the student's actual environments.", {
+ 'A team watches how a student with autism functions in the classroom, cafeteria and community and notes the demands of each setting. This is': ("Ecological assessment looks at how a student functions across real settings, such as the classroom, cafeteria and community, and what each setting demands. It helps teams plan supports that fit the student's actual environments.", {
   'Norm-referenced testing': 'Norm-referenced tests compare the student with peers. Ecological assessment looks at settings and their demands.',
   'Screening': 'Screening is brief and broad. Ecological assessment is a detailed look at real environments.',
   'Summative assessment': 'Summative assessment measures learning at the end of a unit. Ecological assessment looks at how a student functions across settings.',
  }),
- 'Effective co-teaching requires': ('Successful co-teaching depends on shared planning time and parity, where both teachers share instruction, responsibility and authority as equal partners in the classroom.', {
+ 'A school pairs a general and a special educator in a co-taught class for the first time. Effective co-teaching requires': ('Successful co-teaching depends on shared planning time and parity, where both teachers share instruction, responsibility and authority as equal partners in the classroom.', {
   'One teacher always leading': 'When one teacher always leads, the other becomes an assistant, which loses the value of two experts.',
   'Separate grading': 'Co-teachers share responsibility for all students, including grading, rather than splitting it.',
   'Different classrooms': 'Co-teaching means teaching together in the same classroom.',
  }),
- 'Words such as analyze and evidence, used across subjects, are': ("Beck's three tiers of vocabulary: Tier 1 is everyday words, Tier 2 is high-use academic words used across subjects (such as analyze and evidence), and Tier 3 is subject-specific terms. Tier 2 words are usually the best targets for teaching.", {
+ 'A teacher plans vocabulary instruction and chooses words students will meet in many subjects. Words such as analyze and evidence, used across subjects, are': ("Beck's three tiers of vocabulary: Tier 1 is everyday words, Tier 2 is high-use academic words used across subjects (such as analyze and evidence), and Tier 3 is subject-specific terms. Tier 2 words are usually the best targets for teaching.", {
   'Tier 1 words': 'Tier 1 words are everyday words most students already know, such as dog or happy.',
   'Sight words only': 'Sight words are high-frequency words read automatically. Analyze and evidence are academic vocabulary.',
   'Tier 3 words': 'Tier 3 words are specific to one subject, such as photosynthesis. Analyze and evidence are used across subjects.',
  }),
- 'An IEP must be developed within how many days of a determination of eligibility?': ('IDEA requires the IEP team to meet and develop the IEP within 30 calendar days of determining that a child is eligible. Services then begin as soon as possible after the IEP is written.', {
+ 'A team finds a student eligible for special education on October 1. An IEP must be developed within how many days of a determination of eligibility?': ('IDEA requires the IEP team to meet and develop the IEP within 30 calendar days of determining that a child is eligible. Services then begin as soon as possible after the IEP is written.', {
   '10 school days': 'The federal timeline is 30 calendar days, not 10 school days, though states may set shorter timelines.',
   '60 days': 'Sixty days is the federal timeline for completing the initial evaluation after consent, not for writing the IEP.',
   'One year': 'One year is how often the IEP must be reviewed, not the time to write the first one.',
@@ -760,7 +760,7 @@ RAT = {
   'Tell her to stop taking it': 'Telling a student to stop a prescribed medication is a medical decision teachers must never make, and it could be unsafe.',
   'Ignore it for now': 'A change in alertness after starting medication is important information. Ignoring it delays help for the student.',
  }),
- 'Holding a phone number in mind while dialing it uses': ('Working memory holds information briefly while you use it, such as keeping a phone number in mind as you dial. It is limited in capacity and is often weak in students with learning disabilities and ADHD.', {
+ 'A student forgets the first step of a direction by the time the teacher finishes the third. Holding information in mind while using it, like a phone number while dialing, uses': ('Working memory holds information briefly while you use it, such as keeping a phone number in mind as you dial. It is limited in capacity and is often weak in students with learning disabilities and ADHD.', {
   'Long-term memory': 'Long-term memory stores information for a long time. Holding a number just long enough to dial it is working memory.',
   'Procedural memory only': 'Procedural memory stores how to do skills, such as riding a bike. Holding a number in mind is a working memory task.',
   'Sensory memory only': 'Sensory memory lasts only a moment, about a second or two. Holding a number while dialing lasts longer and involves active use.',
@@ -780,17 +780,17 @@ RAT = {
   'No services at all': 'A student with TBI may need many services, such as memory supports, counseling or therapy, not none.',
   'An ID diagnosis': 'TBI is its own IDEA category. Memory problems after an injury do not imply an intellectual disability.',
  }),
- 'The largest IDEA disability category by number of students served is': ('Specific learning disability is the largest IDEA category, serving roughly a third of students who receive special education, according to federal data.', {
+ 'A principal asks which disability category has the most students nationwide. The largest IDEA disability category by number of students served is': ('Specific learning disability is the largest IDEA category, serving roughly a third of students who receive special education, according to federal data.', {
   'Autism': 'Autism has grown in recent years, but it still serves fewer students than SLD.',
   'Intellectual disability': 'Intellectual disability serves far fewer students than SLD.',
   'Emotional disturbance': 'Emotional disturbance serves a much smaller share of students than SLD.',
  }),
- 'Public Law 94-142, passed in 1975, was the': ('Public Law 94-142, the Education for All Handicapped Children Act of 1975, was the first federal law guaranteeing a free appropriate public education to children with disabilities. It was renamed IDEA in 1990.', {
+ 'A teacher is studying the history of special education law. Public Law 94-142, passed in 1975, was the': ('Public Law 94-142, the Education for All Handicapped Children Act of 1975, was the first federal law guaranteeing a free appropriate public education to children with disabilities. It was renamed IDEA in 1990.', {
   'Americans with Disabilities Act': 'The Americans with Disabilities Act was passed in 1990, not 1975.',
   'Every Student Succeeds Act': 'The Every Student Succeeds Act was passed in 2015, not 1975.',
   'Rehabilitation Act': 'The Rehabilitation Act, including Section 504, was passed in 1973.',
  }),
- 'Which principle of IDEA means no child with a disability may be excluded from education?': ('Zero reject means no child with a disability may be excluded from a free appropriate public education, no matter how severe the disability.', {
+ "A district says a student's needs are too severe for it to serve him at all. Which principle of IDEA means no child with a disability may be excluded from education?": ('Zero reject means no child with a disability may be excluded from a free appropriate public education, no matter how severe the disability.', {
   'Least restrictive environment': 'Least restrictive environment is about where a child is educated, ideally alongside peers without disabilities.',
   'Procedural due process': "Procedural due process is the set of safeguards that protect families' rights in disputes.",
   'Parent participation': 'Parent participation is the principle that parents take part in decisions about their child.',
@@ -870,7 +870,7 @@ RAT = {
   'Whether the test is valid': 'Validity is whether a measure captures what it claims. Interobserver agreement is a type of reliability.',
   'Whether parents agree with results': "Parents' views of results are not measured by comparing observers' tallies.",
  }),
- 'Test-retest reliability measures': ('Test-retest reliability checks whether a test gives similar scores when the same students take it twice over a short time. High test-retest reliability means scores are stable.', {
+ 'A psychologist gives the same test to a student twice, two weeks apart, and compares the scores. Test-retest reliability measures': ('Test-retest reliability checks whether a test gives similar scores when the same students take it twice over a short time. High test-retest reliability means scores are stable.', {
   'Consistency of items within a test': 'Consistency of items within one test is internal consistency, such as split-half reliability.',
   'Agreement between raters': 'Agreement between raters or scorers is interrater reliability.',
   'Whether the test measures what it claims': 'Whether a test measures what it claims is validity, not reliability.',
@@ -890,7 +890,7 @@ RAT = {
   'Manipulatives and nothing else': 'CRA uses manipulatives only as the first stage. Students then move to drawings and symbols.',
   'Worksheets and nothing else': 'Worksheets alone skip the concrete and representational stages that CRA is built on.',
  }),
- 'A low-tech assistive technology example is': ('Assistive technology ranges from no-tech to high-tech. Low-tech tools are simple and usually non-electronic, such as pencil grips, slant boards and highlighter tape.', {
+ 'A team considers simple tools for a student who struggles to grip a pencil. A low-tech assistive technology example is': ('Assistive technology ranges from no-tech to high-tech. Low-tech tools are simple and usually non-electronic, such as pencil grips, slant boards and highlighter tape.', {
   'Screen reader software': 'Screen readers are software that read text aloud, so they are high-tech.',
   'A speech-generating device': 'Speech-generating devices are electronic AAC tools, so they are high-tech.',
   'Eye-gaze software': 'Eye-gaze software uses cameras and computers to track eye movement, so it is high-tech.',
@@ -905,7 +905,7 @@ RAT = {
   '15 points above the mean score': 'z-scores are in standard deviation units, not points. +1.5 means 1.5 SDs, not 15 points.',
   'Below the mean of the norm group': 'A positive z-score is above the mean. A score below the mean would have a negative z.',
  }),
- 'A manifestation determination review must be held within': ('IDEA (34 CFR 300.530(e)) requires a manifestation determination within 10 school days of any decision to change the placement of a student with a disability because of a code of conduct violation.', {
+ 'A student with an IEP brings a weapon to school, and the district proposes a long removal. A manifestation determination review must be held within': ('IDEA (34 CFR 300.530(e)) requires a manifestation determination within 10 school days of any decision to change the placement of a student with a disability because of a code of conduct violation.', {
   '30 days': 'The limit is 10 school days, not 30 days.',
   '45 days': 'Forty-five school days is the maximum interim setting for special circumstances, not the review timeline.',
   'The next IEP meeting': 'The review cannot wait for the next IEP meeting. It must happen within 10 school days.',
@@ -940,7 +940,7 @@ RAT = {
   'Share the numbers and nothing more': 'Bare numbers without explanation can confuse or alarm families. Scores need context.',
   "Avoid discussing the child's strengths": 'Sharing strengths gives a balanced picture and builds trust. Leaving them out paints an incomplete picture.',
  }),
- 'A 5-year-old who cannot yet hop on one foot, draw a circle or use scissors may need': ('Most children can hop on one foot, draw a circle and begin using scissors by about age 4 to 5. A 5-year-old who cannot do any of these may have a motor delay and should be screened.', {
+ 'A preschool teacher notices that a 5-year-old cannot hop on one foot, draw a circle or use scissors. This child may need': ('Most children can hop on one foot, draw a circle and begin using scissors by about age 4 to 5. A 5-year-old who cannot do any of these may have a motor delay and should be screened.', {
   'Retention in kindergarten': 'Retention does not address a possible delay. Screening comes first to find out what support is needed.',
   'No attention': 'These milestones are usually met by age 5, so missing all of them deserves attention.',
   'A reading intervention': 'Hopping, drawing and cutting are motor skills. A reading intervention would not address them.',
@@ -955,7 +955,7 @@ RAT = {
   'Using labels as nouns': 'Using a label as a noun, such as "the autistic" or "an LD," is exactly what people-first language avoids.',
   'Using medical terms only': 'People-first language is about putting the person first, not about using medical terms.',
  }),
- 'Self-advocacy instruction for students includes teaching them to': ('Self-advocacy instruction teaches students to understand their own disability and strengths, know their rights and ask for the accommodations they need. In college and work, adults must request accommodations themselves.', {
+ 'A high school student with a learning disability is preparing for college. Self-advocacy instruction for students includes teaching them to': ('Self-advocacy instruction teaches students to understand their own disability and strengths, know their rights and ask for the accommodations they need. In college and work, adults must request accommodations themselves.', {
   'Rely on parents': 'Relying on parents does not prepare students for adult settings where they must speak for themselves.',
   'Avoid talking about their needs': 'Self-advocacy teaches students to talk about their needs, not avoid the subject.',
   'Hide their disability': 'Students learn how and when to disclose their disability and request supports, not to hide it.',
@@ -1040,7 +1040,7 @@ RAT = {
   'The same for every student in the school': "Accommodations are individual, based on each student's needs, not the same for everyone.",
   'Decided by the student before each section': 'Students do not decide accommodations section by section. They are set in advance by the team.',
  }),
- 'Perez v. Sturgis Public Schools (2023) held that': ("In Perez v. Sturgis Public Schools (2023), a unanimous Supreme Court held that IDEA's exhaustion requirement does not bar an ADA lawsuit seeking compensatory damages, because IDEA cannot provide that remedy.", {
+ 'A family settled an IDEA claim and then sued under the ADA for money damages. Perez v. Sturgis Public Schools (2023) held that': ("In Perez v. Sturgis Public Schools (2023), a unanimous Supreme Court held that IDEA's exhaustion requirement does not bar an ADA lawsuit seeking compensatory damages, because IDEA cannot provide that remedy.", {
   'All claims must exhaust IDEA procedures': 'Perez held that claims for remedies IDEA cannot provide, such as money damages, do not need to exhaust IDEA procedures.',
   'Settlements bar later suits': 'The case did not hold that settlements bar later suits. It addressed exhaustion for damages claims.',
   'ADA does not apply to schools': 'The ADA does apply to public schools. Perez allowed an ADA damages claim to proceed.',
@@ -1050,7 +1050,7 @@ RAT = {
   'No measurement error at all': 'All tests have some measurement error. Low reliability means more of it.',
   'Higher validity as a result': "Reliability is needed for validity. Low reliability limits a test's validity.",
  }),
- 'An assessment accommodation that changes what a test measures is called': ('A modification changes what a test measures, such as reading a reading test aloud. Scores from modified tests may not be comparable to standard scores.', {
+ 'A student with a reading disability has a reading comprehension test read aloud to her. An assessment accommodation that changes what a test measures is called': ('A modification changes what a test measures, such as reading a reading test aloud. Scores from modified tests may not be comparable to standard scores.', {
   'A universal feature': 'Universal features are tools available to all students, such as a highlighter. They do not change what is measured.',
   'A designated support': 'Designated supports are tools given to students who need them. They do not change the construct being measured.',
   'A setting accommodation': 'Setting accommodations change where the test is taken. They do not change what is measured.',
@@ -1080,7 +1080,7 @@ RAT = {
   'Grading with no errors': 'Errorless learning is a teaching method, not a grading method.',
   'Avoiding instruction': 'Errorless learning is active instruction with careful prompting, not avoiding instruction.',
  }),
- 'Reciprocal teaching uses which four strategies?': ('Reciprocal teaching, developed by Palincsar and Brown, uses four comprehension strategies: predicting, questioning, clarifying and summarizing. Students take turns leading the discussion.', {
+ 'A teacher uses a small-group routine in which students take turns leading discussion of a text. Reciprocal teaching uses which four strategies?': ('Reciprocal teaching, developed by Palincsar and Brown, uses four comprehension strategies: predicting, questioning, clarifying and summarizing. Students take turns leading the discussion.', {
   'Planning, drafting, revising and editing': 'Planning, drafting, revising and editing are the stages of the writing process.',
   'Reading, writing, speaking and listening': 'Reading, writing, speaking and listening are language domains, not reciprocal teaching strategies.',
   'Decoding, spelling, fluency and vocabulary': 'Decoding, spelling, fluency and vocabulary are literacy skills, not the four reciprocal teaching strategies.',
@@ -1110,7 +1110,7 @@ RAT = {
   'The baseline data only': 'Baseline data come before intervention. The trend line summarizes progress over the weeks of data.',
   'The class average': "A class average is not part of an individual student's trend line.",
  }),
- 'Irving Independent School District v. Tatro (1984) established that': ('In Irving ISD v. Tatro (1984), the Supreme Court held that clean intermittent catheterization is a related service the school must provide, because it can be done by a school nurse or trained layperson rather than a physician.', {
+ 'A student with spina bifida needs catheterization during the school day. Irving Independent School District v. Tatro (1984) established that': ('In Irving ISD v. Tatro (1984), the Supreme Court held that clean intermittent catheterization is a related service the school must provide, because it can be done by a school nurse or trained layperson rather than a physician.', {
   'Schools may refuse all health services': 'Tatro required the school to provide the health service. Schools cannot refuse all health services.',
   'Parents must pay for nursing': 'Tatro held that the school, not the parents, must provide the catheterization.',
   'Students with health needs must attend separate schools': 'Tatro supports access to school by providing the service. It did not require separate schools.',
@@ -1160,7 +1160,7 @@ RAT = {
   'Avoiding practice altogether': 'Fluency needs practice. Avoiding practice means facts never become automatic.',
   'Calculators and nothing else': 'Calculators can support access to harder math, but they do not build fact fluency.',
  }),
- 'Before administering a standardized test, the examiner must': ('Standardized tests must be given by a trained examiner who follows the exact procedures in the manual. Changing directions, skipping items or giving hints makes the norms invalid, unless the change is a documented, allowed accommodation.', {
+ 'A special educator is scheduled to give a standardized achievement test. Before administering a standardized test, the examiner must': ('Standardized tests must be given by a trained examiner who follows the exact procedures in the manual. Changing directions, skipping items or giving hints makes the norms invalid, unless the change is a documented, allowed accommodation.', {
   'Skip the practice items': 'Practice items are part of the standardized procedure and help the student understand the task.',
   'Change directions to fit the student': "Changing directions breaks standardization, so the student's score cannot be compared with the norms.",
   'Give hints when the student struggles': 'Giving hints breaks standardization and inflates the score, making it invalid.',
@@ -1175,12 +1175,12 @@ RAT = {
   "The psychologist's observation alone": 'The psychologist may observe, but the scale is built on reports from adults who see the student daily.',
   'School records and nothing else': 'Records alone do not describe everyday living skills. The scale uses informant interviews or ratings.',
  }),
- 'A state complaint must allege a violation that occurred': ('Under IDEA, a state complaint must allege a violation that happened not more than one year before the state receives the complaint. The state then has 60 days to issue a decision, with limited extensions.', {
+ 'A parent wants to file a state complaint about services her son missed. A state complaint must allege a violation that occurred': ('Under IDEA, a state complaint must allege a violation that happened not more than one year before the state receives the complaint. The state then has 60 days to issue a decision, with limited extensions.', {
   'Within five years': 'Five years is far too long. The limit is one year.',
   'Within 30 days': 'Thirty days is too short. The limit is one year.',
   'At any time': 'There is a time limit. The violation must have occurred within the past year.',
  }),
- 'The ADA Amendments Act of 2008 affected schools by': ('The ADA Amendments Act of 2008 broadened the definition of disability. Mitigating measures such as medication are not considered (except ordinary glasses), and more major life activities count, so more students qualify for Section 504 protections.', {
+ "A student with a food allergy didn't qualify for a 504 plan years ago but may now. The ADA Amendments Act of 2008 affected schools by": ('The ADA Amendments Act of 2008 broadened the definition of disability. Mitigating measures such as medication are not considered (except ordinary glasses), and more major life activities count, so more students qualify for Section 504 protections.', {
   'Requiring IEPs for all': 'IEPs are under IDEA. The ADA Amendments Act did not require IEPs for all students.',
   'Eliminating 504 plans': 'The act strengthened Section 504 coverage; it did not eliminate 504 plans.',
   'Narrowing eligibility': 'The act broadened eligibility, reversing court decisions that had narrowed it.',
@@ -1195,7 +1195,7 @@ RAT = {
   'The general academic subjects taught to all students': 'The general academic subjects are the core curriculum. The ECC is taught in addition to it.',
   "Eye exercises designed to improve the student's vision": 'The ECC teaches skills, not eye exercises or vision therapy.',
  }),
- 'Learning-styles matching (teaching visual learners visually, for example) is': ('Teaching to a student\'s preferred "learning style" (the meshing hypothesis) has not been shown to improve achievement. Pashler and colleagues (2008) found no adequate evidence for it. Using several ways to present content helps all learners, but not because of matched styles.', {
+ 'A parent asks that her son be taught only through hands-on activities because she believes he is a kinesthetic learner. Learning-styles matching is': ('Teaching to a student\'s preferred "learning style" (the meshing hypothesis) has not been shown to improve achievement. Pashler and colleagues (2008) found no adequate evidence for it. Using several ways to present content helps all learners, but not because of matched styles.', {
   'The strongest evidence-based practice': 'Evidence for learning-styles matching is weak. It is not an evidence-based practice.',
   'Required by IDEA': 'IDEA does not mention or require learning-styles matching.',
   'The basis of UDL': 'UDL offers multiple means of representation for all learners. It is not based on matching learning styles.',
@@ -1215,7 +1215,7 @@ RAT = {
   'Agreement between raters': 'Agreement between raters is interrater reliability.',
   'Stability of scores over time': 'Stability of scores over time is test-retest reliability.',
  }),
- 'The five components of reading named by the National Reading Panel are': ('The National Reading Panel (2000) named five essential components of reading instruction: phonemic awareness, phonics, fluency, vocabulary and comprehension.', {
+ 'A special educator is planning a comprehensive reading program for students with reading disabilities. The five components of reading named by the National Reading Panel are': ('The National Reading Panel (2000) named five essential components of reading instruction: phonemic awareness, phonics, fluency, vocabulary and comprehension.', {
   'Spelling, grammar, handwriting, reading and writing': "Spelling, grammar and handwriting are writing skills. They are not the NRP's five components of reading.",
   'Decoding, encoding, spelling, reading and math': "Encoding and math are not among the NRP's five components.",
   'Sight words, phonics, spelling, writing and speaking': "Sight words, spelling, writing and speaking are not the NRP's five components.",
@@ -1225,7 +1225,7 @@ RAT = {
   'Starting class late': 'Starting late cuts directly into learning time.',
   'Doing non-instructional tasks': 'Non-instructional tasks during class time take minutes away from teaching.',
  }),
- 'Under IDEA, a student with ADHD whose condition limits alertness and adversely affects educational performance is most often served under': ('IDEA names ADHD as an example of a condition that can qualify under other health impairment (OHI) when it limits strength, vitality or alertness and adversely affects educational performance. A student may also have a co-occurring SLD.', {
+ "A student's ADHD limits his alertness and hurts his grades, and he needs specialized instruction. Under IDEA, such a student is most often served under": ('IDEA names ADHD as an example of a condition that can qualify under other health impairment (OHI) when it limits strength, vitality or alertness and adversely affects educational performance. A student may also have a co-occurring SLD.', {
   'Developmental delay': 'Developmental delay is for young children, usually ages 3 through 9, and is not tied to ADHD.',
   'Specific learning disability': 'ADHD is not a specific learning disability, though the two often occur together.',
   'Emotional disturbance': 'ADHD is not emotional disturbance, though a student could have both.',
@@ -1235,7 +1235,7 @@ RAT = {
   'Funding gaps between states': 'Funding gaps between states are not what the term refers to.',
   'Gender differences in sports': 'Gender differences in sports are unrelated to IDEA disproportionality.',
  }),
- 'PARC v. Pennsylvania (1971) and Mills v. Board of Education (1972) established': ('PARC v. Pennsylvania (1971) and Mills v. Board of Education (1972) established that children with disabilities have a right to a free public education. Mills held that a lack of funds could not justify excluding them. These cases led to P.L. 94-142 in 1975.', {
+ 'A teacher is studying how the right to schooling for children with disabilities began. PARC v. Pennsylvania (1971) and Mills v. Board of Education (1972) established': ('PARC v. Pennsylvania (1971) and Mills v. Board of Education (1972) established that children with disabilities have a right to a free public education. Mills held that a lack of funds could not justify excluding them. These cases led to P.L. 94-142 in 1975.', {
   'The ADA': 'The ADA is a federal law passed in 1990, not a result of these court cases.',
   'Section 504': 'Section 504 is part of the Rehabilitation Act of 1973, a statute, not these cases.',
   'RTI': 'Response to intervention came decades later, mainly through IDEA 2004.',
@@ -1245,7 +1245,7 @@ RAT = {
   'Placement by disability category': "Placement must be based on the student's individual needs, not on the disability category.",
   "Placement by what's available": 'Placement cannot be based on what is available or convenient for the district.',
  }),
- 'Which hearing loss is caused by a problem in the outer or middle ear and is often medically treatable?': ('Conductive hearing loss comes from a problem in the outer or middle ear, such as fluid, wax or a damaged eardrum, and is often medically treatable. Sensorineural loss involves the inner ear or auditory nerve and is usually permanent.', {
+ "A student's hearing loss came from repeated ear infections and is being treated by a doctor. Which hearing loss is caused by a problem in the outer or middle ear and is often medically treatable?": ('Conductive hearing loss comes from a problem in the outer or middle ear, such as fluid, wax or a damaged eardrum, and is often medically treatable. Sensorineural loss involves the inner ear or auditory nerve and is usually permanent.', {
   'Central auditory': 'Central auditory problems involve how the brain processes sound, not the outer or middle ear.',
   'Sensorineural': 'Sensorineural loss involves the inner ear or auditory nerve and is usually permanent.',
   'Mixed only': 'Mixed hearing loss combines conductive and sensorineural loss, so it includes an inner ear part.',
@@ -1270,12 +1270,12 @@ RAT = {
   'Adding more students to the group': 'Larger groups mean less individual attention, which lowers intensity.',
   'Changing programs each week': 'Changing programs weekly does not intensify instruction and gives too little time to judge any program.',
  }),
- "When a conflict arises with a colleague over a student's accommodations, the best first step is to": ("Accommodations in the IEP are required, but most disagreements are solved through collaboration. Meeting privately, listening to the colleague's concerns, reviewing what the IEP requires and problem-solving together is the professional first step.", {
+ "A general education teacher refuses to give a student the extended time listed in his IEP. When a conflict arises with a colleague over a student's accommodations, the best first step is to": ("Accommodations in the IEP are required, but most disagreements are solved through collaboration. Meeting privately, listening to the colleague's concerns, reviewing what the IEP requires and problem-solving together is the professional first step.", {
   'Report the colleague to the principal immediately': 'Going straight to the principal skips collaboration. Administrators are brought in if direct problem-solving fails.',
   'Ignore it': 'Ignoring the issue leaves the IEP unimplemented, which denies the student required supports.',
   'Discuss it with parents first': "Discussing a colleague's practice with parents first is unprofessional. Resolve it with the colleague and the school first.",
  }),
- 'A Section 504 plan can provide': ('A Section 504 plan provides accommodations, modifications and related services so a student with a disability has equal access to school, without requiring specially designed instruction. Students with IEPs are also protected by Section 504.', {
+ 'A student with asthma needs extra breaks and access to her inhaler but no specialized instruction. A Section 504 plan can provide': ('A Section 504 plan provides accommodations, modifications and related services so a student with a disability has equal access to school, without requiring specially designed instruction. Students with IEPs are also protected by Section 504.', {
   'Only specially designed instruction': 'Specially designed instruction is provided through an IEP under IDEA. A 504 plan focuses on access.',
   'Only medical care': 'A 504 plan can include health services, but it also provides classroom and testing accommodations.',
   'Private school tuition': 'Section 504 does not pay private school tuition.',
@@ -1310,12 +1310,12 @@ RAT = {
   'It does not involve parents': 'Families are central to the IFSP; it includes family outcomes and priorities.',
   'It has no goals or outcomes': 'IFSPs include measurable outcomes for the child and family.',
  }),
- 'FAPE under IDEA means special education and related services that are': ("Under IDEA (34 CFR 300.17), FAPE is special education and related services provided at public expense, under public supervision, meeting state standards and following the IEP. Rowley held that FAPE does not require maximizing a child's potential.", {
+ "A parent asks what 'FAPE' means in her son's IEP meeting. FAPE under IDEA means special education and related services that are": ("Under IDEA (34 CFR 300.17), FAPE is special education and related services provided at public expense, under public supervision, meeting state standards and following the IEP. Rowley held that FAPE does not require maximizing a child's potential.", {
   'The same as for all students': "FAPE is individualized to each student's needs, not the same for all students.",
   'The best possible education': 'The Supreme Court in Rowley rejected "the best possible education" as the standard.',
   'Provided only in separate settings': 'The least restrictive environment rule favors general education. FAPE is not limited to separate settings.',
  }),
- 'According to Erikson, the central task of adolescence is': ("In Erikson's theory, adolescence centers on identity versus role confusion. Teens explore values, interests and goals to form a sense of who they are, which matters for transition planning and self-determination.", {
+ 'A 15-year-old with a learning disability is trying out different friend groups and interests. According to Erikson, the central task of adolescence is': ("In Erikson's theory, adolescence centers on identity versus role confusion. Teens explore values, interests and goals to form a sense of who they are, which matters for transition planning and self-determination.", {
   'Industry versus inferiority': 'Industry versus inferiority is the school-age stage, about ages 6 to 12.',
   'Autonomy versus shame and doubt': 'Autonomy versus shame and doubt is the toddler stage.',
   'Generativity versus stagnation': 'Generativity versus stagnation belongs to middle adulthood.',
@@ -1330,17 +1330,17 @@ RAT = {
   "Ignore the IEP's grading accommodations": 'Grading accommodations in the IEP must be followed.',
   'Be decided by the student': "Students do not decide their own grades. Grading follows the IEP and the teacher's criteria.",
  }),
- 'In parallel teaching, the two teachers': ('In parallel teaching, the class is split into two groups, and each teacher teaches the same content to one half at the same time. The smaller groups allow more discussion and participation.', {
+ 'Two co-teachers split a class in half to allow more discussion. In parallel teaching, the two teachers': ('In parallel teaching, the class is split into two groups, and each teacher teaches the same content to one half at the same time. The smaller groups allow more discussion and participation.', {
   'Teach different content to rotating groups': 'Teaching different content to rotating groups is station teaching.',
   'Team teach the whole class': 'Both teachers delivering one lesson to the whole class is team teaching.',
   'Observe each other': 'One teacher leading while the other collects data is one teach, one observe.',
  }),
- 'The Every Student Succeeds Act requires that students with disabilities': ('The Every Student Succeeds Act (2015), which replaced No Child Left Behind, requires students with disabilities to be included in state assessments and accountability systems, with their results reported as a separate subgroup.', {
+ "A principal asks whether students with disabilities count in the school's accountability results. The Every Student Succeeds Act requires that students with disabilities": ('The Every Student Succeeds Act (2015), which replaced No Child Left Behind, requires students with disabilities to be included in state assessments and accountability systems, with their results reported as a separate subgroup.', {
   'Be excluded from testing': 'Students with disabilities must be included in testing, not excluded.',
   'Take only alternate assessments': 'Most students with disabilities take the general test, with or without accommodations. Only a small group takes alternate assessments.',
   'Have separate standards': "Students with disabilities are held to the state's academic standards, with alternate standards only for those with the most significant cognitive disabilities.",
  }),
- 'Which is an accommodation rather than a modification?': ('Accommodations change how a student accesses or shows learning but keep the same expectations. Extended time on the same test is an accommodation; modifications change what is learned or expected.', {
+ 'A team is choosing supports for a student with slow processing speed. Which is an accommodation rather than a modification?': ('Accommodations change how a student accesses or shows learning but keep the same expectations. Extended time on the same test is an accommodation; modifications change what is learned or expected.', {
   'Fewer and easier test items': 'Fewer and easier items change the content and difficulty of the test, so it is a modification.',
   'Grading on different standards': 'Grading on different standards changes the expectation, so it is a modification.',
   'Replacing the grade-level text with a first-grade text': 'A first-grade text in place of the grade-level text changes the content, so it is a modification.',
@@ -1370,7 +1370,7 @@ RAT = {
   'Tests vocabulary': 'Graphic organizers are learning tools, not vocabulary tests.',
   'Lengthens assignments': 'Graphic organizers make tasks clearer, not longer.',
  }),
- 'Cedar Rapids v. Garret F. (1999) held that': ('In Cedar Rapids v. Garret F. (1999), the Supreme Court held that continuous nursing services a student needs to attend school are related services the district must provide, regardless of cost, as long as a physician is not required. Physician services stay excluded except for diagnosis and evaluation.', {
+ "A district argues that a student's full-time nursing care costs too much to provide. Cedar Rapids v. Garret F. (1999) held that": ('In Cedar Rapids v. Garret F. (1999), the Supreme Court held that continuous nursing services a student needs to attend school are related services the district must provide, regardless of cost, as long as a physician is not required. Physician services stay excluded except for diagnosis and evaluation.', {
   'Only physicians may provide services': 'The services in the case could be done by a nurse or trained aide, not only by a physician.',
   'Schools may refuse costly services': 'The Court held that cost was not a defense for refusing required health services.',
   'Nursing is a medical service excluded from IDEA': 'Nursing services that do not require a physician are school health services, a related service under IDEA.',
@@ -1405,17 +1405,17 @@ RAT = {
   'A job found before the student turns 18, with no further training planned': 'A job alone is not enough. Goals must also address education or training after high school.',
   'College admission and a scholarship to pay for the first year': 'College admission and a scholarship cover only education. Goals must address employment, and training can include more than college.',
  }),
- 'A subtest scaled score of 7 (mean 10, SD 3) is': ('Subtest scaled scores have a mean of 10 and SD of 3. A score of 7 is 10 - 3, one standard deviation below the mean, about the 16th percentile.', {
+ 'A psychologist reports that a student earned a scaled score of 7 on a subtest. A subtest scaled score of 7 (mean 10, SD 3) is': ('Subtest scaled scores have a mean of 10 and SD of 3. A score of 7 is 10 - 3, one standard deviation below the mean, about the 16th percentile.', {
   'Average': 'The average range for scaled scores is about 8 to 12. A 7 falls just below it.',
   'Two standard deviations below': 'Two standard deviations below the mean would be a scaled score of 4.',
   'Above average': 'A 7 is below the mean of 10, not above it.',
  }),
- 'In college, students with disabilities must typically': ('In college, IDEA no longer applies; Section 504 and the ADA do. Students must disclose their disability to the disability services office, provide documentation and request accommodations themselves.', {
+ 'A high school senior with an IEP asks how she will get accommodations in college. In college, students with disabilities must typically': ('In college, IDEA no longer applies; Section 504 and the ADA do. Students must disclose their disability to the disability services office, provide documentation and request accommodations themselves.', {
   'Have their parents request services': 'In college, students, not parents, request services, and privacy rights belong to the student.',
   'Rely on their high school IEP to transfer automatically': 'High school IEPs do not transfer automatically. Colleges use their own process, though an IEP can be part of the documentation.',
   'Receive modifications to course standards': 'Colleges provide access through accommodations. They do not lower or modify course standards.',
  }),
- 'A group contingency in which the whole class earns a reward when everyone meets a goal is': ('In an interdependent group contingency, the whole group earns a reward only when everyone (or the group as a whole) meets the goal. The Good Behavior Game is an evidence-based example.', {
+ 'A teacher tells her class they will all earn extra recess if every student turns in homework this week. A group contingency in which the whole class earns a reward when everyone meets a goal is': ('In an interdependent group contingency, the whole group earns a reward only when everyone (or the group as a whole) meets the goal. The Good Behavior Game is an evidence-based example.', {
   'Noncontingent': 'Noncontingent reinforcement gives rewards on a schedule regardless of behavior, so it does not depend on the goal.',
   'Independent': 'An independent group contingency rewards each student who meets the goal, separately from others.',
   'Dependent': 'A dependent group contingency rewards the whole group based on the behavior of one or a few students.',
@@ -1430,7 +1430,7 @@ RAT = {
   'Is long and difficult': 'Long, difficult homework can overwhelm students and families and reduce effort.',
   'Gets no feedback': 'Without feedback, students may practice errors and lose motivation.',
  }),
- 'Before inviting an outside agency representative to an IEP meeting for transition, the district must': ('IDEA (34 CFR 300.321(b)(3)) requires the district to get consent from the parent, or the student who has reached the age of majority, before inviting a representative of an outside agency likely to provide or pay for transition services.', {
+ "A team wants to invite a vocational rehabilitation counselor to a 16-year-old's IEP meeting. Before inviting an outside agency representative to an IEP meeting for transition, the district must": ('IDEA (34 CFR 300.321(b)(3)) requires the district to get consent from the parent, or the student who has reached the age of majority, before inviting a representative of an outside agency likely to provide or pay for transition services.', {
   'Notify the principal only': 'Notifying the principal is not enough. Parent or adult student consent is required.',
   "Ask the student's teacher": 'Teachers do not give consent. The parent or adult student must.',
   'Get a court order': 'No court order is needed. Consent from the parent or adult student is sufficient.',
@@ -1440,12 +1440,12 @@ RAT = {
   'Teaching a skill only once': 'Teaching a skill once is not enough. Skills need repeated practice to stick and generalize.',
   'Lessons only for students with autism': 'Social skills instruction helps students with many disabilities, not only autism.',
  }),
- 'Professional development is most effective when it is': ('Research on professional development shows it works best when it is sustained over time, focused on content and classroom practice, active, collaborative, and includes coaching and feedback.', {
+ 'A district plans training for special educators on a new reading program. Professional development is most effective when it is': ('Research on professional development shows it works best when it is sustained over time, focused on content and classroom practice, active, collaborative, and includes coaching and feedback.', {
   'Only online videos': 'Online videos alone usually lack the coaching and feedback that change practice.',
   'A single workshop': 'One-time workshops rarely lead to lasting changes in teaching.',
   'Unrelated to classroom practice': 'Professional development unrelated to classroom practice is unlikely to improve teaching.',
  }),
- 'Child Find requires districts to': ('Child Find (34 CFR 300.111) requires districts to identify, locate and evaluate all children with disabilities from birth to 21 who may need services, including those in private schools, homeless children, wards of the state and highly mobile children.', {
+ 'A district learns that some children in a local private school may have disabilities. Child Find requires districts to': ('Child Find (34 CFR 300.111) requires districts to identify, locate and evaluate all children with disabilities from birth to 21 who may need services, including those in private schools, homeless children, wards of the state and highly mobile children.', {
   'Screen only kindergartners': 'Child Find covers children from birth through 21, not only kindergartners.',
   'Find only children whose parents request services': 'Districts must actively search for children who may need services, not wait for parent requests.',
   'Evaluate only students failing classes': 'Students who pass classes can still have disabilities that need services. Child Find covers them too.',
@@ -1540,7 +1540,7 @@ RAT = {
   'For noncompliance with directions': 'Noncompliance with directions is not imminent danger, so it does not justify restraint or seclusion.',
   'For staff convenience': 'Staff convenience is never a valid reason for restraint or seclusion.',
  }),
- 'Co-teaching where one teacher works with a small group to preteach or reteach while the other teaches the class is': ("In Friend and Cook's co-teaching models, alternative teaching has one teacher work with a small group to preteach, reteach or enrich while the other teaches the rest of the class.", {
+ 'Before a new unit, one co-teacher preteaches key vocabulary to a small group while the other teaches the class. Co-teaching where one teacher works with a small group to preteach or reteach is': ("In Friend and Cook's co-teaching models, alternative teaching has one teacher work with a small group to preteach, reteach or enrich while the other teaches the rest of the class.", {
   'Team teaching': 'In team teaching, both teachers share instruction of the whole class.',
   'Parallel teaching': 'In parallel teaching, each teacher teaches half of the class the same content.',
   'Station teaching': 'In station teaching, groups rotate among stations led by each teacher.',
@@ -1575,7 +1575,7 @@ RAT = {
   'Sheltered workshop employment': 'Sheltered workshops are separate settings, often paying below minimum wage. This job is integrated in a regular store.',
   'An unpaid volunteer placement': 'He is paid for his work, so it is not an unpaid volunteer placement.',
  }),
- 'When supervising a paraprofessional, the special educator should': ('Teachers who supervise paraprofessionals should give clear written plans, train them on strategies and data collection, and give regular feedback. Good supervision and training improve student outcomes.', {
+ 'A special educator supervises two paraprofessionals in a resource room. When supervising a paraprofessional, the special educator should': ('Teachers who supervise paraprofessionals should give clear written plans, train them on strategies and data collection, and give regular feedback. Good supervision and training improve student outcomes.', {
   'Assign only clerical tasks': 'Paraprofessionals support instruction under supervision. Limiting them to clerical tasks wastes a key support.',
   'Let the paraprofessional plan instruction': 'Teachers are responsible for planning instruction. Paraprofessionals carry out the plans.',
   'Avoid giving feedback': 'Paraprofessionals need feedback to do their work well and consistently.',
@@ -1595,7 +1595,7 @@ RAT = {
   'It diagnoses autism at birth': 'Hearing screening checks hearing, not autism.',
   'Hearing loss cannot be treated': 'Much can be done for hearing loss, such as hearing aids, cochlear implants and early language support in sign or spoken language.',
  }),
- 'Winkelman v. Parma City School District (2007) held that': ('In Winkelman v. Parma City School District (2007), the Supreme Court held that parents have their own independent, enforceable rights under IDEA, so they may pursue IDEA claims in court on their own behalf without a lawyer.', {
+ "A parent wants to file an IDEA lawsuit on her son's behalf without hiring a lawyer. Winkelman v. Parma City School District (2007) held that": ('In Winkelman v. Parma City School District (2007), the Supreme Court held that parents have their own independent, enforceable rights under IDEA, so they may pursue IDEA claims in court on their own behalf without a lawyer.', {
   'Parents must hire attorneys': 'The Court held that parents may proceed on their own without hiring attorneys.',
   'Only students have rights': 'The Court held that parents have their own rights, not only the student.',
   'IDEA claims must go to state court': 'The case was about whether parents could represent themselves, not about which court hears IDEA claims.',
@@ -1620,7 +1620,7 @@ RAT = {
   'Response cost': 'Response cost removes a reinforcer after a behavior. Here attention is given, not taken away.',
   'Extinction': 'Extinction withholds the reinforcer for the problem behavior. Here the reinforcer is given freely on a schedule.',
  }),
- 'Parent Training and Information Centers are': ("Parent Training and Information Centers (PTIs) are federally funded under IDEA to help families of children with disabilities understand their rights and take part in their child's education. Every state has at least one.", {
+ 'A family new to special education feels overwhelmed by the process. A teacher tells them about a Parent Training and Information Center. These centers are': ("Parent Training and Information Centers (PTIs) are federally funded under IDEA to help families of children with disabilities understand their rights and take part in their child's education. Every state has at least one.", {
   'Courts': 'PTIs are not courts. They inform and train families.',
   'Private tutoring companies': 'PTIs are federally funded nonprofit centers, not private tutoring companies.',
   'District offices': 'PTIs are independent of school districts, which helps them support families.',
@@ -1635,7 +1635,7 @@ RAT = {
   'An IQ score estimate': 'IRIs measure reading levels, not IQ.',
   'A dyslexia diagnosis by itself': 'An IRI can show reading needs, but it does not diagnose dyslexia by itself.',
  }),
- 'A standard score of 130 (mean 100, SD 15) corresponds to about the': ('A standard score of 130 is two standard deviations above the mean of 100 (100 + 2 x 15). About 98 percent of scores fall below that point, so it is about the 98th percentile.', {
+ 'A student earns a standard score of 130 on a cognitive test with a mean of 100 and SD of 15. This score corresponds to about the': ('A standard score of 130 is two standard deviations above the mean of 100 (100 + 2 x 15). About 98 percent of scores fall below that point, so it is about the 98th percentile.', {
   '50th percentile': 'The 50th percentile is the mean, a score of 100.',
   '84th percentile': 'The 84th percentile is one standard deviation above the mean, a score of 115.',
   '75th percentile': 'The 75th percentile is a score of about 110, well below 130.',
@@ -1690,7 +1690,7 @@ RAT = {
   'Whole language with no phonics': 'Whole language without phonics lacks the explicit, systematic phonics at the heart of structured literacy.',
   'Independent reading and nothing else': 'Independent reading is valuable but does not provide explicit instruction in how language works.',
  }),
- 'Evidence-based practices are': ('Evidence-based practices are supported by high-quality research showing positive effects for the students they target. Sources include the What Works Clearinghouse, the National Center on Intensive Intervention and the NCAEP review for autism.', {
+ 'A team is choosing a math intervention and wants one that is evidence-based. Evidence-based practices are': ('Evidence-based practices are supported by high-quality research showing positive effects for the students they target. Sources include the What Works Clearinghouse, the National Center on Intensive Intervention and the NCAEP review for autism.', {
   'Practices that are popular': 'A practice can be popular without research support.',
   'Practices a colleague recommends': "A colleague's recommendation can be helpful, but it is not research evidence.",
   'Any new program': 'A new program has not yet shown evidence of effectiveness simply by being new.',
@@ -1755,12 +1755,12 @@ RAT = {
   'Assume the student has a new disability': 'One low score does not show a new disability. The team should first see whether the drop is real.',
   'Ignore the drop as a fluke': 'A sharp drop deserves review. Dismissing it without checking other data could miss a real problem.',
  }),
- 'A teacher who disagrees with an IEP team decision should': ('Teachers should voice disagreement professionally during the IEP meeting, where the team can consider it. Once the IEP is final, it is a binding document, and staff must carry it out as written.', {
+ "At an IEP meeting, a teacher disagrees with the team's decision about a student's placement. A teacher who disagrees with an IEP team decision should": ('Teachers should voice disagreement professionally during the IEP meeting, where the team can consider it. Once the IEP is final, it is a binding document, and staff must carry it out as written.', {
   'Refuse to implement it': 'Refusing to implement the IEP denies the student required services and violates IDEA.',
   'Tell the parents privately the team is wrong': 'Telling parents privately that the team is wrong undermines the team and the IEP process.',
   'Change the IEP alone': 'Only the IEP team, or the parent and district by written agreement, can change an IEP.',
  }),
- 'An occupational therapist in schools typically addresses': ("School occupational therapists address fine motor skills (such as handwriting), sensory processing and daily living skills that affect a student's access to education. Physical therapists address gross motor skills and mobility.", {
+ 'A student struggles with buttoning, handwriting and noisy rooms. The team considers adding an occupational therapist. An occupational therapist in schools typically addresses': ("School occupational therapists address fine motor skills (such as handwriting), sensory processing and daily living skills that affect a student's access to education. Physical therapists address gross motor skills and mobility.", {
   'Medical diagnoses': 'OTs do not diagnose medical conditions. They assess and treat functional skills.',
   'Speech articulation': 'Speech articulation is treated by a speech-language pathologist, not an OT.',
   'Gross motor sports skills only': "Gross motor skills are mainly the physical therapist's area.",
@@ -1810,7 +1810,7 @@ RAT = {
   'Avoiding disagreements with administrators at all costs': "Advocacy may require respectfully disagreeing with administrators when a student's needs are at stake.",
   'Making placement decisions alone': 'Placement decisions are made by the IEP team, not by one educator.',
  }),
- 'Changes to an IEP between annual meetings may be made': ('IDEA allows the parent and district to agree in writing to change an IEP between annual meetings without convening the full team. The team must be informed, and parents get a copy of the revised IEP on request.', {
+ 'A parent and the district agree to add a speech session to an IEP in March. Changes to an IEP between annual meetings may be made': ('IDEA allows the parent and district to agree in writing to change an IEP between annual meetings without convening the full team. The team must be informed, and parents get a copy of the revised IEP on request.', {
   'Only at the annual meeting': 'An IEP can be amended between annual meetings by written agreement or at a team meeting.',
   'By the teacher alone': 'A teacher cannot change an IEP alone. The parent and district must agree.',
   'Only through due process': 'Due process is for disputes. When the parent and district agree, a written amendment is enough.',
@@ -1840,7 +1840,7 @@ RAT = {
   'Reading words and sentences': 'Reading is an academic skill, not a motor skill.',
   'Writing and buttoning a coat': 'Writing and buttoning a coat use small muscles, so they are fine motor skills.',
  }),
- 'Maintaining professional boundaries with students means': ('Professional boundaries keep relationships with students supportive but professional, including online. Educators should follow district policies on communication and avoid personal relationships with students.', {
+ 'A student messages a special educator on her personal social media account. Maintaining professional boundaries with students means': ('Professional boundaries keep relationships with students supportive but professional, including online. Educators should follow district policies on communication and avoid personal relationships with students.', {
   'Friending students on personal accounts': 'Friending students on personal accounts crosses professional boundaries.',
   'Sharing personal problems with students': 'Sharing personal problems with students crosses professional boundaries and burdens them.',
   'Giving students personal phone numbers': 'Giving students personal phone numbers crosses boundaries; district communication channels should be used.',
@@ -1850,7 +1850,7 @@ RAT = {
   'Modifications to what is tested': 'Universal features do not change what is tested, so they are not modifications.',
   'Tools that change how tests are scored': 'Universal features do not change scoring; the test is scored the same way.',
  }),
- 'A special educator notices a colleague using restraint as punishment. The educator should': ('Using restraint as punishment violates policy, professional ethics and possibly law. Restraint is only for imminent danger of serious harm. The educator should report it through proper channels, such as an administrator, and follow mandated reporting rules if abuse is suspected.', {
+ 'A special educator sees a colleague restrain a student as punishment for talking back. The educator should': ('Using restraint as punishment violates policy, professional ethics and possibly law. Restraint is only for imminent danger of serious harm. The educator should report it through proper channels, such as an administrator, and follow mandated reporting rules if abuse is suspected.', {
   'Ignore it': "Ignoring it leaves students at risk and violates the educator's ethical duty.",
   'Confront the colleague in front of students': 'Confronting a colleague in front of students is unprofessional and does not ensure the problem is addressed.',
   'Post about it on social media': 'Posting on social media is unprofessional and may violate student privacy.',
@@ -1920,7 +1920,7 @@ RAT = {
   'Delivered to all students in the school': 'Support for all students is Tier 1.',
   'Only for students in special education': 'Tier 3 serves any student who needs intensive help, not only those in special education.',
  }),
- 'Down syndrome is most commonly caused by': ('Most cases of Down syndrome are caused by trisomy 21, an extra copy of chromosome 21. It is associated with intellectual disability and some health conditions, such as heart defects.', {
+ 'A family learns their newborn has Down syndrome and asks about its cause. Down syndrome is most commonly caused by': ('Most cases of Down syndrome are caused by trisomy 21, an extra copy of chromosome 21. It is associated with intellectual disability and some health conditions, such as heart defects.', {
   'A missing X chromosome': 'A missing X chromosome causes Turner syndrome, not Down syndrome.',
   'Prenatal alcohol exposure': 'Prenatal alcohol exposure causes fetal alcohol spectrum disorders.',
   'Lack of oxygen at birth': 'Lack of oxygen at birth can cause conditions such as cerebral palsy, not Down syndrome.',
@@ -1960,7 +1960,7 @@ RAT = {
   'To students with autism who are nonspeaking': 'SLPs serve students with many communication needs, such as articulation, language, fluency and voice, not only nonspeaking autistic students.',
   'After school, outside the regular school day': 'Speech-language services are usually provided during the school day as part of the IEP.',
  }),
- "A student's IEP lists 'extended time (time and a half).' On a 60-minute classroom test, the student should receive": ('Time and a half means 1.5 times the standard time. On a 60-minute test, 60 x 1.5 = 90 minutes. Teachers must give IEP accommodations exactly as written.', {
+ "A student's IEP lists extended time of time and a half. The teacher is giving a 60-minute classroom test. On this test, the student should receive": ('Time and a half means 1.5 times the standard time. On a 60-minute test, 60 x 1.5 = 90 minutes. Teachers must give IEP accommodations exactly as written.', {
   '120 minutes': 'One hundred twenty minutes is double time (2 x 60), not time and a half.',
   '60 minutes': 'Sixty minutes is the standard time, with no extension.',
   'Unlimited time': 'The IEP specifies time and a half, so the extension is not unlimited.',
@@ -2040,7 +2040,7 @@ RAT = {
   'A Tier 1 schoolwide rule': 'Schoolwide rules are Tier 1 supports, while CICO targets a small group of students.',
   'A school suspension policy': 'CICO is a positive support, not a suspension policy.',
  }),
- 'Working with families from diverse cultures, a teacher should': ("Family-centered, culturally responsive practice means learning each family's priorities, values and preferred ways to communicate, and using interpreters when needed. It builds trust and partnership.", {
+ 'A teacher prepares for a conference with a family who recently arrived from another country. Working with families from diverse cultures, a teacher should': ("Family-centered, culturally responsive practice means learning each family's priorities, values and preferred ways to communicate, and using interpreters when needed. It builds trust and partnership.", {
   'Assume all families share the same values': 'Families differ in values and priorities; assuming they are all the same can lead to misunderstanding.',
   'Communicate only in English': 'Families who use other languages need interpreters and translated materials to take part fully.',
   'Limit contact to report cards': 'Ongoing, two-way contact is needed; report cards alone are not enough.',
@@ -2055,7 +2055,7 @@ RAT = {
   'A childhood head injury': 'The exposure is before birth, not a head injury in childhood.',
   'Lead exposure after age 5': 'Lead exposure is a different environmental hazard; FASD comes from prenatal alcohol.',
  }),
- 'The IEP must be in effect': ('IDEA requires an IEP to be in effect for each eligible child at the beginning of each school year. Teachers and service providers must have access to it and know their responsibilities.', {
+ "A student's annual IEP review is due in July, over summer break. The IEP must be in effect": ('IDEA requires an IEP to be in effect for each eligible child at the beginning of each school year. Teachers and service providers must have access to it and know their responsibilities.', {
   'Only after parents sign a progress report': 'Progress reports do not decide when an IEP is in effect.',
   'Within 90 days of the school year': 'The IEP must be in effect when the school year begins, not within 90 days.',
   'Only for students in self-contained classes': 'Every eligible student needs an IEP in effect, whatever the placement.',
