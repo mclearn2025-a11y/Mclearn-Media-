@@ -474,7 +474,7 @@ Data informs flexible small-group instruction—matching intervention directly t
     id:"nbpts_ens",
     division:"academic",
     category:"Educator preparation",
-    title:"National Board Exceptional Needs Specialist: Component 1",
+    title:"National Board for Gifted, Part 1: Component 1 (Exceptional Needs Specialist)",
     description:"Prepare for Component 1 of National Board Certification in Exceptional Needs: the twelve standards, gifted and special education law, assessment, behavior, communication, numeracy and the three written exercises.",
     level:"Advanced",
     duration:20,
@@ -491,7 +491,7 @@ Data informs flexible small-group instruction—matching intervention directly t
     id:"nbpts_ens_portfolio",
     division:"academic",
     category:"Educator preparation",
-    title:"National Board Exceptional Needs (Gifted): Portfolio Components 2, 3 and 4",
+    title:"National Board for Gifted, Part 2: Portfolio Components 2, 3 and 4",
     description:"A step-by-step guide to the National Board Exceptional Needs portfolio for teachers of gifted students: scoring and the 110 standard, Component 2 differentiation, Component 3 videos and Component 4 assessment and reflection.",
     level:"Advanced",
     duration:20,
@@ -9827,7 +9827,7 @@ const EN_DAYS = [['MO', 'Mon', 'lun'], ['TU', 'Tue', 'mar'], ['WE', 'Wed', 'mié
 /* Goals the counselor knows: the course counselor's list (professor.js) plus the newer schools. Edit freely;
    course ids that do not exist are skipped. role = the goal suggested first for that kind of learner. */
 const EN_GOALS = [...(typeof GOALS !== 'undefined' ? GOALS : []),
-  {id:'nbpts', label:'Earn National Board Certification (Exceptional Needs)', courses:['nbpts_ens', 'nbpts_ens_portfolio', 'praxis5358'], exam:true, why:'Component 1 of the National Board Exceptional Needs Specialist certificate tests content knowledge, and the portfolio guide walks through Components 2, 3 and 4. The gifted education course builds the same background.'},
+  {id:'nbpts', label:'National Board for Gifted (Exceptional Needs Specialist certificate)', courses:['nbpts_ens', 'nbpts_ens_portfolio', 'praxis5358'], exam:true, why:'Component 1 of the National Board Exceptional Needs Specialist certificate tests content knowledge, and the portfolio guide walks through Components 2, 3 and 4. The gifted education course builds the same background.'},
   {id:'workready', label:'Get job-ready (WorkKeys, AI and leadership)', courses:['workkeys', 'ai', 'leadership'], exam:false, why:'WorkKeys is the test behind the National Career Readiness Certificate many employers ask for. AI and leadership skills round it out.'},
   {id:'manage', label:'Become a stronger manager', courses:['management', 'leadership', 'ai'], exam:false, why:'Start with management systems and people skills, then add AI tools that save time.'},
   {id:'money', label:'Take control of my money', courses:['money_basics', 'financial_literacy', 'credit_debt', 'investing_basics', 'taxes101'], exam:false, why:'Start with a budget and an emergency fund, then credit, investing and taxes. Each course has calculators and real-life practice.'},
