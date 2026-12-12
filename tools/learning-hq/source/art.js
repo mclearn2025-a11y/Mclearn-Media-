@@ -92,6 +92,9 @@ const COVERS = {
     <g transform="rotate(30 300 90)"><rect x="236" y="80" width="130" height="20" rx="3" fill="${a}"/><path d="M366 80l22 10-22 10z" fill="#ffe9c4"/><rect x="226" y="80" width="12" height="20" rx="3" fill="#ff9c8a"/></g>
     <text x="48" y="60" font-family="Georgia,serif" font-size="34" ${W} opacity=".8">∑</text><text x="330" y="176" font-family="Georgia,serif" font-size="28" ${W} opacity=".7">¾</text>
     <text x="60" y="176" font-family="Georgia,serif" font-size="26" ${W} opacity=".6">x²</text>`},
+  praxis5001:{c:['#123a6b','#3f7fd1'], a:'#ffd166', code:'Praxis 5001', art:a => `
+    ${[['ABC',70,60],['1+2',170,60],['🌎',70,130],['⚗',170,130]].map(([t, x, y], i) => `<g transform="translate(${x} ${y})"><rect x="-38" y="-26" width="76" height="52" rx="10" ${i === 1 ? `fill="${a}"` : W} opacity="${i === 1 ? 1 : .8}"/><text y="8" text-anchor="middle" font-family="Georgia,serif" font-size="22" fill="#123a6b">${t}</text></g>`).join('')}
+    <g transform="translate(300 96)"><path d="M-40 10l40-30 40 30v40h-80z" ${W} opacity=".85"/><rect x="-10" y="22" width="20" height="28" fill="${a}"/></g>`},
   praxis5205:{c:['#1f4d2e','#58a65c'], a:'#ffe08a', code:'Praxis 5205', art:a => `
     <path d="M90 150c28-10 56-10 84 0V70c-28-10-56-10-84 0z" ${W} opacity=".85"/><path d="M174 150c28-10 56-10 84 0V70c-28-10-56-10-84 0z" ${W} opacity=".6"/>
     <g transform="translate(290 82)"><circle r="36" ${WS} stroke-width="8" stroke="${a}"/><circle r="36" fill="#fff" opacity=".18"/><path d="M26 26l34 34" stroke="${a}" stroke-width="12" stroke-linecap="round"/></g>

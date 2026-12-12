@@ -15,7 +15,7 @@ const dailyGoal = () => [3, 5, 10].includes(+S.dailyGoal) ? +S.dailyGoal : 3;
 
 /* ---------- Badges: [id, name, how to earn, test] ---------- */
 const nRecall = () => Object.values(S.recall || {}).filter(r => r && r.checked).length;
-const fullExams = () => S.examHistory.filter(h => !h.half);
+const fullExams = () => S.examHistory.filter(h => !h.half && !h.sub);
 const BADGES = [
   ['first-step', 'First step', 'Complete your first lesson.', () => S.completedLessons.length >= 1],
   ['lessons-10', 'Ten down', 'Complete 10 lessons.', () => S.completedLessons.length >= 10],

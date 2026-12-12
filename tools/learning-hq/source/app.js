@@ -5,7 +5,7 @@ const APP_NAME = 'McLearn Media Learning Headquarters';
 const LESSON_MIN = 5;           // fallback minutes for a lesson with no text
 const Q_MIN = 1.5;              // estimated minutes credited per practice question
 const ID_MAP = {'praxis-5358':'praxis5358','praxis-5412':'praxis5412','praxis-5362':'praxis5362','praxis-5355':'praxis5355','act-prep':'act','sat-prep':'sat','entrepreneurship':'entrepreneurship','filmmaking':'filmmaking','music':'music','writing':'publishing','ai-productivity':'ai','leadership':'leadership'};
-const PUBLISHER = {praxis5358:'ETS',praxis5412:'ETS',praxis5362:'ETS',praxis5355:'ETS',praxis_plt:'ETS',praxis5752:'ETS',praxis5205:'ETS',nbpts_ens:'NBPTS',nbpts_ens_portfolio:'NBPTS',for890:'Pearson',act:'ACT, Inc.',sat:'College Board',workkeys:'ACT, Inc.'};
+const PUBLISHER = {praxis5358:'ETS',praxis5412:'ETS',praxis5362:'ETS',praxis5355:'ETS',praxis_plt:'ETS',praxis5752:'ETS',praxis5205:'ETS',praxis5001:'ETS',nbpts_ens:'NBPTS',nbpts_ens_portfolio:'NBPTS',for890:'Pearson',act:'ACT, Inc.',sat:'College Board',workkeys:'ACT, Inc.'};
 const EXTRA_DEFAULTS = {
   small_biz_money:{tags:['finance', 'small business', 'entrepreneurship', 'pricing', 'cash flow', 'business taxes', 'Mississippi', 'high school', 'homeschool']},
   taxes101:{tags:['finance', 'personal finance', 'taxes', 'income tax', 'W-4', 'EITC', 'Mississippi', 'high school', 'homeschool']},
@@ -22,6 +22,7 @@ const EXTRA_DEFAULTS = {
   nbpts_ens_portfolio:{tags:['teaching','educator','special education','gifted','portfolio'],refs:[['National Board: The four components of certification','https://www.nbpts.org/certification/components/'],['National Board: General Portfolio Instructions (PDF)','https://www.nbpts.org/wp-content/uploads/2023/01/General-Portfolio-Instructions-1.1.pdf'],['National Board: Scoring Guide (PDF)','https://www.nbpts.org/wp-content/uploads/2021/05/NBPTS_Scoring_Guide.pdf']]},
   nbpts_ens:{tags:['teaching','educator','special education','gifted'],refs:[['NBPTS: National Board Certification components','https://www.nbpts.org/certification/components/'],['NBPTS: Exceptional Needs Standards (PDF)','https://www.nbpts.org/wp-content/uploads/2021/09/ECYA-ENS.pdf'],['IRIS Center: free special education modules','https://iris.peabody.vanderbilt.edu/']],
     projects:[{title:'Student profile for the written exercises',prompt:'Write a one-page profile of a real or composite student you teach: strengths, needs, interests, communication, and data you have. Then list which measurement concept, which behavior and which medical scenario you could write about for each of the three Component 1 exercises.'},{title:'Two-assessment comparison',prompt:'Choose a behavior that interferes with a student\'s learning. Pick two assessments, and write one advantage and one limitation of each for this student, then the information you expect to gain.'}]},
+  praxis5001:{tags:['teaching','educator','elementary','reading','math','science','social studies'],refs:[['ETS Praxis Elementary Education: Multiple Subjects (5001)','https://praxis.ets.org/test/5001.html'],['ETS: Passing score requirements by state','https://praxis.ets.org/scores']]},
   praxis5205:{tags:['teaching','educator','reading'],refs:[['ETS Praxis Teaching Reading: Elementary (5205)','https://praxis.ets.org/test/5205.html'],['What Works Clearinghouse: Foundational reading skills practice guide','https://ies.ed.gov/ncee/wwc/PracticeGuide/21']],
     projects:[{title:'Analyze a running record',prompt:'Take a running record of a student (or use one from the course). Calculate accuracy, group the errors by pattern, and write one need and one strategy with steps.'},{title:'Vocabulary routine',prompt:'Choose three Tier 2 words from a read-aloud. Write student-friendly definitions, two examples each and one activity where students use the words.'},{title:'Writing conference plan',prompt:'Read a student writing sample. Name one strength with a quote, the most important need, and the minilesson you would teach next.'}]},
   for890:{tags:['teaching','educator'],refs:[['Pearson Evaluation Systems: Foundations of Reading (find your state\'s testing site)','https://www.evaluationsystems.pearson.com/'],['What Works Clearinghouse: Foundational reading skills practice guide','https://ies.ed.gov/ncee/wwc/PracticeGuide/21']],
@@ -80,6 +81,7 @@ const COURSE_VERSIONS = {
   praxis_plt:2,
   praxis5752:2,
   praxis5205:2,
+  praxis5001:1,
   workkeys:1,
   nbpts_ens:2,
   nbpts_ens_portfolio:1,
@@ -147,7 +149,7 @@ const DIV = {
 };
 const DIVCLS = d => d === 'academic' ? 'acad' : d === 'finance' ? 'fin' : 'orig';
 const PATHS = [
-  {id:'teacher-start', name:'Teacher Certification Starter', who:'Future teachers working toward their first license', steps:['praxis5752','praxis_plt','for890','praxis5205','praxis5355'], tags:['teaching']},
+  {id:'teacher-start', name:'Teacher Certification Starter', who:'Future teachers working toward their first license', steps:['praxis5752','praxis5001','praxis_plt','for890','praxis5205','praxis5355'], tags:['teaching']},
   {id:'educator', name:'Educator Advancement', who:'Teachers adding endorsements or moving into leadership', steps:['praxis5362','praxis5358','praxis5412','leadership'], tags:['teaching','leadership']},
   {id:'college', name:'College Bound', who:'Students preparing for entrance tests and college writing', steps:['sat','act','publishing','ai'], tags:['college']},
   {id:'creator', name:'Creator Entrepreneur', who:'Artists turning creative work into a business', steps:['entrepreneurship','music','filmmaking','ai'], tags:['business','music','film']},
@@ -788,8 +790,8 @@ const A = {
   nextQ(){ P.i++; P.picked = null; P.view = null; P.typed = ''; if (P.i >= P.list.length) { P.done = true; S.practiceHistory.unshift({course:P.key === 'mixed' ? 'mixed' : bySlug(P.key).id, date:new Date().toISOString(), score:P.score, total:P.list.length}); S.practiceHistory = S.practiceHistory.slice(0, 200); if (P.key !== 'mixed') startCourse(bySlug(P.key));
     log(`Practice: ${P.key === 'mixed' ? 'Mixed review' : bySlug(P.key).title}, ${P.score}/${P.list.length}`); }
     save(); render(); },
-  startExam(b){ const c = bySlug(b.dataset.k), half = !!b.dataset.half, E = EXAMS[c.id], n = half ? Math.round(examQ(E) / 2) : examQ(E), m = (half ? examMin(E) / 2 : examMin(E)) * (typeof extTime === 'function' ? extTime() : 1);
-    ask(`This is timed like the real test${typeof extTime === 'function' && extTime() !== 1 ? ', with your ' + extTime() + '× extra-time setting' : ''}: ${n} questions in ${fmtMin(m)}. The clock keeps running if you leave this page, and answers are shown only after you submit.`, () => { if (!startExam(c, half)) { toast('There are not enough questions for this exam yet.'); return; } const h = '#practice-' + c.slug; if (location.hash === h) render(); else location.hash = h; }, 'Start the clock'); },
+  startExam(b){ const c = bySlug(b.dataset.k), half = !!b.dataset.half, E = EXAMS[c.id], sk = b.dataset.sec !== undefined && E.sections[+b.dataset.sec] ? +b.dataset.sec : null, s1 = sk === null ? null : E.sections[sk], n = s1 ? s1.count : half ? Math.round(examQ(E) / 2) : examQ(E), m = (s1 ? s1.minutes : half ? examMin(E) / 2 : examMin(E)) * (typeof extTime === 'function' ? extTime() : 1);
+    ask(`This is timed like the real test${typeof extTime === 'function' && extTime() !== 1 ? ', with your ' + extTime() + '× extra-time setting' : ''}: ${n} questions in ${fmtMin(m)}. The clock keeps running if you leave this page, and answers are shown only after you submit.`, () => { if (!startExam(c, half, sk)) { toast('There are not enough questions for this exam yet.'); return; } const h = '#practice-' + c.slug; if (location.hash === h) render(); else location.hash = h; }, 'Start the clock'); },
   examPick(b){ if (!P || !P.exam || P.done) return; P.answers[P.i] = +b.dataset.k; save(); redraw(); },
   examReview(){ if (!P || !P.exam || P.done) return; P.review = true; save(); render(); },
   examMove(b){ P.review = false; const s = P.exam.secs[P.exam.sec]; P.i = Math.min(s.to - 1, Math.max(s.from, P.i + +b.dataset.d)); save(); render(); },

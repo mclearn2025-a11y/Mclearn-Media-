@@ -108,6 +108,12 @@ The real test has 70 selected-response questions and four short written answers 
 How to use it: start with the diagnostic. Work through the lessons in order. Each one has a classroom example, a quick check and an applied task. Practice the case histories early, because many people lose points there by writing too much or too little. Review a few minutes each day, then take the full practice exam.
 This is independent study material, not made by or connected to ETS, and finishing it is not a license or a score. Let's begin.`},
 
+  praxis5001:{en:`Welcome to Praxis 5001, Elementary Education: Multiple Subjects, from McLearn Media.
+This course is for future elementary teachers. Praxis 5001 is four subtests, each timed and scored on its own: Reading and Language Arts, Mathematics, Social Studies and Science, about four and a half hours in all.
+Eight units follow the official content outline: foundational reading skills, literature and informational text, writing and language, numbers and operations, algebra, geometry and data, social studies, and Earth, life and physical science.
+You get lessons with worked examples, a practice bank of nearly 500 questions that explains every wrong answer, and timed practice exams. You can take the whole test or any one subtest by itself.
+How to use it: take the diagnostic, study the units for the subtest you will take first, then take that subtest timed. Check your state's passing score for each subtest on the ETS website.
+This is independent study material, not made by or connected to ETS, and practice scores are not official scores. Let's begin.`},
   praxis5205:{en:`Welcome to Praxis 5205, Teaching Reading: Elementary, from McLearn Media.
 This course is for elementary teachers and teacher candidates who need the 5205 for their license, and for anyone who wants to teach reading the way the research says children learn. Many states require or accept it, so check yours.
 Seven units follow the test: phonological and phonemic awareness and early literacy, phonics, decoding and spelling, fluency, vocabulary, comprehension of literary and informational text, written expression, and using assessment data to make instructional decisions.

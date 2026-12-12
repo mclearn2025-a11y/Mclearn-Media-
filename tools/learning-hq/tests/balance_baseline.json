@@ -114,5 +114,9 @@
  "nbpts_ens_portfolio": {
   "long": 1.7,
   "scen": 37.5
+ },
+ "praxis5001": {
+  "long": 12.0,
+  "scen": 34.2
  }
 }

@@ -436,6 +436,23 @@ Data informs flexible small-group instruction—matching intervention directly t
   },
 
   {
+    id:"praxis5001",
+    division:"academic",
+    category:"Educator preparation",
+    title:"Praxis Elementary Education: Multiple Subjects (5001)",
+    description:"Prepare for all four Praxis 5001 subtests: Reading and Language Arts, Mathematics, Social Studies and Science, with timed practice for each subtest.",
+    level:"Intermediate",
+    duration:30,
+    lessons:[
+      {
+        title:"How Praxis 5001 works",
+        content:`Praxis 5001 has four separately timed subtests: Reading and Language Arts (5002), Mathematics (5003), Social Studies (5004) and Science (5005), 4 hours 35 minutes in all.`,
+        objective:"Describe the four subtests of Praxis 5001."
+      }
+    ]
+  },
+
+  {
     id:"praxis5205",
     division:"academic",
     category:"Educator preparation",

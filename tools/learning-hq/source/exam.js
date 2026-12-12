@@ -64,6 +64,27 @@ const EXAMS = {
     written:{name:'Constructed response: assessment and instructional decision making', minutes:30, slots:[['Foundational skills task', 'foundational'], ['Comprehension task', 'comprehension'], ['Writing task', 'writing']], weight:.25,
       note:'Three tasks based on student data. ETS suggests about 10 minutes for each and scores each from 0 to 3; score yourself with the practice guide, which follows the ETS general scoring guide. On the real test, the 90 selected-response questions and 3 constructed responses share one 150-minute session and you manage your own time; this practice gives 120 minutes for selected response and 30 for the written tasks.'},
     note:'Selected response is about 75% of the score and the three constructed responses about 25%. Format, category counts and shares were checked against the official ETS Study Companion on 2026-12-10.'},
+  /* Praxis Elementary Education: Multiple Subjects (5001): four separately timed subtests, counts and categories checked
+     against the official ETS Study Companion (5001) on 2026-12-12. E.subtests offers each subtest on its own. */
+  praxis5001:{name:'Praxis Elementary Education: Multiple Subjects (5001)', subtests:true, scale:'Each subtest (5002, 5003, 5004, 5005) has its own scaled score from 100 to 200', pass:'Each state sets its own passing score for each of the four subtests, and you must pass every subtest your state requires. Look up yours on the ETS score requirements page.',
+    sections:[{name:'Reading and Language Arts (5002)', count:80, minutes:90, cats:[
+      ['Reading', 38, ['Reading and Language Arts: Reading']],
+      ['Writing, Speaking and Listening', 42, ['Reading and Language Arts: Writing, Speaking and Listening']]]},
+      {name:'Mathematics (5003)', count:50, minutes:65, cats:[
+      ['Numbers and Operations', 20, ['Mathematics: Numbers and Operations']],
+      ['Algebraic Thinking', 15, ['Mathematics: Algebraic Thinking']],
+      ['Geometry and Measurement, Data, Statistics and Probability', 15, ['Mathematics: Geometry and Measurement, Data, Statistics and Probability']]]},
+      {name:'Social Studies (5004)', count:60, minutes:60, cats:[
+      ['United States History, Government and Citizenship', 27, ['Social Studies: United States History, Government and Citizenship']],
+      ['Geography, Anthropology and Sociology', 18, ['Social Studies: Geography, Anthropology and Sociology']],
+      ['World History and Economics', 15, ['Social Studies: World History and Economics']]]},
+      {name:'Science (5005)', count:55, minutes:60, cats:[
+      ['Earth Science', 18, ['Science: Earth and Space Science']],
+      ['Life Science', 19, ['Science: Life Science']],
+      ['Physical Science', 18, ['Science: Physical Science']]]}],
+    official:[['ETS test page: Praxis Elementary Education: Multiple Subjects (5001)', 'https://praxis.ets.org/test/5001.html', 'Official format, subtests, registration and the free interactive practice test ETS includes when you register.'],
+      ['ETS Study Companion for 5001 (PDF)', 'https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5001.pdf', 'The official content topics for all four subtests, sample questions and the calculator rules.']],
+    note:'The real test is 4 hours 35 minutes in four separately timed subtests, and you can take them on the same day or separately. Mathematics has selected-response and numeric-entry questions, and Mathematics and Science both provide an on-screen scientific calculator; this practice uses selected-response questions only. Some real questions are unscored pretest items. Format, subtest lengths and category counts were checked against the official ETS Study Companion on 2026-12-12.'},
   /* NBPTS Exceptional Needs Component 1: format, standard groups, timing and scoring checked against the NBPTS Component 1
      materials, the Assessment Center Policies and Guidelines and the Scoring Guide on 2026-12-10. */
   nbpts_ens:{name:'National Board Exceptional Needs Specialist: Component 1', scale:'Each part is scored 0.75 to 4.25; selected response and constructed response each count for half of the component', pass:'There is no pass mark for one component. Certification needs a total weighted score of at least 110 across all four components, with minimum averages set by NBPTS. Check the current Scoring Guide on nbpts.org.',
@@ -146,7 +167,8 @@ const inCat = (q, names) => names.some(n => lc(q.category) === lc(n));
 const inMatch = (q, names) => !names || names.some(n => lc(q.category).includes(lc(n)));
 
 /* Build a timed exam from the bank, in the real proportions. Returns null when the bank is too small. */
-function buildExam(c, half){
+/* only: index of one section to run alone (E.subtests: real tests whose subtests are taken and scored separately). */
+function buildExam(c, half, only){
   const E = EXAMS[c.id], f = half ? .5 : 1, used = new Set(), list = [], secs = [];
   /* Passage sets come whole, like the real test: fit as many complete sets as the section holds, then fill with single questions. */
   const take = (pred, k, label) => { const idx = c.questions.map((q, i) => i).filter(i => !used.has(i) && pred(c.questions[i])), sets = {}, one = [], out = [];
@@ -183,7 +205,7 @@ function buildExam(c, half){
     Object.entries(best.fill).forEach(([r, k]) => out.push(...shuffle(one[r].slice()).slice(0, k)));
     return out.map(i => { used.add(i); return {c:c.id, qi:i, cat:lab}; });
   };
-  for (const s of E.sections) {
+  for (const s of (only !== undefined && only !== null && E.sections[only] ? [E.sections[only]] : E.sections)) {
     if (s.optional && half) continue;
     const want = Math.round(s.count * f), from = list.length;
     let got;
@@ -198,7 +220,7 @@ function buildExam(c, half){
   }
   /* Written responses (open response, constructed response, essays) come last, one task per slot, drawn from c.written. */
   const W = E.written, wr = [];
-  if (W && (c.written || []).length) {
+  if (W && (c.written || []).length && (only === undefined || only === null)) {
     const slots = half ? W.slots.slice(0, Math.ceil(W.slots.length / 2)) : W.slots;
     for (const [, kind] of slots) { const pool = shuffle(c.written.map((t, i) => i).filter(i => c.written[i].kind === kind && !wr.includes(i))); if (!pool.length) return null; wr.push(pool[0]); }
     secs.push({name:W.name, from:list.length, to:list.length, minutes:Math.max(1, Math.round(W.minutes * (half ? slots.length / W.slots.length : 1))), wr:true});
@@ -209,10 +231,10 @@ function buildExam(c, half){
 const rcOrder = (got, order, c) => got.map((x, n) => [x, n]).sort((a, b) => (order.indexOf(c.questions[a[0].qi].rc) - order.indexOf(c.questions[b[0].qi].rc)) || a[1] - b[1]).map(a => a[0]);
 const examAvailable = c => !!(EXAMS[c.id] && (c.full || !FULL[c.id]) && buildExam(c, false));
 
-function startExam(c, half){
-  const b = buildExam(c, half); if (!b) return null;
+function startExam(c, half, only){
+  const b = buildExam(c, half, only); if (!b) return null;
   const xt = typeof extTime === 'function' ? extTime() : 1; if (xt !== 1) b.secs.forEach(s => s.minutes = Math.round(s.minutes * xt));
-  P = {key:c.slug, exam:{half, secs:b.secs, sec:0, secStart:Date.now(), started:Date.now(), used:0, timeUp:false}, list:b.list, answers:b.list.map(() => null), flags:[], i:0, done:false, wr:b.wr, wrText:b.wr.map(() => '')};
+  P = {key:c.slug, exam:{half, only:(only === undefined || only === null) ? null : only, secs:b.secs, sec:0, secStart:Date.now(), started:Date.now(), used:0, timeUp:false}, list:b.list, answers:b.list.map(() => null), flags:[], i:0, done:false, wr:b.wr, wrText:b.wr.map(() => '')};
   S.examLive = P; save(); return P;
 }
 const secLeft = () => { const x = P.exam, s = x.secs[x.sec]; return Math.max(0, Math.round(s.minutes * 60 - (Date.now() - x.secStart) / 1000)); };
@@ -254,6 +276,7 @@ function finishExam(auto){
     if (q.rc) { rcs[q.rc] = rcs[q.rc] || [0, 0]; rcs[q.rc][1]++; if (ok) rcs[q.rc][0]++; } });
   S.questionAttempts += P.list.length; S.correctAnswers += score;
   const rec = {course:c.id, date:new Date().toISOString(), half:P.exam.half, score, total:P.list.length, cats, used:P.exam.used, allowed:P.exam.secs.reduce((n, s) => n + s.minutes * 60, 0), timeUp:P.exam.timeUp, unanswered:P.answers.filter(a => a === null).length, route:P.exam.route || null, rcs:Object.keys(rcs).length ? rcs : null};
+  if (P.exam.only !== null && P.exam.only !== undefined && EXAMS[c.id] && EXAMS[c.id].sections[P.exam.only]) rec.sub = EXAMS[c.id].sections[P.exam.only].name;
   if ((P.wr || []).length) { rec.wr = P.wr.map((t, k) => ({t, title:c.written[t].title, words:wordCount(P.wrText[k]), score:null, points:c.written[t].points}));
     /* Keep each timed response in the portfolio so the learner can revise it later. */
     P.wr.forEach((t, k) => { const text = (P.wrText[k] || '').trim(); if (text) S.projects.unshift({id:uid(), course:c.id, title:'Timed written response: ' + c.written[t].title, text, date:rec.date}); }); }
@@ -262,7 +285,7 @@ function finishExam(auto){
   S.examHistory.unshift(rec); S.examHistory = S.examHistory.slice(0, 100);
   S.practiceHistory.unshift({course:c.id, date:rec.date, score, total:rec.total}); S.practiceHistory = S.practiceHistory.slice(0, 200);
   S.examLive = null; P.done = true; P.score = score; P.result = rec; startCourse(c);
-  log(`${P.exam.half ? 'Half-length' : 'Full-length'} timed exam: ${c.title}, ${score}/${rec.total}`);
+  log(`${P.exam.only !== null && P.exam.only !== undefined ? 'One-subtest' : P.exam.half ? 'Half-length' : 'Full-length'} timed exam: ${c.title}, ${score}/${rec.total}`);
   save(); if (auto) toast('Time is up. Your exam was submitted.'); render();
 }
 setInterval(() => {
@@ -278,7 +301,7 @@ V.exam = () => {
   const c = bySlug(P.key), E = EXAMS[c.id], x = P.exam, s = x.secs[x.sec], it = P.list[P.i], q = c.questions[it.qi], pick = P.answers[P.i];
   const inSec = [...Array(s.to - s.from)].map((_, k) => s.from + k), left = inSec.filter(n => P.answers[n] === null).length, last = x.sec + 1 === x.secs.length;
   return `<div class="band qbox exam"><div class="row" style="justify-content:space-between;align-items:center">
-    <div><span class="tag warn">Timed ${x.half ? 'half-length' : 'full-length'} practice exam</span><div class="muted small" style="margin-top:6px">${esc(E.name)}${x.secs.length > 1 ? ' · Section ' + (x.sec + 1) + ' of ' + x.secs.length + ': ' + esc(s.name) : ''}</div></div>
+    <div><span class="tag warn">Timed ${x.only !== null && x.only !== undefined ? 'one-subtest' : x.half ? 'half-length' : 'full-length'} practice exam</span><div class="muted small" style="margin-top:6px">${esc(E.name)}${x.secs.length > 1 ? ' · Section ' + (x.sec + 1) + ' of ' + x.secs.length + ': ' + esc(s.name) : ''}</div></div>
     <div class="timer" aria-live="off"><span class="sr">Time left in this section</span><b id="timer">${clock(secLeft())}</b></div></div>
     <div class="row" style="justify-content:space-between;margin-top:10px"><span class="muted small">Question ${P.i - s.from + 1} of ${s.to - s.from}</span><span class="muted small">${left} unanswered in this section</span></div>
     ${meter(pct(P.i - s.from, s.to - s.from))}
@@ -336,7 +359,7 @@ function readiness(c){
   groups.forEach(g => { const a = g.rows.filter(x => x.r !== undefined); g.answered = a.length; g.right = a.filter(x => x.r === 1).length; g.acc = a.length ? pct(g.right, a.length) : null; });
   const counted = groups.filter(g => g.answered >= CAT_MIN), wsum = counted.reduce((n, g) => n + g.w, 0);
   const est = wsum ? Math.round(counted.reduce((n, g) => n + g.w * g.right / g.answered, 0) / wsum * 100) : null;
-  const exams = S.examHistory.filter(h => h.course === c.id), full = exams.filter(h => !h.half);
+  const exams = S.examHistory.filter(h => h.course === c.id), full = exams.filter(h => !h.half && !h.sub);
   /* Honest range: no estimate until there is enough evidence (READY_MIN answers and one full-length exam).
      Then blend practice accuracy with the latest full exam and report a 95% interval, widened a little
      because real test forms differ. It is a range, never a single predicted score. */
@@ -379,7 +402,8 @@ function readinessView(c){
     ${officialView(c, E)}
     <h3>Timed practice exam</h3>
     ${avail ? `<p>Same number of questions, same time limit, the same mix of categories${E.sections.length > 1 ? ' and the same sections in order' : ''}. No answers are shown until you submit.</p>
-      <div class="row">${live ? `<a class="btn" href="#practice-${c.slug}">Resume the exam in progress</a>` : `<button class="btn" data-act="startExam" data-k="${c.slug}">Start the full-length exam (${examQ(E)} questions, ${fmtMin(examMin(E))})</button><button class="btn quiet" data-act="startExam" data-k="${c.slug}" data-half="1">Half-length practice (${Math.round(examQ(E) / 2)} questions, shorter than the real test)</button>`}</div>`
+      <div class="row">${live ? `<a class="btn" href="#practice-${c.slug}">Resume the exam in progress</a>` : `<button class="btn" data-act="startExam" data-k="${c.slug}">Start the full-length exam (${examQ(E)} questions, ${fmtMin(examMin(E))})</button><button class="btn quiet" data-act="startExam" data-k="${c.slug}" data-half="1">Half-length practice (${Math.round(examQ(E) / 2)} questions, shorter than the real test)</button>`}</div>
+      ${E.subtests && !live ? `<p class="small" style="margin-top:12px"><b>Or take one subtest on its own</b>, timed like the real one. Each subtest is scored separately on the real test.</p><div class="row">${E.sections.map((s, k) => `<button class="btn sm quiet" data-act="startExam" data-k="${c.slug}" data-sec="${k}">${esc(s.name)} (${s.count} questions, ${fmtMin(s.minutes)})</button>`).join('')}</div>` : ''}`
       : `<div class="empty">The full-length timed exam opens once the complete version of this course is built, because it needs at least ${examQ(E)} questions in the right mix. This course has ${nQuestions(c)} right now.</div>`}
     <h3>Readiness estimate</h3>
     <div class="ready ${status[1]}"><b>${esc(status[0])}</b>${g ? `<div class="meter" role="img" aria-label="Likely range ${g.lo} to ${g.hi} percent"><i style="margin-left:${g.lo}%;width:${Math.max(2, g.hi - g.lo)}%"></i></div>` : ''}<span class="small">${esc(status[2] + cover)}</span></div>
@@ -387,7 +411,7 @@ function readinessView(c){
     ${R.groups.map(g => `<tr><td>${esc(g.label)}</td><td class="num" data-l="Real-test questions">${g.w}</td><td class="num" data-l="You've answered">${g.answered} of ${g.rows.length}</td><td class="num" data-l="Your accuracy">${g.acc === null ? '–' : g.acc + '%'}</td></tr>`).join('')}</tbody></table>
     <p class="tiny muted">How this works: no estimate appears until you have answered at least ${READY_MIN} practice questions and taken one full-length timed exam. Then it blends your most recent answer to each practice question (weighted by how many questions each category has on the real test) with your latest full-length exam, and shows a likely range rather than one number, because a few dozen answers can't pin down a score exactly. ${E.noPass ? '' : `Testing programs don't publish a fixed percentage needed to pass, and the cut differs by state and test form. For one Praxis test, ETS's recommended cut was about 56% of raw points. This program uses ${TARGET}% as a cautious target and ${CLOSE}% as close, so a range at or above ${TARGET}% leaves a margin for a harder test form.`} It is an estimate, not a predicted official score.</p>
     <h3>Readiness checklist</h3><ul class="checks">${checks.map(([t, ok]) => `<li class="${ok ? 'ok' : ''}"><span aria-hidden="true">${ok ? '✓' : '○'}</span> ${esc(t)}<span class="sr">${ok ? ' (done)' : ' (not yet)'}</span></li>`).join('')}</ul>
-    ${R.exams.length ? `<h3>My practice exams</h3><table class="stack"><thead><tr><th>Date</th><th>Length</th><th class="num">Score</th><th class="num">Time used</th></tr></thead><tbody>${R.exams.slice(0, 8).map(h => `<tr><td>${esc(fmtDate(h.date))}</td><td data-l="Length">${h.half ? 'Half' : 'Full'}</td><td class="num" data-l="Score">${h.score}/${h.total} (${pct(h.score, h.total)}%)</td><td class="num" data-l="Time used">${fmtMin(h.used / 60)}${h.timeUp ? ', ran out' : ''}</td></tr>`).join('')}</tbody></table>` : ''}
+    ${R.exams.length ? `<h3>My practice exams</h3><table class="stack"><thead><tr><th>Date</th><th>Length</th><th class="num">Score</th><th class="num">Time used</th></tr></thead><tbody>${R.exams.slice(0, 8).map(h => `<tr><td>${esc(fmtDate(h.date))}</td><td data-l="Length">${h.sub ? esc(h.sub) + (h.half ? ' (half)' : '') : h.half ? 'Half' : 'Full'}</td><td class="num" data-l="Score">${h.score}/${h.total} (${pct(h.score, h.total)}%)</td><td class="num" data-l="Time used">${fmtMin(h.used / 60)}${h.timeUp ? ', ran out' : ''}</td></tr>`).join('')}</tbody></table>` : ''}
   </section>`;
 }
 
@@ -448,7 +472,7 @@ document.addEventListener('submit', e => {
   const d = Object.fromEntries(new FormData(f)), c = byId(f.dataset.c), score = String(d.score || '').trim().slice(0, 12);
   if (!score) { toast('Enter your official score first.'); return; }
   S.realScores = S.realScores || {}; S.realScores[c.id] = {score, date:d.date || '', passed:d.passed || '', consent:!!d.consent, saved:new Date().toISOString()};
-  const bestPractice = (S.examHistory || []).filter(h => h.course === c.id && !h.half).map(h => Math.round(h.score / h.total * 100));
+  const bestPractice = (S.examHistory || []).filter(h => h.course === c.id && !h.half && !h.sub).map(h => Math.round(h.score / h.total * 100));
   log(`Saved real ${c.title} score`); save(); redraw();
   if (!d.consent) { toast('Saved on this device. Tick the box if you want to share it.'); return; }
   if (typeof REQUEST_EMAIL === 'undefined' || !REQUEST_EMAIL) { toast('Saved on this device.'); return; }
@@ -491,7 +515,7 @@ const wordCount = t => (String(t || '').trim().match(/\S+/g) || []).length;
 function writtenExamView(){
   const c = bySlug(P.key), E = EXAMS[c.id], x = P.exam, W = E.written;
   return `<div class="band qbox exam"><div class="row" style="justify-content:space-between;align-items:center">
-    <div><span class="tag warn">Timed ${x.half ? 'half-length' : 'full-length'} practice exam</span><div class="muted small" style="margin-top:6px">${esc(E.name)} · Section ${x.sec + 1} of ${x.secs.length}: ${esc(W.name)}</div></div>
+    <div><span class="tag warn">Timed ${x.only !== null && x.only !== undefined ? 'one-subtest' : x.half ? 'half-length' : 'full-length'} practice exam</span><div class="muted small" style="margin-top:6px">${esc(E.name)} · Section ${x.sec + 1} of ${x.secs.length}: ${esc(W.name)}</div></div>
     <div class="timer" aria-live="off"><span class="sr">Time left in this section</span><b id="timer">${clock(secLeft())}</b></div></div>
     <h1 class="qtext" tabindex="-1">${esc(W.name)}</h1>
     <p class="small">${P.wr.length} written ${P.wr.length === 1 ? 'task' : 'tasks'}. Your writing is saved as you type. ${W.note ? esc(W.note) : ''}</p>

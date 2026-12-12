@@ -103,7 +103,7 @@ document.addEventListener('submit', e => { if (e.target.dataset.form !== 'prof')
 
 /* ---------- Course counselor ---------- */
 const GOALS = [
-  {id:'teach', label:'Earn my first teaching license', courses:['praxis5752', 'praxis_plt', 'for890', 'praxis5205'], exam:true,
+  {id:'teach', label:'Earn my first teaching license', courses:['praxis5752', 'praxis5001', 'praxis_plt', 'for890', 'praxis5205'], exam:true,
     why:'Most states that use Praxis ask new teachers for a basic skills test (or an approved alternative, such as qualifying ACT or SAT scores), a content test for the subject and grade you will teach, and often a teaching-principles test. Elementary and reading licenses often add a reading test such as Foundations of Reading.'},
   {id:'gifted', label:'Add a gifted education endorsement', courses:['praxis5358'], exam:true, why:'Praxis 5358 is the test many Praxis states use for a gifted and talented endorsement. Some states require coursework or experience instead of, or as well as, a test.'},
   {id:'esol', label:'Teach English learners (ESOL or ESL)', courses:['praxis5362'], exam:true, why:'Praxis 5362 is used by many states for an ESOL or ESL endorsement or license.'},
