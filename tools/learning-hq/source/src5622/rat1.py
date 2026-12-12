@@ -10,7 +10,7 @@ RAT = {
   '"B+ overall on this paragraph."': 'A grade alone gives no information on how to improve.',
   '"Needs work in several places."': '"Needs work" doesn\'t say what or where.',
  }),
- "In Bloom's revised taxonomy, the highest cognitive level is": ("In the revised Bloom's taxonomy (Anderson and Krathwohl, 2001), the levels run remember, understand, apply, analyze, evaluate, create. Create is highest.", {
+ "A teacher is planning a unit and wants the final task to demand the most complex thinking. In Bloom's revised taxonomy, the highest cognitive level is": ("In the revised Bloom's taxonomy (Anderson and Krathwohl, 2001), the levels run remember, understand, apply, analyze, evaluate, create. Create is highest.", {
   'Evaluate': 'Evaluate is just below Create in the revised taxonomy (it was the top level in the original).',
   'Analyze': 'Analyze is below Evaluate and Create.',
   'Apply': 'Apply is a middle level.',
@@ -20,7 +20,7 @@ RAT = {
   'A written vocabulary quiz': 'A written quiz measures vocabulary in writing, not speaking.',
   'A reading test': 'A reading test measures reading.',
  }),
- 'In a multi-tiered system, Tier 2 usually provides': ('In a multi-tiered system of supports, Tier 2 adds targeted small-group intervention with regular progress monitoring for students who need more than core instruction.', {
+ 'A second grader is still behind in decoding after strong whole-class instruction. In a multi-tiered system, Tier 2 usually provides': ('In a multi-tiered system of supports, Tier 2 adds targeted small-group intervention with regular progress monitoring for students who need more than core instruction.', {
   'Whole-class instruction only': 'Whole-class core instruction is Tier 1.',
   'A special school': 'Tier 2 happens in the regular school, not a separate school.',
   'Nothing extra': 'Tier 2 adds support beyond Tier 1.',
@@ -30,7 +30,7 @@ RAT = {
   'Internal, stable and uncontrollable': 'Internal, stable and uncontrollable describes ability.',
   'Luck': 'Luck is external, unstable and uncontrollable.',
  }),
- 'Which feedback best supports a growth mindset?': ('Process-focused feedback (Dweck) links success to strategies and effort, which supports a growth mindset.', {
+ 'A student solves a hard word problem after trying several approaches. Which feedback best supports a growth mindset?': ('Process-focused feedback (Dweck) links success to strategies and effort, which supports a growth mindset.', {
   "'You're so smart.'": '"You\'re so smart" praises fixed ability.',
   "'You're a natural.'": '"You\'re a natural" praises fixed ability.',
   "'Good job.'": '"Good job" is general and says nothing about process.',
@@ -40,7 +40,7 @@ RAT = {
   'Giving no structure at all': "With no structure, many students can't manage long projects.",
   'Controlling every action': 'Controlling every action removes the chance to self-manage.',
  }),
- 'Which is a funds of knowledge approach?': ("The funds of knowledge approach (Moll and colleagues) learns about the knowledge and skills in students' homes and communities and uses them in teaching.", {
+ "A teacher in a farming community wants to connect a math unit to students' lives. Which is a funds of knowledge approach?": ("The funds of knowledge approach (Moll and colleagues) learns about the knowledge and skills in students' homes and communities and uses them in teaching.", {
   'Assuming families have little to offer': 'The approach assumes families have rich resources to offer.',
   'Assigning only textbook work': "Textbook-only work ignores students' home knowledge.",
   'Ignoring home life': 'The approach is built on home and community life.',
@@ -60,7 +60,7 @@ RAT = {
   'Lowers school standards': 'Collaboration tends to raise, not lower, standards.',
   'Replaces lesson planning': "Collaboration supports planning; it doesn't replace it.",
  }),
- 'The least intrusive way to address minor off-task behavior is often': ('Use the least intrusive intervention first: proximity, a look or a quiet redirection often stops minor off-task behavior without disrupting the lesson.', {
+ 'During independent reading, one student keeps whispering to a neighbor. The least intrusive way to address minor off-task behavior is often': ('Use the least intrusive intervention first: proximity, a look or a quiet redirection often stops minor off-task behavior without disrupting the lesson.', {
   'Sending the student to the office': 'An office referral is far too intrusive for minor behavior.',
   'Public reprimand': 'A public reprimand is intrusive and can escalate behavior.',
   'Calling parents immediately': 'Calling parents right away is too much for a minor issue.',
@@ -70,7 +70,7 @@ RAT = {
   'Keeping records secure': 'Keeping records secure is required.',
   'Reporting suspected abuse': 'Reporting suspected abuse is legally required.',
  }),
- 'A student frequently complains of stomachaches before tests. The teacher should': ('Repeated stomachaches before tests may signal a health or anxiety concern, so the teacher should consult the school nurse and counselor.', {
+ 'A third grader frequently complains of stomachaches on test days and asks to go home. The teacher should': ('Repeated stomachaches before tests may signal a health or anxiety concern, so the teacher should consult the school nurse and counselor.', {
   'Diagnose anxiety': "Teachers don't diagnose conditions.",
   'Force the student to take tests': 'Forcing the student ignores a possible health concern.',
   'Ignore it': 'Ignoring a repeated pattern misses a need.',
@@ -80,7 +80,7 @@ RAT = {
   'Ignoring it': 'Ignoring a misconception leaves it in place.',
   'Assigning a worksheet': 'A worksheet rarely confronts the belief directly.',
  }),
- "Child-directed back-and-forth conversation ('serve and return') is important because it": ('"Serve and return" conversation, where the adult responds to the child\'s cues, builds language and supports brain development (Harvard Center on the Developing Child).', {
+ "A preschool teacher coaches parents to respond to their babies' babbles and gestures. Child-directed back-and-forth conversation ('serve and return') is important because it": ('"Serve and return" conversation, where the adult responds to the child\'s cues, builds language and supports brain development (Harvard Center on the Developing Child).', {
   'Replaces reading': "Conversation supports reading; it doesn't replace it.",
   'Wastes instructional time': 'Conversation is valuable learning time.',
   'Only helps adults': "The benefit is to children's development.",
@@ -100,7 +100,7 @@ RAT = {
   'Autonomy vs. shame': 'Autonomy vs. shame and doubt covers toddlerhood.',
   'Generativity vs. stagnation': 'Generativity vs. stagnation covers middle adulthood.',
  }),
- 'When teaching a new skill, the most effective reinforcement schedule at first is usually': ('Continuous reinforcement (every correct response) establishes a new behavior quickly. Then shift to intermittent reinforcement to maintain it.', {
+ 'A teacher is helping a student learn to raise his hand before speaking. When teaching a new skill, the most effective reinforcement schedule at first is usually': ('Continuous reinforcement (every correct response) establishes a new behavior quickly. Then shift to intermittent reinforcement to maintain it.', {
   'Fixed interval': 'A fixed interval schedule is slow for teaching something new.',
   'Variable ratio': 'A variable ratio schedule maintains behavior well after it is learned.',
   'None': 'Without reinforcement, a new behavior is unlikely to take hold.',
@@ -130,7 +130,7 @@ RAT = {
   'Students have no rights at school': 'The ruling says students do keep rights at school.',
   'Teachers cannot discuss politics': 'The case was about student armbands, not teachers discussing politics.',
  }),
- 'A Venn diagram helps students': ('A Venn diagram uses overlapping circles to compare and contrast: shared traits go in the overlap.', {
+ 'A fourth-grade class is studying frogs and toads and needs to show how they are alike and different. A Venn diagram helps students': ('A Venn diagram uses overlapping circles to compare and contrast: shared traits go in the overlap.', {
   'Sequence events': 'Sequencing uses a timeline or flow chart.',
   'Show cause and effect': 'Cause and effect uses a chain or arrows.',
   'Memorize spelling': 'Venn diagrams are not used for spelling.',
@@ -160,17 +160,17 @@ RAT = {
   'Unrelated to the behavior': 'Consequences unrelated to the behavior are punishment.',
   'Meant to humiliate': 'Humiliation is punishment and harms the relationship.',
  }),
- "Kohlberg's conventional level of moral reasoning is characterized by": ("Kohlberg's conventional level centers on following rules to gain approval (good boy/good girl) and to maintain social order (law and order).", {
+ "A seventh grader explains that he follows rules because that is what good students do and adults expect it. Kohlberg's conventional level of moral reasoning is characterized by": ("Kohlberg's conventional level centers on following rules to gain approval (good boy/good girl) and to maintain social order (law and order).", {
   'Avoiding punishment': 'Avoiding punishment is preconventional.',
   'Universal ethical principles': 'Universal ethical principles are postconventional.',
   'Self-interest only': 'Self-interest is preconventional.',
  }),
- 'When a student discloses possible abuse, the teacher should avoid': ("When a student discloses abuse, listen calmly, write down the student's words and report. Avoid leading questions and investigating, which belong to authorities.", {
+ 'A student tells her teacher that an adult at home hurts her. When a student discloses possible abuse, the teacher should avoid': ("When a student discloses abuse, listen calmly, write down the student's words and report. Avoid leading questions and investigating, which belong to authorities.", {
   'Listening calmly': 'Listening calmly is the right response.',
   'Reporting': 'Reporting is required by law.',
   "Documenting the student's words": "Writing down the student's exact words is recommended.",
  }),
- 'Which statement about English learners and special education is accurate?': ('Language differences alone are not a disability. Evaluations must separate disability from the normal process of learning English and use appropriate languages (IDEA).', {
+ 'A team is considering referring a newly arrived English learner for special education. Which statement about English learners and special education is accurate?': ('Language differences alone are not a disability. Evaluations must separate disability from the normal process of learning English and use appropriate languages (IDEA).', {
   'All struggling ELs need special education': 'Many struggling English learners need language support, not special education.',
   'ELs cannot have disabilities': 'English learners can also have disabilities.',
   'Evaluations must be only in English': 'IDEA calls for evaluation in the language most likely to give accurate results.',
@@ -180,27 +180,27 @@ RAT = {
   'What was done last year': "Last year's plan may not fit these students or goals.",
   'The time of day and nothing else': 'Time of day alone is not a sound basis.',
  }),
- "A norm-referenced test compares a student's performance to": ("A norm-referenced test compares a student's score with a representative group of peers (the norm group), as with percentile ranks.", {
+ "A parent asks what it means that her son scored at the 70th percentile on a national test. A norm-referenced test compares a student's performance to": ("A norm-referenced test compares a student's score with a representative group of peers (the norm group), as with percentile ranks.", {
   'A set standard': 'Comparing to a set standard is criterion-referenced.',
   "The student's past performance only": 'Comparing to past performance measures growth.',
   "The teacher's expectations": 'Teacher expectations are not a norm group.',
  }),
- "Bronfenbrenner's ecological systems theory emphasizes": ("Bronfenbrenner's ecological systems theory says nested environments, from family and school (microsystem) to culture (macrosystem), shape development.", {
+ "A teacher considers how a student's family, neighborhood and culture all shape his development. Bronfenbrenner's ecological systems theory emphasizes": ("Bronfenbrenner's ecological systems theory says nested environments, from family and school (microsystem) to culture (macrosystem), shape development.", {
   'Only genetics': 'The theory stresses environments, not only genetics.',
   'Reinforcement schedules': 'Reinforcement schedules come from behaviorism.',
   'Moral stages': 'Moral stages come from Kohlberg.',
  }),
- 'Presenting a diagram with labels placed next to the parts, instead of in a separate key, reduces': ("Placing labels right on the diagram avoids the split-attention effect (cognitive load theory), so learners don't have to search between a key and the picture.", {
+ 'A science teacher redesigns a heart diagram so that each label sits beside the part it names. Presenting a diagram with labels placed next to the parts, instead of in a separate key, reduces': ("Placing labels right on the diagram avoids the split-attention effect (cognitive load theory), so learners don't have to search between a key and the picture.", {
   'Germane load': 'Germane load is useful mental effort; the goal is to reduce wasteful load.',
   'Motivation': 'The effect is about cognitive load, not motivation.',
   'Intrinsic load': "Intrinsic load comes from the content's difficulty, which labels don't change.",
  }),
- 'Stereotype threat refers to': ("Stereotype threat (Steele and Aronson, 1995) is the fear of confirming a negative stereotype about one's group, which can lower performance.", {
+ 'Before a math test, a teacher overhears students repeating a stereotype that girls are bad at math. Stereotype threat refers to': ("Stereotype threat (Steele and Aronson, 1995) is the fear of confirming a negative stereotype about one's group, which can lower performance.", {
   'A teaching method': 'It is a psychological effect, not a teaching method.',
   'Bullying': 'It is not bullying, though it can be triggered by cues in the setting.',
   'A disability category': 'It is not a disability category.',
  }),
- 'Which is an example of summative assessment?': ('A summative assessment evaluates learning at the end of a period, like a graded unit test.', {
+ 'A teacher uses several kinds of assessments during a unit on fractions. Which is an example of summative assessment?': ('A summative assessment evaluates learning at the end of a period, like a graded unit test.', {
   'An exit ticket': 'An exit ticket is formative.',
   'Observing group work to adjust a lesson': 'Observing group work to adjust teaching is formative.',
   'Thumbs up, thumbs down': 'Thumbs up, thumbs down is a quick formative check.',
@@ -260,7 +260,7 @@ RAT = {
   'She has mastered fifth-grade curriculum': "The test didn't measure fifth-grade curriculum.",
   'She is two years ahead in every subject': 'The score is for one reading test, not every subject.',
  }),
- "A general education teacher's responsibility for a student's IEP includes": ('General education teachers must implement the accommodations and supports in the IEP as written.', {
+ "A student in a sixth-grade science class has an IEP that lists extended time and notes on a graphic organizer. A general education teacher's responsibility for a student's IEP includes": ('General education teachers must implement the accommodations and supports in the IEP as written.', {
   'Ignoring it if it is inconvenient': 'The IEP is legally binding and must be followed.',
   'Changing services without the team': 'Only the IEP team can change services.',
   'Writing the evaluation report alone': 'Evaluations are done by a team, not one teacher.',
@@ -275,7 +275,7 @@ RAT = {
   'Introduce a brand new topic': 'A brand new topic is not closure.',
   'Be a long teacher lecture': 'A long lecture keeps students passive.',
  }),
- 'The median of the scores 60, 70, 85, 90, 95 is': ('The median is the middle value when scores are in order: 60, 70, 85, 90, 95. The middle is 85.', {
+ 'A teacher records five quiz scores for a small group: 60, 70, 85, 90 and 95. The median of the scores 60, 70, 85, 90, 95 is': ('The median is the middle value when scores are in order: 60, 70, 85, 90, 95. The middle is 85.', {
   '90': '90 is the fourth score.',
   '80': '80 is the mean, not the median.',
   '70': '70 is the second score.',
@@ -285,7 +285,7 @@ RAT = {
   'Is shouting over the class': 'Shouting over the class is not an effective signal.',
   'Is unclear to students': 'A signal must be clear to students.',
  }),
- 'Which is an example of a modification rather than an accommodation?': ('A modification changes what the student is expected to learn, such as a shorter list of simpler words. An accommodation changes how the student learns or shows learning.', {
+ 'A team is planning supports for a fourth grader with a disability in spelling. Which is an example of a modification rather than an accommodation?': ('A modification changes what the student is expected to learn, such as a shorter list of simpler words. An accommodation changes how the student learns or shows learning.', {
   'Extended time': 'Extended time is an accommodation.',
   'Text read aloud': 'Reading text aloud is an accommodation.',
   'Preferential seating': 'Preferential seating is an accommodation.',
@@ -325,12 +325,12 @@ RAT = {
   'They slow learning': 'Good examples speed understanding.',
   'They suit only young children': 'Concrete examples help learners of all ages.',
  }),
- 'According to Erikson, the central challenge for most elementary-age children is': ("In Erikson's theory, children about 6-12 face industry vs. inferiority: building a sense of competence.", {
+ "A fourth grader works hard to finish projects and compares his work with classmates'. According to Erikson, the central challenge for most elementary-age children is": ("In Erikson's theory, children about 6-12 face industry vs. inferiority: building a sense of competence.", {
   'Trust vs. mistrust': 'Trust vs. mistrust is infancy.',
   'Identity vs. role confusion': 'Identity vs. role confusion is adolescence.',
   'Intimacy vs. isolation': 'Intimacy vs. isolation is young adulthood.',
  }),
- 'Which is the most appropriate use of a single standardized test score?': ('A single test score should be one piece of information among many. IDEA requires multiple measures for eligibility decisions.', {
+ 'A parent wants her child placed in a gifted program because of one high test score. Which is the most appropriate use of a single standardized test score?': ('A single test score should be one piece of information among many. IDEA requires multiple measures for eligibility decisions.', {
   'To decide placement alone': 'Placement should not rest on one score.',
   'To label a student permanently': "A single score shouldn't label a student permanently.",
   'To determine eligibility for special education alone': 'IDEA forbids using a single measure to decide eligibility.',
@@ -355,12 +355,12 @@ RAT = {
   "Raise everyone's achievement": 'Students given less opportunity tend to participate and achieve less.',
   'Be required by law': 'No law requires this.',
  }),
- "In co-teaching, 'station teaching' means": ('In station teaching, the content is split into stations: each teacher leads one, and students rotate, often through an independent station too.', {
+ "A general educator and a special educator share a fifth-grade class and plan to split the period three ways. In co-teaching, 'station teaching' means": ('In station teaching, the content is split into stations: each teacher leads one, and students rotate, often through an independent station too.', {
   'One teacher teaches while the other watches': 'One teacher teaching while the other watches is "one teach, one observe."',
   'Teachers alternate days': 'Alternating days is not a co-teaching model.',
   'One teacher grades': 'Grading is not a co-teaching model.',
  }),
- 'Which factor can affect learning for students experiencing poverty?': ('Poverty can bring stress, food insecurity, frequent moves and limited resources. Teachers respond to these while keeping high expectations and avoiding deficit views.', {
+ 'A teacher notices that several students who live in poverty often seem tired and miss school. Which factor can affect learning for students experiencing poverty?': ('Poverty can bring stress, food insecurity, frequent moves and limited resources. Teachers respond to these while keeping high expectations and avoiding deficit views.', {
   'Nothing; poverty is unrelated to school': 'Poverty can affect school through these factors.',
   'Lack of ability': 'Poverty is about circumstances, not ability.',
   'Poor family values': 'Blaming family values is a deficit view.',
@@ -370,7 +370,7 @@ RAT = {
   'Reviewing the standards': 'Identifying goals and standards is stage 1, which is already done.',
   'Selecting learning activities': 'Selecting activities is stage 3.',
  }),
- 'Trauma-informed classroom practices include': ('Trauma-informed practice builds safety and connection through predictable routines, calm responses, choices and strong relationships.', {
+ 'Several students in a class have experienced trauma, and outbursts are common. Trauma-informed classroom practices include': ('Trauma-informed practice builds safety and connection through predictable routines, calm responses, choices and strong relationships.', {
   'Unpredictable routines': 'Unpredictable routines raise stress.',
   'Public shaming for misbehavior': 'Public shaming harms students affected by trauma.',
   'Removing all expectations': 'Expectations stay in place, with support.',
@@ -380,7 +380,7 @@ RAT = {
   'Seat the student alone': 'Seating the student alone increases isolation.',
   'Ignore it': 'Ignoring it leaves the student unsupported.',
  }),
- 'Spacing practice over several days rather than cramming it into one session': ('The spacing effect: practice spread over time leads to better long-term retention than cramming.', {
+ 'Students cram the night before every test and forget the material a week later. Spacing practice over several days rather than cramming it into one session': ('The spacing effect: practice spread over time leads to better long-term retention than cramming.', {
   'Reduces long-term retention': 'Spacing improves retention.',
   'Has no effect': 'The effect is large and well documented.',
   'Only works for adults': 'Spacing helps learners of all ages.',
@@ -425,7 +425,7 @@ RAT = {
   'Required practice': 'The question is not required practice.',
   'Higher-order questioning': 'It is a yes-or-no question, not higher-order.',
  }),
- 'Which teacher action best supports industry in elementary students, according to Erikson?': ('Achievable challenges and recognition of real accomplishment help children build industry (Erikson).', {
+ 'A third grader takes pride in finishing projects but is discouraged by failure. Which teacher action best supports industry in elementary students, according to Erikson?': ('Achievable challenges and recognition of real accomplishment help children build industry (Erikson).', {
   'Comparing students publicly': 'Public comparison can make students feel inferior.',
   'Avoiding all challenge': 'Avoiding challenge removes the chance to build competence.',
   'Grading on a strict curve': 'A strict curve guarantees some students feel inferior.',
@@ -440,12 +440,12 @@ RAT = {
   'Student attendance patterns': "Item data don't show attendance.",
   'Parent involvement': "Item data don't show parent involvement.",
  }),
- 'When one very low outlier score is present, which measure best represents the typical score?': ('The median is less affected by outliers, so it best represents the typical score when one score is very low.', {
+ 'A class takes a quiz, and one student who was sick scores far below everyone else. When one very low outlier score is present, which measure best represents the typical score?': ('The median is less affected by outliers, so it best represents the typical score when one score is very low.', {
   'Mean': 'The mean is pulled down by an outlier.',
   'Range': 'The range measures spread, not the typical score.',
   'Sum': 'The sum is not a measure of center.',
  }),
- 'A student who quickly gives up when a task is hard could be supported best by': ('Teaching strategies, breaking tasks into steps and recognizing effort and progress build self-efficacy and persistence.', {
+ 'A fifth grader quits whenever a math problem takes more than a minute. A student who quickly gives up when a task is hard could be supported best by': ('Teaching strategies, breaking tasks into steps and recognizing effort and progress build self-efficacy and persistence.', {
   'Removing all challenging tasks': 'Removing challenge prevents growth.',
   'Public criticism': 'Public criticism harms motivation.',
   'Comparing him to others': 'Comparison to others harms motivation.',
@@ -460,7 +460,7 @@ RAT = {
   'Popularity on social media': 'Popularity is not evidence.',
   'A low price and nothing else': 'Price matters, but it says nothing about effectiveness.',
  }),
- "Sternberg's triarchic theory describes intelligence as": ("Sternberg's triarchic theory describes three kinds of intelligence: analytical, creative and practical.", {
+ "A teacher wants to value students who solve real-world problems as well as those who test well. Sternberg's triarchic theory describes intelligence as": ("Sternberg's triarchic theory describes three kinds of intelligence: analytical, creative and practical.", {
   'Verbal and spatial': "Verbal and spatial abilities are not Sternberg's three.",
   'Fixed and fluid': 'Fluid and crystallized intelligence come from Cattell.',
   'Linguistic and musical': "Linguistic and musical intelligences come from Gardner's multiple intelligences.",
@@ -480,7 +480,7 @@ RAT = {
   'A Title IX violation': 'Title IX concerns sex discrimination.',
   'Copyright of the photos': 'The teacher took the photos; privacy, not copyright, is the issue.',
  }),
- 'In a normal distribution, about what percent of scores fall within one standard deviation of the mean?': ('In a normal distribution, about 68% of scores fall within one standard deviation of the mean.', {
+ 'A school psychologist explains test results to a teacher using a bell curve. In a normal distribution, about what percent of scores fall within one standard deviation of the mean?': ('In a normal distribution, about 68% of scores fall within one standard deviation of the mean.', {
   'About 95%': 'About 95% fall within two standard deviations.',
   'About 50%': '50% is too low.',
   'About 99%': 'About 99.7% fall within three standard deviations.',
@@ -500,7 +500,7 @@ RAT = {
   'Finish before everyone else': 'The student is unlikely to finish first.',
   'Excel with no effort': 'The task will likely be hard for this student.',
  }),
- 'Which statement about physical development and learning is accurate?': ('Physical activity breaks can improve attention and behavior, and sleep supports attention and memory.', {
+ 'A teacher notices that her students fidget and lose focus late in the morning. Which statement about physical development and learning is accurate?': ('Physical activity breaks can improve attention and behavior, and sleep supports attention and memory.', {
   'Recess reduces learning': 'Recess supports learning and behavior.',
   'Physical development is irrelevant after kindergarten': 'Physical development matters throughout school.',
   "Sleep doesn't affect learning": 'Sleep strongly affects learning and memory.',
@@ -570,12 +570,12 @@ RAT = {
   'School desegregation': 'Desegregation was Brown v. Board.',
   'Special education': 'The case was about student speech, not special education.',
  }),
- 'Reinforcing successive approximations of a target behavior is': ('Shaping reinforces closer and closer approximations of a target behavior.', {
+ 'A teacher praises a reluctant writer first for one sentence, then for two, then for a paragraph. Reinforcing successive approximations of a target behavior is': ('Shaping reinforces closer and closer approximations of a target behavior.', {
   'Chaining': 'Chaining links the steps of a sequence.',
   'Modeling': 'Modeling shows the behavior.',
   'Fading': 'Fading gradually removes prompts.',
  }),
- 'Expectancy-value theory predicts motivation is highest when students': ('Expectancy-value theory says motivation is highest when students expect to succeed and value the task.', {
+ 'A teacher wants students to work hard on a challenging research project. Expectancy-value theory predicts motivation is highest when students': ('Expectancy-value theory says motivation is highest when students expect to succeed and value the task.', {
   'Find the task impossible': 'Impossible tasks lower expectancy.',
   'See no use for the task': 'Seeing no use lowers value.',
   'Are threatened with punishment': 'Threats do not create value.',
@@ -605,7 +605,7 @@ RAT = {
   'Teachers lecture all period': 'Lecturing all period is not inquiry.',
   'Unstructured play only': 'Inquiry is guided, not unstructured play.',
  }),
- "Using a digital tool so students collaborate on a document with peers in another country illustrates SAMR's": ('In the SAMR model, Redefinition uses technology to create a task not possible before, such as real-time collaboration with peers abroad.', {
+ "A class co-writes a report with students in Kenya using a shared online document. Using a digital tool this way illustrates SAMR's": ('In the SAMR model, Redefinition uses technology to create a task not possible before, such as real-time collaboration with peers abroad.', {
   'Substitution': 'Substitution is a direct swap with no change.',
   'Augmentation': 'Augmentation adds features to the same task.',
   'Modification only': 'Modification redesigns the task; this goes further to a new task.',
@@ -620,7 +620,7 @@ RAT = {
   'Choose a textbook': 'Choosing a textbook is not a stage.',
   'Write a test': 'Writing the assessment is stage 2.',
  }),
- 'The strongest source of self-efficacy, according to Bandura, is': ('Bandura identified mastery experiences, real success with a task, as the strongest source of self-efficacy.', {
+ 'A student doubts she can do algebra. A teacher plans small tasks she can succeed at to build her confidence. The strongest source of self-efficacy, according to Bandura, is': ('Bandura identified mastery experiences, real success with a task, as the strongest source of self-efficacy.', {
   'Verbal persuasion': 'Verbal persuasion is weaker.',
   'Watching TV': "Watching TV is not one of Bandura's sources.",
   'Physiological states': 'Physiological states are a weaker source.',
@@ -630,7 +630,7 @@ RAT = {
   "Grading students' work": "Coaches don't grade students.",
   'Administrative paperwork': 'Coaching is not paperwork.',
  }),
- 'Reliability refers to': ("Reliability is the consistency of a test's results across time, forms or scorers.", {
+ 'A teacher gives the same reading test twice in a week and gets very different scores for most students. Reliability refers to': ("Reliability is the consistency of a test's results across time, forms or scorers.", {
   'Whether a test measures what it claims': 'Measuring what it claims is validity.',
   'Test cost': 'Cost is not reliability.',
   'Test length': "Length can affect reliability, but it isn't the definition.",
@@ -685,7 +685,7 @@ RAT = {
   'Showing a short clip in class': 'Showing a short clip in class is likely fair use.',
   'Using one chart from a book': 'Using one chart is a small portion, likely fair use.',
  }),
- 'A student who becomes anxious whenever she enters the math room after a humiliating experience there is showing': ('The room (a neutral stimulus) became paired with humiliation, so it now triggers anxiety. This is classical conditioning.', {
+ 'After being laughed at in math class, a student now feels her heart race whenever she enters the math room. This student is showing': ('The room (a neutral stimulus) became paired with humiliation, so it now triggers anxiety. This is classical conditioning.', {
   'Operant conditioning': 'Operant conditioning involves consequences that follow a behavior.',
   'Observational learning': 'Observational learning comes from watching others.',
   'Metacognition': "Metacognition is thinking about one's own thinking.",
@@ -705,7 +705,7 @@ RAT = {
   'Act first without any data': 'Action research collects data before acting.',
   'Collect data and then ignore it': 'Data must be used, not ignored.',
  }),
- 'Having students try to recall information from memory, such as with low-stakes quizzes, is called': ('Retrieval practice, recalling information from memory as in low-stakes quizzes, strengthens memory more than restudying.', {
+ "A teacher starts each class with a three-question quiz on last week's material, with no grade. Having students try to recall information from memory this way is called": ('Retrieval practice, recalling information from memory as in low-stakes quizzes, strengthens memory more than restudying.', {
   'Massed practice': 'Massed practice is cramming in one session.',
   'Rereading': 'Rereading is passive restudying.',
   'Extinction': 'Extinction is the fading of a behavior when reinforcement stops.',
@@ -735,7 +735,7 @@ RAT = {
   'Waiting for the case manager': 'Waiting for the case manager delays required supports.',
   'Ignoring the IEP': 'Ignoring the IEP is not allowed.',
  }),
- "Under IDEA, the document that sets out a student's annual goals, services and accommodations is the": ("Under IDEA, the Individualized Education Program sets out a student's annual goals, services and accommodations.", {
+ "After an evaluation, a team finds a student eligible for special education services. Under IDEA, the document that sets out a student's annual goals, services and accommodations is the": ("Under IDEA, the Individualized Education Program sets out a student's annual goals, services and accommodations.", {
   '504 plan': "A 504 plan gives accommodations under Section 504, not IDEA's specialized services.",
   'Lesson plan': 'A lesson plan is for daily instruction.',
   'Report card': 'A report card reports grades.',
@@ -745,12 +745,12 @@ RAT = {
   'Left only to parents': 'Parents should be involved, but the school also has a role.',
   'Posted for the whole class': 'Posting it for the class adds harm.',
  }),
- 'An accommodation differs from a modification in that an accommodation': ('An accommodation changes how a student learns or shows learning without changing the standard. A modification changes what is expected.', {
+ 'A teacher is deciding whether to let a student with dyslexia listen to an audio version of a chapter. An accommodation differs from a modification in that an accommodation': ('An accommodation changes how a student learns or shows learning without changing the standard. A modification changes what is expected.', {
   'Changes what the student is expected to learn': 'Changing what is learned is a modification.',
   'Lowers grading standards': 'Lowering grading standards is a modification.',
   'Is never allowed on tests': 'Accommodations are often allowed on tests.',
  }),
- "Gardner's theory of multiple intelligences proposes": ("Gardner's theory proposes several relatively distinct intelligences, such as linguistic, logical-mathematical and interpersonal.", {
+ "A teacher plans activities that use music, movement and logic to explore one topic. Gardner's theory of multiple intelligences proposes": ("Gardner's theory proposes several relatively distinct intelligences, such as linguistic, logical-mathematical and interpersonal.", {
   'One general intelligence': 'One general intelligence ("g") is Spearman\'s idea.',
   'That intelligence is fixed at birth': 'Gardner did not claim intelligence is fixed at birth.',
   'That learning styles determine achievement': 'Learning styles are a different idea that research does not support.',
@@ -765,17 +765,17 @@ RAT = {
   'Posting grades with student names': 'Posting grades with names violates privacy.',
   'Leaving grade books open on desks': 'Open grade books expose private records.',
  }),
- 'Executive functions include': ('The core executive functions are working memory, inhibitory control and cognitive flexibility. They support planning and self-regulation.', {
+ 'A first grader struggles to wait her turn, switch tasks and hold directions in mind. Executive functions include': ('The core executive functions are working memory, inhibitory control and cognitive flexibility. They support planning and self-regulation.', {
   'Reading fluency only': 'Reading fluency is an academic skill.',
   'Height and weight': 'Height and weight are physical traits.',
   'Musical talent': 'Musical talent is not an executive function.',
  }),
- 'IDEA requires students with disabilities to be educated in the': ('IDEA requires the least restrictive environment: students with disabilities learn alongside peers without disabilities to the maximum extent appropriate.', {
+ 'A team is deciding where a student with a learning disability should receive services. IDEA requires students with disabilities to be educated in the': ('IDEA requires the least restrictive environment: students with disabilities learn alongside peers without disabilities to the maximum extent appropriate.', {
   'Most restrictive environment': 'IDEA requires the least restrictive setting, not the most.',
   'Home only': 'Home placement is not the default.',
   'Special school only': 'Separate schools are only for when needs require them.',
  }),
- "Maslow's hierarchy suggests that a student who comes to school hungry": ("Maslow's hierarchy places physiological needs like food first. A hungry student may struggle to focus until that need is met.", {
+ "A student often arrives without breakfast and can't concentrate in the morning. Maslow's hierarchy suggests that a student who comes to school hungry": ("Maslow's hierarchy places physiological needs like food first. A hungry student may struggle to focus until that need is met.", {
   'Will learn best with extra homework': "Homework doesn't meet hunger.",
   'Is motivated by self-actualization': 'Self-actualization is at the top; basic needs come first.',
   'Needs only praise': "Praise doesn't meet a physical need.",
@@ -790,7 +790,7 @@ RAT = {
   'Speaking very fast': 'Speaking very fast makes directions hard to follow.',
   'Vague language': 'Vague language causes confusion.',
  }),
- "Carol Gilligan criticized Kohlberg's theory for": ("Gilligan argued that Kohlberg's theory overlooked an ethic of care and relationships, partly because his early research studied only boys.", {
+ "A teacher studying moral development reads a critique of Kohlberg's research. Carol Gilligan criticized Kohlberg's theory for": ("Gilligan argued that Kohlberg's theory overlooked an ethic of care and relationships, partly because his early research studied only boys.", {
   'Ignoring cognitive development': "Kohlberg's theory is cognitive.",
   'Focusing too much on emotions': 'Gilligan said it underweighted care, not that it focused on emotion.',
   'Using too many stages': 'The number of stages was not her main criticism.',
@@ -800,7 +800,7 @@ RAT = {
   'A rubric is used to score': 'Using a rubric is not bias.',
   'Tests have a time limit': 'A time limit applied to all is not bias by itself.',
  }),
- "In Bronfenbrenner's model, communication between a child's parents and teacher is part of the": ("In Bronfenbrenner's model, the mesosystem is the connections among a child's microsystems, such as parents and teachers communicating.", {
+ "A teacher and a student's parents meet regularly to plan support for his reading. In Bronfenbrenner's model, communication between a child's parents and teacher is part of the": ("In Bronfenbrenner's model, the mesosystem is the connections among a child's microsystems, such as parents and teachers communicating.", {
   'Microsystem': 'The microsystem is each direct setting, like home or school.',
   'Macrosystem': 'The macrosystem is the wider culture.',
   'Exosystem': 'The exosystem includes settings that affect the child without the child in them.',
@@ -830,7 +830,7 @@ RAT = {
   'State testing in the spring': 'State testing is assessment of learning.',
   'Placement tests at school entry': 'Placement tests are not assessment as learning.',
  }),
- 'The range of scores 55, 70, 88, 92 is': ('The range is the highest score minus the lowest: 92 − 55 = 37.', {
+ 'A teacher reviews four test scores from a small group: 55, 70, 88 and 92. The range of scores 55, 70, 88, 92 is': ('The range is the highest score minus the lowest: 92 − 55 = 37.', {
   '55': '55 is the lowest score.',
   '92': '92 is the highest score.',
   '76': '76 is not the difference between highest and lowest.',
@@ -850,7 +850,7 @@ RAT = {
   'Use public criticism': 'Public criticism harms students.',
   'Compare students to each other': 'Comparing students harms motivation.',
  }),
- "Accommodations in a student's IEP must be provided by": ('IEP accommodations must be provided by all teachers who work with the student, including on tests.', {
+ "A student's IEP calls for preferential seating and extended time. The student has five teachers. Accommodations in a student's IEP must be provided by": ('IEP accommodations must be provided by all teachers who work with the student, including on tests.', {
   'No one on tests': 'Accommodations apply on tests too.',
   'Only special education teachers': 'General education teachers must provide them too.',
   'Only the parent': 'The school, not the parent, provides them.',
@@ -865,12 +865,12 @@ RAT = {
   'Sharing confidential student information': 'Confidential student information must be protected.',
   'Exaggerating qualifications': 'Exaggerating qualifications is dishonest.',
  }),
- 'Parental consent is required under IDEA before': ('IDEA requires informed parental consent before an initial special education evaluation.', {
+ 'A teacher suspects a second grader has a learning disability and the team wants to test him. Parental consent is required under IDEA before': ('IDEA requires informed parental consent before an initial special education evaluation.', {
   'Calling on a student': 'Calling on a student needs no consent.',
   'Any classroom quiz': 'Classroom quizzes need no consent.',
   'Classroom observation by the teacher': 'Routine teacher observation needs no consent.',
  }),
- "A quick 'fist to five' self-rating of understanding is a": ('Fist to five is a quick formative self-assessment of understanding.', {
+ "At the end of a lesson, students hold up zero to five fingers to show how well they understand. A quick 'fist to five' self-rating of understanding is a": ('Fist to five is a quick formative self-assessment of understanding.', {
   'Standardized test': 'It is not a standardized test.',
   'Summative test': 'It is not summative.',
   'Norm-referenced test': "It doesn't compare students to a norm group.",
@@ -950,7 +950,7 @@ RAT = {
   'Ignore copyright for any lesson': "Fair use has limits; it doesn't cancel copyright.",
   'Sell copies of textbooks': 'Selling copies is not fair use.',
  }),
- 'Characteristics often associated with giftedness include': ('Many gifted learners show advanced vocabulary, rapid learning and intense curiosity, but traits vary, and some are twice-exceptional.', {
+ 'A teacher considers referring a student for gifted testing. Characteristics often associated with giftedness include': ('Many gifted learners show advanced vocabulary, rapid learning and intense curiosity, but traits vary, and some are twice-exceptional.', {
   'Always top grades in everything': 'Gifted students may not excel in every area.',
   'No need for support': 'Gifted students still need support and challenge.',
   'Poor social skills in every case': 'Social skills vary among gifted students.',
@@ -960,7 +960,7 @@ RAT = {
   'Before planning a lesson': 'Before planning is not reflection-on-action.',
   'Only in formal evaluations': 'It happens routinely, not only in evaluations.',
  }),
- 'Holding high expectations for all students matters because': ('Teacher expectations can influence achievement (the Pygmalion or expectancy effect), though effects are smaller than first reported.', {
+ 'A teacher privately expects less from students in her lowest reading group. Holding high expectations for all students matters because': ('Teacher expectations can influence achievement (the Pygmalion or expectancy effect), though effects are smaller than first reported.', {
   'Expectations have no effect': 'Research shows expectations matter.',
   "Only parents' expectations matter": 'Teacher expectations matter too.',
   'It makes grading easier': 'The reason is achievement, not easier grading.',
@@ -975,7 +975,7 @@ RAT = {
   'A new essay with no teaching': 'A new essay without teaching repeats the problem.',
   "Lowering everyone's grade": "Lowering grades doesn't teach the skill.",
  }),
- "In Bandura's social learning theory, students who see a classmate praised for neat work and then work more neatly are showing": ("In Bandura's social learning theory, seeing a classmate praised and then copying the behavior is vicarious reinforcement.", {
+ "A teacher praises one student for neat handwriting, and nearby students then write more neatly. In Bandura's social learning theory, this is": ("In Bandura's social learning theory, seeing a classmate praised and then copying the behavior is vicarious reinforcement.", {
   'Extinction': 'Extinction is the fading of behavior when reinforcement stops.',
   'Accommodation': 'Accommodation is a Piaget term for changing a scheme.',
   'Classical conditioning': 'Classical conditioning pairs stimuli with responses.',
@@ -985,7 +985,7 @@ RAT = {
   'Blame the students': "Blaming students doesn't improve management.",
   'Hide the problem': 'Hiding the problem prevents getting help.',
  }),
- 'Which is the best description of typical fine motor development in kindergarten?': ('Kindergartners are typically learning a tripod pencil grasp and cutting along lines with scissors.', {
+ 'A kindergarten teacher is planning fine motor centers for the first months of school. Which is the best description of typical fine motor development in kindergarten?': ('Kindergartners are typically learning a tripod pencil grasp and cutting along lines with scissors.', {
   'Writing cursive fluently': 'Cursive comes in later grades, if taught.',
   'Typing 40 words per minute': 'Fast typing comes much later.',
   'No pencil use yet': 'Kindergartners do use pencils.',
@@ -995,17 +995,17 @@ RAT = {
   'Use school jargon': 'School jargon confuses families.',
   'Send a vague note home': "A vague note doesn't explain the concern.",
  }),
- 'Self-efficacy is': ('Self-efficacy (Bandura) is belief in your ability to succeed at a specific task.', {
+ 'A student says she is good at reading but sure she will fail science. A teacher wants to build her self-efficacy, which is': ('Self-efficacy (Bandura) is belief in your ability to succeed at a specific task.', {
   'General self-esteem': 'Self-esteem is general self-worth.',
   'Intelligence': 'Intelligence is a different construct.',
   'A reinforcement schedule': 'A reinforcement schedule is a behaviorist term.',
  }),
- "A student says, 'I won't cheat because I might get caught and lose recess.' This reflects Kohlberg's": ('Avoiding punishment ("I might get caught") is Kohlberg\'s preconventional level.', {
+ "During a class meeting, a second grader explains that he won't cheat because he might get caught and lose recess. This reasoning reflects Kohlberg's": ('Avoiding punishment ("I might get caught") is Kohlberg\'s preconventional level.', {
   'Conventional level': 'Conventional reasoning is about approval and rules.',
   'Postconventional level': 'Postconventional reasoning is about principles.',
   'Formal operations': "Formal operations is Piaget's stage, not Kohlberg's.",
  }),
- "A parent's workplace policies, which affect a child indirectly, belong to the": ("The exosystem includes settings the child is not in that still affect the child, like a parent's workplace.", {
+ "A child's parent works long, changing shifts, which affects the child's routines at home. A parent's workplace policies, which affect a child indirectly, belong to the": ("The exosystem includes settings the child is not in that still affect the child, like a parent's workplace.", {
   'Mesosystem': "The mesosystem links the child's own settings.",
   'Microsystem': "The child is not in the parent's workplace, so it isn't a microsystem.",
   'Chronosystem': 'The chronosystem is change over time.',
@@ -1045,7 +1045,7 @@ RAT = {
   'Title I funding rules': 'Title I provides funding for schools serving low-income students.',
   'The Copyright Act': 'The Copyright Act protects creative works.',
  }),
- 'A student with a visual impairment would most likely benefit from': ('Large print, audio, braille and verbal descriptions of visuals give a student with a visual impairment access to content.', {
+ 'A new student in a fourth-grade class has a significant visual impairment. A student with a visual impairment would most likely benefit from': ('Large print, audio, braille and verbal descriptions of visuals give a student with a visual impairment access to content.', {
   'Only visual instructions': 'Visual-only instructions exclude this student.',
   'Smaller print': 'Smaller print is harder to see.',
   'No changes': 'Changes are needed for access.',
@@ -1065,7 +1065,7 @@ RAT = {
   'Are long and complex': 'Long, complex tasks discourage families.',
   'Are only worksheets': 'Worksheets alone are a weak way to involve families.',
  }),
- "A student's emergency medical plan (e.g., for severe allergy) should be": ("Teachers must know and follow a student's emergency health plan, such as for a severe allergy.", {
+ "A student in a teacher's class has a severe peanut allergy and an emergency plan on file. A student's emergency medical plan should be": ("Teachers must know and follow a student's emergency health plan, such as for a severe allergy.", {
   'Handled only by parents': 'Teachers share responsibility at school.',
   'Ignored': 'The plan must be followed.',
   'Kept secret from the teacher': 'The teacher must know the plan to act in an emergency.',
@@ -1075,7 +1075,7 @@ RAT = {
   'Ignoring the answer': 'Ignoring the answer leaves the error in place.',
   'Moving on without comment': 'Moving on leaves the error uncorrected.',
  }),
- "In Piaget's theory, a child who understands that the amount of water stays the same when poured into a taller glass has achieved": ("Conservation, understanding that quantity stays the same when shape changes, marks Piaget's concrete operational stage.", {
+ "A child watches water poured from a short glass into a tall one and says the amount is the same. In Piaget's theory, this child has achieved": ("Conservation, understanding that quantity stays the same when shape changes, marks Piaget's concrete operational stage.", {
   'Object permanence': 'Object permanence is knowing hidden objects still exist, a sensorimotor milestone.',
   'Egocentrism': "Egocentrism is trouble taking others' views.",
   'Centration': 'Centration is focusing on one feature, the reason young children fail conservation tasks.',
@@ -1085,12 +1085,12 @@ RAT = {
   'Separate English learners from peers': 'The case was about access, not separation.',
   'Test all students in English only': 'The case was about instruction, not testing.',
  }),
- 'Grouping 10 digits into a phone number of three parts to remember it is': ('Chunking groups items into larger meaningful units, like a phone number in three parts, which reduces memory load.', {
+ 'A student remembers a ten-digit phone number by grouping it into three parts. Grouping digits this way to remember them is': ('Chunking groups items into larger meaningful units, like a phone number in three parts, which reduces memory load.', {
   'Interference': 'Interference is when other learning disrupts memory.',
   'Rehearsal only': 'Rehearsal is repeating information.',
   'Decay': 'Decay is fading memory over time.',
  }),
- 'A behavior intervention plan should': ('An effective behavior intervention plan teaches replacement behaviors that serve the same function and changes the triggers (antecedents).', {
+ "A student's FBA shows he shouts out to get attention during independent work. A behavior intervention plan should": ('An effective behavior intervention plan teaches replacement behaviors that serve the same function and changes the triggers (antecedents).', {
   'Only list punishments': "Punishment alone doesn't teach a new behavior.",
   'Ignore triggers': 'Triggers are key to preventing behavior.',
   'Be written without data': 'Plans are built from data, such as an FBA.',
@@ -1110,7 +1110,7 @@ RAT = {
   'Only gifted students': 'Screening includes every student, not only gifted ones.',
   'Teachers, to rate their skills': 'Screeners assess students, not teachers.',
  }),
- 'Differentiated instruction can adjust': ("Tomlinson's model differentiates content, process, product and learning environment based on readiness, interest and learning profile.", {
+ 'A teacher has students at very different reading levels in one class. Differentiated instruction can adjust': ("Tomlinson's model differentiates content, process, product and learning environment based on readiness, interest and learning profile.", {
   'Only grades': 'Grades are not what is differentiated.',
   'Only seating': 'Seating is one small part at most.',
   'Standards for each student': 'Standards stay the same for all students.',
@@ -1135,7 +1135,7 @@ RAT = {
   'Remove the student from class': 'Removal from class is too extreme for calling out.',
   'Never call on her again': 'Never calling on her removes her participation.',
  }),
- 'In operant conditioning, adding something pleasant after a behavior to increase it is': ('Positive reinforcement adds something pleasant after a behavior to increase it.', {
+ 'A teacher gives a student a sticker each time she turns in homework, and homework rates rise. In operant conditioning, adding something pleasant after a behavior to increase it is': ('Positive reinforcement adds something pleasant after a behavior to increase it.', {
   'Negative reinforcement': 'Negative reinforcement removes something unpleasant.',
   'Extinction': 'Extinction removes reinforcement.',
   'Punishment': 'Punishment decreases behavior.',
@@ -1150,22 +1150,22 @@ RAT = {
   'Political advocacy in class': 'Political advocacy in class is not a principle.',
   'Fundraising for the school': 'Fundraising is not a principle.',
  }),
- 'Social-emotional learning (SEL) competencies identified by CASEL include': ("CASEL's five core SEL competencies are self-awareness, self-management, social awareness, relationship skills and responsible decision making.", {
+ 'A school adopts a social-emotional learning program for all grades. SEL competencies identified by CASEL include': ("CASEL's five core SEL competencies are self-awareness, self-management, social awareness, relationship skills and responsible decision making.", {
   'Reading, writing and math': 'Reading, writing and math are academic subjects.',
   'Phonics and fluency': 'Phonics and fluency are reading skills.',
   'Memorization and recall': 'Memorization and recall are memory skills.',
  }),
- 'The best evidence for deciding a student needs additional intervention comes from': ('Intervention decisions should rest on multiple data sources over time, not a single piece of evidence.', {
+ 'A teacher thinks a student may need reading intervention after one low quiz. The best evidence for deciding a student needs additional intervention comes from': ('Intervention decisions should rest on multiple data sources over time, not a single piece of evidence.', {
   "A parent's comment only": 'One parent comment is not enough data.',
   'One test score': 'One test score is not enough data.',
   "A colleague's impression": 'An impression is not data.',
  }),
- 'Student goal setting based on assessment data': ("Setting goals from their own data increases students' ownership and motivation and supports self-regulation.", {
+ 'After a benchmark test, a teacher has each student set a reading goal and track progress. Student goal setting based on assessment data': ("Setting goals from their own data increases students' ownership and motivation and supports self-regulation.", {
   'Is not appropriate for young students': 'Young students can set simple goals too.',
   'Lowers achievement': 'Goal setting tends to raise achievement.',
   'Replaces teaching': "Goal setting supports teaching; it doesn't replace it.",
  }),
- 'FAPE stands for': ('FAPE is Free Appropriate Public Education, which IDEA guarantees to eligible students with disabilities.', {
+ 'A parent at an IEP meeting asks what the school must provide her son under IDEA. FAPE stands for': ('FAPE is Free Appropriate Public Education, which IDEA guarantees to eligible students with disabilities.', {
   'Federal Assessment for Public Education': 'FAPE is not an assessment program.',
   'Fair Academic Placement Evaluation': 'FAPE is not a placement evaluation.',
   'Family Access to Public Education': 'FAPE is not about family access.',
@@ -1185,17 +1185,17 @@ RAT = {
   'Assign homework for the night': 'It is not for assigning homework.',
   'End the lesson on time': "It opens the lesson; it doesn't end it.",
  }),
- 'Universal Design for Learning (UDL) recommends providing multiple means of': ('UDL recommends multiple means of engagement, representation and action and expression, planned from the start.', {
+ 'A teacher plans a lesson so students can read, listen or watch, and show learning in different ways. Universal Design for Learning (UDL) recommends providing multiple means of': ('UDL recommends multiple means of engagement, representation and action and expression, planned from the start.', {
   'Grading': 'Grading is not a UDL principle.',
   'Punishment, reward and testing': 'Punishment, reward and testing are not UDL principles.',
   'Reading, writing and arithmetic': 'The three Rs are not UDL principles.',
  }),
- 'Which activity best fits a concrete operational learner studying fractions?': ('Concrete operational learners understand best with hands-on materials, like folding paper strips and fraction bars.', {
+ 'A third-grade class is beginning a fractions unit. Which activity best fits a concrete operational learner studying fractions?': ('Concrete operational learners understand best with hands-on materials, like folding paper strips and fraction bars.', {
   'Abstract proofs about rational numbers': 'Abstract proofs are too abstract for this stage.',
   'Reading a college textbook': 'A college textbook is far too advanced.',
   'Memorizing rules only': 'Rules alone lack concrete support.',
  }),
- 'A teacher can reduce stereotype threat by': ('Framing challenges as learnable and showing diverse successful role models reduces stereotype threat.', {
+ 'Before a challenging test, a teacher worries that some students may feel their group is expected to do poorly. A teacher can reduce stereotype threat by': ('Framing challenges as learnable and showing diverse successful role models reduces stereotype threat.', {
   'Emphasizing that ability is fixed': 'Stressing fixed ability increases threat.',
   'Announcing group differences before tests': 'Announcing group differences increases threat.',
   'Avoiding feedback': 'Supportive feedback helps reduce threat.',
@@ -1220,7 +1220,7 @@ RAT = {
   'She has a learning disability': 'This pattern is normal for English learners, not evidence of a disability.',
   'She should stop using her home language': 'The home language supports learning English.',
  }),
- "A teacher refuses to provide a student's documented 504 accommodations. This": ('A 504 plan is legally binding under federal law, so refusing documented accommodations violates it.', {
+ "A teacher says she won't give a student the extended time listed in his 504 plan because it seems unfair. This": ('A 504 plan is legally binding under federal law, so refusing documented accommodations violates it.', {
   "Is a teacher's choice": 'Following the plan is not optional.',
   'Is acceptable if the class is large': "Class size doesn't excuse it.",
   'Is required': 'Refusing is not required; providing is.',
@@ -1230,12 +1230,12 @@ RAT = {
   'Laugh it off with the class': 'Laughing it off condones it.',
   'End class early that day': 'Ending class avoids the issue.',
  }),
- 'The primary purpose of a functional behavioral assessment (FBA) is to': ('A functional behavioral assessment identifies the function or purpose of a challenging behavior, which guides the behavior intervention plan.', {
+ 'A student throws materials several times a week, and the team wants to understand why. The primary purpose of a functional behavioral assessment (FBA) is to': ('A functional behavioral assessment identifies the function or purpose of a challenging behavior, which guides the behavior intervention plan.', {
   'Punish behavior': 'An FBA is not punishment.',
   'Rank students': "An FBA doesn't rank students.",
   'Diagnose a disability': "An FBA doesn't diagnose a disability.",
  }),
- 'A student who stutters should be': ('Give a student who stutters time to finish speaking, with patience, and involve the speech-language pathologist if needed.', {
+ 'A second grader stutters during morning share, and classmates start finishing his sentences. A student who stutters should be': ('Give a student who stutters time to finish speaking, with patience, and involve the speech-language pathologist if needed.', {
   'Interrupted and corrected': 'Interrupting increases stress.',
   'Excused from all speaking': 'The student should still take part in speaking.',
   'Laughed at': 'Mocking is never acceptable.',
@@ -1265,7 +1265,7 @@ RAT = {
   'The teacher lectures': 'A lecture is not jigsaw.',
   'Groups compete for points': 'Competition is not the structure of jigsaw.',
  }),
- 'A convergent question has': ('A convergent question narrows to one correct answer.', {
+ 'During a review game, a teacher asks students to name the capital of France. A convergent question like this has': ('A convergent question narrows to one correct answer.', {
   'Only opinion answers': 'Opinion questions are divergent.',
   'Many possible answers': 'Many possible answers is divergent.',
   'No answer': 'A convergent question has an answer.',
@@ -1275,17 +1275,17 @@ RAT = {
   'A multiple-choice test': 'A multiple-choice test is not observation.',
   'A short research paper': 'A research paper is far beyond preschool.',
  }),
- 'A gifted student finishes early and becomes disruptive. The best strategy is': ('Meaningful extension or anchor activities give a gifted student the challenge that addresses the cause of the behavior.', {
+ 'A gifted student finishes every assignment early and then distracts classmates. The best strategy is': ('Meaningful extension or anchor activities give a gifted student the challenge that addresses the cause of the behavior.', {
   'Assign more of the same problems': 'More of the same is busywork.',
   'Punish the student': 'Punishment ignores the cause.',
   'Send the student to the office': 'An office referral ignores the cause.',
  }),
- 'Which classroom practice best supports a sense of belonging?': ('Learning names and interests and building community routines supports a sense of belonging.', {
+ 'A new student says she feels invisible in her middle school classes. Which classroom practice best supports a sense of belonging?': ('Learning names and interests and building community routines supports a sense of belonging.', {
   'Ignoring student backgrounds': 'Ignoring backgrounds weakens belonging.',
   'Seating by test scores': 'Seating by scores can isolate students.',
   'Strict silence all day': 'Silence all day limits community.',
  }),
- 'Gradual release of responsibility is often summarized as': ('Gradual release is summarized as "I do, we do, you do": responsibility shifts from teacher to students.', {
+ 'A teacher models a new strategy, practices it with the class, then has students try it alone. Gradual release of responsibility is often summarized as': ('Gradual release is summarized as "I do, we do, you do": responsibility shifts from teacher to students.', {
   "'Read, write, repeat'": '"Read, write, repeat" is not the model.',
   "'You do, we do, I do'": '"You do, we do, I do" is reversed.',
   "'Test, test, test'": 'Constant testing is not the model.',
@@ -1300,12 +1300,12 @@ RAT = {
   'Grades on a report card': 'Report card grades are not anecdotal notes.',
   'Scores on a unit test': 'Test scores are not anecdotal notes.',
  }),
- 'A student with ADHD who does not need specialized instruction but needs preferential seating and extended time most likely receives services under': ('A student who needs accommodations but not specially designed instruction typically has a Section 504 plan.', {
+ 'A student with ADHD needs preferential seating and extended time but no specialized instruction. This student most likely receives services under': ('A student who needs accommodations but not specially designed instruction typically has a Section 504 plan.', {
   'IDEA only': 'IDEA services are for students who need specialized instruction.',
   'Title I': 'Title I funds schools serving low-income students.',
   'FERPA': 'FERPA protects student records.',
  }),
- 'A student with a hearing impairment would most likely benefit from': ('Seating near the speaker, captions and visual supports improve access to spoken information for a student with a hearing impairment.', {
+ 'A new student in a seventh-grade class has a hearing impairment and uses hearing aids. A student with a hearing impairment would most likely benefit from': ('Seating near the speaker, captions and visual supports improve access to spoken information for a student with a hearing impairment.', {
   'Seating at the back': 'The back of the room is harder to hear.',
   'Faster talking': 'Faster talking is harder to follow.',
   'Only oral instruction': 'Oral-only instruction is hardest to access.',
@@ -1320,7 +1320,7 @@ RAT = {
   'Matters only for wealthy families': 'The link held across family backgrounds.',
   'Harms student achievement': 'The review found benefits, not harm.',
  }),
- "'Classify these animals as mammals or reptiles' is primarily": ("In the revised Bloom's taxonomy, classifying is part of Understand.", {
+ "In a science center, students sort animal cards into mammals and reptiles. In Bloom's taxonomy, 'Classify these animals as mammals or reptiles' is primarily": ("In the revised Bloom's taxonomy, classifying is part of Understand.", {
   'Remember': 'Remember is recall without sorting.',
   'Create': 'Create makes something new.',
   'Evaluate': 'Evaluate makes judgments.',
@@ -1335,7 +1335,7 @@ RAT = {
   'Fill in answer bubbles': 'Bubbling answers is selected response.',
   'Memorize facts for recall': 'Memorizing facts is recall.',
  }),
- 'Which statement about intelligence is most consistent with research?': ('Research shows abilities can grow with effort, good strategies and support; heredity and environment both matter.', {
+ "A student says she was born bad at writing and can't improve. Which statement about intelligence is most consistent with research?": ('Research shows abilities can grow with effort, good strategies and support; heredity and environment both matter.', {
   'Intelligence is completely fixed and unchangeable': 'Intelligence is not completely fixed.',
   'Only genetics matters': 'Environment matters as well as genetics.',
   'Intelligence tests measure everything about learning': 'Intelligence tests measure only part of learning.',
@@ -1350,7 +1350,7 @@ RAT = {
   'How fast the lesson went': "Speed doesn't show learning.",
   'How tired the teacher felt': "The teacher's fatigue doesn't show learning.",
  }),
- 'The Premack principle uses': ('The Premack principle uses a preferred activity to reinforce a less preferred one: "First finish your math, then free reading."', {
+ 'A teacher tells a student he can use the computer after he finishes his spelling practice. The Premack principle uses': ('The Premack principle uses a preferred activity to reinforce a less preferred one: "First finish your math, then free reading."', {
   'Token removal': 'Token removal is response cost, not Premack.',
   'Punishment to reduce behavior': 'Premack increases behavior; it is not punishment.',
   'Peer tutoring': 'Peer tutoring is an instructional strategy.',
@@ -1360,7 +1360,7 @@ RAT = {
   'Give them after the task starts': 'Directions given after the task starts come too late.',
   'Say them once, quickly': 'Saying them once quickly leaves students unclear.',
  }),
- 'Response to Intervention (RTI) or MTSS typically begins with': ('RTI and MTSS begin with high-quality core instruction and universal screening for all students (Tier 1).', {
+ 'A school is setting up a new system to catch reading problems early. Response to Intervention (RTI) or MTSS typically begins with': ('RTI and MTSS begin with high-quality core instruction and universal screening for all students (Tier 1).', {
   'Immediate special education placement': 'Special education placement comes only after evaluation.',
   'Retention': 'Retention is not part of MTSS.',
   'Private tutoring': 'Private tutoring is not the first step.',
@@ -1370,7 +1370,7 @@ RAT = {
   'Violating school policy': 'It does not violate policy.',
   'Avoiding lesson planning': 'It still requires planning to link to goals.',
  }),
- 'New Jersey v. T.L.O. (1985) established that school searches require': ('New Jersey v. T.L.O. (1985) held that school officials need only reasonable suspicion, not probable cause, to search a student.', {
+ "A principal searches a student's backpack after a teacher reports seeing what looked like a vape. New Jersey v. T.L.O. (1985) established that school searches require": ('New Jersey v. T.L.O. (1985) held that school officials need only reasonable suspicion, not probable cause, to search a student.', {
   'No justification': 'Some justification is required.',
   'Probable cause and a warrant': 'Schools need only reasonable suspicion, not probable cause and a warrant.',
   'Parent permission': 'Parent permission is not required.',
@@ -1390,7 +1390,7 @@ RAT = {
   'A one-time survey': 'It is a cycle, not a one-time survey.',
   'Reading an article': 'Reading an article is not research.',
  }),
- 'The SAMR model describes technology use as': ("Puentedura's SAMR model: Substitution, Augmentation, Modification, Redefinition.", {
+ 'A teacher reflects on how a new app changes her lessons, from simple swaps to brand-new tasks. The SAMR model describes technology use as': ("Puentedura's SAMR model: Substitution, Augmentation, Modification, Redefinition.", {
   'Speed, accuracy, memory, recall': 'These words are not SAMR.',
   'Standards, assessment, management, reflection': 'These words are not SAMR.',
   'Simple, average, mid, rich': 'These words are not SAMR.',
@@ -1405,7 +1405,7 @@ RAT = {
   'To label students permanently': 'Labeling students permanently is a misuse.',
   'In place of classroom data': "State results don't replace classroom data.",
  }),
- "When a student's IEP specifies testing accommodations, a teacher must": ('IEP testing accommodations must be provided on classroom assessments as written.', {
+ "A student's IEP lists read-aloud and extended time for tests. A teacher is giving a unit test next week. When a student's IEP specifies testing accommodations, a teacher must": ('IEP testing accommodations must be provided on classroom assessments as written.', {
   'Decide whether they are needed each time': "The teacher doesn't decide each time; the IEP does.",
   'Provide them only on state tests': 'They apply to classroom tests too.',
   "Ask other students' permission": "Other students' permission is never involved.",
@@ -1415,7 +1415,7 @@ RAT = {
   'Do the same thing': 'Joining in is unethical.',
   'Post about it online': 'Posting online is not the proper process.',
  }),
- 'Which strategy most helps move information into long-term memory?': ('Elaboration, connecting new information to prior knowledge, strengthens long-term memory.', {
+ 'A teacher wants students to remember new vocabulary for months, not days. Which strategy most helps move information into long-term memory?': ('Elaboration, connecting new information to prior knowledge, strengthens long-term memory.', {
   'Rereading once': 'Rereading once is a weak strategy.',
   'Listening passively': 'Passive listening is weak.',
   'Highlighting everything': 'Highlighting everything is weak.',
@@ -1430,7 +1430,7 @@ RAT = {
   'No link to the curriculum': 'Trips should link to the curriculum.',
   'No supervision plan': 'A supervision plan is required for safety.',
  }),
- "Bruner's three modes of representation, in order, are": ("Bruner's modes of representation, in order: enactive (action), iconic (images), symbolic (language and symbols).", {
+ "A teacher moves from blocks, to pictures, to numbers when teaching place value. Bruner's three modes of representation, in order, are": ("Bruner's modes of representation, in order: enactive (action), iconic (images), symbolic (language and symbols).", {
   'Iconic, symbolic, enactive': 'Iconic comes after enactive.',
   'Symbolic, enactive, iconic': 'Symbolic comes last.',
   'Concrete, pictorial, abstract only for adults': "Bruner's terms are enactive, iconic and symbolic, and they apply to learners of all ages.",
@@ -1445,12 +1445,12 @@ RAT = {
   'National averages': 'Comparing with national averages is norm-referenced.',
   'A grading curve': 'A curve compares students with each other.',
  }),
- 'A student reads because she loves stories. This is': ('Reading because she loves stories is intrinsic motivation: interest in the activity itself.', {
+ 'A fifth grader reads every night because she loves stories, not for points or prizes. This is': ('Reading because she loves stories is intrinsic motivation: interest in the activity itself.', {
   'Extrinsic motivation': 'Extrinsic motivation comes from outside rewards.',
   'Negative reinforcement': 'Negative reinforcement removes something unpleasant.',
   'Learned helplessness': 'Learned helplessness is giving up after repeated failure.',
  }),
- 'Which practice best supports English learners in content classes?': ('Visuals, sentence frames, vocabulary instruction and structured partner talk support both content and language for English learners.', {
+ 'A science teacher has several English learners at intermediate proficiency. Which practice best supports English learners in content classes?': ('Visuals, sentence frames, vocabulary instruction and structured partner talk support both content and language for English learners.', {
   'Only lecturing faster': 'Faster lecturing hurts comprehension.',
   'Forbidding the home language': 'The home language supports learning.',
   'Seating them alone': 'Isolation reduces language practice.',
@@ -1465,7 +1465,7 @@ RAT = {
   "Ignoring students' feelings": 'Ignoring feelings is not supportive.',
   'Removing recess time': 'Removing recess removes a way to regulate.',
  }),
- 'An exit ticket at the end of a lesson is primarily': ('An exit ticket is formative: it checks understanding to plan the next lesson.', {
+ 'At the end of a lesson, students answer one question on a slip of paper that the teacher uses to plan tomorrow. An exit ticket at the end of a lesson is primarily': ('An exit ticket is formative: it checks understanding to plan the next lesson.', {
   'Summative': 'Summative assessment comes at the end of a unit.',
   'Norm-referenced': "Exit tickets don't compare students to a norm group.",
   'Standardized': 'Exit tickets are teacher-made, not standardized.',
@@ -1505,17 +1505,17 @@ RAT = {
   'More teacher talk time': 'It increases student talk.',
   'Replacing assessment': 'It is a discussion structure, not a replacement for assessment.',
  }),
- 'Which best describes inclusion?': ('Inclusion means students with disabilities learn in general education classrooms with the supports they need.', {
+ 'A parent asks what it means that her daughter with a disability is in an inclusive classroom. Which best describes inclusion?': ('Inclusion means students with disabilities learn in general education classrooms with the supports they need.', {
   'Students with disabilities attend some field trips': 'Inclusion is much more than field trips.',
   'Separate classrooms for all students with IEPs': 'Separate classrooms are not inclusion.',
   'Eliminating special education': 'Special education services continue in inclusion.',
  }),
- 'Which instructional practice best reflects a social constructivist view of learning?': ('Social constructivism (Vygotsky) emphasizes learning through social interaction, such as discussing and justifying solutions with peers.', {
+ 'A teacher wants her math lessons to reflect a social constructivist view of learning. Which instructional practice best reflects this view?': ('Social constructivism (Vygotsky) emphasizes learning through social interaction, such as discussing and justifying solutions with peers.', {
   'Silent independent drill only': 'Silent drill has no social interaction.',
   'Lecture with no questions': 'A lecture without questions has no interaction.',
   'Memorizing definitions alone': 'Memorizing alone has no interaction.',
  }),
- 'Metacognition refers to': ("Metacognition is thinking about one's own thinking: planning, monitoring and evaluating learning.", {
+ 'During a test, a student stops to check whether her strategy is working. Metacognition refers to': ("Metacognition is thinking about one's own thinking: planning, monitoring and evaluating learning.", {
   'Memorizing facts': 'Memorizing is not metacognition.',
   'Physical development': 'Physical development is unrelated.',
   'Social skills': 'Social skills are a different area.',
@@ -1555,7 +1555,7 @@ RAT = {
   'Rereading notes again and again': 'Rereading notes is not interleaving.',
   'Cramming the night before a test': 'Cramming is massed practice.',
  }),
- "Bruner's spiral curriculum means that": ("Bruner's spiral curriculum revisits key ideas at increasing levels of complexity over time.", {
+ "A district designs a curriculum in which fractions return in grades 3, 4 and 5 at deeper levels. Bruner's spiral curriculum means that": ("Bruner's spiral curriculum revisits key ideas at increasing levels of complexity over time.", {
   'Topics are taught once and never revisited': 'Topics are revisited, not taught once.',
   'Students move in a circle around the room': 'The spiral is about content, not movement.',
   'Only experts design curricula': 'The idea is about structure, not who designs it.',
@@ -1575,22 +1575,22 @@ RAT = {
   'Waste instructional time': 'Quick choices take little time.',
   'Cause the teacher to lose control': 'The teacher sets the options, so control stays with the teacher.',
  }),
- 'Technology use in instruction is most effective when it': ('Technology helps most when it serves a clear learning goal.', {
+ 'A school buys tablets, and teachers ask how to use them well. Technology use in instruction is most effective when it': ('Technology helps most when it serves a clear learning goal.', {
   'Is used all day': "Using it all day doesn't make it effective.",
   'Is used for its own sake': "Technology for its own sake doesn't improve learning.",
   'Replaces the teacher': "Technology supports the teacher; it doesn't replace instruction.",
  }),
- 'A test given at the start and end of a unit allows the teacher to measure': ('A pretest and posttest on the same unit let the teacher measure growth.', {
+ 'A teacher gives the same short test on the first and last days of a unit. A test given at the start and end of a unit allows the teacher to measure': ('A pretest and posttest on the same unit let the teacher measure growth.', {
   'Attendance': "Tests don't measure attendance.",
   'Only final achievement': 'Two points in time show growth, not only final achievement.',
   'Reliability': 'Reliability is about consistency of a test, not growth.',
  }),
- 'Allowing students to retake an assessment after additional learning reflects the idea that': ('Retakes after more learning reflect the idea that grades should show current mastery.', {
+ 'A teacher lets students who score low on a test relearn the material and retake it. Allowing retakes after additional learning reflects the idea that': ('Retakes after more learning reflect the idea that grades should show current mastery.', {
   'Students should never be challenged': 'Retakes still challenge students.',
   'Effort is all that matters': 'Retakes focus on mastery, not effort alone.',
   "Tests don't matter": 'Tests still matter; they are given again.',
  }),
- 'Giving large tangible rewards for an activity students already enjoy may': ('Large tangible rewards for an already enjoyable activity can reduce intrinsic interest: the overjustification effect.', {
+ 'Students in a class already love free reading. The teacher plans to pay them with prizes for each book. Giving large tangible rewards for an activity students already enjoy may': ('Large tangible rewards for an already enjoyable activity can reduce intrinsic interest: the overjustification effect.', {
   'Increase intrinsic motivation': 'Large rewards can lower interest, not raise it.',
   'Have no effect ever': 'Research shows clear effects.',
   'Teach metacognition': "Rewards don't teach metacognition.",
@@ -1605,12 +1605,12 @@ RAT = {
   'Speak only when called on': 'Students talk to each other, not only when called on.',
   'Avoid any disagreement': 'Respectful disagreement is part of accountable talk.',
  }),
- 'A student writes on a desk. A logical consequence is': ('Cleaning the desk is a logical consequence because it relates directly to writing on it.', {
+ 'A student draws on his desk with a marker during a lesson. The teacher wants a response related to the behavior. A logical consequence is': ('Cleaning the desk is a logical consequence because it relates directly to writing on it.', {
   'Calling him names': 'Name-calling is demeaning.',
   'Missing recess for a week': 'A week without recess is unrelated and harsh.',
   'Extra math homework': 'Extra math homework is unrelated.',
  }),
- 'A teacher posts a chart ranking students by test scores. The main concern is': ('Public rankings can harm motivation, especially for lower scorers, and may violate privacy norms.', {
+ 'A teacher posts a chart on the wall ranking every student by test score. The main concern is': ('Public rankings can harm motivation, especially for lower scorers, and may violate privacy norms.', {
   'It increases learning for all': "Rankings don't help all students learn.",
   'It is required': 'No rule requires it.',
   'It is formative': "A ranking chart doesn't guide instruction, so it isn't formative.",
@@ -1640,7 +1640,7 @@ RAT = {
   'They cannot measure knowledge': 'They can measure much knowledge.',
   'They are unreliable to score': 'They are scored reliably.',
  }),
- 'A student whose family moves often has gaps in skills. The first step is': ('Assess first to find the specific gaps, then plan targeted support.', {
+ 'A student whose family has moved four times in two years arrives with gaps in math skills. The first step is': ('Assess first to find the specific gaps, then plan targeted support.', {
   'Assume a disability': 'Gaps from moving are not a disability.',
   'Place the student in a lower grade': 'Placement should follow assessed needs.',
   'Ignore the gaps': 'Gaps need support.',
@@ -1655,7 +1655,7 @@ RAT = {
   'Reading slides aloud word for word': 'Reading slides aloud is passive.',
   'Assigning notes for homework': "Notes for homework don't engage students during class.",
  }),
- 'Which statement about emotions and learning is most accurate?': ('High anxiety uses up working memory that would otherwise go to learning.', {
+ 'A student freezes during math tests even though she knows the material in class. Which statement about emotions and learning is most accurate?': ('High anxiety uses up working memory that would otherwise go to learning.', {
   'Emotions have no effect on learning': 'Emotions do affect learning.',
   'Emotions matter only in preschool': 'Emotions affect learners of all ages.',
   'Stress always improves performance': 'High stress tends to hurt performance.',
@@ -1665,7 +1665,7 @@ RAT = {
   'Teaching only about holidays': 'It is much more than holidays.',
   'Lowering expectations': 'Expectations stay high.',
  }),
- 'Section 504 of the Rehabilitation Act protects students who': ("Section 504 protects students with a physical or mental impairment that substantially limits a major life activity. This is broader than IDEA's eligibility categories.", {
+ 'A student with diabetes needs snacks and breaks during the day but no specialized instruction. Section 504 of the Rehabilitation Act protects students who': ("Section 504 protects students with a physical or mental impairment that substantially limits a major life activity. This is broader than IDEA's eligibility categories.", {
   'Need specialized instruction only': 'Section 504 covers impairments even when no specialized instruction is needed.',
   'Are gifted': 'Giftedness is not a disability.',
   'Are English learners only': 'English learner status alone is not a disability.',
@@ -1715,7 +1715,7 @@ RAT = {
   'Always being standardized': 'Authentic tasks need not be standardized.',
   'Having no criteria': 'Authentic tasks still need clear criteria.',
  }),
- 'Which is the best way to increase the value students place on a task?': ("Showing how a task connects to students' lives and goals increases its value (utility value).", {
+ 'Students in an eighth-grade class see no point in learning percentages. Which is the best way to increase the value students place on a task?': ("Showing how a task connects to students' lives and goals increases its value (utility value).", {
   'Grade it more harshly': "Harsh grading doesn't add value.",
   'Make it longer': "Making it longer doesn't add value.",
   'Give no explanation': 'Explaining relevance builds value.',
@@ -1725,7 +1725,7 @@ RAT = {
   '6 years': 'By 6 years, children speak in full sentences.',
   '4 years': 'By 4 years, children use complex sentences.',
  }),
- 'Which co-teaching model involves each teacher instructing half the class on the same content?': ('In parallel teaching, each teacher teaches half the class the same content, which lowers the student-teacher ratio.', {
+ 'A co-teaching pair splits the class in half, and each teacher teaches the same lesson to one group. Which co-teaching model is this?': ('In parallel teaching, each teacher teaches half the class the same content, which lowers the student-teacher ratio.', {
   'Alternative teaching': 'In alternative teaching, one teacher works with a small group.',
   'One teach, one observe': 'In one teach, one observe, one teacher watches.',
   'Team teaching': 'In team teaching, both teach the whole class together.',
@@ -1735,7 +1735,7 @@ RAT = {
   "The teacher's clothing choices": 'Clothing is unrelated.',
   'Keeping up with new trends': 'Trends are unrelated.',
  }),
- 'Basic interpersonal communication skills (BICS) typically develop': ('Cummins found social language (BICS) often develops in 1-3 years, while academic language (CALP) can take 5-7 years or more.', {
+ 'An English learner chats easily with classmates at recess but struggles with science texts. Basic interpersonal communication skills (BICS) typically develop': ('Cummins found social language (BICS) often develops in 1-3 years, while academic language (CALP) can take 5-7 years or more.', {
   'More slowly than CALP': 'BICS develop faster than CALP.',
   'Never for English learners': 'English learners do develop BICS.',
   'Only through reading': 'BICS develop mainly through social talk.',
@@ -1775,7 +1775,7 @@ RAT = {
   "Only last year's grades": "Last year's grades alone are limited.",
   'Rumors from colleagues': 'Rumors are not data.',
  }),
- "Research on matching instruction to 'learning styles' (visual, auditory, kinesthetic) has found": ('Reviews such as Pashler and colleagues (2008) found little evidence that matching instruction to learning styles improves learning.', {
+ "A parent asks that her son be taught only with pictures because she believes he is a visual learner. Research on matching instruction to 'learning styles' (visual, auditory, kinesthetic) has found": ('Reviews such as Pashler and colleagues (2008) found little evidence that matching instruction to learning styles improves learning.', {
   'Strong evidence it improves learning': 'The evidence is weak.',
   'It works only in math': 'There is no subject-specific support.',
   'It is required by IDEA': "IDEA doesn't require learning-style matching.",
@@ -1790,7 +1790,7 @@ RAT = {
   'It gives reliable scores': 'Reliability is not the issue.',
   'It is norm-referenced': 'Being norm-referenced is not the issue.',
  }),
- "Asking students to design an experiment to test which paper towel absorbs most is at which Bloom's level?": ("Designing an experiment produces something new, which is Create in Bloom's revised taxonomy.", {
+ "In a science unit, students design an experiment to test which paper towel absorbs the most water. At which Bloom's level is this task?": ("Designing an experiment produces something new, which is Create in Bloom's revised taxonomy.", {
   'Remember': 'Remember is recalling facts.',
   'Understand': 'Understand is explaining.',
   'Apply': 'Apply is using a known procedure.',
@@ -1810,7 +1810,7 @@ RAT = {
   'Only parents must act': 'Schools must act, not only parents.',
   'Act only if injury occurs': 'Teachers must act before an injury occurs.',
  }),
- "Bandura's four processes of observational learning are attention, retention, reproduction and": ('Bandura named attention, retention, reproduction and motivation. The learner must be motivated to perform what was observed.', {
+ "A student watches a classmate solve a puzzle, remembers the steps and tries them. Bandura's four processes of observational learning are attention, retention, reproduction and": ('Bandura named attention, retention, reproduction and motivation. The learner must be motivated to perform what was observed.', {
   'Assimilation': 'Assimilation is a Piaget term.',
   'Punishment': "Punishment is not one of Bandura's four processes.",
   'Equilibration': 'Equilibration is a Piaget term.',
@@ -1820,7 +1820,7 @@ RAT = {
   'Lecture only': 'Rows or a horseshoe suit lecture better.',
   'Silent work': 'Clusters invite talk, not silent work.',
  }),
- 'Which is an example of an asset-based view of students?': ("An asset-based view sees students' languages, experiences and strengths as resources to build on.", {
+ 'A teaching team meets to discuss a new group of English learners. Which is an example of an asset-based view of students?': ("An asset-based view sees students' languages, experiences and strengths as resources to build on.", {
   "'These students lack everything.'": '"Lack everything" is a deficit view.',
   "'Their families don't care.'": 'Blaming families is a deficit view.',
   "'They can't handle rigor.'": "Assuming they can't handle rigor is a deficit view.",
@@ -1830,7 +1830,7 @@ RAT = {
   'Have no research support': 'It has strong research support.',
   'Work only in high school': 'It is used across grade levels, often in elementary school.',
  }),
- "In Vygotsky's theory, children talking aloud to themselves while solving a puzzle is": ('Vygotsky saw private speech as a tool children use to guide their own thinking. It later becomes inner speech.', {
+ "A kindergartner mutters, 'This piece goes here, no, here,' while doing a puzzle. In Vygotsky's theory, children talking aloud to themselves while solving a puzzle is": ('Vygotsky saw private speech as a tool children use to guide their own thinking. It later becomes inner speech.', {
   'A sign of a learning disability': 'Private speech is normal, not a sign of a disability.',
   'Evidence of formal operations': "Talking to oneself doesn't show formal operations.",
   'Egocentric speech that should be stopped': 'Vygotsky saw it as helpful, not something to stop.',
@@ -1840,7 +1840,7 @@ RAT = {
   'Concrete operational thinking': 'Concrete operational children reason logically about real objects.',
   'Hypothetico-deductive reasoning': 'Hypothetico-deductive reasoning belongs to formal operations.',
  }),
- 'When a teacher shares assessment results with students, the focus should be on': ('Sharing results should focus on what students learned and their next steps, so results guide learning.', {
+ 'A teacher hands back graded essays and plans to discuss them with each student. When a teacher shares assessment results with students, the focus should be on': ('Sharing results should focus on what students learned and their next steps, so results guide learning.', {
   'Their rank': "Rank doesn't tell students what to do next.",
   'Who failed': 'Naming who failed is harmful and breaks privacy.',
   'Comparisons with siblings': 'Comparing with siblings is irrelevant and harmful.',
@@ -1860,7 +1860,7 @@ RAT = {
   'Zero tolerance and nothing else': 'Zero tolerance is the opposite of PBIS.',
   'Punishment as the first step': 'PBIS starts with prevention, not punishment.',
  }),
- "Which is an example of a student's internal motivation being supported?": ('Meaningful choice supports autonomy, one of the three needs in self-determination theory, which builds internal motivation.', {
+ "A teacher wants students to stay motivated during a long research unit without rewards. Which is an example of a student's internal motivation being supported?": ('Meaningful choice supports autonomy, one of the three needs in self-determination theory, which builds internal motivation.', {
   'Paying for grades': 'Paying for grades is an external reward.',
   'Threatening detention': 'Threats are external pressure.',
   'Public ranking': 'Public ranking is external pressure.',
@@ -1870,7 +1870,7 @@ RAT = {
   'Students like the test': "Liking a test doesn't make it valid.",
   'The test is long': "Length can help reliability, but it doesn't make items match content.",
  }),
- "Krashen's idea of comprehensible input suggests that language is acquired when learners": ('Krashen held that people acquire language from input they understand that is slightly beyond their level (i+1).', {
+ "A teacher plans lessons for beginning English learners and wants them to understand most of what they hear. Krashen's idea of comprehensible input suggests that language is acquired when learners": ('Krashen held that people acquire language from input they understand that is slightly beyond their level (i+1).', {
   'Hear only native-speed speech': 'Native-speed speech may not be understood.',
   'Remain silent': "Silence alone isn't enough; understandable input is what matters.",
   'Memorize grammar rules only': 'Memorizing rules is learning about language, not acquiring it.',
@@ -1885,7 +1885,7 @@ RAT = {
   'Are not effective': 'Roles are an effective, common structure.',
   'Replace the task': "Roles support the task; they don't replace it.",
  }),
- 'IDEA guarantees parents of students with disabilities the right to': ('IDEA makes parents members of the IEP team with the right to take part in meetings and decisions.', {
+ "A parent asks what role she will have in planning her son's special education services. IDEA guarantees parents of students with disabilities the right to": ('IDEA makes parents members of the IEP team with the right to take part in meetings and decisions.', {
   'Write the IEP alone': 'The IEP is written by the team, not parents alone.',
   'Choose any private school at public expense in all cases': 'Private placement at public expense applies only in certain cases.',
   'Waive evaluations for others': 'Parents have rights over their own child, not others.',
@@ -1900,7 +1900,7 @@ RAT = {
   'Following class rules': 'Following rules is behavioral.',
   'Attendance': 'Attendance is not engagement.',
  }),
- "'Judge which argument is better supported and justify your choice' is at the level of": ("Judging which argument is better, using criteria, is Evaluate in Bloom's revised taxonomy.", {
+ "In a debate unit, students judge which of two arguments is better supported and explain why. In Bloom's taxonomy, this task is at the level of": ("Judging which argument is better, using criteria, is Evaluate in Bloom's revised taxonomy.", {
   'Remember': 'Remember is recalling facts.',
   'Apply': 'Apply is using a procedure.',
   'Understand': 'Understand is explaining.',
@@ -1920,7 +1920,7 @@ RAT = {
   'Students misbehave for no reason': 'Behavior usually serves a function.',
   'Management is unrelated to teaching': 'Management and teaching are closely linked.',
  }),
- 'In the 5E model, students first investigate a phenomenon hands-on during': ('In the 5E model (Engage, Explore, Explain, Elaborate, Evaluate), students investigate hands-on during Explore, before formal explanation.', {
+ 'A science class starts a 5E lesson by measuring how far toy cars roll down ramps. In the 5E model, students first investigate a phenomenon hands-on during': ('In the 5E model (Engage, Explore, Explain, Elaborate, Evaluate), students investigate hands-on during Explore, before formal explanation.', {
   'Engage': 'Engage hooks interest.',
   'Explain': 'Explain comes after exploring.',
   'Evaluate': 'Evaluate comes last.',
@@ -1940,7 +1940,7 @@ RAT = {
   'A true/false test on safety': 'A true/false safety test tests recall.',
   'A spelling test of science words': "A spelling test doesn't measure the skill.",
  }),
- 'Taking away points for talking out is an example of': ('Taking away points to decrease a behavior is response cost, a form of negative punishment.', {
+ 'A teacher uses a point system and takes away a point each time a student talks out of turn. Taking away points for talking out is an example of': ('Taking away points to decrease a behavior is response cost, a form of negative punishment.', {
   'Negative reinforcement': 'Negative reinforcement increases behavior.',
   'Positive reinforcement': 'Nothing pleasant is added.',
   'Shaping': 'Shaping reinforces steps toward a goal.',
@@ -1965,7 +1965,7 @@ RAT = {
   'Religion and nothing else': 'Religion is not a Title VI category.',
   'Sex in school programs': 'Sex discrimination is covered by Title IX.',
  }),
- 'The mode of 70, 80, 80, 90, 100 is': ('The mode is the most frequent score. 80 appears twice.', {
+ 'A teacher reviews five quiz scores: 70, 80, 80, 90 and 100. The mode of 70, 80, 80, 90, 100 is': ('The mode is the most frequent score. 80 appears twice.', {
   '84': '84 is the mean.',
   '90': '90 appears once.',
   '70': '70 appears once.',
@@ -1980,7 +1980,7 @@ RAT = {
   'To give a grade for the day': 'It is formative, not a grade.',
   'It is not needed at all': 'It is needed.',
  }),
- 'The mean of the scores 70, 80, 90, 90, 100 is': ('The mean is the sum divided by the count: 430 / 5 = 86.', {
+ 'A teacher averages five quiz scores for a student: 70, 80, 90, 90 and 100. The mean of the scores 70, 80, 90, 90, 100 is': ('The mean is the sum divided by the count: 430 / 5 = 86.', {
   '80': '80 is not the average.',
   '90': '90 is the mode and median.',
   '30': '30 is the range.',
