@@ -360,7 +360,7 @@ RAT = {
   'Follow best practice for twice-exceptional students': 'Best practice for twice-exceptional students looks at the full profile.',
   'Diagnose the disability on its own': "An IQ score doesn't diagnose a learning disability.",
  }),
- 'Gifted educators should participate in policy development by': ('Educators shape policy by serving on committees, sharing research and giving input during public comment, bringing practical expertise.', {
+ 'A state board is revising its gifted rules and invites comments. Gifted educators should participate in policy development by': ('Educators shape policy by serving on committees, sharing research and giving input during public comment, bringing practical expertise.', {
   'Avoiding involvement': 'Educators bring practical expertise policy needs.',
   'Opposing all change': 'Blanket opposition is not constructive participation.',
   'Only voting': 'Voting alone misses committees and public comment.',
@@ -370,12 +370,12 @@ RAT = {
   'Length of the final work': "Length isn't quality.",
   'Spelling in the final work': 'Spelling is too narrow a focus.',
  }),
- "A gifted education teacher's professional growth is supported by": ('Professional growth comes from ongoing learning, membership in groups like NAGC and state associations, and reflection on practice.', {
+ "A gifted teacher in her second year wants to keep improving. A gifted education teacher's professional growth is supported by": ('Professional growth comes from ongoing learning, membership in groups like NAGC and state associations, and reflection on practice.', {
   'One-time training': 'One-time training cannot keep a practitioner current.',
   'Avoiding research': 'Research is central to professional growth.',
   'Working alone': 'Professional communities and colleagues support growth.',
  }),
- 'When a school lacks gifted services, an educator can': ('Even without formal services, a teacher can advocate with data and research and differentiate in her own classroom now.', {
+ 'A teacher moves to a school that offers no gifted services. When a school lacks gifted services, an educator can': ('Even without formal services, a teacher can advocate with data and research and differentiate in her own classroom now.', {
   'Recommend private school only': 'Recommending private school does not serve the students who stay.',
   'Wait for the state': 'Teachers can act now through advocacy and differentiation.',
   'Ignore gifted students': 'Gifted students still need appropriate instruction.',
@@ -395,7 +395,7 @@ RAT = {
   'Remedial instruction': "Remedial instruction isn't a gifted class.",
   'Special education services': 'Special education is a different service.',
  }),
- 'Gifted educators should keep current on research by': ('Keeping current means reading research journals like Gifted Child Quarterly and attending professional conferences.', {
+ 'A gifted specialist wants her practice to reflect current findings. Gifted educators should keep current on research by': ('Keeping current means reading research journals like Gifted Child Quarterly and attending professional conferences.', {
   'Following social media trends': 'Social media trends are not reliable evidence.',
   'Relying only on preservice training': 'Preservice training becomes outdated.',
   'Avoiding research': 'Avoiding research leaves practice out of date.',
@@ -425,7 +425,7 @@ RAT = {
   'Lecture only': "Lecture alone isn't inquiry.",
   'Memorization tests': "Memorization tests aren't inquiry.",
  }),
- 'Confidentiality of gifted identification data means': ("Under FERPA, identification data are shared only with those who have a legitimate educational interest, plus the student's own parents.", {
+ 'A coach asks a gifted teacher which of his players are in the gifted program. Confidentiality of gifted identification data means': ("Under FERPA, identification data are shared only with those who have a legitimate educational interest, plus the student's own parents.", {
   'Sharing with all students': 'Classmates have no legitimate educational interest.',
   'Posting it publicly': 'Public posting violates FERPA and confidentiality.',
   'Sharing with any parent': "Only the student's own parents have access rights.",
@@ -495,12 +495,12 @@ RAT = {
   'Blunt feedback to build resilience': 'Harshness can deepen distress.',
   'Praise focused on their intelligence': 'Ability praise discourages risk.',
  }),
- 'Chronic stress from high expectations may cause gifted students to': ('Chronic stress from high expectations can lead to burnout or disengagement. Balanced expectations and support protect wellbeing.', {
+ 'A gifted junior takes six advanced courses and seems exhausted and withdrawn. Chronic stress from high expectations may cause gifted students to': ('Chronic stress from high expectations can lead to burnout or disengagement. Balanced expectations and support protect wellbeing.', {
   'Need less support': 'Stressed students need more support.',
   'Always perform better': 'Chronic stress tends to harm performance over time.',
   'Become more creative': 'Chronic stress does not reliably increase creativity.',
  }),
- "When a gifted student's needs conflict with school policy, the teacher should": ('When needs conflict with policy, the professional path is to advocate through proper channels using evidence.', {
+ "A district policy bars a gifted sixth grader from taking eighth-grade math. When a gifted student's needs conflict with school policy, the teacher should": ('When needs conflict with policy, the professional path is to advocate through proper channels using evidence.', {
   'Ignore policy': "Ignoring policy undermines the process and the teacher's credibility.",
   'Break the rules': 'Breaking rules is not professional advocacy.',
   'Do nothing': "Doing nothing leaves the student's needs unmet.",
@@ -530,7 +530,7 @@ RAT = {
   'Being told giftedness needs no support': 'Gifted children do need support.',
   'Being left out of decisions': 'Families should be partners in decisions.',
  }),
- 'Gifted education teachers should advocate by': ("Advocacy means informing families, colleagues and leaders about gifted students' needs and evidence-based practices.", {
+ 'A gifted teacher learns that her district may cut gifted services next year. Gifted education teachers should advocate by': ("Advocacy means informing families, colleagues and leaders about gifted students' needs and evidence-based practices.", {
   'Lobbying for their own salaries only': 'Advocacy in this context is on behalf of students.',
   'Avoiding policy discussions': 'Advocacy requires engaging with policy.',
   'Opposing general education': 'Effective advocacy works with general education.',
@@ -540,7 +540,7 @@ RAT = {
   'Multiple-choice tests on readings': "It isn't multiple-choice testing.",
   'Phonics drills': "It isn't phonics.",
  }),
- 'Research-based practice in gifted education requires teachers to': ('Research-based practice means weighing evidence and choosing practices that research supports, informed by experience.', {
+ "A vendor promises that its program will boost gifted students' creativity. Research-based practice in gifted education requires teachers to": ('Research-based practice means weighing evidence and choosing practices that research supports, informed by experience.', {
   'Avoid research': 'Research-based practice requires engaging with research.',
   'Use popular trends': 'Popularity is not evidence.',
   'Use only personal experience': 'Experience matters but should be informed by evidence.',
@@ -610,7 +610,7 @@ RAT = {
   'Isolating the student from peers': 'Isolation is harmful.',
   'Punishing the student for moving': 'Punishing movement is harmful.',
  }),
- 'Gifted educators should evaluate their own biases by': ('Educators check their own biases by reflecting on their referral patterns and seeking feedback.', {
+ 'A gifted teacher notices that she refers mostly students who resemble her. Gifted educators should evaluate their own biases by': ('Educators check their own biases by reflecting on their referral patterns and seeking feedback.', {
   'Assuming they have none': 'Everyone has biases; assuming otherwise prevents correction.',
   'Avoiding reflection': 'Reflection is how bias is identified.',
   'Using only intuition': 'Intuition is where bias operates.',
@@ -635,7 +635,7 @@ RAT = {
   'Creative thinking': 'Creative thinking is measured by creativity tests.',
   'Personality traits': "Personality isn't measured by achievement tests.",
  }),
- 'Professional ethics prohibit gifted educators from': ('Educators must not discriminate by race, gender, disability or income in identification or services; equity is an ethical duty.', {
+ 'A teacher is reviewing referrals for a gifted program. Professional ethics prohibit gifted educators from': ('Educators must not discriminate by race, gender, disability or income in identification or services; equity is an ethical duty.', {
   'Advocating': 'Advocacy is a professional expectation.',
   'Collaborating': 'Collaboration is a professional expectation.',
   'Using research': 'Using research is a professional expectation.',
@@ -700,7 +700,7 @@ RAT = {
   'Gardner and colleagues': 'Gardner proposed multiple intelligences.',
   'Piaget and colleagues': 'Piaget studied stages.',
  }),
- 'Professional learning for all teachers about gifted students matters because': ('Most gifted students spend most of their day in general education classes, so all teachers need training to recognize and serve them.', {
+ 'A district plans training on gifted students for every teacher, not just specialists. Professional learning for all teachers about gifted students matters because': ('Most gifted students spend most of their day in general education classes, so all teachers need training to recognize and serve them.', {
   'Only specialists teach gifted students': 'Most gifted students spend most of the day with general education teachers.',
   'Gifted students need no differentiation': 'Gifted students do need differentiation.',
   'It is required by federal law': 'No federal law requires it.',
@@ -780,7 +780,7 @@ RAT = {
   'Give a consequence each time he disrupts others': 'Punishment does not address the cause.',
   'Give him extra problems of the same kind': 'More of the same is not challenge.',
  }),
- "Kohlberg's stages describe the development of": ("Kohlberg's stages describe the development of moral reasoning. Gifted students may reach higher stages earlier.", {
+ "A teacher discusses fairness dilemmas with gifted students and notices advanced reasoning. Kohlberg's stages describe the development of": ("Kohlberg's stages describe the development of moral reasoning. Gifted students may reach higher stages earlier.", {
   'Language': 'Kohlberg studied moral reasoning, not language.',
   'Motor skills': 'Motor development is unrelated to Kohlberg.',
   'Creativity': 'Kohlberg did not study creativity stages.',
@@ -885,12 +885,12 @@ RAT = {
   'Peer popularity': "Popularity isn't quality.",
   'Length only': "Length isn't quality.",
  }),
- "CEC's Association for the Gifted (CEC-TAG) is": ('CEC-TAG (The Association for the Gifted) is a division of the Council for Exceptional Children. It works with NAGC on teacher preparation standards.', {
+ "A gifted teacher looks for a national professional group connected to special education. CEC's Association for the Gifted (CEC-TAG) is": ('CEC-TAG (The Association for the Gifted) is a division of the Council for Exceptional Children. It works with NAGC on teacher preparation standards.', {
   'A federal agency': 'CEC-TAG is part of a professional organization, not the government.',
   'A test publisher': 'CEC-TAG is a professional division, not a test publisher.',
   'A state law': 'CEC-TAG is an organization, not a law.',
  }),
- 'A gifted kindergartner reading at a third-grade level but with typical fine motor skills shows': ('Asynchronous development is uneven growth: reading years ahead while fine motor skills are typical for age. Writing may lag behind ideas.', {
+ 'A gifted kindergartner reads at a third-grade level but has typical fine motor skills for her age. This student shows': ('Asynchronous development is uneven growth: reading years ahead while fine motor skills are typical for age. Writing may lag behind ideas.', {
   'A learning disability': 'Age-typical fine motor skills are not a disability.',
   'Average development': 'Reading three grades ahead is not average.',
   'A behavior disorder': 'Nothing in the scenario describes behavior problems.',
@@ -915,7 +915,7 @@ RAT = {
   'Discourages student questions': 'Discouraging questions is harmful.',
   'Puts competition above all': 'Putting competition first raises anxiety.',
  }),
- 'Ethical practice in gifted education includes': ('Ethical practice means equitable access, confidentiality and decisions based on multiple sources of evidence.', {
+ "A gifted coordinator reviews the program's practices for fairness. Ethical practice in gifted education includes": ('Ethical practice means equitable access, confidentiality and decisions based on multiple sources of evidence.', {
   'Favoring some families': 'Favoritism violates equitable access.',
   'Sharing test results publicly': 'Public sharing violates confidentiality.',
   'Using one score to exclude students': 'Single-score exclusion is not evidence-based practice.',
@@ -945,7 +945,7 @@ RAT = {
   'Avoiding long-range planning': 'Long-range planning is needed.',
   'Teaching enrichment only': 'Enrichment alone is too narrow.',
  }),
- 'Teachers of the gifted should model': ("Teachers of the gifted should model lifelong learning, curiosity and intellectual humility, since modeling shapes students' habits.", {
+ "A gifted teacher admits when she doesn't know an answer and researches it with students. Teachers of the gifted should model": ("Teachers of the gifted should model lifelong learning, curiosity and intellectual humility, since modeling shapes students' habits.", {
   'Avoidance of challenge': 'Avoiding challenge models the wrong disposition.',
   'Certainty in all answers': 'Modeling false certainty discourages inquiry.',
   'Rigid thinking': 'Rigid thinking works against curiosity and growth.',
@@ -965,7 +965,7 @@ RAT = {
   'Avoid giving her challenging tasks': 'Avoiding challenge stops growth.',
   'Grade every attempt harshly': 'Harsh grading raises fear.',
  }),
- 'Professional development on culturally responsive identification can': ('Training on culturally responsive identification helps teachers recognize talent in diverse students and reduces referral bias.', {
+ "A district's gifted program serves few students of color. Leaders plan training for teachers. Professional development on culturally responsive identification can": ('Training on culturally responsive identification helps teachers recognize talent in diverse students and reduces referral bias.', {
   'Replace data': 'It improves how data are interpreted; it does not replace them.',
   'Reduce identification': 'It tends to increase identification of overlooked students.',
   'Increase bias': 'Its purpose is to reduce bias.',
@@ -990,7 +990,7 @@ RAT = {
   'End the use of data': 'It still uses data.',
   'Reduce identification of diverse students': 'It tends to raise identification of diverse students.',
  }),
- 'The National Association for Gifted Children (NAGC) provides': ('NAGC provides programming standards, advocacy and professional learning; with CEC-TAG it developed teacher preparation standards.', {
+ 'A new gifted coordinator looks for national standards and advocacy help. The National Association for Gifted Children (NAGC) provides': ('NAGC provides programming standards, advocacy and professional learning; with CEC-TAG it developed teacher preparation standards.', {
   'IQ testing': 'NAGC does not administer tests.',
   'Licensure': 'Licensure is granted by states, not NAGC.',
   'Special education law': 'NAGC is an advocacy and professional organization, not a source of law.',
@@ -1010,7 +1010,7 @@ RAT = {
   'Doing the planning for them': 'Doing it for them builds no skill.',
   'Assuming they have the skills': 'Assuming they have the skills is often wrong.',
  }),
- 'ESSA supports gifted education by': ("ESSA allows Title I and Title II funds to support gifted students and requires states to report achievement at the advanced level, but it doesn't mandate gifted programs.", {
+ 'A district wants to use federal funds for gifted programming. ESSA supports gifted education by': ("ESSA allows Title I and Title II funds to support gifted students and requires states to report achievement at the advanced level, but it doesn't mandate gifted programs.", {
   'Creating national gifted tests': 'ESSA does not create national gifted tests.',
   'Mandating gifted programs': 'ESSA does not mandate gifted programs.',
   'Banning acceleration': 'ESSA does not ban acceleration.',
@@ -1045,7 +1045,7 @@ RAT = {
   'Boredom with new ideas': 'It shows love of new ideas.',
   'A preference for memorizing facts': 'It shows deep questioning, not rote memory.',
  }),
- 'Gifted education certification or endorsement requirements': ("Gifted education certification or endorsement requirements vary by state; many states have them and some don't.", {
+ 'A teacher moving to a new state asks whether her gifted endorsement will transfer. Gifted education certification or endorsement requirements': ("Gifted education certification or endorsement requirements vary by state; many states have them and some don't.", {
   'Do not exist': 'Many states have them.',
   'Are federally mandated': 'There is no federal requirement.',
   'Are the same everywhere': 'Requirements differ by state.',
@@ -1125,7 +1125,7 @@ RAT = {
   'Daily worksheets': "Worksheets aren't concept-based.",
   'Textbook chapters only': "Textbook chapters alone aren't concept-based.",
  }),
- 'Communicating with administrators about gifted needs should focus on': ('Data, student outcomes and evidence-based recommendations persuade administrators.', {
+ 'A gifted coordinator meets with her principal to request more services. Communicating with administrators about gifted needs should focus on': ('Data, student outcomes and evidence-based recommendations persuade administrators.', {
   'Complaints': 'Complaints without evidence rarely persuade.',
   'Personal preferences': 'Preferences are weaker than evidence.',
   'Comparisons with other teachers': 'Comparing colleagues does not support a case for students.',
@@ -1175,7 +1175,7 @@ RAT = {
   'Ignore the comment and move on': 'Ignoring it misses a teaching moment.',
   'End the discussion right away': 'Shutting down the talk misses a teaching moment.',
  }),
- 'Gifted education policy in the United States is determined mainly by': ('There is no federal mandate, so gifted policy is set mainly by states and districts; mandates, funding and definitions vary widely.', {
+ 'A parent asks who decides whether a school must offer gifted services. Gifted education policy in the United States is determined mainly by': ('There is no federal mandate, so gifted policy is set mainly by states and districts; mandates, funding and definitions vary widely.', {
   'Courts': 'Courts rule on specific cases but do not set most gifted policy.',
   'The federal government': 'There is no federal mandate; policy is set mainly by states.',
   'Private companies': 'Private companies do not set public school policy.',
@@ -1230,7 +1230,7 @@ RAT = {
   'Early certainty about their career path': 'Many face indecision.',
   'Few questions about identity': 'Identity questions are common.',
  }),
- 'The professional responsibility to communicate effectively includes': ('Effective communication uses clear, jargon-free language and checks that families and colleagues understand.', {
+ 'A gifted teacher meets with a family who seems confused by program terms. The professional responsibility to communicate effectively includes': ('Effective communication uses clear, jargon-free language and checks that families and colleagues understand.', {
   'Communicating only in writing': 'Effective communication uses several channels.',
   'Using jargon': 'Jargon blocks understanding.',
   'Avoiding communication': 'Avoiding communication is the opposite of the responsibility.',
@@ -1240,7 +1240,7 @@ RAT = {
   'Separate classes away from peers': "Separation isn't support.",
   'More academic challenge only': 'Social-emotional needs matter too.',
  }),
- "Bloom's revised taxonomy places which level highest?": ('The 2001 revision (Anderson and Krathwohl) orders the levels remember, understand, apply, analyze, evaluate, create, with create at the top.', {
+ "A gifted teacher plans the final task of a unit to demand the most complex thinking. Bloom's revised taxonomy places which level highest?": ('The 2001 revision (Anderson and Krathwohl) orders the levels remember, understand, apply, analyze, evaluate, create, with create at the top.', {
   'Apply': 'Apply is the third level.',
   'Evaluate': 'Evaluate was the top of the original taxonomy; the 2001 revision places create above it.',
   'Remember': 'Remember is the lowest level.',
@@ -1365,7 +1365,7 @@ RAT = {
   'Publicly praise her intelligence': 'Public praise can deepen hiding.',
   'Move her to a lower class': 'Moving her down loses challenge.',
  }),
- 'The Jacob K. Javits Gifted and Talented Students Education Act (1988) primarily funds': ('The Javits Act (1988) funds research and demonstration projects, with priority on underrepresented gifted students. There is no federal mandate to serve gifted students.', {
+ 'A district applies for a Javits grant to find gifted students in low-income schools. The Jacob K. Javits Gifted and Talented Students Education Act (1988) primarily funds': ('The Javits Act (1988) funds research and demonstration projects, with priority on underrepresented gifted students. There is no federal mandate to serve gifted students.', {
   'Mandatory gifted programs in every state': 'Javits mandates nothing; there is no federal mandate to serve gifted students.',
   'Special education services': 'Special education is funded under IDEA.',
   'College scholarships': 'Javits does not fund scholarships.',
@@ -1425,17 +1425,17 @@ RAT = {
   'One large table for all': 'One table limits options.',
   'No designated areas': 'No defined areas limits options.',
  }),
- 'A professional learning community focused on gifted education would': ('A gifted education PLC examines student data together and plans better instruction.', {
+ 'A school forms a team of teachers to improve gifted instruction. A professional learning community focused on gifted education would': ('A gifted education PLC examines student data together and plans better instruction.', {
   'Grade papers silently': 'A PLC is collaborative inquiry, not silent grading.',
   'Discuss unrelated topics': 'A PLC focuses on student learning.',
   'Assign blame': 'A PLC focuses on improvement, not blame.',
  }),
- "A gifted educator's role in twice-exceptional students' IEP meetings is to": ("At a 2e student's IEP meeting, the gifted educator brings knowledge of the student's strengths and recommends ways to develop them alongside disability supports.", {
+ "A gifted specialist is invited to an IEP meeting for a twice-exceptional student. A gifted educator's role in twice-exceptional students' IEP meetings is to": ("At a 2e student's IEP meeting, the gifted educator brings knowledge of the student's strengths and recommends ways to develop them alongside disability supports.", {
   'Make placement decisions alone': 'IEP decisions are made by the team.',
   'Avoid the meeting': 'The gifted educator brings needed knowledge of strengths.',
   'Focus only on deficits': "The gifted educator's contribution is the strengths.",
  }),
- 'The Office for Civil Rights has addressed gifted programs by': ("OCR enforces Section 504 and Title VI in gifted programs; for example, students with disabilities can't be excluded from gifted programs because of their disability.", {
+ "A school tells a student who uses a wheelchair that she can't join the gifted program. The Office for Civil Rights has addressed gifted programs by": ("OCR enforces Section 504 and Title VI in gifted programs; for example, students with disabilities can't be excluded from gifted programs because of their disability.", {
   'Mandating gifted services': 'OCR enforces civil rights laws; it does not mandate gifted services.',
   'Banning gifted programs': 'OCR has not banned gifted programs.',
   'Setting IQ cutoffs': 'OCR does not set identification cutoffs.',
@@ -1510,7 +1510,7 @@ RAT = {
   'Little practice outside class': 'Talented students usually practice a lot.',
   'Copying the work of others': 'Originality is a mark of talent.',
  }),
- 'A gifted coordinator notices inequitable access to AP courses. The coordinator should': ('The coordinator should analyze AP enrollment by group and propose actions like open access and supports.', {
+ 'A gifted coordinator notices that AP courses enroll few Black and Hispanic students. The coordinator should': ('The coordinator should analyze AP enrollment by group and propose actions like open access and supports.', {
   'Ignore it': 'Ignoring inequity lets it continue.',
   'Raise prerequisites': 'Higher prerequisites tend to worsen access gaps.',
   'Remove AP courses': 'Removing courses takes opportunity from everyone.',
@@ -1555,12 +1555,12 @@ RAT = {
   'Test of creative thinking': "It isn't a creativity test.",
   'Test of personality traits': "It isn't a personality test.",
  }),
- 'Collaboration with families in gifted education includes': ('Family collaboration means sharing information, inviting input and connecting families to resources.', {
+ 'A gifted program wants stronger ties with families of identified students. Collaboration with families in gifted education includes': ('Family collaboration means sharing information, inviting input and connecting families to resources.', {
   'Excluding families': 'Families are partners.',
   'One-way communication': 'Collaboration is two-way.',
   'Only report cards': 'Report cards alone are not collaboration.',
  }),
- 'Title VI of the Civil Rights Act applies to gifted programs by': ('Title VI bans discrimination by race, color or national origin in access to federally funded programs, including gifted programs; OCR has investigated disproportionate access.', {
+ "A district's gifted program enrolls very few students from one national-origin group. Title VI of the Civil Rights Act applies to gifted programs by": ('Title VI bans discrimination by race, color or national origin in access to federally funded programs, including gifted programs; OCR has investigated disproportionate access.', {
   'Setting curriculum': 'Title VI does not address curriculum.',
   'Mandating services': 'Title VI prohibits discrimination; it does not mandate services.',
   'Funding programs': 'Title VI is a civil rights law, not a funding source.',
@@ -1600,7 +1600,7 @@ RAT = {
   'Average her math and reading scores': 'Averaging hides the strength.',
   'Require high scores in every subject': 'Domain talent can be specific.',
  }),
- 'Gifted education teachers working with culturally diverse families should': ("Respect families' cultural values and communicate in accessible ways, including their languages.", {
+ 'A gifted teacher prepares to meet families from several cultural backgrounds. Gifted education teachers working with culturally diverse families should': ("Respect families' cultural values and communicate in accessible ways, including their languages.", {
   'Assume one set of values': "Assuming one set of values ignores families' cultures.",
   'Use only English': "Communication should be accessible, including in families' languages.",
   'Avoid contact': 'Avoiding contact undermines the partnership.',
@@ -1665,7 +1665,7 @@ RAT = {
   'A computer cutoff alone': 'A cutoff alone needs human judgment.',
   'Parents alone': 'Parents give input; the committee decides.',
  }),
- 'Including student voice in classroom decisions': ('Student voice in class decisions builds ownership and leadership skills.', {
+ "A gifted teacher lets students help choose the class's next inquiry topic. Including student voice in classroom decisions": ('Student voice in class decisions builds ownership and leadership skills.', {
   'Is inappropriate for gifted students': "Student voice suits gifted learners' need for autonomy.",
   'Undermines teachers': "Student voice works within the teacher's structure.",
   'Reduces learning': 'Ownership tends to increase engagement and learning.',
@@ -1705,7 +1705,7 @@ RAT = {
   'It is allowed only in high school': 'It works in any grade.',
   'It requires a court order first': 'No court order is needed.',
  }),
- 'Mentoring new teachers in gifted education helps by': ('Mentoring new teachers passes on expertise and supports effective practice, building capacity.', {
+ 'A veteran gifted teacher is paired with a first-year teacher in the program. Mentoring new teachers in gifted education helps by': ('Mentoring new teachers passes on expertise and supports effective practice, building capacity.', {
   'Creating competition': 'Mentoring builds capacity, not competition.',
   'Replacing training': 'Mentoring complements training.',
   'Reducing collaboration': 'Mentoring is a form of collaboration.',
@@ -1755,12 +1755,12 @@ RAT = {
   'To handle it on his own': 'Adults must act.',
   'Removal from the school': 'Changing schools overcorrects.',
  }),
- 'Physical safety in labs and maker spaces for advanced projects requires': ('Advanced lab and maker work still needs clear safety procedures, supervision and training.', {
+ 'Gifted students in a maker space want to use power tools for an advanced project. Physical safety in labs and maker spaces for advanced projects requires': ('Advanced lab and maker work still needs clear safety procedures, supervision and training.', {
   'No supervision because students are gifted': 'Ability does not replace safety training or supervision.',
   'Avoiding hands-on work': 'Hands-on work is valuable when done safely.',
   'Only reading about experiments': 'Reading alone removes the benefits of hands-on work.',
  }),
- "Gifted students' legal protections under IDEA apply when": ('IDEA protects gifted students only when they also have a disability that qualifies them for special education.', {
+ "A gifted student is also found to have a learning disability. Gifted students' legal protections under IDEA apply when": ('IDEA protects gifted students only when they also have a disability that qualifies them for special education.', {
   'Never': 'IDEA does apply to gifted students who also have a qualifying disability.',
   'They are gifted': 'IDEA does not cover giftedness itself.',
   'Parents request them': 'IDEA eligibility depends on a qualifying disability, not a request.',
@@ -1775,7 +1775,7 @@ RAT = {
   'Scores form a normal distribution': "A normal distribution isn't a ceiling effect.",
   'All students fail the test': "Everyone failing isn't a ceiling effect.",
  }),
- 'Collaboration with higher education can benefit gifted students through': ('College partnerships offer dual enrollment, research mentorships and summer programs.', {
+ "A gifted high school student has finished the school's highest math course. Collaboration with higher education can benefit gifted students through": ('College partnerships offer dual enrollment, research mentorships and summer programs.', {
   'Testing only': 'Partnerships offer far more than testing.',
   'Nothing': 'Partnerships offer dual enrollment, mentorships and programs.',
   'Remediation': 'These partnerships focus on advanced opportunities.',
@@ -1810,7 +1810,7 @@ RAT = {
   'Homeschooling only': "Homeschooling isn't a school arrangement.",
   'Using them as aides': "Serving as aides isn't peer time.",
  }),
- 'When communicating with families who speak another language, the school should': ('Families have a right to meaningful communication, so schools provide information in their language through qualified interpreters.', {
+ "A gifted student's parents speak Vietnamese and limited English. When communicating with families who speak another language, the school should": ('Families have a right to meaningful communication, so schools provide information in their language through qualified interpreters.', {
   'rely on the gifted student to interpret': 'Using the child as interpreter is inappropriate and can be inaccurate.',
   'send English-only notices': 'English-only notices deny meaningful communication.',
   'avoid contacting them': 'Families have a right to communication.',
@@ -1885,7 +1885,7 @@ RAT = {
   'It identifies far too many students': 'The concern is missing students, not too many.',
   'It is too expensive for districts': "Cost isn't the main flaw.",
  }),
- 'Gifted education policy in the United States is set mainly by': ('There is no federal mandate, so state laws and local districts set gifted policy.', {
+ "A parent asks why her state requires gifted services and her cousin's state does not. Gifted education policy in the United States is set mainly by": ('There is no federal mandate, so state laws and local districts set gifted policy.', {
   'a single federal mandate': 'There is no federal mandate to serve gifted students.',
   'the Supreme Court': 'The Supreme Court does not set gifted education policy.',
   'national testing companies': 'Testing companies do not set policy.',
@@ -1925,7 +1925,7 @@ RAT = {
   'Avoiding abstract ideas and theories': 'They often seek abstraction.',
   'Preferring rote tasks to open problems': 'Rote tasks tend to bore them.',
  }),
- 'A gifted teacher builds partnerships with community organizations mainly to': ('Community partnerships give gifted students mentorships and real-world learning.', {
+ 'A gifted teacher partners with a local museum and an engineering firm. A gifted teacher builds partnerships with community organizations mainly to': ('Community partnerships give gifted students mentorships and real-world learning.', {
   'advertise the school': 'Publicity is not the main purpose.',
   'raise money for the teacher': "Partnerships serve students, not the teacher's finances.",
   'replace school instruction': 'Partnerships extend instruction rather than replacing it.',
@@ -2080,7 +2080,7 @@ RAT = {
   "The textbook's contents page": 'Goals come before the textbook.',
   'A set of worksheets': 'Goals come before worksheets.',
  }),
- 'Which practice protects student privacy under FERPA?': ('FERPA limits education records to staff with a legitimate educational interest, plus parents.', {
+ 'A teacher wants to share gifted identification records with staff. Which practice protects student privacy under FERPA?': ('FERPA limits education records to staff with a legitimate educational interest, plus parents.', {
   'Emailing records to anyone who asks': 'FERPA limits who may receive records.',
   'Posting identification lists in the hallway': 'Posting lists discloses education records publicly.',
   'Discussing scores with other families': 'This discloses records without consent.',
@@ -2105,7 +2105,7 @@ RAT = {
   'Move her desk to the hall': 'Moving her to the hall isolates her.',
   'Assign more of the same': 'More of the same deepens boredom.',
  }),
- 'Ongoing assessment within a gifted program should mainly be used to': ('Ongoing assessment should adjust instruction and document growth.', {
+ 'A gifted program gives pre-assessments and checks progress throughout the year. Ongoing assessment within a gifted program should mainly be used to': ('Ongoing assessment should adjust instruction and document growth.', {
   'remove students who struggle once': 'One struggle is not grounds for removal.',
   'rank students publicly': 'Public ranking is not the purpose and violates privacy.',
   'replace teacher judgment': 'Assessment informs judgment rather than replacing it.',
@@ -2185,7 +2185,7 @@ RAT = {
   'Limiting extracurriculars': 'Fewer extracurriculars means fewer chances to connect.',
   'Keeping them with adults only': 'Adults only isolates them from peers.',
  }),
- 'Which action best reflects advocacy for gifted learners?': ('Effective advocacy brings data on student needs and practical proposals to decision makers.', {
+ 'A gifted teacher learns that her district may cut the gifted program. Which action best reflects advocacy for gifted learners?': ('Effective advocacy brings data on student needs and practical proposals to decision makers.', {
   'Telling families to go elsewhere': 'This abandons students rather than advocating for them.',
   'Complaining in the staff room': 'Complaints do not reach decision makers.',
   'Avoiding school board meetings': 'Board meetings are where decisions are made.',
@@ -2210,7 +2210,7 @@ RAT = {
   'Is quick and easy to score': 'They take time to score.',
   'Measures IQ directly': "They don't measure IQ.",
  }),
- 'Which organization publishes the national Pre-K to Grade 12 Gifted Programming Standards?': ('NAGC publishes the Pre-K to Grade 12 Gifted Programming Standards.', {
+ "A gifted coordinator wants national standards to evaluate her district's program. Which organization publishes the national Pre-K to Grade 12 Gifted Programming Standards?": ('NAGC publishes the Pre-K to Grade 12 Gifted Programming Standards.', {
   'The Department of Agriculture': 'The Department of Agriculture has no role in gifted standards.',
   'The College Board': 'The College Board runs the SAT and AP, not the programming standards.',
   'ETS': 'ETS develops tests such as Praxis, not the programming standards.',
@@ -2440,7 +2440,7 @@ RAT = {
   'A monthly enrichment club': 'A monthly club is too little.',
   'Independent seatwork only': 'Seatwork alone is too little.',
  }),
- 'A gifted specialist collaborates with general education teachers mainly to': ('Specialists work with classroom teachers mainly to help them differentiate for gifted learners.', {
+ 'A gifted specialist spends half her week in general education classrooms. A gifted specialist collaborates with general education teachers mainly to': ('Specialists work with classroom teachers mainly to help them differentiate for gifted learners.', {
   'take over their classes': 'Collaboration supports teachers; it does not replace them.',
   'grade their tests': 'Grading is not the purpose of collaboration.',
   'evaluate their performance': 'Specialists are colleagues, not evaluators.',
@@ -2515,7 +2515,7 @@ RAT = {
   'IQ scores alone': "IQ scores aren't instructional data.",
   'Attendance records': "Attendance isn't instructional data.",
  }),
- 'Which action best advocates for gifted services in a district?': ('Presenting data on needs and outcomes to the school board persuades decision makers.', {
+ 'A district is considering reducing gifted services to save money. Which action best advocates for gifted services in a district?': ('Presenting data on needs and outcomes to the school board persuades decision makers.', {
   'Complaining informally': 'Informal complaints rarely reach decision makers.',
   'Avoiding meetings': 'Meetings are where decisions are made.',
   'Leaving decisions to others': 'Advocacy requires action.',
@@ -2540,7 +2540,7 @@ RAT = {
   'Must help others the rest of the period': "Helping others isn't the strategy.",
   'Get extra homework that night': "Extra homework isn't the strategy.",
  }),
- 'The NAGC Pre-K to Grade 12 Gifted Programming Standards are used to': ('The NAGC standards describe best practice for planning and evaluating gifted programs.', {
+ 'A district gifted team reviews its program at the end of the year. The NAGC Pre-K to Grade 12 Gifted Programming Standards are used to': ('The NAGC standards describe best practice for planning and evaluating gifted programs.', {
   'test students': 'The standards are not a test.',
   'replace state law': 'The standards are guidance, not law.',
   'set teacher pay': 'The standards do not address pay.',
@@ -2575,7 +2575,7 @@ RAT = {
   'Send the student to the office': 'The office ignores the cause.',
   'Take away recess': 'Taking recess ignores the cause.',
  }),
- 'Which practice shows reflective teaching in gifted education?': ("Reflective teaching uses student work and data to revise lessons that didn't challenge students.", {
+ 'A gifted teacher notices that a unit left her students unchallenged. Which practice shows reflective teaching in gifted education?': ("Reflective teaching uses student work and data to revise lessons that didn't challenge students.", {
   'Using the same lessons every year without review': 'Reusing lessons without review is not reflection.',
   'Blaming students for low results': 'Blame avoids examining instruction.',
   'Avoiding peer observation': 'Peer observation supports reflection.',
@@ -2620,7 +2620,7 @@ RAT = {
   'Silent reading, no talk': 'Discussion is key.',
   'Reading textbooks': "Textbooks aren't bibliotherapy.",
  }),
- 'When explaining gifted identification to families, the most professional practice is to': ('Share clear criteria, the process and appeal options with every family in plain language.', {
+ 'A gifted coordinator holds an information night for families about identification. When explaining gifted identification to families, the most professional practice is to': ('Share clear criteria, the process and appeal options with every family in plain language.', {
   'share only with some families': 'Selective sharing is inequitable.',
   'keep the criteria secret': 'Secret criteria undermine trust and equity.',
   'use technical terms only': 'Jargon prevents families from understanding.',
@@ -2685,7 +2685,7 @@ RAT = {
   "The student's grade set in advance": "A preset grade isn't a contract term.",
   'A promise of no further work': "A promise of no further work isn't a contract term.",
  }),
- "A twice-exceptional student's IEP team includes a gifted specialist so that": ("A gifted specialist on a 2e student's IEP team makes sure the plan addresses both the disability and the advanced needs.", {
+ "A gifted student with ADHD has an IEP, and the team invites the gifted specialist. A twice-exceptional student's IEP team includes a gifted specialist so that": ("A gifted specialist on a 2e student's IEP team makes sure the plan addresses both the disability and the advanced needs.", {
   'the disability is ignored': 'Both exceptionalities should be addressed.',
   'the student loses services': "The specialist's role is to add attention to strengths, not remove services.",
   'the meeting is shorter': 'Meeting length is not the purpose.',
@@ -2705,7 +2705,7 @@ RAT = {
   'Contests with one winner': 'One-winner contests divide the class.',
   'Ranking students publicly': 'Public ranking divides the class.',
  }),
- 'When a gifted student is accelerated in math, the receiving teacher should': ("The receiving teacher should review the student's mastery data and plan for any small gaps.", {
+ 'A gifted third grader moves up to fourth-grade math in January. When a gifted student is accelerated in math, the receiving teacher should': ("The receiving teacher should review the student's mastery data and plan for any small gaps.", {
   'assume the student knows everything': 'Small gaps are common and should be checked.',
   'place the student in the back of the room': 'Seating is unrelated to a smooth transition.',
   'start the student at the beginning of the course': 'Starting over ignores the mastery data.',
@@ -2835,7 +2835,7 @@ RAT = {
   'Measures handwriting skill': "It doesn't measure handwriting.",
   'Replaces classroom grades': "It doesn't replace grades.",
  }),
- "A teacher wants to publish students' work online. The teacher should": ('Publishing student work online requires following district policy and getting permissions.', {
+ "A gifted teacher wants to post students' research projects on the class website. The teacher should": ('Publishing student work online requires following district policy and getting permissions.', {
   'post it without permission': 'Permissions and policy apply.',
   'post only names and scores': 'Posting scores violates privacy.',
   'post it anonymously without checking policy': 'Policy still has to be checked.',
@@ -2965,7 +2965,7 @@ RAT = {
   'Do the planning for the student': 'Doing the planning builds no skill.',
   'Lower the challenge level': "Challenge isn't the need here.",
  }),
- 'A teacher checklist of gifted behaviors is most useful as': ('A checklist of gifted behaviors is one source of data among several.', {
+ 'A teacher fills out a checklist of gifted behaviors for a student she is nominating. A teacher checklist of gifted behaviors is most useful as': ('A checklist of gifted behaviors is one source of data among several.', {
   'the only identification tool': 'Single measures miss students; best practice uses several.',
   'a replacement for testing': 'Checklists add to other data rather than replace it.',
   'a grading tool': 'Checklists are for identification, not grading.',
@@ -3040,7 +3040,7 @@ RAT = {
   'Rejection of family and home life': "Friendship choice isn't rejection of family.",
   'A sign of low self-esteem': 'It reflects mental age, not low self-esteem.',
  }),
- "When a student's score falls just below a cutoff, best practice is to": ('A score just below a cutoff falls within measurement error, so review more evidence before deciding.', {
+ "A student's ability score falls just below the district's gifted cutoff. When a student's score falls just below a cutoff, best practice is to": ('A score just below a cutoff falls within measurement error, so review more evidence before deciding.', {
   'retest immediately with the same form': 'Immediate retesting with the same form inflates scores through practice.',
   'reject automatically': 'A score near a cutoff is within measurement error.',
   'accept automatically': 'Acceptance should rest on more evidence.',
@@ -3055,7 +3055,7 @@ RAT = {
   'Constant fidgeting in class': 'Fidgeting is psychomotor.',
   'Daydreaming during lessons': 'Daydreaming is imaginational.',
  }),
- 'A teacher has a conflict of interest when': ("Evaluating a relative's application is a conflict of interest; the teacher should step aside from that decision.", {
+ 'A teacher is on the committee reviewing gifted applications this year. A teacher has a conflict of interest when': ("Evaluating a relative's application is a conflict of interest; the teacher should step aside from that decision.", {
   'planning lessons': 'Planning is a normal duty.',
   'attending training': 'Training is a normal duty.',
   'grading work': 'Grading is a normal duty.',
@@ -3100,7 +3100,7 @@ RAT = {
   'Handwriting and neat notes': "Handwriting isn't the focus.",
   'Memorizing the plot events': "Plot recall isn't the focus.",
  }),
- 'A teacher reflects on a lesson that bored gifted students. The best next step is to': ('Analyze what made the lesson too easy, then revise for depth or pace.', {
+ 'A teacher realizes her gifted students finished a lesson in ten minutes and were bored. The best next step is to': ('Analyze what made the lesson too easy, then revise for depth or pace.', {
   'skip the topic': 'The content may matter; the lesson needs revising.',
   'blame the students': 'Blame does not improve instruction.',
   'repeat the lesson': 'Repeating it repeats the problem.',
@@ -3495,7 +3495,7 @@ RAT = {
   'Memorize one event': 'One event is too narrow.',
   'Summarize one chapter': "One chapter isn't across time.",
  }),
- 'A gifted student often corrects the teacher. The best response is to': ('Acknowledge good points respectfully and teach appropriate ways to disagree.', {
+ 'A gifted fifth grader often corrects the teacher in front of the class. The best response is to': ('Acknowledge good points respectfully and teach appropriate ways to disagree.', {
   'ignore the student': 'Ignoring misses a chance to teach respectful disagreement.',
   'punish the student': 'Punishment discourages critical thinking.',
   'argue publicly': 'Public arguments model poor norms.',
@@ -3590,7 +3590,7 @@ RAT = {
   'Ignoring the disability': 'The disability needs support.',
   'Ignoring the gift': 'The giftedness needs challenge.',
  }),
- 'A gifted student is anxious about a new accelerated class. The best support is': ('A transition plan with a visit, a peer contact and check-ins reduces anxiety about a new placement.', {
+ 'A gifted student is anxious about moving up to a seventh-grade math class next month. The best support is': ('A transition plan with a visit, a peer contact and check-ins reduces anxiety about a new placement.', {
   'no support': 'Transitions go better with planned support.',
   'telling the student not to worry': 'Reassurance alone does not reduce the uncertainty.',
   'delaying the change indefinitely': 'Indefinite delay withholds a placement the student needs.',
@@ -3605,7 +3605,7 @@ RAT = {
   "The teacher's overall impression": 'An overall impression is unreliable.',
   'A grade on neatness alone': 'Neatness is a surface feature.',
  }),
- "Which practice best supports gifted students' sense of belonging in an accelerated class?": ('Welcoming accelerated students, pairing them with classmates and checking in build belonging.', {
+ "Two gifted students join an eighth-grade algebra class mid-year and seem isolated. Which practice best supports gifted students' sense of belonging in an accelerated class?": ('Welcoming accelerated students, pairing them with classmates and checking in build belonging.', {
   'Pointing out their age': 'Drawing attention to age sets them apart.',
   'Seating them apart': 'Separation undermines belonging.',
   'Ignoring them': 'Belonging needs active inclusion.',
@@ -3615,7 +3615,7 @@ RAT = {
   'Naming basic shapes': 'Naming shapes is a typical early skill.',
   'Copying numbers neatly': "Neat copying isn't reasoning.",
  }),
- 'A teacher creates a parent education night about acceleration. This supports': ('A parent education night on acceleration builds family understanding for informed decisions.', {
+ 'Several families are unsure whether their children should skip a grade. A teacher creates a parent education night about acceleration. This supports': ('A parent education night on acceleration builds family understanding for informed decisions.', {
   'test prep': 'The event is about acceleration, not test prep.',
   'fundraising': 'The event is educational, not fundraising.',
   'discipline': 'The event is unrelated to discipline.',
@@ -3630,12 +3630,12 @@ RAT = {
   'Send the student to the library during math': "The library isn't instruction.",
   "Have him grade classmates' work each day": "Grading others isn't his learning.",
  }),
- 'Which practice best supports gifted students who experience perfectionism?': ("Process goals and celebrating drafts and revisions reduce perfectionists' fear of imperfection.", {
+ "A gifted student erases her work repeatedly and won't turn in anything less than perfect. Which practice best supports gifted students who experience perfectionism?": ("Process goals and celebrating drafts and revisions reduce perfectionists' fear of imperfection.", {
   'Grading only perfect work': 'This feeds perfectionism.',
   'Publicly posting scores': 'Public scores increase pressure.',
   'Avoiding feedback': 'Students need feedback to grow.',
  }),
- 'Which environment best supports a gifted student with ADHD?': ('Clear routines, movement breaks and challenging, engaging tasks support a gifted student with ADHD.', {
+ 'A gifted student with ADHD is often off task during routine work but focused on hard problems. Which environment best supports a gifted student with ADHD?': ('Clear routines, movement breaks and challenging, engaging tasks support a gifted student with ADHD.', {
   'Long lectures': 'Long lectures strain attention.',
   'No structure': 'Students with ADHD need clear routines.',
   'Easy repetitive work': 'Easy work leads to boredom and inattention.',
@@ -3655,7 +3655,7 @@ RAT = {
   'A lack of empathy for others': 'Empathy is often strong.',
   'A wish for rules without reasons': 'They often want reasons for rules.',
  }),
- "A teacher creates a 'genius hour' each week. This mainly gives students": ('Genius hour gives students class time for self-chosen projects.', {
+ "A teacher sets aside an hour each Friday for students to work on projects they choose. A 'genius hour' like this mainly gives students": ('Genius hour gives students class time for self-chosen projects.', {
   'extra homework': 'Genius hour happens in class on chosen topics.',
   'test practice': 'Genius hour is for self-chosen projects, not tests.',
   'free play only': 'Genius hour is structured project work.',
@@ -3665,7 +3665,7 @@ RAT = {
   'Constant praise for intelligence': 'Praise for intelligence can backfire.',
   'Isolation from distracting peers': 'Isolation harms.',
  }),
- 'A teacher realizes a placement decision was based on an error. The ethical step is to': ('Integrity requires correcting the error and telling the family.', {
+ 'A gifted coordinator discovers that a student was placed using the wrong test score. The ethical step is to': ('Integrity requires correcting the error and telling the family.', {
   'ignore it': 'Ignoring it harms the student.',
   'hide it': 'Hiding an error is dishonest.',
   'blame others': 'Blame does not fix the error.',
@@ -3685,7 +3685,7 @@ RAT = {
   'Little interest in other people': 'It involves strong interest in people.',
   'Shyness in most group settings': "Shyness isn't social giftedness.",
  }),
- "Which practice best supports gifted students' curiosity in class?": ('A wonder wall where questions are posted and explored values curiosity.', {
+ "Gifted students in a class ask many questions that don't fit the day's lesson. Which practice best supports gifted students' curiosity in class?": ('A wonder wall where questions are posted and explored values curiosity.', {
   'Only teacher questions': "Students' own questions drive curiosity.",
   'Discouraging questions': 'This kills curiosity.',
   'No time for questions': 'Curiosity needs time.',
@@ -3725,7 +3725,7 @@ RAT = {
   'Leaving the student on her own': 'Leaving her alone lowers success.',
   'Grading only completion': "Completion grades aren't support.",
  }),
- 'Which practice best addresses a test with a low ceiling for gifted students?': ('An above-level test removes the ceiling.', {
+ "A gifted student scores at the top of a grade-level test, so the teacher can't see how far ahead she is. Which practice best addresses a test with a low ceiling for gifted students?": ('An above-level test removes the ceiling.', {
   'Ignoring scores': 'The fix is a better measure, not ignoring data.',
   'Using the same test': 'The same test keeps the ceiling.',
   'Lowering expectations': 'Expectations are not the issue.',
@@ -3900,7 +3900,7 @@ RAT = {
   'Behavior ratings in class': "Behavior ratings aren't growth.",
   'One score at one time': "One score at one time isn't growth.",
  }),
- 'Which practice best supports gifted students in a rural school with few peers?': ('Online courses, competitions and regional programs connect rural gifted students with peers and challenge.', {
+ 'A gifted student attends a small rural school with no other students at her level. Which practice best supports gifted students in a rural school with few peers?': ('Online courses, competitions and regional programs connect rural gifted students with peers and challenge.', {
   'Waiting for high school': 'Waiting delays challenge for years.',
   'No services': 'Rural students still need services.',
   'Only worksheets': 'Worksheets connect no peers and add little challenge.',
@@ -4065,7 +4065,7 @@ RAT = {
   "Her parents' wishes alone": "Parents' wishes alone aren't enough.",
   "One teacher's opinion alone": "One teacher's view isn't enough.",
  }),
- "Which action best addresses a parent's complaint about gifted placement?": ('Listen, review the data and explain options, including appeals: a fair process.', {
+ "A parent calls a gifted coordinator, upset that her son was not placed in the program. Which action best addresses a parent's complaint about gifted placement?": ('Listen, review the data and explain options, including appeals: a fair process.', {
   'Ignoring the complaint': 'Families deserve a fair hearing.',
   'Arguing': 'Arguing is unproductive.',
   'Changing placement without data': 'Decisions need evidence.',
@@ -4160,7 +4160,7 @@ RAT = {
   'They are always perfect': 'No tool is perfect.',
   'They replace all testing': "Matrices combine tests; they don't replace them.",
  }),
- 'Which practice best addresses teasing of a gifted student?': ('Address teasing promptly and build a respectful class culture.', {
+ "Classmates call a gifted student a 'nerd' and leave him out of group work. Which practice best addresses teasing of a gifted student?": ('Address teasing promptly and build a respectful class culture.', {
   'Ignoring it': 'Teasing needs a prompt response.',
   'Telling the student to hide ability': 'Hiding ability harms the student.',
   'Moving the student': 'Moving the target does not address the teasing.',
@@ -4265,7 +4265,7 @@ RAT = {
   'Counting the number of pages': "Page count isn't quality.",
   'Neatness of the final work': 'Neatness is a surface feature.',
  }),
- "Which describes a 'false negative' in identification?": ("A false negative is a gifted student who isn't identified.", {
+ "A district reviews its identification process and finds that some capable students were missed. Which describes a 'false negative' in identification?": ("A false negative is a gifted student who isn't identified.", {
   'A non-gifted student identified': 'That is a false positive.',
   'A correct identification': 'A correct result is not false.',
   'A test error only': 'A false negative is a missed student, whatever the cause.',
