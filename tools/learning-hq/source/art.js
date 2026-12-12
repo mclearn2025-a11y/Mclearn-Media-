@@ -107,6 +107,10 @@ const COVERS = {
     <g transform="translate(70 40)">${[0,1,2].map(i => `<rect x="${i * 18}" y="${i * 14}" width="120" height="96" rx="8" ${W} opacity="${.45 + i * .2}"/>`).join('')}<path d="M52 78h76M52 96h56M52 114h66" ${WS} stroke-width="3" opacity=".5"/></g>
     <g transform="translate(300 100)"><rect x="-46" y="-32" width="92" height="64" rx="10" ${WS} stroke-width="3" opacity=".8"/><path d="M-12-16v32l28-16z" fill="${a}"/></g>
     <text x="250" y="40" font-family="Georgia,serif" font-size="24" ${W} opacity=".75">2 · 3 · 4</text>`},
+  nbpts_gifted:{c:['#40205e','#b0609a'], a:'#ffd36e', code:'NB Gifted 3', art:a => `
+    <g transform="translate(110 100)"><circle r="54" ${W} opacity=".2"/><circle r="54" ${WS} stroke-width="3" opacity=".7"/><path d="M0-34l9 20 22 2-16 15 4 22-19-11-19 11 4-22-16-15 22-2z" fill="${a}"/></g>
+    <g transform="translate(240 60)" opacity=".85">${[0,1,2].map(i => `<circle cx="${i * 44}" cy="${60 - i * 18}" r="${14 + i * 6}" ${W} opacity="${.5 + i * .2}"/>`).join('')}</g>
+    <text x="232" y="176" font-family="Georgia,serif" font-size="24" ${W} opacity=".75">Part 3</text>`},
   workkeys:{c:['#12404a','#2a9d8f'], a:'#ffd166', code:'WorkKeys', art:a => `
     <g transform="translate(70 70)"><rect width="150" height="96" rx="8" ${W} opacity=".9"/>${[22,46,34,64,52].map((h, i) => `<rect x="${16 + i * 26}" y="${84 - h}" width="16" height="${h}" fill="${i === 3 ? a : '#2a9d8f'}" opacity="${i === 3 ? 1 : .75}"/>`).join('')}</g>
     <g transform="translate(300 98)"><circle r="44" fill="${a}"/><circle r="32" fill="none" stroke="#12404a" stroke-width="3" opacity=".5"/><path d="M-14 2l10 10 20-22" fill="none" stroke="#12404a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M-26 38l-8 34 22-12 12 22 6-40" fill="#fff" opacity=".75"/></g>

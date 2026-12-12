@@ -10,7 +10,7 @@
 const SCHOOLS = [
   {id:'education', icon:'academic', tint:'s-edu', name:['School of Education', 'Escuela de Educación'],
     blurb:['Teacher licensing exams, reading certification and National Board preparation.', 'Exámenes de licencia docente, certificación de lectura y preparación para National Board.'],
-    ids:['praxis5752', 'praxis5001', 'praxis_plt', 'for890', 'praxis5205', 'praxis5355', 'praxis5358', 'praxis5362', 'praxis5412', 'nbpts_ens', 'nbpts_ens_portfolio'],
+    ids:['praxis5752', 'praxis5001', 'praxis_plt', 'for890', 'praxis5205', 'praxis5355', 'praxis5358', 'praxis5362', 'praxis5412', 'nbpts_ens', 'nbpts_ens_portfolio', 'nbpts_gifted'],
     tools:[['roadmap', 'My exam roadmap'], ['testday', 'Test-day toolkit'], ['classkit', 'Class kit (printables)']]},
   {id:'prep', icon:'target', tint:'s-prep', name:['College and Career Prep', 'Preparación universitaria y profesional'],
     blurb:['ACT, Digital SAT, WorkKeys and the AI skills employers ask for.', 'ACT, SAT digital, WorkKeys y las habilidades de IA que piden los empleadores.'],

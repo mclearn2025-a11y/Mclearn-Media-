@@ -118,5 +118,9 @@
  "praxis5001": {
   "long": 12.0,
   "scen": 34.2
+ },
+ "nbpts_gifted": {
+  "long": 1.1,
+  "scen": 47.8
  }
 }

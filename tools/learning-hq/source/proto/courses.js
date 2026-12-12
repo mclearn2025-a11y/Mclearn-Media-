@@ -504,6 +504,23 @@ Data informs flexible small-group instruction—matching intervention directly t
   },
 
   {
+    id:"nbpts_gifted",
+    division:"academic",
+    category:"Educator preparation",
+    title:"National Board for Gifted, Part 3: Gifted Education Mastery",
+    description:"The gifted education knowledge underneath National Board Component 1 and the portfolio: development and theorists, law and ethics, fair identification and test scores, curriculum and acceleration, social-emotional and twice-exceptional support, and written-response practice.",
+    level:"Advanced",
+    duration:18,
+    lessons:[
+      {
+        title:"How this course fits the National Board for Gifted path",
+        content:`Gifted and talented teachers earn the National Board Exceptional Needs Specialist certificate; there is no separate gifted certificate. Part 3 builds the knowledge underneath Component 1 and the portfolio.`,
+        objective:"Explain how Part 3 connects to Component 1 and the portfolio."
+      }
+    ]
+  },
+
+  {
     id:"praxis_plt",
     division:"academic",
     category:"Educator preparation",

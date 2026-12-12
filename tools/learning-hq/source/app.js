@@ -5,7 +5,7 @@ const APP_NAME = 'McLearn Media Learning Headquarters';
 const LESSON_MIN = 5;           // fallback minutes for a lesson with no text
 const Q_MIN = 1.5;              // estimated minutes credited per practice question
 const ID_MAP = {'praxis-5358':'praxis5358','praxis-5412':'praxis5412','praxis-5362':'praxis5362','praxis-5355':'praxis5355','act-prep':'act','sat-prep':'sat','entrepreneurship':'entrepreneurship','filmmaking':'filmmaking','music':'music','writing':'publishing','ai-productivity':'ai','leadership':'leadership'};
-const PUBLISHER = {praxis5358:'ETS',praxis5412:'ETS',praxis5362:'ETS',praxis5355:'ETS',praxis_plt:'ETS',praxis5752:'ETS',praxis5205:'ETS',praxis5001:'ETS',nbpts_ens:'NBPTS',nbpts_ens_portfolio:'NBPTS',for890:'Pearson',act:'ACT, Inc.',sat:'College Board',workkeys:'ACT, Inc.'};
+const PUBLISHER = {praxis5358:'ETS',praxis5412:'ETS',praxis5362:'ETS',praxis5355:'ETS',praxis_plt:'ETS',praxis5752:'ETS',praxis5205:'ETS',praxis5001:'ETS',nbpts_ens:'NBPTS',nbpts_ens_portfolio:'NBPTS',nbpts_gifted:'NBPTS',for890:'Pearson',act:'ACT, Inc.',sat:'College Board',workkeys:'ACT, Inc.'};
 const EXTRA_DEFAULTS = {
   small_biz_money:{tags:['finance', 'small business', 'entrepreneurship', 'pricing', 'cash flow', 'business taxes', 'Mississippi', 'high school', 'homeschool']},
   taxes101:{tags:['finance', 'personal finance', 'taxes', 'income tax', 'W-4', 'EITC', 'Mississippi', 'high school', 'homeschool']},
@@ -19,6 +19,7 @@ const EXTRA_DEFAULTS = {
   black_history:{tags:['history','social studies','high school','homeschool']},
   management:{tags:['management','leadership','business','operations','finance for managers','strategy','coaching','change management','AI']},
   autism:{tags:['autism','neurodiversity','special education','parents','teachers','AAC','disability rights','Mississippi','homeschool']},
+  nbpts_gifted:{tags:['teaching','educator','gifted','twice-exceptional','special education'],refs:[['National Board: Exceptional Needs Standards (PDF)','https://www.nbpts.org/wp-content/uploads/2021/09/ECYA-ENS.pdf'],['National Association for Gifted Children','https://nagc.org/'],['National Center for Research on Gifted Education','https://ncrge.uconn.edu/']]},
   nbpts_ens_portfolio:{tags:['teaching','educator','special education','gifted','portfolio'],refs:[['National Board: The four components of certification','https://www.nbpts.org/certification/components/'],['National Board: General Portfolio Instructions (PDF)','https://www.nbpts.org/wp-content/uploads/2023/01/General-Portfolio-Instructions-1.1.pdf'],['National Board: Scoring Guide (PDF)','https://www.nbpts.org/wp-content/uploads/2021/05/NBPTS_Scoring_Guide.pdf']]},
   nbpts_ens:{tags:['teaching','educator','special education','gifted'],refs:[['NBPTS: National Board Certification components','https://www.nbpts.org/certification/components/'],['NBPTS: Exceptional Needs Standards (PDF)','https://www.nbpts.org/wp-content/uploads/2021/09/ECYA-ENS.pdf'],['IRIS Center: free special education modules','https://iris.peabody.vanderbilt.edu/']],
     projects:[{title:'Student profile for the written exercises',prompt:'Write a one-page profile of a real or composite student you teach: strengths, needs, interests, communication, and data you have. Then list which measurement concept, which behavior and which medical scenario you could write about for each of the three Component 1 exercises.'},{title:'Two-assessment comparison',prompt:'Choose a behavior that interferes with a student\'s learning. Pick two assessments, and write one advantage and one limitation of each for this student, then the information you expect to gain.'}]},
@@ -85,6 +86,7 @@ const COURSE_VERSIONS = {
   workkeys:1,
   nbpts_ens:2,
   nbpts_ens_portfolio:1,
+  nbpts_gifted:1,
   black_history:1,
   autism:1,
   management:1,

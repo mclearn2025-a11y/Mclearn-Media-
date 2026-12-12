@@ -121,6 +121,11 @@ The real test has 90 selected-response questions and three written responses in 
 How to use it: take the diagnostic, then follow the lessons in order. Each one has a classroom example, a quick check and a task you can use with real readers. Practice the written tasks before test day, review what you miss every day, and take the full practice exam when your scores are steady.
 This is independent study material, not made by or connected to ETS, and it does not grant a license or an official score. Let's get reading.`},
 
+  nbpts_gifted:{en:`Welcome to National Board for Gifted, Part 3: Gifted Education Mastery, from McLearn Media.
+This course is for teachers of gifted and talented students working toward National Board Certification. There is no separate National Board gifted certificate: gifted teachers earn the Exceptional Needs Specialist certificate, and this path focuses on the gifted and talented specialty area.
+Part 1 prepares you for Component 1 and Part 2 guides the portfolio. Part 3 builds the knowledge underneath both, in six units: how gifted learners develop, law, privacy and ethics, fair identification and how to read test scores, curriculum and acceleration, social and emotional growth, twice-exceptional students and families, and a written-response lab with original practice prompts.
+Every lesson has examples, practice tasks and a quick check, and there is a 184-question review bank that explains every wrong answer.
+This is independent study material, not made by or connected to the National Board for Professional Teaching Standards, the National Association for Gifted Children or ETS, and it does not grant certification or an official score. Let's begin.`},
   nbpts_ens_portfolio:{en:`Welcome to the National Board Exceptional Needs portfolio guide, Components 2, 3 and 4, from McLearn Media.
 This course is for teachers working toward National Board Certification in Exceptional Needs, with examples from the Gifted and Talented specialty area. Together, the three portfolio components count for 60 percent of your score, and Component 3 alone counts for 30 percent.
 Eight units walk you through how the portfolio is scored, Component 2 on differentiating for one featured student, Component 3 on your two classroom videos, Component 4 on assessment, learning communities and reflection, and a plan for the whole year.
