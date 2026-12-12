@@ -90,7 +90,7 @@ const seriesOf = c => c && SERIES.find(s => s.ids.includes(c.id));
 function relatedOf(c){
   const s = seriesOf(c), skip = new Set([c.id, ...(s ? s.ids : [])]);
   let ids = (RELATED[c.id] || []).filter(id => !skip.has(id));
-  if (ids.length < 3) { const sch = typeof schoolOf === 'function' ? schoolOf(c) : null, sib = sch ? (sch.ids.length ? sch.ids : courses.filter(x => schoolOf(x) === sch).map(x => x.id)) : [];
+  if (!RELATED[c.id] && ids.length < 3) { const sch = typeof schoolOf === 'function' ? schoolOf(c) : null, sib = sch ? (sch.ids.length ? sch.ids : courses.filter(x => schoolOf(x) === sch).map(x => x.id)) : [];
     const k = sib.indexOf(c.id); sib.slice(k + 1).concat(sib.slice(0, Math.max(0, k))).forEach(id => { if (ids.length < 3 && !skip.has(id) && !ids.includes(id)) ids.push(id); }); }
   return ids.map(byId).filter(Boolean).slice(0, 3);
 }
