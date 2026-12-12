@@ -3350,4 +3350,1714 @@ RAT = {
   'Refuses to read aloud only': 'Selective mutism involves not speaking at all in certain settings, not only refusing to read aloud.',
   'Cannot produce speech sounds': 'The child can produce speech sounds; anxiety keeps her from speaking in some settings.',
  }),
+ 'A reevaluation must happen at least every': ('IDEA requires a reevaluation at least once every three years, unless the parent and district agree it is unnecessary, and no more than once a year unless both agree.', {
+  'Five years, under most states': 'Five years is longer than IDEA allows; the limit is three years.',
+  'One month, for close tracking': 'Monthly reevaluation is far too often and is not allowed without agreement.',
+  'One year, at each annual IEP': 'The IEP is reviewed yearly, but a full reevaluation is not required every year.',
+ }),
+ 'A teacher keeps a tally of how often a student leaves his seat during a 30-minute work period. This is': ('Event (frequency) recording counts how many times a behavior happens in a set time, such as leaving the seat during a 30-minute work period.', {
+  'Duration recording of length': 'Duration recording measures how long a behavior lasts.',
+  'Latency recording of start time': 'Latency recording measures time between a cue and the start of a behavior.',
+  'Anecdotal notes on the day': 'Anecdotal notes are narrative descriptions, not counts.',
+ }),
+ 'Which strategy most helps a student with ADHD complete independent work?': ('Breaking work into chunks with regular check-ins supports attention and helps a student with ADHD finish independent work.', {
+  'All work at once with no breaks': 'Giving all work at once with no breaks can overwhelm the student.',
+  'Seating him near the door': 'Seating near the door adds distractions.',
+  'Removing movement breaks': 'Movement breaks help students with ADHD refocus; removing them is unhelpful.',
+ }),
+ 'A teacher gives each student a short grade-level passage and times them for one minute. A curriculum-based measurement probe in reading usually measures': ('An oral reading fluency CBM probe counts the words a student reads correctly in one minute from a grade-level passage.', {
+  "An estimate of the student's IQ": 'CBM probes do not estimate IQ.',
+  'Spelling accuracy on a word list': 'Spelling accuracy is measured with spelling CBM, not reading CBM.',
+  'Definitions of vocabulary words': 'Vocabulary definitions are not part of an oral reading fluency probe.',
+ }),
+ 'Removing a point a student has earned after a rule violation is': ('Response cost removes a reinforcer the student has earned, such as a point, after a rule violation, to reduce the behavior.', {
+  'negative reinforcement': 'Negative reinforcement removes something unpleasant to increase behavior, which is not the goal here.',
+  'positive reinforcement': 'Positive reinforcement adds something; here something is taken away.',
+  'modeling': 'Modeling shows a behavior to imitate; nothing is modeled here.',
+ }),
+ 'A student with a processing speed weakness would most benefit from': ('Extended time and fewer copying demands reduce the impact of slow processing speed without lowering the standard.', {
+  'Shorter recess breaks': 'Shorter recess is unrelated to processing speed.',
+  'More timed tests': 'More timed tests add pressure on the weakness.',
+  'Faster lectures': 'Faster lectures make it harder for the student to keep up.',
+ }),
+ 'Which statement about students with intellectual disability is most accurate?': ('Intellectual disability involves significant limits in both intellectual functioning and adaptive skills, beginning during the developmental period.', {
+  'They cannot learn academic skills': 'Students with intellectual disability can and do learn academic skills with good instruction.',
+  'They all have the same needs': 'Needs vary widely among students with intellectual disability.',
+  'It improves without any support': 'Intellectual disability does not go away without support; supports improve functioning.',
+ }),
+ 'Which model splits the class into two groups, each taught the same content by one teacher?': ('In parallel teaching, the class is split into two groups, and each teacher teaches the same content to one group, lowering the student-teacher ratio.', {
+  'Alternative teaching': 'Alternative teaching uses one small group for a specific purpose.',
+  'Station teaching': 'In station teaching, groups rotate among stations.',
+  'One teach, one observe': 'In one teach, one observe, only one teacher teaches.',
+ }),
+ "Which is the special education teacher's responsibility regarding paraprofessionals?": ("Special education teachers direct paraprofessionals' work: they plan their tasks, train them and supervise their work.", {
+  'Having them evaluate students': 'Evaluations are done by qualified staff, not paraprofessionals.',
+  'Letting them plan instruction alone': 'Teachers plan instruction; paraprofessionals carry it out.',
+  'Having them write IEPs': 'The IEP team writes IEPs, not paraprofessionals.',
+ }),
+ 'A student with a cochlear implant': ('A cochlear implant gives access to sound, but the brain must learn to make sense of it. Many students still need listening and language training and classroom supports.', {
+  'Hears just like a typical peer': 'Hearing with an implant is not identical to typical hearing.',
+  'Needs no supports at all': 'Many students with implants still need supports, such as preferred seating or FM systems.',
+  'Cannot learn spoken language': 'Many students with cochlear implants learn spoken language.',
+ }),
+ 'A team is considering a specific learning disability for a student who changed schools five times last year. Which factor must be ruled out before identifying an SLD?': ('IDEA requires the team to rule out lack of appropriate instruction before identifying an SLD. Changing schools five times in a year may mean the student missed consistent teaching.', {
+  'A high IQ score': 'A high IQ score is not an exclusion factor.',
+  'Good school attendance': 'Good attendance is not an exclusion factor; poor attendance might be relevant.',
+  'Strong family support': 'Strong family support is not an exclusion factor.',
+ }),
+ 'Video modeling is especially useful for students with autism because it': ('Video modeling shows a skill clearly and can be replayed as often as needed. Visual, repeatable models suit many autistic learners.', {
+  'It removes the need for instruction': 'Video modeling supports instruction; it does not replace it.',
+  'It is used mainly for punishment': 'Video modeling is a teaching tool, not a punishment.',
+  'It replaces the need for practice': 'Students still need to practice the skill after watching.',
+ }),
+ 'Differential reinforcement of an alternative behavior (DRA) means': ('Differential reinforcement of an alternative behavior (DRA) reinforces an acceptable alternative to the problem behavior while not reinforcing the problem behavior.', {
+  'Reinforcing nothing at all': 'Reinforcing nothing is extinction, not DRA.',
+  'Punishing alternative behaviors': 'DRA reinforces alternative behaviors, not punishes them.',
+  'Reinforcing the problem behavior': 'DRA withholds reinforcement for the problem behavior.',
+ }),
+ "A teacher reviews a student's math test and notices he always subtracts the smaller digit from the larger one. This error analysis means": ('Error analysis looks for patterns in mistakes, such as always subtracting the smaller digit from the larger. Patterns reveal misconceptions to reteach.', {
+  'Grading on effort shown': 'Grading on effort is not error analysis.',
+  'Comparing the score to peers': 'Comparing scores with peers is norm-referencing.',
+  'Counting correct answers only': 'Counting correct answers misses the pattern behind the errors.',
+ }),
+ 'Which strategy best builds vocabulary for students with language disorders?': ('Students with language disorders build vocabulary best with student-friendly definitions, examples and repeated use across activities.', {
+  'Copying dictionary definitions': 'Copying dictionary definitions is weak; the language is often hard to understand.',
+  'One exposure to each word': 'One exposure is too little; students need many encounters with a word.',
+  'Avoiding new words': 'Avoiding new words limits vocabulary growth.',
+ }),
+ "A parent says her fifth grader's grade equivalent of 8.0 in math means he belongs in eighth-grade math. Which statement about grade-equivalent scores is accurate?": ("Grade-equivalent scores are easily misread. A fifth grader's GE of 8.0 means he scored like an average eighth grader on fifth-grade material, not that he has mastered eighth-grade math. GEs should not be used for placement.", {
+  'They show the exact grade a student belongs in': 'Grade equivalents do not show the grade a student belongs in.',
+  'They are the most precise scores available': 'Standard scores are more precise; GEs are among the least precise.',
+  'They are equal-interval data': 'Grade equivalents are not equal-interval data.',
+ }),
+ 'Self-injurious behavior in a student with a severe disability often': ('Self-injurious behavior usually serves a function, such as escape, attention, access to items or sensory input. A functional behavioral assessment can find it so the team can teach a safer replacement.', {
+  'Has no cause': 'Behavior has a function; assuming no cause blocks effective help.',
+  'Should be ignored': 'Ignoring self-injury is unsafe.',
+  'Is always attention seeking': 'Functions vary; self-injury is not always attention seeking.',
+ }),
+ 'A teacher has a student read graded passages aloud while marking errors, then asks comprehension questions to find independent, instructional and frustration levels. This tool is': ("An informal reading inventory uses graded passages, error marking and comprehension questions to find a student's independent, instructional and frustration levels and miscue patterns.", {
+  'an IQ test': 'An IQ test measures cognitive ability, not reading levels.',
+  'a norm-referenced achievement battery': 'IRIs are informal, not norm-referenced achievement batteries.',
+  'a phonological awareness screener': 'A phonological awareness screener uses oral sound tasks, not graded passages.',
+ }),
+ "Which practice best supports students' transitions from school to adult life?": ("Work-based learning tied to the student's postsecondary goals, such as internships and job experiences, predicts better adult outcomes.", {
+  'Academic classes only': 'Academic classes alone do not provide the work experience that predicts success.',
+  'No planning until graduation': 'Planning must start early, by age 16, not at graduation.',
+  'Choosing jobs for students': 'Transition planning should be student-centered, not adults choosing jobs for students.',
+ }),
+ 'An aim line on a progress monitoring graph connects': ("An aim line connects the student's baseline to the goal and shows the expected rate of progress. Actual data are compared with it.", {
+  "the student's highest scores": "An aim line does not connect the student's highest scores.",
+  'the first and last scores only': 'It connects baseline to goal, not simply the first and last scores.',
+  'the class average': "It is the student's expected path, not the class average.",
+ }),
+ 'Fading prompts is important because it': ('Fading prompts moves students from relying on help to doing skills on their own. It builds independence and prevents prompt dependence.', {
+  'replaces reinforcement': 'Fading prompts does not replace reinforcement, which continues as needed.',
+  'makes tasks harder for no reason': 'Fading is done gradually to build independence, not to make tasks harder.',
+  'reduces learning': 'Fading supports learning by building independent performance.',
+ }),
+ 'A school gives every kindergartner a short reading screener each fall. A new teacher asks what the results are for. The screener is used to': ('A universal screener flags students who may be at risk and need closer monitoring or more assessment. It does not diagnose.', {
+  'Diagnose a learning disability': 'Screeners do not diagnose learning disabilities.',
+  'Place students in special education': 'Screeners do not place students in special education.',
+  'Assign report card grades': 'Screeners are not used for report card grades.',
+ }),
+ 'A 15-year-old takes a test normed mostly for younger children and answers almost every item correctly. A test with a low ceiling for an older student may': ('A test with a low ceiling does not have enough hard items for an older or advanced student, so the student "tops out." The score fails to show the student\'s full ability.', {
+  "Overestimate the student's weaknesses": 'A low ceiling hides strengths; it does not overestimate weaknesses.',
+  'Be the best choice for that student': 'A test that limits measurement is not the best choice for that student.',
+  'Have perfect validity for that use': 'A test normed mostly for younger children does not have strong validity for this use.',
+ }),
+ 'Stay-put means that during a due process dispute the student': ("Under IDEA's stay-put rule, the student remains in the current educational placement during a due process dispute unless the parents and district agree otherwise.", {
+  'moves to a new school': 'The student stays in the current placement, not a new school.',
+  'loses services': 'Services continue during the dispute.',
+  'is suspended': 'The student keeps attending school; stay-put is not a suspension.',
+ }),
+ 'A student with a behavior plan begins shouting and refuses to work but is not endangering anyone. According to federal guidance, physical restraint is': ('Federal guidance limits physical restraint to emergencies where behavior poses imminent danger of serious physical harm. Shouting and refusing work without danger do not justify restraint.', {
+  'Allowed to make the student comply': 'Restraint must never be used to force compliance.',
+  'Required by the behavior plan': 'A behavior plan cannot require restraint for nondangerous behavior.',
+  'A good routine consequence': 'Restraint is never a routine consequence.',
+ }),
+ 'Which accommodation best supports a student with slow handwriting during note-taking?': ("Guided notes or a copy of the teacher's notes give a student with slow handwriting access to the content without the copying barrier.", {
+  'Assigning extra copying': 'Extra copying adds to the burden.',
+  'Requiring full notes': "Requiring full notes ignores the student's need.",
+  'Removing note-taking entirely without support': 'Removing note-taking without support leaves the student without the information.',
+ }),
+ 'Which prompt is the least intrusive?': ('In a prompt hierarchy, a gesture toward the materials is among the least intrusive prompts. Least-to-most prompting starts there and adds help only if needed.', {
+  'Hand-over-hand help': 'Hand-over-hand help is very intrusive.',
+  'Full physical guidance': 'Full physical guidance is the most intrusive prompt.',
+  'Doing the task for the student': 'Doing the task for the student is not a prompt; the student does not respond at all.',
+ }),
+ "A teacher must explain a student's evaluation results to a family who has never been through special education. Which is the best way to share results?": ('Families understand evaluation results best with plain language, concrete examples, time for questions and strengths shared alongside needs.', {
+  'Send the raw scores home with a cover note': 'Raw scores with a cover note give no explanation.',
+  'Use the technical terms from the report': 'Technical terms confuse families who are new to special education.',
+  'Share the areas of concern and skip strengths': 'Sharing only concerns gives an unbalanced picture.',
+ }),
+ 'Which characteristic is common in students with nonverbal learning disability profiles?': ('Nonverbal learning disability profiles usually show strong verbal skills with weaknesses in visual-spatial processing and reading social cues.', {
+  'Weak vocabulary in every case': 'Vocabulary is usually a strength in this profile.',
+  'No social difficulties': 'Reading social cues is often hard in this profile.',
+  'A strength in visual puzzles': 'Visual puzzles are usually a weakness, not a strength.',
+ }),
+ 'A district buys a test that must be given with the same directions and timing to every student and that reports scores against a national sample. Which is a standardized test?': ('A standardized test is given with the same directions, timing and scoring for everyone, and norm-referenced versions report scores against a national sample.', {
+  'A quiz a teacher wrote for one class': 'A quiz written for one class is not standardized.',
+  "A portfolio of a student's work": 'A portfolio is a collection of work, not a standardized test.',
+  "A teacher's notes from observation": 'Observation notes are informal data, not a standardized test.',
+ }),
+ 'A student with Prader-Willi syndrome may need supports related to': ('Prader-Willi syndrome is a genetic condition whose hallmark is an insatiable appetite. Students often need supervision and plans around food-seeking at school.', {
+  'Hearing aids in class': 'Hearing aids are not a typical need related to Prader-Willi syndrome.',
+  'Braille materials for reading': 'Braille is for students with visual impairments, not Prader-Willi.',
+  'Speech fluency therapy': 'Speech fluency therapy is not a hallmark need of Prader-Willi.',
+ }),
+ "A student's IQ is 70 and adaptive scores are also significantly low. Along with age of onset, this pattern is consistent with": ('An IQ of about 70 with significantly low adaptive scores, beginning during the developmental period, is consistent with intellectual disability. Both limitations are required.', {
+  'giftedness': 'Giftedness involves high scores, not low ones.',
+  'specific learning disability': 'Specific learning disability usually involves average or better reasoning.',
+  'emotional disturbance': 'The pattern of low IQ and adaptive skills points to intellectual disability, not emotional disturbance.',
+ }),
+ 'Which IDEA principle means no child with a disability can be excluded from a free appropriate public education?': ('Zero reject means no child with a disability can be excluded from a free appropriate public education, however severe the disability.', {
+  'Procedural safeguards': "Procedural safeguards protect parents' and students' rights in the process.",
+  'Parent participation': "Parent participation concerns families' role in decisions.",
+  'Stay-put': 'Stay-put keeps the current placement during disputes.',
+ }),
+ 'A fourth grader reads words accurately but cannot retell what she read. Her listening comprehension is also weak. This pattern most suggests': ('Under the Simple View of Reading, reading comprehension depends on decoding and language comprehension. Accurate decoding with weak reading and listening comprehension points to a language comprehension problem.', {
+  'Dyslexia with weak decoding': 'Her decoding is accurate, so dyslexia with weak decoding does not fit.',
+  'A problem with vision': 'Nothing suggests a vision problem.',
+  'A motor disability': 'Nothing suggests a motor disability.',
+ }),
+ 'Which disability category under IDEA includes conditions such as ADHD when they limit alertness and affect education?': ('Other health impairment covers conditions such as ADHD that limit strength, vitality or alertness and adversely affect education. ADHD is often served under OHI.', {
+  'Specific learning disability': 'ADHD is not itself a specific learning disability, though the two can co-occur.',
+  'Emotional disturbance': 'ADHD is not emotional disturbance.',
+  'Orthopedic impairment': 'Orthopedic impairment covers physical impairments, such as cerebral palsy.',
+ }),
+ 'Assistive technology must be considered': ('IDEA requires the IEP team to consider assistive technology for every student with an IEP, at every age.', {
+  'only for students with physical disabilities': 'AT must be considered for all students with IEPs, not only those with physical disabilities.',
+  'only by request': 'Consideration is required whether or not anyone asks.',
+  'only in high school': 'AT is considered at every age, from preschool on.',
+ }),
+ 'Under IDEA, an IEP must be reviewed': ('IDEA requires the IEP team to review the IEP at least once a year. A full reevaluation happens at least every three years.', {
+  'When a parent asks for it': 'Parents can request a review, but an annual review is required regardless.',
+  'At least once a month': 'Monthly IEP reviews are not required.',
+  'Every three years': 'Every three years is the reevaluation timeline, not the IEP review.',
+ }),
+ "A general education teacher's role on the IEP team includes": ('IDEA says the general education teacher on the IEP team helps decide positive behavioral supports and the supplementary aids, services, program modifications and supports for school personnel in the general classroom.', {
+  'signing only': 'The general education teacher contributes to planning, not just signing.',
+  'evaluating eligibility alone': "Eligibility is a team decision, not one person's.",
+  'nothing': 'The general education teacher is a required member with a real role.',
+ }),
+ 'A low-tech assistive device example is': ('A pencil grip is a simple, inexpensive, non-electronic tool, so it is low-tech assistive technology.', {
+  'screen-reading software': 'Screen-reading software is high-tech.',
+  'a speech-generating device': 'A speech-generating device is high-tech.',
+  'an eye-gaze system': 'An eye-gaze system is high-tech.',
+ }),
+ "A teacher asks which of her students may take the state's alternate assessment based on alternate achievement standards. It is for": ('The alternate assessment based on alternate achievement standards is only for students with the most significant cognitive disabilities. ESSA caps it at about 1 percent of all students tested statewide.', {
+  'All students who have an IEP': 'Most students with IEPs take the regular test, with or without accommodations.',
+  'English learners in their first year': 'English learners take the regular test, with language supports where allowed.',
+  'Gifted students in grades 3 to 8': 'Gifted students take the regular test.',
+ }),
+ 'Which practice best supports students who are deaf and use ASL?': ('Students who are deaf and use ASL need full visual access to communication: qualified interpreters for spoken content and captions for media, along with other visual supports.', {
+  'Seating at the back': 'Seating at the back makes it hard to see the interpreter, teacher and visuals.',
+  'Removing visual supports': 'Visual supports are essential for deaf students; removing them blocks access.',
+  'Speaking louder': 'Speaking louder does not give access to a student who relies on ASL.',
+ }),
+ 'Which statement about autism and intelligence is accurate?': ('Autism and intellectual ability are separate. Cognitive ability among autistic students ranges widely, from intellectual disability to giftedness.', {
+  'All autistic students are gifted': 'Some autistic students are gifted, but most are not; ability varies widely.',
+  'Autism is a form of intellectual disability': 'Autism is not a form of intellectual disability, though the two can co-occur.',
+  'All autistic students have an ID': 'Many autistic students do not have an intellectual disability.',
+ }),
+ 'A preschooler who is not yet using two-word phrases at age 3 should': ('Most children use two-word phrases by about age 2. A 3-year-old who does not should be referred for a speech-language evaluation so help can start early.', {
+  'be ignored until kindergarten': 'Waiting until kindergarten loses valuable time for early intervention.',
+  'be placed in special education automatically': 'No child is placed in special education without an evaluation and eligibility decision.',
+  'be held back': 'Holding back is not an intervention; evaluation comes first.',
+ }),
+ 'Which is a confidentiality requirement for IEP records?': ("FERPA and IDEA limit access to a student's records to school officials and others with a legitimate educational interest, unless parents consent.", {
+  'Records may be given to other parents': 'Records may not be given to other parents.',
+  'Records may be shared with any teacher': 'Only teachers with a legitimate educational interest may see the records, not any teacher.',
+  'Records may be posted': 'Records are private and may never be posted.',
+ }),
+ 'An extinction burst is': ('An extinction burst is a brief increase in a behavior, often more intense, when the reinforcement that maintained it stops. If adults stay consistent, the behavior then declines.', {
+  'A new reward': 'An extinction burst is a behavior change, not a new reward.',
+  'A medical emergency in class': 'It is a predictable behavior pattern, not a medical emergency.',
+  'The end of a behavior': 'The behavior ends later; the burst comes first.',
+ }),
+ 'A student with fragile X syndrome may show': ('Fragile X syndrome, a leading inherited cause of intellectual disability, often brings social anxiety, attention problems, gaze avoidance and sensory sensitivity.', {
+  'No learning differences': 'Learning differences are typical in fragile X, especially in males.',
+  'Visual impairment only': 'Visual impairment is not a typical feature.',
+  'Advanced social skills': 'Social anxiety, not advanced social skill, is common.',
+ }),
+ 'A teacher uses choral responding. This mainly increases': ('Choral responding has the whole group answer together, which greatly increases the number of student responses and keeps everyone engaged.', {
+  'More teacher talk time': 'Choral responding reduces teacher talk time and increases student talk.',
+  'Longer wait time': 'Its aim is more responses, not longer wait time.',
+  'More testing time': 'It is a practice strategy, not more testing time.',
+ }),
+ "A parent hands her child's teacher a signed letter asking the school to evaluate her son for a learning disability. The school must": ("A parent's written request for an evaluation must get a written response. The school either seeks consent to evaluate or gives prior written notice explaining why it refuses.", {
+  'Ignore the letter until the annual review': 'The school must respond promptly, not wait until the annual review.',
+  'Evaluate the student without consent': 'Parent consent is required before an initial evaluation.',
+  'Place the student in special education': 'A student cannot be placed before an evaluation and eligibility decision.',
+ }),
+ 'A parent revokes consent for all special education services in writing. The school must': ('Parents may revoke consent for all special education services in writing. The school must give prior written notice and then stop services. It may not use due process to override the revocation.', {
+  'continue services anyway': "Continuing services after revocation violates the parent's rights.",
+  'file for due process to force services': 'IDEA does not allow districts to file for due process to force services after revocation.',
+  'ignore it': 'The revocation must be honored, not ignored.',
+ }),
+ 'Which strategy supports math fact fluency for a student with a learning disability?': ('Short, frequent timed practice with feedback builds math fact fluency for students with learning disabilities.', {
+  'No practice at all': 'Without practice, facts never become automatic.',
+  'Calculators and nothing else': 'Calculators can support access but do not build fluency.',
+  'Long, rare practice sessions': 'Long, rare sessions are less effective than short, frequent ones.',
+ }),
+ 'After an FBA shows a student throws materials to escape hard tasks, which element is most essential in the behavior intervention plan?': ('The BIP must follow from the FBA: teach an acceptable way to request a break (a replacement that meets the escape function) and adjust tasks so they are manageable.', {
+  'Suspension after each incident': 'Suspension gives the student the escape he wants, which reinforces throwing.',
+  'Removing all hard tasks forever': 'Removing all hard tasks forever lowers access to the curriculum.',
+  'A description of the behavior only': 'A description of the behavior alone is not a plan.',
+ }),
+ 'A teacher pre-corrects before a transition by reminding students of the expectation. This is a': ('Pre-correction reminds students of expected behavior before a situation where problems are likely, preventing them in advance.', {
+  'Punishment for misbehavior': 'Pre-correction happens before behavior, so it is not punishment.',
+  'Reward for good behavior': 'It is a reminder, not a reward.',
+  'Consequence afterward': 'It comes before the behavior, not afterward.',
+ }),
+ 'Which statement about students with emotional and behavioral disorders and academics is accurate?': ('Many students with emotional and behavioral disorders have academic gaps, and academic and behavioral needs often occur together.', {
+  'They have no academic needs': 'Many students with EBD have academic needs.',
+  'Academic work should be avoided': 'Avoiding academic work widens gaps; instruction is needed.',
+  'They perform above grade level': 'Most students with EBD do not perform above grade level.',
+ }),
+ 'A teacher uses a self-monitoring checklist with a student. The main goal is': ('Self-monitoring teaches students to track their own behavior, which builds self-management and independence.', {
+  'To punish the student': 'Self-monitoring is a positive support, not punishment.',
+  'To grade the student': 'It is not a grading tool.',
+  'To replace instruction': 'It supports instruction; it does not replace it.',
+ }),
+ 'Which is the best way to resolve a disagreement with a co-teacher about grading?': ('Co-teachers should discuss grading criteria together and agree on a consistent approach based on standards and IEPs.', {
+  'Complain to students': 'Complaining to students is unprofessional.',
+  'Grade separately without talking': 'Grading separately without talking leads to inconsistency.',
+  'Let the students decide': 'Teachers decide grading criteria, not students.',
+ }),
+ 'Under Section 504, a student who needs only accommodations, not specialized instruction, receives': ('A student with a disability who needs only accommodations, not specially designed instruction, is usually served with a Section 504 plan.', {
+  'an IEP': 'An IEP requires a need for specially designed instruction.',
+  'nothing': 'The student is protected by Section 504 and is entitled to accommodations.',
+  'a behavior plan only': 'A behavior plan alone does not provide the needed accommodations; a 504 plan does.',
+ }),
+ "A teacher teaching color names points to the red card while saying 'red' so the student answers correctly every time, then slowly delays the hint. This approach is called": ('Errorless learning prompts so the student answers correctly every time, then gradually delays or fades the prompt. It prevents practicing mistakes.', {
+  'trial-and-error learning': 'Trial-and-error learning lets students make mistakes; this approach prevents them.',
+  'discovery learning': 'Discovery learning lets students find answers on their own; this is prompted.',
+  'extinction': 'Extinction withholds reinforcement; here correct answers are supported.',
+ }),
+ 'A team is writing an IEP for a 14-year-old with significant disabilities, focusing on self-care and community skills. Which assessment best informs present levels in functional skills?': ('Functional skills are best measured with functional tools, such as direct observation of daily tasks and adaptive behavior scales.', {
+  'A state reading test alone': 'A state reading test does not show self-care or community skills.',
+  'A grade report from last term': 'A grade report does not show functional skills.',
+  'A spelling test from class': 'A spelling test does not show functional skills.',
+ }),
+ 'Which IDEA principle requires that parents be meaningful members of the team?': ('Parent participation is a core IDEA principle: parents are meaningful members of the IEP team and take part in decisions.', {
+  'Zero reject': 'Zero reject is about including every child with a disability.',
+  'Least restrictive environment': 'Least restrictive environment is about where students are educated.',
+  'Nondiscriminatory evaluation': 'Nondiscriminatory evaluation is about fair testing.',
+ }),
+ 'Which lesson element is most important for students with attention difficulties?': ('Brief directions, also given in writing, reduce memory and attention load for students with attention difficulties.', {
+  'Long oral directions': 'Long oral directions overload attention and memory.',
+  'Unannounced changes': 'Unannounced changes disrupt students who rely on routines.',
+  'No breaks': 'Breaks help students refocus; removing them is unhelpful.',
+ }),
+ 'Students with Tourette syndrome may': ('Tourette syndrome involves motor and vocal tics that can change in type and frequency over time. Many students need only minor supports, such as understanding and breaks.', {
+  'An inability to speak': 'Tourette syndrome does not cause an inability to speak.',
+  'An intellectual disability': 'Intellectual disability is not typical of Tourette syndrome.',
+  'Trouble with reading only': 'Tourette is a tic disorder, not a reading disorder, though some students also have learning or attention needs.',
+ }),
+ 'A student uses a slant board and adapted scissors. These are examples of': ('Slant boards and adapted scissors are simple, low-tech tools that support fine motor access.', {
+  'High-tech AT': 'These tools are non-electronic, so they are low-tech, not high-tech.',
+  'Content modifications': 'They change access to tasks, not the content.',
+  'Behavior interventions': 'They support motor skills, not behavior.',
+ }),
+ 'A transition plan must include': ('IDEA requires the transition plan to include measurable postsecondary goals, based on age-appropriate transition assessments, and the transition services needed to reach them.', {
+  'no student input': 'Student input is central to transition planning.',
+  'only a list of colleges': 'A list of colleges is not enough; goals and services are required.',
+  'only work goals': 'Goals must address education or training as well as employment.',
+ }),
+ 'Class-wide peer tutoring is effective because it': ('Class-wide peer tutoring is effective because it gives every student active practice and fast feedback in a structured format.', {
+  'It removes all structure': 'Class-wide peer tutoring is highly structured.',
+  'It replaces assessment': 'It does not replace assessment.',
+  'It reduces practice time': 'It increases practice time rather than reducing it.',
+ }),
+ 'Which statement about working memory is most accurate?': ('Working memory holds information briefly while it is used. Weak working memory makes tasks like mental math and multistep directions hard.', {
+  'It affects only long-term memory': 'Working memory is short-term, active memory, not long-term memory.',
+  "It can't be supported in class": 'It can be supported in class with visuals, checklists and chunking.',
+  'It is the same as intelligence': 'Working memory is related to but distinct from overall intelligence.',
+ }),
+ 'Which is an example of a summative assessment?': ('Summative assessments measure learning at the end of a unit or course, such as an end-of-unit test.', {
+  'An exit ticket': 'An exit ticket is a quick formative check.',
+  'A thumbs-up check': 'A thumbs-up check is a quick formative check.',
+  'A quick write during class': 'A quick write during class is formative.',
+ }),
+ 'Which law requires that students with disabilities be included in state accountability systems?': ('The Every Student Succeeds Act requires that students with disabilities be included in state assessment and accountability systems and reported as a subgroup.', {
+  'HIPAA': 'HIPAA protects health information.',
+  'FERPA': 'FERPA protects education records.',
+  'Title IX': 'Title IX bans sex discrimination.',
+ }),
+ 'Which is an example of a receptive language difficulty?': ('Receptive language is understanding language. Trouble following spoken directions is a receptive language difficulty.', {
+  'Trouble saying the /r/ sound': 'Trouble saying /r/ is an articulation issue.',
+  'Stuttering on first words': 'Stuttering is a fluency issue.',
+  'Trouble forming letters': 'Trouble forming letters is a motor (handwriting) issue.',
+ }),
+ 'A child with fetal alcohol spectrum disorder may show': ('Fetal alcohol spectrum disorder often affects memory, executive function, attention and learning.', {
+  'No learning differences': 'Learning differences are typical in FASD.',
+  'Physical differences only': 'FASD can cause physical differences, but it also affects learning and behavior.',
+  'Advanced math skills': 'Advanced math skills are not typical; math is often an area of difficulty.',
+ }),
+ "Maslow's hierarchy suggests a student who is hungry or unsafe will": ("Maslow's hierarchy holds that basic needs such as food and safety come before higher-level learning. A hungry or unsafe student will struggle until those needs are met.", {
+  'Learn best when hungry': 'Hunger makes learning harder, not better.',
+  'Not be affected at all': 'Unmet needs do affect learning.',
+  'Need harder work': 'Harder work does not address unmet basic needs.',
+ }),
+ 'Shaping is': ('Shaping reinforces successive approximations, closer and closer versions of a target behavior, building new behaviors step by step.', {
+  'Punishing wrong behavior': 'Shaping uses reinforcement, not punishment.',
+  'Random rewards': 'Rewards in shaping are tied to each closer approximation, not random.',
+  'Ignoring behavior': 'Shaping actively reinforces progress, not ignoring behavior.',
+ }),
+ 'Which is an adaptive behavior skill?': ('Adaptive behavior includes practical, daily living skills, such as using money to buy lunch.', {
+  'Writing an essay': 'Writing an essay is an academic skill.',
+  'Solving algebra problems': 'Solving algebra problems is an academic skill.',
+  'Reading a novel': 'Reading a novel is an academic skill.',
+ }),
+ 'Which practice reflects culturally responsive collaboration with families?': ('Culturally responsive collaboration asks families about their goals and priorities for their child and lets those shape plans.', {
+  'Assuming all families want the same thing': "Families' goals differ; assuming they are the same ignores them.",
+  'Using only English': 'Interpreters and translated materials may be needed.',
+  'Deciding without input': 'Families should be heard before decisions are made.',
+ }),
+ 'Which approach best supports students with disabilities in inclusive science labs?': ('Assigning roles and providing adapted materials and clear visual steps let students with disabilities take part fully in science labs.', {
+  'Removing them from labs': 'Removing students from labs denies access to hands-on learning.',
+  'Having them watch only': 'Watching only does not let them participate.',
+  'Using only lectures': 'Lectures alone remove the hands-on learning labs provide.',
+ }),
+ 'A teacher breaks hand washing into ten steps and records which steps a student completes without help. Task-analytic assessment measures': ('Task-analytic assessment breaks a skill into steps and records which steps the student does alone. It shows where in the chain the student needs support.', {
+  "The student's IQ score": 'It does not measure IQ.',
+  'How fast the student reads': 'It does not measure reading speed.',
+  "The student's attendance": 'It does not measure attendance.',
+ }),
+ 'A teacher keeps learning about evidence-based practices by': ('Teachers keep current by using credible sources, such as the What Works Clearinghouse and peer-reviewed professional journals.', {
+  'using outdated methods': 'Outdated methods may lack current evidence.',
+  'relying on social media only': 'Social media is not reviewed and can spread unsupported ideas.',
+  'avoiding research': 'Research should guide practice, not be avoided.',
+ }),
+ 'Which practice best supports collaboration in co-teaching?': ('Co-teaching works best with regular co-planning time and shared responsibility for all students.', {
+  'One teacher always leading': 'When one teacher always leads, parity is lost.',
+  'No planning': 'Without planning, co-teaching often becomes one teach, one assist by default.',
+  'Separate classrooms': 'Co-teachers teach together in the same room.',
+ }),
+ 'A teacher started a new math intervention three weeks ago and wonders if it is working. Which data point most reliably shows whether an intervention is working?': ('The trend across several weeks of data is more reliable than any single point for judging whether an intervention is working.', {
+  'A single test score': 'A single test score can be affected by a bad day or measurement error.',
+  "A teacher's general feeling": 'A general feeling is not data.',
+  "The student's mood that day": "The student's mood on one day is not a measure of progress.",
+ }),
+ 'Peer-mediated instruction involves': ("Peer-mediated instruction trains peers to support classmates' social or academic skills, under teacher guidance.", {
+  'removing teachers': 'Teachers still lead; peers add support.',
+  'peers grading tests': 'Peers support learning; they do not grade tests.',
+  'peers deciding placements': 'Placement decisions are made by the IEP team, not peers.',
+ }),
+ 'Language differences that come from a regional or cultural dialect are': ('Dialects are rule-governed language varieties. Differences that come from a regional or cultural dialect are not disorders and should not be treated as such.', {
+  'Always speech disorders': 'Dialect differences are differences, not speech disorders.',
+  'Signs of intellectual disability': 'Dialect has nothing to do with intellectual ability.',
+  'Reasons for special education': 'A dialect alone is not a reason for special education.',
+ }),
+ 'A crisis plan for a student with severe behavior should': ('A crisis plan for severe behavior should describe de-escalation steps, who responds and how, and how to keep everyone safe. Restraint is a last resort for imminent danger.', {
+  'be shared with all students': 'Crisis plans contain confidential student information and are shared only with staff who need them.',
+  'rely on restraint first': 'Restraint is a last resort for imminent danger, not the first step.',
+  'be unwritten': 'Crisis plans must be written so every responder follows the same steps.',
+ }),
+ 'Students with intellectual disability often learn best when instruction': ('Students with intellectual disability usually learn best with explicit, concrete instruction, many examples, repeated practice and real-life tasks.', {
+  'Abstract and fast-paced': 'Abstract, fast-paced instruction is too hard to follow without support.',
+  'Free of repetition': 'Repetition and practice help skills stick.',
+  'Free of real-life tasks': 'Real-life, functional tasks help students use skills.',
+ }),
+ "Two aides are recording a student's off-task behavior, but their counts often differ. The teacher wants them to agree more often. Interrater reliability is improved when": ('Interrater reliability improves when observers use a clear operational definition of the behavior and practice recording together until their counts match.', {
+  'Observers use their own definitions': 'When each observer uses their own definition, agreement drops.',
+  'Only one person observes': 'With only one observer, agreement cannot be checked.',
+  'No definitions are written down': 'Without written definitions, observers count different things.',
+ }),
+ 'The age of majority transfer means that, where state law provides, at age 18': ('Where state law provides, IDEA rights transfer from parents to the student at the age of majority, often 18. The student must be told at least one year before. Services and the IEP continue.', {
+  'services end': 'Services can continue past 18, often to 21 or 22.',
+  'the IEP ends': 'The IEP continues; only the rights holder changes.',
+  'parents gain new rights': 'Rights move from the parents to the student, not the other way.',
+ }),
+ 'A student with a reading disability takes a science test. The team wants to support him without changing what the test measures. Which practice protects validity?': ('Accommodations protect validity when they do not change the skill being measured. On a science test, read-aloud or extra time keeps the construct the same.', {
+  'Reading a reading test aloud': 'Reading a reading test aloud changes what the test measures.',
+  'Giving hints during the test': 'Hints during the test change what is measured and inflate scores.',
+  'Changing answers for the student': 'Changing answers for the student invalidates the results.',
+ }),
+ 'A student with low vision may benefit most from': ('Students with low vision usually read print with supports that enlarge and clarify it, such as magnification, large print and high contrast.', {
+  'Braille instead of print': 'Many students with low vision read print; braille is for students who cannot use print efficiently.',
+  'No changes to materials': 'Students with low vision usually need support to access print.',
+  'A reduced reading load': 'Reducing the reading load lowers access instead of supporting it.',
+ }),
+ 'A teacher glances up every two minutes when a timer vibrates and notes whether a student is writing. Momentary time sampling records whether a behavior': ('Momentary time sampling records whether the behavior is happening at the exact moment the interval ends, such as when a timer vibrates.', {
+  'Happened any time in the interval': 'Recording whether it happened at any time during the interval is partial-interval recording.',
+  'Lasted the whole interval': 'Recording whether it lasted the whole interval is whole-interval recording.',
+  'Happened the day before': 'Behavior from the day before is not part of any interval method.',
+ }),
+ 'An articulation disorder involves': ('An articulation disorder involves trouble producing certain speech sounds correctly, such as substituting or distorting sounds.', {
+  'Understanding spoken words': 'Understanding spoken words is receptive language.',
+  'Using correct grammar': 'Using correct grammar is expressive language, not speech.',
+  'Reading text aloud': 'Reading text aloud is a reading skill, not articulation.',
+ }),
+ 'The Simple View of Reading states that reading comprehension is the product of': ('The Simple View of Reading (Gough and Tunmer) says reading comprehension equals decoding times language comprehension. A weakness in either limits understanding.', {
+  'Vocabulary and handwriting': 'Vocabulary is part of language comprehension, but handwriting is not in the formula.',
+  'Speed and accuracy': 'Speed and accuracy describe fluency, not the formula.',
+  'Fluency and spelling': 'Fluency and spelling are not the two parts of the Simple View.',
+ }),
+ 'Which strategy best supports reading comprehension for students with learning disabilities?': ('Explicitly teaching comprehension strategies, such as summarizing, questioning and monitoring, improves reading comprehension for students with learning disabilities.', {
+  'Assigning more independent reading only': 'Independent reading alone does not teach strategies students need.',
+  'Skipping reading': 'Skipping reading denies students access and practice.',
+  'Reading only easy texts': 'Strategies help students handle harder, grade-level texts, not just easy ones.',
+ }),
+ 'A student with a learning disability shows a large gap between strong oral vocabulary and weak spelling. This is an example of': ('Learning disabilities often show uneven profiles, such as strong oral vocabulary with weak spelling.', {
+  'A lack of effort in spelling': 'Nothing suggests lack of effort; the gap reflects a learning difference.',
+  'A hearing problem in class': 'Nothing suggests a hearing problem.',
+  'Low overall ability': 'Strong oral vocabulary shows overall ability is not low.',
+ }),
+ 'A student who stutters most likely has a disorder of': ('Stuttering is a speech fluency disorder marked by repetitions, prolongations or blocks that interrupt the flow of speech.', {
+  'language comprehension': 'Stuttering does not affect understanding language.',
+  'hearing': 'Stuttering is not a hearing problem.',
+  'reading': 'Stuttering is a speech disorder, not a reading disorder.',
+ }),
+ 'A social narrative (social story) is used to': ('A social narrative describes a social situation and the expected behavior in a clear, personal way, helping a student prepare for it.', {
+  'punish behavior': 'Social narratives teach expectations; they do not punish.',
+  'test reading': 'They teach social situations, not test reading.',
+  'replace instruction': 'They support instruction, not replace it.',
+ }),
+ 'Partial-interval recording records whether a behavior': ('Partial-interval recording marks an interval if the behavior occurs at any time during it. It tends to overestimate how often behavior occurs.', {
+  'never occurred': 'It records occurrence, not absence.',
+  'lasted the whole interval': 'Recording whether behavior lasted the whole interval is whole-interval recording.',
+  'occurred at the end of the interval': 'Recording only at the end of the interval is momentary time sampling.',
+ }),
+ 'Backward chaining begins by teaching': ('Backward chaining teaches the last step first. The adult does the earlier steps and the student completes the task, so every trial ends in success. Steps are added backward over time.', {
+  'no steps': 'Backward chaining does teach steps.',
+  'the first step': 'Teaching the first step first is forward chaining.',
+  'all steps at once': 'Teaching all steps at once is total-task chaining.',
+ }),
+ 'A student with dysgraphia most likely has difficulty with': ('Dysgraphia is a learning disability that affects handwriting and written expression, including letter formation, spacing and spelling.', {
+  'Understanding spoken language': 'Understanding spoken language is a receptive language skill.',
+  'Reading numbers': 'Reading numbers is not the core difficulty of dysgraphia.',
+  'Hearing': 'Hearing is unrelated to dysgraphia.',
+ }),
+ 'A teacher wants to improve family partnerships. Which approach works best?': ('Frequent positive contact, such as sharing successes, builds trust so that harder conversations go better.', {
+  'Contacting only for problems': 'Contacting families only about problems damages trust.',
+  'Avoiding contact': 'Avoiding contact leaves families out.',
+  'Communicating only by report card': 'Report cards alone are too infrequent for partnership.',
+ }),
+ 'A teacher explicitly teaches the steps of a long division problem with a cue card. This is an example of': ('A cue card that lists the steps of long division, taught explicitly, is a procedural strategy with a visual prompt.', {
+  'discovery learning': 'Discovery learning has students find methods themselves; this is explicit.',
+  'punishment': 'A cue card is support, unrelated to punishment.',
+  'free choice': 'The steps are taught directly, not left to free choice.',
+ }),
+ 'Which statement best describes comorbidity?': ('Comorbidity means having two or more conditions at once, such as ADHD and a learning disability.', {
+  'One single condition': 'One single condition is the opposite of comorbidity.',
+  'A type of test score': 'Comorbidity is not a type of test score.',
+  'A disability that goes away': 'Comorbidity does not mean a disability goes away.',
+ }),
+ 'Which is a characteristic of childhood-onset anxiety that a teacher might notice?': ('Childhood anxiety often shows as worry about performance, reassurance-seeking, avoidance and physical complaints.', {
+  'Constant laughter in class': 'Constant laughter is not a sign of anxiety.',
+  'An advanced vocabulary': 'Advanced vocabulary is unrelated to anxiety.',
+  'Strong, neat handwriting': 'Neat handwriting is unrelated to anxiety.',
+ }),
+ 'A school may remove a student with a disability to an interim setting for up to 45 school days for': ('IDEA allows removal to an interim setting for up to 45 school days, regardless of manifestation, for weapons, illegal drugs or controlled substances, or serious bodily injury.', {
+  'tardiness': 'Tardiness is not one of the special circumstances.',
+  'any rule violation': 'Only three special circumstances qualify, not any rule violation.',
+  'dress code violations': 'Dress code violations are not a special circumstance.',
+ }),
+ 'A behavior plan says a student is "disrespectful," and staff disagree on what counts. The team rewrites the target. An operational definition of a behavior should be': ('An operational definition describes behavior in observable, measurable terms, such as "says insults or curses at adults," so different observers can agree.', {
+  'Kept vague to cover more': 'Vague definitions cannot be measured reliably.',
+  'Based on how the teacher feels': 'Feelings are subjective and do not let observers agree.',
+  'A label such as "lazy"': 'Labels like "lazy" are judgments, not observable behavior.',
+ }),
+ 'Extinction in behavior management means': ('Extinction means withholding the reinforcement that maintained a behavior. An extinction burst may happen first before the behavior declines.', {
+  'adding a reward': 'Extinction removes reinforcement; it does not add a reward.',
+  'punishing a behavior': 'Extinction withholds reinforcement; it does not add punishment.',
+  'removing the student': 'Removing the student is time-out, a different procedure.',
+ }),
+ "A team considers how a student's family, school, neighborhood and community policies all shape his behavior. Which theory does this reflect?": ("Bronfenbrenner's ecological theory says development is shaped by layered systems, from family and school to neighborhood and community policies.", {
+  "Kohlberg's moral stages": "Kohlberg's stages describe moral reasoning.",
+  "Skinner's operant conditioning": "Skinner's operant conditioning focuses on behavior and consequences.",
+  "Piaget's stages of cognition": "Piaget's stages describe cognitive development.",
+ }),
+ 'Chaining teaches': ('Chaining teaches a multi-step skill, such as hand washing, by linking steps in order. It uses forward, backward or total-task methods.', {
+  'One isolated step practiced over and over': 'Chaining links steps; it does not practice one step in isolation.',
+  'Academic content in a set sequence of lessons': 'A sequence of academic lessons is curriculum planning, not chaining.',
+  'Social skills through peer role plays': 'Peer role plays teach social skills; they are not chaining.',
+ }),
+ 'A screener flagged a student in reading, and the teacher now gives a longer test of phonics and decoding skills. A diagnostic assessment differs from a screener because it gives': ('After a screener flags risk, a diagnostic assessment gives detailed data on specific skills, such as which phonics patterns are missing, so teaching can target them.', {
+  'Is shorter than a screener': 'Diagnostic assessments are usually longer than screeners.',
+  'Is given to every student': 'Giving a test to every student is screening.',
+  'Replaces instruction time': 'Diagnostics inform instruction; they do not replace it.',
+ }),
+ 'The Americans with Disabilities Act applies to': ('The ADA covers state and local governments, including public schools (Title II), and many private entities, such as businesses and private schools that are not religious (Title III).', {
+  'Private businesses but not public schools': 'Title II of the ADA covers public schools.',
+  'Adults in the workplace but not children in school': 'The ADA protects children in school, not only adults at work.',
+  'Federal agencies and their contractors': 'Federal agencies and contractors are mainly covered by the Rehabilitation Act, including Section 504.',
+ }),
+ 'Response cards are used to': ('Response cards let every student answer at once, so the teacher can quickly check understanding and adjust.', {
+  'replace tests': 'Response cards are quick checks; they do not replace tests.',
+  'punish students': 'They are an engagement tool, not punishment.',
+  'keep students quiet': 'Students respond actively, so they are not a way to keep students quiet.',
+ }),
+ "A kindergartner cannot tell whether 'cat' and 'hat' rhyme and struggles to clap syllables. These signs most suggest weakness in": ('Rhyming and clapping syllables are phonological awareness skills. Weakness in them is an early sign of risk for dyslexia.', {
+  'fine motor skills': 'No fine motor skill is involved in rhyming.',
+  'visual memory': 'Rhyming and syllables are sound skills, not visual memory.',
+  'math reasoning': 'These are sound skills, not math reasoning.',
+ }),
+ 'Which practice supports a student who is blind in math?': ('A student who is blind needs tactile access to math: tactile graphics, manipulatives and instruction in the Nemeth Code for braille math.', {
+  'Visual graphs only': 'Visual graphs alone are inaccessible to a student who is blind.',
+  'Removing math': 'Removing math denies access to the curriculum.',
+  'Copying from the board': 'A student who is blind cannot copy from the board.',
+ }),
+ 'In Cedar Rapids Community School District v. Garret F. (1999), a student needed continuous nursing care during the school day. The Supreme Court held that': ('In Cedar Rapids v. Garret F. (1999), the Supreme Court held that continuous nursing services needed during the school day are related services the district must provide, because a physician is not required to perform them. Cost was not a defense.', {
+  'the school may refuse because the services are costly': 'The Court held that cost does not excuse a district from providing required services.',
+  'nursing care is never a related service': 'Nursing services that do not require a physician can be related services.',
+  'the parents must pay for the nurse': 'The school, not the parents, must provide the nursing services.',
+ }),
+ "A teacher wants to measure a student's math growth using material from his own classroom lessons. Which is an example of a curriculum-based assessment in math?": ("Curriculum-based assessment uses material from the student's own curriculum, such as a timed probe of the math skills being taught, to measure growth.", {
+  'An IQ test given by the psychologist': 'An IQ test is a standardized cognitive measure, not curriculum-based.',
+  'A personality test given once': 'A personality test is not a curriculum-based assessment.',
+  'A vision screening by the nurse': 'A vision screening is a health check, not curriculum-based.',
+ }),
+ 'Which practice best supports students with emotional disturbance?': ('Students with emotional disturbance benefit from consistent routines, positive relationships and explicit social-emotional skill instruction.', {
+  'Harsh punishment': 'Harsh punishment often escalates behavior.',
+  'Ignoring behavior': 'Ignoring behavior leaves needs unmet.',
+  'Removing all structure': 'Structure helps; removing it increases problems.',
+ }),
+ "Which best describes a teacher's duty under an IEP?": ('IEPs are legally binding. Teachers must implement the accommodations and services written in the IEP.', {
+  'Choosing which parts to follow': 'Teachers cannot choose which parts to follow.',
+  'Following it only during tests': 'The IEP applies every day, not only during tests.',
+  'Ignoring it if busy': 'Being busy does not excuse following the IEP.',
+ }),
+ 'Which may an IEP team member be excused from?': ("An IEP team member may be excused from a meeting if the parent and school agree in writing. If the member's area is discussed, the member must give written input in advance.", {
+  'Any meeting without notice': 'Excusal requires written agreement, not just a missing member.',
+  'All meetings permanently': 'Excusal is decided per meeting, not permanently.',
+  'Writing their own reports': 'Members whose area is discussed must provide written input.',
+ }),
+ 'A student who freezes and avoids tasks after a traumatic event may be showing': ('Freezing and avoiding tasks after a traumatic event can be a trauma response. The student needs safety, predictability and support, not punishment.', {
+  'Defiance and nothing else': 'Seeing it only as defiance misreads a trauma response.',
+  'Simple laziness': 'Calling it laziness misreads a trauma response.',
+  'A reading disorder': 'Nothing suggests a reading disorder.',
+ }),
+ 'The continuum of alternative placements under IDEA ranges from': ("IDEA's continuum of alternative placements runs from general education classes through special classes and special schools to home and hospital instruction.", {
+  'Special schools and residential programs': 'Special schools and residential programs are only one end of the continuum.',
+  'Resource rooms to self-contained classes in one school': 'Resource rooms and self-contained classes in one school are too narrow a range.',
+  'General classes with co-teaching and aides': 'General classes with co-teaching are only one end of the continuum.',
+ }),
+ 'Which describes a mentoring relationship for new special educators?': ('Mentoring gives new special educators ongoing support from an experienced teacher, with feedback and guidance. It supports growth and retention.', {
+  'A one-time meeting': 'Mentoring is ongoing, not a one-time meeting.',
+  'An evaluation': 'Mentoring is support, not evaluation.',
+  'A disciplinary process': 'Mentoring is support, not discipline.',
+ }),
+ 'A team is planning for a 16-year-old who is unsure what job he wants after high school. Which assessment best evaluates his transition needs?': ('Interest and vocational inventories, along with interviews and job tryouts, are age-appropriate transition assessments that help a student explore career options.', {
+  'A spelling test given in class': 'A spelling test does not show transition interests or needs.',
+  'A math test and nothing else': 'A math test alone is too narrow for transition planning.',
+  'An IQ score and nothing else': 'An IQ score alone does not show interests or career preferences.',
+ }),
+ 'A teacher uses graphic organizers for a student with learning disabilities. The main benefit is': ('Graphic organizers make relationships among ideas visible, which helps students with learning disabilities understand and organize information.', {
+  'replacing instruction': 'Organizers support instruction; they do not replace it.',
+  'grading faster': 'Their purpose is supporting learning, not faster grading.',
+  'reducing reading': 'They organize ideas; they do not reduce reading.',
+ }),
+ "Which assessment identifies a student's preferred reinforcers?": ('A preference assessment, such as offering items in pairs and noting choices, identifies which items or activities a student prefers, so they can be used as effective reinforcers.', {
+  'An IQ test': 'An IQ test measures cognitive ability, not preferences.',
+  'A reading inventory': 'A reading inventory measures reading levels, not preferences.',
+  'A hearing test': 'A hearing test measures hearing, not preferences.',
+ }),
+ 'Which statement best describes deaf culture?': ('Many Deaf people see deafness as a cultural identity, with a community, shared values and American Sign Language as its language. "Deaf" with a capital D often refers to that culture.', {
+  'A medical diagnosis only': 'Deaf culture is a community and identity, not only a medical diagnosis.',
+  'A learning disability': 'Deafness is not a learning disability.',
+  'A temporary condition': 'Deafness and Deaf identity are lasting, not temporary.',
+ }),
+ 'A teacher provides a word bank and sentence starters for a writing task. These are': ('A word bank and sentence starters are scaffolds: supports that help students access the same task and are faded as skill grows.', {
+  'modifications of the grade standard': 'The grade-level standard stays the same, so they are not modifications.',
+  'punishments': 'They are supports, not punishments.',
+  'assessments': 'They support writing; they do not measure it.',
+ }),
+ 'A teen with an intellectual disability is learning to use a debit card. This targets': ('Using a debit card is a practical money skill, part of independent living and adaptive behavior.', {
+  'Solving algebra equations': 'Algebra is an academic skill, not the target here.',
+  'Analyzing literature themes': 'Analyzing literature is an academic skill.',
+  'Learning a foreign language': 'Learning a foreign language is an academic skill.',
+ }),
+ 'Which language skill typically develops first?': ('Children understand words (receptive language) before they produce them, and both come well before reading, writing and spelling.', {
+  'Writing sentences': 'Writing sentences develops years later.',
+  'Reading': 'Reading develops later, usually with instruction.',
+  'Spelling': 'Spelling develops later, with reading and writing.',
+ }),
+ 'Which instructional practice best supports students with learning disabilities in writing?': ('Explicit strategy instruction with modeling and self-regulation, such as Self-Regulated Strategy Development, is evidence-based for students with learning disabilities in writing.', {
+  'Grammar worksheets only': 'Grammar worksheets alone do not teach planning and composing strategies.',
+  'Free writing with no guidance': 'Free writing without guidance lacks the explicit instruction these students need.',
+  'Copying paragraphs': 'Copying paragraphs is not composing.',
+ }),
+ "Which practice best supports a student's transition from early intervention to preschool special education?": ('IDEA Part C requires transition planning, including a transition conference held before the child turns 3, so preschool special education services can begin on time.', {
+  'Starting kindergarten early': 'The child moves to preschool services at 3, not kindergarten.',
+  'No planning': 'Transition planning is required, not optional.',
+  'Waiting until age 5': 'Waiting until age 5 would leave a gap in services; planning happens before 3.',
+ }),
+ 'A publisher claims its test measures fourth-grade fractions. Reviewers check that the items match those skills. Which describes test validity evidence based on content?': ("Validity evidence based on content checks whether a test's items represent the skills it claims to measure, such as fourth-grade fractions.", {
+  'The test is short': 'Test length is not validity evidence.',
+  'The test is popular with schools': 'Popularity is not validity evidence.',
+  'Scores are consistent over time': 'Consistent scores over time show reliability.',
+ }),
+ 'Which math strategy supports students with working memory weaknesses?': ('Worked examples and reference sheets reduce how much a student must hold in working memory during math.', {
+  'Requiring mental math only': 'Mental math only increases memory load.',
+  'Removing visuals': 'Visuals act as external memory and help.',
+  'Longer problem sets': 'Longer problem sets add load without support.',
+ }),
+ 'A parent asks how she will know if her daughter is improving on her IEP goals. Which practice best communicates progress on IEP goals?': ('IDEA requires the IEP to state how and when progress will be reported, often with report cards. Regular reports using data on each goal show parents whether their child is improving.', {
+  'A summary at the annual IEP meeting': 'A summary only at the annual meeting is too infrequent.',
+  'A note when a goal is fully met': 'A note only when a goal is met comes too late to help.',
+  'Quick verbal comments at pickup': 'Quick verbal comments are not documented data.',
+ }),
+ "A student's IEP goal reads 'will improve reading.' The problem is that it is": ('"Will improve reading" is not measurable. A measurable goal names the condition, an observable behavior and a criterion, such as words correct per minute.', {
+  'too measurable': 'The goal is vague, not too measurable.',
+  'too specific': 'The goal is too vague, not too specific.',
+  'legally required': 'IDEA requires measurable goals, so this vague goal does not meet the requirement.',
+ }),
+ 'Which statement about behavior contracts is accurate?': ("A behavior contract is a written agreement, made with the student, that states expectations, rewards and each person's responsibilities. Contracts work best when co-created.", {
+  'They are punishments': 'Contracts are agreements, not punishments.',
+  'They have no student input': 'Students help write them.',
+  'They replace instruction': 'Contracts support behavior; they do not replace instruction.',
+ }),
+ "A third grader's weekly reading probe scores have been flat for six weeks despite a Tier 2 intervention given as planned. The team should": ('Flat data for six weeks, with an intervention given as planned, show the student is not responding. The team should change or intensify the intervention.', {
+  'Stop progress monitoring': 'Monitoring must continue to judge the next change.',
+  "Lower the student's goal": 'Lowering the goal lowers expectations instead of fixing instruction.',
+  'Keep the same plan longer': 'Keeping the same plan ignores data showing no growth.',
+ }),
+ 'Which describes a self-contained classroom?': ('A self-contained classroom serves only students with disabilities for most of the school day. It is a more restrictive placement on the continuum.', {
+  'A gifted classroom': 'A gifted classroom is not what the term means.',
+  'A general education classroom': 'A general education classroom serves all students.',
+  'A study hall': 'A study hall is not a special education placement.',
+ }),
+ 'Which is a typical feature of students with emotional disturbance under IDEA?': ("IDEA's emotional disturbance definition includes inappropriate types of behavior or feelings under normal circumstances, among five characteristics that must adversely affect education.", {
+  'Average social skills': 'Average social skills are not a criterion; trouble with relationships is.',
+  'Above-average grades': 'Above-average grades are not a criterion; ED must adversely affect performance.',
+  'No impact on school': 'ED must affect educational performance.',
+ }),
+ 'Which reinforcement is a primary reinforcer?': ('Primary reinforcers meet biological needs, such as food or water. Their value does not have to be learned.', {
+  'Praise': 'Praise is a secondary (learned) reinforcer.',
+  'Tokens': 'Tokens are secondary reinforcers whose value is learned.',
+  'Stickers': 'Stickers are secondary reinforcers.',
+ }),
+ 'Which statement about the impact of poverty on development is accurate?': ("Poverty can limit access to resources such as nutrition, health care and books, which raises developmental risk. It does not determine a child's ability.", {
+  'It determines intelligence': 'Poverty does not determine intelligence.',
+  'It has no effect': 'Poverty can affect development through limited resources and stress.',
+  'It always causes disability': 'Poverty does not always cause disability.',
+ }),
+ "A student's z-score on a vocabulary test is −1.0. His father asks how far from average that is. A z-score of −1.0 means the score is": ('A z-score shows how many standard deviations a score is from the mean: z = (score - mean) / SD. A z of -1.0 is one SD below the mean, about the 16th percentile.', {
+  'Right at the average': 'A z of 0 is at the average.',
+  'One standard deviation above': 'A negative z is below the mean, not above.',
+  'Two deviations below': 'Two SDs below would be a z of -2.0.',
+ }),
+ 'An IFSP (Individualized Family Service Plan) differs from an IEP because it': ('An IFSP serves children from birth to age 3 and their families under Part C. It is family-centered, with outcomes for the family and services in natural settings.', {
+  'has no goals': 'IFSPs include outcomes for the child and family.',
+  'is for high school students': 'IFSPs serve infants and toddlers, not high school students.',
+  'is written only by doctors': 'A team writes the IFSP with the family.',
+ }),
+ 'A student often hits classmates during group work, and the team wants to know why. A functional behavior assessment should include': ('An FBA uses multiple data sources, including direct observation and ABC (antecedent-behavior-consequence) data, plus interviews, to find why the behavior happens.', {
+  'An IQ test given by a psychologist': 'An IQ test is not FBA data.',
+  'Parent opinions and nothing else': 'Parent opinions alone are too narrow.',
+  'A teacher interview and nothing else': 'A teacher interview alone is too narrow; direct observation is needed.',
+ }),
+ 'Which statement about lead exposure in children is accurate?': ('Lead exposure in children is a known developmental risk that can harm learning, attention and behavior.', {
+  'It has no effects on learning': 'Lead exposure can affect learning.',
+  'It affects only adults at work': 'Children are especially vulnerable to lead.',
+  'It improves memory and focus': 'Lead harms memory and focus; it does not improve them.',
+ }),
+ 'A student scores very low on a standardized reading test, but her teacher sees her read grade-level books well in class. The team should': ('When a test score and classroom performance conflict, the team should gather more data to understand the difference before deciding anything.', {
+  'Trust the test only': 'Trusting the test alone relies on one source.',
+  'Trust the teacher only': 'Trusting the teacher alone relies on one source.',
+  'Ignore both sources': 'Ignoring both wastes useful information.',
+ }),
+ 'Which statement about students with Type 1 diabetes is accurate?': ('Students with Type 1 diabetes often need health plans and Section 504 accommodations, such as snacks, blood sugar checks and nurse access.', {
+  'Always need an IEP': 'An IEP is needed only if the student also needs specially designed instruction.',
+  'Cannot take part in PE': 'Most students with diabetes can take part in PE with planning.',
+  'Need a modified curriculum': 'Diabetes does not usually require a modified curriculum.',
+ }),
+ 'Which statement about cultural responsiveness in IEP meetings is accurate?': ("Culturally responsive IEP teams consider each family's culture, language and values in planning, and provide interpreters so parents understand.", {
+  'Interpreters are optional': 'Interpreters are required when parents need them to understand.',
+  'Culture is irrelevant': 'Culture shapes how families view disability and planning.',
+  'Families must adapt to the school only': 'Schools should adapt to families too, not only the reverse.',
+ }),
+ 'Which practice best builds independence in a student who depends on adult prompts?': ('Systematic prompt fading and self-monitoring tools, such as checklists, move a student from relying on adults to working on their own.', {
+  'More prompts': 'Adding prompts increases dependence.',
+  'Doing the work for the student': 'Doing the work for the student increases dependence.',
+  'Removing tasks': 'Removing tasks keeps the student from learning the skill.',
+ }),
+ 'Which practice reduces problem behavior during transitions?': ('Visual timers and warnings before changes make transitions predictable, which reduces problem behavior.', {
+  'Unclear expectations': 'Unclear expectations increase problems; clarity helps.',
+  'Sudden changes': 'Sudden changes increase problems; warnings help.',
+  'Long waits': 'Long waits create downtime that invites problems.',
+ }),
+ 'Premature birth is a risk factor for': ('Premature birth raises the risk of developmental delays and learning difficulties, though many children born early develop typically.', {
+  'Giftedness in later years': 'Prematurity is not a known risk factor for giftedness.',
+  'Greater adult height': 'Prematurity is not linked to greater adult height.',
+  'No differences from peers': 'Risk is higher than for children born at term.',
+ }),
+ 'Which describes direct instruction (DI)?': ('Direct Instruction (DI) uses carefully sequenced, scripted, fast-paced lessons with frequent student responses and immediate correction.', {
+  'Silent reading': 'DI is interactive, not silent reading.',
+  'Unstructured discovery': 'DI is scripted, not unstructured discovery.',
+  'Independent projects only': 'DI is teacher-led, not independent projects.',
+ }),
+ 'Which practice best supports students with disabilities in physical education?': ('Adapted physical education modifies activities and equipment so students with disabilities can participate meaningfully.', {
+  'Excusing them from PE': 'Excusing students from PE denies them participation.',
+  'Making them keep score only': 'Keeping score only is not participating.',
+  'No changes': 'Many students need adaptations to participate.',
+ }),
+ 'Which score is easiest to compare across different tests?': ('Standard scores share a common scale (such as mean 100, SD 15), so they are the easiest to compare across tests.', {
+  'Raw scores': "Raw scores depend on each test's length and difficulty.",
+  'Grade equivalents': 'Grade equivalents are easily misread and not equal-interval.',
+  'Number correct': 'Number correct depends on each test, like raw scores.',
+ }),
+ 'Childhood depression in school may appear as': ('In children, depression can look like irritability, withdrawal, loss of interest and falling grades, not only sadness.', {
+  'Constant cheerfulness with peers': 'Constant cheerfulness is not a sign of depression.',
+  'Better focus on schoolwork': 'Depression usually lowers focus.',
+  'Making many more friends': 'Depression usually leads to withdrawal, not more friends.',
+ }),
+ 'A student who speaks Spanish at home struggles with reading in English. The team must decide if this is a disability or language difference. Which practice helps?': ('Comparing skills in both languages helps tell a language difference from a disability. A true disability usually shows in both languages.', {
+  'Testing in English only': 'Testing only in English misses the role of language.',
+  'Using one test score': 'One test score is too narrow for this decision.',
+  'Ignoring language history': 'Ignoring language history misses a key factor.',
+ }),
+ 'Which statement about inclusion is accurate?': ('With appropriate supports, students with disabilities can access general education, and many benefit academically and socially.', {
+  'Inclusion is only for mild disabilities': 'Students with a wide range of needs can be included with supports.',
+  'Inclusion means no supports': 'Supports are part of inclusion.',
+  'Inclusion harms all students': 'Research does not show that inclusion harms all students.',
+ }),
+ "Before starting a self-monitoring plan, a teacher records a student's on-task behavior for one week. Which describes these baseline data?": ('Baseline data are collected before an intervention begins. They show the starting point so the effect of the intervention can be judged.', {
+  'Data after the intervention': 'Data after the intervention are not baseline.',
+  'A goal for the student': 'A goal is a target, not baseline data.',
+  "Last year's test score": "Last year's test score is not baseline for this behavior.",
+ }),
+ "A student's IEP goal targets writing longer, correct sentences. The teacher needs a quick weekly measure. Which progress-monitoring tool best fits a written expression goal?": ('Correct writing sequences (CWS) is a CBM writing measure that counts adjacent pairs of correctly spelled and used words, so it fits a goal for writing longer, correct sentences.', {
+  'Math facts answered correctly': 'Math facts measure math, not writing.',
+  'Attendance records for the term': 'Attendance records do not measure writing.',
+  'Words read correctly in a minute': 'Words read correctly measure reading, not writing.',
+ }),
+ 'Which describes muscular dystrophy?': ('Muscular dystrophy is a group of genetic diseases causing progressive muscle weakness. Supports need to change over time as strength declines.', {
+  'A learning disability': 'Muscular dystrophy is not a learning disability.',
+  'A hearing condition': 'Muscular dystrophy is not a hearing condition.',
+  'A short-term injury': 'It is lasting and progressive, not a short-term injury.',
+ }),
+ "Which practice best supports students' self-advocacy?": ('Self-advocacy means students can explain their disability and request accommodations. It is a key transition skill.', {
+  'Making all requests for them': 'Students should learn to make requests themselves.',
+  'Hiding their IEP from them': 'Students should know their own IEP and plan.',
+  'Avoiding discussion': 'Open discussion builds self-advocacy.',
+ }),
+ 'Which classroom management practice is most effective?': ('Teaching routines explicitly and praising expected behavior often are proactive practices that prevent problems.', {
+  'Changing rules daily': 'Changing rules daily is confusing; consistency helps.',
+  'Reacting only to misbehavior': 'Reacting only to misbehavior misses chances to prevent it.',
+  'Group punishment': 'Group punishment is unfair and ineffective.',
+ }),
+ 'A due process complaint must generally be filed within': ('IDEA generally requires a due process complaint to be filed within two years of when the parent knew or should have known about the issue, unless state law sets a different limit.', {
+  'no time limit': 'There is a time limit, usually two years.',
+  'ten years': 'Ten years is far beyond the IDEA limit.',
+  'one week': 'One week is far too short; the limit is usually two years.',
+ }),
+ 'A behavior plan for escape-maintained behavior should NOT include': ('For escape-maintained behavior, removing the task every time the behavior happens reinforces escape, so a good plan must not include it.', {
+  'adjusting task difficulty': 'Adjusting task difficulty is a good strategy that reduces escape triggers.',
+  'teaching how to request a break': 'Teaching how to request a break is a good replacement behavior.',
+  'reinforcing task completion': 'Reinforcing task completion builds the target behavior.',
+ }),
+ 'Which describes Child Find?': ('Child Find is the duty of states and districts to locate, identify and evaluate all children from birth to 21 who may have disabilities and need services, including those in private schools.', {
+  'A summer program': 'Child Find is a legal duty to identify children, not a summer program.',
+  'A gifted program': 'Child Find is for children with disabilities, not gifted programs.',
+  'A reading test': 'Child Find is a system of identification, not a single test.',
+ }),
+ 'Which describes effective communication with families about behavior?': ('Effective communication about behavior shares positive progress along with concerns and uses data in plain language. Balanced, data-based updates build trust.', {
+  'Contacting only about problems': 'Contacting families only about problems damages trust.',
+  'Using jargon': 'Jargon confuses families; plain language helps.',
+  'Avoiding data': 'Data help families understand what is happening.',
+ }),
+ 'Which is the best way to address a paraprofessional who is doing tasks for a student instead of supporting independence?': ('When a paraprofessional does tasks for a student, the teacher should provide training and clear guidance on fading support, so the student builds independence.', {
+  'Ignore it': 'Ignoring it lets dependence grow.',
+  'Remove the student': "Removing the student does not fix the paraprofessional's practice.",
+  'Tell the parent': 'The teacher should address it directly with the paraprofessional first.',
+ }),
+ 'Which characteristic is common in students with speech sound disorders?': ('Speech sound disorders affect producing speech sounds, which makes speech unclear and harder to understand.', {
+  'Trouble understanding stories': 'Trouble understanding stories is a language issue.',
+  'Difficulty with math': 'Difficulty with math is unrelated to speech sounds.',
+  'Difficulty seeing': 'Difficulty seeing is a vision issue.',
+ }),
+ 'Which describes the social model of disability?': ("The social model of disability holds that barriers in society, not only a person's impairment, create disability. It focuses on removing those barriers.", {
+  'Disability is only a medical problem to treat': 'Viewing disability only as a medical problem is the medical model.',
+  'Disability is always permanent and fixed': 'The social model does not claim disability is always permanent; it focuses on barriers.',
+  'Disability reflects a personal failure': 'The social model does not see disability as personal failure.',
+ }),
+ 'Under IDEA, parents must be invited to IEP meetings': ('IDEA requires schools to notify parents early enough to attend and to schedule IEP meetings at a mutually agreed time and place.', {
+  'only once a year with no option to reschedule': 'Meetings must be at mutually agreed times, with chances to reschedule.',
+  'the day of the meeting': 'Notice on the day of the meeting is too late.',
+  'only by email': 'Notice can take several forms; email alone is not required or enough for every family.',
+ }),
+ 'A student with a language disorder may have difficulty': ('A language disorder affects understanding language (receptive) and using it (expressive), such as vocabulary, grammar and putting ideas into words.', {
+  'Walking and keeping balance': 'Walking and balance are motor skills.',
+  'Seeing colors and shapes clearly': 'Seeing colors and shapes is a vision function.',
+  'Hearing high or low tones': 'Hearing tones is a hearing function.',
+ }),
+ 'Which practice best supports collaboration with related service providers?': ('Collaboration with related service providers works best with shared goals, scheduled communication and joint planning, so services fit together.', {
+  'Communicating only at annual meetings': 'Communicating only at annual meetings is too infrequent.',
+  'Working in isolation': 'Working in isolation fragments services.',
+  'Avoiding shared data': 'Sharing data helps everyone see progress.',
+ }),
+ 'A student is easily overwhelmed by noise and bright lights. This suggests': ('Being easily overwhelmed by noise and bright lights suggests sensory processing differences, which are common in autism and some other conditions.', {
+  'Giftedness in the arts': 'Nothing suggests artistic giftedness.',
+  'A hearing loss in one ear': 'Sensitivity to noise is not a sign of hearing loss.',
+  'A reading disability': 'Nothing suggests a reading disability.',
+ }),
+ 'Echolalia is': ('Echolalia is repeating words or phrases heard from others, right away or later. It is common in autism and can serve communication purposes.', {
+  'A disorder of reading words': 'Echolalia is not a reading disorder.',
+  'A disorder of speech fluency': 'Echolalia is not a fluency disorder like stuttering.',
+  'A loss of hearing in one ear': 'Echolalia is not hearing loss.',
+ }),
+ "A psychologist gives a test that measures a student's ability to reason and solve new problems, not what she was taught. Which describes an aptitude or ability test?": ("Aptitude or ability tests estimate a student's capacity to reason and solve new problems, rather than what she has been taught.", {
+  'A test of classroom content': 'Tests of classroom content are achievement tests.',
+  'A hearing screening': 'A hearing screening checks hearing, not aptitude.',
+  'A behavior checklist': 'A behavior checklist rates behavior, not reasoning ability.',
+ }),
+ 'Joint attention in young children refers to': ('Joint attention is sharing focus on an object or event with another person, such as following a point or showing a toy. Limited joint attention can be an early sign of autism.', {
+  'Following classroom rules': 'Following classroom rules is not joint attention.',
+  'Sitting still for a long story time': 'Sitting still is attention span, not joint attention.',
+  'Paying attention to a toy alone': 'Attending to a toy alone is not shared with another person.',
+ }),
+ "Which describes a special educator's ethical responsibility with data?": ('Special educators have an ethical duty to report data honestly, even when progress is slow, so the team can make good decisions.', {
+  'Changing data to look better': 'Changing data to look better is dishonest.',
+  'Hiding data from parents': "Parents have a right to their child's data.",
+  'Sharing data publicly': 'Student data are confidential and not shared publicly.',
+ }),
+ 'Which characteristic is associated with oppositional defiant disorder?': ('Oppositional defiant disorder involves a persistent pattern of defiance toward authority, irritability and argumentative behavior.', {
+  'Difficulty reading words': 'Difficulty reading words relates to reading disabilities, not ODD.',
+  'A history of seizures': 'A history of seizures relates to epilepsy.',
+  'A loss of hearing': 'Hearing loss is unrelated to ODD.',
+ }),
+ 'Which describes extended school year (ESY) services?': ('Extended school year services are provided beyond the regular school year when the IEP team decides they are necessary for the student to receive FAPE. The decision is individual.', {
+  'Services only for gifted students': 'ESY is for students with IEPs, not gifted students.',
+  'Summer school for all students': 'ESY is individual, not summer school for all.',
+  'Optional camps': 'ESY is part of FAPE when needed, not an optional camp.',
+ }),
+ 'Which describes the Premack principle?': ('The Premack principle uses a preferred activity to reinforce a less preferred one: "first work, then play."', {
+  'Rewarding at random': 'Access to the preferred activity depends on completing the task, not on chance.',
+  'Punishing behavior': 'It uses preferred activities as reinforcement, not punishment.',
+  'Ignoring behavior': 'It actively reinforces task completion.',
+ }),
+ 'A student who is deaf and uses American Sign Language is taking a state math test. To make testing fair, the school should': ('A deaf student who uses ASL should receive test directions in her mode of communication, such as ASL, where the state allows. Communication access is required for a fair test.', {
+  'Use no accommodations at all': 'Testing with no accommodations would be unfair to her.',
+  'Exclude her from the state test': 'Students with disabilities must be included in state tests.',
+  'Read directions aloud only': 'Reading directions aloud does not give access to a student who cannot hear them.',
+ }),
+ 'Which practice best supports students with disabilities in standardized test preparation?': ('Students should practice for standardized tests with the accommodations they will use, so they are familiar with them.', {
+  'Practicing without accommodations': 'Practicing without accommodations leaves students unfamiliar with tools they will use.',
+  'No preparation': 'Preparation helps all students.',
+  'Excluding them': 'Students with disabilities must be included in testing.',
+ }),
+ 'Which practice best teaches a student with intellectual disability to make a sandwich?': ('A sandwich-making skill is best taught with task analysis and chaining, along with systematic prompts and reinforcement for each step.', {
+  'A one-time demonstration': 'One demonstration is not enough; repeated practice is needed.',
+  'A written recipe only': 'A written recipe alone lacks the prompts and practice needed.',
+  'Letting the student figure it out': 'Explicit teaching works better than leaving the student to figure it out.',
+ }),
+ 'A team gives a test that measures what a student has learned in reading and math so far. Which describes an achievement test?': ('An achievement test measures what a student has learned in subjects such as reading and math.', {
+  'A test of learning potential': 'A test of learning potential is an aptitude or ability test.',
+  'A personality test': 'A personality test measures traits, not learning.',
+  'A vision test': 'A vision test checks eyesight.',
+ }),
+ 'Which strategy best supports a student with autism during group work?': ('Autistic students participate more successfully in group work with clear roles, visual instructions and a predictable structure.', {
+  'No roles': 'Without roles, expectations are unclear.',
+  'Unstructured discussion': 'Unstructured discussion can be hard to navigate.',
+  'Frequent unannounced changes': 'Unannounced changes cause distress; predictability helps.',
+ }),
+ 'Which case affirmed that schools must provide health services such as catheterization that allow a student to attend school?': ('In Irving ISD v. Tatro (1984), the Supreme Court held that clean intermittent catheterization is a related service the school must provide so the student can attend school.', {
+  'Plyler v. Doe': 'Plyler v. Doe addressed schooling for undocumented children.',
+  'Brown v. Board of Education': 'Brown v. Board of Education addressed racial segregation.',
+  'Tinker v. Des Moines': "Tinker v. Des Moines addressed students' free speech.",
+ }),
+ 'A teacher uses time delay prompting. This means': ('Time delay prompting gives a prompt after a set wait, then gradually lengthens the wait, so the student begins to respond to the natural cue before the prompt.', {
+  'prompting immediately forever': 'The delay grows over time; prompting does not stay immediate.',
+  'never prompting': 'Prompts are given; they are just delayed.',
+  'punishing errors': 'Time delay is unrelated to punishing errors.',
+ }),
+ 'Rapid automatized naming (RAN) difficulty is linked to': ('Rapid automatized naming (RAN), how quickly a child names familiar items such as letters or colors, predicts reading fluency. Slow naming speed is linked to slow reading.', {
+  'vision problems': 'RAN difficulty is linked to reading fluency, not vision problems.',
+  'hearing loss': 'RAN difficulty is linked to reading fluency, not hearing loss.',
+  'gross motor delay': 'RAN difficulty is linked to reading fluency, not gross motor delay.',
+ }),
+ 'A student with spina bifida may need supports for': ('Spina bifida can affect mobility, bladder and bowel control, and sometimes learning, so students may need mobility and toileting supports.', {
+  'Speech supports only': 'Speech supports alone are too narrow.',
+  'No supports of any kind': 'Students with spina bifida often need supports.',
+  'Vision supports only': 'Vision supports alone are too narrow.',
+ }),
+ 'A student who had a stroke as a child may show': ('A childhood stroke can cause one-sided weakness and changes in thinking, language or behavior, depending on the area affected.', {
+  'No lasting effects at school': 'Lasting effects at school are common.',
+  'Changes in vision and nothing else': 'Effects often go beyond vision.',
+  'Improved memory after recovery': 'Improved memory is not a typical effect.',
+ }),
+ "A student's IEP goal is to join peer conversations at lunch. The teacher wants to know if he is improving. Which data best show progress on a social skills goal?": ('Progress on a social skills goal is best measured by observing the target behavior, such as joining conversations, in the real setting where it should happen.', {
+  'A spelling test from class': 'A spelling test does not measure social skills.',
+  'An IQ score': 'An IQ score does not measure social skills.',
+  'Attendance data': 'Attendance data do not measure social skills.',
+ }),
+ 'Which law ensures early intervention services for infants and toddlers?': ('IDEA Part C provides early intervention services for infants and toddlers from birth to age 3.', {
+  'IDEA Part B only': 'Part B covers ages 3 through 21.',
+  'FERPA': 'FERPA protects education records.',
+  'ESSA Title I': 'ESSA Title I funds K-12 schools serving low-income students.',
+ }),
+ 'Which practice best teaches vocabulary in content areas to students with disabilities?': ('Students with disabilities learn content vocabulary best with explicit instruction, visuals and repeated practice.', {
+  'Silent reading only': 'Silent reading alone does not teach new terms explicitly.',
+  'Dictionary copying': 'Copying dictionary definitions builds little understanding.',
+  'One-time exposure': 'One exposure is not enough; repetition is needed.',
+ }),
+ 'A tenth grader has had an IEP for six years, and the team meets for her three-year review. A parent asks why it is needed. Which describes the purpose of a reevaluation?': ('A reevaluation, required at least every three years, decides whether the student still has a disability and needs services, and updates her needs.', {
+  'To discipline the student': 'Reevaluations are not disciplinary.',
+  'To end services automatically': 'They do not end services automatically; they decide whether services still fit.',
+  "To change the student's teachers": 'Reevaluations are not about changing teachers.',
+ }),
+ 'Which statement about students with Down syndrome is accurate?': ('Many students with Down syndrome learn to read with suitable instruction. Abilities vary widely.', {
+  'They all have the same abilities': 'Abilities vary widely among students with Down syndrome.',
+  'They do not benefit from inclusion': 'Research shows students with Down syndrome can benefit from inclusion.',
+  'They cannot learn to read at all': 'Many students with Down syndrome learn to read.',
+ }),
+ 'Check-in/check-out (CICO) is an example of': ('Check-in/check-out (CICO) is a targeted Tier 2 behavior support with daily mentor check-ins and point cards.', {
+  'a Tier 1 schoolwide rule': 'Tier 1 supports are schoolwide; CICO targets a small group.',
+  'a Tier 3 individual plan': 'Tier 3 plans are individualized and intensive; CICO is standard Tier 2.',
+  'special education placement': 'CICO is a behavior support, not a special education placement.',
+ }),
+ 'Which approach best teaches social skills?': ('Social skills are best taught with modeling, role-play, feedback and practice in real settings, so skills generalize.', {
+  'A lecture on manners': 'A lecture on manners gives no practice.',
+  'A worksheet': 'A worksheet alone gives no real practice.',
+  'Punishment for errors': 'Teaching skills works better than punishing errors.',
+ }),
+ 'Which is an example of a modification?': ('A modification changes what is learned or expected, such as a shorter, simpler reading with different learning goals.', {
+  'Extended time': 'Extended time changes timing, not expectations, so it is an accommodation.',
+  'Large print': 'Large print changes presentation, not content, so it is an accommodation.',
+  'Preferential seating': 'Preferential seating changes setting, so it is an accommodation.',
+ }),
+ "Which meeting must occur within 15 days of a parent's due process complaint, unless waived?": ("IDEA requires a resolution meeting within 15 days of receiving a parent's due process complaint, unless waived in writing or replaced by mediation.", {
+  'A manifestation meeting': 'A manifestation determination follows a disciplinary change of placement.',
+  'A transition meeting': 'Transition meetings are unrelated to due process timelines.',
+  'A reevaluation': 'A reevaluation is unrelated to due process timelines.',
+ }),
+ 'Which statement about intellectual disability levels is accurate?': ('Current models describe intellectual disability by the intensity of support a person needs, from intermittent to pervasive, based on adaptive behavior and not IQ alone.', {
+  'Most students at a level need identical supports': 'Supports are individualized, even for students with similar levels.',
+  'Levels are set by IQ score and nothing more': 'Levels are not set by IQ alone; adaptive behavior matters too.',
+  "A student's level is fixed and stays the same": 'Support needs can change over time.',
+ }),
+ 'A student with a learning disability uses text-to-speech for reading assignments. This is': ('Text-to-speech is assistive technology that gives a student with a learning disability access to grade-level text without changing the content.', {
+  'a behavior plan': 'Text-to-speech is assistive technology, not a behavior plan.',
+  'a modification of content': 'The content stays the same, so it is not a modification.',
+  'cheating': "It is an approved support in the student's plan, not cheating.",
+ }),
+ 'A student with epilepsy may need': ('A student with epilepsy may need a seizure action plan and staff trained in seizure first aid.', {
+  'No plan, to avoid labeling her': 'A seizure plan is needed for safety; it is not about labeling.',
+  'Removal from school for safety': 'Removal from school is not needed when a plan is in place.',
+  'Special education automatically': 'Epilepsy does not automatically mean special education; many students need only a health or 504 plan.',
+ }),
+ 'Which approach best supports students with ADHD during tests?': ('Students with ADHD do better on tests in a quiet setting, with breaks and with tests divided into shorter sections.', {
+  'Crowded rooms': 'Crowded rooms add distractions.',
+  'One long session': 'One long session strains attention; chunks help.',
+  'No breaks': 'Breaks help students refocus.',
+ }),
+ "A teacher's behavior rating scale for a student yields a T-score of 70. The parent asks what that means. A T-score of 70 is": ('T-scores have a mean of 50 and an SD of 10. A T-score of 70 is two standard deviations above the mean, usually a clinically significant level on problem scales.', {
+  "Average for the student's age": 'Average for age is about 50.',
+  'One standard deviation below': 'One SD below the mean would be 40.',
+  'The lowest possible score': 'T-scores can go well below 70; it is far from the lowest.',
+ }),
+ 'A student with a specific learning disability in math may struggle most with': ('Students with a math learning disability often struggle with fact retrieval and number sense, such as place value.', {
+  'Recognizing letters of the alphabet': 'Recognizing letters is a reading skill.',
+  'Hearing spoken directions': 'Hearing spoken directions is a hearing skill.',
+  'Walking up and down stairs': 'Walking stairs is a motor skill.',
+ }),
+ 'Which practice best supports a student who uses a wheelchair in a science lab?': ('Accessible lab stations and materials within reach let a student who uses a wheelchair take full part in science labs.', {
+  'No changes': 'Without changes, the lab may be physically inaccessible.',
+  'Having the student watch': 'Watching does not let the student participate.',
+  'Removing the student': 'Removing the student denies access.',
+ }),
+ 'Which strategy best builds reading comprehension for students with language disorders?': ('Teaching text structure and vocabulary with visuals supports reading comprehension for students with language disorders.', {
+  'Reading faster': 'Reading faster does not build comprehension.',
+  'Skipping discussion': 'Discussion helps students process and understand text.',
+  'Testing more': 'More testing does not teach comprehension.',
+ }),
+ 'When a student with an IEP transfers within the same state, the new district must': ('When a student with an IEP transfers within the same state, the new district must provide services comparable to the old IEP until it adopts the old IEP or develops a new one.', {
+  'stop services': 'Services must continue after a transfer.',
+  'start a new evaluation before any services': 'Comparable services start right away; they do not wait for a new evaluation.',
+  'ignore the IEP': 'The IEP cannot be ignored; comparable services are required.',
+ }),
+ "A teacher draws a line through ten weeks of a student's reading scores. The parent asks what the line means. Which describes a trend line on a progress graph?": ("A trend line shows the overall direction and rate of a student's progress across the data points.", {
+  "The student's goal for the year": 'The goal for the year is shown by the aimline.',
+  'The class average on each probe': 'A class average is not a trend line.',
+  'The highest score so far': 'The highest score is a single point, not the trend.',
+ }),
+ 'A student with a hearing loss in one ear (unilateral) may': ('A unilateral (one-ear) hearing loss makes it hard to hear in noise and to tell where sounds come from. Students may miss information in busy classrooms and benefit from preferential seating.', {
+  'Hear perfectly in every setting': 'Listening in noise is often hard with one-sided hearing loss.',
+  'Need braille for reading': 'Braille is for visual impairment, not hearing loss.',
+  'Have no effects at school': 'Effects at school, such as missed information in noise, are common.',
+ }),
+ 'Which practice best supports a student with a traumatic brain injury returning to school?': ('A student returning after a traumatic brain injury does best with a gradual return plan: reduced workload, rest breaks and close monitoring, adjusted as recovery continues.', {
+  'No plan': 'Without a plan, the student may be overloaded and recovery may suffer.',
+  'Full workload immediately': 'A full workload right away can worsen symptoms; a gradual return is safer.',
+  'Removal from school': 'Removal from school is not needed; a gradual, supported return is better.',
+ }),
+ 'Which is a measurable IEP goal?': ('A measurable goal states a condition (given a grade 3 passage), a behavior (read), a criterion (90 words correct per minute) and a time (by May).', {
+  'The student will read better in class this year': '"Read better" has no measurable behavior or criterion.',
+  'The student will enjoy reading more this year': '"Enjoy reading" is not observable or measurable.',
+  'The student will try harder during reading time': '"Try harder" is not observable or measurable.',
+ }),
+ "Which describes 'state complaint' procedures under IDEA?": ("Under IDEA's state complaint procedures, any person or organization may file a signed, written complaint alleging a violation, and the state must investigate and resolve it, usually within 60 days.", {
+  'Only teachers may file': 'Any person or organization may file, not only teachers.',
+  'Only lawyers may file': 'A lawyer is not required to file a state complaint.',
+  'There is no process': 'IDEA sets a state complaint process.',
+ }),
+ "Which practice best supports a special educator's professional growth?": ('Special educators grow by seeking training on evidence-based practices and reflecting on their teaching with colleagues.', {
+  'Avoiding training': 'Avoiding training limits growth.',
+  'Using outdated practices': 'Outdated practices may not reflect current evidence.',
+  'Working alone': 'Collaboration and feedback support growth.',
+ }),
+ 'Which practice best supports families at an IEP meeting?': ('Sharing drafts or data with families before an IEP meeting and inviting their input helps them prepare and take part as equal members.', {
+  'Rushing the meeting': 'Rushing leaves no time for family input.',
+  'Presenting a finished IEP to sign': 'Presenting a finished IEP to sign shuts families out of decisions.',
+  'Using jargon': 'Jargon confuses families; plain language helps.',
+ }),
+ "Which describes 'cortical visual impairment' (CVI)?": ('Cortical (cerebral) visual impairment is vision loss caused by how the brain processes visual information, not by the eyes. It is a leading cause of visual impairment in children.', {
+  'An eye infection that clears up': 'An eye infection that clears up is not CVI.',
+  'Nearsightedness corrected with glasses': 'Nearsightedness is an eye problem corrected with glasses, not a brain-based impairment.',
+  'Color blindness from birth': 'Color blindness is a different condition.',
+ }),
+ 'Which practice best supports students with health needs during the school day?': ('Students with health needs are kept safe with an individualized health plan and staff trained to carry it out.', {
+  'No plan': 'Without a plan, staff may not respond correctly.',
+  'Sending them home often': 'Sending students home often removes them from instruction.',
+  'Ignoring needs': 'Health needs must be met for the student to attend and learn.',
+ }),
+ "Which describes 'resilience' in children with disabilities?": ('Resilience is the ability to adapt and do well despite adversity. It can be built through supportive relationships, skills and success experiences.', {
+  'Never facing any real challenges': 'Resilience involves facing challenges, not avoiding them.',
+  'Avoiding hard situations': 'Avoiding hard situations does not build resilience.',
+  'A trait fixed from birth': 'Resilience is not fixed; it can be fostered.',
+ }),
+ 'Which practice best supports students with emotional needs in large classes?': ('In large classes, proactive check-ins and a calm-down plan help students with emotional needs before problems escalate.', {
+  'Public correction': 'Public correction embarrasses students and can escalate behavior.',
+  'Ignoring needs': 'Ignoring needs lets problems grow; proactive support helps.',
+  'Removal for every incident': 'Removing the student for every incident costs instruction time.',
+ }),
+ "A teacher shares a student's test results with parents who are not familiar with school terms. Which practice best ensures the results are understood?": ('Parents understand test results best when educators use plain words, visuals and examples to explain them.', {
+  'Raw data sent home with no notes': 'Raw data sent home without notes are confusing.',
+  'Technical jargon from the report': 'Technical jargon confuses parents unfamiliar with school terms.',
+  'No explanation of the scores': 'Scores without explanation leave parents guessing.',
+ }),
+ 'Which statement about students with Down syndrome and health is accurate?': ('Many children with Down syndrome have health needs that need monitoring, such as heart conditions, thyroid issues or hearing and vision problems.', {
+  'They have no special health needs': 'Many children with Down syndrome have health needs.',
+  'They cannot attend regular school': 'Children with Down syndrome can and do attend regular schools.',
+  'They all share the same health profile': 'Health profiles vary from child to child.',
+ }),
+ 'Which describes the role of a physical therapist in schools?': ('School physical therapists support gross motor skills, mobility and physical access to the school environment.', {
+  'Teaching math': "Teaching math is the teacher's role.",
+  'Speech therapy': "Speech therapy is the speech-language pathologist's role.",
+  'Counseling': "Counseling is the counselor's or psychologist's role.",
+ }),
+ "Which describes 'curriculum-based assessment'?": ("Curriculum-based assessment uses material from the student's own curriculum, so it links directly to what is being taught.", {
+  'A national standardized test': "A national standardized test is not based on the student's curriculum.",
+  'An IQ test': 'An IQ test measures cognitive ability, not curriculum learning.',
+  'A personality test': 'A personality test measures traits, not curriculum learning.',
+ }),
+ 'Before a student with a significant disability starts a job at a library, the teacher lists every skill the job needs. Which describes an ecological inventory?': ('An ecological inventory lists the skills needed to function in specific real settings, such as a library job. It is used to plan a functional curriculum.', {
+  'A reading test': 'A reading test measures reading skills, not setting demands.',
+  'A behavior intervention plan': 'A behavior intervention plan addresses behavior, not job skill demands.',
+  'An IQ test': 'An IQ test measures cognitive ability, not setting demands.',
+ }),
+ 'A teacher has students plan a budget for a class trip using real prices instead of a worksheet. Which describes authentic assessment?': ('Authentic assessment uses real-world tasks, such as planning a budget with real prices, so students show skills the way they would use them in life.', {
+  'Multiple-choice items only': 'Multiple-choice items alone are not real-world tasks.',
+  'Timed drills on facts': 'Timed drills on facts are not authentic tasks.',
+  'IQ tests given once': 'IQ tests are not authentic assessments.',
+ }),
+ "Which describes 'least-to-most prompting'?": ('Least-to-most prompting starts with the least help, such as a gesture or verbal cue, and adds more only if the student needs it. It builds independence.', {
+  'No prompts': 'Prompts are used and added as needed.',
+  'Starting with full help': 'Starting with full help is most-to-least prompting.',
+  'Random prompts': 'Prompts follow a planned hierarchy, not random order.',
+ }),
+ 'Which practice best teaches functional math skills?': ('Functional math skills are best taught with real money and real situations, such as shopping, which support generalization.', {
+  'Calculators only': 'Calculators alone do not give real practice with money.',
+  'Abstract worksheets only': 'Abstract worksheets alone do not connect to real situations.',
+  'No math': 'Functional math is an important life skill to teach.',
+ }),
+ "A report lists a student's score as 92, with a range of 87 to 97. The parent asks about the range. Which describes a confidence interval?": ("A confidence interval is a range likely to contain the student's true score, given measurement error. A score of 92 with a range of 87 to 97 should be read as that range.", {
+  "The student's exact true score": 'Scores have error, so no single number is the exact true score.',
+  'A percentile rank from norms': 'A percentile rank is a different derived score, not an interval.',
+  'A letter grade for the course': 'A confidence interval is unrelated to course letter grades.',
+ }),
+ "Which describes 'sensory integration' needs?": ('Sensory integration (sensory processing) needs involve trouble processing and responding to sensory input, such as touch, sound or movement. Occupational therapists often address them.', {
+  'A disorder of the eyes and vision': 'Sensory integration needs are not eye disorders.',
+  'A disorder of hearing and ears': 'Sensory integration needs are not hearing disorders.',
+  'A specific learning disability': 'Sensory integration needs are not a specific learning disability.',
+ }),
+ "Which describes 'independent practice'?": ('In independent practice, students apply the skill on their own after showing success during guided practice.', {
+  'Teacher models': 'Teacher modeling is the "I do" step.',
+  'Group discovery': 'Group discovery is a different approach.',
+  'No practice': 'Independent practice is practice, so it cannot be "no practice."',
+ }),
+ "Which describes 'most-to-least prompting'?": ('Most-to-least prompting starts with full help, such as physical guidance, and fades to less help as the student succeeds. It is often used for new skills to reduce errors.', {
+  'Random prompts': 'Prompts follow a planned hierarchy, not random order.',
+  'Starting with no help': 'Starting with no help is least-to-most prompting.',
+  'No prompts': 'Most-to-least starts with full help, not no prompts.',
+ }),
+ 'A student with autism lines up toys and becomes upset when the order changes. This reflects': ('Lining up toys and being upset when the order changes reflect restricted, repetitive behavior and insistence on sameness, a core feature of autism.', {
+  'A hearing loss in one ear': 'Nothing suggests hearing loss.',
+  'A reading disability': 'Nothing suggests a reading disability.',
+  'Typical play for any child': 'Strong distress when order changes goes beyond typical play.',
+ }),
+ 'Which practice best supports spelling for students with dyslexia?': ('Students with dyslexia spell better when they are explicitly taught spelling patterns and morphology (prefixes, suffixes and roots).', {
+  'Memorizing lists without patterns': 'Memorizing lists without patterns gives no tools for new words.',
+  'Ignoring spelling': 'Spelling needs direct teaching.',
+  'Copying words many times only': 'Copying words many times does not teach the patterns.',
+ }),
+ "Which describes 'test-retest reliability'?": ('Test-retest reliability is how consistent scores are when the same test is given at two different times.', {
+  'Difficulty': 'Difficulty is a different property of a test.',
+  'Consistency between raters': 'Consistency between raters is interrater reliability.',
+  'Validity': 'Validity is whether a test measures what it claims, which is different.',
+ }),
+ 'A teacher tests a student on short vowels until she masters them, then moves to a new test on long vowels. Which describes mastery measurement?': ('Mastery measurement tests one skill at a time, such as short vowels, until it is mastered, then moves to the next skill with a new test.', {
+  'General outcome measurement': 'General outcome measurement tracks overall growth on the same kind of probe across the year.',
+  'IQ testing': 'IQ testing measures cognitive ability, not skill mastery.',
+  'Behavior rating': 'Behavior rating is unrelated to skill mastery.',
+ }),
+ 'A student with a math disability counts on fingers for simple facts in fifth grade. This suggests': ('A fifth grader who still counts on fingers for simple facts has weak fact retrieval, common in math disabilities.', {
+  'Laziness about memorizing': 'Weak retrieval is a learning difference, not laziness.',
+  'A vision problem with numbers': 'Nothing suggests a vision problem.',
+  'Giftedness in math reasoning': 'Counting for simple facts does not suggest giftedness.',
+ }),
+ "Which describes Section 504's definition of disability?": ('Section 504 defines disability as a physical or mental impairment that substantially limits one or more major life activities, such as learning, reading or breathing.', {
+  'Any low grade': 'Low grades alone do not qualify a student.',
+  'Only learning disabilities': 'The definition covers many conditions, not only learning disabilities.',
+  'Only physical disabilities': 'The definition includes mental impairments, not only physical ones.',
+ }),
+ 'Which practice best ensures high rates of student success during instruction?': ("Checking understanding often and reteaching quickly keeps students' success rates high during instruction.", {
+  'Testing only at the end': 'Testing only at the end comes too late to fix errors.',
+  'Moving on regardless': 'Moving on regardless leaves gaps.',
+  'No checks': 'Without checks, the teacher cannot know who needs help.',
+ }),
+ 'A teen with a learning disability avoids reading aloud in class. This most likely reflects': ('A teen with a learning disability who avoids reading aloud is most likely protecting himself from embarrassment and fear of failing in front of peers.', {
+  'An inability to learn': 'He can learn; avoidance is about embarrassment, not inability.',
+  'Defiance and nothing else': 'Seeing it only as defiance misreads the cause.',
+  'A hearing loss': 'Nothing suggests hearing loss.',
+ }),
+ 'Which practice best supports students with autism in the cafeteria?': ('A quieter seating option and a predictable routine reduce sensory load and stress for autistic students in the cafeteria.', {
+  'Loud, crowded seating with no options': 'Loud, crowded seating with no options can overload the senses.',
+  'Changing routines daily': 'Changing routines daily adds stress; predictability helps.',
+  'No support': 'Without support, the cafeteria can be overwhelming.',
+ }),
+ 'A student answers 34 of 50 items correctly on a test before any conversion. The psychologist calls this the raw score. Which describes a raw score?': ('A raw score is the number of items answered correctly before any conversion. It is then converted to derived scores for interpretation.', {
+  'A percentile rank from the norms': 'A percentile rank is a derived score.',
+  'A standard score with a mean of 100': 'A standard score is a derived score.',
+  'A grade-equivalent score': 'A grade-equivalent score is a derived score.',
+ }),
+ 'Which practice best supports phonics for a struggling reader?': ('Struggling readers benefit from systematic, explicit instruction in letter-sound patterns, part of structured literacy.', {
+  'Guessing from pictures': 'Guessing from pictures skips decoding.',
+  'Memorizing whole words only': 'Memorizing whole words does not teach patterns for new words.',
+  'Skipping phonics': 'Phonics is essential for struggling readers.',
+ }),
+ 'Which practice best supports students who are deaf in group discussions?': ("Deaf students follow group discussions best when one person speaks at a time and speakers' faces and the interpreter are visible.", {
+  'Overlapping conversation': 'Overlapping conversation is impossible to follow through an interpreter or speechreading.',
+  'Speaking with backs turned': 'Speakers with their backs turned cannot be seen.',
+  'No interpreter': 'Students who use ASL may need an interpreter to take part.',
+ }),
+ "Which describes 'fine motor skills'?": ('Fine motor skills use small muscles, such as those used for writing, cutting and buttoning.', {
+  'Running and jumping on the playground': 'Running and jumping are gross motor skills.',
+  'Balance on one foot and nothing else': 'Balance on one foot is a gross motor skill.',
+  'Making speech sounds clearly': 'Making speech sounds is an oral motor and speech skill.',
+ }),
+ "Which describes 'noncontingent reinforcement'?": ('Noncontingent reinforcement gives reinforcement on a schedule regardless of behavior, which reduces the motivation to get it through problem behavior.', {
+  'Rewarding only good behavior': 'Rewarding only good behavior is contingent reinforcement.',
+  'Punishment': 'Noncontingent reinforcement is reinforcement, not punishment.',
+  'Removing rewards': 'It delivers rewards rather than removing them.',
+ }),
+ "Which describes 'behavior-specific praise'?": ('Behavior-specific praise names the exact behavior, such as "You started right away," which teaches students what to repeat.', {
+  'Rewards only': 'Behavior-specific praise is verbal feedback, not a tangible reward.',
+  "General praise like 'Good job'": 'General praise like "Good job" does not name the behavior.',
+  'Criticism': 'It is praise, not criticism.',
+ }),
+ 'Which practice best supports transition from high school for students with disabilities?': ('Students transition better when schools collaborate with vocational rehabilitation and adult service agencies before graduation, so services continue without gaps.', {
+  'Waiting until after graduation': 'Waiting until after graduation creates gaps in support.',
+  'No collaboration': 'Collaboration with agencies is needed for continuity.',
+  'Only academic planning': 'Adult services matter as well as academic planning.',
+ }),
+ 'Which practice best supports a student who elopes (runs away)?': ("For elopement, the team needs a safety plan with supervision, attention to triggers and a taught replacement behavior, based on the behavior's function.", {
+  'Locking the student in a room': 'Locking a student in a room is unsafe seclusion.',
+  'Ignoring it': 'Elopement is a safety risk and cannot be ignored.',
+  'Punishing only': 'Punishment alone does not teach a replacement or keep the student safe.',
+ }),
+ "Which describes the IDEA principle of 'nondiscriminatory evaluation'?": ("IDEA's nondiscriminatory evaluation principle requires a variety of valid tools, not one measure, given in the child's native language or mode of communication and without racial or cultural bias.", {
+  'A single standardized test given in English': 'A single standardized English test is not nondiscriminatory.',
+  'English-language tests with extra time': 'Extra time does not fix language bias.',
+  "The teacher's opinion of the child": "A teacher's opinion alone is not an adequate evaluation.",
+ }),
+ "Which describes 'comorbid anxiety' in students with learning disabilities?": ('Comorbid anxiety is anxiety occurring alongside a learning disability. Emotional needs often accompany learning disabilities.', {
+  'A misdiagnosis of the disability': 'Comorbidity does not mean misdiagnosis.',
+  'A strategy for reading': 'Comorbidity is not a reading strategy.',
+  'Anxiety that replaces the disability': 'Both the anxiety and the disability exist; one does not replace the other.',
+ }),
+ "Which describes 'peer buddies' for students with severe disabilities?": ('Peer buddies are trained peers who support classmates with severe disabilities in social and academic participation, promoting inclusion.', {
+  'Peers grading the student': 'Peers do not grade the student.',
+  'Peers doing all the work': 'Peers support the student; they do not do the work for them.',
+  'Peers supervising recess': 'Supervising recess is not the peer buddy role.',
+ }),
+ 'Which statement about students with hearing loss and literacy is accurate?': ('Hearing loss can limit access to spoken language, which can slow reading development. Early language access, in sign or spoken language, supports literacy.', {
+  'Hearing loss never affects reading': 'Hearing loss can affect reading.',
+  'All deaf students read above grade level': "Deaf students' reading levels vary widely.",
+  'Literacy cannot develop with hearing loss': 'Literacy can and does develop with hearing loss.',
+ }),
+ 'Which practice best supports students with disabilities learning to use public transit?': ('Learning to use public transit is best taught through community-based instruction on the real routes, with gradual steps toward independence.', {
+  'Parents only': 'Schools can and should teach this skill, not only parents.',
+  'Classroom worksheets only': 'Worksheets alone do not provide real practice.',
+  'No instruction': 'Students need instruction to use transit safely.',
+ }),
+ 'Which practice best supports students with disabilities in testing environments?': ('Students with disabilities should receive the accommodations listed in their IEP consistently in testing environments.', {
+  'Providing them only sometimes': 'Accommodations must be provided consistently, not only sometimes.',
+  'Ignoring them': 'IEP accommodations are required.',
+  'Adding unlisted modifications': 'Only IEP-listed, allowed supports apply; unlisted modifications can invalidate results.',
+ }),
+ "Which practice best supports students' working memory?": ('Working memory holds only a little information at once. Breaking information into chunks and adding visual supports, such as written steps, lowers the load.', {
+  'No notes': 'Notes and written steps support working memory; removing them adds load.',
+  'Long oral directions': 'Long oral directions overload working memory; short steps work better.',
+  'Faster pace': 'A faster pace adds load and leaves less time to process.',
+ }),
+ "A student's IEP has a goal to reduce calling out in class. The teacher wants to track progress well. Which practice best monitors progress on a behavior goal?": ('Progress on a behavior goal is best monitored with frequent data, such as daily counts of calling out, graphed so the team can see trends and adjust.', {
+  'An annual review only': 'An annual review alone is too rare to guide changes during the year.',
+  "The teacher's memory": 'Memory is unreliable; IEP progress must be measured with data.',
+  'No data collected': 'IDEA requires the IEP to say how progress will be measured.',
+ }),
+ 'Which practice best supports students with disabilities in high school credit courses?': ('Students with disabilities succeed in high school credit courses with accommodations, co-teaching and study skills support, so they can earn the same credits.', {
+  'Removing them from credit courses': 'Removing students from credit courses limits their diploma options and access.',
+  'No supports': 'Without supports, many students cannot access the course.',
+  'Lower credit only': 'Students with disabilities can earn full credit with the right supports.',
+ }),
+ "Which describes 'theory of mind'?": ("Theory of mind is understanding that other people have thoughts, beliefs and feelings different from one's own. Many autistic students find this hard and benefit from explicit teaching.", {
+  'A math concept like place value': 'Place value is a math concept, not theory of mind.',
+  'A physical skill like balance': 'Balance is a physical skill, not theory of mind.',
+  'A reading skill like decoding': 'Decoding is a reading skill, not theory of mind.',
+ }),
+ "Which describes 'evidence-based practice' in special education?": ('An evidence-based practice is supported by rigorous research showing positive student outcomes, such as studies with control groups that were repeated.', {
+  'A new practice': 'Being new does not mean a practice has research support.',
+  'A popular practice': 'Popularity does not show that a practice works.',
+  "A teacher's favorite": "A teacher's preference is not research evidence.",
+ }),
+ "A test report says the student's score is compared with a national sample of 2,000 children her age. Which describes this norm group?": ("A norm group is the representative sample whose scores are used for comparison. A student's standard score and percentile come from comparing her score with this group.", {
+  "The teacher's students": "The teacher's own students are not a national norm group.",
+  'Gifted students only': 'A norm group represents the general population, not gifted students only.',
+  "The student's class": "The student's class is too small and local to be a norm group.",
+ }),
+ 'Which statement about conduct disorder is accurate?': ("Conduct disorder is a repeated pattern of violating others' rights or major age-appropriate rules, such as aggression, destruction of property or theft.", {
+  'It is caused by a low IQ': 'Conduct disorder is not caused by low IQ.',
+  'It is the same thing as ADHD': 'ADHD is a separate condition, though the two can occur together.',
+  'It is a learning disability': 'Conduct disorder is a behavior disorder, not a learning disability.',
+ }),
+ "Which describes 'guided practice'?": ('In guided practice, students try the skill with teacher support and immediate feedback ("we do") before working alone.', {
+  'Students work alone': 'Working alone is independent practice, which comes later.',
+  'Teacher works alone': 'The teacher working alone is modeling ("I do").',
+  'Testing': 'Testing is assessment, not guided practice.',
+ }),
+ 'Which characteristic is associated with Williams syndrome?': ('Williams syndrome often brings strong social interest and verbal strengths along with weak visual-spatial skills.', {
+  'Little interest in other people': 'People with Williams syndrome are usually very interested in others.',
+  'Strong visual-spatial skills': 'Visual-spatial skills are usually a weakness, not a strength.',
+  'Hearing loss in every case': 'Hearing loss is not present in every case; many are sensitive to sound.',
+ }),
+ 'A teacher makes a quick five-question quiz to check what her students learned today. Which describes informal assessment?': ('Informal assessment includes teacher-made checks such as quizzes, exit tickets and observations. It is used to guide daily teaching.', {
+  'Standardized tests only': 'Standardized tests are formal assessments.',
+  'IQ tests': 'IQ tests are formal, standardized assessments.',
+  'State tests': 'State tests are formal, standardized assessments.',
+ }),
+ 'A school wants to make sure its students with disabilities are assessed fairly on state and classroom tests. Which practice best supports fair assessment?': ('Fair assessment gives students the accommodations in their IEPs and uses more than one measure before making decisions.', {
+  'Relying on one test score for decisions': 'One score alone can be misleading; decisions need multiple measures.',
+  'Removing accommodations so tests are equal': 'Removing needed accommodations blocks students from showing what they know.',
+  'Lowering standards for the whole class': 'Lowering standards for everyone is not fair assessment.',
+ }),
+ 'A kindergarten teacher is planning the day for five-year-olds, several with developmental delays. Which plan best reflects child development?': ('Developmentally appropriate practice for five-year-olds balances play-based learning with short, explicit teaching of early skills.', {
+  'Hours of worksheets at desks': 'Hours of desk worksheets do not fit how young children learn.',
+  'No structure, so children explore freely': 'With no structure, children with delays miss needed explicit teaching.',
+  'Long lectures to cover the standards': "Long lectures exceed young children's attention spans.",
+ }),
+ "Which describes the IEP 'present levels' statement?": ("The present levels statement (PLAAFP) describes the student's current academic and functional performance and how the disability affects progress in the general curriculum. Goals are built from it.", {
+  'A list of goals': 'Goals come after present levels and are based on them.',
+  'A placement': 'Placement is a separate team decision.',
+  'A schedule': 'A schedule is not part of present levels.',
+ }),
+ 'A district finds that its kindergarten screener scores closely match third-grade reading results. Which describes this predictive validity?': ('Predictive validity is how well scores predict a later outcome, such as a kindergarten screener predicting third-grade reading.', {
+  'Consistency of scores over time': 'Consistency over time is test-retest reliability.',
+  'Coverage of content': 'Coverage of content is content validity.',
+  'Length of the test': 'Test length is not a type of validity.',
+ }),
+ 'A parent sees that her son scored at the 60th percentile and asks what it means. Which describes a percentile rank?': ('A percentile rank shows the percentage of the norm group scoring at or below the student. The 60th percentile means the student scored as well as or better than 60% of the norm group.', {
+  'Percent of items correct': 'Percent correct is a different measure from percentile rank.',
+  'Grade level of the work': 'Grade level is a grade-equivalent score, not a percentile.',
+  'The raw score earned': 'The raw score is the number correct before conversion.',
+ }),
+ 'Which statement about dyslexia is accurate?': ('Dyslexia is a language-based learning disability affecting accurate, fluent word reading and spelling. Structured literacy instruction helps.', {
+  'It means seeing letters backward': 'Seeing letters backward is a myth; dyslexia is about sounds and print.',
+  'It is caused by low intelligence': 'Dyslexia occurs at all intelligence levels.',
+  'Instruction cannot help it': 'Explicit, structured instruction helps students with dyslexia.',
+ }),
+ 'Which is an early warning sign of a language disorder in a preschooler?': ('A small vocabulary for age, along with trouble understanding or combining words, is an early warning sign of a language disorder in a preschooler and warrants evaluation.', {
+  'Asking many questions': 'Asking many questions is typical for preschoolers.',
+  'Enjoying songs and rhymes': 'Enjoying songs and rhymes is typical and supports language.',
+  'An interest in books': 'An interest in books is typical and positive.',
+ }),
+ 'Which practice best supports students with intellectual disability in general education science?': ('Students with intellectual disability can take part in general education science through modified objectives tied to the same unit, with hands-on activities.', {
+  'Separate unrelated activities': "Unrelated activities separate the student from the class's learning.",
+  'No participation': 'Students with ID should participate in the class.',
+  'Only watching': 'Hands-on work is better than only watching.',
+ }),
+ 'A teacher gives a student the same type of one-minute reading probe every week all year to track overall growth. Which describes general outcome measurement?': ('General outcome measurement gives the same type of probe, such as a one-minute reading probe, across the year to track overall growth.', {
+  'Skill-by-skill mastery tests': 'Skill-by-skill mastery tests are mastery measurement.',
+  'IQ tests given each year': 'IQ tests are not used for ongoing progress monitoring.',
+  'Annual state tests': 'Annual state tests are too rare to track growth during the year.',
+ }),
+ 'Which practice best supports students with ADHD during independent work?': ('Students with ADHD work best in short work periods with movement breaks, which help sustain attention.', {
+  'Long periods with no breaks': 'Long periods without breaks are hard for students with ADHD.',
+  'No structure': 'Clear structure helps students with ADHD stay on task.',
+  'More work': 'More work does not help attention; chunked tasks do.',
+ }),
+ 'Which practice best supports communication with paraprofessionals?': ('Regular meetings and written schedules of duties help paraprofessionals know exactly what to do and how.', {
+  'No communication': 'Without communication, paraprofessionals cannot support students well.',
+  'Assuming they know': 'Duties should be made clear, not assumed.',
+  'Only email': 'Email alone is not enough; regular meetings help.',
+ }),
+ 'Which statement about attribution retraining is accurate?': ('Attribution retraining teaches students to link success to effort and strategy use, which builds persistence.', {
+  'Focusing only on luck': 'Focusing on luck undercuts the goal.',
+  'Avoiding feedback on work': 'Feedback on work is part of the method.',
+  'Blaming students for failure': 'Blaming students for failure is not the method.',
+ }),
+ 'A first grader confuses b and d when reading and writing. By itself, this most likely indicates': ('Letter reversals such as b and d are common in early readers and often fade. By themselves they do not diagnose dyslexia.', {
+  'A vision disorder': 'Reversals are not a sign of a vision disorder.',
+  'An intellectual disability': 'Reversals do not indicate an intellectual disability.',
+  'A sure sign of dyslexia': 'Reversals alone are not a sure sign of dyslexia.',
+ }),
+ 'A psychologist gives a test with set directions, timing and national norms. Which describes this kind of formal assessment?': ('Formal assessments are standardized tests with set directions, timing, scoring and norms, so scores can be compared.', {
+  'Observation during group work': 'Observation during group work is informal assessment.',
+  'Exit tickets at the end of class': 'Exit tickets are informal assessment.',
+  'A conversation with the student': 'A conversation with the student is informal assessment.',
+ }),
+ 'Which practice best supports collaboration with general educators about accommodations?': ("General educators use accommodations best when given a short, clear summary of each student's accommodations and regular check-ins.", {
+  'No communication': 'Without communication, accommodations may not be provided.',
+  'Assuming they read the full IEP': 'Many teachers do not read the full IEP; a summary helps.',
+  'Emailing once a year': 'Once a year is too rare; ongoing check-ins help.',
+ }),
+ 'A reading specialist notes that a student often reads "house" as "horse" and "where" as "when." Which describes error analysis in reading?': ('Error analysis in reading looks for patterns in a student\'s errors, such as reading "house" as "horse," to decide what to teach.', {
+  'Counting correct words only': 'Counting correct words misses the pattern of errors.',
+  'Timing the reading': 'Timing the reading measures fluency, not error patterns.',
+  'Grading the passage': 'Grading a passage does not analyze errors.',
+ }),
+ "Which describes 'visual supports'?": ('Visual supports are pictures, schedules and charts that help students understand expectations and follow routines.', {
+  'Videos only': 'Visual supports include many tools, not only videos.',
+  'Eye exams': 'Eye exams test vision; they are not supports.',
+  'Posters with no purpose': 'Visual supports serve a teaching purpose.',
+ }),
+ "A fifth grader is failing math, and the teacher needs to know exactly which skills are missing. Which assessment best identifies a student's math skill gaps?": ('A diagnostic math assessment with error analysis shows exactly which skills are missing and why.', {
+  'A reading test from the fall': 'A reading test does not measure math skills.',
+  'A behavior checklist from class': 'A behavior checklist does not measure math skills.',
+  'An IQ test given once': 'An IQ test does not identify specific skill gaps.',
+ }),
+ "Which describes 'predetermination'?": ("Predetermination is deciding placement or services before the IEP meeting without real parent input. It violates parents' right to take part.", {
+  'Planning ahead with data': 'Planning ahead with data is allowed, if the team stays open to input.',
+  'Sharing drafts': 'Sharing drafts is allowed and helps parents prepare.',
+  'Collecting data': 'Collecting data is allowed and expected.',
+ }),
+ 'Which practice best supports students who struggle with homework?': ('Students who struggle with homework do better with clear instructions, manageable amounts and checking that they understand before they leave.', {
+  'Unclear tasks': 'Unclear tasks lead to confusion and unfinished work.',
+  'More homework': 'More homework adds burden without more learning.',
+  'No feedback': 'Feedback shows students what to fix.',
+ }),
+ 'Which practice best supports students who use AAC during class discussions?': ('Students who use AAC take part in discussions best when topic vocabulary is pre-programmed and they get time to compose responses.', {
+  'Removing the device': "The AAC device is the student's voice and must stay available.",
+  'Rushing responses': 'Rushing leaves no time to compose a message.',
+  'Skipping the student': 'Skipping the student excludes them; include them with time and supports.',
+ }),
+ 'Which practice best supports postsecondary readiness for students with disabilities?': ('Students with disabilities prepare for college by learning self-advocacy and how to use college disability services, where they must ask for accommodations themselves.', {
+  'Making all decisions for them': 'Students need to practice making decisions themselves.',
+  'Waiting until graduation': 'Transition planning must start by age 16, not at graduation.',
+  'No planning': 'IDEA requires transition planning.',
+ }),
+ 'Two teachers score the same essays using a rubric and compare their scores. Which describes interrater reliability?': ('Interrater reliability is how closely two or more scorers agree when scoring the same work.', {
+  'Consistency over time': 'Consistency over time is test-retest reliability.',
+  'Validity of scores': 'Validity is a different concept from reliability.',
+  'Length of the test': 'Test length is not a type of reliability.',
+ }),
+ 'Which practice best supports generalization of social skills?': ('Social skills generalize when students practice them in real settings, such as lunch or recess, with prompts and feedback.', {
+  'Worksheets': 'Worksheets alone do not provide real practice.',
+  'Practicing only in the therapy room': 'Practicing only in the therapy room limits transfer.',
+  'Lectures': 'Lectures do not give the practice students need.',
+ }),
+ 'Which statement about students with disabilities and bullying is accurate?': ('Students with disabilities face a higher risk of bullying. Schools must respond to disability-based harassment.', {
+  'They are rarely bullied': 'Students with disabilities are bullied more, not less.',
+  'Bullying never affects them': 'Bullying harms students with disabilities.',
+  'They should handle it alone': 'Adults must act; students should not handle it alone.',
+ }),
+ "Which describes 'supported employment'?": ('Supported employment is paid work in a regular community job with ongoing support, such as a job coach.', {
+  'Sheltered workshops only': 'Sheltered workshops are segregated, unlike supported employment.',
+  'Unpaid work only': 'Supported employment is paid work.',
+  'No support': 'Ongoing support is part of supported employment.',
+ }),
+ "Which practice best supports students' reading comprehension of informational texts?": ('Teaching text structures, such as cause-effect and compare-contrast, helps students organize and understand informational texts.', {
+  'Memorizing facts': 'Memorizing facts does not build comprehension skills.',
+  'Reading only fiction': 'Informational text needs its own practice.',
+  'Skipping texts': 'Students need access to informational texts.',
+ }),
+ 'Which practice best supports a student with emotional disturbance during a crisis?': ('In a crisis, staff stay calm, give space and follow the crisis plan to de-escalate. Restraint is used only for imminent danger.', {
+  'Raising your voice': 'Raising your voice tends to escalate the crisis.',
+  'Arguing': 'Arguing tends to escalate the crisis.',
+  'Physical restraint first': 'Restraint is a last resort, never the first step.',
+ }),
+ "Which describes 'cognitive load'?": ('Cognitive load is the mental effort used in working memory. Teachers reduce it with clear steps and chunking.', {
+  "A student's physical strength": 'Physical strength is unrelated to cognitive load.',
+  "A student's IQ score on a test": 'An IQ score is not cognitive load.',
+  "A student's reading speed": 'Reading speed is not cognitive load.',
+ }),
+ 'A kindergarten teacher suspects a student has trouble hearing the sounds in words. Which assessment best identifies phonological awareness weaknesses?': ('Phonological awareness is assessed with oral tasks, such as blending and segmenting sounds, that show whether a student can hear the sounds in words.', {
+  'A written spelling test': 'A written spelling test involves print, so it does not test phonological awareness directly.',
+  'A math facts test': 'A math facts test does not measure phonological skills.',
+  'A vision screening': 'A vision screening does not measure phonological skills.',
+ }),
+ 'A team assesses how well a student with an intellectual disability dresses, communicates and gets around the community. Which describes adaptive behavior assessment?': ('Adaptive behavior assessment measures everyday skills such as communication, self-care and community use. It is required, along with IQ, for intellectual disability eligibility.', {
+  'Measuring IQ and nothing else': 'IQ alone is not adaptive behavior.',
+  'Measuring reading achievement': 'Reading achievement is not adaptive behavior.',
+  'Measuring math achievement': 'Math achievement is not adaptive behavior.',
+ }),
+ "Which describes a 'draft IEP' presented at a meeting?": ('A draft IEP is a proposal open to discussion and changes. The team, including parents, makes the final decisions.', {
+  'A final document': 'A draft is not final; it can change at the meeting.',
+  'A legal contract already signed': 'A draft has not been agreed to or signed.',
+  'A placement decision': 'The team decides placement at the meeting.',
+ }),
+ 'Which practice best supports reading fluency for a student with a learning disability?': ('Repeated reading with feedback and modeled reading builds fluency for students with learning disabilities.', {
+  'Avoiding oral reading': 'Avoiding oral reading removes practice; guided oral reading builds fluency.',
+  'Silent reading only': 'Silent reading alone gives no modeling or feedback.',
+  'Timed tests only': 'Timed tests measure fluency but do not teach it.',
+ }),
+ 'Which statement about multilingual students with disabilities is accurate?': ('Multilingual students with disabilities can learn two languages, and bilingualism does not cause disability. Families should keep using the home language.', {
+  'They should use only English at home and school': 'Research does not support English-only for these students.',
+  'Bilingualism causes language disorders': 'Bilingualism does not cause language disorders.',
+  'They cannot learn more than one language': 'Students with disabilities can learn more than one language.',
+ }),
+ 'Which practice best supports professional ethics in special education?': ("Professional ethics in special education means following the CEC Code of Ethics and advocating for students' needs.", {
+  'Ignoring ethics': 'Ignoring ethics harms students and the profession.',
+  'Prioritizing convenience': "Students' needs come before convenience.",
+  'Avoiding families': 'Families are partners, not people to avoid.',
+ }),
+ 'Which practice best supports students who struggle with transitions between classes?': ('Transition cues, checklists and practice help students move between classes with less stress.', {
+  'No warning': 'No warning makes transitions harder.',
+  'Punishment': 'Punishment does not teach the routine.',
+  'Longer transitions without structure': 'More time without structure does not help.',
+ }),
+ 'A child with cerebral palsy has difficulty with speech. This is most likely': ("Cerebral palsy can affect the muscles used for speech, causing a motor speech difficulty. Speech problems do not show the child's intelligence.", {
+  'A hearing problem': 'Nothing suggests hearing loss.',
+  'A behavior problem': 'Speech difficulty from CP is not a behavior problem.',
+  'A sign of low intelligence': 'Speech difficulty does not imply low intelligence.',
+ }),
+ 'A student frequently daydreams and misses instructions but is not hyperactive. This pattern fits': ('A student who daydreams and misses instructions without hyperactivity fits ADHD, predominantly inattentive presentation.', {
+  'Conduct disorder': 'Conduct disorder involves violating rules and rights, not daydreaming.',
+  'An intellectual disability': 'Nothing suggests intellectual disability.',
+  'Autism in every case': 'Nothing suggests autism.',
+ }),
+ "Which describes 'specific language impairment' (developmental language disorder)?": ('Developmental language disorder is lasting trouble learning and using language that is not explained by hearing loss or another condition.', {
+  'A short delay that clears up on its own': 'DLD persists; it is not a short delay.',
+  'A reading disorder and nothing else': 'DLD affects language broadly, not reading alone.',
+  'A speech sound disorder and nothing else': 'DLD is a language disorder, not only a speech sound disorder.',
+ }),
+ "Which describes 'apraxia of speech' in children?": ('Childhood apraxia of speech is trouble planning and coordinating the movements for speech, not muscle weakness.', {
+  'Muscle weakness only': 'Muscle weakness is dysarthria.',
+  'A loss of hearing': 'Apraxia is not hearing loss.',
+  'A comprehension problem': 'Apraxia is a motor planning problem, not a comprehension problem.',
+ }),
+ 'Which must an IEP include about participation with nondisabled peers?': ('The IEP must explain the extent, if any, to which the child will not participate with nondisabled peers in general classes and other activities. This keeps the least restrictive environment in view.', {
+  "The student's report card grades in each general class": 'Report card grades are not part of this IEP requirement.',
+  'The plan for lunch and recess with nondisabled classmates': 'Lunch and recess are only part of it; the statement covers general classes and all activities.',
+  'The school sports teams and clubs the student may join': 'Sports and clubs are only part of it; the statement covers general classes first.',
+ }),
+ "Which describes 'adolescent identity development' (Erikson)?": ("Erikson's adolescent stage is identity versus role confusion: teens explore who they are, their values and their future roles.", {
+  'Learning to walk': 'Learning to walk belongs to early childhood development, not adolescent identity.',
+  'Trust versus mistrust': "Trust versus mistrust is Erikson's infancy stage.",
+  'Learning to read': "Learning to read is not one of Erikson's psychosocial stages.",
+ }),
+ "Which describes 'curriculum-based measurement' use in instruction?": ('Curriculum-based measurement uses brief, frequent probes, often weekly, to monitor progress and tell the teacher when to adjust instruction.', {
+  'Annual tests': 'Annual tests are too rare; CBM is given often.',
+  'IQ tests': 'IQ tests measure ability, while CBM measures academic skills.',
+  'Behavior ratings': 'Behavior ratings measure behavior, while CBM measures academic skills.',
+ }),
+ 'Which describes the role of an occupational therapist?': ('Occupational therapists support fine motor, sensory processing and daily living skills, such as handwriting, using tools and self-care, so students can take part in school.', {
+  'Teaching reading': "Teaching reading is the teacher's role.",
+  'Diagnosing hearing loss': "Diagnosing hearing loss is the audiologist's role.",
+  'Grading tests': "Grading tests is the teacher's role.",
+ }),
+ 'Which practice best supports advocacy for inclusive practices?': ('Advocates for inclusion persuade leaders best by sharing data on student outcomes along with real success stories.', {
+  'Waiting': 'Waiting changes nothing; advocacy is active.',
+  'Complaining': 'Complaints without evidence rarely change policy; data persuade.',
+  'Avoiding discussion': 'Advocacy requires open discussion with decision makers.',
+ }),
+ "Which describes 'summary of performance'?": ('IDEA requires a summary of performance for students leaving special education by graduating with a regular diploma or aging out. It summarizes achievement and functional performance and gives recommendations for postsecondary goals.', {
+  'An IEP': 'The summary is given when IEP services end; it is not an IEP.',
+  'A report card': 'A report card shows grades; the summary covers achievement, functioning and recommendations.',
+  'A behavior plan': 'A behavior plan addresses behavior; the summary is an exit document.',
+ }),
+ "Which describes 'learned helplessness' in students with disabilities?": ('Learned helplessness is giving up quickly after failure because the student believes effort will not matter. Repeated failure can teach this passivity, and success experiences help undo it.', {
+  'Asking for help in a fitting way': 'Asking for help appropriately is a healthy skill.',
+  "Working well on one's own": 'Working well independently is the opposite of helplessness.',
+  'Showing high persistence': 'High persistence is the opposite of learned helplessness.',
+ }),
+ 'Which characteristic is common in students with executive function weaknesses?': ('Executive functions include starting, planning and organizing tasks. Students with weaknesses often have trouble getting started and keeping materials in order.', {
+  'Difficulty hearing': 'Hearing is a sensory function, not an executive function.',
+  'Difficulty seeing colors': 'Color vision is a sensory function, not an executive function.',
+  'Strong organization': 'Strong organization is the opposite of an executive function weakness.',
+ }),
+ 'Which is an antecedent strategy?': ('Antecedent strategies change what happens before a behavior. Offering a choice of task order gives students some control and reduces resistance before it starts.', {
+  'Time-out': 'Time-out is a consequence that comes after the behavior.',
+  'Losing recess': 'Losing recess is a consequence that comes after the behavior.',
+  'Calling parents after the behavior': 'Calling parents after the behavior is a consequence.',
+ }),
+ 'Which is an example of multisensory instruction?': ('Multisensory instruction links seeing, hearing, saying and touching, such as saying sounds while tracing letters and building words with tiles. It is central to structured literacy.', {
+  'Listening only': 'Listening uses only one channel.',
+  'Reading silently': 'Reading silently uses only one channel.',
+  'Watching a video': 'Watching a video involves no hands-on or spoken practice.',
+ }),
+ "Which describes 'antecedent strategies'?": ('Antecedent strategies are changes made before a behavior occurs, such as adjusting tasks or seating, to prevent it.', {
+  'Consequences after behavior': 'Consequences come after the behavior.',
+  'Punishment': 'Punishment is a consequence that comes after the behavior.',
+  'Ignoring behavior': 'Planned ignoring is extinction, a consequence strategy.',
+ }),
+ 'Which practice best supports students with dysgraphia?': ('Students with dysgraphia show learning more fully with keyboarding, speech-to-text and less copying, which bypass the handwriting barrier.', {
+  'More handwriting drills only': 'More handwriting drills alone do not remove the barrier.',
+  'Removing writing': 'Students still need to write; tools change how they write.',
+  'Grading neatness': 'Grading neatness penalizes the disability, not the learning.',
+ }),
+ "Which describes 'related services'?": ('Related services, such as speech-language therapy, occupational therapy, counseling and transportation, help a student benefit from special education.', {
+  'General education classes': 'General education classes are a placement, not a related service.',
+  'Transportation for field trips only': 'Transportation is a related service in general, not only for field trips.',
+  'Sports': 'Sports are not a related service.',
+ }),
+ 'Which statement about students with ADHD and medication is accurate?': ('Decisions about ADHD medication belong to families and doctors. Under IDEA, schools cannot require medication as a condition of attending, being evaluated or receiving services.', {
+  'Teachers may recommend doses': "Recommending doses is a medical decision, not a teacher's role.",
+  'Schools may require medication': 'IDEA forbids schools from requiring medication.',
+  'Medication cures ADHD': 'Medication can ease symptoms, but it does not cure ADHD.',
+ }),
+ 'Which characteristic is common in students with intellectual disability?': ('Students with intellectual disability often have trouble generalizing skills to new settings, so teachers plan practice in many real settings.', {
+  'Advanced abstract reasoning': 'Abstract reasoning is usually a challenge, not a strength.',
+  'No need for repetition': 'Repetition and practice help these students learn.',
+  'Strong independent learning': 'Students usually need explicit support rather than learning on their own.',
+ }),
+ 'A team is writing the transition section of an IEP for a 16-year-old. They need data on her interests and skills. Which practice best informs the transition section?': ('IDEA requires postsecondary goals based on age-appropriate transition assessments of training, education, employment and, where needed, independent living.', {
+  'Her grades from core academic classes': 'Grades alone do not show interests and transition skills.',
+  'Her IQ scores from last evaluation': 'IQ scores alone do not show interests or job skills.',
+  "Her parents' wishes for her future": "Parents' wishes are valuable input, but the plan must rest on transition assessment and the student's own preferences.",
+ }),
+ "A student's progress-monitoring trend line is steeper than the aim line. The team should consider": ('When the trend line is steeper than the aim line, the student is progressing faster than expected, so the team should consider raising the goal.', {
+  'lowering the goal': 'Lowering the goal makes no sense when progress is faster than expected.',
+  'stopping instruction': 'Instruction is working and should continue.',
+  'changing nothing ever': 'Strong progress is a reason to revisit the goal, not to ignore the data.',
+ }),
+ 'Which resource identifies evidence-based practices for students with autism?': ('The National Clearinghouse on Autism Evidence and Practice systematically reviews research to identify evidence-based practices for autism.', {
+  'Personal blogs': 'Personal blogs are not reviewed research.',
+  'Social media': 'Social media posts are not reviewed research.',
+  'Advertisements': 'Advertisements are designed to sell and are biased.',
+ }),
+ "A student's outbursts are disrupting his learning and his classmates'. The team must decide if he needs a behavior intervention plan. Which practice best decides this?": ('A functional behavior assessment shows what drives the behavior and how much it affects learning. That data guides the decision to write a behavior intervention plan.', {
+  "A parent's request alone": "A parent's request matters, but the decision should rest on data.",
+  "A teacher's frustration": 'Frustration is not data.',
+  'A single incident': 'A single incident does not show a pattern.',
+ }),
+ 'Which describes the role of a school psychologist on the team?': ('School psychologists conduct and interpret evaluations and support behavior and mental health, consulting with teachers and families.', {
+  'Transporting students': 'Transporting students is not their role.',
+  'Teaching all classes': "Teaching classes is the teacher's role.",
+  'Writing the budget': "Writing the budget is an administrator's role.",
+ }),
+ 'Which practice best supports a student with a visual impairment in the classroom?': ('Students with visual impairments move independently in a classroom with a consistent arrangement, orientation to the space and materials in accessible formats such as large print or braille.', {
+  'Frequent unannounced rearranging': 'Unannounced rearranging creates hazards and confusion.',
+  'Small print': 'Small print is hard to see; accessible formats are needed.',
+  'No orientation': 'Orientation to the room is needed for safe, independent movement.',
+ }),
+ "Which describes 'gross motor skills'?": ('Gross motor skills use the large muscles of the arms, legs and trunk, as in throwing, running and jumping.', {
+  'Writing letters neatly': 'Writing letters is a fine motor skill.',
+  'Cutting with scissors': 'Cutting with scissors is a fine motor skill.',
+  'Typing on a keyboard': 'Typing is a fine motor skill.',
+ }),
+ 'Which practice best supports students with disabilities in writing research reports?': ('Research reports are complex, so breaking them into steps with checklists and models helps students with disabilities succeed.', {
+  'Only a due date': 'A due date alone gives no guidance.',
+  'Assigning it all at once': 'Assigning everything at once overwhelms students; steps help.',
+  'No support': 'Students need supports for complex tasks.',
+ }),
+ "Which describes 'supplementary aids and services'?": ('Supplementary aids and services are supports in general education settings, such as a note-taker or assistive technology, that let students be educated with nondisabled peers.', {
+  'Lunch services': 'Lunch services are not what the term means.',
+  'Separate school placement': 'They support general education, not separate school placement.',
+  'Homework help at home': 'They are provided at school, not as homework help at home.',
+ }),
+ 'A behavior analyst briefly changes conditions, such as adding demands or removing attention, to see what keeps a behavior going. Which describes a functional analysis compared with an FBA?': ("A functional analysis tests a behavior's function by systematically changing conditions. A broader FBA may rely on interviews and observations instead.", {
+  'It is identical to an FBA': 'An FA is one, more controlled, part of the FBA toolkit, not identical to it.',
+  'It is a type of reading test': 'It is a behavior procedure, not a reading test.',
+  'It uses only interviews': 'It changes conditions; interviews alone are descriptive assessment.',
+ }),
+ "A psychologist tells a parent that her son's score could vary by a few points if he took the test again. Which describes standard error of measurement?": ('The standard error of measurement estimates how much a score would vary on retesting because of measurement error. It is used to build a range around the score.', {
+  'The average score of the group': 'The average score is the mean.',
+  'The highest score on the test': 'The highest score is not the SEM.',
+  'The number of items on the test': 'The number of items is not the SEM.',
+ }),
+ 'A school must decide which reading intervention group a struggling fourth grader should join. Which assessment best informs placement?': ('A diagnostic reading assessment shows which skills are missing, such as decoding or fluency, so the student can join the group that targets those needs.', {
+  "The student's current grade level": 'Grade level alone does not show which skills are missing.',
+  'Behavior ratings from the teacher': 'Behavior ratings do not measure reading skills.',
+  "The student's age and birthday": 'Age is not data about reading skills.',
+ }),
+ "Which describes 'self-regulation' in children?": ("Self-regulation is managing one's own feelings, attention and behavior. It develops with adult support and practice.", {
+  "Obeying others' commands only": 'Obeying commands is outside control, not self-regulation.',
+  'Avoiding hard tasks when possible': "Avoiding hard tasks is not managing one's behavior.",
+  'Physical growth over childhood': 'Physical growth is unrelated to self-regulation.',
+ }),
+ 'Which statement about early childhood brain development is accurate?': ('Early experiences, such as relationships and language exposure, shape brain development, which continues well beyond the early years.', {
+  'Experiences have no effect': 'Experiences strongly affect brain development.',
+  'Development stops at age 3': 'Development continues after age 3, through adolescence and beyond.',
+  'The brain is fully formed at birth': 'The brain keeps developing long after birth.',
+ }),
+ 'Which describes FAPE?': ("FAPE is a free appropriate public education designed to meet the student's unique needs through an IEP. Endrew F. (2017) says the IEP must enable appropriate progress in light of the child's circumstances.", {
+  'Private school tuition for all': 'Private tuition is not required when the district offers FAPE.',
+  'The best possible education': 'The Rowley case rejected a "best possible" standard.',
+  'Education only in general classes': 'IDEA requires a continuum of placements, not general classes only.',
+ }),
+ "A teacher looks at a student's spelling errors and finds he writes 'cat' for 'cart' and 'bid' for 'bird.' What should the teacher do next?": ('Both errors drop the r in an r-controlled vowel (car-t, bir-d), so the teacher should teach r-controlled vowel patterns directly.', {
+  'Give a general spelling list': 'A general list does not target the pattern in his errors.',
+  'Ignore the errors for now': 'Ignoring the errors misses a clear pattern to teach.',
+  'Lower his grade with no change': 'A lower grade without teaching does not fix the skill.',
+ }),
+ 'A 3-year-old with a developmental delay is not yet using two-word phrases. Which comparison helps the team most?': ("Comparing the child's skills with typical milestones shows how far development differs. Most children use two-word phrases by about age 2, so the team can set language goals.", {
+  'Ignore milestones since all kids differ': 'Children vary, but milestones still guide goals.',
+  'Wait until kindergarten to check her language': 'Waiting loses valuable early intervention time.',
+  'Compare her with her older sibling': 'A sibling is not a standard for comparison.',
+ }),
+ "A student's behavior worsens after his family loses housing. Which statement best reflects the outline's view of learning differences?": ('Learning and behavior are shaped by environmental factors, such as housing loss, as well as by any disability. The school should respond to the stress, for example by linking the family to its McKinney-Vento liaison.', {
+  'Behavior comes only from the disability': 'Behavior can come from life events, not only the disability.',
+  "Home factors are not the school's concern": "Home factors affect school and are the school's concern.",
+  'He needs a new evaluation right away': 'A new evaluation is not the first step; supports for the stress come first.',
+ }),
+ "Which activity best supports a special educator's professional growth?": ('Professional growth comes from analyzing student learning, reflecting on what worked and collaborating with colleagues.', {
+  "Repeating last year's plans without review": 'Repeating plans without review prevents growth.',
+  'Avoiding feedback from colleagues': 'Feedback from colleagues is a key source of growth.',
+  'Attending a session with no follow-up': 'Training sticks when it is applied and reviewed.',
+ }),
+ 'A student with autism becomes anxious when routines change. Which environmental support is most appropriate?': ('Routines, procedures and visual schedules create a predictable environment. Advance notice of changes reduces anxiety for many autistic students.', {
+  'Surprising the student with changes so he gets used to them': 'Surprise changes raise anxiety.',
+  'Removing all routines to build flexibility': 'Removing routines increases anxiety.',
+  'Placing the student in a separate room for the day': 'Removing the student is not a support for predictability.',
+ }),
+ 'A district finds Black students are identified for emotional disturbance at much higher rates than other students. Which response best fits ethical practice?': ('Cultural and linguistic bias can contribute to overidentification. IDEA requires states to examine significant disproportionality, and schools should review referral, evaluation and discipline practices and strengthen supports before referral.', {
+  'Stop identifying any students for emotional disturbance': 'Stopping all identification would deny services to students who need them.',
+  'Assume the rates reflect real differences': 'Disproportionality can signal bias that must be examined.',
+  'Keep the data private': 'Hiding the data prevents correction.',
+ }),
+ "A general education teacher asks what a student's new reading probe scores mean. Which explanation is best?": ('Special educators explain assessment data plainly: what the scores show and what will change in instruction.', {
+  'Send the raw data with no explanation': 'Raw data without explanation are hard to use.',
+  'Say scores are confidential from teachers': 'Teachers who work with the student may see their scores.',
+  'Use technical terms to sound precise': 'Technical terms confuse rather than inform.',
+ }),
+ 'A fourth grader with a learning disability passes hearing screenings but often misses parts of multistep oral directions and asks peers what to do. Which support best addresses the likely need?': ('The student hears well but misses multistep oral directions, which suggests an auditory or information processing difficulty. Short steps, visuals and checking for understanding reduce the load.', {
+  'Speak more loudly to the student': 'Hearing is fine, so louder speech does not help.',
+  'Seat her at the back to reduce distraction': 'Sitting at the back makes directions harder to follow.',
+  'Repeat the same long directions faster': 'Faster, long directions add load.',
+ }),
+ 'A 16-year-old with an IEP loves animals and wants to work with them after high school. What should the transition plan include?': ("IDEA requires measurable postsecondary goals based on age-appropriate transition assessments and the student's interests, plus services such as work experience at an animal shelter.", {
+  "A general goal to 'find a job someday'": 'Vague goals are not measurable or assessment-based.',
+  'Plans chosen by staff without his input': "Plans must reflect the student's preferences and interests.",
+  'Nothing until his final year of school': 'IDEA requires transition planning by age 16, or earlier where states require.',
+ }),
+ 'A parent requests a special education evaluation while her child is in Tier 2 intervention. What should the school do?': ("Federal guidance says RTI or MTSS cannot be used to delay or deny an evaluation. The school must respond to the parent's request, either by seeking consent to evaluate or by giving prior written notice of refusal.", {
+  'Ignore the request until the next IEP year': 'The school must respond promptly, not wait a year.',
+  'Ask her to get a private evaluation instead': 'The duty to evaluate belongs to the school, not the parent.',
+  'Tell her the child must finish all tiers first': 'Finishing all tiers first would delay an evaluation, which guidance forbids.',
+ }),
+ 'A team is evaluating a student who arrived from another country six months ago and is learning English. Which practice best avoids mistaking language for disability?': ('For a student learning English, the team uses measures in her strongest language, plus observations and language history, so that language differences are not mistaken for disability.', {
+  'Use an English-only IQ test and accept the result': 'An English-only test is biased against a student learning English.',
+  'Delay the evaluation for five years': 'IDEA does not allow delaying evaluation for years.',
+  'Place her in special education to be safe': 'Placement requires a proper evaluation first.',
+ }),
+ 'A student with a seizure disorder is joining a general education class. Which step best prepares the school?': ('The school prepares in advance by writing a seizure action plan with the family and nurse, training staff who work with the student and noting it in her IEP or 504 plan.', {
+  'Tell only the principal to keep it private': 'Staff who work with her must know what to do.',
+  'Have classmates learn to give medication': 'Classmates should not give medication.',
+  'Wait until a seizure happens to plan': 'Planning must happen before a seizure, not after.',
+ }),
 }
