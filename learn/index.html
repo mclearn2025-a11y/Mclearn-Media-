@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#8a3a1a" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#161412" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f6f1e8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141210" media="(prefers-color-scheme: dark)">
 <meta name="color-scheme" content="light dark">
 <meta name="format-detection" content="telephone=no">
 <meta name="mobile-web-app-capable" content="yes">
@@ -1650,6 +1650,190 @@ details.ch-fold>section{margin:0;border:0;box-shadow:none;background:transparent
 @media (max-width:560px){.pl-status{flex-direction:column;text-align:center}.pl-meter{margin:8px auto}}
 .pl-head h1 svg{width:.8em;height:.8em;vertical-align:-.05em;color:var(--brand)}
 
+/* ===== McLEARN BRAND LAYER (brand.css + brand.js), 2026-12-13 =====
+   Charcoal, warm cream and terracotta. This layer REPLACES the 2028 aurora/glass look (y28.css) instead of adding a
+   third style: the aurora is switched off, glass surfaces become solid cream paper, purple hero gradients become
+   charcoal with a terracotta glow. Built in LAST of the design layers (after structure.css) and BEFORE the
+   accessibility block in style.css, so accessibility overrides still win. Visual only: no content, no markup changes.
+   Colors checked: body text >= 7:1, muted text >= 6:1, --brand >= 5:1 on cream and paper, white on --brand 6:1. */
+
+:root{
+  color-scheme:light;
+  --bg:#f6f1e8;--paper:#fffcf7;--clay:#efe6d9;--line:#e3d6c5;--hair:rgba(52,36,24,.11);
+  --ink:#1f1b18;--muted:#5c524a;
+  --brand:#a4471f;--brand-ink:#fff;--brand-soft:#f6e4d8;--brand-deep:#7a3015;
+  --terra:#c2603a;--sand:#e9b48f;--char:#1d1a17;--char2:#2b241f;
+  --sage:#3f6b4f;--sage-soft:#e5eee6;--fin:#1f5f6e;--fin-soft:#e0eef0;
+  /* glass is retired: every surface is solid paper */
+  --glass:var(--paper);--glass-strong:var(--paper);--glass-edge:var(--hair);
+  --elev1:0 1px 2px rgba(52,36,24,.05),0 8px 24px -12px rgba(52,36,24,.16);
+  --elev2:0 2px 4px rgba(52,36,24,.06),0 22px 44px -18px rgba(52,36,24,.28);
+  --shadow:var(--elev1);--shadow-lift:var(--elev2);
+  --ink-hero:#1d1a17;--ink-hero2:#5c2814;
+  /* school colors, one family: terracotta, slate, deep teal, wine, sage, ochre */
+  --s-edu:#a4471f;--s-prep:#3d5f8a;--s-biz:#1f6a6a;--s-arts:#8a3e66;--s-hum:#3f6b4f;--s-fam:#8a6110;
+  --r-xl:26px;--r-lg:20px;--r-md:16px;--r-sm:12px;--r:20px;
+}
+:root[data-theme=dark]{
+  color-scheme:dark;
+  --bg:#141210;--paper:#1e1b18;--clay:#29241f;--line:#3a332d;--hair:rgba(255,240,225,.09);
+  --ink:#f4ede4;--muted:#c3b6a8;
+  --brand:#e38b62;--brand-ink:#1b0f09;--brand-soft:#3a251b;--brand-deep:#f0a77f;
+  --sage:#8cc49e;--sage-soft:#1f3326;--fin:#7cc3d0;--fin-soft:#173236;
+  --elev1:0 1px 2px rgba(0,0,0,.35),0 10px 28px -14px rgba(0,0,0,.7);
+  --elev2:0 2px 6px rgba(0,0,0,.4),0 26px 52px -22px rgba(0,0,0,.8);
+  --ink-hero:#0f0d0b;--ink-hero2:#4a1f10;
+  --s-edu:#e38b62;--s-prep:#8fb0d8;--s-biz:#6cc2b8;--s-arts:#d89ab8;--s-hum:#8cc49e;--s-fam:#e3b45c;
+}
+/* The reward accents (ocean, forest, plum) still override the brand color when a learner picks one */
+:root[data-accent=ocean]{--brand:#1f5f8b;--brand-soft:#e0edf6}:root[data-accent=forest]{--brand:#2e6b3f;--brand-soft:#e2efe5}:root[data-accent=plum]{--brand:#7a2f6e;--brand-soft:#f3e3ef}
+:root[data-theme=dark][data-accent=ocean]{--brand:#6db3e6;--brand-ink:#0d1a24;--brand-soft:#1c2a35}
+:root[data-theme=dark][data-accent=forest]{--brand:#77c28d;--brand-ink:#0d1a12;--brand-soft:#1d2e22}
+:root[data-theme=dark][data-accent=plum]{--brand:#d690c8;--brand-ink:#1f0d1b;--brand-soft:#33202f}
+
+/* ---------- Foundation: quiet cream, no aurora ---------- */
+html,body{background:var(--bg)}
+body::before{display:none!important}
+body{color:var(--ink);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3{color:var(--ink);font-weight:600}
+h1{letter-spacing:-.025em}
+::selection{background:#ecc0a4;color:#24150e}
+:root[data-theme=dark] ::selection{background:#6b3a24;color:#fff}
+
+/* Solid surfaces (was frosted glass) */
+.band,.card,.stat,.div,.tile,.modal>div,.nextstep,.side,.top,.ibtn,.tabs,.st-tile,.st-course,.st-today,.ch-head,.ch-tabs,.ls-bar,details.ch-fold,.st-place,.school{
+  -webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.band,.card,.stat,.div,.tile,.nextstep{background:var(--paper);border:1px solid var(--hair);box-shadow:var(--elev1)}
+.modal>div{background:var(--paper)}
+.modal{background:rgba(20,16,13,.5)}
+
+/* ---------- Frame: an attached sidebar and a clean top bar ---------- */
+@media (min-width:901px){
+  .app{grid-template-columns:272px minmax(0,1fr)}
+  .side{margin:0;top:0;height:100vh;height:100dvh;border-radius:0;border:0;border-right:1px solid var(--line);box-shadow:none;padding:20px 14px 16px}
+}
+.side{background:var(--paper)}
+.brand{padding:2px 8px 16px;border-bottom:1px solid var(--hair)}
+.brand b{font-family:var(--serif);letter-spacing:-.02em}
+.mark{box-shadow:0 6px 14px -6px rgba(122,48,21,.55)}
+.nav a{color:var(--muted);border-radius:12px;font-weight:550}
+.nav a:hover{background:var(--clay);color:var(--ink)}
+.nav a svg{color:currentColor;opacity:.85}
+.nav a[aria-current=page]{background:var(--brand-soft);color:var(--brand);box-shadow:none;font-weight:650}
+.nav a[aria-current=page]::after{content:"";position:absolute;left:-14px;top:10px;bottom:10px;width:3px;border-radius:0 3px 3px 0;background:var(--brand)}
+.nav a{position:relative}
+.top{margin:0;top:0;border-radius:0;border-left:0;border-right:0;border-top:0;border-bottom:1px solid var(--line);background:color-mix(in srgb,var(--bg) 94%,transparent);box-shadow:none;padding-inline:clamp(16px,3vw,40px)}
+.top .crumb{font-family:var(--serif);font-weight:600;letter-spacing:-.01em}
+.ibtn{background:var(--paper);border:1px solid var(--line);box-shadow:none}
+.ibtn:hover{background:var(--clay)}
+.searchbtn{background:var(--paper)!important;border:1px solid var(--line)!important;box-shadow:none!important}
+.searchbtn:hover{border-color:color-mix(in srgb,var(--brand) 45%,var(--line))!important}
+main{padding-top:clamp(22px,3vw,36px)}
+.foot{border-top:1px solid var(--line)}
+
+/* ---------- Buttons: terracotta pills, big and calm ---------- */
+.btn{border-radius:999px;font-weight:650;letter-spacing:-.005em;box-shadow:none}
+.btn:not(.ghost):not(.quiet){background:var(--brand);border-color:var(--brand);color:var(--brand-ink);box-shadow:0 6px 16px -8px color-mix(in srgb,var(--brand) 80%,transparent)}
+.btn:not(.ghost):not(.quiet):hover{background:var(--brand-deep);border-color:var(--brand-deep)}
+:root[data-theme=dark] .btn:not(.ghost):not(.quiet){background:var(--brand);color:var(--brand-ink)}
+:root[data-theme=dark] .btn:not(.ghost):not(.quiet):hover{background:#f0a77f;border-color:#f0a77f}
+.btn.quiet{background:var(--paper);border-color:var(--line);color:var(--ink)}
+.btn.quiet:hover{background:var(--clay)}
+.btn.ghost{color:var(--brand)}
+.chip[aria-pressed=true]{background:var(--brand);border-color:var(--brand);color:var(--brand-ink)}
+
+/* ---------- Charcoal hero panels (Home "Continue", new-learner start, exam primary tile) ---------- */
+.st-next{background:
+  radial-gradient(70% 120% at 100% 0%,rgba(194,96,58,.42),transparent 60%),
+  radial-gradient(50% 90% at 0% 100%,rgba(233,180,143,.10),transparent 70%),
+  linear-gradient(135deg,var(--char) 0%,var(--char2) 60%,#3d2317 100%);
+  border:1px solid rgba(255,240,225,.06);box-shadow:0 24px 48px -28px rgba(29,26,23,.7)}
+.st-next::before{inset:auto -60px -120px auto;width:340px;height:340px;border-radius:50%;background:none;border:1px solid rgba(255,236,214,.14);
+  box-shadow:0 0 0 34px rgba(255,236,214,.035),0 0 0 72px rgba(255,236,214,.025)}
+.st-next .eyebrow{color:#f0b48f;letter-spacing:.14em}
+.st-next h2{font-family:var(--serif);letter-spacing:-.02em}
+.st-next .btn.st-big{background:#fffaf3;color:#1d1a17;border-color:#fffaf3;box-shadow:0 10px 24px -12px rgba(0,0,0,.6)}
+.st-next .btn.st-big:hover{background:#f6e4d8;border-color:#f6e4d8}
+.st-bar .meter i{background:linear-gradient(90deg,#c2603a,#e9b48f)}
+:root[data-theme=dark] .st-next{border-color:rgba(255,240,225,.08)}
+.ch-examtop .ch-primary{background:radial-gradient(80% 120% at 100% 0%,rgba(194,96,58,.45),transparent 60%),linear-gradient(135deg,var(--char),#3d2317);border-color:transparent}
+
+/* ---------- Icon tiles: cream cards, terracotta icon wells ---------- */
+.st-tile{background:var(--paper);border:1px solid var(--hair);box-shadow:var(--elev1);border-radius:var(--r-lg)}
+.st-tile:hover{border-color:color-mix(in srgb,var(--brand) 38%,var(--line));box-shadow:var(--elev2)}
+.st-tile b{font-weight:650}
+.st-ico{background:var(--brand-soft);color:var(--brand)}
+:root[data-theme=dark] .st-ico{background:var(--brand-soft);color:var(--brand)}
+.st-h{font-family:var(--serif);font-size:1.375rem;letter-spacing:-.015em}
+.st-today,.st-course,.st-place,.ls-bar,.ch-tabs,details.ch-fold{background:var(--paper);border-color:var(--hair)}
+.ch-head{background:var(--paper);border:1px solid var(--hair);box-shadow:var(--elev1)}
+.ch-head h1{font-family:var(--serif);letter-spacing:-.025em}
+.ch-tab[aria-current]{background:var(--brand);color:var(--brand-ink)}
+.ch-grid .ch-progress .st-ico{background:color-mix(in srgb,var(--s-prep) 14%,var(--paper));color:var(--s-prep)}
+
+/* ---------- Course cards ---------- */
+.card{background:var(--paper);border:1px solid var(--hair);box-shadow:var(--elev1)}
+.card:hover{transform:translateY(-3px);box-shadow:var(--elev2);border-color:color-mix(in srgb,var(--brand) 28%,var(--line))}
+.card h3{font-family:var(--serif);letter-spacing:-.015em}
+.cover{border-radius:var(--r-md)}
+.cover::before{background:radial-gradient(circle at 88% 8%,rgba(255,236,214,.26),transparent 46%),radial-gradient(rgba(255,236,214,.10) 1px,transparent 1.2px) 0 0/14px 14px}
+.cover-code{background:rgba(20,16,13,.72);letter-spacing:.04em}
+:root[data-theme=dark] .cover{filter:none}
+.ring .val{stroke:var(--brand)}
+.meter i{background:var(--brand)}
+
+/* ---------- Schools ---------- */
+.school{background:var(--paper);border:1px solid var(--hair);box-shadow:var(--elev1)}
+.school::before{opacity:.55}
+.school h3,.school .sch-t{font-family:var(--serif)}
+.sch-ico{box-shadow:none}
+
+/* ---------- Better reading: an editorial column ---------- */
+article.reading{max-width:46rem;padding:clamp(22px,4vw,48px) clamp(20px,4.5vw,56px)}
+article.reading>h1{font-size:clamp(2rem,3.6vw,2.75rem);line-height:1.1;letter-spacing:-.025em;margin-bottom:.6em}
+.reading p,.reading li{font-size:1.125rem;line-height:1.78}
+.reading p{max-width:66ch}
+.reading h2{font-family:var(--serif);font-size:1.5rem;letter-spacing:-.015em;margin-top:1.6em}
+.reading .objective,.reading .goals{border-radius:16px}
+@media (min-width:1200px){
+  .ls-bar{max-width:46rem}
+}
+
+/* ---------- Phones ---------- */
+@media (max-width:700px){
+  .top{padding-inline:12px}
+  .tabs{background:var(--paper);border:1px solid var(--line);box-shadow:0 10px 30px -14px rgba(29,26,23,.45)}
+  .tabs a[aria-current=page]{color:var(--brand)}
+  article.reading{padding:20px 18px}
+  .reading p,.reading li{font-size:1.0625rem;line-height:1.72}
+}
+
+/* ---------- Charcoal sidebar (both themes): the brand's anchor color ---------- */
+.side{background:#1d1a17;color:#f4ede4;border-right-color:#1d1a17;--s-edu:#e38b62;--s-prep:#8fb0d8;--s-biz:#6cc2b8;--s-arts:#d89ab8;--s-hum:#8cc49e;--s-fam:#e3b45c}
+:root[data-theme=dark] .side{background:#100e0c;border-right-color:#2a2420}
+.side .brand{border-bottom-color:rgba(255,240,225,.10);color:#f8f1e8}
+.side .brand b{color:#fbf5ec}.side .brand small{color:#c9bcae}
+.side .navh,.side summary.navh{color:#bfb1a3}
+.side .nav a{color:#e6dccf}
+.side .nav a:hover{background:rgba(255,240,225,.08);color:#fff}
+.side .nav a[aria-current=page]{background:rgba(194,96,58,.24);color:#f6c3a6}
+.side .nav a[aria-current=page]::after{background:#e38b62}
+.side .navsub{border-left-color:rgba(255,240,225,.14)}
+.side .navmore,.side .navx{border-top-color:rgba(255,240,225,.10)}
+.side details>summary{color:#f4ede4}.side details>summary:hover{background:rgba(255,240,225,.08)}
+.side .muted,.side .navxp{color:#bfb1a3}
+.side .sidefoot{border-top-color:rgba(255,240,225,.10);color:#bfb1a3}
+.side :focus-visible{outline-color:#f0b48f}
+.side{scrollbar-color:#4a4038 transparent}
+@media (forced-colors:active){.side{background:Canvas;color:CanvasText}}
+
+/* ---------- Comfort and access ---------- */
+@media (prefers-reduced-motion:reduce){.card:hover,.st-tile:hover,.school:hover{transform:none}}
+@media (forced-colors:active){.st-next,.ch-examtop .ch-primary{background:Canvas;border:1px solid CanvasText}.nav a[aria-current=page]::after{background:Highlight}}
+@media print{.st-next{background:#fff;color:#000}}
+/* Phone lesson bar: the button words are hidden from sight but still read aloud (fixes unnamed icon buttons) */
+@media (max-width:640px){.ls-bar .btn span{display:inline!important;position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}}
+
 /* ===== ACCESSIBILITY (WCAG 2.2 AA) — quality.js. Keep this block last so it wins. ===== */
 :root{--field:#8f8072}
 :root[data-theme=dark]{--field:#857668}
@@ -1729,6 +1913,6 @@ label.chk{display:flex;gap:10px;align-items:flex-start;font-weight:normal}label.
 </div>
 </div>
 <nav class="tabs" id="tabs" aria-label="Quick navigation"></nav>
-<script src="app-5972516c3059.js"></script>
+<script src="app-b50c1554fc33.js"></script>
 </body>
 </html>

@@ -760,7 +760,7 @@ document.addEventListener('keydown', e => { if (e.key !== 'Tab') return; const d
 function applyTheme(){
   const dark = S.theme === 'dark' || (S.theme === 'system' && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
   document.documentElement.dataset.theme = dark ? 'dark' : 'light';
-  const mc = document.querySelector('meta[name=theme-color]'); if (mc) mc.content = dark ? '#161412' : '#8a3a1a';
+  const mc = document.querySelector('meta[name=theme-color]'); if (mc) mc.content = dark ? '#141210' : '#f6f1e8';
 }
 function closeMenu(){ $('#side').classList.remove('open'); $('#scrim').classList.remove('open'); $('#menuBtn').setAttribute('aria-expanded', 'false'); }
 
