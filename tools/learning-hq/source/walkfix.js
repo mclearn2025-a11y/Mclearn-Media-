@@ -33,6 +33,7 @@ const RELATED = {
   entrepreneurship:['small_biz_money', 'management', 'leadership'], management:['leadership', 'entrepreneurship', 'small_biz_money'], leadership:['management', 'entrepreneurship', 'praxis5412'],
   financial_literacy:['money_basics', 'credit_debt', 'investing_basics'], money_basics:['financial_literacy', 'credit_debt', 'college_pay'],
   electrician:['workkeys', 'entrepreneurship', 'small_biz_money'],
+  plumbing:['electrician', 'workkeys', 'small_biz_money'],
   black_history:['publishing', 'autism'], autism:['praxis5355', 'black_history'], cna:['workkeys', 'autism'], civil_service:['workkeys', 'cna', 'electrician']
 };
 /* School of Education, grouped in the order teachers usually take the tests. */
@@ -72,6 +73,7 @@ const FORWHO = {
   ai:['Using AI and digital tools well at school and work.', 'Students and working adults who want to work faster and smarter with AI.', 'Students and working adults', false],
   leadership:['Leading people and communicating clearly.', 'New supervisors, team leads and anyone who leads a group.', 'New leaders and team leads', false],
   electrician:['Electrical theory, safety, the NEC and wiring practice, with preparation for state electrician licensing exams.', 'Future and new electricians, apprentices, career changers and anyone preparing for a journeyman exam. Licenses come from your state, not this course.', 'Future electricians and apprentices', true],
+  plumbing:['Plumbing safety, water supply, drainage and venting, fixtures, gas piping and service work, with preparation for state plumbing licensing exams.', 'Future and new plumbers, apprentices, career changers and anyone preparing for a journeyman exam. Licenses come from your state, not this course.', 'Future plumbers and apprentices', true],
   management:['Managing teams, projects and results at an advanced level.', 'Managers and business owners ready to grow as leaders.', 'Managers and business owners', false],
   black_history:['A high school course in Black history and culture.', 'High school students, homeschool families and adult learners.', 'High school and adult learners', false],
   civil_service:['Preparation for the written tests used to hire federal, Postal Service, state, county and city workers, plus the licenses those jobs ask for.', 'Job seekers and career changers aiming for government jobs: office and clerical, postal, public works, and police, fire or corrections. Rules differ by agency and state.', 'Government job seekers', true],

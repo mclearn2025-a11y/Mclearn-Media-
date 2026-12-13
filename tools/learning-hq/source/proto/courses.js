@@ -1529,4 +1529,21 @@ People trust leaders whose actions match their stated standards.`,
       }
     ]
   }
+  ,
+  {
+    id:"plumbing",
+    division:"original",
+    category:"Skilled trades",
+    title:"Plumbing Training: Safety, Systems, Code and Licensing Prep",
+    description:"For future plumbers, apprentices and journeyman exam candidates: the path to a license, trench, confined space and hot work safety, the IPC and UPC, materials and plumbing math; water service, sizing, water heaters, backflow and water quality; traps, drain sizing, venting, sewers and septic; fixtures, rough-in, fuel gas and accessible fixtures; service calls, leaks, drain cleaning and troubleshooting; licensing exams, specialty credentials, estimating, ethics and a bathroom-addition capstone. Preparation only: licenses come from your state.",
+    level:"Beginner to Intermediate",
+    duration:18,
+    lessons:[
+      {
+        title:"The plumber's trade and the path to a license",
+        content:`Plumbers protect public health by bringing clean water in and carrying wastewater safely out. In the U.S., the right to do plumbing work for others comes from a state or local licensing authority after supervised apprenticeship hours and an exam. This lesson maps the path from apprentice to journeyman, master and contractor.`,
+        objective:"Describe the kinds of plumbing work and the usual U.S. path from apprentice to journeyman, master and contractor, and identify the official body that licenses plumbers where you live."
+      }
+    ]
+  }
 ];

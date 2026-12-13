@@ -22,6 +22,7 @@ const EXTRA_DEFAULTS = {
     projects:[{title:'Job posting match',prompt:'Find three job postings you want that mention WorkKeys or the NCRC. Write the level each asks for, your current practice estimate on each test, and the gap you will close first.'},{title:'Workplace math from a real project',prompt:'Plan a real task (painting a room, ordering supplies, a delivery route). Write a level 6 or 7 problem with two options and at least two unit conversions, solve it, and show every step.'},{title:'Read and apply a policy',prompt:'Take a real policy from work or school. Write three situations it does not describe directly and decide each one using its wording and purpose, as in Unit 6.'}]},
   black_history:{tags:['history','social studies','high school','homeschool']},
   electrician:{tags:['electrician','electrical','skilled trades','NEC','apprenticeship','licensing exam','career','safety','OSHA']},
+  plumbing:{tags:['plumbing','plumber','skilled trades','IPC','UPC','apprenticeship','licensing exam','career','safety','backflow','water heater','gas piping']},
   management:{tags:['management','leadership','business','operations','finance for managers','strategy','coaching','change management','AI']},
   autism:{tags:['autism','neurodiversity','special education','parents','teachers','AAC','disability rights','Mississippi','homeschool']},
   nbpts_gifted:{tags:['teaching','educator','gifted','twice-exceptional','special education'],refs:[['National Board: Exceptional Needs Standards (PDF)','https://www.nbpts.org/wp-content/uploads/2021/09/ECYA-ENS.pdf'],['National Association for Gifted Children','https://nagc.org/'],['National Center for Research on Gifted Education','https://ncrge.uconn.edu/']]},
@@ -103,6 +104,7 @@ const COURSE_VERSIONS = {
   taxes101:2,
   small_biz_money:2,
   electrician:1,
+  plumbing:1,
   cna:1,
   civil_service:1
 };

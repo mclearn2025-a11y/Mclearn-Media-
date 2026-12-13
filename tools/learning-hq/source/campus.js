@@ -18,7 +18,7 @@ const SCHOOLS = [
     tools:[['govjobs', 'Government jobs in my state'], ['aidfinder', 'Grant and scholarship finder'], ['mystate', 'My state'], ['testday', 'Test-day toolkit']]},
   {id:'trades', icon:'trades', tint:'s-trade', name:['School of Skilled Trades', 'Escuela de Oficios Calificados'],
     blurb:['Electrical, plumbing and heating and air: safety, code, hands-on theory and preparation for your state\'s license exams. Preparation only; licenses come from your state.', 'Electricidad, plomería y climatización: seguridad, códigos, teoría práctica y preparación para los exámenes de licencia de tu estado. Solo preparación; las licencias las otorga tu estado.'],
-    ids:['electrician'],
+    ids:['electrician', 'plumbing'],
     tools:[['mystate', 'My state'], ['testday', 'Test-day toolkit'], ['portfolio', 'My portfolio']]},
   {id:'business', icon:'finance', tint:'s-biz', name:['School of Business and Money', 'Escuela de Negocios y Dinero'],
     blurb:['Start and lead a business, and manage money for life: budgets, credit, college, investing and taxes.', 'Empieza y dirige un negocio, y maneja tu dinero: presupuesto, crédito, universidad, inversión e impuestos.'],

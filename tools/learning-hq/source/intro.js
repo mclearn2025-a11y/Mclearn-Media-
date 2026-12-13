@@ -17,6 +17,12 @@
       learn/media.json on GitHub. Learners then hear your recording, with the device voice still offered as a backup.
       For a Spanish recording use the "Spanish intro recording" box. */
 const INTROS = {
+  plumbing:{en:`Welcome to Plumbing Training, a McLearn Media course in the School of Skilled Trades.
+It is for future plumbers, apprentices, career changers and anyone getting ready for a journeyman plumbing exam.
+Six units take you from safety, codes, materials and plumbing math, through water supply, water heaters, backflow and water quality, to drainage and venting, fixtures and fuel gas, service and troubleshooting, and finally licensing exams, specialty credentials and the business side of the trade.
+Every lesson has a worked example, practice problems with answers, a quick check and a task for your portfolio. The capstone asks you to plan the complete plumbing for a bathroom addition the way a licensed plumber would.
+One honest note: this course prepares you, but it cannot license you. Licenses come from your state or city after supervised work hours and an exam, and hands-on skills must be learned under a licensed plumber. Finishing the course earns a McLearn Course Completion Record.`},
+
   electrician:{en:`Welcome to Electrician Training, a McLearn Media course in the School of Skilled Trades.
 It is for future electricians, apprentices, career changers and anyone getting ready for a journeyman licensing exam.
 Six units take you from safety and the path to a license, through electrical theory, materials, grounding and protection, to real wiring practice in homes and businesses, troubleshooting, solar, EV charging and generators, and finally licensing exams, load calculations and the business side of the trade.
