@@ -25,7 +25,8 @@ const LG_LIST = [
     blurb:['Brazil has over 200 million people, and Portuguese is also spoken in Portugal, Angola and Mozambique.', 'Brasil tiene más de 200 millones de habitantes, y el portugués también se habla en Portugal, Angola y Mozambique.']},
   {id:'de', name:['German', 'Alemán'], native:'Deutsch', abbr:'De', voice:['de-DE', 'de-AT', 'de-CH', 'de'], ready:true, keys:['ä', 'ö', 'ü', 'ß', 'Ä', 'Ö', 'Ü'],
     blurb:['The most widely spoken first language in the European Union: Germany, Austria, Switzerland and more.', 'La lengua materna más hablada de la Unión Europea: Alemania, Austria, Suiza y más.']},
-  {id:'zh', name:['Mandarin Chinese', 'Chino mandarín'], native:'中文', abbr:'中', voice:['zh-CN', 'zh-TW', 'zh'], ready:false},
+  {id:'zh', name:['Mandarin Chinese', 'Chino mandarín'], native:'中文', abbr:'中', voice:['zh-CN', 'zh-TW', 'zh'], ready:true, romName:['pinyin', 'pinyin'], script:['Chinese characters', 'caracteres chinos'],
+    blurb:['The most spoken first language in the world, with pinyin on every word to help you read and say it.', 'La lengua materna más hablada del mundo, con pinyin en cada palabra para leerla y decirla.']},
   {id:'ar', name:['Arabic', 'Árabe'], native:'العربية', abbr:'ع', voice:['ar-SA', 'ar-EG', 'ar'], ready:false},
   {id:'ko', name:['Korean', 'Coreano'], native:'한국어', abbr:'한', voice:['ko-KR', 'ko'], ready:false},
   {id:'ja', name:['Japanese', 'Japonés'], native:'日本語', abbr:'日', voice:['ja-JP', 'ja'], ready:false},
@@ -58,8 +59,10 @@ let LGI = 'en';                      // teaching language for the screen being d
 const lt = (en, es) => LGI === 'es' ? es : en;
 const lgN = l => l.name[LGI === 'es' ? 1 : 0];
 const lgM = (o) => o ? (o[LGI] != null ? o[LGI] : o.en != null ? o.en : '') : '';   // meaning in the teaching language
-const lgT = (id, s) => `<span lang="${id}" class="lg-t">${esc(s)}</span>`;
-const lgNorm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[¿¡?!.,;:"“”«»()…]/g, '').replace(/[’`]/g, "'").replace(/\s+/g, ' ').trim();
+const lgT = (id, s, r) => `<span lang="${id}" class="lg-t">${esc(s)}</span>${r ? ` <span class="lg-rom">(${esc(r)})</span>` : ''}`;
+const lgNorm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[¿¡?!.,;:"“”«»()…，。？！、；：「」『』؟،]/g, '').replace(/[’`]/g, "'").replace(/\s+/g, ' ').trim();
+const lgW = it => it.w || it.t.split(/\s+/), lgJ = it => it.w ? '' : ' ';
+const lgRomOK = (it, v) => !!it.r && lgAlts(it.r).some(a => lgNorm(a).replace(/[\s'-]/g, '') === lgNorm(v).replace(/[\s'-]/g, ''));
 const lgAlts = s => String(s).split(' / ').map(x => x.trim()).filter(Boolean);
 const lgShuffle = a => { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
 function lgDist(a, b){ const m = a.length, n = b.length; if (!m) return n; if (!n) return m; let p = Array.from({length:n + 1}, (_, j) => j);
@@ -271,7 +274,7 @@ function lgMake(d, m, kind, scope){
   const types = kind === 'lesson' ? ['mt', 'mt', 'tm', 'mt', 'hear', 'build', 'tm', 'hear', 'build', 'type'] : ['mt', 'tm', 'hear', 'build', 'type'];
   return use.map((it, k) => {
     let ty = types[k % types.length];
-    const words = it.t.split(/\s+/);
+    const words = lgW(it);
     if (ty === 'build' && (it.t.includes(' / ') || words.length < 3 || words.length > 8)) ty = 'mt';
     if (ty === 'hear' && !canHear) ty = 'tm';
     if (ty === 'type' && it.t.length > 40) ty = 'mt';
@@ -279,7 +282,8 @@ function lgMake(d, m, kind, scope){
     const opts = [];
     for (const x of others) { if (opts.length >= 3) break; if (!opts.some(o => o.t === x.t || lgM(o.m) === lgM(x.m))) opts.push(x); }
     const choices = lgShuffle([it, ...opts]);
-    if (ty === 'build') { const extra = lgShuffle(others.flatMap(x => x.t.split(/\s+/)).filter(w => !words.map(lgNorm).includes(lgNorm(w)))).slice(0, 2); return {ty, it, tiles:lgShuffle([...words, ...extra]), got:[]}; }
+    if (ty === 'build') { const wr = it.wr || [], rom = {}; words.forEach((w, j) => { if (wr[j]) rom[w] = wr[j]; }); others.forEach(x => (x.w || []).forEach((w, j) => { if (x.wr && x.wr[j] && !rom[w]) rom[w] = x.wr[j]; }));
+      const extra = [...new Set(lgShuffle(others.flatMap(lgW)).filter(w => !words.map(lgNorm).includes(lgNorm(w))))].slice(0, 2); return {ty, it, tiles:lgShuffle([...words, ...extra]), rom, got:[]}; }
     if (ty === 'type') return {ty, it};
     return {ty, it, choices, ans:choices.indexOf(it)};
   });
@@ -302,18 +306,18 @@ function lgQuizBox(d, m, kind, scope, next){
   const q = T.qs[T.i], done = T.ans != null;
   let ask = '', body = '';
   if (q.ty === 'mt') ask = LGI === 'es' ? `¿Cómo se dice <b>${esc(lgM(q.it.m))}</b>?` : `How do you say <b>${esc(lgM(q.it.m))}</b>?`;
-  else if (q.ty === 'tm') ask = `${lt('What does this mean?', '¿Qué significa?')} <span class="lg-big sm" lang="${id}">${esc(q.it.t)}</span>`;
+  else if (q.ty === 'tm') ask = `${lt('What does this mean?', '¿Qué significa?')} <span class="lg-big sm" lang="${id}">${esc(q.it.t)}</span>${q.it.r ? ` <span class="lg-rom">${esc(q.it.r)}</span>` : ''}`;
   else if (q.ty === 'hear') ask = `${lt('Listen. What did you hear?', 'Escucha. ¿Qué oíste?')} <button class="btn sm" data-act="lgSay" data-t="${esc(q.it.t)}">${ico('speaker')} ${lt('Play', 'Reproducir')}</button> <button class="btn sm quiet" data-act="lgSlow" data-t="${esc(q.it.t)}">${ico('slow')} ${lt('Slow', 'Despacio')}</button>`;
   else if (q.ty === 'build') ask = `${lt('Build it', 'Arma la frase')}: <b>${esc(lgM(q.it.m))}</b>`;
   else ask = `${lt('Type it', 'Escríbelo')}: <b>${esc(lgM(q.it.m))}</b>`;
-  if (q.choices) body = `<div class="opts" role="group" aria-label="${lt('Answer choices', 'Opciones de respuesta')}">${q.choices.map((ch, k) => `<button class="opt ${done ? (k === q.ans ? 'right' : k === T.ans ? 'wrong' : '') : ''}" data-act="lgPick" data-k="${k}"${done ? ' disabled' : ''}><span class="k">${'ABCD'[k]}</span><span${q.ty === 'tm' ? '' : ` lang="${id}"`}>${esc(q.ty === 'tm' ? lgM(ch.m) : ch.t)}</span></button>`).join('')}</div>`;
-  else if (q.ty === 'build') body = `<div class="lg-built" aria-live="polite" aria-label="${lt('Your sentence', 'Tu frase')}">${q.got.length ? q.got.map((w, k) => `<button class="lg-tile in" data-act="lgUntile" data-k="${k}"${done ? ' disabled' : ''} lang="${id}">${esc(w)}</button>`).join('') : `<span class="muted small">${lt('Tap the words in order.', 'Toca las palabras en orden.')}</span>`}</div>
-    <div class="lg-tiles">${q.tiles.map((w, k) => q.used && q.used.includes(k) ? `<span class="lg-tile ghost" aria-hidden="true">${esc(w)}</span>` : `<button class="lg-tile" data-act="lgTile" data-k="${k}"${done ? ' disabled' : ''} lang="${id}">${esc(w)}</button>`).join('')}</div>
+  if (q.choices) body = `<div class="opts" role="group" aria-label="${lt('Answer choices', 'Opciones de respuesta')}">${q.choices.map((ch, k) => `<button class="opt ${done ? (k === q.ans ? 'right' : k === T.ans ? 'wrong' : '') : ''}" data-act="lgPick" data-k="${k}"${done ? ' disabled' : ''}><span class="k">${'ABCD'[k]}</span><span${q.ty === 'tm' ? '' : ` lang="${id}"`}>${esc(q.ty === 'tm' ? lgM(ch.m) : ch.t)}</span>${q.ty !== 'tm' && ch.r ? `<span class="lg-rom lg-orom">${esc(ch.r)}</span>` : ''}</button>`).join('')}</div>`;
+  else if (q.ty === 'build') body = `<div class="lg-built" aria-live="polite" aria-label="${lt('Your sentence', 'Tu frase')}">${q.got.length ? q.got.map((w, k) => `<button class="lg-tile in" data-act="lgUntile" data-k="${k}"${done ? ' disabled' : ''} lang="${id}">${esc(w)}${q.rom && q.rom[w] ? `<small class="lg-trom">${esc(q.rom[w])}</small>` : ''}</button>`).join('') : `<span class="muted small">${lt('Tap the words in order.', 'Toca las palabras en orden.')}</span>`}</div>
+    <div class="lg-tiles">${q.tiles.map((w, k) => q.used && q.used.includes(k) ? `<span class="lg-tile ghost" aria-hidden="true">${esc(w)}</span>` : `<button class="lg-tile" data-act="lgTile" data-k="${k}"${done ? ' disabled' : ''} lang="${id}">${esc(w)}${q.rom && q.rom[w] ? `<small class="lg-trom">${esc(q.rom[w])}</small>` : ''}</button>`).join('')}</div>
     ${done ? '' : `<div class="row"><button class="btn" data-act="lgCheck"${q.got.length ? '' : ' disabled'}>${lt('Check', 'Comprobar')}</button><button class="btn quiet" data-act="lgClear">${lt('Clear', 'Borrar')}</button></div>`}`;
-  else body = `<label class="sr" for="lgType">${lt('Your answer', 'Tu respuesta')}</label><input id="lgType" class="lg-in" lang="${id}" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(T.typed || '')}"${done ? ' disabled' : ''}>
+  else body = `<label class="sr" for="lgType">${lt('Your answer', 'Tu respuesta')}</label><input id="lgType" class="lg-in" lang="${id}" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(T.typed || '')}"${done ? ' disabled' : ''}>${q.it.r && !done ? `<p class="small muted lg-rhint">${m.romName ? lt(`Type it in ${esc(m.script[0])} or in ${esc(m.romName[0])}. Tone marks are optional.`, `Escríbelo en ${esc(m.script[1])} o en ${esc(m.romName[1])}. Las marcas de tono son opcionales.`) : ''}</p>` : ''}
     ${(m.keys || []).length && !done ? `<div class="lg-keys" aria-label="${lt('Special letters', 'Letras especiales')}">${m.keys.map(ch => `<button class="lg-key" data-act="lgKey" data-c="${ch}" lang="${id}">${ch}</button>`).join('')}</div>` : ''}
     ${done ? '' : `<div class="row"><button class="btn" data-act="lgCheck">${lt('Check', 'Comprobar')}</button></div>`}`;
-  const fb = done ? `<div class="fb ${T.ok ? 'good' : 'bad'}" role="status"><b>${T.ok ? lt('Right.', 'Correcto.') : lt('Not quite.', 'Casi.')}</b> ${T.ok && T.accent ? lt('Watch the accents', 'Cuidado con los acentos') + ': ' : T.ok ? '' : lt('Answer', 'Respuesta') + ': '}${lgT(id, q.it.t)} = ${esc(lgM(q.it.m))} ${lgSoundBtns(id, q.it.t, 'lgfb', false)}<div class="lg-out" id="lgfb" aria-live="polite"></div>
+  const fb = done ? `<div class="fb ${T.ok ? 'good' : 'bad'}" role="status"><b>${T.ok ? lt('Right.', 'Correcto.') : lt('Not quite.', 'Casi.')}</b> ${T.ok && T.accent ? lt('Watch the accents', 'Cuidado con los acentos') + ': ' : T.ok ? '' : lt('Answer', 'Respuesta') + ': '}${lgT(id, q.it.t, q.it.r)} = ${esc(lgM(q.it.m))} ${lgSoundBtns(id, q.it.t, 'lgfb', false)}<div class="lg-out" id="lgfb" aria-live="polite"></div>
     <div class="row" style="margin-top:10px"><button class="btn" data-act="lgNextQ" id="lgNextQ">${T.i + 1 < T.qs.length ? lt('Next question', 'Siguiente pregunta') : lt('See my score', 'Ver mi resultado')}</button></div></div>` : '';
   return `<section class="band qbox rr-check lg-q" aria-labelledby="lgqh"><p class="small muted">${title} · ${lt(`Question ${T.i + 1} of ${T.qs.length}`, `Pregunta ${T.i + 1} de ${T.qs.length}`)}</p>${meter(Math.round(100 * T.i / T.qs.length))}
     <h2 class="lg-ask" id="lgqh" tabindex="-1">${ask}</h2>${body}${fb}</section>`;
@@ -342,8 +346,8 @@ A.lgUntile = b => { const T = LS.test, q = T && T.qs[T.i]; if (!q || T.ans != nu
 A.lgClear = () => { const T = LS.test, q = T && T.qs[T.i]; if (!q) return; q.got = []; q.used = []; redraw(); };
 A.lgKey = b => { const t = $('#lgType'); if (!t) return; const s = t.selectionStart ?? t.value.length; t.value = t.value.slice(0, s) + b.dataset.c + t.value.slice(t.selectionEnd ?? s); t.focus(); t.selectionStart = t.selectionEnd = s + 1; LS.test.typed = t.value; };
 A.lgCheck = () => { const T = LS.test, q = T && T.qs[T.i]; if (!q || T.ans != null) return;
-  if (q.ty === 'build') { const said = q.got.join(' '); T.ans = said; lgMark(lgAlts(q.it.t).some(a => lgNorm(a) === lgNorm(said))); }
-  else { const t = $('#lgType'), v = t ? t.value : ''; T.typed = v; T.ans = v; const exact = lgAlts(q.it.t).some(a => a.toLowerCase().replace(/[¿¡?!.,]/g, '').trim() === v.toLowerCase().replace(/[¿¡?!.,]/g, '').trim()), ok = lgAlts(q.it.t).some(a => lgNorm(a) === lgNorm(v)); lgMark(ok, ok && !exact); }
+  if (q.ty === 'build') { const said = q.got.join(lgJ(q.it)); T.ans = said; lgMark(lgAlts(q.it.t).some(a => lgNorm(a) === lgNorm(said))); }
+  else { const t = $('#lgType'), v = t ? t.value : ''; T.typed = v; T.ans = v; const exact = lgAlts(q.it.t).some(a => a.toLowerCase().replace(/[¿¡?!.,]/g, '').trim() === v.toLowerCase().replace(/[¿¡?!.,]/g, '').trim()), ok = lgAlts(q.it.t).some(a => lgNorm(a) === lgNorm(v)) || lgRomOK(q.it, v); lgMark(ok, ok && !exact && !lgRomOK(q.it, v)); }
   redraw(); setTimeout(() => { const n = $('#lgNextQ'); if (n) n.focus(); }, 30); };
 A.lgNextQ = () => { const T = LS.test; if (!T) return; T.i++; T.ans = null; T.typed = ''; T.ok = false;
   if (T.i >= T.qs.length) { const {id, d} = lgCur(), c = lgC(id), pct = Math.round(100 * T.right / T.qs.length), nm = lgM(d.title);

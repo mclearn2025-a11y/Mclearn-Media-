@@ -1693,6 +1693,13 @@ details.ch-fold>section{margin:0;border:0;box-shadow:none;background:transparent
 @media (max-width:600px){.lg-steps{top:56px}.lg-step span:last-child{font-size:.75rem}.lg-big{font-size:1.25rem}}
 @media (prefers-reduced-motion:reduce){.lg-line.now{outline-offset:0}}
 .lg-rom{color:var(--brand-deep);font-size:.95rem;font-style:italic}
+/* Script languages: romanization under choices and tiles, right-to-left text */
+.lg-orom{display:block;font-size:.85rem;margin-top:2px}
+.opt .lg-orom{display:inline;margin-left:.5em;color:var(--muted, #555)}
+.lg-trom{display:block;font-size:.72rem;font-weight:500;opacity:.85;line-height:1.1}
+.lg-tile{display:inline-flex;flex-direction:column;align-items:center}
+:is(.lg-big,.lg-t,.lg-tile,.lg-in,.opt span,.lg-key)[lang=ar]{direction:rtl;unicode-bidi:isolate}
+.lg-big[lang=zh],.lg-big[lang=ja],.lg-big[lang=ko]{letter-spacing:.02em}
 
 /* ===================== Plans and the free trial (plans.js) ===================== */
 .pl-status{display:flex;gap:22px;align-items:center;padding:20px 22px;margin:0 0 16px;border-radius:var(--r-xl,24px);background:var(--glass-strong,var(--paper));border:1px solid var(--hair,var(--line));box-shadow:var(--elev1,var(--shadow))}
@@ -2052,6 +2059,6 @@ label.chk{display:flex;gap:10px;align-items:flex-start;font-weight:normal}label.
 </div>
 </div>
 <nav class="tabs" id="tabs" aria-label="Quick navigation"></nav>
-<script src="app-bb0caacba2b8.js"></script>
+<script src="app-281c3e0b408e.js"></script>
 </body>
 </html>

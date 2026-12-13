@@ -25,7 +25,7 @@ A course is built for every target in COURSES; it is taught in every OTHER langu
 Learner records are keyed by lesson id and item position: never reorder or delete published items or lessons; add new
 items at the END of a lesson and new lessons at the end of a unit.
 """
-import importlib.util, json, os, glob, sys
+import re, importlib.util, json, os, glob, sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, 'languages')
 OUT = os.path.join(HERE, '..', '..', '..', 'learn', 'languages')
@@ -33,6 +33,25 @@ LANGS = ['en', 'es']
 
 def load(p):
     s = importlib.util.spec_from_file_location(os.path.basename(p)[:-3], p); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); return m
+
+def cjk(t):
+    # Full-width punctuation for Chinese and Japanese text (the source may use , ! ? : ; for ease of typing).
+    return re.sub(r'(?<! )([,!?:;])', lambda m: {',': '，', '!': '！', '?': '？', ':': '：', ';': '；'}[m.group(1)], t)
+
+def squash(it, meta):
+    # Languages written without spaces (Chinese, Japanese): the source puts spaces between words so the
+    # app can build word tiles (w) with their romanization (wr); the learner sees the text without spaces.
+    if not meta.get('nospace'): return it
+    t = it['t'] = cjk(it['t'])
+    if ' / ' in t:
+        it['t'] = ' / '.join(''.join(x.split()) for x in t.split(' / ')); return it
+    words = t.split()
+    it['t'] = ''.join(words)
+    if len(words) > 1:
+        it['w'] = words
+        rw = it.get('r', '').split()
+        if len(rw) == len(words): it['wr'] = rw
+    return it
 
 def main():
     course = load(os.path.join(SRC, 'course.py'))
@@ -76,12 +95,12 @@ def main():
                         t, r = v['t'].strip(), v.get('r', '')
                         m = {L: v.get(L, ex.get(L + '_m', row[L])).strip() for L in insts}
                     if not t or not all(m.values()): errs.append(f"{tgt} {l['id']}: empty item {it}")
-                    items.append({'t': t, 'm': m, **({'r': r} if r else {})})
+                    items.append(squash({'t': t, 'm': m, **({'r': r} if r else {})}, meta))
                 if T is not None:
                     for k in T['items']:
                         if k not in used: errs.append(f"{tgt} {l['id']}: translation key matches no item: {k!r}")
                     for x in T.get('extra', []):
-                        items.append({'t': x[0], 'm': {'en': x[1], 'es': x[2]}})
+                        items.append(squash({'t': x[0], 'm': {'en': x[1], 'es': x[2]}, **({'r': x[3]} if len(x) > 3 else {})}, meta))
                 dialog = []
                 if T is not None and len(T['dialog']) != len(l['dialog']): errs.append(f"{tgt} {l['id']}: dialog has {len(T['dialog'])} lines, needs {len(l['dialog'])}")
                 for k, (w, en, es) in enumerate(l['dialog']):
@@ -92,6 +111,7 @@ def main():
                         if isinstance(v, str): v = {'t': v}
                         line, r = v['t'], v.get('r', '')
                     mm = {L: (v.get(L) if T is not None and v.get(L) else row[L]) for L in insts}
+                    if meta.get('nospace'): line = ' / '.join(''.join(x.split()) for x in cjk(line).split(' / '))
                     dialog.append([w, line, mm] + ([r] if r else []))
                 note = (T or {}).get('notes') if T is not None else l['notes'].get(tgt, {})
                 note = note or {}

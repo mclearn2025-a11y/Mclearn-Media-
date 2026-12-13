@@ -81,3 +81,10 @@
 @media (max-width:600px){.lg-steps{top:56px}.lg-step span:last-child{font-size:.75rem}.lg-big{font-size:1.25rem}}
 @media (prefers-reduced-motion:reduce){.lg-line.now{outline-offset:0}}
 .lg-rom{color:var(--brand-deep);font-size:.95rem;font-style:italic}
+/* Script languages: romanization under choices and tiles, right-to-left text */
+.lg-orom{display:block;font-size:.85rem;margin-top:2px}
+.opt .lg-orom{display:inline;margin-left:.5em;color:var(--muted, #555)}
+.lg-trom{display:block;font-size:.72rem;font-weight:500;opacity:.85;line-height:1.1}
+.lg-tile{display:inline-flex;flex-direction:column;align-items:center}
+:is(.lg-big,.lg-t,.lg-tile,.lg-in,.opt span,.lg-key)[lang=ar]{direction:rtl;unicode-bidi:isolate}
+.lg-big[lang=zh],.lg-big[lang=ja],.lg-big[lang=ko]{letter-spacing:.02em}

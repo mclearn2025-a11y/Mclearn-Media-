@@ -27,8 +27,8 @@ const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/pla
   ok('menu has World languages', await p.$$eval('#nav a[href="#languages"]', a => a.length >= 1));
   await go(p, '#languages');
   ok('hub opens', /World languages/.test(await p.$eval('#main h1', e => e.textContent)));
-  ok('five languages ready', await p.$$eval('.lg-lang', a => a.length === 5));
-  ok('coming next named', /Mandarin.*Arabic/.test(await p.$eval('.lg-soon', e => e.textContent)));
+  ok('six languages ready', await p.$$eval('.lg-lang', a => a.length === 6));
+  ok('coming next named', /Arabic.*Korean.*Japanese/.test(await p.$eval('.lg-soon', e => e.textContent)));
   await p.click('.lg-lang[data-id=es]'); await p.waitForTimeout(300);
   ok('Spanish chosen', await p.$eval('.lg-lang[data-id=es]', e => e.getAttribute('aria-checked')) === 'true');
   ok('cannot be taught in Spanish while learning Spanish', await p.$eval('.lg-pill[data-id=es]', e => e.disabled));
@@ -125,13 +125,35 @@ const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/pla
   ok('Portuguese lesson with English meanings', /check/i.test(await p.$eval('.lg-cards', e => e.textContent)) && await p.$$eval('.lg-card .lg-big[lang=pt]', c => c.length) >= 12);
   await p.evaluate(() => window.__said = []); await p.click('.lg-card [data-act=lgSay]'); await p.waitForTimeout(50);
   ok('Brazilian voice asked for', (await p.evaluate(() => window.__said[0].lang)) === 'pt-BR' || /^pt/.test(await p.evaluate(() => window.__said[0].lang)));
-  const badPt = await p.evaluate(async () => { let bad = []; for (const id of ['pt', 'de']) { const d = await __lg.lgLoad(id);
+  const badPt = await p.evaluate(async () => { let bad = []; for (const id of ['pt', 'de', 'zh']) { const d = await __lg.lgLoad(id);
     for (let r = 0; r < 20; r++) d.units.forEach(u => u.lessons.forEach(l => __lg.lgMake(d, {id}, 'lesson', l).forEach(q => { if (q.choices && (q.choices.length !== 4 || new Set(q.choices.map(c => c.t)).size !== 4)) bad.push(id + ' ' + l.id + ':' + q.it.t); }))); }
     return [...new Set(bad)].slice(0, 10); });
-  ok('every Portuguese and German question is answerable', badPt.length === 0, badPt);
+  ok('every Portuguese, German and Mandarin question is answerable', badPt.length === 0, badPt);
   ok('Portuguese accent keys', (await p.evaluate(() => __lg.LGD.pt ? 1 : 0)) === 1);
   await go(p, '#lang/de/u2l3');
   ok('German lesson teaches halb', /halb vier/.test(await p.$eval('.lg-cards', e => e.textContent)) && await p.$$eval('.lg-card .lg-big[lang=de]', c => c.length) >= 12);
+  // Mandarin: pinyin on every word, word tiles, answers typed in pinyin
+  await go(p, '#lang/zh/u1l2');
+  ok('Mandarin words show characters and pinyin', await p.$$eval('.lg-card .lg-big[lang=zh]', c => c.length) >= 10 && await p.$$eval('.lg-card .lg-rom', c => c.length) >= 10);
+  ok('no spaces inside Chinese text', await p.$$eval('.lg-card .lg-big[lang=zh]', c => c.every(x => !/ (?!\/)/.test(x.textContent.replace(/ \/ /g, '')))));
+  await p.click('[data-act=lgStep][data-s=talk]'); await p.waitForTimeout(150);
+  ok('Mandarin dialog has pinyin', await p.$$eval('.lg-dlg .lg-rom', c => c.length) === 6);
+  await p.click('[data-act=lgStep][data-s=practice]'); await p.waitForTimeout(150);
+  let zhScore = null, sawTiles = false, sawType = false;
+  for (let attempt = 0; attempt < 6 && !(sawTiles && sawType); attempt++) {
+    await p.click('[data-act=lgStart]'); await p.waitForTimeout(150);
+    for (let k = 0; k < 10; k++) {
+      const q = await p.evaluate(() => { const T = __lg.LS.test, q = T.qs[T.i]; return {ty:q.ty, ans:q.ans, w:q.it.w || null, t:q.it.t, r:q.it.r || '', tiles:q.tiles || null}; });
+      if (q.ty === 'build') { sawTiles = true; const used = []; for (const w of (q.w || q.t.split(' '))) { const j = q.tiles.findIndex((x, i) => x === w && !used.includes(i)); used.push(j); await p.click(`.lg-tiles [data-act=lgTile][data-k="${j}"]`); await p.waitForTimeout(20); }
+        if (k === 0 || !sawTiles) {} await p.click('[data-act=lgCheck]'); }
+      else if (q.ty === 'type') { sawType = true; await p.fill('#lgType', q.r.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase()); await p.click('[data-act=lgCheck]'); }
+      else await p.click(`[data-act=lgPick][data-k="${q.ans}"]`);
+      await p.waitForTimeout(30); await p.click('#lgNextQ'); await p.waitForTimeout(30);
+    }
+    zhScore = await p.$eval('.lg-q .score', e => e.textContent);
+  }
+  ok('Mandarin practice: tiles and pinyin typing all accepted', /10\/10/.test(zhScore) && sawTiles && sawType, zhScore + ' tiles:' + sawTiles + ' type:' + sawType);
+  ok('word tiles show pinyin', await p.evaluate(() => (__lg.LGD.zh.units[0].lessons[1].items[0].wr || []).length === 4));
   // Humanities school lists it
   await go(p, '#schools/humanities');
   ok('Humanities school links World languages', await p.$$eval('#main a[href="#languages"]', a => a.length >= 1));
