@@ -168,6 +168,12 @@ const COVERS = {
     <g ${WS} stroke-width="4" opacity=".85"><circle cx="290" cy="64" r="14"/><path d="M290 78v22"/><path d="M250 132v-14h80v14"/><path d="M290 100v18"/></g>
     ${[[250,148],[290,148],[330,148]].map(([x,y]) => `<circle cx="${x}" cy="${y}" r="12" fill="${a}" opacity=".9"/>`).join('')}
     <path d="M230 180h120" ${WS} stroke-width="3" opacity=".5"/>`},
+  cna:{c:['#5a1426','#c2456a'], a:'#ffe1e8', code:'Nurse Aide', art:a => `
+    <path d="M200 168s-62-38-62-86a34 34 0 0 1 62-20 34 34 0 0 1 62 20c0 48-62 86-62 86z" fill="${a}" opacity=".92"/>
+    <path d="M200 86v44M178 108h44" stroke="#c2456a" stroke-width="12" stroke-linecap="round"/>
+    <path d="M40 120h50l12-26 16 52 14-34 10 8h32" ${WS} stroke-width="4" opacity=".7"/>
+    <path d="M262 120h28l10-18 14 36 10-18h36" ${WS} stroke-width="4" opacity=".7"/>
+    ${[[70,40],[330,46],[350,170],[52,172]].map(([x,y], i) => `<circle cx="${x}" cy="${y}" r="${5 + i % 2 * 4}" ${W} opacity=".55"/>`).join('')}`},
   autism:{c:['#0f2f4a','#2a7f9e'], a:'#ffd36e', code:'McLearn Original', art:a => `
     <g fill="none" stroke-width="12" stroke-linecap="round" opacity=".95">
       <path d="M200 100c-30-46-96-46-96 0s66 46 96 0 96-46 96 0-66 46-96 0" stroke="${a}"/>

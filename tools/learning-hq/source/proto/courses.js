@@ -1327,6 +1327,23 @@ People trust leaders whose actions match their stated standards.`,
   },
 
   {
+    id:"cna",
+    division:"academic",
+    category:"Health careers",
+    title:"Nurse Aide (CNA) Exam and Career Prep",
+    description:"Prepare for the state nurse aide (CNA) knowledge exam: residents' rights, communication, infection control, safety, daily care, vital signs, mobility and what the skills test asks for. Independent prep; hands-on training comes from your state-approved program.",
+    level:"Beginner",
+    duration:8,
+    lessons:[
+      {
+        title:"What a nurse aide does",
+        content:`Nurse aides give hands-on daily care under the supervision of a licensed nurse: bathing, dressing, feeding, moving clients safely, measuring vital signs and reporting changes.`,
+        objective:"Describe the nurse aide's duties and who supervises them."
+      }
+    ]
+  },
+
+  {
     id:"autism",
     division:"original",
     category:"Health and human development",

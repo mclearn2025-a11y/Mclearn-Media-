@@ -5,8 +5,10 @@ const APP_NAME = 'McLearn Media Learning Headquarters';
 const LESSON_MIN = 5;           // fallback minutes for a lesson with no text
 const Q_MIN = 1.5;              // estimated minutes credited per practice question
 const ID_MAP = {'praxis-5358':'praxis5358','praxis-5412':'praxis5412','praxis-5362':'praxis5362','praxis-5355':'praxis5355','act-prep':'act','sat-prep':'sat','entrepreneurship':'entrepreneurship','filmmaking':'filmmaking','music':'music','writing':'publishing','ai-productivity':'ai','leadership':'leadership'};
-const PUBLISHER = {praxis5358:'ETS',praxis5412:'ETS',praxis5362:'ETS',praxis5355:'ETS',praxis_plt:'ETS',praxis5752:'ETS',praxis5205:'ETS',praxis5001:'ETS',nbpts_ens:'NBPTS',nbpts_ens_portfolio:'NBPTS',nbpts_gifted:'NBPTS',for890:'Pearson',act:'ACT, Inc.',sat:'College Board',workkeys:'ACT, Inc.'};
+const PUBLISHER = {praxis5358:'ETS',praxis5412:'ETS',praxis5362:'ETS',praxis5355:'ETS',praxis_plt:'ETS',praxis5752:'ETS',praxis5205:'ETS',praxis5001:'ETS',nbpts_ens:'NBPTS',nbpts_ens_portfolio:'NBPTS',nbpts_gifted:'NBPTS',for890:'Pearson',act:'ACT, Inc.',sat:'College Board',workkeys:'ACT, Inc.',cna:'State nurse aide exam (NNAAP and others)'};
 const EXTRA_DEFAULTS = {
+  cna:{tags:['healthcare','nursing','CNA','nurse aide','career','certification prep'],refs:[['Credentia: NNAAP Nurse Aide Candidate Handbooks and Written Exam Content Outline','https://credentia.com/test-takers/nnaap'],['42 CFR 483.152: Nurse aide training program requirements','https://www.law.cornell.edu/cfr/text/42/483.152'],['CDC: Hand hygiene in healthcare settings','https://www.cdc.gov/clean-hands/hcp/index.html'],['CareerOneStop: Nursing assistants','https://www.careeronestop.org/']],
+    projects:[{title:'My state checklist',prompt:'Find your state\'s nurse aide registry and testing page. Write down the approved training programs near you, the exam company, the fees, what to bring on test day, and how long you have to test after training.'},{title:'Skills practice log',prompt:'Pick five skills from the skills-test lesson. For each, write the steps from memory, practice them with a partner or instructor watching, and log what you missed until you can do each one without the list.'},{title:'Report like a pro',prompt:'Write three short reports to a nurse using what you observed in a practice scenario: one routine, one about a change in condition, and one about a possible abuse concern. Keep each to facts you saw or heard.'}]},
   small_biz_money:{tags:['finance', 'small business', 'entrepreneurship', 'pricing', 'cash flow', 'business taxes', 'Mississippi', 'high school', 'homeschool']},
   taxes101:{tags:['finance', 'personal finance', 'taxes', 'income tax', 'W-4', 'EITC', 'Mississippi', 'high school', 'homeschool']},
   investing_basics:{tags:['finance', 'personal finance', 'investing', 'retirement', '401k', 'IRA', 'index funds', 'high school', 'homeschool']},
@@ -98,7 +100,8 @@ const COURSE_VERSIONS = {
   investing_basics:2,
   taxes101:2,
   small_biz_money:2,
-  electrician:1
+  electrician:1,
+  cna:1
 };
 const FULL = Object.fromEntries(Object.keys(COURSE_VERSIONS).filter(id => CATALOG[id]).map(id => [id, {file:CATALOG[id].file, version:COURSE_VERSIONS[id], lessons:CATALOG[id].lessons, questions:CATALOG[id].questions}]));
 const loading = {};

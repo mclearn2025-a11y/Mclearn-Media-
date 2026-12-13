@@ -245,6 +245,13 @@ Así te ayuda: cada vez más empleadores esperan que la gente use bien estas her
 Cómo usarlo: avanza en orden, más o menos una unidad por semana. Cada lección tiene un ejemplo resuelto, una comprobación rápida y una tarea que aplicas a tu propio trabajo o estudios. Guarda tu trabajo en tu portafolio, usa las preguntas de práctica para fijar las ideas clave, termina el proyecto final con su rúbrica y haz el repaso final de 30 preguntas.
 Las herramientas cambian rápido, así que revisa siempre los términos y funciones actuales de una herramienta antes de depender de ella. Terminar este curso es un registro de aprendizaje de McLearn, no una licencia ni crédito académico. ¡Empecemos!`},
 
+  cna:{en:`Welcome to Nurse Aide Exam and Career Prep from McLearn Media.
+This course is for anyone training to become a certified nurse aide, sometimes called a CNA or state-tested nursing assistant, and for anyone thinking about a first job in healthcare.
+Seven units follow the official nurse aide exam: your role and how certification works, residents' rights and the law, communication and psychosocial care, infection control and safety, daily living care, vital signs and common conditions, and moving clients safely, plus a step-by-step look at the skills test.
+Here is how it helps. Every practice question is sorted into the eight categories of the national nurse aide exam outline, and the 70-question practice exam follows its shares, so you know what to expect on test day.
+How to use it: study alongside your state-approved training program. Read a lesson, try the quick check, then practice by category, and take the timed practice exam near the end.
+McLearn can't certify you. You need a state-approved training program with supervised hands-on practice, and you must pass your state's knowledge exam and skills test to be listed on the nurse aide registry. This course is education, not medical advice, and finishing it is a McLearn learning record, not a license. Let's begin.`},
+
   autism:{en:`Welcome to Understanding and Living with Autism, a McLearn Media original.
 This course is for parents and families, teachers and caregivers, autistic teens and adults, and anyone who wants to understand autism accurately and support autistic people well.
 Six units cover what autism is and how it is diagnosed, its history and the myths that still spread, sensory needs, meltdowns and health, girls, women and masking, communication and AAC, friendship and bullying, supports and treatments, school rights under IDEA and Section 504, and adult life: work, benefits, independent living and family support.

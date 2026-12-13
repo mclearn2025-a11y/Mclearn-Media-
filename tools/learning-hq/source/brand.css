@@ -19,7 +19,7 @@
   --shadow:var(--elev1);--shadow-lift:var(--elev2);
   --ink-hero:#1d1a17;--ink-hero2:#5c2814;
   /* school colors, one family: terracotta, slate, deep teal, wine, sage, ochre */
-  --s-edu:#a4471f;--s-prep:#3d5f8a;--s-biz:#1f6a6a;--s-arts:#8a3e66;--s-hum:#3f6b4f;--s-fam:#8a6110;
+  --s-edu:#a4471f;--s-prep:#3d5f8a;--s-biz:#1f6a6a;--s-arts:#8a3e66;--s-hum:#3f6b4f;--s-fam:#8a6110;--s-health:#9b2f45;
   --r-xl:26px;--r-lg:20px;--r-md:16px;--r-sm:12px;--r:20px;
 }
 :root[data-theme=dark]{
@@ -31,7 +31,7 @@
   --elev1:0 1px 2px rgba(0,0,0,.35),0 10px 28px -14px rgba(0,0,0,.7);
   --elev2:0 2px 6px rgba(0,0,0,.4),0 26px 52px -22px rgba(0,0,0,.8);
   --ink-hero:#0f0d0b;--ink-hero2:#4a1f10;
-  --s-edu:#e38b62;--s-prep:#8fb0d8;--s-biz:#6cc2b8;--s-arts:#d89ab8;--s-hum:#8cc49e;--s-fam:#e3b45c;
+  --s-edu:#e38b62;--s-prep:#8fb0d8;--s-biz:#6cc2b8;--s-arts:#d89ab8;--s-hum:#8cc49e;--s-fam:#e3b45c;--s-health:#ec97a8;
 }
 /* The reward accents (ocean, forest, plum) still override the brand color when a learner picks one */
 :root[data-accent=ocean]{--brand:#1f5f8b;--brand-soft:#e0edf6}:root[data-accent=forest]{--brand:#2e6b3f;--brand-soft:#e2efe5}:root[data-accent=plum]{--brand:#7a2f6e;--brand-soft:#f3e3ef}
@@ -157,7 +157,7 @@ article.reading>h1{font-size:clamp(2rem,3.6vw,2.75rem);line-height:1.1;letter-sp
 }
 
 /* ---------- Charcoal sidebar (both themes): the brand's anchor color ---------- */
-.side{background:#1d1a17;color:#f4ede4;border-right-color:#1d1a17;--s-edu:#e38b62;--s-prep:#8fb0d8;--s-biz:#6cc2b8;--s-arts:#d89ab8;--s-hum:#8cc49e;--s-fam:#e3b45c}
+.side{background:#1d1a17;color:#f4ede4;border-right-color:#1d1a17;--s-edu:#e38b62;--s-prep:#8fb0d8;--s-biz:#6cc2b8;--s-arts:#d89ab8;--s-hum:#8cc49e;--s-fam:#e3b45c;--s-health:#ec97a8}
 :root[data-theme=dark] .side{background:#100e0c;border-right-color:#2a2420}
 .side .brand{border-bottom-color:rgba(255,240,225,.10);color:#f8f1e8}
 .side .brand b{color:#fbf5ec}.side .brand small{color:#c9bcae}

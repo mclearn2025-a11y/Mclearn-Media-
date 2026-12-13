@@ -160,6 +160,11 @@
    "aligned": "2026-12-12",
    "checked": "Built from a McLearn gifted education outline. Every fact was checked against the sources cited in each lesson; the Component 1 format used in Unit 6 matches McLearn's comparisons of the official National Board documents (2026-12-10 and 2026-12-12). Practice prompts, examples and questions are McLearn originals.",
    "reviews": []
+  },
+  "cna": {
+   "aligned": "2026-12-13",
+   "checked": "Question count (70, of which 60 scored and 10 pretest), the 2-hour time and the category shares (Physical Care 64%, Psychosocial 10%, Role of the Nurse Aide 26%, with their subcategories) were taken from Credentia's 2024 NNAAP written exam content outline as quoted in search results on 2026-12-13; the outline PDF could not be opened from McLearn's build environment. Federal training and testing rules were checked against 42 CFR 483.152, 483.154, 483.35 and 483.95. State exams other than NNAAP differ.",
+   "reviews": []
   }
  }
 }

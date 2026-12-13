@@ -266,6 +266,7 @@ const ES_COURSES = {
   leadership:{title:'Liderazgo y comunicación', tagline:'Lidérate a ti mismo, comunícate con claridad y forma equipos sólidos.'},
   electrician:{title:'Formación de electricista: seguridad, teoría, código y preparación para la licencia', tagline:'Aprende el oficio eléctrico correctamente: seguridad, teoría, el NEC, práctica real y preparación para la licencia de tu estado.'},
   management:{title:'Acelerador de gestión avanzada', tagline:'Dirige todo el negocio: finanzas, operaciones, personas, cambio y coaching para gerentes con experiencia.'},
+  cna:{title:'Asistente de enfermería (CNA): examen y carrera', tagline:'Prepárate para el examen estatal de asistente de enfermería y para tu primer trabajo en salud.'},
   autism:{title:'Comprender y vivir con autismo', tagline:'Qué es el autismo, lo que la mayoría no sabe y cómo apoyar a las personas autistas en cada etapa.'},
   black_history:{title:'Historia negra: Antes de Adán, más allá de las cadenas', tagline:'La historia de los pueblos africanos y de la diáspora, desde los orígenes humanos hasta hoy.'},
 };
