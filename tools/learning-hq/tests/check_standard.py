@@ -41,7 +41,7 @@ LABELS = {'units': 'units short of 6', 'lessons': 'lessons short of 30', 'short'
 
 
 def words(s):
-    return len(re.sub(r'<[^>]+>', ' ', s if isinstance(s, str) else json.dumps(s)).split())
+    return len(re.sub(r'</?[a-zA-Z][^>]*>', ' ', s if isinstance(s, str) else json.dumps(s)).split())
 
 
 def measure(path, exam_ids):
