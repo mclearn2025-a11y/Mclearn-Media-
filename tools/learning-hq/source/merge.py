@@ -36,6 +36,17 @@ def build(tag):
                 assert len(s) == 2 and s[1].startswith('https://'), title
             by_title[title].update(extra)
 
+    # Optional more*.py files hold MORE = {lesson title: text}: extra teaching added to the end of the lesson's
+    # Go deeper section (added 2026-12-13 to bring short lessons up to the 600-word Teach me standard).
+    # Same text rules as lessons: blank-line paragraphs, "- " list lines. Never invent figures or sources.
+    for path in sorted(glob.glob(os.path.join(folder, 'more*.py'))):
+        more = load(folder, os.path.basename(path)[:-3]).MORE
+        for title, text in more.items():
+            assert title in by_title, os.path.basename(path) + ' names an unknown lesson: ' + title
+            assert len(text.split()) >= 25, os.path.basename(path) + ': too little text for ' + title
+            l = by_title[title]
+            l['deeper'] = (l.get('deeper', '').rstrip() + '\n\n' + text.strip()).strip()
+
     # Optional aids.py: AIDS = [{unit: 1-based unit number, table: {title, head: [..], rows: [[..]]},
     # anchors: [[memory cue, what it stands for]], videos: [search topic, ...]}, ...]: per-unit study aids
     # (a quick-reference table, memory anchors and video search ideas). Video entries are search topics, never

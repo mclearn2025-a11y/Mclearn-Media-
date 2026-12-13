@@ -1,0 +1,3 @@
+MORE = {
+"Writing to support reading comprehension": """Putting it together in one lesson. A teacher reads aloud an informational article about how bees pollinate flowers. Before reading, students do a two-minute quick write on what they already know. During reading, they jot one question on a sticky note. After reading, partners talk through the steps of pollination, then each student writes a short summary using the frame "First... Next... Finally... This matters because..." The teacher checks the summaries for the main idea and the sequence first, and for spelling and punctuation second. Over the next weeks the frame is shortened, then removed, so students organize the summary on their own.""",
+}

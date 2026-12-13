@@ -5,9 +5,7 @@
  "autism": {
   "lessons": 6
  },
- "black_history": {
-  "short": 4
- },
+ "black_history": {},
  "college_pay": {
   "lessons": 6
  },
@@ -23,9 +21,7 @@
  "financial_literacy": {
   "lessons": 6
  },
- "for890": {
-  "short": 1
- },
+ "for890": {},
  "investing_basics": {
   "lessons": 6
  },
@@ -41,9 +37,7 @@
  "music": {
   "lessons": 6
  },
- "nbpts_ens": {
-  "short": 10
- },
+ "nbpts_ens": {},
  "nbpts_ens_portfolio": {
   "bank": 30,
   "short": 31
@@ -52,18 +46,14 @@
   "lessons": 3,
   "short": 27
  },
- "praxis5001": {
-  "short": 17
- },
+ "praxis5001": {},
  "praxis5205": {
   "short": 34
  },
  "praxis5752": {
   "short": 29
  },
- "praxis_plt": {
-  "short": 15
- },
+ "praxis_plt": {},
  "publishing": {
   "lessons": 6
  },
