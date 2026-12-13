@@ -156,6 +156,10 @@ const COVERS = {
     <path d="M250 196c10-30 40-40 30-70s20-44 40-58" ${WS} stroke-width="5" opacity=".5"/>
     <g ${WS} stroke-width="5"><rect x="268" y="138" width="34" height="20" rx="10"/><rect x="318" y="150" width="34" height="20" rx="10" transform="rotate(-24 335 160)" opacity=".8"/></g>
     <path d="M306 146l10 6" stroke="${a}" stroke-width="3"/>`},
+  hvac:{c:['#101c2a','#2c4f73'], a:'#ff9a4d', code:'Skilled Trades', art:a => `
+    <g ${WS} stroke-width="6" opacity=".85"><path d="M120 40v100M77 65l86 50M77 115l86-50"/><path d="M108 46l12 12 12-12M108 134l12-12 12 12"/></g>
+    <path d="M280 34c-24 34-40 54-40 78a40 40 0 0 0 80 0c0-14-6-26-14-36-2 14-10 22-18 22 6-20 0-44-8-64z" fill="${a}" opacity=".92"/>
+    <g ${WS} stroke-width="4" opacity=".5"><path d="M40 166h320"/><path d="M60 180c20-10 40 10 60 0s40 10 60 0 40 10 60 0 40 10 60 0"/></g>`},
   plumbing:{c:['#0e1f24','#1f5a6a'], a:'#6fd3e6', code:'Skilled Trades', art:a => `
     <path d="M200 30c-26 40-44 64-44 90a44 44 0 0 0 88 0c0-26-18-50-44-90z" fill="${a}" opacity=".92"/>
     <g ${WS} stroke-width="10" opacity=".55"><path d="M40 160h70v-40h40"/><path d="M250 120h40v40h70"/></g>

@@ -1546,4 +1546,21 @@ People trust leaders whose actions match their stated standards.`,
       }
     ]
   }
+  ,
+  {
+    id:"hvac",
+    division:"original",
+    category:"Skilled trades",
+    title:"HVAC Training: Heating, Air Conditioning, Refrigeration and EPA 608 Prep",
+    description:"A complete McLearn Media course for future and early-career HVACR technicians, helpers, career changers and anyone preparing for the EPA Section 608 exam or a state or local mechanical license. Six units cover the trade, safety, heat, pressure, humidity and HVAC math; the refrigeration cycle, superheat and subcooling, EPA 608 Core and Types I, II and III, recovery, evacuation and the A2L refrigerant transition; electrical basics, motors, capacitors, thermostats, wiring diagrams and safety controls; gas furnaces, combustion and carbon monoxide safety, heat pumps, boilers and no-heat troubleshooting; load calculations, ducts and static pressure, indoor air quality, efficiency ratings and installing and commissioning a split system; and no-cool service, commercial HVAC and refrigeration, exam preparation, running an honest business and a heat pump replacement capstone. Preparation only: McLearn does not grant EPA 608 certification, NATE certification or any license.",
+    level:"Beginner to Intermediate",
+    duration:18,
+    lessons:[
+      {
+        title:"The HVAC trade and the path to a career",
+        content:"Heating, ventilation, air conditioning and refrigeration (HVACR) technicians keep people comfortable, keep food cold and medicine safe, and keep buildings healthy. In heat waves and cold snaps, their work protects lives. The trade combines mechanical skill, electrical troubleshooting, refrigeration science and customer service.",
+        objective:"Describe the kinds of HVACR work, the usual paths into the trade, and the difference between federal EPA Section 608 certification, voluntary industry certifications and the state or local licenses that apply where you live."
+      }
+    ]
+  }
 ];

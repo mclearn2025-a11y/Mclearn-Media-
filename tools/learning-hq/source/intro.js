@@ -17,6 +17,12 @@
       learn/media.json on GitHub. Learners then hear your recording, with the device voice still offered as a backup.
       For a Spanish recording use the "Spanish intro recording" box. */
 const INTROS = {
+  hvac:{en:`Welcome to HVAC Training, a McLearn Media course in the School of Skilled Trades.
+It is for future heating and air technicians, helpers, career changers and anyone getting ready for the EPA Section 608 exam or a state HVAC license.
+Six units take you from safety and the science of comfort, through the refrigeration cycle and the EPA 608 rules, electrical controls, furnaces and heat pumps, airflow, indoor air quality and installation, to service calls, commercial systems and the business side of the trade.
+Every lesson has a worked example, practice problems with answers, a quick check and a task for your portfolio. The capstone asks you to plan a complete heat pump replacement the way a working technician would.
+One honest note: this course prepares you, but it cannot certify or license you. EPA 608 certification comes from an EPA-approved testing organization, licenses come from your state or city, and hands-on skills must be learned under supervision. Finishing the course earns a McLearn Course Completion Record.`},
+
   plumbing:{en:`Welcome to Plumbing Training, a McLearn Media course in the School of Skilled Trades.
 It is for future plumbers, apprentices, career changers and anyone getting ready for a journeyman plumbing exam.
 Six units take you from safety, codes, materials and plumbing math, through water supply, water heaters, backflow and water quality, to drainage and venting, fixtures and fuel gas, service and troubleshooting, and finally licensing exams, specialty credentials and the business side of the trade.
