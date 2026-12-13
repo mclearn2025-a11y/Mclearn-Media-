@@ -27,7 +27,9 @@ const LG_LIST = [
     blurb:['The most widely spoken first language in the European Union: Germany, Austria, Switzerland and more.', 'La lengua materna más hablada de la Unión Europea: Alemania, Austria, Suiza y más.']},
   {id:'zh', name:['Mandarin Chinese', 'Chino mandarín'], native:'中文', abbr:'中', voice:['zh-CN', 'zh-TW', 'zh'], ready:true, romName:['pinyin', 'pinyin'], script:['Chinese characters', 'caracteres chinos'],
     blurb:['The most spoken first language in the world, with pinyin on every word to help you read and say it.', 'La lengua materna más hablada del mundo, con pinyin en cada palabra para leerla y decirla.']},
-  {id:'ar', name:['Arabic', 'Árabe'], native:'العربية', abbr:'ع', voice:['ar-SA', 'ar-EG', 'ar'], ready:false},
+  {id:'ar', name:['Arabic', 'Árabe'], native:'العربية', abbr:'ع', voice:['ar-SA', 'ar-EG', 'ar'], ready:true, rtl:true,
+    romName:['transliteration', 'transliteración'], script:['Arabic script', 'escritura árabe'],
+    blurb:['Modern Standard Arabic, the shared formal language across the Arab world, with transliteration on every word.', 'El árabe estándar moderno, la lengua formal compartida en el mundo árabe, con transliteración en cada palabra.']},
   {id:'ko', name:['Korean', 'Coreano'], native:'한국어', abbr:'한', voice:['ko-KR', 'ko'], ready:false},
   {id:'ja', name:['Japanese', 'Japonés'], native:'日本語', abbr:'日', voice:['ja-JP', 'ja'], ready:false},
   {id:'vi', name:['Vietnamese', 'Vietnamita'], native:'Tiếng Việt', abbr:'Vi', voice:['vi-VN', 'vi'], ready:false},
@@ -60,9 +62,9 @@ const lt = (en, es) => LGI === 'es' ? es : en;
 const lgN = l => l.name[LGI === 'es' ? 1 : 0];
 const lgM = (o) => o ? (o[LGI] != null ? o[LGI] : o.en != null ? o.en : '') : '';   // meaning in the teaching language
 const lgT = (id, s, r) => `<span lang="${id}" class="lg-t">${esc(s)}</span>${r ? ` <span class="lg-rom">(${esc(r)})</span>` : ''}`;
-const lgNorm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[¿¡?!.,;:"“”«»()…，。？！、；：「」『』؟،]/g, '').replace(/[’`]/g, "'").replace(/\s+/g, ' ').trim();
+const lgNorm = s => String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ\u064B-\u065F\u0670\u0640]/g, '').replace(/[أإآٱ]/g, 'ا').replace(/ى/g, 'ي').replace(/ة/g, 'ه').replace(/[¿¡?!.,;:"“”«»()…，。？！、；：「」『』؟،]/g, '').replace(/[’`]/g, "'").replace(/\s+/g, ' ').trim();
 const lgW = it => it.w || it.t.split(/\s+/), lgJ = it => it.w ? '' : ' ';
-const lgRomOK = (it, v) => !!it.r && lgAlts(it.r).some(a => lgNorm(a).replace(/[\s'-]/g, '') === lgNorm(v).replace(/[\s'-]/g, ''));
+const lgRomOK = (it, v) => !!it.r && lgAlts(it.r).some(a => lgNorm(a).replace(/[\s'ʿʾ‘’-]/g, '') === lgNorm(v).replace(/[\s'ʿʾ‘’-]/g, ''));
 const lgAlts = s => String(s).split(' / ').map(x => x.trim()).filter(Boolean);
 const lgShuffle = a => { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
 function lgDist(a, b){ const m = a.length, n = b.length; if (!m) return n; if (!n) return m; let p = Array.from({length:n + 1}, (_, j) => j);
@@ -311,8 +313,8 @@ function lgQuizBox(d, m, kind, scope, next){
   else if (q.ty === 'build') ask = `${lt('Build it', 'Arma la frase')}: <b>${esc(lgM(q.it.m))}</b>`;
   else ask = `${lt('Type it', 'Escríbelo')}: <b>${esc(lgM(q.it.m))}</b>`;
   if (q.choices) body = `<div class="opts" role="group" aria-label="${lt('Answer choices', 'Opciones de respuesta')}">${q.choices.map((ch, k) => `<button class="opt ${done ? (k === q.ans ? 'right' : k === T.ans ? 'wrong' : '') : ''}" data-act="lgPick" data-k="${k}"${done ? ' disabled' : ''}><span class="k">${'ABCD'[k]}</span><span${q.ty === 'tm' ? '' : ` lang="${id}"`}>${esc(q.ty === 'tm' ? lgM(ch.m) : ch.t)}</span>${q.ty !== 'tm' && ch.r ? `<span class="lg-rom lg-orom">${esc(ch.r)}</span>` : ''}</button>`).join('')}</div>`;
-  else if (q.ty === 'build') body = `<div class="lg-built" aria-live="polite" aria-label="${lt('Your sentence', 'Tu frase')}">${q.got.length ? q.got.map((w, k) => `<button class="lg-tile in" data-act="lgUntile" data-k="${k}"${done ? ' disabled' : ''} lang="${id}">${esc(w)}${q.rom && q.rom[w] ? `<small class="lg-trom">${esc(q.rom[w])}</small>` : ''}</button>`).join('') : `<span class="muted small">${lt('Tap the words in order.', 'Toca las palabras en orden.')}</span>`}</div>
-    <div class="lg-tiles">${q.tiles.map((w, k) => q.used && q.used.includes(k) ? `<span class="lg-tile ghost" aria-hidden="true">${esc(w)}</span>` : `<button class="lg-tile" data-act="lgTile" data-k="${k}"${done ? ' disabled' : ''} lang="${id}">${esc(w)}${q.rom && q.rom[w] ? `<small class="lg-trom">${esc(q.rom[w])}</small>` : ''}</button>`).join('')}</div>
+  else if (q.ty === 'build') body = `<div class="lg-built"${m.rtl ? ' dir="rtl"' : ''} aria-live="polite" aria-label="${lt('Your sentence', 'Tu frase')}">${q.got.length ? q.got.map((w, k) => `<button class="lg-tile in" data-act="lgUntile" data-k="${k}"${done ? ' disabled' : ''} lang="${id}">${esc(w)}${q.rom && q.rom[w] ? `<small class="lg-trom">${esc(q.rom[w])}</small>` : ''}</button>`).join('') : `<span class="muted small">${lt('Tap the words in order.', 'Toca las palabras en orden.')}</span>`}</div>
+    <div class="lg-tiles"${m.rtl ? ' dir="rtl"' : ''}>${q.tiles.map((w, k) => q.used && q.used.includes(k) ? `<span class="lg-tile ghost" aria-hidden="true">${esc(w)}</span>` : `<button class="lg-tile" data-act="lgTile" data-k="${k}"${done ? ' disabled' : ''} lang="${id}">${esc(w)}${q.rom && q.rom[w] ? `<small class="lg-trom">${esc(q.rom[w])}</small>` : ''}</button>`).join('')}</div>
     ${done ? '' : `<div class="row"><button class="btn" data-act="lgCheck"${q.got.length ? '' : ' disabled'}>${lt('Check', 'Comprobar')}</button><button class="btn quiet" data-act="lgClear">${lt('Clear', 'Borrar')}</button></div>`}`;
   else body = `<label class="sr" for="lgType">${lt('Your answer', 'Tu respuesta')}</label><input id="lgType" class="lg-in" lang="${id}" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(T.typed || '')}"${done ? ' disabled' : ''}>${q.it.r && !done ? `<p class="small muted lg-rhint">${m.romName ? lt(`Type it in ${esc(m.script[0])} or in ${esc(m.romName[0])}. Tone marks are optional.`, `Escríbelo en ${esc(m.script[1])} o en ${esc(m.romName[1])}. Las marcas de tono son opcionales.`) : ''}</p>` : ''}
     ${(m.keys || []).length && !done ? `<div class="lg-keys" aria-label="${lt('Special letters', 'Letras especiales')}">${m.keys.map(ch => `<button class="lg-key" data-act="lgKey" data-c="${ch}" lang="${id}">${ch}</button>`).join('')}</div>` : ''}
