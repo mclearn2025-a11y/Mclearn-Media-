@@ -27,8 +27,8 @@ const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/pla
   ok('menu has World languages', await p.$$eval('#nav a[href="#languages"]', a => a.length >= 1));
   await go(p, '#languages');
   ok('hub opens', /World languages/.test(await p.$eval('#main h1', e => e.textContent)));
-  ok('eight languages ready', await p.$$eval('.lg-lang', a => a.length === 8));
-  ok('coming next named', /Japanese.*Vietnamese/.test(await p.$eval('.lg-soon', e => e.textContent)));
+  ok('nine languages ready', await p.$$eval('.lg-lang', a => a.length === 9));
+  ok('coming next named', /Vietnamese/.test(await p.$eval('.lg-soon', e => e.textContent)) && !/Japanese/.test(await p.$eval('.lg-soon', e => e.textContent)));
   await p.click('.lg-lang[data-id=es]'); await p.waitForTimeout(300);
   ok('Spanish chosen', await p.$eval('.lg-lang[data-id=es]', e => e.getAttribute('aria-checked')) === 'true');
   ok('cannot be taught in Spanish while learning Spanish', await p.$eval('.lg-pill[data-id=es]', e => e.disabled));
@@ -125,10 +125,10 @@ const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/pla
   ok('Portuguese lesson with English meanings', /check/i.test(await p.$eval('.lg-cards', e => e.textContent)) && await p.$$eval('.lg-card .lg-big[lang=pt]', c => c.length) >= 12);
   await p.evaluate(() => window.__said = []); await p.click('.lg-card [data-act=lgSay]'); await p.waitForTimeout(50);
   ok('Brazilian voice asked for', (await p.evaluate(() => window.__said[0].lang)) === 'pt-BR' || /^pt/.test(await p.evaluate(() => window.__said[0].lang)));
-  const badPt = await p.evaluate(async () => { let bad = []; for (const id of ['pt', 'de', 'zh', 'ar', 'ko']) { const d = await __lg.lgLoad(id);
+  const badPt = await p.evaluate(async () => { let bad = []; for (const id of ['pt', 'de', 'zh', 'ar', 'ko', 'ja']) { const d = await __lg.lgLoad(id);
     for (let r = 0; r < 20; r++) d.units.forEach(u => u.lessons.forEach(l => __lg.lgMake(d, {id}, 'lesson', l).forEach(q => { if (q.choices && (q.choices.length !== 4 || new Set(q.choices.map(c => c.t)).size !== 4)) bad.push(id + ' ' + l.id + ':' + q.it.t); }))); }
     return [...new Set(bad)].slice(0, 10); });
-  ok('every Portuguese, German, Mandarin, Arabic and Korean question is answerable', badPt.length === 0, badPt);
+  ok('every Portuguese, German, Mandarin, Arabic, Korean and Japanese question is answerable', badPt.length === 0, badPt);
   ok('Portuguese accent keys', (await p.evaluate(() => __lg.LGD.pt ? 1 : 0)) === 1);
   await go(p, '#lang/de/u2l3');
   ok('German lesson teaches halb', /halb vier/.test(await p.$eval('.lg-cards', e => e.textContent)) && await p.$$eval('.lg-card .lg-big[lang=de]', c => c.length) >= 12);
@@ -139,6 +139,10 @@ const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/pla
   // Korean: Hangul with romanization, left-to-right
   await go(p, '#lang/ko/u1l1');
   ok('Korean words show Hangul and romanization', await p.$$eval('.lg-card .lg-big[lang=ko]', c => c.length) >= 10 && await p.$$eval('.lg-card .lg-rom', c => c.length) >= 10);
+  // Japanese: kana and kanji with romaji, no spaces inside the text
+  await go(p, '#lang/ja/u1l1');
+  ok('Japanese words show script and romaji', await p.$$eval('.lg-card .lg-big[lang=ja]', c => c.length) >= 10 && await p.$$eval('.lg-card .lg-rom', c => c.length) >= 10);
+  ok('no spaces inside Japanese text', await p.$$eval('.lg-card .lg-big[lang=ja]', c => c.every(x => !/ (?!\/)/.test(x.textContent.replace(/ \/ /g, '')))));
   // Mandarin: pinyin on every word, word tiles, answers typed in pinyin
   await go(p, '#lang/zh/u1l2');
   ok('Mandarin words show characters and pinyin', await p.$$eval('.lg-card .lg-big[lang=zh]', c => c.length) >= 10 && await p.$$eval('.lg-card .lg-rom', c => c.length) >= 10);
