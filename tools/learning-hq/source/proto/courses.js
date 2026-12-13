@@ -1327,6 +1327,23 @@ People trust leaders whose actions match their stated standards.`,
   },
 
   {
+    id:"civil_service",
+    division:"academic",
+    category:"Career and government jobs",
+    title:"Civil Service Exam Prep: Federal, State and Local Government Jobs",
+    description:"Get ready for the written tests used to hire federal, Postal Service, state, county and city workers: reading, English, arithmetic, clerical speed and accuracy, reasoning and judgment, plus the licenses those jobs ask for. Independent prep; each agency sets its own exam.",
+    level:"Beginner",
+    duration:8,
+    lessons:[
+      {
+        title:"What civil service is and why there are exams",
+        content:`Civil service jobs are government jobs filled by merit, usually through an exam or a ranked review of applicants.`,
+        objective:"Explain what civil service is and why governments use exams to hire."
+      }
+    ]
+  },
+
+  {
     id:"cna",
     division:"academic",
     category:"Health careers",

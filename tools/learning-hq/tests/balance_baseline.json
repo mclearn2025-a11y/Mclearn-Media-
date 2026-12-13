@@ -153,5 +153,10 @@
   "long": 1.1,
   "scen": 47.8,
   "abs": 0.0
+ },
+ "civil_service": {
+  "long": 5.7,
+  "scen": 82.3,
+  "abs": 0.0
  }
 }

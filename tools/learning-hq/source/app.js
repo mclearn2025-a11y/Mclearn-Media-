@@ -5,8 +5,10 @@ const APP_NAME = 'McLearn Media Learning Headquarters';
 const LESSON_MIN = 5;           // fallback minutes for a lesson with no text
 const Q_MIN = 1.5;              // estimated minutes credited per practice question
 const ID_MAP = {'praxis-5358':'praxis5358','praxis-5412':'praxis5412','praxis-5362':'praxis5362','praxis-5355':'praxis5355','act-prep':'act','sat-prep':'sat','entrepreneurship':'entrepreneurship','filmmaking':'filmmaking','music':'music','writing':'publishing','ai-productivity':'ai','leadership':'leadership'};
-const PUBLISHER = {praxis5358:'ETS',praxis5412:'ETS',praxis5362:'ETS',praxis5355:'ETS',praxis_plt:'ETS',praxis5752:'ETS',praxis5205:'ETS',praxis5001:'ETS',nbpts_ens:'NBPTS',nbpts_ens_portfolio:'NBPTS',nbpts_gifted:'NBPTS',for890:'Pearson',act:'ACT, Inc.',sat:'College Board',workkeys:'ACT, Inc.',cna:'State nurse aide exam (NNAAP and others)'};
+const PUBLISHER = {praxis5358:'ETS',praxis5412:'ETS',praxis5362:'ETS',praxis5355:'ETS',praxis_plt:'ETS',praxis5752:'ETS',praxis5205:'ETS',praxis5001:'ETS',nbpts_ens:'NBPTS',nbpts_ens_portfolio:'NBPTS',nbpts_gifted:'NBPTS',for890:'Pearson',act:'ACT, Inc.',sat:'College Board',workkeys:'ACT, Inc.',cna:'State nurse aide exam (NNAAP and others)',civil_service:'Federal, state and local agencies (no single exam)'};
 const EXTRA_DEFAULTS = {
+  civil_service:{tags:['career','government jobs','civil service','federal jobs','postal','state jobs','police','firefighter','clerical','certification prep'],refs:[['USAJOBS','https://www.usajobs.gov/'],['USPS careers','https://about.usps.com/careers/'],['USA.gov: Help with your job search','https://www.usa.gov/job-help'],['CareerOneStop: license finder','https://www.careeronestop.org/Toolkit/Training/find-licenses.aspx']],
+    projects:[{title:'My government job plan',prompt:'Use the Government jobs in my state page to find three government jobs you could apply for (federal, state, county or city). For each, write the exam or assessment it uses, the minimum qualifications, the closing date and any license it requires.'},{title:'Interview stories',prompt:'Write five STAR stories (Situation, Task, Action, Result) that show teamwork, handling an upset person, following a rule under pressure, fixing a mistake and serving the public. Practice each aloud in about two minutes.'}]},
   cna:{tags:['healthcare','nursing','CNA','nurse aide','career','certification prep'],refs:[['Credentia: NNAAP Nurse Aide Candidate Handbooks and Written Exam Content Outline','https://credentia.com/test-takers/nnaap'],['42 CFR 483.152: Nurse aide training program requirements','https://www.law.cornell.edu/cfr/text/42/483.152'],['CDC: Hand hygiene in healthcare settings','https://www.cdc.gov/clean-hands/hcp/index.html'],['CareerOneStop: Nursing assistants','https://www.careeronestop.org/']],
     projects:[{title:'My state checklist',prompt:'Find your state\'s nurse aide registry and testing page. Write down the approved training programs near you, the exam company, the fees, what to bring on test day, and how long you have to test after training.'},{title:'Skills practice log',prompt:'Pick five skills from the skills-test lesson. For each, write the steps from memory, practice them with a partner or instructor watching, and log what you missed until you can do each one without the list.'},{title:'Report like a pro',prompt:'Write three short reports to a nurse using what you observed in a practice scenario: one routine, one about a change in condition, and one about a possible abuse concern. Keep each to facts you saw or heard.'}]},
   small_biz_money:{tags:['finance', 'small business', 'entrepreneurship', 'pricing', 'cash flow', 'business taxes', 'Mississippi', 'high school', 'homeschool']},
@@ -101,7 +103,8 @@ const COURSE_VERSIONS = {
   taxes101:2,
   small_biz_money:2,
   electrician:1,
-  cna:1
+  cna:1,
+  civil_service:1
 };
 const FULL = Object.fromEntries(Object.keys(COURSE_VERSIONS).filter(id => CATALOG[id]).map(id => [id, {file:CATALOG[id].file, version:COURSE_VERSIONS[id], lessons:CATALOG[id].lessons, questions:CATALOG[id].questions}]));
 const loading = {};
@@ -162,6 +165,7 @@ const PATHS = [
   {id:'creator', name:'Creator Entrepreneur', who:'Artists turning creative work into a business', steps:['entrepreneurship','music','filmmaking','ai'], tags:['business','music','film']},
   {id:'storyteller', name:'Storyteller', who:'Writers and filmmakers developing their voice', steps:['publishing','filmmaking','entrepreneurship','leadership'], tags:['writing','film']},
   {id:'career-ready', name:'Career Ready (WorkKeys NCRC)', who:'Job seekers, career changers and students earning a National Career Readiness Certificate', steps:['workkeys','ai','leadership','entrepreneurship'], tags:['career','workforce']},
+  {id:'public-service', name:'Public Service Careers', who:'Job seekers aiming for federal, Postal Service, state, county or city government jobs', steps:['civil_service','workkeys','leadership'], tags:['career','government']},
   {id:'future-ready', name:'Future-Ready Professional', who:'Anyone building modern workplace skills', steps:['ai','leadership','entrepreneurship'], tags:['technology','leadership','business']}
 ];
 const VERIFY_STEPS = [

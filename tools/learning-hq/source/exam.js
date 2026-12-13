@@ -144,6 +144,20 @@ const EXAMS = {
       ['ACT WorkKeys NCRC levels graphic (PDF)', 'https://act.org/content/dam/act/unsecured/documents/ACT-WorkKeys-NCRC-Levels-Graphic.pdf', 'One-page summary of the certificate levels.'],
       ['ACT WorkKeys online practice test scoring key (PDF)', 'https://www.act.org/content/dam/act/unsecured/documents/WorkKeys-Online-Practice-Test-Scoring-Key.pdf', 'Goes with ACT\'s free online practice tests. Ask your test site or workforce center how to open them.']],
     note:'Real WorkKeys tests are taken one at a time, 55 minutes each in English (70 minutes for the Spanish versions), online or on paper, with a calculator and the built-in formula sheet allowed on Applied Math. You can take them on different days. On ACT\'s official practice forms, Applied Math and Workplace Documents questions have five answer choices and Graphic Literacy questions four; most questions here have four, and the newest Applied Math set has five. This practice runs all three back to back; take a break between sections if you like.'},
+  /* general:true = no single official test exists; the practice exam is McLearn's own format and is labeled so. */
+  civil_service:{general:true, name:'Civil service general practice exam (McLearn format)', scale:'Percent correct. Real civil service exams usually report a score out of 100 and rank everyone who passes on an eligible list.', pass:'There is no single passing score. Each agency sets its own (many use 70 out of 100), and higher scores rank higher on the list. Read your exam announcement.', noPass:true,
+    sections:[{name:'Civil service skills', count:100, minutes:150, cats:[
+      ['Reading and Written Material', 20, ['Reading and Written Material']],
+      ['English Usage', 20, ['English Usage']],
+      ['Arithmetic and Record Keeping', 15, ['Arithmetic and Record Keeping']],
+      ['Clerical Speed and Accuracy', 20, ['Clerical Speed and Accuracy']],
+      ['Reasoning', 15, ['Reasoning']],
+      ['Judgment and Public Service', 10, ['Judgment and Public Service']]]}],
+    extraCats:[['Government Hiring and Certifications (practice)', 0, ['Government Hiring and Certifications']]],
+    official:[['USAJOBS', 'https://www.usajobs.gov/', 'Every federal civilian job announcement, with who may apply, the qualifications and how applicants are assessed (often OPM\'s USA Hire).'],
+      ['U.S. Postal Service careers', 'https://about.usps.com/careers/', 'Apply for Postal Service jobs; many entry-level jobs then send a Virtual Entry Assessment link (474, 475, 476 or 477).'],
+      ['USA.gov: state and local government websites', 'https://www.usa.gov/states', 'Find your state, county and city governments. Their human resources or civil service pages post local exam announcements.']],
+    note:'No single civil service exam exists. Federal agencies, the Postal Service, every state and many counties and cities write or buy their own tests with their own subjects, length, time limits and passing points. This practice exam is a McLearn general format built from the subjects announcements commonly name: 100 questions in 150 minutes. It is not any agency\'s test, and your score here is not an official score. See Government jobs in my state (#govjobs) for your own state\'s official site.'},
   cna:{name:'Nurse aide (CNA) written exam, NNAAP-style', scale:'Most states report pass or fail for the written (or oral) exam and the skills evaluation separately', pass:'Each state and its testing company set the passing standard, and you must pass both the knowledge exam and the skills evaluation to be listed on the nurse aide registry. Check your state\'s candidate handbook.',
     sections:[{name:'Written exam', count:70, minutes:120, cats:[
       ['Physical Care: Activities of Daily Living', 15, ['Activities of Daily Living']],
@@ -412,10 +426,10 @@ function readinessView(c){
     ${E.sections.length > 1 ? `<table class="stack"><thead><tr><th>Section</th><th class="num">Questions</th><th class="num">Time</th></tr></thead><tbody>${E.sections.map(s => `<tr><td>${esc(s.name)}</td><td class="num" data-l="Questions">${s.count}</td><td class="num" data-l="Time">${s.minutes} min</td></tr>`).join('')}</tbody></table>` : ''}
     <p class="small">${esc(E.pass)} ${E.note ? esc(E.note) : ''}</p>
     ${/^praxis/.test(c.id) ? passScoreView(c) : ''}
-    <p class="tiny muted">These details come from public summaries of the official test pages as of December 2026. Confirm them with ${esc(c.publisher || 'the test publisher')} before you register.</p>
+    <p class="tiny muted">${E.general ? 'No single official test exists, so this is a McLearn general practice format. Your own exam announcement gives the real subjects, time and passing score.' : `These details come from public summaries of the official test pages as of December 2026. Confirm them with ${esc(c.publisher || 'the test publisher')} before you register.`}</p>
     ${officialView(c, E)}
     <h3>Timed practice exam</h3>
-    ${avail ? `<p>Same number of questions, same time limit, the same mix of categories${E.sections.length > 1 ? ' and the same sections in order' : ''}. No answers are shown until you submit.</p>
+    ${avail ? `<p>${E.general ? 'A timed mix of the subjects most civil service exams share' : `Same number of questions, same time limit, the same mix of categories${E.sections.length > 1 ? ' and the same sections in order' : ''}`}. No answers are shown until you submit.</p>
       <div class="row">${live ? `<a class="btn" href="#practice-${c.slug}">Resume the exam in progress</a>` : `<button class="btn" data-act="startExam" data-k="${c.slug}">Start the full-length exam (${examQ(E)} questions, ${fmtMin(examMin(E))})</button><button class="btn quiet" data-act="startExam" data-k="${c.slug}" data-half="1">Half-length practice (${Math.round(examQ(E) / 2)} questions, shorter than the real test)</button>`}</div>
       ${E.subtests && !live ? `<p class="small" style="margin-top:12px"><b>Or take one subtest on its own</b>, timed like the real one. Each subtest is scored separately on the real test.</p><div class="row">${E.sections.map((s, k) => `<button class="btn sm quiet" data-act="startExam" data-k="${c.slug}" data-sec="${k}">${esc(s.name)} (${s.count} questions, ${fmtMin(s.minutes)})</button>`).join('')}</div>` : ''}`
       : `<div class="empty">The full-length timed exam opens once the complete version of this course is built, because it needs at least ${examQ(E)} questions in the right mix. This course has ${nQuestions(c)} right now.</div>`}

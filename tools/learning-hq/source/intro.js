@@ -245,6 +245,13 @@ Así te ayuda: cada vez más empleadores esperan que la gente use bien estas her
 Cómo usarlo: avanza en orden, más o menos una unidad por semana. Cada lección tiene un ejemplo resuelto, una comprobación rápida y una tarea que aplicas a tu propio trabajo o estudios. Guarda tu trabajo en tu portafolio, usa las preguntas de práctica para fijar las ideas clave, termina el proyecto final con su rúbrica y haz el repaso final de 30 preguntas.
 Las herramientas cambian rápido, así que revisa siempre los términos y funciones actuales de una herramienta antes de depender de ella. Terminar este curso es un registro de aprendizaje de McLearn, no una licencia ni crédito académico. ¡Empecemos!`},
 
+  civil_service:{en:`Welcome to Civil Service Exam Prep from McLearn Media.
+This course is for anyone who wants a government job: federal, Postal Service, state, county or city, in an office, on a public works crew, or in police, fire or corrections.
+There is no single civil service exam. Each agency writes its own test, but most test the same skills, and that is what you will practice: reading and written material, spelling and grammar, arithmetic and record keeping, clerical speed and accuracy, reasoning and judgment.
+The first unit explains how government hiring works, from USAJOBS and the Postal Service assessments to eligible lists and veterans' preference. The last unit covers the licenses and certifications many government jobs require, how to find your own state's exams, applications, oral boards and test day.
+How to use it: work through one unit a week, practice by category, and take the timed general practice exam near the end. Open Government jobs in my state to find your state's official jobs site.
+McLearn is independent and not affiliated with any government agency. It can't certify you or promise a job, and your practice score is not an official score. Let's begin.`},
+
   cna:{en:`Welcome to Nurse Aide Exam and Career Prep from McLearn Media.
 This course is for anyone training to become a certified nurse aide, sometimes called a CNA or state-tested nursing assistant, and for anyone thinking about a first job in healthcare.
 Seven units follow the official nurse aide exam: your role and how certification works, residents' rights and the law, communication and psychosocial care, infection control and safety, daily living care, vital signs and common conditions, and moving clients safely, plus a step-by-step look at the skills test.

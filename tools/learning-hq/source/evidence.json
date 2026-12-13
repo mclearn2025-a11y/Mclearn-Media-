@@ -165,6 +165,11 @@
    "aligned": "2026-12-13",
    "checked": "Question count (70, of which 60 scored and 10 pretest), the 2-hour time and the category shares (Physical Care 64%, Psychosocial 10%, Role of the Nurse Aide 26%, with their subcategories) were taken from Credentia's 2024 NNAAP written exam content outline as quoted in search results on 2026-12-13; the outline PDF could not be opened from McLearn's build environment. Federal training and testing rules were checked against 42 CFR 483.152, 483.154, 483.35 and 483.95. State exams other than NNAAP differ.",
    "reviews": []
+  },
+  "civil_service": {
+   "aligned": "2026-12-13",
+   "checked": "There is no single civil service exam, so the course follows the subject areas that federal, Postal Service, state and local announcements commonly name, and its practice exam is labeled a McLearn general format. Federal hiring (USAJOBS, USA Hire, category rating, veterans' preference, the two-page resume rule), the USPS Virtual Entry Assessment numbers 474 to 477 and its 72-hour window, CDL entry-level driver training, NREMT, the federal nurse aide training minimum, California POST's PELLETB and the CPAT were checked by web search on 2026-12-13; some agency pages (about.usps.com, cs.ny.gov, post.ca.gov) could not be opened from McLearn's build environment. State jobs links were found by web search the same day. All questions are McLearn originals.",
+   "reviews": []
   }
  }
 }

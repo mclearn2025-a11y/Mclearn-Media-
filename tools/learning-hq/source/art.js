@@ -168,6 +168,12 @@ const COVERS = {
     <g ${WS} stroke-width="4" opacity=".85"><circle cx="290" cy="64" r="14"/><path d="M290 78v22"/><path d="M250 132v-14h80v14"/><path d="M290 100v18"/></g>
     ${[[250,148],[290,148],[330,148]].map(([x,y]) => `<circle cx="${x}" cy="${y}" r="12" fill="${a}" opacity=".9"/>`).join('')}
     <path d="M230 180h120" ${WS} stroke-width="3" opacity=".5"/>`},
+  civil_service:{c:['#1d2f4f','#3d6ea8'], a:'#f2c14e', code:'Civil Service', art:a => `
+    <path d="M200 34l104 44H96z" fill="${a}" opacity=".92"/>
+    <rect x="104" y="82" width="192" height="10" fill="${a}" opacity=".9"/>
+    ${[124,164,204,244,284].map(x => `<rect x="${x - 8}" y="98" width="16" height="58" rx="3" ${W} opacity=".8"/>`).join('')}
+    <rect x="92" y="160" width="216" height="12" fill="${a}" opacity=".9"/>
+    <g ${WS} stroke-width="4" opacity=".7"><path d="M40 70h36M40 86h28M40 102h36"/><path d="M324 70l10 10 22-22"/><path d="M324 110l10 10 22-22"/></g>`},
   cna:{c:['#5a1426','#c2456a'], a:'#ffe1e8', code:'Nurse Aide', art:a => `
     <path d="M200 168s-62-38-62-86a34 34 0 0 1 62-20 34 34 0 0 1 62 20c0 48-62 86-62 86z" fill="${a}" opacity=".92"/>
     <path d="M200 86v44M178 108h44" stroke="#c2456a" stroke-width="12" stroke-linecap="round"/>

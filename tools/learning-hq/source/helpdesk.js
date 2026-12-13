@@ -48,8 +48,8 @@ const SPEC = {
 };
 const COURSE_SPEC = {for890:'reading', praxis5205:'reading', praxis5362:'language', praxis5355:'teaching', praxis5358:'teaching', praxis5412:'teaching', praxis_plt:'teaching', nbpts_ens:'teaching', nbpts_ens_portfolio:'teaching', nbpts_gifted:'teaching',
   praxis5001:'academic', praxis5752:'academic', act:'academic', sat:'academic', workkeys:'math', ai:'tech', filmmaking:'creative', music:'creative', publishing:'creative', black_history:'humanities', autism:'family',
-  entrepreneurship:'business', leadership:'business', management:'business', small_biz_money:'business', financial_literacy:'business', money_basics:'business', credit_debt:'business', college_pay:'business', investing_basics:'business', taxes101:'business', electrician:'trades', cna:'health'};
-const SPEC_MIXED = ['act', 'sat', 'praxis5752', 'praxis5001'], SPEC_MATH = /\b(math\w*|algebra\w*|geometr\w*|statistic\w*|probabilit\w*|equation\w*|fraction\w*|ratio\w*|percent\w*|measurement|trigonometr\w*|functions?|linear|quadratic|number sense|matem\w*)\b/i;
+  entrepreneurship:'business', leadership:'business', management:'business', small_biz_money:'business', financial_literacy:'business', money_basics:'business', credit_debt:'business', college_pay:'business', investing_basics:'business', taxes101:'business', electrician:'trades', cna:'health', civil_service:'academic'};
+const SPEC_MIXED = ['act', 'sat', 'praxis5752', 'praxis5001', 'civil_service'], SPEC_MATH = /\b(math\w*|algebra\w*|geometr\w*|statistic\w*|probabilit\w*|equation\w*|fraction\w*|ratio\w*|percent\w*|measurement|trigonometr\w*|functions?|linear|quadratic|number sense|matem\w*)\b/i;
 function tutorSpec(c, lesson, q){
   if (!c) return 'academic';
   let k = COURSE_SPEC[c.id] || 'academic';
