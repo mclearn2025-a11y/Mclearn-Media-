@@ -24,6 +24,8 @@ const { chromium } = require('/opt/node-tools/node_modules/playwright-core');
 
   // 1. Lesson goals
   await go('#lesson-praxis5358-0'); await p.waitForTimeout(800);
+  // Virtual Classroom: whole lesson on one page (saved), so every section is visible to these checks
+  if (await p.$('.vc-pane[hidden]')) { await p.click('[data-act=vcAll]'); await p.waitForTimeout(400); }
   let t = await txt();
   ok('lesson shows "By the end of this lesson"', /By the end of this lesson, you will be able to:/.test(t));
   ok('goals list the objective, key terms and the apply task', await p.$$eval('.goals li', l => l.length) >= 3);

@@ -30,7 +30,7 @@ const fs = require('fs');
   await p.click('#hdfab'); await p.waitForTimeout(300);
   let t = await panel(p);
   ok('panel opens', /Help chat/.test(t), t.slice(0, 200));
-  ok('five roles with AI and Person labels', (await p.$$('#hdpanel .hdrole')).length === 5 && /Professor/.test(t) && /Tutor/.test(t) && /Counselor/.test(t) && /Advisor/.test(t) && /My teacher/.test(t));
+  ok('five roles with AI and Person labels', (await p.$$('#hdpanel .hdrole')).length === 5 && /Lecture/.test(t) && /Tutor/.test(t) && /Study plan/.test(t) && /Career/.test(t) && /My teacher/.test(t));
   ok('honest: says AI helpers are not live people', /not live people/.test(t));
   ok('focus goes to the message box', await p.evaluate(() => document.activeElement && document.activeElement.id === 'hdq'));
   ok('button reports expanded', await p.getAttribute('#hdfab', 'aria-expanded') === 'true');
@@ -152,7 +152,7 @@ const fs = require('fs');
   ok('Spanish: button says Ayuda', /Ayuda/.test(await p.innerText('#hdfab')));
   await p.click('#hdfab'); await p.waitForTimeout(200);
   t = await panel(p);
-  ok('Spanish: panel and roles translated', /Chat de ayuda/.test(t) && /Consejero/.test(t) && /Asesor/.test(t) && /Mi maestro/.test(t), t.slice(0, 300));
+  ok('Spanish: panel and roles translated', /Chat de ayuda/.test(t) && /Plan de estudio/.test(t) && /Carrera/.test(t) && /\(IA\)/.test(t) && /Mi maestro/.test(t), t.slice(0, 300));
   await ctx.close();
 
   // 11. Study help hub leads with the chat

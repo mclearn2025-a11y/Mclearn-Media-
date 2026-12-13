@@ -1834,6 +1834,61 @@ article.reading>h1{font-size:clamp(2rem,3.6vw,2.75rem);line-height:1.1;letter-sp
 /* Phone lesson bar: the button words are hidden from sight but still read aloud (fixes unnamed icon buttons) */
 @media (max-width:640px){.ls-bar .btn span{display:inline!important;position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}}
 
+/* ===== McLearn Virtual Classroom (classroom.js) and Get help (#gethelp) ===== */
+.vc{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;align-items:start;margin:0 auto;max-width:76rem}
+.vc > article.reading{margin:0;max-width:none;min-width:0}
+@media (min-width:1100px){.vc{grid-template-columns:minmax(0,1fr) 300px}.vc-rail{position:sticky;top:76px}}
+@media (min-width:1280px){body.hd-open .vc{grid-template-columns:minmax(0,1fr)}body.hd-open .vc-rail{position:static}}
+.vc-eyebrow{display:flex;align-items:center;gap:8px;margin:0 0 6px;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--brand)}
+.vc-eyebrow svg{width:18px;height:18px}
+/* Step buttons: big, numbered, icon + word; scroll sideways on small phones */
+.vc-steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(76px,1fr));gap:6px;margin:14px 0 18px;position:sticky;top:0;z-index:5;padding:8px 0;background:var(--paper)}
+.vc-step{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:64px;padding:8px 6px;border:1.5px solid var(--line);border-radius:var(--r-md,16px);background:var(--paper);color:var(--ink);font:inherit;font-weight:600;cursor:pointer;position:relative}
+.vc-step svg{width:22px;height:22px}
+.vc-step .vc-n{position:absolute;top:5px;left:8px;font-size:.7rem;color:var(--muted)}
+.vc-step:hover{border-color:var(--brand)}
+.vc-step.on{background:var(--brand);border-color:var(--brand);color:var(--brand-ink)}
+.vc-step.on .vc-n{color:var(--brand-ink)}
+.vc-step:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+@media (max-width:560px){.vc-steps{grid-template-columns:repeat(3,1fr);position:static}.vc-step{min-height:58px}}
+.vc-h{display:flex;align-items:baseline;flex-wrap:wrap;gap:10px;font-size:1.25rem;margin:4px 0 14px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.vc-h .vc-n{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--brand-soft);color:var(--brand-deep);font-size:.9rem;flex:none}
+.vc-h small{font-size:.85rem;font-weight:400;color:var(--muted)}
+.vc-h:focus{outline:none}.vc-h:focus-visible{outline:3px solid var(--brand);outline-offset:4px}
+.vc-pane > :first-child + *{margin-top:0}
+.vc-foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:24px;padding-top:16px;border-top:1px solid var(--line)}
+.vc-foot .btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding-left:18px;padding-right:18px}
+.vc-foot svg,.vc-go svg{width:18px;height:18px}
+.vc-allon .vc-pane + .vc-pane{margin-top:34px}
+.vc-all{text-align:center;margin:18px 0 0}
+/* Rail: Ask your tutor and Learner support */
+.vc-rail{display:grid;gap:14px}
+.vc-card{background:var(--paper);border:1px solid var(--hair);border-radius:var(--r-lg,20px);box-shadow:var(--elev1);padding:16px}
+.vc-card h2{display:flex;align-items:center;gap:8px;font-size:1.05rem;margin:0 0 6px}
+.vc-card h2 svg{width:20px;height:20px;color:var(--brand)}
+.vc-badge{display:inline-block;margin:0 0 6px;padding:2px 8px;border-radius:99px;background:var(--brand-soft);color:var(--brand-deep);font-size:.72rem;font-weight:700}
+.vc-chips{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.vc-chips .chip{min-height:40px;text-align:left}
+.vc-ask{display:flex;gap:6px;margin:8px 0}
+.vc-ask input{flex:1 1 auto;min-width:0;min-height:44px}
+.vc-help{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:6px}
+.vc-li{display:flex;gap:10px;align-items:flex-start;width:100%;text-align:left;padding:10px;border:1px solid var(--line);border-radius:var(--r-sm,12px);background:transparent;color:var(--ink);font:inherit;text-decoration:none;cursor:pointer;min-height:48px}
+.vc-li:hover{border-color:var(--brand)}
+.vc-li svg{width:20px;height:20px;flex:none;margin-top:2px;color:var(--brand)}
+.vc-li b{display:block;font-size:.92rem}.vc-li small{display:block;color:var(--muted);font-size:.8rem}
+.vc-urgent{border-color:var(--brand)}
+@media (max-width:1099px){.vc-rail{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}}
+/* Get help */
+.gh-now{border:2px solid var(--brand);background:var(--brand-soft);border-radius:var(--r-lg,20px);padding:16px 18px;margin:8px 0 22px}
+.gh-now .row{margin-top:10px}
+.gh-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+.gh-item{display:flex;flex-direction:column;gap:8px;padding:16px}
+.gh-item .row{margin-top:auto}
+.gh-urgent h2{color:var(--brand-deep)}
+.gh-role .pill{align-self:flex-start}
+@media print{.vc{display:block}.vc-rail,.vc-steps,.vc-foot,.vc-all,.vc-eyebrow{display:none!important}.vc-pane[hidden]{display:block!important}}
+@media (forced-colors:active){.vc-step.on{outline:3px solid Highlight}}
+
 /* ===== ACCESSIBILITY (WCAG 2.2 AA) — quality.js. Keep this block last so it wins. ===== */
 :root{--field:#8f8072}
 :root[data-theme=dark]{--field:#857668}
@@ -1913,6 +1968,6 @@ label.chk{display:flex;gap:10px;align-items:flex-start;font-weight:normal}label.
 </div>
 </div>
 <nav class="tabs" id="tabs" aria-label="Quick navigation"></nav>
-<script src="app-b50c1554fc33.js"></script>
+<script src="app-5a975a6143ff.js"></script>
 </body>
 </html>

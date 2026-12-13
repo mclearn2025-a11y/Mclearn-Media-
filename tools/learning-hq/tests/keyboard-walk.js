@@ -52,6 +52,8 @@ const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/pla
   ok('the first Tab stop on a course is "Start lesson 1"', !!f, f);
   await p.keyboard.press('Enter'); await p.waitForTimeout(1200);
   ok('Enter opens a lesson', /#lesson-music-/.test(p.url()), p.url());
+  // Virtual Classroom: the quick check is in step 4 (Check); open it from the keyboard first
+  await p.focus('.vc-step[data-s=check]'); await p.keyboard.press('Enter'); await p.waitForTimeout(300);
   f = await tabTo(/^lessonAnswer$/, 200);
   if (f) { await p.keyboard.press('Enter'); await p.waitForTimeout(300); }
   ok('a quick-check answer can be chosen by keyboard', !!f && /Correct|Not quite|Incorrect|answer is/i.test(await txt()), f);

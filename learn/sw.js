@@ -1,7 +1,7 @@
 "use strict";
 // Offline support for McLearn Media Learning HQ. Bump VERSION on every release.
-const VERSION = "mclearn-hq-v281-2026-12-13-brand";
-const CORE = ["./", "./index.html", "./welcome.html", "./app-b50c1554fc33.js", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "./icon.svg", "./fonts/inter-latin-wght-normal.woff2", "./fonts/fraunces-latin-wght-normal.woff2", "./media.json"];
+const VERSION = "mclearn-hq-v282-2026-12-13-classroom";
+const CORE = ["./", "./index.html", "./welcome.html", "./app-5a975a6143ff.js", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "./icon.svg", "./fonts/inter-latin-wght-normal.woff2", "./fonts/fraunces-latin-wght-normal.woff2", "./media.json"];
 // Course files are not downloaded at install. Each one is cached the first time a learner opens it, and courses
 // already cached are carried into the new cache on every update, so offline study keeps working.
 

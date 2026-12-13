@@ -107,7 +107,7 @@ const fs = require('fs');
   // 7. Professor and tutor
   await p.click('.ennav [data-act=enGo][data-k="5"]'); await p.waitForTimeout(400);
   t = await main(p);
-  ok('tutor step lists styles and office hours', /Step by step/.test(t) && /Coach/.test(t) && /Your professors and office hours/.test(t) && !!(await p.$('a[href^="#professor-"]')) && !!(await p.$('a[href^="#tutor-"]')), t.slice(0, 400));
+  ok('tutor step lists styles and office hours', /Step by step/.test(t) && /Coach/.test(t) && /Your AI study helpers for each class/.test(t) && !!(await p.$('a[href^="#professor-"]')) && !!(await p.$('a[href^="#tutor-"]')), t.slice(0, 400));
   ok('live help is by request, not promised', /not guaranteed/.test(t));
   await p.click('[data-act=enStyle][data-id=coach]'); await p.waitForTimeout(300);
   ok('style saved', (await st(p)).tutorStyle === 'coach' && await p.$eval('[data-id=coach]', e => e.getAttribute('aria-pressed')) === 'true');

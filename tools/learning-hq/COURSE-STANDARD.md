@@ -67,3 +67,35 @@ Lessons must teach the way a good teacher talks, not read like a handbook. Every
 - **Apply it** adds a **You're done when** checklist (2+ criteria) and a **Reflect** question.
 - **Watch it done**: one YouTube search phrase per lesson (never a link to one video), with the check-accuracy note.
 - The narrated slide video talks through the opener, the second example, a pause-and-think question and the Apply task.
+
+## Multimedia and instructional support standard (adopted 2026-12-13, source/classroom.js)
+McLearn is one digital learning environment, not a catalog of pages. Five systems work together: the Academic System (courses, lessons, verified knowledge), the Assessment System (quizzes, exams, mastery), the Multimedia System (graphics, video, diagrams, simulations), the Instructional Support System (teachers, instructors, professors, counselors) and the AI Learning System (tutoring, explanations, practice, guidance). Visuals must teach something, not decorate the page.
+
+### The McLearn Virtual Classroom
+Every lesson in every course opens in the same classroom. It is built once, so a new course gets all of it automatically.
+- **Six steps with big buttons**: Watch, Learn, See it, Check, Apply, Notes. A step with nothing in it is left out. "Show the whole lesson on one page" shows every step in one scroll; printing always shows everything.
+- **Watch**: the narrated slide video (captions on, full transcript, keyboard controls, no autoplay), the lesson goals, the 60-second preview and Listen to this lesson. Official free videos and McLearn recordings (learn/media.json, with captions and a transcript) appear here.
+- **Ask your tutor** beside every lesson: the subject tutor for the course, answering from the lesson on screen.
+- **Learner support** beside every lesson: My teacher (a real person, through a class), the study and career counselor assistants (AI), and **Get help** (#gethelp).
+
+### Multimedia checklist (every course)
+| Component | Standard |
+|---|---|
+| Graphics | Professional and educationally relevant; every drawing has alt text and works in dark mode and high contrast |
+| Animation | Explains processes and difficult concepts; respects "reduce motion"; built in the app (no paid animation service) |
+| Graphs | Accurate, labeled and sourced; figures come from the lesson's own sources |
+| Videos | Clear, instructional and accessible: captions, transcript, keyboard controls, no autoplay. Original McLearn recordings, properly licensed media, or verified free official videos (linked, never copied) |
+| Instructor materials | Complete and structured: objective, Teach me, Show me, quick check, Apply it, study aids |
+| AI tutoring | Grounded in verified course content (the lesson passages); says when it is unsure; labeled AI; never claims to be a person, professor, licensed counselor, nurse or doctor; hints only during practice; off during timed exams |
+| Human support | Qualified and clearly identified. Roles (counselor, teacher, instructor, professor or subject-matter expert) are shown as roles only until a real person and their qualifications are named (STAFF in classroom.js) |
+| Accessibility | Captions, transcripts, readable visuals, keyboard access, big touch targets, Spanish interface |
+
+Not every lesson needs a professor on video or a 3D animation, but every course has the resources it needs to teach its subject thoroughly. Check a course with `tests/media_report.js` (prints a per-course Markdown report of diagrams, worked examples, quick checks, teaching layer, official videos and McLearn recordings, with the gaps).
+
+### Subject tutors (AI)
+The Tutor takes the specialty of the course, and in mixed test-prep courses (ACT, SAT, Praxis 5752 and 5001) of the lesson: Academic, Mathematics, Reading and Literacy, Teaching and Education, Language and ESOL, Business and Money, Creative Arts, AI and Technology, History, and the Autism course tutor. Only subjects McLearn teaches get a tutor (no nursing or ministry tutor until those courses exist). Add one in three places: SPEC and COURSE_SPEC in helpdesk.js, SPECIALTIES in functions/api/[[path]].js. Every specialty uses the same course passages and safety rules.
+
+### A learner is never left without help
+- The AI helpers answer at any hour and are always labeled AI.
+- Human teachers answer through classes when they are online; live tutoring is by request and never promised.
+- **Referral**: anything outside learning (crisis, medical, mental health, disability, abuse, basic needs) goes to Get help (#gethelp): 911, 988 (Spanish and veterans options), Crisis Text Line, Childhelp, the National Domestic Violence Hotline, Poison Help, SAMHSA, NAMI, HRSA health centers, 211, school 504 and disability offices, the ADA National Network, JAN and Parent Centers. Recheck every number each year (GH_DATE in classroom.js). The tutor's safety filter answers self-harm messages with 988 and 911 before any AI runs.

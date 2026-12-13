@@ -20,6 +20,8 @@ const COURSES = path.join(__dirname, '../../../learn/courses');
   for (const c of taught) {
     const L = c.units.flatMap(u => u.lessons), i = L.findIndex(l => l.teach), slug = c.id.replace(/_/g, '-'), d = L[i].teach;
     await p.goto(`http://127.0.0.1:8765/index.html#lesson-${slug}-${i}`); await p.waitForTimeout(900);
+    // Virtual Classroom: show the whole lesson on one page (saved), so every teaching section is on screen
+    if (await p.$('[data-act=vcAll]') && await p.$('.vc-pane[hidden]')) { await p.click('[data-act=vcAll]'); await p.waitForTimeout(400); }
     const r = await p.evaluate(() => ({ talk: !!document.querySelector('.teach-talk'), ex2: !!document.querySelector('.teach-ex2'), think: document.querySelectorAll('#think textarea').length,
       decide: document.querySelectorAll('.teach-decide .opt').length, done: document.querySelectorAll('.teach-done input[type=checkbox]').length, reflect: !!document.getElementById('trf'),
       watch: (document.querySelector('.teach-watch a') || {}).href || '', tips: document.querySelectorAll('.teachme .term-tip').length }));

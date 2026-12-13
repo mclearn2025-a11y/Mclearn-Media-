@@ -16,7 +16,7 @@ const ES = {
   'Home':'Inicio', 'Explore':'Explorar', 'Academic & exam prep':'Académico y preparación de exámenes', 'McLearn originals':'Originales de McLearn',
   'My learning':'Mi aprendizaje', 'Practice lab':'Laboratorio de práctica', 'My pathway':'Mi ruta', 'My portfolio':'Mi portafolio', 'Settings':'Configuración',
   'Today':'Hoy', 'Practice':'Práctica', 'Portfolio':'Portafolio', 'Pathway':'Ruta', 'Help':'Ayuda', 'Request a class':'Pedir una clase',
-  'Terms of Use':'Términos de uso', 'Privacy':'Privacidad', 'Virtual professor':'Profesor virtual', 'Course counselor':'Consejero de cursos',
+  'Terms of Use':'Términos de uso', 'Privacy':'Privacidad', 'Virtual professor':'Profesor virtual', 'Get help':'Obtener ayuda', 'Course counselor':'Consejero de cursos',
   'AI tutor':'Tutor de IA', 'Daily review':'Repaso diario', 'Insights':'Análisis', 'Test-day toolkit':'Kit para el día del examen',
   'Groups and classes':'Grupos y clases', 'School and district':'Escuela y distrito', 'Study packs':'Paquetes de estudio', 'Help and how-to':'Ayuda y guía', 'Account and sync':'Cuenta y sincronización', 'Study coach':'Entrenador de estudio',
   'Skip to content':'Saltar al contenido', 'Learning Headquarters':'Centro de Aprendizaje', 'Learning center':'Centro de aprendizaje', 'Learn':'Aprender', 'My account':'Mi cuenta', 'Instructor workspace':'Espacio del instructor', 'For teachers, tutors and course authors':'Para docentes, tutores y autores de cursos', 'Study':'Estudiar',

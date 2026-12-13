@@ -4666,7 +4666,7 @@ const ES = {
   'Home':'Inicio', 'Explore':'Explorar', 'Academic & exam prep':'Académico y preparación de exámenes', 'McLearn originals':'Originales de McLearn',
   'My learning':'Mi aprendizaje', 'Practice lab':'Laboratorio de práctica', 'My pathway':'Mi ruta', 'My portfolio':'Mi portafolio', 'Settings':'Configuración',
   'Today':'Hoy', 'Practice':'Práctica', 'Portfolio':'Portafolio', 'Pathway':'Ruta', 'Help':'Ayuda', 'Request a class':'Pedir una clase',
-  'Terms of Use':'Términos de uso', 'Privacy':'Privacidad', 'Virtual professor':'Profesor virtual', 'Course counselor':'Consejero de cursos',
+  'Terms of Use':'Términos de uso', 'Privacy':'Privacidad', 'Virtual professor':'Profesor virtual', 'Get help':'Obtener ayuda', 'Course counselor':'Consejero de cursos',
   'AI tutor':'Tutor de IA', 'Daily review':'Repaso diario', 'Insights':'Análisis', 'Test-day toolkit':'Kit para el día del examen',
   'Groups and classes':'Grupos y clases', 'School and district':'Escuela y distrito', 'Study packs':'Paquetes de estudio', 'Help and how-to':'Ayuda y guía', 'Account and sync':'Cuenta y sincronización', 'Study coach':'Entrenador de estudio',
   'Skip to content':'Saltar al contenido', 'Learning Headquarters':'Centro de Aprendizaje', 'Learning center':'Centro de aprendizaje', 'Learn':'Aprender', 'My account':'Mi cuenta', 'Instructor workspace':'Espacio del instructor', 'For teachers, tutors and course authors':'Para docentes, tutores y autores de cursos', 'Study':'Estudiar',
@@ -9719,7 +9719,7 @@ V.studyhelp = () => {
   const items = [['coach', 'Study coach', 'A plan for today, built from what you studied and what is due.'], ['review', 'Daily review', 'Quick spaced review of what you learned, so it sticks.'], ['games', 'Learning games', 'Short games built from your course questions and key terms.'], ['reading', 'Reading Room', 'Read or listen to the opening of a McLearn Media novel, then check your reading.'],
     ['roadmap', 'My exam roadmap', 'Your level, weakest and strongest areas and a weekly plan for an exam.'], ['tutor', 'AI tutor', 'Ask questions about a lesson and get step-by-step help.'],
     ['professor', 'Virtual professor', 'Short talks that explain a topic another way.'], ['counselor', 'Course counselor', 'Not sure what to take? Answer a few questions and get a plan.'],
-    ['insights', 'Insights', 'Charts of your accuracy and time by topic.'], ['testday', 'Test-day toolkit', 'Checklists and pacing for exam day.'], ['help', 'Help and how-to', 'How every part of McLearn works, with answers to common questions.']]
+    ['insights', 'Insights', 'Charts of your accuracy and time by topic.'], ['testday', 'Test-day toolkit', 'Checklists and pacing for exam day.'], ['help', 'Help and how-to', 'How every part of McLearn works, with answers to common questions.'], ['gethelp', 'Get help', 'Crisis, health, mental-health and disability help outside McLearn, free.']]
     .filter(([k]) => V[k]);
   return `<header class="pagehead"><h1 tabindex="-1">${esc(tx('Study help', 'Ayuda para estudiar'))}</h1><p class="muted lead">${esc(tx('Every helper in one place. Pick the one that fits what you need right now.', 'Todas las ayudas en un solo lugar. Elige la que necesitas ahora.'))}</p></header>
   <div class="helpgrid">${items.map(([k, t, d]) => `<a class="tile helpi" href="#${k}"><span class="stat-ico" aria-hidden="true">${ico(I[k] ? k : 'studyhelp')}</span><b>${esc((NAV.find(n => n[0] === k) || [k, t])[1])}</b><span class="muted small">${esc(d)}</span></a>`).join('')}</div>
@@ -10041,7 +10041,7 @@ const EN_BODY = {
     <ul class="list small enengines"><li><b>${esc(tx('Offline tutor', 'Tutor sin conexión'))}</b>: ${esc(tx('always on, answers from your lessons, private.', 'siempre activo, responde con tus lecciones, privado.'))}</li>
       <li><b>${esc(tx('On-device AI', 'IA en el dispositivo'))}</b>: ${esc(tx('used automatically when your browser has one built in (nothing leaves your device).', 'se usa sola cuando tu navegador la incluye (nada sale de tu dispositivo).'))}</li>
       <li><b>${esc(tx('Free cloud tutor', 'Tutor gratis en la nube'))}</b>: ${u13 ? esc(tx('for learners 13 and older, so it stays off for you. The offline tutor still answers every question.', 'para mayores de 13, así que queda apagado. El tutor sin conexión responde todo.')) : S.tutorCloud ? esc(tx('on. You can turn it off on any tutor page.', 'activado. Puedes apagarlo en cualquier página del tutor.')) : `${esc(tx('fuller, conversational answers. Off until you allow it.', 'respuestas más completas. Apagado hasta que lo permitas.'))} <button class="link ilink" data-act="tutorCloudOn">${esc(tx('Turn it on', 'Activarlo'))}</button>`}</li></ul>
-    ${p ? `<h3>${esc(tx('Your professors and office hours', 'Tus profesores y horas de consulta'))}</h3><ul class="enlist">${p.items.map(x => `<li class="enrow"><span><b>${esc(x.c.title)}</b><small class="muted">${esc(tx('Virtual professor: explains any topic from this class another way. AI tutor: answers your questions any time.', 'Profesor virtual: explica de otra forma. Tutor de IA: responde tus preguntas.'))}</small></span><span class="row"><a class="btn sm quiet" href="#professor-${esc(x.c.slug)}">${esc(tx('Professor', 'Profesor'))}<span class="sr"> ${esc(x.c.title)}</span></a><a class="btn sm quiet" href="#tutor-${esc(x.c.slug)}">${esc(tx('Tutor', 'Tutor'))}<span class="sr"> ${esc(x.c.title)}</span></a></span></li>`).join('')}</ul>` : ''}
+    ${p ? `<h3>${esc(tx('Your AI study helpers for each class', 'Tus ayudas de estudio con IA para cada clase'))}</h3><ul class="enlist">${p.items.map(x => `<li class="enrow"><span><b>${esc(x.c.title)}</b><small class="muted">${esc(tx('AI lecture helper: explains any topic from this class another way. AI tutor: answers your questions any time. Both are AI, not people.', 'Ayuda de clase con IA: explica de otra forma. Tutor de IA: responde tus preguntas. Ambos son IA, no personas.'))}</small></span><span class="row"><a class="btn sm quiet" href="#professor-${esc(x.c.slug)}">${esc(tx('AI lecture', 'Clase IA'))}<span class="sr"> ${esc(x.c.title)}</span></a><a class="btn sm quiet" href="#tutor-${esc(x.c.slug)}">${esc(tx('Tutor', 'Tutor'))}<span class="sr"> ${esc(x.c.title)}</span></a></span></li>`).join('')}</ul>` : ''}
     <p class="small">${esc(tx('Prefer a live person?', '¿Prefieres una persona?'))} <a href="#request">${esc(tx('Send McLearn Media a class or tutoring request', 'Envía una solicitud de clase o tutoría a McLearn Media'))}</a>. ${esc(tx('Live sessions are arranged by request and are not guaranteed.', 'Las sesiones en vivo se organizan por solicitud y no están garantizadas.'))}</p>
     ${enNav(e, `<button class="btn" data-act="enGo" data-k="6">${esc(tx('Continue: first-day checklist', 'Continuar: lista del primer día'))}</button>`)}`;
   },
@@ -12029,17 +12029,46 @@ try { const s = JSON.parse(sessionStorage.getItem('mclearn_hd') || '{}'); if (s.
 const hdKeep = () => { try { sessionStorage.setItem('mclearn_hd', JSON.stringify({msgs:HD.msgs, role:HD.role, cid:HD.cid})); } catch (e) {} };
 
 const HD_ROLES = [
-  {id:'professor', t:['Professor', 'Profesor'], d:['Explains the lesson you are on, another way.', 'Explica la lección en la que estás, de otra forma.'], ai:true,
+  {id:'professor', t:['Lecture', 'Clase'], d:['AI lecture assistant: explains the lesson you are on, another way. Not a human professor.', 'Asistente de clase con IA: explica la lección en la que estás, de otra forma. No es un profesor humano.'], ai:true,
    svg:'<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/>'},
   {id:'tutor', t:['Tutor', 'Tutor'], d:['Step-by-step help. Hints, not answers, while you practice.', 'Ayuda paso a paso. Pistas, no respuestas, mientras practicas.'], ai:true,
    svg:'<path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12h5"/>'},
-  {id:'counselor', t:['Counselor', 'Consejero'], d:['Your schedule, your pace and what to study next.', 'Tu horario, tu ritmo y qué estudiar después.'], ai:true,
+  {id:'counselor', t:['Study plan', 'Plan de estudio'], d:['Study counselor assistant (AI): your schedule, your pace and what to study next. Not a licensed counselor.', 'Asistente de estudio con IA: tu horario, tu ritmo y qué estudiar después. No es un consejero con licencia.'], ai:true,
    svg:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>'},
-  {id:'advisor', t:['Advisor', 'Asesor'], d:['Exams, careers and state requirements, with official links.', 'Exámenes, carreras y requisitos estatales, con enlaces oficiales.'], ai:true,
+  {id:'advisor', t:['Career', 'Carrera'], d:['Career counselor assistant (AI): exams, careers and state requirements, with official links.', 'Asistente de carrera con IA: exámenes, carreras y requisitos estatales, con enlaces oficiales.'], ai:true,
    svg:'<circle cx="12" cy="12" r="9"/><path d="M15.5 8.5l-2 5-5 2 2-5z"/>'},
   {id:'teacher', t:['My teacher', 'Mi maestro'], d:['A real person: send your class teacher a question.', 'Una persona real: envía una pregunta al maestro de tu clase.'], ai:false,
    svg:'<circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/>'}
 ];
+/* Subject tutors: the Tutor role takes the specialty of the course (and, in mixed test-prep courses, of the lesson) on screen.
+   Every specialty answers from the same verified course passages and follows the same rules; only the teaching focus changes.
+   Only subjects McLearn actually teaches are listed. Add one: a SPEC entry here, a SPECIALTIES line in functions/api/[[path]].js,
+   and the course ids in COURSE_SPEC. */
+const SPEC = {
+  academic:{t:['Academic Tutor', 'Tutor académico'], s:['Tutor', 'Tutor'], d:['General academic subjects and test preparation.', 'Materias académicas y preparación de exámenes.'], dev:'You are a general academic tutor for test preparation.'},
+  math:{t:['Mathematics Tutor', 'Tutor de matemáticas'], s:['Math Tutor', 'Tutor de mate'], d:['Math and quantitative reasoning, one step at a time.', 'Matemáticas y razonamiento cuantitativo, paso a paso.'], dev:'You are a mathematics tutor. Show each step on its own line, name the rule used, and check the answer.'},
+  reading:{t:['Reading and Literacy Tutor', 'Tutor de lectura'], s:['Reading Tutor', 'Tutor de lectura'], d:['Reading science, literacy terms and classroom practice.', 'Ciencia de la lectura, términos y práctica en el aula.'], dev:'You are a reading and literacy tutor. Use exact literacy terms and connect them to classroom practice.'},
+  teaching:{t:['Teaching and Education Tutor', 'Tutor de docencia'], s:['Teaching Tutor', 'Tutor docente'], d:['Teaching, students\' needs and education standards.', 'Docencia, necesidades de los estudiantes y estándares.'], dev:'You are a teaching and education tutor. Tie answers to classroom practice and the standards in the passages.'},
+  language:{t:['Language and ESOL Tutor', 'Tutor de idiomas y ESOL'], s:['Language Tutor', 'Tutor de idiomas'], d:['Language, linguistics and supporting English learners.', 'Lenguaje, lingüística y apoyo a estudiantes de inglés.'], dev:'You are a language and ESOL tutor. Use short examples of words and sentences.'},
+  business:{t:['Business and Money Tutor', 'Tutor de negocios y dinero'], s:['Business Tutor', 'Tutor de negocios'], d:['Business, leadership and money. Education, not financial advice.', 'Negocios, liderazgo y dinero. Educación, no asesoría financiera.'], dev:'You are a business and money tutor. Show the math with simple numbers. Education only, not financial, tax or legal advice.'},
+  creative:{t:['Creative Arts Tutor', 'Tutor de artes creativas'], s:['Arts Tutor', 'Tutor de artes'], d:['Film, music and writing craft, with small exercises.', 'Cine, música y escritura, con ejercicios cortos.'], dev:'You are a creative arts tutor for film, music and writing. Give practical craft steps and one small exercise.'},
+  tech:{t:['AI and Technology Tutor', 'Tutor de IA y tecnología'], s:['Tech Tutor', 'Tutor de tecnología'], d:['AI tools, automation and digital skills, with their limits.', 'Herramientas de IA, automatización y habilidades digitales, con sus límites.'], dev:'You are an AI and technology tutor. Explain how it works, its limits and risks.'},
+  humanities:{t:['History Tutor', 'Tutor de historia'], s:['History Tutor', 'Tutor de historia'], d:['History and humanities: documented facts and debated claims.', 'Historia y humanidades: hechos documentados y temas debatidos.'], dev:'You are a history tutor. Separate documented facts from debated claims and say which is which.'},
+  family:{t:['Autism Course Tutor', 'Tutor del curso de autismo'], s:['Course Tutor', 'Tutor del curso'], d:['Autism education for families. Education, not diagnosis or medical advice.', 'Educación sobre autismo para familias. Educación, no diagnóstico ni consejo médico.'], dev:'You are an autism education tutor. Education only, not diagnosis, therapy or medical advice. Use respectful, strengths-based language.'}
+};
+const COURSE_SPEC = {for890:'reading', praxis5205:'reading', praxis5362:'language', praxis5355:'teaching', praxis5358:'teaching', praxis5412:'teaching', praxis_plt:'teaching', nbpts_ens:'teaching', nbpts_ens_portfolio:'teaching', nbpts_gifted:'teaching',
+  praxis5001:'academic', praxis5752:'academic', act:'academic', sat:'academic', workkeys:'math', ai:'tech', filmmaking:'creative', music:'creative', publishing:'creative', black_history:'humanities', autism:'family',
+  entrepreneurship:'business', leadership:'business', management:'business', small_biz_money:'business', financial_literacy:'business', money_basics:'business', credit_debt:'business', college_pay:'business', investing_basics:'business', taxes101:'business'};
+const SPEC_MIXED = ['act', 'sat', 'praxis5752', 'praxis5001'], SPEC_MATH = /\b(math\w*|algebra\w*|geometr\w*|statistic\w*|probabilit\w*|equation\w*|fraction\w*|ratio\w*|percent\w*|measurement|trigonometr\w*|functions?|linear|quadratic|number sense|matem\w*)\b/i;
+function tutorSpec(c, lesson, q){
+  if (!c) return 'academic';
+  let k = COURSE_SPEC[c.id] || 'academic';
+  if (SPEC_MIXED.includes(c.id)) { const t = lesson ? `${lesson.unit || ''} ${lesson.title || ''}` : q ? `${q.category || q.cat || ''}` : ''; if (t && SPEC_MATH.test(t)) k = 'math'; }
+  return k;
+}
+const hdSpec = X => tutorSpec(X.c, X.lesson, X.q);
+const specName = (k, short) => { const s = SPEC[k] || SPEC.academic; return short ? tx(s.s[0], s.s[1]) : tx(s.t[0], s.t[1]); };
+const hdRoleName = (r, X) => r.id === 'tutor' && X ? specName(hdSpec(X), true) : tx(r.t[0], r.t[1]);
 const hdRole = id => HD_ROLES.find(r => r.id === id) || HD_ROLES[1];
 const hdSvg = p => `<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${p}</svg>`;
 
@@ -12080,7 +12109,7 @@ const hdHere = X => X.q ? (X.answered ? tx('the practice question you just answe
 /* ---------- Safety: the same first-person self-harm reply as the cloud tutor, before any engine runs ---------- */
 const HD_SELF = /\b(kill myself|killing myself|(?:i'?m|i am|feel|feeling) suicidal|harm myself|cut myself|cutting myself|end my life|want to die|hurt myself|matarme|quitarme la vida|hacerme daño|suicidarme)\b/i;
 const hdSafeReply = () => `<p>${esc(tx('I\'m really glad you said something. I\'m an automated study helper, so I can\'t help with this, but you deserve support from a person right now. Please talk to a trusted adult, a parent, a teacher or a school counselor.', 'Me alegra mucho que lo digas. Soy una ayuda automática para estudiar y no puedo ayudar con esto, pero mereces el apoyo de una persona ahora mismo. Habla con un adulto de confianza, tu familia, un maestro o un consejero escolar.'))}</p>
-  <p><b>${esc(tx('In the United States you can call or text 988 (the Suicide and Crisis Lifeline) at any time. If you are in danger, call 911.', 'En Estados Unidos puedes llamar o enviar un mensaje al 988 (Línea de Prevención del Suicidio y Crisis), con opción en español, a cualquier hora. Si estás en peligro, llama al 911.'))}</b></p>`;
+  <p><b>${esc(tx('In the United States you can call or text 988 (the Suicide and Crisis Lifeline) at any time. If you are in danger, call 911.', 'En Estados Unidos puedes llamar o enviar un mensaje al 988 (Línea de Prevención del Suicidio y Crisis), con opción en español, a cualquier hora. Si estás en peligro, llama al 911.'))}</b></p><p><a href="#gethelp">${esc(tx('More free help lines', 'Más líneas de ayuda gratis'))}</a></p>`;
 
 /* ---------- The learner's plan, for the counselor (never their name) ---------- */
 function hdPlan(){
@@ -12159,11 +12188,12 @@ function hdAdviseOffline(t, c){
 
 /* ---------- Answering ---------- */
 const HD_DEVICE_ROLE = {
-  professor:'ROLE: You are the course professor. Explain like a short, clear lecture: the big idea, why it matters, one concrete example, then a one-line summary.',
+  professor:'ROLE: You are an AI lecture assistant, not a human professor. Explain like a short, clear lecture: the big idea, why it matters, one concrete example, then a one-line summary.',
   tutor:'ROLE: You are a step-by-step tutor. Work one step at a time and check understanding with a short question.',
   counselor:'ROLE: You are an automated study counselor, not a licensed counselor or therapist. Help with schedules, pacing, motivation and choosing courses using the LEARNER PLAN. If the learner sounds stressed, give two or three gentle tips and suggest a trusted adult or school counselor.',
   advisor:'ROLE: You are an automated academic and career pathway advisor. Never state licensing rules, required tests or passing scores as fact unless the passages give them. Always end by naming the official place to confirm.'
 };
+const HD_AI_RULE = 'You are an AI study helper: never claim to be a human, teacher, professor, licensed counselor, nurse, doctor or other licensed professional. If you are not sure, or the passages do not cover it, say so instead of guessing. Education only: for medical, mental-health, legal or financial needs, point to a qualified professional and the McLearn Get help page.';
 const HD_HINT = 'The learner is in the middle of an unanswered practice question. Do NOT say which choice is correct, do not narrow it to one choice, and do not solve it for them, even if asked. Give one hint or one guiding question at a time.';
 const HD_DRAFT = /\b(write|draft|rewrite|re-write|edit|proofread|revise|improve|polish|fix|translate|review|critique|feedback|grade|score|evaluate|check)\b.{0,60}\b(my|our)\b.{0,40}\b(commentary|draft|entry|portfolio|profile|reflection|response|paragraph|essay|form|writing|analysis|section|answer|submission|evidence|component)\b|\b(redacta|escribe|reescribe|corrige|revisa|mejora|traduce|eval[uú]a|califica)\b.{0,60}\b(mi|mis)\b/i;
 const HD_PORTFOLIO = 'NATIONAL BOARD PORTFOLIO RULE: The learner is in a National Board portfolio course. The National Board forbids AI from drafting, rewriting, editing, translating, scoring or giving feedback on any portfolio writing, form, plan or evidence. Only explain the requirements and lesson content in general terms. If asked to write, improve, review or score any part of their submission, or if the message contains their draft, politely decline and suggest a colleague or candidate support provider.';
@@ -12193,11 +12223,11 @@ async function hdAnswer(role, text){
   if (X.hintOnly && role === 'tutor' && /^(give me a )?hint|pista|another hint|otra pista/i.test(text.trim())) return {html:hdHint(X), eng:'offline'};
   try {
     if (eng === 'device' || eng === 'device-dl') {
-      const t = await askDevice(`${HD_DEVICE_ROLE[role]}${X.hintOnly ? '\n' + HD_HINT : ''}${es ? '\nAnswer in Spanish.' : ''}\nCOURSE: ${c ? c.title : ''}\n${role === 'counselor' ? ctx : 'COURSE PASSAGES:\n' + ctx}`, `${extra}Learner: ${text}`);
+      const t = await askDevice(`${HD_DEVICE_ROLE[role]}${role === 'tutor' ? '\n' + (SPEC[hdSpec(X)] || SPEC.academic).dev : ''}\n${HD_AI_RULE}${X.hintOnly ? '\n' + HD_HINT : ''}${es ? '\nAnswer in Spanish.' : ''}\nCOURSE: ${c ? c.title : ''}\n${role === 'counselor' ? ctx : 'COURSE PASSAGES:\n' + ctx}`, `${extra}Learner: ${text}`);
       return {html:mdToHtml(t), text:t, src:R, c, eng:'device'};
     }
     if (eng === 'cloud') {
-      const t = await askCloud(c, ctx + (extra ? '\n\n' + extra : ''), [...hist, {role:'user', content:text}], {role, hintOnly:X.hintOnly, lang:es ? 'es' : 'en'});
+      const t = await askCloud(c, ctx + (extra ? '\n\n' + extra : ''), [...hist, {role:'user', content:text}], {role, hintOnly:X.hintOnly, lang:es ? 'es' : 'en', specialty:role === 'tutor' ? hdSpec(X) : role === 'advisor' ? 'career' : ''});
       return {html:mdToHtml(t), text:t, src:R, c, eng:'cloud'};
     }
   } catch (e) { const o = hdOffline(role, text, X, R); o.note = (e && e.message ? e.message + ' ' : '') + tx('Here is the offline answer instead.', 'Aquí está la respuesta sin conexión.'); return o; }
@@ -12235,7 +12265,7 @@ function hdStarters(role, X){
 function hdMsgs(role){
   const L = HD.msgs[role] || [];
   return L.map((m, k) => m.who === 'me' ? `<div class="hdm me"><p>${esc(m.text)}</p></div>`
-    : `<div class="hdm ai"${k === L.length - 1 ? ' id="hdlast"' : ''}>${m.html}${m.note ? `<p class="tiny note">${esc(m.note)}</p>` : ''}${m.src && m.cid && byId(m.cid) && byId(m.cid).lessons ? srcLine(byId(m.cid), m.src) : ''}<p class="tiny muted hdeng">${esc(hdRole(role).t[esUI() ? 1 : 0])} · ${esc(m.eng === 'safety' ? tx('Safety message', 'Mensaje de seguridad') : m.eng === 'offline' ? tx('Offline helper (answers from your course, no AI)', 'Ayuda sin conexión (responde con tu curso, sin IA)') : (m.eng === 'device' ? tx('On-device AI', 'IA en el dispositivo') : tx('Free cloud AI', 'IA gratis en la nube')) + ' · ' + tx('AI can be wrong: check it against your lesson', 'La IA puede equivocarse: compárala con tu lección'))}</p></div>`).join('')
+    : `<div class="hdm ai"${k === L.length - 1 ? ' id="hdlast"' : ''}>${m.html}${m.note ? `<p class="tiny note">${esc(m.note)}</p>` : ''}${m.src && m.cid && byId(m.cid) && byId(m.cid).lessons ? srcLine(byId(m.cid), m.src) : ''}<p class="tiny muted hdeng">${esc(m.spec ? specName(m.spec) : hdRole(role).t[esUI() ? 1 : 0])} · ${esc(m.eng === 'safety' ? tx('Safety message', 'Mensaje de seguridad') : m.eng === 'offline' ? tx('Offline helper (answers from your course, no AI)', 'Ayuda sin conexión (responde con tu curso, sin IA)') : (m.eng === 'device' ? tx('On-device AI', 'IA en el dispositivo') : tx('Free cloud AI', 'IA gratis en la nube')) + ' · ' + tx('AI can be wrong: check it against your lesson', 'La IA puede equivocarse: compárala con tu lección'))}</p></div>`).join('')
     + (HD.busy ? `<div class="hdm ai"><p class="muted">${esc(tx('Thinking…', 'Pensando…'))}</p></div>` : '');
 }
 function hdCoursePick(X){
@@ -12247,7 +12277,8 @@ function hdBody(){
   if (r === 'teacher') return hdTeacherHTML(X);
   const L = HD.msgs[r] || [], eng = TUT.ready ? engineName() : null, here = hdHere(X), st = hdStarters(r, X);
   const cloudOffer = TUT.ready && eng === 'offline' && TUT.cloud && S.tutorMode !== 'offline' && !S.tutorCloud && !(typeof isU13 === 'function' && isU13());
-  return `<p class="hdintro small">${esc(tx(R.d[0], R.d[1]))}</p>
+  const sp = r === 'tutor' ? SPEC[hdSpec(X)] || SPEC.academic : null;
+  return `<p class="hdintro small">${sp ? `<b>${esc(specName(hdSpec(X)))} (${esc(tx('AI', 'IA'))})</b>: ${esc(tx(sp.d[0], sp.d[1]))} ${esc(tx('Answers from this course\'s lessons. Hints, not answers, while you practice.', 'Responde con las lecciones del curso. Pistas, no respuestas, mientras practicas.'))}` : esc(tx(R.d[0], R.d[1]))}</p>
   ${here && HD.useCtx ? `<div class="hdctx small"><span>${esc(tx('Helping with', 'Ayudando con'))}: <b>${esc(here)}</b></span><button class="link tiny" data-act="hdCtxToggle">${esc(tx('Don\'t use this page', 'No usar esta página'))}</button></div>`
     : !HD.useCtx ? `<div class="hdctx small"><span>${esc(tx('Not using the page you are on.', 'Sin usar la página en la que estás.'))}</span><button class="link tiny" data-act="hdCtxToggle">${esc(tx('Use this page', 'Usar esta página'))}</button></div>` : ''}
   ${X.c && aiNoDraft(X.c) && r !== 'teacher' ? aiRuleNote() : ''}
@@ -12258,7 +12289,7 @@ function hdBody(){
   <form data-form="hd" class="hdform"><label class="sr" for="hdq">${esc(tx(`Message the ${R.t[0].toLowerCase()}`, `Mensaje para el ${R.t[1].toLowerCase()}`))}</label>
     <textarea id="hdq" name="q" rows="2" maxlength="600" placeholder="${esc(tx(X.hintOnly && r === 'tutor' ? 'Ask for a hint, or say what confuses you…' : 'Type your question…', X.hintOnly && r === 'tutor' ? 'Pide una pista o di qué te confunde…' : 'Escribe tu pregunta…'))}" enterkeyhint="send"></textarea>
     <div class="row hdsend">${typeof SR !== 'undefined' && SR ? `<button type="button" class="btn sm quiet" data-act="hdMic" aria-label="${esc(tx('Ask by voice', 'Preguntar por voz'))}">🎤</button>` : ''}${L.length ? `<button type="button" class="btn sm ghost" data-act="hdClear">${esc(tx('Clear', 'Borrar'))}</button>` : ''}${DEV.speech && L.some(m => m.who === 'ai') ? `<button type="button" class="btn sm ghost" data-act="hdRead">${esc(tx('Read aloud', 'Leer en voz alta'))}</button>` : ''}<button class="btn sm">${esc(tx('Send', 'Enviar'))}</button></div></form>
-  <p class="tiny muted hdfoot">${esc(eng ? tx(`Now answering: ${ENGINE_LABEL[eng]}.`, `Responde: ${{device:'IA en el dispositivo', 'device-dl':'IA en el dispositivo', cloud:'IA gratis en la nube', offline:'ayuda sin conexión con tu curso'}[eng]}.`) : '')} ${esc(tx('These helpers are AI and automated guides, not live people. Need a person?', 'Estas ayudas son IA y guías automáticas, no personas en vivo. ¿Necesitas a una persona?'))} <button class="link tiny" data-act="hdRole" data-r="teacher">${esc(tx('Message my teacher', 'Escribir a mi maestro'))}</button></p>`;
+  <p class="tiny muted hdfoot">${esc(eng ? tx(`Now answering: ${ENGINE_LABEL[eng]}.`, `Responde: ${{device:'IA en el dispositivo', 'device-dl':'IA en el dispositivo', cloud:'IA gratis en la nube', offline:'ayuda sin conexión con tu curso'}[eng]}.`) : '')} ${esc(tx('These helpers are AI and automated guides, not live people. Need a person?', 'Estas ayudas son IA y guías automáticas, no personas en vivo. ¿Necesitas a una persona?'))} <button class="link tiny" data-act="hdRole" data-r="teacher">${esc(tx('Message my teacher', 'Escribir a mi maestro'))}</button> · <a class="tiny" href="#gethelp">${esc(tx('Get help (crisis, health, disability)', 'Obtener ayuda (crisis, salud, discapacidad)'))}</a></p>`;
 }
 
 /* ---------- My teacher (a real person) ---------- */
@@ -12311,7 +12342,7 @@ function hdDraw(){
   const a = document.activeElement, keep = a && el.contains(a) ? a.id : null, typed = (document.getElementById('hdq') || {}).value || '';
   el.innerHTML = `<header class="hdhead"><div><h2 id="hdtitle">${esc(tx('Help chat', 'Chat de ayuda'))}</h2><p class="tiny muted">${esc(tx('AI helpers any time · your teacher when they are online', 'Ayudas de IA a cualquier hora · tu maestro cuando esté en línea'))}</p></div>
     <div class="row"><a class="ibtn hdmore" href="#studyhelp" aria-label="${esc(tx('All study help', 'Toda la ayuda para estudiar'))}" title="${esc(tx('All study help', 'Toda la ayuda para estudiar'))}">${hdSvg('<path d="M4 6h16M4 12h16M4 18h16"/>')}</a><button class="ibtn" data-act="hdClose" aria-label="${esc(tx('Close help chat', 'Cerrar el chat de ayuda'))}">${hdSvg('<path d="M6 6l12 12M18 6L6 18"/>')}</button></div></header>
-    <div class="hdroles" role="group" aria-label="${esc(tx('Who do you want to ask?', '¿A quién quieres preguntar?'))}">${HD_ROLES.map(r => `<button type="button" class="hdrole${r.id === HD.role ? ' on' : ''}${r.ai ? '' : ' human'}" data-act="hdRole" data-r="${r.id}" aria-pressed="${r.id === HD.role}">${hdSvg(r.svg)}<span>${esc(tx(r.t[0], r.t[1]))}</span>${r.ai ? `<small>${esc(tx('AI', 'IA'))}</small>` : `<small>${esc(tx('Person', 'Persona'))}</small>`}</button>`).join('')}</div>
+    <div class="hdroles" role="group" aria-label="${esc(tx('Who do you want to ask?', '¿A quién quieres preguntar?'))}">${HD_ROLES.map(r => `<button type="button" class="hdrole${r.id === HD.role ? ' on' : ''}${r.ai ? '' : ' human'}" data-act="hdRole" data-r="${r.id}" aria-pressed="${r.id === HD.role}">${hdSvg(r.svg)}<span>${esc(hdRoleName(r, r.id === 'tutor' ? hdCtx() : null))}</span>${r.ai ? `<small>${esc(tx('AI', 'IA'))}</small>` : `<small>${esc(tx('Person', 'Persona'))}</small>`}</button>`).join('')}</div>
     <div class="hdbody">${hdBody()}</div>`;
   const q = document.getElementById('hdq'); if (q && typed) q.value = typed;
   if (keep && document.getElementById(keep)) document.getElementById(keep).focus({preventScroll:true});
@@ -12350,7 +12381,7 @@ async function hdSend(text){
   (HD.msgs[role] = HD.msgs[role] || []).push({who:'me', text}); HD.busy = true; hdDraw();
   let a; try { a = await hdAnswer(role, text); } catch (e) { console.error(e); a = {html:`<p>${esc(tx('Something went wrong. Try again in a moment.', 'Algo salió mal. Inténtalo de nuevo en un momento.'))}</p>`, eng:'offline'}; }
   HD.busy = false; const X = hdCtx();
-  HD.msgs[role].push({who:'ai', html:a.html, text:a.text || '', note:a.note || '', eng:a.eng, cid:a.c ? a.c.id : (X.c ? X.c.id : null), src:a.src && a.src.length ? a.src.slice(0, 5).map(x => ({d:{li:x.d.li}})) : null});
+  HD.msgs[role].push({who:'ai', spec:role === 'tutor' ? hdSpec(X) : null, html:a.html, text:a.text || '', note:a.note || '', eng:a.eng, cid:a.c ? a.c.id : (X.c ? X.c.id : null), src:a.src && a.src.length ? a.src.slice(0, 5).map(x => ({d:{li:x.d.li}})) : null});
   HD.msgs[role] = HD.msgs[role].slice(-30); hdKeep(); log(`Help chat (${role}): ${text.slice(0, 80)}`); hdDraw();
   if (X.hintOnly && a.eng === 'offline' && typeof redraw === 'function' && /^#practice-/.test(location.hash)) { const fo = document.activeElement; redraw(); if (fo && fo.id === 'hdq') { const q = document.getElementById('hdq'); if (q) q.focus({preventScroll:true}); } }
 }
@@ -13142,6 +13173,215 @@ if (typeof cover === 'function' && typeof schoolOf === 'function') {
     return html;
   };
 }
+
+/* ===================== McLearn Virtual Classroom (classroom.js) =====================
+   Every lesson in every course opens in the same classroom, built once and improved for all courses:
+   - Six steps with big buttons: Watch (narrated slides with captions and a transcript, listen, the lesson goals),
+     Learn (the lesson itself, examples, key terms), See it (diagrams, the key-ideas map, the unit's study aids),
+     Check (quick check, practice, think it through), Apply (the task, done-when, reflect, mark complete),
+     Notes (my notes, explain it back, sources). A step with nothing in it is left out.
+   - "Whole lesson on one page" shows every step in one scroll (saved as S.vcAll); printing always shows everything.
+   - Ask your tutor: the subject tutor for this course (helpdesk.js SPEC), grounded in this lesson's text. It is AI,
+     labeled as AI, and opens the help chat on the Tutor role.
+   - Learner support: my teacher (a real person, only through a class), the study and career counselor assistants (AI),
+     and Get help (#gethelp) for crisis, health, mental-health and disability help outside McLearn.
+   The lesson page is drawn by V.lesson and decorated by other files first (pictures, lesson video, teaching layer,
+   walkfix, structure); this file only sorts the finished parts into steps, so new lesson parts need a line in vcStepOf.
+   Built in LAST (after brand.js, see buildpage.py). Styles in classroom.css. */
+
+const VC = {key:'', step:'watch'};
+const VC_STEPS = [
+  ['watch', 'video', ['Watch', 'Ver'], ['Video, captions and transcript', 'Video, subtítulos y transcripción']],
+  ['learn', 'book', ['Learn', 'Aprender'], ['The lesson, examples and key terms', 'La lección, ejemplos y términos']],
+  ['see', 'picture', ['See it', 'Visual'], ['Diagrams, the idea map and study aids', 'Diagramas, mapa de ideas y apoyos']],
+  ['check', 'quiz', ['Check', 'Comprobar'], ['Quick check and practice', 'Comprobación y práctica']],
+  ['apply', 'apply', ['Apply', 'Aplicar'], ['Do the task and finish the lesson', 'Haz la tarea y termina la lección']],
+  ['notes', 'pencil', ['Notes', 'Notas'], ['My notes, explain it back, sources', 'Mis notas, explícalo, fuentes']]
+];
+const vcName = k => { const s = VC_STEPS.find(x => x[0] === k); return s ? tx(s[2][0], s[2][1]) : k; };
+
+/* Which step a part of the lesson belongs to. Unknown parts go to Learn. */
+function vcStepOf(el){
+  const id = el.id || '', cl = el.classList, h = ((el.querySelector(':scope > h2, :scope > summary, :scope > header h2, :scope > h3') || {}).textContent || '').trim();
+  if (el.tagName === 'H1' || cl.contains('vc-eyebrow')) return null;
+  if (cl.contains('askai')) return 'hide';
+  if (cl.contains('preview') || cl.contains('wf-prev') || id === 'speak' || id === 'watch' || cl.contains('watch') || cl.contains('goals') || cl.contains('objective') || cl.contains('mastery-banner') || cl.contains('mb')) return 'watch';
+  if (el.tagName === 'FIGURE' || cl.contains('aids')) return 'see';
+  if (id === 'qc' || id === 'think' || /^(Practice exercises|Ejercicios de práctica|Quick check|Comprobación rápida)/i.test(h)) return 'check';
+  if (/^(Apply it|Aplícalo)/i.test(h) || cl.contains('clear') || id === 'clear') return 'apply';
+  if ((cl.contains('row') && el.querySelector('[data-act="toggleLesson"], [data-act="startSet"]')) || (el.tagName === 'P' && (cl.contains('tiny') || el.querySelector('[data-act*="eport"], [data-act*="Report"]')))) return 'apply';
+  if (/^(Sources and further reading|Fuentes)/i.test(h)) return 'notes';
+  return 'learn';
+}
+
+function vcBuild(){
+  const m = location.hash.match(/^#lesson-(.+)-(\d+)$/); if (!m) { document.body.classList.remove('vc-on'); return; }
+  const c = bySlug(decodeURIComponent(m[1])), i = +m[2], main = $('#main'), art = main && main.querySelector(':scope > article.band.reading');
+  if (!c || !art || !c.lessons || !c.lessons[i] || main.querySelector('.vc')) return;
+  const key = c.id + ':' + i, l = c.lessons[i];
+  if (VC.key !== key) { VC.key = key; VC.step = 'watch'; }
+  const panes = {}; VC_STEPS.forEach(([k]) => { panes[k] = []; });
+  [...art.children].forEach(el => { const k = vcStepOf(el); if (k === 'hide') el.hidden = true; else if (k) panes[k].push(el); });
+  /* The extras that walkfix folded under the lesson (tutor, explain it back, my notes) belong in Notes, open. */
+  const ex = main.querySelector(':scope > details.wf-extras');
+  if (ex) { [...ex.children].filter(x => x.tagName !== 'SUMMARY').forEach(x => { x.classList.remove('band'); panes.notes.push(x); }); ex.remove(); }
+  /* Watch opens like the start of class: the video first, then what you will learn, then the 60-second preview and Listen. */
+  const wOrd = el => el.id === 'watch' || el.classList.contains('watch') ? 0 : el.classList.contains('goals') || el.classList.contains('objective') ? 1 : 2;
+  panes.watch.sort((a, b) => wOrd(a) - wOrd(b));
+  const steps = VC_STEPS.filter(([k]) => panes[k].length);
+  if (!steps.find(s => s[0] === VC.step)) VC.step = steps[0][0];
+  const all = !!S.vcAll, sp = typeof tutorSpec === 'function' ? tutorSpec(c, l) : 'academic', tn = typeof specName === 'function' ? specName(sp) : tx('AI tutor', 'Tutor de IA');
+
+  /* Classroom frame: eyebrow + steps inside the article, the tutor and support rail beside it. */
+  const h1 = art.querySelector(':scope > h1');
+  const strip = `<nav class="vc-steps noprint" aria-label="${esc(tx('Lesson steps', 'Pasos de la lección'))}">${steps.map(([k, ic, t, d], n) => `<button type="button" class="vc-step${!all && k === VC.step ? ' on' : ''}" data-act="vcStep" data-s="${k}"${!all && k === VC.step ? ' aria-current="step"' : ''} title="${esc(tx(d[0], d[1]))}"><span class="vc-n" aria-hidden="true">${n + 1}</span>${ico(ic)}<span class="vc-t">${esc(tx(t[0], t[1]))}</span></button>`).join('')}</nav>`;
+  h1.insertAdjacentHTML('beforebegin', `<p class="vc-eyebrow">${ico('teach')}<span>${esc(tx('McLearn Virtual Classroom', 'Aula virtual McLearn'))}</span></p>`);
+  h1.insertAdjacentHTML('afterend', strip);
+  let after = art.querySelector(':scope > .vc-steps');
+  steps.forEach(([k, ic, t, d], n) => {
+    const sec = document.createElement('section'); sec.className = 'vc-pane'; sec.dataset.step = k; sec.id = 'vc-' + k; sec.setAttribute('aria-labelledby', 'vch-' + k);
+    sec.hidden = !all && k !== VC.step;
+    sec.innerHTML = `<h2 class="vc-h" id="vch-${k}" tabindex="-1"><span class="vc-n" aria-hidden="true">${n + 1}</span>${esc(tx(t[0], t[1]))}<small>${esc(tx(d[0], d[1]))}</small></h2>`;
+    panes[k].forEach(el => sec.appendChild(el));
+    const prev = steps[n - 1], next = steps[n + 1];
+    const nextL = i + 1 < c.lessons.length ? `<a class="btn vc-go" href="#lesson-${c.slug}-${i + 1}">${esc(tx('Next lesson', 'Siguiente lección'))}${ico('next')}</a>` : `<a class="btn vc-go" href="#practice-${c.slug}">${esc(tx('Practice this course', 'Practicar este curso'))}${ico('next')}</a>`;
+    if (!all) sec.insertAdjacentHTML('beforeend', `<div class="vc-foot noprint">${prev ? `<button type="button" class="btn quiet" data-act="vcStep" data-s="${prev[0]}" data-f="1">${ico('back')}<span>${esc(tx('Back', 'Atrás'))}: ${esc(tx(prev[2][0], prev[2][1]))}</span></button>` : '<span></span>'}
+      ${next ? `<button type="button" class="btn vc-go" data-act="vcStep" data-s="${next[0]}" data-f="1"><span>${esc(tx('Next', 'Siguiente'))}: ${esc(tx(next[2][0], next[2][1]))}</span>${ico('next')}</button>` : nextL}</div>`);
+    after.after(sec); after = sec;
+  });
+  art.insertAdjacentHTML('beforeend', `<p class="vc-all noprint"><button type="button" class="link small" data-act="vcAll">${esc(all ? tx('Show one step at a time', 'Mostrar un paso a la vez') : tx('Show the whole lesson on one page', 'Mostrar toda la lección en una página'))}</button></p>`);
+
+  /* Wrong quick-check answers on this lesson, for "Explain my wrong answer". */
+  const wrong = (l.quiz || []).map((q, k) => ({q, k, p:LQ[key + ':' + k]})).filter(x => x.p !== undefined && x.p !== x.q.answer);
+  const chips = [[tx('Explain this lesson more simply', 'Explícame esta lección más fácil'), 'simple'], [tx('Give me another example', 'Dame otro ejemplo'), 'example'], [tx('Quiz me on this lesson', 'Hazme preguntas de esta lección'), 'quiz'], [tx('What do the key terms mean?', '¿Qué significan los términos clave?'), 'terms']];
+  if (wrong.length) chips.unshift([tx('Explain my wrong answer', 'Explica mi respuesta incorrecta'), 'wrong']);
+  const rail = `<aside class="vc-rail noprint" aria-label="${esc(tx('Classroom help', 'Ayuda del aula'))}">
+    <section class="vc-card vc-tutor" aria-labelledby="vct"><p class="vc-badge">${esc(tx('AI · available any time', 'IA · disponible siempre'))}</p>
+      <h2 id="vct">${ico('chat')}<span>${esc(tx(`Ask your ${tn}`, `Pregunta a tu ${tn}`))}</span></h2>
+      <p class="small muted">${esc(tx('Answers from this lesson. Ask a question, get it explained another way, or practice what you just learned.', 'Responde con esta lección. Pregunta, pide otra explicación o practica lo que aprendiste.'))}</p>
+      <div class="vc-chips">${chips.map(([t, k]) => `<button type="button" class="chip" data-act="vcAsk" data-k="${k}">${esc(t)}</button>`).join('')}</div>
+      <form data-form="vcAsk" class="vc-ask"><label class="sr" for="vcq">${esc(tx(`Ask your ${tn} about this lesson`, `Pregunta a tu ${tn} sobre esta lección`))}</label><input id="vcq" name="q" maxlength="600" autocomplete="off" placeholder="${esc(tx('Type a question…', 'Escribe una pregunta…'))}"><button class="btn sm">${esc(tx('Ask', 'Preguntar'))}</button></form>
+      <p class="tiny muted">${esc(tx('The tutor is AI, not a person, and can be wrong: check it against the lesson. It says when it is not sure.', 'El tutor es IA, no una persona, y puede equivocarse: compáralo con la lección. Dice cuando no está seguro.'))}</p></section>
+    <section class="vc-card vc-support" aria-labelledby="vcs"><h2 id="vcs">${ico('help')}<span>${esc(tx('Learner support', 'Apoyo al estudiante'))}</span></h2>
+      <ul class="vc-help">
+        <li><button type="button" class="vc-li" data-act="vcRole" data-r="teacher">${ico('account')}<span><b>${esc(tx('My teacher', 'Mi maestro'))}</b><small>${esc(tx('A real person, through your class. Answers when online.', 'Una persona real, por tu clase. Responde cuando esté en línea.'))}</small></span></button></li>
+        <li><button type="button" class="vc-li" data-act="vcRole" data-r="counselor">${ico('calendar')}<span><b>${esc(tx('Study counselor assistant', 'Asistente de estudio'))}</b><small>${esc(tx('AI: your pace, schedule and next step.', 'IA: tu ritmo, horario y siguiente paso.'))}</small></span></button></li>
+        <li><button type="button" class="vc-li" data-act="vcRole" data-r="advisor">${ico('compass')}<span><b>${esc(tx('Career counselor assistant', 'Asistente de carrera'))}</b><small>${esc(tx('AI: courses, careers and official requirements.', 'IA: cursos, carreras y requisitos oficiales.'))}</small></span></button></li>
+        <li><a class="vc-li vc-urgent" href="#gethelp">${ico('flag')}<span><b>${esc(tx('Get help', 'Obtener ayuda'))}</b><small>${esc(tx('Crisis, health and disability help outside McLearn.', 'Ayuda en crisis, salud y discapacidad fuera de McLearn.'))}</small></span></a></li>
+      </ul></section></aside>`;
+  const wrap = document.createElement('div'); wrap.className = 'vc' + (all ? ' vc-allon' : '');
+  art.before(wrap); wrap.appendChild(art); wrap.insertAdjacentHTML('beforeend', rail);
+  document.body.classList.add('vc-on');
+}
+
+/* Ask the tutor: the help chat opens on the Tutor role, using this lesson, and the question is sent. */
+function vcAskText(k){
+  const m = location.hash.match(/^#lesson-(.+)-(\d+)$/), c = m && bySlug(decodeURIComponent(m[1])), i = m ? +m[2] : 0, l = c && c.lessons[i]; if (!l) return '';
+  if (k === 'simple') return tx(`Explain "${l.title}" more simply, like you are talking to a beginner.`, `Explica "${l.title}" de forma más sencilla, como para alguien que empieza.`);
+  if (k === 'example') return tx(`Give me another real-life example of the main idea in "${l.title}".`, `Dame otro ejemplo de la vida real de la idea principal de "${l.title}".`);
+  if (k === 'quiz') return tx(`Quiz me with one question about "${l.title}", then tell me if my answer is right.`, `Hazme una pregunta sobre "${l.title}" y luego dime si mi respuesta es correcta.`);
+  if (k === 'terms') return tx(`What do the key terms in "${l.title}" mean, in plain words?`, `¿Qué significan los términos clave de "${l.title}", en palabras sencillas?`);
+  if (k === 'wrong') { const key = c.id + ':' + i, w = (l.quiz || []).map((q, n) => ({q, p:LQ[key + ':' + n]})).find(x => x.p !== undefined && x.p !== x.q.answer); if (!w) return '';
+    return tx(`I got this quick-check question wrong: "${w.q.q}" I chose "${w.q.choices[w.p]}". Why is "${w.q.choices[w.q.answer]}" right, and what did I miss?`, `Fallé esta pregunta: "${w.q.q}" Elegí "${w.q.choices[w.p]}". ¿Por qué "${w.q.choices[w.q.answer]}" es la correcta y qué me faltó?`); }
+  return '';
+}
+function vcOpen(role, text){
+  if (typeof hdShow !== 'function') { location.hash = 'studyhelp'; return; }
+  HD.role = role; HD.useCtx = true; if (typeof hdKeep === 'function') hdKeep();
+  hdShow(true, !text); if (text) hdSend(text);
+}
+Object.assign(A, {
+  vcStep(b){ const k = b.dataset.s; VC.step = k;
+    if (S.vcAll) { const t = document.getElementById('vc-' + k); if (t) { t.scrollIntoView({block:'start'}); const h = t.querySelector('.vc-h'); if (h) h.focus({preventScroll:true}); } return; }
+    document.querySelectorAll('#main .vc-pane').forEach(p => { p.hidden = p.dataset.step !== k; });
+    document.querySelectorAll('#main .vc-step').forEach(s => { const on = s.dataset.s === k; s.classList.toggle('on', on); on ? s.setAttribute('aria-current', 'step') : s.removeAttribute('aria-current'); });
+    const strip = document.querySelector('#main .vc-steps'), h = document.getElementById('vch-' + k);
+    if (b.dataset.f && strip) strip.scrollIntoView({block:'start'});
+    if (h) h.focus({preventScroll:!b.dataset.f}); },
+  vcAll(){ S.vcAll = !S.vcAll; save(); redraw(); },
+  vcAsk(b){ const t = vcAskText(b.dataset.k); if (t) vcOpen('tutor', t); },
+  vcRole(b){ vcOpen(b.dataset.r, ''); }
+});
+document.addEventListener('submit', e => { const f = e.target; if (!f.dataset || f.dataset.form !== 'vcAsk') return; e.preventDefault(); const q = (f.q.value || '').trim(); if (!q) { f.q.focus(); return; } f.q.value = ''; vcOpen('tutor', q); });
+/* A link or "jump" to a part of the lesson (for example #qc) opens the step that holds it first. */
+document.addEventListener('click', e => { const a = e.target.closest('#main .vc a[href^="#"]:not([href^="#lesson-"]):not([href^="#gethelp"])'); if (!a) return;
+  const t = document.getElementById(a.getAttribute('href').slice(1)), pane = t && t.closest('.vc-pane'); if (pane && pane.hidden) { e.preventDefault(); A.vcStep({dataset:{s:pane.dataset.step}}); t.scrollIntoView({block:'start'}); } }, true);
+const _jumpVC = A.jump;
+A.jump = b => { const el = document.getElementById(b.dataset.id), pane = el && el.closest('.vc-pane'); if (pane && pane.hidden) A.vcStep({dataset:{s:pane.dataset.step}}); _jumpVC(b); };
+addEventListener('beforeprint', () => document.querySelectorAll('#main .vc-pane[hidden]').forEach(p => { p.hidden = false; p.dataset.ph = '1'; }));
+addEventListener('afterprint', () => document.querySelectorAll('#main .vc-pane[data-ph]').forEach(p => { p.hidden = p.dataset.step !== VC.step; delete p.dataset.ph; }));
+AFTER.push(() => { try { vcBuild(); } catch (e) { if (window.console) console.error('classroom', e); } });
+
+/* ===================== Get help (#gethelp) =====================
+   Referral page: McLearn is a learning platform, so it refers learners to real, free services for anything outside
+   its role. Numbers checked 2026-12-13 against each service's own site or SAMHSA/VA pages. Recheck each year:
+   these change (the 988 LGBTQ+ youth option ended in July 2025, so it is not listed). */
+const GH_DATE = '2026-12-13';
+const GH = [
+  {id:'now', t:['Right now: crisis or danger', 'Ahora mismo: crisis o peligro'], urgent:true, items:[
+    ['911', ['Emergency: someone is in danger or badly hurt', 'Emergencia: alguien está en peligro o gravemente herido'], 'tel:911', ['Call 911', 'Llama al 911']],
+    ['988 Suicide and Crisis Lifeline', ['Free, 24/7, for anyone in emotional distress or thinking about suicide. Call or text 988, or chat online. Spanish: press 2, or text AYUDA to 988. Veterans: press 1.', 'Gratis, 24/7, para cualquier persona en crisis emocional o con pensamientos de suicidio. Llama o envía un texto al 988, o chatea en línea. En español: marca 2 o envía AYUDA al 988. Veteranos: marca 1.'], 'https://988lifeline.org/', ['Chat online or learn more', 'Chatea en línea o infórmate'], 'tel:988'],
+    ['Crisis Text Line', ['Free, 24/7 text support with a trained volunteer. Text HOME to 741741.', 'Apoyo gratis por texto, 24/7. Envía HOME (o AYUDA en español) al 741741.'], 'https://www.crisistextline.org/', ['Visit Crisis Text Line', 'Visitar Crisis Text Line']],
+    ['Childhelp National Child Abuse Hotline', ['If a child or teen is being hurt or is not safe: 1-800-422-4453, 24/7.', 'Si un niño o adolescente sufre daño o no está seguro: 1-800-422-4453, 24/7.'], 'https://www.childhelphotline.org/', ['Visit Childhelp', 'Visitar Childhelp'], 'tel:18004224453'],
+    ['National Domestic Violence Hotline', ['1-800-799-7233, text START to 88788, or chat online. 24/7.', '1-800-799-7233, envía START al 88788 o chatea en línea. 24/7.'], 'https://www.thehotline.org/', ['Visit the Hotline', 'Visitar la línea'], 'tel:18007997233'],
+    ['Poison Help', ['Poisoning or a medicine mistake: 1-800-222-1222, 24/7.', 'Intoxicación o error con medicinas: 1-800-222-1222, 24/7.'], 'tel:18002221222', ['Call Poison Help', 'Llamar a Poison Help']]]},
+  {id:'mind', t:['Mental health and substance use', 'Salud mental y uso de sustancias'], items:[
+    ['SAMHSA National Helpline', ['Free, confidential treatment referral and information, 24/7, English and Spanish: 1-800-662-4357. It refers you to local help; it is not counseling.', 'Referencias gratis y confidenciales, 24/7, en inglés y español: 1-800-662-4357. Te conecta con ayuda local; no es consejería.'], 'https://www.samhsa.gov/find-help/helplines/national-helpline', ['Visit SAMHSA', 'Visitar SAMHSA'], 'tel:18006624357'],
+    ['NAMI HelpLine', ['Information and support about mental health, Monday to Friday, 10 a.m. to 10 p.m. Eastern: 1-800-950-6264, or text "helpline" to 62640.', 'Información y apoyo sobre salud mental, lunes a viernes, 10 a.m. a 10 p.m. hora del Este: 1-800-950-6264.'], 'https://www.nami.org/support-education/nami-helpline/', ['Visit NAMI', 'Visitar NAMI'], 'tel:18009506264']]},
+  {id:'health', t:['Health care', 'Atención médica'], items:[
+    ['Find a Health Center (HRSA)', ['Community health centers near you. Fees are based on income, and you can get care even if you cannot pay.', 'Centros de salud comunitarios cerca de ti. El costo depende de tus ingresos y te atienden aunque no puedas pagar.'], 'https://findahealthcenter.hrsa.gov/', ['Find a health center', 'Buscar un centro de salud']],
+    ['211', ['Local help with food, housing, bills, health care and more. Call or text 211.', 'Ayuda local con comida, vivienda, cuentas, salud y más. Llama o envía un texto al 211.'], 'https://www.211.org/', ['Visit 211', 'Visitar 211'], 'tel:211']]},
+  {id:'access', t:['Disability and accommodations', 'Discapacidad y adaptaciones'], items:[
+    [['Your school or college', 'Tu escuela o universidad'], ['For testing or class accommodations, contact your school\'s 504 coordinator, special education office or college disability services office. For a test like Praxis, ACT or SAT, request accommodations from the test maker well before test day.', 'Para adaptaciones en clases o exámenes, contacta al coordinador 504, la oficina de educación especial o la oficina de servicios para discapacidad de tu universidad. Para Praxis, ACT o SAT, pide adaptaciones al organizador del examen con tiempo.'], '#testday', ['Test-day toolkit', 'Kit para el día del examen']],
+    ['ADA National Network', ['Free, confidential answers about the Americans with Disabilities Act: 1-800-949-4232.', 'Respuestas gratis y confidenciales sobre la ley ADA: 1-800-949-4232.'], 'https://adata.org/', ['Visit the ADA National Network', 'Visitar ADA National Network'], 'tel:18009494232'],
+    ['Job Accommodation Network (JAN)', ['Free, confidential guidance on workplace accommodations: 1-800-526-7234.', 'Orientación gratis y confidencial sobre adaptaciones en el trabajo: 1-800-526-7234.'], 'https://askjan.org/', ['Visit JAN', 'Visitar JAN'], 'tel:18005267234'],
+    ['Parent Center Hub', ['Find the free parent training and information center for families of children with disabilities in your state.', 'Encuentra el centro gratuito de información para familias de niños con discapacidad en tu estado.'], 'https://www.parentcenterhub.org/find-your-center/', ['Find my parent center', 'Buscar mi centro']]]}
+];
+/* Human roles McLearn plans. They are shown as roles only: no one is named until a real, qualified person is hired,
+   and then their name and qualifications go here (staff: [{name, role, qual}]) and nowhere else first. */
+const STAFF_ROLES = [
+  [['Academic and career counselors', 'Consejeros académicos y de carrera'], ['Help learners discover interests, choose courses, understand career pathways and build an education plan.', 'Ayudan a descubrir intereses, elegir cursos, entender rutas profesionales y armar un plan.']],
+  [['Teachers', 'Maestros'], ['Deliver structured lessons, explain concepts, monitor understanding and support learner growth.', 'Dan lecciones estructuradas, explican, revisan la comprensión y apoyan el avance.']],
+  [['Instructors', 'Instructores'], ['Specialized training, demonstrations, practical exercises and technical instruction.', 'Formación especializada, demostraciones, ejercicios prácticos e instrucción técnica.']],
+  [['Professors and subject-matter experts', 'Profesores y expertos en la materia'], ['Advanced instruction, academic depth, research-based explanations and subject expertise.', 'Instrucción avanzada, profundidad académica y explicaciones basadas en investigación.']]
+];
+const STAFF = [];
+I.lifebuoy = '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/><path d="M5.6 5.6l3.6 3.6M14.8 14.8l3.6 3.6M18.4 5.6l-3.6 3.6M9.2 14.8l-3.6 3.6"/>';
+NAV.push(['gethelp', 'Get help']);
+const ghName = n => Array.isArray(n) ? tx(n[0], n[1]) : n;
+const ghExt = h => /^https?:/.test(h);
+V.gethelp = () => `<header class="pagehead gh-head"><h1 tabindex="-1">${esc(tx('Get help', 'Obtener ayuda'))}</h1>
+  <p class="lead muted">${esc(tx('McLearn helps you learn. For anything outside learning, these free services have trained people ready to help.', 'McLearn te ayuda a aprender. Para todo lo demás, estos servicios gratuitos tienen personas capacitadas para ayudarte.'))}</p></header>
+  <div class="gh-now" role="note"><b>${esc(tx('If you or someone else is in danger, call 911 now. If you are thinking about suicide or are in crisis, call or text 988.', 'Si tú u otra persona está en peligro, llama al 911 ahora. Si piensas en el suicidio o estás en crisis, llama o envía un texto al 988.'))}</b>
+    <div class="row"><a class="btn" href="tel:911">${esc(tx('Call 911', 'Llamar al 911'))}</a><a class="btn" href="tel:988">${esc(tx('Call 988', 'Llamar al 988'))}</a><a class="btn quiet" href="sms:988">${esc(tx('Text 988', 'Texto al 988'))}</a></div></div>
+  ${GH.map(g => `<section class="sec gh-sec${g.urgent ? ' gh-urgent' : ''}" aria-labelledby="gh-${g.id}"><h2 id="gh-${g.id}">${esc(tx(g.t[0], g.t[1]))}</h2><div class="gh-grid">
+    ${g.items.filter(x => !(g.urgent && x[2] === 'tel:911')).map(([n, d, href, label, tel]) => `<article class="tile gh-item"><b>${esc(ghName(n))}</b><span class="small">${esc(tx(d[0], d[1]))}</span>
+      <span class="row">${tel ? `<a class="btn sm" href="${esc(tel)}">${esc(tx('Call', 'Llamar'))}</a>` : ''}<a class="btn sm ${tel ? 'quiet' : ''}" href="${esc(href)}"${ghExt(href) ? ' target="_blank" rel="noopener"' : ''}>${esc(tx(label[0], label[1]))}${ghExt(href) ? `<span class="sr"> ${esc(tx('(opens in a new tab)', '(se abre en una pestaña nueva)'))}</span>` : ''}</a></span></article>`).join('')}</div></section>`).join('')}
+  <section class="sec" aria-labelledby="gh-mc"><h2 id="gh-mc">${esc(tx('Help inside McLearn', 'Ayuda dentro de McLearn'))}</h2><div class="gh-grid">
+    <article class="tile gh-item"><b>${esc(tx('AI tutor and study helpers', 'Tutor y ayudas de estudio con IA'))}</b><span class="small">${esc(tx('Any hour, on every screen. They are AI, not people, and they answer from your course.', 'A cualquier hora, en cada pantalla. Son IA, no personas, y responden con tu curso.'))}</span><span class="row"><button class="btn sm" data-act="vcRole" data-r="tutor">${esc(tx('Open the help chat', 'Abrir el chat de ayuda'))}</button></span></article>
+    <article class="tile gh-item"><b>${esc(tx('My teacher', 'Mi maestro'))}</b><span class="small">${esc(tx('A real person, if you joined a class. Teachers answer when they are next online.', 'Una persona real, si te uniste a una clase. Responde cuando esté en línea.'))}</span><span class="row"><button class="btn sm quiet" data-act="vcRole" data-r="teacher">${esc(tx('Message my teacher', 'Escribir a mi maestro'))}</button></span></article>
+    <article class="tile gh-item"><b>${esc(tx('Live tutoring or a class', 'Tutoría en vivo o una clase'))}</b><span class="small">${esc(tx('Ask McLearn Media. Arranged by request and not guaranteed.', 'Pídelo a McLearn Media. Se organiza por solicitud y no está garantizado.'))}</span><span class="row"><a class="btn sm quiet" href="#request">${esc(tx('Send a request', 'Enviar una solicitud'))}</a></span></article>
+    <article class="tile gh-item"><b>${esc(tx('A problem with a lesson or the app', 'Un problema con una lección o la app'))}</b><span class="small">${esc(tx('Report it from the lesson, or read how every part of McLearn works.', 'Repórtalo desde la lección o lee cómo funciona McLearn.'))}</span><span class="row"><a class="btn sm quiet" href="#help">${esc(tx('Help and how-to', 'Ayuda y guía'))}</a></span></article></div></section>
+  <section class="sec" aria-labelledby="gh-staff"><h2 id="gh-staff">${esc(tx('McLearn staff', 'Personal de McLearn'))}</h2>
+    ${STAFF.length ? `<ul class="list">${STAFF.map(s => `<li><b>${esc(s.name)}</b>, ${esc(s.role)}<br><span class="small muted">${esc(s.qual)}</span></li>`).join('')}</ul>`
+      : `<p class="muted">${esc(tx('These roles are planned. They are not staffed yet, so no one is available through them today. When real, qualified people join, their names and qualifications will be listed here.', 'Estos puestos están planeados. Aún no hay personal, así que hoy nadie atiende por ellos. Cuando se unan personas reales y calificadas, sus nombres y credenciales aparecerán aquí.'))}</p>`}
+    <div class="gh-grid">${STAFF_ROLES.map(([n, d]) => `<article class="tile gh-item gh-role"><b>${esc(tx(n[0], n[1]))}</b><span class="small muted">${esc(tx(d[0], d[1]))}</span><span class="pill tiny">${esc(STAFF.length ? '' : tx('Not staffed yet', 'Aún sin personal'))}</span></article>`).join('')}</div></section>
+  <p class="tiny muted">${esc(tx(`McLearn is not a crisis, medical, mental-health or legal service. Phone numbers checked ${GH_DATE}; services can change, so confirm on their websites. Outside the United States, contact your local emergency number.`, `McLearn no es un servicio de crisis, médico, de salud mental ni legal. Números revisados el ${GH_DATE}; pueden cambiar, así que confírmalos en sus sitios. Fuera de Estados Unidos, llama al número de emergencias local.`))}</p>`;
+
+/* Multimedia standard audit, used by tests/media_report.js (COURSE-STANDARD.md): what each course's lessons carry. */
+window.vcMediaAudit = async () => {
+  let media = {}; try { media = await (await fetch('media.json')).json(); } catch (e) {}
+  const out = [];
+  for (const c0 of courses) {
+    const pr = typeof ensureFull === 'function' ? ensureFull(c0) : null; if (pr) await pr.catch(() => {});
+    const c = byId(c0.id); if (!c || !c.lessons || !c.lessons.length) continue;
+    const L = c.lessons, n = L.length, cnt = f => L.filter(f).length, pics = L.map((l, i) => window.lessonPictures ? window.lessonPictures(c, i).filter(x => !x.map) : []);
+    out.push({id:c.id, title:c.title, n, withPic:pics.filter(a => a.length).length, pics:pics.flat().length,
+      example:cnt(l => l.example), quiz:cnt(l => l.quiz && l.quiz.length), teach:cnt(l => l.teach || l.talk),
+      official:(typeof OFFICIAL_VIDEOS !== 'undefined' && OFFICIAL_VIDEOS[c.id] || []).length, own:Object.keys(media).filter(k => k === c.id || k.startsWith(c.id + ':')).length, spec:specName(tutorSpec(c, null))});
+  }
+  return out;
+};
 
 
 /* ===================== Boot ===================== */
