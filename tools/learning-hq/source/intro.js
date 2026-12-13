@@ -17,6 +17,12 @@
       learn/media.json on GitHub. Learners then hear your recording, with the device voice still offered as a backup.
       For a Spanish recording use the "Spanish intro recording" box. */
 const INTROS = {
+  ministry:{en:`Welcome to Ministry and Preaching, a McLearn Media course in the School of Humanities and Life.
+It is for anyone sensing a call to ministry, licensed and lay ministers, deacons, chaplains in training and people preparing for their church's licensing or ordination process.
+Six units take you from testing your call, ordination paths and theological education, through reading and interpreting Scripture, writing and delivering sermons, and pastoral care in illness, grief and crisis, to leading worship and a congregation, church money and the law, ethics, safeguarding and caring for yourself.
+Every lesson has a worked example, practice questions with answers, a quick check and a task for your portfolio. The capstone asks you to build a ministry portfolio with a full sermon, a pastoral care plan and your development plan.
+The course respects every Christian tradition and describes differences fairly. One honest note: this course is study, not ordination. Only your church or religious body can license or ordain you. Finishing the course earns a McLearn Course Completion Record.`},
+
   hvac:{en:`Welcome to HVAC Training, a McLearn Media course in the School of Skilled Trades.
 It is for future heating and air technicians, helpers, career changers and anyone getting ready for the EPA Section 608 exam or a state HVAC license.
 Six units take you from safety and the science of comfort, through the refrigeration cycle and the EPA 608 rules, electrical controls, furnaces and heat pumps, airflow, indoor air quality and installation, to service calls, commercial systems and the business side of the trade.

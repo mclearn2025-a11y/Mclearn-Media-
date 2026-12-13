@@ -1563,4 +1563,21 @@ People trust leaders whose actions match their stated standards.`,
       }
     ]
   }
+  ,
+  {
+    id:"ministry",
+    division:"original",
+    category:"Faith and ministry",
+    title:"Ministry and Preaching: Foundations for Pastoral Service",
+    description:"A complete McLearn Media course for people sensing a call to ministry, licensed and lay ministers, deacons, chaplains in training, and anyone preparing for a church's licensing or ordination process. Six units cover discerning a call, ordination and licensing across traditions, theological education and the minister's spiritual life; how the Bible came to us, study tools and interpreting every kind of biblical writing; sermon forms, finding a central idea, structure, illustration, application, delivery and preaching traditions; listening, hospital and hospice visits, grief and funerals, crisis and mental health, and marriage preparation; worship and sacraments, church governance, discipleship and volunteers, church money, clergy taxes and the law, and outreach and chaplaincy; and ethics, safeguarding, burnout, officiating and a capstone ministry portfolio. Respectful across Christian traditions. Preparation only: McLearn does not ordain, license or endorse anyone.",
+    level:"Beginner to Intermediate",
+    duration:18,
+    lessons:[
+      {
+        title:"What ministry is and understanding a call",
+        content:"Ministry means service. In the New Testament, the Greek word diakonia, often translated ministry, describes everything from waiting tables to proclaiming the gospel. Every Christian tradition teaches that all believers are called to serve, and most also set apart some people for public, recognized leadership: pastors, priests, ministers, elders, deacons, chaplains and evangelists. This course is about preparing for that recognized, public kind of ministry, especially preaching and pastoral care.",
+        objective:"Describe the main kinds of Christian ministry and explain how churches commonly help a person test an inner sense of calling through prayer, community, gifts and experience."
+      }
+    ]
+  }
 ];

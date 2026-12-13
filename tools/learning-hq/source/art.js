@@ -189,6 +189,11 @@ const COVERS = {
     <path d="M40 120h50l12-26 16 52 14-34 10 8h32" ${WS} stroke-width="4" opacity=".7"/>
     <path d="M262 120h28l10-18 14 36 10-18h36" ${WS} stroke-width="4" opacity=".7"/>
     ${[[70,40],[330,46],[350,170],[52,172]].map(([x,y], i) => `<circle cx="${x}" cy="${y}" r="${5 + i % 2 * 4}" ${W} opacity=".55"/>`).join('')}`},
+  ministry:{c:['#2a1a12','#6b4226'], a:'#f2c46d', code:'McLearn Original', art:a => `
+    <rect x="186" y="36" width="28" height="120" rx="4" fill="${a}" opacity=".92"/><rect x="146" y="70" width="108" height="26" rx="4" fill="${a}" opacity=".92"/>
+    <g ${WS} stroke-width="5" opacity=".6"><path d="M60 170c30-14 70-14 100 0 30-14 70-14 100 0"/><path d="M160 170v-40"/></g>
+    <g ${W} opacity=".35"><rect x="290" y="96" width="70" height="80" rx="6"/></g>
+    <g ${WS} stroke-width="3" opacity=".7"><path d="M304 116h42M304 130h42M304 144h30"/></g>`},
   autism:{c:['#0f2f4a','#2a7f9e'], a:'#ffd36e', code:'McLearn Original', art:a => `
     <g fill="none" stroke-width="12" stroke-linecap="round" opacity=".95">
       <path d="M200 100c-30-46-96-46-96 0s66 46 96 0 96-46 96 0-66 46-96 0" stroke="${a}"/>

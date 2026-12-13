@@ -270,6 +270,7 @@ const ES_COURSES = {
   management:{title:'Acelerador de gestión avanzada', tagline:'Dirige todo el negocio: finanzas, operaciones, personas, cambio y coaching para gerentes con experiencia.'},
   civil_service:{title:'Preparación para exámenes de servicio civil: empleos federales, estatales y locales', tagline:'Prepárate para los exámenes de empleos de gobierno en todos los niveles y conoce las licencias que piden.'},
   cna:{title:'Asistente de enfermería (CNA): examen y carrera', tagline:'Prepárate para el examen estatal de asistente de enfermería y para tu primer trabajo en salud.'},
+  ministry:{title:'Ministerio y predicación: fundamentos para el servicio pastoral', tagline:'Prepárate para el ministerio correctamente: discernir tu llamado, leer bien las Escrituras, preparar y predicar sermones, cuidar a las personas en crisis, dirigir la adoración y la iglesia, y servir con integridad.'},
   autism:{title:'Comprender y vivir con autismo', tagline:'Qué es el autismo, lo que la mayoría no sabe y cómo apoyar a las personas autistas en cada etapa.'},
   black_history:{title:'Historia negra: Antes de Adán, más allá de las cadenas', tagline:'La historia de los pueblos africanos y de la diáspora, desde los orígenes humanos hasta hoy.'},
 };
