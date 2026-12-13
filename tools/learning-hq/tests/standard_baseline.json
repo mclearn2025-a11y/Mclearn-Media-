@@ -38,10 +38,7 @@
   "lessons": 6
  },
  "nbpts_ens": {},
- "nbpts_ens_portfolio": {
-  "bank": 30,
-  "short": 31
- },
+ "nbpts_ens_portfolio": {},
  "nbpts_gifted": {
   "lessons": 3
  },

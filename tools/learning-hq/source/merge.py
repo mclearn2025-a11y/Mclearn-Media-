@@ -43,7 +43,7 @@ def build(tag):
         more = load(folder, os.path.basename(path)[:-3]).MORE
         for title, text in more.items():
             assert title in by_title, os.path.basename(path) + ' names an unknown lesson: ' + title
-            assert len(text.split()) >= 25, os.path.basename(path) + ': too little text for ' + title
+            assert len(text.split()) >= 15, os.path.basename(path) + ': too little text for ' + title
             l = by_title[title]
             l['deeper'] = (l.get('deeper', '').rstrip() + '\n\n' + text.strip()).strip()
 

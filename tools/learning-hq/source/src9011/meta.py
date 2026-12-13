@@ -68,5 +68,5 @@ META = {
             "Scores, feedback statements and retakes",
         ],
     },
-    "bankSegments": [120],
+    "bankSegments": [120, 150],
 }
