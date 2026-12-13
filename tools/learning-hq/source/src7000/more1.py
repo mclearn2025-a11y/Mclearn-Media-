@@ -46,7 +46,7 @@ Using the formula sheet well. Before the test, look at a sample formula sheet so
 
 Answer choices as clues. Wrong choices are often the results of common mistakes: using the wrong operation, stopping one step early or skipping a unit conversion. If your answer matches a choice, check whether you made one of those mistakes before moving on.
 
-Try it. A room is 12 feet by 15 feet. Carpet costs $3.50 per square foot. What is the cost? Area: 12 × 15 = 180 square feet. Cost: 180 × $3.50 = $630. An answer of $94.50 would come from using the perimeter (54 feet) instead of the area.""",
+Try it. A room is 12 feet by 15 feet. Carpet costs $3.50 per square foot. What is the cost? Area: 12 × 15 = 180 square feet. Cost: 180 × $3.50 = $630. An answer of $189 would come from using the perimeter (54 feet) instead of the area: 54 × $3.50 = $189.""",
 "Multi-step problems and best-deal decisions (level 5)": """Comparing options. Find the total cost of each option for the same quantity or time, then compare. Example: Supplier A sells printer paper at $42 per case with free delivery. Supplier B sells it at $38 per case plus a $25 delivery fee per order. For an order of 5 cases: A costs 5 × 42 = $210. B costs 5 × 38 + 25 = $190 + $25 = $215. Supplier A is cheaper by $5. For 8 cases: A costs $336, B costs $304 + $25 = $329, so B is cheaper. The best deal can change with the quantity, so always use the quantity in the question.
 
 Unit price. To compare sizes, divide the price by the quantity. A 5-gallon pail of cleaner for $27.50 costs $5.50 per gallon; a 1-gallon jug for $6.25 costs $6.25 per gallon, so the pail is the better unit price.
