@@ -151,3 +151,15 @@ Test: tests/run25-states.js.
 - `learn/welcome.html` is the McLearn front page (brand, six schools, featured courses, a real practice question, what prep costs, Made by McLearn). It is built by `source/welcome.py`, which `buildpage.py` runs on every build, so its counts always match the course files. Edit the headline, featured courses and McLearn's own products at the top of `welcome.py`.
 - First-time visitors (no saved McLearn data, no `#page` in the address) are sent there by the first-paint script in `shell.html`. Add `?app` to the address to skip it. Returning learners always land on their own Home.
 - Social banners: `python3 -I tools/learning-hq/adkit/adkit.py /tmp/ads && node tools/learning-hq/adkit/shoot.js /tmp/ads learn/brand`. Rerun after courses or prices change.
+
+## World languages (#languages)
+
+Speaking-first language courses: the learner picks the language to learn and, separately, the language it is taught
+in. Engine: `source/languages.js` + `languages.css`. Content: one shared curriculum in `source/languages/`
+(`course.py` for titles and units, `u01.py`...`u10.py` for lessons; each phrase is written once in English and Spanish,
+so it serves "Spanish taught in English" and "English taught in Spanish"). Build with
+`python3 -I langs.py` from `source/` (writes `learn/languages/<id>.json`), then run `buildpage.py` and bump `learn/sw.js`.
+Never reorder or delete published items or lessons (learner records use lesson id + item position); add at the end.
+Levels are CEFR A1-A2 as a reference only. Test: `tests/run32-languages.js`.
+To add a language (French, Mandarin, Arabic next): add its column to every item and dialog line, notes for it in each
+teaching language, its entry in LG_LIST (set `ready:true`), and its code in LANGS / COURSES in langs.py.

@@ -1,8 +1,8 @@
 "use strict";
 // Offline support for McLearn Media Learning HQ. Bump VERSION on every release.
-const VERSION = "mclearn-hq-v282-2026-12-13-classroom";
-const CORE = ["./", "./index.html", "./welcome.html", "./app-5a975a6143ff.js", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "./icon.svg", "./fonts/inter-latin-wght-normal.woff2", "./fonts/fraunces-latin-wght-normal.woff2", "./media.json"];
-// Course files are not downloaded at install. Each one is cached the first time a learner opens it, and courses
+const VERSION = "mclearn-hq-v283-2026-12-13-languages";
+const CORE = ["./", "./index.html", "./welcome.html", "./app-ee7c91ee91d1.js", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "./icon.svg", "./fonts/inter-latin-wght-normal.woff2", "./fonts/fraunces-latin-wght-normal.woff2", "./media.json"];
+// Course files (courses/ and languages/) are not downloaded at install. Each one is cached the first time a learner opens it, and courses
 // already cached are carried into the new cache on every update, so offline study keeps working.
 
 self.addEventListener("install", e => {
@@ -15,7 +15,7 @@ self.addEventListener("activate", e => {
       if (!k.startsWith("mclearn-hq-")) continue;
       const old = await caches.open(k);
       for (const req of await old.keys()) {
-        if (!/\/courses\/[^/]+\.json$/.test(new URL(req.url).pathname) || await fresh.match(req)) continue;
+        if (!/\/(courses|languages)\/[^/]+\.json$/.test(new URL(req.url).pathname) || await fresh.match(req)) continue;
         try { const r = await fetch(req, {cache: "no-store"}); if (r && r.ok) await fresh.put(req, r); else { const o = await old.match(req); if (o) await fresh.put(req, o); } }
         catch (err) { const o = await old.match(req); if (o) await fresh.put(req, o); }
       }

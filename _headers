@@ -32,6 +32,9 @@
 /learn/courses/*
   Cache-Control: public, max-age=0, must-revalidate
 
+/learn/languages/*
+  Cache-Control: public, max-age=0, must-revalidate
+
 # Learning HQ: content security policy. The app is one page with an inline script, so 'unsafe-inline' is needed for
 # scripts and styles; everything else is locked to this site, except YouTube (privacy-enhanced embeds and thumbnails)
 # and https media links that owners add for lesson audio and video. static.cloudflareinsights.com is Cloudflare Web
