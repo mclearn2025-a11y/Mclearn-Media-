@@ -6,7 +6,7 @@ The check fails when:
   - a NEW course (one not listed in standard_baseline.json) misses any rule, or
   - a listed course gets worse on any rule than its recorded level.
 Recorded levels may only fall. When you fix a gap, lower the course's number in standard_baseline.json
-(or run with --update-baseline, which only ever lowers numbers and drops rules that now pass).
+(or run with --update-baseline, which only ever lowers numbers and drops rules that now pass, and never adds a new course).
 
 Rules (exam = has an entry in source/evidence.json "courses"; original = everything else):
   units        at least 6 units                               lessons      at least 30 lessons
@@ -92,6 +92,8 @@ def main():
         out = {}
         for cid, m, _ in rows:
             prev = base.get(cid)
+            if prev is None and base:
+                continue  # never grandfather a new course: it must meet every rule
             gaps = {r: (v if prev is None else min(v, prev.get(r, 0))) for r, v in m.items()}
             gaps = {r: v for r, v in gaps.items() if v}
             if gaps or prev is not None:
