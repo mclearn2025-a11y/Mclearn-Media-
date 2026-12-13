@@ -890,7 +890,7 @@ document.addEventListener('keydown', e => {
 /* Five learner areas, then a separate instructor workspace (collapsed unless you are in it). */
 const NAVG = [['Home', ['home','enroll','schedule','coach','counselor','break','goodbye']], ['Learn', ['explore','academic','original','finance','moneytools','aidfinder','pathway','mystate','homeschool','professor','packs']],
   ['Practice', ['practice','games','reading','review','roadmap','tutor','insights','testday']], ['My progress', ['learning','record','portfolio','achievements','rewards','groups']],
-  ['My account', ['account','preferences','help','request','privacy','terms']]];
+  ['My account', ['account','plans','preferences','help','request','privacy','terms']]];
 const NAVX = ['Instructor workspace', ['instructor','studio','classkit','school']];
 const navLabel = k => (NAV.find(n => n[0] === k) || [k, k])[1];
 const navLinks = ks => ks.filter(k => NAV.some(n => n[0] === k)).map(k => `<a href="#${k}">${ico(k === 'preferences' ? 'settings' : I[k] ? k : ['terms','privacy'].includes(k) ? 'legal' : 'home')}${navLabel(k)}</a>`).join('');

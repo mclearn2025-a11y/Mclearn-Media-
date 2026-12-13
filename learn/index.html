@@ -1610,6 +1610,46 @@ details.ch-fold>section{margin:0;border:0;box-shadow:none;background:transparent
 .st-place .st-ico{margin:0;width:44px;height:44px}.st-place>div{display:flex;flex-direction:column;flex:0 1 auto}.st-place small{color:var(--muted)}
 .st-place form{flex:1 1 320px;margin:0;align-items:flex-end}.st-place label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
+/* ===================== Plans and the free trial (plans.js) ===================== */
+.pl-status{display:flex;gap:22px;align-items:center;padding:20px 22px;margin:0 0 16px;border-radius:var(--r-xl,24px);background:var(--glass-strong,var(--paper));border:1px solid var(--hair,var(--line));box-shadow:var(--elev1,var(--shadow))}
+.pl-status p{margin:4px 0}
+.pl-h{font-weight:700;font-size:1.125rem}
+.pl-big{flex:none;width:104px;height:104px;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;background:color-mix(in srgb,var(--brand) 14%,var(--paper));color:var(--brand);text-align:center}
+.pl-big b{font-size:2.4rem;line-height:1}.pl-big span{font-size:.8rem;font-weight:600}
+.pl-meter{height:10px;border-radius:999px;background:color-mix(in srgb,var(--ink) 10%,transparent);overflow:hidden;margin:8px 0;max-width:420px}
+.pl-meter i{display:block;height:100%;background:var(--brand);border-radius:999px}
+.pl-ended{display:block}
+.pl-note{display:flex;gap:8px;align-items:center;margin:0 0 16px;font-weight:600}.pl-note svg{width:20px;height:20px;flex:none;color:var(--brand)}
+.pl-tiers{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin:0 0 18px}
+.pl-tier{position:relative;display:flex;flex-direction:column;gap:6px;padding:22px 20px 20px;border-radius:var(--r-lg,22px);background:var(--glass-strong,var(--paper));border:1px solid var(--hair,var(--line));box-shadow:var(--elev1,none)}
+.pl-tier h2{margin:0}
+.pl-best{border:2px solid var(--brand)}
+.pl-current{outline:3px solid color-mix(in srgb,var(--brand) 45%,transparent);outline-offset:2px}
+.pl-flag{position:absolute;top:-12px;left:18px;padding:3px 12px;border-radius:999px;background:var(--brand);color:#fff;font-size:.8rem;font-weight:700}
+.pl-price{margin:2px 0;display:flex;flex-direction:column}.pl-price b{font-size:1.6rem;line-height:1.15}.pl-price span{color:var(--muted);font-size:.9rem}
+.pl-list{list-style:none;margin:6px 0 14px;padding:0;display:grid;gap:8px;flex:1;align-content:start}
+.pl-list li{display:flex;gap:8px;align-items:flex-start;line-height:1.35}.pl-list svg{width:18px;height:18px;flex:none;color:var(--brand);margin-top:2px}
+.pl-tier .btn{justify-content:center;width:100%}
+.pl-tier .btn[disabled]{opacity:.7;cursor:default}
+.pl-faq dl{display:grid;gap:12px;margin:0}.pl-faq dt{font-weight:700}.pl-faq dd{margin:2px 0 0}
+.pl-owner summary{cursor:pointer;font-weight:600}
+.pl-lock{text-align:center;max-width:620px;margin:20px auto}
+.pl-lockicon{width:72px;height:72px;margin:0 auto 10px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:color-mix(in srgb,var(--brand) 14%,var(--paper));color:var(--brand)}
+.pl-lockicon svg{width:34px;height:34px}
+.pl-safe{display:inline-flex;gap:8px;align-items:center;font-weight:600}.pl-safe svg{width:20px;height:20px;color:var(--brand)}
+.pl-btns{justify-content:center;margin-top:10px}
+.pl-modal{text-align:center}.pl-modal .row{justify-content:center}
+.pl-chiprow{margin:0 0 14px}
+.pl-chip{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:6px 16px 6px 12px;border-radius:999px;background:color-mix(in srgb,var(--brand) 11%,var(--paper));border:1px solid color-mix(in srgb,var(--brand) 30%,transparent);color:var(--ink);text-decoration:none}
+.pl-chip svg{width:20px;height:20px;color:var(--brand);flex:none}
+.pl-chip:hover{border-color:var(--brand)}
+.pl-chipfree{background:var(--glass-strong,var(--paper))}
+.pl-remind{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;padding:14px 18px;margin:0 0 16px;border-radius:var(--r-md,18px);background:color-mix(in srgb,var(--brand) 12%,var(--paper));border:1px solid color-mix(in srgb,var(--brand) 35%,transparent)}
+.pl-remind>svg{width:24px;height:24px;color:var(--brand);flex:none}
+.pl-remind p{margin:0;flex:1;min-width:200px;font-weight:600}
+@media (max-width:560px){.pl-status{flex-direction:column;text-align:center}.pl-meter{margin:8px auto}}
+.pl-head h1 svg{width:.8em;height:.8em;vertical-align:-.05em;color:var(--brand)}
+
 /* ===== ACCESSIBILITY (WCAG 2.2 AA) — quality.js. Keep this block last so it wins. ===== */
 :root{--field:#8f8072}
 :root[data-theme=dark]{--field:#857668}
@@ -1689,6 +1729,6 @@ label.chk{display:flex;gap:10px;align-items:flex-start;font-weight:normal}label.
 </div>
 </div>
 <nav class="tabs" id="tabs" aria-label="Quick navigation"></nav>
-<script src="app-70147430169b.js"></script>
+<script src="app-5972516c3059.js"></script>
 </body>
 </html>
