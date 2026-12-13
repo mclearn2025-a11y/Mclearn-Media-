@@ -1,0 +1,82 @@
+{
+ "ai": {
+  "lessons": 6
+ },
+ "autism": {
+  "lessons": 6
+ },
+ "black_history": {
+  "short": 4
+ },
+ "college_pay": {
+  "lessons": 6
+ },
+ "credit_debt": {
+  "lessons": 6
+ },
+ "entrepreneurship": {
+  "lessons": 6
+ },
+ "filmmaking": {
+  "lessons": 6
+ },
+ "financial_literacy": {
+  "lessons": 6
+ },
+ "for890": {
+  "short": 1
+ },
+ "investing_basics": {
+  "lessons": 6
+ },
+ "leadership": {
+  "lessons": 6
+ },
+ "management": {
+  "lessons": 6
+ },
+ "money_basics": {
+  "lessons": 6
+ },
+ "music": {
+  "lessons": 6
+ },
+ "nbpts_ens": {
+  "short": 10
+ },
+ "nbpts_ens_portfolio": {
+  "bank": 30,
+  "short": 31
+ },
+ "nbpts_gifted": {
+  "lessons": 3,
+  "short": 27
+ },
+ "praxis5001": {
+  "short": 17
+ },
+ "praxis5205": {
+  "short": 34
+ },
+ "praxis5752": {
+  "short": 29
+ },
+ "praxis_plt": {
+  "short": 15
+ },
+ "publishing": {
+  "lessons": 6
+ },
+ "sat": {
+  "short": 22
+ },
+ "small_biz_money": {
+  "lessons": 6
+ },
+ "taxes101": {
+  "lessons": 6
+ },
+ "workkeys": {
+  "short": 33
+ }
+}
