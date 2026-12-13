@@ -47,6 +47,7 @@ function stGo(hideStart){
     [V.insights ? '#insights' : '#learning', 'learning', tx('My progress', 'Mi progreso'), S.questionAttempts ? tx(`${accuracy()}% correct`, `${accuracy()}% correcto`) : tx('Charts and scores', 'Gráficas y puntajes')],
     sched ? ['#schedule', 'calendar', tx('My schedule', 'Mi horario'), tx('This week', 'Esta semana')] : V.enroll && !hideStart ? ['#enroll', 'flag', tx('Start here', 'Empieza aquí'), tx('7 short steps', '7 pasos cortos')] : null,
     V.games ? ['#games', 'games', tx('Games', 'Juegos'), tx('Learn by playing', 'Aprende jugando')] : null,
+    V.reading ? ['#reading', 'reading', tx('Reading Room', 'Sala de lectura'), tx('Read or listen to a story', 'Lee o escucha una historia')] : null,
     V.rewards ? ['#rewards', 'gift', tx('Rewards', 'Premios'), gift ? tx('A gift is waiting', 'Tienes un regalo') : tx('Streaks and badges', 'Rachas e insignias')] : null
   ].filter(Boolean);
 }

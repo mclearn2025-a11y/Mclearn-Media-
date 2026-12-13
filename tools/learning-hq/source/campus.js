@@ -22,10 +22,10 @@ const SCHOOLS = [
     tools:[['moneytools', 'Money tools'], ['aidfinder', 'Grant and scholarship finder']]},
   {id:'arts', icon:'original', tint:'s-arts', name:['School of Creative Arts', 'Escuela de Artes Creativas'],
     blurb:['Film, music and writing, taught through real projects you can finish and share.', 'Cine, música y escritura, con proyectos reales que puedes terminar y compartir.'],
-    ids:['filmmaking', 'music', 'publishing'], tools:[['portfolio', 'My portfolio']]},
+    ids:['filmmaking', 'music', 'publishing'], tools:[['reading', 'Reading Room'], ['portfolio', 'My portfolio']]},
   {id:'humanities', icon:'book', tint:'s-hum', name:['School of Humanities and Life', 'Escuela de Humanidades y Vida'],
     blurb:['History, culture and understanding people: Black history and living with autism.', 'Historia, cultura y comprender a las personas: historia afroamericana y vivir con autismo.'],
-    ids:['black_history', 'autism'], tools:[['professor', 'Virtual professor']]},
+    ids:['black_history', 'autism'], tools:[['reading', 'Reading Room'], ['professor', 'Virtual professor']]},
   {id:'family', icon:'family', tint:'s-fam', name:['Family and Homeschool', 'Familia y educación en casa'],
     blurb:['Plan a homeschool year, keep records and choose courses for the whole family.', 'Planifica un año de educación en casa, lleva registros y elige cursos para toda la familia.'],
     ids:[], picks:['money_basics', 'black_history', 'autism', 'publishing'],
@@ -145,7 +145,7 @@ PV.schools = id => {
 
 /* ---------- Study help: every helper in one place ---------- */
 V.studyhelp = () => {
-  const items = [['coach', 'Study coach', 'A plan for today, built from what you studied and what is due.'], ['review', 'Daily review', 'Quick spaced review of what you learned, so it sticks.'], ['games', 'Learning games', 'Short games built from your course questions and key terms.'],
+  const items = [['coach', 'Study coach', 'A plan for today, built from what you studied and what is due.'], ['review', 'Daily review', 'Quick spaced review of what you learned, so it sticks.'], ['games', 'Learning games', 'Short games built from your course questions and key terms.'], ['reading', 'Reading Room', 'Read or listen to the opening of a McLearn Media novel, then check your reading.'],
     ['roadmap', 'My exam roadmap', 'Your level, weakest and strongest areas and a weekly plan for an exam.'], ['tutor', 'AI tutor', 'Ask questions about a lesson and get step-by-step help.'],
     ['professor', 'Virtual professor', 'Short talks that explain a topic another way.'], ['counselor', 'Course counselor', 'Not sure what to take? Answer a few questions and get a plan.'],
     ['insights', 'Insights', 'Charts of your accuracy and time by topic.'], ['testday', 'Test-day toolkit', 'Checklists and pacing for exam day.'], ['help', 'Help and how-to', 'How every part of McLearn works, with answers to common questions.']]
