@@ -27,8 +27,8 @@ const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/pla
   ok('menu has World languages', await p.$$eval('#nav a[href="#languages"]', a => a.length >= 1));
   await go(p, '#languages');
   ok('hub opens', /World languages/.test(await p.$eval('#main h1', e => e.textContent)));
-  ok('three languages ready', await p.$$eval('.lg-lang', a => a.length === 3));
-  ok('coming next named', /Portuguese.*German.*Mandarin.*Arabic/.test(await p.$eval('.lg-soon', e => e.textContent)));
+  ok('four languages ready', await p.$$eval('.lg-lang', a => a.length === 4));
+  ok('coming next named', /German.*Mandarin.*Arabic/.test(await p.$eval('.lg-soon', e => e.textContent)));
   await p.click('.lg-lang[data-id=es]'); await p.waitForTimeout(300);
   ok('Spanish chosen', await p.$eval('.lg-lang[data-id=es]', e => e.getAttribute('aria-checked')) === 'true');
   ok('cannot be taught in Spanish while learning Spanish', await p.$eval('.lg-pill[data-id=es]', e => e.disabled));
@@ -119,6 +119,17 @@ const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/pla
     for (let r = 0; r < 20; r++) d.units.forEach(u => u.lessons.forEach(l => __lg.lgMake(d, {id:'fr'}, 'lesson', l).forEach(q => { if (q.choices && (q.choices.length !== 4 || new Set(q.choices.map(c => c.t)).size !== 4)) bad.push(l.id + ':' + q.it.t); })));
     return [...new Set(bad)].slice(0, 10); });
   ok('every French question is answerable', badFr.length === 0, badFr);
+  // Portuguese (Brazil), taught in English
+  await go(p, '#languages'); await p.click('.lg-lang[data-id=pt]'); await p.waitForTimeout(300);
+  await p.click('.lg-pill[data-id=en]'); await p.waitForTimeout(300); await go(p, '#lang/pt/u5l2');
+  ok('Portuguese lesson with English meanings', /check/i.test(await p.$eval('.lg-cards', e => e.textContent)) && await p.$$eval('.lg-card .lg-big[lang=pt]', c => c.length) >= 12);
+  await p.evaluate(() => window.__said = []); await p.click('.lg-card [data-act=lgSay]'); await p.waitForTimeout(50);
+  ok('Brazilian voice asked for', (await p.evaluate(() => window.__said[0].lang)) === 'pt-BR' || /^pt/.test(await p.evaluate(() => window.__said[0].lang)));
+  const badPt = await p.evaluate(async () => { const d = await __lg.lgLoad('pt'); let bad = [];
+    for (let r = 0; r < 20; r++) d.units.forEach(u => u.lessons.forEach(l => __lg.lgMake(d, {id:'pt'}, 'lesson', l).forEach(q => { if (q.choices && (q.choices.length !== 4 || new Set(q.choices.map(c => c.t)).size !== 4)) bad.push(l.id + ':' + q.it.t); })));
+    return [...new Set(bad)].slice(0, 10); });
+  ok('every Portuguese question is answerable', badPt.length === 0, badPt);
+  ok('Portuguese accent keys', (await p.evaluate(() => __lg.LGD.pt ? 1 : 0)) === 1);
   // Humanities school lists it
   await go(p, '#schools/humanities');
   ok('Humanities school links World languages', await p.$$eval('#main a[href="#languages"]', a => a.length >= 1));
