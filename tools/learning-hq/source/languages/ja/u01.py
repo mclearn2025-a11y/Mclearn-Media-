@@ -14,9 +14,12 @@ TR = {
   "See you soon": {"t": "また すぐ", "r": "mata sugu"},
   "Have a nice day": {"t": "良い 一日 を 過ごして ください", "r": "yoi ichinichi o sugoshite kudasai"},
   "You too": {"t": "あなた も", "r": "anata mo", "en": "You too", "es": "Igualmente"}},
- "dialog": [{"t": "おはよう ございます、 デイビッドさん！", "r": "ohayō gozaimasu, Deibiddo-san!"}, {"t": "おはよう ございます、 アナさん。 お元気 です か。", "r": "ohayō gozaimasu, Ana-san. o-genki desu ka."},
-  {"t": "はい、 元気 です。 ありがとう。 あなた は？", "r": "hai, genki desu. arigatō. anata wa?"}, {"t": "とても 元気 です。 良い 一日 を 過ごして ください！", "r": "totemo genki desu. yoi ichinichi o sugoshite kudasai!"},
-  {"t": "あなた も。 また 後で！", "r": "anata mo. mata atode!"}, {"t": "じゃあ、 また！", "r": "jā, mata!"}],
+ "dialog": [{"t": "おはよう ございます、 デイビッド さん！", "r": "ohayō gozaimasu, Deibiddo san!"},
+  {"t": "おはよう ございます、 アナ さん。 お元気 です か。", "r": "ohayō gozaimasu, Ana san. o-genki desu ka."},
+  {"t": "元気 です、 ありがとう。 あなた は？", "r": "genki desu, arigatō. anata wa?"},
+  {"t": "とても 元気 です。 良い 一日 を！", "r": "totemo genki desu. yoi ichinichi o!"},
+  {"t": "あなた も。 また 後で！", "r": "anata mo. mata atode!"},
+  {"t": "じゃあ、 また！", "r": "jā, mata!"}],
  "notes": {"en": """Greetings change with the time of day. こんにちは works for hello and for the afternoon. おはよう ございます is "good morning", and こんばんは is "good evening".
 
 Goodbye depends on who is leaving. さようなら is the general goodbye. じゃあ また is casual, for friends.
@@ -42,9 +45,12 @@ Los nombres llevan さん detrás: アナさん. Usa さん con casi todas las p
   "Miss": {"t": "さん", "r": "-san", "en": "Miss (さん is used for everyone)", "es": "Señorita (さん se usa para todos)"},
   "How do you spell it?": {"t": "どう 書きます か。", "r": "dō kakimasu ka."},
   "Welcome!": {"t": "ようこそ！", "r": "yōkoso!"}},
- "dialog": [{"t": "こんにちは！ お名前 は 何 です か。", "r": "Konnichiwa! o-namae wa nan desu ka."}, {"t": "私 は ダニエル です。 あなた は？", "r": "watashi wa Danieru desu. anata wa?"},
-  {"t": "私 は サラ です。 はじめまして。", "r": "watashi wa Sara desu. hajimemashite."}, {"t": "こちら こそ よろしく。 こちら は 友達 の エレナ です。", "r": "kochira koso yoroshiku. kochira wa tomodachi no Erena desu."},
-  {"t": "こんにちは、 サラさん。 クラス へ ようこそ！", "r": "konnichiwa, Sara-san. kurasu e yōkoso!"}, {"t": "ありがとう ございます！", "r": "arigatō gozaimasu!"}],
+ "dialog": [{"t": "こんにちは！ お名前 は 何 です か。", "r": "konnichiwa! o-namae wa nan desu ka."},
+  {"t": "私 は ダニエル です。 あなた は？", "r": "watashi wa Danieru desu. anata wa?"},
+  {"t": "私 は サラ です。 はじめまして。", "r": "watashi wa Sara desu. hajimemashite."},
+  {"t": "こちら こそ よろしく。 こちら は 友達 の エレナ です。", "r": "kochira koso yoroshiku. kochira wa tomodachi no Erena desu."},
+  {"t": "こんにちは、 サラ さん。 クラス へ ようこそ！", "r": "konnichiwa, Sara san. kurasu e yōkoso!"},
+  {"t": "ありがとう ございます！", "r": "arigatō gozaimasu!"}],
  "notes": {"en": """Introduce yourself with 私 は ... です: 私 は アナ です (I'm Ana). です is the polite "is". The particle は marks the topic; it is written は but read wa.
 
 Ask a name with お名前 は 何 です か (What's your name?). お名前 is the polite word for name.
@@ -70,9 +76,12 @@ Para preguntar el nombre: お名前 は 何 です か (¿cómo te llamas?). お
   "I'm busy.": {"t": "忙しい です。", "r": "isogashii desu."},
   "What's up?": {"t": "最近 どう です か。", "r": "saikin dō desu ka.", "en": "How's it going?", "es": "¿Qué tal?"},
   "What's wrong?": {"t": "どう しました か。", "r": "dō shimashita ka."}},
- "dialog": [{"t": "こんにちは、 エレナさん。 最近 どう です か。", "r": "konnichiwa, Erena-san. saikin dō desu ka."}, {"t": "まあまあ です。 疲れ ました。", "r": "māmā desu. tsukare mashita."},
-  {"t": "どう しました か。", "r": "dō shimashita ka."}, {"t": "会社 で とても 忙しい です。 マルコスさん は お元気 です か。", "r": "kaisha de totemo isogashii desu. Marukosu-san wa o-genki desu ka."},
-  {"t": "私 は 元気 です、 ありがとう。 今日 は 嬉しい です。", "r": "watashi wa genki desu, arigatō. kyō wa ureshii desu."}, {"t": "いい です ね！", "r": "ii desu ne!"}],
+ "dialog": [{"t": "こんにちは、 エレナ さん。 最近 どう です か。", "r": "konnichiwa, Erena san. saikin dō desu ka."},
+  {"t": "まあまあ です。 疲れ ました。", "r": "māmā desu. tsukare mashita."},
+  {"t": "ああ、 どう して？", "r": "aa, dō shite?"},
+  {"t": "会社 で とても 忙しい です。 あなた は、 お元気 です か。", "r": "kaisha de totemo isogashii desu. anata wa, o-genki desu ka."},
+  {"t": "元気 です、 ありがとう。 今日 は 嬉しい です。", "r": "genki desu, arigatō. kyō wa ureshii desu."},
+  {"t": "よかった！", "r": "yokatta!"}],
  "notes": {"en": """To ask how someone is: お元気 です か (polite). To answer: 元気 です (I'm fine), まあまあ です (so-so).
 
 Feelings take です: 嬉しい です (I'm happy). 疲れました is the past form: "I'm tired" in everyday speech.
@@ -103,9 +112,12 @@ Los sentimientos usan です: 嬉しい です (estoy contento). 疲れました
   "I speak a little English.": {"t": "英語 を 少し 話せます。", "r": "eigo o sukoshi hanasemasu."},
   "Yes": {"t": "はい", "r": "hai"},
   "No": {"t": "いいえ", "r": "iie"}},
- "dialog": [{"t": "すみません、 先生。", "r": "sumimasen, sensei."}, {"t": "はい、 ルイスさん？", "r": "hai, Ruisu-san?"},
-  {"t": "分かりません。 もう 一度 お願い します。", "r": "wakarimasen. mō ichido onegai shimasu."}, {"t": "いい です よ。 ゆっくり 言います。 十ページ です。", "r": "ii desu yo. yukkuri iimasu. jū-pēji desu."},
-  {"t": "どうも ありがとう ございます。", "r": "dōmo arigatō gozaimasu."}, {"t": "どう いたしまして。", "r": "dō itashimashite."}],
+ "dialog": [{"t": "すみません、 先生。", "r": "sumimasen, sensei."},
+  {"t": "はい、 ルイス さん？", "r": "hai, Ruisu san?"},
+  {"t": "分かりません。 もう 一度 お願い します。", "r": "wakarimasen. mō ichido onegai shimasu."},
+  {"t": "もちろん。 もう 少し ゆっくり。 十 ページ です。", "r": "mochiron. mō sukoshi yukkuri. jū pēji desu."},
+  {"t": "どうも ありがとう ございます。", "r": "dōmo arigatō gozaimasu."},
+  {"t": "どう いたしまして。", "r": "dō itashimashite."}],
  "notes": {"en": """Thank you has casual and polite forms. ありがとう ございます is the everyday polite form; どうも ありがとう ございます is stronger.
 
 Useful class phrases: もう 一度 お願い します (please once more), もう 少し ゆっくり お願い します (a bit more slowly), 分かりません (I don't understand).
@@ -126,8 +138,10 @@ Frases útiles en clase: もう 一度 お願い します (otra vez, por favor)
   "eighteen": {"t": "十八", "r": "jūhachi"}, "nineteen": {"t": "十九", "r": "jūkyū"}, "twenty": {"t": "二十", "r": "nijū"},
   "What's your phone number?": {"t": "電話 番号 は 何番 です か。", "r": "denwa bangō wa nanban desu ka."},
   "My number is 555 0192.": {"t": "番号 は ごごご の ゼロ イチ キュウ ニ です。", "r": "bangō wa gogogo no zero ichi kyū ni desu."}},
- "dialog": [{"t": "お名前 は 何 です か。", "r": "o-namae wa nan desu ka."}, {"t": "カルメン ルイス です。", "r": "Karumen Ruisu desu."},
-  {"t": "電話 番号 は 何番 です か。", "r": "denwa bangō wa nanban desu ka."}, {"t": "ごごご の ゼロ イチ ヨン ナナ です。", "r": "gogogo no zero ichi yon nana desu."},
+ "dialog": [{"t": "お名前 を 教えて ください。", "r": "o-namae o oshiete kudasai."},
+  {"t": "カルメン ルイス です。", "r": "Karumen Ruisu desu."},
+  {"t": "電話 番号 は 何番 です か。", "r": "denwa bangō wa nanban desu ka."},
+  {"t": "ごごご の ゼロ イチ ヨン ナナ です。", "r": "gogogo no zero ichi yon nana desu."},
   {"t": "ごごご の ゼロ イチ ヨン ナナ です ね。 ありがとう ございます。 どうぞ お座り ください。", "r": "gogogo no zero ichi yon nana desu ne. arigatō gozaimasu. dōzo o-suwari kudasai."},
   {"t": "ありがとう ございます。", "r": "arigatō gozaimasu."}],
  "notes": {"en": """Japanese has two number systems: the Sino-Japanese set (一, 二, 三 ...) for phone numbers, prices and dates, and native words for counting things and for hours. This unit uses the Sino-Japanese set.
@@ -149,9 +163,12 @@ Del 11 al 19 son 十 más el dígito: 十一 (11), 十六 (16). 二十 es 20."""
   "one thousand": {"t": "千", "r": "sen"}, "How much is it?": {"t": "いくら です か。", "r": "ikura desu ka."},
   "It's ten dollars.": {"t": "十 ドル です。", "r": "jū doru desu."}, "That's expensive.": {"t": "高い です。", "r": "takai desu."},
   "That's cheap.": {"t": "安い です。", "r": "yasui desu."}},
- "dialog": [{"t": "すみません、 この かばん は いくら です か。", "r": "sumimasen, kono kaban wa ikura desu ka."}, {"t": "四十五 ドル です。", "r": "yonjūgo doru desu."},
-  {"t": "四十五 ドル？ 高い です ね。", "r": "yonjūgo doru? takai desu ne."}, {"t": "はい、 あなた に は 三十五 ドル に します。", "r": "hai, anata ni wa sanjūgo doru ni shimasu."},
-  {"t": "三十五 ドル で いい です。 はい、 どうぞ。", "r": "sanjūgo doru de ii desu. hai, dōzo."}, {"t": "どうも ありがとう ございます！", "r": "dōmo arigatō gozaimasu!"}],
+ "dialog": [{"t": "すみません、 この かばん は いくら です か。", "r": "sumimasen, kono kaban wa ikura desu ka."},
+  {"t": "四十五 ドル です。", "r": "yonjūgo doru desu."},
+  {"t": "四十五 ドル？ 高い です ね。", "r": "yonjūgo doru? takai desu ne."},
+  {"t": "いい です、 あなた に は 三十五 ドル に します。", "r": "ii desu, anata ni wa sanjūgo doru ni shimasu."},
+  {"t": "三十五 ドル で いい です。 はい、 どうぞ。", "r": "sanjūgo doru de ii desu. hai, dōzo."},
+  {"t": "どうも ありがとう ございます！", "r": "dōmo arigatō gozaimasu!"}],
  "notes": {"en": """Prices and big numbers use the Sino-Japanese set: 三十 (30), 百 (100), 千 (1000). Put the digits first: 二十五 (25).
 
 The dollars in the dialogs keep the numbers easy to follow. Japan's money is the yen.
@@ -174,9 +191,12 @@ Palabras de precio: 高い (caro), 安い (barato). Pregunta いくら です �
   "At eight at night": {"t": "夜 八時 に", "r": "yoru hachiji ni"},
   "noon": {"t": "正午", "r": "shōgo"}, "midnight": {"t": "真夜中", "r": "mayonaka"},
   "early": {"t": "早く", "r": "hayaku"}, "late": {"t": "遅く", "r": "osoku"}},
- "dialog": [{"t": "映画 は 何時 です か。", "r": "eiga wa nanji desu ka."}, {"t": "夜 七時 半 です。", "r": "yoru shichiji han desu."},
-  {"t": "今 は 何時 です か。", "r": "ima wa nanji desu ka."}, {"t": "六時 十五分 です。", "r": "rokuji jūgofun desu."},
-  {"t": "じゃあ、 早く 着きました ね。 コーヒー は どう です か。", "r": "jā, hayaku tsukimashita ne. kōhī wa dō desu ka."}, {"t": "はい、 いい 考え です！", "r": "hai, ii kangae desu!"}],
+ "dialog": [{"t": "映画 は 何時 です か。", "r": "eiga wa nanji desu ka."},
+  {"t": "夜 七時 半 です。", "r": "yoru shichiji han desu."},
+  {"t": "今 は 何時 です か。", "r": "ima wa nanji desu ka."},
+  {"t": "六時 十五分 です。", "r": "rokuji jūgofun desu."},
+  {"t": "じゃあ、 早く 着きました ね。 コーヒー は どう です か。", "r": "jā, hayaku tsukimashita ne. kōhī wa dō desu ka."},
+  {"t": "はい、 いい 考え です！", "r": "hai, ii kangae desu!"}],
  "notes": {"en": """Telling time: hours use the Sino-Japanese set plus 時 (ji): 一時 (one o'clock), 二時 (two o'clock). Minutes use 分 (fun), with 十五分 (15 minutes) and 半 for half past.
 
 Parts of the day come before the hour: 午前 (morning), 午後 (afternoon), 夜 (night). 何時 に です か asks "at what time?".
@@ -200,9 +220,12 @@ Temprano y tarde: 早く (temprano), 遅く (tarde)."""}},
   "When is your birthday?": {"t": "お誕生日 は いつ です か。", "r": "o-tanjōbi wa itsu desu ka."},
   "My birthday is July 20.": {"t": "私 の 誕生日 は 七月 二十日 です。", "r": "watashi no tanjōbi wa shichigatsu hatsuka desu."},
   "on Friday": {"t": "金曜日 に", "r": "kinyōbi ni"}},
- "dialog": [{"t": "火曜日 に 来られます か。", "r": "kayōbi ni koraremasu ka."}, {"t": "いいえ、 火曜日 は 働いて います。 木曜日 は どう です か。", "r": "iie, kayōbi wa hataraite imasu. mokuyōbi wa dō desu ka."},
-  {"t": "木曜日 の 三月 十二日、 十時 は どう です か。", "r": "mokuyōbi no sangatsu jūninichi, jūji wa dō desu ka."}, {"t": "はい、 いい です。", "r": "hai, ii desu."},
-  {"t": "いい です ね。 木曜日 に お待ち して います。", "r": "ii desu ne. mokuyōbi ni omachi shite imasu."}, {"t": "ありがとう ございます。 さようなら。", "r": "arigatō gozaimasu. sayōnara."}],
+ "dialog": [{"t": "火曜日 に 来られます か。", "r": "kayōbi ni koraremasu ka."},
+  {"t": "いいえ、 火曜日 は 働いて います。 木曜日 は どう です か。", "r": "iie, kayōbi wa hataraite imasu. mokuyōbi wa dō desu ka."},
+  {"t": "木曜日 の 三月 十二日、 十時 は どう です か。", "r": "mokuyōbi no sangatsu jūninichi, jūji wa dō desu ka."},
+  {"t": "はい、 いい です。", "r": "hai, ii desu."},
+  {"t": "いい です ね。 木曜日 に お待ち して います。", "r": "ii desu ne. mokuyōbi ni omachi shite imasu."},
+  {"t": "ありがとう ございます。 さようなら。", "r": "arigatō gozaimasu. sayōnara."}],
  "notes": {"en": """Days of the week end in 曜日: 月曜日 (Monday). Months use 月 after a number: 五月 (May), 七月 (July).
 
 Dates are written month, then day: 五月 五日 (May 5). 日 is the day counter.
