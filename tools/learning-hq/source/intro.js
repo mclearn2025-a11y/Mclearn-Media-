@@ -17,6 +17,12 @@
       learn/media.json on GitHub. Learners then hear your recording, with the device voice still offered as a backup.
       For a Spanish recording use the "Spanish intro recording" box. */
 const INTROS = {
+  electrician:{en:`Welcome to Electrician Training, a McLearn Media course in the School of Skilled Trades.
+It is for future electricians, apprentices, career changers and anyone getting ready for a journeyman licensing exam.
+Six units take you from safety and the path to a license, through electrical theory, materials, grounding and protection, to real wiring practice in homes and businesses, troubleshooting, solar, EV charging and generators, and finally licensing exams, load calculations and the business side of the trade.
+Every lesson has a worked example, practice problems with answers, a quick check and a task for your portfolio. The capstone asks you to plan a complete workshop installation the way a licensed electrician would.
+One honest note: this course prepares you, but it cannot license you. Licenses come from your state or city after supervised work hours and an exam, and hands-on skills must be learned under a licensed electrician. Finishing the course earns a McLearn Course Completion Record.`},
+
   management:{en:`Welcome to the Advanced Management Accelerator, a McLearn Media original.
 It is for experienced managers, supervisors who lead other supervisors, department heads, and anyone getting ready for a general management role.
 Six units cover how the parts of a business connect and how to read the financial statements, strategy and the economics of pricing and investment, processes, Lean improvement, performance measures and budgets, leading managers, psychological safety and decisions under pressure, leading change, digital tools and AI, remote teams and partnerships, and a manager-as-coach practice track.

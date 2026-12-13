@@ -181,3 +181,10 @@ article.reading>h1{font-size:clamp(2rem,3.6vw,2.75rem);line-height:1.1;letter-sp
 @media print{.st-next{background:#fff;color:#000}}
 /* Phone lesson bar: the button words are hidden from sight but still read aloud (fixes unnamed icon buttons) */
 @media (max-width:640px){.ls-bar .btn span{display:inline!important;position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}}
+
+/* School of Skilled Trades tint (campus.js) */
+:root{--s-trade:#6a5a1f}
+:root[data-theme=dark]{--s-trade:#d9c46c}
+.side{--s-trade:#d9c46c}
+.s-trade{--sc:var(--s-trade)}
+.enschool.s-trade .sch-ico{color:var(--s-trade)}.ens.s-trade{border-color:var(--s-trade)}.enclass.s-trade{border-top-color:var(--s-trade)}

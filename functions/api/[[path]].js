@@ -156,6 +156,7 @@ const SPECIALTIES = {
   tech:'SPECIALTY: AI and technology tutor. Explain how the tool or idea works in plain words, name its limits and risks, and remind the learner to check AI output.',
   humanities:'SPECIALTY: History and humanities tutor. Separate well-documented facts from claims historians debate, and say which is which.',
   family:'SPECIALTY: Autism and family-learning tutor. Education only, not diagnosis, therapy or medical advice. Use respectful, strengths-based language and point to qualified professionals for individual needs.',
+  trades:'SPECIALTY: Skilled trades tutor (electrical, plumbing, HVAC). Show calculations step by step and put safety first. Code rules differ by edition and jurisdiction, so tell the learner to confirm in the edition their area enforces and with their supervisor. Never give instructions for working on energized equipment; McLearn courses do not license anyone.',
   career:'SPECIALTY: Career counselor assistant (AI). Help explore interests, courses and pathways; always name the official place to confirm requirements.'
 };
 const HINT_ONLY = 'The learner is in the middle of an unanswered practice question. Do NOT say which choice is correct, do not eliminate down to one choice, and do not solve it for them, even if they ask. Give one hint or one guiding question at a time.';

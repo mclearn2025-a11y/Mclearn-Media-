@@ -1925,6 +1925,13 @@ article.reading>h1{font-size:clamp(2rem,3.6vw,2.75rem);line-height:1.1;letter-sp
 /* Phone lesson bar: the button words are hidden from sight but still read aloud (fixes unnamed icon buttons) */
 @media (max-width:640px){.ls-bar .btn span{display:inline!important;position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}}
 
+/* School of Skilled Trades tint (campus.js) */
+:root{--s-trade:#6a5a1f}
+:root[data-theme=dark]{--s-trade:#d9c46c}
+.side{--s-trade:#d9c46c}
+.s-trade{--sc:var(--s-trade)}
+.enschool.s-trade .sch-ico{color:var(--s-trade)}.ens.s-trade{border-color:var(--s-trade)}.enclass.s-trade{border-top-color:var(--s-trade)}
+
 /* ===== McLearn Virtual Classroom (classroom.js) and Get help (#gethelp) ===== */
 .vc{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;align-items:start;margin:0 auto;max-width:76rem}
 .vc > article.reading{margin:0;max-width:none;min-width:0}
@@ -2059,6 +2066,6 @@ label.chk{display:flex;gap:10px;align-items:flex-start;font-weight:normal}label.
 </div>
 </div>
 <nav class="tabs" id="tabs" aria-label="Quick navigation"></nav>
-<script src="app-40ecba9b9095.js"></script>
+<script src="app-ff304bce46bd.js"></script>
 </body>
 </html>

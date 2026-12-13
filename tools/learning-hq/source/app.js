@@ -17,6 +17,7 @@ const EXTRA_DEFAULTS = {
   workkeys:{tags:['career','workforce','math','reading'],refs:[['ACT WorkKeys assessments','https://www.act.org/content/act/en/products-and-services/act-workkeys/act-workkeys-assessments.html'],['ACT WorkKeys National Career Readiness Certificate','https://www.act.org/certificate/'],['CareerOneStop: find an American Job Center','https://www.careeronestop.org/']],
     projects:[{title:'Job posting match',prompt:'Find three job postings you want that mention WorkKeys or the NCRC. Write the level each asks for, your current practice estimate on each test, and the gap you will close first.'},{title:'Workplace math from a real project',prompt:'Plan a real task (painting a room, ordering supplies, a delivery route). Write a level 6 or 7 problem with two options and at least two unit conversions, solve it, and show every step.'},{title:'Read and apply a policy',prompt:'Take a real policy from work or school. Write three situations it does not describe directly and decide each one using its wording and purpose, as in Unit 6.'}]},
   black_history:{tags:['history','social studies','high school','homeschool']},
+  electrician:{tags:['electrician','electrical','skilled trades','NEC','apprenticeship','licensing exam','career','safety','OSHA']},
   management:{tags:['management','leadership','business','operations','finance for managers','strategy','coaching','change management','AI']},
   autism:{tags:['autism','neurodiversity','special education','parents','teachers','AAC','disability rights','Mississippi','homeschool']},
   nbpts_gifted:{tags:['teaching','educator','gifted','twice-exceptional','special education'],refs:[['National Board: Exceptional Needs Standards (PDF)','https://www.nbpts.org/wp-content/uploads/2021/09/ECYA-ENS.pdf'],['National Association for Gifted Children','https://nagc.org/'],['National Center for Research on Gifted Education','https://ncrge.uconn.edu/']]},
@@ -96,7 +97,8 @@ const COURSE_VERSIONS = {
   college_pay:1,
   investing_basics:2,
   taxes101:2,
-  small_biz_money:2
+  small_biz_money:2,
+  electrician:1
 };
 const FULL = Object.fromEntries(Object.keys(COURSE_VERSIONS).filter(id => CATALOG[id]).map(id => [id, {file:CATALOG[id].file, version:COURSE_VERSIONS[id], lessons:CATALOG[id].lessons, questions:CATALOG[id].questions}]));
 const loading = {};

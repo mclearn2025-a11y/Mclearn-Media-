@@ -1478,4 +1478,21 @@ People trust leaders whose actions match their stated standards.`,
       }
     ]
   }
+  ,
+  {
+    id:"electrician",
+    division:"original",
+    category:"Skilled trades",
+    title:"Electrician Training: Safety, Theory, Code and Licensing Prep",
+    description:"For future electricians, apprentices and journeyman exam candidates: the path to a license, shock and arc flash safety, lockout/tagout and PPE, how the NEC works; Ohm's law, AC and three-phase power, transformers, motors and voltage drop; conductors, wiring methods, grounding, bonding and protection; branch circuits, switching, commercial work and conduit bending; meters, troubleshooting, solar, EV charging and generators; licensing exams, load calculations, contracting and a capstone. Preparation only; licenses come from your state.",
+    level:"Beginner to Intermediate",
+    duration:18,
+    lessons:[
+      {
+        title:"The electrician's trade and the path to a license",
+        content:`Electricians install, maintain and repair the wiring that brings power safely to homes and businesses. In the U.S., the right to do electrical work for others comes from a state or local licensing authority after supervised apprenticeship hours and an exam. This course prepares you for that path; it cannot license you.`,
+        objective:"Describe the main kinds of electrical work and the usual U.S. path from helper or apprentice to journeyman, master and contractor, and identify the official body that licenses electricians where you live."
+      }
+    ]
+  }
 ];

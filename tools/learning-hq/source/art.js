@@ -156,6 +156,12 @@ const COVERS = {
     <path d="M250 196c10-30 40-40 30-70s20-44 40-58" ${WS} stroke-width="5" opacity=".5"/>
     <g ${WS} stroke-width="5"><rect x="268" y="138" width="34" height="20" rx="10"/><rect x="318" y="150" width="34" height="20" rx="10" transform="rotate(-24 335 160)" opacity=".8"/></g>
     <path d="M306 146l10 6" stroke="${a}" stroke-width="3"/>`},
+  electrician:{c:['#1f1a0e','#6a5a1f'], a:'#ffcf3f', code:'Skilled Trades', art:a => `
+    <path d="M214 22 168 104h34l-22 74 62-96h-36l26-60z" fill="${a}" opacity=".95"/>
+    <g ${WS} stroke-width="4" opacity=".7"><path d="M40 150h70c10 0 10-20 20-20s10 20 20 20h18"/><path d="M262 150h40c10 0 10-20 20-20s10 20 20 20h20"/></g>
+    <g ${W} opacity=".5"><rect x="290" y="40" width="64" height="76" rx="6"/></g>
+    <g ${WS} stroke-width="3" opacity=".8"><path d="M304 58h36M304 72h36M304 86h36M304 100h36"/></g>
+    ${[[60,60],[96,44],[80,90]].map(([x,y]) => `<circle cx="${x}" cy="${y}" r="7" fill="${a}" opacity=".7"/>`).join('')}`},
   management:{c:['#14213d','#3d5a80'], a:'#f4c95d', code:'McLearn Original', art:a => `
     <g ${W} opacity=".22"><rect x="70" y="120" width="34" height="60" rx="3"/><rect x="118" y="96" width="34" height="84" rx="3"/><rect x="166" y="70" width="34" height="110" rx="3"/></g>
     <path d="M70 112l48-26 48-24 40-28" ${WS} stroke-width="4" opacity=".75"/><path d="M196 34h14v14" ${WS} stroke-width="4" opacity=".75"/>
