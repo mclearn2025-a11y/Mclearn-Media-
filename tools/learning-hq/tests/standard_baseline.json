@@ -43,8 +43,7 @@
   "short": 31
  },
  "nbpts_gifted": {
-  "lessons": 3,
-  "short": 27
+  "lessons": 3
  },
  "praxis5001": {},
  "praxis5205": {},
@@ -60,7 +59,5 @@
  "taxes101": {
   "lessons": 6
  },
- "workkeys": {
-  "short": 1
- }
+ "workkeys": {}
 }
