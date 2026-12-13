@@ -46,7 +46,7 @@ const { chromium } = require('/opt/node-tools/node_modules/playwright-core');
   ok('source and date for scores', /ETS Praxis Score Requirements/.test(t));
   await go(p, 'homelaw'); ok('MS home school rules kept', /Mississippi home school rules/.test(await main(p)));
   await go(p, 'aidfinder'); t = await main(p); ok('MS aid programs kept', /HELP grant/.test(t) && /MTAG/.test(t));
-  await go(p, 'course-praxis5358'); t = await main(p);
+  await go(p, 'course-praxis5358'); await p.click('.ch-grid [data-s=exam]'); await p.waitForTimeout(300); t = await main(p);
   ok('course page shows ETS score for MS', /Mississippi, from ETS:[^\n]*151/.test(t), t.match(/from ETS[^\n]*/));
   await ctx.close();
 

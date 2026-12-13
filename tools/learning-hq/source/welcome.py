@@ -188,6 +188,15 @@ h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.015em;line-he
 .cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center}.pricechip{margin-top:22px;font-size:14.5px;color:var(--nmuted)}.pricechip b{color:var(--gold)}
 .back{display:none;margin-top:18px;font-size:15px}.back a{color:var(--gold);font-weight:600}
 /* try card */
+.pick{background:linear-gradient(160deg,rgba(255,255,255,.12),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.16);border-radius:28px;padding:28px;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 40px 80px rgba(0,0,0,.35)}
+.pick .eyebrow{margin:0 0 16px}
+.pickgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.pk{display:flex;flex-direction:column;gap:4px;padding:16px;border-radius:18px;background:rgba(0,0,0,.2);border:1.5px solid rgba(255,255,255,.16);color:var(--nink);text-decoration:none;transition:background .15s,border-color .15s,transform .15s}
+.pk:hover{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.42);transform:translateY(-2px)}
+.pk .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--c);color:#fff;margin-bottom:8px}
+.pk b{font:600 16px/1.25 var(--sans)}.pk small{color:var(--nmuted);font-size:13px}
+.pickall{display:inline-flex;align-items:center;gap:8px;margin-top:16px;color:var(--gold);font-weight:600;text-decoration:none}.pickall:hover{text-decoration:underline}.pickall svg{width:18px;height:18px}
+.tryit{background:var(--night);color:var(--nink)}.tryit .head p{color:var(--nmuted)}.tryit .head p.eyebrow{color:var(--gold)}.tryit h2{color:var(--nink)}.tryit .try{max-width:760px;margin:0 auto}
 .try{background:linear-gradient(160deg,rgba(255,255,255,.12),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.16);border-radius:28px;padding:30px;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 40px 80px rgba(0,0,0,.35);position:relative}
 .try .tag{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px;color:var(--nmuted)}.try .tag b{color:var(--gold);letter-spacing:.14em;text-transform:uppercase;font-size:12px}
 .try h2{font-size:23px;line-height:1.32;margin:16px 0 18px;font-weight:550}
@@ -333,6 +342,13 @@ def build(out_path):
              (num(questions), 'practice questions'), ('100%' if explained == questions else num(explained), 'of practice answers explained choice by choice')]
     stat_html = ''.join(f'<div class="stat"><b>{v}</b><span>{e(t)}</span></div>' for v, t in stats)
 
+    def pick_tile(s):
+        c, t = TINT.get(s['id'], ('#8a3a1a', '#f6e3d6'))
+        short_names = {'education': 'Teacher exams', 'prep': 'ACT, SAT and careers', 'business': 'Business and money', 'arts': 'Film, music and writing', 'humanities': 'History and life', 'family': 'Family and homeschool'}
+        return (f'<a class="pk" style="--c:{c}" href="./#schools/{s["id"]}"><span class="ic">{ico(s["icon"], 26)}</span>'
+                f'<b>{e(short_names.get(s["id"], s["name"]))}</b><small>{len(s["courses"])} course{"s" if len(s["courses"]) != 1 else ""}</small></a>') if s['id'] != 'family' else (
+                f'<a class="pk" style="--c:{c}" href="./#schools/{s["id"]}"><span class="ic">{ico(s["icon"], 26)}</span><b>{e(short_names["family"])}</b><small>Homeschool tools</small></a>')
+
     def school_card(s):
         c, t = TINT.get(s['id'], ('#8a3a1a', '#f6e3d6'))
         names = [short(x['title']) for x in s['courses']]
@@ -403,10 +419,18 @@ def build(out_path):
     {price_chip}
     <p class="back">Welcome back. <a href="./#home">Go to my dashboard</a></p>
   </div>
-  <div class="try" id="tryq" aria-label="Try a real practice question"><p>Loading a practice question…</p><noscript><p>Turn on JavaScript to try a practice question.</p></noscript></div>
+  <nav class="pick" aria-labelledby="pickh"><p class="eyebrow" id="pickh">Where do you want to start?</p>
+    <div class="pickgrid">{''.join(pick_tile(s) for s in schools)}</div>
+    <a class="pickall" href="./#home">Open my dashboard {ico('arrow')}</a></nav>
 </div></section>
 <div class="ribbon" aria-hidden="true"><div class="track">{ribbon}{ribbon}</div></div>
 <section class="stats" aria-label="McLearn by the numbers"><div class="wrap">{stat_html}</div></section>
+
+<section class="s tryit" aria-labelledby="tryh"><div class="wrap">
+  <div class="head"><div><p class="eyebrow">Try it now</p><h2 id="tryh">Answer a real practice question.</h2></div>
+  <p>Every question in McLearn explains the right answer and why the others are wrong.</p></div>
+  <div class="try" id="tryq" aria-label="Try a real practice question"><p>Loading a practice question…</p><noscript><p>Turn on JavaScript to try a practice question.</p></noscript></div>
+</div></section>
 
 <section class="s" id="schools" aria-labelledby="sh"><div class="wrap">
   <div class="head"><div><p class="eyebrow">Six schools, one campus</p><h2 id="sh">Whatever you are working toward, there is a school for it.</h2></div>

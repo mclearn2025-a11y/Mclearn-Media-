@@ -28,8 +28,8 @@ const fs = require('fs');
   // 1. Brand-new learner: Home leads with Start here; the menu has it too
   let { p, ctx } = await open(null);
   let t = await main(p);
-  ok('new learner home leads with enrollment', /Start school the right way, in 7 short steps/.test(t), t.slice(0, 400));
-  ok('home still offers the tour and a goal', !!(await p.$('.next [data-act=tour]')) && !!(await p.$('.next [data-act=aimGo]')));
+  ok('new learner home leads with enrollment', /Let's find your first course/.test(t) && !!(await p.$('.next a.st-big[href="#enroll"]')), t.slice(0, 400));
+  ok('home still offers the tour and a goal', !!(await p.$('.next [data-act=tour]')) && (await p.$$('.st-aims .aim')).length === 5);
   ok('menu has Start here', !!(await p.$('#nav .navmain a[href="#enroll"]')));
   await p.click('.next a[href="#enroll"]'); await p.waitForTimeout(500);
   t = await main(p);
@@ -53,7 +53,7 @@ const fs = require('fs');
   // 3. Resume after leaving
   await p.click('[data-act=enLater]'); await p.waitForTimeout(400);
   ok('Finish later goes home', /#home$/.test(p.url()));
-  ok('home now says continue step 2', /Continue your first day: step 2 of 7/.test(await main(p)));
+  ok('home now says continue step 2', /Continue: step 2 of 7/.test(await main(p)));
   await p.reload(); await p.waitForTimeout(900);
   await p.goto(U + '#enroll'); await p.waitForTimeout(500);
   ok('resumes at step 2 after reload', /Step 2 of 7/i.test(await main(p)));

@@ -67,7 +67,11 @@ const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/pla
   if (f) { await p.keyboard.press('Enter'); await p.waitForTimeout(400); }
   ok('a practice answer can be chosen by keyboard', !!f && /Correct|Not quite|Incorrect|answer is/i.test(await txt()), f);
   await p.goto(U + '#course-praxis5358'); await p.waitForTimeout(2500);
-  f = await tabTo(/Half-length practice/i, 400);
+  f = await tabTo(/^Practice exam/i, 400);
+  ok('Tab reaches the Practice exam button on the course home', !!f, f);
+  if (f) { await p.keyboard.press('Enter'); await p.waitForTimeout(500); }
+  ok('Enter opens the Exam area and moves focus there', await p.evaluate(() => document.querySelector('.ch').dataset.sec === 'exam' && !!document.activeElement.closest('#chp-exam')));
+  f = await tabTo(/Half-length exam/i, 60);
   ok('Tab reaches the half-length exam button', !!f, f);
   await p.keyboard.press('Enter'); await p.waitForTimeout(500);
   f = await focus();

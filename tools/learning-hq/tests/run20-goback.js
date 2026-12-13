@@ -83,7 +83,7 @@ const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/pla
 
   /* 4. Timed exam: move within the section, review screen, then submit */
   await go('#course-praxis5358'); await p.waitForTimeout(600);
-  await click('[data-act=startExam][data-half="1"]'); await click('.modal [data-y]'); await p.waitForTimeout(900);
+  await p.click('.ch-grid [data-s=exam]').catch(() => {}); await click('[data-act=startExam][data-half="1"]'); await click('.modal [data-y]'); await p.waitForTimeout(900);
   const e1 = await q(); await click('#main .opt'); await click('[data-act=examMove][data-d="1"]');
   await click('[data-act=examFlag]');
   ok('exam: Mark for review', await p.$eval('[data-act=examFlag]', e => e.getAttribute('aria-pressed') === 'true'));
@@ -101,7 +101,7 @@ const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/pla
   /* 5. Timed exam with sections: a finished section cannot be reopened */
   await go('#course-sat'); await p.waitForTimeout(1200);
   if (await p.$('[data-act=startExam][data-half="1"]')) {
-    await click('[data-act=startExam][data-half="1"]'); await click('.modal [data-y]'); await p.waitForTimeout(900);
+    await p.click('.ch-grid [data-s=exam]').catch(() => {}); await click('[data-act=startExam][data-half="1"]'); await click('.modal [data-y]'); await p.waitForTimeout(900);
     const firstSec = await p.$$eval('.qnav .qgrid button', l => l.map(x => +x.dataset.i));
     await click('[data-act=examReview]'); await click('[data-act=examEnd]'); await click('.modal [data-y]'); await p.waitForTimeout(500);
     const secTwo = await p.$$eval('.qnav .qgrid button', l => l.map(x => +x.dataset.i));

@@ -20,7 +20,7 @@ const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/pla
     await p.screenshot({path:'/home/user/tests/shots/wk-lesson-charts.png', fullPage:true}); }
   // full exam
   await p.goto(U + '#course-workkeys'); await p.waitForTimeout(600); await noTour();
-  await p.click('[data-act=startExam]:not([data-half])'); await p.waitForTimeout(200); await p.click('.modal [data-y]'); await p.waitForTimeout(500);
+  await p.click('.ch-grid [data-s=exam]').catch(() => {}); await p.click('[data-act=startExam]:not([data-half])'); await p.waitForTimeout(200); await p.click('.modal [data-y]'); await p.waitForTimeout(500);
   const live = await p.evaluate(k => { const s = JSON.parse(localStorage.getItem(k)); const L = s.examLive, c = {}; L.list.forEach(x => c[x.cat] = (c[x.cat] || 0) + 1); return {n:L.list.length, secs:L.exam.secs.map(x => x.name + ' ' + (x.to - x.from) + 'q/' + x.minutes + 'm'), cats:c}; }, K);
   console.log('exam:', JSON.stringify(live), '| timer', await p.$eval('#timer', e => e.textContent));
   // jump to section 2 (Graphic Literacy) by expiring section 1
@@ -41,7 +41,7 @@ const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/pla
   // course page after the exam: category groups cover all three tests
   await p.goto(U + '#course-workkeys'); await p.waitForTimeout(700);
   console.log('category buttons after:', await p.$$eval('[data-act=practiceCat]', d => d.length));
-  await p.click('[data-act=practiceCat]'); await p.waitForTimeout(500);
+  await p.click('.ch-grid [data-s=practice]').catch(() => {}); await p.click('[data-act=practiceCat]'); await p.waitForTimeout(500);
   console.log('practice started:', await p.$eval('h1', e => e.textContent.slice(0, 80)));
   // Core still builds its exam after the multi-section category change
   await p.goto(U + '#course-praxis5752'); await p.waitForTimeout(800);

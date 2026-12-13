@@ -11,7 +11,7 @@ const { chromium } = require('/tmp/pw/node_modules/playwright-core');
   console.log('plan weeks:', await p.$$eval('.plan>li', l=>l.length), await p.$eval('#plan p', e=>e.textContent));
   await p.screenshot({path:'/home/user/tests/shots/exam-course.png', fullPage:true});
   // full exam
-  await p.click('[data-act=startExam]:not([data-half])'); await p.waitForTimeout(200); await p.click('.modal [data-y]'); await p.waitForTimeout(500);
+  await p.click('.ch-grid [data-s=exam]').catch(() => {}); await p.click('[data-act=startExam]:not([data-half])'); await p.waitForTimeout(200); await p.click('.modal [data-y]'); await p.waitForTimeout(500);
   console.log('exam header:', await p.$eval('.exam .muted.small', e=>e.textContent), '| timer', await p.$eval('#timer', e=>e.textContent));
   console.log('q count text:', await p.$eval('.exam .row span.muted.small', e=>e.textContent));
   const live = await p.evaluate(()=>{const s=JSON.parse(localStorage.getItem('mclearn_learning_headquarters_v1'));const L=s.examLive;const c={};L.list.forEach(x=>c[x.cat]=(c[x.cat]||0)+1);return {n:L.list.length,min:L.exam.secs[0].minutes,cats:c,uniq:new Set(L.list.map(x=>x.qi)).size}});
@@ -37,7 +37,7 @@ const { chromium } = require('/tmp/pw/node_modules/playwright-core');
   console.log('checklist:', await p.$$eval('.checks li', l=>l.map(x=>x.className+':'+x.textContent.trim().slice(0,45))));
   console.log('ready after:', await p.$eval('.ready b', e=>e.textContent));
   // half exam, submit via dialog
-  await p.click('[data-act=startExam][data-half]'); await p.click('.modal [data-y]'); await p.waitForTimeout(400);
+  await p.click('.ch-grid [data-s=exam]').catch(() => {}); await p.click('[data-act=startExam][data-half]'); await p.click('.modal [data-y]'); await p.waitForTimeout(400);
   console.log('half:', await p.$eval('.exam .row span.muted.small', e=>e.textContent), await p.$eval('#timer', e=>e.textContent));
   await p.keyboard.press('a'); await p.waitForTimeout(80);
   await p.click('[data-act=examReview]'); await p.waitForTimeout(150); await p.click('[data-act=examEnd]'); await p.waitForTimeout(150); console.log('confirm:', await p.$eval('.modal p', e=>e.textContent)); await p.click('.modal [data-y]'); await p.waitForTimeout(400);
@@ -58,7 +58,7 @@ const { chromium } = require('/tmp/pw/node_modules/playwright-core');
   // phone
   const ph = await b.newContext({viewport:{width:390,height:844}}); const q = await ph.newPage(); q.on('pageerror', e=>errs.push('phone '+e.message));
   await q.goto(U+'#course-praxis5412'); await q.waitForTimeout(800); console.log('phone width', await q.evaluate(()=>document.documentElement.scrollWidth));
-  await q.click('[data-act=startExam][data-half]'); await q.click('.modal [data-y]'); await q.waitForTimeout(400); console.log('phone exam width', await q.evaluate(()=>document.documentElement.scrollWidth));
+  await q.click('.ch-grid [data-s=exam]').catch(() => {}); await q.click('[data-act=startExam][data-half]'); await q.click('.modal [data-y]'); await q.waitForTimeout(400); console.log('phone exam width', await q.evaluate(()=>document.documentElement.scrollWidth));
   await q.screenshot({path:'/home/user/tests/shots/phone-exam.png'});
   console.log('ERRORS:', errs.length?errs.join('\n'):'none'); await b.close();
 })();

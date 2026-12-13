@@ -118,7 +118,7 @@ const fs = require('fs');
   await p.waitForTimeout(600);
   await p.click('#hdfab'); await p.waitForTimeout(200);
   await p.click('#hdpanel [data-act=hdClose]');
-  await p.click('#main [data-act=startExam][data-half]'); await p.waitForTimeout(300); await p.click('.modal [data-y]'); await p.waitForTimeout(900);
+  await p.click('.ch-grid [data-s=exam]').catch(() => {}); await p.click('#main [data-act=startExam][data-half]'); await p.waitForTimeout(300); await p.click('.modal [data-y]'); await p.waitForTimeout(900);
   ok('help button hidden during a timed exam', !(await p.isVisible('#hdfab')));
   ok('panel closed during a timed exam', !(await panel(p)));
   await p.evaluate(() => { location.hash = 'home'; }); await p.waitForTimeout(500);

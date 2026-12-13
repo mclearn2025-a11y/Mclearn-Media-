@@ -17,16 +17,15 @@ const fs = require('fs');
   // Home: goal first, both divisions, no empty counters, recommendations from both divisions
   await p.goto(U); await p.waitForTimeout(1200); await noTour();
   let t = await txt();
-  ok('home asks the goal first', /What would you like to accomplish\?/.test(t));
+  ok('home leads with one clear start, then the goal', /Let's find your first course/.test(t) && /Or pick a goal/.test(t) && t.indexOf("Let's find") < t.indexOf('Or pick a goal'));
   ok('home shows the five goals', await p.$$eval('.aim', l => l.length) === 5);
-  ok('home shows the six schools, not the old divisions, for a new learner', await p.$$eval('.divs .div', l => l.length) === 0 && await p.$$eval('.schools .school', l => l.length) >= 6);
+  ok('home is big icon buttons, not the old divisions', await p.$$eval('.divs .div', l => l.length) === 0 && await p.$$eval('.st-grid a.st-tile .st-ico svg', l => l.length) >= 6 && !!(await p.$('.st-tile[href="#schools"]')));
   ok('no zero counters for a new learner', await p.$$eval('.stats .stat', l => l.length) === 0);
-  const recDivs = await p.$$eval('.grid .card', l => l.map(c => c.className));
-  ok('recommendations include an original course', recDivs.some(c => /orig/.test(c)) || (await txt()).includes('McLearn original'), recDivs);
+  ok('new learner home stays short', (await txt()).split(/\s+/).length < 140, (await txt()).split(/\s+/).length);
   ok('no Praxis default start for a new learner', !/Start Praxis Gifted/.test(t));
   await p.click('.aim[data-k=creative]'); await p.waitForTimeout(500);
   t = await txt();
-  ok('choosing a goal points to a matching course', /Your goal: Creative development/.test(t) && /(Film|Music|Writing)/.test(await p.$eval('.next', e => e.textContent)), await p.$eval('.next', e => e.textContent));
+  ok('choosing a goal points to a matching course', /Your goal: Creative development/.test(t) && /(Film|Music|Writing)/.test(await p.$eval('.next', e => e.textContent)) && !!(await p.$('.next a.st-big[href^="#lesson-"]')), await p.$eval('.next', e => e.textContent));
 
   // Navigation: five areas + instructor workspace
   // 2028 campus menu: a short main menu, the five learner areas kept whole under More
@@ -43,22 +42,23 @@ const fs = require('fs');
   // Counts on the dashboard come from the full courses
   await p.evaluate(() => { const s = JSON.parse(localStorage.getItem('mclearn_learning_headquarters_v1')); s.questionAttempts = 3; s.correctAnswers = 2; localStorage.setItem('mclearn_learning_headquarters_v1', JSON.stringify(s)); });
   await p.goto(U + '#home'); await p.reload(); await p.waitForTimeout(900); await noTour();
-  const avail = await p.$eval('.stats .stat small', e => e.textContent);
+  const avail = await p.$eval('.st-tile[href="#schools"] small', e => e.textContent);
   const CDIR = __dirname + '/../../../learn/courses/';
-  const expect = fs.readdirSync(CDIR).filter(f => f.endsWith('.json') && !f.endsWith('.es.json')).reduce((n, f) => n + JSON.parse(fs.readFileSync(CDIR + f, 'utf8')).units.reduce((k, u) => k + u.lessons.length, 0), 0);
-  ok('lessons available = sum of full courses', avail.includes(String(expect)) && expect > 400, { avail, expect });
+  const expect = fs.readdirSync(CDIR).filter(f => f.endsWith('.json') && !f.endsWith('.es.json')).length;
+  ok('course count on Home = full course files', avail.includes(String(expect)) && expect > 20, { avail, expect });
 
   // Test length: labeled honestly
   await p.goto(U + '#course-praxis5358'); await p.waitForTimeout(2500); await noTour();
-  await p.evaluate(() => document.querySelectorAll('details.wf-fold').forEach(d => d.open = true));   // walkfix.js folds reference sections
+  await p.click('.ch-grid [data-s=exam]'); await p.waitForTimeout(300);
   t = await txt();
-  ok('full-length exam is 120 questions', /Start the full-length exam \(120 questions/.test(t));
-  ok('half-length labeled as shorter', /Half-length practice \(60 questions, shorter than the real test/.test(t), t.match(/Half-length[^\n]*/));
+  ok('course home opens the Exam area with big start buttons', /Full-length exam\s*120 questions/.test(t) && /Half-length exam\s*60 questions, shorter than the real test/.test(t), t.slice(0, 400));
+  await p.evaluate(() => { document.querySelectorAll('.ch-pane').forEach(x => x.hidden = false); document.querySelectorAll('details.wf-fold, details.ch-fold').forEach(d => d.open = true); });   // structure.js areas and folds
+  t = await txt();
   ok('no 60-question "full-length" anywhere', !/full-length[^.]{0,40}60 questions|60-question practice test/i.test(t));
   ok('verification stamp shows spec, date and next review', /Verification status/.test(t) && /Aligned to: ETS Praxis Gifted Education \(5358\) Study Companion/.test(t) && /Next review:/.test(t) && /Not yet reviewed by an outside subject-matter expert/.test(t));
   ok('course status is Preview while no review is recorded', /Course status: Preview/.test(t) && !/Verified Alignment\s*Checked line by line/.test(t) && /still needs for the next level/.test(t));
   await p.goto(U + '#course-filmmaking'); await p.waitForTimeout(2000); await noTour();
-  await p.evaluate(() => document.querySelectorAll('details.wf-fold').forEach(d => d.open = true));
+  await p.evaluate(() => { document.querySelectorAll('.ch-pane').forEach(x => x.hidden = false); document.querySelectorAll('details.wf-fold, details.ch-fold').forEach(d => d.open = true); });
   ok('original course stamp says it has its own syllabus', /Original McLearn Media course, written to its own published syllabus/.test(await txt()));
 
   // Help, Privacy, Terms agree

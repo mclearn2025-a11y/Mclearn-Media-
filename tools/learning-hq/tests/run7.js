@@ -14,11 +14,11 @@ const { chromium } = require('/tmp/pw/node_modules/playwright-core');
   console.log('speak blocks:', await p.evaluate(()=>document.querySelectorAll('#main article.reading :is(h1, .objective, h2, p, li)').length));
   await p.screenshot({path:'/home/user/tests/shots/lesson.png', fullPage:true});
   await go('course-praxis5412'); console.log('tools:', await t('section.tools'));
-  await p.click('[data-act=practiceMix]'); await p.waitForTimeout(300); console.log('mix:', await t('.qbox .muted.small'));
+  await p.click('.ch-grid [data-s=practice]').catch(() => {}); await p.click('[data-act=practiceMix]'); await p.waitForTimeout(300); console.log('mix:', await t('.qbox .muted.small'));
   // wrong answer -> why chips
   for (let k=0;k<4;k++){ await p.click('.opt >> nth='+k); await p.waitForTimeout(150); if (await p.$('.fb.bad')) break; if (await p.$('#nextq')) { await p.click('#nextq'); await p.waitForTimeout(150);} }
   console.log('why:', await t('.why')); await p.click('.why [data-r=two]'); console.log('tip:', await t('.why .tip'));
-  await go('course-praxis5412'); await p.click('[data-act=unitQuiz][data-u="2"]'); await p.waitForTimeout(400); console.log('unit quiz:', await t('h1'), await t('.qbox .muted.small'));
+  await go('course-praxis5412'); await p.click('.ch-grid [data-s=practice]').catch(() => {}); await p.click('[data-act=unitQuiz][data-u="2"]'); await p.waitForTimeout(400); console.log('unit quiz:', await t('h1'), await t('.qbox .muted.small'));
   await go('guide-praxis5358'); console.log('guide units:', await p.$$eval('.guide', g=>g.length), 'terms', await p.$$eval('.gloss dt', g=>g.length));
   await p.screenshot({path:'/home/user/tests/shots/guide.png'});
   await go('certificate-praxis5358'); console.log('cert:', await t('h1'));
@@ -29,7 +29,7 @@ const { chromium } = require('/tmp/pw/node_modules/playwright-core');
   await go('insights'); console.log('ins2:', await t('section.sec.two'));
   await go('practice-praxis5358'); await p.click('.conf [data-v=sure]'); await p.click('.opt'); console.log('conf saved', await p.evaluate(()=>JSON.parse(localStorage.getItem('mclearn_learning_headquarters_v1')).conf.length));
   // timed exam must not show conf/why
-  await go('course-praxis5358'); await p.click('[data-act=startExam][data-half]'); await p.click('.modal [data-y]'); await p.waitForTimeout(400);
+  await go('course-praxis5358'); await p.click('.ch-grid [data-s=exam]').catch(() => {}); await p.click('[data-act=startExam][data-half]'); await p.click('.modal [data-y]'); await p.waitForTimeout(400);
   console.log('exam conf/why:', await p.$$eval('.conf,.why,.askai', x=>x.length));
   const m = await b.newContext({viewport:{width:390,height:844}, isMobile:true}); const q = await m.newPage(); q.on('pageerror', e=>errs.push('m '+e.message));
   for (const h of ['lesson-praxis5358-0','professor-praxis5358','counselor','insights','testday']) { await q.goto(U+'#'+h); await q.waitForTimeout(1000); console.log('m', h, await q.evaluate(()=>document.documentElement.scrollWidth)); }
