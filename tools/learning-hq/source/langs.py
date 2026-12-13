@@ -13,6 +13,14 @@ The source is ONE shared curriculum in source/languages/:
     dialog: (speaker, english, spanish)
     notes:  {target id: {teaching language: text}}. Text markup: blank line = new paragraph, "- " = list,
             "| a | b |" lines = table (first row = header), *word* = a word in the language being learned.
+
+OTHER LANGUAGES (French, Portuguese, ...) live in source/languages/<code>/: course.py (COURSE = {title, tagline,
+about}, each {teaching language: text}) and u01.py ... with TR = {lesson id: {
+    items:  {English text of the shared item: target text}  (or a dict {t, en, es, r} to override meanings or add a
+            pronunciation line r); a shared item left out is skipped for this language,
+    extra:  [(target text, english meaning, spanish meaning)] added after the shared items,
+    dialog: [target text for each shared dialog line, in order] (or dicts {t, r, en, es} to change the meaning shown),
+    notes:  {"en": ..., "es": ...}}}.
 A course is built for every target in COURSES; it is taught in every OTHER language that has notes for it.
 Learner records are keyed by lesson id and item position: never reorder or delete published items or lessons; add new
 items at the END of a lesson and new lessons at the end of a unit.
@@ -36,7 +44,12 @@ def main():
     if len(ids) != len(set(ids)): errs.append('duplicate lesson ids')
     os.makedirs(OUT, exist_ok=True)
     summary = []
-    for tgt, meta in course.COURSES.items():
+    targets = [(t, m, None) for t, m in course.COURSES.items()]
+    for d in sorted(glob.glob(os.path.join(SRC, '*', 'course.py'))):
+        code = os.path.basename(os.path.dirname(d)); tr = {}
+        for p in sorted(glob.glob(os.path.join(os.path.dirname(d), 'u[0-9][0-9].py'))): tr.update(load(p).TR)
+        targets.append((code, load(d).COURSE, tr))
+    for tgt, meta, tr in targets:
         insts = [L for L in LANGS if L != tgt]
         units = []
         for u in course.UNITS:
@@ -44,28 +57,51 @@ def main():
             if not ul: continue
             out_ls = []
             for l in ul:
+                T = tr.get(l['id']) if tr is not None else None
+                if tr is not None and T is None: errs.append(f"{tgt}: no translation for {l['id']}"); continue
                 items = []
+                used = set()
                 for it in l['items']:
                     en, es = it[0], it[1]; ex = it[2] if len(it) > 2 else {}
-                    if ex.get('only') and ex['only'] != tgt: continue
                     row = {'en': en, 'es': es}
-                    t = row[tgt].strip()
-                    m = {L: ex.get(L + '_m', row[L]).strip() for L in insts}
-                    if not t or not all(m.values()): errs.append(f"{l['id']}: empty item {it}")
-                    items.append({'t': t, 'm': m})
+                    if T is None:
+                        if ex.get('only') and ex['only'] != tgt: continue
+                        t, r = row[tgt].strip(), ''
+                        m = {L: ex.get(L + '_m', row[L]).strip() for L in insts}
+                    else:
+                        v = T['items'].get(en)
+                        if v is None: continue
+                        used.add(en)
+                        if isinstance(v, str): v = {'t': v}
+                        t, r = v['t'].strip(), v.get('r', '')
+                        m = {L: v.get(L, ex.get(L + '_m', row[L])).strip() for L in insts}
+                    if not t or not all(m.values()): errs.append(f"{tgt} {l['id']}: empty item {it}")
+                    items.append({'t': t, 'm': m, **({'r': r} if r else {})})
+                if T is not None:
+                    for k in T['items']:
+                        if k not in used: errs.append(f"{tgt} {l['id']}: translation key matches no item: {k!r}")
+                    for x in T.get('extra', []):
+                        items.append({'t': x[0], 'm': {'en': x[1], 'es': x[2]}})
                 dialog = []
-                for w, en, es in l['dialog']:
+                if T is not None and len(T['dialog']) != len(l['dialog']): errs.append(f"{tgt} {l['id']}: dialog has {len(T['dialog'])} lines, needs {len(l['dialog'])}")
+                for k, (w, en, es) in enumerate(l['dialog']):
                     row = {'en': en, 'es': es}
-                    dialog.append([w, row[tgt], {L: row[L] for L in insts}])
-                note = l['notes'].get(tgt, {})
+                    if T is None: line, r = row[tgt], ''
+                    else:
+                        v = T['dialog'][k] if k < len(T['dialog']) else ''
+                        if isinstance(v, str): v = {'t': v}
+                        line, r = v['t'], v.get('r', '')
+                    mm = {L: (v.get(L) if T is not None and v.get(L) else row[L]) for L in insts}
+                    dialog.append([w, line, mm] + ([r] if r else []))
+                note = (T or {}).get('notes') if T is not None else l['notes'].get(tgt, {})
+                note = note or {}
                 for L in insts:
                     if not note.get(L, '').strip(): errs.append(f"{l['id']}: no note for {tgt} taught in {L}")
                 for k in ('title', 'goal'):
                     for L in insts:
                         if not l[k].get(L): errs.append(f"{l['id']}: no {k} in {L}")
-                if len(items) < 8: errs.append(f"{l['id']}: only {len(items)} items for {tgt}")
+                if len(items) < 8: errs.append(f"{tgt} {l['id']}: only {len(items)} items")
                 if len(dialog) < 4: errs.append(f"{l['id']}: dialog too short")
-                ts = [i['t'] for i in items]
                 out_ls.append({'id': l['id'], 'title': {L: l['title'][L] for L in insts}, 'goal': {L: l['goal'][L] for L in insts},
                                'scene': {L: l.get('scene', {}).get(L, '') for L in insts}, 'items': items, 'dialog': dialog,
                                'note': {L: note.get(L, '') for L in insts}})

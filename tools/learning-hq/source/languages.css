@@ -80,3 +80,4 @@
 .lg-q .fb .lg-btns{display:inline-flex;margin-left:6px;vertical-align:middle}
 @media (max-width:600px){.lg-steps{top:56px}.lg-step span:last-child{font-size:.75rem}.lg-big{font-size:1.25rem}}
 @media (prefers-reduced-motion:reduce){.lg-line.now{outline-offset:0}}
+.lg-rom{color:var(--brand-deep);font-size:.95rem;font-style:italic}

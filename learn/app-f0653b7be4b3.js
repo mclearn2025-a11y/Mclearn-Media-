@@ -12969,13 +12969,22 @@ AFTER.push(() => { try { chBuild(); lsBar(); } catch (e) { if (window.console) c
    learn/languages/<id>.json). Learner records are keyed by lesson id and item position: never reorder or delete
    published items in a lesson; add new ones at the end. */
 const LG_LIST = [
-  {id:'es', name:['Spanish', 'Español'], native:'Español', abbr:'Es', voice:['es-US', 'es-MX', 'es-419', 'es-ES', 'es'], ready:true,
+  {id:'es', name:['Spanish', 'Español'], native:'Español', abbr:'Es', voice:['es-US', 'es-MX', 'es-419', 'es-ES', 'es'], ready:true, keys:['á', 'é', 'í', 'ó', 'ú', 'ñ', 'ü', '¿', '¡'],
     blurb:['Spoken by about 500 million people, and the second language of the United States.', 'Lo hablan unos 500 millones de personas y es la segunda lengua de Estados Unidos.']},
   {id:'en', name:['English', 'Inglés'], native:'English', abbr:'En', voice:['en-US', 'en-GB', 'en'], ready:true,
     blurb:['The language of work, school and travel in the U.S. and much of the world.', 'El idioma del trabajo, la escuela y los viajes en EE. UU. y en gran parte del mundo.']},
-  {id:'fr', name:['French', 'Francés'], native:'Français', abbr:'Fr', voice:['fr-FR', 'fr-CA', 'fr'], ready:false},
+  {id:'fr', name:['French', 'Francés'], native:'Français', abbr:'Fr', voice:['fr-FR', 'fr-CA', 'fr'], ready:true, keys:['é', 'è', 'ê', 'à', 'â', 'ç', 'ù', 'û', 'î', 'ï', 'ô', 'œ', 'ë', '«', '»'],
+    blurb:['Spoken on five continents: France, Canada, Haiti, Belgium, Switzerland and much of Africa.', 'Se habla en cinco continentes: Francia, Canadá, Haití, Bélgica, Suiza y gran parte de África.']},
+  {id:'pt', name:['Portuguese', 'Portugués'], native:'Português', abbr:'Pt', voice:['pt-BR', 'pt-PT', 'pt'], ready:false},
+  {id:'de', name:['German', 'Alemán'], native:'Deutsch', abbr:'De', voice:['de-DE', 'de'], ready:false},
   {id:'zh', name:['Mandarin Chinese', 'Chino mandarín'], native:'中文', abbr:'中', voice:['zh-CN', 'zh-TW', 'zh'], ready:false},
-  {id:'ar', name:['Arabic', 'Árabe'], native:'العربية', abbr:'ع', voice:['ar-SA', 'ar-EG', 'ar'], ready:false}
+  {id:'ar', name:['Arabic', 'Árabe'], native:'العربية', abbr:'ع', voice:['ar-SA', 'ar-EG', 'ar'], ready:false},
+  {id:'ko', name:['Korean', 'Coreano'], native:'한국어', abbr:'한', voice:['ko-KR', 'ko'], ready:false},
+  {id:'ja', name:['Japanese', 'Japonés'], native:'日本語', abbr:'日', voice:['ja-JP', 'ja'], ready:false},
+  {id:'vi', name:['Vietnamese', 'Vietnamita'], native:'Tiếng Việt', abbr:'Vi', voice:['vi-VN', 'vi'], ready:false},
+  {id:'ht', name:['Haitian Creole', 'Criollo haitiano'], native:'Kreyòl ayisyen', abbr:'Ht', voice:['ht', 'fr-HT'], ready:false},
+  {id:'tl', name:['Tagalog (Filipino)', 'Tagalo (filipino)'], native:'Tagalog', abbr:'Tl', voice:['fil-PH', 'tl', 'fil'], ready:false},
+  {id:'hi', name:['Hindi', 'Hindi'], native:'हिन्दी', abbr:'हि', voice:['hi-IN', 'hi'], ready:false}
 ];
 const LG_INST = [['en', 'English'], ['es', 'Español']];
 const LGD = {};                     // loaded course files, by language id
@@ -13179,7 +13188,7 @@ function lgLesson(d, m, l){
   let body = '';
   if (step === 'words') body = `<section class="band" aria-labelledby="lgw"><h2 id="lgw" class="h3">${lt('Listen, then say each one', 'Escucha y luego di cada una')}</h2>
     <p class="small muted">${lt('Tap Listen, then Slow, then Say it. Saying it out loud is what makes it stick.', 'Toca Escuchar, luego Despacio y luego Dilo tú. Decirlo en voz alta es lo que hace que se te quede.')}</p>
-    <ul class="lg-cards">${l.items.map((it, k) => `<li class="lg-card"><div class="lg-ct"><span class="lg-big" lang="${id}">${esc(it.t)}</span><span class="lg-mean">${esc(lgM(it.m))}</span>${it.n && lgM(it.n) ? `<span class="tiny muted">${esc(lgM(it.n))}</span>` : ''}</div>${lgSoundBtns(id, it.t, 'lgo' + k)}<div class="lg-out" id="lgo${k}" aria-live="polite"></div></li>`).join('')}</ul>
+    <ul class="lg-cards">${l.items.map((it, k) => `<li class="lg-card"><div class="lg-ct"><span class="lg-big" lang="${id}">${esc(it.t)}</span>${it.r ? `<span class="lg-rom">${esc(it.r)}</span>` : ''}<span class="lg-mean">${esc(lgM(it.m))}</span>${it.n && lgM(it.n) ? `<span class="tiny muted">${esc(lgM(it.n))}</span>` : ''}</div>${lgSoundBtns(id, it.t, 'lgo' + k)}<div class="lg-out" id="lgo${k}" aria-live="polite"></div></li>`).join('')}</ul>
     <div class="row"><button class="btn" data-act="lgStep" data-s="note">${lt('Next: Grammar and tips', 'Siguiente: Gramática y consejos')} ${ico('next')}</button></div></section>`;
   else if (step === 'note') body = `<section class="band lg-note" aria-labelledby="lgn"><h2 id="lgn" class="h3">${lt('Grammar and tips', 'Gramática y consejos')}</h2>${lgRich(id, lgM(l.note))}
     <div class="row"><button class="btn" data-act="lgStep" data-s="talk">${lt('Next: Conversation', 'Siguiente: Conversación')} ${ico('next')}</button></div></section>`;
@@ -13187,7 +13196,7 @@ function lgLesson(d, m, l){
     body = `<section class="band lg-talk" aria-labelledby="lgtk"><h2 id="lgtk" class="h3">${lt('Conversation', 'Conversación')}</h2>
     ${l.scene && lgM(l.scene) ? `<p class="small muted">${esc(lgM(l.scene))}</p>` : ''}
     <div class="row"><button class="btn" data-act="lgPlayAll">${ico('play')} ${lt('Listen to it all', 'Escuchar todo')}</button><span class="small">${lt('I play', 'Yo hago de')}:</span>${who.map(w => `<button class="lg-pill sm${LS.me === w ? ' on' : ''}" data-act="lgMe" data-w="${esc(w)}" aria-pressed="${LS.me === w}">${esc(w)}</button>`).join('')}</div>
-    <ol class="lg-dlg">${l.dialog.map(([w, t, mm], k) => `<li class="lg-line${w === LS.me ? ' me' : ''}" data-line="${k}"><span class="lg-who">${esc(w)}</span><div><span class="lg-big sm" lang="${id}">${esc(t)}</span><span class="lg-mean">${esc(lgM(mm))}</span>${lgSoundBtns(id, t, 'lgd' + k, w !== LS.me)}<div class="lg-out" id="lgd${k}" aria-live="polite"></div></div></li>`).join('')}</ol>
+    <ol class="lg-dlg">${l.dialog.map(([w, t, mm, rr], k) => `<li class="lg-line${w === LS.me ? ' me' : ''}" data-line="${k}"><span class="lg-who">${esc(w)}</span><div><span class="lg-big sm" lang="${id}">${esc(t)}</span>${rr ? `<span class="lg-rom">${esc(rr)}</span>` : ''}<span class="lg-mean">${esc(lgM(mm))}</span>${lgSoundBtns(id, t, 'lgd' + k, w !== LS.me)}<div class="lg-out" id="lgd${k}" aria-live="polite"></div></div></li>`).join('')}</ol>
     <p class="small muted">${lt('Your lines are highlighted. Say them out loud after the other person speaks. Then switch parts.', 'Tus líneas están resaltadas. Dilas en voz alta después de que hable la otra persona. Luego cambia de papel.')}</p>
     <div class="row"><button class="btn" data-act="lgStep" data-s="practice">${lt('Next: Practice', 'Siguiente: Práctica')} ${ico('next')}</button></div></section>`; }
   else body = lgQuizBox(d, m, 'lesson', l, next, prev);
@@ -13254,7 +13263,7 @@ function lgQuizBox(d, m, kind, scope, next){
     <div class="lg-tiles">${q.tiles.map((w, k) => q.used && q.used.includes(k) ? `<span class="lg-tile ghost" aria-hidden="true">${esc(w)}</span>` : `<button class="lg-tile" data-act="lgTile" data-k="${k}"${done ? ' disabled' : ''} lang="${id}">${esc(w)}</button>`).join('')}</div>
     ${done ? '' : `<div class="row"><button class="btn" data-act="lgCheck"${q.got.length ? '' : ' disabled'}>${lt('Check', 'Comprobar')}</button><button class="btn quiet" data-act="lgClear">${lt('Clear', 'Borrar')}</button></div>`}`;
   else body = `<label class="sr" for="lgType">${lt('Your answer', 'Tu respuesta')}</label><input id="lgType" class="lg-in" lang="${id}" autocomplete="off" autocapitalize="off" spellcheck="false" value="${esc(T.typed || '')}"${done ? ' disabled' : ''}>
-    ${id === 'es' && !done ? `<div class="lg-keys" aria-label="${lt('Accented letters', 'Letras con acento')}">${['á', 'é', 'í', 'ó', 'ú', 'ñ', 'ü', '¿', '¡'].map(ch => `<button class="lg-key" data-act="lgKey" data-c="${ch}" lang="es">${ch}</button>`).join('')}</div>` : ''}
+    ${(m.keys || []).length && !done ? `<div class="lg-keys" aria-label="${lt('Special letters', 'Letras especiales')}">${m.keys.map(ch => `<button class="lg-key" data-act="lgKey" data-c="${ch}" lang="${id}">${ch}</button>`).join('')}</div>` : ''}
     ${done ? '' : `<div class="row"><button class="btn" data-act="lgCheck">${lt('Check', 'Comprobar')}</button></div>`}`;
   const fb = done ? `<div class="fb ${T.ok ? 'good' : 'bad'}" role="status"><b>${T.ok ? lt('Right.', 'Correcto.') : lt('Not quite.', 'Casi.')}</b> ${T.ok && T.accent ? lt('Watch the accents', 'Cuidado con los acentos') + ': ' : T.ok ? '' : lt('Answer', 'Respuesta') + ': '}${lgT(id, q.it.t)} = ${esc(lgM(q.it.m))} ${lgSoundBtns(id, q.it.t, 'lgfb', false)}<div class="lg-out" id="lgfb" aria-live="polite"></div>
     <div class="row" style="margin-top:10px"><button class="btn" data-act="lgNextQ" id="lgNextQ">${T.i + 1 < T.qs.length ? lt('Next question', 'Siguiente pregunta') : lt('See my score', 'Ver mi resultado')}</button></div></div>` : '';
@@ -13299,7 +13308,7 @@ document.addEventListener('input', e => { if (e.target && e.target.id === 'lgTyp
 addEventListener('hashchange', () => { if (!/^#lang\//.test(location.hash)) { try { if (lgRec) lgRec.abort(); if (lgMR && lgMR.state !== 'inactive') lgMR.stop(); if (lgCanSpeak()) speechSynthesis.cancel(); } catch (_) {} } });
 
 /* ---------- Where World languages shows up: Home "Where to?", Humanities school, Study help ---------- */
-if (typeof stGo === 'function') { const _stGo = stGo; stGo = function(h){ const r = _stGo(h); r.splice(Math.min(3, r.length), 0, ['#languages', 'globe', tx('World languages', 'Idiomas del mundo'), tx('Spanish, English and more', 'Español, inglés y más')]); return r; }; }
+if (typeof stGo === 'function') { const _stGo = stGo; stGo = function(h){ const r = _stGo(h); r.splice(Math.min(3, r.length), 0, ['#languages', 'globe', tx('World languages', 'Idiomas del mundo'), tx(`${lgReady().length} languages to learn`, `${lgReady().length} idiomas para aprender`)]); return r; }; }
 if (typeof SCHOOLS !== 'undefined') { const hum = SCHOOLS.find(s => s.id === 'humanities'); if (hum) { hum.tools.unshift(['languages', 'World languages']); hum.blurb = ['History, culture, world languages and understanding people.', 'Historia, cultura, idiomas del mundo y comprender a las personas.']; } }
 if (/[?&]gametest\b/.test(location.search)) window.__lg = {LGD, LS, lgStore, lgC, lgMake, lgScore, lgNorm, lgLoad};  // used by tests/run32-languages.js only
 

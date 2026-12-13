@@ -27,8 +27,8 @@ const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/pla
   ok('menu has World languages', await p.$$eval('#nav a[href="#languages"]', a => a.length >= 1));
   await go(p, '#languages');
   ok('hub opens', /World languages/.test(await p.$eval('#main h1', e => e.textContent)));
-  ok('two languages ready', await p.$$eval('.lg-lang', a => a.length === 2));
-  ok('coming next named', /French.*Mandarin.*Arabic/.test(await p.$eval('.lg-soon', e => e.textContent)));
+  ok('three languages ready', await p.$$eval('.lg-lang', a => a.length === 3));
+  ok('coming next named', /Portuguese.*German.*Mandarin.*Arabic/.test(await p.$eval('.lg-soon', e => e.textContent)));
   await p.click('.lg-lang[data-id=es]'); await p.waitForTimeout(300);
   ok('Spanish chosen', await p.$eval('.lg-lang[data-id=es]', e => e.getAttribute('aria-checked')) === 'true');
   ok('cannot be taught in Spanish while learning Spanish', await p.$eval('.lg-pill[data-id=es]', e => e.disabled));
@@ -105,6 +105,20 @@ const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/pla
   ok('English voice used', (await p.evaluate(() => window.__said[0].lang)) === 'en-US');
   ok('Spanish note about English', /inglés/.test(await p.evaluate(() => __lg.LGD.en.units[2].lessons[0].note.es)));
   await go(p, '#languages'); ok('my languages on hub', await p.$$eval('.lg-mt', a => a.length) === 1, await p.evaluate(() => JSON.stringify(__lg.lgStore())));
+  // French, taught in Spanish
+  await go(p, '#languages'); await p.click('.lg-lang[data-id=fr]'); await p.waitForTimeout(300);
+  ok('French can be taught in English or Spanish', await p.$$eval('.lg-pill', b => b.filter(x => !x.disabled).length) === 2);
+  await p.click('.lg-pill[data-id=es]'); await p.waitForTimeout(300); await go(p, '#lang/fr');
+  ok('French course home in Spanish', /Francés/.test(await p.$eval('#main h1', e => e.textContent)) && await p.$$eval('.lg-l', l => l.length) === 40);
+  await go(p, '#lang/fr/u2l2');
+  ok('French words with Spanish meanings', /cuarenta/i.test(await p.$eval('.lg-cards', e => e.textContent)) && await p.$$eval('.lg-card .lg-big[lang=fr]', c => c.length) >= 15);
+  await p.evaluate(() => window.__said = []); await p.click('.lg-card [data-act=lgSay]'); await p.waitForTimeout(50);
+  ok('French voice asked for', /^fr/.test(await p.evaluate(() => window.__said[0].lang)));
+  await p.click('[data-act=lgStep][data-s=practice]'); await p.waitForTimeout(200); await p.click('[data-act=lgStart]'); await p.waitForTimeout(200);
+  const badFr = await p.evaluate(async () => { const d = await __lg.lgLoad('fr'); let bad = [];
+    for (let r = 0; r < 20; r++) d.units.forEach(u => u.lessons.forEach(l => __lg.lgMake(d, {id:'fr'}, 'lesson', l).forEach(q => { if (q.choices && (q.choices.length !== 4 || new Set(q.choices.map(c => c.t)).size !== 4)) bad.push(l.id + ':' + q.it.t); })));
+    return [...new Set(bad)].slice(0, 10); });
+  ok('every French question is answerable', badFr.length === 0, badFr);
   // Humanities school lists it
   await go(p, '#schools/humanities');
   ok('Humanities school links World languages', await p.$$eval('#main a[href="#languages"]', a => a.length >= 1));
