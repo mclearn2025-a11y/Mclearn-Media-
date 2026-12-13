@@ -1,0 +1,7 @@
+MORE = {
+"Tone, attitude and word choice": """Tone can shift. A passage may begin neutrally and become critical, or move from worry to hope. When a question asks about the tone of one paragraph, read that paragraph closely rather than relying on your sense of the whole passage. When it asks about the overall tone, choose the word that fits most of the passage, not only the first or last sentence.""",
+"Word meaning in context and figurative language": """Practice habit. When you meet an unfamiliar word in your own reading, guess its meaning from context before looking it up, then check how close you were. This builds exactly the skill the test measures, and it grows vocabulary faster than memorizing lists.""",
+"Text structure and how parts relate": """Quick check. After reading, try to label each paragraph with three or four words ("old belief," "new evidence," "limits"). These labels make structure questions fast, because the answer usually restates the sequence of your labels in more formal words.""",
+"Paired passages: comparing two texts": """Watch the details. Comparison questions sometimes hinge on one word, such as whether Passage 2 "rejects" or "refines" Passage 1. Choose the verb that matches how strongly the second author responds.""",
+"Applying ideas and drawing conclusions": """Final check. Eliminate any choice that relies on outside knowledge rather than the passage, even if it is true in real life. The test rewards what the passage supports, not what you happen to know about the topic.""",
+}
