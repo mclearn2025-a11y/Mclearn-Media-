@@ -23,6 +23,7 @@ const EXTRA_DEFAULTS = {
     projects:[{title:'Job posting match',prompt:'Find three job postings you want that mention WorkKeys or the NCRC. Write the level each asks for, your current practice estimate on each test, and the gap you will close first.'},{title:'Workplace math from a real project',prompt:'Plan a real task (painting a room, ordering supplies, a delivery route). Write a level 6 or 7 problem with two options and at least two unit conversions, solve it, and show every step.'},{title:'Read and apply a policy',prompt:'Take a real policy from work or school. Write three situations it does not describe directly and decide each one using its wording and purpose, as in Unit 6.'}]},
   black_history:{tags:['history','social studies','high school','homeschool']},
   electrician:{tags:['electrician','electrical','skilled trades','NEC','apprenticeship','licensing exam','career','safety','OSHA']},
+  carpentry:{tags:['carpentry','construction','framing','carpenter','NCCER','building codes','skilled trades','remodeling','apprenticeship','career']},
   jobsite_safety:{tags:['jobsite safety','OSHA','OSHA 10','OSHA 30','construction safety','fall protection','skilled trades','supervisor','career','safety']},
   hvac:{tags:['hvac','heating','air conditioning','refrigeration','EPA 608','heat pump','skilled trades','licensing exam','career','safety']},
   plumbing:{tags:['plumbing','plumber','skilled trades','IPC','UPC','apprenticeship','licensing exam','career','safety','backflow','water heater','gas piping']},
@@ -112,6 +113,7 @@ const COURSE_VERSIONS = {
   plumbing:1,
   hvac:1,
   jobsite_safety:1,
+  carpentry:1,
   cna:1,
   civil_service:1,
   medterm:1

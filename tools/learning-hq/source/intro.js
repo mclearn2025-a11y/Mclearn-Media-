@@ -23,6 +23,12 @@ Six units take you from testing your call, ordination paths and theological educ
 Every lesson has a worked example, practice questions with answers, a quick check and a task for your portfolio. The capstone asks you to build a ministry portfolio with a full sermon, a pastoral care plan and your development plan.
 The course respects every Christian tradition and describes differences fairly. One honest note: this course is study, not ordination. Only your church or religious body can license or ordain you. Finishing the course earns a McLearn Course Completion Record.`},
 
+  carpentry:{en:`Welcome to Carpentry and Construction Training, a McLearn Media course in the School of Skilled Trades.
+It is for future carpenters, construction apprentices, career changers and homeowners who want to build things right.
+Six units take you from tools, safety and lumber, through construction math, drawings, codes and layout, foundations and floor framing, walls, roofs, stairs and flashing, to roofing, insulation, drywall, trim, cabinets, remodeling and decks, and finally estimating, contracts, licensing and exam prep.
+Every lesson has a worked example, practice problems with answers, a quick check and a task for your portfolio. The capstone asks you to plan a backyard shed the way a working carpenter would.
+One honest note: this course is training. It does not give you an NCCER credential, apprenticeship hours or a contractor license, and code values are examples you confirm with your local code. Finishing the course earns a McLearn Course Completion Record.`},
+
   jobsite_safety:{en:`Welcome to Jobsite Safety, a McLearn Media course in the School of Skilled Trades.
 It is for construction workers, apprentices, new and future supervisors, career changers and anyone getting ready for an OSHA 10- or 30-hour construction class.
 Six units take you from how OSHA works and your rights, through falls, ladders and scaffolds, struck-by, trenching and electrical hazards, chemicals, dust, noise, heat and confined spaces, to PPE, tools, fire, emergencies and leading safety as a supervisor.
