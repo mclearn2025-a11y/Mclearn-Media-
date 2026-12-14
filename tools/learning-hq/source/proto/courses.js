@@ -1344,6 +1344,23 @@ People trust leaders whose actions match their stated standards.`,
   },
 
   {
+    id:"medterm",
+    division:"original",
+    category:"Health careers",
+    title:"Medical Terminology and the Human Body",
+    description:"The foundation of every healthcare career: how medical words are built from roots, prefixes and suffixes, safe abbreviations, and the anatomy, conditions, tests and procedures of every body system, ending with turning a chart note into plain language. Education, not medical advice.",
+    level:"Beginner",
+    duration:8,
+    lessons:[
+      {
+        title:"Word parts: roots, combining forms, prefixes and suffixes",
+        content:`Most medical words are built from a small set of reusable parts. Learn the root, the prefix, the suffix and the combining vowel, and you can read words you have never seen.`,
+        objective:"Identify the parts of a medical term and define it from its parts."
+      }
+    ]
+  },
+
+  {
     id:"cna",
     division:"academic",
     category:"Health careers",

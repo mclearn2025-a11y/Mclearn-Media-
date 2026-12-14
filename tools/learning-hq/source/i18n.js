@@ -269,6 +269,7 @@ const ES_COURSES = {
   plumbing:{title:'Formación de plomería: seguridad, sistemas, código y preparación para la licencia', tagline:'Aprende el oficio de plomería correctamente: seguridad, suministro de agua, drenaje y ventilación, aparatos y gas, trabajo de servicio y cómo prepararte para la licencia de tu estado.'},
   management:{title:'Acelerador de gestión avanzada', tagline:'Dirige todo el negocio: finanzas, operaciones, personas, cambio y coaching para gerentes con experiencia.'},
   civil_service:{title:'Preparación para exámenes de servicio civil: empleos federales, estatales y locales', tagline:'Prepárate para los exámenes de empleos de gobierno en todos los niveles y conoce las licencias que piden.'},
+  medterm:{title:'Terminología médica y el cuerpo humano', tagline:'Lee, forma y pronuncia palabras médicas, y conoce los sistemas del cuerpo que describen.'},
   cna:{title:'Asistente de enfermería (CNA): examen y carrera', tagline:'Prepárate para el examen estatal de asistente de enfermería y para tu primer trabajo en salud.'},
   ministry:{title:'Ministerio y predicación: fundamentos para el servicio pastoral', tagline:'Prepárate para el ministerio correctamente: discernir tu llamado, leer bien las Escrituras, preparar y predicar sermones, cuidar a las personas en crisis, dirigir la adoración y la iglesia, y servir con integridad.'},
   autism:{title:'Comprender y vivir con autismo', tagline:'Qué es el autismo, lo que la mayoría no sabe y cómo apoyar a las personas autistas en cada etapa.'},

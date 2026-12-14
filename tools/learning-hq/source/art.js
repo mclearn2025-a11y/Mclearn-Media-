@@ -183,6 +183,11 @@ const COVERS = {
     ${[124,164,204,244,284].map(x => `<rect x="${x - 8}" y="98" width="16" height="58" rx="3" ${W} opacity=".8"/>`).join('')}
     <rect x="92" y="160" width="216" height="12" fill="${a}" opacity=".9"/>
     <g ${WS} stroke-width="4" opacity=".7"><path d="M40 70h36M40 86h28M40 102h36"/><path d="M324 70l10 10 22-22"/><path d="M324 110l10 10 22-22"/></g>`},
+  medterm:{c:['#2b1a4a','#7b4bb0'], a:'#f3e6ff', code:'Health Academy', art:a => `
+    <g ${WS} stroke-width="5" opacity=".9"><path d="M150 40c-30 0-30 40 0 40s30 40 0 40-30 40 0 40"/><path d="M250 40c30 0 30 40 0 40s-30 40 0 40 30 40 0 40"/></g>
+    ${[60,100,140].map(y => `<path d="M150 ${y}h100" stroke="${a}" stroke-width="4" stroke-linecap="round" opacity=".85"/>`).join('')}
+    <g fill="${a}" opacity=".95" font-family="Georgia,serif" font-size="26" font-weight="700"><text x="40" y="70">cardi/o</text><text x="290" y="160">-itis</text></g>
+    <path d="M30 180h340" ${WS} stroke-width="2" opacity=".4"/>`},
   cna:{c:['#5a1426','#c2456a'], a:'#ffe1e8', code:'Nurse Aide', art:a => `
     <path d="M200 168s-62-38-62-86a34 34 0 0 1 62-20 34 34 0 0 1 62 20c0 48-62 86-62 86z" fill="${a}" opacity=".92"/>
     <path d="M200 86v44M178 108h44" stroke="#c2456a" stroke-width="12" stroke-linecap="round"/>

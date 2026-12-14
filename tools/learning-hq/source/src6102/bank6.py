@@ -1,0 +1,27 @@
+# Medical Terminology practice bank, part 6. Answer index = position of the correct choice (merge.py reshuffles).
+CAT = 'Putting medical language to work'
+Q = [
+ ('Sublingual medicine is given', ['under the tongue', 'into a muscle', 'through the skin', 'into a vein'], 0, 'Sub- (under) + lingu/o (tongue).'),
+ ('PRN on a medication order means', ['as needed', 'every morning', 'by mouth', 'immediately'], 0, 'PRN comes from the Latin pro re nata.'),
+ ('A drug ending in -olol is most likely a', ['beta-blocker', 'statin', 'antibiotic', 'proton pump inhibitor'], 0, 'Metoprolol and atenolol are examples; confirm in a drug reference.'),
+ ("Why is writing 'mcg' instead of 'µg' safer?", ['µ can be misread as m: a 1,000-fold error', 'mcg is shorter and quicker to type', 'µg is a registered brand name', 'mcg means milligrams in most charts'], 0, 'ISMP lists µg as error-prone.'),
+ ('What is the difference between a drug allergy and an intolerance?', ["An allergy is an immune reaction; an intolerance isn't", 'They are two names for exactly the same thing', 'An intolerance is always more dangerous than an allergy', "Only allergies belong on a patient's medication record"], 0, 'Record both, with the reaction.'),
+ ("Comparing a patient's medication lists at each change in care is", ['medication reconciliation', 'polypharmacy', 'a contraindication check only', 'pharmacy compounding'], 0, 'It prevents omissions, duplicates and interactions.'),
+ ('A BMP includes', ['glucose, electrolytes, BUN, creatinine', 'cholesterol and triglycerides', 'a white cell differential count', 'thyroid hormones TSH and T4'], 0, 'The basic metabolic panel.'),
+ ('Which imaging test uses a magnetic field and radio waves?', ['MRI', 'CT', 'X-ray', 'Fluoroscopy'], 0, 'Metal and devices must be screened before MRI.'),
+ ('Which imaging test uses sound waves and no ionizing radiation?', ['Ultrasound', 'CT', 'PET', 'Mammography'], 0, 'Also called sonography.'),
+ ('A lab result far enough outside the range to need immediate reporting is a', ['critical value', 'reference range', 'false negative', 'baseline'], 0, 'Labs have critical-value reporting policies.'),
+ ('Removing fluid from the abdomen with a needle is', ['paracentesis', 'thoracentesis', 'amniocentesis', 'arthrocentesis'], 0, 'Para- (beside) + -centesis (puncture).'),
+ ('The recovery area right after surgery is the', ['PACU', 'OR', 'ED', 'NICU'], 0, 'Post-anesthesia care unit.'),
+ ('The pause before surgery to confirm patient, procedure and site is the', ['time-out', 'informed consent', 'sponge count', 'debridement'], 0, 'Part of the Universal Protocol.'),
+ ('Which suffix means surgical suturing?', ['-rrhaphy', '-rrhea', '-rrhage', '-pexy'], 0, 'As in herniorrhaphy.'),
+ ('A surgical wound whose edges separate is a', ['dehiscence', 'hemostasis', 'anastomosis', 'laparotomy'], 0, 'It needs prompt reporting.'),
+ ('Sudden, fluctuating confusion during an infection is most likely', ['delirium', 'dementia', 'schizophrenia', 'anhedonia'], 0, 'Delirium is often reversible and must be reported.'),
+ ('Cancer that has spread to a distant site is', ['metastatic', 'in situ', 'benign', 'in remission'], 0, 'Metastasis means spread.'),
+ ('A cancer that starts in epithelial tissue is a', ['carcinoma', 'sarcoma', 'lymphoma', 'leukemia'], 0, 'Most cancers are carcinomas.'),
+ ("A person's written wishes about future medical care is an", ['advance directive', 'informed consent', 'care plan', 'discharge summary'], 0, 'Includes living wills and health care proxies.'),
+ ("'Rule out pneumonia' in a note means", ['pneumonia is being checked for', 'pneumonia was found', 'pneumonia was excluded', 'the patient refused testing'], 0, 'R/O means not yet confirmed or excluded.'),
+ ("'Proximal and distal pulses intact' means pulses are", ['present near and far from the trunk', 'absent in all four limbs', 'too fast to count accurately', 'only checked over the heart'], 0, 'Intact means present.'),
+ ('Diaphoresis means', ['heavy sweating', 'difficult breathing', 'low blood sugar', 'a fast pulse'], 0, 'A sign that may accompany low blood sugar, heart problems or fever.'),
+ ('The main purpose of teach-back is to', ['check that your explanation was clear', 'test how much the patient knows', 'replace written discharge instructions', 'make the visit shorter for everyone'], 0, 'Teach-back checks the explainer, not the patient.'),
+]

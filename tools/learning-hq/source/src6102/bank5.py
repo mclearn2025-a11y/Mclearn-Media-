@@ -1,0 +1,26 @@
+# Medical Terminology practice bank, part 5. Answer index = position of the correct choice (merge.py reshuffles).
+CAT = 'Digestion, elimination and reproduction'
+Q = [
+ ('Wave-like muscle contractions that move food are called', ['peristalsis', 'mastication', 'deglutition', 'defecation'], 0, 'Peristalsis moves food through the GI tract.'),
+ ('Which is the first part of the small intestine?', ['Duodenum', 'Jejunum', 'Ileum', 'Cecum'], 0, 'Duodenum, then jejunum, then ileum.'),
+ ('Black, tarry stool from upper GI bleeding is called', ['melena', 'hematochezia', 'hematemesis', 'steatorrhea'], 0, 'Digested blood turns stool black.'),
+ ('An EGD examines the', ['esophagus, stomach and duodenum', 'whole colon', 'gallbladder and bile ducts', 'bladder and urethra'], 0, 'Esophagogastroduodenoscopy.'),
+ ('A surgical opening from the colon through the belly wall is a', ['colostomy', 'colectomy', 'colonoscopy', 'colitis'], 0, 'Col/o + -ostomy.'),
+ ('Inflamed pouches in the colon wall are called', ['diverticulitis', 'diverticulosis', 'colitis', 'hemorrhoids'], 0, '-itis means the pouches are inflamed.'),
+ ('Which organ stores and concentrates bile?', ['Gallbladder', 'Liver (makes bile)', 'Pancreas', 'Duodenum'], 0, 'The liver makes bile; the gallbladder stores it.'),
+ ('Yellowing of the skin and eyes from high bilirubin is', ['jaundice', 'cyanosis', 'erythema', 'pallor'], 0, 'Also called icterus.'),
+ ('Gallstones are called', ['cholelithiasis', 'cholecystitis', 'cirrhosis', 'pancreatitis'], 0, 'Chol/e + lith + -iasis.'),
+ ('Which lab tests often rise in pancreatitis?', ['Amylase and lipase', 'ALT and AST', 'TSH and T4', 'BUN and creatinine'], 0, 'These are pancreatic enzymes.'),
+ ('The filtering unit of the kidney is the', ['nephron', 'neuron', 'alveolus', 'villus'], 0, 'Each kidney has about a million nephrons.'),
+ ('Urine travels from the kidneys to the bladder through the', ['ureters', 'urethra', 'renal veins', 'vas deferens'], 0, 'Two ureters, one urethra.'),
+ ('Painful urination is called', ['dysuria', 'anuria', 'nocturia', 'polyuria'], 0, 'Dys- (painful) + -uria.'),
+ ('Blood in the urine is', ['hematuria', 'pyuria', 'glycosuria', 'proteinuria'], 0, 'Hemat/o + -uria.'),
+ ('Which blood tests show how well the kidneys filter?', ['BUN, creatinine, eGFR', 'ALT and AST levels', 'Troponin and CK-MB', 'Hemoglobin A1C level'], 0, 'These track kidney filtering.'),
+ ('Where does fertilization usually happen?', ['Fallopian tube', 'Uterus', 'Ovary surface', 'Cervical canal'], 0, 'The egg is usually fertilized in the tube.'),
+ ('A woman who is G2P1 has had', ['two pregnancies and one birth', 'two births and one pregnancy', 'two miscarriages', 'one set of twins'], 0, 'Gravida counts pregnancies; para counts births at 20 weeks or later.'),
+ ('A pregnancy implanted outside the uterus is', ['ectopic', 'preeclampsia', 'placenta previa', 'full-term'], 0, 'Usually in a fallopian tube; an emergency.'),
+ ('Removal of the uterus is a', ['hysterectomy', 'oophorectomy', 'salpingectomy', 'mastectomy'], 0, 'Hyster/o means uterus.'),
+ ('Non-cancerous enlargement of the prostate is', ['BPH', 'PSA', 'TURP', 'ED'], 0, 'Benign prostatic hyperplasia.'),
+ ('Sudden severe scrotal pain from a twisted spermatic cord is', ['testicular torsion', 'hydrocele', 'varicocele', 'acute epididymitis'], 0, 'It is a surgical emergency.'),
+ ('An undescended testis is called', ['cryptorchidism', 'orchitis', 'hypospadias', 'vasectomy'], 0, 'Crypt/o (hidden) + orchid/o (testis).'),
+]

@@ -1,0 +1,27 @@
+# Medical Terminology practice bank, part 1. Answer index = position of the correct choice (merge.py reshuffles).
+CAT = 'How medical words work'
+Q = [
+ ('Breaking cardiomegaly into its parts gives which meaning?', ['Enlarged heart', 'Inflamed lung', 'Slow heartbeat', 'Heart surgery'], 0, 'Cardi/o means heart and -megaly means enlargement.'),
+ ('Which combination of parts means low blood sugar?', ['hypo- + glyc + -emia', 'hyper- + glyc + -emia', 'hypo- + -tension', 'dys- + -pnea'], 0, 'Hypo- (below) + glyc (sugar) + -emia (blood condition).'),
+ ('Which word is the correct plural of diagnosis?', ['Diagnoses', 'Diagnosises', 'Diagnosi', 'Diagnosae'], 0, 'Words ending in -is change to -es in the plural.'),
+ ('What is the main job of a combining vowel?', ["Joining word parts so they're easy to say", 'Turning a singular noun into a plural', 'Taking the place of the word root', 'Showing that a word is an abbreviation'], 0, 'The combining vowel, usually o, joins a root to another root or to a suffix.'),
+ ('Why must you tell ileum from ilium?', ['One is intestine and one is hip bone', 'They are two spellings of the same word', 'Both words are outdated and rarely used', 'Both name small bones inside the ear'], 0, 'Ileum (with an e) is the small intestine; ilium (with an i) is the hip bone.'),
+ ('What does the suffix -itis mean?', ['Inflammation', 'Surgical cut', 'Enlargement', 'Blood condition'], 0, '-itis means inflammation, as in arthritis.'),
+ ("Why should you use only your employer's approved abbreviations?", ['Some are unsafe or mean different things in different places', 'Abbreviations never appear in real medical records', 'Every facility in the country uses identical abbreviations', 'Abbreviations replace the need to learn word parts'], 0, 'Approved lists prevent misreading; some abbreviations are banned outright.'),
+ ('How does learning common word parts help a new health care worker?', ['Parts repeat, so new words can be decoded', 'It removes any need to check spellings', 'It counts as a state health care license', 'It only helps people in veterinary care'], 0, 'Recurring roots, prefixes and suffixes let you decode unfamiliar terms.'),
+ ('Which word is spelled correctly?', ['Gastritis', 'Gastroitis', 'Gastritiss', 'Gastrotitis'], 0, 'Drop the combining vowel before a suffix that starts with a vowel.'),
+ ('In gastroenterology, why is the o after gastr kept?', ['It sits between two roots', 'The suffix starts with a vowel', 'It makes the word plural', 'It is a prefix'], 0, 'The combining vowel stays between two roots, even if the second starts with a vowel.'),
+ ('Which part of the word pericarditis tells you the location around the heart?', ['peri-', 'cardi', '-itis', 'o'], 0, 'Peri- means around; cardi is the heart; -itis is inflammation.'),
+ ('Which prefix means slow?', ['brady-', 'tachy-', 'dys-', 'eu-'], 0, 'Brady- means slow, as in bradycardia.'),
+ ('Intercostal muscles are found', ['between the ribs', 'inside the ribs', 'around the heart', 'below the stomach'], 0, 'Inter- means between; cost/o means rib.'),
+ ('Which suffix names the surgical creation of a lasting opening?', ['-ostomy', '-otomy', '-ectomy', '-plasty'], 0, '-ostomy creates a new opening called a stoma.'),
+ ('An electrocardiogram is', ["the record of the heart's electrical activity", 'the machine that makes the recording', 'a doctor who studies the heart', 'a surgery on heart valves'], 0, '-gram is the record; -graph is the instrument.'),
+ ('Which word means pain in a joint?', ['Arthralgia', 'Arthritis', 'Arthroscopy', 'Arthrodesis'], 0, '-algia means pain.'),
+ ('What is the plural of vertebra?', ['Vertebrae', 'Vertebras', 'Vertebri', 'Vertebrum'], 0, 'Words ending in -a usually take -ae.'),
+ ('Dysphagia and dysphasia differ because', ['one is about swallowing and the other about speech', 'they are two spellings of one word', 'one is about hearing and the other about sight', 'one is a test and the other a surgery'], 0, 'Dysphagia: difficulty swallowing. Dysphasia: difficulty with speech or language.'),
+ ('Which is the safe way to write a dose of one-half milligram?', ['0.5 mg', '.5 mg', '0.50 mg', '.50 mg'], 0, 'Always use a leading zero and no trailing zero in medication doses.'),
+ ("Why is 'QD' on The Joint Commission's Do Not Use list?", ['It can be mixed up with QOD or QID', 'It officially means four times a day', 'It takes too long to write by hand', 'It is the brand name of a medicine'], 0, "Write 'daily' instead."),
+ ('Which should be written out instead of abbreviated as MS or MSO4?', ['Morphine sulfate', 'Multiple sclerosis', 'Medical student', 'Milliliters'], 0, 'MS and MSO4 can mean morphine sulfate or magnesium sulfate in medication orders.'),
+ ("'NPO' on an order means", ['nothing by mouth', 'no pain observed', 'normal pulse only', 'night prescription order'], 0, 'NPO comes from the Latin nil per os.'),
+ ('In pneumonia, the letter p is', ['silent', 'pronounced like f', 'pronounced like b', 'doubled when spoken'], 0, 'A p before n at the start of a word is silent.'),
+]

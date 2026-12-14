@@ -35,7 +35,7 @@ const RELATED = {
   electrician:['workkeys', 'entrepreneurship', 'small_biz_money'],
   plumbing:['electrician', 'workkeys', 'small_biz_money'],
   hvac:['electrician', 'plumbing', 'small_biz_money'],
-  black_history:['publishing', 'autism'], autism:['praxis5355', 'black_history'], ministry:['black_history', 'leadership', 'autism'], cna:['workkeys', 'autism'], civil_service:['workkeys', 'cna', 'electrician']
+  black_history:['publishing', 'autism'], autism:['praxis5355', 'black_history'], ministry:['black_history', 'leadership', 'autism'], cna:['medterm', 'workkeys', 'autism'], medterm:['cna', 'autism', 'workkeys'], civil_service:['workkeys', 'cna', 'electrician']
 };
 /* School of Education, grouped in the order teachers usually take the tests. */
 const EDU_GROUPS = [
@@ -79,6 +79,7 @@ const FORWHO = {
   management:['Managing teams, projects and results at an advanced level.', 'Managers and business owners ready to grow as leaders.', 'Managers and business owners', false],
   black_history:['A high school course in Black history and culture.', 'High school students, homeschool families and adult learners.', 'High school and adult learners', false],
   civil_service:['Preparation for the written tests used to hire federal, Postal Service, state, county and city workers, plus the licenses those jobs ask for.', 'Job seekers and career changers aiming for government jobs: office and clerical, postal, public works, and police, fire or corrections. Rules differ by agency and state.', 'Government job seekers', true],
+  medterm:['The foundation of every healthcare career: how medical words are built, and the body systems they describe.', 'Anyone starting in health care (future CNAs, medical assistants, phlebotomists, pharmacy technicians, coders) and high school students exploring health careers.', 'Anyone starting a health care career', false],
   cna:['Preparation for the state nurse aide (CNA) knowledge exam, plus what the skills test asks for. Your approved training program gives the hands-on practice.', 'People in or finishing a state-approved nurse aide training program, and anyone exploring a first job in healthcare.', 'Future nurse aides (CNAs)', true],
   ministry:['Calling and ordination paths, Bible study and interpretation, preaching, pastoral care, worship, church leadership, ethics and safeguarding, respectful across Christian traditions.', 'People sensing a call to ministry, licensed and lay ministers, deacons and chaplains in training. Ordination comes from your church, not this course.', 'Future and new ministers', true],
   autism:['Understanding autism and supporting autistic people (education, not diagnosis).', 'Families, teachers, caregivers and autistic learners.', 'Families, teachers and caregivers', false],

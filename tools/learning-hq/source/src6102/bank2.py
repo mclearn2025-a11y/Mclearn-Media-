@@ -1,0 +1,26 @@
+# Medical Terminology practice bank, part 2. Answer index = position of the correct choice (merge.py reshuffles).
+CAT = 'The body as a whole'
+Q = [
+ ('Which pair names opposite directions, front and back?', ['Anterior and posterior', 'Ileum and ilium', 'Diagnosis and diagnoses', 'Tachycardia and bradycardia'], 0, 'Anterior is the front; posterior is the back.'),
+ ('Which pair describes position relative to the trunk on a limb?', ['Proximal and distal', 'Superior and inferior', 'Medial and lateral', 'Supine and prone'], 0, 'Proximal is closer to the trunk or point of attachment; distal is farther.'),
+ ('In anatomical position, the palms', ['face forward', 'face the thighs', 'face backward', 'are on the hips'], 0, 'Anatomical position: upright, facing forward, palms forward.'),
+ ('Which statement about left and right is correct?', ["They always mean the patient's left and right", "They mean the observer's left and right", "They change with the patient's position", 'They are only used on X-rays'], 0, "Directional terms describe the patient's own sides."),
+ ('The wrist is ____ to the elbow.', ['distal', 'proximal', 'superior', 'medial'], 0, 'The wrist is farther from the shoulder than the elbow is.'),
+ ('A patient lying face up is in which position?', ['Supine', 'Prone', 'Lateral recumbent', "Sims'"], 0, 'Supine is on the back, face up.'),
+ ('Which plane divides the body into right and left parts?', ['Sagittal', 'Frontal', 'Transverse', 'Axial'], 0, 'A sagittal plane runs front to back and divides right from left.'),
+ ('Most CT images are viewed in which plane?', ['Axial (transverse)', 'Sagittal', 'Frontal', 'Midsagittal'], 0, 'CT is usually viewed as axial cross-sections.'),
+ ('Which muscle separates the chest cavity from the abdominal cavity?', ['Diaphragm', 'Pericardium', 'Peritoneum', 'Sternum'], 0, 'The diaphragm is the dome-shaped breathing muscle between the two cavities.'),
+ ('The appendix lies in which quadrant?', ['Right lower quadrant', 'Left lower quadrant', 'Right upper quadrant', 'Left upper quadrant'], 0, 'The appendix is attached to the cecum in the RLQ.'),
+ ('Which quadrant holds most of the liver and the gallbladder?', ['Right upper quadrant', 'Left upper quadrant', 'Right lower quadrant', 'Left lower quadrant'], 0, 'The liver and gallbladder sit mainly in the RUQ.'),
+ ('The antecubital area is', ['the front of the elbow', 'the back of the knee', 'the armpit', 'the sole of the foot'], 0, 'Antecubital is a common blood-draw site.'),
+ ('Which tissue type covers surfaces and lines cavities?', ['Epithelial', 'Connective', 'Muscle', 'Nervous'], 0, 'Epithelial tissue covers and lines.'),
+ ('Blood, bone and fat are all which tissue type?', ['Connective', 'Epithelial', 'Muscle', 'Nervous'], 0, 'Connective tissues include blood, bone, cartilage and fat.'),
+ ('Sweating when the body overheats is an example of', ['negative feedback', 'positive feedback', 'a congenital condition', 'a symptom'], 0, 'Negative feedback reverses a change to restore normal.'),
+ ('A resting adult pulse of 112 is called', ['tachycardia', 'bradycardia', 'arrhythmia only', 'hypotension'], 0, 'Over 100 beats per minute at rest in an adult is tachycardia.'),
+ ('In a blood pressure of 128/78, the 128 is the', ['systolic pressure', 'diastolic pressure', 'pulse rate', 'mean pressure'], 0, 'The top number is systolic, during contraction.'),
+ ('Difficulty breathing when lying flat is called', ['orthopnea', 'apnea', 'eupnea', 'bradypnea'], 0, 'Orth/o means straight or upright; breathing is easier sitting up.'),
+ ('A patient says they feel dizzy. Dizziness is a', ['symptom', 'sign', 'diagnosis', 'prognosis'], 0, 'Symptoms are what the patient feels and reports.'),
+ ('The predicted outcome of a disease is the', ['prognosis', 'diagnosis', 'etiology', 'remission'], 0, 'Prognosis is the expected course and outcome.'),
+ ('In a SOAP note, vital signs belong under', ['Objective', 'Subjective', 'Assessment', 'Plan'], 0, 'Objective holds measured and observed findings.'),
+ ('A condition of unknown cause is called', ['idiopathic', 'iatrogenic', 'congenital', 'acute'], 0, 'Idiopathic means the cause is unknown.'),
+]

@@ -270,6 +270,13 @@ The first unit explains how government hiring works, from USAJOBS and the Postal
 How to use it: work through one unit a week, practice by category, and take the timed general practice exam near the end. Open Government jobs in my state to find your state's official jobs site.
 McLearn is independent and not affiliated with any government agency. It can't certify you or promise a job, and your practice score is not an official score. Let's begin.`},
 
+  medterm:{en:`Welcome to Medical Terminology and the Human Body from McLearn Media.
+This is the foundation course of the Healthcare and Nursing Academy. It's for anyone starting in health care: future nurse aides, medical assistants, phlebotomists, pharmacy technicians and coders, and students exploring health careers.
+Six units teach you how medical words are built from roots, prefixes and suffixes, how to avoid sound-alike and abbreviation mistakes, how to describe locations on the body, and the words for every body system, from the skin to the reproductive organs. The last unit puts it to work with medication, lab, imaging and surgery terms, and with turning a real-style chart note into plain language.
+Here is how it helps. Once you know the word parts, you can decode words you have never seen, and every other health course gets easier.
+How to use it: go in order, about one unit a week or two. Every lesson has a worked example, exercises, a quick check and a task. Finish with the Medical Language Field Guide capstone and the 40-question final review.
+This course is education, not medical advice, and finishing it is a McLearn learning record, not a license or credential. Let's begin.`},
+
   cna:{en:`Welcome to Nurse Aide Exam and Career Prep from McLearn Media.
 This course is for anyone training to become a certified nurse aide, sometimes called a CNA or state-tested nursing assistant, and for anyone thinking about a first job in healthcare.
 Seven units follow the official nurse aide exam: your role and how certification works, residents' rights and the law, communication and psychosocial care, infection control and safety, daily living care, vital signs and common conditions, and moving clients safely, plus a step-by-step look at the skills test.

@@ -1,0 +1,26 @@
+# Medical Terminology practice bank, part 4. Answer index = position of the correct choice (merge.py reshuffles).
+CAT = 'Blood, breath and hormones'
+Q = [
+ ('Which heart chamber pumps blood out to the body?', ['Left ventricle', 'Right ventricle', 'Left atrium', 'Right atrium'], 0, 'The left ventricle pumps through the aorta.'),
+ ("The heart's natural pacemaker is the", ['SA node', 'AV node', 'bundle of His', 'mitral valve'], 0, 'The sinoatrial node starts each normal beat.'),
+ ('A heart attack is called a', ['myocardial infarction', 'cardiomyopathy of the muscle', 'pericardial inflammation', 'heart murmur from a valve'], 0, 'Death of heart muscle from blocked blood supply.'),
+ ('Which valve lies between the left atrium and left ventricle?', ['Mitral', 'Tricuspid', 'Pulmonary', 'Aortic'], 0, 'The mitral (bicuspid) valve.'),
+ ('Arteries carry blood', ['away from the heart', 'toward the heart', 'only to the lungs', 'only within the heart'], 0, 'Arteries carry blood away; veins return it.'),
+ ('Red blood cells are also called', ['erythrocytes', 'leukocytes', 'thrombocytes', 'lymphocytes'], 0, 'Erythr/o means red.'),
+ ('A clot that travels and lodges in another vessel is an', ['embolus', 'aneurysm', 'anemia', 'infarct'], 0, 'Embol/o means plug.'),
+ ('Too few platelets is called', ['thrombocytopenia', 'leukocytosis (high WBC)', 'anemia of chronic disease', 'polycythemia (high RBC)'], 0, 'Thrombocyt/o + -penia.'),
+ ('Drawing blood from a vein is called', ['phlebotomy', 'phlebitis', 'angioplasty', 'hemostasis'], 0, 'Phleb/o + -tomy.'),
+ ('Hematocrit measures the', ['share of blood that is red cells', 'total number of platelets', 'amount of sugar in the blood', 'time it takes blood to clot'], 0, 'Hematocrit is a percentage.'),
+ ('Which cells make antibodies?', ['B cells', 'T cells', 'Red blood cells', 'Platelets'], 0, 'B cells, and the plasma cells they become, make antibodies.'),
+ ('A severe, whole-body allergic reaction is', ['anaphylaxis', 'autoimmunity', 'lymphedema', 'immunization'], 0, 'Anaphylaxis is an emergency treated with epinephrine and 911.'),
+ ('Enlarged lymph nodes are described as', ['lymphadenopathy', 'splenomegaly', 'lymphoma only', 'thymectomy'], 0, 'Lymphaden/o + -pathy.'),
+ ('Rheumatoid arthritis and lupus are examples of', ['autoimmune diseases', 'immunodeficiencies', 'allergies', 'infections'], 0, "The immune system attacks the body's own tissue."),
+ ('Gas exchange in the lungs happens in the', ['alveoli', 'bronchi', 'trachea', 'larynx'], 0, 'Alveoli are surrounded by capillaries.'),
+ ('The flap that covers the airway during swallowing is the', ['epiglottis', 'uvula', 'diaphragm', 'pleura'], 0, 'The epiglottis directs food into the esophagus.'),
+ ('Air in the pleural space that can collapse a lung is a', ['pneumothorax', 'hemothorax', 'pleural effusion', 'pneumonia'], 0, 'Pneum/o (air) + -thorax (chest).'),
+ ('A test of how much and how fast a person can exhale is', ['spirometry', 'bronchoscopy', 'thoracentesis', 'oximetry'], 0, 'Spir/o means breathe.'),
+ ('Which hormone lowers blood sugar?', ['Insulin', 'Glucagon', 'Cortisol', 'Epinephrine'], 0, 'Insulin helps cells take in glucose.'),
+ ('Excessive thirst is called', ['polydipsia', 'polyuria', 'polyphagia', 'dysphagia'], 0, 'Dips/o means thirst.'),
+ ('Which test shows average blood sugar over about 2 to 3 months?', ['Hemoglobin A1C', 'Fasting glucose', 'TSH', 'Lipid panel'], 0, 'A1C reflects glucose attached to hemoglobin over time.'),
+ ("The 'master gland' that controls several other glands is the", ['pituitary', 'thyroid', 'adrenal', 'pancreas'], 0, 'The pituitary releases hormones such as TSH and ACTH.'),
+]

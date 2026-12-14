@@ -1,0 +1,26 @@
+# Medical Terminology practice bank, part 3. Answer index = position of the correct choice (merge.py reshuffles).
+CAT = 'Structure, movement and control'
+Q = [
+ ('Which layer of the skin is the outermost?', ['Epidermis', 'Dermis', 'Subcutaneous layer', 'Fascia'], 0, 'Epi- means upon; the epidermis is the top layer.'),
+ ('Redness of the skin is called', ['erythema', 'pruritus', 'pallor', 'jaundice'], 0, 'Erythr/o means red.'),
+ ('A small blister filled with clear fluid is a', ['vesicle', 'pustule', 'macule', 'nodule'], 0, 'Vesicles hold clear fluid; large ones are bullae.'),
+ ('Onychomycosis is a fungal infection of the', ['nail', 'hair', 'eyelid', 'sweat glands'], 0, 'Onych/o is nail; myc/o is fungus.'),
+ ('Which structure connects muscle to bone?', ['Tendon', 'Ligament', 'Cartilage', 'Bursa'], 0, 'Tendons attach muscle to bone.'),
+ ('A stretched or torn ligament is a', ['sprain', 'strain', 'fracture', 'dislocation'], 0, 'Sprains involve ligaments.'),
+ ('Porous, weak bones that break easily describe', ['osteoporosis', 'osteoarthritis', 'osteomyelitis', 'scoliosis'], 0, 'Oste/o + -porosis: porous bone.'),
+ ('How many lumbar vertebrae does a typical adult have?', ['Five', 'Seven', 'Twelve', 'Three'], 0, 'L1 to L5.'),
+ ('ORIF stands for', ['open reduction with internal fixation', 'outpatient repair of an injured foot', 'orthopedic removal of internal fragments', 'oral rehydration in fractures'], 0, 'ORIF sets a fracture surgically with hardware such as plates and screws.'),
+ ('Total knee arthroplasty means', ['knee replacement surgery', 'looking inside the knee with a scope', 'draining fluid from the knee', 'a knee sprain'], 0, 'Arthr/o (joint) + -plasty (repair, reconstruction).'),
+ ('Which type of muscle is voluntary and striated?', ['Skeletal', 'Smooth', 'Cardiac', 'Visceral'], 0, 'Skeletal muscle moves bones under conscious control.'),
+ ('Wasting of muscle from disuse is called', ['atrophy', 'hypertrophy', 'myositis', 'spasm'], 0, 'A- (without) + -trophy (development).'),
+ ('Weakness on one side of the body is', ['hemiparesis', 'hemiplegia', 'paraplegia', 'quadriplegia'], 0, '-paresis means weakness; -plegia means paralysis.'),
+ ('The brain and spinal cord form the', ['central nervous system', 'peripheral nervous system', 'autonomic nervous system', 'somatic nervous system'], 0, 'The CNS is the brain and spinal cord.'),
+ ('Which part of the brain coordinates balance?', ['Cerebellum', 'Cerebrum', 'Medulla', 'Thalamus'], 0, 'The cerebellum coordinates movement and balance.'),
+ ('A stroke is also called a', ['cerebrovascular accident', 'myocardial infarction', 'transient ischemic attack only', 'seizure'], 0, 'CVA: brain damage from blocked or bleeding blood vessels.'),
+ ('Loss of the ability to produce or understand language is', ['aphasia', 'dysarthria', 'ataxia', 'syncope'], 0, 'A- (without) + -phasia (speech).'),
+ ('An EEG records the electrical activity of the', ['brain', 'heart', 'muscles', 'eyes'], 0, 'Electr/o + encephal/o + -graphy.'),
+ ("Clouding of the eye's lens is a", ['cataract', 'glaucoma', 'myopia', 'conjunctivitis'], 0, 'Cataracts cloud the lens.'),
+ ('Which professional is a physician who does eye surgery?', ['Ophthalmologist', 'Optometrist (eye exams, lenses)', 'Optician (fits glasses)', 'Audiologist (hearing)'], 0, 'Ophthalm/o (eye) + -logist (specialist).'),
+ ('Otitis media is inflammation of the', ['middle ear', 'outer ear canal', 'inner ear only', "eardrum's outer surface"], 0, 'Media means middle.'),
+ ('Ringing in the ears is called', ['tinnitus', 'vertigo', 'presbycusis', 'otalgia'], 0, 'Tinnitus is ringing or noise in the ears.'),
+]
