@@ -156,6 +156,11 @@ const COVERS = {
     <path d="M250 196c10-30 40-40 30-70s20-44 40-58" ${WS} stroke-width="5" opacity=".5"/>
     <g ${WS} stroke-width="5"><rect x="268" y="138" width="34" height="20" rx="10"/><rect x="318" y="150" width="34" height="20" rx="10" transform="rotate(-24 335 160)" opacity=".8"/></g>
     <path d="M306 146l10 6" stroke="${a}" stroke-width="3"/>`},
+  jobsite_safety:{c:['#1d1608','#7a4a12'], a:'#ffb020', code:'Skilled Trades', art:a => `
+    <path d="M120 120a80 70 0 0 1 160 0z" fill="${a}" opacity=".95"/><rect x="104" y="118" width="192" height="16" rx="8" fill="${a}" opacity=".95"/>
+    <path d="M200 50v70" ${WS} stroke-width="6" opacity=".45"/>
+    <g ${WS} stroke-width="5" opacity=".55"><path d="M40 176h320"/><path d="M60 176l20-30h240l20 30"/></g>
+    <g opacity=".7">${[70,130,190,250,310].map(x => `<rect x="${x}" y="152" width="22" height="10" rx="2" fill="${a}"/>`).join('')}</g>`},
   hvac:{c:['#101c2a','#2c4f73'], a:'#ff9a4d', code:'Skilled Trades', art:a => `
     <g ${WS} stroke-width="6" opacity=".85"><path d="M120 40v100M77 65l86 50M77 115l86-50"/><path d="M108 46l12 12 12-12M108 134l12-12 12 12"/></g>
     <path d="M280 34c-24 34-40 54-40 78a40 40 0 0 0 80 0c0-14-6-26-14-36-2 14-10 22-18 22 6-20 0-44-8-64z" fill="${a}" opacity=".92"/>

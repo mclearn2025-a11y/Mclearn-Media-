@@ -23,6 +23,12 @@ Six units take you from testing your call, ordination paths and theological educ
 Every lesson has a worked example, practice questions with answers, a quick check and a task for your portfolio. The capstone asks you to build a ministry portfolio with a full sermon, a pastoral care plan and your development plan.
 The course respects every Christian tradition and describes differences fairly. One honest note: this course is study, not ordination. Only your church or religious body can license or ordain you. Finishing the course earns a McLearn Course Completion Record.`},
 
+  jobsite_safety:{en:`Welcome to Jobsite Safety, a McLearn Media course in the School of Skilled Trades.
+It is for construction workers, apprentices, new and future supervisors, career changers and anyone getting ready for an OSHA 10- or 30-hour construction class.
+Six units take you from how OSHA works and your rights, through falls, ladders and scaffolds, struck-by, trenching and electrical hazards, chemicals, dust, noise, heat and confined spaces, to PPE, tools, fire, emergencies and leading safety as a supervisor.
+Every lesson has a worked example, practice problems with answers, a quick check and a task for your portfolio. The capstone asks you to write a site-specific safety plan for a real or realistic project.
+One honest note: McLearn is not an OSHA-authorized trainer, so this course cannot give you an OSHA 10 or 30 card. It prepares you to get the most from an authorized class and to work more safely. Finishing the course earns a McLearn Course Completion Record.`},
+
   hvac:{en:`Welcome to HVAC Training, a McLearn Media course in the School of Skilled Trades.
 It is for future heating and air technicians, helpers, career changers and anyone getting ready for the EPA Section 608 exam or a state HVAC license.
 Six units take you from safety and the science of comfort, through the refrigeration cycle and the EPA 608 rules, electrical controls, furnaces and heat pumps, airflow, indoor air quality and installation, to service calls, commercial systems and the business side of the trade.

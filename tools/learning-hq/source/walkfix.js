@@ -35,6 +35,7 @@ const RELATED = {
   electrician:['workkeys', 'entrepreneurship', 'small_biz_money'],
   plumbing:['electrician', 'workkeys', 'small_biz_money'],
   hvac:['electrician', 'plumbing', 'small_biz_money'],
+  jobsite_safety:['electrician', 'plumbing', 'hvac'],
   black_history:['publishing', 'autism'], autism:['praxis5355', 'black_history'], ministry:['black_history', 'leadership', 'autism'], cna:['medterm', 'workkeys', 'autism'], medterm:['cna', 'autism', 'workkeys'], civil_service:['workkeys', 'cna', 'electrician']
 };
 /* School of Education, grouped in the order teachers usually take the tests. */
@@ -74,6 +75,7 @@ const FORWHO = {
   ai:['Using AI and digital tools well at school and work.', 'Students and working adults who want to work faster and smarter with AI.', 'Students and working adults', false],
   leadership:['Leading people and communicating clearly.', 'New supervisors, team leads and anyone who leads a group.', 'New leaders and team leads', false],
   electrician:['Electrical theory, safety, the NEC and wiring practice, with preparation for state electrician licensing exams.', 'Future and new electricians, apprentices, career changers and anyone preparing for a journeyman exam. Licenses come from your state, not this course.', 'Future electricians and apprentices', true],
+  jobsite_safety:['Construction safety at the depth of OSHA 10 and 30 topics: your rights, falls, struck-by, trenching, electrical, health hazards, PPE, tools, fire, emergencies and leading safety as a supervisor.', 'Construction workers, apprentices, new and future supervisors, career changers and anyone getting ready for an OSHA 10- or 30-hour class. OSHA cards come only from OSHA-authorized trainers, not this course.', 'Construction workers and supervisors', true],
   hvac:['Heating, air conditioning and refrigeration: safety, the refrigeration cycle, EPA Section 608 rules, controls, furnaces and heat pumps, airflow, installation and service.', 'Future and new HVAC technicians, helpers, career changers and anyone preparing for the EPA 608 exam or a state HVAC license. Certifications and licenses come from approved organizations and your state, not this course.', 'Future HVAC technicians', true],
   plumbing:['Plumbing safety, water supply, drainage and venting, fixtures, gas piping and service work, with preparation for state plumbing licensing exams.', 'Future and new plumbers, apprentices, career changers and anyone preparing for a journeyman exam. Licenses come from your state, not this course.', 'Future plumbers and apprentices', true],
   management:['Managing teams, projects and results at an advanced level.', 'Managers and business owners ready to grow as leaders.', 'Managers and business owners', false],
