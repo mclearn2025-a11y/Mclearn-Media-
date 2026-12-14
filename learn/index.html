@@ -1054,6 +1054,16 @@ a.tile:hover{transform:translateY(-3px);box-shadow:inset 0 1px 0 var(--glass-edg
 .schoollink{display:flex;width:max-content;max-width:100%}
 @media (max-width:700px){.nextstep{border-radius:22px;padding:12px 14px}}
 :root[data-theme=dark] .note a{color:#f3a988}
+/* Career path quiz (#careers, careerquiz.js) */
+.cq-bar{height:8px;border-radius:99px;background:var(--line);overflow:hidden;margin:6px 0 14px}
+.cq-bar i{display:block;height:100%;background:var(--brand);border-radius:99px}
+.cq-opts{display:grid;gap:10px;margin:10px 0 14px}
+.cq-opt{justify-content:flex-start;text-align:left;white-space:normal;min-height:48px}
+.cq-opt.on{border-color:var(--brand)}
+.cq-res{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.cq-fh{display:flex;gap:12px;align-items:flex-start}.cq-fh h3{margin:0 0 4px}
+.cq-rank{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:700;background:var(--clay);color:var(--ink)}
+.cq-cta{display:block;text-decoration:none;color:var(--ink);margin:0 0 16px}.cq-cta span{color:var(--muted)}
 
 /* ===== START HERE: ENROLLMENT PATH AND CLASS SCHEDULE (enroll.css, enroll.js) ===== */
 .enhead .lead{max-width:46rem}
@@ -2070,6 +2080,6 @@ label.chk{display:flex;gap:10px;align-items:flex-start;font-weight:normal}label.
 </div>
 </div>
 <nav class="tabs" id="tabs" aria-label="Quick navigation"></nav>
-<script src="app-7292f590cebb.js"></script>
+<script src="app-cb46dad949ec.js"></script>
 </body>
 </html>
