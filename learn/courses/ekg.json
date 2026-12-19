@@ -1,0 +1,724 @@
+{
+  "id": "ekg",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "health",
+  "division": "original",
+  "title": "EKG Technician Foundations",
+  "tagline": "Understand ECG terminology, signal quality and scope, without diagnosing rhythms or performing procedures.",
+  "description": "Understand ECG terminology, signal quality and scope, without diagnosing rhythms or performing procedures. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "objectives": [
+    "Explain electrical signals and apply the key distinction to a fictional or authorized study example.",
+    "Explain artifact and quality and apply the key distinction to a fictional or authorized study example.",
+    "Explain career entry and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "BLS Occupational Outlook Handbook — Healthcare occupations",
+      "https://www.bls.gov/ooh/healthcare/"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Electrical signals",
+      "summary": "An electrocardiogram records electrical activity as a waveform over time.",
+      "lessons": [
+        {
+          "title": "Electrical signals",
+          "objective": "Explain electrical signals and apply the key distinction to a fictional or authorized study example.",
+          "content": "An electrocardiogram records electrical activity as a waveform over time. The tracing is a representation, not the heart itself. A technician's training includes signal acquisition and quality checks, while clinical interpretation is performed by authorized professionals. Learning the vocabulary helps you understand why clear recordings and documentation matter.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Draw a simple fictional time-series line and explain the difference between a recorded signal and clinical interpretation. The underlying principle is that the ECG is a signal recording. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Draw a simple fictional time-series line and explain the difference between a recorded signal and clinical interpretation. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Draw a simple fictional time-series line and explain the difference between a recorded signal and clinical interpretation.",
+              "answer": "Electrical activity represented over time. The ECG is a signal recording. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does an ECG record?",
+              "choices": [
+                "Electrical activity represented over time",
+                "A photograph of heart anatomy",
+                "A diagnosis from a technician alone",
+                "A patient's full medical history"
+              ],
+              "answer": 0,
+              "explanation": "Electrical activity represented over time. The ECG is a signal recording.",
+              "whyNot": [
+                [
+                  "A photograph of heart anatomy",
+                  "Imaging is a different method."
+                ],
+                [
+                  "A diagnosis from a technician alone",
+                  "Interpretation requires authorized expertise."
+                ],
+                [
+                  "A patient's full medical history",
+                  "The tracing is only one type of data."
+                ]
+              ],
+              "category": "Electrical signals"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Electrical signals",
+              "An electrocardiogram records electrical activity as a waveform over time."
+            ],
+            [
+              "Reasoning",
+              "The ECG is a signal recording."
+            ],
+            [
+              "Application",
+              "Draw a simple fictional time-series line and explain the difference between a recorded signal and clinical interpretation."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Electrical signals",
+            "The ECG is a signal recording."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Artifact and quality",
+      "summary": "Artifact is unwanted signal distortion.",
+      "lessons": [
+        {
+          "title": "Artifact and quality",
+          "objective": "Explain artifact and quality and apply the key distinction to a fictional or authorized study example.",
+          "content": "Artifact is unwanted signal distortion. Movement, equipment or other sources can make a recording difficult to interpret. Follow the approved equipment instructions and quality procedure; document relevant limitations. Do not treat an unclear line as proof of a condition.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Review a fictional noisy line next to a clear line and state what additional quality information is needed. The underlying principle is that artifact can obscure the signal. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Review a fictional noisy line next to a clear line and state what additional quality information is needed. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Review a fictional noisy line next to a clear line and state what additional quality information is needed.",
+              "answer": "Quality needs assessment before interpretation. Artifact can obscure the signal. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is an appropriate conclusion from a noisy recording?",
+              "choices": [
+                "Quality needs assessment before interpretation",
+                "The record should be silently altered",
+                "A specific medical diagnosis is proven",
+                "All noise reflects a heart problem"
+              ],
+              "answer": 0,
+              "explanation": "Quality needs assessment before interpretation. Artifact can obscure the signal.",
+              "whyNot": [
+                [
+                  "The record should be silently altered",
+                  "Documentation must remain accurate."
+                ],
+                [
+                  "A specific medical diagnosis is proven",
+                  "The trace is unclear."
+                ],
+                [
+                  "All noise reflects a heart problem",
+                  "Artifact can have other sources."
+                ]
+              ],
+              "category": "Artifact and quality"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Artifact and quality",
+              "Artifact is unwanted signal distortion."
+            ],
+            [
+              "Reasoning",
+              "Artifact can obscure the signal."
+            ],
+            [
+              "Application",
+              "Review a fictional noisy line next to a clear line and state what additional quality information is needed."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Artifact and quality",
+            "Artifact can obscure the signal."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Career entry",
+      "summary": "ECG technician roles vary across employers and credentials.",
+      "lessons": [
+        {
+          "title": "Career entry",
+          "objective": "Explain career entry and apply the key distinction to a fictional or authorized study example.",
+          "content": "ECG technician roles vary across employers and credentials. Compare required education, supervised practical training and the credentialing body's current rules. Verify employer recognition before spending on a course or exam.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: List two local employers and their published EKG technician qualifications. The underlying principle is that they define exam entry requirements. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "List two local employers and their published EKG technician qualifications. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "List two local employers and their published EKG technician qualifications.",
+              "answer": "The credential issuer's current rules. They define exam entry requirements. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What confirms credential eligibility?",
+              "choices": [
+                "The credential issuer's current rules",
+                "A high score on this short quiz",
+                "A practice chatbot's assurance",
+                "Any course label containing EKG"
+              ],
+              "answer": 0,
+              "explanation": "The credential issuer's current rules. They define exam entry requirements.",
+              "whyNot": [
+                [
+                  "A high score on this short quiz",
+                  "It is educational only."
+                ],
+                [
+                  "A practice chatbot's assurance",
+                  "It cannot determine eligibility."
+                ],
+                [
+                  "Any course label containing EKG",
+                  "Titles are not approval."
+                ]
+              ],
+              "category": "Career entry"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Career entry",
+              "ECG technician roles vary across employers and credentials."
+            ],
+            [
+              "Reasoning",
+              "They define exam entry requirements."
+            ],
+            [
+              "Application",
+              "List two local employers and their published EKG technician qualifications."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Career entry",
+            "They define exam entry requirements."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "Signal quality and the limit of evidence",
+      "lessons": [
+        {
+          "title": "Signal quality and the limit of evidence",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional diagram shows a smooth invented waveform beside one with gaps and irregular visual noise. It is not an ECG and cannot support a clinical conclusion. A measurement can be compromised by the recording process itself; recognizing unreliable evidence is different from diagnosing its cause. Describe the visible contrast without assigning a rhythm or health condition. Qualified instruction and approved equipment procedures are required for clinical practice.",
+          "example": "A worked decision: The depicted record is incomplete. Missing segments are visible; cause and diagnosis are unproven.",
+          "apply": "Label the two fictional drawings with observable quality differences and questions for an instructor. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "An invented training trace contains missing segments. What conclusion is supported?",
+              "choices": [
+                "A clinical intervention is indicated",
+                "The depicted record is incomplete",
+                "A specific heart condition is confirmed",
+                "The recording source is proven defective"
+              ],
+              "answer": 1,
+              "explanation": "The depicted record is incomplete. Missing segments are visible; cause and diagnosis are unproven.",
+              "whyNot": [
+                [
+                  "A clinical intervention is indicated",
+                  "No clinical evidence or authorization is provided."
+                ],
+                [
+                  "A specific heart condition is confirmed",
+                  "The invented trace cannot diagnose a condition."
+                ],
+                [
+                  "The recording source is proven defective",
+                  "The diagram does not establish its cause."
+                ]
+              ],
+              "category": "Signal quality and the limit of evidence"
+            }
+          ],
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Label the two fictional drawings with observable quality differences and questions for an instructor.",
+              "answer": "The depicted record is incomplete. Missing segments are visible; cause and diagnosis are unproven. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "Signal quality and the limit of evidence"
+            ],
+            [
+              "Key judgment",
+              "The depicted record is incomplete"
+            ],
+            [
+              "Study task",
+              "Label the two fictional drawings with observable quality differences and questions for an instructor."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "Signal quality and the limit of evidence"
+          ],
+          [
+            "Key judgment",
+            "The depicted record is incomplete"
+          ],
+          [
+            "Study task",
+            "Label the two fictional drawings with observable quality differences and questions for an instructor."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Recognize recording versus interpretation",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Recognize recording versus interpretation",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A fictional trace is accompanied by a note that movement may have affected the recording. Recording quality and clinical meaning are different questions; a trainee documents the issue for qualified review rather than interpreting rhythm.",
+          "example": "A worked decision: Movement was observed during the simulated recording. Recording conditions can be documented without diagnosis.",
+          "apply": "Label a mock report as recording detail, concern or qualified interpretation. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A fictional trace is accompanied by a note that movement may have affected the recording.\n\nWhich belongs to recording documentation?",
+              "choices": [
+                "The trace proves a particular heart disorder.",
+                "The recording predicts the patient's prognosis.",
+                "The patient needs a named drug immediately.",
+                "Movement was observed during the simulated recording."
+              ],
+              "answer": 3,
+              "explanation": "Movement was observed during the simulated recording. Recording conditions can be documented without diagnosis.",
+              "whyNot": [
+                [
+                  "The trace proves a particular heart disorder.",
+                  "The trace proves a particular heart disorder. is not supported by the case. Recording conditions can be documented without diagnosis."
+                ],
+                [
+                  "The patient needs a named drug immediately.",
+                  "The patient needs a named drug immediately. is not supported by the case. Recording conditions can be documented without diagnosis."
+                ],
+                [
+                  "The recording predicts the patient's prognosis.",
+                  "The recording predicts the patient's prognosis. is not supported by the case. Recording conditions can be documented without diagnosis."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Label a mock report as recording detail, concern or qualified interpretation.",
+              "answer": "Recording conditions can be documented without diagnosis. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A fictional trace is accompanied by a note that movement may have affected the recording. Recording quality and clinical meaning are different questions; a trainee documents the issue for qualified review rather than interpreting rhythm."
+            ],
+            [
+              "Work product",
+              "Label a mock report as recording detail, concern or qualified interpretation."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Label a mock report as recording detail, concern or qualified interpretation."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Compare technician preparation",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Compare technician preparation",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A job listing asks for evidence of training, supervised performance and knowledge of facility procedures. A course of reading can support concepts but cannot establish performance competency.",
+          "example": "A worked decision: A signed supervised competency assessment. Observed competency requires documented assessment, not passive study.",
+          "apply": "Draft a training-evidence inventory and identify missing supervised learning. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A job listing asks for evidence of training, supervised performance and knowledge of facility procedures.\n\nWhich record indicates observed practice?",
+              "choices": [
+                "A signed supervised competency assessment.",
+                "A general course advertising brochure.",
+                "An ungraded glossary study sheet.",
+                "A list of videos watched at home."
+              ],
+              "answer": 0,
+              "explanation": "A signed supervised competency assessment. Observed competency requires documented assessment, not passive study.",
+              "whyNot": [
+                [
+                  "A list of videos watched at home.",
+                  "A list of videos watched at home. is not supported by the case. Observed competency requires documented assessment, not passive study."
+                ],
+                [
+                  "An ungraded glossary study sheet.",
+                  "An ungraded glossary study sheet. is not supported by the case. Observed competency requires documented assessment, not passive study."
+                ],
+                [
+                  "A general course advertising brochure.",
+                  "A general course advertising brochure. is not supported by the case. Observed competency requires documented assessment, not passive study."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Draft a training-evidence inventory and identify missing supervised learning.",
+              "answer": "Observed competency requires documented assessment, not passive study. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A job listing asks for evidence of training, supervised performance and knowledge of facility procedures. A course of reading can support concepts but cannot establish performance competency."
+            ],
+            [
+              "Work product",
+              "Draft a training-evidence inventory and identify missing supervised learning."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Draft a training-evidence inventory and identify missing supervised learning."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "What does an ECG record?",
+      "choices": [
+        "Electrical activity represented over time",
+        "A photograph of heart anatomy",
+        "A diagnosis from a technician alone",
+        "A patient's full medical history"
+      ],
+      "answer": 0,
+      "explanation": "Electrical activity represented over time. The ECG is a signal recording.",
+      "whyNot": [
+        [
+          "A photograph of heart anatomy",
+          "Imaging is a different method."
+        ],
+        [
+          "A diagnosis from a technician alone",
+          "Interpretation requires authorized expertise."
+        ],
+        [
+          "A patient's full medical history",
+          "The tracing is only one type of data."
+        ]
+      ],
+      "category": "Electrical signals"
+    },
+    {
+      "q": "What is an appropriate conclusion from a noisy recording?",
+      "choices": [
+        "Quality needs assessment before interpretation",
+        "The record should be silently altered",
+        "A specific medical diagnosis is proven",
+        "All noise reflects a heart problem"
+      ],
+      "answer": 0,
+      "explanation": "Quality needs assessment before interpretation. Artifact can obscure the signal.",
+      "whyNot": [
+        [
+          "The record should be silently altered",
+          "Documentation must remain accurate."
+        ],
+        [
+          "A specific medical diagnosis is proven",
+          "The trace is unclear."
+        ],
+        [
+          "All noise reflects a heart problem",
+          "Artifact can have other sources."
+        ]
+      ],
+      "category": "Artifact and quality"
+    },
+    {
+      "q": "What confirms credential eligibility?",
+      "choices": [
+        "The credential issuer's current rules",
+        "A high score on this short quiz",
+        "A practice chatbot's assurance",
+        "Any course label containing EKG"
+      ],
+      "answer": 0,
+      "explanation": "The credential issuer's current rules. They define exam entry requirements.",
+      "whyNot": [
+        [
+          "A high score on this short quiz",
+          "It is educational only."
+        ],
+        [
+          "A practice chatbot's assurance",
+          "It cannot determine eligibility."
+        ],
+        [
+          "Any course label containing EKG",
+          "Titles are not approval."
+        ]
+      ],
+      "category": "Career entry"
+    },
+    {
+      "q": "An invented training trace contains missing segments. What conclusion is supported?",
+      "choices": [
+        "A clinical intervention is indicated",
+        "The depicted record is incomplete",
+        "A specific heart condition is confirmed",
+        "The recording source is proven defective"
+      ],
+      "answer": 1,
+      "explanation": "The depicted record is incomplete. Missing segments are visible; cause and diagnosis are unproven.",
+      "whyNot": [
+        [
+          "A clinical intervention is indicated",
+          "No clinical evidence or authorization is provided."
+        ],
+        [
+          "A specific heart condition is confirmed",
+          "The invented trace cannot diagnose a condition."
+        ],
+        [
+          "The recording source is proven defective",
+          "The diagram does not establish its cause."
+        ]
+      ],
+      "category": "Signal quality and the limit of evidence"
+    },
+    {
+      "q": "A fictional trace is accompanied by a note that movement may have affected the recording.\n\nWhich belongs to recording documentation?",
+      "choices": [
+        "The trace proves a particular heart disorder.",
+        "The recording predicts the patient's prognosis.",
+        "The patient needs a named drug immediately.",
+        "Movement was observed during the simulated recording."
+      ],
+      "answer": 3,
+      "explanation": "Movement was observed during the simulated recording. Recording conditions can be documented without diagnosis.",
+      "whyNot": [
+        [
+          "The trace proves a particular heart disorder.",
+          "The trace proves a particular heart disorder. is not supported by the case. Recording conditions can be documented without diagnosis."
+        ],
+        [
+          "The patient needs a named drug immediately.",
+          "The patient needs a named drug immediately. is not supported by the case. Recording conditions can be documented without diagnosis."
+        ],
+        [
+          "The recording predicts the patient's prognosis.",
+          "The recording predicts the patient's prognosis. is not supported by the case. Recording conditions can be documented without diagnosis."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A job listing asks for evidence of training, supervised performance and knowledge of facility procedures.\n\nWhich record indicates observed practice?",
+      "choices": [
+        "A signed supervised competency assessment.",
+        "A general course advertising brochure.",
+        "An ungraded glossary study sheet.",
+        "A list of videos watched at home."
+      ],
+      "answer": 0,
+      "explanation": "A signed supervised competency assessment. Observed competency requires documented assessment, not passive study.",
+      "whyNot": [
+        [
+          "A list of videos watched at home.",
+          "A list of videos watched at home. is not supported by the case. Observed competency requires documented assessment, not passive study."
+        ],
+        [
+          "An ungraded glossary study sheet.",
+          "An ungraded glossary study sheet. is not supported by the case. Observed competency requires documented assessment, not passive study."
+        ],
+        [
+          "A general course advertising brochure.",
+          "A general course advertising brochure. is not supported by the case. Observed competency requires documented assessment, not passive study."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

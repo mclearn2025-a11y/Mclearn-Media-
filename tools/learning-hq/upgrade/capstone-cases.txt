@@ -1,0 +1,609 @@
+@ai|14|A synthetic data cleanup experiment
+A librarian wants an AI assistant to classify 24 invented book-order records. Three records lack a title, two repeat a fictional order ID, and one has a date written in a different format. A polished AI spreadsheet is not evidence that the inputs were sound. The librarian must define valid records and decide how the assistant should handle uncertainty before using its output.
+Prepare a copy of the data, count missing fields, identify duplicates by stable ID and normalize a documented date format. Keep missing values explicit rather than filling them with invented values. Compare original and transformed record counts; put ambiguous rows in a review queue. Test known cases in which the correct outcome is to ask a question, not confidently invent information. Retain the input and transformation log so corrections are reproducible.
+Make a synthetic spreadsheet of six orders, including a duplicate and missing title. Write an input validation rule, expected output and test results.
+Which field should distinguish duplicate records?~Stable order ID~Title length~Row position~Font color~An identifier supports traceable matching; display attributes are not identity.
+A title is absent. Which result preserves data quality?~Mark the title as missing~Guess a likely book title~Delete unrelated records~Copy the preceding title~Absence must be recorded rather than filled with speculation.
+Which evidence supports the cleanup claim?~Before-and-after record audit~A polished screenshot~A model's confidence alone~A shorter spreadsheet filename~An audit tests whether known defects were addressed without losing records.
+@ai|6|Testing an AI workflow against failures
+A course team uses AI to summarize fictional feedback. In a test set, 16 of 20 summaries correctly preserve meaning; four invent concerns absent from the notes. The team values speed but cannot send misleading feedback. Set a review plan that distinguishes ordinary formatting errors from content errors.
+Label the expected summary facts before running the model. Compare results with those expectations and count failures by severity. A 16/20 success fraction is 80%, not a guarantee for future submissions. A single harmful fabrication may block publication even when a percentage target passes. Keep testing independent of prompt development and treat the reviewer's decision as the accountable gate.
+Construct a five-record synthetic test set, classify three kinds of errors, calculate the observed pass rate and propose a stop condition.
+What was the observed pass rate?~80%~16%~20%~84%~Sixteen divided by twenty equals 80%.
+What should happen to an invented concern?~Flag it for correction before sharing~Publish if the writing is elegant~Count it as a formatting preference~Ignore it to maintain speed~Fabricated substance needs correction.
+What makes a holdout test valuable?~It evaluates inputs not used to tune the prompt~It repeats the exact training examples~It removes hard cases from review~It changes the correct answers afterward~Separating tuning and evaluation reduces overfitting to examples.
+@ai|8|Comparing prompt versions fairly
+Two prompt drafts extract deadlines from fictional club notices. Version A presents a neat paragraph; version B produces a table and signals missing dates. The team must select a version by correctness rather than presentation. Some notices contain a relative date such as next Friday with no reference date.
+Define the expected output for each notice, including a missing-date response. Use the same notices and settings for both versions, record versions and compare item-level results. Do not score a guessed date as correct. A structured output can aid review, but it does not solve ambiguity automatically. Document which version is better on each criterion and preserve a reproducible test.
+Create four synthetic notices and compare two prompts on accuracy, missing-data handling and output structure.
+How should the relative deadline be handled?~Flag the missing reference date~Use the current date without explanation~Replace it with a random Friday~Remove the notice from the evaluation~Without reference context the exact date is not established.
+Which comparison is fairer?~Same test notices for both prompts~Different difficulty for each prompt~Choose the nicer font~Ask one version easier questions~Matched inputs support comparison.
+What should the prompt log contain?~Version, settings and observed outputs~Only the preferred answer~Only a screenshot of the prompt~A claim of perfection~Reproducibility needs the actual inputs and results.
+@ai|13|Verification of generated research notes
+A student receives an AI-generated paragraph with a plausible source title and a quotation. The link does not lead to the claimed document. The student has an authoritative original document containing a related but narrower claim. The task is to prepare accurate research notes, not to repair the citation by guessing.
+Break the paragraph into checkable claims. Locate the original source, verify its scope, and record the passage or section that supports each statement. Distinguish quotation from paraphrase, and exclude unsupported claims. Similar wording does not establish source authenticity. Record uncertainty and maintain attribution; an assistant's confident citation is not a substitute for source verification.
+Take three fictional claims, assign evidence status, and produce a corrected paragraph with a verification log.
+What does a broken citation establish?~The claim needs independent verification~The claim is certainly false~The citation is automatically valid~The paragraph can be published unchanged~A broken link limits verification but alone does not prove falsity.
+Which record supports a quotation?~Matching text in the original source~An AI-generated source title~An unrelated article summary~A similarity in writing style~Direct agreement with the source verifies wording.
+What should happen to an unsupported detail?~Remove or clearly qualify it~Invent a matching citation~Change the author's name~Present it as a verified fact~Unsupported assertions must not become verified claims.
+@ai|17|Human review and privacy boundaries
+A community organization considers AI-assisted email drafting. A sample includes a member's personal contact details, an unconfirmed complaint and an authorization question. The tool is approved for fictional examples only. The goal is to save writing time without treating the model as a decision maker or exposing sensitive records.
+Use synthetic inputs while evaluating the tool. Identify whose authority is necessary before real information could be processed, and which details are essential to the task. Draft a plain-language message that requests verification instead of asserting an unconfirmed complaint. Keep a named human reviewer responsible for accuracy, tone and authorization; document how rejected drafts are handled.
+Design a fictional email workflow with data boundaries, review criteria and a stop rule.
+Which input is appropriate for the trial?~A synthetic member record~An actual confidential report~A real password list~A private complaint archive~Synthetic data respects the stated test authorization.
+Who approves the final communication?~The authorized human reviewer~The AI's confidence score~The first generated draft~The software branding~Accountability rests with the authorized decision maker.
+How should an unverified complaint be expressed?~As an issue needing confirmation~As a proven event~As a public accusation~As a confirmed disciplinary record~The wording must preserve uncertainty.
+@ai|22|An automation release rehearsal
+A fictional tutoring service automates reminder drafts for scheduled meetings. During a dry run, one duplicated record creates two reminders, an invalid date creates a bad draft, and a cancellation is incorrectly included. No real messages are sent. The project owner wants a release checklist.
+Define trigger, allowed input, output and failure handling. Test canceled, duplicated and missing records, then keep rejected items separate from ready drafts. Use a human approval stage and review logs before enabling any external action. An accepted draft is not proof it was sent or received. Provide an authorized fallback workflow and identify who can pause the automation.
+Write an acceptance matrix for five cases, a no-send dry-run procedure and fallback criteria.
+Which event must be tested?~A canceled meeting record~Only a perfect sample~The dashboard font~The team's logo~A cancellation tests whether the workflow suppresses inappropriate drafts.
+What should the dry run do?~Generate reviewable output without sending~Send messages to real clients~Ignore duplicate records~Delete original scheduling records~A dry run demonstrates behavior before external effects.
+What demonstrates successful delivery?~Authorized delivery confirmation~Draft creation alone~A model's description of sending~A generated email subject~Creation and actual delivery are different states.
+@autism|0|Strengths and barriers in a classroom observation
+A fictional learner enjoys organizing materials and drawing detailed maps but struggles when a group activity's rules change without explanation. The teacher has several observations, not a clinical diagnosis. The student communicates a preference for advance notice and a quiet option.
+Document observations without labeling motivation or competence. Separate what the learner says from what adults infer; ask which strengths and access barriers matter to the student's goal. Offer choices through the school's approved educational plan and seek learner feedback. Do not use a single classroom behavior to diagnose autism or decide services. Measure participation against a relevant task, not conformity to a preferred behavior.
+Write a strengths-based observation note and an educational access question; keep fictional identifiers.
+Which statement is directly observable?~The learner requested advance notice~The learner refuses to learn~The learner has a specific diagnosis~The learner lacks motivation~The request is observed; internal states and diagnoses are not established.
+What should a support plan prioritize?~Learner goal and access needs~Eliminating visible differences~Matching a peer's behavior~Adult convenience alone~Supports should help meaningful participation.
+Who determines formal services?~Authorized educational team~One observation in a classroom~Results of a practice assessment~A guessed clinical explanation~Formal eligibility and services require appropriate processes.
+@autism|5|Comparing claims and source quality
+A fictional social-media post promises a universal solution for autistic learners. A separate educational resource discusses individualized supports in a defined setting. The class must decide what claims can be justified without making health recommendations.
+Check the claim's source, intended group, method, measured outcomes and limits. Distinguish a person's account from evidence about an entire population. Respect lived experience while avoiding unsupported universal conclusions. If the topic concerns diagnosis or treatment, consult qualified professionals and trustworthy sources; the course is educational literacy, not clinical guidance.
+Prepare a comparison of two fictional claims: what is stated, what evidence is offered, what remains uncertain.
+Which claim is strongest?~A limited finding with a described method~A universal promise from an advertisement~A popularity count alone~A testimonial as proof for everyone~A clearly bounded finding allows evidence evaluation.
+What is a testimonial?~One person's reported experience~A population-wide causal test~An official diagnostic evaluation~A guarantee of effectiveness~An individual account may be meaningful but is not universal evidence.
+How should treatment questions be handled?~Refer to qualified care and reliable sources~Provide a diagnosis from the post~Promise a cure~Assign the same support to everyone~Health decisions require appropriate professional guidance.
+@autism|8|Respectful sensory environment planning
+A fictional class has a noisy transition between activities. One learner requests a quieter workspace; another prefers the group area. The teacher can offer more than one way to complete the same learning task. No clinical assessment is performed.
+Describe the environment, activity and learner-stated preference. Test accessible options rather than assuming a universal sensory profile. Establish a baseline such as whether the learner can start the assigned task and ask if the alternative is helpful. Avoid forcing a person to disclose private health information for ordinary classroom choices. A formal accommodation must follow authorized school procedures.
+Design a fictional learning-space choice chart with a learner feedback question and a participation measure.
+What evidence identifies the preferred option?~The learner's expressed choice and feedback~A classmate's preference~The teacher's favorite arrangement~A universal assumption about autism~Individual preferences can differ.
+What is an appropriate outcome measure?~Access to the assigned learning task~How similar the learner looks to peers~How little the learner communicates~Whether everyone uses the same space~Participation is more relevant than conformity.
+What should be done if a choice is ineffective?~Revise based on learner feedback~Keep the same support despite reported barriers~Conclude the learner cannot meet the objective~Change the goal without assessing the barrier~Learning support should respond to evidence.
+@autism|12|Communication choice and consent
+A fictional school project asks students to explain their ideas. One student prefers typed text, another a picture board, and another speech. The teacher wants everyone to demonstrate the same conceptual objective without requiring one mode. The student's choices should not be interpreted as a diagnosis.
+Separate the academic objective from the response method. Determine what evidence would show the concept was understood, regardless of mode. Provide accessible communication choices and time, and ask the learner how they want support. Do not speak for a learner merely because they communicate differently. Use formal support processes when required.
+Write a common scoring rubric and three response options for a fictional lesson.
+What should stay consistent across response modes?~The conceptual learning objective~The requirement to speak aloud~The number of spoken words~The learner's preferred tool~Assess the intended knowledge, not an unnecessary communication method.
+What supports agency?~Learner selects response mode~Teacher chooses a single format without input~Score oral answers more highly by default~Exclude written expression from consideration~Choice preserves the learner's voice.
+What cannot be inferred from typed communication?~A clinical diagnosis~The selected response mode~The submitted text~The documented task outcome~A response mode alone is not a diagnosis.
+@autism|19|A collaborative educational support meeting
+A fictional learner, family and school team discuss access to a new classroom project. The learner wants predictable instructions, the family reports that written schedules help, and the teacher has observed difficulty locating assignment details. The group has not yet agreed on a formal plan.
+Start with the learner's objective and strengths. Separate statements by source and ask for consent before sharing personal information. Identify a practical school-approved pilot, a measure and time for review. Do not promise a legal entitlement or service on the basis of the fictional case. The authorized school team determines formal accommodations and documents the decision.
+Draft a meeting agenda with learner goals, evidence, proposed classroom support and a follow-up date.
+Whose perspective belongs in the meeting?~Learner and appropriate team~The most senior team member alone~An unrelated student's experience~A promotional resource external to the case~The learner's voice is central; relevant team input adds context.
+What makes a pilot useful?~A defined goal and review measure~A vague promise of improvement~A permanent change without evaluation~A prediction from an online quiz~A measured trial gives feedback.
+What should a record distinguish?~Observation, report and agreed decision~Rumor and fact as identical~Private details and public announcements~Every suggestion as an approved service~Accurate records preserve source and decision status.
+@autism|20|Building a transition resource portfolio
+A fictional young adult wants to explore a library internship, study options and transportation. They identify interests in cataloging, request written instructions, and want to compare opportunities independently. The portfolio should focus on informed choice, not predictions about capacity or a fixed path.
+List preferred tasks, access needs and questions to ask each program. Compare current public program information, stated prerequisites, accommodations contacts and schedule. Distinguish an advertised opportunity from an accepted placement. Support self-directed decisions and privacy. Formal vocational, benefits or health questions belong with the relevant qualified agency or professional.
+Create a fictional three-column transition comparison: interests, verified information and remaining questions.
+What should guide the initial search?~The person's goals and preferences~A stereotype about autistic people~The shortest program automatically~An adult's preferred occupation only~Individual goals guide meaningful exploration.
+What does an advertised opportunity establish?~A possible option needing verification~A guaranteed placement~A completed credential~A specific support entitlement~Advertising does not establish acceptance.
+What belongs in the portfolio?~Verified contacts and questions~Private records shared indiscriminately~Predictions of inability~Unconfirmed offers as facts~The portfolio supports informed decisions and protects privacy.
+@college_pay|0|Compare two fictional attendance budgets
+A learner compares School A's modeled annual cost of $18,000 and $7,000 in grants with School B's $14,000 and $1,500 in grants. Both estimates omit transportation. The learner wants the lower total required funding, not merely the lower listed tuition.
+Subtract gift aid from modeled total cost: A $11,000, B $12,500. A lower sticker price can yield a higher net price. Add omitted costs consistently, ask about renewal conditions and verify official offers. Loans and work earnings are funding mechanisms, not gift aid; do not treat them as reductions in price. These are fictional examples, not real aid or school recommendations.
+Make a two-column comparison adding $800 transportation to both schools; label uncertainties and ask two financial aid questions.
+What is A's modeled net price before transportation?~$11,000~$18,000~$7,000~$25,000~18,000 minus 7,000 equals 11,000.
+What is B's modeled net price?~$12,500~$15,500~$14,000~$1,500~14,000 minus 1,500 equals 12,500.
+Which award needs separate financing treatment?~A loan offered to the learner~An eligible gift scholarship~A grant not requiring repayment under its terms~A tuition waiver~Borrowed money ordinarily must be repaid and does not reduce price.
+@college_pay|15|Read an offer without mixing funding types
+A fictional offer lists tuition and living costs, a grant, a work opportunity and an offered loan. The learner thinks the total listed aid equals cash in hand. Some items are conditional and the work opportunity requires actually obtaining and working a job.
+Put each line in cost, gift aid, earned income or borrowed funding. Check award period, renewal conditions, payment timing and actual school costs. Verify the current offer with the school's aid office and StudentAid.gov, avoiding assumptions about current federal limits or eligibility. A loan acceptance and disbursement are separate events. Model the remaining gap without presenting an offer as a guarantee.
+Construct an offer worksheet with categories and a question about timing for each funding type.
+What is work-study income?~Potential earned income from qualifying work~A guaranteed upfront grant~Automatic loan forgiveness~A reduction in tuition by definition~Work must be earned under the program's rules.
+What is a loan?~Borrowed funds to repay~An award given as gift aid~Compensation earned from a job~The school's posted tuition expense~Loans have repayment obligations under their terms.
+Which detail affects comparison?~The award period and conditions~The brochure color~An unofficial ranking alone~The number of lines on an offer~Eligibility and period determine how an item can be counted.
+@college_pay|10|A scholarship calendar and evidence log
+A fictional student finds three scholarship notices: an official application with a stated deadline, an old copied listing with no date and a message claiming a guaranteed award for an upfront fee. They need a careful application system.
+Record official issuer, current application period, eligibility, required documents and verification date. Treat undated listings as unconfirmed and verify directly. Avoid sharing sensitive records through untrusted contact paths or assuming a paid message is legitimate. Track submitted, received and awarded states separately; an application is not money already available.
+Make a scholarship calendar with two verified-source placeholders and a row marked unverified; include a no-sensitive-data rule.
+Which listing needs verification first?~An undated copied listing~A current official page with stated terms~A confirmed submission receipt~A dated official eligibility document~The old listing lacks a current application period.
+What does submission establish?~An application was sent~An award has been granted~Funds have been deposited~Eligibility is certain~Submission is only one stage.
+How should a guaranteed-award fee message be handled?~Verify before paying or sharing data~Record the message as a confirmed award~Submit the requested identity documents~Trust the offer based on its stated deadline~Unexpected guarantees and fees warrant caution and verification.
+@college_pay|3|Build an education cash-timing calendar
+A fictional student starts a term with $600 available. An $850 required expense is due Monday and a modeled $500 reimbursement arrives Friday. The monthly totals might balance, but timing creates a shortfall. The dates are illustrative and no actual financial aid disbursement is assumed.
+Plot starting cash, obligations and expected inflows in dated order. Monday's modeled balance is negative $250; after the Friday inflow it would be $250. A future reimbursement does not solve an earlier payment date. Ask the school about verified dates and authorized options; compare alternatives without recommending borrowing or accepting a paid service. Record a contingency if the inflow is delayed.
+Make a two-week fictional cash calendar with balances and a note for verifying school payment dates.
+What is the Monday balance?~−$250~$250~$600~$1,450~600 minus 850 equals negative 250.
+What is the balance after the expected Friday inflow?~$250~−$250~$1,100~$500~Negative 250 plus 500 equals 250.
+Which concern does the calendar reveal?~A timing gap before the inflow~A guaranteed award~A lower published tuition~An actual loan approval~Cash availability depends on event order.
+@college_pay|1|Compare completion risk, not predictions
+Two fictional programs list similar course content, but one requires daytime placements and the other evening classes with separately scheduled practical work. The learner works a fixed schedule and needs to know whether either pathway is feasible.
+Map prerequisites, timetable, supervised training requirements as published, transportation and support resources. Separate verified conditions from unresolved questions. A school outcome percentage describes a defined group, not a guarantee that an individual will finish. Review official program information and consult the institution before making a real enrollment or funding decision.
+Build a program fit worksheet and identify three facts that need confirmation from the school.
+Which factor matters for this learner?~Actual class and placement times~The program's logo~The longest brochure~A claimed guarantee of employment~Scheduling determines practical feasibility.
+What does a published completion rate establish?~Outcome for a defined cohort~A promise of every individual's completion~An official decision admitting an applicant~A confirmation of eventual licensure~Group statistics are not individual guarantees.
+Which action resolves an unclear placement requirement?~Ask the program's authorized office~Infer from the course title~Ignore the practical requirement~Assume website completion counts~Official program staff can clarify current requirements.
+@college_pay|20|An education funding decision portfolio
+A fictional household compares two pathways using attendance budgets, grant conditions, a travel estimate and work schedules. They have not obtained written confirmation of one award. The learner wants a recommendation explaining both costs and uncertainty.
+Create a base scenario using documented amounts only and a separate scenario if the unconfirmed award becomes available. Compare total cost, gift aid, remaining need, timing and program fit. Explicitly distinguish the two scenarios. Use official sources and ask the school's financial aid office about unresolved items. Keep private identifiers out of the practice portfolio.
+Prepare a one-page comparison with base and alternative scenarios, open questions and a decision date.
+How should an unconfirmed award be modeled?~As a separate conditional scenario~As guaranteed cash in both plans~As a verified tuition refund~As a completed application result~Conditional funding should remain separate from confirmed amounts.
+Which result is a useful comparison?~Cost after confirmed gift aid plus timing needs~A comparison of school names~A comparison of loan amounts as free money~A prediction of personal success~Comparable net cost and timing support informed review.
+Who can verify the award conditions?~Issuing school's aid office~An anonymous forum comment~The learner's budgeting estimate~An independent course practice question~The issuer can establish current conditions.
+@credit_debt|1|A credit-report discrepancy file
+A fictional report shows an account with an incorrect date and a balance that differs from the learner's statement. The learner wants to distinguish a documented mismatch from a suspected identity issue. Use only synthetic record numbers.
+Create a discrepancy log with record source, date, disputed field and supporting statement. Verify the relevant reporting and dispute process through the official consumer resource and reporting company. Do not assume that every mismatch proves fraud, promise removal, or send personal identifiers to unofficial services. Keep evidence of submissions and responses.
+Draft a fictional discrepancy log and identify the official contact path to verify.
+What does the mismatched balance prove?~A discrepancy that needs review~A confirmed criminal act~A guaranteed score increase~A deleted account~A difference is observable, its cause is not yet known.
+Which evidence belongs in a dispute file?~A dated source and supporting record~An invented account number~A promised result from an advertisement~An unrelated person's report~Traceable evidence permits review.
+Which source should establish dispute steps?~Official reporting resources~An unverified sponsored guide~An unofficial social media post~Results of the classroom quiz~Use established channels and verify current procedures.
+@credit_debt|12|Compare hypothetical loan totals
+Offer A is a fictional loan with 12 payments of $95 and a $60 separately paid fee. Offer B has 12 payments of $100 and no separate fee under the example. Both advance the same modeled principal. The learner wants to compare total scheduled outflow.
+A totals $1,140 in payments plus $60 fee, or $1,200. B totals $1,200. The simplified totals match; actual terms, APR, payment timing, fees and borrower protections may differ. Distinguish a mathematical comparison from a recommendation. Verify written disclosures and seek qualified help for an individual decision.
+Make a two-offer table calculating the totals and identifying missing contract information.
+What is A's total modeled outflow?~$1,200~$1,140~$95~$1,260~12 times 95 plus 60 is 1,200.
+What is B's total?~$1,200~$100~$1,140~$1,260~12 times 100 equals 1,200.
+What do equal totals establish?~Equal modeled outflow~Equal interest rates and fees~Equal payment timing~Identical written contract terms~Other loan characteristics can differ.
+@credit_debt|2|Credit utilization model literacy
+A fictional learner has two example revolving accounts, balances $200 and $100, with limits $800 and $200. They wish to calculate a simple balance-to-limit ratio without predicting any real credit score.
+Total balances are $300 and limits $1,000, a modeled 30% aggregate ratio. Individual ratios are 25% and 50%. The aggregate masks variation between accounts. Reporting dates, scoring models and other conditions matter; a practice calculation is not a guarantee of score change or approval. Do not advise borrowing to manipulate a score.
+Calculate each ratio and write one sentence distinguishing an observed ratio from a scoring prediction.
+What is the aggregate ratio?~30%~75%~25%~50%~300 divided by 1,000 is 30%.
+What is the first account's ratio?~25%~20%~40%~80%~200 divided by 800 equals 25%.
+What cannot the calculation establish?~Guaranteed score change~The aggregate modeled ratio~The stated example account limits~The modeled account balances~Credit scoring depends on more than this practice ratio.
+@credit_debt|16|Organizing a fictional debt inventory
+Three modeled obligations have different payment dates, balances and terms. One statement is undated, and the learner has an old handwritten amount. The priority is to establish complete, current information before evaluating a plan.
+Create rows for creditor, source date, balance, required payment, due date, rate or fee terms, verification status and authorized contact. Distinguish disputed or missing data from confirmed amounts. A total of stale balances is not a current payoff quote. For personal hardship or legal collection issues, verify official resources and consult qualified assistance; this lab does not prescribe a repayment strategy.
+Construct a synthetic inventory with one explicitly unverified row and questions for the appropriate provider.
+What identifies a current payoff amount?~Current verified payoff quote~The amount of the original loan~The balance remembered from last year~The amount on an undated handwritten note~A current authorized quote accounts for applicable timing and terms.
+How should a disputed balance be listed?~Marked disputed pending review~Silently changed to zero~Reported as guaranteed correct~Removed from every record~Keep the discrepancy and evidence visible.
+What should be checked before planning?~Verified terms and due dates~The layout of the inventory sheet~The number of account names listed~The date an old advertisement was posted~A plan needs relevant and accurate details.
+@credit_debt|18|A hardship conversation rehearsal
+A fictional borrower anticipates difficulty meeting an upcoming scheduled payment. They have an accurate contact route, current statement and questions about available arrangements. No specific relief is promised in the case.
+Prepare a concise description of the situation, the date of concern and the questions to ask about documented options, fees, reporting and due dates. Do not assume relief was granted from a conversation. Request written terms and verify the caller or contact independently. Avoid sharing private identifiers through unsolicited messages. For individualized debt or legal advice use qualified resources.
+Write a fictional call preparation sheet and a follow-up note distinguishing a request from an accepted agreement.
+Which information should be recorded after a discussion?~Written arrangement terms and confirmation status~A guessed approval~A verbal promise described as guaranteed~Unrelated sensitive records~Documented terms and status support accurate follow-up.
+What does requesting relief establish?~A request has been made~The obligation has disappeared~The payment is waived~A new contract is in effect~Approval and terms must be confirmed separately.
+Which contact route is safer?~Independently verified contact~The contact provided in an unexpected link~A forwarded credential request~An unsolicited direct-message profile~Verification helps reduce impersonation risk.
+@credit_debt|22|Documenting a suspected payment scam
+A fictional message claims to represent a collector and demands payment through a new channel. The message includes an urgent deadline and asks for account credentials. The learner has a known contact from an earlier verified statement.
+Do not use the message's link to verify itself. Preserve non-sensitive evidence, independently locate the known organization and check whether the request is genuine. Distinguish a suspicious message from a confirmed fraudulent act. If it is an actual legal or financial matter, follow current official guidance and seek qualified help. Avoid promising a result or advising on specific litigation.
+Write a safe verification sequence and a mock incident log without identifying details.
+Which verification path is best?~Known verified provider contact~The sender's newly supplied payment URL~A response containing account login details~A screenshot of the unverified request~Independent verification avoids circular trust.
+What is the status before confirmation?~A suspicious unverified request~A proven debt cancellation~An approved collection notice~A confirmed identity finding~The evidence supports suspicion only.
+What should the incident record omit?~Passwords and payment credentials~Date of suspicious contact~Claimed sender name~Verification steps~Sensitive credentials should not be collected in a classroom log.
+@entrepreneurship|2|Evidence from a customer conversation
+A fictional stationery business interviews four potential buyers. Two say the concept looks attractive, one describes a recurring purchasing problem, and one offers to join a test. The founder wants to estimate demand from this small sample.
+Distinguish compliments, described past behavior and observed commitments. Ask neutral questions about the problem, existing alternatives and buying process; do not interpret courtesy as sales. Write each observation with source and limitations. A small qualitative sample guides the next experiment but is not a population estimate.
+Draft an interview evidence table and two neutral follow-up questions.
+Which response is strongest evidence of a current problem?~A specific account of past difficulty~A general compliment~A color preference~A prediction from the founder~Specific behavior is more informative about the problem.
+What does a test signup establish?~Interest in participating~A completed paid sale~A guaranteed repeat purchase~A market-share estimate~Signup is a commitment to a test, not revenue.
+Which question is less leading?~How did you handle it last time?~Would you buy our ideal solution today?~Do you agree current products are too expensive?~How impressed are you by our prototype?~A past-behavior question avoids suggesting the desired answer.
+@entrepreneurship|3|Test demand before scaling
+A fictional tutoring-material publisher tests two landing page descriptions, each seen by 40 comparable visitors. A receives eight inquiries; B receives twelve. Inquiries are not orders, and neither page accepts payments.
+Compute inquiry rates 20% and 30%. The difference is ten percentage points; small samples and uncontrolled differences limit conclusions. Compare the same offer, period and audience, and define a meaningful next test. Before scaling, validate whether inquiries become actual commitments under transparent terms.
+Design a follow-up comparison with matched conditions and a conversion definition.
+What is B's inquiry rate?~30%~12%~40%~20%~12 divided by 40 equals 30%.
+What is the rate difference?~10 percentage points~4 percentage points~50 percentage points~20 percentage points~30 minus 20 equals ten percentage points.
+What cannot be concluded?~That B guarantees more paid sales~That B received twelve inquiries~That A received eight inquiries~That the sample was forty per page~Inquiries do not establish paid conversions or future outcomes.
+@entrepreneurship|15|Contribution-margin case
+A fictional craft seller offers study planners for $15 each. Materials and packaging cost $6 per unit, and modeled fixed expense is $180. Ignore taxes and other charges for this simplified exercise.
+Contribution is price minus modeled variable expense: $9 per planner. Dividing fixed cost by contribution gives 20 units for modeled break-even, assuming constant prices and costs. Check overlooked expenses, capacity, returns and time before applying real numbers. No volume is guaranteed, and cash timing can differ from profit.
+Calculate contribution and break-even, then model what happens if variable cost rises to $9.
+What is original contribution per unit?~$9~$15~$6~$21~15 minus 6 equals 9.
+How many units cover $180 fixed cost?~20 units~12 units~30 units~180 units~180 divided by 9 equals 20.
+When variable cost rises to $9, what is new contribution?~$6~$9~$15~$24~15 minus 9 equals 6.
+@entrepreneurship|20|Process reliability for order fulfillment
+A fictional shop processes 25 online requests per day but can complete only 20 accurately. Orders accumulate and staff propose a promotion. Before expanding demand, the owner needs a realistic process map.
+Record intake, inventory confirmation, preparation, quality and dispatch. With unchanged demand and capacity, five more orders accumulate per day. Measure oldest unresolved order, accurate completions and recurring exceptions. Pilot one change that improves reliable completion without sacrificing quality or accessibility.
+Make a five-stage workflow and a one-week pilot with two measures and a stop condition.
+How many orders accumulate each day under the model?~5 orders~20 orders~25 orders~45 orders~25 minus 20 equals five.
+Which measure complements speed?~Accuracy and rework~Banner size~Number of social comments~Font choice~Quality helps identify errors hidden by speed.
+Which decision should precede a broad campaign?~Evaluate the current capacity gap~Treat every inquiry as revenue~Ignore unresolved orders~Increase advertising without a test~More demand may worsen existing delays.
+@entrepreneurship|19|Retention cohorts and customer learning
+A fictional subscription test starts with 30 participants; 21 renew after the first period. A separate newer group begins with 15 participants but has not reached renewal time. The founder wants to compare customer retention.
+First cohort renewal is 21/30, or 70%. Do not divide by all current customers or treat the newer group as churned. Compare cohorts after the same elapsed period. Ask departing participants about reasons without pressuring them, and record feedback with consent. Use the findings to test changes rather than infer a universal cause.
+Create a cohort table with start count, eligible count, renewals, rate and observation period.
+What is first cohort renewal?~70%~21%~30%~49%~21 divided by 30 equals 70%.
+What is the second group's status?~Not yet eligible for comparison~Observed as having zero renewals~Observed as having full renewal~Estimated to match the first cohort~The renewal period has not elapsed.
+Which comparison is meaningful?~Cohorts with matched observation windows~Cohorts regardless of age~New signups divided by all renewals~A count of positive comments alone~The denominator and period must align.
+@entrepreneurship|23|A 90-day founder review
+A fictional founder has an interested audience, limited order capacity and uncertain repeat demand. The initial pilot generated inquiries but few confirmed purchases. A partner suggests increasing marketing before checking the bottleneck.
+Summarize confirmed results, hypotheses and operating limits. Set milestones for demand verification, reliable delivery and customer follow-up. Use a bounded budget and approval owner; record conditions that require stopping or redesigning the experiment. Distinguish revenue, contribution and cash timing. Make the recommendation traceable and revisable.
+Write a three-milestone plan with outcome, owner, evidence and stop criteria.
+Which evidence supports actual revenue?~Documented completed sales~Inquiry counts without purchase records~A modeled forecast of demand~Positive reactions from viewers~An inquiry is not a recorded sale.
+What should a milestone contain?~A measurable outcome and review date~A promotional slogan~An unlimited spending promise~A guarantee of success~Milestones guide evidence-based decisions.
+What should happen if delivery reliability falls?~Review the pilot before scaling~Increase demand regardless~Erase the error log~Claim success from inquiries~Scaling needs evidence that delivery can support demand.
+@filmmaking|12|Scene intent and coverage
+A fictional short contains a character entering a room to return a letter. The director wants the audience to notice the character's hesitation before the other character recognizes the letter. The scene will be filmed in one safe, authorized interior setting.
+Identify the emotional turning point, blocking and eyeline before planning coverage. A wide shot establishes the relationship, a close view can emphasize the letter, and a reaction shot can reveal the change. Choose coverage that supports storytelling rather than collecting unnecessary angles. Maintain continuity and provide an accessible production plan.
+Draw a three-shot storyboard and state the intended audience information for each shot.
+Which shot establishes physical relationship?~A wide establishing view~An unrelated insert~A title card alone~A random transition~A wide view can place characters in the shared setting.
+What should a close view emphasize?~The meaningful letter or reaction~Unrelated set decoration~A different scene's prop~An accidental background object~Shot choice serves narrative intent.
+Which test evaluates coverage?~Is the turning point clear?~Is every shot equally long?~Does every angle share a lens?~Does the lighting remain unchanged?~Coverage should support the scene's meaning.
+@filmmaking|10|A location constraint storyboard
+A fictional filmmaker has permission to use a small office for 30 minutes; the scene requires a conversation, an important prop and a departure. A proposed camera angle would block the building's walkway.
+Create a priority shot list, note safe access, limit equipment and plan within the approved space. Establish the essential story beats before optional coverage. Arrange reversible production choices and communicate the schedule; do not obstruct access or film without permission. If an approved setup is unavailable, redesign the angle rather than bypass constraints.
+Create a location sketch, five-shot priority list and alternative for the blocked angle.
+What should happen to a blocked walkway setup?~Redesign within authorized safe space~Keep it because the angle looks good~Ignore the permission boundary~Ask actors to block the exit~Safe and authorized access is a constraint.
+Which shot list is more practical?~Essential story beats first~Extras before narrative coverage~Unrelated angles first~A list without priorities~Limited time requires prioritized coverage.
+What does location approval establish?~Permission within stated conditions~Permission to change every building use~Permission to film anywhere nearby~A guarantee of unrestricted access~Authorization has defined boundaries.
+@filmmaking|18|Continuity across two takes
+In a fictional scene, a cup sits on the left in the wide shot but on the right in the close shot; the actor's action occurs at different points in dialogue. The editor notices a distracting jump.
+Create a continuity record for prop positions, action timing, wardrobe and performance. Compare takes at the intended cut point. If mismatch cannot be hidden without weakening meaning, select another take or plan an authorized pickup. Continuity serves comprehension, but intentional discontinuity can be a creative choice when deliberately communicated.
+Sketch a continuity log and propose an edit that preserves the scene's intention.
+Which evidence reveals a prop jump?~Prop position across the cut~The interval between file creation dates~The order of clip filenames~The color of the production slate~Continuity concerns what the audience sees across edits.
+What should the log describe?~Prop placement and action timing~Unrelated crew opinions~Only camera brand~Only the export folder name~Specific continuity details support matching.
+When is discontinuity appropriate?~When it serves a deliberate storytelling choice~Whenever matching is difficult~When the editor forgets the prior shot~When no one checks the scene~Intentional technique differs from an accidental mismatch.
+@filmmaking|16|Sound continuity and a listening review
+A fictional interview scene has dialogue recorded in two rooms with noticeably different background ambience. The editor wants the scene to remain comprehensible and avoid distracting transitions. No actual sources or private recordings are required.
+Compare intelligibility, level and ambient consistency at edit points. Record remediation ideas: choose a cleaner authorized take, use appropriate room ambience from the production or revise the edit. Avoid masking unclear speech with music. Listen with ordinary playback as well as headphones, and include captions or a transcript for accessibility.
+Write a sound-review log with two edit points, observed difference and correction plan.
+Which priority is most relevant?~Dialogue intelligibility~Maximum background music level~The largest audio file~The fanciest visual transition~Dialogue carries essential narrative information.
+What helps assess a cut?~Listening immediately before and after it~Measuring the file name length~Reading the production budget alone~Checking the poster design~Listening reveals audible discontinuity.
+Which accessibility deliverable supports dialogue access?~Accurate timed captions~An alternative visual title design~Separate artwork for the production~A revised shot-size list~Captions and transcripts provide textual access.
+@filmmaking|19|Footage organization and recovery
+A fictional short produces 18 camera clips and six audio files. Two clips have similar names from different recording cards. The assistant editor must identify source material without accidentally overwriting it.
+Copy authorized original media into separate source folders, preserve stable identifiers and create a manifest with recording context. Verify backups and successful reads before editing copies. Use consistent names for proxies and versions, and never treat a file name alone as proof two clips are identical. Maintain a separate export folder and document recovery.
+Make a source manifest with card, clip, media type, verified copy and edit reference.
+Which identifier distinguishes the similar clips?~Card and clip ID~The camera file extension~The visible scene title~The clip length by itself~Source context prevents collision.
+What should be checked before relying on backups?~Verified readable copies~The number of storage folders~Available space on the destination~A planned backup schedule~Recovery depends on usable copies.
+Which media should be edited destructively?~No sole originals~The sole camera originals~The sole sound recording~The verified recovery copies~Work from copies to preserve originals.
+@filmmaking|22|An accessible release acceptance checklist
+A fictional short is ready for a community screening. The rough export has clear images but captions miss several words and the end credits identify one licensed asset without a confirmed clearance record. The producer must decide whether it is ready.
+Check the actual export end to end, including caption timing and accuracy, dialogue clarity, credits, asset permissions and playback format. A beautiful export does not establish rights or accessibility. Document blockers, assigned owner and retest evidence. Publish or screen only under the applicable permissions and approved delivery conditions.
+Build a release checklist with pass, fail and verify states for six items.
+What should happen to inaccurate captions?~Correct and retest the exported file~Ignore because visuals look good~Delete every caption~Claim universal accessibility~Caption defects impair access.
+What does an unconfirmed asset clearance mean?~A rights issue remains to verify~Use is automatically authorized~Credit alone establishes permission~The film is guaranteed safe to publish~Attribution and authorization are not identical.
+What is the final test artifact?~The actual delivered export~The editor timeline alone~The poster~A planned file name~Delivery checks must evaluate the actual output.
+@financial_literacy|0|Cash timing and a realistic budget
+A fictional household begins the week with $240. A $300 expense is due Tuesday; modeled wages of $450 arrive Thursday. Total inflow exceeds the expense but arrives later.
+Calculate dated balances: Tuesday negative $60 and Thursday $390 under simplified assumptions. Distinguish a monthly budget from cash available on a particular date. Identify essential expenses and verify payment options or assistance through authorized sources; no real borrowing strategy is recommended. Record uncertainties instead of promising an inflow.
+Build a fictional weekly cash calendar and identify the timing gap.
+What is Tuesday's modeled balance?~−$60~$60~$240~$540~240 minus 300 equals negative 60.
+What is Thursday's modeled balance?~$390~$450~$150~$690~Negative 60 plus 450 equals 390.
+What does this exercise show?~Cash timing can cause gaps~A positive period total prevents every gap~The expense is deducted after the payday~The modeled income arrives before Tuesday~Order of cash flows matters.
+@financial_literacy|7|Comparing the same purchase quantity
+A fictional store lists $9 for three notebooks and another offers $14 for five. Both packages provide equivalent notebooks in the example. The learner wants a unit-price comparison while respecting a limited need.
+Divide package cost by count: $3 versus $2.80 per notebook. The second has a lower per-unit price but higher total outlay. If only three notebooks are needed, larger quantity may create unnecessary spending. Check comparable quality, taxes, fees and conditions; this is a model, not an endorsement of a store.
+Compare both unit prices and write an explanation of total need versus unit cost.
+What is the first unit price?~$3.00~$9.00~$2.80~$6.00~9 divided by 3 equals 3.
+What is the second unit price?~$2.80~$3.00~$5.00~$14.00~14 divided by 5 equals 2.80.
+What does a lower unit price establish?~Lower modeled price per unit~Lower total purchase price automatically~Higher quality~A requirement to buy more~Per-unit and total outlay are distinct.
+@financial_literacy|9|Model a borrowing comparison
+Two fictional financing offers cover the same $600 item. A has six $110 payments; B has three $215 payments. No additional fees are included in the example.
+Calculate total scheduled payments A $660 and B $645. Compared with a $600 principal, modeled extra outflow is $60 and $45. Payment timing differs and actual contracts may have fees, APR and other terms. Verify written disclosures and avoid using the calculation as personal borrowing advice.
+Create a table showing payment amount, number, total and modeled extra cost.
+What is offer A's total?~$660~$600~$110~$645~6 times 110 equals 660.
+What is offer B's total?~$645~$215~$660~$600~3 times 215 equals 645.
+What is B's modeled additional outflow?~$45~$60~$645~$215~645 minus 600 equals 45.
+@financial_literacy|12|Reading a fictional pay statement
+A fictional pay statement lists gross pay of $1,200, total modeled deductions of $210 and net pay of $990. The learner needs to check arithmetic without interpreting tax-law eligibility or current withholding requirements.
+Net pay is gross minus deductions in this simplified record. Identify each deduction by its printed label, verification source and period; ask the payroll provider about unexplained entries. A pay statement is one period, not necessarily an annual figure or a final tax calculation. Protect private identifiers and use synthetic data only.
+Create a mock pay statement reconciliation with a question for an unexplained item.
+What is modeled net pay?~$990~$1,410~$210~$1,200~1,200 minus 210 equals 990.
+What should happen to an unrecognized deduction?~Verify with authorized payroll support~Invent its purpose~Ignore it because net pay is positive~Share the full statement publicly~The authorized source can clarify a deduction.
+What does one pay statement establish?~Amounts for the stated pay period~Final annual tax liability~A guaranteed future paycheck~Eligibility for every benefit~The statement applies to a defined period.
+@financial_literacy|21|Risk vocabulary in an insurance example
+A fictional property policy illustration lists a $500 deductible and a $2,000 covered loss before the deductible under simplified assumptions. It also states that coverage conditions must be met. The learner wants to interpret terms, not decide a real claim.
+In this model, 2,000 minus 500 equals a possible $1,500 payment before other limits or adjustments. A deductible is not the same as the premium or coverage limit. Actual coverage depends on written terms and authorized claim determination. Verify with the insurer and qualified professional before relying on an interpretation.
+Prepare a term table and calculate the hypothetical amount while listing three uncertainties.
+What is the simplified modeled payment?~$1,500~$2,500~$500~$2,000~2,000 minus 500 equals 1,500.
+What cannot the calculation prove?~An actual claim will be approved~The example deductible~The example loss amount~The arithmetic difference~Real claims depend on applicable policy and verification.
+Which document governs an actual claim?~Applicable policy terms~An illustration in advertising~A description from another policyholder~A generic classroom claim example~Current contract and authorized review matter.
+@financial_literacy|23|A household financial resilience scenario
+A fictional household has $900 in available funds, $700 in expected expenses and an uncertain $250 repair. The household wants to compare a normal month and a repair month without relying on unspecified future income.
+Base scenario leaves $200; repair scenario leaves negative $50. A scenario is not a prediction and needs verified costs and timing. List essential obligations, other expenses, contingency questions and official sources of assistance if needed. No individualized recommendation to borrow, invest or use a particular product is made.
+Create a two-scenario worksheet with verification questions and a review date.
+What is the base balance?~$200~$900~$700~−$50~900 minus 700 equals 200.
+What is the repair scenario balance?~−$50~$50~$450~$200~200 minus 250 equals negative 50.
+What makes scenarios useful?~They expose possible gaps under assumptions~They guarantee future income~They identify one universal product~They remove uncertainty~Scenario modeling helps prepare for different outcomes.
+@investing_basics|2|Return and uncertainty
+A fictional asset is valued at $1,000 at the start and $1,080 at the end, ignoring distributions, fees and taxes. Another ends at $940. The learner calculates simple price change, not future performance.
+First change $80/1,000=8%; second −$60/1,000=−6%. A price return ignores other components of total return. Historical or fictional results do not guarantee future returns. Compare matching periods and assumptions, distinguish market volatility from realized outcomes, and use qualified advice for personal investment decisions.
+Calculate the two percentage changes and state what is excluded.
+What is first price return?~8%~80%~108%~0.8%~80 divided by 1,000 equals 8%.
+What is second price return?~−6%~6%~94%~−60%~Negative 60 divided by 1,000 equals negative 6%.
+What does an earlier return predict with certainty?~No guaranteed future return~A matching next-year gain~A guaranteed loss~A guaranteed market price~Returns fluctuate and future outcomes are uncertain.
+@investing_basics|8|Concentration in a model portfolio
+A fictional portfolio has 80 of 100 value units in one company and 20 units in a broad basket. The learner compares its exposure to another hypothetical mix of 20 and 80 units.
+The first is more concentrated in the single asset. If that asset declines 10% and everything else is unchanged, its 80-unit position loses eight units; the 20-unit position would lose two. This simple sensitivity model ignores correlation and other changes. Diversification can reduce certain concentration risks but cannot eliminate losses.
+Draw both allocation tables and calculate the two single-asset shock effects.
+What is the first model's loss from the shock?~8 units~2 units~10 units~80 units~10% of 80 equals 8.
+What is the second model's loss?~2 units~8 units~20 units~10 units~10% of 20 equals 2.
+What does diversification establish?~Possible reduction in concentration risk~Guaranteed profit~Elimination of market risk~A universally optimal portfolio~Diversification does not guarantee outcomes.
+@investing_basics|9|A fee comparison without forecasting
+Two fictional investment services on equal $10,000 starting values have hypothetical annual fees of 0.25% and 1.00%. Hold value fixed for the simple arithmetic exercise and ignore returns, taxes and other charges.
+At these assumptions the costs are $25 and $100, a $75 difference. Real fees may be calculated differently and affect value over time; compare actual disclosure, included service, additional charges and assumptions. A lower modeled fee alone does not prove suitability.
+Calculate both fees and describe which disclosures are missing.
+What is the first annual modeled fee?~$25~$250~$100~$2.50~10,000 times 0.0025 equals 25.
+What is the second fee?~$100~$1,000~$25~$10~10,000 times 0.01 equals 100.
+What does the $75 difference establish?~Modeled fee difference~A guaranteed performance difference~A complete comparison of services~A suitable personal investment~Fees and suitability require additional information.
+@investing_basics|0|Purchasing power and modeled growth
+A fictional account grows from $100 to $105 over one period while a representative price basket increases from $100 to $103. The learner wants to distinguish nominal growth and purchasing power.
+Nominal growth is 5%; modeled real growth is 105/103 minus 1, approximately 1.94%, under the given index assumptions. Subtracting rates gives a rough approximation, not the exact ratio. Actual personal costs and taxes vary. The fictional scenario is not a forecast or investment recommendation.
+Compute nominal and real change in the model and label the assumptions.
+What is nominal growth?~5%~3%~1.94%~105%~105 divided by 100 minus one equals 5%.
+What is approximate real growth?~1.94%~5.00%~3.00%~8.00%~105 divided by 103 minus one is approximately 1.94%.
+What does the price basket represent?~A modeled purchasing-power comparison~Guaranteed personal inflation~A guaranteed account return~A specific investment price~A basket is a defined measure, not every person's expenses.
+@investing_basics|20|Checking an investment claim
+A fictional advertisement claims unusually high guaranteed returns and provides no clear disclosure of fees or risk. A separate official educational resource explains that investment values can decline. No actual investment is sought.
+Separate verifiable product terms, marketing claims and missing information. Independently verify the promoter through relevant official resources before sharing data or money. Review fees, risk, liquidity and terms; do not treat a guarantee claim as proof. Seek qualified advice for personal decisions and record uncertainty.
+Write a red-flag checklist and a hypothetical source comparison.
+What should be verified independently?~Identity and registration~The promoter's quoted performance~A testimonial from a past customer~The design of the advertisement~Verification uses authoritative records, not appearance.
+What does a promised high return establish?~A claim requiring scrutiny~A guaranteed result~A guaranteed low-risk outcome~Verified registration~The promise is not evidence of performance.
+What should happen before sharing sensitive data?~Verify via official channels~Reply with an account login~Trust the sender's stated deadline~Use the contact link in the message~Independent verification helps avoid scams.
+@investing_basics|23|Critiquing a fictional investment policy
+A fictional learner writes a policy that names an objective, time horizon and minimum cash availability but proposes judging success solely by a one-week price movement. The task is to evaluate the document, not recommend a portfolio.
+Separate goals, time horizon, risk constraints, liquidity needs, measurement period and review triggers. A one-week return may provide limited context for a longer objective. Record the assumptions behind a modeled comparison and the questions that need professional advice. Avoid outcome guarantees or recommending specific products.
+Draft a policy critique with two missing criteria and a proposed review question.
+What makes a policy measurable?~Goals, horizon and criteria~A forecast for one security~A slogan about the desired return~A projection without a review date~Clear criteria support evaluation.
+Which measure may be mismatched?~One-week price movement~Stated long-term objective~A documented liquidity constraint~A defined review schedule~The observation period should relate to the objective.
+What should the policy avoid?~Guaranteed returns~A statement of risk assumptions~A defined investment horizon~A question about verification~Investment outcomes cannot be guaranteed by a course.
+@leadership|0|A team charter with a measurable promise
+A fictional library project has four volunteers, a request for a searchable list and a two-week deadline. Each volunteer assumes someone else will verify the final records. The leader needs shared commitments without unnecessary bureaucracy.
+Define the purpose, expected deliverable, roles, dependencies and authority. Agree on what a verified list means and who approves it. A charter is useful when it resolves ambiguity rather than simply names responsibilities. Include an escalation route and a review date; ask team members to flag workload conflicts early.
+Write a concise team charter with role, output, measure and decision owner.
+Which detail resolves the verification gap?~Accountable verification owner~A count of assigned volunteers~A statement of the intended vision~A redesigned project cover page~A defined responsibility reduces ambiguity.
+What should a success criterion describe?~The accepted deliverable and evidence~A vague intention to improve~A prediction of perfect teamwork~The leader's popularity~Criteria must connect to actual work.
+Which issue belongs in an escalation route?~A deadline-threatening dependency~A preference about presentation style~A minor wording change in a draft~An event unrelated to the work~Escalation helps resolve barriers beyond a role's authority.
+@leadership|4|Listening before proposing a solution
+A fictional employee tells a supervisor that shift changes are difficult to track. The supervisor initially assumes the issue is resistance. The employee explains that revised schedules are distributed in two places with inconsistent timestamps.
+Paraphrase the actual concern, ask what evidence would clarify it and distinguish conditions from personal judgments. Compare intended and actual communication channels. Acknowledge uncertainty and agree on a next step to test a single current schedule. Invite feedback without promising an outcome before the relevant owner approves changes.
+Draft an observation, open question, paraphrase and agreed follow-up.
+Which response demonstrates listening?~Reflect the schedule mismatch and ask for detail~Explain that the employee dislikes change~Promise a solution before understanding~Change the topic to productivity~Listening checks the stated concern rather than guessing motives.
+What evidence could clarify the issue?~The two dated schedule versions~A rumor about motivation~A personality label~The supervisor's first assumption~Version evidence can demonstrate inconsistency.
+Which action should follow?~Agree on verification and follow-up~Treat the first schedule as definitive~Assign responsibility before comparing versions~Remove one channel without checking authority~A defined next action makes the conversation useful.
+@leadership|8|Coaching from observable behavior
+A fictional project member submits two reports without the agreed source references. The leader wants improved accuracy, not a negative character judgment. The member reports confusion about which reference format applies.
+Describe the observed submission and expected standard; ask about barriers. Agree on a sample template, practice review and next deadline. Distinguish missing instruction from deliberate misconduct. Keep records factual, appropriate and private; follow authorized organizational procedures for actual personnel decisions.
+Write a feedback conversation with observation, expectation, support and repeat check.
+What is the observable issue?~Two reports lacked agreed references~The employee lacks integrity~The employee will never improve~The employee intends harm~Specific submitted work is evidence, motives are not established.
+What intervention fits reported confusion?~Clarify and practice the required format~Discipline without review~Remove references from the standard~Ignore the reports~Instruction may address a stated clarity gap.
+What verifies improvement?~A later report checked against criteria~An immediate promise~An unrelated performance count~A positive conversation alone~A work sample can show whether the behavior changed.
+@leadership|14|Equitable delegation and workload
+A fictional team maintains a community newsletter. One member is assigned three complex articles; another receives five simple formatting tasks. Counts alone suggest unequal effort in the opposite direction. Each has different available work time.
+Estimate time and complexity, ask about capacity, identify needed permissions and distribute work transparently. Clarify expected outputs and check group dependencies. Delegate decisions within agreed authority, support people with necessary information and revisit workload at a checkpoint. Avoid collecting private personal details unnecessarily.
+Create a task assignment board with expected effort, owner, support needs and checkpoint.
+Which comparison is fairer?~Complexity, time and capacity~Assignment count without estimating effort~Length of employment on the project~Order in which names appear on the roster~Task counts can hide different effort.
+What makes delegation clear?~Outcome, authority and support~A vague instruction to help~A job title without scope~A promise that no obstacles occur~People need boundaries and resources to act.
+What should a checkpoint assess?~Progress, barriers and workload balance~Only task count~Who spoke most~Whether the leader feels satisfied~The review should inform support and adjustments.
+@leadership|18|Conflict mediation rehearsal
+Two fictional volunteers disagree about a newsletter deadline. One values a reliable publication date; the other needs time for an accurate source check. Both have legitimate interests.
+Restate each interest without assigning blame, distinguish agreed facts and proposed solutions, and generate options such as a shorter verified issue or a revised release date with approval. Compare options with the shared goal and quality constraints. Record agreed responsibilities and follow-up; serious workplace issues belong in the authorized process.
+Write a neutral mediation agenda, options table and proposed agreement.
+What is the shared interest?~A reliable and accurate publication~Winning the argument~Proving one person is inferior~Avoiding every future disagreement~A shared outcome can guide options.
+Which action supports resolution?~Compare options against shared criteria~Choose the louder voice~Ignore accuracy concerns~Require agreement with the leader's first idea~Criteria make alternatives easier to evaluate.
+What should the agreement include?~Owner, outcome and review date~A declaration of personal fault~Only a handshake with no details~A guarantee that conflict ends forever~Specific commitments enable follow-up.
+@leadership|23|A leadership development evidence plan
+A fictional supervisor wants to improve meeting facilitation. Their current goals say only communicate better. Staff report that decisions and owners are unclear after meetings.
+Choose a specific observable goal, such as producing an accurate action list with owners and dates. Collect baseline examples, pilot a simple technique and ask relevant participants for feedback. Compare after a defined period; reflect on both benefits and unintended burdens. Distinguish desired development from an unsupported certification claim.
+Prepare a 30-day learning plan with baseline, practice, result measure and reflection.
+Which goal is most testable?~Record decisions, owners and dates~Improve communication without defining an outcome~Become more engaged in general~Increase the number of meetings held~Specific outputs support measurement.
+What should be compared?~Baseline and later meeting records~Unrelated team attendance~The supervisor's title~A generic training certificate~Comparable records show the targeted behavior.
+When should the plan be revised?~When new evidence warrants it~When the document reaches a specific page count~When the first draft receives approval~When the leader's preference changes~A development plan responds to learning.
+@money_basics|0|A pay schedule cash calendar
+A fictional worker has $320 in available cash and bills totaling $280 before payday. Another $90 expense appears before modeled wages of $500 arrive. The learner wants to map the timing.
+After the $280 obligations, balance is $40; after the $90 expense, it is negative $50. After modeled wages arrive it would be $450. This exercise assumes all payments occur as listed. Verify actual dates and obligations before making decisions. A calendar helps identify when authorized payment questions or resources may be needed.
+List the dated transactions and compute each balance.
+What is balance after the first bills?~$40~$320~$280~$600~320 minus 280 equals 40.
+What is balance after the new expense?~−$50~$50~$130~$40~40 minus 90 equals negative 50.
+What is balance after modeled wages?~$450~$500~$550~$410~Negative 50 plus 500 equals 450.
+@money_basics|4|Flexible spending and a budget revision
+A fictional monthly spending plan has $1,500 available: $1,100 committed expenses, $250 flexible expenses and $150 planned savings. A modeled $70 unexpected bill appears.
+The initial plan allocates the whole $1,500. Adding the bill creates a $70 gap unless an item changes or verified additional resources are available. Identify what is essential, what can vary and what requires provider confirmation. Avoid assuming every flexible expense can be reduced or prescribing a financial decision.
+Make a revised fictional budget and show the amounts before and after the change.
+How much was initially unallocated?~$0~$70~$150~$250~1,100 plus 250 plus 150 equals all 1,500.
+What gap appears with the added bill?~$70~$150~$250~$0~The extra expense exceeds the fully allocated plan by 70.
+What makes a revision reliable?~Reconciled updated allocations~Budget based on prior-month totals~Spending based on expected income~Allocation without the added bill~A revision must account for the new obligation.
+@money_basics|11|Reconcile a mock account statement
+A fictional account opens at $500. It records a $200 deposit, a $35 purchase and a $15 fee. The learner's own notebook omits the fee and shows a different balance.
+The statement's simplified ending balance is $650; the notebook shows $665. Compare posted date, amount and record source. Investigate the difference through the verified provider instead of assuming fraud or silently changing the record. Never submit real account credentials in a learning exercise.
+Build a reconciliation table and calculate both balances.
+What is modeled statement ending balance?~$650~$665~$700~$450~500 plus 200 minus 35 minus 15 equals 650.
+What difference remains in the notebook?~$15~$35~$50~$200~665 minus 650 equals 15.
+What should a learner do with a real unknown fee?~Verify with the provider~Ask an unrelated account holder~Replace the line with an estimate~Treat it as a transfer without review~Authorized verification can establish the fee.
+@money_basics|15|A savings goal with realistic assumptions
+A fictional learner sets a $360 goal over six months. They have $60 already allocated and model equal monthly contributions without interest.
+Remaining amount $300 divided by six equals $50 monthly. If a contribution is missed, update the plan using the actual balance and remaining periods rather than assuming progress. Keep savings distinct from a guarantee of income, and consider essential obligations. The example is educational arithmetic, not a personal recommendation.
+Create the six-month model and revise it after one missed contribution.
+What remains after the starting $60?~$300~$360~$60~$420~360 minus 60 equals 300.
+What monthly contribution reaches the model goal?~$50~$60~$300~$40~300 divided by six equals 50.
+If the first contribution is missed, what five-month modeled contribution is needed?~$60~$50~$30~$72~300 divided by five equals 60.
+@money_basics|16|Total purchase cost and conditions
+A fictional device costs $120 in Store A with $15 shipping. Store B offers it for $130 with shipping included. Both are modeled equivalent goods, before any taxes.
+Total modeled costs are $135 and $130. Store B is $5 lower under these assumptions; actual taxes, return policy, warranty conditions and quality must be checked. A low advertised price does not necessarily imply low delivered cost. The learner should compare required terms, not buy a product from this example.
+Make a two-offer table and list additional information to verify.
+What is A's modeled delivered cost?~$135~$120~$115~$145~120 plus 15 equals 135.
+What is the modeled difference?~$5~$15~$10~$25~135 minus 130 equals five.
+What may alter real total cost?~Taxes and delivery fees~The purchase date printed on the mock ad~The seller's display font~The product image size~Actual charges and conditions matter.
+@money_basics|7|A budget review checklist
+A fictional learner compares planned and actual spending after a month. Transportation exceeded the plan by $30; a subscription was $15 below the plan, and a planned contribution of $40 was not made.
+Record each variance separately, then reconcile total available cash and actual allocations. A lower expense is not automatically saving if funds were spent elsewhere. Identify whether variances are recurring or one-time, confirm records, and revise the next plan accordingly. Do not use a course exercise to decide someone's actual financial priorities.
+Prepare a variance log and next-month verification checklist.
+What is the transportation variance?~$30 over plan~$30 under plan~$15 over plan~$40 under plan~Actual transportation exceeded the plan by 30.
+What does the missed contribution show?~Saving was below plan~The contribution was completed as planned~All spending matched the plan~A transaction was definitely fraudulent~A plan is distinct from observed transfers.
+What helps improve the next budget?~Reconciled actuals and revised assumptions~Ignoring variances~Reporting plans as actuals~Changing descriptions without amounts~Accurate evidence supports revision.
+@music|5|Motif development in an original composition
+A fictional composer creates a four-note rhythm pattern for an original song. The chorus needs recognition while the verse needs contrast. The composer can retain rhythmic identity while changing contour, register or instrumentation.
+Identify the motif's defining rhythm and choose a deliberate variation. Compare a repeated version with a contrasting version, and listen for continuity and differentiation. Do not borrow a recognizable melody from existing protected work. Keep a simple written version history and describe why each change serves the song.
+Write an original rhythm motif, two variations and a listening note.
+What preserves identity while allowing change?~A recognizable motif feature~Copying an existing hit melody~Replacing every element at random~Changing only the file name~A consistent feature lets audiences recognize variation.
+Which evidence assists revision?~A comparison recording and listening note~A song title alone~An unverified popularity prediction~A cover-art color~Listening reveals the musical effect.
+Which input respects originality?~A learner-created motif~A copied protected chorus~A recording used without authorization~An extracted melody claimed as original~Create or use authorized material.
+@music|4|Arrangement and listening contrast
+A fictional original song has the same dense instrument texture in verse and chorus. Listeners struggle to identify the chorus as a change. The arranger wants clearer structure, not merely greater volume.
+Map the arrangement by section, musical role and density. Try thinning accompaniment in one section or introducing a contrasting authorized instrumental layer in another. Compare versions at similar playback levels; louder is not automatically better. Record what changes attention and whether the vocal or main theme remains clear.
+Create a section map and two arrangement variations with a listening criterion.
+Which change targets sectional contrast?~Vary layer density or musical roles~Rename the track only~Raise every section equally~Remove the section map~Arrangement contrast concerns musical differences.
+Why compare at similar playback levels?~To reduce loudness bias~To guarantee commercial success~To erase the melody~To prove mastering quality~Level differences can distort subjective comparison.
+What should a section map identify?~Musical roles and contrast~Track artwork for each section~The artist's public display name~A list of distribution channels~Mapping musical roles supports purposeful revision.
+@music|10|A small recording-session plan
+A fictional recording project has one original song, two available musicians and a two-hour authorized session. The team needs the main performance, optional overdubs and a usable record of takes.
+Plan essential performances first, verify input and playback on safe equipment, label takes, and reserve time to review and back up files. A project folder should distinguish original recordings, edit versions and exports. Confirm participants and appropriate recording permissions; no release is assumed merely because a take exists.
+Write a session schedule, take naming pattern and backup verification step.
+Which task belongs first?~Record and verify the essential performance~Make cover art during every take~Export before listening~Delete earlier takes automatically~Essential material takes priority.
+What helps later editing?~Clear take identifiers and notes~Identical names for every take~Unmarked source files~A single guessed take number~Accurate identifiers connect performances to records.
+Which evidence supports backup reliability?~Verified readable copies~A named but empty backup folder~The date a backup was planned~A message promising a later transfer~Usable copies provide recovery.
+@music|12|A mix comparison at matched levels
+A fictional song has two mixes; one is louder but masks the lead vocal, while another is quieter with clearer balance. The producer wants to compare artistic choices rather than select based solely on loudness.
+Listen at approximately matched perceived levels and compare vocal clarity, balance, tonal character and transitions. Use notes at specific song sections, revise one relevant element and compare again. Avoid treating a listening preference as a universal technical rule. Test the actual export on common playback systems without unsafe volume.
+Draft a two-mix listening rubric with time points and an iteration plan.
+Which criterion addresses the problem?~Lead vocal clarity and balance~The waveform's maximum visible height~The mix's playback level alone~The number of effects in the session~The stated objective is clarity.
+Why control listening level?~Loudness can bias preference~It guarantees an identical mix~It proves copyright ownership~It changes songwriting credits~Matched levels support fair comparison.
+What should the review assess at the end?~The actual exported mix~Only the editing timeline~A promotional image~A planned settings list~Listeners receive the exported audio.
+@music|16|Ownership and credits evidence log
+A fictional original recording involves a songwriter, vocalist and producer; the team has draft credit notes but no written agreement about certain contributions. The track uses a separately licensed sound asset.
+Separate composition information from sound recording information, and maintain a record of collaborators, agreements and asset licenses. Ask the appropriate rights holders or qualified adviser to resolve unresolved terms; do not assume payment or credit establishes complete ownership. Verify distributor and royalty-administration requirements from current official sources before release.
+Create a fictional credits and rights checklist with confirmed and unresolved entries.
+What should the rights log distinguish?~Composition and recording rights records~Every collaborator as the same role~A title as proof of ownership~A cover image as a license~Different rights and contributions may require distinct records.
+What is the status of unresolved contribution terms?~Pending authorized clarification~Automatically owned by the uploader~Guaranteed settled by a credit~Verified through a filename~Actual agreements determine the applicable rights.
+Which item should be verified before release?~Asset license and intended use~The stage name displayed on the artwork~The original track's waveform image~The caption in the planned advertisement~An asset license may impose conditions.
+@music|20|A release readiness package
+A fictional artist has a final original recording, an artwork draft, track credits and a distributor form. The date and version of the master file do not match the approved notes, and one artist credit is misspelled.
+Build a release manifest with approved audio version, artwork, credits, identifiers where applicable, permissions, delivery settings and evidence status. Compare the actual uploaded package with accepted files. Correct discrepancies before release and verify current platform requirements. No listening or revenue outcome is guaranteed.
+Create a six-item acceptance checklist and a correction log.
+Which discrepancy should be corrected?~Master version mismatch~The contributor name already verified~The approved recording file~The completed delivery checklist~Version mismatches can deliver the wrong recording.
+What establishes the intended credit?~Confirmed contributor agreement~A spelling guessed from a nickname~The title field in a playlist~A first draft of the uploader's notes~Credit should match verified records.
+What verifies readiness?~Actual file acceptance check~Completion of a draft form~A planned export description~Publication of a teaser announcement~Actual artifacts must match approved requirements.
+@publishing|3|Diagnose an original scene
+A fictional manuscript scene has a protagonist entering a bookstore, discussing the weather and leaving. The author intends to show why the protagonist risks applying for an opportunity, but the scene contains no meaningful choice.
+Identify the scene's objective, obstacle, change and consequence. Revise the interaction so the protagonist makes or avoids a decision that affects the later story. Preserve the author's voice and distinguish a craft hypothesis from a universal rule. Use original example text and test whether readers can describe the scene's purpose.
+Write a one-paragraph original revision and a three-part scene note.
+What is the central missing element?~A consequential decision or change~A longer weather description~More character names~An extra chapter heading~The stated dramatic objective requires meaningful action.
+What evidence tests the revision?~Readers identify the change~Readers count the scene's additional pages~The new draft contains more descriptions~The revision changes the chapter heading~Reader comprehension can inform craft evaluation.
+Which revision protects voice?~Change the scene purpose while preserving intended style~Copy a published scene verbatim~Replace every sentence with a generic template~Add unrelated quotations~Targeted editing maintains originality.
+@publishing|8|A manuscript revision decision log
+A fictional novelist receives feedback that a secondary character's motivation is unclear and that chapter order is confusing. Another reader prefers the current order. The author wants to use feedback without automatically accepting every suggestion.
+Categorize issues by reader experience, evidence location, potential cause and proposed revision. Distinguish a concern from the suggested fix; compare alternatives such as clarifying an earlier scene or changing sequence. Track version, reason and result, and preserve the prior draft. Ask readers specific questions after the revision.
+Build a revision table with two issues, alternatives, chosen test and result criterion.
+What should the author preserve?~Prior version and revision rationale~Only the latest file with no backup~An unrelated feedback quote~A guessed reader identity~Version history supports comparison and recovery.
+Which issue is distinct from the proposed solution?~Reader confusion about motivation~Moving a chapter as the only answer~Changing every character name~A requirement to accept feedback~One problem might have multiple remedies.
+What helps test a revision?~Targeted reader comprehension~The manuscript's new word count~An unverified projected sales total~The length of the revised passage~The outcome should relate to the issue.
+@publishing|10|A copyediting workflow case
+A fictional manuscript alternates spelling of a character's name, date formatting and dialogue punctuation. The author wants consistent decisions without changing intentional dialect or narrative voice.
+Use a style sheet to record deliberate spelling, capitalization, dates and exceptions. Separate mechanical inconsistencies from intentional voice choices. Apply changes to a working copy, review context and verify a final proof. A search-and-replace operation may affect unintended text, so inspect matches before accepting.
+Create a style sheet and a review log for three fictional inconsistencies.
+What belongs in a style sheet?~Spellings and exceptions~A list of future publishing dates~The original copy of the manuscript~Reader feedback scores~A style sheet records editorial conventions.
+What should happen before replacing a common term globally?~Review context and unintended matches~Apply blindly to every source file~Delete the original version~Ignore dialogue context~Context helps prevent accidental edits.
+Which step verifies the result?~Proof the actual revised manuscript~Only read the change list~Only check the cover image~Assume editing software is flawless~Actual content needs final review.
+@publishing|14|Rights verification before submission
+A fictional nonfiction manuscript contains original text, a licensed photograph and a quotation whose source is unclear. The author plans to submit it to a publisher. The photograph license terms have not been checked for that intended use.
+Create a rights ledger with asset, creator, source, applicable agreement or permission, intended use and status. Distinguish attribution from permission, and verify current legal and publisher requirements with qualified sources as appropriate. Do not conclude a specific use is lawful from a short exercise. Replace or resolve uncertain material before approved submission.
+Draft a synthetic asset ledger with clear pending entries and verification questions.
+What does a credit line establish?~Attribution, not permission~A completed ownership transfer~An approved use in every format~A verified publishing contract~Credit is distinct from authorization.
+What should the image license be checked against?~Intended use and license~The photographer's visual style~File size and image dimensions~The author's preferred placement~License conditions depend on permitted use.
+What is the unresolved quotation status?~Needs source and rights review~Guaranteed cleared~Automatically original~Approved by every publisher~The source and applicable requirements remain unresolved.
+@publishing|16|Accessible book-format acceptance
+A fictional ebook uses headings visually styled as bold paragraphs and includes an illustration with no text description. Readers using assistive technology may not have the same navigation experience.
+Use meaningful structural headings, reading order, descriptive links and suitable alternatives for informative images. Verify the actual exported file on supported reading tools, including navigation, text scaling and accessible reading order. Do not claim formal conformance without appropriate evaluation. Keep print and digital format checks separate.
+Create a test matrix for headings, navigation, image alternatives and reading order.
+What supports structural navigation?~Meaningful heading markup~Bold appearance alone~A background image~A decorative separator alone~Semantics enable navigation beyond visual styling.
+What can help convey informative illustration content?~Descriptive alternative text~The internal illustration filename~A generic decorative caption~The designer's contact information~Text alternatives should convey relevant information.
+What should final testing examine?~The actual exported ebook~Only the source manuscript~Only the cover preview~A planned checklist~Export can introduce format issues.
+@publishing|19|A launch and edition review
+A fictional book project has a print proof, ebook export, draft description and metadata sheet. The title in the catalog differs from the proof, and one revision remains unverified. The publisher wants a clean release.
+Compare each final artifact with approved manuscript, edition identifiers where applicable, title, author credit, description, price and platform rules. Confirm rights and accessibility checks. Record issue severity, owner, correction and retest. Do not assume listing implies delivery or sales; evaluate actual published output after authorized release.
+Build a release acceptance table and issue log with two blocking defects.
+Which discrepancy blocks a consistent launch?~A metadata title mismatch~A proof matching the approved title~An edition identifier verified for this format~A completed and approved proof check~Inconsistent metadata can confuse distribution and readers.
+What must be reviewed after correction?~The actual revised proof or export~Only the prior rejected artifact~A marketing slogan~The author's profile photo~Corrections need verification in the delivered artifact.
+What cannot launch readiness guarantee?~Future sales or reviews~A checked title~A checked author credit~A documented approval~Market response is uncertain.
+@small_biz_money|0|A startup expense inventory
+A fictional home-based publisher estimates $350 in one-time equipment purchases, $150 in one-time setup expenses and $120 in monthly recurring costs. The owner is comparing startup funding with ongoing expense requirements.
+Separate setup expenses, recurring expenses and variable costs. Modeled one-time startup outlay is $500; the first month totals $620 if all occur during that month. Check timing, written quotes, taxes and additional obligations. A model does not establish regulatory compliance or an appropriate funding source. Verify actual business needs and consult qualified advisers when necessary.
+Make a cash outlay table and calculate one-time and first-month totals.
+What is modeled one-time outlay?~$500~$350~$620~$120~350 plus 150 equals 500.
+What is modeled first-month total?~$620~$500~$120~$470~500 plus 120 equals 620.
+What distinguishes recurring expenses?~They repeat periodically~They represent one-time purchase costs~They are variable per sale by definition~They are noncash items by definition~Recurring expenses repeat during ongoing operation.
+@small_biz_money|6|A cost sensitivity model
+A fictional workshop sells an original workbook at $20 with $8 modeled variable cost and $240 fixed cost. An alternative supplier increases variable cost to $10. The goal is to compare profitability assumptions without recommending actual prices.
+Original contribution is $12 and break-even 20 units. With $10 variable cost, contribution becomes $10 and modeled break-even 24 units. Break-even assumes constant price, variables and fixed expenses in the defined range. Real taxes, returns, capacity and costs may change results. Distinguish units sold from demand forecasts.
+Prepare both unit contribution and break-even models with an assumption log.
+What is original contribution?~$12~$20~$8~$28~20 minus 8 equals 12.
+What is original break-even volume?~20 units~12 units~30 units~240 units~240 divided by 12 equals 20.
+What is higher-cost break-even volume?~24 units~20 units~10 units~12 units~240 divided by 10 equals 24.
+@small_biz_money|9|A cash conversion calendar
+A fictional studio completes $800 in work on day one, receives payment on day ten and must pay $300 in project expenses on day five. Starting cash is $200. The example ignores other activity.
+Before the customer payment, day-five modeled cash is negative $100. After receiving the $800 on day ten, modeled cash is $700. A profitable project can still face cash timing issues. Record invoice date, payment expectation, actual receipt, obligation date and uncertainty. Verify actual agreement terms; this case is not advice to obtain financing.
+Construct a transaction calendar and distinguish earned revenue from cash receipt.
+What is day-five modeled cash?~−$100~$100~$200~$500~200 minus 300 equals negative 100.
+What is day-ten modeled cash?~$700~$800~$500~$100~Negative 100 plus 800 equals 700.
+What does an unpaid invoice represent in this model?~Expected but uncollected receipt~A completed cash deposit~A confirmed external financing amount~An expense already paid to a vendor~Invoice and collection are different events.
+@small_biz_money|10|Reconcile three fictional invoices
+A fictional service business invoices $250, $400 and $150. Payments of $250 and $300 are recorded, with the latter allocated to the $400 invoice. No credits or taxes are included.
+Invoiced amount is $800; collected amount $550; outstanding $250, consisting of $100 on the second invoice and $150 on the third. Check invoice IDs, payment references, dates and adjustments. Reconciliation is not proof that a payment cleared unless the appropriate records confirm it. Avoid sharing customer details in course exercises.
+Prepare an invoice aging worksheet with invoiced, paid and outstanding amounts.
+What is total invoiced?~$800~$550~$250~$400~250 plus 400 plus 150 equals 800.
+What remains outstanding?~$250~$550~$800~$150~800 minus 550 equals 250.
+What remains on the second invoice?~$100~$150~$250~$300~400 minus 300 equals 100.
+@small_biz_money|18|Record classification and source integrity
+A fictional business records a vendor receipt, an owner transfer, a customer payment and an unexplained account entry. The owner wants a clean accounting review without guessing the treatment of uncertain items.
+Label transaction date, amount, source, stated purpose and status. Distinguish a customer receipt from an owner transfer in the fictional ledger, but consult qualified accounting or tax advisers about actual classification. Reconcile account activity with supporting records and retain correction history. Do not treat a bank entry as proof of its tax category.
+Create a synthetic four-entry ledger and mark the unresolved transaction for review.
+Which record best supports transaction purpose?~Dated source document~An estimated transaction description~A generic vendor advertisement~A bank's logo on an unrelated record~Source documentation supports classification.
+How should an unclear entry be recorded?~Pending with source noted~Omitted until the review concludes~Recorded as sales without documentation~Recorded as deductible without verification~Uncertainty must remain visible.
+Who can clarify actual tax treatment?~Qualified tax or official source~An unverified online calculation~A course quiz answer used as a filing rule~A guess based on the bank transaction label~Actual tax treatment depends on facts and current rules.
+@small_biz_money|23|A monthly business review
+A fictional studio reports $2,000 modeled revenue and $1,200 modeled expenses for a period. It collected only $1,500 in cash and paid $1,100 of the expenses. Starting cash is $300.
+Modeled revenue minus expense is $800; cash ending balance is $300+1,500−1,100=$700. The measures differ because recognition and cash timing differ. Review outstanding customer and vendor balances, records and assumptions; this simplified example does not determine real accounting or tax methods. A review should establish what information is needed next.
+Make a dashboard with modeled operating result, ending cash, open items and source checks.
+What is modeled revenue minus expense?~$800~$700~$500~$300~2,000 minus 1,200 equals 800.
+What is modeled ending cash?~$700~$800~$1,500~$400~300 plus 1,500 minus 1,100 equals 700.
+Why do the modeled figures differ?~Revenue and expense recognition differ from cash timing~The figures are mathematically identical~Every invoice is collected immediately~All recorded expenses are always paid immediately~Cash receipts and payments may occur at other times.
+@taxes101|10|A fictional tax document inventory
+A fictional taxpayer is organizing an educational worksheet with two pay statements, a year-end form, a receipt and a document whose tax year is unclear. The goal is document readiness, not completing a real return.
+Record source, stated tax year, document type and whether it is complete. Match documents to the appropriate year and verify missing or inconsistent information with the issuer. Do not infer tax eligibility, deductibility or a filing obligation from a receipt alone. Use the IRS's current guidance and qualified assistance for actual tax decisions.
+Create an inventory with four synthetic documents, one missing year and an official verification question.
+Which field prevents mixing years?~Applicable tax year~The date downloaded~The date of a file copy~The filing software version~Tax year must be confirmed.
+What does a receipt establish?~Evidence of a transaction~Guaranteed tax deductibility~A completed tax return~An approved refund~Tax treatment depends on rules and facts beyond the receipt.
+How should an unclear tax year be handled?~Verify with the issuer~Assume the download year is correct~Use the year on another document~Use the filing date instead~Verification resolves uncertainty without guessing.
+@taxes101|4|Reconcile a model wage statement
+A fictional summary lists $3,000 gross pay for one period, $450 deductions and $2,550 net pay. Another record has a gross amount of $3,100, but the learner does not know whether they cover the same dates.
+Verify reporting periods and source record definitions before comparing amounts. The first simplified net computation is 3,000 minus 450, or 2,550. A different gross figure may reflect a different period, correction or category. Ask the authorized payroll issuer; do not label the $100 difference as a confirmed tax error.
+Build a reconciliation worksheet with source, period, gross, deductions and unresolved difference.
+What is the first modeled net amount?~$2,550~$3,450~$450~$3,000~3,000 minus 450 equals 2,550.
+What is gross difference before verifying periods?~$100~$450~$550~$2,550~3,100 minus 3,000 equals 100.
+What must be verified before interpreting the difference?~Comparable reporting periods~The employee ID format~The number of statement pages~The order of the two records~Comparable scope is necessary.
+@taxes101|5|Withholding and final liability are different
+A fictional arithmetic example models $600 annual withholding and a computed liability of $520 under invented assumptions. This is not a real tax calculation; no rates, credits or eligibility are provided.
+The simple difference is $80, assuming withholding and liability are the only relevant items. In actual tax preparation, other payments, credits, offsets and current rules can change the result. Withholding is an amount collected during a period, not necessarily the final liability. Verify actual figures and requirements through official IRS resources or a qualified preparer.
+Explain the conceptual difference and calculate the simplified amount.
+What is modeled difference?~$80~$520~$600~$1,120~600 minus 520 equals 80.
+What does withholding represent conceptually?~Amounts withheld toward tax~The final assessed liability~The amount of a tax credit~The amount of the final refund~Final results depend on the actual computation.
+What cannot the example establish?~An actual taxpayer refund~The fictional liability amount~The fictional withholding amount~The difference in the example~The example omits applicable real-world facts and rules.
+@taxes101|12|A source-linked tax question checklist
+A fictional learner sees a post that says every education purchase qualifies for a tax benefit. Another source describes specific eligibility conditions, dates and documentation. The learner wants to assess the claim without deciding their own eligibility.
+Identify tax year, jurisdiction, benefit name, authority and eligibility requirements. Verify current official material and distinguish a general explanation from actual personal eligibility. A receipt or enrollment alone does not answer every condition. For real preparation, consult appropriate official sources or a qualified tax professional.
+Prepare a claim verification worksheet with source, scope, unresolved eligibility questions and next contact.
+What must be checked first?~Applicable tax year and eligibility rules~Number of social likes~The post's confident wording~The amount of the purchase alone~Tax treatment depends on applicable conditions.
+What does an education receipt prove?~A documented purchase~Automatic tax eligibility~A guaranteed refund~A specific filing status~The transaction is only one relevant fact.
+What should be done with a rule that cannot be verified?~Mark pending and verify~Apply it as a current rule~Accept the source's prediction~Use the rule from a different year~Unverified rules should not guide actual filing.
+@taxes101|18|Record classification for a fictional side business
+A fictional freelancer has a $200 customer payment, a $35 office supply receipt and a $50 transfer between personal and business accounts. Their worksheet must avoid labeling every incoming amount as revenue.
+Track source, business purpose as stated, date and relationship between records. A transfer is different from a customer payment in the model; actual business accounting and tax treatment depend on facts and method. Do not assume a receipt is deductible or that an account transfer has no tax consequence. Verify with qualified sources and preserve original records.
+Create a three-entry model ledger and list unresolved accounting questions.
+Which item is a fictional customer payment?~$200~$35~$50~$285~The case identifies $200 as customer payment.
+What does a receipt alone establish?~Evidence of a purchase~Guaranteed deductibility~Confirmed tax rate~Automatic reimbursement~Applicable treatment requires more facts.
+What is needed for actual classification?~Records and current rules~Amount and bank name~A copy of a different return~Category suggested by a receipt~Actual decisions require relevant evidence.
+@taxes101|21|A notice verification and preparation review
+A fictional message claims a tax balance must be paid immediately through a supplied payment link. The learner has no verified notice number or confirmed sender. The exercise concerns safe information handling, not a real tax dispute.
+Do not use an unsolicited link to authenticate itself. Record the non-sensitive claim and independently access the appropriate official agency channel to confirm whether a notice exists. Preserve relevant documents, ask about stated deadlines through verified channels and seek qualified assistance for actual disputes. Never enter identity or payment information in classroom examples.
+Draft a verification plan and document checklist, including a secure follow-up question.
+Which contact route verifies the claim?~Verified agency contact~The payment link in the notice~A contact supplied by the sender~The number in an unsolicited form~Independent official verification avoids circular trust.
+What is the status before confirmation?~An unverified notice claim~A confirmed tax liability~An approved payment plan~A final agency decision~The claim requires authentic verification.
+What should the practice log exclude?~Personal tax identifiers and credentials~Claimed date~Verification question~Public agency contact information~Sensitive records do not belong in a fictional exercise.
+@nbpts_gifted|13|Equitable identification evidence case
+A fictional school reviews candidates for enrichment using one achievement score and teacher work samples. A multilingual learner demonstrates advanced reasoning in a performance task but has fewer opportunities to show it in a traditional written format. The case does not establish formal eligibility.
+Distinguish the evidence source, defined measure, context, opportunity to learn and potential access barriers. Review multiple appropriate sources with the authorized team rather than interpreting one result as the whole learner. Avoid assuming language background determines ability. Verify current school policy and applicable professional standards before actual identification decisions.
+Write an evidence matrix with sources, limitations, additional evidence and questions for the authorized team.
+What does one achievement score establish?~Performance on a defined measure~Complete gifted eligibility~A universal capacity prediction~An absence of advanced reasoning~One measure does not capture every relevant dimension.
+Which evidence should be considered?~Scores, work and access context~The measure in a familiar language alone~A single achievement result without context~One teacher's anecdotal report~Multiple sources can illuminate context and opportunity.
+Who determines formal identification?~Authorized school team~The individual administering one task~A practice-course assessment score~The designer of one fictional exercise~Official decisions follow relevant approved procedures.
+@nbpts_gifted|15|Differentiated instruction response lab
+A fictional class investigates patterns in data. A learner accurately explains the basic pattern and asks whether it applies to a different situation; another needs a scaffold to begin. The teacher wants appropriate challenge without defining students by a single task.
+Use a preassessment or existing evidence to identify readiness, set a shared conceptual objective, and offer varying complexity or scaffolded paths. Evaluate growth using evidence aligned with the objective. Differentiation is not simply assigning extra work; consider meaningful depth, learner agency and accessibility. Actual accommodations and course placement require school procedures.
+Write an instructional response with objective, two paths, evidence and a reflection question.
+What supports meaningful extension?~Aligned higher-complexity task~Additional identical items after mastery~A different activity without the same objective~A new fixed placement based on one response~Depth can extend learning toward the objective.
+Which measure is aligned?~Explaining and transferring patterns~Counting completed worksheet pages~Timing how long a learner sits quietly~Recording attendance at the lesson~Assessment should match conceptual understanding.
+What should guide revisions?~Learner evidence and feedback~A fixed ability assumption~An unrelated attendance count~The initial plan regardless of results~Responsive instruction uses observed learning.
+@nbpts_gifted|21|Family collaboration and professional reflection
+A fictional family reports that a learner is excited about advanced projects but feels isolated in group work. The teacher has observed independent problem solving and uneven participation. The team wants to support intellectual challenge and belonging.
+Separate reported experience from observation, include learner voice, and identify educational goals and appropriate supports. Respect privacy, avoid diagnosing or promising formal services, and consult relevant policy and qualified colleagues. Create a bounded instructional response, measure participation and invite feedback. Reflect on the effects and revise with the team.
+Draft a professional practice response: context, evidence, action, assessment and reflection.
+Which source is a family report?~Family's report of excitement and isolation~An independently assessed clinical diagnosis~A formally approved placement for the learner~A verified result of a school intervention~Source labeling preserves uncertainty and perspective.
+What is an appropriate goal?~Challenge and accessible participation~Identical participation methods for the class~A permanent label from a single task~A goal set without learner input~Educational supports should serve learning and belonging.
+What supports professional reflection?~Evidence-based review of the action~An immediate claim of success without data~A record of the teacher's intention alone~A fictional plan treated as official evidence~Reflection connects decisions and outcomes.

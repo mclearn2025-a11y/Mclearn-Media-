@@ -1,0 +1,752 @@
+{
+  "id": "bloodborne",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "health",
+  "division": "original",
+  "title": "Bloodborne Pathogens Awareness",
+  "tagline": "Learn occupational exposure-control concepts and why employer-specific safety training is necessary.",
+  "description": "Learn occupational exposure-control concepts and why employer-specific safety training is necessary. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "objectives": [
+    "Explain exposure control and apply the key distinction to a fictional or authorized study example.",
+    "Explain control hierarchy and apply the key distinction to a fictional or authorized study example.",
+    "Explain exposure reporting and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "OSHA — Bloodborne Pathogens",
+      "https://www.osha.gov/bloodborne-pathogens"
+    ],
+    [
+      "OSHA — Bloodborne Pathogens quick reference",
+      "https://www.osha.gov/bloodborne-pathogens/quick-reference"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Exposure control",
+      "summary": "Bloodborne pathogens are microorganisms that can be transmitted through infected blood.",
+      "lessons": [
+        {
+          "title": "Exposure control",
+          "objective": "Explain exposure control and apply the key distinction to a fictional or authorized study example.",
+          "content": "Bloodborne pathogens are microorganisms that can be transmitted through infected blood. OSHA's requirements address employers with occupational exposure. An exposure control plan describes how a workplace manages risk through controls, training and procedures. This primer is not OSHA-required employer training.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Locate the official OSHA overview and identify the role of an exposure control plan in your fictional workplace. The underlying principle is that it is part of a safety system. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Locate the official OSHA overview and identify the role of an exposure control plan in your fictional workplace. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "OSHA — Bloodborne Pathogens",
+              "https://www.osha.gov/bloodborne-pathogens"
+            ],
+            [
+              "OSHA — Bloodborne Pathogens quick reference",
+              "https://www.osha.gov/bloodborne-pathogens/quick-reference"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Locate the official OSHA overview and identify the role of an exposure control plan in your fictional workplace.",
+              "answer": "Control occupational exposure. It is part of a safety system. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is an exposure control plan for?",
+              "choices": [
+                "Allowing employees to improvise",
+                "Replacing training",
+                "Issuing a professional license",
+                "Control occupational exposure"
+              ],
+              "answer": 3,
+              "explanation": "Control occupational exposure. It is part of a safety system.",
+              "whyNot": [
+                [
+                  "Allowing employees to improvise",
+                  "Controls must be established."
+                ],
+                [
+                  "Replacing training",
+                  "Training remains necessary."
+                ],
+                [
+                  "Issuing a professional license",
+                  "That is a different process."
+                ]
+              ],
+              "category": "Exposure control"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Exposure control",
+              "Bloodborne pathogens are microorganisms that can be transmitted through infected blood."
+            ],
+            [
+              "Reasoning",
+              "It is part of a safety system."
+            ],
+            [
+              "Application",
+              "Locate the official OSHA overview and identify the role of an exposure control plan in your fictional workplace."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Exposure control",
+            "It is part of a safety system."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Control hierarchy",
+      "summary": "Engineering controls aim to reduce hazards through equipment or physical changes; work-practice controls change how tasks are performed.",
+      "lessons": [
+        {
+          "title": "Control hierarchy",
+          "objective": "Explain control hierarchy and apply the key distinction to a fictional or authorized study example.",
+          "content": "Engineering controls aim to reduce hazards through equipment or physical changes; work-practice controls change how tasks are performed. Personal protective equipment is another layer, not a replacement for every other control. Actual equipment use must be taught and assessed by authorized personnel.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Classify a fictional physical barrier, a documented workflow and protective clothing into the three control categories. The underlying principle is that it modifies the environment. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Classify a fictional physical barrier, a documented workflow and protective clothing into the three control categories. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "OSHA — Bloodborne Pathogens",
+              "https://www.osha.gov/bloodborne-pathogens"
+            ],
+            [
+              "OSHA — Bloodborne Pathogens quick reference",
+              "https://www.osha.gov/bloodborne-pathogens/quick-reference"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Classify a fictional physical barrier, a documented workflow and protective clothing into the three control categories.",
+              "answer": "A protective physical barrier. It modifies the environment. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which is an engineering control concept?",
+              "choices": [
+                "A protective physical barrier",
+                "Protective clothing",
+                "A written work sequence",
+                "A safety badge"
+              ],
+              "answer": 0,
+              "explanation": "A protective physical barrier. It modifies the environment.",
+              "whyNot": [
+                [
+                  "Protective clothing",
+                  "That is PPE."
+                ],
+                [
+                  "A written work sequence",
+                  "That is a work-practice control."
+                ],
+                [
+                  "A safety badge",
+                  "It is not a hazard control."
+                ]
+              ],
+              "category": "Control hierarchy"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Control hierarchy",
+              "Engineering controls aim to reduce hazards through equipment or physical changes; work-practice controls change how tasks are performed."
+            ],
+            [
+              "Reasoning",
+              "It modifies the environment."
+            ],
+            [
+              "Application",
+              "Classify a fictional physical barrier, a documented workflow and protective clothing into the three control categories."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Control hierarchy",
+            "It modifies the environment."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Exposure reporting",
+      "summary": "Employers establish reporting and post-exposure procedures.",
+      "lessons": [
+        {
+          "title": "Exposure reporting",
+          "objective": "Explain exposure reporting and apply the key distinction to a fictional or authorized study example.",
+          "content": "Employers establish reporting and post-exposure procedures. A worker needs to know the appropriate contact and immediate authorized process before an exposure occurs. Do not learn emergency procedures from this primer alone; obtain workplace-specific instruction and appropriate medical evaluation if an exposure occurs.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Create a blank preparedness checklist asking where the plan, reporting contact and occupational health instructions are housed. The underlying principle is that preparedness makes appropriate help accessible. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Create a blank preparedness checklist asking where the plan, reporting contact and occupational health instructions are housed. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "OSHA — Bloodborne Pathogens",
+              "https://www.osha.gov/bloodborne-pathogens"
+            ],
+            [
+              "OSHA — Bloodborne Pathogens quick reference",
+              "https://www.osha.gov/bloodborne-pathogens/quick-reference"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Create a blank preparedness checklist asking where the plan, reporting contact and occupational health instructions are housed.",
+              "answer": "Workplace reporting procedures. Preparedness makes appropriate help accessible. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should a worker know before beginning assigned work?",
+              "choices": [
+                "Workplace reporting procedures",
+                "How to self-certify safety",
+                "How to conceal an exposure",
+                "That all exposures are identical"
+              ],
+              "answer": 0,
+              "explanation": "Workplace reporting procedures. Preparedness makes appropriate help accessible.",
+              "whyNot": [
+                [
+                  "How to self-certify safety",
+                  "Competency requires actual training."
+                ],
+                [
+                  "How to conceal an exposure",
+                  "That delays appropriate response."
+                ],
+                [
+                  "That all exposures are identical",
+                  "Circumstances vary."
+                ]
+              ],
+              "category": "Exposure reporting"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Exposure reporting",
+              "Employers establish reporting and post-exposure procedures."
+            ],
+            [
+              "Reasoning",
+              "Preparedness makes appropriate help accessible."
+            ],
+            [
+              "Application",
+              "Create a blank preparedness checklist asking where the plan, reporting contact and occupational health instructions are housed."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Exposure reporting",
+            "Preparedness makes appropriate help accessible."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "Recognizing training prerequisites",
+      "lessons": [
+        {
+          "title": "Recognizing training prerequisites",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional employer orientation lists a role, an exposure-control policy and a separate supervised training requirement. A learner wonders whether reading a general awareness module replaces the workplace program. It does not establish the role-specific training or approval required by the employer. Identify what the learner already knows conceptually, what official current materials apply and which qualified safety personnel can confirm next steps. No practical exposure response or procedure is taught in this case.",
+          "example": "A worked decision: Employer-specific and applicable approved training requirements. General awareness does not establish workplace competency.",
+          "apply": "Build an employer-training verification checklist with source, scope, approval owner and unanswered question. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "A general online awareness module is available. What should the learner verify next?",
+              "choices": [
+                "Whether a coworker considers it sufficient",
+                "Whether the module has several questions",
+                "Employer-specific and applicable approved training requirements",
+                "Whether a course badge looks official"
+              ],
+              "answer": 2,
+              "explanation": "Employer-specific and applicable approved training requirements. General awareness does not establish workplace competency.",
+              "whyNot": [
+                [
+                  "Whether a coworker considers it sufficient",
+                  "Informal opinion is not the responsible authority."
+                ],
+                [
+                  "Whether the module has several questions",
+                  "Question count does not establish approved training."
+                ],
+                [
+                  "Whether a course badge looks official",
+                  "A badge is not proof of compliance."
+                ]
+              ],
+              "category": "Recognizing training prerequisites"
+            }
+          ],
+          "sources": [
+            [
+              "OSHA — Bloodborne Pathogens",
+              "https://www.osha.gov/bloodborne-pathogens"
+            ],
+            [
+              "OSHA — Bloodborne Pathogens quick reference",
+              "https://www.osha.gov/bloodborne-pathogens/quick-reference"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Build an employer-training verification checklist with source, scope, approval owner and unanswered question.",
+              "answer": "Employer-specific and applicable approved training requirements. General awareness does not establish workplace competency. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "Recognizing training prerequisites"
+            ],
+            [
+              "Key judgment",
+              "Employer-specific and applicable approved training requirements"
+            ],
+            [
+              "Study task",
+              "Build an employer-training verification checklist with source, scope, approval owner and unanswered question."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "Recognizing training prerequisites"
+          ],
+          [
+            "Key judgment",
+            "Employer-specific and applicable approved training requirements"
+          ],
+          [
+            "Study task",
+            "Build an employer-training verification checklist with source, scope, approval owner and unanswered question."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Analyze a simulated training record",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Analyze a simulated training record",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A fictional classroom spreadsheet lists training attendance but lacks assessment evidence. The learner distinguishes attendance, knowledge checks and observed competency. This exercise does not teach exposure response or equipment use.",
+          "example": "A worked decision: Participation in the listed training session. Attendance documents presence, not competency.",
+          "apply": "Build a mock evidence inventory for training review. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "OSHA — Bloodborne Pathogens",
+              "https://www.osha.gov/bloodborne-pathogens"
+            ],
+            [
+              "OSHA — Bloodborne Pathogens quick reference",
+              "https://www.osha.gov/bloodborne-pathogens/quick-reference"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A fictional classroom spreadsheet lists training attendance but lacks assessment evidence.\n\nWhat does attendance alone establish?",
+              "choices": [
+                "Certification in an unrelated regulated role.",
+                "Successful observed assessment of practical skills.",
+                "Participation in the listed training session.",
+                "Independent ability to perform every procedure."
+              ],
+              "answer": 2,
+              "explanation": "Participation in the listed training session. Attendance documents presence, not competency.",
+              "whyNot": [
+                [
+                  "Independent ability to perform every procedure.",
+                  "Independent ability to perform every procedure. is not supported by the case. Attendance documents presence, not competency."
+                ],
+                [
+                  "Certification in an unrelated regulated role.",
+                  "Certification in an unrelated regulated role. is not supported by the case. Attendance documents presence, not competency."
+                ],
+                [
+                  "Successful observed assessment of practical skills.",
+                  "Successful observed assessment of practical skills. is not supported by the case. Attendance documents presence, not competency."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Build a mock evidence inventory for training review.",
+              "answer": "Attendance documents presence, not competency. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A fictional classroom spreadsheet lists training attendance but lacks assessment evidence. The learner distinguishes attendance, knowledge checks and observed competency. This exercise does not teach exposure response or equipment use."
+            ],
+            [
+              "Work product",
+              "Build a mock evidence inventory for training review."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Build a mock evidence inventory for training review."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Verify workplace safety training scope",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Verify workplace safety training scope",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A candidate encounters a generic safety video advertised as a workplace qualification. The learner identifies employer-specific requirements and applicable official guidance rather than treating a video as proof of authorization.",
+          "example": "A worked decision: Official and employer training standards. Actual requirements depend on the regulated setting and employer.",
+          "apply": "Create a verification sheet for a safety trainer or supervisor. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "OSHA — Bloodborne Pathogens",
+              "https://www.osha.gov/bloodborne-pathogens"
+            ],
+            [
+              "OSHA — Bloodborne Pathogens quick reference",
+              "https://www.osha.gov/bloodborne-pathogens/quick-reference"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A candidate encounters a generic safety video advertised as a workplace qualification.\n\nWhat confirms assigned training requirements?",
+              "choices": [
+                "The length of an online promotional video.",
+                "Official and employer training standards.",
+                "The number of likes on a course page.",
+                "An informal note from another applicant."
+              ],
+              "answer": 1,
+              "explanation": "Official and employer training standards. Actual requirements depend on the regulated setting and employer.",
+              "whyNot": [
+                [
+                  "The length of an online promotional video.",
+                  "The length of an online promotional video. is not supported by the case. Actual requirements depend on the regulated setting and employer."
+                ],
+                [
+                  "The number of likes on a course page.",
+                  "The number of likes on a course page. is not supported by the case. Actual requirements depend on the regulated setting and employer."
+                ],
+                [
+                  "An informal note from another applicant.",
+                  "An informal note from another applicant. is not supported by the case. Actual requirements depend on the regulated setting and employer."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Create a verification sheet for a safety trainer or supervisor.",
+              "answer": "Actual requirements depend on the regulated setting and employer. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A candidate encounters a generic safety video advertised as a workplace qualification. The learner identifies employer-specific requirements and applicable official guidance rather than treating a video as proof of authorization."
+            ],
+            [
+              "Work product",
+              "Create a verification sheet for a safety trainer or supervisor."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Create a verification sheet for a safety trainer or supervisor."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "What is an exposure control plan for?",
+      "choices": [
+        "Allowing employees to improvise",
+        "Replacing training",
+        "Issuing a professional license",
+        "Control occupational exposure"
+      ],
+      "answer": 3,
+      "explanation": "Control occupational exposure. It is part of a safety system.",
+      "whyNot": [
+        [
+          "Allowing employees to improvise",
+          "Controls must be established."
+        ],
+        [
+          "Replacing training",
+          "Training remains necessary."
+        ],
+        [
+          "Issuing a professional license",
+          "That is a different process."
+        ]
+      ],
+      "category": "Exposure control"
+    },
+    {
+      "q": "Which is an engineering control concept?",
+      "choices": [
+        "A protective physical barrier",
+        "Protective clothing",
+        "A written work sequence",
+        "A safety badge"
+      ],
+      "answer": 0,
+      "explanation": "A protective physical barrier. It modifies the environment.",
+      "whyNot": [
+        [
+          "Protective clothing",
+          "That is PPE."
+        ],
+        [
+          "A written work sequence",
+          "That is a work-practice control."
+        ],
+        [
+          "A safety badge",
+          "It is not a hazard control."
+        ]
+      ],
+      "category": "Control hierarchy"
+    },
+    {
+      "q": "What should a worker know before beginning assigned work?",
+      "choices": [
+        "Workplace reporting procedures",
+        "How to self-certify safety",
+        "How to conceal an exposure",
+        "That all exposures are identical"
+      ],
+      "answer": 0,
+      "explanation": "Workplace reporting procedures. Preparedness makes appropriate help accessible.",
+      "whyNot": [
+        [
+          "How to self-certify safety",
+          "Competency requires actual training."
+        ],
+        [
+          "How to conceal an exposure",
+          "That delays appropriate response."
+        ],
+        [
+          "That all exposures are identical",
+          "Circumstances vary."
+        ]
+      ],
+      "category": "Exposure reporting"
+    },
+    {
+      "q": "A general online awareness module is available. What should the learner verify next?",
+      "choices": [
+        "Whether a coworker considers it sufficient",
+        "Whether the module has several questions",
+        "Employer-specific and applicable approved training requirements",
+        "Whether a course badge looks official"
+      ],
+      "answer": 2,
+      "explanation": "Employer-specific and applicable approved training requirements. General awareness does not establish workplace competency.",
+      "whyNot": [
+        [
+          "Whether a coworker considers it sufficient",
+          "Informal opinion is not the responsible authority."
+        ],
+        [
+          "Whether the module has several questions",
+          "Question count does not establish approved training."
+        ],
+        [
+          "Whether a course badge looks official",
+          "A badge is not proof of compliance."
+        ]
+      ],
+      "category": "Recognizing training prerequisites"
+    },
+    {
+      "q": "A fictional classroom spreadsheet lists training attendance but lacks assessment evidence.\n\nWhat does attendance alone establish?",
+      "choices": [
+        "Certification in an unrelated regulated role.",
+        "Successful observed assessment of practical skills.",
+        "Participation in the listed training session.",
+        "Independent ability to perform every procedure."
+      ],
+      "answer": 2,
+      "explanation": "Participation in the listed training session. Attendance documents presence, not competency.",
+      "whyNot": [
+        [
+          "Independent ability to perform every procedure.",
+          "Independent ability to perform every procedure. is not supported by the case. Attendance documents presence, not competency."
+        ],
+        [
+          "Certification in an unrelated regulated role.",
+          "Certification in an unrelated regulated role. is not supported by the case. Attendance documents presence, not competency."
+        ],
+        [
+          "Successful observed assessment of practical skills.",
+          "Successful observed assessment of practical skills. is not supported by the case. Attendance documents presence, not competency."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A candidate encounters a generic safety video advertised as a workplace qualification.\n\nWhat confirms assigned training requirements?",
+      "choices": [
+        "The length of an online promotional video.",
+        "Official and employer training standards.",
+        "The number of likes on a course page.",
+        "An informal note from another applicant."
+      ],
+      "answer": 1,
+      "explanation": "Official and employer training standards. Actual requirements depend on the regulated setting and employer.",
+      "whyNot": [
+        [
+          "The length of an online promotional video.",
+          "The length of an online promotional video. is not supported by the case. Actual requirements depend on the regulated setting and employer."
+        ],
+        [
+          "The number of likes on a course page.",
+          "The number of likes on a course page. is not supported by the case. Actual requirements depend on the regulated setting and employer."
+        ],
+        [
+          "An informal note from another applicant.",
+          "An informal note from another applicant. is not supported by the case. Actual requirements depend on the regulated setting and employer."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

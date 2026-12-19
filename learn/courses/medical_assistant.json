@@ -1,0 +1,752 @@
+{
+  "id": "medical_assistant",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "health",
+  "division": "original",
+  "title": "Medical Assistant Foundations",
+  "tagline": "Learn ambulatory workflow, administrative support and role boundaries.",
+  "description": "Learn ambulatory workflow, administrative support and role boundaries. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "objectives": [
+    "Explain clinic flow and apply the key distinction to a fictional or authorized study example.",
+    "Explain identity and records and apply the key distinction to a fictional or authorized study example.",
+    "Explain career plan and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "BLS Occupational Outlook Handbook — Healthcare occupations",
+      "https://www.bls.gov/ooh/healthcare/"
+    ],
+    [
+      "BLS — Medical assistants",
+      "https://www.bls.gov/ooh/healthcare/medical-assistants.htm"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Clinic flow",
+      "summary": "Medical assistants may support both front-office and clinical workflows.",
+      "lessons": [
+        {
+          "title": "Clinic flow",
+          "objective": "Explain clinic flow and apply the key distinction to a fictional or authorized study example.",
+          "content": "Medical assistants may support both front-office and clinical workflows. Appointments, intake, documentation, room readiness and follow-up depend on a consistent handoff. Requirements and permitted tasks vary by state, credential and employer. Identify the responsible clinician whenever an issue goes beyond an assigned role.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Sketch a fictional clinic visit from scheduling to checkout and mark three handoffs. The underlying principle is that role boundaries protect the patient. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Sketch a fictional clinic visit from scheduling to checkout and mark three handoffs. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Medical assistants",
+              "https://www.bls.gov/ooh/healthcare/medical-assistants.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Sketch a fictional clinic visit from scheduling to checkout and mark three handoffs.",
+              "answer": "Refer it to the authorized clinician. Role boundaries protect the patient. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which is a safe approach to a clinical question outside your assignment?",
+              "choices": [
+                "Give a diagnosis based on the schedule",
+                "Refer it to the authorized clinician",
+                "Promise a treatment outcome",
+                "Consult a public forum with patient details"
+              ],
+              "answer": 1,
+              "explanation": "Refer it to the authorized clinician. Role boundaries protect the patient.",
+              "whyNot": [
+                [
+                  "Give a diagnosis based on the schedule",
+                  "Scheduling information is not diagnostic."
+                ],
+                [
+                  "Promise a treatment outcome",
+                  "That is unsupported."
+                ],
+                [
+                  "Consult a public forum with patient details",
+                  "That also risks privacy."
+                ]
+              ],
+              "category": "Clinic flow"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Clinic flow",
+              "Medical assistants may support both front-office and clinical workflows."
+            ],
+            [
+              "Reasoning",
+              "Role boundaries protect the patient."
+            ],
+            [
+              "Application",
+              "Sketch a fictional clinic visit from scheduling to checkout and mark three handoffs."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Clinic flow",
+            "Role boundaries protect the patient."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Identity and records",
+      "summary": "Administrative work links the correct person, appointment and record.",
+      "lessons": [
+        {
+          "title": "Identity and records",
+          "objective": "Explain identity and records and apply the key distinction to a fictional or authorized study example.",
+          "content": "Administrative work links the correct person, appointment and record. Follow site identity-verification procedures, especially when names are similar. Documentation should be accurate and updated through the proper correction workflow, never guessed to save time.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Two fictional patients have the same first and last name. Design a checklist for confirming the correct record according to clinic policy. The underlying principle is that names alone are not enough. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Two fictional patients have the same first and last name. Design a checklist for confirming the correct record according to clinic policy. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Medical assistants",
+              "https://www.bls.gov/ooh/healthcare/medical-assistants.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Two fictional patients have the same first and last name. Design a checklist for confirming the correct record according to clinic policy.",
+              "answer": "Approved identity checks. Names alone are not enough. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should resolve identical names?",
+              "choices": [
+                "Approved identity checks",
+                "Guess by appearance",
+                "Choose the first search result",
+                "Merge the records yourself"
+              ],
+              "answer": 0,
+              "explanation": "Approved identity checks. Names alone are not enough.",
+              "whyNot": [
+                [
+                  "Guess by appearance",
+                  "Appearance is unreliable."
+                ],
+                [
+                  "Choose the first search result",
+                  "The wrong record may be opened."
+                ],
+                [
+                  "Merge the records yourself",
+                  "Merging needs authorized workflows."
+                ]
+              ],
+              "category": "Identity and records"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Identity and records",
+              "Administrative work links the correct person, appointment and record."
+            ],
+            [
+              "Reasoning",
+              "Names alone are not enough."
+            ],
+            [
+              "Application",
+              "Two fictional patients have the same first and last name. Design a checklist for confirming the correct record according to clinic policy."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Identity and records",
+            "Names alone are not enough."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Career plan",
+      "summary": "Medical assistant programs and credentials differ.",
+      "lessons": [
+        {
+          "title": "Career plan",
+          "objective": "Explain career plan and apply the key distinction to a fictional or authorized study example.",
+          "content": "Medical assistant programs and credentials differ. Examine the duties in local job postings, verify program standing and ask which credentials employers accept. Compare lab or externship arrangements and total cost. A preparation course is not a clinical externship or credential.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Compare three job postings and identify required versus preferred qualifications. The underlying principle is that they describe the actual vacancy. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Compare three job postings and identify required versus preferred qualifications. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Medical assistants",
+              "https://www.bls.gov/ooh/healthcare/medical-assistants.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Compare three job postings and identify required versus preferred qualifications.",
+              "answer": "The current job posting and employer. They describe the actual vacancy. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which source confirms employer requirements?",
+              "choices": [
+                "A social media promise",
+                "This course's completion record",
+                "The current job posting and employer",
+                "A generic career video"
+              ],
+              "answer": 2,
+              "explanation": "The current job posting and employer. They describe the actual vacancy.",
+              "whyNot": [
+                [
+                  "A social media promise",
+                  "It is not hiring criteria."
+                ],
+                [
+                  "This course's completion record",
+                  "It cannot fulfill unrelated credentials."
+                ],
+                [
+                  "A generic career video",
+                  "It may not reflect local requirements."
+                ]
+              ],
+              "category": "Career plan"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Career plan",
+              "Medical assistant programs and credentials differ."
+            ],
+            [
+              "Reasoning",
+              "They describe the actual vacancy."
+            ],
+            [
+              "Application",
+              "Compare three job postings and identify required versus preferred qualifications."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Career plan",
+            "They describe the actual vacancy."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "An appointment workflow case",
+      "lessons": [
+        {
+          "title": "An appointment workflow case",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional outpatient office receives an incomplete registration form. The receptionist and clinical staff need different information for different purposes. Map the record from receipt to authorized review, distinguishing scheduling from health-related decisions. A mismatch should be recorded and referred through the approved process without improvising missing details. Use a mock identifier and invented times only. Clinical duties and approved training must be verified separately from this administrative exercise.",
+          "example": "A worked decision: Flag the missing field for authorized clarification. The record should reflect uncertainty.",
+          "apply": "Draw four process stages, two information checkpoints and an escalation route using fictional identifiers. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "A mock registration is missing a required field. What protects record integrity?",
+              "choices": [
+                "Mark the field complete without review",
+                "Copy information from an unrelated record",
+                "Flag the missing field for authorized clarification",
+                "Invent an answer from a similar form"
+              ],
+              "answer": 2,
+              "explanation": "Flag the missing field for authorized clarification. The record should reflect uncertainty.",
+              "whyNot": [
+                [
+                  "Mark the field complete without review",
+                  "That hides the missing information."
+                ],
+                [
+                  "Copy information from an unrelated record",
+                  "That can introduce a mismatch."
+                ],
+                [
+                  "Invent an answer from a similar form",
+                  "This can create a false record."
+                ]
+              ],
+              "category": "An appointment workflow case"
+            }
+          ],
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Medical assistants",
+              "https://www.bls.gov/ooh/healthcare/medical-assistants.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Draw four process stages, two information checkpoints and an escalation route using fictional identifiers.",
+              "answer": "Flag the missing field for authorized clarification. The record should reflect uncertainty. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "An appointment workflow case"
+            ],
+            [
+              "Key judgment",
+              "Flag the missing field for authorized clarification"
+            ],
+            [
+              "Study task",
+              "Draw four process stages, two information checkpoints and an escalation route using fictional identifiers."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "An appointment workflow case"
+          ],
+          [
+            "Key judgment",
+            "Flag the missing field for authorized clarification"
+          ],
+          [
+            "Study task",
+            "Draw four process stages, two information checkpoints and an escalation route using fictional identifiers."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Reconcile appointment information",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Reconcile appointment information",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A mock schedule shows a patient's appointment on two dates. The medical assistant learner identifies the authoritative scheduling record, confirms the discrepancy through an approved process and avoids guessing.",
+          "example": "A worked decision: Confirm the date against the authorized record. Confirmation establishes an accurate schedule.",
+          "apply": "Draft a fictional discrepancy log and confirmation question. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Medical assistants",
+              "https://www.bls.gov/ooh/healthcare/medical-assistants.htm"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A mock schedule shows a patient's appointment on two dates.\n\nWhich action resolves the scheduling discrepancy?",
+              "choices": [
+                "Confirm the date against the authorized record.",
+                "Remove one date without verification.",
+                "Choose the date that appears first.",
+                "Copy both dates into a reminder."
+              ],
+              "answer": 0,
+              "explanation": "Confirm the date against the authorized record. Confirmation establishes an accurate schedule.",
+              "whyNot": [
+                [
+                  "Choose the date that appears first.",
+                  "Choose the date that appears first. is not supported by the case. Confirmation establishes an accurate schedule."
+                ],
+                [
+                  "Copy both dates into a reminder.",
+                  "Copy both dates into a reminder. is not supported by the case. Confirmation establishes an accurate schedule."
+                ],
+                [
+                  "Remove one date without verification.",
+                  "Remove one date without verification. is not supported by the case. Confirmation establishes an accurate schedule."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Draft a fictional discrepancy log and confirmation question.",
+              "answer": "Confirmation establishes an accurate schedule. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A mock schedule shows a patient's appointment on two dates. The medical assistant learner identifies the authoritative scheduling record, confirms the discrepancy through an approved process and avoids guessing."
+            ],
+            [
+              "Work product",
+              "Draft a fictional discrepancy log and confirmation question."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Draft a fictional discrepancy log and confirmation question."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Distinguish role and credentials",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Distinguish role and credentials",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A job posting combines administrative tasks and clinical support. The learner separates the duties and checks the local scope, employer competency requirements and credential expectations before applying.",
+          "example": "A worked decision: Legal and employer competency requirements. Duties depend on the jurisdiction and authorized practice setting.",
+          "apply": "Create a three-column role, requirement and source matrix. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Medical assistants",
+              "https://www.bls.gov/ooh/healthcare/medical-assistants.htm"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A job posting combines administrative tasks and clinical support.\n\nWhat establishes allowed clinical duties?",
+              "choices": [
+                "A generic online course completion note.",
+                "An unrelated job title on a resume.",
+                "A preferred task listed by the applicant.",
+                "Legal and employer competency requirements."
+              ],
+              "answer": 3,
+              "explanation": "Legal and employer competency requirements. Duties depend on the jurisdiction and authorized practice setting.",
+              "whyNot": [
+                [
+                  "An unrelated job title on a resume.",
+                  "An unrelated job title on a resume. is not supported by the case. Duties depend on the jurisdiction and authorized practice setting."
+                ],
+                [
+                  "A generic online course completion note.",
+                  "A generic online course completion note. is not supported by the case. Duties depend on the jurisdiction and authorized practice setting."
+                ],
+                [
+                  "A preferred task listed by the applicant.",
+                  "A preferred task listed by the applicant. is not supported by the case. Duties depend on the jurisdiction and authorized practice setting."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Create a three-column role, requirement and source matrix.",
+              "answer": "Duties depend on the jurisdiction and authorized practice setting. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A job posting combines administrative tasks and clinical support. The learner separates the duties and checks the local scope, employer competency requirements and credential expectations before applying."
+            ],
+            [
+              "Work product",
+              "Create a three-column role, requirement and source matrix."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Create a three-column role, requirement and source matrix."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "Which is a safe approach to a clinical question outside your assignment?",
+      "choices": [
+        "Give a diagnosis based on the schedule",
+        "Refer it to the authorized clinician",
+        "Promise a treatment outcome",
+        "Consult a public forum with patient details"
+      ],
+      "answer": 1,
+      "explanation": "Refer it to the authorized clinician. Role boundaries protect the patient.",
+      "whyNot": [
+        [
+          "Give a diagnosis based on the schedule",
+          "Scheduling information is not diagnostic."
+        ],
+        [
+          "Promise a treatment outcome",
+          "That is unsupported."
+        ],
+        [
+          "Consult a public forum with patient details",
+          "That also risks privacy."
+        ]
+      ],
+      "category": "Clinic flow"
+    },
+    {
+      "q": "What should resolve identical names?",
+      "choices": [
+        "Approved identity checks",
+        "Guess by appearance",
+        "Choose the first search result",
+        "Merge the records yourself"
+      ],
+      "answer": 0,
+      "explanation": "Approved identity checks. Names alone are not enough.",
+      "whyNot": [
+        [
+          "Guess by appearance",
+          "Appearance is unreliable."
+        ],
+        [
+          "Choose the first search result",
+          "The wrong record may be opened."
+        ],
+        [
+          "Merge the records yourself",
+          "Merging needs authorized workflows."
+        ]
+      ],
+      "category": "Identity and records"
+    },
+    {
+      "q": "Which source confirms employer requirements?",
+      "choices": [
+        "A social media promise",
+        "This course's completion record",
+        "The current job posting and employer",
+        "A generic career video"
+      ],
+      "answer": 2,
+      "explanation": "The current job posting and employer. They describe the actual vacancy.",
+      "whyNot": [
+        [
+          "A social media promise",
+          "It is not hiring criteria."
+        ],
+        [
+          "This course's completion record",
+          "It cannot fulfill unrelated credentials."
+        ],
+        [
+          "A generic career video",
+          "It may not reflect local requirements."
+        ]
+      ],
+      "category": "Career plan"
+    },
+    {
+      "q": "A mock registration is missing a required field. What protects record integrity?",
+      "choices": [
+        "Mark the field complete without review",
+        "Copy information from an unrelated record",
+        "Flag the missing field for authorized clarification",
+        "Invent an answer from a similar form"
+      ],
+      "answer": 2,
+      "explanation": "Flag the missing field for authorized clarification. The record should reflect uncertainty.",
+      "whyNot": [
+        [
+          "Mark the field complete without review",
+          "That hides the missing information."
+        ],
+        [
+          "Copy information from an unrelated record",
+          "That can introduce a mismatch."
+        ],
+        [
+          "Invent an answer from a similar form",
+          "This can create a false record."
+        ]
+      ],
+      "category": "An appointment workflow case"
+    },
+    {
+      "q": "A mock schedule shows a patient's appointment on two dates.\n\nWhich action resolves the scheduling discrepancy?",
+      "choices": [
+        "Confirm the date against the authorized record.",
+        "Remove one date without verification.",
+        "Choose the date that appears first.",
+        "Copy both dates into a reminder."
+      ],
+      "answer": 0,
+      "explanation": "Confirm the date against the authorized record. Confirmation establishes an accurate schedule.",
+      "whyNot": [
+        [
+          "Choose the date that appears first.",
+          "Choose the date that appears first. is not supported by the case. Confirmation establishes an accurate schedule."
+        ],
+        [
+          "Copy both dates into a reminder.",
+          "Copy both dates into a reminder. is not supported by the case. Confirmation establishes an accurate schedule."
+        ],
+        [
+          "Remove one date without verification.",
+          "Remove one date without verification. is not supported by the case. Confirmation establishes an accurate schedule."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A job posting combines administrative tasks and clinical support.\n\nWhat establishes allowed clinical duties?",
+      "choices": [
+        "A generic online course completion note.",
+        "An unrelated job title on a resume.",
+        "A preferred task listed by the applicant.",
+        "Legal and employer competency requirements."
+      ],
+      "answer": 3,
+      "explanation": "Legal and employer competency requirements. Duties depend on the jurisdiction and authorized practice setting.",
+      "whyNot": [
+        [
+          "An unrelated job title on a resume.",
+          "An unrelated job title on a resume. is not supported by the case. Duties depend on the jurisdiction and authorized practice setting."
+        ],
+        [
+          "A generic online course completion note.",
+          "A generic online course completion note. is not supported by the case. Duties depend on the jurisdiction and authorized practice setting."
+        ],
+        [
+          "A preferred task listed by the applicant.",
+          "A preferred task listed by the applicant. is not supported by the case. Duties depend on the jurisdiction and authorized practice setting."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

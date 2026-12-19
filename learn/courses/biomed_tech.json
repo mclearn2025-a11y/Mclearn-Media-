@@ -1,0 +1,724 @@
+{
+  "id": "biomed_tech",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "health",
+  "division": "original",
+  "title": "Biomedical Equipment Technology Foundations",
+  "tagline": "Explore medical equipment maintenance concepts, service records and safe escalation without servicing live equipment.",
+  "description": "Explore medical equipment maintenance concepts, service records and safe escalation without servicing live equipment. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "objectives": [
+    "Explain asset lifecycle and apply the key distinction to a fictional or authorized study example.",
+    "Explain fault records and apply the key distinction to a fictional or authorized study example.",
+    "Explain career development and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "BLS Occupational Outlook Handbook — Healthcare occupations",
+      "https://www.bls.gov/ooh/healthcare/"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Asset lifecycle",
+      "summary": "Biomedical equipment technicians support the lifecycle of healthcare equipment: acquisition, inventory, maintenance, service and retirement.",
+      "lessons": [
+        {
+          "title": "Asset lifecycle",
+          "objective": "Explain asset lifecycle and apply the key distinction to a fictional or authorized study example.",
+          "content": "Biomedical equipment technicians support the lifecycle of healthcare equipment: acquisition, inventory, maintenance, service and retirement. Safety-critical equipment requires authorized personnel, service procedures and testing. A student can learn asset management on fictional records without operating or modifying clinical equipment.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Create a mock asset registry with device ID, location, service status and responsible team. The underlying principle is that similar assets can require separate records. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Create a mock asset registry with device ID, location, service status and responsible team. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Create a mock asset registry with device ID, location, service status and responsible team.",
+              "answer": "It links service history to a specific asset. Similar assets can require separate records. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why record the device ID?",
+              "choices": [
+                "It replaces authorized service procedures",
+                "It links service history to a specific asset",
+                "It proves the equipment is safe forever",
+                "It permits untrained access"
+              ],
+              "answer": 1,
+              "explanation": "It links service history to a specific asset. Similar assets can require separate records.",
+              "whyNot": [
+                [
+                  "It replaces authorized service procedures",
+                  "The ID does not explain procedures."
+                ],
+                [
+                  "It proves the equipment is safe forever",
+                  "Condition changes."
+                ],
+                [
+                  "It permits untrained access",
+                  "Authorization is still required."
+                ]
+              ],
+              "category": "Asset lifecycle"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Asset lifecycle",
+              "Biomedical equipment technicians support the lifecycle of healthcare equipment: acquisition, inventory, maintenance, service and retirement."
+            ],
+            [
+              "Reasoning",
+              "Similar assets can require separate records."
+            ],
+            [
+              "Application",
+              "Create a mock asset registry with device ID, location, service status and responsible team."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Asset lifecycle",
+            "Similar assets can require separate records."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Fault records",
+      "summary": "A useful fault report distinguishes observed symptoms, context and attempted authorized actions from a suspected cause.",
+      "lessons": [
+        {
+          "title": "Fault records",
+          "objective": "Explain fault records and apply the key distinction to a fictional or authorized study example.",
+          "content": "A useful fault report distinguishes observed symptoms, context and attempted authorized actions from a suspected cause. Equipment safety concerns follow the facility's removal-from-service and escalation policy. Do not experiment on clinical equipment.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Draft a mock service ticket describing a fictional training device's intermittent display issue. The underlying principle is that it records observable facts. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Draft a mock service ticket describing a fictional training device's intermittent display issue. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Draft a mock service ticket describing a fictional training device's intermittent display issue.",
+              "answer": "Display went blank twice during a mock test. It records observable facts. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which is the clearest fault report?",
+              "choices": [
+                "Ignore the issue if it restarts",
+                "Display went blank twice during a mock test",
+                "Change clinical settings to test it",
+                "Device is definitely broken due to a specific component"
+              ],
+              "answer": 1,
+              "explanation": "Display went blank twice during a mock test. It records observable facts.",
+              "whyNot": [
+                [
+                  "Ignore the issue if it restarts",
+                  "Intermittent problems can matter."
+                ],
+                [
+                  "Change clinical settings to test it",
+                  "Unapproved experimentation is unsafe."
+                ],
+                [
+                  "Device is definitely broken due to a specific component",
+                  "The cause is unverified."
+                ]
+              ],
+              "category": "Fault records"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Fault records",
+              "A useful fault report distinguishes observed symptoms, context and attempted authorized actions from a suspected cause."
+            ],
+            [
+              "Reasoning",
+              "It records observable facts."
+            ],
+            [
+              "Application",
+              "Draft a mock service ticket describing a fictional training device's intermittent display issue."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Fault records",
+            "It records observable facts."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Career development",
+      "summary": "Biomedical equipment jobs may expect electronics, troubleshooting, documentation and equipment-specific training.",
+      "lessons": [
+        {
+          "title": "Career development",
+          "objective": "Explain career development and apply the key distinction to a fictional or authorized study example.",
+          "content": "Biomedical equipment jobs may expect electronics, troubleshooting, documentation and equipment-specific training. Compare employers and relevant credential bodies, including their practical experience criteria. Study safe low-voltage classroom examples with an instructor, never patient-connected devices.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Compare three job descriptions and list technical and safety qualifications. The underlying principle is that the device needs approved service. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Compare three job descriptions and list technical and safety qualifications. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Compare three job descriptions and list technical and safety qualifications.",
+              "answer": "Training and authorization. The device needs approved service. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What validates readiness to service a regulated clinical device?",
+              "choices": [
+                "A basic online primer",
+                "Personal curiosity",
+                "Training and authorization",
+                "Owning a similar device"
+              ],
+              "answer": 2,
+              "explanation": "Training and authorization. The device needs approved service.",
+              "whyNot": [
+                [
+                  "A basic online primer",
+                  "It cannot validate clinical service skills."
+                ],
+                [
+                  "Personal curiosity",
+                  "Curiosity is not scope."
+                ],
+                [
+                  "Owning a similar device",
+                  "Ownership does not establish authorization."
+                ]
+              ],
+              "category": "Career development"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Career development",
+              "Biomedical equipment jobs may expect electronics, troubleshooting, documentation and equipment-specific training."
+            ],
+            [
+              "Reasoning",
+              "The device needs approved service."
+            ],
+            [
+              "Application",
+              "Compare three job descriptions and list technical and safety qualifications."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Career development",
+            "The device needs approved service."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "Asset records and uncertainty",
+      "lessons": [
+        {
+          "title": "Asset records and uncertainty",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional training equipment inventory has two items with similar model names but unique identifiers. One mock service record contains the wrong identifier. Equipment records need reliable linkage so qualified personnel can understand asset history. The exercise uses only invented inventory rows and does not involve opening, energizing or servicing equipment. Document the observable mismatch and the authorized person responsible for resolving it.",
+          "example": "A worked decision: Their unique documented asset identifiers. These link service records to individual items.",
+          "apply": "Create an asset-history table for two synthetic devices and flag the identifier mismatch. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "Two fictional assets share a model name. What distinguishes their history records?",
+              "choices": [
+                "The model name alone",
+                "Their appearance in a classroom illustration",
+                "The order in which a student lists them",
+                "Their unique documented asset identifiers"
+              ],
+              "answer": 3,
+              "explanation": "Their unique documented asset identifiers. These link service records to individual items.",
+              "whyNot": [
+                [
+                  "The model name alone",
+                  "Multiple items may share it."
+                ],
+                [
+                  "Their appearance in a classroom illustration",
+                  "Appearance does not establish identity."
+                ],
+                [
+                  "The order in which a student lists them",
+                  "List order is not reliable traceability."
+                ]
+              ],
+              "category": "Asset records and uncertainty"
+            }
+          ],
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Create an asset-history table for two synthetic devices and flag the identifier mismatch.",
+              "answer": "Their unique documented asset identifiers. These link service records to individual items. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "Asset records and uncertainty"
+            ],
+            [
+              "Key judgment",
+              "Their unique documented asset identifiers"
+            ],
+            [
+              "Study task",
+              "Create an asset-history table for two synthetic devices and flag the identifier mismatch."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "Asset records and uncertainty"
+          ],
+          [
+            "Key judgment",
+            "Their unique documented asset identifiers"
+          ],
+          [
+            "Study task",
+            "Create an asset-history table for two synthetic devices and flag the identifier mismatch."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Trace equipment service records",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Trace equipment service records",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A simulated inventory file contains device identifiers, service-record dates and a blank verification field. Learners flag the missing record link without servicing or authorizing equipment.",
+          "example": "A worked decision: The verification field is missing from the record. Missing verification is a documentation concern, not a conclusion about device performance.",
+          "apply": "Create a fictional equipment-record audit with one follow-up question. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A simulated inventory file contains device identifiers, service-record dates and a blank verification field.\n\nWhat is the documented concern?",
+              "choices": [
+                "The instrument passed every performance test.",
+                "The equipment requires a specific repair.",
+                "The device is clinically safe to use.",
+                "The verification field is missing from the record."
+              ],
+              "answer": 3,
+              "explanation": "The verification field is missing from the record. Missing verification is a documentation concern, not a conclusion about device performance.",
+              "whyNot": [
+                [
+                  "The device is clinically safe to use.",
+                  "The device is clinically safe to use. is not supported by the case. Missing verification is a documentation concern, not a conclusion about device performance."
+                ],
+                [
+                  "The equipment requires a specific repair.",
+                  "The equipment requires a specific repair. is not supported by the case. Missing verification is a documentation concern, not a conclusion about device performance."
+                ],
+                [
+                  "The instrument passed every performance test.",
+                  "The instrument passed every performance test. is not supported by the case. Missing verification is a documentation concern, not a conclusion about device performance."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Create a fictional equipment-record audit with one follow-up question.",
+              "answer": "Missing verification is a documentation concern, not a conclusion about device performance. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A simulated inventory file contains device identifiers, service-record dates and a blank verification field. Learners flag the missing record link without servicing or authorizing equipment."
+            ],
+            [
+              "Work product",
+              "Create a fictional equipment-record audit with one follow-up question."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Create a fictional equipment-record audit with one follow-up question."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Map career training evidence",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Map career training evidence",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A fictional job requests technical education, documented competency and approved facility procedures. Learners compare schooling and employer requirements without attempting repair on clinical equipment.",
+          "example": "A worked decision: An authorized supervisor's documented assessment. Competency evidence is documented assessment, not familiarity claims.",
+          "apply": "Prepare a portfolio checklist for entry-level training. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A fictional job requests technical education, documented competency and approved facility procedures.\n\nWhich shows observed technical competency?",
+              "choices": [
+                "An authorized supervisor's documented assessment.",
+                "A photo of equipment seen in a video.",
+                "A personal list of devices of interest.",
+                "An unsigned list of course advertisements."
+              ],
+              "answer": 0,
+              "explanation": "An authorized supervisor's documented assessment. Competency evidence is documented assessment, not familiarity claims.",
+              "whyNot": [
+                [
+                  "A photo of equipment seen in a video.",
+                  "A photo of equipment seen in a video. is not supported by the case. Competency evidence is documented assessment, not familiarity claims."
+                ],
+                [
+                  "A personal list of devices of interest.",
+                  "A personal list of devices of interest. is not supported by the case. Competency evidence is documented assessment, not familiarity claims."
+                ],
+                [
+                  "An unsigned list of course advertisements.",
+                  "An unsigned list of course advertisements. is not supported by the case. Competency evidence is documented assessment, not familiarity claims."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Prepare a portfolio checklist for entry-level training.",
+              "answer": "Competency evidence is documented assessment, not familiarity claims. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A fictional job requests technical education, documented competency and approved facility procedures. Learners compare schooling and employer requirements without attempting repair on clinical equipment."
+            ],
+            [
+              "Work product",
+              "Prepare a portfolio checklist for entry-level training."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Prepare a portfolio checklist for entry-level training."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why record the device ID?",
+      "choices": [
+        "It replaces authorized service procedures",
+        "It links service history to a specific asset",
+        "It proves the equipment is safe forever",
+        "It permits untrained access"
+      ],
+      "answer": 1,
+      "explanation": "It links service history to a specific asset. Similar assets can require separate records.",
+      "whyNot": [
+        [
+          "It replaces authorized service procedures",
+          "The ID does not explain procedures."
+        ],
+        [
+          "It proves the equipment is safe forever",
+          "Condition changes."
+        ],
+        [
+          "It permits untrained access",
+          "Authorization is still required."
+        ]
+      ],
+      "category": "Asset lifecycle"
+    },
+    {
+      "q": "Which is the clearest fault report?",
+      "choices": [
+        "Ignore the issue if it restarts",
+        "Display went blank twice during a mock test",
+        "Change clinical settings to test it",
+        "Device is definitely broken due to a specific component"
+      ],
+      "answer": 1,
+      "explanation": "Display went blank twice during a mock test. It records observable facts.",
+      "whyNot": [
+        [
+          "Ignore the issue if it restarts",
+          "Intermittent problems can matter."
+        ],
+        [
+          "Change clinical settings to test it",
+          "Unapproved experimentation is unsafe."
+        ],
+        [
+          "Device is definitely broken due to a specific component",
+          "The cause is unverified."
+        ]
+      ],
+      "category": "Fault records"
+    },
+    {
+      "q": "What validates readiness to service a regulated clinical device?",
+      "choices": [
+        "A basic online primer",
+        "Personal curiosity",
+        "Training and authorization",
+        "Owning a similar device"
+      ],
+      "answer": 2,
+      "explanation": "Training and authorization. The device needs approved service.",
+      "whyNot": [
+        [
+          "A basic online primer",
+          "It cannot validate clinical service skills."
+        ],
+        [
+          "Personal curiosity",
+          "Curiosity is not scope."
+        ],
+        [
+          "Owning a similar device",
+          "Ownership does not establish authorization."
+        ]
+      ],
+      "category": "Career development"
+    },
+    {
+      "q": "Two fictional assets share a model name. What distinguishes their history records?",
+      "choices": [
+        "The model name alone",
+        "Their appearance in a classroom illustration",
+        "The order in which a student lists them",
+        "Their unique documented asset identifiers"
+      ],
+      "answer": 3,
+      "explanation": "Their unique documented asset identifiers. These link service records to individual items.",
+      "whyNot": [
+        [
+          "The model name alone",
+          "Multiple items may share it."
+        ],
+        [
+          "Their appearance in a classroom illustration",
+          "Appearance does not establish identity."
+        ],
+        [
+          "The order in which a student lists them",
+          "List order is not reliable traceability."
+        ]
+      ],
+      "category": "Asset records and uncertainty"
+    },
+    {
+      "q": "A simulated inventory file contains device identifiers, service-record dates and a blank verification field.\n\nWhat is the documented concern?",
+      "choices": [
+        "The instrument passed every performance test.",
+        "The equipment requires a specific repair.",
+        "The device is clinically safe to use.",
+        "The verification field is missing from the record."
+      ],
+      "answer": 3,
+      "explanation": "The verification field is missing from the record. Missing verification is a documentation concern, not a conclusion about device performance.",
+      "whyNot": [
+        [
+          "The device is clinically safe to use.",
+          "The device is clinically safe to use. is not supported by the case. Missing verification is a documentation concern, not a conclusion about device performance."
+        ],
+        [
+          "The equipment requires a specific repair.",
+          "The equipment requires a specific repair. is not supported by the case. Missing verification is a documentation concern, not a conclusion about device performance."
+        ],
+        [
+          "The instrument passed every performance test.",
+          "The instrument passed every performance test. is not supported by the case. Missing verification is a documentation concern, not a conclusion about device performance."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A fictional job requests technical education, documented competency and approved facility procedures.\n\nWhich shows observed technical competency?",
+      "choices": [
+        "An authorized supervisor's documented assessment.",
+        "A photo of equipment seen in a video.",
+        "A personal list of devices of interest.",
+        "An unsigned list of course advertisements."
+      ],
+      "answer": 0,
+      "explanation": "An authorized supervisor's documented assessment. Competency evidence is documented assessment, not familiarity claims.",
+      "whyNot": [
+        [
+          "A photo of equipment seen in a video.",
+          "A photo of equipment seen in a video. is not supported by the case. Competency evidence is documented assessment, not familiarity claims."
+        ],
+        [
+          "A personal list of devices of interest.",
+          "A personal list of devices of interest. is not supported by the case. Competency evidence is documented assessment, not familiarity claims."
+        ],
+        [
+          "An unsigned list of course advertisements.",
+          "An unsigned list of course advertisements. is not supported by the case. Competency evidence is documented assessment, not familiarity claims."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

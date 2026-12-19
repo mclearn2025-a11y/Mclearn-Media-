@@ -1,0 +1,780 @@
+{
+  "id": "cybersecurity",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "technology",
+  "division": "original",
+  "title": "Cybersecurity and Digital Trust Foundations",
+  "tagline": "Build defensive security literacy: assets, access control, phishing and incident response.",
+  "description": "Build defensive security literacy: assets, access control, phishing and incident response. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
+  "objectives": [
+    "Explain risk and least privilege and apply the key distinction to a fictional or authorized study example.",
+    "Explain phishing and account protection and apply the key distinction to a fictional or authorized study example.",
+    "Explain incident response and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "BLS — computer and information technology occupations",
+      "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+    ],
+    [
+      "MDN — Learn web development",
+      "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+    ],
+    [
+      "BLS — Information security analysts",
+      "https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Risk and least privilege",
+      "summary": "An asset is something of value, a threat is a potential harmful event, and a vulnerability is a weakness.",
+      "lessons": [
+        {
+          "title": "Risk and least privilege",
+          "objective": "Explain risk and least privilege and apply the key distinction to a fictional or authorized study example.",
+          "content": "An asset is something of value, a threat is a potential harmful event, and a vulnerability is a weakness. Risk depends on context and potential consequences. Least privilege grants the minimum access needed for an authorized task. Regular review prevents old access from accumulating.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Make a role-access matrix for a fictional bookstore's inventory, sales and payroll systems. The underlying principle is that access is limited to the role. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Make a role-access matrix for a fictional bookstore's inventory, sales and payroll systems. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ],
+            [
+              "BLS — Information security analysts",
+              "https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Make a role-access matrix for a fictional bookstore's inventory, sales and payroll systems.",
+              "answer": "Sales access without payroll access. Access is limited to the role. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What illustrates least privilege?",
+              "choices": [
+                "Every employee has administrator rights",
+                "Everyone shares one login",
+                "Sales access without payroll access",
+                "No one ever reviews access"
+              ],
+              "answer": 2,
+              "explanation": "Sales access without payroll access. Access is limited to the role.",
+              "whyNot": [
+                [
+                  "Every employee has administrator rights",
+                  "It broadens unnecessary access."
+                ],
+                [
+                  "Everyone shares one login",
+                  "It removes accountability."
+                ],
+                [
+                  "No one ever reviews access",
+                  "Old privileges may persist."
+                ]
+              ],
+              "category": "Risk and least privilege"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Risk and least privilege",
+              "An asset is something of value, a threat is a potential harmful event, and a vulnerability is a weakness."
+            ],
+            [
+              "Reasoning",
+              "Access is limited to the role."
+            ],
+            [
+              "Application",
+              "Make a role-access matrix for a fictional bookstore's inventory, sales and payroll systems."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Risk and least privilege",
+            "Access is limited to the role."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Phishing and account protection",
+      "summary": "Phishing attempts to trick people into revealing information or undertaking unsafe actions.",
+      "lessons": [
+        {
+          "title": "Phishing and account protection",
+          "objective": "Explain phishing and account protection and apply the key distinction to a fictional or authorized study example.",
+          "content": "Phishing attempts to trick people into revealing information or undertaking unsafe actions. Verify unexpected requests using a known communication channel rather than clicking the supplied link. Multifactor authentication and unique passwords reduce some account risks. Use approved tools and policies.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: A fictional urgent invoice emails a changed bank account. Identify a safe, independent verification step. The underlying principle is that it independently verifies the change. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "A fictional urgent invoice emails a changed bank account. Identify a safe, independent verification step. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ],
+            [
+              "BLS — Information security analysts",
+              "https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "A fictional urgent invoice emails a changed bank account. Identify a safe, independent verification step.",
+              "answer": "Contact the known supplier through an established channel. It independently verifies the change. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which response best checks the request?",
+              "choices": [
+                "Contact the known supplier through an established channel",
+                "Forward the password for confirmation",
+                "Pay immediately because it is urgent",
+                "Use the phone number supplied in the suspicious email"
+              ],
+              "answer": 0,
+              "explanation": "Contact the known supplier through an established channel. It independently verifies the change.",
+              "whyNot": [
+                [
+                  "Forward the password for confirmation",
+                  "Credentials should not be shared."
+                ],
+                [
+                  "Pay immediately because it is urgent",
+                  "Urgency can be manipulative."
+                ],
+                [
+                  "Use the phone number supplied in the suspicious email",
+                  "That may be controlled by the sender."
+                ]
+              ],
+              "category": "Phishing and account protection"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Phishing and account protection",
+              "Phishing attempts to trick people into revealing information or undertaking unsafe actions."
+            ],
+            [
+              "Reasoning",
+              "It independently verifies the change."
+            ],
+            [
+              "Application",
+              "A fictional urgent invoice emails a changed bank account. Identify a safe, independent verification step."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Phishing and account protection",
+            "It independently verifies the change."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Incident response",
+      "summary": "A suspected incident should be reported promptly through authorized channels.",
+      "lessons": [
+        {
+          "title": "Incident response",
+          "objective": "Explain incident response and apply the key distinction to a fictional or authorized study example.",
+          "content": "A suspected incident should be reported promptly through authorized channels. Preserve facts, time and affected systems; containment and forensic actions follow the response team's plan. Backups should be recoverable and tested. This course teaches defense, not unauthorized exploitation.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Create a fictional incident ticket for a suspicious sign-in and describe what information to preserve. The underlying principle is that the team can investigate the evidence. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Create a fictional incident ticket for a suspicious sign-in and describe what information to preserve. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ],
+            [
+              "BLS — Information security analysts",
+              "https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Create a fictional incident ticket for a suspicious sign-in and describe what information to preserve.",
+              "answer": "Time, event and affected account. The team can investigate the evidence. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What makes a useful incident report?",
+              "choices": [
+                "Deletion of evidence",
+                "Unverified blame",
+                "Published private credentials",
+                "Time, event and affected account"
+              ],
+              "answer": 3,
+              "explanation": "Time, event and affected account. The team can investigate the evidence.",
+              "whyNot": [
+                [
+                  "Deletion of evidence",
+                  "It can obstruct investigation."
+                ],
+                [
+                  "Unverified blame",
+                  "It misdirects the response."
+                ],
+                [
+                  "Published private credentials",
+                  "It increases exposure."
+                ]
+              ],
+              "category": "Incident response"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Incident response",
+              "A suspected incident should be reported promptly through authorized channels."
+            ],
+            [
+              "Reasoning",
+              "The team can investigate the evidence."
+            ],
+            [
+              "Application",
+              "Create a fictional incident ticket for a suspicious sign-in and describe what information to preserve."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Incident response",
+            "The team can investigate the evidence."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "A defensive access review",
+      "lessons": [
+        {
+          "title": "A defensive access review",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional library has inventory, circulation and payroll records. A volunteer needs to count books but has been proposed for access to every record. Least privilege starts with the tasks required for a role and grants appropriate authorized access for those tasks. Build the review using mock data and ask the system owner how access is approved, removed and audited. Do not test systems you do not own or have explicit permission to examine.",
+          "example": "A worked decision: Inventory access needed for counting. It is confined to the stated task.",
+          "apply": "Create a role-permission matrix for volunteer, circulation manager and payroll administrator. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "A volunteer only needs to count books. Which access proposal best reflects least privilege?",
+              "choices": [
+                "Access to full customer histories",
+                "Inventory access needed for counting",
+                "Shared payroll login",
+                "Administrator access to all systems"
+              ],
+              "answer": 1,
+              "explanation": "Inventory access needed for counting. It is confined to the stated task.",
+              "whyNot": [
+                [
+                  "Access to full customer histories",
+                  "The stated task does not require those records."
+                ],
+                [
+                  "Shared payroll login",
+                  "It undermines role separation and accountability."
+                ],
+                [
+                  "Administrator access to all systems",
+                  "It extends beyond the required task."
+                ]
+              ],
+              "category": "A defensive access review"
+            }
+          ],
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ],
+            [
+              "BLS — Information security analysts",
+              "https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Create a role-permission matrix for volunteer, circulation manager and payroll administrator.",
+              "answer": "Inventory access needed for counting. It is confined to the stated task. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "A defensive access review"
+            ],
+            [
+              "Key judgment",
+              "Inventory access needed for counting"
+            ],
+            [
+              "Study task",
+              "Create a role-permission matrix for volunteer, circulation manager and payroll administrator."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "A defensive access review"
+          ],
+          [
+            "Key judgment",
+            "Inventory access needed for counting"
+          ],
+          [
+            "Study task",
+            "Create a role-permission matrix for volunteer, circulation manager and payroll administrator."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Classify a fictional suspicious message",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Classify a fictional suspicious message",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A toy email asks for a password and uses a mismatched sender domain. The learner identifies warning signs and documents a safe, authorized reporting path, without opening links or investigating a live target.",
+          "example": "A worked decision: The sender domain differs from the expected domain. A domain mismatch is observable; attribution requires evidence.",
+          "apply": "Create an example report with observed indicators and source labels. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ],
+            [
+              "BLS — Information security analysts",
+              "https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A toy email asks for a password and uses a mismatched sender domain.\n\nWhich is a documented indicator?",
+              "choices": [
+                "The entire organization has been compromised.",
+                "The sender is definitely a particular criminal.",
+                "The message proves a specific malware family.",
+                "The sender domain differs from the expected domain."
+              ],
+              "answer": 3,
+              "explanation": "The sender domain differs from the expected domain. A domain mismatch is observable; attribution requires evidence.",
+              "whyNot": [
+                [
+                  "The sender is definitely a particular criminal.",
+                  "The sender is definitely a particular criminal. is not supported by the case. A domain mismatch is observable; attribution requires evidence."
+                ],
+                [
+                  "The entire organization has been compromised.",
+                  "The entire organization has been compromised. is not supported by the case. A domain mismatch is observable; attribution requires evidence."
+                ],
+                [
+                  "The message proves a specific malware family.",
+                  "The message proves a specific malware family. is not supported by the case. A domain mismatch is observable; attribution requires evidence."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Create an example report with observed indicators and source labels.",
+              "answer": "A domain mismatch is observable; attribution requires evidence. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A toy email asks for a password and uses a mismatched sender domain. The learner identifies warning signs and documents a safe, authorized reporting path, without opening links or investigating a live target."
+            ],
+            [
+              "Work product",
+              "Create an example report with observed indicators and source labels."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Create an example report with observed indicators and source labels."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Review least-privilege in a mock system",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Review least-privilege in a mock system",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A fictional team has a viewer, editor and account administrator. A learner compares required duties with granted privileges and recommends reviewing unnecessary access, using only synthetic data.",
+          "example": "A worked decision: A read-only reviewer has account administration rights. Least privilege limits access to what duties require.",
+          "apply": "Build a role-permission matrix and access review question. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ],
+            [
+              "BLS — Information security analysts",
+              "https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A fictional team has a viewer, editor and account administrator.\n\nWhich is an example of excess privilege?",
+              "choices": [
+                "An editor can edit assigned training documents.",
+                "A viewer can read their assigned sample file.",
+                "An administrator can review assigned account settings.",
+                "A read-only reviewer has account administration rights."
+              ],
+              "answer": 3,
+              "explanation": "A read-only reviewer has account administration rights. Least privilege limits access to what duties require.",
+              "whyNot": [
+                [
+                  "An editor can edit assigned training documents.",
+                  "An editor can edit assigned training documents. is not supported by the case. Least privilege limits access to what duties require."
+                ],
+                [
+                  "An administrator can review assigned account settings.",
+                  "An administrator can review assigned account settings. is not supported by the case. Least privilege limits access to what duties require."
+                ],
+                [
+                  "A viewer can read their assigned sample file.",
+                  "A viewer can read their assigned sample file. is not supported by the case. Least privilege limits access to what duties require."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Build a role-permission matrix and access review question.",
+              "answer": "Least privilege limits access to what duties require. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A fictional team has a viewer, editor and account administrator. A learner compares required duties with granted privileges and recommends reviewing unnecessary access, using only synthetic data."
+            ],
+            [
+              "Work product",
+              "Build a role-permission matrix and access review question."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Build a role-permission matrix and access review question."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "What illustrates least privilege?",
+      "choices": [
+        "Every employee has administrator rights",
+        "Everyone shares one login",
+        "Sales access without payroll access",
+        "No one ever reviews access"
+      ],
+      "answer": 2,
+      "explanation": "Sales access without payroll access. Access is limited to the role.",
+      "whyNot": [
+        [
+          "Every employee has administrator rights",
+          "It broadens unnecessary access."
+        ],
+        [
+          "Everyone shares one login",
+          "It removes accountability."
+        ],
+        [
+          "No one ever reviews access",
+          "Old privileges may persist."
+        ]
+      ],
+      "category": "Risk and least privilege"
+    },
+    {
+      "q": "Which response best checks the request?",
+      "choices": [
+        "Contact the known supplier through an established channel",
+        "Forward the password for confirmation",
+        "Pay immediately because it is urgent",
+        "Use the phone number supplied in the suspicious email"
+      ],
+      "answer": 0,
+      "explanation": "Contact the known supplier through an established channel. It independently verifies the change.",
+      "whyNot": [
+        [
+          "Forward the password for confirmation",
+          "Credentials should not be shared."
+        ],
+        [
+          "Pay immediately because it is urgent",
+          "Urgency can be manipulative."
+        ],
+        [
+          "Use the phone number supplied in the suspicious email",
+          "That may be controlled by the sender."
+        ]
+      ],
+      "category": "Phishing and account protection"
+    },
+    {
+      "q": "What makes a useful incident report?",
+      "choices": [
+        "Deletion of evidence",
+        "Unverified blame",
+        "Published private credentials",
+        "Time, event and affected account"
+      ],
+      "answer": 3,
+      "explanation": "Time, event and affected account. The team can investigate the evidence.",
+      "whyNot": [
+        [
+          "Deletion of evidence",
+          "It can obstruct investigation."
+        ],
+        [
+          "Unverified blame",
+          "It misdirects the response."
+        ],
+        [
+          "Published private credentials",
+          "It increases exposure."
+        ]
+      ],
+      "category": "Incident response"
+    },
+    {
+      "q": "A volunteer only needs to count books. Which access proposal best reflects least privilege?",
+      "choices": [
+        "Access to full customer histories",
+        "Inventory access needed for counting",
+        "Shared payroll login",
+        "Administrator access to all systems"
+      ],
+      "answer": 1,
+      "explanation": "Inventory access needed for counting. It is confined to the stated task.",
+      "whyNot": [
+        [
+          "Access to full customer histories",
+          "The stated task does not require those records."
+        ],
+        [
+          "Shared payroll login",
+          "It undermines role separation and accountability."
+        ],
+        [
+          "Administrator access to all systems",
+          "It extends beyond the required task."
+        ]
+      ],
+      "category": "A defensive access review"
+    },
+    {
+      "q": "A toy email asks for a password and uses a mismatched sender domain.\n\nWhich is a documented indicator?",
+      "choices": [
+        "The entire organization has been compromised.",
+        "The sender is definitely a particular criminal.",
+        "The message proves a specific malware family.",
+        "The sender domain differs from the expected domain."
+      ],
+      "answer": 3,
+      "explanation": "The sender domain differs from the expected domain. A domain mismatch is observable; attribution requires evidence.",
+      "whyNot": [
+        [
+          "The sender is definitely a particular criminal.",
+          "The sender is definitely a particular criminal. is not supported by the case. A domain mismatch is observable; attribution requires evidence."
+        ],
+        [
+          "The entire organization has been compromised.",
+          "The entire organization has been compromised. is not supported by the case. A domain mismatch is observable; attribution requires evidence."
+        ],
+        [
+          "The message proves a specific malware family.",
+          "The message proves a specific malware family. is not supported by the case. A domain mismatch is observable; attribution requires evidence."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A fictional team has a viewer, editor and account administrator.\n\nWhich is an example of excess privilege?",
+      "choices": [
+        "An editor can edit assigned training documents.",
+        "A viewer can read their assigned sample file.",
+        "An administrator can review assigned account settings.",
+        "A read-only reviewer has account administration rights."
+      ],
+      "answer": 3,
+      "explanation": "A read-only reviewer has account administration rights. Least privilege limits access to what duties require.",
+      "whyNot": [
+        [
+          "An editor can edit assigned training documents.",
+          "An editor can edit assigned training documents. is not supported by the case. Least privilege limits access to what duties require."
+        ],
+        [
+          "An administrator can review assigned account settings.",
+          "An administrator can review assigned account settings. is not supported by the case. Least privilege limits access to what duties require."
+        ],
+        [
+          "A viewer can read their assigned sample file.",
+          "A viewer can read their assigned sample file. is not supported by the case. Least privilege limits access to what duties require."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

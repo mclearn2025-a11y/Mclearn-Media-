@@ -1,0 +1,71 @@
+'use strict';
+/* Voice policy regression tests using the actual compiled app and simulated browser speech/media APIs. */
+const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
+const LEARN=path.resolve(__dirname,'../../../learn');
+const file=fs.readFileSync(path.join(LEARN,'index.html'),'utf8').match(/<script src="(app-[0-9a-f]+\.js)"><\/script>/)[1];
+let js=fs.readFileSync(path.join(LEARN,file),'utf8');
+const boot='/* ===================== Boot ===================== */';
+assert(js.includes(boot));
+js=js.replace(boot,`globalThis.hqTest={fresh,normalize,voiceList,voiceOptions,speechConfig,speechPlay,soundOn,setSound,resolveVoice,applyState,retainDeviceAudio,getState:()=>S,STORAGE_KEY,A,lgVoiceChoices,lgStore,lgVoice};\n}`);
+js=js.slice(0,js.indexOf('globalThis.hqTest=')+js.slice(js.indexOf('globalThis.hqTest=')).indexOf('\n}')+2);
+const noop=()=>{};
+const style={setProperty:noop,removeProperty:noop};
+const el={dataset:{},style,classList:{add:noop,remove:noop,toggle:noop,contains:()=>false},setAttribute:noop,removeAttribute:noop,
+  appendChild:noop,insertAdjacentHTML:noop,insertAdjacentElement:noop,addEventListener:noop,removeEventListener:noop,
+  querySelector:()=>null,querySelectorAll:()=>[],getAttribute:()=>null,focus:noop,remove:noop};
+const document={head:{...el},documentElement:{...el,dataset:{}},body:{...el},querySelector:()=>null,querySelectorAll:()=>[],getElementById:()=>null,createElement:()=>({...el,dataset:{}}),addEventListener:noop,removeEventListener:noop,visibilityState:'visible'};
+const state=new Map();
+const localStorage={getItem:k=>state.get(k)||null,setItem:(k,v)=>state.set(k,String(v)),removeItem:k=>state.delete(k)};
+const location={hash:'#home',search:'',href:'https://example.test/learn/index.html#home',origin:'https://example.test',protocol:'https:',pathname:'/learn/index.html'};
+const ctx={console,document,localStorage,sessionStorage:localStorage,location,URL,URLSearchParams,TextEncoder,TextDecoder,Blob,Response,Request,
+ navigator:{onLine:true,userAgent:'Mock',language:'en-US',languages:['en-US'],maxTouchPoints:0,storage:{persist:async()=>true,persisted:async()=>true}}, 
+ addEventListener:noop,removeEventListener:noop,matchMedia:()=>({matches:false,addEventListener:noop,removeEventListener:noop}),setTimeout:()=>0,clearTimeout:noop,setInterval:()=>0,clearInterval:noop,history:{pushState:noop,replaceState:noop},scrollTo:noop,crypto:require('node:crypto').webcrypto,innerWidth:1440,innerHeight:900,
+ fetch:async rel=>new Response(fs.readFileSync(path.join(LEARN,String(rel))),{status:200}),performance:{now:()=>0},screen:{width:1440,height:900},CSS:{escape:s=>s},Intl};
+let voices=[
+ {name:'English local',lang:'en-US',localService:true,voiceURI:'en-local'},
+ {name:'English device default',lang:'en-US',default:true,voiceURI:'en-default'},
+ {name:'Spanish local',lang:'es-US',localService:true,voiceURI:'es-local'},
+ {name:'Spanish Spain',lang:'es-ES',localService:true,voiceURI:'es-spain'},
+ {name:'Japanese local',lang:'ja-JP',localService:true,voiceURI:'ja-local'}
+];
+const spoken=[];let cancels=0;
+ctx.speechSynthesis={getVoices:()=>voices,speak:u=>spoken.push(u),cancel:()=>cancels++,addEventListener:noop};
+ctx.SpeechSynthesisUtterance=function(text){this.text=text};
+ctx.window=ctx;ctx.self=ctx;ctx.top=ctx;ctx.globalThis=ctx;
+vm.createContext(ctx);
+vm.runInContext(js,ctx,{filename:file,timeout:15000});
+const H=ctx.hqTest;
+assert.equal(H.soundOn(),false);
+assert.equal(H.fresh().soundEnabled,false);
+assert.equal(H.normalize({voice:'es-local'}).soundEnabled,false);
+assert.equal(H.normalize({soundEnabled:'true'}).soundEnabled,false);
+assert.equal(H.normalize({soundEnabled:true}).soundEnabled,true);
+assert.equal(H.speechConfig({},'en-US').volume,0);
+assert.equal(H.speechPlay({}),false); assert.equal(spoken.length,0);
+assert.equal(H.resolveVoice('en-US','').voiceURI,'en-local');
+assert.equal(H.resolveVoice('en-US','@device').voiceURI,'en-default');
+assert.equal(H.resolveVoice('es-US','es-spain').voiceURI,'es-spain');
+assert.equal(H.resolveVoice('en-US','es-spain').voiceURI,'en-local');
+assert.equal(H.resolveVoice('ja-JP','missing').voiceURI,'ja-local');
+assert.equal(H.resolveVoice('ar-SA','missing'),null);
+assert(H.voiceOptions().includes('Japanese local'));
+assert(H.voiceOptions('unavailable').includes('Saved voice (not currently available)'));
+H.setSound(true);assert(H.soundOn());assert.equal(JSON.parse(state.get(H.STORAGE_KEY)).soundEnabled,true);
+let u=H.speechConfig({},'es-ES',.75,'es-spain');
+assert.equal(u.voice.voiceURI,'es-spain');assert.equal(u.rate,.75);assert.equal(u.pitch,1);assert.equal(u.volume,1);
+assert(H.speechPlay(u)); assert.equal(spoken.length,1);
+const audio={tagName:'AUDIO',paused:false,muted:false,dataset:{},pause(){this.paused=true;}};
+const video={tagName:'VIDEO',paused:false,muted:false,dataset:{},pause(){this.paused=true;}};
+const alreadyMuted={...video,muted:true,dataset:{}};
+document.querySelectorAll=(q)=>q==='audio,video'?[audio,video,alreadyMuted]:[];
+const n=cancels; H.setSound(false); assert(cancels>n);assert(audio.paused&&audio.muted&&video.muted);assert(!video.paused);
+assert.equal(H.speechPlay({}),false);assert.equal(spoken.length,1);
+assert.equal(JSON.parse(state.get(H.STORAGE_KEY)).soundEnabled,false);
+H.getState().voice='es-local';H.getState().speechRate=.75;
+H.applyState({...H.fresh(),soundEnabled:true,voice:'ja-local',speechRate:1.5,completedLessons:['sample']});
+assert.equal(H.soundOn(),false);assert.equal(H.getState().voice,'es-local');assert.equal(H.getState().speechRate,.75);assert.equal(H.getState().completedLessons[0],'sample');
+H.setSound(true);assert(!audio.muted&&!video.muted&&alreadyMuted.muted);assert(audio.paused);assert.equal(spoken.length,1);
+voices=[];assert.equal(H.resolveVoice('en-US'),null);assert.equal(H.speechConfig({},'es-US').lang,'es-US');
+voices=[{name:'New voice',lang:'en-GB',voiceURI:'new',localService:true}];assert(H.voiceOptions().includes('New voice'));assert.equal(H.resolveVoice('en-US','missing').voiceURI,'new');
+H.setSound(false);assert.equal(H.speechPlay({}),false);
+console.log('PASS quiet first launch and legacy migration; strict saved sound state; device default, standard selection, exact voice and language fallback; late/empty inventories; native media mute, pause and restore; current-device preferences retained across cloud sync; no automatic audio on re-enable or speech while muted.');

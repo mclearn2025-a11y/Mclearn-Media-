@@ -110,6 +110,7 @@ function planModal(k){
 
 /* ---------- The Plans page ---------- */
 function planStatusCard(st){
+  if(!PLANS.locks&&!st.preview&&!st.paid)return `<div class="pl-status"><b>${tx('Free launch: all learning tools are currently open','Lanzamiento gratuito: todas las herramientas están disponibles')}</b><p>${tx('No payment required. No trial expiry removes access during the free launch.','No se requiere pago ni vence el acceso durante el lanzamiento.')}</p></div>`;
   const pctLeft = Math.round(100 * st.left / PLANS.trialDays);
   if (st.paid) return `<div class="pl-status"><b>${tx('Your plan', 'Tu plan')}: ${esc(st.name)}</b></div>`;
   if (st.inTrial) return `<div class="pl-status pl-trial"><div class="pl-big"><b>${st.left}</b><span>${st.left === 1 ? tx('day left', 'día restante') : tx('days left', 'días restantes')}</span></div>
@@ -158,10 +159,12 @@ A.planPreview = b => { const d = +b.dataset.d; try { if (d) sessionStorage.setIt
 /* ---------- Trial line on Home and My account, and the day 10 / day 13 / ended reminders ---------- */
 function trialLine(st){
   if (st.paid) return '';
+  if (!PLANS.locks && !st.preview) return '';
   if (st.inTrial) return `<a class="pl-chip" href="#plans">${ico('plans')}<span><b>${tx('All-Access trial', 'Prueba de Acceso total')}</b> · ${esc(daysLeftText(st.left))}</span>${ico('next')}</a>`;
   return `<a class="pl-chip pl-chipfree" href="#plans">${ico('plans')}<span><b>${esc(st.name)}</b> · ${tx('See plans', 'Ver planes')}</span>${ico('next')}</a>`;
 }
 function reminderDue(st){
+  if (!PLANS.locks && !st.preview) return null;
   if (st.paid) return null;
   const seen = st.preview ? (S.trial.seenPreview = S.trial.seenPreview || {}) : S.trial.seen;
   if (st.ended) return seen.end ? null : 'end';

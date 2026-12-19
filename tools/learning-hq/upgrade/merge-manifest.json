@@ -1,0 +1,2976 @@
+{
+  "baseTree": "537ae5ce826e385f725004c83ccedbeb85a721d7",
+  "version": "7.1.0",
+  "files": [
+    {
+      "path": ".assetsignore",
+      "sha256": "f739babd0bb351053ed23f232aca535f620d670c43f9ad0c4456937176559d75",
+      "previousGitBlob": "9faa6d53ad78917147d930a40ce027e29b5875f5",
+      "acceptedReleaseSha256": [
+        "73202d170c833552906a6f46bc879bb3bdc55c3971a778eb7fa818f77ad04a8e",
+        "f739babd0bb351053ed23f232aca535f620d670c43f9ad0c4456937176559d75"
+      ],
+      "change": true
+    },
+    {
+      "path": "_headers",
+      "sha256": "9ac1797c5abc2a2d11c427b52fbedded0e883ee3897137480028d14c0d89d12a",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "9ac1797c5abc2a2d11c427b52fbedded0e883ee3897137480028d14c0d89d12a"
+      ],
+      "change": true
+    },
+    {
+      "path": "_redirects",
+      "sha256": "1d43f76f0a1cd7c43a0444da59b71511d1e592fa767c5f620daa9365e8ee3de0",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "1d43f76f0a1cd7c43a0444da59b71511d1e592fa767c5f620daa9365e8ee3de0"
+      ],
+      "change": true
+    },
+    {
+      "path": "functions/api/[[path]].js",
+      "sha256": "00d69d3b33dd8a61a6c999692cc15efbf3b2d164a9fcae2271dd25957420f490",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "00d69d3b33dd8a61a6c999692cc15efbf3b2d164a9fcae2271dd25957420f490"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/app-13c926a6e448.js",
+      "sha256": "13c926a6e4480abf0dedef5bc28cd8461ae9301b031d1dcf8fbd799eb5df50f9",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "13c926a6e4480abf0dedef5bc28cd8461ae9301b031d1dcf8fbd799eb5df50f9"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/apple-touch-icon.png",
+      "sha256": "bdf98cdedc360c61fa66bc87fe6adec062fcf2d15e9f6bb7692fe4b959bde1f0",
+      "previousGitBlob": "a173769b4726a56888fab44c70bef78815da0c7c",
+      "acceptedReleaseSha256": [
+        "bdf98cdedc360c61fa66bc87fe6adec062fcf2d15e9f6bb7692fe4b959bde1f0"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/books/covers/before-i-knew-your-name.jpg",
+      "sha256": "455a0cb3d52751d3a32625c728089ce77a7020f5d0ceee39c841e7f83f24fa0f",
+      "previousGitBlob": "b621b236a6cfa4861269683e5409e4aaa9ba8647",
+      "acceptedReleaseSha256": [
+        "455a0cb3d52751d3a32625c728089ce77a7020f5d0ceee39c841e7f83f24fa0f"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/books/covers/mclearn-media.jpg",
+      "sha256": "e6e6a547f0e7477e1431b7afa264cdea8b561d7a40fed3b5cec1e300ee844e63",
+      "previousGitBlob": "fe1dd4a706697e7fc434d0159c772b65c571f674",
+      "acceptedReleaseSha256": [
+        "e6e6a547f0e7477e1431b7afa264cdea8b561d7a40fed3b5cec1e300ee844e63"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/books/covers/the-accidental-executive.jpg",
+      "sha256": "2d28e2eb38897388d62da40e8d6372692b54911b68e54d186352707a36cc0ccf",
+      "previousGitBlob": "66f5441bfa07c0b31e75620fda86621257c783e7",
+      "acceptedReleaseSha256": [
+        "2d28e2eb38897388d62da40e8d6372692b54911b68e54d186352707a36cc0ccf"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/books/covers/the-highway-80-ledger.jpg",
+      "sha256": "ada5f439a1012f0af0e6f9a24c534745f9e0610a398e300ed94874f0cd258277",
+      "previousGitBlob": "a24f9ea42de331c990aeb475bdc9c5c5b727b29e",
+      "acceptedReleaseSha256": [
+        "ada5f439a1012f0af0e6f9a24c534745f9e0610a398e300ed94874f0cd258277"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/books/covers/the-masters-hand.jpg",
+      "sha256": "4942c58fd6ddc5625218da3155bb1042e91401bfe9bc24a8b6a30912d48c97cc",
+      "previousGitBlob": "6dd30f4a1a21006424e23fe0b9ec33d564b1d205",
+      "acceptedReleaseSha256": [
+        "4942c58fd6ddc5625218da3155bb1042e91401bfe9bc24a8b6a30912d48c97cc"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/books/covers/the-silent-tithe.jpg",
+      "sha256": "98152442c63a59a503ed0a1bf9ebadefa92d5b6ee1f5171cf92ade19cc4e015c",
+      "previousGitBlob": "677bd9b1e729676662877b34acd0552dda784c05",
+      "acceptedReleaseSha256": [
+        "98152442c63a59a503ed0a1bf9ebadefa92d5b6ee1f5171cf92ade19cc4e015c"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/brand/mclearn-act-sat-1080x1080.jpg",
+      "sha256": "6789dfdbee71ff24c09039b410baeb2e36d2850f7c1564e1daba70af2a9b6606",
+      "previousGitBlob": "b220a1e1f2615fed31d81ec7c551782d1014bdcb",
+      "acceptedReleaseSha256": [
+        "6789dfdbee71ff24c09039b410baeb2e36d2850f7c1564e1daba70af2a9b6606"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/brand/mclearn-ad-1080x1080.jpg",
+      "sha256": "d695b0fe66c25305700e88f5c73fcecce788dfe4a56ea3cf71a1b56eaca8f634",
+      "previousGitBlob": "e143252267715a09b505e949c2b662878a8d3bda",
+      "acceptedReleaseSha256": [
+        "d695b0fe66c25305700e88f5c73fcecce788dfe4a56ea3cf71a1b56eaca8f634"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/brand/mclearn-ad-1200x630.jpg",
+      "sha256": "86f7a919aea9b285991a4ed14d97e17dc98179f87d4216ce0cdab25feb32e534",
+      "previousGitBlob": "47e56280585cd29b4614fcc3c849c33fbb9f3cb1",
+      "acceptedReleaseSha256": [
+        "86f7a919aea9b285991a4ed14d97e17dc98179f87d4216ce0cdab25feb32e534"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/brand/mclearn-linkedin-1584x396.jpg",
+      "sha256": "bc8ffe9ba4228792d08dd7c9a55ee8603dee702d8c58ce3719f3a13dc97736e3",
+      "previousGitBlob": "99e2f1193ce80dca364ee6596df18c990860ca1b",
+      "acceptedReleaseSha256": [
+        "bc8ffe9ba4228792d08dd7c9a55ee8603dee702d8c58ce3719f3a13dc97736e3"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/brand/mclearn-praxis-1080x1080.jpg",
+      "sha256": "a3f4a2bb5fe863d814b5268489751b6c4a391d66c5707f6448eeb40e89e375db",
+      "previousGitBlob": "d77bf36d2808c04bcecd02a3b41ccc3192c4978f",
+      "acceptedReleaseSha256": [
+        "a3f4a2bb5fe863d814b5268489751b6c4a391d66c5707f6448eeb40e89e375db"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/brand/mclearn-schools-1080x1080.jpg",
+      "sha256": "96215789e9163724f260abc52da085bb9cbfd7f8321832039dd7768d9eeca879",
+      "previousGitBlob": "3e729d551c6253be7089f96967f9b649176cb5ec",
+      "acceptedReleaseSha256": [
+        "96215789e9163724f260abc52da085bb9cbfd7f8321832039dd7768d9eeca879"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/brand/mclearn-story-1080x1920.jpg",
+      "sha256": "4ecf9c575008ab7cb5f28f809a799f01261b9e5fc8cc5d1eb31dfa2df93dd29b",
+      "previousGitBlob": "2d5cda0b59a01f253465cf38463adf10e0e0cdb5",
+      "acceptedReleaseSha256": [
+        "4ecf9c575008ab7cb5f28f809a799f01261b9e5fc8cc5d1eb31dfa2df93dd29b"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/brand/mclearn-x-header-1500x500.jpg",
+      "sha256": "738ad50b2a1358c2968fe9e050fe639131ad8819abd99b994cb8b96a19a6c55b",
+      "previousGitBlob": "7c1818306cadfaf5fcaa418a2fff7d409b1ef47e",
+      "acceptedReleaseSha256": [
+        "738ad50b2a1358c2968fe9e050fe639131ad8819abd99b994cb8b96a19a6c55b"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/act.json",
+      "sha256": "76cbbff2c828e1fc6d0201e1927f897eda0bb8c7245138dca6f7504ecd2c8478",
+      "previousGitBlob": "02905995f931a81dfe760cec326238905c605c0f",
+      "acceptedReleaseSha256": [
+        "a4b327c99e5c120aa19f66d506ee457948406c36bae0c2f73ad29ea33ffc3450",
+        "76cbbff2c828e1fc6d0201e1927f897eda0bb8c7245138dca6f7504ecd2c8478"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/adn.json",
+      "sha256": "4faa62d1747607c88f69a077fcdaea829a8be05667c62d03b368906e245d72e3",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "ad1a228553478cf3fe27afee4ca37016cba7070b9a3fa2d5d143217518ebcb69",
+        "e895269113260fa9f22feffb7f7aa1f7a8733be57c64ab807f36a9370341bf1f",
+        "4faa62d1747607c88f69a077fcdaea829a8be05667c62d03b368906e245d72e3"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/ai.es.json",
+      "sha256": "16f54c320d01d65aae45046f9466541a3207fbc297c0f3c8ad3aa2ec0cbd52c4",
+      "previousGitBlob": "b5fda6630be867822fa72d4b9994a2756529219c",
+      "acceptedReleaseSha256": [
+        "16f54c320d01d65aae45046f9466541a3207fbc297c0f3c8ad3aa2ec0cbd52c4"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/ai.json",
+      "sha256": "b421cf5d2a9aa71af348b15c2bf820ed6673dc4b0e480c292d9bad042695cfa7",
+      "previousGitBlob": "eccc3d361c0d328ce28fdae964ca1ffe2311da91",
+      "acceptedReleaseSha256": [
+        "0795d1364ac630cd289220462cf61460a5f7d069c71d4d99943c35dcb400f3ef",
+        "b421cf5d2a9aa71af348b15c2bf820ed6673dc4b0e480c292d9bad042695cfa7"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/autism.json",
+      "sha256": "738751cc95799996b79caf06069280f3858735e2b568309857b90b8a6a26c25c",
+      "previousGitBlob": "3b0d66f0a0068364f93bc0170c9a0c15e95b6d73",
+      "acceptedReleaseSha256": [
+        "8dbd9901ffb12fc24b453b0201f832a98e23b857bc758f7c28de620753f51d7f",
+        "738751cc95799996b79caf06069280f3858735e2b568309857b90b8a6a26c25c"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/automotive.json",
+      "sha256": "3eb67e3c131c67e1b1ebbed3a7242ad09d3d4e837c8234871576c2c9e0f89967",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "ebbd46a45525835eb2d7fb3eb141eeb5aae15eb3b0ec7bc5d35ed7923db6e99d",
+        "20cd18ea42d7330844c9abf498ac3ebd8080f0a296ae682bda62d16452e298e0",
+        "3eb67e3c131c67e1b1ebbed3a7242ad09d3d4e837c8234871576c2c9e0f89967"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/billing_coding.json",
+      "sha256": "87976bfdc62346b61aa019014987a6025d928f53aaafea88d6b2a2f42aaa4138",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "ed79ac16bd96407a939f78e6f95510821c3cd200afbbd8439ec85b9ee0e0d87a",
+        "2f5ffac86de61d09a645b67e3bad58accd5f84d60e3ac784b6d9d44c50dbd532",
+        "87976bfdc62346b61aa019014987a6025d928f53aaafea88d6b2a2f42aaa4138"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/biomed_tech.json",
+      "sha256": "9f06edd7a4fb19a35abc11cf48c87deca87e9857c62bc79ab38d3863bf237f24",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "8f6d9e464157769605e911de528a224e7bba5cea7d9c513a05b279bdeaf53c61",
+        "7b69598f473f9e1aeb60c8bbe6910417f4b83980a62358921c16825746b6601a",
+        "9f06edd7a4fb19a35abc11cf48c87deca87e9857c62bc79ab38d3863bf237f24"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/black_history.json",
+      "sha256": "a22f4d1795840732333c4a23e17c78dcbdc2813f17f23691d7991d36e2bc7c4a",
+      "previousGitBlob": "39c887594d96896dbd508cd360d3405adbd1ac16",
+      "acceptedReleaseSha256": [
+        "a22f4d1795840732333c4a23e17c78dcbdc2813f17f23691d7991d36e2bc7c4a"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/bloodborne.json",
+      "sha256": "0ef03dc065da3f80c79cf571e7483b421f6db7da62fb9eccd93854e7d4a54c46",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "866e929131f6468d5070dd8eed41923c7eff252761232e3b856f5c9b1d8c562c",
+        "ca5b063a4bd47345cd34fec7b1c9c2165c3e6609f2f62151315e853d1f58373f",
+        "0ef03dc065da3f80c79cf571e7483b421f6db7da62fb9eccd93854e7d4a54c46"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/bsn.json",
+      "sha256": "ed6c4e160d06f902f55ebf52b2367710af36a2df1a16c96da94bc563a39a7d18",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "0dd8322658755d65be32b3b405aea6fae99562addf49ed25e6c83e490493d709",
+        "1e2c7843ac88e37626201f9d01399f220e5b8d4f0c0fa3d2888ada1c621708d5",
+        "ed6c4e160d06f902f55ebf52b2367710af36a2df1a16c96da94bc563a39a7d18"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/carpentry.json",
+      "sha256": "36f1e91f4074d73d36d8d8c36702a52ae63c078817d48498fe3dd6ff528801e5",
+      "previousGitBlob": "386fcaf3ed33e512560a784ac31ab6668392b9a9",
+      "acceptedReleaseSha256": [
+        "36f1e91f4074d73d36d8d8c36702a52ae63c078817d48498fe3dd6ff528801e5"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/civil_service.json",
+      "sha256": "be672767e9ad9b5ee315c7732d83702fc6d91009e23784ee6efc817aa7e76f26",
+      "previousGitBlob": "b83d7f383daeb5ba3b26619dd341ce23ab4c3d16",
+      "acceptedReleaseSha256": [
+        "be672767e9ad9b5ee315c7732d83702fc6d91009e23784ee6efc817aa7e76f26"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/cloud_foundations.json",
+      "sha256": "91f1939e4bfb1db0ddbd097a43d07a575f34a334700db3c20841e6f628a58b6c",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "fe4e7858f0c01f194a25598f75c31f9b9a6c47ef357dac23d22be6a6ee7ffe54",
+        "a482aa8999c5750ac5a36ac466dfe8f203e24e43a21fb9285dfb91c2bee47751",
+        "91f1939e4bfb1db0ddbd097a43d07a575f34a334700db3c20841e6f628a58b6c"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/cna.json",
+      "sha256": "cc5fb90bbdcd13f484bf8e6ee9c29ec80dbffc90ca83f716690656aa443f7260",
+      "previousGitBlob": "8ef4b068224184e001d60dfbe587181e0e72ed85",
+      "acceptedReleaseSha256": [
+        "cc5fb90bbdcd13f484bf8e6ee9c29ec80dbffc90ca83f716690656aa443f7260"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/college_pay.json",
+      "sha256": "af7f472afb4f79b52176303cae5e660d8fb8b896745d488b9cd973c723e03c66",
+      "previousGitBlob": "dee60a26ecd556b6858745d1b5a970052bd3770f",
+      "acceptedReleaseSha256": [
+        "c98964a228365d97c32eecbc06ca772d2fd47dcd377d105b1cabc913e728287a",
+        "af7f472afb4f79b52176303cae5e660d8fb8b896745d488b9cd973c723e03c66"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/community_health.json",
+      "sha256": "6aba16e8f86ba60c4f394206fffe681715855569ccd572fafd56b1160def747a",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "2ba4bee80ce3cf93e1d9cb43f149c97c80946731b00efe1424d8368d80838ef6",
+        "7146042912b1bd4a71e98dd6345f9afd0e03d072866c3bb3498de63225fdd2c0",
+        "6aba16e8f86ba60c4f394206fffe681715855569ccd572fafd56b1160def747a"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/credit_debt.json",
+      "sha256": "9706411d36811816330f7e9b1fc053608628b9fdb34d9fb8c057552d0b4ff431",
+      "previousGitBlob": "83561639925c803633b66f70761c8075b55b63e8",
+      "acceptedReleaseSha256": [
+        "82c7dafa89a4f8c6324a3c32afc9098c4a1fd693f01403c2e4a2d5532659f31c",
+        "9706411d36811816330f7e9b1fc053608628b9fdb34d9fb8c057552d0b4ff431"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/cybersecurity.json",
+      "sha256": "97c7b792721d7c0c7aa2232735e0721b485861589c2bea5ec1e2274991993bbd",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "c71cb7861e8b7c5dedb8d463bad4a52b432a21ac287a840c90e311c9f0a9d867",
+        "c6dac4b9f56eaed75b32977634f1c9e56505aba0ee4e6228f1d19e23badb9204",
+        "97c7b792721d7c0c7aa2232735e0721b485861589c2bea5ec1e2274991993bbd"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/data_analytics.json",
+      "sha256": "7c40e2baeee234fc9dc572dc307b6038dc3aabd8d94601214939110adf26a376",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "81babfa43375358f9a11e4d8929896c6b97590b1421cda01732a236be88b7b5e",
+        "8ec3f3ae5369291dbc52965dfbd249900dcc7ce5a22990e3b931a264fd9a87fe",
+        "7c40e2baeee234fc9dc572dc307b6038dc3aabd8d94601214939110adf26a376"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/database.json",
+      "sha256": "96436675076eb709e446a55d35851122a79b73eb9f8caff3cd6b91c936111de9",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "72311b3e50a296b87a9cc92d22750207ae17aa0476525f462e0206bf1561bb78",
+        "6fb7bae50d194c7fdbfdf6fabad03006852fba5fe0f774752fbe7af1f3169f1a",
+        "96436675076eb709e446a55d35851122a79b73eb9f8caff3cd6b91c936111de9"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/dental_assistant.json",
+      "sha256": "c9995ed1b531f1a011807fba0af88cf56affe12d677e3db62812e7df25d6a511",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "4e261122c7b81b1fdb36c135b07514a05806333653a2945611b4a432e78bc862",
+        "8beb234d5b6ac96cf0f1bad2ee5caee754a5d144c6133dd5eb65fe2cdf9fc715",
+        "c9995ed1b531f1a011807fba0af88cf56affe12d677e3db62812e7df25d6a511"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/ekg.json",
+      "sha256": "2fa0bd884fde6aba46366aa0c3869755d2bc3d8f29a5789b8657c6eaf7788d3b",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "f2231ead374cb8cc9506fca23ee87828141e0842212e8b1563dd1514c867ce56",
+        "97700a81ed6f77daed02605fdf749a72f2be7f06c738201dbb5340754a2fc15c",
+        "2fa0bd884fde6aba46366aa0c3869755d2bc3d8f29a5789b8657c6eaf7788d3b"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/electrician.json",
+      "sha256": "b62bf63e41f2dfdcab37d76a2d7e32d01b37151258f0b937a7f8d77eb6e08be7",
+      "previousGitBlob": "0d8f98db2d56fbba6db2387932bc6bd21719a8de",
+      "acceptedReleaseSha256": [
+        "b62bf63e41f2dfdcab37d76a2d7e32d01b37151258f0b937a7f8d77eb6e08be7"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/ems.json",
+      "sha256": "73299dc6e21e1dcff6e3760623d1d449c637ca67b7052ea4fad27ab9dc616028",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "1e64a2997f0059359fc1d9e584e95f05d36dd3ed69600fdd78c0fb5b808e007c",
+        "d0c4a5b2f9c40e0640759d425210ce9f4f78043a8e8a92c1eda7baf573aa6120",
+        "73299dc6e21e1dcff6e3760623d1d449c637ca67b7052ea4fad27ab9dc616028"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/entrepreneurship.es.json",
+      "sha256": "d8d5d20d1c499ae9f171a38400a663325a308fabaae156bed30c26042e88c207",
+      "previousGitBlob": "461251a331e6510bcc1ced12744a1f46315d133b",
+      "acceptedReleaseSha256": [
+        "d8d5d20d1c499ae9f171a38400a663325a308fabaae156bed30c26042e88c207"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/entrepreneurship.json",
+      "sha256": "e0bd6a9f58557f1e31517394b16acc0e7b7269d6e99e02a967f82a3395e48575",
+      "previousGitBlob": "0651609eef4e36dc8e5436a45b19177ddca444cf",
+      "acceptedReleaseSha256": [
+        "634a652eeb8f3ce7f29612ca7a2453125d2fdd1849b3e562cff06c7302850403",
+        "e0bd6a9f58557f1e31517394b16acc0e7b7269d6e99e02a967f82a3395e48575"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/filmmaking.es.json",
+      "sha256": "f4fb4260443df0f444db98222c5023618655d08cb485320bf21a896e7e9c830c",
+      "previousGitBlob": "61fba5719b4928cd41e1e361fc048231d0a63137",
+      "acceptedReleaseSha256": [
+        "f4fb4260443df0f444db98222c5023618655d08cb485320bf21a896e7e9c830c"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/filmmaking.json",
+      "sha256": "04cddc18638e534c8a3215b8e1c3a29ab2a9356f87d29b09fa854c23370bfe6e",
+      "previousGitBlob": "711853eeee67d4b596bc884bc4c77187d62f12c3",
+      "acceptedReleaseSha256": [
+        "60f7a07904370027848a87027078b4f24f2754875717c42ccf53f881f057d0ce",
+        "04cddc18638e534c8a3215b8e1c3a29ab2a9356f87d29b09fa854c23370bfe6e"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/financial_literacy.json",
+      "sha256": "65bf2332e6373a3042193209ca349c3dbe2321b6c6181ef378af84251d9f5578",
+      "previousGitBlob": "8698a6862de10e6f4938c5730c40c6313de79e95",
+      "acceptedReleaseSha256": [
+        "d31a866b2f06699e749e1d1e7f633e6c3c7e78cca07cfbb5c5c3bb5c1037b267",
+        "65bf2332e6373a3042193209ca349c3dbe2321b6c6181ef378af84251d9f5578"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/for890.json",
+      "sha256": "6a1c891989dbaec0b039359e492f93923251a14df4cb10f0a18e4e6216dabaac",
+      "previousGitBlob": "bfdd852f95c8973737b9b3b2e52dfb74c263c698",
+      "acceptedReleaseSha256": [
+        "6a1c891989dbaec0b039359e492f93923251a14df4cb10f0a18e4e6216dabaac"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/health_admin.json",
+      "sha256": "3f45133cb71934734e580822b5233c8f567348330509e81142418ce4e866e936",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "2bc2efd826f4aa99318c7cf07bee163e4dec91a1e749114ffd28275a87d05095",
+        "31b9fe1d4265f48c62bd52c47c7e65dcdca5e099159f74c460ef0cd302c2125d",
+        "3f45133cb71934734e580822b5233c8f567348330509e81142418ce4e866e936"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/hipaa.json",
+      "sha256": "32575ec27a36833074bbd02f7d0d748c9352b12ca647a96b5012f72aa1ab7fe5",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "7eba455a27470a9b4003f3085a0126160294eafb74c8cfb15ff51315882eb556",
+        "22e6d48edcd3c4fa3c879ff2608b776baf8ce2097e8f1c7a3731c75fdf1e6487",
+        "32575ec27a36833074bbd02f7d0d748c9352b12ca647a96b5012f72aa1ab7fe5"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/home_health.json",
+      "sha256": "48ce418ac8967e5f3980f43d907808542d474a75c81afe82522b244d6953d246",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "1770791ef5b78425d3203efc0e613c7b3fdd86602e28d64b9314de7bc358152c",
+        "edcc896ea0eaf6184f101a48394770dd67533f987715d1f5c182284bfbde3e56",
+        "48ce418ac8967e5f3980f43d907808542d474a75c81afe82522b244d6953d246"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/hvac.json",
+      "sha256": "5a391d4b98edc212da975205c94de95026ee2561c6079f139b946d98561ada81",
+      "previousGitBlob": "51efc0f1904041492130ba406f6cae15ef591e0a",
+      "acceptedReleaseSha256": [
+        "5a391d4b98edc212da975205c94de95026ee2561c6079f139b946d98561ada81"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/imaging.json",
+      "sha256": "79d5891b9ba6614e7bfe2b0758e87e65fc333e18f86487e9037c18a684cbe58c",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "2e5ca5165182589d2fd6bc7469abd9a0972983f53e4b284f65a48fe3e61b9f30",
+        "5b2b0500e94cd5eca7989b9a09f1f2eb454d543163a7b851c52cc779c4873e77",
+        "79d5891b9ba6614e7bfe2b0758e87e65fc333e18f86487e9037c18a684cbe58c"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/industrial.json",
+      "sha256": "4e04ca3ab6739c9ef26aa6db5b7128ef9f106957a07205d14b85b0bf17d7080f",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "58cad6e513852473819fec764f3ca8ee3d5e783fc06dee4b8d7dbd708b80a12a",
+        "96c5b724fad3612bc0dde17a9fc7c6d444e3ba6f98a35e7738f65ba840bcc394",
+        "4e04ca3ab6739c9ef26aa6db5b7128ef9f106957a07205d14b85b0bf17d7080f"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/investing_basics.json",
+      "sha256": "3c9944a041ef811d89d51979e10c138d77d58f33060e9275d0efff08d6209237",
+      "previousGitBlob": "d5ef15cc7e81109ae1e84eed96fd2d5933614091",
+      "acceptedReleaseSha256": [
+        "238043c77f157036c7625978ab3d211945e69ddad43c70fb0e3e689303c6da6d",
+        "47672b7daa64f470518555b2bbe275486ff3f8e08dfe8a0748b1edeb9509f4d8",
+        "3c9944a041ef811d89d51979e10c138d77d58f33060e9275d0efff08d6209237"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/it_support.json",
+      "sha256": "e1847422df8230526faf1ab4d8a37e5e6c5da3d78260689cd9987f26fff4bcbb",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "5cc48ac55a9de047ab9f49c7055d1de45307d10297f444a5e26297447893ccea",
+        "dbff3ac9a3acc9389f47b18c8b77b2018e593d3ca3aeee143f8cdab58bbd6e20",
+        "e1847422df8230526faf1ab4d8a37e5e6c5da3d78260689cd9987f26fff4bcbb"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/jobsite_safety.json",
+      "sha256": "c2d6a88f29514f45344da18b276c8f3c620e713c48cb2ab63be59420579b683d",
+      "previousGitBlob": "fcc81f398cd68b3d510263ad1f9cc1b343b90c33",
+      "acceptedReleaseSha256": [
+        "c2d6a88f29514f45344da18b276c8f3c620e713c48cb2ab63be59420579b683d"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/lab_tech.json",
+      "sha256": "511fa705f79baa1e515e8a00afa131b081f25872efa4b5e22ec1d8b43886d8df",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "2fe4847357dda45b87512e0fb06dd15eeefe024d2e291d9f51f50aed781ede2a",
+        "fbd1f7d75f8a7f312717d7b41cc363e67f5b3854efad616a91002e03484ce9db",
+        "511fa705f79baa1e515e8a00afa131b081f25872efa4b5e22ec1d8b43886d8df"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/leadership.es.json",
+      "sha256": "e45442afef8eb8c7d23aeefab8cf61cd0ec662c355993c6184da20a49c7b1422",
+      "previousGitBlob": "6582309ca866b6b479a707c2caa88476260cd6eb",
+      "acceptedReleaseSha256": [
+        "e45442afef8eb8c7d23aeefab8cf61cd0ec662c355993c6184da20a49c7b1422"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/leadership.json",
+      "sha256": "0b16cce78dcd5e0fc1915041c8daff25821d803272e36634399fabc5957bffec",
+      "previousGitBlob": "fe4a10113ef1150dc508e3024dc1da315a968b72",
+      "acceptedReleaseSha256": [
+        "9086b3cbd7b50bef177c0269b36fa74335292489c7bed2d372d239319684d06d",
+        "0b16cce78dcd5e0fc1915041c8daff25821d803272e36634399fabc5957bffec"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/long_term_care.json",
+      "sha256": "317980ee84c7438a7648f5da510e8aa19a5b8de199d78ad806cc7825777bd411",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "aae7cf5fdccc3e182d8b723ff39048638c755091f2d5fc943ac747d9e6155cef",
+        "311023fedb5ef2de5927c6318c5d3b2c57e7b4c3acbb5bcf53b0df3caac5d716",
+        "317980ee84c7438a7648f5da510e8aa19a5b8de199d78ad806cc7825777bd411"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/lpn.json",
+      "sha256": "a26398b04ecb977da1354be185a6f75d2529dc4b7f3dd7b8d31f6a9d31f3c4f5",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "86415a6c42ef86131d7af3f1200d522206e194c9acd8e194d685642072f0b069",
+        "a562eeae2e24819f64d4527a4feb05914fac1eb6aebca33907ef4d66290f3ba9",
+        "a26398b04ecb977da1354be185a6f75d2529dc4b7f3dd7b8d31f6a9d31f3c4f5"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/management.json",
+      "sha256": "e6ea9fcda3ae6dac86e0decd754cbaae7093f7c29541cde770a1b76f67ec62b3",
+      "previousGitBlob": "875a076ddd212413f05c8df122b0b6d2080a3a13",
+      "acceptedReleaseSha256": [
+        "f60e5452abd10426dac5dd4a17083e3f4e57723416e3544266b485bbbf374cb1",
+        "e6ea9fcda3ae6dac86e0decd754cbaae7093f7c29541cde770a1b76f67ec62b3"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/medical_assistant.json",
+      "sha256": "dcbc1ba8bb02c4bc7d98f769cb4294688c44c1ac925c2caa004afca58731bd93",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "33c31c6bd0a4857110a23ff1e375119de75e4003ba47c0500a0472d069a32eec",
+        "be3fa6b16395408633a0da89681b61d4d7620580ed8bbaa0988ebc336f3966ed",
+        "dcbc1ba8bb02c4bc7d98f769cb4294688c44c1ac925c2caa004afca58731bd93"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/medterm.json",
+      "sha256": "090a3e82ad936a6ae5e38836d66ce4c241d946199a0576fa4cb0cfa12478289a",
+      "previousGitBlob": "68de433f6b7ff7a8ab7e22dbcb0c90d276ead00d",
+      "acceptedReleaseSha256": [
+        "090a3e82ad936a6ae5e38836d66ce4c241d946199a0576fa4cb0cfa12478289a"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/mental_health.json",
+      "sha256": "4045212e72fdc8a75dbe8e5abbbbaf02667cc243637587f88fceb45e9cc40e15",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "f79822dff2f4afbb485f52101b089448c9ad75b5b2c5876004d907a6096f199b",
+        "879b8748bd30baefd153e1b93c36d7678f0b3b579303a98e3bbd61fc1dc2e000",
+        "4045212e72fdc8a75dbe8e5abbbbaf02667cc243637587f88fceb45e9cc40e15"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/ministry.json",
+      "sha256": "2093f95a343b4fe1343dea40256bf4d4458d291141efc8ba1f24e1d596067f02",
+      "previousGitBlob": "67b94a9d6a6ef4df1b76292673e26b04d4c4d943",
+      "acceptedReleaseSha256": [
+        "2093f95a343b4fe1343dea40256bf4d4458d291141efc8ba1f24e1d596067f02"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/money_basics.json",
+      "sha256": "318affdd83855d90204fc1cbce9f17216a1f416b8f9a49d339578ea29cd070ad",
+      "previousGitBlob": "19785c2d571e21adba253f73f8cfe1bfb2bbdedf",
+      "acceptedReleaseSha256": [
+        "a70cf28538019b549bb84766bc0e1619621c2ba49b7e4d6ce5603c3273f5f143",
+        "318affdd83855d90204fc1cbce9f17216a1f416b8f9a49d339578ea29cd070ad"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/music.es.json",
+      "sha256": "1d371db54c0442b9cbd567339d2d0c02047e4893c92aac4b8d45df0dcc01d612",
+      "previousGitBlob": "c0a1d5cb7185d130519d9c5ddd779a13cf98de36",
+      "acceptedReleaseSha256": [
+        "1d371db54c0442b9cbd567339d2d0c02047e4893c92aac4b8d45df0dcc01d612"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/music.json",
+      "sha256": "52f77f4537abeb7bfbf1b2a77c8c5e267ff0b67437fc986aaf586e9099a16f75",
+      "previousGitBlob": "d9a7f01bdf18a2eabb83f31b56ef408acc4596ea",
+      "acceptedReleaseSha256": [
+        "d86b9bd2518f90b33326db6fa6d9ef040b9fa65aeba2bef8138fe26f603e31dc",
+        "52f77f4537abeb7bfbf1b2a77c8c5e267ff0b67437fc986aaf586e9099a16f75"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/nbpts_ens.json",
+      "sha256": "72cbd2cdf09cf5941257eb8080ffe2d6d1de2d127694642d1901ec7f0b57345b",
+      "previousGitBlob": "0326891affddf1e5d23df14b7519524ad2fe7301",
+      "acceptedReleaseSha256": [
+        "72cbd2cdf09cf5941257eb8080ffe2d6d1de2d127694642d1901ec7f0b57345b"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/nbpts_ens_portfolio.json",
+      "sha256": "45753e184c776e122be81e322e05de5c9174e88813f2bf141ce44484a4f303dd",
+      "previousGitBlob": "5aa5a71c35d58f49a73543529ad13c6f6c2b0937",
+      "acceptedReleaseSha256": [
+        "45753e184c776e122be81e322e05de5c9174e88813f2bf141ce44484a4f303dd"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/nbpts_gifted.json",
+      "sha256": "df1744d32a83a5e72926e224b3aabf7d8aee68e006cd379ec266f38dd75d204a",
+      "previousGitBlob": "7b31416bff0c309ffd20f54a1153b1eac530ac7d",
+      "acceptedReleaseSha256": [
+        "db9969781d69586157f487d9d601f8dfea01bb33b4af5394d79fe7b0f8eb7730",
+        "df1744d32a83a5e72926e224b3aabf7d8aee68e006cd379ec266f38dd75d204a"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/networking.json",
+      "sha256": "4af8ff1ddfc6480aee113d7500aa2afb65bb103db8987e0161cc657fbf765bc8",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "9f6ca4ae8378f6b54e594d8977a48a3de5db599ba6cff3dc6df71b87a5a436c4",
+        "614bc818c1eb9be5af500f1148dc160df93b75961f942fbc3bda8b93dc2586ee",
+        "4af8ff1ddfc6480aee113d7500aa2afb65bb103db8987e0161cc657fbf765bc8"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/ot.json",
+      "sha256": "9fcaec14edc2944e89567799e18b446bd883a88e140073219fd5381120956d04",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "488c177ced4c428095ea8e095d6552a8bcf6d994fb6a4ea7b0d058a5b02746a2",
+        "86fa2d72747bbe477f121c4006ca66d49ef7177c085f4d1baa5aaa88729e1bd1",
+        "9fcaec14edc2944e89567799e18b446bd883a88e140073219fd5381120956d04"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/patient_care_tech.json",
+      "sha256": "927a78aba07cc8bf41e75fb4f6c42e6fc1e2fbb3b1881d8edbf75cb554b53af3",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "d722c3e300fce14ab4f98fe6cf135229ba0ed9c3a05dd069a55c5b1ee52a007d",
+        "59b733e130121b04f279aacf45b158753e9ad9e7de56c6b23e132d6ea9f3b247",
+        "927a78aba07cc8bf41e75fb4f6c42e6fc1e2fbb3b1881d8edbf75cb554b53af3"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/patient_rights.json",
+      "sha256": "cfa42abe3fa8432f32262e2d0bb3fc082212ee69614746f44018ebdd16f7604c",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "886c890b2796d1c8ae0cb20e22358f4021270741ba6f5b7871d7ce6ac43bccf6",
+        "d865dfcc8db376f18a90c8dfee5d7ad2d35d8ffb7511af0071ab4fd09107b5ee",
+        "cfa42abe3fa8432f32262e2d0bb3fc082212ee69614746f44018ebdd16f7604c"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/patient_safety.json",
+      "sha256": "33dc57defeb3bec6e2a2b73b4395894224b9c51bb831d89e508e5b153c985fdb",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "946bcb74bee0d496bd8cf985b8ad0cb85f3294c267f439b9191dd368789f1b29",
+        "ff20df9dd2d675dfd143b483c75f545cc2fdf222fba2be2247c204298c00013a",
+        "33dc57defeb3bec6e2a2b73b4395894224b9c51bb831d89e508e5b153c985fdb"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/pharmacy_tech.json",
+      "sha256": "d2ab0aaebfd914cd697c516bfbfda113bc706402d733d37e48c2f1e59e6373eb",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "cc40478dcc70324e6eeb0b59df5c1dbab5402187e736759b3ff734cd1db9f835",
+        "ee77566baec2b4e5235408ce91983d352fb904ed5d736f4ad8c070f3caa27227",
+        "d2ab0aaebfd914cd697c516bfbfda113bc706402d733d37e48c2f1e59e6373eb"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/phlebotomy.json",
+      "sha256": "319676810191d0df204e965dc3f2cbeb1d0b409f3b63cc7ae2d625c28efc0b64",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "20b7a917a5978b7316bd3fa3dfdc8e00dc5938b341a5e85574cf544eeca8b052",
+        "430ad2ab2978f89fc3cceaa5b92c44155c27c69b1028bdbd838f6cf1e9880c2f",
+        "319676810191d0df204e965dc3f2cbeb1d0b409f3b63cc7ae2d625c28efc0b64"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/plumbing.json",
+      "sha256": "bb8468cfe00a7e7e8fdd876a3ab9398f0d3af8fa56e1aa311410f51f38da633a",
+      "previousGitBlob": "4e4bbfafb7f547c011f633aa9bfb0a26e7d0e47d",
+      "acceptedReleaseSha256": [
+        "bb8468cfe00a7e7e8fdd876a3ab9398f0d3af8fa56e1aa311410f51f38da633a"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/praxis5001.json",
+      "sha256": "3c0d3047a271be0ffccd5bc0f54fe497ebf510f9e671165321dabd2f960e9671",
+      "previousGitBlob": "52f769c8849057f396ab0a5bd1cf6b1283545e28",
+      "acceptedReleaseSha256": [
+        "3c0d3047a271be0ffccd5bc0f54fe497ebf510f9e671165321dabd2f960e9671"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/praxis5205.json",
+      "sha256": "1c0056aa3912e04feb4296fd6328ca15f800b56341c410223d2e24680fa698a6",
+      "previousGitBlob": "cbcba7ee5ee5b89e8bcd2b8e8917e1f99aef5a23",
+      "acceptedReleaseSha256": [
+        "35d93314aab92863a8aa4cfb2269f0e7ccb75cbed0c714f1a9dc1da64c7368c4",
+        "1c0056aa3912e04feb4296fd6328ca15f800b56341c410223d2e24680fa698a6"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/praxis5355.json",
+      "sha256": "6cc0157846d739179e61e10117b95ed5a498c4934522c1ac861672dee4c3d287",
+      "previousGitBlob": "5e47d10a51a0fd07c99e94f0e925f80c7757c848",
+      "acceptedReleaseSha256": [
+        "6cc0157846d739179e61e10117b95ed5a498c4934522c1ac861672dee4c3d287"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/praxis5358.json",
+      "sha256": "2e282ac16cb8391a37d87be547c89c0dcb2d544dc79a1b07d200a5cb2e82297e",
+      "previousGitBlob": "fbd543132bff37639f88dbf8a14feb380563158e",
+      "acceptedReleaseSha256": [
+        "2e282ac16cb8391a37d87be547c89c0dcb2d544dc79a1b07d200a5cb2e82297e"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/praxis5362.json",
+      "sha256": "4fd262ec588d6816af475f9b02b3b03716005f4aa2fe07d4f9d5485d66c716b2",
+      "previousGitBlob": "bf9f472aec2cbc4417179e34d2e990f7619f532f",
+      "acceptedReleaseSha256": [
+        "4fd262ec588d6816af475f9b02b3b03716005f4aa2fe07d4f9d5485d66c716b2"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/praxis5412.json",
+      "sha256": "560ed28805a61bbcf5c13c06336cd86d015d7ed7cba2f4332f97819f2b12f431",
+      "previousGitBlob": "dd9068c7a4a57d5962dc5db9739cc6888c43f736",
+      "acceptedReleaseSha256": [
+        "560ed28805a61bbcf5c13c06336cd86d015d7ed7cba2f4332f97819f2b12f431"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/praxis5752.json",
+      "sha256": "9113ac45f14c5507f712c58e099c34c65e45c94a61854f2c2043ecf1c2580cdd",
+      "previousGitBlob": "0d9025c78fd7373219523d1f9dce95bdaebde3c6",
+      "acceptedReleaseSha256": [
+        "9113ac45f14c5507f712c58e099c34c65e45c94a61854f2c2043ecf1c2580cdd"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/praxis_plt.json",
+      "sha256": "0d0ed26d9d772f3fc93339c49ba40d207ca8ecc56a99320115583df813e55387",
+      "previousGitBlob": "48d1a0a939a202aa57101ae9e79cdd1ee037b058",
+      "acceptedReleaseSha256": [
+        "0d0ed26d9d772f3fc93339c49ba40d207ca8ecc56a99320115583df813e55387"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/project_management.json",
+      "sha256": "618f12754b56b080120f67da0fe5effef94a3f445a9d6743a68d26a32aca148e",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "d83ae1a6f3079076f0ad8a25fbebd85e37d4a8dd5993d853455c95e364d8f89a",
+        "cff8f1b5c85fb034b7d9bccb91d1ef5798620223fdd30e0ab0dbb7e66d5b6d53",
+        "618f12754b56b080120f67da0fe5effef94a3f445a9d6743a68d26a32aca148e"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/pt.json",
+      "sha256": "eb0050f351814750ceaa66f604fbd4ff20a4afd631c8a14bb922db524f63b102",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "65948a2934a2cba9661b8fa8fc155c1cd6c6d263e1aee8db4a875c0b59defa3e",
+        "334d62a340498dc071e9b5f4456e0114e1ffbb4a8345cec8f4076aa0de85d7e4",
+        "eb0050f351814750ceaa66f604fbd4ff20a4afd631c8a14bb922db524f63b102"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/publishing.es.json",
+      "sha256": "bdda4b41332eae9bb4bd4428f5f99043403b5d6441a0c0669f944d45215b5b78",
+      "previousGitBlob": "a99e6fc660e79663a7eeb0509013e90146147287",
+      "acceptedReleaseSha256": [
+        "bdda4b41332eae9bb4bd4428f5f99043403b5d6441a0c0669f944d45215b5b78"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/publishing.json",
+      "sha256": "fa017293bebeef07d4fc761e1aead6928c73d494666d80f1d76177d0ad0dee57",
+      "previousGitBlob": "a0a8da1c5fd98f6043fef3b04c321cf36d905f24",
+      "acceptedReleaseSha256": [
+        "f734d667faf78a9139c703853c12b35315cf1f3961b94dd378145e33dd690c49",
+        "fa017293bebeef07d4fc761e1aead6928c73d494666d80f1d76177d0ad0dee57"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/respiratory.json",
+      "sha256": "105be4b5aa81be5776ba421d158f2b627c2a1a963b048ecc4d4cb0fc0b698921",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "232794ef5177cd73799d40b63a1911ed645149f666cc81a2bd5ba38574d13d9c",
+        "d8569fd4b3806b9d9363083be68b0377b2dcd969454aab98660d483c54f404cd",
+        "105be4b5aa81be5776ba421d158f2b627c2a1a963b048ecc4d4cb0fc0b698921"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/rn.json",
+      "sha256": "36407424745ca0a013044a8f1569413e20fcb4a900a31d5058393f3244d307ea",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "446c917b59fb07743b70cc1091679313b06b1691edae49330e994d6f5182d703",
+        "0eabba5e59fd2011fea0da2822a888b67b789698aeb7d5c407d843c41290adfe",
+        "36407424745ca0a013044a8f1569413e20fcb4a900a31d5058393f3244d307ea"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/rn_bsn.json",
+      "sha256": "24b2b8cee09c896268a414350bbca4471750fa188ebc6a775b40f7c02a9e06ed",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "b83b8002023b73190bf9eb12fca79c42c9bf336965f830ec8427bb273a0ad56d",
+        "494a3c0797cd5d9c923b1f3e3ed0fb060d77774e5b6dc558ea456e87f2ea2ebd",
+        "24b2b8cee09c896268a414350bbca4471750fa188ebc6a775b40f7c02a9e06ed"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/sat.json",
+      "sha256": "bc893926147aa19902ffea50698c093eff08511973fdbd002d1b641aa953f429",
+      "previousGitBlob": "186fa06739b2fe71843fffdcefb6e616a0d2188f",
+      "acceptedReleaseSha256": [
+        "0ca312da3e6015d8ef6dbc83704968e0556396b4176eff74992defccaa3a0fd3",
+        "bc893926147aa19902ffea50698c093eff08511973fdbd002d1b641aa953f429"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/small_biz_money.json",
+      "sha256": "f5dc6697dc60708881c69acea11702e717d7a637744fbe8d9302a7010cdbabd5",
+      "previousGitBlob": "74c8f4d2f6418be654c4f6a78ec4f818313d2474",
+      "acceptedReleaseSha256": [
+        "d68fdc97e5046ce67fe549d2b3bf4a1ccbe424fec2e6d1fa4729c5dcb3aa91a8",
+        "000321e2a191da3e6abe0a9e952ebfe18b61c832a2f28faa729e98a599db6211",
+        "f5dc6697dc60708881c69acea11702e717d7a637744fbe8d9302a7010cdbabd5"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/sterile_processing.json",
+      "sha256": "0cfb7c1cb29925a63edd7e6f0b007b53b777645fe25a2ed1002499baec5004b2",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "753c0b1019e6b9f5db039c8b4726e3abe4fbd2f4b52dd91d23c67ff8d74b76f6",
+        "964e2a969ed91965e18d2283d8848b19389fb7837a86365e7463cbc4a1b37d6e",
+        "0cfb7c1cb29925a63edd7e6f0b007b53b777645fe25a2ed1002499baec5004b2"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/surgical_tech.json",
+      "sha256": "57ef6670a6ad957a22051a6ec75476bc5404a54c4a22b39bbee208f23c7dd957",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "47972d57a5112ba2107276a119780c9b2075cb12646891fb7775f4f04758956c",
+        "e13c9118d7ed8db93d14be3b79575996cc67b5457e2c47142a6cf98540283cee",
+        "57ef6670a6ad957a22051a6ec75476bc5404a54c4a22b39bbee208f23c7dd957"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/taxes101.json",
+      "sha256": "d510abcaa9d4c2c203281cadeef1bd2509fc4f8484463b262deb0b69905eb9e7",
+      "previousGitBlob": "aa2a9e5021cb0a2147f38a35f584aa7e9496a391",
+      "acceptedReleaseSha256": [
+        "6c1a05c5f9645f2083fa15fe42cfaa15d26874c0680163e5d6a9c74eada6885a",
+        "f0d9ceb18d8312e5c9d5d9df6e041851ac5313e975050426ae8033e87f91acc2",
+        "d510abcaa9d4c2c203281cadeef1bd2509fc4f8484463b262deb0b69905eb9e7"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/utility.json",
+      "sha256": "9f7423e236347d9ae0ea49d9b729f5d67282442407e5e5cf3d52d6cfca6d024d",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "d78e9bbe612fc752402fd58c717f6f92df4250dae2776ab9c91cfccc9c18c810",
+        "9ce44f1bd8150c5fd2ff36d77774cc9290894417600986c4dd49041eba847e6f",
+        "9f7423e236347d9ae0ea49d9b729f5d67282442407e5e5cf3d52d6cfca6d024d"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/web_dev.json",
+      "sha256": "33423b0295ae3592385d6215d63614654b655927a4bb741e5f12bd2575156ead",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "764c3a886de820cabc530a3bc735c760ad5b42cd5fd8dbea9fbbcb952d3c5ad2",
+        "9929e8080ea1367291af2b99cc4045e61cb602c3332a127caa025c1098e7d8af",
+        "33423b0295ae3592385d6215d63614654b655927a4bb741e5f12bd2575156ead"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/welding.json",
+      "sha256": "d418cf571e7dccc9cc7caca6f3db28b9060c5ab2dc49baf717613e35f61eca04",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "538b23d081cf3c19b1e32e76b10a62c7847c9de6c137607ee7b90ae98a7f7d96",
+        "9b4fe3b1cdb623593be337041b42e933b88a533f884bc50039a1cf7092e27115",
+        "d418cf571e7dccc9cc7caca6f3db28b9060c5ab2dc49baf717613e35f61eca04"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/courses/workkeys.json",
+      "sha256": "6d0453b3cd3b1edde825b557405659c3485d850d56066db01ed5bde2aae66509",
+      "previousGitBlob": "34ae72b9f735c58fe010439a58789a983eb33ace",
+      "acceptedReleaseSha256": [
+        "6d0453b3cd3b1edde825b557405659c3485d850d56066db01ed5bde2aae66509"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/fonts/OFL-Fraunces.txt",
+      "sha256": "cd3384cafac6f2bddc3955273958a2e029f97027c8037ac539ef5744a77b579e",
+      "previousGitBlob": "1dd64787463c00cecd6ae6eb36585d0ec04131f3",
+      "acceptedReleaseSha256": [
+        "cd3384cafac6f2bddc3955273958a2e029f97027c8037ac539ef5744a77b579e"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/fonts/OFL-Inter.txt",
+      "sha256": "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345",
+      "previousGitBlob": "40589daa9de8bc96606292ea0be712ff0f0626eb",
+      "acceptedReleaseSha256": [
+        "3b0a5fca3d17942cde889069889dedbbbd075e9b599968c82a95f4d944e9b345"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/fonts/fraunces-latin-wght-normal.woff2",
+      "sha256": "7f9d191d999336d3b9790afa72e1358e50a13b06d4f289341e92a311967a80f9",
+      "previousGitBlob": "32e1ccc852fdd25f4aaf8822584fe643c1cbf667",
+      "acceptedReleaseSha256": [
+        "7f9d191d999336d3b9790afa72e1358e50a13b06d4f289341e92a311967a80f9"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/fonts/inter-latin-wght-normal.woff2",
+      "sha256": "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62",
+      "previousGitBlob": "d15208de03cd1ad7c5199f0a0ce915fe841e4722",
+      "acceptedReleaseSha256": [
+        "3100e775e8616cd2611beecfa23a4263d7037586789b43f035236a2e6fbd4c62"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/icon-192.png",
+      "sha256": "2ae2d4e26ee605a6937cbdf71f9304051ab984ae5812c24b77f3e4bbf987b2b8",
+      "previousGitBlob": "08bf3c218adc411a937fb67feb42870a55a9f45e",
+      "acceptedReleaseSha256": [
+        "2ae2d4e26ee605a6937cbdf71f9304051ab984ae5812c24b77f3e4bbf987b2b8"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/icon-512.png",
+      "sha256": "de81f3140adedb1ab9f2da71ebd6cba84beae69c6e040600f19546c7312b2d29",
+      "previousGitBlob": "de177ef88db9e46fc3ea524f1645c32b1752269d",
+      "acceptedReleaseSha256": [
+        "de81f3140adedb1ab9f2da71ebd6cba84beae69c6e040600f19546c7312b2d29"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/icon-maskable-512.png",
+      "sha256": "a6d7637025af300f33dbe10e0d805150415241d6792674680fa0669662f8f0a3",
+      "previousGitBlob": "f31c8dfeebe43e5d39bf028388da4d8b08b9ee72",
+      "acceptedReleaseSha256": [
+        "a6d7637025af300f33dbe10e0d805150415241d6792674680fa0669662f8f0a3"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/icon.svg",
+      "sha256": "68247a99518b9a7578929422840b2bb39dca16ea7c61ac04fcd9bfaa4bc582cd",
+      "previousGitBlob": "e207fd2bea7f758fae42c877387adc04ad4bdb19",
+      "acceptedReleaseSha256": [
+        "68247a99518b9a7578929422840b2bb39dca16ea7c61ac04fcd9bfaa4bc582cd"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/index.html",
+      "sha256": "292c042aff9d808c1ed8ee54a58aed832985bc9ac824eb5e9c0a24db590a7c91",
+      "previousGitBlob": "0f6a4d86d16fa5727121633323dc5b00ed98b634",
+      "acceptedReleaseSha256": [
+        "76168cca4bacc8064d5fe11db40d542f72c5e0ef9d92d44d6a9d79c978c7ddcf",
+        "486db1ab664596b7ab3ad15a175c749552c73528de600e2bd3d4cb2b9f63448f",
+        "4a22230869cd18516e2a228ff1b83c15a1a967accf0be7f0c86e3407127110e3",
+        "689fbfac54cabca873fce354dafda5943dd20250599875d0abb576e96430b027",
+        "292c042aff9d808c1ed8ee54a58aed832985bc9ac824eb5e9c0a24db590a7c91"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/languages/ar.json",
+      "sha256": "48fd4900049723463d5e63769b0a68ed7ecf405c9917805bfe262f2ec272b527",
+      "previousGitBlob": "5d0c73e3a0af6d193aef2f747a0fdb087f1e64b7",
+      "acceptedReleaseSha256": [
+        "48fd4900049723463d5e63769b0a68ed7ecf405c9917805bfe262f2ec272b527"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/languages/de.json",
+      "sha256": "1eadd1dc529ded5f901c3f9d155d91553b5cfc2e1b8813056ded7fbf76209362",
+      "previousGitBlob": "309bba2fd40f827c1f59eab7f056288c9129a343",
+      "acceptedReleaseSha256": [
+        "1eadd1dc529ded5f901c3f9d155d91553b5cfc2e1b8813056ded7fbf76209362"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/languages/en.json",
+      "sha256": "a0b376250e4a809a28039981b9544c7e2787ea841a53dea6f85bbf62699649c9",
+      "previousGitBlob": "df1e13f69d44e32bd7feae1eb0bb5e19e3a2cd90",
+      "acceptedReleaseSha256": [
+        "a0b376250e4a809a28039981b9544c7e2787ea841a53dea6f85bbf62699649c9"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/languages/es.json",
+      "sha256": "8608172d6a04f685dcf26ee892f635fc531177532b7f202f600448c088238725",
+      "previousGitBlob": "54da5948abc6d7941e198edfcd45e5c0b73d8219",
+      "acceptedReleaseSha256": [
+        "8608172d6a04f685dcf26ee892f635fc531177532b7f202f600448c088238725"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/languages/fr.json",
+      "sha256": "02bec9cd64ff32b1f5da9b6951fe7edba04061e8ec26f6cf0290f8fb77481c57",
+      "previousGitBlob": "033f2c1463e277927531639ae2029fbca7d4abe2",
+      "acceptedReleaseSha256": [
+        "02bec9cd64ff32b1f5da9b6951fe7edba04061e8ec26f6cf0290f8fb77481c57"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/languages/ja.json",
+      "sha256": "1f667df39b7863e1c029117542c21bdee4426a8a5f80e0cd5f0c128c401b3891",
+      "previousGitBlob": "a93897e3925f2009c9fcdeec2f4c6e0a989f9c37",
+      "acceptedReleaseSha256": [
+        "1f667df39b7863e1c029117542c21bdee4426a8a5f80e0cd5f0c128c401b3891"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/languages/ko.json",
+      "sha256": "4a9be864bfde7e14e2054ab26ddb9e1aab2e22d0de61a8ea0e7188451ace7638",
+      "previousGitBlob": "e633a599b10f1a8603d16cc873a3d1c985370609",
+      "acceptedReleaseSha256": [
+        "4a9be864bfde7e14e2054ab26ddb9e1aab2e22d0de61a8ea0e7188451ace7638"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/languages/pt.json",
+      "sha256": "3952066ce31f3a393b0a6aebcb8daee9ada2ab6f94e8fd338837066dc7a5581d",
+      "previousGitBlob": "76203edd2f74f69a256126cfd0a695c05639e402",
+      "acceptedReleaseSha256": [
+        "3952066ce31f3a393b0a6aebcb8daee9ada2ab6f94e8fd338837066dc7a5581d"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/languages/zh.json",
+      "sha256": "e16ae633c97b7ca9ffce153f984583b7bf224ebcdc2ccae3c03bb5dcf632bba2",
+      "previousGitBlob": "e87fc14a40b3a3a585724f16e56bdee76e2e6b60",
+      "acceptedReleaseSha256": [
+        "e16ae633c97b7ca9ffce153f984583b7bf224ebcdc2ccae3c03bb5dcf632bba2"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/manifest.json",
+      "sha256": "e2492bbbd831d1367a77fa7722a04cc66155536f4b29004f42353c2b17a565c2",
+      "previousGitBlob": "5c07e837e7eb2cad696eeb1a9429929102da2e46",
+      "acceptedReleaseSha256": [
+        "e2492bbbd831d1367a77fa7722a04cc66155536f4b29004f42353c2b17a565c2"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/media.json",
+      "sha256": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "previousGitBlob": "0967ef424bce6791893e9a57bb952f80fd536e93",
+      "acceptedReleaseSha256": [
+        "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/media/intros/README.txt",
+      "sha256": "77f4d740131f9fedf3941a1e8f4ffcfbb72d035e078132f0ab4c87f286fd7b1a",
+      "previousGitBlob": "a10e1f9e51f117e514916bed6ecb833505abcb67",
+      "acceptedReleaseSha256": [
+        "77f4d740131f9fedf3941a1e8f4ffcfbb72d035e078132f0ab4c87f286fd7b1a"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/sw.js",
+      "sha256": "f321141e235c89b668a91a2c204bddc08768f15e7e616bf76e280f70fb765ebc",
+      "previousGitBlob": "e06a7a6b1656a3cc0b65536ae15ee90c95cdc655",
+      "acceptedReleaseSha256": [
+        "ce44353607db0b35eb9d5b3a16cdfc427f7209b438be7396bf7907021a7bcaa3",
+        "e9dbb96468ecc324771a954bf4cfd3e28adbe9c7d123a443ff756ed92be72c6e",
+        "2b914948eff21cf2062bbc282ba5ab93045c3cd77942ca07069f4c1eabc0254c",
+        "1e756e7d832b908e95ee82b4c14fd7ea122eba1e884db2ed706b9b59d63f66e8",
+        "f321141e235c89b668a91a2c204bddc08768f15e7e616bf76e280f70fb765ebc"
+      ],
+      "change": true
+    },
+    {
+      "path": "learn/welcome.html",
+      "sha256": "2fbd7c22754e2ce3219b5901de1dd049328ccba69197ef79bba19fd461816f6a",
+      "previousGitBlob": "2c445e533814869a04afb1999b05d85770e16f98",
+      "acceptedReleaseSha256": [
+        "f2935e64512ff50ce7ef66296bc12d703c8d4231bdcc8b2cac0dffd812f5d5c6",
+        "d990e965260a6c51b91ebc3464d3dc61f158ae3c7aae825e67b374eb113c9b85",
+        "2d5c7d947b40f8116bb784d9adf56cc5654d72fead6a977a3be4d8bf3a913779",
+        "2fbd7c22754e2ce3219b5901de1dd049328ccba69197ef79bba19fd461816f6a"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/ACCOUNT-SUPPORT.md",
+      "sha256": "9a84bd79f1f7f965b50101da089c96d779a757963aba2adf87c70a47ae3f5d37",
+      "previousGitBlob": "ea1dc2fffbb07a9e9804fbdd91bd3e565937d997",
+      "acceptedReleaseSha256": [
+        "9a84bd79f1f7f965b50101da089c96d779a757963aba2adf87c70a47ae3f5d37"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/COURSE-STANDARD.md",
+      "sha256": "3f1267d951a4dfbc3a4d8be249bbb21e2f790bfc84f63c97da1c555ad1787194",
+      "previousGitBlob": "c87f769befbd495ea39404a8b8f73eb64445e63e",
+      "acceptedReleaseSha256": [
+        "734cf483c4b2cddc37fd8b6aa5993c0b4aaaddd21c638ca8347dfea3f4aa9962",
+        "3f1267d951a4dfbc3a4d8be249bbb21e2f790bfc84f63c97da1c555ad1787194"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/ITEM-QUALITY.md",
+      "sha256": "ddc32ff389edd6d24836dfe280334ac09090cd0d128853e03e633892ce1a96d2",
+      "previousGitBlob": "0d8ee5bcaacda699f66b36d5b76e1b3090be3fb4",
+      "acceptedReleaseSha256": [
+        "ddc32ff389edd6d24836dfe280334ac09090cd0d128853e03e633892ce1a96d2"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/README.md",
+      "sha256": "5d2d889a075b53e88b79788c65f830074c531829847c270412aec010dcd3d21a",
+      "previousGitBlob": "e3ac16d72c9536146fe54ec21cc4c65850ef97ca",
+      "acceptedReleaseSha256": [
+        "5d2d889a075b53e88b79788c65f830074c531829847c270412aec010dcd3d21a"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/SAFETY.md",
+      "sha256": "55f367e45b0e53c270da1a8fd546f6c9b34089329691708560e984fb3ec355d7",
+      "previousGitBlob": "f1677a41bc6d543f303c6400959234584f0d3f9b",
+      "acceptedReleaseSha256": [
+        "55f367e45b0e53c270da1a8fd546f6c9b34089329691708560e984fb3ec355d7"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/aids.js",
+      "sha256": "430470c61a4821f150cb78bea98c90a7d32e5417e88f137afb24d179806383cd",
+      "previousGitBlob": "34e61dd837afada28289b7d2377285ee856f52f4",
+      "acceptedReleaseSha256": [
+        "430470c61a4821f150cb78bea98c90a7d32e5417e88f137afb24d179806383cd"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/app.js",
+      "sha256": "48dcfb01a3a0f98a9fdb290ce7a86e1f6087ed05605b9f9eb5352d374f5b065c",
+      "previousGitBlob": "a464488c985e04f2669af5137b4e004fb85f2874",
+      "acceptedReleaseSha256": [
+        "0836b8b00e340d9da07bb86c9f7f4bbd3e79f85d533259deabb6e0df4fda394e",
+        "9477272406aea92dca97367d03f71b96b8c3769bb36f7f55051e7fcd5edb565a",
+        "baae369b647a5b56553bbc5f33869def7437b4806d9a34e4a5264838378a0a0a",
+        "48dcfb01a3a0f98a9fdb290ce7a86e1f6087ed05605b9f9eb5352d374f5b065c"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/art.js",
+      "sha256": "4b7e9a1bbff058648b17c2a3b26f92ff1d82420e3be12285d91867fe316eab82",
+      "previousGitBlob": "b1db9fa4bc4bf1952030a6ad260f7c18c4abc466",
+      "acceptedReleaseSha256": [
+        "4b7e9a1bbff058648b17c2a3b26f92ff1d82420e3be12285d91867fe316eab82"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/brand.css",
+      "sha256": "2c1468b8ec5c37913a69ff7a9d318b3a8a6e733838183282fe183fb13154dbfe",
+      "previousGitBlob": "742dcf135a7f9da6906e77fdf8ac20d16eb59ea8",
+      "acceptedReleaseSha256": [
+        "2c1468b8ec5c37913a69ff7a9d318b3a8a6e733838183282fe183fb13154dbfe"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/brand.js",
+      "sha256": "305b10eca8a53d58c8c44d49a9eaf1f9fd2bbf92abb42d1a51ae98d64817eb39",
+      "previousGitBlob": "96ff99c288dbe4a147200443dc680d9bfe135648",
+      "acceptedReleaseSha256": [
+        "305b10eca8a53d58c8c44d49a9eaf1f9fd2bbf92abb42d1a51ae98d64817eb39"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/buildpage.py",
+      "sha256": "d46219159aba072ce3d25c5e0232c1441e33d8a2d2037e4e8adc8c27ea5bbd0c",
+      "previousGitBlob": "5ba381f57110cccc9e4c4392ab1ee16264251983",
+      "acceptedReleaseSha256": [
+        "1f62dc1f17abc4d3a94f2b22470757eea3a95198b3c49b664a8d3e6e1aee5a74",
+        "d46219159aba072ce3d25c5e0232c1441e33d8a2d2037e4e8adc8c27ea5bbd0c"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/campus.js",
+      "sha256": "99f98c3e95729e7b5755a3ee80d08d5b5ee70bd6681d26b50cd0d8b66d0861dc",
+      "previousGitBlob": "6cd46f5df18839ff8a51f4042f51480ee55355b8",
+      "acceptedReleaseSha256": [
+        "99f98c3e95729e7b5755a3ee80d08d5b5ee70bd6681d26b50cd0d8b66d0861dc"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/careerquiz.js",
+      "sha256": "4e6bf32119c9ae34d2d45995bb740fcd8c02eff6fc6e2f965e09fc4ac8e639e3",
+      "previousGitBlob": "d1c65ad21b59fc95a1220e5e58226ebccf0e23fb",
+      "acceptedReleaseSha256": [
+        "4e6bf32119c9ae34d2d45995bb740fcd8c02eff6fc6e2f965e09fc4ac8e639e3"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/catalog.py",
+      "sha256": "abdc6ce0d50ed8a2cd5968565dd3579f3341b03a26cc7c7bf71d9806c3f023ef",
+      "previousGitBlob": "2accef5d1604187f27e1acbc77060d760e8f481a",
+      "acceptedReleaseSha256": [
+        "abdc6ce0d50ed8a2cd5968565dd3579f3341b03a26cc7c7bf71d9806c3f023ef"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/cert.js",
+      "sha256": "189a8e20b5e8049ea1ac9510ca8ed152a16c21c2abdfd48c7e83b953a41babdc",
+      "previousGitBlob": "a1b4d2b4bd065c6137f12768bb12f0476064caca",
+      "acceptedReleaseSha256": [
+        "189a8e20b5e8049ea1ac9510ca8ed152a16c21c2abdfd48c7e83b953a41babdc"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/charts.js",
+      "sha256": "dda66aa279e16377c4e4c6a7d7f45c4e88808f6a8e30e06b483ca482e361e01c",
+      "previousGitBlob": "e15068a912d541430a19b19b115ea677014356b6",
+      "acceptedReleaseSha256": [
+        "dda66aa279e16377c4e4c6a7d7f45c4e88808f6a8e30e06b483ca482e361e01c"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/civil.js",
+      "sha256": "67edb09e28314a1282a7d772884a3244b0e75fd28efa6c663489a395bddb32a8",
+      "previousGitBlob": "919caedae16e43c365598f9a1272e65547586a11",
+      "acceptedReleaseSha256": [
+        "67edb09e28314a1282a7d772884a3244b0e75fd28efa6c663489a395bddb32a8"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/classkit.js",
+      "sha256": "607fb479cd086e9bf0b8456f0c15fc2c8a93dd60f896b6cc9b3f14e52f738440",
+      "previousGitBlob": "a6167190c9cca0151ec626a3cf05951bbe89e745",
+      "acceptedReleaseSha256": [
+        "607fb479cd086e9bf0b8456f0c15fc2c8a93dd60f896b6cc9b3f14e52f738440"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/classroom.css",
+      "sha256": "ab41b1ba84fef951034d0990b8c7189c5ac94e01838295464780524f021ae239",
+      "previousGitBlob": "0042b1c6f06b34315847e2af2cfcd48e0c05a8e1",
+      "acceptedReleaseSha256": [
+        "ab41b1ba84fef951034d0990b8c7189c5ac94e01838295464780524f021ae239"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/classroom.js",
+      "sha256": "5148cfd5d9748321fdf8495df544724054bec09e5c6e7106585e0ccefb754158",
+      "previousGitBlob": "18371a2d600eae4e47a8f716682dc56a1d9c5511",
+      "acceptedReleaseSha256": [
+        "5148cfd5d9748321fdf8495df544724054bec09e5c6e7106585e0ccefb754158"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/cloud.js",
+      "sha256": "1a887ac44a14187d63ba8f82e29c7225de4de72a7bb132009cd170a686e1cd38",
+      "previousGitBlob": "f0f697e84b7a2783de1fcd8f7f650007ea455f06",
+      "acceptedReleaseSha256": [
+        "00e7318f87157e9b93e26e176d3e5e4f23145e2c75518f9eda0c5ecc6cd99238",
+        "1a887ac44a14187d63ba8f82e29c7225de4de72a7bb132009cd170a686e1cd38"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/coach.js",
+      "sha256": "565062cdd1e189777199414a9434458c87d542ab551cceae18301809a87dfbab",
+      "previousGitBlob": "3348073aa81abff4ff533da2048fe5b0a94f1ec1",
+      "acceptedReleaseSha256": [
+        "565062cdd1e189777199414a9434458c87d542ab551cceae18301809a87dfbab"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/data.js",
+      "sha256": "9819ef1b4db557ccb6e12cfa830dd41dafb22f9357500bd40026a48cbcdecd19",
+      "previousGitBlob": "ae827a0ab6a001bd3102be660c7af68fb135138c",
+      "acceptedReleaseSha256": [
+        "9819ef1b4db557ccb6e12cfa830dd41dafb22f9357500bd40026a48cbcdecd19"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/device.js",
+      "sha256": "60f3e552b93d4f5c67d9ddd87b958af92d0669fd8f8fae20f005206ee3277fa5",
+      "previousGitBlob": "12f62b61a7f5d6c797277e47f7e4ec7b46b7b318",
+      "acceptedReleaseSha256": [
+        "07f0b5699cb73221c249b6fd5f7cdf0896af4df57fc2c2069500f6c76f93bb64",
+        "6a2c8665c584d6b1a3d55aa82142eee423a8b09cd059d350c6cc73a5f6ce6e5b",
+        "60f3e552b93d4f5c67d9ddd87b958af92d0669fd8f8fae20f005206ee3277fa5"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/district.js",
+      "sha256": "86185d7a1cb982d01c6c1543639fc77d09ff725e10f6586468e4ad4483ae555c",
+      "previousGitBlob": "4da47eabb349fcc0942066ce9fb1e376609b5959",
+      "acceptedReleaseSha256": [
+        "86185d7a1cb982d01c6c1543639fc77d09ff725e10f6586468e4ad4483ae555c"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/enroll.css",
+      "sha256": "58323917d7649e249b36ca6534bc6b52e4a8668f153dac246205f41a687c6022",
+      "previousGitBlob": "2032c1f03a7fd6922b071f549fd2c3a5c4ebe2c2",
+      "acceptedReleaseSha256": [
+        "58323917d7649e249b36ca6534bc6b52e4a8668f153dac246205f41a687c6022"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/enroll.js",
+      "sha256": "0aeeeba8df14c97a6ecbcac23badfd463f7ae804f2c897d33ae783bf84848bd4",
+      "previousGitBlob": "d6300c17fdf3f01511670998ba12103cffe23b98",
+      "acceptedReleaseSha256": [
+        "0aeeeba8df14c97a6ecbcac23badfd463f7ae804f2c897d33ae783bf84848bd4"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/es_build.py",
+      "sha256": "012e9de273500e4327704d049238722367eda15972382099ca8bd65e8d415826",
+      "previousGitBlob": "28dcbff8f63470e1001955c21ae66c32b4abe84d",
+      "acceptedReleaseSha256": [
+        "012e9de273500e4327704d049238722367eda15972382099ca8bd65e8d415826"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/ets_scores.py",
+      "sha256": "0cc148ace53f03685d9ed236299be6f45347d4e58d73c4a721a41d7fcc79ac59",
+      "previousGitBlob": "a4f0efa321ff60fc5d0b00aeac214d90a1eae1fa",
+      "acceptedReleaseSha256": [
+        "0cc148ace53f03685d9ed236299be6f45347d4e58d73c4a721a41d7fcc79ac59"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/evidence.json",
+      "sha256": "8c78b0835a6571836fd8e82e11a7ab8795af49a9ae025a318bf6a26ec3a8c117",
+      "previousGitBlob": "6aef6a00efd74b8c83d3c2977c705399414da008",
+      "acceptedReleaseSha256": [
+        "c10cbdf9b4d985fbd1e5870323a0dbe2657814651a9361f1840e8cc8d30d11e3",
+        "8c78b0835a6571836fd8e82e11a7ab8795af49a9ae025a318bf6a26ec3a8c117"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/exam.js",
+      "sha256": "5603e0a9397fa9aedefba033825f3a54902120c462e8850f20adecba09dc9d84",
+      "previousGitBlob": "a26e74416df88d8fd6f288900e6f55cebf344777",
+      "acceptedReleaseSha256": [
+        "5603e0a9397fa9aedefba033825f3a54902120c462e8850f20adecba09dc9d84"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/excellence.css",
+      "sha256": "fa48297e6f2c5b53a740da2afe97474c4922db44ffb11c0dd4370f17f28c455a",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "33b34627e69baf5e42caa35b0986cf4f3fe0c8518d1933dcd498282797e938b0",
+        "b33527f897f239e6c61e563c1eb45d59690e57d0d8b33d3058899784aea51751",
+        "e0bb5cbdb0be9c850fa4f2872a81360f0d0e9e62561e95e1a0572aaa468cee90",
+        "fa48297e6f2c5b53a740da2afe97474c4922db44ffb11c0dd4370f17f28c455a"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/excellence.js",
+      "sha256": "da9e6f8e3c1133e64ef7cfd2c7f15c6346564fd38e8b25a7a5fe0bd34970df5e",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "9597f7c4586a83b1f90ddff42591eedd7971f92677ca95be47464eed788fd5d0",
+        "4d84ffa200d77f3a6ef3e7db01f605c9600ac9be9dc264537582ac4b5ee38b55",
+        "415ea4c874a0d5b8737af2984320e9aacf538a01689849b3dc6ba8df38f49dce",
+        "da9e6f8e3c1133e64ef7cfd2c7f15c6346564fd38e8b25a7a5fe0bd34970df5e"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/finance.js",
+      "sha256": "e33262c914252bd74da612fd5ea0b1a010cde7e05af69dbb8b1cd4f32a3988b2",
+      "previousGitBlob": "d325a8b1c7b998e746a3591083927e0170b8debc",
+      "acceptedReleaseSha256": [
+        "e33262c914252bd74da612fd5ea0b1a010cde7e05af69dbb8b1cd4f32a3988b2"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/games.css",
+      "sha256": "5985c034a667383b772264c05700a590a65e66afe21a56efce5b6100669a65a0",
+      "previousGitBlob": "b20f6d77e61197303635c41b6819fa3cc2ac670c",
+      "acceptedReleaseSha256": [
+        "5985c034a667383b772264c05700a590a65e66afe21a56efce5b6100669a65a0"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/games.js",
+      "sha256": "1f88797664ba02e1d7dce786ba231637a95f2ff6afe290c8015046bb40276d78",
+      "previousGitBlob": "f4d0ac0fe2426a5b17ade49d87dcda7607cef448",
+      "acceptedReleaseSha256": [
+        "1f88797664ba02e1d7dce786ba231637a95f2ff6afe290c8015046bb40276d78"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/greet.js",
+      "sha256": "f0c433984f183d680847e51e369f74d8f338e3fc8178c3358120d31ddc6a7aea",
+      "previousGitBlob": "587e9fc3f4dbdbf030d6fa1f19ca649cf2e36275",
+      "acceptedReleaseSha256": [
+        "f0c433984f183d680847e51e369f74d8f338e3fc8178c3358120d31ddc6a7aea"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/guide.js",
+      "sha256": "08bb39cba8d43c5f125f700dc70d999f6233efefbc2e9439bf3ec12df1ba104b",
+      "previousGitBlob": "c0999cf09b8e39807ef3b9afd02462e0a01f1c15",
+      "acceptedReleaseSha256": [
+        "08bb39cba8d43c5f125f700dc70d999f6233efefbc2e9439bf3ec12df1ba104b"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/help.js",
+      "sha256": "d6a51963adca46485c5f8394834561e07bd6fc8e02ef96f4ec81a373df2fc58c",
+      "previousGitBlob": "f36e1c74f94f2aa46576152c3d801b40eac22af0",
+      "acceptedReleaseSha256": [
+        "d6a51963adca46485c5f8394834561e07bd6fc8e02ef96f4ec81a373df2fc58c"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/helpdesk.css",
+      "sha256": "89b61aea11cd73969ebd58d303ad3794929e632b54fa441cc66a8df75aafc2f6",
+      "previousGitBlob": "881a6327100ddbcc4178251e66d4a19d3cfdb4b6",
+      "acceptedReleaseSha256": [
+        "89b61aea11cd73969ebd58d303ad3794929e632b54fa441cc66a8df75aafc2f6"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/helpdesk.js",
+      "sha256": "c8fbd9a9fe479e5affcd17068dbd6b8633ef289e271859b0b55ebaaf34051302",
+      "previousGitBlob": "6c7547b817d730fa8502a88c12660ed2becc82c8",
+      "acceptedReleaseSha256": [
+        "f022969ab2edcad40c1dac7afa282061b2d610bd55e8e92d6adb82ab5a38f823",
+        "9a59c82ef3ebf3f44de0489c13bde7f274154cc537e3daf8d389f384d6e51ecf",
+        "c8fbd9a9fe479e5affcd17068dbd6b8633ef289e271859b0b55ebaaf34051302"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/homeschool.js",
+      "sha256": "bcfffa679376908059528104386e59688c8f8d36c91d9aa78bdaaec0ccb348b4",
+      "previousGitBlob": "876607686b33929ad20d980ea34039687d571bb2",
+      "acceptedReleaseSha256": [
+        "bcfffa679376908059528104386e59688c8f8d36c91d9aa78bdaaec0ccb348b4"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/i18n.js",
+      "sha256": "69c5a86c837b667eb2e72ee0b1dd07f2c6262efc61ffa8cae60b75c410f41a86",
+      "previousGitBlob": "648545bf653e8f5aeb0101cdf760a8e3346925d3",
+      "acceptedReleaseSha256": [
+        "d87211e1e8446184879e59b60e69007de148fefb591d5da1adc5b72cf7db7075",
+        "69c5a86c837b667eb2e72ee0b1dd07f2c6262efc61ffa8cae60b75c410f41a86"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/info.js",
+      "sha256": "f4812e6a35ee89309fca07dff5d4650461d453177a98aa6ea066f66ab0685a28",
+      "previousGitBlob": "d0a0070bbf62821dd10a8caff72b3563b718ff24",
+      "acceptedReleaseSha256": [
+        "f4812e6a35ee89309fca07dff5d4650461d453177a98aa6ea066f66ab0685a28"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/instructor.js",
+      "sha256": "c80b919311c2f1637be437439b5f1ef39be6abcf6b1490eeb42afc0a05426414",
+      "previousGitBlob": "42460b3d6d8b5b84535fd6e40ee78dcf5fe31571",
+      "acceptedReleaseSha256": [
+        "c80b919311c2f1637be437439b5f1ef39be6abcf6b1490eeb42afc0a05426414"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/intro.js",
+      "sha256": "c74dbfb242f814a328fa428ab25030cf23f6540d202881b7182cff3fc0875d03",
+      "previousGitBlob": "3654155beede60c86d66f91e79d72dfa5d31f75b",
+      "acceptedReleaseSha256": [
+        "c74dbfb242f814a328fa428ab25030cf23f6540d202881b7182cff3fc0875d03"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/langs.py",
+      "sha256": "d93d4fd6d5a891e51de75decda68b894c6e79ced57a673eb7aae1522049bab01",
+      "previousGitBlob": "faceb1bdbe72d4d3b1b9a1b501c961700f046640",
+      "acceptedReleaseSha256": [
+        "d93d4fd6d5a891e51de75decda68b894c6e79ced57a673eb7aae1522049bab01"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/languages.css",
+      "sha256": "e3838741e667ac49a5d76712d77f2301081757d6385306bec9ffe7c8858a21f7",
+      "previousGitBlob": "1392b94be160b6ed2200026f21ea20743ab49272",
+      "acceptedReleaseSha256": [
+        "e3838741e667ac49a5d76712d77f2301081757d6385306bec9ffe7c8858a21f7"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/languages.js",
+      "sha256": "7963bd6af84b7e43a0a8a8ae20b4382b9d1608da7d2ea136021bdcb15c1a06d8",
+      "previousGitBlob": "887210bf161431d7de6559ea13921bf16a8e321c",
+      "acceptedReleaseSha256": [
+        "e1e9a8a9cdb7fdb4700b28f4a7727e0a3abf1a6236b1b403d9a3b7dbe769de4a",
+        "3bec5dfaccd1523abf2db21f1a291f810bb54185f6c5a238f86c6f81d6c6898c",
+        "7963bd6af84b7e43a0a8a8ae20b4382b9d1608da7d2ea136021bdcb15c1a06d8"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/lessonvideo.js",
+      "sha256": "51835df7d05904a3580501818418476c28f24c84d1f32ac7fff342dccb48d345",
+      "previousGitBlob": "e941bb23c70f800f60b2f904fdef78265a2470af",
+      "acceptedReleaseSha256": [
+        "88d7c55f378e2c22835338fd4b53869f1b96664727ee411a3de62b3738fc8552",
+        "d41f1e7a011823bde963b266d99adc5fa780c9c9a44dcae8ea7fa0c7f352faf1",
+        "51835df7d05904a3580501818418476c28f24c84d1f32ac7fff342dccb48d345"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/mastery.js",
+      "sha256": "6a700584cef0fac183fc8c4166335e99ee0ac802de1ec6207450215631361a80",
+      "previousGitBlob": "e233fd0bf2c5a2a8bebb25dd7a38fcc8a87fb04b",
+      "acceptedReleaseSha256": [
+        "6a700584cef0fac183fc8c4166335e99ee0ac802de1ec6207450215631361a80"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/media-excellence.js",
+      "sha256": "2981093fa54fe0bfa582b4c878ce80b3f35ef895b5e78bb89f96d435236a7899",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "2981093fa54fe0bfa582b4c878ce80b3f35ef895b5e78bb89f96d435236a7899"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/media.js",
+      "sha256": "d80d1942b4eb921d30adbbc4bb039ad6b64c27b0086bc75575ad46df1140d063",
+      "previousGitBlob": "eae39267ba4df857c764cb77f60f86bfd7e946e5",
+      "acceptedReleaseSha256": [
+        "19f0d0e1bb8cf1d9982cdbb07d80c2580f8699a88694d9ad7970e5f03abbbfa1",
+        "d80d1942b4eb921d30adbbc4bb039ad6b64c27b0086bc75575ad46df1140d063"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/merge.py",
+      "sha256": "8591cc52355e25eb6195684e83a4b6fd71e2cb92b7ce1842a6404ea3b8b16677",
+      "previousGitBlob": "0b825f7516b4042695c7d4c1e688a7bc33abdedf",
+      "acceptedReleaseSha256": [
+        "8591cc52355e25eb6195684e83a4b6fd71e2cb92b7ce1842a6404ea3b8b16677"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/offline.js",
+      "sha256": "f7e964bce4255fddeb2a79d33dc078b38ef3bdff4e42cbc4ce1b73388cbd1994",
+      "previousGitBlob": "24b25ca00848ee4d06bb104b8db8417cc5bf68a6",
+      "acceptedReleaseSha256": [
+        "f7e964bce4255fddeb2a79d33dc078b38ef3bdff4e42cbc4ce1b73388cbd1994"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/pack.js",
+      "sha256": "799c756dd38a9a57a6f019a1f37f104a4a77592616bac300394dae9dedde94cd",
+      "previousGitBlob": "17338fbe5b2ff675d5852849ba58a0f33b1f8427",
+      "acceptedReleaseSha256": [
+        "799c756dd38a9a57a6f019a1f37f104a4a77592616bac300394dae9dedde94cd"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/pictures.css",
+      "sha256": "1d44d19145a5ff00fc5e3224ddc57abe9a66507081c980bdc299664e77560b6e",
+      "previousGitBlob": "598d5966ddbdc0a9a2545f0bf67790ef91e63b9f",
+      "acceptedReleaseSha256": [
+        "1d44d19145a5ff00fc5e3224ddc57abe9a66507081c980bdc299664e77560b6e"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/pictures.js",
+      "sha256": "9ddde0587c6c8aeed9885b4b2246bb29b075b8da4f8e24a9f3aecdc668dc1b2b",
+      "previousGitBlob": "e173fd686c21ece4b28a036c2e624a27e8673b3c",
+      "acceptedReleaseSha256": [
+        "9ddde0587c6c8aeed9885b4b2246bb29b075b8da4f8e24a9f3aecdc668dc1b2b"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/plans.css",
+      "sha256": "7eae97d0e135219c49eaa269ece79091527b33dcb656858efe30c133af0411e7",
+      "previousGitBlob": "ff5b25bf4bbdc27db3f6cb78ca69d9ee793d12f0",
+      "acceptedReleaseSha256": [
+        "7eae97d0e135219c49eaa269ece79091527b33dcb656858efe30c133af0411e7"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/plans.js",
+      "sha256": "72cfd03cb3a2b393f06f7808ecb18262e3a169351e5a27a520feaf2ee0736d3e",
+      "previousGitBlob": "988a3dc81f0a023cf2e79b918d2e510db52938c9",
+      "acceptedReleaseSha256": [
+        "34bb8b1fa8d5f00a4e295afe20fa0cae9304dcdc923e57d8479cff50618459b6",
+        "72cfd03cb3a2b393f06f7808ecb18262e3a169351e5a27a520feaf2ee0736d3e"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/premium.css",
+      "sha256": "802f5ab9c504735f711e44d93b8e284c2c54023483fbd12dd3e5bcb99017d3e2",
+      "previousGitBlob": "5c465c54abe455b184a3dc793fcc085a6e904c78",
+      "acceptedReleaseSha256": [
+        "802f5ab9c504735f711e44d93b8e284c2c54023483fbd12dd3e5bcb99017d3e2"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/prices.js",
+      "sha256": "765e0dea34d3008db2fc8613a37752da0e72144e1d39818f359e2696b4802b18",
+      "previousGitBlob": "9a0cd44f57706bfdd4e27470ca6f70a7e8e5a755",
+      "acceptedReleaseSha256": [
+        "765e0dea34d3008db2fc8613a37752da0e72144e1d39818f359e2696b4802b18"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/professor.js",
+      "sha256": "01e89d5b99659dbf268705a03bc32960ee5a36146f7c5863f5009f87f2339653",
+      "previousGitBlob": "803e3367b18e065c1b7777e67ac895964e84f485",
+      "acceptedReleaseSha256": [
+        "e45298a20a27d72d0af0e0342a57136bd00a259cc9f9b5394b00d722ce81de61",
+        "01e89d5b99659dbf268705a03bc32960ee5a36146f7c5863f5009f87f2339653"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/proto/courses.js",
+      "sha256": "e90a495ce3949b3383977706710bd315c29b6535c6e4481e86405b3f7b11d607",
+      "previousGitBlob": "f25ead14ef60e22e3cbdaab1ab75636dd91eca97",
+      "acceptedReleaseSha256": [
+        "e90a495ce3949b3383977706710bd315c29b6535c6e4481e86405b3f7b11d607"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/quality.js",
+      "sha256": "f5474482640dea413cd11e24756190db1df96b4f10062c2161ea64a79534226c",
+      "previousGitBlob": "71bfac94e62e2e883bd5b846272709c9ca752a9f",
+      "acceptedReleaseSha256": [
+        "f5474482640dea413cd11e24756190db1df96b4f10062c2161ea64a79534226c"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/reading.css",
+      "sha256": "87c0e01c84f26b9dcd73ae1135a59a2cd6677eadaff309f51cf8e45edb172212",
+      "previousGitBlob": "019dabe5d67f057b9c8fbcf0d3e5bb6591c7ec0c",
+      "acceptedReleaseSha256": [
+        "87c0e01c84f26b9dcd73ae1135a59a2cd6677eadaff309f51cf8e45edb172212"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/reading.js",
+      "sha256": "83b0c83e332b33b4f08f319c696b83eef46c0ed7f97e1cffe6896c37b2d59c4e",
+      "previousGitBlob": "8b95cfa95382e3e6f2324444137926a126bf9086",
+      "acceptedReleaseSha256": [
+        "ef9fe9d6c81de60827f0f20ff4553b4c6f14efea2d494cf81c17290382685506",
+        "9d18388de0c9645d792c8545a9ad36c3306a0e191718f738fc9deded7179b2db",
+        "83b0c83e332b33b4f08f319c696b83eef46c0ed7f97e1cffe6896c37b2d59c4e"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/reading/README.md",
+      "sha256": "0439b7f53b9bb945a67a31df0340bddecce9a8b5d4a00a60d17710dbbf5fb1f0",
+      "previousGitBlob": "39ebed9d387cc475de1d9302259f76fabecaa6d0",
+      "acceptedReleaseSha256": [
+        "0439b7f53b9bb945a67a31df0340bddecce9a8b5d4a00a60d17710dbbf5fb1f0"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/reading/books.json",
+      "sha256": "f1303228baf9c8481caf26c68ada37096bc95c3b7d0cfb14efa5547661ecb61c",
+      "previousGitBlob": "2ce03db4a3eb95c512f39024cd215d8fa2c5d648",
+      "acceptedReleaseSha256": [
+        "f1303228baf9c8481caf26c68ada37096bc95c3b7d0cfb14efa5547661ecb61c"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/records.js",
+      "sha256": "b72be1ec857dbb408d69123a03a496f73d685d8d9700b0e799c8fdcd979e3e7c",
+      "previousGitBlob": "4e9f8ffda0d62d66908555e32c18d33e43e6ecba",
+      "acceptedReleaseSha256": [
+        "b72be1ec857dbb408d69123a03a496f73d685d8d9700b0e799c8fdcd979e3e7c"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/report.js",
+      "sha256": "c3fcec4f06b2dd8f49d3e44beda37bb1dad006cf69ababc00826b4700498eb5a",
+      "previousGitBlob": "4a58c64d735c5c1fa7e302083316a4d57c0cb29c",
+      "acceptedReleaseSha256": [
+        "c3fcec4f06b2dd8f49d3e44beda37bb1dad006cf69ababc00826b4700498eb5a"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/rest.js",
+      "sha256": "92695ba48622bc2aa1ddd0aa17453140bd608399dd5ae9b584722187befba27b",
+      "previousGitBlob": "2498ade41699262626cd5958a8ef24301dea6a7f",
+      "acceptedReleaseSha256": [
+        "92695ba48622bc2aa1ddd0aa17453140bd608399dd5ae9b584722187befba27b"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/review.js",
+      "sha256": "ad007b49bb6c076afb9bb71483a4a288c014c18abec5de0db8b367d9b8fabd22",
+      "previousGitBlob": "85739e1ffaa970a1618c5ad070274f5c25728d3d",
+      "acceptedReleaseSha256": [
+        "ad007b49bb6c076afb9bb71483a4a288c014c18abec5de0db8b367d9b8fabd22"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/rewards.js",
+      "sha256": "726b9244ba768bc6d805712b156be4e1808cc6eeb52fc461c7f749e788f19687",
+      "previousGitBlob": "a50a6fdb7d3fcdf81b96c14066921210263289aa",
+      "acceptedReleaseSha256": [
+        "726b9244ba768bc6d805712b156be4e1808cc6eeb52fc461c7f749e788f19687"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/roadmap.js",
+      "sha256": "ace73ede001f5c319f6e32e0439e108ee86b5e9a5fc407902257fc2ab0fa872d",
+      "previousGitBlob": "8002745c7b1db50e2c3543dba6b441b6518576aa",
+      "acceptedReleaseSha256": [
+        "ace73ede001f5c319f6e32e0439e108ee86b5e9a5fc407902257fc2ab0fa872d"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/science.js",
+      "sha256": "136a6950102f7d1783360e66c4b5727df36ffb871af8f7672fda8e19e101853b",
+      "previousGitBlob": "aebc7655fa4226a24bd3c2fb5b6c2ff7c6bd0345",
+      "acceptedReleaseSha256": [
+        "136a6950102f7d1783360e66c4b5727df36ffb871af8f7672fda8e19e101853b"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/shell.html",
+      "sha256": "79167e8dcebf3d8defc7d9fa155293e78f3a3f7a1f4ead0ac98042e54ae94837",
+      "previousGitBlob": "d241f2824feee767b752ffc8084bf32d3251b848",
+      "acceptedReleaseSha256": [
+        "b4d318a29db54742aa03f8d13ddbc9a9f3a29d862ddcbc7948bd76e741c8b085",
+        "79167e8dcebf3d8defc7d9fa155293e78f3a3f7a1f4ead0ac98042e54ae94837"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/social.js",
+      "sha256": "e3293e11be5146bd81a4832fef9b2e60fbb18e73589eb45bdd982c5f4eaf1530",
+      "previousGitBlob": "bf3885a8b8cdff6093824b2f57dc696c7dd43dc8",
+      "acceptedReleaseSha256": [
+        "e3293e11be5146bd81a4832fef9b2e60fbb18e73589eb45bdd982c5f4eaf1530"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/states.js",
+      "sha256": "906b2dd23ee62ae7c1a14db432ddd8bf930c5825304fa6b7c9070b69cd4df566",
+      "previousGitBlob": "5360471e85c08b062ebd2b790008c80bed558aed",
+      "acceptedReleaseSha256": [
+        "906b2dd23ee62ae7c1a14db432ddd8bf930c5825304fa6b7c9070b69cd4df566"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/structure.css",
+      "sha256": "a3050c18f8e8c259953d4e316d19ba2445d01bfa8a48c5b4f87681ab1ce66db8",
+      "previousGitBlob": "3d2a0a5b1ae6c625e79513714500e97fb3fe1fc0",
+      "acceptedReleaseSha256": [
+        "a3050c18f8e8c259953d4e316d19ba2445d01bfa8a48c5b4f87681ab1ce66db8"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/structure.js",
+      "sha256": "8e56427214278cc2a80c224de4004305c5b21117f39b7d032d059502ddb9db5a",
+      "previousGitBlob": "2518500c86db11bfe265e0eb80888a5f087f90e7",
+      "acceptedReleaseSha256": [
+        "c051c9b9f37de32fdedd41485159df05c4bf720bf98e0bbdc128e4f05e3451e1",
+        "8e56427214278cc2a80c224de4004305c5b21117f39b7d032d059502ddb9db5a"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/studygroups.css",
+      "sha256": "1c8ced4161c9c229cf07918d413bdf2ece13fcf54fa800870c2fa52cae25068b",
+      "previousGitBlob": "f47a2474ba37dd5f2671d65f1bf82ecc45d85143",
+      "acceptedReleaseSha256": [
+        "1c8ced4161c9c229cf07918d413bdf2ece13fcf54fa800870c2fa52cae25068b"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/studygroups.js",
+      "sha256": "35c04bdfc45748154e09dc68afa9e331e35ece0f11e597b3686f862c779aa441",
+      "previousGitBlob": "88c4418be23415f2b544ca4c6fa4d52a146a31ab",
+      "acceptedReleaseSha256": [
+        "35c04bdfc45748154e09dc68afa9e331e35ece0f11e597b3686f862c779aa441"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/style.css",
+      "sha256": "822cc8a490f60c5c208da3aada08f6c79ebdadc1cc7fb0033e6a86697ffe118c",
+      "previousGitBlob": "d8b7595dc98af96e726dc678e946484e377386be",
+      "acceptedReleaseSha256": [
+        "822cc8a490f60c5c208da3aada08f6c79ebdadc1cc7fb0033e6a86697ffe118c"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/teach.js",
+      "sha256": "7a72bb8594b13facfd641fad1efe4d0644169f92b50f63be2a6a39d67058af91",
+      "previousGitBlob": "faf6e48954caf3539c1ab0cb14ab9c929e349fe1",
+      "acceptedReleaseSha256": [
+        "ec06be51cdf1b6d80ebed3cb64c10fa4a5c59bc4e62005cb2e372c5967260e09",
+        "7a72bb8594b13facfd641fad1efe4d0644169f92b50f63be2a6a39d67058af91"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/tutor.js",
+      "sha256": "147e24497c147f76fdcdd7e84ce4349e42decd2e6623b6b00ebdfd1e0a6f67db",
+      "previousGitBlob": "cfa170a03189dc7ce265d46b16d51c465ace4434",
+      "acceptedReleaseSha256": [
+        "f50fa6807bef4b6c5d220a6c3eaa4e9c056aa235f03f79d832de9c2c349974a7",
+        "70fab35b3749a6cde9293457f7b38772b0bda9dfab3a19da12495f3ad4e2727a",
+        "147e24497c147f76fdcdd7e84ce4349e42decd2e6623b6b00ebdfd1e0a6f67db"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/verify.js",
+      "sha256": "9e9baa6254e5aca98a5072de096de2b5acef4edf7c0dbc06ef268e0d2561ae6f",
+      "previousGitBlob": "2fdaecf8db11e30398c5a8a38ee38f26b9479ee2",
+      "acceptedReleaseSha256": [
+        "9e9baa6254e5aca98a5072de096de2b5acef4edf7c0dbc06ef268e0d2561ae6f"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/walkfix.css",
+      "sha256": "8c1289d00b5443e159784eb1e37f3095bf50d651bc2a9500d3a7593c8b220040",
+      "previousGitBlob": "af403ede00a3a9ab62608ba2357f276cf351e939",
+      "acceptedReleaseSha256": [
+        "8c1289d00b5443e159784eb1e37f3095bf50d651bc2a9500d3a7593c8b220040"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/walkfix.js",
+      "sha256": "f55dada650b08c9579f4a7f8c4c418386e279a8c19a3276c3bb1d990e7c48b9a",
+      "previousGitBlob": "a95333883b70e264ec8f9d5f15fe7e28487a3d98",
+      "acceptedReleaseSha256": [
+        "f55dada650b08c9579f4a7f8c4c418386e279a8c19a3276c3bb1d990e7c48b9a"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/welcome.py",
+      "sha256": "4c0a5a749bd769d45c64e56b8de71c4b0c01d57cbc0f3afb446b8933668a2208",
+      "previousGitBlob": "c97490b2d93b79c75e7ced02827df1c826093e5c",
+      "acceptedReleaseSha256": [
+        "4c0a5a749bd769d45c64e56b8de71c4b0c01d57cbc0f3afb446b8933668a2208"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/source/y28.css",
+      "sha256": "aa8f02b8db3df57057a0a5d4f9059398e07e3885ee38a3d8c10ce8399177c869",
+      "previousGitBlob": "e83a584470bd1a0960bcb4ff9bef08fa49867b37",
+      "acceptedReleaseSha256": [
+        "aa8f02b8db3df57057a0a5d4f9059398e07e3885ee38a3d8c10ce8399177c869"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/accuracy-corrections.json",
+      "sha256": "61eaad540a5acaccaf0fd697ea1a2654e617d68b3bf1c2d8f0bb42848b3b2299",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "61eaad540a5acaccaf0fd697ea1a2654e617d68b3bf1c2d8f0bb42848b3b2299"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/accuracy-media.test.cjs",
+      "sha256": "d840e0e00e37920f37e4332ebc70cf70e675294fb29911bd86c39ba5e2c46f72",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "d840e0e00e37920f37e4332ebc70cf70e675294fb29911bd86c39ba5e2c46f72"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/api-audit.mjs",
+      "sha256": "dbb703d52bc04ec4beaedb118aa493a89f0aaab7246624c306e99357e5b29ad4",
+      "previousGitBlob": "6c4f2ee9151262cd6f5e42d09a20cab08fbb18b8",
+      "acceptedReleaseSha256": [
+        "dbb703d52bc04ec4beaedb118aa493a89f0aaab7246624c306e99357e5b29ad4"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/api-cloud.mjs",
+      "sha256": "79d05c1720941e35f90cb55d3f8685f6f47763b309ff964aaf990ec232253667",
+      "previousGitBlob": "6f49db75630f463660b427d9f3f224edb0d6aa82",
+      "acceptedReleaseSha256": [
+        "79d05c1720941e35f90cb55d3f8685f6f47763b309ff964aaf990ec232253667"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/api-district.mjs",
+      "sha256": "1c1f5caed59323cc799322fa7c044b1742fe415e71a88067ab1df483eb7a470d",
+      "previousGitBlob": "2107dd6fe76d942c2de49e15fb7433d72d220db5",
+      "acceptedReleaseSha256": [
+        "1c1f5caed59323cc799322fa7c044b1742fe415e71a88067ab1df483eb7a470d"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/api-groups.mjs",
+      "sha256": "4414038131f6428810e2e369a2897242a8f0b22935d941e13abfee61500ef68e",
+      "previousGitBlob": "612f516a0a9d10ac4966a47ae1dc3454633eed19",
+      "acceptedReleaseSha256": [
+        "4414038131f6428810e2e369a2897242a8f0b22935d941e13abfee61500ef68e"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/append-only-baseline.json",
+      "sha256": "53dd3812534be61794ce0c56bd4d367f65205dff3e674b07628b5fb4b45ab514",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "ed0fe9fe5d95cf50169579c67e36684ea9e52c94f834270b5c51ca6902988883",
+        "53dd3812534be61794ce0c56bd4d367f65205dff3e674b07628b5fb4b45ab514"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/balance_baseline.json",
+      "sha256": "9affd5f6b7bfef4bb886f3694ff8d42f5666c0d8acc36dc2c5900b7ed4b3f24b",
+      "previousGitBlob": "2c337f4c05de6b6198a2f151b72aef1780ad6ca4",
+      "acceptedReleaseSha256": [
+        "9affd5f6b7bfef4bb886f3694ff8d42f5666c0d8acc36dc2c5900b7ed4b3f24b"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/check_append_only.py",
+      "sha256": "0e0d1fd69f2099eac128f712532df197907944e8ac4e9f7049ed7ad4e2e7e322",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "9b81ff65fe2ca9996a3180f4d1358b8c7e9cae70004edcf2d4bdfa77b975633b",
+        "02c6648e4b6f3487d79606a91e7de261effdd3aec3e9f3bb7fa0ade14384e3c9",
+        "0e0d1fd69f2099eac128f712532df197907944e8ac4e9f7049ed7ad4e2e7e322"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/check_balance.py",
+      "sha256": "22711b805524d3c3eee72a63c3c6d547a2743ec4a040e295a41c88e0065d0435",
+      "previousGitBlob": "541d4dfa8d1bbfdc8868ae8efc6d572ec214c740",
+      "acceptedReleaseSha256": [
+        "22711b805524d3c3eee72a63c3c6d547a2743ec4a040e295a41c88e0065d0435"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/check_build.py",
+      "sha256": "c7c86a785eb0276be128315988fcac3da330802200638b337dd0a4e324ecc385",
+      "previousGitBlob": "e6cfa8d1e64ecafdc5836c080cc1100abbc78b4d",
+      "acceptedReleaseSha256": [
+        "c7c86a785eb0276be128315988fcac3da330802200638b337dd0a4e324ecc385"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/check_content.py",
+      "sha256": "0bffe6523de6ff3868acfbd06543b680fbf72e28f78f39adf885a71b23428ebb",
+      "previousGitBlob": "c937455362f5914134678021f8dd942d8b5f689d",
+      "acceptedReleaseSha256": [
+        "73ee2680e0f20a3d0c7eefa660fb22cf22ad8254ccc56dfef1f6bf7f911e04e1",
+        "0bffe6523de6ff3868acfbd06543b680fbf72e28f78f39adf885a71b23428ebb"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/check_http.py",
+      "sha256": "33bfa4e120de013c5bbbeae91f6719a39404c9004d59cb0d90f66b8239547f1d",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "33bfa4e120de013c5bbbeae91f6719a39404c9004d59cb0d90f66b8239547f1d"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/check_public.py",
+      "sha256": "7fd1be7959068d0b55b411ab1a9abde2dc2c957a7cfa953f3fda37367cb1ecc6",
+      "previousGitBlob": "7327b9fa7798522ff49fecf5932be67643f1f1ab",
+      "acceptedReleaseSha256": [
+        "7fd1be7959068d0b55b411ab1a9abde2dc2c957a7cfa953f3fda37367cb1ecc6"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/check_standard.py",
+      "sha256": "4e97c962dd7a9168b12bc12d5a5bdeb36b05272484761a1b6de98968be63fc4b",
+      "previousGitBlob": "a2b9d0ff68a4965cdcd156113fd68b1096551016",
+      "acceptedReleaseSha256": [
+        "f097d6e87ef6f5edd221c1380687da643bbc926993c08f0e9d032c0778d51e30",
+        "e3f64ce833c5c9d97138e6c73278e11db02c3437db2fca86712f3662f98da6bf",
+        "4e97c962dd7a9168b12bc12d5a5bdeb36b05272484761a1b6de98968be63fc4b"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/excellence-runtime.test.cjs",
+      "sha256": "83fdbb5d2db156affc8ad849a43ff691586bf3a8f4cae6f1c6c2d44e89f5cb5b",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "ccf49f7e74d8c333ed0ae1d1efdbd8da7efb5bd62cd4429d613a26223ec6e87a",
+        "fd0bccda79ae5fe09ba17a6915e28286eec56f5c88b77385636a637aad4f58e6",
+        "83fdbb5d2db156affc8ad849a43ff691586bf3a8f4cae6f1c6c2d44e89f5cb5b"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/excellence-sw.test.cjs",
+      "sha256": "09018ce146bc4a44de8f26debbd3560fc284061935ba35810619c4275c782b8d",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "09018ce146bc4a44de8f26debbd3560fc284061935ba35810619c4275c782b8d"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/item_report.py",
+      "sha256": "32f00d5400afe16ad351df5a1bb3f97f2d6ed8435408f132ade455173c9041bb",
+      "previousGitBlob": "2db187068de8a33c5be0b28bc0192c98dc6dbe7a",
+      "acceptedReleaseSha256": [
+        "32f00d5400afe16ad351df5a1bb3f97f2d6ed8435408f132ade455173c9041bb"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/keyboard-walk.js",
+      "sha256": "0d5b524515f0fb66b7f07132f4a040daaedbbd28b571e5ce8c524af3feabb798",
+      "previousGitBlob": "6b6e9d23e0a905e341fe672bcf2ebe1ae2a551e2",
+      "acceptedReleaseSha256": [
+        "0d5b524515f0fb66b7f07132f4a040daaedbbd28b571e5ce8c524af3feabb798"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/list_links.py",
+      "sha256": "f88fdfd65525a7e913b8d94c000d09b30faef113ad04f88fc4fd4f7cdf1a01f6",
+      "previousGitBlob": "04d0c95786d937245b0621da7108aa7789b1d4df",
+      "acceptedReleaseSha256": [
+        "f88fdfd65525a7e913b8d94c000d09b30faef113ad04f88fc4fd4f7cdf1a01f6"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/media_report.js",
+      "sha256": "e234ef24910ccd860ca1d64f4f078416f4226a86a4d2153037988866b23bc91f",
+      "previousGitBlob": "99a12a153eac5fd60500a41bc07052042031afa6",
+      "acceptedReleaseSha256": [
+        "e234ef24910ccd860ca1d64f4f078416f4226a86a4d2153037988866b23bc91f"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/offline-upgrade.js",
+      "sha256": "d239967ea7bc037559e87f4356cf84f1784e88f208df9f60c1a6c648c06a7c8b",
+      "previousGitBlob": "21f9b649cbb87c647f8b3a6afc4b7f1cf3d87cc1",
+      "acceptedReleaseSha256": [
+        "d239967ea7bc037559e87f4356cf84f1784e88f208df9f60c1a6c648c06a7c8b"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/run-art.js",
+      "sha256": "53dfd48224ab4960d70368fb7b4ecda73434b04bcdeac6ca169a75143ab96294",
+      "previousGitBlob": "d1d36c71f7df0993f5ca662958ccce48639392e0",
+      "acceptedReleaseSha256": [
+        "53dfd48224ab4960d70368fb7b4ecda73434b04bcdeac6ca169a75143ab96294"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/run.js",
+      "sha256": "15db5b9f90cc64e569c711886ba0dfd75ae5fe0274f282a94ae15f209ac04dd6",
+      "previousGitBlob": "43ff10613ea5034692deec7522dc82fac90fcfbb",
+      "acceptedReleaseSha256": [
+        "15db5b9f90cc64e569c711886ba0dfd75ae5fe0274f282a94ae15f209ac04dd6"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/run10-district.js",
+      "sha256": "e40689fbad9583a2fb59831054a9530ba35ed8d6623d06e79042a6593d3b3884",
+      "previousGitBlob": "dd03fa9084d0373c9141fade2edd0ac75656eb59",
+      "acceptedReleaseSha256": [
+        "e40689fbad9583a2fb59831054a9530ba35ed8d6623d06e79042a6593d3b3884"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/run11-packs.js",
+      "sha256": "4456977cea2997db9e92253ad1ee535adeb835d0f80518a6bb021e19170be0cb",
+      "previousGitBlob": "b005140c9fb32f243cc06c946392520b4bdf2052",
+      "acceptedReleaseSha256": [
+        "4456977cea2997db9e92253ad1ee535adeb835d0f80518a6bb021e19170be0cb"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/run12-classkit.js",
+      "sha256": "5a2fcabf30ddbe495f93ccc3ebb4a375b7a453347c1ea8cd9d5ef380af017e35",
+      "previousGitBlob": "1b7c64e137b393a1cc092010b12be693eae3d76a",
+      "acceptedReleaseSha256": [
+        "5a2fcabf30ddbe495f93ccc3ebb4a375b7a453347c1ea8cd9d5ef380af017e35"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/run13-workkeys.js",
+      "sha256": "a4257bad8139f3e999a41f583aa0f7a4c0844d5defa058cc4dd673eeae4ff010",
+      "previousGitBlob": "35d125e4602cf2fadef850f3eafb69717cf97e85",
+      "acceptedReleaseSha256": [
+        "a4257bad8139f3e999a41f583aa0f7a4c0844d5defa058cc4dd673eeae4ff010"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/run15-report.js",
+      "sha256": "6da6b2f32c49b79fefd23b3c3b4f4a6a010d810b0b091e1b395a455c530f4d4a",
+      "previousGitBlob": "a4dad2b666d1e5a84d8108e75b298295cb567a69",
+      "acceptedReleaseSha256": [
+        "6da6b2f32c49b79fefd23b3c3b4f4a6a010d810b0b091e1b395a455c530f4d4a"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/run16-roadmap.js",
+      "sha256": "9b5ac523babfb8a1ac3a1526ae5a6067e85fc04eea3dd8372fb784696a827d20",
+      "previousGitBlob": "8fae05e7776fa0f25c7b1af6d40b65290b152698",
+      "acceptedReleaseSha256": [
+        "9b5ac523babfb8a1ac3a1526ae5a6067e85fc04eea3dd8372fb784696a827d20"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/run17-audit.js",
+      "sha256": "270689b8557047793630c7ad6ef015c905278771b98ff82096fd1c85cd5e9c02",
+      "previousGitBlob": "fb20b1853d73c09f56b4e8b5ad069edc034a8f36",
+      "acceptedReleaseSha256": [
+        "270689b8557047793630c7ad6ef015c905278771b98ff82096fd1c85cd5e9c02"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/run18-mastery.js",
+      "sha256": "b3318841f0b8e2bf4ae087d95f8cc3c4ea1e430e7ffc4af4cbaf8fe326b2557f",
+      "previousGitBlob": "5e343a1a773b094e1c35872a13f4e894b8562dc9",
+      "acceptedReleaseSha256": [
+        "b3318841f0b8e2bf4ae087d95f8cc3c4ea1e430e7ffc4af4cbaf8fe326b2557f"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/run19-homeschool.js",
+      "sha256": "f00c9608cd3fdcfb578db15a70cc5829f2c93305f6c1eba116a67f15d3a55c54",
+      "previousGitBlob": "8a94ddd0158d674e757e98b4b6c9845030a12869",
+      "acceptedReleaseSha256": [
+        "f00c9608cd3fdcfb578db15a70cc5829f2c93305f6c1eba116a67f15d3a55c54"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/run2.js",
+      "sha256": "7276f90fd656b872b983824b203768f6842f1c3d9a77eaa3642f53e07b5c7e74",
+      "previousGitBlob": "fae83f31e8f6fb6af203de53d1fdc131e866ba52",
+      "acceptedReleaseSha256": [
+        "7276f90fd656b872b983824b203768f6842f1c3d9a77eaa3642f53e07b5c7e74"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/run20-finance.js",
+      "sha256": "e79a3e6e6095ac2b36252bb30008991beb80e4aee1f36efd8a65c90f9fbb735e",
+      "previousGitBlob": "95f0a2b7338fa571e07c648718610dfa9217eadb",
+      "acceptedReleaseSha256": [
+        "e79a3e6e6095ac2b36252bb30008991beb80e4aee1f36efd8a65c90f9fbb735e"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/run20-goback.js",
+      "sha256": "cb763255db4dcd8114c1b3a750899fce4cdd16f5bdd466c6754f01c22aa5cd3a",
+      "previousGitBlob": "04ad82f82d4df926934fb67c354d7ae571b93019",
+      "acceptedReleaseSha256": [
+        "cb763255db4dcd8114c1b3a750899fce4cdd16f5bdd466c6754f01c22aa5cd3a"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/run21-greet.js",
+      "sha256": "e22008c1b91b4d96befb83e2b7efd0c6396cb4e552fffeca9e93c1e90423f0f7",
+      "previousGitBlob": "36c4a89bfe3bcee3090d5a2969d529a7ad082748",
+      "acceptedReleaseSha256": [
+        "e22008c1b91b4d96befb83e2b7efd0c6396cb4e552fffeca9e93c1e90423f0f7"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/run22-enroll.js",
+      "sha256": "ef0c4f70396e0fd8492eeea51419dc4defe6770e06f87cd153c8a2f61b197276",
+      "previousGitBlob": "ba51b06df5ab5a17f1eed5ae6a49470486497c06",
+      "acceptedReleaseSha256": [
+        "ef0c4f70396e0fd8492eeea51419dc4defe6770e06f87cd153c8a2f61b197276"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/run23-groups.mjs",
+      "sha256": "e8ef8c0a236adc0d6cb1556c13b1390e399ce5897d7aa0514fb8c9edf79c3920",
+      "previousGitBlob": "da4e29e152b64b677baf1a7cc03854b0614dc49e",
+      "acceptedReleaseSha256": [
+        "e8ef8c0a236adc0d6cb1556c13b1390e399ce5897d7aa0514fb8c9edf79c3920"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/run24-aac.js",
+      "sha256": "5b571cfccf58690762710d4a8759160e8d3c64b5dfc9011de9fb43cdfed34e0a",
+      "previousGitBlob": "95924a0f04fd6743403c04353f63445295db5a17",
+      "acceptedReleaseSha256": [
+        "5b571cfccf58690762710d4a8759160e8d3c64b5dfc9011de9fb43cdfed34e0a"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/run25-states.js",
+      "sha256": "4840192f115399a85c79a76ea2e17368491e7d190759ead1bfad6f360946718b",
+      "previousGitBlob": "7746af32ed3344f69984c83af6e54ffcc3f3c1d2",
+      "acceptedReleaseSha256": [
+        "4840192f115399a85c79a76ea2e17368491e7d190759ead1bfad6f360946718b"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/run26-games.js",
+      "sha256": "135fe7ef395f8b7d06ba5f0c99582e58dfe360078b0882eb7d2be412707daeda",
+      "previousGitBlob": "b723683389a2df25843d1d24fc7e8a9a0fd3f3cc",
+      "acceptedReleaseSha256": [
+        "135fe7ef395f8b7d06ba5f0c99582e58dfe360078b0882eb7d2be412707daeda"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/run26-pictures.js",
+      "sha256": "397a1ea901912c483a7058e48b50388dfa7972ea84d490078ea22d45e4dcd392",
+      "previousGitBlob": "289fbb6e095a5e5ffa093327b945b33abf717284",
+      "acceptedReleaseSha256": [
+        "397a1ea901912c483a7058e48b50388dfa7972ea84d490078ea22d45e4dcd392"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/run27-helpchat.js",
+      "sha256": "8817aa6598027fc2b656134c75d23b0516f97dd26818f644c613ad1043629681",
+      "previousGitBlob": "9933639eec134a7f2e34912b43a23e03e6c5a530",
+      "acceptedReleaseSha256": [
+        "8817aa6598027fc2b656134c75d23b0516f97dd26818f644c613ad1043629681"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/run28-teach.js",
+      "sha256": "a35a92bac922f6373aa59e5a4f8a94f001296fea5588ccecfd8914ddc06d1ac5",
+      "previousGitBlob": "894325b14ba6aeefc46aca7e86d60c9f91b3bd61",
+      "acceptedReleaseSha256": [
+        "a35a92bac922f6373aa59e5a4f8a94f001296fea5588ccecfd8914ddc06d1ac5"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/run29-reading.js",
+      "sha256": "828d46ebdfbaf61c5a7f54557f91cbc5f5d29c8f14dfa14b6568dfa8ed9b6a4f",
+      "previousGitBlob": "53556dc11462c14ac78f4fffc47d04ff75427e65",
+      "acceptedReleaseSha256": [
+        "828d46ebdfbaf61c5a7f54557f91cbc5f5d29c8f14dfa14b6568dfa8ed9b6a4f"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/run30-civil.js",
+      "sha256": "0e1668a1fee49b537ef6aa8f28772c1cf60328733563bce144824e7fefba1d6c",
+      "previousGitBlob": "df65f544d437c8e70308757f3183d306b3a5363d",
+      "acceptedReleaseSha256": [
+        "0e1668a1fee49b537ef6aa8f28772c1cf60328733563bce144824e7fefba1d6c"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/run30-plans.js",
+      "sha256": "8f6ff16b57e3d01427f1cf9d58047b98e5cef0c4acc96d8aa7f8e2cd15a9ce14",
+      "previousGitBlob": "56f2dbe273fb41b98609dca2f534e7da80da409a",
+      "acceptedReleaseSha256": [
+        "8f6ff16b57e3d01427f1cf9d58047b98e5cef0c4acc96d8aa7f8e2cd15a9ce14"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/run31-classroom.js",
+      "sha256": "8b848d04ca5022765d3d1227552b7018818ed7506d4707176a5609047a1d6416",
+      "previousGitBlob": "d107bdadd82b5d7741cebeb2cc2d95fff0934cc9",
+      "acceptedReleaseSha256": [
+        "8b848d04ca5022765d3d1227552b7018818ed7506d4707176a5609047a1d6416"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/run32-languages.js",
+      "sha256": "cdbcefd8edea40a9432c9ed18ee6f3e8e1e9d0353105468a01c9fcdd334d02ec",
+      "previousGitBlob": "3341cc0ceb9d37e882259b946dedabe396fb2359",
+      "acceptedReleaseSha256": [
+        "cdbcefd8edea40a9432c9ed18ee6f3e8e1e9d0353105468a01c9fcdd334d02ec"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/run4.js",
+      "sha256": "b6e4652dfd02c421564b61292e4aae9fcb8907cbb2c30d50402bad73b7c357b1",
+      "previousGitBlob": "d035b06067ff07c4772c5d6f484ca218d91fb05e",
+      "acceptedReleaseSha256": [
+        "b6e4652dfd02c421564b61292e4aae9fcb8907cbb2c30d50402bad73b7c357b1"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/run5.js",
+      "sha256": "a0ac7e961db38b969ac50acecf5420c7d807a71ca5858f5b8630cdd6fdc30aab",
+      "previousGitBlob": "ba9cc2a71419578f40e846896ed52e3abb766e8b",
+      "acceptedReleaseSha256": [
+        "a0ac7e961db38b969ac50acecf5420c7d807a71ca5858f5b8630cdd6fdc30aab"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/run8-cloud.js",
+      "sha256": "27a5e2aeb60d5659a4219f6aedda56d9ba7a33965b780722613f00035ab2535c",
+      "previousGitBlob": "e02f0b4ca66c2712f2d04b2c998a0950e14b1d6e",
+      "acceptedReleaseSha256": [
+        "27a5e2aeb60d5659a4219f6aedda56d9ba7a33965b780722613f00035ab2535c"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/serve-learn.mjs",
+      "sha256": "b516af13c0e47bf17420dbb1130031c039a1533d2f90a50028b58a456ddc8946",
+      "previousGitBlob": "484ced15dd9298324ba3067cf4f7d7a900ff933c",
+      "acceptedReleaseSha256": [
+        "b516af13c0e47bf17420dbb1130031c039a1533d2f90a50028b58a456ddc8946"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/standard_baseline.json",
+      "sha256": "1cb88f351b107d7071aa5e9455f3d3001066921a060bd1e9b9e254010e249289",
+      "previousGitBlob": "fd7a95730492f762dd5cd81670f21648cbe281a2",
+      "acceptedReleaseSha256": [
+        "e67ff0e8cc2787d18591c3570f0110c13e65f238bcbf53a434580c906d9935bc",
+        "e2c5df9c249e876eda76178688a9c79b07af3185865d1793a0a6479c13a7dca3",
+        "1cb88f351b107d7071aa5e9455f3d3001066921a060bd1e9b9e254010e249289"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/tutor-safety.mjs",
+      "sha256": "f15948385f594b4602dee39ffa9f4afd2c774b4c33ce8ebc90fb8f5c86a035e3",
+      "previousGitBlob": "8f193ee72ecea7ed8ca2bdf9af03196b06a462ea",
+      "acceptedReleaseSha256": [
+        "f15948385f594b4602dee39ffa9f4afd2c774b4c33ce8ebc90fb8f5c86a035e3"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/tests/voice-controls.test.cjs",
+      "sha256": "5dcdeaba5753de3437a004801430abf74dd6a7159c7e9fd8ac663a7165be4b35",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "5dcdeaba5753de3437a004801430abf74dd6a7159c7e9fd8ac663a7165be4b35"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/upgrade/RELEASE-AUDIT-v4.md",
+      "sha256": "7eb4dff9f0ab8f1edf716747ec60aeda2ecffbd11337578e0d5796a0b36aa8c9",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "7eb4dff9f0ab8f1edf716747ec60aeda2ecffbd11337578e0d5796a0b36aa8c9"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/upgrade/RELEASE-AUDIT-v5.md",
+      "sha256": "edac7d15ebab615c13265c7f0ca501d6594f6933da4916e205331d8ad375766d",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "edac7d15ebab615c13265c7f0ca501d6594f6933da4916e205331d8ad375766d"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/upgrade/RELEASE-AUDIT-v6.md",
+      "sha256": "598601d2012574bcf39dac7ec635d0428a93aaecbb0c62ad6422139ca63b4e15",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "598601d2012574bcf39dac7ec635d0428a93aaecbb0c62ad6422139ca63b4e15"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/upgrade/RELEASE-AUDIT-v7.1.md",
+      "sha256": "39a0c203fdec5b9e58920655245c6eeb234572a81e37c39a8fb09b92e26b8136",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "39a0c203fdec5b9e58920655245c6eeb234572a81e37c39a8fb09b92e26b8136"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/upgrade/RELEASE-AUDIT.md",
+      "sha256": "1554885f46a49c3e617453ac79679aa65f7dbd91b49b25c744b2e19402cacd01",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "7eb4dff9f0ab8f1edf716747ec60aeda2ecffbd11337578e0d5796a0b36aa8c9",
+        "edac7d15ebab615c13265c7f0ca501d6594f6933da4916e205331d8ad375766d",
+        "598601d2012574bcf39dac7ec635d0428a93aaecbb0c62ad6422139ca63b4e15",
+        "1554885f46a49c3e617453ac79679aa65f7dbd91b49b25c744b2e19402cacd01"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/upgrade/build_capstones.py",
+      "sha256": "0304154fe5120103c8fda1e74c495ce77f1c7fefb0568225fdc620222fb3e001",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "0304154fe5120103c8fda1e74c495ce77f1c7fefb0568225fdc620222fb3e001"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/upgrade/build_career_labs.py",
+      "sha256": "63484ebfb2c81035d649c5f1858210ccc432f450a0061b557547c7422c298251",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "63484ebfb2c81035d649c5f1858210ccc432f450a0061b557547c7422c298251"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/upgrade/build_foundations.py",
+      "sha256": "691566efdffd3d7c90f7715961c43795f4c913257c2f03efdb8e4b75001d4deb",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "ed58c8583bc879c2bc31ca7a58f5e4e3ae1a734f88c51ea4a99a735a974c534a",
+        "691566efdffd3d7c90f7715961c43795f4c913257c2f03efdb8e4b75001d4deb"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/upgrade/build_practicums.py",
+      "sha256": "5d1efbc52e34d0b1a3c1c86456eb72cc6c8cc3c9a14d98f928ea56c4e13f8e12",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "5d1efbc52e34d0b1a3c1c86456eb72cc6c8cc3c9a14d98f928ea56c4e13f8e12"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/upgrade/capstone-cases.txt",
+      "sha256": "f596741f933a3aa22987a5aace8ac0b458bbbb95db6b1796f853bf953f35bf30",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "f596741f933a3aa22987a5aace8ac0b458bbbb95db6b1796f853bf953f35bf30"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/upgrade/capstone-choice-repairs.txt",
+      "sha256": "4132864a57dc163390297153d6a9fe9ef76eab65a1b45e15e2e29ca2c9be019b",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "4132864a57dc163390297153d6a9fe9ef76eab65a1b45e15e2e29ca2c9be019b"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/upgrade/career-labs.txt",
+      "sha256": "be6571d8fc4dd04239d5100268380453befabc9837182f098e211f4a70cb183a",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "be6571d8fc4dd04239d5100268380453befabc9837182f098e211f4a70cb183a"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/upgrade/curriculum.txt",
+      "sha256": "fc47c085c77ebefa45fb31386d2be2fe66aed9a07b408b3e03ee41e78d8cbbf0",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "fc47c085c77ebefa45fb31386d2be2fe66aed9a07b408b3e03ee41e78d8cbbf0"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/upgrade/foundation-cases.txt",
+      "sha256": "88663937c49601e0570823047aca8a2a49d1ab2fd353645648f1be1274decb9d",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "88663937c49601e0570823047aca8a2a49d1ab2fd353645648f1be1274decb9d"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/upgrade/install_into_existing.py",
+      "sha256": "19b6cbbb5d53608bb019f5cbd0b2a0eb54d7bb79dfbbdc0ab33311bcf47fd8d9",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "c2cd8a9422e1e9820f24ef8537e606acc4f45c9fe5ea0c3fca129047683ba60d",
+        "7c2a207a65160489f2a160067ccb2506e78e7fcc9de2bafd1a370d1a14c0e5b3",
+        "a3ec97dc2acdb1d92908db2c7e6e24bd35ee6a46c342f04adb790ef1aac8e839",
+        "19b6cbbb5d53608bb019f5cbd0b2a0eb54d7bb79dfbbdc0ab33311bcf47fd8d9"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/upgrade/integrate.py",
+      "sha256": "278b3e288202f68048ab04ae6c8660046ac3f9412d9fba767e9f5eb93dd3e2b8",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "278b3e288202f68048ab04ae6c8660046ac3f9412d9fba767e9f5eb93dd3e2b8"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/upgrade/management-decisions.txt",
+      "sha256": "cf7f6a9b76f0642de0b40d83f2b60d43e47263710453c38d13f895cc837c5471",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "cf7f6a9b76f0642de0b40d83f2b60d43e47263710453c38d13f895cc837c5471"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/upgrade/management-practicum.txt",
+      "sha256": "ae2339232f07db560a32e5d71a947ed9674fa17c70e3817b509327807dc7bbdd",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "ae2339232f07db560a32e5d71a947ed9674fa17c70e3817b509327807dc7bbdd"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/upgrade/reports/balance.txt",
+      "sha256": "2bb0f678c033b48533e9f1b286ab6d698222d5bf1564a5adc501704a5251e961",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "060877883551959ab240a902b96da20643b2e70a1d7f2a2a179aa005fee5595a",
+        "2bb0f678c033b48533e9f1b286ab6d698222d5bf1564a5adc501704a5251e961"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/upgrade/reports/build.txt",
+      "sha256": "e0cbb459bf6136525ddd9186ded72955d4a1b72f6b8b9f91ce13506481e18942",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "e0cbb459bf6136525ddd9186ded72955d4a1b72f6b8b9f91ce13506481e18942"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/upgrade/reports/content-v7.txt",
+      "sha256": "71b3988059b6ba0745f83aa0f4a9bf6e55872fdd00485df4883b9b09661bba48",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "71b3988059b6ba0745f83aa0f4a9bf6e55872fdd00485df4883b9b09661bba48"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/upgrade/reports/content.txt",
+      "sha256": "9ae45a7df19ae49fe5582c10cdd84e2e9cdce5799ecfcec3ff352257dbe5eba6",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "9ae45a7df19ae49fe5582c10cdd84e2e9cdce5799ecfcec3ff352257dbe5eba6"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/upgrade/reports/http.txt",
+      "sha256": "a9cc998cfc08efcb8b9beafb3fb31902650bec913e37ed95524b904c36cc8afc",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "a9cc998cfc08efcb8b9beafb3fb31902650bec913e37ed95524b904c36cc8afc"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/upgrade/reports/media-v7.txt",
+      "sha256": "6bdf0b28906aad225b8ca8ffcaf67139bc43c80bb1fb6cc1069cf0ef8d737aca",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "6bdf0b28906aad225b8ca8ffcaf67139bc43c80bb1fb6cc1069cf0ef8d737aca"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/upgrade/reports/merge-reproduction.txt",
+      "sha256": "48b082e4414953fbe76d65fa105dd6619592dc04bdff77f9dc3c57d1043b7bd0",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "b1926f97228393f5948f2b2d7220dbe214388f5b6040652e3f237b63fb65aa1c",
+        "48b082e4414953fbe76d65fa105dd6619592dc04bdff77f9dc3c57d1043b7bd0"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/upgrade/reports/preservation.txt",
+      "sha256": "816266e8f975e650dcf7230e3bcae2bd43d96485cfda5351841f72a07b3b422e",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "816266e8f975e650dcf7230e3bcae2bd43d96485cfda5351841f72a07b3b422e"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/upgrade/reports/public.txt",
+      "sha256": "544078dd5760e442484dd924744e28c294a3d70aaec08fef598540e97f3f55c3",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "544078dd5760e442484dd924744e28c294a3d70aaec08fef598540e97f3f55c3"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/upgrade/reports/runtime.txt",
+      "sha256": "2471bc95d0f358e11e4d33feb92ce5ac1e4129c8043311642bed52de7010ec8f",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "2471bc95d0f358e11e4d33feb92ce5ac1e4129c8043311642bed52de7010ec8f"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/upgrade/reports/standard.txt",
+      "sha256": "775f4f185d87a2124acb268e0e17729c7b6f9b4b87028652eeee20f167921abb",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "6936836aded259c685af8c42fd38796dd8fc61e8aaa1a88cd1c29500d0dcc995",
+        "53e93745630b4b43e1e298c4ef04bbe2b0dfe22f6eb172a24602f39d0da720a8",
+        "775f4f185d87a2124acb268e0e17729c7b6f9b4b87028652eeee20f167921abb"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/upgrade/reports/sw.txt",
+      "sha256": "fdf8d98d50e97fa05225ed02c86e36a2483ee23b945333ac1ac7a1cdbc291f2e",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "fdf8d98d50e97fa05225ed02c86e36a2483ee23b945333ac1ac7a1cdbc291f2e"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/upgrade/reports/voice-v71.txt",
+      "sha256": "a99b38be82f00e38b4becdd9bfe3f7a1ba2b2de315f21024117dd579aef4c245",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "a99b38be82f00e38b4becdd9bfe3f7a1ba2b2de315f21024117dd579aef4c245"
+      ],
+      "change": true
+    },
+    {
+      "path": "tools/learning-hq/upgrade/wrangler.example.toml",
+      "sha256": "042bb28bbed97d9709c5713038e92e4a00dad722b673770c2e1cac0befffd534",
+      "previousGitBlob": null,
+      "acceptedReleaseSha256": [
+        "042bb28bbed97d9709c5713038e92e4a00dad722b673770c2e1cac0befffd534"
+      ],
+      "change": true
+    }
+  ]
+}

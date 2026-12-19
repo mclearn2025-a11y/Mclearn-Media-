@@ -1632,3 +1632,1015 @@ People trust leaders whose actions match their stated standards.`,
     ]
   }
 ];
+
+// CAREER_FOUNDATIONS_RELEASE: scoped short courses, not full training programs.
+courses.push(...[
+  {
+    "id": "adn",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Associate Degree Nursing (ADN) Readiness",
+    "description": "Plan prerequisite study, academic workload and supervised clinical education for an associate nursing route. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Plan prerequisite study, academic workload and supervised clinical education for an associate nursing route.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Prerequisite map",
+        "content": "Program prerequisites differ. Build a table from each college's current admissions page rather than relying on a friend's transcript. Identify course sequence, grades, recency rules, accepted transfers and deadlines. A prerequisite is a requirement before a later course; a corequisite is taken alongside it. A missed prerequisite can delay an entire cohort.",
+        "objective": "Explain prerequisite map and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "automotive",
+    "division": "original",
+    "category": "Trade career foundations",
+    "title": "Automotive Service Career Foundations",
+    "description": "Explore vehicle systems, diagnostic thinking and supervised training requirements. Three focused lessons, guided application tasks and a short formative self-check. Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally.",
+    "tagline": "Explore vehicle systems, diagnostic thinking and supervised training requirements.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "trades",
+    "tags": [
+      "career",
+      "trades",
+      "trades"
+    ],
+    "lessons": [
+      {
+        "title": "Systems overview",
+        "content": "Vehicles contain powertrain, electrical, braking, steering and other interacting systems. A symptom can have multiple causes; gather context before concluding which component failed. Safety-critical vehicle work requires trained technicians and appropriate equipment.",
+        "objective": "Explain systems overview and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "billing_coding",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Medical Billing and Coding Foundations",
+    "description": "Learn the distinction between clinical documentation, code systems, billing workflow and ethical review. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Learn the distinction between clinical documentation, code systems, billing workflow and ethical review.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Claims and code systems",
+        "content": "A medical code represents documented information in a standardized system. Diagnosis and procedure code sets serve different purposes; a claim communicates information to a payer. Codes must be supported by the actual authorized record and official coding rules. This course introduces workflow, not official code assignment or reimbursement advice.",
+        "objective": "Explain claims and code systems and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "biomed_tech",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Biomedical Equipment Technology Foundations",
+    "description": "Explore medical equipment maintenance concepts, service records and safe escalation without servicing live equipment. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Explore medical equipment maintenance concepts, service records and safe escalation without servicing live equipment.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Asset lifecycle",
+        "content": "Biomedical equipment technicians support the lifecycle of healthcare equipment: acquisition, inventory, maintenance, service and retirement. Safety-critical equipment requires authorized personnel, service procedures and testing. A student can learn asset management on fictional records without operating or modifying clinical equipment.",
+        "objective": "Explain asset lifecycle and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "bloodborne",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Bloodborne Pathogens Awareness",
+    "description": "Learn occupational exposure-control concepts and why employer-specific safety training is necessary. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Learn occupational exposure-control concepts and why employer-specific safety training is necessary.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Exposure control",
+        "content": "Bloodborne pathogens are microorganisms that can be transmitted through infected blood. OSHA's requirements address employers with occupational exposure. An exposure control plan describes how a workplace manages risk through controls, training and procedures. This primer is not OSHA-required employer training.",
+        "objective": "Explain exposure control and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "bsn",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Bachelor of Science in Nursing (BSN) Readiness",
+    "description": "Prepare for bachelor's-level reading, evidence interpretation and population-focused academic work. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Prepare for bachelor's-level reading, evidence interpretation and population-focused academic work.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "From question to evidence",
+        "content": "An evidence question describes the concern, the population and what outcome matters. Different study designs answer different questions; one article rarely settles a clinical issue. Appraise who was studied, how the comparison was made, missing data and whether results apply to a new population. This course does not authorize treatment decisions.",
+        "objective": "Explain from question to evidence and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "cloud_foundations",
+    "division": "original",
+    "category": "Technology career foundations",
+    "title": "Cloud Computing and Systems Foundations",
+    "description": "Explore deployment, storage, compute, permissions and cost controls in sandbox environments. Three focused lessons, guided application tasks and a short formative self-check. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
+    "tagline": "Explore deployment, storage, compute, permissions and cost controls in sandbox environments.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "technology",
+    "tags": [
+      "career",
+      "technology",
+      "technology"
+    ],
+    "lessons": [
+      {
+        "title": "Service models",
+        "content": "Cloud services provide computing resources over a network. Compute runs workloads; storage holds data; managed services shift some operational responsibility to a provider. Users remain responsible for appropriate access, data handling and configured limits. Read a provider's actual pricing and permissions before connecting any account.",
+        "objective": "Explain service models and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "community_health",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Community Health Worker Foundations",
+    "description": "Learn resource navigation, communication, community trust and referral boundaries. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Learn resource navigation, communication, community trust and referral boundaries.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Resource navigation",
+        "content": "Community health workers may help people navigate services, understand resources and connect with appropriate professionals. The role is not a substitute for clinical diagnosis or legal advice. Keep a current resource directory with eligibility, contact and last-checked date.",
+        "objective": "Explain resource navigation and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "cybersecurity",
+    "division": "original",
+    "category": "Technology career foundations",
+    "title": "Cybersecurity and Digital Trust Foundations",
+    "description": "Build defensive security literacy: assets, access control, phishing and incident response. Three focused lessons, guided application tasks and a short formative self-check. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
+    "tagline": "Build defensive security literacy: assets, access control, phishing and incident response.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "technology",
+    "tags": [
+      "career",
+      "technology",
+      "technology"
+    ],
+    "lessons": [
+      {
+        "title": "Risk and least privilege",
+        "content": "An asset is something of value, a threat is a potential harmful event, and a vulnerability is a weakness. Risk depends on context and potential consequences. Least privilege grants the minimum access needed for an authorized task. Regular review prevents old access from accumulating.",
+        "objective": "Explain risk and least privilege and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "data_analytics",
+    "division": "original",
+    "category": "Technology career foundations",
+    "title": "Data Analytics Foundations",
+    "description": "Study tidy data, measures, descriptive analysis and honest visualization. Three focused lessons, guided application tasks and a short formative self-check. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
+    "tagline": "Study tidy data, measures, descriptive analysis and honest visualization.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "technology",
+    "tags": [
+      "career",
+      "technology",
+      "technology"
+    ],
+    "lessons": [
+      {
+        "title": "Data structure",
+        "content": "Tidy datasets have a clear observation per row and variable per column. Define each field, unit and missing-value convention before analysis. Avoid treating blanks as zeros unless that assumption is documented and justified. Keep the original file and create a working copy.",
+        "objective": "Explain data structure and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "database",
+    "division": "original",
+    "category": "Technology career foundations",
+    "title": "Database and SQL Foundations",
+    "description": "Learn tables, constraints, SQL queries, safe updates and backups with local synthetic records. Three focused lessons, guided application tasks and a short formative self-check. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
+    "tagline": "Learn tables, constraints, SQL queries, safe updates and backups with local synthetic records.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "technology",
+    "tags": [
+      "career",
+      "technology",
+      "technology"
+    ],
+    "lessons": [
+      {
+        "title": "Tables and keys",
+        "content": "A relational table has rows and columns; a primary key identifies a row uniquely. A foreign key can connect a record to another table. Constraints protect consistency and help prevent duplicate or invalid records. Use synthetic training data, not personal records.",
+        "objective": "Explain tables and keys and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "dental_assistant",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Dental Assistant Foundations",
+    "description": "Explore dental-office workflow, infection prevention awareness, documentation and career readiness. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Explore dental-office workflow, infection prevention awareness, documentation and career readiness.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Team roles",
+        "content": "Dental offices include clinicians and support professionals with distinct responsibilities. Dental assistants may support scheduling, preparation and authorized chairside tasks. Permitted duties vary by state and training, particularly when additional credentials are required. Do not perform procedures from online explanations.",
+        "objective": "Explain team roles and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "ekg",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "EKG Technician Foundations",
+    "description": "Understand ECG terminology, signal quality and scope, without diagnosing rhythms or performing procedures. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Understand ECG terminology, signal quality and scope, without diagnosing rhythms or performing procedures.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Electrical signals",
+        "content": "An electrocardiogram records electrical activity as a waveform over time. The tracing is a representation, not the heart itself. A technician's training includes signal acquisition and quality checks, while clinical interpretation is performed by authorized professionals. Learning the vocabulary helps you understand why clear recordings and documentation matter.",
+        "objective": "Explain electrical signals and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "ems",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Emergency Medical Services Career Foundations",
+    "description": "Explore EMT and paramedic roles, system communication and training pathways without emergency-response instructions. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Explore EMT and paramedic roles, system communication and training pathways without emergency-response instructions.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "EMS systems",
+        "content": "EMS includes communications, field care, transport and coordination with receiving facilities. EMTs and paramedics have different training and authorized scope. This course builds vocabulary and career understanding; emergency care skills require approved instruction and practical assessment.",
+        "objective": "Explain eMS systems and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "health_admin",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Medical Office and Health Administration Foundations",
+    "description": "Develop scheduling, records, workflow and quality vocabulary for healthcare administration. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Develop scheduling, records, workflow and quality vocabulary for healthcare administration.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Scheduling and access",
+        "content": "Scheduling is a coordination problem: capacity, appointment type, availability and access needs can conflict. Use the office's procedures for prioritization and do not perform clinical triage unless authorized and trained. Record clearly what is booked and what needs follow-up.",
+        "objective": "Explain scheduling and access and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "hipaa",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "HIPAA and Health Information Privacy Foundations",
+    "description": "Introduce privacy concepts, responsible access and incident escalation; not legal advice or employer compliance certification. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Introduce privacy concepts, responsible access and incident escalation; not legal advice or employer compliance certification.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Protected information",
+        "content": "The HIPAA Privacy Rule governs protected health information in covered entities and relevant arrangements. A record may identify a person indirectly through details or metadata. Learn your organization's policy and role restrictions rather than assuming an online course makes data sharing permissible.",
+        "objective": "Explain protected information and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "home_health",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Home Health and Personal Care Foundations",
+    "description": "Explore home health aide and personal care assistant roles, boundaries and documentation. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Explore home health aide and personal care assistant roles, boundaries and documentation.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Home versus facility",
+        "content": "A home is a person's private space. Support workers respect routines, choices, property and privacy while following the authorized service plan. Home health and personal care roles can differ by program and jurisdiction. Clarify assigned duties with the supervisor rather than accepting an informal expansion of the role.",
+        "objective": "Explain home versus facility and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "imaging",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Radiologic and Imaging Technology Foundations",
+    "description": "Explore imaging modalities, image quality, privacy and education pathways without performing imaging. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Explore imaging modalities, image quality, privacy and education pathways without performing imaging.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Modalities",
+        "content": "Imaging modalities produce different types of information. X-ray-based methods, MRI and ultrasound rely on different physical principles and have distinct safety considerations. The appropriate modality is determined by authorized clinical professionals. Learn the vocabulary to understand the roles and training options, not to select an exam for a real patient.",
+        "objective": "Explain modalities and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "industrial",
+    "division": "original",
+    "category": "Trade career foundations",
+    "title": "Industrial Maintenance and Automation Foundations",
+    "description": "Learn maintenance reliability, documentation and automation concepts without servicing energized machinery. Three focused lessons, guided application tasks and a short formative self-check. Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally.",
+    "tagline": "Learn maintenance reliability, documentation and automation concepts without servicing energized machinery.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "trades",
+    "tags": [
+      "career",
+      "trades",
+      "trades"
+    ],
+    "lessons": [
+      {
+        "title": "Reliability vocabulary",
+        "content": "Preventive maintenance is scheduled to reduce failure likelihood; corrective maintenance responds to faults; predictive approaches use condition evidence. Work orders track authorized tasks, observations and results. Machinery servicing requires appropriate isolation, training and authorization.",
+        "objective": "Explain reliability vocabulary and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "it_support",
+    "division": "original",
+    "category": "Technology career foundations",
+    "title": "IT Support and Computer Technician Foundations",
+    "description": "Learn reproducible troubleshooting, hardware and software vocabulary, tickets and basic secure support. Three focused lessons, guided application tasks and a short formative self-check. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
+    "tagline": "Learn reproducible troubleshooting, hardware and software vocabulary, tickets and basic secure support.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "technology",
+    "tags": [
+      "career",
+      "technology",
+      "technology"
+    ],
+    "lessons": [
+      {
+        "title": "Troubleshooting sequence",
+        "content": "Troubleshooting begins with defining the symptom, gathering context, isolating one variable and testing a reversible hypothesis. Distinguish a symptom from its cause. Record what changed and verify the user's original problem is resolved. Before changing data or settings, confirm authorization and backups.",
+        "objective": "Explain troubleshooting sequence and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "lab_tech",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Medical Laboratory Technician Foundations",
+    "description": "Explore specimen workflow, measurement quality, laboratory roles and credential pathways. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Explore specimen workflow, measurement quality, laboratory roles and credential pathways.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Laboratory phases",
+        "content": "Laboratory testing has preanalytical, analytical and postanalytical phases. Identity, quality and chain of information matter at every stage. A laboratory technician works within assigned procedures and supervision, while interpretation and diagnosis require appropriate expertise. Actual sample handling must be learned in approved practical training.",
+        "objective": "Explain laboratory phases and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "long_term_care",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Long-Term Care Foundations",
+    "description": "Study dignity, continuity, aging-service settings and teamwork for long-term care career exploration. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Study dignity, continuity, aging-service settings and teamwork for long-term care career exploration.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Care settings",
+        "content": "Long-term care describes support provided over time in settings such as residences, home services and nursing facilities. These settings differ in staffing, services and rules. Preserve dignity and autonomy rather than assuming a person wants the same routine as another resident.",
+        "objective": "Explain care settings and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "lpn",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Practical Nursing (LPN/LVN) Foundations",
+    "description": "Explore practical nursing, scope, clear documentation and preparation for an approved program. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Explore practical nursing, scope, clear documentation and preparation for an approved program.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Role and scope",
+        "content": "Practical and vocational nurses work within a legally defined scope that varies by jurisdiction. Compare the tasks authorized by the local board, the employer's policy and your own demonstrated competence; permission in one setting does not transfer automatically to another. A care team communicates uncertainty rather than improvising outside assigned duties.",
+        "objective": "Explain role and scope and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "medical_assistant",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Medical Assistant Foundations",
+    "description": "Learn ambulatory workflow, administrative support and role boundaries. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Learn ambulatory workflow, administrative support and role boundaries.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Clinic flow",
+        "content": "Medical assistants may support both front-office and clinical workflows. Appointments, intake, documentation, room readiness and follow-up depend on a consistent handoff. Requirements and permitted tasks vary by state, credential and employer. Identify the responsible clinician whenever an issue goes beyond an assigned role.",
+        "objective": "Explain clinic flow and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "mental_health",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Behavioral and Mental Health Technician Foundations",
+    "description": "Explore support roles, respectful communication, boundaries and escalation; no diagnosis, therapy or crisis-management certification. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Explore support roles, respectful communication, boundaries and escalation; no diagnosis, therapy or crisis-management certification.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Support without diagnosis",
+        "content": "Behavioral health support workers may help maintain structured environments, observe and communicate within assigned roles. Mental health diagnoses and treatment plans require appropriately qualified professionals. Use person-first or identity-first language according to preference and distinguish observed behavior from assumptions.",
+        "objective": "Explain support without diagnosis and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "networking",
+    "division": "original",
+    "category": "Technology career foundations",
+    "title": "Computer Networking Foundations",
+    "description": "Understand addressing, name resolution, packet flow and network troubleshooting. Three focused lessons, guided application tasks and a short formative self-check. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
+    "tagline": "Understand addressing, name resolution, packet flow and network troubleshooting.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "technology",
+    "tags": [
+      "career",
+      "technology",
+      "technology"
+    ],
+    "lessons": [
+      {
+        "title": "Address and name",
+        "content": "An IP address identifies a network interface in its context; DNS resolves names to information such as addresses. A network may appear broken when only name resolution fails. Separate address reachability, name resolution and application behavior when troubleshooting.",
+        "objective": "Explain address and name and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "ot",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Occupational Therapy and OTA Foundations",
+    "description": "Learn occupation-centered practice, participation, adaptation and differences among OT, OTA and aide roles. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Learn occupation-centered practice, participation, adaptation and differences among OT, OTA and aide roles.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Occupation and participation",
+        "content": "In occupational therapy, occupation means meaningful activities of everyday life, not just paid employment. Tasks, environments and personal preferences all influence participation. Occupational therapy professionals assess and support participation within their training and scope. Study fictional examples rather than designing real treatment.",
+        "objective": "Explain occupation and participation and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "patient_care_tech",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Patient Care Technician Foundations",
+    "description": "Explore patient-care support, reporting and teamwork beyond the CNA starting point. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Explore patient-care support, reporting and teamwork beyond the CNA starting point.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Team assignments",
+        "content": "Patient care technician titles and responsibilities vary by institution. Some duties overlap with nurse aide work; others require additional supervised training. The assigned care plan, current instructions and employer policies define what the technician may do. Clarify ambiguous assignments before taking action.",
+        "objective": "Explain team assignments and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "patient_rights",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Patient Rights, Consent and Cultural Humility",
+    "description": "Explore respectful communication, consent literacy and equitable access without legal or clinical advice. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Explore respectful communication, consent literacy and equitable access without legal or clinical advice.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Respect and choice",
+        "content": "Respect includes listening to individual preferences, explaining what you can do and protecting privacy. A person's choice is not inferred from age, disability, culture or family wishes. When a consent or capacity issue arises, follow facility policy and refer to the appropriate qualified professional.",
+        "objective": "Explain respect and choice and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "patient_safety",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Patient Safety and Infection Prevention Foundations",
+    "description": "Understand patient safety culture, infection prevention concepts and reporting boundaries. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Understand patient safety culture, infection prevention concepts and reporting boundaries.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Safety culture",
+        "content": "A safety culture encourages people to speak up about hazards, near misses and ambiguous instructions. A near miss is a situation that could have caused harm but did not. Reporting routes and investigation policies belong to the facility; the purpose of learning is to prevent repeated failures. Confidential details should not be shared in this app.",
+        "objective": "Explain safety culture and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "pharmacy_tech",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Pharmacy Technician Foundations",
+    "description": "Explore medication information literacy, inventory accuracy and pharmacist-supervised workflow; no dosing advice. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Explore medication information literacy, inventory accuracy and pharmacist-supervised workflow; no dosing advice.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Role boundaries",
+        "content": "Pharmacy technicians help pharmacists with authorized dispensing support, inventory and records. The pharmacist is the appropriate professional for clinical medication counseling; state requirements differ. A technician must know when a question needs the pharmacist rather than treating a familiar-looking name as sufficient evidence.",
+        "objective": "Explain role boundaries and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "phlebotomy",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Phlebotomy Foundations",
+    "description": "Understand specimen workflow, terminology, traceability and training requirements; no hands-on collection instructions. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Understand specimen workflow, terminology, traceability and training requirements; no hands-on collection instructions.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Specimen journey",
+        "content": "A specimen travels from an order to collection, identification, transport, laboratory processing and reporting. The collection process must be learned in supervised training. Traceability means the lab can connect the specimen to the correct person and order. A break in identity or documentation can make otherwise accurate testing unusable.",
+        "objective": "Explain specimen journey and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "project_management",
+    "division": "original",
+    "category": "Technology career foundations",
+    "title": "Project Management Foundations",
+    "description": "Plan scope, schedule, risks and stakeholder communication using a practical fictional project. Three focused lessons, guided application tasks and a short formative self-check. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
+    "tagline": "Plan scope, schedule, risks and stakeholder communication using a practical fictional project.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "technology",
+    "tags": [
+      "career",
+      "technology",
+      "technology"
+    ],
+    "lessons": [
+      {
+        "title": "Scope and deliverables",
+        "content": "Scope defines the work included and excluded; a deliverable is an observable output. Acceptance criteria describe what must be true for stakeholders to accept the deliverable. Clear criteria prevent disagreement late in a project. Change requests should record impact and approval.",
+        "objective": "Explain scope and deliverables and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "pt",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Physical Therapy and PTA Foundations",
+    "description": "Understand rehabilitation roles, function, measurement and education pathways; no exercise prescription. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Understand rehabilitation roles, function, measurement and education pathways; no exercise prescription.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Movement and function",
+        "content": "Rehabilitation often distinguishes body functions from activities and participation. A person may have a movement limitation and still participate using an adaptation or support. Physical therapists assess and provide care within their professional scope; assistants and aides have different training and supervision requirements.",
+        "objective": "Explain movement and function and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "respiratory",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Respiratory Therapy Foundations",
+    "description": "Understand the profession, respiratory vocabulary and measurement literacy without treatment directions. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Understand the profession, respiratory vocabulary and measurement literacy without treatment directions.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Respiration concepts",
+        "content": "Ventilation is movement of air; gas exchange is transfer of gases across surfaces. These concepts are related but not identical. Respiratory therapists evaluate and support respiratory care within licensed practice where applicable. A measurement or symptom on its own does not authorize a learner to recommend treatment.",
+        "objective": "Explain respiration concepts and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "rn",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Registered Nursing (RN) Foundations",
+    "description": "Study the RN role, clinical reasoning vocabulary and professional teamwork before or alongside approved nursing education. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Study the RN role, clinical reasoning vocabulary and professional teamwork before or alongside approved nursing education.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "The reasoning cycle",
+        "content": "Clinical reasoning means gathering relevant information, considering possible explanations, planning with the team, evaluating what happened and revising the plan. These are thinking skills rather than permission to diagnose or treat independently as an unlicensed learner. A useful study habit is to distinguish evidence from assumptions and identify missing information.",
+        "objective": "Explain the reasoning cycle and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "rn_bsn",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "RN-to-BSN Bridge Readiness",
+    "description": "Explore degree-completion planning, professional reflection and quality improvement for licensed RNs. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Explore degree-completion planning, professional reflection and quality improvement for licensed RNs.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Bridge comparison",
+        "content": "A bridge program builds on prior nursing education. Compare entry requirements, active licensure conditions, transfer evaluation, attendance expectations and capstone requirements. Obtain a written degree plan; titles alone do not establish credit equivalency or eligibility.",
+        "objective": "Explain bridge comparison and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "sterile_processing",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Sterile Processing Foundations",
+    "description": "Study instrument flow, traceability and quality systems; supervised processing and credential-specific preparation are separate. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Study instrument flow, traceability and quality systems; supervised processing and credential-specific preparation are separate.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Contamination and flow",
+        "content": "Sterile processing is a controlled workflow that separates contaminated, cleaned, inspected and processed items. The distinction between cleaning and sterilization matters: cleaning removes soil; sterilization is a validated process addressing viable microorganisms. Staff follow device instructions, facility policies and supervised training. This course does not give operational sterilizer settings.",
+        "objective": "Explain contamination and flow and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "surgical_tech",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Surgical Technology Foundations",
+    "description": "Explore perioperative team roles, terminology, inventory awareness and approved training. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Explore perioperative team roles, terminology, inventory awareness and approved training.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Perioperative team",
+        "content": "Operating-room teamwork includes multiple defined professionals, each contributing to safety and communication. Surgical technologists support the operative environment within their training and scope. A learner should distinguish preparation, coordination and observation from the licensed clinical decisions made by the appropriate professionals.",
+        "objective": "Explain perioperative team and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "utility",
+    "division": "original",
+    "category": "Trade career foundations",
+    "title": "Water, Utilities and Infrastructure Foundations",
+    "description": "Study public infrastructure systems, record quality and operator qualification pathways. Three focused lessons, guided application tasks and a short formative self-check. Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally.",
+    "tagline": "Study public infrastructure systems, record quality and operator qualification pathways.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "trades",
+    "tags": [
+      "career",
+      "trades",
+      "trades"
+    ],
+    "lessons": [
+      {
+        "title": "Infrastructure map",
+        "content": "Water and wastewater systems use different functions to deliver service and manage waste. Public infrastructure relies on monitoring, maintenance and documented quality controls. Operations must follow site procedures, permits and trained personnel. This course does not authorize operation or chemical adjustments.",
+        "objective": "Explain infrastructure map and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "web_dev",
+    "division": "original",
+    "category": "Technology career foundations",
+    "title": "Web and Application Development Foundations",
+    "description": "Build semantic HTML, responsive layout, accessible interactions and a first tested web project. Three focused lessons, guided application tasks and a short formative self-check. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
+    "tagline": "Build semantic HTML, responsive layout, accessible interactions and a first tested web project.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "technology",
+    "tags": [
+      "career",
+      "technology",
+      "technology"
+    ],
+    "lessons": [
+      {
+        "title": "Structure",
+        "content": "HTML describes the meaning and structure of a page. Use headings in a logical order, real links for navigation, form labels for inputs and buttons for actions. Semantic structure helps assistive technology and makes your code easier to maintain. Avoid replacing every element with a clickable generic container.",
+        "objective": "Explain structure and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "welding",
+    "division": "original",
+    "category": "Trade career foundations",
+    "title": "Welding and Fabrication Career Foundations",
+    "description": "Explore fabrication drawings, quality concepts and apprenticeship readiness without operational welding instructions. Three focused lessons, guided application tasks and a short formative self-check. Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally.",
+    "tagline": "Explore fabrication drawings, quality concepts and apprenticeship readiness without operational welding instructions.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "trades",
+    "tags": [
+      "career",
+      "trades",
+      "trades"
+    ],
+    "lessons": [
+      {
+        "title": "Drawings and measurement",
+        "content": "Fabrication drawings communicate dimensions, tolerances and relationships. A tolerance specifies an acceptable variation, not a target to exceed. Read units and revision history before estimating materials. Welding processes require supervised instruction and appropriate safety controls.",
+        "objective": "Explain drawings and measurement and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  }
+]);

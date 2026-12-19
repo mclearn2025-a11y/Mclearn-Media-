@@ -183,9 +183,8 @@ Object.assign(A, {
 
 /* ---------- Voice quiz: #voicequiz-<course>. Hands-free where the browser can listen; tap to answer anywhere. ---------- */
 const VQ = {cid:null, list:[], i:0, score:0, picked:null, on:false, heard:'', rec:null, gen:0};
-function say(text){ return new Promise(res => { if (!DEV.speech) return res(); const u = new SpeechSynthesisUtterance(text);
-  const v = S.voice && speechSynthesis.getVoices().find(x => x.voiceURI === S.voice); if (v) { u.voice = v; u.lang = v.lang; } else u.lang = /^en/i.test(DEV.lang) ? DEV.lang : 'en-US';
-  u.rate = S.speechRate; u.onend = u.onerror = () => res(); speechSynthesis.speak(u); }); }
+function say(text){ return new Promise(res => { if (!DEV.speech || !soundOn()) return res(); const u = new SpeechSynthesisUtterance(text);
+  speechConfig(u, esUI() ? 'es-US' : 'en-US'); u.onend = u.onerror = () => res(); if(!speechPlay(u))res(); }); }
 function parseChoice(alts, q){
   for (const raw of alts) { const t = ' ' + lc(raw).replace(/[^a-z0-9 ]/g, ' ') + ' ';
     if (/\b(stop|quit|end|finish)\b/.test(t)) return 'stop'; if (/\b(repeat|again|say that)\b/.test(t)) return 'repeat'; if (/\b(skip|pass|next)\b/.test(t)) return 'skip';
@@ -240,8 +239,8 @@ function vqAnswer(n){ const it = VQ.list[VQ.i], q = vqQ(); if (VQ.picked !== nul
 function finishVQ(){ const c = byId(VQ.cid); S.practiceHistory.unshift({course:c.id, date:new Date().toISOString(), score:VQ.score, total:VQ.list.length}); log(`Voice quiz: ${c.title}, ${VQ.score}/${VQ.list.length}`); save(); redraw(); }
 Object.assign(A, {
   vqStart(b){ const c = byId(VQ.cid), n = +b.dataset.n, pool = b.dataset.missed ? missedIn(c) : c.questions.map((_, i) => i); Object.assign(VQ, {list:shuffle(pool).slice(0, n).map(qi => ({c:c.id, qi})), i:0, score:0, picked:null, heard:''});
-    startCourse(c); if (DEV.speech) { VQ.on = true; redraw(); vqRun(); } else redraw(); },
-  vqGo(){ VQ.on = true; redraw(); vqRun(); },
+    startCourse(c); if (DEV.speech && soundOn()) { startVoiceChannel(); VQ.on = true; redraw(); vqRun(); } else redraw(); },
+  vqGo(){ if(!DEV.speech||!requireSound())return; startVoiceChannel(); VQ.on = true; redraw(); vqRun(); },
   vqStop(){ VQ.on = false; VQ.gen = (VQ.gen || 0) + 1; if (DEV.speech) speechSynthesis.cancel(); if (VQ.rec) try { VQ.rec.abort(); } catch (e) {} redraw(); },
   vqPick(b){ if (VQ.on) { VQ.gen++; speechSynthesis.cancel(); if (VQ.rec) try { VQ.rec.abort(); } catch (e) {} } vqAnswer(+b.dataset.n); if (VQ.on) vqRun(); },
   vqNext(){ VQ.i++; VQ.picked = null; VQ.heard = ''; if (VQ.i >= VQ.list.length) finishVQ(); else redraw(); },

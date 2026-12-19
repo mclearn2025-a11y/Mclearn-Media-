@@ -1,0 +1,44 @@
+| Course | Type | Units | Lessons | Bank | Meets standard | Gaps |
+|---|---|---|---|---|---|---|
+| ACT Preparation: English, Math, Reading and Science | exam | 7 | 34 | 1363 | Yes | none |
+| AI and Digital Productivity | original | 7 | 30 | 90 | Yes | none |
+| Understanding and Living with Autism | original | 7 | 30 | 90 | Yes | none |
+| Black History: Before Adam, Beyond the Chains | original | 10 | 40 | 80 | Yes | none |
+| Carpentry and Construction Training: Tools, Framing, Finishing and Career Prep | original | 6 | 30 | 72 | Yes | none |
+| Civil Service Exam Prep: Federal, State and Local Government Jobs | exam | 7 | 35 | 424 | Yes | none |
+| Nurse Aide (CNA) Exam and Career Prep | exam | 7 | 30 | 252 | Yes | none |
+| Paying for College: Aid, Scholarships and Smart Borrowing | original | 7 | 30 | 90 | Yes | none |
+| Credit and Debt: Build Credit, Borrow Wisely, Get Out of Debt | original | 7 | 30 | 90 | Yes | none |
+| Electrician Training: Safety, Theory, Code and Licensing Prep | original | 6 | 30 | 72 | Yes | none |
+| Entrepreneurship and Small Business | original | 7 | 30 | 90 | Yes | none |
+| Filmmaking and Screenwriting | original | 7 | 30 | 90 | Yes | none |
+| Financial Literacy: Build, Manage and Protect Your Money | original | 7 | 30 | 90 | Yes | none |
+| Foundations of Reading (890) | exam | 7 | 34 | 1024 | Yes | none |
+| HVAC Training: Heating, Air Conditioning, Refrigeration and EPA 608 Prep | original | 6 | 30 | 72 | Yes | none |
+| Investing Basics: Grow Your Money for the Long Term | original | 7 | 30 | 90 | Yes | none |
+| Jobsite Safety: OSHA 10 and 30 Construction Prep | original | 6 | 30 | 72 | Yes | none |
+| Leadership and Communication | original | 7 | 30 | 90 | Yes | none |
+| Advanced Management Accelerator | original | 7 | 30 | 90 | Yes | none |
+| Medical Terminology and the Human Body | original | 6 | 30 | 134 | Yes | none |
+| Ministry and Preaching: Foundations for Pastoral Service | original | 6 | 30 | 72 | Yes | none |
+| Money Basics: Budgeting and Saving | original | 7 | 30 | 90 | Yes | none |
+| Music Production and Creative Business | original | 7 | 30 | 90 | Yes | none |
+| National Board for Gifted, Part 1: The Component 1 Test | exam | 8 | 37 | 486 | Yes | none |
+| National Board for Gifted, Part 2: The Portfolio (Components 2 to 4) | exam | 8 | 32 | 150 | Yes | none |
+| National Board for Gifted, Part 3: Gifted Education Mastery | exam | 7 | 30 | 193 | Yes | none |
+| Plumbing Training: Safety, Systems, Code and Licensing Prep | original | 6 | 30 | 72 | Yes | none |
+| Praxis Elementary Education: Multiple Subjects (5001) | exam | 8 | 43 | 474 | Yes | none |
+| Praxis Teaching Reading: Elementary (5205) | exam | 7 | 34 | 1014 | Yes | none |
+| Praxis 5355: Special Education Foundational Knowledge | exam | 7 | 34 | 1016 | Yes | none |
+| Praxis 5358: Gifted Education | exam | 7 | 34 | 1046 | Yes | none |
+| Praxis 5362: English to Speakers of Other Languages | exam | 7 | 34 | 1016 | Yes | none |
+| Praxis 5412: Educational Leadership | exam | 7 | 34 | 1023 | Yes | none |
+| Praxis Core Academic Skills for Educators (5752: Reading, Writing and Math) | exam | 7 | 34 | 1016 | Yes | none |
+| Praxis Principles of Learning and Teaching (PLT) | exam | 7 | 34 | 1029 | Yes | none |
+| Writing, Publishing and Storytelling | original | 7 | 30 | 90 | Yes | none |
+| Digital SAT Preparation: Reading and Writing and Math | exam | 7 | 34 | 1053 | Yes | none |
+| Money for Small Business: Start, Price, Fund and Protect | original | 7 | 30 | 90 | Yes | none |
+| Taxes 101: Understand, File and Plan Your Taxes | original | 7 | 30 | 90 | Yes | none |
+| ACT WorkKeys Trainer: NCRC Applied Math, Graphic Literacy and Workplace Documents | exam | 7 | 34 | 602 | Yes | none |
+Course standard: 40 of 40 courses meet every rule; 0 problems.
+Career foundation (separate short-course scope): 42 checked; 0 problems. Not counted as full courses.

@@ -1,0 +1,724 @@
+{
+  "id": "health_admin",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "health",
+  "division": "original",
+  "title": "Medical Office and Health Administration Foundations",
+  "tagline": "Develop scheduling, records, workflow and quality vocabulary for healthcare administration.",
+  "description": "Develop scheduling, records, workflow and quality vocabulary for healthcare administration. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "objectives": [
+    "Explain scheduling and access and apply the key distinction to a fictional or authorized study example.",
+    "Explain records and access rights and apply the key distinction to a fictional or authorized study example.",
+    "Explain workflow improvement and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "BLS Occupational Outlook Handbook — Healthcare occupations",
+      "https://www.bls.gov/ooh/healthcare/"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Scheduling and access",
+      "summary": "Scheduling is a coordination problem: capacity, appointment type, availability and access needs can conflict.",
+      "lessons": [
+        {
+          "title": "Scheduling and access",
+          "objective": "Explain scheduling and access and apply the key distinction to a fictional or authorized study example.",
+          "content": "Scheduling is a coordination problem: capacity, appointment type, availability and access needs can conflict. Use the office's procedures for prioritization and do not perform clinical triage unless authorized and trained. Record clearly what is booked and what needs follow-up.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Build a fictional schedule with five appointments, two accessibility needs and one unresolved request. The underlying principle is that clinical assessment belongs to qualified staff. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Build a fictional schedule with five appointments, two accessibility needs and one unresolved request. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Build a fictional schedule with five appointments, two accessibility needs and one unresolved request.",
+              "answer": "Use the authorized clinical route. Clinical assessment belongs to qualified staff. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should happen to a clinical urgency question outside the scheduler role?",
+              "choices": [
+                "Give a diagnosis by phone",
+                "Guess the level of urgency",
+                "Ignore the request",
+                "Use the authorized clinical route"
+              ],
+              "answer": 3,
+              "explanation": "Use the authorized clinical route. Clinical assessment belongs to qualified staff.",
+              "whyNot": [
+                [
+                  "Give a diagnosis by phone",
+                  "That exceeds scheduling duties."
+                ],
+                [
+                  "Guess the level of urgency",
+                  "This can cause unsafe decisions."
+                ],
+                [
+                  "Ignore the request",
+                  "It may require follow-up."
+                ]
+              ],
+              "category": "Scheduling and access"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Scheduling and access",
+              "Scheduling is a coordination problem: capacity, appointment type, availability and access needs can conflict."
+            ],
+            [
+              "Reasoning",
+              "Clinical assessment belongs to qualified staff."
+            ],
+            [
+              "Application",
+              "Build a fictional schedule with five appointments, two accessibility needs and one unresolved request."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Scheduling and access",
+            "Clinical assessment belongs to qualified staff."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Records and access rights",
+      "summary": "Access controls restrict which staff members may view or change information for legitimate work.",
+      "lessons": [
+        {
+          "title": "Records and access rights",
+          "objective": "Explain records and access rights and apply the key distinction to a fictional or authorized study example.",
+          "content": "Access controls restrict which staff members may view or change information for legitimate work. A shared password undermines accountability. Use authorized record systems and correct mistakes using the documented process. Administrative work should not require access to unrelated information.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Create a synthetic role-access table for scheduler, biller and supervisor. The underlying principle is that individual access supports traceability. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Create a synthetic role-access table for scheduler, biller and supervisor. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Create a synthetic role-access table for scheduler, biller and supervisor.",
+              "answer": "They undermine accountability and access control. Individual access supports traceability. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why avoid shared logins?",
+              "choices": [
+                "They improve audit accuracy",
+                "They make every task legally authorized",
+                "They undermine accountability and access control",
+                "They remove privacy obligations"
+              ],
+              "answer": 2,
+              "explanation": "They undermine accountability and access control. Individual access supports traceability.",
+              "whyNot": [
+                [
+                  "They improve audit accuracy",
+                  "Shared identities obscure responsibility."
+                ],
+                [
+                  "They make every task legally authorized",
+                  "A login does not grant broad authority."
+                ],
+                [
+                  "They remove privacy obligations",
+                  "Obligations remain."
+                ]
+              ],
+              "category": "Records and access rights"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Records and access rights",
+              "Access controls restrict which staff members may view or change information for legitimate work."
+            ],
+            [
+              "Reasoning",
+              "Individual access supports traceability."
+            ],
+            [
+              "Application",
+              "Create a synthetic role-access table for scheduler, biller and supervisor."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Records and access rights",
+            "Individual access supports traceability."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Workflow improvement",
+      "summary": "A bottleneck is a constraint that delays throughput.",
+      "lessons": [
+        {
+          "title": "Workflow improvement",
+          "objective": "Explain workflow improvement and apply the key distinction to a fictional or authorized study example.",
+          "content": "A bottleneck is a constraint that delays throughput. Map the process before proposing changes, then track a defined measure such as turnaround time. A balancing measure checks whether faster service creates errors or other problems.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Map a fictional referral workflow with one delay and propose a nonclinical measurement plan. The underlying principle is that it checks unwanted effects. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Map a fictional referral workflow with one delay and propose a nonclinical measurement plan. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Map a fictional referral workflow with one delay and propose a nonclinical measurement plan.",
+              "answer": "Post-change error rate. It checks unwanted effects. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which is a balancing measure?",
+              "choices": [
+                "The number of office chairs",
+                "A promise to improve",
+                "Post-change error rate",
+                "Only processing speed"
+              ],
+              "answer": 2,
+              "explanation": "Post-change error rate. It checks unwanted effects.",
+              "whyNot": [
+                [
+                  "The number of office chairs",
+                  "It is unrelated to the proposed change."
+                ],
+                [
+                  "A promise to improve",
+                  "It is not a measurement."
+                ],
+                [
+                  "Only processing speed",
+                  "That is the primary outcome, not balance."
+                ]
+              ],
+              "category": "Workflow improvement"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Workflow improvement",
+              "A bottleneck is a constraint that delays throughput."
+            ],
+            [
+              "Reasoning",
+              "It checks unwanted effects."
+            ],
+            [
+              "Application",
+              "Map a fictional referral workflow with one delay and propose a nonclinical measurement plan."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Workflow improvement",
+            "It checks unwanted effects."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "Finding the cause of scheduling delays",
+      "lessons": [
+        {
+          "title": "Finding the cause of scheduling delays",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional medical-office administrative queue shows 30 appointment requests received and 24 processed in one day. Under simple assumptions, six requests join the outstanding balance. This does not identify why processing was delayed or whether any individual is at fault. Compare stages, data quality, workload and accessible contact routes. Use a mock dataset only; no clinical triage or scheduling decisions are authorized by this exercise.",
+          "example": "A worked decision: 6 requests. 30 minus 24 equals 6.",
+          "apply": "Map the request queue, compute the daily increase and propose one administrative measure. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "30 synthetic requests arrive and 24 are processed. What is the modeled queue growth?",
+              "choices": [
+                "54 requests",
+                "24 requests",
+                "30 requests",
+                "6 requests"
+              ],
+              "answer": 3,
+              "explanation": "6 requests. 30 minus 24 equals 6.",
+              "whyNot": [
+                [
+                  "54 requests",
+                  "This adds demand and completion instead of calculating the gap."
+                ],
+                [
+                  "24 requests",
+                  "This is processed volume."
+                ],
+                [
+                  "30 requests",
+                  "This is new demand."
+                ]
+              ],
+              "category": "Finding the cause of scheduling delays"
+            }
+          ],
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Map the request queue, compute the daily increase and propose one administrative measure.",
+              "answer": "6 requests. 30 minus 24 equals 6. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "Finding the cause of scheduling delays"
+            ],
+            [
+              "Key judgment",
+              "6 requests"
+            ],
+            [
+              "Study task",
+              "Map the request queue, compute the daily increase and propose one administrative measure."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "Finding the cause of scheduling delays"
+          ],
+          [
+            "Key judgment",
+            "6 requests"
+          ],
+          [
+            "Study task",
+            "Map the request queue, compute the daily increase and propose one administrative measure."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Compare service measures",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Compare service measures",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A fictional clinic schedules 50 appointments and completes 40; another schedules 80 and completes 60. Completion counts differ, but rates are 80 and 75 percent. Define both measures before comparing.",
+          "example": "A worked decision: The first site at 80 percent. 40/50 exceeds 60/80.",
+          "apply": "Compute both rates and explain why volume alone misleads. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A fictional clinic schedules 50 appointments and completes 40; another schedules 80 and completes 60.\n\nWhich site has the higher completion rate?",
+              "choices": [
+                "Both sites at 75 percent.",
+                "The first site at 80 percent.",
+                "The second site at 60 percent.",
+                "Neither site has a measurable rate."
+              ],
+              "answer": 1,
+              "explanation": "The first site at 80 percent. 40/50 exceeds 60/80.",
+              "whyNot": [
+                [
+                  "The second site at 60 percent.",
+                  "The second site at 60 percent. is not supported by the case. 40/50 exceeds 60/80."
+                ],
+                [
+                  "Both sites at 75 percent.",
+                  "Both sites at 75 percent. is not supported by the case. 40/50 exceeds 60/80."
+                ],
+                [
+                  "Neither site has a measurable rate.",
+                  "Neither site has a measurable rate. is not supported by the case. 40/50 exceeds 60/80."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Compute both rates and explain why volume alone misleads.",
+              "answer": "40/50 exceeds 60/80. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A fictional clinic schedules 50 appointments and completes 40; another schedules 80 and completes 60. Completion counts differ, but rates are 80 and 75 percent. Define both measures before comparing."
+            ],
+            [
+              "Work product",
+              "Compute both rates and explain why volume alone misleads."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Compute both rates and explain why volume alone misleads."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Map administrative responsibilities",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Map administrative responsibilities",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A fictional office has unresolved scheduling, record access and budget questions. A learner identifies which responsible role and policy source should address each one rather than collecting unnecessary personal records.",
+          "example": "A worked decision: Clear ownership, status and relevant evidence. Useful logs support action while limiting unnecessary data.",
+          "apply": "Draft an issue-owner table with a privacy-safe evidence field. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A fictional office has unresolved scheduling, record access and budget questions.\n\nWhat makes an issue log useful?",
+              "choices": [
+                "A collection of rumors about the staff.",
+                "Clear ownership, status and relevant evidence.",
+                "A complete copy of every personal record.",
+                "An anonymous list with no follow-up date."
+              ],
+              "answer": 1,
+              "explanation": "Clear ownership, status and relevant evidence. Useful logs support action while limiting unnecessary data.",
+              "whyNot": [
+                [
+                  "A complete copy of every personal record.",
+                  "A complete copy of every personal record. is not supported by the case. Useful logs support action while limiting unnecessary data."
+                ],
+                [
+                  "A collection of rumors about the staff.",
+                  "A collection of rumors about the staff. is not supported by the case. Useful logs support action while limiting unnecessary data."
+                ],
+                [
+                  "An anonymous list with no follow-up date.",
+                  "An anonymous list with no follow-up date. is not supported by the case. Useful logs support action while limiting unnecessary data."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Draft an issue-owner table with a privacy-safe evidence field.",
+              "answer": "Useful logs support action while limiting unnecessary data. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A fictional office has unresolved scheduling, record access and budget questions. A learner identifies which responsible role and policy source should address each one rather than collecting unnecessary personal records."
+            ],
+            [
+              "Work product",
+              "Draft an issue-owner table with a privacy-safe evidence field."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Draft an issue-owner table with a privacy-safe evidence field."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "What should happen to a clinical urgency question outside the scheduler role?",
+      "choices": [
+        "Give a diagnosis by phone",
+        "Guess the level of urgency",
+        "Ignore the request",
+        "Use the authorized clinical route"
+      ],
+      "answer": 3,
+      "explanation": "Use the authorized clinical route. Clinical assessment belongs to qualified staff.",
+      "whyNot": [
+        [
+          "Give a diagnosis by phone",
+          "That exceeds scheduling duties."
+        ],
+        [
+          "Guess the level of urgency",
+          "This can cause unsafe decisions."
+        ],
+        [
+          "Ignore the request",
+          "It may require follow-up."
+        ]
+      ],
+      "category": "Scheduling and access"
+    },
+    {
+      "q": "Why avoid shared logins?",
+      "choices": [
+        "They improve audit accuracy",
+        "They make every task legally authorized",
+        "They undermine accountability and access control",
+        "They remove privacy obligations"
+      ],
+      "answer": 2,
+      "explanation": "They undermine accountability and access control. Individual access supports traceability.",
+      "whyNot": [
+        [
+          "They improve audit accuracy",
+          "Shared identities obscure responsibility."
+        ],
+        [
+          "They make every task legally authorized",
+          "A login does not grant broad authority."
+        ],
+        [
+          "They remove privacy obligations",
+          "Obligations remain."
+        ]
+      ],
+      "category": "Records and access rights"
+    },
+    {
+      "q": "Which is a balancing measure?",
+      "choices": [
+        "The number of office chairs",
+        "A promise to improve",
+        "Post-change error rate",
+        "Only processing speed"
+      ],
+      "answer": 2,
+      "explanation": "Post-change error rate. It checks unwanted effects.",
+      "whyNot": [
+        [
+          "The number of office chairs",
+          "It is unrelated to the proposed change."
+        ],
+        [
+          "A promise to improve",
+          "It is not a measurement."
+        ],
+        [
+          "Only processing speed",
+          "That is the primary outcome, not balance."
+        ]
+      ],
+      "category": "Workflow improvement"
+    },
+    {
+      "q": "30 synthetic requests arrive and 24 are processed. What is the modeled queue growth?",
+      "choices": [
+        "54 requests",
+        "24 requests",
+        "30 requests",
+        "6 requests"
+      ],
+      "answer": 3,
+      "explanation": "6 requests. 30 minus 24 equals 6.",
+      "whyNot": [
+        [
+          "54 requests",
+          "This adds demand and completion instead of calculating the gap."
+        ],
+        [
+          "24 requests",
+          "This is processed volume."
+        ],
+        [
+          "30 requests",
+          "This is new demand."
+        ]
+      ],
+      "category": "Finding the cause of scheduling delays"
+    },
+    {
+      "q": "A fictional clinic schedules 50 appointments and completes 40; another schedules 80 and completes 60.\n\nWhich site has the higher completion rate?",
+      "choices": [
+        "Both sites at 75 percent.",
+        "The first site at 80 percent.",
+        "The second site at 60 percent.",
+        "Neither site has a measurable rate."
+      ],
+      "answer": 1,
+      "explanation": "The first site at 80 percent. 40/50 exceeds 60/80.",
+      "whyNot": [
+        [
+          "The second site at 60 percent.",
+          "The second site at 60 percent. is not supported by the case. 40/50 exceeds 60/80."
+        ],
+        [
+          "Both sites at 75 percent.",
+          "Both sites at 75 percent. is not supported by the case. 40/50 exceeds 60/80."
+        ],
+        [
+          "Neither site has a measurable rate.",
+          "Neither site has a measurable rate. is not supported by the case. 40/50 exceeds 60/80."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A fictional office has unresolved scheduling, record access and budget questions.\n\nWhat makes an issue log useful?",
+      "choices": [
+        "A collection of rumors about the staff.",
+        "Clear ownership, status and relevant evidence.",
+        "A complete copy of every personal record.",
+        "An anonymous list with no follow-up date."
+      ],
+      "answer": 1,
+      "explanation": "Clear ownership, status and relevant evidence. Useful logs support action while limiting unnecessary data.",
+      "whyNot": [
+        [
+          "A complete copy of every personal record.",
+          "A complete copy of every personal record. is not supported by the case. Useful logs support action while limiting unnecessary data."
+        ],
+        [
+          "A collection of rumors about the staff.",
+          "A collection of rumors about the staff. is not supported by the case. Useful logs support action while limiting unnecessary data."
+        ],
+        [
+          "An anonymous list with no follow-up date.",
+          "An anonymous list with no follow-up date. is not supported by the case. Useful logs support action while limiting unnecessary data."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

@@ -1,0 +1,724 @@
+{
+  "id": "dental_assistant",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "health",
+  "division": "original",
+  "title": "Dental Assistant Foundations",
+  "tagline": "Explore dental-office workflow, infection prevention awareness, documentation and career readiness.",
+  "description": "Explore dental-office workflow, infection prevention awareness, documentation and career readiness. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "objectives": [
+    "Explain team roles and apply the key distinction to a fictional or authorized study example.",
+    "Explain workflow and records and apply the key distinction to a fictional or authorized study example.",
+    "Explain training route and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "BLS Occupational Outlook Handbook — Healthcare occupations",
+      "https://www.bls.gov/ooh/healthcare/"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Team roles",
+      "summary": "Dental offices include clinicians and support professionals with distinct responsibilities.",
+      "lessons": [
+        {
+          "title": "Team roles",
+          "objective": "Explain team roles and apply the key distinction to a fictional or authorized study example.",
+          "content": "Dental offices include clinicians and support professionals with distinct responsibilities. Dental assistants may support scheduling, preparation and authorized chairside tasks. Permitted duties vary by state and training, particularly when additional credentials are required. Do not perform procedures from online explanations.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Compare job advertisements for dental assistant and dental hygienist in the same state. The underlying principle is that each must support the task. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Compare job advertisements for dental assistant and dental hygienist in the same state. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Compare job advertisements for dental assistant and dental hygienist in the same state.",
+              "answer": "Law, training, policy. Each must support the task. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What determines whether a dental assistant may perform a task?",
+              "choices": [
+                "Law, training, policy",
+                "Another job's title",
+                "A video tutorial",
+                "A patient's request"
+              ],
+              "answer": 0,
+              "explanation": "Law, training, policy. Each must support the task.",
+              "whyNot": [
+                [
+                  "Another job's title",
+                  "Roles are distinct."
+                ],
+                [
+                  "A video tutorial",
+                  "It does not establish clinical competence."
+                ],
+                [
+                  "A patient's request",
+                  "Requests cannot broaden legal scope."
+                ]
+              ],
+              "category": "Team roles"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Team roles",
+              "Dental offices include clinicians and support professionals with distinct responsibilities."
+            ],
+            [
+              "Reasoning",
+              "Each must support the task."
+            ],
+            [
+              "Application",
+              "Compare job advertisements for dental assistant and dental hygienist in the same state."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Team roles",
+            "Each must support the task."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Workflow and records",
+      "summary": "Dental practice documentation links appointments, identity, procedure records and follow-up.",
+      "lessons": [
+        {
+          "title": "Workflow and records",
+          "objective": "Explain workflow and records and apply the key distinction to a fictional or authorized study example.",
+          "content": "Dental practice documentation links appointments, identity, procedure records and follow-up. Use the assigned record system and report discrepancies. A learner can practice a mock administrative checklist with synthetic information, never actual patient files.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Create a fictional appointment flow and identify two record verification points. The underlying principle is that no patient information is exposed. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Create a fictional appointment flow and identify two record verification points. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Create a fictional appointment flow and identify two record verification points.",
+              "answer": "A synthetic appointment record. No patient information is exposed. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which example is safe for independent practice?",
+              "choices": [
+                "A synthetic appointment record",
+                "A copied coworker's credentials",
+                "A photographed patient chart",
+                "A guessed history"
+              ],
+              "answer": 0,
+              "explanation": "A synthetic appointment record. No patient information is exposed.",
+              "whyNot": [
+                [
+                  "A copied coworker's credentials",
+                  "This undermines access control."
+                ],
+                [
+                  "A photographed patient chart",
+                  "It may disclose sensitive information."
+                ],
+                [
+                  "A guessed history",
+                  "It creates false records."
+                ]
+              ],
+              "category": "Workflow and records"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Workflow and records",
+              "Dental practice documentation links appointments, identity, procedure records and follow-up."
+            ],
+            [
+              "Reasoning",
+              "No patient information is exposed."
+            ],
+            [
+              "Application",
+              "Create a fictional appointment flow and identify two record verification points."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Workflow and records",
+            "No patient information is exposed."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Training route",
+      "summary": "Some dental assistant positions require specific approved training, credentials or expanded-function permission.",
+      "lessons": [
+        {
+          "title": "Training route",
+          "objective": "Explain training route and apply the key distinction to a fictional or authorized study example.",
+          "content": "Some dental assistant positions require specific approved training, credentials or expanded-function permission. Verify state board rules and the credential issuer. Hands-on instruction and observed competency cannot be replaced by the course.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Compare two program descriptions and list what credentials each explicitly supports. The underlying principle is that it publishes the rules. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Compare two program descriptions and list what credentials each explicitly supports. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Compare two program descriptions and list what credentials each explicitly supports.",
+              "answer": "The relevant state dental board. It publishes the rules. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What source is authoritative for state-authorized duties?",
+              "choices": [
+                "The relevant state dental board",
+                "An informal job discussion",
+                "A badge from this site",
+                "A course provider's marketing alone"
+              ],
+              "answer": 0,
+              "explanation": "The relevant state dental board. It publishes the rules.",
+              "whyNot": [
+                [
+                  "An informal job discussion",
+                  "It can be outdated."
+                ],
+                [
+                  "A badge from this site",
+                  "It is a learning record."
+                ],
+                [
+                  "A course provider's marketing alone",
+                  "It is not regulatory authority."
+                ]
+              ],
+              "category": "Training route"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Training route",
+              "Some dental assistant positions require specific approved training, credentials or expanded-function permission."
+            ],
+            [
+              "Reasoning",
+              "It publishes the rules."
+            ],
+            [
+              "Application",
+              "Compare two program descriptions and list what credentials each explicitly supports."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Training route",
+            "It publishes the rules."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "A training schedule discrepancy",
+      "lessons": [
+        {
+          "title": "A training schedule discrepancy",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional dental-office administrative training log has conflicting appointment identifiers. The activity is a paper record review with no clinical or chairside action. A schedule supports reliable coordination when identifiers and statuses are accurate. Record the conflict and describe how an authorized staff member would confirm the correct source according to workplace policy; do not infer a person's procedure or clinical condition from the schedule.",
+          "example": "A worked decision: Record the discrepancy for authorized verification. The correct identifier remains unknown.",
+          "apply": "Make a discrepancy ticket describing synthetic identifiers, sources and review owner. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "Two mock schedule entries have conflicting identifiers. Which action is evidence-based?",
+              "choices": [
+                "Overwrite one record silently",
+                "Copy the identifier from a different appointment",
+                "Record the discrepancy for authorized verification",
+                "Infer the intended procedure from a title"
+              ],
+              "answer": 2,
+              "explanation": "Record the discrepancy for authorized verification. The correct identifier remains unknown.",
+              "whyNot": [
+                [
+                  "Overwrite one record silently",
+                  "The record would lose its change history."
+                ],
+                [
+                  "Copy the identifier from a different appointment",
+                  "That may create a new error."
+                ],
+                [
+                  "Infer the intended procedure from a title",
+                  "A title is not sufficient clinical evidence."
+                ]
+              ],
+              "category": "A training schedule discrepancy"
+            }
+          ],
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Make a discrepancy ticket describing synthetic identifiers, sources and review owner.",
+              "answer": "Record the discrepancy for authorized verification. The correct identifier remains unknown. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "A training schedule discrepancy"
+            ],
+            [
+              "Key judgment",
+              "Record the discrepancy for authorized verification"
+            ],
+            [
+              "Study task",
+              "Make a discrepancy ticket describing synthetic identifiers, sources and review owner."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "A training schedule discrepancy"
+          ],
+          [
+            "Key judgment",
+            "Record the discrepancy for authorized verification"
+          ],
+          [
+            "Study task",
+            "Make a discrepancy ticket describing synthetic identifiers, sources and review owner."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Check a mock appointment record",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Check a mock appointment record",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A fictional patient appointment has contradictory time fields. An assistant learner verifies the authoritative schedule and documents uncertainty rather than assuming which time is valid.",
+          "example": "A worked decision: Check the approved scheduling record. Approved record verification is the reliable approach.",
+          "apply": "Build a mock discrepancy report for the scheduler. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A fictional patient appointment has contradictory time fields.\n\nWhat would resolve the conflict?",
+              "choices": [
+                "Check the approved scheduling record.",
+                "A copy of both times in a message.",
+                "A guess based on the early time.",
+                "A silent edit to the unfamiliar entry."
+              ],
+              "answer": 0,
+              "explanation": "Check the approved scheduling record. Approved record verification is the reliable approach.",
+              "whyNot": [
+                [
+                  "A guess based on the early time.",
+                  "A guess based on the early time. is not supported by the case. Approved record verification is the reliable approach."
+                ],
+                [
+                  "A copy of both times in a message.",
+                  "A copy of both times in a message. is not supported by the case. Approved record verification is the reliable approach."
+                ],
+                [
+                  "A silent edit to the unfamiliar entry.",
+                  "A silent edit to the unfamiliar entry. is not supported by the case. Approved record verification is the reliable approach."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Build a mock discrepancy report for the scheduler.",
+              "answer": "Approved record verification is the reliable approach. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A fictional patient appointment has contradictory time fields. An assistant learner verifies the authoritative schedule and documents uncertainty rather than assuming which time is valid."
+            ],
+            [
+              "Work product",
+              "Build a mock discrepancy report for the scheduler."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Build a mock discrepancy report for the scheduler."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Research role-specific duties",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Research role-specific duties",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "Dental assisting and dental hygiene are separate occupational pathways. A learner verifies local duties, required training and credential expectations for the intended role, not for a similarly named job.",
+          "example": "A worked decision: The role's applicable legal and employer requirements. Permitted duties depend on the exact role and regulatory setting.",
+          "apply": "Compare the two careers in a source table. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "Dental assisting and dental hygiene are separate occupational pathways.\n\nWhat distinguishes permitted duties?",
+              "choices": [
+                "The personal preference of a course participant.",
+                "The length of a particular study video.",
+                "The role's applicable legal and employer requirements.",
+                "The appearance of a clinic's promotional photo."
+              ],
+              "answer": 2,
+              "explanation": "The role's applicable legal and employer requirements. Permitted duties depend on the exact role and regulatory setting.",
+              "whyNot": [
+                [
+                  "The appearance of a clinic's promotional photo.",
+                  "The appearance of a clinic's promotional photo. is not supported by the case. Permitted duties depend on the exact role and regulatory setting."
+                ],
+                [
+                  "The length of a particular study video.",
+                  "The length of a particular study video. is not supported by the case. Permitted duties depend on the exact role and regulatory setting."
+                ],
+                [
+                  "The personal preference of a course participant.",
+                  "The personal preference of a course participant. is not supported by the case. Permitted duties depend on the exact role and regulatory setting."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Compare the two careers in a source table.",
+              "answer": "Permitted duties depend on the exact role and regulatory setting. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "Dental assisting and dental hygiene are separate occupational pathways. A learner verifies local duties, required training and credential expectations for the intended role, not for a similarly named job."
+            ],
+            [
+              "Work product",
+              "Compare the two careers in a source table."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Compare the two careers in a source table."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "What determines whether a dental assistant may perform a task?",
+      "choices": [
+        "Law, training, policy",
+        "Another job's title",
+        "A video tutorial",
+        "A patient's request"
+      ],
+      "answer": 0,
+      "explanation": "Law, training, policy. Each must support the task.",
+      "whyNot": [
+        [
+          "Another job's title",
+          "Roles are distinct."
+        ],
+        [
+          "A video tutorial",
+          "It does not establish clinical competence."
+        ],
+        [
+          "A patient's request",
+          "Requests cannot broaden legal scope."
+        ]
+      ],
+      "category": "Team roles"
+    },
+    {
+      "q": "Which example is safe for independent practice?",
+      "choices": [
+        "A synthetic appointment record",
+        "A copied coworker's credentials",
+        "A photographed patient chart",
+        "A guessed history"
+      ],
+      "answer": 0,
+      "explanation": "A synthetic appointment record. No patient information is exposed.",
+      "whyNot": [
+        [
+          "A copied coworker's credentials",
+          "This undermines access control."
+        ],
+        [
+          "A photographed patient chart",
+          "It may disclose sensitive information."
+        ],
+        [
+          "A guessed history",
+          "It creates false records."
+        ]
+      ],
+      "category": "Workflow and records"
+    },
+    {
+      "q": "What source is authoritative for state-authorized duties?",
+      "choices": [
+        "The relevant state dental board",
+        "An informal job discussion",
+        "A badge from this site",
+        "A course provider's marketing alone"
+      ],
+      "answer": 0,
+      "explanation": "The relevant state dental board. It publishes the rules.",
+      "whyNot": [
+        [
+          "An informal job discussion",
+          "It can be outdated."
+        ],
+        [
+          "A badge from this site",
+          "It is a learning record."
+        ],
+        [
+          "A course provider's marketing alone",
+          "It is not regulatory authority."
+        ]
+      ],
+      "category": "Training route"
+    },
+    {
+      "q": "Two mock schedule entries have conflicting identifiers. Which action is evidence-based?",
+      "choices": [
+        "Overwrite one record silently",
+        "Copy the identifier from a different appointment",
+        "Record the discrepancy for authorized verification",
+        "Infer the intended procedure from a title"
+      ],
+      "answer": 2,
+      "explanation": "Record the discrepancy for authorized verification. The correct identifier remains unknown.",
+      "whyNot": [
+        [
+          "Overwrite one record silently",
+          "The record would lose its change history."
+        ],
+        [
+          "Copy the identifier from a different appointment",
+          "That may create a new error."
+        ],
+        [
+          "Infer the intended procedure from a title",
+          "A title is not sufficient clinical evidence."
+        ]
+      ],
+      "category": "A training schedule discrepancy"
+    },
+    {
+      "q": "A fictional patient appointment has contradictory time fields.\n\nWhat would resolve the conflict?",
+      "choices": [
+        "Check the approved scheduling record.",
+        "A copy of both times in a message.",
+        "A guess based on the early time.",
+        "A silent edit to the unfamiliar entry."
+      ],
+      "answer": 0,
+      "explanation": "Check the approved scheduling record. Approved record verification is the reliable approach.",
+      "whyNot": [
+        [
+          "A guess based on the early time.",
+          "A guess based on the early time. is not supported by the case. Approved record verification is the reliable approach."
+        ],
+        [
+          "A copy of both times in a message.",
+          "A copy of both times in a message. is not supported by the case. Approved record verification is the reliable approach."
+        ],
+        [
+          "A silent edit to the unfamiliar entry.",
+          "A silent edit to the unfamiliar entry. is not supported by the case. Approved record verification is the reliable approach."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "Dental assisting and dental hygiene are separate occupational pathways.\n\nWhat distinguishes permitted duties?",
+      "choices": [
+        "The personal preference of a course participant.",
+        "The length of a particular study video.",
+        "The role's applicable legal and employer requirements.",
+        "The appearance of a clinic's promotional photo."
+      ],
+      "answer": 2,
+      "explanation": "The role's applicable legal and employer requirements. Permitted duties depend on the exact role and regulatory setting.",
+      "whyNot": [
+        [
+          "The appearance of a clinic's promotional photo.",
+          "The appearance of a clinic's promotional photo. is not supported by the case. Permitted duties depend on the exact role and regulatory setting."
+        ],
+        [
+          "The length of a particular study video.",
+          "The length of a particular study video. is not supported by the case. Permitted duties depend on the exact role and regulatory setting."
+        ],
+        [
+          "The personal preference of a course participant.",
+          "The personal preference of a course participant. is not supported by the case. Permitted duties depend on the exact role and regulatory setting."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

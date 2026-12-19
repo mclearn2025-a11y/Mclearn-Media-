@@ -1,0 +1,752 @@
+{
+  "id": "it_support",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "technology",
+  "division": "original",
+  "title": "IT Support and Computer Technician Foundations",
+  "tagline": "Learn reproducible troubleshooting, hardware and software vocabulary, tickets and basic secure support.",
+  "description": "Learn reproducible troubleshooting, hardware and software vocabulary, tickets and basic secure support. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
+  "objectives": [
+    "Explain troubleshooting sequence and apply the key distinction to a fictional or authorized study example.",
+    "Explain hardware and operating systems and apply the key distinction to a fictional or authorized study example.",
+    "Explain support tickets and permissions and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "BLS — computer and information technology occupations",
+      "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+    ],
+    [
+      "MDN — Learn web development",
+      "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Troubleshooting sequence",
+      "summary": "Troubleshooting begins with defining the symptom, gathering context, isolating one variable and testing a reversible hypothesis.",
+      "lessons": [
+        {
+          "title": "Troubleshooting sequence",
+          "objective": "Explain troubleshooting sequence and apply the key distinction to a fictional or authorized study example.",
+          "content": "Troubleshooting begins with defining the symptom, gathering context, isolating one variable and testing a reversible hypothesis. Distinguish a symptom from its cause. Record what changed and verify the user's original problem is resolved. Before changing data or settings, confirm authorization and backups.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: A fictional laptop has unreliable Wi-Fi but another device works; list safe checks and what each would establish. The underlying principle is that evidence narrows the hypothesis. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "A fictional laptop has unreliable Wi-Fi but another device works; list safe checks and what each would establish. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "A fictional laptop has unreliable Wi-Fi but another device works; list safe checks and what each would establish.",
+              "answer": "Collect symptoms and compare known conditions. Evidence narrows the hypothesis. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which is the best first step?",
+              "choices": [
+                "Assume the network is broken",
+                "Replace every component",
+                "Reinstall the operating system immediately",
+                "Collect symptoms and compare known conditions"
+              ],
+              "answer": 3,
+              "explanation": "Collect symptoms and compare known conditions. Evidence narrows the hypothesis.",
+              "whyNot": [
+                [
+                  "Assume the network is broken",
+                  "Another device may provide contrary evidence."
+                ],
+                [
+                  "Replace every component",
+                  "It is wasteful and untested."
+                ],
+                [
+                  "Reinstall the operating system immediately",
+                  "It is destructive and premature."
+                ]
+              ],
+              "category": "Troubleshooting sequence"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Troubleshooting sequence",
+              "Troubleshooting begins with defining the symptom, gathering context, isolating one variable and testing a reversible hypothesis."
+            ],
+            [
+              "Reasoning",
+              "Evidence narrows the hypothesis."
+            ],
+            [
+              "Application",
+              "A fictional laptop has unreliable Wi-Fi but another device works; list safe checks and what each would establish."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Troubleshooting sequence",
+            "Evidence narrows the hypothesis."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Hardware and operating systems",
+      "summary": "Hardware is the physical device; an operating system manages hardware resources and provides services to applications.",
+      "lessons": [
+        {
+          "title": "Hardware and operating systems",
+          "objective": "Explain hardware and operating systems and apply the key distinction to a fictional or authorized study example.",
+          "content": "Hardware is the physical device; an operating system manages hardware resources and provides services to applications. Storage holds persistent files while memory supports active processes. A slow computer can have multiple causes; check resource usage and the issue context before purchasing parts.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Build a fictional asset list with memory, storage, OS version and observed symptom. The underlying principle is that it retains saved files. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Build a fictional asset list with memory, storage, OS version and observed symptom. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Build a fictional asset list with memory, storage, OS version and observed symptom.",
+              "answer": "Persistent storage. It retains saved files. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which component stores files across shutdown?",
+              "choices": [
+                "Volatile working memory",
+                "CPU registers",
+                "Persistent storage",
+                "A network address"
+              ],
+              "answer": 2,
+              "explanation": "Persistent storage. It retains saved files.",
+              "whyNot": [
+                [
+                  "Volatile working memory",
+                  "It typically loses its contents without power."
+                ],
+                [
+                  "CPU registers",
+                  "They hold temporary processing state."
+                ],
+                [
+                  "A network address",
+                  "It identifies a network endpoint."
+                ]
+              ],
+              "category": "Hardware and operating systems"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Hardware and operating systems",
+              "Hardware is the physical device; an operating system manages hardware resources and provides services to applications."
+            ],
+            [
+              "Reasoning",
+              "It retains saved files."
+            ],
+            [
+              "Application",
+              "Build a fictional asset list with memory, storage, OS version and observed symptom."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Hardware and operating systems",
+            "It retains saved files."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Support tickets and permissions",
+      "summary": "A support ticket records the issue, business impact, steps taken, result and follow-up.",
+      "lessons": [
+        {
+          "title": "Support tickets and permissions",
+          "objective": "Explain support tickets and permissions and apply the key distinction to a fictional or authorized study example.",
+          "content": "A support ticket records the issue, business impact, steps taken, result and follow-up. Do not request passwords; use approved identity and access workflows. Test with harmless examples and avoid exposing user data. Compare official certification objectives if pursuing a credential.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Draft a support ticket for a fictional printer problem; add an escalation condition. The underlying principle is that this enables reproducible support. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Draft a support ticket for a fictional printer problem; add an escalation condition. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Draft a support ticket for a fictional printer problem; add an escalation condition.",
+              "answer": "Symptoms, actions and result. This enables reproducible support. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What belongs in a support ticket?",
+              "choices": [
+                "A guessed solution labeled confirmed",
+                "The user's plain-text password",
+                "Unrelated personal files",
+                "Symptoms, actions and result"
+              ],
+              "answer": 3,
+              "explanation": "Symptoms, actions and result. This enables reproducible support.",
+              "whyNot": [
+                [
+                  "A guessed solution labeled confirmed",
+                  "That misrepresents evidence."
+                ],
+                [
+                  "The user's plain-text password",
+                  "Passwords should not be collected."
+                ],
+                [
+                  "Unrelated personal files",
+                  "They are not needed."
+                ]
+              ],
+              "category": "Support tickets and permissions"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Support tickets and permissions",
+              "A support ticket records the issue, business impact, steps taken, result and follow-up."
+            ],
+            [
+              "Reasoning",
+              "This enables reproducible support."
+            ],
+            [
+              "Application",
+              "Draft a support ticket for a fictional printer problem; add an escalation condition."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Support tickets and permissions",
+            "This enables reproducible support."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "A reproducible support ticket",
+      "lessons": [
+        {
+          "title": "A reproducible support ticket",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional community center reports a printer problem. One laptop cannot print; another can. A good ticket separates observation, hypothesis and authorized test. The evidence narrows possible causes but does not prove which setting, application or device is responsible. Identify a reversible test on a synthetic setup, record the before state and check the original symptom afterward. Do not collect passwords or change production systems without permission.",
+          "example": "A worked decision: The symptom differs between the two devices. This is observed and guides troubleshooting.",
+          "apply": "Write a support ticket with two observations, one hypothesis, a reversible test and expected verification. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "One laptop cannot print but another can. Which conclusion is justified?",
+              "choices": [
+                "The network password must be shared",
+                "The printer hardware is definitely broken",
+                "The symptom differs between the two devices",
+                "The operating system must be erased"
+              ],
+              "answer": 2,
+              "explanation": "The symptom differs between the two devices. This is observed and guides troubleshooting.",
+              "whyNot": [
+                [
+                  "The network password must be shared",
+                  "No evidence requires password collection."
+                ],
+                [
+                  "The printer hardware is definitely broken",
+                  "Another device prints successfully."
+                ],
+                [
+                  "The operating system must be erased",
+                  "A destructive response is premature."
+                ]
+              ],
+              "category": "A reproducible support ticket"
+            }
+          ],
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write a support ticket with two observations, one hypothesis, a reversible test and expected verification.",
+              "answer": "The symptom differs between the two devices. This is observed and guides troubleshooting. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "A reproducible support ticket"
+            ],
+            [
+              "Key judgment",
+              "The symptom differs between the two devices"
+            ],
+            [
+              "Study task",
+              "Write a support ticket with two observations, one hypothesis, a reversible test and expected verification."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "A reproducible support ticket"
+          ],
+          [
+            "Key judgment",
+            "The symptom differs between the two devices"
+          ],
+          [
+            "Study task",
+            "Write a support ticket with two observations, one hypothesis, a reversible test and expected verification."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Triage a synthetic ticket",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Triage a synthetic ticket",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A fictional user reports that one application cannot open, while another still works. A useful ticket records the affected application, exact reported error and time, then identifies a testable hypothesis rather than assuming hardware failure.",
+          "example": "A worked decision: The exact error and affected application. Specific reproducible symptoms help narrow the issue.",
+          "apply": "Write a mock support ticket and a non-destructive diagnostic question. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A fictional user reports that one application cannot open, while another still works.\n\nWhich detail is directly useful for triage?",
+              "choices": [
+                "The exact error and affected application.",
+                "A guess that the entire network failed.",
+                "An assumption the computer is obsolete.",
+                "The user's unrelated personal background."
+              ],
+              "answer": 0,
+              "explanation": "The exact error and affected application. Specific reproducible symptoms help narrow the issue.",
+              "whyNot": [
+                [
+                  "An assumption the computer is obsolete.",
+                  "An assumption the computer is obsolete. is not supported by the case. Specific reproducible symptoms help narrow the issue."
+                ],
+                [
+                  "The user's unrelated personal background.",
+                  "The user's unrelated personal background. is not supported by the case. Specific reproducible symptoms help narrow the issue."
+                ],
+                [
+                  "A guess that the entire network failed.",
+                  "A guess that the entire network failed. is not supported by the case. Specific reproducible symptoms help narrow the issue."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Write a mock support ticket and a non-destructive diagnostic question.",
+              "answer": "Specific reproducible symptoms help narrow the issue. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A fictional user reports that one application cannot open, while another still works. A useful ticket records the affected application, exact reported error and time, then identifies a testable hypothesis rather than assuming hardware failure."
+            ],
+            [
+              "Work product",
+              "Write a mock support ticket and a non-destructive diagnostic question."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Write a mock support ticket and a non-destructive diagnostic question."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Create a resolution knowledge entry",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Create a resolution knowledge entry",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A classroom ticket was resolved after an approved setting change. The learner documents symptoms, affected version, steps verified in a toy environment and rollback information, without sharing private credentials.",
+          "example": "A worked decision: A reproducible symptom and verified resolution context. Context and evidence make troubleshooting guidance repeatable.",
+          "apply": "Draft a knowledge-base entry for the fictional ticket. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A classroom ticket was resolved after an approved setting change.\n\nWhat makes the entry reusable?",
+              "choices": [
+                "A screenshot containing a password field value.",
+                "A promise that the fix works everywhere.",
+                "A vague statement that something was fixed.",
+                "A reproducible symptom and verified resolution context."
+              ],
+              "answer": 3,
+              "explanation": "A reproducible symptom and verified resolution context. Context and evidence make troubleshooting guidance repeatable.",
+              "whyNot": [
+                [
+                  "A vague statement that something was fixed.",
+                  "A vague statement that something was fixed. is not supported by the case. Context and evidence make troubleshooting guidance repeatable."
+                ],
+                [
+                  "A screenshot containing a password field value.",
+                  "A screenshot containing a password field value. is not supported by the case. Context and evidence make troubleshooting guidance repeatable."
+                ],
+                [
+                  "A promise that the fix works everywhere.",
+                  "A promise that the fix works everywhere. is not supported by the case. Context and evidence make troubleshooting guidance repeatable."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Draft a knowledge-base entry for the fictional ticket.",
+              "answer": "Context and evidence make troubleshooting guidance repeatable. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A classroom ticket was resolved after an approved setting change. The learner documents symptoms, affected version, steps verified in a toy environment and rollback information, without sharing private credentials."
+            ],
+            [
+              "Work product",
+              "Draft a knowledge-base entry for the fictional ticket."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Draft a knowledge-base entry for the fictional ticket."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "Which is the best first step?",
+      "choices": [
+        "Assume the network is broken",
+        "Replace every component",
+        "Reinstall the operating system immediately",
+        "Collect symptoms and compare known conditions"
+      ],
+      "answer": 3,
+      "explanation": "Collect symptoms and compare known conditions. Evidence narrows the hypothesis.",
+      "whyNot": [
+        [
+          "Assume the network is broken",
+          "Another device may provide contrary evidence."
+        ],
+        [
+          "Replace every component",
+          "It is wasteful and untested."
+        ],
+        [
+          "Reinstall the operating system immediately",
+          "It is destructive and premature."
+        ]
+      ],
+      "category": "Troubleshooting sequence"
+    },
+    {
+      "q": "Which component stores files across shutdown?",
+      "choices": [
+        "Volatile working memory",
+        "CPU registers",
+        "Persistent storage",
+        "A network address"
+      ],
+      "answer": 2,
+      "explanation": "Persistent storage. It retains saved files.",
+      "whyNot": [
+        [
+          "Volatile working memory",
+          "It typically loses its contents without power."
+        ],
+        [
+          "CPU registers",
+          "They hold temporary processing state."
+        ],
+        [
+          "A network address",
+          "It identifies a network endpoint."
+        ]
+      ],
+      "category": "Hardware and operating systems"
+    },
+    {
+      "q": "What belongs in a support ticket?",
+      "choices": [
+        "A guessed solution labeled confirmed",
+        "The user's plain-text password",
+        "Unrelated personal files",
+        "Symptoms, actions and result"
+      ],
+      "answer": 3,
+      "explanation": "Symptoms, actions and result. This enables reproducible support.",
+      "whyNot": [
+        [
+          "A guessed solution labeled confirmed",
+          "That misrepresents evidence."
+        ],
+        [
+          "The user's plain-text password",
+          "Passwords should not be collected."
+        ],
+        [
+          "Unrelated personal files",
+          "They are not needed."
+        ]
+      ],
+      "category": "Support tickets and permissions"
+    },
+    {
+      "q": "One laptop cannot print but another can. Which conclusion is justified?",
+      "choices": [
+        "The network password must be shared",
+        "The printer hardware is definitely broken",
+        "The symptom differs between the two devices",
+        "The operating system must be erased"
+      ],
+      "answer": 2,
+      "explanation": "The symptom differs between the two devices. This is observed and guides troubleshooting.",
+      "whyNot": [
+        [
+          "The network password must be shared",
+          "No evidence requires password collection."
+        ],
+        [
+          "The printer hardware is definitely broken",
+          "Another device prints successfully."
+        ],
+        [
+          "The operating system must be erased",
+          "A destructive response is premature."
+        ]
+      ],
+      "category": "A reproducible support ticket"
+    },
+    {
+      "q": "A fictional user reports that one application cannot open, while another still works.\n\nWhich detail is directly useful for triage?",
+      "choices": [
+        "The exact error and affected application.",
+        "A guess that the entire network failed.",
+        "An assumption the computer is obsolete.",
+        "The user's unrelated personal background."
+      ],
+      "answer": 0,
+      "explanation": "The exact error and affected application. Specific reproducible symptoms help narrow the issue.",
+      "whyNot": [
+        [
+          "An assumption the computer is obsolete.",
+          "An assumption the computer is obsolete. is not supported by the case. Specific reproducible symptoms help narrow the issue."
+        ],
+        [
+          "The user's unrelated personal background.",
+          "The user's unrelated personal background. is not supported by the case. Specific reproducible symptoms help narrow the issue."
+        ],
+        [
+          "A guess that the entire network failed.",
+          "A guess that the entire network failed. is not supported by the case. Specific reproducible symptoms help narrow the issue."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A classroom ticket was resolved after an approved setting change.\n\nWhat makes the entry reusable?",
+      "choices": [
+        "A screenshot containing a password field value.",
+        "A promise that the fix works everywhere.",
+        "A vague statement that something was fixed.",
+        "A reproducible symptom and verified resolution context."
+      ],
+      "answer": 3,
+      "explanation": "A reproducible symptom and verified resolution context. Context and evidence make troubleshooting guidance repeatable.",
+      "whyNot": [
+        [
+          "A vague statement that something was fixed.",
+          "A vague statement that something was fixed. is not supported by the case. Context and evidence make troubleshooting guidance repeatable."
+        ],
+        [
+          "A screenshot containing a password field value.",
+          "A screenshot containing a password field value. is not supported by the case. Context and evidence make troubleshooting guidance repeatable."
+        ],
+        [
+          "A promise that the fix works everywhere.",
+          "A promise that the fix works everywhere. is not supported by the case. Context and evidence make troubleshooting guidance repeatable."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

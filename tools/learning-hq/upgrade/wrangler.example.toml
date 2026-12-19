@@ -1,0 +1,13 @@
+# Reference only. KEEP the actual existing project's configuration.
+# This is NOT a production config. Never insert credentials into source code.
+name = "YOUR_EXISTING_PAGES_PROJECT"
+pages_build_output_dir = "./public"
+compatibility_date = "2026-12-01"
+# Optional existing Cloudflare bindings (not required for local study):
+# [[d1_databases]]
+# binding = "DB"
+# database_name = "YOUR_EXISTING_DATABASE"
+# database_id = "YOUR_EXISTING_DATABASE_ID"
+# [ai]
+# binding = "AI"
+# Keep any owner authorization variables in existing deployment configuration.

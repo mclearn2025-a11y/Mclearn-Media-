@@ -1,0 +1,724 @@
+{
+  "id": "billing_coding",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "health",
+  "division": "original",
+  "title": "Medical Billing and Coding Foundations",
+  "tagline": "Learn the distinction between clinical documentation, code systems, billing workflow and ethical review.",
+  "description": "Learn the distinction between clinical documentation, code systems, billing workflow and ethical review. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "objectives": [
+    "Explain claims and code systems and apply the key distinction to a fictional or authorized study example.",
+    "Explain denials and corrections and apply the key distinction to a fictional or authorized study example.",
+    "Explain confidentiality and credentials and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "BLS Occupational Outlook Handbook — Healthcare occupations",
+      "https://www.bls.gov/ooh/healthcare/"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Claims and code systems",
+      "summary": "A medical code represents documented information in a standardized system.",
+      "lessons": [
+        {
+          "title": "Claims and code systems",
+          "objective": "Explain claims and code systems and apply the key distinction to a fictional or authorized study example.",
+          "content": "A medical code represents documented information in a standardized system. Diagnosis and procedure code sets serve different purposes; a claim communicates information to a payer. Codes must be supported by the actual authorized record and official coding rules. This course introduces workflow, not official code assignment or reimbursement advice.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Draw a mock flow from clinician documentation through coding, claim submission and payer response. The underlying principle is that the code must reflect the record. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Draw a mock flow from clinician documentation through coding, claim submission and payer response. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Draw a mock flow from clinician documentation through coding, claim submission and payer response.",
+              "answer": "Documented facts and coding rules. The code must reflect the record. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What supports a code assignment?",
+              "choices": [
+                "A code from an unrelated prior claim",
+                "Documented facts and coding rules",
+                "The highest-paying choice",
+                "A guessed diagnosis"
+              ],
+              "answer": 1,
+              "explanation": "Documented facts and coding rules. The code must reflect the record.",
+              "whyNot": [
+                [
+                  "A code from an unrelated prior claim",
+                  "Different encounters may differ."
+                ],
+                [
+                  "The highest-paying choice",
+                  "That risks misrepresentation."
+                ],
+                [
+                  "A guessed diagnosis",
+                  "Coding should not invent facts."
+                ]
+              ],
+              "category": "Claims and code systems"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Claims and code systems",
+              "A medical code represents documented information in a standardized system."
+            ],
+            [
+              "Reasoning",
+              "The code must reflect the record."
+            ],
+            [
+              "Application",
+              "Draw a mock flow from clinician documentation through coding, claim submission and payer response."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Claims and code systems",
+            "The code must reflect the record."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Denials and corrections",
+      "summary": "A denial may result from missing information, eligibility, coverage or other reasons; it does not automatically establish a coding error.",
+      "lessons": [
+        {
+          "title": "Denials and corrections",
+          "objective": "Explain denials and corrections and apply the key distinction to a fictional or authorized study example.",
+          "content": "A denial may result from missing information, eligibility, coverage or other reasons; it does not automatically establish a coding error. Identify the payer's stated reason and route the issue through approved correction or appeal workflows. Keep an audit trail and do not change clinical records to make a claim payable.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: A fictional claim is returned because demographic information is inconsistent. Write a nonclinical checklist for resolving it. The underlying principle is that this targets the actual problem. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "A fictional claim is returned because demographic information is inconsistent. Write a nonclinical checklist for resolving it. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "A fictional claim is returned because demographic information is inconsistent. Write a nonclinical checklist for resolving it.",
+              "answer": "Verify the stated denial reason. This targets the actual problem. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is the first useful step?",
+              "choices": [
+                "Delete the original claim trail",
+                "Promise the patient coverage",
+                "Change diagnosis codes until paid",
+                "Verify the stated denial reason"
+              ],
+              "answer": 3,
+              "explanation": "Verify the stated denial reason. This targets the actual problem.",
+              "whyNot": [
+                [
+                  "Delete the original claim trail",
+                  "It destroys accountability."
+                ],
+                [
+                  "Promise the patient coverage",
+                  "Coverage is determined by the payer."
+                ],
+                [
+                  "Change diagnosis codes until paid",
+                  "This is improper."
+                ]
+              ],
+              "category": "Denials and corrections"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Denials and corrections",
+              "A denial may result from missing information, eligibility, coverage or other reasons; it does not automatically establish a coding error."
+            ],
+            [
+              "Reasoning",
+              "This targets the actual problem."
+            ],
+            [
+              "Application",
+              "A fictional claim is returned because demographic information is inconsistent. Write a nonclinical checklist for resolving it."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Denials and corrections",
+            "This targets the actual problem."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Confidentiality and credentials",
+      "summary": "Billing and coding staff may see sensitive records.",
+      "lessons": [
+        {
+          "title": "Confidentiality and credentials",
+          "objective": "Explain confidentiality and credentials and apply the key distinction to a fictional or authorized study example.",
+          "content": "Billing and coding staff may see sensitive records. Use only approved access, restrict learning examples to synthetic data and verify recognition of professional credentials with employers and the issuer. Learn official coding resources in a formal course before claiming exam readiness.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Compare roles of coder, biller and health information technician using actual job listings. The underlying principle is that it avoids disclosing real patient information. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Compare roles of coder, biller and health information technician using actual job listings. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Compare roles of coder, biller and health information technician using actual job listings.",
+              "answer": "A synthetic encounter record. It avoids disclosing real patient information. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which study artifact is appropriate?",
+              "choices": [
+                "A screenshot of a coworker's account",
+                "A synthetic encounter record",
+                "A real downloaded patient claim",
+                "A copied proprietary exam"
+              ],
+              "answer": 1,
+              "explanation": "A synthetic encounter record. It avoids disclosing real patient information.",
+              "whyNot": [
+                [
+                  "A screenshot of a coworker's account",
+                  "It violates access controls."
+                ],
+                [
+                  "A real downloaded patient claim",
+                  "It may expose sensitive information."
+                ],
+                [
+                  "A copied proprietary exam",
+                  "It is not authorized learning material."
+                ]
+              ],
+              "category": "Confidentiality and credentials"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Confidentiality and credentials",
+              "Billing and coding staff may see sensitive records."
+            ],
+            [
+              "Reasoning",
+              "It avoids disclosing real patient information."
+            ],
+            [
+              "Application",
+              "Compare roles of coder, biller and health information technician using actual job listings."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Confidentiality and credentials",
+            "It avoids disclosing real patient information."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "Documented facts and an audit trail",
+      "lessons": [
+        {
+          "title": "Documented facts and an audit trail",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional billing exercise presents two mock records with inconsistent descriptions of the same invented service. The exercise does not ask you to assign any billing code or claim. Coding and billing depend on authoritative documentation and the applicable current rules, not on choosing the interpretation with the largest payment. Separate the discrepancy from the correct code, which remains unverified. List the information needed for an authorized reviewer and preserve the record of what changed and why.",
+          "example": "A worked decision: Request authorized clarification of documented facts. The correct interpretation depends on validated documentation.",
+          "apply": "Prepare a mock clarification request and audit log using synthetic record numbers. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "Two fictional descriptions conflict. What is the strongest first step?",
+              "choices": [
+                "Request authorized clarification of documented facts",
+                "Choose the interpretation with the largest payment",
+                "Match the shortest description",
+                "Silently overwrite the original description"
+              ],
+              "answer": 0,
+              "explanation": "Request authorized clarification of documented facts. The correct interpretation depends on validated documentation.",
+              "whyNot": [
+                [
+                  "Choose the interpretation with the largest payment",
+                  "Payment size does not establish accuracy."
+                ],
+                [
+                  "Match the shortest description",
+                  "Length is not a coding rule."
+                ],
+                [
+                  "Silently overwrite the original description",
+                  "This removes the audit trail."
+                ]
+              ],
+              "category": "Documented facts and an audit trail"
+            }
+          ],
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Prepare a mock clarification request and audit log using synthetic record numbers.",
+              "answer": "Request authorized clarification of documented facts. The correct interpretation depends on validated documentation. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "Documented facts and an audit trail"
+            ],
+            [
+              "Key judgment",
+              "Request authorized clarification of documented facts"
+            ],
+            [
+              "Study task",
+              "Prepare a mock clarification request and audit log using synthetic record numbers."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "Documented facts and an audit trail"
+          ],
+          [
+            "Key judgment",
+            "Request authorized clarification of documented facts"
+          ],
+          [
+            "Study task",
+            "Prepare a mock clarification request and audit log using synthetic record numbers."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Distinguish documentation from code choice",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Distinguish documentation from code choice",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A synthetic record contains incomplete information about a service. A learner flags uncertainty and consults authorized documentation standards or the responsible reviewer rather than inventing detail to select a code.",
+          "example": "A worked decision: Request clarification through the authorized process. Accurate coding must be supported by the record and applicable rules.",
+          "apply": "Make a mock query with documented facts and the missing detail. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A synthetic record contains incomplete information about a service.\n\nWhich response respects documentation integrity?",
+              "choices": [
+                "Request clarification through the authorized process.",
+                "Use the most financially attractive code.",
+                "Add a presumed detail to the record.",
+                "Copy an unrelated claim's code choice."
+              ],
+              "answer": 0,
+              "explanation": "Request clarification through the authorized process. Accurate coding must be supported by the record and applicable rules.",
+              "whyNot": [
+                [
+                  "Add a presumed detail to the record.",
+                  "Add a presumed detail to the record. is not supported by the case. Accurate coding must be supported by the record and applicable rules."
+                ],
+                [
+                  "Use the most financially attractive code.",
+                  "Use the most financially attractive code. is not supported by the case. Accurate coding must be supported by the record and applicable rules."
+                ],
+                [
+                  "Copy an unrelated claim's code choice.",
+                  "Copy an unrelated claim's code choice. is not supported by the case. Accurate coding must be supported by the record and applicable rules."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Make a mock query with documented facts and the missing detail.",
+              "answer": "Accurate coding must be supported by the record and applicable rules. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A synthetic record contains incomplete information about a service. A learner flags uncertainty and consults authorized documentation standards or the responsible reviewer rather than inventing detail to select a code."
+            ],
+            [
+              "Work product",
+              "Make a mock query with documented facts and the missing detail."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Make a mock query with documented facts and the missing detail."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Audit a fictional claim workflow",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Audit a fictional claim workflow",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A training record shows submission, payer response and a correction request. Those statuses differ from payment; the learner tracks the evidence for each stage without using real patient data.",
+          "example": "A worked decision: A payer request for missing information. The correction request is the evidence for that workflow state.",
+          "apply": "Build a status table with action owner and next review date. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A training record shows submission, payer response and a correction request.\n\nWhich entry shows a claim is awaiting correction?",
+              "choices": [
+                "A receipt confirming a final payment.",
+                "A payer request for missing information.",
+                "A blank report with no payer response.",
+                "A draft claim that was never sent."
+              ],
+              "answer": 1,
+              "explanation": "A payer request for missing information. The correction request is the evidence for that workflow state.",
+              "whyNot": [
+                [
+                  "A draft claim that was never sent.",
+                  "A draft claim that was never sent. is not supported by the case. The correction request is the evidence for that workflow state."
+                ],
+                [
+                  "A receipt confirming a final payment.",
+                  "A receipt confirming a final payment. is not supported by the case. The correction request is the evidence for that workflow state."
+                ],
+                [
+                  "A blank report with no payer response.",
+                  "A blank report with no payer response. is not supported by the case. The correction request is the evidence for that workflow state."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Build a status table with action owner and next review date.",
+              "answer": "The correction request is the evidence for that workflow state. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A training record shows submission, payer response and a correction request. Those statuses differ from payment; the learner tracks the evidence for each stage without using real patient data."
+            ],
+            [
+              "Work product",
+              "Build a status table with action owner and next review date."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Build a status table with action owner and next review date."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "What supports a code assignment?",
+      "choices": [
+        "A code from an unrelated prior claim",
+        "Documented facts and coding rules",
+        "The highest-paying choice",
+        "A guessed diagnosis"
+      ],
+      "answer": 1,
+      "explanation": "Documented facts and coding rules. The code must reflect the record.",
+      "whyNot": [
+        [
+          "A code from an unrelated prior claim",
+          "Different encounters may differ."
+        ],
+        [
+          "The highest-paying choice",
+          "That risks misrepresentation."
+        ],
+        [
+          "A guessed diagnosis",
+          "Coding should not invent facts."
+        ]
+      ],
+      "category": "Claims and code systems"
+    },
+    {
+      "q": "What is the first useful step?",
+      "choices": [
+        "Delete the original claim trail",
+        "Promise the patient coverage",
+        "Change diagnosis codes until paid",
+        "Verify the stated denial reason"
+      ],
+      "answer": 3,
+      "explanation": "Verify the stated denial reason. This targets the actual problem.",
+      "whyNot": [
+        [
+          "Delete the original claim trail",
+          "It destroys accountability."
+        ],
+        [
+          "Promise the patient coverage",
+          "Coverage is determined by the payer."
+        ],
+        [
+          "Change diagnosis codes until paid",
+          "This is improper."
+        ]
+      ],
+      "category": "Denials and corrections"
+    },
+    {
+      "q": "Which study artifact is appropriate?",
+      "choices": [
+        "A screenshot of a coworker's account",
+        "A synthetic encounter record",
+        "A real downloaded patient claim",
+        "A copied proprietary exam"
+      ],
+      "answer": 1,
+      "explanation": "A synthetic encounter record. It avoids disclosing real patient information.",
+      "whyNot": [
+        [
+          "A screenshot of a coworker's account",
+          "It violates access controls."
+        ],
+        [
+          "A real downloaded patient claim",
+          "It may expose sensitive information."
+        ],
+        [
+          "A copied proprietary exam",
+          "It is not authorized learning material."
+        ]
+      ],
+      "category": "Confidentiality and credentials"
+    },
+    {
+      "q": "Two fictional descriptions conflict. What is the strongest first step?",
+      "choices": [
+        "Request authorized clarification of documented facts",
+        "Choose the interpretation with the largest payment",
+        "Match the shortest description",
+        "Silently overwrite the original description"
+      ],
+      "answer": 0,
+      "explanation": "Request authorized clarification of documented facts. The correct interpretation depends on validated documentation.",
+      "whyNot": [
+        [
+          "Choose the interpretation with the largest payment",
+          "Payment size does not establish accuracy."
+        ],
+        [
+          "Match the shortest description",
+          "Length is not a coding rule."
+        ],
+        [
+          "Silently overwrite the original description",
+          "This removes the audit trail."
+        ]
+      ],
+      "category": "Documented facts and an audit trail"
+    },
+    {
+      "q": "A synthetic record contains incomplete information about a service.\n\nWhich response respects documentation integrity?",
+      "choices": [
+        "Request clarification through the authorized process.",
+        "Use the most financially attractive code.",
+        "Add a presumed detail to the record.",
+        "Copy an unrelated claim's code choice."
+      ],
+      "answer": 0,
+      "explanation": "Request clarification through the authorized process. Accurate coding must be supported by the record and applicable rules.",
+      "whyNot": [
+        [
+          "Add a presumed detail to the record.",
+          "Add a presumed detail to the record. is not supported by the case. Accurate coding must be supported by the record and applicable rules."
+        ],
+        [
+          "Use the most financially attractive code.",
+          "Use the most financially attractive code. is not supported by the case. Accurate coding must be supported by the record and applicable rules."
+        ],
+        [
+          "Copy an unrelated claim's code choice.",
+          "Copy an unrelated claim's code choice. is not supported by the case. Accurate coding must be supported by the record and applicable rules."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A training record shows submission, payer response and a correction request.\n\nWhich entry shows a claim is awaiting correction?",
+      "choices": [
+        "A receipt confirming a final payment.",
+        "A payer request for missing information.",
+        "A blank report with no payer response.",
+        "A draft claim that was never sent."
+      ],
+      "answer": 1,
+      "explanation": "A payer request for missing information. The correction request is the evidence for that workflow state.",
+      "whyNot": [
+        [
+          "A draft claim that was never sent.",
+          "A draft claim that was never sent. is not supported by the case. The correction request is the evidence for that workflow state."
+        ],
+        [
+          "A receipt confirming a final payment.",
+          "A receipt confirming a final payment. is not supported by the case. The correction request is the evidence for that workflow state."
+        ],
+        [
+          "A blank report with no payer response.",
+          "A blank report with no payer response. is not supported by the case. The correction request is the evidence for that workflow state."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

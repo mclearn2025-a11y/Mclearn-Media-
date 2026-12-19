@@ -1,0 +1,736 @@
+{
+  "purpose": "Recalculated and source-checked rationale improvements only; no changes to question text, key, ordering or stored IDs.",
+  "date": "2026-12-18",
+  "changes": {
+    "learn/courses/act.json": [
+      {
+        "path": [
+          "units",
+          3,
+          "lessons",
+          3,
+          "quiz",
+          2,
+          "explanation"
+        ],
+        "old": "The side opposite 30° is half the hypotenuse.",
+        "new": "The shorter leg is half the hypotenuse: 10/2 = 5."
+      },
+      {
+        "path": [
+          "questions",
+          0,
+          "explanation"
+        ],
+        "old": "Each costs $1.50; 12 × 1.50 = $18.",
+        "new": "Divide $7.50 by 5 to get $1.50 per notebook. Multiply 12 × $1.50 = $18.00."
+      },
+      {
+        "path": [
+          "questions",
+          119,
+          "explanation"
+        ],
+        "old": "3⁴ = 81.",
+        "new": "3⁴ = 81, so log₃ 81 = 4."
+      },
+      {
+        "path": [
+          "questions",
+          231,
+          "explanation"
+        ],
+        "old": "3 × 4 × 2.",
+        "new": "Apply the multiplication principle: 3 × 4 × 2 = 24 possible meals."
+      },
+      {
+        "path": [
+          "questions",
+          242,
+          "explanation"
+        ],
+        "old": "Sum 50 ÷ 5.",
+        "new": "The sum is 50; 50 ÷ 5 = 10."
+      },
+      {
+        "path": [
+          "questions",
+          273,
+          "explanation"
+        ],
+        "old": "Amplitude is the absolute value of the coefficient.",
+        "new": "Amplitude is the absolute value of the cosine coefficient: |−3| = 3."
+      },
+      {
+        "path": [
+          "questions",
+          298,
+          "explanation"
+        ],
+        "old": "2⁵ = 32.",
+        "new": "2⁵ = 32, so log₂ 32 = 5."
+      },
+      {
+        "path": [
+          "questions",
+          351,
+          "explanation"
+        ],
+        "old": "½ × 10 × 7.",
+        "new": "Area = ½ × 10 × 7 = 35 square units."
+      },
+      {
+        "path": [
+          "questions",
+          354,
+          "explanation"
+        ],
+        "old": "xy = 24; y = 24/8.",
+        "new": "xy = 24, so y = 24 ÷ 8 = 3."
+      },
+      {
+        "path": [
+          "questions",
+          428,
+          "explanation"
+        ],
+        "old": "Hypotenuse is twice the short leg.",
+        "new": "In a 30-60-90 triangle, the hypotenuse is twice the short leg: 2 × 5 = 10."
+      }
+    ],
+    "learn/courses/investing_basics.json": [
+      {
+        "path": [
+          "units",
+          3,
+          "lessons",
+          0,
+          "quiz",
+          0,
+          "explanation"
+        ],
+        "old": "$72,000 is the combined employee and employer limit.",
+        "new": "The IRS lists $24,500 as the general 2026 employee deferral limit, separate from the overall combined employee/employer contribution limit."
+      },
+      {
+        "path": [
+          "questions",
+          16,
+          "explanation"
+        ],
+        "old": "Limits are set by the IRS each year.",
+        "new": "The IRS lists the 2026 general employee elective deferral limit for 401(k) plans as $24,500 (not including eligible catch-up contributions)."
+      }
+    ],
+    "learn/courses/praxis5205.json": [
+      {
+        "path": [
+          "units",
+          0,
+          "lessons",
+          3,
+          "quiz",
+          0,
+          "explanation"
+        ],
+        "old": "/sh/ /ee/ /p/.",
+        "new": "There are 3 phonemes: /sh/, /ee/, and /p/. The letters sh and ee each represent one sound here."
+      },
+      {
+        "path": [
+          "units",
+          1,
+          "lessons",
+          2,
+          "quiz",
+          0,
+          "explanation"
+        ],
+        "old": "re + play + ing.",
+        "new": "There are 3 meaningful morphemes: re + play + ing."
+      },
+      {
+        "path": [
+          "units",
+          2,
+          "lessons",
+          1,
+          "quiz",
+          1,
+          "explanation"
+        ],
+        "old": "105 ÷ 120 = 87.5%.",
+        "new": "Correct words = 120 − 15 = 105. Accuracy = 105/120 × 100 = 87.5%, which rounds to 88%."
+      }
+    ],
+    "learn/courses/sat.json": [
+      {
+        "path": [
+          "units",
+          6,
+          "lessons",
+          2,
+          "quiz",
+          0,
+          "explanation"
+        ],
+        "old": "sin(90° − x) = cos x.",
+        "new": "The sine of a complementary angle equals the cosine of the original angle, so sin(90° − x) = 0.8."
+      },
+      {
+        "path": [
+          "units",
+          6,
+          "lessons",
+          2,
+          "quiz",
+          2,
+          "explanation"
+        ],
+        "old": "The hypotenuse is twice the shortest side.",
+        "new": "In a 30-60-90 triangle, the hypotenuse is twice the shortest side: 2 × 4 = 8."
+      },
+      {
+        "path": [
+          "questions",
+          118,
+          "explanation"
+        ],
+        "old": "(x + 1/x)² = x² + 2 + 1/x² = 25.",
+        "new": "Square both sides: x² + 2 + 1/x² = 25. Subtract 2 to get 23."
+      },
+      {
+        "path": [
+          "questions",
+          120,
+          "explanation"
+        ],
+        "old": "6w = 36, w = 6, l = 12.",
+        "new": "2(w + 2w) = 36, so w = 6 and length = 12. Area = 6 × 12 = 72."
+      },
+      {
+        "path": [
+          "questions",
+          128,
+          "explanation"
+        ],
+        "old": "5x − 10 = 3x + 12.",
+        "new": "Cross-multiply: 5x − 10 = 3x + 12; 2x = 22, so x = 11."
+      },
+      {
+        "path": [
+          "questions",
+          133,
+          "explanation"
+        ],
+        "old": "7 × 16 − 6 × 15 = 112 − 90.",
+        "new": "The original sum is 6 × 15 = 90; the new sum is 7 × 16 = 112. The added value is 112 − 90 = 22."
+      },
+      {
+        "path": [
+          "questions",
+          138,
+          "explanation"
+        ],
+        "old": "40 × 18 + 6 × 27 = 720 + 162.",
+        "new": "Regular pay is 40 × $18 = $720. Six overtime hours at $27 add $162; total $882."
+      },
+      {
+        "path": [
+          "questions",
+          157,
+          "explanation"
+        ],
+        "old": "(−5 − 3)/(3 + 1) = −8/4.",
+        "new": "Slope = (−5 − 3)/(3 − (−1)) = −8/4 = −2."
+      },
+      {
+        "path": [
+          "questions",
+          166,
+          "explanation"
+        ],
+        "old": "Sum of roots = −b/a.",
+        "new": "By the sum-of-roots rule, −(−10)/1 = 10."
+      },
+      {
+        "path": [
+          "questions",
+          173,
+          "explanation"
+        ],
+        "old": "Denominator cannot be zero.",
+        "new": "The denominator x + 2 is zero at x = −2, so this value is excluded."
+      },
+      {
+        "path": [
+          "questions",
+          198,
+          "explanation"
+        ],
+        "old": "x³ − 2x² + 3x + 4x² − 8x + 12.",
+        "new": "Distribute: x³ − 2x² + 3x + 4x² − 8x + 12. Combine like terms: x³ + 2x² − 5x + 12."
+      },
+      {
+        "path": [
+          "questions",
+          201,
+          "explanation"
+        ],
+        "old": "√(36 + 64).",
+        "new": "The longest side is the hypotenuse: √(6² + 8²) = √100 = 10."
+      },
+      {
+        "path": [
+          "questions",
+          210,
+          "explanation"
+        ],
+        "old": "Ordered: 9, 11, 12, 15, 15, 20; (12 + 15)/2.",
+        "new": "Order: 9, 11, 12, 15, 15, 20. Median = (12 + 15)/2 = 13.5."
+      },
+      {
+        "path": [
+          "questions",
+          221,
+          "explanation"
+        ],
+        "old": "½(8 + 14)(5).",
+        "new": "Area = ½(8 + 14) × 5 = 55 square units."
+      },
+      {
+        "path": [
+          "questions",
+          231,
+          "explanation"
+        ],
+        "old": "(60 − 50)/5.",
+        "new": "The standardized distance is (60 − 50)/5 = 2 standard deviations."
+      },
+      {
+        "path": [
+          "questions",
+          233,
+          "explanation"
+        ],
+        "old": "Right triangle, legs 3 and 4.",
+        "new": "The perpendicular legs are 3 and 4. Area = ½ × 3 × 4 = 6."
+      },
+      {
+        "path": [
+          "questions",
+          244,
+          "explanation"
+        ],
+        "old": "2,000 × 0.05 × 3.",
+        "new": "Simple interest = $2,000 × .05 × 3 = $300."
+      },
+      {
+        "path": [
+          "questions",
+          246,
+          "explanation"
+        ],
+        "old": "√(169 − 25).",
+        "new": "The missing leg is √(13² − 5²) = √144 = 12."
+      },
+      {
+        "path": [
+          "questions",
+          247,
+          "explanation"
+        ],
+        "old": "64 = 4³.",
+        "new": "64 = 4³; equate exponents: x + 1 = 3, so x = 2."
+      },
+      {
+        "path": [
+          "questions",
+          248,
+          "explanation"
+        ],
+        "old": "−1 < x < 3.",
+        "new": "Subtract 1 and divide by 3: −1 < x < 3. The value 2 lies in the interval."
+      },
+      {
+        "path": [
+          "questions",
+          253,
+          "explanation"
+        ],
+        "old": "15,000 × 0.9.",
+        "new": "After the decrease: 15,000 × .90 = 13,500."
+      },
+      {
+        "path": [
+          "questions",
+          254,
+          "explanation"
+        ],
+        "old": "Multiply both sides by 2.",
+        "new": "Multiply both sides by 2: 6a − 4b = 24."
+      },
+      {
+        "path": [
+          "questions",
+          261,
+          "explanation"
+        ],
+        "old": "x + 5 = 16.",
+        "new": "Square both sides: x + 5 = 16, so x = 11. Check: √16 = 4."
+      },
+      {
+        "path": [
+          "questions",
+          273,
+          "explanation"
+        ],
+        "old": "Upper fence 38 + 24 = 62; lower fence −2.",
+        "new": "IQR = 38 − 22 = 16. Upper fence = 38 + 24 = 62; lower fence = 22 − 24 = −2. The listed value 65 is above the upper fence."
+      },
+      {
+        "path": [
+          "questions",
+          276,
+          "explanation"
+        ],
+        "old": "2.5 × 8 + 10.",
+        "new": "Substitute x = 8: y = 2.5 × 8 + 10 = 30."
+      },
+      {
+        "path": [
+          "questions",
+          277,
+          "explanation"
+        ],
+        "old": "38 − 22.",
+        "new": "IQR = Q3 − Q1 = 38 − 22 = 16."
+      },
+      {
+        "path": [
+          "questions",
+          287,
+          "explanation"
+        ],
+        "old": "3k = 12.",
+        "new": "Expand and cancel 3x: 3k = 12. Thus k = 4, leaving an identity for every x."
+      },
+      {
+        "path": [
+          "questions",
+          290,
+          "explanation"
+        ],
+        "old": "Number = 85; 0.6 × 85.",
+        "new": "The number is 34/.4 = 85. Then 60% is .6 × 85 = 51."
+      },
+      {
+        "path": [
+          "questions",
+          292,
+          "explanation"
+        ],
+        "old": "Side 10/√2; area 100/2.",
+        "new": "Square area = diagonal²/2 = 100/2 = 50."
+      },
+      {
+        "path": [
+          "questions",
+          309,
+          "explanation"
+        ],
+        "old": "32 − 8.",
+        "new": "2⁵ − 2³ = 32 − 8 = 24."
+      },
+      {
+        "path": [
+          "questions",
+          318,
+          "explanation"
+        ],
+        "old": "sin B = cos A for complementary angles.",
+        "new": "Angles A and B are complementary, so sin B = cos A = 0.6."
+      },
+      {
+        "path": [
+          "questions",
+          328,
+          "explanation"
+        ],
+        "old": "1 sq yd = 9 sq ft.",
+        "new": "Each square yard is 3 × 3 = 9 square feet; 5 × 9 = 45 square feet."
+      },
+      {
+        "path": [
+          "questions",
+          353,
+          "explanation"
+        ],
+        "old": "Product = c/a = −8/2.",
+        "new": "Product of roots = c/a = −8/2 = −4."
+      },
+      {
+        "path": [
+          "questions",
+          359,
+          "explanation"
+        ],
+        "old": "2(20 + 24 + 30).",
+        "new": "Surface area = 2(4×5 + 4×6 + 5×6) = 2(20 + 24 + 30) = 148."
+      },
+      {
+        "path": [
+          "questions",
+          367,
+          "explanation"
+        ],
+        "old": "k = 3.",
+        "new": "k = 18/6 = 3; y = 3 × 10 = 30."
+      },
+      {
+        "path": [
+          "questions",
+          379,
+          "explanation"
+        ],
+        "old": "3³.",
+        "new": "Volume scales with the cube of edge length: 3³ = 27."
+      },
+      {
+        "path": [
+          "questions",
+          385,
+          "explanation"
+        ],
+        "old": "4x = 24.",
+        "new": "Subtract 3x and add 4: 4x = 24, hence x = 6."
+      },
+      {
+        "path": [
+          "questions",
+          396,
+          "explanation"
+        ],
+        "old": "Discriminant 36 − 4c = 0.",
+        "new": "Exactly one real solution requires b² − 4ac = 0. Here 36 − 4c = 0, so c = 9."
+      },
+      {
+        "path": [
+          "questions",
+          399,
+          "explanation"
+        ],
+        "old": "√(9 + 16).",
+        "new": "AC = √(3² + 4²) = √25 = 5."
+      },
+      {
+        "path": [
+          "questions",
+          410,
+          "explanation"
+        ],
+        "old": "30% of 50,000.",
+        "new": "Sample proportion is 120/400 = .3. Estimate .3 × 50,000 = 15,000."
+      },
+      {
+        "path": [
+          "questions",
+          413,
+          "explanation"
+        ],
+        "old": "a + b = 7 and a − b = 1.",
+        "new": "a+b = 7 and a−b = 1. Add: 2a = 8, therefore a = 4."
+      },
+      {
+        "path": [
+          "questions",
+          415,
+          "explanation"
+        ],
+        "old": "Volume ∝ r².",
+        "new": "Cylinder volume is πr²h. Doubling r multiplies volume by 2² = 4."
+      },
+      {
+        "path": [
+          "questions",
+          418,
+          "explanation"
+        ],
+        "old": "Remainder theorem: p(2) = 8 − 4 + 5.",
+        "new": "By the remainder theorem, p(2) = 8 − 4 + 5 = 9."
+      },
+      {
+        "path": [
+          "questions",
+          424,
+          "explanation"
+        ],
+        "old": "2/x = 2.",
+        "new": "Subtract 3: 2/x = 2. Then x = 1, which is nonzero."
+      },
+      {
+        "path": [
+          "questions",
+          435,
+          "explanation"
+        ],
+        "old": "Difference of squares: (x − y)(x + y) = 40.",
+        "new": "(x−y)(x+y) = 40. With x−y = 4, x+y = 40/4 = 10."
+      },
+      {
+        "path": [
+          "questions",
+          449,
+          "explanation"
+        ],
+        "old": "4x − 9 = 11.",
+        "new": "4x−9 = 11, so 4x = 20 and x = 5."
+      },
+      {
+        "path": [
+          "questions",
+          451,
+          "explanation"
+        ],
+        "old": "96/0.8.",
+        "new": "The sale price is 80% of the original: $96/.8 = $120."
+      }
+    ],
+    "learn/courses/small_biz_money.json": [
+      {
+        "path": [
+          "units",
+          1,
+          "lessons",
+          2,
+          "quiz",
+          2,
+          "explanation"
+        ],
+        "old": "Always round up.",
+        "new": "A business cannot sell a fraction of a unit, so round 53.9 up to 54."
+      },
+      {
+        "path": [
+          "units",
+          4,
+          "lessons",
+          1,
+          "quiz",
+          2,
+          "explanation"
+        ],
+        "old": "The threshold was $600 through 2025.",
+        "new": "For 2026 payments the general Form 1099-NEC reporting threshold is $2,000; some exceptions apply, including backup withholding."
+      },
+      {
+        "path": [
+          "units",
+          4,
+          "lessons",
+          2,
+          "quiz",
+          1,
+          "explanation"
+        ],
+        "old": "$5 x 300 square feet.",
+        "new": "Simplified home-office calculation: $5 per qualifying square foot × maximum 300 square feet = $1,500; eligibility and other limits still apply."
+      },
+      {
+        "path": [
+          "units",
+          4,
+          "lessons",
+          3,
+          "quiz",
+          1,
+          "explanation"
+        ],
+        "old": "Catch-ups add more at age 50 and older.",
+        "new": "The general 2026 SIMPLE IRA employee deferral limit is $17,000, before eligible catch-ups; special plan rules may apply."
+      },
+      {
+        "path": [
+          "questions",
+          31,
+          "explanation"
+        ],
+        "old": "Catch-ups add $4,000 at 50, or $5,250 at ages 60 to 63.",
+        "new": "The IRS lists the general 2026 SIMPLE IRA employee salary reduction limit as $17,000 before catch-ups; confirm whether a special plan limit applies."
+      },
+      {
+        "path": [
+          "questions",
+          32,
+          "explanation"
+        ],
+        "old": "Collect a W-9 before paying.",
+        "new": "The IRS December 2026 Form 1099-NEC instructions give a general $2,000 reporting threshold for business payments for nonemployee services, subject to exceptions such as backup withholding."
+      },
+      {
+        "path": [
+          "questions",
+          58,
+          "explanation"
+        ],
+        "old": "Always round break-even up.",
+        "new": "A business cannot sell a fraction of a unit. Round 41.2 up to 42 units to reach break-even."
+      }
+    ],
+    "learn/courses/taxes101.json": [
+      {
+        "path": [
+          "units",
+          0,
+          "lessons",
+          1,
+          "quiz",
+          0,
+          "explanation"
+        ],
+        "old": "$32,200 is for married filing jointly.",
+        "new": "For 2026, the general single-filer standard deduction is $16,100, versus $32,200 for married filing jointly (IRS Publication 505)."
+      },
+      {
+        "path": [
+          "units",
+          2,
+          "lessons",
+          0,
+          "quiz",
+          2,
+          "explanation"
+        ],
+        "old": "It is larger than single and smaller than joint.",
+        "new": "IRS Publication 505 lists the general 2026 head-of-household amount as $24,150."
+      },
+      {
+        "path": [
+          "questions",
+          21,
+          "explanation"
+        ],
+        "old": "The amount is adjusted for inflation each year.",
+        "new": "The general 2026 standard deduction for single filers is $16,100 (IRS Publication 505); special rules apply to dependents and age or blindness."
+      },
+      {
+        "path": [
+          "questions",
+          31,
+          "explanation"
+        ],
+        "old": "Amounts are adjusted each year.",
+        "new": "The IRS tax-year 2026 EITC table gives a maximum of $4,427 for one qualifying child. Actual credit depends on eligibility and income."
+      },
+      {
+        "path": [
+          "questions",
+          54,
+          "explanation"
+        ],
+        "old": "AGI = gross income - adjustments.",
+        "new": "AGI is gross income minus applicable adjustments: $52,000 − $2,000 = $50,000."
+      }
+    ]
+  }
+}

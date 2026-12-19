@@ -2,7 +2,7 @@
   "id": "./",
   "name": "McLearn Media Learning Headquarters",
   "short_name": "McLearn Media",
-  "description": "Academic learning, exam preparation and original McLearn Media courses, with progress saved on your device.",
+  "description": "Academic learning, exam preparation, original courses and short career foundations. Local progress and offline study.",
   "lang": "en",
   "dir": "ltr",
   "start_url": "./index.html#home",
@@ -13,8 +13,8 @@
     "minimal-ui"
   ],
   "orientation": "any",
-  "background_color": "#f6f1e8",
-  "theme_color": "#f6f1e8",
+  "background_color": "#f4f6f7",
+  "theme_color": "#102b3d",
   "categories": [
     "education",
     "productivity"

@@ -1,0 +1,724 @@
+{
+  "id": "patient_care_tech",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "health",
+  "division": "original",
+  "title": "Patient Care Technician Foundations",
+  "tagline": "Explore patient-care support, reporting and teamwork beyond the CNA starting point.",
+  "description": "Explore patient-care support, reporting and teamwork beyond the CNA starting point. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "objectives": [
+    "Explain team assignments and apply the key distinction to a fictional or authorized study example.",
+    "Explain observation and handoff and apply the key distinction to a fictional or authorized study example.",
+    "Explain training evidence and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "BLS Occupational Outlook Handbook — Healthcare occupations",
+      "https://www.bls.gov/ooh/healthcare/"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Team assignments",
+      "summary": "Patient care technician titles and responsibilities vary by institution.",
+      "lessons": [
+        {
+          "title": "Team assignments",
+          "objective": "Explain team assignments and apply the key distinction to a fictional or authorized study example.",
+          "content": "Patient care technician titles and responsibilities vary by institution. Some duties overlap with nurse aide work; others require additional supervised training. The assigned care plan, current instructions and employer policies define what the technician may do. Clarify ambiguous assignments before taking action.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Make a role chart comparing a CNA, a PCT and a licensed nurse using two actual job descriptions. The underlying principle is that the title alone cannot define scope. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Make a role chart comparing a CNA, a PCT and a licensed nurse using two actual job descriptions. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Make a role chart comparing a CNA, a PCT and a licensed nurse using two actual job descriptions.",
+              "answer": "PCT duties vary across employers. The title alone cannot define scope. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why compare actual job descriptions?",
+              "choices": [
+                "PCT duties vary across employers",
+                "All technicians have identical authority",
+                "An online badge grants every task",
+                "Assume the most advanced duty is allowed"
+              ],
+              "answer": 0,
+              "explanation": "PCT duties vary across employers. The title alone cannot define scope.",
+              "whyNot": [
+                [
+                  "All technicians have identical authority",
+                  "Employers and rules differ."
+                ],
+                [
+                  "An online badge grants every task",
+                  "It does not grant clinical authority."
+                ],
+                [
+                  "Assume the most advanced duty is allowed",
+                  "This risks acting beyond scope."
+                ]
+              ],
+              "category": "Team assignments"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Team assignments",
+              "Patient care technician titles and responsibilities vary by institution."
+            ],
+            [
+              "Reasoning",
+              "The title alone cannot define scope."
+            ],
+            [
+              "Application",
+              "Make a role chart comparing a CNA, a PCT and a licensed nurse using two actual job descriptions."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Team assignments",
+            "The title alone cannot define scope."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Observation and handoff",
+      "summary": "An observation is something seen, measured or heard; a conclusion is an interpretation.",
+      "lessons": [
+        {
+          "title": "Observation and handoff",
+          "objective": "Explain observation and handoff and apply the key distinction to a fictional or authorized study example.",
+          "content": "An observation is something seen, measured or heard; a conclusion is an interpretation. A technician communicates changes through the approved escalation process, including relevant time and context. This helps licensed personnel assess the situation; learners should not practice clinical decisions on real patients.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Practice with fictional notes: separate observations from guesses and identify the receiving staff member. The underlying principle is that it reports a specific event. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Practice with fictional notes: separate observations from guesses and identify the receiving staff member. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Practice with fictional notes: separate observations from guesses and identify the receiving staff member.",
+              "answer": "The person requested help at 10 a.m.. It reports a specific event. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which is an observation?",
+              "choices": [
+                "The person is lazy",
+                "Nothing important happened, probably",
+                "The person requested help at 10 a.m.",
+                "The person has a specific disease"
+              ],
+              "answer": 2,
+              "explanation": "The person requested help at 10 a.m.. It reports a specific event.",
+              "whyNot": [
+                [
+                  "The person is lazy",
+                  "That is judgmental."
+                ],
+                [
+                  "Nothing important happened, probably",
+                  "This is unsupported."
+                ],
+                [
+                  "The person has a specific disease",
+                  "A diagnosis is not an observation."
+                ]
+              ],
+              "category": "Observation and handoff"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Observation and handoff",
+              "An observation is something seen, measured or heard; a conclusion is an interpretation."
+            ],
+            [
+              "Reasoning",
+              "It reports a specific event."
+            ],
+            [
+              "Application",
+              "Practice with fictional notes: separate observations from guesses and identify the receiving staff member."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Observation and handoff",
+            "It reports a specific event."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Training evidence",
+      "summary": "A competency checklist records whether a qualified supervisor observed and evaluated a specific skill.",
+      "lessons": [
+        {
+          "title": "Training evidence",
+          "objective": "Explain training evidence and apply the key distinction to a fictional or authorized study example.",
+          "content": "A competency checklist records whether a qualified supervisor observed and evaluated a specific skill. Working through a textbook does not establish performance competency. Ask a training program which practical tasks are observed and how they are documented.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Create a mock competency log with skill, training location, assessor and status; leave unobserved entries marked pending. The underlying principle is that a sign-off requires evidence. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Create a mock competency log with skill, training location, assessor and status; leave unobserved entries marked pending. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Create a mock competency log with skill, training location, assessor and status; leave unobserved entries marked pending.",
+              "answer": "Observed authorized assessment. A sign-off requires evidence. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What makes a skills sign-off valid?",
+              "choices": [
+                "A friend's recommendation",
+                "Checking your own boxes",
+                "Observed authorized assessment",
+                "Watching a video"
+              ],
+              "answer": 2,
+              "explanation": "Observed authorized assessment. A sign-off requires evidence.",
+              "whyNot": [
+                [
+                  "A friend's recommendation",
+                  "It cannot establish competence."
+                ],
+                [
+                  "Checking your own boxes",
+                  "Self-study is not independent assessment."
+                ],
+                [
+                  "Watching a video",
+                  "Observation of a video is not practice performance."
+                ]
+              ],
+              "category": "Training evidence"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Training evidence",
+              "A competency checklist records whether a qualified supervisor observed and evaluated a specific skill."
+            ],
+            [
+              "Reasoning",
+              "A sign-off requires evidence."
+            ],
+            [
+              "Application",
+              "Create a mock competency log with skill, training location, assessor and status; leave unobserved entries marked pending."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Training evidence",
+            "A sign-off requires evidence."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "Observation versus inference",
+      "lessons": [
+        {
+          "title": "Observation versus inference",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional classroom log contains two task-status notes, one directly observed and one reported by a teammate. A third line makes a general conclusion without evidence. A clear report distinguishes sources instead of turning a guess into a fact. The exercise uses administrative training examples, never real health observations or treatment. Decide which facts can be verified and how to present uncertainty to the approved instructor. A job title or confidence level cannot replace authorization.",
+          "example": "A worked decision: Reported information awaiting verification. This preserves the source and uncertainty.",
+          "apply": "Rewrite the invented notes into observation, reported information and question for instructor. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "A teammate's report has not been independently confirmed. Which record label is accurate?",
+              "choices": [
+                "Reported information awaiting verification",
+                "A confirmed clinical finding",
+                "Direct observation by the writer",
+                "A completed competency"
+              ],
+              "answer": 0,
+              "explanation": "Reported information awaiting verification. This preserves the source and uncertainty.",
+              "whyNot": [
+                [
+                  "A confirmed clinical finding",
+                  "Confirmation is absent."
+                ],
+                [
+                  "Direct observation by the writer",
+                  "The writer did not observe the event."
+                ],
+                [
+                  "A completed competency",
+                  "A note does not establish skill."
+                ]
+              ],
+              "category": "Observation versus inference"
+            }
+          ],
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Rewrite the invented notes into observation, reported information and question for instructor.",
+              "answer": "Reported information awaiting verification. This preserves the source and uncertainty. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "Observation versus inference"
+            ],
+            [
+              "Key judgment",
+              "Reported information awaiting verification"
+            ],
+            [
+              "Study task",
+              "Rewrite the invented notes into observation, reported information and question for instructor."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "Observation versus inference"
+          ],
+          [
+            "Key judgment",
+            "Reported information awaiting verification"
+          ],
+          [
+            "Study task",
+            "Rewrite the invented notes into observation, reported information and question for instructor."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Write a reliable observation",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Write a reliable observation",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A fictional support worker observes that a bedside table was moved and a patient requests assistance. The note should distinguish the environmental observation and request from speculative explanations.",
+          "example": "A worked decision: The patient requested assistance at the stated time. The first statement records a reported event without attributing motive.",
+          "apply": "Draft an objective mock note and a supervisor question. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A fictional support worker observes that a bedside table was moved and a patient requests assistance.\n\nWhich note avoids an unsupported interpretation?",
+              "choices": [
+                "The patient is being intentionally difficult.",
+                "The patient will refuse every later instruction.",
+                "The patient has an undiagnosed condition.",
+                "The patient requested assistance at the stated time."
+              ],
+              "answer": 3,
+              "explanation": "The patient requested assistance at the stated time. The first statement records a reported event without attributing motive.",
+              "whyNot": [
+                [
+                  "The patient is being intentionally difficult.",
+                  "The patient is being intentionally difficult. is not supported by the case. The first statement records a reported event without attributing motive."
+                ],
+                [
+                  "The patient has an undiagnosed condition.",
+                  "The patient has an undiagnosed condition. is not supported by the case. The first statement records a reported event without attributing motive."
+                ],
+                [
+                  "The patient will refuse every later instruction.",
+                  "The patient will refuse every later instruction. is not supported by the case. The first statement records a reported event without attributing motive."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Draft an objective mock note and a supervisor question.",
+              "answer": "The first statement records a reported event without attributing motive. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A fictional support worker observes that a bedside table was moved and a patient requests assistance. The note should distinguish the environmental observation and request from speculative explanations."
+            ],
+            [
+              "Work product",
+              "Draft an objective mock note and a supervisor question."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Draft an objective mock note and a supervisor question."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Map the reporting chain",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Map the reporting chain",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A simulated shift has conflicting instructions from two team members. The learner should identify the applicable supervisor and seek clarification through the approved chain rather than pick an instruction by convenience.",
+          "example": "A worked decision: The designated supervisor and approved reporting process. The appropriate supervisor can reconcile responsibility and scope.",
+          "apply": "Draw a fictional role and escalation chart. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A simulated shift has conflicting instructions from two team members.\n\nWhat clarifies conflicting assignments?",
+              "choices": [
+                "The preference of another trainee nearby.",
+                "The oldest instruction on a personal note.",
+                "The designated supervisor and approved reporting process.",
+                "The most convenient instruction on the list."
+              ],
+              "answer": 2,
+              "explanation": "The designated supervisor and approved reporting process. The appropriate supervisor can reconcile responsibility and scope.",
+              "whyNot": [
+                [
+                  "The most convenient instruction on the list.",
+                  "The most convenient instruction on the list. is not supported by the case. The appropriate supervisor can reconcile responsibility and scope."
+                ],
+                [
+                  "The preference of another trainee nearby.",
+                  "The preference of another trainee nearby. is not supported by the case. The appropriate supervisor can reconcile responsibility and scope."
+                ],
+                [
+                  "The oldest instruction on a personal note.",
+                  "The oldest instruction on a personal note. is not supported by the case. The appropriate supervisor can reconcile responsibility and scope."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Draw a fictional role and escalation chart.",
+              "answer": "The appropriate supervisor can reconcile responsibility and scope. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A simulated shift has conflicting instructions from two team members. The learner should identify the applicable supervisor and seek clarification through the approved chain rather than pick an instruction by convenience."
+            ],
+            [
+              "Work product",
+              "Draw a fictional role and escalation chart."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Draw a fictional role and escalation chart."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why compare actual job descriptions?",
+      "choices": [
+        "PCT duties vary across employers",
+        "All technicians have identical authority",
+        "An online badge grants every task",
+        "Assume the most advanced duty is allowed"
+      ],
+      "answer": 0,
+      "explanation": "PCT duties vary across employers. The title alone cannot define scope.",
+      "whyNot": [
+        [
+          "All technicians have identical authority",
+          "Employers and rules differ."
+        ],
+        [
+          "An online badge grants every task",
+          "It does not grant clinical authority."
+        ],
+        [
+          "Assume the most advanced duty is allowed",
+          "This risks acting beyond scope."
+        ]
+      ],
+      "category": "Team assignments"
+    },
+    {
+      "q": "Which is an observation?",
+      "choices": [
+        "The person is lazy",
+        "Nothing important happened, probably",
+        "The person requested help at 10 a.m.",
+        "The person has a specific disease"
+      ],
+      "answer": 2,
+      "explanation": "The person requested help at 10 a.m.. It reports a specific event.",
+      "whyNot": [
+        [
+          "The person is lazy",
+          "That is judgmental."
+        ],
+        [
+          "Nothing important happened, probably",
+          "This is unsupported."
+        ],
+        [
+          "The person has a specific disease",
+          "A diagnosis is not an observation."
+        ]
+      ],
+      "category": "Observation and handoff"
+    },
+    {
+      "q": "What makes a skills sign-off valid?",
+      "choices": [
+        "A friend's recommendation",
+        "Checking your own boxes",
+        "Observed authorized assessment",
+        "Watching a video"
+      ],
+      "answer": 2,
+      "explanation": "Observed authorized assessment. A sign-off requires evidence.",
+      "whyNot": [
+        [
+          "A friend's recommendation",
+          "It cannot establish competence."
+        ],
+        [
+          "Checking your own boxes",
+          "Self-study is not independent assessment."
+        ],
+        [
+          "Watching a video",
+          "Observation of a video is not practice performance."
+        ]
+      ],
+      "category": "Training evidence"
+    },
+    {
+      "q": "A teammate's report has not been independently confirmed. Which record label is accurate?",
+      "choices": [
+        "Reported information awaiting verification",
+        "A confirmed clinical finding",
+        "Direct observation by the writer",
+        "A completed competency"
+      ],
+      "answer": 0,
+      "explanation": "Reported information awaiting verification. This preserves the source and uncertainty.",
+      "whyNot": [
+        [
+          "A confirmed clinical finding",
+          "Confirmation is absent."
+        ],
+        [
+          "Direct observation by the writer",
+          "The writer did not observe the event."
+        ],
+        [
+          "A completed competency",
+          "A note does not establish skill."
+        ]
+      ],
+      "category": "Observation versus inference"
+    },
+    {
+      "q": "A fictional support worker observes that a bedside table was moved and a patient requests assistance.\n\nWhich note avoids an unsupported interpretation?",
+      "choices": [
+        "The patient is being intentionally difficult.",
+        "The patient will refuse every later instruction.",
+        "The patient has an undiagnosed condition.",
+        "The patient requested assistance at the stated time."
+      ],
+      "answer": 3,
+      "explanation": "The patient requested assistance at the stated time. The first statement records a reported event without attributing motive.",
+      "whyNot": [
+        [
+          "The patient is being intentionally difficult.",
+          "The patient is being intentionally difficult. is not supported by the case. The first statement records a reported event without attributing motive."
+        ],
+        [
+          "The patient has an undiagnosed condition.",
+          "The patient has an undiagnosed condition. is not supported by the case. The first statement records a reported event without attributing motive."
+        ],
+        [
+          "The patient will refuse every later instruction.",
+          "The patient will refuse every later instruction. is not supported by the case. The first statement records a reported event without attributing motive."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A simulated shift has conflicting instructions from two team members.\n\nWhat clarifies conflicting assignments?",
+      "choices": [
+        "The preference of another trainee nearby.",
+        "The oldest instruction on a personal note.",
+        "The designated supervisor and approved reporting process.",
+        "The most convenient instruction on the list."
+      ],
+      "answer": 2,
+      "explanation": "The designated supervisor and approved reporting process. The appropriate supervisor can reconcile responsibility and scope.",
+      "whyNot": [
+        [
+          "The most convenient instruction on the list.",
+          "The most convenient instruction on the list. is not supported by the case. The appropriate supervisor can reconcile responsibility and scope."
+        ],
+        [
+          "The preference of another trainee nearby.",
+          "The preference of another trainee nearby. is not supported by the case. The appropriate supervisor can reconcile responsibility and scope."
+        ],
+        [
+          "The oldest instruction on a personal note.",
+          "The oldest instruction on a personal note. is not supported by the case. The appropriate supervisor can reconcile responsibility and scope."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

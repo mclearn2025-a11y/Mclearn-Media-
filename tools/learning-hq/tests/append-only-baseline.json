@@ -1,0 +1,524 @@
+{
+  "courseVersionsSha256": "01f717bcfb5e842722cd621205685ae7e1a48cacb4de94f02f1ad166b43a36bc",
+  "files": {
+    "learn/courses/act.json": {
+      "sha256": "a4b327c99e5c120aa19f66d506ee457948406c36bae0c2f73ad29ea33ffc3450"
+    },
+    "learn/courses/adn.json": {
+      "bankPrefix": "9531f95511fff65936fef2d8959f57e0b70990ab711a7ea673e8700113bd3503",
+      "id": "adn",
+      "questions": 4,
+      "unitPrefix": "d7d2b202c82dd15938d8d8c847514d63c8e16882a4c431ba9b5224573f68cbe1",
+      "units": 4
+    },
+    "learn/courses/ai.es.json": {
+      "sha256": "16f54c320d01d65aae45046f9466541a3207fbc297c0f3c8ad3aa2ec0cbd52c4"
+    },
+    "learn/courses/ai.json": {
+      "bankPrefix": "55350877d58a4cb6f238e0d4aa9b4a21186c364279eed91fa98dc6919d947f2f",
+      "id": "ai",
+      "questions": 72,
+      "unitPrefix": "5b44cd1f73fc80fc73a22a37bb28d8407151d7dfd395ad97fb396ddd0cbaa672",
+      "units": 6
+    },
+    "learn/courses/autism.json": {
+      "bankPrefix": "085026c08cc4a6f50d143b8b25432a74f834b1378f457802ba3d33c6f5572e4a",
+      "id": "autism",
+      "questions": 72,
+      "unitPrefix": "26881b64b9ef0194ff22a94988e872c67702327bdc68a2f86c7c64848db37e53",
+      "units": 6
+    },
+    "learn/courses/automotive.json": {
+      "bankPrefix": "3a914eab080db76aa067908c1b58a96546a1af5ca8c5031f88def5663d544c10",
+      "id": "automotive",
+      "questions": 4,
+      "unitPrefix": "9769c0096ca8fe44ddd91ad50f8f180b5690e5ff9e26f73e3f9cff48d7c4304b",
+      "units": 4
+    },
+    "learn/courses/billing_coding.json": {
+      "bankPrefix": "76c1d875fd7a06e8072c896f0dd919974bcf7b602ef421886630b8738433dcd0",
+      "id": "billing_coding",
+      "questions": 4,
+      "unitPrefix": "236488867ce24dd394ca03a05e432dbda2f6e410d36fd6f046f956ff59090ad1",
+      "units": 4
+    },
+    "learn/courses/biomed_tech.json": {
+      "bankPrefix": "2797ec508fa8023da80b51d2d5cdb31ae83aa49ae86c7931726d43fe215c28d1",
+      "id": "biomed_tech",
+      "questions": 4,
+      "unitPrefix": "704a10e44829cafa8c57fdc313ab4fe9c6319f12914a981a94b70a86bfd01fe7",
+      "units": 4
+    },
+    "learn/courses/black_history.json": {
+      "sha256": "a22f4d1795840732333c4a23e17c78dcbdc2813f17f23691d7991d36e2bc7c4a"
+    },
+    "learn/courses/bloodborne.json": {
+      "bankPrefix": "6d2cc532336eb4ad6e8adb005e0eb5d2e123f1d53d74e998dbceda0766a026e1",
+      "id": "bloodborne",
+      "questions": 4,
+      "unitPrefix": "5bb73b580bc69d311cc4306737a1d12832c2503680af5a0bfbb9c187a0a00283",
+      "units": 4
+    },
+    "learn/courses/bsn.json": {
+      "bankPrefix": "5354070ffa047a3026642d225122d38b874ed76445d6321112bfe7c55e9bc3ca",
+      "id": "bsn",
+      "questions": 4,
+      "unitPrefix": "8e0184c70b320a3e3603bb94442c292d724672672cc9c7d330de943ac96c4a4b",
+      "units": 4
+    },
+    "learn/courses/carpentry.json": {
+      "sha256": "36f1e91f4074d73d36d8d8c36702a52ae63c078817d48498fe3dd6ff528801e5"
+    },
+    "learn/courses/civil_service.json": {
+      "sha256": "be672767e9ad9b5ee315c7732d83702fc6d91009e23784ee6efc817aa7e76f26"
+    },
+    "learn/courses/cloud_foundations.json": {
+      "bankPrefix": "5553d3d9bc97440535acb7bfc66cc823ef656fea65df17ddcaa52c0615cc18fd",
+      "id": "cloud_foundations",
+      "questions": 4,
+      "unitPrefix": "323902b5f1d2ad888c8738461780adaa774052defe2edecddabc57e245b40656",
+      "units": 4
+    },
+    "learn/courses/cna.json": {
+      "sha256": "cc5fb90bbdcd13f484bf8e6ee9c29ec80dbffc90ca83f716690656aa443f7260"
+    },
+    "learn/courses/college_pay.json": {
+      "bankPrefix": "a45396f423444220eed5bda89a9d4f05b0d4a3d74722befe4e963c93c5396d7d",
+      "id": "college_pay",
+      "questions": 72,
+      "unitPrefix": "3e81ab0d86de09766910fd7b385235ec71435dae2ea7b1b574791edeac3235cf",
+      "units": 6
+    },
+    "learn/courses/community_health.json": {
+      "bankPrefix": "2f6800637f97600cbed6b0f4ca07103c07fd05e6ed0bc55ef8779007de3d0a62",
+      "id": "community_health",
+      "questions": 4,
+      "unitPrefix": "34bcaa357e0578ea0e1c5ef67c6e1737e1abb85549be2fdc754b40f32add0d29",
+      "units": 4
+    },
+    "learn/courses/credit_debt.json": {
+      "bankPrefix": "fd6507505e515aa565a8bfda820021984cdabbddb97f2de32cc2cfeeb76aa129",
+      "id": "credit_debt",
+      "questions": 72,
+      "unitPrefix": "9e4f6eeb88c2ea5ccd9901cc1b7448a2c21211d96e0c90df4bc18a53c784b890",
+      "units": 6
+    },
+    "learn/courses/cybersecurity.json": {
+      "bankPrefix": "19b7c99a8eec59f8002e741cd5577f767715dcd1a7f6218946f7dc4711a863b2",
+      "id": "cybersecurity",
+      "questions": 4,
+      "unitPrefix": "ed596eda38b90c67f58a6e3dc9738b7642d4a87a29c2a18cb09fc77ffd7d31c1",
+      "units": 4
+    },
+    "learn/courses/data_analytics.json": {
+      "bankPrefix": "c81623ef6f8e646b59770fa506350224982b3de2cd560daaabe4a8b5c7297cbc",
+      "id": "data_analytics",
+      "questions": 4,
+      "unitPrefix": "5ed35d312c34c1f6fabfcf681c2a4360b0b8c4d05e0a377907a389c51a641270",
+      "units": 4
+    },
+    "learn/courses/database.json": {
+      "bankPrefix": "3f57cb2c71829c76575fe1ec200ae02597ef7b983b1b16100b58e1c5f88a2f7f",
+      "id": "database",
+      "questions": 4,
+      "unitPrefix": "e7b4eb9c5784427bc9c6c4a41adb1b39cc079f7481036bc34fa95c28e597f043",
+      "units": 4
+    },
+    "learn/courses/dental_assistant.json": {
+      "bankPrefix": "0a10e96ccc63bbe1c1255a4a0f836f9c2d64873b05981f220848f24f0512b688",
+      "id": "dental_assistant",
+      "questions": 4,
+      "unitPrefix": "178b2aa92dcfc3c720c945745664a2c3097d5c2321d33587c4a96bc2855f8947",
+      "units": 4
+    },
+    "learn/courses/ekg.json": {
+      "bankPrefix": "e89ee18dc5ff70cfb2c262baf10848337628e504365645466a5661a4d99115ae",
+      "id": "ekg",
+      "questions": 4,
+      "unitPrefix": "bf93abb6435ac5255babc1c3515c2c208972d6ccdea3bc032769019df12a052f",
+      "units": 4
+    },
+    "learn/courses/electrician.json": {
+      "sha256": "b62bf63e41f2dfdcab37d76a2d7e32d01b37151258f0b937a7f8d77eb6e08be7"
+    },
+    "learn/courses/ems.json": {
+      "bankPrefix": "8260fe2bbc267c0fe9907bfcefd9f56696af3e651e2f9259d0f77b8d2014e004",
+      "id": "ems",
+      "questions": 4,
+      "unitPrefix": "75c59e2779835394b987b264f7d7c68d4f0cb889c96a1dae6e48e529ecef1275",
+      "units": 4
+    },
+    "learn/courses/entrepreneurship.es.json": {
+      "sha256": "d8d5d20d1c499ae9f171a38400a663325a308fabaae156bed30c26042e88c207"
+    },
+    "learn/courses/entrepreneurship.json": {
+      "bankPrefix": "2a9c65ef992f18233201492777740aa46fc777dc8ee47e748974891586038dea",
+      "id": "entrepreneurship",
+      "questions": 72,
+      "unitPrefix": "cee3ac7d4dc12e7abd13fdbd28d594b60fd67896e8375b57f4316f96702a1c80",
+      "units": 6
+    },
+    "learn/courses/filmmaking.es.json": {
+      "sha256": "f4fb4260443df0f444db98222c5023618655d08cb485320bf21a896e7e9c830c"
+    },
+    "learn/courses/filmmaking.json": {
+      "bankPrefix": "bacce7985c27433abffce5662cd8095878f26920e577576ee7112781ba7eb9d1",
+      "id": "filmmaking",
+      "questions": 72,
+      "unitPrefix": "e158a8ac7f0e20fb8b43100b13c7a23ed0cb9602034e591e6e0625aa7f0d31e1",
+      "units": 6
+    },
+    "learn/courses/financial_literacy.json": {
+      "bankPrefix": "62f233b9c50c2f45085cd91d691b89442212cf81c5fda9b240a9eece945b1cb3",
+      "id": "financial_literacy",
+      "questions": 72,
+      "unitPrefix": "7db3510ecf0c573a9f7c85d0b1eb6d2c8f5b96631de157b53c3c8ec4cd8a051f",
+      "units": 6
+    },
+    "learn/courses/for890.json": {
+      "sha256": "6a1c891989dbaec0b039359e492f93923251a14df4cb10f0a18e4e6216dabaac"
+    },
+    "learn/courses/health_admin.json": {
+      "bankPrefix": "5257d8d131011388780e0abe81d159462d0f24a9908a8ef540c6d4d7bb86e360",
+      "id": "health_admin",
+      "questions": 4,
+      "unitPrefix": "df1e76b9f2aca04527cf2a6c1190ea253d20e5cef21b7077b492712827d208ac",
+      "units": 4
+    },
+    "learn/courses/hipaa.json": {
+      "bankPrefix": "be50e8c0913a88273d6c96f12c97658c9785badb2219e872cf1e0ae7280ab194",
+      "id": "hipaa",
+      "questions": 4,
+      "unitPrefix": "4b99c567d5824e0db542ef6601f298e9190e524e1a87937ccfbe64da22e60db5",
+      "units": 4
+    },
+    "learn/courses/home_health.json": {
+      "bankPrefix": "0c392e6a2d3f39a80e89610f2a0b1228c4e6ae163dacd2643e35519fa9a3c570",
+      "id": "home_health",
+      "questions": 4,
+      "unitPrefix": "961393a5c6bc17e073c7961fb550630eae25a6a13a867c97c31dddef232a3912",
+      "units": 4
+    },
+    "learn/courses/hvac.json": {
+      "sha256": "5a391d4b98edc212da975205c94de95026ee2561c6079f139b946d98561ada81"
+    },
+    "learn/courses/imaging.json": {
+      "bankPrefix": "f70ad39fddcb2ae220fab986b38bc9b607213cecbfbf86caa01a21d46f44c5d3",
+      "id": "imaging",
+      "questions": 4,
+      "unitPrefix": "300b51170a12624c4f59546fe3126bfc850672707f0017de8311e8a7ce96ce1f",
+      "units": 4
+    },
+    "learn/courses/industrial.json": {
+      "bankPrefix": "bd61b7551f15185dd877e2232211aa97da25b5b8ffb0fb3e696c093f0226fe37",
+      "id": "industrial",
+      "questions": 4,
+      "unitPrefix": "0294af182230b7d85b276916bd5159c96de24ee23e6b1c5c35face65e1be3e56",
+      "units": 4
+    },
+    "learn/courses/investing_basics.json": {
+      "bankPrefix": "6149147c24ed2d4a9612b0efade1696d1fa31e0c3d4175ed59076f04c017eae6",
+      "id": "investing_basics",
+      "questions": 72,
+      "unitPrefix": "4e587b49431fb57552050443771feb0d23e6b9f75e9d09892b7025e966d124db",
+      "units": 6
+    },
+    "learn/courses/it_support.json": {
+      "bankPrefix": "4fd967953e2117090fff65e8b07d2f4ec30b2af750ee5c4cf49ac6cd705379be",
+      "id": "it_support",
+      "questions": 4,
+      "unitPrefix": "3f6519bb51a5f67b0aa6791bd1cdbd32500042ab8c6bcc3945eb9cbc621e0676",
+      "units": 4
+    },
+    "learn/courses/jobsite_safety.json": {
+      "sha256": "c2d6a88f29514f45344da18b276c8f3c620e713c48cb2ab63be59420579b683d"
+    },
+    "learn/courses/lab_tech.json": {
+      "bankPrefix": "a52c13e9d9587351c32b7610ad896431406759f920459f41a200a7fbc4a5a336",
+      "id": "lab_tech",
+      "questions": 4,
+      "unitPrefix": "fb1bf6ddcab42207cc919a53eafd1ef4e1aba715a3da9d5aad550d2253fa11ff",
+      "units": 4
+    },
+    "learn/courses/leadership.es.json": {
+      "sha256": "e45442afef8eb8c7d23aeefab8cf61cd0ec662c355993c6184da20a49c7b1422"
+    },
+    "learn/courses/leadership.json": {
+      "bankPrefix": "73a008d5fca7df844d9be98b9dc203a397f465cf1768ba448e1bc614552537c7",
+      "id": "leadership",
+      "questions": 72,
+      "unitPrefix": "77945942c40c318fe6f6cccedb265b1d322c79773931341301ae02bd3208dec7",
+      "units": 6
+    },
+    "learn/courses/long_term_care.json": {
+      "bankPrefix": "a65f93e128ff424c0ecb542ea26c4a0c169403607592955b95567045edaa52b8",
+      "id": "long_term_care",
+      "questions": 4,
+      "unitPrefix": "83e859b8b4ce20710ff66f916ecfcfb9aa8db97fd0fd704f94d998ae70643d7d",
+      "units": 4
+    },
+    "learn/courses/lpn.json": {
+      "bankPrefix": "55dd6af9ded79d1b1049e69e9c4c015f54518a4b2cf1186ac285e01d6cced5f0",
+      "id": "lpn",
+      "questions": 4,
+      "unitPrefix": "ed14af8e67a486399c4cd6bc9250cd507f9f4974fc1fac2da666ebbf4e893aab",
+      "units": 4
+    },
+    "learn/courses/management.json": {
+      "sha256": "e6ea9fcda3ae6dac86e0decd754cbaae7093f7c29541cde770a1b76f67ec62b3"
+    },
+    "learn/courses/medical_assistant.json": {
+      "bankPrefix": "c173aa5751f95c2d071c6a7f270645bcaf99a758d04c9d271ac1674d9e75d6cf",
+      "id": "medical_assistant",
+      "questions": 4,
+      "unitPrefix": "941970f5fb1f6c804ea2de5c18e214f1a6e9e3f2c7a14e1a1f8e589023036402",
+      "units": 4
+    },
+    "learn/courses/medterm.json": {
+      "sha256": "090a3e82ad936a6ae5e38836d66ce4c241d946199a0576fa4cb0cfa12478289a"
+    },
+    "learn/courses/mental_health.json": {
+      "bankPrefix": "3b2e881717ad07de0fe3f6ded340e9844266ef5ef335d86b0f7791bd1cc7d495",
+      "id": "mental_health",
+      "questions": 4,
+      "unitPrefix": "06e1ca45e320f1c6973b38bceb853bdee9da779e76cc9a279db778035ecb8cb9",
+      "units": 4
+    },
+    "learn/courses/ministry.json": {
+      "sha256": "2093f95a343b4fe1343dea40256bf4d4458d291141efc8ba1f24e1d596067f02"
+    },
+    "learn/courses/money_basics.json": {
+      "bankPrefix": "7996954ea8d46303f2990f6eb6ee4c71b588cc8af1c0a663f66ed3381a3d2d34",
+      "id": "money_basics",
+      "questions": 72,
+      "unitPrefix": "91a35de0652e0623a78fddc950b1815105f7a6e69044eebdac0b4401a4b2e200",
+      "units": 6
+    },
+    "learn/courses/music.es.json": {
+      "sha256": "1d371db54c0442b9cbd567339d2d0c02047e4893c92aac4b8d45df0dcc01d612"
+    },
+    "learn/courses/music.json": {
+      "bankPrefix": "a8a729ff9e9db0e1eca7245c362c7119d38ead1745715298fd3627843a491524",
+      "id": "music",
+      "questions": 72,
+      "unitPrefix": "87c0f32d758783a5b681628d52e0e9b4e5c3d76efd6832773db853da4abd62cf",
+      "units": 6
+    },
+    "learn/courses/nbpts_ens.json": {
+      "sha256": "72cbd2cdf09cf5941257eb8080ffe2d6d1de2d127694642d1901ec7f0b57345b"
+    },
+    "learn/courses/nbpts_ens_portfolio.json": {
+      "sha256": "45753e184c776e122be81e322e05de5c9174e88813f2bf141ce44484a4f303dd"
+    },
+    "learn/courses/nbpts_gifted.json": {
+      "bankPrefix": "9d60181160bf78d7c481367baac0bc81770d76459db754da6ab7cbe7f1845ff4",
+      "id": "nbpts_gifted",
+      "questions": 184,
+      "unitPrefix": "75b8087dbf655be7c6b8706e0e31809d550307808d8a83588c73112f175f7986",
+      "units": 6
+    },
+    "learn/courses/networking.json": {
+      "bankPrefix": "91947c486c10161b1e17df70294fce8647e998e4bc681c8edaa1065e900b6dfd",
+      "id": "networking",
+      "questions": 4,
+      "unitPrefix": "13c7b3e17b9a6fcb939c9a75afbd49a54f74f0ed18561b5b784ae63aaf3e3237",
+      "units": 4
+    },
+    "learn/courses/ot.json": {
+      "bankPrefix": "04ad8ab1292893273975cac8a7700d37763e7997c67d6cf2c6dd484e4a2e95e3",
+      "id": "ot",
+      "questions": 4,
+      "unitPrefix": "61052dfb8eb550a87f7fbaf400a7166854db68c839da02029b69d7e50b5f42c4",
+      "units": 4
+    },
+    "learn/courses/patient_care_tech.json": {
+      "bankPrefix": "5bf17feb6e75748c43be1dcbb8c579313a1e95d369fc3adc2dbf7382cb30a36f",
+      "id": "patient_care_tech",
+      "questions": 4,
+      "unitPrefix": "18cb46225a29d9f3f8acb8d018e3a402f5db1afe2f55bf6972d6ba6485767c9b",
+      "units": 4
+    },
+    "learn/courses/patient_rights.json": {
+      "bankPrefix": "87f33a8282f8ee912e23e7fa2e2900ccdf5c12872bb1b051a99b32618d0653db",
+      "id": "patient_rights",
+      "questions": 4,
+      "unitPrefix": "d7296d69d877bd4d72ed7b5f4deb877bc89aee18f7b7bf155f780fcfd5812bd7",
+      "units": 4
+    },
+    "learn/courses/patient_safety.json": {
+      "bankPrefix": "c3e5e514467686eb51a20ebb6e5b45e9011fae3f8ac1397af4b48542487fbdc5",
+      "id": "patient_safety",
+      "questions": 4,
+      "unitPrefix": "8d7288ed52425927455291653e1e8edef5e70df36053bbf0b2245a39f9a8b749",
+      "units": 4
+    },
+    "learn/courses/pharmacy_tech.json": {
+      "bankPrefix": "b317b3cd1c666f841b31fef602f6f5260ff9d4826e23237df88ad855ea57dcc2",
+      "id": "pharmacy_tech",
+      "questions": 4,
+      "unitPrefix": "c1b5d7b2be1c3144287ea627462da7bb1e8a4b40ffd3b3f0fec3794fbeff65df",
+      "units": 4
+    },
+    "learn/courses/phlebotomy.json": {
+      "bankPrefix": "6210ff6938d1863147c7ba3de6fcff62d30beee4ec1970b1be70afb646dd7951",
+      "id": "phlebotomy",
+      "questions": 4,
+      "unitPrefix": "0628379a73ffc2f27a1d45c561a9e37f888d6300a0644934483c76df5b33a54b",
+      "units": 4
+    },
+    "learn/courses/plumbing.json": {
+      "sha256": "bb8468cfe00a7e7e8fdd876a3ab9398f0d3af8fa56e1aa311410f51f38da633a"
+    },
+    "learn/courses/praxis5001.json": {
+      "sha256": "3c0d3047a271be0ffccd5bc0f54fe497ebf510f9e671165321dabd2f960e9671"
+    },
+    "learn/courses/praxis5205.json": {
+      "sha256": "35d93314aab92863a8aa4cfb2269f0e7ccb75cbed0c714f1a9dc1da64c7368c4"
+    },
+    "learn/courses/praxis5355.json": {
+      "sha256": "6cc0157846d739179e61e10117b95ed5a498c4934522c1ac861672dee4c3d287"
+    },
+    "learn/courses/praxis5358.json": {
+      "sha256": "2e282ac16cb8391a37d87be547c89c0dcb2d544dc79a1b07d200a5cb2e82297e"
+    },
+    "learn/courses/praxis5362.json": {
+      "sha256": "4fd262ec588d6816af475f9b02b3b03716005f4aa2fe07d4f9d5485d66c716b2"
+    },
+    "learn/courses/praxis5412.json": {
+      "sha256": "560ed28805a61bbcf5c13c06336cd86d015d7ed7cba2f4332f97819f2b12f431"
+    },
+    "learn/courses/praxis5752.json": {
+      "sha256": "9113ac45f14c5507f712c58e099c34c65e45c94a61854f2c2043ecf1c2580cdd"
+    },
+    "learn/courses/praxis_plt.json": {
+      "sha256": "0d0ed26d9d772f3fc93339c49ba40d207ca8ecc56a99320115583df813e55387"
+    },
+    "learn/courses/project_management.json": {
+      "bankPrefix": "b343bb5f3551fd89762a23e8890b39e3664457184f24d3a745abb2c70f84bdb5",
+      "id": "project_management",
+      "questions": 4,
+      "unitPrefix": "2a8b46dd85c97fc524e68f7ece569ca5aea56b1b41d83242109e960091abb09b",
+      "units": 4
+    },
+    "learn/courses/pt.json": {
+      "bankPrefix": "1d8e51a19c3e411d1fc1b0ea942d024ddd9008d4a15785fd2887a2600b67b1ce",
+      "id": "pt",
+      "questions": 4,
+      "unitPrefix": "38fa3ebff58a3d48f1f8fbfe499618bae95f113f16c858bfe44dd91acee19de6",
+      "units": 4
+    },
+    "learn/courses/publishing.es.json": {
+      "sha256": "bdda4b41332eae9bb4bd4428f5f99043403b5d6441a0c0669f944d45215b5b78"
+    },
+    "learn/courses/publishing.json": {
+      "bankPrefix": "003d9203f3d327d6dbc9485fffd73bd7ee952393549d315ae9fa1743f9d4cc9e",
+      "id": "publishing",
+      "questions": 72,
+      "unitPrefix": "d05d2cb14befc1202d181d7b670fcbea08c0626788bfe2e8c4c658632d710199",
+      "units": 6
+    },
+    "learn/courses/respiratory.json": {
+      "bankPrefix": "96307649f86735ce6f331b62ca2ab06fc42ed7b6dae08f7e2cd2e79b4fe8e439",
+      "id": "respiratory",
+      "questions": 4,
+      "unitPrefix": "c38bae9b4db4a6fbad883c2ce17a2b490442bacbc8757aa7781260e4dc693e57",
+      "units": 4
+    },
+    "learn/courses/rn.json": {
+      "bankPrefix": "37b3c8c19cbe5253ee152685d5690313d39417895e1c068669a769f962b2b5fa",
+      "id": "rn",
+      "questions": 4,
+      "unitPrefix": "e93ea3b3745da65073d85ebb50aae20fa5696ab326e74afcaee114bf19f35688",
+      "units": 4
+    },
+    "learn/courses/rn_bsn.json": {
+      "bankPrefix": "edcba0c58068bad6498b9c11ce9606b644c7ac0a71ddaf7f5329f9c3263fbd4c",
+      "id": "rn_bsn",
+      "questions": 4,
+      "unitPrefix": "cd9f4455885903a7443f3019fb3199587e4cc178abfee7772d842795cd85f3b0",
+      "units": 4
+    },
+    "learn/courses/sat.json": {
+      "sha256": "0ca312da3e6015d8ef6dbc83704968e0556396b4176eff74992defccaa3a0fd3"
+    },
+    "learn/courses/small_biz_money.json": {
+      "bankPrefix": "c3f64383a248e3b8432e5b86fefcb915b2a385050859736babea37eb585b2ffc",
+      "id": "small_biz_money",
+      "questions": 72,
+      "unitPrefix": "6b97dd13541d927c9a3a78713e4086de4564dcbf7555ef7c956f8df41d5da8bd",
+      "units": 6
+    },
+    "learn/courses/sterile_processing.json": {
+      "bankPrefix": "a9da43841dcac1ea94141102106d3915b38fc5790918e514f846dd69f0735052",
+      "id": "sterile_processing",
+      "questions": 4,
+      "unitPrefix": "28da56f375de71ef82292d8e2ded006c3fe33d527396bdd7d48ef2ae1e0399ff",
+      "units": 4
+    },
+    "learn/courses/surgical_tech.json": {
+      "bankPrefix": "5caf621dac4c44b775ad91847c2cfacddfc547119c8445f2a6db6d0a98b8b0a2",
+      "id": "surgical_tech",
+      "questions": 4,
+      "unitPrefix": "5e038dcf44180f17fff187cfb6107b2122f7c32d060e882737bfd2eb25c32802",
+      "units": 4
+    },
+    "learn/courses/taxes101.json": {
+      "bankPrefix": "b96bd13459784fb2ef8181fb371c9c02db999d3bc375194f69fad9c97d3a393e",
+      "id": "taxes101",
+      "questions": 72,
+      "unitPrefix": "20132faa231672a2466eb82c64e2b1a4b85bc268b1fca069a731c1c7c3fa0e84",
+      "units": 6
+    },
+    "learn/courses/utility.json": {
+      "bankPrefix": "7498f860c0add033e6d07e54e97da2302ece48475c5f6619af2a9f920b533394",
+      "id": "utility",
+      "questions": 4,
+      "unitPrefix": "d8e194cdb3744b41f332336aa1f8f0a3b2e6dfc945ce5520a263dd249f42f68f",
+      "units": 4
+    },
+    "learn/courses/web_dev.json": {
+      "bankPrefix": "43665093ee74fd07dd9baca89d084e082b2b3f5331dc58eb2dfd98379ee42139",
+      "id": "web_dev",
+      "questions": 4,
+      "unitPrefix": "4cb4fe957d7efed13636e70b0594cca65a709617608af95c54f51e089c2154cc",
+      "units": 4
+    },
+    "learn/courses/welding.json": {
+      "bankPrefix": "5687d84a9b666e6a7cdadafaa3a50bd63a513bf01a622acb689542ab45488a51",
+      "id": "welding",
+      "questions": 4,
+      "unitPrefix": "4fec39827750602aed51edc468a19a0808fec481776a4fff79ebf6a82a2cee4f",
+      "units": 4
+    },
+    "learn/courses/workkeys.json": {
+      "sha256": "6d0453b3cd3b1edde825b557405659c3485d850d56066db01ed5bde2aae66509"
+    },
+    "learn/languages/ar.json": {
+      "sha256": "48fd4900049723463d5e63769b0a68ed7ecf405c9917805bfe262f2ec272b527"
+    },
+    "learn/languages/de.json": {
+      "sha256": "1eadd1dc529ded5f901c3f9d155d91553b5cfc2e1b8813056ded7fbf76209362"
+    },
+    "learn/languages/en.json": {
+      "sha256": "a0b376250e4a809a28039981b9544c7e2787ea841a53dea6f85bbf62699649c9"
+    },
+    "learn/languages/es.json": {
+      "sha256": "8608172d6a04f685dcf26ee892f635fc531177532b7f202f600448c088238725"
+    },
+    "learn/languages/fr.json": {
+      "sha256": "02bec9cd64ff32b1f5da9b6951fe7edba04061e8ec26f6cf0290f8fb77481c57"
+    },
+    "learn/languages/ja.json": {
+      "sha256": "1f667df39b7863e1c029117542c21bdee4426a8a5f80e0cd5f0c128c401b3891"
+    },
+    "learn/languages/ko.json": {
+      "sha256": "4a9be864bfde7e14e2054ab26ddb9e1aab2e22d0de61a8ea0e7188451ace7638"
+    },
+    "learn/languages/pt.json": {
+      "sha256": "3952066ce31f3a393b0a6aebcb8daee9ada2ab6f94e8fd338837066dc7a5581d"
+    },
+    "learn/languages/zh.json": {
+      "sha256": "e16ae633c97b7ca9ffce153f984583b7bf224ebcdc2ccae3c03bb5dcf632bba2"
+    }
+  }
+}

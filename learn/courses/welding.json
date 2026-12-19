@@ -1,0 +1,752 @@
+{
+  "id": "welding",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "trades",
+  "division": "original",
+  "title": "Welding and Fabrication Career Foundations",
+  "tagline": "Explore fabrication drawings, quality concepts and apprenticeship readiness without operational welding instructions.",
+  "description": "Explore fabrication drawings, quality concepts and apprenticeship readiness without operational welding instructions. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally.",
+  "objectives": [
+    "Explain drawings and measurement and apply the key distinction to a fictional or authorized study example.",
+    "Explain quality and safety culture and apply the key distinction to a fictional or authorized study example.",
+    "Explain apprenticeship and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "U.S. Department of Labor — apprenticeship finder",
+      "https://www.apprenticeship.gov/apprenticeship-job-finder"
+    ],
+    [
+      "U.S. Department of Labor — career seekers",
+      "https://www.apprenticeship.gov/career-seekers"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Drawings and measurement",
+      "summary": "Fabrication drawings communicate dimensions, tolerances and relationships.",
+      "lessons": [
+        {
+          "title": "Drawings and measurement",
+          "objective": "Explain drawings and measurement and apply the key distinction to a fictional or authorized study example.",
+          "content": "Fabrication drawings communicate dimensions, tolerances and relationships. A tolerance specifies an acceptable variation, not a target to exceed. Read units and revision history before estimating materials. Welding processes require supervised instruction and appropriate safety controls.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Interpret a fictional bracket drawing with dimensions in millimeters and identify one tolerance. The underlying principle is that it defines acceptance limits. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Interpret a fictional bracket drawing with dimensions in millimeters and identify one tolerance. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Interpret a fictional bracket drawing with dimensions in millimeters and identify one tolerance.",
+              "answer": "The permitted variation from a specified dimension. It defines acceptance limits. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does a tolerance specify?",
+              "choices": [
+                "A guarantee that every part is identical",
+                "The permitted variation from a specified dimension",
+                "The worker's hourly wage",
+                "A license to weld any material"
+              ],
+              "answer": 1,
+              "explanation": "The permitted variation from a specified dimension. It defines acceptance limits.",
+              "whyNot": [
+                [
+                  "A guarantee that every part is identical",
+                  "Variation is allowed within limits."
+                ],
+                [
+                  "The worker's hourly wage",
+                  "It is unrelated."
+                ],
+                [
+                  "A license to weld any material",
+                  "It is not authorization."
+                ]
+              ],
+              "category": "Drawings and measurement"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Drawings and measurement",
+              "Fabrication drawings communicate dimensions, tolerances and relationships."
+            ],
+            [
+              "Reasoning",
+              "It defines acceptance limits."
+            ],
+            [
+              "Application",
+              "Interpret a fictional bracket drawing with dimensions in millimeters and identify one tolerance."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Drawings and measurement",
+            "It defines acceptance limits."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Quality and safety culture",
+      "summary": "A discontinuity is an interruption in material or a joint; acceptability depends on the applicable specification and qualified inspection.",
+      "lessons": [
+        {
+          "title": "Quality and safety culture",
+          "objective": "Explain quality and safety culture and apply the key distinction to a fictional or authorized study example.",
+          "content": "A discontinuity is an interruption in material or a joint; acceptability depends on the applicable specification and qualified inspection. Hazardous operations require training, protective equipment and employer procedures. Do not attempt welding from text lessons alone.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Compare two fictional inspection records and identify what further acceptance criteria are needed. The underlying principle is that criteria must be relevant and authoritative. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Compare two fictional inspection records and identify what further acceptance criteria are needed. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Compare two fictional inspection records and identify what further acceptance criteria are needed.",
+              "answer": "Qualified inspection. Criteria must be relevant and authoritative. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Who determines acceptance against a welding standard?",
+              "choices": [
+                "The appearance alone",
+                "An advertisement",
+                "A student without supervision",
+                "Qualified inspection"
+              ],
+              "answer": 3,
+              "explanation": "Qualified inspection. Criteria must be relevant and authoritative.",
+              "whyNot": [
+                [
+                  "The appearance alone",
+                  "Visual judgment may be insufficient."
+                ],
+                [
+                  "An advertisement",
+                  "It does not establish acceptance criteria."
+                ],
+                [
+                  "A student without supervision",
+                  "Competence must be established."
+                ]
+              ],
+              "category": "Quality and safety culture"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Quality and safety culture",
+              "A discontinuity is an interruption in material or a joint; acceptability depends on the applicable specification and qualified inspection."
+            ],
+            [
+              "Reasoning",
+              "Criteria must be relevant and authoritative."
+            ],
+            [
+              "Application",
+              "Compare two fictional inspection records and identify what further acceptance criteria are needed."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Quality and safety culture",
+            "Criteria must be relevant and authoritative."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Apprenticeship",
+      "summary": "A training route may combine supervised practical work and classroom education.",
+      "lessons": [
+        {
+          "title": "Apprenticeship",
+          "objective": "Explain apprenticeship and apply the key distinction to a fictional or authorized study example.",
+          "content": "A training route may combine supervised practical work and classroom education. Check local programs, industry credentials and employer requirements rather than assuming one universal welding license. Compare processes covered and observed tests.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Use the DOL apprenticeship finder and create a local training comparison. The underlying principle is that the pathway must fit the desired role. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Use the DOL apprenticeship finder and create a local training comparison. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Use the DOL apprenticeship finder and create a local training comparison.",
+              "answer": "Approved practice and qualifications. The pathway must fit the desired role. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should a prospective learner verify?",
+              "choices": [
+                "A guaranteed wage",
+                "Approved practice and qualifications",
+                "An online badge alone",
+                "Only the length of an advertisement"
+              ],
+              "answer": 1,
+              "explanation": "Approved practice and qualifications. The pathway must fit the desired role.",
+              "whyNot": [
+                [
+                  "A guaranteed wage",
+                  "Pay varies by job."
+                ],
+                [
+                  "An online badge alone",
+                  "It does not establish weld quality."
+                ],
+                [
+                  "Only the length of an advertisement",
+                  "It is not training evidence."
+                ]
+              ],
+              "category": "Apprenticeship"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Apprenticeship",
+              "A training route may combine supervised practical work and classroom education."
+            ],
+            [
+              "Reasoning",
+              "The pathway must fit the desired role."
+            ],
+            [
+              "Application",
+              "Use the DOL apprenticeship finder and create a local training comparison."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Apprenticeship",
+            "The pathway must fit the desired role."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "Reading a fictional fabrication brief",
+      "lessons": [
+        {
+          "title": "Reading a fictional fabrication brief",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A paper drawing of a made-up frame contains a dimension conflict. The task is to inspect documentation, not weld or operate equipment. Interpret the labels, note where two stated dimensions disagree and identify who can clarify the current approved drawing. A confident guess can lead to incorrect work. Supervised apprenticeship and safety training remain separate from the course.",
+          "example": "A worked decision: Obtain authorized drawing clarification. A conflict requires resolution before relying on it.",
+          "apply": "Mark two conflicting drawing dimensions on a fictional diagram and draft a clarification request. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "Two dimensions in the fictional drawing conflict. What is the responsible next step?",
+              "choices": [
+                "Erase one dimension without approval",
+                "Obtain authorized drawing clarification",
+                "Choose the larger measurement automatically",
+                "Treat the website as welding qualification"
+              ],
+              "answer": 1,
+              "explanation": "Obtain authorized drawing clarification. A conflict requires resolution before relying on it.",
+              "whyNot": [
+                [
+                  "Erase one dimension without approval",
+                  "This alters source documentation."
+                ],
+                [
+                  "Choose the larger measurement automatically",
+                  "Size alone does not establish intent."
+                ],
+                [
+                  "Treat the website as welding qualification",
+                  "The course provides orientation only."
+                ]
+              ],
+              "category": "Reading a fictional fabrication brief"
+            }
+          ],
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Mark two conflicting drawing dimensions on a fictional diagram and draft a clarification request.",
+              "answer": "Obtain authorized drawing clarification. A conflict requires resolution before relying on it. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "Reading a fictional fabrication brief"
+            ],
+            [
+              "Key judgment",
+              "Obtain authorized drawing clarification"
+            ],
+            [
+              "Study task",
+              "Mark two conflicting drawing dimensions on a fictional diagram and draft a clarification request."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "Reading a fictional fabrication brief"
+          ],
+          [
+            "Key judgment",
+            "Obtain authorized drawing clarification"
+          ],
+          [
+            "Study task",
+            "Mark two conflicting drawing dimensions on a fictional diagram and draft a clarification request."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Interpret a training drawing",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Interpret a training drawing",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A classroom drawing labels components and dimensions. Learners distinguish the drawing's stated dimensions from assumptions about the object. The exercise is read-only and does not teach equipment settings or physical procedures.",
+          "example": "A worked decision: A dimension explicitly labeled on the drawing. Explicit drawing data is stronger than unsupported assumptions.",
+          "apply": "Annotate a fictional drawing with known values and instructor questions. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A classroom drawing labels components and dimensions.\n\nWhich value is supported by the drawing?",
+              "choices": [
+                "A dimension explicitly labeled on the drawing.",
+                "An inferred setting for operating equipment.",
+                "A guessed tolerance without a specification.",
+                "A presumed construction material not identified."
+              ],
+              "answer": 0,
+              "explanation": "A dimension explicitly labeled on the drawing. Explicit drawing data is stronger than unsupported assumptions.",
+              "whyNot": [
+                [
+                  "An inferred setting for operating equipment.",
+                  "An inferred setting for operating equipment. is not supported by the case. Explicit drawing data is stronger than unsupported assumptions."
+                ],
+                [
+                  "A presumed construction material not identified.",
+                  "A presumed construction material not identified. is not supported by the case. Explicit drawing data is stronger than unsupported assumptions."
+                ],
+                [
+                  "A guessed tolerance without a specification.",
+                  "A guessed tolerance without a specification. is not supported by the case. Explicit drawing data is stronger than unsupported assumptions."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Annotate a fictional drawing with known values and instructor questions.",
+              "answer": "Explicit drawing data is stronger than unsupported assumptions. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A classroom drawing labels components and dimensions. Learners distinguish the drawing's stated dimensions from assumptions about the object. The exercise is read-only and does not teach equipment settings or physical procedures."
+            ],
+            [
+              "Work product",
+              "Annotate a fictional drawing with known values and instructor questions."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Annotate a fictional drawing with known values and instructor questions."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Verify supervised training route",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Verify supervised training route",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A candidate compares a reading course with a program offering supervised skill assessment. The learner checks employer and credential issuer requirements before claiming qualification.",
+          "example": "A worked decision: Documented supervised assessment. Practical competency needs appropriate supervised assessment.",
+          "apply": "Build a verified training-route comparison. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A candidate compares a reading course with a program offering supervised skill assessment.\n\nWhat supports a practical skill claim?",
+              "choices": [
+                "Documented supervised assessment.",
+                "A photograph of equipment at a facility.",
+                "A certificate for watching study videos.",
+                "An informal description of a practice area."
+              ],
+              "answer": 0,
+              "explanation": "Documented supervised assessment. Practical competency needs appropriate supervised assessment.",
+              "whyNot": [
+                [
+                  "A certificate for watching study videos.",
+                  "A certificate for watching study videos. is not supported by the case. Practical competency needs appropriate supervised assessment."
+                ],
+                [
+                  "An informal description of a practice area.",
+                  "An informal description of a practice area. is not supported by the case. Practical competency needs appropriate supervised assessment."
+                ],
+                [
+                  "A photograph of equipment at a facility.",
+                  "A photograph of equipment at a facility. is not supported by the case. Practical competency needs appropriate supervised assessment."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Build a verified training-route comparison.",
+              "answer": "Practical competency needs appropriate supervised assessment. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A candidate compares a reading course with a program offering supervised skill assessment. The learner checks employer and credential issuer requirements before claiming qualification."
+            ],
+            [
+              "Work product",
+              "Build a verified training-route comparison."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Build a verified training-route comparison."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "What does a tolerance specify?",
+      "choices": [
+        "A guarantee that every part is identical",
+        "The permitted variation from a specified dimension",
+        "The worker's hourly wage",
+        "A license to weld any material"
+      ],
+      "answer": 1,
+      "explanation": "The permitted variation from a specified dimension. It defines acceptance limits.",
+      "whyNot": [
+        [
+          "A guarantee that every part is identical",
+          "Variation is allowed within limits."
+        ],
+        [
+          "The worker's hourly wage",
+          "It is unrelated."
+        ],
+        [
+          "A license to weld any material",
+          "It is not authorization."
+        ]
+      ],
+      "category": "Drawings and measurement"
+    },
+    {
+      "q": "Who determines acceptance against a welding standard?",
+      "choices": [
+        "The appearance alone",
+        "An advertisement",
+        "A student without supervision",
+        "Qualified inspection"
+      ],
+      "answer": 3,
+      "explanation": "Qualified inspection. Criteria must be relevant and authoritative.",
+      "whyNot": [
+        [
+          "The appearance alone",
+          "Visual judgment may be insufficient."
+        ],
+        [
+          "An advertisement",
+          "It does not establish acceptance criteria."
+        ],
+        [
+          "A student without supervision",
+          "Competence must be established."
+        ]
+      ],
+      "category": "Quality and safety culture"
+    },
+    {
+      "q": "What should a prospective learner verify?",
+      "choices": [
+        "A guaranteed wage",
+        "Approved practice and qualifications",
+        "An online badge alone",
+        "Only the length of an advertisement"
+      ],
+      "answer": 1,
+      "explanation": "Approved practice and qualifications. The pathway must fit the desired role.",
+      "whyNot": [
+        [
+          "A guaranteed wage",
+          "Pay varies by job."
+        ],
+        [
+          "An online badge alone",
+          "It does not establish weld quality."
+        ],
+        [
+          "Only the length of an advertisement",
+          "It is not training evidence."
+        ]
+      ],
+      "category": "Apprenticeship"
+    },
+    {
+      "q": "Two dimensions in the fictional drawing conflict. What is the responsible next step?",
+      "choices": [
+        "Erase one dimension without approval",
+        "Obtain authorized drawing clarification",
+        "Choose the larger measurement automatically",
+        "Treat the website as welding qualification"
+      ],
+      "answer": 1,
+      "explanation": "Obtain authorized drawing clarification. A conflict requires resolution before relying on it.",
+      "whyNot": [
+        [
+          "Erase one dimension without approval",
+          "This alters source documentation."
+        ],
+        [
+          "Choose the larger measurement automatically",
+          "Size alone does not establish intent."
+        ],
+        [
+          "Treat the website as welding qualification",
+          "The course provides orientation only."
+        ]
+      ],
+      "category": "Reading a fictional fabrication brief"
+    },
+    {
+      "q": "A classroom drawing labels components and dimensions.\n\nWhich value is supported by the drawing?",
+      "choices": [
+        "A dimension explicitly labeled on the drawing.",
+        "An inferred setting for operating equipment.",
+        "A guessed tolerance without a specification.",
+        "A presumed construction material not identified."
+      ],
+      "answer": 0,
+      "explanation": "A dimension explicitly labeled on the drawing. Explicit drawing data is stronger than unsupported assumptions.",
+      "whyNot": [
+        [
+          "An inferred setting for operating equipment.",
+          "An inferred setting for operating equipment. is not supported by the case. Explicit drawing data is stronger than unsupported assumptions."
+        ],
+        [
+          "A presumed construction material not identified.",
+          "A presumed construction material not identified. is not supported by the case. Explicit drawing data is stronger than unsupported assumptions."
+        ],
+        [
+          "A guessed tolerance without a specification.",
+          "A guessed tolerance without a specification. is not supported by the case. Explicit drawing data is stronger than unsupported assumptions."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A candidate compares a reading course with a program offering supervised skill assessment.\n\nWhat supports a practical skill claim?",
+      "choices": [
+        "Documented supervised assessment.",
+        "A photograph of equipment at a facility.",
+        "A certificate for watching study videos.",
+        "An informal description of a practice area."
+      ],
+      "answer": 0,
+      "explanation": "Documented supervised assessment. Practical competency needs appropriate supervised assessment.",
+      "whyNot": [
+        [
+          "A certificate for watching study videos.",
+          "A certificate for watching study videos. is not supported by the case. Practical competency needs appropriate supervised assessment."
+        ],
+        [
+          "An informal description of a practice area.",
+          "An informal description of a practice area. is not supported by the case. Practical competency needs appropriate supervised assessment."
+        ],
+        [
+          "A photograph of equipment at a facility.",
+          "A photograph of equipment at a facility. is not supported by the case. Practical competency needs appropriate supervised assessment."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

@@ -1,0 +1,724 @@
+{
+  "id": "long_term_care",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "health",
+  "division": "original",
+  "title": "Long-Term Care Foundations",
+  "tagline": "Study dignity, continuity, aging-service settings and teamwork for long-term care career exploration.",
+  "description": "Study dignity, continuity, aging-service settings and teamwork for long-term care career exploration. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "objectives": [
+    "Explain care settings and apply the key distinction to a fictional or authorized study example.",
+    "Explain continuity and choice and apply the key distinction to a fictional or authorized study example.",
+    "Explain workforce growth and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "BLS Occupational Outlook Handbook — Healthcare occupations",
+      "https://www.bls.gov/ooh/healthcare/"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Care settings",
+      "summary": "Long-term care describes support provided over time in settings such as residences, home services and nursing facilities.",
+      "lessons": [
+        {
+          "title": "Care settings",
+          "objective": "Explain care settings and apply the key distinction to a fictional or authorized study example.",
+          "content": "Long-term care describes support provided over time in settings such as residences, home services and nursing facilities. These settings differ in staffing, services and rules. Preserve dignity and autonomy rather than assuming a person wants the same routine as another resident.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Compare service features of two fictional care settings and identify questions for a family to ask the provider. The underlying principle is that the setting determines services. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Compare service features of two fictional care settings and identify questions for a family to ask the provider. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Compare service features of two fictional care settings and identify questions for a family to ask the provider.",
+              "answer": "They differ in available support, staffing and rules. The setting determines services. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why compare service settings?",
+              "choices": [
+                "Residents of similar ages need similar services",
+                "The most expensive setting suits every person",
+                "They differ in available support, staffing and rules",
+                "A marketing description is enough for a decision"
+              ],
+              "answer": 2,
+              "explanation": "They differ in available support, staffing and rules. The setting determines services.",
+              "whyNot": [
+                [
+                  "Residents of similar ages need similar services",
+                  "Needs and choices differ."
+                ],
+                [
+                  "The most expensive setting suits every person",
+                  "Costs do not establish fit."
+                ],
+                [
+                  "A marketing description is enough for a decision",
+                  "Specific details must be checked."
+                ]
+              ],
+              "category": "Care settings"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Care settings",
+              "Long-term care describes support provided over time in settings such as residences, home services and nursing facilities."
+            ],
+            [
+              "Reasoning",
+              "The setting determines services."
+            ],
+            [
+              "Application",
+              "Compare service features of two fictional care settings and identify questions for a family to ask the provider."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Care settings",
+            "The setting determines services."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Continuity and choice",
+      "summary": "Continuity means the next staff member can understand relevant changes and responsibilities.",
+      "lessons": [
+        {
+          "title": "Continuity and choice",
+          "objective": "Explain continuity and choice and apply the key distinction to a fictional or authorized study example.",
+          "content": "Continuity means the next staff member can understand relevant changes and responsibilities. Person-centered support respects choices within the authorized plan. Use clear handoff language, and route concerns through approved processes instead of sharing personal information casually.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Draft a synthetic shift handoff about a resident's stated routine preference. The underlying principle is that it communicates needs and assigned follow-up. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Draft a synthetic shift handoff about a resident's stated routine preference. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Draft a synthetic shift handoff about a resident's stated routine preference.",
+              "answer": "A relevant documented handoff. It communicates needs and assigned follow-up. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What supports continuity?",
+              "choices": [
+                "A rumor about the person",
+                "A relevant documented handoff",
+                "Unrelated private details",
+                "Assuming the next worker already knows"
+              ],
+              "answer": 1,
+              "explanation": "A relevant documented handoff. It communicates needs and assigned follow-up.",
+              "whyNot": [
+                [
+                  "A rumor about the person",
+                  "It is not reliable."
+                ],
+                [
+                  "Unrelated private details",
+                  "They may invade privacy."
+                ],
+                [
+                  "Assuming the next worker already knows",
+                  "Assumptions create gaps."
+                ]
+              ],
+              "category": "Continuity and choice"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Continuity and choice",
+              "Continuity means the next staff member can understand relevant changes and responsibilities."
+            ],
+            [
+              "Reasoning",
+              "It communicates needs and assigned follow-up."
+            ],
+            [
+              "Application",
+              "Draft a synthetic shift handoff about a resident's stated routine preference."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Continuity and choice",
+            "It communicates needs and assigned follow-up."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Workforce growth",
+      "summary": "Long-term care includes direct support, nursing, activities, administration and other roles with different qualifications.",
+      "lessons": [
+        {
+          "title": "Workforce growth",
+          "objective": "Explain workforce growth and apply the key distinction to a fictional or authorized study example.",
+          "content": "Long-term care includes direct support, nursing, activities, administration and other roles with different qualifications. Map entry-level training to the next role and verify what a program actually grants. Do not represent online preparation as state-approved hours.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Build a career ladder using three local postings and identify the credentials required at each step. The underlying principle is that this makes the pathway actionable. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Build a career ladder using three local postings and identify the credentials required at each step. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Build a career ladder using three local postings and identify the credentials required at each step.",
+              "answer": "Verified requirements and steps. This makes the pathway actionable. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What belongs on a career ladder?",
+              "choices": [
+                "Invented credentials",
+                "Guaranteed promotion dates",
+                "Verified requirements and steps",
+                "Unverified salary promises"
+              ],
+              "answer": 2,
+              "explanation": "Verified requirements and steps. This makes the pathway actionable.",
+              "whyNot": [
+                [
+                  "Invented credentials",
+                  "They mislead learners."
+                ],
+                [
+                  "Guaranteed promotion dates",
+                  "Promotion is not assured."
+                ],
+                [
+                  "Unverified salary promises",
+                  "Pay varies."
+                ]
+              ],
+              "category": "Workforce growth"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Workforce growth",
+              "Long-term care includes direct support, nursing, activities, administration and other roles with different qualifications."
+            ],
+            [
+              "Reasoning",
+              "This makes the pathway actionable."
+            ],
+            [
+              "Application",
+              "Build a career ladder using three local postings and identify the credentials required at each step."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Workforce growth",
+            "This makes the pathway actionable."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "Continuity of respectful services",
+      "lessons": [
+        {
+          "title": "Continuity of respectful services",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional recreation schedule is being transferred between shifts in a residential setting. Two mock entries are unclear and a participant's stated preference is absent from the revised list. This activity concerns administrative continuity only. Good documentation preserves meaningful preferences and accurately labels unanswered questions. Clarify via the approved team route without inventing details or collecting real resident information. Discuss how consistent handoff information supports dignity and service reliability.",
+          "example": "A worked decision: Flag it for authorized clarification and record the source. It preserves continuity and respects the person's voice.",
+          "apply": "Draft a fictional handoff note with preference, missing detail and follow-up owner. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "A preference was reported but is absent from the current mock schedule. What is the appropriate next step?",
+              "choices": [
+                "Discard the preference because it is inconvenient",
+                "Flag it for authorized clarification and record the source",
+                "Publish the record for everyone to edit",
+                "Replace it with a guessed preference"
+              ],
+              "answer": 1,
+              "explanation": "Flag it for authorized clarification and record the source. It preserves continuity and respects the person's voice.",
+              "whyNot": [
+                [
+                  "Discard the preference because it is inconvenient",
+                  "That weakens person-centered service."
+                ],
+                [
+                  "Publish the record for everyone to edit",
+                  "Access must follow the authorized process."
+                ],
+                [
+                  "Replace it with a guessed preference",
+                  "Guessing may misrepresent the individual."
+                ]
+              ],
+              "category": "Continuity of respectful services"
+            }
+          ],
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Draft a fictional handoff note with preference, missing detail and follow-up owner.",
+              "answer": "Flag it for authorized clarification and record the source. It preserves continuity and respects the person's voice. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "Continuity of respectful services"
+            ],
+            [
+              "Key judgment",
+              "Flag it for authorized clarification and record the source"
+            ],
+            [
+              "Study task",
+              "Draft a fictional handoff note with preference, missing detail and follow-up owner."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "Continuity of respectful services"
+          ],
+          [
+            "Key judgment",
+            "Flag it for authorized clarification and record the source"
+          ],
+          [
+            "Study task",
+            "Draft a fictional handoff note with preference, missing detail and follow-up owner."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Examine continuity of preferences",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Examine continuity of preferences",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A simulated resident record contains a preference noted last month and a different preference today. The learner checks whether the current request is documented rather than assuming preference is permanent.",
+          "example": "A worked decision: The current documented request and its context. Current expressed preferences should be distinguished from older records.",
+          "apply": "Draft a fictional preference update and confirmation question. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A simulated resident record contains a preference noted last month and a different preference today.\n\nWhich record is most relevant to current preference?",
+              "choices": [
+                "The current documented request and its context.",
+                "A similar resident's preferred daily schedule.",
+                "A trainee's preferred arrangement for the room.",
+                "An old assumption about what the resident wants."
+              ],
+              "answer": 0,
+              "explanation": "The current documented request and its context. Current expressed preferences should be distinguished from older records.",
+              "whyNot": [
+                [
+                  "An old assumption about what the resident wants.",
+                  "An old assumption about what the resident wants. is not supported by the case. Current expressed preferences should be distinguished from older records."
+                ],
+                [
+                  "A similar resident's preferred daily schedule.",
+                  "A similar resident's preferred daily schedule. is not supported by the case. Current expressed preferences should be distinguished from older records."
+                ],
+                [
+                  "A trainee's preferred arrangement for the room.",
+                  "A trainee's preferred arrangement for the room. is not supported by the case. Current expressed preferences should be distinguished from older records."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Draft a fictional preference update and confirmation question.",
+              "answer": "Current expressed preferences should be distinguished from older records. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A simulated resident record contains a preference noted last month and a different preference today. The learner checks whether the current request is documented rather than assuming preference is permanent."
+            ],
+            [
+              "Work product",
+              "Draft a fictional preference update and confirmation question."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Draft a fictional preference update and confirmation question."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Map care-team communication",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Map care-team communication",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A fictional care conference has questions about scheduling, activities and clinical decisions. The learner allocates questions according to authorized roles rather than conflating support and clinical responsibilities.",
+          "example": "A worked decision: The appropriately authorized clinical team member. Clinical decisions require qualified authority.",
+          "apply": "Create a role-appropriate question table. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A fictional care conference has questions about scheduling, activities and clinical decisions.\n\nWho should clarify a clinical decision?",
+              "choices": [
+                "The appropriately authorized clinical team member.",
+                "A student who read a background article.",
+                "An unrelated administrative volunteer.",
+                "A visitor who attended the last meeting."
+              ],
+              "answer": 0,
+              "explanation": "The appropriately authorized clinical team member. Clinical decisions require qualified authority.",
+              "whyNot": [
+                [
+                  "A visitor who attended the last meeting.",
+                  "A visitor who attended the last meeting. is not supported by the case. Clinical decisions require qualified authority."
+                ],
+                [
+                  "A student who read a background article.",
+                  "A student who read a background article. is not supported by the case. Clinical decisions require qualified authority."
+                ],
+                [
+                  "An unrelated administrative volunteer.",
+                  "An unrelated administrative volunteer. is not supported by the case. Clinical decisions require qualified authority."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Create a role-appropriate question table.",
+              "answer": "Clinical decisions require qualified authority. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A fictional care conference has questions about scheduling, activities and clinical decisions. The learner allocates questions according to authorized roles rather than conflating support and clinical responsibilities."
+            ],
+            [
+              "Work product",
+              "Create a role-appropriate question table."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Create a role-appropriate question table."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why compare service settings?",
+      "choices": [
+        "Residents of similar ages need similar services",
+        "The most expensive setting suits every person",
+        "They differ in available support, staffing and rules",
+        "A marketing description is enough for a decision"
+      ],
+      "answer": 2,
+      "explanation": "They differ in available support, staffing and rules. The setting determines services.",
+      "whyNot": [
+        [
+          "Residents of similar ages need similar services",
+          "Needs and choices differ."
+        ],
+        [
+          "The most expensive setting suits every person",
+          "Costs do not establish fit."
+        ],
+        [
+          "A marketing description is enough for a decision",
+          "Specific details must be checked."
+        ]
+      ],
+      "category": "Care settings"
+    },
+    {
+      "q": "What supports continuity?",
+      "choices": [
+        "A rumor about the person",
+        "A relevant documented handoff",
+        "Unrelated private details",
+        "Assuming the next worker already knows"
+      ],
+      "answer": 1,
+      "explanation": "A relevant documented handoff. It communicates needs and assigned follow-up.",
+      "whyNot": [
+        [
+          "A rumor about the person",
+          "It is not reliable."
+        ],
+        [
+          "Unrelated private details",
+          "They may invade privacy."
+        ],
+        [
+          "Assuming the next worker already knows",
+          "Assumptions create gaps."
+        ]
+      ],
+      "category": "Continuity and choice"
+    },
+    {
+      "q": "What belongs on a career ladder?",
+      "choices": [
+        "Invented credentials",
+        "Guaranteed promotion dates",
+        "Verified requirements and steps",
+        "Unverified salary promises"
+      ],
+      "answer": 2,
+      "explanation": "Verified requirements and steps. This makes the pathway actionable.",
+      "whyNot": [
+        [
+          "Invented credentials",
+          "They mislead learners."
+        ],
+        [
+          "Guaranteed promotion dates",
+          "Promotion is not assured."
+        ],
+        [
+          "Unverified salary promises",
+          "Pay varies."
+        ]
+      ],
+      "category": "Workforce growth"
+    },
+    {
+      "q": "A preference was reported but is absent from the current mock schedule. What is the appropriate next step?",
+      "choices": [
+        "Discard the preference because it is inconvenient",
+        "Flag it for authorized clarification and record the source",
+        "Publish the record for everyone to edit",
+        "Replace it with a guessed preference"
+      ],
+      "answer": 1,
+      "explanation": "Flag it for authorized clarification and record the source. It preserves continuity and respects the person's voice.",
+      "whyNot": [
+        [
+          "Discard the preference because it is inconvenient",
+          "That weakens person-centered service."
+        ],
+        [
+          "Publish the record for everyone to edit",
+          "Access must follow the authorized process."
+        ],
+        [
+          "Replace it with a guessed preference",
+          "Guessing may misrepresent the individual."
+        ]
+      ],
+      "category": "Continuity of respectful services"
+    },
+    {
+      "q": "A simulated resident record contains a preference noted last month and a different preference today.\n\nWhich record is most relevant to current preference?",
+      "choices": [
+        "The current documented request and its context.",
+        "A similar resident's preferred daily schedule.",
+        "A trainee's preferred arrangement for the room.",
+        "An old assumption about what the resident wants."
+      ],
+      "answer": 0,
+      "explanation": "The current documented request and its context. Current expressed preferences should be distinguished from older records.",
+      "whyNot": [
+        [
+          "An old assumption about what the resident wants.",
+          "An old assumption about what the resident wants. is not supported by the case. Current expressed preferences should be distinguished from older records."
+        ],
+        [
+          "A similar resident's preferred daily schedule.",
+          "A similar resident's preferred daily schedule. is not supported by the case. Current expressed preferences should be distinguished from older records."
+        ],
+        [
+          "A trainee's preferred arrangement for the room.",
+          "A trainee's preferred arrangement for the room. is not supported by the case. Current expressed preferences should be distinguished from older records."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A fictional care conference has questions about scheduling, activities and clinical decisions.\n\nWho should clarify a clinical decision?",
+      "choices": [
+        "The appropriately authorized clinical team member.",
+        "A student who read a background article.",
+        "An unrelated administrative volunteer.",
+        "A visitor who attended the last meeting."
+      ],
+      "answer": 0,
+      "explanation": "The appropriately authorized clinical team member. Clinical decisions require qualified authority.",
+      "whyNot": [
+        [
+          "A visitor who attended the last meeting.",
+          "A visitor who attended the last meeting. is not supported by the case. Clinical decisions require qualified authority."
+        ],
+        [
+          "A student who read a background article.",
+          "A student who read a background article. is not supported by the case. Clinical decisions require qualified authority."
+        ],
+        [
+          "An unrelated administrative volunteer.",
+          "An unrelated administrative volunteer. is not supported by the case. Clinical decisions require qualified authority."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

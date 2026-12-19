@@ -1,0 +1,724 @@
+{
+  "id": "community_health",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "health",
+  "division": "original",
+  "title": "Community Health Worker Foundations",
+  "tagline": "Learn resource navigation, communication, community trust and referral boundaries.",
+  "description": "Learn resource navigation, communication, community trust and referral boundaries. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "objectives": [
+    "Explain resource navigation and apply the key distinction to a fictional or authorized study example.",
+    "Explain trust and communication and apply the key distinction to a fictional or authorized study example.",
+    "Explain referral follow-up and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "BLS Occupational Outlook Handbook — Healthcare occupations",
+      "https://www.bls.gov/ooh/healthcare/"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Resource navigation",
+      "summary": "Community health workers may help people navigate services, understand resources and connect with appropriate professionals.",
+      "lessons": [
+        {
+          "title": "Resource navigation",
+          "objective": "Explain resource navigation and apply the key distinction to a fictional or authorized study example.",
+          "content": "Community health workers may help people navigate services, understand resources and connect with appropriate professionals. The role is not a substitute for clinical diagnosis or legal advice. Keep a current resource directory with eligibility, contact and last-checked date.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Design a fictional directory of food, transportation and screening resources using public contact information. The underlying principle is that users need current access information. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Design a fictional directory of food, transportation and screening resources using public contact information. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Design a fictional directory of food, transportation and screening resources using public contact information.",
+              "answer": "Eligibility, contact and date. Users need current access information. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What makes the directory useful?",
+              "choices": [
+                "Only attractive logos",
+                "Eligibility, contact and date",
+                "Private client information",
+                "Guaranteed acceptance"
+              ],
+              "answer": 1,
+              "explanation": "Eligibility, contact and date. Users need current access information.",
+              "whyNot": [
+                [
+                  "Only attractive logos",
+                  "Logos do not show access."
+                ],
+                [
+                  "Private client information",
+                  "A public directory should not contain it."
+                ],
+                [
+                  "Guaranteed acceptance",
+                  "Programs make eligibility decisions."
+                ]
+              ],
+              "category": "Resource navigation"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Resource navigation",
+              "Community health workers may help people navigate services, understand resources and connect with appropriate professionals."
+            ],
+            [
+              "Reasoning",
+              "Users need current access information."
+            ],
+            [
+              "Application",
+              "Design a fictional directory of food, transportation and screening resources using public contact information."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Resource navigation",
+            "Users need current access information."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Trust and communication",
+      "summary": "Trust grows through listening, clear explanations and follow-through.",
+      "lessons": [
+        {
+          "title": "Trust and communication",
+          "objective": "Explain trust and communication and apply the key distinction to a fictional or authorized study example.",
+          "content": "Trust grows through listening, clear explanations and follow-through. Ask about preferred language and access needs rather than making assumptions. Use qualified interpretation or approved accommodations when needed; do not ask a child to handle a sensitive interpretation task.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Write a respectful fictional intake question about access preferences. The underlying principle is that it invites the person's choice. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Write a respectful fictional intake question about access preferences. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write a respectful fictional intake question about access preferences.",
+              "answer": "How would you like us to communicate with you?. It invites the person's choice. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which statement respects preferences?",
+              "choices": [
+                "We will choose your needs for you",
+                "Everyone in your community prefers one language",
+                "You must disclose unrelated details",
+                "How would you like us to communicate with you?"
+              ],
+              "answer": 3,
+              "explanation": "How would you like us to communicate with you?. It invites the person's choice.",
+              "whyNot": [
+                [
+                  "We will choose your needs for you",
+                  "It removes autonomy."
+                ],
+                [
+                  "Everyone in your community prefers one language",
+                  "It stereotypes."
+                ],
+                [
+                  "You must disclose unrelated details",
+                  "Only relevant information should be requested."
+                ]
+              ],
+              "category": "Trust and communication"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Trust and communication",
+              "Trust grows through listening, clear explanations and follow-through."
+            ],
+            [
+              "Reasoning",
+              "It invites the person's choice."
+            ],
+            [
+              "Application",
+              "Write a respectful fictional intake question about access preferences."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Trust and communication",
+            "It invites the person's choice."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Referral follow-up",
+      "summary": "A referral connects a person to another service, but it does not guarantee access.",
+      "lessons": [
+        {
+          "title": "Referral follow-up",
+          "objective": "Explain referral follow-up and apply the key distinction to a fictional or authorized study example.",
+          "content": "A referral connects a person to another service, but it does not guarantee access. With appropriate permission, confirm whether the connection was made and identify remaining barriers. Keep documentation factual and protect personal information.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Make a fictional referral tracker with consent status, destination and follow-up date. The underlying principle is that the receiving program makes decisions. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Make a fictional referral tracker with consent status, destination and follow-up date. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Make a fictional referral tracker with consent status, destination and follow-up date.",
+              "answer": "No guaranteed service or outcome. The receiving program makes decisions. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does a referral guarantee?",
+              "choices": [
+                "A specific medical result",
+                "Authority to reveal all records",
+                "Immediate admission",
+                "No guaranteed service or outcome"
+              ],
+              "answer": 3,
+              "explanation": "No guaranteed service or outcome. The receiving program makes decisions.",
+              "whyNot": [
+                [
+                  "A specific medical result",
+                  "Referrals are not treatment outcomes."
+                ],
+                [
+                  "Authority to reveal all records",
+                  "Disclosure requires proper authorization."
+                ],
+                [
+                  "Immediate admission",
+                  "Availability and criteria matter."
+                ]
+              ],
+              "category": "Referral follow-up"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Referral follow-up",
+              "A referral connects a person to another service, but it does not guarantee access."
+            ],
+            [
+              "Reasoning",
+              "The receiving program makes decisions."
+            ],
+            [
+              "Application",
+              "Make a fictional referral tracker with consent status, destination and follow-up date."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Referral follow-up",
+            "The receiving program makes decisions."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "A resource directory accuracy check",
+      "lessons": [
+        {
+          "title": "A resource directory accuracy check",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional directory lists a food resource with two different opening times. Resource navigation requires clear, current and verifiable information. A well-designed directory distinguishes an advertised schedule from information confirmed with the organization. Do not promise eligibility or availability from an old listing. Record when and where information was confirmed and include a route for checking changes. Use invented organizations or public information only.",
+          "example": "A worked decision: Verify the current schedule with the resource provider. The provider can clarify its own current service information.",
+          "apply": "Design a directory entry template with source, confirmation date, eligibility question and accessibility information. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "Two sources give inconsistent opening times. Which action supports reliable navigation?",
+              "choices": [
+                "Verify the current schedule with the resource provider",
+                "Promise that every visitor will qualify",
+                "Select the more convenient time",
+                "Publish both as guaranteed"
+              ],
+              "answer": 0,
+              "explanation": "Verify the current schedule with the resource provider. The provider can clarify its own current service information.",
+              "whyNot": [
+                [
+                  "Promise that every visitor will qualify",
+                  "Eligibility needs separate confirmation."
+                ],
+                [
+                  "Select the more convenient time",
+                  "Convenience does not establish accuracy."
+                ],
+                [
+                  "Publish both as guaranteed",
+                  "The conflict remains unresolved."
+                ]
+              ],
+              "category": "A resource directory accuracy check"
+            }
+          ],
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Design a directory entry template with source, confirmation date, eligibility question and accessibility information.",
+              "answer": "Verify the current schedule with the resource provider. The provider can clarify its own current service information. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "A resource directory accuracy check"
+            ],
+            [
+              "Key judgment",
+              "Verify the current schedule with the resource provider"
+            ],
+            [
+              "Study task",
+              "Design a directory entry template with source, confirmation date, eligibility question and accessibility information."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "A resource directory accuracy check"
+          ],
+          [
+            "Key judgment",
+            "Verify the current schedule with the resource provider"
+          ],
+          [
+            "Study task",
+            "Design a directory entry template with source, confirmation date, eligibility question and accessibility information."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Map access barriers",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Map access barriers",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A synthetic service-use survey shows some respondents cite transportation and others cite scheduling. The learner separates observed barriers from unmeasured assumptions and identifies an accessible service-directory source.",
+          "example": "A worked decision: Some respondents reported transportation as a barrier. The evidence supports the reported barrier, not a universal claim.",
+          "apply": "Create a fictional barrier-to-resource table. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A synthetic service-use survey shows some respondents cite transportation and others cite scheduling.\n\nWhich conclusion follows from the survey?",
+              "choices": [
+                "Some respondents reported transportation as a barrier.",
+                "Every resident lacks a way to travel.",
+                "No other obstacle affects service access.",
+                "A specific intervention will work for everyone."
+              ],
+              "answer": 0,
+              "explanation": "Some respondents reported transportation as a barrier. The evidence supports the reported barrier, not a universal claim.",
+              "whyNot": [
+                [
+                  "Every resident lacks a way to travel.",
+                  "Every resident lacks a way to travel. is not supported by the case. The evidence supports the reported barrier, not a universal claim."
+                ],
+                [
+                  "No other obstacle affects service access.",
+                  "No other obstacle affects service access. is not supported by the case. The evidence supports the reported barrier, not a universal claim."
+                ],
+                [
+                  "A specific intervention will work for everyone.",
+                  "A specific intervention will work for everyone. is not supported by the case. The evidence supports the reported barrier, not a universal claim."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Create a fictional barrier-to-resource table.",
+              "answer": "The evidence supports the reported barrier, not a universal claim. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A synthetic service-use survey shows some respondents cite transportation and others cite scheduling. The learner separates observed barriers from unmeasured assumptions and identifies an accessible service-directory source."
+            ],
+            [
+              "Work product",
+              "Create a fictional barrier-to-resource table."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Create a fictional barrier-to-resource table."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Evaluate outreach information",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Evaluate outreach information",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A flyer advertises a service without a date, eligibility description or contact. The learner checks the actual provider information and drafts a verified resource listing rather than promising access.",
+          "example": "A worked decision: Confirmation from the actual service provider. The provider can confirm eligibility and current availability.",
+          "apply": "Design a resource listing with verification date and eligibility caveat. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A flyer advertises a service without a date, eligibility description or contact.\n\nWhat makes an eligibility statement reliable?",
+              "choices": [
+                "A friend repeating the old flyer text.",
+                "A broad promise that everyone qualifies.",
+                "A guess based on the service name.",
+                "Confirmation from the actual service provider."
+              ],
+              "answer": 3,
+              "explanation": "Confirmation from the actual service provider. The provider can confirm eligibility and current availability.",
+              "whyNot": [
+                [
+                  "A friend repeating the old flyer text.",
+                  "A friend repeating the old flyer text. is not supported by the case. The provider can confirm eligibility and current availability."
+                ],
+                [
+                  "A broad promise that everyone qualifies.",
+                  "A broad promise that everyone qualifies. is not supported by the case. The provider can confirm eligibility and current availability."
+                ],
+                [
+                  "A guess based on the service name.",
+                  "A guess based on the service name. is not supported by the case. The provider can confirm eligibility and current availability."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Design a resource listing with verification date and eligibility caveat.",
+              "answer": "The provider can confirm eligibility and current availability. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A flyer advertises a service without a date, eligibility description or contact. The learner checks the actual provider information and drafts a verified resource listing rather than promising access."
+            ],
+            [
+              "Work product",
+              "Design a resource listing with verification date and eligibility caveat."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Design a resource listing with verification date and eligibility caveat."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "What makes the directory useful?",
+      "choices": [
+        "Only attractive logos",
+        "Eligibility, contact and date",
+        "Private client information",
+        "Guaranteed acceptance"
+      ],
+      "answer": 1,
+      "explanation": "Eligibility, contact and date. Users need current access information.",
+      "whyNot": [
+        [
+          "Only attractive logos",
+          "Logos do not show access."
+        ],
+        [
+          "Private client information",
+          "A public directory should not contain it."
+        ],
+        [
+          "Guaranteed acceptance",
+          "Programs make eligibility decisions."
+        ]
+      ],
+      "category": "Resource navigation"
+    },
+    {
+      "q": "Which statement respects preferences?",
+      "choices": [
+        "We will choose your needs for you",
+        "Everyone in your community prefers one language",
+        "You must disclose unrelated details",
+        "How would you like us to communicate with you?"
+      ],
+      "answer": 3,
+      "explanation": "How would you like us to communicate with you?. It invites the person's choice.",
+      "whyNot": [
+        [
+          "We will choose your needs for you",
+          "It removes autonomy."
+        ],
+        [
+          "Everyone in your community prefers one language",
+          "It stereotypes."
+        ],
+        [
+          "You must disclose unrelated details",
+          "Only relevant information should be requested."
+        ]
+      ],
+      "category": "Trust and communication"
+    },
+    {
+      "q": "What does a referral guarantee?",
+      "choices": [
+        "A specific medical result",
+        "Authority to reveal all records",
+        "Immediate admission",
+        "No guaranteed service or outcome"
+      ],
+      "answer": 3,
+      "explanation": "No guaranteed service or outcome. The receiving program makes decisions.",
+      "whyNot": [
+        [
+          "A specific medical result",
+          "Referrals are not treatment outcomes."
+        ],
+        [
+          "Authority to reveal all records",
+          "Disclosure requires proper authorization."
+        ],
+        [
+          "Immediate admission",
+          "Availability and criteria matter."
+        ]
+      ],
+      "category": "Referral follow-up"
+    },
+    {
+      "q": "Two sources give inconsistent opening times. Which action supports reliable navigation?",
+      "choices": [
+        "Verify the current schedule with the resource provider",
+        "Promise that every visitor will qualify",
+        "Select the more convenient time",
+        "Publish both as guaranteed"
+      ],
+      "answer": 0,
+      "explanation": "Verify the current schedule with the resource provider. The provider can clarify its own current service information.",
+      "whyNot": [
+        [
+          "Promise that every visitor will qualify",
+          "Eligibility needs separate confirmation."
+        ],
+        [
+          "Select the more convenient time",
+          "Convenience does not establish accuracy."
+        ],
+        [
+          "Publish both as guaranteed",
+          "The conflict remains unresolved."
+        ]
+      ],
+      "category": "A resource directory accuracy check"
+    },
+    {
+      "q": "A synthetic service-use survey shows some respondents cite transportation and others cite scheduling.\n\nWhich conclusion follows from the survey?",
+      "choices": [
+        "Some respondents reported transportation as a barrier.",
+        "Every resident lacks a way to travel.",
+        "No other obstacle affects service access.",
+        "A specific intervention will work for everyone."
+      ],
+      "answer": 0,
+      "explanation": "Some respondents reported transportation as a barrier. The evidence supports the reported barrier, not a universal claim.",
+      "whyNot": [
+        [
+          "Every resident lacks a way to travel.",
+          "Every resident lacks a way to travel. is not supported by the case. The evidence supports the reported barrier, not a universal claim."
+        ],
+        [
+          "No other obstacle affects service access.",
+          "No other obstacle affects service access. is not supported by the case. The evidence supports the reported barrier, not a universal claim."
+        ],
+        [
+          "A specific intervention will work for everyone.",
+          "A specific intervention will work for everyone. is not supported by the case. The evidence supports the reported barrier, not a universal claim."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A flyer advertises a service without a date, eligibility description or contact.\n\nWhat makes an eligibility statement reliable?",
+      "choices": [
+        "A friend repeating the old flyer text.",
+        "A broad promise that everyone qualifies.",
+        "A guess based on the service name.",
+        "Confirmation from the actual service provider."
+      ],
+      "answer": 3,
+      "explanation": "Confirmation from the actual service provider. The provider can confirm eligibility and current availability.",
+      "whyNot": [
+        [
+          "A friend repeating the old flyer text.",
+          "A friend repeating the old flyer text. is not supported by the case. The provider can confirm eligibility and current availability."
+        ],
+        [
+          "A broad promise that everyone qualifies.",
+          "A broad promise that everyone qualifies. is not supported by the case. The provider can confirm eligibility and current availability."
+        ],
+        [
+          "A guess based on the service name.",
+          "A guess based on the service name. is not supported by the case. The provider can confirm eligibility and current availability."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

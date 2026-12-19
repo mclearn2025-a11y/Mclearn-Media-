@@ -101,3 +101,14 @@ The Tutor takes the specialty of the course, and in mixed test-prep courses (ACT
 - The AI helpers answer at any hour and are always labeled AI.
 - Human teachers answer through classes when they are online; live tutoring is by request and never promised.
 - **Referral**: anything outside learning (crisis, medical, mental health, disability, abuse, basic needs) goes to Get help (#gethelp): 911, 988 (Spanish and veterans options), Crisis Text Line, Childhelp, the National Domestic Violence Hotline, Poison Help, SAMHSA, NAMI, HRSA health centers, 211, school 504 and disability offices, the ADA National Network, JAN and Parent Centers. Recheck every number each year (GH_DATE in classroom.js). The tutor's safety filter answers self-harm messages with 988 and 911 before any AI runs.
+
+## Career foundation short-course format (Excellence release)
+
+The full-course rule above is unchanged. The new `format: "career-primer"` materials are a
+separate introductory product with four focused lessons (including one applied case), application tasks, source links,
+one original formative check per lesson, choice explanations, explicit Preview status,
+and a clearly labeled four-item recap (not an independent exam). They do not satisfy
+the full-course standard, qualify anyone for a credential, or replace professional education.
+The standard check reports the two scopes separately; answer-balance checks apply to both.
+No reviewer or official blueprint is invented. Upgrade each foundation to a full course
+only after it meets all full-course rules and relevant independent content review.

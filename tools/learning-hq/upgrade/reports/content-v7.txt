@@ -1,0 +1,114 @@
+WARNING act.json bank #214: explanation quotes another choice, not the keyed one | Q: Table: Temperature (K) 200, 300, 400; gas volume (L) at constant pressure 2.0, 3.0, 4.0. V | key: Directly proportional to Kelvin temperature
+WARNING act.json bank #1025: explanation quotes another choice, not the keyed one | Q: Which phrase best replaces 'made us feel like geniuses for about ten seconds' while keepin | key: NO CHANGE
+WARNING act.json bank #1032: explanation quotes another choice, not the keyed one | Q: Monarchs passage, portion (3): Which choice is correct? | key: NO CHANGE
+WARNING act.json bank #1053: explanation quotes another choice, not the keyed one | Q: Bookmobile passage, portion (5): Which choice is correct? | key: NO CHANGE
+WARNING act.json bank #1084: explanation quotes another choice, not the keyed one | Q: Seed Library passage, portion (5): Which choice is correct? | key: NO CHANGE
+WARNING act.json bank #1094: explanation quotes another choice, not the keyed one | Q: Which choice best replaces 'with the patience of a small teacher' while keeping the essay' | key: NO CHANGE
+WARNING act.json bank #1097: explanation quotes another choice, not the keyed one | Q: Seed Library passage, portion (3): Which transition best connects this sentence to the one | key: Within days of the opening,
+WARNING act.json bank #1102: explanation quotes another choice, not the keyed one | Q: In Paragraph 2, the phrase 'dug a new, curving channel' could be replaced by which choice  | key: rebuilt the creek with gentle bends like those it had before
+WARNING act.json bank #1177: explanation quotes another choice, not the keyed one | Q: Seed Library passage, portion (1): Which choice is correct? | key: NO CHANGE
+WARNING act.json bank #1214: explanation quotes another choice, not the keyed one | Q: Sign Language passage, portion (1): Which choice is correct? | key: NO CHANGE
+WARNING act.json bank #1238: explanation quotes another choice, not the keyed one | Q: Seed Library passage, portion (2): Which choice is correct? | key: NO CHANGE
+WARNING act.json bank #1239: explanation quotes another choice, not the keyed one | Q: Bakery passage, portion (1): Which choice is correct? | key: years; she
+WARNING act.json bank #1248: explanation quotes another choice, not the keyed one | Q: Podcast passage, portion (1): Which transition best connects this sentence to the one befo | key: NO CHANGE
+WARNING act.json bank #1269: explanation quotes another choice, not the keyed one | Q: Dark Sky passage: Which choice for 'count' in the phrase 'I can count the visible stars on | key: NO CHANGE
+WARNING act.json bank #1271: explanation quotes another choice, not the keyed one | Q: Honeybees passage, portion (1): Which choice best fits the logic of this sentence? | key: NO CHANGE
+WARNING act.json bank #1315: explanation quotes another choice, not the keyed one | Q: Quilts passage, portion (5): Which choice is most precise in context? | key: NO CHANGE
+WARNING act.json unit 6 lesson 2 quick check 1: explanation quotes another choice, not the keyed one | Q: A researcher tests the effect of temperature on enzyme activity. The dependent variable is | key: Enzyme activity
+WARNING civil_service.json unit 5 lesson 5 quick check 2: keyed number 5 not in explanation | Q: On most typing tests, how many keystrokes count as one word?
+WARNING cna.json bank #21: keyed number 1930 not in explanation | Q: What is 7:30 p.m. in 24-hour time?
+WARNING college_pay.json bank #7: keyed number 2025 not in explanation | Q: Which year's tax information does the 2027-28 FAFSA use?
+WARNING college_pay.json bank #12: keyed number $17,500 not in explanation | Q: What is the maximum Teacher Loan Forgiveness for a qualified secondary math teacher?
+WARNING college_pay.json bank #34: keyed number 29 not in explanation | Q: MESG generally requires which ACT score?
+WARNING college_pay.json bank #66: keyed number $38,000 not in explanation | Q: A program's graduates earn about $38,000 in their first year. Under the debt guideline in 
+WARNING college_pay.json unit 2 lesson 1 quick check 3: keyed number 2025 not in explanation | Q: Which tax information does the 2027-28 FAFSA use?
+WARNING college_pay.json unit 4 lesson 1 quick check 2: explanation quotes another choice, not the keyed one | Q: What is the 2026-27 undergraduate Direct Loan interest rate? | key: 6.52 percent
+WARNING credit_debt.json unit 3 lesson 1 quick check 3: explanation quotes another choice, not the keyed one | Q: A prequalification check usually | key: Uses a soft inquiry that does not affect scores
+WARNING financial_literacy.json bank #16: keyed number $2,600 not in explanation | Q: A 19-year-old earned $2,600 in 2026. What is the most they can contribute to an IRA for 20
+WARNING financial_literacy.json bank #19: keyed number $1,000 not in explanation | Q: A $1,000 tax credit saves how much tax?
+WARNING financial_literacy.json unit 6 lesson 4 quick check 2: explanation quotes another choice, not the keyed one | Q: Which belongs in the capstone plan for privacy? | key: Labeled estimates
+WARNING for890.json bank #33: explanation quotes another choice, not the keyed one | Q: Which is NOT a characteristic of a good summary? | key: Includes opinions and minor details
+WARNING for890.json bank #99: explanation quotes another choice, not the keyed one | Q: A school team is planning services for students identified with dyslexia. Which approach s | key: Intensive, explicit, systematic instruction
+WARNING for890.json bank #214: explanation quotes another choice, not the keyed one | Q: A kindergarten teacher is following a typical phonics scope and sequence. Which of these d | key: Short vowels, CVC
+WARNING for890.json bank #229: explanation quotes another choice, not the keyed one | Q: During a read-aloud, a teacher gives a quick definition: "meticulous, that means very care | key: Words needed now, not taught in depth
+WARNING for890.json bank #765: explanation quotes another choice, not the keyed one | Q: Students with dyslexia often show strengths in | key: Areas such as reasoning, listening comprehension or creativi
+WARNING for890.json unit 6 lesson 1 quick check 2: explanation quotes another choice, not the keyed one | Q: Which organizer best matches a problem-and-solution text? | key: A frame with a problem box linked to solution and result box
+WARNING for890.json unit 7 lesson 5 quick check 1: explanation quotes another choice, not the keyed one | Q: Which of these is NOT one of the performance characteristics used to score the open respon | key: Creativity of writing style
+WARNING investing_basics.json bank #41: keyed number $10,000 not in explanation | Q: What is the yearly electronic purchase limit for Series I savings bonds per person?
+WARNING investing_basics.json bank #44: keyed number $2,600 not in explanation | Q: A 17-year-old earned $2,600 in 2026. What is the most that can go into her Roth IRA?
+WARNING investing_basics.json bank #53: keyed number $7,500 not in explanation | Q: What is the 2026 IRA contribution limit for someone under 50?
+WARNING investing_basics.json bank #64: keyed number $8,750 not in explanation | Q: What is the 2026 HSA limit for family coverage?
+WARNING investing_basics.json unit 4 lesson 1 quick check 3: explanation quotes another choice, not the keyed one | Q: If you leave a job before being vested, you may lose | key: Unvested employer contributions
+WARNING investing_basics.json unit 4 lesson 4 quick check 1: keyed number 67 not in explanation | Q: What is the full retirement age for people born in 1960 or later?
+WARNING investing_basics.json unit 5 lesson 2 quick check 2: keyed number $3,000 not in explanation | Q: How much in net capital losses can offset other income each year?
+WARNING medterm.json bank #67: explanation quotes another choice, not the keyed one | Q: Diaphoresis means | key: heavy sweating
+WARNING ministry.json bank #42: keyed number 66 not in explanation | Q: How many books are in most Protestant Bibles?
+WARNING money_basics.json bank #24: keyed number $0 not in explanation | Q: Your debit card is stolen and you report it before anyone uses it. Under federal rules you
+WARNING money_basics.json bank #30: keyed number $1,700 not in explanation | Q: A server's monthly take-home pay was $1,800, $2,500, $2,100 and $1,700 in four normal mont
+WARNING nbpts_ens.json bank #321: explanation quotes another choice, not the keyed one | Q: Which type of score is best for comparing a student's performance across two different tes | key: Standard scores from comparable norm groups
+WARNING nbpts_ens.json unit 2 lesson 5 quick check 2: explanation quotes another choice, not the keyed one | Q: Which is NOT one of Renzulli's three rings? | key: Emotional intensity
+WARNING nbpts_ens.json unit 4 lesson 3 quick check 3: explanation quotes another choice, not the keyed one | Q: When a Deaf student uses an interpreter in a general class, who is responsible for instruc | key: The classroom teacher
+WARNING nbpts_ens.json unit 5 lesson 1 quick check 3: explanation quotes another choice, not the keyed one | Q: Which step comes first in explicit social skills instruction? | key: Define the skill and its steps
+WARNING nbpts_gifted.json unit 1 lesson 4 quick check 2: explanation quotes another choice, not the keyed one | Q: Which is NOT one of Renzulli's three rings? | key: Leadership
+WARNING praxis5001.json bank #280: keyed number 3 not in explanation | Q: How many phonemes are in the word 'thick'?
+WARNING praxis5205.json unit 3 lesson 1 quick check 1: explanation quotes another choice, not the keyed one | Q: Which is NOT a component of reading fluency? | key: Handwriting
+WARNING praxis5355.json bank #213: explanation quotes another choice, not the keyed one | Q: A teacher lists the behaviors of a student who often fights and refuses directions. Extern | key: Aggression and defiance
+WARNING praxis5355.json bank #470: explanation quotes another choice, not the keyed one | Q: A resolution meeting must be held within | key: 15 days of the district receiving a parent's due process com
+WARNING praxis5355.json bank #683: explanation quotes another choice, not the keyed one | Q: Differential reinforcement of an alternative behavior (DRA) means | key: Reinforcing an alternative behavior
+WARNING praxis5355.json bank #795: explanation quotes another choice, not the keyed one | Q: Which language skill typically develops first? | key: Understanding words
+WARNING praxis5355.json unit 3 lesson 1 quick check 1: explanation quotes another choice, not the keyed one | Q: An IEP must be reviewed at least | key: Once a year
+WARNING praxis5358.json bank #405: explanation quotes another choice, not the keyed one | Q: Fluid intelligence refers to | key: Reasoning with new, unfamiliar information
+WARNING praxis5358.json unit 3 lesson 1 quick check 1: explanation quotes another choice, not the keyed one | Q: A district requires a student to score at or above the 95th percentile on an ability test  | key: A multiple-hurdles system
+WARNING praxis5362.json bank #68: explanation quotes another choice, not the keyed one | Q: A sixth grader who reads well in Spanish is starting to read in English. Her teacher plans | key: Sound-spellings unlike Spanish
+WARNING praxis5362.json bank #390: explanation quotes another choice, not the keyed one | Q: Two teachers compare rubrics. One gives a single score for an essay; the other scores idea | key: Scores each criterion alone
+WARNING praxis5362.json bank #859: explanation quotes another choice, not the keyed one | Q: Which describes acquisition (Krashen) as opposed to learning? | key: Picking up language through use
+WARNING praxis5412.json bank #512: explanation quotes another choice, not the keyed one | Q: Which is an example of a leading indicator for a reading goal? | key: Monthly progress-monitoring scores
+WARNING praxis5412.json bank #919: explanation quotes another choice, not the keyed one | Q: Which is an example of an input measure? | key: Hours of tutoring provided
+WARNING praxis5752.json bank #6: keyed number 4 not in explanation | Q: How many lines of symmetry does a square have?
+WARNING praxis5752.json bank #218: keyed number 1, 5, 5, 9 not in explanation | Q: Which data set has the greatest standard deviation?
+WARNING praxis5752.json bank #289: keyed number 2, 3, 1 not in explanation | Q: Which change most improves the logical order: '(1) Finally, bake for 20 minutes. (2) First
+WARNING praxis5752.json bank #309: explanation quotes another choice, not the keyed one | Q: A table shows that students who sleep 9 hours score an average of 85, those who sleep 7 ho | key: In these data, more sleep is associated with higher average 
+WARNING praxis5752.json bank #334: keyed number 5, 7, 10 not in explanation | Q: Which set of side lengths can form a triangle?
+WARNING praxis5752.json bank #477: explanation quotes another choice, not the keyed one | Q: Frederick Douglass escaped slavery in 1838 and became one of the most influential speakers | key: Seven years after his escape
+WARNING praxis5752.json bank #548: explanation quotes another choice, not the keyed one | Q: 'Sea otters eat sea urchins, which feed on kelp. Where otters disappeared, urchins multipl | key: Help protect kelp forests by controlling urchins
+WARNING praxis5752.json unit 1 lesson 2 quick check 1: explanation quotes another choice, not the keyed one | Q: A choice states only "urban gardens" when asked for the main idea. This is | key: The topic, which is too vague
+WARNING praxis5752.json unit 7 lesson 3 quick check 3: keyed number 50% not in explanation | Q: In a box plot, what fraction of the data lies between Q1 and Q3?
+WARNING praxis5752.json unit 7 lesson 5 quick check 2: keyed number 1,000 not in explanation | Q: How many different 3-digit codes can be made from digits 0-9 if digits may repeat?
+WARNING publishing.json unit 6 lesson 3 quick check 2: keyed number 40% not in explanation | Q: If 40 percent of book 1 readers buy book 2, the read-through rate is
+WARNING sat.json bank #122: keyed number 1925, not in explanation | Q: The novel, published in ___ was an immediate success. Which choice completes the text so t
+WARNING small_biz_money.json bank #18: keyed number $3,500 not in explanation | Q: In Mississippi, justice courts handle civil claims up to
+WARNING small_biz_money.json bank #40: explanation quotes another choice, not the keyed one | Q: When is the first federal estimated tax payment for a year usually due? | key: April 15
+WARNING small_biz_money.json unit 3 lesson 3 quick check 3: keyed number $3,500 not in explanation | Q: In Mississippi, justice courts handle civil claims up to
+WARNING small_biz_money.json unit 4 lesson 4 quick check 2: explanation quotes another choice, not the keyed one | Q: In rewards crowdfunding, backers usually receive | key: A product or reward
+WARNING small_biz_money.json unit 5 lesson 1 quick check 3: explanation quotes another choice, not the keyed one | Q: When is the first quarterly federal estimated tax payment usually due? | key: April 15
+WARNING small_biz_money.json unit 5 lesson 3 quick check 3: explanation quotes another choice, not the keyed one | Q: Business meals with clients are generally | key: 50 percent deductible
+WARNING small_biz_money.json unit 6 lesson 1 quick check 1: explanation quotes another choice, not the keyed one | Q: Which insurance covers a customer who slips and falls in your shop? | key: General liability
+WARNING taxes101.json bank #1: keyed number $1,000 not in explanation | Q: A $1,000 tax credit is worth how much to someone in the 12 percent bracket?
+WARNING taxes101.json bank #4: keyed number 19 not in explanation | Q: Generally, a qualifying child must be under what age at year-end, unless a full-time stude
+WARNING taxes101.json bank #31: keyed number $184,500 not in explanation | Q: What is the 2026 Social Security wage base?
+WARNING taxes101.json bank #34: keyed number $89,000 not in explanation | Q: What is the AGI limit for IRS Free File in the 2026 filing season?
+WARNING taxes101.json bank #48: keyed number $25,000 not in explanation | Q: What is the yearly limit on the 2025-2028 qualified tips deduction?
+WARNING taxes101.json bank #54: keyed number $40,400 not in explanation | Q: What is the 2026 SALT deduction cap for most filers?
+WARNING taxes101.json bank #58: keyed number $2,200 not in explanation | Q: What is the 2026 Child Tax Credit per qualifying child?
+WARNING taxes101.json unit 1 lesson 4 quick check 2: explanation quotes another choice, not the keyed one | Q: What is Mississippi's state sales tax rate on groceries since July 1, 2025? | key: 5 percent
+WARNING taxes101.json unit 2 lesson 4 quick check 1: keyed number $25,000 not in explanation | Q: What is the yearly limit on the qualified tips deduction?
+WARNING taxes101.json unit 3 lesson 1 quick check 2: keyed number 19 not in explanation | Q: Generally, a qualifying child must be under what age at year-end (if not a student or disa
+WARNING taxes101.json unit 3 lesson 2 quick check 2: explanation quotes another choice, not the keyed one | Q: What is the 2026 SALT deduction cap for most filers? | key: $40,400
+WARNING taxes101.json unit 3 lesson 2 quick check 2: keyed number $40,400 not in explanation | Q: What is the 2026 SALT deduction cap for most filers?
+WARNING taxes101.json unit 3 lesson 3 quick check 1: keyed number $89,000 not in explanation | Q: What is the AGI limit for IRS Free File in the 2026 filing season?
+WARNING taxes101.json unit 4 lesson 1 quick check 1: keyed number $1,000 not in explanation | Q: A $1,000 credit is worth how much to someone in the 22 percent bracket?
+WARNING taxes101.json unit 4 lesson 2 quick check 1: keyed number $2,200 not in explanation | Q: What is the 2026 Child Tax Credit per qualifying child?
+WARNING taxes101.json unit 4 lesson 2 quick check 2: keyed number 17 not in explanation | Q: A child must be under what age at year-end for the Child Tax Credit?
+WARNING taxes101.json unit 4 lesson 4 quick check 1: keyed number $2,500 not in explanation | Q: What is the maximum American Opportunity Tax Credit per student?
+WARNING taxes101.json unit 5 lesson 2 quick check 1: explanation quotes another choice, not the keyed one | Q: What is the self-employment tax rate? | key: 15.3 percent
+WARNING taxes101.json unit 5 lesson 4 quick check 1: keyed number $1,000 not in explanation | Q: Estimated payments are generally required if you expect to owe at least
+WARNING workkeys.json bank #253: explanation quotes another choice, not the keyed one | Q: The compressor fails 4 years after installation. What does the warranty cover? | key: Compressor parts only; labor is not covered after 3 years
+WARNING workkeys.json bank #403: keyed number 12, 14, 21 not in explanation | Q: In the bus route schedule for Northgate, a manager needs every route that is finished ("Re
+WARNING workkeys.json unit 4 lesson 5 quick check 1: explanation quotes another choice, not the keyed one | Q: Using the supplier table and note, which supplier is cheapest per case among those that qu | key: Delta Parts
+WARNING civil_service.json crosswalk "Reading comprehension and written material": topic "Understanding written material and answering from the passag" has no tagged practice items
+WARNING civil_service.json crosswalk "Reasoning": topic "Deductive reasoning" has no tagged practice items
+WARNING civil_service.json crosswalk "Reasoning": topic "Information ordering" has no tagged practice items
+WARNING nbpts_ens.json crosswalk "Constructed response: Numeracy, Assessment and Collaboration (Standards IX to XII and all others)": topic "Assessment exercise: two assessments of a behavior" has no tagged practice items
+WARNING praxis5752.json crosswalk "Math III. Algebra and Geometry": topic "Properties of operations, following procedures and sequences" has no tagged practice items
+WARNING workkeys.json crosswalk "Business Writing (not part of the NCRC)": topic "Writing an original response to a work situation: developmen" has no tagged practice items
+88 course files checked: 0 errors, 113 items for a human look.

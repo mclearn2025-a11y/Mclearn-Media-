@@ -2,7 +2,7 @@
 # One-time setup in GitHub: Settings > Secrets and variables > Actions > New repository secret
 #   CLOUDFLARE_API_TOKEN   (Cloudflare > My Profile > API Tokens > "Edit Cloudflare Pages" permission)
 #   CLOUDFLARE_ACCOUNT_ID  (Cloudflare dashboard > Workers & Pages, right-hand side)
-# Optional repository variable PAGES_PROJECT if your Pages project is not named "mclearn-media".
+# Production target is the existing mclearn-media Pages project.
 name: Deploy to Cloudflare Pages
 on:
   push:
@@ -13,6 +13,8 @@ concurrency:
   cancel-in-progress: true
 jobs:
   deploy:
+    # Refuse manual dispatch from a test branch: the deployment target is production.
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -22,6 +24,26 @@ jobs:
       PROJECT: ${{ vars.PAGES_PROJECT || 'mclearn-media' }}
     steps:
       - uses: actions/checkout@v4
+      - name: Verify existing production target and credentials
+        run: |
+          test "$PROJECT" = 'mclearn-media' || { echo '::error::Unexpected Pages project; deployment stopped.'; exit 1; }
+          test "$CF_ACCOUNT" = 'c3dfa72245ff9c14b946ae179e35fb72' || { echo '::error::Unexpected Cloudflare account; deployment stopped.'; exit 1; }
+          test "$HAS_TOKEN" = 'true' || { echo '::error::Cloudflare deploy credentials unavailable; deployment stopped.'; exit 1; }
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Learning HQ regression gate
+        run: |
+          python3 -I tools/learning-hq/tests/check_build.py
+          python3 -I tools/learning-hq/tests/check_content.py
+          python3 -I tools/learning-hq/tests/check_append_only.py
+          node tools/learning-hq/tests/voice-controls.test.cjs
+          node tools/learning-hq/tests/excellence-runtime.test.cjs
+          node tools/learning-hq/tests/excellence-sw.test.cjs
+          node tools/learning-hq/tests/accuracy-media.test.cjs
       - name: Stage public files only
         run: |
           mkdir -p public
@@ -35,32 +57,10 @@ jobs:
           # Internal folders (tools/, plan/, drafts/, functions/ source, CI, notes, secrets) must never be public.
           python3 -I tools/learning-hq/tests/check_public.py public || { echo "::error::Internal files would be published. Fix .assetsignore."; exit 1; }
           echo "Ready: $(find public -type f | wc -l) files, $(du -sh public | cut -f1)"
-      - name: Create the Pages project if it does not exist yet
-        if: ${{ env.HAS_TOKEN == 'true' }}
-        continue-on-error: true
-        uses: cloudflare/wrangler-action@v3
-        with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ env.CF_ACCOUNT }}
-          command: pages project create ${{ env.PROJECT }} --production-branch=main
-      - name: Deploy (site plus cloud functions)
+      # The existing production project must already exist. Never create another
+      # project or replace a working account backend with a static fallback.
+      - name: Deploy existing site plus cloud functions
         id: full
-        if: ${{ env.HAS_TOKEN == 'true' }}
-        continue-on-error: true
-        uses: cloudflare/wrangler-action@v3
-        with:
-          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
-          accountId: ${{ env.CF_ACCOUNT }}
-          command: pages deploy public --project-name=${{ env.PROJECT }} --branch=main --commit-dirty=true
-      # If the cloud functions or their bindings are refused, still publish the static site,
-      # which works fully offline without accounts.
-      - name: Fall back to the static site only
-        if: ${{ env.HAS_TOKEN == 'true' && steps.full.outcome == 'failure' }}
-        run: |
-          echo "::warning::Full deploy failed; publishing the static site without cloud functions."
-          mkdir -p /tmp/aside && mv functions wrangler.toml /tmp/aside/ 2>/dev/null || true
-      - name: Deploy static site
-        if: ${{ env.HAS_TOKEN == 'true' && steps.full.outcome == 'failure' }}
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -68,18 +68,13 @@ jobs:
           command: pages deploy public --project-name=${{ env.PROJECT }} --branch=main --commit-dirty=true
       - name: Check the cloud API (accounts, sync, tutor)
         if: ${{ env.HAS_TOKEN == 'true' }}
-        continue-on-error: true
         run: |
           sleep 20
-          echo "API status: $(curl -s -m 20 https://${{ env.PROJECT }}.pages.dev/api/status)"
+          curl --fail --silent --show-error --retry 3 --retry-delay 3 --max-time 20 "https://$PROJECT.pages.dev/api/status" | python3 -c 'import json,sys; s=json.load(sys.stdin); assert s.get("cloud") is True, "Production account API lacks database binding"; print("Production account API and database binding verified")'
       - name: Check live security headers (HSTS, CSP, nosniff, frame and referrer rules)
         if: ${{ env.HAS_TOKEN == 'true' }}
-        continue-on-error: true
         run: |
           h=$(curl -sI -m 20 https://${{ env.PROJECT }}.pages.dev/learn/ | tr -d '\r')
           echo "$h" | grep -i '^strict-transport-security\|^content-security-policy\|^x-content-type-options\|^x-frame-options\|^referrer-policy\|^permissions-policy' | tee headers.txt
           { echo '### Live security headers on /learn/'; echo; echo '```'; cat headers.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
-          for k in strict-transport-security content-security-policy x-content-type-options; do grep -qi "^$k" headers.txt || { echo "::warning::Live /learn/ is missing the $k header."; exit 1; }; done
-      - name: Setup reminder
-        if: ${{ env.HAS_TOKEN != 'true' }}
-        run: echo "::warning::Add CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID repository secrets to enable deploys."
+          for k in strict-transport-security content-security-policy x-content-type-options; do grep -qi "^$k" headers.txt || { echo "::error::Live /learn/ is missing the $k header."; exit 1; }; done

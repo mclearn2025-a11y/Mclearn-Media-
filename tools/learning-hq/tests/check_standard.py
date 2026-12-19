@@ -77,9 +77,25 @@ def main():
     exam_ids = set(json.load(open(EVID)).get('courses', {}))
     base = json.load(open(BASE)) if os.path.exists(BASE) else {}
     rows, errs = [], []
+    primer_count, primer_errors = 0, []
     for path in sorted(glob.glob(os.path.join(ROOT, 'learn', 'courses', '*.json'))):
         if '.' in os.path.basename(path)[:-5]:
             continue  # language overlays (<id>.es.json)
+        data=json.load(open(path))
+        if data.get('format') == 'career-primer':
+            primer_count += 1
+            u=data.get('units',[])
+            lessons=[l for unit in u for l in unit.get('lessons',[])]
+            q=data.get('questions',[])
+            def require(condition, label):
+                if not condition: primer_errors.append(data.get('id',path)+': '+label)
+            require(len(u)>=6 and len(lessons)>=6,'primer needs at least 6 focused lessons')
+            require(len(q)>=6,'primer needs at least 6 original formative questions')
+            require(all(l.get('objective') and l.get('content') and l.get('apply') and l.get('sources') and l.get('quiz') for l in lessons),'missing lesson objective, teaching, practice, application or source')
+            require(all(len(x.get('whyNot') or []) == len(x.get('choices',[]))-1 for x in q),'incomplete rationale')
+            require(data.get('reviewStatus') and 'Preview' in data['reviewStatus'] and 'not independently reviewed' in data['reviewStatus'],'missing honest status')
+            require(data.get('finalTest',{}).get('count')==len(q),'inaccurate self-check length')
+            continue
         cid, m, info = measure(path, exam_ids)
         rows.append((cid, m, info))
         allowed = base.get(cid)
@@ -113,9 +129,10 @@ def main():
             print(f"{cid:22} {'PASS' if not gaps else 'GAPS'} {' '.join(gaps)}")
     ok = sum(1 for _, m, _ in rows if not any(m.values()))
     print(f'Course standard: {ok} of {len(rows)} courses meet every rule; {len(errs)} problems.')
-    for e in errs:
+    print(f'Career foundation (separate short-course scope): {primer_count} checked; {len(primer_errors)} problems. Not counted as full courses.')
+    for e in errs+primer_errors:
         print('  ' + e)
-    sys.exit(1 if errs else 0)
+    sys.exit(1 if errs or primer_errors else 0)
 
 
 if __name__ == '__main__':

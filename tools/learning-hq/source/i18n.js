@@ -286,7 +286,8 @@ function withLang(c, d){
 }
 function mergeEs(d, o){
   const put = (t, s, keys) => keys.forEach(k => { if (s && s[k] != null && String(s[k]).trim() && t[k] != null) t[k] = s[k]; });
-  if (!Array.isArray(o.units) || o.units.length !== d.units.length) return d;
+  const cov = d.translationCoverage?.es;
+  if (!Array.isArray(o.units) || (o.units.length !== d.units.length && !(cov && o.units.length === cov.units && o.units.flatMap(u=>u.lessons).length===cov.lessons && o.bank?.length === cov.bank && cov.units < d.units.length))) return d;
   d.units.forEach((u, i) => { const ou = o.units[i]; if (!ou || ou.lessons.length !== u.lessons.length) return; put(u, ou, ['title', 'summary']); if (u.aids && ou.aids && ou.aids.table && ou.aids.table.rows.length === u.aids.table.rows.length) u.aids = ou.aids;
     u.lessons.forEach((l, k) => { const ol = ou.lessons[k]; put(l, ol, ['title', 'objective', 'content', 'example', 'apply', 'deeper', 'legal']);
       ['quiz', 'practice', 'terms'].forEach(key => (l[key] || []).forEach((x, j) => { const y = (ol[key] || [])[j]; if (!y) return;
@@ -295,7 +296,7 @@ function mergeEs(d, o){
       l.lang = 'es'; }); });
   d.questions.forEach((q, i) => { const y = (o.bank || [])[i]; if (y && y.choices.length === q.choices.length) Object.assign(q, {q:y.q, choices:y.choices, explanation:y.explanation, lang:'es'}); });
   put(d, o, ['tagline', 'description', 'reviewStatus']); if (Array.isArray(o.objectives) && o.objectives.length) d.objectives = o.objectives;
-  if (d.finalTest && o.finalNote) d.finalTest = {...d.finalTest, note:o.finalNote};
+  if (d.finalTest && o.finalNote && !cov) d.finalTest = {...d.finalTest, note:o.finalNote};
   if (o.cats) Object.keys(o.cats).forEach(k => { if (!ES[k] && o.cats[k]) ES[k] = o.cats[k]; });
   d.lang = 'es'; return d;
 }
@@ -312,7 +313,9 @@ function translateTree(root){
   const lang = uiLang(), d = DICTS[lang];
   document.documentElement.lang = lang;
   if (!d || !root) return;
-  const rc = routeCourse(), here = esCourse(rc) && rc.full ? 'es' : 'en';
+  const rc = routeCourse(), match = location.hash.match(/^#lesson-(.+)-(\d+)$/);
+  const activeQuestion = typeof P !== 'undefined' && P && !P.done && P.list && P.list[P.i] ? byId(P.list[P.i].c)?.questions?.[P.list[P.i].qi] : null;
+  const here = match && rc?.full ? (rc.lessons[+match[2]]?.lang || 'en') : /^#practice-/.test(location.hash) && activeQuestion ? (activeQuestion.lang || 'en') : esCourse(rc) && rc.full ? 'es' : 'en';
   root.querySelectorAll(CONTENT_SEL).forEach(el => { const card = el.closest('.card'), a = card && card.querySelector('a[href^="#course-"]');
     const lg = card ? (a && esCourse(bySlug(a.getAttribute('href').slice(8))) ? 'es' : 'en') : here; el.setAttribute('lang', lg); el.setAttribute('data-ct', ''); });
   const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT); let n; const todo = [];
@@ -328,8 +331,8 @@ function i18nAfterRender(){
     if (uiLang() === 'es') {
       const main = $('#main');
       const rc = routeCourse();
-      if (main && !document.getElementById('esnote') && esCourse(rc) && rc.full) main.insertAdjacentHTML('afterbegin', `<p class="note small" id="esnote" lang="es">Traducción al español (borrador): este curso está en español y aún no lo ha revisado un educador bilingüe. Si algo no se entiende, usa «Reportar un problema» y elige «Traducción (redacción en español)». <button class="link" data-act="toggleLang" lang="en">Read in English</button></p>`);
-      else if (main && !document.getElementById('esnote') && !/^#(practice-|lesson-|glossary-|printset-|guide-)/.test(location.hash)) main.insertAdjacentHTML('afterbegin', `<p class="note small" id="esnote" lang="es">${Object.keys(ES_COURSES).length ? 'Interfaz en español (beta). Los cursos originales marcados en español tienen todo su contenido traducido; los demás cursos siguen en inglés por ahora.' : ES['Spanish interface (beta). Lessons and questions are in English for now; Spanish course content is on the way.']}</p>`);
+      if (main && !document.getElementById('esnote') && esCourse(rc) && rc.full) main.insertAdjacentHTML('afterbegin', `<p class="note small" id="esnote" lang="es">Traducción al español (borrador): ${rc.translationCoverage?.es ? 'Las primeras '+rc.translationCoverage.es.lessons+' lecciones están traducidas; las nuevas lecciones y preguntas siguen en inglés.' : 'Este curso está en español.'} La traducción aún no ha sido revisada por un educador bilingüe. Si algo no se entiende, usa «Reportar un problema» y elige «Traducción (redacción en español)». <button class="link" data-act="toggleLang" lang="en">Read in English</button></p>`);
+      else if (main && !document.getElementById('esnote') && !/^#(practice-|lesson-|glossary-|printset-|guide-)/.test(location.hash)) main.insertAdjacentHTML('afterbegin', `<p class="note small" id="esnote" lang="es">${Object.keys(ES_COURSES).length ? 'Interfaz en español (beta). Los cursos originales marcados en español tienen contenido traducido; las ampliaciones y los demás cursos pueden seguir en inglés.' : ES['Spanish interface (beta). Lessons and questions are in English for now; Spanish course content is on the way.']}</p>`);
       if (!document.getElementById('langlink')) document.querySelector('.foot').insertAdjacentHTML('beforeend', ' · <button class="link" id="langlink" data-act="toggleLang" lang="en">English</button>');
       document.title = document.title.replace(/· McLearn Media Learning Headquarters$/, '· McLearn Media Centro de Aprendizaje');
     }

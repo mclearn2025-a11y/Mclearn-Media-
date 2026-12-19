@@ -1,0 +1,724 @@
+{
+  "id": "hipaa",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "health",
+  "division": "original",
+  "title": "HIPAA and Health Information Privacy Foundations",
+  "tagline": "Introduce privacy concepts, responsible access and incident escalation; not legal advice or employer compliance certification.",
+  "description": "Introduce privacy concepts, responsible access and incident escalation; not legal advice or employer compliance certification. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "objectives": [
+    "Explain protected information and apply the key distinction to a fictional or authorized study example.",
+    "Explain access and disclosure and apply the key distinction to a fictional or authorized study example.",
+    "Explain incident response literacy and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "HHS — HIPAA Privacy Rule",
+      "https://www.hhs.gov/hipaa/for-professionals/privacy/index.html"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Protected information",
+      "summary": "The HIPAA Privacy Rule governs protected health information in covered entities and relevant arrangements.",
+      "lessons": [
+        {
+          "title": "Protected information",
+          "objective": "Explain protected information and apply the key distinction to a fictional or authorized study example.",
+          "content": "The HIPAA Privacy Rule governs protected health information in covered entities and relevant arrangements. A record may identify a person indirectly through details or metadata. Learn your organization's policy and role restrictions rather than assuming an online course makes data sharing permissible.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Look at a fictional case description and remove unnecessary identifiers before using it for study. The underlying principle is that it contains no real person's data. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Look at a fictional case description and remove unnecessary identifiers before using it for study. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "HHS — HIPAA Privacy Rule",
+              "https://www.hhs.gov/hipaa/for-professionals/privacy/index.html"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Look at a fictional case description and remove unnecessary identifiers before using it for study.",
+              "answer": "A fully synthetic record. It contains no real person's data. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which example is suitable for a personal learning exercise?",
+              "choices": [
+                "A real chart without its name but with unique dates",
+                "A screenshot uploaded to a public chat",
+                "A friend's medical record",
+                "A fully synthetic record"
+              ],
+              "answer": 3,
+              "explanation": "A fully synthetic record. It contains no real person's data.",
+              "whyNot": [
+                [
+                  "A real chart without its name but with unique dates",
+                  "Other details may identify a person."
+                ],
+                [
+                  "A screenshot uploaded to a public chat",
+                  "It may disclose information."
+                ],
+                [
+                  "A friend's medical record",
+                  "Permission and rules must be considered."
+                ]
+              ],
+              "category": "Protected information"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Protected information",
+              "The HIPAA Privacy Rule governs protected health information in covered entities and relevant arrangements."
+            ],
+            [
+              "Reasoning",
+              "It contains no real person's data."
+            ],
+            [
+              "Application",
+              "Look at a fictional case description and remove unnecessary identifiers before using it for study."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Protected information",
+            "It contains no real person's data."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Access and disclosure",
+      "summary": "Authorized access is limited by legitimate purpose and applicable rules.",
+      "lessons": [
+        {
+          "title": "Access and disclosure",
+          "objective": "Explain access and disclosure and apply the key distinction to a fictional or authorized study example.",
+          "content": "Authorized access is limited by legitimate purpose and applicable rules. Seeing a record at work does not mean you may read it for curiosity or share it elsewhere. Consult the privacy officer or responsible policy owner for uncertain disclosures; the rules have exceptions and context matters.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: A fictional coworker offers to look up a celebrity's record. Write a response explaining appropriate access. The underlying principle is that curiosity is not a work purpose. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "A fictional coworker offers to look up a celebrity's record. Write a response explaining appropriate access. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "HHS — HIPAA Privacy Rule",
+              "https://www.hhs.gov/hipaa/for-professionals/privacy/index.html"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "A fictional coworker offers to look up a celebrity's record. Write a response explaining appropriate access.",
+              "answer": "Decline and follow policy. Curiosity is not a work purpose. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is an appropriate response?",
+              "choices": [
+                "Look it up but don't print it",
+                "Assume celebrity information is public",
+                "Decline and follow policy",
+                "Share it with a friend privately"
+              ],
+              "answer": 2,
+              "explanation": "Decline and follow policy. Curiosity is not a work purpose.",
+              "whyNot": [
+                [
+                  "Look it up but don't print it",
+                  "Improper access is still access."
+                ],
+                [
+                  "Assume celebrity information is public",
+                  "Health records are not automatically public."
+                ],
+                [
+                  "Share it with a friend privately",
+                  "Privacy duties remain."
+                ]
+              ],
+              "category": "Access and disclosure"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Access and disclosure",
+              "Authorized access is limited by legitimate purpose and applicable rules."
+            ],
+            [
+              "Reasoning",
+              "Curiosity is not a work purpose."
+            ],
+            [
+              "Application",
+              "A fictional coworker offers to look up a celebrity's record. Write a response explaining appropriate access."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Access and disclosure",
+            "Curiosity is not a work purpose."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Incident response literacy",
+      "summary": "A suspected privacy incident should be reported promptly using the organization's approved incident procedure.",
+      "lessons": [
+        {
+          "title": "Incident response literacy",
+          "objective": "Explain incident response literacy and apply the key distinction to a fictional or authorized study example.",
+          "content": "A suspected privacy incident should be reported promptly using the organization's approved incident procedure. Preserve relevant information according to policy, avoid further disclosure and let qualified personnel assess obligations. Do not independently erase evidence or attempt to decide legal notification duty.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Create a synthetic incident report with event, time, affected system and reporting contact. The underlying principle is that they apply organizational and legal requirements. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Create a synthetic incident report with event, time, affected system and reporting contact. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "HHS — HIPAA Privacy Rule",
+              "https://www.hhs.gov/hipaa/for-professionals/privacy/index.html"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Create a synthetic incident report with event, time, affected system and reporting contact.",
+              "answer": "Designated privacy officials. They apply organizational and legal requirements. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Who should assess formal response obligations?",
+              "choices": [
+                "A learner acting alone",
+                "Designated privacy officials",
+                "A social media audience",
+                "Anyone who can delete the files"
+              ],
+              "answer": 1,
+              "explanation": "Designated privacy officials. They apply organizational and legal requirements.",
+              "whyNot": [
+                [
+                  "A learner acting alone",
+                  "A short course is not legal authority."
+                ],
+                [
+                  "A social media audience",
+                  "Public disclosure may worsen an incident."
+                ],
+                [
+                  "Anyone who can delete the files",
+                  "Deletion may destroy evidence."
+                ]
+              ],
+              "category": "Incident response literacy"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Incident response literacy",
+              "A suspected privacy incident should be reported promptly using the organization's approved incident procedure."
+            ],
+            [
+              "Reasoning",
+              "They apply organizational and legal requirements."
+            ],
+            [
+              "Application",
+              "Create a synthetic incident report with event, time, affected system and reporting contact."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Incident response literacy",
+            "They apply organizational and legal requirements."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "Purpose and permission in mock access requests",
+      "lessons": [
+        {
+          "title": "Purpose and permission in mock access requests",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional administrative training system has a directory and synthetic records. A staff role requests a record unrelated to its assigned exercise. Knowing that data exists is different from having permission to access it. The lesson considers privacy principles, not legal determinations. Identify the stated purpose, requested access, authority and applicable organizational policy. Real health privacy decisions must be handled by the appropriate authorized privacy professional.",
+          "example": "A worked decision: Refer the request for authorized policy review. Purpose and permission need verification.",
+          "apply": "Prepare a mock access-request review table using purpose, role, authority and questions. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "The stated mock access purpose does not match the role assignment. What is the appropriate response?",
+              "choices": [
+                "Grant access based on familiarity with the requester",
+                "Declare the action lawful from the worksheet",
+                "Refer the request for authorized policy review",
+                "Publish the record to avoid reviewing access"
+              ],
+              "answer": 2,
+              "explanation": "Refer the request for authorized policy review. Purpose and permission need verification.",
+              "whyNot": [
+                [
+                  "Grant access based on familiarity with the requester",
+                  "Familiarity does not establish authority."
+                ],
+                [
+                  "Declare the action lawful from the worksheet",
+                  "The course cannot give a legal determination."
+                ],
+                [
+                  "Publish the record to avoid reviewing access",
+                  "This increases unnecessary disclosure."
+                ]
+              ],
+              "category": "Purpose and permission in mock access requests"
+            }
+          ],
+          "sources": [
+            [
+              "HHS — HIPAA Privacy Rule",
+              "https://www.hhs.gov/hipaa/for-professionals/privacy/index.html"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Prepare a mock access-request review table using purpose, role, authority and questions.",
+              "answer": "Refer the request for authorized policy review. Purpose and permission need verification. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "Purpose and permission in mock access requests"
+            ],
+            [
+              "Key judgment",
+              "Refer the request for authorized policy review"
+            ],
+            [
+              "Study task",
+              "Prepare a mock access-request review table using purpose, role, authority and questions."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "Purpose and permission in mock access requests"
+          ],
+          [
+            "Key judgment",
+            "Refer the request for authorized policy review"
+          ],
+          [
+            "Study task",
+            "Prepare a mock access-request review table using purpose, role, authority and questions."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Apply privacy reasoning to fictional records",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Apply privacy reasoning to fictional records",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A classroom case asks for patient identifiers to be copied into a public training document. Use invented examples instead, distinguish authorization from convenience, and consult the organization's responsible privacy role for actual policy.",
+          "example": "A worked decision: Invented identifiers that represent no actual patient. Synthetic examples avoid exposing real personal information.",
+          "apply": "Rewrite a mock example using synthetic identifiers and list a policy question. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "HHS — HIPAA Privacy Rule",
+              "https://www.hhs.gov/hipaa/for-professionals/privacy/index.html"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A classroom case asks for patient identifiers to be copied into a public training document.\n\nWhat belongs in a public training example?",
+              "choices": [
+                "A colleague's private access credentials.",
+                "A screenshot of a patient-facing appointment page.",
+                "Real identifiers copied from a practice record.",
+                "Invented identifiers that represent no actual patient."
+              ],
+              "answer": 3,
+              "explanation": "Invented identifiers that represent no actual patient. Synthetic examples avoid exposing real personal information.",
+              "whyNot": [
+                [
+                  "Real identifiers copied from a practice record.",
+                  "Real identifiers copied from a practice record. is not supported by the case. Synthetic examples avoid exposing real personal information."
+                ],
+                [
+                  "A screenshot of a patient-facing appointment page.",
+                  "A screenshot of a patient-facing appointment page. is not supported by the case. Synthetic examples avoid exposing real personal information."
+                ],
+                [
+                  "A colleague's private access credentials.",
+                  "A colleague's private access credentials. is not supported by the case. Synthetic examples avoid exposing real personal information."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Rewrite a mock example using synthetic identifiers and list a policy question.",
+              "answer": "Synthetic examples avoid exposing real personal information. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A classroom case asks for patient identifiers to be copied into a public training document. Use invented examples instead, distinguish authorization from convenience, and consult the organization's responsible privacy role for actual policy."
+            ],
+            [
+              "Work product",
+              "Rewrite a mock example using synthetic identifiers and list a policy question."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Rewrite a mock example using synthetic identifiers and list a policy question."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Find the source of a privacy rule",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Find the source of a privacy rule",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A learner sees competing privacy claims in two blog articles. Identify whether a rule is legal, organizational or technical, and verify through the applicable official source and privacy officer when necessary.",
+          "example": "A worked decision: The official law or agency explanation. The primary official source is the appropriate reference.",
+          "apply": "Create a source comparison including claim, authority and uncertainty. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "HHS — HIPAA Privacy Rule",
+              "https://www.hhs.gov/hipaa/for-professionals/privacy/index.html"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A learner sees competing privacy claims in two blog articles.\n\nWhich is strongest for a federal rule claim?",
+              "choices": [
+                "A dated screenshot of a personal comment.",
+                "An informal claim without an original source.",
+                "A promotional email for a private course.",
+                "The official law or agency explanation."
+              ],
+              "answer": 3,
+              "explanation": "The official law or agency explanation. The primary official source is the appropriate reference.",
+              "whyNot": [
+                [
+                  "A dated screenshot of a personal comment.",
+                  "A dated screenshot of a personal comment. is not supported by the case. The primary official source is the appropriate reference."
+                ],
+                [
+                  "A promotional email for a private course.",
+                  "A promotional email for a private course. is not supported by the case. The primary official source is the appropriate reference."
+                ],
+                [
+                  "An informal claim without an original source.",
+                  "An informal claim without an original source. is not supported by the case. The primary official source is the appropriate reference."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Create a source comparison including claim, authority and uncertainty.",
+              "answer": "The primary official source is the appropriate reference. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A learner sees competing privacy claims in two blog articles. Identify whether a rule is legal, organizational or technical, and verify through the applicable official source and privacy officer when necessary."
+            ],
+            [
+              "Work product",
+              "Create a source comparison including claim, authority and uncertainty."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Create a source comparison including claim, authority and uncertainty."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "Which example is suitable for a personal learning exercise?",
+      "choices": [
+        "A real chart without its name but with unique dates",
+        "A screenshot uploaded to a public chat",
+        "A friend's medical record",
+        "A fully synthetic record"
+      ],
+      "answer": 3,
+      "explanation": "A fully synthetic record. It contains no real person's data.",
+      "whyNot": [
+        [
+          "A real chart without its name but with unique dates",
+          "Other details may identify a person."
+        ],
+        [
+          "A screenshot uploaded to a public chat",
+          "It may disclose information."
+        ],
+        [
+          "A friend's medical record",
+          "Permission and rules must be considered."
+        ]
+      ],
+      "category": "Protected information"
+    },
+    {
+      "q": "What is an appropriate response?",
+      "choices": [
+        "Look it up but don't print it",
+        "Assume celebrity information is public",
+        "Decline and follow policy",
+        "Share it with a friend privately"
+      ],
+      "answer": 2,
+      "explanation": "Decline and follow policy. Curiosity is not a work purpose.",
+      "whyNot": [
+        [
+          "Look it up but don't print it",
+          "Improper access is still access."
+        ],
+        [
+          "Assume celebrity information is public",
+          "Health records are not automatically public."
+        ],
+        [
+          "Share it with a friend privately",
+          "Privacy duties remain."
+        ]
+      ],
+      "category": "Access and disclosure"
+    },
+    {
+      "q": "Who should assess formal response obligations?",
+      "choices": [
+        "A learner acting alone",
+        "Designated privacy officials",
+        "A social media audience",
+        "Anyone who can delete the files"
+      ],
+      "answer": 1,
+      "explanation": "Designated privacy officials. They apply organizational and legal requirements.",
+      "whyNot": [
+        [
+          "A learner acting alone",
+          "A short course is not legal authority."
+        ],
+        [
+          "A social media audience",
+          "Public disclosure may worsen an incident."
+        ],
+        [
+          "Anyone who can delete the files",
+          "Deletion may destroy evidence."
+        ]
+      ],
+      "category": "Incident response literacy"
+    },
+    {
+      "q": "The stated mock access purpose does not match the role assignment. What is the appropriate response?",
+      "choices": [
+        "Grant access based on familiarity with the requester",
+        "Declare the action lawful from the worksheet",
+        "Refer the request for authorized policy review",
+        "Publish the record to avoid reviewing access"
+      ],
+      "answer": 2,
+      "explanation": "Refer the request for authorized policy review. Purpose and permission need verification.",
+      "whyNot": [
+        [
+          "Grant access based on familiarity with the requester",
+          "Familiarity does not establish authority."
+        ],
+        [
+          "Declare the action lawful from the worksheet",
+          "The course cannot give a legal determination."
+        ],
+        [
+          "Publish the record to avoid reviewing access",
+          "This increases unnecessary disclosure."
+        ]
+      ],
+      "category": "Purpose and permission in mock access requests"
+    },
+    {
+      "q": "A classroom case asks for patient identifiers to be copied into a public training document.\n\nWhat belongs in a public training example?",
+      "choices": [
+        "A colleague's private access credentials.",
+        "A screenshot of a patient-facing appointment page.",
+        "Real identifiers copied from a practice record.",
+        "Invented identifiers that represent no actual patient."
+      ],
+      "answer": 3,
+      "explanation": "Invented identifiers that represent no actual patient. Synthetic examples avoid exposing real personal information.",
+      "whyNot": [
+        [
+          "Real identifiers copied from a practice record.",
+          "Real identifiers copied from a practice record. is not supported by the case. Synthetic examples avoid exposing real personal information."
+        ],
+        [
+          "A screenshot of a patient-facing appointment page.",
+          "A screenshot of a patient-facing appointment page. is not supported by the case. Synthetic examples avoid exposing real personal information."
+        ],
+        [
+          "A colleague's private access credentials.",
+          "A colleague's private access credentials. is not supported by the case. Synthetic examples avoid exposing real personal information."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A learner sees competing privacy claims in two blog articles.\n\nWhich is strongest for a federal rule claim?",
+      "choices": [
+        "A dated screenshot of a personal comment.",
+        "An informal claim without an original source.",
+        "A promotional email for a private course.",
+        "The official law or agency explanation."
+      ],
+      "answer": 3,
+      "explanation": "The official law or agency explanation. The primary official source is the appropriate reference.",
+      "whyNot": [
+        [
+          "A dated screenshot of a personal comment.",
+          "A dated screenshot of a personal comment. is not supported by the case. The primary official source is the appropriate reference."
+        ],
+        [
+          "A promotional email for a private course.",
+          "A promotional email for a private course. is not supported by the case. The primary official source is the appropriate reference."
+        ],
+        [
+          "An informal claim without an original source.",
+          "An informal claim without an original source. is not supported by the case. The primary official source is the appropriate reference."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

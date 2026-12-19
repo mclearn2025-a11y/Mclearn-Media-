@@ -1,0 +1,724 @@
+{
+  "id": "ems",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "health",
+  "division": "original",
+  "title": "Emergency Medical Services Career Foundations",
+  "tagline": "Explore EMT and paramedic roles, system communication and training pathways without emergency-response instructions.",
+  "description": "Explore EMT and paramedic roles, system communication and training pathways without emergency-response instructions. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "objectives": [
+    "Explain eMS systems and apply the key distinction to a fictional or authorized study example.",
+    "Explain communication and readiness and apply the key distinction to a fictional or authorized study example.",
+    "Explain credential planning and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "BLS Occupational Outlook Handbook — Healthcare occupations",
+      "https://www.bls.gov/ooh/healthcare/"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "EMS systems",
+      "summary": "EMS includes communications, field care, transport and coordination with receiving facilities.",
+      "lessons": [
+        {
+          "title": "EMS systems",
+          "objective": "Explain eMS systems and apply the key distinction to a fictional or authorized study example.",
+          "content": "EMS includes communications, field care, transport and coordination with receiving facilities. EMTs and paramedics have different training and authorized scope. This course builds vocabulary and career understanding; emergency care skills require approved instruction and practical assessment.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Map a fictional EMS organization from dispatch to receiving facility; identify role handoffs. The underlying principle is that their scopes are not automatically interchangeable. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Map a fictional EMS organization from dispatch to receiving facility; identify role handoffs. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Map a fictional EMS organization from dispatch to receiving facility; identify role handoffs.",
+              "answer": "Training and authorized duties differ. Their scopes are not automatically interchangeable. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why distinguish EMT and paramedic roles?",
+              "choices": [
+                "The vehicle design defines scope",
+                "A volunteer may perform every intervention",
+                "The roles are identical everywhere",
+                "Training and authorized duties differ"
+              ],
+              "answer": 3,
+              "explanation": "Training and authorized duties differ. Their scopes are not automatically interchangeable.",
+              "whyNot": [
+                [
+                  "The vehicle design defines scope",
+                  "Equipment does not grant authority."
+                ],
+                [
+                  "A volunteer may perform every intervention",
+                  "Authorization and competence still matter."
+                ],
+                [
+                  "The roles are identical everywhere",
+                  "Jurisdictions and training levels vary."
+                ]
+              ],
+              "category": "EMS systems"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "EMS systems",
+              "EMS includes communications, field care, transport and coordination with receiving facilities."
+            ],
+            [
+              "Reasoning",
+              "Their scopes are not automatically interchangeable."
+            ],
+            [
+              "Application",
+              "Map a fictional EMS organization from dispatch to receiving facility; identify role handoffs."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "EMS systems",
+            "Their scopes are not automatically interchangeable."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Communication and readiness",
+      "summary": "An accurate communication conveys known information, source, uncertainty and destination.",
+      "lessons": [
+        {
+          "title": "Communication and readiness",
+          "objective": "Explain communication and readiness and apply the key distinction to a fictional or authorized study example.",
+          "content": "An accurate communication conveys known information, source, uncertainty and destination. For safety-critical jobs, practice disciplined communication through simulations approved by instructors. Do not present unverified assumptions as medical facts.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Prepare a mock nonclinical dispatch message about a delayed training session, then have a partner repeat the key details. The underlying principle is that it verifies shared understanding. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Prepare a mock nonclinical dispatch message about a delayed training session, then have a partner repeat the key details. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Prepare a mock nonclinical dispatch message about a delayed training session, then have a partner repeat the key details.",
+              "answer": "A receiver repeats or confirms critical information. It verifies shared understanding. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is closed-loop confirmation?",
+              "choices": [
+                "A receiver repeats or confirms critical information",
+                "Publishing private information",
+                "Adding speculative details",
+                "Sending a message without acknowledgement"
+              ],
+              "answer": 0,
+              "explanation": "A receiver repeats or confirms critical information. It verifies shared understanding.",
+              "whyNot": [
+                [
+                  "Publishing private information",
+                  "That is not a safe communication channel."
+                ],
+                [
+                  "Adding speculative details",
+                  "This reduces reliability."
+                ],
+                [
+                  "Sending a message without acknowledgement",
+                  "It may be missed."
+                ]
+              ],
+              "category": "Communication and readiness"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Communication and readiness",
+              "An accurate communication conveys known information, source, uncertainty and destination."
+            ],
+            [
+              "Reasoning",
+              "It verifies shared understanding."
+            ],
+            [
+              "Application",
+              "Prepare a mock nonclinical dispatch message about a delayed training session, then have a partner repeat the key details."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Communication and readiness",
+            "It verifies shared understanding."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Credential planning",
+      "summary": "EMS education, examination, licensure and certification follow jurisdiction-specific and credential-specific requirements.",
+      "lessons": [
+        {
+          "title": "Credential planning",
+          "objective": "Explain credential planning and apply the key distinction to a fictional or authorized study example.",
+          "content": "EMS education, examination, licensure and certification follow jurisdiction-specific and credential-specific requirements. Verify approved programs, eligibility, practical assessment and ongoing requirements directly with the state EMS office and credential issuer. This course is not first aid, CPR or EMT certification.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Build a checklist of a local approved EMT program's prerequisites, practical learning and credential path. The underlying principle is that training completion alone may not be enough. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Build a checklist of a local approved EMT program's prerequisites, practical learning and credential path. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Build a checklist of a local approved EMT program's prerequisites, practical learning and credential path.",
+              "answer": "Responsible regulator. Training completion alone may not be enough. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What grants an EMS credential or permission to practice?",
+              "choices": [
+                "Watching a demonstration",
+                "Responsible regulator",
+                "A self-assigned role",
+                "An educational badge"
+              ],
+              "answer": 1,
+              "explanation": "Responsible regulator. Training completion alone may not be enough.",
+              "whyNot": [
+                [
+                  "Watching a demonstration",
+                  "It does not establish practical competence."
+                ],
+                [
+                  "A self-assigned role",
+                  "It has no regulatory authority."
+                ],
+                [
+                  "An educational badge",
+                  "It is not an EMS license."
+                ]
+              ],
+              "category": "Credential planning"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Credential planning",
+              "EMS education, examination, licensure and certification follow jurisdiction-specific and credential-specific requirements."
+            ],
+            [
+              "Reasoning",
+              "Training completion alone may not be enough."
+            ],
+            [
+              "Application",
+              "Build a checklist of a local approved EMT program's prerequisites, practical learning and credential path."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Credential planning",
+            "Training completion alone may not be enough."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "Closed-loop training communication",
+      "lessons": [
+        {
+          "title": "Closed-loop training communication",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional EMS classroom reschedules a nonclinical academic session from room 2 to room 4 at 10:00. The sender asks the receiver to repeat the key detail, and the receiver accidentally says room 2. Closed-loop communication allows a mismatch to be noticed and corrected. The role-play covers administrative messages only, not emergency care, dispatch or clinical decisions. Record confirmation and clarify rather than assuming the original message was understood.",
+          "example": "A worked decision: Clarify the updated room and request confirmation. Repeat-back reveals the misunderstanding.",
+          "apply": "Write the sender, receiver and confirmation lines for the revised fictional class schedule. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "The receiver repeats the old room number. What is the appropriate communication response?",
+              "choices": [
+                "Remove the room detail from the message",
+                "Treat the message as confirmed because it was sent",
+                "Assume the receiver will infer the change",
+                "Clarify the updated room and request confirmation"
+              ],
+              "answer": 3,
+              "explanation": "Clarify the updated room and request confirmation. Repeat-back reveals the misunderstanding.",
+              "whyNot": [
+                [
+                  "Remove the room detail from the message",
+                  "That loses essential information."
+                ],
+                [
+                  "Treat the message as confirmed because it was sent",
+                  "Sending is not confirmation."
+                ],
+                [
+                  "Assume the receiver will infer the change",
+                  "The mismatch remains unresolved."
+                ]
+              ],
+              "category": "Closed-loop training communication"
+            }
+          ],
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write the sender, receiver and confirmation lines for the revised fictional class schedule.",
+              "answer": "Clarify the updated room and request confirmation. Repeat-back reveals the misunderstanding. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "Closed-loop training communication"
+            ],
+            [
+              "Key judgment",
+              "Clarify the updated room and request confirmation"
+            ],
+            [
+              "Study task",
+              "Write the sender, receiver and confirmation lines for the revised fictional class schedule."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "Closed-loop training communication"
+          ],
+          [
+            "Key judgment",
+            "Clarify the updated room and request confirmation"
+          ],
+          [
+            "Study task",
+            "Write the sender, receiver and confirmation lines for the revised fictional class schedule."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Separate dispatcher and responder information",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Separate dispatcher and responder information",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A fictional classroom incident report lists a caller statement and an observation by a responder. Learners mark the source of each detail without designing emergency interventions.",
+          "example": "A worked decision: The caller stated that help was needed. The caller's statement is information attributed to the caller.",
+          "apply": "Create a source-labeled incident summary and missing-information question. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A fictional classroom incident report lists a caller statement and an observation by a responder.\n\nWhich entry is a caller report?",
+              "choices": [
+                "A responder recorded the arrival location.",
+                "An instructor confirmed the worksheet date.",
+                "A training monitor marked a form complete.",
+                "The caller stated that help was needed."
+              ],
+              "answer": 3,
+              "explanation": "The caller stated that help was needed. The caller's statement is information attributed to the caller.",
+              "whyNot": [
+                [
+                  "A responder recorded the arrival location.",
+                  "A responder recorded the arrival location. is not supported by the case. The caller's statement is information attributed to the caller."
+                ],
+                [
+                  "A training monitor marked a form complete.",
+                  "A training monitor marked a form complete. is not supported by the case. The caller's statement is information attributed to the caller."
+                ],
+                [
+                  "An instructor confirmed the worksheet date.",
+                  "An instructor confirmed the worksheet date. is not supported by the case. The caller's statement is information attributed to the caller."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Create a source-labeled incident summary and missing-information question.",
+              "answer": "The caller's statement is information attributed to the caller. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A fictional classroom incident report lists a caller statement and an observation by a responder. Learners mark the source of each detail without designing emergency interventions."
+            ],
+            [
+              "Work product",
+              "Create a source-labeled incident summary and missing-information question."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Create a source-labeled incident summary and missing-information question."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Verify EMS education pathway",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Verify EMS education pathway",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A learner compares introductory coursework with approved EMS education and credential requirements. Official state and credential issuer information must be checked; reading a lesson does not authorize emergency practice.",
+          "example": "A worked decision: Current official credential requirements. Official role-specific requirements establish the pathway.",
+          "apply": "Create a training and licensure verification map. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A learner compares introductory coursework with approved EMS education and credential requirements.\n\nWhat supports eligibility for a regulated EMS role?",
+              "choices": [
+                "Current official credential requirements.",
+                "A general online badge for career interest.",
+                "A personal recommendation from a friend.",
+                "A video demonstration watched independently."
+              ],
+              "answer": 0,
+              "explanation": "Current official credential requirements. Official role-specific requirements establish the pathway.",
+              "whyNot": [
+                [
+                  "A general online badge for career interest.",
+                  "A general online badge for career interest. is not supported by the case. Official role-specific requirements establish the pathway."
+                ],
+                [
+                  "A video demonstration watched independently.",
+                  "A video demonstration watched independently. is not supported by the case. Official role-specific requirements establish the pathway."
+                ],
+                [
+                  "A personal recommendation from a friend.",
+                  "A personal recommendation from a friend. is not supported by the case. Official role-specific requirements establish the pathway."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Create a training and licensure verification map.",
+              "answer": "Official role-specific requirements establish the pathway. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A learner compares introductory coursework with approved EMS education and credential requirements. Official state and credential issuer information must be checked; reading a lesson does not authorize emergency practice."
+            ],
+            [
+              "Work product",
+              "Create a training and licensure verification map."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Create a training and licensure verification map."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why distinguish EMT and paramedic roles?",
+      "choices": [
+        "The vehicle design defines scope",
+        "A volunteer may perform every intervention",
+        "The roles are identical everywhere",
+        "Training and authorized duties differ"
+      ],
+      "answer": 3,
+      "explanation": "Training and authorized duties differ. Their scopes are not automatically interchangeable.",
+      "whyNot": [
+        [
+          "The vehicle design defines scope",
+          "Equipment does not grant authority."
+        ],
+        [
+          "A volunteer may perform every intervention",
+          "Authorization and competence still matter."
+        ],
+        [
+          "The roles are identical everywhere",
+          "Jurisdictions and training levels vary."
+        ]
+      ],
+      "category": "EMS systems"
+    },
+    {
+      "q": "What is closed-loop confirmation?",
+      "choices": [
+        "A receiver repeats or confirms critical information",
+        "Publishing private information",
+        "Adding speculative details",
+        "Sending a message without acknowledgement"
+      ],
+      "answer": 0,
+      "explanation": "A receiver repeats or confirms critical information. It verifies shared understanding.",
+      "whyNot": [
+        [
+          "Publishing private information",
+          "That is not a safe communication channel."
+        ],
+        [
+          "Adding speculative details",
+          "This reduces reliability."
+        ],
+        [
+          "Sending a message without acknowledgement",
+          "It may be missed."
+        ]
+      ],
+      "category": "Communication and readiness"
+    },
+    {
+      "q": "What grants an EMS credential or permission to practice?",
+      "choices": [
+        "Watching a demonstration",
+        "Responsible regulator",
+        "A self-assigned role",
+        "An educational badge"
+      ],
+      "answer": 1,
+      "explanation": "Responsible regulator. Training completion alone may not be enough.",
+      "whyNot": [
+        [
+          "Watching a demonstration",
+          "It does not establish practical competence."
+        ],
+        [
+          "A self-assigned role",
+          "It has no regulatory authority."
+        ],
+        [
+          "An educational badge",
+          "It is not an EMS license."
+        ]
+      ],
+      "category": "Credential planning"
+    },
+    {
+      "q": "The receiver repeats the old room number. What is the appropriate communication response?",
+      "choices": [
+        "Remove the room detail from the message",
+        "Treat the message as confirmed because it was sent",
+        "Assume the receiver will infer the change",
+        "Clarify the updated room and request confirmation"
+      ],
+      "answer": 3,
+      "explanation": "Clarify the updated room and request confirmation. Repeat-back reveals the misunderstanding.",
+      "whyNot": [
+        [
+          "Remove the room detail from the message",
+          "That loses essential information."
+        ],
+        [
+          "Treat the message as confirmed because it was sent",
+          "Sending is not confirmation."
+        ],
+        [
+          "Assume the receiver will infer the change",
+          "The mismatch remains unresolved."
+        ]
+      ],
+      "category": "Closed-loop training communication"
+    },
+    {
+      "q": "A fictional classroom incident report lists a caller statement and an observation by a responder.\n\nWhich entry is a caller report?",
+      "choices": [
+        "A responder recorded the arrival location.",
+        "An instructor confirmed the worksheet date.",
+        "A training monitor marked a form complete.",
+        "The caller stated that help was needed."
+      ],
+      "answer": 3,
+      "explanation": "The caller stated that help was needed. The caller's statement is information attributed to the caller.",
+      "whyNot": [
+        [
+          "A responder recorded the arrival location.",
+          "A responder recorded the arrival location. is not supported by the case. The caller's statement is information attributed to the caller."
+        ],
+        [
+          "A training monitor marked a form complete.",
+          "A training monitor marked a form complete. is not supported by the case. The caller's statement is information attributed to the caller."
+        ],
+        [
+          "An instructor confirmed the worksheet date.",
+          "An instructor confirmed the worksheet date. is not supported by the case. The caller's statement is information attributed to the caller."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A learner compares introductory coursework with approved EMS education and credential requirements.\n\nWhat supports eligibility for a regulated EMS role?",
+      "choices": [
+        "Current official credential requirements.",
+        "A general online badge for career interest.",
+        "A personal recommendation from a friend.",
+        "A video demonstration watched independently."
+      ],
+      "answer": 0,
+      "explanation": "Current official credential requirements. Official role-specific requirements establish the pathway.",
+      "whyNot": [
+        [
+          "A general online badge for career interest.",
+          "A general online badge for career interest. is not supported by the case. Official role-specific requirements establish the pathway."
+        ],
+        [
+          "A video demonstration watched independently.",
+          "A video demonstration watched independently. is not supported by the case. Official role-specific requirements establish the pathway."
+        ],
+        [
+          "A personal recommendation from a friend.",
+          "A personal recommendation from a friend. is not supported by the case. Official role-specific requirements establish the pathway."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

@@ -1,0 +1,752 @@
+{
+  "id": "industrial",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "trades",
+  "division": "original",
+  "title": "Industrial Maintenance and Automation Foundations",
+  "tagline": "Learn maintenance reliability, documentation and automation concepts without servicing energized machinery.",
+  "description": "Learn maintenance reliability, documentation and automation concepts without servicing energized machinery. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally.",
+  "objectives": [
+    "Explain reliability vocabulary and apply the key distinction to a fictional or authorized study example.",
+    "Explain automation literacy and apply the key distinction to a fictional or authorized study example.",
+    "Explain work orders and training and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "U.S. Department of Labor — apprenticeship finder",
+      "https://www.apprenticeship.gov/apprenticeship-job-finder"
+    ],
+    [
+      "U.S. Department of Labor — career seekers",
+      "https://www.apprenticeship.gov/career-seekers"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Reliability vocabulary",
+      "summary": "Preventive maintenance is scheduled to reduce failure likelihood; corrective maintenance responds to faults; predictive approaches use condition evidence.",
+      "lessons": [
+        {
+          "title": "Reliability vocabulary",
+          "objective": "Explain reliability vocabulary and apply the key distinction to a fictional or authorized study example.",
+          "content": "Preventive maintenance is scheduled to reduce failure likelihood; corrective maintenance responds to faults; predictive approaches use condition evidence. Work orders track authorized tasks, observations and results. Machinery servicing requires appropriate isolation, training and authorization.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Classify fictional work orders for scheduled inspection, broken motor report and vibration monitoring. The underlying principle is that it occurs as planned before a known failure. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Classify fictional work orders for scheduled inspection, broken motor report and vibration monitoring. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Classify fictional work orders for scheduled inspection, broken motor report and vibration monitoring.",
+              "answer": "A scheduled authorized inspection. It occurs as planned before a known failure. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which is preventive maintenance?",
+              "choices": [
+                "Repair after a breakdown",
+                "An undocumented guess",
+                "A scheduled authorized inspection",
+                "Measuring trends to predict wear"
+              ],
+              "answer": 2,
+              "explanation": "A scheduled authorized inspection. It occurs as planned before a known failure.",
+              "whyNot": [
+                [
+                  "Repair after a breakdown",
+                  "That is corrective maintenance."
+                ],
+                [
+                  "An undocumented guess",
+                  "It is not a defined maintenance method."
+                ],
+                [
+                  "Measuring trends to predict wear",
+                  "That is predictive maintenance."
+                ]
+              ],
+              "category": "Reliability vocabulary"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Reliability vocabulary",
+              "Preventive maintenance is scheduled to reduce failure likelihood; corrective maintenance responds to faults; predictive approaches use condition evidence."
+            ],
+            [
+              "Reasoning",
+              "It occurs as planned before a known failure."
+            ],
+            [
+              "Application",
+              "Classify fictional work orders for scheduled inspection, broken motor report and vibration monitoring."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Reliability vocabulary",
+            "It occurs as planned before a known failure."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Automation literacy",
+      "summary": "Sensors provide information about a process, controllers evaluate input and actuators affect the process.",
+      "lessons": [
+        {
+          "title": "Automation literacy",
+          "objective": "Explain automation literacy and apply the key distinction to a fictional or authorized study example.",
+          "content": "Sensors provide information about a process, controllers evaluate input and actuators affect the process. A control system may use feedback to adjust behavior. Study with simulations and training rigs rather than bypassing safety interlocks or changing production controls.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Diagram a fictional classroom temperature simulator with sensor, controller and output. The underlying principle is that it observes a process variable. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Diagram a fictional classroom temperature simulator with sensor, controller and output. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Diagram a fictional classroom temperature simulator with sensor, controller and output.",
+              "answer": "Provide a measurement or input signal. It observes a process variable. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a sensor's role?",
+              "choices": [
+                "Authorize machine servicing",
+                "Store every maintenance record",
+                "Replace a safety control",
+                "Provide a measurement or input signal"
+              ],
+              "answer": 3,
+              "explanation": "Provide a measurement or input signal. It observes a process variable.",
+              "whyNot": [
+                [
+                  "Authorize machine servicing",
+                  "Permission comes from procedures and training."
+                ],
+                [
+                  "Store every maintenance record",
+                  "A database may do that."
+                ],
+                [
+                  "Replace a safety control",
+                  "A sensor is only one component."
+                ]
+              ],
+              "category": "Automation literacy"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Automation literacy",
+              "Sensors provide information about a process, controllers evaluate input and actuators affect the process."
+            ],
+            [
+              "Reasoning",
+              "It observes a process variable."
+            ],
+            [
+              "Application",
+              "Diagram a fictional classroom temperature simulator with sensor, controller and output."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Automation literacy",
+            "It observes a process variable."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Work orders and training",
+      "summary": "Quality maintenance records distinguish the fault, work authorized, parts, test results and unresolved issues.",
+      "lessons": [
+        {
+          "title": "Work orders and training",
+          "objective": "Explain work orders and training and apply the key distinction to a fictional or authorized study example.",
+          "content": "Quality maintenance records distinguish the fault, work authorized, parts, test results and unresolved issues. Follow lockout and energy control training from the employer, not a self-taught procedure. Compare apprenticeship and technical program entry requirements.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Draft a synthetic work order and a question list for an industrial maintenance program. The underlying principle is that it shows actual observed behavior. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Draft a synthetic work order and a question list for an industrial maintenance program. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Draft a synthetic work order and a question list for an industrial maintenance program.",
+              "answer": "A documented authorized verification test. It shows actual observed behavior. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which is valid evidence of repaired operation?",
+              "choices": [
+                "A documented authorized verification test",
+                "Deleting old fault records",
+                "Running an unsafe experiment",
+                "A technician's unsupported promise"
+              ],
+              "answer": 0,
+              "explanation": "A documented authorized verification test. It shows actual observed behavior.",
+              "whyNot": [
+                [
+                  "Deleting old fault records",
+                  "It obscures history."
+                ],
+                [
+                  "Running an unsafe experiment",
+                  "That is not an acceptable test."
+                ],
+                [
+                  "A technician's unsupported promise",
+                  "It is not test evidence."
+                ]
+              ],
+              "category": "Work orders and training"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Work orders and training",
+              "Quality maintenance records distinguish the fault, work authorized, parts, test results and unresolved issues."
+            ],
+            [
+              "Reasoning",
+              "It shows actual observed behavior."
+            ],
+            [
+              "Application",
+              "Draft a synthetic work order and a question list for an industrial maintenance program."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Work orders and training",
+            "It shows actual observed behavior."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "A maintenance record pattern",
+      "lessons": [
+        {
+          "title": "A maintenance record pattern",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional training machine has three invented service notes reporting intermittent stoppages. The notes disagree on whether an event was observed or merely suspected. Good reporting separates symptom, context, authorized action and verification. This is a paper-only analysis; do not inspect, energize, repair or operate actual machinery from the lesson. Mark unanswered questions for an authorized maintenance instructor.",
+          "example": "A worked decision: The cause remains unverified. Repeated observations do not establish a particular cause.",
+          "apply": "Build a fault-history table with observed fact, source, assumption and escalation. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "Two notes report symptoms but neither verifies the suspected cause. What should the review state?",
+              "choices": [
+                "Every report should be discarded",
+                "The cause remains unverified",
+                "The equipment is confirmed safe",
+                "The suspected component must be replaced"
+              ],
+              "answer": 1,
+              "explanation": "The cause remains unverified. Repeated observations do not establish a particular cause.",
+              "whyNot": [
+                [
+                  "Every report should be discarded",
+                  "Observed facts remain useful."
+                ],
+                [
+                  "The equipment is confirmed safe",
+                  "The notes cannot establish condition."
+                ],
+                [
+                  "The suspected component must be replaced",
+                  "No diagnosis or authorization supports that."
+                ]
+              ],
+              "category": "A maintenance record pattern"
+            }
+          ],
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Build a fault-history table with observed fact, source, assumption and escalation.",
+              "answer": "The cause remains unverified. Repeated observations do not establish a particular cause. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "A maintenance record pattern"
+            ],
+            [
+              "Key judgment",
+              "The cause remains unverified"
+            ],
+            [
+              "Study task",
+              "Build a fault-history table with observed fact, source, assumption and escalation."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "A maintenance record pattern"
+          ],
+          [
+            "Key judgment",
+            "The cause remains unverified"
+          ],
+          [
+            "Study task",
+            "Build a fault-history table with observed fact, source, assumption and escalation."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Analyze a fictional downtime chart",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Analyze a fictional downtime chart",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A toy production log has three planned pauses and one unplanned stop. Learners separate the classifications and report uncertainty about causes without inspecting or operating machinery.",
+          "example": "A worked decision: One stop was recorded as unplanned. The log establishes the classification, not the cause.",
+          "apply": "Create a downtime table with evidence and owner for investigation. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A toy production log has three planned pauses and one unplanned stop.\n\nWhich is a known event?",
+              "choices": [
+                "A worker caused every production delay.",
+                "One stop was recorded as unplanned.",
+                "A specific repair is guaranteed to work.",
+                "A named component certainly failed."
+              ],
+              "answer": 1,
+              "explanation": "One stop was recorded as unplanned. The log establishes the classification, not the cause.",
+              "whyNot": [
+                [
+                  "A named component certainly failed.",
+                  "A named component certainly failed. is not supported by the case. The log establishes the classification, not the cause."
+                ],
+                [
+                  "A worker caused every production delay.",
+                  "A worker caused every production delay. is not supported by the case. The log establishes the classification, not the cause."
+                ],
+                [
+                  "A specific repair is guaranteed to work.",
+                  "A specific repair is guaranteed to work. is not supported by the case. The log establishes the classification, not the cause."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Create a downtime table with evidence and owner for investigation.",
+              "answer": "The log establishes the classification, not the cause. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A toy production log has three planned pauses and one unplanned stop. Learners separate the classifications and report uncertainty about causes without inspecting or operating machinery."
+            ],
+            [
+              "Work product",
+              "Create a downtime table with evidence and owner for investigation."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Create a downtime table with evidence and owner for investigation."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Compare technical training expectations",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Compare technical training expectations",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A job lists safety orientation, technical coursework and supervised competency. Learners identify separate evidence for each and verify applicable employer requirements; no machinery operation is involved.",
+          "example": "A worked decision: A documented evaluation of demonstrated performance. Performance assessment establishes more than attendance.",
+          "apply": "Build a training portfolio checklist with missing items. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A job lists safety orientation, technical coursework and supervised competency.\n\nWhat distinguishes competency from attendance?",
+              "choices": [
+                "A documented evaluation of demonstrated performance.",
+                "A general statement of interest in maintenance.",
+                "A list of topics printed in a booklet.",
+                "A record of minutes spent in class."
+              ],
+              "answer": 0,
+              "explanation": "A documented evaluation of demonstrated performance. Performance assessment establishes more than attendance.",
+              "whyNot": [
+                [
+                  "A record of minutes spent in class.",
+                  "A record of minutes spent in class. is not supported by the case. Performance assessment establishes more than attendance."
+                ],
+                [
+                  "A list of topics printed in a booklet.",
+                  "A list of topics printed in a booklet. is not supported by the case. Performance assessment establishes more than attendance."
+                ],
+                [
+                  "A general statement of interest in maintenance.",
+                  "A general statement of interest in maintenance. is not supported by the case. Performance assessment establishes more than attendance."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Build a training portfolio checklist with missing items.",
+              "answer": "Performance assessment establishes more than attendance. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A job lists safety orientation, technical coursework and supervised competency. Learners identify separate evidence for each and verify applicable employer requirements; no machinery operation is involved."
+            ],
+            [
+              "Work product",
+              "Build a training portfolio checklist with missing items."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Build a training portfolio checklist with missing items."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "Which is preventive maintenance?",
+      "choices": [
+        "Repair after a breakdown",
+        "An undocumented guess",
+        "A scheduled authorized inspection",
+        "Measuring trends to predict wear"
+      ],
+      "answer": 2,
+      "explanation": "A scheduled authorized inspection. It occurs as planned before a known failure.",
+      "whyNot": [
+        [
+          "Repair after a breakdown",
+          "That is corrective maintenance."
+        ],
+        [
+          "An undocumented guess",
+          "It is not a defined maintenance method."
+        ],
+        [
+          "Measuring trends to predict wear",
+          "That is predictive maintenance."
+        ]
+      ],
+      "category": "Reliability vocabulary"
+    },
+    {
+      "q": "What is a sensor's role?",
+      "choices": [
+        "Authorize machine servicing",
+        "Store every maintenance record",
+        "Replace a safety control",
+        "Provide a measurement or input signal"
+      ],
+      "answer": 3,
+      "explanation": "Provide a measurement or input signal. It observes a process variable.",
+      "whyNot": [
+        [
+          "Authorize machine servicing",
+          "Permission comes from procedures and training."
+        ],
+        [
+          "Store every maintenance record",
+          "A database may do that."
+        ],
+        [
+          "Replace a safety control",
+          "A sensor is only one component."
+        ]
+      ],
+      "category": "Automation literacy"
+    },
+    {
+      "q": "Which is valid evidence of repaired operation?",
+      "choices": [
+        "A documented authorized verification test",
+        "Deleting old fault records",
+        "Running an unsafe experiment",
+        "A technician's unsupported promise"
+      ],
+      "answer": 0,
+      "explanation": "A documented authorized verification test. It shows actual observed behavior.",
+      "whyNot": [
+        [
+          "Deleting old fault records",
+          "It obscures history."
+        ],
+        [
+          "Running an unsafe experiment",
+          "That is not an acceptable test."
+        ],
+        [
+          "A technician's unsupported promise",
+          "It is not test evidence."
+        ]
+      ],
+      "category": "Work orders and training"
+    },
+    {
+      "q": "Two notes report symptoms but neither verifies the suspected cause. What should the review state?",
+      "choices": [
+        "Every report should be discarded",
+        "The cause remains unverified",
+        "The equipment is confirmed safe",
+        "The suspected component must be replaced"
+      ],
+      "answer": 1,
+      "explanation": "The cause remains unverified. Repeated observations do not establish a particular cause.",
+      "whyNot": [
+        [
+          "Every report should be discarded",
+          "Observed facts remain useful."
+        ],
+        [
+          "The equipment is confirmed safe",
+          "The notes cannot establish condition."
+        ],
+        [
+          "The suspected component must be replaced",
+          "No diagnosis or authorization supports that."
+        ]
+      ],
+      "category": "A maintenance record pattern"
+    },
+    {
+      "q": "A toy production log has three planned pauses and one unplanned stop.\n\nWhich is a known event?",
+      "choices": [
+        "A worker caused every production delay.",
+        "One stop was recorded as unplanned.",
+        "A specific repair is guaranteed to work.",
+        "A named component certainly failed."
+      ],
+      "answer": 1,
+      "explanation": "One stop was recorded as unplanned. The log establishes the classification, not the cause.",
+      "whyNot": [
+        [
+          "A named component certainly failed.",
+          "A named component certainly failed. is not supported by the case. The log establishes the classification, not the cause."
+        ],
+        [
+          "A worker caused every production delay.",
+          "A worker caused every production delay. is not supported by the case. The log establishes the classification, not the cause."
+        ],
+        [
+          "A specific repair is guaranteed to work.",
+          "A specific repair is guaranteed to work. is not supported by the case. The log establishes the classification, not the cause."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A job lists safety orientation, technical coursework and supervised competency.\n\nWhat distinguishes competency from attendance?",
+      "choices": [
+        "A documented evaluation of demonstrated performance.",
+        "A general statement of interest in maintenance.",
+        "A list of topics printed in a booklet.",
+        "A record of minutes spent in class."
+      ],
+      "answer": 0,
+      "explanation": "A documented evaluation of demonstrated performance. Performance assessment establishes more than attendance.",
+      "whyNot": [
+        [
+          "A record of minutes spent in class.",
+          "A record of minutes spent in class. is not supported by the case. Performance assessment establishes more than attendance."
+        ],
+        [
+          "A list of topics printed in a booklet.",
+          "A list of topics printed in a booklet. is not supported by the case. Performance assessment establishes more than attendance."
+        ],
+        [
+          "A general statement of interest in maintenance.",
+          "A general statement of interest in maintenance. is not supported by the case. Performance assessment establishes more than attendance."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

@@ -92,7 +92,10 @@ for f in sorted(glob.glob(os.path.join(COURSES, '*.es.json'))):
     name = os.path.basename(f)
     try: o = json.load(open(f, encoding='utf-8')); d = json.load(open(f[:-8] + '.json', encoding='utf-8'))
     except Exception as e: errors.append(f'{name}: cannot load it or its English course ({e})'); continue
-    if len(o.get('units', [])) != len(d.get('units', [])): errors.append(f'{name}: unit count differs from the English course'); continue
+    cov=d.get('translationCoverage',{}).get('es')
+    partial=bool(cov and cov=={'units':len(o.get('units',[])),'lessons':sum(len(u.get('lessons',[])) for u in o.get('units',[])),'bank':len(o.get('bank',[]))} and cov['units']<len(d['units']) and cov['bank']<len(d['questions']))
+    if len(o.get('units', [])) != len(d.get('units', [])) and not partial: errors.append(f'{name}: unit count differs from the English course'); continue
+    if not partial and len(o.get('bank',[]))!=len(d.get('questions',[])): errors.append(f'{name}: bank count differs')
     for ui, (ou, u) in enumerate(zip(o['units'], d['units'])):
         if len(ou.get('lessons', [])) != len(u.get('lessons', [])): errors.append(f'{name} unit {ui + 1}: lesson count differs'); continue
         for li, (ol, l) in enumerate(zip(ou['lessons'], u['lessons'])):

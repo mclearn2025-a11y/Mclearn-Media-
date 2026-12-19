@@ -24,8 +24,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 LEARN = os.path.join(HERE, '..', '..', '..', 'learn')
 
 HEADLINE = 'Learn something. Build something. Move forward.'
-SUBHEAD = ('Pass the teacher exam. Raise the ACT score. Start the business. Finish the album. '
-           'McLearn Media puts {courses} complete courses, {lessons} lessons and {questions} practice questions '
+SUBHEAD = ('Prepare for your teacher exam. Build ACT readiness. Start the business. Finish the album. '
+           'McLearn Media brings together {full} extended courses, {primers} short career foundations, {lessons} lessons and {questions} practice questions '
            'in one place, on any phone, tablet, Chromebook or computer.')
 FEATURED = ['praxis5001', 'act', 'sat', 'financial_literacy', 'music', 'black_history']
 SAMPLE_FROM = ['praxis5205', 'act', 'financial_literacy', 'sat', 'workkeys', 'entrepreneurship', 'black_history', 'praxis_plt']
@@ -37,7 +37,7 @@ MADE_BY_MCLEARN = [
     ('Business Formation Portal', 'Starting a Mississippi LLC? Plain-language questions, and McLearn prepares your LLC and EIN worksheets. Not legal or tax advice.', 'https://mclearn-formation-portal.mclearn2025.workers.dev/', 'build'),
     ('Grant Portal', "McLearn Media's own grant tracker, with a proposal draft builder and a get-ready checklist.", 'https://mclearn-grants.mclearn2025.workers.dev/', 'spark'),
 ]
-CYCLE = [('Discover', 'Find your school and goal.'), ('Choose', 'Pick a course or an exam.'), ('Learn', 'Short lessons with pictures and a narrated video.'),
+CYCLE = [('Discover', 'Find your school and goal.'), ('Choose', 'Pick a course or an exam.'), ('Learn', 'Guided lessons with available study aids.'),
          ('Practice', 'Questions that explain every choice.'), ('Apply', 'Real tasks, projects and timed exams.'),
          ('Track', 'See your strong and weak areas.'), ('Continue', 'Your next step is always waiting.')]
 INSIDE = [
@@ -78,6 +78,8 @@ ICONS = {
 TINT = {'education': ('#a4471f', '#f6e4d8'), 'prep': ('#3d5f8a', '#e1e8f1'), 'business': ('#1f6a6a', '#dcefed'),
         'arts': ('#8a3e66', '#f3e1ea'), 'humanities': ('#3f6b4f', '#e5eee6'), 'family': ('#8a6110', '#f6ead2'), 'trades': ('#6a5a1f', '#f1ecd6'), 'health': ('#9b2f45', '#f6e3e7')}
 
+
+ICONS['tools'] = '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>'
 
 def ico(name, size=24):
     return f'<svg viewBox="0 0 24 24" width="{size}" height="{size}" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">{ICONS[name]}</svg>'
@@ -157,22 +159,22 @@ def pick_samples(courses):
 CSS = r"""
 @font-face{font-family:Fraunces;src:url(fonts/fraunces-latin-wght-normal.woff2) format('woff2');font-weight:300 900;font-display:swap}
 @font-face{font-family:Inter;src:url(fonts/inter-latin-wght-normal.woff2) format('woff2');font-weight:300 900;font-display:swap}
-:root{--ink:#221c18;--muted:#5f554d;--paper:#fffaf3;--bg:#fbf6ee;--line:#e6d9ca;--brand:#a4471f;--brand2:#c2603a;--gold:#f0b48f;
---night:#1d1a17;--night2:#2b241f;--nink:#fbf1e4;--nmuted:#d5c3b0;--r:22px;--serif:Fraunces,Georgia,serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--w:1240px}
+:root{--ink:#172b38;--muted:#4b5c66;--paper:#fff;--bg:#f4f6f7;--line:#d6dfe3;--brand:#1d655f;--brand2:#327d72;--gold:#f0cc97;
+--night:#102b3d;--night2:#244c51;--nink:#f4f9fa;--nmuted:#c4d5da;--r:22px;--serif:Fraunces,Georgia,serif;--sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--w:1240px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
 a{color:inherit}img,svg{display:block}.wrap{max-width:var(--w);margin:0 auto;padding:0 32px}
 .skip{position:absolute;left:-999px;top:8px;background:#fff;color:#000;padding:10px 14px;border-radius:8px;z-index:99}.skip:focus{left:12px}
 :focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
-h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.015em;line-height:1.08;margin:0}
+h1,h2,h3{font-family:var(--sans);font-weight:600;letter-spacing:-.015em;line-height:1.08;margin:0}
 .eyebrow{font:700 12.5px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--brand)}
 .btn{display:inline-flex;align-items:center;gap:10px;padding:16px 26px;border-radius:999px;font:650 16.5px/1 var(--sans);text-decoration:none;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
-.btn svg{width:19px;height:19px}.btn.primary{background:linear-gradient(135deg,#b4532a,#a4471f);color:#fff;box-shadow:0 12px 30px -8px rgba(194,96,58,.55)}
-.btn.primary:hover{transform:translateY(-2px);background:linear-gradient(135deg,#c2603a,#b4532a);box-shadow:0 18px 40px -10px rgba(194,96,58,.6)}
+.btn svg{width:19px;height:19px}.btn.primary{background:linear-gradient(135deg,#26796e,#1d655f);color:#fff;box-shadow:0 12px 30px -8px rgba(194,96,58,.55)}
+.btn.primary:hover{transform:translateY(-2px);background:linear-gradient(135deg,#2f8277,#1d655f);box-shadow:0 18px 40px -10px rgba(194,96,58,.6)}
 .hero .cta .btn{padding:20px 32px;font-size:18.5px}.hero .cta .btn svg{width:21px;height:21px}
 .btn.ghost{background:rgba(255,255,255,.08);color:var(--nink);border:1.5px solid rgba(255,255,255,.28)}.btn.ghost:hover{background:rgba(255,255,255,.16)}
-.btn.dark{background:var(--brand);color:#fff}.btn.dark:hover{background:#7a3015;transform:translateY(-2px)}
+.btn.dark{background:var(--brand);color:#fff}.btn.dark:hover{background:#164b48;transform:translateY(-2px)}
 /* top bar */
-.bar{position:sticky;top:0;z-index:20;background:rgba(23,17,13,.82);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid rgba(255,255,255,.08);color:var(--nink)}
+.bar{position:sticky;top:0;z-index:20;background:rgba(16,43,61,.94);backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid rgba(255,255,255,.08);color:var(--nink)}
 .bar .wrap{display:flex;align-items:center;gap:28px;height:74px}.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
 .logo svg{width:42px;height:42px}.logo b{font:600 21px/1 var(--serif);display:block}.logo small{font:500 11.5px/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--nmuted)}
 .bar nav{display:flex;gap:4px;margin-left:auto}.bar nav a{padding:10px 14px;border-radius:999px;text-decoration:none;font-weight:550;font-size:15px;color:var(--nmuted)}.bar nav a:hover{color:#fff;background:rgba(255,255,255,.08)}
@@ -186,7 +188,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.015em;line-he
 .hero:after{content:"";position:absolute;inset:0;z-index:-1;opacity:.5;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(70% 70% at 50% 40%,#000,transparent)}
 .hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;padding-top:72px;padding-bottom:88px}
 .hero .eyebrow{color:var(--gold)}.hero h1{font-size:clamp(40px,5vw,74px);margin:20px 0 24px;font-weight:600;line-height:1.02}.hero h1 span{display:block;white-space:nowrap}
-.hero h1 em{font-style:italic;font-weight:500;background:linear-gradient(90deg,#f3c3a2,#e0855a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero h1 em{font-style:italic;font-weight:500;background:linear-gradient(90deg,#f5deb6,#dcb477);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero p.lead{font-size:20px;line-height:1.55;color:var(--nmuted);max-width:640px;margin:0 0 34px}
 .cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center}.pricechip{margin-top:22px;font-size:14.5px;color:var(--nmuted)}.pricechip b{color:var(--gold)}
 .back{display:none;margin-top:18px;font-size:15px}.back a{color:var(--gold);font-weight:600}
@@ -334,14 +336,15 @@ def build(out_path):
         s['courses'] = [courses[i] for i in s['picks'] if i in courses] if s['id'] == 'family' else [c for c in courses.values() if school_of(c) is s]
     free = price.strip().lower() == 'free'
     explained_line = 'Every practice question explains why each wrong answer is wrong.' if explained == questions else f'{num(explained)} practice questions explain why each wrong answer is wrong.'
-    sub = SUBHEAD.format(courses=len(courses), lessons=num(lessons), questions=num(questions))
+    primers = sum(c.get('format') == 'career-primer' for c in courses.values())
+    sub = SUBHEAD.format(full=len(courses)-primers, primers=primers, lessons=num(lessons), questions=num(questions))
     samples = pick_samples(courses)
 
     def short(t):
         return re.sub(r'\s*\((5\d{3}|890)[^)]*\)', '', t).split(':')[0] if len(t) > 52 else t
 
     ribbon = ''.join(f'<span>{e(short(c["title"]))}</span>' for c in courses.values())
-    stats = [(len(courses), 'complete courses'), (6, 'schools, from teacher licensing to the creative arts'), (num(lessons), 'lessons with pictures and narrated video'),
+    stats = [(len(courses), 'courses & foundations'), (len(schools), 'schools and learning academies'), (num(lessons), 'guided lessons'),
              (num(questions), 'practice questions'), ('100%' if explained == questions else num(explained), 'of practice answers explained choice by choice')]
     stat_html = ''.join(f'<div class="stat"><b>{v}</b><span>{e(t)}</span></div>' for v, t in stats)
 
@@ -386,7 +389,7 @@ def build(out_path):
     head_words = HEADLINE.split('. ')
     parts = [w if w.endswith('.') else w + '.' for w in head_words]
     h1 = ''.join(f'<span>{e(w)}</span>' for w in parts[:-1]) + f'<span><em>{e(parts[-1])}</em></span>' if len(parts) > 1 else e(HEADLINE)
-    desc = f'McLearn Media: {len(courses)} complete courses in six schools, from Praxis, ACT and SAT prep to business, money, music and film. {num(questions)} practice questions with every answer explained.'
+    desc = f'McLearn Media: {len(courses)} courses and career foundations, from Praxis, ACT and SAT prep to business, money, music and film. {num(questions)} practice questions with every answer explained.'
 
     page = f"""<!DOCTYPE html>
 <html lang="en">
@@ -395,7 +398,7 @@ def build(out_path):
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>McLearn Media: Learn something. Build something. Move forward.</title>
 <meta name="description" content="{e(desc)}">
-<meta name="theme-color" content="#1d1a17">
+<meta name="theme-color" content="#102b3d">
 <meta property="og:type" content="website"><meta property="og:site_name" content="McLearn Media">
 <meta property="og:title" content="McLearn Media Learning Headquarters"><meta property="og:description" content="{e(desc)}">
 <meta property="og:image" content="https://mclearn-media.pages.dev/learn/brand/mclearn-ad-1200x630.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -418,7 +421,7 @@ def build(out_path):
     <p class="eyebrow">McLearn Media · Learning Headquarters · Brandon, Mississippi</p>
     <h1 id="h1">{h1}</h1>
     <p class="lead">{e(sub)}</p>
-    <div class="cta"><a class="btn primary" href="./#enroll">{e(start_lbl)} {ico('arrow')}</a><a class="btn ghost" href="./#schools">Explore the six schools</a></div>
+    <div class="cta"><a class="btn primary" href="./#enroll">{e(start_lbl)} {ico('arrow')}</a><a class="btn ghost" href="./#schools">Explore the schools</a><a class="btn ghost" href="./#careers">Find my career</a></div>
     {price_chip}
     <p class="back">Welcome back. <a href="./#home">Go to my dashboard</a></p>
   </div>

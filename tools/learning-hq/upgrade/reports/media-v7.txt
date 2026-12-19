@@ -1,0 +1,2 @@
+PASS tutor loaded full course before answering a fresh selection.
+PASS media inventory: 1533 playable lesson sequences, 20990 nonempty slides, 7–18 slides per lesson, 82 exact-count playlists; ungraded reflection pause; language-specific voice policy.

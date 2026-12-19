@@ -1,0 +1,724 @@
+{
+  "id": "imaging",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "health",
+  "division": "original",
+  "title": "Radiologic and Imaging Technology Foundations",
+  "tagline": "Explore imaging modalities, image quality, privacy and education pathways without performing imaging.",
+  "description": "Explore imaging modalities, image quality, privacy and education pathways without performing imaging. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "objectives": [
+    "Explain modalities and apply the key distinction to a fictional or authorized study example.",
+    "Explain image quality and privacy and apply the key distinction to a fictional or authorized study example.",
+    "Explain career routes and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "BLS Occupational Outlook Handbook — Healthcare occupations",
+      "https://www.bls.gov/ooh/healthcare/"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Modalities",
+      "summary": "Imaging modalities produce different types of information.",
+      "lessons": [
+        {
+          "title": "Modalities",
+          "objective": "Explain modalities and apply the key distinction to a fictional or authorized study example.",
+          "content": "Imaging modalities produce different types of information. X-ray-based methods, MRI and ultrasound rely on different physical principles and have distinct safety considerations. The appropriate modality is determined by authorized clinical professionals. Learn the vocabulary to understand the roles and training options, not to select an exam for a real patient.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Create a comparison table of X-ray, MRI and ultrasound, identifying the broad physical principle and separate training options. The underlying principle is that the imaging method matters. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Create a comparison table of X-ray, MRI and ultrasound, identifying the broad physical principle and separate training options. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Create a comparison table of X-ray, MRI and ultrasound, identifying the broad physical principle and separate training options.",
+              "answer": "They use different principles and safety considerations. The imaging method matters. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why avoid treating modalities as interchangeable?",
+              "choices": [
+                "Every modality produces the same signal",
+                "They use different principles and safety considerations",
+                "A technician can independently order any test",
+                "Only the machine price matters"
+              ],
+              "answer": 1,
+              "explanation": "They use different principles and safety considerations. The imaging method matters.",
+              "whyNot": [
+                [
+                  "Every modality produces the same signal",
+                  "They differ physically."
+                ],
+                [
+                  "A technician can independently order any test",
+                  "Authorization varies by role."
+                ],
+                [
+                  "Only the machine price matters",
+                  "Clinical and safety context is relevant."
+                ]
+              ],
+              "category": "Modalities"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Modalities",
+              "Imaging modalities produce different types of information."
+            ],
+            [
+              "Reasoning",
+              "The imaging method matters."
+            ],
+            [
+              "Application",
+              "Create a comparison table of X-ray, MRI and ultrasound, identifying the broad physical principle and separate training options."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Modalities",
+            "The imaging method matters."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Image quality and privacy",
+      "summary": "Image quality depends on acquisition, equipment and documentation; interpretation belongs to appropriately trained professionals.",
+      "lessons": [
+        {
+          "title": "Image quality and privacy",
+          "objective": "Explain image quality and privacy and apply the key distinction to a fictional or authorized study example.",
+          "content": "Image quality depends on acquisition, equipment and documentation; interpretation belongs to appropriately trained professionals. Identity and order matching are part of the workflow. Real images may contain protected information in metadata even when a face or name is not visible.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Make a fictional image record with synthetic ID, modality, study date and quality concern. The underlying principle is that privacy can be breached without a visible name. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Make a fictional image record with synthetic ID, modality, study date and quality concern. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Make a fictional image record with synthetic ID, modality, study date and quality concern.",
+              "answer": "Metadata or context can identify a patient. Privacy can be breached without a visible name. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why avoid posting real images for practice?",
+              "choices": [
+                "All images are public",
+                "A private account always makes sharing lawful",
+                "Metadata or context can identify a patient",
+                "Image size makes privacy irrelevant"
+              ],
+              "answer": 2,
+              "explanation": "Metadata or context can identify a patient. Privacy can be breached without a visible name.",
+              "whyNot": [
+                [
+                  "All images are public",
+                  "They may be protected."
+                ],
+                [
+                  "A private account always makes sharing lawful",
+                  "Authorization is still required."
+                ],
+                [
+                  "Image size makes privacy irrelevant",
+                  "File size is unrelated to identification."
+                ]
+              ],
+              "category": "Image quality and privacy"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Image quality and privacy",
+              "Image quality depends on acquisition, equipment and documentation; interpretation belongs to appropriately trained professionals."
+            ],
+            [
+              "Reasoning",
+              "Privacy can be breached without a visible name."
+            ],
+            [
+              "Application",
+              "Make a fictional image record with synthetic ID, modality, study date and quality concern."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Image quality and privacy",
+            "Privacy can be breached without a visible name."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Career routes",
+      "summary": "Radiography, MRI and other imaging careers may have distinct credential and licensure requirements.",
+      "lessons": [
+        {
+          "title": "Career routes",
+          "objective": "Explain career routes and apply the key distinction to a fictional or authorized study example.",
+          "content": "Radiography, MRI and other imaging careers may have distinct credential and licensure requirements. Compare accredited or approved training where relevant, supervised practice and the exact credential pathway. Confirm requirements with the state and credential issuer before enrolling.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Compare two local imaging career programs and identify how each maps to its target credential. The underlying principle is that they define the requirements. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Compare two local imaging career programs and identify how each maps to its target credential. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Compare two local imaging career programs and identify how each maps to its target credential.",
+              "answer": "Issuer and state regulator. They define the requirements. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which source establishes credential requirements?",
+              "choices": [
+                "A course title alone",
+                "Issuer and state regulator",
+                "An unverified online badge",
+                "A general job forum"
+              ],
+              "answer": 1,
+              "explanation": "Issuer and state regulator. They define the requirements.",
+              "whyNot": [
+                [
+                  "A course title alone",
+                  "It cannot establish eligibility."
+                ],
+                [
+                  "An unverified online badge",
+                  "It is not a recognized license."
+                ],
+                [
+                  "A general job forum",
+                  "It is not authoritative."
+                ]
+              ],
+              "category": "Career routes"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Career routes",
+              "Radiography, MRI and other imaging careers may have distinct credential and licensure requirements."
+            ],
+            [
+              "Reasoning",
+              "They define the requirements."
+            ],
+            [
+              "Application",
+              "Compare two local imaging career programs and identify how each maps to its target credential."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Career routes",
+            "They define the requirements."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "Image evidence and context",
+      "lessons": [
+        {
+          "title": "Image evidence and context",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional classroom compares two synthetic geometric pictures, one sharp and another partially obscured. Neither is a medical image. The purpose is to practice describing image-quality limitations and recognizing the difference between observation and interpretation. List what is visible and what cannot be determined, without suggesting any exposure setting or diagnosis. Actual imaging tasks require approved education and authorization.",
+          "example": "A worked decision: Some intended visual detail cannot be assessed. Obstruction limits interpretation.",
+          "apply": "Write a picture-quality comparison with two observable features and two unanswered questions. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "One training picture is partly obscured. Which statement is warranted?",
+              "choices": [
+                "Some intended visual detail cannot be assessed",
+                "The actual equipment needs a specific repair",
+                "Repeating a clinical exposure is authorized",
+                "A particular medical diagnosis is established"
+              ],
+              "answer": 0,
+              "explanation": "Some intended visual detail cannot be assessed. Obstruction limits interpretation.",
+              "whyNot": [
+                [
+                  "The actual equipment needs a specific repair",
+                  "Cause is not established."
+                ],
+                [
+                  "Repeating a clinical exposure is authorized",
+                  "No clinical work is authorized."
+                ],
+                [
+                  "A particular medical diagnosis is established",
+                  "The picture is synthetic and nonmedical."
+                ]
+              ],
+              "category": "Image evidence and context"
+            }
+          ],
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write a picture-quality comparison with two observable features and two unanswered questions.",
+              "answer": "Some intended visual detail cannot be assessed. Obstruction limits interpretation. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "Image evidence and context"
+            ],
+            [
+              "Key judgment",
+              "Some intended visual detail cannot be assessed"
+            ],
+            [
+              "Study task",
+              "Write a picture-quality comparison with two observable features and two unanswered questions."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "Image evidence and context"
+          ],
+          [
+            "Key judgment",
+            "Some intended visual detail cannot be assessed"
+          ],
+          [
+            "Study task",
+            "Write a picture-quality comparison with two observable features and two unanswered questions."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Record a study identifier discrepancy",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Record a study identifier discrepancy",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A fictional imaging archive has two records with inconsistent exam identifiers. The training exercise is to identify a documentation problem, not interpret images or operate equipment.",
+          "example": "A worked decision: The linked records use inconsistent identifiers. The given evidence identifies a record inconsistency only.",
+          "apply": "Build a mock record discrepancy log and escalation question. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A fictional imaging archive has two records with inconsistent exam identifiers.\n\nWhat is the issue?",
+              "choices": [
+                "The equipment needs a new exposure setting.",
+                "The patient requires an immediate procedure.",
+                "The linked records use inconsistent identifiers.",
+                "The image proves a particular disease."
+              ],
+              "answer": 2,
+              "explanation": "The linked records use inconsistent identifiers. The given evidence identifies a record inconsistency only.",
+              "whyNot": [
+                [
+                  "The image proves a particular disease.",
+                  "The image proves a particular disease. is not supported by the case. The given evidence identifies a record inconsistency only."
+                ],
+                [
+                  "The patient requires an immediate procedure.",
+                  "The patient requires an immediate procedure. is not supported by the case. The given evidence identifies a record inconsistency only."
+                ],
+                [
+                  "The equipment needs a new exposure setting.",
+                  "The equipment needs a new exposure setting. is not supported by the case. The given evidence identifies a record inconsistency only."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Build a mock record discrepancy log and escalation question.",
+              "answer": "The given evidence identifies a record inconsistency only. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A fictional imaging archive has two records with inconsistent exam identifiers. The training exercise is to identify a documentation problem, not interpret images or operate equipment."
+            ],
+            [
+              "Work product",
+              "Build a mock record discrepancy log and escalation question."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Build a mock record discrepancy log and escalation question."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Compare imaging career roles",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Compare imaging career roles",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A learner compares radiography, sonography and imaging support roles. Their education and credential pathways can differ, so identify the exact occupation and jurisdiction before researching.",
+          "example": "A worked decision: The specific occupation and intended jurisdiction. Role and location determine which requirements apply.",
+          "apply": "Make a pathway table for three imaging-related careers. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A learner compares radiography, sonography and imaging support roles.\n\nWhat is the correct first distinction?",
+              "choices": [
+                "The size of a hospital parking area.",
+                "The most impressive advertised course title.",
+                "The specific occupation and intended jurisdiction.",
+                "The preferred color of a department uniform."
+              ],
+              "answer": 2,
+              "explanation": "The specific occupation and intended jurisdiction. Role and location determine which requirements apply.",
+              "whyNot": [
+                [
+                  "The preferred color of a department uniform.",
+                  "The preferred color of a department uniform. is not supported by the case. Role and location determine which requirements apply."
+                ],
+                [
+                  "The size of a hospital parking area.",
+                  "The size of a hospital parking area. is not supported by the case. Role and location determine which requirements apply."
+                ],
+                [
+                  "The most impressive advertised course title.",
+                  "The most impressive advertised course title. is not supported by the case. Role and location determine which requirements apply."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Make a pathway table for three imaging-related careers.",
+              "answer": "Role and location determine which requirements apply. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A learner compares radiography, sonography and imaging support roles. Their education and credential pathways can differ, so identify the exact occupation and jurisdiction before researching."
+            ],
+            [
+              "Work product",
+              "Make a pathway table for three imaging-related careers."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Make a pathway table for three imaging-related careers."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why avoid treating modalities as interchangeable?",
+      "choices": [
+        "Every modality produces the same signal",
+        "They use different principles and safety considerations",
+        "A technician can independently order any test",
+        "Only the machine price matters"
+      ],
+      "answer": 1,
+      "explanation": "They use different principles and safety considerations. The imaging method matters.",
+      "whyNot": [
+        [
+          "Every modality produces the same signal",
+          "They differ physically."
+        ],
+        [
+          "A technician can independently order any test",
+          "Authorization varies by role."
+        ],
+        [
+          "Only the machine price matters",
+          "Clinical and safety context is relevant."
+        ]
+      ],
+      "category": "Modalities"
+    },
+    {
+      "q": "Why avoid posting real images for practice?",
+      "choices": [
+        "All images are public",
+        "A private account always makes sharing lawful",
+        "Metadata or context can identify a patient",
+        "Image size makes privacy irrelevant"
+      ],
+      "answer": 2,
+      "explanation": "Metadata or context can identify a patient. Privacy can be breached without a visible name.",
+      "whyNot": [
+        [
+          "All images are public",
+          "They may be protected."
+        ],
+        [
+          "A private account always makes sharing lawful",
+          "Authorization is still required."
+        ],
+        [
+          "Image size makes privacy irrelevant",
+          "File size is unrelated to identification."
+        ]
+      ],
+      "category": "Image quality and privacy"
+    },
+    {
+      "q": "Which source establishes credential requirements?",
+      "choices": [
+        "A course title alone",
+        "Issuer and state regulator",
+        "An unverified online badge",
+        "A general job forum"
+      ],
+      "answer": 1,
+      "explanation": "Issuer and state regulator. They define the requirements.",
+      "whyNot": [
+        [
+          "A course title alone",
+          "It cannot establish eligibility."
+        ],
+        [
+          "An unverified online badge",
+          "It is not a recognized license."
+        ],
+        [
+          "A general job forum",
+          "It is not authoritative."
+        ]
+      ],
+      "category": "Career routes"
+    },
+    {
+      "q": "One training picture is partly obscured. Which statement is warranted?",
+      "choices": [
+        "Some intended visual detail cannot be assessed",
+        "The actual equipment needs a specific repair",
+        "Repeating a clinical exposure is authorized",
+        "A particular medical diagnosis is established"
+      ],
+      "answer": 0,
+      "explanation": "Some intended visual detail cannot be assessed. Obstruction limits interpretation.",
+      "whyNot": [
+        [
+          "The actual equipment needs a specific repair",
+          "Cause is not established."
+        ],
+        [
+          "Repeating a clinical exposure is authorized",
+          "No clinical work is authorized."
+        ],
+        [
+          "A particular medical diagnosis is established",
+          "The picture is synthetic and nonmedical."
+        ]
+      ],
+      "category": "Image evidence and context"
+    },
+    {
+      "q": "A fictional imaging archive has two records with inconsistent exam identifiers.\n\nWhat is the issue?",
+      "choices": [
+        "The equipment needs a new exposure setting.",
+        "The patient requires an immediate procedure.",
+        "The linked records use inconsistent identifiers.",
+        "The image proves a particular disease."
+      ],
+      "answer": 2,
+      "explanation": "The linked records use inconsistent identifiers. The given evidence identifies a record inconsistency only.",
+      "whyNot": [
+        [
+          "The image proves a particular disease.",
+          "The image proves a particular disease. is not supported by the case. The given evidence identifies a record inconsistency only."
+        ],
+        [
+          "The patient requires an immediate procedure.",
+          "The patient requires an immediate procedure. is not supported by the case. The given evidence identifies a record inconsistency only."
+        ],
+        [
+          "The equipment needs a new exposure setting.",
+          "The equipment needs a new exposure setting. is not supported by the case. The given evidence identifies a record inconsistency only."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A learner compares radiography, sonography and imaging support roles.\n\nWhat is the correct first distinction?",
+      "choices": [
+        "The size of a hospital parking area.",
+        "The most impressive advertised course title.",
+        "The specific occupation and intended jurisdiction.",
+        "The preferred color of a department uniform."
+      ],
+      "answer": 2,
+      "explanation": "The specific occupation and intended jurisdiction. Role and location determine which requirements apply.",
+      "whyNot": [
+        [
+          "The preferred color of a department uniform.",
+          "The preferred color of a department uniform. is not supported by the case. Role and location determine which requirements apply."
+        ],
+        [
+          "The size of a hospital parking area.",
+          "The size of a hospital parking area. is not supported by the case. Role and location determine which requirements apply."
+        ],
+        [
+          "The most impressive advertised course title.",
+          "The most impressive advertised course title. is not supported by the case. Role and location determine which requirements apply."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

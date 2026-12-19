@@ -1,0 +1,724 @@
+{
+  "id": "patient_rights",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "health",
+  "division": "original",
+  "title": "Patient Rights, Consent and Cultural Humility",
+  "tagline": "Explore respectful communication, consent literacy and equitable access without legal or clinical advice.",
+  "description": "Explore respectful communication, consent literacy and equitable access without legal or clinical advice. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "objectives": [
+    "Explain respect and choice and apply the key distinction to a fictional or authorized study example.",
+    "Explain communication access and apply the key distinction to a fictional or authorized study example.",
+    "Explain escalate uncertainty and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "HHS — HIPAA Privacy Rule",
+      "https://www.hhs.gov/hipaa/for-professionals/privacy/index.html"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Respect and choice",
+      "summary": "Respect includes listening to individual preferences, explaining what you can do and protecting privacy.",
+      "lessons": [
+        {
+          "title": "Respect and choice",
+          "objective": "Explain respect and choice and apply the key distinction to a fictional or authorized study example.",
+          "content": "Respect includes listening to individual preferences, explaining what you can do and protecting privacy. A person's choice is not inferred from age, disability, culture or family wishes. When a consent or capacity issue arises, follow facility policy and refer to the appropriate qualified professional.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Draft a fictional permission-seeking statement before sharing a study document with the person. The underlying principle is that it recognizes individual choice. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Draft a fictional permission-seeking statement before sharing a study document with the person. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "HHS — HIPAA Privacy Rule",
+              "https://www.hhs.gov/hipaa/for-professionals/privacy/index.html"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Draft a fictional permission-seeking statement before sharing a study document with the person.",
+              "answer": "Ask about choice and permission. It recognizes individual choice. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What best respects autonomy?",
+              "choices": [
+                "Ask about choice and permission",
+                "Guarantee that every procedure is appropriate",
+                "Decide based only on cultural stereotypes",
+                "Assume agreement from silence"
+              ],
+              "answer": 0,
+              "explanation": "Ask about choice and permission. It recognizes individual choice.",
+              "whyNot": [
+                [
+                  "Guarantee that every procedure is appropriate",
+                  "That exceeds the evidence."
+                ],
+                [
+                  "Decide based only on cultural stereotypes",
+                  "This ignores the individual."
+                ],
+                [
+                  "Assume agreement from silence",
+                  "Silence is not necessarily consent."
+                ]
+              ],
+              "category": "Respect and choice"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Respect and choice",
+              "Respect includes listening to individual preferences, explaining what you can do and protecting privacy."
+            ],
+            [
+              "Reasoning",
+              "It recognizes individual choice."
+            ],
+            [
+              "Application",
+              "Draft a fictional permission-seeking statement before sharing a study document with the person."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Respect and choice",
+            "It recognizes individual choice."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Communication access",
+      "summary": "Cultural humility means recognizing that you do not know every person's experience.",
+      "lessons": [
+        {
+          "title": "Communication access",
+          "objective": "Explain communication access and apply the key distinction to a fictional or authorized study example.",
+          "content": "Cultural humility means recognizing that you do not know every person's experience. Ask about language, accessibility and communication preferences. Use appropriate approved interpretation and support services. Avoid expecting people to represent an entire cultural group.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Make a fictional clinic intake form with optional communication preferences and no unnecessary sensitive questions. The underlying principle is that it invites individual preference. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Make a fictional clinic intake form with optional communication preferences and no unnecessary sensitive questions. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "HHS — HIPAA Privacy Rule",
+              "https://www.hhs.gov/hipaa/for-professionals/privacy/index.html"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Make a fictional clinic intake form with optional communication preferences and no unnecessary sensitive questions.",
+              "answer": "What communication support works best for you?. It invites individual preference. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which question is appropriate?",
+              "choices": [
+                "May I share your data with anyone?",
+                "What communication support works best for you?",
+                "Why can't you communicate like everyone else?",
+                "What does everyone from your culture believe?"
+              ],
+              "answer": 1,
+              "explanation": "What communication support works best for you?. It invites individual preference.",
+              "whyNot": [
+                [
+                  "May I share your data with anyone?",
+                  "This is overbroad."
+                ],
+                [
+                  "Why can't you communicate like everyone else?",
+                  "It is disrespectful."
+                ],
+                [
+                  "What does everyone from your culture believe?",
+                  "It stereotypes."
+                ]
+              ],
+              "category": "Communication access"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Communication access",
+              "Cultural humility means recognizing that you do not know every person's experience."
+            ],
+            [
+              "Reasoning",
+              "It invites individual preference."
+            ],
+            [
+              "Application",
+              "Make a fictional clinic intake form with optional communication preferences and no unnecessary sensitive questions."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Communication access",
+            "It invites individual preference."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Escalate uncertainty",
+      "summary": "Consent rules and patient rights depend on jurisdiction, setting and context.",
+      "lessons": [
+        {
+          "title": "Escalate uncertainty",
+          "objective": "Explain escalate uncertainty and apply the key distinction to a fictional or authorized study example.",
+          "content": "Consent rules and patient rights depend on jurisdiction, setting and context. A worker should know who can answer legal, ethical and clinical questions and escalate uncertainty rather than inventing a rule. Document relevant facts through approved channels.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Develop a mock routing map for privacy questions, accessibility issues and consent uncertainty. The underlying principle is that complex questions require contextual expertise. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Develop a mock routing map for privacy questions, accessibility issues and consent uncertainty. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "HHS — HIPAA Privacy Rule",
+              "https://www.hhs.gov/hipaa/for-professionals/privacy/index.html"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Develop a mock routing map for privacy questions, accessibility issues and consent uncertainty.",
+              "answer": "Qualified clinical or legal staff. Complex questions require contextual expertise. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Who should resolve a complex consent question?",
+              "choices": [
+                "A guess based on the family's opinion",
+                "Qualified clinical or legal staff",
+                "A general online course",
+                "An unrelated coworker"
+              ],
+              "answer": 1,
+              "explanation": "Qualified clinical or legal staff. Complex questions require contextual expertise.",
+              "whyNot": [
+                [
+                  "A guess based on the family's opinion",
+                  "Family involvement is context-specific."
+                ],
+                [
+                  "A general online course",
+                  "It cannot resolve individual legal questions."
+                ],
+                [
+                  "An unrelated coworker",
+                  "They may lack authority."
+                ]
+              ],
+              "category": "Escalate uncertainty"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Escalate uncertainty",
+              "Consent rules and patient rights depend on jurisdiction, setting and context."
+            ],
+            [
+              "Reasoning",
+              "Complex questions require contextual expertise."
+            ],
+            [
+              "Application",
+              "Develop a mock routing map for privacy questions, accessibility issues and consent uncertainty."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Escalate uncertainty",
+            "Complex questions require contextual expertise."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "Preference, language and informed communication",
+      "lessons": [
+        {
+          "title": "Preference, language and informed communication",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional training participant asks for instructions in a format they find easier to understand. Communication should not assume comprehension from a nod or a signed form. Ask what format is needed, identify the authorized support route and check understanding of the administrative information. This case neither determines legal consent nor evaluates clinical decision capacity. A qualified team applies the current rules and policy.",
+          "example": "A worked decision: Offer an appropriate authorized accessible format and confirm understanding. It addresses the communication barrier.",
+          "apply": "Draft a mock response that respects the participant's preference and identifies a qualified support contact. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "A participant requests an accessible explanation. Which response respects their voice?",
+              "choices": [
+                "Offer an appropriate authorized accessible format and confirm understanding",
+                "Treat a signature as proof of every legal condition",
+                "Repeat the original wording more loudly",
+                "Assume that silence signals understanding"
+              ],
+              "answer": 0,
+              "explanation": "Offer an appropriate authorized accessible format and confirm understanding. It addresses the communication barrier.",
+              "whyNot": [
+                [
+                  "Treat a signature as proof of every legal condition",
+                  "A signature alone cannot settle every question."
+                ],
+                [
+                  "Repeat the original wording more loudly",
+                  "Loudness does not necessarily improve access."
+                ],
+                [
+                  "Assume that silence signals understanding",
+                  "Silence does not establish comprehension."
+                ]
+              ],
+              "category": "Preference, language and informed communication"
+            }
+          ],
+          "sources": [
+            [
+              "HHS — HIPAA Privacy Rule",
+              "https://www.hhs.gov/hipaa/for-professionals/privacy/index.html"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Draft a mock response that respects the participant's preference and identifies a qualified support contact.",
+              "answer": "Offer an appropriate authorized accessible format and confirm understanding. It addresses the communication barrier. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "Preference, language and informed communication"
+            ],
+            [
+              "Key judgment",
+              "Offer an appropriate authorized accessible format and confirm understanding"
+            ],
+            [
+              "Study task",
+              "Draft a mock response that respects the participant's preference and identifies a qualified support contact."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "Preference, language and informed communication"
+          ],
+          [
+            "Key judgment",
+            "Offer an appropriate authorized accessible format and confirm understanding"
+          ],
+          [
+            "Study task",
+            "Draft a mock response that respects the participant's preference and identifies a qualified support contact."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Distinguish preference and documented consent",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Distinguish preference and documented consent",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A fictional learner sees a person state a preference and separately sees a blank consent field. The preference does not fill in missing documentation. Questions about consent belong to qualified staff following facility requirements.",
+          "example": "A worked decision: The person's expressed preference at that time. A preference is not a substitute for applicable consent requirements.",
+          "apply": "Mark the mock records and prepare a clarification question. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "HHS — HIPAA Privacy Rule",
+              "https://www.hhs.gov/hipaa/for-professionals/privacy/index.html"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A fictional learner sees a person state a preference and separately sees a blank consent field.\n\nWhat does the stated preference establish?",
+              "choices": [
+                "The person's expressed preference at that time.",
+                "Authority for someone else to sign forms.",
+                "Consent to every procedure on the schedule.",
+                "A documented completed consent process."
+              ],
+              "answer": 0,
+              "explanation": "The person's expressed preference at that time. A preference is not a substitute for applicable consent requirements.",
+              "whyNot": [
+                [
+                  "Consent to every procedure on the schedule.",
+                  "Consent to every procedure on the schedule. is not supported by the case. A preference is not a substitute for applicable consent requirements."
+                ],
+                [
+                  "Authority for someone else to sign forms.",
+                  "Authority for someone else to sign forms. is not supported by the case. A preference is not a substitute for applicable consent requirements."
+                ],
+                [
+                  "A documented completed consent process.",
+                  "A documented completed consent process. is not supported by the case. A preference is not a substitute for applicable consent requirements."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Mark the mock records and prepare a clarification question.",
+              "answer": "A preference is not a substitute for applicable consent requirements. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A fictional learner sees a person state a preference and separately sees a blank consent field. The preference does not fill in missing documentation. Questions about consent belong to qualified staff following facility requirements."
+            ],
+            [
+              "Work product",
+              "Mark the mock records and prepare a clarification question."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Mark the mock records and prepare a clarification question."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Find a proper concern channel",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Find a proper concern channel",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A simulated patient asks how to communicate a service complaint privately. The learner identifies the facility's published grievance channel and avoids promising a specific result.",
+          "example": "A worked decision: Provide the official complaint channel. The official channel provides a reliable next step without promising an outcome.",
+          "apply": "Create a mock information card with source and escalation contact role. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "HHS — HIPAA Privacy Rule",
+              "https://www.hhs.gov/hipaa/for-professionals/privacy/index.html"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A simulated patient asks how to communicate a service complaint privately.\n\nWhich response is most reliable?",
+              "choices": [
+                "Provide the official complaint channel.",
+                "Invent a new complaint process for the facility.",
+                "Promise that the complaint will be upheld.",
+                "Post the patient's complaint on social media."
+              ],
+              "answer": 0,
+              "explanation": "Provide the official complaint channel. The official channel provides a reliable next step without promising an outcome.",
+              "whyNot": [
+                [
+                  "Post the patient's complaint on social media.",
+                  "Post the patient's complaint on social media. is not supported by the case. The official channel provides a reliable next step without promising an outcome."
+                ],
+                [
+                  "Promise that the complaint will be upheld.",
+                  "Promise that the complaint will be upheld. is not supported by the case. The official channel provides a reliable next step without promising an outcome."
+                ],
+                [
+                  "Invent a new complaint process for the facility.",
+                  "Invent a new complaint process for the facility. is not supported by the case. The official channel provides a reliable next step without promising an outcome."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Create a mock information card with source and escalation contact role.",
+              "answer": "The official channel provides a reliable next step without promising an outcome. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A simulated patient asks how to communicate a service complaint privately. The learner identifies the facility's published grievance channel and avoids promising a specific result."
+            ],
+            [
+              "Work product",
+              "Create a mock information card with source and escalation contact role."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Create a mock information card with source and escalation contact role."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "What best respects autonomy?",
+      "choices": [
+        "Ask about choice and permission",
+        "Guarantee that every procedure is appropriate",
+        "Decide based only on cultural stereotypes",
+        "Assume agreement from silence"
+      ],
+      "answer": 0,
+      "explanation": "Ask about choice and permission. It recognizes individual choice.",
+      "whyNot": [
+        [
+          "Guarantee that every procedure is appropriate",
+          "That exceeds the evidence."
+        ],
+        [
+          "Decide based only on cultural stereotypes",
+          "This ignores the individual."
+        ],
+        [
+          "Assume agreement from silence",
+          "Silence is not necessarily consent."
+        ]
+      ],
+      "category": "Respect and choice"
+    },
+    {
+      "q": "Which question is appropriate?",
+      "choices": [
+        "May I share your data with anyone?",
+        "What communication support works best for you?",
+        "Why can't you communicate like everyone else?",
+        "What does everyone from your culture believe?"
+      ],
+      "answer": 1,
+      "explanation": "What communication support works best for you?. It invites individual preference.",
+      "whyNot": [
+        [
+          "May I share your data with anyone?",
+          "This is overbroad."
+        ],
+        [
+          "Why can't you communicate like everyone else?",
+          "It is disrespectful."
+        ],
+        [
+          "What does everyone from your culture believe?",
+          "It stereotypes."
+        ]
+      ],
+      "category": "Communication access"
+    },
+    {
+      "q": "Who should resolve a complex consent question?",
+      "choices": [
+        "A guess based on the family's opinion",
+        "Qualified clinical or legal staff",
+        "A general online course",
+        "An unrelated coworker"
+      ],
+      "answer": 1,
+      "explanation": "Qualified clinical or legal staff. Complex questions require contextual expertise.",
+      "whyNot": [
+        [
+          "A guess based on the family's opinion",
+          "Family involvement is context-specific."
+        ],
+        [
+          "A general online course",
+          "It cannot resolve individual legal questions."
+        ],
+        [
+          "An unrelated coworker",
+          "They may lack authority."
+        ]
+      ],
+      "category": "Escalate uncertainty"
+    },
+    {
+      "q": "A participant requests an accessible explanation. Which response respects their voice?",
+      "choices": [
+        "Offer an appropriate authorized accessible format and confirm understanding",
+        "Treat a signature as proof of every legal condition",
+        "Repeat the original wording more loudly",
+        "Assume that silence signals understanding"
+      ],
+      "answer": 0,
+      "explanation": "Offer an appropriate authorized accessible format and confirm understanding. It addresses the communication barrier.",
+      "whyNot": [
+        [
+          "Treat a signature as proof of every legal condition",
+          "A signature alone cannot settle every question."
+        ],
+        [
+          "Repeat the original wording more loudly",
+          "Loudness does not necessarily improve access."
+        ],
+        [
+          "Assume that silence signals understanding",
+          "Silence does not establish comprehension."
+        ]
+      ],
+      "category": "Preference, language and informed communication"
+    },
+    {
+      "q": "A fictional learner sees a person state a preference and separately sees a blank consent field.\n\nWhat does the stated preference establish?",
+      "choices": [
+        "The person's expressed preference at that time.",
+        "Authority for someone else to sign forms.",
+        "Consent to every procedure on the schedule.",
+        "A documented completed consent process."
+      ],
+      "answer": 0,
+      "explanation": "The person's expressed preference at that time. A preference is not a substitute for applicable consent requirements.",
+      "whyNot": [
+        [
+          "Consent to every procedure on the schedule.",
+          "Consent to every procedure on the schedule. is not supported by the case. A preference is not a substitute for applicable consent requirements."
+        ],
+        [
+          "Authority for someone else to sign forms.",
+          "Authority for someone else to sign forms. is not supported by the case. A preference is not a substitute for applicable consent requirements."
+        ],
+        [
+          "A documented completed consent process.",
+          "A documented completed consent process. is not supported by the case. A preference is not a substitute for applicable consent requirements."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A simulated patient asks how to communicate a service complaint privately.\n\nWhich response is most reliable?",
+      "choices": [
+        "Provide the official complaint channel.",
+        "Invent a new complaint process for the facility.",
+        "Promise that the complaint will be upheld.",
+        "Post the patient's complaint on social media."
+      ],
+      "answer": 0,
+      "explanation": "Provide the official complaint channel. The official channel provides a reliable next step without promising an outcome.",
+      "whyNot": [
+        [
+          "Post the patient's complaint on social media.",
+          "Post the patient's complaint on social media. is not supported by the case. The official channel provides a reliable next step without promising an outcome."
+        ],
+        [
+          "Promise that the complaint will be upheld.",
+          "Promise that the complaint will be upheld. is not supported by the case. The official channel provides a reliable next step without promising an outcome."
+        ],
+        [
+          "Invent a new complaint process for the facility.",
+          "Invent a new complaint process for the facility. is not supported by the case. The official channel provides a reliable next step without promising an outcome."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

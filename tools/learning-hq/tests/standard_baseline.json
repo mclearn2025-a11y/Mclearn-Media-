@@ -1,60 +1,28 @@
 {
- "ai": {
-  "lessons": 6
- },
- "autism": {
-  "lessons": 6
- },
+ "ai": {},
+ "autism": {},
  "black_history": {},
- "college_pay": {
-  "lessons": 6
- },
- "credit_debt": {
-  "lessons": 6
- },
- "entrepreneurship": {
-  "lessons": 6
- },
- "filmmaking": {
-  "lessons": 6
- },
- "financial_literacy": {
-  "lessons": 6
- },
+ "college_pay": {},
+ "credit_debt": {},
+ "entrepreneurship": {},
+ "filmmaking": {},
+ "financial_literacy": {},
  "for890": {},
- "investing_basics": {
-  "lessons": 6
- },
- "leadership": {
-  "lessons": 6
- },
- "management": {
-  "lessons": 6
- },
- "money_basics": {
-  "lessons": 6
- },
- "music": {
-  "lessons": 6
- },
+ "investing_basics": {},
+ "leadership": {},
+ "management": {},
+ "money_basics": {},
+ "music": {},
  "nbpts_ens": {},
  "nbpts_ens_portfolio": {},
- "nbpts_gifted": {
-  "lessons": 3
- },
+ "nbpts_gifted": {},
  "praxis5001": {},
  "praxis5205": {},
  "praxis5752": {},
  "praxis_plt": {},
- "publishing": {
-  "lessons": 6
- },
+ "publishing": {},
  "sat": {},
- "small_biz_money": {
-  "lessons": 6
- },
- "taxes101": {
-  "lessons": 6
- },
+ "small_biz_money": {},
+ "taxes101": {},
  "workkeys": {}
 }

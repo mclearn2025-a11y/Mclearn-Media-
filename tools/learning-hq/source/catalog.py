@@ -29,6 +29,7 @@ def course_stats(d, media):
     extra_media = sum(1 for k, m in (media or {}).items() if k != 'intro' and isinstance(m, dict) and (m.get('yt') or m.get('mp4') or m.get('audio')))
     return {
         'file': 'courses/%s.json' % d['id'],
+        **({'format': 'career-primer'} if d.get('format') == 'career-primer' else {}),
         'units': len(units),
         'lessons': len(lessons),
         'questions': len(qs),
@@ -114,7 +115,7 @@ def build(learn_dir, evidence=None):
         st = course_stats(d, media.get(d['id']) if isinstance(media, dict) else None)
         if evidence is not None:
             official = bool((d.get('crosswalk') or {}).get('source'))
-            ev = (evidence.get('courses') or {}).get(d['id']) or (evidence.get('original') if not official else None)
+            ev = (evidence.get('courses') or {}).get(d['id']) or (evidence.get('foundation') if d.get('format') == 'career-primer' else evidence.get('original') if not official else None)
             st['official'] = official
             st['evidence'] = ev
             st['status'] = status(st, ev, official)
@@ -128,5 +129,7 @@ def load_evidence(src_dir):
 
 def js(learn_dir, src_dir):
     ev = load_evidence(src_dir)
+    files = [{'file': os.path.relpath(f, learn_dir).replace(os.sep, '/'), 'bytes': os.path.getsize(f)} for group in ('courses', 'languages') for f in sorted(glob.glob(os.path.join(learn_dir, group, '*.json')))]
     return ('const CATALOG = ' + json.dumps(build(learn_dir, ev), separators=(',', ':'), sort_keys=True, ensure_ascii=False) + ';\n'
+            + 'const OFFLINE_CONTENT = ' + json.dumps(files, separators=(',', ':')) + ';\n'
             + 'const EVIDENCE_NEXT_MONTHS = %d;\n' % ev.get('defaultNextMonths', 6))

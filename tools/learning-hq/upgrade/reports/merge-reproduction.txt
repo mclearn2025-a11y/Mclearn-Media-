@@ -1,0 +1,5 @@
+Deterministic rebuild: PASS (shell, hashed bundle, service worker).
+81 release files to write. Existing data/config, unrelated apps and prior hashed script are never deleted or deployed.
+Verified backup: /workspace/scratch/1a2ca09c59e9/v6/fixture/mclearn-hq-pre-v6-_1uu_vhd/pre-merge.zip
+Wrote and verified 81 files locally. Run release checks before committing or deploying. No network actions taken.
+Unrelated fixture file preserved. Modified source rejected with exit 2. No network actions.

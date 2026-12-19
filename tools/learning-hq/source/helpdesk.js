@@ -190,7 +190,15 @@ const HD_DRAFT = /\b(write|draft|rewrite|re-write|edit|proofread|revise|improve|
 const HD_PORTFOLIO = 'NATIONAL BOARD PORTFOLIO RULE: The learner is in a National Board portfolio course. The National Board forbids AI from drafting, rewriting, editing, translating, scoring or giving feedback on any portfolio writing, form, plan or evidence. Only explain the requirements and lesson content in general terms. If asked to write, improve, review or score any part of their submission, or if the message contains their draft, politely decline and suggest a colleague or candidate support provider.';
 async function hdAnswer(role, text){
   if (HD_SELF.test(text)) return {html:hdSafeReply(), eng:'safety'};
-  const X = hdCtx(), c = X.c;
+  let X = hdCtx(); const c = X.c, requestHash=location.hash;
+  if(c && FULL[c.id] && !c.full) {
+    try { await ensureFull(c); if(!c.full)throw Error('Course unavailable'); }
+    catch(_) {return {html:`<p>${esc(tx('The complete course could not be loaded. Please reconnect or open the course before asking again. I will not answer from an outdated outline.','No se pudo cargar el curso completo. Vuelve a conectarte o abre el curso antes de preguntar.'))}</p>`,eng:'offline'};}
+    if(location.hash!==requestHash)return {html:'<p>Course context changed. Please ask again on the current page.</p>',eng:'offline'};
+    X=hdCtx();
+  }
+  // Gate every response engine before searching the question bank or sending a prompt.
+  if(X.hintOnly && (role==='tutor'||role==='professor'))return {html:hdHint(X),eng:'offline'};
   if (!TUT.ready) await tutorEngines();
   const eng = engineName(), es = esUI();
   const hist = (HD.msgs[role] || []).filter(m => m.text).slice(-4).map(m => ({role:m.who === 'ai' ? 'assistant' : 'user', content:m.text}));
@@ -279,7 +287,7 @@ function hdBody(){
   ${cloudOffer ? `<div class="note tiny hdcloud">${esc(tx('Want fuller, conversational answers? The free cloud AI (ages 13 and up) sends your question and related lesson text to McLearn\'s server and Cloudflare\'s AI. Personal details are removed first and nothing is stored.', '¿Quieres respuestas más completas? La IA gratis en la nube (13 años o más) envía tu pregunta y el texto de la lección al servidor de McLearn y a la IA de Cloudflare. Se quitan los datos personales y no se guarda nada.'))} <button class="link tiny" data-act="tutorCloudOn">${esc(tx('Turn it on', 'Activarla'))}</button></div>` : ''}
   <form data-form="hd" class="hdform"><label class="sr" for="hdq">${esc(tx(`Message the ${R.t[0].toLowerCase()}`, `Mensaje para el ${R.t[1].toLowerCase()}`))}</label>
     <textarea id="hdq" name="q" rows="2" maxlength="600" placeholder="${esc(tx(X.hintOnly && r === 'tutor' ? 'Ask for a hint, or say what confuses you…' : 'Type your question…', X.hintOnly && r === 'tutor' ? 'Pide una pista o di qué te confunde…' : 'Escribe tu pregunta…'))}" enterkeyhint="send"></textarea>
-    <div class="row hdsend">${typeof SR !== 'undefined' && SR ? `<button type="button" class="btn sm quiet" data-act="hdMic" aria-label="${esc(tx('Ask by voice', 'Preguntar por voz'))}">🎤</button>` : ''}${L.length ? `<button type="button" class="btn sm ghost" data-act="hdClear">${esc(tx('Clear', 'Borrar'))}</button>` : ''}${DEV.speech && L.some(m => m.who === 'ai') ? `<button type="button" class="btn sm ghost" data-act="hdRead">${esc(tx('Read aloud', 'Leer en voz alta'))}</button>` : ''}<button class="btn sm">${esc(tx('Send', 'Enviar'))}</button></div></form>
+    <div class="row hdsend">${typeof SR !== 'undefined' && SR ? `<button type="button" class="btn sm quiet" data-act="hdMic" aria-label="${esc(tx('Ask by voice', 'Preguntar por voz'))}">🎤</button>` : ''}${L.length ? `<button type="button" class="btn sm ghost" data-act="hdClear">${esc(tx('Clear', 'Borrar'))}</button>` : ''}${DEV.speech && L.some(m => m.who === 'ai') ? `<button type="button" class="btn sm ghost" data-act="hdRead">${esc(tx('Read aloud', 'Leer en voz alta'))}</button><button type="button" class="btn sm ghost" data-act="hdStopRead">${esc(tx('Stop voice','Detener voz'))}</button>` : ''}<button class="btn sm">${esc(tx('Send', 'Enviar'))}</button></div></form>
   <p class="tiny muted hdfoot">${esc(eng ? tx(`Now answering: ${ENGINE_LABEL[eng]}.`, `Responde: ${{device:'IA en el dispositivo', 'device-dl':'IA en el dispositivo', cloud:'IA gratis en la nube', offline:'ayuda sin conexión con tu curso'}[eng]}.`) : '')} ${esc(tx('These helpers are AI and automated guides, not live people. Need a person?', 'Estas ayudas son IA y guías automáticas, no personas en vivo. ¿Necesitas a una persona?'))} <button class="link tiny" data-act="hdRole" data-r="teacher">${esc(tx('Message my teacher', 'Escribir a mi maestro'))}</button> · <a class="tiny" href="#gethelp">${esc(tx('Get help (crisis, health, disability)', 'Obtener ayuda (crisis, salud, discapacidad)'))}</a></p>`;
 }
 
@@ -385,9 +393,10 @@ Object.assign(A, {
   hdCtxToggle(){ HD.useCtx = !HD.useCtx; hdDraw(); },
   hdCourse(t){ HD.cid = t.value || null; hdKeep(); hdDraw(); },
   hdRefresh(){ hdTeacherLoad(true).then(hdDraw); },
-  hdRead(){ const L = (HD.msgs[HD.role] || []).filter(m => m.who === 'ai'), m = L[L.length - 1]; if (!m || !DEV.speech) return; const d = document.createElement('div'); d.innerHTML = m.html; speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(d.textContent); u.lang = esUI() ? 'es-US' : 'en-US'; speechSynthesis.speak(u); },
+  hdStopRead(){startVoiceChannel();toast(tx('Narration stopped.','Narración detenida.'));},
+  hdRead(){ const L = (HD.msgs[HD.role] || []).filter(m => m.who === 'ai'), m = L[L.length - 1]; if (!m || !DEV.speech || !requireSound()) return; const d = document.createElement('div'); d.innerHTML = m.html; startVoiceChannel(); const u=speechConfig(new SpeechSynthesisUtterance(d.textContent),esUI()?'es-US':'en-US');speechPlay(u); },
   hdMic(b){ if (typeof SR === 'undefined' || !SR) return; b.disabled = true; const q = document.getElementById('hdq');
-    try { const r = new SR(); r.lang = esUI() ? 'es-US' : 'en-US'; r.interimResults = false; r.onresult = e => { const t = e.results[0][0].transcript; if (q) q.value = t; hdSend(t); }; r.onend = () => { b.disabled = false; }; r.onerror = () => { b.disabled = false; toast(tx('I couldn\'t hear that. Try again or type it.', 'No te escuché. Inténtalo otra vez o escríbelo.')); }; r.start(); } catch (e) { b.disabled = false; } },
+    try { const r = new SR(); r.lang = esUI() ? 'es-US' : 'en-US'; r.interimResults = false; r.onresult = e => { const t = e.results[0][0].transcript; if(q){q.value=t;q.focus();} toast(tx("Review your transcription, then press Send.","Revisa la transcripción y pulsa Enviar.")); }; r.onend = () => { b.disabled = false; }; r.onerror = () => { b.disabled = false; toast(tx('I couldn\'t hear that. Try again or type it.', 'No te escuché. Inténtalo otra vez o escríbelo.')); }; startVoiceChannel(); r.start(); } catch (e) { b.disabled = false; toast(tx("Microphone unavailable. Type your question instead.","Micrófono no disponible. Escribe tu pregunta.")); } },
   hdDelQ(b){ api(`groups/${b.dataset.g}/ask/${b.dataset.id}`, {method:'DELETE'}).then(() => hdTeacherLoad(true)).then(hdDraw).catch(e => toast(e.message)); }
 });
 document.addEventListener('submit', async e => {

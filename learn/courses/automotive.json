@@ -1,0 +1,752 @@
+{
+  "id": "automotive",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "trades",
+  "division": "original",
+  "title": "Automotive Service Career Foundations",
+  "tagline": "Explore vehicle systems, diagnostic thinking and supervised training requirements.",
+  "description": "Explore vehicle systems, diagnostic thinking and supervised training requirements. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally.",
+  "objectives": [
+    "Explain systems overview and apply the key distinction to a fictional or authorized study example.",
+    "Explain diagnostic evidence and apply the key distinction to a fictional or authorized study example.",
+    "Explain certification and education and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "U.S. Department of Labor — apprenticeship finder",
+      "https://www.apprenticeship.gov/apprenticeship-job-finder"
+    ],
+    [
+      "U.S. Department of Labor — career seekers",
+      "https://www.apprenticeship.gov/career-seekers"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Systems overview",
+      "summary": "Vehicles contain powertrain, electrical, braking, steering and other interacting systems.",
+      "lessons": [
+        {
+          "title": "Systems overview",
+          "objective": "Explain systems overview and apply the key distinction to a fictional or authorized study example.",
+          "content": "Vehicles contain powertrain, electrical, braking, steering and other interacting systems. A symptom can have multiple causes; gather context before concluding which component failed. Safety-critical vehicle work requires trained technicians and appropriate equipment.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Create a concept map of vehicle systems and a fictional service intake note, without diagnosis. The underlying principle is that it is evidence to investigate. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Create a concept map of vehicle systems and a fictional service intake note, without diagnosis. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Create a concept map of vehicle systems and a fictional service intake note, without diagnosis.",
+              "answer": "An observed or reported problem. It is evidence to investigate. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a symptom?",
+              "choices": [
+                "A warranty claim",
+                "A replacement part",
+                "A proven failed component",
+                "An observed or reported problem"
+              ],
+              "answer": 3,
+              "explanation": "An observed or reported problem. It is evidence to investigate.",
+              "whyNot": [
+                [
+                  "A warranty claim",
+                  "It is an administrative record."
+                ],
+                [
+                  "A replacement part",
+                  "It is a resource."
+                ],
+                [
+                  "A proven failed component",
+                  "That is a confirmed cause, not necessarily the symptom."
+                ]
+              ],
+              "category": "Systems overview"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Systems overview",
+              "Vehicles contain powertrain, electrical, braking, steering and other interacting systems."
+            ],
+            [
+              "Reasoning",
+              "It is evidence to investigate."
+            ],
+            [
+              "Application",
+              "Create a concept map of vehicle systems and a fictional service intake note, without diagnosis."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Systems overview",
+            "It is evidence to investigate."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Diagnostic evidence",
+      "summary": "A trouble code is information from a system, not proof that a specific part must be replaced.",
+      "lessons": [
+        {
+          "title": "Diagnostic evidence",
+          "objective": "Explain diagnostic evidence and apply the key distinction to a fictional or authorized study example.",
+          "content": "A trouble code is information from a system, not proof that a specific part must be replaced. Compare reported conditions, manufacturer service information and authorized diagnostic results. Preserve records and obtain customer authorization before repairs.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: A fictional warning light report names a sensor-related code. Explain why the code alone is not a parts order. The underlying principle is that the fault may have several causes. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "A fictional warning light report names a sensor-related code. Explain why the code alone is not a parts order. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "A fictional warning light report names a sensor-related code. Explain why the code alone is not a parts order.",
+              "answer": "Diagnosis with supporting evidence. The fault may have several causes. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should precede a repair recommendation?",
+              "choices": [
+                "Replace the first named component",
+                "Delete all service records",
+                "Diagnosis with supporting evidence",
+                "Guess based on vehicle color"
+              ],
+              "answer": 2,
+              "explanation": "Diagnosis with supporting evidence. The fault may have several causes.",
+              "whyNot": [
+                [
+                  "Replace the first named component",
+                  "A code alone is not conclusive."
+                ],
+                [
+                  "Delete all service records",
+                  "That prevents traceability."
+                ],
+                [
+                  "Guess based on vehicle color",
+                  "It is unrelated."
+                ]
+              ],
+              "category": "Diagnostic evidence"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Diagnostic evidence",
+              "A trouble code is information from a system, not proof that a specific part must be replaced."
+            ],
+            [
+              "Reasoning",
+              "The fault may have several causes."
+            ],
+            [
+              "Application",
+              "A fictional warning light report names a sensor-related code. Explain why the code alone is not a parts order."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Diagnostic evidence",
+            "The fault may have several causes."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Certification and education",
+      "summary": "Automotive employers may value industry certifications and supervised experience.",
+      "lessons": [
+        {
+          "title": "Certification and education",
+          "objective": "Explain certification and education and apply the key distinction to a fictional or authorized study example.",
+          "content": "Automotive employers may value industry certifications and supervised experience. Check the specific issuer, eligibility and local employer requirements. High-voltage vehicle systems and safety-critical repairs require appropriate specialized training.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Compare two service technician programs and list safety and hands-on learning opportunities. The underlying principle is that it provides no authorization to repair vehicles. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Compare two service technician programs and list safety and hands-on learning opportunities. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Compare two service technician programs and list safety and hands-on learning opportunities.",
+              "answer": "Career and conceptual readiness. It provides no authorization to repair vehicles. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does this short course confer?",
+              "choices": [
+                "A guarantee of a job",
+                "High-voltage competency",
+                "Career and conceptual readiness",
+                "An industry certification"
+              ],
+              "answer": 2,
+              "explanation": "Career and conceptual readiness. It provides no authorization to repair vehicles.",
+              "whyNot": [
+                [
+                  "A guarantee of a job",
+                  "Hiring varies."
+                ],
+                [
+                  "High-voltage competency",
+                  "That requires specialized training."
+                ],
+                [
+                  "An industry certification",
+                  "Only the issuer can grant it."
+                ]
+              ],
+              "category": "Certification and education"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Certification and education",
+              "Automotive employers may value industry certifications and supervised experience."
+            ],
+            [
+              "Reasoning",
+              "It provides no authorization to repair vehicles."
+            ],
+            [
+              "Application",
+              "Compare two service technician programs and list safety and hands-on learning opportunities."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Certification and education",
+            "It provides no authorization to repair vehicles."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "A comparison of diagnostic evidence",
+      "lessons": [
+        {
+          "title": "A comparison of diagnostic evidence",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional service training ticket describes an intermittent symptom but has no verified cause. The exercise is documentation only and does not provide repair, vehicle operation or safety-critical instructions. Identify conditions mentioned in the ticket, what is missing and how a qualified instructor would assess the approved diagnostic pathway. Separate the customer's report from a technician's observed result.",
+          "example": "A worked decision: Reported symptom requiring evaluation. The report is evidence of the description, not a proven cause.",
+          "apply": "Write a synthetic ticket with reported symptom, observable fact, unknown and qualified review path. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "A customer report describes a symptom. How should it be classified before verification?",
+              "choices": [
+                "Evidence of correct operation",
+                "Reported symptom requiring evaluation",
+                "Confirmed component failure",
+                "Authorization to replace parts"
+              ],
+              "answer": 1,
+              "explanation": "Reported symptom requiring evaluation. The report is evidence of the description, not a proven cause.",
+              "whyNot": [
+                [
+                  "Evidence of correct operation",
+                  "The symptom remains unexplained."
+                ],
+                [
+                  "Confirmed component failure",
+                  "No diagnosis is established."
+                ],
+                [
+                  "Authorization to replace parts",
+                  "The report does not grant authority."
+                ]
+              ],
+              "category": "A comparison of diagnostic evidence"
+            }
+          ],
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write a synthetic ticket with reported symptom, observable fact, unknown and qualified review path.",
+              "answer": "Reported symptom requiring evaluation. The report is evidence of the description, not a proven cause. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "A comparison of diagnostic evidence"
+            ],
+            [
+              "Key judgment",
+              "Reported symptom requiring evaluation"
+            ],
+            [
+              "Study task",
+              "Write a synthetic ticket with reported symptom, observable fact, unknown and qualified review path."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "A comparison of diagnostic evidence"
+          ],
+          [
+            "Key judgment",
+            "Reported symptom requiring evaluation"
+          ],
+          [
+            "Study task",
+            "Write a synthetic ticket with reported symptom, observable fact, unknown and qualified review path."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Interpret a mock service record",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Interpret a mock service record",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A fictional service ticket includes the customer's reported symptom and a technician's observation, but no confirmed diagnosis. The learner separates the categories instead of naming a cause.",
+          "example": "A worked decision: The customer says a noise was heard. The statement is attributed to the customer.",
+          "apply": "Create a mock ticket with report, observation and unresolved question. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A fictional service ticket includes the customer's reported symptom and a technician's observation, but no confirmed diagnosis.\n\nWhich item is a customer report?",
+              "choices": [
+                "A part was documented as replaced.",
+                "The customer says a noise was heard.",
+                "A technician confirmed a specific defect.",
+                "A repair was completed and verified."
+              ],
+              "answer": 1,
+              "explanation": "The customer says a noise was heard. The statement is attributed to the customer.",
+              "whyNot": [
+                [
+                  "A technician confirmed a specific defect.",
+                  "A technician confirmed a specific defect. is not supported by the case. The statement is attributed to the customer."
+                ],
+                [
+                  "A repair was completed and verified.",
+                  "A repair was completed and verified. is not supported by the case. The statement is attributed to the customer."
+                ],
+                [
+                  "A part was documented as replaced.",
+                  "A part was documented as replaced. is not supported by the case. The statement is attributed to the customer."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Create a mock ticket with report, observation and unresolved question.",
+              "answer": "The statement is attributed to the customer. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A fictional service ticket includes the customer's reported symptom and a technician's observation, but no confirmed diagnosis. The learner separates the categories instead of naming a cause."
+            ],
+            [
+              "Work product",
+              "Create a mock ticket with report, observation and unresolved question."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Create a mock ticket with report, observation and unresolved question."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Compare automotive career preparation",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Compare automotive career preparation",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A candidate compares general service support and advanced technician training. Verify employer qualifications, safety orientation and supervised assessment before claiming technical expertise.",
+          "example": "A worked decision: Documented role-specific assessment. Competency depends on appropriate role-specific assessment.",
+          "apply": "Make a pathway table with evidence for each role. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A candidate compares general service support and advanced technician training.\n\nWhat supports an advanced skills claim?",
+              "choices": [
+                "A photo of tools owned by a student.",
+                "Documented role-specific assessment.",
+                "A list of cars the learner likes.",
+                "An unverified online discussion of repairs."
+              ],
+              "answer": 1,
+              "explanation": "Documented role-specific assessment. Competency depends on appropriate role-specific assessment.",
+              "whyNot": [
+                [
+                  "A list of cars the learner likes.",
+                  "A list of cars the learner likes. is not supported by the case. Competency depends on appropriate role-specific assessment."
+                ],
+                [
+                  "An unverified online discussion of repairs.",
+                  "An unverified online discussion of repairs. is not supported by the case. Competency depends on appropriate role-specific assessment."
+                ],
+                [
+                  "A photo of tools owned by a student.",
+                  "A photo of tools owned by a student. is not supported by the case. Competency depends on appropriate role-specific assessment."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Make a pathway table with evidence for each role.",
+              "answer": "Competency depends on appropriate role-specific assessment. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A candidate compares general service support and advanced technician training. Verify employer qualifications, safety orientation and supervised assessment before claiming technical expertise."
+            ],
+            [
+              "Work product",
+              "Make a pathway table with evidence for each role."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Make a pathway table with evidence for each role."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "What is a symptom?",
+      "choices": [
+        "A warranty claim",
+        "A replacement part",
+        "A proven failed component",
+        "An observed or reported problem"
+      ],
+      "answer": 3,
+      "explanation": "An observed or reported problem. It is evidence to investigate.",
+      "whyNot": [
+        [
+          "A warranty claim",
+          "It is an administrative record."
+        ],
+        [
+          "A replacement part",
+          "It is a resource."
+        ],
+        [
+          "A proven failed component",
+          "That is a confirmed cause, not necessarily the symptom."
+        ]
+      ],
+      "category": "Systems overview"
+    },
+    {
+      "q": "What should precede a repair recommendation?",
+      "choices": [
+        "Replace the first named component",
+        "Delete all service records",
+        "Diagnosis with supporting evidence",
+        "Guess based on vehicle color"
+      ],
+      "answer": 2,
+      "explanation": "Diagnosis with supporting evidence. The fault may have several causes.",
+      "whyNot": [
+        [
+          "Replace the first named component",
+          "A code alone is not conclusive."
+        ],
+        [
+          "Delete all service records",
+          "That prevents traceability."
+        ],
+        [
+          "Guess based on vehicle color",
+          "It is unrelated."
+        ]
+      ],
+      "category": "Diagnostic evidence"
+    },
+    {
+      "q": "What does this short course confer?",
+      "choices": [
+        "A guarantee of a job",
+        "High-voltage competency",
+        "Career and conceptual readiness",
+        "An industry certification"
+      ],
+      "answer": 2,
+      "explanation": "Career and conceptual readiness. It provides no authorization to repair vehicles.",
+      "whyNot": [
+        [
+          "A guarantee of a job",
+          "Hiring varies."
+        ],
+        [
+          "High-voltage competency",
+          "That requires specialized training."
+        ],
+        [
+          "An industry certification",
+          "Only the issuer can grant it."
+        ]
+      ],
+      "category": "Certification and education"
+    },
+    {
+      "q": "A customer report describes a symptom. How should it be classified before verification?",
+      "choices": [
+        "Evidence of correct operation",
+        "Reported symptom requiring evaluation",
+        "Confirmed component failure",
+        "Authorization to replace parts"
+      ],
+      "answer": 1,
+      "explanation": "Reported symptom requiring evaluation. The report is evidence of the description, not a proven cause.",
+      "whyNot": [
+        [
+          "Evidence of correct operation",
+          "The symptom remains unexplained."
+        ],
+        [
+          "Confirmed component failure",
+          "No diagnosis is established."
+        ],
+        [
+          "Authorization to replace parts",
+          "The report does not grant authority."
+        ]
+      ],
+      "category": "A comparison of diagnostic evidence"
+    },
+    {
+      "q": "A fictional service ticket includes the customer's reported symptom and a technician's observation, but no confirmed diagnosis.\n\nWhich item is a customer report?",
+      "choices": [
+        "A part was documented as replaced.",
+        "The customer says a noise was heard.",
+        "A technician confirmed a specific defect.",
+        "A repair was completed and verified."
+      ],
+      "answer": 1,
+      "explanation": "The customer says a noise was heard. The statement is attributed to the customer.",
+      "whyNot": [
+        [
+          "A technician confirmed a specific defect.",
+          "A technician confirmed a specific defect. is not supported by the case. The statement is attributed to the customer."
+        ],
+        [
+          "A repair was completed and verified.",
+          "A repair was completed and verified. is not supported by the case. The statement is attributed to the customer."
+        ],
+        [
+          "A part was documented as replaced.",
+          "A part was documented as replaced. is not supported by the case. The statement is attributed to the customer."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A candidate compares general service support and advanced technician training.\n\nWhat supports an advanced skills claim?",
+      "choices": [
+        "A photo of tools owned by a student.",
+        "Documented role-specific assessment.",
+        "A list of cars the learner likes.",
+        "An unverified online discussion of repairs."
+      ],
+      "answer": 1,
+      "explanation": "Documented role-specific assessment. Competency depends on appropriate role-specific assessment.",
+      "whyNot": [
+        [
+          "A list of cars the learner likes.",
+          "A list of cars the learner likes. is not supported by the case. Competency depends on appropriate role-specific assessment."
+        ],
+        [
+          "An unverified online discussion of repairs.",
+          "An unverified online discussion of repairs. is not supported by the case. Competency depends on appropriate role-specific assessment."
+        ],
+        [
+          "A photo of tools owned by a student.",
+          "A photo of tools owned by a student. is not supported by the case. Competency depends on appropriate role-specific assessment."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

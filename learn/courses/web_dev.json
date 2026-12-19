@@ -1,0 +1,752 @@
+{
+  "id": "web_dev",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "technology",
+  "division": "original",
+  "title": "Web and Application Development Foundations",
+  "tagline": "Build semantic HTML, responsive layout, accessible interactions and a first tested web project.",
+  "description": "Build semantic HTML, responsive layout, accessible interactions and a first tested web project. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
+  "objectives": [
+    "Explain structure and apply the key distinction to a fictional or authorized study example.",
+    "Explain responsive CSS and apply the key distinction to a fictional or authorized study example.",
+    "Explain javaScript and testing and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "BLS — computer and information technology occupations",
+      "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+    ],
+    [
+      "MDN — Learn web development",
+      "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Structure",
+      "summary": "HTML describes the meaning and structure of a page.",
+      "lessons": [
+        {
+          "title": "Structure",
+          "objective": "Explain structure and apply the key distinction to a fictional or authorized study example.",
+          "content": "HTML describes the meaning and structure of a page. Use headings in a logical order, real links for navigation, form labels for inputs and buttons for actions. Semantic structure helps assistive technology and makes your code easier to maintain. Avoid replacing every element with a clickable generic container.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Build a local page with a header, main heading, course list and labeled form. The underlying principle is that it has native interaction semantics. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Build a local page with a header, main heading, course list and labeled form. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Build a local page with a header, main heading, course list and labeled form.",
+              "answer": "A button. It has native interaction semantics. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which element represents an action?",
+              "choices": [
+                "A button",
+                "A span for every control",
+                "A decorative image",
+                "A heading with a click listener only"
+              ],
+              "answer": 0,
+              "explanation": "A button. It has native interaction semantics.",
+              "whyNot": [
+                [
+                  "A span for every control",
+                  "Generic spans are not keyboard controls by default."
+                ],
+                [
+                  "A decorative image",
+                  "Images do not inherently perform actions."
+                ],
+                [
+                  "A heading with a click listener only",
+                  "It lacks button semantics."
+                ]
+              ],
+              "category": "Structure"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Structure",
+              "HTML describes the meaning and structure of a page."
+            ],
+            [
+              "Reasoning",
+              "It has native interaction semantics."
+            ],
+            [
+              "Application",
+              "Build a local page with a header, main heading, course list and labeled form."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Structure",
+            "It has native interaction semantics."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Responsive CSS",
+      "summary": "CSS controls presentation.",
+      "lessons": [
+        {
+          "title": "Responsive CSS",
+          "objective": "Explain responsive CSS and apply the key distinction to a fictional or authorized study example.",
+          "content": "CSS controls presentation. Flexible layouts, relative sizing and media queries let content adapt to screen width and text scale. Use sufficient contrast, visible focus states, adequate touch targets and avoid horizontal overflow. Test mobile and desktop rather than merely resizing the browser once.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Build a two-column layout that stacks on narrow screens and test long labels. The underlying principle is that the content adapts to available space. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Build a two-column layout that stacks on narrow screens and test long labels. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Build a two-column layout that stacks on narrow screens and test long labels.",
+              "answer": "Flexible width and stacking rules. The content adapts to available space. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What supports responsive layout?",
+              "choices": [
+                "A fixed 1500-pixel container",
+                "Disabling zoom",
+                "Flexible width and stacking rules",
+                "Tiny text to fit everything"
+              ],
+              "answer": 2,
+              "explanation": "Flexible width and stacking rules. The content adapts to available space.",
+              "whyNot": [
+                [
+                  "A fixed 1500-pixel container",
+                  "Small screens may overflow."
+                ],
+                [
+                  "Disabling zoom",
+                  "It harms accessibility."
+                ],
+                [
+                  "Tiny text to fit everything",
+                  "It undermines readability."
+                ]
+              ],
+              "category": "Responsive CSS"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Responsive CSS",
+              "CSS controls presentation."
+            ],
+            [
+              "Reasoning",
+              "The content adapts to available space."
+            ],
+            [
+              "Application",
+              "Build a two-column layout that stacks on narrow screens and test long labels."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Responsive CSS",
+            "The content adapts to available space."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "JavaScript and testing",
+      "summary": "JavaScript can update interface state in response to user input.",
+      "lessons": [
+        {
+          "title": "JavaScript and testing",
+          "objective": "Explain javaScript and testing and apply the key distinction to a fictional or authorized study example.",
+          "content": "JavaScript can update interface state in response to user input. Keep data and presentation distinct; validate inputs, avoid injecting untrusted strings as HTML and handle storage errors. Test a successful path, invalid input, reload and keyboard access. Use synthetic test data.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Build a local checklist that adds, toggles and removes items; confirm reload behavior and keyboard usability. The underlying principle is that it checks the actual workflow. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Build a local checklist that adds, toggles and removes items; confirm reload behavior and keyboard usability. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Build a local checklist that adds, toggles and removes items; confirm reload behavior and keyboard usability.",
+              "answer": "Test behavior, failures and reload. It checks the actual workflow. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a meaningful test?",
+              "choices": [
+                "Only verify the page opens",
+                "Test behavior, failures and reload",
+                "Use real private data for convenience",
+                "Hide errors in a console"
+              ],
+              "answer": 1,
+              "explanation": "Test behavior, failures and reload. It checks the actual workflow.",
+              "whyNot": [
+                [
+                  "Only verify the page opens",
+                  "That misses interaction defects."
+                ],
+                [
+                  "Use real private data for convenience",
+                  "Synthetic data is safer."
+                ],
+                [
+                  "Hide errors in a console",
+                  "That does not resolve them."
+                ]
+              ],
+              "category": "JavaScript and testing"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "JavaScript and testing",
+              "JavaScript can update interface state in response to user input."
+            ],
+            [
+              "Reasoning",
+              "It checks the actual workflow."
+            ],
+            [
+              "Application",
+              "Build a local checklist that adds, toggles and removes items; confirm reload behavior and keyboard usability."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "JavaScript and testing",
+            "It checks the actual workflow."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "A mobile navigation acceptance test",
+      "lessons": [
+        {
+          "title": "A mobile navigation acceptance test",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional student builds a local three-page study website. Links have visible labels; one action works with a mouse but not a keyboard. A responsive website must remain understandable and usable through multiple interaction methods, not just look attractive. Define a keyboard scenario, a narrow-screen scenario and a genuine goal for each. Use a local mock app and record which cases pass or fail.",
+          "example": "A worked decision: Provide a semantic keyboard-operable control and test it. This supports keyboard interaction.",
+          "apply": "Write a small acceptance test table with three user goals, input method and pass criterion. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "A navigation action works only by mouse. Which improvement addresses the defect?",
+              "choices": [
+                "Increase the background saturation",
+                "Add another mouse-only action",
+                "Provide a semantic keyboard-operable control and test it",
+                "Remove the button label"
+              ],
+              "answer": 2,
+              "explanation": "Provide a semantic keyboard-operable control and test it. This supports keyboard interaction.",
+              "whyNot": [
+                [
+                  "Increase the background saturation",
+                  "Color alone does not fix operation."
+                ],
+                [
+                  "Add another mouse-only action",
+                  "That repeats the barrier."
+                ],
+                [
+                  "Remove the button label",
+                  "That can reduce clarity."
+                ]
+              ],
+              "category": "A mobile navigation acceptance test"
+            }
+          ],
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write a small acceptance test table with three user goals, input method and pass criterion.",
+              "answer": "Provide a semantic keyboard-operable control and test it. This supports keyboard interaction. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "A mobile navigation acceptance test"
+            ],
+            [
+              "Key judgment",
+              "Provide a semantic keyboard-operable control and test it"
+            ],
+            [
+              "Study task",
+              "Write a small acceptance test table with three user goals, input method and pass criterion."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "A mobile navigation acceptance test"
+          ],
+          [
+            "Key judgment",
+            "Provide a semantic keyboard-operable control and test it"
+          ],
+          [
+            "Study task",
+            "Write a small acceptance test table with three user goals, input method and pass criterion."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Review semantic markup",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Review semantic markup",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A toy page uses visual text styled as a heading and clickable text that cannot be reached by keyboard. A learner identifies the difference between visual appearance and semantic, keyboard-operable controls.",
+          "example": "A worked decision: Use an appropriate native heading element. Native headings communicate document structure.",
+          "apply": "Draft a small corrected local HTML example and keyboard test. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A toy page uses visual text styled as a heading and clickable text that cannot be reached by keyboard.\n\nWhat improves heading semantics?",
+              "choices": [
+                "Use an appropriate native heading element.",
+                "Make an ordinary span slightly larger.",
+                "Place the text inside a decorative image.",
+                "Change the heading color to dark blue."
+              ],
+              "answer": 0,
+              "explanation": "Use an appropriate native heading element. Native headings communicate document structure.",
+              "whyNot": [
+                [
+                  "Make an ordinary span slightly larger.",
+                  "Make an ordinary span slightly larger. is not supported by the case. Native headings communicate document structure."
+                ],
+                [
+                  "Change the heading color to dark blue.",
+                  "Change the heading color to dark blue. is not supported by the case. Native headings communicate document structure."
+                ],
+                [
+                  "Place the text inside a decorative image.",
+                  "Place the text inside a decorative image. is not supported by the case. Native headings communicate document structure."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Draft a small corrected local HTML example and keyboard test.",
+              "answer": "Native headings communicate document structure. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A toy page uses visual text styled as a heading and clickable text that cannot be reached by keyboard. A learner identifies the difference between visual appearance and semantic, keyboard-operable controls."
+            ],
+            [
+              "Work product",
+              "Draft a small corrected local HTML example and keyboard test."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Draft a small corrected local HTML example and keyboard test."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Design a resilient empty state",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Design a resilient empty state",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A mock course list can be loading, empty or failed. A developer should distinguish each state, provide clear feedback and an action when retry is possible.",
+          "example": "A worked decision: Courses could not load; offer a retry action. A failure state needs honest feedback and a recovery path.",
+          "apply": "Sketch three states and acceptance tests. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A mock course list can be loading, empty or failed.\n\nWhich message fits a recoverable load failure?",
+              "choices": [
+                "Show a blank screen without explanation.",
+                "No courses exist, despite an unknown response.",
+                "Mark all courses complete by default.",
+                "Courses could not load; offer a retry action."
+              ],
+              "answer": 3,
+              "explanation": "Courses could not load; offer a retry action. A failure state needs honest feedback and a recovery path.",
+              "whyNot": [
+                [
+                  "No courses exist, despite an unknown response.",
+                  "No courses exist, despite an unknown response. is not supported by the case. A failure state needs honest feedback and a recovery path."
+                ],
+                [
+                  "Show a blank screen without explanation.",
+                  "Show a blank screen without explanation. is not supported by the case. A failure state needs honest feedback and a recovery path."
+                ],
+                [
+                  "Mark all courses complete by default.",
+                  "Mark all courses complete by default. is not supported by the case. A failure state needs honest feedback and a recovery path."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Sketch three states and acceptance tests.",
+              "answer": "A failure state needs honest feedback and a recovery path. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A mock course list can be loading, empty or failed. A developer should distinguish each state, provide clear feedback and an action when retry is possible."
+            ],
+            [
+              "Work product",
+              "Sketch three states and acceptance tests."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Sketch three states and acceptance tests."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "Which element represents an action?",
+      "choices": [
+        "A button",
+        "A span for every control",
+        "A decorative image",
+        "A heading with a click listener only"
+      ],
+      "answer": 0,
+      "explanation": "A button. It has native interaction semantics.",
+      "whyNot": [
+        [
+          "A span for every control",
+          "Generic spans are not keyboard controls by default."
+        ],
+        [
+          "A decorative image",
+          "Images do not inherently perform actions."
+        ],
+        [
+          "A heading with a click listener only",
+          "It lacks button semantics."
+        ]
+      ],
+      "category": "Structure"
+    },
+    {
+      "q": "What supports responsive layout?",
+      "choices": [
+        "A fixed 1500-pixel container",
+        "Disabling zoom",
+        "Flexible width and stacking rules",
+        "Tiny text to fit everything"
+      ],
+      "answer": 2,
+      "explanation": "Flexible width and stacking rules. The content adapts to available space.",
+      "whyNot": [
+        [
+          "A fixed 1500-pixel container",
+          "Small screens may overflow."
+        ],
+        [
+          "Disabling zoom",
+          "It harms accessibility."
+        ],
+        [
+          "Tiny text to fit everything",
+          "It undermines readability."
+        ]
+      ],
+      "category": "Responsive CSS"
+    },
+    {
+      "q": "What is a meaningful test?",
+      "choices": [
+        "Only verify the page opens",
+        "Test behavior, failures and reload",
+        "Use real private data for convenience",
+        "Hide errors in a console"
+      ],
+      "answer": 1,
+      "explanation": "Test behavior, failures and reload. It checks the actual workflow.",
+      "whyNot": [
+        [
+          "Only verify the page opens",
+          "That misses interaction defects."
+        ],
+        [
+          "Use real private data for convenience",
+          "Synthetic data is safer."
+        ],
+        [
+          "Hide errors in a console",
+          "That does not resolve them."
+        ]
+      ],
+      "category": "JavaScript and testing"
+    },
+    {
+      "q": "A navigation action works only by mouse. Which improvement addresses the defect?",
+      "choices": [
+        "Increase the background saturation",
+        "Add another mouse-only action",
+        "Provide a semantic keyboard-operable control and test it",
+        "Remove the button label"
+      ],
+      "answer": 2,
+      "explanation": "Provide a semantic keyboard-operable control and test it. This supports keyboard interaction.",
+      "whyNot": [
+        [
+          "Increase the background saturation",
+          "Color alone does not fix operation."
+        ],
+        [
+          "Add another mouse-only action",
+          "That repeats the barrier."
+        ],
+        [
+          "Remove the button label",
+          "That can reduce clarity."
+        ]
+      ],
+      "category": "A mobile navigation acceptance test"
+    },
+    {
+      "q": "A toy page uses visual text styled as a heading and clickable text that cannot be reached by keyboard.\n\nWhat improves heading semantics?",
+      "choices": [
+        "Use an appropriate native heading element.",
+        "Make an ordinary span slightly larger.",
+        "Place the text inside a decorative image.",
+        "Change the heading color to dark blue."
+      ],
+      "answer": 0,
+      "explanation": "Use an appropriate native heading element. Native headings communicate document structure.",
+      "whyNot": [
+        [
+          "Make an ordinary span slightly larger.",
+          "Make an ordinary span slightly larger. is not supported by the case. Native headings communicate document structure."
+        ],
+        [
+          "Change the heading color to dark blue.",
+          "Change the heading color to dark blue. is not supported by the case. Native headings communicate document structure."
+        ],
+        [
+          "Place the text inside a decorative image.",
+          "Place the text inside a decorative image. is not supported by the case. Native headings communicate document structure."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A mock course list can be loading, empty or failed.\n\nWhich message fits a recoverable load failure?",
+      "choices": [
+        "Show a blank screen without explanation.",
+        "No courses exist, despite an unknown response.",
+        "Mark all courses complete by default.",
+        "Courses could not load; offer a retry action."
+      ],
+      "answer": 3,
+      "explanation": "Courses could not load; offer a retry action. A failure state needs honest feedback and a recovery path.",
+      "whyNot": [
+        [
+          "No courses exist, despite an unknown response.",
+          "No courses exist, despite an unknown response. is not supported by the case. A failure state needs honest feedback and a recovery path."
+        ],
+        [
+          "Show a blank screen without explanation.",
+          "Show a blank screen without explanation. is not supported by the case. A failure state needs honest feedback and a recovery path."
+        ],
+        [
+          "Mark all courses complete by default.",
+          "Mark all courses complete by default. is not supported by the case. A failure state needs honest feedback and a recovery path."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}
