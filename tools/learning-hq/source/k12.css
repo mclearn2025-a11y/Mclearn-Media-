@@ -1,0 +1,65 @@
+/* ===== K-12 Practice Center (k12.js) ===== */
+.k12 .pagehead h1 svg{width:1.1em;height:1.1em;vertical-align:-.15em}
+.k12-who{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.k12-pill{min-height:44px;padding:8px 16px;border-radius:999px;border:2px solid var(--line);background:var(--paper);color:var(--ink);font:inherit;font-weight:600;cursor:pointer}
+.k12-pill.on{border-color:var(--brand);background:var(--brand-soft)}
+.k12-bands{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:8px 0 10px}
+.k12-band>span{display:block;margin-bottom:6px;font-weight:600}
+.k12-grades{display:flex;flex-wrap:wrap;gap:8px}
+.k12-grade{width:64px;height:64px;border-radius:16px;border:2px solid var(--line);background:var(--paper);color:var(--ink);display:grid;place-content:center;gap:0;cursor:pointer;font:inherit;line-height:1.1}
+.k12-grade b{font-size:1.5rem}.k12-grade small{font-size:.7rem;color:var(--muted)}
+.k12-grade:hover{border-color:var(--brand)}
+.k12-grade.on{border-color:var(--brand);background:var(--brand);color:var(--brand-ink)}.k12-grade.on small{color:inherit}
+.k12-courses{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.k12-course{display:flex;gap:14px;align-items:flex-start;padding:16px;border:1px solid var(--line);border-radius:var(--r-md,16px);background:var(--paper);box-shadow:var(--elev1)}
+.k12-course h3{margin:0 0 4px;font-size:1.1rem}.k12-course h3 a{color:inherit;text-decoration:none}.k12-course h3 a:hover{text-decoration:underline}
+.k12-cbody{flex:1;min-width:0}.k12-cbody .row{margin-top:10px;gap:8px}
+.k12-cicon{flex:none;width:56px;height:56px;border-radius:14px;display:grid;place-items:center;font-size:1rem;color:#fff;background:var(--s-prep,#3d5f8a)}
+.k12-ela .k12-cicon{background:var(--s-hum,#3f6b4f)}
+.k12-soon{margin-top:10px}
+.k12-stars{display:inline-flex;gap:2px;vertical-align:middle}.k12-stars i{width:20px;height:20px;color:var(--line);display:inline-grid}
+.k12-stars i svg{width:20px;height:20px}.k12-stars i.on{color:#c98a0c}.k12-stars i.on svg{fill:currentColor}
+.k12-skills{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.k12-skills li{display:flex;gap:12px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}
+.k12-skills li.ok{border-color:var(--sage);background:var(--sage-soft)}
+.k12-n{flex:none;width:30px;height:30px;border-radius:50%;background:var(--clay);display:grid;place-items:center;font-weight:700;font-size:.85rem}
+.k12-skills li.ok .k12-n{background:var(--sage);color:#fff}
+.k12-st{flex:1;min-width:0;display:flex;flex-direction:column}.k12-st a{font-weight:600}
+.k12-sumrow{display:flex;gap:18px;align-items:center;flex-wrap:wrap}.k12-sumrow>div:last-child{flex:1;min-width:220px}
+.k12-big{font-size:1.15rem;line-height:1.6;max-width:68ch}
+.k12-ex{border-left:4px solid var(--brand);background:var(--clay);padding:10px 14px;border-radius:8px;margin-top:12px}.k12-ex p{margin:4px 0 0;font-size:1.05rem}
+.k12-go{align-items:center;gap:14px}
+.k12-pn{justify-content:space-between;margin-top:12px}
+.k12-q .k12-qt{font-family:var(--serif,Georgia,serif);font-weight:600;font-size:1.3rem;line-height:1.45;margin:14px 0 8px}
+.k12-q .k12-say{margin-bottom:10px}
+.k12-opts{display:grid;gap:10px}.k12-opts .opt{font-size:1.1rem;min-height:56px}
+.k12-pic{margin:14px 0;font-size:2rem;line-height:1.3}.k12-pic svg{max-width:100%;height:auto}
+.k12-hear{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0}.k12-shown b{font-size:1.4rem}
+.k12-type{gap:10px;align-items:center;margin-top:10px}.k12-type input{flex:1 1 160px;font-size:1.2rem;min-height:48px}
+.k12-hint{margin-top:12px}.k12-hinttext{background:var(--clay)}
+.k12-nav{margin-top:16px;gap:10px}
+.k12-passage .k12-ptext{padding:0 14px;font-size:1.05rem;line-height:1.65;max-width:72ch}
+.k12-passage summary{padding:10px 14px;cursor:pointer}.k12-passage>button{margin:0 14px 12px}
+.k12-w{font-size:1.15em}
+.k12-resrow{display:flex;align-items:center;gap:16px}.k12-resrow .k12-stars i,.k12-resrow .k12-stars i svg{width:32px;height:32px}
+.k12-revlist{padding-left:1.4em;display:grid;gap:4px}.k12-revlist .linkbtn{background:none;border:0;padding:4px 0;color:var(--brand);font:inherit;text-align:left;cursor:pointer;text-decoration:underline}
+.k12-revlist li.ok .k12-mark{color:var(--sage)}.k12-revlist li.no .k12-mark{color:var(--bad,#b3261e)}
+.k12-cert-note{background:var(--sage-soft);border:2px solid var(--sage);border-radius:14px;padding:12px 14px;margin-bottom:12px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.k12-tablewrap{overflow-x:auto}.k12-table{width:100%;border-collapse:collapse;font-size:.95rem}
+.k12-table th,.k12-table td{text-align:left;padding:8px;border-bottom:1px solid var(--line)}
+.k12-notes{display:grid;gap:8px;margin-top:12px;padding-left:1.2em}
+.k12-certbar{justify-content:space-between;align-items:center;margin-bottom:12px}
+.k12-namef{gap:8px;align-items:center;margin-bottom:12px}.k12-namef input{flex:1 1 200px}
+.k12-cert{background:#fffdf8;color:#1f1b18;border:3px double #8a6110;border-radius:6px;padding:12px;margin:0 auto 18px;max-width:900px;box-shadow:var(--elev2)}
+.k12-cert-in{border:1px solid #c9a24a;padding:36px 28px;text-align:center}
+.k12-cert-brand{letter-spacing:.14em;text-transform:uppercase;font-size:.8rem;color:#7a3015;margin:0}
+.k12-cert-title{font:600 2.4rem/1.1 var(--serif,Georgia,serif);margin:10px 0 18px;color:#1f1b18}
+.k12-cert-small{margin:4px 0;color:#4a4038}
+.k12-cert-name{font:italic 600 2.2rem/1.2 var(--serif,Georgia,serif);margin:8px auto;border-bottom:1px solid #c9a24a;display:inline-block;padding:0 24px 4px;min-width:50%}
+.k12-cert-course{font-weight:700;font-size:1.35rem;margin:6px 0 10px}
+.k12-cert-foot{display:flex;justify-content:space-around;flex-wrap:wrap;gap:16px;margin:26px 0 16px}
+.k12-cert-foot div{display:flex;flex-direction:column;min-width:150px;border-top:1px solid #8a6110;padding-top:6px}.k12-cert-foot small{color:#5c524a}
+.k12-cert-disc{font-size:.78rem;color:#5c524a;max-width:62ch;margin:10px auto 0}
+.k12-certlist{columns:2 260px}
+@media print{.k12-cert{box-shadow:none;margin:0;max-width:none;print-color-adjust:exact;-webkit-print-color-adjust:exact}.k12 .band:not(.k12-cert),.k12>p.small{display:none}}
+@media (max-width:560px){.k12-grade{width:56px;height:56px}.k12-cert-in{padding:22px 12px}.k12-cert-title{font-size:1.8rem}.k12-cert-name{font-size:1.6rem}}

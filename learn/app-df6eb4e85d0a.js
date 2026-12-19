@@ -4447,8 +4447,8 @@ function renderScreen(){
   else if ((m = h.match(/^lesson-(.+)-(\d+)$/)) && bySlug(m[1]) && bySlug(m[1]).lessons[+m[2]]) { const c = bySlug(m[1]); startCourse(c); html = V.lesson(c, +m[2]); nav = c.division; title = c.title; }
   else if ((m = h.match(/^practice-(.+)$/)) && (m[1] === 'mixed' || bySlug(m[1]))) { html = V.practice(m[1]); nav = 'practice'; }
   else if ((m = h.match(/^([a-z]+)-(.+)$/)) && CV[m[1]] && bySlug(m[2])) { const c = bySlug(m[2]); html = CV[m[1]](c); nav = m[1] === 'professor' ? 'professor' : ['tutor','voicequiz'].includes(m[1]) ? 'tutor' : 'coach'; title = c.title; }
-  else if ((m = h.match(/^([a-z]+)\/(.+)$/)) && PV[m[1]]) { html = PV[m[1]](m[2]); nav = ({group:'groups', join:'groups', org:'school', orgjoin:'school', cert:'achievements', bonus:'rewards', schools:'schools', p:'portfolio', instructor:'instructor', hs:'homeschool', read:'reading', lang:'languages'})[m[1]] || 'home'; }
-  else if (((m = h.match(/^([a-z]+)-./)) && (['course','lesson','practice'].includes(m[1]) || CV[m[1]])) || ((m = h.match(/^([a-z]+)\//)) && PV[m[1]])) { html = V.notFound(h); nav = ''; title = 'Page not found'; }
+  else if ((m = h.match(/^([a-z][a-z0-9]*)\/(.+)$/)) && PV[m[1]]) { html = PV[m[1]](m[2]); nav = ({group:'groups', join:'groups', org:'school', orgjoin:'school', cert:'achievements', bonus:'rewards', schools:'schools', p:'portfolio', instructor:'instructor', hs:'homeschool', read:'reading', lang:'languages', k12:'k12'})[m[1]] || 'home'; }
+  else if (((m = h.match(/^([a-z]+)-./)) && (['course','lesson','practice'].includes(m[1]) || CV[m[1]])) || ((m = h.match(/^([a-z][a-z0-9]*)\//)) && PV[m[1]])) { html = V.notFound(h); nav = ''; title = 'Page not found'; }
   else { html = V.home(); nav = 'home'; }
   const main = $('#main'); main.innerHTML = html;
   document.querySelectorAll('.nav a,.tabs a').forEach(a => a.getAttribute('href') === '#' + nav ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
@@ -8465,10 +8465,10 @@ const HS_MAP = {
 };
 /* What a complete K-12 home school needs that McLearn does not offer yet. */
 const HS_GAPS = [
-  ['Pre-K to grade 5', 'Phonics and early reading, handwriting, spelling, elementary math, science, social studies, art and music for young children. (Parents can learn how to teach reading in Foundations of Reading 890 and Teaching Reading 5205.)'],
-  ['Grades 6 to 8', 'Middle school English, math (through pre-algebra), life, earth and physical science, U.S. and world history, civics and Mississippi studies.'],
-  ['High school English', 'English I to IV: literature, composition, grammar and research writing. (Writing and Publishing covers a writing elective.)'],
-  ['High school math', 'Algebra I, Geometry, Algebra II, and an advanced course such as precalculus or statistics. (ACT and SAT math review the skills but are not full courses.)'],
+  ['Pre-K to grade 5', 'Phonics and early reading, handwriting, spelling, elementary math, science, social studies, art and music for young children. (McLearn\'s K-12 Practice now gives reading and math practice for these grades, but not full teaching lessons, science or social studies yet. Parents can learn how to teach reading in Foundations of Reading 890 and Teaching Reading 5205.)'],
+  ['Grades 6 to 8', 'Middle school English, math (through pre-algebra), life, earth and physical science, U.S. and world history, civics and state studies. (K-12 Practice covers math and English practice for grades 6 to 8.)'],
+  ['High school English', 'English I to IV: literature, composition, grammar and research writing. (Writing and Publishing covers a writing elective. K-12 Practice has grammar, vocabulary and reading practice for grades 9 to 12.)'],
+  ['High school math', 'Algebra I, Geometry, Algebra II, and an advanced course such as precalculus or statistics. (ACT and SAT math review the skills, and K-12 Practice has practice sets for each of these courses, but they are not full courses yet.)'],
   ['High school science', 'Biology, chemistry, physical science or physics, with lab work.'],
   ['High school social studies', 'U.S. history, world history, U.S. government, economics and Mississippi studies. (McLearn\'s Black History course covers part of this.)'],
   ['World languages', 'Two years of one language, such as Spanish.'],
@@ -8520,6 +8520,7 @@ V.homeschool = () => { const h = hsSet(), sc = h.school, lk = hsLocked();
   return `<h1 tabindex="-1">Homeschool</h1><p class="muted reading">Run your home school with McLearn: a weekly plan for each child, a quick daily log for attendance and hours, grades, work samples, printable worksheets with a parent-only answer key, report cards and a high school transcript. Free, and kept on this device.</p>
   <div class="note"><b>Not legal advice.</b> McLearn Media helps you plan and keep records. Home school rules are set by each state. ${sc.state === 'Mississippi' ? 'See <a href="#homelaw">Mississippi home school rules</a> for what the law asks, with official sources.' : 'Check your state\'s department of education for its current rules.'} McLearn Media is not a school, and its records are not accredited.</div>
   ${hsPinBox()}
+  ${V.k12 ? `<section class="sec band k12-hs"><h2>K-12 Practice</h2><p class="small">Math and reading practice for every grade, K to 12, with hints, read-aloud and a certificate of completion for each finished course. Each child you add below gets their own progress.</p><div class="row"><a class="btn" href="#k12">Open K-12 Practice</a></div></section>` : ''}
   <section class="sec band"><div class="sech"><div><h2>Your children</h2><p class="small muted">Use a first name or nickname. No birth dates or addresses are needed here.</p></div></div>
   ${h.kids.length ? `<div class="grid">${h.kids.map(k => { const d = hsDays(k), avg = hsAvg(k);
     return `<article class="card"><h3><a href="#hs/${esc(k.id)}">${esc(k.name)}</a></h3><p class="small muted">${esc(hsGradeName(k.grade))} · ${k.subjects.length} subject${k.subjects.length === 1 ? '' : 's'}</p>
@@ -11127,7 +11128,7 @@ const SCHOOLS = [
   {id:'family', icon:'family', tint:'s-fam', name:['Family and Homeschool', 'Familia y educación en casa'],
     blurb:['Plan a homeschool year, keep records and choose courses for the whole family.', 'Planifica un año de educación en casa, lleva registros y elige cursos para toda la familia.'],
     ids:[], picks:['money_basics', 'black_history', 'autism', 'publishing'],
-    tools:[['homeschool', 'Homeschool'], ['homelaw', 'Homeschool rules by state'], ['homecover', 'Homeschool subjects and gaps'], ['packs', 'Study packs']]}
+    tools:[['k12', 'K-12 practice'], ['homeschool', 'Homeschool'], ['homelaw', 'Homeschool rules by state'], ['homecover', 'Homeschool subjects and gaps'], ['packs', 'Study packs']]}
 ];
 const SCH_DEFAULT = {academic:'prep', original:'humanities', finance:'business'};
 const schName = s => tx(s.name[0], s.name[1]), schBlurb = s => tx(s.blurb[0], s.blurb[1]);
@@ -14891,6 +14892,2142 @@ if (typeof stGo === 'function') { const _stGo = stGo; stGo = function(h){ const 
 if (typeof SCHOOLS !== 'undefined') { const hum = SCHOOLS.find(s => s.id === 'humanities'); if (hum) { hum.tools.unshift(['languages', 'World languages']); hum.blurb = ['History, culture, world languages and understanding people.', 'Historia, cultura, idiomas del mundo y comprender a las personas.']; } }
 if (/[?&]gametest\b/.test(location.search)) window.__lg = {LGD, LS, lgStore, lgC, lgMake, lgScore, lgNorm, lgLoad};  // used by tests/run32-languages.js only
 
+/* ===================== K-12 Practice Center: math skills (k12math.js; engine in k12.js) =====================
+   Every math skill builds FRESH problems each time, so practice never runs out and answers can't be memorized.
+   A skill is {id, t:title, std:Common Core code, learn:how it works, ex:worked example, gen:() => item}.
+   An item is {q, ch:[right answer first, then wrong ones] | typed:true + ans, hint, why, pic?, alt?, keep?}.
+   The engine shuffles the choices (unless keep), drops a wrong choice that equals the right one in value, and
+   reads q aloud on request. Codes follow the Common Core State Standards for Mathematics; states adopt their own
+   standards, so k12.js tells families to check their state's version.
+   TO ADD A SKILL: add an object to the grade's list. Learner progress is keyed by skill id: never rename an id. */
+const KR = (a, b) => a + Math.floor(Math.random() * (b - a + 1));
+const KP = a => a[Math.floor(Math.random() * a.length)];
+const KSH = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const kgcd = (a, b) => b ? kgcd(b, a % b) : Math.abs(a);
+const klcm = (a, b) => a / kgcd(a, b) * b;
+const kfr = (n, d) => { if (d < 0) { n = -n; d = -d; } const g = kgcd(n, d) || 1; n /= g; d /= g; return d === 1 ? String(n) : `${n}/${d}`; };
+const kN = n => Number(n).toLocaleString('en-US');
+const kNeg = n => n < 0 ? '−' + Math.abs(n) : String(n);           // print negatives with a real minus sign
+const kPar = n => n < 0 ? `(${kNeg(n)})` : String(n);
+const kSup = n => `<sup>${n}</sup>`;
+const kMoney = c => '$' + (c / 100).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2});
+const kDec = (n, p) => String(+(n / Math.pow(10, p)).toFixed(p));   // n hundredths, p = 2 -> "3.45"
+const KNAMES = ['Maya', 'Leo', 'Ava', 'Noah', 'Zoe', 'Eli', 'Mia', 'Sam', 'Aria', 'Jay', 'Nia', 'Omar', 'Lily', 'Ben', 'Rosa', 'Kai', 'Iris', 'Malik', 'Ana', 'Theo'];
+const KEMO = [['🍎', 'apples'], ['⭐', 'stars'], ['🐟', 'fish'], ['🌸', 'flowers'], ['🎈', 'balloons'], ['🐞', 'ladybugs'], ['🚗', 'cars'], ['🍪', 'cookies']];
+/* Multiple choice: the right answer first, then wrong ones (blanks and repeats dropped, at most 4 choices). */
+function k12MC(q, right, wrong, hint, why, extra){
+  const ch = [String(right)], seen = new Set(ch);
+  for (const w of wrong) { const s = String(w); if (s && s !== 'NaN' && s !== 'undefined' && !seen.has(s) && ch.length < 4) { seen.add(s); ch.push(s); } }
+  return Object.assign({q, ch, hint, why}, extra || {});
+}
+function kTy(q, ans, hint, why, extra){ return Object.assign({q, ans:String(ans), typed:true, hint, why}, extra || {}); }
+const kNear = (n, spread, min) => { const out = []; let t = 0; spread = spread || 3; min = min == null ? 0 : min;
+  while (out.length < 6 && t++ < 60) { const d = KR(-spread, spread), v = n + d; if (d && v >= min && !out.includes(v)) out.push(v); } return out; };
+
+/* ---------- Pictures (drawn here, so they work offline; each has a text description for screen readers) ---------- */
+const kEm = (e, n, cls) => Array.from({length:n}, (_, i) => `<span class="k12-em${cls ? ' ' + cls : ''}" aria-hidden="true">${e}</span>${(i + 1) % 5 === 0 && i + 1 < n ? '<span class="k12-gap"></span>' : ''}`).join('');
+function kGroup(e, n, label){ return {pic:`<div class="k12-pic" role="img" aria-label="${label}">${kEm(e, n)}</div>`}; }
+function kTen(n){ let c = ''; for (let i = 0; i < 10; i++) c += `<span class="k12-tf${i < n ? ' on' : ''}"></span>`; return `<div class="k12-pic" role="img" aria-label="A ten frame with ${n} dots filled and ${10 - n} empty boxes"><div class="k12-tenf">${c}</div></div>`; }
+function kClock(h, m){
+  const ha = (h % 12) * 30 + m * .5, ma = m * 6;
+  const hand = (a, len, w) => { const r = a * Math.PI / 180; return `<line x1="50" y1="50" x2="${(50 + len * Math.sin(r)).toFixed(1)}" y2="${(50 - len * Math.cos(r)).toFixed(1)}" stroke="currentColor" stroke-width="${w}" stroke-linecap="round"/>`; };
+  let t = ''; for (let i = 1; i <= 12; i++) { const r = i * 30 * Math.PI / 180; t += `<text x="${(50 + 38 * Math.sin(r)).toFixed(1)}" y="${(53.5 - 38 * Math.cos(r)).toFixed(1)}" text-anchor="middle" font-size="10" fill="currentColor">${i}</text>`; }
+  const hp = m === 0 ? `points to ${h}` : `is between ${h} and ${h % 12 + 1}`, mp = m === 0 ? 'points straight up to 12' : `points to the ${m / 5 === 0 ? 12 : m / 5}`;
+  return `<div class="k12-pic"><svg class="k12-clock" viewBox="0 0 100 100" role="img" aria-label="An analog clock. The short hour hand ${hp}. The long minute hand ${mp}."><circle cx="50" cy="50" r="47" class="k12-face" stroke="currentColor" stroke-width="3"/>${t}${hand(ha, 23, 4.5)}${hand(ma, 35, 2.5)}<circle cx="50" cy="50" r="3" fill="currentColor"/></svg></div>`;
+}
+const kTime = (h, m) => `${h}:${String(m).padStart(2, '0')}`;
+function kBar(d, k){ let r = ''; for (let i = 0; i < d; i++) r += `<rect x="${i * 30 + 1}" y="1" width="28" height="30" rx="3" class="${i < k ? 'k12-sh' : 'k12-un'}"/>`;
+  return `<div class="k12-pic"><svg class="k12-bar" viewBox="0 0 ${d * 30 + 2} 32" role="img" aria-label="A bar cut into ${d} equal parts. ${k} part${k === 1 ? ' is' : 's are'} shaded.">${r}</svg></div>`; }
+const KSHAPES = {
+  triangle:['<polygon points="50,8 92,88 8,88"/>', 'A flat shape with 3 straight sides and 3 corners'],
+  square:['<rect x="14" y="14" width="72" height="72"/>', 'A flat shape with 4 straight sides that are all the same length and 4 square corners'],
+  rectangle:['<rect x="4" y="26" width="92" height="48"/>', 'A flat shape with 4 straight sides and 4 square corners: two long sides and two short sides'],
+  circle:['<circle cx="50" cy="50" r="42"/>', 'A flat round shape with no sides and no corners'],
+  hexagon:['<polygon points="27,10 73,10 96,50 73,90 27,90 4,50"/>', 'A flat shape with 6 straight sides and 6 corners']
+};
+const kShape = n => `<div class="k12-pic"><svg class="k12-shape" viewBox="0 0 100 100" role="img" aria-label="${KSHAPES[n][1]}">${KSHAPES[n][0]}</svg></div>`;
+function kArray(r, c, e){ return `<div class="k12-pic" role="img" aria-label="${r} rows with ${c} in each row">${Array.from({length:r}, () => `<div class="k12-row">${kEm(e || '🔵', c)}</div>`).join('')}</div>`; }
+
+/* ---------- Word problem helpers ---------- */
+const kName = () => KP(KNAMES);
+const kTwo = () => { const a = kName(); let b = kName(); while (b === a) b = kName(); return [a, b]; };
+
+const K12M = {};
+/* ===== Kindergarten ===== */
+K12M.K = [
+  {id:'mk_count', t:'Count objects to 20', std:'K.CC.5',
+    learn:'Point to each object and say one number for each one. The last number you say tells how many there are. Counting in groups of 5 helps you keep your place.',
+    ex:'🍎🍎🍎🍎 : point and say 1, 2, 3, 4. There are 4 apples.',
+    gen(){ const n = KR(1, 20), e = KP(KEMO); return k12MC(`How many ${e[1]} are there?`, n, kNear(n, 2, 1), 'Touch each one as you count. Say one number for each.', `There are ${n}. Counting one at a time, the last number you say is ${n}.`, kGroup(e[0], n, `A picture of ${e[1]} to count`)); }},
+  {id:'mk_order', t:'Numbers in order', std:'K.CC.2',
+    learn:'Numbers go in order: 1, 2, 3, 4, 5... The number after is one more. The number before is one less. You can also count by tens: 10, 20, 30, up to 100.',
+    ex:'What comes after 6? Count 5, 6, 7. The answer is 7.',
+    gen(){ const k = KR(1, 3);
+      if (k === 1) { const n = KR(1, 19); return k12MC(`What number comes right after ${n}?`, n + 1, [n - 1, n + 2, n], 'Count up from the number. The next number you say is the answer.', `Counting up: ${n}, ${n + 1}. ${n + 1} comes right after ${n}.`); }
+      if (k === 2) { const n = KR(2, 20); return k12MC(`What number comes right before ${n}?`, n - 1, [n + 1, n - 2, n], 'The number before is one less. Count back one.', `Counting back: ${n}, ${n - 1}. ${n - 1} comes right before ${n}.`); }
+      const s = KR(1, 6) * 10; return k12MC(`Count by tens: ${s}, ${s + 10}, ${s + 20}, ... What comes next?`, s + 30, [s + 21, s + 40, s + 25], 'Each number is 10 more than the one before.', `${s + 20} and 10 more is ${s + 30}.`); }},
+  {id:'mk_compare', t:'Compare numbers', std:'K.CC.7',
+    learn:'A number that comes later when you count is greater (more). A number that comes earlier is less. 8 is greater than 3 because you say 8 after 3.',
+    ex:'Which is greater, 4 or 9? You count 4 before 9, so 9 is greater.',
+    gen(){ let a = KR(0, 10), b = KR(0, 10); while (b === a) b = KR(0, 10); const more = Math.random() < .6, r = more ? Math.max(a, b) : Math.min(a, b);
+      return k12MC(`Which number is ${more ? 'greater' : 'less'}?`, r, [r === a ? b : a], `Count from 0. The number you say ${more ? 'later' : 'first'} is ${more ? 'greater' : 'less'}.`, `${Math.min(a, b)} comes before ${Math.max(a, b)} when you count, so ${Math.max(a, b)} is greater and ${Math.min(a, b)} is less.`); }},
+  {id:'mk_add', t:'Add within 10', std:'K.OA.2',
+    learn:'To add means to put groups together. Count all of them to find how many in all. The + sign means add, and = means "is the same as".',
+    ex:'🐞🐞🐞 + 🐞🐞 : 3 and 2 more make 5. So 3 + 2 = 5.',
+    gen(){ const a = KR(1, 7), b = KR(1, 10 - a), e = KP(KEMO), s = a + b, n = kName();
+      const q = Math.random() < .5 ? `${a} + ${b} = ?` : `${n} has ${a} ${e[1]}. ${n} gets ${b} more. How many ${e[1]} now?`;
+      return k12MC(q, s, kNear(s, 2, 0), 'Count the first group, then keep counting the second group.', `${a} and ${b} more make ${s}. ${a} + ${b} = ${s}.`, {pic:`<div class="k12-pic" role="img" aria-label="${a} ${e[1]} and ${b} more ${e[1]}">${kEm(e[0], a)}<b class="k12-op">+</b>${kEm(e[0], b)}</div>`}); }},
+  {id:'mk_sub', t:'Subtract within 10', std:'K.OA.2',
+    learn:'To subtract means to take some away. Count what is left. The − sign means take away.',
+    ex:'🍪🍪🍪🍪🍪, eat 2: 3 are left. So 5 − 2 = 3.',
+    gen(){ const a = KR(2, 10), b = KR(1, a - 1), e = KP(KEMO), r = a - b, n = kName();
+      const q = Math.random() < .5 ? `${a} − ${b} = ?` : `${n} has ${a} ${e[1]}. ${b} go away. How many are left?`;
+      return k12MC(q, r, kNear(r, 2, 0).concat([a + b]), 'Start with all of them. Cross out the ones taken away, then count what is left.', `${a} take away ${b} leaves ${r}. ${a} − ${b} = ${r}.`, {pic:`<div class="k12-pic" role="img" aria-label="${a} ${e[1]}; ${b} are crossed out">${kEm(e[0], r)}${kEm(e[0], b, 'k12-x')}</div>`}); }},
+  {id:'mk_ten', t:'Make 10', std:'K.OA.4',
+    learn:'A ten frame has 10 boxes. Count the empty boxes to find how many more you need to make 10. Pairs that make 10: 1 and 9, 2 and 8, 3 and 7, 4 and 6, 5 and 5.',
+    ex:'7 boxes are full and 3 are empty. 7 and 3 make 10.',
+    gen(){ const a = KR(1, 9); return k12MC(`${a} and how many more make 10?`, 10 - a, kNear(10 - a, 2, 0).concat([a]), 'Count the empty boxes in the ten frame.', `${a} + ${10 - a} = 10. There are ${10 - a} empty boxes.`, {pic:kTen(a)}); }},
+  {id:'mk_teen', t:'Teen numbers: 10 and some more', std:'K.NBT.1',
+    learn:'Numbers 11 to 19 are one ten and some more ones. 14 is 10 and 4 more. The 1 in 14 stands for one ten.',
+    ex:'16 = 10 + 6.',
+    gen(){ const n = KR(11, 19), k = n - 10;
+      return Math.random() < .5 ? k12MC(`${n} is 10 and how many more?`, k, kNear(k, 2, 0).concat([n]), 'Take away the ten. What is left?', `${n} = 10 + ${k}.`) : k12MC(`10 + ${k} = ?`, n, kNear(n, 2, 10).concat([k + 1]), 'Start at 10 and count on.', `10 and ${k} more is ${n}.`); }},
+  {id:'mk_shapes', t:'Shapes', std:'K.G.2',
+    learn:'Flat shapes: a triangle has 3 sides, a square has 4 equal sides, a rectangle has 4 sides with 2 long and 2 short, a hexagon has 6 sides, and a circle is round. Solid shapes: a ball is a sphere, a box can be a cube, a can is a cylinder, and an ice cream cone is a cone.',
+    ex:'A slice of pizza often looks like a triangle: 3 sides and 3 corners.',
+    gen(){ if (Math.random() < .65) { const n = KP(Object.keys(KSHAPES)); return k12MC('What is the name of this shape?', n, KSH(Object.keys(KSHAPES).filter(x => x !== n)), 'Count the sides and the corners.', `This is a ${n}. ${KSHAPES[n][1]}.`, {pic:kShape(n)}); }
+      const s = KP([['a ball', 'sphere'], ['a can of soup', 'cylinder'], ['an ice cream cone', 'cone'], ['a number cube (a die)', 'cube'], ['a soccer ball', 'sphere'], ['a drinking straw', 'cylinder'], ['a party hat', 'cone'], ['a square box', 'cube']]);
+      return k12MC(`${s[0][0].toUpperCase() + s[0].slice(1)} is shaped like a...`, s[1], KSH(['sphere', 'cylinder', 'cone', 'cube'].filter(x => x !== s[1])), 'Picture the object. Is it round all over? Does it have flat faces?', `${s[0][0].toUpperCase() + s[0].slice(1)} is shaped like a ${s[1]}.`); }}
+];
+
+/* ===== Grade 1 ===== */
+K12M['1'] = [
+  {id:'m1_add20', t:'Add within 20', std:'1.OA.6',
+    learn:'Use what you know. Make a ten: 8 + 5 is 8 + 2 + 3, which is 10 + 3 = 13. Doubles help too: 6 + 6 = 12, so 6 + 7 is one more, 13.',
+    ex:'9 + 4: take 1 from the 4 to make 10. 10 + 3 = 13.',
+    gen(){ const a = KR(2, 12), b = KR(2, 20 - a), s = a + b; return k12MC(`${a} + ${b} = ?`, s, kNear(s, 2, 0), 'Try making a ten first, or use a double you know.', `${a} + ${b} = ${s}.`); }},
+  {id:'m1_sub20', t:'Subtract within 20', std:'1.OA.6',
+    learn:'Think addition to subtract. For 13 − 5, ask "5 plus what makes 13?" 5 + 8 = 13, so 13 − 5 = 8. You can also count back.',
+    ex:'15 − 6: 6 + 9 = 15, so 15 − 6 = 9.',
+    gen(){ const a = KR(10, 20), b = KR(2, 9), r = a - b; return k12MC(`${a} − ${b} = ?`, r, kNear(r, 2, 0).concat([a + b]), `Ask: ${b} plus what makes ${a}?`, `${b} + ${r} = ${a}, so ${a} − ${b} = ${r}.`); }},
+  {id:'m1_missing', t:'Find the missing number', std:'1.OA.8',
+    learn:'A box or ? stands for a missing number. To solve 7 + ? = 12, count up from 7 to 12, or subtract: 12 − 7 = 5.',
+    ex:'6 + ? = 10. Count up 7, 8, 9, 10: that is 4. So ? = 4.',
+    gen(){ const a = KR(1, 10), c = KR(a + 1, 20), m = c - a; return Math.random() < .6 ? k12MC(`${a} + ? = ${c}`, m, kNear(m, 2, 0).concat([c + a]), `Count up from ${a} to ${c}.`, `${a} + ${m} = ${c}.`) : k12MC(`${c} − ? = ${a}`, m, kNear(m, 2, 0).concat([c + a]), `What do you take from ${c} to get ${a}?`, `${c} − ${m} = ${a}.`); }},
+  {id:'m1_tens', t:'Tens and ones', std:'1.NBT.2',
+    learn:'In a two-digit number, the left digit tells how many tens and the right digit tells how many ones. 47 is 4 tens and 7 ones.',
+    ex:'6 tens and 2 ones = 62.',
+    gen(){ const n = KR(11, 99), t = Math.floor(n / 10), o = n % 10, k = KR(1, 3);
+      if (k === 1) return k12MC(`How many tens are in ${n}?`, t, [o, n, t + 1].concat(kNear(t, 2, 0)), 'The left digit tells the tens.', `${n} is ${t} tens and ${o} ones.`);
+      if (k === 2) return k12MC(`How many ones are in ${n}?`, o, [t, n, o + 1].concat(kNear(o, 2, 0)), 'The right digit tells the ones.', `${n} is ${t} tens and ${o} ones.`);
+      return k12MC(`${t} tens and ${o} ones make what number?`, n, [o * 10 + t, t + o, n + 10], 'Write the tens digit first, then the ones digit.', `${t} tens = ${t * 10}, plus ${o} ones = ${n}.`); }},
+  {id:'m1_compare', t:'Compare two-digit numbers', std:'1.NBT.3',
+    learn:'Compare the tens first. The number with more tens is greater. If the tens are the same, compare the ones. > means greater than, < means less than, and = means equal. The open side faces the bigger number.',
+    ex:'53 ? 49: 5 tens is more than 4 tens, so 53 > 49.',
+    gen(){ const a = KR(10, 99), b = Math.random() < .15 ? a : KR(10, 99), r = a > b ? '>' : a < b ? '<' : '=';
+      return k12MC(`Which sign makes this true?  ${a}  ?  ${b}`, r, ['>', '<', '='].filter(x => x !== r), 'Compare the tens digits first, then the ones.', `${a} ${r} ${b}. ${r === '=' ? 'They are the same number.' : `${Math.max(a, b)} is greater than ${Math.min(a, b)}.`}`, {keep:true}); }},
+  {id:'m1_ten_more', t:'10 more and 10 less', std:'1.NBT.5',
+    learn:'Adding 10 makes the tens digit go up by 1. Taking away 10 makes the tens digit go down by 1. The ones digit stays the same.',
+    ex:'10 more than 34 is 44. 10 less than 34 is 24.',
+    gen(){ const more = Math.random() < .5, n = more ? KR(10, 89) : KR(20, 99), r = more ? n + 10 : n - 10;
+      return k12MC(`What is 10 ${more ? 'more' : 'less'} than ${n}?`, r, [more ? n + 1 : n - 1, more ? n - 10 : n + 10, more ? n + 100 : n - 1], 'Change only the tens digit, by 1.', `The tens digit goes ${more ? 'up' : 'down'} by 1: ${r}.`); }},
+  {id:'m1_add100', t:'Add tens and ones within 100', std:'1.NBT.4',
+    learn:'Add tens to tens and ones to ones. If the ones make 10 or more, make a new ten.',
+    ex:'36 + 7: 6 + 7 = 13, that is 1 ten and 3 ones. 3 tens + 1 ten = 4 tens. 36 + 7 = 43.',
+    gen(){ const a = KR(10, 85); let b, s; if (Math.random() < .5) { b = KR(1, 9); } else { b = 10 * KR(1, Math.max(1, Math.floor((99 - a) / 10))); } s = a + b; if (s > 100) { b = 100 - a; s = 100; }
+      return k12MC(`${a} + ${b} = ?`, s, kNear(s, 2, 0).concat([s + 10, s - 10]), 'Add the ones, then the tens. Make a new ten if you need to.', `${a} + ${b} = ${s}.`); }},
+  {id:'m1_time', t:'Tell time to the hour and half hour', std:'1.MD.3',
+    learn:'The short hand is the hour hand. The long hand is the minute hand. When the long hand points to 12, it is o\'clock (like 3:00). When it points to 6, it is half past (like 3:30).',
+    ex:'Short hand on 7, long hand on 12: 7:00.',
+    gen(){ const h = KR(1, 12), m = KP([0, 30]), r = kTime(h, m), alt = m === 0 ? kTime(h, 30) : kTime(h, 0), nx = h % 12 + 1;
+      return k12MC('What time does the clock show?', r, [alt, kTime(nx, m), m === 30 ? kTime(nx, 30) : kTime(12, h * 5 % 60 === 0 ? 0 : 30)], 'Look at the short hand for the hour. Is the long hand on 12 or on 6?', `The hour hand ${m === 0 ? `points to ${h}` : `is halfway past ${h}`} and the minute hand points to ${m === 0 ? 12 : 6}, so it is ${r}.`, {pic:kClock(h, m)}); }},
+  {id:'m1_story', t:'Word problems within 20', std:'1.OA.1',
+    learn:'Read the story. Ask: are things joining together (add) or going away (subtract)? Draw a picture or use your fingers to show it.',
+    ex:'Ana had 9 shells. She found 4 more. 9 + 4 = 13 shells.',
+    gen(){ const n = kName(), k = KR(1, 3);
+      if (k === 1) { const a = KR(3, 12), b = KR(2, 20 - a); return k12MC(`${n} had ${a} stickers. A friend gave ${n} ${b} more. How many stickers does ${n} have now?`, a + b, kNear(a + b, 2, 0).concat([a - b]), 'More are joining, so add.', `${a} + ${b} = ${a + b} stickers.`); }
+      if (k === 2) { const a = KR(8, 20), b = KR(2, a - 2); return k12MC(`There were ${a} birds on a fence. ${b} flew away. How many birds are still on the fence?`, a - b, kNear(a - b, 2, 0).concat([a + b]), 'Some went away, so subtract.', `${a} − ${b} = ${a - b} birds.`); }
+      const a = KR(2, 9), b = KR(a + 1, 15); return k12MC(`${n} has ${a} crayons. Jay has ${b} crayons. How many more crayons does Jay have?`, b - a, kNear(b - a, 2, 0).concat([a + b]), 'Compare: subtract the smaller number from the bigger one.', `${b} − ${a} = ${b - a}. Jay has ${b - a} more.`); }}
+];
+
+/* ===== Grade 2 ===== */
+K12M['2'] = [
+  {id:'m2_add100', t:'Add within 100', std:'2.NBT.5',
+    learn:'Add the ones first. If they make 10 or more, regroup: trade 10 ones for 1 ten. Then add the tens.',
+    ex:'48 + 27: 8 + 7 = 15, write 5 and carry 1 ten. 4 + 2 + 1 = 7 tens. 48 + 27 = 75.',
+    gen(){ const a = KR(15, 79), b = KR(11, 99 - a), s = a + b; return kTy(`${a} + ${b} = ?`, s, 'Add the ones first. Did they make a new ten?', `${a} + ${b} = ${s}.`); }},
+  {id:'m2_sub100', t:'Subtract within 100', std:'2.NBT.5',
+    learn:'Subtract the ones first. If there are not enough ones, regroup: break 1 ten into 10 ones. Then subtract the tens. Check by adding back.',
+    ex:'62 − 28: 2 is less than 8, so make 62 into 5 tens and 12 ones. 12 − 8 = 4, 5 − 2 = 3. Answer 34. Check: 34 + 28 = 62.',
+    gen(){ const a = KR(30, 99), b = KR(11, a - 5), r = a - b; return kTy(`${a} − ${b} = ?`, r, 'Are there enough ones? If not, break a ten into 10 ones.', `${a} − ${b} = ${r}. Check: ${r} + ${b} = ${a}.`); }},
+  {id:'m2_place', t:'Hundreds, tens and ones', std:'2.NBT.1',
+    learn:'A three-digit number has hundreds, tens and ones. In 586, the 5 means 5 hundreds (500), the 8 means 8 tens (80) and the 6 means 6 ones. So 586 = 500 + 80 + 6.',
+    ex:'The 4 in 742 means 4 tens, which is 40.',
+    gen(){ const n = KR(101, 999), d = String(n).split('').map(Number), p = KR(0, 2), v = [100, 10, 1][p];
+      if (Math.random() < .3) return k12MC(`Which shows ${n} in expanded form?`, `${d[0] * 100} + ${d[1] * 10} + ${d[2]}`, [`${d[0]} + ${d[1]} + ${d[2]}`, `${d[0] * 100} + ${d[1]} + ${d[2] * 10}`, `${d[0] * 10} + ${d[1] * 10} + ${d[2]}`], 'Write the value of each digit and add them.', `${n} = ${d[0] * 100} + ${d[1] * 10} + ${d[2]}.`);
+      if (d[p] === 0) return this.gen();
+      return k12MC(`What is the value of the digit ${d[p]} in ${n}?`, d[p] * v, [d[p], d[p] * (v === 100 ? 10 : 100), d[p] * (v === 1 ? 10 : 1)], 'Which place is the digit in: hundreds, tens or ones?', `The ${d[p]} is in the ${['hundreds', 'tens', 'ones'][p]} place, so it is worth ${d[p] * v}.`); }},
+  {id:'m2_skip', t:'Skip count by 5s, 10s and 100s', std:'2.NBT.2',
+    learn:'Skip counting means adding the same number each time. By 5s: 5, 10, 15, 20. By 10s: 10, 20, 30. By 100s: 100, 200, 300.',
+    ex:'35, 40, 45, ... next is 50.',
+    gen(){ const by = KP([5, 10, 100]), s = by * KR(1, by === 100 ? 6 : 15), seq = [s, s + by, s + 2 * by];
+      return k12MC(`Skip count: ${seq.join(', ')}, ... What comes next?`, s + 3 * by, [s + 3 * by + 1, s + 4 * by, s + 2 * by + 1].concat([s + 3 * by - by / 5 * 2]), `What number is added each time?`, `Each number is ${by} more. ${s + 2 * by} + ${by} = ${s + 3 * by}.`); }},
+  {id:'m2_add1000', t:'Add and subtract within 1,000', std:'2.NBT.7',
+    learn:'Line up the hundreds, tens and ones. Work from the ones to the hundreds, regrouping when you need to.',
+    ex:'345 + 218: 5 + 8 = 13 (write 3, carry 1), 4 + 1 + 1 = 6, 3 + 2 = 5. Answer 563.',
+    gen(){ if (Math.random() < .5) { const a = KR(100, 799), b = KR(100, 999 - a); return kTy(`${a} + ${b} = ?`, a + b, 'Add ones, then tens, then hundreds.', `${a} + ${b} = ${a + b}.`); }
+      const a = KR(300, 999), b = KR(100, a - 50); return kTy(`${a} − ${b} = ?`, a - b, 'Subtract ones, then tens, then hundreds. Regroup if a digit on top is too small.', `${a} − ${b} = ${a - b}. Check: ${a - b} + ${b} = ${a}.`); }},
+  {id:'m2_evenodd', t:'Even and odd numbers', std:'2.OA.3',
+    learn:'An even number can be split into two equal groups, or into pairs with none left over. Even numbers end in 0, 2, 4, 6 or 8. Odd numbers end in 1, 3, 5, 7 or 9.',
+    ex:'14 is even: 7 + 7 = 14. 15 is odd: one is left over.',
+    gen(){ const n = KR(1, 20), r = n % 2 ? 'odd' : 'even'; return k12MC(`Is ${n} even or odd?`, r, [r === 'odd' ? 'even' : 'odd'], 'Can you make pairs with none left over?', r === 'even' ? `${n} = ${n / 2} + ${n / 2}, two equal groups, so it is even.` : `${n} makes ${(n - 1) / 2} pairs with 1 left over, so it is odd.`, {keep:true, pic:`<div class="k12-pic" role="img" aria-label="${n} dots in pairs">${kEm('🟣', n)}</div>`}); }},
+  {id:'m2_money', t:'Count coins', std:'2.MD.8',
+    learn:'A quarter is 25¢, a dime is 10¢, a nickel is 5¢ and a penny is 1¢. Count the coins worth the most first, then count on.',
+    ex:'1 quarter, 2 dimes and 3 pennies: 25, 35, 45, 46, 47, 48. That is 48¢.',
+    gen(){ let q, d, n, p, t; do { q = KR(0, 3); d = KR(0, 4); n = KR(0, 3); p = KR(0, 4); t = 25 * q + 10 * d + 5 * n + p; } while (t < 6 || t > 99 || (q + d + n + p) < 2);
+      const part = [[q, 'quarter'], [d, 'dime'], [n, 'nickel'], [p, 'penny']].filter(x => x[0]).map(([c, w]) => `${c} ${c === 1 ? w : w === 'penny' ? 'pennies' : w + 's'}`);
+      return k12MC(`How much money is ${part.join(', ')}?`, t + '¢', [(q + d + n + p) + '¢', (t + 5) + '¢', (t - 10 > 0 ? t - 10 : t + 10) + '¢', (t + 1) + '¢'], 'Start with the quarters, then dimes, then nickels, then pennies.', `${part.join(' + ')} = ${t}¢.`); }},
+  {id:'m2_time5', t:'Tell time to 5 minutes', std:'2.MD.7',
+    learn:'The minute hand moves 5 minutes from one number to the next. Count by 5s from the 12. The hour is the number the short hand has just passed.',
+    ex:'Long hand on 4 means 20 minutes. Short hand just past 9 means 9:20.',
+    gen(){ const h = KR(1, 12), m = 5 * KR(1, 11), r = kTime(h, m), nx = h % 12 + 1;
+      return k12MC('What time does the clock show?', r, [kTime(h, (m / 5) % 12 === 0 ? 0 : m / 5 * 1), kTime(nx, m), kTime(h, (m + 5) % 60), kTime(m / 5 === 0 ? 12 : m / 5, h * 5 % 60)], 'Count by 5s from 12 to the long hand. The short hand shows the hour it has passed.', `The minute hand is on the ${m / 5}, and ${m / 5} × 5 = ${m} minutes. The hour hand has passed ${h}. So it is ${r}.`, {pic:kClock(h, m)}); }},
+  {id:'m2_arrays', t:'Arrays and equal rows', std:'2.OA.4',
+    learn:'An array is objects in equal rows. Add the rows to find the total. 3 rows of 4 is 4 + 4 + 4 = 12.',
+    ex:'2 rows of 5 dots: 5 + 5 = 10 dots.',
+    gen(){ const r = KR(2, 5), c = KR(2, 5); return k12MC(`There are ${r} rows with ${c} in each row. How many in all?`, r * c, [r + c, r * c + c, r * c - 1].concat(kNear(r * c, 2, 1)), `Add ${c} again for each row: ${Array(r).fill(c).join(' + ')}.`, `${Array(r).fill(c).join(' + ')} = ${r * c}.`, {pic:kArray(r, c)}); }},
+  {id:'m2_story', t:'Word problems within 100', std:'2.OA.1',
+    learn:'Read the whole problem. Find what you know and what you need. Some problems take two steps: solve the first part, then use that answer.',
+    ex:'A class has 24 pencils and buys 30 more, then gives away 12. 24 + 30 = 54, 54 − 12 = 42 pencils.',
+    gen(){ const [a1, b1] = kTwo(), k = KR(1, 3);
+      if (k === 1) { const a = KR(20, 60), b = KR(10, 99 - a); return kTy(`${a1} read ${a} pages on Monday and ${b} pages on Tuesday. How many pages in all?`, a + b, 'In all means add.', `${a} + ${b} = ${a + b} pages.`); }
+      if (k === 2) { const a = KR(40, 99), b = KR(11, a - 10); return kTy(`A store had ${a} balloons. It sold ${b}. How many balloons are left?`, a - b, 'Sold means they are gone. Subtract.', `${a} − ${b} = ${a - b} balloons.`); }
+      const a = KR(20, 50), b = KR(10, 30), c = KR(5, Math.min(30, a + b - 5)); return kTy(`${b1} had ${a} marbles. ${b1} won ${b} more, then gave ${c} to ${a1}. How many marbles does ${b1} have now?`, a + b - c, 'Two steps: first add what was won, then subtract what was given away.', `${a} + ${b} = ${a + b}, then ${a + b} − ${c} = ${a + b - c} marbles.`); }}
+];
+
+/* ===== Grade 3 ===== */
+K12M['3'] = [
+  {id:'m3_mult', t:'Multiplication facts', std:'3.OA.7',
+    learn:'Multiplying is adding equal groups. 4 × 3 means 4 groups of 3: 3 + 3 + 3 + 3 = 12. You can switch the order: 4 × 3 = 3 × 4. Tricks: × 2 is a double, × 5 ends in 0 or 5, × 10 adds a zero, × 9: the digits add to 9.',
+    ex:'6 × 7 = 42. Think 5 × 7 = 35, plus one more 7 = 42.',
+    gen(){ const a = KR(2, 10), b = KR(2, 10); return kTy(`${a} × ${b} = ?`, a * b, `Think of ${a} groups of ${b}. Use a fact you know and add or take away a group.`, `${a} × ${b} = ${a * b}.`); }},
+  {id:'m3_div', t:'Division facts', std:'3.OA.7',
+    learn:'Division splits a total into equal groups. 20 ÷ 4 asks "4 times what is 20?" Since 4 × 5 = 20, 20 ÷ 4 = 5. Every division fact has a matching multiplication fact.',
+    ex:'36 ÷ 6: 6 × 6 = 36, so 36 ÷ 6 = 6.',
+    gen(){ const b = KR(2, 10), q = KR(2, 10); return kTy(`${b * q} ÷ ${b} = ?`, q, `Ask: ${b} times what number makes ${b * q}?`, `${b} × ${q} = ${b * q}, so ${b * q} ÷ ${b} = ${q}.`); }},
+  {id:'m3_story', t:'Equal groups word problems', std:'3.OA.3',
+    learn:'Look for equal groups. If you know the number of groups and how many in each, multiply. If you know the total and need to share it equally, divide.',
+    ex:'5 bags with 6 apples each: 5 × 6 = 30 apples. 30 apples shared by 5 friends: 30 ÷ 5 = 6 each.',
+    gen(){ const n = kName(), a = KR(3, 9), b = KR(3, 9), k = KR(1, 3);
+      if (k === 1) return kTy(`${n} has ${a} boxes of crayons. Each box holds ${b} crayons. How many crayons in all?`, a * b, 'Equal groups: multiply the number of boxes by how many are in each.', `${a} × ${b} = ${a * b} crayons.`);
+      if (k === 2) return kTy(`${a * b} students sit at ${a} tables. Each table has the same number of students. How many sit at each table?`, b, 'Share the total equally: divide.', `${a * b} ÷ ${a} = ${b} students at each table.`);
+      return kTy(`A garden has ${a} rows of plants with ${b} plants in each row. How many plants are there?`, a * b, 'Rows of the same size make an array. Multiply.', `${a} × ${b} = ${a * b} plants.`); }},
+  {id:'m3_twostep', t:'Two-step word problems', std:'3.OA.8',
+    learn:'Solve one step at a time. Write what you found after step one, then use it in step two. Check: does the answer make sense?',
+    ex:'4 packs of 6 juice boxes, and 5 are drunk: 4 × 6 = 24, 24 − 5 = 19 left.',
+    gen(){ const n = kName(), a = KR(3, 8), b = KR(4, 9), c = KR(2, 15), k = KR(1, 2);
+      if (k === 1) return kTy(`${n} buys ${a} packs of stickers with ${b} stickers in each pack, then gives away ${c}. How many stickers are left?`, a * b - c, 'Step 1: multiply to find all the stickers. Step 2: subtract the ones given away.', `${a} × ${b} = ${a * b}, then ${a * b} − ${c} = ${a * b - c}.`);
+      const t = a * b; return kTy(`A class has ${t} pencils. They put them in ${a} equal cups, then add ${c} more pencils to one cup. How many pencils are in that cup now?`, b + c, 'Step 1: divide to find how many in each cup. Step 2: add the extra pencils.', `${t} ÷ ${a} = ${b}, then ${b} + ${c} = ${b + c}.`); }},
+  {id:'m3_round', t:'Round to the nearest 10 or 100', std:'3.NBT.1',
+    learn:'Look at the digit to the right of the place you are rounding to. If it is 5 or more, round up. If it is 4 or less, round down. The digits after become zeros.',
+    ex:'Round 347 to the nearest 10: the ones digit is 7, so round up to 350. To the nearest 100: the tens digit is 4, so round down to 300.',
+    gen(){ const n = KR(101, 999), p = KP([10, 100]), r = Math.round(n / p) * p, lo = Math.floor(n / p) * p, hi = lo + p;
+      return k12MC(`Round ${n} to the nearest ${p}.`, r, [r === lo ? hi : lo, Math.round(n / (p === 10 ? 100 : 10)) * (p === 10 ? 100 : 10), n], `Look at the ${p === 10 ? 'ones' : 'tens'} digit. 5 or more rounds up.`, `The ${p === 10 ? 'ones' : 'tens'} digit is ${p === 10 ? n % 10 : Math.floor(n / 10) % 10}, so ${n} rounds ${r > n ? 'up' : 'down'} to ${r}.`); }},
+  {id:'m3_tens', t:'Multiply by multiples of 10', std:'3.NBT.3',
+    learn:'To multiply by 20, 30, 40 and so on, multiply by the digit, then multiply by 10 (add a zero). 4 × 30 = 4 × 3 tens = 12 tens = 120.',
+    ex:'7 × 50: 7 × 5 = 35, so 7 × 50 = 350.',
+    gen(){ const a = KR(2, 9), b = 10 * KR(2, 9); return kTy(`${a} × ${b} = ?`, a * b, `Multiply ${a} × ${b / 10}, then add a zero.`, `${a} × ${b / 10} = ${a * b / 10}, so ${a} × ${b} = ${a * b}.`); }},
+  {id:'m3_frac', t:'Understand fractions', std:'3.NF.1',
+    learn:'A fraction names equal parts of a whole. The bottom number (denominator) tells how many equal parts the whole is cut into. The top number (numerator) tells how many parts you are talking about.',
+    ex:'A bar cut into 4 equal parts with 3 shaded shows 3/4.',
+    gen(){ const d = KP([2, 3, 4, 6, 8]), k = KR(1, d - 1); return k12MC('What fraction of the bar is shaded?', `${k}/${d}`, [`${d - k}/${d}`, `${d}/${k}`, `${k}/${d + 1}`, `1/${d}`], 'Count all the equal parts for the bottom number. Count the shaded parts for the top number.', `There are ${d} equal parts and ${k} are shaded, so ${k}/${d} is shaded.`, {pic:kBar(d, k)}); }},
+  {id:'m3_fcompare', t:'Compare fractions', std:'3.NF.3d',
+    learn:'Same bottom number: more parts is bigger, so 5/8 > 3/8. Same top number: bigger pieces win, so 1/3 > 1/6 because cutting into fewer parts makes each part bigger.',
+    ex:'2/4 ? 2/6: same top number; fourths are bigger than sixths, so 2/4 > 2/6.',
+    gen(){ let a, b, c, d; if (Math.random() < .5) { d = b = KP([3, 4, 6, 8]); a = KR(1, d - 1); c = KR(1, d - 1); } else { a = c = KR(1, 3); b = KP([2, 3, 4, 6, 8].filter(x => x > a)); d = KP([2, 3, 4, 6, 8].filter(x => x > a)); }
+      const v = a / b - c / d, r = Math.abs(v) < 1e-9 ? '=' : v > 0 ? '>' : '<';
+      return k12MC(`Which sign makes this true?  ${a}/${b}  ?  ${c}/${d}`, r, ['>', '<', '='].filter(x => x !== r), b === d ? 'Same bottom number: compare the top numbers.' : 'Same top number: fewer parts means bigger pieces.', `${a}/${b} ${r} ${c}/${d}. ${b === d ? (r === '=' ? 'They have the same number of parts.' : `${Math.max(a, c)} parts is more than ${Math.min(a, c)} parts.`) : (r === '=' ? 'They are the same.' : `${Math.min(b, d)} equal parts makes bigger pieces than ${Math.max(b, d)}.`)}`, {keep:true}); }},
+  {id:'m3_area', t:'Area of rectangles', std:'3.MD.7',
+    learn:'Area is how many unit squares cover a shape. For a rectangle, multiply the length by the width. Area is measured in square units.',
+    ex:'A rectangle 6 units long and 3 units wide has area 6 × 3 = 18 square units.',
+    gen(){ const l = KR(2, 10), w = KR(2, 9); return k12MC(`A rectangle is ${l} units long and ${w} units wide. What is its area?`, `${l * w} square units`, [`${2 * (l + w)} square units`, `${l + w} square units`, `${l * w + l} square units`], 'Area of a rectangle = length × width.', `${l} × ${w} = ${l * w} square units. (Adding all the sides, ${2 * (l + w)}, would be the perimeter.)`); }},
+  {id:'m3_perim', t:'Perimeter', std:'3.MD.8',
+    learn:'Perimeter is the distance all the way around a shape. Add the lengths of all the sides. For a rectangle, that is length + width + length + width.',
+    ex:'A 5 by 3 rectangle: 5 + 3 + 5 + 3 = 16 units.',
+    gen(){ if (Math.random() < .6) { const l = KR(2, 12), w = KR(2, 10); return k12MC(`What is the perimeter of a rectangle ${l} cm long and ${w} cm wide?`, `${2 * (l + w)} cm`, [`${l * w} cm`, `${l + w} cm`, `${2 * l + w} cm`], 'Add all four sides.', `${l} + ${w} + ${l} + ${w} = ${2 * (l + w)} cm.`); }
+      const s = [KR(3, 12), KR(3, 12), KR(3, 12)]; while (s[0] + s[1] <= s[2] || s[0] + s[2] <= s[1] || s[1] + s[2] <= s[0]) s[2] = KR(3, 12); const p = s[0] + s[1] + s[2];
+      return k12MC(`A triangle has sides ${s.join(' m, ')} m. What is its perimeter?`, `${p} m`, [`${p + 2} m`, `${p - 1} m`, `${s[0] * s[1]} m`], 'Add the three sides.', `${s.join(' + ')} = ${p} m.`); }},
+  {id:'m3_elapsed', t:'Elapsed time', std:'3.MD.1',
+    learn:'Elapsed time is how much time passes. Count on from the start: first to the next hour, then the rest of the minutes.',
+    ex:'Start 2:40, 35 minutes later: 20 minutes gets to 3:00, then 15 more is 3:15.',
+    gen(){ const h = KR(1, 11), m = 5 * KR(0, 11), add = 5 * KR(3, 18), t = h * 60 + m + add, eh = Math.floor(t / 60), em = t % 60, H = ((eh - 1) % 12) + 1, r = kTime(H, em);
+      const wrong = [kTime(H, (em + 10) % 60), kTime(((eh) % 12) + 1, em), kTime(h, (m + add) % 60 === em ? (em + 5) % 60 : em)];
+      return k12MC(`A movie starts at ${kTime(h, m)} and lasts ${add} minutes. What time does it end?`, r, wrong, 'Count on to the next hour first, then add the minutes that are left.', `${kTime(h, m)} plus ${add} minutes is ${r}.`); }}
+];
+
+/* ===== Grade 4 ===== */
+K12M['4'] = [
+  {id:'m4_mult', t:'Multiply multi-digit numbers', std:'4.NBT.5',
+    learn:'Break numbers into place values and multiply each part (an area model), then add. For 2-digit by 2-digit, multiply by the ones, then by the tens, then add the partial products.',
+    ex:'23 × 14 = 23 × 10 + 23 × 4 = 230 + 92 = 322.',
+    gen(){ if (Math.random() < .5) { const a = KR(1000, 9999), b = KR(2, 9); return kTy(`${a} × ${b} = ?`, a * b, `Multiply each place value by ${b}, starting with the ones, and regroup.`, `${kN(a)} × ${b} = ${kN(a * b)}.`); }
+      const a = KR(11, 99), b = KR(11, 99); return kTy(`${a} × ${b} = ?`, a * b, `Find ${a} × ${b % 10} and ${a} × ${b - b % 10}, then add them.`, `${a} × ${b % 10} = ${a * (b % 10)} and ${a} × ${b - b % 10} = ${a * (b - b % 10)}; ${a * (b % 10)} + ${a * (b - b % 10)} = ${kN(a * b)}.`); }},
+  {id:'m4_div', t:'Divide with remainders', std:'4.NBT.6',
+    learn:'Divide one place at a time: divide, multiply, subtract, bring down. Whatever is left that is smaller than the divisor is the remainder (R).',
+    ex:'87 ÷ 4: 4 × 21 = 84, and 87 − 84 = 3. So 87 ÷ 4 = 21 R 3.',
+    gen(){ const b = KR(3, 9), q = KR(12, 999), r = KR(0, b - 1), a = b * q + r; const s = (x, y) => y ? `${x} R ${y}` : String(x);
+      return k12MC(`${kN(a)} ÷ ${b} = ?`, s(q, r), [s(q + 1, r), s(q, (r + 1) % b), s(q - 1, r + b > b - 1 ? r : r + b), s(q * 10, r)], 'Divide, multiply, subtract, bring down. The remainder must be smaller than the divisor.', `${b} × ${q} = ${kN(b * q)}, and ${kN(a)} − ${kN(b * q)} = ${r}. So the answer is ${s(q, r)}.`); }},
+  {id:'m4_equiv', t:'Equivalent fractions', std:'4.NF.1',
+    learn:'Multiply (or divide) the top and the bottom by the same number to get an equal fraction. 2/3 = 4/6 = 6/9, because each is cut into more pieces but the same amount is shaded.',
+    ex:'3/4 = ?/12: 4 × 3 = 12, so multiply the top by 3 too. 3/4 = 9/12.',
+    gen(){ const d = KR(2, 6), n = KR(1, d - 1), k = KR(2, 5); return k12MC(`Which fraction is equal to ${n}/${d}?`, `${n * k}/${d * k}`, [`${n + k}/${d + k}`, `${n * k}/${d}`, `${n}/${d * k}`, `${n * k + 1}/${d * k}`], 'Multiply the top AND the bottom by the same number.', `${n} × ${k} = ${n * k} and ${d} × ${k} = ${d * k}, so ${n}/${d} = ${n * k}/${d * k}.`); }},
+  {id:'m4_fadd', t:'Add and subtract fractions (same denominator)', std:'4.NF.3',
+    learn:'When the bottom numbers are the same, add or subtract the top numbers and keep the bottom number. The size of the pieces does not change.',
+    ex:'3/8 + 4/8 = 7/8. 5/6 − 2/6 = 3/6.',
+    gen(){ const d = KR(3, 12); if (Math.random() < .5) { const a = KR(1, d - 1), b = KR(1, d); return k12MC(`${a}/${d} + ${b}/${d} = ?`, `${a + b}/${d}`, [`${a + b}/${2 * d}`, `${a * b}/${d}`, `${a + b + 1}/${d}`], 'Add the top numbers. Keep the bottom number the same.', `${a} + ${b} = ${a + b} parts of size 1/${d}: ${a + b}/${d}.`); }
+      const a = KR(2, d), b = KR(1, a - 1); return k12MC(`${a}/${d} − ${b}/${d} = ?`, `${a - b}/${d}`, [`${a - b}/${2 * d}`, `${a + b}/${d}`, `${a - b + 1}/${d}`], 'Subtract the top numbers. Keep the bottom number the same.', `${a} − ${b} = ${a - b}, so the answer is ${a - b}/${d}.`); }},
+  {id:'m4_fwhole', t:'Multiply a fraction by a whole number', std:'4.NF.4',
+    learn:'A whole number times a fraction is repeated addition. 3 × 2/5 = 2/5 + 2/5 + 2/5 = 6/5. Multiply the whole number by the top number and keep the bottom number.',
+    ex:'4 × 3/8 = 12/8.',
+    gen(){ const d = KR(3, 10), n = KR(1, d - 1), w = KR(2, 6); return k12MC(`${w} × ${n}/${d} = ?`, `${w * n}/${d}`, [`${w * n}/${w * d}`, `${n}/${w * d}`, `${w + n}/${d}`], 'Multiply the whole number by the top number only.', `${w} × ${n} = ${w * n}, so ${w} × ${n}/${d} = ${w * n}/${d}.`); }},
+  {id:'m4_decfrac', t:'Decimals and fractions', std:'4.NF.6',
+    learn:'Tenths and hundredths can be written as fractions or decimals. 7/10 = 0.7 (seven tenths). 45/100 = 0.45 (forty-five hundredths). The first place after the decimal point is tenths, the second is hundredths.',
+    ex:'0.06 is 6 hundredths, or 6/100.',
+    gen(){ if (Math.random() < .5) { const n = KR(1, 99), r = n < 10 ? '0.0' + n : '0.' + String(n).replace(/0$/, ''); return k12MC(`Write ${n}/100 as a decimal.`, r, [n < 10 ? '0.' + n : String(n / 10), String(n), '0.' + String(n).padStart(3, '0')], 'Hundredths use two places after the decimal point.', `${n}/100 is ${n} hundredths: ${r}.`); }
+      const n = KR(1, 9); return k12MC(`Write 0.${n} as a fraction.`, `${n}/10`, [`${n}/100`, `1/${n}`, `${n}/1`], 'One place after the decimal point is tenths.', `0.${n} is ${n} tenths: ${n}/10.`); }},
+  {id:'m4_deccomp', t:'Compare decimals', std:'4.NF.7',
+    learn:'Line up the decimal points and compare place by place: ones, then tenths, then hundredths. It helps to write 0.5 as 0.50 so both have the same number of places.',
+    ex:'0.5 ? 0.45: 0.50 > 0.45, because 5 tenths beats 4 tenths.',
+    gen(){ let a = KR(1, 99), b = KR(1, 99); if (Math.random() < .3) b = a; const f = x => x % 10 === 0 ? '0.' + x / 10 : '0.' + String(x).padStart(2, '0'), r = a > b ? '>' : a < b ? '<' : '=';
+      return k12MC(`Which sign makes this true?  ${f(a)}  ?  ${f(b)}`, r, ['>', '<', '='].filter(x => x !== r), 'Write both with two decimal places, then compare.', `${(a / 100).toFixed(2)} ${r} ${(b / 100).toFixed(2)}.`, {keep:true}); }},
+  {id:'m4_factors', t:'Factors, multiples and primes', std:'4.OA.4',
+    learn:'Factors are numbers that multiply to make a number: the factors of 12 are 1, 2, 3, 4, 6 and 12. A prime number has exactly two factors, 1 and itself (like 7). A composite number has more than two. 1 is neither prime nor composite.',
+    ex:'Is 21 prime? 3 × 7 = 21, so 21 is composite.',
+    gen(){ const n = KR(4, 100), fs = []; for (let i = 1; i <= n; i++) if (n % i === 0) fs.push(i);
+      if (Math.random() < .5) { const r = fs.length === 2 ? 'prime' : 'composite'; return k12MC(`Is ${n} prime or composite?`, r, [r === 'prime' ? 'composite' : 'prime'], 'Try dividing by 2, 3, 5 and 7. Does anything besides 1 and the number itself divide evenly?', fs.length === 2 ? `${n} has only two factors, 1 and ${n}, so it is prime.` : `${n} has factors ${fs.join(', ')}, so it is composite.`, {keep:true}); }
+      const mid = fs.filter(x => x > 1 && x < n); if (!mid.length) return this.gen(); const f = KP(mid), non = []; for (let i = 2; i < 13; i++) if (n % i) non.push(i);
+      return k12MC(`Which number is a factor of ${n}?`, f, KSH(non), `A factor divides ${n} with no remainder.`, `${n} ÷ ${f} = ${n / f}, so ${f} is a factor of ${n}.`); }},
+  {id:'m4_roundbig', t:'Round large numbers', std:'4.NBT.3',
+    learn:'Find the place you are rounding to. Look one digit to the right: 5 or more rounds up, 4 or less rounds down. Every digit after the rounding place becomes 0.',
+    ex:'Round 46,382 to the nearest thousand: the hundreds digit is 3, so round down to 46,000.',
+    gen(){ const n = KR(1000, 999999), p = KP([10, 100, 1000, 10000]), r = Math.round(n / p) * p, lo = Math.floor(n / p) * p, nm = {10:'ten', 100:'hundred', 1000:'thousand', 10000:'ten thousand'};
+      return k12MC(`Round ${kN(n)} to the nearest ${nm[p]}.`, kN(r), [kN(r === lo ? lo + p : lo), kN(Math.round(n / (p * 10)) * p * 10), kN(Math.floor(n / p) * p + p * 2)], `Look at the digit just to the right of the ${nm[p]}s place.`, `${kN(n)} rounded to the nearest ${nm[p]} is ${kN(r)}.`); }},
+  {id:'m4_angles', t:'Add and find angles', std:'4.MD.7',
+    learn:'Angles are measured in degrees (°). A right angle (square corner) is 90°. A straight line is 180°. When angles fit together, their measures add up: if two angles make a right angle, they add to 90°.',
+    ex:'Two angles make a straight line. One is 130°, so the other is 180° − 130° = 50°.',
+    gen(){ const right = Math.random() < .5, tot = right ? 90 : 180, a = right ? 5 * KR(2, 16) : 5 * KR(4, 32); return k12MC(`Two angles together make ${right ? 'a right angle (90°)' : 'a straight line (180°)'}. One angle is ${a}°. What is the other angle?`, `${tot - a}°`, [`${(right ? 180 : 90) - a > 0 ? (right ? 180 : 90) - a : tot - a + 10}°`, `${tot + a}°`, `${tot - a + 5}°`], `The two angles add up to ${tot}°.`, `${tot}° − ${a}° = ${tot - a}°.`); }},
+  {id:'m4_side', t:'Find a missing side with area or perimeter', std:'4.MD.3',
+    learn:'Area = length × width, so a missing side = area ÷ the side you know. Perimeter = 2 × (length + width), so half the perimeter minus the known side gives the missing side.',
+    ex:'Area 48 square feet and length 8 feet: width = 48 ÷ 8 = 6 feet.',
+    gen(){ const l = KR(3, 15), w = KR(2, 12); if (Math.random() < .5) return kTy(`A rectangle has an area of ${l * w} square feet. Its length is ${l} feet. What is its width, in feet?`, w, 'Divide the area by the length.', `${l * w} ÷ ${l} = ${w} feet.`);
+      return kTy(`A rectangle has a perimeter of ${2 * (l + w)} meters. Its length is ${l} meters. What is its width, in meters?`, w, 'Half the perimeter is length + width.', `Half of ${2 * (l + w)} is ${l + w}; ${l + w} − ${l} = ${w} meters.`); }}
+];
+
+/* ===== Grade 5 ===== */
+K12M['5'] = [
+  {id:'m5_mult', t:'Multiply multi-digit whole numbers', std:'5.NBT.5',
+    learn:'Use the standard algorithm: multiply the top number by each digit of the bottom number, shifting one place left for the tens digit, then add the partial products.',
+    ex:'324 × 26: 324 × 6 = 1,944 and 324 × 20 = 6,480. 1,944 + 6,480 = 8,424.',
+    gen(){ const a = KR(102, 999), b = KR(12, 99); return kTy(`${a} × ${b} = ?`, a * b, `Multiply ${a} by ${b % 10}, then by ${b - b % 10}, then add.`, `${a} × ${b % 10} = ${kN(a * (b % 10))}; ${a} × ${b - b % 10} = ${kN(a * (b - b % 10))}; total ${kN(a * b)}.`); }},
+  {id:'m5_div', t:'Divide by two-digit numbers', std:'5.NBT.6',
+    learn:'Estimate how many times the divisor fits, using rounding (for 23, think 20). Multiply, subtract, bring down, and repeat. Check by multiplying the quotient by the divisor.',
+    ex:'1,512 ÷ 24: 24 × 60 = 1,440, 1,512 − 1,440 = 72, 24 × 3 = 72. Answer 63.',
+    gen(){ const b = KR(11, 49), q = KR(12, 99); return kTy(`${kN(b * q)} ÷ ${b} = ?`, q, `Round ${b} to estimate. How many ${b}s fit in ${kN(b * q)}?`, `${b} × ${q} = ${kN(b * q)}, so the answer is ${q}.`); }},
+  {id:'m5_decadd', t:'Add and subtract decimals', std:'5.NBT.7',
+    learn:'Line up the decimal points. Fill empty places with zeros. Add or subtract like whole numbers, then bring the decimal point straight down.',
+    ex:'4.6 + 2.75: 4.60 + 2.75 = 7.35.',
+    gen(){ const a = KR(100, 9999), b = KR(10, 999); const add = Math.random() < .5 || a <= b; const r = add ? a + b : a - b;
+      return kTy(`${kDec(a, 2)} ${add ? '+' : '−'} ${kDec(b, 2)} = ?`, kDec(r, 2), 'Line up the decimal points and add zeros so both numbers have two decimal places.', `${(a / 100).toFixed(2)} ${add ? '+' : '−'} ${(b / 100).toFixed(2)} = ${(r / 100).toFixed(2)}.`); }},
+  {id:'m5_decmul', t:'Multiply decimals', std:'5.NBT.7',
+    learn:'Multiply as if there were no decimal points. Then count the decimal places in both factors and put that many places in the answer.',
+    ex:'0.6 × 0.4: 6 × 4 = 24; two decimal places in all, so 0.24.',
+    gen(){ if (Math.random() < .5) { const a = KR(2, 99), b = KR(2, 9); return k12MC(`${kDec(a, 1)} × ${b} = ?`, kDec(a * b, 1), [kDec(a * b, 2), String(a * b), kDec(a * b + b, 1)], 'Multiply the digits, then put back one decimal place.', `${a} × ${b} = ${a * b}; one decimal place gives ${kDec(a * b, 1)}.`); }
+      const a = KR(1, 9), b = KR(1, 9); return k12MC(`0.${a} × 0.${b} = ?`, kDec(a * b, 2), [kDec(a * b, 1), String(a * b), kDec(a * b, 3)], 'Count the decimal places in both numbers.', `${a} × ${b} = ${a * b}; two decimal places in all gives ${kDec(a * b, 2)}.`); }},
+  {id:'m5_fadd', t:'Add and subtract fractions (unlike denominators)', std:'5.NF.1',
+    learn:'Fractions must have the same denominator before you add or subtract. Find a common denominator (a multiple of both), rewrite each fraction, then add or subtract the tops. Simplify at the end.',
+    ex:'1/2 + 1/3 = 3/6 + 2/6 = 5/6.',
+    gen(){ const ds = [2, 3, 4, 5, 6, 8, 10, 12]; let b = KP(ds), d = KP(ds); while (d === b) d = KP(ds); const a = KR(1, b - 1), c = KR(1, d - 1), add = Math.random() < .55 || a / b <= c / d;
+      const L = klcm(b, d), n = add ? a * (L / b) + c * (L / d) : a * (L / b) - c * (L / d), r = kfr(n, L), op = add ? '+' : '−';
+      return k12MC(`${a}/${b} ${op} ${c}/${d} = ?`, r, [kfr(add ? a + c : Math.abs(a - c) || 1, b + d), kfr(add ? a + c : Math.abs(a - c) || 1, L), kfr(n + 1, L), kfr(Math.max(1, n - 1), L)], `Rewrite both fractions with the common denominator ${L}.`, `${a}/${b} = ${a * L / b}/${L} and ${c}/${d} = ${c * L / d}/${L}. ${a * L / b} ${op} ${c * L / d} = ${n}, so ${n}/${L}${kfr(n, L) !== n + '/' + L ? ` = ${r}` : ''}.`); }},
+  {id:'m5_fmul', t:'Multiply fractions', std:'5.NF.4',
+    learn:'Multiply the tops, multiply the bottoms, then simplify. You do not need a common denominator to multiply.',
+    ex:'2/3 × 3/4 = 6/12 = 1/2.',
+    gen(){ const b = KR(2, 9), d = KR(2, 9), a = KR(1, b - 1), c = KR(1, d - 1), r = kfr(a * c, b * d);
+      return k12MC(`${a}/${b} × ${c}/${d} = ?`, r, [kfr(a + c, b + d), kfr(a * d, b * c), kfr(a * c, b + d), kfr(a * c + 1, b * d)], 'Top times top, bottom times bottom. Then simplify.', `${a} × ${c} = ${a * c} and ${b} × ${d} = ${b * d}: ${a * c}/${b * d}${r !== `${a * c}/${b * d}` ? ` = ${r}` : ''}.`); }},
+  {id:'m5_fdiv', t:'Divide with unit fractions', std:'5.NF.7',
+    learn:'Dividing by a unit fraction asks how many pieces fit. 3 ÷ 1/4 = 12, because each whole holds 4 fourths. Dividing a unit fraction by a whole number makes smaller pieces: 1/3 ÷ 2 = 1/6.',
+    ex:'4 ÷ 1/2 = 8 halves. 1/2 ÷ 4 = 1/8.',
+    gen(){ const b = KR(2, 8), w = KR(2, 9); if (Math.random() < .5) return k12MC(`${w} ÷ 1/${b} = ?`, w * b, [kfr(w, b), `1/${w * b}`, w + b], `How many 1/${b} pieces fit in ${w} wholes?`, `Each whole has ${b} pieces of size 1/${b}, so ${w} × ${b} = ${w * b}.`);
+      return k12MC(`1/${b} ÷ ${w} = ?`, `1/${b * w}`, [kfr(w, b), String(b * w), `1/${b + w}`], `Split 1/${b} into ${w} equal parts. Each part is smaller.`, `1/${b} ÷ ${w} = 1/(${b} × ${w}) = 1/${b * w}.`); }},
+  {id:'m5_volume', t:'Volume of rectangular prisms', std:'5.MD.5',
+    learn:'Volume is how many unit cubes fill a solid. For a box (rectangular prism), multiply length × width × height. Volume is measured in cubic units.',
+    ex:'A box 4 cm by 3 cm by 5 cm: 4 × 3 × 5 = 60 cubic cm.',
+    gen(){ const l = KR(2, 12), w = KR(2, 10), h = KR(2, 10); return k12MC(`A box is ${l} in long, ${w} in wide and ${h} in tall. What is its volume?`, `${l * w * h} cubic inches`, [`${l + w + h} cubic inches`, `${2 * (l * w + l * h + w * h)} cubic inches`, `${l * w} cubic inches`], 'Volume = length × width × height.', `${l} × ${w} × ${h} = ${l * w * h} cubic inches.`); }},
+  {id:'m5_order', t:'Order of operations', std:'5.OA.1',
+    learn:'Do the work inside parentheses first. Then multiply and divide from left to right. Then add and subtract from left to right.',
+    ex:'3 + 4 × 2 = 3 + 8 = 11. But (3 + 4) × 2 = 7 × 2 = 14.',
+    gen(){ const a = KR(2, 12), b = KR(2, 9), c = KR(2, 9), k = KR(1, 4);
+      if (k === 1) return kTy(`${a} + ${b} × ${c} = ?`, a + b * c, 'Multiply before you add.', `${b} × ${c} = ${b * c}, then ${a} + ${b * c} = ${a + b * c}.`);
+      if (k === 2) return kTy(`(${a} + ${b}) × ${c} = ?`, (a + b) * c, 'Parentheses first.', `${a} + ${b} = ${a + b}, then ${a + b} × ${c} = ${(a + b) * c}.`);
+      if (k === 3) { const big = b * c + KR(1, 9); return kTy(`${big} − ${b} × ${c} = ?`, big - b * c, 'Multiply before you subtract.', `${b} × ${c} = ${b * c}, then ${big} − ${b * c} = ${big - b * c}.`); }
+      return kTy(`${a * b} ÷ ${b} + ${c} = ?`, a + c, 'Divide first, then add.', `${a * b} ÷ ${b} = ${a}, then ${a} + ${c} = ${a + c}.`); }},
+  {id:'m5_coord', t:'The coordinate plane', std:'5.G.1',
+    learn:'A point is named by an ordered pair (x, y). Start at the origin (0, 0). The first number tells how far to move right along the x-axis. The second tells how far to move up along the y-axis.',
+    ex:'(4, 2): move right 4, then up 2.',
+    gen(){ const x = KR(1, 9), y = KR(1, 9); if (x === y) return this.gen(); return k12MC(`Start at (0, 0). Move ${x} units right and ${y} units up. Which point are you at?`, `(${x}, ${y})`, [`(${y}, ${x})`, `(${x}, 0)`, `(${x + y}, ${y})`], 'The first number is how far right (x). The second is how far up (y).', `Right ${x} is x = ${x}; up ${y} is y = ${y}. The point is (${x}, ${y}).`); }},
+  {id:'m5_pow10', t:'Multiply and divide by powers of 10', std:'5.NBT.2',
+    learn:'Multiplying by 10, 100 or 1,000 moves each digit 1, 2 or 3 places to the left (the number gets bigger). Dividing moves digits to the right (smaller). 10' + kSup(2) + ' = 100 and 10' + kSup(3) + ' = 1,000.',
+    ex:'3.42 × 100 = 342. 56 ÷ 1,000 = 0.056.',
+    gen(){ const p = KP([10, 100, 1000]), z = String(p).length - 1, n = KR(11, 999), dp = KR(0, 2), x = n / Math.pow(10, dp), mul = Math.random() < .5;
+      const r = mul ? n * p / Math.pow(10, dp) : n / Math.pow(10, dp + z), fmt = v => { const t = String(+v.toFixed(8)).split('.'); return kN(+t[0]) + (t[1] ? '.' + t[1] : ''); };
+      return k12MC(`${fmt(x)} ${mul ? '×' : '÷'} ${kN(p)} = ?`, fmt(r), [fmt(mul ? r / 10 : r * 10), fmt(mul ? r * 10 : r / 10), fmt(mul ? x / p : x * p)], `${mul ? 'Multiplying' : 'Dividing'} by ${kN(p)} moves each digit ${z} place${z > 1 ? 's' : ''} to the ${mul ? 'left' : 'right'}.`, `${fmt(x)} ${mul ? '×' : '÷'} ${kN(p)} = ${fmt(r)}.`); }}
+];
+
+/* ===================== K-12 Practice Center: math skills, grades 6 to 12 (k12math2.js) =====================
+   Same format as k12math.js. High school courses follow the usual order: Algebra I (grade 9), Geometry (10),
+   Algebra II (11), Precalculus and Statistics (12). Many schools use a different order or integrated math;
+   families can pick any grade's course. Codes are Common Core high school standards (A-REI.3 and so on). */
+const kTerm = (c, v, first) => { if (!c) return ''; const a = Math.abs(c), s = (a === 1 && v ? '' : a) + v; return first ? (c < 0 ? '−' : '') + s : (c < 0 ? ' − ' : ' + ') + s; };
+/* "3x + 4", "−x − 2", "5" */
+function kLin(m, b, v){ v = v || 'x'; const t = kTerm(m, v, true); if (!t) return kNeg(b); return t + (b ? (b < 0 ? ' − ' : ' + ') + Math.abs(b) : ''); }
+/* [a, b, c] -> "ax² + bx + c" */
+function kPoly(cs, v){ v = v || 'x'; const deg = cs.length - 1; let out = '';
+  cs.forEach((c, i) => { const p = deg - i; if (!c) return; const vv = p === 0 ? '' : p === 1 ? v : v + kSup(p); const a = Math.abs(c), s = (a === 1 && p ? '' : a) + vv; out += out ? (c < 0 ? ' − ' : ' + ') + s : (c < 0 ? '−' : '') + s; });
+  return out || '0'; }
+const kBin = p => p < 0 ? `(x − ${-p})` : `(x + ${p})`;
+const kFs = (n, d) => kfr(n, d).replace(/^-/, '−');                 // signed fraction text
+const kPt = (x, y) => `(${kNeg(x)}, ${kNeg(y)})`;
+const kCx = (re, im) => { if (!im) return kNeg(re); const i = (Math.abs(im) === 1 ? '' : Math.abs(im)) + 'i'; return re ? `${kNeg(re)} ${im < 0 ? '−' : '+'} ${i}` : (im < 0 ? '−' : '') + i; };
+const kPi = (n, d) => { const f = kfr(n, d); if (f === '0') return '0'; if (f.includes('/')) { const [a, b] = f.split('/'); return `${a === '1' ? '' : a === '-1' ? '−' : kNeg(+a)}π/${b}`; } return `${f === '1' ? '' : f === '-1' ? '−' : kNeg(+f)}π`; };
+const kNZ = (a, b) => { let v = 0; while (!v) v = KR(a, b); return v; };
+
+/* ===== Grade 6 ===== */
+K12M['6'] = [
+  {id:'m6_ratio', t:'Equivalent ratios', std:'6.RP.3a',
+    learn:'A ratio compares two amounts, like 2 cups of flour to 3 cups of milk (2:3). Multiply or divide both parts by the same number to get an equivalent ratio: 2:3 = 4:6 = 6:9.',
+    ex:'3 red beads for every 5 blue beads. With 20 blue beads: 5 × 4 = 20, so 3 × 4 = 12 red beads.',
+    gen(){ const a = KR(2, 9), b = KR(2, 9), k = KR(2, 9); if (a === b) return this.gen(); return kTy(`A recipe uses ${a} cups of oats for every ${b} cups of milk. How many cups of oats go with ${b * k} cups of milk?`, a * k, `How many times bigger is ${b * k} than ${b}? Multiply the oats by the same number.`, `${b * k} ÷ ${b} = ${k}, so ${a} × ${k} = ${a * k} cups of oats.`); }},
+  {id:'m6_rate', t:'Unit rates', std:'6.RP.2',
+    learn:'A unit rate tells how much for ONE of something: price per item, miles per hour. Divide the total by the number of units.',
+    ex:'$12 for 4 notebooks: 12 ÷ 4 = $3 per notebook.',
+    gen(){ if (Math.random() < .5) { const n = KR(2, 12), c = 5 * KR(5, 100); return k12MC(`${n} notebooks cost ${kMoney(n * c)}. What is the price of one notebook?`, kMoney(c), [kMoney(c + 25), kMoney(Math.round(n * c / (n + 1))), kMoney(n * c - c)], 'Divide the total cost by the number of notebooks.', `${kMoney(n * c)} ÷ ${n} = ${kMoney(c)} each.`); }
+      const h = KR(2, 8), r = KR(9, 65); return kTy(`A train goes ${h * r} miles in ${h} hours at a steady speed. How many miles does it go in 1 hour?`, r, 'Divide the miles by the hours.', `${h * r} ÷ ${h} = ${r} miles per hour.`); }},
+  {id:'m6_pct', t:'Percent of a number', std:'6.RP.3c',
+    learn:'Percent means "out of 100". To find a percent of a number, change the percent to a decimal or fraction and multiply. 10% is one tenth, 25% is one fourth, 50% is one half.',
+    ex:'30% of 80: 0.30 × 80 = 24. Or 10% of 80 is 8, so 30% is 3 × 8 = 24.',
+    gen(){ const p = KP([5, 10, 15, 20, 25, 30, 40, 50, 60, 75, 80, 90]), n = 20 * KR(1, 20); return kTy(`What is ${p}% of ${n}?`, p * n / 100, `Find 10% (or 1%) first, then build up to ${p}%.`, `${p}% of ${n} = ${p / 100} × ${n} = ${p * n / 100}.`); }},
+  {id:'m6_fdiv', t:'Divide fractions', std:'6.NS.1',
+    learn:'To divide by a fraction, multiply by its reciprocal (flip it). Keep the first fraction, change ÷ to ×, flip the second. Then simplify.',
+    ex:'3/4 ÷ 1/2 = 3/4 × 2/1 = 6/4 = 3/2.',
+    gen(){ const b = KR(2, 9), d = KR(2, 9), a = KR(1, 9), c = KR(1, d - 1 || 1), r = kfr(a * d, b * c);
+      return k12MC(`${a}/${b} ÷ ${c}/${d} = ?`, r, [kfr(a * c, b * d), kfr(b * c, a * d), kfr(a * d + 1, b * c)], 'Keep, change, flip: multiply by the reciprocal of the second fraction.', `${a}/${b} × ${d}/${c} = ${a * d}/${b * c}${r !== `${a * d}/${b * c}` ? ` = ${r}` : ''}.`); }},
+  {id:'m6_gcf', t:'Greatest common factor and least common multiple', std:'6.NS.4',
+    learn:'The greatest common factor (GCF) is the biggest number that divides both numbers. The least common multiple (LCM) is the smallest number both divide into. List factors or multiples, or use prime factors.',
+    ex:'12 and 18: GCF = 6 (6 divides both). LCM = 36 (the first number in both times tables).',
+    gen(){ const g = KR(2, 12), pairs = [[1, 2], [1, 3], [2, 3], [3, 4], [2, 5], [3, 5], [1, 4], [4, 5]], [m, n] = KP(pairs), a = g * m, b = g * n;
+      return Math.random() < .5 ? kTy(`What is the greatest common factor of ${a} and ${b}?`, g, 'List the factors of each number. Which is the biggest one they share?', `Both ${a} and ${b} divide by ${g}, and no bigger number divides both. GCF = ${g}.`) : kTy(`What is the least common multiple of ${a} and ${b}?`, g * m * n, 'Count by the bigger number until you reach a multiple of the smaller one.', `The LCM of ${a} and ${b} is ${g * m * n}. (GCF × ${m} × ${n} = ${g} × ${m} × ${n}.)`); }},
+  {id:'m6_int', t:'Integers and absolute value', std:'6.NS.7',
+    learn:'Negative numbers are less than zero. On a number line, numbers to the right are greater, so −2 > −7. Absolute value is the distance from zero, so it is never negative: |−9| = 9. The opposite of 5 is −5.',
+    ex:'Which is colder, −4°F or −10°F? −10 is farther left, so −10°F is colder.',
+    gen(){ const k = KR(1, 3);
+      if (k === 1) { const n = KR(-25, 25); return k12MC(`What is |${kNeg(n)}|?`, Math.abs(n), [kNeg(-Math.abs(n)), Math.abs(n) + 1, 0], 'Absolute value is the distance from 0. Distance is never negative.', `${kNeg(n)} is ${Math.abs(n)} unit${Math.abs(n) === 1 ? '' : 's'} from 0, so |${kNeg(n)}| = ${Math.abs(n)}.`); }
+      if (k === 2) { let a = KR(-20, -1), b = KR(-20, 5); while (b === a) b = KR(-20, 5); const r = Math.max(a, b); return k12MC(`Which number is greater: ${kNeg(a)} or ${kNeg(b)}?`, kNeg(r), [kNeg(Math.min(a, b))], 'On a number line, the number farther to the right is greater.', `${kNeg(r)} is to the right of ${kNeg(Math.min(a, b))}, so it is greater.`); }
+      const n = kNZ(-30, 30); return k12MC(`What is the opposite of ${kNeg(n)}?`, kNeg(-n), [kNeg(n), 0, kNeg(Math.abs(n) + 1)], 'The opposite is the same distance from 0 on the other side.', `The opposite of ${kNeg(n)} is ${kNeg(-n)}.`); }},
+  {id:'m6_eval', t:'Evaluate expressions', std:'6.EE.2c',
+    learn:'To evaluate, replace the letter (variable) with its value, then follow the order of operations. 3x means 3 times x.',
+    ex:'4x + 7 when x = 5: 4 × 5 + 7 = 20 + 7 = 27.',
+    gen(){ const x = KR(2, 9), a = KR(2, 9), b = KR(1, 20), k = KR(1, 3);
+      if (k === 1) return kTy(`Evaluate ${a}x + ${b} when x = ${x}.`, a * x + b, 'Replace x, multiply, then add.', `${a} × ${x} + ${b} = ${a * x} + ${b} = ${a * x + b}.`);
+      if (k === 2) return kTy(`Evaluate x${kSup(2)} − ${b} when x = ${x}.`, x * x - b, `x${kSup(2)} means x × x.`, `${x} × ${x} − ${b} = ${x * x} − ${b} = ${x * x - b}.`);
+      return kTy(`Evaluate ${a}(x + ${b}) when x = ${x}.`, a * (x + b), 'Work inside the parentheses first.', `${a}(${x} + ${b}) = ${a} × ${x + b} = ${a * (x + b)}.`); }},
+  {id:'m6_eq1', t:'One-step equations', std:'6.EE.7',
+    learn:'An equation is balanced like a scale. Do the opposite operation to both sides to get the variable alone. Undo + with −, − with +, × with ÷, and ÷ with ×.',
+    ex:'x + 9 = 23: subtract 9 from both sides, x = 14. 6x = 42: divide both sides by 6, x = 7.',
+    gen(){ const x = KR(2, 30), a = KR(2, 12), k = KR(1, 4);
+      if (k === 1) return kTy(`Solve: x + ${a} = ${x + a}`, x, `Subtract ${a} from both sides.`, `x = ${x + a} − ${a} = ${x}.`);
+      if (k === 2) return kTy(`Solve: x − ${a} = ${x}`, x + a, `Add ${a} to both sides.`, `x = ${x} + ${a} = ${x + a}.`);
+      if (k === 3) return kTy(`Solve: ${a}x = ${a * x}`, x, `Divide both sides by ${a}.`, `x = ${a * x} ÷ ${a} = ${x}.`);
+      return kTy(`Solve: x ÷ ${a} = ${x}`, a * x, `Multiply both sides by ${a}.`, `x = ${x} × ${a} = ${a * x}.`); }},
+  {id:'m6_tri', t:'Area of triangles and parallelograms', std:'6.G.1',
+    learn:'A parallelogram\'s area is base × height. A triangle is half of a parallelogram, so its area is ½ × base × height. The height is always measured straight up from the base, at a right angle.',
+    ex:'A triangle with base 10 cm and height 6 cm: ½ × 10 × 6 = 30 square cm.',
+    gen(){ let b = KR(2, 20), h = KR(2, 15); if ((b * h) % 2) b++; if (Math.random() < .7) return k12MC(`A triangle has a base of ${b} m and a height of ${h} m. What is its area?`, `${b * h / 2} square m`, [`${b * h} square m`, `${b + h} square m`, `${(b * h / 2) + b} square m`], 'Area of a triangle = ½ × base × height.', `½ × ${b} × ${h} = ${b * h / 2} square meters.`);
+      return k12MC(`A parallelogram has a base of ${b} ft and a height of ${h} ft. What is its area?`, `${b * h} square ft`, [`${b * h / 2} square ft`, `${2 * (b + h)} square ft`, `${b + h} square ft`], 'Area of a parallelogram = base × height.', `${b} × ${h} = ${b * h} square feet.`); }},
+  {id:'m6_mean', t:'Mean and median', std:'6.SP.5c',
+    learn:'The mean (average) is the total divided by how many numbers there are. The median is the middle number when the numbers are put in order. With an even count, the median is the mean of the two middle numbers.',
+    ex:'3, 7, 8, 10, 12: the median is 8. The mean is 40 ÷ 5 = 8.',
+    gen(){ const a = Array.from({length:4}, () => KR(1, 20)); let s = a.reduce((x, y) => x + y, 0), f = KR(1, 20); while ((s + f) % 5) f++; a.push(f); const L = KSH(a), mean = (s + f) / 5, med = a.slice().sort((x, y) => x - y)[2];
+      return Math.random() < .5 ? kTy(`Find the mean of ${L.join(', ')}.`, mean, 'Add all five numbers, then divide by 5.', `${L.join(' + ')} = ${s + f}, and ${s + f} ÷ 5 = ${mean}.`) : kTy(`Find the median of ${L.join(', ')}.`, med, 'Put the numbers in order, then find the middle one.', `In order: ${a.slice().sort((x, y) => x - y).join(', ')}. The middle number is ${med}.`); }},
+  {id:'m6_exp', t:'Exponents', std:'6.EE.1',
+    learn:'An exponent tells how many times to multiply the base by itself. 2' + kSup(4) + ' = 2 × 2 × 2 × 2 = 16. It does NOT mean 2 × 4.',
+    ex:'5' + kSup(3) + ' = 5 × 5 × 5 = 125.',
+    gen(){ const b = KR(2, 10), e = b <= 3 ? KR(2, 5) : b <= 6 ? KR(2, 4) : KR(2, 3); return kTy(`${b}${kSup(e)} = ?`, Math.pow(b, e), `Multiply ${b} by itself ${e} times.`, `${Array(e).fill(b).join(' × ')} = ${kN(Math.pow(b, e))}.`); }}
+];
+
+/* ===== Grade 7 ===== */
+K12M['7'] = [
+  {id:'m7_addint', t:'Add and subtract integers', std:'7.NS.1',
+    learn:'Same signs: add and keep the sign. Different signs: subtract the absolute values and keep the sign of the number farther from zero. Subtracting a number is the same as adding its opposite: 5 − (−3) = 5 + 3.',
+    ex:'−8 + 5 = −3. −4 − 6 = −10. 7 − (−2) = 9.',
+    gen(){ const a = kNZ(-20, 20), b = kNZ(-20, 20), add = Math.random() < .5, r = add ? a + b : a - b; return kTy(`${kNeg(a)} ${add ? '+' : '−'} ${kPar(b)} = ?`, r, add ? 'Same signs: add. Different signs: subtract and keep the sign of the bigger absolute value.' : 'Change subtraction to adding the opposite.', `${kNeg(a)} ${add ? '+' : '−'} ${kPar(b)} = ${kNeg(r)}.`); }},
+  {id:'m7_mulint', t:'Multiply and divide integers', std:'7.NS.2',
+    learn:'Multiply or divide the numbers as usual. Then the sign: same signs give a positive answer, different signs give a negative answer.',
+    ex:'−6 × 4 = −24. −36 ÷ −9 = 4.',
+    gen(){ const a = kNZ(-12, 12), b = kNZ(-12, 12); return Math.random() < .5 ? kTy(`${kNeg(a)} × ${kPar(b)} = ?`, a * b, 'Same signs: positive. Different signs: negative.', `${Math.abs(a)} × ${Math.abs(b)} = ${Math.abs(a * b)}, and the signs are ${(a < 0) === (b < 0) ? 'the same, so it is positive' : 'different, so it is negative'}: ${kNeg(a * b)}.`) : kTy(`${kNeg(a * b)} ÷ ${kPar(b)} = ?`, a, 'Same signs: positive. Different signs: negative.', `${Math.abs(a * b)} ÷ ${Math.abs(b)} = ${Math.abs(a)}, and the signs make it ${kNeg(a)}.`); }},
+  {id:'m7_prop', t:'Proportional relationships', std:'7.RP.2',
+    learn:'Two amounts are proportional when y is always the same multiple of x: y = kx. The number k is the constant of proportionality (the unit rate). Find it by dividing y by x.',
+    ex:'4 tickets cost $28, 6 tickets cost $42: 28 ÷ 4 = 7 and 42 ÷ 6 = 7, so y = 7x.',
+    gen(){ const k = KR(2, 12), xs = KSH([1, 2, 3, 4, 5, 6, 8, 10]).slice(0, 3).sort((a, b) => a - b), tbl = xs.map(x => `(${x}, ${x * k})`).join(', ');
+      return Math.random() < .5 ? kTy(`These pairs (x, y) are proportional: ${tbl}. What is the constant of proportionality?`, k, 'Divide each y by its x.', `${xs[0] * k} ÷ ${xs[0]} = ${k}. The constant is ${k}.`) : k12MC(`These pairs (x, y) are proportional: ${tbl}. Which equation fits?`, `y = ${k}x`, [`y = x + ${k}`, `y = ${xs[0] * k}x`, `x = ${k}y`], 'Find y ÷ x. That number goes in y = kx.', `y ÷ x = ${k} every time, so y = ${k}x.`); }},
+  {id:'m7_pct', t:'Percent problems: tax, tips and discounts', std:'7.RP.3',
+    learn:'A discount takes a percent OFF: sale price = price × (1 − rate). Tax and tips ADD a percent: total = price × (1 + rate). Percent change = change ÷ original × 100.',
+    ex:'A $40 shirt is 25% off: 40 × 0.75 = $30. A $20 meal with an 18% tip: 20 × 1.18 = $23.60.',
+    gen(){ const k = KR(1, 4), p = 4 * KR(5, 50);
+      if (k === 1) { const r = KP([10, 15, 20, 25, 30, 40, 50]), c = p * (100 - r); return k12MC(`A jacket costs $${p}. It is on sale for ${r}% off. What is the sale price?`, kMoney(c), [kMoney(p * r), kMoney(p * (100 + r)), kMoney(p * 100 - r * 100)], `Find ${r}% of $${p}, then subtract it.`, `${r}% of $${p} is ${kMoney(p * r)}. $${p} − ${kMoney(p * r)} = ${kMoney(c)}.`); }
+      if (k === 2) { const r = KP([5, 6, 7, 8]), c = p * (100 + r); return k12MC(`A game costs $${p}. Sales tax is ${r}%. What is the total cost?`, kMoney(c), [kMoney(p * r), kMoney(p * (100 - r)), kMoney(p * 100 + r * 100)], `Find ${r}% of $${p}, then add it.`, `${r}% of $${p} is ${kMoney(p * r)}. $${p} + ${kMoney(p * r)} = ${kMoney(c)}.`); }
+      if (k === 3) { const r = KP([15, 18, 20, 25]), c = p * (100 + r); return k12MC(`A dinner bill is $${p}. You leave a ${r}% tip. What is the total with the tip?`, kMoney(c), [kMoney(p * r), kMoney(p * (100 - r)), kMoney(p * 100 + r * 100)], `Find ${r}% of $${p}, then add it.`, `${r}% of $${p} is ${kMoney(p * r)}. Total: ${kMoney(c)}.`); }
+      const a = 20 * KR(1, 10), r = KP([10, 20, 25, 50]), up = Math.random() < .5, b = up ? a * (100 + r) / 100 : a * (100 - r) / 100;
+      return k12MC(`A price changed from $${a} to $${b}. What is the percent change?`, `${r}% ${up ? 'increase' : 'decrease'}`, [`${r}% ${up ? 'decrease' : 'increase'}`, `${Math.abs(b - a)}% ${up ? 'increase' : 'decrease'}`, `${Math.round(Math.abs(b - a) / b * 100) === r ? r + 5 : Math.round(Math.abs(b - a) / b * 100)}% ${up ? 'increase' : 'decrease'}`], 'Percent change = change ÷ ORIGINAL amount × 100.', `The change is $${Math.abs(b - a)}. $${Math.abs(b - a)} ÷ $${a} = ${r / 100}, a ${r}% ${up ? 'increase' : 'decrease'}.`); }},
+  {id:'m7_eq2', t:'Two-step equations', std:'7.EE.4a',
+    learn:'Undo the operations in reverse order. First undo adding or subtracting, then undo multiplying or dividing. Do the same thing to both sides.',
+    ex:'3x + 5 = 20: subtract 5 → 3x = 15, divide by 3 → x = 5.',
+    gen(){ const x = kNZ(-10, 10), a = KP([2, 3, 4, 5, 6, 7, 8, 9, -2, -3, -4, -5]), b = kNZ(-20, 20), c = a * x + b; return kTy(`Solve: ${kLin(a, b)} = ${kNeg(c)}`, x, `First ${b > 0 ? 'subtract' : 'add'} ${Math.abs(b)} on both sides, then divide by ${kNeg(a)}.`, `${kTerm(a, 'x', true)} = ${kNeg(c - b)}, so x = ${kNeg(c - b)} ÷ ${kPar(a)} = ${kNeg(x)}.`); }},
+  {id:'m7_ineq', t:'Solve inequalities', std:'7.EE.4b',
+    learn:'Solve an inequality like an equation, with one rule: when you multiply or divide both sides by a negative number, flip the inequality sign.',
+    ex:'−2x + 3 > 11: subtract 3 → −2x > 8, divide by −2 and flip → x < −4.',
+    gen(){ const v = KR(-8, 8), a = KP([2, 3, 4, 5, -2, -3, -4]), b = kNZ(-10, 10), c = a * v + b, s = KP(['<', '>', '≤', '≥']), flip = {'<':'>', '>':'<', '≤':'≥', '≥':'≤'}, r = a > 0 ? s : flip[s];
+      return k12MC(`Solve: ${kLin(a, b)} ${s} ${kNeg(c)}`, `x ${r} ${kNeg(v)}`, [`x ${flip[r]} ${kNeg(v)}`, `x ${r} ${kNeg(-v)}`, `x ${flip[r]} ${kNeg(-v)}`], a < 0 ? 'You will divide by a negative number. Remember to flip the sign.' : 'Undo the adding, then divide by the positive number.', `${kTerm(a, 'x', true)} ${s} ${kNeg(c - b)}. Divide by ${kNeg(a)}${a < 0 ? ' and flip the sign' : ''}: x ${r} ${kNeg(v)}.`); }},
+  {id:'m7_circle', t:'Circumference and area of circles', std:'7.G.4',
+    learn:'The radius r goes from the center to the edge; the diameter is twice the radius. Circumference (distance around) = 2πr. Area = πr' + kSup(2) + '. Use 3.14 for π.',
+    ex:'r = 5 cm: circumference = 2 × 3.14 × 5 = 31.4 cm; area = 3.14 × 25 = 78.5 square cm.',
+    gen(){ const r = KR(1, 12), useD = Math.random() < .3, C = +(6.28 * r).toFixed(2), A = +(3.14 * r * r).toFixed(2), lbl = useD ? `diameter of ${2 * r} cm` : `radius of ${r} cm`;
+      return Math.random() < .5 ? k12MC(`A circle has a ${lbl}. What is its circumference? Use 3.14 for π.`, `${C} cm`, [`${A} cm`, `${+(3.14 * r).toFixed(2)} cm`, `${+(6.28 * 2 * r).toFixed(2)} cm`], `Circumference = 2 × π × r${useD ? ' (or π × diameter)' : ''}.`, `2 × 3.14 × ${r} = ${C} cm.`) : k12MC(`A circle has a ${lbl}. What is its area? Use 3.14 for π.`, `${A} square cm`, [`${C} square cm`, `${+(3.14 * 4 * r * r).toFixed(2)} square cm`, `${+(3.14 * 2 * r).toFixed(2)} square cm`], `Area = π × r × r${useD ? '. Halve the diameter first to get r' : ''}.`, `3.14 × ${r} × ${r} = ${A} square cm.`); }},
+  {id:'m7_angles', t:'Complementary, supplementary and vertical angles', std:'7.G.5',
+    learn:'Complementary angles add to 90°. Supplementary angles add to 180°. Vertical angles (across from each other where two lines cross) are equal.',
+    ex:'An angle of 35°: its complement is 55° and its supplement is 145°.',
+    gen(){ const a = KR(5, 85), k = KR(1, 3);
+      if (k === 1) return k12MC(`What is the complement of a ${a}° angle?`, `${90 - a}°`, [`${180 - a}°`, `${a}°`, `${90 + a}°`], 'Complementary angles add to 90°.', `90° − ${a}° = ${90 - a}°.`);
+      if (k === 2) { const b = KR(5, 175); return k12MC(`What is the supplement of a ${b}° angle?`, `${180 - b}°`, [`${Math.abs(90 - b)}°`, `${b}°`, `${180 + b}°`], 'Supplementary angles add to 180°.', `180° − ${b}° = ${180 - b}°.`); }
+      const b = KR(20, 160); return k12MC(`Two lines cross. One angle is ${b}°. What is the angle vertical to it (directly across)?`, `${b}°`, [`${180 - b}°`, `${Math.abs(90 - b)}°`, `${360 - b}°`], 'Vertical angles are equal.', `Vertical angles are equal, so it is also ${b}°. (The angles next to it are ${180 - b}°.)`); }},
+  {id:'m7_prob', t:'Probability', std:'7.SP.7',
+    learn:'Probability = number of ways the event can happen ÷ total number of equally likely outcomes. It is between 0 (impossible) and 1 (certain).',
+    ex:'A bag has 3 red and 5 blue marbles. P(red) = 3/8.',
+    gen(){ if (Math.random() < .6) { const r = KR(1, 9), b = KR(1, 9), g = KR(1, 9), t = r + b + g, c = KP([['red', r], ['blue', b], ['green', g]]);
+        return k12MC(`A bag has ${r} red, ${b} blue and ${g} green marbles. You pick one without looking. What is the probability it is ${c[0]}?`, kfr(c[1], t), [kfr(c[1], t - c[1]), kfr(t - c[1], t), kfr(c[1], t + 1)], 'Probability = number of that color ÷ total number of marbles.', `${c[1]} of the ${t} marbles ${c[1] === 1 ? 'is' : 'are'} ${c[0]}: ${c[1]}/${t}${kfr(c[1], t) !== `${c[1]}/${t}` ? ` = ${kfr(c[1], t)}` : ''}.`); }
+      const ev = KP([['an even number', 3], ['a number greater than 4', 2], ['a 6', 1], ['a number less than 3', 2], ['an odd number', 3], ['a number greater than 1', 5]]);
+      return k12MC(`You roll a fair number cube (1 to 6). What is the probability of rolling ${ev[0]}?`, kfr(ev[1], 6), [kfr(ev[1], 6 - ev[1] || 1), kfr(6 - ev[1], 6), `${ev[1]}/10`], 'There are 6 equally likely outcomes. Count the ones that fit.', `${ev[1]} of the 6 outcomes fit: ${ev[1]}/6${kfr(ev[1], 6) !== `${ev[1]}/6` ? ` = ${kfr(ev[1], 6)}` : ''}.`); }},
+  {id:'m7_like', t:'Combine like terms', std:'7.EE.1',
+    learn:'Like terms have the same variable part. Add or subtract their coefficients (the numbers in front). Numbers without a variable combine with each other.',
+    ex:'5x + 3 − 2x + 4 = 3x + 7.',
+    gen(){ const a = kNZ(-9, 9), b = kNZ(-12, 12), c = kNZ(-9, 9), d = kNZ(-12, 12); if (a + c === 0) return this.gen(); const ex = `${kLin(a, b)}${kTerm(c, 'x')}${d < 0 ? ' − ' + -d : ' + ' + d}`;
+      return k12MC(`Simplify: ${ex}`, kLin(a + c, b + d), [kLin(a + c + b + d, 0), kLin(a - c, b + d), kLin(a + c, b - d)], 'Add the x terms together. Add the plain numbers together.', `x terms: ${kNeg(a)} + ${kPar(c)} = ${kNeg(a + c)}. Numbers: ${kNeg(b)} + ${kPar(d)} = ${kNeg(b + d)}. Answer: ${kLin(a + c, b + d)}.`); }}
+];
+
+/* ===== Grade 8 ===== */
+K12M['8'] = [
+  {id:'m8_exprules', t:'Exponent rules', std:'8.EE.1',
+    learn:'Multiplying with the same base: add the exponents (x' + kSup(2) + ' · x' + kSup(3) + ' = x' + kSup(5) + '). Dividing: subtract them. Power of a power: multiply them. Anything (except 0) to the power 0 is 1. A negative exponent means one over: 2' + kSup('−3') + ' = 1/2' + kSup(3) + ' = 1/8.',
+    ex:'(x' + kSup(4) + ')' + kSup(2) + ' = x' + kSup(8) + '. x' + kSup(7) + ' ÷ x' + kSup(2) + ' = x' + kSup(5) + '.',
+    gen(){ const m = KR(2, 9), n = KR(2, 6), k = KR(1, 5), X = e => 'x' + kSup(e);
+      if (k === 1) return k12MC(`Simplify: ${X(m)} · ${X(n)}`, X(m + n), [X(m * n), '2' + X(m + n), X(Math.abs(m - n) || 1)], 'Same base, multiplying: add the exponents.', `${m} + ${n} = ${m + n}, so ${X(m + n)}.`);
+      if (k === 2) return k12MC(`Simplify: (${X(m)})${kSup(n)}`, X(m * n), [X(m + n), X(Math.pow(m, n) > 99 ? m * n + 1 : Math.pow(m, n)), n + X(m)], 'Power of a power: multiply the exponents.', `${m} × ${n} = ${m * n}, so ${X(m * n)}.`);
+      if (k === 3) { const a = m + n; return k12MC(`Simplify: ${X(a)} ÷ ${X(n)}`, X(m), [X(a + n), X(a * n), X(a / n % 1 ? a - n + 1 : a / n)], 'Same base, dividing: subtract the exponents.', `${a} − ${n} = ${m}, so ${X(m)}.`); }
+      if (k === 4) { const b = KR(2, 15); return k12MC(`What is ${b}${kSup(0)}?`, 1, [0, b, kNeg(-b)], 'Any nonzero number to the power 0 is 1.', `${b}${kSup(0)} = 1.`); }
+      const b = KR(2, 5), e = KR(1, 3); return k12MC(`What is ${b}${kSup('−' + e)}?`, `1/${Math.pow(b, e)}`, [kNeg(-Math.pow(b, e)), kNeg(-b * e), `1/${b * e === Math.pow(b, e) ? b * e + 1 : b * e}`], 'A negative exponent means 1 over the positive power.', `${b}${kSup('−' + e)} = 1/${b}${kSup(e)} = 1/${Math.pow(b, e)}.`); }},
+  {id:'m8_sci', t:'Scientific notation', std:'8.EE.4',
+    learn:'Scientific notation writes a number as (a number from 1 to just under 10) × (a power of 10). Big numbers have a positive exponent: 45,000 = 4.5 × 10' + kSup(4) + '. Small numbers have a negative exponent: 0.0032 = 3.2 × 10' + kSup('−3') + '.',
+    ex:'6,700,000 = 6.7 × 10' + kSup(6) + ' (move the decimal point 6 places).',
+    gen(){ const d1 = KR(1, 9), d2 = KR(0, 9), m = d2 ? `${d1}.${d2}` : String(d1), e = KP([-6, -5, -4, -3, -2, 2, 3, 4, 5, 6, 7, 8]), dg = d2 ? `${d1}${d2}` : `${d1}`;
+      const std = e > 0 ? kN(+(dg + '0'.repeat(e - (dg.length - 1)))) : '0.' + '0'.repeat(-e - 1) + dg, T = x => `${m} × 10${kSup(kNeg(x))}`;
+      return k12MC(`Write ${std} in scientific notation.`, T(e), [T(-e), T(e > 0 ? e - 1 : e + 1), T(e > 0 ? e + 1 : e - 1)], e > 0 ? 'Count how many places the decimal point moves LEFT to sit after the first digit. That count is a positive exponent.' : 'Count how many places the decimal point moves RIGHT to sit after the first nonzero digit. That count is a negative exponent.', `${std} = ${T(e)}.`); }},
+  {id:'m8_roots', t:'Square roots and cube roots', std:'8.EE.2',
+    learn:'The square root of n is the number that times itself makes n: √49 = 7. The cube root of n is the number used three times: ∛64 = 4. A number that is not a perfect square has a root between two whole numbers: √30 is between 5 and 6, because 25 < 30 < 36.',
+    ex:'√144 = 12. ∛27 = 3. √50 is between 7 and 8.',
+    gen(){ const k = KR(1, 3);
+      if (k === 1) { const n = KR(2, 15); return kTy(`√${n * n} = ?`, n, 'What number times itself makes this?', `${n} × ${n} = ${n * n}, so √${n * n} = ${n}.`); }
+      if (k === 2) { const n = KR(2, 10); return kTy(`∛${n * n * n} = ?`, n, 'What number times itself three times makes this?', `${n} × ${n} × ${n} = ${n * n * n}, so ∛${n * n * n} = ${n}.`); }
+      const a = KR(2, 11); const v = KR(a * a + 1, (a + 1) * (a + 1) - 1); return k12MC(`√${v} is between which two whole numbers?`, `${a} and ${a + 1}`, [`${a - 1} and ${a}`, `${a + 1} and ${a + 2}`, `${Math.floor(v / 2)} and ${Math.floor(v / 2) + 1}`], 'Find the perfect squares just below and just above the number.', `${a}${kSup(2)} = ${a * a} and ${a + 1}${kSup(2)} = ${(a + 1) * (a + 1)}. ${v} is between them, so √${v} is between ${a} and ${a + 1}.`); }},
+  {id:'m8_eq', t:'Equations with variables on both sides', std:'8.EE.7',
+    learn:'Move all the variable terms to one side and all the numbers to the other, by adding or subtracting on both sides. Then divide.',
+    ex:'5x + 2 = 3x + 10: subtract 3x → 2x + 2 = 10, subtract 2 → 2x = 8, x = 4.',
+    gen(){ const x = KR(-10, 10), a = KR(2, 9); let c = KR(1, 9); while (c === a) c = KR(1, 9); const b = KR(-15, 15), d = a * x + b - c * x;
+      return kTy(`Solve: ${kLin(a, b)} = ${kLin(c, d)}`, x, `Subtract ${c === 1 ? 'x' : c + 'x'} from both sides first.`, `${kLin(a - c, b)} = ${kNeg(d)}, so ${kTerm(a - c, 'x', true)} = ${kNeg(d - b)} and x = ${kNeg(x)}.`); }},
+  {id:'m8_slope', t:'Slope of a line', std:'8.F.4',
+    learn:'Slope is rise over run: how much y changes for each step in x. From two points, slope = (y₂ − y₁) ÷ (x₂ − x₁). A line going up to the right has positive slope; going down, negative.',
+    ex:'(1, 2) and (3, 8): (8 − 2) ÷ (3 − 1) = 6 ÷ 2 = 3.',
+    gen(){ const x1 = KR(-6, 6), y1 = KR(-6, 6); let dx = kNZ(-6, 6); const dy = kNZ(-8, 8), x2 = x1 + dx, y2 = y1 + dy; const r = kFs(dy, dx);
+      return k12MC(`What is the slope of the line through ${kPt(x1, y1)} and ${kPt(x2, y2)}?`, r, [kFs(dx, dy), kFs(-dy, dx), kFs(dy + dx, dx)], 'Slope = change in y ÷ change in x. Keep the points in the same order.', `(${kNeg(y2)} − ${kPar(y1)}) ÷ (${kNeg(x2)} − ${kPar(x1)}) = ${kNeg(dy)} ÷ ${kPar(dx)} = ${r}.`); }},
+  {id:'m8_pyth', t:'The Pythagorean theorem', std:'8.G.7',
+    learn:'In a right triangle, a' + kSup(2) + ' + b' + kSup(2) + ' = c' + kSup(2) + ', where c is the hypotenuse (the longest side, across from the right angle). To find a leg, subtract: a' + kSup(2) + ' = c' + kSup(2) + ' − b' + kSup(2) + '.',
+    ex:'Legs 6 and 8: 36 + 64 = 100, so the hypotenuse is √100 = 10.',
+    gen(){ const t = KP([[3, 4, 5], [5, 12, 13], [8, 15, 17], [7, 24, 25]]), k = KR(1, Math.floor(60 / t[2])), [a, b, c] = t.map(v => v * k);
+      return Math.random() < .5 ? kTy(`A right triangle has legs ${a} and ${b}. How long is the hypotenuse?`, c, 'a² + b² = c². Add the squares of the legs, then take the square root.', `${a}${kSup(2)} + ${b}${kSup(2)} = ${a * a} + ${b * b} = ${c * c}, and √${c * c} = ${c}.`) : kTy(`A right triangle has a hypotenuse of ${c} and one leg of ${a}. How long is the other leg?`, b, 'Subtract: b² = c² − a².', `${c}${kSup(2)} − ${a}${kSup(2)} = ${c * c} − ${a * a} = ${b * b}, and √${b * b} = ${b}.`); }},
+  {id:'m8_sys', t:'Systems of equations', std:'8.EE.8',
+    learn:'A system is two equations that share the same unknowns. The solution is the point (x, y) that makes BOTH true; on a graph, it is where the lines cross. Add or subtract the equations to remove one variable, or substitute.',
+    ex:'x + y = 10 and x − y = 4: add them → 2x = 14, x = 7, then y = 3. Solution (7, 3).',
+    gen(){ const x = KR(-6, 6), y = KR(-6, 6); if (x === y) return this.gen(); const s = x + y, d = x - y;
+      return k12MC(`Solve the system:  x + y = ${kNeg(s)}  and  x − y = ${kNeg(d)}`, kPt(x, y), [kPt(y, x), kPt(-x, -y), kPt(x, -y)], 'Add the two equations: the y terms cancel.', `Adding: 2x = ${kNeg(s + d)}, so x = ${kNeg(x)}. Then y = ${kNeg(s)} − ${kPar(x)} = ${kNeg(y)}. Check: ${kNeg(x)} − ${kPar(y)} = ${kNeg(d)}.`); }},
+  {id:'m8_func', t:'Functions', std:'8.F.1',
+    learn:'A function gives exactly one output for each input. In a list of (x, y) pairs, if the same x appears with two different y values, it is NOT a function. To evaluate f(x) = 2x + 1 at x = 3, replace x: f(3) = 7.',
+    ex:'{(1, 4), (2, 5), (1, 6)} is not a function: x = 1 has two outputs.',
+    gen(){ if (Math.random() < .5) { const a = kNZ(-6, 6), b = KR(-10, 10), v = KR(-5, 5); return kTy(`If f(x) = ${kLin(a, b)}, what is f(${kNeg(v)})?`, a * v + b, 'Replace x with the number, then compute.', `f(${kNeg(v)}) = ${kNeg(a)} × ${kPar(v)} ${b < 0 ? '−' : '+'} ${Math.abs(b)} = ${kNeg(a * v + b)}.`); }
+      const xs = KSH([1, 2, 3, 4, 5, 6]).slice(0, 4), P = xs.map(x => `(${x}, ${KR(0, 9)})`), bad = P.slice(0, 3).concat([`(${xs[0]}, ${(+P[0].split(', ')[1].slice(0, -1) + KR(1, 5)) % 10 || 1})`]);
+      const ok = `{${P.join(', ')}}`, nf = `{${KSH(bad).join(', ')}}`;
+      return k12MC('Which set of ordered pairs is NOT a function?', nf, [ok, `{${xs.map(x => `(${x}, ${x + 1})`).join(', ')}}`, `{${xs.map(x => `(${x}, 0)`).join(', ')}}`], 'Look for an x value that appears twice with different y values.', `In ${nf}, x = ${xs[0]} has two different outputs, so it is not a function.`); }},
+  {id:'m8_vol', t:'Volume of cylinders, cones and spheres', std:'8.G.9',
+    learn:'Cylinder: V = πr' + kSup(2) + 'h. Cone: V = ⅓πr' + kSup(2) + 'h (one third of the cylinder). Sphere: V = (4/3)πr' + kSup(3) + '. Answers "in terms of π" leave π as a symbol.',
+    ex:'A cylinder with r = 3 and h = 5: π × 9 × 5 = 45π cubic units.',
+    gen(){ const k = KR(1, 3), r = KR(1, 6);
+      if (k === 1) { const h = KR(2, 10); return k12MC(`A cylinder has radius ${r} and height ${h}. What is its volume, in terms of π?`, `${r * r * h}π`, [`${2 * r * h}π`, `${kfr(r * r * h, 3)}π`, `${4 * r * r * h}π`], 'V = π × r × r × h.', `π × ${r}${kSup(2)} × ${h} = ${r * r * h}π cubic units.`); }
+      if (k === 2) { let h = KR(2, 12); while ((r * r * h) % 3) h++; return k12MC(`A cone has radius ${r} and height ${h}. What is its volume, in terms of π?`, `${r * r * h / 3}π`, [`${r * r * h}π`, `${4 * r * r * h / 3}π`, `${2 * r * h}π`], 'A cone is one third of a cylinder with the same base and height.', `⅓ × π × ${r}${kSup(2)} × ${h} = ${r * r * h / 3}π cubic units.`); }
+      const R = KP([3, 6, 3, 6, 9]); return k12MC(`A sphere has radius ${R}. What is its volume, in terms of π?`, `${4 * R * R * R / 3}π`, [`${R * R * R}π`, `${4 * R * R}π`, `${2 * R * R * R}π`], 'V = (4/3) × π × r × r × r.', `(4/3) × π × ${R}${kSup(3)} = (4/3) × ${R * R * R}π = ${4 * R * R * R / 3}π cubic units.`); }},
+  {id:'m8_trans', t:'Translations, reflections and rotations', std:'8.G.3',
+    learn:'Rules on the coordinate plane: reflect over the x-axis (x, y) → (x, −y); over the y-axis (x, y) → (−x, y); rotate 180° about the origin (x, y) → (−x, −y); rotate 90° counterclockwise (x, y) → (−y, x); translate right a and up b (x, y) → (x + a, y + b).',
+    ex:'(3, −2) reflected over the y-axis is (−3, −2).',
+    gen(){ const x = kNZ(-8, 8), y = kNZ(-8, 8); if (Math.abs(x) === Math.abs(y)) return this.gen(); const T = KP([['reflected over the x-axis', [x, -y]], ['reflected over the y-axis', [-x, y]], ['rotated 180° about the origin', [-x, -y]], ['rotated 90° counterclockwise about the origin', [-y, x]], ['translated 3 units right and 4 units down', [x + 3, y - 4]]]);
+      const pool = [[x, -y], [-x, y], [-x, -y], [-y, x], [y, -x], [y, x]].filter(p => p[0] !== T[1][0] || p[1] !== T[1][1]).map(p => kPt(p[0], p[1]));
+      return k12MC(`The point ${kPt(x, y)} is ${T[0]}. Where does it land?`, kPt(T[1][0], T[1][1]), KSH(pool), 'Use the rule for that move, one coordinate at a time.', `${kPt(x, y)} ${T[0]} lands at ${kPt(T[1][0], T[1][1])}.`); }}
+];
+
+/* ===== Grade 9: Algebra I ===== */
+K12M['9'] = [
+  {id:'m9_lin', t:'Solve multi-step linear equations', std:'A-REI.3',
+    learn:'Distribute to clear parentheses, combine like terms, then use inverse operations on both sides until the variable is alone. Check by substituting your answer.',
+    ex:'4(x − 3) = 20: 4x − 12 = 20, 4x = 32, x = 8.',
+    gen(){ const x = KR(-10, 10), a = KR(2, 9), b = kNZ(-9, 9), d = KR(-15, 15), c = a * (x + b) + d;
+      return kTy(`Solve: ${a}${kBin(b)}${d ? (d < 0 ? ' − ' + -d : ' + ' + d) : ''} = ${kNeg(c)}`, x, 'Distribute first, then undo the adding and the multiplying.', `${kLin(a, a * b + d)} = ${kNeg(c)}, so ${a}x = ${kNeg(c - a * b - d)} and x = ${kNeg(x)}.`); }},
+  {id:'m9_slopeint', t:'Slope-intercept form', std:'A-CED.2',
+    learn:'y = mx + b: m is the slope and b is the y-intercept (where the line crosses the y-axis). To write a line through two points, find the slope, then solve for b using one point.',
+    ex:'Through (0, 3) with slope 2: y = 2x + 3. Through (1, 5) and (3, 9): m = 2, 5 = 2(1) + b, b = 3, so y = 2x + 3.',
+    gen(){ const m = kNZ(-6, 6), b = KR(-9, 9), k = KR(1, 3);
+      if (k === 1) return k12MC(`What is the slope of y = ${kLin(m, b)}?`, kNeg(m), [kNeg(b), kNeg(-m), kNeg(m + 1)], 'In y = mx + b, the slope is the number in front of x.', `The slope is ${kNeg(m)}.`);
+      if (k === 2) return k12MC(`What is the y-intercept of y = ${kLin(m, b)}?`, kPt(0, b), [kPt(b, 0), kPt(0, m), kPt(m, b)], 'The y-intercept is where x = 0.', `When x = 0, y = ${kNeg(b)}. The y-intercept is ${kPt(0, b)}.`);
+      const x1 = KR(-4, 4), x2 = x1 + KR(1, 4), y1 = m * x1 + b, y2 = m * x2 + b;
+      return k12MC(`Which equation is the line through ${kPt(x1, y1)} and ${kPt(x2, y2)}?`, `y = ${kLin(m, b)}`, [`y = ${kLin(-m, b)}`, `y = ${kLin(m, -b || 1)}`, `y = ${kLin(b || 1, m)}`], 'Find the slope first, then put one point into y = mx + b to find b.', `Slope = ${kNeg(y2 - y1)} ÷ ${x2 - x1} = ${kNeg(m)}. Then ${kNeg(y1)} = ${kNeg(m)}(${kNeg(x1)}) + b, so b = ${kNeg(b)}.`); }},
+  {id:'m9_sys', t:'Solve systems by elimination', std:'A-REI.6',
+    learn:'Multiply one or both equations so a variable has opposite coefficients, then add the equations to eliminate it. Solve for the remaining variable and substitute back.',
+    ex:'2x + y = 7 and x − y = 2: add → 3x = 9, x = 3, then y = 1.',
+    gen(){ const x = KR(-5, 5), y = KR(-5, 5), a1 = KR(1, 4), b1 = kNZ(-4, 4), a2 = kNZ(-4, 4), b2 = KR(1, 4); if (a1 * b2 - a2 * b1 === 0 || x === y) return this.gen();
+      const e = (a, b) => `${kLin(a, 0).replace(/^0$/, '')}${kTerm(b, 'y', !a)}`, c1 = a1 * x + b1 * y, c2 = a2 * x + b2 * y;
+      return k12MC(`Solve the system:  ${e(a1, b1)} = ${kNeg(c1)}  and  ${e(a2, b2)} = ${kNeg(c2)}`, kPt(x, y), [kPt(y, x), kPt(-x, y), kPt(x, -y)], 'Make the x or y coefficients opposites, then add the equations.', `x = ${kNeg(x)}, y = ${kNeg(y)}. Check: ${a1}(${kNeg(x)}) + ${kPar(b1)}(${kNeg(y)}) = ${kNeg(c1)} and ${kPar(a2)}(${kNeg(x)}) + ${b2}(${kNeg(y)}) = ${kNeg(c2)}.`); }},
+  {id:'m9_ineq', t:'Multi-step inequalities', std:'A-REI.3',
+    learn:'Collect the variable on one side, like an equation. If you multiply or divide by a negative number, reverse the inequality sign. The solution is a range of values.',
+    ex:'3x − 4 ≥ 5x + 6: −2x ≥ 10, divide by −2 and flip, x ≤ −5.',
+    gen(){ const v = KR(-8, 8), a = KR(-6, 6); let c = KR(-6, 6); while (c === a) c = KR(-6, 6); const b = KR(-12, 12), d = (a - c) * v + b, s = KP(['<', '>', '≤', '≥']), F = {'<':'>', '>':'<', '≤':'≥', '≥':'≤'}, r = a - c > 0 ? s : F[s];
+      return k12MC(`Solve: ${kLin(a, b)} ${s} ${kLin(c, d)}`, `x ${r} ${kNeg(v)}`, [`x ${F[r]} ${kNeg(v)}`, `x ${r} ${kNeg(-v)}`, `x ${F[r]} ${kNeg(-v)}`], 'Move the x terms to one side. Did you divide by a negative?', `${kTerm(a - c, 'x', true)} ${s} ${kNeg(d - b)}; divide by ${kNeg(a - c)}${a - c < 0 ? ' and flip' : ''}: x ${r} ${kNeg(v)}.`); }},
+  {id:'m9_poly', t:'Add and multiply polynomials', std:'A-APR.1',
+    learn:'To add polynomials, combine like terms. To multiply two binomials, multiply every term in the first by every term in the second (First, Outer, Inner, Last), then combine like terms.',
+    ex:'(x + 3)(2x − 1) = 2x' + kSup(2) + ' − x + 6x − 3 = 2x' + kSup(2) + ' + 5x − 3.',
+    gen(){ const a = KR(1, 4), b = kNZ(-7, 7), c = KR(1, 4), d = kNZ(-7, 7);
+      if (Math.random() < .35) { const p = [KR(-5, 5) || 1, KR(-9, 9), KR(-9, 9)], q = [KR(-5, 5), KR(-9, 9), KR(-9, 9)]; if (p[0] + q[0] === 0) return this.gen(); return k12MC(`Simplify: (${kPoly(p)}) + (${kPoly(q)})`, kPoly(p.map((v, i) => v + q[i])), [kPoly(p.map((v, i) => v - q[i])), kPoly([p[0] * q[0], p[1] + q[1], p[2] + q[2]]), kPoly([p[0] + q[0], p[1] + q[1], p[2] - q[2]])], 'Add the x² terms, the x terms and the numbers separately.', `= ${kPoly(p.map((v, i) => v + q[i]))}.`); }
+      const t = `(${kLin(a, b)})(${kLin(c, d)})`, r = [a * c, a * d + b * c, b * d];
+      return k12MC(`Multiply: ${t}`, kPoly(r), [kPoly([a * c, 0, b * d]), kPoly([a * c, a * d - b * c, b * d]), kPoly([a * c, a * d + b * c, -b * d])], 'Use FOIL: First, Outer, Inner, Last. Then combine the middle terms.', `First ${kPoly([a * c, 0, 0])}, Outer ${kPoly([a * d, 0])}, Inner ${kPoly([b * c, 0])}, Last ${kNeg(b * d)}. Combined: ${kPoly(r)}.`); }},
+  {id:'m9_factor', t:'Factor quadratic trinomials', std:'A-SSE.2',
+    learn:'To factor x' + kSup(2) + ' + bx + c, find two numbers that MULTIPLY to c and ADD to b. Then write (x + first)(x + second).',
+    ex:'x' + kSup(2) + ' + 7x + 12: 3 × 4 = 12 and 3 + 4 = 7, so (x + 3)(x + 4).',
+    gen(){ const p = kNZ(-9, 9), q = kNZ(-9, 9), r = kPoly([1, p + q, p * q]);
+      return k12MC(`Factor: ${r}`, `${kBin(p)}${kBin(q)}`, [`${kBin(-p)}${kBin(-q)}`, `${kBin(p)}${kBin(-q)}`, `${kBin(p + q)}${kBin(1)}`], `Find two numbers that multiply to ${kNeg(p * q)} and add to ${kNeg(p + q)}.`, `${kNeg(p)} × ${kPar(q)} = ${kNeg(p * q)} and ${kNeg(p)} + ${kPar(q)} = ${kNeg(p + q)}, so ${kBin(p)}${kBin(q)}.`); }},
+  {id:'m9_quad', t:'Solve quadratics by factoring', std:'A-REI.4b',
+    learn:'Set the equation equal to 0 and factor. If a product is 0, one of the factors must be 0 (the zero product property). Solve each factor.',
+    ex:'x' + kSup(2) + ' − x − 6 = 0: (x − 3)(x + 2) = 0, so x = 3 or x = −2.',
+    gen(){ const p = kNZ(-9, 9); let q = kNZ(-9, 9); if (q === p) q = -p || 1; const S = (u, v) => `x = ${kNeg(Math.min(u, v))} or x = ${kNeg(Math.max(u, v))}`;
+      return k12MC(`Solve: ${kPoly([1, -(p + q), p * q])} = 0`, S(p, q), [S(-p, -q), S(p, -q), S(p * q, 1)], 'Factor, then set each factor equal to 0.', `${kBin(-p)}${kBin(-q)} = 0, so x = ${kNeg(p)} or x = ${kNeg(q)}.`); }},
+  {id:'m9_func', t:'Evaluate functions', std:'F-IF.2',
+    learn:'Function notation f(x) names the output for input x. To find f(−2), replace every x with (−2) and simplify carefully, using parentheses for negatives.',
+    ex:'f(x) = x' + kSup(2) + ' − 3x + 1. f(−2) = 4 + 6 + 1 = 11.',
+    gen(){ const a = kNZ(-3, 3), b = KR(-6, 6), c = KR(-9, 9), v = KR(-4, 4); return kTy(`If f(x) = ${kPoly([a, b, c])}, what is f(${kNeg(v)})?`, a * v * v + b * v + c, 'Put the number in parentheses wherever you see x. Square before you multiply.', `f(${kNeg(v)}) = ${kNeg(a)}(${kNeg(v)})${kSup(2)} + ${kPar(b)}(${kNeg(v)}) + ${kPar(c)} = ${kNeg(a * v * v)} + ${kPar(b * v)} + ${kPar(c)} = ${kNeg(a * v * v + b * v + c)}.`); }},
+  {id:'m9_growth', t:'Linear and exponential patterns', std:'F-LE.1',
+    learn:'Linear patterns change by the same AMOUNT each step (add or subtract a constant). Exponential patterns change by the same FACTOR each step (multiply by a constant). Exponential growth eventually beats any linear growth.',
+    ex:'5, 8, 11, 14 adds 3 each time (linear). 5, 10, 20, 40 doubles each time (exponential).',
+    gen(){ const lin = Math.random() < .5, a = KR(2, 9), s = lin ? KR(2, 12) : KR(2, 3), seq = Array.from({length:4}, (_, i) => lin ? a + i * s : a * Math.pow(s, i)), nx = lin ? a + 4 * s : a * Math.pow(s, 4);
+      return Math.random() < .5 ? k12MC(`Is the pattern ${seq.join(', ')}, ... linear or exponential?`, lin ? 'linear' : 'exponential', [lin ? 'exponential' : 'linear'], 'Check: is the same number ADDED each time, or is each term MULTIPLIED by the same number?', lin ? `It adds ${s} each time, so it is linear.` : `Each term is multiplied by ${s}, so it is exponential.`, {keep:true}) : kTy(`What is the next number: ${seq.join(', ')}, ...?`, nx, 'Find the rule first: add the same amount, or multiply by the same factor?', lin ? `Add ${s}: ${seq[3]} + ${s} = ${nx}.` : `Multiply by ${s}: ${seq[3]} × ${s} = ${nx}.`); }}
+];
+
+/* ===== Grade 10: Geometry ===== */
+K12M['10'] = [
+  {id:'m10_tri', t:'Angles in triangles', std:'G-CO.10',
+    learn:'The three angles of any triangle add to 180°. An exterior angle equals the sum of the two remote interior angles. In an isosceles triangle, the two base angles are equal.',
+    ex:'Angles 50° and 70°: the third is 180 − 120 = 60°.',
+    gen(){ const k = KR(1, 3), a = KR(20, 100), b = KR(20, 160 - a);
+      if (k === 1) return kTy(`Two angles of a triangle measure ${a}° and ${b}°. How many degrees is the third angle?`, 180 - a - b, 'All three angles add to 180°.', `180 − ${a} − ${b} = ${180 - a - b}°.`);
+      if (k === 2) return kTy(`An exterior angle of a triangle is next to an interior angle. The two remote interior angles are ${a}° and ${b}°. How many degrees is the exterior angle?`, a + b, 'An exterior angle equals the sum of the two interior angles that are not next to it.', `${a} + ${b} = ${a + b}°.`);
+      const v = 2 * KR(10, 70); return kTy(`An isosceles triangle has a vertex angle of ${v}°. How many degrees is each base angle?`, (180 - v) / 2, 'The two base angles are equal, and all three add to 180°.', `(180 − ${v}) ÷ 2 = ${(180 - v) / 2}°.`); }},
+  {id:'m10_par', t:'Parallel lines and transversals', std:'G-CO.9',
+    learn:'When a transversal crosses two parallel lines, corresponding angles are equal, alternate interior angles are equal, and same-side (consecutive) interior angles add to 180°.',
+    ex:'If one angle is 65°, its alternate interior angle is 65° and the same-side interior angle is 115°.',
+    gen(){ const a = KR(30, 150), t = KP([['corresponding angle', a], ['alternate interior angle', a], ['alternate exterior angle', a], ['same-side interior angle', 180 - a]]); if (a === 90) return this.gen();
+      return k12MC(`A transversal crosses two parallel lines. One angle is ${a}°. What is its ${t[0]}?`, `${t[1]}°`, [`${t[1] === a ? 180 - a : a}°`, `${Math.abs(90 - a)}°`, `${360 - a}°`], 'Corresponding and alternate angles are equal. Same-side interior angles are supplementary.', `The ${t[0]} is ${t[1]}°.`); }},
+  {id:'m10_sim', t:'Similar triangles', std:'G-SRT.5',
+    learn:'Similar figures have the same shape: equal angles and proportional sides. Find the scale factor by dividing matching sides, then multiply (or set up a proportion) to find a missing side.',
+    ex:'Sides 3, 4, 5 and a similar triangle with shortest side 9: scale factor 3, so the others are 12 and 15.',
+    gen(){ const s = [KR(2, 9), KR(3, 12), KR(4, 15)].sort((x, y) => x - y), k = KR(2, 5), i = KR(1, 2); return kTy(`Triangle ABC has sides ${s.join(', ')}. A similar triangle has shortest side ${s[0] * k}. How long is the side that matches ${s[i]}?`, s[i] * k, 'Scale factor = new shortest side ÷ old shortest side.', `Scale factor ${s[0] * k} ÷ ${s[0]} = ${k}, so ${s[i]} × ${k} = ${s[i] * k}.`); }},
+  {id:'m10_special', t:'Special right triangles', std:'G-SRT.8',
+    learn:'In a 45-45-90 triangle the legs are equal and the hypotenuse is leg × √2. In a 30-60-90 triangle, if the short leg is s, the long leg is s√3 and the hypotenuse is 2s.',
+    ex:'45-45-90 with leg 5: hypotenuse 5√2. 30-60-90 with short leg 4: long leg 4√3, hypotenuse 8.',
+    gen(){ const s = KR(2, 12), k = KR(1, 3);
+      if (k === 1) return k12MC(`A 45-45-90 triangle has legs of length ${s}. How long is the hypotenuse?`, `${s}√2`, [`${s}√3`, `${2 * s}`, `${s * s}`], 'Hypotenuse = leg × √2.', `${s} × √2 = ${s}√2.`);
+      if (k === 2) return k12MC(`A 30-60-90 triangle has a short leg of ${s}. How long is the hypotenuse?`, `${2 * s}`, [`${s}√3`, `${s}√2`, `${3 * s}`], 'Hypotenuse = 2 × short leg.', `2 × ${s} = ${2 * s}.`);
+      return k12MC(`A 30-60-90 triangle has a short leg of ${s}. How long is the long leg?`, `${s}√3`, [`${s}√2`, `${2 * s}`, `${s}/√3`], 'Long leg = short leg × √3.', `${s} × √3 = ${s}√3.`); }},
+  {id:'m10_trig', t:'Sine, cosine and tangent', std:'G-SRT.6',
+    learn:'For an acute angle A in a right triangle: sin A = opposite ÷ hypotenuse, cos A = adjacent ÷ hypotenuse, tan A = opposite ÷ adjacent. Remember SOH CAH TOA.',
+    ex:'Opposite 3, adjacent 4, hypotenuse 5: sin A = 3/5, cos A = 4/5, tan A = 3/4.',
+    gen(){ const t = KP([[3, 4, 5], [5, 12, 13], [8, 15, 17], [7, 24, 25], [4, 3, 5], [12, 5, 13]]), [o, a, h] = t, f = KP([['sin', o, h], ['cos', a, h], ['tan', o, a]]);
+      return k12MC(`In right triangle ABC, the side opposite angle A is ${o}, the side adjacent to A is ${a}, and the hypotenuse is ${h}. What is ${f[0]} A?`, `${f[1]}/${f[2]}`, [`${f[2]}/${f[1]}`].concat([`${o}/${h}`, `${a}/${h}`, `${o}/${a}`, `${a}/${o}`].filter(x => x !== `${f[1]}/${f[2]}`)), 'SOH CAH TOA: Sine = Opposite/Hypotenuse, Cosine = Adjacent/Hypotenuse, Tangent = Opposite/Adjacent.', `${f[0]} A = ${f[0] === 'sin' ? 'opposite ÷ hypotenuse' : f[0] === 'cos' ? 'adjacent ÷ hypotenuse' : 'opposite ÷ adjacent'} = ${f[1]}/${f[2]}.`, {keepText:true}); }},
+  {id:'m10_arc', t:'Arc length and sector area', std:'G-C.5',
+    learn:'An arc is part of a circle\'s edge. Arc length = (angle ÷ 360) × 2πr. A sector is a pizza-slice piece. Sector area = (angle ÷ 360) × πr' + kSup(2) + '.',
+    ex:'r = 6, angle 60°: arc = (60/360) × 12π = 2π; sector area = (60/360) × 36π = 6π.',
+    gen(){ const th = KP([30, 45, 60, 90, 120, 180, 270]), r = KP([2, 3, 4, 6, 8, 9, 10, 12]);
+      return Math.random() < .5 ? k12MC(`A circle has radius ${r}. What is the length of an arc with a central angle of ${th}°? Answer in terms of π.`, kPi(th * r, 180), [kPi(th * r * r, 360), kPi(th * r, 360), kPi(2 * r, 1)], 'Arc length = (angle ÷ 360) × 2πr.', `(${th}/360) × 2π(${r}) = ${kPi(th * r, 180)}.`) : k12MC(`A circle has radius ${r}. What is the area of a sector with a central angle of ${th}°? Answer in terms of π.`, kPi(th * r * r, 360), [kPi(th * r, 180), kPi(r * r, 1), kPi(th * r * r, 180)], 'Sector area = (angle ÷ 360) × πr².', `(${th}/360) × π(${r})${kSup(2)} = ${kPi(th * r * r, 360)}.`); }},
+  {id:'m10_vol', t:'Volume of solids', std:'G-GMD.3',
+    learn:'Prism and cylinder: V = (area of base) × height. Pyramid and cone: V = ⅓ × (area of base) × height. Sphere: V = (4/3)πr' + kSup(3) + '.',
+    ex:'A square pyramid with base side 6 and height 5: ⅓ × 36 × 5 = 60 cubic units.',
+    gen(){ const k = KR(1, 3);
+      if (k === 1) { const s = KR(2, 12); let h = KR(2, 15); while ((s * s * h) % 3) h++; return k12MC(`A square pyramid has a base side of ${s} and a height of ${h}. What is its volume?`, `${s * s * h / 3} cubic units`, [`${s * s * h} cubic units`, `${s * h} cubic units`, `${s * s * h / 2} cubic units`], 'Pyramid: ⅓ × base area × height.', `⅓ × ${s}${kSup(2)} × ${h} = ⅓ × ${s * s * h} = ${s * s * h / 3} cubic units.`); }
+      if (k === 2) { const l = KR(2, 12), w = KR(2, 12), h = KR(2, 12); return kTy(`A rectangular prism is ${l} by ${w} by ${h}. What is its volume, in cubic units?`, l * w * h, 'Prism: base area × height.', `${l} × ${w} × ${h} = ${l * w * h}.`); }
+      const d = 2 * KR(1, 8), h = KR(2, 12), r = d / 2; return k12MC(`A cylinder has a diameter of ${d} and a height of ${h}. What is its volume, in terms of π?`, `${r * r * h}π`, [`${d * d * h}π`, `${d * h}π`, `${kfr(r * r * h, 3)}π`], 'Use the radius, which is half the diameter: V = πr²h.', `r = ${r}, so π × ${r * r} × ${h} = ${r * r * h}π.`); }},
+  {id:'m10_dist', t:'Distance and midpoint', std:'G-GPE.6',
+    learn:'Midpoint: average the x values and average the y values. Distance: d = √((x₂ − x₁)' + kSup(2) + ' + (y₂ − y₁)' + kSup(2) + '), which is the Pythagorean theorem on the coordinate plane.',
+    ex:'(1, 2) and (4, 6): midpoint (2.5, 4); distance √(9 + 16) = 5.',
+    gen(){ if (Math.random() < .5) { const t = KP([[3, 4, 5], [6, 8, 10], [5, 12, 13], [8, 6, 10], [4, 3, 5]]), x1 = KR(-6, 6), y1 = KR(-6, 6), sx = KP([1, -1]), sy = KP([1, -1]), x2 = x1 + sx * t[0], y2 = y1 + sy * t[1];
+        return kTy(`What is the distance between ${kPt(x1, y1)} and ${kPt(x2, y2)}?`, t[2], 'Find the change in x and the change in y, square them, add, and take the square root.', `Δx = ${t[0]}, Δy = ${t[1]}; √(${t[0] * t[0]} + ${t[1] * t[1]}) = √${t[2] * t[2]} = ${t[2]}.`); }
+      const x1 = KR(-8, 8), y1 = KR(-8, 8), x2 = x1 + 2 * KR(-5, 5), y2 = y1 + 2 * KR(-5, 5), M = kPt((x1 + x2) / 2, (y1 + y2) / 2);
+      return k12MC(`What is the midpoint of ${kPt(x1, y1)} and ${kPt(x2, y2)}?`, M, [kPt(x2 - x1, y2 - y1), kPt((x2 - x1) / 2, (y2 - y1) / 2), kPt(x1 + x2, y1 + y2)], 'Average the x values, then average the y values.', `((${kNeg(x1)} + ${kPar(x2)}) ÷ 2, (${kNeg(y1)} + ${kPar(y2)}) ÷ 2) = ${M}.`); }},
+  {id:'m10_dil', t:'Dilations and reflections', std:'G-SRT.1',
+    learn:'A dilation centered at the origin with scale factor k multiplies both coordinates by k: (x, y) → (kx, ky). A reflection over the line y = x swaps the coordinates: (x, y) → (y, x). Over y = −x: (x, y) → (−y, −x).',
+    ex:'(2, −3) dilated by 3 is (6, −9). Reflected over y = x, it is (−3, 2).',
+    gen(){ const x = kNZ(-6, 6), y = kNZ(-6, 6); if (x === y || x === -y) return this.gen(); const k = KR(2, 4), T = KP([[`dilated by a scale factor of ${k} centered at the origin`, [k * x, k * y]], ['reflected over the line y = x', [y, x]], ['reflected over the line y = −x', [-y, -x]]]);
+      const pool = [[k * x, k * y], [x + k, y + k], [y, x], [-y, -x], [-x, -y], [x, -y]].filter(p => p[0] !== T[1][0] || p[1] !== T[1][1]).map(p => kPt(p[0], p[1]));
+      return k12MC(`The point ${kPt(x, y)} is ${T[0]}. What is its image?`, kPt(T[1][0], T[1][1]), KSH(pool), 'Use the coordinate rule for that transformation.', `The image is ${kPt(T[1][0], T[1][1])}.`); }},
+  {id:'m10_circle', t:'Equations of circles', std:'G-GPE.1',
+    learn:'A circle with center (h, k) and radius r has the equation (x − h)' + kSup(2) + ' + (y − k)' + kSup(2) + ' = r' + kSup(2) + '. Watch the signs: (x + 2) means h = −2.',
+    ex:'(x − 3)' + kSup(2) + ' + (y + 1)' + kSup(2) + ' = 16 has center (3, −1) and radius 4.',
+    gen(){ const h = KR(-9, 9), k = KR(-9, 9), r = KR(1, 9), sq = v => v === 0 ? '' : '', P = (v, c) => v === 0 ? `${c}${kSup(2)}` : `(${c} ${v > 0 ? '−' : '+'} ${Math.abs(v)})${kSup(2)}`, eq = `${P(h, 'x')} + ${P(k, 'y')} = ${r * r}`;
+      return Math.random() < .5 ? k12MC(`What is the center of the circle ${eq}?`, kPt(h, k), [kPt(-h, -k), kPt(h, -k), kPt(k, h)], 'The center is (h, k). Flip the signs you see inside the parentheses.', `(x − h) and (y − k) give h = ${kNeg(h)} and k = ${kNeg(k)}. Center ${kPt(h, k)}.`) : k12MC(`What is the radius of the circle ${eq}?`, r, [r * r, 2 * r, r + 1], 'The number on the right is r². Take its square root.', `r${kSup(2)} = ${r * r}, so r = ${r}.`); }}
+];
+
+/* ===== Grade 11: Algebra II ===== */
+K12M['11'] = [
+  {id:'m11_disc', t:'The discriminant and the quadratic formula', std:'A-REI.4b',
+    learn:'For ax' + kSup(2) + ' + bx + c = 0, x = (−b ± √(b' + kSup(2) + ' − 4ac)) ÷ 2a. The discriminant b' + kSup(2) + ' − 4ac tells how many real solutions: positive means two, zero means one, negative means none (two complex solutions).',
+    ex:'x' + kSup(2) + ' − 6x + 7 = 0: x = (6 ± √8) ÷ 2 = 3 ± √2.',
+    gen(){ if (Math.random() < .5) { const a = kNZ(-4, 4), b = KR(-9, 9), c = kNZ(-9, 9), D = b * b - 4 * a * c, r = D > 0 ? 'two real solutions' : D === 0 ? 'one real solution' : 'no real solutions (two complex solutions)';
+        return k12MC(`How many real solutions does ${kPoly([a, b, c])} = 0 have?`, r, ['two real solutions', 'one real solution', 'no real solutions (two complex solutions)'].filter(x => x !== r), 'Compute b² − 4ac and check its sign.', `b² − 4ac = ${kPar(b)}${kSup(2)} − 4(${kNeg(a)})(${kNeg(c)}) = ${kNeg(D)}, so ${r}.`, {keep:true}); }
+      const p = kNZ(-6, 6), n = KP([2, 3, 5, 6, 7, 10, 11]), R = (u, s) => `x = ${kNeg(u)} ± ${s}`;
+      return k12MC(`Solve: ${kPoly([1, -2 * p, p * p - n])} = 0`, R(p, '√' + n), [R(-p, '√' + n), R(p, String(n)), R(p, '√' + (2 * n))], 'Use the quadratic formula. Simplify the square root at the end.', `x = (${kNeg(2 * p)} ± √(${4 * p * p} − ${4 * (p * p - n) < 0 ? '(' + kNeg(4 * (p * p - n)) + ')' : 4 * (p * p - n)})) ÷ 2 = (${kNeg(2 * p)} ± √${4 * n}) ÷ 2 = ${kNeg(p)} ± √${n}.`); }},
+  {id:'m11_cx', t:'Complex numbers', std:'N-CN.2',
+    learn:'i is the number with i' + kSup(2) + ' = −1. Powers of i repeat every 4: i, −1, −i, 1. Add complex numbers by adding real parts and imaginary parts. Multiply with FOIL and replace i' + kSup(2) + ' with −1.',
+    ex:'(2 + 3i)(1 − i) = 2 − 2i + 3i − 3i' + kSup(2) + ' = 2 + i + 3 = 5 + i.',
+    gen(){ const k = KR(1, 3);
+      if (k === 1) { const n = KR(2, 40), v = ['1', 'i', '−1', '−i'][n % 4]; return k12MC(`Simplify: i${kSup(n)}`, v, ['1', 'i', '−1', '−i'].filter(x => x !== v), 'Divide the exponent by 4 and use the remainder: 0 → 1, 1 → i, 2 → −1, 3 → −i.', `${n} ÷ 4 leaves remainder ${n % 4}, so i${kSup(n)} = ${v}.`, {keep:true}); }
+      const a = KR(-6, 6), b = kNZ(-6, 6), c = KR(-6, 6), d = kNZ(-6, 6);
+      if (k === 2) return k12MC(`Simplify: (${kCx(a, b)}) + (${kCx(c, d)})`, kCx(a + c, b + d), [kCx(a + c, b - d), kCx(a * c, b * d), kCx(a - c, b + d)], 'Add the real parts. Add the imaginary parts.', `Real: ${kNeg(a)} + ${kPar(c)} = ${kNeg(a + c)}; imaginary: ${kNeg(b)} + ${kPar(d)} = ${kNeg(b + d)}.`);
+      return k12MC(`Multiply: (${kCx(a, b)})(${kCx(c, d)})`, kCx(a * c - b * d, a * d + b * c), [kCx(a * c + b * d, a * d + b * c), kCx(a * c, b * d), kCx(a * c - b * d, a * d - b * c)], 'FOIL, then change i² to −1.', `${kNeg(a * c)} + ${kPar(a * d)}i + ${kPar(b * c)}i + ${kPar(b * d)}i² = ${kNeg(a * c)} + ${kPar(a * d + b * c)}i − ${kPar(b * d)} = ${kCx(a * c - b * d, a * d + b * c)}.`); }},
+  {id:'m11_rad', t:'Radicals and rational exponents', std:'N-RN.2',
+    learn:'Simplify a square root by pulling out perfect square factors: √50 = √(25 × 2) = 5√2. A rational exponent means a root and a power: b' + kSup('m/n') + ' = (ⁿ√b)' + kSup('m') + '. So 8' + kSup('2/3') + ' = (∛8)' + kSup(2) + ' = 4.',
+    ex:'√72 = √(36 × 2) = 6√2. 16' + kSup('3/4') + ' = 2' + kSup(3) + ' = 8.',
+    gen(){ if (Math.random() < .5) { const k = KR(2, 9), m = KP([2, 3, 5, 6, 7]); return k12MC(`Simplify: √${k * k * m}`, `${k}√${m}`, [`${m}√${k}`, `${k * m}√${k}`, `${k * k}√${m}`], 'Find the largest perfect square that divides the number.', `${k * k * m} = ${k * k} × ${m}, so √${k * k * m} = ${k}√${m}.`); }
+      const t = KP([[8, 2, 3, 4], [27, 2, 3, 9], [16, 3, 4, 8], [32, 2, 5, 4], [64, 1, 2, 8], [81, 3, 4, 27], [125, 2, 3, 25], [4, 3, 2, 8], [9, 3, 2, 27], [16, 1, 4, 2], [100, 3, 2, 1000]]);
+      return k12MC(`Evaluate: ${t[0]}${kSup(t[1] + '/' + t[2])}`, kN(t[3]), [kN(Math.round(t[0] * t[1] / t[2])), kN(Math.pow(Math.round(Math.pow(t[0], 1 / t[2])), t[1]) + 1), kN(Math.round(Math.pow(t[0], 1 / t[2])))].filter(x => x !== kN(t[3])), `Take the ${t[2] === 2 ? 'square' : t[2] === 3 ? 'cube' : t[2] + 'th'} root first, then raise it to the power ${t[1]}.`, `The ${t[2] === 2 ? 'square' : t[2] === 3 ? 'cube' : t[2] + 'th'} root of ${t[0]} is ${Math.round(Math.pow(t[0], 1 / t[2]))}, and ${Math.round(Math.pow(t[0], 1 / t[2]))}${kSup(t[1])} = ${kN(t[3])}.`); }},
+  {id:'m11_expo', t:'Exponential growth and decay', std:'F-IF.8b',
+    learn:'In y = a(b)' + kSup('x') + ', a is the starting amount. If b > 1, it grows by (b − 1) × 100% each step. If 0 < b < 1, it decays by (1 − b) × 100% each step. A = P(1 + r)' + kSup('t') + ' models growth at rate r per period.',
+    ex:'y = 500(1.08)' + kSup('x') + ' grows 8% per year. y = 200(0.75)' + kSup('x') + ' decays 25% per step.',
+    gen(){ if (Math.random() < .55) { const b = KP([1.02, 1.05, 1.08, 1.1, 1.2, 1.5, 0.98, 0.95, 0.9, 0.8, 0.75, 0.6, 0.5]), a = 50 * KR(1, 40), g = b > 1, p = Math.round(Math.abs(b - 1) * 100);
+        return k12MC(`What does y = ${kN(a)}(${b})${kSup('x')} model?`, `${g ? 'growth' : 'decay'} of ${p}% per step`, [`${g ? 'decay' : 'growth'} of ${p}% per step`, `${g ? 'growth' : 'decay'} of ${Math.round(b * 100)}% per step`, `${g ? 'growth' : 'decay'} of ${b}% per step`], 'Compare b with 1. The rate is the distance from 1, written as a percent.', `b = ${b} is ${g ? 'greater' : 'less'} than 1, and |${b} − 1| = ${(+Math.abs(b - 1).toFixed(2))}, so ${g ? 'growth' : 'decay'} of ${p}% per step.`); }
+      const P = 1000 * KR(1, 5), r = KP([10, 20, 50, 100]), t = KR(2, 3), A = P * Math.pow(1 + r / 100, t);
+      return kTy(`$${kN(P)} grows ${r}% each year, compounded once a year. How many dollars is it worth after ${t} years?`, Math.round(A), `Use A = P(1 + r)^t with r = ${r / 100}.`, `${kN(P)} × ${1 + r / 100}${kSup(t)} = $${kN(Math.round(A))}.`); }},
+  {id:'m11_log', t:'Logarithms', std:'F-LE.4',
+    learn:'A logarithm answers "what exponent?": log' + '<sub>b</sub>' + '(x) = y means b' + kSup('y') + ' = x. So log<sub>2</sub>(8) = 3 because 2' + kSup(3) + ' = 8. Rules: log(xy) = log x + log y, log(x/y) = log x − log y, log(x' + kSup('n') + ') = n log x.',
+    ex:'log<sub>10</sub>(1000) = 3. log<sub>3</sub>(1/9) = −2.',
+    gen(){ const b = KP([2, 3, 5, 10]), e = KR(b === 10 ? -2 : -2, b === 2 ? 6 : 4), x = e >= 0 ? kN(Math.pow(b, e)) : `1/${Math.pow(b, -e)}`;
+      if (Math.random() < .65) return kTy(`Evaluate: log<sub>${b}</sub>(${x})`, e, `Ask: ${b} to what power gives ${x}?`, `${b}${kSup(kNeg(e))} = ${x}, so log<sub>${b}</sub>(${x}) = ${kNeg(e)}.`, {say:`log base ${b} of ${x}`});
+      const m = KR(2, 9), n = KR(2, 9); return k12MC(`Which is equal to log<sub>${b}</sub>(${m}) + log<sub>${b}</sub>(${n})?`, `log<sub>${b}</sub>(${m * n})`, [`log<sub>${b}</sub>(${m + n})`, `log<sub>${b * 2}</sub>(${m * n})`, `log<sub>${b}</sub>(${m})·log<sub>${b}</sub>(${n})`], 'The log of a product is the sum of the logs.', `log(${m}) + log(${n}) = log(${m} × ${n}) = log<sub>${b}</sub>(${m * n}).`); }},
+  {id:'m11_comp', t:'Composition and inverse functions', std:'F-BF.4a',
+    learn:'f(g(x)) means put x into g first, then put that result into f. The inverse f' + kSup('−1') + ' undoes f. To find it, write y = f(x), swap x and y, and solve for y.',
+    ex:'f(x) = 2x + 1, g(x) = x − 3: f(g(5)) = f(2) = 5. Inverse of f: x = 2y + 1, so f' + kSup('−1') + '(x) = (x − 1)/2.',
+    gen(){ const a = kNZ(-5, 5), b = KR(-9, 9), c = kNZ(-5, 5), d = KR(-9, 9), v = KR(-4, 4);
+      if (Math.random() < .55) { const g = c * v + d; return kTy(`f(x) = ${kLin(a, b)} and g(x) = ${kLin(c, d)}. What is f(g(${kNeg(v)}))?`, a * g + b, 'Find g first. Then put that answer into f.', `g(${kNeg(v)}) = ${kNeg(g)}, and f(${kNeg(g)}) = ${kNeg(a * g + b)}.`); }
+      const A = KR(2, 7), B = kNZ(-9, 9), inv = `f${kSup('−1')}(x) = (x ${B < 0 ? '+' : '−'} ${Math.abs(B)})/${A}`;
+      return k12MC(`What is the inverse of f(x) = ${kLin(A, B)}?`, inv, [`f${kSup('−1')}(x) = (x ${B < 0 ? '−' : '+'} ${Math.abs(B)})/${A}`, `f${kSup('−1')}(x) = ${A}x ${B < 0 ? '+' : '−'} ${Math.abs(B)}`, `f${kSup('−1')}(x) = 1/(${kLin(A, B)})`], 'Swap x and y, then solve for y: undo the adding, then undo the multiplying.', `x = ${A}y ${B < 0 ? '−' : '+'} ${Math.abs(B)}, so y = (x ${B < 0 ? '+' : '−'} ${Math.abs(B)})/${A}.`); }},
+  {id:'m11_rem', t:'The remainder theorem', std:'A-APR.2',
+    learn:'When a polynomial p(x) is divided by (x − a), the remainder is p(a). If p(a) = 0, then (x − a) is a factor.',
+    ex:'p(x) = x' + kSup(3) + ' − 2x + 5 divided by (x − 2): p(2) = 8 − 4 + 5 = 9, so the remainder is 9.',
+    gen(){ const c = [1, KR(-5, 5), KR(-9, 9), KR(-9, 9)], a = kNZ(-3, 3), r = c[0] * a * a * a + c[1] * a * a + c[2] * a + c[3];
+      return kTy(`What is the remainder when ${kPoly(c)} is divided by ${kBin(-a)}?`, r, `By the remainder theorem, evaluate p(${kNeg(a)}).`, `p(${kNeg(a)}) = ${kNeg(r)}, so the remainder is ${kNeg(r)}.`); }},
+  {id:'m11_seq', t:'Arithmetic and geometric sequences', std:'F-BF.2',
+    learn:'Arithmetic: add the same difference d: aₙ = a₁ + (n − 1)d. Geometric: multiply by the same ratio r: aₙ = a₁ · r' + kSup('n−1') + '.',
+    ex:'3, 7, 11, ...: a₁₀ = 3 + 9 × 4 = 39. 2, 6, 18, ...: a₆ = 2 × 3' + kSup(5) + ' = 486.',
+    gen(){ if (Math.random() < .5) { const a = KR(-10, 20), d = kNZ(-7, 9), n = KR(8, 40); return kTy(`An arithmetic sequence starts ${a}, ${a + d}, ${a + 2 * d}, ... What is term number ${n}?`, a + (n - 1) * d, 'aₙ = a₁ + (n − 1)d.', `${kNeg(a)} + (${n} − 1)(${kNeg(d)}) = ${kNeg(a + (n - 1) * d)}.`); }
+      const a = KR(1, 6), r = KP([2, 3, -2]), n = KR(4, r === 3 ? 6 : 8); return kTy(`A geometric sequence starts ${a}, ${a * r}, ${a * r * r}, ... What is term number ${n}?`, a * Math.pow(r, n - 1), 'aₙ = a₁ · r^(n − 1).', `${a} × (${kNeg(r)})${kSup(n - 1)} = ${kNeg(a * Math.pow(r, n - 1))}.`); }},
+  {id:'m11_rat', t:'Simplify rational expressions', std:'A-APR.6',
+    learn:'Factor the top and the bottom, then cancel common factors. Note values that make the original bottom zero; they are excluded.',
+    ex:'(x' + kSup(2) + ' − 9)/(x − 3) = (x − 3)(x + 3)/(x − 3) = x + 3, for x ≠ 3.',
+    gen(){ const p = kNZ(-9, 9), q = kNZ(-9, 9); if (p === q) return this.gen(); return k12MC(`Simplify: (${kPoly([1, p + q, p * q])}) ÷ ${kBin(p)}`, kBin(q).slice(1, -1), [kBin(-q).slice(1, -1), kBin(p).slice(1, -1), kBin(p + q).slice(1, -1)], 'Factor the top into two binomials, then cancel the one that matches the bottom.', `${kPoly([1, p + q, p * q])} = ${kBin(p)}${kBin(q)}. Cancel ${kBin(p)} to get ${kBin(q).slice(1, -1)} (x ≠ ${kNeg(-p)}).`); }}
+];
+
+/* ===== Grade 12: Precalculus and Statistics ===== */
+const KUC = {0:[0, 1], 30:[1, 2], 45:[2, 2], 60:[3, 2], 90:[4, 0]};   // [sin index, cos index] into the value table
+const KUV = ['0', '1/2', '√2/2', '√3/2', '1'];
+K12M['12'] = [
+  {id:'m12_rad', t:'Degrees and radians', std:'F-TF.1',
+    learn:'180° = π radians. To change degrees to radians, multiply by π/180. To change radians to degrees, multiply by 180/π.',
+    ex:'60° = 60 × π/180 = π/3. 3π/4 radians = 3/4 × 180 = 135°.',
+    gen(){ const d = KP([30, 45, 60, 90, 120, 135, 150, 180, 210, 225, 240, 270, 300, 315, 330, 360]), r = kPi(d, 180);
+      if (Math.random() < .5) return k12MC(`Convert ${d}° to radians.`, r, [kPi(d, 360), kPi(180, d), kPi(d, 90)], 'Multiply by π/180 and simplify.', `${d} × π/180 = ${r}.`);
+      return k12MC(`Convert ${r} radians to degrees.`, `${d}°`, [`${d / 2}°`, `${d * 2}°`, `${180 - d === 0 ? 90 : Math.abs(180 - d)}°`], 'Replace π with 180°.', `${r} = ${d}°.`); }},
+  {id:'m12_unit', t:'Exact values on the unit circle', std:'F-TF.3',
+    learn:'On the unit circle, a point at angle θ is (cos θ, sin θ). Memorize 30°, 45° and 60°: sin is 1/2, √2/2, √3/2 and cos runs the other way. Then use the quadrant for the sign: sin is positive in quadrants I and II, cos in I and IV.',
+    ex:'sin 150° = sin 30° = 1/2 (quadrant II, sin positive). cos 240° = −cos 60° = −1/2.',
+    gen(){ const d = KP([0, 30, 45, 60, 90, 120, 135, 150, 180, 210, 225, 240, 270, 300, 315, 330]), f = KP(['sin', 'cos']), ref = d % 180 === 0 ? 0 : d % 90 === 0 ? 90 : [30, 45, 60].find(a => [a, 180 - a, 180 + a, 360 - a].includes(d));
+      const base = KUV[KUC[ref][f === 'sin' ? 0 : 1]], q = d < 90 ? 1 : d < 180 ? 2 : d < 270 ? 3 : 4, rad = d * Math.PI / 180, val = f === 'sin' ? Math.sin(rad) : Math.cos(rad), neg = val < -1e-9 && base !== '0', r = (neg ? '−' : '') + base;
+      const pool = ['0', '1/2', '√2/2', '√3/2', '1', '−1/2', '−√2/2', '−√3/2', '−1'].filter(x => x !== r);
+      return k12MC(`What is ${f} ${d}°?`, r, KSH([(neg ? '' : '−') + base, KUV[KUC[ref][f === 'sin' ? 1 : 0]]].concat(KSH(pool))), 'Find the reference angle, use the 30-45-60 values, then decide the sign by the quadrant.', `${d}° has reference angle ${ref}°${d % 90 ? `, in quadrant ${['I', 'II', 'III', 'IV'][q - 1]}` : ''}. ${f} ${d}° = ${r}.`); }},
+  {id:'m12_count', t:'Permutations and combinations', std:'S-CP.9',
+    learn:'When ORDER matters (1st, 2nd, 3rd place), count permutations: nPr = n! ÷ (n − r)!. When order does NOT matter (choosing a group), count combinations: nCr = n! ÷ (r!(n − r)!).',
+    ex:'Gold, silver and bronze among 8 runners: 8 × 7 × 6 = 336. A 3-person committee from 8 people: 336 ÷ 6 = 56.',
+    gen(){ const n = KR(5, 10), r = KR(2, 4), P = Array.from({length:r}, (_, i) => n - i).reduce((x, y) => x * y, 1), f = [1, 1, 2, 6, 24][r], C = P / f;
+      return Math.random() < .5 ? kTy(`${n} students run for ${['', '', 'president and vice president', 'president, vice president and secretary', 'president, vice president, secretary and treasurer'][r]}. One student fills each office. How many ways can the ${r} offices be filled?`, P, 'Different offices means order matters: permutations.', `${n}P${r} = ${Array.from({length:r}, (_, i) => n - i).join(' × ')} = ${P}.`) : kTy(`How many ways can a group of ${r} be chosen from ${n} students, when the order does not matter?`, C, 'A group with no roles: order does not matter, so use combinations.', `${n}C${r} = ${P} ÷ ${r}! = ${P} ÷ ${f} = ${C}.`); }},
+  {id:'m12_prob', t:'Probability rules', std:'S-CP.7',
+    learn:'Independent events: P(A and B) = P(A) × P(B). Either event: P(A or B) = P(A) + P(B) − P(A and B). If A and B cannot happen together, P(A and B) = 0.',
+    ex:'Flip a coin and roll a die: P(heads and 6) = 1/2 × 1/6 = 1/12.',
+    gen(){ if (Math.random() < .5) { const e = KP([['heads on a coin', 1, 2], ['a 6 on a die', 1, 6], ['an even number on a die', 3, 6], ['a heart from a full deck of cards', 13, 52], ['a red card from a full deck', 26, 52]]); let f = KP([['heads on a coin', 1, 2], ['a 5 on a die', 1, 6], ['a number less than 3 on a die', 2, 6], ['a spinner landing on blue (1 of 4 equal parts)', 1, 4]]); if (f[0] === e[0]) return this.gen();
+        return k12MC(`Two independent events: getting ${e[0]} and getting ${f[0]}. What is the probability of both?`, kfr(e[1] * f[1], e[2] * f[2]), [kfr(e[1] * f[2] + f[1] * e[2], e[2] * f[2]), kfr(e[1] + f[1], e[2] + f[2]), kfr(e[1] * f[1], e[2] + f[2])], 'Independent events: multiply the probabilities.', `${kfr(e[1], e[2])} × ${kfr(f[1], f[2])} = ${kfr(e[1] * f[1], e[2] * f[2])}.`); }
+      const a = KR(2, 6) * 5, b = KR(2, 6) * 5, both = KR(1, 4) * 5; return k12MC(`P(A) = ${a / 100}, P(B) = ${b / 100} and P(A and B) = ${both / 100}. What is P(A or B)?`, String((a + b - both) / 100), [String((a + b) / 100), String(+(a * b / 10000).toFixed(4)), String((a + b + both) / 100)], 'Add the two probabilities, then subtract the overlap so it is not counted twice.', `${a / 100} + ${b / 100} − ${both / 100} = ${(a + b - both) / 100}.`); }},
+  {id:'m12_z', t:'z-scores and the normal curve', std:'S-ID.4',
+    learn:'A z-score tells how many standard deviations a value is from the mean: z = (x − mean) ÷ SD. In a normal distribution, about 68% of values are within 1 SD, 95% within 2 SD and 99.7% within 3 SD (the empirical rule).',
+    ex:'Mean 70, SD 5, score 80: z = 10 ÷ 5 = 2. About 95% of scores are between 60 and 80.',
+    gen(){ const mu = 5 * KR(8, 20), sd = KP([2, 4, 5, 8, 10, 12, 15]), z = KP([-2.5, -2, -1.5, -1, -0.5, 0.5, 1, 1.5, 2, 2.5, 3]), x = mu + z * sd;
+      if (Math.random() < .6 && Number.isInteger(x)) return kTy(`Test scores have a mean of ${mu} and a standard deviation of ${sd}. What is the z-score of a score of ${x}?`, z, 'z = (score − mean) ÷ standard deviation.', `(${x} − ${mu}) ÷ ${sd} = ${kNeg(z)}.`);
+      const k = KP([[1, '68%'], [2, '95%'], [3, '99.7%']]); return k12MC(`Heights are normally distributed with a mean of ${mu} cm and a standard deviation of ${sd} cm. About what percent of heights are between ${mu - k[0] * sd} cm and ${mu + k[0] * sd} cm?`, k[1], ['68%', '95%', '99.7%', '50%'].filter(v => v !== k[1]), 'How many standard deviations from the mean is each end? Then use the 68-95-99.7 rule.', `${mu - k[0] * sd} to ${mu + k[0] * sd} is within ${k[0]} standard deviation${k[0] > 1 ? 's' : ''} of the mean, which holds about ${k[1]} of values.`); }},
+  {id:'m12_interest', t:'Compound interest', std:'A-SSE.3c',
+    learn:'A = P(1 + r/n)' + kSup('nt') + ', where P is the starting amount, r the yearly rate as a decimal, n the number of times interest is added each year, and t the years. Simple interest (I = Prt) only earns on the original amount.',
+    ex:'$1,000 at 6% compounded monthly for 2 years: 1000(1 + 0.005)' + kSup(24) + ' ≈ $1,127.16.',
+    gen(){ const P = 500 * KR(2, 20), r = KP([2, 3, 4, 5, 6]), n = KP([[1, 'once a year'], [4, 'quarterly'], [12, 'monthly']]), t = KR(2, 6), A = Math.round(P * Math.pow(1 + r / 100 / n[0], n[0] * t) * 100), S = Math.round(P * (1 + r / 100 * t) * 100), Y = Math.round(P * Math.pow(1 + r / 100, t) * 100);
+      return k12MC(`You deposit $${kN(P)} at ${r}% interest compounded ${n[1]}. About how much is in the account after ${t} years?`, kMoney(A), [kMoney(S), kMoney(n[0] === 1 ? A + 100 * KR(5, 30) : Y === A ? A + 1000 : Y), kMoney(Math.round(P * r / 100 * t * 100))], `Use A = P(1 + r/n)^(nt) with r = ${r / 100}, n = ${n[0]}, t = ${t}.`, `${kN(P)}(1 + ${r / 100}/${n[0]})${kSup(n[0] * t)} ≈ ${kMoney(A)}. (Simple interest would give only ${kMoney(S)}.)`); }},
+  {id:'m12_series', t:'Arithmetic and geometric series', std:'A-SSE.4',
+    learn:'An arithmetic series adds terms of an arithmetic sequence: Sₙ = n(a₁ + aₙ) ÷ 2. A geometric series: Sₙ = a₁(1 − r' + kSup('n') + ') ÷ (1 − r), for r ≠ 1.',
+    ex:'1 + 2 + ... + 100 = 100 × 101 ÷ 2 = 5,050. 3 + 6 + 12 + 24 + 48 = 3(1 − 2' + kSup(5) + ')/(1 − 2) = 93.',
+    gen(){ if (Math.random() < .5) { const a = KR(1, 15), d = KR(1, 6), n = KR(8, 30), l = a + (n - 1) * d; return kTy(`Find the sum of the arithmetic series ${a} + ${a + d} + ${a + 2 * d} + ... + ${l} (${n} terms).`, n * (a + l) / 2, 'Sum = number of terms × (first + last) ÷ 2.', `${n} × (${a} + ${l}) ÷ 2 = ${kN(n * (a + l) / 2)}.`); }
+      const a = KR(1, 5), r = KP([2, 3]), n = KR(4, r === 2 ? 8 : 6), S = a * (Math.pow(r, n) - 1) / (r - 1); return kTy(`Find the sum of the first ${n} terms of the geometric series ${a} + ${a * r} + ${a * r * r} + ...`, S, 'Sum = a₁(1 − rⁿ) ÷ (1 − r).', `${a}(1 − ${r}${kSup(n)}) ÷ (1 − ${r}) = ${kN(S)}.`); }},
+  {id:'m12_vec', t:'Vectors', std:'N-VM.4',
+    learn:'A vector ⟨a, b⟩ has a direction and a length (magnitude). Magnitude = √(a' + kSup(2) + ' + b' + kSup(2) + '). Add vectors by adding matching parts. A scalar times a vector multiplies each part.',
+    ex:'⟨3, 4⟩ has magnitude 5. ⟨1, 2⟩ + ⟨4, −1⟩ = ⟨5, 1⟩. 3⟨2, −1⟩ = ⟨6, −3⟩.',
+    gen(){ const V = (a, b) => `⟨${kNeg(a)}, ${kNeg(b)}⟩`, k = KR(1, 3);
+      if (k === 1) { const t = KP([[3, 4, 5], [6, 8, 10], [5, 12, 13], [8, 15, 17]]), sa = KP([1, -1]), sb = KP([1, -1]); return kTy(`What is the magnitude of ${V(sa * t[0], sb * t[1])}?`, t[2], 'Square each part, add, then take the square root.', `√(${t[0] * t[0]} + ${t[1] * t[1]}) = √${t[2] * t[2]} = ${t[2]}.`); }
+      const a = KR(-8, 8), b = KR(-8, 8), c = KR(-8, 8), d = KR(-8, 8);
+      if (k === 2) return k12MC(`${V(a, b)} + ${V(c, d)} = ?`, V(a + c, b + d), [V(a - c, b - d), V(a * c, b * d), V(a + b, c + d)], 'Add the first parts together and the second parts together.', `⟨${kNeg(a)} + ${kPar(c)}, ${kNeg(b)} + ${kPar(d)}⟩ = ${V(a + c, b + d)}.`);
+      const s = kNZ(-5, 5); return k12MC(`${kNeg(s)}${V(a, b)} = ?`, V(s * a, s * b), [V(s * a, b), V(s + a, s + b), V(-s * a, -s * b)], 'Multiply each part by the scalar.', `${V(s * a, s * b)}.`); }},
+  {id:'m12_expeq', t:'Solve exponential and logarithmic equations', std:'F-LE.4',
+    learn:'If both sides have the same base, set the exponents equal. To solve log' + '<sub>b</sub>' + '(x) = k, rewrite it as x = b' + kSup('k') + '. When bases do not match, take a logarithm of both sides.',
+    ex:'3' + kSup('x + 1') + ' = 81 = 3' + kSup(4) + ', so x + 1 = 4 and x = 3. log<sub>2</sub>(x) = 5 means x = 32.',
+    gen(){ if (Math.random() < .5) { const b = KP([2, 3, 5]), m = KR(2, b === 2 ? 7 : 4), c = KR(-3, 3), x = m - c; return kTy(`Solve: ${b}${kSup(c ? `x ${c < 0 ? '−' : '+'} ${Math.abs(c)}` : 'x')} = ${kN(Math.pow(b, m))}`, x, `Write ${kN(Math.pow(b, m))} as a power of ${b}, then set the exponents equal.`, `${kN(Math.pow(b, m))} = ${b}${kSup(m)}, so x ${c ? (c < 0 ? '− ' : '+ ') + Math.abs(c) + ' ' : ''}= ${m} and x = ${kNeg(x)}.`); }
+      const b = KP([2, 3, 10]), k = KR(2, b === 10 ? 4 : 5); return kTy(`Solve: log<sub>${b}</sub>(x) = ${k}`, Math.pow(b, k), 'Rewrite in exponential form: x = base^k.', `x = ${b}${kSup(k)} = ${kN(Math.pow(b, k))}.`, {say:`log base ${b} of x equals ${k}`}); }}
+];
+
+/* ===================== K-12 Practice Center: reading and English skills, K to grade 5 (k12ela.js) =====================
+   Same skill format as k12math.js. Two kinds of question sources:
+   - gen(): builds a question from a word table (rhymes, sight words, plurals...), so practice varies.
+   - bank: [[question, right answer, [wrong answers], why], ...]; the engine draws up to 10 without repeats.
+   - read: [{title, text, qs:[[question, right, [wrong], why], ...]}]: reading passages; the engine shows the
+     passage above each of its questions. All passages are original McLearn writing.
+   An item with hear:'word' hides the word and reads it aloud (sight words), with a "show the word" fallback.
+   Codes are Common Core English Language Arts standards (RF = foundational skills, L = language,
+   RL = reading literature, RI = reading informational text). Sight word lists are the public-domain Dolch lists. */
+const K12E = {};
+const kQ = (q, right, wrong, why, extra) => Object.assign({q, ch:[right].concat(KSH(wrong).filter(w => w !== right)).slice(0, 4), why, hint:extra && extra.hint || ''}, extra || {});
+const kB = s => `<b class="k12-w">${s}</b>`;
+
+/* ---------- Word tables ---------- */
+const KE_SOUNDS = {b:['ball', 'bat', 'bus', 'bee', 'bear', 'book'], d:['dog', 'duck', 'door', 'doll'], f:['fish', 'fox', 'fan', 'frog'], h:['hat', 'horse', 'house', 'hen'], l:['lion', 'leaf', 'lamp', 'lemon'],
+  m:['moon', 'mouse', 'milk', 'map'], n:['nest', 'nose', 'nut', 'net'], p:['pig', 'pen', 'pear', 'pizza'], r:['rabbit', 'ring', 'rain', 'rose'], s:['sun', 'sock', 'seal', 'soap'], t:['tiger', 'tent', 'toe', 'top'],
+  w:['web', 'worm', 'window', 'wagon'], z:['zebra', 'zipper', 'zoo'], k:['cat', 'cake', 'kite', 'key', 'car']};
+const KE_RHYME = [['cat', 'hat', 'bat', 'mat', 'rat', 'sat'], ['dog', 'log', 'frog', 'jog'], ['bug', 'rug', 'hug', 'mug'], ['hen', 'pen', 'ten', 'men'], ['pig', 'wig', 'dig', 'big'], ['top', 'hop', 'mop', 'pop'],
+  ['sun', 'run', 'fun', 'bun'], ['cake', 'lake', 'bake', 'rake'], ['ring', 'sing', 'king', 'wing'], ['bell', 'shell', 'well', 'tell'], ['star', 'car', 'jar', 'far'], ['bee', 'tree', 'see', 'three'], ['goat', 'boat', 'coat', 'float']];
+const KE_DOLCH_PP = ['a', 'and', 'away', 'big', 'blue', 'can', 'come', 'down', 'find', 'for', 'funny', 'go', 'help', 'here', 'I', 'in', 'is', 'it', 'jump', 'little', 'look', 'make', 'me', 'my', 'not', 'one', 'play', 'red', 'run', 'said', 'see', 'the', 'three', 'to', 'two', 'up', 'we', 'where', 'yellow', 'you'];
+const KE_DOLCH_1 = ['after', 'again', 'an', 'any', 'as', 'ask', 'by', 'could', 'every', 'fly', 'from', 'give', 'going', 'had', 'has', 'her', 'him', 'his', 'how', 'just', 'know', 'let', 'live', 'may', 'of', 'old', 'once', 'open', 'over', 'put', 'round', 'some', 'stop', 'take', 'thank', 'them', 'then', 'think', 'walk', 'were', 'when'];
+const KE_SYL = [['cat', 1], ['dog', 1], ['sun', 1], ['fish', 1], ['ball', 1], ['tree', 1], ['apple', 2], ['tiger', 2], ['rabbit', 2], ['pencil', 2], ['window', 2], ['table', 2], ['monkey', 2], ['pizza', 2],
+  ['banana', 3], ['butterfly', 3], ['elephant', 3], ['dinosaur', 3], ['umbrella', 3], ['kangaroo', 3], ['computer', 3], ['tomato', 3], ['watermelon', 4], ['caterpillar', 4], ['alligator', 4], ['helicopter', 4]];
+const KE_CVC = [['🐱', 'cat', 'cot', 'cut'], ['🐶', 'dog', 'dig', 'dug'], ['🐷', 'pig', 'peg', 'pug'], ['☀️', 'sun', 'sin', 'son'], ['🛏️', 'bed', 'bad', 'bud'], ['🐛', 'bug', 'bag', 'big'], ['🦊', 'fox', 'fix', 'fax'],
+  ['🎩', 'hat', 'hit', 'hut'], ['🗺️', 'map', 'mop', 'mup'], ['🧢', 'cap', 'cup', 'cop'], ['🖊️', 'pen', 'pan', 'pin'], ['🐀', 'rat', 'rot', 'rut'], ['🚌', 'bus', 'bas', 'bis'], ['🔟', 'ten', 'tin', 'tan'], ['🕸️', 'web', 'wab', 'wib'], ['🦇', 'bat', 'bit', 'but']];
+const KE_CONFUSE = {b:'dpq', d:'bpq', p:'qbd', q:'pgd', m:'nwu', n:'mhu', u:'nvw', i:'ljt', l:'itj', a:'eoc', e:'aoc', g:'qjy', h:'nkb', t:'fil', f:'tkl', r:'nvm', y:'gvj', w:'mvu', s:'zcx', c:'eoa', o:'aec', k:'hxl', v:'uwy', j:'igy', x:'kzv', z:'sxn'};
+
+/* ===== Kindergarten ===== */
+K12E.K = [
+  {id:'ek_letters', t:'Uppercase and lowercase letters', std:'RF.K.1d',
+    learn:'Every letter has two forms: an uppercase (capital) letter and a lowercase letter. Some look alike (C and c, S and s). Some look very different (A and a, G and g). Watch out for b, d, p and q: they face different ways.',
+    ex:'The lowercase form of B is b. The uppercase form of g is G.',
+    gen(){ const L = KP(Object.keys(KE_CONFUSE)), up = Math.random() < .6;
+      return up ? kQ(`Which is the lowercase form of the letter ${kB(L.toUpperCase())}?`, L, KE_CONFUSE[L].split(''), `The lowercase form of ${L.toUpperCase()} is ${L}.`, {hint:'Picture the alphabet chart. Which small letter goes with this big letter?', say:`Which is the lowercase form of the letter ${L.toUpperCase()}?`})
+        : kQ(`Which is the uppercase form of the letter ${kB(L)}?`, L.toUpperCase(), KE_CONFUSE[L].toUpperCase().split(''), `The uppercase form of ${L} is ${L.toUpperCase()}.`, {hint:'The uppercase letter is the big, capital letter.', say:`Which is the uppercase form of the letter ${L}?`}); }},
+  {id:'ek_begin', t:'Beginning sounds', std:'RF.K.2d',
+    learn:'Every word starts with a sound. Say the word slowly and listen to the very first sound. "Ball" starts with /b/, like "bat" and "bus".',
+    ex:'Sun and sock start with the same sound: /s/.',
+    gen(){ const ks = Object.keys(KE_SOUNDS), k = KP(ks), [w, r] = KSH(KE_SOUNDS[k]), others = KSH(ks.filter(x => x !== k)).slice(0, 3).map(x => KP(KE_SOUNDS[x]));
+      return kQ(`Which word starts with the same sound as ${kB(w)}?`, r, others, `${w[0].toUpperCase() + w.slice(1)} and ${r} both start with the same first sound.`, {hint:'Say each word slowly. Listen only to the very first sound.', say:`Which word starts with the same sound as ${w}? ${[r].concat(others).join(', ')}`}); }},
+  {id:'ek_rhyme', t:'Rhyming words', std:'RF.K.2a',
+    learn:'Words rhyme when their ending sounds match: cat, hat, bat. The beginning sound changes, but the end stays the same.',
+    ex:'Bug rhymes with rug and hug. Bug does not rhyme with bag.',
+    gen(){ const f = KP(KE_RHYME), [w, r] = KSH(f), others = KSH(KE_RHYME.filter(x => x !== f)).slice(0, 3).map(x => KP(x));
+      return kQ(`Which word rhymes with ${kB(w)}?`, r, others, `${w} and ${r} have the same ending sound, so they rhyme.`, {hint:'Say the words. Do the ends sound the same?', say:`Which word rhymes with ${w}?`}); }},
+  {id:'ek_sight', t:'Sight words (pre-primer)', std:'RF.K.3c',
+    learn:'Sight words are words we see all the time, like "the", "and" and "said". Many cannot be sounded out easily, so we learn to know them on sight. Listen to the word, then find it.',
+    ex:'"The dog can run." The sight words are the and can.',
+    gen(){ const [w, ...o] = KSH(KE_DOLCH_PP); return kQ('Listen, then tap the word you hear.', w, o.slice(0, 3), `The word was "${w}".`, {hear:w, hint:'Tap Hear the word again. Look at the first letter of each choice.'}); }},
+  {id:'ek_syll', t:'Count syllables', std:'RF.K.2b',
+    learn:'A syllable is a beat in a word. Clap as you say the word: "ti-ger" has 2 claps, so it has 2 syllables. "Ba-na-na" has 3.',
+    ex:'Clap "el-e-phant": 3 syllables.',
+    gen(){ const [w, n] = KP(KE_SYL); return kQ(`How many syllables (claps) are in ${kB(w)}?`, String(n), ['1', '2', '3', '4'].filter(x => x !== String(n)), `Clap it out: ${w} has ${n} syllable${n > 1 ? 's' : ''}.`, {keep:true, hint:'Say the word and clap for each beat.', say:`How many syllables are in ${w}?`}); }},
+  {id:'ek_cvc', t:'Read short words', std:'RF.K.3b',
+    learn:'Many short words have a consonant, a vowel and a consonant: c-a-t. Say each sound, then blend them: /c/ /a/ /t/, cat. The middle vowel changes the word: cat, cot, cut.',
+    ex:'/p/ /i/ /g/ blends to pig.',
+    gen(){ const [e, r, ...w] = KP(KE_CVC); return kQ('Which word names the picture?', r, w.concat([KP(KE_CVC.filter(x => x[1] !== r))[1]]), `The picture shows a ${r}: ${r.split('').join('-')}.`, {hint:'Say the sound of each letter, then blend them.', pic:`<div class="k12-pic big" role="img" aria-label="A picture of a ${r}"><span class="k12-em">${e}</span></div>`}); }},
+  {id:'ek_listen', t:'Listen to a story', std:'RL.K.1',
+    learn:'When you hear a story, think about who is in it, where it happens and what happens first, next and last. Asking questions helps you remember.',
+    ex:'Who is in the story? Where are they? What happened?',
+    read:[{title:'The Lost Mitten', text:'Mia had red mittens.\nOne day she lost a mitten in the snow.\nHer dog, Pip, sniffed and sniffed.\nPip dug in the snow and found the red mitten.\nMia gave Pip a big hug.', qs:[
+      ['Who lost a mitten?', 'Mia', ['Pip', 'Mom', 'a cat'], 'The story says, "Mia had red mittens... she lost a mitten."'],
+      ['What color were the mittens?', 'red', ['blue', 'green', 'yellow'], 'Mia had red mittens.'],
+      ['Who found the mitten?', 'Pip the dog', ['Mia', 'a bird', 'Dad'], 'Pip dug in the snow and found it.'],
+      ['What did Mia do at the end?', 'She hugged Pip.', ['She lost her hat.', 'She went to sleep.', 'She made a snowman.'], 'At the end, Mia gave Pip a big hug.']]},
+     {title:'Ben Plants a Seed', text:'Ben put a seed in a cup of dirt.\nHe gave it water every day.\nThe sun shone on the cup.\nSoon a little green sprout came up.\nBen smiled. His plant was growing!', qs:[
+      ['What did Ben put in the cup?', 'a seed', ['a rock', 'a toy', 'a bug'], 'Ben put a seed in a cup of dirt.'],
+      ['What did Ben give the seed every day?', 'water', ['milk', 'juice', 'candy'], 'He gave it water every day.'],
+      ['What came up out of the dirt?', 'a green sprout', ['a red flower', 'a worm', 'a tree'], 'A little green sprout came up.'],
+      ['How did Ben feel at the end?', 'happy', ['sad', 'mad', 'scared'], 'Ben smiled, so he felt happy.']]}]}
+];
+
+/* ===== Grade 1 ===== */
+const KE_SILENTE = [['cap', 'cape'], ['kit', 'kite'], ['hop', 'hope'], ['cub', 'cube'], ['tap', 'tape'], ['pin', 'pine'], ['not', 'note'], ['cut', 'cute'], ['man', 'mane'], ['rid', 'ride'], ['mad', 'made'], ['rob', 'robe'], ['tub', 'tube'], ['slid', 'slide'], ['hat', 'hate'], ['fin', 'fine'], ['can', 'cane']];
+const KE_DIG = {sh:['ship', 'shoe', 'shell', 'sheep', 'shark'], ch:['chair', 'cheese', 'chick', 'chin', 'chip'], th:['thumb', 'three', 'think', 'thorn'], wh:['whale', 'wheel', 'whistle', 'white']};
+const KE_NOUN = ['dog', 'ball', 'tree', 'mom', 'school', 'apple', 'car', 'book', 'bird', 'park', 'teacher', 'cup', 'house', 'baby'];
+const KE_VERB = ['run', 'jump', 'eat', 'sing', 'swim', 'read', 'play', 'write', 'sleep', 'throw', 'climb', 'kick', 'dance', 'laugh'];
+const KE_PLURAL = [['cat', 'cats'], ['box', 'boxes'], ['dish', 'dishes'], ['bus', 'buses'], ['fox', 'foxes'], ['dog', 'dogs'], ['wish', 'wishes'], ['bench', 'benches'], ['cup', 'cups'], ['glass', 'glasses'], ['hat', 'hats'], ['brush', 'brushes'], ['lunch', 'lunches'], ['bike', 'bikes']];
+K12E['1'] = [
+  {id:'e1_silente', t:'Short and long vowels (silent e)', std:'RF.1.3c',
+    learn:'A short vowel sounds like the a in "cap". Add a silent e to the end and the vowel says its name: "cap" becomes "cape". The e makes no sound of its own.',
+    ex:'kit + e = kite. hop + e = hope.',
+    gen(){ const [s, l] = KP(KE_SILENTE), o = KSH(KE_SILENTE.filter(x => x[0] !== s));
+      return Math.random() < .5 ? kQ(`Add a silent e to ${kB(s)}. What new word do you make?`, l, [s, o[0][1], s + s.slice(-1) + 'e'], `${s} + e = ${l}. The vowel now says its name.`, {hint:'The silent e makes the vowel say its own name.', say:`Add a silent e to ${s}. What new word do you make?`})
+        : kQ('Which word has a LONG vowel sound (the vowel says its name)?', l, [s, o[0][0], o[1][0]], `${l} has a silent e, so the vowel says its name. The others have short vowels.`, {hint:'Look for the silent e at the end.'}); }},
+  {id:'e1_digraph', t:'Letter teams: sh, ch, th, wh', std:'RF.1.3a',
+    learn:'Some letter pairs make ONE new sound together. sh as in ship, ch as in chair, th as in thumb, wh as in whale.',
+    ex:'"cheese" starts with ch. "shell" starts with sh.',
+    gen(){ const ks = Object.keys(KE_DIG), k = KP(ks), w = KP(KE_DIG[k]);
+      return Math.random() < .5 ? kQ(`Which word begins with ${kB(k)}?`, w, ks.filter(x => x !== k).map(x => KP(KE_DIG[x])), `${w} begins with ${k}.`, {hint:`Say the ${k} sound. Which word starts that way?`, say:`Which word begins with the sound ${k}?`})
+        : kQ(`Which letters make the first sound in ${kB(w)}?`, k, ks.filter(x => x !== k), `${w} begins with ${k}.`, {keep:true, hint:'Say the word slowly. Listen to the first sound.', say:`Which letters make the first sound in ${w}?`}); }},
+  {id:'e1_sight', t:'Sight words (first grade)', std:'RF.1.3g',
+    learn:'These first-grade sight words appear in almost every book: could, were, when, once, know. Practice until you can read each one without sounding it out.',
+    ex:'"Once upon a time" begins many stories.',
+    gen(){ const [w, ...o] = KSH(KE_DOLCH_1); return kQ('Listen, then tap the word you hear.', w, o.slice(0, 3), `The word was "${w}".`, {hear:w, hint:'Tap Hear the word again. Look at the first and last letters.'}); }},
+  {id:'e1_nounverb', t:'Nouns and verbs', std:'L.1.1',
+    learn:'A noun names a person, place or thing: girl, park, ball. A verb is an action word: run, eat, jump. Ask: can you DO it? Then it is probably a verb.',
+    ex:'In "The bird sings," bird is a noun and sings is a verb.',
+    gen(){ const v = Math.random() < .5, [r] = KSH(v ? KE_VERB : KE_NOUN), w = KSH(v ? KE_NOUN : KE_VERB).slice(0, 3);
+      return kQ(v ? 'Which word is a VERB (an action word)?' : 'Which word is a NOUN (a person, place or thing)?', r, w, v ? `${r} is something you can do, so it is a verb.` : `${r} names a person, place or thing, so it is a noun.`, {hint:v ? 'Can you do it? Try "I can ___."' : 'Can you see or touch it? Try "the ___."'}); }},
+  {id:'e1_caps', t:'Capital letters and end marks', std:'L.1.2',
+    learn:'Start every sentence with a capital letter. Capitalize the word I, names of people and places, and days of the week. End a telling sentence with a period (.), a question with a question mark (?) and a strong feeling with an exclamation point (!).',
+    ex:'On Monday, Sam and I went to the zoo.',
+    bank:[['Which sentence is written correctly?', 'My dog likes to run.', ['my dog likes to run.', 'My dog likes to run', 'my dog likes to run'], 'It starts with a capital letter and ends with a period.'],
+      ['Which sentence is written correctly?', 'Where is my hat?', ['Where is my hat.', 'where is my hat?', 'Where is my hat'], 'A question ends with a question mark and starts with a capital.'],
+      ['Which sentence is written correctly?', 'I saw Sam at the park.', ['i saw Sam at the park.', 'I saw sam at the park.', 'i saw sam at the park.'], 'I and names like Sam always get capital letters.'],
+      ['Which sentence is written correctly?', 'We swim on Monday.', ['We swim on monday.', 'we swim on Monday.', 'We swim on monday'], 'Days of the week start with a capital letter.'],
+      ['Which end mark goes here: "Look out, a bee"', '!', ['?', '.', ','], 'It shows a strong feeling, so it gets an exclamation point.'],
+      ['Which end mark goes here: "Do you like apples"', '?', ['!', '.', ','], 'It asks something, so it ends with a question mark.'],
+      ['Which end mark goes here: "The cat is on the bed"', '.', ['?', '!', ','], 'It tells something, so it ends with a period.'],
+      ['Which word needs a capital letter? "my friend ana has a cat."', 'my and ana', ['friend and cat', 'has and a', 'only cat'], 'The first word of a sentence and a name both need capitals: My, Ana.'],
+      ['Which sentence is written correctly?', 'We live in Texas.', ['We live in texas.', 'we live in texas.', 'We Live In texas.'], 'Names of places, like Texas, start with a capital letter.'],
+      ['Which sentence is written correctly?', 'Can Mom and I go too?', ['Can mom and i go too?', 'can Mom and I go too.', 'Can Mom and i go too?'], 'I is always a capital, and the question ends with a question mark. (Mom is capitalized when used as a name.)'],
+      ['Which sentence is written correctly?', 'The party is in July.', ['The party is in july.', 'the party is in July.', 'The Party is in july.'], 'Months, like July, start with a capital letter.'],
+      ['Which end mark goes here: "What a big cake"', '!', ['?', '.', ','], 'It shows surprise, so it gets an exclamation point.']]},
+  {id:'e1_plural', t:'Plurals with -s and -es', std:'L.1.1c',
+    learn:'Plural means more than one. Most words add -s: cat → cats. Words that end in s, x, z, sh or ch add -es: box → boxes, dish → dishes, lunch → lunches.',
+    ex:'one fox, two foxes. one cup, two cups.',
+    gen(){ const [s, p] = KP(KE_PLURAL), es = p.endsWith('es') && !s.endsWith('e'); return kQ(`One ${s}, two ___.`, p, es ? [s + 's', s + 'ies', s] : [s + 'es', s + 'ses', s], es ? `${s} ends in ${s.slice(-2).match(/sh|ch/) ? s.slice(-2) : s.slice(-1)}, so add -es: ${p}.` : `Just add -s: ${p}.`, {hint:'Does the word end in s, x, z, sh or ch? Then add -es.'}); }},
+  {id:'e1_read', t:'Read and answer', std:'RL.1.1',
+    learn:'Read carefully. Look back at the story to find the answer: the words in the story prove your answer.',
+    ex:'Question: Where did they go? Look for a place word in the story.',
+    read:[{title:'A Day at the Pond', text:'Kai and his grandpa walked to the pond.\nThey saw a frog sitting on a log.\nThe frog jumped into the water with a splash!\nGrandpa laughed. "That frog is a good swimmer," he said.\nThen they fed the ducks some seeds and walked home.', qs:[
+      ['Who went to the pond with Kai?', 'his grandpa', ['his sister', 'his teacher', 'a frog'], '"Kai and his grandpa walked to the pond."'],
+      ['Where was the frog sitting?', 'on a log', ['on a rock', 'in a tree', 'on a duck'], 'They saw a frog sitting on a log.'],
+      ['What did the frog do?', 'It jumped into the water.', ['It ate the seeds.', 'It went to sleep.', 'It sang a song.'], 'The frog jumped into the water with a splash.'],
+      ['What did they feed the ducks?', 'seeds', ['bread', 'bugs', 'grass'], 'They fed the ducks some seeds.']]},
+     {title:'How Bees Help', text:'Bees fly from flower to flower.\nThey drink a sweet juice called nectar.\nBees use nectar to make honey.\nWhen a bee visits a flower, yellow dust called pollen sticks to it.\nThe bee carries the pollen to other flowers. This helps new seeds and fruit grow.', qs:[
+      ['What sweet juice do bees drink?', 'nectar', ['milk', 'water', 'pollen'], 'They drink a sweet juice called nectar.'],
+      ['What do bees make from nectar?', 'honey', ['jam', 'wax paper', 'seeds'], 'Bees use nectar to make honey.'],
+      ['What is pollen?', 'yellow dust from flowers', ['a kind of honey', 'a baby bee', 'a sweet juice'], 'Yellow dust called pollen sticks to the bee.'],
+      ['How do bees help plants?', 'They carry pollen so seeds and fruit can grow.', ['They water the flowers when it is dry.', 'They pick the fruit and carry it home.', 'They dig holes and plant the seeds in dirt.'], 'Carrying pollen to other flowers helps new seeds and fruit grow.']]}]}
+];
+
+/* ===== Grade 2 ===== */
+const KE_VTEAM = [['long a (ai, ay)', ['rain', 'play', 'train', 'day', 'snail', 'tray']], ['long e (ee, ea)', ['tree', 'sea', 'feet', 'leaf', 'bee', 'read']], ['long o (oa, ow)', ['boat', 'snow', 'road', 'grow', 'coat', 'slow']], ['long i (igh, ie)', ['night', 'light', 'pie', 'high', 'tie', 'bright']]];
+const KE_COMP = [['sun', 'flower'], ['rain', 'bow'], ['foot', 'ball'], ['cup', 'cake'], ['star', 'fish'], ['snow', 'man'], ['butter', 'fly'], ['back', 'pack'], ['bed', 'room'], ['tooth', 'brush'], ['pop', 'corn'], ['play', 'ground'], ['gold', 'fish'], ['air', 'plane'], ['sail', 'boat'], ['note', 'book'], ['sand', 'box']];
+const KE_NOTCOMP = ['happy', 'table', 'garden', 'pencil', 'yellow', 'window', 'tiger', 'rabbit', 'monkey', 'basket'];
+const KE_SYN = [['big', 'large', 'small'], ['happy', 'glad', 'sad'], ['fast', 'quick', 'slow'], ['start', 'begin', 'finish'], ['shout', 'yell', 'whisper'], ['little', 'tiny', 'huge'], ['easy', 'simple', 'hard'], ['close', 'shut', 'open'], ['angry', 'mad', 'calm'], ['cold', 'chilly', 'hot'], ['quiet', 'silent', 'loud'], ['rich', 'wealthy', 'poor'], ['scared', 'afraid', 'brave'], ['look', 'see', 'ignore'], ['jump', 'leap', 'sit']];
+const KE_IRRPL = [['child', 'children'], ['man', 'men'], ['woman', 'women'], ['tooth', 'teeth'], ['foot', 'feet'], ['mouse', 'mice'], ['goose', 'geese'], ['person', 'people'], ['sheep', 'sheep'], ['leaf', 'leaves'], ['knife', 'knives'], ['wolf', 'wolves'], ['deer', 'deer']];
+const KE_PAST = [['go', 'went'], ['see', 'saw'], ['eat', 'ate'], ['run', 'ran'], ['sit', 'sat'], ['give', 'gave'], ['take', 'took'], ['write', 'wrote'], ['tell', 'told'], ['come', 'came'], ['find', 'found'], ['sing', 'sang'], ['swim', 'swam'], ['think', 'thought'], ['bring', 'brought'], ['catch', 'caught'], ['sleep', 'slept'], ['buy', 'bought'], ['make', 'made'], ['fly', 'flew']];
+const KE_CONTR = [['do not', "don't"], ['is not', "isn't"], ['I am', "I'm"], ['you are', "you're"], ['they are', "they're"], ['we will', "we'll"], ['cannot', "can't"], ['it is', "it's"], ['she is', "she's"], ['let us', "let's"], ['I have', "I've"], ['would not', "wouldn't"], ['did not', "didn't"], ['he will', "he'll"], ['are not', "aren't"]];
+K12E['2'] = [
+  {id:'e2_vteam', t:'Vowel teams', std:'RF.2.3b',
+    learn:'Two vowels together often make one long vowel sound. "When two vowels go walking, the first one often does the talking" works for many words: ai and ay say long a (rain, play), ee and ea say long e (tree, sea), oa and ow say long o (boat, snow). igh and ie can say long i (night, pie).',
+    ex:'rain and play both have the long a sound.',
+    gen(){ const g = KP(KE_VTEAM), [w, r] = KSH(g[1]), o = KSH(KE_VTEAM.filter(x => x !== g)).map(x => KP(x[1]));
+      return kQ(`Which word has the same vowel sound as ${kB(w)}?`, r, o, `${w} and ${r} both have the ${g[0]} sound.`, {hint:'Say the words. Listen to the middle vowel sound.', say:`Which word has the same vowel sound as ${w}?`}); }},
+  {id:'e2_compound', t:'Compound words', std:'L.2.4d',
+    learn:'A compound word is two smaller words joined to make a new word: sun + flower = sunflower. Knowing the two parts helps you figure out the meaning.',
+    ex:'tooth + brush = toothbrush, a brush for your teeth.',
+    gen(){ const [a, b] = KP(KE_COMP), w = a + b, o = KSH(KE_COMP.filter(x => x[0] !== a));
+      return Math.random() < .5 ? kQ(`Put the words together: ${a} + ${b} = ?`, w, [o[0][0] + b, a + o[1][1], b + a], `${a} + ${b} makes the compound word ${w}.`, {hint:'Write the first word, then the second word right after it.'})
+        : kQ('Which word is a compound word?', w, KSH(KE_NOTCOMP).slice(0, 3), `${w} is made of two words: ${a} + ${b}.`, {hint:'Can you split it into two real words?'}); }},
+  {id:'e2_synant', t:'Synonyms and antonyms', std:'L.2.5',
+    learn:'Synonyms are words that mean almost the same thing: big and large. Antonyms are words with opposite meanings: big and small.',
+    ex:'happy: a synonym is glad, an antonym is sad.',
+    gen(){ const [w, s, a] = KP(KE_SYN), other = KSH(['table', 'river', 'pencil', 'window', 'garden', 'cloud', 'spoon', 'orange']).slice(0, 2);
+      return Math.random() < .5 ? kQ(`Which word means almost the SAME as ${kB(w)}?`, s, [a].concat(other), `${s} is a synonym of ${w}. (${a} is the opposite.)`, {hint:'Synonyms mean the same thing.', say:`Which word means almost the same as ${w}?`})
+        : kQ(`Which word means the OPPOSITE of ${kB(w)}?`, a, [s].concat(other), `${a} is an antonym of ${w}. (${s} means about the same.)`, {hint:'Antonyms are opposites.', say:`Which word means the opposite of ${w}?`}); }},
+  {id:'e2_irrpl', t:'Irregular plurals', std:'L.2.1b',
+    learn:'Some nouns do not add -s to mean more than one. They change: child → children, tooth → teeth, mouse → mice. Some stay the same: one sheep, two sheep. Words ending in f or fe often change to -ves: leaf → leaves.',
+    ex:'one man, three men. one goose, five geese.',
+    gen(){ const [s, p] = KP(KE_IRRPL); const w = [s + 's', s + 'es', p === s ? s + 'ies' : p + 's'].filter(x => x !== p); return kQ(`One ${s}, two ___.`, p, w, `The plural of ${s} is ${p}.`, {hint:'This word does not follow the usual -s rule.'}); }},
+  {id:'e2_past', t:'Irregular past-tense verbs', std:'L.2.1d',
+    learn:'Most verbs add -ed for the past: jump → jumped. Irregular verbs change in a special way: go → went, see → saw, eat → ate. These must be learned one by one.',
+    ex:'Today I sing. Yesterday I sang.',
+    gen(){ const [v, p] = KP(KE_PAST), n = kName(); return kQ(`Yesterday ${n} ___ . (${v})`, p, [v + 'ed', v + 's', v.endsWith('e') ? v + 'd' : v + 'ing'].filter(x => x !== p), `The past tense of ${v} is ${p}.`, {hint:'This verb is irregular. It does not use -ed.', say:`Yesterday ${n} blank. Use the word ${v}.`}); }},
+  {id:'e2_contr', t:'Contractions', std:'L.2.2c',
+    learn:'A contraction squeezes two words into one. An apostrophe (\') takes the place of the missing letters: do not → don\'t (the o is gone). Cannot → can\'t.',
+    ex:'I am → I\'m. they are → they\'re.',
+    gen(){ const [a, c] = KP(KE_CONTR), o = KSH(KE_CONTR.filter(x => x[1] !== c)).slice(0, 2).map(x => x[1]); const bad = c.replace("'", '').length > 3 ? c.replace("'", '') : c + "'";
+      return Math.random() < .5 ? kQ(`Which is the contraction for "${a}"?`, c, o.concat([bad]), `${a} → ${c}. The apostrophe shows where letters were left out.`, {hint:'Find the word that keeps the first word and drops a letter or two from the second.'})
+        : kQ(`What two words make "${c}"?`, a, KSH(KE_CONTR.filter(x => x[1] !== c)).slice(0, 3).map(x => x[0]), `${c} is short for ${a}.`, {hint:'Put the missing letters back.'}); }},
+  {id:'e2_read', t:'Main idea and details', std:'RI.2.2',
+    learn:'The main idea is what the whole text is mostly about. Details are the facts that tell more about the main idea. Ask: what is this mostly about?',
+    ex:'If every sentence tells about how penguins stay warm, the main idea is "how penguins stay warm".',
+    read:[{title:'Animals in Winter', text:'Winter is hard for many animals because food is hard to find.\nSome animals, like bears, sleep through much of the winter. Their bodies slow down so they need less food.\nOther animals, like many birds, fly to warmer places where there is more food. This trip is called migration.\nSquirrels stay awake. In the fall they bury nuts, and in winter they dig them up to eat.\nEach animal has its own way to get through the cold months.', qs:[
+      ['What is this text mostly about?', 'how different animals get through winter', ['why bears are bigger than squirrels', 'how squirrels choose which nuts to bury', 'what birds like to eat in the summer'], 'Every part tells a different way animals get through winter.'],
+      ['Why is winter hard for animals?', 'Food is hard to find.', ['The days are too long.', 'There is too much rain.', 'The animals are too hot.'], 'The first sentence says food is hard to find.'],
+      ['What is migration?', 'a trip to a warmer place', ['a long winter sleep', 'a pile of nuts', 'a kind of bird'], 'Flying to warmer places is called migration.'],
+      ['What do squirrels do to get ready for winter?', 'They bury nuts in the fall.', ['They fly south.', 'They sleep all winter.', 'They grow thick shells.'], 'In the fall they bury nuts to dig up later.']]},
+     {title:'The Class Garden', text:'Room 12 wanted to grow a garden, but the school yard was hard and rocky.\nThe students did not give up. They asked parents for old wooden boxes and filled them with soil.\nEvery morning, two helpers watered the plants. Everyone pulled weeds on Fridays.\nBy spring, the boxes were full of peas, lettuce and bright orange carrots.\n"We grew it ourselves!" said Nia, holding up a carrot.', qs:[
+      ['What problem did Room 12 have at first?', 'The yard was hard and rocky.', ['They had no students.', 'It was too sunny.', 'They did not like plants.'], 'The school yard was hard and rocky.'],
+      ['How did they solve the problem?', 'They filled wooden boxes with soil.', ['They moved to a new school.', 'They bought vegetables at a store.', 'They planted in the rocks anyway.'], 'They asked for old wooden boxes and filled them with soil.'],
+      ['What did everyone do on Fridays?', 'pulled weeds', ['picked carrots', 'watered the plants', 'painted the boxes'], 'Everyone pulled weeds on Fridays.'],
+      ['Which word best describes the students?', 'hard-working', ['lazy', 'silly', 'afraid'], 'They did not give up and cared for the garden every day.']]}]}
+];
+
+/* ===== Grade 3 ===== */
+const KE_AFFIX = [['unhappy', 'not happy', 'very happy'], ['redo', 'do again', 'do before'], ['reread', 'read again', 'not read'], ['preview', 'see before', 'see again'], ['preheat', 'heat before', 'not heat'],
+  ['dislike', 'not like', 'like a lot'], ['disagree', 'not agree', 'agree again'], ['misspell', 'spell wrongly', 'spell again'], ['hopeful', 'full of hope', 'without hope'], ['careless', 'without care', 'full of care'],
+  ['fearless', 'without fear', 'full of fear'], ['teacher', 'a person who teaches', 'teaching again'], ['washable', 'able to be washed', 'not washed'], ['slowly', 'in a slow way', 'not slow'], ['painless', 'without pain', 'full of pain'],
+  ['unsafe', 'not safe', 'safe again'], ['helpful', 'full of help, giving help', 'without help'], ['rebuild', 'build again', 'build before']];
+const KE_ABC = ['apple', 'arrow', 'baby', 'bread', 'bright', 'candle', 'castle', 'chair', 'dance', 'desk', 'dragon', 'eagle', 'earth', 'fence', 'flag', 'garden', 'giant', 'grape', 'horse', 'house', 'island', 'jacket', 'kite', 'lemon', 'lion', 'map', 'melon', 'moon', 'nest', 'ocean', 'owl', 'paint', 'plum', 'queen', 'river', 'robot', 'sand', 'shell', 'snake', 'table', 'tiger', 'turtle', 'under', 'violin', 'wagon', 'whale', 'yarn', 'zebra'];
+K12E['3'] = [
+  {id:'e3_affix', t:'Prefixes and suffixes', std:'L.3.4b',
+    learn:'A prefix goes at the beginning of a word and changes its meaning: un- and dis- mean "not", re- means "again", pre- means "before", mis- means "wrongly". A suffix goes at the end: -ful means "full of", -less means "without", -er can mean "a person who", -able means "can be", -ly means "in a ___ way".',
+    ex:'un + lock = unlock (the opposite of lock). care + less = careless (without care).',
+    gen(){ const [w, r, trap] = KP(KE_AFFIX), o = KSH(KE_AFFIX.filter(x => x[0] !== w)).slice(0, 2).map(x => x[1]); return kQ(`What does ${kB(w)} mean?`, r, [trap].concat(o), `${w} means "${r}".`, {hint:'Find the base word. Then think about what the prefix or suffix adds.', say:`What does ${w} mean?`}); }},
+  {id:'e3_homo', t:'Homophones', std:'L.3.2e',
+    learn:'Homophones sound the same but are spelled differently and mean different things. there (a place), their (belongs to them), they\'re (they are). to (toward), too (also, or very), two (2). Read the whole sentence to choose.',
+    ex:'They\'re putting their coats over there.',
+    bank:[['I can ___ the birds singing.', 'hear', ['here', 'heer', 'hare'], 'Hear means to listen with your ears.'],
+      ['Please put the box over ___.', 'there', ['their', "they're", 'thier'], 'There names a place.'],
+      ['The kids forgot ___ lunches.', 'their', ['there', "they're", 'thier'], 'Their means belonging to them.'],
+      ['___ going to the game tonight.', "They're", ['There', 'Their', 'Thier'], "They're is short for they are."],
+      ['I have ___ cats and one dog.', 'two', ['to', 'too', 'tow'], 'Two is the number 2.'],
+      ['Can I come ___?', 'too', ['to', 'two', 'toe'], 'Too means also.'],
+      ['We walked ___ the store.', 'to', ['too', 'two', 'toe'], 'To shows direction: toward the store.'],
+      ['Is this ___ backpack?', 'your', ["you're", 'yore', 'youre'], 'Your means belonging to you.'],
+      ['___ my best friend.', "You're", ['Your', 'Yore', 'Youre'], "You're is short for you are."],
+      ['The dog wagged ___ tail.', 'its', ["it's", 'its\'', 'itz'], "Its shows belonging. It's means it is."],
+      ['Please ___ your name on the line.', 'write', ['right', 'rite', 'wright'], 'Write means to put words on paper.'],
+      ['I ___ the answer!', 'know', ['no', 'now', 'knew'], 'Know means to understand or have learned something.'],
+      ['We ___ pizza for dinner.', 'ate', ['eight', 'eat', 'ait'], 'Ate is the past tense of eat. Eight is the number 8.'],
+      ['The wind ___ my hat away.', 'blew', ['blue', 'blow', 'bloo'], 'Blew is the past tense of blow. Blue is a color.'],
+      ['Mom bought a bag of ___ to bake bread.', 'flour', ['flower', 'flowr', 'floor'], 'Flour is the powder used for baking. A flower grows in a garden.']]},
+  {id:'e3_adjadv', t:'Adjectives and adverbs', std:'L.3.1a',
+    learn:'An adjective describes a noun: a RED ball, a TALL tree. An adverb describes a verb, telling how, when or where: ran QUICKLY, came YESTERDAY, sat HERE. Many adverbs end in -ly.',
+    ex:'The happy puppy barked loudly. (happy = adjective, loudly = adverb)',
+    bank:[['Which word is an ADJECTIVE? "The fluffy cat slept."', 'fluffy', ['cat', 'slept', 'the'], 'Fluffy describes the cat, a noun.'],
+      ['Which word is an ADVERB? "She sang softly."', 'softly', ['she', 'sang', 'song'], 'Softly tells how she sang.'],
+      ['Which word is an ADJECTIVE? "We climbed a steep hill."', 'steep', ['climbed', 'we', 'hill'], 'Steep describes the hill.'],
+      ['Which word is an ADVERB? "The bus arrived early."', 'early', ['bus', 'arrived', 'the'], 'Early tells when the bus arrived.'],
+      ['Which word is an ADVERB? "He carefully carried the eggs."', 'carefully', ['carried', 'eggs', 'he'], 'Carefully tells how he carried them.'],
+      ['Which word is an ADJECTIVE? "I ate three cookies."', 'three', ['ate', 'cookies', 'I'], 'Three describes how many cookies. Number words can be adjectives.'],
+      ['Choose the adverb to finish: "The turtle moved ___."', 'slowly', ['slow', 'slower', 'slowest'], 'An adverb tells how the turtle moved: slowly.'],
+      ['Choose the adjective to finish: "It was a ___ day."', 'sunny', ['sunnily', 'sun', 'shine'], 'Sunny describes the noun day.'],
+      ['Which word is an ADVERB? "Put the books here."', 'here', ['put', 'books', 'the'], 'Here tells where to put the books.'],
+      ['Which word is an ADJECTIVE? "The old map was torn."', 'old', ['map', 'was', 'the'], 'Old describes the map. (Torn also describes it, but it is not a choice.)'],
+      ['Which sentence uses an adverb correctly?', 'The team played well.', ['The team played good.', 'The team played goodly.', 'The team played wellly.'], 'Well is the adverb that tells how they played. Good is an adjective.'],
+      ['Which is the comparing adjective? "This box is ___ than that one."', 'heavier', ['heavy', 'heaviest', 'heavily'], 'Use -er to compare two things: heavier.']]},
+  {id:'e3_sva', t:'Subject-verb agreement', std:'L.3.1f',
+    learn:'The verb must match the subject. One person or thing (he, she, it, the dog) usually takes a verb ending in -s: The dog runs. More than one (they, the dogs) takes a verb without -s: The dogs run. I and you also use the verb without -s: I run, you run.',
+    ex:'My sister plays soccer. My sisters play soccer.',
+    bank:[['The bird ___ in the tree.', 'sings', ['sing', 'singing', 'have sung'], 'One bird takes sings.'],
+      ['The birds ___ in the tree.', 'sing', ['sings', 'singes', 'is singing'], 'More than one bird takes sing.'],
+      ['My mom ___ to work by bus.', 'goes', ['go', 'going', 'gone'], 'One person (my mom) takes goes.'],
+      ['They ___ pizza every Friday.', 'eat', ['eats', 'eating', 'is eating'], 'They takes eat.'],
+      ['He ___ his homework after dinner.', 'does', ['do', 'doing', 'done'], 'He takes does.'],
+      ['The children ___ on the playground.', 'are', ['is', 'was', 'be'], 'Children is plural, so use are.'],
+      ['My cat ___ fish.', 'likes', ['like', 'liking', 'are liking'], 'One cat takes likes.'],
+      ['I ___ a new bike.', 'have', ['has', 'haves', 'having'], 'I takes have.'],
+      ['Sam and Lee ___ best friends.', 'are', ['is', 'am', 'be'], 'Two people joined by and are plural: are.'],
+      ['The box of crayons ___ on the desk.', 'is', ['are', 'were', 'be'], 'The subject is box (one), not crayons. One box is on the desk.'],
+      ['Everyone ___ a turn.', 'gets', ['get', 'getting', 'are getting'], 'Everyone is treated as one, so it takes gets.'],
+      ['The teachers ___ lunch at noon.', 'eat', ['eats', 'is eating', 'eaten'], 'Teachers is plural, so it takes eat.']]},
+  {id:'e3_abc', t:'Alphabetical order', std:'L.3.2g',
+    learn:'Dictionaries and glossaries list words in ABC order. Compare the first letters. If they are the same, compare the second letters, then the third.',
+    ex:'bread comes before bright: br is the same, and e comes before i.',
+    gen(){ const L = KSH(KE_ABC).slice(0, 4), r = L.slice().sort()[0]; return kQ('Which word comes FIRST in alphabetical (ABC) order?', r, L.filter(x => x !== r), `In ABC order: ${L.slice().sort().join(', ')}.`, {hint:'Look at the first letter. If two match, look at the second letter.'}); }},
+  {id:'e3_read', t:'Read for details and inference', std:'RL.3.1',
+    learn:'Some answers are stated right in the text. Others you infer: you put clues from the text together with what you already know. Always point to the words that support your answer.',
+    ex:'"Jen grabbed her umbrella and boots." You can infer that it is raining, even though it does not say so.',
+    read:[{title:'The Science Fair', text:'Omar had worked on his volcano for two weeks. He had painted it brown and green and practiced the eruption three times in the backyard.\nOn the morning of the fair, he set it on the table. His hands were shaking. Rows of parents and students walked by.\nWhen the judge stopped at his table, Omar took a deep breath and poured in the vinegar. Red foam bubbled up and ran down the sides. The crowd clapped.\nThat afternoon, Omar\'s teacher handed him a blue ribbon. "All that practice paid off," she said with a smile.', qs:[
+      ['How long did Omar work on his volcano?', 'two weeks', ['two days', 'one month', 'one morning'], 'The first sentence says two weeks.'],
+      ['Why were Omar\'s hands shaking?', 'He was nervous.', ['He was cold.', 'He was angry.', 'He was sick.'], 'Many people were watching and the judge was coming: clues that he felt nervous.'],
+      ['What did Omar pour into the volcano?', 'vinegar', ['water', 'paint', 'juice'], 'He poured in the vinegar.'],
+      ['What does the blue ribbon most likely mean?', 'Omar won a prize.', ['Omar broke a rule.', 'Omar has to try again.', 'Omar forgot his project.'], 'A ribbon at a fair is a prize, and the teacher says his practice "paid off."'],
+      ['What lesson does the story show?', 'Practice helps you do well.', ['Volcanoes are dangerous.', 'Science fairs are boring.', 'You should never be nervous.'], 'The teacher says, "All that practice paid off."']]},
+     {title:'Sea Turtles', text:'Sea turtles have lived in the ocean for millions of years. Unlike land turtles, they cannot pull their heads into their shells. Instead, they have strong flippers that make them fast swimmers.\nA mother sea turtle crawls onto a sandy beach at night to lay her eggs. She digs a hole, lays about 100 eggs, covers them with sand and returns to the sea.\nAbout two months later, the babies hatch. They dig out and race toward the bright water. Many people help by keeping beaches dark at night, because bright lights can confuse the babies and lead them the wrong way.', qs:[
+      ['How are sea turtles different from land turtles?', 'They cannot pull their heads into their shells.', ['They live in trees near the beach.', 'They have soft shells that grow each year.', 'They lay their eggs in the water.'], 'The text says they cannot pull their heads into their shells.'],
+      ['When does a mother sea turtle come onto the beach?', 'at night', ['at noon', 'in the morning', 'during a storm'], 'She crawls onto the beach at night.'],
+      ['About how many eggs does she lay?', 'about 100', ['about 10', 'about 2', 'about 1,000'], 'She lays about 100 eggs.'],
+      ['Why do people keep beaches dark at night?', 'so baby turtles are not confused by lights', ['so the sand stays cool for the eggs', 'so people on the beach can sleep', 'so the mother turtle can find her nest'], 'Bright lights can confuse the babies and lead them the wrong way.'],
+      ['What helps sea turtles swim fast?', 'strong flippers', ['long tails', 'big shells', 'sharp claws'], 'They have strong flippers that make them fast swimmers.']]}]}
+];
+
+/* ===== Grade 4 ===== */
+const KE_ROOTS = [['tele', 'far', 'telescope'], ['photo', 'light', 'photograph'], ['graph', 'write or draw', 'autograph'], ['bio', 'life', 'biology'], ['geo', 'earth', 'geography'], ['aqua', 'water', 'aquarium'], ['port', 'carry', 'transport'],
+  ['dict', 'say or speak', 'predict'], ['rupt', 'break', 'erupt'], ['struct', 'build', 'construct'], ['spect', 'look or see', 'inspect'], ['micro', 'small', 'microscope'], ['phon', 'sound', 'microphone'], ['auto', 'self', 'automatic'],
+  ['therm', 'heat', 'thermometer'], ['aud', 'hear', 'audience'], ['chron', 'time', 'chronological'], ['ped', 'foot', 'pedal'], ['cycl', 'circle or wheel', 'bicycle'], ['astro', 'star', 'astronaut']];
+K12E['4'] = [
+  {id:'e4_roots', t:'Greek and Latin roots', std:'L.4.4b',
+    learn:'Many English words are built from Greek and Latin roots. Know the root and you can often figure out a new word. tele = far, photo = light, bio = life, geo = earth, aqua = water, port = carry, struct = build, aud = hear.',
+    ex:'telescope = tele (far) + scope (look at): a tool to see far away.',
+    gen(){ const [r, m, w] = KP(KE_ROOTS), o = KSH(KE_ROOTS.filter(x => x[0] !== r && x[1] !== m && !x[2].includes(r) && !w.includes(x[0]))).slice(0, 3);
+      return Math.random() < .5 ? kQ(`In the word ${kB(w)}, the root "${r}" means...`, m, o.map(x => x[1]), `${r} means "${m}", as in ${w}.`, {hint:'Think of other words with the same root.', say:`In the word ${w}, the root ${r} means what?`})
+        : kQ(`The root "${r}" means "${m}". Which word has this root?`, w, o.map(x => x[2]), `${w} contains "${r}".`, {hint:`Look for the letters ${r} inside the word.`}); }},
+  {id:'e4_figur', t:'Similes and metaphors', std:'L.4.5a',
+    learn:'A simile compares two different things using "like" or "as": as busy as a bee. A metaphor compares them by saying one IS the other: the classroom was a zoo. Both help readers picture something.',
+    ex:'"Her smile was as bright as the sun" is a simile. "Her smile was sunshine" is a metaphor.',
+    bank:[['"The baby\'s skin was as soft as silk." This is a...', 'simile', ['metaphor', 'rhyme', 'fact'], 'It compares using "as".'],
+      ['"My brother is a couch potato." This is a...', 'metaphor', ['simile', 'question', 'fact'], 'It says he IS a couch potato, without "like" or "as".'],
+      ['"He ran like the wind." What does it mean?', 'He ran very fast.', ['He ran in a storm.', 'He ran slowly.', 'He felt cold.'], 'Wind moves fast, so running like the wind means running fast.'],
+      ['"The snow was a white blanket on the town." What does it mean?', 'Snow covered the whole town.', ['The town needed blankets.', 'It was a warm day.', 'Someone washed a blanket.'], 'A blanket covers things, so the snow covered everything.'],
+      ['Which sentence is a simile?', 'The lake was as smooth as glass.', ['The lake was very smooth.', 'The lake was glass.', 'We swam in the lake.'], 'It compares the lake to glass using "as".'],
+      ['Which sentence is a metaphor?', 'Time is a thief.', ['Time is slow on Mondays.', 'Time flies like a bird.', 'What time is it?'], 'It says time IS a thief: a comparison without "like" or "as".'],
+      ['"Grandpa is as wise as an owl." What does it mean?', 'Grandpa is very smart.', ['Grandpa stays up late.', 'Grandpa has feathers.', 'Grandpa likes birds.'], 'Owls stand for wisdom in many stories, so he is very wise.'],
+      ['"The classroom was a zoo." What does it mean?', 'The classroom was wild and noisy.', ['The class had pets.', 'The class visited a zoo.', 'The room was very quiet.'], 'Zoos are full of noisy animals, so the class was loud and wild.'],
+      ['"Her voice was like music." This is a...', 'simile', ['metaphor', 'fact', 'question'], 'It compares using "like".'],
+      ['"The stars were diamonds in the sky." What is being compared?', 'stars and diamonds', ['stars and the sky', 'diamonds and rings', 'the sky and the sea'], 'The metaphor compares sparkling stars to diamonds.'],
+      ['"Dad was a bear this morning." What does it mean?', 'Dad was grumpy.', ['Dad was hairy.', 'Dad went to the woods.', 'Dad ate honey.'], 'A cranky person is sometimes called a bear.']]},
+  {id:'e4_comma', t:'Using commas', std:'L.4.2',
+    learn:'Use commas: between items in a list (apples, pears, and plums); between a city and state (Dallas, Texas); in dates (June 4, 2025); after an introductory word (Yes, I can); before and, but or or when they join two complete sentences (I was tired, but I kept going); and before or after a quote (Mom said, "Be home soon.").',
+    ex:'On May 3, 2026, we flew to Atlanta, Georgia.',
+    bank:[['Which sentence uses commas correctly?', 'We bought eggs, milk, and bread.', ['We bought, eggs milk and bread.', 'We bought eggs milk, and, bread.', 'We, bought eggs milk and bread.'], 'Commas separate the items in a list.'],
+      ['Which sentence uses commas correctly?', 'My aunt lives in Chicago, Illinois.', ['My aunt lives in, Chicago Illinois.', 'My aunt, lives in Chicago Illinois.', 'My aunt lives, in Chicago, Illinois.'], 'Put a comma between a city and its state.'],
+      ['Which date is written correctly?', 'July 4, 1776', ['July, 4 1776', 'July 4 1776,', 'July, 4, 1776'], 'Put a comma between the day and the year.'],
+      ['Which sentence uses a comma correctly?', 'Yes, I finished my homework.', ['Yes I, finished my homework.', 'Yes I finished, my homework.', 'Yes I finished my, homework.'], 'Put a comma after an introductory word like yes.'],
+      ['Which sentence uses a comma correctly?', 'I wanted to play, but it started to rain.', ['I wanted, to play but it started to rain.', 'I wanted to play but, it started to rain.', 'I, wanted to play but it started to rain.'], 'Put a comma before but when it joins two complete sentences.'],
+      ['Which sentence is punctuated correctly?', 'Maya said, "Let\'s go to the park."', ['Maya said "Let\'s go to the park."', 'Maya, said "Let\'s go to the park."', 'Maya said "Let\'s go, to the park."'], 'Use a comma before a quotation that follows words like "said".'],
+      ['Which sentence uses commas correctly?', 'After lunch, we went to recess.', ['After, lunch we went to recess.', 'After lunch we, went to recess.', 'After lunch we went, to recess.'], 'Put a comma after an introductory phrase.'],
+      ['Which sentence uses commas correctly?', 'Leo, will you help me?', ['Leo will, you help me?', 'Leo will you, help me?', 'Leo will you help, me?'], 'Use a comma after the name of the person you are talking to.'],
+      ['Which sentence uses a comma correctly?', 'The dog barked, and the cat ran away.', ['The dog, barked and the cat ran away.', 'The dog barked and, the cat ran away.', 'The, dog barked and the cat ran away.'], 'A comma goes before and when it joins two complete sentences.'],
+      ['Which sentence needs NO comma?', 'I like to read and draw.', ['I like apples pears and grapes.', 'No I do not want any.', 'We met on May 2 2025.'], '"Read and draw" is not a list of three and does not join two sentences, so it needs no comma. The others are missing commas.']]},
+  {id:'e4_relpron', t:'Relative pronouns', std:'L.4.1a',
+    learn:'Relative pronouns connect extra information to a noun. Use who for people (the girl who sings), which for things (the book, which is red), that for people or things (the bike that I ride), whose for belonging (the boy whose dog barked), and where or when for places and times.',
+    ex:'The teacher who helped me is kind. The park where we play is big.',
+    bank:[['The boy ___ won the race is my cousin.', 'who', ['which', 'whose', 'where'], 'Use who for a person.'],
+      ['This is the town ___ my mom grew up.', 'where', ['who', 'when', 'whose'], 'Use where for a place.'],
+      ['I found the book ___ I lost.', 'that', ['who', 'whose', 'where'], 'Use that (or which) for a thing.'],
+      ['That is the girl ___ dog chased the ball.', 'whose', ['who', 'which', 'when'], 'Use whose to show belonging.'],
+      ['I remember the day ___ we got our puppy.', 'when', ['where', 'who', 'whose'], 'Use when for a time.'],
+      ['My bike, ___ is blue, has a flat tire.', 'which', ['who', 'whose', 'where'], 'Use which for a thing, especially with commas around the extra information.'],
+      ['The doctor ___ helped me was very kind.', 'who', ['which', 'whose', 'where'], 'A doctor is a person, so use who.'],
+      ['The tree ___ fell in the storm was old.', 'that', ['who', 'whose', 'when'], 'Use that for a thing.'],
+      ['Do you know the reason ___ she left?', 'why', ['where', 'who', 'whose'], 'Use why for a reason.'],
+      ['The singer ___ song we love is coming to town.', 'whose', ['who', 'which', 'that'], 'The song belongs to the singer, so use whose.']]},
+  {id:'e4_theme', t:'Theme', std:'RL.4.2',
+    learn:'The theme is the lesson or big message of a story. It is not just what happens; it is what the story teaches about life. Look at how the main character changes and what they learn.',
+    ex:'A story where a boy lies, gets caught and loses his friend\'s trust has the theme "honesty matters".',
+    bank:[['A rabbit brags it is the fastest and naps during a race. A slow tortoise keeps going and wins. What is the theme?', 'Slow and steady effort can win.', ['Rabbits are faster than tortoises.', 'Taking a nap is good for your health.', 'Races are only fun when you win.'], 'The tortoise wins by never stopping.'],
+      ['Ana is afraid to try out for the play. She practices every day, tries out and gets a part. What is the theme?', 'Hard work can help you face your fears.', ['School plays are always too long.', 'It is best never to try new things.', 'Acting is easy for everyone.'], 'Ana overcomes her fear through practice.'],
+      ['A boy keeps all his toys to himself and plays alone. When he starts sharing, he makes new friends. What is the theme?', 'Sharing brings friendship.', ['Toys break easily.', 'Playing alone is best.', 'Friends are hard to find.'], 'Sharing changes his life for the better.'],
+      ['An ant works all summer storing food. A grasshopper plays all summer and is hungry in winter. What is the theme?', 'Plan ahead and prepare for the future.', ['Grasshoppers are lazier than ants.', 'Summer is the most fun season.', 'Ants are small but they eat a lot.'], 'The ant prepares and is ready for winter.'],
+      ['Jay tells a lie to get out of trouble. The lie grows, and he loses his friend\'s trust. What is the theme?', 'Honesty is important.', ['Friends are mean.', 'Trouble is fun.', 'Lies are easy to keep.'], 'The lie causes Jay to lose something he values.'],
+      ['A tiny mouse frees a lion caught in a net, after the lion had laughed at the mouse. What is the theme?', 'Even small friends can be a big help.', ['Lions are the strongest animals.', 'Nets are dangerous in the forest.', 'Mice like to play tricks on lions.'], 'The small mouse saves the big lion.'],
+      ['Rosa is jealous of her friend\'s new shoes. Later she realizes her friend has troubles she never knew about. What is the theme?', 'Don\'t judge others by how things look.', ['New shoes make people happier.', 'Being jealous helps you get ahead.', 'Friends should always dress alike.'], 'Rosa learns there is more to her friend\'s life than she could see.'],
+      ['A team keeps losing because each player wants to be the star. When they pass the ball, they win. What is the theme?', 'Teamwork leads to success.', ['Stars always win.', 'Losing is fun.', 'Games are too hard.'], 'They win once they work together.'],
+      ['A girl gives up on a puzzle, then tries again the next day and finishes it. What is the theme?', 'Don\'t give up when things are hard.', ['Puzzles are boring.', 'Never try twice.', 'Tomorrow is better than today.'], 'She succeeds by trying again.'],
+      ['A greedy dog sees its reflection holding a bone in the water, snaps at it, and drops its own bone. What is the theme?', 'Being greedy can make you lose what you have.', ['Dogs like to swim in deep water.', 'A bone is the best treat for a dog.', 'Looking at reflections can be fun.'], 'Wanting more, the dog loses its bone.']]},
+  {id:'e4_read', t:'Read and explain', std:'RI.4.1',
+    learn:'When you answer a question about a text, refer to details and examples from it. For "why" questions, look for cause words like because, so and since.',
+    ex:'Q: Why did the town build a dam? Text: "...because spring floods kept damaging homes."',
+    read:[{title:'The Wright Brothers', text:'Wilbur and Orville Wright ran a bicycle shop in Dayton, Ohio. Fixing bicycles taught them a lot about balance, light materials and machines.\nThe brothers studied birds and noticed that birds tilt their wings to turn. They used this idea to design a way to control an airplane by twisting the wings.\nThey tested gliders for several years at Kitty Hawk, North Carolina, because it had steady winds and soft sand for landings.\nOn December 17, 1903, Orville flew their engine-powered airplane for 12 seconds. It was the first controlled, powered airplane flight. They flew four times that day; Wilbur\'s last flight lasted 59 seconds.', qs:[
+      ['How did fixing bicycles help the Wright brothers?', 'It taught them about balance, light materials and machines.', ['It made them rich enough to buy a plane.', 'It taught them to fly birds.', 'It showed them how to build engines for cars.'], 'The first paragraph says bicycles taught them about balance, light materials and machines.'],
+      ['What idea did they get from birds?', 'Tilting the wings helps to turn.', ['Feathers make planes light.', 'Planes should flap their wings.', 'Planes should fly only at night.'], 'Birds tilt their wings to turn; the brothers twisted the wings to control the plane.'],
+      ['Why did they test at Kitty Hawk?', 'It had steady winds and soft sand.', ['It was close to Dayton.', 'It had tall buildings.', 'It never rained there.'], 'The text gives steady winds and soft sand as the reasons.'],
+      ['How long was the first flight on December 17, 1903?', '12 seconds', ['59 seconds', '12 minutes', '4 hours'], 'Orville flew for 12 seconds. The 59-second flight was the last of the day.'],
+      ['Which is the best summary?', 'The Wright brothers used what they learned from bicycles and birds to make the first controlled, powered flight.', ['Birds can fly much better than any airplane, so the brothers gave up and fixed bicycles instead.', 'Bicycle shops were popular in Ohio, and the Wright brothers owned the biggest one.', 'Kitty Hawk has soft sand and steady winds, which makes it a good place for a beach vacation.'], 'A summary covers the main idea, not just one detail.']]},
+     {title:'Grandma\'s Quilt', text:'Every square on Grandma\'s quilt told a story. The yellow square came from the dress she wore on her first day of school. The plaid square was from Grandpa\'s work shirt. The blue square with stars was from my baby blanket.\nOne winter afternoon, Grandma handed me a needle and a stack of fabric. "Your turn," she said. "Pick something that matters to you."\nI chose a patch from my old soccer jersey, number 7. My stitches were crooked, and I poked my finger twice. Grandma just smiled. "The crooked ones hold memories too," she said.\nNow when I wrap the quilt around me, I find my square right next to hers.', qs:[
+      ['What makes each square of the quilt special?', 'Each one comes from something that matters to the family.', ['Each one is cut from the same yellow dress.', 'Each one was bought at a fabric store downtown.', 'Each one has a number sewn in the middle.'], 'Every square "told a story": a dress, a shirt, a baby blanket.'],
+      ['What did the narrator add to the quilt?', 'a patch from a soccer jersey', ['a square from a yellow dress', 'a patch from a plaid work shirt', 'a piece of a starry baby blanket'], 'The narrator chose a patch from an old soccer jersey, number 7.'],
+      ['What does Grandma mean by "The crooked ones hold memories too"?', 'A square does not have to be perfect to be meaningful.', ['Crooked stitches make a quilt stronger.', 'The narrator should take the square out and start over.', 'Grandma cannot see the stitches very well.'], 'She is telling the narrator that the meaning matters more than perfect stitches.'],
+      ['What is the theme of the story?', 'Family memories connect us across generations.', ['Sewing is too dangerous for children.', 'Soccer is the best sport to remember.', 'Winter afternoons are long and boring.'], 'The narrator\'s square sits next to Grandma\'s, joining their stories.']]}]}
+];
+
+/* ===== Grade 5 ===== */
+const KE_IDIOM = [['break the ice', 'start a conversation in a new group'], ['a piece of cake', 'very easy'], ['hit the books', 'study hard'], ['under the weather', 'feeling sick'], ['spill the beans', 'tell a secret'],
+  ['costs an arm and a leg', 'is very expensive'], ['let the cat out of the bag', 'accidentally reveal a secret'], ['once in a blue moon', 'very rarely'], ['on cloud nine', 'extremely happy'], ['bite off more than you can chew', 'take on more than you can handle'],
+  ['hold your horses', 'wait and be patient'], ['in hot water', 'in trouble'], ['the ball is in your court', 'it is your turn to decide'], ['cold feet', 'nervousness before doing something'], ['actions speak louder than words', 'what you do matters more than what you say'],
+  ['the early bird catches the worm', 'people who start early have an advantage'], ['don\'t count your chickens before they hatch', 'don\'t count on something before it happens']];
+K12E['5'] = [
+  {id:'e5_context', t:'Context clues', std:'L.5.4a',
+    learn:'When you meet an unknown word, use the words around it. Look for a definition (is, means), a synonym, an antonym (but, unlike), an example (such as) or the general sense of the sentence.',
+    ex:'"The arid desert gets almost no rain." The clue "almost no rain" shows arid means very dry.',
+    bank:[['"The puppy was so timid that it hid under the bed when guests arrived." Timid means...', 'shy and easily scared', ['loud and bold', 'very hungry', 'sleepy'], 'Hiding from guests shows the puppy is shy.'],
+      ['"After running the marathon, Jay was exhausted and slept for ten hours." Exhausted means...', 'extremely tired', ['very excited', 'very hungry', 'angry'], 'Sleeping ten hours after a marathon shows he was very tired.'],
+      ['"Unlike her talkative brother, Lila was reserved and rarely spoke in class." Reserved means...', 'quiet and keeping to oneself', ['talking a lot in every class', 'saved or set aside for later', 'funny and full of jokes'], '"Unlike her talkative brother" is an antonym clue.'],
+      ['"The ancient ruins were thousands of years old." Ancient means...', 'very old', ['very new', 'very large', 'broken'], '"Thousands of years old" defines ancient.'],
+      ['"Mr. Diaz was elated, jumping and cheering when his team won." Elated means...', 'very happy', ['very sad', 'confused', 'bored'], 'Jumping and cheering shows great happiness.'],
+      ['"The trail was treacherous, with loose rocks and steep drops." Treacherous means...', 'dangerous', ['easy', 'beautiful', 'short'], 'Loose rocks and steep drops make a trail dangerous.'],
+      ['"She was frugal, saving every penny instead of spending it." Frugal means...', 'careful with money', ['wasteful', 'rich', 'generous'], 'Saving every penny shows she is careful with money.'],
+      ['"Fruits such as mangoes, papayas and pineapples grow in tropical climates." Tropical means...', 'hot and humid, near the equator', ['icy and cold', 'dry and sandy', 'high in the mountains'], 'The example fruits grow in hot, humid places.'],
+      ['"The instructions were so vague that no one knew what to do." Vague means...', 'unclear', ['very clear', 'very long', 'printed'], 'No one knew what to do, so the instructions were unclear.'],
+      ['"The hikers were famished, so they ate every bite of their lunch." Famished means...', 'very hungry', ['full', 'lost', 'cold'], 'Eating every bite shows they were very hungry.'],
+      ['"The rubber ball is flexible; it bends without breaking." Flexible means...', 'able to bend easily', ['very hard', 'colorful', 'heavy'], 'The definition clue follows the semicolon: it bends without breaking.']]},
+  {id:'e5_idiom', t:'Idioms and proverbs', std:'L.5.5b',
+    learn:'An idiom is a phrase whose meaning is different from its words: "It\'s raining cats and dogs" means it is raining hard. A proverb is a short saying that gives advice: "Look before you leap."',
+    ex:'"That test was a piece of cake" means the test was easy.',
+    gen(){ const [p, m] = KP(KE_IDIOM), o = KSH(KE_IDIOM.filter(x => x[0] !== p)).slice(0, 3).map(x => x[1]); return kQ(`What does "${p}" mean?`, m, o, `"${p}" means ${m}.`, {hint:'Do not read it word for word. Think about when people say it.'}); }},
+  {id:'e5_conj', t:'Conjunctions and interjections', std:'L.5.1a',
+    learn:'Conjunctions join words or ideas: and, but, or, so, because, although. Correlative conjunctions come in pairs: either/or, neither/nor, both/and, not only/but also. An interjection shows feeling: Wow! Oops! Hey!',
+    ex:'Neither the bus nor the train was on time. Wow, that was close!',
+    bank:[['Choose the word: "You can have either juice ___ milk."', 'or', ['nor', 'and', 'but'], 'Either goes with or.'],
+      ['Choose the word: "Neither my mom ___ my dad can come."', 'nor', ['or', 'and', 'but'], 'Neither goes with nor.'],
+      ['Choose the word: "Both the cat ___ the dog are asleep."', 'and', ['or', 'nor', 'but'], 'Both goes with and.'],
+      ['Choose the word: "She is not only smart ___ also kind."', 'but', ['and', 'or', 'nor'], 'Not only goes with but also.'],
+      ['Which word is an interjection? "Ouch! I stubbed my toe."', 'Ouch', ['stubbed', 'toe', 'I'], 'Ouch shows a sudden feeling.'],
+      ['Choose the best conjunction: "I was hungry, ___ I made a sandwich."', 'so', ['but', 'or', 'nor'], 'So shows a result.'],
+      ['Choose the best conjunction: "I studied hard, ___ the test was still tricky."', 'but', ['so', 'or', 'because'], 'But shows a contrast.'],
+      ['Choose the best conjunction: "We stayed inside ___ it was storming."', 'because', ['but', 'or', 'so'], 'Because gives a reason.'],
+      ['Choose the best conjunction: "___ it was cold, we went swimming."', 'Although', ['Because', 'So', 'And'], 'Although shows a surprising contrast.'],
+      ['Which sentence uses correlative conjunctions correctly?', 'Either Sam or Leo will lead the team.', ['Either Sam nor Leo will lead the team.', 'Neither Sam or Leo will lead the team.', 'Both Sam or Leo will lead the team.'], 'Either pairs with or.']]},
+  {id:'e5_tense', t:'Perfect verb tenses', std:'L.5.1b',
+    learn:'Perfect tenses use a form of have plus the past participle. Present perfect (has/have walked): began in the past and connects to now. Past perfect (had walked): finished before another past event. Future perfect (will have walked): will be finished before a future time.',
+    ex:'I have read that book. I had eaten before you arrived. By June, I will have finished fifth grade.',
+    bank:[['By the time we got there, the movie ___ already started.', 'had', ['has', 'will have', 'have'], 'It happened before another past event (we got there): past perfect, had started.'],
+      ['I ___ visited Florida three times so far.', 'have', ['had', 'will have', 'has'], 'It connects the past to now ("so far"): present perfect, have visited.'],
+      ['By next June, she ___ finished fifth grade.', 'will have', ['had', 'has', 'have'], 'It will be complete before a future time: future perfect.'],
+      ['Which sentence uses the past perfect?', 'They had left before the rain began.', ['They have left already.', 'They will have left by noon.', 'They leave at noon.'], 'Had + left shows an action finished before another past action.'],
+      ['Which sentence uses the present perfect?', 'He has lived here since 2020.', ['He had lived there before.', 'He will have lived here ten years.', 'He lived here.'], 'Has + lived connects a past action to now.'],
+      ['Which sentence uses the future perfect?', 'By 8 p.m., we will have eaten dinner.', ['We have eaten dinner already today.', 'We had eaten dinner before they came.', 'We eat dinner at 8 p.m. every night.'], 'Will have + eaten shows completion before a future time.'],
+      ['Choose the correct verb: "Maria ___ never seen snow until last winter."', 'had', ['has', 'will have', 'have'], 'Until last winter points to a time before a past event: past perfect.'],
+      ['Choose the correct verb: "My brothers ___ already cleaned their room."', 'have', ['has', 'will', 'having'], 'Brothers is plural, so use have (present perfect).'],
+      ['Choose the correct form: "She has ___ the whole book."', 'read', ['readed', 'reading', 'reads'], 'The past participle of read is read.'],
+      ['Choose the correct form: "We had ___ home before dark."', 'gone', ['went', 'go', 'goes'], 'The past participle of go is gone. "Had went" is incorrect.']]},
+  {id:'e5_pov', t:'Point of view', std:'RL.5.6',
+    learn:'First-person point of view uses I and we: the narrator is a character in the story. Third-person uses he, she and they: the narrator is outside the story. A third-person narrator may know only one character\'s thoughts (limited) or everyone\'s (omniscient).',
+    ex:'"I opened the door slowly" is first person. "She opened the door slowly" is third person.',
+    bank:[['"I couldn\'t believe my eyes when I saw the gift." What point of view is this?', 'first person', ['third person', 'second person', 'no point of view'], 'The narrator uses I.'],
+      ['"Marcus wondered if he would ever finish the puzzle." What point of view is this?', 'third person', ['first person', 'second person', 'no point of view'], 'The narrator uses he and is outside the story.'],
+      ['"We raced to the bus stop, laughing all the way." What point of view is this?', 'first person', ['third person', 'second person', 'no point of view'], 'The narrator uses we and is part of the action.'],
+      ['A narrator tells what every character is thinking and feeling. This is...', 'third-person omniscient', ['first person', 'third-person limited', 'second person'], 'Omniscient means all-knowing.'],
+      ['A narrator uses she and tells only Ella\'s thoughts. This is...', 'third-person limited', ['third-person omniscient', 'first person', 'second person'], 'Limited means the narrator knows only one character\'s mind.'],
+      ['Which sentence is written in first person?', 'My hands shook as I stepped onto the stage.', ['His hands shook as he stepped onto the stage.', 'Their hands shook on stage.', 'Hands shake when people are nervous.'], 'It uses my and I.'],
+      ['Which sentence is written in third person?', 'The twins hid their surprise in the closet.', ['I hid the surprise in the closet.', 'We hid our surprise in the closet.', 'My sister and I hid it.'], 'It uses the twins and their, not I or we.'],
+      ['Why might an author choose first person?', 'to let readers feel close to the narrator\'s thoughts', ['to tell what every character thinks and feels', 'to make the story shorter and easier to read', 'to avoid having any narrator in the story'], 'First person shares one character\'s inside view.'],
+      ['"You walk into the dark cave and hear a drip." What point of view uses you like this?', 'second person', ['first person', 'third person', 'omniscient'], 'Second person speaks to the reader as you.'],
+      ['In a first-person story, what can the narrator NOT know for sure?', 'what other characters are secretly thinking', ['their own feelings and memories', 'what they see around them', 'what they hear other people say'], 'A first-person narrator only knows their own mind.']]},
+  {id:'e5_read', t:'Compare and summarize', std:'RI.5.2',
+    learn:'A summary tells the main ideas in your own words, briefly, without opinions. Find two or three main ideas and the most important details that support them.',
+    ex:'Summary of a text about recycling: Recycling turns used materials into new products, which saves resources and reduces trash in landfills.',
+    read:[{title:'Why Do Leaves Change Color?', text:'In spring and summer, leaves are green because of chlorophyll, a substance that helps plants make food from sunlight. Chlorophyll is so plentiful that it hides other colors in the leaf.\nAs fall arrives, the days grow shorter and cooler. Many trees stop making chlorophyll and get ready to rest for the winter. As the green fades, yellow and orange colors that were there all along begin to show.\nSome trees, like many maples, also make new red and purple colors in the fall. Sunny days and cool nights help make these colors brighter.\nEventually the leaves fall, and the tree rests until spring.', qs:[
+      ['Why are leaves green in summer?', 'They are full of chlorophyll.', ['They are wet.', 'They are new.', 'The sky makes them green.'], 'Chlorophyll makes leaves green and hides other colors.'],
+      ['Where do the yellow and orange colors come from?', 'They were in the leaf all along, hidden by the green.', ['The tree makes them from rain water in the fall.', 'Insects paint them on the leaves at night.', 'They soak up from the soil when it gets cold.'], 'The text says the colors "were there all along".'],
+      ['What causes trees to stop making chlorophyll?', 'shorter, cooler days', ['too much rain', 'strong winds', 'hungry animals'], 'As fall brings shorter, cooler days, trees stop making chlorophyll.'],
+      ['What helps make red colors brighter?', 'sunny days and cool nights', ['cloudy days and warm nights', 'snow', 'more chlorophyll'], 'The third paragraph gives sunny days and cool nights.'],
+      ['Which is the best summary?', 'In fall, trees stop making green chlorophyll, so hidden yellows and oranges show, and some trees make new reds before the leaves drop.', ['Maple trees are always red, and other trees turn yellow because the sun burns their leaves in summer.', 'Leaves fall in winter because they get tired, and then the tree makes new green chlorophyll for spring.', 'Chlorophyll is a yellow substance that trees make more of in the fall, which changes the leaf colors.'], 'A good summary covers the main ideas from start to finish.']]},
+     {title:'The Lunchroom Problem', text:'Every day, the lunch line at Pine Hill School stretched out the door. By the time the last class got their trays, they had only ten minutes to eat.\nThe student council took a survey. Most students said the problem was the single line where everyone waited for every item.\nCouncil members proposed two lines: one for hot lunch and one for sandwiches and salads. They also asked if fifth graders could help serve drinks.\nThe principal agreed to try it for two weeks. The wait dropped from 15 minutes to 6. Now every class gets at least 20 minutes to eat, and the council is planning its next project: more benches for the playground.', qs:[
+      ['What was the main problem?', 'The lunch line was too long, so students had little time to eat.', ['The food was served cold to the last classes.', 'The school had no lunchroom, so students ate outside.', 'Students did not like the salads and sandwiches.'], 'The line stretched out the door, leaving ten minutes to eat.'],
+      ['How did the council find out the cause?', 'They took a survey.', ['They asked the principal to guess.', 'They read a book.', 'They timed the buses.'], 'The student council took a survey.'],
+      ['What was one part of the solution?', 'two separate lines', ['a longer lunch period for teachers', 'no more hot lunch', 'eating outside'], 'They proposed one line for hot lunch and one for sandwiches and salads.'],
+      ['How do we know the solution worked?', 'The wait dropped from 15 minutes to 6.', ['The principal liked the food.', 'They planned more benches.', 'Fifth graders were tired.'], 'The numbers show the wait got much shorter.'],
+      ['How is the text organized?', 'problem and solution', ['a list of recipes', 'a poem', 'a timeline of history'], 'It describes a problem, then how it was solved.']]}]}
+];
+
+/* ===================== K-12 Practice Center: English, grades 6 to 12 (k12ela2.js) =====================
+   Same format as k12ela.js. Middle school builds grammar, vocabulary and reading; high school (9-12) adds
+   rhetoric, argument, research and the usage tested on the ACT and SAT. All passages are original McLearn
+   writing except short quotations from public-domain U.S. founding documents, which are named. */
+const KE_ROOTS2 = [['bene', 'good or well', 'benefit'], ['mal', 'bad', 'malfunction'], ['ver', 'true', 'verify'], ['cred', 'believe', 'credible'], ['omni', 'all', 'omnivore'], ['path', 'feeling or suffering', 'empathy'],
+  ['logy', 'study of', 'zoology'], ['poly', 'many', 'polygon'], ['mono', 'one', 'monologue'], ['cide', 'kill', 'pesticide'], ['luc', 'light', 'lucid'], ['manu', 'hand', 'manuscript'], ['mort', 'death', 'mortal'],
+  ['voc', 'voice or call', 'vocal'], ['ject', 'throw', 'project'], ['tract', 'pull or drag', 'tractor'], ['fract', 'break', 'fracture'], ['sequ', 'follow', 'sequence'], ['hydr', 'water', 'dehydrate'], ['anti', 'against', 'antibiotic']];
+
+/* ===== Grade 6 ===== */
+K12E['6'] = [
+  {id:'e6_pron', t:'Pronoun case', std:'L.6.1a',
+    learn:'Use subject pronouns (I, he, she, we, they, who) as the subject of a verb. Use object pronouns (me, him, her, us, them, whom) after verbs and prepositions. Tip: cover the other person\'s name and say the sentence with just the pronoun. Intensive pronouns (myself, themselves) add emphasis.',
+    ex:'Maya and I went. (I went.) Mr. Lee gave the award to Maya and me. (to me.)',
+    bank:[['Choose the pronoun: "Jamal and ___ built the model."', 'I', ['me', 'myself', 'mine'], 'Say it alone: "I built the model." I is a subject pronoun.'],
+      ['Choose the pronoun: "The coach picked Ella and ___."', 'me', ['I', 'myself', 'mine'], '"The coach picked me." Me is an object pronoun.'],
+      ['Choose the pronoun: "Between you and ___, the test was easy."', 'me', ['I', 'myself', 'mine'], 'Between is a preposition, so it takes the object pronoun me.'],
+      ['Choose the pronoun: "___ and their friends ran the bake sale."', 'They', ['Them', 'Their', 'Themselves'], 'They is the subject of ran.'],
+      ['Choose the pronoun: "Please give the papers to ___."', 'them', ['they', 'their', 'themself'], 'After the preposition to, use the object pronoun them.'],
+      ['Which sentence uses an intensive pronoun correctly?', 'The principal herself handed out the awards.', ['Herself handed out the awards.', 'The awards were given to herself and I.', 'Me and herself handed out awards.'], 'Herself adds emphasis right after the noun it refers to.'],
+      ['Choose the pronoun: "___ students want a longer recess."', 'We', ['Us', 'Our', 'Ourselves'], 'Drop "students": "We want a longer recess."'],
+      ['Choose the pronoun: "The teacher thanked ___ volunteers."', 'us', ['we', 'our', 'ourself'], 'Drop "volunteers": "The teacher thanked us."'],
+      ['Which sentence is correct?', 'She and he are partners.', ['Her and him are partners.', 'Her and he are partners.', 'She and him are partners.'], 'Both pronouns are subjects, so use she and he.'],
+      ['Which sentence is correct?', 'Dad drove Sam and her to practice.', ['Dad drove Sam and she to practice.', 'Dad drove she and Sam to practice.', 'Dad drove Sam and herself to practice.'], '"Dad drove her." Her is the object of drove.']]},
+  {id:'e6_frag', t:'Fragments and run-on sentences', std:'L.6.2',
+    learn:'A complete sentence needs a subject and a verb and must express a complete thought. A fragment is missing one of these ("Because it rained."). A run-on jams two sentences together without correct punctuation. Fix it with a period, a semicolon, or a comma plus and, but, or, so.',
+    ex:'Run-on: "I was late my bus broke down." Fixed: "I was late; my bus broke down."',
+    bank:[['Which is a complete sentence?', 'The storm knocked out the power.', ['Because the storm knocked out the power.', 'Knocked out the power last night.', 'The storm with its strong winds.'], 'It has a subject (storm), a verb (knocked) and a complete thought.'],
+      ['Which is a sentence fragment?', 'After the game ended.', ['The game ended.', 'We cheered after the game.', 'After the game, we ate.'], '"After the game ended" leaves the reader asking: what happened?'],
+      ['Which is a run-on sentence?', 'I love pizza my sister loves tacos.', ['I love pizza, but my sister loves tacos.', 'I love pizza; my sister loves tacos.', 'I love pizza. My sister loves tacos.'], 'Two complete sentences are joined with no punctuation.'],
+      ['Which best fixes this run-on? "The bell rang everyone rushed out."', 'The bell rang, and everyone rushed out.', ['The bell rang everyone, rushed out.', 'The bell, rang everyone rushed out.', 'The bell rang everyone rushed, out.'], 'A comma plus and correctly joins the two sentences.'],
+      ['Which is a comma splice (an incorrect run-on)?', 'It was cold, we wore our coats.', ['It was cold, so we wore our coats.', 'It was cold; we wore our coats.', 'Because it was cold, we wore our coats.'], 'Two complete sentences joined by only a comma is a comma splice.'],
+      ['Which is a complete sentence?', 'Running every morning keeps her healthy.', ['Running every morning.', 'To stay healthy every morning.', 'While she runs every morning.'], 'The subject is "running every morning" and the verb is "keeps".'],
+      ['How can you fix the fragment "Such as apples and grapes"?', 'Attach it: "We packed fruit, such as apples and grapes."', ['Add a period: "Such as apples. And grapes."', 'Make it a question: "Such as apples and grapes?"', 'Capitalize it: "Such As Apples And Grapes."'], 'Joining it to a complete sentence gives it a subject and verb.'],
+      ['Which is a fragment?', 'The tall girl with the red backpack.', ['The tall girl smiled.', 'She carried a red backpack.', 'The girl with the backpack waved.'], 'It names someone but never says what she does: no verb.'],
+      ['Which correctly joins the sentences? "Lee studied. He passed."', 'Lee studied; he passed.', ['Lee studied, he passed.', 'Lee studied he passed.', 'Lee studied, and, he passed.'], 'A semicolon can join two closely related complete sentences.'],
+      ['Which is a complete sentence?', 'Stop!', ['When we stop.', 'Stopping at the light.', 'If you stop.'], 'A command has an understood subject, "you": (You) stop!']]},
+  {id:'e6_conn', t:'Connotation and denotation', std:'L.6.5c',
+    learn:'Denotation is a word\'s dictionary meaning. Connotation is the feeling it carries. "Thrifty," "frugal" and "cheap" all mean careful with money, but thrifty sounds positive and cheap sounds negative. Writers choose words to create a feeling.',
+    ex:'"Slender" (positive) and "skinny" (can be negative) both mean thin.',
+    bank:[['Which word has the most POSITIVE connotation?', 'confident', ['arrogant', 'cocky', 'smug'], 'All mean sure of oneself, but confident sounds good; the others sound negative.'],
+      ['Which word has the most NEGATIVE connotation?', 'nosy', ['curious', 'interested', 'inquisitive'], 'Nosy suggests poking into others\' business.'],
+      ['Which word has the most POSITIVE connotation?', 'thrifty', ['cheap', 'stingy', 'tight-fisted'], 'Thrifty praises careful spending.'],
+      ['Which word has the most NEGATIVE connotation?', 'stubborn', ['determined', 'persistent', 'committed'], 'Stubborn suggests refusing to change for no good reason.'],
+      ['Which word would a writer use to make a house sound appealing?', 'cozy', ['cramped', 'tiny', 'crowded'], 'Cozy makes a small space sound warm and pleasant.'],
+      ['Which word has the most POSITIVE connotation?', 'youthful', ['childish', 'immature', 'babyish'], 'Youthful suggests energy and freshness.'],
+      ['Which word has the most NEGATIVE connotation?', 'mob', ['crowd', 'group', 'gathering'], 'Mob suggests a disorderly, possibly dangerous crowd.'],
+      ['"The senator\'s scheme was revealed." How does "scheme" make the plan sound?', 'sneaky or dishonest', ['clever and helpful', 'simple', 'old-fashioned'], 'Scheme suggests a secret, tricky plan. "Plan" is neutral.'],
+      ['Which word has the most POSITIVE connotation?', 'aroma', ['odor', 'stench', 'reek'], 'Aroma suggests a pleasant smell.'],
+      ['What is the DENOTATION of "home"?', 'a place where someone lives', ['a feeling of safety and love', 'a large house', 'a family dinner'], 'Denotation is the dictionary meaning; the warm feelings are connotation.']]},
+  {id:'e6_figur', t:'Figurative language', std:'L.6.5a',
+    learn:'Personification gives human traits to things ("the wind whispered"). Hyperbole is exaggeration ("I\'ve told you a million times"). Alliteration repeats beginning sounds ("silly snakes slither"). Onomatopoeia is a word that sounds like what it means ("buzz", "crash").',
+    ex:'"The old car groaned up the hill" is personification.',
+    bank:[['"The leaves danced in the wind." This is...', 'personification', ['hyperbole', 'alliteration', 'onomatopoeia'], 'Leaves cannot really dance; a human action is given to a thing.'],
+      ['"I\'m so hungry I could eat a horse." This is...', 'hyperbole', ['personification', 'simile', 'onomatopoeia'], 'It is an obvious exaggeration.'],
+      ['"Peter Piper picked a peck of pickled peppers." This shows...', 'alliteration', ['onomatopoeia', 'hyperbole', 'metaphor'], 'Many words begin with the same p sound.'],
+      ['"The bacon sizzled in the pan." Which word is onomatopoeia?', 'sizzled', ['bacon', 'pan', 'the'], 'Sizzle sounds like the noise it describes.'],
+      ['"The alarm clock screamed at me to get up." This is...', 'personification', ['alliteration', 'simile', 'onomatopoeia'], 'A clock cannot scream; it is given a human action.'],
+      ['"This backpack weighs a ton!" This is...', 'hyperbole', ['personification', 'alliteration', 'metaphor'], 'A backpack does not really weigh a ton.'],
+      ['Which sentence uses onomatopoeia?', 'The bees buzzed around the hive.', ['The bees were busy workers.', 'The bees flew like jets.', 'The hive was a city.'], 'Buzz imitates the sound bees make.'],
+      ['Which sentence uses personification?', 'The sun smiled down on the picnic.', ['The sun was very hot at the picnic.', 'The sun set at seven after the picnic.', 'The sun is the closest star to Earth.'], 'Smiling is a human action given to the sun.'],
+      ['"Big brown bears bounced on the bed." This shows...', 'alliteration', ['hyperbole', 'personification', 'simile'], 'It repeats the beginning b sound.'],
+      ['Why might an author use hyperbole?', 'to emphasize a feeling or make it funny', ['to give exact facts', 'to show the sound of something', 'to compare using like or as'], 'Exaggeration emphasizes a point or adds humor.']]},
+  {id:'e6_claim', t:'Claims, reasons and evidence', std:'RI.6.8',
+    learn:'In an argument, the claim is the writer\'s main point. Reasons explain why the claim is true. Evidence (facts, statistics, examples, expert quotes) supports the reasons. Good readers check whether the evidence really supports the claim.',
+    ex:'Claim: Schools should start later. Reason: Teens need more sleep. Evidence: Sleep experts recommend 8 to 10 hours a night for teens.',
+    bank:[['"Our town should build a skate park. It would give teens a safe place to exercise." What is the claim?', 'Our town should build a skate park.', ['It would give teens a safe place to exercise.', 'Teens like to skate.', 'Exercise is healthy.'], 'The claim is the main point the writer argues for.'],
+      ['Which is the best EVIDENCE for the claim "Reading every day improves vocabulary"?', 'A study found students who read 20 minutes a day learned more new words than those who did not.', ['Reading is my favorite hobby, and I think it is the best way to spend a weekend.', 'Books can be fun, especially the ones with exciting covers and pictures.', 'Everyone should read more because reading is something good people do.'], 'A study with results is evidence; the others are opinions.'],
+      ['Which statement is a FACT, not an opinion?', 'The library is open until 8 p.m.', ['The library is the best place to study.', 'Libraries are boring.', 'Everyone loves the library.'], 'A fact can be checked and proven.'],
+      ['Claim: "Students should have less homework." Which reason supports it?', 'Too much homework can cut into sleep and family time.', ['Homework helps students practice what they learned.', 'Teachers work hard to plan homework every night.', 'Some homework is now done online instead of on paper.'], 'This reason explains why less homework would be better.'],
+      ['Which evidence is NOT relevant to the claim "Our school needs more recycling bins"?', 'The school mascot is a tiger.', ['Students throw away 300 bottles a week.', 'Only two bins are in the whole building.', 'Many bottles end up in the trash.'], 'The mascot has nothing to do with recycling.'],
+      ['What makes evidence strong?', 'It comes from a reliable source and directly supports the reason.', ['It is very long and uses many exciting words.', 'It is the writer\'s strong personal opinion.', 'It is repeated in every paragraph of the essay.'], 'Strong evidence is relevant, accurate and from a trustworthy source.'],
+      ['"Dogs are better pets than cats because dogs are better." What is wrong with this argument?', 'The reason just repeats the claim.', ['It uses too many facts.', 'It has a strong reason.', 'It is too long.'], 'Circular reasoning gives no real support.'],
+      ['Which is a counterclaim to "Phones should be allowed in class"?', 'Phones can distract students from learning.', ['Phones help students look things up.', 'Many students own phones.', 'Phones can be used for calculators.'], 'A counterclaim argues the other side.'],
+      ['Which statement is an OPINION?', 'Summer is the best season.', ['Summer begins in June in the U.S.', 'Summer days are longer than winter days in the U.S.', 'Many schools close in summer.'], '"Best" is a judgment that cannot be proven.'],
+      ['Which source would be most reliable for facts about earthquakes?', 'a government geological survey website', ['a stranger\'s social media post', 'a fiction novel', 'an ad for a home store'], 'Scientific agencies study earthquakes and publish checked data.']]},
+  {id:'e6_read', t:'Central idea and evidence', std:'RI.6.2',
+    learn:'The central idea is the most important point of the whole text. It is developed through key details across the paragraphs. Write it as a full sentence, not a single word.',
+    ex:'Topic: volcanoes. Central idea: Volcanoes are dangerous but also create new land and rich soil.',
+    read:[{title:'The Library of Alexandria', text:'More than 2,000 years ago, the city of Alexandria in Egypt was home to one of the most famous libraries in history. Its rulers wanted to collect a copy of every important book in the known world.\nScholars came from many lands to study there. They worked on mathematics, astronomy, medicine and geography. One scholar, Eratosthenes, used shadows and geometry to estimate the size of the Earth, and his estimate was remarkably close.\nThe library did not disappear in a single day. Historians believe it declined over hundreds of years through fires, wars and a loss of money and support.\nToday, a modern library called the Bibliotheca Alexandrina stands in the city, honoring the old library\'s goal of sharing knowledge.', qs:[
+      ['What is the central idea of the text?', 'The Library of Alexandria was a great center of learning whose goal of sharing knowledge is still honored today.', ['Eratosthenes measured shadows to find the size of the Earth, which was his only discovery.', 'Egypt has many cities, and Alexandria was the one where the library was built by Romans.', 'Fires are dangerous to books, so the library burned down completely in a single day.'], 'The text describes the library\'s importance, its decline and its legacy.'],
+      ['What did the rulers of Alexandria want the library to do?', 'collect a copy of every important book', ['sell rare books to travelers', 'train soldiers to defend the city', 'build ships for trading with Rome'], 'Paragraph 1 states this goal.'],
+      ['What does the example of Eratosthenes show?', 'Important scientific work was done at the library.', ['The library was always in danger of fire.', 'Shadows are very hard to measure correctly.', 'Scholars there studied only stories and poems.'], 'His estimate of Earth\'s size is evidence of serious science there.'],
+      ['According to historians, how did the library disappear?', 'It declined slowly over hundreds of years.', ['It was destroyed in one day.', 'It was moved to Rome.', 'It was buried by a volcano.'], 'The text says it "did not disappear in a single day".'],
+      ['Why does the author mention the Bibliotheca Alexandrina?', 'to show the library\'s goal lives on today', ['to say the old library still stands', 'to describe Egyptian food', 'to compare libraries to schools'], 'The modern library honors the old library\'s goal.']]}]}
+];
+
+/* ===== Grade 7 ===== */
+K12E['7'] = [
+  {id:'e7_sent', t:'Simple, compound and complex sentences', std:'L.7.1b',
+    learn:'A simple sentence has one independent clause. A compound sentence joins two independent clauses (with a comma and and/but/or/so, or a semicolon). A complex sentence has one independent clause and at least one dependent clause (starting with because, although, when, if, since...). Compound-complex has two independent clauses and at least one dependent clause.',
+    ex:'Simple: I ran. Compound: I ran, and I won. Complex: Because I trained, I won.',
+    bank:[['"The dog barked." What type of sentence is this?', 'simple', ['compound', 'complex', 'compound-complex'], 'One subject and verb, one complete thought.'],
+      ['"I wanted to go, but I was sick." What type?', 'compound', ['simple', 'complex', 'compound-complex'], 'Two independent clauses joined by ", but".'],
+      ['"Because it was raining, we stayed inside." What type?', 'complex', ['simple', 'compound', 'compound-complex'], '"Because it was raining" is a dependent clause attached to an independent one.'],
+      ['"When the bell rang, Ana grabbed her bag, and Leo ran for the door." What type?', 'compound-complex', ['simple', 'compound', 'complex'], 'Two independent clauses plus the dependent clause "When the bell rang".'],
+      ['"My brother and sister play tennis and swim." What type?', 'simple', ['compound', 'complex', 'compound-complex'], 'It has a compound subject and compound verb, but only ONE clause.'],
+      ['Which sentence is complex?', 'Although she was tired, she finished the race.', ['She was tired, but she finished the race.', 'She was tired.', 'She was tired; she finished the race.'], 'It begins with the dependent clause "Although she was tired".'],
+      ['Which sentence is compound?', 'The lights went out; we lit candles.', ['When the lights went out, we lit candles.', 'We lit candles.', 'We lit candles after the lights went out.'], 'A semicolon joins two independent clauses.'],
+      ['Which word begins a dependent clause?', 'since', ['and', 'but', 'or'], 'Since is a subordinating conjunction; and, but and or are coordinating.'],
+      ['"We can eat now, or we can wait for Dad." What type?', 'compound', ['simple', 'complex', 'compound-complex'], 'Two independent clauses joined by ", or".'],
+      ['"If you finish early, you may read quietly." What type?', 'complex', ['simple', 'compound', 'compound-complex'], '"If you finish early" is dependent; "you may read quietly" is independent.']]},
+  {id:'e7_modif', t:'Misplaced and dangling modifiers', std:'L.7.1c',
+    learn:'A modifier should sit right next to the word it describes. A misplaced modifier is in the wrong spot ("I saw a dog in my pajamas"). A dangling modifier describes something that is not in the sentence ("Walking to school, the rain started").',
+    ex:'Fixed: "In my pajamas, I saw a dog." "Walking to school, I got caught in the rain."',
+    bank:[['Which sentence has a misplaced modifier?', 'She served sandwiches to the kids on paper plates.', ['She served the kids sandwiches on paper plates.', 'On paper plates, she served sandwiches to the kids.', 'She served sandwiches on paper plates to the kids.'], 'It sounds like the kids are on paper plates.'],
+      ['Which sentence has a dangling modifier?', 'Running for the bus, my backpack fell open.', ['Running for the bus, I felt my backpack fall open.', 'My backpack fell open while I ran for the bus.', 'As I ran for the bus, my backpack fell open.'], 'The backpack was not running; the runner is missing.'],
+      ['Which is the best revision of "Covered in mud, Mom washed the dog"?', 'Mom washed the dog, which was covered in mud.', ['Mom, covered in mud, washed the dog.', 'Covered in mud, the washing happened.', 'Mom covered in mud washed the dog.'], 'Now "covered in mud" clearly describes the dog.'],
+      ['Which sentence is written correctly?', 'Nearly frozen, the hikers huddled by the fire.', ['Nearly frozen, the fire warmed the hikers.', 'The fire, nearly frozen, warmed the hikers.', 'Nearly frozen, warmth came from the fire.'], 'The hikers were nearly frozen, so they must come right after the modifier.'],
+      ['Which sentence has a dangling modifier?', 'After finishing the test, the bell rang.', ['After finishing the test, Lea heard the bell.', 'The bell rang after Lea finished the test.', 'Lea finished the test before the bell rang.'], 'The bell did not finish the test.'],
+      ['Fix the misplaced modifier: "I found a gold man\'s watch."', 'I found a man\'s gold watch.', ['I found a watch gold man\'s.', 'Gold, I found a man\'s watch.', 'I gold found a man\'s watch.'], 'Gold describes the watch, not the man.'],
+      ['Which sentence is clear?', 'Barking loudly, the dog woke the neighbors.', ['Barking loudly, the neighbors woke up.', 'The neighbors, barking loudly, woke up.', 'Barking loudly, sleep was impossible.'], 'The dog is the one barking, and it comes right after the modifier.'],
+      ['What is wrong with "Hanging on the wall, Dad admired the painting"?', 'It sounds like Dad is hanging on the wall.', ['It has no subject or verb at all.', 'It is a run-on that needs a period.', 'It uses the wrong pronoun for Dad.'], 'The modifier should describe the painting.'],
+      ['Which sentence is correct?', 'Only Maya passed the quiz.', ['Maya only passed the quiz, nobody else did.', 'Maya passed only, the quiz.', 'Maya passed the only quiz only.'], '"Only Maya" clearly means no one else passed.'],
+      ['Which revision fixes "To win the game, practice is needed"?', 'To win the game, you need to practice.', ['To win the game, practice needs it.', 'Practice is needed, to win.', 'To win the game practice is needed.'], 'Adding "you" gives the modifier someone to describe.']]},
+  {id:'e7_analogy', t:'Word analogies', std:'L.7.5b',
+    learn:'An analogy compares two pairs of words that share the same relationship. Name the relationship first: opposites, part to whole, tool to user, cause to effect, synonym, category, degree.',
+    ex:'hot : cold :: up : down (opposites). finger : hand :: toe : foot (part to whole).',
+    bank:[['hot : cold :: day : ___', 'night', ['sun', 'warm', 'morning'], 'Opposites.'],
+      ['petal : flower :: page : ___', 'book', ['paper', 'read', 'word'], 'Part to whole.'],
+      ['hammer : carpenter :: stethoscope : ___', 'doctor', ['hospital', 'heart', 'nurse\'s office'], 'Tool to the person who uses it.'],
+      ['happy : joyful :: sad : ___', 'miserable', ['cheerful', 'angry', 'tired'], 'A word to a stronger word with the same meaning.'],
+      ['puppy : dog :: kitten : ___', 'cat', ['mouse', 'pet', 'fur'], 'Young animal to adult animal.'],
+      ['author : novel :: composer : ___', 'symphony', ['piano', 'concert hall', 'audience'], 'Creator to the work they create.'],
+      ['drought : thirst :: flood : ___', 'damage', ['rain', 'desert', 'drink'], 'Cause to effect.'],
+      ['carrot : vegetable :: apple : ___', 'fruit', ['tree', 'red', 'pie'], 'Item to its category.'],
+      ['warm : hot :: cool : ___', 'cold', ['warm', 'wet', 'breeze'], 'Degree: the second word is more extreme.'],
+      ['pilot : airplane :: captain : ___', 'ship', ['ocean', 'crew', 'anchor'], 'Person to what they steer or command.'],
+      ['brave : cowardly :: generous : ___', 'selfish', ['kind', 'rich', 'giving'], 'Opposites.']]},
+  {id:'e7_purpose', t:'Author\'s purpose and tone', std:'RI.7.6',
+    learn:'Authors write to inform (teach facts), persuade (convince), entertain (tell a story) or explain how to do something. Tone is the author\'s attitude, shown by word choice: serious, humorous, angry, hopeful, sarcastic, nostalgic.',
+    ex:'"Act now! Every dollar you give saves a forest" has a persuasive purpose and an urgent tone.',
+    bank:[['A text lists the steps to change a bike tire. What is its main purpose?', 'to explain how to do something', ['to persuade readers to buy a bike', 'to entertain readers with a story', 'to express anger about flat tires'], 'Step-by-step directions explain a process.'],
+      ['"Vote for Kim! She will fix our roads and lower taxes." What is the purpose?', 'to persuade', ['to inform', 'to entertain', 'to describe a process'], 'It tries to convince readers to vote a certain way.'],
+      ['"Honestly, who doesn\'t love waiting two hours at the airport?" What is the tone?', 'sarcastic', ['sincere', 'joyful', 'neutral'], 'The writer means the opposite of what the words say.'],
+      ['"I still remember Grandma\'s kitchen, the smell of cinnamon and the creaky chair by the window." What is the tone?', 'nostalgic', ['angry', 'humorous', 'fearful'], 'Fond memories of the past create a nostalgic tone.'],
+      ['An encyclopedia entry about Jupiter mostly aims to...', 'inform', ['persuade', 'entertain', 'complain'], 'It presents facts.'],
+      ['"The careless dumping of waste into our river is a disgrace that must end now." What is the tone?', 'outraged', ['playful', 'relaxed', 'nostalgic'], 'Words like "disgrace" and "must end now" show anger.'],
+      ['A funny story about a dog who thinks he is a cat mostly aims to...', 'entertain', ['inform', 'persuade', 'explain a process'], 'Its main goal is to amuse readers.'],
+      ['"Although the road ahead is hard, together we can build a better tomorrow." What is the tone?', 'hopeful', ['bitter', 'bored', 'sarcastic'], '"A better tomorrow" expresses hope.'],
+      ['Which detail best shows an author\'s point of view that school uniforms are a bad idea?', '"Uniforms crush students\' ability to express who they are."', ['"Some schools require uniforms."', '"Uniforms often include a collared shirt."', '"Uniforms are sold at many stores."'], 'This sentence reveals the author\'s opinion through strong words.'],
+      ['Which words would create a FORMAL tone?', '"The committee will convene at noon."', ['"We\'re gonna meet up at noon."', '"Let\'s hang at noon, cool?"', '"Noon. Be there or be square."'], 'Formal tone uses precise, serious language.']]},
+  {id:'e7_roots', t:'Greek and Latin roots (advanced)', std:'L.7.4b',
+    learn:'Roots unlock hard vocabulary: bene = good, mal = bad, ver = true, cred = believe, omni = all, path = feeling, logy = study of, poly = many, mono = one, mort = death, voc = voice, ject = throw, tract = pull, sequ = follow.',
+    ex:'credible = cred (believe) + ible (able to be): believable.',
+    gen(){ const [r, m, w] = KP(KE_ROOTS2), o = KSH(KE_ROOTS2.filter(x => x[0] !== r && x[1] !== m && !x[2].includes(r) && !w.includes(x[0]))).slice(0, 3);
+      return Math.random() < .5 ? kQ(`In ${kB(w)}, the root "${r}" means...`, m, o.map(x => x[1]), `${r} means "${m}", as in ${w}.`, {hint:'Think of other words you know with the same root.'})
+        : kQ(`Which word contains a root meaning "${m}"?`, w, o.map(x => x[2]), `${w} contains "${r}", which means "${m}".`, {hint:'Find the root hidden inside each word.'}); }},
+  {id:'e7_read', t:'Analyze a story', std:'RL.7.3',
+    learn:'Elements of a story shape each other: the setting can create the conflict, and a character\'s choices move the plot. Ask how one part affects another.',
+    ex:'A blizzard (setting) traps the family (conflict), forcing the brothers to cooperate (character change).',
+    read:[{title:'The Last Ferry', text:'The ferry horn sounded twice: five minutes left. Dara sprinted down the dock, her violin case banging against her knee. If she missed this boat, she would miss the audition on the mainland, and there would not be another until next year.\nHalfway down the dock she saw an old man on his knees, gathering oranges that had spilled from a torn bag and were rolling toward the water. People hurried past him.\nDara slowed. The horn sounded again. She knelt, scooped up oranges with her free arm and dropped them into her jacket hood. "Take my bag," she said, handing him her lunch tote. "It\'s stronger."\nShe reached the ramp just as the crew began pulling it up. A deckhand shook his head, then looked past her. The old man was waving from the dock and shouting something. The deckhand grinned and lowered the ramp. "Your grandpa says you\'re a good kid," he said.\n"He\'s not my—" Dara started, then laughed and stepped aboard.', qs:[
+      ['What is the main conflict at the start?', 'Dara must catch the ferry or miss her audition.', ['Dara has lost her violin on the dock.', 'The old man is angry that Dara bumped him.', 'The ferry is broken and cannot leave.'], 'Paragraph 1 sets up the race against time.'],
+      ['Why is Dara\'s choice to help the man important?', 'It risks her goal, showing her kindness matters more to her than the rush.', ['It shows she does not really care about music or the audition at all.', 'It means she knew the man well because he was her grandfather.', 'It makes the ferry leave early, so she has to wait until next year.'], 'She stops even as the horn sounds again.'],
+      ['How do other people react to the old man?', 'They hurry past him.', ['They help him.', 'They laugh at him.', 'They call the crew.'], '"People hurried past him."'],
+      ['Why does the deckhand lower the ramp?', 'The old man vouches for Dara.', ['Dara pays him extra.', 'The captain orders it.', 'The ferry is not full.'], 'The old man waves and shouts, and the deckhand repeats his praise.'],
+      ['What is a theme of the story?', 'Kindness can be rewarded in unexpected ways.', ['Always run as fast as you can on docks.', 'Music auditions are easier than they look.', 'Never talk to strangers when you travel.'], 'Her kindness is the reason she makes the ferry.']]}]}
+];
+
+/* ===== Grade 8 ===== */
+K12E['8'] = [
+  {id:'e8_verbals', t:'Verbals: gerunds, participles and infinitives', std:'L.8.1a',
+    learn:'Verbals are verb forms used as other parts of speech. A gerund is an -ing word used as a noun ("Swimming is fun"). A participle is a verb form used as an adjective ("the broken window", "the running water"). An infinitive is to + verb ("I want to win").',
+    ex:'"To succeed, keep practicing your spinning serve." (infinitive, gerund, participle)',
+    bank:[['"Reading is my favorite hobby." "Reading" is a...', 'gerund', ['participle', 'infinitive', 'main verb'], 'It names an activity and acts as the subject (a noun).'],
+      ['"The barking dog woke me." "Barking" is a...', 'participle', ['gerund', 'infinitive', 'main verb'], 'It describes the dog, so it acts as an adjective.'],
+      ['"She wants to travel." "To travel" is a...', 'infinitive', ['gerund', 'participle', 'preposition'], 'To + verb is an infinitive.'],
+      ['"The frozen pond sparkled." "Frozen" is a...', 'participle', ['gerund', 'infinitive', 'noun'], 'It describes the pond.'],
+      ['"He enjoys painting." "Painting" is a...', 'gerund', ['participle', 'infinitive', 'adjective'], 'It is the object of enjoys, a noun.'],
+      ['Which sentence has an infinitive?', 'We hope to win the trophy.', ['Winning is fun.', 'The winning team cheered.', 'We won the trophy.'], 'To win is an infinitive.'],
+      ['Which sentence has a gerund?', 'Cooking takes patience.', ['The cooking pot is hot.', 'She is cooking dinner.', 'He wants to cook.'], 'Cooking is the subject, a noun. In "She is cooking," it is part of the verb.'],
+      ['"Tired from the hike, we rested." "Tired from the hike" is a...', 'participial phrase', ['gerund phrase', 'infinitive phrase', 'independent clause'], 'It describes "we".'],
+      ['In "She is running late," what is "running"?', 'part of the main verb', ['a gerund', 'a participle used as an adjective', 'an infinitive'], 'With "is", running is part of the verb phrase, not a verbal.'],
+      ['"To err is human." What job does "To err" do?', 'It is the subject (a noun).', ['It describes "human".', 'It is the main verb.', 'It is a preposition.'], 'Infinitives can act as nouns, adjectives or adverbs; here it is the subject.']]},
+  {id:'e8_voice', t:'Active and passive voice', std:'L.8.1b',
+    learn:'In active voice, the subject does the action: "The chef cooked the meal." In passive voice, the subject receives the action: "The meal was cooked by the chef." Active voice is usually clearer; passive is useful when the doer is unknown or less important.',
+    ex:'Passive: "The window was broken." (We do not know who broke it.)',
+    bank:[['"The cat chased the mouse." Which voice?', 'active', ['passive', 'neither', 'both'], 'The subject (cat) does the action.'],
+      ['"The mouse was chased by the cat." Which voice?', 'passive', ['active', 'neither', 'both'], 'The subject (mouse) receives the action.'],
+      ['Change to active: "The cake was baked by Leo."', 'Leo baked the cake.', ['The cake baked Leo.', 'Leo was baked by the cake.', 'The cake was Leo\'s bake.'], 'Make the doer (Leo) the subject.'],
+      ['Change to passive: "The storm damaged the roof."', 'The roof was damaged by the storm.', ['The storm was damaged by the roof.', 'The roof damaged the storm.', 'The storm has damaged.'], 'Make the receiver (roof) the subject and add a form of be + past participle.'],
+      ['When is passive voice a good choice?', 'when the doer is unknown or unimportant', ['always, because it is more formal', 'never', 'only in poems'], 'Example: "My bike was stolen."'],
+      ['Which sentence is in active voice?', 'The students wrote a play.', ['A play was written by the students.', 'The play was performed.', 'Mistakes were made.'], 'The students (subject) do the writing.'],
+      ['Which sentence is in passive voice?', 'The rules were explained clearly.', ['The coach explained the rules.', 'We followed the rules.', 'The rules seem fair.'], 'The rules receive the action; the doer is not named.'],
+      ['Why might "Mistakes were made" be criticized?', 'It hides who made the mistakes.', ['It is too long.', 'It uses active voice.', 'It is a fragment.'], 'Passive voice can avoid naming who is responsible.'],
+      ['Change to active: "The award was given to Ana by the mayor."', 'The mayor gave Ana the award.', ['Ana gave the mayor the award.', 'The award gave Ana to the mayor.', 'The mayor was given the award.'], 'The mayor does the giving.'],
+      ['Which is a shift in voice that should be fixed?', 'We cleaned the garage, and then the yard was raked.', ['We cleaned the garage, and then we raked the yard.', 'The garage and yard were cleaned.', 'We cleaned the garage and raked the yard.'], 'It switches from active to passive without reason.']]},
+  {id:'e8_mood', t:'Verb mood', std:'L.8.1c',
+    learn:'Mood shows the writer\'s attitude. Indicative states facts or asks questions ("It is raining."). Imperative gives commands ("Close the door."). Interrogative asks ("Are you coming?"). Conditional shows what would happen ("I would go if I could."). Subjunctive shows wishes or situations contrary to fact, often with were ("If I were you...").',
+    ex:'"If I were taller, I would play basketball." (subjunctive + conditional)',
+    bank:[['"Please turn in your essays." What mood?', 'imperative', ['indicative', 'subjunctive', 'conditional'], 'It gives a command or request.'],
+      ['"The museum opens at nine." What mood?', 'indicative', ['imperative', 'subjunctive', 'conditional'], 'It states a fact.'],
+      ['"If I were the principal, I would add more recess." Which word shows the subjunctive?', 'were', ['If', 'would', 'add'], 'Were (not was) is used for a situation contrary to fact.'],
+      ['Choose the correct form: "I wish it ___ summer."', 'were', ['was', 'is', 'be'], 'A wish contrary to fact uses the subjunctive were.'],
+      ['"We would win if we practiced more." What mood is "would win"?', 'conditional', ['imperative', 'indicative', 'interrogative'], 'It shows what would happen under a condition.'],
+      ['"Did you finish the project?" What mood?', 'interrogative', ['imperative', 'subjunctive', 'conditional'], 'It asks a question.'],
+      ['Choose the correct form: "The coach insists that every player ___ on time."', 'be', ['is', 'are', 'was'], 'After demands like "insists that", the subjunctive uses the base form be.'],
+      ['Which sentence has an unnecessary shift in mood?', 'Open your book, and you should read page ten.', ['Open your book and read page ten.', 'You should open your book and read page ten.', 'Please open your book to page ten.'], 'It shifts from imperative to indicative.'],
+      ['"Be kind to others." What mood?', 'imperative', ['indicative', 'conditional', 'subjunctive'], 'It is a command.'],
+      ['Choose the correct form: "If she ___ here, she would help."', 'were', ['was', 'is', 'be'], 'She is not here, so use the subjunctive were.']]},
+  {id:'e8_irony', t:'Irony', std:'RL.8.6',
+    learn:'Verbal irony: saying the opposite of what you mean. Situational irony: the opposite of what is expected happens. Dramatic irony: the audience knows something a character does not, creating suspense or humor.',
+    ex:'A fire station burns down (situational). The audience knows the killer is in the closet; the character does not (dramatic).',
+    bank:[['A lifeguard has to be rescued from the pool. This is...', 'situational irony', ['verbal irony', 'dramatic irony', 'foreshadowing'], 'You would expect a lifeguard to do the rescuing.'],
+      ['Looking at the pouring rain, Sam says, "Perfect weather for a picnic." This is...', 'verbal irony', ['situational irony', 'dramatic irony', 'hyperbole'], 'Sam means the opposite.'],
+      ['The reader knows a surprise party is waiting, but the character thinks everyone forgot her birthday. This is...', 'dramatic irony', ['verbal irony', 'situational irony', 'flashback'], 'The audience knows more than the character.'],
+      ['A spelling bee champion misspells "champion" on her trophy order. This is...', 'situational irony', ['verbal irony', 'dramatic irony', 'personification'], 'It is the opposite of what we expect from a champion speller.'],
+      ['What effect does dramatic irony usually create?', 'suspense or tension', ['confusion about the setting', 'a list of facts', 'a rhyme scheme'], 'We worry because we know what the character does not.'],
+      ['After failing a test, a student mutters, "Well, that went great." This is...', 'verbal irony', ['dramatic irony', 'situational irony', 'a metaphor'], 'The words say the opposite of the meaning.'],
+      ['A traffic cop gets a ticket for parking illegally. This is...', 'situational irony', ['verbal irony', 'dramatic irony', 'symbolism'], 'You would expect a traffic cop to follow parking rules.'],
+      ['In a play, the audience knows the letter is fake, but the hero believes it. This is...', 'dramatic irony', ['verbal irony', 'situational irony', 'alliteration'], 'The audience has information the character lacks.'],
+      ['How is verbal irony different from lying?', 'The speaker expects listeners to understand the real meaning.', ['Verbal irony is always meant to be mean.', 'Lying is always funny, but irony is serious.', 'There is no real difference between them.'], 'Irony works because the listener catches the opposite meaning.'],
+      ['A fire station burns down. This is...', 'situational irony', ['verbal irony', 'dramatic irony', 'onomatopoeia'], 'A fire station is the last place you\'d expect a fire to win.']]},
+  {id:'e8_arg', t:'Evaluate arguments', std:'RI.8.8',
+    learn:'To evaluate an argument, ask: Is the reasoning sound? Is the evidence relevant and sufficient? Does the author address counterclaims? Watch for irrelevant evidence and claims that go beyond the evidence.',
+    ex:'Claim: "Our town needs a bike lane." Evidence: "Three cyclists were hit on Main Street this year." Relevant and specific, but more data would make it stronger.',
+    bank:[['An author argues that video games improve problem-solving, citing one gamer\'s personal story. What is the main weakness?', 'The evidence is not sufficient.', ['The evidence is too recent.', 'The claim is a fact.', 'There is no claim.'], 'One story is not enough to prove a general claim.'],
+      ['Which evidence is MOST relevant to "Our cafeteria should offer more vegetarian meals"?', 'A survey shows 40% of students want vegetarian options.', ['The cafeteria was built in 1995 and painted in 2010.', 'Vegetables grow best in gardens with lots of sun.', 'Lunch costs $3 for students and $5 for adults.'], 'It directly measures student demand.'],
+      ['Why should an author address counterclaims?', 'It shows the author considered other views and strengthens the argument.', ['It makes the essay longer so it meets the required length.', 'It proves that the author\'s own claim is wrong.', 'It is required only in poems and short stories.'], 'Answering objections makes an argument more convincing.'],
+      ['"Everyone I know loves the new phone, so it must be the best phone ever made." What is wrong?', 'The conclusion goes far beyond the evidence.', ['The evidence comes from many experts.', 'It uses too many statistics to be clear.', 'It does not make any claim at all.'], 'A few friends\' opinions cannot prove "best ever".'],
+      ['Which is the strongest reason for "Students should learn to cook"?', 'Cooking teaches nutrition and budgeting skills people use for life.', ['Cooking is fun sometimes, especially on weekends.', 'My mom is a cook, so I already know how.', 'Kitchens have stoves, sinks and refrigerators.'], 'It gives a clear, lasting benefit.'],
+      ['An article on the safety of a medicine is written by the company that sells it. What should a reader consider?', 'possible bias', ['the font size', 'the length', 'the date only'], 'The source has a reason to present the product positively.'],
+      ['Which claim is best supported by "Our team won 9 of 10 games"?', 'Our team had a very successful season.', ['Our team is the best in history.', 'Every player is a professional.', 'The other teams did not try.'], 'The evidence supports a modest claim, not an extreme one.'],
+      ['Which sentence is a rebuttal?', '"Some say uniforms are costly, but many schools provide them free to families in need."', ['"Uniforms at our school are blue, with white shirts and black shoes."', '"I think uniforms are great, and everyone I know agrees with me."', '"Many schools across the country have uniforms for their students."'], 'It states a counterclaim, then answers it.'],
+      ['What makes reasoning "sound"?', 'The reasons logically connect the evidence to the claim.', ['It uses big words that sound impressive.', 'It repeats the claim many times.', 'It appeals only to the reader\'s feelings.'], 'Sound reasoning links evidence to the claim logically.'],
+      ['Which is an example of irrelevant evidence for "Recess should be longer"?', 'The playground has a red slide.', ['Studies link breaks to better focus.', 'Students report feeling restless.', 'Physical activity improves health.'], 'The color of the slide has nothing to do with recess length.']]},
+  {id:'e8_read', t:'Analyze an informational text', std:'RI.8.3',
+    learn:'Informational texts connect people, ideas and events through comparisons, analogies or categories. Track how the author introduces an idea, develops it with examples, and links it to other ideas.',
+    ex:'An article might compare how two cities handled the same flood to show which plan worked better.',
+    read:[{title:'The Underground Railroad', text:'The Underground Railroad was neither underground nor a railroad. It was a secret network of people, routes and safe houses that helped enslaved people escape to free states and Canada in the decades before the Civil War.\nThose who used it borrowed railroad words as code. Guides were called "conductors," hiding places were "stations," and people escaping were sometimes called "passengers."\nHarriet Tubman is its most famous conductor. After escaping slavery in Maryland in 1849, she returned many times to lead others north, including members of her own family. She later said she "never lost a passenger."\nThe network depended on courage at every step. Helpers, both Black and white, risked fines and prison under the Fugitive Slave Act of 1850, which required people in free states to help return those who had escaped. Most of the risk, though, was carried by the freedom seekers themselves, who often traveled at night on foot, guided by the North Star.', qs:[
+      ['Why does the author begin by saying it was "neither underground nor a railroad"?', 'to correct a common misunderstanding of the name', ['to show that it really was a train line', 'to describe a system of secret tunnels', 'to suggest that it never really existed'], 'The author explains what the name really means.'],
+      ['Why did people use railroad words like "conductor" and "station"?', 'as a secret code', ['because they worked for railroads', 'because trains were the only way north', 'to sell tickets'], 'The text says they borrowed railroad words as code.'],
+      ['What does Tubman\'s quote "never lost a passenger" emphasize?', 'her success at guiding people safely', ['that she worked on trains', 'that she was never caught as a child', 'that the routes were short'], 'It highlights that everyone she led reached freedom.'],
+      ['How did the Fugitive Slave Act of 1850 affect helpers?', 'It made helping freedom seekers a crime, with fines and prison.', ['It paid helpers a reward for their work.', 'It ended slavery in the Southern states.', 'It built safe houses along the routes north.'], 'Helpers "risked fines and prison" under the Act.'],
+      ['According to the final paragraph, who carried most of the risk?', 'the freedom seekers themselves', ['the conductors only', 'the railroad companies', 'the courts'], 'The author states this directly.']]}]}
+];
+
+/* ===== Grade 9 ===== */
+K12E['9'] = [
+  {id:'e9_parallel', t:'Parallel structure', std:'L.9-10.1a',
+    learn:'Items in a list or pair should have the same grammatical form: all nouns, all -ing verbs, all infinitives, all clauses. Parallel structure makes writing clear and rhythmic.',
+    ex:'Not parallel: "She likes hiking, to swim and biking." Parallel: "She likes hiking, swimming and biking."',
+    bank:[['Which sentence has parallel structure?', 'He likes running, swimming and cycling.', ['He likes running, to swim and cycling.', 'He likes to run, swimming and cycles.', 'He likes running, swim and to cycle.'], 'All three items are -ing words.'],
+      ['Which sentence has parallel structure?', 'The job requires patience, skill and dedication.', ['The job requires patience, being skillful and to be dedicated.', 'The job requires being patient, skill and dedicated.', 'The job requires patience, skillful and dedication.'], 'All three items are nouns.'],
+      ['Which is the best revision of "To study is better than cramming"?', 'Studying is better than cramming.', ['To study is better than to cramming.', 'Study is better than cramming it.', 'To studying is better than cram.'], 'Both sides now use the -ing form.'],
+      ['Which sentence is parallel?', 'She was tired, hungry and cold.', ['She was tired, hungry and feeling the cold.', 'She was tired, hunger and cold.', 'She was tiredness, hungry and cold.'], 'All three are adjectives.'],
+      ['Choose the parallel ending: "The coach told us to stretch, to hydrate and ___."', 'to rest', ['resting', 'we should rest', 'rest is important'], 'Matches the infinitives to stretch and to hydrate.'],
+      ['Which sentence has parallel structure?', 'Not only did she win the race, but she also broke the record.', ['Not only did she win the race, but also breaking the record.', 'Not only winning the race, but she broke the record.', 'She not only won, but also the record broken.'], 'Both parts are complete clauses.'],
+      ['Which is parallel?', 'We can drive, take the bus or walk.', ['We can drive, taking the bus or walk.', 'We can drive, the bus or walking.', 'We can be driving, take the bus or to walk.'], 'Each option is a base verb: drive, take, walk.'],
+      ['Which is parallel?', 'The plan is cheap, quick and safe.', ['The plan is cheap, quickly and safety.', 'The plan is cheap, quick and has safety.', 'The plan is cheapness, quick and safe.'], 'All three are adjectives.'],
+      ['Choose the best revision: "I want a job that pays well and with flexible hours."', 'I want a job that pays well and offers flexible hours.', ['I want a job paying well and flexible hours with.', 'I want a job that pays well and flexible hours.', 'I want a well-paying and with flexible hours job.'], '"Pays well" and "offers flexible hours" are both verb phrases.'],
+      ['Which sentence uses parallel structure with "either/or"?', 'You can either call me or text me.', ['You can either call me or a text.', 'Either you call me or texting.', 'You can either call or by text.'], 'Call me and text me match.']]},
+  {id:'e9_semicolon', t:'Semicolons and colons', std:'L.9-10.2a',
+    learn:'A semicolon joins two closely related independent clauses (I was tired; I went to bed), often before words like however or therefore. A colon introduces a list, an explanation or a quotation, and it must follow a complete sentence: "Bring three things: a pen, a notebook and a calculator."',
+    ex:'The test was hard; however, I was ready. You need one thing: practice.',
+    bank:[['Which sentence uses a semicolon correctly?', 'The game was canceled; it rained all day.', ['The game was; canceled because of rain.', 'Because it rained; the game was canceled.', 'The game; was canceled.'], 'A semicolon joins two independent clauses.'],
+      ['Which sentence uses a colon correctly?', 'Pack the essentials: water, snacks and a map.', ['Pack: water, snacks and a map.', 'Pack the: essentials water and snacks.', 'Pack the essentials, water: snacks and a map.'], 'A colon follows a complete sentence and introduces the list.'],
+      ['Which sentence is punctuated correctly?', 'I studied all night; however, I still felt nervous.', ['I studied all night, however I still felt nervous.', 'I studied all night however; I still felt nervous.', 'I studied all night: however I still felt nervous.'], 'Use a semicolon before however and a comma after it when joining two clauses.'],
+      ['Why is this incorrect? "My favorite foods are: pizza, tacos and pasta."', 'The words before the colon are not a complete sentence.', ['A colon can never be used to introduce a list.', 'The list is too short to need a colon.', 'It needs a semicolon after the word pasta.'], '"My favorite foods are" is incomplete, so no colon.'],
+      ['Which sentence uses a colon to introduce an explanation?', 'She had one goal: to finish the marathon.', ['She had: one goal to finish.', 'She had one: goal to finish the marathon.', 'She: had one goal.'], 'The colon introduces what the goal is.'],
+      ['When can semicolons separate items in a list?', 'when the items already contain commas', ['never', 'when there are only two items', 'whenever the list has nouns'], 'Example: Dallas, Texas; Reno, Nevada; and Boise, Idaho.'],
+      ['Which is correct?', 'We visited Austin, Texas; Tulsa, Oklahoma; and Denver, Colorado.', ['We visited Austin; Texas, Tulsa; Oklahoma and Denver; Colorado.', 'We visited Austin, Texas, Tulsa, Oklahoma, and Denver, Colorado.', 'We visited: Austin Texas Tulsa Oklahoma.'], 'Semicolons separate list items that already contain commas.'],
+      ['Which sentence uses a semicolon INCORRECTLY?', 'Because the bus was late; we missed class.', ['The bus was late; we missed class.', 'The bus was late; therefore, we missed class.', 'I called; no one answered.'], '"Because the bus was late" is a dependent clause and cannot stand alone.'],
+      ['Which correctly uses a colon before a quotation?', 'The sign said it plainly: "No swimming after dark."', ['The sign: said "No swimming after dark."', 'The: sign said "No swimming after dark."', 'The sign said: it plainly "No swimming."'], 'A complete sentence comes before the colon.'],
+      ['Which word often follows a semicolon to connect two clauses?', 'therefore', ['and', 'because', 'although'], 'Conjunctive adverbs like therefore, however and moreover follow semicolons.']]},
+  {id:'e9_devices', t:'Literary devices', std:'RL.9-10.5',
+    learn:'Foreshadowing hints at future events. A flashback jumps to an earlier time. Symbolism uses an object to stand for an idea (a dove for peace). Allusion refers to a well-known person, place, story or event. Motif is a repeated image or idea. Suspense keeps readers uncertain.',
+    ex:'A character glancing at a cracked bridge early in a story foreshadows its collapse.',
+    bank:[['Early in a story, a character says, "I have a bad feeling about this trip." This is...', 'foreshadowing', ['flashback', 'allusion', 'symbolism'], 'It hints that something will go wrong.'],
+      ['A story set in the present suddenly describes the narrator\'s fifth birthday. This is...', 'a flashback', ['foreshadowing', 'a motif', 'an allusion'], 'It moves back to an earlier time.'],
+      ['"He was a real Romeo with the ladies." This is...', 'an allusion', ['a flashback', 'onomatopoeia', 'foreshadowing'], 'It refers to Shakespeare\'s Romeo and Juliet.'],
+      ['In a novel, a caged bird appears whenever the heroine feels trapped. The bird is...', 'a symbol', ['a flashback', 'an allusion', 'a rhyme'], 'An object stands for the idea of being trapped.'],
+      ['The image of rain appears in every sad scene of a novel. This is a...', 'motif', ['flashback', 'climax', 'pun'], 'A repeated image that builds meaning is a motif.'],
+      ['"Don\'t open that box; it\'s like Pandora\'s box." This is...', 'an allusion', ['a metaphor only', 'foreshadowing only', 'dramatic irony'], 'It refers to a Greek myth about releasing troubles.'],
+      ['What is the climax of a story?', 'the turning point of greatest tension', ['the opening scene that sets the stage', 'the list of characters at the start', 'the final page after the conflict ends'], 'The climax is where the conflict peaks.'],
+      ['Why might an author use a flashback?', 'to reveal background that explains a character\'s actions', ['to end the story quickly and neatly', 'to show readers what will happen next', 'to add rhymes and rhythm to the writing'], 'Flashbacks give useful history.'],
+      ['A green light across the water represents a character\'s hopes and dreams. This is...', 'symbolism', ['foreshadowing', 'onomatopoeia', 'alliteration'], 'An object represents an abstract idea.'],
+      ['Which creates suspense?', 'ending a chapter as footsteps approach a locked door', ['describing the weather in careful detail', 'listing every character\'s age and height', 'summarizing the plot at the start of a chapter'], 'Leaving readers uncertain about what happens next creates suspense.']]},
+  {id:'e9_vocab', t:'Vocabulary in context', std:'L.9-10.4a',
+    learn:'Use the sentence and paragraph to determine meaning. Many words have several meanings, so test each choice in the sentence: the right one keeps the meaning logical. Look for contrast words (however, despite) and restatements (in other words).',
+    ex:'"The evidence was scant, so the jury could not convict." Scant means very little.',
+    bank:[['"Her argument was cogent; even her opponents found it convincing." Cogent means...', 'clear and persuasive', ['confusing and hard to follow', 'loud and angry', 'brief and unimportant'], 'Even opponents were convinced.'],
+      ['"Despite his gregarious personality, he enjoyed quiet evenings alone." Gregarious means...', 'sociable and outgoing', ['shy and withdrawn', 'angry and rude', 'forgetful and confused'], '"Despite" signals contrast with enjoying time alone.'],
+      ['"The committee will deliberate for several days before reaching a decision." Deliberate means...', 'think carefully and discuss', ['act quickly without talking', 'celebrate a victory', 'refuse to make any choice'], 'Taking several days before deciding suggests careful thought.'],
+      ['"The sudden downpour was ephemeral; within minutes the sun returned." Ephemeral means...', 'lasting a very short time', ['dangerous and violent', 'expected by everyone', 'lasting for many days'], 'It ended within minutes.'],
+      ['"The scientist was meticulous, checking every measurement three times." Meticulous means...', 'extremely careful and precise', ['careless and in a hurry', 'quick but often wrong', 'lucky with every result'], 'Checking three times shows great care.'],
+      ['"The treaty was meant to mitigate tensions between the two nations." Mitigate means...', 'lessen', ['increase', 'cause', 'ignore'], 'A treaty is meant to reduce tensions.'],
+      ['"The candidate\'s speech was full of ambiguous promises that could be read many ways." Ambiguous means...', 'unclear, open to more than one meaning', ['definite and easy to check', 'cruel and insulting', 'short and to the point'], '"Could be read many ways" restates the meaning.'],
+      ['"Reading the poem aloud, she conveyed deep sorrow." Conveyed means...', 'communicated', ['hid', 'carried by truck', 'forgot'], 'She expressed the feeling. (Convey can also mean transport, but not here.)'],
+      ['"His frugal habits allowed him to save enough for college." Frugal means...', 'economical, careful with money', ['wasteful, spending freely', 'lazy, avoiding work', 'generous, giving money away'], 'Saving money shows careful spending.'],
+      ['"The witness\'s testimony corroborated the victim\'s account." Corroborated means...', 'confirmed', ['contradicted', 'ignored', 'invented'], 'The testimony supported the account.']]},
+  {id:'e9_rhet', t:'Rhetorical appeals: ethos, pathos, logos', std:'RI.9-10.6',
+    learn:'Ethos appeals to credibility or character ("As a doctor for 20 years..."). Pathos appeals to emotion ("Imagine a child going to bed hungry"). Logos appeals to logic and evidence ("Studies show a 30% drop..."). Strong arguments usually blend all three.',
+    ex:'"Nine out of ten dentists recommend..." uses logos (statistics) and ethos (expert authority).',
+    bank:[['"As a firefighter for 15 years, I can tell you smoke alarms save lives." Which appeal?', 'ethos', ['pathos', 'logos', 'none'], 'The speaker builds credibility from experience.'],
+      ['"Picture a puppy shivering alone in the cold." Which appeal?', 'pathos', ['ethos', 'logos', 'none'], 'It aims to stir emotion.'],
+      ['"Cities with bike lanes saw a 25% drop in traffic injuries." Which appeal?', 'logos', ['pathos', 'ethos', 'none'], 'It uses data and reasoning.'],
+      ['Which sentence appeals mainly to pathos?', '"Every day without action, another family loses its home."', ['"The report covers the years from 2019 to 2024."', '"I have a degree in economics from a state university."', '"The total cost of the program is $2 million."'], 'It is designed to make readers feel urgency and sympathy.'],
+      ['Which sentence appeals mainly to ethos?', '"Our group has won national awards for safety research."', ['"Think of the children who will be hurt!"', '"Costs fell 10% last year after the change."', '"This is unfair to everyone in our town."'], 'Awards establish credibility.'],
+      ['A speaker cites a peer-reviewed study and walks through its results step by step. Which appeal is strongest?', 'logos', ['pathos', 'ethos', 'none'], 'Reasoning with evidence is logos.'],
+      ['Why might relying ONLY on pathos weaken an argument?', 'Emotion without evidence can seem manipulative.', ['Emotion is never allowed.', 'It makes the argument too logical.', 'Pathos always lies.'], 'Readers may question claims backed only by feelings.'],
+      ['"My opponent has been caught lying twice; can you trust her numbers?" This attacks the opponent\'s...', 'ethos (credibility)', ['logos (logic and data)', 'pathos (emotion)', 'tone (attitude)'], 'It targets her trustworthiness.'],
+      ['Which combines logos and pathos?', '"Over 1,000 pets wait in shelters this month; each one hopes for a home."', ['"I am a veterinarian, and I have worked at shelters for years."', '"Shelters exist in every state, and most are run by cities."', '"Pets are animals that people keep at home for company."'], 'A statistic (logos) plus an emotional image (pathos).'],
+      ['What is the purpose of a rhetorical appeal?', 'to persuade an audience', ['to summarize a story', 'to define a word', 'to cite a source format'], 'Appeals are tools of persuasion.']]},
+  {id:'e9_read', t:'Analyze a short story', std:'RL.9-10.3',
+    learn:'Complex characters change over a story, and their conflicts and choices develop the theme. Ask what a character wants, what stands in the way, and how they change.',
+    ex:'A proud character who refuses help and fails, then learns humility, develops a theme about pride.',
+    read:[{title:'The Map', text:'For three summers, Theo had refused to go into his late grandfather\'s workshop. The door stuck, the air smelled of sawdust and oil, and every tool on the wall reminded him that the man who had used them was gone.\nThis summer his mother asked him to clear it out before the house was sold. Theo worked fast, stuffing old rags and broken jars into trash bags without looking at them. He wanted it over.\nUnder the workbench he found a flat wooden box. Inside was a hand-drawn map of the neighborhood, every street labeled in his grandfather\'s cramped capitals. Small red stars dotted it, and in the margin a note read: "Places Theo learned something."\nThe creek where he had learned to skip stones. The corner where he had fallen off his bike and gotten back on. The library steps. Theo sat on the dusty floor for a long time.\nThat evening he told his mother he would finish the workshop slowly. "I want to keep a few things," he said. "And I want to add some stars of my own."', qs:[
+      ['Why had Theo avoided the workshop?', 'It reminded him painfully of his grandfather\'s death.', ['It was locked, and only his mother had the key.', 'He was not allowed inside until he turned sixteen.', 'He was afraid of the sharp tools on the wall.'], 'Every tool "reminded him that the man who had used them was gone."'],
+      ['How does Theo first approach the clean-out?', 'quickly, without looking closely, to get it over with', ['slowly and carefully, saving every tool', 'with his grandfather\'s old friends helping', 'by selling everything to the neighbors'], 'He stuffs things into bags "without looking at them."'],
+      ['What do the red stars on the map represent?', 'places where Theo learned something', ['places his grandfather worked', 'houses for sale', 'the best fishing spots'], 'The margin note explains the stars.'],
+      ['How does Theo change by the end?', 'He moves from avoiding his grief to honoring his grandfather\'s memory.', ['He decides to sell the map so the house can be sold faster.', 'He becomes angry at his mother for making him clean the workshop.', 'He stops caring about the house and leaves the work unfinished.'], 'He chooses to go slowly, keep things and "add some stars of my own."'],
+      ['What does "add some stars of my own" suggest?', 'Theo will keep learning and continue his grandfather\'s tradition.', ['Theo will paint the ceiling.', 'Theo wants to be an astronomer.', 'Theo will draw a new map of the city for money.'], 'Stars mark learning; he will add his own lessons.'],
+      ['Which theme does the story best develop?', 'Facing loss can lead to appreciating what a loved one gave us.', ['Old houses should never be sold to strangers.', 'Workshops are dangerous places for young people.', 'Maps are hard to read without a compass.'], 'Theo\'s grief turns into gratitude for his grandfather\'s care.']]}]}
+];
+
+/* ===== Grade 10 ===== */
+K12E['10'] = [
+  {id:'e10_clause', t:'Phrases and clauses', std:'L.9-10.1b',
+    learn:'A clause has a subject and a verb; a phrase does not. Independent clauses can stand alone. Dependent clauses cannot: noun clauses act as nouns ("What she said surprised me"), adjective clauses describe nouns ("the book that I read"), and adverb clauses tell when, why or how ("because it rained").',
+    ex:'"The student who won the prize thanked her teachers." "who won the prize" is an adjective clause.',
+    bank:[['"After the long meeting" is a...', 'phrase', ['independent clause', 'dependent clause', 'complete sentence'], 'It has no subject-verb pair.'],
+      ['"Because the meeting ran long" is a...', 'dependent clause', ['phrase', 'independent clause', 'complete sentence'], 'It has a subject and verb but cannot stand alone.'],
+      ['"Whoever finishes first wins." The underlined part "Whoever finishes first" is a...', 'noun clause', ['adjective clause', 'adverb clause', 'prepositional phrase'], 'It acts as the subject of wins.'],
+      ['"The car that I bought is red." "that I bought" is a...', 'adjective clause', ['noun clause', 'adverb clause', 'infinitive phrase'], 'It describes the noun car.'],
+      ['"We left when the movie ended." "when the movie ended" is a...', 'adverb clause', ['noun clause', 'adjective clause', 'participial phrase'], 'It tells when we left.'],
+      ['Which is an independent clause?', 'the river flooded the town', ['because the river flooded', 'after the flood', 'flooding the town'], 'It has a subject and verb and expresses a complete thought.'],
+      ['"I know that you tried." "that you tried" is a...', 'noun clause', ['adjective clause', 'adverb clause', 'phrase'], 'It is the object of know.'],
+      ['Which contains a prepositional phrase?', 'The keys are under the mat.', ['The keys are lost.', 'I lost the keys.', 'Keys open doors.'], '"under the mat" begins with the preposition under.'],
+      ['Which is an appositive phrase? "My aunt, a nurse at the hospital, works nights."', 'a nurse at the hospital', ['My aunt who works', 'works nights at the hospital', 'at night every week'], 'It renames "my aunt".'],
+      ['How does combining "The scientist was tired. She kept working." into "Although she was tired, the scientist kept working" improve style?', 'It shows the relationship between ideas.', ['It removes the subject.', 'It creates a fragment.', 'It changes the meaning completely.'], 'The dependent clause signals contrast.']]},
+  {id:'e10_concise', t:'Concise writing', std:'L.9-10.3',
+    learn:'Concise writing says what it means in as few words as clarity allows. Cut redundancy ("free gift", "past history"), empty phrases ("due to the fact that" → "because") and needless passive voice.',
+    ex:'Wordy: "At this point in time, we are in the process of reviewing." Concise: "We are reviewing."',
+    bank:[['Which is the most concise?', 'We met at noon.', ['We met at 12 noon in the middle of the day.', 'We had a meeting that took place at noon.', 'At noon was when we met.'], 'It says the same thing with the fewest words.'],
+      ['Replace "due to the fact that":', 'because', ['for the reason being that', 'in light of the fact that', 'owing to the fact of'], 'One word does the job.'],
+      ['Which phrase is redundant?', 'end result', ['final score', 'quick lunch', 'new idea'], 'A result is already the end.'],
+      ['Which is the most concise revision of "In my personal opinion, I think the plan is good"?', 'The plan is good.', ['In my opinion, I personally think the plan is good.', 'Personally, in my opinion, the plan is good.', 'I think, in my own opinion, that the plan is good.'], '"In my personal opinion, I think" repeats the same idea three times.'],
+      ['Which is redundant?', 'They returned back home.', ['They returned home.', 'They went back home.', 'They came home.'], 'Returned already means went back.'],
+      ['Which is the best revision of "The reason why he left is because he was sick"?', 'He left because he was sick.', ['The reason he left is because of being sick.', 'Why he left is the reason he was sick.', 'He left for the reason because of sickness.'], 'It removes "the reason why... is because".'],
+      ['Which is most concise?', 'Please reply soon.', ['Please respond back to me at your earliest possible convenience.', 'I would appreciate it if you could please reply back soon.', 'At your earliest convenience, please reply back.'], 'Short and clear.'],
+      ['Which phrase is redundant?', 'absolutely essential', ['very important', 'extremely rare', 'quite good'], 'Essential already means absolutely necessary.'],
+      ['Replace "in the event that":', 'if', ['when and if', 'in case of the event', 'during the event'], 'If is simpler.'],
+      ['Which is the best revision? "A decision was made by the board to cancel the game."', 'The board decided to cancel the game.', ['The game was decided to be canceled by the board.', 'A canceling decision was made by the board.', 'The board made a decision regarding the canceling of the game.'], 'Active voice and a strong verb (decided) are clearer.']]},
+  {id:'e10_fallacy', t:'Logical fallacies', std:'RI.9-10.8',
+    learn:'A fallacy is a flaw in reasoning. Ad hominem attacks the person, not the argument. A straw man twists an opponent\'s view into a weaker one. A false dilemma offers only two choices when more exist. A slippery slope claims one step will lead to disaster without proof. A bandwagon appeal says "everyone does it." Hasty generalization draws a big conclusion from too little evidence.',
+    ex:'"If we allow phones at lunch, soon students will be texting during tests and failing every class." (slippery slope)',
+    bank:[['"You can\'t trust her ideas about the budget; she can\'t even keep her car clean." Which fallacy?', 'ad hominem', ['straw man', 'bandwagon', 'false dilemma'], 'It attacks the person instead of her ideas.'],
+      ['"Either you support this law, or you don\'t care about safety." Which fallacy?', 'false dilemma', ['ad hominem', 'slippery slope', 'hasty generalization'], 'It pretends there are only two choices.'],
+      ['"Everyone is buying these shoes, so you should too." Which fallacy?', 'bandwagon', ['straw man', 'ad hominem', 'false dilemma'], 'Popularity is not proof.'],
+      ['"If we let students redo one quiz, they\'ll expect to redo everything, and soon no one will study." Which fallacy?', 'slippery slope', ['bandwagon', 'ad hominem', 'straw man'], 'It assumes a chain of bad results without evidence.'],
+      ['Person A: "We should reduce sugary drinks at school." Person B: "So you want to ban all food that tastes good?" Which fallacy?', 'straw man', ['ad hominem', 'bandwagon', 'false dilemma'], 'B distorts A\'s position into an extreme one.'],
+      ['"I met two rude people from that town, so everyone there must be rude." Which fallacy?', 'hasty generalization', ['slippery slope', 'false dilemma', 'bandwagon'], 'Two people are not enough evidence.'],
+      ['"This toothpaste is the best because a famous actor uses it." What is the flaw?', 'appeal to an irrelevant authority', ['slippery slope reasoning', 'a straw man argument', 'a false dilemma'], 'An actor is not an expert on dental care.'],
+      ['"We have always done it this way, so it must be right." What is the flaw?', 'appeal to tradition', ['ad hominem', 'straw man', 'hasty generalization'], 'Age of a practice does not prove it is right.'],
+      ['"I wore my lucky socks and we won, so the socks caused the win." What is the flaw?', 'false cause', ['bandwagon', 'straw man', 'ad hominem'], 'One event following another does not prove cause.'],
+      ['Why is spotting fallacies useful?', 'It helps you judge whether an argument is truly convincing.', ['It makes your own arguments longer.', 'It proves the opposite claim must be true.', 'It is only useful when solving math problems.'], 'A fallacy weakens an argument even if the claim might be true.']]},
+  {id:'e10_cite', t:'Using sources and citations', std:'W.9-10.8',
+    learn:'Gather information from credible sources (expert, current, unbiased, well-supported). Quote exact words with quotation marks, paraphrase in your own words, and cite every source, including paraphrases. In MLA style, an in-text citation gives the author\'s last name and page number: (Smith 42).',
+    ex:'Paraphrase: Researchers found that teens who sleep less score lower on memory tests (Lee 15).',
+    bank:[['Which source is most credible for a report on climate data?', 'a NASA or NOAA website', ['an anonymous blog', 'a social media meme', 'a company ad'], 'Government science agencies publish checked data.'],
+      ['When must you cite a source?', 'whenever you quote, paraphrase or use its ideas', ['only when you copy its exact words', 'only when the source is a printed book', 'never, as long as you change some words'], 'Using someone\'s ideas without credit is plagiarism, even if reworded.'],
+      ['Which is a correct MLA in-text citation?', '(Garcia 27)', ['(Garcia, page twenty-seven, 2021, book)', '[Garcia: 27]', '(27 Garcia)'], 'MLA uses (Author page).'],
+      ['What is paraphrasing?', 'restating an idea fully in your own words and sentence structure', ['copying a sentence and changing one or two words', 'listing the source at the end of your paper', 'quoting a whole paragraph with quotation marks'], 'A paraphrase rewrites the idea, and it still needs a citation.'],
+      ['Which is plagiarism?', 'copying a paragraph from a website without quotation marks or a citation', ['quoting a sentence with quotation marks and a citation', 'citing a paraphrase', 'summarizing your own ideas'], 'Presenting others\' words as your own is plagiarism.'],
+      ['What does a Works Cited page do?', 'lists full details of every source cited', ['summarizes the main points of your essay', 'lists only the direct quotations you used', 'explains your opinions about each source'], 'Readers can find each source.'],
+      ['Which is a sign a website may NOT be reliable?', 'no author, no date and many spelling errors', ['a named expert author with credentials', 'clear citations to other sources', 'a recent date showing it was updated'], 'Missing authorship and careless errors are warning signs.'],
+      ['What is a primary source?', 'a firsthand account or original document', ['a textbook summary of an event', 'an encyclopedia entry about a topic', 'a critic\'s review of a book'], 'Diaries, letters, photos and original data are primary.'],
+      ['Why compare several sources?', 'to check accuracy and spot bias', ['to make the essay longer', 'to avoid citing any of them', 'because one source is never allowed'], 'Agreement across credible sources builds confidence.'],
+      ['When is a quotation better than a paraphrase?', 'when the exact wording is powerful or important', ['always, because quotations are more accurate', 'never, because paraphrasing is required', 'when the source is unreliable or biased'], 'Quote when the precise words matter; otherwise paraphrase.']]},
+  {id:'e10_poetry', t:'Poetry terms', std:'RL.9-10.4',
+    learn:'A stanza is a group of lines. Rhyme scheme labels end rhymes with letters (ABAB). Meter is the pattern of stressed and unstressed syllables; iambic pentameter has five da-DUM beats per line. Free verse has no regular rhyme or meter. Imagery appeals to the senses. Enjambment continues a sentence past the end of a line.',
+    ex:'Lines ending "day / night / play / light" have the rhyme scheme ABAB.',
+    bank:[['Lines end with: bright, sky, night, high. What is the rhyme scheme?', 'ABAB', ['AABB', 'ABBA', 'ABCD'], 'bright/night are A; sky/high are B.'],
+      ['Lines end with: tree, me, cloud, loud. What is the rhyme scheme?', 'AABB', ['ABAB', 'ABBA', 'ABCA'], 'tree/me are A; cloud/loud are B.'],
+      ['A poem with no regular rhyme or meter is written in...', 'free verse', ['a sonnet', 'iambic pentameter', 'a limerick'], 'Free verse follows natural speech rhythms.'],
+      ['How many lines does a traditional sonnet have?', '14', ['10', '12', '16'], 'Sonnets have 14 lines.'],
+      ['"Shall I compare thee to a summer\'s day?" has five da-DUM beats. This meter is...', 'iambic pentameter', ['free verse', 'trochaic tetrameter', 'haiku'], 'Five iambs (unstressed-stressed) per line.'],
+      ['What is a stanza?', 'a group of lines in a poem', ['a single word', 'the title', 'the rhyme at the end'], 'Stanzas are like paragraphs in poetry.'],
+      ['"The smell of fresh bread drifted through the cold, gray morning." This is an example of...', 'imagery', ['rhyme scheme', 'meter', 'enjambment'], 'It appeals to smell, touch and sight.'],
+      ['A sentence that runs from one line onto the next without a pause is...', 'enjambment', ['end rhyme', 'a stanza break', 'a refrain'], 'Enjambment carries meaning across line breaks.'],
+      ['A line or phrase repeated throughout a poem is a...', 'refrain', ['stanza', 'couplet', 'sonnet'], 'Like a chorus in a song.'],
+      ['Two consecutive rhyming lines are called a...', 'couplet', ['quatrain', 'stanza of four', 'free verse'], 'A couplet is two lines that rhyme.']]},
+  {id:'e10_read', t:'Analyze argument in a text', std:'RI.9-10.5',
+    learn:'Authors organize arguments to build toward a conclusion: they may open with a problem, present evidence, answer objections and end with a call to action. Notice how each paragraph advances the argument.',
+    ex:'A paragraph that begins "Critics argue..." usually introduces and then answers a counterclaim.',
+    read:[{title:'Why Every Town Needs a Tool Library', text:'Most power drills are used for only a few minutes in their entire lifetime. Yet millions of households buy one, use it to hang a shelf, and store it for years. A tool library, which lends tools the way a book library lends books, offers a smarter path.\nFirst, tool libraries save money. A family that borrows a ladder, a tile saw and a pressure washer for a single project avoids hundreds of dollars in purchases. Second, they reduce waste: fewer tools manufactured means fewer resources used and less junk in landfills. Third, they build skills. Many tool libraries offer free workshops on basic repairs, helping residents fix things rather than throw them away.\nCritics argue that borrowed tools will be broken or stolen. Experience suggests otherwise. Libraries that require a free membership, a quick safety briefing and on-time returns report that most tools come back in good condition, and small repair funds cover the rest.\nA town that builds a tool library is not just sharing hammers. It is investing in a community where neighbors save, learn and waste less, together.', qs:[
+      ['What is the author\'s central claim?', 'Every town should have a tool library.', ['Power drills are dangerous.', 'Book libraries should close.', 'Tools are too expensive to make.'], 'The title and the whole argument support this claim.'],
+      ['Why does the author open with the fact about power drills?', 'to show that buying rarely used tools is wasteful', ['to sell drills at a lower price', 'to explain how a power drill works', 'to describe the author\'s own workshop'], 'It sets up the problem a tool library solves.'],
+      ['How is the second paragraph organized?', 'as a list of three reasons', ['as a story about one family', 'as a comparison of two towns', 'as a timeline'], 'First, Second, Third signal three reasons.'],
+      ['What is the purpose of the third paragraph?', 'to answer a counterclaim', ['to give a new reason', 'to tell a joke', 'to summarize the essay'], '"Critics argue..." introduces an objection, then the author rebuts it.'],
+      ['How does the author strengthen the rebuttal?', 'by describing rules that keep tools in good condition', ['by insulting critics', 'by admitting tools are always stolen', 'by changing the topic'], 'Memberships, safety briefings and repair funds address the concern.'],
+      ['What is the effect of the last sentence?', 'It broadens the argument to community benefits.', ['It introduces a new problem for towns.', 'It contradicts the essay\'s main claim.', 'It lists the prices of common tools.'], 'It connects hammers to a bigger idea of community.']]}]}
+];
+
+/* ===== Grade 11 ===== */
+K12E['11'] = [
+  {id:'e11_usage', t:'Usage: who/whom, affect/effect and more', std:'L.11-12.1',
+    learn:'Who is a subject (Who called?); whom is an object (To whom did you speak?). Affect is usually a verb (to influence); effect is usually a noun (a result). Use fewer for things you can count and less for amounts. Lie means to recline (no object); lay means to place something. Avoid comma splices.',
+    ex:'The weather affected our plans; the effect was a canceled trip. Fewer cars, less traffic.',
+    bank:[['___ is responsible for this project?', 'Who', ['Whom', 'Whose', 'Whomever'], 'It is the subject of "is".'],
+      ['To ___ should I send the letter?', 'whom', ['who', 'whose', 'who\'s'], 'After a preposition, use the object form whom.'],
+      ['The new law will ___ thousands of workers.', 'affect', ['effect', 'affects', 'effecting'], 'Here it is a verb meaning influence.'],
+      ['The ___ of the medicine was immediate.', 'effect', ['affect', 'affection', 'effecting'], 'A noun meaning result.'],
+      ['There are ___ students in class today.', 'fewer', ['less', 'lesser', 'least'], 'Students can be counted.'],
+      ['I\'m going to ___ down for a nap.', 'lie', ['lay', 'laid', 'lain'], 'Lie means to recline and takes no object.'],
+      ['Please ___ the book on the table.', 'lay', ['lie', 'lain', 'lying'], 'Lay means to place something.'],
+      ['Which sentence is correct?', 'Each of the players has a locker.', ['Each of the players have a locker.', 'Each of the players are having lockers.', 'Each of the player have a locker.'], 'Each is singular, so it takes has.'],
+      ['Which avoids a comma splice?', 'The test was long; we finished on time.', ['The test was long, we finished on time.', 'The test was long we finished on time.', 'The test was long, and, we finished on time.'], 'A semicolon correctly joins the two clauses.'],
+      ['Which is correct?', 'The team is proud of its record.', ['The team is proud of their record.', 'The team are proud of its record.', 'The team is proud of it\'s record.'], 'In formal American English, a collective noun like team is usually singular, so its.'],
+      ['Which is correct?', 'She did well on the exam.', ['She did good on the exam.', 'She did goodly on the exam.', 'She did more good on the exam.'], 'Well is the adverb modifying did.'],
+      ['Which is correct?', 'Whom did the committee choose?', ['Who did the committee choose?', 'Whose did the committee choose?', 'Whomever did the committee choose?'], 'The committee chose him/whom, so formal usage is whom. (Who is common in speech.)']]},
+  {id:'e11_rhetdev', t:'Rhetorical devices', std:'RI.11-12.6',
+    learn:'Anaphora repeats words at the start of clauses ("We shall fight on the beaches, we shall fight on the landing grounds"). A rhetorical question is asked for effect, not an answer. Antithesis sets opposites side by side ("It was the best of times, it was the worst of times"). Parallelism repeats grammar for rhythm. Understatement makes something seem smaller than it is.',
+    ex:'"Ask not what your country can do for you; ask what you can do for your country." (antithesis and parallelism)',
+    bank:[['"We will not tire, we will not falter, and we will not fail." Which device?', 'anaphora', ['understatement', 'rhetorical question', 'allusion'], '"We will not" repeats at the start of each clause.'],
+      ['"Is there anyone here who does not want a safer town?" Which device?', 'rhetorical question', ['anaphora', 'antithesis', 'understatement'], 'It is asked for effect; the answer is obvious.'],
+      ['"That\'s one small step for a man, one giant leap for mankind." Which device?', 'antithesis', ['rhetorical question', 'understatement', 'anaphora'], 'It contrasts small step with giant leap.'],
+      ['After a hurricane flattens a town, someone says, "We had a little wind." Which device?', 'understatement', ['hyperbole', 'anaphora', 'antithesis'], 'It makes a disaster sound minor.'],
+      ['"Government of the people, by the people, for the people." Which device?', 'parallelism', ['rhetorical question', 'understatement', 'onomatopoeia'], 'Three phrases share the same structure (Lincoln, Gettysburg Address).'],
+      ['What is the usual effect of anaphora in a speech?', 'It builds rhythm and emphasis.', ['It confuses the audience.', 'It shortens the speech.', 'It introduces statistics.'], 'Repetition makes a point memorable.'],
+      ['"To err is human; to forgive, divine." Which device?', 'antithesis', ['anaphora', 'rhetorical question', 'understatement'], 'It contrasts human error with divine forgiveness.'],
+      ['Which is a rhetorical question?', '"How much longer must we wait for justice?"', ['"What time does the bus leave?"', '"Where is the library?"', '"Who wrote this report?"'], 'It is meant to make a point, not to get information.'],
+      ['Which device repeats a word at the END of successive clauses?', 'epistrophe', ['anaphora', 'antithesis', 'alliteration'], 'Example: "...of the people, by the people, for the people."'],
+      ['Why might a speaker use understatement?', 'for irony or humor, or to sound modest', ['to exaggerate a problem for effect', 'to list facts in the right order', 'to make the speech rhyme'], 'Understatement downplays for effect.']]},
+  {id:'e11_punct', t:'Hyphens, dashes and apostrophes', std:'L.11-12.2a',
+    learn:'Hyphenate compound adjectives before a noun (a well-known author), but not after (the author is well known) or with -ly adverbs (a highly rated film). An em dash (—) sets off an interruption or emphasis. Apostrophes show possession (the dog\'s bone, the dogs\' bones) and contractions (it\'s = it is); never use them to make plurals.',
+    ex:'The twenty-year-old singer—nervous but determined—stepped on stage.',
+    bank:[['Which is correct?', 'She is a well-known scientist.', ['She is a well known scientist.', 'She is a well-known-scientist.', 'She is a wellknown scientist.'], 'Hyphenate a compound adjective before the noun.'],
+      ['Which is correct?', 'She has a part-time job.', ['She has a part time-job.', 'She has a parttime-job.', 'She has a part-time-job.'], 'Hyphenate the compound adjective part-time before the noun job.'],
+      ['Which is correct?', 'a highly respected judge', ['a highly-respected judge', 'a high-ly respected judge', 'a highlyrespected judge'], 'Do not hyphenate after an -ly adverb.'],
+      ['Which is correct?', 'The students\' projects were displayed.', ['The student\'s projects were displayed (meaning several students).', 'The students projects\' were displayed.', 'The student\'s\' projects were displayed.'], 'For a plural noun ending in s, put the apostrophe after the s.'],
+      ['Which is correct?', 'The company raised its prices.', ['The company raised it\'s prices.', 'The company raised its\' prices.', 'The company raised it prices.'], 'Its (no apostrophe) is possessive; it\'s means it is.'],
+      ['Which sentence uses dashes correctly?', 'My aunt—who lives in Ohio—is visiting.', ['My aunt who—lives in Ohio is visiting.', 'My—aunt who lives in Ohio is visiting.', 'My aunt who lives in Ohio is—visiting—.'], 'The dashes set off the interrupting clause.'],
+      ['Which is correct?', 'We sold three dozen apples.', ['We sold three dozen apple\'s.', 'We sold three dozen apples\'.', 'We sold three dozen apple\'s\'.'], 'Plurals do not use apostrophes.'],
+      ['Which is correct?', 'a ten-page report', ['a ten page report', 'a ten-pages report', 'a ten pages-report'], 'Number + unit before a noun is hyphenated and singular.'],
+      ['Which is correct? (one boss)', 'the boss\'s office', ['the bosses office', 'the bosse\'s office', 'the boss\'s\' office'], 'For one owner, add \'s, even after a word ending in s: boss\'s.'],
+      ['Which uses a dash for emphasis correctly?', 'She had one goal—victory.', ['She had—one goal victory.', 'She—had one goal victory.', 'She had one—goal victory.'], 'The dash sets off the emphasized word.']]},
+  {id:'e11_vocab', t:'College-ready vocabulary', std:'L.11-12.4a',
+    learn:'College and admissions tests use precise words. Learn them in context and notice shades of meaning: "candid" (honest) differs from "blunt" (honest but rude). Use roots, context and tone together.',
+    ex:'"Her candid review helped us improve." Candid means frank and honest.',
+    bank:[['"The diplomat\'s pragmatic approach focused on what could actually be achieved." Pragmatic means...', 'practical', ['idealistic', 'emotional', 'secretive'], 'Focus on what can be achieved is practical.'],
+      ['"His benevolent gift funded the entire shelter." Benevolent means...', 'kind and generous', ['selfish', 'hidden', 'small'], 'bene = good; funding a shelter is generous.'],
+      ['"The professor\'s explanation was so lucid that everyone understood." Lucid means...', 'clear', ['confusing', 'lengthy', 'loud'], 'Everyone understood.'],
+      ['"The once-thriving town became desolate after the factory closed." Desolate means...', 'empty and bleak', ['crowded', 'wealthy', 'noisy'], 'A closed factory left the town empty.'],
+      ['"The senator was known for her tenacity, never giving up on a bill." Tenacity means...', 'persistence', ['laziness', 'humor', 'wealth'], 'Never giving up shows persistence.'],
+      ['"The critic\'s scathing review hurt the film\'s ticket sales." Scathing means...', 'harshly critical', ['mildly positive', 'boring', 'funny'], 'A review that hurt sales was severely negative.'],
+      ['"Rather than take sides, the mediator remained impartial." Impartial means...', 'fair, not favoring either side', ['biased toward one side', 'angry at both sides', 'confused about the facts'], 'Not taking sides means impartial.'],
+      ['"The hikers were wary of the thin ice." Wary means...', 'cautious', ['excited', 'unaware', 'careless'], 'Thin ice calls for caution.'],
+      ['"The speech was so verbose that the audience lost interest." Verbose means...', 'using too many words', ['brief and to the point', 'inspiring and moving', 'quiet and hard to hear'], 'Too many words made people lose interest.'],
+      ['"Her ubiquitous ads appeared on every bus, billboard and website." Ubiquitous means...', 'found everywhere', ['rare', 'expensive', 'illegal'], 'Every bus, billboard and website.']]},
+  {id:'e11_found', t:'Foundational U.S. documents', std:'RI.11-12.9',
+    learn:'Students study founding documents for their purposes and rhetoric: the Declaration of Independence (1776) explains why the colonies broke from Britain; the Constitution (1787) sets up the government; the Bill of Rights (1791) lists basic freedoms; Lincoln\'s Gettysburg Address (1863) redefines the Civil War\'s purpose.',
+    ex:'"We the People of the United States, in Order to form a more perfect Union..." begins the Preamble of the Constitution.',
+    bank:[['"We hold these truths to be self-evident, that all men are created equal..." comes from...', 'the Declaration of Independence', ['the Constitution', 'the Gettysburg Address', 'the Bill of Rights'], 'This is the famous second paragraph of the 1776 Declaration.'],
+      ['What was the main purpose of the Declaration of Independence?', 'to explain why the colonies were separating from Great Britain', ['to set up the three branches of government', 'to end slavery', 'to list the rights of the accused'], 'It justified independence.'],
+      ['"We the People of the United States..." begins...', 'the Preamble to the Constitution', ['the Declaration of Independence', 'the Emancipation Proclamation', 'the Gettysburg Address'], 'The Preamble states the Constitution\'s goals.'],
+      ['Which document lists freedoms such as speech, religion, press and assembly?', 'the First Amendment, part of the Bill of Rights', ['the Declaration of Independence, signed in 1776', 'the Articles of Confederation, adopted in 1781', 'the Gettysburg Address, given in 1863'], 'The Bill of Rights was ratified in 1791.'],
+      ['"Four score and seven years ago" begins...', 'the Gettysburg Address', ['the Declaration of Independence', 'the Constitution', 'the Federalist Papers'], 'Lincoln, 1863. Four score and seven = 87 years before, pointing to 1776.'],
+      ['The Federalist Papers were written mainly to...', 'persuade New Yorkers to ratify the Constitution', ['declare independence from Great Britain', 'end the Civil War and free enslaved people', 'list the rights of citizens in each state'], 'Hamilton, Madison and Jay wrote them in 1787-1788.'],
+      ['In the Declaration, the long list of grievances against the king mainly serves to...', 'provide evidence that independence is justified', ['entertain readers', 'set up a court system', 'describe the colonies\' geography'], 'The grievances support the argument for separation.'],
+      ['Which rhetorical device appears in "of the people, by the people, for the people"?', 'parallelism', ['hyperbole', 'onomatopoeia', 'flashback'], 'Three phrases share the same structure.'],
+      ['How many articles does the original U.S. Constitution have?', 'seven', ['ten', 'three', 'twenty-seven'], 'Seven articles; 27 is the number of amendments.'],
+      ['The Thirteenth Amendment (1865)...', 'abolished slavery, except as punishment for a crime', ['gave women the right to vote in every state', 'created the federal income tax', 'set a two-term limit for presidents'], 'Its text abolishes slavery and involuntary servitude "except as a punishment for crime."']]},
+  {id:'e11_read', t:'Analyze an argument essay', std:'RI.11-12.5',
+    learn:'Evaluate how effectively an author structures an argument: is the claim clear, the evidence convincing, the structure engaging? Consider how the opening, the evidence and the conclusion work together.',
+    ex:'An author who opens with a vivid anecdote, then shifts to data, combines pathos and logos.',
+    read:[{title:'The Case for Boredom', text:'Twenty years ago, a long bus ride meant staring out the window. Today it means scrolling. We have nearly eliminated boredom from daily life, and we may be losing something valuable in the trade.\nPsychologists have found that mild boredom can spark creativity. In one well-known experiment, people who first did a dull task, copying numbers from a phone book, later came up with more creative uses for everyday objects than people who skipped the dull task. A wandering mind, it seems, makes unexpected connections.\nBoredom also signals that something in our lives needs to change. Like hunger, it is uncomfortable for a reason: it pushes us to seek new goals. When we silence it instantly with a screen, we may ignore the message.\nNone of this means we should ban phones or force ourselves into misery. It means we should allow small pockets of unfilled time: a walk without headphones, a wait without scrolling. Those minutes may be where our best ideas are hiding.', qs:[
+      ['What is the author\'s main claim?', 'Allowing some boredom can benefit creativity and well-being.', ['Phones should be banned on all buses and trains.', 'Bus rides today are too long and uncomfortable.', 'Boredom is always harmful and should be avoided.'], 'The essay argues that boredom has value.'],
+      ['Why does the author begin with a comparison of bus rides then and now?', 'to illustrate how technology has eliminated boredom', ['to complain about buses', 'to give statistics about travel', 'to describe a personal trip in detail'], 'It shows the change the essay discusses.'],
+      ['What kind of evidence appears in the second paragraph?', 'a psychology experiment', ['a personal anecdote', 'a quotation from a novel', 'a dictionary definition'], 'It describes a research study.'],
+      ['What is the purpose of the hunger comparison?', 'to explain that boredom\'s discomfort has a useful function', ['to say that boredom makes people hungry', 'to suggest that eating is a cure for boredom', 'to change the topic from boredom to food'], 'Like hunger, boredom pushes us to act.'],
+      ['How does the final paragraph address a possible objection?', 'It clarifies that the author is not calling for extremes like banning phones.', ['It ignores all objections and repeats the claim.', 'It admits that boredom is useless after all.', 'It introduces a new experiment about phones.'], '"None of this means we should ban phones..." heads off the objection.'],
+      ['Which best describes the essay\'s tone?', 'thoughtful and measured', ['angry and accusing', 'silly and playful', 'sad and hopeless'], 'The author argues calmly and avoids extremes.']]}]}
+];
+
+/* ===== Grade 12 ===== */
+K12E['12'] = [
+  {id:'e12_lit', t:'Advanced literary terms', std:'RL.11-12.6',
+    learn:'An unreliable narrator cannot be fully trusted. Satire uses humor to criticize. An archetype is a universal pattern (the hero\'s journey, the mentor). A tragic flaw (hamartia) leads to a hero\'s downfall. A soliloquy is a character speaking thoughts alone on stage. Catharsis is the emotional release an audience feels at the end of a tragedy.',
+    ex:'Macbeth\'s ambition is his tragic flaw.',
+    bank:[['A narrator insists he is calm and sane while describing increasingly disturbing actions. He is...', 'an unreliable narrator', ['an omniscient narrator', 'a foil', 'a chorus'], 'His claims conflict with what he reveals.'],
+      ['A cartoon mocks politicians by showing them as squabbling toddlers. This is...', 'satire', ['tragedy', 'elegy', 'soliloquy'], 'It uses humor to criticize.'],
+      ['A wise old figure guides a young hero on a quest. This character fits the archetype of the...', 'mentor', ['villain', 'trickster', 'foil'], 'The mentor guides the hero.'],
+      ['A king\'s excessive pride causes him to ignore warnings and lose everything. His pride is his...', 'tragic flaw', ['motif', 'allusion', 'foil'], 'The flaw leads to his downfall.'],
+      ['Hamlet alone on stage says, "To be, or not to be..." This is a...', 'soliloquy', ['dialogue', 'aside to another actor', 'chorus'], 'He speaks his thoughts alone.'],
+      ['A character whose traits contrast with the protagonist\'s to highlight them is a...', 'foil', ['mentor', 'narrator', 'archetype of the hero'], 'Foils emphasize qualities by contrast.'],
+      ['The emotional release an audience feels at the end of a tragedy is...', 'catharsis', ['exposition', 'satire', 'irony'], 'Aristotle described catharsis as purging pity and fear.'],
+      ['A story begins in the middle of the action, explaining the past later. This technique is...', 'in medias res', ['denouement', 'exposition', 'epilogue'], 'Latin for "in the middle of things".'],
+      ['The part of a plot after the climax where conflicts are resolved is the...', 'resolution (denouement)', ['rising action', 'exposition', 'inciting incident'], 'It ties up loose ends.'],
+      ['A brief remark a character makes to the audience that other characters cannot hear is an...', 'aside', ['epilogue', 'elegy', 'allegory'], 'Asides reveal private thoughts.'],
+      ['A story in which characters and events stand for larger ideas (such as a farm representing a political system) is an...', 'allegory', ['elegy', 'aside', 'ode'], 'Allegories carry a second, symbolic meaning.']]},
+  {id:'e12_research', t:'Research skills', std:'W.11-12.7',
+    learn:'Good research starts with a focused question. Search with precise keywords, evaluate sources (authority, accuracy, currency, purpose), take notes with citations, and synthesize: combine ideas from several sources into your own argument instead of just listing them.',
+    ex:'Too broad: "Climate change." Focused: "How have rising temperatures affected Gulf Coast fisheries since 2000?"',
+    bank:[['Which research question is best focused?', 'How do later school start times affect teen attendance?', ['What is everything to know about schools?', 'Why is education important to people?', 'What are all the facts about sleep?'], 'It is specific and researchable.'],
+      ['What does it mean to synthesize sources?', 'combine ideas from several sources to support your own point', ['copy each source in order, one after another', 'use only one source so the paper stays focused', 'list your sources without discussing them'], 'Synthesis connects ideas across sources.'],
+      ['Which source is most current and authoritative for medical advice?', 'a 2025 guideline from a national medical association', ['a 1990 magazine article about health trends', 'a celebrity\'s video about their own diet', 'an anonymous forum post from a health website'], 'Recent expert guidance is best.'],
+      ['Which search will give more precise results?', '"food deserts" AND "rural" AND health', ['food and health and everything', 'stuff about food in the country', 'food deserts rural things maybe'], 'Quotation marks and AND narrow results.'],
+      ['A website ending in .edu or .gov is...', 'often credible, but still needs evaluation', ['always wrong and should be avoided', 'always perfect and never needs checking', 'never allowed in a research paper'], 'Domains help but do not guarantee accuracy.'],
+      ['What is a peer-reviewed article?', 'one checked by other experts before publication', ['one written only by students for a class', 'one published with no author\'s name', 'one shared on social media by its author'], 'Peer review adds expert quality control.'],
+      ['Why should notes include the source and page number?', 'so you can cite accurately later and avoid plagiarism', ['to make your notes look longer', 'because teachers grade the notes by page', 'it is not needed if you remember the book'], 'Accurate notes make accurate citations.'],
+      ['Which is the best use of a source that disagrees with your thesis?', 'present it fairly and respond to it', ['hide it', 'misquote it', 'attack the author personally'], 'Addressing opposing evidence strengthens your argument.'],
+      ['What is the difference between a primary and a secondary source?', 'A primary source is firsthand; a secondary source interprets or analyzes it.', ['There is no real difference; both words mean the same.', 'Secondary sources are always older than primary sources.', 'Primary sources are always found online, not in libraries.'], 'A historian\'s book about a diary is secondary; the diary is primary.'],
+      ['When is common knowledge exempt from citation?', 'when a fact is widely known and easily found in many sources', ['whenever you agree with what the source says', 'when it comes from one expert you trust', 'never; every fact must always be cited'], 'Example: George Washington was the first U.S. president.']]},
+  {id:'e12_essay', t:'Essay structure and thesis statements', std:'W.11-12.1',
+    learn:'A strong thesis makes a specific, arguable claim and previews the reasons. Each body paragraph opens with a topic sentence, supports it with evidence and explains how the evidence proves the point. Transitions connect ideas. The conclusion reinforces the claim and its significance.',
+    ex:'Weak thesis: "Social media is a thing many people use." Strong: "Schools should teach media literacy because it protects students from misinformation, improves research skills and builds responsible citizens."',
+    bank:[['Which is the strongest thesis?', 'Cities should invest in public transit because it reduces traffic, lowers pollution and expands job access.', ['Public transit exists in many cities, and many people ride buses and trains every day.', 'I like buses because they are big, and I have ridden them since I was a child.', 'This essay is about transit, and it will discuss buses, trains and subways in detail.'], 'It is specific, arguable and previews reasons.'],
+      ['What is a topic sentence?', 'the sentence stating a paragraph\'s main point', ['the last sentence of the essay', 'a quotation', 'the title'], 'It tells readers what the paragraph will prove.'],
+      ['Which transition shows contrast?', 'however', ['furthermore', 'for example', 'as a result'], 'However signals a different or opposing idea.'],
+      ['Which transition introduces evidence?', 'for instance', ['nevertheless', 'in contrast', 'meanwhile'], 'For instance introduces an example.'],
+      ['After presenting a quotation, what should a writer do next?', 'explain how it supports the point', ['start a new topic', 'add another quotation immediately', 'end the paragraph'], 'Analysis connects evidence to the claim.'],
+      ['What should a conclusion do?', 'reinforce the thesis and show why it matters', ['introduce a brand-new argument', 'repeat the introduction word for word', 'apologize for the essay'], 'It wraps up and adds significance.'],
+      ['Which thesis is NOT arguable?', 'The Civil War took place in the 1860s.', ['The Civil War was primarily caused by slavery.', 'Reconstruction ended too soon to protect freedmen\'s rights.', 'Lincoln\'s leadership was crucial to the Union victory.'], 'A simple fact cannot be argued.'],
+      ['Where does a counterargument paragraph usually go?', 'after the main reasons, before the conclusion', ['in the title of the essay', 'as the very first sentence', 'only in the Works Cited list'], 'It addresses objections once the case is made.'],
+      ['Which transition shows cause and effect?', 'consequently', ['similarly', 'for example', 'in addition'], 'Consequently signals a result.'],
+      ['What makes an introduction engaging?', 'a hook that leads to the thesis', ['a dictionary definition every time', 'a list of sources', 'an apology'], 'A hook (question, fact, anecdote) draws readers in.']]},
+  {id:'e12_formal', t:'Writing for college and work', std:'W.11-12.4',
+    learn:'Match your writing to the task, purpose and audience. Formal writing for college and work uses complete sentences, precise words, no slang, a clear subject line in emails and a polite closing. Lead with your main point and keep it concise.',
+    ex:'Email subject: "Request: Recommendation letter by March 1." Opening: "Dear Ms. Johnson, I am writing to ask whether you would be willing to..."',
+    bank:[['Which is the best email subject line to a professor?', 'Question about Essay 2 due date', ['hey, quick question!!', 'URGENT READ NOW!!!!', '(no subject line)'], 'It is clear and specific.'],
+      ['Which greeting fits a formal email to a hiring manager?', 'Dear Ms. Patel,', ['Yo Ms. Patel!', 'Hey there,', 'Sup,'], 'Formal greetings use "Dear" and a title.'],
+      ['Which sentence is appropriate for a cover letter?', 'I am excited to apply for the Lab Assistant position.', ['I really really want this job lol, pick me.', 'Gimme the job pls, I need money fast.', 'This job seems kinda cool I guess, so yeah.'], 'It is professional and clear.'],
+      ['Which résumé bullet is strongest?', 'Trained 6 new employees on register and safety procedures.', ['Did a lot of stuff at work every single day.', 'Was responsible for things at the store.', 'Helped out sometimes when people asked me.'], 'It uses an action verb and a specific number.'],
+      ['Which is the best closing for a formal email?', 'Sincerely, Jordan Lee', ['Later, J!', 'xoxo, Jordan', 'k bye, JL'], 'Sincerely is professional.'],
+      ['Where should the main request go in a work email?', 'near the beginning', ['hidden in the last line', 'in the subject only', 'in a P.S.'], 'Busy readers need the point first.'],
+      ['Which revision is more formal? "The data was kinda off."', 'The data contained several inaccuracies.', ['The data was super off, like a lot.', 'The data was kind of off-ish.', 'The data was, like, totally wrong.'], 'Precise, formal words replace slang.'],
+      ['When writing a scholarship essay, which is best?', 'specific stories that show your goals and growth', ['a list of complaints', 'copying a sample essay', 'only general statements like "I work hard"'], 'Specific examples are more convincing.'],
+      ['What is the purpose of proofreading?', 'to catch errors in spelling, grammar and clarity before sending', ['to make the text longer before sending it', 'to change the topic to something new', 'to remove all the punctuation marks'], 'Errors weaken credibility.'],
+      ['Which sentence best fits a lab report?', 'The solution changed from clear to blue after 30 seconds.', ['The solution turned this amazing blue!!', 'It got blue, which was cool.', 'I think it went blue maybe.'], 'Lab writing is objective and precise.']]},
+  {id:'e12_read', t:'Analyze a complex text', std:'RL.11-12.5',
+    learn:'At this level, analyze how an author\'s structural choices (where to begin, what to reveal, how to end) create meaning, tension, surprise or irony.',
+    ex:'Ending a story with an unanswered question can leave readers thinking about the theme.',
+    read:[{title:'The Translator', text:'At the clinic, Lina was the one who knew both languages, so at twelve she became the bridge between her grandmother and the doctor. She translated "blood pressure" and "twice daily" and "nothing to worry about," and she watched her grandmother\'s shoulders relax.\nShe did not translate everything. When the doctor frowned at a chart and murmured to the nurse, Lina kept her face still and said, "He says you are doing very well." Her grandmother squeezed her hand.\nFor years, Lina told herself it was a kindness. Her grandmother had crossed an ocean, buried a husband and raised four children; she deserved, Lina thought, to be spared one more worry.\nNow Lina is a nurse, and she watches a boy of eleven stand between his father and a doctor, his voice careful, his eyes on the floor. When the doctor pauses, the boy pauses too, a half-second longer than he should. Lina recognizes that pause.\nAfter the appointment, she finds the boy in the hallway and crouches to his level. "You did a hard job today," she says. "Next time, you can ask for a professional interpreter. Your job is just to be his son."', qs:[
+      ['What role does Lina play at the clinic as a child?', 'She translates between her grandmother and the doctor.', ['She works at the clinic as a nurse\'s helper.', 'She is the patient who sees the doctor.', 'She drives her grandmother to the clinic.'], 'She "became the bridge" between them.'],
+      ['Why does young Lina change what the doctor says?', 'to protect her grandmother from worry', ['because she did not understand the words', 'because the doctor asked her to', 'to make the visit shorter'], 'She believed her grandmother "deserved to be spared one more worry."'],
+      ['What structural choice does the author make in the fourth paragraph?', 'shifting from the past to the present, when Lina is an adult nurse', ['ending the story', 'introducing a flashback to Lina\'s grandmother\'s youth', 'switching to the grandmother\'s point of view'], '"Now Lina is a nurse" moves the story to the present.'],
+      ['What does Lina recognize in the boy\'s "pause"?', 'that he is deciding whether to soften the truth, as she once did', ['that he does not know the language well enough', 'that he is bored and wants to go home', 'that he is about to leave the room'], 'The pause mirrors her own childhood choice.'],
+      ['What does Lina\'s advice to the boy suggest about her view now?', 'Children should not carry the burden of interpreting medical news for their families.', ['Children make the best interpreters because they learn languages quickly.', 'Doctors should speak more slowly so that families understand them.', 'The boy did something wrong and should be more honest with his father.'], 'She tells him to ask for a professional interpreter and simply "be his son."'],
+      ['How does the story\'s structure develop its theme?', 'By pairing Lina\'s childhood with the boy\'s, it shows how a past burden shapes her compassion now.', ['By listing medical facts in order, it teaches readers how clinics work.', 'By ending with a surprise twist, it reveals the grandmother was a nurse.', 'By telling the story only from the doctor\'s view, it hides Lina\'s feelings.'], 'The parallel scenes connect her past to her present choice.']]}]}
+];
+
+/* ===================== K-12 Practice Center (k12.js) =====================
+   Grade-level practice for kindergarten to grade 12, inside the Family and Homeschool school.
+   Content: k12math.js + k12math2.js (K12M, generated problems) and k12ela.js + k12ela2.js (K12E: generated
+   items, banks and original reading passages). This file is the engine and the screens:
+     #k12                         hub: who is practicing, grade picker, the two courses, parent and teacher view
+     #k12/<grade>-<math|ela>      course home: every skill with stars and mastery, Continue
+     #k12/<course>/<skillId>      Learn it, then a practice set (hints, read aloud, Previous, results)
+     #k12/<course>/cert           printable Certificate of Completion (all skills mastered)
+   Progress stays on this device in S.k12 (and in the learner's own synced copy). Nothing is sent anywhere,
+   there is no chat, no groups and no AI here, so it is safe for children under 13.
+   A certificate of completion records finished McLearn practice only: it is never school credit, a grade
+   placement or an official record. */
+I.k12 = '<path d="M4 19V6a2 2 0 0 1 2-2h12v13H6a2 2 0 0 0-2 2zm0 0a2 2 0 0 0 2 2h12"/><path d="M9 8h5M9 11h3"/><path d="M15.5 14.5l1 1 2-2"/>';
+I.star = I.star || '<path d="M12 3l2.6 5.6 6.1.7-4.5 4.1 1.2 6L12 16.4 6.6 19.4l1.2-6L3.3 9.3l6.1-.7z"/>';
+NAV.push(['k12', 'K-12 practice']);
+
+const K12_GRADES = ['K', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12'];
+const K12_BANDS = [['Early grades', ['K', '1', '2']], ['Upper elementary', ['3', '4', '5']], ['Middle school', ['6', '7', '8']], ['High school', ['9', '10', '11', '12']]];
+const K12_MATHNAME = {'9':'Algebra I', '10':'Geometry', '11':'Algebra II', '12':'Precalculus and Statistics'};
+const k12GName = g => g === 'K' ? 'Kindergarten' : `Grade ${g}`;
+const k12Short = g => g === 'K' ? 'K' : g;
+const k12CName = (g, sub) => sub === 'math' ? `${k12GName(g)} Math${K12_MATHNAME[g] ? ': ' + K12_MATHNAME[g] : ''}` : `${k12GName(g)} ${+g >= 6 ? 'English Language Arts' : 'Reading and English'}`;
+const k12Skills = (g, sub) => ((sub === 'math' ? K12M : K12E)[g]) || [];
+const k12Parse = cid => { const m = /^(K|[1-9]|1[0-2])-(math|ela)$/.exec(cid || ''); return m ? {g:m[1], sub:m[2], cid} : null; };
+
+/* ---------- Progress store ---------- */
+function k12Store(){
+  if (!S.k12 || typeof S.k12 !== 'object') S.k12 = {};
+  const s = S.k12; s.p = s.p && typeof s.p === 'object' ? s.p : {}; s.grade = s.grade && typeof s.grade === 'object' ? s.grade : {}; s.names = s.names && typeof s.names === 'object' ? s.names : {};
+  if (!s.who) s.who = 'me'; return s;
+}
+const k12Kids = () => (S.home && Array.isArray(S.home.kids) ? S.home.kids : []).filter(k => k && k.id);
+const k12Who = () => { const s = k12Store(); if (s.who !== 'me' && !k12Kids().some(k => k.id === s.who)) s.who = 'me'; return s.who; };
+const k12WhoName = w => { const s = k12Store(); if (w === 'me') return s.names.me || S.name || ''; const k = k12Kids().find(x => x.id === w); return k ? k.name : ''; };
+function k12P(w){ const s = k12Store(); w = w || k12Who(); const p = s.p[w] = s.p[w] || {}; p.sk = p.sk || {}; p.done = p.done || {}; return p; }
+function k12Grade(w){ const s = k12Store(); w = w || k12Who(); if (s.grade[w] && K12_GRADES.includes(s.grade[w])) return s.grade[w];
+  const k = k12Kids().find(x => x.id === w); return k && K12_GRADES.includes(String(k.grade)) ? String(k.grade) : ''; }
+const k12Rec = (cid, id, w) => k12P(w).sk[cid + ':' + id] || null;
+const k12Mastered = (cid, id, w) => { const r = k12Rec(cid, id, w); return !!(r && r.best >= 80); };
+function k12CourseStat(g, sub, w){ const cid = `${g}-${sub}`, sk = k12Skills(g, sub); let m = 0, st = 0, tried = 0;
+  sk.forEach(x => { const r = k12Rec(cid, x.id, w); if (r) { tried++; st += r.stars || 0; if (r.best >= 80) m++; } });
+  return {cid, n:sk.length, m, st, tried, pct:sk.length ? Math.round(100 * m / sk.length) : 0, done:k12P(w).done[cid] || ''}; }
+const k12Next = (g, sub, w) => { const cid = `${g}-${sub}`; return k12Skills(g, sub).find(x => !k12Mastered(cid, x.id, w)) || null; };
+const k12Stars = n => `<span class="k12-stars" role="img" aria-label="${n} of 3 stars">${[1, 2, 3].map(i => `<i class="${i <= n ? 'on' : ''}">${ico('star')}</i>`).join('')}</span>`;
+
+/* ---------- Text helpers ---------- */
+const k12Html = s => String(s == null ? '' : s).replace(/<(?![a-zA-Z\/!])/g, '&lt;');
+const k12Plain = s => String(s == null ? '' : s).replace(/<[^>]+>/g, ' ').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+const k12Minus = s => String(s).replace(/(^|[\s(=,])-(?=\d|[a-z(])/gi, '$1−');
+/* Numeric value of an answer such as "−3", "1,200", "$4.50", "3/4", "2 1/2" or "45%"; NaN when it is not a number. */
+function k12Val(s){
+  let t = k12Plain(s).replace(/−/g, '-').replace(/[,$\s]/g, ' ').trim().replace(/\s+/g, ' ');
+  if (/%$/.test(t)) t = t.slice(0, -1).trim();
+  let m;
+  if ((m = /^(-?)(\d+) (\d+)\/(\d+)$/.exec(t))) return (m[1] ? -1 : 1) * (+m[2] + +m[3] / +m[4]);
+  t = t.replace(/ /g, '');
+  if ((m = /^(-?\d+(?:\.\d+)?)\/(-?\d+(?:\.\d+)?)$/.exec(t))) return +m[2] ? +m[1] / +m[2] : NaN;
+  return /^-?(\d+\.?\d*|\.\d+)$/.test(t) ? +t : NaN;
+}
+const k12Norm = s => k12Plain(s).toLowerCase().replace(/−/g, '-').replace(/[\s,$]/g, '').replace(/\.$/, '');
+function k12TypedOK(it, v){
+  const want = [it.ans].concat(it.alt || []);
+  return want.some(a => { const x = k12Val(a), y = k12Val(v); if (!isNaN(x) && !isNaN(y)) return Math.abs(x - y) < 1e-9 * Math.max(1, Math.abs(x)); return k12Norm(a) === k12Norm(v); });
+}
+/* Words a voice reads more naturally than symbols. */
+const k12Speak = s => k12Plain(s).replace(/×/g, ' times ').replace(/÷/g, ' divided by ').replace(/−/g, ' minus ').replace(/ - /g, ' minus ').replace(/=/g, ' equals ')
+  .replace(/≤/g, ' is less than or equal to ').replace(/≥/g, ' is greater than or equal to ').replace(/ < /g, ' is less than ').replace(/ > /g, ' is greater than ').replace(/≠/g, ' is not equal to ')
+  .replace(/π/g, ' pi ').replace(/√/g, ' square root of ').replace(/°/g, ' degrees').replace(/(\d)\/(\d)/g, '$1 over $2').replace(/_{2,}/g, ' blank ').replace(/\s+/g, ' ').trim();
+function k12Say(text){
+  if (!requireSound()) return;
+  if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') { toast('This device cannot read text aloud.'); return; }
+  startVoiceChannel();
+  const u = new SpeechSynthesisUtterance(text);
+  speechConfig(u, 'en-US', .9 * Math.max(.75, Math.min(1.5, +S.speechRate || 1)));
+  speechPlay(u);
+}
+
+/* ---------- Building a practice set ---------- */
+const k12Shuf = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+function k12Prep(raw, extra){
+  const it = Object.assign({}, raw, extra || {});
+  if (it.typed) { it.ans = String(it.ans); return it; }
+  const right = String(it.ch[0]), rv = k12Val(right), seen = new Set([right.trim()]), wrong = [];
+  it.ch.slice(1).forEach(c => { c = String(c); const n = c.trim(), v = k12Val(c);
+    if (!n || seen.has(n) || (!isNaN(rv) && !isNaN(v) && Math.abs(rv - v) < 1e-9)) return; seen.add(n); wrong.push(c); });
+  let ch = [right].concat(wrong.slice(0, 3));
+  if (!it.keep) ch = k12Shuf(ch);
+  it.ch = ch; it.a = ch.indexOf(right); return it;
+}
+function k12Set(sk){
+  const items = [];
+  if (sk.read) {
+    const ps = sk.read, k = Math.floor(Math.random() * ps.length), p = ps[k];
+    p.qs.forEach(q => items.push(k12Prep(kQ(q[0], q[1], q[2], q[3], {hint:'Look back at the passage. The answer, or the clues for it, are in the text.'}), {passage:p})));
+    if (items.length < 6 && ps.length > 1) { const p2 = ps[(k + 1) % ps.length]; p2.qs.forEach(q => items.push(k12Prep(kQ(q[0], q[1], q[2], q[3], {hint:'Look back at the passage. The answer, or the clues for it, are in the text.'}), {passage:p2}))); }
+    return items;
+  }
+  if (sk.bank) { k12Shuf(sk.bank).slice(0, 10).forEach(b => items.push(k12Prep(kQ(b[0], b[1], b[2], b[3])))); return items; }
+  const seen = new Set();
+  for (let t = 0; items.length < 10 && t < 60; t++) {
+    let q; try { q = sk.gen(); } catch (e) { console.error(e); continue; }
+    if (!q) continue; const key = k12Plain(q.q) + '|' + (q.typed ? q.ans : q.ch[0]) + '|' + (q.hear || '') + '|' + (q.pic || '').length;
+    if (seen.has(key) && t < 40) continue; seen.add(key); items.push(k12Prep(q));
+  }
+  return items;
+}
+
+/* ---------- Screens ---------- */
+let K12S = null; // the practice set in progress (kept in memory only)
+const k12Back = (href, label) => `<p class="small noprint"><a href="${href}">← ${esc(label)}</a></p>`;
+
+function k12WhoBar(){
+  const w = k12Who(), kids = k12Kids();
+  return `<div class="k12-who" role="radiogroup" aria-label="Who is practicing?"><span class="small muted">Who is practicing?</span>
+    <button class="k12-pill${w === 'me' ? ' on' : ''}" role="radio" aria-checked="${w === 'me'}" data-act="k12Who" data-w="me">${esc(k12WhoName('me') || 'Me')}</button>
+    ${kids.map(k => `<button class="k12-pill${w === k.id ? ' on' : ''}" role="radio" aria-checked="${w === k.id}" data-act="k12Who" data-w="${esc(k.id)}">${esc(k.name)}</button>`).join('')}
+    <a class="small" href="#homeschool">${kids.length ? 'Manage children' : 'Add a child (Homeschool)'}</a></div>`;
+}
+function k12CourseCard(g, sub){
+  const st = k12CourseStat(g, sub), nx = k12Next(g, sub), cid = st.cid;
+  return `<article class="k12-course k12-${sub}"><div class="k12-cicon" aria-hidden="true">${sub === 'math' ? '<b>123</b>' : '<b>Abc</b>'}</div>
+    <div class="k12-cbody"><h3><a href="#k12/${cid}">${esc(k12CName(g, sub))}</a></h3>
+    <p class="small muted">${st.n} skills · ${st.m} mastered${st.st ? ` · ${st.st} stars` : ''}</p>${meter(st.pct)}
+    <div class="row">${st.done ? `<a class="btn sm" href="#k12/${cid}/cert">${ico('star')} View certificate</a>` : nx ? `<a class="btn sm" href="#k12/${cid}/${nx.id}">${st.tried ? 'Continue' : 'Start'}: ${esc(nx.t)}</a>` : ''}<a class="btn sm quiet" href="#k12/${cid}">All skills</a></div></div></article>`;
+}
+V.k12 = () => {
+  const w = k12Who(), g = k12Grade(w), nm = k12WhoName(w);
+  const started = K12_GRADES.flatMap(x => ['math', 'ela'].map(sub => [x, sub])).filter(([x, sub]) => x !== g && k12CourseStat(x, sub).tried);
+  return `<div class="k12" data-ct>
+  <header class="pagehead"><h1 tabindex="-1">${ico('k12')} K-12 Practice</h1>
+    <p class="lead muted">Math and reading practice for every grade, kindergarten to grade 12. Pick a grade, pick a skill, and practice with hints, pictures and read-aloud. Earn stars, master every skill, and finish the course for a certificate of completion.</p></header>
+  <section class="band">${k12WhoBar()}</section>
+  <section class="band" aria-labelledby="k12g"><h2 id="k12g" class="h3">${nm ? `Which grade is ${esc(nm)} in?` : 'Choose a grade'}</h2>
+    <div class="k12-bands">${K12_BANDS.map(([label, gs]) => `<div class="k12-band"><span class="small muted">${label}</span><div class="k12-grades" role="radiogroup" aria-label="${label}">${gs.map(x => `<button class="k12-grade${x === g ? ' on' : ''}" role="radio" aria-checked="${x === g}" data-act="k12Grade" data-g="${x}" aria-label="${k12GName(x)}"><b>${k12Short(x)}</b><small>${x === 'K' ? 'Kinder' : 'Grade'}</small></button>`).join('')}</div></div>`).join('')}</div>
+    <p class="small muted">Practice any grade at any time: go back to review, or move ahead for a challenge.</p></section>
+  ${g ? `<section class="band" aria-labelledby="k12c"><h2 id="k12c" class="h3">${esc(k12GName(g))} courses</h2><div class="k12-courses">${k12CourseCard(g, 'math')}${k12CourseCard(g, 'ela')}</div>
+    <p class="small muted k12-soon">Coming next: science (NGSS), social studies, and learning games for each grade.</p></section>` : ''}
+  ${started.length ? `<section class="band" aria-labelledby="k12o"><h2 id="k12o" class="h3">Other courses ${nm ? esc(nm) + ' has' : 'you have'} started</h2><div class="k12-courses">${started.map(([x, sub]) => k12CourseCard(x, sub)).join('')}</div></section>` : ''}
+  <section class="band k12-parent" aria-labelledby="k12pv"><h2 id="k12pv" class="h3">For parents and teachers</h2>
+    ${k12ParentTable()}
+    <ul class="k12-notes">
+      <li><b>Standards.</b> Each skill shows its Common Core code (math and English language arts). States set their own standards and many use their own names and order, so your state's grade-level list may differ. <a href="#mystate">See your state's page</a>.</li>
+      <li><b>Homeschool.</b> Add each child once in <a href="#homeschool">Homeschool</a>, then pick them above. Each child keeps their own stars, mastery and certificates. Log practice time in the child's homeschool record.</li>
+      <li><b>Mastery.</b> A skill is mastered at 80% or better on a practice set. Problems change every time, so practicing again is real practice, not memorizing.</li>
+      <li><b>Certificates.</b> When every skill in a course is mastered, McLearn Media gives a printable certificate of completion. It shows the practice was finished; it is not school credit, a grade placement or an official record, and McLearn Media is not an accredited school.</li>
+      <li><b>Safe for kids.</b> No chat, no groups, no ads and no AI in K-12 Practice. Progress stays on this device (and your own account copy if you sync).</li>
+    </ul></section>
+  </div>`;
+};
+function k12ParentTable(){
+  const who = [['me', k12WhoName('me') || 'Me']].concat(k12Kids().map(k => [k.id, k.name]));
+  const rows = [];
+  who.forEach(([w, n]) => K12_GRADES.forEach(g => ['math', 'ela'].forEach(sub => { const st = k12CourseStat(g, sub, w); if (!st.tried) return;
+    const last = Object.entries(k12P(w).sk).filter(([k]) => k.startsWith(st.cid + ':')).map(([, r]) => r.date || '').sort().pop() || '';
+    rows.push(`<tr><td>${esc(n)}</td><td><a href="#k12/${st.cid}">${esc(k12CName(g, sub))}</a></td><td>${st.m} of ${st.n}</td><td>${last ? esc(new Date(last).toLocaleDateString()) : ''}</td><td>${st.done ? `<a href="#k12/${st.cid}/cert">Earned</a>` : ''}</td></tr>`); })));
+  return rows.length ? `<div class="k12-tablewrap"><table class="k12-table"><caption class="sr">Practice progress by learner</caption><thead><tr><th scope="col">Learner</th><th scope="col">Course</th><th scope="col">Skills mastered</th><th scope="col">Last practice</th><th scope="col">Certificate</th></tr></thead><tbody>${rows.join('')}</tbody></table></div>`
+    : `<p class="small muted">Progress for each learner shows here once they finish a practice set.</p>`;
+}
+A.k12Who = b => { k12Store().who = b.dataset.w; K12S = null; save(); redraw(); };
+A.k12Grade = b => { const s = k12Store(); s.grade[k12Who()] = b.dataset.g; save(); redraw(); const c = $('#k12c'); if (c) c.scrollIntoView({block:'nearest'}); };
+
+PV.k12 = arg => {
+  const [cid, sid] = String(arg).split('/'), c = k12Parse(cid);
+  if (!c) return V.notFound('k12/' + arg);
+  if (sid === 'cert') return k12Cert(c);
+  if (sid) { const sk = k12Skills(c.g, c.sub).find(x => x.id === sid); return sk ? k12SkillView(c, sk) : V.notFound('k12/' + arg); }
+  return k12CourseView(c);
+};
+function k12CourseView(c){
+  const w = k12Who(), st = k12CourseStat(c.g, c.sub), nx = k12Next(c.g, c.sub), nm = k12WhoName(w);
+  return `<div class="k12" data-ct>${k12Back('#k12', 'K-12 Practice')}
+  <header class="pagehead"><h1 tabindex="-1">${esc(k12CName(c.g, c.sub))}</h1>
+    <p class="lead muted">${st.n} skills${nm ? ` · practicing: <b>${esc(nm)}</b>` : ''}. Learn each skill, then practice until you reach 80% or better to master it.</p></header>
+  <section class="band k12-sum"><div class="k12-sumrow"><div>${typeof ring === 'function' ? ring(st.pct, 'mastered') : ''}</div><div><p><b>${st.m} of ${st.n}</b> skills mastered · <b>${st.st}</b> of ${st.n * 3} stars</p>${meter(st.pct)}
+    <div class="row">${nx ? `<a class="btn" href="#k12/${c.cid}/${nx.id}">${st.tried ? 'Continue' : 'Start'}: ${esc(nx.t)}</a>` : `<a class="btn" href="#k12/${c.cid}/cert">${ico('star')} View your certificate</a>`}</div>
+    ${nx ? `<p class="small muted">Master all ${st.n} skills to earn your McLearn Media certificate of completion.</p>` : ''}</div></div></section>
+  <section class="band" aria-labelledby="k12sk"><h2 id="k12sk" class="h3">Skills</h2><ol class="k12-skills">${k12Skills(c.g, c.sub).map((x, i) => { const r = k12Rec(c.cid, x.id);
+    return `<li class="${r && r.best >= 80 ? 'ok' : ''}"><span class="k12-n" aria-hidden="true">${i + 1}</span><div class="k12-st"><a href="#k12/${c.cid}/${x.id}">${esc(x.t)}</a><small class="muted">${esc(x.std)}${r ? ` · best ${r.best}%` : ''}${r && r.best >= 80 ? ' · mastered' : ''}</small></div>${k12Stars(r ? r.stars : 0)}</li>`; }).join('')}</ol></section>
+  <p class="small muted">Standards codes are Common Core State Standards${c.sub === 'math' ? ' for Mathematics' : ' for English Language Arts'}. Your state may use its own standards. <a href="#mystate">My state</a></p>
+  </div>`;
+}
+function k12SkillView(c, sk){
+  const list = k12Skills(c.g, c.sub), i = list.indexOf(sk), r = k12Rec(c.cid, sk.id), key = c.cid + '/' + sk.id;
+  const head = `${k12Back('#k12/' + c.cid, k12CName(c.g, c.sub))}`;
+  if (K12S && K12S.key === key) return `<div class="k12" data-ct>${head}${k12Run(c, sk)}</div>`;
+  return `<div class="k12" data-ct>${head}
+  <header class="pagehead"><p class="small muted">Skill ${i + 1} of ${list.length} · ${esc(sk.std)}</p><h1 tabindex="-1">${esc(sk.t)}</h1></header>
+  <section class="band k12-learn" aria-labelledby="k12l"><div class="row" style="justify-content:space-between"><h2 id="k12l" class="h3">Learn it</h2><button class="btn sm quiet" data-act="k12Read" data-t="${esc(k12Speak(sk.learn + ' Example: ' + (sk.ex || '')))}">${ico('speaker')} Read aloud</button></div>
+    <p class="k12-big">${k12Html(sk.learn)}</p>${sk.ex ? `<div class="k12-ex"><b>Example</b><p>${k12Html(sk.ex)}</p></div>` : ''}</section>
+  <section class="band"><div class="row k12-go"><button class="btn st-big" data-act="k12Start" data-k="${esc(key)}">${ico('play')}<span>${r ? 'Practice again' : 'Start practice'}</span></button>
+    ${r ? `<span class="small muted">Best ${r.best}% · ${r.tries} set${r.tries === 1 ? '' : 's'} done ${k12Stars(r.stars)}</span>` : `<span class="small muted">${sk.read ? 'Read a short passage and answer the questions' : '10 questions'}. Use a hint any time.</span>`}</div></section>
+  <nav class="row k12-pn noprint" aria-label="Other skills">${i > 0 ? `<a class="btn quiet sm" href="#k12/${c.cid}/${list[i - 1].id}">← ${esc(list[i - 1].t)}</a>` : ''}${i < list.length - 1 ? `<a class="btn quiet sm" href="#k12/${c.cid}/${list[i + 1].id}">${esc(list[i + 1].t)} →</a>` : ''}</nav>
+  </div>`;
+}
+A.k12Read = b => k12Say(b.dataset.t);
+A.k12Start = b => { const [cid, sid] = b.dataset.k.split('/'), c = k12Parse(cid), sk = c && k12Skills(c.g, c.sub).find(x => x.id === sid); if (!sk) return;
+  const items = k12Set(sk); if (!items.length) { toast('This practice set could not be made. Please try again.'); return; }
+  K12S = {key:b.dataset.k, cid, sid, items, i:0, view:null, picks:[], ok:[], hints:[], typed:'', show:false, done:false};
+  redraw(); k12Focus(); };
+const k12Focus = () => setTimeout(() => { const h = $('#main .k12-q h2, #main .k12-res h2'); if (h) { h.setAttribute('tabindex', '-1'); h.focus({preventScroll:false}); } }, 20);
+
+function k12Run(c, sk){
+  const T = K12S, n = T.items.length;
+  if (T.done && T.view == null) return k12Results(c, sk);
+  const k = T.view != null ? T.view : T.i, it = T.items[k], ans = T.picks[k] != null, ro = T.view != null;
+  const score = T.ok.filter(Boolean).length;
+  const pass = it.passage ? `<details class="passage k12-passage" ${k === 0 || !ans ? 'open' : ''}><summary><b>${esc(it.passage.title)}</b> <span class="small muted">(passage)</span></summary>
+    <div class="k12-ptext">${it.passage.text.split('\n').map(p => `<p>${k12Html(p)}</p>`).join('')}</div>
+    <button class="btn sm quiet" data-act="k12Read" data-t="${esc(k12Speak(it.passage.title + '. ' + it.passage.text))}">${ico('speaker')} Read the passage aloud</button></details>` : '';
+  const sayQ = it.hear ? '' : k12Speak((it.say || it.q) + (it.typed ? '' : '. ' + it.ch.map((x, j) => 'ABCD'[j] + ': ' + k12Plain(x)).join('. ')));
+  let body;
+  if (it.typed) {
+    const v = ans ? T.picks[k] : T.typed;
+    body = `<form class="row k12-type" data-k12form="1"><label for="k12In">Your answer</label><input id="k12In" name="v" inputmode="${/[a-z]/i.test(it.ans) ? 'text' : 'decimal'}" autocomplete="off" spellcheck="false" maxlength="40" value="${esc(v || '')}" ${ans ? 'disabled' : ''}><button class="btn" ${ans ? 'disabled' : ''}>Check</button></form>
+      <p class="tiny muted">Type a number. Use - or − for negative numbers and / for fractions, like 3/4.</p>`;
+  } else {
+    body = `<div class="opts k12-opts" role="group" aria-label="Answer choices">${it.ch.map((x, j) => { const cls = ans ? (j === it.a ? 'right' : j === T.picks[k] ? 'wrong' : '') : '';
+      return `<button class="opt ${cls}" data-act="k12Pick" data-j="${j}" ${ans ? 'disabled' : ''}><span class="k">${'ABCD'[j]}</span><span>${k12Html(x)}</span></button>`; }).join('')}</div>`;
+  }
+  const ok = T.ok[k], rightTxt = it.typed ? k12Minus(it.ans) : k12Plain(it.ch[it.a]);
+  return `<div class="band qbox k12-q">
+    <div class="row" style="justify-content:space-between"><span class="muted small">${esc(sk.t)} · Question ${k + 1} of ${n}${ro ? ' · looking back' : ''}</span><span class="muted small">${score} correct so far</span></div>
+    ${meter(Math.round(100 * T.picks.filter(x => x != null).length / n))}
+    ${pass}
+    ${it.pic ? `<div class="k12-pic">${it.pic}</div>` : ''}
+    ${it.hear ? `<div class="k12-hear"><button class="btn" data-act="k12Read" data-t="${esc(it.hear)}">${ico('speaker')} Hear the word</button>${T.show || ans ? ` <span class="k12-shown">The word is <b>${esc(it.hear)}</b></span>` : ` <button class="btn sm quiet" data-act="k12Show">I can't hear it: show the word</button>`}</div>` : ''}
+    <h2 class="k12-qt">${k12Html(it.q)}</h2>
+    ${sayQ ? `<button class="btn sm quiet k12-say" data-act="k12Read" data-t="${esc(sayQ)}">${ico('speaker')} Read the question aloud</button>` : ''}
+    ${body}
+    ${!ans ? `<div class="k12-hint">${T.hints[k] ? `<p class="fb k12-hinttext" role="status"><b>Hint:</b> ${k12Html(it.hint || 'Read the question again slowly. Cross out the choices you know are wrong.')}</p>` : `<button class="btn sm ghost" data-act="k12Hint">Show a hint</button>`}</div>` : ''}
+    ${ans ? `<div class="fb ${ok ? 'good' : 'bad'}" role="status"><b>${ok ? ['Correct!', 'Great job!', 'You got it!', 'Nice work!'][k % 4] : 'Not quite.'}</b> ${ok ? '' : `The answer is <b>${k12Html(rightTxt)}</b>${/[.!?]$/.test(rightTxt) ? '' : '.'}`}${it.why ? `<p style="margin:8px 0 0">${k12Html(it.why)}</p>` : ''}</div>` : ''}
+    <div class="row k12-nav">
+      <button type="button" class="btn quiet" data-act="k12Prev" data-qb="prev" ${k === 0 ? 'disabled' : ''}>Previous</button>
+      ${ro ? `<button type="button" class="btn" data-act="k12Fwd" data-qb="next">${k + 1 >= (T.done ? n : T.i) ? (T.done ? 'Back to results' : 'Back to my question') : 'Next'}</button>`
+        : ans ? `<button class="btn" data-act="k12Next" id="k12next" data-qb="next">${k + 1 === n ? 'See my results' : 'Next question'}</button>` : ''}
+      <a class="btn ghost sm" href="#k12/${c.cid}" data-act="k12Quit">Stop</a></div>
+    <p class="tiny muted kbd">Tip: on a keyboard, press A, B, C or D to answer, P for previous and N for next.</p>
+  </div>`;
+}
+function k12Answer(ok, pick){
+  const T = K12S; if (!T || T.done || T.view != null || T.picks[T.i] != null) return;
+  T.picks[T.i] = pick; T.ok[T.i] = ok; T.show = false; redraw();
+  setTimeout(() => { const nx = $('#k12next'); if (nx) nx.focus(); }, 30);
+}
+A.k12Pick = b => { const T = K12S; if (!T) return; const it = T.items[T.i]; k12Answer(+b.dataset.j === it.a, +b.dataset.j); };
+A.k12Hint = () => { const T = K12S; if (!T) return; T.hints[T.view != null ? T.view : T.i] = 1; redraw(); };
+A.k12Show = () => { if (K12S) { K12S.show = true; redraw(); } };
+A.k12Prev = () => { const T = K12S; if (!T) return; const k = T.view != null ? T.view : (T.done ? T.items.length : T.i); if (k <= 0) return; T.view = k - 1; redraw(); k12Focus(); };
+A.k12Fwd = () => { const T = K12S; if (!T || T.view == null) return; const lim = T.done ? T.items.length : T.i; T.view = T.view + 1 >= lim ? null : T.view + 1; redraw(); k12Focus(); };
+A.k12Quit = b => { K12S = null; const h = b && b.getAttribute && b.getAttribute('href'); if (h) location.hash = h; };
+A.k12Next = () => { const T = K12S; if (!T || T.picks[T.i] == null) return; T.typed = '';
+  if (T.i + 1 >= T.items.length) { T.done = true; k12Finish(); } else T.i++;
+  redraw(); k12Focus(); };
+A.k12Again = () => { const T = K12S; if (!T) return; A.k12Start({dataset:{k:T.key}}); };
+A.k12Review = b => { const T = K12S; if (!T) return; T.view = +b.dataset.k; redraw(); k12Focus(); };
+document.addEventListener('submit', e => {
+  const f = e.target; if (!f.dataset || !f.dataset.k12form) return; e.preventDefault();
+  const T = K12S; if (!T || T.done) return; const it = T.items[T.i], v = String(new FormData(f).get('v') || '').trim();
+  if (!v) { toast('Type an answer first.'); return; }
+  k12Answer(k12TypedOK(it, v), v);
+});
+document.addEventListener('input', e => { if (e.target && e.target.id === 'k12In' && K12S) K12S.typed = e.target.value; });
+document.addEventListener('keydown', e => {
+  if (!location.hash.startsWith('#k12/') || !K12S || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName) || e.ctrlKey || e.metaKey || e.altKey || document.querySelector('.modal')) return;
+  const key = e.key.toLowerCase(), n = 'abcd'.indexOf(key);
+  const b = n >= 0 ? document.querySelectorAll('#main .k12-opts .opt')[n] : key === 'p' ? $('#main [data-qb=prev]') : key === 'n' ? $('#main [data-qb=next]') : null;
+  if (b && !b.disabled) { e.preventDefault(); b.click(); }
+});
+
+function k12Finish(){
+  const T = K12S, c = k12Parse(T.cid), sk = k12Skills(c.g, c.sub).find(x => x.id === T.sid), n = T.items.length, sc = T.ok.filter(Boolean).length, p = Math.round(100 * sc / n);
+  const stars = p === 100 ? 3 : p >= 80 ? 2 : 1, w = k12Who(), P = k12P(w), key = T.cid + ':' + T.sid, r = P.sk[key] || {best:0, stars:0, tries:0};
+  const was = r.best >= 80;
+  P.sk[key] = {best:Math.max(r.best, p), stars:Math.max(r.stars, stars), tries:r.tries + 1, last:p, date:new Date().toISOString()};
+  T.result = {p, sc, n, stars, newMaster:!was && p >= 80};
+  const st = k12CourseStat(c.g, c.sub, w);
+  if (st.m === st.n && !P.done[T.cid]) { P.done[T.cid] = new Date().toISOString(); T.result.cert = true;
+    log(`Earned a McLearn Media certificate of completion: ${k12CName(c.g, c.sub)}${k12WhoName(w) ? ' (' + k12WhoName(w) + ')' : ''}`); }
+  else log(`K-12 practice: ${sk ? sk.t : T.sid} (${k12CName(c.g, c.sub)}) ${p}%`);
+  save();
+}
+function k12Results(c, sk){
+  const T = K12S, R = T.result || {p:0, sc:0, n:T.items.length, stars:1}, list = k12Skills(c.g, c.sub), nx = k12Next(c.g, c.sub);
+  const msg = R.p === 100 ? 'Perfect score! You mastered this skill.' : R.p >= 80 ? 'Great work! You mastered this skill.' : R.p >= 50 ? 'Good try. Look at the ones you missed, then practice again to reach 80%.' : 'Keep going. Read Learn it again, use the hints, and try another set.';
+  return `<div class="band qbox k12-res">${R.cert ? `<div class="k12-cert-note" role="status"><b>${ico('star')} You finished the whole course!</b> Every skill is mastered. <a class="btn sm" href="#k12/${c.cid}/cert">Get your certificate of completion</a></div>` : ''}
+    <h2>Practice set complete</h2><p class="muted">${esc(sk.t)}</p>
+    <div class="k12-resrow"><div class="score">${R.sc}/${R.n}</div>${k12Stars(R.stars)}</div>
+    <p>${R.p}% correct. ${msg}</p>
+    <div class="row"><button class="btn${R.p >= 80 ? ' quiet' : ''}" data-act="k12Again">Practice again</button>${nx && nx.id !== sk.id ? `<a class="btn${R.p >= 80 ? '' : ' quiet'}" href="#k12/${c.cid}/${nx.id}" data-act="k12Quit">Next skill: ${esc(nx.t)}</a>` : ''}<a class="btn ghost" href="#k12/${c.cid}" data-act="k12Quit">Back to the course</a></div>
+    <h3 class="h4" style="margin-top:18px">Go back through every question</h3>
+    <ol class="k12-revlist">${T.items.map((it, k) => `<li class="${T.ok[k] ? 'ok' : 'no'}"><button class="linkbtn" data-act="k12Review" data-k="${k}"><span class="k12-mark" aria-hidden="true">${T.ok[k] ? '✓' : '✗'}</span> ${esc(k12Plain(it.hear ? 'Sight word: ' + it.hear : it.q).slice(0, 110))}</button> <span class="sr">${T.ok[k] ? 'correct' : 'missed'}</span></li>`).join('')}</ol>
+  </div>`;
+}
+
+/* ---------- Certificate of completion ---------- */
+function k12Cert(c){
+  const w = k12Who(), st = k12CourseStat(c.g, c.sub, w), nm = k12WhoName(w);
+  if (!st.done) {
+    const left = k12Skills(c.g, c.sub).filter(x => !k12Mastered(c.cid, x.id, w));
+    return `<div class="k12" data-ct>${k12Back('#k12/' + c.cid, k12CName(c.g, c.sub))}<section class="band"><h1 tabindex="-1">Certificate of completion</h1>
+      <p>Master every skill in ${esc(k12CName(c.g, c.sub))} (80% or better) to earn your McLearn Media certificate of completion. ${st.m} of ${st.n} done, ${left.length} to go:</p>
+      <ul>${left.map(x => `<li><a href="#k12/${c.cid}/${x.id}">${esc(x.t)}</a></li>`).join('')}</ul></section></div>`;
+  }
+  const d = new Date(st.done), date = d.toLocaleDateString('en-US', {year:'numeric', month:'long', day:'numeric'}), code = 'K12-' + c.cid.toUpperCase() + '-' + st.done.slice(0, 10).replace(/-/g, '');
+  return `<div class="k12" data-ct>${k12Back('#k12/' + c.cid, k12CName(c.g, c.sub))}
+  <div class="row noprint k12-certbar"><h1 tabindex="-1" class="h3" style="margin:0">Your certificate</h1><button class="btn" data-act="print">Print or save as PDF</button></div>
+  ${w === 'me' ? `<form class="row noprint k12-namef" data-k12name="1"><label for="k12nm">Name on the certificate</label><input id="k12nm" name="n" maxlength="60" value="${esc(nm)}" autocomplete="name"><button class="btn quiet sm">Save name</button></form>` : `<p class="small muted noprint">The name comes from this child's profile in <a href="#homeschool">Homeschool</a>.</p>`}
+  <article class="k12-cert" aria-label="Certificate of completion">
+    <div class="k12-cert-in">
+      <p class="k12-cert-brand">McLearn Media · Learning Headquarters</p>
+      <h2 class="k12-cert-title">Certificate of Completion</h2>
+      <p class="k12-cert-small">This certificate is presented to</p>
+      <p class="k12-cert-name">${esc(nm || 'Learner')}</p>
+      <p class="k12-cert-small">for completing the McLearn K-12 Practice course</p>
+      <p class="k12-cert-course">${esc(k12CName(c.g, c.sub))}</p>
+      <p class="k12-cert-small">by mastering all ${st.n} skills with a score of 80% or better on each, earning ${st.st} of ${st.n * 3} stars.</p>
+      <div class="k12-cert-foot"><div><b>${esc(date)}</b><small>Date completed</small></div><div><b>${esc(code)}</b><small>Certificate number</small></div><div><b>McLearn Media</b><small>Learning Headquarters</small></div></div>
+      <p class="k12-cert-disc">A record of finished practice in McLearn Media's K-12 Practice Center. It is not school credit, a grade placement, a report card or an official record, and McLearn Media is not an accredited school. Skills follow the Common Core State Standards as a reference.</p>
+    </div></article>
+  <section class="band noprint"><h2 class="h4">Skills mastered</h2><ol class="k12-certlist">${k12Skills(c.g, c.sub).map(x => { const r = k12Rec(c.cid, x.id, w); return `<li>${esc(x.t)} <small class="muted">(${esc(x.std)}, best ${r ? r.best : 0}%)</small></li>`; }).join('')}</ol></section>
+  </div>`;
+}
+document.addEventListener('submit', e => {
+  const f = e.target; if (!f.dataset || !f.dataset.k12name) return; e.preventDefault();
+  const s = k12Store(); s.names.me = String(new FormData(f).get('n') || '').trim().slice(0, 60); save(); redraw(); toast('Name saved.');
+});
+/* Test hook, used by tests/run33-k12.js only (?k12test): exposes the engine's names on window. */
+if (/[?&]k12test\b/.test(location.search)) {
+  const T = {K12_GRADES, k12Skills, k12Set, k12TypedOK, k12Norm, k12P, PV, save, hsSet};
+  Object.keys(T).forEach(k => { window[k] = T[k]; });
+  Object.defineProperty(window, 'K12S', {get:() => K12S, set:v => { K12S = v; }, configurable:true});
+  Object.defineProperty(window, 'S', {get:() => S, configurable:true});
+}
+
 /* ===================== Plans and the free trial (plans.js, plans.css) =====================
    A "reverse trial": every learner gets 14 days of All-Access free, with no card and no sign-up. Then they drop to
    the Free plan. Lessons, practice, notes, scores and progress are NEVER locked. Only the All-Access extras listed in
@@ -15671,7 +17808,7 @@ AFTER.push(()=>{const m=location.hash.match(/^#course-(.+)$/),c=m&&bySlug(m[1]),
 
 /* ===================== Boot ===================== */
 /* Five learner areas, then a separate instructor workspace (collapsed unless you are in it). */
-const NAVG = [['Home', ['home','enroll','schedule','coach','counselor','break','goodbye']], ['Learn', ['explore','academic','original','finance','languages','moneytools','aidfinder','pathway','mystate','homeschool','professor','packs']],
+const NAVG = [['Home', ['home','enroll','schedule','coach','counselor','break','goodbye']], ['Learn', ['explore','academic','original','finance','languages','moneytools','aidfinder','pathway','mystate','homeschool','k12','professor','packs']],
   ['Practice', ['practice','games','reading','review','roadmap','tutor','insights','testday']], ['My progress', ['learning','record','portfolio','achievements','rewards','groups']],
   ['My account', ['account','plans','preferences','help','request','privacy','terms']]];
 const NAVX = ['Instructor workspace', ['instructor','studio','classkit','school']];

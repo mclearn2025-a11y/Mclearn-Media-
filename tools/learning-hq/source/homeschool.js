@@ -64,10 +64,10 @@ const HS_MAP = {
 };
 /* What a complete K-12 home school needs that McLearn does not offer yet. */
 const HS_GAPS = [
-  ['Pre-K to grade 5', 'Phonics and early reading, handwriting, spelling, elementary math, science, social studies, art and music for young children. (Parents can learn how to teach reading in Foundations of Reading 890 and Teaching Reading 5205.)'],
-  ['Grades 6 to 8', 'Middle school English, math (through pre-algebra), life, earth and physical science, U.S. and world history, civics and Mississippi studies.'],
-  ['High school English', 'English I to IV: literature, composition, grammar and research writing. (Writing and Publishing covers a writing elective.)'],
-  ['High school math', 'Algebra I, Geometry, Algebra II, and an advanced course such as precalculus or statistics. (ACT and SAT math review the skills but are not full courses.)'],
+  ['Pre-K to grade 5', 'Phonics and early reading, handwriting, spelling, elementary math, science, social studies, art and music for young children. (McLearn\'s K-12 Practice now gives reading and math practice for these grades, but not full teaching lessons, science or social studies yet. Parents can learn how to teach reading in Foundations of Reading 890 and Teaching Reading 5205.)'],
+  ['Grades 6 to 8', 'Middle school English, math (through pre-algebra), life, earth and physical science, U.S. and world history, civics and state studies. (K-12 Practice covers math and English practice for grades 6 to 8.)'],
+  ['High school English', 'English I to IV: literature, composition, grammar and research writing. (Writing and Publishing covers a writing elective. K-12 Practice has grammar, vocabulary and reading practice for grades 9 to 12.)'],
+  ['High school math', 'Algebra I, Geometry, Algebra II, and an advanced course such as precalculus or statistics. (ACT and SAT math review the skills, and K-12 Practice has practice sets for each of these courses, but they are not full courses yet.)'],
   ['High school science', 'Biology, chemistry, physical science or physics, with lab work.'],
   ['High school social studies', 'U.S. history, world history, U.S. government, economics and Mississippi studies. (McLearn\'s Black History course covers part of this.)'],
   ['World languages', 'Two years of one language, such as Spanish.'],
@@ -119,6 +119,7 @@ V.homeschool = () => { const h = hsSet(), sc = h.school, lk = hsLocked();
   return `<h1 tabindex="-1">Homeschool</h1><p class="muted reading">Run your home school with McLearn: a weekly plan for each child, a quick daily log for attendance and hours, grades, work samples, printable worksheets with a parent-only answer key, report cards and a high school transcript. Free, and kept on this device.</p>
   <div class="note"><b>Not legal advice.</b> McLearn Media helps you plan and keep records. Home school rules are set by each state. ${sc.state === 'Mississippi' ? 'See <a href="#homelaw">Mississippi home school rules</a> for what the law asks, with official sources.' : 'Check your state\'s department of education for its current rules.'} McLearn Media is not a school, and its records are not accredited.</div>
   ${hsPinBox()}
+  ${V.k12 ? `<section class="sec band k12-hs"><h2>K-12 Practice</h2><p class="small">Math and reading practice for every grade, K to 12, with hints, read-aloud and a certificate of completion for each finished course. Each child you add below gets their own progress.</p><div class="row"><a class="btn" href="#k12">Open K-12 Practice</a></div></section>` : ''}
   <section class="sec band"><div class="sech"><div><h2>Your children</h2><p class="small muted">Use a first name or nickname. No birth dates or addresses are needed here.</p></div></div>
   ${h.kids.length ? `<div class="grid">${h.kids.map(k => { const d = hsDays(k), avg = hsAvg(k);
     return `<article class="card"><h3><a href="#hs/${esc(k.id)}">${esc(k.name)}</a></h3><p class="small muted">${esc(hsGradeName(k.grade))} · ${k.subjects.length} subject${k.subjects.length === 1 ? '' : 's'}</p>

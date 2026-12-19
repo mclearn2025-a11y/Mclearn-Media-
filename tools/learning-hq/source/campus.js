@@ -44,7 +44,7 @@ const SCHOOLS = [
   {id:'family', icon:'family', tint:'s-fam', name:['Family and Homeschool', 'Familia y educación en casa'],
     blurb:['Plan a homeschool year, keep records and choose courses for the whole family.', 'Planifica un año de educación en casa, lleva registros y elige cursos para toda la familia.'],
     ids:[], picks:['money_basics', 'black_history', 'autism', 'publishing'],
-    tools:[['homeschool', 'Homeschool'], ['homelaw', 'Homeschool rules by state'], ['homecover', 'Homeschool subjects and gaps'], ['packs', 'Study packs']]}
+    tools:[['k12', 'K-12 practice'], ['homeschool', 'Homeschool'], ['homelaw', 'Homeschool rules by state'], ['homecover', 'Homeschool subjects and gaps'], ['packs', 'Study packs']]}
 ];
 const SCH_DEFAULT = {academic:'prep', original:'humanities', finance:'business'};
 const schName = s => tx(s.name[0], s.name[1]), schBlurb = s => tx(s.blurb[0], s.blurb[1]);
