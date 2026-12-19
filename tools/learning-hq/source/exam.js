@@ -158,6 +158,16 @@ const EXAMS = {
       ['U.S. Postal Service careers', 'https://about.usps.com/careers/', 'Apply for Postal Service jobs; many entry-level jobs then send a Virtual Entry Assessment link (474, 475, 476 or 477).'],
       ['USA.gov: state and local government websites', 'https://www.usa.gov/states', 'Find your state, county and city governments. Their human resources or civil service pages post local exam announcements.']],
     note:'No single civil service exam exists. Federal agencies, the Postal Service, every state and many counties and cities write or buy their own tests with their own subjects, length, time limits and passing points. This practice exam is a McLearn general format built from the subjects announcements commonly name: 100 questions in 150 minutes. It is not any agency\'s test, and your score here is not an official score. See Government jobs in my state (#govjobs) for your own state\'s official site.'},
+  tech_plus:{name:'CompTIA Tech+ (FC0-U71) style practice exam', scale:'CompTIA reports Tech+ on a scale of 100 to 900', pass:'CompTIA lists a passing score of 650 on the 100 to 900 scale. McLearn shows a percent correct only, which is an estimate and not a CompTIA score.',
+    sections:[{name:'Tech+ practice exam', count:70, minutes:60, cats:[
+      ['IT Concepts and Terminology', 9, ['IT Concepts and Terminology']],
+      ['Infrastructure', 17, ['Infrastructure']],
+      ['Applications and Software', 13, ['Applications and Software']],
+      ['Software Development Concepts', 9, ['Software Development Concepts']],
+      ['Data and Database Fundamentals', 9, ['Data and Database Fundamentals']],
+      ['Security', 13, ['Security']]]}],
+    official:[['CompTIA Tech+ certification', 'https://www.comptia.org/en-us/certifications/tech/', 'The official exam objectives, current exam code, price and how to schedule with Pearson VUE. Check here before you book: details change.']],
+    note:'Built on the CompTIA Tech+ FC0-U71 exam objectives as described publicly: up to 70 questions in 60 minutes, with six domains weighted about 13%, 24%, 18%, 13%, 13% and 19%. The real exam can include performance-based tasks that this practice can\'t copy. McLearn is independent and is not affiliated with or endorsed by CompTIA.'},
   cna:{name:'Nurse aide (CNA) written exam, NNAAP-style', scale:'Most states report pass or fail for the written (or oral) exam and the skills evaluation separately', pass:'Each state and its testing company set the passing standard, and you must pass both the knowledge exam and the skills evaluation to be listed on the nurse aide registry. Check your state\'s candidate handbook.',
     sections:[{name:'Written exam', count:70, minutes:120, cats:[
       ['Physical Care: Activities of Daily Living', 15, ['Activities of Daily Living']],

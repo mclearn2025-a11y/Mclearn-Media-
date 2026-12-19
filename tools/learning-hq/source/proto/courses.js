@@ -1361,6 +1361,23 @@ People trust leaders whose actions match their stated standards.`,
   },
 
   {
+    id:"tech_plus",
+    division:"academic",
+    category:"Technology careers",
+    title:"Computer and IT Fundamentals (CompTIA Tech+ Prep)",
+    description:"Learn how computers, networks, software, data and security work, and prepare for the CompTIA Tech+ (FC0-U71) exam. Independent prep, not affiliated with or endorsed by CompTIA.",
+    level:"Beginner",
+    duration:8,
+    lessons:[
+      {
+        title:"How computers work: input, processing, output and storage",
+        content:`Every computer follows the same cycle: it takes input, processes it, gives output and stores results.`,
+        objective:"Describe the input, processing, output and storage cycle."
+      }
+    ]
+  },
+
+  {
     id:"cna",
     division:"academic",
     category:"Health careers",

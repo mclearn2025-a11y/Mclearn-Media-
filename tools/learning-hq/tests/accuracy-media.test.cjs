@@ -27,7 +27,7 @@ vm.createContext(ctx);
 vm.runInContext(js,ctx,{filename:file,timeout:15000});
 const H=ctx.hqTest;
 (async()=>{
- assert.equal(H.courses.length,82); assert(H.V.videos().includes('1,533'));
+ assert.equal(H.courses.length,83); assert(H.V.videos().includes('1,566'));
  H.S.voice='es-local';assert.equal(H.speechConfig({},'en-US',1).voice.voiceURI,'en-local');assert.equal(H.speechConfig({},'es-US',.75).voice.voiceURI,'es-local');assert.equal(H.speechConfig({},'es-US',.75).rate,.75);
  const fresh=H.courses.find(c=>c.id==='praxis5358');assert(!fresh.full);
  H.HD.cid=fresh.id;H.TUT.ready=true;H.S.tutorMode='offline';
@@ -45,6 +45,6 @@ const H=ctx.hqTest;
      assert(sl.every(x=>x.say.trim().length&&x.html.trim().length),c.id+' '+i+' blank slide');
    }
  }
- assert.equal(count,1533);
- console.log(`PASS media inventory: ${count} playable lesson sequences, ${slides} nonempty slides, ${minimum}–${maximum} slides per lesson, 82 exact-count playlists; ungraded reflection pause; language-specific voice policy.`);
+ assert.equal(count,1566);
+ console.log(`PASS media inventory: ${count} playable lesson sequences, ${slides} nonempty slides, ${minimum}–${maximum} slides per lesson, 83 exact-count playlists; ungraded reflection pause; language-specific voice policy.`);
 })().catch(e=>{console.error(e.stack||e);process.exitCode=1});

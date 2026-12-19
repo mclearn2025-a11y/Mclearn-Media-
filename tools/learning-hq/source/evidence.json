@@ -170,6 +170,11 @@
    "aligned": "2026-12-13",
    "checked": "There is no single civil service exam, so the course follows the subject areas that federal, Postal Service, state and local announcements commonly name, and its practice exam is labeled a McLearn general format. Federal hiring (USAJOBS, USA Hire, category rating, veterans' preference, the two-page resume rule), the USPS Virtual Entry Assessment numbers 474 to 477 and its 72-hour window, CDL entry-level driver training, NREMT, the federal nurse aide training minimum, California POST's PELLETB and the CPAT were checked by web search on 2026-12-13; some agency pages (about.usps.com, cs.ny.gov, post.ca.gov) could not be opened from McLearn's build environment. State jobs links were found by web search the same day. All questions are McLearn originals.",
    "reviews": []
+  },
+  "tech_plus": {
+   "aligned": "2026-12-19",
+   "checked": "Exam code FC0-U71, up to 70 questions in 60 minutes, passing score 650 on a 100 to 900 scale and the six domain weights (13/24/18/13/13/19) were taken from CompTIA's Tech+ pages and exam objectives as quoted in search results on 2026-12-19; comptia.org could not be opened from McLearn's build environment. Password guidance was checked against NIST SP 800-63B-4 and career figures against BLS.",
+   "reviews": []
   }
  },
  "foundation": {

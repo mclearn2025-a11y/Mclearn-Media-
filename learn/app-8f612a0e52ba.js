@@ -1362,6 +1362,23 @@ People trust leaders whose actions match their stated standards.`,
   },
 
   {
+    id:"tech_plus",
+    division:"academic",
+    category:"Technology careers",
+    title:"Computer and IT Fundamentals (CompTIA Tech+ Prep)",
+    description:"Learn how computers, networks, software, data and security work, and prepare for the CompTIA Tech+ (FC0-U71) exam. Independent prep, not affiliated with or endorsed by CompTIA.",
+    level:"Beginner",
+    duration:8,
+    lessons:[
+      {
+        title:"How computers work: input, processing, output and storage",
+        content:`Every computer follows the same cycle: it takes input, processes it, gives output and stores results.`,
+        objective:"Describe the input, processing, output and storage cycle."
+      }
+    ]
+  },
+
+  {
     id:"cna",
     division:"academic",
     category:"Health careers",
@@ -1633,6 +1650,1018 @@ People trust leaders whose actions match their stated standards.`,
     ]
   }
 ];
+
+// CAREER_FOUNDATIONS_RELEASE: scoped short courses, not full training programs.
+courses.push(...[
+  {
+    "id": "adn",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Associate Degree Nursing (ADN) Readiness",
+    "description": "Plan prerequisite study, academic workload and supervised clinical education for an associate nursing route. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Plan prerequisite study, academic workload and supervised clinical education for an associate nursing route.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Prerequisite map",
+        "content": "Program prerequisites differ. Build a table from each college's current admissions page rather than relying on a friend's transcript. Identify course sequence, grades, recency rules, accepted transfers and deadlines. A prerequisite is a requirement before a later course; a corequisite is taken alongside it. A missed prerequisite can delay an entire cohort.",
+        "objective": "Explain prerequisite map and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "automotive",
+    "division": "original",
+    "category": "Trade career foundations",
+    "title": "Automotive Service Career Foundations",
+    "description": "Explore vehicle systems, diagnostic thinking and supervised training requirements. Three focused lessons, guided application tasks and a short formative self-check. Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally.",
+    "tagline": "Explore vehicle systems, diagnostic thinking and supervised training requirements.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "trades",
+    "tags": [
+      "career",
+      "trades",
+      "trades"
+    ],
+    "lessons": [
+      {
+        "title": "Systems overview",
+        "content": "Vehicles contain powertrain, electrical, braking, steering and other interacting systems. A symptom can have multiple causes; gather context before concluding which component failed. Safety-critical vehicle work requires trained technicians and appropriate equipment.",
+        "objective": "Explain systems overview and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "billing_coding",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Medical Billing and Coding Foundations",
+    "description": "Learn the distinction between clinical documentation, code systems, billing workflow and ethical review. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Learn the distinction between clinical documentation, code systems, billing workflow and ethical review.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Claims and code systems",
+        "content": "A medical code represents documented information in a standardized system. Diagnosis and procedure code sets serve different purposes; a claim communicates information to a payer. Codes must be supported by the actual authorized record and official coding rules. This course introduces workflow, not official code assignment or reimbursement advice.",
+        "objective": "Explain claims and code systems and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "biomed_tech",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Biomedical Equipment Technology Foundations",
+    "description": "Explore medical equipment maintenance concepts, service records and safe escalation without servicing live equipment. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Explore medical equipment maintenance concepts, service records and safe escalation without servicing live equipment.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Asset lifecycle",
+        "content": "Biomedical equipment technicians support the lifecycle of healthcare equipment: acquisition, inventory, maintenance, service and retirement. Safety-critical equipment requires authorized personnel, service procedures and testing. A student can learn asset management on fictional records without operating or modifying clinical equipment.",
+        "objective": "Explain asset lifecycle and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "bloodborne",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Bloodborne Pathogens Awareness",
+    "description": "Learn occupational exposure-control concepts and why employer-specific safety training is necessary. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Learn occupational exposure-control concepts and why employer-specific safety training is necessary.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Exposure control",
+        "content": "Bloodborne pathogens are microorganisms that can be transmitted through infected blood. OSHA's requirements address employers with occupational exposure. An exposure control plan describes how a workplace manages risk through controls, training and procedures. This primer is not OSHA-required employer training.",
+        "objective": "Explain exposure control and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "bsn",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Bachelor of Science in Nursing (BSN) Readiness",
+    "description": "Prepare for bachelor's-level reading, evidence interpretation and population-focused academic work. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Prepare for bachelor's-level reading, evidence interpretation and population-focused academic work.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "From question to evidence",
+        "content": "An evidence question describes the concern, the population and what outcome matters. Different study designs answer different questions; one article rarely settles a clinical issue. Appraise who was studied, how the comparison was made, missing data and whether results apply to a new population. This course does not authorize treatment decisions.",
+        "objective": "Explain from question to evidence and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "cloud_foundations",
+    "division": "original",
+    "category": "Technology career foundations",
+    "title": "Cloud Computing and Systems Foundations",
+    "description": "Explore deployment, storage, compute, permissions and cost controls in sandbox environments. Three focused lessons, guided application tasks and a short formative self-check. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
+    "tagline": "Explore deployment, storage, compute, permissions and cost controls in sandbox environments.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "technology",
+    "tags": [
+      "career",
+      "technology",
+      "technology"
+    ],
+    "lessons": [
+      {
+        "title": "Service models",
+        "content": "Cloud services provide computing resources over a network. Compute runs workloads; storage holds data; managed services shift some operational responsibility to a provider. Users remain responsible for appropriate access, data handling and configured limits. Read a provider's actual pricing and permissions before connecting any account.",
+        "objective": "Explain service models and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "community_health",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Community Health Worker Foundations",
+    "description": "Learn resource navigation, communication, community trust and referral boundaries. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Learn resource navigation, communication, community trust and referral boundaries.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Resource navigation",
+        "content": "Community health workers may help people navigate services, understand resources and connect with appropriate professionals. The role is not a substitute for clinical diagnosis or legal advice. Keep a current resource directory with eligibility, contact and last-checked date.",
+        "objective": "Explain resource navigation and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "cybersecurity",
+    "division": "original",
+    "category": "Technology career foundations",
+    "title": "Cybersecurity and Digital Trust Foundations",
+    "description": "Build defensive security literacy: assets, access control, phishing and incident response. Three focused lessons, guided application tasks and a short formative self-check. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
+    "tagline": "Build defensive security literacy: assets, access control, phishing and incident response.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "technology",
+    "tags": [
+      "career",
+      "technology",
+      "technology"
+    ],
+    "lessons": [
+      {
+        "title": "Risk and least privilege",
+        "content": "An asset is something of value, a threat is a potential harmful event, and a vulnerability is a weakness. Risk depends on context and potential consequences. Least privilege grants the minimum access needed for an authorized task. Regular review prevents old access from accumulating.",
+        "objective": "Explain risk and least privilege and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "data_analytics",
+    "division": "original",
+    "category": "Technology career foundations",
+    "title": "Data Analytics Foundations",
+    "description": "Study tidy data, measures, descriptive analysis and honest visualization. Three focused lessons, guided application tasks and a short formative self-check. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
+    "tagline": "Study tidy data, measures, descriptive analysis and honest visualization.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "technology",
+    "tags": [
+      "career",
+      "technology",
+      "technology"
+    ],
+    "lessons": [
+      {
+        "title": "Data structure",
+        "content": "Tidy datasets have a clear observation per row and variable per column. Define each field, unit and missing-value convention before analysis. Avoid treating blanks as zeros unless that assumption is documented and justified. Keep the original file and create a working copy.",
+        "objective": "Explain data structure and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "database",
+    "division": "original",
+    "category": "Technology career foundations",
+    "title": "Database and SQL Foundations",
+    "description": "Learn tables, constraints, SQL queries, safe updates and backups with local synthetic records. Three focused lessons, guided application tasks and a short formative self-check. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
+    "tagline": "Learn tables, constraints, SQL queries, safe updates and backups with local synthetic records.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "technology",
+    "tags": [
+      "career",
+      "technology",
+      "technology"
+    ],
+    "lessons": [
+      {
+        "title": "Tables and keys",
+        "content": "A relational table has rows and columns; a primary key identifies a row uniquely. A foreign key can connect a record to another table. Constraints protect consistency and help prevent duplicate or invalid records. Use synthetic training data, not personal records.",
+        "objective": "Explain tables and keys and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "dental_assistant",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Dental Assistant Foundations",
+    "description": "Explore dental-office workflow, infection prevention awareness, documentation and career readiness. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Explore dental-office workflow, infection prevention awareness, documentation and career readiness.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Team roles",
+        "content": "Dental offices include clinicians and support professionals with distinct responsibilities. Dental assistants may support scheduling, preparation and authorized chairside tasks. Permitted duties vary by state and training, particularly when additional credentials are required. Do not perform procedures from online explanations.",
+        "objective": "Explain team roles and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "ekg",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "EKG Technician Foundations",
+    "description": "Understand ECG terminology, signal quality and scope, without diagnosing rhythms or performing procedures. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Understand ECG terminology, signal quality and scope, without diagnosing rhythms or performing procedures.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Electrical signals",
+        "content": "An electrocardiogram records electrical activity as a waveform over time. The tracing is a representation, not the heart itself. A technician's training includes signal acquisition and quality checks, while clinical interpretation is performed by authorized professionals. Learning the vocabulary helps you understand why clear recordings and documentation matter.",
+        "objective": "Explain electrical signals and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "ems",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Emergency Medical Services Career Foundations",
+    "description": "Explore EMT and paramedic roles, system communication and training pathways without emergency-response instructions. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Explore EMT and paramedic roles, system communication and training pathways without emergency-response instructions.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "EMS systems",
+        "content": "EMS includes communications, field care, transport and coordination with receiving facilities. EMTs and paramedics have different training and authorized scope. This course builds vocabulary and career understanding; emergency care skills require approved instruction and practical assessment.",
+        "objective": "Explain eMS systems and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "health_admin",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Medical Office and Health Administration Foundations",
+    "description": "Develop scheduling, records, workflow and quality vocabulary for healthcare administration. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Develop scheduling, records, workflow and quality vocabulary for healthcare administration.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Scheduling and access",
+        "content": "Scheduling is a coordination problem: capacity, appointment type, availability and access needs can conflict. Use the office's procedures for prioritization and do not perform clinical triage unless authorized and trained. Record clearly what is booked and what needs follow-up.",
+        "objective": "Explain scheduling and access and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "hipaa",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "HIPAA and Health Information Privacy Foundations",
+    "description": "Introduce privacy concepts, responsible access and incident escalation; not legal advice or employer compliance certification. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Introduce privacy concepts, responsible access and incident escalation; not legal advice or employer compliance certification.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Protected information",
+        "content": "The HIPAA Privacy Rule governs protected health information in covered entities and relevant arrangements. A record may identify a person indirectly through details or metadata. Learn your organization's policy and role restrictions rather than assuming an online course makes data sharing permissible.",
+        "objective": "Explain protected information and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "home_health",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Home Health and Personal Care Foundations",
+    "description": "Explore home health aide and personal care assistant roles, boundaries and documentation. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Explore home health aide and personal care assistant roles, boundaries and documentation.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Home versus facility",
+        "content": "A home is a person's private space. Support workers respect routines, choices, property and privacy while following the authorized service plan. Home health and personal care roles can differ by program and jurisdiction. Clarify assigned duties with the supervisor rather than accepting an informal expansion of the role.",
+        "objective": "Explain home versus facility and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "imaging",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Radiologic and Imaging Technology Foundations",
+    "description": "Explore imaging modalities, image quality, privacy and education pathways without performing imaging. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Explore imaging modalities, image quality, privacy and education pathways without performing imaging.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Modalities",
+        "content": "Imaging modalities produce different types of information. X-ray-based methods, MRI and ultrasound rely on different physical principles and have distinct safety considerations. The appropriate modality is determined by authorized clinical professionals. Learn the vocabulary to understand the roles and training options, not to select an exam for a real patient.",
+        "objective": "Explain modalities and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "industrial",
+    "division": "original",
+    "category": "Trade career foundations",
+    "title": "Industrial Maintenance and Automation Foundations",
+    "description": "Learn maintenance reliability, documentation and automation concepts without servicing energized machinery. Three focused lessons, guided application tasks and a short formative self-check. Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally.",
+    "tagline": "Learn maintenance reliability, documentation and automation concepts without servicing energized machinery.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "trades",
+    "tags": [
+      "career",
+      "trades",
+      "trades"
+    ],
+    "lessons": [
+      {
+        "title": "Reliability vocabulary",
+        "content": "Preventive maintenance is scheduled to reduce failure likelihood; corrective maintenance responds to faults; predictive approaches use condition evidence. Work orders track authorized tasks, observations and results. Machinery servicing requires appropriate isolation, training and authorization.",
+        "objective": "Explain reliability vocabulary and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "it_support",
+    "division": "original",
+    "category": "Technology career foundations",
+    "title": "IT Support and Computer Technician Foundations",
+    "description": "Learn reproducible troubleshooting, hardware and software vocabulary, tickets and basic secure support. Three focused lessons, guided application tasks and a short formative self-check. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
+    "tagline": "Learn reproducible troubleshooting, hardware and software vocabulary, tickets and basic secure support.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "technology",
+    "tags": [
+      "career",
+      "technology",
+      "technology"
+    ],
+    "lessons": [
+      {
+        "title": "Troubleshooting sequence",
+        "content": "Troubleshooting begins with defining the symptom, gathering context, isolating one variable and testing a reversible hypothesis. Distinguish a symptom from its cause. Record what changed and verify the user's original problem is resolved. Before changing data or settings, confirm authorization and backups.",
+        "objective": "Explain troubleshooting sequence and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "lab_tech",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Medical Laboratory Technician Foundations",
+    "description": "Explore specimen workflow, measurement quality, laboratory roles and credential pathways. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Explore specimen workflow, measurement quality, laboratory roles and credential pathways.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Laboratory phases",
+        "content": "Laboratory testing has preanalytical, analytical and postanalytical phases. Identity, quality and chain of information matter at every stage. A laboratory technician works within assigned procedures and supervision, while interpretation and diagnosis require appropriate expertise. Actual sample handling must be learned in approved practical training.",
+        "objective": "Explain laboratory phases and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "long_term_care",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Long-Term Care Foundations",
+    "description": "Study dignity, continuity, aging-service settings and teamwork for long-term care career exploration. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Study dignity, continuity, aging-service settings and teamwork for long-term care career exploration.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Care settings",
+        "content": "Long-term care describes support provided over time in settings such as residences, home services and nursing facilities. These settings differ in staffing, services and rules. Preserve dignity and autonomy rather than assuming a person wants the same routine as another resident.",
+        "objective": "Explain care settings and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "lpn",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Practical Nursing (LPN/LVN) Foundations",
+    "description": "Explore practical nursing, scope, clear documentation and preparation for an approved program. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Explore practical nursing, scope, clear documentation and preparation for an approved program.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Role and scope",
+        "content": "Practical and vocational nurses work within a legally defined scope that varies by jurisdiction. Compare the tasks authorized by the local board, the employer's policy and your own demonstrated competence; permission in one setting does not transfer automatically to another. A care team communicates uncertainty rather than improvising outside assigned duties.",
+        "objective": "Explain role and scope and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "medical_assistant",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Medical Assistant Foundations",
+    "description": "Learn ambulatory workflow, administrative support and role boundaries. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Learn ambulatory workflow, administrative support and role boundaries.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Clinic flow",
+        "content": "Medical assistants may support both front-office and clinical workflows. Appointments, intake, documentation, room readiness and follow-up depend on a consistent handoff. Requirements and permitted tasks vary by state, credential and employer. Identify the responsible clinician whenever an issue goes beyond an assigned role.",
+        "objective": "Explain clinic flow and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "mental_health",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Behavioral and Mental Health Technician Foundations",
+    "description": "Explore support roles, respectful communication, boundaries and escalation; no diagnosis, therapy or crisis-management certification. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Explore support roles, respectful communication, boundaries and escalation; no diagnosis, therapy or crisis-management certification.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Support without diagnosis",
+        "content": "Behavioral health support workers may help maintain structured environments, observe and communicate within assigned roles. Mental health diagnoses and treatment plans require appropriately qualified professionals. Use person-first or identity-first language according to preference and distinguish observed behavior from assumptions.",
+        "objective": "Explain support without diagnosis and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "networking",
+    "division": "original",
+    "category": "Technology career foundations",
+    "title": "Computer Networking Foundations",
+    "description": "Understand addressing, name resolution, packet flow and network troubleshooting. Three focused lessons, guided application tasks and a short formative self-check. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
+    "tagline": "Understand addressing, name resolution, packet flow and network troubleshooting.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "technology",
+    "tags": [
+      "career",
+      "technology",
+      "technology"
+    ],
+    "lessons": [
+      {
+        "title": "Address and name",
+        "content": "An IP address identifies a network interface in its context; DNS resolves names to information such as addresses. A network may appear broken when only name resolution fails. Separate address reachability, name resolution and application behavior when troubleshooting.",
+        "objective": "Explain address and name and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "ot",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Occupational Therapy and OTA Foundations",
+    "description": "Learn occupation-centered practice, participation, adaptation and differences among OT, OTA and aide roles. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Learn occupation-centered practice, participation, adaptation and differences among OT, OTA and aide roles.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Occupation and participation",
+        "content": "In occupational therapy, occupation means meaningful activities of everyday life, not just paid employment. Tasks, environments and personal preferences all influence participation. Occupational therapy professionals assess and support participation within their training and scope. Study fictional examples rather than designing real treatment.",
+        "objective": "Explain occupation and participation and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "patient_care_tech",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Patient Care Technician Foundations",
+    "description": "Explore patient-care support, reporting and teamwork beyond the CNA starting point. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Explore patient-care support, reporting and teamwork beyond the CNA starting point.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Team assignments",
+        "content": "Patient care technician titles and responsibilities vary by institution. Some duties overlap with nurse aide work; others require additional supervised training. The assigned care plan, current instructions and employer policies define what the technician may do. Clarify ambiguous assignments before taking action.",
+        "objective": "Explain team assignments and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "patient_rights",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Patient Rights, Consent and Cultural Humility",
+    "description": "Explore respectful communication, consent literacy and equitable access without legal or clinical advice. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Explore respectful communication, consent literacy and equitable access without legal or clinical advice.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Respect and choice",
+        "content": "Respect includes listening to individual preferences, explaining what you can do and protecting privacy. A person's choice is not inferred from age, disability, culture or family wishes. When a consent or capacity issue arises, follow facility policy and refer to the appropriate qualified professional.",
+        "objective": "Explain respect and choice and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "patient_safety",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Patient Safety and Infection Prevention Foundations",
+    "description": "Understand patient safety culture, infection prevention concepts and reporting boundaries. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Understand patient safety culture, infection prevention concepts and reporting boundaries.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Safety culture",
+        "content": "A safety culture encourages people to speak up about hazards, near misses and ambiguous instructions. A near miss is a situation that could have caused harm but did not. Reporting routes and investigation policies belong to the facility; the purpose of learning is to prevent repeated failures. Confidential details should not be shared in this app.",
+        "objective": "Explain safety culture and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "pharmacy_tech",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Pharmacy Technician Foundations",
+    "description": "Explore medication information literacy, inventory accuracy and pharmacist-supervised workflow; no dosing advice. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Explore medication information literacy, inventory accuracy and pharmacist-supervised workflow; no dosing advice.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Role boundaries",
+        "content": "Pharmacy technicians help pharmacists with authorized dispensing support, inventory and records. The pharmacist is the appropriate professional for clinical medication counseling; state requirements differ. A technician must know when a question needs the pharmacist rather than treating a familiar-looking name as sufficient evidence.",
+        "objective": "Explain role boundaries and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "phlebotomy",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Phlebotomy Foundations",
+    "description": "Understand specimen workflow, terminology, traceability and training requirements; no hands-on collection instructions. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Understand specimen workflow, terminology, traceability and training requirements; no hands-on collection instructions.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Specimen journey",
+        "content": "A specimen travels from an order to collection, identification, transport, laboratory processing and reporting. The collection process must be learned in supervised training. Traceability means the lab can connect the specimen to the correct person and order. A break in identity or documentation can make otherwise accurate testing unusable.",
+        "objective": "Explain specimen journey and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "project_management",
+    "division": "original",
+    "category": "Technology career foundations",
+    "title": "Project Management Foundations",
+    "description": "Plan scope, schedule, risks and stakeholder communication using a practical fictional project. Three focused lessons, guided application tasks and a short formative self-check. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
+    "tagline": "Plan scope, schedule, risks and stakeholder communication using a practical fictional project.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "technology",
+    "tags": [
+      "career",
+      "technology",
+      "technology"
+    ],
+    "lessons": [
+      {
+        "title": "Scope and deliverables",
+        "content": "Scope defines the work included and excluded; a deliverable is an observable output. Acceptance criteria describe what must be true for stakeholders to accept the deliverable. Clear criteria prevent disagreement late in a project. Change requests should record impact and approval.",
+        "objective": "Explain scope and deliverables and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "pt",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Physical Therapy and PTA Foundations",
+    "description": "Understand rehabilitation roles, function, measurement and education pathways; no exercise prescription. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Understand rehabilitation roles, function, measurement and education pathways; no exercise prescription.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Movement and function",
+        "content": "Rehabilitation often distinguishes body functions from activities and participation. A person may have a movement limitation and still participate using an adaptation or support. Physical therapists assess and provide care within their professional scope; assistants and aides have different training and supervision requirements.",
+        "objective": "Explain movement and function and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "respiratory",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Respiratory Therapy Foundations",
+    "description": "Understand the profession, respiratory vocabulary and measurement literacy without treatment directions. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Understand the profession, respiratory vocabulary and measurement literacy without treatment directions.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Respiration concepts",
+        "content": "Ventilation is movement of air; gas exchange is transfer of gases across surfaces. These concepts are related but not identical. Respiratory therapists evaluate and support respiratory care within licensed practice where applicable. A measurement or symptom on its own does not authorize a learner to recommend treatment.",
+        "objective": "Explain respiration concepts and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "rn",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Registered Nursing (RN) Foundations",
+    "description": "Study the RN role, clinical reasoning vocabulary and professional teamwork before or alongside approved nursing education. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Study the RN role, clinical reasoning vocabulary and professional teamwork before or alongside approved nursing education.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "The reasoning cycle",
+        "content": "Clinical reasoning means gathering relevant information, considering possible explanations, planning with the team, evaluating what happened and revising the plan. These are thinking skills rather than permission to diagnose or treat independently as an unlicensed learner. A useful study habit is to distinguish evidence from assumptions and identify missing information.",
+        "objective": "Explain the reasoning cycle and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "rn_bsn",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "RN-to-BSN Bridge Readiness",
+    "description": "Explore degree-completion planning, professional reflection and quality improvement for licensed RNs. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Explore degree-completion planning, professional reflection and quality improvement for licensed RNs.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Bridge comparison",
+        "content": "A bridge program builds on prior nursing education. Compare entry requirements, active licensure conditions, transfer evaluation, attendance expectations and capstone requirements. Obtain a written degree plan; titles alone do not establish credit equivalency or eligibility.",
+        "objective": "Explain bridge comparison and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "sterile_processing",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Sterile Processing Foundations",
+    "description": "Study instrument flow, traceability and quality systems; supervised processing and credential-specific preparation are separate. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Study instrument flow, traceability and quality systems; supervised processing and credential-specific preparation are separate.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Contamination and flow",
+        "content": "Sterile processing is a controlled workflow that separates contaminated, cleaned, inspected and processed items. The distinction between cleaning and sterilization matters: cleaning removes soil; sterilization is a validated process addressing viable microorganisms. Staff follow device instructions, facility policies and supervised training. This course does not give operational sterilizer settings.",
+        "objective": "Explain contamination and flow and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "surgical_tech",
+    "division": "original",
+    "category": "Healthcare career foundations",
+    "title": "Surgical Technology Foundations",
+    "description": "Explore perioperative team roles, terminology, inventory awareness and approved training. Three focused lessons, guided application tasks and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+    "tagline": "Explore perioperative team roles, terminology, inventory awareness and approved training.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "health",
+    "tags": [
+      "career",
+      "health",
+      "healthcare"
+    ],
+    "lessons": [
+      {
+        "title": "Perioperative team",
+        "content": "Operating-room teamwork includes multiple defined professionals, each contributing to safety and communication. Surgical technologists support the operative environment within their training and scope. A learner should distinguish preparation, coordination and observation from the licensed clinical decisions made by the appropriate professionals.",
+        "objective": "Explain perioperative team and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "utility",
+    "division": "original",
+    "category": "Trade career foundations",
+    "title": "Water, Utilities and Infrastructure Foundations",
+    "description": "Study public infrastructure systems, record quality and operator qualification pathways. Three focused lessons, guided application tasks and a short formative self-check. Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally.",
+    "tagline": "Study public infrastructure systems, record quality and operator qualification pathways.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "trades",
+    "tags": [
+      "career",
+      "trades",
+      "trades"
+    ],
+    "lessons": [
+      {
+        "title": "Infrastructure map",
+        "content": "Water and wastewater systems use different functions to deliver service and manage waste. Public infrastructure relies on monitoring, maintenance and documented quality controls. Operations must follow site procedures, permits and trained personnel. This course does not authorize operation or chemical adjustments.",
+        "objective": "Explain infrastructure map and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "web_dev",
+    "division": "original",
+    "category": "Technology career foundations",
+    "title": "Web and Application Development Foundations",
+    "description": "Build semantic HTML, responsive layout, accessible interactions and a first tested web project. Three focused lessons, guided application tasks and a short formative self-check. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
+    "tagline": "Build semantic HTML, responsive layout, accessible interactions and a first tested web project.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "technology",
+    "tags": [
+      "career",
+      "technology",
+      "technology"
+    ],
+    "lessons": [
+      {
+        "title": "Structure",
+        "content": "HTML describes the meaning and structure of a page. Use headings in a logical order, real links for navigation, form labels for inputs and buttons for actions. Semantic structure helps assistive technology and makes your code easier to maintain. Avoid replacing every element with a clickable generic container.",
+        "objective": "Explain structure and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  },
+  {
+    "id": "welding",
+    "division": "original",
+    "category": "Trade career foundations",
+    "title": "Welding and Fabrication Career Foundations",
+    "description": "Explore fabrication drawings, quality concepts and apprenticeship readiness without operational welding instructions. Three focused lessons, guided application tasks and a short formative self-check. Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally.",
+    "tagline": "Explore fabrication drawings, quality concepts and apprenticeship readiness without operational welding instructions.",
+    "level": "Beginner",
+    "duration": 1,
+    "format": "career-primer",
+    "academy": "trades",
+    "tags": [
+      "career",
+      "trades",
+      "trades"
+    ],
+    "lessons": [
+      {
+        "title": "Drawings and measurement",
+        "content": "Fabrication drawings communicate dimensions, tolerances and relationships. A tolerance specifies an acceptable variation, not a target to exceed. Read units and revision history before estimating materials. Welding processes require supervised instruction and appropriate safety controls.",
+        "objective": "Explain drawings and measurement and apply the key distinction to a fictional or authorized study example."
+      }
+    ]
+  }
+]);
 
 /* ===== Course catalog data =====
    Each course: id, div ('acad' | 'orig'), title, code, level, tagline, desc,
@@ -1986,7 +3015,8 @@ const INTERESTS = [
 ];
 
 
-const CATALOG = {"act":{"categoryTagged":1363,"evidence":{"aligned":"2026-12-10","checked":"Section lengths, scored and field-test item counts, timing, every reporting category and its official range, Science passage formats and Writing scoring were compared with ACT's Preparing for the ACT 2026-2027 guide on 2026-12-10. The practice exam now draws each section in official category proportions; thin Math topics got new items and lesson text.","reviews":[],"specCompared":{"by":"McLearn Media course team (AI-assisted comparison)","date":"2026-12-10","document":"ACT, Preparing for the ACT Test 2026-2027 (PDF from act.org, downloaded 2026-12-10)"}},"file":"courses/act.json","lessons":34,"listening":0,"media":0,"official":true,"passageSets":49,"questions":1363,"quickChecks":102,"rationales":1363,"sources":142,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer"]},"topics":28,"topicsCovered":28,"topicsNoLesson":0,"units":7,"workedSolutions":127,"written":2},"ai":{"categoryTagged":72,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/ai.json","lessons":24,"listening":0,"media":0,"official":false,"passageSets":0,"questions":72,"quickChecks":72,"rationales":72,"sources":102,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"autism":{"categoryTagged":72,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/autism.json","lessons":24,"listening":0,"media":0,"official":false,"passageSets":0,"questions":72,"quickChecks":72,"rationales":72,"sources":83,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"black_history":{"categoryTagged":80,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/black_history.json","lessons":40,"listening":0,"media":0,"official":false,"passageSets":0,"questions":80,"quickChecks":120,"rationales":80,"sources":116,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":10,"workedSolutions":0,"written":0},"carpentry":{"categoryTagged":72,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/carpentry.json","lessons":30,"listening":0,"media":0,"official":false,"passageSets":0,"questions":72,"quickChecks":90,"rationales":72,"sources":97,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"civil_service":{"categoryTagged":424,"evidence":{"aligned":"2026-12-13","checked":"There is no single civil service exam, so the course follows the subject areas that federal, Postal Service, state and local announcements commonly name, and its practice exam is labeled a McLearn general format. Federal hiring (USAJOBS, USA Hire, category rating, veterans' preference, the two-page resume rule), the USPS Virtual Entry Assessment numbers 474 to 477 and its 72-hour window, CDL entry-level driver training, NREMT, the federal nurse aide training minimum, California POST's PELLETB and the CPAT were checked by web search on 2026-12-13; some agency pages (about.usps.com, cs.ny.gov, post.ca.gov) could not be opened from McLearn's build environment. State jobs links were found by web search the same day. All questions are McLearn originals.","reviews":[]},"file":"courses/civil_service.json","lessons":35,"listening":0,"media":0,"official":true,"passageSets":10,"questions":424,"quickChecks":105,"rationales":424,"sources":108,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","The official specification compared line by line, with the date, document and who compared it","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer","Practice questions tagged to every official topic (26 of 29 covered)"]},"topics":29,"topicsCovered":26,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":0},"cna":{"categoryTagged":252,"evidence":{"aligned":"2026-12-13","checked":"Question count (70, of which 60 scored and 10 pretest), the 2-hour time and the category shares (Physical Care 64%, Psychosocial 10%, Role of the Nurse Aide 26%, with their subcategories) were taken from Credentia's 2024 NNAAP written exam content outline as quoted in search results on 2026-12-13; the outline PDF could not be opened from McLearn's build environment. Federal training and testing rules were checked against 42 CFR 483.152, 483.154, 483.35 and 483.95. State exams other than NNAAP differ.","reviews":[]},"file":"courses/cna.json","lessons":30,"listening":0,"media":0,"official":true,"passageSets":0,"questions":252,"quickChecks":90,"rationales":252,"sources":102,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","The official specification compared line by line, with the date, document and who compared it","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer"]},"topics":17,"topicsCovered":17,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":0},"college_pay":{"categoryTagged":72,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/college_pay.json","lessons":24,"listening":0,"media":0,"official":false,"passageSets":0,"questions":72,"quickChecks":72,"rationales":72,"sources":80,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":26,"written":0},"credit_debt":{"categoryTagged":72,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/credit_debt.json","lessons":24,"listening":0,"media":0,"official":false,"passageSets":0,"questions":72,"quickChecks":72,"rationales":72,"sources":87,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":21,"written":0},"electrician":{"categoryTagged":72,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/electrician.json","lessons":30,"listening":0,"media":0,"official":false,"passageSets":0,"questions":72,"quickChecks":90,"rationales":72,"sources":96,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"entrepreneurship":{"categoryTagged":72,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/entrepreneurship.json","lessons":24,"listening":0,"media":0,"official":false,"passageSets":0,"questions":72,"quickChecks":72,"rationales":72,"sources":106,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"filmmaking":{"categoryTagged":72,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/filmmaking.json","lessons":24,"listening":0,"media":0,"official":false,"passageSets":0,"questions":72,"quickChecks":72,"rationales":72,"sources":103,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"financial_literacy":{"categoryTagged":72,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/financial_literacy.json","lessons":24,"listening":0,"media":0,"official":false,"passageSets":0,"questions":72,"quickChecks":72,"rationales":72,"sources":87,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":28,"written":0},"for890":{"categoryTagged":1024,"evidence":{"aligned":"2026-12-10","checked":"Question counts by subarea and objective (45/33/22 of 100), the two open responses, the 4-hour session and the 4-point open-response rubric were compared with Pearson's official Foundations of Reading (890) practice test on 2026-12-10. Items were added for objectives 0006 to 0009; 240 is described as Pearson's benchmark, and states set passing scores.","reviews":[],"specCompared":{"by":"McLearn Media course team (AI-assisted comparison)","date":"2026-12-10","document":"Pearson, Foundations of Reading (890) Practice Test, NT890_FOR_PT.pdf (docs.nesinc.com, downloaded 2026-12-10)"}},"file":"courses/for890.json","lessons":34,"listening":0,"media":0,"official":true,"passageSets":0,"questions":1024,"quickChecks":102,"rationales":1024,"sources":143,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer"]},"topics":12,"topicsCovered":12,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":4},"hvac":{"categoryTagged":72,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/hvac.json","lessons":30,"listening":0,"media":0,"official":false,"passageSets":0,"questions":72,"quickChecks":90,"rationales":72,"sources":97,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"investing_basics":{"categoryTagged":72,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/investing_basics.json","lessons":24,"listening":0,"media":0,"official":false,"passageSets":0,"questions":72,"quickChecks":72,"rationales":72,"sources":77,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":32,"written":0},"jobsite_safety":{"categoryTagged":72,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/jobsite_safety.json","lessons":30,"listening":0,"media":0,"official":false,"passageSets":0,"questions":72,"quickChecks":90,"rationales":72,"sources":97,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"leadership":{"categoryTagged":72,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/leadership.json","lessons":24,"listening":0,"media":0,"official":false,"passageSets":0,"questions":72,"quickChecks":72,"rationales":72,"sources":100,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"management":{"categoryTagged":72,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/management.json","lessons":24,"listening":0,"media":0,"official":false,"passageSets":0,"questions":72,"quickChecks":72,"rationales":72,"sources":78,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"medterm":{"categoryTagged":134,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/medterm.json","lessons":30,"listening":0,"media":0,"official":false,"passageSets":0,"questions":134,"quickChecks":90,"rationales":134,"sources":97,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"ministry":{"categoryTagged":72,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/ministry.json","lessons":30,"listening":0,"media":0,"official":false,"passageSets":0,"questions":72,"quickChecks":90,"rationales":72,"sources":97,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"money_basics":{"categoryTagged":72,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/money_basics.json","lessons":24,"listening":0,"media":0,"official":false,"passageSets":0,"questions":72,"quickChecks":72,"rationales":72,"sources":73,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":21,"written":0},"music":{"categoryTagged":72,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/music.json","lessons":24,"listening":0,"media":0,"official":false,"passageSets":0,"questions":72,"quickChecks":72,"rationales":72,"sources":103,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"nbpts_ens":{"categoryTagged":486,"evidence":{"aligned":"2026-12-10","checked":"Format (about 45 selected-response items in 60 minutes and three 30-minute constructed-response exercises: Numeracy, Assessment and Collaboration), the four standard groups with their approximate shares, the specialty areas, the 0.75-4.25 scoring scale and the weight of Component 1 were compared with the official NBPTS Exceptional Needs Component 1 materials, the Assessment Center Policies and Guidelines and the Scoring Guide on 2026-12-10. All items and written tasks are McLearn originals.","reviews":[],"specCompared":{"by":"McLearn Media course team (AI-assisted comparison)","date":"2026-12-10","document":"NBPTS, ECYA/ENS Component 1 instructions, sample items and scoring rubrics; Assessment Center Policies and Guidelines; Scoring Guide; Exceptional Needs Standards (second edition). PDFs downloaded from www.nbpts.org on 2026-12-10"}},"file":"courses/nbpts_ens.json","lessons":37,"listening":0,"media":0,"official":true,"passageSets":0,"questions":486,"quickChecks":111,"rationales":486,"sources":130,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer","Practice questions tagged to every official topic (30 of 31 covered)"]},"topics":31,"topicsCovered":30,"topicsNoLesson":0,"units":8,"workedSolutions":0,"written":9},"nbpts_ens_portfolio":{"categoryTagged":150,"evidence":{"aligned":"2026-12-12","checked":"Component weights, page limits, forms, video rules (length, allowed edits, releases), timelines for Component 4 needs and impact evidence, the 110 standard and section averages, retake rules and the AI rules were compared with the official National Board Exceptional Needs Component 2, 3 and 4 instructions, the General Portfolio Instructions and the Scoring Guide on 2026-12-12. All examples and questions are McLearn originals.","reviews":[],"specCompared":{"by":"McLearn Media course team (AI-assisted comparison)","date":"2026-12-12","document":"NBPTS, ECYA/ENS Component 2, 3 and 4 instructions (2021); General Portfolio Instructions; Scoring Guide (2026). PDFs downloaded from www.nbpts.org on 2026-12-12"}},"file":"courses/nbpts_ens_portfolio.json","lessons":32,"listening":0,"media":0,"official":false,"passageSets":0,"questions":150,"quickChecks":96,"rationales":150,"sources":74,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":8,"workedSolutions":0,"written":0},"nbpts_gifted":{"categoryTagged":184,"evidence":{"aligned":"2026-12-12","checked":"Built from a McLearn gifted education outline. Every fact was checked against the sources cited in each lesson; the Component 1 format used in Unit 6 matches McLearn's comparisons of the official National Board documents (2026-12-10 and 2026-12-12). Practice prompts, examples and questions are McLearn originals.","reviews":[]},"file":"courses/nbpts_gifted.json","lessons":27,"listening":0,"media":0,"official":false,"passageSets":0,"questions":184,"quickChecks":81,"rationales":184,"sources":90,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"plumbing":{"categoryTagged":72,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/plumbing.json","lessons":30,"listening":0,"media":0,"official":false,"passageSets":0,"questions":72,"quickChecks":90,"rationales":72,"sources":97,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"praxis5001":{"categoryTagged":474,"evidence":{"aligned":"2026-12-12","checked":"Format (four separately timed subtests: 5002 with 80 questions in 90 minutes, 5003 with 50 in 65, 5004 with 60 in 60 and 5005 with 55 in 60), every content category with its approximate question count and share, and the topic outlines were compared with the official ETS Study Companion for 5001 on 2026-12-12; every official topic is mapped to a lesson.","reviews":[],"specCompared":{"by":"McLearn Media course team (AI-assisted comparison)","date":"2026-12-12","document":"ETS, The Praxis Study Companion: Elementary Education: Multiple Subjects (5001), PDF downloaded from praxis.ets.org on 2026-12-12"}},"file":"courses/praxis5001.json","lessons":43,"listening":0,"media":0,"official":true,"passageSets":0,"questions":474,"quickChecks":129,"rationales":474,"sources":136,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer"]},"topics":58,"topicsCovered":58,"topicsNoLesson":0,"units":8,"workedSolutions":0,"written":0},"praxis5205":{"categoryTagged":1014,"evidence":{"aligned":"2026-12-10","checked":"Format (90 selected-response and 3 constructed-response questions in 150 minutes), the five selected-response categories with approximate counts and shares, the 25% constructed-response category and its 0-3 scoring guide, and every topic in the content outline were compared line by line with the official ETS Study Companion for 5205 on 2026-12-10; lessons and items were added for thin topics.","reviews":[],"specCompared":{"by":"McLearn Media course team (AI-assisted comparison)","date":"2026-12-10","document":"ETS, The Praxis Study Companion: Teaching Reading: Elementary (5205), PDF downloaded from praxis.ets.org on 2026-12-10"}},"file":"courses/praxis5205.json","lessons":34,"listening":0,"media":0,"official":true,"passageSets":4,"questions":1014,"quickChecks":102,"rationales":1014,"sources":111,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer"]},"topics":32,"topicsCovered":32,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":6},"praxis5355":{"categoryTagged":1016,"evidence":{"aligned":"2026-12-10","checked":"Test format (120 selected-response questions, 2 hours), the four categories with approximate counts and shares, and every subsection and topic in the content outline were compared line by line with the official ETS Study Companion for 5355 on 2026-12-10; lessons and items were added for thin topics, and an unconfirmed recommended passing score was removed.","reviews":[],"specCompared":{"by":"McLearn Media course team (AI-assisted comparison)","date":"2026-12-10","document":"ETS, The Praxis Study Companion: Special Education: Foundational Knowledge (5355), PDF downloaded from praxis.ets.org on 2026-12-10"}},"file":"courses/praxis5355.json","lessons":34,"listening":0,"media":0,"official":true,"passageSets":0,"questions":1016,"quickChecks":102,"rationales":1016,"sources":143,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer"]},"topics":25,"topicsCovered":25,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":0},"praxis5358":{"categoryTagged":1046,"evidence":{"aligned":"2026-12-10","checked":"Test format (120 selected-response questions, 2 hours), the five content categories with their approximate counts and shares, and every topic in the content outline were compared line by line with the official ETS Study Companion for 5358 on 2026-12-10. Category order was corrected and lessons and practice items were added for topics with thin coverage.","reviews":[],"specCompared":{"by":"McLearn Media course team (AI-assisted comparison)","date":"2026-12-10","document":"ETS, The Praxis Study Companion: Gifted Education (5358), PDF downloaded from praxis.ets.org on 2026-12-10"}},"file":"courses/praxis5358.json","lessons":34,"listening":0,"media":0,"official":true,"passageSets":0,"questions":1046,"quickChecks":102,"rationales":1046,"sources":141,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer"]},"topics":55,"topicsCovered":55,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":0},"praxis5362":{"categoryTagged":1016,"evidence":{"aligned":"2026-12-10","checked":"Test format (120 selected-response questions with embedded listening items, 2 hours), the six categories with approximate counts and shares, and every topic in the content outline were compared line by line with the official ETS Study Companion for 5362 on 2026-12-10; lessons and items were added for thin topics, and an unconfirmed passing-score range was removed.","reviews":[],"specCompared":{"by":"McLearn Media course team (AI-assisted comparison)","date":"2026-12-10","document":"ETS, The Praxis Study Companion: English to Speakers of Other Languages (5362), PDF downloaded from praxis.ets.org on 2026-12-10"}},"file":"courses/praxis5362.json","lessons":34,"listening":114,"media":0,"official":true,"passageSets":0,"questions":1016,"quickChecks":102,"rationales":1016,"sources":141,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer"]},"topics":39,"topicsCovered":39,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":0},"praxis5412":{"categoryTagged":1023,"evidence":{"aligned":"2026-12-10","checked":"Test format (120 selected-response questions, 2 hours 45 minutes), the six categories with approximate counts and shares, and every subsection and topic in the content outline were compared line by line with the official ETS Study Companion for 5412 on 2026-12-10; lessons and items were added for thin topics, and an unconfirmed commonly reported passing score was removed.","reviews":[],"specCompared":{"by":"McLearn Media course team (AI-assisted comparison)","date":"2026-12-10","document":"ETS, The Praxis Study Companion: Educational Leadership: Administration and Supervision (5412), PDF downloaded from praxis.ets.org on 2026-12-10"}},"file":"courses/praxis5412.json","lessons":34,"listening":0,"media":0,"official":true,"passageSets":0,"questions":1023,"quickChecks":102,"rationales":1023,"sources":141,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer"]},"topics":27,"topicsCovered":27,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":0},"praxis5752":{"categoryTagged":1016,"evidence":{"aligned":"2026-12-10","checked":"Formats (Reading 56 questions in 85 minutes; Writing 40 selected-response questions in 40 minutes plus argumentative and informative/explanatory essays of 30 minutes each; Math 56 questions in 90 minutes with a four-function calculator), category names, ranges and shares, and every topic in the three content outlines were compared line by line with the official ETS Study Companions on 2026-12-10; the Math category order was corrected and lessons and items were added for thin topics.","reviews":[],"specCompared":{"by":"McLearn Media course team (AI-assisted comparison)","date":"2026-12-10","document":"ETS, The Praxis Study Companions: Core Academic Skills for Educators: Reading (5713), Writing (5723) and Mathematics (5733), PDFs downloaded from praxis.ets.org on 2026-12-10"}},"file":"courses/praxis5752.json","lessons":34,"listening":0,"media":0,"official":true,"passageSets":9,"questions":1016,"quickChecks":102,"rationales":1016,"sources":112,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer","Practice questions tagged to every official topic (30 of 31 covered)"]},"topics":31,"topicsCovered":30,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":4},"praxis_plt":{"categoryTagged":1029,"evidence":{"aligned":"2026-12-10","checked":"Format (70 selected-response and 4 constructed-response questions in 2 hours, scored 0-2 each), the four categories with approximate counts and shares, the 25% case-history share and every topic in the test specifications were compared line by line with the official ETS Study Companion for Grades K-6 (5622) on 2026-12-10, and the Early Childhood (5621), Grades 5-9 (5623) and Grades 7-12 (5624) companions were checked the same day: same format, categories, counts and topic outline.","reviews":[],"specCompared":{"by":"McLearn Media course team (AI-assisted comparison)","date":"2026-12-10","document":"ETS, The Praxis Study Companions: Principles of Learning and Teaching, Early Childhood (5621), Grades K-6 (5622), Grades 5-9 (5623) and Grades 7-12 (5624), PDFs downloaded from praxis.ets.org on 2026-12-10"}},"file":"courses/praxis_plt.json","lessons":34,"listening":0,"media":0,"official":true,"passageSets":0,"questions":1029,"quickChecks":102,"rationales":1029,"sources":144,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer"]},"topics":31,"topicsCovered":31,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":4},"publishing":{"categoryTagged":72,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/publishing.json","lessons":24,"listening":0,"media":0,"official":false,"passageSets":0,"questions":72,"quickChecks":72,"rationales":72,"sources":103,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"sat":{"categoryTagged":1053,"evidence":{"aligned":"2026-12-10","checked":"Module lengths and timing, the four Reading and Writing and four Math content domains with their shares and question ranges, question order and student-produced responses were compared with College Board's Assessment Framework for the Digital SAT Suite (version 4) on 2026-12-10. Domain mixes, typed Math answers and new items for thin domains were added; difficulty levels remain McLearn estimates.","reviews":[],"specCompared":{"by":"McLearn Media course team (AI-assisted comparison)","date":"2026-12-10","document":"College Board, Assessment Framework for the Digital SAT Suite, version 4 (PDF from satsuite.collegeboard.org, downloaded 2026-12-10)"}},"file":"courses/sat.json","lessons":34,"listening":0,"media":0,"official":true,"passageSets":0,"questions":1053,"quickChecks":102,"rationales":1053,"sources":142,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer"]},"topics":20,"topicsCovered":20,"topicsNoLesson":0,"units":7,"workedSolutions":213,"written":0},"small_biz_money":{"categoryTagged":72,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/small_biz_money.json","lessons":24,"listening":0,"media":0,"official":false,"passageSets":0,"questions":72,"quickChecks":72,"rationales":72,"sources":77,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":33,"written":0},"taxes101":{"categoryTagged":72,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/taxes101.json","lessons":24,"listening":0,"media":0,"official":false,"passageSets":0,"questions":72,"quickChecks":72,"rationales":72,"sources":77,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":28,"written":0},"workkeys":{"categoryTagged":602,"evidence":{"aligned":"2026-12-10","checked":"Test lengths, delivery, level ranges and level descriptions for Applied Math, Graphic Literacy, Workplace Documents, Applied Technology, Business Writing and Workplace Observation, and the NCRC levels were compared with ACT's own WorkKeys pages and online practice scoring key on 2026-12-10. Business Writing, level ranges and answer-choice counts were corrected; skill levels are McLearn's own tagging from ACT's descriptions.","reviews":[],"specCompared":{"by":"McLearn Media course team (AI-assisted comparison)","date":"2026-12-10","document":"ACT WorkKeys assessment pages on act.org (Applied Math, Graphic Literacy, Workplace Documents, Applied Technology, Business Writing, Workplace Observation, NCRC) and the WorkKeys Online Practice Test Scoring Key, read 2026-12-10"}},"file":"courses/workkeys.json","lessons":34,"listening":0,"media":0,"official":true,"passageSets":84,"questions":602,"quickChecks":102,"rationales":602,"sources":101,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer","Practice questions tagged to every official topic (14 of 15 covered)"]},"topics":15,"topicsCovered":14,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":2}};
+const CATALOG = {"act":{"categoryTagged":1363,"evidence":{"aligned":"2026-12-10","checked":"Section lengths, scored and field-test item counts, timing, every reporting category and its official range, Science passage formats and Writing scoring were compared with ACT's Preparing for the ACT 2026-2027 guide on 2026-12-10. The practice exam now draws each section in official category proportions; thin Math topics got new items and lesson text.","reviews":[],"specCompared":{"by":"McLearn Media course team (AI-assisted comparison)","date":"2026-12-10","document":"ACT, Preparing for the ACT Test 2026-2027 (PDF from act.org, downloaded 2026-12-10)"}},"file":"courses/act.json","lessons":34,"listening":0,"media":0,"official":true,"passageSets":49,"questions":1363,"quickChecks":102,"rationales":1363,"sources":142,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer"]},"topics":28,"topicsCovered":28,"topicsNoLesson":0,"units":7,"workedSolutions":127,"written":2},"adn":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/adn.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":21,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"ai":{"categoryTagged":90,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/ai.json","lessons":30,"listening":0,"media":0,"official":false,"passageSets":0,"questions":90,"quickChecks":90,"rationales":90,"sources":127,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":0},"autism":{"categoryTagged":90,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/autism.json","lessons":30,"listening":0,"media":0,"official":false,"passageSets":0,"questions":90,"quickChecks":90,"rationales":90,"sources":102,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":0},"automotive":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/automotive.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":14,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"billing_coding":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/billing_coding.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":7,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"biomed_tech":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/biomed_tech.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":7,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"black_history":{"categoryTagged":80,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/black_history.json","lessons":40,"listening":0,"media":0,"official":false,"passageSets":0,"questions":80,"quickChecks":120,"rationales":80,"sources":116,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":10,"workedSolutions":0,"written":0},"bloodborne":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/bloodborne.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":14,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"bsn":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/bsn.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":21,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"carpentry":{"categoryTagged":72,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/carpentry.json","lessons":30,"listening":0,"media":0,"official":false,"passageSets":0,"questions":72,"quickChecks":90,"rationales":72,"sources":97,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"civil_service":{"categoryTagged":424,"evidence":{"aligned":"2026-12-13","checked":"There is no single civil service exam, so the course follows the subject areas that federal, Postal Service, state and local announcements commonly name, and its practice exam is labeled a McLearn general format. Federal hiring (USAJOBS, USA Hire, category rating, veterans' preference, the two-page resume rule), the USPS Virtual Entry Assessment numbers 474 to 477 and its 72-hour window, CDL entry-level driver training, NREMT, the federal nurse aide training minimum, California POST's PELLETB and the CPAT were checked by web search on 2026-12-13; some agency pages (about.usps.com, cs.ny.gov, post.ca.gov) could not be opened from McLearn's build environment. State jobs links were found by web search the same day. All questions are McLearn originals.","reviews":[]},"file":"courses/civil_service.json","lessons":35,"listening":0,"media":0,"official":true,"passageSets":10,"questions":424,"quickChecks":105,"rationales":424,"sources":108,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","The official specification compared line by line, with the date, document and who compared it","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer","Practice questions tagged to every official topic (26 of 29 covered)"]},"topics":29,"topicsCovered":26,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":0},"cloud_foundations":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/cloud_foundations.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":14,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"cna":{"categoryTagged":252,"evidence":{"aligned":"2026-12-13","checked":"Question count (70, of which 60 scored and 10 pretest), the 2-hour time and the category shares (Physical Care 64%, Psychosocial 10%, Role of the Nurse Aide 26%, with their subcategories) were taken from Credentia's 2024 NNAAP written exam content outline as quoted in search results on 2026-12-13; the outline PDF could not be opened from McLearn's build environment. Federal training and testing rules were checked against 42 CFR 483.152, 483.154, 483.35 and 483.95. State exams other than NNAAP differ.","reviews":[]},"file":"courses/cna.json","lessons":30,"listening":0,"media":0,"official":true,"passageSets":0,"questions":252,"quickChecks":90,"rationales":252,"sources":102,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","The official specification compared line by line, with the date, document and who compared it","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer"]},"topics":17,"topicsCovered":17,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":0},"college_pay":{"categoryTagged":90,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/college_pay.json","lessons":30,"listening":0,"media":0,"official":false,"passageSets":0,"questions":90,"quickChecks":90,"rationales":90,"sources":98,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":7,"workedSolutions":26,"written":0},"community_health":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/community_health.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":7,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"credit_debt":{"categoryTagged":90,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/credit_debt.json","lessons":30,"listening":0,"media":0,"official":false,"passageSets":0,"questions":90,"quickChecks":90,"rationales":90,"sources":108,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":7,"workedSolutions":21,"written":0},"cybersecurity":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/cybersecurity.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":21,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"data_analytics":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/data_analytics.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":14,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"database":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/database.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":14,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"dental_assistant":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/dental_assistant.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":7,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"ekg":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/ekg.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":7,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"electrician":{"categoryTagged":72,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/electrician.json","lessons":30,"listening":0,"media":0,"official":false,"passageSets":0,"questions":72,"quickChecks":90,"rationales":72,"sources":96,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"ems":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/ems.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":7,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"entrepreneurship":{"categoryTagged":90,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/entrepreneurship.json","lessons":30,"listening":0,"media":0,"official":false,"passageSets":0,"questions":90,"quickChecks":90,"rationales":90,"sources":131,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":0},"filmmaking":{"categoryTagged":90,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/filmmaking.json","lessons":30,"listening":0,"media":0,"official":false,"passageSets":0,"questions":90,"quickChecks":90,"rationales":90,"sources":127,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":0},"financial_literacy":{"categoryTagged":90,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/financial_literacy.json","lessons":30,"listening":0,"media":0,"official":false,"passageSets":0,"questions":90,"quickChecks":90,"rationales":90,"sources":104,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":7,"workedSolutions":28,"written":0},"for890":{"categoryTagged":1024,"evidence":{"aligned":"2026-12-10","checked":"Question counts by subarea and objective (45/33/22 of 100), the two open responses, the 4-hour session and the 4-point open-response rubric were compared with Pearson's official Foundations of Reading (890) practice test on 2026-12-10. Items were added for objectives 0006 to 0009; 240 is described as Pearson's benchmark, and states set passing scores.","reviews":[],"specCompared":{"by":"McLearn Media course team (AI-assisted comparison)","date":"2026-12-10","document":"Pearson, Foundations of Reading (890) Practice Test, NT890_FOR_PT.pdf (docs.nesinc.com, downloaded 2026-12-10)"}},"file":"courses/for890.json","lessons":34,"listening":0,"media":0,"official":true,"passageSets":0,"questions":1024,"quickChecks":102,"rationales":1024,"sources":143,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer"]},"topics":12,"topicsCovered":12,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":4},"health_admin":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/health_admin.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":7,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"hipaa":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/hipaa.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":7,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"home_health":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/home_health.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":7,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"hvac":{"categoryTagged":72,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/hvac.json","lessons":30,"listening":0,"media":0,"official":false,"passageSets":0,"questions":72,"quickChecks":90,"rationales":72,"sources":97,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"imaging":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/imaging.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":7,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"industrial":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/industrial.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":14,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"investing_basics":{"categoryTagged":90,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/investing_basics.json","lessons":30,"listening":0,"media":0,"official":false,"passageSets":0,"questions":90,"quickChecks":90,"rationales":90,"sources":95,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":7,"workedSolutions":32,"written":0},"it_support":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/it_support.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":14,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"jobsite_safety":{"categoryTagged":72,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/jobsite_safety.json","lessons":30,"listening":0,"media":0,"official":false,"passageSets":0,"questions":72,"quickChecks":90,"rationales":72,"sources":97,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"lab_tech":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/lab_tech.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":14,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"leadership":{"categoryTagged":90,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/leadership.json","lessons":30,"listening":0,"media":0,"official":false,"passageSets":0,"questions":90,"quickChecks":90,"rationales":90,"sources":124,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":0},"long_term_care":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/long_term_care.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":7,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"lpn":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/lpn.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":21,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"management":{"categoryTagged":90,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/management.json","lessons":30,"listening":0,"media":0,"official":false,"passageSets":0,"questions":90,"quickChecks":90,"rationales":90,"sources":91,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":0},"medical_assistant":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/medical_assistant.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":14,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"medterm":{"categoryTagged":134,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/medterm.json","lessons":30,"listening":0,"media":0,"official":false,"passageSets":0,"questions":134,"quickChecks":90,"rationales":134,"sources":97,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"mental_health":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/mental_health.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":7,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"ministry":{"categoryTagged":72,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/ministry.json","lessons":30,"listening":0,"media":0,"official":false,"passageSets":0,"questions":72,"quickChecks":90,"rationales":72,"sources":97,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"money_basics":{"categoryTagged":90,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/money_basics.json","lessons":30,"listening":0,"media":0,"official":false,"passageSets":0,"questions":90,"quickChecks":90,"rationales":90,"sources":88,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":7,"workedSolutions":21,"written":0},"music":{"categoryTagged":90,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/music.json","lessons":30,"listening":0,"media":0,"official":false,"passageSets":0,"questions":90,"quickChecks":90,"rationales":90,"sources":127,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":0},"nbpts_ens":{"categoryTagged":486,"evidence":{"aligned":"2026-12-10","checked":"Format (about 45 selected-response items in 60 minutes and three 30-minute constructed-response exercises: Numeracy, Assessment and Collaboration), the four standard groups with their approximate shares, the specialty areas, the 0.75-4.25 scoring scale and the weight of Component 1 were compared with the official NBPTS Exceptional Needs Component 1 materials, the Assessment Center Policies and Guidelines and the Scoring Guide on 2026-12-10. All items and written tasks are McLearn originals.","reviews":[],"specCompared":{"by":"McLearn Media course team (AI-assisted comparison)","date":"2026-12-10","document":"NBPTS, ECYA/ENS Component 1 instructions, sample items and scoring rubrics; Assessment Center Policies and Guidelines; Scoring Guide; Exceptional Needs Standards (second edition). PDFs downloaded from www.nbpts.org on 2026-12-10"}},"file":"courses/nbpts_ens.json","lessons":37,"listening":0,"media":0,"official":true,"passageSets":0,"questions":486,"quickChecks":111,"rationales":486,"sources":130,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer","Practice questions tagged to every official topic (30 of 31 covered)"]},"topics":31,"topicsCovered":30,"topicsNoLesson":0,"units":8,"workedSolutions":0,"written":9},"nbpts_ens_portfolio":{"categoryTagged":150,"evidence":{"aligned":"2026-12-12","checked":"Component weights, page limits, forms, video rules (length, allowed edits, releases), timelines for Component 4 needs and impact evidence, the 110 standard and section averages, retake rules and the AI rules were compared with the official National Board Exceptional Needs Component 2, 3 and 4 instructions, the General Portfolio Instructions and the Scoring Guide on 2026-12-12. All examples and questions are McLearn originals.","reviews":[],"specCompared":{"by":"McLearn Media course team (AI-assisted comparison)","date":"2026-12-12","document":"NBPTS, ECYA/ENS Component 2, 3 and 4 instructions (2021); General Portfolio Instructions; Scoring Guide (2026). PDFs downloaded from www.nbpts.org on 2026-12-12"}},"file":"courses/nbpts_ens_portfolio.json","lessons":32,"listening":0,"media":0,"official":false,"passageSets":0,"questions":150,"quickChecks":96,"rationales":150,"sources":74,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":8,"workedSolutions":0,"written":0},"nbpts_gifted":{"categoryTagged":193,"evidence":{"aligned":"2026-12-12","checked":"Built from a McLearn gifted education outline. Every fact was checked against the sources cited in each lesson; the Component 1 format used in Unit 6 matches McLearn's comparisons of the official National Board documents (2026-12-10 and 2026-12-12). Practice prompts, examples and questions are McLearn originals.","reviews":[]},"file":"courses/nbpts_gifted.json","lessons":30,"listening":0,"media":0,"official":false,"passageSets":0,"questions":193,"quickChecks":90,"rationales":193,"sources":99,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":0},"networking":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/networking.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":14,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"ot":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/ot.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":7,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"patient_care_tech":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/patient_care_tech.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":7,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"patient_rights":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/patient_rights.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":7,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"patient_safety":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/patient_safety.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":14,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"pharmacy_tech":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/pharmacy_tech.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":14,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"phlebotomy":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/phlebotomy.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":7,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"plumbing":{"categoryTagged":72,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/plumbing.json","lessons":30,"listening":0,"media":0,"official":false,"passageSets":0,"questions":72,"quickChecks":90,"rationales":72,"sources":97,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"praxis5001":{"categoryTagged":474,"evidence":{"aligned":"2026-12-12","checked":"Format (four separately timed subtests: 5002 with 80 questions in 90 minutes, 5003 with 50 in 65, 5004 with 60 in 60 and 5005 with 55 in 60), every content category with its approximate question count and share, and the topic outlines were compared with the official ETS Study Companion for 5001 on 2026-12-12; every official topic is mapped to a lesson.","reviews":[],"specCompared":{"by":"McLearn Media course team (AI-assisted comparison)","date":"2026-12-12","document":"ETS, The Praxis Study Companion: Elementary Education: Multiple Subjects (5001), PDF downloaded from praxis.ets.org on 2026-12-12"}},"file":"courses/praxis5001.json","lessons":43,"listening":0,"media":0,"official":true,"passageSets":0,"questions":474,"quickChecks":129,"rationales":474,"sources":136,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer"]},"topics":58,"topicsCovered":58,"topicsNoLesson":0,"units":8,"workedSolutions":0,"written":0},"praxis5205":{"categoryTagged":1014,"evidence":{"aligned":"2026-12-10","checked":"Format (90 selected-response and 3 constructed-response questions in 150 minutes), the five selected-response categories with approximate counts and shares, the 25% constructed-response category and its 0-3 scoring guide, and every topic in the content outline were compared line by line with the official ETS Study Companion for 5205 on 2026-12-10; lessons and items were added for thin topics.","reviews":[],"specCompared":{"by":"McLearn Media course team (AI-assisted comparison)","date":"2026-12-10","document":"ETS, The Praxis Study Companion: Teaching Reading: Elementary (5205), PDF downloaded from praxis.ets.org on 2026-12-10"}},"file":"courses/praxis5205.json","lessons":34,"listening":0,"media":0,"official":true,"passageSets":4,"questions":1014,"quickChecks":102,"rationales":1014,"sources":111,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer"]},"topics":32,"topicsCovered":32,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":6},"praxis5355":{"categoryTagged":1016,"evidence":{"aligned":"2026-12-10","checked":"Test format (120 selected-response questions, 2 hours), the four categories with approximate counts and shares, and every subsection and topic in the content outline were compared line by line with the official ETS Study Companion for 5355 on 2026-12-10; lessons and items were added for thin topics, and an unconfirmed recommended passing score was removed.","reviews":[],"specCompared":{"by":"McLearn Media course team (AI-assisted comparison)","date":"2026-12-10","document":"ETS, The Praxis Study Companion: Special Education: Foundational Knowledge (5355), PDF downloaded from praxis.ets.org on 2026-12-10"}},"file":"courses/praxis5355.json","lessons":34,"listening":0,"media":0,"official":true,"passageSets":0,"questions":1016,"quickChecks":102,"rationales":1016,"sources":143,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer"]},"topics":25,"topicsCovered":25,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":0},"praxis5358":{"categoryTagged":1046,"evidence":{"aligned":"2026-12-10","checked":"Test format (120 selected-response questions, 2 hours), the five content categories with their approximate counts and shares, and every topic in the content outline were compared line by line with the official ETS Study Companion for 5358 on 2026-12-10. Category order was corrected and lessons and practice items were added for topics with thin coverage.","reviews":[],"specCompared":{"by":"McLearn Media course team (AI-assisted comparison)","date":"2026-12-10","document":"ETS, The Praxis Study Companion: Gifted Education (5358), PDF downloaded from praxis.ets.org on 2026-12-10"}},"file":"courses/praxis5358.json","lessons":34,"listening":0,"media":0,"official":true,"passageSets":0,"questions":1046,"quickChecks":102,"rationales":1046,"sources":141,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer"]},"topics":55,"topicsCovered":55,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":0},"praxis5362":{"categoryTagged":1016,"evidence":{"aligned":"2026-12-10","checked":"Test format (120 selected-response questions with embedded listening items, 2 hours), the six categories with approximate counts and shares, and every topic in the content outline were compared line by line with the official ETS Study Companion for 5362 on 2026-12-10; lessons and items were added for thin topics, and an unconfirmed passing-score range was removed.","reviews":[],"specCompared":{"by":"McLearn Media course team (AI-assisted comparison)","date":"2026-12-10","document":"ETS, The Praxis Study Companion: English to Speakers of Other Languages (5362), PDF downloaded from praxis.ets.org on 2026-12-10"}},"file":"courses/praxis5362.json","lessons":34,"listening":114,"media":0,"official":true,"passageSets":0,"questions":1016,"quickChecks":102,"rationales":1016,"sources":141,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer"]},"topics":39,"topicsCovered":39,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":0},"praxis5412":{"categoryTagged":1023,"evidence":{"aligned":"2026-12-10","checked":"Test format (120 selected-response questions, 2 hours 45 minutes), the six categories with approximate counts and shares, and every subsection and topic in the content outline were compared line by line with the official ETS Study Companion for 5412 on 2026-12-10; lessons and items were added for thin topics, and an unconfirmed commonly reported passing score was removed.","reviews":[],"specCompared":{"by":"McLearn Media course team (AI-assisted comparison)","date":"2026-12-10","document":"ETS, The Praxis Study Companion: Educational Leadership: Administration and Supervision (5412), PDF downloaded from praxis.ets.org on 2026-12-10"}},"file":"courses/praxis5412.json","lessons":34,"listening":0,"media":0,"official":true,"passageSets":0,"questions":1023,"quickChecks":102,"rationales":1023,"sources":141,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer"]},"topics":27,"topicsCovered":27,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":0},"praxis5752":{"categoryTagged":1016,"evidence":{"aligned":"2026-12-10","checked":"Formats (Reading 56 questions in 85 minutes; Writing 40 selected-response questions in 40 minutes plus argumentative and informative/explanatory essays of 30 minutes each; Math 56 questions in 90 minutes with a four-function calculator), category names, ranges and shares, and every topic in the three content outlines were compared line by line with the official ETS Study Companions on 2026-12-10; the Math category order was corrected and lessons and items were added for thin topics.","reviews":[],"specCompared":{"by":"McLearn Media course team (AI-assisted comparison)","date":"2026-12-10","document":"ETS, The Praxis Study Companions: Core Academic Skills for Educators: Reading (5713), Writing (5723) and Mathematics (5733), PDFs downloaded from praxis.ets.org on 2026-12-10"}},"file":"courses/praxis5752.json","lessons":34,"listening":0,"media":0,"official":true,"passageSets":9,"questions":1016,"quickChecks":102,"rationales":1016,"sources":112,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer","Practice questions tagged to every official topic (30 of 31 covered)"]},"topics":31,"topicsCovered":30,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":4},"praxis_plt":{"categoryTagged":1029,"evidence":{"aligned":"2026-12-10","checked":"Format (70 selected-response and 4 constructed-response questions in 2 hours, scored 0-2 each), the four categories with approximate counts and shares, the 25% case-history share and every topic in the test specifications were compared line by line with the official ETS Study Companion for Grades K-6 (5622) on 2026-12-10, and the Early Childhood (5621), Grades 5-9 (5623) and Grades 7-12 (5624) companions were checked the same day: same format, categories, counts and topic outline.","reviews":[],"specCompared":{"by":"McLearn Media course team (AI-assisted comparison)","date":"2026-12-10","document":"ETS, The Praxis Study Companions: Principles of Learning and Teaching, Early Childhood (5621), Grades K-6 (5622), Grades 5-9 (5623) and Grades 7-12 (5624), PDFs downloaded from praxis.ets.org on 2026-12-10"}},"file":"courses/praxis_plt.json","lessons":34,"listening":0,"media":0,"official":true,"passageSets":0,"questions":1029,"quickChecks":102,"rationales":1029,"sources":144,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer"]},"topics":31,"topicsCovered":31,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":4},"project_management":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/project_management.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":14,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"pt":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/pt.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":14,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"publishing":{"categoryTagged":90,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/publishing.json","lessons":30,"listening":0,"media":0,"official":false,"passageSets":0,"questions":90,"quickChecks":90,"rationales":90,"sources":127,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":0},"respiratory":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/respiratory.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":7,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"rn":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/rn.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":21,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"rn_bsn":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/rn_bsn.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":21,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"sat":{"categoryTagged":1053,"evidence":{"aligned":"2026-12-10","checked":"Module lengths and timing, the four Reading and Writing and four Math content domains with their shares and question ranges, question order and student-produced responses were compared with College Board's Assessment Framework for the Digital SAT Suite (version 4) on 2026-12-10. Domain mixes, typed Math answers and new items for thin domains were added; difficulty levels remain McLearn estimates.","reviews":[],"specCompared":{"by":"McLearn Media course team (AI-assisted comparison)","date":"2026-12-10","document":"College Board, Assessment Framework for the Digital SAT Suite, version 4 (PDF from satsuite.collegeboard.org, downloaded 2026-12-10)"}},"file":"courses/sat.json","lessons":34,"listening":0,"media":0,"official":true,"passageSets":0,"questions":1053,"quickChecks":102,"rationales":1053,"sources":142,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer"]},"topics":20,"topicsCovered":20,"topicsNoLesson":0,"units":7,"workedSolutions":213,"written":0},"small_biz_money":{"categoryTagged":90,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/small_biz_money.json","lessons":30,"listening":0,"media":0,"official":false,"passageSets":0,"questions":90,"quickChecks":90,"rationales":90,"sources":95,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":7,"workedSolutions":33,"written":0},"sterile_processing":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/sterile_processing.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":7,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"surgical_tech":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/surgical_tech.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":7,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"taxes101":{"categoryTagged":90,"evidence":{"aligned":"2026-12-09","checked":"Original McLearn Media course, written to its own published syllabus and rubric. There is no outside standard it claims to match.","reviews":[],"specCompared":null},"file":"courses/taxes101.json","lessons":30,"listening":0,"media":0,"official":false,"passageSets":0,"questions":90,"quickChecks":90,"rationales":90,"sources":95,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":7,"workedSolutions":28,"written":0},"tech_plus":{"categoryTagged":163,"evidence":{"aligned":"2026-12-19","checked":"Exam code FC0-U71, up to 70 questions in 60 minutes, passing score 650 on a 100 to 900 scale and the six domain weights (13/24/18/13/13/19) were taken from CompTIA's Tech+ pages and exam objectives as quoted in search results on 2026-12-19; comptia.org could not be opened from McLearn's build environment. Password guidance was checked against NIST SP 800-63B-4 and career figures against BLS.","reviews":[]},"file":"courses/tech_plus.json","lessons":33,"listening":0,"media":0,"official":true,"passageSets":0,"questions":163,"quickChecks":99,"rationales":163,"sources":107,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","The official specification compared line by line, with the date, document and who compared it","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer"]},"topics":30,"topicsCovered":30,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":0},"utility":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/utility.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":14,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"web_dev":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/web_dev.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":14,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"welding":{"categoryTagged":6,"evidence":{"aligned":"2026-12-17","checked":"Short independent career orientation, with a source-linked outline and automated structural and answer-balance validation. No official exam blueprint is claimed, and no independent subject-matter review has been recorded. December 18, 2026: each foundation includes an applied fictional case and fourth formative check; original content preserved. No independent review.","reviews":[],"specCompared":null},"file":"courses/welding.json","format":"career-primer","lessons":6,"listening":0,"media":0,"official":false,"passageSets":0,"questions":6,"quickChecks":6,"rationales":6,"sources":14,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer"]},"topics":0,"topicsCovered":0,"topicsNoLesson":0,"units":6,"workedSolutions":0,"written":0},"workkeys":{"categoryTagged":602,"evidence":{"aligned":"2026-12-10","checked":"Test lengths, delivery, level ranges and level descriptions for Applied Math, Graphic Literacy, Workplace Documents, Applied Technology, Business Writing and Workplace Observation, and the NCRC levels were compared with ACT's own WorkKeys pages and online practice scoring key on 2026-12-10. Business Writing, level ranges and answer-choice counts were corrected; skill levels are McLearn's own tagging from ACT's descriptions.","reviews":[],"specCompared":{"by":"McLearn Media course team (AI-assisted comparison)","date":"2026-12-10","document":"ACT WorkKeys assessment pages on act.org (Applied Math, Graphic Literacy, Workplace Documents, Applied Technology, Business Writing, Workplace Observation, NCRC) and the WorkKeys Online Practice Test Scoring Key, read 2026-12-10"}},"file":"courses/workkeys.json","lessons":34,"listening":0,"media":0,"official":true,"passageSets":84,"questions":602,"quickChecks":102,"rationales":602,"sources":101,"status":{"level":"Preview","missing":["A dated, documented content review that names the reviewer","A subject-matter review by a named, qualified reviewer (name and credential)","An assessment review of the question bank by a named, qualified reviewer","Practice questions tagged to every official topic (14 of 15 covered)"]},"topics":15,"topicsCovered":14,"topicsNoLesson":0,"units":7,"workedSolutions":0,"written":2}};
+const OFFLINE_CONTENT = [{"file":"courses/act.json","bytes":1124742},{"file":"courses/adn.json","bytes":35830},{"file":"courses/ai.es.json","bytes":272003},{"file":"courses/ai.json","bytes":482359},{"file":"courses/autism.json","bytes":534940},{"file":"courses/automotive.json","bytes":32779},{"file":"courses/billing_coding.json","bytes":33222},{"file":"courses/biomed_tech.json","bytes":33395},{"file":"courses/black_history.json","bytes":463082},{"file":"courses/bloodborne.json","bytes":34276},{"file":"courses/bsn.json","bytes":35065},{"file":"courses/carpentry.json","bytes":319247},{"file":"courses/civil_service.json","bytes":541940},{"file":"courses/cloud_foundations.json","bytes":33254},{"file":"courses/cna.json","bytes":427678},{"file":"courses/college_pay.json","bytes":450524},{"file":"courses/community_health.json","bytes":32926},{"file":"courses/credit_debt.json","bytes":448765},{"file":"courses/cybersecurity.json","bytes":35262},{"file":"courses/data_analytics.json","bytes":32342},{"file":"courses/database.json","bytes":32175},{"file":"courses/dental_assistant.json","bytes":31872},{"file":"courses/ekg.json","bytes":33192},{"file":"courses/electrician.json","bytes":400407},{"file":"courses/ems.json","bytes":33402},{"file":"courses/entrepreneurship.es.json","bytes":281901},{"file":"courses/entrepreneurship.json","bytes":497019},{"file":"courses/filmmaking.es.json","bytes":269996},{"file":"courses/filmmaking.json","bytes":475848},{"file":"courses/financial_literacy.json","bytes":455162},{"file":"courses/for890.json","bytes":1013151},{"file":"courses/health_admin.json","bytes":31286},{"file":"courses/hipaa.json","bytes":33668},{"file":"courses/home_health.json","bytes":32544},{"file":"courses/hvac.json","bytes":355931},{"file":"courses/imaging.json","bytes":32809},{"file":"courses/industrial.json","bytes":33345},{"file":"courses/investing_basics.json","bytes":350997},{"file":"courses/it_support.json","bytes":33808},{"file":"courses/jobsite_safety.json","bytes":339014},{"file":"courses/lab_tech.json","bytes":33928},{"file":"courses/leadership.es.json","bytes":270306},{"file":"courses/leadership.json","bytes":486187},{"file":"courses/long_term_care.json","bytes":33270},{"file":"courses/lpn.json","bytes":36811},{"file":"courses/management.json","bytes":473674},{"file":"courses/medical_assistant.json","bytes":33236},{"file":"courses/medterm.json","bytes":378657},{"file":"courses/mental_health.json","bytes":33064},{"file":"courses/ministry.json","bytes":345461},{"file":"courses/money_basics.json","bytes":426224},{"file":"courses/music.es.json","bytes":268485},{"file":"courses/music.json","bytes":472849},{"file":"courses/nbpts_ens.json","bytes":738354},{"file":"courses/nbpts_ens_portfolio.json","bytes":359972},{"file":"courses/nbpts_gifted.json","bytes":477930},{"file":"courses/networking.json","bytes":32312},{"file":"courses/ot.json","bytes":33290},{"file":"courses/patient_care_tech.json","bytes":32895},{"file":"courses/patient_rights.json","bytes":33857},{"file":"courses/patient_safety.json","bytes":34025},{"file":"courses/pharmacy_tech.json","bytes":34038},{"file":"courses/phlebotomy.json","bytes":33054},{"file":"courses/plumbing.json","bytes":365127},{"file":"courses/praxis5001.json","bytes":614520},{"file":"courses/praxis5205.json","bytes":894634},{"file":"courses/praxis5355.json","bytes":1276247},{"file":"courses/praxis5358.json","bytes":1144599},{"file":"courses/praxis5362.json","bytes":1054352},{"file":"courses/praxis5412.json","bytes":1183123},{"file":"courses/praxis5752.json","bytes":900526},{"file":"courses/praxis_plt.json","bytes":958771},{"file":"courses/project_management.json","bytes":33161},{"file":"courses/pt.json","bytes":34602},{"file":"courses/publishing.es.json","bytes":267650},{"file":"courses/publishing.json","bytes":481208},{"file":"courses/respiratory.json","bytes":32622},{"file":"courses/rn.json","bytes":36578},{"file":"courses/rn_bsn.json","bytes":35156},{"file":"courses/sat.json","bytes":829109},{"file":"courses/small_biz_money.json","bytes":351840},{"file":"courses/sterile_processing.json","bytes":32778},{"file":"courses/surgical_tech.json","bytes":33094},{"file":"courses/taxes101.json","bytes":345278},{"file":"courses/tech_plus.json","bytes":401975},{"file":"courses/utility.json","bytes":33680},{"file":"courses/web_dev.json","bytes":32303},{"file":"courses/welding.json","bytes":33502},{"file":"courses/workkeys.json","bytes":675973},{"file":"languages/ar.json","bytes":177460},{"file":"languages/de.json","bytes":140796},{"file":"languages/en.json","bytes":98107},{"file":"languages/es.json","bytes":93947},{"file":"languages/fr.json","bytes":155792},{"file":"languages/ja.json","bytes":196705},{"file":"languages/ko.json","bytes":156753},{"file":"languages/pt.json","bytes":137383},{"file":"languages/zh.json","bytes":187487}];
 const EVIDENCE_NEXT_MONTHS = 6;
 {
 /* ===================== Setup & data merge ===================== */
@@ -1995,11 +3025,13 @@ const APP_NAME = 'McLearn Media Learning Headquarters';
 const LESSON_MIN = 5;           // fallback minutes for a lesson with no text
 const Q_MIN = 1.5;              // estimated minutes credited per practice question
 const ID_MAP = {'praxis-5358':'praxis5358','praxis-5412':'praxis5412','praxis-5362':'praxis5362','praxis-5355':'praxis5355','act-prep':'act','sat-prep':'sat','entrepreneurship':'entrepreneurship','filmmaking':'filmmaking','music':'music','writing':'publishing','ai-productivity':'ai','leadership':'leadership'};
-const PUBLISHER = {praxis5358:'ETS',praxis5412:'ETS',praxis5362:'ETS',praxis5355:'ETS',praxis_plt:'ETS',praxis5752:'ETS',praxis5205:'ETS',praxis5001:'ETS',nbpts_ens:'NBPTS',nbpts_ens_portfolio:'NBPTS',nbpts_gifted:'NBPTS',for890:'Pearson',act:'ACT, Inc.',sat:'College Board',workkeys:'ACT, Inc.',cna:'State nurse aide exam (NNAAP and others)',civil_service:'Federal, state and local agencies (no single exam)'};
+const PUBLISHER = {tech_plus:'CompTIA',praxis5358:'ETS',praxis5412:'ETS',praxis5362:'ETS',praxis5355:'ETS',praxis_plt:'ETS',praxis5752:'ETS',praxis5205:'ETS',praxis5001:'ETS',nbpts_ens:'NBPTS',nbpts_ens_portfolio:'NBPTS',nbpts_gifted:'NBPTS',for890:'Pearson',act:'ACT, Inc.',sat:'College Board',workkeys:'ACT, Inc.',cna:'State nurse aide exam (NNAAP and others)',civil_service:'Federal, state and local agencies (no single exam)'};
 const EXTRA_DEFAULTS = {
   medterm:{tags:['healthcare','medical terminology','anatomy','nursing','medical assistant','career','high school']},
   civil_service:{tags:['career','government jobs','civil service','federal jobs','postal','state jobs','police','firefighter','clerical','certification prep'],refs:[['USAJOBS','https://www.usajobs.gov/'],['USPS careers','https://about.usps.com/careers/'],['USA.gov: Help with your job search','https://www.usa.gov/job-help'],['CareerOneStop: license finder','https://www.careeronestop.org/Toolkit/Training/find-licenses.aspx']],
     projects:[{title:'My government job plan',prompt:'Use the Government jobs in my state page to find three government jobs you could apply for (federal, state, county or city). For each, write the exam or assessment it uses, the minimum qualifications, the closing date and any license it requires.'},{title:'Interview stories',prompt:'Write five STAR stories (Situation, Task, Action, Result) that show teamwork, handling an upset person, following a rule under pressure, fixing a mistake and serving the public. Practice each aloud in about two minutes.'}]},
+  tech_plus:{tags:['technology','IT','computers','CompTIA Tech+','FC0-U71','career','certification prep'],refs:[['CompTIA Tech+ certification page and exam objectives (FC0-U71)','https://www.comptia.org/en-us/certifications/tech/'],['NIST SP 800-63B: Digital identity guidelines (passwords and MFA)','https://pages.nist.gov/800-63-4/sp800-63b.html'],['CISA: Secure Our World (basic cyber hygiene)','https://www.cisa.gov/secure-our-world'],['BLS Occupational Outlook: Computer support specialists','https://www.bls.gov/ooh/computer-and-information-technology/computer-support-specialists.htm']],
+    projects:[{title:'Build a home tech kit',prompt:'Inventory every device in your home: type, operating system, storage, how it connects and how it is backed up. Note one security fix for each (update, stronger sign-in, backup) and do it.'},{title:'Troubleshoot like a technician',prompt:'Pick a real computer or phone problem you or a friend had. Write it up with the troubleshooting steps from Unit 1: identify, theory, test, plan, fix, verify, document.'}]},
   cna:{tags:['healthcare','nursing','CNA','nurse aide','career','certification prep'],refs:[['Credentia: NNAAP Nurse Aide Candidate Handbooks and Written Exam Content Outline','https://credentia.com/test-takers/nnaap'],['42 CFR 483.152: Nurse aide training program requirements','https://www.law.cornell.edu/cfr/text/42/483.152'],['CDC: Hand hygiene in healthcare settings','https://www.cdc.gov/clean-hands/hcp/index.html'],['CareerOneStop: Nursing assistants','https://www.careeronestop.org/']],
     projects:[{title:'My state checklist',prompt:'Find your state\'s nurse aide registry and testing page. Write down the approved training programs near you, the exam company, the fees, what to bring on test day, and how long you have to test after training.'},{title:'Skills practice log',prompt:'Pick five skills from the skills-test lesson. For each, write the steps from memory, practice them with a partner or instructor watching, and log what you missed until you can do each one without the list.'},{title:'Report like a pro',prompt:'Write three short reports to a nurse using what you observed in a practice scenario: one routine, one about a change in condition, and one about a possible abuse concern. Keep each to facts you saw or heard.'}]},
   small_biz_money:{tags:['finance', 'small business', 'entrepreneurship', 'pricing', 'cash flow', 'business taxes', 'Mississippi', 'high school', 'homeschool']},
@@ -2105,8 +3137,51 @@ const COURSE_VERSIONS = {
   jobsite_safety:1,
   carpentry:1,
   cna:1,
+  tech_plus:1,
   civil_service:1,
-  medterm:1
+  medterm:1,
+  adn:1,
+  automotive:1,
+  billing_coding:1,
+  biomed_tech:1,
+  bloodborne:1,
+  bsn:1,
+  cloud_foundations:1,
+  community_health:1,
+  cybersecurity:1,
+  data_analytics:1,
+  database:1,
+  dental_assistant:1,
+  ekg:1,
+  ems:1,
+  health_admin:1,
+  hipaa:1,
+  home_health:1,
+  imaging:1,
+  industrial:1,
+  it_support:1,
+  lab_tech:1,
+  long_term_care:1,
+  lpn:1,
+  medical_assistant:1,
+  mental_health:1,
+  networking:1,
+  ot:1,
+  patient_care_tech:1,
+  patient_rights:1,
+  patient_safety:1,
+  pharmacy_tech:1,
+  phlebotomy:1,
+  project_management:1,
+  pt:1,
+  respiratory:1,
+  rn:1,
+  rn_bsn:1,
+  sterile_processing:1,
+  surgical_tech:1,
+  utility:1,
+  web_dev:1,
+  welding:1
 };
 const FULL = Object.fromEntries(Object.keys(COURSE_VERSIONS).filter(id => CATALOG[id]).map(id => [id, {file:CATALOG[id].file, version:COURSE_VERSIONS[id], lessons:CATALOG[id].lessons, questions:CATALOG[id].questions}]));
 const loading = {};
@@ -2127,6 +3202,7 @@ function applyFull(c, d){
   c.written = d.written || null;
   c.writtenIntro = d.writtenIntro || null;
   c.reviewStatus = d.reviewStatus || c.reviewStatus;
+  c.extension = d.extension || null; c.translationCoverage = d.translationCoverage || null;
   c.reviewed = d.reviewed || c.reviewed;
   c.projects = d.units.flatMap(u => u.lessons.filter(l => l.apply).map(l => ({title:l.title, prompt:l.apply})));
   c.examples = [];
@@ -2183,7 +3259,7 @@ const VERIFY_STEPS = [
 /* ===================== State ===================== */
 function fresh(){
   return {version:2, name:'', since:new Date().toISOString(), progress:{}, completedLessons:[], lessonDates:{}, questionAttempts:0, correctAnswers:0,
-    estimatedMinutes:0, goals:[], notes:[], lessonNotes:{}, lastCourse:null, theme:'system', textSize:'device', speechRate:1, voice:'', keepAwake:true, vibrate:true, activity:[], interests:[], path:null,
+    estimatedMinutes:0, goals:[], notes:[], lessonNotes:{}, lastCourse:null, theme:'system', textSize:'device', speechRate:1, voice:'', soundEnabled:false, keepAwake:true, vibrate:true, activity:[], interests:[], path:null,
     practiceHistory:[], qLast:{}, projects:[], lastBackup:null, courseVersion:{}, examHistory:[], plan:{}, examLive:null,
     srs:{}, examDate:{}, passScore:{}, diag:{}, conf:[], errs:{}, requests:[], tdChecked:{}, reviewDays:[], recall:{},
     regionalPlan:{regionType:'us_state', jurisdictionName:'', targetCredential:'', localBenchmark:'', bundledCourses:[], checked:{}}};
@@ -2201,7 +3277,7 @@ function normalize(p){
   if (!['light','dark','system'].includes(o.theme)) o.theme = 'system';
   if (!['device','large','xlarge'].includes(o.textSize)) o.textSize = 'device';
   o.speechRate = [0.75, 1, 1.25, 1.5, 1.75].includes(+o.speechRate) ? +o.speechRate : 1;
-  o.voice = typeof o.voice === 'string' ? o.voice : ''; o.keepAwake = o.keepAwake !== false; o.vibrate = o.vibrate !== false;
+  o.voice = typeof o.voice === 'string' ? o.voice : ''; o.soundEnabled = o.soundEnabled === true; o.keepAwake = o.keepAwake !== false; o.vibrate = o.vibrate !== false;
   o.name = String(o.name || '').slice(0, 40);
   o.version = 2;
   return o;
@@ -2261,8 +3337,8 @@ const psgBody = t => t.split(/\n\s*\n/).map(b => { if (/^\s*%chart/.test(b)) ret
   flush(); return out.join(''); }).join('');
 const psg = (c, q) => { const x = q && q.p && c && c.passages && c.passages[q.p]; return (x ? `<details class="passage" open><summary>${esc(x.title)}</summary><div class="psgtext" tabindex="0">${psgBody(x.text)}</div></details>` : '') + (q && q.audio ? audioBox(q.audio) : ''); };
 /* Listening items (q.audio): played with the device's read-aloud voice; the transcript is there for anyone who can't use audio. */
-const audioBox = t => `<div class="passage listen"><div class="row" style="align-items:center;padding:10px 14px">${'speechSynthesis' in window ? `<button class="btn" data-act="playAudio" data-a="${esc(t)}">▶ Play the recording</button><span class="small muted">Listen first, then answer. You can play it again.</span>` : `<span class="small">This device can't play the recording. Read the transcript below.</span>`}</div>
-  <details style="padding:0 14px 10px"${'speechSynthesis' in window ? '' : ' open'}><summary class="small">Show the transcript</summary><div class="psgtext">${t.split(/(?=\b(?:Teacher|Student(?: \d)?|Parent|Colleague|Counselor|Speaker):)/).map(l => `<p>${esc(l.trim())}</p>`).join('')}</div></details></div>`;
+const audioBox = t => `<div class="passage listen"><div class="row" style="align-items:center;padding:10px 14px">${'speechSynthesis' in window ? `<button class="btn" data-act="playAudio" data-a="${esc(t)}">▶ Play the recording</button><span class="small muted">Listen first, then answer, or use the transcript with sound off.</span>` : `<span class="small">This device can't play the recording. Read the transcript below.</span>`}</div>
+  <details style="padding:0 14px 10px"${DEV.speech && soundOn() ? '' : ' open'}><summary class="small">Show the transcript</summary><div class="psgtext">${t.split(/(?=\b(?:Teacher|Student(?: \d)?|Parent|Colleague|Counselor|Speaker):)/).map(l => `<p>${esc(l.trim())}</p>`).join('')}</div></details></div>`;
 /* Keep the questions of one passage together and in order, wherever the set landed. */
 const keepSets = (list, c) => { const seen = {}, out = []; list.forEach(x => { const p = c.questions[x.qi].p; if (!p) out.push(x); else if (!seen[p]) { seen[p] = list.filter(y => c.questions[y.qi].p === p).sort((a, b) => c.questions[a.qi].pn - c.questions[b.qi].pn); out.push(...seen[p]); } }); return out; };
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -2362,7 +3438,7 @@ const HQ = `<svg viewBox="0 0 420 260" role="img" aria-label="Drawing of the McL
 function card(c){
   const p = cpct(c), st = prog(c.id).started;
   return `<article class="card"><div>${divTag(c)}<span class="tag">${esc(c.category)}</span></div>
-  <h3>${esc(c.title)}</h3><p>${esc(c.tagline || c.description)}</p>${FULL[c.id] ? '<span class="tag orig">Complete course</span>' + statusBadge(c) : ''}${meter(p)}
+  <h3>${esc(c.title)}</h3><p>${esc(c.tagline || c.description)}</p>${FULL[c.id] ? '<span class="tag orig">' + (c.format === 'career-primer' ? 'Career foundation' : 'Extended course') + '</span>' + statusBadge(c) : ''}${meter(p)}
   <div class="meta"><span>${nLessons(c)} lessons · ${nQuestions(c)} questions</span><span>${p}%</span></div>
   <a class="btn ${st ? '' : 'quiet'}" href="#course-${c.slug}" aria-label="${isDone(c) ? 'Review course' : st ? 'Continue' : 'View course'}: ${esc(c.title)}">${isDone(c) ? 'Review course' : st ? 'Continue' : 'View course'}</a></article>`;
 }
@@ -2455,14 +3531,14 @@ V.course = c => {
     <h1 tabindex="-1">${esc(c.title)}</h1><p>${esc(c.description)}</p>
     <h3>You will be able to</h3><ul>${c.objectives.map(o => `<li>${esc(o)}</li>`).join('')}</ul>
     <div class="row" style="margin-top:14px">${n === null ? `<a class="btn" href="#practice-${c.slug}">Practice this course</a>` : `<a class="btn" href="#lesson-${c.slug}-${n}">${p.started ? 'Continue with lesson ' + (n + 1) : 'Start lesson 1'}</a>`}
-    <button class="btn quiet" data-act="startSet" data-k="${c.slug}">Practice all ${c.questions.length}</button><button class="btn quiet" data-act="startSet" data-k="${c.slug}" data-n="5">Quick 5</button>${miss ? `<button class="btn ghost" data-act="practiceMissed" data-c="${c.slug}">Retry ${miss} missed</button>` : ''}</div></div>
+    <button class="btn quiet" data-act="startSet" data-k="${c.slug}">Practice all ${c.questions.length}</button><button class="btn quiet" data-act="startSet" data-k="${c.slug}" data-n="${Math.min(5,c.questions.length)}">Quick ${Math.min(5,c.questions.length)}</button>${miss ? `<button class="btn ghost" data-act="practiceMissed" data-c="${c.slug}">Retry ${miss} missed</button>` : ''}</div></div>
     <dl class="facts"><div><dt>Progress</dt><dd>${cpct(c)}%${meter(cpct(c))}</dd></div>
       <div><dt>Lessons</dt><dd>${p.completed.length} of ${nLessons(c)}</dd></div>
       <div><dt>Reading time</dt><dd>about ${c.readMin} min</dd></div>
       <div><dt>Practice questions</dt><dd>${c.questions.length}</dd></div>
       <div><dt>Best practice score</dt><dd>${best === null ? 'Not yet' : best + '%'}</dd></div>
       <div><dt>Level</dt><dd>${esc(c.level)}</dd></div>
-      <div><dt>Last checked</dt><dd>${esc(fmtDate(c.reviewed + 'T12:00'))}</dd></div></dl></div>
+      <div><dt>Recorded source date</dt><dd>${esc(fmtDate(c.reviewed + 'T12:00'))}</dd></div></dl></div>
   <div class="capgrid">
     <button class="cap" data-act="jump" data-id="lessons"><b>Teach me</b><span>${nLessons(c)} guided lessons</span></button>
     <button class="cap" data-act="jump" data-id="examples"><b>Show me</b><span>${c.full ? 'A worked example in every lesson' : c.examples.length ? c.examples.length + ' worked examples' : 'Coming in the next content update'}</span></button>
@@ -2490,7 +3566,7 @@ V.course = c => {
     <h3>What completion means</h3><p>${acad ? `Completing this program means you recorded every lesson as finished on this device. It is a personal study record. It is not an official score, license, certification, endorsement or academic credit, and McLearn Media is not affiliated with ${esc(c.publisher || 'the test publisher')}.` : 'Completing this course means you recorded every lesson as finished and can show your applied projects in your portfolio. It is a personal learning record from McLearn Media, not a certification, license or academic credit.'}</p>
     ${c.crosswalk ? crosswalkView(c) : c.blueprint ? `<h3>How this course maps to the test</h3><p class="muted small">${esc(c.outline || '')}</p><table class="stack"><thead><tr><th>Official content category</th><th class="num">Share of the test</th><th>Units here</th></tr></thead><tbody>
     ${c.blueprint.map(b => `<tr><td>${esc(b.category)}</td><td class="num" data-l="Share of the test">${esc(b.share)}</td><td data-l="Units here">${esc(b.units)}</td></tr>`).join('')}</tbody></table>` : ''}
-    <h3>Content status</h3><p>${esc(c.reviewStatus)}</p><p class="small"><b>Last checked against official sources:</b> ${esc(fmtDate(c.reviewed + 'T12:00'))}.</p>
+    <h3>Content status</h3><p>${esc(c.reviewStatus)}</p><p class="small"><b>Recorded source snapshot (not independent review):</b> ${esc(fmtDate(c.reviewed + 'T12:00'))}.</p>
     <h3>Sources and official information</h3>${c.refs.length ? `<ul>${c.refs.map(([t, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join('')}</ul>` : '<p class="muted">Sources will be added during content review.</p>'}
   </section>`;
 };
@@ -2765,6 +3841,16 @@ const EXAMS = {
       ['U.S. Postal Service careers', 'https://about.usps.com/careers/', 'Apply for Postal Service jobs; many entry-level jobs then send a Virtual Entry Assessment link (474, 475, 476 or 477).'],
       ['USA.gov: state and local government websites', 'https://www.usa.gov/states', 'Find your state, county and city governments. Their human resources or civil service pages post local exam announcements.']],
     note:'No single civil service exam exists. Federal agencies, the Postal Service, every state and many counties and cities write or buy their own tests with their own subjects, length, time limits and passing points. This practice exam is a McLearn general format built from the subjects announcements commonly name: 100 questions in 150 minutes. It is not any agency\'s test, and your score here is not an official score. See Government jobs in my state (#govjobs) for your own state\'s official site.'},
+  tech_plus:{name:'CompTIA Tech+ (FC0-U71) style practice exam', scale:'CompTIA reports Tech+ on a scale of 100 to 900', pass:'CompTIA lists a passing score of 650 on the 100 to 900 scale. McLearn shows a percent correct only, which is an estimate and not a CompTIA score.',
+    sections:[{name:'Tech+ practice exam', count:70, minutes:60, cats:[
+      ['IT Concepts and Terminology', 9, ['IT Concepts and Terminology']],
+      ['Infrastructure', 17, ['Infrastructure']],
+      ['Applications and Software', 13, ['Applications and Software']],
+      ['Software Development Concepts', 9, ['Software Development Concepts']],
+      ['Data and Database Fundamentals', 9, ['Data and Database Fundamentals']],
+      ['Security', 13, ['Security']]]}],
+    official:[['CompTIA Tech+ certification', 'https://www.comptia.org/en-us/certifications/tech/', 'The official exam objectives, current exam code, price and how to schedule with Pearson VUE. Check here before you book: details change.']],
+    note:'Built on the CompTIA Tech+ FC0-U71 exam objectives as described publicly: up to 70 questions in 60 minutes, with six domains weighted about 13%, 24%, 18%, 13%, 13% and 19%. The real exam can include performance-based tasks that this practice can\'t copy. McLearn is independent and is not affiliated with or endorsed by CompTIA.'},
   cna:{name:'Nurse aide (CNA) written exam, NNAAP-style', scale:'Most states report pass or fail for the written (or oral) exam and the skills evaluation separately', pass:'Each state and its testing company set the passing standard, and you must pass both the knowledge exam and the skills evaluation to be listed on the nurse aide registry. Check your state\'s candidate handbook.',
     sections:[{name:'Written exam', count:70, minutes:120, cats:[
       ['Physical Care: Activities of Daily Living', 15, ['Activities of Daily Living']],
@@ -3329,7 +4415,7 @@ V.notFound = h => {
     <div class="row"><a class="btn" href="#home">Go to Home</a><a class="btn quiet" href="#explore">Browse all courses</a></div></section>`;
 };
 function renderScreen(){
-  const h = decodeURIComponent(location.hash.slice(1)) || 'home';
+  let h; try { h = decodeURIComponent(location.hash.slice(1)) || 'home'; } catch (_) { h = location.hash.slice(1) || 'home'; }
   let html, nav = h, title;
   let m;
   if (V[h] && !['course','lesson','practice'].includes(h)) { html = V[h](); }
@@ -3337,7 +4423,7 @@ function renderScreen(){
   else if ((m = [0, courseRoute(h)]) && m[1] && bySlug(m[1]) && FULL[bySlug(m[1]).id] && !bySlug(m[1]).full) {
     const c = bySlug(m[1]); nav = c.division; title = c.title;
     html = `<div class="band"><h1 tabindex="-1">${esc(c.title)}</h1><p class="muted" role="status">Opening the full course…</p>${meter(40)}</div>`;
-    const p = ensureFull(c); if (p) p.then(() => render(), () => { $('#main').innerHTML = `<div class="band"><h1 tabindex="-1">${esc(c.title)}</h1><p class="note">This course could not be loaded. Check your connection and try again.</p><div class="row"><button class="btn" onclick="location.reload()">Try again</button><a class="btn quiet" href="#explore">Back to courses</a></div></div>`; });
+    const requestedHash = location.hash; const p = ensureFull(c); if (p) p.then(() => { if (location.hash === requestedHash) render(); }, () => { if (location.hash !== requestedHash) return; $('#main').innerHTML = `<div class="band"><h1 tabindex="-1">${esc(c.title)}</h1><p class="note">This course could not be loaded. Check your connection and try again.</p><div class="row"><button class="btn" onclick="location.reload()">Try again</button><a class="btn quiet" href="#explore">Back to courses</a></div></div>`; });
   }
   else if ((m = h.match(/^course-(.+)$/)) && bySlug(m[1])) { const c = bySlug(m[1]); html = V.course(c); nav = c.division; title = c.title; }
   else if ((m = h.match(/^lesson-(.+)-(\d+)$/)) && bySlug(m[1]) && bySlug(m[1]).lessons[+m[2]]) { const c = bySlug(m[1]); startCourse(c); html = V.lesson(c, +m[2]); nav = c.division; title = c.title; }
@@ -3377,7 +4463,7 @@ document.addEventListener('keydown', e => { if (e.key !== 'Tab') return; const d
 function applyTheme(){
   const dark = S.theme === 'dark' || (S.theme === 'system' && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
   document.documentElement.dataset.theme = dark ? 'dark' : 'light';
-  const mc = document.querySelector('meta[name=theme-color]'); if (mc) mc.content = dark ? '#141210' : '#f6f1e8';
+  const mc = document.querySelector('meta[name=theme-color]'); if (mc) mc.content = dark ? '#0e1a23' : '#f4f6f7';
 }
 function closeMenu(){ $('#side').classList.remove('open'); $('#scrim').classList.remove('open'); $('#menuBtn').setAttribute('aria-expanded', 'false'); }
 
@@ -3388,7 +4474,7 @@ function restoreFrom(text){
   let parsed; try { parsed = JSON.parse(text); } catch (e) { toast('That is not valid backup text.'); return; }
   const d = parsed && (parsed.data || parsed);
   if (!d || typeof d !== 'object' || typeof d.progress !== 'object' || !Array.isArray(d.completedLessons)) { toast('This does not look like a McLearn learning backup.'); return; }
-  ask('Restoring replaces the progress saved in this browser.', () => { S = normalize(d); save(); applyTheme(); applyTextSize(); redraw(); toast('Backup restored.'); }, 'Restore backup');
+  ask('Restoring replaces the progress saved in this browser.', () => { S = normalize(retainDeviceAudio(d)); save(); applyTheme(); applyTextSize(); redraw(); toast('Backup restored.'); }, 'Restore backup');
 }
 
 /* ===================== Actions ===================== */
@@ -3459,7 +4545,7 @@ const A = {
   exportCatalog(){ const blob = new Blob([catalogJSON()], {type:'application/json'}), url = URL.createObjectURL(blob), a = document.createElement('a'); a.href = url; a.download = `mclearn-course-content-${localDay()}.json`; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 1000); toast('Course file created. If nothing downloaded, use Copy course content.'); },
   copyCatalog(){ copy(catalogJSON(), 'Course content copied.'); },
   restoreText(){ const t = $('#rtxt').value.trim(); if (!t) { toast('Paste your backup text first.'); return; } restoreFrom(t); },
-  reset(){ ask('This erases all progress, goals, notes and projects in this browser. Download a backup first if you might want them.', () => { const th = S.theme; S = fresh(); S.theme = th; P = null; save(); location.hash = 'home'; redraw(); toast('Everything was erased.'); }, 'Erase everything'); }
+  reset(){ ask('This erases all progress, goals, notes and projects in this browser. Download a backup first if you might want them.', () => { const th = S.theme; startVoiceChannel(); soundEpoch++; S = fresh(); S.theme = th; P = null; save(); location.hash = 'home'; redraw(); toast('Everything was erased.'); }, 'Erase everything'); }
 };
 function copy(text, msg, after){
   const fallback = () => { const t = $('#bk') || document.createElement('textarea'); t.value = text; t.classList.remove('sr'); t.removeAttribute('aria-hidden'); t.style.minHeight = '160px'; if (!t.parentNode) $('#main').appendChild(t); t.focus(); t.select(); toast('Select all and copy the text in the box.'); };
@@ -3520,16 +4606,60 @@ function applyTextSize(){ const d = document.documentElement; if (S.textSize ===
 
 /* ---- Read aloud: the device's own voices; volume and mute stay with the device ---- */
 const SPK = {on:false, paused:false, q:[], i:0, hash:'', gen:0, collect:null};
+/* Unified voice and sound policy. The "Standard" voice is a deterministic, language-matched
+   device TTS profile, not a bundled or cloud voice. Device voice inventories differ. */
+const DEVICE_VOICE='@device';
+const soundOn=()=>S.soundEnabled===true;
+let soundEpoch=0;
+const retainDeviceAudio=d=>({...d,voice:S.voice,speechRate:S.speechRate,soundEnabled:S.soundEnabled,langs:{...(d.langs||{}),voice:(S.langs&&S.langs.voice)||{}}});
+const voiceLang=x=>String(x||'').replace(/_/g,'-').toLowerCase();
+const voiceBase=x=>voiceLang(x).split('-')[0];
 function voiceList(){
   if (!DEV.speech) return [];
-  const all = speechSynthesis.getVoices(), en = all.filter(v => /^en([-_]|$)/i.test(v.lang));
-  return (en.length ? en : all).slice().sort((a, b) => (b.localService - a.localService) || a.name.localeCompare(b.name));
+  try{return (speechSynthesis.getVoices()||[]).filter(v=>v&&v.voiceURI&&v.lang).slice().sort((a,b)=>(Number(!!b.localService)-Number(!!a.localService))||String(a.name).localeCompare(String(b.name))||String(a.voiceURI).localeCompare(String(b.voiceURI)));}catch(_){return [];}
 }
+function resolveVoice(language='en-US',choice=S.voice,exclude=''){
+  const lang=voiceLang(language),base=voiceBase(lang),vs=voiceList().filter(v=>voiceBase(v.lang)===base&&v.voiceURI!==exclude);
+  const exact=v=>voiceLang(v.lang)===lang;
+  return vs.find(v=>v.voiceURI===choice)|| (choice===DEVICE_VOICE&&(vs.find(v=>v.default&&exact(v))||vs.find(v=>v.default))) || vs.find(v=>v.localService&&exact(v)&&v.default)||vs.find(v=>v.localService&&exact(v))||vs.find(v=>exact(v))||vs.find(v=>v.localService&&v.default)||vs.find(v=>v.localService)||vs.find(v=>v.default)||vs[0]||null;
+}
+function speechConfig(u, language='en-US', rate=+S.speechRate||1, choice=S.voice){
+  const lang=String(language||'en-US').replace(/_/g,'-'),v=resolveVoice(lang,choice);
+  if(v)u.voice=v;u.lang=v?v.lang:lang;u.rate=Math.max(.5,Math.min(2,Number(rate)||1));u.pitch=1;u.volume=soundOn()?1:0;return u;
+}
+function speechPlay(u){if(!DEV.speech||!soundOn())return false;try{u.volume=1;speechSynthesis.speak(u);return true;}catch(_){return false;}}
+function requireSound(){if(soundOn())return true;toast('Sound is off. Turn sound on using the speaker button at the top.');return false;}
+function voiceOptions(selected=S.voice,lang=''){
+  const vs=voiceList().filter(v=>!lang||voiceBase(v.lang)===voiceBase(lang));
+  return opt('',selected,'McLearn Standard (language matched)')+opt(DEVICE_VOICE,selected,'Device default')+((selected&&selected!==DEVICE_VOICE&&!vs.some(v=>v.voiceURI===selected))?opt(selected,selected,'Saved voice (not currently available)'):'')+vs.map(v=>opt(v.voiceURI,selected,v.name+' ('+v.lang+')'+(v.localService?' · on device':''))).join('');
+}
+function syncSoundUI(){
+  const b=document.getElementById('soundBtn'),on=soundOn();
+  if(b){b.setAttribute('aria-pressed',String(on));b.setAttribute('aria-label',on?'Sound on. Turn sound off':'Sound off. Turn sound on');b.title=on?'Sound on':'Sound off';b.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/>'+ (on?'<path d="M15 9a4 4 0 0 1 0 6m3-9a8 8 0 0 1 0 12"/>':'<path d="m16 9 5 6m0-6-5 6"/>')+'</svg><span>'+(on?'Sound on':'Sound off')+'</span>';}
+  document.querySelectorAll('[data-act=soundToggle]:not(#soundBtn)').forEach(el=>{el.setAttribute('aria-pressed',String(on));el.textContent=on?'Sound on · Turn off':'Sound off · Turn on';});
+  const st=document.getElementById('soundStatus');if(st)st.textContent=on?'Sound is on. Playback starts only when you choose.':'Sound is off. Text, captions and silent presentations remain available.';
+  const v=document.getElementById('voiceResolved');if(v){const x=resolveVoice('en-US');v.textContent=x?'English narration: '+x.name+' ('+x.lang+'). Other languages use matching voices.':'Voice list is not available yet. Add a voice in device settings or try again.';}
+}
+function syncNativeSound(){
+  document.querySelectorAll('audio,video').forEach(el=>{if(!soundOn()){if(!el.muted){el.dataset.hqSoundMuted='1';el.muted=true;}if(el.tagName==='AUDIO'&&!el.paused)el.pause();}else if(el.dataset.hqSoundMuted){delete el.dataset.hqSoundMuted;el.muted=false;}});
+  if(!soundOn())document.querySelectorAll('.yt iframe').forEach(frame=>{const w=frame.closest('.yt');if(w&&w.dataset.hqPlayerFallback){w.innerHTML=w.dataset.hqPlayerFallback;delete w.dataset.hqPlayerFallback;}else frame.remove();});
+}
+function cancelVoiceQuiz(){if(typeof VQ!=='undefined'&&(VQ.on||VQ.rec)){VQ.on=false;VQ.gen++;if(VQ.rec)try{VQ.rec.abort();}catch(_){}const b=document.querySelector('[data-act=vqStop]');if(b){b.dataset.act='vqGo';b.textContent='Resume voice';}}}
+function startVoiceChannel(){if(typeof window.stopLessonMedia==='function')window.stopLessonMedia();if(SPK.on)speakStop();if(typeof RRS!=='undefined'&&RRS.speaking)rrStop();cancelVoiceQuiz();if(DEV.speech)try{speechSynthesis.cancel();}catch(_){}document.querySelectorAll('audio,video').forEach(el=>{if(!el.paused)el.pause();});}
+function setSound(on){
+  S.soundEnabled=on===true;if(!soundOn())soundEpoch++;save();
+  if(!soundOn()){if(SPK.on)speakStop();if(typeof RRS!=='undefined'&&RRS.speaking)rrStop();cancelVoiceQuiz();}
+  if(DEV.speech&&!soundOn())try{speechSynthesis.cancel();}catch(_){}
+  if(typeof window.syncLessonSound==='function')window.syncLessonSound();
+  syncNativeSound();syncSoundUI();if(typeof syncIntro==='function')syncIntro();
+}
+document.addEventListener('play',e=>{const m=e.target;if(!m||!['AUDIO','VIDEO'].includes(m.tagName))return;if(!soundOn()){if(!m.muted){m.dataset.hqSoundMuted='1';m.muted=true;}if(m.tagName==='AUDIO'){m.pause();requireSound();}}else{if(typeof window.stopLessonMedia==='function')window.stopLessonMedia();if(SPK.on)speakStop();if(typeof RRS!=='undefined'&&RRS.speaking)rrStop();cancelVoiceQuiz();if(DEV.speech)try{speechSynthesis.cancel();}catch(_){}}},true);
+document.addEventListener('volumechange',e=>{const m=e.target;if(!soundOn()&&m&&['AUDIO','VIDEO'].includes(m.tagName)&&!m.muted){m.dataset.hqSoundMuted='1';m.muted=true;}},true);
 const sentences = t => (String(t).replace(/\s+/g, ' ').trim().match(/[^.!?;:]+[.!?;:]*["')\]]*\s*|.+$/g) || [])
   .reduce((out, s) => { const last = out[out.length - 1]; if (last && (last + s).length < 220) out[out.length - 1] = last + s; else out.push(s); return out; }, []);
 function speakStart(collect){
-  if (!DEV.speech) return;
-  speechSynthesis.cancel(); SPK.gen++;
+  if (!DEV.speech || !requireSound()) return;
+  startVoiceChannel(); SPK.gen++;
   SPK.collect = collect; SPK.hash = location.hash; SPK.q = [];
   collect().forEach((el, b) => sentences((el.innerText || el.textContent).replace(/\s*\n+\s*/g, '. ')).forEach(text => text.trim() && SPK.q.push({b, text})));
   SPK.i = 0; SPK.on = true; SPK.paused = false; speakNext(); syncSpeak(); syncWake();
@@ -3537,21 +4667,19 @@ function speakStart(collect){
 function speakNext(){
   const g = SPK.gen;
   document.querySelectorAll('.speaking').forEach(e => e.classList.remove('speaking'));
-  if (!SPK.on || SPK.paused) return;
+  if (!SPK.on || SPK.paused || !soundOn()) return;
   if (SPK.i >= SPK.q.length) { speakStop(); return; }
   const item = SPK.q[SPK.i], el = SPK.collect()[item.b];
   if (el) { el.classList.add('speaking'); const r = el.getBoundingClientRect(); if (r.top < 70 || r.bottom > innerHeight - 70) el.scrollIntoView({block:'center', behavior:mq('(prefers-reduced-motion: reduce)') ? 'auto' : 'smooth'}); }
   const u = new SpeechSynthesisUtterance(item.text);
-  const v = S.voice && speechSynthesis.getVoices().find(x => x.voiceURI === S.voice), lt = el && el.closest('[lang]'), lg = ((lt && lt.getAttribute('lang')) || 'en').toLowerCase();
-  if (lg.startsWith('es')) { const sv = v && /^es/i.test(v.lang) ? v : speechSynthesis.getVoices().find(x => /^es/i.test(x.lang)); if (sv) { u.voice = sv; u.lang = sv.lang; } else u.lang = 'es-US'; }   // Spanish text: a Spanish voice
-  else if (v) { u.voice = v; u.lang = v.lang; } else u.lang = /^en/i.test(DEV.lang) ? DEV.lang : 'en-US';
-  u.rate = S.speechRate; // volume is never set: the device's own volume and mute apply
+  const lt=el&&el.closest('[lang]'),lg=(lt&&lt.getAttribute('lang'))||'en-US';
+  speechConfig(u,lg);
   u.onend = () => { if (g !== SPK.gen) return; SPK.i++; speakNext(); };
   u.onerror = e => { if (g !== SPK.gen || /interrupted|canceled/.test(e.error)) return; speakStop(); toast('This device could not read aloud. Check its speech or text-to-speech settings.'); };
-  speechSynthesis.speak(u);
+  if(!speechPlay(u))speakStop();
 }
 function speakPause(){ SPK.gen++; SPK.paused = true; speechSynthesis.cancel(); document.querySelectorAll('.speaking').forEach(e => e.classList.remove('speaking')); syncSpeak(); syncWake(); }
-function speakResume(){ SPK.paused = false; SPK.gen++; speakNext(); syncSpeak(); syncWake(); }
+function speakResume(){ if(!requireSound())return; SPK.paused = false; SPK.gen++; speakNext(); syncSpeak(); syncWake(); }
 function speakStop(){ if (DEV.speech) { SPK.gen++; speechSynthesis.cancel(); } SPK.on = false; SPK.paused = false; document.querySelectorAll('.speaking').forEach(e => e.classList.remove('speaking')); syncSpeak(); syncWake(); }
 const lessonBlocks = () => [...document.querySelectorAll('#main article.reading :is(h1, .objective, h2, p, li)')]
   .filter(e => !e.closest('#qc, .row, .objective p') && !e.classList.contains('sr') && !e.classList.contains('tiny') && !(e.closest('.objective') && e !== e.closest('.objective')));
@@ -3611,11 +4739,12 @@ function deviceSettings(){
   sys.push(mq('(pointer: coarse)') ? 'touch screen' : 'mouse or trackpad');
   return `<section class="band"><h2>This device</h2>
   <p class="muted small">McLearn Media follows this device's own settings. Right now it is using: ${esc(sys.join(', '))}, and ${esc(DEV.lang)} for dates and times.</p>
+  <div class="sound-settings"><div><b>Voice and sound</b><p class="small muted" id="soundStatus" role="status">${soundOn()?'Sound is on. Playback starts only when you choose.':'Sound is off. Text, captions and silent presentations remain available.'}</p></div><button class="btn quiet" data-act="soundToggle" aria-pressed="${soundOn()}">${soundOn()?'Sound on · Turn off':'Sound off · Turn on'}</button></div>
   <div class="form"><div><label for="tsz">Text size</label><select id="tsz" data-act="textSize">${opt('device', S.textSize, 'Match my device')}${opt('large', S.textSize, 'Larger')}${opt('xlarge', S.textSize, 'Largest')}</select>
   <p class="tiny muted" style="margin-top:6px">Your device's text size and zoom always apply too.</p></div>
-  ${DEV.speech ? `<div><label for="vc">Read-aloud voice</label><select id="vc" data-act="voice">${opt('', S.voice, 'My device default')}${vs.map(v => opt(v.voiceURI, S.voice, v.name + ' (' + v.lang + ')')).join('')}</select></div>
+  ${DEV.speech ? `<div><label for="vc">Read-aloud voice</label><select id="vc" data-act="voice">${voiceOptions()}</select><p id="voiceResolved" class="small muted"></p></div>
   <div><label for="rt">Read-aloud speed</label><select id="rt" data-act="rate">${[[0.75,'Slower'],[1,'Normal'],[1.25,'Faster'],[1.5,'Fast'],[1.75,'Fastest']].map(([v, t]) => `<option value="${v}" ${+S.speechRate === v ? 'selected' : ''}>${t}</option>`).join('')}</select></div>` : ''}</div>
-  ${DEV.speech ? `<p class="small" style="margin-top:12px">Read-aloud uses the voices installed on this device and follows its volume buttons, mute switch and audio output, including headphones and Bluetooth. Add more voices in your device's speech or text-to-speech settings.</p><button class="btn sm quiet" data-act="testVoice">${PLAY}Test the voice</button>`
+  ${DEV.speech ? `<p class="small" style="margin-top:12px">McLearn Standard selects a clear, language-matched available device voice at normal rate and pitch. Choose Device default or any voice listed by your browser. Some voices need an internet connection; device output and volume still apply. Add voices through your device’s text-to-speech settings. The exact Standard voice may vary by device.</p><button class="btn sm quiet" data-act="testVoice">${PLAY}Test the voice</button> <button class="btn sm quiet" data-act="voiceRefresh">Refresh voice list</button>`
     : '<p class="small muted" style="margin-top:12px">This browser does not offer read-aloud. Most current browsers on phones, tablets and computers do.</p>'}
   ${DEV.wake ? `<label class="check"><input type="checkbox" data-act="keepAwake" ${S.keepAwake ? 'checked' : ''}><span>Keep the screen on during timed exams and while listening</span></label>` : ''}
   ${DEV.vibrate ? `<label class="check"><input type="checkbox" data-act="vibrate" ${S.vibrate ? 'checked' : ''}><span>Vibrate for the 5-minute exam warning (follows your device's vibration settings)</span></label>` : ''}
@@ -3625,7 +4754,9 @@ function deviceSettings(){
 /* ---- Actions ---- */
 Object.assign(A, {
   textSize(t){ S.textSize = t.value; save(); applyTextSize(); },
-  voice(t){ S.voice = t.value; save(); },
+  soundToggle(){setSound(!soundOn());},
+  voice(t){S.voice=t.value;save();document.querySelectorAll('[data-act=voice]').forEach(x=>{if(x!==t)x.value=t.value;});syncSoundUI();if(typeof window.refreshLessonVoice==='function')window.refreshLessonVoice();},
+  voiceRefresh(){voiceList();refreshVoiceChoices();toast('Voice list refreshed. If a voice is missing, check device speech settings.');},
   rate(t){ S.speechRate = +t.value; save(); document.querySelectorAll('[data-act=rate]').forEach(s => s.value = t.value); if (SPK.on && !SPK.paused) { speakPause(); speakResume(); } },
   keepAwake(t){ S.keepAwake = t.checked; save(); syncWake(); },
   vibrate(t){ S.vibrate = t.checked; save(); if (t.checked && DEV.vibrate) try { navigator.vibrate(120); } catch (e) {} },
@@ -3633,7 +4764,7 @@ Object.assign(A, {
   listen(){ speakStart(lessonBlocks); },
   spPause(){ speakPause(); }, spResume(){ speakResume(); }, spStop(){ speakStop(); },
   readQ(){ if (SPK.on) speakStop(); else speakStart(questionBlocks); },
-  testVoice(){ speakStop(); const t = document.createElement('p'); t.textContent = `Hello${S.name ? ' ' + S.name : ''}. This is how McLearn lessons sound on this device.`; speakStart(() => [t]); }
+  testVoice(){if(!requireSound())return;startVoiceChannel();const v=voiceList().find(x=>x.voiceURI===S.voice);const lang=v?v.lang:(typeof esUI==='function'&&esUI()?'es-US':'en-US');const t=voiceBase(lang)==='es'?'Hola. Bienvenido a McLearn Media. Esta es la voz seleccionada.':'Welcome to McLearn Media. This is your selected narration voice.';const u=speechConfig(new SpeechSynthesisUtterance(t),lang);u.onerror=()=>toast('Voice unavailable. Try another voice in settings.');if(!speechPlay(u))toast('This device could not play the voice.');}
 });
 
 /* ---- After every screen is drawn ---- */
@@ -3652,9 +4783,11 @@ function afterRender(){
   if (typeof scienceAfterRender === 'function') scienceAfterRender();
   if (typeof qualityAfterRender === 'function') qualityAfterRender();
   if (typeof extraAfterRender === 'function') extraAfterRender();
+  syncSoundUI();syncNativeSound();
   if (typeof i18nAfterRender === 'function') i18nAfterRender();   // last: translates the finished screen
 }
-if (DEV.speech && speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', () => { if (location.hash === '#preferences' && !document.activeElement.closest('select')) redraw(); });
+function refreshVoiceChoices(){document.querySelectorAll('[data-act=voice]').forEach(x=>{if(document.activeElement!==x){x.innerHTML=voiceOptions();x.value=S.voice;}});if(typeof lgRefreshVoices==='function')lgRefreshVoices();syncSoundUI();}
+if (DEV.speech && speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged',refreshVoiceChoices);
 addEventListener('pagehide', () => { if (SPK.on) speakStop(); });
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape') { if ($('#side').classList.contains('open')) { closeMenu(); $('#menuBtn').focus(); } else if (SPK.on) speakStop(); }
@@ -3670,15 +4803,15 @@ netState();
    English voice, the second speaker uses it, so a conversation sounds like two people. */
 Object.assign(A, {
   playAudio(b){
-    if (!DEV.speech) return;
-    speakStop(); speechSynthesis.cancel();
+    if (!DEV.speech || !requireSound()) return;
+    startVoiceChannel();
     const parts = b.dataset.a.split(/(?=\b(?:Teacher|Student(?: \d)?|Parent|Colleague|Counselor|Speaker):)/).map(x => x.trim()).filter(Boolean);
-    const vs = voiceList(), mine = S.voice && vs.find(v => v.voiceURI === S.voice), v1 = mine || vs[0], v2 = vs.find(v => v !== v1 && v.lang === (v1 && v1.lang)) || vs.find(v => v !== v1) || v1, who = [];
-    parts.forEach(p => { const m = p.match(/^([A-Z][a-z]+(?: \d)?):\s*/), name = m ? m[1] : '', text = (m ? p.slice(m[0].length) : p).replace(/\[[^\]]*\]/g, ' ').replace(/\.\.\./g, ', ');
-      if (name && !who.includes(name)) who.push(name);
-      const u = new SpeechSynthesisUtterance(text), v = who.indexOf(name) % 2 === 1 ? v2 : v1;
-      if (v) { u.voice = v; u.lang = v.lang; } else u.lang = 'en-US';
-      u.rate = Math.min(1, S.speechRate || 1); speechSynthesis.speak(u); });
+    const v1=resolveVoice('en-US'),v2=resolveVoice('en-US','',v1?v1.voiceURI:'')||v1,who=[];
+    parts.forEach(p=>{const m=p.match(/^([A-Z][a-z]+(?: \d)?):\s*/),name=m?m[1]:'',text=(m?p.slice(m[0].length):p).replace(/\[[^\]]*\]/g,' ').replace(/\.\.\./g,', ');
+      if(name&&!who.includes(name))who.push(name);
+      const v=who.indexOf(name)%2===1?v2:v1;
+      const u=speechConfig(new SpeechSynthesisUtterance(text),'en-US',Math.min(1,S.speechRate||1),v?v.voiceURI:S.voice);speechPlay(u);
+    });
     b.textContent = '▶ Play it again';
   }
 });
@@ -4365,7 +5498,7 @@ CV.professor = c => {
     ${l.terms && l.terms.length ? `<p class="small"><b>Key terms:</b> ${l.terms.map(t => esc(t.t)).join(' · ')}</p>` : ''}<a class="btn sm quiet" href="#lesson-${c.slug}-${i}">Open the full lesson</a></details>`; }).join('')}`; }).join('')}</section>`;
 };
 V.professor = () => `<h1 tabindex="-1">Virtual professor</h1><p class="muted reading">Pick a course. The professor answers your questions from that course's lessons, gives you personal study advice, and walks you through every lesson in 60 seconds.</p>
-  <div class="grid">${courses.slice().sort((a, b) => !!FULL[b.id] - !!FULL[a.id]).map(c => `<article class="card"><div>${divTag(c)}</div><h3>${esc(c.title)}</h3><p>${FULL[c.id] ? 'Complete course' : 'Starter course'} · ${nLessons(c)} lessons</p><a class="btn quiet" href="#professor-${c.slug}">Ask the professor</a></article>`).join('')}</div>`;
+  <div class="grid">${courses.slice().sort((a, b) => !!FULL[b.id] - !!FULL[a.id]).map(c => `<article class="card"><div>${divTag(c)}</div><h3>${esc(c.title)}</h3><p>${c.format==='career-primer' ? 'Career foundation' : FULL[c.id] ? 'Extended study course' : 'Starter course'} · ${nLessons(c)} lessons</p><a class="btn quiet" href="#professor-${c.slug}">Ask the professor</a></article>`).join('')}</div>`;
 Object.assign(A, {
   profAsk(b){ PROF.q = b.dataset.q; PROF.res = profSearch(byId(PROF.cid), PROF.q); log(`Asked the professor: ${PROF.q.slice(0, 80)}`); redraw(); const a = $('#profans'); if (a) a.scrollIntoView({block:'start'}); },
   profListen(){ if (SPK.on) { speakStop(); return; } speakStart(() => [...document.querySelectorAll('#profans .ans p:not(.small)')]); },
@@ -4410,7 +5543,7 @@ V.counselor = () => {
     <div><label for="chr">Hours a week I can study</label><input id="chr" name="hours" type="number" min="1" max="60" value="${esc(CS.hours)}"></div>
     <div style="align-self:end"><button class="btn">Get my recommendation</button></div></form></section>
   ${g ? `<section class="sec band" id="crec" tabindex="-1"><h2>My recommendation</h2><p>${esc(g.why)}</p>
-    <ol class="steps">${list.map((c, k) => `<li class="${k ? '' : 'cur'}"><span class="dot">${k + 1}</span><span><b>${esc(c.title)}</b><br><span class="tiny muted">${FULL[c.id] ? 'Complete course' : 'Starter course'} · about ${courseHours(c)} hours with practice</span></span><a class="btn sm quiet" href="#course-${c.slug}">Open</a></li>`).join('')}</ol>
+    <ol class="steps">${list.map((c, k) => `<li class="${k ? '' : 'cur'}"><span class="dot">${k + 1}</span><span><b>${esc(c.title)}</b><br><span class="tiny muted">${c.format==='career-primer' ? 'Career foundation' : FULL[c.id] ? 'Extended study course' : 'Starter course'} · about ${courseHours(c)} hours with practice</span></span><a class="btn sm quiet" href="#course-${c.slug}">Open</a></li>`).join('')}</ol>
     <p>All together: about <b>${hrs} hours</b> of study. ${need !== null ? (weeks < 1 ? 'Your date is less than a week away: focus on the diagnostic, your weakest category and one timed practice exam.' : `With ${weeks} week${weeks === 1 ? '' : 's'} to go, that is about <b>${need} hours a week</b>${need > CS.hours ? `, more than the ${CS.hours} you have. Consider a later date, or start with the first course only.` : `, which fits the ${CS.hours} you have.`}`) : `At ${CS.hours} hours a week, that is about ${Math.ceil(hrs / Math.max(1, CS.hours))} weeks.`}</p>
     ${g.exam ? `<h3>Confirm with the official sources${CS.state ? ' for ' + esc(CS.state) : ''}</h3>
       ${own ? `<p class="note small">${esc(CS.state)} is known for using its own educator tests (${esc(own)}) for many licenses, so Praxis may not be what you need. Check with the state before you register for anything.</p>` : ''}
@@ -5138,7 +6271,8 @@ function withLang(c, d){
 }
 function mergeEs(d, o){
   const put = (t, s, keys) => keys.forEach(k => { if (s && s[k] != null && String(s[k]).trim() && t[k] != null) t[k] = s[k]; });
-  if (!Array.isArray(o.units) || o.units.length !== d.units.length) return d;
+  const cov = d.translationCoverage?.es;
+  if (!Array.isArray(o.units) || (o.units.length !== d.units.length && !(cov && o.units.length === cov.units && o.units.flatMap(u=>u.lessons).length===cov.lessons && o.bank?.length === cov.bank && cov.units < d.units.length))) return d;
   d.units.forEach((u, i) => { const ou = o.units[i]; if (!ou || ou.lessons.length !== u.lessons.length) return; put(u, ou, ['title', 'summary']); if (u.aids && ou.aids && ou.aids.table && ou.aids.table.rows.length === u.aids.table.rows.length) u.aids = ou.aids;
     u.lessons.forEach((l, k) => { const ol = ou.lessons[k]; put(l, ol, ['title', 'objective', 'content', 'example', 'apply', 'deeper', 'legal']);
       ['quiz', 'practice', 'terms'].forEach(key => (l[key] || []).forEach((x, j) => { const y = (ol[key] || [])[j]; if (!y) return;
@@ -5147,7 +6281,7 @@ function mergeEs(d, o){
       l.lang = 'es'; }); });
   d.questions.forEach((q, i) => { const y = (o.bank || [])[i]; if (y && y.choices.length === q.choices.length) Object.assign(q, {q:y.q, choices:y.choices, explanation:y.explanation, lang:'es'}); });
   put(d, o, ['tagline', 'description', 'reviewStatus']); if (Array.isArray(o.objectives) && o.objectives.length) d.objectives = o.objectives;
-  if (d.finalTest && o.finalNote) d.finalTest = {...d.finalTest, note:o.finalNote};
+  if (d.finalTest && o.finalNote && !cov) d.finalTest = {...d.finalTest, note:o.finalNote};
   if (o.cats) Object.keys(o.cats).forEach(k => { if (!ES[k] && o.cats[k]) ES[k] = o.cats[k]; });
   d.lang = 'es'; return d;
 }
@@ -5164,7 +6298,9 @@ function translateTree(root){
   const lang = uiLang(), d = DICTS[lang];
   document.documentElement.lang = lang;
   if (!d || !root) return;
-  const rc = routeCourse(), here = esCourse(rc) && rc.full ? 'es' : 'en';
+  const rc = routeCourse(), match = location.hash.match(/^#lesson-(.+)-(\d+)$/);
+  const activeQuestion = typeof P !== 'undefined' && P && !P.done && P.list && P.list[P.i] ? byId(P.list[P.i].c)?.questions?.[P.list[P.i].qi] : null;
+  const here = match && rc?.full ? (rc.lessons[+match[2]]?.lang || 'en') : /^#practice-/.test(location.hash) && activeQuestion ? (activeQuestion.lang || 'en') : esCourse(rc) && rc.full ? 'es' : 'en';
   root.querySelectorAll(CONTENT_SEL).forEach(el => { const card = el.closest('.card'), a = card && card.querySelector('a[href^="#course-"]');
     const lg = card ? (a && esCourse(bySlug(a.getAttribute('href').slice(8))) ? 'es' : 'en') : here; el.setAttribute('lang', lg); el.setAttribute('data-ct', ''); });
   const w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT); let n; const todo = [];
@@ -5180,8 +6316,8 @@ function i18nAfterRender(){
     if (uiLang() === 'es') {
       const main = $('#main');
       const rc = routeCourse();
-      if (main && !document.getElementById('esnote') && esCourse(rc) && rc.full) main.insertAdjacentHTML('afterbegin', `<p class="note small" id="esnote" lang="es">Traducción al español (borrador): este curso está en español y aún no lo ha revisado un educador bilingüe. Si algo no se entiende, usa «Reportar un problema» y elige «Traducción (redacción en español)». <button class="link" data-act="toggleLang" lang="en">Read in English</button></p>`);
-      else if (main && !document.getElementById('esnote') && !/^#(practice-|lesson-|glossary-|printset-|guide-)/.test(location.hash)) main.insertAdjacentHTML('afterbegin', `<p class="note small" id="esnote" lang="es">${Object.keys(ES_COURSES).length ? 'Interfaz en español (beta). Los cursos originales marcados en español tienen todo su contenido traducido; los demás cursos siguen en inglés por ahora.' : ES['Spanish interface (beta). Lessons and questions are in English for now; Spanish course content is on the way.']}</p>`);
+      if (main && !document.getElementById('esnote') && esCourse(rc) && rc.full) main.insertAdjacentHTML('afterbegin', `<p class="note small" id="esnote" lang="es">Traducción al español (borrador): ${rc.translationCoverage?.es ? 'Las primeras '+rc.translationCoverage.es.lessons+' lecciones están traducidas; las nuevas lecciones y preguntas siguen en inglés.' : 'Este curso está en español.'} La traducción aún no ha sido revisada por un educador bilingüe. Si algo no se entiende, usa «Reportar un problema» y elige «Traducción (redacción en español)». <button class="link" data-act="toggleLang" lang="en">Read in English</button></p>`);
+      else if (main && !document.getElementById('esnote') && !/^#(practice-|lesson-|glossary-|printset-|guide-)/.test(location.hash)) main.insertAdjacentHTML('afterbegin', `<p class="note small" id="esnote" lang="es">${Object.keys(ES_COURSES).length ? 'Interfaz en español (beta). Los cursos originales marcados en español tienen contenido traducido; las ampliaciones y los demás cursos pueden seguir en inglés.' : ES['Spanish interface (beta). Lessons and questions are in English for now; Spanish course content is on the way.']}</p>`);
       if (!document.getElementById('langlink')) document.querySelector('.foot').insertAdjacentHTML('beforeend', ' · <button class="link" id="langlink" data-act="toggleLang" lang="en">English</button>');
       document.title = document.title.replace(/· McLearn Media Learning Headquarters$/, '· McLearn Media Centro de Aprendizaje');
     }
@@ -5381,9 +6517,8 @@ Object.assign(A, {
 
 /* ---------- Voice quiz: #voicequiz-<course>. Hands-free where the browser can listen; tap to answer anywhere. ---------- */
 const VQ = {cid:null, list:[], i:0, score:0, picked:null, on:false, heard:'', rec:null, gen:0};
-function say(text){ return new Promise(res => { if (!DEV.speech) return res(); const u = new SpeechSynthesisUtterance(text);
-  const v = S.voice && speechSynthesis.getVoices().find(x => x.voiceURI === S.voice); if (v) { u.voice = v; u.lang = v.lang; } else u.lang = /^en/i.test(DEV.lang) ? DEV.lang : 'en-US';
-  u.rate = S.speechRate; u.onend = u.onerror = () => res(); speechSynthesis.speak(u); }); }
+function say(text){ return new Promise(res => { if (!DEV.speech || !soundOn()) return res(); const u = new SpeechSynthesisUtterance(text);
+  speechConfig(u, esUI() ? 'es-US' : 'en-US'); u.onend = u.onerror = () => res(); if(!speechPlay(u))res(); }); }
 function parseChoice(alts, q){
   for (const raw of alts) { const t = ' ' + lc(raw).replace(/[^a-z0-9 ]/g, ' ') + ' ';
     if (/\b(stop|quit|end|finish)\b/.test(t)) return 'stop'; if (/\b(repeat|again|say that)\b/.test(t)) return 'repeat'; if (/\b(skip|pass|next)\b/.test(t)) return 'skip';
@@ -5438,8 +6573,8 @@ function vqAnswer(n){ const it = VQ.list[VQ.i], q = vqQ(); if (VQ.picked !== nul
 function finishVQ(){ const c = byId(VQ.cid); S.practiceHistory.unshift({course:c.id, date:new Date().toISOString(), score:VQ.score, total:VQ.list.length}); log(`Voice quiz: ${c.title}, ${VQ.score}/${VQ.list.length}`); save(); redraw(); }
 Object.assign(A, {
   vqStart(b){ const c = byId(VQ.cid), n = +b.dataset.n, pool = b.dataset.missed ? missedIn(c) : c.questions.map((_, i) => i); Object.assign(VQ, {list:shuffle(pool).slice(0, n).map(qi => ({c:c.id, qi})), i:0, score:0, picked:null, heard:''});
-    startCourse(c); if (DEV.speech) { VQ.on = true; redraw(); vqRun(); } else redraw(); },
-  vqGo(){ VQ.on = true; redraw(); vqRun(); },
+    startCourse(c); if (DEV.speech && soundOn()) { startVoiceChannel(); VQ.on = true; redraw(); vqRun(); } else redraw(); },
+  vqGo(){ if(!DEV.speech||!requireSound())return; startVoiceChannel(); VQ.on = true; redraw(); vqRun(); },
   vqStop(){ VQ.on = false; VQ.gen = (VQ.gen || 0) + 1; if (DEV.speech) speechSynthesis.cancel(); if (VQ.rec) try { VQ.rec.abort(); } catch (e) {} redraw(); },
   vqPick(b){ if (VQ.on) { VQ.gen++; speechSynthesis.cancel(); if (VQ.rec) try { VQ.rec.abort(); } catch (e) {} } vqAnswer(+b.dataset.n); if (VQ.on) vqRun(); },
   vqNext(){ VQ.i++; VQ.picked = null; VQ.heard = ''; if (VQ.i >= VQ.list.length) finishVQ(); else redraw(); },
@@ -5534,7 +6669,7 @@ document.addEventListener('input', e => { const k = e.target.dataset.yt; if (k =
   e.target.setAttribute('aria-invalid', String(!!e.target.value.trim() && !id)); });
 const mediaJSON = () => { const D = MEDIA.draft || MEDIA.data, out = {}; Object.keys(D).sort().forEach(cid => { const x = {}; Object.keys(D[cid] || {}).sort((a, b) => (a === 'intro' ? -1 : b === 'intro' ? 1 : a - b)).forEach(i => { const v = D[cid][i]; if (v && (v.youtube || v.audio || v.audio_es || v.youtube_es)) x[i] = v; }); if (Object.keys(x).length) out[cid] = x; }); return JSON.stringify(out, null, 2) + '\n'; };
 Object.assign(A, {
-  ytPlay(b){ const w = b.closest('.yt'); w.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${b.dataset.id}?autoplay=1&rel=0&cc_load_policy=1&cc_lang_pref=en" title="Lesson video: ${esc(b.getAttribute('aria-label').replace(/^Play the video for this lesson: /, ''))}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>`; },
+  ytPlay(b){ if(!requireSound())return;const w = b.closest('.yt');w.dataset.hqPlayerFallback=w.innerHTML; w.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${b.dataset.id}?autoplay=1&rel=0&cc_load_policy=1&cc_lang_pref=en" title="Lesson video: ${esc(b.getAttribute('aria-label').replace(/^Play the video for this lesson: /, ''))}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen loading="lazy"></iframe>`; },
   listenSummary(b){ if (SPK.on) { speakStop(); return; } const c = bySlug(b.dataset.c), lines = summaryText(c, +b.dataset.i); speakStart(() => lines.map(t => { const p = document.createElement('p'); p.textContent = t; return p; })); },
   studioCourse(t){ ST.cid = t.value; ST.open = null; redraw(); },
   studioScript(b){ ST.open = ST.open === +b.dataset.i ? null : +b.dataset.i; redraw(); },
@@ -6011,7 +7146,7 @@ function mergeState(a, b){
   return normalize(o);
 }
 const realSave = save;
-const applyState = d => { S = normalize(d); realSave(); applyTheme(); applyTextSize(); };
+const applyState = d => { S = normalize(retainDeviceAudio(d)); realSave(); applyTheme(); applyTextSize(); syncSoundUI(); syncNativeSound(); };
 
 /* ---------- Sync ---------- */
 let syncTimer = null;
@@ -9335,9 +10470,8 @@ function aidsHTML(c, u, ui, open){
   return `<details class="aids" lang="${es ? 'es' : 'en'}"${open ? ' open' : ''}><summary><b>${L.sum}</b> <span class="muted small">· ${L.sub}</span></summary>
     <div class="aidsbody"><h3>${esc(t.title)}</h3>
     <table class="stack"><thead><tr>${t.head.map(h => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r => `<tr>${r.map((v, k) => k ? `<td data-l="${esc(t.head[k])}">${esc(v)}</td>` : `<th scope="row">${esc(v)}</th>`).join('')}</tr>`).join('')}</tbody></table>
-    <h3>${L.anc}</h3><ul class="list">${a.anchors.map(([cue, m]) => `<li><b>${esc(cue)}</b>: ${esc(m)}</li>`).join('')}</ul>
-    <h3>${L.vid}</h3><p class="muted small">${L.note}</p>
-    <ul class="list">${a.videos.map(v => `<li><a href="${esc(yt(v))}" target="_blank" rel="noopener">${esc(v)}</a></li>`).join('')}</ul></div></details>`;
+    <h3>${L.anc}</h3><ul class="list">${(a.anchors || []).map(([cue, m]) => `<li><b>${esc(cue)}</b>: ${esc(m)}</li>`).join('')}</ul>
+    ${a.videos && a.videos.length ? `<h3>${L.vid}</h3><p class="muted small">${L.note}</p><ul class="list">${a.videos.map(v=>`<li><a href="${esc(yt(v))}" target="_blank" rel="noopener">${esc(v)}</a></li>`).join('')}</ul>` : ''}</div></details>`;
 }
 function lessonAidsHTML(c, i){
   if (!c.units) return '';
@@ -9728,7 +10862,7 @@ document.addEventListener('keydown', e => {
    and within 30 days of any official blueprint change. */
 const addMonths = (d, m) => { const x = new Date(d + 'T12:00'); x.setMonth(x.getMonth() + m); return x.toISOString().slice(0, 10); };
 var STATUS_INFO = {
-  'Preview':'Content is complete and checked by McLearn, but no documented outside review has been recorded yet.',
+  'Preview':'Learning content is available, but no documented outside review has been recorded yet.',
   'Reviewed':'A dated, documented content review is on record.',
   'Verified Alignment':'Checked line by line against the official specification, reviewed by named, qualified subject-matter and assessment reviewers, with every official topic covered.'
 };
@@ -9753,22 +10887,43 @@ const _courseVerify = V.course;
 V.course = c => { const html = _courseVerify(c), st = verifyStamp(c); if (!st) return html;
   const mk = '<section class="sec band" id="lessons">'; return html.includes(mk) ? html.replace(mk, st + mk) : html + st; };
 
-/* ===================== Offline: course files on demand =====================
-   The service worker (learn/sw.js) installs only the app itself. Each course file is saved for offline use the
-   first time it is opened. Learners who want everything offline (for a trip, or a classroom with weak Wi-Fi)
-   can save every course at once from Settings. */
-const offlineBox = () => `<section class="band"><h2>Use courses offline</h2>
-  <p class="small">The app works offline after your first visit. Each course is saved on this device the first time you open it, so a first visit downloads only what you use. To study any course without internet, save them all now (about ${Math.round(Object.keys(FULL).length * 0.6)} MB).</p>
-  <button class="btn quiet" data-act="saveAllOffline">Save every course for offline use</button></section>`;
+/* Offline: all non-private course/language JSON content. Confirm cache presence before reporting success. */
+const offlineMB=()=>Math.ceil(OFFLINE_CONTENT.reduce((sum,item)=>sum+item.bytes,0)/1000000);
+const offlineBox=()=>`<section class="band"><h2>Use courses offline</h2>
+  <p class="small">Open this app online first. Courses are cached as you study; save all ${OFFLINE_CONTENT.length} course and language files (about ${offlineMB()} MB) for a trip or weak connection. Large downloads need sufficient available space. Browser storage may be cleared by the device.</p>
+  <button class="btn quiet" data-act="saveAllOffline">Save all learning files offline</button><p id="offline-save-result" role="status" class="small muted" aria-live="polite"></p></section>`;
+async function verifiedLearningCache(file){
+  const url=new URL(file,location.href).href;
+  for(const name of (await caches.keys()).filter(x=>x.startsWith('mclearn-hq-'))){
+    const r=await (await caches.open(name)).match(url);
+    if(r&&r.ok) return true;
+  }
+  return false;
+}
 Object.assign(A, {
-  async saveAllOffline(b){ if (!navigator.onLine) { toast('Connect to the internet first.'); return; }
-    b.disabled = true; let ok = 0; const ids = Object.keys(FULL);
-    for (const id of ids) { b.textContent = `Saving ${ok + 1} of ${ids.length}…`; try { const r = await fetch(FULL[id].file); if (r.ok) ok++; } catch (e) {} }
-    b.disabled = false; b.textContent = 'Save every course for offline use';
-    toast(ok === ids.length ? `All ${ok} courses are saved on this device.` : `${ok} of ${ids.length} courses saved. Try again for the rest.`); }
+  async saveAllOffline(b){
+    const result=$('#offline-save-result');
+    if(!navigator.onLine){toast('Connect to the internet first.');return;}
+    if(!('serviceWorker' in navigator)||!('caches' in window)||!navigator.serviceWorker.controller){
+      toast('Offline storage is not ready yet. Reload this page once, then try again.');return;
+    }
+    b.disabled=true; let ok=0, failed=[];
+    try{
+      const est=await navigator.storage?.estimate?.().catch(()=>null);
+      const bytes=OFFLINE_CONTENT.reduce((n,x)=>n+x.bytes,0);
+      if(est&&Number.isFinite(est.quota)&&est.quota-est.usage<bytes){if(result)result.textContent='Available storage may be too low for every course. Open individual courses or free storage first.';return;}
+      for(let i=0;i<OFFLINE_CONTENT.length;i++){
+        const item=OFFLINE_CONTENT[i];b.textContent=`Saving ${i+1} / ${OFFLINE_CONTENT.length}…`;
+        try{const r=await fetch(item.file);if(r.ok&&await verifiedLearningCache(item.file)) ok++;else failed.push(item.file);}catch(_){failed.push(item.file);}
+      }
+      const msg=failed.length?`${ok} of ${OFFLINE_CONTENT.length} files verified in offline storage. Retry to save the remaining ${failed.length}.`:`All ${ok} learning files verified in this browser's offline cache. Export a progress backup separately.`;
+      if(result)result.textContent=msg;toast(msg);
+    }catch(e){if(result)result.textContent='Offline download could not finish. Your progress was not changed.';}
+    finally{b.disabled=false;b.textContent='Save all learning files offline';}
+  }
 });
-const _prefsOffline = V.preferences;
-V.preferences = () => { const h = _prefsOffline(), mk = '<section class="band"><h2>Back up your progress</h2>'; return h.includes(mk) ? h.replace(mk, offlineBox() + mk) : h + offlineBox(); };
+const _prefsOffline=V.preferences;
+V.preferences=()=>{const h=_prefsOffline(),mk='<section class="band"><h2>Back up your progress</h2>';return h.includes(mk)?h.replace(mk,offlineBox()+mk):h+offlineBox();};
 
 /* ===================== Take a break (rest.js) =====================
    A calm corner for a short study break, reached at #break from the "Take a break" button in the top bar, the menu
@@ -9909,11 +11064,11 @@ const SCHOOLS = [
     tools:[['roadmap', 'My exam roadmap'], ['testday', 'Test-day toolkit'], ['classkit', 'Class kit (printables)']]},
   {id:'prep', icon:'target', tint:'s-prep', name:['College and Career Prep', 'Preparación universitaria y profesional'],
     blurb:['ACT, Digital SAT, WorkKeys, civil service exams for government jobs and the AI skills employers ask for.', 'ACT, SAT digital, WorkKeys, exámenes de servicio civil para empleos de gobierno y las habilidades de IA que piden los empleadores.'],
-    ids:['act', 'sat', 'workkeys', 'civil_service', 'ai'],
+    ids:['act', 'sat', 'workkeys', 'civil_service'],
     tools:[['govjobs', 'Government jobs in my state'], ['aidfinder', 'Grant and scholarship finder'], ['mystate', 'My state'], ['testday', 'Test-day toolkit']]},
   {id:'trades', icon:'trades', tint:'s-trade', name:['School of Skilled Trades', 'Escuela de Oficios Calificados'],
     blurb:['Jobsite safety, carpentry and construction, electrical, plumbing and heating and air: safety, code, hands-on theory and preparation for OSHA classes and your state\'s license exams. Preparation only; cards and licenses come from authorized trainers and your state.', 'Seguridad en la obra, carpintería y construcción, electricidad, plomería y climatización: seguridad, códigos, teoría práctica y preparación para las clases de OSHA y los exámenes de licencia de tu estado. Solo preparación; las tarjetas y licencias las otorgan instructores autorizados y tu estado.'],
-    ids:['jobsite_safety', 'carpentry', 'electrician', 'plumbing', 'hvac'],
+    ids:['jobsite_safety', 'carpentry', 'electrician', 'plumbing', 'hvac', 'automotive', 'industrial', 'utility', 'welding'],
     tools:[['mystate', 'My state'], ['testday', 'Test-day toolkit'], ['portfolio', 'My portfolio']],
     /* "Four things we keep separate": shown as a box under the school's header. Each row: [title EN, title ES, text EN, text ES]. */
     keep:[['McLearn learning', 'Aprendizaje en McLearn', 'Free online lessons, practice questions, practice exams and projects you study at your own pace. Finishing earns a McLearn Course Completion Record, not a credential.', 'Lecciones en línea gratis, preguntas y exámenes de práctica y proyectos a tu ritmo. Al terminar recibes un Registro de Finalización de McLearn, no una credencial.'],
@@ -9931,8 +11086,11 @@ const SCHOOLS = [
     blurb:['History, culture, faith and understanding people: Black history, living with autism, and ministry and preaching.', 'Historia, cultura, fe y comprender a las personas: historia afroamericana, vivir con autismo, y ministerio y predicación.'],
     ids:['black_history', 'autism', 'ministry'], tools:[['reading', 'Reading Room'], ['professor', 'Virtual professor']]},
   {id:'health', icon:'health', tint:'s-health', name:['Healthcare and Nursing Academy', 'Academia de Salud y Enfermería'],
-    blurb:['Start with medical terminology, then prepare for healthcare careers and their knowledge exams, beginning with nurse aide (CNA). Hands-on training and licenses come from approved programs and your state.', 'Empieza con terminología médica y luego prepárate para carreras de salud y sus exámenes, comenzando con asistente de enfermería (CNA). La práctica y las licencias vienen de programas aprobados y de tu estado.'],
-    ids:['medterm', 'cna'], tools:[['mystate', 'My state'], ['roadmap', 'My exam roadmap'], ['testday', 'Test-day toolkit']]},
+    blurb:['Start with medical terminology, then prepare for healthcare careers and their knowledge exams, including CNA prep and short foundations for nursing, allied health and healthcare technology. Hands-on training and licensure come from approved programs and the appropriate authority.', 'Empieza con terminología médica y luego prepárate para carreras de salud y sus exámenes, comenzando con asistente de enfermería (CNA). La práctica y las licencias vienen de programas aprobados y de tu estado.'],
+    ids:['medterm', 'cna', 'adn', 'billing_coding', 'biomed_tech', 'bloodborne', 'bsn', 'community_health', 'dental_assistant', 'ekg', 'ems', 'health_admin', 'hipaa', 'home_health', 'imaging', 'lab_tech', 'long_term_care', 'lpn', 'medical_assistant', 'mental_health', 'ot', 'patient_care_tech', 'patient_rights', 'patient_safety', 'pharmacy_tech', 'phlebotomy', 'pt', 'respiratory', 'rn', 'rn_bsn', 'sterile_processing', 'surgical_tech'], tools:[['mystate', 'My state'], ['roadmap', 'My exam roadmap'], ['testday', 'Test-day toolkit']]},
+  {id:'technology', icon:'tools', tint:'s-prep', name:['Technology and Digital Careers','Tecnología y carreras digitales'],
+    blurb:['The McLearn School of Technology: start with the full Computer and IT Fundamentals course (CompTIA Tech+ prep), then IT support, networking, cybersecurity, data, software, cloud, AI and project foundations. Certification prep is independent education; McLearn does not issue industry certifications.','La Escuela de Tecnología de McLearn: empiece con el curso completo de Fundamentos de computación y TI (preparación para CompTIA Tech+) y siga con soporte, redes, ciberseguridad, datos, software, nube, IA y proyectos. La preparación es educación independiente; McLearn no otorga certificaciones.'],
+    ids:['tech_plus', 'ai', 'cloud_foundations', 'cybersecurity', 'data_analytics', 'database', 'it_support', 'networking', 'project_management', 'web_dev'], tools:[['careers','Discover your career path'], ['pathway','My pathway'], ['portfolio','My portfolio']]},
   {id:'family', icon:'family', tint:'s-fam', name:['Family and Homeschool', 'Familia y educación en casa'],
     blurb:['Plan a homeschool year, keep records and choose courses for the whole family.', 'Planifica un año de educación en casa, lleva registros y elige cursos para toda la familia.'],
     ids:[], picks:['money_basics', 'black_history', 'autism', 'publishing'],
@@ -9963,7 +11121,7 @@ const navT = t => tx(t, ES_NAV[t] || t);
 /* Called from Boot in app.js. groups = the older five areas, kept whole under More so every link stays one click away. */
 function campusNav(groups, extra, links){
   const cur = (location.hash.slice(1).split(/[\/-]/)[0]) || 'home', inSchool = cur === 'schools';
-  const main = [['home', 'Home'], ['schools', 'Schools'], ['explore', 'Course catalog'], ['practice', 'Practice'], ['studyhelp', 'Study help'], ['learning', 'My progress'], ['account', 'My account']];
+  const main = [['home', 'Home'], ['schools', 'Schools'], ['explore', 'Course catalog'], ['careers', 'Career finder'], ['practice', 'Practice'], ['studyhelp', 'Study help'], ['learning', 'My progress'], ['account', 'My account']];
   const a = ([k, t]) => `<a href="#${k}">${ico(I[k] ? k : k === 'account' ? 'settings' : 'home')}<span>${navT(t)}</span></a>`;
   const sub = `<div class="nav navsub${inSchool ? ' open' : ''}" aria-label="${esc(tx('Schools', 'Escuelas'))}">${SCHOOLS.map(s => `<a href="#schools/${s.id}" class="${s.tint}"><i aria-hidden="true"></i><span>${esc(schName(s))}</span></a>`).join('')}</div>`;
   const more = groups.map(([h, ks]) => `<div class="navh">${h}</div><div class="nav">${links(ks)}</div>`).join('');
@@ -10026,7 +11184,7 @@ V.home = () => {
   </section>
   ${aimBox()}
   ${started.length ? `<section class="sec"><div class="sech"><div><h2>${esc(tx('Continue learning', 'Continúa aprendiendo'))}</h2><p>${esc(tx('Pick up where you left off.', 'Retoma donde lo dejaste.'))}</p></div><a class="link" href="#learning">${esc(tx('My learning', 'Mi aprendizaje'))}</a></div><div class="grid">${started.slice(0, 3).map(card).join('')}</div></section>` : ''}
-  <section class="sec"><div class="sech"><div><h2>${esc(tx('Six schools, one campus', 'Seis escuelas, un campus'))}</h2><p>${esc(tx(`${courses.length} complete courses, organized the way a university is.`, `${courses.length} cursos completos, organizados como una universidad.`))}</p></div><a class="link" href="#schools">${esc(tx('All schools', 'Todas las escuelas'))}</a></div>${schoolGrid()}</section>
+  <section class="sec"><div class="sech"><div><h2>${esc(tx('Learning academies, one campus', 'Academias, un campus'))}</h2><p>${esc(tx(`${courses.length} complete courses, organized the way a university is.`, `${courses.length} cursos completos, organizados como una universidad.`))}</p></div><a class="link" href="#schools">${esc(tx('All schools', 'Todas las escuelas'))}</a></div>${schoolGrid()}</section>
   ${isNew ? `<section class="sec divs3" aria-label="${esc(tx('Three learning divisions', 'Tres divisiones'))}"><div class="divs">${['academic', 'original', 'finance'].map(d => `<div class="div ${DIVCLS(d)}"><h3>${DIV[d].name}</h3><p>${DIV[d].blurb}</p><a class="btn quiet" href="#${d}">Browse ${courses.filter(c => c.division === d).length} courses</a></div>`).join('')}</div></section>` : ''}
   <section class="sec"><div class="sech"><div><h2>${esc(tx('Recommended for you', 'Recomendado para ti'))}</h2><p>${S.path || S.interests.length ? 'Based on your pathway and interests.' : 'Choose a goal above for better picks.'}</p></div><a class="link" href="#explore">${esc(tx('Full catalog', 'Catálogo completo'))}</a></div><div class="grid">${recList(3).map(card).join('') || '<p class="muted">You have started every course.</p>'}</div></section>
   <section class="sec two"><div class="band"><div class="sech"><h2>My goals</h2><a class="link" href="#pathway">All goals</a></div>${goalList(4)}${goalForm()}</div>
@@ -10038,7 +11196,7 @@ V.home = () => {
 
 /* ---------- Schools ---------- */
 V.schools = () => `<header class="pagehead"><p class="eyebrow">McLearn Media · ${esc(tx('Learning Headquarters', 'Centro de aprendizaje'))}</p><h1 tabindex="-1">${esc(tx('Schools', 'Escuelas'))}</h1>
-  <p class="muted lead">${esc(tx(`Every McLearn course belongs to a school, like departments at a university. ${courses.length} complete courses, all free, all working offline.`, `Cada curso de McLearn pertenece a una escuela, como los departamentos de una universidad. ${courses.length} cursos completos, gratis y sin conexión.`))}</p></header>
+  <p class="muted lead">${esc(tx(`Every McLearn course belongs to a school, like departments at a university. ${courses.length} learning courses and foundations, free to study. Open or download a course online before using it offline.`, `Cada curso de McLearn pertenece a una escuela, como los departamentos de una universidad. ${courses.length} cursos y fundamentos gratuitos. Abre o descarga un curso antes de usarlo sin conexión.`))}</p></header>
   <div class="schools big">${SCHOOLS.map(s => schoolTile(s, true)).join('')}</div>
   <p class="muted small">${esc(tx('McLearn Media is not an accredited school or university. Courses are independent study materials; completion records are not academic credit.', 'McLearn Media no es una escuela ni universidad acreditada. Los cursos son materiales de estudio independiente; los registros de finalización no son créditos académicos.'))} <a href="#explore">${esc(tx('Browse the full catalog', 'Ver el catálogo completo'))}</a></p>`;
 PV.schools = id => {
@@ -10046,7 +11204,7 @@ PV.schools = id => {
   const list = schCourses(s), tools = (s.tools || []).filter(([k]) => V[k] || NAV.some(n => n[0] === k));
   return `<nav class="crumbs small" aria-label="${esc(tx('Breadcrumb', 'Ruta'))}"><a href="#schools">${esc(tx('Schools', 'Escuelas'))}</a> <span aria-hidden="true">/</span> <span aria-current="page">${esc(schName(s))}</span></nav>
   <header class="schoolhead ${s.tint}"><span class="sch-ico" aria-hidden="true">${ico(s.icon)}</span><div><h1 tabindex="-1">${esc(schName(s))}</h1><p class="lead">${esc(schBlurb(s))}</p>
-    <p class="small sch-facts"><b>${list.length}</b> ${esc(tx(s.id === 'family' ? 'family picks' : 'complete courses', s.id === 'family' ? 'cursos para la familia' : 'cursos completos'))} · <b>${list.reduce((n, c) => n + nLessons(c), 0)}</b> ${esc(tx('lessons', 'lecciones'))} · ${esc(tx('free', 'gratis'))}</p></div></header>
+    <p class="small sch-facts"><b>${list.length}</b> ${esc(tx(s.id === 'family' ? 'family picks' : 'courses and foundations', s.id === 'family' ? 'cursos para la familia' : 'cursos y fundamentos'))} · <b>${list.reduce((n, c) => n + nLessons(c), 0)}</b> ${esc(tx('lessons', 'lecciones'))} · ${esc(tx('free', 'gratis'))}</p></div></header>
   ${s.keep ? `<section class="sec keepsep ${s.tint}" aria-labelledby="keepsep"><h2 class="h3" id="keepsep">${esc(tx('Four things we keep separate', 'Cuatro cosas que mantenemos separadas'))}</h2><ul class="keepsep-list">${s.keep.map(k => `<li><b>${esc(tx(k[0], k[1]))}</b><span>${esc(tx(k[2], k[3]))}</span></li>`).join('')}</ul></section>` : ''}
   ${tools.length ? `<section class="sec"><h2 class="h3">${esc(tx('Tools for this school', 'Herramientas de esta escuela'))}</h2><div class="chips toolchips">${tools.map(([k, t]) => `<a class="chip" href="#${k}">${esc((NAV.find(n => n[0] === k) || [k, t])[1])}</a>`).join('')}</div></section>` : ''}
   <section class="sec"><h2>${esc(s.id === 'family' ? tx('Courses families start with', 'Cursos para empezar en familia') : tx('Courses', 'Cursos'))}</h2>${list.length ? `<div class="grid">${list.map(card).join('')}</div>` : `<p class="muted">${esc(tx('Courses for this school are coming soon.', 'Pronto habrá cursos en esta escuela.'))}</p>`}</section>
@@ -10310,7 +11468,7 @@ const EN_BODY = {
     const t = (icon, h, p, href, l) => `<div class="tile enor"><span class="stat-ico" aria-hidden="true">${ico(icon)}</span><b>${esc(h)}</b><p class="small">${esc(p)}</p>${href ? `<a class="link small" href="${href}">${esc(l)}</a>` : ''}</div>`;
     return `<p class="reading">${esc(tx(`Welcome${S.name ? ', ' + S.name : ''}! Here is how McLearn works, in four parts.`, `¡Bienvenido${S.name ? ', ' + S.name : ''}! Así funciona McLearn, en cuatro partes.`))}</p>
     <div class="enorient">
-      ${t('schools', tx('Six schools', 'Seis escuelas'), tx(`${courses.length} complete courses are grouped into schools: Education, College and Career Prep, Business and Money, Creative Arts, Humanities and Life, and Family and Homeschool.`, `${courses.length} cursos completos agrupados en escuelas.`), '', '')}
+      ${t('schools', tx('Learning academies', 'Academias de aprendizaje'), tx(`${courses.length} courses and foundations are grouped into schools: Education, College and Career Prep, Business and Money, Creative Arts, Humanities and Life, and Family and Homeschool.`, `${courses.length} cursos y fundamentos agrupados en escuelas.`), '', '')}
       ${t('learning', tx('How a class works', 'Cómo funciona una clase'), tx('Each class is a path of short lessons. Read or listen, see a worked example, answer a quick check, then practice. Exam courses add timed practice tests.', 'Cada clase es un camino de lecciones cortas: lee o escucha, mira un ejemplo, responde una revisión rápida y practica.'), '', '')}
       ${t('studyhelp', tx('Help when you need it', 'Ayuda cuando la necesitas'), tx('Your counselor plans your classes. The virtual professor explains topics another way. The AI tutor answers questions. The study coach plans each day.', 'Tu consejero planifica tus clases. El profesor virtual explica de otra forma. El tutor de IA responde preguntas. El entrenador planifica cada día.'), '', '')}
       ${t('portfolio', tx('Your records', 'Tus registros'), tx('Progress, streaks, a portfolio of your work and a Course Completion Record for each class you finish. These are personal records, not academic credit: McLearn Media is not an accredited school.', 'Progreso, rachas, un portafolio y un registro de finalización por cada clase. Son registros personales, no créditos académicos: McLearn Media no es una escuela acreditada.'), '', '')}
@@ -11511,18 +12669,16 @@ function rrBtn(){ const b = $('#rrPlay'); if (b) b.innerHTML = `${ico(RRS.speaki
 function rrSay(i){
   const ps = [...document.querySelectorAll('.rr-text [data-rrp]')];
   document.querySelectorAll('.rr-text .rr-now').forEach(p => p.classList.remove('rr-now'));
-  if (!RRS.speaking || i >= ps.length) { rrStop(); return; }
+  if (!RRS.speaking || !soundOn() || i >= ps.length) { rrStop(); return; }
   const p = ps[i]; RRS.at = i; p.classList.add('rr-now'); p.scrollIntoView({block:'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
-  const u = new SpeechSynthesisUtterance(p.textContent), v = S.voice && speechSynthesis.getVoices().find(x => x.voiceURI === S.voice);
-  if (v && /^en/i.test(v.lang)) { u.voice = v; u.lang = v.lang; } else u.lang = 'en-US';
-  u.rate = Math.max(.6, Math.min(1.6, +S.speechRate || 1)) * .95;
+  const u=speechConfig(new SpeechSynthesisUtterance(p.textContent), 'en-US', +S.speechRate||1);
   u.onend = () => { if (RRS.speaking && !RRS.paused && RRS.at === i) rrSay(i + 1); };
-  speechSynthesis.speak(u);
+  if(!speechPlay(u))rrStop();
 }
-A.rrListen = () => { if (!('speechSynthesis' in window)) return;
+A.rrListen = () => { if (!DEV.speech || !requireSound()) return;
   if (RRS.speaking && !RRS.paused) { RRS.paused = true; speechSynthesis.pause(); rrBtn(); return; }
   if (RRS.paused) { RRS.paused = false; speechSynthesis.resume(); rrBtn(); return; }
-  speechSynthesis.cancel(); RRS.speaking = true; rrBtn(); rrSay(0); };
+  startVoiceChannel(); RRS.speaking = true; rrBtn(); rrSay(0); };
 A.rrStopBtn = () => rrStop();
 addEventListener('hashchange', () => { if (RRS.speaking && !/^#read\//.test(location.hash)) rrStop(); });
 
@@ -12150,7 +13306,7 @@ function teachTalk(c, l){
   return `<section class="teach-talk" aria-labelledby="tt-h"><p class="teach-kicker">Let's talk</p><h2 id="tt-h" class="sr">Let's talk about it</h2>${paras(l.teach.talk)}</section>`;
 }
 function teachExample2(l){
-  if (!tOn(l)) return '';
+  if (!tOn(l) || !l.teach.example2) return '';
   return `<section class="ok teach-ex2" style="margin:22px 0"><h2 style="margin-top:0">Another real-life example</h2>${paras(l.teach.example2)}</section>`;
 }
 function teachThink(c, i){
@@ -12160,9 +13316,9 @@ function teachThink(c, i){
     <label class="sr" for="th${k}">My answer to question ${k + 1}</label><textarea id="th${k}" data-note="think:${tE(key)}:${k}" maxlength="3000" rows="3" placeholder="Think it through and write your answer here. It saves on this device.">${tE(S.lessonNotes['think:' + key + ':' + k] || '')}</textarea>
     <details style="margin-top:8px"><summary>What a strong answer includes</summary><div style="margin-top:8px">${paras(a)}</div></details></div>`).join('');
   const L = 'ABCD';
-  const decide = `<div class="band teach-decide" style="box-shadow:none"><p class="teach-kicker">What would you do?</p><p style="font-weight:600">${tE(d.q)}</p><div class="opts">
+  const decide = d && Array.isArray(d.choices) ? `<div class="band teach-decide" style="box-shadow:none"><p class="teach-kicker">What would you do?</p><p style="font-weight:600">${tE(d.q)}</p><div class="opts">
     ${d.choices.map((ch, n) => { const cls = picked === undefined ? '' : (n === d.answer ? 'right' : n === picked ? 'wrong' : ''); return `<button class="opt ${cls}" data-act="teachDecide" data-c="${c.id}" data-i="${i}" data-n="${n}" ${picked === undefined ? '' : 'disabled'}><span class="k">${L[n]}</span><span>${tE(ch)}</span></button>`; }).join('')}</div>
-    ${picked === undefined ? '' : `<div class="fb ${picked === d.answer ? 'good' : 'bad'}" role="status" tabindex="-1"><b>${picked === d.answer ? 'Good call.' : 'Here is a better move.'}</b> ${picked === d.answer ? '' : 'The strongest choice is: ' + tE(d.choices[d.answer]) + '.'}<p style="margin:8px 0 0">${tE(d.why)}</p></div>`}</div>`;
+    ${picked === undefined ? '' : `<div class="fb ${picked === d.answer ? 'good' : 'bad'}" role="status" tabindex="-1"><b>${picked === d.answer ? 'Good call.' : 'Here is a better move.'}</b> ${picked === d.answer ? '' : 'The strongest choice is: ' + tE(d.choices[d.answer]) + '.'}<p style="margin:8px 0 0">${tE(d.why)}</p></div>`}</div>` : '';
   return `<section style="margin:22px 0" id="think"><h2>Think it through</h2><p class="muted small">There is no single right wording here. Write what you think, then compare it with what a strong answer includes.</p>${think}${decide}</section>`;
 }
 function teachApply(c, i){
@@ -12173,7 +13329,7 @@ function teachApply(c, i){
     <p style="font-weight:600;margin:14px 0 4px">Reflect</p><p>${tE(T.reflect)}</p><label class="sr" for="trf">My reflection</label><textarea id="trf" data-note="reflect:${tE(key)}" maxlength="3000" rows="3" placeholder="A few honest sentences are enough. It saves on this device.">${tE(S.lessonNotes['reflect:' + key] || '')}</textarea></div>`;
 }
 function teachWatch(c, i){
-  const l = c.lessons[i]; if (!tOn(l)) return '';
+  const l = c.lessons[i]; if (!tOn(l) || !l.teach.watch) return '';
   const u = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(l.teach.watch);
   return `<p class="small teach-watch" style="margin:0 0 12px"><b>Watch it done:</b> <a href="${tE(u)}" target="_blank" rel="noopener">search videos for “${tE(l.teach.watch)}”<span class="sr"> (opens YouTube search in a new tab)</span></a><br><span class="tiny muted">Search results come from other creators, not McLearn. Check what you watch against this lesson, and preview videos before sharing them with children.</span></p>`;
 }
@@ -12212,7 +13368,7 @@ AFTER.push(() => {
 });
 
 /* ===================== Slide videos for every lesson (lessonvideo.js) =====================
-   Every lesson has a narrated slide video built from the lesson itself: title, goal, key ideas, the lesson's pictures,
+   Every lesson has a generated narrated and animated teaching sequence built from the lesson itself: title, goal, key ideas, the lesson's pictures,
    a worked example, key terms, a pause-and-answer check and a wrap-up. The device's own voice narrates it (free, offline,
    nothing to download), captions are on by default, and the full transcript is one tap away.
    It never plays by itself. Keyboard: Space or K play/pause, Left/Right arrows previous/next slide, C captions, F full screen.
@@ -12233,7 +13389,7 @@ function buildSlides(c, i){
     say:T(`Welcome to McLearn Media. ${c.title}. Lesson ${i + 1}: ${l.title}.`, `Bienvenido a McLearn Media. ${c.title}. Lección ${i + 1}: ${l.title}.`)});
   if (l.objective) S2.push({kind:'goal', html:`<p class="sv-kicker">${T('Your goal', 'Tu meta')}</p><h3>${e(T('By the end, you will be able to ', 'Al final podrás ') + lowerFirst(l.objective))}</h3>`, say:T('By the end of this lesson, you will be able to ', 'Al final de esta lección podrás ') + lowerFirst(l.objective)});
   const TT = l.teach && !es ? l.teach : null;
-  if (TT) { const t = clip(plain(TT.talk), 600); S2.push({kind:'talk', html:`<p class="sv-kicker">Let's talk</p><p style="font-size:clamp(.82rem,2.2cqi,1.3rem)">${e(t)}</p>`, say:t}); }
+  if (TT && TT.talk) { const t = clip(plain(TT.talk), 600); S2.push({kind:'talk', html:`<p class="sv-kicker">Let's talk</p><p style="font-size:clamp(.82rem,2.2cqi,1.3rem)">${e(t)}</p>`, say:t}); }
   const ideas = (typeof keyIdeas === 'function' ? keyIdeas(l, 6) : []).map(plain).filter(Boolean);
   const usedT = new Set();
   ideas.forEach((t, k) => { const term = terms.find(x => x.t && !usedT.has(x.t) && String(t).toLowerCase().includes(String(x.t).toLowerCase().replace(/\s*\(.*\)$/, ''))); if (term) usedT.add(term.t);
@@ -12246,15 +13402,13 @@ function buildSlides(c, i){
   S2.splice(Math.min(S2.length, 4), 0, ...topic);
   const ex = String(l.example || '').split(/\n\s*\n/).map(p => plain(p).trim()).filter(p => p && !/^%chart/.test(p));
   if (ex.length) { const txt = clip(ex.slice(0, 2).join(' '), 520); S2.push({kind:'example', html:`<p class="sv-kicker">${T('Show me: an example', 'Muéstrame: un ejemplo')}</p><p style="font-size:clamp(.8rem,2.15cqi,1.25rem)">${e(txt)}</p>`, say:T('Here is an example. ', 'Aquí hay un ejemplo. ') + txt}); }
-  if (TT) { const t = clip(plain(TT.example2), 520); S2.push({kind:'example', html:`<p class="sv-kicker">Another real-life example</p><p style="font-size:clamp(.8rem,2.15cqi,1.25rem)">${e(t)}</p>`, say:'Here is another example from everyday life. ' + t}); }
+  if (TT && TT.example2) { const t = clip(plain(TT.example2), 520); S2.push({kind:'example', html:`<p class="sv-kicker">Another real-life example</p><p style="font-size:clamp(.8rem,2.15cqi,1.25rem)">${e(t)}</p>`, say:'Here is another example from everyday life. ' + t}); }
   if (terms.length) { const tt = terms.slice(0, 5); S2.push({kind:'terms', html:`<p class="sv-kicker">${T('Key terms', 'Términos clave')}</p><ul>${tt.map(x => `<li><b>${e(x.t)}</b>: ${e(clip(x.d, 110))}</li>`).join('')}</ul>`, say:T('Key terms to know. ', 'Términos clave. ') + tt.map(x => x.t + ': ' + clip(x.d, 160)).join('. ')}); }
   S2.push(...map);
-  const q = (l.quiz || [])[0];
-  if (q) { const L = 'ABCDE';
-    S2.push({kind:'check', pause:5, html:`<p class="sv-kicker">${T('Check yourself: pause and choose', 'Compruébalo: pausa y elige')}</p><h3 style="font-size:clamp(.95rem,2.8cqi,1.7rem)">${e(clip(q.q, 260))}</h3><div class="sv-q">${q.choices.map((ch, n) => `<span class="opt-l">${L[n]}) ${e(clip(ch, 120))}</span>`).join('')}</div>`, say:T('Check yourself. ', 'Compruébalo. ') + q.q + ' ' + q.choices.map((ch, n) => L[n] + ': ' + ch).join('. ') + T('. Pause the video if you need more time.', '. Pausa el video si necesitas más tiempo.')});
-    S2.push({kind:'answer', html:`<p class="sv-kicker">${T('The answer', 'La respuesta')}</p><div class="sv-q">${q.choices.map((ch, n) => `<span class="opt-l${n === q.answer ? ' right' : ''}">${L[n]}) ${e(clip(ch, 120))}${n === q.answer ? ' ✓' : ''}</span>`).join('')}</div><p style="margin-top:.6em">${e(clip(q.explanation, 260))}</p>`, say:T(`The answer is ${L[q.answer]}: ${q.choices[q.answer]}. `, `La respuesta es ${L[q.answer]}: ${q.choices[q.answer]}. `) + (q.explanation || '')}); }
-  if (TT) { const q0 = TT.think[0][0]; S2.push({kind:'check', pause:8, html:`<p class="sv-kicker">Think about it: pause the video</p><h3 style="font-size:clamp(.95rem,2.8cqi,1.7rem)">${e(q0)}</h3><p>Say your answer out loud or jot it down. Then press play.</p>`, say:'Now I want you to think. ' + q0 + ' Pause the video and say your answer out loud, or jot it down.'});
-    if (l.apply) S2.push({kind:'apply', html:`<p class="sv-kicker">Your turn: apply it</p><p style="font-size:clamp(.8rem,2.15cqi,1.25rem)">${e(clip(l.apply, 360))}</p><p class="tiny">${e(clip(TT.reflect, 200))}</p>`, say:'Your turn. ' + clip(l.apply, 360) + ' When you finish, reflect on this: ' + TT.reflect}); }
+  // Ungraded retrieval prompt: assessment questions, choices and answer keys are never copied into media.
+  const prompt = TT && TT.think && TT.think[0] && TT.think[0][0] ? TT.think[0][0] : T('Explain one key idea in your own words. Where would you apply it, and how would you check your reasoning?', 'Explica una idea clave con tus palabras. ¿Dónde la aplicarías y cómo comprobarías tu razonamiento?');
+  S2.push({kind:'check', pause:true, html:`<p class="sv-kicker">${T('Pause and reflect', 'Pausa y reflexiona')}</p><h3>${e(prompt)}</h3><p>${T('Think or write your response before continuing. This is not graded.', 'Piensa o escribe tu respuesta antes de continuar. No se califica.')}</p>`, say:prompt});
+  if (l.apply) { const a=clip(plain(l.apply),600); S2.push({kind:'apply',html:`<p class="sv-kicker">${T('Put it into practice', 'Ponlo en práctica')}</p><p>${e(a)}</p>`,say:a}); }
   S2.push({kind:'end', html:`<p class="sv-kicker">${T('Nice work', 'Buen trabajo')}</p><h3>${e(T('That was ', 'Eso fue ') + l.title)}</h3><p>${e(nx ? T('Next: ' + nx.title, 'Siguiente: ' + nx.title) : T('You have reached the last lesson. Try the course practice next.', 'Llegaste a la última lección. Prueba la práctica del curso.'))}</p>`,
     say:T(`That's ${l.title}. Now scroll down to read the full lesson, try the practice exercises and the quick check.${nx ? ' Next up: ' + nx.title + '.' : ''}`, `Eso fue ${l.title}. Ahora baja para leer la lección completa, hacer los ejercicios y la comprobación rápida.${nx ? ' Siguiente: ' + nx.title + '.' : ''}`)});
   return S2;
@@ -12262,9 +13416,10 @@ function buildSlides(c, i){
 const words = t => String(t || '').split(/\s+/).filter(Boolean).length;
 const minutes = sl => Math.max(1, Math.round(sl.reduce((a, s) => a + words(s.say), 0) / 150 + sl.length * 0.03));
 window.lessonVideoSlides = buildSlides;
+window.stopLessonMedia = () => { if(P.playing && root()) pause(); };
 
 /* ---------- Player ---------- */
-const P = {c:null, i:0, slides:[], k:0, playing:false, gen:0, cc:true, timer:0, sent:[], si:0, lang:'en'};
+const P = {c:null, i:0, slides:[], k:0, playing:false, gen:0, cc:true, rate:1, timer:0, sent:[], si:0, lang:'en'};
 const root = () => document.getElementById('sv');
 const reduce = () => !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
 const hasVoice = () => typeof DEV !== 'undefined' && DEV.speech;
@@ -12279,35 +13434,36 @@ function playerHTML(){ const n = P.slides.length;
   <button class="btn sm ghost" data-act="svCC" aria-pressed="${P.cc}" aria-keyshortcuts="C">CC</button>
   <button class="btn sm ghost" data-act="svFull" aria-keyshortcuts="F">${P.lang === 'es' ? 'Pantalla completa' : 'Full screen'}</button>
   <button class="btn sm ghost" data-act="svClose">${P.lang === 'es' ? 'Cerrar' : 'Close'}</button></div>
+  <div class="sv-settings"><label>Chapter <select data-act="svSeek" aria-label="Choose a chapter">${P.slides.map((s,i)=>`<option value="${i}">${i+1}. ${e(({title:'Introduction',goal:'Learning goal',idea:'Key idea',picture:'Visual guide',example:'Worked example',terms:'Vocabulary',check:'Reflection',apply:'Application',end:'Next steps',talk:'Explanation'})[s.kind] || s.kind)}</option>`).join('')}</select></label><label>Speed <select data-act="svRate" aria-label="Narration speed">${[.75,1,1.25,1.5,1.75].map(r=>`<option value="${r}" ${r===P.rate?'selected':''}>${r}×</option>`).join('')}</select></label><label>Voice <select data-act="voice" aria-label="Narration voice">${typeof DEV!=='undefined'&&DEV.speech?voiceOptions():'<option value="">Voice unavailable</option>'}</select></label><button class="btn sm quiet" data-act="soundToggle" aria-pressed="${soundOn()}">${soundOn()?'Sound on · Turn off':'Sound off · Turn on'}</button></div>
   <details style="padding:0 12px 10px"><summary>${P.lang === 'es' ? 'Transcripción' : 'Transcript'}</summary><ol class="small">${P.slides.map(s => `<li>${e(s.say)}</li>`).join('')}</ol></details>
   ${hasVoice() ? '' : `<p class="tiny muted" style="padding:0 12px 10px">${P.lang === 'es' ? 'Este dispositivo no tiene voz; las diapositivas avanzan a ritmo de lectura con subtítulos.' : 'This device has no reading voice, so the slides advance at a reading pace with captions.'}</p>`}</div>`; }
-function show(k){ const st = document.getElementById('svStage'); if (!st) return; P.k = Math.max(0, Math.min(P.slides.length - 1, k)); const s = P.slides[P.k];
+function show(k){ const st = document.getElementById('svStage'); if (!st) return; P.reflected=false; P.k = Math.max(0, Math.min(P.slides.length - 1, k)); const s = P.slides[P.k];
   st.className = 'sv-stage' + (s.light ? ' light' : ''); st.innerHTML = `<div class="sv-slide${reduce() ? '' : ' sv-fade'}">${s.html}</div><span class="sv-num" aria-hidden="true">${P.k + 1} / ${P.slides.length}</span><span class="sv-logo" aria-hidden="true">${LOGO}</span>`;
   const pr = document.getElementById('svProg'); if (pr) { pr.setAttribute('aria-valuenow', P.k + 1); pr.querySelector('i').style.width = ((P.k + 1) / P.slides.length * 100) + '%'; }
   const ct = document.getElementById('svCount'); if (ct) ct.textContent = (P.k + 1) + ' / ' + P.slides.length;
-  cap(s.say); }
+  const sel=root() && root().querySelector('[data-act="svSeek"]'); if(sel) sel.value=String(P.k); st.scrollTop=0; cap(s.say); }
 function cap(t){ const c = document.getElementById('svCap'); if (c) c.textContent = t; }
 function setBtn(){ const b = document.getElementById('svPlay'); if (b) b.textContent = P.playing ? (P.lang === 'es' ? 'Pausa' : 'Pause') : (P.lang === 'es' ? 'Reproducir' : 'Play'); }
 function speakSlide(){
   stopVoice(); const g = P.gen, s = P.slides[P.k]; if (!s) return;
-  const next = () => { if (g !== P.gen || !P.playing) return; if (P.k >= P.slides.length - 1) { P.playing = false; setBtn(); return; } P.timer = setTimeout(() => { if (g !== P.gen || !P.playing) return; show(P.k + 1); speakSlide(); }, 700 + (s.pause || 0) * 1000); };
-  if (!hasVoice()) { P.timer = setTimeout(next, Math.max(3500, words(s.say) / 2.6 * 1000)); return; }
+  const next = () => { if (g !== P.gen || !P.playing) return; if (s.pause && !P.reflected) { P.reflected=true; P.playing=false; setBtn(); cap(s.say); return; } P.reflected=false; if (P.k >= P.slides.length - 1) { P.playing = false; setBtn(); return; } P.timer = setTimeout(() => { if (g !== P.gen || !P.playing) return; show(P.k + 1); speakSlide(); }, 700); };
+  if (!hasVoice() || !soundOn()) { P.timer = setTimeout(next, Math.max(3500, words(s.say) / 2.6 * 1000)); return; }
   const parts = typeof sentences === 'function' ? sentences(s.say) : [s.say]; let n = 0;
   const one = () => { if (g !== P.gen || !P.playing) return; if (n >= parts.length) { next(); return; } const t = parts[n].trim(); if (!t) { n++; one(); return; }
-    cap(t); const u = new SpeechSynthesisUtterance(t), v = S.voice && speechSynthesis.getVoices().find(x => x.voiceURI === S.voice);
-    if (P.lang === 'es') { const sv = v && /^es/i.test(v.lang) ? v : speechSynthesis.getVoices().find(x => /^es/i.test(x.lang)); if (sv) { u.voice = sv; u.lang = sv.lang; } else u.lang = 'es-US'; }
-    else if (v) { u.voice = v; u.lang = v.lang; } else u.lang = 'en-US';
-    u.rate = +S.speechRate || 1; u.onend = () => { if (g !== P.gen) return; n++; one(); };
+    cap(t); const u = new SpeechSynthesisUtterance(t);
+    speechConfig(u, P.lang === 'es' ? 'es-US' : 'en-US', P.rate); u.onend = () => { if (g !== P.gen) return; n++; one(); };
     u.onerror = ev => { if (g !== P.gen || /interrupted|canceled/.test(ev.error)) return; P.timer = setTimeout(() => { n++; one(); }, Math.max(1500, words(t) / 2.6 * 1000)); };
-    speechSynthesis.speak(u); };
+    if(!speechPlay(u))P.timer=setTimeout(next,Math.max(1500,words(t)/2.6*1000)); };
   one();
 }
-function play(){ if (typeof speakStop === 'function' && typeof SPK !== 'undefined' && SPK.on) speakStop(); P.playing = true; setBtn(); speakSlide(); if (typeof syncWake === 'function') try { syncWake(); } catch (_) {} }
+window.syncLessonSound=()=>{if(root()&&P.playing)speakSlide();};
+window.refreshLessonVoice=()=>{if(root()&&P.playing&&soundOn())speakSlide();};
+function play(){ if(P.reflected){P.reflected=false;show(P.k+1);} startVoiceChannel(); P.playing = true; setBtn(); speakSlide(); if (typeof syncWake === 'function') try { syncWake(); } catch (_) {} }
 function pause(){ P.playing = false; stopVoice(); setBtn(); cap(P.slides[P.k].say); }
 function closePlayer(){ pause(); const r = root(); if (!r) return; if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); r.outerHTML = startCard(P.c, P.i); const b = document.querySelector('[data-act="svOpen"]'); if (b) b.focus(); }
 function startCard(c, i){ const sl = buildSlides(c, i), es = c.lessons[i].lang === 'es';
   return `<div class="sv-start" id="svStart"><button class="sv-thumb" data-act="svOpen" data-c="${c.slug}" data-i="${i}" aria-label="${e((es ? 'Ver el video de diapositivas: ' : 'Watch the slide video: ') + c.lessons[i].title)}">${typeof ico === 'function' ? '' : ''}<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><circle cx="12" cy="12" r="11" fill="rgba(255,255,255,.18)"/><path d="M9.5 7.5v9l7.5-4.5z"/></svg></button>
-  <div class="t"><b>${es ? 'Mira esta lección' : 'Watch this lesson'}</b> <span class="tiny muted">· ${sl.length} ${es ? 'diapositivas' : 'slides'} · ${es ? 'unos' : 'about'} ${minutes(sl)} min</span><p class="small muted" style="margin:4px 0 0">${es ? 'Video de diapositivas narrado por la voz de tu dispositivo, con imágenes, un ejemplo y una pregunta. Subtítulos activados.' : 'A narrated slide video made from this lesson, with its pictures, an example and a check question. Narrated by your device\'s voice; captions on.'}</p></div></div>`; }
+  <div class="t"><b>${es ? 'Mira esta lección' : 'Watch this lesson'}</b> <span class="tiny muted">· ${sl.length} ${es ? 'diapositivas' : 'slides'} · ${es ? 'unos' : 'about'} ${minutes(sl)} min</span><p class="small muted" style="margin:4px 0 0">${es ? 'Presentación animada con explicaciones visuales y reflexión. Voz del dispositivo, subtítulos y transcripción.' : 'Animated lesson presentation with visual explanations and a reflection. Device narration, captions and transcript.'}</p></div></div>`; }
 
 /* ---------- Free videos from official sources (links only; checked 2026-12-11) ----------
    Add or change entries here: course id -> [[label, https link, short note]]. Keep to official or nonprofit sources,
@@ -12331,13 +13487,17 @@ document.addEventListener('keydown', ev => { const r = root(); if (!r || !r.cont
   const k = ev.key; if (k === ' ' || k === 'k' || k === 'K') { if (ev.target.tagName === 'BUTTON' && k === ' ') return; ev.preventDefault(); P.playing ? pause() : play(); }
   else if (k === 'ArrowRight') { ev.preventDefault(); A.svNext(); } else if (k === 'ArrowLeft') { ev.preventDefault(); A.svPrev(); } else if (k === 'c' || k === 'C') A.svCC(r.querySelector('[data-act=svCC]')); else if (k === 'f' || k === 'F') A.svFull(); });
 Object.assign(A, {
-  svOpen(b){ const c = bySlug(b.dataset.c), i = +b.dataset.i; P.c = c; P.i = i; P.lang = c.lessons[i].lang === 'es' ? 'es' : 'en'; P.slides = buildSlides(c, i); P.k = 0; P.playing = false;
+  svOpen(b){ const c = bySlug(b.dataset.c), i = +b.dataset.i; P.c = c; P.i = i; P.lang = c.lessons[i].lang === 'es' ? 'es' : 'en'; P.slides = buildSlides(c, i); P.k = 0; P.rate=+S.speechRate||1; P.reflected=false; P.playing = false;
     const s = document.getElementById('svStart'); s.outerHTML = playerHTML(); show(0); play(); const r = root(); if (r) r.focus(); },
   svToggle(){ P.playing ? pause() : play(); },
+  svSeek(b){const was=P.playing; stopVoice(); show(+b.value);if(was)speakSlide();},
+  svRate(b){P.rate=+b.value; if(P.playing)speakSlide();},
+  svMute(){setSound(!soundOn());},
+
   svNext(){ const was = P.playing; stopVoice(); show(P.k + 1); if (was) speakSlide(); },
   svPrev(){ const was = P.playing; stopVoice(); show(P.k - 1); if (was) speakSlide(); },
   svCC(b){ P.cc = !P.cc; const c = document.getElementById('svCap'); if (c) c.hidden = !P.cc; if (b) b.setAttribute('aria-pressed', String(P.cc)); },
-  svFull(){ const r = root(); if (!r) return; if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); else if (r.requestFullscreen) r.requestFullscreen().catch(() => toast('Full screen is not available here.')); },
+  svFull(){ const r = root(); if (!r) return; if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); else if(r.classList.contains('sv-expanded'))r.classList.remove('sv-expanded');else if (r.requestFullscreen) r.requestFullscreen().catch(() => r.classList.add('sv-expanded'));else r.classList.add('sv-expanded'); },
   svClose(){ closePlayer(); }
 });
 AFTER.push(() => {
@@ -12541,7 +13701,15 @@ const HD_DRAFT = /\b(write|draft|rewrite|re-write|edit|proofread|revise|improve|
 const HD_PORTFOLIO = 'NATIONAL BOARD PORTFOLIO RULE: The learner is in a National Board portfolio course. The National Board forbids AI from drafting, rewriting, editing, translating, scoring or giving feedback on any portfolio writing, form, plan or evidence. Only explain the requirements and lesson content in general terms. If asked to write, improve, review or score any part of their submission, or if the message contains their draft, politely decline and suggest a colleague or candidate support provider.';
 async function hdAnswer(role, text){
   if (HD_SELF.test(text)) return {html:hdSafeReply(), eng:'safety'};
-  const X = hdCtx(), c = X.c;
+  let X = hdCtx(); const c = X.c, requestHash=location.hash;
+  if(c && FULL[c.id] && !c.full) {
+    try { await ensureFull(c); if(!c.full)throw Error('Course unavailable'); }
+    catch(_) {return {html:`<p>${esc(tx('The complete course could not be loaded. Please reconnect or open the course before asking again. I will not answer from an outdated outline.','No se pudo cargar el curso completo. Vuelve a conectarte o abre el curso antes de preguntar.'))}</p>`,eng:'offline'};}
+    if(location.hash!==requestHash)return {html:'<p>Course context changed. Please ask again on the current page.</p>',eng:'offline'};
+    X=hdCtx();
+  }
+  // Gate every response engine before searching the question bank or sending a prompt.
+  if(X.hintOnly && (role==='tutor'||role==='professor'))return {html:hdHint(X),eng:'offline'};
   if (!TUT.ready) await tutorEngines();
   const eng = engineName(), es = esUI();
   const hist = (HD.msgs[role] || []).filter(m => m.text).slice(-4).map(m => ({role:m.who === 'ai' ? 'assistant' : 'user', content:m.text}));
@@ -12630,7 +13798,7 @@ function hdBody(){
   ${cloudOffer ? `<div class="note tiny hdcloud">${esc(tx('Want fuller, conversational answers? The free cloud AI (ages 13 and up) sends your question and related lesson text to McLearn\'s server and Cloudflare\'s AI. Personal details are removed first and nothing is stored.', '¿Quieres respuestas más completas? La IA gratis en la nube (13 años o más) envía tu pregunta y el texto de la lección al servidor de McLearn y a la IA de Cloudflare. Se quitan los datos personales y no se guarda nada.'))} <button class="link tiny" data-act="tutorCloudOn">${esc(tx('Turn it on', 'Activarla'))}</button></div>` : ''}
   <form data-form="hd" class="hdform"><label class="sr" for="hdq">${esc(tx(`Message the ${R.t[0].toLowerCase()}`, `Mensaje para el ${R.t[1].toLowerCase()}`))}</label>
     <textarea id="hdq" name="q" rows="2" maxlength="600" placeholder="${esc(tx(X.hintOnly && r === 'tutor' ? 'Ask for a hint, or say what confuses you…' : 'Type your question…', X.hintOnly && r === 'tutor' ? 'Pide una pista o di qué te confunde…' : 'Escribe tu pregunta…'))}" enterkeyhint="send"></textarea>
-    <div class="row hdsend">${typeof SR !== 'undefined' && SR ? `<button type="button" class="btn sm quiet" data-act="hdMic" aria-label="${esc(tx('Ask by voice', 'Preguntar por voz'))}">🎤</button>` : ''}${L.length ? `<button type="button" class="btn sm ghost" data-act="hdClear">${esc(tx('Clear', 'Borrar'))}</button>` : ''}${DEV.speech && L.some(m => m.who === 'ai') ? `<button type="button" class="btn sm ghost" data-act="hdRead">${esc(tx('Read aloud', 'Leer en voz alta'))}</button>` : ''}<button class="btn sm">${esc(tx('Send', 'Enviar'))}</button></div></form>
+    <div class="row hdsend">${typeof SR !== 'undefined' && SR ? `<button type="button" class="btn sm quiet" data-act="hdMic" aria-label="${esc(tx('Ask by voice', 'Preguntar por voz'))}">🎤</button>` : ''}${L.length ? `<button type="button" class="btn sm ghost" data-act="hdClear">${esc(tx('Clear', 'Borrar'))}</button>` : ''}${DEV.speech && L.some(m => m.who === 'ai') ? `<button type="button" class="btn sm ghost" data-act="hdRead">${esc(tx('Read aloud', 'Leer en voz alta'))}</button><button type="button" class="btn sm ghost" data-act="hdStopRead">${esc(tx('Stop voice','Detener voz'))}</button>` : ''}<button class="btn sm">${esc(tx('Send', 'Enviar'))}</button></div></form>
   <p class="tiny muted hdfoot">${esc(eng ? tx(`Now answering: ${ENGINE_LABEL[eng]}.`, `Responde: ${{device:'IA en el dispositivo', 'device-dl':'IA en el dispositivo', cloud:'IA gratis en la nube', offline:'ayuda sin conexión con tu curso'}[eng]}.`) : '')} ${esc(tx('These helpers are AI and automated guides, not live people. Need a person?', 'Estas ayudas son IA y guías automáticas, no personas en vivo. ¿Necesitas a una persona?'))} <button class="link tiny" data-act="hdRole" data-r="teacher">${esc(tx('Message my teacher', 'Escribir a mi maestro'))}</button> · <a class="tiny" href="#gethelp">${esc(tx('Get help (crisis, health, disability)', 'Obtener ayuda (crisis, salud, discapacidad)'))}</a></p>`;
 }
 
@@ -12736,9 +13904,10 @@ Object.assign(A, {
   hdCtxToggle(){ HD.useCtx = !HD.useCtx; hdDraw(); },
   hdCourse(t){ HD.cid = t.value || null; hdKeep(); hdDraw(); },
   hdRefresh(){ hdTeacherLoad(true).then(hdDraw); },
-  hdRead(){ const L = (HD.msgs[HD.role] || []).filter(m => m.who === 'ai'), m = L[L.length - 1]; if (!m || !DEV.speech) return; const d = document.createElement('div'); d.innerHTML = m.html; speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(d.textContent); u.lang = esUI() ? 'es-US' : 'en-US'; speechSynthesis.speak(u); },
+  hdStopRead(){startVoiceChannel();toast(tx('Narration stopped.','Narración detenida.'));},
+  hdRead(){ const L = (HD.msgs[HD.role] || []).filter(m => m.who === 'ai'), m = L[L.length - 1]; if (!m || !DEV.speech || !requireSound()) return; const d = document.createElement('div'); d.innerHTML = m.html; startVoiceChannel(); const u=speechConfig(new SpeechSynthesisUtterance(d.textContent),esUI()?'es-US':'en-US');speechPlay(u); },
   hdMic(b){ if (typeof SR === 'undefined' || !SR) return; b.disabled = true; const q = document.getElementById('hdq');
-    try { const r = new SR(); r.lang = esUI() ? 'es-US' : 'en-US'; r.interimResults = false; r.onresult = e => { const t = e.results[0][0].transcript; if (q) q.value = t; hdSend(t); }; r.onend = () => { b.disabled = false; }; r.onerror = () => { b.disabled = false; toast(tx('I couldn\'t hear that. Try again or type it.', 'No te escuché. Inténtalo otra vez o escríbelo.')); }; r.start(); } catch (e) { b.disabled = false; } },
+    try { const r = new SR(); r.lang = esUI() ? 'es-US' : 'en-US'; r.interimResults = false; r.onresult = e => { const t = e.results[0][0].transcript; if(q){q.value=t;q.focus();} toast(tx("Review your transcription, then press Send.","Revisa la transcripción y pulsa Enviar.")); }; r.onend = () => { b.disabled = false; }; r.onerror = () => { b.disabled = false; toast(tx('I couldn\'t hear that. Try again or type it.', 'No te escuché. Inténtalo otra vez o escríbelo.')); }; startVoiceChannel(); r.start(); } catch (e) { b.disabled = false; toast(tx("Microphone unavailable. Type your question instead.","Micrófono no disponible. Escribe tu pregunta.")); } },
   hdDelQ(b){ api(`groups/${b.dataset.g}/ask/${b.dataset.id}`, {method:'DELETE'}).then(() => hdTeacherLoad(true)).then(hdDraw).catch(e => toast(e.message)); }
 });
 document.addEventListener('submit', async e => {
@@ -13299,7 +14468,7 @@ function lsBar(){
   const crumb = [...main.querySelectorAll(':scope > p.small, article > p.small')].find(p => p.querySelector(`a[href="#course-${c.slug}"]`));
   const bar = `<nav class="ls-bar noprint" aria-label="${esc(tx('Lesson navigation', 'Navegación de la lección'))}">
     <button class="btn quiet sm" data-act="chOpen" data-c="${c.slug}" data-s="home">${ico('back')}<span>${esc(tx('Course home', 'Inicio del curso'))}</span></button>
-    <span class="ls-n"><b>${esc(tx(`Lesson ${i + 1} of ${n}`, `Lección ${i + 1} de ${n}`))}</b>${meter(pct(i + 1, n))}</span>
+    <span class="ls-n"><b>${esc(tx(`Lesson ${i + 1} of ${n}`, `Lección ${i + 1} de ${n}`))}</b>${meter(pct(prog(c.id).completed.length, n))}</span>
     <button class="btn quiet sm" data-act="chOpen" data-c="${c.slug}" data-s="lessons">${ico('list')}<span>${esc(tx('All lessons', 'Lecciones'))}</span></button>
     ${i + 1 < n ? `<a class="btn sm" href="#lesson-${c.slug}-${i + 1}"><span>${esc(tx('Next', 'Siguiente'))}</span>${ico('next')}</a>` : `<button class="btn sm" data-act="chOpen" data-c="${c.slug}" data-s="exam"><span>${esc(tx('Final test', 'Examen final'))}</span>${ico('next')}</button>`}</nav>`;
   main.insertAdjacentHTML('afterbegin', bar);
@@ -13401,20 +14570,26 @@ let lgVoices = [];
 const lgLoadVoices = () => { try { lgVoices = speechSynthesis.getVoices() || []; } catch (_) { lgVoices = []; } };
 if ('speechSynthesis' in window) { lgLoadVoices(); try { speechSynthesis.addEventListener('voiceschanged', lgLoadVoices); } catch (_) {} }
 function lgVoice(id){
-  const m = lgMeta(id); if (!m) return null; if (!lgVoices.length) lgLoadVoices();
-  const s = lgStore(), pick = s.voice && s.voice[id] && lgVoices.find(v => v.voiceURI === s.voice[id]); if (pick) return pick;
-  for (const code of m.voice) { const v = lgVoices.find(x => x.lang && x.lang.replace('_', '-').toLowerCase() === code.toLowerCase()) || lgVoices.find(x => x.lang && x.lang.replace('_', '-').toLowerCase().startsWith(code.toLowerCase())); if (v) return v; }
-  return null;
+  const m=lgMeta(id);if(!m)return null;
+  const s=lgStore(),pick=s.voice&&s.voice[id];
+  for(const code of m.voice){const v=resolveVoice(code,pick||S.voice);if(v)return v;}return null;
 }
+function lgVoiceChoices(id){
+  const m=lgMeta(id), s=lgStore(), pick=(s.voice&&s.voice[id])||'';
+  const vs=voiceList().filter(v=>m.voice.some(code=>voiceBase(code)===voiceBase(v.lang)));
+  return opt('',pick,lt('Use app voice','Usar voz de la app'))+opt(DEVICE_VOICE,pick,lt('Device default','Voz del dispositivo'))+(pick&&pick!==DEVICE_VOICE&&!vs.some(v=>v.voiceURI===pick)?opt(pick,pick,lt('Saved voice (unavailable)','Voz guardada (no disponible)')):'')+vs.map(v=>opt(v.voiceURI,pick,v.name+' ('+v.lang+')')).join('');
+}
+function lgRefreshVoices(){document.querySelectorAll('[data-act=lgPickVoice]').forEach(x=>{if(document.activeElement!==x)x.innerHTML=lgVoiceChoices(x.dataset.id);});}
+A.lgPickVoice=b=>{const s=lgStore();s.voice=s.voice||{};s.voice[b.dataset.id]=b.value;save();};
 const lgCanSpeak = () => 'speechSynthesis' in window;
 function lgSay(id, text, slow, done){
+  if (!soundOn()) {requireSound();return;}
   if (!lgCanSpeak()) { toast(lt('This device cannot read text aloud.', 'Este dispositivo no puede leer texto en voz alta.')); return; }
-  try { speechSynthesis.cancel(); } catch (_) {}
+  startVoiceChannel();
   const u = new SpeechSynthesisUtterance(lgAlts(text).join('. ')), v = lgVoice(id), m = lgMeta(id);
-  u.lang = v ? v.lang : m.voice[0]; if (v) u.voice = v;
-  u.rate = (slow ? .62 : .95) * Math.max(.75, Math.min(1.5, +S.speechRate || 1));
+  speechConfig(u, v ? v.lang : m.voice[0], (slow ? .62 : .95) * Math.max(.75, Math.min(1.5, +S.speechRate || 1)),v?v.voiceURI:S.voice);
   if (done) u.onend = done;
-  speechSynthesis.speak(u);
+  speechPlay(u);
 }
 
 /* ---------- Speaking checks ---------- */
@@ -13457,7 +14632,7 @@ function lgRecord(id, text, out){
     const chunks = [], mr = lgMR = new MediaRecorder(st);
     mr.ondataavailable = e => chunks.push(e.data);
     mr.onstop = () => { st.getTracks().forEach(t => t.stop()); const url = URL.createObjectURL(new Blob(chunks, {type:mr.mimeType || 'audio/webm'})); lgC(id).spoke++; save();
-      if (box) { box.innerHTML = `<span class="lg-heard ok">${lt('Compare: the model, then you.', 'Compara: el modelo y luego tú.')}</span> <button class="btn sm quiet" data-act="lgSay" data-t="${esc(text)}">${ico('speaker')} ${lt('Model', 'Modelo')}</button> <audio controls src="${url}"></audio>`; } };
+      if (box) { box.innerHTML = `<span class="lg-heard ok">${lt('Compare: the model, then you.', 'Compara: el modelo y luego tú.')}</span> <button class="btn sm quiet" data-act="lgSay" data-t="${esc(text)}">${ico('speaker')} ${lt('Model', 'Modelo')}</button> <audio controls ${soundOn()?'':'muted data-hq-sound-muted="1"'} src="${url}"></audio>`; } };
     if (box) box.innerHTML = `<span class="lg-live">${ico('mic')} ${lt('Recording for 4 seconds… say it now.', 'Grabando 4 segundos… dilo ahora.')}</span>`;
     mr.start(); setTimeout(() => { if (mr.state !== 'inactive') mr.stop(); }, 4000);
   }, () => { if (box) box.innerHTML = `<span class="lg-heard bad">${lt('The microphone is blocked. Allow it in your browser settings, or just say it out loud.', 'El micrófono está bloqueado. Permítelo en tu navegador, o solo dilo en voz alta.')}</span>`; });
@@ -13533,6 +14708,7 @@ function lgHome(d, m){
     <div class="row">${nx ? `<a class="btn st-big" href="#lang/${id}/${nx.id}">${ico('play')}<span>${Object.keys(c.done).length ? lt('Continue', 'Continuar') : lt('Start lesson 1', 'Empezar la lección 1')}</span></a><span class="small muted">${esc(lgM(nx.title))}</span>` : `<a class="btn st-big" href="#lang/${id}/final">${ico('trophy')}<span>${lt('Take the final test', 'Hacer el examen final')}</span></a>`}</div></div>
     ${typeof ring === 'function' ? ring(p, lt(`${p}% of lessons done`, `${p}% de las lecciones hechas`)) : meter(p)}</header>
   ${lgCanSpeak() && !voice ? `<p class="note small">${lt(`No ${lgN(m)} voice was found on this device yet, so listening may use a different accent or stay silent. Add a ${lgN(m)} voice in your device's speech settings, then reopen this page.`, `Aún no hay una voz en ${lgN(m).toLowerCase()} en este dispositivo, así que el audio puede sonar con otro acento o no sonar. Agrega una voz en ${lgN(m).toLowerCase()} en los ajustes de voz del dispositivo y vuelve a abrir esta página.`)}</p>` : ''}
+  ${lgCanSpeak()?`<div class="row lg-tools"><label for="lg-voice">${lt("Practice voice","Voz de práctica")}</label><select id="lg-voice" data-act="lgPickVoice" data-id="${esc(id)}">${lgVoiceChoices(id)}</select></div>`:""}
   <div class="row lg-tools"><a class="btn quiet" href="#lang/${id}/review"${misses ? '' : ' aria-disabled="true"'}>${ico('retry')} ${lt('Review my words', 'Repasar mis palabras')}${misses ? ` <span class="lg-badge">${misses}</span>` : ''}</a><a class="btn quiet" href="#lang/${id}/final">${ico('trophy')} ${lt('Final test', 'Examen final')}${c.tests.final != null ? ` <span class="lg-badge">${c.tests.final}%</span>` : ''}</a>${c.spoke ? `<span class="small muted">${ico('mic')} ${lt(`${c.spoke} phrases spoken`, `${c.spoke} frases dichas`)}</span>` : ''}</div>
   ${d.units.map((u, ui) => { const ud = u.lessons.filter(l => c.done[l.id] != null).length, t = c.tests[u.id];
     return `<section class="band lg-unit" aria-labelledby="lgu${ui}"><div class="lg-uh"><h2 id="lgu${ui}" class="h3"><span class="lg-num" aria-hidden="true">${ui + 1}</span> ${esc(lgM(u.title))}</h2><span class="tiny muted">${esc(u.cefr)} · ${ud}/${u.lessons.length}</span></div>
@@ -13574,8 +14750,8 @@ A.lgMe = b => { LS.me = b.dataset.w; redraw(); };
 A.lgSay = b => lgSay(lgStore().target, b.dataset.t, false);
 A.lgSlow = b => lgSay(lgStore().target, b.dataset.t, true);
 A.lgMic = b => lgSpeak(lgStore().target, b.dataset.t, b.dataset.out);
-A.lgPlayAll = () => { const id = lgStore().target, d = LGD[id], l = d && lgLessons(d).find(x => x.id === LS.lesson); if (!l) return; let k = 0;
-  const one = () => { document.querySelectorAll('.lg-line.now').forEach(x => x.classList.remove('now')); if (k >= l.dialog.length || !location.hash.includes(l.id)) return; const li = document.querySelector(`[data-line="${k}"]`); if (li) li.classList.add('now'); lgSay(id, l.dialog[k][1], false, () => { k++; setTimeout(one, 350); }); };
+A.lgPlayAll = () => { if(!requireSound())return;const epoch=soundEpoch;const id = lgStore().target, d = LGD[id], l = d && lgLessons(d).find(x => x.id === LS.lesson); if (!l) return; let k = 0;
+  const one = () => { document.querySelectorAll('.lg-line.now').forEach(x => x.classList.remove('now')); if (!soundOn()||epoch!==soundEpoch||k >= l.dialog.length || !location.hash.includes(l.id)) return; const li = document.querySelector(`[data-line="${k}"]`); if (li) li.classList.add('now'); lgSay(id, l.dialog[k][1], false, () => { k++; setTimeout(one, 350); }); };
   one(); };
 
 /* ---------- Questions (lesson practice, unit checks, final test, review) ---------- */
@@ -13792,6 +14968,7 @@ function planModal(k){
 
 /* ---------- The Plans page ---------- */
 function planStatusCard(st){
+  if(!PLANS.locks&&!st.preview&&!st.paid)return `<div class="pl-status"><b>${tx('Free launch: all learning tools are currently open','Lanzamiento gratuito: todas las herramientas están disponibles')}</b><p>${tx('No payment required. No trial expiry removes access during the free launch.','No se requiere pago ni vence el acceso durante el lanzamiento.')}</p></div>`;
   const pctLeft = Math.round(100 * st.left / PLANS.trialDays);
   if (st.paid) return `<div class="pl-status"><b>${tx('Your plan', 'Tu plan')}: ${esc(st.name)}</b></div>`;
   if (st.inTrial) return `<div class="pl-status pl-trial"><div class="pl-big"><b>${st.left}</b><span>${st.left === 1 ? tx('day left', 'día restante') : tx('days left', 'días restantes')}</span></div>
@@ -13840,10 +15017,12 @@ A.planPreview = b => { const d = +b.dataset.d; try { if (d) sessionStorage.setIt
 /* ---------- Trial line on Home and My account, and the day 10 / day 13 / ended reminders ---------- */
 function trialLine(st){
   if (st.paid) return '';
+  if (!PLANS.locks && !st.preview) return '';
   if (st.inTrial) return `<a class="pl-chip" href="#plans">${ico('plans')}<span><b>${tx('All-Access trial', 'Prueba de Acceso total')}</b> · ${esc(daysLeftText(st.left))}</span>${ico('next')}</a>`;
   return `<a class="pl-chip pl-chipfree" href="#plans">${ico('plans')}<span><b>${esc(st.name)}</b> · ${tx('See plans', 'Ver planes')}</span>${ico('next')}</a>`;
 }
 function reminderDue(st){
+  if (!PLANS.locks && !st.preview) return null;
   if (st.paid) return null;
   const seen = st.preview ? (S.trial.seenPreview = S.trial.seenPreview || {}) : S.trial.seen;
   if (st.ended) return seen.end ? null : 'end';
@@ -14197,13 +15376,13 @@ const CQ_FIELDS = {
   plumbing:{n:['Plumbing', 'Plomería'], d:['Water, drains, gas piping and fixtures that keep buildings healthy.', 'Agua, drenajes, tuberías de gas y aparatos que mantienen sanos los edificios.'], courses:['plumbing', 'jobsite_safety'], bls:'https://www.bls.gov/ooh/construction-and-extraction/plumbers-pipefitters-and-steamfitters.htm'},
   hvac:{n:['Heating, air conditioning and refrigeration', 'Calefacción, aire acondicionado y refrigeración'], d:['Installing and servicing the systems that keep people comfortable and food cold.', 'Instalar y reparar los sistemas que dan confort y mantienen fría la comida.'], courses:['hvac', 'jobsite_safety'], bls:'https://www.bls.gov/ooh/installation-maintenance-and-repair/heating-air-conditioning-and-refrigeration-mechanics-and-installers.htm'},
   construction:{n:['Construction and carpentry', 'Construcción y carpintería'], d:['Framing, finishing and building projects you can see when the day is done.', 'Estructuras, acabados y obras que puedes ver al final del día.'], courses:['carpentry', 'jobsite_safety'], bls:'https://www.bls.gov/ooh/construction-and-extraction/carpenters.htm'},
-  welding:{n:['Welding and metal fabrication', 'Soldadura y fabricación de metal'], d:['Joining and shaping metal in shops, plants and on job sites.', 'Unir y dar forma al metal en talleres, plantas y obras.'], courses:['jobsite_safety'], soon:true, bls:'https://www.bls.gov/ooh/production/welders-cutters-solderers-and-brazers.htm'},
-  industrial:{n:['Industrial maintenance and manufacturing', 'Mantenimiento industrial y manufactura'], d:['Keeping machines, production lines and automated equipment running.', 'Mantener en marcha máquinas, líneas de producción y equipos automatizados.'], courses:['jobsite_safety', 'workkeys'], soon:true, bls:'https://www.bls.gov/ooh/installation-maintenance-and-repair/industrial-machinery-mechanics-and-maintenance-workers-and-millwrights.htm'},
-  automotive:{n:['Automotive and transportation', 'Automotriz y transporte'], d:['Diagnosing and repairing cars, trucks and the systems inside them.', 'Diagnosticar y reparar autos, camiones y sus sistemas.'], courses:['workkeys'], soon:true, bls:'https://www.bls.gov/ooh/installation-maintenance-and-repair/automotive-service-technicians-and-mechanics.htm'},
-  utility:{n:['Water, utilities and infrastructure', 'Agua, servicios públicos e infraestructura'], d:['Clean water, wastewater, power and the public systems communities depend on.', 'Agua potable, aguas residuales, energía y los sistemas públicos de los que depende la comunidad.'], courses:['jobsite_safety', 'civil_service'], soon:true, bls:'https://www.bls.gov/ooh/production/water-and-wastewater-treatment-plant-and-system-operators.htm'},
+  welding:{n:['Welding and metal fabrication', 'Soldadura y fabricación de metal'], d:['Joining and shaping metal in shops, plants and on job sites.', 'Unir y dar forma al metal en talleres, plantas y obras.'], courses:['welding', 'jobsite_safety'], bls:'https://www.bls.gov/ooh/production/welders-cutters-solderers-and-brazers.htm'},
+  industrial:{n:['Industrial maintenance and manufacturing', 'Mantenimiento industrial y manufactura'], d:['Keeping machines, production lines and automated equipment running.', 'Mantener en marcha máquinas, líneas de producción y equipos automatizados.'], courses:['industrial', 'jobsite_safety', 'workkeys'], bls:'https://www.bls.gov/ooh/installation-maintenance-and-repair/industrial-machinery-mechanics-and-maintenance-workers-and-millwrights.htm'},
+  automotive:{n:['Automotive and transportation', 'Automotriz y transporte'], d:['Diagnosing and repairing cars, trucks and the systems inside them.', 'Diagnosticar y reparar autos, camiones y sus sistemas.'], courses:['automotive', 'workkeys'], bls:'https://www.bls.gov/ooh/installation-maintenance-and-repair/automotive-service-technicians-and-mechanics.htm'},
+  utility:{n:['Water, utilities and infrastructure', 'Agua, servicios públicos e infraestructura'], d:['Clean water, wastewater, power and the public systems communities depend on.', 'Agua potable, aguas residuales, energía y los sistemas públicos de los que depende la comunidad.'], courses:['utility', 'jobsite_safety', 'civil_service'], bls:'https://www.bls.gov/ooh/production/water-and-wastewater-treatment-plant-and-system-operators.htm'},
   safety:{n:['Safety and inspection', 'Seguridad e inspección'], d:['Spotting hazards, checking work against the rules and helping crews go home safe.', 'Detectar peligros, revisar el trabajo según las reglas y ayudar a que todos vuelvan a casa sanos.'], courses:['jobsite_safety', 'workkeys'], bls:'https://www.bls.gov/ooh/healthcare/occupational-health-and-safety-specialists.htm'},
-  healthcare:{n:['Healthcare and nursing', 'Salud y enfermería'], d:['Caring for patients and supporting nurses, doctors and families.', 'Cuidar pacientes y apoyar a enfermeros, médicos y familias.'], courses:['cna', 'medterm'], bls:'https://www.bls.gov/ooh/healthcare/home.htm'},
-  technology:{n:['Technology and AI', 'Tecnología e IA'], d:['Computers, software, data and the AI tools employers now use every day.', 'Computadoras, programas, datos y las herramientas de IA que hoy usan los empleadores.'], courses:['ai', 'workkeys'], bls:'https://www.bls.gov/ooh/computer-and-information-technology/home.htm'},
+  healthcare:{n:['Healthcare and nursing', 'Salud y enfermería'], d:['Caring for patients and supporting nurses, doctors and families.', 'Cuidar pacientes y apoyar a enfermeros, médicos y familias.'], courses:['medterm', 'cna', 'lpn', 'rn', 'medical_assistant', 'patient_care_tech', 'phlebotomy', 'imaging', 'mental_health', 'pt', 'ot', 'sterile_processing'], bls:'https://www.bls.gov/ooh/healthcare/home.htm'},
+  technology:{n:['Technology and AI', 'Tecnología e IA'], d:['Computers, software, data and the AI tools employers now use every day.', 'Computadoras, programas, datos y las herramientas de IA que hoy usan los empleadores.'], courses:['tech_plus', 'it_support', 'networking', 'cybersecurity', 'web_dev', 'data_analytics', 'cloud_foundations', 'database', 'ai', 'workkeys'], bls:'https://www.bls.gov/ooh/computer-and-information-technology/home.htm'},
   business:{n:['Business and management', 'Negocios y administración'], d:['Starting, running and leading a business or a team, and managing the money.', 'Crear, dirigir y liderar un negocio o un equipo, y manejar el dinero.'], courses:['entrepreneurship', 'small_biz_money', 'leadership', 'management'], bls:'https://www.bls.gov/ooh/business-and-financial/home.htm'},
   education:{n:['Teaching and education', 'Docencia y educación'], d:['Helping children, teens or adults learn, in schools, homes or training programs.', 'Ayudar a niños, jóvenes o adultos a aprender, en escuelas, hogares o programas de formación.'], courses:['praxis5001', 'praxis_plt', 'praxis5752'], bls:'https://www.bls.gov/ooh/education-training-and-library/home.htm'},
   creative:{n:['Creative arts and media', 'Artes creativas y medios'], d:['Film, music, writing and publishing, built from real projects.', 'Cine, música, escritura y publicación, con proyectos reales.'], courses:['filmmaking', 'music', 'publishing'], bls:'https://www.bls.gov/ooh/media-and-communication/home.htm'},
@@ -14299,6 +15478,160 @@ const _cqStudy = V.studyhelp;
 V.studyhelp = () => _cqStudy().replace('<div class="helpgrid">', `<div class="helpgrid"><a class="tile helpi" href="#careers"><span class="stat-ico" aria-hidden="true">${ico('careers')}</span><b>${esc(tx('Discover your career path', 'Descubre tu camino profesional'))}</b><span class="muted small">${esc(tx('Six questions that match you to career fields and courses.', 'Seis preguntas que te conectan con campos profesionales y cursos.'))}</span></a>`);
 const _cqCounsel = V.counselor;
 V.counselor = () => _cqCounsel().replace('<section class="band"><form data-form="counsel"', `<p class="small">${esc(tx('Not sure what your goal is yet?', '¿Aún no sabes cuál es tu meta?'))} <a href="#careers">${esc(tx('Take the career path quiz first.', 'Haz primero el cuestionario de camino profesional.'))}</a></p><section class="band"><form data-form="counsel"`);
+
+/* Mclearn Learning HQ — Excellence release. A final integration layer, preserving every existing route,
+   user-state key, lesson identifier and official course bank. The foundations are short, not full courses. */
+const isPrimer = c => !!c && c.format === 'career-primer';
+const FULL_COURSE_COUNT = courses.filter(c => !isPrimer(c)).length;
+const PRIMER_COUNT = courses.filter(isPrimer).length;
+const HQ_COUNTS = {lessons:courses.reduce((n,c)=>n+nLessons(c),0),questions:courses.reduce((n,c)=>n+nQuestions(c),0)};
+const exNum = n => Number(n).toLocaleString(esUI() ? 'es' : 'en-US');
+const exText = (en,es) => esc(tx(en,es));
+const exTile = (href,icoName,title,desc,theme='')=>`<a href="${href}" class="ex-action ${theme}"><span class="ex-action-icon" aria-hidden="true">${ico(icoName)}</span><span><b>${esc(title)}</b><small>${esc(desc)}</small></span><span class="ex-arrow" aria-hidden="true">${ico('next')}</span></a>`;
+
+PATHS.push(
+  {id:'nursing-foundation',name:'Nursing Academic Foundations',who:'Explore approved CNA, LPN/LVN, ADN and RN education routes',steps:['medterm','cna','lpn','adn','rn','bsn','rn_bsn','patient_safety','hipaa'],tags:['healthcare','career','nursing']},
+  {id:'hospital-tech',name:'Healthcare Technology and Diagnostics',who:'Explore medical support, diagnostic and hospital technician roles',steps:['medterm','patient_safety','phlebotomy','ekg','lab_tech','imaging','sterile_processing','biomed_tech'],tags:['healthcare','career']},
+  {id:'therapy-support',name:'Rehabilitation and Community Support',who:'Explore occupational, physical and behavioral health support',steps:['medterm','pt','ot','mental_health','community_health','home_health','patient_rights'],tags:['healthcare','career']},
+  {id:'it-foundation',name:'IT and Cybersecurity Foundations',who:'Build technical vocabulary and safe practice projects',steps:['it_support','networking','cybersecurity','cloud_foundations','database','web_dev','data_analytics','ai'],tags:['technology','career']},
+  {id:'trade-foundation',name:'Industrial and Skilled Trades',who:'Explore trades and compare supervised apprenticeship routes',steps:['jobsite_safety','carpentry','electrician','plumbing','hvac','welding','industrial','automotive','utility'],tags:['trades','career']}
+);
+INTERESTS.push(['healthcare','Explore healthcare and nursing'],['trades','Explore skilled trades'],['career','Explore a new career']);
+Object.assign(ES_NAV,{'Career finder':'Buscador de carreras','Career foundations':'Fundamentos profesionales'});
+const _exPrevHome=V.home;
+V.home=()=>{
+  const html=_exPrevHome();
+  const started=courses.filter(c=>prog(c.id).started && !isDone(c)).length;
+  const stats=`<section class="ex-metrics" aria-label="${exText('Learning overview','Resumen de aprendizaje')}">
+    <a href="#explore"><b>${exNum(FULL_COURSE_COUNT)}</b><span>${exText('Extended courses','Cursos extensos')}</span></a>
+    <a href="#foundations"><b>${exNum(PRIMER_COUNT)}</b><span>${exText('Career foundations','Fundamentos profesionales')}</span></a>
+    <a href="#learning"><b>${exNum(S.completedLessons.length)}</b><span>${exText('Lessons completed','Lecciones terminadas')}</span></a>
+    <a href="#practice"><b>${exNum(HQ_COUNTS.questions)}</b><span>${exText('Practice questions','Preguntas de práctica')}</span></a>
+  </section>
+  <section class="ex-access" aria-label="${exText('Quick access','Acceso rápido')}">
+    ${exTile('#explore','search',tx('Browse catalog','Ver catálogo'),tx('Search and filter every course','Busca y filtra todos los cursos'))}
+    ${exTile('#careers','compass',tx('Find my career','Mi carrera'),tx('Discover paths that may fit','Descubre posibles rutas'),'ex-accent')}
+    ${exTile('#videos','list',tx('Video classroom','Aula de videos'),tx('Watch any lesson with captions','Mira cualquier lección con subtítulos'))}
+  </section>`;
+  const academy=`<section class="ex-school-section" aria-labelledby="ex-school-title"><div class="ex-section-heading"><div><h2 id="ex-school-title">${exText('Explore your learning academies','Explora las academias')}</h2><p>${exText('Choose a school or open the complete catalog.','Elige una escuela o abre el catálogo completo.')}</p></div><a class="btn quiet sm" href="#schools">${exText('All academies','Todas las academias')}</a></div>
+    <div class="ex-school-grid">${SCHOOLS.map(s=>schoolTile(s)).join('')}</div></section>`;
+  let out=html.replace('<span class="bento st-anchor" style="display:none"></span>',stats+'<span class="bento st-anchor" style="display:none"></span>');
+  const marker='<section class="st-sec" aria-labelledby="stgo">';
+  const mine=out.match(/<section class="st-sec" aria-labelledby="stmine">[\s\S]*?<\/section>/);
+  if(mine)out=out.replace(mine[0],'');
+  const updates=`<section class="ex-learning-update" aria-label="${exText('New learning materials','Materiales nuevos')}"><div><h2>${exText('Put your knowledge to work','Pon en práctica tus conocimientos')}</h2><p>${exText('Try the executive management cases or explore a new career with an applied case.','Prueba los casos de gestión o explora una carrera con un caso práctico.')}</p></div><a class="btn quiet" href="#lesson-management-24">${exText('Management practicum','Práctica de gestión')}</a><a class="btn" href="#foundations">${exText('Career cases','Casos profesionales')}</a></section>`;
+  out=out.replace(marker,(mine?mine[0]:'')+updates+academy+marker);
+  return out.replace('class="st-home"','class="st-home ex-dashboard"');
+};
+NAV.push(['foundations','Career foundations']);
+I.foundations=I.compass;
+const exGroups=[
+  ['Nursing and degree readiness','Preparación de enfermería',['lpn','rn','adn','bsn','rn_bsn']],
+  ['Clinical and allied health support','Apoyo clínico y salud',['medical_assistant','patient_care_tech','phlebotomy','ekg','billing_coding','pharmacy_tech','sterile_processing','surgical_tech','respiratory','imaging','lab_tech','dental_assistant','ems','biomed_tech']],
+  ['Therapy, behavioral and community health','Terapia y salud comunitaria',['pt','ot','mental_health','home_health','long_term_care','community_health']],
+  ['Healthcare administration, safety and rights','Administración, seguridad y derechos',['health_admin','patient_safety','hipaa','bloodborne','patient_rights']],
+  ['Information technology, data and digital careers','Informática y datos',['it_support','networking','cybersecurity','web_dev','data_analytics','cloud_foundations','database','project_management']],
+  ['Industrial, transportation and utility trades','Oficios industriales y servicios',['welding','industrial','automotive','utility']]
+];
+let exFoundationGroup='all';
+const foundationGroups=()=>exGroups.filter((g,i)=>exFoundationGroup==='all'||String(i)===exFoundationGroup);
+A.exFoundationGroup=(t)=>{exFoundationGroup=['all',...exGroups.map((_,i)=>String(i))].includes(t.value)?t.value:'all';redraw();};
+V.foundations=()=>`<header class="pagehead ex-page"><p class="eyebrow">McLearn Media</p><h1 tabindex="-1">${exText('Career Foundations','Fundamentos profesionales')}</h1><p class="lead muted">${exText('Explore a career before investing in a degree or training program. Each short course now includes six focused lessons, three applied cases and a six-question self-check.','Explora una carrera antes de invertir en un programa. Cada curso breve incluye seis lecciones, tres casos prácticos y una autoevaluación de seis preguntas.')}</p><div class="row"><a class="btn" href="#careers">${exText('Take career finder','Descubre tu carrera')}</a><a class="btn quiet" href="#explore">${exText('Browse catalog','Ver catálogo')}</a></div></header>
+  <aside class="ex-scope"><b>${exText('Independent education · Preview','Educación independiente · Vista previa')}</b><p>${exText('Career foundations are not approved professional training, licensure, accredited credits, clinical hours or full-length exam preparation. For regulated careers, verify requirements with the appropriate authority and approved program.','Los fundamentos no son formación profesional aprobada, licencias, créditos, horas clínicas ni cursos completos de preparación para exámenes. Verifica los requisitos oficiales.')}</p></aside>
+  <div class="ex-group-filter"><label for="ex-foundation-group">${exText('Career area','Área profesional')}</label><select id="ex-foundation-group" data-act="exFoundationGroup">${opt('all',exFoundationGroup,tx('Show all career areas','Todas las áreas'))}${exGroups.map(([en,es,ids],i)=>opt(String(i),exFoundationGroup,tx(en,es)+' · '+ids.length)).join('')}</select><span role="status" class="muted small">${foundationGroups().reduce((n,g)=>n+g[2].length,0)} ${exText('foundations shown','fundamentos visibles')}</span></div>
+  ${foundationGroups().map(([en,es,ids])=>{const list=ids.map(byId).filter(Boolean);return list.length?`<section class="sec"><div class="ex-section-heading"><h2>${exText(en,es)}</h2><span class="muted small">${list.length} ${exText('short courses','cursos breves')}</span></div><div class="grid">${list.map(card).join('')}</div></section>`:''}).join('')}`;
+const _exCard=card;
+card=c=>{
+  let h=_exCard(c),status=courseStatus(c);
+  // Cards used to hide Preview. Status matters when deciding how much to trust a course.
+  if(status && !h.includes('status-'+status.level.split(' ')[0].toLowerCase())) h=h.replace(/(<h3[^>]*>[\s\S]*?<\/h3>)/,'$1<div class="ex-card-status">'+statusBadge(c)+'</div>');
+  if(isPrimer(c))h=h.replace('class="card has-cover"','class="card has-cover ex-primer"');
+  return h;
+};
+const _exCover=coverFor;
+coverFor=c=>{
+  if(!isPrimer(c))return _exCover(c);
+  const palette={health:['#163b43','#22636a'],technology:['#142b44','#285478'],trades:['#463725','#80613b']}[c.academy]||['#142b44','#285478'];
+  // A consistent, compact course type graphic; existing course illustrations are kept.
+  return {c:palette,a:'#f2c98b',code:tx('Career foundation','Fundamentos'),art:a=>`<circle cx="290" cy="95" r="75" fill="none" stroke="${a}" stroke-width="1" opacity=".5"/><circle cx="290" cy="95" r="55" fill="none" stroke="${a}" stroke-width="1" opacity=".6"/><path d="M258 95h64M290 63v64" stroke="${a}" stroke-width="2"/><circle cx="290" cy="95" r="22" fill="${a}" opacity=".95"/><path d="M284 95l4 4 9-10" fill="none" stroke="#153442" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`};
+};
+const _exFiltered=filtered;
+UI.format='all';
+filtered=function(){
+  const all=_exFiltered();return UI.format==='primer'?all.filter(isPrimer):UI.format==='full'?all.filter(c=>!isPrimer(c)):all;
+};
+const _exExplore=V.explore;
+V.explore=()=>_exExplore().replace('<div class="filters">',`<div class="ex-catalog-intro"><p>${exText('Search all learning materials. Extended courses and career foundations are labeled separately.','Busca todos los materiales. Los cursos extensos y los fundamentos tienen etiquetas distintas.')}</p><a class="btn quiet sm" href="#foundations">${exText('Career foundations','Fundamentos profesionales')}</a><button class="btn quiet sm" data-act="exResetFilters">${exText('Clear filters','Borrar filtros')}</button></div><div class="filters">`).replace('<div id="clist">',`<div class="ex-type-filter"><label for="ex-format">${exText('Course type','Tipo de curso')}</label><select id="ex-format" data-ui="format">${opt('all',UI.format,tx('All types','Todos'))}${opt('full',UI.format,tx('Extended courses','Cursos extensos'))}${opt('primer',UI.format,tx('Career foundations','Fundamentos profesionales'))}</select></div><div id="clist">`);
+A.exResetFilters=()=>{Object.assign(UI,{q:'',div:'all',cat:'all',level:'all',sort:'default',school:'all',format:'all',allGoals:true});redraw();};
+const _exCourse=V.course;
+V.course=c=>{
+  const html=_exCourse(c);
+  if(!isPrimer(c))return html;
+  return html
+    .replace('A worked example in every lesson','Guided applications and examples')
+    .replace(/(<h1 tabindex="-1">[\s\S]*?<\/h1>)/,'$1<div class="ex-mini-scope"><b>Career foundation · Preview</b><span>Independent learning only; not professional training or licensure.</span></div>');
+};
+const _exLesson=V.lesson;
+V.lesson=(c,i)=>{const h=_exLesson(c,i);return isPrimer(c)?h.replace(/(<h1[^>]*>[\s\S]*?<\/h1>)/,'$1<p class="ex-mini-scope">Career foundation · Educational orientation only. No clinical, licensed or safety-critical work is authorized by this material.</p>'):h;};
+const _exSchools=V.schools;
+V.schools=()=>_exSchools().replace('<div class="schools big">',`<div class="ex-access ex-sch-access">${exTile('#foundations','compass',tx('Career foundations','Fundamentos profesionales'),tx(PRIMER_COUNT+' short introductions to career fields',PRIMER_COUNT+' introducciones a carreras'))}${exTile('#explore','search',tx('Search all courses','Buscar cursos'),tx('Filter by school or course type','Filtra por escuela o tipo'))}</div><div class="schools big">`);
+AFTER.push(()=>{
+  try{
+    const route=location.hash;
+    const match=route.match(/^#course-(.+)$/), c=match&&bySlug(match[1]);
+    if(isPrimer(c)&&document.querySelector('.ch-head')){
+      const ht=document.querySelector('.ch-head .ch-ht');
+      if(ht&&!ht.querySelector('.ex-mini-scope'))ht.insertAdjacentHTML('afterbegin','<div class="ex-mini-scope"><b>Career foundation · Preview</b><span>Short independent learning, not professional training.</span></div>');
+      document.querySelectorAll('.ch-tab[data-s=exam] span,.ch-grid [data-s=exam] b,.ch-examtop h2').forEach(e=>e.textContent=tx('Knowledge check','Autoevaluación'));
+      document.querySelectorAll('.ch-examtop [data-act=startSet] b').forEach(e=>e.textContent=tx('Review lesson checks','Repasar preguntas'));
+    }
+    if(c && document.querySelector('.ch-head')){
+      const ht=document.querySelector('.ch-head .ch-ht');
+      const oldCount=c.extension?.previousLessons ?? (isPrimer(c)?4:c.id==='management'?24:null);
+      if(oldCount!==null && c.full && ht && !ht.querySelector('.ex-new-lesson')){
+        if(c.lessons.length < CATALOG[c.id].lessons){
+          ht.insertAdjacentHTML('beforeend',`<p class="ex-new-lesson">${exText('You have an older offline copy. Reconnect to the internet, reload Learning HQ, and reopen this course to load the new material.','Tienes una copia anterior sin conexión. Conéctate, recarga Learning HQ y vuelve a abrir el curso para cargar el material nuevo.')}</p>`);
+        }else{
+          const completed=prog(c.id).completed.filter(i=>i<oldCount).length;
+          const firstNew=Array.from({length:c.lessons.length-oldCount},(_,i)=>i+oldCount).find(i=>!done(c,i));
+          ht.insertAdjacentHTML('beforeend',`<div class="ex-new-lesson"><div><b>${exText(isPrimer(c)?'New applied career cases':c.id==='management'?'Executive management practicum':'Applied mastery studio',isPrimer(c)?'Nuevos casos profesionales':c.id==='management'?'Práctica de gestión ejecutiva':'Taller de aplicación')}</b><small>${completed?exText(completed+' earlier lessons remain credited.',completed+' lecciones anteriores siguen acreditadas.'):exText('New practice material added.','Material práctico nuevo.')}</small></div><a class="btn quiet sm" href="#lesson-${c.slug}-${firstNew===undefined?oldCount:firstNew}">${exText(firstNew===undefined?'Review':'Open new lesson',firstNew===undefined?'Repasar':'Abrir nueva lección')}</a></div>`);
+        }
+      }
+    }
+    const nav=document.querySelector('#nav .navmain');
+    if(nav){
+      const active=route.split('/')[0];
+      if(active==='#foundations') nav.querySelector('a[href="#schools"]')?.setAttribute('aria-current','page');
+      if(active==='#careers')nav.querySelector('a[href="#careers"]')?.setAttribute('aria-current','page');
+    }
+  }catch(e){console.error('Excellence release:',e);}
+});
+
+/* Video classroom: searchable course playlists, deep links and honest coverage counts. */
+I.videos=I.list;
+NAV.push(['videos','Video classroom']);
+Object.assign(ES_NAV,{'Video classroom':'Aula de videos'});
+const videoCard=c=>`<a class="vc-course" href="#videos-${esc(c.slug)}"><div class="vc-art">${typeof cover==='function'?cover(c):''}<span class="vc-play" aria-hidden="true">▶</span></div><div class="vc-detail">${divTag(c)}<h3>${esc(c.title)}</h3><p>${nLessons(c)} ${tx('lesson presentations','presentaciones')} · ${isPrimer(c)?tx('Career foundation','Fundamentos profesionales'):tx('Extended course','Curso extenso')}</p></div>${ico('next')}</a>`;
+V.videos=()=>`<section class="vc-hero"><div><h1 tabindex="-1">${tx('Video classroom','Aula de videos')}</h1><p>${tx('Learn at your own pace with narrated, animated lesson presentations, visual guides, transcripts and reflection breaks.','Aprende a tu ritmo con presentaciones narradas y animadas, guías visuales, transcripciones y pausas de reflexión.')}</p><div class="vc-counts"><span><b>${exNum(HQ_COUNTS.lessons)}</b> ${tx('lesson presentations','presentaciones')}</span><span><b>${courses.length}</b> ${tx('courses and foundations','cursos y fundamentos')}</span></div></div><a class="btn quiet" href="#preferences">${tx('Voice settings','Ajustes de voz')}</a></section><p class="small muted">${tx('These presentations are generated from course text, not prerecorded instructor videos. Narration depends on your device; use captions or transcripts without audio. Content is Preview pending independent review.','Las presentaciones se generan a partir del texto del curso; no son videos grabados. La narración depende del dispositivo. Usa subtítulos o transcripciones sin audio. Contenido preliminar.')}</p><label for="vcsearch">${tx('Find a course playlist','Buscar una lista del curso')}</label><input id="vcsearch" type="search" placeholder="${tx('Search courses','Buscar cursos')}" autocomplete="off"><p id="vccount" class="small muted" role="status">${courses.length} ${tx('playlists','listas')}</p><div class="vc-grid" id="vclist">${courses.map(videoCard).join('')}</div>`;
+CV.videos=c=>`<section class="vc-hero"><div><a class="vc-back" href="#videos">${tx('All video playlists','Todas las listas')}</a><h1 tabindex="-1">${esc(c.title)}</h1><p>${nLessons(c)} ${tx('lesson presentations with captions and transcripts','presentaciones con subtítulos y transcripciones')}</p></div><a class="btn quiet" href="#course-${esc(c.slug)}">${tx('Course home','Inicio del curso')}</a></section><p class="note small">${tx('One generated presentation per lesson. Choose any lesson to open its player. Complete the reading, exercises and quick check for credit.','Una presentación por lección. Elige una lección para abrir su reproductor. Completa la lectura, ejercicios y comprobación rápida.')}</p><div class="vc-playlist">${c.lessons.map((l,i)=>`<a class="vc-track" href="#lesson-${esc(c.slug)}-${i}"><span class="vc-track-icon" aria-hidden="true">▶</span><span><small>${tx('Lesson','Lección')} ${i+1}</small><b>${esc(l.title)}</b><small>${tx('Animated lesson • captions • transcript','Lección animada • subtítulos • transcripción')}</small></span><span class="vc-track-meta">${prog(c.id).completed.includes(i)?tx('Completed','Completada'):tx('Open lesson','Abrir lección')} ${ico('next')}</span></a>`).join('')}</div>`;
+document.addEventListener('input',ev=>{if(ev.target.id!=='vcsearch')return;const q=ev.target.value.toLowerCase().trim();const list=courses.filter(c=>c.title.toLowerCase().includes(q)||c.id.toLowerCase().includes(q));$('#vclist').innerHTML=list.map(videoCard).join('')||'<p>No matching courses. Try another search.</p>';$('#vccount').textContent=list.length+' '+tx('playlists','listas');});
+AFTER.push(()=>{const m=location.hash.match(/^#course-(.+)$/),c=m&&bySlug(m[1]),h=document.querySelector('.ch-cont');if(c&&h&&!h.querySelector('.vc-course-link'))h.insertAdjacentHTML('beforeend',`<a class="btn quiet vc-course-link" href="#videos-${esc(c.slug)}">▶ ${tx('Video classroom','Aula de videos')} · ${nLessons(c)}</a>`);});
+
+const CHECKED_SOURCE_GROUPS={
+ praxis5358:['ETS Gifted Education (120 questions, 120 minutes); Mississippi passing score 151.', 'https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5358.pdf'],
+ praxis5412:['ETS Educational Leadership (120 questions, 165 minutes); Mississippi passing score 146.', 'https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5412.pdf'],
+ praxis5362:['ETS ESOL (120 questions, 120 minutes); Mississippi passing score 149.', 'https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5362.pdf'],
+ praxis5355:['ETS Special Education (120 questions, 120 minutes); Mississippi passing score 139.', 'https://praxis.ets.org/on/demandware.static/-/Library-Sites-ets-praxisLibrary/default/pdfs/5355.pdf'],
+ praxis5001:['Praxis 5001 is a national study course, not automatic alignment to Mississippi elementary licensure. The November 2026 MDE guide lists 5017 for its elementary pathway.','https://www.mdek12.org/wp-content/uploads/sites/17/2026/11/Guidelines_for_Mississippi_Educator_Licensure_K-12_November_2026.pdf'],
+ act:['ACT English 50/35 min, Math 45/50 min, Reading 36/40 min; optional Science 40/40 min, reported separately.','https://www.act.org/content/act/en/products-and-services/the-act/test-preparation/free-act-test-prep.html'],
+ sat:['Digital SAT Reading and Writing 54/64 min, Math 44/70 min; two modules per section.','https://satsuite.collegeboard.org/sat/whats-on-the-test'],
+ taxes101:['Selected 2026 federal standard deduction and EITC examples spot-checked; tax rules depend on situation.','https://www.irs.gov/publications/p505'],
+ investing_basics:['General 2026 401(k) employee elective deferral limit spot-checked with IRS.','https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits'],
+ small_biz_money:['General 2026 SIMPLE IRA and 1099-NEC thresholds spot-checked; exceptions apply.','https://www.irs.gov/instructions/i1099mec'],
+ rn:['NCLEX-RN test plan updated April 2026; this six-lesson foundation is not NCLEX prep or clinical training.','https://www.ncsbn.org/exams/exam-resources/test-plan.page'],
+ lpn:['NCLEX-PN test plan updated April 2026; this six-lesson foundation is not NCLEX prep or clinical training.','https://www.ncsbn.org/exams/exam-resources/test-plan.page']
+};
+AFTER.push(()=>{const m=location.hash.match(/^#course-(.+)$/),c=m&&bySlug(m[1]),p=document.querySelector('#chp-about'),a=c&&CHECKED_SOURCE_GROUPS[c.id];if(p&&a&&!p.querySelector('.vc-sourcecheck'))p.insertAdjacentHTML('afterbegin',`<section class="band vc-sourcecheck"><h2>Selected source checks · December 18, 2026</h2><p>${esc(a[0])}</p><p><a href="${esc(a[1])}" target="_blank" rel="noopener">Official information</a>${/^praxis(5358|5412|5362|5355)$/.test(c.id)?' · <a href="https://www.mdek12.org/wp-content/uploads/sites/17/2026/11/Guidelines_for_Mississippi_Educator_Licensure_K-12_November_2026.pdf" target="_blank" rel="noopener">Mississippi licensure guide</a>':''}</p><p class="small muted">Limited spot check, not an independent review of the complete course or a licensure guarantee. Always check the issuing authority.</p></section>`);});
 
 
 /* ===================== Boot ===================== */
