@@ -204,6 +204,13 @@ const COVERS = {
     <path d="M40 120h50l12-26 16 52 14-34 10 8h32" ${WS} stroke-width="4" opacity=".7"/>
     <path d="M262 120h28l10-18 14 36 10-18h36" ${WS} stroke-width="4" opacity=".7"/>
     ${[[70,40],[330,46],[350,170],[52,172]].map(([x,y], i) => `<circle cx="${x}" cy="${y}" r="${5 + i % 2 * 4}" ${W} opacity=".55"/>`).join('')}`},
+  citizenship:{c:['#10233f','#3a5f8f'], a:'#f4c95d', code:'McLearn Original', art:a => `
+    <g ${WS} stroke-width="5" opacity=".85"><path d="M110 60v120"/><path d="M110 64h150v72H110"/></g>
+    <g ${WS} stroke-width="4" opacity=".55"><path d="M110 88h150M110 112h150"/></g>
+    <rect x="112" y="66" width="56" height="44" rx="2" fill="${a}" opacity=".9"/>
+    <g ${W} opacity=".9">${[[124,78],[140,78],[156,78],[132,94],[148,94]].map(([x,y]) => `<circle cx="${x}" cy="${y}" r="3"/>`).join('')}</g>
+    <g ${WS} stroke-width="4" opacity=".7"><rect x="282" y="104" width="76" height="62" rx="6"/><path d="M296 124h48M296 138h48M296 152h30"/></g>
+    <path d="M60 186h300" ${WS} stroke-width="3" opacity=".4"/>`},
   ministry:{c:['#2a1a12','#6b4226'], a:'#f2c46d', code:'McLearn Original', art:a => `
     <rect x="186" y="36" width="28" height="120" rx="4" fill="${a}" opacity=".92"/><rect x="146" y="70" width="108" height="26" rx="4" fill="${a}" opacity=".92"/>
     <g ${WS} stroke-width="5" opacity=".6"><path d="M60 170c30-14 70-14 100 0 30-14 70-14 100 0"/><path d="M160 170v-40"/></g>

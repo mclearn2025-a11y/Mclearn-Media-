@@ -17,6 +17,12 @@
       learn/media.json on GitHub. Learners then hear your recording, with the device voice still offered as a backup.
       For a Spanish recording use the "Spanish intro recording" box. */
 const INTROS = {
+  citizenship:{en:`Welcome to U.S. Citizenship and Green Card Prep, a McLearn Media course in the School of Humanities and Life.
+It is for permanent residents getting ready to naturalize, people working toward a green card, and the families and friends who help them.
+Six units take you from naturalization eligibility, Form N-400 and finding honest legal help, through the green card paths, American government and history for the civics test, and the English speaking, reading and writing tests, to the interview, the oath ceremony and your first steps as a citizen.
+Every lesson has a worked example, practice questions with answers, a quick check and a task for your portfolio. The capstone asks you to build your own citizenship readiness plan and rehearse a full mock interview.
+One honest note: this course is education, not legal advice, and McLearn is not part of USCIS. Check uscis.gov before you file, and for your own case talk to a licensed immigration attorney or an accredited representative. Never pay a notario. Finishing the course earns a McLearn Course Completion Record.`},
+
   ministry:{en:`Welcome to Ministry and Preaching, a McLearn Media course in the School of Humanities and Life.
 It is for anyone sensing a call to ministry, licensed and lay ministers, deacons, chaplains in training and people preparing for their church's licensing or ordination process.
 Six units take you from testing your call, ordination paths and theological education, through reading and interpreting Scripture, writing and delivering sermons, and pastoral care in illness, grief and crisis, to leading worship and a congregation, church money and the law, ethics, safeguarding and caring for yourself.

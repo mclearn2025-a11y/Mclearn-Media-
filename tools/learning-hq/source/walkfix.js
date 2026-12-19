@@ -37,7 +37,7 @@ const RELATED = {
   hvac:['electrician', 'plumbing', 'small_biz_money'],
   jobsite_safety:['carpentry', 'electrician', 'plumbing', 'hvac'],
   carpentry:['jobsite_safety', 'electrician', 'small_biz_money'],
-  black_history:['publishing', 'autism'], autism:['praxis5355', 'black_history'], ministry:['black_history', 'leadership', 'autism'], cna:['medterm', 'workkeys', 'autism'], medterm:['cna', 'autism', 'workkeys'], civil_service:['workkeys', 'cna', 'electrician']
+  black_history:['publishing', 'autism'], autism:['praxis5355', 'black_history'], citizenship:['black_history', 'civil_service', 'financial_literacy'], ministry:['black_history', 'leadership', 'autism'], cna:['medterm', 'workkeys', 'autism'], medterm:['cna', 'autism', 'workkeys'], civil_service:['workkeys', 'cna', 'electrician']
 };
 /* School of Education, grouped in the order teachers usually take the tests. */
 const EDU_GROUPS = [
@@ -85,6 +85,7 @@ const FORWHO = {
   civil_service:['Preparation for the written tests used to hire federal, Postal Service, state, county and city workers, plus the licenses those jobs ask for.', 'Job seekers and career changers aiming for government jobs: office and clerical, postal, public works, and police, fire or corrections. Rules differ by agency and state.', 'Government job seekers', true],
   medterm:['The foundation of every healthcare career: how medical words are built, and the body systems they describe.', 'Anyone starting in health care (future CNAs, medical assistants, phlebotomists, pharmacy technicians, coders) and high school students exploring health careers.', 'Anyone starting a health care career', false],
   cna:['Preparation for the state nurse aide (CNA) knowledge exam, plus what the skills test asks for. Your approved training program gives the hands-on practice.', 'People in or finishing a state-approved nurse aide training program, and anyone exploring a first job in healthcare.', 'Future nurse aides (CNAs)', true],
+  citizenship:['Becoming a U.S. citizen and getting a green card: naturalization eligibility, Form N-400, honest legal help, green card paths, civics (2008 and 2025 tests), the English test, the interview and the oath.', 'Permanent residents preparing to naturalize, people working toward a green card, and families helping them. Education only, not legal advice; only USCIS decides cases.', 'Future citizens and green card applicants', true],
   ministry:['Calling and ordination paths, Bible study and interpretation, preaching, pastoral care, worship, church leadership, ethics and safeguarding, respectful across Christian traditions.', 'People sensing a call to ministry, licensed and lay ministers, deacons and chaplains in training. Ordination comes from your church, not this course.', 'Future and new ministers', true],
   autism:['Understanding autism and supporting autistic people (education, not diagnosis).', 'Families, teachers, caregivers and autistic learners.', 'Families, teachers and caregivers', false],
   financial_literacy:['Building, managing and protecting your money.', 'Anyone who wants a complete money foundation, from teens to adults.', 'Anyone building money skills', false],
