@@ -19,7 +19,7 @@ function teachTalk(c, l){
   return `<section class="teach-talk" aria-labelledby="tt-h"><p class="teach-kicker">Let's talk</p><h2 id="tt-h" class="sr">Let's talk about it</h2>${paras(l.teach.talk)}</section>`;
 }
 function teachExample2(l){
-  if (!tOn(l)) return '';
+  if (!tOn(l) || !l.teach.example2) return '';
   return `<section class="ok teach-ex2" style="margin:22px 0"><h2 style="margin-top:0">Another real-life example</h2>${paras(l.teach.example2)}</section>`;
 }
 function teachThink(c, i){
@@ -29,9 +29,9 @@ function teachThink(c, i){
     <label class="sr" for="th${k}">My answer to question ${k + 1}</label><textarea id="th${k}" data-note="think:${tE(key)}:${k}" maxlength="3000" rows="3" placeholder="Think it through and write your answer here. It saves on this device.">${tE(S.lessonNotes['think:' + key + ':' + k] || '')}</textarea>
     <details style="margin-top:8px"><summary>What a strong answer includes</summary><div style="margin-top:8px">${paras(a)}</div></details></div>`).join('');
   const L = 'ABCD';
-  const decide = `<div class="band teach-decide" style="box-shadow:none"><p class="teach-kicker">What would you do?</p><p style="font-weight:600">${tE(d.q)}</p><div class="opts">
+  const decide = d && Array.isArray(d.choices) ? `<div class="band teach-decide" style="box-shadow:none"><p class="teach-kicker">What would you do?</p><p style="font-weight:600">${tE(d.q)}</p><div class="opts">
     ${d.choices.map((ch, n) => { const cls = picked === undefined ? '' : (n === d.answer ? 'right' : n === picked ? 'wrong' : ''); return `<button class="opt ${cls}" data-act="teachDecide" data-c="${c.id}" data-i="${i}" data-n="${n}" ${picked === undefined ? '' : 'disabled'}><span class="k">${L[n]}</span><span>${tE(ch)}</span></button>`; }).join('')}</div>
-    ${picked === undefined ? '' : `<div class="fb ${picked === d.answer ? 'good' : 'bad'}" role="status" tabindex="-1"><b>${picked === d.answer ? 'Good call.' : 'Here is a better move.'}</b> ${picked === d.answer ? '' : 'The strongest choice is: ' + tE(d.choices[d.answer]) + '.'}<p style="margin:8px 0 0">${tE(d.why)}</p></div>`}</div>`;
+    ${picked === undefined ? '' : `<div class="fb ${picked === d.answer ? 'good' : 'bad'}" role="status" tabindex="-1"><b>${picked === d.answer ? 'Good call.' : 'Here is a better move.'}</b> ${picked === d.answer ? '' : 'The strongest choice is: ' + tE(d.choices[d.answer]) + '.'}<p style="margin:8px 0 0">${tE(d.why)}</p></div>`}</div>` : '';
   return `<section style="margin:22px 0" id="think"><h2>Think it through</h2><p class="muted small">There is no single right wording here. Write what you think, then compare it with what a strong answer includes.</p>${think}${decide}</section>`;
 }
 function teachApply(c, i){
@@ -42,7 +42,7 @@ function teachApply(c, i){
     <p style="font-weight:600;margin:14px 0 4px">Reflect</p><p>${tE(T.reflect)}</p><label class="sr" for="trf">My reflection</label><textarea id="trf" data-note="reflect:${tE(key)}" maxlength="3000" rows="3" placeholder="A few honest sentences are enough. It saves on this device.">${tE(S.lessonNotes['reflect:' + key] || '')}</textarea></div>`;
 }
 function teachWatch(c, i){
-  const l = c.lessons[i]; if (!tOn(l)) return '';
+  const l = c.lessons[i]; if (!tOn(l) || !l.teach.watch) return '';
   const u = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(l.teach.watch);
   return `<p class="small teach-watch" style="margin:0 0 12px"><b>Watch it done:</b> <a href="${tE(u)}" target="_blank" rel="noopener">search videos for “${tE(l.teach.watch)}”<span class="sr"> (opens YouTube search in a new tab)</span></a><br><span class="tiny muted">Search results come from other creators, not McLearn. Check what you watch against this lesson, and preview videos before sharing them with children.</span></p>`;
 }

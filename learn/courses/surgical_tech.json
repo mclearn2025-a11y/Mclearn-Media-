@@ -1,0 +1,724 @@
+{
+  "id": "surgical_tech",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "health",
+  "division": "original",
+  "title": "Surgical Technology Foundations",
+  "tagline": "Explore perioperative team roles, terminology, inventory awareness and approved training.",
+  "description": "Explore perioperative team roles, terminology, inventory awareness and approved training. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "objectives": [
+    "Explain perioperative team and apply the key distinction to a fictional or authorized study example.",
+    "Explain counts and discrepancies and apply the key distinction to a fictional or authorized study example.",
+    "Explain pathway verification and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "BLS Occupational Outlook Handbook — Healthcare occupations",
+      "https://www.bls.gov/ooh/healthcare/"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Perioperative team",
+      "summary": "Operating-room teamwork includes multiple defined professionals, each contributing to safety and communication.",
+      "lessons": [
+        {
+          "title": "Perioperative team",
+          "objective": "Explain perioperative team and apply the key distinction to a fictional or authorized study example.",
+          "content": "Operating-room teamwork includes multiple defined professionals, each contributing to safety and communication. Surgical technologists support the operative environment within their training and scope. A learner should distinguish preparation, coordination and observation from the licensed clinical decisions made by the appropriate professionals.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Map a fictional operating-room team and identify three examples of clear communication between roles. The underlying principle is that clear scope prevents dangerous assumptions. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Map a fictional operating-room team and identify three examples of clear communication between roles. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Map a fictional operating-room team and identify three examples of clear communication between roles.",
+              "answer": "Assign authorized duties. Clear scope prevents dangerous assumptions. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why clarify each team role?",
+              "choices": [
+                "To eliminate verification",
+                "To let anyone undertake any task",
+                "To avoid communicating",
+                "Assign authorized duties"
+              ],
+              "answer": 3,
+              "explanation": "Assign authorized duties. Clear scope prevents dangerous assumptions.",
+              "whyNot": [
+                [
+                  "To eliminate verification",
+                  "Verification is a safety practice."
+                ],
+                [
+                  "To let anyone undertake any task",
+                  "Training and authority differ."
+                ],
+                [
+                  "To avoid communicating",
+                  "Communication is central to safety."
+                ]
+              ],
+              "category": "Perioperative team"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Perioperative team",
+              "Operating-room teamwork includes multiple defined professionals, each contributing to safety and communication."
+            ],
+            [
+              "Reasoning",
+              "Clear scope prevents dangerous assumptions."
+            ],
+            [
+              "Application",
+              "Map a fictional operating-room team and identify three examples of clear communication between roles."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Perioperative team",
+            "Clear scope prevents dangerous assumptions."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Counts and discrepancies",
+      "summary": "Many surgical environments use documented inventory and count processes to reduce errors.",
+      "lessons": [
+        {
+          "title": "Counts and discrepancies",
+          "objective": "Explain counts and discrepancies and apply the key distinction to a fictional or authorized study example.",
+          "content": "Many surgical environments use documented inventory and count processes to reduce errors. A discrepancy is a difference between expected and observed records; it must be communicated through the facility's protocol. This course covers the concept, not operating-room techniques or count procedures.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: In a mock nonclinical supplies inventory, expected count is twelve and recorded count is eleven. Describe the discrepancy and whom to inform. The underlying principle is that a mismatch requires investigation. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "In a mock nonclinical supplies inventory, expected count is twelve and recorded count is eleven. Describe the discrepancy and whom to inform. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "In a mock nonclinical supplies inventory, expected count is twelve and recorded count is eleven. Describe the discrepancy and whom to inform.",
+              "answer": "Identify and escalate the discrepancy. A mismatch requires investigation. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is the correct abstract quality response?",
+              "choices": [
+                "Alter the expected number",
+                "Ignore it because it is small",
+                "Identify and escalate the discrepancy",
+                "Declare all items accounted for"
+              ],
+              "answer": 2,
+              "explanation": "Identify and escalate the discrepancy. A mismatch requires investigation.",
+              "whyNot": [
+                [
+                  "Alter the expected number",
+                  "This conceals the issue."
+                ],
+                [
+                  "Ignore it because it is small",
+                  "Even a small discrepancy matters."
+                ],
+                [
+                  "Declare all items accounted for",
+                  "That conclusion is unsupported."
+                ]
+              ],
+              "category": "Counts and discrepancies"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Counts and discrepancies",
+              "Many surgical environments use documented inventory and count processes to reduce errors."
+            ],
+            [
+              "Reasoning",
+              "A mismatch requires investigation."
+            ],
+            [
+              "Application",
+              "In a mock nonclinical supplies inventory, expected count is twelve and recorded count is eleven. Describe the discrepancy and whom to inform."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Counts and discrepancies",
+            "A mismatch requires investigation."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Pathway verification",
+      "summary": "Surgical technology education can include supervised laboratory and clinical experiences.",
+      "lessons": [
+        {
+          "title": "Pathway verification",
+          "objective": "Explain pathway verification and apply the key distinction to a fictional or authorized study example.",
+          "content": "Surgical technology education can include supervised laboratory and clinical experiences. Credential and employer requirements vary. Check program accreditation or approval where relevant, credential issuer eligibility and placement arrangements. No online-only primer substitutes for practical learning.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Build a comparison of two programs including clinical placement, credential eligibility and total cost. The underlying principle is that these affect the training pathway. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Build a comparison of two programs including clinical placement, credential eligibility and total cost. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Build a comparison of two programs including clinical placement, credential eligibility and total cost.",
+              "answer": "Program and credential standing. These affect the training pathway. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should be verified before enrolling?",
+              "choices": [
+                "The speed of course completion alone",
+                "The logo's appearance",
+                "Program and credential standing",
+                "A generic job title"
+              ],
+              "answer": 2,
+              "explanation": "Program and credential standing. These affect the training pathway.",
+              "whyNot": [
+                [
+                  "The speed of course completion alone",
+                  "Time is not the only quality factor."
+                ],
+                [
+                  "The logo's appearance",
+                  "Branding is not approval."
+                ],
+                [
+                  "A generic job title",
+                  "Titles do not show program requirements."
+                ]
+              ],
+              "category": "Pathway verification"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Pathway verification",
+              "Surgical technology education can include supervised laboratory and clinical experiences."
+            ],
+            [
+              "Reasoning",
+              "These affect the training pathway."
+            ],
+            [
+              "Application",
+              "Build a comparison of two programs including clinical placement, credential eligibility and total cost."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Pathway verification",
+            "These affect the training pathway."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "Team responsibility map",
+      "lessons": [
+        {
+          "title": "Team responsibility map",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional perioperative classroom presents a generic schedule with several training roles and an unanswered responsibility question. The task is a role map only, with no operating-room or procedural directions. A shared team plan must distinguish information access, responsibility and approval authority. A task assigned on paper is not proof a student is trained and eligible to perform it. Mark the uncertainty and consult the qualified instructor for documented scope and supervision.",
+          "example": "A worked decision: Documented scope and approved supervision. Assignment alone does not grant scope.",
+          "apply": "Build a role-and-authority matrix for the invented classroom team. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "A task has a familiar name but the learner's permission is unclear. What should be established?",
+              "choices": [
+                "Which role has the longest title",
+                "Documented scope and approved supervision",
+                "Whether the training diagram looks realistic",
+                "Whether a friend completed it previously"
+              ],
+              "answer": 1,
+              "explanation": "Documented scope and approved supervision. Assignment alone does not grant scope.",
+              "whyNot": [
+                [
+                  "Which role has the longest title",
+                  "Title length establishes no permission."
+                ],
+                [
+                  "Whether the training diagram looks realistic",
+                  "Visual realism is not authorization."
+                ],
+                [
+                  "Whether a friend completed it previously",
+                  "Another person's experience does not establish scope."
+                ]
+              ],
+              "category": "Team responsibility map"
+            }
+          ],
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Build a role-and-authority matrix for the invented classroom team.",
+              "answer": "Documented scope and approved supervision. Assignment alone does not grant scope. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "Team responsibility map"
+            ],
+            [
+              "Key judgment",
+              "Documented scope and approved supervision"
+            ],
+            [
+              "Study task",
+              "Build a role-and-authority matrix for the invented classroom team."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "Team responsibility map"
+          ],
+          [
+            "Key judgment",
+            "Documented scope and approved supervision"
+          ],
+          [
+            "Study task",
+            "Build a role-and-authority matrix for the invented classroom team."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Map roles in a simulated team",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Map roles in a simulated team",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A tabletop case lists several perioperative team roles. A learner identifies who is authorized to resolve role assignments and records a question when responsibilities are unclear. No real procedure is practiced.",
+          "example": "A worked decision: Clarification from the authorized supervisor. The assigned team and approved training context define responsibilities.",
+          "apply": "Make a role boundary chart and a question for the instructor. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A tabletop case lists several perioperative team roles.\n\nWhat resolves an unclear assigned role?",
+              "choices": [
+                "The first answer in an online forum.",
+                "A task chosen because it seems interesting.",
+                "Clarification from the authorized supervisor.",
+                "A guess based on another person's uniform."
+              ],
+              "answer": 2,
+              "explanation": "Clarification from the authorized supervisor. The assigned team and approved training context define responsibilities.",
+              "whyNot": [
+                [
+                  "A guess based on another person's uniform.",
+                  "A guess based on another person's uniform. is not supported by the case. The assigned team and approved training context define responsibilities."
+                ],
+                [
+                  "The first answer in an online forum.",
+                  "The first answer in an online forum. is not supported by the case. The assigned team and approved training context define responsibilities."
+                ],
+                [
+                  "A task chosen because it seems interesting.",
+                  "A task chosen because it seems interesting. is not supported by the case. The assigned team and approved training context define responsibilities."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Make a role boundary chart and a question for the instructor.",
+              "answer": "The assigned team and approved training context define responsibilities. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A tabletop case lists several perioperative team roles. A learner identifies who is authorized to resolve role assignments and records a question when responsibilities are unclear. No real procedure is practiced."
+            ],
+            [
+              "Work product",
+              "Make a role boundary chart and a question for the instructor."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Make a role boundary chart and a question for the instructor."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Evaluate program pathway evidence",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Evaluate program pathway evidence",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A fictional applicant compares programs using their published approval or accreditation status, supervised learning, admissions and credential eligibility. A school advertisement is not independent verification.",
+          "example": "A worked decision: The relevant regulator or accreditor listing. Verify published claims with the responsible authority.",
+          "apply": "Build a school comparison chart with links to verifying organizations. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A fictional applicant compares programs using their published approval or accreditation status, supervised learning, admissions and credential eligibility.\n\nWhich is independent approval evidence?",
+              "choices": [
+                "A slogan printed in the program brochure.",
+                "A statement from an unofficial social post.",
+                "The relevant regulator or accreditor listing.",
+                "A photograph of a graduation event."
+              ],
+              "answer": 2,
+              "explanation": "The relevant regulator or accreditor listing. Verify published claims with the responsible authority.",
+              "whyNot": [
+                [
+                  "A slogan printed in the program brochure.",
+                  "A slogan printed in the program brochure. is not supported by the case. Verify published claims with the responsible authority."
+                ],
+                [
+                  "A photograph of a graduation event.",
+                  "A photograph of a graduation event. is not supported by the case. Verify published claims with the responsible authority."
+                ],
+                [
+                  "A statement from an unofficial social post.",
+                  "A statement from an unofficial social post. is not supported by the case. Verify published claims with the responsible authority."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Build a school comparison chart with links to verifying organizations.",
+              "answer": "Verify published claims with the responsible authority. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A fictional applicant compares programs using their published approval or accreditation status, supervised learning, admissions and credential eligibility. A school advertisement is not independent verification."
+            ],
+            [
+              "Work product",
+              "Build a school comparison chart with links to verifying organizations."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Build a school comparison chart with links to verifying organizations."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why clarify each team role?",
+      "choices": [
+        "To eliminate verification",
+        "To let anyone undertake any task",
+        "To avoid communicating",
+        "Assign authorized duties"
+      ],
+      "answer": 3,
+      "explanation": "Assign authorized duties. Clear scope prevents dangerous assumptions.",
+      "whyNot": [
+        [
+          "To eliminate verification",
+          "Verification is a safety practice."
+        ],
+        [
+          "To let anyone undertake any task",
+          "Training and authority differ."
+        ],
+        [
+          "To avoid communicating",
+          "Communication is central to safety."
+        ]
+      ],
+      "category": "Perioperative team"
+    },
+    {
+      "q": "What is the correct abstract quality response?",
+      "choices": [
+        "Alter the expected number",
+        "Ignore it because it is small",
+        "Identify and escalate the discrepancy",
+        "Declare all items accounted for"
+      ],
+      "answer": 2,
+      "explanation": "Identify and escalate the discrepancy. A mismatch requires investigation.",
+      "whyNot": [
+        [
+          "Alter the expected number",
+          "This conceals the issue."
+        ],
+        [
+          "Ignore it because it is small",
+          "Even a small discrepancy matters."
+        ],
+        [
+          "Declare all items accounted for",
+          "That conclusion is unsupported."
+        ]
+      ],
+      "category": "Counts and discrepancies"
+    },
+    {
+      "q": "What should be verified before enrolling?",
+      "choices": [
+        "The speed of course completion alone",
+        "The logo's appearance",
+        "Program and credential standing",
+        "A generic job title"
+      ],
+      "answer": 2,
+      "explanation": "Program and credential standing. These affect the training pathway.",
+      "whyNot": [
+        [
+          "The speed of course completion alone",
+          "Time is not the only quality factor."
+        ],
+        [
+          "The logo's appearance",
+          "Branding is not approval."
+        ],
+        [
+          "A generic job title",
+          "Titles do not show program requirements."
+        ]
+      ],
+      "category": "Pathway verification"
+    },
+    {
+      "q": "A task has a familiar name but the learner's permission is unclear. What should be established?",
+      "choices": [
+        "Which role has the longest title",
+        "Documented scope and approved supervision",
+        "Whether the training diagram looks realistic",
+        "Whether a friend completed it previously"
+      ],
+      "answer": 1,
+      "explanation": "Documented scope and approved supervision. Assignment alone does not grant scope.",
+      "whyNot": [
+        [
+          "Which role has the longest title",
+          "Title length establishes no permission."
+        ],
+        [
+          "Whether the training diagram looks realistic",
+          "Visual realism is not authorization."
+        ],
+        [
+          "Whether a friend completed it previously",
+          "Another person's experience does not establish scope."
+        ]
+      ],
+      "category": "Team responsibility map"
+    },
+    {
+      "q": "A tabletop case lists several perioperative team roles.\n\nWhat resolves an unclear assigned role?",
+      "choices": [
+        "The first answer in an online forum.",
+        "A task chosen because it seems interesting.",
+        "Clarification from the authorized supervisor.",
+        "A guess based on another person's uniform."
+      ],
+      "answer": 2,
+      "explanation": "Clarification from the authorized supervisor. The assigned team and approved training context define responsibilities.",
+      "whyNot": [
+        [
+          "A guess based on another person's uniform.",
+          "A guess based on another person's uniform. is not supported by the case. The assigned team and approved training context define responsibilities."
+        ],
+        [
+          "The first answer in an online forum.",
+          "The first answer in an online forum. is not supported by the case. The assigned team and approved training context define responsibilities."
+        ],
+        [
+          "A task chosen because it seems interesting.",
+          "A task chosen because it seems interesting. is not supported by the case. The assigned team and approved training context define responsibilities."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A fictional applicant compares programs using their published approval or accreditation status, supervised learning, admissions and credential eligibility.\n\nWhich is independent approval evidence?",
+      "choices": [
+        "A slogan printed in the program brochure.",
+        "A statement from an unofficial social post.",
+        "The relevant regulator or accreditor listing.",
+        "A photograph of a graduation event."
+      ],
+      "answer": 2,
+      "explanation": "The relevant regulator or accreditor listing. Verify published claims with the responsible authority.",
+      "whyNot": [
+        [
+          "A slogan printed in the program brochure.",
+          "A slogan printed in the program brochure. is not supported by the case. Verify published claims with the responsible authority."
+        ],
+        [
+          "A photograph of a graduation event.",
+          "A photograph of a graduation event. is not supported by the case. Verify published claims with the responsible authority."
+        ],
+        [
+          "A statement from an unofficial social post.",
+          "A statement from an unofficial social post. is not supported by the case. Verify published claims with the responsible authority."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

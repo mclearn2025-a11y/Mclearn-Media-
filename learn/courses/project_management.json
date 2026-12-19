@@ -1,0 +1,752 @@
+{
+  "id": "project_management",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "technology",
+  "division": "original",
+  "title": "Project Management Foundations",
+  "tagline": "Plan scope, schedule, risks and stakeholder communication using a practical fictional project.",
+  "description": "Plan scope, schedule, risks and stakeholder communication using a practical fictional project. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
+  "objectives": [
+    "Explain scope and deliverables and apply the key distinction to a fictional or authorized study example.",
+    "Explain dependencies and risk and apply the key distinction to a fictional or authorized study example.",
+    "Explain review and learning and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "BLS — computer and information technology occupations",
+      "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+    ],
+    [
+      "MDN — Learn web development",
+      "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Scope and deliverables",
+      "summary": "Scope defines the work included and excluded; a deliverable is an observable output.",
+      "lessons": [
+        {
+          "title": "Scope and deliverables",
+          "objective": "Explain scope and deliverables and apply the key distinction to a fictional or authorized study example.",
+          "content": "Scope defines the work included and excluded; a deliverable is an observable output. Acceptance criteria describe what must be true for stakeholders to accept the deliverable. Clear criteria prevent disagreement late in a project. Change requests should record impact and approval.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Write scope and acceptance criteria for a fictional redesign of a training catalog. The underlying principle is that it allows objective review. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Write scope and acceptance criteria for a fictional redesign of a training catalog. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write scope and acceptance criteria for a fictional redesign of a training catalog.",
+              "answer": "A measurable acceptance condition. It allows objective review. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is an acceptance criterion?",
+              "choices": [
+                "A vague wish to be better",
+                "A measurable acceptance condition",
+                "A team member's favorite color",
+                "A cost hidden from stakeholders"
+              ],
+              "answer": 1,
+              "explanation": "A measurable acceptance condition. It allows objective review.",
+              "whyNot": [
+                [
+                  "A vague wish to be better",
+                  "It is not measurable."
+                ],
+                [
+                  "A team member's favorite color",
+                  "It may not be relevant."
+                ],
+                [
+                  "A cost hidden from stakeholders",
+                  "That is not an acceptance criterion."
+                ]
+              ],
+              "category": "Scope and deliverables"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Scope and deliverables",
+              "Scope defines the work included and excluded; a deliverable is an observable output."
+            ],
+            [
+              "Reasoning",
+              "It allows objective review."
+            ],
+            [
+              "Application",
+              "Write scope and acceptance criteria for a fictional redesign of a training catalog."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Scope and deliverables",
+            "It allows objective review."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Dependencies and risk",
+      "summary": "A dependency connects tasks that rely on one another.",
+      "lessons": [
+        {
+          "title": "Dependencies and risk",
+          "objective": "Explain dependencies and risk and apply the key distinction to a fictional or authorized study example.",
+          "content": "A dependency connects tasks that rely on one another. A risk is an uncertain event affecting objectives; an issue has already occurred. Record probability and impact qualitatively, assign an owner and choose a response. Avoid hiding problems to preserve a schedule.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Build a simple task order and risk register for a fictional course launch. The underlying principle is that it has already happened. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Build a simple task order and risk register for a fictional course launch. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Build a simple task order and risk register for a fictional course launch.",
+              "answer": "The test environment is unavailable. It has already happened. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which is an issue rather than a risk?",
+              "choices": [
+                "The test environment is unavailable",
+                "The chance a stakeholder changes scope",
+                "A possible supplier delay",
+                "The test environment might fail next week"
+              ],
+              "answer": 0,
+              "explanation": "The test environment is unavailable. It has already happened.",
+              "whyNot": [
+                [
+                  "The chance a stakeholder changes scope",
+                  "That is a risk."
+                ],
+                [
+                  "A possible supplier delay",
+                  "That is a risk."
+                ],
+                [
+                  "The test environment might fail next week",
+                  "That is uncertain."
+                ]
+              ],
+              "category": "Dependencies and risk"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Dependencies and risk",
+              "A dependency connects tasks that rely on one another."
+            ],
+            [
+              "Reasoning",
+              "It has already happened."
+            ],
+            [
+              "Application",
+              "Build a simple task order and risk register for a fictional course launch."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Dependencies and risk",
+            "It has already happened."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Review and learning",
+      "summary": "A project's review compares delivered outcomes with agreed criteria.",
+      "lessons": [
+        {
+          "title": "Review and learning",
+          "objective": "Explain review and learning and apply the key distinction to a fictional or authorized study example.",
+          "content": "A project's review compares delivered outcomes with agreed criteria. A retrospective identifies the process improvements to carry forward. Track defects separately from enhancement wishes. Use honest test evidence; never treat a completion percentage as proof of quality.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Draft a release review with passed tests, unresolved risks, scope changes and lessons learned. The underlying principle is that they support the claim of readiness. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Draft a release review with passed tests, unresolved risks, scope changes and lessons learned. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Draft a release review with passed tests, unresolved risks, scope changes and lessons learned.",
+              "answer": "Recorded acceptance test results. They support the claim of readiness. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is credible release evidence?",
+              "choices": [
+                "A list of features alone",
+                "Recorded acceptance test results",
+                "A grade chosen before testing",
+                "A promise that no problems exist"
+              ],
+              "answer": 1,
+              "explanation": "Recorded acceptance test results. They support the claim of readiness.",
+              "whyNot": [
+                [
+                  "A list of features alone",
+                  "It does not show they work."
+                ],
+                [
+                  "A grade chosen before testing",
+                  "It is not evidence."
+                ],
+                [
+                  "A promise that no problems exist",
+                  "That is unsupported."
+                ]
+              ],
+              "category": "Review and learning"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Review and learning",
+              "A project's review compares delivered outcomes with agreed criteria."
+            ],
+            [
+              "Reasoning",
+              "They support the claim of readiness."
+            ],
+            [
+              "Application",
+              "Draft a release review with passed tests, unresolved risks, scope changes and lessons learned."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Review and learning",
+            "They support the claim of readiness."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "Scope change and stakeholder approval",
+      "lessons": [
+        {
+          "title": "Scope change and stakeholder approval",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional library website project includes a searchable catalog. A stakeholder requests an additional room-booking system halfway through. The new request may be useful but changes scope, schedule, effort and acceptance criteria. Record its outcome and dependencies; ask the authorized project owner to approve, defer or decline it after reviewing impact. Keep a traceable change log so the team knows which version of the plan applies.",
+          "example": "A worked decision: Assess the proposed change and obtain the authorized decision. The team should understand impact and approval.",
+          "apply": "Write a change request with benefit, scope impact, dependencies, trade-offs, owner and decision date. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "A stakeholder requests room booking beyond the agreed catalog scope. What is the best next action?",
+              "choices": [
+                "Assess the proposed change and obtain the authorized decision",
+                "Reject every change without considering benefits",
+                "Call the original project complete before review",
+                "Build it silently using the original plan"
+              ],
+              "answer": 0,
+              "explanation": "Assess the proposed change and obtain the authorized decision. The team should understand impact and approval.",
+              "whyNot": [
+                [
+                  "Reject every change without considering benefits",
+                  "Some changes may be worthwhile."
+                ],
+                [
+                  "Call the original project complete before review",
+                  "That misstates delivery status."
+                ],
+                [
+                  "Build it silently using the original plan",
+                  "Unapproved scope can affect commitments."
+                ]
+              ],
+              "category": "Scope change and stakeholder approval"
+            }
+          ],
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write a change request with benefit, scope impact, dependencies, trade-offs, owner and decision date.",
+              "answer": "Assess the proposed change and obtain the authorized decision. The team should understand impact and approval. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "Scope change and stakeholder approval"
+            ],
+            [
+              "Key judgment",
+              "Assess the proposed change and obtain the authorized decision"
+            ],
+            [
+              "Study task",
+              "Write a change request with benefit, scope impact, dependencies, trade-offs, owner and decision date."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "Scope change and stakeholder approval"
+          ],
+          [
+            "Key judgment",
+            "Assess the proposed change and obtain the authorized decision"
+          ],
+          [
+            "Study task",
+            "Write a change request with benefit, scope impact, dependencies, trade-offs, owner and decision date."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Check dependencies",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Check dependencies",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A toy project has design due before printing, and printing before delivery. If design slips, the learner updates dependent dates and identifies which constraints need owner confirmation rather than guessing the final schedule.",
+          "example": "A worked decision: Printing in the stated dependency chain. Printing is the immediate successor to design.",
+          "apply": "Draw a dependency network and write a change note. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A toy project has design due before printing, and printing before delivery.\n\nWhich task depends directly on completed design?",
+              "choices": [
+                "A retrospective after the entire project ends.",
+                "Delivery before printing has started.",
+                "Initial planning unrelated to design completion.",
+                "Printing in the stated dependency chain."
+              ],
+              "answer": 3,
+              "explanation": "Printing in the stated dependency chain. Printing is the immediate successor to design.",
+              "whyNot": [
+                [
+                  "Delivery before printing has started.",
+                  "Delivery before printing has started. is not supported by the case. Printing is the immediate successor to design."
+                ],
+                [
+                  "Initial planning unrelated to design completion.",
+                  "Initial planning unrelated to design completion. is not supported by the case. Printing is the immediate successor to design."
+                ],
+                [
+                  "A retrospective after the entire project ends.",
+                  "A retrospective after the entire project ends. is not supported by the case. Printing is the immediate successor to design."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Draw a dependency network and write a change note.",
+              "answer": "Printing is the immediate successor to design. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A toy project has design due before printing, and printing before delivery. If design slips, the learner updates dependent dates and identifies which constraints need owner confirmation rather than guessing the final schedule."
+            ],
+            [
+              "Work product",
+              "Draw a dependency network and write a change note."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Draw a dependency network and write a change note."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Define acceptance criteria",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Define acceptance criteria",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A fictional team promises a revised guide, but stakeholders disagree about what finished means. Specific measurable acceptance criteria and a named approver reduce ambiguity; status should reflect evidence.",
+          "example": "A worked decision: All ten listed lesson links open successfully. A counted link test gives an observable pass or fail.",
+          "apply": "Draft three testable acceptance criteria and an approval owner. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A fictional team promises a revised guide, but stakeholders disagree about what finished means.\n\nWhich criterion is most testable?",
+              "choices": [
+                "The guide looks somewhat more polished.",
+                "The team feels generally proud of it.",
+                "The overall experience seems quite impressive.",
+                "All ten listed lesson links open successfully."
+              ],
+              "answer": 3,
+              "explanation": "All ten listed lesson links open successfully. A counted link test gives an observable pass or fail.",
+              "whyNot": [
+                [
+                  "The guide looks somewhat more polished.",
+                  "The guide looks somewhat more polished. is not supported by the case. A counted link test gives an observable pass or fail."
+                ],
+                [
+                  "The team feels generally proud of it.",
+                  "The team feels generally proud of it. is not supported by the case. A counted link test gives an observable pass or fail."
+                ],
+                [
+                  "The overall experience seems quite impressive.",
+                  "The overall experience seems quite impressive. is not supported by the case. A counted link test gives an observable pass or fail."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Draft three testable acceptance criteria and an approval owner.",
+              "answer": "A counted link test gives an observable pass or fail. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A fictional team promises a revised guide, but stakeholders disagree about what finished means. Specific measurable acceptance criteria and a named approver reduce ambiguity; status should reflect evidence."
+            ],
+            [
+              "Work product",
+              "Draft three testable acceptance criteria and an approval owner."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Draft three testable acceptance criteria and an approval owner."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "What is an acceptance criterion?",
+      "choices": [
+        "A vague wish to be better",
+        "A measurable acceptance condition",
+        "A team member's favorite color",
+        "A cost hidden from stakeholders"
+      ],
+      "answer": 1,
+      "explanation": "A measurable acceptance condition. It allows objective review.",
+      "whyNot": [
+        [
+          "A vague wish to be better",
+          "It is not measurable."
+        ],
+        [
+          "A team member's favorite color",
+          "It may not be relevant."
+        ],
+        [
+          "A cost hidden from stakeholders",
+          "That is not an acceptance criterion."
+        ]
+      ],
+      "category": "Scope and deliverables"
+    },
+    {
+      "q": "Which is an issue rather than a risk?",
+      "choices": [
+        "The test environment is unavailable",
+        "The chance a stakeholder changes scope",
+        "A possible supplier delay",
+        "The test environment might fail next week"
+      ],
+      "answer": 0,
+      "explanation": "The test environment is unavailable. It has already happened.",
+      "whyNot": [
+        [
+          "The chance a stakeholder changes scope",
+          "That is a risk."
+        ],
+        [
+          "A possible supplier delay",
+          "That is a risk."
+        ],
+        [
+          "The test environment might fail next week",
+          "That is uncertain."
+        ]
+      ],
+      "category": "Dependencies and risk"
+    },
+    {
+      "q": "What is credible release evidence?",
+      "choices": [
+        "A list of features alone",
+        "Recorded acceptance test results",
+        "A grade chosen before testing",
+        "A promise that no problems exist"
+      ],
+      "answer": 1,
+      "explanation": "Recorded acceptance test results. They support the claim of readiness.",
+      "whyNot": [
+        [
+          "A list of features alone",
+          "It does not show they work."
+        ],
+        [
+          "A grade chosen before testing",
+          "It is not evidence."
+        ],
+        [
+          "A promise that no problems exist",
+          "That is unsupported."
+        ]
+      ],
+      "category": "Review and learning"
+    },
+    {
+      "q": "A stakeholder requests room booking beyond the agreed catalog scope. What is the best next action?",
+      "choices": [
+        "Assess the proposed change and obtain the authorized decision",
+        "Reject every change without considering benefits",
+        "Call the original project complete before review",
+        "Build it silently using the original plan"
+      ],
+      "answer": 0,
+      "explanation": "Assess the proposed change and obtain the authorized decision. The team should understand impact and approval.",
+      "whyNot": [
+        [
+          "Reject every change without considering benefits",
+          "Some changes may be worthwhile."
+        ],
+        [
+          "Call the original project complete before review",
+          "That misstates delivery status."
+        ],
+        [
+          "Build it silently using the original plan",
+          "Unapproved scope can affect commitments."
+        ]
+      ],
+      "category": "Scope change and stakeholder approval"
+    },
+    {
+      "q": "A toy project has design due before printing, and printing before delivery.\n\nWhich task depends directly on completed design?",
+      "choices": [
+        "A retrospective after the entire project ends.",
+        "Delivery before printing has started.",
+        "Initial planning unrelated to design completion.",
+        "Printing in the stated dependency chain."
+      ],
+      "answer": 3,
+      "explanation": "Printing in the stated dependency chain. Printing is the immediate successor to design.",
+      "whyNot": [
+        [
+          "Delivery before printing has started.",
+          "Delivery before printing has started. is not supported by the case. Printing is the immediate successor to design."
+        ],
+        [
+          "Initial planning unrelated to design completion.",
+          "Initial planning unrelated to design completion. is not supported by the case. Printing is the immediate successor to design."
+        ],
+        [
+          "A retrospective after the entire project ends.",
+          "A retrospective after the entire project ends. is not supported by the case. Printing is the immediate successor to design."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A fictional team promises a revised guide, but stakeholders disagree about what finished means.\n\nWhich criterion is most testable?",
+      "choices": [
+        "The guide looks somewhat more polished.",
+        "The team feels generally proud of it.",
+        "The overall experience seems quite impressive.",
+        "All ten listed lesson links open successfully."
+      ],
+      "answer": 3,
+      "explanation": "All ten listed lesson links open successfully. A counted link test gives an observable pass or fail.",
+      "whyNot": [
+        [
+          "The guide looks somewhat more polished.",
+          "The guide looks somewhat more polished. is not supported by the case. A counted link test gives an observable pass or fail."
+        ],
+        [
+          "The team feels generally proud of it.",
+          "The team feels generally proud of it. is not supported by the case. A counted link test gives an observable pass or fail."
+        ],
+        [
+          "The overall experience seems quite impressive.",
+          "The overall experience seems quite impressive. is not supported by the case. A counted link test gives an observable pass or fail."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

@@ -1,0 +1,780 @@
+{
+  "id": "adn",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "health",
+  "division": "original",
+  "title": "Associate Degree Nursing (ADN) Readiness",
+  "tagline": "Plan prerequisite study, academic workload and supervised clinical education for an associate nursing route.",
+  "description": "Plan prerequisite study, academic workload and supervised clinical education for an associate nursing route. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "objectives": [
+    "Explain prerequisite map and apply the key distinction to a fictional or authorized study example.",
+    "Explain study workload and apply the key distinction to a fictional or authorized study example.",
+    "Explain clinical preparation and transfer and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "NCSBN — nursing licensure",
+      "https://ncsbn.org/nursing-regulation/licensure.page"
+    ],
+    [
+      "NCSBN — regulatory bodies",
+      "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+    ],
+    [
+      "BLS — registered nurses",
+      "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Prerequisite map",
+      "summary": "Program prerequisites differ.",
+      "lessons": [
+        {
+          "title": "Prerequisite map",
+          "objective": "Explain prerequisite map and apply the key distinction to a fictional or authorized study example.",
+          "content": "Program prerequisites differ. Build a table from each college's current admissions page rather than relying on a friend's transcript. Identify course sequence, grades, recency rules, accepted transfers and deadlines. A prerequisite is a requirement before a later course; a corequisite is taken alongside it. A missed prerequisite can delay an entire cohort.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Compare two colleges' published admission pages and build a semester map that leaves room for retakes. The underlying principle is that it gates the later step. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Compare two colleges' published admission pages and build a semester map that leaves room for retakes. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Compare two colleges' published admission pages and build a semester map that leaves room for retakes.",
+              "answer": "A required earlier course. It gates the later step. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which is a prerequisite?",
+              "choices": [
+                "A personal preference",
+                "A social event",
+                "A class taken only after graduation",
+                "A required earlier course"
+              ],
+              "answer": 3,
+              "explanation": "A required earlier course. It gates the later step.",
+              "whyNot": [
+                [
+                  "A personal preference",
+                  "Preference is not a documented requirement."
+                ],
+                [
+                  "A social event",
+                  "It is unrelated to admission."
+                ],
+                [
+                  "A class taken only after graduation",
+                  "That is not a prerequisite for entry."
+                ]
+              ],
+              "category": "Prerequisite map"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Prerequisite map",
+              "Program prerequisites differ."
+            ],
+            [
+              "Reasoning",
+              "It gates the later step."
+            ],
+            [
+              "Application",
+              "Compare two colleges' published admission pages and build a semester map that leaves room for retakes."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Prerequisite map",
+            "It gates the later step."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Study workload",
+      "summary": "Nursing programs require regular study and scheduled practical learning.",
+      "lessons": [
+        {
+          "title": "Study workload",
+          "objective": "Explain study workload and apply the key distinction to a fictional or authorized study example.",
+          "content": "Nursing programs require regular study and scheduled practical learning. Time blocking protects fixed obligations and leaves space for retrieval practice, review and rest. Learn conceptually: explain a term without notes, solve a case using supplied information and review the reason for each error. Memorizing question answers alone is fragile.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Build a seven-day study calendar with class, travel, work, retrieval practice and contingency time. The underlying principle is that it exercises recall and reveals gaps. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Build a seven-day study calendar with class, travel, work, retrieval practice and contingency time. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Build a seven-day study calendar with class, travel, work, retrieval practice and contingency time.",
+              "answer": "Explain a concept before looking at notes. It exercises recall and reveals gaps. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which task uses active retrieval?",
+              "choices": [
+                "Read answers without attempting questions",
+                "Explain a concept before looking at notes",
+                "Highlight every sentence",
+                "Schedule every free minute with no buffer"
+              ],
+              "answer": 1,
+              "explanation": "Explain a concept before looking at notes. It exercises recall and reveals gaps.",
+              "whyNot": [
+                [
+                  "Read answers without attempting questions",
+                  "This can create false familiarity."
+                ],
+                [
+                  "Highlight every sentence",
+                  "Highlighting alone does not test recall."
+                ],
+                [
+                  "Schedule every free minute with no buffer",
+                  "It leaves no margin for disruption."
+                ]
+              ],
+              "category": "Study workload"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Study workload",
+              "Nursing programs require regular study and scheduled practical learning."
+            ],
+            [
+              "Reasoning",
+              "It exercises recall and reveals gaps."
+            ],
+            [
+              "Application",
+              "Build a seven-day study calendar with class, travel, work, retrieval practice and contingency time."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Study workload",
+            "It exercises recall and reveals gaps."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Clinical preparation and transfer",
+      "summary": "A clinical placement requires school and site approval; online learning cannot sign off practical competencies.",
+      "lessons": [
+        {
+          "title": "Clinical preparation and transfer",
+          "objective": "Explain clinical preparation and transfer and apply the key distinction to a fictional or authorized study example.",
+          "content": "A clinical placement requires school and site approval; online learning cannot sign off practical competencies. Compare transfer agreements before enrolling if you intend to progress to a BSN. Ask how credits apply and whether arrangements are current, rather than trusting a verbal promise.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Draft questions for an advisor about clinical placements, transfer equivalencies and total cost. The underlying principle is that it states how credits will be applied. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Draft questions for an advisor about clinical placements, transfer equivalencies and total cost. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Draft questions for an advisor about clinical placements, transfer equivalencies and total cost.",
+              "answer": "A written credit evaluation. It states how credits will be applied. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is strongest transfer evidence?",
+              "choices": [
+                "A former student's memory",
+                "A written credit evaluation",
+                "A course completion badge",
+                "A generic advertisement"
+              ],
+              "answer": 1,
+              "explanation": "A written credit evaluation. It states how credits will be applied.",
+              "whyNot": [
+                [
+                  "A former student's memory",
+                  "Rules can change."
+                ],
+                [
+                  "A course completion badge",
+                  "It is not transferable academic credit."
+                ],
+                [
+                  "A generic advertisement",
+                  "It may omit program-specific exceptions."
+                ]
+              ],
+              "category": "Clinical preparation and transfer"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Clinical preparation and transfer",
+              "A clinical placement requires school and site approval; online learning cannot sign off practical competencies."
+            ],
+            [
+              "Reasoning",
+              "It states how credits will be applied."
+            ],
+            [
+              "Application",
+              "Draft questions for an advisor about clinical placements, transfer equivalencies and total cost."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Clinical preparation and transfer",
+            "It states how credits will be applied."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "Comparing program workload",
+      "lessons": [
+        {
+          "title": "Comparing program workload",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "Two fictional ADN program brochures show different class days, prerequisites and supervised learning schedules. One has a shorter advertised timeline but includes additional prerequisite courses. The other lists conditions for progression and explains how clinical placements are arranged. A meaningful comparison accounts for total time, admission requirements and practical learning; advertised months alone cannot answer those questions. Do not assume a program is approved or that finishing the website course earns credits. Gather current information from the school and relevant regulator before making a real decision.",
+          "example": "A worked decision: Compare the entire pathway including prerequisites. Total program time includes required preparation.",
+          "apply": "Create a program comparison with prerequisites, scheduling, supervised hours as reported by the program, approval verification and open questions. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "Program A advertises a shorter timeline but excludes prerequisites. Which comparison is most informative?",
+              "choices": [
+                "Compare only the number of websites listing it",
+                "Compare the entire pathway including prerequisites",
+                "Compare school logo and brochure design",
+                "Compare the advertised months alone"
+              ],
+              "answer": 1,
+              "explanation": "Compare the entire pathway including prerequisites. Total program time includes required preparation.",
+              "whyNot": [
+                [
+                  "Compare only the number of websites listing it",
+                  "Popularity does not establish eligibility."
+                ],
+                [
+                  "Compare school logo and brochure design",
+                  "Design does not establish curriculum requirements."
+                ],
+                [
+                  "Compare the advertised months alone",
+                  "They may cover different portions of training."
+                ]
+              ],
+              "category": "Comparing program workload"
+            }
+          ],
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Create a program comparison with prerequisites, scheduling, supervised hours as reported by the program, approval verification and open questions.",
+              "answer": "Compare the entire pathway including prerequisites. Total program time includes required preparation. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "Comparing program workload"
+            ],
+            [
+              "Key judgment",
+              "Compare the entire pathway including prerequisites"
+            ],
+            [
+              "Study task",
+              "Create a program comparison with prerequisites, scheduling, supervised hours as reported by the program, approval verification and open questions."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "Comparing program workload"
+          ],
+          [
+            "Key judgment",
+            "Compare the entire pathway including prerequisites"
+          ],
+          [
+            "Study task",
+            "Create a program comparison with prerequisites, scheduling, supervised hours as reported by the program, approval verification and open questions."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Plan a prerequisite map",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Plan a prerequisite map",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A fictional college applicant has completed introductory writing and mathematics but is unsure whether science credits transfer. A prerequisite map should mark confirmed credits, uncertain credits and remaining requirements separately.",
+          "example": "A worked decision: Pending official evaluation with a question. Only an official evaluation confirms transfer credit.",
+          "apply": "Build a table of course, evidence, status and adviser question. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A fictional college applicant has completed introductory writing and mathematics but is unsure whether science credits transfer.\n\nHow should an uncertain transfer credit appear?",
+              "choices": [
+                "Substituted with an unrelated online badge.",
+                "Completed because the titles sound similar.",
+                "Rejected because it came from another school.",
+                "Pending official evaluation with a question."
+              ],
+              "answer": 3,
+              "explanation": "Pending official evaluation with a question. Only an official evaluation confirms transfer credit.",
+              "whyNot": [
+                [
+                  "Completed because the titles sound similar.",
+                  "Completed because the titles sound similar. is not supported by the case. Only an official evaluation confirms transfer credit."
+                ],
+                [
+                  "Rejected because it came from another school.",
+                  "Rejected because it came from another school. is not supported by the case. Only an official evaluation confirms transfer credit."
+                ],
+                [
+                  "Substituted with an unrelated online badge.",
+                  "Substituted with an unrelated online badge. is not supported by the case. Only an official evaluation confirms transfer credit."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Build a table of course, evidence, status and adviser question.",
+              "answer": "Only an official evaluation confirms transfer credit. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A fictional college applicant has completed introductory writing and mathematics but is unsure whether science credits transfer. A prerequisite map should mark confirmed credits, uncertain credits and remaining requirements separately."
+            ],
+            [
+              "Work product",
+              "Build a table of course, evidence, status and adviser question."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Build a table of course, evidence, status and adviser question."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Use a simulated study conference",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Use a simulated study conference",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "An ADN study group reviews an invented case; the group agrees on which details are reported and which need verification, but the assessment plan must remain within supervised instruction. The purpose is reasoning practice, not independent nursing.",
+          "example": "A worked decision: A missing fact that changes the interpretation. A gap that can affect reasoning warrants instructor clarification.",
+          "apply": "Draft a study conference record with facts, gaps and faculty questions. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "An ADN study group reviews an invented case; the group agrees on which details are reported and which need verification, but the assessment plan must remain within supervised instruction.\n\nWhich item belongs in the faculty-question column?",
+              "choices": [
+                "A student name listed on the roster.",
+                "A confirmed observation already in the case.",
+                "A missing fact that changes the interpretation.",
+                "A timestamp given on the practice record."
+              ],
+              "answer": 2,
+              "explanation": "A missing fact that changes the interpretation. A gap that can affect reasoning warrants instructor clarification.",
+              "whyNot": [
+                [
+                  "A confirmed observation already in the case.",
+                  "A confirmed observation already in the case. is not supported by the case. A gap that can affect reasoning warrants instructor clarification."
+                ],
+                [
+                  "A timestamp given on the practice record.",
+                  "A timestamp given on the practice record. is not supported by the case. A gap that can affect reasoning warrants instructor clarification."
+                ],
+                [
+                  "A student name listed on the roster.",
+                  "A student name listed on the roster. is not supported by the case. A gap that can affect reasoning warrants instructor clarification."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Draft a study conference record with facts, gaps and faculty questions.",
+              "answer": "A gap that can affect reasoning warrants instructor clarification. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "An ADN study group reviews an invented case; the group agrees on which details are reported and which need verification, but the assessment plan must remain within supervised instruction. The purpose is reasoning practice, not independent nursing."
+            ],
+            [
+              "Work product",
+              "Draft a study conference record with facts, gaps and faculty questions."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Draft a study conference record with facts, gaps and faculty questions."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "Which is a prerequisite?",
+      "choices": [
+        "A personal preference",
+        "A social event",
+        "A class taken only after graduation",
+        "A required earlier course"
+      ],
+      "answer": 3,
+      "explanation": "A required earlier course. It gates the later step.",
+      "whyNot": [
+        [
+          "A personal preference",
+          "Preference is not a documented requirement."
+        ],
+        [
+          "A social event",
+          "It is unrelated to admission."
+        ],
+        [
+          "A class taken only after graduation",
+          "That is not a prerequisite for entry."
+        ]
+      ],
+      "category": "Prerequisite map"
+    },
+    {
+      "q": "Which task uses active retrieval?",
+      "choices": [
+        "Read answers without attempting questions",
+        "Explain a concept before looking at notes",
+        "Highlight every sentence",
+        "Schedule every free minute with no buffer"
+      ],
+      "answer": 1,
+      "explanation": "Explain a concept before looking at notes. It exercises recall and reveals gaps.",
+      "whyNot": [
+        [
+          "Read answers without attempting questions",
+          "This can create false familiarity."
+        ],
+        [
+          "Highlight every sentence",
+          "Highlighting alone does not test recall."
+        ],
+        [
+          "Schedule every free minute with no buffer",
+          "It leaves no margin for disruption."
+        ]
+      ],
+      "category": "Study workload"
+    },
+    {
+      "q": "What is strongest transfer evidence?",
+      "choices": [
+        "A former student's memory",
+        "A written credit evaluation",
+        "A course completion badge",
+        "A generic advertisement"
+      ],
+      "answer": 1,
+      "explanation": "A written credit evaluation. It states how credits will be applied.",
+      "whyNot": [
+        [
+          "A former student's memory",
+          "Rules can change."
+        ],
+        [
+          "A course completion badge",
+          "It is not transferable academic credit."
+        ],
+        [
+          "A generic advertisement",
+          "It may omit program-specific exceptions."
+        ]
+      ],
+      "category": "Clinical preparation and transfer"
+    },
+    {
+      "q": "Program A advertises a shorter timeline but excludes prerequisites. Which comparison is most informative?",
+      "choices": [
+        "Compare only the number of websites listing it",
+        "Compare the entire pathway including prerequisites",
+        "Compare school logo and brochure design",
+        "Compare the advertised months alone"
+      ],
+      "answer": 1,
+      "explanation": "Compare the entire pathway including prerequisites. Total program time includes required preparation.",
+      "whyNot": [
+        [
+          "Compare only the number of websites listing it",
+          "Popularity does not establish eligibility."
+        ],
+        [
+          "Compare school logo and brochure design",
+          "Design does not establish curriculum requirements."
+        ],
+        [
+          "Compare the advertised months alone",
+          "They may cover different portions of training."
+        ]
+      ],
+      "category": "Comparing program workload"
+    },
+    {
+      "q": "A fictional college applicant has completed introductory writing and mathematics but is unsure whether science credits transfer.\n\nHow should an uncertain transfer credit appear?",
+      "choices": [
+        "Substituted with an unrelated online badge.",
+        "Completed because the titles sound similar.",
+        "Rejected because it came from another school.",
+        "Pending official evaluation with a question."
+      ],
+      "answer": 3,
+      "explanation": "Pending official evaluation with a question. Only an official evaluation confirms transfer credit.",
+      "whyNot": [
+        [
+          "Completed because the titles sound similar.",
+          "Completed because the titles sound similar. is not supported by the case. Only an official evaluation confirms transfer credit."
+        ],
+        [
+          "Rejected because it came from another school.",
+          "Rejected because it came from another school. is not supported by the case. Only an official evaluation confirms transfer credit."
+        ],
+        [
+          "Substituted with an unrelated online badge.",
+          "Substituted with an unrelated online badge. is not supported by the case. Only an official evaluation confirms transfer credit."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "An ADN study group reviews an invented case; the group agrees on which details are reported and which need verification, but the assessment plan must remain within supervised instruction.\n\nWhich item belongs in the faculty-question column?",
+      "choices": [
+        "A student name listed on the roster.",
+        "A confirmed observation already in the case.",
+        "A missing fact that changes the interpretation.",
+        "A timestamp given on the practice record."
+      ],
+      "answer": 2,
+      "explanation": "A missing fact that changes the interpretation. A gap that can affect reasoning warrants instructor clarification.",
+      "whyNot": [
+        [
+          "A confirmed observation already in the case.",
+          "A confirmed observation already in the case. is not supported by the case. A gap that can affect reasoning warrants instructor clarification."
+        ],
+        [
+          "A timestamp given on the practice record.",
+          "A timestamp given on the practice record. is not supported by the case. A gap that can affect reasoning warrants instructor clarification."
+        ],
+        [
+          "A student name listed on the roster.",
+          "A student name listed on the roster. is not supported by the case. A gap that can affect reasoning warrants instructor clarification."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

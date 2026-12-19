@@ -1,0 +1,724 @@
+{
+  "id": "ot",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "health",
+  "division": "original",
+  "title": "Occupational Therapy and OTA Foundations",
+  "tagline": "Learn occupation-centered practice, participation, adaptation and differences among OT, OTA and aide roles.",
+  "description": "Learn occupation-centered practice, participation, adaptation and differences among OT, OTA and aide roles. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "objectives": [
+    "Explain occupation and participation and apply the key distinction to a fictional or authorized study example.",
+    "Explain person-centered goals and apply the key distinction to a fictional or authorized study example.",
+    "Explain credential boundaries and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "BLS Occupational Outlook Handbook — Healthcare occupations",
+      "https://www.bls.gov/ooh/healthcare/"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Occupation and participation",
+      "summary": "In occupational therapy, occupation means meaningful activities of everyday life, not just paid employment.",
+      "lessons": [
+        {
+          "title": "Occupation and participation",
+          "objective": "Explain occupation and participation and apply the key distinction to a fictional or authorized study example.",
+          "content": "In occupational therapy, occupation means meaningful activities of everyday life, not just paid employment. Tasks, environments and personal preferences all influence participation. Occupational therapy professionals assess and support participation within their training and scope. Study fictional examples rather than designing real treatment.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Identify two ways the environment may influence a fictional person's ability to organize a desk, without prescribing care. The underlying principle is that it includes self-care, work, play and more. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Identify two ways the environment may influence a fictional person's ability to organize a desk, without prescribing care. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Identify two ways the environment may influence a fictional person's ability to organize a desk, without prescribing care.",
+              "answer": "Daily life activities. It includes self-care, work, play and more. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does occupation mean here?",
+              "choices": [
+                "Only a paid job",
+                "An equipment brand",
+                "Daily life activities",
+                "A diagnosis"
+              ],
+              "answer": 2,
+              "explanation": "Daily life activities. It includes self-care, work, play and more.",
+              "whyNot": [
+                [
+                  "Only a paid job",
+                  "The concept is broader."
+                ],
+                [
+                  "An equipment brand",
+                  "Equipment may support activity but is not the definition."
+                ],
+                [
+                  "A diagnosis",
+                  "A diagnosis is separate from activity."
+                ]
+              ],
+              "category": "Occupation and participation"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Occupation and participation",
+              "In occupational therapy, occupation means meaningful activities of everyday life, not just paid employment."
+            ],
+            [
+              "Reasoning",
+              "It includes self-care, work, play and more."
+            ],
+            [
+              "Application",
+              "Identify two ways the environment may influence a fictional person's ability to organize a desk, without prescribing care."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Occupation and participation",
+            "It includes self-care, work, play and more."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Person-centered goals",
+      "summary": "A person-centered goal reflects what matters to the person, is observable, and avoids assuming that everyone shares the same priorities.",
+      "lessons": [
+        {
+          "title": "Person-centered goals",
+          "objective": "Explain person-centered goals and apply the key distinction to a fictional or authorized study example.",
+          "content": "A person-centered goal reflects what matters to the person, is observable, and avoids assuming that everyone shares the same priorities. Adaptation may change a task or environment instead of expecting the person to change. Specific interventions require licensed assessment.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Turn a fictional preference, \"I want to organize my own study supplies,\" into a respectful, observable learning goal. The underlying principle is that the person's choices guide the goal. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Turn a fictional preference, \"I want to organize my own study supplies,\" into a respectful, observable learning goal. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Turn a fictional preference, \"I want to organize my own study supplies,\" into a respectful, observable learning goal.",
+              "answer": "It reflects the individual's stated priority. The person's choices guide the goal. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What makes a goal person-centered?",
+              "choices": [
+                "It removes the person's choices",
+                "It reflects the individual's stated priority",
+                "It reflects only the instructor's preference",
+                "It guarantees independence"
+              ],
+              "answer": 1,
+              "explanation": "It reflects the individual's stated priority. The person's choices guide the goal.",
+              "whyNot": [
+                [
+                  "It removes the person's choices",
+                  "That conflicts with person-centered practice."
+                ],
+                [
+                  "It reflects only the instructor's preference",
+                  "That may ignore the person's needs."
+                ],
+                [
+                  "It guarantees independence",
+                  "Outcomes cannot be guaranteed."
+                ]
+              ],
+              "category": "Person-centered goals"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Person-centered goals",
+              "A person-centered goal reflects what matters to the person, is observable, and avoids assuming that everyone shares the same priorities."
+            ],
+            [
+              "Reasoning",
+              "The person's choices guide the goal."
+            ],
+            [
+              "Application",
+              "Turn a fictional preference, \"I want to organize my own study supplies,\" into a respectful, observable learning goal."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Person-centered goals",
+            "The person's choices guide the goal."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Credential boundaries",
+      "summary": "Occupational therapists, occupational therapy assistants and aides have different educational and professional requirements.",
+      "lessons": [
+        {
+          "title": "Credential boundaries",
+          "objective": "Explain credential boundaries and apply the key distinction to a fictional or authorized study example.",
+          "content": "Occupational therapists, occupational therapy assistants and aides have different educational and professional requirements. Confirm the appropriate accredited program, credential and state rules. Use approved observation opportunities and advisor guidance rather than assuming the roles share identical qualifications.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Create a role comparison for OT, OTA and aide with training and supervision questions. The underlying principle is that credentials and scope differ. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Create a role comparison for OT, OTA and aide with training and supervision questions. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Create a role comparison for OT, OTA and aide with training and supervision questions.",
+              "answer": "Requirements specific to the role and state. Credentials and scope differ. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should a prospective student verify?",
+              "choices": [
+                "Only the uniform worn at work",
+                "Requirements specific to the role and state",
+                "A self-created certification",
+                "That any healthcare course counts as clinical hours"
+              ],
+              "answer": 1,
+              "explanation": "Requirements specific to the role and state. Credentials and scope differ.",
+              "whyNot": [
+                [
+                  "Only the uniform worn at work",
+                  "Appearance does not establish authority."
+                ],
+                [
+                  "A self-created certification",
+                  "It cannot substitute for recognized authorization."
+                ],
+                [
+                  "That any healthcare course counts as clinical hours",
+                  "It does not."
+                ]
+              ],
+              "category": "Credential boundaries"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Credential boundaries",
+              "Occupational therapists, occupational therapy assistants and aides have different educational and professional requirements."
+            ],
+            [
+              "Reasoning",
+              "Credentials and scope differ."
+            ],
+            [
+              "Application",
+              "Create a role comparison for OT, OTA and aide with training and supervision questions."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Credential boundaries",
+            "Credentials and scope differ."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "Participation and adaptation case",
+      "lessons": [
+        {
+          "title": "Participation and adaptation case",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional student wants to use an online class resource, but the navigation is awkward. This is an educational design example, not an occupational therapy assessment. Distinguish the person's goal from the environment and available alternatives. A useful choice preserves the learner's voice and supports participation rather than assuming everyone should complete the task in the same way. Ask the learner which barrier matters and what change would help, then test accessible alternatives in the study setting.",
+          "example": "A worked decision: The learner's goal and documented access barrier. Adaptation should support meaningful participation.",
+          "apply": "Design two interface alternatives and an observable participation measure. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "What should the fictional design review prioritize?",
+              "choices": [
+                "The prettiest screen regardless of usability",
+                "A clinical intervention from the case",
+                "A single method chosen without learner input",
+                "The learner's goal and documented access barrier"
+              ],
+              "answer": 3,
+              "explanation": "The learner's goal and documented access barrier. Adaptation should support meaningful participation.",
+              "whyNot": [
+                [
+                  "The prettiest screen regardless of usability",
+                  "Appearance alone does not establish access."
+                ],
+                [
+                  "A clinical intervention from the case",
+                  "No clinical assessment was performed."
+                ],
+                [
+                  "A single method chosen without learner input",
+                  "This may overlook individual needs."
+                ]
+              ],
+              "category": "Participation and adaptation case"
+            }
+          ],
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Design two interface alternatives and an observable participation measure.",
+              "answer": "The learner's goal and documented access barrier. Adaptation should support meaningful participation. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "Participation and adaptation case"
+            ],
+            [
+              "Key judgment",
+              "The learner's goal and documented access barrier"
+            ],
+            [
+              "Study task",
+              "Design two interface alternatives and an observable participation measure."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "Participation and adaptation case"
+          ],
+          [
+            "Key judgment",
+            "The learner's goal and documented access barrier"
+          ],
+          [
+            "Study task",
+            "Design two interface alternatives and an observable participation measure."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Map activity and environment",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Map activity and environment",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A fictional student wants to complete an everyday craft but finds the workspace cluttered. Learners identify the desired occupation, environmental context and information needed by a qualified practitioner, without prescribing treatment.",
+          "example": "A worked decision: The cluttered arrangement of the workspace. The physical setting is part of environmental context.",
+          "apply": "Write an occupation-context worksheet for the fictional scenario. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A fictional student wants to complete an everyday craft but finds the workspace cluttered.\n\nWhich is the environmental factor?",
+              "choices": [
+                "The learner's credential research question.",
+                "The name of the classroom exercise.",
+                "The participant's desire to finish a craft.",
+                "The cluttered arrangement of the workspace."
+              ],
+              "answer": 3,
+              "explanation": "The cluttered arrangement of the workspace. The physical setting is part of environmental context.",
+              "whyNot": [
+                [
+                  "The participant's desire to finish a craft.",
+                  "The participant's desire to finish a craft. is not supported by the case. The physical setting is part of environmental context."
+                ],
+                [
+                  "The name of the classroom exercise.",
+                  "The name of the classroom exercise. is not supported by the case. The physical setting is part of environmental context."
+                ],
+                [
+                  "The learner's credential research question.",
+                  "The learner's credential research question. is not supported by the case. The physical setting is part of environmental context."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Write an occupation-context worksheet for the fictional scenario.",
+              "answer": "The physical setting is part of environmental context. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A fictional student wants to complete an everyday craft but finds the workspace cluttered. Learners identify the desired occupation, environmental context and information needed by a qualified practitioner, without prescribing treatment."
+            ],
+            [
+              "Work product",
+              "Write an occupation-context worksheet for the fictional scenario."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Write an occupation-context worksheet for the fictional scenario."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Compare occupational therapy pathways",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Compare occupational therapy pathways",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "An applicant examines occupational therapist and occupational therapy assistant roles. Program status, supervised learning and regulatory requirements need separate verification.",
+          "example": "A worked decision: Official requirements for that role. The exact role's official pathway is the relevant evidence.",
+          "apply": "Prepare a comparison matrix of the two career routes. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "An applicant examines occupational therapist and occupational therapy assistant roles.\n\nWhat confirms eligibility for a role?",
+              "choices": [
+                "Official requirements for that role.",
+                "A general statement about helping people.",
+                "Similar wording in a job advertisement.",
+                "An informal certificate of personal interest."
+              ],
+              "answer": 0,
+              "explanation": "Official requirements for that role. The exact role's official pathway is the relevant evidence.",
+              "whyNot": [
+                [
+                  "An informal certificate of personal interest.",
+                  "An informal certificate of personal interest. is not supported by the case. The exact role's official pathway is the relevant evidence."
+                ],
+                [
+                  "Similar wording in a job advertisement.",
+                  "Similar wording in a job advertisement. is not supported by the case. The exact role's official pathway is the relevant evidence."
+                ],
+                [
+                  "A general statement about helping people.",
+                  "A general statement about helping people. is not supported by the case. The exact role's official pathway is the relevant evidence."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Prepare a comparison matrix of the two career routes.",
+              "answer": "The exact role's official pathway is the relevant evidence. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "An applicant examines occupational therapist and occupational therapy assistant roles. Program status, supervised learning and regulatory requirements need separate verification."
+            ],
+            [
+              "Work product",
+              "Prepare a comparison matrix of the two career routes."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Prepare a comparison matrix of the two career routes."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "What does occupation mean here?",
+      "choices": [
+        "Only a paid job",
+        "An equipment brand",
+        "Daily life activities",
+        "A diagnosis"
+      ],
+      "answer": 2,
+      "explanation": "Daily life activities. It includes self-care, work, play and more.",
+      "whyNot": [
+        [
+          "Only a paid job",
+          "The concept is broader."
+        ],
+        [
+          "An equipment brand",
+          "Equipment may support activity but is not the definition."
+        ],
+        [
+          "A diagnosis",
+          "A diagnosis is separate from activity."
+        ]
+      ],
+      "category": "Occupation and participation"
+    },
+    {
+      "q": "What makes a goal person-centered?",
+      "choices": [
+        "It removes the person's choices",
+        "It reflects the individual's stated priority",
+        "It reflects only the instructor's preference",
+        "It guarantees independence"
+      ],
+      "answer": 1,
+      "explanation": "It reflects the individual's stated priority. The person's choices guide the goal.",
+      "whyNot": [
+        [
+          "It removes the person's choices",
+          "That conflicts with person-centered practice."
+        ],
+        [
+          "It reflects only the instructor's preference",
+          "That may ignore the person's needs."
+        ],
+        [
+          "It guarantees independence",
+          "Outcomes cannot be guaranteed."
+        ]
+      ],
+      "category": "Person-centered goals"
+    },
+    {
+      "q": "What should a prospective student verify?",
+      "choices": [
+        "Only the uniform worn at work",
+        "Requirements specific to the role and state",
+        "A self-created certification",
+        "That any healthcare course counts as clinical hours"
+      ],
+      "answer": 1,
+      "explanation": "Requirements specific to the role and state. Credentials and scope differ.",
+      "whyNot": [
+        [
+          "Only the uniform worn at work",
+          "Appearance does not establish authority."
+        ],
+        [
+          "A self-created certification",
+          "It cannot substitute for recognized authorization."
+        ],
+        [
+          "That any healthcare course counts as clinical hours",
+          "It does not."
+        ]
+      ],
+      "category": "Credential boundaries"
+    },
+    {
+      "q": "What should the fictional design review prioritize?",
+      "choices": [
+        "The prettiest screen regardless of usability",
+        "A clinical intervention from the case",
+        "A single method chosen without learner input",
+        "The learner's goal and documented access barrier"
+      ],
+      "answer": 3,
+      "explanation": "The learner's goal and documented access barrier. Adaptation should support meaningful participation.",
+      "whyNot": [
+        [
+          "The prettiest screen regardless of usability",
+          "Appearance alone does not establish access."
+        ],
+        [
+          "A clinical intervention from the case",
+          "No clinical assessment was performed."
+        ],
+        [
+          "A single method chosen without learner input",
+          "This may overlook individual needs."
+        ]
+      ],
+      "category": "Participation and adaptation case"
+    },
+    {
+      "q": "A fictional student wants to complete an everyday craft but finds the workspace cluttered.\n\nWhich is the environmental factor?",
+      "choices": [
+        "The learner's credential research question.",
+        "The name of the classroom exercise.",
+        "The participant's desire to finish a craft.",
+        "The cluttered arrangement of the workspace."
+      ],
+      "answer": 3,
+      "explanation": "The cluttered arrangement of the workspace. The physical setting is part of environmental context.",
+      "whyNot": [
+        [
+          "The participant's desire to finish a craft.",
+          "The participant's desire to finish a craft. is not supported by the case. The physical setting is part of environmental context."
+        ],
+        [
+          "The name of the classroom exercise.",
+          "The name of the classroom exercise. is not supported by the case. The physical setting is part of environmental context."
+        ],
+        [
+          "The learner's credential research question.",
+          "The learner's credential research question. is not supported by the case. The physical setting is part of environmental context."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "An applicant examines occupational therapist and occupational therapy assistant roles.\n\nWhat confirms eligibility for a role?",
+      "choices": [
+        "Official requirements for that role.",
+        "A general statement about helping people.",
+        "Similar wording in a job advertisement.",
+        "An informal certificate of personal interest."
+      ],
+      "answer": 0,
+      "explanation": "Official requirements for that role. The exact role's official pathway is the relevant evidence.",
+      "whyNot": [
+        [
+          "An informal certificate of personal interest.",
+          "An informal certificate of personal interest. is not supported by the case. The exact role's official pathway is the relevant evidence."
+        ],
+        [
+          "Similar wording in a job advertisement.",
+          "Similar wording in a job advertisement. is not supported by the case. The exact role's official pathway is the relevant evidence."
+        ],
+        [
+          "A general statement about helping people.",
+          "A general statement about helping people. is not supported by the case. The exact role's official pathway is the relevant evidence."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

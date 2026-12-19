@@ -1,0 +1,752 @@
+{
+  "id": "pharmacy_tech",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "health",
+  "division": "original",
+  "title": "Pharmacy Technician Foundations",
+  "tagline": "Explore medication information literacy, inventory accuracy and pharmacist-supervised workflow; no dosing advice.",
+  "description": "Explore medication information literacy, inventory accuracy and pharmacist-supervised workflow; no dosing advice. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "objectives": [
+    "Explain role boundaries and apply the key distinction to a fictional or authorized study example.",
+    "Explain inventory and identifiers and apply the key distinction to a fictional or authorized study example.",
+    "Explain credentials and preparation and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "BLS Occupational Outlook Handbook — Healthcare occupations",
+      "https://www.bls.gov/ooh/healthcare/"
+    ],
+    [
+      "BLS — Pharmacy technicians",
+      "https://www.bls.gov/ooh/healthcare/pharmacy-technicians.htm"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Role boundaries",
+      "summary": "Pharmacy technicians help pharmacists with authorized dispensing support, inventory and records.",
+      "lessons": [
+        {
+          "title": "Role boundaries",
+          "objective": "Explain role boundaries and apply the key distinction to a fictional or authorized study example.",
+          "content": "Pharmacy technicians help pharmacists with authorized dispensing support, inventory and records. The pharmacist is the appropriate professional for clinical medication counseling; state requirements differ. A technician must know when a question needs the pharmacist rather than treating a familiar-looking name as sufficient evidence.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Create a routing table for inventory questions, insurance questions and clinical medication questions. The underlying principle is that clinical counseling is outside an unqualified learner's role. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Create a routing table for inventory questions, insurance questions and clinical medication questions. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Pharmacy technicians",
+              "https://www.bls.gov/ooh/healthcare/pharmacy-technicians.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Create a routing table for inventory questions, insurance questions and clinical medication questions.",
+              "answer": "Qualified pharmacist. Clinical counseling is outside an unqualified learner's role. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Who handles an individual medication counseling question?",
+              "choices": [
+                "Another customer",
+                "Qualified pharmacist",
+                "An online forum",
+                "A guess based on brand name"
+              ],
+              "answer": 1,
+              "explanation": "Qualified pharmacist. Clinical counseling is outside an unqualified learner's role.",
+              "whyNot": [
+                [
+                  "Another customer",
+                  "They do not have professional responsibility."
+                ],
+                [
+                  "An online forum",
+                  "It may not be reliable or private."
+                ],
+                [
+                  "A guess based on brand name",
+                  "Names alone cannot establish appropriate use."
+                ]
+              ],
+              "category": "Role boundaries"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Role boundaries",
+              "Pharmacy technicians help pharmacists with authorized dispensing support, inventory and records."
+            ],
+            [
+              "Reasoning",
+              "Clinical counseling is outside an unqualified learner's role."
+            ],
+            [
+              "Application",
+              "Create a routing table for inventory questions, insurance questions and clinical medication questions."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Role boundaries",
+            "Clinical counseling is outside an unqualified learner's role."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Inventory and identifiers",
+      "summary": "A medication inventory process distinguishes product identity, strength, form, lot and expiration.",
+      "lessons": [
+        {
+          "title": "Inventory and identifiers",
+          "objective": "Explain inventory and identifiers and apply the key distinction to a fictional or authorized study example.",
+          "content": "A medication inventory process distinguishes product identity, strength, form, lot and expiration. Similar packaging or names can create confusion. Use the authorized verification system and escalation procedure when information conflicts. This course does not teach selection or administration of medication.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Compare two fictional packages with different product IDs and explain why an apparent match is not enough. The underlying principle is that these distinguish products and batches. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Compare two fictional packages with different product IDs and explain why an apparent match is not enough. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Pharmacy technicians",
+              "https://www.bls.gov/ooh/healthcare/pharmacy-technicians.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Compare two fictional packages with different product IDs and explain why an apparent match is not enough.",
+              "answer": "Product ID, lot and expiry. These distinguish products and batches. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which record best supports inventory traceability?",
+              "choices": [
+                "A handwritten guess",
+                "Product ID, lot and expiry",
+                "Package color",
+                "Shelf position alone"
+              ],
+              "answer": 1,
+              "explanation": "Product ID, lot and expiry. These distinguish products and batches.",
+              "whyNot": [
+                [
+                  "A handwritten guess",
+                  "It is not verification."
+                ],
+                [
+                  "Package color",
+                  "Colors can look alike."
+                ],
+                [
+                  "Shelf position alone",
+                  "Items may be moved."
+                ]
+              ],
+              "category": "Inventory and identifiers"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Inventory and identifiers",
+              "A medication inventory process distinguishes product identity, strength, form, lot and expiration."
+            ],
+            [
+              "Reasoning",
+              "These distinguish products and batches."
+            ],
+            [
+              "Application",
+              "Compare two fictional packages with different product IDs and explain why an apparent match is not enough."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Inventory and identifiers",
+            "These distinguish products and batches."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Credentials and preparation",
+      "summary": "Many states regulate pharmacy technicians.",
+      "lessons": [
+        {
+          "title": "Credentials and preparation",
+          "objective": "Explain credentials and preparation and apply the key distinction to a fictional or authorized study example.",
+          "content": "Many states regulate pharmacy technicians. Requirements may involve registration, training and exams; the state board and credential issuer publish their own rules. Compare local employer expectations, authorized practical training and current official test outlines before choosing a pathway.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Build a checklist of board, credential issuer and employer requirements for your state. The underlying principle is that its rules govern local practice. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Build a checklist of board, credential issuer and employer requirements for your state. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Pharmacy technicians",
+              "https://www.bls.gov/ooh/healthcare/pharmacy-technicians.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Build a checklist of board, credential issuer and employer requirements for your state.",
+              "answer": "The relevant state board. Its rules govern local practice. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Who issues state authorization when required?",
+              "choices": [
+                "The relevant state board",
+                "An independent practice quiz",
+                "A retail customer",
+                "McLearn Media"
+              ],
+              "answer": 0,
+              "explanation": "The relevant state board. Its rules govern local practice.",
+              "whyNot": [
+                [
+                  "An independent practice quiz",
+                  "It does not establish eligibility."
+                ],
+                [
+                  "A retail customer",
+                  "Customers do not regulate practice."
+                ],
+                [
+                  "McLearn Media",
+                  "It issues only learning records."
+                ]
+              ],
+              "category": "Credentials and preparation"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Credentials and preparation",
+              "Many states regulate pharmacy technicians."
+            ],
+            [
+              "Reasoning",
+              "Its rules govern local practice."
+            ],
+            [
+              "Application",
+              "Build a checklist of board, credential issuer and employer requirements for your state."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Credentials and preparation",
+            "Its rules govern local practice."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "Inventory records and version control",
+      "lessons": [
+        {
+          "title": "Inventory records and version control",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional classroom stock ledger contains a product identifier that does not match its mock receiving document. The exercise contains no real medications, doses or dispensing decisions. Inventory accuracy relies on identity, quantity, record history and authorized resolution. A mismatch can undermine downstream records even if one number seems familiar. State which records disagree, avoid guessing which is correct and describe an authorized verification path within training.",
+          "example": "A worked decision: The records require reconciliation by an authorized reviewer. The mismatch itself is observed; the correct value is not known.",
+          "apply": "Make a fictional discrepancy table with identifier, source, observed mismatch and assigned verification owner. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "Mock ledger and receiving document disagree. What is supported by the evidence?",
+              "choices": [
+                "A dispensing decision can be made",
+                "The receiving document is definitely wrong",
+                "The records require reconciliation by an authorized reviewer",
+                "The ledger is definitely wrong"
+              ],
+              "answer": 2,
+              "explanation": "The records require reconciliation by an authorized reviewer. The mismatch itself is observed; the correct value is not known.",
+              "whyNot": [
+                [
+                  "A dispensing decision can be made",
+                  "No real medication decision is supported."
+                ],
+                [
+                  "The receiving document is definitely wrong",
+                  "The evidence does not establish the cause."
+                ],
+                [
+                  "The ledger is definitely wrong",
+                  "The evidence does not identify which source is correct."
+                ]
+              ],
+              "category": "Inventory records and version control"
+            }
+          ],
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Pharmacy technicians",
+              "https://www.bls.gov/ooh/healthcare/pharmacy-technicians.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Make a fictional discrepancy table with identifier, source, observed mismatch and assigned verification owner.",
+              "answer": "The records require reconciliation by an authorized reviewer. The mismatch itself is observed; the correct value is not known. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "Inventory records and version control"
+            ],
+            [
+              "Key judgment",
+              "The records require reconciliation by an authorized reviewer"
+            ],
+            [
+              "Study task",
+              "Make a fictional discrepancy table with identifier, source, observed mismatch and assigned verification owner."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "Inventory records and version control"
+          ],
+          [
+            "Key judgment",
+            "The records require reconciliation by an authorized reviewer"
+          ],
+          [
+            "Study task",
+            "Make a fictional discrepancy table with identifier, source, observed mismatch and assigned verification owner."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Classify a medication-record discrepancy",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Classify a medication-record discrepancy",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A synthetic pharmacy training record has conflicting identifiers. The learner recognizes a discrepancy requiring qualified review and does not choose a product, dose or clinical solution.",
+          "example": "A worked decision: Flag conflicting records for pharmacist review. The pharmacist or designated process resolves medication-related uncertainty.",
+          "apply": "Draft a fictional issue log to send to a supervising pharmacist. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Pharmacy technicians",
+              "https://www.bls.gov/ooh/healthcare/pharmacy-technicians.htm"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A synthetic pharmacy training record has conflicting identifiers.\n\nWhat is the appropriate learning response?",
+              "choices": [
+                "Flag conflicting records for pharmacist review.",
+                "Select whichever entry looks more familiar.",
+                "Infer the intended medication from memory.",
+                "Change the record to match a similar case."
+              ],
+              "answer": 0,
+              "explanation": "Flag conflicting records for pharmacist review. The pharmacist or designated process resolves medication-related uncertainty.",
+              "whyNot": [
+                [
+                  "Select whichever entry looks more familiar.",
+                  "Select whichever entry looks more familiar. is not supported by the case. The pharmacist or designated process resolves medication-related uncertainty."
+                ],
+                [
+                  "Infer the intended medication from memory.",
+                  "Infer the intended medication from memory. is not supported by the case. The pharmacist or designated process resolves medication-related uncertainty."
+                ],
+                [
+                  "Change the record to match a similar case.",
+                  "Change the record to match a similar case. is not supported by the case. The pharmacist or designated process resolves medication-related uncertainty."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Draft a fictional issue log to send to a supervising pharmacist.",
+              "answer": "The pharmacist or designated process resolves medication-related uncertainty. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A synthetic pharmacy training record has conflicting identifiers. The learner recognizes a discrepancy requiring qualified review and does not choose a product, dose or clinical solution."
+            ],
+            [
+              "Work product",
+              "Draft a fictional issue log to send to a supervising pharmacist."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Draft a fictional issue log to send to a supervising pharmacist."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Compare pharmacy technician credential pathways",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Compare pharmacy technician credential pathways",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A learner sees two national credential names and different employment advertisements. Requirements can vary by jurisdiction and employer; verify eligibility and registration separately using official sources.",
+          "example": "A worked decision: The applicable official regulator. Registration rules depend on the relevant jurisdiction.",
+          "apply": "List the regulator, credential provider and employer questions. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Pharmacy technicians",
+              "https://www.bls.gov/ooh/healthcare/pharmacy-technicians.htm"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A learner sees two national credential names and different employment advertisements.\n\nWhat determines registration requirements?",
+              "choices": [
+                "The applicable official regulator.",
+                "The price quoted by a private tutor.",
+                "A student comment about a different state.",
+                "The design of a certification website."
+              ],
+              "answer": 0,
+              "explanation": "The applicable official regulator. Registration rules depend on the relevant jurisdiction.",
+              "whyNot": [
+                [
+                  "The price quoted by a private tutor.",
+                  "The price quoted by a private tutor. is not supported by the case. Registration rules depend on the relevant jurisdiction."
+                ],
+                [
+                  "The design of a certification website.",
+                  "The design of a certification website. is not supported by the case. Registration rules depend on the relevant jurisdiction."
+                ],
+                [
+                  "A student comment about a different state.",
+                  "A student comment about a different state. is not supported by the case. Registration rules depend on the relevant jurisdiction."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "List the regulator, credential provider and employer questions.",
+              "answer": "Registration rules depend on the relevant jurisdiction. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A learner sees two national credential names and different employment advertisements. Requirements can vary by jurisdiction and employer; verify eligibility and registration separately using official sources."
+            ],
+            [
+              "Work product",
+              "List the regulator, credential provider and employer questions."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "List the regulator, credential provider and employer questions."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "Who handles an individual medication counseling question?",
+      "choices": [
+        "Another customer",
+        "Qualified pharmacist",
+        "An online forum",
+        "A guess based on brand name"
+      ],
+      "answer": 1,
+      "explanation": "Qualified pharmacist. Clinical counseling is outside an unqualified learner's role.",
+      "whyNot": [
+        [
+          "Another customer",
+          "They do not have professional responsibility."
+        ],
+        [
+          "An online forum",
+          "It may not be reliable or private."
+        ],
+        [
+          "A guess based on brand name",
+          "Names alone cannot establish appropriate use."
+        ]
+      ],
+      "category": "Role boundaries"
+    },
+    {
+      "q": "Which record best supports inventory traceability?",
+      "choices": [
+        "A handwritten guess",
+        "Product ID, lot and expiry",
+        "Package color",
+        "Shelf position alone"
+      ],
+      "answer": 1,
+      "explanation": "Product ID, lot and expiry. These distinguish products and batches.",
+      "whyNot": [
+        [
+          "A handwritten guess",
+          "It is not verification."
+        ],
+        [
+          "Package color",
+          "Colors can look alike."
+        ],
+        [
+          "Shelf position alone",
+          "Items may be moved."
+        ]
+      ],
+      "category": "Inventory and identifiers"
+    },
+    {
+      "q": "Who issues state authorization when required?",
+      "choices": [
+        "The relevant state board",
+        "An independent practice quiz",
+        "A retail customer",
+        "McLearn Media"
+      ],
+      "answer": 0,
+      "explanation": "The relevant state board. Its rules govern local practice.",
+      "whyNot": [
+        [
+          "An independent practice quiz",
+          "It does not establish eligibility."
+        ],
+        [
+          "A retail customer",
+          "Customers do not regulate practice."
+        ],
+        [
+          "McLearn Media",
+          "It issues only learning records."
+        ]
+      ],
+      "category": "Credentials and preparation"
+    },
+    {
+      "q": "Mock ledger and receiving document disagree. What is supported by the evidence?",
+      "choices": [
+        "A dispensing decision can be made",
+        "The receiving document is definitely wrong",
+        "The records require reconciliation by an authorized reviewer",
+        "The ledger is definitely wrong"
+      ],
+      "answer": 2,
+      "explanation": "The records require reconciliation by an authorized reviewer. The mismatch itself is observed; the correct value is not known.",
+      "whyNot": [
+        [
+          "A dispensing decision can be made",
+          "No real medication decision is supported."
+        ],
+        [
+          "The receiving document is definitely wrong",
+          "The evidence does not establish the cause."
+        ],
+        [
+          "The ledger is definitely wrong",
+          "The evidence does not identify which source is correct."
+        ]
+      ],
+      "category": "Inventory records and version control"
+    },
+    {
+      "q": "A synthetic pharmacy training record has conflicting identifiers.\n\nWhat is the appropriate learning response?",
+      "choices": [
+        "Flag conflicting records for pharmacist review.",
+        "Select whichever entry looks more familiar.",
+        "Infer the intended medication from memory.",
+        "Change the record to match a similar case."
+      ],
+      "answer": 0,
+      "explanation": "Flag conflicting records for pharmacist review. The pharmacist or designated process resolves medication-related uncertainty.",
+      "whyNot": [
+        [
+          "Select whichever entry looks more familiar.",
+          "Select whichever entry looks more familiar. is not supported by the case. The pharmacist or designated process resolves medication-related uncertainty."
+        ],
+        [
+          "Infer the intended medication from memory.",
+          "Infer the intended medication from memory. is not supported by the case. The pharmacist or designated process resolves medication-related uncertainty."
+        ],
+        [
+          "Change the record to match a similar case.",
+          "Change the record to match a similar case. is not supported by the case. The pharmacist or designated process resolves medication-related uncertainty."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A learner sees two national credential names and different employment advertisements.\n\nWhat determines registration requirements?",
+      "choices": [
+        "The applicable official regulator.",
+        "The price quoted by a private tutor.",
+        "A student comment about a different state.",
+        "The design of a certification website."
+      ],
+      "answer": 0,
+      "explanation": "The applicable official regulator. Registration rules depend on the relevant jurisdiction.",
+      "whyNot": [
+        [
+          "The price quoted by a private tutor.",
+          "The price quoted by a private tutor. is not supported by the case. Registration rules depend on the relevant jurisdiction."
+        ],
+        [
+          "The design of a certification website.",
+          "The design of a certification website. is not supported by the case. Registration rules depend on the relevant jurisdiction."
+        ],
+        [
+          "A student comment about a different state.",
+          "A student comment about a different state. is not supported by the case. Registration rules depend on the relevant jurisdiction."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

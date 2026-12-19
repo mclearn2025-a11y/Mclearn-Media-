@@ -1,0 +1,724 @@
+{
+  "id": "mental_health",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "health",
+  "division": "original",
+  "title": "Behavioral and Mental Health Technician Foundations",
+  "tagline": "Explore support roles, respectful communication, boundaries and escalation; no diagnosis, therapy or crisis-management certification.",
+  "description": "Explore support roles, respectful communication, boundaries and escalation; no diagnosis, therapy or crisis-management certification. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "objectives": [
+    "Explain support without diagnosis and apply the key distinction to a fictional or authorized study example.",
+    "Explain listening and boundaries and apply the key distinction to a fictional or authorized study example.",
+    "Explain training and supervision and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "BLS Occupational Outlook Handbook — Healthcare occupations",
+      "https://www.bls.gov/ooh/healthcare/"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Support without diagnosis",
+      "summary": "Behavioral health support workers may help maintain structured environments, observe and communicate within assigned roles.",
+      "lessons": [
+        {
+          "title": "Support without diagnosis",
+          "objective": "Explain support without diagnosis and apply the key distinction to a fictional or authorized study example.",
+          "content": "Behavioral health support workers may help maintain structured environments, observe and communicate within assigned roles. Mental health diagnoses and treatment plans require appropriately qualified professionals. Use person-first or identity-first language according to preference and distinguish observed behavior from assumptions.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Rewrite a fictional note containing a stigmatizing label into neutral, observable language. The underlying principle is that it records a stated need. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Rewrite a fictional note containing a stigmatizing label into neutral, observable language. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Rewrite a fictional note containing a stigmatizing label into neutral, observable language.",
+              "answer": "The person asked for a quieter room. It records a stated need. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which phrase is most respectful and objective?",
+              "choices": [
+                "The person is just difficult",
+                "The person must have a certain diagnosis",
+                "The person is crazy",
+                "The person asked for a quieter room"
+              ],
+              "answer": 3,
+              "explanation": "The person asked for a quieter room. It records a stated need.",
+              "whyNot": [
+                [
+                  "The person is just difficult",
+                  "It is judgmental."
+                ],
+                [
+                  "The person must have a certain diagnosis",
+                  "It is an unsupported clinical inference."
+                ],
+                [
+                  "The person is crazy",
+                  "It is stigmatizing."
+                ]
+              ],
+              "category": "Support without diagnosis"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Support without diagnosis",
+              "Behavioral health support workers may help maintain structured environments, observe and communicate within assigned roles."
+            ],
+            [
+              "Reasoning",
+              "It records a stated need."
+            ],
+            [
+              "Application",
+              "Rewrite a fictional note containing a stigmatizing label into neutral, observable language."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Support without diagnosis",
+            "It records a stated need."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Listening and boundaries",
+      "summary": "Active listening includes attending to what a person says, reflecting their meaning and avoiding promises you cannot keep.",
+      "lessons": [
+        {
+          "title": "Listening and boundaries",
+          "objective": "Explain listening and boundaries and apply the key distinction to a fictional or authorized study example.",
+          "content": "Active listening includes attending to what a person says, reflecting their meaning and avoiding promises you cannot keep. Professional boundaries protect both the person and staff. Any urgent safety concern should be escalated according to the setting's procedures and to qualified assistance, not handled as a student exercise.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Draft a response to a fictional person who asks you to keep a serious safety concern secret; acknowledge the concern while explaining limits. The underlying principle is that it respects both safety and honesty. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Draft a response to a fictional person who asks you to keep a serious safety concern secret; acknowledge the concern while explaining limits. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Draft a response to a fictional person who asks you to keep a serious safety concern secret; acknowledge the concern while explaining limits.",
+              "answer": "Explain limits and escalate. It respects both safety and honesty. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which is appropriate when a concern requires escalation?",
+              "choices": [
+                "Dismiss the concern",
+                "Promise absolute secrecy",
+                "Explain limits and escalate",
+                "Offer a diagnosis yourself"
+              ],
+              "answer": 2,
+              "explanation": "Explain limits and escalate. It respects both safety and honesty.",
+              "whyNot": [
+                [
+                  "Dismiss the concern",
+                  "It may prevent appropriate support."
+                ],
+                [
+                  "Promise absolute secrecy",
+                  "Some concerns cannot safely be kept secret."
+                ],
+                [
+                  "Offer a diagnosis yourself",
+                  "That exceeds the support role."
+                ]
+              ],
+              "category": "Listening and boundaries"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Listening and boundaries",
+              "Active listening includes attending to what a person says, reflecting their meaning and avoiding promises you cannot keep."
+            ],
+            [
+              "Reasoning",
+              "It respects both safety and honesty."
+            ],
+            [
+              "Application",
+              "Draft a response to a fictional person who asks you to keep a serious safety concern secret; acknowledge the concern while explaining limits."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Listening and boundaries",
+            "It respects both safety and honesty."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Training and supervision",
+      "summary": "Psychiatric technician, behavioral health technician and aide titles vary by employer and state.",
+      "lessons": [
+        {
+          "title": "Training and supervision",
+          "objective": "Explain training and supervision and apply the key distinction to a fictional or authorized study example.",
+          "content": "Psychiatric technician, behavioral health technician and aide titles vary by employer and state. Review duties, required education, background requirements and supervision before enrolling. This course is not crisis-intervention training, behavioral therapy or proof of clinical competency.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Compare two employers' published requirements and identify the supervisor for each role. The underlying principle is that all are relevant. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Compare two employers' published requirements and identify the supervisor for each role. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Compare two employers' published requirements and identify the supervisor for each role.",
+              "answer": "Rules, policy and competence. All are relevant. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should determine authorized duties?",
+              "choices": [
+                "Social media advice",
+                "Rules, policy and competence",
+                "A short online quiz score",
+                "The title alone"
+              ],
+              "answer": 1,
+              "explanation": "Rules, policy and competence. All are relevant.",
+              "whyNot": [
+                [
+                  "Social media advice",
+                  "It is not authorization."
+                ],
+                [
+                  "A short online quiz score",
+                  "It is not job competence."
+                ],
+                [
+                  "The title alone",
+                  "Titles vary across settings."
+                ]
+              ],
+              "category": "Training and supervision"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Training and supervision",
+              "Psychiatric technician, behavioral health technician and aide titles vary by employer and state."
+            ],
+            [
+              "Reasoning",
+              "All are relevant."
+            ],
+            [
+              "Application",
+              "Compare two employers' published requirements and identify the supervisor for each role."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Training and supervision",
+            "All are relevant."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "Respectful support role communication",
+      "lessons": [
+        {
+          "title": "Respectful support role communication",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional classroom role-play concerns a student who asks where to find academic support. The learner is practicing listening and referral boundaries, not diagnosis, counseling or crisis intervention. Listen to the request, clarify what support the person is seeking and explain which authorized staff can help. Do not promise outcomes or collect private information beyond the appropriate role. A clear referral includes an accurate contact path and avoids labeling the person from minimal information.",
+          "example": "A worked decision: Clarify the need and give an authorized referral option. It supports connection without overclaiming expertise.",
+          "apply": "Draft a respectful nonclinical referral dialogue using a fictional campus support office. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "A learner asks for campus academic support. Which reply respects boundaries?",
+              "choices": [
+                "Promise to resolve every problem personally",
+                "Share their request with unrelated people",
+                "Clarify the need and give an authorized referral option",
+                "Make a diagnosis from the request"
+              ],
+              "answer": 2,
+              "explanation": "Clarify the need and give an authorized referral option. It supports connection without overclaiming expertise.",
+              "whyNot": [
+                [
+                  "Promise to resolve every problem personally",
+                  "That exceeds the defined role."
+                ],
+                [
+                  "Share their request with unrelated people",
+                  "That can violate privacy."
+                ],
+                [
+                  "Make a diagnosis from the request",
+                  "A support request does not establish diagnosis."
+                ]
+              ],
+              "category": "Respectful support role communication"
+            }
+          ],
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Draft a respectful nonclinical referral dialogue using a fictional campus support office.",
+              "answer": "Clarify the need and give an authorized referral option. It supports connection without overclaiming expertise. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "Respectful support role communication"
+            ],
+            [
+              "Key judgment",
+              "Clarify the need and give an authorized referral option"
+            ],
+            [
+              "Study task",
+              "Draft a respectful nonclinical referral dialogue using a fictional campus support office."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "Respectful support role communication"
+          ],
+          [
+            "Key judgment",
+            "Clarify the need and give an authorized referral option"
+          ],
+          [
+            "Study task",
+            "Draft a respectful nonclinical referral dialogue using a fictional campus support office."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Use neutral supportive language",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Use neutral supportive language",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A fictional peer expresses frustration and declines an activity. The learner practices respectful wording and distinguishes a reported feeling from a diagnosis, without claiming to counsel or treat.",
+          "example": "A worked decision: You said the activity was frustrating today. Reflecting a person's report avoids unsupported diagnosis or judgment.",
+          "apply": "Draft two neutral responses and a supervisor question. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A fictional peer expresses frustration and declines an activity.\n\nWhich wording respects the person's report?",
+              "choices": [
+                "You are choosing to feel this way.",
+                "You said the activity was frustrating today.",
+                "You clearly have a specific disorder.",
+                "You need one named course of treatment."
+              ],
+              "answer": 1,
+              "explanation": "You said the activity was frustrating today. Reflecting a person's report avoids unsupported diagnosis or judgment.",
+              "whyNot": [
+                [
+                  "You clearly have a specific disorder.",
+                  "You clearly have a specific disorder. is not supported by the case. Reflecting a person's report avoids unsupported diagnosis or judgment."
+                ],
+                [
+                  "You are choosing to feel this way.",
+                  "You are choosing to feel this way. is not supported by the case. Reflecting a person's report avoids unsupported diagnosis or judgment."
+                ],
+                [
+                  "You need one named course of treatment.",
+                  "You need one named course of treatment. is not supported by the case. Reflecting a person's report avoids unsupported diagnosis or judgment."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Draft two neutral responses and a supervisor question.",
+              "answer": "Reflecting a person's report avoids unsupported diagnosis or judgment. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A fictional peer expresses frustration and declines an activity. The learner practices respectful wording and distinguishes a reported feeling from a diagnosis, without claiming to counsel or treat."
+            ],
+            [
+              "Work product",
+              "Draft two neutral responses and a supervisor question."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Draft two neutral responses and a supervisor question."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Distinguish support and clinical roles",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Distinguish support and clinical roles",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A candidate compares behavioral health technicians, licensed counselors and other roles. Job titles alone do not establish authority to diagnose; investigate local scope and supervision.",
+          "example": "A worked decision: Applicable licensing rules and authorized role duties. Scope depends on law, credentials and the authorized setting.",
+          "apply": "Make a pathway list of roles, training and scope sources. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A candidate compares behavioral health technicians, licensed counselors and other roles.\n\nWhich information establishes clinical scope?",
+              "choices": [
+                "A personal interest in psychology books.",
+                "Applicable licensing rules and authorized role duties.",
+                "The wording of an informal social post.",
+                "A general certificate of course attendance."
+              ],
+              "answer": 1,
+              "explanation": "Applicable licensing rules and authorized role duties. Scope depends on law, credentials and the authorized setting.",
+              "whyNot": [
+                [
+                  "A personal interest in psychology books.",
+                  "A personal interest in psychology books. is not supported by the case. Scope depends on law, credentials and the authorized setting."
+                ],
+                [
+                  "The wording of an informal social post.",
+                  "The wording of an informal social post. is not supported by the case. Scope depends on law, credentials and the authorized setting."
+                ],
+                [
+                  "A general certificate of course attendance.",
+                  "A general certificate of course attendance. is not supported by the case. Scope depends on law, credentials and the authorized setting."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Make a pathway list of roles, training and scope sources.",
+              "answer": "Scope depends on law, credentials and the authorized setting. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A candidate compares behavioral health technicians, licensed counselors and other roles. Job titles alone do not establish authority to diagnose; investigate local scope and supervision."
+            ],
+            [
+              "Work product",
+              "Make a pathway list of roles, training and scope sources."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Make a pathway list of roles, training and scope sources."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "Which phrase is most respectful and objective?",
+      "choices": [
+        "The person is just difficult",
+        "The person must have a certain diagnosis",
+        "The person is crazy",
+        "The person asked for a quieter room"
+      ],
+      "answer": 3,
+      "explanation": "The person asked for a quieter room. It records a stated need.",
+      "whyNot": [
+        [
+          "The person is just difficult",
+          "It is judgmental."
+        ],
+        [
+          "The person must have a certain diagnosis",
+          "It is an unsupported clinical inference."
+        ],
+        [
+          "The person is crazy",
+          "It is stigmatizing."
+        ]
+      ],
+      "category": "Support without diagnosis"
+    },
+    {
+      "q": "Which is appropriate when a concern requires escalation?",
+      "choices": [
+        "Dismiss the concern",
+        "Promise absolute secrecy",
+        "Explain limits and escalate",
+        "Offer a diagnosis yourself"
+      ],
+      "answer": 2,
+      "explanation": "Explain limits and escalate. It respects both safety and honesty.",
+      "whyNot": [
+        [
+          "Dismiss the concern",
+          "It may prevent appropriate support."
+        ],
+        [
+          "Promise absolute secrecy",
+          "Some concerns cannot safely be kept secret."
+        ],
+        [
+          "Offer a diagnosis yourself",
+          "That exceeds the support role."
+        ]
+      ],
+      "category": "Listening and boundaries"
+    },
+    {
+      "q": "What should determine authorized duties?",
+      "choices": [
+        "Social media advice",
+        "Rules, policy and competence",
+        "A short online quiz score",
+        "The title alone"
+      ],
+      "answer": 1,
+      "explanation": "Rules, policy and competence. All are relevant.",
+      "whyNot": [
+        [
+          "Social media advice",
+          "It is not authorization."
+        ],
+        [
+          "A short online quiz score",
+          "It is not job competence."
+        ],
+        [
+          "The title alone",
+          "Titles vary across settings."
+        ]
+      ],
+      "category": "Training and supervision"
+    },
+    {
+      "q": "A learner asks for campus academic support. Which reply respects boundaries?",
+      "choices": [
+        "Promise to resolve every problem personally",
+        "Share their request with unrelated people",
+        "Clarify the need and give an authorized referral option",
+        "Make a diagnosis from the request"
+      ],
+      "answer": 2,
+      "explanation": "Clarify the need and give an authorized referral option. It supports connection without overclaiming expertise.",
+      "whyNot": [
+        [
+          "Promise to resolve every problem personally",
+          "That exceeds the defined role."
+        ],
+        [
+          "Share their request with unrelated people",
+          "That can violate privacy."
+        ],
+        [
+          "Make a diagnosis from the request",
+          "A support request does not establish diagnosis."
+        ]
+      ],
+      "category": "Respectful support role communication"
+    },
+    {
+      "q": "A fictional peer expresses frustration and declines an activity.\n\nWhich wording respects the person's report?",
+      "choices": [
+        "You are choosing to feel this way.",
+        "You said the activity was frustrating today.",
+        "You clearly have a specific disorder.",
+        "You need one named course of treatment."
+      ],
+      "answer": 1,
+      "explanation": "You said the activity was frustrating today. Reflecting a person's report avoids unsupported diagnosis or judgment.",
+      "whyNot": [
+        [
+          "You clearly have a specific disorder.",
+          "You clearly have a specific disorder. is not supported by the case. Reflecting a person's report avoids unsupported diagnosis or judgment."
+        ],
+        [
+          "You are choosing to feel this way.",
+          "You are choosing to feel this way. is not supported by the case. Reflecting a person's report avoids unsupported diagnosis or judgment."
+        ],
+        [
+          "You need one named course of treatment.",
+          "You need one named course of treatment. is not supported by the case. Reflecting a person's report avoids unsupported diagnosis or judgment."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A candidate compares behavioral health technicians, licensed counselors and other roles.\n\nWhich information establishes clinical scope?",
+      "choices": [
+        "A personal interest in psychology books.",
+        "Applicable licensing rules and authorized role duties.",
+        "The wording of an informal social post.",
+        "A general certificate of course attendance."
+      ],
+      "answer": 1,
+      "explanation": "Applicable licensing rules and authorized role duties. Scope depends on law, credentials and the authorized setting.",
+      "whyNot": [
+        [
+          "A personal interest in psychology books.",
+          "A personal interest in psychology books. is not supported by the case. Scope depends on law, credentials and the authorized setting."
+        ],
+        [
+          "The wording of an informal social post.",
+          "The wording of an informal social post. is not supported by the case. Scope depends on law, credentials and the authorized setting."
+        ],
+        [
+          "A general certificate of course attendance.",
+          "A general certificate of course attendance. is not supported by the case. Scope depends on law, credentials and the authorized setting."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

@@ -1,0 +1,752 @@
+{
+  "id": "lab_tech",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "health",
+  "division": "original",
+  "title": "Medical Laboratory Technician Foundations",
+  "tagline": "Explore specimen workflow, measurement quality, laboratory roles and credential pathways.",
+  "description": "Explore specimen workflow, measurement quality, laboratory roles and credential pathways. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "objectives": [
+    "Explain laboratory phases and apply the key distinction to a fictional or authorized study example.",
+    "Explain quality controls and apply the key distinction to a fictional or authorized study example.",
+    "Explain education and roles and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "BLS Occupational Outlook Handbook — Healthcare occupations",
+      "https://www.bls.gov/ooh/healthcare/"
+    ],
+    [
+      "BLS — Clinical laboratory technologists and technicians",
+      "https://www.bls.gov/OOH/healthcare/clinical-laboratory-technologists-and-technicians.htm"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Laboratory phases",
+      "summary": "Laboratory testing has preanalytical, analytical and postanalytical phases.",
+      "lessons": [
+        {
+          "title": "Laboratory phases",
+          "objective": "Explain laboratory phases and apply the key distinction to a fictional or authorized study example.",
+          "content": "Laboratory testing has preanalytical, analytical and postanalytical phases. Identity, quality and chain of information matter at every stage. A laboratory technician works within assigned procedures and supervision, while interpretation and diagnosis require appropriate expertise. Actual sample handling must be learned in approved practical training.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Draw a mock workflow and indicate which role verifies each stage. The underlying principle is that it comes after analysis. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Draw a mock workflow and indicate which role verifies each stage. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Clinical laboratory technologists and technicians",
+              "https://www.bls.gov/OOH/healthcare/clinical-laboratory-technologists-and-technicians.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Draw a mock workflow and indicate which role verifies each stage.",
+              "answer": "Authorized reporting of test results. It comes after analysis. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which is postanalytical?",
+              "choices": [
+                "Specimen identification before testing",
+                "A guessed diagnosis",
+                "Authorized reporting of test results",
+                "Equipment verification during analysis"
+              ],
+              "answer": 2,
+              "explanation": "Authorized reporting of test results. It comes after analysis.",
+              "whyNot": [
+                [
+                  "Specimen identification before testing",
+                  "That is preanalytical."
+                ],
+                [
+                  "A guessed diagnosis",
+                  "It is not a defined test phase."
+                ],
+                [
+                  "Equipment verification during analysis",
+                  "That belongs to the analytical phase."
+                ]
+              ],
+              "category": "Laboratory phases"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Laboratory phases",
+              "Laboratory testing has preanalytical, analytical and postanalytical phases."
+            ],
+            [
+              "Reasoning",
+              "It comes after analysis."
+            ],
+            [
+              "Application",
+              "Draw a mock workflow and indicate which role verifies each stage."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Laboratory phases",
+            "It comes after analysis."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Quality controls",
+      "summary": "Quality control involves checking whether a process is operating within specified criteria.",
+      "lessons": [
+        {
+          "title": "Quality controls",
+          "objective": "Explain quality controls and apply the key distinction to a fictional or authorized study example.",
+          "content": "Quality control involves checking whether a process is operating within specified criteria. Precision describes consistency; accuracy describes closeness to an accepted reference. Results can be precise yet inaccurate. Laboratory policies determine whether a result may be released.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Compare fictional groups of measurements clustered around and far from a reference. The underlying principle is that consistency does not guarantee correctness. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Compare fictional groups of measurements clustered around and far from a reference. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Clinical laboratory technologists and technicians",
+              "https://www.bls.gov/OOH/healthcare/clinical-laboratory-technologists-and-technicians.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Compare fictional groups of measurements clustered around and far from a reference.",
+              "answer": "Measurements are consistent but away from the reference. Consistency does not guarantee correctness. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What means precise but inaccurate?",
+              "choices": [
+                "No measurements were taken",
+                "Measurements vary widely around the reference",
+                "A reference is never needed",
+                "Measurements are consistent but away from the reference"
+              ],
+              "answer": 3,
+              "explanation": "Measurements are consistent but away from the reference. Consistency does not guarantee correctness.",
+              "whyNot": [
+                [
+                  "No measurements were taken",
+                  "No quality can be assessed."
+                ],
+                [
+                  "Measurements vary widely around the reference",
+                  "They have poor precision."
+                ],
+                [
+                  "A reference is never needed",
+                  "Accuracy depends on a reference."
+                ]
+              ],
+              "category": "Quality controls"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Quality controls",
+              "Quality control involves checking whether a process is operating within specified criteria."
+            ],
+            [
+              "Reasoning",
+              "Consistency does not guarantee correctness."
+            ],
+            [
+              "Application",
+              "Compare fictional groups of measurements clustered around and far from a reference."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Quality controls",
+            "Consistency does not guarantee correctness."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Education and roles",
+      "summary": "Laboratory technicians and technologists may have different education, credential and licensure requirements.",
+      "lessons": [
+        {
+          "title": "Education and roles",
+          "objective": "Explain education and roles and apply the key distinction to a fictional or authorized study example.",
+          "content": "Laboratory technicians and technologists may have different education, credential and licensure requirements. Confirm the title, approved program, supervised training and employer expectations for your jurisdiction. Compare coursework and practical experiences before choosing a route.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Prepare a role comparison using two current job listings. The underlying principle is that the title alone cannot establish eligibility. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Prepare a role comparison using two current job listings. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Clinical laboratory technologists and technicians",
+              "https://www.bls.gov/OOH/healthcare/clinical-laboratory-technologists-and-technicians.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Prepare a role comparison using two current job listings.",
+              "answer": "Rules and employer qualifications. The title alone cannot establish eligibility. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What determines a laboratory role's qualification?",
+              "choices": [
+                "A generic healthcare label",
+                "Rules and employer qualifications",
+                "A shared uniform",
+                "An online assessment score"
+              ],
+              "answer": 1,
+              "explanation": "Rules and employer qualifications. The title alone cannot establish eligibility.",
+              "whyNot": [
+                [
+                  "A generic healthcare label",
+                  "Different jobs have different duties."
+                ],
+                [
+                  "A shared uniform",
+                  "Clothing is not a credential."
+                ],
+                [
+                  "An online assessment score",
+                  "It cannot validate laboratory competence."
+                ]
+              ],
+              "category": "Education and roles"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Education and roles",
+              "Laboratory technicians and technologists may have different education, credential and licensure requirements."
+            ],
+            [
+              "Reasoning",
+              "The title alone cannot establish eligibility."
+            ],
+            [
+              "Application",
+              "Prepare a role comparison using two current job listings."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Education and roles",
+            "The title alone cannot establish eligibility."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "Precision and reference values",
+      "lessons": [
+        {
+          "title": "Precision and reference values",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A paper-only exercise compares three fictional measurements: 12, 12 and 13 units, with a known reference of 20 units. Similar repeated readings demonstrate a degree of consistency but are far from the reference. Precision and accuracy answer different questions. The invented values have no clinical significance. Do not infer a laboratory result or recommend any intervention. Show the calculation and identify what would need qualified review.",
+          "example": "A worked decision: Relatively consistent but away from the reference. Reproducibility and agreement are distinct.",
+          "apply": "Calculate the mean and describe consistency relative to the fictional reference. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "The readings cluster near 12 while the reference is 20. Which description fits?",
+              "choices": [
+                "An instrument cause is established",
+                "Accurate because readings are close to one another",
+                "A confirmed medical finding",
+                "Relatively consistent but away from the reference"
+              ],
+              "answer": 3,
+              "explanation": "Relatively consistent but away from the reference. Reproducibility and agreement are distinct.",
+              "whyNot": [
+                [
+                  "An instrument cause is established",
+                  "The data do not identify why the difference occurred."
+                ],
+                [
+                  "Accurate because readings are close to one another",
+                  "Agreement with each other is not agreement with reference."
+                ],
+                [
+                  "A confirmed medical finding",
+                  "The values are synthetic."
+                ]
+              ],
+              "category": "Precision and reference values"
+            }
+          ],
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Clinical laboratory technologists and technicians",
+              "https://www.bls.gov/OOH/healthcare/clinical-laboratory-technologists-and-technicians.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Calculate the mean and describe consistency relative to the fictional reference.",
+              "answer": "Relatively consistent but away from the reference. Reproducibility and agreement are distinct. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "Precision and reference values"
+            ],
+            [
+              "Key judgment",
+              "Relatively consistent but away from the reference"
+            ],
+            [
+              "Study task",
+              "Calculate the mean and describe consistency relative to the fictional reference."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "Precision and reference values"
+          ],
+          [
+            "Key judgment",
+            "Relatively consistent but away from the reference"
+          ],
+          [
+            "Study task",
+            "Calculate the mean and describe consistency relative to the fictional reference."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Follow a mock data record",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Follow a mock data record",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A synthetic lab worksheet links an item, time and recorded result. A row lacks the item ID. Learners identify the data integrity issue rather than interpret the result or alter real specimens.",
+          "example": "A worked decision: The missing item identifier on the result row. A missing identifier prevents reliable linkage.",
+          "apply": "Create a mock traceability audit and missing-field question. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Clinical laboratory technologists and technicians",
+              "https://www.bls.gov/OOH/healthcare/clinical-laboratory-technologists-and-technicians.htm"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A synthetic lab worksheet links an item, time and recorded result.\n\nWhich field breaks the record chain?",
+              "choices": [
+                "The completed timestamp on the intake entry.",
+                "The matching training label on the worksheet.",
+                "The missing item identifier on the result row.",
+                "The documented reference to the classroom exercise."
+              ],
+              "answer": 2,
+              "explanation": "The missing item identifier on the result row. A missing identifier prevents reliable linkage.",
+              "whyNot": [
+                [
+                  "The completed timestamp on the intake entry.",
+                  "The completed timestamp on the intake entry. is not supported by the case. A missing identifier prevents reliable linkage."
+                ],
+                [
+                  "The matching training label on the worksheet.",
+                  "The matching training label on the worksheet. is not supported by the case. A missing identifier prevents reliable linkage."
+                ],
+                [
+                  "The documented reference to the classroom exercise.",
+                  "The documented reference to the classroom exercise. is not supported by the case. A missing identifier prevents reliable linkage."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Create a mock traceability audit and missing-field question.",
+              "answer": "A missing identifier prevents reliable linkage. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A synthetic lab worksheet links an item, time and recorded result. A row lacks the item ID. Learners identify the data integrity issue rather than interpret the result or alter real specimens."
+            ],
+            [
+              "Work product",
+              "Create a mock traceability audit and missing-field question."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Create a mock traceability audit and missing-field question."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Compare laboratory career qualifications",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Compare laboratory career qualifications",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A learner investigates different laboratory support and professional roles. Program requirements and regulated credentials may differ; compare the exact title and jurisdiction.",
+          "example": "A worked decision: The exact laboratory role and intended jurisdiction. Qualification requirements are tied to role and location.",
+          "apply": "Prepare a pathway table using official credential and employer sources. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Clinical laboratory technologists and technicians",
+              "https://www.bls.gov/OOH/healthcare/clinical-laboratory-technologists-and-technicians.htm"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A learner investigates different laboratory support and professional roles.\n\nWhat must be identified before comparing requirements?",
+              "choices": [
+                "The exact laboratory role and intended jurisdiction.",
+                "The size of the classroom used for study.",
+                "The preferred design of the course certificate.",
+                "The apparent similarity of facility names."
+              ],
+              "answer": 0,
+              "explanation": "The exact laboratory role and intended jurisdiction. Qualification requirements are tied to role and location.",
+              "whyNot": [
+                [
+                  "The size of the classroom used for study.",
+                  "The size of the classroom used for study. is not supported by the case. Qualification requirements are tied to role and location."
+                ],
+                [
+                  "The preferred design of the course certificate.",
+                  "The preferred design of the course certificate. is not supported by the case. Qualification requirements are tied to role and location."
+                ],
+                [
+                  "The apparent similarity of facility names.",
+                  "The apparent similarity of facility names. is not supported by the case. Qualification requirements are tied to role and location."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Prepare a pathway table using official credential and employer sources.",
+              "answer": "Qualification requirements are tied to role and location. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A learner investigates different laboratory support and professional roles. Program requirements and regulated credentials may differ; compare the exact title and jurisdiction."
+            ],
+            [
+              "Work product",
+              "Prepare a pathway table using official credential and employer sources."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Prepare a pathway table using official credential and employer sources."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "Which is postanalytical?",
+      "choices": [
+        "Specimen identification before testing",
+        "A guessed diagnosis",
+        "Authorized reporting of test results",
+        "Equipment verification during analysis"
+      ],
+      "answer": 2,
+      "explanation": "Authorized reporting of test results. It comes after analysis.",
+      "whyNot": [
+        [
+          "Specimen identification before testing",
+          "That is preanalytical."
+        ],
+        [
+          "A guessed diagnosis",
+          "It is not a defined test phase."
+        ],
+        [
+          "Equipment verification during analysis",
+          "That belongs to the analytical phase."
+        ]
+      ],
+      "category": "Laboratory phases"
+    },
+    {
+      "q": "What means precise but inaccurate?",
+      "choices": [
+        "No measurements were taken",
+        "Measurements vary widely around the reference",
+        "A reference is never needed",
+        "Measurements are consistent but away from the reference"
+      ],
+      "answer": 3,
+      "explanation": "Measurements are consistent but away from the reference. Consistency does not guarantee correctness.",
+      "whyNot": [
+        [
+          "No measurements were taken",
+          "No quality can be assessed."
+        ],
+        [
+          "Measurements vary widely around the reference",
+          "They have poor precision."
+        ],
+        [
+          "A reference is never needed",
+          "Accuracy depends on a reference."
+        ]
+      ],
+      "category": "Quality controls"
+    },
+    {
+      "q": "What determines a laboratory role's qualification?",
+      "choices": [
+        "A generic healthcare label",
+        "Rules and employer qualifications",
+        "A shared uniform",
+        "An online assessment score"
+      ],
+      "answer": 1,
+      "explanation": "Rules and employer qualifications. The title alone cannot establish eligibility.",
+      "whyNot": [
+        [
+          "A generic healthcare label",
+          "Different jobs have different duties."
+        ],
+        [
+          "A shared uniform",
+          "Clothing is not a credential."
+        ],
+        [
+          "An online assessment score",
+          "It cannot validate laboratory competence."
+        ]
+      ],
+      "category": "Education and roles"
+    },
+    {
+      "q": "The readings cluster near 12 while the reference is 20. Which description fits?",
+      "choices": [
+        "An instrument cause is established",
+        "Accurate because readings are close to one another",
+        "A confirmed medical finding",
+        "Relatively consistent but away from the reference"
+      ],
+      "answer": 3,
+      "explanation": "Relatively consistent but away from the reference. Reproducibility and agreement are distinct.",
+      "whyNot": [
+        [
+          "An instrument cause is established",
+          "The data do not identify why the difference occurred."
+        ],
+        [
+          "Accurate because readings are close to one another",
+          "Agreement with each other is not agreement with reference."
+        ],
+        [
+          "A confirmed medical finding",
+          "The values are synthetic."
+        ]
+      ],
+      "category": "Precision and reference values"
+    },
+    {
+      "q": "A synthetic lab worksheet links an item, time and recorded result.\n\nWhich field breaks the record chain?",
+      "choices": [
+        "The completed timestamp on the intake entry.",
+        "The matching training label on the worksheet.",
+        "The missing item identifier on the result row.",
+        "The documented reference to the classroom exercise."
+      ],
+      "answer": 2,
+      "explanation": "The missing item identifier on the result row. A missing identifier prevents reliable linkage.",
+      "whyNot": [
+        [
+          "The completed timestamp on the intake entry.",
+          "The completed timestamp on the intake entry. is not supported by the case. A missing identifier prevents reliable linkage."
+        ],
+        [
+          "The matching training label on the worksheet.",
+          "The matching training label on the worksheet. is not supported by the case. A missing identifier prevents reliable linkage."
+        ],
+        [
+          "The documented reference to the classroom exercise.",
+          "The documented reference to the classroom exercise. is not supported by the case. A missing identifier prevents reliable linkage."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A learner investigates different laboratory support and professional roles.\n\nWhat must be identified before comparing requirements?",
+      "choices": [
+        "The exact laboratory role and intended jurisdiction.",
+        "The size of the classroom used for study.",
+        "The preferred design of the course certificate.",
+        "The apparent similarity of facility names."
+      ],
+      "answer": 0,
+      "explanation": "The exact laboratory role and intended jurisdiction. Qualification requirements are tied to role and location.",
+      "whyNot": [
+        [
+          "The size of the classroom used for study.",
+          "The size of the classroom used for study. is not supported by the case. Qualification requirements are tied to role and location."
+        ],
+        [
+          "The preferred design of the course certificate.",
+          "The preferred design of the course certificate. is not supported by the case. Qualification requirements are tied to role and location."
+        ],
+        [
+          "The apparent similarity of facility names.",
+          "The apparent similarity of facility names. is not supported by the case. Qualification requirements are tied to role and location."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

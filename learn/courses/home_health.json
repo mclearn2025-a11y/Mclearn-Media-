@@ -1,0 +1,724 @@
+{
+  "id": "home_health",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "health",
+  "division": "original",
+  "title": "Home Health and Personal Care Foundations",
+  "tagline": "Explore home health aide and personal care assistant roles, boundaries and documentation.",
+  "description": "Explore home health aide and personal care assistant roles, boundaries and documentation. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "objectives": [
+    "Explain home versus facility and apply the key distinction to a fictional or authorized study example.",
+    "Explain visit records and apply the key distinction to a fictional or authorized study example.",
+    "Explain pathways and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "BLS Occupational Outlook Handbook — Healthcare occupations",
+      "https://www.bls.gov/ooh/healthcare/"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Home versus facility",
+      "summary": "A home is a person's private space.",
+      "lessons": [
+        {
+          "title": "Home versus facility",
+          "objective": "Explain home versus facility and apply the key distinction to a fictional or authorized study example.",
+          "content": "A home is a person's private space. Support workers respect routines, choices, property and privacy while following the authorized service plan. Home health and personal care roles can differ by program and jurisdiction. Clarify assigned duties with the supervisor rather than accepting an informal expansion of the role.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Draft a respectful introduction and permission-seeking question for a fictional home visit. The underlying principle is that a home is not an institutional workspace. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Draft a respectful introduction and permission-seeking question for a fictional home visit. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Draft a respectful introduction and permission-seeking question for a fictional home visit.",
+              "answer": "Choices and authorized plan. A home is not an institutional workspace. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What comes first in a private home?",
+              "choices": [
+                "Add tasks outside your assignment",
+                "Rearrange belongings without asking",
+                "Share the household's details publicly",
+                "Choices and authorized plan"
+              ],
+              "answer": 3,
+              "explanation": "Choices and authorized plan. A home is not an institutional workspace.",
+              "whyNot": [
+                [
+                  "Add tasks outside your assignment",
+                  "The plan and scope matter."
+                ],
+                [
+                  "Rearrange belongings without asking",
+                  "It disregards consent."
+                ],
+                [
+                  "Share the household's details publicly",
+                  "That risks privacy."
+                ]
+              ],
+              "category": "Home versus facility"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Home versus facility",
+              "A home is a person's private space."
+            ],
+            [
+              "Reasoning",
+              "A home is not an institutional workspace."
+            ],
+            [
+              "Application",
+              "Draft a respectful introduction and permission-seeking question for a fictional home visit."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Home versus facility",
+            "A home is not an institutional workspace."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Visit records",
+      "summary": "A visit record documents authorized activities, relevant observations and communications.",
+      "lessons": [
+        {
+          "title": "Visit records",
+          "objective": "Explain visit records and apply the key distinction to a fictional or authorized study example.",
+          "content": "A visit record documents authorized activities, relevant observations and communications. Use objective language and record accurate times according to policy. Avoid personal devices or platforms for real client information unless explicitly authorized. Report unresolved concerns to the designated supervisor.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Create a synthetic visit record and flag a fictional missed service for follow-up. The underlying principle is that accurate information supports continuity. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Create a synthetic visit record and flag a fictional missed service for follow-up. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Create a synthetic visit record and flag a fictional missed service for follow-up.",
+              "answer": "Document and report the omission. Accurate information supports continuity. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is the correct record for a missed service?",
+              "choices": [
+                "Document and report the omission",
+                "Mark it complete to avoid delay",
+                "Delete the visit entry",
+                "Post it on social media"
+              ],
+              "answer": 0,
+              "explanation": "Document and report the omission. Accurate information supports continuity.",
+              "whyNot": [
+                [
+                  "Mark it complete to avoid delay",
+                  "That is false documentation."
+                ],
+                [
+                  "Delete the visit entry",
+                  "It hides the issue."
+                ],
+                [
+                  "Post it on social media",
+                  "It is not a secure reporting route."
+                ]
+              ],
+              "category": "Visit records"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Visit records",
+              "A visit record documents authorized activities, relevant observations and communications."
+            ],
+            [
+              "Reasoning",
+              "Accurate information supports continuity."
+            ],
+            [
+              "Application",
+              "Create a synthetic visit record and flag a fictional missed service for follow-up."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Visit records",
+            "Accurate information supports continuity."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Pathways",
+      "summary": "Some home care roles require formal training or certification depending on setting, funding source and state.",
+      "lessons": [
+        {
+          "title": "Pathways",
+          "objective": "Explain pathways and apply the key distinction to a fictional or authorized study example.",
+          "content": "Some home care roles require formal training or certification depending on setting, funding source and state. Compare current rules, employer screening and supervised practice. Distinguish personal assistance from services that require a licensed professional.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Compare local job postings for home health aide and personal care assistant. The underlying principle is that setting and jurisdiction matter. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Compare local job postings for home health aide and personal care assistant. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Compare local job postings for home health aide and personal care assistant.",
+              "answer": "Local and employer requirements. Setting and jurisdiction matter. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What establishes a specific role's requirements?",
+              "choices": [
+                "Local and employer requirements",
+                "A national job title alone",
+                "A promise of immediate employment",
+                "A generic online certificate"
+              ],
+              "answer": 0,
+              "explanation": "Local and employer requirements. Setting and jurisdiction matter.",
+              "whyNot": [
+                [
+                  "A national job title alone",
+                  "It may conceal variation."
+                ],
+                [
+                  "A promise of immediate employment",
+                  "Hiring decisions are not guaranteed."
+                ],
+                [
+                  "A generic online certificate",
+                  "It may not be recognized."
+                ]
+              ],
+              "category": "Pathways"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Pathways",
+              "Some home care roles require formal training or certification depending on setting, funding source and state."
+            ],
+            [
+              "Reasoning",
+              "Setting and jurisdiction matter."
+            ],
+            [
+              "Application",
+              "Compare local job postings for home health aide and personal care assistant."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Pathways",
+            "Setting and jurisdiction matter."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "Respecting preferences and role boundaries",
+      "lessons": [
+        {
+          "title": "Respecting preferences and role boundaries",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional study scenario involves organizing a mock visit schedule where a client preference conflicts with the planned time. No personal care or clinical tasks are requested. Person-centered support respects preferences while following approved assignments and communication channels. Record the scheduling conflict and identify the responsible coordinator. Do not promise a task outside the assigned role or assume that convenience outweighs the person's preference.",
+          "example": "A worked decision: Document the preference and consult the coordinator. The note supports authorized adjustment and respect.",
+          "apply": "Write a mock scheduling note separating the request, observed conflict and authorized next contact. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "A scheduling preference differs from the assigned plan. What is the appropriate administrative response?",
+              "choices": [
+                "Dismiss the person's preference",
+                "Claim the course authorizes additional duties",
+                "Change the schedule without communicating",
+                "Document the preference and consult the coordinator"
+              ],
+              "answer": 3,
+              "explanation": "Document the preference and consult the coordinator. The note supports authorized adjustment and respect.",
+              "whyNot": [
+                [
+                  "Dismiss the person's preference",
+                  "It fails to respect their voice."
+                ],
+                [
+                  "Claim the course authorizes additional duties",
+                  "The course grants no authorization."
+                ],
+                [
+                  "Change the schedule without communicating",
+                  "That can create coordination problems."
+                ]
+              ],
+              "category": "Respecting preferences and role boundaries"
+            }
+          ],
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write a mock scheduling note separating the request, observed conflict and authorized next contact.",
+              "answer": "Document the preference and consult the coordinator. The note supports authorized adjustment and respect. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "Respecting preferences and role boundaries"
+            ],
+            [
+              "Key judgment",
+              "Document the preference and consult the coordinator"
+            ],
+            [
+              "Study task",
+              "Write a mock scheduling note separating the request, observed conflict and authorized next contact."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "Respecting preferences and role boundaries"
+          ],
+          [
+            "Key judgment",
+            "Document the preference and consult the coordinator"
+          ],
+          [
+            "Study task",
+            "Write a mock scheduling note separating the request, observed conflict and authorized next contact."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Document a routine request",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Document a routine request",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A fictional client asks for assistance with a household routine and mentions a preference. The learner records the request and preference neutrally and refers scope questions to the supervisor.",
+          "example": "A worked decision: The client requested the morning routine instead. The documented request conveys the stated preference.",
+          "apply": "Create a fictional request note and scope clarification. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A fictional client asks for assistance with a household routine and mentions a preference.\n\nWhich note records a preference?",
+              "choices": [
+                "The client requested the morning routine instead.",
+                "The client has a particular clinical condition.",
+                "The client will never accept another schedule.",
+                "The client needs a new clinical plan."
+              ],
+              "answer": 0,
+              "explanation": "The client requested the morning routine instead. The documented request conveys the stated preference.",
+              "whyNot": [
+                [
+                  "The client will never accept another schedule.",
+                  "The client will never accept another schedule. is not supported by the case. The documented request conveys the stated preference."
+                ],
+                [
+                  "The client has a particular clinical condition.",
+                  "The client has a particular clinical condition. is not supported by the case. The documented request conveys the stated preference."
+                ],
+                [
+                  "The client needs a new clinical plan.",
+                  "The client needs a new clinical plan. is not supported by the case. The documented request conveys the stated preference."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Create a fictional request note and scope clarification.",
+              "answer": "The documented request conveys the stated preference. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A fictional client asks for assistance with a household routine and mentions a preference. The learner records the request and preference neutrally and refers scope questions to the supervisor."
+            ],
+            [
+              "Work product",
+              "Create a fictional request note and scope clarification."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Create a fictional request note and scope clarification."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Compare agency training expectations",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Compare agency training expectations",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A job posting lists agency orientation and supervised competency requirements. A learner verifies local rules and employer expectations before considering an education badge sufficient.",
+          "example": "A worked decision: Required training and competency assessment. Readiness requires the actual authorized standards and assessment.",
+          "apply": "Make a training record checklist with verification owner. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A job posting lists agency orientation and supervised competency requirements.\n\nWhat supports readiness for assigned duties?",
+              "choices": [
+                "A generic self-study attendance badge.",
+                "Required training and competency assessment.",
+                "An informal online conversation about duties.",
+                "A family member's personal recommendation."
+              ],
+              "answer": 1,
+              "explanation": "Required training and competency assessment. Readiness requires the actual authorized standards and assessment.",
+              "whyNot": [
+                [
+                  "A generic self-study attendance badge.",
+                  "A generic self-study attendance badge. is not supported by the case. Readiness requires the actual authorized standards and assessment."
+                ],
+                [
+                  "A family member's personal recommendation.",
+                  "A family member's personal recommendation. is not supported by the case. Readiness requires the actual authorized standards and assessment."
+                ],
+                [
+                  "An informal online conversation about duties.",
+                  "An informal online conversation about duties. is not supported by the case. Readiness requires the actual authorized standards and assessment."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Make a training record checklist with verification owner.",
+              "answer": "Readiness requires the actual authorized standards and assessment. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A job posting lists agency orientation and supervised competency requirements. A learner verifies local rules and employer expectations before considering an education badge sufficient."
+            ],
+            [
+              "Work product",
+              "Make a training record checklist with verification owner."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Make a training record checklist with verification owner."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "What comes first in a private home?",
+      "choices": [
+        "Add tasks outside your assignment",
+        "Rearrange belongings without asking",
+        "Share the household's details publicly",
+        "Choices and authorized plan"
+      ],
+      "answer": 3,
+      "explanation": "Choices and authorized plan. A home is not an institutional workspace.",
+      "whyNot": [
+        [
+          "Add tasks outside your assignment",
+          "The plan and scope matter."
+        ],
+        [
+          "Rearrange belongings without asking",
+          "It disregards consent."
+        ],
+        [
+          "Share the household's details publicly",
+          "That risks privacy."
+        ]
+      ],
+      "category": "Home versus facility"
+    },
+    {
+      "q": "What is the correct record for a missed service?",
+      "choices": [
+        "Document and report the omission",
+        "Mark it complete to avoid delay",
+        "Delete the visit entry",
+        "Post it on social media"
+      ],
+      "answer": 0,
+      "explanation": "Document and report the omission. Accurate information supports continuity.",
+      "whyNot": [
+        [
+          "Mark it complete to avoid delay",
+          "That is false documentation."
+        ],
+        [
+          "Delete the visit entry",
+          "It hides the issue."
+        ],
+        [
+          "Post it on social media",
+          "It is not a secure reporting route."
+        ]
+      ],
+      "category": "Visit records"
+    },
+    {
+      "q": "What establishes a specific role's requirements?",
+      "choices": [
+        "Local and employer requirements",
+        "A national job title alone",
+        "A promise of immediate employment",
+        "A generic online certificate"
+      ],
+      "answer": 0,
+      "explanation": "Local and employer requirements. Setting and jurisdiction matter.",
+      "whyNot": [
+        [
+          "A national job title alone",
+          "It may conceal variation."
+        ],
+        [
+          "A promise of immediate employment",
+          "Hiring decisions are not guaranteed."
+        ],
+        [
+          "A generic online certificate",
+          "It may not be recognized."
+        ]
+      ],
+      "category": "Pathways"
+    },
+    {
+      "q": "A scheduling preference differs from the assigned plan. What is the appropriate administrative response?",
+      "choices": [
+        "Dismiss the person's preference",
+        "Claim the course authorizes additional duties",
+        "Change the schedule without communicating",
+        "Document the preference and consult the coordinator"
+      ],
+      "answer": 3,
+      "explanation": "Document the preference and consult the coordinator. The note supports authorized adjustment and respect.",
+      "whyNot": [
+        [
+          "Dismiss the person's preference",
+          "It fails to respect their voice."
+        ],
+        [
+          "Claim the course authorizes additional duties",
+          "The course grants no authorization."
+        ],
+        [
+          "Change the schedule without communicating",
+          "That can create coordination problems."
+        ]
+      ],
+      "category": "Respecting preferences and role boundaries"
+    },
+    {
+      "q": "A fictional client asks for assistance with a household routine and mentions a preference.\n\nWhich note records a preference?",
+      "choices": [
+        "The client requested the morning routine instead.",
+        "The client has a particular clinical condition.",
+        "The client will never accept another schedule.",
+        "The client needs a new clinical plan."
+      ],
+      "answer": 0,
+      "explanation": "The client requested the morning routine instead. The documented request conveys the stated preference.",
+      "whyNot": [
+        [
+          "The client will never accept another schedule.",
+          "The client will never accept another schedule. is not supported by the case. The documented request conveys the stated preference."
+        ],
+        [
+          "The client has a particular clinical condition.",
+          "The client has a particular clinical condition. is not supported by the case. The documented request conveys the stated preference."
+        ],
+        [
+          "The client needs a new clinical plan.",
+          "The client needs a new clinical plan. is not supported by the case. The documented request conveys the stated preference."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A job posting lists agency orientation and supervised competency requirements.\n\nWhat supports readiness for assigned duties?",
+      "choices": [
+        "A generic self-study attendance badge.",
+        "Required training and competency assessment.",
+        "An informal online conversation about duties.",
+        "A family member's personal recommendation."
+      ],
+      "answer": 1,
+      "explanation": "Required training and competency assessment. Readiness requires the actual authorized standards and assessment.",
+      "whyNot": [
+        [
+          "A generic self-study attendance badge.",
+          "A generic self-study attendance badge. is not supported by the case. Readiness requires the actual authorized standards and assessment."
+        ],
+        [
+          "A family member's personal recommendation.",
+          "A family member's personal recommendation. is not supported by the case. Readiness requires the actual authorized standards and assessment."
+        ],
+        [
+          "An informal online conversation about duties.",
+          "An informal online conversation about duties. is not supported by the case. Readiness requires the actual authorized standards and assessment."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

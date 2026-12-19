@@ -1,0 +1,76 @@
+taxes101|0|Applicable tax year|The date downloaded|The date of a file copy|The filing software version
+taxes101|2|Verify with the issuer|Assume the download year is correct|Use the year on another document|Use the filing date instead
+taxes101|5|Comparable reporting periods|The employee ID format|The number of statement pages|The order of the two records
+taxes101|7|Amounts withheld toward tax|The final assessed liability|The amount of a tax credit|The amount of the final refund
+taxes101|8|An actual taxpayer refund|The fictional liability amount|The fictional withholding amount|The difference in the example
+taxes101|11|Mark pending and verify|Apply it as a current rule|Accept the source's prediction|Use the rule from a different year
+taxes101|14|Records and current rules|Amount and bank name|A copy of a different return|Category suggested by a receipt
+taxes101|15|Verified agency contact|The payment link in the notice|A contact supplied by the sender|The number in an unsolicited form
+money_basics|5|Reconciled updated allocations|Budget based on prior-month totals|Spending based on expected income|Allocation without the added bill
+money_basics|8|Verify with the provider|Ask an unrelated account holder|Replace the line with an estimate|Treat it as a transfer without review
+money_basics|14|Taxes and delivery fees|The purchase date printed on the mock ad|The seller's display font|The product image size
+money_basics|16|Saving was below plan|The contribution was completed as planned|All spending matched the plan|A transaction was definitely fraudulent
+investing_basics|8|Modeled fee difference|A guaranteed performance difference|A complete comparison of services|A suitable personal investment
+investing_basics|12|Identity and registration|The promoter's quoted performance|A testimonial from a past customer|The design of the advertisement
+investing_basics|14|Verify via official channels|Reply with an account login|Trust the sender's stated deadline|Use the contact link in the message
+investing_basics|15|Goals, horizon and criteria|A forecast for one security|A slogan about the desired return|A projection without a review date
+investing_basics|16|One-week price movement|Stated long-term objective|A documented liquidity constraint|A defined review schedule
+investing_basics|17|Guaranteed returns|A statement of risk assumptions|A defined investment horizon|A question about verification
+filmmaking|2|Is the turning point clear?|Is every shot equally long?|Does every angle share a lens?|Does the lighting remain unchanged?
+filmmaking|6|Prop position across the cut|The interval between file creation dates|The order of clip filenames|The color of the production slate
+filmmaking|11|Accurate timed captions|An alternative visual title design|Separate artwork for the production|A revised shot-size list
+filmmaking|12|Card and clip ID|The camera file extension|The visible scene title|The clip length by itself
+filmmaking|13|Verified readable copies|The number of storage folders|Available space on the destination|A planned backup schedule
+filmmaking|14|No sole originals|The sole camera originals|The sole sound recording|The verified recovery copies
+financial_literacy|2|Cash timing can cause gaps|A positive period total prevents every gap|The expense is deducted after the payday|The modeled income arrives before Tuesday
+financial_literacy|14|Applicable policy terms|An illustration in advertising|A description from another policyholder|A generic classroom claim example
+publishing|1|Readers identify the change|Readers count the scene's additional pages|The new draft contains more descriptions|The revision changes the chapter heading
+publishing|5|Targeted reader comprehension|The manuscript's new word count|An unverified projected sales total|The length of the revised passage
+publishing|6|Spellings and exceptions|A list of future publishing dates|The original copy of the manuscript|Reader feedback scores
+publishing|9|Attribution, not permission|A completed ownership transfer|An approved use in every format|A verified publishing contract
+publishing|10|Intended use and license|The photographer's visual style|File size and image dimensions|The author's preferred placement
+publishing|13|Descriptive alternative text|The internal illustration filename|A generic decorative caption|The designer's contact information
+publishing|15|A metadata title mismatch|A proof matching the approved title|An edition identifier verified for this format|A completed and approved proof check
+leadership|0|Accountable verification owner|A count of assigned volunteers|A statement of the intended vision|A redesigned project cover page
+leadership|2|A deadline-threatening dependency|A preference about presentation style|A minor wording change in a draft|An event unrelated to the work
+leadership|5|Agree on verification and follow-up|Treat the first schedule as definitive|Assign responsibility before comparing versions|Remove one channel without checking authority
+leadership|9|Complexity, time and capacity|Assignment count without estimating effort|Length of employment on the project|Order in which names appear on the roster
+leadership|15|Record decisions, owners and dates|Improve communication without defining an outcome|Become more engaged in general|Increase the number of meetings held
+leadership|17|When new evidence warrants it|When the document reaches a specific page count|When the first draft receives approval|When the leader's preference changes
+entrepreneurship|2|How did you handle it last time?|Would you buy our ideal solution today?|Do you agree current products are too expensive?|How impressed are you by our prototype?
+entrepreneurship|13|Not yet eligible for comparison|Observed as having zero renewals|Observed as having full renewal|Estimated to match the first cohort
+entrepreneurship|15|Documented completed sales|Inquiry counts without purchase records|A modeled forecast of demand|Positive reactions from viewers
+nbpts_gifted|1|Scores, work and access context|The measure in a familiar language alone|A single achievement result without context|One teacher's anecdotal report
+nbpts_gifted|2|Authorized school team|The individual administering one task|A practice-course assessment score|The designer of one fictional exercise
+nbpts_gifted|3|Aligned higher-complexity task|Additional identical items after mastery|A different activity without the same objective|A new fixed placement based on one response
+nbpts_gifted|4|Explaining and transferring patterns|Counting completed worksheet pages|Timing how long a learner sits quietly|Recording attendance at the lesson
+nbpts_gifted|6|Family's report of excitement and isolation|An independently assessed clinical diagnosis|A formally approved placement for the learner|A verified result of a school intervention
+nbpts_gifted|7|Challenge and accessible participation|Identical participation methods for the class|A permanent label from a single task|A goal set without learner input
+nbpts_gifted|8|Evidence-based review of the action|An immediate claim of success without data|A record of the teacher's intention alone|A fictional plan treated as official evidence
+credit_debt|2|Official reporting resources|An unverified sponsored guide|An unofficial social media post|Results of the classroom quiz
+credit_debt|5|Equal modeled outflow|Equal interest rates and fees|Equal payment timing|Identical written contract terms
+credit_debt|8|Guaranteed score change|The aggregate modeled ratio|The stated example account limits|The modeled account balances
+credit_debt|9|Current verified payoff quote|The amount of the original loan|The balance remembered from last year|The amount on an undated handwritten note
+credit_debt|11|Verified terms and due dates|The layout of the inventory sheet|The number of account names listed|The date an old advertisement was posted
+credit_debt|14|Independently verified contact|The contact provided in an unexpected link|A forwarded credential request|An unsolicited direct-message profile
+credit_debt|15|Known verified provider contact|The sender's newly supplied payment URL|A response containing account login details|A screenshot of the unverified request
+music|5|Musical roles and contrast|Track artwork for each section|The artist's public display name|A list of distribution channels
+music|8|Verified readable copies|A named but empty backup folder|The date a backup was planned|A message promising a later transfer
+music|9|Lead vocal clarity and balance|The waveform's maximum visible height|The mix's playback level alone|The number of effects in the session
+music|14|Asset license and intended use|The stage name displayed on the artwork|The original track's waveform image|The caption in the planned advertisement
+music|15|Master version mismatch|The contributor name already verified|The approved recording file|The completed delivery checklist
+music|16|Confirmed contributor agreement|A spelling guessed from a nickname|The title field in a playlist|A first draft of the uploader's notes
+music|17|Actual file acceptance check|Completion of a draft form|A planned export description|Publication of a teaser announcement
+college_pay|4|Borrowed funds to repay|An award given as gift aid|Compensation earned from a job|The school's posted tuition expense
+college_pay|8|Verify before paying or sharing data|Record the message as a confirmed award|Submit the requested identity documents|Trust the offer based on its stated deadline
+college_pay|13|Outcome for a defined cohort|A promise of every individual's completion|An official decision admitting an applicant|A confirmation of eventual licensure
+college_pay|17|Issuing school's aid office|An anonymous forum comment|The learner's budgeting estimate|An independent course practice question
+autism|2|Authorized educational team|One observation in a classroom|Results of a practice assessment|A guessed clinical explanation
+autism|8|Revise based on learner feedback|Keep the same support despite reported barriers|Conclude the learner cannot meet the objective|Change the goal without assessing the barrier
+autism|10|Learner selects response mode|Teacher chooses a single format without input|Score oral answers more highly by default|Exclude written expression from consideration
+autism|12|Learner and appropriate team|The most senior team member alone|An unrelated student's experience|A promotional resource external to the case
+small_biz_money|2|They repeat periodically|They represent one-time purchase costs|They are variable per sale by definition|They are noncash items by definition
+small_biz_money|8|Expected but uncollected receipt|A completed cash deposit|A confirmed external financing amount|An expense already paid to a vendor
+small_biz_money|12|Dated source document|An estimated transaction description|A generic vendor advertisement|A bank's logo on an unrelated record
+small_biz_money|13|Pending with source noted|Omitted until the review concludes|Recorded as sales without documentation|Recorded as deductible without verification
+small_biz_money|14|Qualified tax or official source|An unverified online calculation|A course quiz answer used as a filing rule|A guess based on the bank transaction label

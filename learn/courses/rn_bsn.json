@@ -1,0 +1,780 @@
+{
+  "id": "rn_bsn",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "health",
+  "division": "original",
+  "title": "RN-to-BSN Bridge Readiness",
+  "tagline": "Explore degree-completion planning, professional reflection and quality improvement for licensed RNs.",
+  "description": "Explore degree-completion planning, professional reflection and quality improvement for licensed RNs. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "objectives": [
+    "Explain bridge comparison and apply the key distinction to a fictional or authorized study example.",
+    "Explain quality improvement literacy and apply the key distinction to a fictional or authorized study example.",
+    "Explain professional portfolio and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "NCSBN — nursing licensure",
+      "https://ncsbn.org/nursing-regulation/licensure.page"
+    ],
+    [
+      "NCSBN — regulatory bodies",
+      "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+    ],
+    [
+      "BLS — registered nurses",
+      "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Bridge comparison",
+      "summary": "A bridge program builds on prior nursing education.",
+      "lessons": [
+        {
+          "title": "Bridge comparison",
+          "objective": "Explain bridge comparison and apply the key distinction to a fictional or authorized study example.",
+          "content": "A bridge program builds on prior nursing education. Compare entry requirements, active licensure conditions, transfer evaluation, attendance expectations and capstone requirements. Obtain a written degree plan; titles alone do not establish credit equivalency or eligibility.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Create a two-program comparison using written policies and identify unresolved questions. The underlying principle is that it maps prior coursework to program requirements. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Create a two-program comparison using written policies and identify unresolved questions. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Create a two-program comparison using written policies and identify unresolved questions.",
+              "answer": "A formal transfer evaluation. It maps prior coursework to program requirements. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What verifies which credits apply?",
+              "choices": [
+                "A formal transfer evaluation",
+                "The cheapest tuition figure alone",
+                "A friend's study plan",
+                "A promotional slogan"
+              ],
+              "answer": 0,
+              "explanation": "A formal transfer evaluation. It maps prior coursework to program requirements.",
+              "whyNot": [
+                [
+                  "The cheapest tuition figure alone",
+                  "Fees and remaining credits affect the total."
+                ],
+                [
+                  "A friend's study plan",
+                  "Individual credits differ."
+                ],
+                [
+                  "A promotional slogan",
+                  "It is not a transcript evaluation."
+                ]
+              ],
+              "category": "Bridge comparison"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Bridge comparison",
+              "A bridge program builds on prior nursing education."
+            ],
+            [
+              "Reasoning",
+              "It maps prior coursework to program requirements."
+            ],
+            [
+              "Application",
+              "Create a two-program comparison using written policies and identify unresolved questions."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Bridge comparison",
+            "It maps prior coursework to program requirements."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Quality improvement literacy",
+      "summary": "A process measure describes whether a planned action occurred; an outcome measure describes what resulted.",
+      "lessons": [
+        {
+          "title": "Quality improvement literacy",
+          "objective": "Explain quality improvement literacy and apply the key distinction to a fictional or authorized study example.",
+          "content": "A process measure describes whether a planned action occurred; an outcome measure describes what resulted. A balancing measure looks for unintended effects. Select a defined population and time interval, collect a baseline and avoid drawing causal conclusions from a single before-and-after observation.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: For a fictional appointment reminder project, choose a process measure, outcome and balancing measure. The underlying principle is that it measures execution of the process. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "For a fictional appointment reminder project, choose a process measure, outcome and balancing measure. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "For a fictional appointment reminder project, choose a process measure, outcome and balancing measure.",
+              "answer": "Percentage of scheduled reminders sent. It measures execution of the process. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which is a process measure for reminders?",
+              "choices": [
+                "The team's enthusiasm",
+                "Patient waiting time after the change",
+                "Percentage of scheduled reminders sent",
+                "Number of appointments attended"
+              ],
+              "answer": 2,
+              "explanation": "Percentage of scheduled reminders sent. It measures execution of the process.",
+              "whyNot": [
+                [
+                  "The team's enthusiasm",
+                  "It is not a defined process measure."
+                ],
+                [
+                  "Patient waiting time after the change",
+                  "That could be a balancing measure."
+                ],
+                [
+                  "Number of appointments attended",
+                  "That is an outcome."
+                ]
+              ],
+              "category": "Quality improvement literacy"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Quality improvement literacy",
+              "A process measure describes whether a planned action occurred; an outcome measure describes what resulted."
+            ],
+            [
+              "Reasoning",
+              "It measures execution of the process."
+            ],
+            [
+              "Application",
+              "For a fictional appointment reminder project, choose a process measure, outcome and balancing measure."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Quality improvement literacy",
+            "It measures execution of the process."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Professional portfolio",
+      "summary": "A portfolio should demonstrate learning using self-authored reflections and permitted, de-identified evidence.",
+      "lessons": [
+        {
+          "title": "Professional portfolio",
+          "objective": "Explain professional portfolio and apply the key distinction to a fictional or authorized study example.",
+          "content": "A portfolio should demonstrate learning using self-authored reflections and permitted, de-identified evidence. Never upload real patient records or information to a personal learning platform. Describe the issue, your authorized role, what you learned and a future learning goal.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Draft a fictional reflection about a communication improvement without patient details. The underlying principle is that it demonstrates learning without exposing records. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Draft a fictional reflection about a communication improvement without patient details. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Draft a fictional reflection about a communication improvement without patient details.",
+              "answer": "A permitted de-identified reflection. It demonstrates learning without exposing records. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What belongs in a study portfolio?",
+              "choices": [
+                "A colleague's work attributed to you",
+                "A permitted de-identified reflection",
+                "A screenshot of a real chart",
+                "A fabricated achievement"
+              ],
+              "answer": 1,
+              "explanation": "A permitted de-identified reflection. It demonstrates learning without exposing records.",
+              "whyNot": [
+                [
+                  "A colleague's work attributed to you",
+                  "That is not your evidence."
+                ],
+                [
+                  "A screenshot of a real chart",
+                  "It may disclose protected information."
+                ],
+                [
+                  "A fabricated achievement",
+                  "It misrepresents competence."
+                ]
+              ],
+              "category": "Professional portfolio"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Professional portfolio",
+              "A portfolio should demonstrate learning using self-authored reflections and permitted, de-identified evidence."
+            ],
+            [
+              "Reasoning",
+              "It demonstrates learning without exposing records."
+            ],
+            [
+              "Application",
+              "Draft a fictional reflection about a communication improvement without patient details."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Professional portfolio",
+            "It demonstrates learning without exposing records."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "An improvement project charter",
+      "lessons": [
+        {
+          "title": "An improvement project charter",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional degree-completion student hopes to compare how quickly two mock administrative requests are processed. Define a project boundary, a measurable outcome and a privacy-safe dataset before collecting information. Keep the educational exercise separate from actual quality-improvement authorization. The student proposes tracking completion time and error corrections rather than measuring time alone. A change might look fast while creating extra staff work. A qualified program supervisor would determine whether a real work-based project may use organizational information.",
+          "example": "A worked decision: Error corrections or rework. It reveals whether speed creates defects.",
+          "apply": "Prepare a one-page fictional improvement charter with purpose, measure, limitation, approval route and review date. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "A student proposes measuring processing speed alone. What companion indicator helps assess quality?",
+              "choices": [
+                "Time spent choosing a project name",
+                "Number of training brochures",
+                "Number of slide colors",
+                "Error corrections or rework"
+              ],
+              "answer": 3,
+              "explanation": "Error corrections or rework. It reveals whether speed creates defects.",
+              "whyNot": [
+                [
+                  "Time spent choosing a project name",
+                  "It does not establish meaningful improvement."
+                ],
+                [
+                  "Number of training brochures",
+                  "That does not measure process results."
+                ],
+                [
+                  "Number of slide colors",
+                  "Presentation design is not workflow quality."
+                ]
+              ],
+              "category": "An improvement project charter"
+            }
+          ],
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Prepare a one-page fictional improvement charter with purpose, measure, limitation, approval route and review date.",
+              "answer": "Error corrections or rework. It reveals whether speed creates defects. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "An improvement project charter"
+            ],
+            [
+              "Key judgment",
+              "Error corrections or rework"
+            ],
+            [
+              "Study task",
+              "Prepare a one-page fictional improvement charter with purpose, measure, limitation, approval route and review date."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "An improvement project charter"
+          ],
+          [
+            "Key judgment",
+            "Error corrections or rework"
+          ],
+          [
+            "Study task",
+            "Prepare a one-page fictional improvement charter with purpose, measure, limitation, approval route and review date."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Turn experience into learning evidence",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Turn experience into learning evidence",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A fictional RN-to-BSN applicant has workplace experience and continuing education. A portfolio can document relevant learning but cannot assume that experience earns academic credit until the institution evaluates it.",
+          "example": "A worked decision: Proposed credit pending institutional review. The college determines credit under its policy.",
+          "apply": "Draft a portfolio index using fictional records and adviser questions. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A fictional RN-to-BSN applicant has workplace experience and continuing education.\n\nHow should potential prior-learning credit be labeled?",
+              "choices": [
+                "Proposed credit pending institutional review.",
+                "Guaranteed credit based on job title.",
+                "Required credit already awarded by experience.",
+                "Transferred credit without an official transcript."
+              ],
+              "answer": 0,
+              "explanation": "Proposed credit pending institutional review. The college determines credit under its policy.",
+              "whyNot": [
+                [
+                  "Guaranteed credit based on job title.",
+                  "Guaranteed credit based on job title. is not supported by the case. The college determines credit under its policy."
+                ],
+                [
+                  "Transferred credit without an official transcript.",
+                  "Transferred credit without an official transcript. is not supported by the case. The college determines credit under its policy."
+                ],
+                [
+                  "Required credit already awarded by experience.",
+                  "Required credit already awarded by experience. is not supported by the case. The college determines credit under its policy."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Draft a portfolio index using fictional records and adviser questions.",
+              "answer": "The college determines credit under its policy. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A fictional RN-to-BSN applicant has workplace experience and continuing education. A portfolio can document relevant learning but cannot assume that experience earns academic credit until the institution evaluates it."
+            ],
+            [
+              "Work product",
+              "Draft a portfolio index using fictional records and adviser questions."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Draft a portfolio index using fictional records and adviser questions."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Plan a small scholarly project",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Plan a small scholarly project",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "An invented improvement project compares a training handout before and after a revision. A student defines the measure, eligible population and privacy boundary before collection, then seeks faculty approval.",
+          "example": "A worked decision: Completions divided by eligible participants. An explicit numerator and denominator support repeatable measurement.",
+          "apply": "Write a one-paragraph project concept with a measure and approval owner. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "An invented improvement project compares a training handout before and after a revision.\n\nWhich definition makes a measure reproducible?",
+              "choices": [
+                "Whether the new handout feels more professional.",
+                "Completions divided by eligible participants.",
+                "How strongly the team likes the revision.",
+                "A general impression of improved engagement."
+              ],
+              "answer": 1,
+              "explanation": "Completions divided by eligible participants. An explicit numerator and denominator support repeatable measurement.",
+              "whyNot": [
+                [
+                  "Whether the new handout feels more professional.",
+                  "Whether the new handout feels more professional. is not supported by the case. An explicit numerator and denominator support repeatable measurement."
+                ],
+                [
+                  "How strongly the team likes the revision.",
+                  "How strongly the team likes the revision. is not supported by the case. An explicit numerator and denominator support repeatable measurement."
+                ],
+                [
+                  "A general impression of improved engagement.",
+                  "A general impression of improved engagement. is not supported by the case. An explicit numerator and denominator support repeatable measurement."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Write a one-paragraph project concept with a measure and approval owner.",
+              "answer": "An explicit numerator and denominator support repeatable measurement. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "An invented improvement project compares a training handout before and after a revision. A student defines the measure, eligible population and privacy boundary before collection, then seeks faculty approval."
+            ],
+            [
+              "Work product",
+              "Write a one-paragraph project concept with a measure and approval owner."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Write a one-paragraph project concept with a measure and approval owner."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "What verifies which credits apply?",
+      "choices": [
+        "A formal transfer evaluation",
+        "The cheapest tuition figure alone",
+        "A friend's study plan",
+        "A promotional slogan"
+      ],
+      "answer": 0,
+      "explanation": "A formal transfer evaluation. It maps prior coursework to program requirements.",
+      "whyNot": [
+        [
+          "The cheapest tuition figure alone",
+          "Fees and remaining credits affect the total."
+        ],
+        [
+          "A friend's study plan",
+          "Individual credits differ."
+        ],
+        [
+          "A promotional slogan",
+          "It is not a transcript evaluation."
+        ]
+      ],
+      "category": "Bridge comparison"
+    },
+    {
+      "q": "Which is a process measure for reminders?",
+      "choices": [
+        "The team's enthusiasm",
+        "Patient waiting time after the change",
+        "Percentage of scheduled reminders sent",
+        "Number of appointments attended"
+      ],
+      "answer": 2,
+      "explanation": "Percentage of scheduled reminders sent. It measures execution of the process.",
+      "whyNot": [
+        [
+          "The team's enthusiasm",
+          "It is not a defined process measure."
+        ],
+        [
+          "Patient waiting time after the change",
+          "That could be a balancing measure."
+        ],
+        [
+          "Number of appointments attended",
+          "That is an outcome."
+        ]
+      ],
+      "category": "Quality improvement literacy"
+    },
+    {
+      "q": "What belongs in a study portfolio?",
+      "choices": [
+        "A colleague's work attributed to you",
+        "A permitted de-identified reflection",
+        "A screenshot of a real chart",
+        "A fabricated achievement"
+      ],
+      "answer": 1,
+      "explanation": "A permitted de-identified reflection. It demonstrates learning without exposing records.",
+      "whyNot": [
+        [
+          "A colleague's work attributed to you",
+          "That is not your evidence."
+        ],
+        [
+          "A screenshot of a real chart",
+          "It may disclose protected information."
+        ],
+        [
+          "A fabricated achievement",
+          "It misrepresents competence."
+        ]
+      ],
+      "category": "Professional portfolio"
+    },
+    {
+      "q": "A student proposes measuring processing speed alone. What companion indicator helps assess quality?",
+      "choices": [
+        "Time spent choosing a project name",
+        "Number of training brochures",
+        "Number of slide colors",
+        "Error corrections or rework"
+      ],
+      "answer": 3,
+      "explanation": "Error corrections or rework. It reveals whether speed creates defects.",
+      "whyNot": [
+        [
+          "Time spent choosing a project name",
+          "It does not establish meaningful improvement."
+        ],
+        [
+          "Number of training brochures",
+          "That does not measure process results."
+        ],
+        [
+          "Number of slide colors",
+          "Presentation design is not workflow quality."
+        ]
+      ],
+      "category": "An improvement project charter"
+    },
+    {
+      "q": "A fictional RN-to-BSN applicant has workplace experience and continuing education.\n\nHow should potential prior-learning credit be labeled?",
+      "choices": [
+        "Proposed credit pending institutional review.",
+        "Guaranteed credit based on job title.",
+        "Required credit already awarded by experience.",
+        "Transferred credit without an official transcript."
+      ],
+      "answer": 0,
+      "explanation": "Proposed credit pending institutional review. The college determines credit under its policy.",
+      "whyNot": [
+        [
+          "Guaranteed credit based on job title.",
+          "Guaranteed credit based on job title. is not supported by the case. The college determines credit under its policy."
+        ],
+        [
+          "Transferred credit without an official transcript.",
+          "Transferred credit without an official transcript. is not supported by the case. The college determines credit under its policy."
+        ],
+        [
+          "Required credit already awarded by experience.",
+          "Required credit already awarded by experience. is not supported by the case. The college determines credit under its policy."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "An invented improvement project compares a training handout before and after a revision.\n\nWhich definition makes a measure reproducible?",
+      "choices": [
+        "Whether the new handout feels more professional.",
+        "Completions divided by eligible participants.",
+        "How strongly the team likes the revision.",
+        "A general impression of improved engagement."
+      ],
+      "answer": 1,
+      "explanation": "Completions divided by eligible participants. An explicit numerator and denominator support repeatable measurement.",
+      "whyNot": [
+        [
+          "Whether the new handout feels more professional.",
+          "Whether the new handout feels more professional. is not supported by the case. An explicit numerator and denominator support repeatable measurement."
+        ],
+        [
+          "How strongly the team likes the revision.",
+          "How strongly the team likes the revision. is not supported by the case. An explicit numerator and denominator support repeatable measurement."
+        ],
+        [
+          "A general impression of improved engagement.",
+          "A general impression of improved engagement. is not supported by the case. An explicit numerator and denominator support repeatable measurement."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

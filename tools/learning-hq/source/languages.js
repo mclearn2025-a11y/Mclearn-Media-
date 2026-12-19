@@ -91,20 +91,26 @@ let lgVoices = [];
 const lgLoadVoices = () => { try { lgVoices = speechSynthesis.getVoices() || []; } catch (_) { lgVoices = []; } };
 if ('speechSynthesis' in window) { lgLoadVoices(); try { speechSynthesis.addEventListener('voiceschanged', lgLoadVoices); } catch (_) {} }
 function lgVoice(id){
-  const m = lgMeta(id); if (!m) return null; if (!lgVoices.length) lgLoadVoices();
-  const s = lgStore(), pick = s.voice && s.voice[id] && lgVoices.find(v => v.voiceURI === s.voice[id]); if (pick) return pick;
-  for (const code of m.voice) { const v = lgVoices.find(x => x.lang && x.lang.replace('_', '-').toLowerCase() === code.toLowerCase()) || lgVoices.find(x => x.lang && x.lang.replace('_', '-').toLowerCase().startsWith(code.toLowerCase())); if (v) return v; }
-  return null;
+  const m=lgMeta(id);if(!m)return null;
+  const s=lgStore(),pick=s.voice&&s.voice[id];
+  for(const code of m.voice){const v=resolveVoice(code,pick||S.voice);if(v)return v;}return null;
 }
+function lgVoiceChoices(id){
+  const m=lgMeta(id), s=lgStore(), pick=(s.voice&&s.voice[id])||'';
+  const vs=voiceList().filter(v=>m.voice.some(code=>voiceBase(code)===voiceBase(v.lang)));
+  return opt('',pick,lt('Use app voice','Usar voz de la app'))+opt(DEVICE_VOICE,pick,lt('Device default','Voz del dispositivo'))+(pick&&pick!==DEVICE_VOICE&&!vs.some(v=>v.voiceURI===pick)?opt(pick,pick,lt('Saved voice (unavailable)','Voz guardada (no disponible)')):'')+vs.map(v=>opt(v.voiceURI,pick,v.name+' ('+v.lang+')')).join('');
+}
+function lgRefreshVoices(){document.querySelectorAll('[data-act=lgPickVoice]').forEach(x=>{if(document.activeElement!==x)x.innerHTML=lgVoiceChoices(x.dataset.id);});}
+A.lgPickVoice=b=>{const s=lgStore();s.voice=s.voice||{};s.voice[b.dataset.id]=b.value;save();};
 const lgCanSpeak = () => 'speechSynthesis' in window;
 function lgSay(id, text, slow, done){
+  if (!soundOn()) {requireSound();return;}
   if (!lgCanSpeak()) { toast(lt('This device cannot read text aloud.', 'Este dispositivo no puede leer texto en voz alta.')); return; }
-  try { speechSynthesis.cancel(); } catch (_) {}
+  startVoiceChannel();
   const u = new SpeechSynthesisUtterance(lgAlts(text).join('. ')), v = lgVoice(id), m = lgMeta(id);
-  u.lang = v ? v.lang : m.voice[0]; if (v) u.voice = v;
-  u.rate = (slow ? .62 : .95) * Math.max(.75, Math.min(1.5, +S.speechRate || 1));
+  speechConfig(u, v ? v.lang : m.voice[0], (slow ? .62 : .95) * Math.max(.75, Math.min(1.5, +S.speechRate || 1)),v?v.voiceURI:S.voice);
   if (done) u.onend = done;
-  speechSynthesis.speak(u);
+  speechPlay(u);
 }
 
 /* ---------- Speaking checks ---------- */
@@ -147,7 +153,7 @@ function lgRecord(id, text, out){
     const chunks = [], mr = lgMR = new MediaRecorder(st);
     mr.ondataavailable = e => chunks.push(e.data);
     mr.onstop = () => { st.getTracks().forEach(t => t.stop()); const url = URL.createObjectURL(new Blob(chunks, {type:mr.mimeType || 'audio/webm'})); lgC(id).spoke++; save();
-      if (box) { box.innerHTML = `<span class="lg-heard ok">${lt('Compare: the model, then you.', 'Compara: el modelo y luego tú.')}</span> <button class="btn sm quiet" data-act="lgSay" data-t="${esc(text)}">${ico('speaker')} ${lt('Model', 'Modelo')}</button> <audio controls src="${url}"></audio>`; } };
+      if (box) { box.innerHTML = `<span class="lg-heard ok">${lt('Compare: the model, then you.', 'Compara: el modelo y luego tú.')}</span> <button class="btn sm quiet" data-act="lgSay" data-t="${esc(text)}">${ico('speaker')} ${lt('Model', 'Modelo')}</button> <audio controls ${soundOn()?'':'muted data-hq-sound-muted="1"'} src="${url}"></audio>`; } };
     if (box) box.innerHTML = `<span class="lg-live">${ico('mic')} ${lt('Recording for 4 seconds… say it now.', 'Grabando 4 segundos… dilo ahora.')}</span>`;
     mr.start(); setTimeout(() => { if (mr.state !== 'inactive') mr.stop(); }, 4000);
   }, () => { if (box) box.innerHTML = `<span class="lg-heard bad">${lt('The microphone is blocked. Allow it in your browser settings, or just say it out loud.', 'El micrófono está bloqueado. Permítelo en tu navegador, o solo dilo en voz alta.')}</span>`; });
@@ -223,6 +229,7 @@ function lgHome(d, m){
     <div class="row">${nx ? `<a class="btn st-big" href="#lang/${id}/${nx.id}">${ico('play')}<span>${Object.keys(c.done).length ? lt('Continue', 'Continuar') : lt('Start lesson 1', 'Empezar la lección 1')}</span></a><span class="small muted">${esc(lgM(nx.title))}</span>` : `<a class="btn st-big" href="#lang/${id}/final">${ico('trophy')}<span>${lt('Take the final test', 'Hacer el examen final')}</span></a>`}</div></div>
     ${typeof ring === 'function' ? ring(p, lt(`${p}% of lessons done`, `${p}% de las lecciones hechas`)) : meter(p)}</header>
   ${lgCanSpeak() && !voice ? `<p class="note small">${lt(`No ${lgN(m)} voice was found on this device yet, so listening may use a different accent or stay silent. Add a ${lgN(m)} voice in your device's speech settings, then reopen this page.`, `Aún no hay una voz en ${lgN(m).toLowerCase()} en este dispositivo, así que el audio puede sonar con otro acento o no sonar. Agrega una voz en ${lgN(m).toLowerCase()} en los ajustes de voz del dispositivo y vuelve a abrir esta página.`)}</p>` : ''}
+  ${lgCanSpeak()?`<div class="row lg-tools"><label for="lg-voice">${lt("Practice voice","Voz de práctica")}</label><select id="lg-voice" data-act="lgPickVoice" data-id="${esc(id)}">${lgVoiceChoices(id)}</select></div>`:""}
   <div class="row lg-tools"><a class="btn quiet" href="#lang/${id}/review"${misses ? '' : ' aria-disabled="true"'}>${ico('retry')} ${lt('Review my words', 'Repasar mis palabras')}${misses ? ` <span class="lg-badge">${misses}</span>` : ''}</a><a class="btn quiet" href="#lang/${id}/final">${ico('trophy')} ${lt('Final test', 'Examen final')}${c.tests.final != null ? ` <span class="lg-badge">${c.tests.final}%</span>` : ''}</a>${c.spoke ? `<span class="small muted">${ico('mic')} ${lt(`${c.spoke} phrases spoken`, `${c.spoke} frases dichas`)}</span>` : ''}</div>
   ${d.units.map((u, ui) => { const ud = u.lessons.filter(l => c.done[l.id] != null).length, t = c.tests[u.id];
     return `<section class="band lg-unit" aria-labelledby="lgu${ui}"><div class="lg-uh"><h2 id="lgu${ui}" class="h3"><span class="lg-num" aria-hidden="true">${ui + 1}</span> ${esc(lgM(u.title))}</h2><span class="tiny muted">${esc(u.cefr)} · ${ud}/${u.lessons.length}</span></div>
@@ -264,8 +271,8 @@ A.lgMe = b => { LS.me = b.dataset.w; redraw(); };
 A.lgSay = b => lgSay(lgStore().target, b.dataset.t, false);
 A.lgSlow = b => lgSay(lgStore().target, b.dataset.t, true);
 A.lgMic = b => lgSpeak(lgStore().target, b.dataset.t, b.dataset.out);
-A.lgPlayAll = () => { const id = lgStore().target, d = LGD[id], l = d && lgLessons(d).find(x => x.id === LS.lesson); if (!l) return; let k = 0;
-  const one = () => { document.querySelectorAll('.lg-line.now').forEach(x => x.classList.remove('now')); if (k >= l.dialog.length || !location.hash.includes(l.id)) return; const li = document.querySelector(`[data-line="${k}"]`); if (li) li.classList.add('now'); lgSay(id, l.dialog[k][1], false, () => { k++; setTimeout(one, 350); }); };
+A.lgPlayAll = () => { if(!requireSound())return;const epoch=soundEpoch;const id = lgStore().target, d = LGD[id], l = d && lgLessons(d).find(x => x.id === LS.lesson); if (!l) return; let k = 0;
+  const one = () => { document.querySelectorAll('.lg-line.now').forEach(x => x.classList.remove('now')); if (!soundOn()||epoch!==soundEpoch||k >= l.dialog.length || !location.hash.includes(l.id)) return; const li = document.querySelector(`[data-line="${k}"]`); if (li) li.classList.add('now'); lgSay(id, l.dialog[k][1], false, () => { k++; setTimeout(one, 350); }); };
   one(); };
 
 /* ---------- Questions (lesson practice, unit checks, final test, review) ---------- */

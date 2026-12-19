@@ -116,7 +116,49 @@ const COURSE_VERSIONS = {
   carpentry:1,
   cna:1,
   civil_service:1,
-  medterm:1
+  medterm:1,
+  adn:1,
+  automotive:1,
+  billing_coding:1,
+  biomed_tech:1,
+  bloodborne:1,
+  bsn:1,
+  cloud_foundations:1,
+  community_health:1,
+  cybersecurity:1,
+  data_analytics:1,
+  database:1,
+  dental_assistant:1,
+  ekg:1,
+  ems:1,
+  health_admin:1,
+  hipaa:1,
+  home_health:1,
+  imaging:1,
+  industrial:1,
+  it_support:1,
+  lab_tech:1,
+  long_term_care:1,
+  lpn:1,
+  medical_assistant:1,
+  mental_health:1,
+  networking:1,
+  ot:1,
+  patient_care_tech:1,
+  patient_rights:1,
+  patient_safety:1,
+  pharmacy_tech:1,
+  phlebotomy:1,
+  project_management:1,
+  pt:1,
+  respiratory:1,
+  rn:1,
+  rn_bsn:1,
+  sterile_processing:1,
+  surgical_tech:1,
+  utility:1,
+  web_dev:1,
+  welding:1
 };
 const FULL = Object.fromEntries(Object.keys(COURSE_VERSIONS).filter(id => CATALOG[id]).map(id => [id, {file:CATALOG[id].file, version:COURSE_VERSIONS[id], lessons:CATALOG[id].lessons, questions:CATALOG[id].questions}]));
 const loading = {};
@@ -137,6 +179,7 @@ function applyFull(c, d){
   c.written = d.written || null;
   c.writtenIntro = d.writtenIntro || null;
   c.reviewStatus = d.reviewStatus || c.reviewStatus;
+  c.extension = d.extension || null; c.translationCoverage = d.translationCoverage || null;
   c.reviewed = d.reviewed || c.reviewed;
   c.projects = d.units.flatMap(u => u.lessons.filter(l => l.apply).map(l => ({title:l.title, prompt:l.apply})));
   c.examples = [];
@@ -193,7 +236,7 @@ const VERIFY_STEPS = [
 /* ===================== State ===================== */
 function fresh(){
   return {version:2, name:'', since:new Date().toISOString(), progress:{}, completedLessons:[], lessonDates:{}, questionAttempts:0, correctAnswers:0,
-    estimatedMinutes:0, goals:[], notes:[], lessonNotes:{}, lastCourse:null, theme:'system', textSize:'device', speechRate:1, voice:'', keepAwake:true, vibrate:true, activity:[], interests:[], path:null,
+    estimatedMinutes:0, goals:[], notes:[], lessonNotes:{}, lastCourse:null, theme:'system', textSize:'device', speechRate:1, voice:'', soundEnabled:false, keepAwake:true, vibrate:true, activity:[], interests:[], path:null,
     practiceHistory:[], qLast:{}, projects:[], lastBackup:null, courseVersion:{}, examHistory:[], plan:{}, examLive:null,
     srs:{}, examDate:{}, passScore:{}, diag:{}, conf:[], errs:{}, requests:[], tdChecked:{}, reviewDays:[], recall:{},
     regionalPlan:{regionType:'us_state', jurisdictionName:'', targetCredential:'', localBenchmark:'', bundledCourses:[], checked:{}}};
@@ -211,7 +254,7 @@ function normalize(p){
   if (!['light','dark','system'].includes(o.theme)) o.theme = 'system';
   if (!['device','large','xlarge'].includes(o.textSize)) o.textSize = 'device';
   o.speechRate = [0.75, 1, 1.25, 1.5, 1.75].includes(+o.speechRate) ? +o.speechRate : 1;
-  o.voice = typeof o.voice === 'string' ? o.voice : ''; o.keepAwake = o.keepAwake !== false; o.vibrate = o.vibrate !== false;
+  o.voice = typeof o.voice === 'string' ? o.voice : ''; o.soundEnabled = o.soundEnabled === true; o.keepAwake = o.keepAwake !== false; o.vibrate = o.vibrate !== false;
   o.name = String(o.name || '').slice(0, 40);
   o.version = 2;
   return o;
@@ -271,8 +314,8 @@ const psgBody = t => t.split(/\n\s*\n/).map(b => { if (/^\s*%chart/.test(b)) ret
   flush(); return out.join(''); }).join('');
 const psg = (c, q) => { const x = q && q.p && c && c.passages && c.passages[q.p]; return (x ? `<details class="passage" open><summary>${esc(x.title)}</summary><div class="psgtext" tabindex="0">${psgBody(x.text)}</div></details>` : '') + (q && q.audio ? audioBox(q.audio) : ''); };
 /* Listening items (q.audio): played with the device's read-aloud voice; the transcript is there for anyone who can't use audio. */
-const audioBox = t => `<div class="passage listen"><div class="row" style="align-items:center;padding:10px 14px">${'speechSynthesis' in window ? `<button class="btn" data-act="playAudio" data-a="${esc(t)}">▶ Play the recording</button><span class="small muted">Listen first, then answer. You can play it again.</span>` : `<span class="small">This device can't play the recording. Read the transcript below.</span>`}</div>
-  <details style="padding:0 14px 10px"${'speechSynthesis' in window ? '' : ' open'}><summary class="small">Show the transcript</summary><div class="psgtext">${t.split(/(?=\b(?:Teacher|Student(?: \d)?|Parent|Colleague|Counselor|Speaker):)/).map(l => `<p>${esc(l.trim())}</p>`).join('')}</div></details></div>`;
+const audioBox = t => `<div class="passage listen"><div class="row" style="align-items:center;padding:10px 14px">${'speechSynthesis' in window ? `<button class="btn" data-act="playAudio" data-a="${esc(t)}">▶ Play the recording</button><span class="small muted">Listen first, then answer, or use the transcript with sound off.</span>` : `<span class="small">This device can't play the recording. Read the transcript below.</span>`}</div>
+  <details style="padding:0 14px 10px"${DEV.speech && soundOn() ? '' : ' open'}><summary class="small">Show the transcript</summary><div class="psgtext">${t.split(/(?=\b(?:Teacher|Student(?: \d)?|Parent|Colleague|Counselor|Speaker):)/).map(l => `<p>${esc(l.trim())}</p>`).join('')}</div></details></div>`;
 /* Keep the questions of one passage together and in order, wherever the set landed. */
 const keepSets = (list, c) => { const seen = {}, out = []; list.forEach(x => { const p = c.questions[x.qi].p; if (!p) out.push(x); else if (!seen[p]) { seen[p] = list.filter(y => c.questions[y.qi].p === p).sort((a, b) => c.questions[a.qi].pn - c.questions[b.qi].pn); out.push(...seen[p]); } }); return out; };
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
@@ -372,7 +415,7 @@ const HQ = `<svg viewBox="0 0 420 260" role="img" aria-label="Drawing of the McL
 function card(c){
   const p = cpct(c), st = prog(c.id).started;
   return `<article class="card"><div>${divTag(c)}<span class="tag">${esc(c.category)}</span></div>
-  <h3>${esc(c.title)}</h3><p>${esc(c.tagline || c.description)}</p>${FULL[c.id] ? '<span class="tag orig">Complete course</span>' + statusBadge(c) : ''}${meter(p)}
+  <h3>${esc(c.title)}</h3><p>${esc(c.tagline || c.description)}</p>${FULL[c.id] ? '<span class="tag orig">' + (c.format === 'career-primer' ? 'Career foundation' : 'Extended course') + '</span>' + statusBadge(c) : ''}${meter(p)}
   <div class="meta"><span>${nLessons(c)} lessons · ${nQuestions(c)} questions</span><span>${p}%</span></div>
   <a class="btn ${st ? '' : 'quiet'}" href="#course-${c.slug}" aria-label="${isDone(c) ? 'Review course' : st ? 'Continue' : 'View course'}: ${esc(c.title)}">${isDone(c) ? 'Review course' : st ? 'Continue' : 'View course'}</a></article>`;
 }
@@ -465,14 +508,14 @@ V.course = c => {
     <h1 tabindex="-1">${esc(c.title)}</h1><p>${esc(c.description)}</p>
     <h3>You will be able to</h3><ul>${c.objectives.map(o => `<li>${esc(o)}</li>`).join('')}</ul>
     <div class="row" style="margin-top:14px">${n === null ? `<a class="btn" href="#practice-${c.slug}">Practice this course</a>` : `<a class="btn" href="#lesson-${c.slug}-${n}">${p.started ? 'Continue with lesson ' + (n + 1) : 'Start lesson 1'}</a>`}
-    <button class="btn quiet" data-act="startSet" data-k="${c.slug}">Practice all ${c.questions.length}</button><button class="btn quiet" data-act="startSet" data-k="${c.slug}" data-n="5">Quick 5</button>${miss ? `<button class="btn ghost" data-act="practiceMissed" data-c="${c.slug}">Retry ${miss} missed</button>` : ''}</div></div>
+    <button class="btn quiet" data-act="startSet" data-k="${c.slug}">Practice all ${c.questions.length}</button><button class="btn quiet" data-act="startSet" data-k="${c.slug}" data-n="${Math.min(5,c.questions.length)}">Quick ${Math.min(5,c.questions.length)}</button>${miss ? `<button class="btn ghost" data-act="practiceMissed" data-c="${c.slug}">Retry ${miss} missed</button>` : ''}</div></div>
     <dl class="facts"><div><dt>Progress</dt><dd>${cpct(c)}%${meter(cpct(c))}</dd></div>
       <div><dt>Lessons</dt><dd>${p.completed.length} of ${nLessons(c)}</dd></div>
       <div><dt>Reading time</dt><dd>about ${c.readMin} min</dd></div>
       <div><dt>Practice questions</dt><dd>${c.questions.length}</dd></div>
       <div><dt>Best practice score</dt><dd>${best === null ? 'Not yet' : best + '%'}</dd></div>
       <div><dt>Level</dt><dd>${esc(c.level)}</dd></div>
-      <div><dt>Last checked</dt><dd>${esc(fmtDate(c.reviewed + 'T12:00'))}</dd></div></dl></div>
+      <div><dt>Recorded source date</dt><dd>${esc(fmtDate(c.reviewed + 'T12:00'))}</dd></div></dl></div>
   <div class="capgrid">
     <button class="cap" data-act="jump" data-id="lessons"><b>Teach me</b><span>${nLessons(c)} guided lessons</span></button>
     <button class="cap" data-act="jump" data-id="examples"><b>Show me</b><span>${c.full ? 'A worked example in every lesson' : c.examples.length ? c.examples.length + ' worked examples' : 'Coming in the next content update'}</span></button>
@@ -500,7 +543,7 @@ V.course = c => {
     <h3>What completion means</h3><p>${acad ? `Completing this program means you recorded every lesson as finished on this device. It is a personal study record. It is not an official score, license, certification, endorsement or academic credit, and McLearn Media is not affiliated with ${esc(c.publisher || 'the test publisher')}.` : 'Completing this course means you recorded every lesson as finished and can show your applied projects in your portfolio. It is a personal learning record from McLearn Media, not a certification, license or academic credit.'}</p>
     ${c.crosswalk ? crosswalkView(c) : c.blueprint ? `<h3>How this course maps to the test</h3><p class="muted small">${esc(c.outline || '')}</p><table class="stack"><thead><tr><th>Official content category</th><th class="num">Share of the test</th><th>Units here</th></tr></thead><tbody>
     ${c.blueprint.map(b => `<tr><td>${esc(b.category)}</td><td class="num" data-l="Share of the test">${esc(b.share)}</td><td data-l="Units here">${esc(b.units)}</td></tr>`).join('')}</tbody></table>` : ''}
-    <h3>Content status</h3><p>${esc(c.reviewStatus)}</p><p class="small"><b>Last checked against official sources:</b> ${esc(fmtDate(c.reviewed + 'T12:00'))}.</p>
+    <h3>Content status</h3><p>${esc(c.reviewStatus)}</p><p class="small"><b>Recorded source snapshot (not independent review):</b> ${esc(fmtDate(c.reviewed + 'T12:00'))}.</p>
     <h3>Sources and official information</h3>${c.refs.length ? `<ul>${c.refs.map(([t, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener">${esc(t)}</a></li>`).join('')}</ul>` : '<p class="muted">Sources will be added during content review.</p>'}
   </section>`;
 };
@@ -733,7 +776,7 @@ V.notFound = h => {
     <div class="row"><a class="btn" href="#home">Go to Home</a><a class="btn quiet" href="#explore">Browse all courses</a></div></section>`;
 };
 function renderScreen(){
-  const h = decodeURIComponent(location.hash.slice(1)) || 'home';
+  let h; try { h = decodeURIComponent(location.hash.slice(1)) || 'home'; } catch (_) { h = location.hash.slice(1) || 'home'; }
   let html, nav = h, title;
   let m;
   if (V[h] && !['course','lesson','practice'].includes(h)) { html = V[h](); }
@@ -741,7 +784,7 @@ function renderScreen(){
   else if ((m = [0, courseRoute(h)]) && m[1] && bySlug(m[1]) && FULL[bySlug(m[1]).id] && !bySlug(m[1]).full) {
     const c = bySlug(m[1]); nav = c.division; title = c.title;
     html = `<div class="band"><h1 tabindex="-1">${esc(c.title)}</h1><p class="muted" role="status">Opening the full course…</p>${meter(40)}</div>`;
-    const p = ensureFull(c); if (p) p.then(() => render(), () => { $('#main').innerHTML = `<div class="band"><h1 tabindex="-1">${esc(c.title)}</h1><p class="note">This course could not be loaded. Check your connection and try again.</p><div class="row"><button class="btn" onclick="location.reload()">Try again</button><a class="btn quiet" href="#explore">Back to courses</a></div></div>`; });
+    const requestedHash = location.hash; const p = ensureFull(c); if (p) p.then(() => { if (location.hash === requestedHash) render(); }, () => { if (location.hash !== requestedHash) return; $('#main').innerHTML = `<div class="band"><h1 tabindex="-1">${esc(c.title)}</h1><p class="note">This course could not be loaded. Check your connection and try again.</p><div class="row"><button class="btn" onclick="location.reload()">Try again</button><a class="btn quiet" href="#explore">Back to courses</a></div></div>`; });
   }
   else if ((m = h.match(/^course-(.+)$/)) && bySlug(m[1])) { const c = bySlug(m[1]); html = V.course(c); nav = c.division; title = c.title; }
   else if ((m = h.match(/^lesson-(.+)-(\d+)$/)) && bySlug(m[1]) && bySlug(m[1]).lessons[+m[2]]) { const c = bySlug(m[1]); startCourse(c); html = V.lesson(c, +m[2]); nav = c.division; title = c.title; }
@@ -781,7 +824,7 @@ document.addEventListener('keydown', e => { if (e.key !== 'Tab') return; const d
 function applyTheme(){
   const dark = S.theme === 'dark' || (S.theme === 'system' && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
   document.documentElement.dataset.theme = dark ? 'dark' : 'light';
-  const mc = document.querySelector('meta[name=theme-color]'); if (mc) mc.content = dark ? '#141210' : '#f6f1e8';
+  const mc = document.querySelector('meta[name=theme-color]'); if (mc) mc.content = dark ? '#0e1a23' : '#f4f6f7';
 }
 function closeMenu(){ $('#side').classList.remove('open'); $('#scrim').classList.remove('open'); $('#menuBtn').setAttribute('aria-expanded', 'false'); }
 
@@ -792,7 +835,7 @@ function restoreFrom(text){
   let parsed; try { parsed = JSON.parse(text); } catch (e) { toast('That is not valid backup text.'); return; }
   const d = parsed && (parsed.data || parsed);
   if (!d || typeof d !== 'object' || typeof d.progress !== 'object' || !Array.isArray(d.completedLessons)) { toast('This does not look like a McLearn learning backup.'); return; }
-  ask('Restoring replaces the progress saved in this browser.', () => { S = normalize(d); save(); applyTheme(); applyTextSize(); redraw(); toast('Backup restored.'); }, 'Restore backup');
+  ask('Restoring replaces the progress saved in this browser.', () => { S = normalize(retainDeviceAudio(d)); save(); applyTheme(); applyTextSize(); redraw(); toast('Backup restored.'); }, 'Restore backup');
 }
 
 /* ===================== Actions ===================== */
@@ -863,7 +906,7 @@ const A = {
   exportCatalog(){ const blob = new Blob([catalogJSON()], {type:'application/json'}), url = URL.createObjectURL(blob), a = document.createElement('a'); a.href = url; a.download = `mclearn-course-content-${localDay()}.json`; document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 1000); toast('Course file created. If nothing downloaded, use Copy course content.'); },
   copyCatalog(){ copy(catalogJSON(), 'Course content copied.'); },
   restoreText(){ const t = $('#rtxt').value.trim(); if (!t) { toast('Paste your backup text first.'); return; } restoreFrom(t); },
-  reset(){ ask('This erases all progress, goals, notes and projects in this browser. Download a backup first if you might want them.', () => { const th = S.theme; S = fresh(); S.theme = th; P = null; save(); location.hash = 'home'; redraw(); toast('Everything was erased.'); }, 'Erase everything'); }
+  reset(){ ask('This erases all progress, goals, notes and projects in this browser. Download a backup first if you might want them.', () => { const th = S.theme; startVoiceChannel(); soundEpoch++; S = fresh(); S.theme = th; P = null; save(); location.hash = 'home'; redraw(); toast('Everything was erased.'); }, 'Erase everything'); }
 };
 function copy(text, msg, after){
   const fallback = () => { const t = $('#bk') || document.createElement('textarea'); t.value = text; t.classList.remove('sr'); t.removeAttribute('aria-hidden'); t.style.minHeight = '160px'; if (!t.parentNode) $('#main').appendChild(t); t.focus(); t.select(); toast('Select all and copy the text in the box.'); };

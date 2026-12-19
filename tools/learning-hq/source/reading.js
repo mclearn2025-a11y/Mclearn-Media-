@@ -100,18 +100,16 @@ function rrBtn(){ const b = $('#rrPlay'); if (b) b.innerHTML = `${ico(RRS.speaki
 function rrSay(i){
   const ps = [...document.querySelectorAll('.rr-text [data-rrp]')];
   document.querySelectorAll('.rr-text .rr-now').forEach(p => p.classList.remove('rr-now'));
-  if (!RRS.speaking || i >= ps.length) { rrStop(); return; }
+  if (!RRS.speaking || !soundOn() || i >= ps.length) { rrStop(); return; }
   const p = ps[i]; RRS.at = i; p.classList.add('rr-now'); p.scrollIntoView({block:'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
-  const u = new SpeechSynthesisUtterance(p.textContent), v = S.voice && speechSynthesis.getVoices().find(x => x.voiceURI === S.voice);
-  if (v && /^en/i.test(v.lang)) { u.voice = v; u.lang = v.lang; } else u.lang = 'en-US';
-  u.rate = Math.max(.6, Math.min(1.6, +S.speechRate || 1)) * .95;
+  const u=speechConfig(new SpeechSynthesisUtterance(p.textContent), 'en-US', +S.speechRate||1);
   u.onend = () => { if (RRS.speaking && !RRS.paused && RRS.at === i) rrSay(i + 1); };
-  speechSynthesis.speak(u);
+  if(!speechPlay(u))rrStop();
 }
-A.rrListen = () => { if (!('speechSynthesis' in window)) return;
+A.rrListen = () => { if (!DEV.speech || !requireSound()) return;
   if (RRS.speaking && !RRS.paused) { RRS.paused = true; speechSynthesis.pause(); rrBtn(); return; }
   if (RRS.paused) { RRS.paused = false; speechSynthesis.resume(); rrBtn(); return; }
-  speechSynthesis.cancel(); RRS.speaking = true; rrBtn(); rrSay(0); };
+  startVoiceChannel(); RRS.speaking = true; rrBtn(); rrSay(0); };
 A.rrStopBtn = () => rrStop();
 addEventListener('hashchange', () => { if (RRS.speaking && !/^#read\//.test(location.hash)) rrStop(); });
 

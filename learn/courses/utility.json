@@ -1,0 +1,752 @@
+{
+  "id": "utility",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "trades",
+  "division": "original",
+  "title": "Water, Utilities and Infrastructure Foundations",
+  "tagline": "Study public infrastructure systems, record quality and operator qualification pathways.",
+  "description": "Study public infrastructure systems, record quality and operator qualification pathways. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally.",
+  "objectives": [
+    "Explain infrastructure map and apply the key distinction to a fictional or authorized study example.",
+    "Explain measurement and records and apply the key distinction to a fictional or authorized study example.",
+    "Explain operator pathways and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "U.S. Department of Labor — apprenticeship finder",
+      "https://www.apprenticeship.gov/apprenticeship-job-finder"
+    ],
+    [
+      "U.S. Department of Labor — career seekers",
+      "https://www.apprenticeship.gov/career-seekers"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Infrastructure map",
+      "summary": "Water and wastewater systems use different functions to deliver service and manage waste.",
+      "lessons": [
+        {
+          "title": "Infrastructure map",
+          "objective": "Explain infrastructure map and apply the key distinction to a fictional or authorized study example.",
+          "content": "Water and wastewater systems use different functions to deliver service and manage waste. Public infrastructure relies on monitoring, maintenance and documented quality controls. Operations must follow site procedures, permits and trained personnel. This course does not authorize operation or chemical adjustments.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Draw a high-level fictional flow of water delivery and wastewater collection with no operating settings. The underlying principle is that the systems are not interchangeable. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Draw a high-level fictional flow of water delivery and wastewater collection with no operating settings. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Draw a high-level fictional flow of water delivery and wastewater collection with no operating settings.",
+              "answer": "Different purposes and procedures. The systems are not interchangeable. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why distinguish water and wastewater functions?",
+              "choices": [
+                "Different purposes and procedures",
+                "The operator's license is unnecessary",
+                "The flow diagram authorizes operation",
+                "They use exactly the same process everywhere"
+              ],
+              "answer": 0,
+              "explanation": "Different purposes and procedures. The systems are not interchangeable.",
+              "whyNot": [
+                [
+                  "The operator's license is unnecessary",
+                  "Requirements can apply."
+                ],
+                [
+                  "The flow diagram authorizes operation",
+                  "It is only conceptual."
+                ],
+                [
+                  "They use exactly the same process everywhere",
+                  "Facilities vary."
+                ]
+              ],
+              "category": "Infrastructure map"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Infrastructure map",
+              "Water and wastewater systems use different functions to deliver service and manage waste."
+            ],
+            [
+              "Reasoning",
+              "The systems are not interchangeable."
+            ],
+            [
+              "Application",
+              "Draw a high-level fictional flow of water delivery and wastewater collection with no operating settings."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Infrastructure map",
+            "The systems are not interchangeable."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Measurement and records",
+      "summary": "An operator log needs units, time, source and record status.",
+      "lessons": [
+        {
+          "title": "Measurement and records",
+          "objective": "Explain measurement and records and apply the key distinction to a fictional or authorized study example.",
+          "content": "An operator log needs units, time, source and record status. A limit is a specified acceptance criterion; a trend is a pattern across measurements. A single fictional number without units or context cannot establish compliance. Escalation follows authorized procedures.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Review a synthetic log with missing units and identify what must be clarified. The underlying principle is that these allow interpretation and traceability. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Review a synthetic log with missing units and identify what must be clarified. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Review a synthetic log with missing units and identify what must be clarified.",
+              "answer": "The value, units, timestamp and context. These allow interpretation and traceability. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What makes a logged measurement meaningful?",
+              "choices": [
+                "A guessed compliance claim",
+                "A number alone",
+                "The value, units, timestamp and context",
+                "An edited record without audit trail"
+              ],
+              "answer": 2,
+              "explanation": "The value, units, timestamp and context. These allow interpretation and traceability.",
+              "whyNot": [
+                [
+                  "A guessed compliance claim",
+                  "Criteria must be known."
+                ],
+                [
+                  "A number alone",
+                  "Units and context may be missing."
+                ],
+                [
+                  "An edited record without audit trail",
+                  "It undermines trust."
+                ]
+              ],
+              "category": "Measurement and records"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Measurement and records",
+              "An operator log needs units, time, source and record status."
+            ],
+            [
+              "Reasoning",
+              "These allow interpretation and traceability."
+            ],
+            [
+              "Application",
+              "Review a synthetic log with missing units and identify what must be clarified."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Measurement and records",
+            "These allow interpretation and traceability."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Operator pathways",
+      "summary": "Water and wastewater operator credential requirements vary by jurisdiction and system class.",
+      "lessons": [
+        {
+          "title": "Operator pathways",
+          "objective": "Explain operator pathways and apply the key distinction to a fictional or authorized study example.",
+          "content": "Water and wastewater operator credential requirements vary by jurisdiction and system class. Consult the responsible agency and approved training sources. Compare experience, examination and renewal rules rather than assuming a universal certification.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Create a checklist for your state operator credential and approved training. The underlying principle is that rules are specific to the operator role. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Create a checklist for your state operator credential and approved training. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Create a checklist for your state operator credential and approved training.",
+              "answer": "The responsible state regulator. Rules are specific to the operator role. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Where should you confirm requirements?",
+              "choices": [
+                "A self-created certificate",
+                "A generic online course label",
+                "A friend who works in a different state",
+                "The responsible state regulator"
+              ],
+              "answer": 3,
+              "explanation": "The responsible state regulator. Rules are specific to the operator role.",
+              "whyNot": [
+                [
+                  "A self-created certificate",
+                  "It has no regulatory authority."
+                ],
+                [
+                  "A generic online course label",
+                  "It may not match the jurisdiction."
+                ],
+                [
+                  "A friend who works in a different state",
+                  "Requirements may differ."
+                ]
+              ],
+              "category": "Operator pathways"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Operator pathways",
+              "Water and wastewater operator credential requirements vary by jurisdiction and system class."
+            ],
+            [
+              "Reasoning",
+              "Rules are specific to the operator role."
+            ],
+            [
+              "Application",
+              "Create a checklist for your state operator credential and approved training."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Operator pathways",
+            "Rules are specific to the operator role."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "An infrastructure record review",
+      "lessons": [
+        {
+          "title": "An infrastructure record review",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional community utility has two administrative status maps for a training project with conflicting asset labels. The task is to identify record inconsistency, not operate valves, electrical or treatment equipment. A reliable infrastructure record distinguishes the asset identifier, status source and update date. Report the disagreement to the responsible qualified owner through the approved channel. Do not generate operational decisions from incomplete records.",
+          "example": "A worked decision: The records need authorized reconciliation. The discrepancy is observable; correct status is not established.",
+          "apply": "Make a reconciliation sheet with asset identifier, source, date, conflict and approval requirement. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "Two synthetic infrastructure maps disagree. What is the strongest first conclusion?",
+              "choices": [
+                "The newer map must be operationally correct",
+                "The older map must be operationally correct",
+                "The learner may operate the infrastructure",
+                "The records need authorized reconciliation"
+              ],
+              "answer": 3,
+              "explanation": "The records need authorized reconciliation. The discrepancy is observable; correct status is not established.",
+              "whyNot": [
+                [
+                  "The newer map must be operationally correct",
+                  "Date alone does not prove accuracy."
+                ],
+                [
+                  "The older map must be operationally correct",
+                  "Age alone does not establish reliability."
+                ],
+                [
+                  "The learner may operate the infrastructure",
+                  "A study exercise grants no authority."
+                ]
+              ],
+              "category": "An infrastructure record review"
+            }
+          ],
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Make a reconciliation sheet with asset identifier, source, date, conflict and approval requirement.",
+              "answer": "The records need authorized reconciliation. The discrepancy is observable; correct status is not established. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "An infrastructure record review"
+            ],
+            [
+              "Key judgment",
+              "The records need authorized reconciliation"
+            ],
+            [
+              "Study task",
+              "Make a reconciliation sheet with asset identifier, source, date, conflict and approval requirement."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "An infrastructure record review"
+          ],
+          [
+            "Key judgment",
+            "The records need authorized reconciliation"
+          ],
+          [
+            "Study task",
+            "Make a reconciliation sheet with asset identifier, source, date, conflict and approval requirement."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Read a fictional asset map",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Read a fictional asset map",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A classroom utility map identifies three assets and a missing reference number. The learner flags documentation uncertainty for an authorized team; no infrastructure access, manipulation or repair is involved.",
+          "example": "A worked decision: One asset reference number is missing. The map supports only the stated documentation gap.",
+          "apply": "Annotate the mock map and make a record-review question. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A classroom utility map identifies three assets and a missing reference number.\n\nWhich finding is supported by the map?",
+              "choices": [
+                "The system is unsafe to operate today.",
+                "One asset reference number is missing.",
+                "A specific infrastructure component has failed.",
+                "The asset requires a particular physical repair."
+              ],
+              "answer": 1,
+              "explanation": "One asset reference number is missing. The map supports only the stated documentation gap.",
+              "whyNot": [
+                [
+                  "The asset requires a particular physical repair.",
+                  "The asset requires a particular physical repair. is not supported by the case. The map supports only the stated documentation gap."
+                ],
+                [
+                  "The system is unsafe to operate today.",
+                  "The system is unsafe to operate today. is not supported by the case. The map supports only the stated documentation gap."
+                ],
+                [
+                  "A specific infrastructure component has failed.",
+                  "A specific infrastructure component has failed. is not supported by the case. The map supports only the stated documentation gap."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Annotate the mock map and make a record-review question.",
+              "answer": "The map supports only the stated documentation gap. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A classroom utility map identifies three assets and a missing reference number. The learner flags documentation uncertainty for an authorized team; no infrastructure access, manipulation or repair is involved."
+            ],
+            [
+              "Work product",
+              "Annotate the mock map and make a record-review question."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Annotate the mock map and make a record-review question."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Research the authorized role pathway",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Research the authorized role pathway",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A learner compares utility administrative support and field technical positions. They have different safety, training and employer authorization expectations. Verify the exact position's official requirements before applying.",
+          "example": "A worked decision: Authorized training and competency standards. Field work depends on authorized role-specific training.",
+          "apply": "Build a pathway chart from an employer's public career descriptions. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A learner compares utility administrative support and field technical positions.\n\nWhat establishes readiness for a field technical role?",
+              "choices": [
+                "An informal visit to a nearby facility.",
+                "A short introductory reading completion badge.",
+                "Familiarity with general industry vocabulary.",
+                "Authorized training and competency standards."
+              ],
+              "answer": 3,
+              "explanation": "Authorized training and competency standards. Field work depends on authorized role-specific training.",
+              "whyNot": [
+                [
+                  "An informal visit to a nearby facility.",
+                  "An informal visit to a nearby facility. is not supported by the case. Field work depends on authorized role-specific training."
+                ],
+                [
+                  "A short introductory reading completion badge.",
+                  "A short introductory reading completion badge. is not supported by the case. Field work depends on authorized role-specific training."
+                ],
+                [
+                  "Familiarity with general industry vocabulary.",
+                  "Familiarity with general industry vocabulary. is not supported by the case. Field work depends on authorized role-specific training."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Build a pathway chart from an employer's public career descriptions.",
+              "answer": "Field work depends on authorized role-specific training. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A learner compares utility administrative support and field technical positions. They have different safety, training and employer authorization expectations. Verify the exact position's official requirements before applying."
+            ],
+            [
+              "Work product",
+              "Build a pathway chart from an employer's public career descriptions."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Build a pathway chart from an employer's public career descriptions."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why distinguish water and wastewater functions?",
+      "choices": [
+        "Different purposes and procedures",
+        "The operator's license is unnecessary",
+        "The flow diagram authorizes operation",
+        "They use exactly the same process everywhere"
+      ],
+      "answer": 0,
+      "explanation": "Different purposes and procedures. The systems are not interchangeable.",
+      "whyNot": [
+        [
+          "The operator's license is unnecessary",
+          "Requirements can apply."
+        ],
+        [
+          "The flow diagram authorizes operation",
+          "It is only conceptual."
+        ],
+        [
+          "They use exactly the same process everywhere",
+          "Facilities vary."
+        ]
+      ],
+      "category": "Infrastructure map"
+    },
+    {
+      "q": "What makes a logged measurement meaningful?",
+      "choices": [
+        "A guessed compliance claim",
+        "A number alone",
+        "The value, units, timestamp and context",
+        "An edited record without audit trail"
+      ],
+      "answer": 2,
+      "explanation": "The value, units, timestamp and context. These allow interpretation and traceability.",
+      "whyNot": [
+        [
+          "A guessed compliance claim",
+          "Criteria must be known."
+        ],
+        [
+          "A number alone",
+          "Units and context may be missing."
+        ],
+        [
+          "An edited record without audit trail",
+          "It undermines trust."
+        ]
+      ],
+      "category": "Measurement and records"
+    },
+    {
+      "q": "Where should you confirm requirements?",
+      "choices": [
+        "A self-created certificate",
+        "A generic online course label",
+        "A friend who works in a different state",
+        "The responsible state regulator"
+      ],
+      "answer": 3,
+      "explanation": "The responsible state regulator. Rules are specific to the operator role.",
+      "whyNot": [
+        [
+          "A self-created certificate",
+          "It has no regulatory authority."
+        ],
+        [
+          "A generic online course label",
+          "It may not match the jurisdiction."
+        ],
+        [
+          "A friend who works in a different state",
+          "Requirements may differ."
+        ]
+      ],
+      "category": "Operator pathways"
+    },
+    {
+      "q": "Two synthetic infrastructure maps disagree. What is the strongest first conclusion?",
+      "choices": [
+        "The newer map must be operationally correct",
+        "The older map must be operationally correct",
+        "The learner may operate the infrastructure",
+        "The records need authorized reconciliation"
+      ],
+      "answer": 3,
+      "explanation": "The records need authorized reconciliation. The discrepancy is observable; correct status is not established.",
+      "whyNot": [
+        [
+          "The newer map must be operationally correct",
+          "Date alone does not prove accuracy."
+        ],
+        [
+          "The older map must be operationally correct",
+          "Age alone does not establish reliability."
+        ],
+        [
+          "The learner may operate the infrastructure",
+          "A study exercise grants no authority."
+        ]
+      ],
+      "category": "An infrastructure record review"
+    },
+    {
+      "q": "A classroom utility map identifies three assets and a missing reference number.\n\nWhich finding is supported by the map?",
+      "choices": [
+        "The system is unsafe to operate today.",
+        "One asset reference number is missing.",
+        "A specific infrastructure component has failed.",
+        "The asset requires a particular physical repair."
+      ],
+      "answer": 1,
+      "explanation": "One asset reference number is missing. The map supports only the stated documentation gap.",
+      "whyNot": [
+        [
+          "The asset requires a particular physical repair.",
+          "The asset requires a particular physical repair. is not supported by the case. The map supports only the stated documentation gap."
+        ],
+        [
+          "The system is unsafe to operate today.",
+          "The system is unsafe to operate today. is not supported by the case. The map supports only the stated documentation gap."
+        ],
+        [
+          "A specific infrastructure component has failed.",
+          "A specific infrastructure component has failed. is not supported by the case. The map supports only the stated documentation gap."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A learner compares utility administrative support and field technical positions.\n\nWhat establishes readiness for a field technical role?",
+      "choices": [
+        "An informal visit to a nearby facility.",
+        "A short introductory reading completion badge.",
+        "Familiarity with general industry vocabulary.",
+        "Authorized training and competency standards."
+      ],
+      "answer": 3,
+      "explanation": "Authorized training and competency standards. Field work depends on authorized role-specific training.",
+      "whyNot": [
+        [
+          "An informal visit to a nearby facility.",
+          "An informal visit to a nearby facility. is not supported by the case. Field work depends on authorized role-specific training."
+        ],
+        [
+          "A short introductory reading completion badge.",
+          "A short introductory reading completion badge. is not supported by the case. Field work depends on authorized role-specific training."
+        ],
+        [
+          "Familiarity with general industry vocabulary.",
+          "Familiarity with general industry vocabulary. is not supported by the case. Field work depends on authorized role-specific training."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

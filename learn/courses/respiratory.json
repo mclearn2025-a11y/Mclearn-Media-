@@ -1,0 +1,724 @@
+{
+  "id": "respiratory",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "health",
+  "division": "original",
+  "title": "Respiratory Therapy Foundations",
+  "tagline": "Understand the profession, respiratory vocabulary and measurement literacy without treatment directions.",
+  "description": "Understand the profession, respiratory vocabulary and measurement literacy without treatment directions. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "objectives": [
+    "Explain respiration concepts and apply the key distinction to a fictional or authorized study example.",
+    "Explain measurement quality and apply the key distinction to a fictional or authorized study example.",
+    "Explain education and licensure and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "BLS Occupational Outlook Handbook — Healthcare occupations",
+      "https://www.bls.gov/ooh/healthcare/"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Respiration concepts",
+      "summary": "Ventilation is movement of air; gas exchange is transfer of gases across surfaces.",
+      "lessons": [
+        {
+          "title": "Respiration concepts",
+          "objective": "Explain respiration concepts and apply the key distinction to a fictional or authorized study example.",
+          "content": "Ventilation is movement of air; gas exchange is transfer of gases across surfaces. These concepts are related but not identical. Respiratory therapists evaluate and support respiratory care within licensed practice where applicable. A measurement or symptom on its own does not authorize a learner to recommend treatment.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Draw a conceptual diagram separating air movement from gas transfer; label each in plain language. The underlying principle is that it describes airflow rather than transfer of gases. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Draw a conceptual diagram separating air movement from gas transfer; label each in plain language. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Draw a conceptual diagram separating air movement from gas transfer; label each in plain language.",
+              "answer": "Movement of air. It describes airflow rather than transfer of gases. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is ventilation in this context?",
+              "choices": [
+                "All gas exchange",
+                "A medication dose",
+                "Movement of air",
+                "An automatic diagnosis"
+              ],
+              "answer": 2,
+              "explanation": "Movement of air. It describes airflow rather than transfer of gases.",
+              "whyNot": [
+                [
+                  "All gas exchange",
+                  "Gas transfer is a separate concept."
+                ],
+                [
+                  "A medication dose",
+                  "It is unrelated to the definition."
+                ],
+                [
+                  "An automatic diagnosis",
+                  "A process is not a diagnosis."
+                ]
+              ],
+              "category": "Respiration concepts"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Respiration concepts",
+              "Ventilation is movement of air; gas exchange is transfer of gases across surfaces."
+            ],
+            [
+              "Reasoning",
+              "It describes airflow rather than transfer of gases."
+            ],
+            [
+              "Application",
+              "Draw a conceptual diagram separating air movement from gas transfer; label each in plain language."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Respiration concepts",
+            "It describes airflow rather than transfer of gases."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Measurement quality",
+      "summary": "Respiratory measurements can be influenced by equipment, technique and context.",
+      "lessons": [
+        {
+          "title": "Measurement quality",
+          "objective": "Explain measurement quality and apply the key distinction to a fictional or authorized study example.",
+          "content": "Respiratory measurements can be influenced by equipment, technique and context. Distinguish a measurement, its units and interpretation. Equipment checks and interpretation require trained professionals following protocols. A student should record a fictional measurement's provenance rather than turning it into medical advice.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Create a mock measurement log with time, units, device ID and limitations. The underlying principle is that a number alone can be ambiguous. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Create a mock measurement log with time, units, device ID and limitations. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Create a mock measurement log with time, units, device ID and limitations.",
+              "answer": "Units and context. A number alone can be ambiguous. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which detail supports a meaningful measurement record?",
+              "choices": [
+                "A guessed diagnosis",
+                "An unlabeled number",
+                "Units and context",
+                "Only the patient's name"
+              ],
+              "answer": 2,
+              "explanation": "Units and context. A number alone can be ambiguous.",
+              "whyNot": [
+                [
+                  "A guessed diagnosis",
+                  "It exceeds the evidence."
+                ],
+                [
+                  "An unlabeled number",
+                  "It cannot be interpreted reliably."
+                ],
+                [
+                  "Only the patient's name",
+                  "Identity does not provide measurement units."
+                ]
+              ],
+              "category": "Measurement quality"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Measurement quality",
+              "Respiratory measurements can be influenced by equipment, technique and context."
+            ],
+            [
+              "Reasoning",
+              "A number alone can be ambiguous."
+            ],
+            [
+              "Application",
+              "Create a mock measurement log with time, units, device ID and limitations."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Measurement quality",
+            "A number alone can be ambiguous."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Education and licensure",
+      "summary": "Respiratory care programs include academic and supervised clinical components.",
+      "lessons": [
+        {
+          "title": "Education and licensure",
+          "objective": "Explain education and licensure and apply the key distinction to a fictional or authorized study example.",
+          "content": "Respiratory care programs include academic and supervised clinical components. Verify state licensing, program credential eligibility and the official credential issuer's current requirements. An introduction to anatomy and professional vocabulary builds academic readiness, not permission to deliver respiratory care.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Create a program comparison and link the relevant state regulator and credential issuer. The underlying principle is that practical competence needs qualified assessment. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Create a program comparison and link the relevant state regulator and credential issuer. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Create a program comparison and link the relevant state regulator and credential issuer.",
+              "answer": "Qualified training and assessment. Practical competence needs qualified assessment. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Who validates clinical competence?",
+              "choices": [
+                "A friend with similar interests",
+                "An online short course alone",
+                "A self-assigned professional title",
+                "Qualified training and assessment"
+              ],
+              "answer": 3,
+              "explanation": "Qualified training and assessment. Practical competence needs qualified assessment.",
+              "whyNot": [
+                [
+                  "A friend with similar interests",
+                  "Interest is not competence."
+                ],
+                [
+                  "An online short course alone",
+                  "It cannot validate hands-on care."
+                ],
+                [
+                  "A self-assigned professional title",
+                  "It does not grant authorization."
+                ]
+              ],
+              "category": "Education and licensure"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Education and licensure",
+              "Respiratory care programs include academic and supervised clinical components."
+            ],
+            [
+              "Reasoning",
+              "Practical competence needs qualified assessment."
+            ],
+            [
+              "Application",
+              "Create a program comparison and link the relevant state regulator and credential issuer."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Education and licensure",
+            "Practical competence needs qualified assessment."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "Measurement literacy without treatment",
+      "lessons": [
+        {
+          "title": "Measurement literacy without treatment",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A classroom example contains three fictional readings from a generic observation instrument, one labeled as missing. The readings are deliberately not patient information and do not correspond to treatment thresholds. A missing reading is not zero, and a series of observations does not by itself establish a cause. Distinguish numeric values, measurement units, record completeness and interpretation. Prepare questions for a qualified respiratory therapy instructor rather than recommending clinical actions.",
+          "example": "A worked decision: Missing or unrecorded. No value was observed for that entry.",
+          "apply": "Make a data table for the fictional readings 8, missing and 10 generic units; annotate limitations. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "One generic observation is missing. How should it be represented?",
+              "choices": [
+                "Missing or unrecorded",
+                "A confirmed change in a patient's health",
+                "Zero units by default",
+                "The previous reading copied forward"
+              ],
+              "answer": 0,
+              "explanation": "Missing or unrecorded. No value was observed for that entry.",
+              "whyNot": [
+                [
+                  "A confirmed change in a patient's health",
+                  "These values are not clinical evidence."
+                ],
+                [
+                  "Zero units by default",
+                  "Zero is a measured value, not missingness."
+                ],
+                [
+                  "The previous reading copied forward",
+                  "Copying creates unsupported data."
+                ]
+              ],
+              "category": "Measurement literacy without treatment"
+            }
+          ],
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Make a data table for the fictional readings 8, missing and 10 generic units; annotate limitations.",
+              "answer": "Missing or unrecorded. No value was observed for that entry. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "Measurement literacy without treatment"
+            ],
+            [
+              "Key judgment",
+              "Missing or unrecorded"
+            ],
+            [
+              "Study task",
+              "Make a data table for the fictional readings 8, missing and 10 generic units; annotate limitations."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "Measurement literacy without treatment"
+          ],
+          [
+            "Key judgment",
+            "Missing or unrecorded"
+          ],
+          [
+            "Study task",
+            "Make a data table for the fictional readings 8, missing and 10 generic units; annotate limitations."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Separate measurements from diagnosis",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Separate measurements from diagnosis",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A simulated worksheet contains a numeric observation and an interpretation note. A learner identifies which value is directly documented and why qualified assessment is needed before assigning a diagnosis.",
+          "example": "A worked decision: A number recorded with its unit and time. A measurement records a value; diagnosis requires qualified evaluation.",
+          "apply": "Label five fictional data entries and list two missing contextual facts. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A simulated worksheet contains a numeric observation and an interpretation note.\n\nWhich entry is a documented measurement?",
+              "choices": [
+                "A prediction of the next treatment choice.",
+                "A number recorded with its unit and time.",
+                "A conclusion about an individual's prognosis.",
+                "An assertion about the suspected disease."
+              ],
+              "answer": 1,
+              "explanation": "A number recorded with its unit and time. A measurement records a value; diagnosis requires qualified evaluation.",
+              "whyNot": [
+                [
+                  "An assertion about the suspected disease.",
+                  "An assertion about the suspected disease. is not supported by the case. A measurement records a value; diagnosis requires qualified evaluation."
+                ],
+                [
+                  "A prediction of the next treatment choice.",
+                  "A prediction of the next treatment choice. is not supported by the case. A measurement records a value; diagnosis requires qualified evaluation."
+                ],
+                [
+                  "A conclusion about an individual's prognosis.",
+                  "A conclusion about an individual's prognosis. is not supported by the case. A measurement records a value; diagnosis requires qualified evaluation."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Label five fictional data entries and list two missing contextual facts.",
+              "answer": "A measurement records a value; diagnosis requires qualified evaluation. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A simulated worksheet contains a numeric observation and an interpretation note. A learner identifies which value is directly documented and why qualified assessment is needed before assigning a diagnosis."
+            ],
+            [
+              "Work product",
+              "Label five fictional data entries and list two missing contextual facts."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Label five fictional data entries and list two missing contextual facts."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Compare respiratory therapy training routes",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Compare respiratory therapy training routes",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A learner examines admissions, recognized program status, supervised education and credential eligibility. The reading course is preparatory only and does not establish clinical proficiency.",
+          "example": "A worked decision: Current requirements from the relevant credential issuer. Official issuer requirements establish the credential route.",
+          "apply": "Prepare a verification checklist for a real program website. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A learner examines admissions, recognized program status, supervised education and credential eligibility.\n\nWhat best verifies credential eligibility?",
+              "choices": [
+                "The number of pages in a course workbook.",
+                "A description on an unrelated college blog.",
+                "Current requirements from the relevant credential issuer.",
+                "A learner's unverified online recommendation."
+              ],
+              "answer": 2,
+              "explanation": "Current requirements from the relevant credential issuer. Official issuer requirements establish the credential route.",
+              "whyNot": [
+                [
+                  "A description on an unrelated college blog.",
+                  "A description on an unrelated college blog. is not supported by the case. Official issuer requirements establish the credential route."
+                ],
+                [
+                  "A learner's unverified online recommendation.",
+                  "A learner's unverified online recommendation. is not supported by the case. Official issuer requirements establish the credential route."
+                ],
+                [
+                  "The number of pages in a course workbook.",
+                  "The number of pages in a course workbook. is not supported by the case. Official issuer requirements establish the credential route."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Prepare a verification checklist for a real program website.",
+              "answer": "Official issuer requirements establish the credential route. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A learner examines admissions, recognized program status, supervised education and credential eligibility. The reading course is preparatory only and does not establish clinical proficiency."
+            ],
+            [
+              "Work product",
+              "Prepare a verification checklist for a real program website."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Prepare a verification checklist for a real program website."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "What is ventilation in this context?",
+      "choices": [
+        "All gas exchange",
+        "A medication dose",
+        "Movement of air",
+        "An automatic diagnosis"
+      ],
+      "answer": 2,
+      "explanation": "Movement of air. It describes airflow rather than transfer of gases.",
+      "whyNot": [
+        [
+          "All gas exchange",
+          "Gas transfer is a separate concept."
+        ],
+        [
+          "A medication dose",
+          "It is unrelated to the definition."
+        ],
+        [
+          "An automatic diagnosis",
+          "A process is not a diagnosis."
+        ]
+      ],
+      "category": "Respiration concepts"
+    },
+    {
+      "q": "Which detail supports a meaningful measurement record?",
+      "choices": [
+        "A guessed diagnosis",
+        "An unlabeled number",
+        "Units and context",
+        "Only the patient's name"
+      ],
+      "answer": 2,
+      "explanation": "Units and context. A number alone can be ambiguous.",
+      "whyNot": [
+        [
+          "A guessed diagnosis",
+          "It exceeds the evidence."
+        ],
+        [
+          "An unlabeled number",
+          "It cannot be interpreted reliably."
+        ],
+        [
+          "Only the patient's name",
+          "Identity does not provide measurement units."
+        ]
+      ],
+      "category": "Measurement quality"
+    },
+    {
+      "q": "Who validates clinical competence?",
+      "choices": [
+        "A friend with similar interests",
+        "An online short course alone",
+        "A self-assigned professional title",
+        "Qualified training and assessment"
+      ],
+      "answer": 3,
+      "explanation": "Qualified training and assessment. Practical competence needs qualified assessment.",
+      "whyNot": [
+        [
+          "A friend with similar interests",
+          "Interest is not competence."
+        ],
+        [
+          "An online short course alone",
+          "It cannot validate hands-on care."
+        ],
+        [
+          "A self-assigned professional title",
+          "It does not grant authorization."
+        ]
+      ],
+      "category": "Education and licensure"
+    },
+    {
+      "q": "One generic observation is missing. How should it be represented?",
+      "choices": [
+        "Missing or unrecorded",
+        "A confirmed change in a patient's health",
+        "Zero units by default",
+        "The previous reading copied forward"
+      ],
+      "answer": 0,
+      "explanation": "Missing or unrecorded. No value was observed for that entry.",
+      "whyNot": [
+        [
+          "A confirmed change in a patient's health",
+          "These values are not clinical evidence."
+        ],
+        [
+          "Zero units by default",
+          "Zero is a measured value, not missingness."
+        ],
+        [
+          "The previous reading copied forward",
+          "Copying creates unsupported data."
+        ]
+      ],
+      "category": "Measurement literacy without treatment"
+    },
+    {
+      "q": "A simulated worksheet contains a numeric observation and an interpretation note.\n\nWhich entry is a documented measurement?",
+      "choices": [
+        "A prediction of the next treatment choice.",
+        "A number recorded with its unit and time.",
+        "A conclusion about an individual's prognosis.",
+        "An assertion about the suspected disease."
+      ],
+      "answer": 1,
+      "explanation": "A number recorded with its unit and time. A measurement records a value; diagnosis requires qualified evaluation.",
+      "whyNot": [
+        [
+          "An assertion about the suspected disease.",
+          "An assertion about the suspected disease. is not supported by the case. A measurement records a value; diagnosis requires qualified evaluation."
+        ],
+        [
+          "A prediction of the next treatment choice.",
+          "A prediction of the next treatment choice. is not supported by the case. A measurement records a value; diagnosis requires qualified evaluation."
+        ],
+        [
+          "A conclusion about an individual's prognosis.",
+          "A conclusion about an individual's prognosis. is not supported by the case. A measurement records a value; diagnosis requires qualified evaluation."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A learner examines admissions, recognized program status, supervised education and credential eligibility.\n\nWhat best verifies credential eligibility?",
+      "choices": [
+        "The number of pages in a course workbook.",
+        "A description on an unrelated college blog.",
+        "Current requirements from the relevant credential issuer.",
+        "A learner's unverified online recommendation."
+      ],
+      "answer": 2,
+      "explanation": "Current requirements from the relevant credential issuer. Official issuer requirements establish the credential route.",
+      "whyNot": [
+        [
+          "A description on an unrelated college blog.",
+          "A description on an unrelated college blog. is not supported by the case. Official issuer requirements establish the credential route."
+        ],
+        [
+          "A learner's unverified online recommendation.",
+          "A learner's unverified online recommendation. is not supported by the case. Official issuer requirements establish the credential route."
+        ],
+        [
+          "The number of pages in a course workbook.",
+          "The number of pages in a course workbook. is not supported by the case. Official issuer requirements establish the credential route."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

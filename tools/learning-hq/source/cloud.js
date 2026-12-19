@@ -54,7 +54,7 @@ function mergeState(a, b){
   return normalize(o);
 }
 const realSave = save;
-const applyState = d => { S = normalize(d); realSave(); applyTheme(); applyTextSize(); };
+const applyState = d => { S = normalize(retainDeviceAudio(d)); realSave(); applyTheme(); applyTextSize(); syncSoundUI(); syncNativeSound(); };
 
 /* ---------- Sync ---------- */
 let syncTimer = null;

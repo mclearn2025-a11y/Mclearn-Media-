@@ -1,0 +1,780 @@
+{
+  "id": "lpn",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "health",
+  "division": "original",
+  "title": "Practical Nursing (LPN/LVN) Foundations",
+  "tagline": "Explore practical nursing, scope, clear documentation and preparation for an approved program.",
+  "description": "Explore practical nursing, scope, clear documentation and preparation for an approved program. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "objectives": [
+    "Explain role and scope and apply the key distinction to a fictional or authorized study example.",
+    "Explain documentation literacy and apply the key distinction to a fictional or authorized study example.",
+    "Explain program readiness and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "NCSBN — nursing licensure",
+      "https://ncsbn.org/nursing-regulation/licensure.page"
+    ],
+    [
+      "NCSBN — regulatory bodies",
+      "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+    ],
+    [
+      "BLS — registered nurses",
+      "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Role and scope",
+      "summary": "Practical and vocational nurses work within a legally defined scope that varies by jurisdiction.",
+      "lessons": [
+        {
+          "title": "Role and scope",
+          "objective": "Explain role and scope and apply the key distinction to a fictional or authorized study example.",
+          "content": "Practical and vocational nurses work within a legally defined scope that varies by jurisdiction. Compare the tasks authorized by the local board, the employer's policy and your own demonstrated competence; permission in one setting does not transfer automatically to another. A care team communicates uncertainty rather than improvising outside assigned duties.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: A colleague asks you to undertake a task for which you have not been checked off. Explain the boundary and identify whom to ask for guidance. The underlying principle is that all three must support the assignment. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "A colleague asks you to undertake a task for which you have not been checked off. Explain the boundary and identify whom to ask for guidance. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "A colleague asks you to undertake a task for which you have not been checked off. Explain the boundary and identify whom to ask for guidance.",
+              "answer": "State, policy and competence. All three must support the assignment. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What determines whether the task is appropriate?",
+              "choices": [
+                "A coworker's confidence",
+                "The patient's request alone",
+                "State, policy and competence",
+                "A course completion record"
+              ],
+              "answer": 2,
+              "explanation": "State, policy and competence. All three must support the assignment.",
+              "whyNot": [
+                [
+                  "A coworker's confidence",
+                  "Confidence is not authorization."
+                ],
+                [
+                  "The patient's request alone",
+                  "A request cannot expand professional scope."
+                ],
+                [
+                  "A course completion record",
+                  "It is not a nursing license."
+                ]
+              ],
+              "category": "Role and scope"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Role and scope",
+              "Practical and vocational nurses work within a legally defined scope that varies by jurisdiction."
+            ],
+            [
+              "Reasoning",
+              "All three must support the assignment."
+            ],
+            [
+              "Application",
+              "A colleague asks you to undertake a task for which you have not been checked off. Explain the boundary and identify whom to ask for guidance."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Role and scope",
+            "All three must support the assignment."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Documentation literacy",
+      "summary": "Clinical records separate observations, reported experiences, actions and interpretations.",
+      "lessons": [
+        {
+          "title": "Documentation literacy",
+          "objective": "Explain documentation literacy and apply the key distinction to a fictional or authorized study example.",
+          "content": "Clinical records separate observations, reported experiences, actions and interpretations. Record the source of each fact and use objective language. The purpose is continuity of care, not proving that your judgment was correct. A late entry follows the employer's correction process rather than silently rewriting history.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Rewrite a mock note saying a patient was difficult, using an observable behavior and a direct quotation, without identifying details. The underlying principle is that the note attributes the reported experience. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Rewrite a mock note saying a patient was difficult, using an observable behavior and a direct quotation, without identifying details. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Rewrite a mock note saying a patient was difficult, using an observable behavior and a direct quotation, without identifying details.",
+              "answer": "Patient said, \"I need a break.\". The note attributes the reported experience. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which mock entry is most objective?",
+              "choices": [
+                "Patient said, \"I need a break.\"",
+                "Patient was annoying",
+                "Patient probably refused everything",
+                "Chart edited without trace"
+              ],
+              "answer": 0,
+              "explanation": "Patient said, \"I need a break.\". The note attributes the reported experience.",
+              "whyNot": [
+                [
+                  "Patient was annoying",
+                  "This is a judgment."
+                ],
+                [
+                  "Patient probably refused everything",
+                  "Speculation is not a record."
+                ],
+                [
+                  "Chart edited without trace",
+                  "The correction process protects record integrity."
+                ]
+              ],
+              "category": "Documentation literacy"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Documentation literacy",
+              "Clinical records separate observations, reported experiences, actions and interpretations."
+            ],
+            [
+              "Reasoning",
+              "The note attributes the reported experience."
+            ],
+            [
+              "Application",
+              "Rewrite a mock note saying a patient was difficult, using an observable behavior and a direct quotation, without identifying details."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Documentation literacy",
+            "The note attributes the reported experience."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Program readiness",
+      "summary": "An approved practical nursing program combines coursework and supervised learning.",
+      "lessons": [
+        {
+          "title": "Program readiness",
+          "objective": "Explain program readiness and apply the key distinction to a fictional or authorized study example.",
+          "content": "An approved practical nursing program combines coursework and supervised learning. The board decides whether an applicant qualifies for licensure, and the NCLEX-PN is part of the pathway in relevant US jurisdictions. Compare program approval, prerequisites, clinical scheduling and total cost. Use official board and exam information instead of assuming that an online preparation course qualifies you.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Make a checklist of two approved local programs, admission requirements, schedule, expenses and board contact. The underlying principle is that it evaluates applications against its rules. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Make a checklist of two approved local programs, admission requirements, schedule, expenses and board contact. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Make a checklist of two approved local programs, admission requirements, schedule, expenses and board contact.",
+              "answer": "The relevant nursing regulatory body. It evaluates applications against its rules. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Who determines licensure eligibility?",
+              "choices": [
+                "An online discussion group",
+                "A program advertising quick licensing",
+                "The relevant nursing regulatory body",
+                "McLearn Media"
+              ],
+              "answer": 2,
+              "explanation": "The relevant nursing regulatory body. It evaluates applications against its rules.",
+              "whyNot": [
+                [
+                  "An online discussion group",
+                  "It cannot grant permission to practice."
+                ],
+                [
+                  "A program advertising quick licensing",
+                  "Marketing is not a regulatory decision."
+                ],
+                [
+                  "McLearn Media",
+                  "It provides independent education only."
+                ]
+              ],
+              "category": "Program readiness"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Program readiness",
+              "An approved practical nursing program combines coursework and supervised learning."
+            ],
+            [
+              "Reasoning",
+              "It evaluates applications against its rules."
+            ],
+            [
+              "Application",
+              "Make a checklist of two approved local programs, admission requirements, schedule, expenses and board contact."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Program readiness",
+            "It evaluates applications against its rules."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "A supervised-role boundary case",
+      "lessons": [
+        {
+          "title": "A supervised-role boundary case",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional training program has a learner, an instructor and a licensed nurse. The learner hears an assignment described as familiar but cannot find it in the approved skills checklist. Familiarity is not proof of competence or permission. Make a distinction between recognizing a task, demonstrating it under approved supervision and being authorized to perform it. Record the question in a private study log without patient information. Ask the instructor which current policy or regulator information determines scope; do not attempt the task from an online explanation. Compare what each role establishes and what remains unverified.",
+          "example": "A worked decision: Ask the approved instructor to verify scope and supervision. Recognition is different from authorization.",
+          "apply": "Create a three-column role-boundary table with evidence, authority and next learning step. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "The training assignment is outside the documented learner checklist. What is the appropriate study response?",
+              "choices": [
+                "Treat the familiar task as already authorized",
+                "Record it as a completed skill before assessment",
+                "Rely on another learner's experience alone",
+                "Ask the approved instructor to verify scope and supervision"
+              ],
+              "answer": 3,
+              "explanation": "Ask the approved instructor to verify scope and supervision. Recognition is different from authorization.",
+              "whyNot": [
+                [
+                  "Treat the familiar task as already authorized",
+                  "Familiarity cannot grant permission."
+                ],
+                [
+                  "Record it as a completed skill before assessment",
+                  "Completion would be an unsupported claim."
+                ],
+                [
+                  "Rely on another learner's experience alone",
+                  "Another learner is not the approval authority."
+                ]
+              ],
+              "category": "A supervised-role boundary case"
+            }
+          ],
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Create a three-column role-boundary table with evidence, authority and next learning step.",
+              "answer": "Ask the approved instructor to verify scope and supervision. Recognition is different from authorization. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "A supervised-role boundary case"
+            ],
+            [
+              "Key judgment",
+              "Ask the approved instructor to verify scope and supervision"
+            ],
+            [
+              "Study task",
+              "Create a three-column role-boundary table with evidence, authority and next learning step."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "A supervised-role boundary case"
+          ],
+          [
+            "Key judgment",
+            "Ask the approved instructor to verify scope and supervision"
+          ],
+          [
+            "Study task",
+            "Create a three-column role-boundary table with evidence, authority and next learning step."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Report changes without diagnosing",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Report changes without diagnosing",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A fictional resident's usual participation changes between shifts. The learner compares baseline observations with today's record, separates what was seen from what was inferred, and identifies the supervising licensed clinician as the recipient. Reporting a change is not the same as diagnosing it.",
+          "example": "A worked decision: The resident declined the activity today. A recorded behavior is observable; the other statements infer causes or treatment.",
+          "apply": "Create a mock handoff with observation, time, baseline and follow-up question. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A fictional resident's usual participation changes between shifts.\n\nWhich statement is an observation?",
+              "choices": [
+                "The resident needs a medication change.",
+                "The resident has lost motivation permanently.",
+                "The resident declined the activity today.",
+                "The resident developed a new disorder."
+              ],
+              "answer": 2,
+              "explanation": "The resident declined the activity today. A recorded behavior is observable; the other statements infer causes or treatment.",
+              "whyNot": [
+                [
+                  "The resident developed a new disorder.",
+                  "The resident developed a new disorder. is not supported by the case. A recorded behavior is observable; the other statements infer causes or treatment."
+                ],
+                [
+                  "The resident has lost motivation permanently.",
+                  "The resident has lost motivation permanently. is not supported by the case. A recorded behavior is observable; the other statements infer causes or treatment."
+                ],
+                [
+                  "The resident needs a medication change.",
+                  "The resident needs a medication change. is not supported by the case. A recorded behavior is observable; the other statements infer causes or treatment."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Create a mock handoff with observation, time, baseline and follow-up question.",
+              "answer": "A recorded behavior is observable; the other statements infer causes or treatment. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A fictional resident's usual participation changes between shifts. The learner compares baseline observations with today's record, separates what was seen from what was inferred, and identifies the supervising licensed clinician as the recipient. Reporting a change is not the same as diagnosing it."
+            ],
+            [
+              "Work product",
+              "Create a mock handoff with observation, time, baseline and follow-up question."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Create a mock handoff with observation, time, baseline and follow-up question."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Compare practical nursing pathways",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Compare practical nursing pathways",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "Two schools advertise practical nursing preparation; one gives a program approval link and admissions criteria, the other offers only a completion badge. A learner must verify program approval and the state licensing pathway separately.",
+          "example": "A worked decision: Confirmation from the relevant state regulator. Approval must be confirmed with the authority for the intended jurisdiction.",
+          "apply": "Make a school comparison sheet with approval source, prerequisites, supervised practice and total costs. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "Two schools advertise practical nursing preparation; one gives a program approval link and admissions criteria, the other offers only a completion badge.\n\nWhat is strongest evidence of program approval?",
+              "choices": [
+                "Confirmation from the relevant state regulator.",
+                "A fast enrollment offer on social media.",
+                "A polished completion badge with a school logo.",
+                "A testimonial posted by another student."
+              ],
+              "answer": 0,
+              "explanation": "Confirmation from the relevant state regulator. Approval must be confirmed with the authority for the intended jurisdiction.",
+              "whyNot": [
+                [
+                  "A polished completion badge with a school logo.",
+                  "A polished completion badge with a school logo. is not supported by the case. Approval must be confirmed with the authority for the intended jurisdiction."
+                ],
+                [
+                  "A testimonial posted by another student.",
+                  "A testimonial posted by another student. is not supported by the case. Approval must be confirmed with the authority for the intended jurisdiction."
+                ],
+                [
+                  "A fast enrollment offer on social media.",
+                  "A fast enrollment offer on social media. is not supported by the case. Approval must be confirmed with the authority for the intended jurisdiction."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Make a school comparison sheet with approval source, prerequisites, supervised practice and total costs.",
+              "answer": "Approval must be confirmed with the authority for the intended jurisdiction. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "Two schools advertise practical nursing preparation; one gives a program approval link and admissions criteria, the other offers only a completion badge. A learner must verify program approval and the state licensing pathway separately."
+            ],
+            [
+              "Work product",
+              "Make a school comparison sheet with approval source, prerequisites, supervised practice and total costs."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Make a school comparison sheet with approval source, prerequisites, supervised practice and total costs."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "What determines whether the task is appropriate?",
+      "choices": [
+        "A coworker's confidence",
+        "The patient's request alone",
+        "State, policy and competence",
+        "A course completion record"
+      ],
+      "answer": 2,
+      "explanation": "State, policy and competence. All three must support the assignment.",
+      "whyNot": [
+        [
+          "A coworker's confidence",
+          "Confidence is not authorization."
+        ],
+        [
+          "The patient's request alone",
+          "A request cannot expand professional scope."
+        ],
+        [
+          "A course completion record",
+          "It is not a nursing license."
+        ]
+      ],
+      "category": "Role and scope"
+    },
+    {
+      "q": "Which mock entry is most objective?",
+      "choices": [
+        "Patient said, \"I need a break.\"",
+        "Patient was annoying",
+        "Patient probably refused everything",
+        "Chart edited without trace"
+      ],
+      "answer": 0,
+      "explanation": "Patient said, \"I need a break.\". The note attributes the reported experience.",
+      "whyNot": [
+        [
+          "Patient was annoying",
+          "This is a judgment."
+        ],
+        [
+          "Patient probably refused everything",
+          "Speculation is not a record."
+        ],
+        [
+          "Chart edited without trace",
+          "The correction process protects record integrity."
+        ]
+      ],
+      "category": "Documentation literacy"
+    },
+    {
+      "q": "Who determines licensure eligibility?",
+      "choices": [
+        "An online discussion group",
+        "A program advertising quick licensing",
+        "The relevant nursing regulatory body",
+        "McLearn Media"
+      ],
+      "answer": 2,
+      "explanation": "The relevant nursing regulatory body. It evaluates applications against its rules.",
+      "whyNot": [
+        [
+          "An online discussion group",
+          "It cannot grant permission to practice."
+        ],
+        [
+          "A program advertising quick licensing",
+          "Marketing is not a regulatory decision."
+        ],
+        [
+          "McLearn Media",
+          "It provides independent education only."
+        ]
+      ],
+      "category": "Program readiness"
+    },
+    {
+      "q": "The training assignment is outside the documented learner checklist. What is the appropriate study response?",
+      "choices": [
+        "Treat the familiar task as already authorized",
+        "Record it as a completed skill before assessment",
+        "Rely on another learner's experience alone",
+        "Ask the approved instructor to verify scope and supervision"
+      ],
+      "answer": 3,
+      "explanation": "Ask the approved instructor to verify scope and supervision. Recognition is different from authorization.",
+      "whyNot": [
+        [
+          "Treat the familiar task as already authorized",
+          "Familiarity cannot grant permission."
+        ],
+        [
+          "Record it as a completed skill before assessment",
+          "Completion would be an unsupported claim."
+        ],
+        [
+          "Rely on another learner's experience alone",
+          "Another learner is not the approval authority."
+        ]
+      ],
+      "category": "A supervised-role boundary case"
+    },
+    {
+      "q": "A fictional resident's usual participation changes between shifts.\n\nWhich statement is an observation?",
+      "choices": [
+        "The resident needs a medication change.",
+        "The resident has lost motivation permanently.",
+        "The resident declined the activity today.",
+        "The resident developed a new disorder."
+      ],
+      "answer": 2,
+      "explanation": "The resident declined the activity today. A recorded behavior is observable; the other statements infer causes or treatment.",
+      "whyNot": [
+        [
+          "The resident developed a new disorder.",
+          "The resident developed a new disorder. is not supported by the case. A recorded behavior is observable; the other statements infer causes or treatment."
+        ],
+        [
+          "The resident has lost motivation permanently.",
+          "The resident has lost motivation permanently. is not supported by the case. A recorded behavior is observable; the other statements infer causes or treatment."
+        ],
+        [
+          "The resident needs a medication change.",
+          "The resident needs a medication change. is not supported by the case. A recorded behavior is observable; the other statements infer causes or treatment."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "Two schools advertise practical nursing preparation; one gives a program approval link and admissions criteria, the other offers only a completion badge.\n\nWhat is strongest evidence of program approval?",
+      "choices": [
+        "Confirmation from the relevant state regulator.",
+        "A fast enrollment offer on social media.",
+        "A polished completion badge with a school logo.",
+        "A testimonial posted by another student."
+      ],
+      "answer": 0,
+      "explanation": "Confirmation from the relevant state regulator. Approval must be confirmed with the authority for the intended jurisdiction.",
+      "whyNot": [
+        [
+          "A polished completion badge with a school logo.",
+          "A polished completion badge with a school logo. is not supported by the case. Approval must be confirmed with the authority for the intended jurisdiction."
+        ],
+        [
+          "A testimonial posted by another student.",
+          "A testimonial posted by another student. is not supported by the case. Approval must be confirmed with the authority for the intended jurisdiction."
+        ],
+        [
+          "A fast enrollment offer on social media.",
+          "A fast enrollment offer on social media. is not supported by the case. Approval must be confirmed with the authority for the intended jurisdiction."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

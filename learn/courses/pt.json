@@ -1,0 +1,752 @@
+{
+  "id": "pt",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "health",
+  "division": "original",
+  "title": "Physical Therapy and PTA Foundations",
+  "tagline": "Understand rehabilitation roles, function, measurement and education pathways; no exercise prescription.",
+  "description": "Understand rehabilitation roles, function, measurement and education pathways; no exercise prescription. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "objectives": [
+    "Explain movement and function and apply the key distinction to a fictional or authorized study example.",
+    "Explain measurement and progress and apply the key distinction to a fictional or authorized study example.",
+    "Explain training route and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "BLS Occupational Outlook Handbook — Healthcare occupations",
+      "https://www.bls.gov/ooh/healthcare/"
+    ],
+    [
+      "BLS — Physical therapists",
+      "https://www.bls.gov/ooh/healthcare/physical-therapists.htm"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Movement and function",
+      "summary": "Rehabilitation often distinguishes body functions from activities and participation.",
+      "lessons": [
+        {
+          "title": "Movement and function",
+          "objective": "Explain movement and function and apply the key distinction to a fictional or authorized study example.",
+          "content": "Rehabilitation often distinguishes body functions from activities and participation. A person may have a movement limitation and still participate using an adaptation or support. Physical therapists assess and provide care within their professional scope; assistants and aides have different training and supervision requirements.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Use a fictional example of a person having difficulty reaching a shelf; identify the activity goal without prescribing an exercise. The underlying principle is that it concerns a functional activity. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Use a fictional example of a person having difficulty reaching a shelf; identify the activity goal without prescribing an exercise. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Physical therapists",
+              "https://www.bls.gov/ooh/healthcare/physical-therapists.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Use a fictional example of a person having difficulty reaching a shelf; identify the activity goal without prescribing an exercise.",
+              "answer": "Reach a needed object with appropriate support. It concerns a functional activity. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which describes an activity goal?",
+              "choices": [
+                "Prescribe a specific exercise load",
+                "Diagnose the underlying condition",
+                "Reach a needed object with appropriate support",
+                "Assume the person cannot participate"
+              ],
+              "answer": 2,
+              "explanation": "Reach a needed object with appropriate support. It concerns a functional activity.",
+              "whyNot": [
+                [
+                  "Prescribe a specific exercise load",
+                  "This course does not authorize treatment."
+                ],
+                [
+                  "Diagnose the underlying condition",
+                  "That is a clinical judgment."
+                ],
+                [
+                  "Assume the person cannot participate",
+                  "An adaptation may be possible."
+                ]
+              ],
+              "category": "Movement and function"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Movement and function",
+              "Rehabilitation often distinguishes body functions from activities and participation."
+            ],
+            [
+              "Reasoning",
+              "It concerns a functional activity."
+            ],
+            [
+              "Application",
+              "Use a fictional example of a person having difficulty reaching a shelf; identify the activity goal without prescribing an exercise."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Movement and function",
+            "It concerns a functional activity."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Measurement and progress",
+      "summary": "A useful outcome measure is defined in advance, consistently collected and connected to the individual's goal.",
+      "lessons": [
+        {
+          "title": "Measurement and progress",
+          "objective": "Explain measurement and progress and apply the key distinction to a fictional or authorized study example.",
+          "content": "A useful outcome measure is defined in advance, consistently collected and connected to the individual's goal. Distinguish a change in a measurement from a causal claim about why it changed. A learner can practice interpreting synthetic data without providing a patient-specific therapy program.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: A fictional activity rating changes from four to six on a defined scale. Explain what it shows and what it cannot prove. The underlying principle is that it does not by itself prove the cause. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "A fictional activity rating changes from four to six on a defined scale. Explain what it shows and what it cannot prove. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Physical therapists",
+              "https://www.bls.gov/ooh/healthcare/physical-therapists.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "A fictional activity rating changes from four to six on a defined scale. Explain what it shows and what it cannot prove.",
+              "answer": "The recorded rating changed under the stated measure. It does not by itself prove the cause. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What can a changed rating establish by itself?",
+              "choices": [
+                "A diagnosis is certain",
+                "No measurement is needed",
+                "A particular treatment worked for everyone",
+                "The recorded rating changed under the stated measure"
+              ],
+              "answer": 3,
+              "explanation": "The recorded rating changed under the stated measure. It does not by itself prove the cause.",
+              "whyNot": [
+                [
+                  "A diagnosis is certain",
+                  "The scale is not a diagnosis."
+                ],
+                [
+                  "No measurement is needed",
+                  "Measurement supports evaluation."
+                ],
+                [
+                  "A particular treatment worked for everyone",
+                  "One record cannot generalize that far."
+                ]
+              ],
+              "category": "Measurement and progress"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Measurement and progress",
+              "A useful outcome measure is defined in advance, consistently collected and connected to the individual's goal."
+            ],
+            [
+              "Reasoning",
+              "It does not by itself prove the cause."
+            ],
+            [
+              "Application",
+              "A fictional activity rating changes from four to six on a defined scale. Explain what it shows and what it cannot prove."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Measurement and progress",
+            "It does not by itself prove the cause."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Training route",
+      "summary": "PT and PTA pathways are not identical.",
+      "lessons": [
+        {
+          "title": "Training route",
+          "objective": "Explain training route and apply the key distinction to a fictional or authorized study example.",
+          "content": "PT and PTA pathways are not identical. In the United States, entry-level PT education generally requires a DPT and licensure; PTA education and regulation follow their own requirements. Confirm current rules with the applicable boards and program accreditor. An aide role is not interchangeable with a licensed therapist.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Compare a PT, PTA and aide job posting and map the required education and supervision. The underlying principle is that the titles are not interchangeable. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Compare a PT, PTA and aide job posting and map the required education and supervision. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Physical therapists",
+              "https://www.bls.gov/ooh/healthcare/physical-therapists.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Compare a PT, PTA and aide job posting and map the required education and supervision.",
+              "answer": "Education, scope and regulation. The titles are not interchangeable. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What distinguishes the routes?",
+              "choices": [
+                "Completion of this course",
+                "Education, scope and regulation",
+                "A shared workplace",
+                "A common interest in movement"
+              ],
+              "answer": 1,
+              "explanation": "Education, scope and regulation. The titles are not interchangeable.",
+              "whyNot": [
+                [
+                  "Completion of this course",
+                  "It provides no therapy license."
+                ],
+                [
+                  "A shared workplace",
+                  "Teams include different roles."
+                ],
+                [
+                  "A common interest in movement",
+                  "Interest does not define scope."
+                ]
+              ],
+              "category": "Training route"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Training route",
+              "PT and PTA pathways are not identical."
+            ],
+            [
+              "Reasoning",
+              "The titles are not interchangeable."
+            ],
+            [
+              "Application",
+              "Compare a PT, PTA and aide job posting and map the required education and supervision."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Training route",
+            "The titles are not interchangeable."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "Measuring functional goals in a fictional setting",
+      "lessons": [
+        {
+          "title": "Measuring functional goals in a fictional setting",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional learner wants to evaluate how accessible a classroom resource is, using a nonclinical task such as reaching a study document in a digital system. A functional goal describes the activity a person wants to accomplish. A measurable outcome can be defined without prescribing physical activity or therapy. Ask what outcome matters to the user, what barrier is observable and what measure would indicate improvement. Actual physical therapy assessment belongs to qualified practitioners.",
+          "example": "A worked decision: Locate the assigned document without unnecessary navigation. The task and observable outcome are specified.",
+          "apply": "Write a user-centered goal for finding a class document, a baseline and a success measure. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "Which goal is easiest to assess in the mock accessibility task?",
+              "choices": [
+                "Improve health as quickly as possible",
+                "Receive a therapy credential",
+                "Locate the assigned document without unnecessary navigation",
+                "Be completely independent in everything"
+              ],
+              "answer": 2,
+              "explanation": "Locate the assigned document without unnecessary navigation. The task and observable outcome are specified.",
+              "whyNot": [
+                [
+                  "Improve health as quickly as possible",
+                  "No clinical goal can be inferred."
+                ],
+                [
+                  "Receive a therapy credential",
+                  "A worksheet does not award a credential."
+                ],
+                [
+                  "Be completely independent in everything",
+                  "This is broad and unmeasurable in the task."
+                ]
+              ],
+              "category": "Measuring functional goals in a fictional setting"
+            }
+          ],
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Physical therapists",
+              "https://www.bls.gov/ooh/healthcare/physical-therapists.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write a user-centered goal for finding a class document, a baseline and a success measure.",
+              "answer": "Locate the assigned document without unnecessary navigation. The task and observable outcome are specified. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "Measuring functional goals in a fictional setting"
+            ],
+            [
+              "Key judgment",
+              "Locate the assigned document without unnecessary navigation"
+            ],
+            [
+              "Study task",
+              "Write a user-centered goal for finding a class document, a baseline and a success measure."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "Measuring functional goals in a fictional setting"
+          ],
+          [
+            "Key judgment",
+            "Locate the assigned document without unnecessary navigation"
+          ],
+          [
+            "Study task",
+            "Write a user-centered goal for finding a class document, a baseline and a success measure."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Distinguish goals and measures",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Distinguish goals and measures",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A fictional rehabilitation study case describes a participant's goal of returning to a hobby. A learner separates that personal goal from measurable observations and recognizes that a licensed therapist determines any clinical plan.",
+          "example": "A worked decision: Return to an enjoyable hobby. The desired activity is the person's goal, not a clinical measurement.",
+          "apply": "Write a fictional goal, supporting observation and question for a therapist. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Physical therapists",
+              "https://www.bls.gov/ooh/healthcare/physical-therapists.htm"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A fictional rehabilitation study case describes a participant's goal of returning to a hobby.\n\nWhich is the participant's personal goal?",
+              "choices": [
+                "Document the appointment time accurately.",
+                "Record a worksheet field as completed.",
+                "Return to an enjoyable hobby.",
+                "List the clinician's professional title."
+              ],
+              "answer": 2,
+              "explanation": "Return to an enjoyable hobby. The desired activity is the person's goal, not a clinical measurement.",
+              "whyNot": [
+                [
+                  "Document the appointment time accurately.",
+                  "Document the appointment time accurately. is not supported by the case. The desired activity is the person's goal, not a clinical measurement."
+                ],
+                [
+                  "Record a worksheet field as completed.",
+                  "Record a worksheet field as completed. is not supported by the case. The desired activity is the person's goal, not a clinical measurement."
+                ],
+                [
+                  "List the clinician's professional title.",
+                  "List the clinician's professional title. is not supported by the case. The desired activity is the person's goal, not a clinical measurement."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Write a fictional goal, supporting observation and question for a therapist.",
+              "answer": "The desired activity is the person's goal, not a clinical measurement. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A fictional rehabilitation study case describes a participant's goal of returning to a hobby. A learner separates that personal goal from measurable observations and recognizes that a licensed therapist determines any clinical plan."
+            ],
+            [
+              "Work product",
+              "Write a fictional goal, supporting observation and question for a therapist."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Write a fictional goal, supporting observation and question for a therapist."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Research PT and assistant pathways",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Research PT and assistant pathways",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "An applicant compares education and licensing pathways for a physical therapist and a physical therapist assistant. Scope and training are distinct; an introductory course is not qualification for either role.",
+          "example": "A worked decision: They have distinct education and scope requirements. Shared vocabulary does not make training or scope interchangeable.",
+          "apply": "Create a role comparison with program approval and regulator sources. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Physical therapists",
+              "https://www.bls.gov/ooh/healthcare/physical-therapists.htm"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "An applicant compares education and licensing pathways for a physical therapist and a physical therapist assistant.\n\nWhy compare the two routes separately?",
+              "choices": [
+                "They have distinct education and scope requirements.",
+                "They share the same course catalog heading.",
+                "They use some of the same vocabulary.",
+                "They may work in the same building."
+              ],
+              "answer": 0,
+              "explanation": "They have distinct education and scope requirements. Shared vocabulary does not make training or scope interchangeable.",
+              "whyNot": [
+                [
+                  "They share the same course catalog heading.",
+                  "They share the same course catalog heading. is not supported by the case. Shared vocabulary does not make training or scope interchangeable."
+                ],
+                [
+                  "They may work in the same building.",
+                  "They may work in the same building. is not supported by the case. Shared vocabulary does not make training or scope interchangeable."
+                ],
+                [
+                  "They use some of the same vocabulary.",
+                  "They use some of the same vocabulary. is not supported by the case. Shared vocabulary does not make training or scope interchangeable."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Create a role comparison with program approval and regulator sources.",
+              "answer": "Shared vocabulary does not make training or scope interchangeable. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "An applicant compares education and licensing pathways for a physical therapist and a physical therapist assistant. Scope and training are distinct; an introductory course is not qualification for either role."
+            ],
+            [
+              "Work product",
+              "Create a role comparison with program approval and regulator sources."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Create a role comparison with program approval and regulator sources."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "Which describes an activity goal?",
+      "choices": [
+        "Prescribe a specific exercise load",
+        "Diagnose the underlying condition",
+        "Reach a needed object with appropriate support",
+        "Assume the person cannot participate"
+      ],
+      "answer": 2,
+      "explanation": "Reach a needed object with appropriate support. It concerns a functional activity.",
+      "whyNot": [
+        [
+          "Prescribe a specific exercise load",
+          "This course does not authorize treatment."
+        ],
+        [
+          "Diagnose the underlying condition",
+          "That is a clinical judgment."
+        ],
+        [
+          "Assume the person cannot participate",
+          "An adaptation may be possible."
+        ]
+      ],
+      "category": "Movement and function"
+    },
+    {
+      "q": "What can a changed rating establish by itself?",
+      "choices": [
+        "A diagnosis is certain",
+        "No measurement is needed",
+        "A particular treatment worked for everyone",
+        "The recorded rating changed under the stated measure"
+      ],
+      "answer": 3,
+      "explanation": "The recorded rating changed under the stated measure. It does not by itself prove the cause.",
+      "whyNot": [
+        [
+          "A diagnosis is certain",
+          "The scale is not a diagnosis."
+        ],
+        [
+          "No measurement is needed",
+          "Measurement supports evaluation."
+        ],
+        [
+          "A particular treatment worked for everyone",
+          "One record cannot generalize that far."
+        ]
+      ],
+      "category": "Measurement and progress"
+    },
+    {
+      "q": "What distinguishes the routes?",
+      "choices": [
+        "Completion of this course",
+        "Education, scope and regulation",
+        "A shared workplace",
+        "A common interest in movement"
+      ],
+      "answer": 1,
+      "explanation": "Education, scope and regulation. The titles are not interchangeable.",
+      "whyNot": [
+        [
+          "Completion of this course",
+          "It provides no therapy license."
+        ],
+        [
+          "A shared workplace",
+          "Teams include different roles."
+        ],
+        [
+          "A common interest in movement",
+          "Interest does not define scope."
+        ]
+      ],
+      "category": "Training route"
+    },
+    {
+      "q": "Which goal is easiest to assess in the mock accessibility task?",
+      "choices": [
+        "Improve health as quickly as possible",
+        "Receive a therapy credential",
+        "Locate the assigned document without unnecessary navigation",
+        "Be completely independent in everything"
+      ],
+      "answer": 2,
+      "explanation": "Locate the assigned document without unnecessary navigation. The task and observable outcome are specified.",
+      "whyNot": [
+        [
+          "Improve health as quickly as possible",
+          "No clinical goal can be inferred."
+        ],
+        [
+          "Receive a therapy credential",
+          "A worksheet does not award a credential."
+        ],
+        [
+          "Be completely independent in everything",
+          "This is broad and unmeasurable in the task."
+        ]
+      ],
+      "category": "Measuring functional goals in a fictional setting"
+    },
+    {
+      "q": "A fictional rehabilitation study case describes a participant's goal of returning to a hobby.\n\nWhich is the participant's personal goal?",
+      "choices": [
+        "Document the appointment time accurately.",
+        "Record a worksheet field as completed.",
+        "Return to an enjoyable hobby.",
+        "List the clinician's professional title."
+      ],
+      "answer": 2,
+      "explanation": "Return to an enjoyable hobby. The desired activity is the person's goal, not a clinical measurement.",
+      "whyNot": [
+        [
+          "Document the appointment time accurately.",
+          "Document the appointment time accurately. is not supported by the case. The desired activity is the person's goal, not a clinical measurement."
+        ],
+        [
+          "Record a worksheet field as completed.",
+          "Record a worksheet field as completed. is not supported by the case. The desired activity is the person's goal, not a clinical measurement."
+        ],
+        [
+          "List the clinician's professional title.",
+          "List the clinician's professional title. is not supported by the case. The desired activity is the person's goal, not a clinical measurement."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "An applicant compares education and licensing pathways for a physical therapist and a physical therapist assistant.\n\nWhy compare the two routes separately?",
+      "choices": [
+        "They have distinct education and scope requirements.",
+        "They share the same course catalog heading.",
+        "They use some of the same vocabulary.",
+        "They may work in the same building."
+      ],
+      "answer": 0,
+      "explanation": "They have distinct education and scope requirements. Shared vocabulary does not make training or scope interchangeable.",
+      "whyNot": [
+        [
+          "They share the same course catalog heading.",
+          "They share the same course catalog heading. is not supported by the case. Shared vocabulary does not make training or scope interchangeable."
+        ],
+        [
+          "They may work in the same building.",
+          "They may work in the same building. is not supported by the case. Shared vocabulary does not make training or scope interchangeable."
+        ],
+        [
+          "They use some of the same vocabulary.",
+          "They use some of the same vocabulary. is not supported by the case. Shared vocabulary does not make training or scope interchangeable."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

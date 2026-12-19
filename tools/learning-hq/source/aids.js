@@ -11,9 +11,8 @@ function aidsHTML(c, u, ui, open){
   return `<details class="aids" lang="${es ? 'es' : 'en'}"${open ? ' open' : ''}><summary><b>${L.sum}</b> <span class="muted small">· ${L.sub}</span></summary>
     <div class="aidsbody"><h3>${esc(t.title)}</h3>
     <table class="stack"><thead><tr>${t.head.map(h => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${t.rows.map(r => `<tr>${r.map((v, k) => k ? `<td data-l="${esc(t.head[k])}">${esc(v)}</td>` : `<th scope="row">${esc(v)}</th>`).join('')}</tr>`).join('')}</tbody></table>
-    <h3>${L.anc}</h3><ul class="list">${a.anchors.map(([cue, m]) => `<li><b>${esc(cue)}</b>: ${esc(m)}</li>`).join('')}</ul>
-    <h3>${L.vid}</h3><p class="muted small">${L.note}</p>
-    <ul class="list">${a.videos.map(v => `<li><a href="${esc(yt(v))}" target="_blank" rel="noopener">${esc(v)}</a></li>`).join('')}</ul></div></details>`;
+    <h3>${L.anc}</h3><ul class="list">${(a.anchors || []).map(([cue, m]) => `<li><b>${esc(cue)}</b>: ${esc(m)}</li>`).join('')}</ul>
+    ${a.videos && a.videos.length ? `<h3>${L.vid}</h3><p class="muted small">${L.note}</p><ul class="list">${a.videos.map(v=>`<li><a href="${esc(yt(v))}" target="_blank" rel="noopener">${esc(v)}</a></li>`).join('')}</ul>` : ''}</div></details>`;
 }
 function lessonAidsHTML(c, i){
   if (!c.units) return '';

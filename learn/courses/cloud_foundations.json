@@ -1,0 +1,752 @@
+{
+  "id": "cloud_foundations",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "technology",
+  "division": "original",
+  "title": "Cloud Computing and Systems Foundations",
+  "tagline": "Explore deployment, storage, compute, permissions and cost controls in sandbox environments.",
+  "description": "Explore deployment, storage, compute, permissions and cost controls in sandbox environments. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
+  "objectives": [
+    "Explain service models and apply the key distinction to a fictional or authorized study example.",
+    "Explain deployment and rollback and apply the key distinction to a fictional or authorized study example.",
+    "Explain access and cost boundaries and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "BLS — computer and information technology occupations",
+      "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+    ],
+    [
+      "MDN — Learn web development",
+      "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Service models",
+      "summary": "Cloud services provide computing resources over a network.",
+      "lessons": [
+        {
+          "title": "Service models",
+          "objective": "Explain service models and apply the key distinction to a fictional or authorized study example.",
+          "content": "Cloud services provide computing resources over a network. Compute runs workloads; storage holds data; managed services shift some operational responsibility to a provider. Users remain responsible for appropriate access, data handling and configured limits. Read a provider's actual pricing and permissions before connecting any account.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Diagram a static learning site, its CDN, optional API and private database using fictional resources. The underlying principle is that it retains data beyond a running process. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Diagram a static learning site, its CDN, optional API and private database using fictional resources. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Diagram a static learning site, its CDN, optional API and private database using fictional resources.",
+              "answer": "Storage. It retains data beyond a running process. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which service holds persistent files?",
+              "choices": [
+                "A DNS label",
+                "A display setting",
+                "A short-lived compute process alone",
+                "Storage"
+              ],
+              "answer": 3,
+              "explanation": "Storage. It retains data beyond a running process.",
+              "whyNot": [
+                [
+                  "A DNS label",
+                  "It identifies a service rather than storing its files."
+                ],
+                [
+                  "A display setting",
+                  "It is unrelated."
+                ],
+                [
+                  "A short-lived compute process alone",
+                  "It may be replaced or stopped."
+                ]
+              ],
+              "category": "Service models"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Service models",
+              "Cloud services provide computing resources over a network."
+            ],
+            [
+              "Reasoning",
+              "It retains data beyond a running process."
+            ],
+            [
+              "Application",
+              "Diagram a static learning site, its CDN, optional API and private database using fictional resources."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Service models",
+            "It retains data beyond a running process."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Deployment and rollback",
+      "summary": "A deployment moves a tested version into an environment.",
+      "lessons": [
+        {
+          "title": "Deployment and rollback",
+          "objective": "Explain deployment and rollback and apply the key distinction to a fictional or authorized study example.",
+          "content": "A deployment moves a tested version into an environment. A preview permits validation before production. A rollback restores an earlier known working release without losing unrelated data. Keep database migrations compatible, verify backups and require authorization before production changes.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Create a checklist with staging tests, release ID, rollback plan and approval gate. The underlying principle is that these protect users and data. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Create a checklist with staging tests, release ID, rollback plan and approval gate. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Create a checklist with staging tests, release ID, rollback plan and approval gate.",
+              "answer": "Tests, rollback and approval. These protect users and data. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should exist before a production release?",
+              "choices": [
+                "A surprise bill",
+                "Tests, rollback and approval",
+                "An unverified deletion script",
+                "Only excitement about the design"
+              ],
+              "answer": 1,
+              "explanation": "Tests, rollback and approval. These protect users and data.",
+              "whyNot": [
+                [
+                  "A surprise bill",
+                  "Cost limits should be checked."
+                ],
+                [
+                  "An unverified deletion script",
+                  "It may cause data loss."
+                ],
+                [
+                  "Only excitement about the design",
+                  "It is not readiness evidence."
+                ]
+              ],
+              "category": "Deployment and rollback"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Deployment and rollback",
+              "A deployment moves a tested version into an environment."
+            ],
+            [
+              "Reasoning",
+              "These protect users and data."
+            ],
+            [
+              "Application",
+              "Create a checklist with staging tests, release ID, rollback plan and approval gate."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Deployment and rollback",
+            "These protect users and data."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Access and cost boundaries",
+      "summary": "Use least privilege, protect credentials, and separate environments.",
+      "lessons": [
+        {
+          "title": "Access and cost boundaries",
+          "objective": "Explain access and cost boundaries and apply the key distinction to a fictional or authorized study example.",
+          "content": "Use least privilege, protect credentials, and separate environments. Free tiers may have quotas or billing rules; do not assume free means unlimited. Set budgets and alerts where supported, and never make paid changes without approval. Log actions without exposing secrets.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Write a sandbox plan that uses local files only and lists what would require explicit approval. The underlying principle is that budget authority belongs to the owner. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Write a sandbox plan that uses local files only and lists what would require explicit approval. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write a sandbox plan that uses local files only and lists what would require explicit approval.",
+              "answer": "Request budget approval first. Budget authority belongs to the owner. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is the proper response to a paid feature requirement?",
+              "choices": [
+                "Share API keys in a zip",
+                "Activate it silently",
+                "Assume all cloud usage is unlimited",
+                "Request budget approval first"
+              ],
+              "answer": 3,
+              "explanation": "Request budget approval first. Budget authority belongs to the owner.",
+              "whyNot": [
+                [
+                  "Share API keys in a zip",
+                  "It exposes credentials."
+                ],
+                [
+                  "Activate it silently",
+                  "That can cause charges."
+                ],
+                [
+                  "Assume all cloud usage is unlimited",
+                  "Quotas and terms vary."
+                ]
+              ],
+              "category": "Access and cost boundaries"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Access and cost boundaries",
+              "Use least privilege, protect credentials, and separate environments."
+            ],
+            [
+              "Reasoning",
+              "Budget authority belongs to the owner."
+            ],
+            [
+              "Application",
+              "Write a sandbox plan that uses local files only and lists what would require explicit approval."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Access and cost boundaries",
+            "Budget authority belongs to the owner."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "A resource and cost review",
+      "lessons": [
+        {
+          "title": "A resource and cost review",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional sandbox project requires storage for course files and compute only during a scheduled experiment. Map its resources, responsible owner and lifecycle. Cost and access depend on actual provider terms and settings, which must be verified before use. The exercise does not create services or incur charges. Include a test boundary, approved budget and cleanup plan, distinguishing planned resources from ones left running accidentally.",
+          "example": "A worked decision: Approved safe shutdown and retention requirements. This prevents unintended cost while preserving required data.",
+          "apply": "Draw a resource inventory with purpose, owner, approval, retention and cleanup criteria. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "A test compute resource is no longer required. What should its owner verify?",
+              "choices": [
+                "Approved safe shutdown and retention requirements",
+                "Assume deletion is safe without checking",
+                "Create extra resources to use remaining budget",
+                "Publish stored credentials for easier access"
+              ],
+              "answer": 0,
+              "explanation": "Approved safe shutdown and retention requirements. This prevents unintended cost while preserving required data.",
+              "whyNot": [
+                [
+                  "Assume deletion is safe without checking",
+                  "That can remove necessary data."
+                ],
+                [
+                  "Create extra resources to use remaining budget",
+                  "This serves no defined purpose."
+                ],
+                [
+                  "Publish stored credentials for easier access",
+                  "This undermines security."
+                ]
+              ],
+              "category": "A resource and cost review"
+            }
+          ],
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Draw a resource inventory with purpose, owner, approval, retention and cleanup criteria.",
+              "answer": "Approved safe shutdown and retention requirements. This prevents unintended cost while preserving required data. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "A resource and cost review"
+            ],
+            [
+              "Key judgment",
+              "Approved safe shutdown and retention requirements"
+            ],
+            [
+              "Study task",
+              "Draw a resource inventory with purpose, owner, approval, retention and cleanup criteria."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "A resource and cost review"
+          ],
+          [
+            "Key judgment",
+            "Approved safe shutdown and retention requirements"
+          ],
+          [
+            "Study task",
+            "Draw a resource inventory with purpose, owner, approval, retention and cleanup criteria."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Assign responsibilities in a toy service",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Assign responsibilities in a toy service",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A fictional hosted app uses a managed platform and stores sample data. Learners identify which responsibilities are documented by the provider and which remain with the app owner; the exact split depends on the product.",
+          "example": "A worked decision: The service's official responsibility docs. Responsibilities vary by product and operating model.",
+          "apply": "Build a shared-responsibility chart using a provider's official docs. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A fictional hosted app uses a managed platform and stores sample data.\n\nWhat establishes the actual responsibility split?",
+              "choices": [
+                "The service's official responsibility docs.",
+                "The color of the provider's pricing table.",
+                "The general popularity of a cloud brand.",
+                "An assumption that hosting removes all duties."
+              ],
+              "answer": 0,
+              "explanation": "The service's official responsibility docs. Responsibilities vary by product and operating model.",
+              "whyNot": [
+                [
+                  "The general popularity of a cloud brand.",
+                  "The general popularity of a cloud brand. is not supported by the case. Responsibilities vary by product and operating model."
+                ],
+                [
+                  "An assumption that hosting removes all duties.",
+                  "An assumption that hosting removes all duties. is not supported by the case. Responsibilities vary by product and operating model."
+                ],
+                [
+                  "The color of the provider's pricing table.",
+                  "The color of the provider's pricing table. is not supported by the case. Responsibilities vary by product and operating model."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Build a shared-responsibility chart using a provider's official docs.",
+              "answer": "Responsibilities vary by product and operating model. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A fictional hosted app uses a managed platform and stores sample data. Learners identify which responsibilities are documented by the provider and which remain with the app owner; the exact split depends on the product."
+            ],
+            [
+              "Work product",
+              "Build a shared-responsibility chart using a provider's official docs."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Build a shared-responsibility chart using a provider's official docs."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Estimate a mock budget",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Estimate a mock budget",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A toy platform charges two hypothetical usage units and has a separate storage category. Learners model usage and budget caps without enabling paid services or assuming a free tier covers everything.",
+          "example": "A worked decision: Expected usage, unit rates and separate charge categories. Costs depend on the rate and quantity of each billed category.",
+          "apply": "Build an example estimate and a spending-control checklist. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A toy platform charges two hypothetical usage units and has a separate storage category.\n\nWhat should a cost estimate include?",
+              "choices": [
+                "The number of promotional pages on the site.",
+                "A promise all future usage is free.",
+                "Expected usage, unit rates and separate charge categories.",
+                "Only the service's advertised starting price."
+              ],
+              "answer": 2,
+              "explanation": "Expected usage, unit rates and separate charge categories. Costs depend on the rate and quantity of each billed category.",
+              "whyNot": [
+                [
+                  "Only the service's advertised starting price.",
+                  "Only the service's advertised starting price. is not supported by the case. Costs depend on the rate and quantity of each billed category."
+                ],
+                [
+                  "A promise all future usage is free.",
+                  "A promise all future usage is free. is not supported by the case. Costs depend on the rate and quantity of each billed category."
+                ],
+                [
+                  "The number of promotional pages on the site.",
+                  "The number of promotional pages on the site. is not supported by the case. Costs depend on the rate and quantity of each billed category."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Build an example estimate and a spending-control checklist.",
+              "answer": "Costs depend on the rate and quantity of each billed category. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A toy platform charges two hypothetical usage units and has a separate storage category. Learners model usage and budget caps without enabling paid services or assuming a free tier covers everything."
+            ],
+            [
+              "Work product",
+              "Build an example estimate and a spending-control checklist."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Build an example estimate and a spending-control checklist."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "Which service holds persistent files?",
+      "choices": [
+        "A DNS label",
+        "A display setting",
+        "A short-lived compute process alone",
+        "Storage"
+      ],
+      "answer": 3,
+      "explanation": "Storage. It retains data beyond a running process.",
+      "whyNot": [
+        [
+          "A DNS label",
+          "It identifies a service rather than storing its files."
+        ],
+        [
+          "A display setting",
+          "It is unrelated."
+        ],
+        [
+          "A short-lived compute process alone",
+          "It may be replaced or stopped."
+        ]
+      ],
+      "category": "Service models"
+    },
+    {
+      "q": "What should exist before a production release?",
+      "choices": [
+        "A surprise bill",
+        "Tests, rollback and approval",
+        "An unverified deletion script",
+        "Only excitement about the design"
+      ],
+      "answer": 1,
+      "explanation": "Tests, rollback and approval. These protect users and data.",
+      "whyNot": [
+        [
+          "A surprise bill",
+          "Cost limits should be checked."
+        ],
+        [
+          "An unverified deletion script",
+          "It may cause data loss."
+        ],
+        [
+          "Only excitement about the design",
+          "It is not readiness evidence."
+        ]
+      ],
+      "category": "Deployment and rollback"
+    },
+    {
+      "q": "What is the proper response to a paid feature requirement?",
+      "choices": [
+        "Share API keys in a zip",
+        "Activate it silently",
+        "Assume all cloud usage is unlimited",
+        "Request budget approval first"
+      ],
+      "answer": 3,
+      "explanation": "Request budget approval first. Budget authority belongs to the owner.",
+      "whyNot": [
+        [
+          "Share API keys in a zip",
+          "It exposes credentials."
+        ],
+        [
+          "Activate it silently",
+          "That can cause charges."
+        ],
+        [
+          "Assume all cloud usage is unlimited",
+          "Quotas and terms vary."
+        ]
+      ],
+      "category": "Access and cost boundaries"
+    },
+    {
+      "q": "A test compute resource is no longer required. What should its owner verify?",
+      "choices": [
+        "Approved safe shutdown and retention requirements",
+        "Assume deletion is safe without checking",
+        "Create extra resources to use remaining budget",
+        "Publish stored credentials for easier access"
+      ],
+      "answer": 0,
+      "explanation": "Approved safe shutdown and retention requirements. This prevents unintended cost while preserving required data.",
+      "whyNot": [
+        [
+          "Assume deletion is safe without checking",
+          "That can remove necessary data."
+        ],
+        [
+          "Create extra resources to use remaining budget",
+          "This serves no defined purpose."
+        ],
+        [
+          "Publish stored credentials for easier access",
+          "This undermines security."
+        ]
+      ],
+      "category": "A resource and cost review"
+    },
+    {
+      "q": "A fictional hosted app uses a managed platform and stores sample data.\n\nWhat establishes the actual responsibility split?",
+      "choices": [
+        "The service's official responsibility docs.",
+        "The color of the provider's pricing table.",
+        "The general popularity of a cloud brand.",
+        "An assumption that hosting removes all duties."
+      ],
+      "answer": 0,
+      "explanation": "The service's official responsibility docs. Responsibilities vary by product and operating model.",
+      "whyNot": [
+        [
+          "The general popularity of a cloud brand.",
+          "The general popularity of a cloud brand. is not supported by the case. Responsibilities vary by product and operating model."
+        ],
+        [
+          "An assumption that hosting removes all duties.",
+          "An assumption that hosting removes all duties. is not supported by the case. Responsibilities vary by product and operating model."
+        ],
+        [
+          "The color of the provider's pricing table.",
+          "The color of the provider's pricing table. is not supported by the case. Responsibilities vary by product and operating model."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A toy platform charges two hypothetical usage units and has a separate storage category.\n\nWhat should a cost estimate include?",
+      "choices": [
+        "The number of promotional pages on the site.",
+        "A promise all future usage is free.",
+        "Expected usage, unit rates and separate charge categories.",
+        "Only the service's advertised starting price."
+      ],
+      "answer": 2,
+      "explanation": "Expected usage, unit rates and separate charge categories. Costs depend on the rate and quantity of each billed category.",
+      "whyNot": [
+        [
+          "Only the service's advertised starting price.",
+          "Only the service's advertised starting price. is not supported by the case. Costs depend on the rate and quantity of each billed category."
+        ],
+        [
+          "A promise all future usage is free.",
+          "A promise all future usage is free. is not supported by the case. Costs depend on the rate and quantity of each billed category."
+        ],
+        [
+          "The number of promotional pages on the site.",
+          "The number of promotional pages on the site. is not supported by the case. Costs depend on the rate and quantity of each billed category."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

@@ -10,7 +10,7 @@
    and within 30 days of any official blueprint change. */
 const addMonths = (d, m) => { const x = new Date(d + 'T12:00'); x.setMonth(x.getMonth() + m); return x.toISOString().slice(0, 10); };
 var STATUS_INFO = {
-  'Preview':'Content is complete and checked by McLearn, but no documented outside review has been recorded yet.',
+  'Preview':'Learning content is available, but no documented outside review has been recorded yet.',
   'Reviewed':'A dated, documented content review is on record.',
   'Verified Alignment':'Checked line by line against the official specification, reviewed by named, qualified subject-matter and assessment reviewers, with every official topic covered.'
 };

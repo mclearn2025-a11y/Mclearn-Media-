@@ -1,5 +1,5 @@
 /* ===================== Slide videos for every lesson (lessonvideo.js) =====================
-   Every lesson has a narrated slide video built from the lesson itself: title, goal, key ideas, the lesson's pictures,
+   Every lesson has a generated narrated and animated teaching sequence built from the lesson itself: title, goal, key ideas, the lesson's pictures,
    a worked example, key terms, a pause-and-answer check and a wrap-up. The device's own voice narrates it (free, offline,
    nothing to download), captions are on by default, and the full transcript is one tap away.
    It never plays by itself. Keyboard: Space or K play/pause, Left/Right arrows previous/next slide, C captions, F full screen.
@@ -20,7 +20,7 @@ function buildSlides(c, i){
     say:T(`Welcome to McLearn Media. ${c.title}. Lesson ${i + 1}: ${l.title}.`, `Bienvenido a McLearn Media. ${c.title}. Lección ${i + 1}: ${l.title}.`)});
   if (l.objective) S2.push({kind:'goal', html:`<p class="sv-kicker">${T('Your goal', 'Tu meta')}</p><h3>${e(T('By the end, you will be able to ', 'Al final podrás ') + lowerFirst(l.objective))}</h3>`, say:T('By the end of this lesson, you will be able to ', 'Al final de esta lección podrás ') + lowerFirst(l.objective)});
   const TT = l.teach && !es ? l.teach : null;
-  if (TT) { const t = clip(plain(TT.talk), 600); S2.push({kind:'talk', html:`<p class="sv-kicker">Let's talk</p><p style="font-size:clamp(.82rem,2.2cqi,1.3rem)">${e(t)}</p>`, say:t}); }
+  if (TT && TT.talk) { const t = clip(plain(TT.talk), 600); S2.push({kind:'talk', html:`<p class="sv-kicker">Let's talk</p><p style="font-size:clamp(.82rem,2.2cqi,1.3rem)">${e(t)}</p>`, say:t}); }
   const ideas = (typeof keyIdeas === 'function' ? keyIdeas(l, 6) : []).map(plain).filter(Boolean);
   const usedT = new Set();
   ideas.forEach((t, k) => { const term = terms.find(x => x.t && !usedT.has(x.t) && String(t).toLowerCase().includes(String(x.t).toLowerCase().replace(/\s*\(.*\)$/, ''))); if (term) usedT.add(term.t);
@@ -33,15 +33,13 @@ function buildSlides(c, i){
   S2.splice(Math.min(S2.length, 4), 0, ...topic);
   const ex = String(l.example || '').split(/\n\s*\n/).map(p => plain(p).trim()).filter(p => p && !/^%chart/.test(p));
   if (ex.length) { const txt = clip(ex.slice(0, 2).join(' '), 520); S2.push({kind:'example', html:`<p class="sv-kicker">${T('Show me: an example', 'Muéstrame: un ejemplo')}</p><p style="font-size:clamp(.8rem,2.15cqi,1.25rem)">${e(txt)}</p>`, say:T('Here is an example. ', 'Aquí hay un ejemplo. ') + txt}); }
-  if (TT) { const t = clip(plain(TT.example2), 520); S2.push({kind:'example', html:`<p class="sv-kicker">Another real-life example</p><p style="font-size:clamp(.8rem,2.15cqi,1.25rem)">${e(t)}</p>`, say:'Here is another example from everyday life. ' + t}); }
+  if (TT && TT.example2) { const t = clip(plain(TT.example2), 520); S2.push({kind:'example', html:`<p class="sv-kicker">Another real-life example</p><p style="font-size:clamp(.8rem,2.15cqi,1.25rem)">${e(t)}</p>`, say:'Here is another example from everyday life. ' + t}); }
   if (terms.length) { const tt = terms.slice(0, 5); S2.push({kind:'terms', html:`<p class="sv-kicker">${T('Key terms', 'Términos clave')}</p><ul>${tt.map(x => `<li><b>${e(x.t)}</b>: ${e(clip(x.d, 110))}</li>`).join('')}</ul>`, say:T('Key terms to know. ', 'Términos clave. ') + tt.map(x => x.t + ': ' + clip(x.d, 160)).join('. ')}); }
   S2.push(...map);
-  const q = (l.quiz || [])[0];
-  if (q) { const L = 'ABCDE';
-    S2.push({kind:'check', pause:5, html:`<p class="sv-kicker">${T('Check yourself: pause and choose', 'Compruébalo: pausa y elige')}</p><h3 style="font-size:clamp(.95rem,2.8cqi,1.7rem)">${e(clip(q.q, 260))}</h3><div class="sv-q">${q.choices.map((ch, n) => `<span class="opt-l">${L[n]}) ${e(clip(ch, 120))}</span>`).join('')}</div>`, say:T('Check yourself. ', 'Compruébalo. ') + q.q + ' ' + q.choices.map((ch, n) => L[n] + ': ' + ch).join('. ') + T('. Pause the video if you need more time.', '. Pausa el video si necesitas más tiempo.')});
-    S2.push({kind:'answer', html:`<p class="sv-kicker">${T('The answer', 'La respuesta')}</p><div class="sv-q">${q.choices.map((ch, n) => `<span class="opt-l${n === q.answer ? ' right' : ''}">${L[n]}) ${e(clip(ch, 120))}${n === q.answer ? ' ✓' : ''}</span>`).join('')}</div><p style="margin-top:.6em">${e(clip(q.explanation, 260))}</p>`, say:T(`The answer is ${L[q.answer]}: ${q.choices[q.answer]}. `, `La respuesta es ${L[q.answer]}: ${q.choices[q.answer]}. `) + (q.explanation || '')}); }
-  if (TT) { const q0 = TT.think[0][0]; S2.push({kind:'check', pause:8, html:`<p class="sv-kicker">Think about it: pause the video</p><h3 style="font-size:clamp(.95rem,2.8cqi,1.7rem)">${e(q0)}</h3><p>Say your answer out loud or jot it down. Then press play.</p>`, say:'Now I want you to think. ' + q0 + ' Pause the video and say your answer out loud, or jot it down.'});
-    if (l.apply) S2.push({kind:'apply', html:`<p class="sv-kicker">Your turn: apply it</p><p style="font-size:clamp(.8rem,2.15cqi,1.25rem)">${e(clip(l.apply, 360))}</p><p class="tiny">${e(clip(TT.reflect, 200))}</p>`, say:'Your turn. ' + clip(l.apply, 360) + ' When you finish, reflect on this: ' + TT.reflect}); }
+  // Ungraded retrieval prompt: assessment questions, choices and answer keys are never copied into media.
+  const prompt = TT && TT.think && TT.think[0] && TT.think[0][0] ? TT.think[0][0] : T('Explain one key idea in your own words. Where would you apply it, and how would you check your reasoning?', 'Explica una idea clave con tus palabras. ¿Dónde la aplicarías y cómo comprobarías tu razonamiento?');
+  S2.push({kind:'check', pause:true, html:`<p class="sv-kicker">${T('Pause and reflect', 'Pausa y reflexiona')}</p><h3>${e(prompt)}</h3><p>${T('Think or write your response before continuing. This is not graded.', 'Piensa o escribe tu respuesta antes de continuar. No se califica.')}</p>`, say:prompt});
+  if (l.apply) { const a=clip(plain(l.apply),600); S2.push({kind:'apply',html:`<p class="sv-kicker">${T('Put it into practice', 'Ponlo en práctica')}</p><p>${e(a)}</p>`,say:a}); }
   S2.push({kind:'end', html:`<p class="sv-kicker">${T('Nice work', 'Buen trabajo')}</p><h3>${e(T('That was ', 'Eso fue ') + l.title)}</h3><p>${e(nx ? T('Next: ' + nx.title, 'Siguiente: ' + nx.title) : T('You have reached the last lesson. Try the course practice next.', 'Llegaste a la última lección. Prueba la práctica del curso.'))}</p>`,
     say:T(`That's ${l.title}. Now scroll down to read the full lesson, try the practice exercises and the quick check.${nx ? ' Next up: ' + nx.title + '.' : ''}`, `Eso fue ${l.title}. Ahora baja para leer la lección completa, hacer los ejercicios y la comprobación rápida.${nx ? ' Siguiente: ' + nx.title + '.' : ''}`)});
   return S2;
@@ -49,9 +47,10 @@ function buildSlides(c, i){
 const words = t => String(t || '').split(/\s+/).filter(Boolean).length;
 const minutes = sl => Math.max(1, Math.round(sl.reduce((a, s) => a + words(s.say), 0) / 150 + sl.length * 0.03));
 window.lessonVideoSlides = buildSlides;
+window.stopLessonMedia = () => { if(P.playing && root()) pause(); };
 
 /* ---------- Player ---------- */
-const P = {c:null, i:0, slides:[], k:0, playing:false, gen:0, cc:true, timer:0, sent:[], si:0, lang:'en'};
+const P = {c:null, i:0, slides:[], k:0, playing:false, gen:0, cc:true, rate:1, timer:0, sent:[], si:0, lang:'en'};
 const root = () => document.getElementById('sv');
 const reduce = () => !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
 const hasVoice = () => typeof DEV !== 'undefined' && DEV.speech;
@@ -66,35 +65,36 @@ function playerHTML(){ const n = P.slides.length;
   <button class="btn sm ghost" data-act="svCC" aria-pressed="${P.cc}" aria-keyshortcuts="C">CC</button>
   <button class="btn sm ghost" data-act="svFull" aria-keyshortcuts="F">${P.lang === 'es' ? 'Pantalla completa' : 'Full screen'}</button>
   <button class="btn sm ghost" data-act="svClose">${P.lang === 'es' ? 'Cerrar' : 'Close'}</button></div>
+  <div class="sv-settings"><label>Chapter <select data-act="svSeek" aria-label="Choose a chapter">${P.slides.map((s,i)=>`<option value="${i}">${i+1}. ${e(({title:'Introduction',goal:'Learning goal',idea:'Key idea',picture:'Visual guide',example:'Worked example',terms:'Vocabulary',check:'Reflection',apply:'Application',end:'Next steps',talk:'Explanation'})[s.kind] || s.kind)}</option>`).join('')}</select></label><label>Speed <select data-act="svRate" aria-label="Narration speed">${[.75,1,1.25,1.5,1.75].map(r=>`<option value="${r}" ${r===P.rate?'selected':''}>${r}×</option>`).join('')}</select></label><label>Voice <select data-act="voice" aria-label="Narration voice">${typeof DEV!=='undefined'&&DEV.speech?voiceOptions():'<option value="">Voice unavailable</option>'}</select></label><button class="btn sm quiet" data-act="soundToggle" aria-pressed="${soundOn()}">${soundOn()?'Sound on · Turn off':'Sound off · Turn on'}</button></div>
   <details style="padding:0 12px 10px"><summary>${P.lang === 'es' ? 'Transcripción' : 'Transcript'}</summary><ol class="small">${P.slides.map(s => `<li>${e(s.say)}</li>`).join('')}</ol></details>
   ${hasVoice() ? '' : `<p class="tiny muted" style="padding:0 12px 10px">${P.lang === 'es' ? 'Este dispositivo no tiene voz; las diapositivas avanzan a ritmo de lectura con subtítulos.' : 'This device has no reading voice, so the slides advance at a reading pace with captions.'}</p>`}</div>`; }
-function show(k){ const st = document.getElementById('svStage'); if (!st) return; P.k = Math.max(0, Math.min(P.slides.length - 1, k)); const s = P.slides[P.k];
+function show(k){ const st = document.getElementById('svStage'); if (!st) return; P.reflected=false; P.k = Math.max(0, Math.min(P.slides.length - 1, k)); const s = P.slides[P.k];
   st.className = 'sv-stage' + (s.light ? ' light' : ''); st.innerHTML = `<div class="sv-slide${reduce() ? '' : ' sv-fade'}">${s.html}</div><span class="sv-num" aria-hidden="true">${P.k + 1} / ${P.slides.length}</span><span class="sv-logo" aria-hidden="true">${LOGO}</span>`;
   const pr = document.getElementById('svProg'); if (pr) { pr.setAttribute('aria-valuenow', P.k + 1); pr.querySelector('i').style.width = ((P.k + 1) / P.slides.length * 100) + '%'; }
   const ct = document.getElementById('svCount'); if (ct) ct.textContent = (P.k + 1) + ' / ' + P.slides.length;
-  cap(s.say); }
+  const sel=root() && root().querySelector('[data-act="svSeek"]'); if(sel) sel.value=String(P.k); st.scrollTop=0; cap(s.say); }
 function cap(t){ const c = document.getElementById('svCap'); if (c) c.textContent = t; }
 function setBtn(){ const b = document.getElementById('svPlay'); if (b) b.textContent = P.playing ? (P.lang === 'es' ? 'Pausa' : 'Pause') : (P.lang === 'es' ? 'Reproducir' : 'Play'); }
 function speakSlide(){
   stopVoice(); const g = P.gen, s = P.slides[P.k]; if (!s) return;
-  const next = () => { if (g !== P.gen || !P.playing) return; if (P.k >= P.slides.length - 1) { P.playing = false; setBtn(); return; } P.timer = setTimeout(() => { if (g !== P.gen || !P.playing) return; show(P.k + 1); speakSlide(); }, 700 + (s.pause || 0) * 1000); };
-  if (!hasVoice()) { P.timer = setTimeout(next, Math.max(3500, words(s.say) / 2.6 * 1000)); return; }
+  const next = () => { if (g !== P.gen || !P.playing) return; if (s.pause && !P.reflected) { P.reflected=true; P.playing=false; setBtn(); cap(s.say); return; } P.reflected=false; if (P.k >= P.slides.length - 1) { P.playing = false; setBtn(); return; } P.timer = setTimeout(() => { if (g !== P.gen || !P.playing) return; show(P.k + 1); speakSlide(); }, 700); };
+  if (!hasVoice() || !soundOn()) { P.timer = setTimeout(next, Math.max(3500, words(s.say) / 2.6 * 1000)); return; }
   const parts = typeof sentences === 'function' ? sentences(s.say) : [s.say]; let n = 0;
   const one = () => { if (g !== P.gen || !P.playing) return; if (n >= parts.length) { next(); return; } const t = parts[n].trim(); if (!t) { n++; one(); return; }
-    cap(t); const u = new SpeechSynthesisUtterance(t), v = S.voice && speechSynthesis.getVoices().find(x => x.voiceURI === S.voice);
-    if (P.lang === 'es') { const sv = v && /^es/i.test(v.lang) ? v : speechSynthesis.getVoices().find(x => /^es/i.test(x.lang)); if (sv) { u.voice = sv; u.lang = sv.lang; } else u.lang = 'es-US'; }
-    else if (v) { u.voice = v; u.lang = v.lang; } else u.lang = 'en-US';
-    u.rate = +S.speechRate || 1; u.onend = () => { if (g !== P.gen) return; n++; one(); };
+    cap(t); const u = new SpeechSynthesisUtterance(t);
+    speechConfig(u, P.lang === 'es' ? 'es-US' : 'en-US', P.rate); u.onend = () => { if (g !== P.gen) return; n++; one(); };
     u.onerror = ev => { if (g !== P.gen || /interrupted|canceled/.test(ev.error)) return; P.timer = setTimeout(() => { n++; one(); }, Math.max(1500, words(t) / 2.6 * 1000)); };
-    speechSynthesis.speak(u); };
+    if(!speechPlay(u))P.timer=setTimeout(next,Math.max(1500,words(t)/2.6*1000)); };
   one();
 }
-function play(){ if (typeof speakStop === 'function' && typeof SPK !== 'undefined' && SPK.on) speakStop(); P.playing = true; setBtn(); speakSlide(); if (typeof syncWake === 'function') try { syncWake(); } catch (_) {} }
+window.syncLessonSound=()=>{if(root()&&P.playing)speakSlide();};
+window.refreshLessonVoice=()=>{if(root()&&P.playing&&soundOn())speakSlide();};
+function play(){ if(P.reflected){P.reflected=false;show(P.k+1);} startVoiceChannel(); P.playing = true; setBtn(); speakSlide(); if (typeof syncWake === 'function') try { syncWake(); } catch (_) {} }
 function pause(){ P.playing = false; stopVoice(); setBtn(); cap(P.slides[P.k].say); }
 function closePlayer(){ pause(); const r = root(); if (!r) return; if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); r.outerHTML = startCard(P.c, P.i); const b = document.querySelector('[data-act="svOpen"]'); if (b) b.focus(); }
 function startCard(c, i){ const sl = buildSlides(c, i), es = c.lessons[i].lang === 'es';
   return `<div class="sv-start" id="svStart"><button class="sv-thumb" data-act="svOpen" data-c="${c.slug}" data-i="${i}" aria-label="${e((es ? 'Ver el video de diapositivas: ' : 'Watch the slide video: ') + c.lessons[i].title)}">${typeof ico === 'function' ? '' : ''}<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><circle cx="12" cy="12" r="11" fill="rgba(255,255,255,.18)"/><path d="M9.5 7.5v9l7.5-4.5z"/></svg></button>
-  <div class="t"><b>${es ? 'Mira esta lección' : 'Watch this lesson'}</b> <span class="tiny muted">· ${sl.length} ${es ? 'diapositivas' : 'slides'} · ${es ? 'unos' : 'about'} ${minutes(sl)} min</span><p class="small muted" style="margin:4px 0 0">${es ? 'Video de diapositivas narrado por la voz de tu dispositivo, con imágenes, un ejemplo y una pregunta. Subtítulos activados.' : 'A narrated slide video made from this lesson, with its pictures, an example and a check question. Narrated by your device\'s voice; captions on.'}</p></div></div>`; }
+  <div class="t"><b>${es ? 'Mira esta lección' : 'Watch this lesson'}</b> <span class="tiny muted">· ${sl.length} ${es ? 'diapositivas' : 'slides'} · ${es ? 'unos' : 'about'} ${minutes(sl)} min</span><p class="small muted" style="margin:4px 0 0">${es ? 'Presentación animada con explicaciones visuales y reflexión. Voz del dispositivo, subtítulos y transcripción.' : 'Animated lesson presentation with visual explanations and a reflection. Device narration, captions and transcript.'}</p></div></div>`; }
 
 /* ---------- Free videos from official sources (links only; checked 2026-12-11) ----------
    Add or change entries here: course id -> [[label, https link, short note]]. Keep to official or nonprofit sources,
@@ -118,13 +118,17 @@ document.addEventListener('keydown', ev => { const r = root(); if (!r || !r.cont
   const k = ev.key; if (k === ' ' || k === 'k' || k === 'K') { if (ev.target.tagName === 'BUTTON' && k === ' ') return; ev.preventDefault(); P.playing ? pause() : play(); }
   else if (k === 'ArrowRight') { ev.preventDefault(); A.svNext(); } else if (k === 'ArrowLeft') { ev.preventDefault(); A.svPrev(); } else if (k === 'c' || k === 'C') A.svCC(r.querySelector('[data-act=svCC]')); else if (k === 'f' || k === 'F') A.svFull(); });
 Object.assign(A, {
-  svOpen(b){ const c = bySlug(b.dataset.c), i = +b.dataset.i; P.c = c; P.i = i; P.lang = c.lessons[i].lang === 'es' ? 'es' : 'en'; P.slides = buildSlides(c, i); P.k = 0; P.playing = false;
+  svOpen(b){ const c = bySlug(b.dataset.c), i = +b.dataset.i; P.c = c; P.i = i; P.lang = c.lessons[i].lang === 'es' ? 'es' : 'en'; P.slides = buildSlides(c, i); P.k = 0; P.rate=+S.speechRate||1; P.reflected=false; P.playing = false;
     const s = document.getElementById('svStart'); s.outerHTML = playerHTML(); show(0); play(); const r = root(); if (r) r.focus(); },
   svToggle(){ P.playing ? pause() : play(); },
+  svSeek(b){const was=P.playing; stopVoice(); show(+b.value);if(was)speakSlide();},
+  svRate(b){P.rate=+b.value; if(P.playing)speakSlide();},
+  svMute(){setSound(!soundOn());},
+
   svNext(){ const was = P.playing; stopVoice(); show(P.k + 1); if (was) speakSlide(); },
   svPrev(){ const was = P.playing; stopVoice(); show(P.k - 1); if (was) speakSlide(); },
   svCC(b){ P.cc = !P.cc; const c = document.getElementById('svCap'); if (c) c.hidden = !P.cc; if (b) b.setAttribute('aria-pressed', String(P.cc)); },
-  svFull(){ const r = root(); if (!r) return; if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); else if (r.requestFullscreen) r.requestFullscreen().catch(() => toast('Full screen is not available here.')); },
+  svFull(){ const r = root(); if (!r) return; if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); else if(r.classList.contains('sv-expanded'))r.classList.remove('sv-expanded');else if (r.requestFullscreen) r.requestFullscreen().catch(() => r.classList.add('sv-expanded'));else r.classList.add('sv-expanded'); },
   svClose(){ closePlayer(); }
 });
 AFTER.push(() => {

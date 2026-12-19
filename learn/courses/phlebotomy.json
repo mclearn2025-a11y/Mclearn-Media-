@@ -1,0 +1,724 @@
+{
+  "id": "phlebotomy",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "health",
+  "division": "original",
+  "title": "Phlebotomy Foundations",
+  "tagline": "Understand specimen workflow, terminology, traceability and training requirements; no hands-on collection instructions.",
+  "description": "Understand specimen workflow, terminology, traceability and training requirements; no hands-on collection instructions. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "objectives": [
+    "Explain specimen journey and apply the key distinction to a fictional or authorized study example.",
+    "Explain preanalytical quality and apply the key distinction to a fictional or authorized study example.",
+    "Explain training and safety and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "BLS Occupational Outlook Handbook — Healthcare occupations",
+      "https://www.bls.gov/ooh/healthcare/"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Specimen journey",
+      "summary": "A specimen travels from an order to collection, identification, transport, laboratory processing and reporting.",
+      "lessons": [
+        {
+          "title": "Specimen journey",
+          "objective": "Explain specimen journey and apply the key distinction to a fictional or authorized study example.",
+          "content": "A specimen travels from an order to collection, identification, transport, laboratory processing and reporting. The collection process must be learned in supervised training. Traceability means the lab can connect the specimen to the correct person and order. A break in identity or documentation can make otherwise accurate testing unusable.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Draw a specimen journey for a fictional order and mark where identity and custody need to be checked. The underlying principle is that it makes the sample's identity auditable. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Draw a specimen journey for a fictional order and mark where identity and custody need to be checked. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Draw a specimen journey for a fictional order and mark where identity and custody need to be checked.",
+              "answer": "Linking sample, person and order. It makes the sample's identity auditable. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is traceability?",
+              "choices": [
+                "Guessing whose sample is closest",
+                "Removing labels for speed",
+                "Linking sample, person and order",
+                "Recording results before collection"
+              ],
+              "answer": 2,
+              "explanation": "Linking sample, person and order. It makes the sample's identity auditable.",
+              "whyNot": [
+                [
+                  "Guessing whose sample is closest",
+                  "Guesswork cannot establish identity."
+                ],
+                [
+                  "Removing labels for speed",
+                  "It loses essential linkage."
+                ],
+                [
+                  "Recording results before collection",
+                  "It breaks the workflow."
+                ]
+              ],
+              "category": "Specimen journey"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Specimen journey",
+              "A specimen travels from an order to collection, identification, transport, laboratory processing and reporting."
+            ],
+            [
+              "Reasoning",
+              "It makes the sample's identity auditable."
+            ],
+            [
+              "Application",
+              "Draw a specimen journey for a fictional order and mark where identity and custody need to be checked."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Specimen journey",
+            "It makes the sample's identity auditable."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Preanalytical quality",
+      "summary": "Preanalytical errors occur before an analysis, including identification, order and transport problems.",
+      "lessons": [
+        {
+          "title": "Preanalytical quality",
+          "objective": "Explain preanalytical quality and apply the key distinction to a fictional or authorized study example.",
+          "content": "Preanalytical errors occur before an analysis, including identification, order and transport problems. They may undermine the usefulness of a later test. Laboratory and employer procedures specify collection and rejection criteria; do not improvise collection, timing or storage based on this course.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: A fictional lab receives a specimen with an unclear identifier. Identify the issue and the authorized policy owner. The underlying principle is that it occurs before the test runs. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "A fictional lab receives a specimen with an unclear identifier. Identify the issue and the authorized policy owner. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "A fictional lab receives a specimen with an unclear identifier. Identify the issue and the authorized policy owner.",
+              "answer": "Unclear specimen identity. It occurs before the test runs. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which is a preanalytical error?",
+              "choices": [
+                "Unclear specimen identity",
+                "A medical opinion",
+                "A report printed after analysis",
+                "A sample correctly verified"
+              ],
+              "answer": 0,
+              "explanation": "Unclear specimen identity. It occurs before the test runs.",
+              "whyNot": [
+                [
+                  "A medical opinion",
+                  "It is not the sample quality issue."
+                ],
+                [
+                  "A report printed after analysis",
+                  "It is post-analytical."
+                ],
+                [
+                  "A sample correctly verified",
+                  "That is an example of quality control."
+                ]
+              ],
+              "category": "Preanalytical quality"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Preanalytical quality",
+              "Preanalytical errors occur before an analysis, including identification, order and transport problems."
+            ],
+            [
+              "Reasoning",
+              "It occurs before the test runs."
+            ],
+            [
+              "Application",
+              "A fictional lab receives a specimen with an unclear identifier. Identify the issue and the authorized policy owner."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Preanalytical quality",
+            "It occurs before the test runs."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Training and safety",
+      "summary": "Phlebotomy involves blood exposure and sharps risk.",
+      "lessons": [
+        {
+          "title": "Training and safety",
+          "objective": "Explain training and safety and apply the key distinction to a fictional or authorized study example.",
+          "content": "Phlebotomy involves blood exposure and sharps risk. Employer-specific safety training, supervised techniques and applicable credentials are essential. Read the OSHA bloodborne pathogens overview and compare local job requirements and program clinical placements before committing.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Create a question list for a program: supervised collection, exposure training, competencies and credential eligibility. The underlying principle is that hands-on skill needs practical assessment. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Create a question list for a program: supervised collection, exposure training, competencies and credential eligibility. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Create a question list for a program: supervised collection, exposure training, competencies and credential eligibility.",
+              "answer": "Conceptual readiness only. Hands-on skill needs practical assessment. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does this course establish?",
+              "choices": [
+                "Conceptual readiness only",
+                "OSHA certification",
+                "Independent collection competence",
+                "Automatic employment"
+              ],
+              "answer": 0,
+              "explanation": "Conceptual readiness only. Hands-on skill needs practical assessment.",
+              "whyNot": [
+                [
+                  "OSHA certification",
+                  "This is not employer-required training."
+                ],
+                [
+                  "Independent collection competence",
+                  "No supervised collection occurred."
+                ],
+                [
+                  "Automatic employment",
+                  "Employers decide qualifications."
+                ]
+              ],
+              "category": "Training and safety"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Training and safety",
+              "Phlebotomy involves blood exposure and sharps risk."
+            ],
+            [
+              "Reasoning",
+              "Hands-on skill needs practical assessment."
+            ],
+            [
+              "Application",
+              "Create a question list for a program: supervised collection, exposure training, competencies and credential eligibility."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Training and safety",
+            "Hands-on skill needs practical assessment."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "Traceability without collection",
+      "lessons": [
+        {
+          "title": "Traceability without collection",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional classroom uses mock specimen identifiers on paper only. An invented request has identifier A17 while the training label says A71. The task is to recognize a traceability conflict, not perform specimen collection or decide patient care. A record is only useful when its links refer to the correct subject and request. Do not silently edit a conflicting record to make it look consistent. Describe what you can observe and what a qualified supervisor must establish under the appropriate policy.",
+          "example": "A worked decision: Flag the mismatch for authorized verification. Traceability requires a verified connection.",
+          "apply": "Create a discrepancy log for the two synthetic identifiers; identify the verification authority and unknowns. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "The mock request and label identifiers conflict. What is the appropriate conceptual response?",
+              "choices": [
+                "Flag the mismatch for authorized verification",
+                "Erase every conflicting record",
+                "Assume the shorter identifier is correct",
+                "Swap the digits and mark it confirmed"
+              ],
+              "answer": 0,
+              "explanation": "Flag the mismatch for authorized verification. Traceability requires a verified connection.",
+              "whyNot": [
+                [
+                  "Erase every conflicting record",
+                  "That destroys the evidence trail."
+                ],
+                [
+                  "Assume the shorter identifier is correct",
+                  "Identifier length does not establish identity."
+                ],
+                [
+                  "Swap the digits and mark it confirmed",
+                  "An invented correction is not verification."
+                ]
+              ],
+              "category": "Traceability without collection"
+            }
+          ],
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Create a discrepancy log for the two synthetic identifiers; identify the verification authority and unknowns.",
+              "answer": "Flag the mismatch for authorized verification. Traceability requires a verified connection. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "Traceability without collection"
+            ],
+            [
+              "Key judgment",
+              "Flag the mismatch for authorized verification"
+            ],
+            [
+              "Study task",
+              "Create a discrepancy log for the two synthetic identifiers; identify the verification authority and unknowns."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "Traceability without collection"
+          ],
+          [
+            "Key judgment",
+            "Flag the mismatch for authorized verification"
+          ],
+          [
+            "Study task",
+            "Create a discrepancy log for the two synthetic identifiers; identify the verification authority and unknowns."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Trace specimen identifiers",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Trace specimen identifiers",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A classroom exercise uses fictional specimen labels and mock requisitions. One identifier differs. The learner flags the discrepancy and records which verification is needed without altering a real label or performing collection.",
+          "example": "A worked decision: Two records disagree on the specimen identifier. An identifier conflict threatens traceability.",
+          "apply": "Build a mock match checklist and discrepancy report. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A classroom exercise uses fictional specimen labels and mock requisitions.\n\nWhich finding needs verification?",
+              "choices": [
+                "Both mock records use the same identifier.",
+                "Both labels carry the same training mark.",
+                "Two records disagree on the specimen identifier.",
+                "A completed field has a matching date."
+              ],
+              "answer": 2,
+              "explanation": "Two records disagree on the specimen identifier. An identifier conflict threatens traceability.",
+              "whyNot": [
+                [
+                  "Both mock records use the same identifier.",
+                  "Both mock records use the same identifier. is not supported by the case. An identifier conflict threatens traceability."
+                ],
+                [
+                  "A completed field has a matching date.",
+                  "A completed field has a matching date. is not supported by the case. An identifier conflict threatens traceability."
+                ],
+                [
+                  "Both labels carry the same training mark.",
+                  "Both labels carry the same training mark. is not supported by the case. An identifier conflict threatens traceability."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Build a mock match checklist and discrepancy report.",
+              "answer": "An identifier conflict threatens traceability. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A classroom exercise uses fictional specimen labels and mock requisitions. One identifier differs. The learner flags the discrepancy and records which verification is needed without altering a real label or performing collection."
+            ],
+            [
+              "Work product",
+              "Build a mock match checklist and discrepancy report."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Build a mock match checklist and discrepancy report."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Evaluate training claims",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Evaluate training claims",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A candidate compares classroom-only study with a program describing supervised competency assessment. The learner verifies the requirements of the intended employer and credential organization, and distinguishes education from authorization.",
+          "example": "A worked decision: Documented assessment under an authorized supervisor. Documented supervised assessment is evidence of observed competency.",
+          "apply": "Create a program comparison with clinical component, assessment and credential source. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A candidate compares classroom-only study with a program describing supervised competency assessment.\n\nWhich detail supports a competency claim?",
+              "choices": [
+                "Documented assessment under an authorized supervisor.",
+                "A video testimonial about convenience.",
+                "An animated course completion certificate.",
+                "A stock photo of collection equipment."
+              ],
+              "answer": 0,
+              "explanation": "Documented assessment under an authorized supervisor. Documented supervised assessment is evidence of observed competency.",
+              "whyNot": [
+                [
+                  "A stock photo of collection equipment.",
+                  "A stock photo of collection equipment. is not supported by the case. Documented supervised assessment is evidence of observed competency."
+                ],
+                [
+                  "An animated course completion certificate.",
+                  "An animated course completion certificate. is not supported by the case. Documented supervised assessment is evidence of observed competency."
+                ],
+                [
+                  "A video testimonial about convenience.",
+                  "A video testimonial about convenience. is not supported by the case. Documented supervised assessment is evidence of observed competency."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Create a program comparison with clinical component, assessment and credential source.",
+              "answer": "Documented supervised assessment is evidence of observed competency. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A candidate compares classroom-only study with a program describing supervised competency assessment. The learner verifies the requirements of the intended employer and credential organization, and distinguishes education from authorization."
+            ],
+            [
+              "Work product",
+              "Create a program comparison with clinical component, assessment and credential source."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Create a program comparison with clinical component, assessment and credential source."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "What is traceability?",
+      "choices": [
+        "Guessing whose sample is closest",
+        "Removing labels for speed",
+        "Linking sample, person and order",
+        "Recording results before collection"
+      ],
+      "answer": 2,
+      "explanation": "Linking sample, person and order. It makes the sample's identity auditable.",
+      "whyNot": [
+        [
+          "Guessing whose sample is closest",
+          "Guesswork cannot establish identity."
+        ],
+        [
+          "Removing labels for speed",
+          "It loses essential linkage."
+        ],
+        [
+          "Recording results before collection",
+          "It breaks the workflow."
+        ]
+      ],
+      "category": "Specimen journey"
+    },
+    {
+      "q": "Which is a preanalytical error?",
+      "choices": [
+        "Unclear specimen identity",
+        "A medical opinion",
+        "A report printed after analysis",
+        "A sample correctly verified"
+      ],
+      "answer": 0,
+      "explanation": "Unclear specimen identity. It occurs before the test runs.",
+      "whyNot": [
+        [
+          "A medical opinion",
+          "It is not the sample quality issue."
+        ],
+        [
+          "A report printed after analysis",
+          "It is post-analytical."
+        ],
+        [
+          "A sample correctly verified",
+          "That is an example of quality control."
+        ]
+      ],
+      "category": "Preanalytical quality"
+    },
+    {
+      "q": "What does this course establish?",
+      "choices": [
+        "Conceptual readiness only",
+        "OSHA certification",
+        "Independent collection competence",
+        "Automatic employment"
+      ],
+      "answer": 0,
+      "explanation": "Conceptual readiness only. Hands-on skill needs practical assessment.",
+      "whyNot": [
+        [
+          "OSHA certification",
+          "This is not employer-required training."
+        ],
+        [
+          "Independent collection competence",
+          "No supervised collection occurred."
+        ],
+        [
+          "Automatic employment",
+          "Employers decide qualifications."
+        ]
+      ],
+      "category": "Training and safety"
+    },
+    {
+      "q": "The mock request and label identifiers conflict. What is the appropriate conceptual response?",
+      "choices": [
+        "Flag the mismatch for authorized verification",
+        "Erase every conflicting record",
+        "Assume the shorter identifier is correct",
+        "Swap the digits and mark it confirmed"
+      ],
+      "answer": 0,
+      "explanation": "Flag the mismatch for authorized verification. Traceability requires a verified connection.",
+      "whyNot": [
+        [
+          "Erase every conflicting record",
+          "That destroys the evidence trail."
+        ],
+        [
+          "Assume the shorter identifier is correct",
+          "Identifier length does not establish identity."
+        ],
+        [
+          "Swap the digits and mark it confirmed",
+          "An invented correction is not verification."
+        ]
+      ],
+      "category": "Traceability without collection"
+    },
+    {
+      "q": "A classroom exercise uses fictional specimen labels and mock requisitions.\n\nWhich finding needs verification?",
+      "choices": [
+        "Both mock records use the same identifier.",
+        "Both labels carry the same training mark.",
+        "Two records disagree on the specimen identifier.",
+        "A completed field has a matching date."
+      ],
+      "answer": 2,
+      "explanation": "Two records disagree on the specimen identifier. An identifier conflict threatens traceability.",
+      "whyNot": [
+        [
+          "Both mock records use the same identifier.",
+          "Both mock records use the same identifier. is not supported by the case. An identifier conflict threatens traceability."
+        ],
+        [
+          "A completed field has a matching date.",
+          "A completed field has a matching date. is not supported by the case. An identifier conflict threatens traceability."
+        ],
+        [
+          "Both labels carry the same training mark.",
+          "Both labels carry the same training mark. is not supported by the case. An identifier conflict threatens traceability."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A candidate compares classroom-only study with a program describing supervised competency assessment.\n\nWhich detail supports a competency claim?",
+      "choices": [
+        "Documented assessment under an authorized supervisor.",
+        "A video testimonial about convenience.",
+        "An animated course completion certificate.",
+        "A stock photo of collection equipment."
+      ],
+      "answer": 0,
+      "explanation": "Documented assessment under an authorized supervisor. Documented supervised assessment is evidence of observed competency.",
+      "whyNot": [
+        [
+          "A stock photo of collection equipment.",
+          "A stock photo of collection equipment. is not supported by the case. Documented supervised assessment is evidence of observed competency."
+        ],
+        [
+          "An animated course completion certificate.",
+          "An animated course completion certificate. is not supported by the case. Documented supervised assessment is evidence of observed competency."
+        ],
+        [
+          "A video testimonial about convenience.",
+          "A video testimonial about convenience. is not supported by the case. Documented supervised assessment is evidence of observed competency."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

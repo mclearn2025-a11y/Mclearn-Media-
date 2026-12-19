@@ -1,0 +1,752 @@
+{
+  "id": "data_analytics",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "technology",
+  "division": "original",
+  "title": "Data Analytics Foundations",
+  "tagline": "Study tidy data, measures, descriptive analysis and honest visualization.",
+  "description": "Study tidy data, measures, descriptive analysis and honest visualization. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
+  "objectives": [
+    "Explain data structure and apply the key distinction to a fictional or authorized study example.",
+    "Explain measures and comparisons and apply the key distinction to a fictional or authorized study example.",
+    "Explain charts and evidence and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "BLS — computer and information technology occupations",
+      "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+    ],
+    [
+      "MDN — Learn web development",
+      "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Data structure",
+      "summary": "Tidy datasets have a clear observation per row and variable per column.",
+      "lessons": [
+        {
+          "title": "Data structure",
+          "objective": "Explain data structure and apply the key distinction to a fictional or authorized study example.",
+          "content": "Tidy datasets have a clear observation per row and variable per column. Define each field, unit and missing-value convention before analysis. Avoid treating blanks as zeros unless that assumption is documented and justified. Keep the original file and create a working copy.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Design a fictional learning-session dataset with course, learner pseudonym, duration and completion. The underlying principle is that the interpretation affects analysis. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Design a fictional learning-session dataset with course, learner pseudonym, duration and completion. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Design a fictional learning-session dataset with course, learner pseudonym, duration and completion.",
+              "answer": "A blank may mean unknown rather than zero. The interpretation affects analysis. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why define missing values?",
+              "choices": [
+                "A blank may mean unknown rather than zero",
+                "Delete every incomplete record without review",
+                "Missing values are always zero",
+                "Definitions are unnecessary"
+              ],
+              "answer": 0,
+              "explanation": "A blank may mean unknown rather than zero. The interpretation affects analysis.",
+              "whyNot": [
+                [
+                  "Delete every incomplete record without review",
+                  "That may introduce bias."
+                ],
+                [
+                  "Missing values are always zero",
+                  "That can bias results."
+                ],
+                [
+                  "Definitions are unnecessary",
+                  "Ambiguous fields undermine reproducibility."
+                ]
+              ],
+              "category": "Data structure"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Data structure",
+              "Tidy datasets have a clear observation per row and variable per column."
+            ],
+            [
+              "Reasoning",
+              "The interpretation affects analysis."
+            ],
+            [
+              "Application",
+              "Design a fictional learning-session dataset with course, learner pseudonym, duration and completion."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Data structure",
+            "The interpretation affects analysis."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Measures and comparisons",
+      "summary": "A mean summarizes total divided by number of observations; a median identifies the middle of ordered data.",
+      "lessons": [
+        {
+          "title": "Measures and comparisons",
+          "objective": "Explain measures and comparisons and apply the key distinction to a fictional or authorized study example.",
+          "content": "A mean summarizes total divided by number of observations; a median identifies the middle of ordered data. A few extreme values can strongly affect the mean. Select a measure suited to the question and compare populations with denominators and consistent definitions.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: For fictional times 10, 12, 13, 15, 90, compare the mean and median. The underlying principle is that the middle value remains 13. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "For fictional times 10, 12, 13, 15, 90, compare the mean and median. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "For fictional times 10, 12, 13, 15, 90, compare the mean and median.",
+              "answer": "Median. The middle value remains 13. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which statistic is less sensitive to this single extreme value?",
+              "choices": [
+                "Maximum",
+                "Median",
+                "Range",
+                "Mean"
+              ],
+              "answer": 1,
+              "explanation": "Median. The middle value remains 13.",
+              "whyNot": [
+                [
+                  "Maximum",
+                  "It is the extreme value itself."
+                ],
+                [
+                  "Range",
+                  "It is strongly affected by extremes."
+                ],
+                [
+                  "Mean",
+                  "The extreme value raises it."
+                ]
+              ],
+              "category": "Measures and comparisons"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Measures and comparisons",
+              "A mean summarizes total divided by number of observations; a median identifies the middle of ordered data."
+            ],
+            [
+              "Reasoning",
+              "The middle value remains 13."
+            ],
+            [
+              "Application",
+              "For fictional times 10, 12, 13, 15, 90, compare the mean and median."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Measures and comparisons",
+            "The middle value remains 13."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Charts and evidence",
+      "summary": "A chart should answer a specific question and label units and categories clearly.",
+      "lessons": [
+        {
+          "title": "Charts and evidence",
+          "objective": "Explain charts and evidence and apply the key distinction to a fictional or authorized study example.",
+          "content": "A chart should answer a specific question and label units and categories clearly. Bar charts compare categories; line charts can show time trends. Avoid truncated axes that exaggerate differences, and explain missing data and uncertainty. Do not claim causation from correlation alone.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Create a fictional weekly study-time chart and write a two-sentence interpretation with one limitation. The underlying principle is that it describes association. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Create a fictional weekly study-time chart and write a two-sentence interpretation with one limitation. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Create a fictional weekly study-time chart and write a two-sentence interpretation with one limitation.",
+              "answer": "The measured variables vary together in this dataset. It describes association. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which conclusion is supported by correlation alone?",
+              "choices": [
+                "One variable definitely caused the other",
+                "The pattern applies to every population",
+                "There can be no confounding factors",
+                "The measured variables vary together in this dataset"
+              ],
+              "answer": 3,
+              "explanation": "The measured variables vary together in this dataset. It describes association.",
+              "whyNot": [
+                [
+                  "One variable definitely caused the other",
+                  "Causation needs more evidence."
+                ],
+                [
+                  "The pattern applies to every population",
+                  "Generalization needs evidence."
+                ],
+                [
+                  "There can be no confounding factors",
+                  "Other factors may matter."
+                ]
+              ],
+              "category": "Charts and evidence"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Charts and evidence",
+              "A chart should answer a specific question and label units and categories clearly."
+            ],
+            [
+              "Reasoning",
+              "It describes association."
+            ],
+            [
+              "Application",
+              "Create a fictional weekly study-time chart and write a two-sentence interpretation with one limitation."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Charts and evidence",
+            "It describes association."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "A count and rate case",
+      "lessons": [
+        {
+          "title": "A count and rate case",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional bookstore has 40 visits and 12 purchases in week A; week B has 60 visits and 15 purchases. Purchases increase while the modeled conversion rate changes from 30% to 25%. Both facts matter. Neither establishes why conversion changed. Check consistent definitions, missing visits and differences in the visitor mix before drawing conclusions. Use fictional or authorized nonprivate records.",
+          "example": "A worked decision: Purchases rose while conversion rate fell. 12/40 is 30%; 15/60 is 25%.",
+          "apply": "Compute both rates and write a balanced two-sentence summary with one limitation. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "Which statement correctly describes the fictional data?",
+              "choices": [
+                "Purchases and conversion both rose",
+                "Purchases and conversion both fell",
+                "Purchases rose while conversion rate fell",
+                "The data proves a specific marketing cause"
+              ],
+              "answer": 2,
+              "explanation": "Purchases rose while conversion rate fell. 12/40 is 30%; 15/60 is 25%.",
+              "whyNot": [
+                [
+                  "Purchases and conversion both rose",
+                  "Conversion fell five percentage points."
+                ],
+                [
+                  "Purchases and conversion both fell",
+                  "Purchase count rose."
+                ],
+                [
+                  "The data proves a specific marketing cause",
+                  "The two weeks do not establish causation."
+                ]
+              ],
+              "category": "A count and rate case"
+            }
+          ],
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Compute both rates and write a balanced two-sentence summary with one limitation.",
+              "answer": "Purchases rose while conversion rate fell. 12/40 is 30%; 15/60 is 25%. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "A count and rate case"
+            ],
+            [
+              "Key judgment",
+              "Purchases rose while conversion rate fell"
+            ],
+            [
+              "Study task",
+              "Compute both rates and write a balanced two-sentence summary with one limitation."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "A count and rate case"
+          ],
+          [
+            "Key judgment",
+            "Purchases rose while conversion rate fell"
+          ],
+          [
+            "Study task",
+            "Compute both rates and write a balanced two-sentence summary with one limitation."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Check the denominator",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Check the denominator",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A synthetic store dataset shows 30 purchases among 150 visits and 24 among 80 visits. The second period has fewer purchases but higher conversion; distinguish volume and rate.",
+          "example": "A worked decision: The second period at 30 percent. 30/150 = 20 percent; 24/80 = 30 percent.",
+          "apply": "Compute both conversion rates and label the comparison. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A synthetic store dataset shows 30 purchases among 150 visits and 24 among 80 visits.\n\nWhich period has higher conversion?",
+              "choices": [
+                "The first period at 30 percent.",
+                "Both periods at 20 percent.",
+                "The second period at 30 percent.",
+                "Neither period has a denominator."
+              ],
+              "answer": 2,
+              "explanation": "The second period at 30 percent. 30/150 = 20 percent; 24/80 = 30 percent.",
+              "whyNot": [
+                [
+                  "The first period at 30 percent.",
+                  "The first period at 30 percent. is not supported by the case. 30/150 = 20 percent; 24/80 = 30 percent."
+                ],
+                [
+                  "Both periods at 20 percent.",
+                  "Both periods at 20 percent. is not supported by the case. 30/150 = 20 percent; 24/80 = 30 percent."
+                ],
+                [
+                  "Neither period has a denominator.",
+                  "Neither period has a denominator. is not supported by the case. 30/150 = 20 percent; 24/80 = 30 percent."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Compute both conversion rates and label the comparison.",
+              "answer": "30/150 = 20 percent; 24/80 = 30 percent. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A synthetic store dataset shows 30 purchases among 150 visits and 24 among 80 visits. The second period has fewer purchases but higher conversion; distinguish volume and rate."
+            ],
+            [
+              "Work product",
+              "Compute both conversion rates and label the comparison."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Compute both conversion rates and label the comparison."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Test missing values",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Test missing values",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A toy survey has 40 rows, five with no answer to a question. A learner records the missingness and does not equate missing answers with zero or disagreement.",
+          "example": "A worked decision: As five missing responses, separately from observed answers. Missing values are unknown unless a justified convention applies.",
+          "apply": "Propose a clean dataset summary and missingness disclosure. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A toy survey has 40 rows, five with no answer to a question.\n\nHow should five blank responses be reported?",
+              "choices": [
+                "As five invented values matching the mean.",
+                "As five positive responses for the question.",
+                "As five definite negative responses in the chart.",
+                "As five missing responses, separately from observed answers."
+              ],
+              "answer": 3,
+              "explanation": "As five missing responses, separately from observed answers. Missing values are unknown unless a justified convention applies.",
+              "whyNot": [
+                [
+                  "As five definite negative responses in the chart.",
+                  "As five definite negative responses in the chart. is not supported by the case. Missing values are unknown unless a justified convention applies."
+                ],
+                [
+                  "As five positive responses for the question.",
+                  "As five positive responses for the question. is not supported by the case. Missing values are unknown unless a justified convention applies."
+                ],
+                [
+                  "As five invented values matching the mean.",
+                  "As five invented values matching the mean. is not supported by the case. Missing values are unknown unless a justified convention applies."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Propose a clean dataset summary and missingness disclosure.",
+              "answer": "Missing values are unknown unless a justified convention applies. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A toy survey has 40 rows, five with no answer to a question. A learner records the missingness and does not equate missing answers with zero or disagreement."
+            ],
+            [
+              "Work product",
+              "Propose a clean dataset summary and missingness disclosure."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Propose a clean dataset summary and missingness disclosure."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why define missing values?",
+      "choices": [
+        "A blank may mean unknown rather than zero",
+        "Delete every incomplete record without review",
+        "Missing values are always zero",
+        "Definitions are unnecessary"
+      ],
+      "answer": 0,
+      "explanation": "A blank may mean unknown rather than zero. The interpretation affects analysis.",
+      "whyNot": [
+        [
+          "Delete every incomplete record without review",
+          "That may introduce bias."
+        ],
+        [
+          "Missing values are always zero",
+          "That can bias results."
+        ],
+        [
+          "Definitions are unnecessary",
+          "Ambiguous fields undermine reproducibility."
+        ]
+      ],
+      "category": "Data structure"
+    },
+    {
+      "q": "Which statistic is less sensitive to this single extreme value?",
+      "choices": [
+        "Maximum",
+        "Median",
+        "Range",
+        "Mean"
+      ],
+      "answer": 1,
+      "explanation": "Median. The middle value remains 13.",
+      "whyNot": [
+        [
+          "Maximum",
+          "It is the extreme value itself."
+        ],
+        [
+          "Range",
+          "It is strongly affected by extremes."
+        ],
+        [
+          "Mean",
+          "The extreme value raises it."
+        ]
+      ],
+      "category": "Measures and comparisons"
+    },
+    {
+      "q": "Which conclusion is supported by correlation alone?",
+      "choices": [
+        "One variable definitely caused the other",
+        "The pattern applies to every population",
+        "There can be no confounding factors",
+        "The measured variables vary together in this dataset"
+      ],
+      "answer": 3,
+      "explanation": "The measured variables vary together in this dataset. It describes association.",
+      "whyNot": [
+        [
+          "One variable definitely caused the other",
+          "Causation needs more evidence."
+        ],
+        [
+          "The pattern applies to every population",
+          "Generalization needs evidence."
+        ],
+        [
+          "There can be no confounding factors",
+          "Other factors may matter."
+        ]
+      ],
+      "category": "Charts and evidence"
+    },
+    {
+      "q": "Which statement correctly describes the fictional data?",
+      "choices": [
+        "Purchases and conversion both rose",
+        "Purchases and conversion both fell",
+        "Purchases rose while conversion rate fell",
+        "The data proves a specific marketing cause"
+      ],
+      "answer": 2,
+      "explanation": "Purchases rose while conversion rate fell. 12/40 is 30%; 15/60 is 25%.",
+      "whyNot": [
+        [
+          "Purchases and conversion both rose",
+          "Conversion fell five percentage points."
+        ],
+        [
+          "Purchases and conversion both fell",
+          "Purchase count rose."
+        ],
+        [
+          "The data proves a specific marketing cause",
+          "The two weeks do not establish causation."
+        ]
+      ],
+      "category": "A count and rate case"
+    },
+    {
+      "q": "A synthetic store dataset shows 30 purchases among 150 visits and 24 among 80 visits.\n\nWhich period has higher conversion?",
+      "choices": [
+        "The first period at 30 percent.",
+        "Both periods at 20 percent.",
+        "The second period at 30 percent.",
+        "Neither period has a denominator."
+      ],
+      "answer": 2,
+      "explanation": "The second period at 30 percent. 30/150 = 20 percent; 24/80 = 30 percent.",
+      "whyNot": [
+        [
+          "The first period at 30 percent.",
+          "The first period at 30 percent. is not supported by the case. 30/150 = 20 percent; 24/80 = 30 percent."
+        ],
+        [
+          "Both periods at 20 percent.",
+          "Both periods at 20 percent. is not supported by the case. 30/150 = 20 percent; 24/80 = 30 percent."
+        ],
+        [
+          "Neither period has a denominator.",
+          "Neither period has a denominator. is not supported by the case. 30/150 = 20 percent; 24/80 = 30 percent."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A toy survey has 40 rows, five with no answer to a question.\n\nHow should five blank responses be reported?",
+      "choices": [
+        "As five invented values matching the mean.",
+        "As five positive responses for the question.",
+        "As five definite negative responses in the chart.",
+        "As five missing responses, separately from observed answers."
+      ],
+      "answer": 3,
+      "explanation": "As five missing responses, separately from observed answers. Missing values are unknown unless a justified convention applies.",
+      "whyNot": [
+        [
+          "As five definite negative responses in the chart.",
+          "As five definite negative responses in the chart. is not supported by the case. Missing values are unknown unless a justified convention applies."
+        ],
+        [
+          "As five positive responses for the question.",
+          "As five positive responses for the question. is not supported by the case. Missing values are unknown unless a justified convention applies."
+        ],
+        [
+          "As five invented values matching the mean.",
+          "As five invented values matching the mean. is not supported by the case. Missing values are unknown unless a justified convention applies."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

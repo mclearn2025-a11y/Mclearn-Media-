@@ -1,0 +1,752 @@
+{
+  "id": "database",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "technology",
+  "division": "original",
+  "title": "Database and SQL Foundations",
+  "tagline": "Learn tables, constraints, SQL queries, safe updates and backups with local synthetic records.",
+  "description": "Learn tables, constraints, SQL queries, safe updates and backups with local synthetic records. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
+  "objectives": [
+    "Explain tables and keys and apply the key distinction to a fictional or authorized study example.",
+    "Explain read queries and apply the key distinction to a fictional or authorized study example.",
+    "Explain updates and recovery and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "BLS — computer and information technology occupations",
+      "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+    ],
+    [
+      "MDN — Learn web development",
+      "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Tables and keys",
+      "summary": "A relational table has rows and columns; a primary key identifies a row uniquely.",
+      "lessons": [
+        {
+          "title": "Tables and keys",
+          "objective": "Explain tables and keys and apply the key distinction to a fictional or authorized study example.",
+          "content": "A relational table has rows and columns; a primary key identifies a row uniquely. A foreign key can connect a record to another table. Constraints protect consistency and help prevent duplicate or invalid records. Use synthetic training data, not personal records.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Design Courses and Enrollments tables with identifiers and a relationship. The underlying principle is that it distinguishes records. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Design Courses and Enrollments tables with identifiers and a relationship. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Design Courses and Enrollments tables with identifiers and a relationship.",
+              "answer": "Uniquely identifying a row. It distinguishes records. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a primary key for?",
+              "choices": [
+                "Uniquely identifying a row",
+                "Formatting a column as bold",
+                "Storing every user's password",
+                "Replacing backup procedures"
+              ],
+              "answer": 0,
+              "explanation": "Uniquely identifying a row. It distinguishes records.",
+              "whyNot": [
+                [
+                  "Formatting a column as bold",
+                  "That is presentation."
+                ],
+                [
+                  "Storing every user's password",
+                  "Keys should not be used for secrets."
+                ],
+                [
+                  "Replacing backup procedures",
+                  "Keys do not protect against loss."
+                ]
+              ],
+              "category": "Tables and keys"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Tables and keys",
+              "A relational table has rows and columns; a primary key identifies a row uniquely."
+            ],
+            [
+              "Reasoning",
+              "It distinguishes records."
+            ],
+            [
+              "Application",
+              "Design Courses and Enrollments tables with identifiers and a relationship."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Tables and keys",
+            "It distinguishes records."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Read queries",
+      "summary": "A SELECT query retrieves data; WHERE filters rows, ORDER BY sorts and GROUP BY summarizes groups.",
+      "lessons": [
+        {
+          "title": "Read queries",
+          "objective": "Explain read queries and apply the key distinction to a fictional or authorized study example.",
+          "content": "A SELECT query retrieves data; WHERE filters rows, ORDER BY sorts and GROUP BY summarizes groups. A join combines related tables using matching keys. Preview result sets and use parameterized queries for external values to avoid unsafe string assembly.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Write a local query to find fictional courses with more than five enrollments. The underlying principle is that it selects qualifying rows. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Write a local query to find fictional courses with more than five enrollments. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write a local query to find fictional courses with more than five enrollments.",
+              "answer": "WHERE. It selects qualifying rows. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which SQL clause filters rows before grouping?",
+              "choices": [
+                "SELECT",
+                "ORDER BY",
+                "GROUP BY",
+                "WHERE"
+              ],
+              "answer": 3,
+              "explanation": "WHERE. It selects qualifying rows.",
+              "whyNot": [
+                [
+                  "SELECT",
+                  "It defines output expressions."
+                ],
+                [
+                  "ORDER BY",
+                  "It sorts results."
+                ],
+                [
+                  "GROUP BY",
+                  "It groups rows."
+                ]
+              ],
+              "category": "Read queries"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Read queries",
+              "A SELECT query retrieves data; WHERE filters rows, ORDER BY sorts and GROUP BY summarizes groups."
+            ],
+            [
+              "Reasoning",
+              "It selects qualifying rows."
+            ],
+            [
+              "Application",
+              "Write a local query to find fictional courses with more than five enrollments."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Read queries",
+            "It selects qualifying rows."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Updates and recovery",
+      "summary": "A transaction groups changes so they succeed or fail together.",
+      "lessons": [
+        {
+          "title": "Updates and recovery",
+          "objective": "Explain updates and recovery and apply the key distinction to a fictional or authorized study example.",
+          "content": "A transaction groups changes so they succeed or fail together. A destructive query needs a verified backup, a preview and explicit authorization in production. Test migrations on a copy and restore a backup in a separate environment to prove recovery.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Create a test database and write a backup-and-restore checklist without touching production. The underlying principle is that it verifies usable data rather than mere file presence. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Create a test database and write a backup-and-restore checklist without touching production. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Create a test database and write a backup-and-restore checklist without touching production.",
+              "answer": "Test restore with integrity checks. It verifies usable data rather than mere file presence. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What proves a backup is recoverable?",
+              "choices": [
+                "The backup filename exists",
+                "A progress bar reached 100%",
+                "Deleting the original first",
+                "Test restore with integrity checks"
+              ],
+              "answer": 3,
+              "explanation": "Test restore with integrity checks. It verifies usable data rather than mere file presence.",
+              "whyNot": [
+                [
+                  "The backup filename exists",
+                  "It could be invalid."
+                ],
+                [
+                  "A progress bar reached 100%",
+                  "Completion does not establish integrity."
+                ],
+                [
+                  "Deleting the original first",
+                  "That creates unnecessary risk."
+                ]
+              ],
+              "category": "Updates and recovery"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Updates and recovery",
+              "A transaction groups changes so they succeed or fail together."
+            ],
+            [
+              "Reasoning",
+              "It verifies usable data rather than mere file presence."
+            ],
+            [
+              "Application",
+              "Create a test database and write a backup-and-restore checklist without touching production."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Updates and recovery",
+            "It verifies usable data rather than mere file presence."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "Integrity before updates",
+      "lessons": [
+        {
+          "title": "Integrity before updates",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional database contains two books with similar titles and different stable identifiers. A proposed update selects books by title alone. That can affect more records than intended. In a local synthetic dataset, inspect the intended affected rows, use a unique identifier where appropriate, verify backup and recovery assumptions, and check results before approving any change outside training. Work on copies; real production changes require authorization.",
+          "example": "A worked decision: Its documented unique identifier. It distinguishes individual records.",
+          "apply": "Draft a mock before-and-after table with identifiers, intended record, validation and rollback plan. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "Which field best targets a single fictional book when two titles match?",
+              "choices": [
+                "The order displayed on screen",
+                "Its documented unique identifier",
+                "A partial title match",
+                "The longest description"
+              ],
+              "answer": 1,
+              "explanation": "Its documented unique identifier. It distinguishes individual records.",
+              "whyNot": [
+                [
+                  "The order displayed on screen",
+                  "Display ordering can change."
+                ],
+                [
+                  "A partial title match",
+                  "It may select multiple books."
+                ],
+                [
+                  "The longest description",
+                  "Description length does not establish identity."
+                ]
+              ],
+              "category": "Integrity before updates"
+            }
+          ],
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Draft a mock before-and-after table with identifiers, intended record, validation and rollback plan.",
+              "answer": "Its documented unique identifier. It distinguishes individual records. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "Integrity before updates"
+            ],
+            [
+              "Key judgment",
+              "Its documented unique identifier"
+            ],
+            [
+              "Study task",
+              "Draft a mock before-and-after table with identifiers, intended record, validation and rollback plan."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "Integrity before updates"
+          ],
+          [
+            "Key judgment",
+            "Its documented unique identifier"
+          ],
+          [
+            "Study task",
+            "Draft a mock before-and-after table with identifiers, intended record, validation and rollback plan."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Model a fictional relationship",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Model a fictional relationship",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A toy school has students and courses with multiple enrollments. A separate enrollment table can link the two records and represent many-to-many relationships without duplicating the student's name throughout.",
+          "example": "A worked decision: Enrollment with student and course identifiers. An enrollment table models the many-to-many association.",
+          "apply": "Sketch three tables with fictional primary and foreign keys. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A toy school has students and courses with multiple enrollments.\n\nWhich table represents the relationship?",
+              "choices": [
+                "A single free-text note outside the model.",
+                "Enrollment with student and course identifiers.",
+                "Course with every student's private details.",
+                "Student with a repeated course title list."
+              ],
+              "answer": 1,
+              "explanation": "Enrollment with student and course identifiers. An enrollment table models the many-to-many association.",
+              "whyNot": [
+                [
+                  "Student with a repeated course title list.",
+                  "Student with a repeated course title list. is not supported by the case. An enrollment table models the many-to-many association."
+                ],
+                [
+                  "Course with every student's private details.",
+                  "Course with every student's private details. is not supported by the case. An enrollment table models the many-to-many association."
+                ],
+                [
+                  "A single free-text note outside the model.",
+                  "A single free-text note outside the model. is not supported by the case. An enrollment table models the many-to-many association."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Sketch three tables with fictional primary and foreign keys.",
+              "answer": "An enrollment table models the many-to-many association. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A toy school has students and courses with multiple enrollments. A separate enrollment table can link the two records and represent many-to-many relationships without duplicating the student's name throughout."
+            ],
+            [
+              "Work product",
+              "Sketch three tables with fictional primary and foreign keys."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Sketch three tables with fictional primary and foreign keys."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Review a query result",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Review a query result",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A synthetic query returns 15 rows, including two repeated customer identifiers because customers can have several orders. The row count is not necessarily the number of distinct customers.",
+          "example": "A worked decision: The count of distinct customer identifiers. Distinct identifiers count entities, not order records.",
+          "apply": "Explain the difference and write a local sample query. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A synthetic query returns 15 rows, including two repeated customer identifiers because customers can have several orders.\n\nWhat measure counts unique customers?",
+              "choices": [
+                "The total number of order rows returned.",
+                "The character length of each customer name.",
+                "The count of distinct customer identifiers.",
+                "The number of columns shown in the query."
+              ],
+              "answer": 2,
+              "explanation": "The count of distinct customer identifiers. Distinct identifiers count entities, not order records.",
+              "whyNot": [
+                [
+                  "The total number of order rows returned.",
+                  "The total number of order rows returned. is not supported by the case. Distinct identifiers count entities, not order records."
+                ],
+                [
+                  "The number of columns shown in the query.",
+                  "The number of columns shown in the query. is not supported by the case. Distinct identifiers count entities, not order records."
+                ],
+                [
+                  "The character length of each customer name.",
+                  "The character length of each customer name. is not supported by the case. Distinct identifiers count entities, not order records."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Explain the difference and write a local sample query.",
+              "answer": "Distinct identifiers count entities, not order records. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A synthetic query returns 15 rows, including two repeated customer identifiers because customers can have several orders. The row count is not necessarily the number of distinct customers."
+            ],
+            [
+              "Work product",
+              "Explain the difference and write a local sample query."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Explain the difference and write a local sample query."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "What is a primary key for?",
+      "choices": [
+        "Uniquely identifying a row",
+        "Formatting a column as bold",
+        "Storing every user's password",
+        "Replacing backup procedures"
+      ],
+      "answer": 0,
+      "explanation": "Uniquely identifying a row. It distinguishes records.",
+      "whyNot": [
+        [
+          "Formatting a column as bold",
+          "That is presentation."
+        ],
+        [
+          "Storing every user's password",
+          "Keys should not be used for secrets."
+        ],
+        [
+          "Replacing backup procedures",
+          "Keys do not protect against loss."
+        ]
+      ],
+      "category": "Tables and keys"
+    },
+    {
+      "q": "Which SQL clause filters rows before grouping?",
+      "choices": [
+        "SELECT",
+        "ORDER BY",
+        "GROUP BY",
+        "WHERE"
+      ],
+      "answer": 3,
+      "explanation": "WHERE. It selects qualifying rows.",
+      "whyNot": [
+        [
+          "SELECT",
+          "It defines output expressions."
+        ],
+        [
+          "ORDER BY",
+          "It sorts results."
+        ],
+        [
+          "GROUP BY",
+          "It groups rows."
+        ]
+      ],
+      "category": "Read queries"
+    },
+    {
+      "q": "What proves a backup is recoverable?",
+      "choices": [
+        "The backup filename exists",
+        "A progress bar reached 100%",
+        "Deleting the original first",
+        "Test restore with integrity checks"
+      ],
+      "answer": 3,
+      "explanation": "Test restore with integrity checks. It verifies usable data rather than mere file presence.",
+      "whyNot": [
+        [
+          "The backup filename exists",
+          "It could be invalid."
+        ],
+        [
+          "A progress bar reached 100%",
+          "Completion does not establish integrity."
+        ],
+        [
+          "Deleting the original first",
+          "That creates unnecessary risk."
+        ]
+      ],
+      "category": "Updates and recovery"
+    },
+    {
+      "q": "Which field best targets a single fictional book when two titles match?",
+      "choices": [
+        "The order displayed on screen",
+        "Its documented unique identifier",
+        "A partial title match",
+        "The longest description"
+      ],
+      "answer": 1,
+      "explanation": "Its documented unique identifier. It distinguishes individual records.",
+      "whyNot": [
+        [
+          "The order displayed on screen",
+          "Display ordering can change."
+        ],
+        [
+          "A partial title match",
+          "It may select multiple books."
+        ],
+        [
+          "The longest description",
+          "Description length does not establish identity."
+        ]
+      ],
+      "category": "Integrity before updates"
+    },
+    {
+      "q": "A toy school has students and courses with multiple enrollments.\n\nWhich table represents the relationship?",
+      "choices": [
+        "A single free-text note outside the model.",
+        "Enrollment with student and course identifiers.",
+        "Course with every student's private details.",
+        "Student with a repeated course title list."
+      ],
+      "answer": 1,
+      "explanation": "Enrollment with student and course identifiers. An enrollment table models the many-to-many association.",
+      "whyNot": [
+        [
+          "Student with a repeated course title list.",
+          "Student with a repeated course title list. is not supported by the case. An enrollment table models the many-to-many association."
+        ],
+        [
+          "Course with every student's private details.",
+          "Course with every student's private details. is not supported by the case. An enrollment table models the many-to-many association."
+        ],
+        [
+          "A single free-text note outside the model.",
+          "A single free-text note outside the model. is not supported by the case. An enrollment table models the many-to-many association."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A synthetic query returns 15 rows, including two repeated customer identifiers because customers can have several orders.\n\nWhat measure counts unique customers?",
+      "choices": [
+        "The total number of order rows returned.",
+        "The character length of each customer name.",
+        "The count of distinct customer identifiers.",
+        "The number of columns shown in the query."
+      ],
+      "answer": 2,
+      "explanation": "The count of distinct customer identifiers. Distinct identifiers count entities, not order records.",
+      "whyNot": [
+        [
+          "The total number of order rows returned.",
+          "The total number of order rows returned. is not supported by the case. Distinct identifiers count entities, not order records."
+        ],
+        [
+          "The number of columns shown in the query.",
+          "The number of columns shown in the query. is not supported by the case. Distinct identifiers count entities, not order records."
+        ],
+        [
+          "The character length of each customer name.",
+          "The character length of each customer name. is not supported by the case. Distinct identifiers count entities, not order records."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

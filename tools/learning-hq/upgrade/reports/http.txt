@@ -1,0 +1,1 @@
+Local HTTP smoke: shell, welcome, app script, worker, manifest, icons and 97 curriculum JSON files return successful non-empty responses.

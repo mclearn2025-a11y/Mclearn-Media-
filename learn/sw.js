@@ -1,48 +1,88 @@
 "use strict";
-// Offline support for McLearn Media Learning HQ. Bump VERSION on every release.
-const VERSION = "mclearn-hq-v311-2026-12-14-carpentry";
-const CORE = ["./", "./index.html", "./welcome.html", "./app-5a134bbc0508.js", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "./icon.svg", "./fonts/inter-latin-wght-normal.woff2", "./fonts/fraunces-latin-wght-normal.woff2", "./media.json"];
-// Course files (courses/ and languages/) are not downloaded at install. Each one is cached the first time a learner opens it, and courses
-// already cached are carried into the new cache on every update, so offline study keeps working.
-
-self.addEventListener("install", e => {
-  e.waitUntil(caches.open(VERSION).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
+// McLearn Learning HQ: scoped offline learning and safe release migration.
+const VERSION = "mclearn-hq-v710-2026-12-18-voice";
+const CORE = ["./", "./index.html", "./welcome.html", "./app-13c926a6e448.js", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "./icon.svg", "./fonts/inter-latin-wght-normal.woff2", "./fonts/fraunces-latin-wght-normal.woff2", "./media.json"];
+const PREFIX = "mclearn-hq-";
+const SCOPE = new URL(self.registration.scope);
+const local = url => url.origin === SCOPE.origin && url.pathname.startsWith(SCOPE.pathname);
+const relative = url => url.pathname.slice(SCOPE.pathname.length);
+const courseData = url => local(url) && /^(courses|languages)\/[^/]+\.json$/.test(relative(url));
+const eligible = req => {
+  const u = new URL(req.url);
+  return req.method === "GET" && local(u) && !req.headers.has("authorization") &&
+    !u.searchParams.has("token") && !u.searchParams.has("access_token") &&
+    !relative(u).startsWith("api/") && !relative(u).startsWith("functions/");
+};
+const safeResponse = (r, req) => r && r.ok && r.status === 200 &&
+  !r.redirected && !/private|no-store/i.test(r.headers.get("Cache-Control") || "") &&
+  (r.type === "basic" || r.type === "default") &&
+  (!r.url || new URL(r.url).origin === SCOPE.origin);
+async function saveResponse(cache,key,r,req){
+  if(safeResponse(r,req)) try { await cache.put(key,r.clone()); } catch (_) { /* a full cache never blocks online study */ }
+}
+self.addEventListener("install",event=>{
+  event.waitUntil((async()=>{
+    const cache=await caches.open(VERSION);
+    // All shell files must be present before activation. Never touch another app's caches.
+    await cache.addAll(CORE);
+    await self.skipWaiting();
+  })());
 });
-self.addEventListener("activate", e => {
-  e.waitUntil((async () => {
-    const keys = (await caches.keys()).filter(k => k !== VERSION), fresh = await caches.open(VERSION);
-    for (const k of keys) {
-      if (!k.startsWith("mclearn-hq-")) continue;
-      const old = await caches.open(k);
-      for (const req of await old.keys()) {
-        if (!/\/(courses|languages)\/[^/]+\.json$/.test(new URL(req.url).pathname) || await fresh.match(req)) continue;
-        try { const r = await fetch(req, {cache: "no-store"}); if (r && r.ok) await fresh.put(req, r); else { const o = await old.match(req); if (o) await fresh.put(req, o); } }
-        catch (err) { const o = await old.match(req); if (o) await fresh.put(req, o); }
-      }
+self.addEventListener("activate",event=>{
+  event.waitUntil((async()=>{
+    const names=(await caches.keys()).filter(k=>k.startsWith(PREFIX)&&k!==VERSION);
+    const fresh=await caches.open(VERSION);
+    for(const key of names){
+      const old=await caches.open(key);
+      let safe=true, hasForeign=false;
+      try{
+        for(const req of await old.keys()){
+          const u=new URL(req.url);
+          // Prefix is shared by versions; never delete a cache containing another scope's resources.
+          if(!local(u)){hasForeign=true;continue;}
+          if(!courseData(u)||req.method!=="GET"||req.headers.has("authorization"))continue;
+          if(await fresh.match(req)) continue;
+          const response=await old.match(req);
+          if(!response){safe=false;continue;}
+          try{await fresh.put(req,response.clone());}catch(_){safe=false;}
+        }
+      }catch(_){safe=false;}
+      if(safe&&!hasForeign)await caches.delete(key);
     }
-    await Promise.all(keys.map(k => caches.delete(k)));
     await self.clients.claim();
   })());
 });
-// Network first for the page so updates arrive; cache first for everything else.
-self.addEventListener("fetch", e => {
-  const req = e.request;
-  const url = new URL(req.url);
-  if (req.method !== "GET" || url.origin !== self.location.origin || url.pathname.startsWith("/api/")) return;
-  // Lesson videos list: network first, so new videos show up without an app update.
-  if (url.pathname.endsWith("/media.json")) {
-    e.respondWith(fetch(req).then(r => { if (r && r.ok) { const copy = r.clone(); caches.open(VERSION).then(c => c.put(req, copy)); } return r; }).catch(() => caches.match(req)));
-    return;
-  }
-  if (req.mode === "navigate") {
-    // The front page (welcome.html, or /welcome once the host drops .html) is kept under its own name, never as the app.
-    const key = /\/welcome(\.html)?$/.test(url.pathname) ? "./welcome.html" : "./index.html";
-    e.respondWith(fetch(req).then(r => { if (r && r.ok && !r.redirected) { const copy = r.clone(); caches.open(VERSION).then(c => c.put(key, copy)); } return r; })
-      .catch(() => caches.match(key).then(hit => hit || caches.match("./index.html"))));
-    return;
-  }
-  e.respondWith(caches.match(req).then(hit => hit || fetch(req).then(r => {
-    if (r && r.ok) { const copy = r.clone(); caches.open(VERSION).then(c => c.put(req, copy)); }
+const offlineError=()=>new Response("This resource is not saved for offline use. Connect to the internet and open or download it first.",{status:503,headers:{"Content-Type":"text/plain; charset=utf-8","Cache-Control":"no-store"}});
+async function networkFirst(req,key){
+  const cache=await caches.open(VERSION);
+  try{
+    const r=await fetch(req,{cache:"no-cache"});
+    if(r.status>=500){const hit=await cache.match(key);if(hit)return hit;}
+    await saveResponse(cache,key,r,req);
     return r;
-  })));
+  }catch(_){return (await cache.match(key))||offlineError();}
+}
+async function cacheFirst(req){
+  const cache=await caches.open(VERSION);
+  const hit=await cache.match(req); if(hit)return hit;
+  try{const r=await fetch(req);await saveResponse(cache,req,r,req);return r;}
+  catch(_){return offlineError();}
+}
+self.addEventListener("fetch",event=>{
+  const req=event.request;
+  if(!eligible(req))return;
+  const u=new URL(req.url), part=relative(u);
+  if(req.mode==="navigate"){
+    // Only known app routes get HTML fallback. Unknown paths must not become a misleading dashboard.
+    const key=/^welcome(?:\.html)?\/?$/.test(part)?"./welcome.html":
+      (/^(?:index(?:\.html)?\/?)?$/.test(part)?"./index.html":null);
+    if(key)event.respondWith(networkFirst(req,key));
+    return;
+  }
+  // Mutable course data and language files refresh when connected; a migrated cached copy works offline.
+  if(courseData(u)||part==="media.json"||part==="manifest.json"){
+    event.respondWith(networkFirst(req,req)); return;
+  }
+  // Only known public static file types are cached; no origin-wide cache match, no API responses.
+  if(/^(?:app-[0-9a-f]+\.js|(?:apple-touch-icon|icon-[\w-]+)\.png|icon\.svg|(?:fonts|books\/covers|brand)\/[\w./-]+\.(?:woff2|png|jpg|jpeg|svg))$/.test(part)) event.respondWith(cacheFirst(req));
 });

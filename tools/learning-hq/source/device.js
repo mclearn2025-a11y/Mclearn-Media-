@@ -17,16 +17,60 @@ function applyTextSize(){ const d = document.documentElement; if (S.textSize ===
 
 /* ---- Read aloud: the device's own voices; volume and mute stay with the device ---- */
 const SPK = {on:false, paused:false, q:[], i:0, hash:'', gen:0, collect:null};
+/* Unified voice and sound policy. The "Standard" voice is a deterministic, language-matched
+   device TTS profile, not a bundled or cloud voice. Device voice inventories differ. */
+const DEVICE_VOICE='@device';
+const soundOn=()=>S.soundEnabled===true;
+let soundEpoch=0;
+const retainDeviceAudio=d=>({...d,voice:S.voice,speechRate:S.speechRate,soundEnabled:S.soundEnabled,langs:{...(d.langs||{}),voice:(S.langs&&S.langs.voice)||{}}});
+const voiceLang=x=>String(x||'').replace(/_/g,'-').toLowerCase();
+const voiceBase=x=>voiceLang(x).split('-')[0];
 function voiceList(){
   if (!DEV.speech) return [];
-  const all = speechSynthesis.getVoices(), en = all.filter(v => /^en([-_]|$)/i.test(v.lang));
-  return (en.length ? en : all).slice().sort((a, b) => (b.localService - a.localService) || a.name.localeCompare(b.name));
+  try{return (speechSynthesis.getVoices()||[]).filter(v=>v&&v.voiceURI&&v.lang).slice().sort((a,b)=>(Number(!!b.localService)-Number(!!a.localService))||String(a.name).localeCompare(String(b.name))||String(a.voiceURI).localeCompare(String(b.voiceURI)));}catch(_){return [];}
 }
+function resolveVoice(language='en-US',choice=S.voice,exclude=''){
+  const lang=voiceLang(language),base=voiceBase(lang),vs=voiceList().filter(v=>voiceBase(v.lang)===base&&v.voiceURI!==exclude);
+  const exact=v=>voiceLang(v.lang)===lang;
+  return vs.find(v=>v.voiceURI===choice)|| (choice===DEVICE_VOICE&&(vs.find(v=>v.default&&exact(v))||vs.find(v=>v.default))) || vs.find(v=>v.localService&&exact(v)&&v.default)||vs.find(v=>v.localService&&exact(v))||vs.find(v=>exact(v))||vs.find(v=>v.localService&&v.default)||vs.find(v=>v.localService)||vs.find(v=>v.default)||vs[0]||null;
+}
+function speechConfig(u, language='en-US', rate=+S.speechRate||1, choice=S.voice){
+  const lang=String(language||'en-US').replace(/_/g,'-'),v=resolveVoice(lang,choice);
+  if(v)u.voice=v;u.lang=v?v.lang:lang;u.rate=Math.max(.5,Math.min(2,Number(rate)||1));u.pitch=1;u.volume=soundOn()?1:0;return u;
+}
+function speechPlay(u){if(!DEV.speech||!soundOn())return false;try{u.volume=1;speechSynthesis.speak(u);return true;}catch(_){return false;}}
+function requireSound(){if(soundOn())return true;toast('Sound is off. Turn sound on using the speaker button at the top.');return false;}
+function voiceOptions(selected=S.voice,lang=''){
+  const vs=voiceList().filter(v=>!lang||voiceBase(v.lang)===voiceBase(lang));
+  return opt('',selected,'McLearn Standard (language matched)')+opt(DEVICE_VOICE,selected,'Device default')+((selected&&selected!==DEVICE_VOICE&&!vs.some(v=>v.voiceURI===selected))?opt(selected,selected,'Saved voice (not currently available)'):'')+vs.map(v=>opt(v.voiceURI,selected,v.name+' ('+v.lang+')'+(v.localService?' · on device':''))).join('');
+}
+function syncSoundUI(){
+  const b=document.getElementById('soundBtn'),on=soundOn();
+  if(b){b.setAttribute('aria-pressed',String(on));b.setAttribute('aria-label',on?'Sound on. Turn sound off':'Sound off. Turn sound on');b.title=on?'Sound on':'Sound off';b.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/>'+ (on?'<path d="M15 9a4 4 0 0 1 0 6m3-9a8 8 0 0 1 0 12"/>':'<path d="m16 9 5 6m0-6-5 6"/>')+'</svg><span>'+(on?'Sound on':'Sound off')+'</span>';}
+  document.querySelectorAll('[data-act=soundToggle]:not(#soundBtn)').forEach(el=>{el.setAttribute('aria-pressed',String(on));el.textContent=on?'Sound on · Turn off':'Sound off · Turn on';});
+  const st=document.getElementById('soundStatus');if(st)st.textContent=on?'Sound is on. Playback starts only when you choose.':'Sound is off. Text, captions and silent presentations remain available.';
+  const v=document.getElementById('voiceResolved');if(v){const x=resolveVoice('en-US');v.textContent=x?'English narration: '+x.name+' ('+x.lang+'). Other languages use matching voices.':'Voice list is not available yet. Add a voice in device settings or try again.';}
+}
+function syncNativeSound(){
+  document.querySelectorAll('audio,video').forEach(el=>{if(!soundOn()){if(!el.muted){el.dataset.hqSoundMuted='1';el.muted=true;}if(el.tagName==='AUDIO'&&!el.paused)el.pause();}else if(el.dataset.hqSoundMuted){delete el.dataset.hqSoundMuted;el.muted=false;}});
+  if(!soundOn())document.querySelectorAll('.yt iframe').forEach(frame=>{const w=frame.closest('.yt');if(w&&w.dataset.hqPlayerFallback){w.innerHTML=w.dataset.hqPlayerFallback;delete w.dataset.hqPlayerFallback;}else frame.remove();});
+}
+function cancelVoiceQuiz(){if(typeof VQ!=='undefined'&&(VQ.on||VQ.rec)){VQ.on=false;VQ.gen++;if(VQ.rec)try{VQ.rec.abort();}catch(_){}const b=document.querySelector('[data-act=vqStop]');if(b){b.dataset.act='vqGo';b.textContent='Resume voice';}}}
+function startVoiceChannel(){if(typeof window.stopLessonMedia==='function')window.stopLessonMedia();if(SPK.on)speakStop();if(typeof RRS!=='undefined'&&RRS.speaking)rrStop();cancelVoiceQuiz();if(DEV.speech)try{speechSynthesis.cancel();}catch(_){}document.querySelectorAll('audio,video').forEach(el=>{if(!el.paused)el.pause();});}
+function setSound(on){
+  S.soundEnabled=on===true;if(!soundOn())soundEpoch++;save();
+  if(!soundOn()){if(SPK.on)speakStop();if(typeof RRS!=='undefined'&&RRS.speaking)rrStop();cancelVoiceQuiz();}
+  if(DEV.speech&&!soundOn())try{speechSynthesis.cancel();}catch(_){}
+  if(typeof window.syncLessonSound==='function')window.syncLessonSound();
+  syncNativeSound();syncSoundUI();if(typeof syncIntro==='function')syncIntro();
+}
+document.addEventListener('play',e=>{const m=e.target;if(!m||!['AUDIO','VIDEO'].includes(m.tagName))return;if(!soundOn()){if(!m.muted){m.dataset.hqSoundMuted='1';m.muted=true;}if(m.tagName==='AUDIO'){m.pause();requireSound();}}else{if(typeof window.stopLessonMedia==='function')window.stopLessonMedia();if(SPK.on)speakStop();if(typeof RRS!=='undefined'&&RRS.speaking)rrStop();cancelVoiceQuiz();if(DEV.speech)try{speechSynthesis.cancel();}catch(_){}}},true);
+document.addEventListener('volumechange',e=>{const m=e.target;if(!soundOn()&&m&&['AUDIO','VIDEO'].includes(m.tagName)&&!m.muted){m.dataset.hqSoundMuted='1';m.muted=true;}},true);
 const sentences = t => (String(t).replace(/\s+/g, ' ').trim().match(/[^.!?;:]+[.!?;:]*["')\]]*\s*|.+$/g) || [])
   .reduce((out, s) => { const last = out[out.length - 1]; if (last && (last + s).length < 220) out[out.length - 1] = last + s; else out.push(s); return out; }, []);
 function speakStart(collect){
-  if (!DEV.speech) return;
-  speechSynthesis.cancel(); SPK.gen++;
+  if (!DEV.speech || !requireSound()) return;
+  startVoiceChannel(); SPK.gen++;
   SPK.collect = collect; SPK.hash = location.hash; SPK.q = [];
   collect().forEach((el, b) => sentences((el.innerText || el.textContent).replace(/\s*\n+\s*/g, '. ')).forEach(text => text.trim() && SPK.q.push({b, text})));
   SPK.i = 0; SPK.on = true; SPK.paused = false; speakNext(); syncSpeak(); syncWake();
@@ -34,21 +78,19 @@ function speakStart(collect){
 function speakNext(){
   const g = SPK.gen;
   document.querySelectorAll('.speaking').forEach(e => e.classList.remove('speaking'));
-  if (!SPK.on || SPK.paused) return;
+  if (!SPK.on || SPK.paused || !soundOn()) return;
   if (SPK.i >= SPK.q.length) { speakStop(); return; }
   const item = SPK.q[SPK.i], el = SPK.collect()[item.b];
   if (el) { el.classList.add('speaking'); const r = el.getBoundingClientRect(); if (r.top < 70 || r.bottom > innerHeight - 70) el.scrollIntoView({block:'center', behavior:mq('(prefers-reduced-motion: reduce)') ? 'auto' : 'smooth'}); }
   const u = new SpeechSynthesisUtterance(item.text);
-  const v = S.voice && speechSynthesis.getVoices().find(x => x.voiceURI === S.voice), lt = el && el.closest('[lang]'), lg = ((lt && lt.getAttribute('lang')) || 'en').toLowerCase();
-  if (lg.startsWith('es')) { const sv = v && /^es/i.test(v.lang) ? v : speechSynthesis.getVoices().find(x => /^es/i.test(x.lang)); if (sv) { u.voice = sv; u.lang = sv.lang; } else u.lang = 'es-US'; }   // Spanish text: a Spanish voice
-  else if (v) { u.voice = v; u.lang = v.lang; } else u.lang = /^en/i.test(DEV.lang) ? DEV.lang : 'en-US';
-  u.rate = S.speechRate; // volume is never set: the device's own volume and mute apply
+  const lt=el&&el.closest('[lang]'),lg=(lt&&lt.getAttribute('lang'))||'en-US';
+  speechConfig(u,lg);
   u.onend = () => { if (g !== SPK.gen) return; SPK.i++; speakNext(); };
   u.onerror = e => { if (g !== SPK.gen || /interrupted|canceled/.test(e.error)) return; speakStop(); toast('This device could not read aloud. Check its speech or text-to-speech settings.'); };
-  speechSynthesis.speak(u);
+  if(!speechPlay(u))speakStop();
 }
 function speakPause(){ SPK.gen++; SPK.paused = true; speechSynthesis.cancel(); document.querySelectorAll('.speaking').forEach(e => e.classList.remove('speaking')); syncSpeak(); syncWake(); }
-function speakResume(){ SPK.paused = false; SPK.gen++; speakNext(); syncSpeak(); syncWake(); }
+function speakResume(){ if(!requireSound())return; SPK.paused = false; SPK.gen++; speakNext(); syncSpeak(); syncWake(); }
 function speakStop(){ if (DEV.speech) { SPK.gen++; speechSynthesis.cancel(); } SPK.on = false; SPK.paused = false; document.querySelectorAll('.speaking').forEach(e => e.classList.remove('speaking')); syncSpeak(); syncWake(); }
 const lessonBlocks = () => [...document.querySelectorAll('#main article.reading :is(h1, .objective, h2, p, li)')]
   .filter(e => !e.closest('#qc, .row, .objective p') && !e.classList.contains('sr') && !e.classList.contains('tiny') && !(e.closest('.objective') && e !== e.closest('.objective')));
@@ -108,11 +150,12 @@ function deviceSettings(){
   sys.push(mq('(pointer: coarse)') ? 'touch screen' : 'mouse or trackpad');
   return `<section class="band"><h2>This device</h2>
   <p class="muted small">McLearn Media follows this device's own settings. Right now it is using: ${esc(sys.join(', '))}, and ${esc(DEV.lang)} for dates and times.</p>
+  <div class="sound-settings"><div><b>Voice and sound</b><p class="small muted" id="soundStatus" role="status">${soundOn()?'Sound is on. Playback starts only when you choose.':'Sound is off. Text, captions and silent presentations remain available.'}</p></div><button class="btn quiet" data-act="soundToggle" aria-pressed="${soundOn()}">${soundOn()?'Sound on · Turn off':'Sound off · Turn on'}</button></div>
   <div class="form"><div><label for="tsz">Text size</label><select id="tsz" data-act="textSize">${opt('device', S.textSize, 'Match my device')}${opt('large', S.textSize, 'Larger')}${opt('xlarge', S.textSize, 'Largest')}</select>
   <p class="tiny muted" style="margin-top:6px">Your device's text size and zoom always apply too.</p></div>
-  ${DEV.speech ? `<div><label for="vc">Read-aloud voice</label><select id="vc" data-act="voice">${opt('', S.voice, 'My device default')}${vs.map(v => opt(v.voiceURI, S.voice, v.name + ' (' + v.lang + ')')).join('')}</select></div>
+  ${DEV.speech ? `<div><label for="vc">Read-aloud voice</label><select id="vc" data-act="voice">${voiceOptions()}</select><p id="voiceResolved" class="small muted"></p></div>
   <div><label for="rt">Read-aloud speed</label><select id="rt" data-act="rate">${[[0.75,'Slower'],[1,'Normal'],[1.25,'Faster'],[1.5,'Fast'],[1.75,'Fastest']].map(([v, t]) => `<option value="${v}" ${+S.speechRate === v ? 'selected' : ''}>${t}</option>`).join('')}</select></div>` : ''}</div>
-  ${DEV.speech ? `<p class="small" style="margin-top:12px">Read-aloud uses the voices installed on this device and follows its volume buttons, mute switch and audio output, including headphones and Bluetooth. Add more voices in your device's speech or text-to-speech settings.</p><button class="btn sm quiet" data-act="testVoice">${PLAY}Test the voice</button>`
+  ${DEV.speech ? `<p class="small" style="margin-top:12px">McLearn Standard selects a clear, language-matched available device voice at normal rate and pitch. Choose Device default or any voice listed by your browser. Some voices need an internet connection; device output and volume still apply. Add voices through your device’s text-to-speech settings. The exact Standard voice may vary by device.</p><button class="btn sm quiet" data-act="testVoice">${PLAY}Test the voice</button> <button class="btn sm quiet" data-act="voiceRefresh">Refresh voice list</button>`
     : '<p class="small muted" style="margin-top:12px">This browser does not offer read-aloud. Most current browsers on phones, tablets and computers do.</p>'}
   ${DEV.wake ? `<label class="check"><input type="checkbox" data-act="keepAwake" ${S.keepAwake ? 'checked' : ''}><span>Keep the screen on during timed exams and while listening</span></label>` : ''}
   ${DEV.vibrate ? `<label class="check"><input type="checkbox" data-act="vibrate" ${S.vibrate ? 'checked' : ''}><span>Vibrate for the 5-minute exam warning (follows your device's vibration settings)</span></label>` : ''}
@@ -122,7 +165,9 @@ function deviceSettings(){
 /* ---- Actions ---- */
 Object.assign(A, {
   textSize(t){ S.textSize = t.value; save(); applyTextSize(); },
-  voice(t){ S.voice = t.value; save(); },
+  soundToggle(){setSound(!soundOn());},
+  voice(t){S.voice=t.value;save();document.querySelectorAll('[data-act=voice]').forEach(x=>{if(x!==t)x.value=t.value;});syncSoundUI();if(typeof window.refreshLessonVoice==='function')window.refreshLessonVoice();},
+  voiceRefresh(){voiceList();refreshVoiceChoices();toast('Voice list refreshed. If a voice is missing, check device speech settings.');},
   rate(t){ S.speechRate = +t.value; save(); document.querySelectorAll('[data-act=rate]').forEach(s => s.value = t.value); if (SPK.on && !SPK.paused) { speakPause(); speakResume(); } },
   keepAwake(t){ S.keepAwake = t.checked; save(); syncWake(); },
   vibrate(t){ S.vibrate = t.checked; save(); if (t.checked && DEV.vibrate) try { navigator.vibrate(120); } catch (e) {} },
@@ -130,7 +175,7 @@ Object.assign(A, {
   listen(){ speakStart(lessonBlocks); },
   spPause(){ speakPause(); }, spResume(){ speakResume(); }, spStop(){ speakStop(); },
   readQ(){ if (SPK.on) speakStop(); else speakStart(questionBlocks); },
-  testVoice(){ speakStop(); const t = document.createElement('p'); t.textContent = `Hello${S.name ? ' ' + S.name : ''}. This is how McLearn lessons sound on this device.`; speakStart(() => [t]); }
+  testVoice(){if(!requireSound())return;startVoiceChannel();const v=voiceList().find(x=>x.voiceURI===S.voice);const lang=v?v.lang:(typeof esUI==='function'&&esUI()?'es-US':'en-US');const t=voiceBase(lang)==='es'?'Hola. Bienvenido a McLearn Media. Esta es la voz seleccionada.':'Welcome to McLearn Media. This is your selected narration voice.';const u=speechConfig(new SpeechSynthesisUtterance(t),lang);u.onerror=()=>toast('Voice unavailable. Try another voice in settings.');if(!speechPlay(u))toast('This device could not play the voice.');}
 });
 
 /* ---- After every screen is drawn ---- */
@@ -149,9 +194,11 @@ function afterRender(){
   if (typeof scienceAfterRender === 'function') scienceAfterRender();
   if (typeof qualityAfterRender === 'function') qualityAfterRender();
   if (typeof extraAfterRender === 'function') extraAfterRender();
+  syncSoundUI();syncNativeSound();
   if (typeof i18nAfterRender === 'function') i18nAfterRender();   // last: translates the finished screen
 }
-if (DEV.speech && speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged', () => { if (location.hash === '#preferences' && !document.activeElement.closest('select')) redraw(); });
+function refreshVoiceChoices(){document.querySelectorAll('[data-act=voice]').forEach(x=>{if(document.activeElement!==x){x.innerHTML=voiceOptions();x.value=S.voice;}});if(typeof lgRefreshVoices==='function')lgRefreshVoices();syncSoundUI();}
+if (DEV.speech && speechSynthesis.addEventListener) speechSynthesis.addEventListener('voiceschanged',refreshVoiceChoices);
 addEventListener('pagehide', () => { if (SPK.on) speakStop(); });
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape') { if ($('#side').classList.contains('open')) { closeMenu(); $('#menuBtn').focus(); } else if (SPK.on) speakStop(); }
@@ -167,15 +214,15 @@ netState();
    English voice, the second speaker uses it, so a conversation sounds like two people. */
 Object.assign(A, {
   playAudio(b){
-    if (!DEV.speech) return;
-    speakStop(); speechSynthesis.cancel();
+    if (!DEV.speech || !requireSound()) return;
+    startVoiceChannel();
     const parts = b.dataset.a.split(/(?=\b(?:Teacher|Student(?: \d)?|Parent|Colleague|Counselor|Speaker):)/).map(x => x.trim()).filter(Boolean);
-    const vs = voiceList(), mine = S.voice && vs.find(v => v.voiceURI === S.voice), v1 = mine || vs[0], v2 = vs.find(v => v !== v1 && v.lang === (v1 && v1.lang)) || vs.find(v => v !== v1) || v1, who = [];
-    parts.forEach(p => { const m = p.match(/^([A-Z][a-z]+(?: \d)?):\s*/), name = m ? m[1] : '', text = (m ? p.slice(m[0].length) : p).replace(/\[[^\]]*\]/g, ' ').replace(/\.\.\./g, ', ');
-      if (name && !who.includes(name)) who.push(name);
-      const u = new SpeechSynthesisUtterance(text), v = who.indexOf(name) % 2 === 1 ? v2 : v1;
-      if (v) { u.voice = v; u.lang = v.lang; } else u.lang = 'en-US';
-      u.rate = Math.min(1, S.speechRate || 1); speechSynthesis.speak(u); });
+    const v1=resolveVoice('en-US'),v2=resolveVoice('en-US','',v1?v1.voiceURI:'')||v1,who=[];
+    parts.forEach(p=>{const m=p.match(/^([A-Z][a-z]+(?: \d)?):\s*/),name=m?m[1]:'',text=(m?p.slice(m[0].length):p).replace(/\[[^\]]*\]/g,' ').replace(/\.\.\./g,', ');
+      if(name&&!who.includes(name))who.push(name);
+      const v=who.indexOf(name)%2===1?v2:v1;
+      const u=speechConfig(new SpeechSynthesisUtterance(text),'en-US',Math.min(1,S.speechRate||1),v?v.voiceURI:S.voice);speechPlay(u);
+    });
     b.textContent = '▶ Play it again';
   }
 });

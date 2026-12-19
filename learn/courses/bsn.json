@@ -1,0 +1,780 @@
+{
+  "id": "bsn",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "health",
+  "division": "original",
+  "title": "Bachelor of Science in Nursing (BSN) Readiness",
+  "tagline": "Prepare for bachelor's-level reading, evidence interpretation and population-focused academic work.",
+  "description": "Prepare for bachelor's-level reading, evidence interpretation and population-focused academic work. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "objectives": [
+    "Explain from question to evidence and apply the key distinction to a fictional or authorized study example.",
+    "Explain population and systems and apply the key distinction to a fictional or authorized study example.",
+    "Explain academic integrity and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "NCSBN — nursing licensure",
+      "https://ncsbn.org/nursing-regulation/licensure.page"
+    ],
+    [
+      "NCSBN — regulatory bodies",
+      "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+    ],
+    [
+      "BLS — registered nurses",
+      "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "From question to evidence",
+      "summary": "An evidence question describes the concern, the population and what outcome matters.",
+      "lessons": [
+        {
+          "title": "From question to evidence",
+          "objective": "Explain from question to evidence and apply the key distinction to a fictional or authorized study example.",
+          "content": "An evidence question describes the concern, the population and what outcome matters. Different study designs answer different questions; one article rarely settles a clinical issue. Appraise who was studied, how the comparison was made, missing data and whether results apply to a new population. This course does not authorize treatment decisions.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Compare two fictional abstracts about a quality improvement project; list two limitations in each. The underlying principle is that applicability depends on who and what was studied. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Compare two fictional abstracts about a quality improvement project; list two limitations in each. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Compare two fictional abstracts about a quality improvement project; list two limitations in each.",
+              "answer": "Results may not transfer to a different group. Applicability depends on who and what was studied. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why check study population?",
+              "choices": [
+                "Results may not transfer to a different group",
+                "A larger headline proves applicability",
+                "All study designs are interchangeable",
+                "Only publication date matters"
+              ],
+              "answer": 0,
+              "explanation": "Results may not transfer to a different group. Applicability depends on who and what was studied.",
+              "whyNot": [
+                [
+                  "A larger headline proves applicability",
+                  "Headlines omit methodological detail."
+                ],
+                [
+                  "All study designs are interchangeable",
+                  "Design affects what conclusions are justified."
+                ],
+                [
+                  "Only publication date matters",
+                  "Recency alone is insufficient."
+                ]
+              ],
+              "category": "From question to evidence"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "From question to evidence",
+              "An evidence question describes the concern, the population and what outcome matters."
+            ],
+            [
+              "Reasoning",
+              "Applicability depends on who and what was studied."
+            ],
+            [
+              "Application",
+              "Compare two fictional abstracts about a quality improvement project; list two limitations in each."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "From question to evidence",
+            "Applicability depends on who and what was studied."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Population and systems",
+      "summary": "Population health studies patterns across groups, including access barriers and resources.",
+      "lessons": [
+        {
+          "title": "Population and systems",
+          "objective": "Explain population and systems and apply the key distinction to a fictional or authorized study example.",
+          "content": "Population health studies patterns across groups, including access barriers and resources. A rate needs a numerator, denominator and time window. Raw counts can mislead when groups differ in size. Distinguish a description of an association from a claim of causation.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Two fictional clinics serve different numbers of people. Explain why a count alone cannot compare appointment delays. The underlying principle is that counts must be put in context. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Two fictional clinics serve different numbers of people. Explain why a count alone cannot compare appointment delays. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Two fictional clinics serve different numbers of people. Explain why a count alone cannot compare appointment delays.",
+              "answer": "Relevant denominator and time period. Counts must be put in context. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which is needed for a rate comparison?",
+              "choices": [
+                "Relevant denominator and time period",
+                "A guess about the cause",
+                "The color of the graph",
+                "Only the larger clinic's count"
+              ],
+              "answer": 0,
+              "explanation": "Relevant denominator and time period. Counts must be put in context.",
+              "whyNot": [
+                [
+                  "A guess about the cause",
+                  "An association is not necessarily causal."
+                ],
+                [
+                  "The color of the graph",
+                  "Design does not supply missing data."
+                ],
+                [
+                  "Only the larger clinic's count",
+                  "Unequal clinic sizes distort comparison."
+                ]
+              ],
+              "category": "Population and systems"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Population and systems",
+              "Population health studies patterns across groups, including access barriers and resources."
+            ],
+            [
+              "Reasoning",
+              "Counts must be put in context."
+            ],
+            [
+              "Application",
+              "Two fictional clinics serve different numbers of people. Explain why a count alone cannot compare appointment delays."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Population and systems",
+            "Counts must be put in context."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Academic integrity",
+      "summary": "Bachelor's-level work requires traceable claims, clear paraphrasing and credit for sources.",
+      "lessons": [
+        {
+          "title": "Academic integrity",
+          "objective": "Explain academic integrity and apply the key distinction to a fictional or authorized study example.",
+          "content": "Bachelor's-level work requires traceable claims, clear paraphrasing and credit for sources. Separate your own interpretation from the researcher's finding. A citation alone does not justify copying; consult the course's guidance on quotations, AI use and authorship.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Write a 150-word fictional evidence summary citing an assigned article and identify one uncertainty. The underlying principle is that readers can verify the evidence and your contribution. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Write a 150-word fictional evidence summary citing an assigned article and identify one uncertainty. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write a 150-word fictional evidence summary citing an assigned article and identify one uncertainty.",
+              "answer": "Cite the source and distinguish your analysis. Readers can verify the evidence and your contribution. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What shows academic integrity?",
+              "choices": [
+                "Remove limitations to strengthen the conclusion",
+                "Copy an article without quotation",
+                "Invent a reference",
+                "Cite the source and distinguish your analysis"
+              ],
+              "answer": 3,
+              "explanation": "Cite the source and distinguish your analysis. Readers can verify the evidence and your contribution.",
+              "whyNot": [
+                [
+                  "Remove limitations to strengthen the conclusion",
+                  "This misrepresents findings."
+                ],
+                [
+                  "Copy an article without quotation",
+                  "Citation does not excuse unattributed copying."
+                ],
+                [
+                  "Invent a reference",
+                  "It cannot be traced."
+                ]
+              ],
+              "category": "Academic integrity"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Academic integrity",
+              "Bachelor's-level work requires traceable claims, clear paraphrasing and credit for sources."
+            ],
+            [
+              "Reasoning",
+              "Readers can verify the evidence and your contribution."
+            ],
+            [
+              "Application",
+              "Write a 150-word fictional evidence summary citing an assigned article and identify one uncertainty."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Academic integrity",
+            "Readers can verify the evidence and your contribution."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "Reading evidence without overclaiming",
+      "lessons": [
+        {
+          "title": "Reading evidence without overclaiming",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional academic article summarizes a survey of 40 students, reporting that many preferred a particular study resource. The article title sounds impressive, but the sample does not represent every nursing student and preference does not prove better performance. Separate the research question, sample, evidence and conclusion. Identify what additional evidence would be needed before making a stronger claim. For clinical questions, consult qualified faculty and appropriate research; the exercise is academic evidence literacy, not a recommendation about patient care.",
+          "example": "A worked decision: Reported preferences in its sampled group. It measures preference in that group.",
+          "apply": "Write an evidence appraisal with sample, measured outcome, limitation and justified conclusion. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "A survey measures learner preference rather than achievement. What does it establish?",
+              "choices": [
+                "Reported preferences in its sampled group",
+                "A causal link between resource use and grades",
+                "A proven improvement in patient outcomes",
+                "An official standard for all nursing programs"
+              ],
+              "answer": 0,
+              "explanation": "Reported preferences in its sampled group. It measures preference in that group.",
+              "whyNot": [
+                [
+                  "A causal link between resource use and grades",
+                  "Preference data do not establish causation."
+                ],
+                [
+                  "A proven improvement in patient outcomes",
+                  "No clinical outcome was measured."
+                ],
+                [
+                  "An official standard for all nursing programs",
+                  "The survey is not an official standard."
+                ]
+              ],
+              "category": "Reading evidence without overclaiming"
+            }
+          ],
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write an evidence appraisal with sample, measured outcome, limitation and justified conclusion.",
+              "answer": "Reported preferences in its sampled group. It measures preference in that group. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "Reading evidence without overclaiming"
+            ],
+            [
+              "Key judgment",
+              "Reported preferences in its sampled group"
+            ],
+            [
+              "Study task",
+              "Write an evidence appraisal with sample, measured outcome, limitation and justified conclusion."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "Reading evidence without overclaiming"
+          ],
+          [
+            "Key judgment",
+            "Reported preferences in its sampled group"
+          ],
+          [
+            "Study task",
+            "Write an evidence appraisal with sample, measured outcome, limitation and justified conclusion."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Interpret a quality indicator",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Interpret a quality indicator",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A fictional unit has 12 documented feedback responses from 60 invitations this month and 18 from 90 next month. Response count rose, but response rate stayed at 20 percent; a rate needs its denominator.",
+          "example": "A worked decision: It stayed at 20 percent. 12/60 and 18/90 each equal 0.20.",
+          "apply": "Compute both rates and discuss one limitation of the feedback sample. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A fictional unit has 12 documented feedback responses from 60 invitations this month and 18 from 90 next month.\n\nWhat happened to response rate?",
+              "choices": [
+                "It fell from 60 to 18 percent.",
+                "It doubled to 40 percent.",
+                "It rose by six percentage points.",
+                "It stayed at 20 percent."
+              ],
+              "answer": 3,
+              "explanation": "It stayed at 20 percent. 12/60 and 18/90 each equal 0.20.",
+              "whyNot": [
+                [
+                  "It rose by six percentage points.",
+                  "It rose by six percentage points. is not supported by the case. 12/60 and 18/90 each equal 0.20."
+                ],
+                [
+                  "It fell from 60 to 18 percent.",
+                  "It fell from 60 to 18 percent. is not supported by the case. 12/60 and 18/90 each equal 0.20."
+                ],
+                [
+                  "It doubled to 40 percent.",
+                  "It doubled to 40 percent. is not supported by the case. 12/60 and 18/90 each equal 0.20."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Compute both rates and discuss one limitation of the feedback sample.",
+              "answer": "12/60 and 18/90 each equal 0.20. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A fictional unit has 12 documented feedback responses from 60 invitations this month and 18 from 90 next month. Response count rose, but response rate stayed at 20 percent; a rate needs its denominator."
+            ],
+            [
+              "Work product",
+              "Compute both rates and discuss one limitation of the feedback sample."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Compute both rates and discuss one limitation of the feedback sample."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Distinguish community evidence from anecdotes",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Distinguish community evidence from anecdotes",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A simulated neighborhood needs assessment includes a resident interview, a service-use count and a survey of volunteers. Each contributes information, but volunteers may not represent residents who could not participate.",
+          "example": "A worked decision: Underrepresenting people unable to participate. Participation bias limits broad generalization.",
+          "apply": "Design a fictional evidence table with a limitation per source. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A simulated neighborhood needs assessment includes a resident interview, a service-use count and a survey of volunteers.\n\nWhat does a volunteer survey risk?",
+              "choices": [
+                "Eliminating uncertainty about population needs.",
+                "Automatically invalidating every other source.",
+                "Underrepresenting people unable to participate.",
+                "Directly establishing a clinical diagnosis."
+              ],
+              "answer": 2,
+              "explanation": "Underrepresenting people unable to participate. Participation bias limits broad generalization.",
+              "whyNot": [
+                [
+                  "Automatically invalidating every other source.",
+                  "Automatically invalidating every other source. is not supported by the case. Participation bias limits broad generalization."
+                ],
+                [
+                  "Directly establishing a clinical diagnosis.",
+                  "Directly establishing a clinical diagnosis. is not supported by the case. Participation bias limits broad generalization."
+                ],
+                [
+                  "Eliminating uncertainty about population needs.",
+                  "Eliminating uncertainty about population needs. is not supported by the case. Participation bias limits broad generalization."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Design a fictional evidence table with a limitation per source.",
+              "answer": "Participation bias limits broad generalization. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A simulated neighborhood needs assessment includes a resident interview, a service-use count and a survey of volunteers. Each contributes information, but volunteers may not represent residents who could not participate."
+            ],
+            [
+              "Work product",
+              "Design a fictional evidence table with a limitation per source."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Design a fictional evidence table with a limitation per source."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why check study population?",
+      "choices": [
+        "Results may not transfer to a different group",
+        "A larger headline proves applicability",
+        "All study designs are interchangeable",
+        "Only publication date matters"
+      ],
+      "answer": 0,
+      "explanation": "Results may not transfer to a different group. Applicability depends on who and what was studied.",
+      "whyNot": [
+        [
+          "A larger headline proves applicability",
+          "Headlines omit methodological detail."
+        ],
+        [
+          "All study designs are interchangeable",
+          "Design affects what conclusions are justified."
+        ],
+        [
+          "Only publication date matters",
+          "Recency alone is insufficient."
+        ]
+      ],
+      "category": "From question to evidence"
+    },
+    {
+      "q": "Which is needed for a rate comparison?",
+      "choices": [
+        "Relevant denominator and time period",
+        "A guess about the cause",
+        "The color of the graph",
+        "Only the larger clinic's count"
+      ],
+      "answer": 0,
+      "explanation": "Relevant denominator and time period. Counts must be put in context.",
+      "whyNot": [
+        [
+          "A guess about the cause",
+          "An association is not necessarily causal."
+        ],
+        [
+          "The color of the graph",
+          "Design does not supply missing data."
+        ],
+        [
+          "Only the larger clinic's count",
+          "Unequal clinic sizes distort comparison."
+        ]
+      ],
+      "category": "Population and systems"
+    },
+    {
+      "q": "What shows academic integrity?",
+      "choices": [
+        "Remove limitations to strengthen the conclusion",
+        "Copy an article without quotation",
+        "Invent a reference",
+        "Cite the source and distinguish your analysis"
+      ],
+      "answer": 3,
+      "explanation": "Cite the source and distinguish your analysis. Readers can verify the evidence and your contribution.",
+      "whyNot": [
+        [
+          "Remove limitations to strengthen the conclusion",
+          "This misrepresents findings."
+        ],
+        [
+          "Copy an article without quotation",
+          "Citation does not excuse unattributed copying."
+        ],
+        [
+          "Invent a reference",
+          "It cannot be traced."
+        ]
+      ],
+      "category": "Academic integrity"
+    },
+    {
+      "q": "A survey measures learner preference rather than achievement. What does it establish?",
+      "choices": [
+        "Reported preferences in its sampled group",
+        "A causal link between resource use and grades",
+        "A proven improvement in patient outcomes",
+        "An official standard for all nursing programs"
+      ],
+      "answer": 0,
+      "explanation": "Reported preferences in its sampled group. It measures preference in that group.",
+      "whyNot": [
+        [
+          "A causal link between resource use and grades",
+          "Preference data do not establish causation."
+        ],
+        [
+          "A proven improvement in patient outcomes",
+          "No clinical outcome was measured."
+        ],
+        [
+          "An official standard for all nursing programs",
+          "The survey is not an official standard."
+        ]
+      ],
+      "category": "Reading evidence without overclaiming"
+    },
+    {
+      "q": "A fictional unit has 12 documented feedback responses from 60 invitations this month and 18 from 90 next month.\n\nWhat happened to response rate?",
+      "choices": [
+        "It fell from 60 to 18 percent.",
+        "It doubled to 40 percent.",
+        "It rose by six percentage points.",
+        "It stayed at 20 percent."
+      ],
+      "answer": 3,
+      "explanation": "It stayed at 20 percent. 12/60 and 18/90 each equal 0.20.",
+      "whyNot": [
+        [
+          "It rose by six percentage points.",
+          "It rose by six percentage points. is not supported by the case. 12/60 and 18/90 each equal 0.20."
+        ],
+        [
+          "It fell from 60 to 18 percent.",
+          "It fell from 60 to 18 percent. is not supported by the case. 12/60 and 18/90 each equal 0.20."
+        ],
+        [
+          "It doubled to 40 percent.",
+          "It doubled to 40 percent. is not supported by the case. 12/60 and 18/90 each equal 0.20."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A simulated neighborhood needs assessment includes a resident interview, a service-use count and a survey of volunteers.\n\nWhat does a volunteer survey risk?",
+      "choices": [
+        "Eliminating uncertainty about population needs.",
+        "Automatically invalidating every other source.",
+        "Underrepresenting people unable to participate.",
+        "Directly establishing a clinical diagnosis."
+      ],
+      "answer": 2,
+      "explanation": "Underrepresenting people unable to participate. Participation bias limits broad generalization.",
+      "whyNot": [
+        [
+          "Automatically invalidating every other source.",
+          "Automatically invalidating every other source. is not supported by the case. Participation bias limits broad generalization."
+        ],
+        [
+          "Directly establishing a clinical diagnosis.",
+          "Directly establishing a clinical diagnosis. is not supported by the case. Participation bias limits broad generalization."
+        ],
+        [
+          "Eliminating uncertainty about population needs.",
+          "Eliminating uncertainty about population needs. is not supported by the case. Participation bias limits broad generalization."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

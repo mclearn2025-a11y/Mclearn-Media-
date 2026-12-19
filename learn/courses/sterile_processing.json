@@ -1,0 +1,724 @@
+{
+  "id": "sterile_processing",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "health",
+  "division": "original",
+  "title": "Sterile Processing Foundations",
+  "tagline": "Study instrument flow, traceability and quality systems; supervised processing and credential-specific preparation are separate.",
+  "description": "Study instrument flow, traceability and quality systems; supervised processing and credential-specific preparation are separate. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "objectives": [
+    "Explain contamination and flow and apply the key distinction to a fictional or authorized study example.",
+    "Explain tracking and quality and apply the key distinction to a fictional or authorized study example.",
+    "Explain cRCST and CBSPD pathway and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "BLS Occupational Outlook Handbook — Healthcare occupations",
+      "https://www.bls.gov/ooh/healthcare/"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Contamination and flow",
+      "summary": "Sterile processing is a controlled workflow that separates contaminated, cleaned, inspected and processed items.",
+      "lessons": [
+        {
+          "title": "Contamination and flow",
+          "objective": "Explain contamination and flow and apply the key distinction to a fictional or authorized study example.",
+          "content": "Sterile processing is a controlled workflow that separates contaminated, cleaned, inspected and processed items. The distinction between cleaning and sterilization matters: cleaning removes soil; sterilization is a validated process addressing viable microorganisms. Staff follow device instructions, facility policies and supervised training. This course does not give operational sterilizer settings.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Draw a fictional department map showing separate workflow stages and explain why crossing flows creates risk. The underlying principle is that each stage has a different status. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Draw a fictional department map showing separate workflow stages and explain why crossing flows creates risk. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Draw a fictional department map showing separate workflow stages and explain why crossing flows creates risk.",
+              "answer": "Reduce cross-contamination. Each stage has a different status. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why separate stages?",
+              "choices": [
+                "To speed up unsafe shortcuts",
+                "To avoid documenting instruments",
+                "To make labels unnecessary",
+                "Reduce cross-contamination"
+              ],
+              "answer": 3,
+              "explanation": "Reduce cross-contamination. Each stage has a different status.",
+              "whyNot": [
+                [
+                  "To speed up unsafe shortcuts",
+                  "Safety is the priority."
+                ],
+                [
+                  "To avoid documenting instruments",
+                  "Documentation is essential."
+                ],
+                [
+                  "To make labels unnecessary",
+                  "Labels support traceability."
+                ]
+              ],
+              "category": "Contamination and flow"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Contamination and flow",
+              "Sterile processing is a controlled workflow that separates contaminated, cleaned, inspected and processed items."
+            ],
+            [
+              "Reasoning",
+              "Each stage has a different status."
+            ],
+            [
+              "Application",
+              "Draw a fictional department map showing separate workflow stages and explain why crossing flows creates risk."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Contamination and flow",
+            "Each stage has a different status."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Tracking and quality",
+      "summary": "Traceability links a processed item to its workflow records and relevant quality checks.",
+      "lessons": [
+        {
+          "title": "Tracking and quality",
+          "objective": "Explain tracking and quality and apply the key distinction to a fictional or authorized study example.",
+          "content": "Traceability links a processed item to its workflow records and relevant quality checks. A discrepancy requires established isolation and escalation steps; staff do not guess that an item is ready. A released-item record should allow later investigation if a problem is found.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Create a synthetic tracking record with item ID, batch ID, status, responsible person and time. The underlying principle is that it supports quality assurance. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Create a synthetic tracking record with item ID, batch ID, status, responsible person and time. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Create a synthetic tracking record with item ID, batch ID, status, responsible person and time.",
+              "answer": "Verify the item history. It supports quality assurance. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is the purpose of traceability?",
+              "choices": [
+                "Guess which batch was processed",
+                "Replace required checks",
+                "Hide delays",
+                "Verify the item history"
+              ],
+              "answer": 3,
+              "explanation": "Verify the item history. It supports quality assurance.",
+              "whyNot": [
+                [
+                  "Guess which batch was processed",
+                  "Guessing defeats traceability."
+                ],
+                [
+                  "Replace required checks",
+                  "Tracking does not substitute for checks."
+                ],
+                [
+                  "Hide delays",
+                  "That undermines transparency."
+                ]
+              ],
+              "category": "Tracking and quality"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Tracking and quality",
+              "Traceability links a processed item to its workflow records and relevant quality checks."
+            ],
+            [
+              "Reasoning",
+              "It supports quality assurance."
+            ],
+            [
+              "Application",
+              "Create a synthetic tracking record with item ID, batch ID, status, responsible person and time."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Tracking and quality",
+            "It supports quality assurance."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "CRCST and CBSPD pathway",
+      "summary": "Sterile processing credential issuers specify their own eligibility, examinations and experience rules.",
+      "lessons": [
+        {
+          "title": "CRCST and CBSPD pathway",
+          "objective": "Explain cRCST and CBSPD pathway and apply the key distinction to a fictional or authorized study example.",
+          "content": "Sterile processing credential issuers specify their own eligibility, examinations and experience rules. Read the current requirements for the particular credential, including any practical hour requirements. A short course is an introduction and not credential-specific exam preparation or an authorization to process instruments.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Compare HSPA and CBSPD routes using the issuers' own pages and local job postings. The underlying principle is that each credential has specific rules. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Compare HSPA and CBSPD routes using the issuers' own pages and local job postings. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Compare HSPA and CBSPD routes using the issuers' own pages and local job postings.",
+              "answer": "The chosen issuer's current eligibility policy. Each credential has specific rules. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is strongest credential evidence?",
+              "choices": [
+                "A course completion printout alone",
+                "Assume every certificate is equivalent",
+                "The chosen issuer's current eligibility policy",
+                "A friend's recollection"
+              ],
+              "answer": 2,
+              "explanation": "The chosen issuer's current eligibility policy. Each credential has specific rules.",
+              "whyNot": [
+                [
+                  "A course completion printout alone",
+                  "It is not the issuer's credential."
+                ],
+                [
+                  "Assume every certificate is equivalent",
+                  "They have distinct requirements."
+                ],
+                [
+                  "A friend's recollection",
+                  "Requirements can change."
+                ]
+              ],
+              "category": "CRCST and CBSPD pathway"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "CRCST and CBSPD pathway",
+              "Sterile processing credential issuers specify their own eligibility, examinations and experience rules."
+            ],
+            [
+              "Reasoning",
+              "Each credential has specific rules."
+            ],
+            [
+              "Application",
+              "Compare HSPA and CBSPD routes using the issuers' own pages and local job postings."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "CRCST and CBSPD pathway",
+            "Each credential has specific rules."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "A paper-only traceability audit",
+      "lessons": [
+        {
+          "title": "A paper-only traceability audit",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A training scenario includes three mock instrument-set records with identifiers and fictional status labels, but one set is missing a link in its history. No actual instrument handling or processing is involved. Quality systems depend on records that allow a qualified person to follow an item's documented history. A missing link is a limitation, not proof of a particular equipment failure. Explain why a traceability gap requires authorized review and cannot be resolved by a course quiz.",
+          "example": "A worked decision: The documented history is incomplete. Missing evidence limits traceability.",
+          "apply": "Draw a record chain and mark its missing link; write a concise discrepancy report. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "A training set record lacks a required link. Which conclusion is justified?",
+              "choices": [
+                "The documented history is incomplete",
+                "The set's actual condition is proven unsafe",
+                "The set is approved for use",
+                "The missing link can be invented"
+              ],
+              "answer": 0,
+              "explanation": "The documented history is incomplete. Missing evidence limits traceability.",
+              "whyNot": [
+                [
+                  "The set's actual condition is proven unsafe",
+                  "The record alone cannot establish its physical condition."
+                ],
+                [
+                  "The set is approved for use",
+                  "No approval was provided."
+                ],
+                [
+                  "The missing link can be invented",
+                  "Inventing a record undermines integrity."
+                ]
+              ],
+              "category": "A paper-only traceability audit"
+            }
+          ],
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Draw a record chain and mark its missing link; write a concise discrepancy report.",
+              "answer": "The documented history is incomplete. Missing evidence limits traceability. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "A paper-only traceability audit"
+            ],
+            [
+              "Key judgment",
+              "The documented history is incomplete"
+            ],
+            [
+              "Study task",
+              "Draw a record chain and mark its missing link; write a concise discrepancy report."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "A paper-only traceability audit"
+          ],
+          [
+            "Key judgment",
+            "The documented history is incomplete"
+          ],
+          [
+            "Study task",
+            "Draw a record chain and mark its missing link; write a concise discrepancy report."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Document traceability in a simulation",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Document traceability in a simulation",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A fictional inventory teaching file connects an item identifier to a processing record. One link is missing. Traceability means evidence connects the item and record; a trainee cannot infer the processing outcome from appearance.",
+          "example": "A worked decision: A matching documented identifier across records. Traceability relies on documented record linkage.",
+          "apply": "Draw a fictional record chain and mark the missing link. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A fictional inventory teaching file connects an item identifier to a processing record.\n\nWhich item establishes traceability?",
+              "choices": [
+                "A remembered description without a record.",
+                "The location where the item was found.",
+                "A matching documented identifier across records.",
+                "The similar appearance of two inventory items."
+              ],
+              "answer": 2,
+              "explanation": "A matching documented identifier across records. Traceability relies on documented record linkage.",
+              "whyNot": [
+                [
+                  "The similar appearance of two inventory items.",
+                  "The similar appearance of two inventory items. is not supported by the case. Traceability relies on documented record linkage."
+                ],
+                [
+                  "A remembered description without a record.",
+                  "A remembered description without a record. is not supported by the case. Traceability relies on documented record linkage."
+                ],
+                [
+                  "The location where the item was found.",
+                  "The location where the item was found. is not supported by the case. Traceability relies on documented record linkage."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Draw a fictional record chain and mark the missing link.",
+              "answer": "Traceability relies on documented record linkage. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A fictional inventory teaching file connects an item identifier to a processing record. One link is missing. Traceability means evidence connects the item and record; a trainee cannot infer the processing outcome from appearance."
+            ],
+            [
+              "Work product",
+              "Draw a fictional record chain and mark the missing link."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Draw a fictional record chain and mark the missing link."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Identify credential evidence",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Identify credential evidence",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A learner compares an introductory class with a recognized certification route that may include documented practical experience. Verify current eligibility with the issuing organization rather than treating the introductory class as certification.",
+          "example": "A worked decision: The issuing organization's verified credential record. Certification is verified through its issuer.",
+          "apply": "Create a credential checklist with issuer, experience and assessment fields. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A learner compares an introductory class with a recognized certification route that may include documented practical experience.\n\nWhich supports a certification claim?",
+              "choices": [
+                "A general certificate of reading completion.",
+                "The issuing organization's verified credential record.",
+                "An unsigned attendance email from a tutor.",
+                "A photo of supplies used in class."
+              ],
+              "answer": 1,
+              "explanation": "The issuing organization's verified credential record. Certification is verified through its issuer.",
+              "whyNot": [
+                [
+                  "An unsigned attendance email from a tutor.",
+                  "An unsigned attendance email from a tutor. is not supported by the case. Certification is verified through its issuer."
+                ],
+                [
+                  "A general certificate of reading completion.",
+                  "A general certificate of reading completion. is not supported by the case. Certification is verified through its issuer."
+                ],
+                [
+                  "A photo of supplies used in class.",
+                  "A photo of supplies used in class. is not supported by the case. Certification is verified through its issuer."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Create a credential checklist with issuer, experience and assessment fields.",
+              "answer": "Certification is verified through its issuer. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A learner compares an introductory class with a recognized certification route that may include documented practical experience. Verify current eligibility with the issuing organization rather than treating the introductory class as certification."
+            ],
+            [
+              "Work product",
+              "Create a credential checklist with issuer, experience and assessment fields."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Create a credential checklist with issuer, experience and assessment fields."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "Why separate stages?",
+      "choices": [
+        "To speed up unsafe shortcuts",
+        "To avoid documenting instruments",
+        "To make labels unnecessary",
+        "Reduce cross-contamination"
+      ],
+      "answer": 3,
+      "explanation": "Reduce cross-contamination. Each stage has a different status.",
+      "whyNot": [
+        [
+          "To speed up unsafe shortcuts",
+          "Safety is the priority."
+        ],
+        [
+          "To avoid documenting instruments",
+          "Documentation is essential."
+        ],
+        [
+          "To make labels unnecessary",
+          "Labels support traceability."
+        ]
+      ],
+      "category": "Contamination and flow"
+    },
+    {
+      "q": "What is the purpose of traceability?",
+      "choices": [
+        "Guess which batch was processed",
+        "Replace required checks",
+        "Hide delays",
+        "Verify the item history"
+      ],
+      "answer": 3,
+      "explanation": "Verify the item history. It supports quality assurance.",
+      "whyNot": [
+        [
+          "Guess which batch was processed",
+          "Guessing defeats traceability."
+        ],
+        [
+          "Replace required checks",
+          "Tracking does not substitute for checks."
+        ],
+        [
+          "Hide delays",
+          "That undermines transparency."
+        ]
+      ],
+      "category": "Tracking and quality"
+    },
+    {
+      "q": "What is strongest credential evidence?",
+      "choices": [
+        "A course completion printout alone",
+        "Assume every certificate is equivalent",
+        "The chosen issuer's current eligibility policy",
+        "A friend's recollection"
+      ],
+      "answer": 2,
+      "explanation": "The chosen issuer's current eligibility policy. Each credential has specific rules.",
+      "whyNot": [
+        [
+          "A course completion printout alone",
+          "It is not the issuer's credential."
+        ],
+        [
+          "Assume every certificate is equivalent",
+          "They have distinct requirements."
+        ],
+        [
+          "A friend's recollection",
+          "Requirements can change."
+        ]
+      ],
+      "category": "CRCST and CBSPD pathway"
+    },
+    {
+      "q": "A training set record lacks a required link. Which conclusion is justified?",
+      "choices": [
+        "The documented history is incomplete",
+        "The set's actual condition is proven unsafe",
+        "The set is approved for use",
+        "The missing link can be invented"
+      ],
+      "answer": 0,
+      "explanation": "The documented history is incomplete. Missing evidence limits traceability.",
+      "whyNot": [
+        [
+          "The set's actual condition is proven unsafe",
+          "The record alone cannot establish its physical condition."
+        ],
+        [
+          "The set is approved for use",
+          "No approval was provided."
+        ],
+        [
+          "The missing link can be invented",
+          "Inventing a record undermines integrity."
+        ]
+      ],
+      "category": "A paper-only traceability audit"
+    },
+    {
+      "q": "A fictional inventory teaching file connects an item identifier to a processing record.\n\nWhich item establishes traceability?",
+      "choices": [
+        "A remembered description without a record.",
+        "The location where the item was found.",
+        "A matching documented identifier across records.",
+        "The similar appearance of two inventory items."
+      ],
+      "answer": 2,
+      "explanation": "A matching documented identifier across records. Traceability relies on documented record linkage.",
+      "whyNot": [
+        [
+          "The similar appearance of two inventory items.",
+          "The similar appearance of two inventory items. is not supported by the case. Traceability relies on documented record linkage."
+        ],
+        [
+          "A remembered description without a record.",
+          "A remembered description without a record. is not supported by the case. Traceability relies on documented record linkage."
+        ],
+        [
+          "The location where the item was found.",
+          "The location where the item was found. is not supported by the case. Traceability relies on documented record linkage."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A learner compares an introductory class with a recognized certification route that may include documented practical experience.\n\nWhich supports a certification claim?",
+      "choices": [
+        "A general certificate of reading completion.",
+        "The issuing organization's verified credential record.",
+        "An unsigned attendance email from a tutor.",
+        "A photo of supplies used in class."
+      ],
+      "answer": 1,
+      "explanation": "The issuing organization's verified credential record. Certification is verified through its issuer.",
+      "whyNot": [
+        [
+          "An unsigned attendance email from a tutor.",
+          "An unsigned attendance email from a tutor. is not supported by the case. Certification is verified through its issuer."
+        ],
+        [
+          "A general certificate of reading completion.",
+          "A general certificate of reading completion. is not supported by the case. Certification is verified through its issuer."
+        ],
+        [
+          "A photo of supplies used in class.",
+          "A photo of supplies used in class. is not supported by the case. Certification is verified through its issuer."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

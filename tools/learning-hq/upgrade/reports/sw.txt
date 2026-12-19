@@ -1,0 +1,1 @@
+PASS: installation, cache namespace isolation, mixed-scope retention, quota-safe migration, offline fallback, refresh, API/auth/token bypass, cache preservation.

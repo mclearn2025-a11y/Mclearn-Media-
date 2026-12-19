@@ -1,0 +1,752 @@
+{
+  "id": "patient_safety",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "health",
+  "division": "original",
+  "title": "Patient Safety and Infection Prevention Foundations",
+  "tagline": "Understand patient safety culture, infection prevention concepts and reporting boundaries.",
+  "description": "Understand patient safety culture, infection prevention concepts and reporting boundaries. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "objectives": [
+    "Explain safety culture and apply the key distinction to a fictional or authorized study example.",
+    "Explain infection prevention concepts and apply the key distinction to a fictional or authorized study example.",
+    "Explain learning from incidents and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "OSHA — bloodborne pathogens and workplace safeguards",
+      "https://www.osha.gov/bloodborne-pathogens/general"
+    ],
+    [
+      "BLS — healthcare occupations",
+      "https://www.bls.gov/ooh/healthcare/"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Safety culture",
+      "summary": "A safety culture encourages people to speak up about hazards, near misses and ambiguous instructions.",
+      "lessons": [
+        {
+          "title": "Safety culture",
+          "objective": "Explain safety culture and apply the key distinction to a fictional or authorized study example.",
+          "content": "A safety culture encourages people to speak up about hazards, near misses and ambiguous instructions. A near miss is a situation that could have caused harm but did not. Reporting routes and investigation policies belong to the facility; the purpose of learning is to prevent repeated failures. Confidential details should not be shared in this app.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Write a synthetic near-miss report describing facts, time, escalation and no patient identity. The underlying principle is that it still reveals a vulnerability. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Write a synthetic near-miss report describing facts, time, escalation and no patient identity. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "OSHA — bloodborne pathogens and workplace safeguards",
+              "https://www.osha.gov/bloodborne-pathogens/general"
+            ],
+            [
+              "BLS — healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write a synthetic near-miss report describing facts, time, escalation and no patient identity.",
+              "answer": "An event that could have caused harm but did not. It still reveals a vulnerability. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a near miss?",
+              "choices": [
+                "A completed routine task",
+                "An event definitely causing an injury",
+                "A rumor with no facts",
+                "An event that could have caused harm but did not"
+              ],
+              "answer": 3,
+              "explanation": "An event that could have caused harm but did not. It still reveals a vulnerability.",
+              "whyNot": [
+                [
+                  "A completed routine task",
+                  "It is not inherently a near miss."
+                ],
+                [
+                  "An event definitely causing an injury",
+                  "That is a harmful event, not a near miss."
+                ],
+                [
+                  "A rumor with no facts",
+                  "It is insufficient evidence."
+                ]
+              ],
+              "category": "Safety culture"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Safety culture",
+              "A safety culture encourages people to speak up about hazards, near misses and ambiguous instructions."
+            ],
+            [
+              "Reasoning",
+              "It still reveals a vulnerability."
+            ],
+            [
+              "Application",
+              "Write a synthetic near-miss report describing facts, time, escalation and no patient identity."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Safety culture",
+            "It still reveals a vulnerability."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Infection prevention concepts",
+      "summary": "Infection prevention uses layered controls: training, hand hygiene, environmental practices and appropriate protective equipment.",
+      "lessons": [
+        {
+          "title": "Infection prevention concepts",
+          "objective": "Explain infection prevention concepts and apply the key distinction to a fictional or authorized study example.",
+          "content": "Infection prevention uses layered controls: training, hand hygiene, environmental practices and appropriate protective equipment. Requirements depend on the setting and exposure; learners must follow approved facility training and current public-health guidance. No short online primer establishes procedure competency.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Make a concept map showing how training, environment and barriers complement each other. The underlying principle is that different protections address different risks. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Make a concept map showing how training, environment and barriers complement each other. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "OSHA — bloodborne pathogens and workplace safeguards",
+              "https://www.osha.gov/bloodborne-pathogens/general"
+            ],
+            [
+              "BLS — healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Make a concept map showing how training, environment and barriers complement each other.",
+              "answer": "One control alone may be insufficient. Different protections address different risks. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why use layered controls?",
+              "choices": [
+                "One control alone may be insufficient",
+                "Because risk is always identical",
+                "To replace employer procedures",
+                "To eliminate the need for training"
+              ],
+              "answer": 0,
+              "explanation": "One control alone may be insufficient. Different protections address different risks.",
+              "whyNot": [
+                [
+                  "Because risk is always identical",
+                  "Exposure varies."
+                ],
+                [
+                  "To replace employer procedures",
+                  "Local protocols are needed."
+                ],
+                [
+                  "To eliminate the need for training",
+                  "Training is part of the system."
+                ]
+              ],
+              "category": "Infection prevention concepts"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Infection prevention concepts",
+              "Infection prevention uses layered controls: training, hand hygiene, environmental practices and appropriate protective equipment."
+            ],
+            [
+              "Reasoning",
+              "Different protections address different risks."
+            ],
+            [
+              "Application",
+              "Make a concept map showing how training, environment and barriers complement each other."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Infection prevention concepts",
+            "Different protections address different risks."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Learning from incidents",
+      "summary": "A systems view asks which conditions contributed to an event rather than stopping at blame.",
+      "lessons": [
+        {
+          "title": "Learning from incidents",
+          "objective": "Explain learning from incidents and apply the key distinction to a fictional or authorized study example.",
+          "content": "A systems view asks which conditions contributed to an event rather than stopping at blame. A quality improvement team identifies a process issue, tests an authorized change and checks outcomes. Do not infer private details or assign blame without evidence.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: For a fictional mix-up in nonclinical inventory, identify two system contributors and a potential measurement. The underlying principle is that it focuses on preventing recurrence. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "For a fictional mix-up in nonclinical inventory, identify two system contributors and a potential measurement. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "OSHA — bloodborne pathogens and workplace safeguards",
+              "https://www.osha.gov/bloodborne-pathogens/general"
+            ],
+            [
+              "BLS — healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "For a fictional mix-up in nonclinical inventory, identify two system contributors and a potential measurement.",
+              "answer": "Examine workflow conditions and safeguards. It focuses on preventing recurrence. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which response reflects a systems view?",
+              "choices": [
+                "Blame the nearest person without review",
+                "Assume no future incident is possible",
+                "Hide the error",
+                "Examine workflow conditions and safeguards"
+              ],
+              "answer": 3,
+              "explanation": "Examine workflow conditions and safeguards. It focuses on preventing recurrence.",
+              "whyNot": [
+                [
+                  "Blame the nearest person without review",
+                  "It ignores contributing conditions."
+                ],
+                [
+                  "Assume no future incident is possible",
+                  "No process is risk-free."
+                ],
+                [
+                  "Hide the error",
+                  "It blocks learning."
+                ]
+              ],
+              "category": "Learning from incidents"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Learning from incidents",
+              "A systems view asks which conditions contributed to an event rather than stopping at blame."
+            ],
+            [
+              "Reasoning",
+              "It focuses on preventing recurrence."
+            ],
+            [
+              "Application",
+              "For a fictional mix-up in nonclinical inventory, identify two system contributors and a potential measurement."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Learning from incidents",
+            "It focuses on preventing recurrence."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "A learning-focused near-miss record",
+      "lessons": [
+        {
+          "title": "A learning-focused near-miss record",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional classroom uses nonclinical training materials. A file nearly receives an incorrect mock label, but the mismatch is noticed before submission. A useful learning record distinguishes what occurred, when it was noticed and what process conditions may need review. Avoid blame or unsupported root-cause claims. Real safety reporting and clinical actions must follow authorized organizational procedures. The exercise builds reporting literacy without certifying infection-control or safety competence.",
+          "example": "A worked decision: Observed event from suspected cause. This keeps the review factual.",
+          "apply": "Write an invented learning report with event, observed condition, uncertainty and review question. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "The training mismatch was noticed before submission. What should the case report distinguish?",
+              "choices": [
+                "A guaranteed prevention result",
+                "A named person's assumed motive",
+                "Observed event from suspected cause",
+                "A clinical outcome that did not occur"
+              ],
+              "answer": 2,
+              "explanation": "Observed event from suspected cause. This keeps the review factual.",
+              "whyNot": [
+                [
+                  "A guaranteed prevention result",
+                  "No improvement trial has occurred."
+                ],
+                [
+                  "A named person's assumed motive",
+                  "Motive is not established by the event."
+                ],
+                [
+                  "A clinical outcome that did not occur",
+                  "This would misstate the scenario."
+                ]
+              ],
+              "category": "A learning-focused near-miss record"
+            }
+          ],
+          "sources": [
+            [
+              "OSHA — bloodborne pathogens and workplace safeguards",
+              "https://www.osha.gov/bloodborne-pathogens/general"
+            ],
+            [
+              "BLS — healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write an invented learning report with event, observed condition, uncertainty and review question.",
+              "answer": "Observed event from suspected cause. This keeps the review factual. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "A learning-focused near-miss record"
+            ],
+            [
+              "Key judgment",
+              "Observed event from suspected cause"
+            ],
+            [
+              "Study task",
+              "Write an invented learning report with event, observed condition, uncertainty and review question."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "A learning-focused near-miss record"
+          ],
+          [
+            "Key judgment",
+            "Observed event from suspected cause"
+          ],
+          [
+            "Study task",
+            "Write an invented learning report with event, observed condition, uncertainty and review question."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Distinguish event and contributing factor",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Distinguish event and contributing factor",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A fictional training report describes a delayed handoff and a missing field in a record. The event is what occurred; possible contributors require investigation. The learner avoids assigning fault based on a single note.",
+          "example": "A worked decision: The required handoff was delayed in the simulation. The delay is the described event; other claims need evidence.",
+          "apply": "Draft an event description, hypothesis and verification question. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "OSHA — bloodborne pathogens and workplace safeguards",
+              "https://www.osha.gov/bloodborne-pathogens/general"
+            ],
+            [
+              "BLS — healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A fictional training report describes a delayed handoff and a missing field in a record.\n\nWhich entry is a recorded event?",
+              "choices": [
+                "The organization always ignores its procedures.",
+                "A worker intentionally caused the delay.",
+                "The team has a poor safety culture.",
+                "The required handoff was delayed in the simulation."
+              ],
+              "answer": 3,
+              "explanation": "The required handoff was delayed in the simulation. The delay is the described event; other claims need evidence.",
+              "whyNot": [
+                [
+                  "A worker intentionally caused the delay.",
+                  "A worker intentionally caused the delay. is not supported by the case. The delay is the described event; other claims need evidence."
+                ],
+                [
+                  "The team has a poor safety culture.",
+                  "The team has a poor safety culture. is not supported by the case. The delay is the described event; other claims need evidence."
+                ],
+                [
+                  "The organization always ignores its procedures.",
+                  "The organization always ignores its procedures. is not supported by the case. The delay is the described event; other claims need evidence."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Draft an event description, hypothesis and verification question.",
+              "answer": "The delay is the described event; other claims need evidence. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A fictional training report describes a delayed handoff and a missing field in a record. The event is what occurred; possible contributors require investigation. The learner avoids assigning fault based on a single note."
+            ],
+            [
+              "Work product",
+              "Draft an event description, hypothesis and verification question."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Draft an event description, hypothesis and verification question."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Build a learning-focused review",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Build a learning-focused review",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A simulated improvement meeting identifies a recurring documentation gap. A learner proposes a process measure and a follow-up date without treating a small sample as proof of effectiveness.",
+          "example": "A worked decision: A defined measure collected consistently over time. Repeated measurement is stronger than an unsupported assurance.",
+          "apply": "Create a miniature review plan with measure and owner. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "OSHA — bloodborne pathogens and workplace safeguards",
+              "https://www.osha.gov/bloodborne-pathogens/general"
+            ],
+            [
+              "BLS — healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A simulated improvement meeting identifies a recurring documentation gap.\n\nWhat supports evaluating improvement?",
+              "choices": [
+                "A defined measure collected consistently over time.",
+                "A single positive comment after training.",
+                "A promise that future errors will disappear.",
+                "An assumption that the change is effective."
+              ],
+              "answer": 0,
+              "explanation": "A defined measure collected consistently over time. Repeated measurement is stronger than an unsupported assurance.",
+              "whyNot": [
+                [
+                  "A single positive comment after training.",
+                  "A single positive comment after training. is not supported by the case. Repeated measurement is stronger than an unsupported assurance."
+                ],
+                [
+                  "An assumption that the change is effective.",
+                  "An assumption that the change is effective. is not supported by the case. Repeated measurement is stronger than an unsupported assurance."
+                ],
+                [
+                  "A promise that future errors will disappear.",
+                  "A promise that future errors will disappear. is not supported by the case. Repeated measurement is stronger than an unsupported assurance."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Create a miniature review plan with measure and owner.",
+              "answer": "Repeated measurement is stronger than an unsupported assurance. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A simulated improvement meeting identifies a recurring documentation gap. A learner proposes a process measure and a follow-up date without treating a small sample as proof of effectiveness."
+            ],
+            [
+              "Work product",
+              "Create a miniature review plan with measure and owner."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Create a miniature review plan with measure and owner."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "What is a near miss?",
+      "choices": [
+        "A completed routine task",
+        "An event definitely causing an injury",
+        "A rumor with no facts",
+        "An event that could have caused harm but did not"
+      ],
+      "answer": 3,
+      "explanation": "An event that could have caused harm but did not. It still reveals a vulnerability.",
+      "whyNot": [
+        [
+          "A completed routine task",
+          "It is not inherently a near miss."
+        ],
+        [
+          "An event definitely causing an injury",
+          "That is a harmful event, not a near miss."
+        ],
+        [
+          "A rumor with no facts",
+          "It is insufficient evidence."
+        ]
+      ],
+      "category": "Safety culture"
+    },
+    {
+      "q": "Why use layered controls?",
+      "choices": [
+        "One control alone may be insufficient",
+        "Because risk is always identical",
+        "To replace employer procedures",
+        "To eliminate the need for training"
+      ],
+      "answer": 0,
+      "explanation": "One control alone may be insufficient. Different protections address different risks.",
+      "whyNot": [
+        [
+          "Because risk is always identical",
+          "Exposure varies."
+        ],
+        [
+          "To replace employer procedures",
+          "Local protocols are needed."
+        ],
+        [
+          "To eliminate the need for training",
+          "Training is part of the system."
+        ]
+      ],
+      "category": "Infection prevention concepts"
+    },
+    {
+      "q": "Which response reflects a systems view?",
+      "choices": [
+        "Blame the nearest person without review",
+        "Assume no future incident is possible",
+        "Hide the error",
+        "Examine workflow conditions and safeguards"
+      ],
+      "answer": 3,
+      "explanation": "Examine workflow conditions and safeguards. It focuses on preventing recurrence.",
+      "whyNot": [
+        [
+          "Blame the nearest person without review",
+          "It ignores contributing conditions."
+        ],
+        [
+          "Assume no future incident is possible",
+          "No process is risk-free."
+        ],
+        [
+          "Hide the error",
+          "It blocks learning."
+        ]
+      ],
+      "category": "Learning from incidents"
+    },
+    {
+      "q": "The training mismatch was noticed before submission. What should the case report distinguish?",
+      "choices": [
+        "A guaranteed prevention result",
+        "A named person's assumed motive",
+        "Observed event from suspected cause",
+        "A clinical outcome that did not occur"
+      ],
+      "answer": 2,
+      "explanation": "Observed event from suspected cause. This keeps the review factual.",
+      "whyNot": [
+        [
+          "A guaranteed prevention result",
+          "No improvement trial has occurred."
+        ],
+        [
+          "A named person's assumed motive",
+          "Motive is not established by the event."
+        ],
+        [
+          "A clinical outcome that did not occur",
+          "This would misstate the scenario."
+        ]
+      ],
+      "category": "A learning-focused near-miss record"
+    },
+    {
+      "q": "A fictional training report describes a delayed handoff and a missing field in a record.\n\nWhich entry is a recorded event?",
+      "choices": [
+        "The organization always ignores its procedures.",
+        "A worker intentionally caused the delay.",
+        "The team has a poor safety culture.",
+        "The required handoff was delayed in the simulation."
+      ],
+      "answer": 3,
+      "explanation": "The required handoff was delayed in the simulation. The delay is the described event; other claims need evidence.",
+      "whyNot": [
+        [
+          "A worker intentionally caused the delay.",
+          "A worker intentionally caused the delay. is not supported by the case. The delay is the described event; other claims need evidence."
+        ],
+        [
+          "The team has a poor safety culture.",
+          "The team has a poor safety culture. is not supported by the case. The delay is the described event; other claims need evidence."
+        ],
+        [
+          "The organization always ignores its procedures.",
+          "The organization always ignores its procedures. is not supported by the case. The delay is the described event; other claims need evidence."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A simulated improvement meeting identifies a recurring documentation gap.\n\nWhat supports evaluating improvement?",
+      "choices": [
+        "A defined measure collected consistently over time.",
+        "A single positive comment after training.",
+        "A promise that future errors will disappear.",
+        "An assumption that the change is effective."
+      ],
+      "answer": 0,
+      "explanation": "A defined measure collected consistently over time. Repeated measurement is stronger than an unsupported assurance.",
+      "whyNot": [
+        [
+          "A single positive comment after training.",
+          "A single positive comment after training. is not supported by the case. Repeated measurement is stronger than an unsupported assurance."
+        ],
+        [
+          "An assumption that the change is effective.",
+          "An assumption that the change is effective. is not supported by the case. Repeated measurement is stronger than an unsupported assurance."
+        ],
+        [
+          "A promise that future errors will disappear.",
+          "A promise that future errors will disappear. is not supported by the case. Repeated measurement is stronger than an unsupported assurance."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

@@ -1,0 +1,780 @@
+{
+  "id": "rn",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "health",
+  "division": "original",
+  "title": "Registered Nursing (RN) Foundations",
+  "tagline": "Study the RN role, clinical reasoning vocabulary and professional teamwork before or alongside approved nursing education.",
+  "description": "Study the RN role, clinical reasoning vocabulary and professional teamwork before or alongside approved nursing education. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "objectives": [
+    "Explain the reasoning cycle and apply the key distinction to a fictional or authorized study example.",
+    "Explain continuity across teams and apply the key distinction to a fictional or authorized study example.",
+    "Explain licensure and continuing learning and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "NCSBN — nursing licensure",
+      "https://ncsbn.org/nursing-regulation/licensure.page"
+    ],
+    [
+      "NCSBN — regulatory bodies",
+      "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+    ],
+    [
+      "BLS — registered nurses",
+      "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "The reasoning cycle",
+      "summary": "Clinical reasoning means gathering relevant information, considering possible explanations, planning with the team, evaluating what happened and revising the plan.",
+      "lessons": [
+        {
+          "title": "The reasoning cycle",
+          "objective": "Explain the reasoning cycle and apply the key distinction to a fictional or authorized study example.",
+          "content": "Clinical reasoning means gathering relevant information, considering possible explanations, planning with the team, evaluating what happened and revising the plan. These are thinking skills rather than permission to diagnose or treat independently as an unlicensed learner. A useful study habit is to distinguish evidence from assumptions and identify missing information.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Use a fictional handoff with incomplete data; list what is known, what is reported, and what requires clarification by the licensed team. The underlying principle is that uncertainty is made explicit before a decision. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Use a fictional handoff with incomplete data; list what is known, what is reported, and what requires clarification by the licensed team. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Use a fictional handoff with incomplete data; list what is known, what is reported, and what requires clarification by the licensed team.",
+              "answer": "Identify the missing information. Uncertainty is made explicit before a decision. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which is the best reasoning habit?",
+              "choices": [
+                "Ignore conflicting information",
+                "Invent a result to fill a gap",
+                "Identify the missing information",
+                "Treat a first impression as fact"
+              ],
+              "answer": 2,
+              "explanation": "Identify the missing information. Uncertainty is made explicit before a decision.",
+              "whyNot": [
+                [
+                  "Ignore conflicting information",
+                  "Contradictions may matter."
+                ],
+                [
+                  "Invent a result to fill a gap",
+                  "This undermines safety."
+                ],
+                [
+                  "Treat a first impression as fact",
+                  "This can hide alternative explanations."
+                ]
+              ],
+              "category": "The reasoning cycle"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "The reasoning cycle",
+              "Clinical reasoning means gathering relevant information, considering possible explanations, planning with the team, evaluating what happened and revising the plan."
+            ],
+            [
+              "Reasoning",
+              "Uncertainty is made explicit before a decision."
+            ],
+            [
+              "Application",
+              "Use a fictional handoff with incomplete data; list what is known, what is reported, and what requires clarification by the licensed team."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "The reasoning cycle",
+            "Uncertainty is made explicit before a decision."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Continuity across teams",
+      "summary": "A structured handoff conveys relevant context, current concerns, outstanding work and who owns the next step.",
+      "lessons": [
+        {
+          "title": "Continuity across teams",
+          "objective": "Explain continuity across teams and apply the key distinction to a fictional or authorized study example.",
+          "content": "A structured handoff conveys relevant context, current concerns, outstanding work and who owns the next step. A closed-loop exchange confirms that the receiving team understands the message. Good handoffs protect privacy and do not include irrelevant personal information.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Draft a fictional handoff for a delayed laboratory result using a situation, background and clear request for follow-up. The underlying principle is that confirmation reduces ambiguity. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Draft a fictional handoff for a delayed laboratory result using a situation, background and clear request for follow-up. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Draft a fictional handoff for a delayed laboratory result using a situation, background and clear request for follow-up.",
+              "answer": "The receiver confirms the message and assignment. Confirmation reduces ambiguity. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What makes the handoff closed-loop?",
+              "choices": [
+                "The sender leaves without confirmation",
+                "A detailed unrelated history",
+                "Sharing the record publicly",
+                "The receiver confirms the message and assignment"
+              ],
+              "answer": 3,
+              "explanation": "The receiver confirms the message and assignment. Confirmation reduces ambiguity.",
+              "whyNot": [
+                [
+                  "The sender leaves without confirmation",
+                  "A message can be missed."
+                ],
+                [
+                  "A detailed unrelated history",
+                  "Extra information may obscure the concern."
+                ],
+                [
+                  "Sharing the record publicly",
+                  "Privacy is not optional."
+                ]
+              ],
+              "category": "Continuity across teams"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Continuity across teams",
+              "A structured handoff conveys relevant context, current concerns, outstanding work and who owns the next step."
+            ],
+            [
+              "Reasoning",
+              "Confirmation reduces ambiguity."
+            ],
+            [
+              "Application",
+              "Draft a fictional handoff for a delayed laboratory result using a situation, background and clear request for follow-up."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Continuity across teams",
+            "Confirmation reduces ambiguity."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Licensure and continuing learning",
+      "summary": "RN education may follow approved associate, bachelor's or diploma pathways.",
+      "lessons": [
+        {
+          "title": "Licensure and continuing learning",
+          "objective": "Explain licensure and continuing learning and apply the key distinction to a fictional or authorized study example.",
+          "content": "RN education may follow approved associate, bachelor's or diploma pathways. Licensure is a regulatory decision, not a degree or a practice score. A graduate must follow the board's process and relevant examination requirements. Use the official NCLEX resources for the current candidate rules; compare program outcomes and learning supports rather than guaranteeing success.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Make a comparison matrix for three programs and the board's application process. The underlying principle is that they serve different functions. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Make a comparison matrix for three programs and the board's application process. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Make a comparison matrix for three programs and the board's application process.",
+              "answer": "A degree educates; a license authorizes practice. They serve different functions. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which statement correctly distinguishes a degree from a license?",
+              "choices": [
+                "A completion badge replaces clinical education",
+                "A practice quiz is the NCLEX",
+                "A degree automatically licenses anyone",
+                "A degree educates; a license authorizes practice"
+              ],
+              "answer": 3,
+              "explanation": "A degree educates; a license authorizes practice. They serve different functions.",
+              "whyNot": [
+                [
+                  "A completion badge replaces clinical education",
+                  "It provides no clinical qualification."
+                ],
+                [
+                  "A practice quiz is the NCLEX",
+                  "Independent practice is not the official exam."
+                ],
+                [
+                  "A degree automatically licenses anyone",
+                  "A board process still applies."
+                ]
+              ],
+              "category": "Licensure and continuing learning"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Licensure and continuing learning",
+              "RN education may follow approved associate, bachelor's or diploma pathways."
+            ],
+            [
+              "Reasoning",
+              "They serve different functions."
+            ],
+            [
+              "Application",
+              "Make a comparison matrix for three programs and the board's application process."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Licensure and continuing learning",
+            "They serve different functions."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "A handoff reasoning map",
+      "lessons": [
+        {
+          "title": "A handoff reasoning map",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional classroom scenario contains a mock handoff: one observation, one report from a teammate and one unanswered question. The records are invented, and no clinical action is requested. Clinical reasoning starts with knowing the status of information, not assuming every statement has equal certainty. Make separate columns for observed information, reported information and issues requiring confirmation. Describe how a qualified instructor verifies the next educational step. The exercise evaluates communication and source labeling rather than treatment or diagnosis.",
+          "example": "A worked decision: Unverified interpretation requiring instructor review. The record must preserve uncertainty.",
+          "apply": "Draft a synthetic handoff information map; mark each statement observed, reported or unverified. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "A statement in a training handoff is an unconfirmed interpretation. How should the learner label it?",
+              "choices": [
+                "Verified observation from the learner",
+                "Unverified interpretation requiring instructor review",
+                "Omit the interpretation and other evidence",
+                "Confirmed diagnosis from the handoff"
+              ],
+              "answer": 1,
+              "explanation": "Unverified interpretation requiring instructor review. The record must preserve uncertainty.",
+              "whyNot": [
+                [
+                  "Verified observation from the learner",
+                  "It was not directly observed."
+                ],
+                [
+                  "Omit the interpretation and other evidence",
+                  "The distinction itself is educationally important."
+                ],
+                [
+                  "Confirmed diagnosis from the handoff",
+                  "The scenario does not establish a diagnosis."
+                ]
+              ],
+              "category": "A handoff reasoning map"
+            }
+          ],
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Draft a synthetic handoff information map; mark each statement observed, reported or unverified.",
+              "answer": "Unverified interpretation requiring instructor review. The record must preserve uncertainty. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "A handoff reasoning map"
+            ],
+            [
+              "Key judgment",
+              "Unverified interpretation requiring instructor review"
+            ],
+            [
+              "Study task",
+              "Draft a synthetic handoff information map; mark each statement observed, reported or unverified."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "A handoff reasoning map"
+          ],
+          [
+            "Key judgment",
+            "Unverified interpretation requiring instructor review"
+          ],
+          [
+            "Study task",
+            "Draft a synthetic handoff information map; mark each statement observed, reported or unverified."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Separate clinical evidence from conclusions",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Separate clinical evidence from conclusions",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A simulated chart contains a reported symptom, a time-stamped observation and a tentative interpretation. A nursing student labels the type of information and explains why an interpretation needs assessment rather than being copied as a fact.",
+          "example": "A worked decision: The change might relate to anxiety. A possible causal explanation is an interpretation, not a directly recorded fact.",
+          "apply": "Annotate four fictional chart lines as observation, report or interpretation. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A simulated chart contains a reported symptom, a time-stamped observation and a tentative interpretation.\n\nWhich entry is an interpretation?",
+              "choices": [
+                "The patient reports feeling worried.",
+                "The appointment began at nine.",
+                "The patient requested a quieter room.",
+                "The change might relate to anxiety."
+              ],
+              "answer": 3,
+              "explanation": "The change might relate to anxiety. A possible causal explanation is an interpretation, not a directly recorded fact.",
+              "whyNot": [
+                [
+                  "The patient reports feeling worried.",
+                  "The patient reports feeling worried. is not supported by the case. A possible causal explanation is an interpretation, not a directly recorded fact."
+                ],
+                [
+                  "The appointment began at nine.",
+                  "The appointment began at nine. is not supported by the case. A possible causal explanation is an interpretation, not a directly recorded fact."
+                ],
+                [
+                  "The patient requested a quieter room.",
+                  "The patient requested a quieter room. is not supported by the case. A possible causal explanation is an interpretation, not a directly recorded fact."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Annotate four fictional chart lines as observation, report or interpretation.",
+              "answer": "A possible causal explanation is an interpretation, not a directly recorded fact. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A simulated chart contains a reported symptom, a time-stamped observation and a tentative interpretation. A nursing student labels the type of information and explains why an interpretation needs assessment rather than being copied as a fact."
+            ],
+            [
+              "Work product",
+              "Annotate four fictional chart lines as observation, report or interpretation."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Annotate four fictional chart lines as observation, report or interpretation."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Compare RN education routes",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Compare RN education routes",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "An adult compares an associate degree program with a bachelor's program. Both may be routes toward RN licensure when requirements are met, but curriculum, admission and later advancement differ. A course badge alone does not confer authority to practice.",
+          "example": "A worked decision: Program approval and applicable licensure eligibility. Verify eligibility through the regulator and program, not advertising.",
+          "apply": "List the admission, program approval, examination and licensure questions for each route. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "An adult compares an associate degree program with a bachelor's program.\n\nWhat must be checked before enrollment?",
+              "choices": [
+                "The appearance of its online course badge.",
+                "The school's advertised graduation celebration.",
+                "The number of promotional videos available.",
+                "Program approval and applicable licensure eligibility."
+              ],
+              "answer": 3,
+              "explanation": "Program approval and applicable licensure eligibility. Verify eligibility through the regulator and program, not advertising.",
+              "whyNot": [
+                [
+                  "The school's advertised graduation celebration.",
+                  "The school's advertised graduation celebration. is not supported by the case. Verify eligibility through the regulator and program, not advertising."
+                ],
+                [
+                  "The appearance of its online course badge.",
+                  "The appearance of its online course badge. is not supported by the case. Verify eligibility through the regulator and program, not advertising."
+                ],
+                [
+                  "The number of promotional videos available.",
+                  "The number of promotional videos available. is not supported by the case. Verify eligibility through the regulator and program, not advertising."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "List the admission, program approval, examination and licensure questions for each route.",
+              "answer": "Verify eligibility through the regulator and program, not advertising. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "An adult compares an associate degree program with a bachelor's program. Both may be routes toward RN licensure when requirements are met, but curriculum, admission and later advancement differ. A course badge alone does not confer authority to practice."
+            ],
+            [
+              "Work product",
+              "List the admission, program approval, examination and licensure questions for each route."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "List the admission, program approval, examination and licensure questions for each route."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "Which is the best reasoning habit?",
+      "choices": [
+        "Ignore conflicting information",
+        "Invent a result to fill a gap",
+        "Identify the missing information",
+        "Treat a first impression as fact"
+      ],
+      "answer": 2,
+      "explanation": "Identify the missing information. Uncertainty is made explicit before a decision.",
+      "whyNot": [
+        [
+          "Ignore conflicting information",
+          "Contradictions may matter."
+        ],
+        [
+          "Invent a result to fill a gap",
+          "This undermines safety."
+        ],
+        [
+          "Treat a first impression as fact",
+          "This can hide alternative explanations."
+        ]
+      ],
+      "category": "The reasoning cycle"
+    },
+    {
+      "q": "What makes the handoff closed-loop?",
+      "choices": [
+        "The sender leaves without confirmation",
+        "A detailed unrelated history",
+        "Sharing the record publicly",
+        "The receiver confirms the message and assignment"
+      ],
+      "answer": 3,
+      "explanation": "The receiver confirms the message and assignment. Confirmation reduces ambiguity.",
+      "whyNot": [
+        [
+          "The sender leaves without confirmation",
+          "A message can be missed."
+        ],
+        [
+          "A detailed unrelated history",
+          "Extra information may obscure the concern."
+        ],
+        [
+          "Sharing the record publicly",
+          "Privacy is not optional."
+        ]
+      ],
+      "category": "Continuity across teams"
+    },
+    {
+      "q": "Which statement correctly distinguishes a degree from a license?",
+      "choices": [
+        "A completion badge replaces clinical education",
+        "A practice quiz is the NCLEX",
+        "A degree automatically licenses anyone",
+        "A degree educates; a license authorizes practice"
+      ],
+      "answer": 3,
+      "explanation": "A degree educates; a license authorizes practice. They serve different functions.",
+      "whyNot": [
+        [
+          "A completion badge replaces clinical education",
+          "It provides no clinical qualification."
+        ],
+        [
+          "A practice quiz is the NCLEX",
+          "Independent practice is not the official exam."
+        ],
+        [
+          "A degree automatically licenses anyone",
+          "A board process still applies."
+        ]
+      ],
+      "category": "Licensure and continuing learning"
+    },
+    {
+      "q": "A statement in a training handoff is an unconfirmed interpretation. How should the learner label it?",
+      "choices": [
+        "Verified observation from the learner",
+        "Unverified interpretation requiring instructor review",
+        "Omit the interpretation and other evidence",
+        "Confirmed diagnosis from the handoff"
+      ],
+      "answer": 1,
+      "explanation": "Unverified interpretation requiring instructor review. The record must preserve uncertainty.",
+      "whyNot": [
+        [
+          "Verified observation from the learner",
+          "It was not directly observed."
+        ],
+        [
+          "Omit the interpretation and other evidence",
+          "The distinction itself is educationally important."
+        ],
+        [
+          "Confirmed diagnosis from the handoff",
+          "The scenario does not establish a diagnosis."
+        ]
+      ],
+      "category": "A handoff reasoning map"
+    },
+    {
+      "q": "A simulated chart contains a reported symptom, a time-stamped observation and a tentative interpretation.\n\nWhich entry is an interpretation?",
+      "choices": [
+        "The patient reports feeling worried.",
+        "The appointment began at nine.",
+        "The patient requested a quieter room.",
+        "The change might relate to anxiety."
+      ],
+      "answer": 3,
+      "explanation": "The change might relate to anxiety. A possible causal explanation is an interpretation, not a directly recorded fact.",
+      "whyNot": [
+        [
+          "The patient reports feeling worried.",
+          "The patient reports feeling worried. is not supported by the case. A possible causal explanation is an interpretation, not a directly recorded fact."
+        ],
+        [
+          "The appointment began at nine.",
+          "The appointment began at nine. is not supported by the case. A possible causal explanation is an interpretation, not a directly recorded fact."
+        ],
+        [
+          "The patient requested a quieter room.",
+          "The patient requested a quieter room. is not supported by the case. A possible causal explanation is an interpretation, not a directly recorded fact."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "An adult compares an associate degree program with a bachelor's program.\n\nWhat must be checked before enrollment?",
+      "choices": [
+        "The appearance of its online course badge.",
+        "The school's advertised graduation celebration.",
+        "The number of promotional videos available.",
+        "Program approval and applicable licensure eligibility."
+      ],
+      "answer": 3,
+      "explanation": "Program approval and applicable licensure eligibility. Verify eligibility through the regulator and program, not advertising.",
+      "whyNot": [
+        [
+          "The school's advertised graduation celebration.",
+          "The school's advertised graduation celebration. is not supported by the case. Verify eligibility through the regulator and program, not advertising."
+        ],
+        [
+          "The appearance of its online course badge.",
+          "The appearance of its online course badge. is not supported by the case. Verify eligibility through the regulator and program, not advertising."
+        ],
+        [
+          "The number of promotional videos available.",
+          "The number of promotional videos available. is not supported by the case. Verify eligibility through the regulator and program, not advertising."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

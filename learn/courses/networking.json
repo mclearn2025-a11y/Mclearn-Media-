@@ -1,0 +1,752 @@
+{
+  "id": "networking",
+  "schema": 2,
+  "format": "career-primer",
+  "academy": "technology",
+  "division": "original",
+  "title": "Computer Networking Foundations",
+  "tagline": "Understand addressing, name resolution, packet flow and network troubleshooting.",
+  "description": "Understand addressing, name resolution, packet flow and network troubleshooting. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
+  "objectives": [
+    "Explain address and name and apply the key distinction to a fictional or authorized study example.",
+    "Explain local and remote networks and apply the key distinction to a fictional or authorized study example.",
+    "Explain safe troubleshooting and apply the key distinction to a fictional or authorized study example.",
+    "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+  ],
+  "refs": [
+    [
+      "BLS — computer and information technology occupations",
+      "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+    ],
+    [
+      "MDN — Learn web development",
+      "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+    ]
+  ],
+  "reviewed": "2026-12-17",
+  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "units": [
+    {
+      "title": "Address and name",
+      "summary": "An IP address identifies a network interface in its context; DNS resolves names to information such as addresses.",
+      "lessons": [
+        {
+          "title": "Address and name",
+          "objective": "Explain address and name and apply the key distinction to a fictional or authorized study example.",
+          "content": "An IP address identifies a network interface in its context; DNS resolves names to information such as addresses. A network may appear broken when only name resolution fails. Separate address reachability, name resolution and application behavior when troubleshooting.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: A fictional lab resolves a local service by address but not by name. State which subsystem to investigate first. The underlying principle is that it resolves names to resource records. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "A fictional lab resolves a local service by address but not by name. State which subsystem to investigate first. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "A fictional lab resolves a local service by address but not by name. State which subsystem to investigate first.",
+              "answer": "DNS. It resolves names to resource records. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which subsystem translates domain names?",
+              "choices": [
+                "A display driver",
+                "RAM",
+                "DNS",
+                "A password manager"
+              ],
+              "answer": 2,
+              "explanation": "DNS. It resolves names to resource records.",
+              "whyNot": [
+                [
+                  "A display driver",
+                  "It manages display hardware."
+                ],
+                [
+                  "RAM",
+                  "It is working memory."
+                ],
+                [
+                  "A password manager",
+                  "It stores credentials."
+                ]
+              ],
+              "category": "Address and name"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Address and name",
+              "An IP address identifies a network interface in its context; DNS resolves names to information such as addresses."
+            ],
+            [
+              "Reasoning",
+              "It resolves names to resource records."
+            ],
+            [
+              "Application",
+              "A fictional lab resolves a local service by address but not by name. State which subsystem to investigate first."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Address and name",
+            "It resolves names to resource records."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Local and remote networks",
+      "summary": "A switch forwards traffic within a local network according to link-layer information; a router forwards packets between networks.",
+      "lessons": [
+        {
+          "title": "Local and remote networks",
+          "objective": "Explain local and remote networks and apply the key distinction to a fictional or authorized study example.",
+          "content": "A switch forwards traffic within a local network according to link-layer information; a router forwards packets between networks. Physical connectivity, addressing and routing are distinct layers. A structured diagram helps diagnose where a failure occurs.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Draw two home lab subnets joined by a router, with two devices and labels. The underlying principle is that it forwards packets across networks. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Draw two home lab subnets joined by a router, with two devices and labels. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Draw two home lab subnets joined by a router, with two devices and labels.",
+              "answer": "A router. It forwards packets across networks. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What connects different IP networks?",
+              "choices": [
+                "A file extension",
+                "A router",
+                "A monitor",
+                "A word processor"
+              ],
+              "answer": 1,
+              "explanation": "A router. It forwards packets across networks.",
+              "whyNot": [
+                [
+                  "A file extension",
+                  "It labels file types."
+                ],
+                [
+                  "A monitor",
+                  "It displays output."
+                ],
+                [
+                  "A word processor",
+                  "It edits text."
+                ]
+              ],
+              "category": "Local and remote networks"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Local and remote networks",
+              "A switch forwards traffic within a local network according to link-layer information; a router forwards packets between networks."
+            ],
+            [
+              "Reasoning",
+              "It forwards packets across networks."
+            ],
+            [
+              "Application",
+              "Draw two home lab subnets joined by a router, with two devices and labels."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Local and remote networks",
+            "It forwards packets across networks."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Safe troubleshooting",
+      "summary": "Use diagnostics only on networks you own or are explicitly allowed to test.",
+      "lessons": [
+        {
+          "title": "Safe troubleshooting",
+          "objective": "Explain safe troubleshooting and apply the key distinction to a fictional or authorized study example.",
+          "content": "Use diagnostics only on networks you own or are explicitly allowed to test. Start with non-invasive checks, record baseline and changes, revert after tests and escalate issues outside your authority. Protect network credentials and device identifiers in public notes.",
+          "deeper": "Check your understanding by distinguishing the evidence you can observe from a conclusion you would need to verify. Before relying on this topic outside a study example, consult the relevant current source listed below and follow its scope. Record a specific next learning step.",
+          "example": "Apply the concept in a fictional situation: Create a fictional ticket for a DNS outage including baseline, test and next step. The underlying principle is that permission distinguishes legitimate testing. Use it to justify your decision rather than relying on the job title or a guess.",
+          "apply": "Create a fictional ticket for a DNS outage including baseline, test and next step. Save only your own fictional or public-information work. Include what you know, what needs verification and your next step.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Create a fictional ticket for a DNS outage including baseline, test and next step.",
+              "answer": "Explicit authorization and defined scope. Permission distinguishes legitimate testing. A strong response applies that principle to the example, identifies what still needs verification and ends with a justified next step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is required before testing someone else's network?",
+              "choices": [
+                "Explicit authorization and defined scope",
+                "An anonymous identity",
+                "A guess that the owner won't mind",
+                "A public connection alone"
+              ],
+              "answer": 0,
+              "explanation": "Explicit authorization and defined scope. Permission distinguishes legitimate testing.",
+              "whyNot": [
+                [
+                  "An anonymous identity",
+                  "Anonymity does not confer permission."
+                ],
+                [
+                  "A guess that the owner won't mind",
+                  "That is not authorization."
+                ],
+                [
+                  "A public connection alone",
+                  "Availability does not permit all testing."
+                ]
+              ],
+              "category": "Safe troubleshooting"
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Topic and decision guide",
+          "head": [
+            "Concept",
+            "What to remember"
+          ],
+          "rows": [
+            [
+              "Safe troubleshooting",
+              "Use diagnostics only on networks you own or are explicitly allowed to test."
+            ],
+            [
+              "Reasoning",
+              "Permission distinguishes legitimate testing."
+            ],
+            [
+              "Application",
+              "Create a fictional ticket for a DNS outage including baseline, test and next step."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Safe troubleshooting",
+            "Permission distinguishes legitimate testing."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Applied career case",
+      "summary": "Two-layer fault reasoning",
+      "lessons": [
+        {
+          "title": "Two-layer fault reasoning",
+          "objective": "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
+          "content": "A fictional lab reaches a local service by its known address but not by its name. Connectivity to that service at its address is an observation; name resolution is a reasonable hypothesis, not a confirmed root cause. Draw the address, service and name lookup relationship. Identify non-invasive checks within a sandbox you own or are expressly permitted to use. Record limits and preserve the original state.",
+          "example": "A worked decision: Name resolution. The difference specifically involves lookup by name.",
+          "apply": "Sketch the lab and write a hypothesis, safe observation and verification criterion. Use only fictional or publicly available nonprivate study information.",
+          "quiz": [
+            {
+              "q": "A service works by address but not name. Which layer warrants first investigation?",
+              "choices": [
+                "Name resolution",
+                "Display rendering",
+                "Keyboard layout",
+                "File compression"
+              ],
+              "answer": 0,
+              "explanation": "Name resolution. The difference specifically involves lookup by name.",
+              "whyNot": [
+                [
+                  "Display rendering",
+                  "The observation does not indicate display failure."
+                ],
+                [
+                  "Keyboard layout",
+                  "No evidence points to the keyboard."
+                ],
+                [
+                  "File compression",
+                  "Compression does not explain the name/address contrast."
+                ]
+              ],
+              "category": "Two-layer fault reasoning"
+            }
+          ],
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Sketch the lab and write a hypothesis, safe observation and verification criterion.",
+              "answer": "Name resolution. The difference specifically involves lookup by name. Include a clear boundary, source or evidence, and an appropriate follow-up question."
+            }
+          ],
+          "min": 15
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Concepts and decisions",
+          "head": [
+            "Concept",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Case",
+              "Two-layer fault reasoning"
+            ],
+            [
+              "Key judgment",
+              "Name resolution"
+            ],
+            [
+              "Study task",
+              "Sketch the lab and write a hypothesis, safe observation and verification criterion."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Case",
+            "Two-layer fault reasoning"
+          ],
+          [
+            "Key judgment",
+            "Name resolution"
+          ],
+          [
+            "Study task",
+            "Sketch the lab and write a hypothesis, safe observation and verification criterion."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Draw a logical network map",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Draw a logical network map",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A fictional lab includes two computers, a switch and a router. A learner records which devices communicate locally and which represent a boundary to another network. Diagram connections without interacting with real systems.",
+          "example": "A worked decision: The router connecting the two network segments. In the toy model the router connects network segments.",
+          "apply": "Draw a labeled toy topology and note one assumption. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A fictional lab includes two computers, a switch and a router.\n\nWhich device represents the modeled network boundary?",
+              "choices": [
+                "A single user workstation's document editor.",
+                "The router connecting the two network segments.",
+                "The label printed on the network worksheet.",
+                "The physical chair next to the switch."
+              ],
+              "answer": 1,
+              "explanation": "The router connecting the two network segments. In the toy model the router connects network segments.",
+              "whyNot": [
+                [
+                  "A single user workstation's document editor.",
+                  "A single user workstation's document editor. is not supported by the case. In the toy model the router connects network segments."
+                ],
+                [
+                  "The label printed on the network worksheet.",
+                  "The label printed on the network worksheet. is not supported by the case. In the toy model the router connects network segments."
+                ],
+                [
+                  "The physical chair next to the switch.",
+                  "The physical chair next to the switch. is not supported by the case. In the toy model the router connects network segments."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Draw a labeled toy topology and note one assumption.",
+              "answer": "In the toy model the router connects network segments. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A fictional lab includes two computers, a switch and a router. A learner records which devices communicate locally and which represent a boundary to another network. Diagram connections without interacting with real systems."
+            ],
+            [
+              "Work product",
+              "Draw a labeled toy topology and note one assumption."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Draw a labeled toy topology and note one assumption."
+          ]
+        ],
+        "videos": []
+      }
+    },
+    {
+      "title": "Interpret a toy availability report",
+      "summary": "A short conceptual career application and a documented exercise.",
+      "lessons": [
+        {
+          "title": "Interpret a toy availability report",
+          "objective": "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+          "content": "A synthetic monitor shows one service unreachable while two other services respond. That alone cannot prove the entire network failed; the learner separates service availability from network-wide claims.",
+          "example": "A worked decision: One monitored service failed the reachability check. The only observation is one service's failed check.",
+          "apply": "Write a fault hypothesis table with evidence needed. Use only fictional or publicly available nonprivate information.",
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "quiz": [
+            {
+              "q": "A synthetic monitor shows one service unreachable while two other services respond.\n\nWhich statement follows from the data?",
+              "choices": [
+                "One monitored service failed the reachability check.",
+                "Every network connection is completely broken.",
+                "The internet provider caused the interruption.",
+                "The affected server has been physically destroyed."
+              ],
+              "answer": 0,
+              "explanation": "One monitored service failed the reachability check. The only observation is one service's failed check.",
+              "whyNot": [
+                [
+                  "Every network connection is completely broken.",
+                  "Every network connection is completely broken. is not supported by the case. The only observation is one service's failed check."
+                ],
+                [
+                  "The affected server has been physically destroyed.",
+                  "The affected server has been physically destroyed. is not supported by the case. The only observation is one service's failed check."
+                ],
+                [
+                  "The internet provider caused the interruption.",
+                  "The internet provider caused the interruption. is not supported by the case. The only observation is one service's failed check."
+                ]
+              ],
+              "category": "Career application"
+            }
+          ],
+          "practice": [
+            {
+              "task": "Write a fault hypothesis table with evidence needed.",
+              "answer": "The only observation is one service's failed check. Include the relevant evidence, a clear next question and a limitation."
+            }
+          ],
+          "min": 10,
+          "extension": {
+            "kind": "career-application",
+            "language": "en"
+          }
+        }
+      ],
+      "aids": {
+        "table": {
+          "title": "Case review",
+          "head": [
+            "Element",
+            "Action"
+          ],
+          "rows": [
+            [
+              "Evidence",
+              "A synthetic monitor shows one service unreachable while two other services respond. That alone cannot prove the entire network failed; the learner separates service availability from network-wide claims."
+            ],
+            [
+              "Work product",
+              "Write a fault hypothesis table with evidence needed."
+            ]
+          ]
+        },
+        "anchors": [
+          [
+            "Evidence",
+            "Distinguish a documented observation from an inference."
+          ],
+          [
+            "Work product",
+            "Write a fault hypothesis table with evidence needed."
+          ]
+        ],
+        "videos": []
+      }
+    }
+  ],
+  "questions": [
+    {
+      "q": "Which subsystem translates domain names?",
+      "choices": [
+        "A display driver",
+        "RAM",
+        "DNS",
+        "A password manager"
+      ],
+      "answer": 2,
+      "explanation": "DNS. It resolves names to resource records.",
+      "whyNot": [
+        [
+          "A display driver",
+          "It manages display hardware."
+        ],
+        [
+          "RAM",
+          "It is working memory."
+        ],
+        [
+          "A password manager",
+          "It stores credentials."
+        ]
+      ],
+      "category": "Address and name"
+    },
+    {
+      "q": "What connects different IP networks?",
+      "choices": [
+        "A file extension",
+        "A router",
+        "A monitor",
+        "A word processor"
+      ],
+      "answer": 1,
+      "explanation": "A router. It forwards packets across networks.",
+      "whyNot": [
+        [
+          "A file extension",
+          "It labels file types."
+        ],
+        [
+          "A monitor",
+          "It displays output."
+        ],
+        [
+          "A word processor",
+          "It edits text."
+        ]
+      ],
+      "category": "Local and remote networks"
+    },
+    {
+      "q": "What is required before testing someone else's network?",
+      "choices": [
+        "Explicit authorization and defined scope",
+        "An anonymous identity",
+        "A guess that the owner won't mind",
+        "A public connection alone"
+      ],
+      "answer": 0,
+      "explanation": "Explicit authorization and defined scope. Permission distinguishes legitimate testing.",
+      "whyNot": [
+        [
+          "An anonymous identity",
+          "Anonymity does not confer permission."
+        ],
+        [
+          "A guess that the owner won't mind",
+          "That is not authorization."
+        ],
+        [
+          "A public connection alone",
+          "Availability does not permit all testing."
+        ]
+      ],
+      "category": "Safe troubleshooting"
+    },
+    {
+      "q": "A service works by address but not name. Which layer warrants first investigation?",
+      "choices": [
+        "Name resolution",
+        "Display rendering",
+        "Keyboard layout",
+        "File compression"
+      ],
+      "answer": 0,
+      "explanation": "Name resolution. The difference specifically involves lookup by name.",
+      "whyNot": [
+        [
+          "Display rendering",
+          "The observation does not indicate display failure."
+        ],
+        [
+          "Keyboard layout",
+          "No evidence points to the keyboard."
+        ],
+        [
+          "File compression",
+          "Compression does not explain the name/address contrast."
+        ]
+      ],
+      "category": "Two-layer fault reasoning"
+    },
+    {
+      "q": "A fictional lab includes two computers, a switch and a router.\n\nWhich device represents the modeled network boundary?",
+      "choices": [
+        "A single user workstation's document editor.",
+        "The router connecting the two network segments.",
+        "The label printed on the network worksheet.",
+        "The physical chair next to the switch."
+      ],
+      "answer": 1,
+      "explanation": "The router connecting the two network segments. In the toy model the router connects network segments.",
+      "whyNot": [
+        [
+          "A single user workstation's document editor.",
+          "A single user workstation's document editor. is not supported by the case. In the toy model the router connects network segments."
+        ],
+        [
+          "The label printed on the network worksheet.",
+          "The label printed on the network worksheet. is not supported by the case. In the toy model the router connects network segments."
+        ],
+        [
+          "The physical chair next to the switch.",
+          "The physical chair next to the switch. is not supported by the case. In the toy model the router connects network segments."
+        ]
+      ],
+      "category": "Career application"
+    },
+    {
+      "q": "A synthetic monitor shows one service unreachable while two other services respond.\n\nWhich statement follows from the data?",
+      "choices": [
+        "One monitored service failed the reachability check.",
+        "Every network connection is completely broken.",
+        "The internet provider caused the interruption.",
+        "The affected server has been physically destroyed."
+      ],
+      "answer": 0,
+      "explanation": "One monitored service failed the reachability check. The only observation is one service's failed check.",
+      "whyNot": [
+        [
+          "Every network connection is completely broken.",
+          "Every network connection is completely broken. is not supported by the case. The only observation is one service's failed check."
+        ],
+        [
+          "The affected server has been physically destroyed.",
+          "The affected server has been physically destroyed. is not supported by the case. The only observation is one service's failed check."
+        ],
+        [
+          "The internet provider caused the interruption.",
+          "The internet provider caused the interruption. is not supported by the case. The only observation is one service's failed check."
+        ]
+      ],
+      "category": "Career application"
+    }
+  ],
+  "finalTest": {
+    "count": 6,
+    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+  },
+  "duration": 1,
+  "legalNotice": {
+    "date": "December 17, 2026",
+    "text": "Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee."
+  },
+  "extension": {
+    "kind": "career-application",
+    "previousLessons": 4,
+    "addedLessons": 2,
+    "addedBankItems": 2
+  }
+}

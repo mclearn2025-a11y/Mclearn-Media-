@@ -279,7 +279,7 @@ function lsBar(){
   const crumb = [...main.querySelectorAll(':scope > p.small, article > p.small')].find(p => p.querySelector(`a[href="#course-${c.slug}"]`));
   const bar = `<nav class="ls-bar noprint" aria-label="${esc(tx('Lesson navigation', 'Navegación de la lección'))}">
     <button class="btn quiet sm" data-act="chOpen" data-c="${c.slug}" data-s="home">${ico('back')}<span>${esc(tx('Course home', 'Inicio del curso'))}</span></button>
-    <span class="ls-n"><b>${esc(tx(`Lesson ${i + 1} of ${n}`, `Lección ${i + 1} de ${n}`))}</b>${meter(pct(i + 1, n))}</span>
+    <span class="ls-n"><b>${esc(tx(`Lesson ${i + 1} of ${n}`, `Lección ${i + 1} de ${n}`))}</b>${meter(pct(prog(c.id).completed.length, n))}</span>
     <button class="btn quiet sm" data-act="chOpen" data-c="${c.slug}" data-s="lessons">${ico('list')}<span>${esc(tx('All lessons', 'Lecciones'))}</span></button>
     ${i + 1 < n ? `<a class="btn sm" href="#lesson-${c.slug}-${i + 1}"><span>${esc(tx('Next', 'Siguiente'))}</span>${ico('next')}</a>` : `<button class="btn sm" data-act="chOpen" data-c="${c.slug}" data-s="exam"><span>${esc(tx('Final test', 'Examen final'))}</span>${ico('next')}</button>`}</nav>`;
   main.insertAdjacentHTML('afterbegin', bar);
