@@ -6,7 +6,7 @@ const file=fs.readFileSync(path.join(LEARN,'index.html'),'utf8').match(/<script 
 let js=fs.readFileSync(path.join(LEARN,file),'utf8');
 const boot='/* ===================== Boot ===================== */';
 assert(js.includes(boot));
-js=js.replace(boot,`globalThis.hqTest={fresh,normalize,voiceList,voiceOptions,speechConfig,speechPlay,soundOn,setSound,resolveVoice,applyState,retainDeviceAudio,getState:()=>S,STORAGE_KEY,A,lgVoiceChoices,lgStore,lgVoice};\n}`);
+js=js.replace(boot,`globalThis.hqTest={fresh,normalize,voiceList,voiceOptions,speechConfig,speechPlay,soundOn,setSound,resolveVoice,applyState,retainDeviceAudio,getState:()=>S,STORAGE_KEY,A,lgVoiceChoices,lgStore,lgVoice,voiceQuality,voiceStudio};\n}`);
 js=js.slice(0,js.indexOf('globalThis.hqTest=')+js.slice(js.indexOf('globalThis.hqTest=')).indexOf('\n}')+2);
 const noop=()=>{};
 const style={setProperty:noop,removeProperty:noop};
@@ -68,4 +68,31 @@ H.setSound(true);assert(!audio.muted&&!video.muted&&alreadyMuted.muted);assert(a
 voices=[];assert.equal(H.resolveVoice('en-US'),null);assert.equal(H.speechConfig({},'es-US').lang,'es-US');
 voices=[{name:'New voice',lang:'en-GB',voiceURI:'new',localService:true}];assert(H.voiceOptions().includes('New voice'));assert.equal(H.resolveVoice('en-US','missing').voiceURI,'new');
 H.setSound(false);assert.equal(H.speechPlay({}),false);
+// Natural ranking must prefer a better voice over alphabetical novelty and respect explicit choices.
+voices=[
+ {name:'Albert',lang:'en-US',voiceURI:'novelty',localService:true,default:true},
+ {name:'Samantha (Enhanced)',lang:'en-US',voiceURI:'enhanced',localService:true},
+ {name:'Microsoft Jenny Natural',lang:'en-US',voiceURI:'natural',localService:false},
+ {name:'My Personal Voice',lang:'en-US',voiceURI:'personal',localService:true},
+ {name:'Spanish premium',lang:'es-US',voiceURI:'spanish',localService:true},
+];
+H.getState().voice='';
+assert.equal(H.resolveVoice('en-US','').voiceURI,'enhanced');
+assert.equal(H.resolveVoice('en-US','@device').voiceURI,'novelty');
+assert.equal(H.resolveVoice('en-US','personal').voiceURI,'personal');
+assert.equal(H.resolveVoice('es-US','@calm').voiceURI,'spanish');
+assert.equal(H.speechConfig({},'en-US',1,'@calm').rate,.86);
+assert.equal(H.speechConfig({},'en-US',1,'@clear').pitch,1.02);
+assert(H.voiceOptions().includes('McLearn Natural')&&H.voiceOptions().includes('Offline narrator')&&H.voiceOptions().includes('My Personal Voice'));
+ctx.navigator.onLine=false;
+assert.equal(H.resolveVoice('en-US','natural').voiceURI,'enhanced');
+voices=[{name:'Microsoft Jenny Natural',lang:'en-US',voiceURI:'natural',localService:false}];
+assert.equal(H.resolveVoice('en-US','@offline'),null);
+assert.equal(H.speechConfig({},'en-US',1,'@offline')._hqVoiceUnavailable,true);
+H.setSound(true);assert.equal(H.speechPlay(H.speechConfig({},'en-US',1,'@offline')),false);
+assert.equal(H.voiceStudio.audioType({name:'voice.mp3',type:''}),'audio/mpeg');
+assert.equal(H.voiceStudio.audioType({name:'voice.m4a',type:'audio/mp4'}),'audio/mp4');
+assert.equal(H.voiceStudio.audioType({name:'script.html',type:'text/html'}),'');
+assert.equal(H.voiceStudio.audioType({name:'fake.mp3',type:'text/javascript'}),'');
+H.setSound(false);
 console.log('PASS quiet first launch and legacy migration; strict saved sound state; device default, standard selection, exact voice and language fallback; late/empty inventories; native media mute, pause and restore; current-device preferences retained across cloud sync; no automatic audio on re-enable or speech while muted.');

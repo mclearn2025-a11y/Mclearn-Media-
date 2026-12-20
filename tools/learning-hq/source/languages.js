@@ -98,7 +98,7 @@ function lgVoice(id){
 function lgVoiceChoices(id){
   const m=lgMeta(id), s=lgStore(), pick=(s.voice&&s.voice[id])||'';
   const vs=voiceList().filter(v=>m.voice.some(code=>voiceBase(code)===voiceBase(v.lang)));
-  return opt('',pick,lt('Use app voice','Usar voz de la app'))+opt(DEVICE_VOICE,pick,lt('Device default','Voz del dispositivo'))+(pick&&pick!==DEVICE_VOICE&&!vs.some(v=>v.voiceURI===pick)?opt(pick,pick,lt('Saved voice (unavailable)','Voz guardada (no disponible)')):'')+vs.map(v=>opt(v.voiceURI,pick,v.name+' ('+v.lang+')')).join('');
+  return opt('',pick,lt('Use app voice','Usar voz de la app'))+Object.entries(VOICE_PRESETS).filter(([k])=>k).map(([k,v])=>opt(k,pick,v.label)).join('')+opt(DEVICE_VOICE,pick,lt('Device default','Voz del dispositivo'))+(pick&&pick!==DEVICE_VOICE&&!isVoicePreset(pick)&&!vs.some(v=>v.voiceURI===pick)?opt(pick,pick,lt('Saved voice (unavailable)','Voz guardada (no disponible)')):'')+vs.map(v=>opt(v.voiceURI,pick,v.name+' ('+v.lang+')')).join('');
 }
 function lgRefreshVoices(){document.querySelectorAll('[data-act=lgPickVoice]').forEach(x=>{if(document.activeElement!==x)x.innerHTML=lgVoiceChoices(x.dataset.id);});}
 A.lgPickVoice=b=>{const s=lgStore();s.voice=s.voice||{};s.voice[b.dataset.id]=b.value;save();};
@@ -108,7 +108,8 @@ function lgSay(id, text, slow, done){
   if (!lgCanSpeak()) { toast(lt('This device cannot read text aloud.', 'Este dispositivo no puede leer texto en voz alta.')); return; }
   startVoiceChannel();
   const u = new SpeechSynthesisUtterance(lgAlts(text).join('. ')), v = lgVoice(id), m = lgMeta(id);
-  speechConfig(u, v ? v.lang : m.voice[0], (slow ? .62 : .95) * Math.max(.75, Math.min(1.5, +S.speechRate || 1)),v?v.voiceURI:S.voice);
+  const pick=(lgStore().voice||{})[id]||S.voice;
+  speechConfig(u, v ? v.lang : m.voice[0], (slow ? .62 : .95) * Math.max(.75, Math.min(1.5, +S.speechRate || 1)),isVoicePreset(pick)?pick:(v?v.voiceURI:pick));
   if (done) u.onend = done;
   speechPlay(u);
 }
