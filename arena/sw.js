@@ -1,17 +1,14 @@
-// McLearn Arena offline support: network first for the app page, cache fallback when offline.
-const C = 'mcl-arena-v1';
-const CORE = ['/arena/', '/arena/icon-192.png', '/arena/icon-512.png', '/arena/manifest.webmanifest'];
-self.addEventListener('install', e => { e.waitUntil(caches.open(C).then(c => c.addAll(CORE)).then(() => self.skipWaiting())); });
-self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== C).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
-self.addEventListener('fetch', e => {
-  const r = e.request; if (r.method !== 'GET') return;
-  const u = new URL(r.url);
-  const sameApp = u.origin === location.origin && u.pathname.startsWith('/arena');
-  const cdn = /fonts\.(googleapis|gstatic)\.com|cdnjs\.cloudflare\.com/.test(u.host);
-  if (!sameApp && !cdn) return;
-  if (r.mode === 'navigate' || sameApp) {
-    e.respondWith(fetch(r).then(res => { const cp = res.clone(); caches.open(C).then(c => c.put(sameApp && r.mode === 'navigate' ? '/arena/' : r, cp)); return res; }).catch(() => caches.match(r.mode === 'navigate' ? '/arena/' : r).then(m => m || caches.match('/arena/'))));
-  } else {
-    e.respondWith(caches.match(r).then(m => m || fetch(r).then(res => { const cp = res.clone(); caches.open(C).then(c => c.put(r, cp)); return res; })));
-  }
+// McLearn Arena-only service worker. Do not delete caches used by other McLearn apps.
+const C = 'mcl-arena-v8-grand-1';
+const CORE = ['/arena/', '/arena/icon-192.png','/arena/icon-512.png','/arena/manifest.webmanifest','/arena/arena-v8.css','/arena/arena-v8.js','/arena/arena-v8-ui.js','/arena/arena-v8-art.webp','/arena/arena-v8-art2.webp'];
+self.addEventListener('install', e => e.waitUntil(caches.open(C).then(c => c.addAll(CORE)).then(()=>self.skipWaiting())));
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('mcl-arena-')&&k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',e=>{
+ const r=e.request;if(r.method!=='GET')return;
+ const u=new URL(r.url), same=u.origin===location.origin&&(u.pathname==='/arena'||u.pathname.startsWith('/arena/')), cdn=/^(fonts\.(googleapis|gstatic)\.com|cdnjs\.cloudflare\.com)$/.test(u.host);
+ if(!same&&!cdn)return;
+ const key=same&&r.mode==='navigate'?'/arena/':r;
+ const store=async res=>{if(res.ok||res.type==='opaque'){const c=await caches.open(C);await c.put(key,res.clone())}return res};
+ if(same)e.respondWith(fetch(r).then(store).catch(async()=>{const c=await caches.open(C);return await c.match(key)||new Response('Unavailable offline',{status:503,headers:{'content-type':'text/plain'}})}));
+ else e.respondWith(caches.open(C).then(c=>c.match(key)).then(x=>x||fetch(r).then(store)).catch(()=>new Response('',{status:503})));
 });

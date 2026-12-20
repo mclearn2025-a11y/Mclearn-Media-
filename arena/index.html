@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>McLearn Arena — 34 Games by McLearn Media</title>
-<meta name="description" content="Play 34 games free — Spades, Biz Wiz, Dominoes, Chess, Solitaire, Sudoku, Bingo and more — plus trivia challenges in Bible, African American history, sports and music. Earn McLearn Bucks and climb the leaderboards.">
+<title>McLearn Arena — Grand Collection by McLearn Media</title>
+<meta name="description" content="Play McLearn Arena games free — Spades, Biz Wiz, Dominoes, Chess, Solitaire, Sudoku, Bingo and more — plus trivia challenges in Bible, African American history, sports and music. Earn McLearn Bucks and climb the leaderboards.">
 <meta name="theme-color" content="#1e0007">
 <link rel="manifest" href="/arena/manifest.webmanifest">
 <link rel="apple-touch-icon" href="/arena/apple-touch-icon.png">
@@ -13,7 +13,7 @@
 <meta name="apple-mobile-web-app-title" content="McLearn Arena">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="McLearn Media">
-<meta property="og:title" content="McLearn Arena — 34 games by McLearn Media">
+<meta property="og:title" content="McLearn Arena — Grand Collection by McLearn Media">
 <meta property="og:description" content="Spades, Biz Wiz, Dominoes, Chess and more, plus trivia challenges. Free to play — earn McLearn Bucks and climb the leaderboards.">
 <meta property="og:image" content="/arena/og-arena.png">
 <meta property="og:image:width" content="1200">
@@ -1522,6 +1522,7 @@ body.focus #tt-rail,body.event #tt-rail{display:none!important}
 @media (max-width:820px){body.in-game main.gwrap:not(.hidden){padding-bottom:84px}}
 
 </style>
+<link rel="stylesheet" href="./arena-v8.css">
 </head>
 <body>
 <!-- Shared SVG: piece shapes, gradients, icons -->
@@ -1609,7 +1610,7 @@ body.focus #tt-rail,body.event #tt-rail{display:none!important}
   </div>
   <div id="cont-row"></div>
   <div class="lob-tools">
-    <label class="lob-search"><svg class="ic"><use href="#i-search"/></svg><input id="lob-q" type="search" placeholder="Search 34 games…" autocomplete="off" aria-label="Search games"></label>
+    <label class="lob-search"><svg class="ic"><use href="#i-search"/></svg><input id="lob-q" type="search" placeholder="Search games…" autocomplete="off" aria-label="Search games"></label>
     <div class="lob-chips" id="lob-chips" role="tablist" aria-label="Game categories"></div>
   </div>
   <div id="shelves"></div>
@@ -2828,9 +2829,9 @@ function McBoard3D(container, opts) {
       p.rx = x; p.rz = z;
       const white = p.c === 'w';
       const face = st.kind === 'chess' && p.t === 'n' ? (white ? -Math.PI / 2 : Math.PI / 2) : 0;
-      const col = white ? st.ivory : st.ebony;
+      const col = white ? [.98,.96,.90] : [.11,.09,.12];
       if (a < 1) { gl.enable(gl.BLEND); gl.blendFunc(gl.SRC_ALPHA, gl.ONE_MINUS_SRC_ALPHA); }
-      draw(PM[p.t], M.model(x, y, z, face), col, { spec: white ? 0.35 : 0.75, a, glow: p.t === 'C' ? [0.05, 0.03, 0] : null });
+      draw(PM[p.t], M.model(x, y, z, face), col, { spec: white ? 0.18 : 0.48, flat: white ? 0.5 : 0.12, a, glow: p.t === 'C' ? [0.05, 0.03, 0] : null });
       if (p.t === 'C') draw(MESH.ring, M.model(x, y + 0.235, z, 0, 0.62), hex('#e0b25a'), { spec: 0.9 });
       if (a < 1) gl.disable(gl.BLEND);
     }
@@ -2945,7 +2946,7 @@ const LS = {
 };
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const REG = {}, LISTENERS = {};
-const MODES = [['standard', 'Standard'], ['pro', 'Pro'], ['house', 'House Rules']];
+const MODES = [['standard', 'Standard Play'], ['pro', 'Pro'], ['house', 'Custom Play']];
 function state(id) { return LS.get('rules-' + id, { mode: 'standard', custom: null }); }
 function values(id) {
   const r = REG[id], s = state(id);
@@ -2954,7 +2955,7 @@ function values(id) {
   if (s.mode === 'house') return Object.assign(base, s.custom || {}, { pro: false });
   return Object.assign(base, { pro: false });
 }
-function label(id) { const m = state(id).mode; return m === 'pro' ? 'Pro' : m === 'house' ? 'House Rules' : 'Standard'; }
+function label(id) { const m = state(id).mode; return m === 'pro' ? 'Pro' : m === 'house' ? 'Custom Play' : 'Standard'; }
 function setMode(id, mode, custom) {
   const s = state(id); s.mode = mode;
   if (mode === 'house') s.custom = custom || s.custom || Object.assign({}, REG[id].presets.standard);
@@ -3222,7 +3223,7 @@ const S = {
   tc: { base: 600, inc: 0 }, clock: { w: 600000, b: 600000 }, running: false, turnStart: 0,
   result: null, view: null, selected: null, targets: [], thinking: false, hints: LS.get('hints', true),
   token: 0, threat: null, puzzle: null, tmatch: null, theme: LS.get('theme', 'imperial'), custom: false,
-  lastDepth: null, startedAt: null, oppName: null, view3d: LS.get('3d', true), _reset3d: true
+  lastDepth: null, startedAt: null, oppName: null, view3d: LS.get('3d', false), _reset3d: true
 };
 let B3 = null;
 McRules.register('chess', {
@@ -14148,7 +14149,7 @@ chess: {
   goal: 'Checkmate the other king — attack it so it has no safe square to escape to.',
   turn: ['White moves first; you take turns moving one piece.', 'Tap a piece to see its legal moves (dots), then tap where it goes. On a computer you can also drag.', 'Pawns move forward one square (two on their first move) and capture diagonally. Knights jump in an L. Bishops go diagonally, rooks straight, the queen both ways, the king one square.', 'Special moves: castling (king two squares toward a rook that hasn’t moved), en passant, and promotion when a pawn reaches the last row.'],
   win: ['Checkmate wins. Stalemate (no legal move but not in check), repeating a position three times, the 50-move rule, or not enough pieces to mate are draws.', 'You can resign or offer a draw.'],
-  modes: [['vs Engine', 'Pick one of five levels: Novice, Club Player, Candidate Master, Grandmaster, Quantum God Mode (ratings shown are estimates, not FIDE).'], ['Pass & Play', 'Two people share one device and take turns.'], ['Puzzles', 'Solve tactics: find the winning line. Hints and Reveal are there if you get stuck.'], ['Championship', 'A bracket tournament against computer personalities — win your way to the title.'], ['Live match', 'In the shared McLearn Arena app, Host a match and send the invite; your friend taps Join.'], ['Rated games (Pro)', 'Counts toward your McLearn rating — no hints, no take-backs, touch-move and a real clock.']],
+  modes: [['vs Engine', 'Pick one of five levels: Novice, Club Player, Candidate Master, Grandmaster, Quantum God Mode (ratings shown are estimates, not FIDE).'], ['Pass & Play', 'Two people share one device and take turns.'], ['Puzzles', 'Solve tactics: find the winning line. Hints and Reveal are there if you get stuck.'], ['Championship', 'A bracket tournament against computer personalities — win your way to the title.'], ['Live match', 'Not verified on the standalone Cloudflare-hosted Arena. Use Pass & Play on one device instead.'], ['Rated games (Pro)', 'Counts toward your McLearn rating — no hints, no take-backs, touch-move and a real clock.']],
   keys: ['Undo, Flip Board and the 3-D camera button sit under the board.', 'Coach Intel, Threat Check and Strategic Plan explain the position in plain words; the speaker button reads them aloud.', 'Copy or load positions with FEN/PGN at the bottom of the panel.'],
   tips: ['Control the center early, get your knights and bishops out, and castle.', 'Before every move ask: what is my opponent threatening?'],
 },
@@ -14894,6 +14895,7 @@ SH.talk = { react, say, rival, R, _T: T, open, close };
 <script>
 /*SOCIAL*/
 </script>
+<script src="./arena-v8.js"></script>
 <script>
 // McLearn Arena hub — catalog, spotlight carousel, shelves, launcher, tab bar, view switching
 (function () {
@@ -14902,7 +14904,11 @@ const SH = window.McShared, $ = id => document.getElementById(id), LS = SH.LS;
 const rec = (k, w = 'W', l = 'L') => { const s = LS.get(k, { w: 0, l: 0 }); return `${s.w}${w} ${s.l}${l}`; };
 // ---------- the catalog: one source of truth for every surface ----------
 const CATS = [
-  ['orig', 'McLearn Originals', 'Only at the Arena'],
+  ['orig', 'McLearn Originals', 'Original concepts and McLearn editions'],
+  ['cookout', 'Saturday Cookout', 'Backyard fun and cookout challenges'],
+  ['friday', 'Friday Night Live', 'Music and rhythm'],
+  ['sunday', 'Sunday at Mama’s', 'Family wisdom and fellowship'],
+  ['reunion', 'Family Reunion', 'Play across generations'],
   ['partner', 'Partner Tables', 'Bring a partner — the Southern way'],
   ['board', 'Board & Strategy', 'Think three moves ahead'],
   ['cards', 'Card Table Classics', 'Quick hands, big talk'],
@@ -14912,12 +14918,12 @@ const CATS = [
 ];
 const GAMES = [
   { v: 'dominoes', title: 'Dominoes', sub: 'Draw, Block & All Fives with the spinner. Partners welcome.', cats: ['board', 'partner'], icon: 'dominoes', h1: '#3d2412', h2: '#9a5a26', feat: true, stat: () => rec('dm-stats'), keys: 'bones domino fives muggins spinner' },
-  { v: 'bingo', title: 'McLearn Media Bingo', sub: 'Hall bingo with a live caller, six patterns — and McLearn Catalog Bingo.', cats: ['orig'], icon: 'bingo', h1: '#3b0a2a', h2: '#e0457b', stat: () => rec('bg-stats'), keys: 'bingo 75 ball caller daub catalog hall party' },
-  { v: 'chess', title: 'Grandmaster Chess', sub: 'Full 3-D board, five engine levels, drills and live rooms.', cats: ['board'], icon: 'chess', h1: '#3a0f1b', h2: '#9b2442', stat: () => `Elo ${SH.profile ? SH.profile.elo : 1200}`, keys: 'chess engine elo puzzles 3d' },
+  { v: 'bingo', title: 'McLearn Media Bingo', sub: 'Hall bingo with a live caller, six patterns — and McLearn Catalog Bingo.', cats: ['orig','reunion'], icon: 'bingo', h1: '#3b0a2a', h2: '#e0457b', stat: () => rec('bg-stats'), keys: 'bingo 75 ball caller daub catalog hall party' },
+  { v: 'chess', title: 'Grandmaster Chess', sub: '2D and 3D boards, five engine levels, drills and local play.', cats: ['board'], icon: 'chess', h1: '#3a0f1b', h2: '#9b2442', stat: () => `Elo ${SH.profile ? SH.profile.elo : 1200}`, keys: 'chess engine elo puzzles 3d' },
   { v: 'spades', title: 'Spades', sub: 'You and your partner vs the table. Nil bids, bags, bid coach.', cats: ['partner', 'cards'], icon: 'spades', h1: '#14141f', h2: '#3c3c62', stat: () => rec('sp-stats'), keys: 'spades jokers deuces nil bags' },
   { v: 'bidwhist', title: 'Biz Wiz', sub: 'Uptown, Downtown or No Trump. Take the kitty, run a Boston.', cats: ['partner', 'cards'], icon: 'bidwhist', h1: '#1d1033', h2: '#6a34a0', stat: () => rec('bw-stats'), keys: 'bid whist whiz bidwhiz bizwiz biz wiz kitty uptown downtown boston partners' },
   { v: 'mogul', title: 'Mega Media Mogul', sub: 'Own the McLearn catalog. Remixes, Platinum Editions, auctions.', cats: ['orig', 'board'], icon: 'mogul', h1: '#3a2a08', h2: '#c08a1c', stat: () => rec('mg-stats'), keys: 'monopoly property mogul trade auction' },
-  { v: 'showdown', title: 'Studio Showdown', sub: 'Pen · Mic · Contract. Rock-paper-scissors that teaches the music business.', cats: ['orig'], icon: 'showdown', h1: '#2b0a33', h2: '#b8306e', stat: () => rec('sd-stats'), keys: 'rock paper scissors rps pen mic contract' },
+  { v: 'showdown', title: 'Studio Showdown', sub: 'Pen · Mic · Contract. Rock-paper-scissors that teaches the music business.', cats: ['orig','friday'], icon: 'showdown', h1: '#2b0a33', h2: '#b8306e', stat: () => rec('sd-stats'), keys: 'rock paper scissors rps pen mic contract' },
   { v: 'colorclash', title: 'Color Clash', sub: 'Match colors and symbols. Skip, Reverse, +2, Wilds — call “Last Card!”', cats: ['orig', 'cards'], icon: 'colorclash', h1: '#2a1350', h2: '#d9466b', stat: () => rec('cc-stats'), keys: 'uno color clash wild draw' },
   { v: 'pluck', title: 'Pluck', sub: 'Three-handed: make your 7-6-4 quota, then pluck the best cards from whoever fell short.', cats: ['cards'], icon: 'pluck', h1: '#0b3324', h2: '#1f8a5c', stat: () => rec('pl-stats'), keys: 'pluck plucking three handed jokers quota' },
   { v: 'bourre', title: 'Booray', sub: 'The Louisiana table game. Stay in or pass, take the most tricks — or get boorayed. Practice chips.', cats: ['cards'], icon: 'bourre', h1: '#1d2a14', h2: '#6b8a2a', stat: () => rec('br-stats'), keys: 'booray bourre bourré boo-ray louisiana cajun tricks pot' },
@@ -14946,6 +14952,7 @@ const GAMES = [
   { v: 'keno', title: 'McLearn Keno', sub: 'Pick up to 10 numbers, watch 20 balls drop. Gold Ball doubles it. Practice credits only.', cats: ['casino'], icon: 'keno', h1: '#0d1a3a', h2: '#2e5fd0', stat: () => `Credits ${(LS.get('kn', { bank: 500 }).bank).toLocaleString()}`, keys: 'keno lottery numbers 80 balls lounge casino' },
   { v: 'poker', title: "Hold'em Poker", sub: 'Sit & Go tournament with practice chips and a live win-odds coach.', cats: ['casino'], icon: 'poker', h1: '#052c2a', h2: '#13806e', stat: () => { const s = LS.get('pk-stats', { w: 0, l: 0 }); return `${s.w} titles`; }, keys: 'poker holdem texas chips' }
 ];
+GAMES.push(...(window.McArenaV8?.catalog || []));
 const TAG = { solitaire: 'The quiet corner.', sudoku: 'One answer. No guessing.', mahjong: 'Clear the wall.', stack: 'From a Hum to a Legend.', mines: 'Check the stage. Mind the mics.', memory: 'Remember the set.', four: 'Line up four.', dots: 'Close the box. Go again.', ttt: 'Three in a row.', eights: 'Eights are wild.', bowling: 'Spot. Aim. Bowl.', pong: 'Keep the signal bouncing.', outdoors: 'First light. Lines wet. Fair chase.', pool: 'Rack ’em. Run the table.', dominoes: 'Slam the bones.', chess: 'Think like a grandmaster.', spades: 'Bid it. Make it. Bag it.', bidwhist: 'Uptown, Downtown — your call.', mogul: 'Own the whole catalog.', showdown: 'Write it. Sing it. Own it.', bingo: 'Daub it. Shout it. BINGO!', keno: 'Pick your spots. Watch them drop.', bourre: 'Take a trick or get boorayed.', roulette: 'Place your bets. Watch it spin.', colorclash: 'Match it or draw it.', tonk: 'Drop it like it’s low.', pittypat: 'Pair it up, Pitty Pat!', checkers: 'King me.', parcheesi: 'Race every pawn home.', gofish: 'Ask, fish, book it.', war: 'I — DE — CLARE — WAR!', blackjack: 'Get to 21 — beat the dealer.', poker: 'Last stack standing.' };
 const SOLO = (() => { try { return new URLSearchParams(location.search).get('solo') === '1'; } catch (e) { return false; } })();
 if (SOLO) document.body.classList.add('solo');
@@ -15040,9 +15047,10 @@ const ART = {
 };
 ART.bingo = `<svg class="art" viewBox="0 0 400 320">${defs}<circle cx="200" cy="160" r="150" fill="url(#glowA)"/>${[['B', 7, '#2a62c9', 95, 205, .9], ['I', 22, '#c9203f', 160, 120, 1.1], ['N', 38, '#e9e4da', 245, 190, 1.25], ['G', 54, '#1f8a55', 320, 110, .95], ['O', 75, '#e39a1c', 300, 245, .8]].map(([l, n, c, x, y, s]) => `<g transform="translate(${x} ${y}) scale(${s})"><circle r="44" fill="${c}"/><circle r="44" fill="url(#ballShine)"/><circle r="25" fill="#fffdf8"/><text y="-6" text-anchor="middle" font-family="Cinzel" font-weight="900" font-size="13" fill="#3a0412">${l}</text><text y="14" text-anchor="middle" font-family="Cinzel" font-weight="900" font-size="21" fill="#3a0412">${n}</text></g>`).join('')}<defs><radialGradient id="ballShine" cx=".35" cy=".3" r=".7"><stop offset="0" stop-color="#fff" stop-opacity=".55"/><stop offset=".45" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".35"/></radialGradient></defs><text x="200" y="304" text-anchor="middle" font-family="Cinzel" font-size="15" letter-spacing="6" fill="url(#goldA)">DAUB IT · SHOUT IT</text></svg>`;
 const SLIDES = [
+  { v: 'pitmaster', kicker: 'McLearn Original · Saturday Cookout', title: 'Pitmaster<br>Championship.', line: 'Match the judges’ order and take the cookout crown in an original McLearn game.', bg: 'linear-gradient(120deg,#25161d,#43301a)', v8art:4 },
   { v: 'dominoes', kicker: '★ Featured game', title: 'Dominoes,<br>Mississippi style.', line: 'Draw, Block and All Fives with the spinner. Slam your bones with a partner — every five-count scores on the spot.', bg: 'radial-gradient(circle at 78% 45%,#5a3418 0%,#2a120a 45%,#140004 80%)' },
   { v: 'bingo', kicker: 'New · McLearn Original', title: 'McLearn Media<br>Bingo.', line: 'A live caller, a glass ball machine and a hall full of players racing you to BINGO. Play classic 75-ball — or McLearn Catalog Bingo.', bg: 'radial-gradient(circle at 75% 45%,#6a1240 0%,#2a0716 50%,#120004 85%)' },
-  { v: 'chess', kicker: 'Grandmaster Chess', title: 'Chess in<br>full 3-D.', line: 'Five engine levels up to God Mode, puzzle drills, live rooms with friends — and a coach that explains every move.', bg: 'radial-gradient(circle at 75% 45%,#6b1630 0%,#2a0009 50%,#120004 85%)', art3d: true },
+  { v: 'chess', kicker: 'Grandmaster Chess', title: 'Chess in<br>full 3-D.', line: 'Five engine levels, puzzle drills, local play and an engine coach. Online rooms require verified hosting support.', bg: 'radial-gradient(circle at 75% 45%,#6b1630 0%,#2a0009 50%,#120004 85%)', art3d: true },
   { v: 'bidwhist', kicker: 'Partner tables', title: 'Biz Wiz<br>with Mama Jean.', line: 'Take the kitty, call trump, and run a Boston. Uptown, Downtown or No Trump — the way we play it at home.', bg: 'radial-gradient(circle at 75% 45%,#3b1a63 0%,#1a0a2c 50%,#120004 85%)' },
   { v: 'mogul', kicker: 'McLearn Original', title: 'Mega Media<br>Mogul.', line: 'Buy the McLearn catalog — songs, books, apps and studios. Drop Remixes, go Platinum, and own everything.', bg: 'radial-gradient(circle at 75% 45%,#5e4310 0%,#2a1a04 50%,#120004 85%)' },
   { v: 'showdown', kicker: 'McLearn Original', title: 'Studio<br>Showdown.', line: 'Pen beats Contract. Contract beats Mic. Mic beats Pen. Rock-paper-scissors that teaches you to own your work.', bg: 'radial-gradient(circle at 75% 45%,#5c1240 0%,#2a0720 50%,#120004 85%)' }
@@ -15050,7 +15058,7 @@ const SLIDES = [
 let si = 0, sTimer = null, hero = null;
 const DUR = 8000;
 function buildSpot() {
-  $('spot-slides').innerHTML = SLIDES.map((s, i) => `<div class="slide" style="--bg:${s.bg}" data-i="${i}" aria-roledescription="slide" aria-label="${i + 1} of ${SLIDES.length}"><div class="s-text"><span class="s-kicker">${s.kicker}</span><h2 class="disp s-title">${s.title}</h2><p class="s-line">${s.line}</p><div class="s-cta"><button class="btn-gold" data-go="${s.v}"><svg class="ic"><use href="#i-play"/></svg>Play ${byV[s.v].title.replace(/ \(.*/, '')}</button><button class="btn-glass" data-open-games>All ${live.length} games</button></div></div><div class="s-art">${s.art3d ? '<div class="hero-3d" id="hero-3d"></div>' : ART[s.v] || ''}</div></div>`).join('');
+  $('spot-slides').innerHTML = SLIDES.map((s, i) => `<div class="slide" style="--bg:${s.bg}" data-i="${i}" aria-roledescription="slide" aria-label="${i + 1} of ${SLIDES.length}"><div class="s-text"><span class="s-kicker">${s.kicker}</span><h2 class="disp s-title">${s.title}</h2><p class="s-line">${s.line}</p><div class="s-cta"><button class="btn-gold" data-go="${s.v}"><svg class="ic"><use href="#i-play"/></svg>Play ${byV[s.v].title.replace(/ \(.*/, '')}</button><button class="btn-glass" data-open-games>All ${live.length} games</button></div></div><div class="s-art">${s.art3d ? '<div class="hero-3d" id="hero-3d"></div>' : s.v8art !== undefined ? `<div class="v8-art-square art-${s.v8art} v8-hero-art" aria-hidden="true"></div>` : ART[s.v] || ''}</div></div>`).join('');
   $('spot-dots').innerHTML = SLIDES.map((s, i) => `<button aria-label="Show ${byV[s.v].title}" data-dot="${i}"></button>`).join('');
   $('spot').style.setProperty('--dur', DUR + 'ms');
   showSlide(0);
@@ -15152,6 +15160,7 @@ go(/^mcl-/.test(h) ? 'chess' : views.includes(qGame) ? qGame : LS.get('view', 'l
 })();
 
 </script>
+<script src="./arena-v8-ui.js"></script>
 <script>
 /* McLearn study break: when McLearn Learning HQ opens the Arena with ?from=learn&break=<minutes>, a small timer shows how
    much break is left, and when it runs out a card offers the way back to studying (or a moment to finish the game). */
