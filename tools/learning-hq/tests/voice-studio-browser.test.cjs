@@ -7,7 +7,7 @@ const server=http.createServer((req,res)=>{const url=new URL(req.url,'http://loc
 const assert=require('node:assert/strict');
 (async()=>{
  await new Promise(r=>server.listen(0,'127.0.0.1',r));const base='http://127.0.0.1:'+server.address().port;
- const browser=await chromium.launch({headless:true,args:['--no-sandbox','--use-fake-device-for-media-stream','--use-fake-ui-for-media-stream']});
+ const browser=await chromium.launch({executablePath:process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE||undefined,headless:true,args:['--no-sandbox','--use-fake-device-for-media-stream','--use-fake-ui-for-media-stream']});
  const context=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,permissions:['microphone'],serviceWorkers:'block'});
  await context.addInitScript(()=>{
   const voices=[{name:'Albert',lang:'en-US',localService:true,voiceURI:'albert'},{name:'Samantha (Enhanced)',lang:'en-US',localService:true,voiceURI:'samantha'},{name:'Microsoft Jenny Natural',lang:'en-US',localService:false,voiceURI:'jenny'},{name:'My Personal Voice',lang:'en-US',localService:true,voiceURI:'personal'},{name:'Spanish',lang:'es-US',localService:true,voiceURI:'es'}];
