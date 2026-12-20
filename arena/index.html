@@ -13111,7 +13111,7 @@ function addXP(n, silent) {
 }
 function floatXP(n) { const el = document.createElement('div'); el.className = 'xpfloat'; el.textContent = `+${n} XP`; document.body.appendChild(el); setTimeout(() => el.remove(), 1400); }
 
-const GAME_NAMES = { solitaire: 'Solitaire', sudoku: 'Sudoku', mahjong: 'Mahjong Solitaire', stack: 'Royalty Stack', mines: 'Sound Check', memory: 'Set List', four: 'Four in a Row', dots: 'Dots & Boxes', ttt: 'Tic-Tac-Toe', eights: 'Crazy Eights', bowling: 'Track Lanes', pong: 'Feedback Loop', outdoors: 'McLearn Outdoors', pool: 'Pool', roulette: 'Roulette', bourre: 'Booray', keno: 'Keno', bingo: 'Bingo', pluck: 'Pluck', dominoes: 'Dominoes', bidwhist: 'Biz Wiz', poker: "Hold'em", tonk: 'Tonk', gofish: 'Go Fish', war: 'I Declare War', showdown: 'Studio Showdown', mogul: 'Mega Media Mogul', pittypat: 'Pitty Pat', colorclash: 'Color Clash', 'blackjack-tourney': 'Blackjack Tournament', chess: 'Chess', checkers: 'Checkers', spades: 'Spades', blackjack: '21 · Blackjack', parcheesi: 'Parcheesi', academy: 'Chess Academy' };
+const GAME_NAMES = { pitmaster:'Pitmaster Championship',potato:'Who Made the Potato Salad?',plate:'Fix Me a Plate',backyard:'Backyard Boss',dj:'DJ Battle: Control the Crowd',generations:'Generations Battle',grandma:'Grandma Said What?',sundayschool:'Sunday School Showdown',court:'Cookout Court',crown:'The Family Crown', solitaire: 'Solitaire', sudoku: 'Sudoku', mahjong: 'Mahjong Solitaire', stack: 'Royalty Stack', mines: 'Sound Check', memory: 'Set List', four: 'Four in a Row', dots: 'Dots & Boxes', ttt: 'Tic-Tac-Toe', eights: 'Crazy Eights', bowling: 'Track Lanes', pong: 'Feedback Loop', outdoors: 'McLearn Outdoors', pool: 'Pool', roulette: 'Roulette', bourre: 'Booray', keno: 'Keno', bingo: 'Bingo', pluck: 'Pluck', dominoes: 'Dominoes', bidwhist: 'Biz Wiz', poker: "Hold'em", tonk: 'Tonk', gofish: 'Go Fish', war: 'I Declare War', showdown: 'Studio Showdown', mogul: 'Mega Media Mogul', pittypat: 'Pitty Pat', colorclash: 'Color Clash', 'blackjack-tourney': 'Blackjack Tournament', chess: 'Chess', checkers: 'Checkers', spades: 'Spades', blackjack: '21 · Blackjack', parcheesi: 'Parcheesi', academy: 'Chess Academy' };
 SH.onResult = function (game, res, extra) {
   extra = extra || {};
   const g = P.games[game] = P.games[game] || { w: 0, l: 0, d: 0 };
@@ -13245,7 +13245,7 @@ function openPlayerCard() {
   const rec = k => { const g = P.games[k] || { w: 0, l: 0, d: 0 }; return `${g.w}W ${g.l}L${g.d ? ' ' + g.d + 'D' : ''}`; };
   $('pcm-body').innerHTML = `
     <div class="row" style="gap:14px;align-items:center"><div class="lvl big">${lv}</div><div><div class="serif" style="font-size:22px">${title(lv)}</div><div class="tiny muted">${P.xp.toLocaleString()} XP · ${(next - P.xp).toLocaleString()} to level ${lv + 1}</div><div class="tiny" style="color:var(--amber)">${P.season} season · ${P.sxp.toLocaleString()} XP this season · best streak ${P.bestStreak}</div></div></div>
-    <div class="grid3" style="margin-top:12px">${['chess', 'checkers', 'spades', 'blackjack', 'parcheesi', 'colorclash', 'pittypat', 'mogul', 'dominoes', 'bidwhist', 'poker', 'tonk', 'gofish', 'war', 'showdown', 'pluck', 'bingo', 'keno', 'bourre', 'roulette'].map(k => `<div class="stat"><span>${GAME_NAMES[k]}</span><b style="font-size:12px">${rec(k)}</b></div>`).join('')}<div class="stat"><span>Chess Elo</span><b style="font-size:12px">${SH.profile.elo}</b></div></div>
+    <div class="grid3" style="margin-top:12px">${['chess', 'checkers', 'spades', 'blackjack', 'parcheesi', 'colorclash', 'pittypat', 'mogul', 'dominoes', 'bidwhist', 'poker', 'tonk', 'gofish', 'war', 'showdown', 'pluck', 'bingo', 'keno', 'bourre', 'roulette','pitmaster','potato','plate','backyard','dj','generations','grandma','sundayschool','crown'].map(k => `<div class="stat"><span>${GAME_NAMES[k]}</span><b style="font-size:12px">${rec(k)}</b></div>`).join('')}<div class="stat"><span>Chess Elo</span><b style="font-size:12px">${SH.profile.elo}</b></div></div>
     <div class="label" style="margin:14px 0 6px">Achievements · ${Object.keys(P.ach).length}/${ACH.length}</div>
     <div class="achgrid">${ACH.map(a => `<div class="ach ${P.ach[a.id] ? 'on' : ''}" title="${esc(a.desc)}"><span>${a.icon}</span><b>${esc(a.name)}</b><small>${esc(a.desc)}</small></div>`).join('')}</div>
     <div class="label" style="margin:16px 0 6px">Event Mode — big screen for churches, schools &amp; fundraisers</div>
@@ -14691,7 +14691,7 @@ const PP = LS.get('passport', null) || { g: {}, paid: 0 };
 const cat = () => SH.catalog || [];
 function seedPassport() { try { const P = LS.get('player', null); if (P && P.played) for (const k of Object.keys(P.played)) { const v = k.replace(/-.*$/, ''); if (!PP.g[v]) PP.g[v] = { p: 1, w: P.games && P.games[k] && P.games[k].w ? 1 : 0 }; } } catch (e) { /* first visit */ } }
 const stamped = () => cat().filter(g => PP.g[g.v]).length, wonCount = () => cat().filter(g => PP.g[g.v] && PP.g[g.v].w).length;
-const MILE = [[5, 25], [10, 50], [20, 100], [34, 250]];
+const MILE = [[5, 25], [10, 50], [20, 100], [34, 250], [44, 350]];
 function stamp(v, win) {
   if (!cat().some(g => g.v === v)) return; const first = !PP.g[v]; const e = PP.g[v] = PP.g[v] || { p: 0, w: 0 }; e.p++; if (win) e.w++;
   const n = stamped(); for (const [at, pay] of MILE) if (n >= at && PP.paid < at) { PP.paid = at; const got = SH.wallet && SH.wallet.earn ? SH.wallet.earn(pay, `Passport: ${at} tables`) : 0; setTimeout(() => SH.toast(`Arena Passport — ${at} tables stamped${got ? ` · +${got} McLearn Bucks` : ''}`, 'crown'), 1800); }
@@ -15144,7 +15144,7 @@ function go(v) {
   if (v !== 'lobby') { const r = LS.get('recent', []).filter(x => x !== v); r.unshift(v); LS.set('recent', r.slice(0, 8)); }
   document.body.classList.toggle('in-game', v !== 'lobby'); document.body.classList.remove('sheet-open'); document.body.dataset.view = v;
   if (v === 'lobby') { renderContinue(); renderShelves(); showSlide(si); }
-  else { clearTimeout(sTimer); if (hero) hero.show(false); intro(v); }
+  else { clearTimeout(sTimer); if (hero) hero.show(false); /* open the table immediately—no blocking splash */ }
   const g = SH.games[v]; if (g && g.onShow) g.onShow();
   if (v === 'chess' && SH.set3d) window.dispatchEvent(new Event('resize'));
   document.title = v === 'lobby' ? `McLearn Arena — ${live.length} Games by McLearn Media` : `${byV[v] ? byV[v].title : { challenges: 'Challenge Center', leaders: 'Leaderboards' }[v] || v} · McLearn Arena`;

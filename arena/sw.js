@@ -1,5 +1,5 @@
 // McLearn Arena-only service worker. Do not delete caches used by other McLearn apps.
-const C = 'mcl-arena-v8-grand-1';
+const C = 'mcl-arena-v8-grand-2';
 const CORE = ['/arena/', '/arena/icon-192.png','/arena/icon-512.png','/arena/manifest.webmanifest','/arena/arena-v8.css','/arena/arena-v8.js','/arena/arena-v8-ui.js','/arena/arena-v8-art.webp','/arena/arena-v8-art2.webp'];
 self.addEventListener('install', e => e.waitUntil(caches.open(C).then(c => c.addAll(CORE)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('mcl-arena-')&&k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));

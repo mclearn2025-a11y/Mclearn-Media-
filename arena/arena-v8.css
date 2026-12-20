@@ -122,3 +122,10 @@ body .v8-original.hidden{display:none}
 @media(max-width:420px){.v8-modegrid,.v8-choice{grid-template-columns:1fr}.v8-room{gap:6px}.v8-room .v8-art-square{width:42px;height:42px;flex-basis:42px}.v8-room{min-height:60px}.v8-panel{padding:12px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.001ms!important;scroll-behavior:auto!important;transition-duration:.001ms!important}}
 .v8-hero-art{height:100%;aspect-ratio:1;width:auto;max-width:100%;border-radius:16px;box-shadow:0 16px 50px #0008}
+
+.v8-rhythm .beat-0{background:#66382b;color:#fff5d7;border:2px solid #edaa60}
+.v8-rhythm .beat-1{background:#174768;color:#e5f5ff;border:2px solid #6bbbed}
+.v8-rhythm .beat-2{background:#265843;color:#e2ffef;border:2px solid #6fddb0}
+.v8-rhythm .beat-3{background:#57326b;color:#f9e7ff;border:2px solid #d09aeb}
+.v8-rhythm .beat-active,.v8-rhythm button:active{box-shadow:0 0 22px #f4d5a5;filter:brightness(1.6);outline:2px solid #fff}
+.v8-room-recommendation{color:#e8d7bf;margin:0 0 12px;font-size:14px}

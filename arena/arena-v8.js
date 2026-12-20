@@ -135,7 +135,7 @@ function renderGame(d){
    const score=Math.round(st.scores.reduce((a,b)=>a+b,0)/st.n), target=st.mode==='trinity'?75:st.mode==='tournament'?80:[65,70,75][st.level];
    const won=score>=target&&(st.mode!=='trinity'||st.scores.every(x=>x>=60));
    const verdict=d.kind==='court'?(st.wins[0]===st.wins[1]?'Shared verdict':st.names[st.wins[0]>st.wins[1]?0:1]+' wins the court'):(won?'Challenge complete!':'Keep practicing');
-   if(d.kind!=='court'){L.set('v8-'+d.v+'-best',Math.max(score,L.get('v8-'+d.v+'-best',0)));if(won)S.celebrate?.(true)}
+   if(d.kind!=='court'){L.set('v8-'+d.v+'-best',Math.max(score,L.get('v8-'+d.v+'-best',0)));S.onResult?.(d.v,won?'w':'l',{score,pro:won&&st.mode==='trinity'});}else{S.family?._stamp?.(d.v,false);}
    const host=root.querySelector('.v8-game');host.innerHTML=`<div class="v8-panel v8-finish"><span class="v8-exclusive">McLearn Original</span><h1>${esc(verdict)}</h1><div class="v8-score">${d.kind==='court'?st.wins.join(' – '):score+' / 100'}</div><p>${d.kind==='court'?'Your jury’s votes determined this result.':'Target: '+target+(st.mode==='trinity'?' · Each stage: 60+':'')+' · '+(won?'Goal achieved':'Try another round')}</p><div class="v8-heat">${st.scores.map((x,i)=>`<span>${st.mode==='trinity'?['Foundation','Focus','Mastery'][i]:'Round '+(i+1)}<b>${d.kind==='court'?'Vote':x}</b></span>`).join('')}</div><button data-replay class="v8-action">Play again</button><button class="v8-secondary" data-go="lobby">Back to Arena</button></div>`;host.querySelector('[data-replay]').onclick=setup;
  }
  function used(pool){let choices=pool.filter(x=>!st.used.includes(x));if(!choices.length){st.used=[];choices=pool}const item=pick(choices);st.used.push(item);return item}
@@ -167,12 +167,20 @@ function renderGame(d){
  function recall(rhythm){
    const source=rhythm?['Kick','Snare','Hi-hat','Clap']:foods, count=3+difficulty();
    const seq=rhythm?Array.from({length:count},()=>pick(source)):shuffle(source).slice(0,count);
-   let i=0,heard=[];
-   const b=stage('memory',`<h2>${rhythm?'Learn the beat':'Remember the order'}</h2><div class="v8-pattern" aria-live="polite">${seq.map(x=>`<span>${esc(x)}</span>`).join('')}</div><button class="v8-action" data-recall>Ready — hide the ${rhythm?'pattern':'order'}</button><p>Remember all ${count} items in sequence.</p>`,'Study the sequence');
-   b.querySelector('[data-recall]').onclick=()=>{
-      const bb=stage('memory',`<h2>${rhythm?'Rebuild the rhythm':'Build the plate'}</h2><p data-heard aria-live="polite">0 / ${count} selected</p><div class="v8-choice">${source.map((x,j)=>`<button data-item="${j}">${esc(x)}</button>`).join('')}</div>`,'Choose the items in the same order');
+   let i=0,heard=[],audioOn=false;
+   const tone=(name)=>{
+     if(!rhythm||!audioOn)return;
+     try{const C=window.AudioContext||window.webkitAudioContext;if(!C)return;const ctx=window.McArenaV8.audio||(window.McArenaV8.audio=new C());if(ctx.state==='suspended')ctx.resume().catch(()=>{});const osc=ctx.createOscillator(),gain=ctx.createGain();osc.type=['sine','triangle','square','triangle'][source.indexOf(name)];osc.frequency.value=[75,180,700,320][source.indexOf(name)];gain.gain.setValueAtTime(.055,ctx.currentTime);gain.gain.exponentialRampToValueAtTime(.001,ctx.currentTime+.18);osc.connect(gain);gain.connect(ctx.destination);osc.start();osc.stop(ctx.currentTime+.2)}catch{}
+   };
+   const b=stage('memory',`<h2>${rhythm?'Learn the beat':'Remember the order'}</h2><div class="v8-pattern ${rhythm?'v8-rhythm':''}" aria-live="polite">${seq.map((x,j)=>`<span data-beat="${j}" class="beat-${source.indexOf(x)}">${esc(x)}</span>`).join('')}</div>${rhythm?'<button class="v8-secondary" data-listen>Listen & watch</button>':''}<button class="v8-action" data-recall>Ready — hide the ${rhythm?'pattern':'order'}</button><p>Remember all ${count} items in sequence.</p>`,'Study the sequence');
+   if(rhythm)b.querySelector('[data-listen]').onclick=()=>{
+      audioOn=true;stop();const run=pending,play=b.querySelector('[data-listen]'),pads=[...b.querySelectorAll('[data-beat]')];play.disabled=true;let j=0;
+      const step=()=>{if(run!==pending)return;pads.forEach(x=>x.classList.remove('beat-active'));if(j>=seq.length){play.disabled=false;return}pads[j].classList.add('beat-active');tone(seq[j++]);memoryTimer=setTimeout(step,420)};step();
+   };
+   b.querySelector('[data-recall]').onclick=()=>{stop();
+      const bb=stage('memory',`<h2>${rhythm?'Rebuild the rhythm':'Build the plate'}</h2><p data-heard aria-live="polite">0 / ${count} selected</p><div class="v8-choice ${rhythm?'v8-rhythm':''}">${source.map((x,j)=>`<button data-item="${j}" class="beat-${j}">${esc(x)}</button>`).join('')}</div>`,'Choose the items in the same order');
       bb.querySelectorAll('[data-item]').forEach(x=>x.onclick=()=>{
-        heard.push(source[+x.dataset.item]); i++;
+        heard.push(source[+x.dataset.item]);tone(source[+x.dataset.item]); i++;
         bb.querySelector('[data-heard]').textContent=heard.join(' · ')+' ('+i+'/'+count+')';
         if(i===count){const correct=heard.filter((x,j)=>x===seq[j]).length;result(100*correct/count,'Correct order: '+seq.join(' · ')+'. You matched '+correct+' of '+count+'.')}
       });
@@ -195,7 +203,7 @@ function renderGame(d){
    else if(kind==='plate'||kind==='rhythm')recall(kind==='rhythm');
    else if(kind==='court')court();
  }
- S.games[d.v]={onShow(){if(!root.querySelector('.v8-game').children.length)setup()},onHide(){stop()},_v8:true};
+ S.games[d.v]={onShow(){if(!root.querySelector('.v8-game').children.length)setup()},onHide(){stop();const b=root.querySelector('[data-listen]');if(b)b.disabled=false;root.querySelectorAll('.beat-active').forEach(x=>x.classList.remove('beat-active'))},_v8:true};
 }
 for(const d of defs){const root=document.createElement('main');root.id='view-'+d.v;root.className='gwrap hidden v8-original';root.innerHTML='<div class="v8-game"></div>';document.getElementById('view-lobby').after(root);renderGame(d)}
 window.McArenaV8={catalog,defs,groups,guides,modeText,version:'8.0-preview'};
