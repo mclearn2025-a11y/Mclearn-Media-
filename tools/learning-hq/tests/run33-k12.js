@@ -59,7 +59,7 @@ let pw; try { pw = require('playwright'); } catch (_) { pw = require(process.env
     K12S = null; return {bad, seen};
   });
   ok('every skill makes good practice sets', sweep.bad.length === 0, sweep.bad.slice(0, 8));
-  ok('skill count (at least 273)', sweep.seen.skills >= 273, sweep.seen);
+  ok('skill count (at least 338)', sweep.seen.skills >= 338, sweep.seen);
   ok('sets include typed, passage, hear and picture questions', sweep.seen.typed > 50 && sweep.seen.read > 50 && sweep.seen.hear > 0 && sweep.seen.pic > 50, sweep.seen);
 
   // Play Grade 3 math, first skill: answer everything right with the mouse.
@@ -128,6 +128,16 @@ let pw; try { pw = require('playwright'); } catch (_) { pw = require(process.env
   for (let i = 0; i < 8; i++) { const a = await p.evaluate(() => K12S.items[K12S.i].a); await p.click(`.k12-opts .opt[data-j="${a}"]`); await p.waitForTimeout(30); await p.click('#k12next'); await p.waitForTimeout(30); }
   ok('science set: 8/8', /8\/8/.test(await txt(p)));
   ok('every grade has a science course', await p.evaluate(() => K12_GRADES.every(g => k12Subs(g).includes('sci'))));
+
+  // Social studies: named course, activity, practice set
+  await go(p, '#k12/11-soc');
+  ok('high school social studies course is named for its subject', /Grade 11 Social Studies: U\.S\. Government and Civics/.test(await txt(p)));
+  await go(p, '#k12/2-soc/o2_continents');
+  ok('social studies skill has a try-it-at-home activity', /Try it at home/.test(await txt(p)) && /seven continents/.test(await txt(p)));
+  await p.click('[data-act=k12Start]'); await p.waitForTimeout(80);
+  for (let i = 0; i < 8; i++) { const a = await p.evaluate(() => K12S.items[K12S.i].a); await p.click(`.k12-opts .opt[data-j="${a}"]`); await p.waitForTimeout(30); await p.click('#k12next'); await p.waitForTimeout(30); }
+  ok('social studies set: 8/8', /8\/8/.test(await txt(p)));
+  ok('every grade has a social studies course', await p.evaluate(() => K12_GRADES.every(g => k12Subs(g).includes('soc'))));
 
   // Sight words: hear the word, or show it
   await go(p, '#k12/K-ela/ek_sight'); await p.click('[data-act=k12Start]'); await p.waitForTimeout(100);
