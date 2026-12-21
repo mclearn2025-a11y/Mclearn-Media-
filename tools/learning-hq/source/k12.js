@@ -134,7 +134,9 @@ V.k12 = () => {
     <div class="k12-bands">${K12_BANDS.map(([label, gs]) => `<div class="k12-band"><span class="small muted">${label}</span><div class="k12-grades" role="radiogroup" aria-label="${label}">${gs.map(x => `<button class="k12-grade${x === g ? ' on' : ''}" role="radio" aria-checked="${x === g}" data-act="k12Grade" data-g="${x}" aria-label="${k12GName(x)}"><b>${k12Short(x)}</b><small>${x === 'K' ? 'Kinder' : 'Grade'}</small></button>`).join('')}</div></div>`).join('')}</div>
     <p class="small muted">Practice any grade at any time: go back to review, or move ahead for a challenge.</p></section>
   ${g ? `<section class="band" aria-labelledby="k12c"><h2 id="k12c" class="h3">${esc(k12GName(g))} courses</h2><div class="k12-courses">${k12CourseCard(g, 'math')}${k12CourseCard(g, 'ela')}</div>
-    <p class="small muted k12-soon">Coming next: science (NGSS), social studies, and learning games for each grade.</p></section>` : ''}
+    </section>
+  <section class="band" aria-labelledby="k12gm"><div class="row" style="justify-content:space-between"><h2 id="k12gm" class="h3">🎮 Learning games for ${esc(k12GName(g))}</h2><a class="small" href="#k12games">All games</a></div>${typeof k12GamesBand === 'function' ? k12GamesBand(g) : ''}
+    <p class="small muted k12-soon">Coming next: spelling practice, science (NGSS) and social studies for every grade.</p></section>` : ''}
   ${started.length ? `<section class="band" aria-labelledby="k12o"><h2 id="k12o" class="h3">Other courses ${nm ? esc(nm) + ' has' : 'you have'} started</h2><div class="k12-courses">${started.map(([x, sub]) => k12CourseCard(x, sub)).join('')}</div></section>` : ''}
   <section class="band k12-parent" aria-labelledby="k12pv"><h2 id="k12pv" class="h3">For parents and teachers</h2>
     ${k12ParentTable()}
@@ -326,8 +328,9 @@ document.addEventListener('submit', e => {
 });
 /* Test hook, used by tests/run33-k12.js only (?k12test): exposes the engine's names on window. */
 if (/[?&]k12test\b/.test(location.search)) {
-  const T = {K12_GRADES, k12Skills, k12Set, k12TypedOK, k12Norm, k12P, PV, save, hsSet};
+  const T = {K12_GRADES, k12Skills, k12Set, k12TypedOK, k12Norm, k12Val, k12P, PV, save, hsSet};
   Object.keys(T).forEach(k => { window[k] = T[k]; });
   Object.defineProperty(window, 'K12S', {get:() => K12S, set:v => { K12S = v; }, configurable:true});
   Object.defineProperty(window, 'S', {get:() => S, configurable:true});
+  window.__k12hook = true;
 }

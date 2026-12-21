@@ -4447,7 +4447,7 @@ function renderScreen(){
   else if ((m = h.match(/^lesson-(.+)-(\d+)$/)) && bySlug(m[1]) && bySlug(m[1]).lessons[+m[2]]) { const c = bySlug(m[1]); startCourse(c); html = V.lesson(c, +m[2]); nav = c.division; title = c.title; }
   else if ((m = h.match(/^practice-(.+)$/)) && (m[1] === 'mixed' || bySlug(m[1]))) { html = V.practice(m[1]); nav = 'practice'; }
   else if ((m = h.match(/^([a-z]+)-(.+)$/)) && CV[m[1]] && bySlug(m[2])) { const c = bySlug(m[2]); html = CV[m[1]](c); nav = m[1] === 'professor' ? 'professor' : ['tutor','voicequiz'].includes(m[1]) ? 'tutor' : 'coach'; title = c.title; }
-  else if ((m = h.match(/^([a-z][a-z0-9]*)\/(.+)$/)) && PV[m[1]]) { html = PV[m[1]](m[2]); nav = ({group:'groups', join:'groups', org:'school', orgjoin:'school', cert:'achievements', bonus:'rewards', schools:'schools', p:'portfolio', instructor:'instructor', hs:'homeschool', read:'reading', lang:'languages', k12:'k12'})[m[1]] || 'home'; }
+  else if ((m = h.match(/^([a-z][a-z0-9]*)\/(.+)$/)) && PV[m[1]]) { html = PV[m[1]](m[2]); nav = ({group:'groups', join:'groups', org:'school', orgjoin:'school', cert:'achievements', bonus:'rewards', schools:'schools', p:'portfolio', instructor:'instructor', hs:'homeschool', read:'reading', lang:'languages', k12:'k12', k12play:'k12games'})[m[1]] || 'home'; }
   else if (((m = h.match(/^([a-z]+)-./)) && (['course','lesson','practice'].includes(m[1]) || CV[m[1]])) || ((m = h.match(/^([a-z][a-z0-9]*)\//)) && PV[m[1]])) { html = V.notFound(h); nav = ''; title = 'Page not found'; }
   else { html = V.home(); nav = 'home'; }
   const main = $('#main'); main.innerHTML = html;
@@ -17117,7 +17117,9 @@ V.k12 = () => {
     <div class="k12-bands">${K12_BANDS.map(([label, gs]) => `<div class="k12-band"><span class="small muted">${label}</span><div class="k12-grades" role="radiogroup" aria-label="${label}">${gs.map(x => `<button class="k12-grade${x === g ? ' on' : ''}" role="radio" aria-checked="${x === g}" data-act="k12Grade" data-g="${x}" aria-label="${k12GName(x)}"><b>${k12Short(x)}</b><small>${x === 'K' ? 'Kinder' : 'Grade'}</small></button>`).join('')}</div></div>`).join('')}</div>
     <p class="small muted">Practice any grade at any time: go back to review, or move ahead for a challenge.</p></section>
   ${g ? `<section class="band" aria-labelledby="k12c"><h2 id="k12c" class="h3">${esc(k12GName(g))} courses</h2><div class="k12-courses">${k12CourseCard(g, 'math')}${k12CourseCard(g, 'ela')}</div>
-    <p class="small muted k12-soon">Coming next: science (NGSS), social studies, and learning games for each grade.</p></section>` : ''}
+    </section>
+  <section class="band" aria-labelledby="k12gm"><div class="row" style="justify-content:space-between"><h2 id="k12gm" class="h3">🎮 Learning games for ${esc(k12GName(g))}</h2><a class="small" href="#k12games">All games</a></div>${typeof k12GamesBand === 'function' ? k12GamesBand(g) : ''}
+    <p class="small muted k12-soon">Coming next: spelling practice, science (NGSS) and social studies for every grade.</p></section>` : ''}
   ${started.length ? `<section class="band" aria-labelledby="k12o"><h2 id="k12o" class="h3">Other courses ${nm ? esc(nm) + ' has' : 'you have'} started</h2><div class="k12-courses">${started.map(([x, sub]) => k12CourseCard(x, sub)).join('')}</div></section>` : ''}
   <section class="band k12-parent" aria-labelledby="k12pv"><h2 id="k12pv" class="h3">For parents and teachers</h2>
     ${k12ParentTable()}
@@ -17309,10 +17311,430 @@ document.addEventListener('submit', e => {
 });
 /* Test hook, used by tests/run33-k12.js only (?k12test): exposes the engine's names on window. */
 if (/[?&]k12test\b/.test(location.search)) {
-  const T = {K12_GRADES, k12Skills, k12Set, k12TypedOK, k12Norm, k12P, PV, save, hsSet};
+  const T = {K12_GRADES, k12Skills, k12Set, k12TypedOK, k12Norm, k12Val, k12P, PV, save, hsSet};
   Object.keys(T).forEach(k => { window[k] = T[k]; });
   Object.defineProperty(window, 'K12S', {get:() => K12S, set:v => { K12S = v; }, configurable:true});
   Object.defineProperty(window, 'S', {get:() => S, configurable:true});
+  window.__k12hook = true;
+}
+
+/* ===================== K-12 spelling word lists (k12spell.js) =====================
+   Grade-level spelling lists used by the Spelling Bee and Word Builder games and the spelling practice.
+   Each entry is 'word|sentence'. The sentence must contain the word exactly once: games read it aloud
+   ("word. sentence. word.") and show it with the word blanked out. Lists follow the usual order of
+   phonics and spelling patterns taught in each grade (short vowels, then silent e, digraphs, vowel teams,
+   endings, prefixes and suffixes, then academic and commonly misspelled words). Original McLearn sentences.
+   'HS' is the high school list of commonly misspelled words. Emojis give K-1 picture clues. */
+const K12_SPELL = {
+  K:['cat|The cat sat on the mat.|🐱', 'dog|My dog can run fast.|🐶', 'sun|The sun is hot today.|☀️', 'hat|I put on my red hat.|🎩', 'bed|I go to bed at night.|🛏️',
+    'pig|The pig rolls in the mud.|🐷', 'red|A stop sign is red.|🛑', 'big|An elephant is big.|🐘', 'cup|Fill the cup with milk.|🥛', 'map|We used a map to find the park.|🗺️',
+    'run|I like to run and jump.|🏃', 'bug|A bug is on the leaf.|🐛', 'hen|The hen sat on her eggs.|🐔', 'box|The toys are in the box.|📦', 'fan|The fan keeps us cool.|🌀',
+    'ten|I can count to ten.|🔟', 'bus|We ride the bus to school.|🚌', 'fox|The fox has a bushy tail.|🦊', 'van|Dad drives a blue van.|🚐', 'net|The fish swam into the net.|🥅',
+    'the|The bird can sing.|', 'and|I have a cat and a dog.|', 'see|I can see the moon.|🌙', 'is|The sky is blue.|', 'can|I can hop on one foot.|'],
+  '1':['cake|We ate cake at the party.|🎂', 'bike|I ride my bike after school.|🚲', 'home|We walked home from the park.|🏠', 'rope|Hold on to the rope.|🪢', 'cute|The puppy is cute.|🐶',
+    'ship|The ship sailed on the sea.|🚢', 'fish|A fish swims in the pond.|🐟', 'chin|He has paint on his chin.|', 'that|Is that your coat?|', 'when|When will we eat lunch?|',
+    'frog|The frog jumped into the pond.|🐸', 'stop|Stop at the red light.|🛑', 'clap|Clap your hands to the beat.|👏', 'nest|The bird built a nest.|🪺', 'jump|Can you jump over the rope?|',
+    'tree|An apple grew on the tree.|🌳', 'rain|Rain falls from the clouds.|🌧️', 'boat|We rowed the boat across the lake.|🛶', 'play|Let us play a game.|', 'green|Grass is green.|',
+    'said|Mom said it was time for bed.|', 'were|We were at the zoo all day.|', 'they|They like to read books.|', 'what|What is your name?|', 'come|Come to my house after school.|'],
+  '2':['night|The stars shine at night.', 'light|Turn on the light, please.', 'snow|White snow covered the yard.', 'grow|Plants need water to grow.', 'about|The book is about a brave girl.',
+    'around|We walked around the lake.', 'because|I wore a coat because it was cold.', 'friend|My friend sits next to me.', 'jumped|The cat jumped onto the table.', 'playing|The children are playing outside.',
+    'wanted|She wanted to win the race.', 'happy|The baby is happy when she smiles.', 'funny|The clown told a funny joke.', 'start|The race will start at noon.', 'world|We looked at a map of the world.',
+    'first|I was first in line for lunch.', 'bird|A bird sang in the tree.', 'turn|It is your turn to roll the dice.', 'school|We learn to read at school.', 'book|I read a book about sharks.',
+    'mouse|A mouse ran under the door.', 'cloud|A gray cloud covered the sun.', 'toy|My favorite toy is a truck.', 'coin|I found a coin on the sidewalk.', 'again|Please read the story again.'],
+  '3':['before|Wash your hands before you eat.', 'often|We often walk to the library.', 'beautiful|The sunset was beautiful.', 'answer|Raise your hand to answer.', 'question|May I ask a question?',
+    'different|Every snowflake is different.', 'thought|I thought the test was easy.', 'through|The train went through a tunnel.', 'enough|Do we have enough chairs?', 'together|We built the fort together.',
+    'stopped|The bus stopped at the corner.', 'hoping|I am hoping for a sunny day.', 'babies|The babies are asleep.', 'knife|Use a knife to cut the bread.', 'write|Please write your name at the top.',
+    'animal|A whale is a large animal.', 'surprise|We planned a surprise party for Dad.', 'birthday|My birthday is in June.', 'afternoon|We play soccer in the afternoon.', 'everyone|Everyone clapped at the end of the show.',
+    'unhappy|The lost puppy looked unhappy.', 'careful|Be careful on the icy steps.', 'sentence|Begin each sentence with a capital letter.', 'favorite|Blue is my favorite color.', 'February|February is the shortest month.'],
+  '4':['their|The students put their bags away.', 'there|Put the box over there.', 'they\'re|They\'re going to the game tonight.', 'weather|The weather turned cold and windy.', 'whether|I am not sure whether it will rain.',
+    'piece|May I have a piece of pie?', 'peace|The two countries signed a peace treaty.', 'believe|I believe you can do it.', 'receive|Did you receive my letter?', 'necessary|Water is necessary for life.',
+    'library|I borrowed three books from the library.', 'probably|We will probably arrive at noon.', 'government|The government collects taxes.', 'experiment|Our science experiment used baking soda.', 'temperature|The temperature dropped below freezing.',
+    'already|I already finished my homework.', 'especially|I love fruit, especially peaches.', 'interesting|The museum had an interesting dinosaur display.', 'calendar|Mark the date on the calendar.', 'tomorrow|We will finish the project tomorrow.',
+    'neighbor|Our neighbor waters our plants.', 'straight|Draw a straight line with a ruler.', 'caught|The goalie caught the ball.', 'island|The island was covered with palm trees.', 'machine|The machine sorts the mail.'],
+  '5':['disagree|It is okay to disagree politely.', 'misspell|Try not to misspell your own name.', 'preview|Watch a preview of the movie.', 'impossible|Nothing is impossible if you keep trying.', 'unusual|It is unusual to see snow in May.',
+    'careless|A careless mistake cost us a point.', 'kindness|Her kindness made everyone smile.', 'movement|The dancer\'s movement was smooth.', 'comfortable|This chair is very comfortable.', 'responsible|You are responsible for your own choices.',
+    'mysterious|A mysterious box sat on the porch.', 'courageous|The courageous firefighter ran into the building.', 'description|Write a description of your bedroom.', 'decision|Choosing a book was a hard decision.', 'explanation|The teacher gave a clear explanation.',
+    'environment|We must protect the environment.', 'restaurant|We ate dinner at a Mexican restaurant.', 'separate|Separate the whites from the colors.', 'definitely|I will definitely be at the game.', 'business|Her family runs a small business.',
+    'convenient|The store has convenient hours.', 'committee|The committee voted on the plan.', 'opportunity|This trip is a great opportunity to learn.', 'disappear|The magician made the coin disappear.', 'recommend|I recommend this book to everyone.'],
+  '6':['ancient|We studied ancient Egypt in class.', 'civilization|The Maya built a great civilization.', 'hypothesis|Write a hypothesis before the experiment.', 'ratio|The ratio of boys to girls is 1 to 1.', 'equation|Solve the equation for x.',
+    'paragraph|Indent the first line of each paragraph.', 'argument|She made a strong argument for recess.', 'evidence|Use evidence from the text.', 'conclusion|State your conclusion at the end.', 'summary|Write a short summary of the chapter.',
+    'atmosphere|Earth\'s atmosphere protects us from the sun.', 'organism|A bacterium is a tiny organism.', 'geography|Geography is the study of places.', 'continent|Africa is a large continent.', 'volume|Find the volume of the box.',
+    'achievement|Finishing the marathon was a big achievement.', 'acquire|Babies acquire language by listening.', 'apparent|It was apparent that she was tired.', 'immediately|Call me immediately if you need help.', 'occasion|A wedding is a special occasion.',
+    'rhythm|Clap to the rhythm of the song.', 'schedule|Check the schedule for the next bus.', 'vacuum|Please vacuum the living room.', 'guarantee|The store gives a one-year guarantee.', 'cemetery|Old trees shade the cemetery.'],
+  '7':['analyze|Analyze the data in the table.', 'characteristic|Fur is a characteristic of mammals.', 'democracy|In a democracy, citizens vote.', 'photosynthesis|Plants make food through photosynthesis.', 'proportional|The two amounts are proportional.',
+    'perspective|The story is told from a dog\'s perspective.', 'significant|Rain had a significant effect on the crops.', 'consequence|Every choice has a consequence.', 'exaggerate|Do not exaggerate the size of the fish.', 'occurrence|Snow in April is a rare occurrence.',
+    'accommodate|The hotel can accommodate fifty guests.', 'embarrass|Please do not embarrass me in front of my friends.', 'conscience|Her conscience told her to return the wallet.', 'conscious|The patient was conscious after surgery.', 'privilege|Voting is both a right and a privilege.',
+    'pronunciation|Check the pronunciation in a dictionary.', 'maintenance|The car needs regular maintenance.', 'independence|The colonies declared independence in 1776.', 'existence|Scientists debate the existence of life on Mars.', 'occasionally|We occasionally eat out on Fridays.',
+    'temperament|The horse has a calm temperament.', 'parallel|Railroad tracks are parallel lines.', 'thorough|The doctor gave a thorough exam.', 'license|You need a license to drive.', 'medieval|Knights lived in medieval times.'],
+  '8':['constitution|The Constitution sets up our government.', 'amendment|The First Amendment protects free speech.', 'legislature|The legislature passes state laws.', 'exponent|In 2 to the third power, 3 is the exponent.', 'function|Each input of a function has one output.',
+    'acceleration|A car\'s acceleration increases as you press the gas.', 'molecule|A water molecule has three atoms.', 'irrelevant|Leave out irrelevant details.', 'persuasive|Write a persuasive letter to the mayor.', 'allusion|The poem makes an allusion to a fairy tale.',
+    'bureaucracy|The bureaucracy slowed down the permit.', 'colleague|My mom asked a colleague for advice.', 'questionnaire|Please fill out the questionnaire.', 'miscellaneous|The drawer is full of miscellaneous items.', 'mischievous|The mischievous puppy hid my shoe.',
+    'perseverance|Perseverance helped her finish the climb.', 'reminiscent|The smell was reminiscent of grandma\'s kitchen.', 'surveillance|The bank uses video surveillance.', 'unanimous|The vote was unanimous.', 'vengeance|The villain swore vengeance.',
+    'deceive|Do not try to deceive your friends.', 'foreign|She speaks a foreign language.', 'height|Measure the height of the plant.', 'leisure|Read a book in your leisure time.', 'sufficient|We have sufficient food for the trip.'],
+  HS:['accommodate|The new gym can accommodate the whole school.', 'acknowledge|Acknowledge your sources in a bibliography.', 'bibliography|List every source in the bibliography.', 'conscientious|A conscientious student checks her work.', 'connoisseur|He is a connoisseur of jazz.',
+    'entrepreneur|The young entrepreneur opened a bakery.', 'hierarchy|The army has a strict hierarchy.', 'idiosyncrasy|Humming while he works is his idiosyncrasy.', 'liaison|She served as liaison between the two teams.', 'millennium|The year 2000 began a new millennium.',
+    'occurred|The accident occurred at noon.', 'parliament|The prime minister spoke to parliament.', 'phenomenon|A rainbow is a natural phenomenon.', 'precede|A short speech will precede the concert.', 'proceed|Proceed to the next question.',
+    'rhetoric|The speech was full of powerful rhetoric.', 'silhouette|We saw a silhouette against the window.', 'supersede|The new rule will supersede the old one.', 'threshold|He paused at the threshold of the door.', 'tyranny|The colonists protested against tyranny.',
+    'vacuum|Sound cannot travel through a vacuum.', 'withhold|Do not withhold important information.', 'questionnaire|Return the questionnaire by Friday.', 'harass|It is wrong to harass anyone online.', 'definitely|I will definitely study for the final.']
+};
+const k12SpellKey = g => K12_SPELL[g] ? g : (+g >= 9 ? 'HS' : 'K');
+const k12SpellList = g => K12_SPELL[k12SpellKey(g)].map(s => { const [w, sen, emo] = s.split('|'); return {w, sen, emo:emo || ''}; });
+const k12Blank = (sen, w) => { const i = sen.toLowerCase().indexOf(w.toLowerCase()); return i < 0 ? sen : sen.slice(0, i) + '_'.repeat(Math.max(3, Math.min(w.length, 10))) + sen.slice(i + w.length); };
+
+/* ===================== K-12 learning games: content (k12gamedata.js) =====================
+   Sort It rules and Memory Match pairs for four grade bands, across math, English, science and social studies.
+   Band 0 = K-2, 1 = grades 3-5, 2 = grades 6-8, 3 = grades 9-12.
+   Sort It rule: {s:subject, t:'Tap every ...', yes:[...], no:[...]} or {s, t, gen()} returning {yes, no}.
+   Every item is checked: an item is in yes only if it always fits the rule.
+   Match set: {s, t:title, a:label for left side, b:label for right side, p:[[left, right], ...]} or gen(). */
+const K12_SUBJ = {math:'Math', ela:'English', sci:'Science', soc:'Social studies'};
+const k12Band = g => g === 'K' || +g <= 2 ? 0 : +g <= 5 ? 1 : +g <= 8 ? 2 : 3;
+const k12Nums = (lo, hi, n) => { const s = new Set(); while (s.size < n) s.add(KR(lo, hi)); return [...s]; };
+const k12IsPrime = n => { if (n < 2) return false; for (let i = 2; i * i <= n; i++) if (n % i === 0) return false; return true; };
+
+const K12_SORT = [
+  /* ---------- K-2 ---------- */
+  [{s:'math', t:'Tap every even number', gen(){ const a = k12Nums(1, 30, 12); return {yes:a.filter(n => n % 2 === 0), no:a.filter(n => n % 2)}; }},
+   {s:'math', t:'Tap every number greater than 50', gen(){ const a = k12Nums(10, 99, 12); if (!a.some(n => n > 50)) a[0] = 77; return {yes:a.filter(n => n > 50), no:a.filter(n => n <= 50)}; }},
+   {s:'math', t:'Tap every sum that equals 10', gen(){ const y = [], n = []; for (let i = 0; i < 5; i++) { const a = KR(0, 10); y.push(`${a} + ${10 - a}`); }
+     while (n.length < 7) { const a = KR(0, 9), b = KR(0, 9); if (a + b !== 10) n.push(`${a} + ${b}`); } return {yes:[...new Set(y)], no:[...new Set(n)]}; }},
+   {s:'math', t:'Tap every shape with 4 sides', yes:['square', 'rectangle', 'rhombus', 'trapezoid'], no:['triangle', 'circle', 'pentagon', 'hexagon', 'oval', 'octagon']},
+   {s:'ela', t:'Tap every word that rhymes with cat', yes:['hat', 'bat', 'mat', 'sat', 'rat', 'flat'], no:['cut', 'dog', 'cap', 'top', 'can', 'kit']},
+   {s:'ela', t:'Tap every naming word (noun)', yes:['dog', 'teacher', 'apple', 'park', 'ball', 'house'], no:['run', 'happy', 'jump', 'quickly', 'big', 'sing']},
+   {s:'ela', t:'Tap every action word (verb)', yes:['run', 'jump', 'eat', 'swim', 'read', 'sing'], no:['cat', 'blue', 'tree', 'soft', 'chair', 'tall']},
+   {s:'ela', t:'Tap every word with a long a sound', yes:['cake', 'rain', 'day', 'gate', 'play', 'tail'], no:['cat', 'hat', 'map', 'bag', 'ran', 'hand']},
+   {s:'sci', t:'Tap every living thing', yes:['tree', 'dog', 'mushroom', 'bird', 'grass', 'fish'], no:['rock', 'water', 'chair', 'cloud', 'car', 'sand']},
+   {s:'sci', t:'Tap every animal that can fly', yes:['eagle', 'bat', 'bee', 'butterfly', 'owl', 'duck'], no:['penguin', 'dog', 'snake', 'cow', 'ostrich', 'fish']},
+   {s:'sci', t:'Tap everything that is a solid', yes:['ice cube', 'rock', 'pencil', 'apple', 'book', 'spoon'], no:['milk', 'juice', 'air', 'steam', 'rain', 'water']},
+   {s:'soc', t:'Tap every community helper', yes:['firefighter', 'nurse', 'teacher', 'police officer', 'mail carrier', 'doctor'], no:['robot toy', 'cloud', 'tree', 'bicycle', 'puppy', 'rainbow']},
+   {s:'soc', t:'Tap every need (not a want)', yes:['water', 'food', 'shelter', 'clothing'], no:['video game', 'candy', 'toy car', 'skateboard', 'movie ticket', 'stickers']}],
+  /* ---------- 3-5 ---------- */
+  [{s:'math', t:'Tap every multiple of 3', gen(){ const a = k12Nums(2, 40, 12); if (!a.some(n => n % 3 === 0)) a[0] = 21; return {yes:a.filter(n => n % 3 === 0), no:a.filter(n => n % 3)}; }},
+   {s:'math', t:'Tap every fraction equal to 1/2', yes:['2/4', '3/6', '4/8', '5/10', '6/12', '50/100'], no:['1/3', '2/3', '3/4', '2/5', '4/6', '5/8']},
+   {s:'math', t:'Tap every product greater than 40', gen(){ const y = [], n = []; let t = 0; while ((y.length < 5 || n.length < 7) && t++ < 400) { const a = KR(2, 10), b = KR(2, 10), s = `${a} × ${b}`; if (a * b > 40) { if (y.length < 5 && !y.includes(s)) y.push(s); } else if (n.length < 7 && !n.includes(s)) n.push(s); } return {yes:y, no:n}; }},
+   {s:'math', t:'Tap every prime number', gen(){ const a = k12Nums(2, 50, 12); if (!a.some(k12IsPrime)) a[0] = 13; return {yes:a.filter(k12IsPrime), no:a.filter(n => !k12IsPrime(n))}; }},
+   {s:'ela', t:'Tap every adjective (describing word)', yes:['shiny', 'enormous', 'gentle', 'brave', 'purple', 'noisy'], no:['quickly', 'jump', 'table', 'under', 'they', 'river']},
+   {s:'ela', t:'Tap every word with a prefix that means "not"', yes:['unhappy', 'impossible', 'dislike', 'incorrect', 'unfair', 'nonsense'], no:['repeat', 'preview', 'under', 'invite', 'uncle', 'display']},
+   {s:'ela', t:'Tap every word that means the same as "happy"', yes:['glad', 'joyful', 'cheerful', 'delighted', 'pleased'], no:['angry', 'gloomy', 'tired', 'nervous', 'bored', 'upset']},
+   {s:'sci', t:'Tap every mammal', yes:['whale', 'bat', 'dolphin', 'human', 'horse', 'mouse'], no:['shark', 'penguin', 'frog', 'snake', 'salmon', 'turtle']},
+   {s:'sci', t:'Tap every planet', yes:['Mercury', 'Venus', 'Earth', 'Mars', 'Jupiter', 'Saturn', 'Uranus', 'Neptune'], no:['the Moon', 'the Sun', 'Pluto', 'Polaris', 'Halley\'s Comet', 'Orion']},
+   {s:'sci', t:'Tap every renewable energy source', yes:['solar', 'wind', 'hydroelectric', 'geothermal'], no:['coal', 'oil', 'natural gas', 'gasoline', 'propane']},
+   {s:'sci', t:'Tap every change that is physical (not chemical)', yes:['melting ice', 'cutting paper', 'boiling water', 'dissolving sugar', 'breaking glass'], no:['burning wood', 'rusting iron', 'baking a cake', 'rotting fruit', 'frying an egg']},
+   {s:'soc', t:'Tap every continent', yes:['Africa', 'Asia', 'Europe', 'Antarctica', 'Australia', 'North America', 'South America'], no:['Greenland', 'Pacific', 'Mexico', 'Canada', 'Brazil']},
+   {s:'soc', t:'Tap every ocean', yes:['Pacific', 'Atlantic', 'Indian', 'Arctic', 'Southern'], no:['Mediterranean', 'Mississippi', 'Lake Superior', 'Amazon', 'Nile', 'Gulf of Mexico']},
+   {s:'soc', t:'Tap every one of the original 13 colonies', yes:['Virginia', 'Massachusetts', 'New York', 'Georgia', 'Pennsylvania', 'Maryland'], no:['Texas', 'Ohio', 'Florida', 'California', 'Vermont', 'Maine']}],
+  /* ---------- 6-8 ---------- */
+  [{s:'math', t:'Tap every negative number', gen(){ const a = k12Nums(-20, 20, 12).filter(n => n !== 0); if (!a.some(n => n < 0)) a[0] = -7; return {yes:a.filter(n => n < 0).map(kNeg), no:a.filter(n => n > 0).map(String)}; }},
+   {s:'math', t:'Tap every value that is a solution of x + 4 > 10', gen(){ const a = k12Nums(-3, 15, 12); if (!a.some(n => n > 6)) a[0] = 9; return {yes:a.filter(n => n + 4 > 10).map(kNeg), no:a.filter(n => n + 4 <= 10).map(kNeg)}; }},
+   {s:'math', t:'Tap every perfect square', yes:['1', '4', '9', '16', '25', '36', '49', '64', '81', '100', '121', '144'], no:['2', '8', '12', '18', '20', '24', '32', '45', '50', '75', '90', '99']},
+   {s:'math', t:'Tap every rational number', yes:['3/4', '−5', '0.25', '2', '0.333...', '√9', '−1/2'], no:['π', '√2', '√5', '√10']},
+   {s:'ela', t:'Tap every pronoun', yes:['she', 'they', 'him', 'we', 'its', 'myself'], no:['quickly', 'mother', 'because', 'under', 'bright', 'Jordan']},
+   {s:'ela', t:'Tap every word built on the root "port" (carry)', yes:['transport', 'portable', 'import', 'export', 'porter'], no:['pottery', 'poster', 'pocket', 'opera', 'polite']},
+   {s:'ela', t:'Tap every coordinating conjunction (FANBOYS)', yes:['for', 'and', 'nor', 'but', 'or', 'yet', 'so'], no:['because', 'although', 'while', 'since', 'unless', 'if']},
+   {s:'sci', t:'Tap every part of a plant cell (not found in animal cells)', yes:['cell wall', 'chloroplast', 'large central vacuole'], no:['nucleus', 'cell membrane', 'mitochondria', 'cytoplasm', 'ribosome']},
+   {s:'sci', t:'Tap every element (not a compound)', yes:['oxygen', 'gold', 'iron', 'helium', 'carbon', 'neon'], no:['water', 'salt', 'carbon dioxide', 'sugar', 'rust', 'ammonia']},
+   {s:'sci', t:'Tap every producer', yes:['grass', 'oak tree', 'algae', 'sunflower', 'phytoplankton'], no:['rabbit', 'hawk', 'mushroom', 'deer', 'lion', 'earthworm']},
+   {s:'sci', t:'Tap every renewable resource', yes:['sunlight', 'wind', 'trees', 'fresh water', 'fish'], no:['coal', 'oil', 'natural gas', 'uranium', 'copper']},
+   {s:'soc', t:'Tap every power of Congress', yes:['make laws', 'declare war', 'collect taxes', 'coin money', 'approve treaties (Senate)'], no:['veto bills', 'command the military', 'interpret the Constitution', 'appoint judges', 'pardon crimes']},
+   {s:'soc', t:'Tap every country in South America', yes:['Brazil', 'Argentina', 'Peru', 'Chile', 'Colombia', 'Venezuela'], no:['Mexico', 'Spain', 'Cuba', 'Panama', 'Portugal', 'Guatemala']},
+   {s:'soc', t:'Tap every right in the First Amendment', yes:['freedom of speech', 'freedom of religion', 'freedom of the press', 'right to assemble', 'right to petition'], no:['right to bear arms', 'right to a jury trial', 'right to vote at 18', 'protection from unreasonable searches']}],
+  /* ---------- 9-12 ---------- */
+  [{s:'math', t:'Tap every function that is linear', yes:['y = 3x + 2', 'y = −x', 'y = 5', 'y = x/2 − 1', '2x + y = 7'], no:['y = x²', 'y = 2^x', 'y = 1/x', 'y = √x', 'y = |x|']},
+   {s:'math', t:'Tap every equation whose solution is x = 3', yes:['2x = 6', 'x + 5 = 8', '3x − 1 = 8', 'x/3 = 1', '4x = 12', '9 − x = 6'], no:['x − 3 = 3', '2x = 3', 'x + 3 = 0', '5x = 10', 'x/2 = 3']},
+   {s:'math', t:'Tap every irrational number', yes:['π', '√2', '√3', 'e', '√7'], no:['√16', '2/3', '0.75', '−4', '1.5', '√25']},
+   {s:'ela', t:'Tap every example of figurative language', yes:['Time is a thief.', 'Her smile was as bright as the sun.', 'The wind whispered.', 'I\'ve told you a million times.'], no:['The car is red.', 'She walked to school.', 'It rained on Tuesday.', 'The door was locked.']},
+   {s:'ela', t:'Tap every word that is spelled correctly', yes:['necessary', 'separate', 'definitely', 'occurred', 'rhythm'], no:['neccessary', 'seperate', 'definately', 'occured', 'rythm']},
+   {s:'sci', t:'Tap every noble gas', yes:['helium', 'neon', 'argon', 'krypton', 'xenon', 'radon'], no:['hydrogen', 'oxygen', 'nitrogen', 'chlorine', 'fluorine', 'sodium']},
+   {s:'sci', t:'Tap every vector quantity', yes:['velocity', 'acceleration', 'force', 'displacement', 'momentum'], no:['speed', 'mass', 'temperature', 'time', 'energy', 'distance']},
+   {s:'sci', t:'Tap every organelle', yes:['mitochondrion', 'ribosome', 'Golgi apparatus', 'nucleus', 'chloroplast', 'lysosome'], no:['neuron', 'tissue', 'organ', 'protein', 'glucose', 'enzyme']},
+   {s:'soc', t:'Tap every power of the President', yes:['veto bills', 'command the armed forces', 'make treaties (with Senate approval)', 'appoint federal judges', 'grant pardons'], no:['declare war', 'pass laws', 'collect taxes', 'impeach officials', 'coin money']},
+   {s:'soc', t:'Tap every amendment that expanded voting rights', yes:['15th (race)', '19th (women)', '24th (no poll taxes)', '26th (age 18)'], no:['1st (speech)', '2nd (arms)', '13th (ended slavery)', '18th (prohibition)', '22nd (term limits)']},
+   {s:'soc', t:'Tap every cause of World War I', yes:['militarism', 'alliances', 'imperialism', 'nationalism', 'assassination of Archduke Franz Ferdinand'], no:['the Great Depression', 'the attack on Pearl Harbor', 'the Cold War', 'the fall of the Berlin Wall']}]
+];
+
+const K12_MATCH = [
+  /* ---------- K-2 ---------- */
+  [{s:'math', t:'Add it up', a:'Problem', b:'Sum', gen(){ const p = [], seen = new Set(); while (p.length < 6) { const s = KR(2, 12); if (seen.has(s)) continue; seen.add(s); const a = KR(1, s - 1); p.push([`${a} + ${s - a}`, String(s)]); } return p; }},
+   {s:'ela', t:'Opposites', a:'Word', b:'Opposite', p:[['hot', 'cold'], ['up', 'down'], ['big', 'small'], ['happy', 'sad'], ['fast', 'slow'], ['day', 'night'], ['open', 'closed'], ['wet', 'dry']]},
+   {s:'ela', t:'Rhyme time', a:'Word', b:'Rhymes with', p:[['cat', 'hat'], ['dog', 'log'], ['bee', 'tree'], ['cake', 'lake'], ['star', 'car'], ['bug', 'rug'], ['ring', 'king'], ['goat', 'boat']]},
+   {s:'sci', t:'Animal babies', a:'Animal', b:'Baby', p:[['cow', 'calf'], ['dog', 'puppy'], ['cat', 'kitten'], ['sheep', 'lamb'], ['horse', 'foal'], ['frog', 'tadpole'], ['duck', 'duckling'], ['bear', 'cub'], ['kangaroo', 'joey']]},
+   {s:'sci', t:'Where animals live', a:'Animal', b:'Home', p:[['bird', 'nest'], ['bee', 'hive'], ['fish', 'pond'], ['spider', 'web'], ['rabbit', 'burrow'], ['beaver', 'lodge'], ['camel', 'desert']]},
+   {s:'soc', t:'Community helpers', a:'Helper', b:'Job', p:[['firefighter', 'puts out fires'], ['doctor', 'helps sick people'], ['teacher', 'helps us learn'], ['mail carrier', 'brings letters'], ['farmer', 'grows food'], ['police officer', 'keeps us safe']]}],
+  /* ---------- 3-5 ---------- */
+  [{s:'math', t:'Times tables', a:'Problem', b:'Product', gen(){ const p = [], seen = new Set(); while (p.length < 6) { const a = KR(2, 12), b = KR(2, 12); if (seen.has(a * b)) continue; seen.add(a * b); p.push([`${a} × ${b}`, String(a * b)]); } return p; }},
+   {s:'math', t:'Fractions and decimals', a:'Fraction', b:'Decimal', p:[['1/2', '0.5'], ['1/4', '0.25'], ['3/4', '0.75'], ['1/10', '0.1'], ['1/5', '0.2'], ['3/10', '0.3'], ['1/100', '0.01'], ['2/5', '0.4']]},
+   {s:'ela', t:'Synonyms', a:'Word', b:'Means the same', p:[['big', 'large'], ['quick', 'fast'], ['begin', 'start'], ['shut', 'close'], ['tiny', 'small'], ['smart', 'clever'], ['scared', 'afraid'], ['yell', 'shout']]},
+   {s:'ela', t:'Prefixes', a:'Prefix', b:'Meaning', p:[['un-', 'not'], ['re-', 'again'], ['pre-', 'before'], ['mis-', 'wrongly'], ['dis-', 'opposite of'], ['sub-', 'under'], ['tri-', 'three']]},
+   {s:'sci', t:'Planets', a:'Planet', b:'Fact', p:[['Mercury', 'closest to the Sun'], ['Venus', 'hottest planet'], ['Earth', 'has liquid oceans'], ['Mars', 'the Red Planet'], ['Jupiter', 'largest planet'], ['Saturn', 'famous bright rings']]},
+   {s:'sci', t:'States of water', a:'Change', b:'Name', p:[['solid to liquid', 'melting'], ['liquid to solid', 'freezing'], ['liquid to gas', 'evaporation'], ['gas to liquid', 'condensation'], ['water falling from clouds', 'precipitation']]},
+   {s:'soc', t:'Branches of government', a:'Branch', b:'Job', p:[['legislative', 'makes laws'], ['executive', 'carries out laws'], ['judicial', 'interprets laws'], ['Congress', 'legislative branch'], ['President', 'executive branch'], ['Supreme Court', 'judicial branch']]},
+   {s:'soc', t:'Explorers', a:'Explorer', b:'Known for', p:[['Christopher Columbus', 'reached the Caribbean in 1492'], ['Ferdinand Magellan', 'expedition first to sail around the world'], ['Lewis and Clark', 'explored the Louisiana Purchase'], ['Sacagawea', 'guided Lewis and Clark'], ['Neil Armstrong', 'first person on the Moon']]}],
+  /* ---------- 6-8 ---------- */
+  [{s:'math', t:'Percents', a:'Fraction', b:'Percent', p:[['1/2', '50%'], ['1/4', '25%'], ['3/4', '75%'], ['1/5', '20%'], ['1/10', '10%'], ['2/5', '40%'], ['1/8', '12.5%'], ['3/5', '60%']]},
+   {s:'math', t:'Squares and roots', a:'Square root', b:'Value', p:[['√16', '4'], ['√25', '5'], ['√49', '7'], ['√64', '8'], ['√81', '9'], ['√100', '10'], ['√144', '12'], ['√36', '6']]},
+   {s:'ela', t:'Greek and Latin roots', a:'Root', b:'Meaning', p:[['bio', 'life'], ['geo', 'earth'], ['graph', 'write'], ['tele', 'far'], ['phon', 'sound'], ['aud', 'hear'], ['vis', 'see'], ['dict', 'say']]},
+   {s:'ela', t:'Figurative language', a:'Example', b:'Type', p:[['as fast as lightning', 'simile'], ['The classroom was a zoo.', 'metaphor'], ['The leaves danced.', 'personification'], ['buzz, sizzle, pop', 'onomatopoeia'], ['I\'m so hungry I could eat a horse.', 'hyperbole'], ['Sally sells seashells', 'alliteration']]},
+   {s:'sci', t:'Cell parts', a:'Organelle', b:'Job', p:[['nucleus', 'holds DNA, controls the cell'], ['mitochondria', 'releases energy from food'], ['cell membrane', 'controls what enters and leaves'], ['chloroplast', 'makes food from sunlight'], ['ribosome', 'makes proteins'], ['cell wall', 'supports a plant cell']]},
+   {s:'sci', t:'Element symbols', a:'Element', b:'Symbol', p:[['hydrogen', 'H'], ['oxygen', 'O'], ['carbon', 'C'], ['sodium', 'Na'], ['iron', 'Fe'], ['gold', 'Au'], ['silver', 'Ag'], ['potassium', 'K']]},
+   {s:'soc', t:'State capitals', a:'State', b:'Capital', p:[['Mississippi', 'Jackson'], ['Texas', 'Austin'], ['California', 'Sacramento'], ['New York', 'Albany'], ['Florida', 'Tallahassee'], ['Georgia', 'Atlanta'], ['Illinois', 'Springfield'], ['Louisiana', 'Baton Rouge'], ['Alabama', 'Montgomery'], ['Ohio', 'Columbus']]},
+   {s:'soc', t:'Founding documents', a:'Document', b:'What it did', p:[['Declaration of Independence', 'announced the colonies\' break from Britain (1776)'], ['Articles of Confederation', 'first plan of U.S. government'], ['U.S. Constitution', 'set up the federal government (1787)'], ['Bill of Rights', 'first ten amendments'], ['Emancipation Proclamation', 'declared enslaved people in Confederate states free (1863)']]}],
+  /* ---------- 9-12 ---------- */
+  [{s:'math', t:'Solve for x', a:'Equation', b:'x', gen(){ const p = [], seen = new Set(); while (p.length < 6) { const x = KR(-9, 12), a = KR(2, 9), b = KR(-15, 15); if (seen.has(x)) continue; seen.add(x); p.push([`${a}x ${b < 0 ? '−' : '+'} ${Math.abs(b)} = ${kNeg(a * x + b)}`, kNeg(x)]); } return p; }},
+   {s:'math', t:'Function families', a:'Equation', b:'Family', p:[['y = 2x + 1', 'linear'], ['y = x²', 'quadratic'], ['y = 2^x', 'exponential'], ['y = |x|', 'absolute value'], ['y = √x', 'square root'], ['y = 1/x', 'rational'], ['y = log x', 'logarithmic']]},
+   {s:'ela', t:'Rhetorical appeals and devices', a:'Term', b:'Meaning', p:[['ethos', 'appeal to credibility'], ['pathos', 'appeal to emotion'], ['logos', 'appeal to logic'], ['irony', 'the opposite of what is expected'], ['allusion', 'reference to a known work or event'], ['foreshadowing', 'hint of what comes later']]},
+   {s:'sci', t:'Element symbols', a:'Element', b:'Symbol', p:[['lead', 'Pb'], ['copper', 'Cu'], ['mercury', 'Hg'], ['tin', 'Sn'], ['chlorine', 'Cl'], ['calcium', 'Ca'], ['helium', 'He'], ['nitrogen', 'N'], ['potassium', 'K']]},
+   {s:'sci', t:'Physics formulas', a:'Quantity', b:'Formula', p:[['force', 'F = ma'], ['speed', 'v = d/t'], ['momentum', 'p = mv'], ['weight', 'W = mg'], ['density', 'ρ = m/V'], ['work', 'W = Fd'], ['Ohm\'s law', 'V = IR']]},
+   {s:'soc', t:'Amendments', a:'Amendment', b:'What it does', p:[['1st', 'speech, religion, press, assembly, petition'], ['2nd', 'right to bear arms'], ['4th', 'no unreasonable searches'], ['5th', 'no self-incrimination; due process'], ['13th', 'abolished slavery'], ['14th', 'citizenship; equal protection'], ['19th', 'women\'s right to vote'], ['26th', 'voting age 18']]},
+   {s:'soc', t:'Landmark Supreme Court cases', a:'Case', b:'Decided', p:[['Marbury v. Madison (1803)', 'judicial review'], ['Brown v. Board of Education (1954)', 'school segregation unconstitutional'], ['Miranda v. Arizona (1966)', 'police must state your rights'], ['Gideon v. Wainwright (1963)', 'right to a lawyer in criminal cases'], ['Tinker v. Des Moines (1969)', 'students keep free speech at school']]},
+   {s:'soc', t:'Economics terms', a:'Term', b:'Meaning', p:[['supply', 'how much producers offer'], ['demand', 'how much buyers want'], ['inflation', 'rising general prices'], ['GDP', 'value of all goods and services produced'], ['opportunity cost', 'the next best choice given up'], ['scarcity', 'limited resources, unlimited wants']]}]
+];
+
+/* ===================== K-12 learning games (k12games.js) =====================
+   Five games that adapt to the learner's grade, so kids practice without it feeling like a test:
+     Math Facts Race (beat the clock, or play with no clock), Spelling Bee (hear it, spell it),
+     Word Builder (letter tiles), Sort It! (tap everything that fits a rule: math, English, science,
+     social studies) and Memory Match (flip cards to find pairs).
+   Routes: #k12games (all games for the chosen grade) and #k12play/<game>-<grade>.
+   Best scores per learner in S.k12.p[who].gm['<game>:<grade>']. One log() line per finished game.
+   No chat, no ads, nothing sent anywhere: safe for under-13 learners. Content: k12spell.js, k12gamedata.js. */
+const K12_GAMES = [
+  {id:'race', t:'Math Facts Race', e:'🏎️', s:'math', d:'Answer math facts as fast as you can. Every right answer moves your car toward the finish line.'},
+  {id:'bee', t:'Spelling Bee', e:'🐝', s:'ela', d:'Hear a word and a sentence, then spell the word. Two tries for each word.'},
+  {id:'build', t:'Word Builder', e:'🔤', s:'ela', d:'Tap the letter tiles in the right order to build the missing word.'},
+  {id:'sort', t:'Sort It!', e:'🧺', s:'all', d:'Tap everything that fits the rule: numbers, words, animals, planets, places and more.'},
+  {id:'match', t:'Memory Match', e:'🃏', s:'all', d:'Flip two cards at a time to find the pairs. Use as few flips as you can.'}
+];
+let KG = null, KG_T = null;
+NAV.push(['k12games', 'Learning games (K-12)']);
+const k12gStop = () => { if (KG_T) { clearInterval(KG_T); KG_T = null; } };
+const k12gRec = (id, g) => k12P().gm && k12P().gm[id + ':' + g] || null;
+
+/* ---------- Math Facts Race: one fact for the grade ---------- */
+function k12gFact(g){
+  const n = g === 'K' ? 0 : +g, R = KR;
+  if (n === 0) { const a = R(0, 5), b = R(0, 5); return {q:`${a} + ${b}`, a:a + b}; }
+  if (n === 1) { if (Math.random() < .55) { const a = R(0, 10), b = R(0, 10); return {q:`${a} + ${b}`, a:a + b}; } const a = R(5, 20), b = R(0, Math.min(10, a)); return {q:`${a} − ${b}`, a:a - b}; }
+  if (n === 2) { if (Math.random() < .5) { const a = R(10, 60), b = R(2, 39); return {q:`${a} + ${b}`, a:a + b}; } const a = R(20, 99), b = R(2, a - 5); return {q:`${a} − ${b}`, a:a - b}; }
+  if (n === 3) { const a = R(0, 10), b = R(1, 10); return Math.random() < .6 ? {q:`${a} × ${b}`, a:a * b} : {q:`${a * b} ÷ ${b}`, a:a}; }
+  if (n === 4) { const a = R(2, 12), b = R(2, 12); return Math.random() < .6 ? {q:`${a} × ${b}`, a:a * b} : {q:`${a * b} ÷ ${b}`, a:a}; }
+  if (n === 5) { const k = R(0, 3); if (k === 0) { const a = R(11, 25), b = R(2, 9); return {q:`${a} × ${b}`, a:a * b}; } if (k === 1) { const a = R(2, 99), t = KP([10, 100]); return {q:`${a} × ${t}`, a:a * t}; }
+    const a = R(2, 12), b = R(2, 12); return {q:`${a * b} ÷ ${a}`, a:b}; }
+  if (n === 6) { const k = R(0, 2); if (k === 0) { const a = R(-12, 12), b = R(-12, 12); return {q:`${kNeg(a)} + ${kPar(b)}`, a:a + b}; } if (k === 1) { const a = R(2, 12); return {q:`${a}²`, a:a * a}; }
+    const a = R(-12, 12), b = R(-12, 12); return {q:`${kNeg(a)} − ${kPar(b)}`, a:a - b}; }
+  if (n === 7) { const k = R(0, 2); if (k === 0) { const a = R(-10, 10), b = R(-10, 10); return {q:`${kNeg(a)} × ${kPar(b)}`, a:a * b}; } if (k === 1) { const b = R(-9, 9) || 3, c = R(-9, 9); return {q:`${kNeg(b * c)} ÷ ${kPar(b)}`, a:c}; }
+    const p = KP([10, 20, 25, 50, 75]), base = KP([20, 40, 60, 80, 100, 120, 200]); return {q:`${p}% of ${base}`, a:p * base / 100}; }
+  if (n === 8) { const k = R(0, 2); if (k === 0) { const a = R(1, 15); return {q:`√${a * a}`, a}; } if (k === 1) { const a = R(1, 5); return {q:`${a}³`, a:a * a * a}; }
+    const x = R(-10, 15), b = R(-12, 12) || 4; return {q:`x ${b < 0 ? '−' : '+'} ${Math.abs(b)} = ${kNeg(x + b)}, x =`, a:x}; }
+  if (n === 9) { const x = R(-10, 10), a = R(2, 9), b = R(-15, 15); return {q:`${a}x ${b < 0 ? '−' : '+'} ${Math.abs(b)} = ${kNeg(a * x + b)}, x =`, a:x}; }
+  if (n === 10) { const k = R(0, 2); if (k === 0) { const x = R(10, 170); return {q:`Supplement of ${x}°`, a:180 - x}; } if (k === 1) { const x = R(5, 85); return {q:`Complement of ${x}°`, a:90 - x}; }
+    const [a, b, c] = KP([[3, 4, 5], [6, 8, 10], [5, 12, 13], [8, 15, 17], [9, 12, 15], [7, 24, 25]]); return {q:`Legs ${a} and ${b}: hypotenuse =`, a:c}; }
+  if (n === 11) { const k = R(0, 2); if (k === 0) { const e = R(0, 8); return {q:`log₂ ${2 ** e}`, a:e}; } if (k === 1) { const e = R(0, 6); return {q:`log ${kN(10 ** e)}`, a:e}; }
+    const x = R(-6, 6), a = R(1, 3), c = R(-9, 9); return {q:`f(x) = ${a === 1 ? '' : a}x² ${c < 0 ? '−' : '+'} ${Math.abs(c)}. f(${kNeg(x)}) =`, a:a * x * x + c}; }
+  const k = R(0, 2); if (k === 0) { const m = R(3, 7); return {q:`${m}!`, a:[1, 1, 2, 6, 24, 120, 720, 5040][m]}; }
+  if (k === 1) { const nn = R(4, 8), r = R(1, 3); let c = 1; for (let i = 0; i < r; i++) c = c * (nn - i) / (i + 1); return {q:`${nn}C${r}`, a:c}; }
+  const a = R(2, 9), b = R(1, 9); return {q:`Sum of the arithmetic series ${a} + ${a + b} + ${a + 2 * b} + ${a + 3 * b}`, a:4 * a + 6 * b};
+}
+
+/* ---------- Start a game ---------- */
+function k12gNew(id, g, opt){
+  k12gStop(); opt = opt || {};
+  const G = {id, g, key:id + '-' + g, opt, score:0, step:0, log:[], fb:'', done:false, t0:Date.now()};
+  if (id === 'race') { G.goal = 20; G.clock = opt.clock !== false; G.secs = 60; G.q = k12gFact(g); G.miss = 0; G.typed = ''; }
+  if (id === 'bee' || id === 'build') { G.words = KSH(k12SpellList(g)).slice(0, id === 'bee' ? 10 : 8); G.i = 0; G.miss = 0; G.typed = ''; G.got = []; G.used = []; if (id === 'build') G.tiles = k12gTiles(G.words[0].w); }
+  if (id === 'sort') { const band = K12_SORT[k12Band(g)], pool = band.filter(r => !opt.s || opt.s === 'all' || r.s === opt.s); G.rules = KSH(pool.length ? pool : band).slice(0, 4); G.i = 0; k12gSortRound(G); }
+  if (id === 'match') { const band = K12_MATCH[k12Band(g)], pool = band.filter(r => !opt.s || opt.s === 'all' || r.s === opt.s), set = KP(pool.length ? pool : band);
+    const pairs = KSH(set.gen ? set.gen() : set.p).slice(0, 6); G.set = set; G.cards = KSH(pairs.flatMap((p, k) => [{t:p[0], k, side:'a'}, {t:p[1], k, side:'b'}])); G.open = []; G.found = new Set(); G.moves = 0; }
+  return G;
+}
+const k12gTiles = w => { const L = w.split(''); let t; let n = 0; do { t = KSH(L); } while (t.join('') === w && L.length > 1 && new Set(L).size > 1 && n++ < 20); return t; };
+function k12gSortRound(G){ const r = G.rules[G.i]; let d = r.gen ? r.gen() : {yes:r.yes, no:r.no}; for (let t = 0; r.gen && !d.yes.length && t < 10; t++) d = r.gen();
+  const yes = KSH([...new Set(d.yes.map(String))]).slice(0, 5), no = KSH([...new Set(d.no.map(String))].filter(x => !yes.includes(x))).slice(0, 12 - yes.length);
+  G.rule = r; G.items = KSH(yes.map(t => ({t, ok:true})).concat(no.map(t => ({t, ok:false})))); G.sel = new Set(); G.checked = false; }
+
+/* ---------- Screens ---------- */
+const k12gCard = (gm, g) => { const r = k12gRec(gm.id, g);
+  return `<a class="k12g-card" href="#k12play/${gm.id}-${g}"><span class="k12g-emo" aria-hidden="true">${gm.e}</span><b>${esc(gm.t)}</b><small class="muted">${esc(gm.d)}</small>${r ? `<small class="k12g-best">Best: ${esc(k12gBestText(gm.id, r))}</small>` : ''}</a>`; };
+const k12gBestText = (id, r) => id === 'match' ? `${r.best} flips` : id === 'race' ? `${r.best} facts` : `${r.best} points`;
+function k12GamesBand(g){ return `<div class="k12g-grid">${K12_GAMES.map(gm => k12gCard(gm, g)).join('')}</div>`; }
+V.k12games = () => { const g = k12Grade() || '3', nm = k12WhoName(k12Who());
+  return `<div class="k12" data-ct>${k12Back('#k12', 'K-12 Practice')}
+  <header class="pagehead"><h1 tabindex="-1">🎮 Learning games</h1><p class="lead muted">Games that change with each grade. Play for fun, and the practice happens along the way.${nm ? ` Playing as <b>${esc(nm)}</b>.` : ''}</p></header>
+  <section class="band"><h2 class="h3">${esc(k12GName(g))}</h2><p class="small muted">Change the grade on the <a href="#k12">K-12 Practice</a> page, or pick a grade here:</p>
+    <div class="k12-grades" role="group" aria-label="Grade">${K12_GRADES.map(x => `<button class="k12-grade sm${x === g ? ' on' : ''}" data-act="k12Grade" data-g="${x}" aria-pressed="${x === g}" aria-label="${k12GName(x)}"><b>${k12Short(x)}</b></button>`).join('')}</div>
+    ${k12GamesBand(g)}</section></div>`;
+};
+PV.k12play = arg => {
+  const m = /^(race|bee|build|sort|match)-(K|[1-9]|1[0-2])$/.exec(String(arg)); if (!m) return V.notFound('k12play/' + arg);
+  const gm = K12_GAMES.find(x => x.id === m[1]), g = m[2];
+  if (!KG || KG.key !== arg) { k12gStop(); KG = {key:arg, id:gm.id, g, intro:true, opt:{s:'all', clock:true}}; }
+  const head = `<div class="k12 k12g" data-ct>${k12Back('#k12games', 'Learning games')}`;
+  if (KG.intro) return `${head}<section class="band k12g-intro"><div class="k12g-big" aria-hidden="true">${gm.e}</div><h1 tabindex="-1">${esc(gm.t)}</h1><p class="lead">${esc(gm.d)}</p><p class="muted">${esc(k12GName(g))}${k12WhoName(k12Who()) ? ` · ${esc(k12WhoName(k12Who()))}` : ''}</p>
+    ${gm.id === 'race' ? `<div class="k12-who" role="radiogroup" aria-label="Clock"><span class="small muted">Clock:</span>${[[true, '60 seconds'], [false, 'No clock (20 facts)']].map(([v, t]) => `<button class="k12-pill${KG.opt.clock === v ? ' on' : ''}" role="radio" aria-checked="${KG.opt.clock === v}" data-act="k12gOpt" data-k="clock" data-v="${v}">${t}</button>`).join('')}</div>` : ''}
+    ${gm.s === 'all' ? `<div class="k12-who" role="radiogroup" aria-label="Subject"><span class="small muted">Subject:</span>${[['all', 'Mix it up']].concat(Object.entries(K12_SUBJ)).map(([v, t]) => `<button class="k12-pill${KG.opt.s === v ? ' on' : ''}" role="radio" aria-checked="${KG.opt.s === v}" data-act="k12gOpt" data-k="s" data-v="${v}">${esc(t)}</button>`).join('')}</div>` : ''}
+    ${gm.id === 'bee' && !(typeof soundOn === 'function' && soundOn()) ? `<p class="note small">Spelling Bee reads words aloud. Turn on sound with the speaker button at the top. Without sound you can still play using the sentence clues.</p>` : ''}
+    <div class="row"><button class="btn st-big" data-act="k12gPlay">${ico('play')}<span>Play</span></button></div>
+    ${k12gRec(gm.id, g) ? `<p class="small muted">Your best: ${esc(k12gBestText(gm.id, k12gRec(gm.id, g)))}</p>` : ''}</section></div>`;
+  if (KG.done) return head + k12gEnd(gm) + '</div>';
+  return head + `<section class="band k12g-play" aria-label="${esc(gm.t)}">` + ({race:k12gRace, bee:k12gBee, build:k12gBuild, sort:k12gSort, match:k12gMatch})[gm.id](gm) + '</section></div>';
+};
+A.k12gOpt = b => { if (!KG) return; KG.opt[b.dataset.k] = b.dataset.k === 'clock' ? b.dataset.v === 'true' : b.dataset.v; redraw(); };
+A.k12gPlay = () => { if (!KG) return; const key = KG.key, opt = KG.opt; KG = k12gNew(KG.id, KG.g, opt); KG.key = key;
+  if (KG.id === 'race' && KG.clock) { KG.end = Date.now() + KG.secs * 1000; KG_T = setInterval(k12gTick, 250); }
+  redraw(); k12gFocus(); if (KG.id === 'bee') k12gSayWord(); };
+A.k12gAgain = () => { if (!KG) return; KG.intro = true; KG.done = false; A.k12gPlay(); };
+const k12gFocus = () => setTimeout(() => { const i = $('#k12gIn') || $('#main .k12g-play h2'); if (i) { if (i.tagName === 'H2') i.setAttribute('tabindex', '-1'); i.focus({preventScroll:true}); } }, 30);
+const k12gFb = (t, cls) => `<p class="k12g-fb ${cls || ''}" role="status" aria-live="polite">${t || '&nbsp;'}</p>`;
+
+/* Race */
+function k12gTick(){
+  if (!KG || KG.id !== 'race' || KG.done || !location.hash.startsWith('#k12play/')) { k12gStop(); return; }
+  const left = Math.max(0, Math.ceil((KG.end - Date.now()) / 1000)), c = $('#k12gClock'); if (c) c.textContent = left + 's';
+  if (left <= 0) k12gFinish();
+}
+function k12gRace(){
+  const G = KG, pct = Math.min(100, Math.round(100 * G.score / G.goal));
+  return `<div class="row k12g-top"><span class="k12g-chip">${G.score} ${G.score === 1 ? 'fact' : 'facts'}</span>${G.clock ? `<span class="k12g-chip clock" aria-label="Seconds left"><span id="k12gClock">${Math.max(0, Math.ceil((G.end - Date.now()) / 1000))}s</span></span>` : `<span class="k12g-chip">${G.score} of ${G.goal}</span>`}</div>
+    <div class="k12g-track" aria-hidden="true"><span class="k12g-car" style="left:calc(${pct}% - ${pct * .36}px)">🏎️</span><span class="k12g-flag">🏁</span></div>
+    <h2 class="k12g-fact">${esc(G.q.q)}${/=$/.test(G.q.q) ? '' : ' ='} <span class="k12g-q">?</span></h2>
+    <form class="row k12g-ans" data-k12g="race"><label class="sr" for="k12gIn">Your answer</label><input id="k12gIn" name="v" inputmode="numeric" autocomplete="off" maxlength="8" value="${esc(G.typed)}"><button class="btn">Go</button></form>
+    <div class="k12g-pad" aria-label="Number pad">${['7', '8', '9', '4', '5', '6', '1', '2', '3', '−', '0', '⌫'].map(k => `<button type="button" class="k12g-key" data-act="k12gKey" data-k="${k}" aria-label="${k === '⌫' ? 'Delete' : k === '−' ? 'Minus' : k}">${k}</button>`).join('')}</div>
+    ${k12gFb(G.fb, G.fbc)}`;
+}
+A.k12gKey = b => { const i = $('#k12gIn'); if (!i || !KG) return; const k = b.dataset.k; i.value = k === '⌫' ? i.value.slice(0, -1) : i.value + k; KG.typed = i.value; i.focus(); };
+function k12gRaceAnswer(v){
+  const G = KG, ok = k12Val(v) === G.q.a;
+  if (ok) { G.score++; G.log.push([G.q.q, G.q.a, true]); G.fb = KP(['Zoom!', 'Correct!', 'Nice!', 'Yes!']); G.fbc = 'good'; G.miss = 0; G.q = k12gFact(G.g); }
+  else if (G.miss === 0) { G.miss = 1; G.fb = 'Not quite. Try again!'; G.fbc = 'bad'; }
+  else { G.log.push([G.q.q, G.q.a, false]); G.fb = `${esc(G.q.q)} = ${kNeg(G.q.a)}. Next one!`; G.fbc = 'bad'; G.miss = 0; G.q = k12gFact(G.g); }
+  G.typed = ''; if (!G.clock && G.score >= G.goal) { k12gFinish(); return; }
+  redraw(); const i = $('#k12gIn'); if (i) { i.value = ''; i.focus(); }
+}
+
+/* Spelling Bee */
+const k12gSayWord = () => { const G = KG; if (!G || G.id !== 'bee' || G.done || !(typeof soundOn === 'function' && soundOn())) return; const w = G.words[G.i]; k12Say(`${w.w}. ${w.sen} ${w.w}.`); };
+A.k12gHear = () => { const G = KG; if (!G) return; const w = G.words[G.i]; if (G.id === 'bee') k12Say(`${w.w}. ${w.sen} ${w.w}.`); else k12Say(w.sen); };
+function k12gBee(){
+  const G = KG, w = G.words[G.i], showAns = G.reveal;
+  return `<div class="row k12g-top"><span class="k12g-chip">Word ${G.i + 1} of ${G.words.length}</span><span class="k12g-chip">${G.score} points</span></div>
+    <div class="row k12g-hearrow"><button class="btn" data-act="k12gHear">${ico('speaker')} Hear the word</button></div>
+    <p class="k12g-clue">${w.emo ? `<span class="k12g-emo2" aria-hidden="true">${w.emo}</span> ` : ''}${esc(k12Blank(w.sen, w.w))}</p>
+    ${G.miss ? `<p class="small muted">Hint: it has ${w.w.length} letters and starts with <b>${esc(w.w[0])}</b>.</p>` : ''}
+    ${showAns ? `<p class="k12g-reveal">The word is <b>${w.w.split('').map(c => `<span>${esc(c)}</span>`).join('')}</b></p><div class="row"><button class="btn" data-act="k12gNextWord" id="k12gNext">${G.i + 1 >= G.words.length ? 'See my score' : 'Next word'}</button></div>`
+      : `<form class="row k12g-ans" data-k12g="bee"><label class="sr" for="k12gIn">Spell the word</label><input id="k12gIn" name="v" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="30" value="${esc(G.typed)}"><button class="btn">Check</button></form>`}
+    ${k12gFb(G.fb, G.fbc)}`;
+}
+const k12gSame = (a, b) => String(a).trim().toLowerCase().replace(/[’‘]/g, '\'') === String(b).trim().toLowerCase();
+function k12gBeeAnswer(v){
+  const G = KG, w = G.words[G.i];
+  if (k12gSame(v, w.w)) { G.score += G.miss ? 1 : 2; G.log.push([w.w, w.w, true]); G.fb = G.miss ? 'You got it on the second try! +1' : KP(['Perfect spelling! +2', 'Buzz-tastic! +2', 'Correct! +2']); G.fbc = 'good'; G.reveal = true; }
+  else if (!G.miss) { G.miss = 1; G.fb = 'Not quite. Listen again and try once more.'; G.fbc = 'bad'; }
+  else { G.log.push([w.w, v, false]); G.fb = `Good try. You wrote "${esc(v)}".`; G.fbc = 'bad'; G.reveal = true; }
+  G.typed = ''; redraw(); setTimeout(() => { const n = $('#k12gNext') || $('#k12gIn'); if (n) n.focus(); }, 30);
+}
+A.k12gNextWord = () => { const G = KG; if (!G) return; G.i++; G.miss = 0; G.reveal = false; G.fb = ''; G.got = []; G.used = [];
+  if (G.i >= G.words.length) { k12gFinish(); return; }
+  if (G.id === 'build') G.tiles = k12gTiles(G.words[G.i].w);
+  redraw(); k12gFocus(); if (G.id === 'bee') k12gSayWord(); };
+
+/* Word Builder */
+function k12gBuild(){
+  const G = KG, w = G.words[G.i];
+  return `<div class="row k12g-top"><span class="k12g-chip">Word ${G.i + 1} of ${G.words.length}</span><span class="k12g-chip">${G.score} points</span></div>
+    <h2 class="k12g-clue">${w.emo ? `<span class="k12g-emo2" aria-hidden="true">${w.emo}</span> ` : ''}${esc(k12Blank(w.sen, w.w))}</h2>
+    <div class="row k12g-hearrow"><button class="btn sm quiet" data-act="k12gHear">${ico('speaker')} Hear the sentence</button></div>
+    <div class="k12g-slots" aria-label="Your word">${w.w.split('').map((c, k) => G.got[k] != null ? `<button class="k12g-slot full" data-act="k12gUntile" data-k="${k}" aria-label="Remove ${esc(G.got[k])}" ${G.reveal ? 'disabled' : ''}>${esc(G.got[k])}</button>` : `<span class="k12g-slot" aria-hidden="true"></span>`).join('')}</div>
+    ${G.reveal ? `<p class="k12g-reveal">The word is <b>${esc(w.w)}</b></p><div class="row"><button class="btn" data-act="k12gNextWord" id="k12gNext">${G.i + 1 >= G.words.length ? 'See my score' : 'Next word'}</button></div>`
+      : `<div class="k12g-tiles" aria-label="Letter tiles">${G.tiles.map((c, k) => `<button class="k12g-tile" data-act="k12gTile" data-k="${k}" ${G.used.includes(k) ? 'disabled' : ''} aria-label="Letter ${esc(c)}">${esc(c)}</button>`).join('')}</div>
+      <div class="row"><button class="btn sm quiet" data-act="k12gClear">Clear</button>${G.miss >= 2 ? `<button class="btn sm ghost" data-act="k12gShow">Show me the word</button>` : ''}</div>`}
+    ${k12gFb(G.fb, G.fbc)}<p class="tiny muted kbd">Tip: you can type the letters on a keyboard, and Backspace removes the last one.</p>`;
+}
+A.k12gTile = b => { const G = KG; if (!G || G.reveal) return; const k = +b.dataset.k; if (G.used.includes(k)) return; G.used.push(k); G.got.push(G.tiles[k]); G.fb = '';
+  const w = G.words[G.i].w; if (G.got.length === w.length) { if (G.got.join('') === w) { G.score += G.miss ? 1 : 2; G.log.push([w, w, true]); G.fb = G.miss ? 'You built it! +1' : KP(['Perfect! +2', 'Word wizard! +2', 'You built it! +2']); G.fbc = 'good'; G.reveal = true; }
+    else { G.miss++; G.fb = 'Not yet. Tap a letter to take it back, or Clear and try again.'; G.fbc = 'bad'; } }
+  redraw(); if (G.reveal) setTimeout(() => { const n = $('#k12gNext'); if (n) n.focus(); }, 30); };
+A.k12gUntile = b => { const G = KG; if (!G || G.reveal) return; const k = +b.dataset.k; G.got.splice(k, 1); G.used.splice(k, 1); G.fb = ''; redraw(); };
+A.k12gClear = () => { const G = KG; if (!G) return; G.got = []; G.used = []; G.fb = ''; redraw(); };
+A.k12gShow = () => { const G = KG; if (!G) return; const w = G.words[G.i].w; G.log.push([w, G.got.join(''), false]); G.got = w.split(''); G.reveal = true; G.fb = ''; redraw(); };
+
+/* Sort It */
+function k12gSort(){
+  const G = KG;
+  return `<div class="row k12g-top"><span class="k12g-chip">Round ${G.i + 1} of ${G.rules.length}</span><span class="k12g-chip">${G.score} points</span><span class="k12g-chip subj">${esc(K12_SUBJ[G.rule.s])}</span></div>
+    <h2 class="k12g-rule">${esc(G.rule.t)}</h2>
+    <div class="k12g-bubbles">${G.items.map((it, k) => { const on = G.sel.has(k), cls = G.checked ? (it.ok && on ? 'good' : it.ok ? 'missed' : on ? 'bad' : 'dim') : on ? 'on' : '';
+      return `<button class="k12g-bub ${cls}" data-act="k12gBub" data-k="${k}" aria-pressed="${on}" ${G.checked ? 'disabled' : ''}>${esc(it.t)}${G.checked && it.ok && !on ? ' <small>(missed)</small>' : ''}</button>`; }).join('')}</div>
+    <div class="row">${G.checked ? `<button class="btn" data-act="k12gSortNext" id="k12gNext">${G.i + 1 >= G.rules.length ? 'See my score' : 'Next round'}</button>` : `<button class="btn" data-act="k12gSortCheck">Check my picks</button>`}</div>
+    ${k12gFb(G.fb, G.fbc)}`;
+}
+A.k12gBub = b => { const G = KG; if (!G || G.checked) return; const k = +b.dataset.k; G.sel.has(k) ? G.sel.delete(k) : G.sel.add(k); redraw(); };
+A.k12gSortCheck = () => { const G = KG; if (!G || G.checked) return; let good = 0, bad = 0, miss = 0;
+  G.items.forEach((it, k) => { if (G.sel.has(k)) it.ok ? good++ : bad++; else if (it.ok) miss++; });
+  const pts = Math.max(0, good - bad); G.score += pts; G.checked = true; G.log.push([G.rule.t, `${good} right, ${bad} wrong, ${miss} missed`, !bad && !miss]);
+  G.fb = !bad && !miss ? `Perfect round! +${pts}` : `+${pts}. ${good} right${bad ? `, ${bad} did not fit` : ''}${miss ? `, ${miss} missed` : ''}.`; G.fbc = !bad && !miss ? 'good' : 'bad';
+  redraw(); setTimeout(() => { const n = $('#k12gNext'); if (n) n.focus(); }, 30); };
+A.k12gSortNext = () => { const G = KG; if (!G) return; G.i++; G.fb = ''; if (G.i >= G.rules.length) { k12gFinish(); return; } k12gSortRound(G); redraw(); k12gFocus(); };
+
+/* Memory Match */
+function k12gMatch(){
+  const G = KG;
+  return `<div class="row k12g-top"><span class="k12g-chip">${esc(G.set.t)}</span><span class="k12g-chip">${G.found.size} of ${G.cards.length / 2} pairs</span><span class="k12g-chip">${G.moves} flips</span></div>
+    <h2 class="sr">Find the pairs: ${esc(G.set.a)} and ${esc(G.set.b)}</h2>
+    <div class="k12g-cards">${G.cards.map((c, k) => { const up = G.found.has(c.k) || G.open.includes(k);
+      return `<button class="k12g-cardf ${up ? 'up' : ''} ${G.found.has(c.k) ? 'found' : ''} side-${c.side}" data-act="k12gFlip" data-k="${k}" ${G.found.has(c.k) ? 'disabled' : ''} aria-label="${up ? esc(c.t) + (G.found.has(c.k) ? ', matched' : '') : `Card ${k + 1}, face down`}"><span>${up ? esc(c.t) : '?'}</span>${up ? `<small>${esc(c.side === 'a' ? G.set.a : G.set.b)}</small>` : ''}</button>`; }).join('')}</div>
+    ${k12gFb(G.fb, G.fbc)}`;
+}
+A.k12gFlip = b => { const G = KG; if (!G) return; const k = +b.dataset.k, c = G.cards[k]; if (G.found.has(c.k) || G.open.includes(k)) return;
+  if (G.open.length === 2) G.open = [];
+  G.open.push(k); G.fb = '';
+  if (G.open.length === 2) { G.moves++; const [x, y] = G.open.map(i => G.cards[i]);
+    if (x.k === y.k) { G.found.add(x.k); G.open = []; G.fb = `Match! ${esc(x.side === 'a' ? x.t : y.t)} and ${esc(x.side === 'a' ? y.t : x.t)}.`; G.fbc = 'good'; G.log.push([x.t, y.t, true]); }
+    else { G.fb = 'Not a pair. Tap another card to keep going.'; G.fbc = ''; } }
+  if (G.found.size === G.cards.length / 2) { k12gFinish(); return; }
+  redraw(); };
+
+/* ---------- End of a game ---------- */
+function k12gFinish(){
+  const G = KG; if (!G || G.done) return; k12gStop(); G.done = true;
+  const score = G.id === 'match' ? G.moves : G.score, P = k12P(); P.gm = P.gm || {};
+  const key = G.id + ':' + G.g, r = P.gm[key], better = !r || (G.id === 'match' ? score < r.best : score > r.best);
+  P.gm[key] = {best:r ? (better ? score : r.best) : score, plays:(r ? r.plays : 0) + 1, date:new Date().toISOString()};
+  G.newBest = better && !!r;
+  const gm = K12_GAMES.find(x => x.id === G.id);
+  log(`Played ${gm.t} (${k12GName(G.g)}): ${k12gBestText(G.id, {best:score})}`); save();
+  redraw(); setTimeout(() => { const h = $('#main .k12g-end h1'); if (h) h.focus(); }, 30);
+}
+function k12gEnd(gm){
+  const G = KG, score = G.id === 'match' ? G.moves : G.score, max = G.id === 'bee' ? G.words.length * 2 : G.id === 'build' ? G.words.length * 2 : 0;
+  const stars = G.id === 'match' ? (G.moves <= 9 ? 3 : G.moves <= 13 ? 2 : 1) : G.id === 'race' ? (score >= 20 ? 3 : score >= 10 ? 2 : 1) : G.id === 'sort' ? (G.log.filter(x => x[2]).length >= 3 ? 3 : G.log.filter(x => x[2]).length >= 1 ? 2 : 1) : (score >= max * .8 ? 3 : score >= max * .5 ? 2 : 1);
+  const missed = G.log.filter(x => !x[2]);
+  return `<section class="band k12g-end"><div class="k12g-big" aria-hidden="true">${stars === 3 ? '🏆' : stars === 2 ? '🌟' : '👍'}</div>
+    <h1 tabindex="-1">${stars === 3 ? 'Amazing!' : stars === 2 ? 'Great playing!' : 'Good effort!'}</h1>
+    <p class="k12g-score">${G.id === 'match' ? `${G.found.size} pairs in ${G.moves} flips` : G.id === 'race' ? `${G.score} math facts${G.clock ? ' in 60 seconds' : ` in ${Math.round((Date.now() - G.t0) / 1000)} seconds`}` : `${G.score} points${max ? ` of ${max}` : ''}`}</p>
+    ${k12Stars(stars)}${G.newBest ? `<p class="k12g-newbest">New personal best!</p>` : ''}
+    ${missed.length && G.id !== 'match' ? `<details class="k12g-miss"><summary>Practice these again (${missed.length})</summary><ul>${missed.map(x => `<li>${G.id === 'race' ? `${esc(x[0])} = <b>${esc(kNeg(x[1]))}</b>` : G.id === 'sort' ? `${esc(x[0])}: ${esc(x[1])}` : `<b>${esc(x[0])}</b>${x[1] && x[1] !== x[0] ? ` (you wrote ${esc(x[1])})` : ''}`}</li>`).join('')}</ul></details>` : ''}
+    <div class="row"><button class="btn" data-act="k12gAgain">Play again</button><a class="btn quiet" href="#k12games">More games</a><a class="btn ghost" href="#k12">K-12 Practice</a></div></section>`;
+}
+
+/* ---------- Typing ---------- */
+document.addEventListener('submit', e => {
+  const f = e.target; if (!f.dataset || !f.dataset.k12g) return; e.preventDefault();
+  if (!KG || KG.done) return; const v = String(new FormData(f).get('v') || '').trim();
+  if (!v) { toast(KG.id === 'bee' ? 'Type the word first.' : 'Type an answer first.'); return; }
+  if (f.dataset.k12g === 'race') k12gRaceAnswer(v); else if (f.dataset.k12g === 'bee') k12gBeeAnswer(v);
+});
+document.addEventListener('input', e => { if (e.target && e.target.id === 'k12gIn' && KG) KG.typed = e.target.value; });
+document.addEventListener('keydown', e => {
+  if (!KG || KG.id !== 'build' || KG.done || KG.intro !== undefined && KG.intro || !location.hash.startsWith('#k12play/') || /INPUT|TEXTAREA|SELECT/.test(e.target.tagName) || e.ctrlKey || e.metaKey || e.altKey) return;
+  if (e.key === 'Backspace') { e.preventDefault(); if (KG.got.length) A.k12gUntile({dataset:{k:KG.got.length - 1}}); return; }
+  if (e.key.length !== 1) return; const k = KG.tiles.findIndex((c, i) => !KG.used.includes(i) && c.toLowerCase() === e.key.toLowerCase());
+  if (k >= 0) { e.preventDefault(); A.k12gTile({dataset:{k}}); }
+});
+window.addEventListener('hashchange', () => { if (!location.hash.startsWith('#k12play/')) k12gStop(); });
+/* Test hook, used by tests/run34-k12games.js only (?k12test). */
+if (/[?&]k12test\b/.test(location.search)) {
+  Object.assign(window, {k12gFact, K12_SORT, K12_MATCH, K12_SUBJ, k12SpellList, k12Blank, k12gTick});
+  Object.defineProperty(window, 'KG', {get:() => KG, set:v => { KG = v; }, configurable:true});
+  Object.defineProperty(window, 'KG_T', {get:() => KG_T, set:v => { KG_T = v; }, configurable:true});
 }
 
 /* ===================== Plans and the free trial (plans.js, plans.css) =====================
@@ -18095,7 +18517,7 @@ AFTER.push(()=>{const m=location.hash.match(/^#course-(.+)$/),c=m&&bySlug(m[1]),
 
 /* ===================== Boot ===================== */
 /* Five learner areas, then a separate instructor workspace (collapsed unless you are in it). */
-const NAVG = [['Home', ['home','enroll','schedule','coach','counselor','break','goodbye']], ['Learn', ['explore','academic','original','finance','languages','moneytools','aidfinder','pathway','mystate','homeschool','k12','professor','packs']],
+const NAVG = [['Home', ['home','enroll','schedule','coach','counselor','break','goodbye']], ['Learn', ['explore','academic','original','finance','languages','moneytools','aidfinder','pathway','mystate','homeschool','k12','k12games','professor','packs']],
   ['Practice', ['practice','games','reading','review','roadmap','tutor','insights','testday']], ['My progress', ['learning','record','portfolio','achievements','rewards','groups']],
   ['My account', ['account','plans','preferences','help','request','privacy','terms']]];
 const NAVX = ['Instructor workspace', ['instructor','studio','classkit','school']];
