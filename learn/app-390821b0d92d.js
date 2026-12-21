@@ -9887,7 +9887,7 @@ function nextStep(){
     return i + 1 < c.lessons.length ? [`Lesson complete. Next: Lesson ${i + 2}, ${c.lessons[i + 1].title}.`, `#lesson-${c.slug}-${i + 1}`, 'Next lesson'] : ['You finished the last lesson. Now test yourself with practice.', `#practice-${c.slug}`, 'Practice this course']; }
   if ((m = h.match(/^course-(.+)$/)) && bySlug(m[1])) { const c = bySlug(m[1]), n = nextLesson(c);
     if (n === null) return isDone(c) ? [`You finished every lesson. ${EXAMS[c.id] ? 'Take a full timed practice exam' : 'Take the final practice test'}, then claim your completion record.`, `#certificate-${c.slug}`, 'My completion record'] : null;
-    return [prog(c.id).started ? `Pick up where you left off: Lesson ${n + 1}, ${c.lessons[n].title}.` : 'Start with Lesson 1. Each lesson takes about 15 to 25 minutes.', `#lesson-${c.slug}-${n}`, prog(c.id).started ? 'Continue' : 'Start lesson 1']; }
+    return [prog(c.id).started ? `Pick up where you left off: Lesson ${n + 1}${c.lessons[n] ? ', ' + c.lessons[n].title : ''}.` : 'Start with Lesson 1. Each lesson takes about 15 to 25 minutes.', `#lesson-${c.slug}-${n}`, prog(c.id).started ? 'Continue' : 'Start lesson 1']; }
   if ((m = h.match(/^practice-(.+)$/))) { if (P && P.exam && !P.done) return null; if (P && P.done && P.missed.length) return ['Review the questions you missed below, then retry them. Missed questions also come back in your daily review.', null, null]; if (P && P.done) return general(); return ['Answer, then read the explanation, even when you are right.', null, null]; }
   if (/^(tutor|voicequiz|professor|cards|diagnostic|guide|completion record)-/.test(h)) return null;
   if (h === 'coach') return due ? [`Start with your ${due} review item${due === 1 ? '' : 's'}, then do today's lesson.`, '#review', 'Start review'] : general();
@@ -11439,7 +11439,7 @@ const navT = t => tx(t, ES_NAV[t] || t);
 /* Called from Boot in app.js. groups = the older five areas, kept whole under More so every link stays one click away. */
 function campusNav(groups, extra, links){
   const cur = (location.hash.slice(1).split(/[\/-]/)[0]) || 'home', inSchool = cur === 'schools';
-  const main = [['home', 'Home'], ['schools', 'Schools'], ['explore', 'Course catalog'], ['careers', 'Career finder'], ['practice', 'Practice'], ['studyhelp', 'Study help'], ['learning', 'My progress'], ['account', 'My account']];
+  const main = [['home', 'Home'], ['schools', 'Schools'], ['explore', 'Course catalog'], ['jobs', 'Jobs and careers'], ['practice', 'Practice'], ['studyhelp', 'Study help'], ['learning', 'My progress'], ['account', 'My account']];
   const a = ([k, t]) => `<a href="#${k}">${ico(I[k] ? k : k === 'account' ? 'settings' : 'home')}<span>${navT(t)}</span></a>`;
   const sub = `<div class="nav navsub${inSchool ? ' open' : ''}" aria-label="${esc(tx('Schools', 'Escuelas'))}">${SCHOOLS.map(s => `<a href="#schools/${s.id}" class="${s.tint}"><i aria-hidden="true"></i><span>${esc(schName(s))}</span></a>`).join('')}</div>`;
   const more = groups.map(([h, ks]) => `<div class="navh">${h}</div><div class="nav">${links(ks)}</div>`).join('');
@@ -20469,6 +20469,731 @@ V.studyhelp = () => _cqStudy().replace('<div class="helpgrid">', `<div class="he
 const _cqCounsel = V.counselor;
 V.counselor = () => _cqCounsel().replace('<section class="band"><form data-form="counsel"', `<p class="small">${esc(tx('Not sure what your goal is yet?', '¿Aún no sabes cuál es tu meta?'))} <a href="#careers">${esc(tx('Take the career path quiz first.', 'Haz primero el cuestionario de camino profesional.'))}</a></p><section class="band"><form data-form="counsel"`);
 
+/* ---------- McLearn Job Center (added 2026-12-21) ----------
+   #jobs        Job Center home: your job profile, your best job matches and where to find openings
+   #jobsearch   Search any job: one search, sent to every free public job service and the big job boards
+   #careermatch Career match score: a 36-statement interest profile (six Holland interest areas) that scores
+                how compatible each job is with you, using your interests, your McLearn courses and your training
+   #jobtracker  My applications: saved jobs, applied, interview, offer, with a weekly goal
+   #jobsfor/<course id>  Jobs a course can lead to, with ready-made searches (linked from every course page)
+   McLearn never collects job listings or applications. Each search opens the official site in a new tab with
+   the words filled in where the site supports it (USAJOBS, Indeed, LinkedIn, Google, ZipRecruiter); for public
+   sites whose search address McLearn could not confirm (CareerOneStop, Apprenticeship.gov, state job banks) the
+   page copies the search words so the learner can paste them. Everything stays in the learner's saved progress.
+   Edit freely: JB_JOBS (jobs, interest codes, typical entry education and training, related courses),
+   JB_EXTRA (extra jobs for a course), JB_SERVICES (free public job services). Interest codes are McLearn's
+   estimates from the Holland interest areas; O*NET has the official ones. */
+I.jobs = '<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/>';
+I.jobsearch = '<circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/>';
+I.careermatch = '<path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/>';
+I.jobtracker = '<path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9"/>';
+NAV.push(['jobs', 'Job Center'], ['jobsearch', 'Search any job'], ['careermatch', 'Career match score'], ['jobtracker', 'My job applications']);
+if (typeof ES_NAV === 'object') Object.assign(ES_NAV, {'Job Center':'Centro de empleo', 'Search any job':'Buscar cualquier empleo', 'Career match score':'Puntaje de compatibilidad profesional', 'My job applications':'Mis solicitudes de empleo', 'Jobs and careers':'Empleos y carreras'});
+
+const JB_CHECKED = '2026-12-21';
+/* Extra career fields for jobs the career quiz does not cover. Labels for the quiz's own fields come from CQ_FIELDS. */
+const JB_FIELDS = {office:['Office, sales and customer service', 'Oficina, ventas y atención al cliente'], money:['Banking, accounting and finance', 'Banca, contabilidad y finanzas'],
+  community:['Community, ministry and human services', 'Comunidad, ministerio y servicios humanos'], language:['Languages and interpreting', 'Idiomas e interpretación'], transport:['Driving and transportation', 'Conducción y transporte']};
+const jbField = f => (typeof CQ_FIELDS === 'object' && CQ_FIELDS[f]) ? cqT(CQ_FIELDS[f].n) : JB_FIELDS[f] ? tx(JB_FIELDS[f][0], JB_FIELDS[f][1]) : f;
+/* [id, title, field, interest code, entry education 0-5, training time 0-3, related course ids, flags]
+   Education: 0 none, 1 high school or GED, 2 certificate or short program, 3 associate degree, 4 bachelor's, 5 master's.
+   Training: 0 weeks to months, 1 about 6-12 months, 2 about 1-2 years, 3 several years (apprenticeship or degree).
+   Flags: g = often a government employer, a = apprenticeships common, e = good first job. */
+const JB_JOBS = [
+  ['electrician', 'Electrician (apprentice to journeyworker)', 'electrical', 'RIC', 1, 3, ['electrician', 'jobsite_safety', 'workkeys'], 'a'],
+  ['elec_helper', 'Electrician helper', 'electrical', 'RCI', 1, 0, ['electrician', 'jobsite_safety'], 'e'],
+  ['plumber', 'Plumber (apprentice to journeyworker)', 'plumbing', 'RCI', 1, 3, ['plumbing', 'jobsite_safety', 'workkeys'], 'a'],
+  ['plumb_helper', 'Plumber helper', 'plumbing', 'RCI', 1, 0, ['plumbing', 'jobsite_safety'], 'e'],
+  ['hvac', 'HVAC technician', 'hvac', 'RCI', 2, 1, ['hvac', 'jobsite_safety', 'workkeys'], 'a'],
+  ['carpenter', 'Carpenter', 'construction', 'RCI', 1, 2, ['carpentry', 'jobsite_safety'], 'a'],
+  ['laborer', 'Construction laborer', 'construction', 'RCE', 1, 0, ['jobsite_safety', 'carpentry', 'workkeys'], 'e'],
+  ['welder', 'Welder', 'welding', 'RCI', 2, 1, ['welding', 'jobsite_safety'], 'a'],
+  ['ind_maint', 'Industrial maintenance technician', 'industrial', 'RIC', 2, 1, ['industrial', 'jobsite_safety', 'workkeys', 'electrician'], 'a'],
+  ['production', 'Manufacturing production technician', 'industrial', 'RCE', 1, 0, ['industrial', 'workkeys', 'jobsite_safety'], 'e'],
+  ['auto_tech', 'Automotive service technician', 'automotive', 'RIC', 2, 1, ['automotive', 'workkeys'], 'a'],
+  ['diesel', 'Diesel and heavy equipment mechanic', 'automotive', 'RIC', 2, 1, ['automotive', 'industrial'], 'a'],
+  ['cdl', 'Truck driver (CDL)', 'transport', 'RCE', 1, 0, ['workkeys', 'jobsite_safety', 'civil_service'], 'e'],
+  ['water_op', 'Water or wastewater treatment operator', 'utility', 'RCI', 1, 1, ['utility', 'jobsite_safety', 'civil_service'], 'g'],
+  ['lineworker', 'Electrical lineworker', 'utility', 'RCE', 1, 2, ['utility', 'electrician', 'jobsite_safety'], 'a'],
+  ['safety_tech', 'Safety coordinator or technician', 'safety', 'ICR', 2, 1, ['jobsite_safety', 'workkeys', 'management'], ''],
+  ['cna', 'Certified nursing assistant (CNA)', 'healthcare', 'SRC', 2, 0, ['cna', 'medterm', 'patient_safety', 'long_term_care', 'bloodborne', 'patient_rights'], 'e'],
+  ['home_health', 'Home health or personal care aide', 'healthcare', 'SRC', 1, 0, ['home_health', 'long_term_care', 'cna', 'patient_rights'], 'e'],
+  ['lpn', 'Licensed practical nurse (LPN/LVN)', 'healthcare', 'SRC', 2, 1, ['lpn', 'medterm', 'cna', 'patient_safety'], ''],
+  ['rn', 'Registered nurse (RN)', 'healthcare', 'SIC', 3, 2, ['rn', 'adn', 'bsn', 'rn_bsn', 'medterm', 'patient_safety'], 'g'],
+  ['med_asst', 'Medical assistant', 'healthcare', 'SCR', 2, 1, ['medical_assistant', 'medterm', 'health_admin', 'ekg', 'phlebotomy', 'hipaa'], ''],
+  ['phleb', 'Phlebotomist', 'healthcare', 'RSC', 2, 0, ['phlebotomy', 'bloodborne', 'medterm', 'patient_safety'], 'e'],
+  ['ekg', 'EKG technician', 'healthcare', 'RSI', 2, 0, ['ekg', 'medterm'], ''],
+  ['pharm_tech', 'Pharmacy technician', 'healthcare', 'CRS', 2, 0, ['pharmacy_tech', 'medterm'], 'e'],
+  ['dental_asst', 'Dental assistant', 'healthcare', 'SRC', 2, 1, ['dental_assistant', 'bloodborne', 'medterm'], ''],
+  ['emt', 'Emergency medical technician (EMT)', 'healthcare', 'SRI', 2, 0, ['ems', 'medterm', 'bloodborne'], 'g'],
+  ['pct', 'Patient care technician', 'healthcare', 'SRC', 2, 1, ['patient_care_tech', 'cna', 'phlebotomy', 'ekg'], ''],
+  ['rad_tech', 'Radiologic technologist', 'healthcare', 'RSI', 3, 2, ['imaging', 'medterm'], ''],
+  ['lab_tech', 'Medical laboratory technician', 'healthcare', 'IRC', 3, 2, ['lab_tech', 'bloodborne', 'medterm'], ''],
+  ['surg_tech', 'Surgical technologist', 'healthcare', 'RSC', 2, 1, ['surgical_tech', 'sterile_processing', 'patient_safety'], ''],
+  ['sterile', 'Sterile processing technician', 'healthcare', 'RCS', 2, 0, ['sterile_processing', 'patient_safety', 'bloodborne'], 'e'],
+  ['resp_ther', 'Respiratory therapist', 'healthcare', 'SIR', 3, 2, ['respiratory', 'medterm'], ''],
+  ['pta', 'Physical therapist assistant', 'healthcare', 'SRI', 3, 2, ['pt', 'medterm'], ''],
+  ['ota', 'Occupational therapy assistant', 'healthcare', 'SRA', 3, 2, ['ot', 'medterm', 'autism'], ''],
+  ['bh_tech', 'Behavioral health technician', 'healthcare', 'SRC', 2, 0, ['mental_health', 'patient_rights'], ''],
+  ['chw', 'Community health worker', 'community', 'SEC', 1, 0, ['community_health', 'patient_rights', 'hipaa'], 'g'],
+  ['coder', 'Medical billing and coding specialist', 'healthcare', 'CIE', 2, 1, ['billing_coding', 'hipaa', 'medterm', 'health_admin'], ''],
+  ['patient_access', 'Medical receptionist or patient access representative', 'healthcare', 'CSE', 1, 0, ['health_admin', 'hipaa', 'patient_rights', 'medterm'], 'e'],
+  ['biomed', 'Biomedical equipment technician', 'healthcare', 'RIC', 3, 2, ['biomed_tech', 'networking'], ''],
+  ['help_desk', 'IT help desk or computer support specialist', 'technology', 'RIC', 2, 0, ['tech_plus', 'it_support', 'networking', 'ai'], 'e'],
+  ['network', 'Network technician', 'technology', 'IRC', 3, 1, ['networking', 'tech_plus', 'cloud_foundations'], ''],
+  ['cyber', 'Cybersecurity analyst', 'technology', 'ICR', 4, 2, ['cybersecurity', 'networking', 'tech_plus'], 'g'],
+  ['web_dev', 'Web developer', 'technology', 'IAC', 3, 2, ['web_dev', 'database'], ''],
+  ['data_analyst', 'Data analyst', 'technology', 'CIE', 4, 2, ['data_analytics', 'database', 'ai'], ''],
+  ['dba', 'Database administrator', 'technology', 'CIR', 4, 2, ['database', 'data_analytics', 'cloud_foundations'], ''],
+  ['cloud', 'Cloud support associate', 'technology', 'IRC', 3, 1, ['cloud_foundations', 'networking', 'tech_plus'], ''],
+  ['admin_asst', 'Administrative assistant', 'office', 'CES', 1, 0, ['ai', 'leadership', 'workkeys', 'health_admin'], 'e'],
+  ['csr', 'Customer service representative', 'office', 'CES', 1, 0, ['leadership', 'workkeys', 'ai'], 'e'],
+  ['retail', 'Retail sales associate', 'office', 'ESC', 0, 0, ['money_basics', 'leadership', 'act', 'sat'], 'e'],
+  ['sales', 'Sales representative', 'office', 'ECS', 1, 0, ['leadership', 'entrepreneurship', 'management'], ''],
+  ['proj_coord', 'Project coordinator', 'business', 'ECS', 3, 1, ['project_management', 'leadership', 'management', 'ai'], ''],
+  ['ops_manager', 'Operations or office manager', 'business', 'ECS', 3, 2, ['management', 'leadership', 'project_management', 'small_biz_money'], ''],
+  ['owner', 'Small business owner', 'business', 'ECA', 1, 1, ['entrepreneurship', 'small_biz_money', 'management', 'taxes101'], ''],
+  ['marketing', 'Social media or marketing coordinator', 'creative', 'EAC', 4, 1, ['publishing', 'entrepreneurship', 'ai', 'filmmaking'], ''],
+  ['bookkeeper', 'Bookkeeping clerk', 'money', 'CEI', 1, 0, ['small_biz_money', 'financial_literacy', 'money_basics', 'taxes101'], 'e'],
+  ['teller', 'Bank teller', 'money', 'CES', 1, 0, ['money_basics', 'financial_literacy', 'credit_debt'], 'e'],
+  ['tax_prep', 'Tax preparer', 'money', 'CEI', 2, 0, ['taxes101', 'financial_literacy', 'small_biz_money'], ''],
+  ['fin_counsel', 'Financial or credit counselor', 'money', 'SEC', 4, 1, ['credit_debt', 'financial_literacy', 'investing_basics', 'money_basics'], ''],
+  ['aid_advisor', 'Financial aid assistant', 'money', 'CSE', 4, 0, ['college_pay', 'financial_literacy'], 'g'],
+  ['teacher', 'Elementary school teacher', 'education', 'SAC', 4, 3, ['praxis5001', 'praxis_plt', 'praxis5752', 'praxis5205', 'for890'], 'g'],
+  ['sped', 'Special education teacher', 'education', 'SAI', 4, 3, ['praxis5355', 'autism', 'praxis_plt', 'nbpts_ens'], 'g'],
+  ['esl', 'ESL / English learner teacher', 'education', 'SAC', 4, 3, ['praxis5362', 'praxis_plt', 'citizenship'], 'g'],
+  ['gifted', 'Gifted and talented teacher', 'education', 'SAI', 4, 3, ['praxis5358', 'nbpts_ens', 'nbpts_ens_portfolio', 'nbpts_gifted'], 'g'],
+  ['reading', 'Reading specialist or interventionist', 'education', 'SAI', 5, 3, ['praxis5205', 'for890', 'praxis5001'], 'g'],
+  ['principal', 'Assistant principal or principal', 'education', 'ESC', 5, 3, ['praxis5412', 'management', 'leadership'], 'g'],
+  ['para', 'Teacher assistant (paraprofessional)', 'education', 'SCA', 1, 0, ['praxis5752', 'autism', 'praxis5355', 'workkeys'], 'ge'],
+  ['sub', 'Substitute teacher', 'education', 'SAE', 2, 0, ['praxis5752', 'praxis_plt', 'praxis5001'], 'ge'],
+  ['tutor', 'Tutor', 'education', 'SIA', 1, 0, ['act', 'sat', 'praxis5752', 'workkeys'], 'e'],
+  ['rbt', 'Registered behavior technician (RBT)', 'education', 'SIC', 1, 0, ['autism', 'praxis5355', 'mental_health'], ''],
+  ['history_teacher', 'History or social studies teacher', 'education', 'SAE', 4, 3, ['black_history', 'praxis_plt', 'citizenship'], 'g'],
+  ['museum', 'Museum, archive or library assistant', 'creative', 'CAS', 1, 0, ['black_history', 'publishing'], 'g'],
+  ['video_editor', 'Video editor', 'creative', 'ARC', 3, 2, ['filmmaking', 'ai'], ''],
+  ['prod_asst', 'Production assistant (film and TV)', 'creative', 'ARE', 1, 0, ['filmmaking'], 'e'],
+  ['audio', 'Audio engineer or sound technician', 'creative', 'RAI', 2, 1, ['music', 'filmmaking'], ''],
+  ['musician', 'Musician or music producer', 'creative', 'AES', 1, 3, ['music', 'entrepreneurship'], ''],
+  ['writer', 'Writer or content writer', 'creative', 'AIE', 4, 2, ['publishing', 'ai'], ''],
+  ['editor', 'Editor or proofreader', 'creative', 'ACE', 4, 1, ['publishing'], ''],
+  ['postal', 'Postal Service mail carrier or clerk', 'public', 'CRS', 1, 0, ['civil_service', 'workkeys'], 'ge'],
+  ['gov_clerk', 'Government office clerk', 'public', 'CES', 1, 0, ['civil_service', 'workkeys', 'citizenship'], 'ge'],
+  ['eligibility', 'Eligibility interviewer (government programs)', 'public', 'CSE', 1, 0, ['civil_service', 'financial_literacy'], 'g'],
+  ['police', 'Police officer', 'public', 'SRE', 1, 1, ['civil_service'], 'g'],
+  ['firefighter', 'Firefighter', 'public', 'RSE', 1, 1, ['civil_service', 'ems'], 'g'],
+  ['corrections', 'Correctional officer', 'public', 'RSC', 1, 0, ['civil_service'], 'g'],
+  ['pastor', 'Pastor, minister or chaplain', 'community', 'SEA', 4, 3, ['ministry', 'leadership'], ''],
+  ['nonprofit_admin', 'Church or nonprofit administrator', 'community', 'ECS', 3, 1, ['ministry', 'management', 'small_biz_money'], ''],
+  ['case_aide', 'Social and human service assistant', 'community', 'SCE', 1, 1, ['community_health', 'mental_health', 'autism'], 'g'],
+  ['immig_asst', 'Immigration services assistant or paralegal', 'community', 'CSE', 3, 1, ['citizenship'], ''],
+  ['interpreter', 'Interpreter or translator', 'language', 'ASC', 4, 2, ['citizenship'], ''],
+  ['bilingual_csr', 'Bilingual customer service representative', 'language', 'CES', 1, 0, ['citizenship', 'leadership'], 'e'],
+].map(([id, t, f, code, edu, train, courses, fl]) => ({id, t, f, code, edu, train, courses, gov:fl.includes('g'), appr:fl.includes('a'), entry:fl.includes('e')}));
+const JB_BY = Object.fromEntries(JB_JOBS.map(j => [j.id, j]));
+/* A course with fewer than three jobs above gets these too, so every course has a job list. */
+const JB_EXTRA = {act:['tutor', 'csr', 'admin_asst'], sat:['tutor', 'csr', 'admin_asst'], workkeys:['production', 'cdl', 'admin_asst'], citizenship:['gov_clerk', 'bilingual_csr', 'interpreter', 'immig_asst'],
+  black_history:['history_teacher', 'museum', 'tutor'], ministry:['pastor', 'nonprofit_admin', 'case_aide'], publishing:['writer', 'editor', 'marketing'], music:['musician', 'audio', 'marketing'],
+  filmmaking:['video_editor', 'prod_asst', 'marketing'], ai:['admin_asst', 'help_desk', 'data_analyst'], college_pay:['aid_advisor', 'fin_counsel', 'teller'], investing_basics:['fin_counsel', 'teller', 'bookkeeper'],
+  money_basics:['teller', 'bookkeeper', 'retail'], credit_debt:['fin_counsel', 'teller', 'bookkeeper'], taxes101:['tax_prep', 'bookkeeper', 'owner'], ekg:['ekg', 'pct', 'med_asst'], biomed_tech:['biomed', 'ind_maint', 'help_desk'],
+  respiratory:['resp_ther', 'pct', 'cna'], imaging:['rad_tech', 'patient_access', 'pct'], pt:['pta', 'cna', 'home_health'], ot:['ota', 'cna', 'home_health'], lab_tech:['lab_tech', 'phleb', 'med_asst'],
+  dental_assistant:['dental_asst', 'patient_access', 'sterile'], pharmacy_tech:['pharm_tech', 'patient_access', 'cna'], surgical_tech:['surg_tech', 'sterile', 'pct'], ems:['emt', 'firefighter', 'pct'],
+  carpentry:['carpenter', 'laborer', 'owner'], welding:['welder', 'production', 'ind_maint'], automotive:['auto_tech', 'diesel', 'cdl'], utility:['water_op', 'lineworker', 'gov_clerk'], hvac:['hvac', 'ind_maint', 'owner'],
+  electrician:['electrician', 'elec_helper', 'lineworker'], plumbing:['plumber', 'plumb_helper', 'owner'], adn:['rn', 'lpn', 'cna'], bsn:['rn', 'lpn', 'cna'], rn_bsn:['rn', 'case_aide', 'chw'], rn:['rn', 'lpn', 'cna'],
+  praxis5412:['principal', 'teacher', 'ops_manager'], praxis5358:['gifted', 'teacher', 'tutor'], praxis5362:['esl', 'teacher', 'bilingual_csr'], praxis5355:['sped', 'para', 'rbt'],
+  nbpts_ens:['gifted', 'sped', 'teacher'], nbpts_ens_portfolio:['gifted', 'sped', 'teacher'], nbpts_gifted:['gifted', 'teacher', 'tutor'], for890:['reading', 'teacher', 'tutor'], praxis5205:['reading', 'teacher', 'tutor'],
+  praxis5001:['teacher', 'sub', 'para'], praxis_plt:['teacher', 'sub', 'history_teacher'], praxis5752:['para', 'sub', 'teacher'], management:['ops_manager', 'proj_coord', 'principal'], leadership:['ops_manager', 'csr', 'sales'],
+  project_management:['proj_coord', 'ops_manager', 'admin_asst'], entrepreneurship:['owner', 'sales', 'marketing'], small_biz_money:['owner', 'bookkeeper', 'nonprofit_admin'], financial_literacy:['fin_counsel', 'teller', 'bookkeeper'],
+  autism:['rbt', 'para', 'sped'], billing_coding:['coder', 'patient_access', 'med_asst'], community_health:['chw', 'case_aide', 'patient_access'], cybersecurity:['cyber', 'network', 'help_desk'],
+  data_analytics:['data_analyst', 'dba', 'proj_coord'], home_health:['home_health', 'cna', 'chw'], it_support:['help_desk', 'network', 'cloud'], long_term_care:['cna', 'home_health', 'lpn'], lpn:['lpn', 'cna', 'rn'],
+  medical_assistant:['med_asst', 'phleb', 'patient_access'], patient_care_tech:['pct', 'cna', 'phleb'], sterile_processing:['sterile', 'surg_tech', 'cna'], web_dev:['web_dev', 'data_analyst', 'marketing'], medterm:['patient_access', 'coder', 'cna'], civil_service:['gov_clerk', 'postal', 'police']};
+function jbForCourse(id){ const out = (JB_EXTRA[id] || []).slice(); JB_JOBS.forEach(j => { if (j.courses.includes(id) && !out.includes(j.id)) out.push(j.id); }); return out.map(k => JB_BY[k]).filter(Boolean); }
+
+/* Free public job services (government or nonprofit). [label, url, what it does] */
+const JB_SERVICES = [
+  ['Find openings', [
+    ['CareerOneStop Job Finder (U.S. Department of Labor)', 'https://www.careeronestop.org/Toolkit/Jobs/find-jobs.aspx', 'Searches millions of postings from employer sites and the state job banks. No sign-up.'],
+    ['Your state job bank (all 50 states and territories)', 'https://www.careeronestop.org/JobSearch/FindJobs/state-job-banks.aspx', 'Every state runs a free job bank with local employers. Pick your state from this official list.'],
+    ['USAJOBS', 'https://www.usajobs.gov/', 'Every federal civilian job in the U.S. and overseas.'],
+    ['Apprenticeship.gov Job Finder', 'https://www.apprenticeship.gov/apprenticeship-job-finder', 'Paid apprenticeships: earn while you learn a trade or a career.'],
+    ['USPS careers', 'https://about.usps.com/careers/', 'U.S. Postal Service jobs and the free Virtual Entry Assessment.']]],
+  ['Free help near you', [
+    ['American Job Center Finder', 'https://www.careeronestop.org/LocalHelp/AmericanJobCenters/find-american-job-centers.aspx', 'Free in-person help with job search, résumés, training money and computers. Call 1-877-872-5627.'],
+    ['Job Corps', 'https://www.jobcorps.gov/', 'Free career training and housing for ages 16 to 24.'],
+    ['Senior Community Service Employment Program (55+)', 'https://www.dol.gov/agencies/eta/seniors', 'Paid part-time training jobs for people 55 and older with low income.'],
+    ['AmeriCorps', 'https://americorps.gov/', 'Paid national service with an education award.'],
+    ['USA.gov: help with your job search', 'https://www.usa.gov/job-help', 'Government guide to finding work, unemployment and training.']]],
+  ['Veterans and people with disabilities', [
+    ['FedsHireVets', 'https://www.fedshirevets.gov/', 'Veterans\' preference and federal hiring paths for veterans.'],
+    ['DOL Veterans\' Employment and Training Service', 'https://www.dol.gov/agencies/vets', 'Job help for veterans, transitioning service members and spouses.'],
+    ['Ticket to Work (Social Security)', 'https://choosework.ssa.gov/', 'Free job services for people who get disability benefits.'],
+    ['Job Accommodation Network', 'https://askjan.org/', 'Free answers about workplace accommodations and your rights.']]],
+  ['Explore careers and pay', [
+    ['O*NET Interest Profiler (My Next Move)', 'https://www.mynextmove.org/explore/ip', 'The Department of Labor\'s official interest profiler.'],
+    ['CareerOneStop Salary Finder', 'https://www.careeronestop.org/Toolkit/Wages/find-salary.aspx', 'What a job pays in your state and city.'],
+    ['Occupational Outlook Handbook (BLS)', 'https://www.bls.gov/ooh/', 'Pay, training and job outlook for hundreds of jobs.'],
+    ['CareerOneStop license finder', 'https://www.careeronestop.org/Toolkit/Training/find-licenses.aspx', 'Which licenses your state requires for a job.'],
+    ['CareerOneStop certification finder', 'https://www.careeronestop.org/Toolkit/Training/find-certifications.aspx', 'Industry certifications employers ask for.']]],
+];
+
+/* ---------- Saved state: S.jobs ---------- */
+function jbS(){
+  const d = {profile:{where:'', radius:'25', edu:'', train:'', titles:'', remote:false, veteran:false}, ip:null, apps:[], goal:5, searches:[]};
+  if (!S.jobs || typeof S.jobs !== 'object') S.jobs = d;
+  const J = S.jobs; J.profile = {...d.profile, ...(J.profile && typeof J.profile === 'object' ? J.profile : {})};
+  if (!Array.isArray(J.apps)) J.apps = []; if (!Array.isArray(J.searches)) J.searches = []; if (!(J.goal >= 0)) J.goal = 5;
+  if (J.ip && !(J.ip.r && typeof J.ip.r === 'object')) J.ip = null;
+  return J;
+}
+const jbKid = () => typeof isU13 === 'function' && isU13();
+const jbWhere = () => { const p = jbS().profile.where.trim(); if (p) return p; const pl = typeof myPlace === 'function' ? myPlace() : null; return pl && !pl.out ? pl.name : ''; };
+
+/* ---------- Career match score ---------- */
+const JB_AREAS = {
+  R:[['Realistic', 'Realista'], ['Hands-on: building, fixing, tools, machines, the outdoors.', 'Práctico: construir, arreglar, herramientas, máquinas, aire libre.']],
+  I:[['Investigative', 'Investigador'], ['Thinking: solving problems, science, data, figuring out why.', 'Pensar: resolver problemas, ciencia, datos, descubrir el porqué.']],
+  A:[['Artistic', 'Artístico'], ['Creating: writing, music, video, design, new ideas.', 'Crear: escribir, música, video, diseño, ideas nuevas.']],
+  S:[['Social', 'Social'], ['Helping: teaching, caring for, serving and guiding people.', 'Ayudar: enseñar, cuidar, servir y guiar a las personas.']],
+  E:[['Enterprising', 'Emprendedor'], ['Leading: persuading, selling, starting and running things.', 'Liderar: convencer, vender, iniciar y dirigir cosas.']],
+  C:[['Conventional', 'Convencional'], ['Organizing: records, numbers, schedules, accuracy, clear rules.', 'Organizar: registros, números, horarios, precisión, reglas claras.']]};
+/* Six original McLearn statements per interest area, mixed so neighbors differ. */
+const JB_ITEMS = [
+  ['R', 'Repair a leaking pipe or a broken appliance', 'Reparar una tubería que gotea o un electrodoméstico'], ['I', 'Figure out why a computer network keeps dropping', 'Averiguar por qué una red de computadoras se cae'],
+  ['A', 'Write a short story or song lyrics', 'Escribir un cuento o la letra de una canción'], ['S', 'Help a classmate understand a hard lesson', 'Ayudar a un compañero a entender una lección difícil'],
+  ['E', 'Convince a group to try your plan', 'Convencer a un grupo de probar tu plan'], ['C', 'Keep a spreadsheet of supplies accurate and up to date', 'Mantener al día y sin errores una hoja de cálculo de materiales'],
+  ['R', 'Build a deck, shed or piece of furniture', 'Construir una terraza, un cobertizo o un mueble'], ['I', 'Run an experiment and record what happens', 'Hacer un experimento y anotar lo que pasa'],
+  ['A', 'Edit a video so it tells a story', 'Editar un video para que cuente una historia'], ['S', 'Care for someone who is sick or injured', 'Cuidar a alguien enfermo o herido'],
+  ['E', 'Start a small business and sell a product', 'Empezar un pequeño negocio y vender un producto'], ['C', 'Process forms and check that every detail is correct', 'Procesar formularios y revisar que cada dato esté correcto'],
+  ['R', 'Operate heavy equipment or drive a large truck', 'Manejar maquinaria pesada o un camión grande'], ['I', 'Study data to find a pattern nobody noticed', 'Estudiar datos para hallar un patrón que nadie vio'],
+  ['A', 'Design a logo, flyer or web page', 'Diseñar un logo, un volante o una página web'], ['S', 'Teach a group of children a new skill', 'Enseñar una nueva habilidad a un grupo de niños'],
+  ['E', 'Lead a team to finish a project on time', 'Dirigir un equipo para terminar un proyecto a tiempo'], ['C', 'Organize files, schedules or records', 'Organizar archivos, horarios o registros'],
+  ['R', 'Wire a light switch or install a ceiling fan', 'Instalar un interruptor de luz o un ventilador de techo'], ['I', 'Diagnose what is wrong from the symptoms', 'Diagnosticar qué está mal a partir de los síntomas'],
+  ['A', 'Perform music, act or speak in front of an audience', 'Tocar música, actuar o hablar frente a un público'], ['S', 'Listen to someone\'s problem and help them find support', 'Escuchar el problema de alguien y ayudarle a encontrar apoyo'],
+  ['E', 'Negotiate a price or a deal', 'Negociar un precio o un acuerdo'], ['C', 'Balance a budget and track every dollar', 'Cuadrar un presupuesto y seguir cada dólar'],
+  ['R', 'Work outdoors on a crew in all kinds of weather', 'Trabajar al aire libre en una cuadrilla con cualquier clima'], ['I', 'Learn how the human body or a machine works in detail', 'Aprender en detalle cómo funciona el cuerpo humano o una máquina'],
+  ['A', 'Come up with a brand-new idea for a product or event', 'Inventar una idea nueva para un producto o un evento'], ['S', 'Serve people in your community or congregation', 'Servir a la gente de tu comunidad o congregación'],
+  ['E', 'Speak up for your group at a meeting', 'Hablar en nombre de tu grupo en una reunión'], ['C', 'Follow a checklist exactly so nothing is missed', 'Seguir una lista al pie de la letra para que nada falte'],
+  ['R', 'Weld, cut or shape metal', 'Soldar, cortar o dar forma al metal'], ['I', 'Write code or solve a hard math problem', 'Escribir código o resolver un problema difícil de matemáticas'],
+  ['A', 'Take photos or make art', 'Tomar fotos o hacer arte'], ['S', 'Coach or mentor someone toward a goal', 'Entrenar o guiar a alguien hacia una meta'],
+  ['E', 'Manage a store, office or department', 'Dirigir una tienda, una oficina o un departamento'], ['C', 'Enter data quickly and without mistakes', 'Ingresar datos rápido y sin errores'],
+];
+const JB_SCALE = [['Strongly dislike', 'Me disgusta mucho'], ['Dislike', 'Me disgusta'], ['Not sure', 'No estoy seguro'], ['Like', 'Me gusta'], ['Strongly like', 'Me gusta mucho']];
+const JB_EDU = [['Still in school, no diploma yet', 'Aún en la escuela, sin diploma'], ['High school diploma or GED', 'Diploma de preparatoria o GED'], ['Certificate or short training program', 'Certificado o programa corto'], ['Associate degree', 'Título de asociado'], ['Bachelor\'s degree', 'Licenciatura'], ['Master\'s degree or higher', 'Maestría o más']];
+const JB_TRAIN = [['A few weeks to a few months', 'Unas semanas o meses'], ['About 6 to 12 months', 'Entre 6 y 12 meses'], ['About 1 to 2 years', 'Entre 1 y 2 años'], ['Several years (apprenticeship or degree)', 'Varios años (aprendizaje o título)']];
+const JB_IP = {i:0, a:[]};
+
+function jbInterest(j){
+  const J = jbS();
+  if (J.ip) { const w = [1, .6, .35]; let s = 0, t = 0; j.code.split('').forEach((L, k) => { s += w[k] * (J.ip.r[L] || 0); t += w[k]; }); return Math.round(s / t * 100); }
+  const cq = S.careerQuiz && Array.isArray(S.careerQuiz.top) ? S.careerQuiz.top : null;
+  if (cq) { const k = cq.indexOf(j.f); return k === 0 ? 90 : k === 1 ? 78 : k === 2 ? 66 : 35; }
+  return null;
+}
+function jbLearning(j){
+  let best = 0, why = null;
+  j.courses.forEach(id => { const c = byId(id); if (!c) return; const p = prog(id); const v = isDone(c) ? 100 : p.started || p.completed.length ? Math.min(95, 20 + Math.round(cpct(c) * .75)) : 0;
+    if (v > best) { best = v; why = c; } });
+  return {v:best, c:why};
+}
+function jbReady(j){
+  const P = jbS().profile; if (P.edu === '' && P.train === '') return null;
+  const parts = [];
+  if (P.edu !== '') parts.push(Math.max(0, 100 - Math.max(0, j.edu - +P.edu) * 30));
+  if (P.train !== '') parts.push(Math.max(0, 100 - Math.max(0, j.train - +P.train) * 35));
+  return Math.round(parts.reduce((a, b) => a + b, 0) / parts.length);
+}
+function jbWant(j){ const t = jbS().profile.titles.toLowerCase().split(/[,;\n]+/).map(x => x.trim()).filter(x => x.length > 2);
+  const h = (j.t + ' ' + jbField(j.f)).toLowerCase(); return t.some(w => h.includes(w) || w.split(/\s+/).filter(x => x.length > 3).some(x => h.includes(x))); }
+function jbScore(j){
+  const I1 = jbInterest(j), L = jbLearning(j), R = jbReady(j), parts = [];
+  if (I1 !== null) parts.push([I1, .5]); parts.push([L.v, .2]); if (R !== null) parts.push([R, .3]);
+  const tw = parts.reduce((a, p) => a + p[1], 0); let v = Math.round(parts.reduce((a, p) => a + p[0] * p[1], 0) / tw);
+  const want = jbWant(j); if (want) v = Math.min(100, v + 10);
+  if (I1 === null && R === null) v = Math.min(v, 60);
+  return {v, I:I1, L, R, want};
+}
+const jbLabel = v => v >= 80 ? tx('Strong match', 'Muy compatible') : v >= 65 ? tx('Good match', 'Buena opción') : v >= 50 ? tx('Possible match', 'Posible opción') : tx('A stretch for now', 'Por ahora es un reto');
+function jbRanked(filter){ return JB_JOBS.filter(j => !filter || filter(j)).map(j => ({j, s:jbScore(j)})).sort((a, b) => b.s.v - a.s.v || a.j.t.localeCompare(b.j.t)); }
+
+/* ---------- Search links ---------- */
+const enc = encodeURIComponent;
+function jbLinks(q, where, o){
+  o = o || {}; const W = where || '', pl = typeof myPlace === 'function' ? myPlace() : null, st = pl && !pl.out ? pl : null;
+  const boards = [
+    ['Indeed', `https://www.indeed.com/jobs?q=${enc(q)}&l=${enc(o.remote ? 'Remote' : W)}`],
+    ['LinkedIn Jobs', `https://www.linkedin.com/jobs/search/?keywords=${enc(q)}&location=${enc(o.remote ? 'Remote' : W || 'United States')}`],
+    ['Google job search', `https://www.google.com/search?q=${enc(q + (o.remote ? ' remote jobs' : ' jobs' + (W ? ' near ' + W : '')))}&ibp=htl;jobs`],
+    ['ZipRecruiter', `https://www.ziprecruiter.com/jobs-search?search=${enc(q)}&location=${enc(o.remote ? 'Remote' : W)}`]];
+  const pub = [
+    ['CareerOneStop Job Finder', 'https://www.careeronestop.org/Toolkit/Jobs/find-jobs.aspx', true],
+    [st ? `${st.name} job bank (from the official list)` : 'Your state job bank (official list)', 'https://www.careeronestop.org/JobSearch/FindJobs/state-job-banks.aspx', true]];
+  if (o.appr) pub.push(['Apprenticeship.gov Job Finder', 'https://www.apprenticeship.gov/apprenticeship-job-finder', true]);
+  const gov = [['USAJOBS (federal)', `https://www.usajobs.gov/Search/Results?k=${enc(q)}${W && !o.remote ? '&l=' + enc(W) : ''}`]];
+  if (st && typeof GOV_JOBS === 'object' && GOV_JOBS[st.code]) gov.push([GOV_JOBS[st.code][0], GOV_JOBS[st.code][1], true]);
+  else if (st && typeof usaGov === 'function') gov.push([`${st.name} government (USA.gov)`, usaGov(st), true]);
+  gov.push(['City, county and school district postings (.gov search)', `https://www.google.com/search?q=${enc(q + ' jobs ' + (W || (st ? st.name : '')) + ' site:.gov')}`]);
+  if (o.postal) gov.push(['USPS careers', 'https://about.usps.com/careers/', true]);
+  return {boards, pub, gov};
+}
+function jbLinkList(q, where, o){
+  const L = jbLinks(q, where, o), a = (r) => `<li>${ext(r[1], r[0])}${r[2] ? ` <span class="tiny muted">${esc(tx('(paste your search words)', '(pega tus palabras de búsqueda)'))}</span>` : ''}</li>`;
+  return `<div class="jb-links">
+    <div><h4>${esc(tx('Free public job services', 'Servicios públicos de empleo gratuitos'))}</h4><ul class="list small">${L.pub.map(a).join('')}</ul></div>
+    <div><h4>${esc(tx('Government jobs', 'Empleos de gobierno'))}</h4><ul class="list small">${L.gov.map(a).join('')}</ul></div>
+    <div><h4>${esc(tx('Job boards', 'Bolsas de trabajo'))}</h4><ul class="list small">${L.boards.map(a).join('')}</ul></div></div>
+    <p class="row jb-copyrow"><button class="btn sm quiet" data-act="jbCopy" data-t="${esc(q)}">${esc(tx('Copy search words', 'Copiar palabras de búsqueda'))}: <b>${esc(q)}</b></button>${where ? `<span class="tiny muted">${esc(tx('Location', 'Ubicación'))}: ${esc(where)}</span>` : ''}</p>`;
+}
+A.jbCopy = b => copy(b.dataset.t, tx('Search words copied. Paste them into the site\'s search box.', 'Palabras copiadas. Pégalas en el buscador del sitio.'));
+const jbQ = j => j.t.replace(/\s*\(.*?\)\s*/g, ' ').split(/ or |\//)[0].trim();
+
+/* ---------- Job card ---------- */
+const lc1 = t => t.replace(/^[A-Z][a-z]/, m => m.toLowerCase());
+function jbCard(j, s, open){
+  const W = jbWhere(), cs = j.courses.map(byId).filter(Boolean).slice(0, 4);
+  const why = [];
+  if (s.I !== null) why.push(tx(`interests ${s.I}%`, `intereses ${s.I}%`));
+  why.push(s.L.c ? tx(`McLearn learning ${s.L.v}% (${s.L.c.title})`, `aprendizaje en McLearn ${s.L.v}% (${s.L.c.title})`) : tx('no related McLearn course started yet', 'aún no empiezas un curso relacionado'));
+  if (s.R !== null) why.push(tx(`training fit ${s.R}%`, `preparación ${s.R}%`));
+  if (s.want) why.push(tx('one of the jobs you want', 'uno de los empleos que buscas'));
+  const tags = [j.gov ? tx('Government', 'Gobierno') : '', j.appr ? tx('Apprenticeships', 'Aprendizajes') : '', j.entry ? tx('Good first job', 'Buen primer empleo') : ''].filter(Boolean);
+  return `<article class="band jb-card"><div class="jb-ch"><div class="jb-score" style="--p:${s.v}" role="img" aria-label="${esc(tx(`Compatibility ${s.v} percent`, `Compatibilidad ${s.v} por ciento`))}"><b>${s.v}%</b></div>
+    <div><h3>${esc(j.t)}</h3><p class="small muted">${esc(jbField(j.f))} · <b>${esc(jbLabel(s.v))}</b></p>${tags.length ? `<p class="jb-tags">${tags.map(t => `<span>${esc(t)}</span>`).join('')}</p>` : ''}</div></div>
+    <p class="tiny muted">${esc(tx('Why', 'Por qué'))}: ${esc(why.join(' · '))}. ${esc(tx('Usual start', 'Inicio usual'))}: ${esc(lc1(tx(JB_EDU[Math.max(1, j.edu)][0], JB_EDU[Math.max(1, j.edu)][1])))}; ${esc(lc1(tx(JB_TRAIN[j.train][0], JB_TRAIN[j.train][1])))}.</p>
+    ${cs.length ? `<p class="small">${esc(tx('McLearn courses', 'Cursos de McLearn'))}: ${cs.map(c => `<a href="#course-${c.slug}">${esc(c.title)}</a>`).join(', ')}</p>` : ''}
+    <details class="jb-find"${open ? ' open' : ''}><summary>${esc(tx('Find openings', 'Buscar vacantes'))}${W ? ' · ' + esc(W) : ''}</summary>${jbLinkList(jbQ(j), W, {appr:j.appr, postal:j.id === 'postal', remote:jbS().profile.remote})}</details>
+    <div class="row jb-acts"><button class="btn sm quiet" data-act="jbSaveJob" data-j="${j.id}">${esc(tx('Save to my applications', 'Guardar en mis solicitudes'))}</button>${ext('https://www.onetonline.org/find/quick?s=' + enc(jbQ(j)), tx('What the job is like (O*NET)', 'Cómo es el empleo (O*NET)'))}${ext('https://www.careeronestop.org/Toolkit/Wages/find-salary.aspx', tx('Pay in my area', 'Salario en mi zona'))}</div></article>`;
+}
+A.jbSaveJob = b => { const j = JB_BY[b.dataset.j]; if (!j) return; const J = jbS();
+  if (J.apps.some(a => a.title === j.t && a.status === 'saved' && !a.org)) { toast(tx('Already in your applications.', 'Ya está en tus solicitudes.')); return; }
+  J.apps.unshift({id:uid(), title:j.t, org:'', link:'', status:'saved', date:localDay(), next:'', notes:''}); save(); toast(tx('Saved. Add the employer when you find an opening.', 'Guardado. Agrega el empleador cuando encuentres una vacante.')); };
+
+/* ---------- Page pieces ---------- */
+function jbHead(eyebrow, h, lead){ return `<header class="pagehead"><p class="eyebrow">${esc(eyebrow)}</p><h1 tabindex="-1">${esc(h)}</h1>${lead ? `<p class="muted lead">${esc(lead)}</p>` : ''}</header>`; }
+function jbTabs(cur){
+  const t = [['jobs', 'jobs', tx('Job Center', 'Centro de empleo')], ['careermatch', 'careermatch', tx('Match score', 'Compatibilidad')], ['jobsearch', 'jobsearch', tx('Search any job', 'Buscar empleo')],
+    ['resume', 'resume', tx('Résumé', 'Currículum')], ['coverletter', 'coverletter', tx('Cover letter', 'Carta de presentación')], ['jobtracker', 'jobtracker', tx('Applications', 'Solicitudes')]];
+  return `<nav class="jb-tabs noprint" aria-label="${esc(tx('Job Center', 'Centro de empleo'))}">${t.map(([k, i, l]) => `<a href="#${k}"${k === cur ? ' aria-current="page"' : ''}>${ico(I[i] ? i : 'jobs')}<span>${esc(l)}</span></a>`).join('')}</nav>`;
+}
+const jbKidNote = () => `<section class="band"><p>${esc(tx('The Job Center is for learners 13 and older. Ask a parent, guardian or teacher to help you explore careers with the career path quiz.', 'El Centro de empleo es para mayores de 13 años. Pide a un adulto que te ayude a explorar carreras con el cuestionario.'))}</p><a class="btn" href="#careers">${esc(tx('Discover your career path', 'Descubre tu camino profesional'))}</a></section>`;
+const jbScam = () => `<p class="note small"><b>${esc(tx('Stay safe:', 'Cuídate:'))}</b> ${esc(tx('Real employers never charge you to apply, to train or to get hired, and never ask for your bank login or to cash a check for them. Give your Social Security number only after an offer, on the employer\'s official forms.', 'Los empleadores reales nunca cobran por solicitar, capacitar o contratar, ni piden tu acceso bancario o cobrar cheques por ellos. Da tu número de Seguro Social solo después de una oferta, en formularios oficiales.'))} ${ext('https://consumer.ftc.gov/articles/job-scams', tx('FTC: job scams', 'FTC: estafas de empleo'))}</p>`;
+const jbFoot = () => `<p class="tiny muted">${esc(tx(`McLearn is independent and not affiliated with or endorsed by any employer, job board or government agency. Searches open the official sites in a new tab; McLearn does not see or store listings or applications. Links checked ${JB_CHECKED}.`, `McLearn es independiente y no está afiliado ni avalado por ningún empleador, bolsa de trabajo o agencia. Las búsquedas abren los sitios oficiales en otra pestaña; McLearn no ve ni guarda vacantes ni solicitudes. Enlaces revisados el ${JB_CHECKED}.`))}</p>`;
+const jbOpt = (arr, v) => `<option value="">${esc(tx('Choose…', 'Elige…'))}</option>` + arr.map((o, k) => `<option value="${k}"${String(v) === String(k) ? ' selected' : ''}>${esc(tx(o[0], o[1]))}</option>`).join('');
+function jbProfileForm(){
+  const P = jbS().profile;
+  return `<form class="form jb-prof" data-jbform="profile">
+    <div><label for="jbWhere">${esc(tx('Where do you want to work? (city and state, or ZIP)', '¿Dónde quieres trabajar? (ciudad y estado, o código postal)'))}</label><input id="jbWhere" name="where" maxlength="60" value="${esc(P.where)}" placeholder="${esc(jbWhere() || 'Jackson, MS')}" autocomplete="postal-code"></div>
+    <div><label for="jbTitles">${esc(tx('Jobs you want (optional, separate with commas)', 'Empleos que buscas (opcional, separados por comas)'))}</label><input id="jbTitles" name="titles" maxlength="160" value="${esc(P.titles)}" placeholder="${esc(tx('nurse aide, electrician', 'asistente de enfermería, electricista'))}"></div>
+    <div><label for="jbEdu">${esc(tx('Your education so far', 'Tu educación hasta ahora'))}</label><select id="jbEdu" name="edu">${jbOpt(JB_EDU, P.edu)}</select></div>
+    <div><label for="jbTrain">${esc(tx('How much training time can you give?', '¿Cuánto tiempo de formación puedes dar?'))}</label><select id="jbTrain" name="train">${jbOpt(JB_TRAIN, P.train)}</select></div>
+    <div class="jb-checks"><label class="check"><input type="checkbox" name="remote"${P.remote ? ' checked' : ''}><span>${esc(tx('Show remote jobs', 'Mostrar empleos remotos'))}</span></label><label class="check"><input type="checkbox" name="veteran"${P.veteran ? ' checked' : ''}><span>${esc(tx('I am a veteran or military spouse', 'Soy veterano o cónyuge militar'))}</span></label></div>
+    <div style="align-self:end"><button class="btn">${esc(tx('Save my job profile', 'Guardar mi perfil'))}</button></div></form>`;
+}
+
+/* ---------- #jobs: Job Center ---------- */
+V.jobs = () => {
+  const head = jbHead(tx('Jobs and careers', 'Empleos y carreras'), tx('Job Center', 'Centro de empleo'), tx('Find jobs that fit you: local, state, federal and remote. Get a compatibility score for every job, search any job across the free public job services, and build your résumé and cover letter.', 'Encuentra empleos a tu medida: locales, estatales, federales y remotos. Obtén un puntaje de compatibilidad, busca cualquier empleo en los servicios públicos gratuitos y crea tu currículum y carta.'));
+  if (jbKid()) return head + jbKidNote();
+  const J = jbS(), W = jbWhere(), ranked = jbRanked(), top = ranked.slice(0, 8);
+  const hasI = !!J.ip || !!(S.careerQuiz && S.careerQuiz.top);
+  const mine = courses.filter(c => prog(c.id).started || prog(c.id).completed.length).slice(0, 6);
+  const steps = `<div class="st-grid jb-steps">
+    <a class="st-tile" href="#careermatch"><span class="st-ico" aria-hidden="true">${ico('careermatch')}</span><b>${esc(tx('1. Get your match score', '1. Tu puntaje de compatibilidad'))}</b><small>${esc(J.ip ? tx(`Your interest code: ${J.ip.code}`, `Tu código de intereses: ${J.ip.code}`) : tx('36 quick statements, about 5 minutes', '36 frases rápidas, unos 5 minutos'))}</small></a>
+    <a class="st-tile" href="#resume"><span class="st-ico" aria-hidden="true">${ico('resume')}</span><b>${esc(tx('2. Build your résumé', '2. Crea tu currículum'))}</b><small>${esc(tx('Step by step, with a live preview', 'Paso a paso, con vista previa'))}</small></a>
+    <a class="st-tile" href="#coverletter"><span class="st-ico" aria-hidden="true">${ico('coverletter')}</span><b>${esc(tx('3. Write a cover letter', '3. Escribe tu carta'))}</b><small>${esc(tx('Built from your résumé for each job', 'Hecha con tu currículum para cada empleo'))}</small></a>
+    <a class="st-tile" href="#jobsearch"><span class="st-ico" aria-hidden="true">${ico('jobsearch')}</span><b>${esc(tx('4. Search any job', '4. Busca cualquier empleo'))}</b><small>${esc(tx('Every free public job service at once', 'Todos los servicios públicos a la vez'))}</small></a>
+    <a class="st-tile" href="#jobtracker"><span class="st-ico" aria-hidden="true">${ico('jobtracker')}</span><b>${esc(tx('5. Track applications', '5. Sigue tus solicitudes'))}</b><small>${esc(tx(`${J.apps.length} saved · goal ${J.goal} a week`, `${J.apps.length} guardadas · meta ${J.goal} por semana`))}</small></a></div>`;
+  const prof = `<section class="sec band" aria-labelledby="jbp"><h2 id="jbp">${esc(tx('My job profile', 'Mi perfil de empleo'))}</h2><p class="small muted">${esc(tx('Your matches use this, your interest profile and the McLearn courses you are taking. It stays with your saved progress.', 'Tus coincidencias usan esto, tu perfil de intereses y tus cursos de McLearn. Se guarda con tu progreso.'))}</p>${jbProfileForm()}</section>`;
+  const matches = `<section class="sec" aria-labelledby="jbm"><div class="st-hrow"><h2 id="jbm">${esc(tx('Jobs that fit you best', 'Los empleos que mejor te quedan'))}</h2><a class="link small" href="#careermatch">${esc(tx('See all scores', 'Ver todos los puntajes'))}</a></div>
+    ${hasI ? '' : `<p class="note small">${esc(tx('These are rough until you take the career match score. Your scores get sharper with your interests and job profile.', 'Son aproximados hasta que hagas el puntaje de compatibilidad. Mejoran con tus intereses y tu perfil.'))} <a href="#careermatch">${esc(tx('Take it now', 'Hazlo ahora'))}</a></p>`}
+    <div class="jb-grid">${top.map((x, k) => jbCard(x.j, x.s, false)).join('')}</div></section>`;
+  const gov = `<section class="sec band" aria-labelledby="jbg"><h2 id="jbg">${esc(tx('Government jobs that fit you', 'Empleos de gobierno a tu medida'))}</h2>
+    <ul class="list">${ranked.filter(x => x.j.gov).slice(0, 5).map(x => `<li><b>${esc(x.j.t)}</b> <span class="small muted">${x.s.v}%</span> · ${ext(`https://www.usajobs.gov/Search/Results?k=${enc(jbQ(x.j))}${W ? '&l=' + enc(W) : ''}`, tx('USAJOBS', 'USAJOBS'))} · ${ext(`https://www.google.com/search?q=${enc(jbQ(x.j) + ' jobs ' + W + ' site:.gov')}`, tx('state, city and county', 'estado, ciudad y condado'))}</li>`).join('')}</ul>
+    <p class="row"><a class="btn quiet" href="#govjobs">${esc(tx('Government jobs in my state', 'Empleos de gobierno en mi estado'))}</a>${J.profile.veteran ? ext('https://www.fedshirevets.gov/', 'FedsHireVets') : ''}</p></section>`;
+  const fromCourses = mine.length ? `<section class="sec band" aria-labelledby="jbc"><h2 id="jbc">${esc(tx('Jobs from my courses', 'Empleos de mis cursos'))}</h2><ul class="list">${mine.map(c => `<li><a href="#jobsfor/${c.id}">${esc(c.title)}</a>: <span class="small">${esc(jbForCourse(c.id).slice(0, 3).map(j => j.t).join(', '))}</span></li>`).join('')}</ul></section>` : '';
+  const svc = `<section class="sec band" aria-labelledby="jbs"><h2 id="jbs">${esc(tx('Free public job services', 'Servicios públicos de empleo gratuitos'))}</h2>${JB_SERVICES.map(([h, rows]) => `<h3>${esc(h)}</h3><ul class="list small">${rows.map(r => `<li>${ext(r[1], r[0])}<br><span class="muted">${esc(r[2])}</span></li>`).join('')}</ul>`).join('')}</section>`;
+  return head + jbTabs('jobs') + steps + prof + matches + gov + fromCourses + svc + jbScam() + jbFoot();
+};
+document.addEventListener('submit', e => {
+  const f = e.target; if (f.dataset.jbform !== 'profile') return; e.preventDefault();
+  const d = Object.fromEntries(new FormData(f)), P = jbS().profile;
+  P.where = String(d.where || '').trim().slice(0, 60); P.titles = String(d.titles || '').trim().slice(0, 160); P.edu = d.edu || ''; P.train = d.train || '';
+  P.remote = !!d.remote; P.veteran = !!d.veteran; save(); log('Saved job profile'); redraw(); toast(tx('Job profile saved. Your matches are updated.', 'Perfil guardado. Tus coincidencias se actualizaron.'));
+});
+
+/* ---------- #careermatch ---------- */
+V.careermatch = () => {
+  const head = jbHead(tx('Jobs and careers', 'Empleos y carreras'), tx('Career match score', 'Puntaje de compatibilidad profesional'), tx('Rate 36 activities. McLearn finds your top interest areas, then scores how compatible you are with each job using your interests, the McLearn courses you are taking and the training time you have.', 'Califica 36 actividades. McLearn encuentra tus áreas de interés y calcula tu compatibilidad con cada empleo según tus intereses, tus cursos y tu tiempo de formación.'));
+  if (jbKid()) return head + jbKidNote();
+  const J = jbS(), n = JB_ITEMS.length;
+  if (JB_IP.i < n && (JB_IP.run || !J.ip)) {
+    const it = JB_ITEMS[JB_IP.i], p = Math.round(JB_IP.i / n * 100);
+    return head + jbTabs('careermatch') + `<section class="band cq jb-ip" aria-labelledby="jbq"><p class="small muted">${esc(tx(`Statement ${JB_IP.i + 1} of ${n}`, `Frase ${JB_IP.i + 1} de ${n}`))}</p>
+      <div class="cq-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="${p}" aria-label="${esc(tx('Progress', 'Avance'))}"><i style="width:${p}%"></i></div>
+      <p class="small">${esc(tx('How much would you enjoy this? Don\'t worry about training or pay.', '¿Cuánto disfrutarías esto? No pienses en la formación ni el sueldo.'))}</p>
+      <h2 id="jbq">${esc(tx(it[1], it[2]))}</h2>
+      <div class="cq-opts jb-scale">${JB_SCALE.map((s, k) => `<button class="btn quiet cq-opt${JB_IP.a[JB_IP.i] === k ? ' on' : ''}" data-act="jbIp" data-k="${k}">${esc(tx(s[0], s[1]))}</button>`).join('')}</div>
+      <div class="row">${JB_IP.i > 0 ? `<button class="btn quiet sm" data-act="jbIpBack">${esc(tx('Previous', 'Anterior'))}</button>` : ''}${J.ip ? `<button class="btn quiet sm" data-act="jbIpCancel">${esc(tx('Keep my last results', 'Conservar mis resultados'))}</button>` : ''}</div></section>
+      <p class="tiny muted">${esc(tx('Exploration only, not a test you pass or fail. McLearn\'s own statements, built on the six Holland interest areas the U.S. Department of Labor also uses.', 'Solo para explorar, no se aprueba ni se reprueba. Frases propias de McLearn, basadas en las seis áreas de interés de Holland.'))}</p>`;
+  }
+  const r = J.ip.r, order = Object.keys(JB_AREAS).sort((a, b) => r[b] - r[a]);
+  const bars = `<div class="jb-bars">${order.map(L => `<div class="jb-bar"><span><b>${esc(tx(JB_AREAS[L][0][0], JB_AREAS[L][0][1]))}</b> <small class="muted">${esc(tx(JB_AREAS[L][1][0], JB_AREAS[L][1][1]))}</small></span><i style="--w:${Math.round(r[L] * 100)}%" aria-hidden="true"></i><em>${Math.round(r[L] * 100)}</em></div>`).join('')}</div>`;
+  const ranked = jbRanked(), fields = {};
+  ranked.forEach(x => { (fields[x.j.f] = fields[x.j.f] || []).push(x.s.v); });
+  const fieldTop = Object.entries(fields).map(([f, v]) => [f, Math.round(v.slice(0, 3).reduce((a, b) => a + b, 0) / Math.min(3, v.length))]).sort((a, b) => b[1] - a[1]).slice(0, 5);
+  const P = J.profile;
+  return head + jbTabs('careermatch') + `<section class="sec band" aria-labelledby="jbr" id="jbres" tabindex="-1"><h2 id="jbr">${esc(tx(`Your interest code: ${J.ip.code}`, `Tu código de intereses: ${J.ip.code}`))}</h2>
+    <p class="small">${esc(tx('Your top three areas, in order. Jobs that share them tend to feel like a good fit.', 'Tus tres áreas principales, en orden. Los empleos que las comparten suelen sentirse bien.'))} <span class="muted">${esc(tx('Taken', 'Hecho'))} ${esc(J.ip.date)}</span></p>${bars}
+    <div class="row"><button class="btn quiet sm" data-act="jbIpAgain">${esc(tx('Take it again', 'Hacerlo de nuevo'))}</button>${ext('https://www.mynextmove.org/explore/ip', tx('Also try the official O*NET Interest Profiler', 'Prueba también el perfil oficial de O*NET'))}</div></section>
+    ${P.edu === '' || P.train === '' ? `<p class="note small">${esc(tx('Add your education and training time to your job profile so the score knows what you can start now.', 'Agrega tu educación y tiempo de formación a tu perfil para que el puntaje sepa qué puedes empezar ya.'))} <a href="#jobs">${esc(tx('Edit my job profile', 'Editar mi perfil'))}</a></p>` : ''}
+    <section class="sec band" aria-labelledby="jbf"><h2 id="jbf">${esc(tx('Career fields for you', 'Campos profesionales para ti'))}</h2><ol class="jb-fields">${fieldTop.map(([f, v]) => `<li><b>${esc(jbField(f))}</b> <span class="jb-pill">${v}%</span></li>`).join('')}</ol></section>
+    <section class="sec" aria-labelledby="jbt"><h2 id="jbt">${esc(tx('Your most compatible jobs', 'Tus empleos más compatibles'))}</h2><div class="jb-grid">${ranked.slice(0, 10).map(x => jbCard(x.j, x.s)).join('')}</div></section>
+    <section class="sec band" aria-labelledby="jba"><h2 id="jba">${esc(tx(`Every job, scored (${ranked.length})`, `Todos los empleos con puntaje (${ranked.length})`))}</h2><div class="tablewrap"><table><thead><tr><th scope="col">${esc(tx('Job', 'Empleo'))}</th><th scope="col">${esc(tx('Field', 'Campo'))}</th><th scope="col">${esc(tx('Score', 'Puntaje'))}</th><th scope="col">${esc(tx('Code', 'Código'))}</th></tr></thead><tbody>
+      ${ranked.map(x => `<tr><td>${esc(x.j.t)}</td><td>${esc(jbField(x.j.f))}</td><td><b>${x.s.v}%</b> <span class="tiny muted">${esc(jbLabel(x.s.v))}</span></td><td>${esc(x.j.code)}</td></tr>`).join('')}</tbody></table></div></section>
+    <div class="note small"><b>${esc(tx('How the score works:', 'Cómo funciona el puntaje:'))}</b> ${esc(tx('half comes from how well the job\'s interest areas match yours, a fifth from your progress in related McLearn courses, and the rest from whether your education and training time fit how people usually start. Jobs you list in your profile get a small boost. Job interest codes are McLearn estimates; O*NET lists the official ones. This is a guide for exploring, not a prediction or a hiring test.', 'la mitad viene de cuánto coinciden las áreas de interés del empleo con las tuyas, una quinta parte de tu avance en cursos relacionados de McLearn y el resto de si tu educación y tiempo de formación encajan con cómo se empieza. Los empleos que anotas en tu perfil suben un poco. Los códigos son estimaciones de McLearn; O*NET tiene los oficiales. Es una guía, no una predicción ni una prueba de contratación.'))}</div>` + jbFoot();
+};
+A.jbIp = b => { JB_IP.run = true; JB_IP.a[JB_IP.i] = +b.dataset.k; JB_IP.a.length = JB_IP.i + 1; JB_IP.i++;
+  if (JB_IP.i >= JB_ITEMS.length) { const sum = {}, cnt = {}; JB_ITEMS.forEach((it, k) => { sum[it[0]] = (sum[it[0]] || 0) + JB_IP.a[k]; cnt[it[0]] = (cnt[it[0]] || 0) + 1; });
+    const r = {}; Object.keys(JB_AREAS).forEach(L => r[L] = +(sum[L] / (cnt[L] * 4)).toFixed(3));
+    const code = Object.keys(r).sort((a, b) => r[b] - r[a]).slice(0, 3).join('');
+    jbS().ip = {r, code, a:JB_IP.a.slice(), date:localDay()}; JB_IP.run = false; log('Career match score: ' + code); save(); }
+  redraw(); const t = $(JB_IP.i >= JB_ITEMS.length ? '#jbres' : '#jbq'); if (t) { t.setAttribute('tabindex', '-1'); t.focus(); } };
+A.jbIpBack = () => { if (JB_IP.i > 0) JB_IP.i--; redraw(); const t = $('#jbq'); if (t) { t.setAttribute('tabindex', '-1'); t.focus(); } };
+A.jbIpAgain = () => { JB_IP.i = 0; JB_IP.a = []; JB_IP.run = true; redraw(); const t = $('#jbq'); if (t) { t.setAttribute('tabindex', '-1'); t.focus(); } };
+A.jbIpCancel = () => { JB_IP.i = JB_ITEMS.length; JB_IP.run = false; redraw(); };
+
+/* ---------- #jobsearch ---------- */
+const JB_SRCH = {q:'', where:null, remote:false, appr:false};
+V.jobsearch = () => {
+  const head = jbHead(tx('Jobs and careers', 'Empleos y carreras'), tx('Search any job', 'Buscar cualquier empleo'), tx('Type any job, skill or employer. McLearn builds the search for every free public job service, government job site and major job board, so one search covers them all.', 'Escribe cualquier empleo, habilidad o empleador. McLearn arma la búsqueda para cada servicio público, sitio de gobierno y bolsa de trabajo.'));
+  if (jbKid()) return head + jbKidNote();
+  const J = jbS(), W = JB_SRCH.where === null ? jbWhere() : JB_SRCH.where;
+  const form = `<form class="form jb-sform" data-jbform="search" role="search"><div><label for="jbsq">${esc(tx('Job, skill or employer', 'Empleo, habilidad o empleador'))}</label><input id="jbsq" name="q" maxlength="80" value="${esc(JB_SRCH.q)}" placeholder="${esc(tx('for example: pharmacy technician', 'por ejemplo: técnico de farmacia'))}" required></div>
+    <div><label for="jbsw">${esc(tx('Where', 'Dónde'))}</label><input id="jbsw" name="where" maxlength="60" value="${esc(W)}" placeholder="${esc(tx('City, state or ZIP', 'Ciudad, estado o código postal'))}"></div>
+    <div class="jb-checks"><label class="check"><input type="checkbox" name="remote"${JB_SRCH.remote ? ' checked' : ''}><span>${esc(tx('Remote only', 'Solo remoto'))}</span></label><label class="check"><input type="checkbox" name="appr"${JB_SRCH.appr ? ' checked' : ''}><span>${esc(tx('Include apprenticeships', 'Incluir aprendizajes'))}</span></label></div>
+    <div style="align-self:end"><button class="btn">${ico('jobsearch')}<span>${esc(tx('Search', 'Buscar'))}</span></button></div></form>`;
+  const res = JB_SRCH.q ? `<section class="sec band" aria-labelledby="jbsr" id="jbsres" tabindex="-1"><h2 id="jbsr">${esc(tx(`Open "${JB_SRCH.q}" on each site`, `Abrir "${JB_SRCH.q}" en cada sitio`))}</h2>${jbLinkList(JB_SRCH.q, W, {remote:JB_SRCH.remote, appr:JB_SRCH.appr, postal:/postal|usps|mail carrier/i.test(JB_SRCH.q)})}
+    <div class="row"><button class="btn sm quiet" data-act="jbSaveSearch">${esc(tx('Save this search', 'Guardar esta búsqueda'))}</button>${ext('https://www.onetonline.org/find/quick?s=' + enc(JB_SRCH.q), tx('Learn about this job (O*NET)', 'Conoce este empleo (O*NET)'))}</div>
+    ${(() => { const like = JB_JOBS.filter(j => (j.t + ' ' + jbField(j.f)).toLowerCase().includes(JB_SRCH.q.toLowerCase().split(/\s+/)[0] || '~')).slice(0, 3); return like.length ? `<p class="small">${esc(tx('McLearn courses for this:', 'Cursos de McLearn para esto:'))} ${[...new Set(like.flatMap(j => j.courses))].map(byId).filter(Boolean).slice(0, 4).map(c => `<a href="#course-${c.slug}">${esc(c.title)}</a>`).join(', ')}</p>` : ''; })()}</section>` : '';
+  const saved = J.searches.length ? `<section class="sec band"><h2>${esc(tx('My saved searches', 'Mis búsquedas guardadas'))}</h2><ul class="list">${J.searches.map((s, k) => `<li><button class="link ilink" data-act="jbRunSearch" data-k="${k}">${esc(s.q)}${s.where ? ' · ' + esc(s.where) : ''}${s.remote ? ' · ' + esc(tx('remote', 'remoto')) : ''}</button> <button class="btn sm quiet" data-act="jbDelSearch" data-k="${k}" aria-label="${esc(tx('Remove', 'Quitar'))} ${esc(s.q)}">${esc(tx('Remove', 'Quitar'))}</button></li>`).join('')}</ul></section>` : '';
+  const ideas = `<section class="sec band"><h2>${esc(tx('Quick searches', 'Búsquedas rápidas'))}</h2><div class="jb-chips">${jbRanked().slice(0, 12).map(x => `<button class="btn sm quiet" data-act="jbQuick" data-q="${esc(jbQ(x.j))}" data-a="${x.j.appr ? 1 : 0}">${esc(jbQ(x.j))}</button>`).join('')}</div><p class="tiny muted">${esc(tx('Your best matches, from your career match score.', 'Tus mejores coincidencias, según tu puntaje.'))}</p></section>`;
+  const tips = `<section class="sec band"><h2>${esc(tx('Search like a pro', 'Busca como profesional'))}</h2><ul class="list small">
+    <li>${esc(tx('Try two or three job titles for the same work (for example: "medical assistant", "clinical assistant", "patient care assistant").', 'Prueba dos o tres nombres para el mismo trabajo (por ejemplo: "asistente médico", "asistente clínico").'))}</li>
+    <li>${esc(tx('Search your skills too ("forklift", "Excel", "bilingual Spanish"), not only titles.', 'Busca también tus habilidades ("montacargas", "Excel", "bilingüe"), no solo puestos.'))}</li>
+    <li>${esc(tx('Government jobs post closing dates. Apply early and answer every question in the announcement.', 'Los empleos de gobierno tienen fecha de cierre. Solicita pronto y responde cada pregunta del anuncio.'))}</li>
+    <li>${esc(tx('Match each résumé to the posting: use the Job posting check in the résumé builder.', 'Ajusta cada currículum a la vacante con la revisión de vacante del creador de currículum.'))} <a href="#resume">${esc(tx('Open the résumé builder', 'Abrir el creador de currículum'))}</a></li>
+    <li>${esc(tx('Your local American Job Center helps for free, in person.', 'Tu American Job Center local ayuda gratis y en persona.'))} ${ext('https://www.careeronestop.org/LocalHelp/AmericanJobCenters/find-american-job-centers.aspx', tx('Find one near you', 'Encuentra uno cerca'))}</li></ul></section>`;
+  return head + jbTabs('jobsearch') + `<section class="band">${form}</section>` + res + ideas + saved + tips + jbScam() + jbFoot();
+};
+document.addEventListener('submit', e => {
+  const f = e.target; if (f.dataset.jbform !== 'search') return; e.preventDefault(); const d = Object.fromEntries(new FormData(f));
+  JB_SRCH.q = String(d.q || '').trim().slice(0, 80); JB_SRCH.where = String(d.where || '').trim().slice(0, 60); JB_SRCH.remote = !!d.remote; JB_SRCH.appr = !!d.appr;
+  redraw(); const t = $('#jbsres'); if (t) t.focus();
+});
+A.jbQuick = b => { JB_SRCH.q = b.dataset.q; JB_SRCH.appr = b.dataset.a === '1'; redraw(); const t = $('#jbsres'); if (t) t.focus(); };
+A.jbSaveSearch = () => { const J = jbS(), s = {q:JB_SRCH.q, where:JB_SRCH.where === null ? jbWhere() : JB_SRCH.where, remote:JB_SRCH.remote, appr:JB_SRCH.appr};
+  if (!s.q) return; if (!J.searches.some(x => x.q === s.q && x.where === s.where && x.remote === s.remote)) J.searches.unshift(s); J.searches = J.searches.slice(0, 20); save(); redraw(); toast(tx('Search saved.', 'Búsqueda guardada.')); };
+A.jbRunSearch = b => { const s = jbS().searches[+b.dataset.k]; if (!s) return; Object.assign(JB_SRCH, s); redraw(); const t = $('#jbsres'); if (t) t.focus(); };
+A.jbDelSearch = b => { jbS().searches.splice(+b.dataset.k, 1); save(); redraw(); };
+
+/* ---------- #jobtracker ---------- */
+const JB_STAT = [['saved', 'Saved', 'Guardado'], ['applied', 'Applied', 'Solicitado'], ['interview', 'Interview', 'Entrevista'], ['offer', 'Offer', 'Oferta'], ['closed', 'Not selected', 'No seleccionado']];
+const jbWeekStart = () => { const d = new Date(); d.setHours(0, 0, 0, 0); d.setDate(d.getDate() - d.getDay()); return localDay(d); };
+V.jobtracker = () => {
+  const head = jbHead(tx('Jobs and careers', 'Empleos y carreras'), tx('My job applications', 'Mis solicitudes de empleo'), tx('Keep every job you save or apply for in one place, with the next step and a weekly goal.', 'Guarda cada empleo en un solo lugar, con el siguiente paso y una meta semanal.'));
+  if (jbKid()) return head + jbKidNote();
+  const J = jbS(), wk = jbWeekStart(), thisWeek = J.apps.filter(a => a.status !== 'saved' && (a.applied || '') >= wk).length, p = J.goal ? Math.min(100, Math.round(thisWeek / J.goal * 100)) : 0;
+  const counts = JB_STAT.map(([k, en, es]) => `<div class="stat"><span>${esc(tx(en, es))}</span><b>${J.apps.filter(a => a.status === k).length}</b></div>`).join('');
+  const form = `<form class="form" data-jbform="app"><div><label for="jaT">${esc(tx('Job title', 'Puesto'))}</label><input id="jaT" name="title" maxlength="100" required></div><div><label for="jaO">${esc(tx('Employer', 'Empleador'))}</label><input id="jaO" name="org" maxlength="100"></div>
+    <div><label for="jaL">${esc(tx('Link to the posting', 'Enlace a la vacante'))}</label><input id="jaL" name="link" type="url" maxlength="400" placeholder="https://"></div><div><label for="jaS">${esc(tx('Status', 'Estado'))}</label><select id="jaS" name="status">${JB_STAT.map(([k, en, es]) => `<option value="${k}">${esc(tx(en, es))}</option>`).join('')}</select></div>
+    <div><label for="jaN">${esc(tx('Next step and date', 'Siguiente paso y fecha'))}</label><input id="jaN" name="next" maxlength="120" placeholder="${esc(tx('Follow up on Friday', 'Dar seguimiento el viernes'))}"></div><div style="align-self:end"><button class="btn">${esc(tx('Add', 'Agregar'))}</button></div></form>`;
+  const rows = J.apps.map(a => `<tr><td><b>${a.link && /^https:\/\//.test(a.link) ? ext(a.link, a.title) : esc(a.title)}</b>${a.org ? `<br><span class="small muted">${esc(a.org)}</span>` : ''}</td>
+    <td><label class="sr" for="st${a.id}">${esc(tx('Status', 'Estado'))}</label><select id="st${a.id}" data-act="jbAppStatus" data-id="${a.id}">${JB_STAT.map(([k, en, es]) => `<option value="${k}"${a.status === k ? ' selected' : ''}>${esc(tx(en, es))}</option>`).join('')}</select></td>
+    <td class="small">${esc(a.next || '')}${a.applied ? `<br><span class="tiny muted">${esc(tx('Applied', 'Solicitado'))} ${esc(a.applied)}</span>` : ''}</td>
+    <td><a class="btn sm quiet" href="#coverletter" data-act="jbLetterFor" data-id="${a.id}">${esc(tx('Cover letter', 'Carta'))}</a> <button class="btn sm quiet" data-act="jbAppDel" data-id="${a.id}">${esc(tx('Remove', 'Quitar'))}</button></td></tr>`).join('');
+  return head + jbTabs('jobtracker') + `<section class="sec band"><h2>${esc(tx('This week', 'Esta semana'))}</h2><div class="row jb-week">${typeof ring === 'function' ? ring(p, tx(`${thisWeek} of ${J.goal} applications this week`, `${thisWeek} de ${J.goal} solicitudes esta semana`), 'lg') : ''}<div><b class="bignum">${thisWeek}<small>/${J.goal}</small></b><span class="muted small">${esc(tx('applications this week', 'solicitudes esta semana'))}</span>
+    <form class="row" data-jbform="goal"><label for="jbGoal" class="small">${esc(tx('Weekly goal', 'Meta semanal'))}</label><input id="jbGoal" name="goal" type="number" min="0" max="50" value="${J.goal}" style="width:5em"><button class="btn sm quiet">${esc(tx('Save', 'Guardar'))}</button></form></div></div><div class="stats jb-stats">${counts}</div></section>
+    <section class="sec band"><h2>${esc(tx('Add a job', 'Agregar un empleo'))}</h2>${form}</section>
+    <section class="sec band"><h2>${esc(tx('My list', 'Mi lista'))}</h2>${J.apps.length ? `<div class="tablewrap"><table class="jb-table"><thead><tr><th scope="col">${esc(tx('Job', 'Empleo'))}</th><th scope="col">${esc(tx('Status', 'Estado'))}</th><th scope="col">${esc(tx('Next step', 'Siguiente paso'))}</th><th scope="col"><span class="sr">${esc(tx('Actions', 'Acciones'))}</span></th></tr></thead><tbody>${rows}</tbody></table></div>` : `<p class="muted">${esc(tx('Nothing yet. Save jobs from your matches or add one here.', 'Aún nada. Guarda empleos de tus coincidencias o agrega uno aquí.'))}</p>`}</section>
+    <section class="sec band"><h2>${esc(tx('After you apply', 'Después de solicitar'))}</h2><ul class="list small"><li>${esc(tx('Follow up by email about a week after applying, unless the posting says not to.', 'Da seguimiento por correo una semana después, salvo que la vacante diga lo contrario.'))}</li><li>${esc(tx('Before an interview, practice telling three short stories: a problem you solved, a time you helped a customer or teammate, and something you learned fast.', 'Antes de una entrevista, practica tres historias: un problema que resolviste, una vez que ayudaste a alguien y algo que aprendiste rápido.'))}</li><li>${esc(tx('Send a thank-you note within a day of every interview.', 'Envía una nota de agradecimiento el día de cada entrevista.'))}</li></ul></section>` + jbFoot();
+};
+document.addEventListener('submit', e => {
+  const f = e.target, k = f.dataset.jbform; if (k !== 'app' && k !== 'goal') return; e.preventDefault(); const d = Object.fromEntries(new FormData(f)), J = jbS();
+  if (k === 'goal') { J.goal = Math.max(0, Math.min(50, Math.round(+d.goal) || 0)); save(); redraw(); toast(tx('Weekly goal saved.', 'Meta guardada.')); return; }
+  const title = String(d.title || '').trim().slice(0, 100); if (!title) return;
+  const a = {id:uid(), title, org:String(d.org || '').trim().slice(0, 100), link:String(d.link || '').trim().slice(0, 400), status:JB_STAT.some(s => s[0] === d.status) ? d.status : 'saved', date:localDay(), next:String(d.next || '').trim().slice(0, 120), notes:''};
+  if (a.status !== 'saved') a.applied = localDay(); J.apps.unshift(a); log('Job application: ' + title); save(); redraw(); toast(tx('Added to your list.', 'Agregado a tu lista.'));
+});
+A.jbAppStatus = t => { const a = jbS().apps.find(x => x.id === t.dataset.id); if (!a) return; a.status = t.value; if (a.status !== 'saved' && !a.applied) a.applied = localDay(); save(); redraw(); };
+A.jbAppDel = b => { const J = jbS(), a = J.apps.find(x => x.id === b.dataset.id); if (!a) return; ask(tx(`Remove "${a.title}" from your list?`, `¿Quitar "${a.title}" de tu lista?`), () => { J.apps = J.apps.filter(x => x !== a); save(); redraw(); }, tx('Remove', 'Quitar')); };
+
+/* ---------- #jobsfor/<course id>: jobs a course leads to ---------- */
+PV.jobsfor = id => {
+  const c = byId(id); if (!c) return V.notFound('jobsfor/' + id);
+  const head = jbHead(tx('Jobs and careers', 'Empleos y carreras'), tx(`Jobs for ${c.title}`, `Empleos para ${c.title}`), tx('Jobs this course can help you prepare for, scored for you, with ready-made searches near you and in government.', 'Empleos para los que este curso te ayuda a prepararte, con tu puntaje y búsquedas listas cerca de ti y en el gobierno.'));
+  if (jbKid()) return head + jbKidNote();
+  const list = jbForCourse(c.id).map(j => ({j, s:jbScore(j)})).sort((a, b) => b.s.v - a.s.v);
+  return head + jbTabs('') + `<p class="row"><a class="btn quiet" href="#course-${c.slug}">${esc(tx('Back to the course', 'Volver al curso'))}</a><a class="btn quiet" href="#resume">${esc(tx('Add this course to my résumé', 'Agregar este curso a mi currículum'))}</a></p>
+    <div class="jb-grid">${list.map((x, k) => jbCard(x.j, x.s, k === 0)).join('')}</div>
+    <p class="note small">${esc(tx('A McLearn course prepares you; it is not a license, certification or college credit. Employers and your state set the actual requirements, so read each posting.', 'Un curso de McLearn te prepara; no es licencia, certificación ni crédito universitario. Los empleadores y tu estado fijan los requisitos; lee cada vacante.'))}</p>` + jbScam() + jbFoot();
+};
+/* Every course page gets a "Jobs this course can lead to" card on its home area. */
+const _jbCourse = V.course;
+V.course = c => { const h = _jbCourse(c); if (jbKid()) return h; const js = jbForCourse(c.id).slice(0, 4); if (!js.length) return h;
+  return h + `<section class="sec band jb-cjobs" id="jbcourse" aria-labelledby="jbch"><h2 id="jbch">${ico('jobs')}<span>${esc(tx('Jobs this course can lead to', 'Empleos a los que lleva este curso'))}</span></h2>
+    <p class="small">${js.map(j => `<span class="jb-chip">${esc(j.t)}</span>`).join(' ')}</p><p class="row"><a class="btn sm" href="#jobsfor/${c.id}">${esc(tx('See jobs and openings near me', 'Ver empleos y vacantes cerca'))}</a><a class="btn sm quiet" href="#resume">${esc(tx('Build my résumé', 'Crear mi currículum'))}</a></p></section>`; };
+if (typeof chArea === 'function') { const _jbArea = chArea; chArea = el => el.id === 'jbcourse' ? 'home' : _jbArea(el); }
+
+/* Point to the Job Center from the career quiz, Study help, the schools and My state. */
+if (typeof V.careers === 'function') { const _jbCq = V.careers; V.careers = () => { const h = _jbCq(); return h.includes('id="cqres"') ? h.replace('<div class="note small"><b>', `<p class="row"><a class="btn" href="#careermatch">${esc(tx(`Get my career match score for ${JB_JOBS.length} jobs`, `Mi puntaje de compatibilidad con ${JB_JOBS.length} empleos`))}</a><a class="btn quiet" href="#jobs">${esc(tx('Open the Job Center', 'Abrir el Centro de empleo'))}</a></p><div class="note small"><b>`) : h; }; }
+if (typeof V.studyhelp === 'function') { const _jbStudy = V.studyhelp; V.studyhelp = () => _jbStudy().replace('<div class="helpgrid">', `<div class="helpgrid"><a class="tile helpi" href="#jobs"><span class="stat-ico" aria-hidden="true">${ico('jobs')}</span><b>${esc(tx('Job Center', 'Centro de empleo'))}</b><span class="muted small">${esc(tx('Job matches, search, résumé and cover letter builders.', 'Empleos para ti, búsqueda, currículum y carta.'))}</span></a>`); }
+if (typeof SCHOOLS === 'object') SCHOOLS.forEach(s => { s.tools = s.tools || []; if (!s.tools.some(t => t[0] === 'jobs')) s.tools.unshift(['jobs', 'Job Center']); });
+
+/* ---------- Résumé builder (#resume) and cover letter builder (#coverletter), added 2026-12-21 ----------
+   Step-by-step editor with a live preview, three looks, a résumé check (contact, summary, skills, action verbs,
+   numbers, length), a job posting check (paste a posting, see which of its key words your résumé is missing),
+   skill ideas by career field, and one-click import of finished McLearn courses and McLearn projects.
+   Output: print or save as PDF (the browser's print dialog prints only the document), a Word file (.doc),
+   or plain text for online application forms. Saved in S.jobs.resume and S.jobs.letters with the rest of the
+   learner's progress, so Backup and the free account carry it. Nothing is sent anywhere. */
+I.resume = '<path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6M9 9h2"/>';
+I.coverletter = '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>';
+NAV.push(['resume', 'Résumé builder'], ['coverletter', 'Cover letter builder']);
+if (typeof ES_NAV === 'object') Object.assign(ES_NAV, {'Résumé builder':'Creador de currículum', 'Cover letter builder':'Creador de carta de presentación'});
+
+function rsS(){
+  const J = jbS(), d = {tpl:'classic', name:'', headline:'', email:'', phone:'', city:'', link:'', summary:'', skills:'', exp:[], edu:[], certs:[], extra:[]};
+  J.resume = {...d, ...(J.resume && typeof J.resume === 'object' ? J.resume : {})};
+  ['exp', 'edu', 'certs', 'extra'].forEach(k => { if (!Array.isArray(J.resume[k])) J.resume[k] = []; });
+  if (!Array.isArray(J.letters)) J.letters = []; if (!(J.letterAt >= 0)) J.letterAt = 0;
+  return J.resume;
+}
+const RS_NEW = {exp:{title:'', org:'', city:'', start:'', end:'', bullets:''}, edu:{school:'', cred:'', city:'', year:'', notes:''}, certs:{name:'', org:'', year:''}, extra:{title:'', text:''}};
+const RS_TPL = [['classic', 'Classic', 'Clásico'], ['modern', 'Modern', 'Moderno'], ['compact', 'Compact', 'Compacto']];
+const RS_VERBS = 'achieved adapted addressed administered advised analyzed answered applied arranged assembled assessed assisted audited balanced built calculated cared cataloged changed checked cleaned coached collaborated collected completed composed conducted configured connected constructed consulted coordinated counseled created cut decreased delivered demonstrated designed developed diagnosed directed documented drafted drove earned edited educated eliminated enforced ensured established evaluated exceeded expanded explained facilitated filed fixed followed formed founded generated greeted guided handled helped hired identified implemented improved increased inspected installed instructed interviewed introduced inventoried launched led logged maintained managed measured mentored monitored motivated negotiated operated ordered organized oversaw painted performed planned prepared presented prevented processed produced programmed promoted proposed protected provided published raised recorded recruited reduced repaired replaced reported represented researched resolved responded restored reviewed revised saved scheduled secured served set shipped simplified sold solved sorted spoke staffed streamlined supervised supported taught tested tracked trained transported treated troubleshot tutored updated upgraded used verified volunteered welded won wired wrote'.split(' ');
+const RS_VERBSET = new Set(RS_VERBS);
+/* Skill ideas by career field (JB_JOBS field ids). Learners click to add. */
+const RS_SKILLS = {
+  electrical:['NEC code basics', 'Blueprint reading', 'Conduit bending', 'Circuit troubleshooting', 'Multimeter use', 'Lockout/tagout', 'OSHA safety'],
+  plumbing:['Pipe cutting and joining', 'Blueprint reading', 'Drain and vent systems', 'Water heater service', 'Code compliance', 'Customer communication'],
+  hvac:['EPA 608 refrigerant handling', 'Heat pump service', 'Electrical troubleshooting', 'Airflow and duct basics', 'Preventive maintenance'],
+  construction:['Framing', 'Measuring and layout', 'Power tool safety', 'Blueprint reading', 'Finish carpentry', 'Teamwork on a crew'],
+  welding:['MIG and stick welding', 'Blueprint and weld symbols', 'Metal cutting', 'Fit-up', 'Shop safety'],
+  industrial:['Preventive maintenance', 'PLC basics', 'Hydraulics and pneumatics', 'Mechanical troubleshooting', 'Lockout/tagout', 'Quality checks'],
+  automotive:['Vehicle diagnostics', 'Brake and suspension service', 'Electrical systems', 'Scan tools', 'Work orders'],
+  transport:['Safe driving record', 'Pre-trip inspections', 'Hours-of-service logs', 'Route planning', 'Load securement'],
+  utility:['Water quality testing', 'Pump and valve operation', 'Record keeping', 'Safety procedures', 'Shift work'],
+  safety:['Hazard recognition', 'OSHA standards', 'Incident reporting', 'Safety training', 'Inspections'],
+  healthcare:['Patient care', 'Vital signs', 'Infection control', 'HIPAA privacy', 'Medical terminology', 'Electronic health records', 'CPR/BLS', 'Compassionate communication'],
+  technology:['Troubleshooting', 'Windows and macOS', 'Networking basics', 'Help desk ticketing', 'Cybersecurity basics', 'Microsoft 365 and Google Workspace', 'AI tools', 'Customer service'],
+  office:['Customer service', 'Microsoft Word and Excel', 'Scheduling', 'Data entry', 'Phone and email etiquette', 'Cash handling', 'Problem solving'],
+  business:['Project planning', 'Budgeting', 'Team leadership', 'Process improvement', 'Reporting', 'Vendor relations'],
+  money:['Cash handling', 'Bookkeeping', 'Excel', 'Accuracy and attention to detail', 'Customer confidentiality', 'Budgeting'],
+  education:['Lesson planning', 'Classroom management', 'Differentiated instruction', 'Progress monitoring', 'Family communication', 'Small-group instruction', 'IEP support'],
+  creative:['Video editing', 'Storytelling', 'Social media content', 'Adobe or free editing tools', 'Copywriting', 'Audio recording'],
+  public:['Following procedures', 'Public service', 'Record keeping', 'De-escalation', 'Report writing', 'Physical fitness'],
+  community:['Case notes', 'Community outreach', 'Active listening', 'Resource referral', 'Public speaking', 'Event planning'],
+  language:['Bilingual Spanish and English', 'Interpreting', 'Translation', 'Cultural awareness', 'Customer service'],
+};
+const RS_TOP = () => { try { return jbRanked().slice(0, 4).map(x => x.j.f).filter((f, i, a) => a.indexOf(f) === i); } catch (e) { return ['office']; } };
+
+/* ---------- Text helpers ---------- */
+const rsLines = t => String(t || '').split('\n').map(x => x.replace(/^\s*[-•*]\s*/, '').trim()).filter(Boolean);
+const rsSkills = R => String(R.skills || '').split(/[,;\n]+/).map(x => x.trim()).filter(Boolean);
+function rsCourses(){ return courses.filter(c => isDone(c)).map(c => { const ds = Object.entries(S.lessonDates || {}).filter(([k]) => k.split(':')[0] === c.id).map(([, v]) => v).sort(); return {c, date:ds.length ? ds[ds.length - 1].slice(0, 7) : ''}; }); }
+function rsPlain(R){
+  const L = [], sk = rsSkills(R), contact = [R.city, R.phone, R.email, R.link].filter(Boolean).join(' | ');
+  L.push((R.name || 'Your Name').toUpperCase()); if (R.headline) L.push(R.headline); if (contact) L.push(contact); L.push('');
+  if (R.summary) L.push('SUMMARY', R.summary, '');
+  if (sk.length) L.push('SKILLS', sk.join(' | '), '');
+  if (R.exp.length) { L.push('EXPERIENCE'); R.exp.forEach(e => { L.push([e.title, e.org, e.city].filter(Boolean).join(', ') + (e.start || e.end ? ` (${[e.start, e.end].filter(Boolean).join(' - ')})` : '')); rsLines(e.bullets).forEach(b => L.push('- ' + b)); L.push(''); }); }
+  if (R.edu.length) { L.push('EDUCATION'); R.edu.forEach(e => { L.push([e.cred, e.school, e.city].filter(Boolean).join(', ') + (e.year ? ` (${e.year})` : '')); if (e.notes) L.push('- ' + e.notes); }); L.push(''); }
+  if (R.certs.length) { L.push('CERTIFICATIONS AND TRAINING'); R.certs.forEach(c => L.push('- ' + [c.name, c.org, c.year].filter(Boolean).join(', '))); L.push(''); }
+  R.extra.forEach(x => { if (x.title || x.text) { L.push(String(x.title || 'Activities').toUpperCase()); rsLines(x.text).forEach(b => L.push('- ' + b)); L.push(''); } });
+  return L.join('\n').trim();
+}
+function rsDocHTML(R){
+  const sk = rsSkills(R), contact = [R.city, R.phone, R.email, R.link].filter(Boolean).map(esc).join('<span class="rs-sep"> | </span>');
+  const sec = (h, body) => body ? `<section class="rs-sec"><h2>${esc(h)}</h2>${body}</section>` : '';
+  const ul = t => { const b = rsLines(t); return b.length ? `<ul>${b.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''; };
+  const exp = R.exp.map(e => `<div class="rs-item"><div class="rs-row"><b>${esc(e.title || 'Job title')}</b>${e.start || e.end ? `<span>${esc([e.start, e.end].filter(Boolean).join(' – '))}</span>` : ''}</div>${e.org || e.city ? `<div class="rs-sub">${esc([e.org, e.city].filter(Boolean).join(', '))}</div>` : ''}${ul(e.bullets)}</div>`).join('');
+  const edu = R.edu.map(e => `<div class="rs-item"><div class="rs-row"><b>${esc(e.cred || e.school || 'School')}</b>${e.year ? `<span>${esc(e.year)}</span>` : ''}</div>${e.cred && e.school || e.city ? `<div class="rs-sub">${esc([e.cred ? e.school : '', e.city].filter(Boolean).join(', '))}</div>` : ''}${e.notes ? `<p>${esc(e.notes)}</p>` : ''}</div>`).join('');
+  const certs = R.certs.length ? `<ul>${R.certs.map(c => `<li><b>${esc(c.name)}</b>${c.org ? ', ' + esc(c.org) : ''}${c.year ? ` (${esc(c.year)})` : ''}</li>`).join('')}</ul>` : '';
+  return `<div class="rs-doc rs-${esc(R.tpl)}" id="jbDoc"><header class="rs-head"><h1>${esc(R.name || tx('Your Name', 'Tu nombre'))}</h1>${R.headline ? `<p class="rs-hl">${esc(R.headline)}</p>` : ''}${contact ? `<p class="rs-contact">${contact}</p>` : ''}</header>
+    ${sec(tx('Summary', 'Resumen'), R.summary ? `<p>${esc(R.summary)}</p>` : '')}${sec(tx('Skills', 'Habilidades'), sk.length ? `<p class="rs-skills">${sk.map(esc).join('<span class="rs-sep"> · </span>')}</p>` : '')}
+    ${sec(tx('Experience', 'Experiencia'), exp)}${sec(tx('Education', 'Educación'), edu)}${sec(tx('Certifications and training', 'Certificaciones y formación'), certs)}
+    ${R.extra.map(x => sec(x.title || tx('Activities', 'Actividades'), ul(x.text))).join('')}</div>`;
+}
+
+/* ---------- Résumé check ---------- */
+function rsCheck(R){
+  const out = [], add = (ok, en, es) => out.push([ok, tx(en, es)]);
+  const bullets = R.exp.flatMap(e => rsLines(e.bullets)).concat(R.extra.flatMap(x => rsLines(x.text)));
+  const words = rsPlain(R).split(/\s+/).filter(Boolean).length, sw = String(R.summary || '').split(/\s+/).filter(Boolean).length;
+  add(!!R.name.trim(), 'Your name is at the top.', 'Tu nombre está arriba.');
+  add(!!(R.email.trim() || R.phone.trim()), 'An email or phone number is included.', 'Incluye correo o teléfono.');
+  add(!R.email || /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(R.email.trim()), 'The email address looks complete.', 'El correo parece completo.');
+  add(!!R.city.trim(), 'Your city and state are listed (employers search by location).', 'Incluye tu ciudad y estado.');
+  add(sw >= 15 && sw <= 80, 'The summary is 2 to 4 sentences (15 to 80 words).', 'El resumen tiene 2 a 4 oraciones (15 a 80 palabras).');
+  add(rsSkills(R).length >= 5, 'At least five skills are listed.', 'Hay al menos cinco habilidades.');
+  add(R.exp.length + R.extra.length > 0, 'There is at least one job, volunteer role or project.', 'Hay al menos un empleo, voluntariado o proyecto.');
+  if (bullets.length) {
+    const verb = bullets.filter(b => RS_VERBSET.has(b.split(/\s+/)[0].toLowerCase().replace(/[^a-z]/g, ''))).length;
+    add(verb / bullets.length >= .7, `Most bullets start with an action verb (${verb} of ${bullets.length}).`, `La mayoría de viñetas empiezan con un verbo de acción (${verb} de ${bullets.length}).`);
+    const num = bullets.filter(b => /\d/.test(b)).length;
+    add(num >= Math.min(3, Math.ceil(bullets.length / 3)), `Some bullets show numbers: how many, how much, how often (${num} do).`, `Algunas viñetas muestran números (${num} lo hacen).`);
+    const weak = bullets.filter(b => /^(responsible for|duties included|helped with|worked on|in charge of)/i.test(b)).length;
+    add(!weak, weak ? `${weak} bullet(s) start with weak phrases like "responsible for". Start with what you did.` : 'No weak openers like "responsible for".', weak ? `${weak} viñeta(s) empiezan con frases débiles como "responsable de".` : 'Sin frases débiles.');
+    const first = bullets.filter(b => /\b(I|me|my)\b/.test(b)).length;
+    add(!first, first ? `${first} bullet(s) use "I" or "my". Résumés usually leave those out.` : 'No "I" or "my" in bullets.', first ? `${first} viñeta(s) usan "yo" o "mi".` : 'Sin "yo" ni "mi".');
+    const long = bullets.filter(b => b.split(/\s+/).length > 30).length;
+    add(!long, long ? `${long} bullet(s) run past 30 words. Split or trim them.` : 'Bullets are short enough to skim.', long ? `${long} viñeta(s) pasan de 30 palabras.` : 'Viñetas fáciles de leer.');
+  }
+  add(R.exp.every(e => e.start || e.end), 'Every job has dates.', 'Cada empleo tiene fechas.');
+  add(words <= 700, `Length: about ${words} words (one page is about 450 to 650).`, `Extensión: unas ${words} palabras (una página son 450 a 650).`);
+  return out;
+}
+function rsCheckHTML(R){ const c = rsCheck(R), n = c.filter(x => x[0]).length, p = Math.round(n / c.length * 100);
+  return `<div class="rs-score"><b>${p}%</b><span>${esc(tx(`${n} of ${c.length} checks passed`, `${n} de ${c.length} revisiones aprobadas`))}</span></div><ul class="rs-checks">${c.map(([ok, t]) => `<li class="${ok ? 'ok' : 'no'}"><span aria-hidden="true">${ok ? '✓' : '•'}</span><span><span class="sr">${ok ? tx('Done:', 'Listo:') : tx('To do:', 'Por hacer:')} </span>${esc(t)}</span></li>`).join('')}</ul>`; }
+
+/* ---------- Job posting check ---------- */
+const RS_STOP = new Set('a about above across after again against all also am an and any are as at be because been before being below between both but by can could did do does doing down during each either etc few for from further had has have having he her here hers him his how i if in into is it its just may me might more most must my no nor not now of off on once only or other our out over own per please plus same she should so some such than that the their them then there these they this those through to too under until up upon us very via was we were what when where which while who whom why will with within without would you your yours able ability including include includes including job jobs position role work working candidate candidates applicant applicants company team year years experience required requirements preferred qualifications responsibilities duties must strong excellent good great new well using use other others time full part apply equal opportunity employer benefits pay salary hour hours day days week weekly per looking seeking ideal'.split(' '));
+function rsKeywords(text){
+  const words = String(text || '').toLowerCase().replace(/[^a-z0-9+#.\s/-]/g, ' ').split(/\s+/).map(w => w.replace(/^[^a-z0-9]+|[^a-z0-9+#]+$/g, '')).filter(w => w.length > 2 && !RS_STOP.has(w) && !/^\d+$/.test(w));
+  const f = {}; words.forEach(w => f[w] = (f[w] || 0) + 1);
+  for (let i = 0; i < words.length - 1; i++) { const b = words[i] + ' ' + words[i + 1]; f[b] = (f[b] || 0) + 1; }
+  return Object.entries(f).filter(([k, n]) => k.includes(' ') ? n >= 2 : true).sort((a, b) => b[1] - a[1] || b[0].length - a[0].length).slice(0, 30).map(x => x[0]);
+}
+const RS_POST = {text:''};
+function rsPostHTML(R){
+  if (!RS_POST.text.trim()) return `<p class="small muted">${esc(tx('Paste a job posting to see which of its key words your résumé already uses and which are missing. Add the missing ones only where they are true for you.', 'Pega una vacante para ver qué palabras clave ya usa tu currículum y cuáles faltan. Agrega solo las que sean ciertas para ti.'))}</p>`;
+  const kw = rsKeywords(RS_POST.text), mine = rsPlain(R).toLowerCase(), hit = kw.filter(k => mine.includes(k)), miss = kw.filter(k => !mine.includes(k)), p = kw.length ? Math.round(hit.length / kw.length * 100) : 0;
+  return `<div class="rs-score"><b>${p}%</b><span>${esc(tx(`of the posting's ${kw.length} key words are in your résumé`, `de las ${kw.length} palabras clave están en tu currículum`))}</span></div>
+    <p class="small"><b>${esc(tx('Missing', 'Faltan'))}:</b> ${miss.map(k => `<button class="jb-chip rs-addkw" data-act="rsAddSkill" data-s="${esc(k)}" title="${esc(tx('Add to skills', 'Agregar a habilidades'))}">+ ${esc(k)}</button>`).join(' ') || esc(tx('none', 'ninguna'))}</p>
+    <p class="small"><b>${esc(tx('Already there', 'Ya están'))}:</b> ${hit.map(k => `<span class="jb-chip on">${esc(k)}</span>`).join(' ') || '—'}</p>
+    <p class="tiny muted">${esc(tx('Many employers use software that scans for these words. Aim for 60% or more, and never add a skill you do not have.', 'Muchos empleadores usan programas que buscan estas palabras. Busca 60% o más, sin agregar habilidades que no tienes.'))}</p>`;
+}
+
+/* ---------- Editor ---------- */
+const rsIn = (path, label, val, o) => { o = o || {}; const id = 'rs_' + path.replace(/\./g, '_');
+  return `<div${o.wide ? ' class="rs-wide"' : ''}><label for="${id}">${esc(label)}</label>${o.area ? `<textarea id="${id}" data-rs="${path}" rows="${o.rows || 4}" maxlength="${o.max || 2000}" placeholder="${esc(o.ph || '')}">${esc(val)}</textarea>` : `<input id="${id}" data-rs="${path}" maxlength="${o.max || 120}" value="${esc(val)}" placeholder="${esc(o.ph || '')}"${o.type ? ` type="${o.type}"` : ''}${o.ac ? ` autocomplete="${o.ac}"` : ''}>`}</div>`; };
+const rsEntryBar = (k, i, n) => `<div class="row rs-ebar">${i > 0 ? `<button class="btn sm quiet" data-act="rsMove" data-k="${k}" data-i="${i}">${esc(tx('Move up', 'Subir'))}</button>` : ''}<button class="btn sm quiet" data-act="rsDel" data-k="${k}" data-i="${i}">${esc(tx('Remove', 'Quitar'))}</button></div>`;
+function rsEditor(R){
+  const fs = (id, h, body, open) => `<details class="rs-step" id="${id}"${open ? ' open' : ''}><summary>${esc(h)}</summary><div class="rs-body">${body}</div></details>`;
+  const P = jbS().profile, top = RS_TOP(), ideas = [...new Set(top.flatMap(f => RS_SKILLS[f] || []))].filter(s => !rsSkills(R).map(x => x.toLowerCase()).includes(s.toLowerCase())).slice(0, 14);
+  const done = rsCourses(), haveC = R.certs.map(c => c.name);
+  const contact = `<div class="form rs-grid">${rsIn('name', tx('Full name', 'Nombre completo'), R.name, {ac:'name'})}${rsIn('headline', tx('Headline (the job you want, or who you are)', 'Título (el empleo que buscas)'), R.headline, {ph:tx('Certified Nursing Assistant', 'Asistente de enfermería certificado')})}
+    ${rsIn('email', tx('Email', 'Correo'), R.email, {type:'email', ac:'email'})}${rsIn('phone', tx('Phone', 'Teléfono'), R.phone, {type:'tel', ac:'tel'})}${rsIn('city', tx('City, state', 'Ciudad, estado'), R.city, {ph:'Jackson, MS'})}${rsIn('link', tx('LinkedIn or portfolio link (optional)', 'LinkedIn o portafolio (opcional)'), R.link, {max:200})}</div>
+    <p class="tiny muted">${esc(tx('Leave off your street address, birth date, photo and Social Security number.', 'No pongas tu dirección, fecha de nacimiento, foto ni número de Seguro Social.'))}</p>`;
+  const summary = `<div class="form">${rsIn('summary', tx('Summary: 2 to 4 sentences on who you are, what you bring and the job you want', 'Resumen: 2 a 4 oraciones sobre quién eres, qué aportas y qué empleo buscas'), R.summary, {area:true, rows:4, max:700, wide:true})}</div><button class="btn sm quiet" data-act="rsStarter">${esc(tx('Write a starter summary for me', 'Escríbeme un resumen inicial'))}</button>`;
+  const skills = `<div class="form">${rsIn('skills', tx('Skills, separated by commas', 'Habilidades, separadas por comas'), R.skills, {area:true, rows:3, max:800, wide:true})}</div>${ideas.length ? `<p class="small">${esc(tx('Ideas for the jobs that fit you (tap to add, only if true):', 'Ideas para los empleos que te quedan (toca para agregar, si es cierto):'))}</p><p>${ideas.map(s => `<button class="jb-chip" data-act="rsAddSkill" data-s="${esc(s)}">+ ${esc(s)}</button>`).join(' ')}</p>` : ''}`;
+  const exp = R.exp.map((e, i) => `<fieldset class="rs-entry"><legend>${esc(tx('Job', 'Empleo'))} ${i + 1}</legend><div class="form rs-grid">${rsIn(`exp.${i}.title`, tx('Job title', 'Puesto'), e.title)}${rsIn(`exp.${i}.org`, tx('Employer', 'Empleador'), e.org)}${rsIn(`exp.${i}.city`, tx('City, state', 'Ciudad, estado'), e.city)}
+    ${rsIn(`exp.${i}.start`, tx('Start (month year)', 'Inicio (mes año)'), e.start, {ph:'Jun 2024'})}${rsIn(`exp.${i}.end`, tx('End (or Present)', 'Fin (o Actual)'), e.end, {ph:tx('Present', 'Actual')})}
+    ${rsIn(`exp.${i}.bullets`, tx('What you did, one per line. Start with an action verb and add a number when you can.', 'Lo que hiciste, uno por línea. Empieza con un verbo y agrega un número si puedes.'), e.bullets, {area:true, rows:4, wide:true, ph:tx('Trained 6 new employees on register and safety procedures', 'Capacité a 6 empleados nuevos en caja y seguridad')})}</div>${rsEntryBar('exp', i)}</fieldset>`).join('')
+    + `<button class="btn sm" data-act="rsAdd" data-k="exp">${esc(tx('Add a job', 'Agregar un empleo'))}</button>
+    <details class="small rs-verbs"><summary>${esc(tx('Action verbs to start bullets', 'Verbos de acción para empezar'))}</summary><p>${RS_VERBS.filter((v, k) => k % 3 === 0).map(v => v[0].toUpperCase() + v.slice(1)).join(', ')}</p></details>
+    <p class="tiny muted">${esc(tx('No paid jobs yet? Babysitting, lawn care, church or community volunteering, school clubs and family business count. Add them here or under Volunteer and projects.', '¿Sin empleos pagados? Cuidar niños, cortar césped, voluntariado, clubes y negocio familiar cuentan.'))}</p>`;
+  const edu = R.edu.map((e, i) => `<fieldset class="rs-entry"><legend>${esc(tx('School', 'Escuela'))} ${i + 1}</legend><div class="form rs-grid">${rsIn(`edu.${i}.cred`, tx('Diploma, degree or program', 'Diploma, título o programa'), e.cred, {ph:tx('High School Diploma', 'Diploma de preparatoria')})}${rsIn(`edu.${i}.school`, tx('School', 'Escuela'), e.school)}${rsIn(`edu.${i}.city`, tx('City, state', 'Ciudad, estado'), e.city)}${rsIn(`edu.${i}.year`, tx('Year finished or expected', 'Año de término o esperado'), e.year)}${rsIn(`edu.${i}.notes`, tx('Honors, GPA 3.5+ or key classes (optional)', 'Honores o clases clave (opcional)'), e.notes, {max:200, wide:true})}</div>${rsEntryBar('edu', i)}</fieldset>`).join('')
+    + `<button class="btn sm" data-act="rsAdd" data-k="edu">${esc(tx('Add a school', 'Agregar una escuela'))}</button>`;
+  const certs = R.certs.map((c, i) => `<fieldset class="rs-entry"><legend>${esc(tx('Item', 'Elemento'))} ${i + 1}</legend><div class="form rs-grid">${rsIn(`certs.${i}.name`, tx('Certification, license or course', 'Certificación, licencia o curso'), c.name, {max:160})}${rsIn(`certs.${i}.org`, tx('Issued by', 'Emitido por'), c.org)}${rsIn(`certs.${i}.year`, tx('Year or date', 'Año o fecha'), c.year)}</div>${rsEntryBar('certs', i)}</fieldset>`).join('')
+    + `<div class="row"><button class="btn sm" data-act="rsAdd" data-k="certs">${esc(tx('Add an item', 'Agregar'))}</button>${done.length ? `<button class="btn sm quiet" data-act="rsImport">${esc(tx(`Add my finished McLearn courses (${done.filter(d => !haveC.includes(d.c.title)).length} new)`, `Agregar mis cursos terminados de McLearn (${done.filter(d => !haveC.includes(d.c.title)).length} nuevos)`))}</button>` : ''}</div>
+    <p class="tiny muted">${esc(tx('List a McLearn course as training ("course completion"), never as a license, certification or college credit. Real certifications come from the group that issues them.', 'Pon un curso de McLearn como formación ("curso completado"), nunca como licencia, certificación o crédito.'))}</p>`;
+  const extra = R.extra.map((x, i) => `<fieldset class="rs-entry"><legend>${esc(tx('Section', 'Sección'))} ${i + 1}</legend><div class="form rs-grid">${rsIn(`extra.${i}.title`, tx('Section title', 'Título de la sección'), x.title, {ph:tx('Volunteer experience', 'Voluntariado')})}${rsIn(`extra.${i}.text`, tx('One item per line', 'Un elemento por línea'), x.text, {area:true, rows:3, wide:true})}</div>${rsEntryBar('extra', i)}</fieldset>`).join('')
+    + `<div class="row"><button class="btn sm" data-act="rsAdd" data-k="extra">${esc(tx('Add a section', 'Agregar una sección'))}</button>${(S.projects || []).length ? `<button class="btn sm quiet" data-act="rsProjects">${esc(tx('Add my McLearn projects', 'Agregar mis proyectos de McLearn'))}</button>` : ''}</div>`;
+  const look = `<div class="row rs-tpl" role="radiogroup" aria-label="${esc(tx('Résumé look', 'Diseño'))}">${RS_TPL.map(([k, en, es]) => `<button class="btn sm ${R.tpl === k ? '' : 'quiet'}" role="radio" aria-checked="${R.tpl === k}" data-act="rsTpl" data-k="${k}">${esc(tx(en, es))}</button>`).join('')}</div>`;
+  return fs('rs1', tx('1. Contact', '1. Contacto'), contact, !R.name) + fs('rs2', tx('2. Summary', '2. Resumen'), summary) + fs('rs3', tx('3. Skills', '3. Habilidades'), skills) + fs('rs4', tx('4. Experience', '4. Experiencia'), exp)
+    + fs('rs5', tx('5. Education', '5. Educación'), edu) + fs('rs6', tx('6. Certifications and training', '6. Certificaciones y formación'), certs) + fs('rs7', tx('7. Volunteer, projects and activities', '7. Voluntariado, proyectos y actividades'), extra) + fs('rs8', tx('8. Look', '8. Diseño'), look, true);
+}
+const rsOut = kind => `<div class="row rs-out noprint"><button class="btn" data-act="rsPrint" data-k="${kind}">${ico('print')}<span>${esc(tx('Print or save as PDF', 'Imprimir o guardar como PDF'))}</span></button><button class="btn quiet" data-act="rsWord" data-k="${kind}">${esc(tx('Download Word file', 'Descargar archivo Word'))}</button><button class="btn quiet" data-act="rsCopy" data-k="${kind}">${esc(tx('Copy as plain text', 'Copiar como texto'))}</button></div>`;
+V.resume = () => {
+  const head = jbHead(tx('Jobs and careers', 'Empleos y carreras'), tx('Résumé builder', 'Creador de currículum'), tx('Fill in each step and watch your résumé take shape. The check on the right tells you what to fix, and the job posting check matches it to any job.', 'Completa cada paso y mira tu currículum tomar forma. La revisión te dice qué mejorar y la revisión de vacante lo ajusta a cada empleo.'));
+  if (jbKid()) return head + jbKidNote();
+  const R = rsS();
+  return head + jbTabs('resume') + `<div class="rs-wrap"><div class="rs-edit noprint">${rsEditor(R)}</div>
+    <div class="rs-side"><div class="rs-paper">${rsDocHTML(R)}</div>${rsOut('resume')}
+      <section class="sec band noprint" aria-labelledby="rsch"><h2 id="rsch">${esc(tx('Résumé check', 'Revisión del currículum'))}</h2><div id="rsCheck">${rsCheckHTML(R)}</div></section>
+      <section class="sec band noprint" aria-labelledby="rsjp"><h2 id="rsjp">${esc(tx('Job posting check', 'Revisión con la vacante'))}</h2><label for="rsPost" class="small">${esc(tx('Paste the job posting here', 'Pega aquí la vacante'))}</label><textarea id="rsPost" data-rspost="1" rows="5" maxlength="12000">${esc(RS_POST.text)}</textarea><div id="rsPostRes">${rsPostHTML(R)}</div></section></div></div>
+    <p class="tiny muted noprint">${esc(tx('Your résumé is saved with your McLearn progress on this device (and in your free account if you sign in). Backup in Settings includes it.', 'Tu currículum se guarda con tu progreso en este dispositivo (y en tu cuenta gratis si inicias sesión). La copia de seguridad lo incluye.'))}</p>`;
+};
+let rsTimer;
+function rsSet(path, v){ const R = rsS(), p = path.split('.'); let o = R; for (let i = 0; i < p.length - 1; i++) { o = o[p[i]]; if (o == null) return; } o[p[p.length - 1]] = v; }
+function rsRefresh(){ const R = rsS(), d = $('#jbDoc'); if (d) d.outerHTML = rsDocHTML(R); const c = $('#rsCheck'); if (c) c.innerHTML = rsCheckHTML(R); const pr = $('#rsPostRes'); if (pr) pr.innerHTML = rsPostHTML(R); }
+document.addEventListener('input', e => {
+  const t = e.target;
+  if (t.dataset.rs) { rsSet(t.dataset.rs, t.value); rsRefresh(); clearTimeout(rsTimer); rsTimer = setTimeout(save, 400); }
+  if (t.dataset.rspost) { RS_POST.text = t.value; const pr = $('#rsPostRes'); if (pr) pr.innerHTML = rsPostHTML(rsS()); }
+  if (t.dataset.cl) { clSet(t.dataset.cl, t.value); clRefresh(); clearTimeout(rsTimer); rsTimer = setTimeout(save, 400); }
+});
+const rsOpen = id => { const d = $('#' + id); if (d) d.open = true; };
+A.rsAdd = b => { const R = rsS(), k = b.dataset.k; R[k].push({...RS_NEW[k]}); save(); redraw(); rsOpen({exp:'rs4', edu:'rs5', certs:'rs6', extra:'rs7'}[k]); const f = document.getElementById(`rs_${k}_${R[k].length - 1}_${Object.keys(RS_NEW[k])[0]}`); if (f) f.focus(); };
+A.rsDel = b => { const R = rsS(), k = b.dataset.k, i = +b.dataset.i; ask(tx('Remove this entry from your résumé?', '¿Quitar esta entrada?'), () => { R[k].splice(i, 1); save(); redraw(); rsOpen({exp:'rs4', edu:'rs5', certs:'rs6', extra:'rs7'}[k]); }, tx('Remove', 'Quitar')); };
+A.rsMove = b => { const R = rsS(), k = b.dataset.k, i = +b.dataset.i; if (i < 1) return; [R[k][i - 1], R[k][i]] = [R[k][i], R[k][i - 1]]; save(); redraw(); rsOpen({exp:'rs4', edu:'rs5', certs:'rs6', extra:'rs7'}[k]); };
+A.rsTpl = b => { rsS().tpl = b.dataset.k; save(); redraw(); };
+A.rsAddSkill = b => { const R = rsS(), s = b.dataset.s, have = rsSkills(R); if (!have.some(x => x.toLowerCase() === s.toLowerCase())) R.skills = have.concat(s).join(', '); save(); redraw(); rsOpen('rs3'); };
+A.rsImport = () => { const R = rsS(), have = R.certs.map(c => c.name); let n = 0;
+  rsCourses().forEach(({c, date}) => { if (have.includes(c.title)) return; R.certs.push({name:c.title, org:'McLearn Media (online course completion)', year:date}); n++; });
+  save(); redraw(); rsOpen('rs6'); toast(n ? tx(`Added ${n} course(s).`, `Se agregaron ${n} curso(s).`) : tx('Those courses are already listed.', 'Esos cursos ya están.')); };
+A.rsProjects = () => { const R = rsS(), lines = (S.projects || []).slice(0, 6).map(p => { const c = p.course && byId(p.course); return p.title + (c ? ` (${c.title})` : ''); });
+  let x = R.extra.find(e => /project/i.test(e.title)); if (!x) { x = {title:tx('Projects', 'Proyectos'), text:''}; R.extra.push(x); }
+  const have = rsLines(x.text); x.text = have.concat(lines.filter(l => !have.includes(l))).join('\n'); save(); redraw(); rsOpen('rs7'); toast(tx('Projects added. Add a result or number to each one.', 'Proyectos agregados. Agrega un resultado a cada uno.')); };
+A.rsStarter = () => { const R = rsS(), P = jbS().profile, top = jbRanked().slice(0, 1)[0], sk = rsSkills(R).slice(0, 3), done = rsCourses().slice(0, 2).map(d => d.c.title);
+  const want = P.titles.split(',')[0].trim() || (top ? jbQ(top.j).toLowerCase() : tx('new', 'nuevo'));
+  const who = R.headline || (R.exp[0] && R.exp[0].title) || tx('Motivated and dependable learner', 'Aprendiz motivado y confiable');
+  const s = [`${who}${done.length ? ` with training in ${done.join(' and ')}` : ''}.`, sk.length ? `Skilled in ${sk.slice(0, -1).join(', ')}${sk.length > 1 ? ' and ' : ''}${sk[sk.length - 1]}.` : 'Known for showing up on time, learning fast and working well with others.', `Seeking a ${want} position where I can contribute from day one and keep growing.`].join(' ');
+  const go = () => { R.summary = s; save(); redraw(); rsOpen('rs2'); toast(tx('Starter summary added. Make it yours: change any word.', 'Resumen inicial agregado. Hazlo tuyo.')); };
+  if (R.summary.trim()) ask(tx('Replace your current summary with a starter?', '¿Reemplazar tu resumen actual?'), go, tx('Replace', 'Reemplazar')); else go(); };
+
+/* ---------- Output: print, Word, plain text ---------- */
+function rsPrint(){ document.documentElement.classList.add('jb-print'); const off = () => { document.documentElement.classList.remove('jb-print'); window.removeEventListener('afterprint', off); }; window.addEventListener('afterprint', off); window.print(); setTimeout(off, 60000); }
+const RS_WORDCSS = 'body{font-family:Calibri,Arial,sans-serif;font-size:11pt;color:#111}h1{font-size:20pt;margin:0}h2{font-size:12pt;text-transform:uppercase;border-bottom:1px solid #999;margin:12pt 0 4pt}p{margin:2pt 0}ul{margin:2pt 0 6pt 18pt}.rs-row{display:block}.rs-row span{float:right}.rs-sub{font-style:italic}.rs-hl,.rs-contact{margin:2pt 0}';
+function rsDownloadWord(html, name){ const doc = `<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word"><head><meta charset="utf-8"><title>${esc(name)}</title><style>${RS_WORDCSS}</style></head><body>${html}</body></html>`;
+  dl(name.replace(/[^\w\- ]+/g, '').trim().replace(/\s+/g, '-') + '.doc', doc, 'application/msword'); }
+const rsFile = (R, what) => `${R.name || 'My'} ${what}`;
+A.rsPrint = () => rsPrint();
+A.rsWord = b => { if (b.dataset.k === 'letter') { const L = clCur(); rsDownloadWord(clDocHTML(L), rsFile(rsS(), 'Cover Letter')); } else rsDownloadWord(rsDocHTML(rsS()), rsFile(rsS(), 'Resume')); toast(tx('Word file created. Open it in Word or Google Docs.', 'Archivo Word creado.')); };
+A.rsCopy = b => copy(b.dataset.k === 'letter' ? clPlain(clCur()) : rsPlain(rsS()), tx('Copied. Paste it into the application form.', 'Copiado. Pégalo en la solicitud.'));
+
+/* ---------- Cover letter builder ---------- */
+const CL_NEW = () => ({id:uid(), company:'', manager:'', title:'', source:'', why:'', strengths:'', body:'', date:localDay()});
+function clCur(){ const J = jbS(); rsS(); if (!J.letters.length) J.letters.push(CL_NEW()); if (J.letterAt >= J.letters.length) J.letterAt = 0; return J.letters[J.letterAt]; }
+function clSet(k, v){ clCur()[k] = v; }
+function clBuild(L){
+  const R = rsS(), e = R.exp[0], b = e ? rsLines(e.bullets) : [], sk = rsSkills(R).slice(0, 3), done = rsCourses().slice(0, 2).map(d => d.c.title);
+  const lc = s => s ? s[0].toLowerCase() + s.slice(1).replace(/\.$/, '') : '';
+  const p1 = `I am writing to apply for the ${L.title || '[job title]'} position at ${L.company || '[company]'}${L.source ? `, which I found on ${L.source}` : ''}. ${L.why || 'Your work in this community matters to me, and this role is a strong fit for my skills and goals.'}`;
+  const p2 = e ? `In my role as ${e.title || 'a team member'}${e.org ? ` at ${e.org}` : ''}, I ${lc(b[0] || 'learned to work carefully and dependably')}${b[1] ? `, and I ${lc(b[1])}` : ''}. That experience taught me to stay calm, follow through and put the customer first.`
+    : `Through my training${done.length ? `, including ${done.join(' and ')},` : ''} I have built skills in ${sk.length ? sk.join(', ') : 'communication, problem solving and teamwork'}, and I am ready to put them to work.`;
+  const p3 = `I would bring ${L.strengths || (sk.length ? sk.join(', ') : 'reliability, a strong work ethic and a willingness to learn')} to your team.${e && done.length ? ` I have also completed McLearn Media courses in ${done.join(' and ')}.` : ''}`;
+  const p4 = `Thank you for your time and consideration. I would welcome the chance to talk about how I can help ${L.company || 'your team'}.${R.phone || R.email ? ` I can be reached at ${[R.phone, R.email].filter(Boolean).join(' or ')}.` : ''}`;
+  return [p1, p2, p3, p4].join('\n\n');
+}
+function clPlain(L){ const R = rsS(); return [R.name, [R.city, R.phone, R.email].filter(Boolean).join(' | '), '', fmtDate(L.date + 'T12:00:00'), '', L.manager || 'Hiring Manager', L.company, '', `Dear ${L.manager || 'Hiring Manager'},`, '', L.body || clBuild(L), '', 'Sincerely,', R.name || ''].filter((x, i, a) => x !== undefined).join('\n'); }
+function clDocHTML(L){ const R = rsS(), body = (L.body || clBuild(L)).split(/\n\s*\n/).map(p => `<p>${esc(p.trim())}</p>`).join('');
+  return `<div class="rs-doc cl-doc rs-${esc(R.tpl)}" id="jbDoc"><header class="rs-head"><h1>${esc(R.name || tx('Your Name', 'Tu nombre'))}</h1><p class="rs-contact">${[R.city, R.phone, R.email, R.link].filter(Boolean).map(esc).join('<span class="rs-sep"> | </span>')}</p></header>
+    <p>${esc(fmtDate(L.date + 'T12:00:00'))}</p><p>${esc(L.manager || 'Hiring Manager')}${L.company ? '<br>' + esc(L.company) : ''}</p><p>Dear ${esc(L.manager || 'Hiring Manager')},</p>${body}<p>Sincerely,<br>${esc(R.name || '')}</p></div>`; }
+function clRefresh(){ const d = $('#jbDoc'); if (d) d.outerHTML = clDocHTML(clCur()); }
+V.coverletter = () => {
+  const head = jbHead(tx('Jobs and careers', 'Empleos y carreras'), tx('Cover letter builder', 'Creador de carta de presentación'), tx('Answer a few questions about the job. McLearn drafts a one-page letter from your résumé, and you make it yours.', 'Responde unas preguntas sobre el empleo. McLearn redacta una carta de una página con tu currículum y tú la ajustas.'));
+  if (jbKid()) return head + jbKidNote();
+  const J = jbS(), L = clCur(), R = rsS();
+  const pick = J.letters.length > 1 ? `<div class="row"><label for="clPick" class="small">${esc(tx('Letter', 'Carta'))}</label><select id="clPick" data-act="clPick">${J.letters.map((x, k) => `<option value="${k}"${k === J.letterAt ? ' selected' : ''}>${esc(x.company || x.title || tx(`Letter ${k + 1}`, `Carta ${k + 1}`))}</option>`).join('')}</select></div>` : '';
+  const f = (k, label, o) => { o = o || {}; const id = 'cl_' + k; return `<div${o.wide ? ' class="rs-wide"' : ''}><label for="${id}">${esc(label)}</label>${o.area ? `<textarea id="${id}" data-cl="${k}" rows="${o.rows || 3}" maxlength="${o.max || 600}" placeholder="${esc(o.ph || '')}">${esc(L[k])}</textarea>` : `<input id="${id}" data-cl="${k}" maxlength="120" value="${esc(L[k])}" placeholder="${esc(o.ph || '')}">`}</div>`; };
+  return head + jbTabs('coverletter') + (R.name ? '' : `<p class="note small">${esc(tx('Start your résumé first: the letter uses your name, contact details and experience from it.', 'Empieza tu currículum primero: la carta usa tu nombre, contacto y experiencia.'))} <a href="#resume">${esc(tx('Open the résumé builder', 'Abrir el creador de currículum'))}</a></p>`)
+    + `<div class="rs-wrap"><div class="rs-edit noprint"><section class="band">${pick}<div class="form rs-grid">${f('title', tx('Job title', 'Puesto'), {ph:tx('Pharmacy Technician', 'Técnico de farmacia')})}${f('company', tx('Company or agency', 'Empresa o agencia'))}${f('manager', tx('Hiring manager\'s name (if you know it)', 'Nombre de quien contrata (si lo sabes)'))}${f('source', tx('Where you found the job', 'Dónde viste la vacante'), {ph:'USAJOBS'})}
+      ${f('why', tx('Why this employer? One or two sentences.', '¿Por qué este empleador? Una o dos oraciones.'), {area:true, wide:true, ph:tx('I have been a patient at your pharmacy for years and admire how your staff treats people.', 'He sido cliente por años y admiro cómo tratan a la gente.')})}
+      ${f('strengths', tx('Your top strengths for this job (match the posting)', 'Tus mayores fortalezas para este empleo'), {wide:true})}</div>
+      <div class="row"><button class="btn" data-act="clBuild">${esc(tx('Write my letter', 'Escribir mi carta'))}</button><button class="btn quiet" data-act="clNew">${esc(tx('Start a new letter', 'Nueva carta'))}</button>${J.letters.length > 1 ? `<button class="btn quiet" data-act="clDel">${esc(tx('Delete this letter', 'Borrar esta carta'))}</button>` : ''}</div></section>
+      <section class="band"><div class="form">${f('body', tx('Your letter (edit freely; blank lines start new paragraphs)', 'Tu carta (edítala; una línea en blanco empieza un párrafo)'), {area:true, rows:14, max:4000, wide:true})}</div>
+      <ul class="list small"><li>${esc(tx('Keep it to one page: three or four short paragraphs.', 'Una página: tres o cuatro párrafos cortos.'))}</li><li>${esc(tx('Use the exact job title and two or three words from the posting.', 'Usa el nombre exacto del puesto y dos o tres palabras de la vacante.'))}</li><li>${esc(tx('Give one real example with a result or number.', 'Da un ejemplo real con un resultado o número.'))}</li></ul></section></div>
+      <div class="rs-side"><div class="rs-paper">${clDocHTML(L)}</div>${rsOut('letter')}</div></div>`;
+};
+A.clBuild = () => { const L = clCur(), go = () => { L.body = clBuild(L); save(); redraw(); const t = $('#cl_body'); if (t) t.focus(); toast(tx('Draft ready. Read it out loud and make it sound like you.', 'Borrador listo. Léelo en voz alta y hazlo tuyo.')); };
+  if (L.body.trim()) ask(tx('Replace your letter with a new draft?', '¿Reemplazar tu carta con un nuevo borrador?'), go, tx('Replace', 'Reemplazar')); else go(); };
+A.clNew = () => { const J = jbS(); J.letters.unshift(CL_NEW()); J.letterAt = 0; save(); redraw(); const t = $('#cl_title'); if (t) t.focus(); };
+A.clDel = () => { const J = jbS(); ask(tx('Delete this cover letter?', '¿Borrar esta carta?'), () => { J.letters.splice(J.letterAt, 1); J.letterAt = 0; save(); redraw(); }, tx('Delete', 'Borrar')); };
+A.clPick = t => { jbS().letterAt = +t.value; save(); redraw(); };
+A.jbLetterFor = b => { const J = jbS(), a = J.apps.find(x => x.id === b.dataset.id); if (!a) return; rsS(); const L = CL_NEW(); L.title = a.title; L.company = a.org; J.letters.unshift(L); J.letterAt = 0; save(); location.hash = 'coverletter'; };
+if (/[?&]jobtest\b/.test(location.search)) window.__jb = {S:() => S, JB_JOBS, jbRanked, jbForCourse, rsSkills, rsPlain, byId, courses:() => courses, localDay};  // used by tests/run35-jobs.js only
+
 /* Mclearn Learning HQ — Excellence release. A final integration layer, preserving every existing route,
    user-state key, lesson identifier and official course bank. The foundations are short, not full courses. */
 const isPrimer = c => !!c && c.format === 'career-primer';
@@ -20627,7 +21352,7 @@ AFTER.push(()=>{const m=location.hash.match(/^#course-(.+)$/),c=m&&bySlug(m[1]),
 /* ===================== Boot ===================== */
 /* Five learner areas, then a separate instructor workspace (collapsed unless you are in it). */
 const NAVG = [['Home', ['home','enroll','schedule','coach','counselor','break','goodbye']], ['Learn', ['explore','academic','original','finance','languages','moneytools','aidfinder','pathway','mystate','homeschool','k12','k12games','professor','packs']],
-  ['Practice', ['practice','games','reading','review','roadmap','tutor','insights','testday']], ['My progress', ['learning','record','portfolio','achievements','rewards','groups']],
+  ['Practice', ['practice','games','reading','review','roadmap','tutor','insights','testday']], ['Jobs and careers', ['jobs','careermatch','jobsearch','resume','coverletter','jobtracker','careers','govjobs']], ['My progress', ['learning','record','portfolio','achievements','rewards','groups']],
   ['My account', ['account','plans','preferences','help','request','privacy','terms']]];
 const NAVX = ['Instructor workspace', ['instructor','studio','classkit','school']];
 const navLabel = k => (NAV.find(n => n[0] === k) || [k, k])[1];

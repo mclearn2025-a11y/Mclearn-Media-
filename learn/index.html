@@ -2299,6 +2299,88 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,su
 .k12-q .exbox{font-size:1.05rem}
 @media print{.exwrap{display:none}}
 
+/* ===== Job Center, career match score, résumé and cover letter builders (jobs.js, resume.js) ===== */
+.jb-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.jb-tabs a{display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);text-decoration:none;font-weight:600;font-size:.9rem}
+.jb-tabs a svg{width:18px;height:18px}
+.jb-tabs a[aria-current=page]{background:var(--brand);border-color:var(--brand);color:#fff}
+.jb-steps{margin-bottom:18px}
+.jb-prof{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.jb-checks{display:flex;flex-direction:column;gap:6px;align-self:end}
+.jb-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.jb-card{display:flex;flex-direction:column;gap:8px;margin:0}
+.jb-card h3{margin:0;font-size:1.05rem}
+.jb-card p{margin:0}
+.jb-ch{display:flex;gap:12px;align-items:center}
+.jb-score{--p:0;flex:0 0 58px;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;
+  background:conic-gradient(var(--brand) calc(var(--p)*1%),color-mix(in srgb,var(--line) 80%,transparent) 0)}
+.jb-score b{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:var(--paper);font-size:.9rem}
+.jb-tags{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px!important}
+.jb-tags span,.jb-pill{font-size:.72rem;font-weight:600;padding:2px 8px;border-radius:999px;background:color-mix(in srgb,var(--brand) 14%,transparent);color:var(--ink)}
+.jb-find summary{cursor:pointer;font-weight:600;color:var(--brand)}
+.jb-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-top:8px}
+.jb-links h4{margin:0 0 4px;font-size:.85rem}
+.jb-copyrow{align-items:center;gap:10px}
+.jb-chips{display:flex;flex-wrap:wrap;gap:8px}
+.jb-chip{display:inline-block;margin:2px 0;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--paper);color:var(--ink);font:inherit;font-size:.85rem;cursor:pointer}
+span.jb-chip{cursor:default}
+.jb-chip.on{background:color-mix(in srgb,var(--brand) 14%,transparent)}
+.jb-cjobs h2{display:flex;align-items:center;gap:8px}
+.jb-cjobs h2 svg{width:22px;height:22px}
+.jb-bars{display:flex;flex-direction:column;gap:10px;margin:12px 0}
+.jb-bar{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(80px,1fr) 2.5em;gap:10px;align-items:center}
+.jb-bar i{display:block;height:12px;border-radius:999px;background:linear-gradient(90deg,var(--brand) var(--w),color-mix(in srgb,var(--line) 80%,transparent) var(--w))}
+.jb-bar em{font-style:normal;font-weight:700;text-align:right}
+.jb-fields{margin:0;padding-left:1.4em}.jb-fields li{margin:4px 0}
+.jb-scale{grid-template-columns:repeat(auto-fit,minmax(120px,1fr))}
+.jb-week{align-items:center;gap:18px}.jb-week form{margin-top:8px;align-items:center;gap:6px}
+.jb-stats{margin-top:12px}
+.jb-table select{min-width:9em}
+@media (max-width:600px){.jb-bar{grid-template-columns:1fr 3em}.jb-bar i{grid-column:1/-1;grid-row:2}}
+
+/* Résumé and letter editor */
+.rs-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:20px;align-items:start}
+@media (max-width:980px){.rs-wrap{grid-template-columns:1fr}}
+.rs-side{position:sticky;top:76px;display:flex;flex-direction:column;gap:12px}
+@media (max-width:980px){.rs-side{position:static}}
+.rs-step{border:1px solid var(--line);border-radius:var(--r-lg,18px);background:var(--paper);margin:0 0 10px}
+.rs-step>summary{cursor:pointer;padding:14px 16px;font-weight:700;font-size:1.02rem}
+.rs-body{padding:0 16px 16px}
+.rs-grid{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.rs-wide{grid-column:1/-1}
+.rs-entry{border:1px dashed var(--line);border-radius:12px;padding:10px 12px;margin:0 0 10px}
+.rs-entry legend{font-weight:600;font-size:.9rem;padding:0 6px}
+.rs-ebar{justify-content:flex-end;margin-top:6px}
+.rs-score{display:flex;align-items:baseline;gap:10px;margin:0 0 8px}.rs-score b{font-size:1.8rem}
+.rs-checks{list-style:none;margin:0;padding:0}.rs-checks li{display:flex;gap:8px;margin:4px 0;font-size:.9rem}
+.rs-checks li.ok>span:first-child{color:var(--good,#2e7d32);font-weight:700}.rs-checks li.no>span:first-child{color:var(--brand);font-weight:700}
+#rsPost{width:100%}
+/* The paper preview always reads as paper, in light and dark themes. */
+.rs-paper{background:#fff;color:#1a1a1a;border-radius:10px;box-shadow:var(--elev2,0 6px 24px rgba(0,0,0,.12));padding:clamp(18px,4vw,40px);overflow:auto}
+.rs-doc{font:400 10.5pt/1.4 Georgia,'Times New Roman',serif;color:#1a1a1a;max-width:8.5in;margin:0 auto}
+.rs-doc h1{font-size:20pt;margin:0;letter-spacing:.02em;color:#111}
+.rs-doc h2{font-size:10.5pt;text-transform:uppercase;letter-spacing:.08em;margin:12pt 0 4pt;padding-bottom:2pt;border-bottom:1px solid #999;color:#111}
+.rs-doc p{margin:2pt 0}
+.rs-doc ul{margin:2pt 0 6pt;padding-left:16pt}.rs-doc li{margin:1pt 0}
+.rs-doc .rs-row{display:flex;justify-content:space-between;gap:10px}
+.rs-doc .rs-sub{font-style:italic;color:#333}
+.rs-doc .rs-hl{font-weight:600;color:#333}
+.rs-doc .rs-contact{color:#333;font-size:9.5pt}
+.rs-classic .rs-head{text-align:center}
+.rs-modern{font-family:'Segoe UI',Calibri,Arial,sans-serif}
+.rs-modern .rs-head{border-left:6px solid #b5532f;padding-left:12px}
+.rs-modern h1{color:#2b2b2b}.rs-modern h2{color:#b5532f;border-bottom-color:#e2c3b6}
+.rs-compact{font:400 9.5pt/1.3 Calibri,Arial,sans-serif}.rs-compact h1{font-size:16pt}.rs-compact h2{margin-top:8pt}
+.cl-doc p{margin:0 0 9pt}
+@media print{
+  html.jb-print body *{visibility:hidden!important}
+  html.jb-print #jbDoc,html.jb-print #jbDoc *{visibility:visible!important}
+  html.jb-print #jbDoc{position:absolute;left:0;top:0;width:100%;max-width:none;margin:0;padding:0}
+  html.jb-print .rs-paper{box-shadow:none;padding:0}
+  @page{margin:.6in}
+}
+.jb-acts{align-items:center;gap:6px 14px}.jb-acts a{font-size:.88rem}
+
 /* ===== ACCESSIBILITY (WCAG 2.2 AA) — quality.js. Keep this block last so it wins. ===== */
 :root{--field:#8f8072}
 :root[data-theme=dark]{--field:#857668}
@@ -2378,6 +2460,6 @@ label.chk{display:flex;gap:10px;align-items:flex-start;font-weight:normal}label.
 </div>
 </div>
 <nav class="tabs" id="tabs" aria-label="Quick navigation"></nav>
-<script src="app-2b98b54f7e79.js"></script>
+<script src="app-390821b0d92d.js"></script>
 </body>
 </html>

@@ -71,7 +71,7 @@ const navT = t => tx(t, ES_NAV[t] || t);
 /* Called from Boot in app.js. groups = the older five areas, kept whole under More so every link stays one click away. */
 function campusNav(groups, extra, links){
   const cur = (location.hash.slice(1).split(/[\/-]/)[0]) || 'home', inSchool = cur === 'schools';
-  const main = [['home', 'Home'], ['schools', 'Schools'], ['explore', 'Course catalog'], ['careers', 'Career finder'], ['practice', 'Practice'], ['studyhelp', 'Study help'], ['learning', 'My progress'], ['account', 'My account']];
+  const main = [['home', 'Home'], ['schools', 'Schools'], ['explore', 'Course catalog'], ['jobs', 'Jobs and careers'], ['practice', 'Practice'], ['studyhelp', 'Study help'], ['learning', 'My progress'], ['account', 'My account']];
   const a = ([k, t]) => `<a href="#${k}">${ico(I[k] ? k : k === 'account' ? 'settings' : 'home')}<span>${navT(t)}</span></a>`;
   const sub = `<div class="nav navsub${inSchool ? ' open' : ''}" aria-label="${esc(tx('Schools', 'Escuelas'))}">${SCHOOLS.map(s => `<a href="#schools/${s.id}" class="${s.tint}"><i aria-hidden="true"></i><span>${esc(schName(s))}</span></a>`).join('')}</div>`;
   const more = groups.map(([h, ks]) => `<div class="navh">${h}</div><div class="nav">${links(ks)}</div>`).join('');
