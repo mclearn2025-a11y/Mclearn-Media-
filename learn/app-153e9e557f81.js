@@ -6557,7 +6557,8 @@ const API = '/api/';
 /* Time limits so a question never hangs on "Thinking…". If an AI engine is slow, the learner gets the answer from
    their course instead, and can tap "Answer now" at any time. */
 const AI_WAIT = {status:6000, deviceStart:15000, first:30000, gap:20000, retry:900};
-function aiTimeSignal(ms){ try { if (AbortSignal.timeout) return AbortSignal.timeout(ms); } catch (e) {} const a = new AbortController(); setTimeout(() => a.abort(), ms); return a.signal; }
+const aiCtl = () => typeof AbortController === 'function' ? new AbortController() : {signal:undefined, abort(){}};
+function aiTimeSignal(ms){ try { if (typeof AbortSignal !== 'undefined' && AbortSignal.timeout) return AbortSignal.timeout(ms); } catch (e) {} const a = aiCtl(); setTimeout(() => a.abort(), ms); return a.signal; }
 const aiLimit = (p, ms, why) => new Promise((ok, no) => { const t = setTimeout(() => no(Object.assign(new Error(why || 'The AI took too long to answer.'), {slow:true})), ms); Promise.resolve(p).then(v => { clearTimeout(t); ok(v); }, e => { clearTimeout(t); no(e); }); });
 const aiStopped = sig => { if (sig && sig.aborted) throw Object.assign(new Error('Stopped.'), {stopped:true}); };
 /* Read a stream piece by piece, with a limit on the wait for the first piece and between pieces. */
@@ -6621,7 +6622,7 @@ async function askCloud(c, ctx, msgs, o){
     let full = '';
     try {
       aiStopped(sig);
-      const ctl = new AbortController(), kill = () => ctl.abort(); if (sig) sig.addEventListener('abort', kill, {once:true});
+      const ctl = aiCtl(), kill = () => ctl.abort(); if (sig) sig.addEventListener('abort', kill, {once:true});
       const r = await aiLimit(fetch(API + 'tutor', {method:'POST', headers, body, signal:ctl.signal}), AI_WAIT.first, 'The cloud tutor took too long to answer.').catch(e => { ctl.abort(); throw e; });
       if (!r.ok) { const j = await r.json().catch(() => ({})); throw Object.assign(new Error(j.error || 'The cloud tutor is unavailable.'), {status:r.status}); }
       if (!/event-stream/.test(r.headers.get('content-type') || '') || !r.body) { const j = await r.json().catch(() => ({})); if (!j.answer) throw new Error('The cloud tutor did not answer.'); onText && onText(j.answer); return j.answer; }
@@ -6674,7 +6675,7 @@ function aiLiveHTML(L, act){
     + (secs >= 4 ? `<p class="tiny muted">${es ? '¿Tarda mucho?' : 'Taking a while?'} <button type="button" class="link tiny" data-act="${act}">${es ? 'Responder ya con mi curso' : 'Answer now from my course'}</button></p>` : '');
 }
 function aiLiveStart(L, el, act){
-  L.t0 = Date.now(); L.text = ''; L.ctl = new AbortController();
+  L.t0 = Date.now(); L.text = ''; L.ctl = aiCtl();
   const paint = () => { const e = el(); if (e) e.innerHTML = aiLiveHTML(L, act); };
   let raf = 0; L.onText = t => { L.text = t; if (!raf) raf = requestAnimationFrame(() => { raf = 0; paint(); }); };
   L.tick = setInterval(() => { if (!L.text) paint(); }, 1000);
