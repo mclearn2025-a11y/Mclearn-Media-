@@ -30,7 +30,7 @@ let pw; try { pw = require('playwright'); } catch (_) { pw = require(process.env
   ok('menu has K-12 practice', await p.locator('#nav a[href="#k12"]').count() > 0);
   ok('parent notes: standards differ by state and not school credit', /States set their own standards/.test(await txt(p)) && /not school credit/.test(await txt(p)));
   await p.click('.k12-grade[data-g="3"]'); await p.waitForTimeout(300);
-  ok('grade 3 shows math and reading courses', await p.locator('.k12-course').count() === 2 && /Grade 3 Math/.test(await txt(p)) && /Grade 3 Reading and English/.test(await txt(p)));
+  ok('grade 3 shows math, reading and spelling courses', await p.locator('.k12-course').count() >= 3 && /Grade 3 Spelling/.test(await txt(p)) && /Grade 3 Math/.test(await txt(p)) && /Grade 3 Reading and English/.test(await txt(p)));
   await go(p, '#schools/family');
   ok('Family and Homeschool school links K-12 practice', await p.locator('#main a[href="#k12"]').count() > 0);
   await go(p, '#homeschool');
@@ -39,7 +39,7 @@ let pw; try { pw = require('playwright'); } catch (_) { pw = require(process.env
   // Every skill in every grade: 4 practice sets each, every question well formed and every screen renders.
   const sweep = await p.evaluate(() => {
     const bad = [], seen = {skills:0, items:0, typed:0, read:0, hear:0, pic:0};
-    for (const g of K12_GRADES) for (const sub of ['math', 'ela']) { const sks = k12Skills(g, sub); if (sks.length < 5) bad.push(['few skills', g, sub, sks.length]);
+    for (const g of K12_GRADES) for (const sub of k12Subs(g)) { const sks = k12Skills(g, sub); if (sks.length < 5) bad.push(['few skills', g, sub, sks.length]);
       const ids = new Set();
       for (const sk of sks) { seen.skills++; if (ids.has(sk.id)) bad.push(['dup id', sk.id]); ids.add(sk.id);
         if (!sk.t || !sk.std || !sk.learn) bad.push(['skill fields', sk.id]);
@@ -59,7 +59,7 @@ let pw; try { pw = require('playwright'); } catch (_) { pw = require(process.env
     K12S = null; return {bad, seen};
   });
   ok('every skill makes good practice sets', sweep.bad.length === 0, sweep.bad.slice(0, 8));
-  ok('skill count (208)', sweep.seen.skills === 208, sweep.seen);
+  ok('skill count (at least 273)', sweep.seen.skills >= 273, sweep.seen);
   ok('sets include typed, passage, hear and picture questions', sweep.seen.typed > 50 && sweep.seen.read > 50 && sweep.seen.hear > 0 && sweep.seen.pic > 50, sweep.seen);
 
   // Play Grade 3 math, first skill: answer everything right with the mouse.
@@ -105,6 +105,19 @@ let pw; try { pw = require('playwright'); } catch (_) { pw = require(process.env
   ok('N key goes to the next question', /Question 2 of/.test(await txt(p)));
   await p.keyboard.press('b'); await p.waitForTimeout(80);
   ok('B key answers', await p.locator('.k12-q .fb.good, .k12-q .fb.bad').count() === 1);
+
+  // Spelling list: hear the word, typed spelling, pick the right spelling
+  await go(p, '#k12/2-spell/sp2_1'); await p.click('[data-act=k12Start]'); await p.waitForTimeout(100);
+  const spl = await p.evaluate(() => K12S.items.map(it => ({typed:!!it.typed, ans:it.ans, a:it.a, ch:it.ch, w:it.spell && it.spell.w})));
+  ok('spelling set: 5 typed and 5 pick-the-spelling questions', spl.filter(x => x.typed).length === 5 && spl.filter(x => !x.typed).length === 5, spl);
+  ok('misspellings differ from the word', spl.filter(x => !x.typed).every(x => new Set(x.ch).size === x.ch.length && x.ch.length >= 3));
+  for (let i = 0; i < spl.length; i++) { const it = spl[i];
+    if (it.typed) { if (i === 0 || spl.findIndex(x => x.typed) === i) { await p.click('.k12-hear [data-act=k12Read]'); await p.waitForTimeout(30); ok('spelling reads the word and sentence', (await p.evaluate(() => window.__said.slice(-1)[0] || '')).startsWith(it.w + '.'));
+        ok('spelling clue hides the word', !(await p.textContent('.k12-sen.big')).toLowerCase().includes(it.w.toLowerCase())); }
+      await p.fill('#k12In', it.ans.toUpperCase()); await p.click('.k12-type button'); }
+    else await p.click(`.k12-opts .opt[data-j="${it.a}"]`);
+    await p.waitForTimeout(40); await p.click('#k12next'); await p.waitForTimeout(40); }
+  ok('spelling list: 10/10', /10\/10/.test(await txt(p)));
 
   // Sight words: hear the word, or show it
   await go(p, '#k12/K-ela/ek_sight'); await p.click('[data-act=k12Start]'); await p.waitForTimeout(100);

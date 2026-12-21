@@ -17002,9 +17002,15 @@ const K12_BANDS = [['Early grades', ['K', '1', '2']], ['Upper elementary', ['3',
 const K12_MATHNAME = {'9':'Algebra I', '10':'Geometry', '11':'Algebra II', '12':'Precalculus and Statistics'};
 const k12GName = g => g === 'K' ? 'Kindergarten' : `Grade ${g}`;
 const k12Short = g => g === 'K' ? 'K' : g;
-const k12CName = (g, sub) => sub === 'math' ? `${k12GName(g)} Math${K12_MATHNAME[g] ? ': ' + K12_MATHNAME[g] : ''}` : `${k12GName(g)} ${+g >= 6 ? 'English Language Arts' : 'Reading and English'}`;
-const k12Skills = (g, sub) => ((sub === 'math' ? K12M : K12E)[g]) || [];
-const k12Parse = cid => { const m = /^(K|[1-9]|1[0-2])-(math|ela)$/.exec(cid || ''); return m ? {g:m[1], sub:m[2], cid} : null; };
+/* Subjects: id, card label, data table (looked up when used, since later files add spelling, science and social studies). */
+const K12_SUBS = [['math', '123'], ['ela', 'Abc'], ['spell', 'a-b-c'], ['sci', '🔬'], ['soc', '🌎']];
+const k12Data = sub => ({math:typeof K12M === 'object' ? K12M : {}, ela:typeof K12E === 'object' ? K12E : {}, spell:typeof K12SP === 'object' ? K12SP : {}, sci:typeof K12SC === 'object' ? K12SC : {}, soc:typeof K12SS === 'object' ? K12SS : {}})[sub] || {};
+const k12SubName = (g, sub) => sub === 'math' ? `Math${K12_MATHNAME[g] ? ': ' + K12_MATHNAME[g] : ''}` : sub === 'ela' ? (+g >= 6 ? 'English Language Arts' : 'Reading and English') : sub === 'spell' ? (+g >= 9 ? 'Spelling: Commonly Misspelled Words' : 'Spelling')
+  : sub === 'sci' ? `Science${typeof K12_SCI_NAME === 'object' && K12_SCI_NAME[g] ? ': ' + K12_SCI_NAME[g] : ''}` : `Social Studies${typeof K12_SOC_NAME === 'object' && K12_SOC_NAME[g] ? ': ' + K12_SOC_NAME[g] : ''}`;
+const k12CName = (g, sub) => `${k12GName(g)} ${k12SubName(g, sub)}`;
+const k12Skills = (g, sub) => k12Data(sub)[g] || [];
+const k12Subs = g => K12_SUBS.map(x => x[0]).filter(sub => k12Skills(g, sub).length);
+const k12Parse = cid => { const m = /^(K|[1-9]|1[0-2])-(math|ela|spell|sci|soc)$/.exec(cid || ''); return m ? {g:m[1], sub:m[2], cid} : null; };
 
 /* ---------- Progress store ---------- */
 function k12Store(){
@@ -17040,7 +17046,7 @@ function k12Val(s){
   if ((m = /^(-?\d+(?:\.\d+)?)\/(-?\d+(?:\.\d+)?)$/.exec(t))) return +m[2] ? +m[1] / +m[2] : NaN;
   return /^-?(\d+\.?\d*|\.\d+)$/.test(t) ? +t : NaN;
 }
-const k12Norm = s => k12Plain(s).toLowerCase().replace(/−/g, '-').replace(/[\s,$]/g, '').replace(/\.$/, '');
+const k12Norm = s => k12Plain(s).toLowerCase().replace(/[’‘]/g, "'").replace(/−/g, '-').replace(/[\s,$]/g, '').replace(/\.$/, '');
 function k12TypedOK(it, v){
   const want = [it.ans].concat(it.alt || []);
   return want.some(a => { const x = k12Val(a), y = k12Val(v); if (!isNaN(x) && !isNaN(y)) return Math.abs(x - y) < 1e-9 * Math.max(1, Math.abs(x)); return k12Norm(a) === k12Norm(v); });
@@ -17078,6 +17084,12 @@ function k12Set(sk){
     if (items.length < 6 && ps.length > 1) { const p2 = ps[(k + 1) % ps.length]; p2.qs.forEach(q => items.push(k12Prep(kQ(q[0], q[1], q[2], q[3], {hint:'Look back at the passage. The answer, or the clues for it, are in the text.'}), {passage:p2}))); }
     return items;
   }
+  if (sk.spell) {
+    sk.spell.forEach(x => { const blank = k12Blank(x.sen, x.w);
+      items.push(k12Prep({q:'Listen, then spell the word.', typed:true, ans:x.w, spell:x, hint:`It has ${x.w.length} letters and starts with "${x.w[0]}". Say it slowly and listen for each sound.`, why:`${x.w} is spelled ${x.w.toUpperCase().split('').join('-')}.`}));
+      const miss = k12Miss(x.w); if (miss.length >= 2) items.push(k12Prep({q:`Which spelling is correct? <span class="k12-sen">${esc(blank)}</span>`, ch:[x.w].concat(miss), hint:'Say each choice slowly. Which one looks right and matches every sound?', why:`The correct spelling is ${x.w}.`})); });
+    return k12Shuf(items);
+  }
   if (sk.bank) { k12Shuf(sk.bank).slice(0, 10).forEach(b => items.push(k12Prep(kQ(b[0], b[1], b[2], b[3])))); return items; }
   const seen = new Set();
   for (let t = 0; items.length < 10 && t < 60; t++) {
@@ -17101,14 +17113,14 @@ function k12WhoBar(){
 }
 function k12CourseCard(g, sub){
   const st = k12CourseStat(g, sub), nx = k12Next(g, sub), cid = st.cid;
-  return `<article class="k12-course k12-${sub}"><div class="k12-cicon" aria-hidden="true">${sub === 'math' ? '<b>123</b>' : '<b>Abc</b>'}</div>
+  return `<article class="k12-course k12-${sub}"><div class="k12-cicon" aria-hidden="true"><b>${(K12_SUBS.find(x => x[0] === sub) || [0, ''])[1]}</b></div>
     <div class="k12-cbody"><h3><a href="#k12/${cid}">${esc(k12CName(g, sub))}</a></h3>
     <p class="small muted">${st.n} skills · ${st.m} mastered${st.st ? ` · ${st.st} stars` : ''}</p>${meter(st.pct)}
     <div class="row">${st.done ? `<a class="btn sm" href="#k12/${cid}/cert">${ico('star')} View certificate</a>` : nx ? `<a class="btn sm" href="#k12/${cid}/${nx.id}">${st.tried ? 'Continue' : 'Start'}: ${esc(nx.t)}</a>` : ''}<a class="btn sm quiet" href="#k12/${cid}">All skills</a></div></div></article>`;
 }
 V.k12 = () => {
   const w = k12Who(), g = k12Grade(w), nm = k12WhoName(w);
-  const started = K12_GRADES.flatMap(x => ['math', 'ela'].map(sub => [x, sub])).filter(([x, sub]) => x !== g && k12CourseStat(x, sub).tried);
+  const started = K12_GRADES.flatMap(x => k12Subs(x).map(sub => [x, sub])).filter(([x, sub]) => x !== g && k12CourseStat(x, sub).tried);
   return `<div class="k12" data-ct>
   <header class="pagehead"><h1 tabindex="-1">${ico('k12')} K-12 Practice</h1>
     <p class="lead muted">Math and reading practice for every grade, kindergarten to grade 12. Pick a grade, pick a skill, and practice with hints, pictures and read-aloud. Earn stars, master every skill, and finish the course for a certificate of completion.</p></header>
@@ -17116,7 +17128,7 @@ V.k12 = () => {
   <section class="band" aria-labelledby="k12g"><h2 id="k12g" class="h3">${nm ? `Which grade is ${esc(nm)} in?` : 'Choose a grade'}</h2>
     <div class="k12-bands">${K12_BANDS.map(([label, gs]) => `<div class="k12-band"><span class="small muted">${label}</span><div class="k12-grades" role="radiogroup" aria-label="${label}">${gs.map(x => `<button class="k12-grade${x === g ? ' on' : ''}" role="radio" aria-checked="${x === g}" data-act="k12Grade" data-g="${x}" aria-label="${k12GName(x)}"><b>${k12Short(x)}</b><small>${x === 'K' ? 'Kinder' : 'Grade'}</small></button>`).join('')}</div></div>`).join('')}</div>
     <p class="small muted">Practice any grade at any time: go back to review, or move ahead for a challenge.</p></section>
-  ${g ? `<section class="band" aria-labelledby="k12c"><h2 id="k12c" class="h3">${esc(k12GName(g))} courses</h2><div class="k12-courses">${k12CourseCard(g, 'math')}${k12CourseCard(g, 'ela')}</div>
+  ${g ? `<section class="band" aria-labelledby="k12c"><h2 id="k12c" class="h3">${esc(k12GName(g))} courses</h2><div class="k12-courses">${k12Subs(g).map(sub => k12CourseCard(g, sub)).join('')}</div>
     </section>
   <section class="band" aria-labelledby="k12gm"><div class="row" style="justify-content:space-between"><h2 id="k12gm" class="h3">🎮 Learning games for ${esc(k12GName(g))}</h2><a class="small" href="#k12games">All games</a></div>${typeof k12GamesBand === 'function' ? k12GamesBand(g) : ''}
     <p class="small muted k12-soon">Coming next: spelling practice, science (NGSS) and social studies for every grade.</p></section>` : ''}
@@ -17135,7 +17147,7 @@ V.k12 = () => {
 function k12ParentTable(){
   const who = [['me', k12WhoName('me') || 'Me']].concat(k12Kids().map(k => [k.id, k.name]));
   const rows = [];
-  who.forEach(([w, n]) => K12_GRADES.forEach(g => ['math', 'ela'].forEach(sub => { const st = k12CourseStat(g, sub, w); if (!st.tried) return;
+  who.forEach(([w, n]) => K12_GRADES.forEach(g => k12Subs(g).forEach(sub => { const st = k12CourseStat(g, sub, w); if (!st.tried) return;
     const last = Object.entries(k12P(w).sk).filter(([k]) => k.startsWith(st.cid + ':')).map(([, r]) => r.date || '').sort().pop() || '';
     rows.push(`<tr><td>${esc(n)}</td><td><a href="#k12/${st.cid}">${esc(k12CName(g, sub))}</a></td><td>${st.m} of ${st.n}</td><td>${last ? esc(new Date(last).toLocaleDateString()) : ''}</td><td>${st.done ? `<a href="#k12/${st.cid}/cert">Earned</a>` : ''}</td></tr>`); })));
   return rows.length ? `<div class="k12-tablewrap"><table class="k12-table"><caption class="sr">Practice progress by learner</caption><thead><tr><th scope="col">Learner</th><th scope="col">Course</th><th scope="col">Skills mastered</th><th scope="col">Last practice</th><th scope="col">Certificate</th></tr></thead><tbody>${rows.join('')}</tbody></table></div>`
@@ -17161,7 +17173,7 @@ function k12CourseView(c){
     ${nx ? `<p class="small muted">Master all ${st.n} skills to earn your McLearn Media certificate of completion.</p>` : ''}</div></div></section>
   <section class="band" aria-labelledby="k12sk"><h2 id="k12sk" class="h3">Skills</h2><ol class="k12-skills">${k12Skills(c.g, c.sub).map((x, i) => { const r = k12Rec(c.cid, x.id);
     return `<li class="${r && r.best >= 80 ? 'ok' : ''}"><span class="k12-n" aria-hidden="true">${i + 1}</span><div class="k12-st"><a href="#k12/${c.cid}/${x.id}">${esc(x.t)}</a><small class="muted">${esc(x.std)}${r ? ` · best ${r.best}%` : ''}${r && r.best >= 80 ? ' · mastered' : ''}</small></div>${k12Stars(r ? r.stars : 0)}</li>`; }).join('')}</ol></section>
-  <p class="small muted">Standards codes are Common Core State Standards${c.sub === 'math' ? ' for Mathematics' : ' for English Language Arts'}. Your state may use its own standards. <a href="#mystate">My state</a></p>
+  <p class="small muted">Standards codes are ${c.sub === 'sci' ? 'Next Generation Science Standards (NGSS) performance expectations' : c.sub === 'soc' ? 'topics most state social studies standards cover (states write their own social studies standards)' : 'Common Core State Standards' + (c.sub === 'math' ? ' for Mathematics' : ' for English Language Arts')}. Your state may use its own standards. <a href="#mystate">My state</a></p>
   </div>`;
 }
 function k12SkillView(c, sk){
@@ -17192,12 +17204,12 @@ function k12Run(c, sk){
   const pass = it.passage ? `<details class="passage k12-passage" ${k === 0 || !ans ? 'open' : ''}><summary><b>${esc(it.passage.title)}</b> <span class="small muted">(passage)</span></summary>
     <div class="k12-ptext">${it.passage.text.split('\n').map(p => `<p>${k12Html(p)}</p>`).join('')}</div>
     <button class="btn sm quiet" data-act="k12Read" data-t="${esc(k12Speak(it.passage.title + '. ' + it.passage.text))}">${ico('speaker')} Read the passage aloud</button></details>` : '';
-  const sayQ = it.hear ? '' : k12Speak((it.say || it.q) + (it.typed ? '' : '. ' + it.ch.map((x, j) => 'ABCD'[j] + ': ' + k12Plain(x)).join('. ')));
+  const sayQ = it.hear || it.spell ? '' : k12Speak((it.say || it.q) + (it.typed ? '' : '. ' + it.ch.map((x, j) => 'ABCD'[j] + ': ' + k12Plain(x)).join('. ')));
   let body;
   if (it.typed) {
     const v = ans ? T.picks[k] : T.typed;
     body = `<form class="row k12-type" data-k12form="1"><label for="k12In">Your answer</label><input id="k12In" name="v" inputmode="${/[a-z]/i.test(it.ans) ? 'text' : 'decimal'}" autocomplete="off" spellcheck="false" maxlength="40" value="${esc(v || '')}" ${ans ? 'disabled' : ''}><button class="btn" ${ans ? 'disabled' : ''}>Check</button></form>
-      <p class="tiny muted">Type a number. Use - or − for negative numbers and / for fractions, like 3/4.</p>`;
+      <p class="tiny muted">${it.spell ? 'Type the word. Capital letters do not matter.' : 'Type a number. Use - or − for negative numbers and / for fractions, like 3/4.'}</p>`;
   } else {
     body = `<div class="opts k12-opts" role="group" aria-label="Answer choices">${it.ch.map((x, j) => { const cls = ans ? (j === it.a ? 'right' : j === T.picks[k] ? 'wrong' : '') : '';
       return `<button class="opt ${cls}" data-act="k12Pick" data-j="${j}" ${ans ? 'disabled' : ''}><span class="k">${'ABCD'[j]}</span><span>${k12Html(x)}</span></button>`; }).join('')}</div>`;
@@ -17208,6 +17220,7 @@ function k12Run(c, sk){
     ${meter(Math.round(100 * T.picks.filter(x => x != null).length / n))}
     ${pass}
     ${it.pic ? `<div class="k12-pic">${it.pic}</div>` : ''}
+    ${it.spell ? `<div class="k12-hear"><button class="btn" data-act="k12Read" data-t="${esc(it.spell.w + '. ' + it.spell.sen + ' ' + it.spell.w + '.')}">${ico('speaker')} Hear the word</button></div><p class="k12-sen big">${it.spell.emo ? `<span aria-hidden="true">${it.spell.emo}</span> ` : ''}${esc(k12Blank(it.spell.sen, it.spell.w))}</p>` : ''}
     ${it.hear ? `<div class="k12-hear"><button class="btn" data-act="k12Read" data-t="${esc(it.hear)}">${ico('speaker')} Hear the word</button>${T.show || ans ? ` <span class="k12-shown">The word is <b>${esc(it.hear)}</b></span>` : ` <button class="btn sm quiet" data-act="k12Show">I can't hear it: show the word</button>`}</div>` : ''}
     <h2 class="k12-qt">${k12Html(it.q)}</h2>
     ${sayQ ? `<button class="btn sm quiet k12-say" data-act="k12Read" data-t="${esc(sayQ)}">${ico('speaker')} Read the question aloud</button>` : ''}
@@ -17273,7 +17286,7 @@ function k12Results(c, sk){
     <p>${R.p}% correct. ${msg}</p>
     <div class="row"><button class="btn${R.p >= 80 ? ' quiet' : ''}" data-act="k12Again">Practice again</button>${nx && nx.id !== sk.id ? `<a class="btn${R.p >= 80 ? '' : ' quiet'}" href="#k12/${c.cid}/${nx.id}" data-act="k12Quit">Next skill: ${esc(nx.t)}</a>` : ''}<a class="btn ghost" href="#k12/${c.cid}" data-act="k12Quit">Back to the course</a></div>
     <h3 class="h4" style="margin-top:18px">Go back through every question</h3>
-    <ol class="k12-revlist">${T.items.map((it, k) => `<li class="${T.ok[k] ? 'ok' : 'no'}"><button class="linkbtn" data-act="k12Review" data-k="${k}"><span class="k12-mark" aria-hidden="true">${T.ok[k] ? '✓' : '✗'}</span> ${esc(k12Plain(it.hear ? 'Sight word: ' + it.hear : it.q).slice(0, 110))}</button> <span class="sr">${T.ok[k] ? 'correct' : 'missed'}</span></li>`).join('')}</ol>
+    <ol class="k12-revlist">${T.items.map((it, k) => `<li class="${T.ok[k] ? 'ok' : 'no'}"><button class="linkbtn" data-act="k12Review" data-k="${k}"><span class="k12-mark" aria-hidden="true">${T.ok[k] ? '✓' : '✗'}</span> ${esc(k12Plain(it.hear ? 'Sight word: ' + it.hear : it.spell ? 'Spell: ' + it.spell.w : it.q).slice(0, 110))}</button> <span class="sr">${T.ok[k] ? 'correct' : 'missed'}</span></li>`).join('')}</ol>
   </div>`;
 }
 
@@ -17311,7 +17324,7 @@ document.addEventListener('submit', e => {
 });
 /* Test hook, used by tests/run33-k12.js only (?k12test): exposes the engine's names on window. */
 if (/[?&]k12test\b/.test(location.search)) {
-  const T = {K12_GRADES, k12Skills, k12Set, k12TypedOK, k12Norm, k12Val, k12P, PV, save, hsSet};
+  const T = {K12_GRADES, k12Subs, k12Skills, k12Set, k12TypedOK, k12Norm, k12Val, k12P, PV, save, hsSet};
   Object.keys(T).forEach(k => { window[k] = T[k]; });
   Object.defineProperty(window, 'K12S', {get:() => K12S, set:v => { K12S = v; }, configurable:true});
   Object.defineProperty(window, 'S', {get:() => S, configurable:true});
@@ -17634,6 +17647,33 @@ const K12_SPELL = {
 const k12SpellKey = g => K12_SPELL[g] ? g : (+g >= 9 ? 'HS' : 'K');
 const k12SpellList = g => K12_SPELL[k12SpellKey(g)].map(s => { const [w, sen, emo] = s.split('|'); return {w, sen, emo:emo || ''}; });
 const k12Blank = (sen, w) => { const i = sen.toLowerCase().indexOf(w.toLowerCase()); return i < 0 ? sen : sen.slice(0, i) + '_'.repeat(Math.max(3, Math.min(w.length, 10))) + sen.slice(i + w.length); };
+
+/* Real English words that the misspelling rules below could produce from these lists (checked against a
+   275,000-word English word list); they are never offered as misspellings. */
+const K12_REALW = 'abies abut act agin aid ain ake amp anima anough anted as aught babes bad bag bake bard bas bat beat beg belive bes bid big bigg bis boa boak bod boet bog bok boke boko boo boot bord bos bot bota bouk bout buat bud bug buke burd buss cain calender calp came cann cap carful carless cate cep cete chi chon cion cit cite clip clod clop clou coke coma con coni cop coreless cot cote cue cuke cureless cut dag deg dig dug eight end ere es est fash fax fen fenny fiend fin finny firs fist fix fog fon frag friand fried frig frist fro frug fun gain gree grein gren grew hame han hat heigh heir heme hen here het hether hey hierarch hight hin hip hippy hit hoe hoing hom homa homme hon hopping hoppy hot hun hut hypotheses illusion impassible ish jimp lap lay laying leasure loud meuse missell moose mop mose moue moues mous mousse muse nat net nets nett nife nigh nit not now nut oat ope oping ord os pace paly pay paying peece peg photosyntheses pice ploy ploying ply plying precode pug rad rai ran rani rato ratoo raun recede redd ree reen rein ren review rid rin ripe rite rod roe roin round row rud ruin sad sadi sae sai san scedule sea sei sen separata shool shop si sin sip snaw son sop sopped sow specially stap stapped star stat step stepped stoped straught streight sturt sue suid summar summery sunn tan tarn tart tat tay tee tern the thee thir tho though three through thy tin ton top topped torn trie trough true tun ump umped unction urn us ute vin waned ward ware wat wee weer wen wero wether wha whet whin whit whither whot wire wite withheld wold wonted word wore wrate writ wrote'.split(' ');
+
+/* ---------- Spelling course: each grade's list split into weekly lists of five words ---------- */
+const K12_SPSTD = g => g === 'K' ? 'L.K.2' : +g <= 8 ? `L.${g}.2` : +g <= 10 ? 'L.9-10.2' : 'L.11-12.2';
+/* Three misspellings of a word: a dropped letter, a doubled or undoubled letter, two letters swapped, or a
+   vowel swap. Real words (any spelling list word or K12_REALW) are never used as misspellings. */
+function k12Miss(w){
+  const all = new Set(Object.values(K12_SPELL).flat().map(s => s.split('|')[0].toLowerCase()).concat(K12_REALW)), out = new Set(), V = 'aeiou';
+  const tries = [];
+  for (let i = 0; i < w.length; i++) { if (w.length > 3) tries.push(w.slice(0, i) + w.slice(i + 1));
+    if (/[a-z]/.test(w[i]) && !V.includes(w[i])) tries.push(w.slice(0, i + 1) + w[i] + w.slice(i + 1));
+    if (i < w.length - 1 && w[i] !== w[i + 1] && /[a-z]/.test(w[i + 1])) tries.push(w.slice(0, i) + w[i + 1] + w[i] + w.slice(i + 2));
+    if (V.includes(w[i])) for (const v of V) if (v !== w[i]) tries.push(w.slice(0, i) + v + w.slice(i + 1));
+    if (i > 0 && w[i] === w[i - 1]) tries.push(w.slice(0, i) + w.slice(i + 1)); }
+  for (const t of KSH(tries)) { if (out.size >= 3) break; if (t !== w && t.length > 1 && !all.has(t.toLowerCase()) && !/'.*'|^'/.test(t)) out.add(t); }
+  return [...out];
+}
+const K12SP = {};
+K12_GRADES.forEach(g => { const L = k12SpellList(g), sk = [];
+  for (let i = 0; i < L.length; i += 5) { const ws = L.slice(i, i + 5), n = i / 5 + 1;
+    sk.push({id:`sp${g}_${n}`, t:`List ${n}: ${ws.map(x => x.w).join(', ')}`, std:K12_SPSTD(g),
+      learn:'Hear the word, then say it slowly and listen for every sound. Think about the spelling patterns you know. Then look at the word, cover it, write it from memory and check it. In practice you will spell each word and pick its correct spelling.',
+      ex:ws.map(x => `${x.w}: ${x.sen}`).join(' '), spell:ws}); }
+  K12SP[g] = sk; });
 
 /* ===================== K-12 learning games: content (k12gamedata.js) =====================
    Sort It rules and Memory Match pairs for four grade bands, across math, English, science and social studies.

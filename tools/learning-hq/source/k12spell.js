@@ -60,3 +60,30 @@ const K12_SPELL = {
 const k12SpellKey = g => K12_SPELL[g] ? g : (+g >= 9 ? 'HS' : 'K');
 const k12SpellList = g => K12_SPELL[k12SpellKey(g)].map(s => { const [w, sen, emo] = s.split('|'); return {w, sen, emo:emo || ''}; });
 const k12Blank = (sen, w) => { const i = sen.toLowerCase().indexOf(w.toLowerCase()); return i < 0 ? sen : sen.slice(0, i) + '_'.repeat(Math.max(3, Math.min(w.length, 10))) + sen.slice(i + w.length); };
+
+/* Real English words that the misspelling rules below could produce from these lists (checked against a
+   275,000-word English word list); they are never offered as misspellings. */
+const K12_REALW = 'abies abut act agin aid ain ake amp anima anough anted as aught babes bad bag bake bard bas bat beat beg belive bes bid big bigg bis boa boak bod boet bog bok boke boko boo boot bord bos bot bota bouk bout buat bud bug buke burd buss cain calender calp came cann cap carful carless cate cep cete chi chon cion cit cite clip clod clop clou coke coma con coni cop coreless cot cote cue cuke cureless cut dag deg dig dug eight end ere es est fash fax fen fenny fiend fin finny firs fist fix fog fon frag friand fried frig frist fro frug fun gain gree grein gren grew hame han hat heigh heir heme hen here het hether hey hierarch hight hin hip hippy hit hoe hoing hom homa homme hon hopping hoppy hot hun hut hypotheses illusion impassible ish jimp lap lay laying leasure loud meuse missell moose mop mose moue moues mous mousse muse nat net nets nett nife nigh nit not now nut oat ope oping ord os pace paly pay paying peece peg photosyntheses pice ploy ploying ply plying precode pug rad rai ran rani rato ratoo raun recede redd ree reen rein ren review rid rin ripe rite rod roe roin round row rud ruin sad sadi sae sai san scedule sea sei sen separata shool shop si sin sip snaw son sop sopped sow specially stap stapped star stat step stepped stoped straught streight sturt sue suid summar summery sunn tan tarn tart tat tay tee tern the thee thir tho though three through thy tin ton top topped torn trie trough true tun ump umped unction urn us ute vin waned ward ware wat wee weer wen wero wether wha whet whin whit whither whot wire wite withheld wold wonted word wore wrate writ wrote'.split(' ');
+
+/* ---------- Spelling course: each grade's list split into weekly lists of five words ---------- */
+const K12_SPSTD = g => g === 'K' ? 'L.K.2' : +g <= 8 ? `L.${g}.2` : +g <= 10 ? 'L.9-10.2' : 'L.11-12.2';
+/* Three misspellings of a word: a dropped letter, a doubled or undoubled letter, two letters swapped, or a
+   vowel swap. Real words (any spelling list word or K12_REALW) are never used as misspellings. */
+function k12Miss(w){
+  const all = new Set(Object.values(K12_SPELL).flat().map(s => s.split('|')[0].toLowerCase()).concat(K12_REALW)), out = new Set(), V = 'aeiou';
+  const tries = [];
+  for (let i = 0; i < w.length; i++) { if (w.length > 3) tries.push(w.slice(0, i) + w.slice(i + 1));
+    if (/[a-z]/.test(w[i]) && !V.includes(w[i])) tries.push(w.slice(0, i + 1) + w[i] + w.slice(i + 1));
+    if (i < w.length - 1 && w[i] !== w[i + 1] && /[a-z]/.test(w[i + 1])) tries.push(w.slice(0, i) + w[i + 1] + w[i] + w.slice(i + 2));
+    if (V.includes(w[i])) for (const v of V) if (v !== w[i]) tries.push(w.slice(0, i) + v + w.slice(i + 1));
+    if (i > 0 && w[i] === w[i - 1]) tries.push(w.slice(0, i) + w.slice(i + 1)); }
+  for (const t of KSH(tries)) { if (out.size >= 3) break; if (t !== w && t.length > 1 && !all.has(t.toLowerCase()) && !/'.*'|^'/.test(t)) out.add(t); }
+  return [...out];
+}
+const K12SP = {};
+K12_GRADES.forEach(g => { const L = k12SpellList(g), sk = [];
+  for (let i = 0; i < L.length; i += 5) { const ws = L.slice(i, i + 5), n = i / 5 + 1;
+    sk.push({id:`sp${g}_${n}`, t:`List ${n}: ${ws.map(x => x.w).join(', ')}`, std:K12_SPSTD(g),
+      learn:'Hear the word, then say it slowly and listen for every sound. Think about the spelling patterns you know. Then look at the word, cover it, write it from memory and check it. In practice you will spell each word and pick its correct spelling.',
+      ex:ws.map(x => `${x.w}: ${x.sen}`).join(' '), spell:ws}); }
+  K12SP[g] = sk; });
