@@ -8,9 +8,11 @@
    STUDIO_PUBLISHERS variable. The first owner claims the role with the setup code whose SHA-256 is STUDIO_SETUP_HASH.
    The app works fully offline without any of this; every route answers 503 when its binding is missing. */
 
-const TUTOR_MODEL = '@cf/google/gemma-4-26b-a4b-it';
-const TUTOR_BACKUP_MODEL = '@cf/meta/llama-3.1-8b-instruct-fp8-fast';   // small, fast model used when the main one is slow or busy
-const TUTOR_FIRST_WORD_MS = 12000;   // give up on a model that has not started answering by then
+/* Live timing on 2026-12-21: Gemma had not written a word after 12 s; Llama 3.1 8B (fast) wrote the whole answer in
+   1.4 s. So the fast model answers first and Gemma is the backup when it is busy. */
+const TUTOR_MODEL = '@cf/meta/llama-3.1-8b-instruct-fp8-fast';
+const TUTOR_BACKUP_MODEL = '@cf/google/gemma-4-26b-a4b-it';
+const TUTOR_FIRST_WORD_MS = 10000;   // give up on a model that has not started answering by then
 const TUTOR_TOTAL_MS = 45000;        // hard stop for one answer
 const TUTOR_MAX_TOKENS = 600;        // about 400 words: answers are asked to stay under 220
 const TUTOR_DAILY_TOTAL = 200;   // whole site per day (about 7,000 of the 10,000 free neurons at most)
@@ -196,7 +198,7 @@ async function tutor(req, env){
       const text = stripThinking(aiText(r));
       if (!text) continue;
       const out = scrub(text), oflag = screen(out);
-      return J(oflag ? {answer:SAFE_REPLY[oflag], model:'McLearn safety filter', safety:oflag} : {answer:out, model:model === TUTOR_MODEL ? 'Gemma (Cloudflare Workers AI)' : 'Llama (Cloudflare Workers AI)'});
+      return J(oflag ? {answer:SAFE_REPLY[oflag], model:'McLearn safety filter', safety:oflag} : {answer:out, model:/gemma/.test(model) ? 'Gemma (Cloudflare Workers AI)' : 'Llama (Cloudflare Workers AI)'});
     } catch (e) { /* try the next model */ }
   }
   return err(502, 'The cloud tutor is busy right now. The offline tutor still works.');
@@ -553,7 +555,7 @@ async function orgs(req, DB, me, path, M){
 export async function onRequest(ctx){
   const {request:req, env, params} = ctx, M = req.method, path = '/' + [].concat(params.path || []).join('/');
   try {
-    if (path === '/status') return J({cloud:!!env.DB, tutor:!!env.AI, tutorModel:env.AI ? 'Gemma' : null});
+    if (path === '/status') return J({cloud:!!env.DB, tutor:!!env.AI, tutorModel:env.AI ? 'Llama 3.1 8B (Gemma backup)' : null});
     if (path === '/tutor' && M === 'POST') return tutor(req, env);
     const DB = env.DB; if (!DB) return err(503, 'Cloud accounts are not switched on yet.');
     await init(DB);

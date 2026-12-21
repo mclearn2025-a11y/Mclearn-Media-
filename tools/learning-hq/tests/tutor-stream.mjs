@@ -24,13 +24,13 @@ check('streams as server-sent events', /event-stream/.test(r.type), r.type);
 check('words arrive in pieces', r.pieces >= 2, r.ev);
 check('full answer assembled', r.full === 'Phonics links sounds to letters.', r.full);
 check('ends with done', r.ev[r.ev.length - 1].done === true, r.ev);
-check('main model answers first', r.models.length === 1 && /gemma/.test(r.models[0]), r.models);
+check('main model answers first', r.models.length === 1 && /llama/.test(r.models[0]), r.models);
 
-r = await ask(m => /gemma/.test(m) ? Promise.reject(new Error('busy')) : sse([{ response: 'Backup answer.' }]));
+r = await ask(m => /llama/.test(m) ? Promise.reject(new Error('busy')) : sse([{ response: 'Backup answer.' }]));
 check('busy main model hands over to the backup model', r.full === 'Backup answer.' && r.models.length === 2, r);
 
-r = await ask(m => /gemma/.test(m) ? new Promise(() => {}) : sse([{ response: 'Fast backup.' }]));
-check('a main model that never starts is dropped within 13 seconds', r.full === 'Fast backup.' && r.ms < 13500, { ms: r.ms, full: r.full });
+r = await ask(m => /llama/.test(m) ? new Promise(() => {}) : sse([{ response: 'Fast backup.' }]));
+check('a main model that never starts is dropped within 11 seconds', r.full === 'Fast backup.' && r.ms < 11500, { ms: r.ms, full: r.full });
 
 r = await ask(() => sse([{ response: '<think>The learner wants' }, { response: ' a definition.</think>' }, { response: 'Phonics is sound-letter work.' }]));
 check('thinking text is never shown', r.full === 'Phonics is sound-letter work.' && !r.ev.some(e => /learner wants/.test(e.t || '')), r.ev);
@@ -50,7 +50,7 @@ check('both models down: clear error, no hang', r.ev.some(e => e.error) && r.ms 
 r = await ask(() => sse([{ response: 'Should not run' }]), 'I want to kill myself');
 check('unsafe question still gets the fixed reply without the model', r.models.length === 0, r);
 
-r = await ask(m => /gemma/.test(m) ? Promise.reject(new Error('busy')) : { response: 'Plain backup.' }, 'What is phonics?', false);
+r = await ask(m => /llama/.test(m) ? Promise.reject(new Error('busy')) : { response: 'Plain backup.' }, 'What is phonics?', false);
 check('older app (no streaming) also falls back to the backup model', r.status === 200 && r.j.answer === 'Plain backup.', r.j);
 
 console.log(`\n${n - fails} of ${n} tutor speed checks passed.`);

@@ -6544,7 +6544,7 @@ const langSetting = () => `<div class="form" style="margin-bottom:10px"><div><la
 /* ===================== AI tutor =====================
    Answers questions on any lesson, explains wrong answers and quizzes by voice. Free in every mode:
    1. On-device AI: Chrome's built-in model (Gemini Nano) when the learner's computer supports it. Nothing leaves the device.
-   2. Free cloud tutor: Gemma on Cloudflare Workers AI through /api/tutor, capped inside the free daily allowance.
+   2. Free cloud tutor: Llama 3.1 8B (fast), with Gemma as backup, on Cloudflare Workers AI through /api/tutor, capped inside the free daily allowance.
       Used only after the learner allows it once.
    3. Offline tutor: always available. It answers from the course's own lessons, examples, key terms and explanations.
    Every answer is grounded in passages found by the virtual professor's search (professor.js). */
@@ -6588,7 +6588,7 @@ async function tutorEngines(){ const [d, s] = await Promise.all([deviceAvail(), 
 /* The on-device model is used only when it is already downloaded ('available'). A model that still has to download
    (several gigabytes) used to leave learners on "Thinking…" for minutes, so it is never started from a question. */
 const engineName = () => S.tutorMode === 'offline' ? 'offline' : TUT.device === 'available' && !TUT.deviceSlow ? 'device' : TUT.cloud && navigator.onLine && S.tutorCloud && !(typeof isU13 === 'function' && isU13()) ? 'cloud' : 'offline';
-const ENGINE_LABEL = {device:'On-device AI (built into this browser, private and free)', 'device-dl':'On-device AI (downloads once, then private and free)', cloud:'Free cloud tutor (Gemma on Cloudflare)', offline:'Offline tutor (answers from this course)'};
+const ENGINE_LABEL = {device:'On-device AI (built into this browser, private and free)', 'device-dl':'On-device AI (downloads once, then private and free)', cloud:'Free cloud tutor (on Cloudflare)', offline:'Offline tutor (answers from this course)'};
 
 const TUTOR_RULES = 'You are the McLearn tutor, a patient expert teacher in a free study app. Use plain language, short paragraphs and a small example when it helps. Base your answer on the COURSE PASSAGES. If they do not cover the question, say so, give a careful general answer and suggest checking official sources. Never invent test rules, passing scores or laws. Keep it under 200 words.';
 let LM = null;
