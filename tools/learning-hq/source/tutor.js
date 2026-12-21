@@ -11,8 +11,25 @@ NAV.push(['tutor', 'AI tutor']);
 const AFTER = [];   // functions run after every screen is drawn (see afterRender in device.js)
 function extraAfterRender(){ AFTER.forEach(f => { try { f(); } catch (e) { console.error(e); } }); }
 const API = '/api/';
+/* Time limits so a question never hangs on "Thinking…". If an AI engine is slow, the learner gets the answer from
+   their course instead, and can tap "Answer now" at any time. */
+const AI_WAIT = {status:6000, deviceStart:15000, first:30000, gap:20000, retry:900};
+function aiTimeSignal(ms){ try { if (AbortSignal.timeout) return AbortSignal.timeout(ms); } catch (e) {} const a = new AbortController(); setTimeout(() => a.abort(), ms); return a.signal; }
+const aiLimit = (p, ms, why) => new Promise((ok, no) => { const t = setTimeout(() => no(Object.assign(new Error(why || 'The AI took too long to answer.'), {slow:true})), ms); Promise.resolve(p).then(v => { clearTimeout(t); ok(v); }, e => { clearTimeout(t); no(e); }); });
+const aiStopped = sig => { if (sig && sig.aborted) throw Object.assign(new Error('Stopped.'), {stopped:true}); };
+/* Read a stream piece by piece, with a limit on the wait for the first piece and between pieces. */
+async function aiPump(reader, sig, onPiece){
+  let first = true;
+  const stop = new Promise((_, no) => sig && sig.addEventListener('abort', () => no(Object.assign(new Error('Stopped.'), {stopped:true})), {once:true}));
+  stop.catch(() => {});
+  while (true) {
+    aiStopped(sig);
+    const {value, done} = await Promise.race([aiLimit(reader.read(), first ? AI_WAIT.first : AI_WAIT.gap), stop]).catch(e => { try { reader.cancel(); } catch (x) {} throw e; });
+    if (done) return; first = false; onPiece(value);
+  }
+}
 const apiStatus = (() => { let p = null, t = 0; return (fresh) => { if (!navigator.onLine) return Promise.resolve({cloud:false, tutor:false});
-  if (!p || fresh || Date.now() - t > 300000) { t = Date.now(); p = fetch(API + 'status', {cache:'no-store'}).then(r => r.ok ? r.json() : {}).then(j => ({cloud:!!j.cloud, tutor:!!j.tutor})).catch(() => ({cloud:false, tutor:false})); } return p; }; })();
+  if (!p || fresh || Date.now() - t > 300000) { t = Date.now(); p = fetch(API + 'status', {cache:'no-store', signal:aiTimeSignal(6000)}).then(r => r.ok ? r.json() : {}).then(j => ({cloud:!!j.cloud, tutor:!!j.tutor})).catch(() => ({cloud:false, tutor:false})); } return p; }; })();
 
 const TUT = {cid:null, msgs:[], busy:false, device:null, cloud:false, ready:false, lesson:null, quiz:null, pending:null};
 const SR = window.SpeechRecognition || window.webkitSpeechRecognition || null;
@@ -20,23 +37,74 @@ const SR = window.SpeechRecognition || window.webkitSpeechRecognition || null;
 /* ---------- Engines ---------- */
 async function deviceAvail(){
   if (TUT.device !== null) return TUT.device;
-  try { if ('LanguageModel' in self) { const a = await self.LanguageModel.availability({expectedInputs:[{type:'text', languages:['en']}], expectedOutputs:[{type:'text', languages:['en']}]}); TUT.device = a === 'unavailable' ? false : a; return TUT.device; } } catch (e) {}
+  try { if ('LanguageModel' in self) { const a = await aiLimit(self.LanguageModel.availability({expectedInputs:[{type:'text', languages:['en']}], expectedOutputs:[{type:'text', languages:['en']}]}), 3000); TUT.device = a === 'unavailable' ? false : a; return TUT.device; } } catch (e) {}
   return TUT.device = false;
 }
 async function tutorEngines(){ const [d, s] = await Promise.all([deviceAvail(), apiStatus()]); TUT.cloud = s.tutor; TUT.ready = true; return {device:d, cloud:s.tutor}; }
-const engineName = () => S.tutorMode === 'offline' ? 'offline' : TUT.device === 'available' ? 'device' : TUT.cloud && navigator.onLine && S.tutorCloud && !(typeof isU13 === 'function' && isU13()) ? 'cloud' : TUT.device ? 'device-dl' : 'offline';
+/* The on-device model is used only when it is already downloaded ('available'). A model that still has to download
+   (several gigabytes) used to leave learners on "Thinking…" for minutes, so it is never started from a question. */
+const engineName = () => S.tutorMode === 'offline' ? 'offline' : TUT.device === 'available' && !TUT.deviceSlow ? 'device' : TUT.cloud && navigator.onLine && S.tutorCloud && !(typeof isU13 === 'function' && isU13()) ? 'cloud' : 'offline';
 const ENGINE_LABEL = {device:'On-device AI (built into this browser, private and free)', 'device-dl':'On-device AI (downloads once, then private and free)', cloud:'Free cloud tutor (Gemma on Cloudflare)', offline:'Offline tutor (answers from this course)'};
 
 const TUTOR_RULES = 'You are the McLearn tutor, a patient expert teacher in a free study app. Use plain language, short paragraphs and a small example when it helps. Base your answer on the COURSE PASSAGES. If they do not cover the question, say so, give a careful general answer and suggest checking official sources. Never invent test rules, passing scores or laws. Keep it under 200 words.';
 let LM = null;
-async function askDevice(sys, prompt){
-  if (!LM) LM = await self.LanguageModel.create({initialPrompts:[{role:'system', content:TUTOR_RULES}], expectedInputs:[{type:'text', languages:['en']}], expectedOutputs:[{type:'text', languages:['en']}],
-    monitor(m){ m.addEventListener('downloadprogress', e => { const s = $('#tstat'); if (s) s.textContent = `Downloading the on-device AI: ${Math.round(e.loaded * 100)}%`; }); }});
-  const s = await LM.clone(); try { return await s.prompt(sys + '\n\n' + prompt); } finally { s.destroy && s.destroy(); }
+/* o.onText(textSoFar) shows the answer as it is written; o.signal stops it. A slow or failing on-device model is
+   set aside for the rest of the visit, so the next question goes straight to the cloud or the course. */
+async function askDevice(sys, prompt, o){
+  o = o || {}; const sig = o.signal;
+  try {
+    if (!LM) LM = await aiLimit(self.LanguageModel.create({initialPrompts:[{role:'system', content:TUTOR_RULES}], expectedInputs:[{type:'text', languages:['en']}], expectedOutputs:[{type:'text', languages:['en']}]}), AI_WAIT.deviceStart, 'The on-device AI is not ready yet.');
+    aiStopped(sig);
+    const s = await aiLimit(LM.clone(), AI_WAIT.deviceStart);
+    try {
+      const text = sys + '\n\n' + prompt;
+      if (typeof s.promptStreaming === 'function') {
+        let full = ''; const st = s.promptStreaming(text, sig ? {signal:sig} : undefined);
+        await aiPump(st.getReader(), sig, piece => { piece = String(piece || ''); full = piece.startsWith(full) && full ? piece : full + piece; o.onText && o.onText(full); });
+        if (!full.trim()) throw new Error('The on-device AI gave an empty answer.');
+        return full;
+      }
+      return await aiLimit(s.prompt(text, sig ? {signal:sig} : undefined), AI_WAIT.first);
+    } finally { try { s.destroy && s.destroy(); } catch (e) {} }
+  } catch (e) { if (!e.stopped && !(sig && sig.aborted)) { TUT.deviceSlow = true; if (e.slow) LM = null; } throw e; }
 }
+/* The cloud tutor streams its answer (words appear as they are written). One quick retry if the network blips or
+   the server is busy before any words arrive; daily limits and age rules are never retried. */
 async function askCloud(c, ctx, msgs, o){
-  const r = await fetch(API + 'tutor', {method:'POST', headers:{'content-type':'application/json', ...(typeof CL !== 'undefined' && CL.token ? {authorization:'Bearer ' + CL.token} : {})}, body:JSON.stringify({course:c ? c.title : '', context:ctx, messages:msgs, ...(o || {})})});
-  const j = await r.json().catch(() => ({})); if (!r.ok) throw new Error(j.error || 'The cloud tutor is unavailable.'); return j.answer;
+  o = Object.assign({}, o || {}); const onText = o.onText, sig = o.signal; delete o.onText; delete o.signal;
+  const body = JSON.stringify({course:c ? c.title : '', context:ctx, messages:msgs, ...o, stream:true});
+  const headers = {'content-type':'application/json', accept:'text/event-stream', ...(typeof CL !== 'undefined' && CL.token ? {authorization:'Bearer ' + CL.token} : {})};
+  for (let attempt = 0; ; attempt++) {
+    let full = '';
+    try {
+      aiStopped(sig);
+      const ctl = new AbortController(), kill = () => ctl.abort(); if (sig) sig.addEventListener('abort', kill, {once:true});
+      const r = await aiLimit(fetch(API + 'tutor', {method:'POST', headers, body, signal:ctl.signal}), AI_WAIT.first, 'The cloud tutor took too long to answer.').catch(e => { ctl.abort(); throw e; });
+      if (!r.ok) { const j = await r.json().catch(() => ({})); throw Object.assign(new Error(j.error || 'The cloud tutor is unavailable.'), {status:r.status}); }
+      if (!/event-stream/.test(r.headers.get('content-type') || '') || !r.body) { const j = await r.json().catch(() => ({})); if (!j.answer) throw new Error('The cloud tutor did not answer.'); onText && onText(j.answer); return j.answer; }
+      const dec = new TextDecoder(); let buf = '', fail = null, done = false;
+      await aiPump(r.body.getReader(), sig, v => {
+        buf += dec.decode(v, {stream:true}); let k;
+        while ((k = buf.indexOf('\n\n')) >= 0) {
+          const ev = buf.slice(0, k); buf = buf.slice(k + 2);
+          const d = ev.split('\n').filter(l => l.startsWith('data:')).map(l => l.slice(5).trim()).join('');
+          let m; try { m = JSON.parse(d); } catch (e) { continue; }
+          if (m.error) fail = m.error; if (m.done) done = true;
+          if (typeof m.t === 'string') full += m.t;
+          if (typeof m.replace === 'string') full = m.replace;
+          if (typeof m.t === 'string' || typeof m.replace === 'string') onText && onText(full);
+        }
+      });
+      if (sig) sig.removeEventListener('abort', kill);
+      if (fail && !full.trim()) throw new Error(fail);
+      if (!full.trim()) throw new Error('The cloud tutor did not answer.');
+      return full;
+    } catch (e) {
+      if (e.stopped || (sig && sig.aborted)) throw Object.assign(new Error('Stopped.'), {stopped:true});
+      if (attempt >= 1 || full || e.slow || e.status === 429 || e.status === 403 || e.status === 400 || !navigator.onLine) throw e;
+      await new Promise(res => setTimeout(res, AI_WAIT.retry));
+    }
+  }
 }
 function passages(c, q, n){ return c ? profSearch(c, q, n || 5) : []; }
 const ctxText = R => R.map(x => `[${x.d.kind}${x.d.li !== undefined ? ', Lesson ' + (x.d.li + 1) + ': ' + x.d.title : ''}] ${x.d.text}`).join('\n\n').slice(0, 5000);
@@ -54,13 +122,31 @@ function offlineAnswer(c, q, R){
 }
 const mdToHtml = t => esc(String(t || '').trim()).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').split(/\n\s*\n/).map(b => /^\s*([-*•]|\d+\.)\s/.test(b) ? `<ul>${b.split('\n').filter(x => x.trim()).map(x => `<li>${x.replace(/^\s*([-*•]|\d+\.)\s*/, '')}</li>`).join('')}</ul>` : `<p>${b.replace(/\n/g, '<br>')}</p>`).join('');
 
-async function tutorAnswer(c, q, extra){
-  const R = passages(c, q + ' ' + (extra || ''), 5), eng = engineName(), ctx = ctxText(R);
+/* Live answer bubble shared by the tutor page and the help chat: the words as they arrive, or "Thinking… 4s" with an
+   "Answer now" button that stops waiting and answers from the course at once. */
+function aiLiveHTML(L, act){
+  const secs = Math.max(0, Math.round((Date.now() - L.t0) / 1000)), es = typeof esUI === 'function' && esUI();
+  if (L.text) return mdToHtml(L.text) + `<p class="tiny muted aiwriting">${es ? 'Escribiendo…' : 'Writing…'} <button type="button" class="link tiny" data-act="${act}">${es ? 'Detener' : 'Stop'}</button></p>`;
+  return `<p class="muted aithink"><span class="aidots" aria-hidden="true"></span>${es ? 'Pensando…' : 'Thinking…'} <span class="tiny">${secs}s</span></p>`
+    + (secs >= 4 ? `<p class="tiny muted">${es ? '¿Tarda mucho?' : 'Taking a while?'} <button type="button" class="link tiny" data-act="${act}">${es ? 'Responder ya con mi curso' : 'Answer now from my course'}</button></p>` : '');
+}
+function aiLiveStart(L, el, act){
+  L.t0 = Date.now(); L.text = ''; L.ctl = new AbortController();
+  const paint = () => { const e = el(); if (e) e.innerHTML = aiLiveHTML(L, act); };
+  let raf = 0; L.onText = t => { L.text = t; if (!raf) raf = requestAnimationFrame(() => { raf = 0; paint(); }); };
+  L.tick = setInterval(() => { if (!L.text) paint(); }, 1000);
+  return L;
+}
+function aiLiveEnd(L){ if (L && L.tick) clearInterval(L.tick); if (L) L.tick = null; }
+const aiNote = e => e && e.stopped ? 'You asked for the answer now, so here it is from your course.' : (e && e.message ? e.message + ' ' : '') + 'Here is the answer from your course instead.';
+
+async function tutorAnswer(c, q, extra, live){
+  const R = passages(c, q + ' ' + (extra || ''), 5), eng = engineName(), ctx = ctxText(R), lo = live ? {onText:live.onText, signal:live.ctl.signal} : {};
   const hist = TUT.msgs.filter(m => m.text).slice(-4).map(m => ({role:m.who === 'ai' ? 'assistant' : 'user', content:m.text}));
   try {
-    if (eng === 'device' || eng === 'device-dl') { const t = await askDevice(`COURSE: ${c ? c.title : ''}\nCOURSE PASSAGES:\n${ctx}`, `${extra ? extra + '\n' : ''}Learner: ${q}`); return {html:mdToHtml(t), text:t, src:R, eng:'device'}; }
-    if (eng === 'cloud') { const t = await askCloud(c, ctx + (extra ? '\n\n' + extra : ''), [...hist, {role:'user', content:q}]); return {html:mdToHtml(t), text:t, src:R, eng:'cloud'}; }
-  } catch (e) { const o = offlineAnswer(c, q, R); o.note = (e && e.message ? e.message + ' ' : '') + 'Here is the offline answer instead.'; o.eng = 'offline'; return o; }
+    if (eng === 'device') { const t = await askDevice(`COURSE: ${c ? c.title : ''}\nCOURSE PASSAGES:\n${ctx}`, `${extra ? extra + '\n' : ''}Learner: ${q}`, lo); return {html:mdToHtml(t), text:t, src:R, eng:'device'}; }
+    if (eng === 'cloud') { const t = await askCloud(c, ctx + (extra ? '\n\n' + extra : ''), [...hist, {role:'user', content:q}], lo); return {html:mdToHtml(t), text:t, src:R, eng:'cloud'}; }
+  } catch (e) { const o = offlineAnswer(c, q, R); o.note = aiNote(e); o.eng = 'offline'; return o; }
   const o = offlineAnswer(c, q, R); o.eng = 'offline'; return o;
 }
 
@@ -69,7 +155,7 @@ const srcLine = (c, R) => { const ls = [...new Set(R.filter(x => x.d.li !== unde
 function chatHTML(c){
   return TUT.msgs.map((m, k) => m.who === 'me' ? `<div class="msg me"><p>${esc(m.text)}</p></div>`
     : `<div class="msg ai" ${k === TUT.msgs.length - 1 ? 'id="tlast"' : ''}>${m.html}${m.note ? `<p class="tiny note">${esc(m.note)}</p>` : ''}${m.src ? srcLine(c, m.src) : ''}${m.eng ? `<p class="tiny muted">${m.eng === 'offline' ? 'Offline tutor' : m.eng === 'device' ? 'On-device AI' : 'Free cloud tutor'}${m.eng === 'offline' ? '' : ' · AI can be wrong: check it against your lesson'}</p>` : ''}</div>`).join('')
-    + (TUT.busy ? '<div class="msg ai"><p class="muted">Thinking…</p></div>' : '');
+    + (TUT.busy ? `<div class="msg ai" id="tlive" aria-busy="true">${TUT.live ? aiLiveHTML(TUT.live, 'tutorStop') : '<p class="muted">Thinking…</p>'}</div>` : '');
 }
 CV.tutor = c => {
   if (TUT.cid !== c.id) Object.assign(TUT, {cid:c.id, msgs:[], quiz:null, lesson:null});
@@ -98,9 +184,11 @@ V.tutor = () => `<h1 tabindex="-1">AI tutor</h1><p class="muted reading">Pick a 
 
 async function tutorSend(q, extra){
   const c = byId(TUT.cid); if (!c || TUT.busy) return; q = String(q || '').trim(); if (!q) return;
-  TUT.msgs.push({who:'me', text:q}); TUT.busy = true; drawChat();
-  if (!TUT.ready) await tutorEngines();
-  const a = await tutorAnswer(c, q, extra); TUT.busy = false; TUT.msgs.push({who:'ai', ...a}); TUT.msgs = TUT.msgs.slice(-30);
+  TUT.msgs.push({who:'me', text:q}); TUT.busy = true; TUT.live = aiLiveStart({}, () => document.getElementById('tlive'), 'tutorStop'); drawChat();
+  let a;
+  try { if (!TUT.ready) await aiLimit(tutorEngines(), AI_WAIT.status + 1000).catch(() => { TUT.ready = true; }); a = await tutorAnswer(c, q, extra, TUT.live); }
+  catch (e) { console.error(e); const o = offlineAnswer(c, q, passages(c, q, 5)); a = {...o, eng:'offline'}; }
+  aiLiveEnd(TUT.live); TUT.live = null; TUT.busy = false; TUT.msgs.push({who:'ai', ...a}); TUT.msgs = TUT.msgs.slice(-30);
   log(`Asked the tutor: ${q.slice(0, 80)}`); drawChat(); const el = $('#tlast'); if (el) el.scrollIntoView({block:'nearest'});
 }
 function drawChat(){ const el = $('#tchat'); if (!el) return redraw(); const c = byId(TUT.cid); el.innerHTML = chatHTML(c); const l = $('#tlast'); if (l) l.scrollIntoView({block:'nearest'}); }
@@ -124,10 +212,13 @@ async function explainMistake(c, qi, picked, box){
   box.innerHTML = '<p class="muted small">The tutor is looking at your answer…</p>';
   const ask = `The learner answered a practice question wrongly. Question: ${q.q}\nChoices: ${q.choices.map((x, n) => 'ABCDE'[n] + ') ' + x).join(' ')}\nLearner chose: ${mine}\nCorrect answer: ${right}\nOfficial explanation: ${q.explanation}\nExplain kindly why their choice is tempting but wrong, why the correct answer is right, and give one memory tip. End with one short self-check question.`;
   let html, used = 'offline';
+  const L = aiLiveStart({}, () => box.querySelector('.tutorlive'), 'tutorStopBox'); box.innerHTML = '<div class="tutorlive" aria-busy="true"></div>'; box._live = L; L.onText(''); 
   try {
-    if (eng === 'device' || eng === 'device-dl') { html = mdToHtml(await askDevice('COURSE PASSAGES:\n' + ctxText(R), ask)); used = 'device'; }
-    else if (eng === 'cloud') { html = mdToHtml(await askCloud(c, ctxText(R), [{role:'user', content:ask}])); used = 'cloud'; }
+    const lo = {onText:L.onText, signal:L.ctl.signal};
+    if (eng === 'device') { html = mdToHtml(await askDevice('COURSE PASSAGES:\n' + ctxText(R), ask, lo)); used = 'device'; }
+    else if (eng === 'cloud') { html = mdToHtml(await askCloud(c, ctxText(R), [{role:'user', content:ask}], lo)); used = 'cloud'; }
   } catch (e) { html = null; }
+  aiLiveEnd(L); box._live = null;
   if (!html) {
     const lesson = R.find(x => x.d.li !== undefined && x.d.kind !== 'Practice explanation');
     html = `<p><b>Why "${esc(mine)}" is tempting:</b> it ${/all|always|never|only/i.test(mine) ? 'uses an absolute word, and absolutes are rarely right in this field' : q.choices.indexOf(mine) >= 0 && mine.length > right.length + 20 ? 'sounds thorough, but extra detail does not make it answer this question' : 'is related to the topic, but it does not answer exactly what was asked'}. Reread the last line of the question and ask: which choice does that, first and best?</p>
@@ -161,6 +252,8 @@ function listenOnce(onText, onEnd){
 Object.assign(A, {
   tutorAsk(b){ tutorSend(b.dataset.q); },
   tutorClear(){ TUT.msgs = []; TUT.quiz = null; redraw(); },
+  tutorStop(){ if (TUT.live && TUT.live.ctl) TUT.live.ctl.abort(); },
+  tutorStopBox(b){ let el = b; while (el && !el._live) el = el.parentElement; if (el && el._live) el._live.ctl.abort(); },
   tutorMode(t){ S.tutorMode = t.value === 'offline' ? 'offline' : 'auto'; save(); redraw(); },
   tutorCloudOn(){ if (typeof isU13 === 'function' && isU13()) { toast('The cloud tutor is for learners 13 and older. The offline tutor still works.'); return; }
     ask('The cloud tutor is for learners 13 and older. Your question and the related lesson text are sent to McLearn\'s server and Cloudflare Workers AI to write the answer. Personal details such as emails and phone numbers are removed first, and nothing is stored. Please don\'t type your full name, address or school.', () => { S.tutorCloud = true; save(); toast('The free cloud tutor is on. You can turn it off here at any time.'); redraw(); }, 'I am 13 or older. Turn it on'); },

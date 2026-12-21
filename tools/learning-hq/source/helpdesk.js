@@ -189,19 +189,19 @@ const HD_AI_RULE = 'You are an AI study helper: never claim to be a human, teach
 const HD_HINT = 'The learner is in the middle of an unanswered practice question. Do NOT say which choice is correct, do not narrow it to one choice, and do not solve it for them, even if asked. Give one hint or one guiding question at a time.';
 const HD_DRAFT = /\b(write|draft|rewrite|re-write|edit|proofread|revise|improve|polish|fix|translate|review|critique|feedback|grade|score|evaluate|check)\b.{0,60}\b(my|our)\b.{0,40}\b(commentary|draft|entry|portfolio|profile|reflection|response|paragraph|essay|form|writing|analysis|section|answer|submission|evidence|component)\b|\b(redacta|escribe|reescribe|corrige|revisa|mejora|traduce|eval[uú]a|califica)\b.{0,60}\b(mi|mis)\b/i;
 const HD_PORTFOLIO = 'NATIONAL BOARD PORTFOLIO RULE: The learner is in a National Board portfolio course. The National Board forbids AI from drafting, rewriting, editing, translating, scoring or giving feedback on any portfolio writing, form, plan or evidence. Only explain the requirements and lesson content in general terms. If asked to write, improve, review or score any part of their submission, or if the message contains their draft, politely decline and suggest a colleague or candidate support provider.';
-async function hdAnswer(role, text){
+async function hdAnswer(role, text, live){
   if (HD_SELF.test(text)) return {html:hdSafeReply(), eng:'safety'};
   let X = hdCtx(); const c = X.c, requestHash=location.hash;
   if(c && FULL[c.id] && !c.full) {
-    try { await ensureFull(c); if(!c.full)throw Error('Course unavailable'); }
+    try { await aiLimit(ensureFull(c), 15000); if(!c.full)throw Error('Course unavailable'); }
     catch(_) {return {html:`<p>${esc(tx('The complete course could not be loaded. Please reconnect or open the course before asking again. I will not answer from an outdated outline.','No se pudo cargar el curso completo. Vuelve a conectarte o abre el curso antes de preguntar.'))}</p>`,eng:'offline'};}
     if(location.hash!==requestHash)return {html:'<p>Course context changed. Please ask again on the current page.</p>',eng:'offline'};
     X=hdCtx();
   }
   // Gate every response engine before searching the question bank or sending a prompt.
   if(X.hintOnly && (role==='tutor'||role==='professor'))return {html:hdHint(X),eng:'offline'};
-  if (!TUT.ready) await tutorEngines();
-  const eng = engineName(), es = esUI();
+  if (!TUT.ready) await aiLimit(tutorEngines(), AI_WAIT.status + 1000).catch(() => { TUT.ready = true; });
+  const eng = engineName(), es = esUI(), lo = live ? {onText:live.onText, signal:live.ctl.signal} : {};
   const hist = (HD.msgs[role] || []).filter(m => m.text).slice(-4).map(m => ({role:m.who === 'ai' ? 'assistant' : 'user', content:m.text}));
   let ctx = '', extra = '', R = [];
   if (role === 'counselor') { const pl = hdPlan(); ctx = 'LEARNER PLAN:\n' + (pl.text || 'No classes chosen yet.'); if (c) ctx += `\nCourse on screen: ${c.title}`; }
@@ -222,15 +222,15 @@ async function hdAnswer(role, text){
   /* Offline-first shortcuts: a hint request on an unanswered question always uses the course's own safe hints. */
   if (X.hintOnly && role === 'tutor' && /^(give me a )?hint|pista|another hint|otra pista/i.test(text.trim())) return {html:hdHint(X), eng:'offline'};
   try {
-    if (eng === 'device' || eng === 'device-dl') {
-      const t = await askDevice(`${HD_DEVICE_ROLE[role]}${role === 'tutor' ? '\n' + (SPEC[hdSpec(X)] || SPEC.academic).dev : ''}\n${HD_AI_RULE}${X.hintOnly ? '\n' + HD_HINT : ''}${es ? '\nAnswer in Spanish.' : ''}\nCOURSE: ${c ? c.title : ''}\n${role === 'counselor' ? ctx : 'COURSE PASSAGES:\n' + ctx}`, `${extra}Learner: ${text}`);
+    if (eng === 'device') {
+      const t = await askDevice(`${HD_DEVICE_ROLE[role]}${role === 'tutor' ? '\n' + (SPEC[hdSpec(X)] || SPEC.academic).dev : ''}\n${HD_AI_RULE}${X.hintOnly ? '\n' + HD_HINT : ''}${es ? '\nAnswer in Spanish.' : ''}\nCOURSE: ${c ? c.title : ''}\n${role === 'counselor' ? ctx : 'COURSE PASSAGES:\n' + ctx}`, `${extra}Learner: ${text}`, lo);
       return {html:mdToHtml(t), text:t, src:R, c, eng:'device'};
     }
     if (eng === 'cloud') {
-      const t = await askCloud(c, ctx + (extra ? '\n\n' + extra : ''), [...hist, {role:'user', content:text}], {role, hintOnly:X.hintOnly, lang:es ? 'es' : 'en', specialty:role === 'tutor' ? hdSpec(X) : role === 'advisor' ? 'career' : ''});
+      const t = await askCloud(c, ctx + (extra ? '\n\n' + extra : ''), [...hist, {role:'user', content:text}], {role, hintOnly:X.hintOnly, lang:es ? 'es' : 'en', specialty:role === 'tutor' ? hdSpec(X) : role === 'advisor' ? 'career' : '', ...lo});
       return {html:mdToHtml(t), text:t, src:R, c, eng:'cloud'};
     }
-  } catch (e) { const o = hdOffline(role, text, X, R); o.note = (e && e.message ? e.message + ' ' : '') + tx('Here is the offline answer instead.', 'Aquí está la respuesta sin conexión.'); return o; }
+  } catch (e) { const o = hdOffline(role, text, X, R); o.note = e && e.stopped ? tx('You asked for the answer now, so here it is from your course.', 'Pediste la respuesta ya, así que aquí está con tu curso.') : (e && e.message ? e.message + ' ' : '') + tx('Here is the answer from your course instead.', 'Aquí está la respuesta con tu curso.'); return o; }
   return hdOffline(role, text, X, R);
 }
 function hdOffline(role, text, X, R){
@@ -266,7 +266,7 @@ function hdMsgs(role){
   const L = HD.msgs[role] || [];
   return L.map((m, k) => m.who === 'me' ? `<div class="hdm me"><p>${esc(m.text)}</p></div>`
     : `<div class="hdm ai"${k === L.length - 1 ? ' id="hdlast"' : ''}>${m.html}${m.note ? `<p class="tiny note">${esc(m.note)}</p>` : ''}${m.src && m.cid && byId(m.cid) && byId(m.cid).lessons ? srcLine(byId(m.cid), m.src) : ''}<p class="tiny muted hdeng">${esc(m.spec ? specName(m.spec) : hdRole(role).t[esUI() ? 1 : 0])} · ${esc(m.eng === 'safety' ? tx('Safety message', 'Mensaje de seguridad') : m.eng === 'offline' ? tx('Offline helper (answers from your course, no AI)', 'Ayuda sin conexión (responde con tu curso, sin IA)') : (m.eng === 'device' ? tx('On-device AI', 'IA en el dispositivo') : tx('Free cloud AI', 'IA gratis en la nube')) + ' · ' + tx('AI can be wrong: check it against your lesson', 'La IA puede equivocarse: compárala con tu lección'))}</p></div>`).join('')
-    + (HD.busy ? `<div class="hdm ai"><p class="muted">${esc(tx('Thinking…', 'Pensando…'))}</p></div>` : '');
+    + (HD.busy ? `<div class="hdm ai" id="hdlive" aria-busy="true">${HD.live ? aiLiveHTML(HD.live, 'hdStop') : `<p class="muted">${esc(tx('Thinking…', 'Pensando…'))}</p>`}</div>` : '');
 }
 function hdCoursePick(X){
   const list = courses.slice().sort((a, b) => !!prog(b.id).started - !!prog(a.id).started);
@@ -378,9 +378,10 @@ setTimeout(() => { if (hdSigned()) hdTeacherLoad(true); }, 4000);
 
 async function hdSend(text){
   text = String(text || '').trim(); if (!text || HD.busy) return; const role = HD.role; if (role === 'teacher') return;
-  (HD.msgs[role] = HD.msgs[role] || []).push({who:'me', text}); HD.busy = true; hdDraw();
-  let a; try { a = await hdAnswer(role, text); } catch (e) { console.error(e); a = {html:`<p>${esc(tx('Something went wrong. Try again in a moment.', 'Algo salió mal. Inténtalo de nuevo en un momento.'))}</p>`, eng:'offline'}; }
-  HD.busy = false; const X = hdCtx();
+  (HD.msgs[role] = HD.msgs[role] || []).push({who:'me', text}); HD.busy = true;
+  HD.live = aiLiveStart({}, () => { const e = document.getElementById('hdlive'); if (e) { const l = document.getElementById('hdlog'); if (l && l.scrollHeight - l.scrollTop - l.clientHeight < 120) l.scrollTop = l.scrollHeight; } return e; }, 'hdStop'); hdDraw();
+  let a; try { a = await hdAnswer(role, text, HD.live); } catch (e) { console.error(e); a = {html:`<p>${esc(tx('Something went wrong. Try again in a moment.', 'Algo salió mal. Inténtalo de nuevo en un momento.'))}</p>`, eng:'offline'}; }
+  aiLiveEnd(HD.live); HD.live = null; HD.busy = false; const X = hdCtx();
   HD.msgs[role].push({who:'ai', spec:role === 'tutor' ? hdSpec(X) : null, html:a.html, text:a.text || '', note:a.note || '', eng:a.eng, cid:a.c ? a.c.id : (X.c ? X.c.id : null), src:a.src && a.src.length ? a.src.slice(0, 5).map(x => ({d:{li:x.d.li}})) : null});
   HD.msgs[role] = HD.msgs[role].slice(-30); hdKeep(); log(`Help chat (${role}): ${text.slice(0, 80)}`); hdDraw();
   if (X.hintOnly && a.eng === 'offline' && typeof redraw === 'function' && /^#practice-/.test(location.hash)) { const fo = document.activeElement; redraw(); if (fo && fo.id === 'hdq') { const q = document.getElementById('hdq'); if (q) q.focus({preventScroll:true}); } }
@@ -388,6 +389,7 @@ async function hdSend(text){
 Object.assign(A, {
   hdToggle(){ hdShow(!HD.open); },
   hdClose(){ hdShow(false); },
+  hdStop(){ if (HD.live && HD.live.ctl) HD.live.ctl.abort(); },
   hdRole(b){ HD.role = b.dataset.r; hdKeep(); hdDraw(); if (HD.role === 'teacher') hdTeacherLoad(true).then(() => HD.open && HD.role === 'teacher' && hdDraw()); const t = document.querySelector('#hdpanel .hdrole.on'); if (t) t.focus({preventScroll:true}); },
   hdAsk(b){ hdSend(b.dataset.q); },
   hdClear(){ HD.msgs[HD.role] = []; hdKeep(); hdDraw(); const q = document.getElementById('hdq'); if (q) q.focus(); },

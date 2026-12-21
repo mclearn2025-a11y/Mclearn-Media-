@@ -78,3 +78,29 @@ jobs:
           echo "$h" | grep -i '^strict-transport-security\|^content-security-policy\|^x-content-type-options\|^x-frame-options\|^referrer-policy\|^permissions-policy' | tee headers.txt
           { echo '### Live security headers on /learn/'; echo; echo '```'; cat headers.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
           for k in strict-transport-security content-security-policy x-content-type-options; do grep -qi "^$k" headers.txt || { echo "::error::Live /learn/ is missing the $k header."; exit 1; }; done
+      - name: Time one live tutor answer (report only, never fails)
+        if: ${{ env.HAS_TOKEN == 'true' }}
+        run: |
+          python3 - <<'PY' || true
+          import json, time, urllib.request, os
+          url = 'https://%s.pages.dev/api/tutor' % os.environ['PROJECT']
+          body = json.dumps({'course': 'Praxis 5205', 'context': 'Phonics links sounds and letters.', 'stream': True, 'role': 'tutor',
+                             'messages': [{'role': 'user', 'content': 'In one sentence, what is phonics?'}]}).encode()
+          req = urllib.request.Request(url, data=body, headers={'content-type': 'application/json', 'user-agent': 'mclearn-deploy-check'})
+          t0 = time.time(); first = None; text = ''; note = ''
+          try:
+              with urllib.request.urlopen(req, timeout=60) as r:
+                  for raw in r:
+                      line = raw.decode('utf-8', 'replace').strip()
+                      if not line.startswith('data:'): continue
+                      m = json.loads(line[5:])
+                      if m.get('t') and first is None: first = time.time() - t0
+                      text += m.get('t', ''); text = m.get('replace', text)
+                      if m.get('error'): note = m['error']
+          except Exception as e:
+              note = str(e)
+          total = time.time() - t0
+          msg = 'Live tutor: first words after %s, full answer after %.1fs. %s %s' % ('%.1fs' % first if first is not None else 'never', total, note, text[:160])
+          print(msg)
+          open(os.environ['GITHUB_STEP_SUMMARY'], 'a').write('### Live tutor speed\n\n' + msg + '\n')
+          PY

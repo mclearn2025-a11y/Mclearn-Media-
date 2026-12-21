@@ -1238,6 +1238,11 @@ body.hd-open .hdfab{display:none}
 }
 @media (prefers-reduced-motion:no-preference){.hdpanel{animation:hdIn .22s var(--ease,ease-out) both}@keyframes hdIn{from{opacity:0;transform:translateX(16px)}to{opacity:1;transform:none}}}
 @media print{.hdfab,.hdpanel{display:none!important}}
+/* Live answer: pulsing dot while the AI starts, words appear as they arrive */
+.aidots{display:inline-block;width:8px;height:8px;border-radius:50%;background:currentColor;margin-right:8px;vertical-align:middle;animation:aipulse .8s ease-in-out infinite alternate}
+@keyframes aipulse{from{opacity:.25;transform:scale(.8)}to{opacity:1;transform:scale(1.1)}}
+@media (prefers-reduced-motion:reduce){.aidots{animation:none}}
+.aiwriting{margin-top:4px}
 
 /* ===== Pictures, logo and slide videos (pictures.js, lessonvideo.js) ===== */
 .mark.logo{background:none;box-shadow:0 4px 12px -4px color-mix(in srgb,var(--brand) 60%,transparent);padding:0;overflow:hidden}
@@ -2264,6 +2269,6 @@ label.chk{display:flex;gap:10px;align-items:flex-start;font-weight:normal}label.
 </div>
 </div>
 <nav class="tabs" id="tabs" aria-label="Quick navigation"></nav>
-<script src="app-e98a0a805bc5.js"></script>
+<script src="app-d07b6ac5e439.js"></script>
 </body>
 </html>

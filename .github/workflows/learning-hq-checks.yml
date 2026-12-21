@@ -41,7 +41,9 @@ jobs:
           python3 -I tools/learning-hq/tests/item_report.py > items.md || true
           head -n 30 items.md >> "$GITHUB_STEP_SUMMARY"
       - name: Cloud tutor safety tests (personal details, unsafe requests, prompt injection)
-        run: node tools/learning-hq/tests/tutor-safety.mjs
+        run: |
+          node tools/learning-hq/tests/tutor-safety.mjs
+          node tools/learning-hq/tests/tutor-stream.mjs
       - name: Account checks (recovery codes, deletion, under-13 rules, class permissions) on a local D1 database
         run: |
           npm install --no-save --prefix /tmp/wr wrangler@4 >/dev/null 2>&1
