@@ -119,6 +119,16 @@ let pw; try { pw = require('playwright'); } catch (_) { pw = require(process.env
     await p.waitForTimeout(40); await p.click('#k12next'); await p.waitForTimeout(40); }
   ok('spelling list: 10/10', /10\/10/.test(await txt(p)));
 
+  // Science: hands-on activity and a practice set
+  await go(p, '#k12/9-sci');
+  ok('high school science course is named for its subject', /Grade 9 Science: Biology/.test(await txt(p)) && /NGSS/.test(await txt(p)));
+  await go(p, '#k12/4-sci/s4_waves');
+  ok('science skill has a try-it-at-home activity', /Try it at home/.test(await txt(p)) && /4-PS4-1/.test(await txt(p)));
+  await p.click('[data-act=k12Start]'); await p.waitForTimeout(80);
+  for (let i = 0; i < 8; i++) { const a = await p.evaluate(() => K12S.items[K12S.i].a); await p.click(`.k12-opts .opt[data-j="${a}"]`); await p.waitForTimeout(30); await p.click('#k12next'); await p.waitForTimeout(30); }
+  ok('science set: 8/8', /8\/8/.test(await txt(p)));
+  ok('every grade has a science course', await p.evaluate(() => K12_GRADES.every(g => k12Subs(g).includes('sci'))));
+
   // Sight words: hear the word, or show it
   await go(p, '#k12/K-ela/ek_sight'); await p.click('[data-act=k12Start]'); await p.waitForTimeout(100);
   await p.click('.k12-hear [data-act=k12Read]'); await p.waitForTimeout(50);

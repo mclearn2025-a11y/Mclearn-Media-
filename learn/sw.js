@@ -1,7 +1,7 @@
 "use strict";
 // McLearn Learning HQ: scoped offline learning and safe release migration.
-const VERSION = "mclearn-hq-v717-2026-12-21-k12-spelling";
-const CORE = ["./", "./index.html", "./welcome.html", "./app-7017fdc8bd9a.js", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "./icon.svg", "./fonts/inter-latin-wght-normal.woff2", "./fonts/fraunces-latin-wght-normal.woff2", "./media.json"];
+const VERSION = "mclearn-hq-v718-2026-12-21-k12-science";
+const CORE = ["./", "./index.html", "./welcome.html", "./app-3f4c2a7b133d.js", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "./icon.svg", "./fonts/inter-latin-wght-normal.woff2", "./fonts/fraunces-latin-wght-normal.woff2", "./media.json"];
 const PREFIX = "mclearn-hq-";
 const SCOPE = new URL(self.registration.scope);
 const local = url => url.origin === SCOPE.origin && url.pathname.startsWith(SCOPE.pathname);

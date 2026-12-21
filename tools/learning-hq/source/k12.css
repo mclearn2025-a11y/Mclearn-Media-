@@ -108,3 +108,4 @@
 @media (prefers-reduced-motion:reduce){.k12g-car,.k12g-card{transition:none}}
 #main>.k12g,#main>.k12:has(.k12-q),#main>.k12:has(.k12-res){animation:none}
 .k12-sen{font-style:normal;font-weight:500}.k12-sen.big{font-size:1.3rem;margin:8px 0}
+.k12-act{border-left:4px solid var(--sage);background:var(--sage-soft);padding:10px 14px;border-radius:8px;margin-top:12px}.k12-act p{margin:4px 0 0}

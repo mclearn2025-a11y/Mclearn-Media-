@@ -153,7 +153,7 @@ V.k12 = () => {
   <section class="band k12-parent" aria-labelledby="k12pv"><h2 id="k12pv" class="h3">For parents and teachers</h2>
     ${k12ParentTable()}
     <ul class="k12-notes">
-      <li><b>Standards.</b> Each skill shows its Common Core code (math and English language arts). States set their own standards and many use their own names and order, so your state's grade-level list may differ. <a href="#mystate">See your state's page</a>.</li>
+      <li><b>Standards.</b> Each skill shows its code: Common Core for math, English and spelling, and the Next Generation Science Standards (NGSS) for science. States set their own standards and many use their own names and order, so your state's grade-level list may differ. <a href="#mystate">See your state's page</a>.</li>
       <li><b>Homeschool.</b> Add each child once in <a href="#homeschool">Homeschool</a>, then pick them above. Each child keeps their own stars, mastery and certificates. Log practice time in the child's homeschool record.</li>
       <li><b>Mastery.</b> A skill is mastered at 80% or better on a practice set. Problems change every time, so practicing again is real practice, not memorizing.</li>
       <li><b>Certificates.</b> When every skill in a course is mastered, McLearn Media gives a printable certificate of completion. It shows the practice was finished; it is not school credit, a grade placement or an official record, and McLearn Media is not an accredited school.</li>
@@ -200,7 +200,7 @@ function k12SkillView(c, sk){
   return `<div class="k12" data-ct>${head}
   <header class="pagehead"><p class="small muted">Skill ${i + 1} of ${list.length} · ${esc(sk.std)}</p><h1 tabindex="-1">${esc(sk.t)}</h1></header>
   <section class="band k12-learn" aria-labelledby="k12l"><div class="row" style="justify-content:space-between"><h2 id="k12l" class="h3">Learn it</h2><button class="btn sm quiet" data-act="k12Read" data-t="${esc(k12Speak(sk.learn + ' Example: ' + (sk.ex || '')))}">${ico('speaker')} Read aloud</button></div>
-    <p class="k12-big">${k12Html(sk.learn)}</p>${sk.ex ? `<div class="k12-ex"><b>Example</b><p>${k12Html(sk.ex)}</p></div>` : ''}</section>
+    <p class="k12-big">${k12Html(sk.learn)}</p>${sk.ex ? `<div class="k12-ex"><b>Example</b><p>${k12Html(sk.ex)}</p></div>` : ''}${sk.act ? `<div class="k12-act"><b>🧪 Try it at home</b><p>${k12Html(sk.act)}</p><p class="tiny muted">Do hands-on activities with an adult nearby. Never taste, heat or mix things unless an adult says it is safe.</p></div>` : ''}</section>
   <section class="band"><div class="row k12-go"><button class="btn st-big" data-act="k12Start" data-k="${esc(key)}">${ico('play')}<span>${r ? 'Practice again' : 'Start practice'}</span></button>
     ${r ? `<span class="small muted">Best ${r.best}% · ${r.tries} set${r.tries === 1 ? '' : 's'} done ${k12Stars(r.stars)}</span>` : `<span class="small muted">${sk.read ? 'Read a short passage and answer the questions' : '10 questions'}. Use a hint any time.</span>`}</div></section>
   <nav class="row k12-pn noprint" aria-label="Other skills">${i > 0 ? `<a class="btn quiet sm" href="#k12/${c.cid}/${list[i - 1].id}">← ${esc(list[i - 1].t)}</a>` : ''}${i < list.length - 1 ? `<a class="btn quiet sm" href="#k12/${c.cid}/${list[i + 1].id}">${esc(list[i + 1].t)} →</a>` : ''}</nav>
