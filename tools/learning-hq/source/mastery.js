@@ -131,7 +131,7 @@ CV.mastery = c => {
   return head + `${meter(pct(MC.i, MC.list.length))}<p class="muted small">${tx('Question', 'Pregunta')} ${MC.i + 1} ${tx('of', 'de')} ${MC.list.length}</p>
     ${x.t === 'bank' && typeof psg === 'function' ? psg(c, q) : ''}<h1 class="qtext" tabindex="-1">${esc(q.q)}</h1>
     <div class="opts" role="group" aria-label="${tx('Answer choices', 'Opciones de respuesta')}">${x.order.map((k, n) => { const cls = ans ? (k === q.answer ? 'right' : k === MC.picked ? 'wrong' : '') : ''; return `<button class="opt ${cls}" data-act="mAnswer" data-k="${k}" ${ans ? 'disabled' : ''}><span class="k">${'ABCDE'[n]}</span><span>${esc(q.choices[k])}</span></button>`; }).join('')}</div>
-    ${ans ? `<div class="fb ${MC.picked === q.answer ? 'good' : 'bad'}" role="status"><b>${MC.picked === q.answer ? tx('Correct.', 'Correcto.') : tx('Not quite.', 'No exactamente.')}</b> ${MC.picked === q.answer ? '' : tx('The answer is ', 'La respuesta es ') + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 12px">${esc(q.explanation)}</p>
+    ${ans ? `<div class="fb ${MC.picked === q.answer ? 'good' : 'bad'}" role="status"><b>${MC.picked === q.answer ? tx('Correct.', 'Correcto.') : tx('Not quite.', 'No exactamente.')}</b> ${MC.picked === q.answer ? '' : tx('The answer is ', 'La respuesta es ') + esc(q.choices[q.answer]) + '.'}<p style="margin:8px 0 12px">${esc(q.explanation)}</p>${typeof solveHTML === 'function' ? solveHTML(q, MC.picked, {order:x.order, c}) : ''}
     <button class="btn" data-act="mNext" id="nextq" data-qb="next">${MC.i + 1 === MC.list.length ? tx('See results', 'Ver resultados') : tx('Next question', 'Siguiente pregunta')}</button></div>` : ''}${typeof qbBar === 'function' ? qbBar('mastery') + qbMap('mastery') : ''}</div>`;
 };
 

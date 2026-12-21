@@ -67,7 +67,7 @@ function qbPast(c, q, order, pk, typed, h){
   h = h || 'h1'; const ok = pk === q.answer, ord = order || q.choices.map((_, k) => k);
   return `${c ? psg(c, q) : ''}<${h} class="qtext" tabindex="-1">${esc(q.q)}</${h}>
     ${q.spr ? `<p style="margin-top:10px"><b>${tx('Your answer', 'Tu respuesta')}:</b> ${esc(typed || '–')}</p>` : `<div class="opts" role="group" aria-label="${tx('Answer choices', 'Opciones de respuesta')}">${ord.map((k, n) => `<button class="opt ${k === q.answer ? 'right' : k === pk ? 'wrong' : ''}" disabled><span class="k">${'ABCDE'[n]}</span><span>${esc(q.choices[k])}</span>${k === pk && k === q.answer ? `<span class="sr">${tx('Your answer', 'Tu respuesta')}</span>` : ''}</button>`).join('')}</div>`}
-    <div class="fb ${ok ? 'good' : 'bad'}"><b>${ok ? tx('You got this one right.', 'Acertaste esta.') : tx('You missed this one.', 'Fallaste esta.')}</b> ${ok ? '' : tx('The answer is ', 'La respuesta es ') + esc(q.choices[q.answer]) + '.'}${q.explanation ? `<p style="margin:8px 0 0">${esc(q.explanation)}</p>` : ''}${typeof solveHTML === 'function' ? solveHTML(q) : ''}</div>`;
+    <div class="fb ${ok ? 'good' : 'bad'}"><b>${ok ? tx('You got this one right.', 'Acertaste esta.') : tx('You missed this one.', 'Fallaste esta.')}</b> ${ok ? '' : tx('The answer is ', 'La respuesta es ') + esc(q.choices[q.answer]) + '.'}${q.explanation ? `<p style="margin:8px 0 0">${esc(q.explanation)}</p>` : ''}${typeof solveHTML === 'function' ? solveHTML(q, pk, {order:ord, c}) : ''}</div>`;
 }
 /* After moving, show the question at the top of the screen and put keyboard focus on it. */
 function qbShow(){

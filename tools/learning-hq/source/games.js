@@ -96,7 +96,7 @@ A.gmStart = b => { const c = bySlug(GM.slug); if (!c) return; gmStop(); GM.game 
   render(); gmFocus(); };
 A.gmMenu = () => { gmStop(); GM.game = null; GM.st = null; render(); gmFocus(); };
 const gmFocus = () => { const h = document.querySelector('#main [data-gmfocus]') || document.querySelector('#main h1'); if (h) h.focus(); };
-const gmMissList = misses => misses.length ? `<section class="sec"><h2>${tx('Review what you missed', 'Repasa lo que fallaste')}</h2>${misses.map(({q}) => `<details><summary>${esc(q.q)}</summary><p style="margin-top:10px"><b>${tx('Answer', 'Respuesta')}:</b> ${esc(q.choices[q.answer])}</p>${q.explanation ? `<p>${esc(q.explanation)}</p>` : ''}</details>`).join('')}</section>` : '';
+const gmMissList = misses => misses.length ? `<section class="sec"><h2>${tx('Review what you missed', 'Repasa lo que fallaste')}</h2>${misses.map(({q}) => `<details><summary>${esc(q.q)}</summary><p style="margin-top:10px"><b>${tx('Answer', 'Respuesta')}:</b> ${esc(q.choices[q.answer])}</p>${q.explanation ? `<p>${esc(q.explanation)}</p>` : ''}${typeof exWrap === 'function' ? exWrap(q) : ''}</details>`).join('')}</section>` : '';
 const gmEndRow = c => `<div class="row"><button class="btn" data-act="gmStart" data-g="${GM.game}"${GM.st && GM.st.relax ? ' data-relax="1"' : ''}>${tx('Play again', 'Jugar otra vez')}</button><button class="btn quiet" data-act="gmMenu">${tx('Other games', 'Otros juegos')}</button><a class="btn ghost" href="#practice-${c.slug}">${tx('Regular practice', 'Práctica normal')}</a></div>`;
 
 /* ---------- Question Blitz ---------- */

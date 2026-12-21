@@ -230,7 +230,7 @@ function k12Run(c, sk){
     ${sayQ ? `<button class="btn sm quiet k12-say" data-act="k12Read" data-t="${esc(sayQ)}">${ico('speaker')} Read the question aloud</button>` : ''}
     ${body}
     ${!ans ? `<div class="k12-hint">${T.hints[k] ? `<p class="fb k12-hinttext" role="status"><b>Hint:</b> ${k12Html(it.hint || 'Read the question again slowly. Cross out the choices you know are wrong.')}</p>` : `<button class="btn sm ghost" data-act="k12Hint">Show a hint</button>`}</div>` : ''}
-    ${ans ? `<div class="fb ${ok ? 'good' : 'bad'}" role="status"><b>${ok ? ['Correct!', 'Great job!', 'You got it!', 'Nice work!'][k % 4] : 'Not quite.'}</b> ${ok ? '' : `The answer is <b>${k12Html(rightTxt)}</b>${/[.!?]$/.test(rightTxt) ? '' : '.'}`}${it.why ? `<p style="margin:8px 0 0">${k12Html(it.why)}</p>` : ''}</div>` : ''}
+    ${ans ? `<div class="fb ${ok ? 'good' : 'bad'}" role="status"><b>${ok ? ['Correct!', 'Great job!', 'You got it!', 'Nice work!'][k % 4] : 'Not quite.'}</b> ${ok ? '' : `The answer is <b>${k12Html(rightTxt)}</b>${/[.!?]$/.test(rightTxt) ? '' : '.'}`}${it.why ? `<p style="margin:8px 0 0">${k12Html(it.why)}</p>` : ''}${typeof exK12 === 'function' ? exK12(it, sk, T.picks[k]) : ''}</div>` : ''}
     <div class="row k12-nav">
       <button type="button" class="btn quiet" data-act="k12Prev" data-qb="prev" ${k === 0 ? 'disabled' : ''}>Previous</button>
       ${ro ? `<button type="button" class="btn" data-act="k12Fwd" data-qb="next">${k + 1 >= (T.done ? n : T.i) ? (T.done ? 'Back to results' : 'Back to my question') : 'Next'}</button>`
