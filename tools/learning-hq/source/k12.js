@@ -73,6 +73,7 @@ const k12Speak = s => k12Plain(s).replace(/×/g, ' times ').replace(/÷/g, ' div
   .replace(/≤/g, ' is less than or equal to ').replace(/≥/g, ' is greater than or equal to ').replace(/ < /g, ' is less than ').replace(/ > /g, ' is greater than ').replace(/≠/g, ' is not equal to ')
   .replace(/π/g, ' pi ').replace(/√/g, ' square root of ').replace(/°/g, ' degrees').replace(/(\d)\/(\d)/g, '$1 over $2').replace(/_{2,}/g, ' blank ').replace(/\s+/g, ' ').trim();
 function k12Say(text){
+  if (typeof k12vStop === 'function') k12vStop();
   if (!requireSound()) return;
   if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') { toast('This device cannot read text aloud.'); return; }
   startVoiceChannel();
@@ -199,6 +200,7 @@ function k12SkillView(c, sk){
   if (K12S && K12S.key === key) return `<div class="k12" data-ct>${head}${k12Run(c, sk)}</div>`;
   return `<div class="k12" data-ct>${head}
   <header class="pagehead"><p class="small muted">Skill ${i + 1} of ${list.length} · ${esc(sk.std)}</p><h1 tabindex="-1">${esc(sk.t)}</h1></header>
+  ${typeof k12VidBand === 'function' ? k12VidBand(c, sk) : ''}
   <section class="band k12-learn" aria-labelledby="k12l"><div class="row" style="justify-content:space-between"><h2 id="k12l" class="h3">Learn it</h2><button class="btn sm quiet" data-act="k12Read" data-t="${esc(k12Speak(sk.learn + ' Example: ' + (sk.ex || '')))}">${ico('speaker')} Read aloud</button></div>
     <p class="k12-big">${k12Html(sk.learn)}</p>${sk.ex ? `<div class="k12-ex"><b>Example</b><p>${k12Html(sk.ex)}</p></div>` : ''}${sk.act ? `<div class="k12-act"><b>🧪 Try it at home</b><p>${k12Html(sk.act)}</p><p class="tiny muted">Do hands-on activities with an adult nearby. Never taste, heat or mix things unless an adult says it is safe.</p></div>` : ''}</section>
   <section class="band"><div class="row k12-go"><button class="btn st-big" data-act="k12Start" data-k="${esc(key)}">${ico('play')}<span>${r ? 'Practice again' : 'Start practice'}</span></button>
@@ -207,7 +209,7 @@ function k12SkillView(c, sk){
   </div>`;
 }
 A.k12Read = b => k12Say(b.dataset.t);
-A.k12Start = b => { const [cid, sid] = b.dataset.k.split('/'), c = k12Parse(cid), sk = c && k12Skills(c.g, c.sub).find(x => x.id === sid); if (!sk) return;
+A.k12Start = b => { if (typeof k12vStop === 'function') k12vStop(); const [cid, sid] = b.dataset.k.split('/'), c = k12Parse(cid), sk = c && k12Skills(c.g, c.sub).find(x => x.id === sid); if (!sk) return;
   const items = k12Set(sk); if (!items.length) { toast('This practice set could not be made. Please try again.'); return; }
   K12S = {key:b.dataset.k, cid, sid, items, i:0, view:null, picks:[], ok:[], hints:[], typed:'', show:false, done:false};
   redraw(); k12Focus(); };
