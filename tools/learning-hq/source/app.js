@@ -202,9 +202,15 @@ function applyFull(c, d){
     S.courseVersion[c.id] = FULL[c.id].version; save();
   }
 }
+/* Short career foundations get a plain opener and key words from primer-*.txt, laid over the unchanged course file. */
+function primerLayer(d){
+  const L = typeof PRIMER_LAYER === 'object' && PRIMER_LAYER[d.id]; if (!L) return d; let i = 0;
+  d.units.forEach(u => u.lessons.forEach(l => { const x = L[i++]; if (!x) return; if (!l.teach) l.teach = {talk:x[0]}; if (!(l.terms || []).length) l.terms = x[1].map(([t, m]) => ({t, d:m})); }));
+  return d;
+}
 function ensureFull(c){
   if (!FULL[c.id] || c.full) return null;
-  if (!loading[c.id]) loading[c.id] = fetch(FULL[c.id].file).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+  if (!loading[c.id]) loading[c.id] = fetch(FULL[c.id].file).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(primerLayer)
     .then(d => typeof withLang === 'function' ? withLang(c, d) : d).then(d => applyFull(c, d)).catch(e => { loading[c.id] = null; throw e; });
   return loading[c.id];
 }

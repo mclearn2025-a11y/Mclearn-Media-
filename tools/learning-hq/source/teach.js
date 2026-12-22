@@ -24,8 +24,9 @@ function teachExample2(l){
 }
 function teachThink(c, i){
   const l = c.lessons[i]; if (!tOn(l)) return '';
+  if (!l.teach.think && !l.teach.decide) return '';
   const key = c.id + ':' + i, T = l.teach, d = T.decide, picked = TEACH_PICK[key];
-  const think = T.think.map(([q, a], k) => `<div class="band teach-q" style="box-shadow:none;margin-bottom:10px"><p style="font-weight:600">${k + 1}. ${tE(q)}</p>
+  const think = (T.think || []).map(([q, a], k) => `<div class="band teach-q" style="box-shadow:none;margin-bottom:10px"><p style="font-weight:600">${k + 1}. ${tE(q)}</p>
     <label class="sr" for="th${k}">My answer to question ${k + 1}</label><textarea id="th${k}" data-note="think:${tE(key)}:${k}" maxlength="3000" rows="3" placeholder="Think it through and write your answer here. It saves on this device.">${tE(S.lessonNotes['think:' + key + ':' + k] || '')}</textarea>
     <details style="margin-top:8px"><summary>What a strong answer includes</summary><div style="margin-top:8px">${paras(a)}</div></details></div>`).join('');
   const L = 'ABCD';
@@ -36,6 +37,7 @@ function teachThink(c, i){
 }
 function teachApply(c, i){
   const l = c.lessons[i]; if (!tOn(l)) return '';
+  if (!l.teach.done) return '';
   const key = c.id + ':' + i, T = l.teach;
   return `<div class="teach-apply"><p style="font-weight:600;margin-bottom:4px">You're done when:</p><ul class="teach-done">${T.done.map((x, k) => { const id = 'td' + k, on = S.lessonNotes['done:' + key + ':' + k] === '1';
       return `<li><input type="checkbox" id="${id}" data-act="teachDone" data-key="${tE(key)}" data-k="${k}" ${on ? 'checked' : ''}><label for="${id}">${tE(x)}</label></li>`; }).join('')}</ul>
