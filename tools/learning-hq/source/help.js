@@ -27,6 +27,10 @@ const GUIDE = [
   ['Apply', 'Build your portfolio', [
     'Most lessons end with an Apply it task. Write your work there and press Save to my portfolio.',
     'My portfolio collects your finished courses, projects, goals and practice results. Use Print or save PDF to keep or share a copy.']],
+  ['Print', 'Print a manual', [
+    'Open a course and choose Student and instructor manuals, or open Print a manual in the menu.',
+    'The student manual has every lesson with room to write. The instructor manual has a plan for each lesson and all the answers.',
+    'Print the whole course or one unit. To keep a file, choose Save as PDF in the Print window.']],
   ['Track', 'Track your progress', [
     'My learning shows your courses in progress, study time and activity for the week.',
     'On an exam course, the readiness panel estimates how ready you are, based on your latest answers and weighted like the real test. The study plan breaks the course into weeks you can tick off.']],

@@ -45,6 +45,7 @@ const GUIDES = {
   preferences:['Settings', ['Change text size, colors, voice and reading speed here.', 'Backup saves a copy of your progress. Do it once in a while if you do not have an account.', 'Erase everything cannot be undone. Make a backup first.']],
   studyhelp:['Get help', ['Tutor: ask about a lesson or a question you missed.', 'Counselor: get help with a plan or a schedule.', 'My teacher is a real person, if you joined a class. The others are AI and can be wrong, so check with the lesson.', 'In danger or a crisis? Tap Get help from real people, or call or text 988 in the United States.']],
   writing:['Writing center', ['Pick what you are writing. Each guide gives you steps, an outline, an example and a checklist.', 'My draft: write here, or paste your work. Tap Check my draft to find long sentences and other things to fix.', 'Source helper: fill in the boxes. It builds the source line in MLA, APA or Chicago style.', 'Your draft saves on this device. Tap Download to keep a copy.']],
+  manuals:['Print a manual', ['The student manual is for reading and writing in. It has no answers.', 'The instructor manual has a plan for each lesson and all the answers.', 'Pick the whole course or one unit. Tap Print. Choose Save as PDF to keep a file.', 'If nothing opens on your phone, tap Download. Then open the file and print it.']],
   games:['Games', ['Pick a game. Then pick a course.', 'The questions come from your courses, so you are learning while you play.']],
   jobs:['Jobs and careers', ['Take the match quiz to find jobs that may fit you.', 'Build a résumé and a cover letter. Then keep track of where you applied.', 'Always check job details on the employer’s own site. Never pay to get a job.']],
   explore:['Course catalog', ['Type a word in the search box, or use the filters.', 'Tap a course to read about it before you start.']],
@@ -52,6 +53,7 @@ const GUIDES = {
   homeschool:['Homeschool', ['Add each child with a first name or nickname only.', 'Make a plan, log the days, and print report cards.', 'Check your own state’s rules. They are not the same everywhere.']],
   instructor:['Instructor workspace', ['Make a course, edit one, or bring in a course file.', 'Classes let you assign lessons and see how students are doing.', 'Class kit prints handouts and answer keys.']]
 };
+GUIDES.manual = GUIDES.manuals;
 A.pageGuide = () => {
   const h = (location.hash.slice(1) || 'home'), k = GUIDES[h] ? h : (h.match(/^([a-z0-9]+)/) || [])[1], g = GUIDES[k] || [$('#crumb').textContent, ['Read the title and the first line. They tell you what this page is for.', 'Tap a button or a card to open it.', 'To leave, tap Home at the bottom, or use your back button.']];
   document.querySelectorAll('.rm-guide').forEach(x => x.remove()); const m = document.createElement('div'), from = document.activeElement; m.className = 'modal rm-guide';

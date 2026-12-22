@@ -761,7 +761,7 @@ V.preferences = () => `<h1 tabindex="-1">Settings and backup</h1>
   <p class="small muted">Exam preparation programs are independent study materials and are not affiliated with or endorsed by ETS, Pearson, ACT or College Board. Practice results are not official scores. Course Completion Records are personal records from McLearn Media, which is not an accredited institution: they are not certifications, licenses or academic credit. McLearn Media Learning Headquarters is free and is not affiliated with other similarly named services or apps.</p></section>`;
 
 /* ===================== Router ===================== */
-const NAV = [['home','Home'],['explore','Explore'],['academic','Academic & exam prep'],['original','McLearn originals'],['finance','Financial literacy'],['learning','My learning'],['practice','Practice lab'],['pathway','My pathway'],['portfolio','My portfolio'],['preferences','Settings']];
+const NAV = [['home','Home'],['explore','Explore'],['academic','Academic & exam prep'],['original','McLearn originals'],['finance','Financial literacy'],['learning','My learning'],['practice','Practice lab'],['pathway','My pathway'],['portfolio','My portfolio'],['manuals','Print a manual'],['preferences','Settings']];
 const TABS = ['home','explore','practice','learning','account'];
 const CV = {};   // course tools reached as #<name>-<course slug>, such as #cards-praxis5358
 const PV = {};   // screens with a parameter, reached as #<name>/<value>, such as #group/abc or #cert/123
@@ -803,8 +803,8 @@ function renderScreen(){
   else if ((m = h.match(/^course-(.+)$/)) && bySlug(m[1])) { const c = bySlug(m[1]); html = V.course(c); nav = c.division; title = c.title; }
   else if ((m = h.match(/^lesson-(.+)-(\d+)$/)) && bySlug(m[1]) && bySlug(m[1]).lessons[+m[2]]) { const c = bySlug(m[1]); startCourse(c); html = V.lesson(c, +m[2]); nav = c.division; title = c.title; }
   else if ((m = h.match(/^practice-(.+)$/)) && (m[1] === 'mixed' || bySlug(m[1]))) { html = V.practice(m[1]); nav = 'practice'; }
-  else if ((m = h.match(/^([a-z]+)-(.+)$/)) && CV[m[1]] && bySlug(m[2])) { const c = bySlug(m[2]); html = CV[m[1]](c); nav = m[1] === 'professor' ? 'professor' : ['tutor','voicequiz'].includes(m[1]) ? 'tutor' : 'coach'; title = c.title; }
-  else if ((m = h.match(/^([a-z][a-z0-9]*)\/(.+)$/)) && PV[m[1]]) { html = PV[m[1]](m[2]); nav = ({group:'groups', join:'groups', org:'school', orgjoin:'school', cert:'achievements', bonus:'rewards', schools:'schools', p:'portfolio', instructor:'instructor', hs:'homeschool', read:'reading', lang:'languages', k12:'k12', k12play:'k12games', write:'writing'})[m[1]] || 'home'; }
+  else if ((m = h.match(/^([a-z]+)-(.+)$/)) && CV[m[1]] && bySlug(m[2])) { const c = bySlug(m[2]); html = CV[m[1]](c); nav = m[1] === 'manual' ? 'manuals' : m[1] === 'professor' ? 'professor' : ['tutor','voicequiz'].includes(m[1]) ? 'tutor' : 'coach'; title = c.title; }
+  else if ((m = h.match(/^([a-z][a-z0-9]*)\/(.+)$/)) && PV[m[1]]) { html = PV[m[1]](m[2]); nav = ({group:'groups', join:'groups', org:'school', orgjoin:'school', cert:'achievements', bonus:'rewards', schools:'schools', p:'portfolio', instructor:'instructor', hs:'homeschool', read:'reading', lang:'languages', k12:'k12', k12play:'k12games', write:'writing', manuals:'manuals'})[m[1]] || 'home'; }
   else if (((m = h.match(/^([a-z]+)-./)) && (['course','lesson','practice'].includes(m[1]) || CV[m[1]])) || ((m = h.match(/^([a-z][a-z0-9]*)\//)) && PV[m[1]])) { html = V.notFound(h); nav = ''; title = 'Page not found'; }
   else { html = V.home(); nav = 'home'; }
   const main = $('#main'); main.innerHTML = html;
@@ -967,7 +967,7 @@ document.addEventListener('keydown', e => {
 
 /* ===================== Boot ===================== */
 /* Five learner areas, then a separate instructor workspace (collapsed unless you are in it). */
-const NAVG = [['Home', ['home','enroll','schedule','coach','counselor','break','goodbye']], ['Learn', ['explore','academic','original','finance','languages','moneytools','aidfinder','pathway','mystate','homeschool','k12','k12games','professor','packs','writing']],
+const NAVG = [['Home', ['home','enroll','schedule','coach','counselor','break','goodbye']], ['Learn', ['explore','academic','original','finance','languages','moneytools','aidfinder','pathway','mystate','homeschool','k12','k12games','professor','packs','writing','manuals']],
   ['Practice', ['practice','games','reading','review','roadmap','tutor','insights','testday']], ['Jobs and careers', ['jobs','careermatch','jobsearch','resume','coverletter','jobtracker','careers','govjobs']], ['My progress', ['learning','record','portfolio','achievements','rewards','groups']],
   ['My account', ['account','plans','preferences','help','request','privacy','terms']]];
 const NAVX = ['Instructor workspace', ['instructor','studio','classkit','school']];

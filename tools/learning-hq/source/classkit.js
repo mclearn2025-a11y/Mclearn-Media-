@@ -35,7 +35,7 @@ function kitDates(n){
 const kDate = d => d ? d.toLocaleDateString(undefined, {weekday:'short', month:'short', day:'numeric'}) : '';
 
 /* ---------- Small builders ---------- */
-const kLines = n => `<div class="lines" style="height:${n * 2}em"></div>`;
+const kLines = n => `<div class="lines">${'<i></i>'.repeat(n)}</div>`;
 const kBlank = (label, w) => `<span class="fill">${esc(label)}: <span class="u" style="min-width:${w || 14}em"></span></span>`;
 function kSeed(str){ let h = 7; for (const ch of String(str)) h = (h * 31 + ch.charCodeAt(0)) >>> 0; return () => (h = (h * 1103515245 + 12345) >>> 0) / 4294967296; }
 const kShuffle = (a, seed) => { const r = kSeed(seed), b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
@@ -253,14 +253,14 @@ const AWARDS = [['Perfect Attendance', 'for showing up, every session, ready to 
 KB.awards = c => AWARDS.map(([t, l]) => certBox(t, l, c)).join('');
 
 /* ---------- Page wrapper and printing ---------- */
-const KIT_CSS = `*{box-sizing:border-box}body{font:12.5pt/1.5 system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:#1d1a17;max-width:780px;margin:0 auto;padding:24px 20px 50px;background:#fff}
+const KIT_CSS = `*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}body{font:12.5pt/1.5 system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;color:#1d1a17;max-width:780px;margin:0 auto;padding:24px 20px 50px;background:#fff}
 h1{font:700 1.7em/1.2 Georgia,'Times New Roman',serif;margin:.3em 0 .5em;color:#5c2410}h2{font-size:1.12em;margin:1.2em 0 .35em;border-bottom:2px solid #8a3b1f;padding-bottom:3px}h3{font-size:1.02em;margin:1em 0 .3em}
 .muted{color:#5f574f}.small{font-size:.88em}.tiny{font-size:.75em;color:#5f574f}.box{border:1px solid #d9d0c5;border-radius:8px;padding:8px 14px;margin:8px 0;background:#faf7f2}
 table{border-collapse:collapse;width:100%;margin:6px 0}td,th{border:1px solid #9e948a;padding:5px 7px;text-align:left;vertical-align:top}th{background:#f3ece3}.num{text-align:center;width:2.6em}.chk{text-align:center;width:3.2em}
 .info th{width:15%}.grid.tall td{height:2.1em}.att td{height:1.75em}.att th.day{font-size:.72em;text-align:center}.kwl td{height:16em}.rub td{font-size:.82em}
 .dochead{display:flex;justify-content:space-between;gap:12px;font-size:.85em;border-bottom:1px solid #d9d0c5;padding-bottom:6px}.dochead .right{text-align:right;line-height:2}
 .u{display:inline-block;border-bottom:1px solid #1d1a17;min-width:10em;height:1.1em;vertical-align:bottom}.fill{white-space:nowrap;margin-right:12px}
-.lines{background:repeating-linear-gradient(#fff 0,#fff 1.85em,#9e948a 1.85em,#9e948a calc(1.85em + 1px));margin:4px 0 10px}
+.lines{margin:4px 0 10px;break-inside:avoid}.lines i{display:block;height:2em;border-bottom:1px solid #9e948a}
 ol.q>li{margin:0 0 10px;break-inside:avoid}ol.q ol{margin:3px 0}ol.notes>li{margin-bottom:10px;line-height:2}.bank{border:1px dashed #8a3b1f;padding:6px 10px;border-radius:6px}
 .match td{border:0;border-bottom:1px solid #e3dbd0}.match .ans{width:3.5em}.score{text-align:right;font-weight:700;margin-top:14px}.mins{float:right;font-size:.85em;color:#5f574f;font-weight:400}
 .tkey{font-size:.72em;color:#5f574f;border-top:1px dotted #9e948a;margin-top:18px;padding-top:4px;transform:rotate(180deg);text-align:right}
