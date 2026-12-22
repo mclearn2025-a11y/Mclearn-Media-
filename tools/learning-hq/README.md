@@ -163,3 +163,8 @@ Never reorder or delete published items or lessons (learner records use lesson i
 Levels are CEFR A1-A2 as a reference only. Test: `tests/run32-languages.js`.
 To add a language (French, Mandarin, Arabic next): add its column to every item and dialog line, notes for it in each
 teaching language, its entry in LG_LIST (set `ready:true`), and its code in LANGS / COURSES in langs.py.
+
+## More room, simple home, page guides and the Writing center (December 2026)
+- `source/room.js` + `room.css`: the More room button (`S.room`), the simple home (six main buttons, the rest folded; `S.homeAll` opens all), the ? guide for each screen (`GUIDES`), and two things every lesson in every course gets: the learner's avatar teacher (made at `learn/kids/#team`) and a sketch pad in Notes.
+- `source/writing.js`: the Writing center (`#writing`, `#write/<id>`). Edit `WR` for guides and `WR_Q` for practice.
+- Tapping a lesson step must always bring that step into view, and nothing may float over the step buttons. `tests/run36-steps.js` clicks all six steps in every lesson of every course on a phone-size screen (serve `learn/` on :8799).

@@ -126,7 +126,7 @@ Object.assign(A, {
   vcAsk(b){ const t = vcAskText(b.dataset.k); if (t) vcOpen('tutor', t); },
   vcRole(b){ vcOpen(b.dataset.r, ''); }
 });
-document.addEventListener('submit', e => { const f = e.target; if (!f.dataset || f.dataset.form !== 'vcAsk') return; e.preventDefault(); const q = (f.q.value || '').trim(); if (!q) { f.q.focus(); return; } f.q.value = ''; vcOpen('tutor', q); });
+document.addEventListener('submit', e => { const f = e.target; if (!f.dataset || f.dataset.form !== 'vcAsk') return; e.preventDefault(); const q = (f.q.value || '').trim(); if (!q) { f.q.focus(); toast(tx('Type your question first.', 'Escribe tu pregunta primero.')); return; } f.q.value = ''; vcOpen('tutor', q); });
 /* A link or "jump" to a part of the lesson (for example #qc) opens the step that holds it first. */
 document.addEventListener('click', e => { const a = e.target.closest('#main .vc a[href^="#"]:not([href^="#lesson-"]):not([href^="#gethelp"])'); if (!a) return;
   const t = document.getElementById(a.getAttribute('href').slice(1)), pane = t && t.closest('.vc-pane'); if (pane && pane.hidden) { e.preventDefault(); A.vcStep({dataset:{s:pane.dataset.step}}); t.scrollIntoView({block:'start'}); } }, true);
