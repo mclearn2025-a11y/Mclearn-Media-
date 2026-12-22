@@ -205,7 +205,7 @@ function applyFull(c, d){
 /* Short career foundations get a plain opener and key words from primer-*.txt, laid over the unchanged course file. */
 function primerLayer(d){
   const L = typeof PRIMER_LAYER === 'object' && PRIMER_LAYER[d.id]; if (!L) return d; let i = 0;
-  d.units.forEach(u => u.lessons.forEach(l => { const x = L[i++]; if (!x) return; if (!l.teach) l.teach = {talk:x[0]}; if (!(l.terms || []).length) l.terms = x[1].map(([t, m]) => ({t, d:m})); }));
+  d.units.forEach(u => u.lessons.forEach(l => { const x = L[i++]; if (!x) return; if (!l.teach) l.teach = {talk:x[0]}; if (!(l.terms || []).length) l.terms = x[1].map(([t, m]) => ({t, d:m})); if (x[2]) l.plain = x[2]; }));
   return d;
 }
 function ensureFull(c){
@@ -589,6 +589,9 @@ function crosswalkView(c){
     <p class="tiny muted">"Related questions" counts practice items whose text mentions the topic's key terms, so one question can count toward more than one topic.</p>`;
 }
 
+/* Lessons with a plain-words version open with it. The learner's choice of wording (S.fullWords) is kept for every lesson. */
+const mainText = l => l.plain && !S.fullWords ? l.plain : l.content;
+const wordBar = l => !l.plain ? '' : `<div class="pw-bar noprint" role="group" aria-label="${tx('Choose the wording', 'Elige el texto')}">${[[0, tx('Plain words', 'Palabras sencillas')], [1, tx('Original wording', 'Texto original')]].map(([k, t]) => `<button type="button" data-act="wording" data-k="${k}" aria-pressed="${!!S.fullWords === !!k}">${t}</button>`).join('')}</div>`;
 V.lesson = (c, i) => {
   const l = c.lessons[i], d = done(c, i), key = c.id + ':' + i;
   return `<p class="small"><a href="#course-${c.slug}">${esc(c.title)}</a>${l.unit ? ' · ' + esc(l.unit) : ''} · Lesson ${i + 1} of ${c.lessons.length} · about ${l.min} min</p>
@@ -598,7 +601,7 @@ V.lesson = (c, i) => {
     ${typeof masteryBanner === 'function' ? masteryBanner(c, i) : ''}
     ${typeof goalsHTML === 'function' ? goalsHTML(c, l) : `<div class="objective"><b>${l.lang === 'es' ? 'Objetivo de aprendizaje:' : 'Learning objective:'}</b> ${esc(l.objective)}</div>`}
     ${typeof teachTalk === 'function' ? teachTalk(c, l) : ''}
-    <h2 class="sr">Teach me</h2><div class="teachme">${paras(l.content)}</div>
+    <h2 class="sr">Teach me</h2>${wordBar(l)}<div class="teachme">${paras(mainText(l))}</div>
     ${l.example ? `<section class="ok" style="margin:22px 0"><h2 style="margin-top:0">Show me</h2>${paras(l.example)}</section>` : ''}
     ${typeof teachExample2 === 'function' ? teachExample2(l) : ''}
     ${l.catalog && l.catalog.length ? l.catalog.map(cs => `<section class="band mclearn-case" style="margin:22px 0;box-shadow:none;border-left:4px solid var(--brand)"><p class="tiny muted" style="margin:0;letter-spacing:.08em;text-transform:uppercase;font-weight:700">${l.lang === 'es' ? 'Del catálogo McLearn' : 'From the McLearn catalog'}${cs.kind ? ' · ' + esc(cs.kind) : ''}</p><h2 style="margin-top:4px">${esc(cs.work)}</h2>${paras(cs.text)}<p><b>${l.lang === 'es' ? 'Pruébalo:' : 'Try it:'}</b> ${esc(cs.try)}</p>${cs.link ? `<p class="small"><a href="${esc(cs.link)}" target="_blank" rel="noopener">${esc(cs.label || 'Listen to MP on the McLearn songs page')}<span class="sr"> (opens in a new tab)</span></a></p>` : ''}<p class="tiny muted" style="margin-bottom:0">${l.lang === 'es' ? 'Obra original de McLearn Media, usada como ejemplo de enseñanza.' : "McLearn Media's own work, used as a teaching example."}</p></section>`).join('') : ''}
@@ -852,6 +855,7 @@ function restoreFrom(text){
 /* ===================== Actions ===================== */
 const A = {
   aim(b){ const a = AIMS.find(x => x[0] === b.dataset.k); if (!a) return; S.aim = a[0]; S.interests = [...new Set([...S.interests, ...a[3]])]; UI.sort = 'interest'; log('Chose a goal: ' + a[1]); save(); redraw(); const r = $('.next'); if (r) r.scrollIntoView({block:'center'}); },
+  wording(b){ S.fullWords = b.dataset.k === '1'; save(); redraw(); const n = document.querySelector(`.pw-bar [data-k="${b.dataset.k}"]`); if (n) n.focus({preventScroll:true}); toast(S.fullWords ? tx('Showing the original wording.', 'Mostrando el texto original.') : tx('Showing plain words.', 'Mostrando palabras sencillas.')); },
   aimClear(){ S.aim = null; redraw(); },
   interest(b){ const k = b.dataset.k; S.interests = S.interests.includes(k) ? S.interests.filter(x => x !== k) : [...S.interests, k]; UI.sort = S.interests.length ? 'interest' : 'default'; save(); redraw(); },
   goal(b){ const g = S.goals.find(x => String(x.id) === b.dataset.id); if (!g) return; g.done = b.checked; if (g.done) log('Achieved goal: ' + g.text); save(); redraw(); },

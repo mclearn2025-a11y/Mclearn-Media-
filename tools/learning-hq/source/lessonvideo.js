@@ -24,7 +24,7 @@ function buildSlides(c, i){
   const ideas = (typeof keyIdeas === 'function' ? keyIdeas(l, 6) : []).map(plain).filter(Boolean);
   const usedT = new Set();
   ideas.forEach((t, k) => { const term = terms.find(x => x.t && !usedT.has(x.t) && String(t).toLowerCase().includes(String(x.t).toLowerCase().replace(/\s*\(.*\)$/, ''))); if (term) usedT.add(term.t);
-    S2.push({kind:'idea', html:`<p class="sv-kicker">${T('Key idea', 'Idea clave')} ${k + 1} ${T('of', 'de')} ${ideas.length}</p><h3>${e(clip(t, 230))}</h3>${term ? `<span class="sv-term"><b>${e(term.t)}:</b> ${e(clip(term.d, 150))}</span>` : ''}`, say:t + (term ? T(' Key term: ', ' Término clave: ') + term.t + '. ' + term.d : '')}); });
+    S2.push({kind:'idea', html:`<p class="sv-kicker">${T('Key idea', 'Idea clave')} ${k + 1} ${T('of', 'de')} ${ideas.length}</p><h3>${e(clip(t, l.plain ? 300 : 230))}</h3>${term ? `<span class="sv-term"><b>${e(term.t)}:</b> ${e(clip(term.d, 150))}</span>` : ''}`, say:t + (term ? T(' Key term: ', ' Término clave: ') + term.t + '. ' + term.d : '')}); });
   // pictures: insert after the second idea so they sit with the teaching
   const pics = typeof lessonPictures === 'function' ? lessonPictures(c, i) : [], picSlides = pics.map(p => { const svg = p.w, alt = (svg.match(/aria-label="([^"]*)"/) || [])[1] || p.t;
     return {kind:'picture', light:true, html:`<p class="sv-kicker" style="color:var(--muted)">${e(p.map ? T('Key ideas map', 'Mapa de ideas clave') : T('Picture this', 'Imagínalo'))}</p><h3 style="color:var(--ink);font-size:clamp(.95rem,2.6cqi,1.6rem)">${e(p.t)}</h3><div class="sv-pic">${svg}</div>`,

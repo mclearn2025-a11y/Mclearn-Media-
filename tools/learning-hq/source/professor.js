@@ -30,6 +30,7 @@ function ideaSentences(p){
 }
 const isLabel = ([t, head]) => head || ideaWords(t) < 6 || /:\s*$/.test(t) || (/\?["\u201d')]*$/.test(t) && ideaWords(t) < 10) || (ideaWords(t) <= 8 && t.includes(':') && (ideaWords(t.split(':')[0]) <= 3 || ideaWords(t.split(':').slice(1).join(':')) <= 3));
 function keyIdeas(l, n){
+  if (l.plain && !S.fullWords) return l.plain.split('\n\n').slice(0, n || 6); // plain paragraphs are short enough to stand whole
   const seen = new Set();
   return String(l.content || '').split(/\n\s*\n/).map(p => p.trim()).filter(p => p.length > 60 && !/^(%chart|\||#)/.test(p))
     .map(p => (ideaSentences(p).find(x => !isLabel(x)) || [])[0])
