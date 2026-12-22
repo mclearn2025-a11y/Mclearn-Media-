@@ -439,14 +439,14 @@ def build(out_path):
 </div></section>
 
 <section class="s" id="schools" aria-labelledby="sh"><div class="wrap">
-  <div class="head"><div><p class="eyebrow">Six schools, one campus</p><h2 id="sh">Whatever you are working toward, there is a school for it.</h2></div>
+  <div class="head"><div><p class="eyebrow">Nine schools and academies, one campus</p><h2 id="sh">Whatever you are working toward, there is a school for it.</h2></div>
   <p>McLearn is organized like a campus. Pick the school that fits your goal, and every course, tool and practice test you need is already inside.</p></div>
   <div class="schools">{''.join(school_card(s) for s in schools)}</div>
 </div></section>
 
 <section class="s feat" id="courses" aria-labelledby="ch"><div class="wrap">
-  <div class="head"><div><p class="eyebrow">Featured courses</p><h2 id="ch">Complete courses, not samplers.</h2></div>
-  <p>Every course runs from the first idea to a final test. Exam courses follow the official test outline, with timed practice exams in the real format. {explained_line}</p></div>
+  <div class="head"><div><p class="eyebrow">Featured courses</p><h2 id="ch">Full courses, plus quick career starters.</h2></div>
+  <p>Extended courses run from the first idea to a final test. Career foundations are short starters with 6 lessons each. Exam courses follow the official test outline, with timed practice exams in the real format. {explained_line}</p></div>
   <div class="cards">{''.join(course_card(i) for i in FEATURED)}</div>
   <div class="allc"><a class="btn dark" href="./#schools">See all {len(courses)} courses {ico('arrow')}</a></div>
 </div></section>
@@ -472,7 +472,7 @@ def build(out_path):
   <div class="who">
     <div class="wh a"><h3>Learners</h3><p>Students, career changers and future teachers. Start with a goal, follow your roadmap and practice until the test feels familiar.</p><a href="./#enroll">Start here &rarr;</a></div>
     <div class="wh b"><h3>Teachers and schools</h3><p>Run classes, share assignments, answer student questions and print ready-made class kits.</p><a href="./#schools/education">For educators &rarr;</a></div>
-    <div class="wh c"><h3>Families and homeschool</h3><p>Plan a homeschool year for each child, keep logs and grades, and print report cards and transcripts.</p><a href="./#schools/family">For families &rarr;</a></div>
+    <div class="wh c"><h3>Families and homeschool</h3><p>Plan a homeschool year for each child, keep logs and grades, and print report cards and transcripts.</p><a href="./#schools/family">For families &rarr;</a> <a href="./kids/">Elementary school, K to 5 &rarr;</a></div>
   </div>
 </div></section>
 

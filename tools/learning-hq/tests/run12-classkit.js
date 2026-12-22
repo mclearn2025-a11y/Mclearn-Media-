@@ -14,7 +14,7 @@ const ok = (c, m) => { console.log((c ? 'ok   ' : 'FAIL ') + m); if (!c) process
   const grab = async sel => { const [d] = await Promise.all([p.waitForEvent('download'), p.click(sel)]); const f = await d.path(); return [d.suggestedFilename(), fs.readFileSync(f, 'utf8')]; };
   const q = await ctx.newPage(); const perr = []; q.on('pageerror', e => perr.push(e.message));
 
-  await go('home'); ok(/McLearn Media.*Brandon, Mississippi/s.test(await p.textContent('footer')) && /601-732-5049/.test(await p.textContent('footer')), 'contact footer');
+  await go('home'); ok(/McLearn Media.*Brandon, Mississippi/s.test(await p.textContent('footer')) && /601-808-9559/.test(await p.textContent('footer')), 'contact footer');
   ok(!!(await p.$('.giftbar')), 'home shows the daily gift nudge');
   await go('classkit'); ok((await p.$$eval('#main a[href^="#kit-"]', a => a.length)) >= 16, 'class kit hub lists courses');
   await p.fill('#kt', 'Ms. Rivera'); await p.fill('#ks', '2027-01-11'); await p.click('form[data-form=kit] button'); await p.waitForTimeout(400);

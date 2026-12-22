@@ -7959,7 +7959,7 @@ Object.assign(A, {
    Nothing is sent to a server. Teacher details are kept in S.kit on this device. */
 I.classkit = '<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>';
 NAV.push(['classkit', 'Class kit (printables)']);
-const CONTACT = {org:'McLearn Media', unit:'Learning Headquarters', city:'Brandon, Mississippi', email:'mclearn2025@gmail.com', phone:'601-732-5049', web:'mclearn-media.pages.dev/learn'};
+const CONTACT = {org:'McLearn Media', unit:'Learning Headquarters', city:'Brandon, Mississippi', email:'mclearn2025@gmail.com', phone:'601-808-9559', web:'mclearn-media.pages.dev/learn'};
 const KIT_DEF = {teacher:'', className:'', place:'', start:'', days:2, minutes:60, rows:25};
 const kitSet = () => { S.kit = {...KIT_DEF, ...(S.kit && typeof S.kit === 'object' ? S.kit : {})}; return S.kit; };
 const KIT = {unit:0};
@@ -14557,6 +14557,7 @@ function stGo(hideStart){
     ['#studyhelp', 'chat', tx('Get help', 'Pedir ayuda'), tx('Tutor, coach, professor', 'Tutor, entrenador, profesor')],
     [V.insights ? '#insights' : '#learning', 'learning', tx('My progress', 'Mi progreso'), S.questionAttempts ? tx(`${accuracy()}% correct`, `${accuracy()}% correcto`) : tx('Charts and scores', 'Gráficas y puntajes')],
     sched ? ['#schedule', 'calendar', tx('My schedule', 'Mi horario'), tx('This week', 'Esta semana')] : V.enroll && !hideStart ? ['#enroll', 'flag', tx('Start here', 'Empieza aquí'), tx('7 short steps', '7 pasos cortos')] : null,
+    ['kids/', 'family', tx('Elementary school', 'Escuela primaria'), tx('K to 5, with your own avatar', 'K a 5.º, con tu propio avatar (en inglés)')],
     V.games ? ['#games', 'games', tx('Games', 'Juegos'), tx('Learn by playing', 'Aprende jugando')] : null,
     V.reading ? ['#reading', 'reading', tx('Reading Room', 'Sala de lectura'), tx('Read or listen to a story', 'Lee o escucha una historia')] : null,
     V.rewards ? ['#rewards', 'gift', tx('Rewards', 'Premios'), gift ? tx('A gift is waiting', 'Tienes un regalo') : tx('Streaks and badges', 'Rachas e insignias')] : null
