@@ -26,7 +26,7 @@ function goalsHTML(c, l){
   if (shown.length) items.push(`${es ? 'definir y usar' : 'define and use'} ${es ? (terms.length > shown.length ? 'términos clave como' : 'estos términos clave:') : (terms.length > shown.length ? 'key terms such as' : 'these key terms:')} <span lang="${ce ? 'es' : 'en'}" data-ct>${esc(andList(shown, ce))}</span>.`);
   if (l.apply) items.push(es ? 'aplicarlo en una tarea práctica (Aplícalo) y guardar tu trabajo en tu portafolio.' : 'apply it in a short task (Apply it) and save your work to your portfolio.');
   const nq = (l.quiz || []).length;
-  const check = nq ? (es ? `Sabrás que lo lograste cuando respondas bien las ${nq} preguntas de la comprobación rápida sin volver a mirar la lección.` : `You'll know you've got it when you can answer all ${nq} quick-check questions correctly without looking back at the lesson.`) : '';
+  const check = nq ? (es ? `Sabrás que lo lograste cuando respondas bien ${nq === 1 ? 'la pregunta' : `las ${nq} preguntas`} de la comprobación rápida sin volver a mirar la lección.` : `You'll know you've got it when you can answer ${nq === 1 ? 'the quick-check question' : `all ${nq} quick-check questions`} correctly without looking back at the lesson.`) : '';
   return `<div class="objective goals"><p style="margin:0 0 6px"><b>${es ? 'Al final de esta lección podrás:' : 'By the end of this lesson, you will be able to:'}</b></p><ul class="list tight" style="margin:0">${items.map(x => `<li>${x}</li>`).join('')}</ul>${check ? `<p class="small" style="margin:8px 0 0"><b>${es ? 'Cómo saberlo:' : 'How you will know:'}</b> ${check}</p>` : ''}</div>`;
 }
 
@@ -72,9 +72,11 @@ function unitBank(c, u){
   const re = new RegExp('(^|[^A-Za-z0-9])(' + terms.map(reEsc).join('|') + ')(?![A-Za-z0-9])', 'i');
   return c.questions.map((q, qi) => !q.p && re.test(q.q) ? qi : -1).filter(qi => qi >= 0);
 }
+const unitAsk = (c, u) => c.full ? unitPool(c, u).length : MCHECK_N;
 function unitPool(c, u){
   const quiz = shuffle(mUnitLessons(c, u).flatMap(i => (c.lessons[i].quiz || []).map((_, k) => ({t:'quiz', i, k}))));
-  const bank = shuffle(unitBank(c, u)).slice(0, Math.max(5, MCHECK_N - quiz.length)).map(qi => ({t:'bank', qi}));
+  const asked = new Set(quiz.map(x => c.lessons[x.i].quiz[x.k].q)); // the short courses reuse their quick checks as the question bank
+  const bank = shuffle(unitBank(c, u)).filter(qi => !asked.has(c.questions[qi].q)).slice(0, Math.max(5, MCHECK_N - quiz.length)).map(qi => ({t:'bank', qi}));
   const list = [...bank, ...quiz].slice(0, MCHECK_N);
   return shuffle(list).map(x => ({...x, order:choiceOrder(mQ(c, x))}));
 }
@@ -96,7 +98,7 @@ function masteryBanner(c, i){
   if (!c.full || !c.units) return '';
   const u = unitOf(c, i); if (u < 1) return '';
   const p = u - 1; if (mastered(c, p) || mObj('masterySkip')[mKey(c, u)]) return '';
-  return `<div class="note small mrec" role="note"><b>${tx('Recommended first:', 'Recomendado primero:')}</b> ${tx(`Unit ${u + 1} builds on Unit ${p + 1}. Pass the Unit ${p + 1} mastery check (${MCHECK_N} questions, ${MASTER_PCT}% to pass) so you start this unit on solid ground. If you already know it, the check takes a few minutes.`, `La unidad ${u + 1} se basa en la unidad ${p + 1}. Aprueba la prueba de dominio de la unidad ${p + 1} (${MCHECK_N} preguntas, ${MASTER_PCT}% para aprobar) para empezar esta unidad con buena base. Si ya lo sabes, la prueba toma pocos minutos.`)}
+  return `<div class="note small mrec" role="note"><b>${tx('Recommended first:', 'Recomendado primero:')}</b> ${tx(`Unit ${u + 1} builds on Unit ${p + 1}. Pass the Unit ${p + 1} mastery check (${unitAsk(c, p)} question${unitAsk(c, p) === 1 ? '' : 's'}, ${MASTER_PCT}% to pass) so you start this unit on solid ground. If you already know it, the check takes a few minutes.`, `La unidad ${u + 1} se basa en la unidad ${p + 1}. Aprueba la prueba de dominio de la unidad ${p + 1} (${unitAsk(c, p)} pregunta${unitAsk(c, p) === 1 ? '' : 's'}, ${MASTER_PCT}% para aprobar) para empezar esta unidad con buena base. Si ya lo sabes, la prueba toma pocos minutos.`)}
     <div class="row" style="margin-top:8px"><button class="btn sm" data-act="mStart" data-c="${c.slug}" data-u="${p}">${tx(`Take the Unit ${p + 1} check`, `Tomar la prueba de la unidad ${p + 1}`)}</button><button class="btn sm quiet" data-act="mSkip" data-c="${c.id}" data-u="${u}">${tx('Continue with this unit anyway', 'Seguir con esta unidad de todos modos')}</button></div></div>`;
 }
 
@@ -108,7 +110,7 @@ CV.mastery = c => {
   if (!MC || MC.cid !== c.id) {
     const n = c.units.filter((_, u) => mastered(c, u)).length;
     return back + `<div class="band"><h1 tabindex="-1">${tx('Unit mastery checks', 'Pruebas de dominio de las unidades')}</h1>
-      <p class="muted">${tx(`Each unit has a ${MCHECK_N}-question check. Score ${MASTER_PCT}% or better to master the unit. We recommend mastering a unit before starting the next one, but you can always go on: you are in charge of your pace. Checks mix the unit's quick-check questions with practice questions on the same topics, so some will be new to you. No hints during a check.`, `Cada unidad tiene una prueba de ${MCHECK_N} preguntas. Con ${MASTER_PCT}% o más dominas la unidad. Te recomendamos dominar una unidad antes de empezar la siguiente, pero siempre puedes seguir: tú decides tu ritmo. Las pruebas mezclan preguntas de las comprobaciones rápidas con preguntas de práctica de los mismos temas, así que algunas serán nuevas. Sin pistas durante la prueba.`)}</p>
+      <p class="muted">${tx(`Each unit has a check of up to ${MCHECK_N} questions. Score ${MASTER_PCT}% or better to master the unit. We recommend mastering a unit before starting the next one, but you can always go on: you are in charge of your pace. Checks mix the unit's quick-check questions with practice questions on the same topics, so some will be new to you. No hints during a check.`, `Cada unidad tiene una prueba de hasta ${MCHECK_N} preguntas. Con ${MASTER_PCT}% o más dominas la unidad. Te recomendamos dominar una unidad antes de empezar la siguiente, pero siempre puedes seguir: tú decides tu ritmo. Las pruebas mezclan preguntas de las comprobaciones rápidas con preguntas de práctica de los mismos temas, así que algunas serán nuevas. Sin pistas durante la prueba.`)}</p>
       <p><b>${tx(`${n} of ${c.units.length} units mastered`, `${n} de ${c.units.length} unidades dominadas`)}</b></p>
       <table class="stack"><thead><tr><th>${tx('Unit', 'Unidad')}</th><th class="num">${tx('Best', 'Mejor')}</th><th>${tx('Status', 'Estado')}</th><th></th></tr></thead><tbody>
       ${c.units.map((un, u) => { const r = mRec(c, u); return `<tr><td>${tx('Unit', 'Unidad')} ${u + 1}: ${esc(un.title)}</td><td class="num" data-l="${tx('Best', 'Mejor')}">${r ? r.best + '%' : '–'}</td><td data-l="${tx('Status', 'Estado')}">${!r ? tx('Not taken', 'Sin tomar') : r.best >= MASTER_PCT ? '✓ ' + tx('Mastered', 'Dominada') : tx('Not yet', 'Todavía no')}</td>

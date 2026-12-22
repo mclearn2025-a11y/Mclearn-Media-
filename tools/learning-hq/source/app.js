@@ -170,6 +170,7 @@ const loading = {};
 function applyFull(c, d){
   c.units = d.units;
   c.lessons = d.units.flatMap(u => u.lessons.map(l => ({...l, unit:u.title})));
+  c.goals2 = d.goals2 || null;
   c.questions = d.questions; c.passages = d.passages || null;
   c.objectives = d.objectives || c.objectives;
   c.description = d.description || c.description;
@@ -205,9 +206,23 @@ function applyFull(c, d){
 /* Short career foundations get a plain opener and key words from primer-*.txt, laid over the unchanged course file. */
 function primerLayer(d){
   const L = typeof PRIMER_LAYER === 'object' && PRIMER_LAYER[d.id]; if (!L) return d; let i = 0;
-  d.units.forEach(u => u.lessons.forEach(l => { const x = L[i++]; if (!x) return; if (!l.teach) l.teach = {talk:x[0]}; if (!(l.terms || []).length) l.terms = x[1].map(([t, m]) => ({t, d:m})); if (x[2]) l.plain = x[2]; }));
-  return d;
+  d.units.forEach(u => u.lessons.forEach(l => { const x = L[i++]; if (!x) return; if (!l.teach) l.teach = {talk:x[0]}; if (!(l.terms || []).length) l.terms = x[1].map(([t, m]) => ({t, d:m})); if (x[2]) l.plain = x[2]; if (x[3]) plainPair(d, l, i - 1, x[3]); }));
+  if (L.every(x => x[3])) d.goals2 = [d.objectives, L.map(x => x[3][0])];
+  setWording(d); return d;
 }
+/* The plain-words set for a whole lesson: goal, example, task, sample answer, question, choices and reasons. Both wordings are kept
+   (x.two = [plain, original]) and setWording puts the chosen one in place. The choices keep their order, so scores and saved answers hold. */
+function plainPair(d, l, n, [g, e, t, a, q, ch]){
+  const pair = (x, p) => { x.two = [p, Object.fromEntries(Object.keys(p).map(k => [k, x[k]]))]; };
+  pair(l, {objective:g, example:e, apply:t + '\n\nUse only made-up facts, or facts that anyone may look up. Write down what you know, what you still need to check, and what you will do next.',
+    ...(l.deeper ? {deeper:'Look back at the lesson. What do you know for sure? What would you still need to check?\n\nBefore you use this outside of class, read the source listed below and follow its rules. Then write down one thing you will learn next.'} : {})});
+  pair(l.practice[0], {task:t, answer:a});
+  [l.quiz[0], d.questions[n]].forEach(o => pair(o, {q, choices:ch.map(c => c[0]), explanation:ch[o.answer][1], whyNot:ch.filter((_, k) => k !== o.answer)}));
+}
+function setWording(d){ const w = S.fullWords ? 1 : 0, put = x => { if (x && x.two) Object.assign(x, x.two[w]); };
+  d.units.flatMap(u => u.lessons).concat(d.lessons || []).forEach(l => { put(l); (l.practice || []).forEach(put); (l.quiz || []).forEach(put); });
+  (d.questions || []).forEach(put); if (d.goals2) d.objectives = d.goals2[1 - w];
+  if (d.projects) d.projects = d.lessons.filter(l => l.apply).map(l => ({title:l.title, prompt:l.apply})); }
 function ensureFull(c){
   if (!FULL[c.id] || c.full) return null;
   if (!loading[c.id]) loading[c.id] = fetch(FULL[c.id].file).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(primerLayer)
@@ -855,7 +870,7 @@ function restoreFrom(text){
 /* ===================== Actions ===================== */
 const A = {
   aim(b){ const a = AIMS.find(x => x[0] === b.dataset.k); if (!a) return; S.aim = a[0]; S.interests = [...new Set([...S.interests, ...a[3]])]; UI.sort = 'interest'; log('Chose a goal: ' + a[1]); save(); redraw(); const r = $('.next'); if (r) r.scrollIntoView({block:'center'}); },
-  wording(b){ S.fullWords = b.dataset.k === '1'; save(); redraw(); const n = document.querySelector(`.pw-bar [data-k="${b.dataset.k}"]`); if (n) n.focus({preventScroll:true}); toast(S.fullWords ? tx('Showing the original wording.', 'Mostrando el texto original.') : tx('Showing plain words.', 'Mostrando palabras sencillas.')); },
+  wording(b){ S.fullWords = b.dataset.k === '1'; save(); courses.forEach(c => { if (c.goals2) setWording(c); }); redraw(); const n = document.querySelector(`.pw-bar [data-k="${b.dataset.k}"]`); if (n) n.focus({preventScroll:true}); toast(S.fullWords ? tx('Showing the original wording.', 'Mostrando el texto original.') : tx('Showing plain words.', 'Mostrando palabras sencillas.')); },
   aimClear(){ S.aim = null; redraw(); },
   interest(b){ const k = b.dataset.k; S.interests = S.interests.includes(k) ? S.interests.filter(x => x !== k) : [...S.interests, k]; UI.sort = S.interests.length ? 'interest' : 'default'; save(); redraw(); },
   goal(b){ const g = S.goals.find(x => String(x.id) === b.dataset.id); if (!g) return; g.done = b.checked; if (g.done) log('Achieved goal: ' + g.text); save(); redraw(); },
