@@ -134,7 +134,7 @@ const voiceStudio=(()=>{
           <div class="row" style="flex-wrap:wrap;margin-top:8px"><button type="button" class="btn sm quiet" data-vs-download>Download recording</button><button type="button" class="btn sm quiet" data-vs-delete>Remove recording</button></div></div>
           <p class="small muted" role="status" data-vs-status>Record up to 15 minutes. Allow microphone access only when recording.</p>
         </div></div>`;
-    panel=details;h.insertAdjacentElement('afterend',panel);
+    panel=details;(document.querySelector('#main #vc-notes .vc-h')||h).insertAdjacentElement('afterend',panel);
     panel.querySelector('[data-vs-record]').addEventListener('click',record);
     panel.querySelector('[data-vs-stop]').addEventListener('click',()=>stopRecording());
     panel.querySelector('[data-vs-file]').addEventListener('change',e=>{const f=e.target.files[0];e.target.value='';importFile(f);});

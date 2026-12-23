@@ -77,7 +77,7 @@ function k12vPaint(){
 }
 function k12vStop(){
   if (!K12V) return; K12V.gen++; clearTimeout(K12V.tm); K12V.playing = false;
-  if (K12V.speaking) { K12V.speaking = false; try { speechSynthesis.cancel(); } catch (_) {} }
+  if (K12V.speaking) { K12V.speaking = false; hushVoice() }
 }
 function k12vNext(gen){
   if (!K12V || gen !== K12V.gen || !K12V.playing) return;
@@ -91,7 +91,7 @@ function k12vShow(){
   clearTimeout(K12V.tm);
   const canSpeak = soundOn() && DEV.speech && 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined';
   if (canSpeak) {
-    try { speechSynthesis.cancel(); } catch (_) {}
+    hushVoice()
     const u = new SpeechSynthesisUtterance(s.say); speechConfig(u, 'en-US', .9 * Math.max(.75, Math.min(1.5, +S.speechRate || 1)));
     let done = false; const fin = () => { if (done) return; done = true; if (K12V && gen === K12V.gen) { K12V.speaking = false; clearTimeout(K12V.tm); K12V.tm = setTimeout(() => k12vNext(gen), after); } };
     u.onend = fin; u.onerror = fin;

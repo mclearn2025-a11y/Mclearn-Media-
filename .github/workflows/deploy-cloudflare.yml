@@ -48,6 +48,11 @@ jobs:
         run: |
           mkdir -p public
           rsync -a --exclude-from=.assetsignore --exclude public ./ public/
+      - name: Add the recorded lesson voice (the site still publishes without it)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash tools/learning-hq/voice/fetch.sh public/learn/voice
       - name: Pre-flight check
         run: |
           for f in index.html arena/index.html listen.html legal.html 404.html _headers _redirects; do

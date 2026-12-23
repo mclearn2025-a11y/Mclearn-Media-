@@ -335,8 +335,8 @@ Object.assign(A, {
   vqStart(b){ const c = byId(VQ.cid), n = +b.dataset.n, pool = b.dataset.missed ? missedIn(c) : c.questions.map((_, i) => i); Object.assign(VQ, {list:shuffle(pool).slice(0, n).map(qi => ({c:c.id, qi})), i:0, score:0, picked:null, heard:''});
     startCourse(c); if (DEV.speech && soundOn()) { startVoiceChannel(); VQ.on = true; redraw(); vqRun(); } else redraw(); },
   vqGo(){ if(!DEV.speech||!requireSound())return; startVoiceChannel(); VQ.on = true; redraw(); vqRun(); },
-  vqStop(){ VQ.on = false; VQ.gen = (VQ.gen || 0) + 1; if (DEV.speech) speechSynthesis.cancel(); if (VQ.rec) try { VQ.rec.abort(); } catch (e) {} redraw(); },
-  vqPick(b){ if (VQ.on) { VQ.gen++; speechSynthesis.cancel(); if (VQ.rec) try { VQ.rec.abort(); } catch (e) {} } vqAnswer(+b.dataset.n); if (VQ.on) vqRun(); },
+  vqStop(){ VQ.on = false; VQ.gen = (VQ.gen || 0) + 1; if (DEV.speech) hushVoice(); if (VQ.rec) try { VQ.rec.abort(); } catch (e) {} redraw(); },
+  vqPick(b){ if (VQ.on) { VQ.gen++; hushVoice(); if (VQ.rec) try { VQ.rec.abort(); } catch (e) {} } vqAnswer(+b.dataset.n); if (VQ.on) vqRun(); },
   vqNext(){ VQ.i++; VQ.picked = null; VQ.heard = ''; if (VQ.i >= VQ.list.length) finishVQ(); else redraw(); },
   vqListen(){ const q = vqQ(); if (!q) return; vqHear(q).then(r => { if (typeof r === 'number') vqAnswer(r); else { const st = $('#vqstat'); if (st) st.textContent = VQ.heard ? `Heard "${VQ.heard}", but couldn't match it to a choice. Try saying just the letter.` : 'Nothing heard. Check the microphone permission.'; } }); },
   vqReset(){ A.vqStop(); Object.assign(VQ, {list:[], i:0, score:0, picked:null}); redraw(); }

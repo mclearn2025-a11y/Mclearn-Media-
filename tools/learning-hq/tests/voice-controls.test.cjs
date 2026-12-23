@@ -83,7 +83,7 @@ assert.equal(H.resolveVoice('en-US','personal').voiceURI,'personal');
 assert.equal(H.resolveVoice('es-US','@calm').voiceURI,'spanish');
 assert.equal(H.speechConfig({},'en-US',1,'@calm').rate,.86);
 assert.equal(H.speechConfig({},'en-US',1,'@clear').pitch,1.02);
-assert(H.voiceOptions().includes('McLearn Natural')&&H.voiceOptions().includes('Offline narrator')&&H.voiceOptions().includes('My Personal Voice'));
+assert(H.voiceOptions().includes('McLearn Voice')&&H.voiceOptions().includes('Offline voice')&&H.voiceOptions().includes('My Personal Voice'));
 ctx.navigator.onLine=false;
 assert.equal(H.resolveVoice('en-US','natural').voiceURI,'enhanced');
 voices=[{name:'Microsoft Jenny Natural',lang:'en-US',voiceURI:'natural',localService:false}];

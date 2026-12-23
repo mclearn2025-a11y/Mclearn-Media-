@@ -29,7 +29,9 @@ function vcStepOf(el){
   const id = el.id || '', cl = el.classList, h = ((el.querySelector(':scope > h2, :scope > summary, :scope > header h2, :scope > h3') || {}).textContent || '').trim();
   if (el.tagName === 'H1' || cl.contains('vc-eyebrow')) return null;
   if (cl.contains('askai')) return 'hide';
-  if (cl.contains('preview') || cl.contains('wf-prev') || id === 'speak' || id === 'watch' || cl.contains('watch') || cl.contains('goals') || cl.contains('objective') || cl.contains('mastery-banner') || cl.contains('mb')) return 'watch';
+  if (id === 'speak') return 'learn';
+  if (cl.contains('voice-studio')) return 'notes';
+  if (cl.contains('preview') || cl.contains('wf-prev') || id === 'watch' || cl.contains('watch') || cl.contains('goals') || cl.contains('objective') || cl.contains('mastery-banner') || cl.contains('mb')) return 'watch';
   if (el.tagName === 'FIGURE' || cl.contains('aids')) return 'see';
   if (id === 'qc' || id === 'think' || /^(Practice exercises|Ejercicios de práctica|Quick check|Comprobación rápida)/i.test(h)) return 'check';
   if (/^(Apply it|Aplícalo)/i.test(h) || cl.contains('clear') || id === 'clear') return 'apply';
@@ -43,7 +45,7 @@ function vcBuild(){
   const c = bySlug(decodeURIComponent(m[1])), i = +m[2], main = $('#main'), art = main && main.querySelector(':scope > article.band.reading');
   if (!c || !art || !c.lessons || !c.lessons[i] || main.querySelector('.vc')) return;
   const key = c.id + ':' + i, l = c.lessons[i];
-  if (VC.key !== key) { VC.key = key; VC.step = 'watch'; }
+  if (VC.key !== key) { VC.key = key; VC.step = S.learnMode === 'text' ? 'learn' : 'watch'; }
   const panes = {}; VC_STEPS.forEach(([k]) => { panes[k] = []; });
   [...art.children].forEach(el => { const k = vcStepOf(el); if (k === 'hide') el.hidden = true; else if (k) panes[k].push(el); });
   /* The extras that walkfix folded under the lesson (tutor, explain it back, my notes) belong in Notes, open. */
@@ -52,6 +54,7 @@ function vcBuild(){
   /* Watch opens like the start of class: the video first, then what you will learn, then the 60-second preview and Listen. */
   const wOrd = el => el.id === 'watch' || el.classList.contains('watch') ? 0 : el.classList.contains('goals') || el.classList.contains('objective') ? 1 : 2;
   panes.watch.sort((a, b) => wOrd(a) - wOrd(b));
+  panes.learn.sort((a, b) => (b.id === 'speak') - (a.id === 'speak'));
   const steps = VC_STEPS.filter(([k]) => panes[k].length);
   if (!steps.find(s => s[0] === VC.step)) VC.step = steps[0][0];
   const all = !!S.vcAll, sp = typeof tutorSpec === 'function' ? tutorSpec(c, l) : 'academic', tn = typeof specName === 'function' ? specName(sp) : tx('AI tutor', 'Tutor de IA');
@@ -60,7 +63,7 @@ function vcBuild(){
   const h1 = art.querySelector(':scope > h1');
   const strip = `<nav class="vc-steps noprint" aria-label="${esc(tx('Lesson steps', 'Pasos de la lección'))}">${steps.map(([k, ic, t, d], n) => `<button type="button" class="vc-step${!all && k === VC.step ? ' on' : ''}" data-act="vcStep" data-s="${k}"${!all && k === VC.step ? ' aria-current="step"' : ''} title="${esc(tx(d[0], d[1]))}"><span class="vc-n" aria-hidden="true">${n + 1}</span>${ico(ic)}<span class="vc-t">${esc(tx(t[0], t[1]))}</span></button>`).join('')}</nav>`;
   h1.insertAdjacentHTML('beforebegin', `<p class="vc-eyebrow">${ico('teach')}<span>${esc(tx('McLearn Virtual Classroom', 'Aula virtual McLearn'))}</span></p>`);
-  h1.insertAdjacentHTML('afterend', strip);
+  h1.insertAdjacentHTML('afterend', lmBar() + strip);
   let after = art.querySelector(':scope > .vc-steps');
   steps.forEach(([k, ic, t, d], n) => {
     const sec = document.createElement('section'); sec.className = 'vc-pane'; sec.dataset.step = k; sec.id = 'vc-' + k; sec.setAttribute('aria-labelledby', 'vch-' + k);

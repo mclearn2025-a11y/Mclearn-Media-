@@ -21,10 +21,10 @@ const SPK = {on:false, paused:false, q:[], i:0, hash:'', gen:0, collect:null};
    Presets use the device/browser voice engine, not a paid service or a cloned voice. */
 const DEVICE_VOICE='@device';
 const VOICE_PRESETS=Object.freeze({
-  '':{label:'McLearn Natural · recommended',rate:.94,pitch:1},
-  '@calm':{label:'Calm tutor · slower',rate:.86,pitch:.98},
-  '@clear':{label:'Clear coach · steady',rate:1,pitch:1.02},
-  '@offline':{label:'Offline narrator · on-device',rate:.94,pitch:1}
+  '':{label:'McLearn Voice · clear and natural (recommended)',rate:.94,pitch:1},
+  '@calm':{label:'McLearn Voice · slower',rate:.86,pitch:.98},
+  '@clear':{label:'McLearn Voice · a little faster',rate:1,pitch:1.02},
+  '@offline':{label:'Offline voice · on this device',rate:.94,pitch:1}
 });
 const isVoicePreset=k=>Object.prototype.hasOwnProperty.call(VOICE_PRESETS,k);
 const soundOn=()=>S.soundEnabled===true;
@@ -63,12 +63,17 @@ function speechConfig(u, language='en-US', rate=+S.speechRate||1, choice=S.voice
   const lang=String(language||'en-US').replace(/_/g,'-'),v=resolveVoice(lang,choice);
   const profile=isVoicePreset(choice)?VOICE_PRESETS[choice]:{rate:1,pitch:1};
   if(v)u.voice=v;u.lang=v?v.lang:lang;
+  u._rv=isVoicePreset(choice)&&choice!=='@offline'?Math.max(.5,Math.min(2,(Number(rate)||1)*({'@calm':.88,'@clear':1.1}[choice]||1))):0; // speed for the recorded McLearn Voice
   u.rate=Math.max(.5,Math.min(2,(Number(rate)||1)*profile.rate));u.pitch=profile.pitch;u.volume=soundOn()?1:0;
   // Offline-only mode must not invoke the default remote speech engine if no local voice exists.
   if(!v&&(choice==='@offline'||navigator.onLine===false))u._hqVoiceUnavailable=true;
   return u;
 }
 function speechPlay(u){
+  if(!soundOn())return false;
+  return rvPlay(u)||speechDevice(u);
+}
+function speechDevice(u){
   if(!DEV.speech||!soundOn()||u._hqVoiceUnavailable)return false;
   try{u.volume=1;speechSynthesis.speak(u);return true;}catch(_){return false;}
 }
@@ -85,31 +90,32 @@ function syncSoundUI(){
   if(b){b.setAttribute('aria-pressed',String(on));b.setAttribute('aria-label',on?'Sound on. Turn sound off':'Sound off. Turn sound on');b.title=on?'Sound on':'Sound off';b.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/>'+ (on?'<path d="M15 9a4 4 0 0 1 0 6m3-9a8 8 0 0 1 0 12"/>':'<path d="m16 9 5 6m0-6-5 6"/>')+'</svg><span>'+(on?'Sound on':'Sound off')+'</span>';}
   document.querySelectorAll('[data-act=soundToggle]:not(#soundBtn)').forEach(el=>{el.setAttribute('aria-pressed',String(on));el.textContent=on?'Sound on · Turn off':'Sound off · Turn on';});
   const st=document.getElementById('soundStatus');if(st)st.textContent=on?'Sound is on. Playback starts only when you choose.':'Sound is off. Text, captions and silent presentations remain available.';
-  const v=document.getElementById('voiceResolved');if(v){const x=resolveVoice('en-US');v.textContent=x?'Selected English voice: '+x.name+' ('+x.lang+') · '+(x.localService?'on device':'provided by your browser; may need internet')+'. Other languages use matching voices.':S.voice==='@offline'?'No matching offline voice. Install a voice in device settings or choose another preset.':'Voice list is not available yet. Add a voice in device settings or try again.';}
+  const v=document.getElementById('voiceResolved');if(v){const x=resolveVoice('en-US');v.textContent=(rvOn()?'Lessons play in the recorded McLearn Voice. For anything else: ':'')+(x?'Selected English voice: '+x.name+' ('+x.lang+') · '+(x.localService?'on device':'provided by your browser; may need internet')+'. Other languages use matching voices.':S.voice==='@offline'?'No matching offline voice. Install a voice in device settings or choose another preset.':'Voice list is not available yet. Add a voice in device settings or try again.');}
 }
 function syncNativeSound(){
   document.querySelectorAll('audio,video').forEach(el=>{if(!soundOn()){if(!el.muted){el.dataset.hqSoundMuted='1';el.muted=true;}if(el.tagName==='AUDIO'&&!el.paused)el.pause();}else if(el.dataset.hqSoundMuted){delete el.dataset.hqSoundMuted;el.muted=false;}});
   if(!soundOn())document.querySelectorAll('.yt iframe').forEach(frame=>{const w=frame.closest('.yt');if(w&&w.dataset.hqPlayerFallback){w.innerHTML=w.dataset.hqPlayerFallback;delete w.dataset.hqPlayerFallback;}else frame.remove();});
 }
 function cancelVoiceQuiz(){if(typeof VQ!=='undefined'&&(VQ.on||VQ.rec)){VQ.on=false;VQ.gen++;if(VQ.rec)try{VQ.rec.abort();}catch(_){}const b=document.querySelector('[data-act=vqStop]');if(b){b.dataset.act='vqGo';b.textContent='Resume voice';}}}
-function startVoiceChannel(){if(typeof voiceStudio!=='undefined')voiceStudio.stopCapture();if(typeof window.stopLessonMedia==='function')window.stopLessonMedia();if(SPK.on)speakStop();if(typeof RRS!=='undefined'&&RRS.speaking)rrStop();cancelVoiceQuiz();if(DEV.speech)try{speechSynthesis.cancel();}catch(_){}document.querySelectorAll('audio,video').forEach(el=>{if(!el.paused)el.pause();});}
+function startVoiceChannel(){if(typeof voiceStudio!=='undefined')voiceStudio.stopCapture();if(typeof window.stopLessonMedia==='function')window.stopLessonMedia();if(SPK.on)speakStop();if(typeof RRS!=='undefined'&&RRS.speaking)rrStop();cancelVoiceQuiz();if(DEV.speech)hushVoice();document.querySelectorAll('audio,video').forEach(el=>{if(!el.paused)el.pause();});}
 function setSound(on){
   S.soundEnabled=on===true;if(!soundOn())soundEpoch++;save();
   if(!soundOn()){if(SPK.on)speakStop();if(typeof RRS!=='undefined'&&RRS.speaking)rrStop();cancelVoiceQuiz();}
-  if(DEV.speech&&!soundOn())try{speechSynthesis.cancel();}catch(_){}
+  if(DEV.speech&&!soundOn())hushVoice();
   if(typeof window.syncLessonSound==='function')window.syncLessonSound();
   syncNativeSound();syncSoundUI();if(typeof syncIntro==='function')syncIntro();
 }
-document.addEventListener('play',e=>{const m=e.target;if(!m||!['AUDIO','VIDEO'].includes(m.tagName))return;if(!soundOn()){if(!m.muted){m.dataset.hqSoundMuted='1';m.muted=true;}if(m.tagName==='AUDIO'){m.pause();requireSound();}}else{if(typeof voiceStudio!=='undefined')voiceStudio.stopCapture();if(typeof window.stopLessonMedia==='function')window.stopLessonMedia();if(SPK.on)speakStop();if(typeof RRS!=='undefined'&&RRS.speaking)rrStop();cancelVoiceQuiz();if(DEV.speech)try{speechSynthesis.cancel();}catch(_){}}},true);
+document.addEventListener('play',e=>{const m=e.target;if(!m||!['AUDIO','VIDEO'].includes(m.tagName))return;if(!soundOn()){if(!m.muted){m.dataset.hqSoundMuted='1';m.muted=true;}if(m.tagName==='AUDIO'){m.pause();requireSound();}}else{if(typeof voiceStudio!=='undefined')voiceStudio.stopCapture();if(typeof window.stopLessonMedia==='function')window.stopLessonMedia();if(SPK.on)speakStop();if(typeof RRS!=='undefined'&&RRS.speaking)rrStop();cancelVoiceQuiz();if(DEV.speech)hushVoice();}},true);
 document.addEventListener('volumechange',e=>{const m=e.target;if(!soundOn()&&m&&['AUDIO','VIDEO'].includes(m.tagName)&&!m.muted){m.dataset.hqSoundMuted='1';m.muted=true;}},true);
-const sentences = t => (String(t).replace(/\s+/g, ' ').trim().match(/[^.!?;:]+[.!?;:]*["')\]]*\s*|.+$/g) || [])
+const sentences = t => (String(t).replace(/\s+/g, ' ').trim().match(/\S.*?(?:[.!?;:]+["')\]”’]*(?=\s|$)|$)\s*/g) || [])
   .reduce((out, s) => { const last = out[out.length - 1]; if (last && (last + s).length < 220) out[out.length - 1] = last + s; else out.push(s); return out; }, []);
 function speakStart(collect){
-  if (!DEV.speech || !requireSound()) return;
-  startVoiceChannel(); SPK.gen++;
+  wantSound(); if (!requireSound()) return;
+  startVoiceChannel(); rvUnlock(); SPK.gen++;
   SPK.collect = collect; SPK.hash = location.hash; SPK.q = [];
-  collect().forEach((el, b) => sentences((el.innerText || el.textContent).replace(/\s*\n+\s*/g, '. ')).forEach(text => text.trim() && SPK.q.push({b, text})));
-  SPK.i = 0; SPK.on = true; SPK.paused = false; speakNext(); syncSpeak(); syncWake();
+  collect().forEach((el, b) => sentences(rdText(el)).forEach(text => text.trim() && SPK.q.push({b, text})));
+  SPK.i = 0; SPK.on = true; SPK.paused = false; syncSpeak(); syncWake();
+  const g = SPK.gen, m = SPK.hash.match(/^#lesson-(.+)-(\d+)$/); (m ? rvReady(m[1], +m[2]) : (VREC.clips = null, Promise.resolve())).then(() => { if (g === SPK.gen && SPK.on && !SPK.paused) speakNext(); });
 }
 function speakNext(){
   const g = SPK.gen;
@@ -118,18 +124,18 @@ function speakNext(){
   if (SPK.i >= SPK.q.length) { speakStop(); return; }
   const item = SPK.q[SPK.i], el = SPK.collect()[item.b];
   if (el) { el.classList.add('speaking'); const r = el.getBoundingClientRect(); if (r.top < 70 || r.bottom > innerHeight - 70) el.scrollIntoView({block:'center', behavior:mq('(prefers-reduced-motion: reduce)') ? 'auto' : 'smooth'}); }
-  const u = new SpeechSynthesisUtterance(item.text);
+  const u = mkSay(item.text);
   const lt=el&&el.closest('[lang]'),lg=(lt&&lt.getAttribute('lang'))||'en-US';
   speechConfig(u,lg);
   u.onend = () => { if (g !== SPK.gen) return; SPK.i++; speakNext(); };
   u.onerror = e => { if (g !== SPK.gen || /interrupted|canceled/.test(e.error)) return; speakStop(); toast('This device could not read aloud. Check its speech or text-to-speech settings.'); };
   if(!speechPlay(u))speakStop();
 }
-function speakPause(){ SPK.gen++; SPK.paused = true; speechSynthesis.cancel(); document.querySelectorAll('.speaking').forEach(e => e.classList.remove('speaking')); syncSpeak(); syncWake(); }
+function speakPause(){ SPK.gen++; SPK.paused = true; hushVoice(); document.querySelectorAll('.speaking').forEach(e => e.classList.remove('speaking')); syncSpeak(); syncWake(); }
 function speakResume(){ if(!requireSound())return; SPK.paused = false; SPK.gen++; speakNext(); syncSpeak(); syncWake(); }
-function speakStop(){ if (DEV.speech) { SPK.gen++; speechSynthesis.cancel(); } SPK.on = false; SPK.paused = false; document.querySelectorAll('.speaking').forEach(e => e.classList.remove('speaking')); syncSpeak(); syncWake(); }
-const lessonBlocks = () => [...document.querySelectorAll('#main article.reading :is(h1, .objective, h2, p, li)')]
-  .filter(e => !e.closest('#qc, .row, .objective p') && !e.classList.contains('sr') && !e.classList.contains('tiny') && !(e.closest('.objective') && e !== e.closest('.objective')));
+function speakStop(){ SPK.gen++; hushVoice(); SPK.on = false; SPK.paused = false; document.querySelectorAll('.speaking').forEach(e => e.classList.remove('speaking')); syncSpeak(); syncWake(); }
+const lessonBlocks = () => { const m = document.querySelector('#main article.reading'); if (!m) return [];
+  return [...m.querySelectorAll('h1, .teach-talk p, .teachme :is(h3, p, li), .rd-aloud :is(h2, p, li), .teach-ex2 :is(h2, p, li)')].filter(e => !e.closest('.teach-kicker, .sr, table, details, .noprint') && !e.classList.contains('teach-kicker') && !e.classList.contains('sr') && rdText(e)); };
 const questionBlocks = () => [document.querySelector('#main .qtext'), ...document.querySelectorAll('#main .opts .opt')].filter(Boolean);
 const PLAY = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>';
 function speakBar(){
@@ -191,8 +197,9 @@ function deviceSettings(){
   <p class="tiny muted" style="margin-top:6px">Your device's text size and zoom always apply too.</p></div>
   ${DEV.speech ? `<div><label for="vc">Read-aloud voice</label><select id="vc" data-act="voice">${voiceOptions()}</select><p id="voiceResolved" class="small muted"></p></div>
   <div><label for="rt">Read-aloud speed</label><select id="rt" data-act="rate">${[[0.75,'Slower'],[1,'Normal'],[1.25,'Faster'],[1.5,'Fast'],[1.75,'Fastest']].map(([v, t]) => `<option value="${v}" ${+S.speechRate === v ? 'selected' : ''}>${t}</option>`).join('')}</select></div>` : ''}</div>
-  ${DEV.speech ? `<p class="small" style="margin-top:12px">McLearn Natural prefers enhanced, premium or neural voices when your device offers them. Presets change delivery, not the underlying voice engine. Choose any listed device voice, including a personal voice if your browser exposes it. For better sound on iPhone or iPad, download an enhanced or premium voice in Settings → Accessibility → Spoken Content (or Read & Speak) → Voices, then refresh this list. Voices may require internet; no McLearn voice service is charged. Sound stays off until you turn it on.</p><button class="btn sm quiet" data-act="testVoice">${PLAY}Preview selected voice</button> <button class="btn sm quiet" data-act="stopVoicePreview">Stop preview</button> <button class="btn sm quiet" data-act="voiceRefresh">Refresh voices</button>`
+  ${DEV.speech ? `<p class="small" style="margin-top:12px">The McLearn Voice is a natural computer-made voice, recorded ahead of time, so lessons sound clear and the same on every device. It needs the internet the first time you play a lesson. Where there is no recording yet, such as chat answers and practice questions, your device's best voice reads instead. Choose any listed device voice, including a personal voice if your browser exposes it. For better sound on iPhone or iPad, download an enhanced or premium voice in Settings → Accessibility → Spoken Content (or Read & Speak) → Voices, then refresh this list. Voices may require internet; no McLearn voice service is charged. Sound stays off until you turn it on.</p><button class="btn sm quiet" data-act="testVoice">${PLAY}Preview selected voice</button> <button class="btn sm quiet" data-act="stopVoicePreview">Stop preview</button> <button class="btn sm quiet" data-act="voiceRefresh">Refresh voices</button>`
     : '<p class="small muted" style="margin-top:12px">This browser does not offer read-aloud. Most current browsers on phones, tablets and computers do.</p>'}
+  <div><label for="lmset">How you like to learn</label><select id="lmset" data-act="learnModeSet">${opt('', S.learnMode || '', 'Ask me in the lesson')}${LMODES.map(x => opt(x[0], S.learnMode || '', x[2][0])).join('')}</select></div>
   <div class="voice-own-settings"><h3>Your own voice</h3><p class="small muted">Record or import your own narration in any course lesson. Recordings stay in this browser, not in your cloud account. A device personal voice may also appear in the voice list. Recording is not voice cloning.</p><a class="btn sm quiet" href="#explore">Choose a lesson</a></div>
   ${DEV.wake ? `<label class="check"><input type="checkbox" data-act="keepAwake" ${S.keepAwake ? 'checked' : ''}><span>Keep the screen on during timed exams and while listening</span></label>` : ''}
   ${DEV.vibrate ? `<label class="check"><input type="checkbox" data-act="vibrate" ${S.vibrate ? 'checked' : ''}><span>Vibrate for the 5-minute exam warning (follows your device's vibration settings)</span></label>` : ''}
@@ -202,24 +209,24 @@ function deviceSettings(){
 /* ---- Actions ---- */
 Object.assign(A, {
   textSize(t){ S.textSize = t.value; save(); applyTextSize(); },
-  soundToggle(){setSound(!soundOn());},
+  soundToggle(){S.mutedByMe=soundOn();setSound(!soundOn());},
   voice(t){S.voice=t.value;save();document.querySelectorAll('[data-act=voice]').forEach(x=>{if(x!==t)x.value=t.value;});syncSoundUI();if(SPK.on&&!SPK.paused){speakPause();speakResume();}else if(typeof RRS!=='undefined'&&RRS.speaking){rrStop();toast('Voice saved. Press play to resume reading.');}else if(typeof window.refreshLessonVoice==='function')window.refreshLessonVoice();},
   voiceRefresh(){voiceList();refreshVoiceChoices();toast('Voice list refreshed. If a voice is missing, check device speech settings.');},
   rate(t){ S.speechRate = +t.value; save(); document.querySelectorAll('[data-act=rate]').forEach(s => s.value = t.value); if (SPK.on && !SPK.paused) { speakPause(); speakResume(); } },
   keepAwake(t){ S.keepAwake = t.checked; save(); syncWake(); },
   vibrate(t){ S.vibrate = t.checked; save(); if (t.checked && DEV.vibrate) try { navigator.vibrate(120); } catch (e) {} },
   install(){ if (!installEvt) return; const e = installEvt; installEvt = null; e.prompt(); Promise.resolve(e.userChoice).catch(() => {}).then(() => redraw()); },
-  listen(){ speakStart(lessonBlocks); },
+  listen(){ if (typeof VC !== 'undefined' && !S.vcAll && document.querySelector('#main .vc-step') && VC.step !== 'learn') A.vcStep({dataset:{s:'learn'}}); speakStart(lessonBlocks); },
   spPause(){ speakPause(); }, spResume(){ speakResume(); }, spStop(){ speakStop(); },
   readQ(){ if (SPK.on) speakStop(); else speakStart(questionBlocks); },
   stopVoicePreview(){startVoiceChannel();toast('Voice playback stopped.');},
-  testVoice(){if(!requireSound())return;startVoiceChannel();const v=voiceList().find(x=>x.voiceURI===S.voice);const lang=v?v.lang:(typeof esUI==='function'&&esUI()?'es-US':'en-US');const t=({es:'Hola. Bienvenido a McLearn Media. Esta es la voz seleccionada.',fr:'Bonjour. Bienvenue dans votre espace de formation. Écoutez la voix sélectionnée.',de:'Guten Tag. Willkommen in Ihrem Lernbereich. Das ist Ihre ausgewählte Stimme.',it:'Ciao. Benvenuto nel tuo spazio di apprendimento.',pt:'Olá. Bem-vindo ao seu espaço de aprendizagem.',ar:'مرحبًا بك في مركز التعلم. هذا هو الصوت الذي اخترته.',zh:'欢迎来到学习中心。这是您选择的语音。',ja:'学習センターへようこそ。選択した音声です。',ko:'학습 센터에 오신 것을 환영합니다. 선택한 음성입니다.',ru:'Добро пожаловать в учебный центр. Это выбранный вами голос.',hi:'शिक्षण केंद्र में आपका स्वागत है। यह आपकी चुनी हुई आवाज़ है.'})[voiceBase(lang)]||'Welcome to McLearn Media. Let’s learn something new today, at your own pace.';const u=speechConfig(new SpeechSynthesisUtterance(t),lang);u.onerror=()=>toast('Voice unavailable. Try another voice in settings.');if(!speechPlay(u))toast('This voice is unavailable. Try Device default or a listed voice.');}
+  testVoice(){wantSound();if(!requireSound())return;startVoiceChannel();if(rvOn()&&!(typeof esUI==='function'&&esUI())){rvUnlock();rvSample();return;}const v=voiceList().find(x=>x.voiceURI===S.voice);const lang=v?v.lang:(typeof esUI==='function'&&esUI()?'es-US':'en-US');const t=({es:'Hola. Bienvenido a McLearn Media. Esta es la voz seleccionada.',fr:'Bonjour. Bienvenue dans votre espace de formation. Écoutez la voix sélectionnée.',de:'Guten Tag. Willkommen in Ihrem Lernbereich. Das ist Ihre ausgewählte Stimme.',it:'Ciao. Benvenuto nel tuo spazio di apprendimento.',pt:'Olá. Bem-vindo ao seu espaço de aprendizagem.',ar:'مرحبًا بك في مركز التعلم. هذا هو الصوت الذي اخترته.',zh:'欢迎来到学习中心。这是您选择的语音。',ja:'学習センターへようこそ。選択した音声です。',ko:'학습 센터에 오신 것을 환영합니다. 선택한 음성입니다.',ru:'Добро пожаловать в учебный центр. Это выбранный вами голос.',hi:'शिक्षण केंद्र में आपका स्वागत है। यह आपकी चुनी हुई आवाज़ है.'})[voiceBase(lang)]||'Welcome to McLearn Media. Let’s learn something new today, at your own pace.';const u=speechConfig(new SpeechSynthesisUtterance(t),lang);u.onerror=()=>toast('Voice unavailable. Try another voice in settings.');if(!speechPlay(u))toast('This voice is unavailable. Try Device default or a listed voice.');}
 });
 
 /* ---- After every screen is drawn ---- */
 function afterRender(){
   if (SPK.on && location.hash !== SPK.hash) speakStop();
-  if (DEV.speech) {
+  {
     const art = document.querySelector('#main article.reading'), h1 = art && art.querySelector('h1');
     if (h1 && /^#lesson-/.test(location.hash) && !document.getElementById('speak')) h1.insertAdjacentHTML('afterend', `<div class="speak noprint" id="speak">${speakBar()}</div>`);
     const q = document.querySelector('#main .qtext');

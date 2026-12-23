@@ -41,7 +41,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
 @media print{header,.np{display:none!important}.sheet{border:0;padding:0;margin:0}.sheet li{break-inside:avoid}}
 @media(max-width:700px){.gal{grid-template-columns:repeat(2,1fr)}.hero .w,.two,.st{grid-template-columns:minmax(0,1fr)}.hero .txt{padding-bottom:0}.ls{grid-template-columns:minmax(0,1fr)}.lc{grid-template-columns:130px minmax(0,1fr)}.lc .board{grid-row:span 3}.stage{grid-template-columns:96px minmax(0,1fr);gap:8px}.st>div:first-child{max-width:220px;margin:auto}.roles{grid-template-columns:repeat(3,1fr)}header button{padding-inline:8px;font-size:16px}}
 </style>
-<script src="lessons.js"></script><script src="explore.js"></script>
+<script src="lessons.js"></script><script src="explore.js"></script><script src="voice.js"></script>
 <script>{
 const $=s=>document.querySelector(s),M=$('#main'),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const KEY='mclearn_kids_v1';let S={adult:false,g:0,av:null,done:{},sound:true};try{S={...S,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{}
@@ -71,9 +71,12 @@ function avatar(a,pose='rest',cls=''){const k=SK[a.skin],h=HC[a.hc],o=OC[a.oc],p
 
 /* ---------- voice ---------- */
 const syn=window.speechSynthesis;let vs=[],tok=0,tmr;const lv=()=>{vs=syn?syn.getVoices().filter(v=>/^en/i.test(v.lang)):[]};lv();if(syn)syn.onvoiceschanged=()=>{lv();if(view==='team'&&!$('#vo')?.matches(':focus'))draw()};
-const quiet=()=>{tok++;clearTimeout(tmr);try{syn?.cancel()}catch{}document.querySelectorAll('.talk').forEach(e=>e.classList.remove('talk'))};
+const quiet=()=>{tok++;clearTimeout(tmr);KV.stop();try{syn?.cancel()}catch{}document.querySelectorAll('.talk').forEach(e=>e.classList.remove('talk'))};
 function speak(t,role,el,end){quiet();const my=tok,a=S.av[role];el?.classList.add('talk');const fin=()=>{if(my!==tok)return;tok++;clearTimeout(tmr);el?.classList.remove('talk');end?.()};
- const ms=1500+t.split(/\s+/).length*480/a.rate;if(S.sound&&syn&&vs.length){const u=new SpeechSynthesisUtterance(t.replace(/×/g,' times ').replace(/___/g,'blank').replace(/\+/g,' plus ').replace(/=/g,' equals ').replace(/(\d)\/(\d)/g,'$1 over $2'));u.voice=vs.find(v=>v.voiceURI===a.voice)||vs.find(v=>/en.US/i.test(v.lang))||vs[0];u.rate=a.rate;u.pitch=a.pitch;u.onend=fin;u.onerror=()=>{if(my===tok){clearTimeout(tmr);tmr=setTimeout(fin,ms)}};syn.speak(u);tmr=setTimeout(fin,ms*2.2)}else tmr=setTimeout(fin,ms)}
+ const ms=1500+t.split(/\s+/).length*480/a.rate;const say2=()=>{if(S.sound&&syn&&vs.length){const u=new SpeechSynthesisUtterance(t.replace(/×/g,' times ').replace(/___/g,'blank').replace(/\+/g,' plus ').replace(/=/g,' equals ').replace(/(\d)\/(\d)/g,'$1 over $2'));u.voice=vs.find(v=>v.voiceURI===a.voice)||[...vs].sort((p,q)=>good(q)-good(p))[0];u.rate=a.rate;u.pitch=a.pitch;u.onend=fin;u.onerror=()=>{if(my===tok){clearTimeout(tmr);tmr=setTimeout(fin,ms)}};syn.speak(u);tmr=setTimeout(fin,ms*2.2)}else tmr=setTimeout(fin,ms)};
+ if(S.sound&&!a.voice&&KV.play(t,Math.max(0,LESSONS.indexOf(L)),Math.min(1.5,a.rate+.08),fin,say2)){tmr=setTimeout(fin,ms*3+6000);return}say2()}
+const good=v=>(/natural|neural|premium|enhanced|siri/i.test(v.name)?4:0)+(/google us|samantha|ava|allison|aria|jenny/i.test(v.name)?2:0)+(/en.US/i.test(v.lang)?1:0);
+addEventListener('click',()=>{if(S.sound)KV.wake()},true)
 
 /* ---------- pictures ---------- */
 const C1='#e8543f',C2='#f2b600',C3='#1f6f63',IN='#14304a',T=(x,y,s,t,o='')=>`<text x="${x}" y="${y}" font-size="${s}" text-anchor="middle" fill="${IN}" font-family="Inter,system-ui,sans-serif" font-weight="650" ${o}>${esc(t)}</text>`;
@@ -100,7 +103,7 @@ const pic=(v,alt='')=>v?`<div class="board"><svg viewBox="0 0 400 240" role="img
 /* ---------- views ---------- */
 let view='home',L=null,tab='watch',step=0,playing=false,role='teacher',Q=null;
 const go=h=>{quiet();playing=false;if(location.hash.slice(1)===h)route();else location.hash=h};
-function route(){quiet();playing=false;const h=location.hash.slice(1),f=LESSONS.find(l=>l.id===h);view=f?'lesson':['team','explore','desk'].includes(h)?h:'home';if(f){if(L!==f){tab='watch';step=0;Q=null}L=f;S.g=f.g}draw();scrollTo(0,0)}
+function route(){quiet();playing=false;const h=location.hash.slice(1),f=LESSONS.find(l=>l.id===h);view=f?'lesson':['team','explore','desk'].includes(h)?h:'home';if(f){if(L!==f){tab='watch';step=0;Q=null}L=f;S.g=f.g;KV.load(LESSONS.indexOf(f))}draw();scrollTo(0,0)}
 const stars=l=>{const d=S.done[l.id];return !d?'Not started':d>=1?'Got it!':d>=.5?'Almost there':'Keep practicing'};
 function draw(){({home,team,explore:gallery,desk,lesson})[view]()}
 function home(){const next=LESSONS.find(l=>l.g===S.g&&!(S.done[l.id]>=1));
@@ -151,7 +154,7 @@ ${role!=='me'?`<div class="opt"><button id="beme">Use my own avatar as the ${ROL
 ${o('','Ready-made avatars',PRE.map((p,i)=>`<button data-pre-av="${i}" style="width:74px;padding:4px;font-size:13px">${avatar(p,'rest')}${p.name}</button>`).join(''))}
 ${o('skin','Skin',sw('skin',SK))}${o('hair','Hair',Object.entries(HS).map(([k,n])=>`<button data-set="hair" data-v="${k}" aria-pressed="${a.hair===k}">${n}</button>`).join(''))}${o('hc',a.hair==='scarf'?'Scarf color':'Hair color',sw('hc',HC))}${o('oc','Shirt',sw('oc',OC))}${o('extra','Extras',['none','glasses','beard','hearing aid'].map(k=>`<button data-set="extra" data-v="${k}" aria-pressed="${a.extra===k}">${k[0].toUpperCase()+k.slice(1)}</button>`).join(''))}
 <section class="panel"><h3>Use a photo</h3><p>The photo stays on this device. We never send it anywhere. Kids, ask a grown-up first. Only use a photo of you, or of someone who said yes.</p><input type="file" id="ph" accept="image/*" aria-label="Choose a photo"><div id="cr"></div>${a.photo?'<button id="noph">Take the photo off</button>':''}</section>
-<div class="opt" style="margin-top:16px"><label><strong>Voice</strong><select id="vo"><option value="">Best voice on this device</option>${vs.map(v=>`<option value="${esc(v.voiceURI)}" ${a.voice===v.voiceURI?'selected':''}>${esc(v.name)}</option>`).join('')}</select></label><label>Speed<input type="range" id="rt" min=".6" max="1.3" step=".05" value="${a.rate}"></label><label>High or low<input type="range" id="pt" min=".6" max="1.6" step=".1" value="${a.pitch}"></label></div></div></div></div>`}
+<div class="opt" style="margin-top:16px"><label><strong>Voice</strong><select id="vo"><option value="">McLearn Voice (clear and natural)</option>${vs.map(v=>`<option value="${esc(v.voiceURI)}" ${a.voice===v.voiceURI?'selected':''}>${esc(v.name)}</option>`).join('')}</select></label><label>Speed<input type="range" id="rt" min=".6" max="1.3" step=".05" value="${a.rate}"></label><label>High or low<input type="range" id="pt" min=".6" max="1.6" step=".1" value="${a.pitch}"></label></div></div></div></div>`}
 function toon(c,x){const d=x.getImageData(0,0,240,240),p=d.data,s=p.slice();for(let y=0;y<240;y++)for(let X=0;X<240;X++){const i=(y*240+X)*4;for(let k=0;k<3;k++){let t=0,n=0;for(let v=-2;v<=2;v++)for(let u=-2;u<=2;u++){const yy=y+v,xx=X+u;if(yy<0||xx<0||yy>239||xx>239)continue;t+=s[(yy*240+xx)*4+k];n++}p[i+k]=Math.min(255,Math.round(t/n/36)*36*1.06+6)}const j=Math.min(i+8,s.length-4),q=Math.min(i+1920,s.length-4),e=Math.abs(s[i+1]-s[j+1])+Math.abs(s[i+1]-s[q+1]);if(e>62)for(let k=0;k<3;k++)p[i+k]*=.45}x.putImageData(d,0,0)}
 function photo(){const c=document.createElement('canvas');c.width=c.height=240;const x=c.getContext('2d'),m=Math.min(img.width,img.height)/crop.z;x.drawImage(img,(img.width-m)*crop.x/100,(img.height-m)*crop.y/100,m,m,0,0,240,240);if(crop.toon)toon(c,x);S.av[role].photo=c.toDataURL('image/jpeg',.82);save();$('#big').innerHTML=avatar(S.av[role],'hi')}
 const cropUI=()=>{$('#cr').innerHTML=`<label>Closer<input type="range" data-cr="z" min="1" max="3.5" step=".1" value="${crop.z}"></label><label>Left or right<input type="range" data-cr="x" min="0" max="100" value="${crop.x}"></label><label>Up or down<input type="range" data-cr="y" min="0" max="100" value="${crop.y}"></label><button id="tn" aria-pressed="${crop.toon}">Cartoon look</button>`};

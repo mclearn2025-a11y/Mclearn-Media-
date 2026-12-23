@@ -1,0 +1,95 @@
+# Records the natural McLearn Voice for lessons and publishes it. Runs by itself when the app or its lessons change, and
+# only re-records lessons whose words changed. Recordings are kept in the "voice-v1" release (see tools/learning-hq/voice/).
+name: Record lesson voice
+on:
+  push:
+    branches: [main]
+    paths: ['learn/index.html', 'learn/courses/**', 'tools/learning-hq/voice/**']
+  workflow_dispatch:
+concurrency:
+  group: record-voice
+  cancel-in-progress: false
+env:
+  GH_TOKEN: ${{ github.token }}
+jobs:
+  plan:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    outputs: { short: '${{ steps.p.outputs.short }}', full: '${{ steps.p.outputs.full }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: Collect every spoken sentence
+        run: |
+          npm install --no-save --prefix /tmp/pw playwright-core@1 >/dev/null; mkdir -p /tmp/pw/node_modules/playwright && echo "module.exports=require('/tmp/pw/node_modules/playwright-core')" > /tmp/pw/node_modules/playwright/index.js
+          (cd learn && python3 -m http.server 8799 >/dev/null 2>&1 &) ; sleep 2
+          for s in 0 1 2 3; do NODE_PATH=/tmp/pw/node_modules node tools/learning-hq/voice/script.js /tmp/s$s.json $s 4 & P="$P $!"; done; for p in $P; do wait $p; done
+          python3 -c "import json; d={}; [d.update(json.load(open(f'/tmp/s{i}.json'))) for i in range(4)]; json.dump(d, open('script.json','w')); print(len(d),'courses',sum(map(len,d.values())),'lessons')"
+      - name: Find what still needs recording
+        id: p
+        run: |
+          gh release view voice-v1 >/dev/null 2>&1 || gh release create voice-v1 --latest=false --title 'McLearn Voice recordings' --notes 'Lesson narration used by the learning app. Voice: Kokoro af_heart (Apache 2.0). Made by the "Record lesson voice" workflow; do not delete.'
+          mkdir -p have; gh release download voice-v1 --pattern '*.json' --dir have || true
+          pip install -q --no-deps misaki==0.9.4; python3 tools/learning-hq/voice/plan.py script.json have | tee -a "$GITHUB_OUTPUT"
+      - uses: actions/upload-artifact@v4
+        with: { name: script, path: script.json, retention-days: 5 }
+  short:
+    needs: plan
+    if: needs.plan.outputs.short != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    permissions: { contents: write }
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix: { course: '${{ fromJSON(needs.plan.outputs.short) }}' }
+    steps: &steps
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/download-artifact@v4
+        with: { name: script }
+      - uses: actions/cache@v4
+        with: { path: model, key: kokoro-v1.0 }
+      - name: Set up the voice
+        run: |
+          pip install -q torch==2.8.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "misaki[en]==0.9.4" kokoro-onnx==0.6.1 lameenc https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+          mkdir -p model; for f in kokoro-v1.0.onnx voices-v1.0.bin; do [ -s model/$f ] || curl -fsSL --retry 5 -o model/$f https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f; done
+          sha256sum -c tools/learning-hq/voice/model.sha256
+      - name: Record
+        run: |
+          mkdir -p out; C='${{ matrix.course }}'
+          gh release download voice-v1 --pattern "$C.zip" --dir . 2>/dev/null && python3 -m zipfile -e "$C.zip" out || true
+          python3 tools/learning-hq/voice/record.py script.json model out --courses "$C" --minutes 325
+          rm -f "$C.zip"; (cd out && zip -q0 "../$C.zip" *); cp "out/$C.json" .
+          for n in 1 2 3 4 5; do gh release upload voice-v1 "$C.zip" "$C.json" --clobber && exit 0; sleep $((RANDOM % 30 + 10)); done; exit 1
+  publish-short:
+    needs: short
+    if: always() && needs.short.result != 'skipped' && needs.short.result != 'cancelled'
+    runs-on: ubuntu-latest
+    permissions: { actions: write }
+    steps:
+      - run: gh workflow run deploy-cloudflare.yml --ref main --repo "$GITHUB_REPOSITORY"
+  full:
+    needs: [plan, publish-short]
+    if: always() && needs.plan.result == 'success' && needs.plan.outputs.full != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    permissions: { contents: write }
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix: { course: '${{ fromJSON(needs.plan.outputs.full) }}' }
+    steps: *steps
+  publish-full:
+    needs: full
+    if: always() && needs.full.result != 'skipped' && needs.full.result != 'cancelled'
+    runs-on: ubuntu-latest
+    permissions: { actions: write }
+    steps:
+      - run: gh workflow run deploy-cloudflare.yml --ref main --repo "$GITHUB_REPOSITORY"

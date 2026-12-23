@@ -173,3 +173,11 @@ teaching language, its entry in LG_LIST (set `ready:true`), and its code in LANG
 - `source/qa-*.txt`: plain-words goal, worked example, task, sample answer, question, choices and reasons for each short lesson. Choices must stay in the course file's order (scores are kept by number); the build stops if the right answer moves.
 - `source/plain-*.txt`: the main lesson text in plain words, one line per lesson (paragraphs split by ` / `), for courses listed in `primer-*.txt`. Lessons open with it; the "Original wording" button shows the untouched course text. It must cover what the quick check asks.
 - `source/primer-*.txt` + `primer_layer.py`: plain openers and key words for the short career foundations (healthcare done; trades and technology next). One line per lesson. They are laid over the course when it opens, so the original course files never change.
+
+## Lesson voice and the way to learn (v729)
+
+- `source/clearvoice.js` plays the recorded McLearn Voice and holds the "Animated teacher or Text" choice (`S.learnMode`). `learn/kids/voice.js` does the same for the elementary lessons.
+- `voice/` makes the recordings. The "Record lesson voice" GitHub workflow runs when lessons change, records only the sentences that changed (Kokoro, voice `af_heart`, Apache 2.0), keeps them in the `voice-v1` release and publishes the site again. Do not delete that release.
+- A word sounds wrong? Add it to `WORDS` in `voice/say.py` and push. Only the sentences with that word are recorded again.
+- Not recorded, so read by the device's voice: practice questions, tutor chat, K-12 generated practice, languages, Spanish lessons and the "Original wording" text.
+- `tests/run39-voice.js` checks playback, fallback and the choice in a real browser.

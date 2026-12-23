@@ -1,2 +1,5 @@
 __pycache__/
 *.pyc
+
+# Recorded lesson voice: kept in the voice-v1 release, added when the site is published
+learn/voice/

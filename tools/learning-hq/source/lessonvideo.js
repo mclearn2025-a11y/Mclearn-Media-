@@ -1,7 +1,6 @@
 /* ===================== Slide videos for every lesson (lessonvideo.js) =====================
    Every lesson has a generated narrated and animated teaching sequence built from the lesson itself: title, goal, key ideas, the lesson's pictures,
-   a worked example, key terms, a pause-and-answer check and a wrap-up. The device's own voice narrates it (free, offline,
-   nothing to download), captions are on by default, and the full transcript is one tap away.
+   a worked example, key terms, a pause-and-answer check and a wrap-up. The recorded McLearn Voice narrates it (clearvoice.js; the device's voice fills any gap), captions are on by default, and the full transcript is one tap away.
    It never plays by itself. Keyboard: Space or K play/pause, Left/Right arrows previous/next slide, C captions, F full screen.
    If a lesson has its own recorded video in media.json, that video shows first and the slide video stays available.
    Devices without a voice still get the slides and captions, advancing at a reading pace. */
@@ -34,14 +33,15 @@ function buildSlides(c, i){
   const ex = String(l.example || '').split(/\n\s*\n/).map(p => plain(p).trim()).filter(p => p && !/^%chart/.test(p));
   if (ex.length) { const txt = clip(ex.slice(0, 2).join(' '), 520); S2.push({kind:'example', html:`<p class="sv-kicker">${T('Show me: an example', 'Muéstrame: un ejemplo')}</p><p style="font-size:clamp(.8rem,2.15cqi,1.25rem)">${e(txt)}</p>`, say:T('Here is an example. ', 'Aquí hay un ejemplo. ') + txt}); }
   if (TT && TT.example2) { const t = clip(plain(TT.example2), 520); S2.push({kind:'example', html:`<p class="sv-kicker">Another real-life example</p><p style="font-size:clamp(.8rem,2.15cqi,1.25rem)">${e(t)}</p>`, say:'Here is another example from everyday life. ' + t}); }
-  if (terms.length) { const tt = terms.slice(0, 5); S2.push({kind:'terms', html:`<p class="sv-kicker">${T('Key terms', 'Términos clave')}</p><ul>${tt.map(x => `<li><b>${e(x.t)}</b>: ${e(clip(x.d, 110))}</li>`).join('')}</ul>`, say:T('Key terms to know. ', 'Términos clave. ') + tt.map(x => x.t + ': ' + clip(x.d, 160)).join('. ')}); }
+  if (terms.length) { const tt = terms.slice(0, 5); S2.push({kind:'terms', html:`<p class="sv-kicker">${T('Key terms', 'Términos clave')}</p><ul>${tt.map(x => `<li><b>${e(x.t)}</b>: ${e(clip(x.d, 110))}</li>`).join('')}</ul>`, say:T('Key terms to know. ', 'Términos clave. ') + tt.map(x => x.t + ': ' + clip(x.d, 160).replace(/\.$/, '') + '.').join(' ')}); }
   S2.push(...map);
   // Ungraded retrieval prompt: assessment questions, choices and answer keys are never copied into media.
   const prompt = TT && TT.think && TT.think[0] && TT.think[0][0] ? TT.think[0][0] : T('Explain one key idea in your own words. Where would you apply it, and how would you check your reasoning?', 'Explica una idea clave con tus palabras. ¿Dónde la aplicarías y cómo comprobarías tu razonamiento?');
   S2.push({kind:'check', pause:true, html:`<p class="sv-kicker">${T('Pause and reflect', 'Pausa y reflexiona')}</p><h3>${e(prompt)}</h3><p>${T('Think or write your response before continuing. This is not graded.', 'Piensa o escribe tu respuesta antes de continuar. No se califica.')}</p>`, say:prompt});
   if (l.apply) { const a=clip(plain(l.apply),600); S2.push({kind:'apply',html:`<p class="sv-kicker">${T('Put it into practice', 'Ponlo en práctica')}</p><p>${e(a)}</p>`,say:a}); }
   S2.push({kind:'end', html:`<p class="sv-kicker">${T('Nice work', 'Buen trabajo')}</p><h3>${e(T('That was ', 'Eso fue ') + l.title)}</h3><p>${e(nx ? T('Next: ' + nx.title, 'Siguiente: ' + nx.title) : T('You have reached the last lesson. Try the course practice next.', 'Llegaste a la última lección. Prueba la práctica del curso.'))}</p>`,
-    say:T(`That's ${l.title}. Now scroll down to read the full lesson, try the practice exercises and the quick check.${nx ? ' Next up: ' + nx.title + '.' : ''}`, `Eso fue ${l.title}. Ahora baja para leer la lección completa, hacer los ejercicios y la comprobación rápida.${nx ? ' Siguiente: ' + nx.title + '.' : ''}`)});
+    say:T(`That's ${l.title}. Next, read the full lesson, then try the quick check.${nx ? ' Next up: ' + nx.title + '.' : ''}`, `Eso fue ${l.title}. Ahora lee la lección completa y haz la comprobación rápida.${nx ? ' Siguiente: ' + nx.title + '.' : ''}`)});
+  S2.forEach(s => { s.say = String(s.say).replace(/([^.])([.?!])\.(?=\s|$)/g, '$1$2'); });
   return S2;
 }
 const words = t => String(t || '').split(/\s+/).filter(Boolean).length;
@@ -53,12 +53,12 @@ window.stopLessonMedia = () => { if(P.playing && root()) pause(); };
 const P = {c:null, i:0, slides:[], k:0, playing:false, gen:0, cc:true, rate:1, timer:0, sent:[], si:0, lang:'en'};
 const root = () => document.getElementById('sv');
 const reduce = () => !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
-const hasVoice = () => typeof DEV !== 'undefined' && DEV.speech;
-function stopVoice(){ P.gen++; clearTimeout(P.timer); if (hasVoice()) try { speechSynthesis.cancel(); } catch (_) {} }
+const hasVoice = () => typeof DEV !== 'undefined' && (DEV.speech || !!VREC.clips);
+function stopVoice(){ P.gen++; clearTimeout(P.timer); hushVoice(); }
 function playerHTML(){ const n = P.slides.length;
   return `<div class="sv" id="sv" role="region" aria-roledescription="video player" aria-label="${e(P.lang === 'es' ? 'Video de diapositivas narrado' : 'Narrated slide video')}: ${e(P.c.lessons[P.i].title)}" tabindex="-1">
   <div class="sv-stage" id="svStage" aria-live="off"></div>
-  <div class="sv-cap" id="svCap" aria-live="polite"${P.cc ? '' : ' hidden'}></div>
+  <div class="sv-talk"><div class="sv-av" aria-hidden="true">${typeof rmAvatar === 'function' ? rmAvatar('teacher', 'v')[1] : ''}</div><div class="sv-cap" id="svCap" aria-live="polite"${P.cc ? '' : ' hidden'}></div></div>
   <div class="sv-bar"><button class="btn sm" data-act="svToggle" id="svPlay" aria-keyshortcuts="Space">${P.lang === 'es' ? 'Reproducir' : 'Play'}</button>
   <button class="btn sm quiet" data-act="svPrev" aria-label="${P.lang === 'es' ? 'Diapositiva anterior' : 'Previous slide'}" aria-keyshortcuts="ArrowLeft">‹</button><button class="btn sm quiet" data-act="svNext" aria-label="${P.lang === 'es' ? 'Siguiente diapositiva' : 'Next slide'}" aria-keyshortcuts="ArrowRight">›</button>
   <div class="sv-prog" role="progressbar" aria-label="${P.lang === 'es' ? 'Progreso' : 'Video progress'}" aria-valuemin="1" aria-valuemax="${n}" aria-valuenow="1" id="svProg"><i></i></div><span class="tiny muted" id="svCount">1 / ${n}</span>
@@ -81,7 +81,7 @@ function speakSlide(){
   if (!hasVoice() || !soundOn()) { P.timer = setTimeout(next, Math.max(3500, words(s.say) / 2.6 * 1000)); return; }
   const parts = typeof sentences === 'function' ? sentences(s.say) : [s.say]; let n = 0;
   const one = () => { if (g !== P.gen || !P.playing) return; if (n >= parts.length) { next(); return; } const t = parts[n].trim(); if (!t) { n++; one(); return; }
-    cap(t); const u = new SpeechSynthesisUtterance(t);
+    cap(t); const u = mkSay(t);
     speechConfig(u, P.lang === 'es' ? 'es-US' : 'en-US', P.rate); u.onend = () => { if (g !== P.gen) return; n++; one(); };
     u.onerror = ev => { if (g !== P.gen || /interrupted|canceled/.test(ev.error)) return; P.timer = setTimeout(() => { n++; one(); }, Math.max(1500, words(t) / 2.6 * 1000)); };
     if(!speechPlay(u))P.timer=setTimeout(next,Math.max(1500,words(t)/2.6*1000)); };
@@ -89,12 +89,12 @@ function speakSlide(){
 }
 window.syncLessonSound=()=>{if(root()&&P.playing)speakSlide();};
 window.refreshLessonVoice=()=>{if(root()&&P.playing&&soundOn())speakSlide();};
-function play(){ if(P.reflected){P.reflected=false;show(P.k+1);} startVoiceChannel(); P.playing = true; setBtn(); speakSlide(); if (typeof syncWake === 'function') try { syncWake(); } catch (_) {} }
+function play(){ if(P.reflected){P.reflected=false;show(P.k+1);} startVoiceChannel(); rvUnlock(); P.playing = true; setBtn(); const g = P.gen, slug = P.lang === 'es' || !soundOn() ? '' : P.c.slug; if (slug && rvOn() && !VREC.packs.has(slug + '-' + P.i)) cap('Getting your teacher…'); rvReady(slug, P.i).then(() => { if (P.playing && g === P.gen) speakSlide(); }); if (typeof syncWake === 'function') try { syncWake(); } catch (_) {} }
 function pause(){ P.playing = false; stopVoice(); setBtn(); cap(P.slides[P.k].say); }
 function closePlayer(){ pause(); const r = root(); if (!r) return; if (document.fullscreenElement) document.exitFullscreen().catch(() => {}); r.outerHTML = startCard(P.c, P.i); const b = document.querySelector('[data-act="svOpen"]'); if (b) b.focus(); }
 function startCard(c, i){ const sl = buildSlides(c, i), es = c.lessons[i].lang === 'es';
   return `<div class="sv-start" id="svStart"><button class="sv-thumb" data-act="svOpen" data-c="${c.slug}" data-i="${i}" aria-label="${e((es ? 'Ver el video de diapositivas: ' : 'Watch the slide video: ') + c.lessons[i].title)}">${typeof ico === 'function' ? '' : ''}<svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><circle cx="12" cy="12" r="11" fill="rgba(255,255,255,.18)"/><path d="M9.5 7.5v9l7.5-4.5z"/></svg></button>
-  <div class="t"><b>${es ? 'Mira esta lección' : 'Watch this lesson'}</b> <span class="tiny muted">· ${sl.length} ${es ? 'diapositivas' : 'slides'} · ${es ? 'unos' : 'about'} ${minutes(sl)} min</span><p class="small muted" style="margin:4px 0 0">${es ? 'Presentación animada con explicaciones visuales y reflexión. Voz del dispositivo, subtítulos y transcripción.' : 'Animated lesson presentation with visual explanations and a reflection. Device narration, captions and transcript.'}</p></div></div>`; }
+  <div class="t"><b>${es ? 'Mira esta lección' : 'Watch this lesson'}</b> <span class="tiny muted">· ${sl.length} ${es ? 'diapositivas' : 'slides'} · ${es ? 'unos' : 'about'} ${minutes(sl)} min</span><p class="small muted" style="margin:4px 0 0">${es ? 'Presentación animada con explicaciones visuales y reflexión. Voz, subtítulos y transcripción.' : 'Animated lesson presentation with visual explanations and a reflection. A clear recorded voice, captions and a transcript.'}</p></div></div>`; }
 
 /* ---------- Free videos from official sources (links only; checked 2026-12-11) ----------
    Add or change entries here: course id -> [[label, https link, short note]]. Keep to official or nonprofit sources,
@@ -119,7 +119,7 @@ document.addEventListener('keydown', ev => { const r = root(); if (!r || !r.cont
   else if (k === 'ArrowRight') { ev.preventDefault(); A.svNext(); } else if (k === 'ArrowLeft') { ev.preventDefault(); A.svPrev(); } else if (k === 'c' || k === 'C') A.svCC(r.querySelector('[data-act=svCC]')); else if (k === 'f' || k === 'F') A.svFull(); });
 Object.assign(A, {
   svOpen(b){ const c = bySlug(b.dataset.c), i = +b.dataset.i; P.c = c; P.i = i; P.lang = c.lessons[i].lang === 'es' ? 'es' : 'en'; P.slides = buildSlides(c, i); P.k = 0; P.rate=+S.speechRate||1; P.reflected=false; P.playing = false;
-    const s = document.getElementById('svStart'); s.outerHTML = playerHTML(); show(0); play(); const r = root(); if (r) r.focus(); },
+    const s = document.getElementById('svStart'); s.outerHTML = playerHTML(); show(0); wantSound(); play(); const r = root(); if (r) r.focus(); },
   svToggle(){ P.playing ? pause() : play(); },
   svSeek(b){const was=P.playing; stopVoice(); show(+b.value);if(was)speakSlide();},
   svRate(b){P.rate=+b.value; if(P.playing)speakSlide();},

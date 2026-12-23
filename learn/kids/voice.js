@@ -1,0 +1,15 @@
+// McLearn Voice for the elementary lessons: plays the recording of each sentence (made by tools/learning-hq/voice/).
+// KV.play returns false when any sentence has no recording, and the device's own voice reads instead.
+const KV=(()=>{let idx,man,au,awake,gen=0,url='';const packs={};
+const key=t=>{let a=0x811c9dc5,b=0x2545f491;for(let i=0;i<t.length;i++){const c=t.charCodeAt(i);a=Math.imul(a^c,0x01000193);b=Math.imul(b^(c+i),0x5bd1e995);b^=b>>>13}return(a>>>0).toString(36)+(b>>>0).toString(36)};
+const parts=t=>(String(t).replace(/[“”]/g,'"').replace(/[‘’]/g,"'").replace(/\s+/g,' ').trim().match(/\S.*?(?:[.!?;]+["')]*(?=\s|$)|$)\s*/g)||[]).map(s=>s.trim()).filter(Boolean).map(s=>/[.!?;]["')]*$/.test(s)?s:s+'.');
+const get=u=>fetch(u).then(r=>{if(!r.ok)throw r.status;return r});
+async function load(n){if(packs[n])return;try{man??=await(await get('../voice/index.json')).json();if(!man.courses.includes('kids'))return;idx??=await(await get('../voice/kids.json?v='+man.v)).json();const L=idx.lessons[n];if(L)packs[n]={k:L.k,buf:await(await get('../voice/'+L.f)).arrayBuffer()}}catch{}}
+function wake(){au??=new Audio();if(awake)return;const n=400,v=new DataView(new ArrayBuffer(44+n)),w=(o,s)=>[...s].forEach((c,k)=>v.setUint8(o+k,c.charCodeAt(0)));w(0,'RIFF');v.setUint32(4,36+n,true);w(8,'WAVEfmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,8000,true);v.setUint32(28,8000,true);v.setUint16(32,1,true);v.setUint16(34,8,true);w(36,'data');v.setUint32(40,n,true);for(let k=0;k<n;k++)v.setUint8(44+k,128);au.src=URL.createObjectURL(new Blob([v.buffer],{type:'audio/wav'}));au.play().then(()=>{awake=true},()=>{})}
+function play(t,n,rate,done,fail){const p=packs[n]||packs[0],P=p&&parts(t);if(!P||!P.length||P.some(s=>!p.k[key(s)]))return false;au??=new Audio();const g=++gen;let i=0;
+ const next=()=>{if(g!==gen)return;if(i>=P.length)return done();const[o,l]=p.k[key(P[i++])],old=url;url=URL.createObjectURL(new Blob([p.buf.slice(o,o+l)],{type:'audio/mpeg'}));au.onended=next;au.onerror=()=>{if(g===gen){gen++;fail()}};au.src=url;au.defaultPlaybackRate=au.playbackRate=rate;au.play().catch(()=>{if(g===gen){gen++;fail()}});if(old)setTimeout(()=>URL.revokeObjectURL(old),500)};next();return true}
+const stop=()=>{gen++;if(au&&!au.paused)au.pause()};
+return{key,parts,load,wake,play,stop}})();
+// Everything these lessons can say, for the recorder. Lesson numbers follow the order of LESSONS.
+window.kidsScript=()=>{const all='Yes! That is right. Not that one. Try again. You put them all in order! Yes! What comes next?|'+[1,2,3,4,5].map(n=>`Not yet. Look for number ${n}. What had to happen first?`).join('|');
+return LESSONS.map(l=>{const out={},add=t=>KV.parts(t).forEach(s=>{out[KV.key(s)]=s});all.split('|').forEach(add);l.watch.forEach(w=>add(w[1]));[l.old,l.neu].forEach(x=>add(x[1]));l.words.forEach(w=>add(w[0]+'. '+w[1]));l.q.forEach(q=>{[q.q,q.h,...q.w,...q.c].forEach(add)});(l.lab.i||[]).forEach(x=>{if(Array.isArray(x))x.filter(y=>typeof y==='string').forEach(add)});return out})};

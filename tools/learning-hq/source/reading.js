@@ -95,7 +95,7 @@ document.addEventListener('input', e => { const t = e.target; if (!t.dataset || 
   rrT = setTimeout(() => { rrStore().notes[t.dataset.rrnote] = t.value.slice(0, 4000); save(); const s = $('#rrSaved'); if (s) s.textContent = tx('Saved on this device.', 'Guardado en este dispositivo.'); }, 500); });
 
 /* ---------- Read aloud: one paragraph at a time, so the one being read can be lit up ---------- */
-function rrStop(){ RRS.speaking = false; RRS.paused = false; RRS.at = -1; try { if ('speechSynthesis' in window) speechSynthesis.cancel(); } catch (_) {} document.querySelectorAll('.rr-text .rr-now').forEach(p => p.classList.remove('rr-now')); rrBtn(); }
+function rrStop(){ RRS.speaking = false; RRS.paused = false; RRS.at = -1; try { if ('speechSynthesis' in window) hushVoice(); } catch (_) {} document.querySelectorAll('.rr-text .rr-now').forEach(p => p.classList.remove('rr-now')); rrBtn(); }
 function rrBtn(){ const b = $('#rrPlay'); if (b) b.innerHTML = `${ico(RRS.speaking && !RRS.paused ? 'pause' : 'play')}<span>${RRS.speaking && !RRS.paused ? tx('Pause', 'Pausa') : RRS.paused ? tx('Resume', 'Seguir') : tx('Listen', 'Escuchar')}</span>`; }
 function rrSay(i){
   const ps = [...document.querySelectorAll('.rr-text [data-rrp]')];

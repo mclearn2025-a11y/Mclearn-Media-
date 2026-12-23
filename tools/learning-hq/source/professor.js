@@ -22,7 +22,7 @@ function ideaSentences(p){
   const lines = String(p).split('\n').filter(x => x.trim()), out = [];
   lines.forEach((line, k) => {
     const body = line.replace(/^\s*([-*\u2022]|\d+[.)])\s+/, '').replace(IDEA_ABBR, m => m.replace(/\./g, '\u2024')).replace(/(\d)\.(\d)/g, '$1\u2024$2').trim();
-    const parts = (body.match(/[^.!?]+[.!?]+["\u201d')\]]*|[^.!?]+$/g) || [body]).map(x => x.replace(/\u2024/g, '.').trim()).filter(Boolean);
+    const parts = (body.match(/\S.*?(?:[.!?]+["\u201d')\]]*(?=\s|$)|$)/g) || [body]).map(x => x.replace(/\u2024/g, '.').trim()).filter(Boolean);
     const head = k === 0 && lines.length > 1 && isListLine(lines[1]) && parts.length === 1;
     parts.forEach(t => out.push([t, head]));
   });

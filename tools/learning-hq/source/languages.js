@@ -371,7 +371,7 @@ A.lgNextQ = () => { const T = LS.test; if (!T) return; T.i++; T.ans = null; T.ty
   redraw(); lgFocusQ(); };
 document.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target && e.target.id === 'lgType') { e.preventDefault(); A.lgCheck(); } });
 document.addEventListener('input', e => { if (e.target && e.target.id === 'lgType' && LS.test) LS.test.typed = e.target.value; });
-addEventListener('hashchange', () => { if (!/^#lang\//.test(location.hash)) { try { if (lgRec) lgRec.abort(); if (lgMR && lgMR.state !== 'inactive') lgMR.stop(); if (lgCanSpeak()) speechSynthesis.cancel(); } catch (_) {} } });
+addEventListener('hashchange', () => { if (!/^#lang\//.test(location.hash)) { try { if (lgRec) lgRec.abort(); if (lgMR && lgMR.state !== 'inactive') lgMR.stop(); if (lgCanSpeak()) hushVoice(); } catch (_) {} } });
 
 /* ---------- Where World languages shows up: Home "Where to?", Humanities school, Study help ---------- */
 if (typeof stGo === 'function') { const _stGo = stGo; stGo = function(h){ const r = _stGo(h); r.splice(Math.min(3, r.length), 0, ['#languages', 'globe', tx('World languages', 'Idiomas del mundo'), tx(`${lgReady().length} languages to learn`, `${lgReady().length} idiomas para aprender`)]); return r; }; }
