@@ -1,0 +1,708 @@
+@automotive
+G Name the main systems of a car, and tell a symptom from a cause.
+E "The car pulls to the left" is a symptom. The cause could be a tire, the brakes or the steering. You do not know yet, so you write down only the pull.
+T Draw a map of the main systems in a car. Then write a made-up note for a car that comes into the shop. Do not name a bad part.
+A The map shows the engine, brakes, steering and electrical system. The note tells what the driver noticed, when it happens and how long it has been going on. It names no cause.
+Q What is a symptom?
+- The paper you send in to have a repair paid for > That is a warranty claim.
+- A new part that you put in the car > That is part of a repair.
+- A part that has been proved to be bad > That is a cause someone has found.
+* A problem that someone notices or reports = It is a clue to look into.
+G Know what a trouble code can and cannot tell you.
+E A code names an oxygen sensor. Tests show the sensor is fine, but a wire to it is broken. A new sensor would not have fixed the car.
+T A made-up report says a warning light is on and the code names a sensor. Tell why you should not order the sensor yet.
+A The code points to an area. The cause could be the sensor, a wire, a plug or something else. Test first, then get the owner's okay.
+Q What should come before you tell someone to pay for a repair?
+- Put in the first part that the code names > The code does not prove that the part is bad.
+- Clear out all of the old service records > Then no one can see what was done before.
+* Tests that show what the cause is = One problem can have many causes, so you need proof.
+- Make a guess from the age of the car > Age does not tell you which part is bad.
+G Know what this course gives you and what you still need.
+E Rosa finishes this course. She can talk about systems and codes. She still needs a shop class, tools training and someone to check her work.
+T Compare two programs that train auto technicians. List the safety training and the hands-on time in each one.
+A Show the cost, the length, the hands-on hours, the safety training and which certificate it helps you get. Mark what you still need to ask.
+Q What do you have when you finish this short course?
+- A sure job at a repair shop near you > Shops choose who they hire.
+- The skill to work on high-voltage cars > That takes special hands-on training.
+* The ideas and words to help you start = You can now plan your training.
+- A certificate from the auto industry > Only the group that runs the test can give you one.
+G Keep what a customer says apart from what has been tested.
+E Customer: "It shakes at 60." Technician: "Drove it at 40. No shaking." Both are true. No one has tested it at 60 yet.
+T Write a made-up ticket. Show what the customer said, a fact someone saw, what is not known and who should check it.
+A Each line says who it came from. The part that is not known is written as a question. A trained technician is named to check it. No cause is given.
+Q A customer tells you about a problem. No one has checked it yet. What do you call it?
+- Proof that the car is working right > The problem has not been explained.
+* A report that needs to be checked = It tells what the customer noticed. It does not prove a cause.
+- Proof that one part of the car is bad > No one has tested anything yet.
+- Permission to start putting in new parts > The owner has not said yes to a repair.
+G Sort a service record into reports and observations.
+E "Customer says it squeaks" is a report. "Front pads measure 3 mm" is an observation. "Bad pads cause the squeak" still has to be proved.
+T Make a made-up ticket with one report, one observation and one question that has no answer yet.
+A The report starts with "Customer says." The observation is something seen or measured. The question asks what to test next.
+Q A made-up ticket has what the customer said and what a technician saw. No one knows the cause yet.
+
+Which one came from the customer?
+- The shop wrote that it put in a new part > That is a record of work the shop did.
+* The customer says there was a noise = It tells what the customer heard.
+- A technician tested it and found the bad part > That comes from the shop, and no one has done it yet.
+- The repair was done, and it was checked > That comes from the shop's own records.
+G Know what proves you can do a harder job.
+E Ty says he can fix brakes. The shop asks, "Who checked your work?" He shows a form his teacher signed after watching him. That is proof.
+T Make a chart of two jobs in a shop. For each one, show what proof you would need.
+A The simple job may need safety training and a short skill check. The harder job needs more school, more time and a signed skill check for that kind of work.
+Q Someone is comparing simple service work with a harder technician job.
+
+What backs up the words "I can do the harder job"?
+- A photo of the tools that a student owns > Owning tools does not show that you can use them.
+* A signed skill check for that job = It shows that someone watched you do that kind of work.
+- A long list of the cars that you like best > It shows interest, not skill.
+- A talk online about how to do repairs > No one checked it, and no one saw you work.
+@cloud_foundations
+G Tell compute from storage.
+E Think of a kitchen. The stove does the cooking. That is compute. The fridge keeps the food. That is storage. You need both to run a restaurant.
+T Draw a simple learning website. Show the pages, a CDN (computers around the world that send out copies fast), a part that answers requests, and a private database.
+A Arrows go from the visitor to the CDN and then to the pages. The part that answers requests sits between the visitor and the database. No one outside can reach the database.
+Q Which part keeps your files for a long time?
+- A web name, such as example.com > It helps people find a site. It does not hold the files.
+- A setting that changes your screen > It changes how things look.
+- A program that runs for a short time > When it stops, what it was holding can be lost.
+* Storage = It keeps files even after a program stops.
+G Know what must be ready before a new version goes live.
+E At 3:00 the new version goes out. At 3:05 the sign-in page breaks. At 3:07 the team goes back to the old one. The plan saved the day.
+T Make a checklist for a new version. Show the tests, the version number, the plan to go back and who must say yes.
+A The tests come before the release. The version number tells you what to go back to. One person is named to say yes.
+Q What should you have before a new version goes live?
+- A big bill that no one was told about > Check the cost before you start.
+* Tests, a way to go back, and an okay = They protect the people who use it and their data.
+- A program that deletes things and was not tested > It could wipe out data you need.
+- Only a good feeling about how it looks > A feeling does not show that it works.
+G Keep costs and access under control.
+E Dee sets an alert at $5. One night she gets a message. A test machine was left on. She turns it off. The bill is $6, not $600.
+T Plan a practice project that uses only files on your own computer. List what would need an okay if you moved it to the cloud.
+A Things that need an okay: anything that costs money, any real data, new accounts, and letting other people in.
+Q A tool you want costs money. What do you do?
+- Share the secret keys in a file > Anyone with the file could get in.
+- Turn it on and tell no one > It could bring a bill that no one agreed to.
+- Think that the cloud has no limits > There are limits, and the rules change.
+* Ask for an okay on the cost first = The person who owns the budget must decide.
+G Turn off what you do not need, and do it safely.
+E The test is over. Before Sam deletes the machine, he asks, "Is there anything on it we must keep?" There is one report. He saves it first.
+T Make a list for a made-up project. Show what each thing is for, who owns it, who said yes, how long to keep it and when to clean it up.
+A Every line has a name and an end date. The test machine is turned off after the test. The course files are kept.
+Q A test machine is no longer needed. What should its owner check?
+* That it is okay to turn off, and what data to keep = This stops the cost and keeps what you need.
+- Nothing, because it is always safe to delete things > You could lose data that you need.
+- How to turn on more machines to use up the budget > That spends money for no reason.
+- Where to post the password so others can get in > That lets in people who should not be there.
+G Find out which jobs are yours in the cloud.
+E The company locks the doors of its building. You must lock your account with a good password. If you share it, the company's lock cannot help you.
+T Make a chart with two sides: the company's jobs and your jobs. Use one real company's official page.
+A The page you used is named. Your side has who can sign in, your data and your settings. Mark any job you were not sure about.
+Q A made-up app runs on a company's cloud and keeps practice data there.
+
+How do you find out which jobs are yours?
+* Read the service's official page on who does what = The split is different for each service.
+- Look at the colors on the company's price page > Colors do not tell you who does what.
+- See if many people like that cloud company > Being well known does not split up the jobs.
+- Think that the company does all of the work > You always keep some of the jobs.
+G Work out what a service may cost.
+E Running time: 20 hours at $0.10 is $2.00. Storage: 50 units at $0.02 is $1.00. Total: $3.00. Miss the storage, and you are off by a dollar.
+T Make a cost plan with made-up prices. Then write a checklist to keep from spending too much.
+A Each charge has an amount, a price and a total. The checklist has a limit, an alert, a date to look at the bill and a person who can say yes to more.
+Q A made-up service charges for two kinds of use. It also charges for storage.
+
+What goes into a good cost plan?
+- How many ads are on the company's page > Ads do not tell you the cost.
+- A promise that it will always be free > No one can be sure of that.
+* What you use, the price, and each charge = You need all the parts to find the total.
+- Only the first price that you see in the ad > That leaves out the other charges.
+@cybersecurity
+G Give people only the access they need.
+E Asset: the cash box. Threat: a thief. Weak spot: the lock is broken. Fix the lock, and the risk goes down.
+T A made-up bookstore has stock, sales and pay records. Make a chart that shows who may see each one.
+A The sales worker sees sales. The stock worker sees stock. Only the person who runs pay sees pay records. No one gets access "just in case."
+Q Which one is least privilege?
+- Every worker can change all of the settings > That is far more than most workers need.
+- All of the workers sign in with one password > Then no one can tell who did what.
+* A sales worker cannot see the pay records = The access fits the job.
+- No one checks who still has access to the files > People may keep access they should have lost.
+G Check a strange message in a safe way.
+E "This is your boss. Buy gift cards now and send me the codes." Lee calls his boss at the number in his phone. The boss never sent it.
+T A made-up email says, "Pay this bill today. Our bank account has changed." Tell how you would check it in a safe way.
+A Do not reply to the email. Call the company at a number you already had. Ask if the bank account really changed. Tell the right person at work.
+Q An email says a company you pay has a new bank account, and you must pay today. How do you check it?
+* Call the company at a number you already had = You reach the real company, not the person who sent the email.
+- Reply with your password so they can check you > Never send your password to anyone.
+- Pay right away, because the email says to hurry > Rushing you is part of the trick.
+- Call the phone number that is in the email > It may go to the person who is tricking you.
+G Write a report that helps the response team.
+E "10:42. I got a message that my account signed in from another country. I was at my desk. My user name is mlee." The team can start right now.
+T Write a made-up ticket about a strange sign-in. Tell what the team should keep.
+A It has the time, the account and what you saw. Keep the message and the sign-in record. Do not guess who did it.
+Q What makes a report about a computer problem useful?
+- You delete the strange files first, to be safe > That takes away facts the team needs.
+- You name a person you think may have done it > A guess can send the team the wrong way.
+- You post the password so that all can see it > That lets more people in.
+* The time, what happened and which account = The team can start to look into it.
+G Match access to the task.
+E Task: put new books on the list. Needs: change the book list. Does not need: borrower names, pay or settings. Now you know what to ask for.
+T Make a chart for a helper, a front desk manager and a pay worker. Show what each one may see or change.
+A The helper sees the book list. The desk manager sees books and borrowers. The pay worker sees pay. Add a date to check the chart again.
+Q A helper only needs to count books. Which access fits?
+- All of the borrowers and what they have read > Counting books does not need that.
+* Access to the book list = It is all that the task needs.
+- The same sign-in that the pay worker uses > Sharing a sign-in hides who did what.
+- The power to change every system they have > That is much more than the job needs.
+G Spot the clues in a trick email and report it.
+E Real: help@mybank.example. Fake: help@my-bank-login.example. The part after the @ is different. That is your clue.
+T Write a made-up report about a trick email. List each clue and where you saw it.
+A "The sender's address is not the company's. It asks for a password. It says to act in one hour." Each clue is something you can point to. No one is blamed.
+Q A made-up email asks for a password. The address does not match the real company.
+
+Which one is a clue that you can see?
+- Every computer at the company has been taken over > One email cannot show that.
+- The email was sent by a certain known criminal > You cannot tell who sent it.
+- The email proves which kind of virus was used > You have not seen any virus.
+* The address does not match the real one = You can look at it and point to it.
+G Find access that is more than the job needs.
+E Job: read reports. Access: read reports, delete accounts. The second one does not fit. Ask why it is there.
+T Make a chart for the viewer, the editor and the administrator. Then write one question to ask when you check it.
+A A good question is "Does this person still need this access for the job?" Mark any box where the answer is no or not sure.
+Q A made-up team has a viewer, an editor and an administrator.
+
+Which one has too much access?
+- An editor who can change the files given to him > That is an editor's job.
+- A viewer who can read the file given to her > That is a viewer's job.
+- An administrator who can check the account settings > That is an administrator's job.
+* A viewer who can also change accounts = A person who only reads files does not need that.
+@data_analytics
+G Set up a neat table, and know what a blank means.
+E Three days: 30 minutes, blank, 50 minutes. If a blank is zero, the average is about 27. If you leave it out, it is 40. The blank changes the answer.
+T Plan a made-up table of study sessions. Give it columns for the course, a made-up name, the minutes and if it was finished.
+A One row is one session. Minutes is the unit. "Finished" is yes or no. You wrote down what a blank means.
+Q Why should you say what a blank means?
+* A blank may mean "not known," not zero = It changes the answer you get.
+- So you can throw out every row that has a blank > That could leave out facts you need.
+- A blank always means the number was zero > It may mean that no one wrote it down.
+- You should not, because everyone already knows > People may read it in different ways.
+G Know when to use the mean and when to use the median.
+E Pay for five workers: $12, $12, $13, $14, $99. The mean is $30. No one makes $30. The median is $13. That is closer to what most of them make.
+T Use these made-up times: 10, 12, 13, 15, 90. Find the mean and the median. Tell which one shows a normal time.
+A Add them: 140. Divide by 5: the mean is 28. The middle number is 13. The median shows a normal time. The 90 pulls the mean up.
+Q Look at these times: 10, 12, 13, 15 and 90. Which one is not pulled up much by the 90?
+- The biggest number > That is the 90 itself.
+* The median = The middle number is still 13.
+- The range, from low to high > It goes from 10 to 90, so the 90 changes it a lot.
+- The mean > The 90 pulls it up to 28.
+G Read a chart, and do not mix up "together" with "because."
+E Weeks with more study time had higher scores. You can say they went up together. You cannot say one caused the other. Maybe the tests were easier too.
+T Make a made-up chart of study time for each week. Write two sentences about it. Tell one thing it cannot show.
+A The chart has weeks on the bottom and minutes on the side. The first sentence says what changed. The second tells a limit, such as "It does not show why."
+Q Two numbers go up together. What can you say from that alone?
+- One of them made the other one go up > You need more proof to say that.
+- It will be the same for every group of people > You only looked at this one group.
+- Nothing else could have played any part > Something else may be behind both.
+* They change together in these facts = That is all you can see so far.
+G Tell a count from a rate.
+E You make 5 of 10 shots. Your friend makes 6 of 20. Your friend made more shots. But your rate is 50 percent, and your friend's is 30.
+T Find both rates for the bookstore. Then write two fair sentences about them. Tell one thing you do not know.
+A Week A: 30 percent. Week B: 25 percent. "Sales went up by 3. The part of visitors who bought went down by 5 points. We do not know why."
+Q A made-up store had 40 visits and 12 sales in week A. It had 60 visits and 15 sales in week B. What happened?
+- Sales and the rate both went up > The rate went from 30 percent down to 25.
+- Sales and the rate both went down > Sales went from 12 up to 15.
+* Sales went up, and the rate went down = 12 out of 40 is 30 percent. 15 out of 60 is 25 percent.
+- An ad made more people come into the store > The numbers do not tell you why.
+G Find a rate and compare it in a fair way.
+E Team A sold 10 cakes to 100 people. That is 10 percent. Team B sold 8 to 40. That is 20 percent. A sold more. B had the better rate.
+T Find both rates for the store. Make a small table with labels.
+A The table shows visits, sales and rate for each period. First: 150, 30, 20 percent. Second: 80, 24, 30 percent.
+Q A made-up store had 30 sales from 150 visits. Then it had 24 sales from 80 visits.
+
+Which period had the better rate?
+- The first period, at 30 percent > 30 is its number of sales. Its rate is 20 percent.
+- They were the same, both at 20 percent > Only the first one is 20 percent.
+* The second period, at 30 percent = 24 out of 80 is 30 percent. 30 out of 150 is 20 percent.
+- You cannot tell, as you do not know the visits > You do. They were 150 and 80.
+G Report blanks in an honest way.
+E 21 people said yes, and 35 answered. That is 60 percent of those who answered. Then add, "5 people did not answer."
+T Write a short report about the survey. Tell how many answered and how many did not.
+A "40 people got the survey. 35 answered this question. 5 left it blank." The percent is out of 35, and you say so.
+Q A made-up survey has 40 people. Five left a question blank.
+
+How do you report the five blanks?
+- Fill in five numbers that match the average > Those answers would be made up.
+- Count them as five people who said yes > They did not say yes.
+- Count them as five people who said no > They did not say no.
+* Say that five people did not answer = It is true, and your reader can see it.
+@database
+G Know what a primary key is for.
+E Students: 101 Chris Smith, 102 Chris Smith. The names are the same. The numbers 101 and 102 are not. The number is the primary key.
+T Plan two tables: Courses and Enrollments. Give each row an ID, and show how the two are linked.
+A Courses has a course ID and a title. Enrollments has its own ID, a student ID and a course ID. The course ID in Enrollments points to Courses.
+Q What is a primary key for?
+* To tell one row from all the others = No two rows have the same key.
+- To make the words in a column bold > That is only how it looks.
+- To save the password of each person > A key is not a place for secrets.
+- To take the place of making backups > A key cannot bring back lost data.
+G Pick the right word to filter rows.
+E SELECT title FROM courses WHERE level = 'Beginner' ORDER BY title; This shows only the beginner courses, from A to Z.
+T Write a query for a practice database. Find the made-up courses that have more than five people signed up.
+A Join courses to enrollments. Group by course. Then use HAVING COUNT(*) > 5. HAVING filters groups. WHERE filters rows before they are grouped.
+Q Which SQL word keeps only the rows you want, before they are put in groups?
+- SELECT > It picks the columns to show.
+- ORDER BY > It puts the results in order.
+- GROUP BY > It puts rows into groups.
+* WHERE = It picks which rows to keep.
+G Prove that a backup works.
+E Ana restores last night's backup to a test computer. It has 500 rows, the same as the real one. She opens a few. They look right. Now she can trust it.
+T Make a small practice database. Write a checklist to back it up and restore it. Do not touch any real data.
+A Count the rows first. Make the backup. Restore it to a new place. Count again and look at a few rows. Write down the date and the result.
+Q How can you be sure that a backup will work?
+- You can see the name of the backup file > The file could be broken inside.
+- The bar on the screen got to 100 percent > That does not show that the data is good.
+- You delete the first copy, and then you check > If the backup is bad, you lose it all.
+* Restore it somewhere else and check it = You see with your own eyes that the data is there.
+G Change the right record and no others.
+E WHERE title = 'Home Cooking' finds 2 books. WHERE id = 57 finds 1. Use the second one.
+T Make a before-and-after table for a made-up change. Show the ID, the record you want, how you will check it and how you will go back.
+A The table shows one ID and one change. You check that just one row changed. To go back, use the old value or the backup.
+Q Two books have the same title. How do you pick just one of them?
+- By the order they show up on the screen > The order can change.
+* By its own ID number = No other book has that number.
+- By a few words that are in its title > That could match more than one book.
+- By which one has the longest description > That does not tell you which book it is.
+G Link two tables with a third one.
+E Enrollments: (student 1, course A), (student 1, course B), (student 2, course A). Three short rows tell the whole story.
+T Draw three tables: Students, Courses and Enrollments. Show the keys.
+A Students has a student ID. Courses has a course ID. Enrollments has both, and lines point back to the other two tables.
+Q In a made-up school, each student can take many courses, and each course can have many students.
+
+Which table shows who is in which course?
+- One note in plain words, kept outside the database > The computer cannot use it to link the tables.
+* Enrollments, with student and course IDs = Each row ties one student to one course.
+- Courses, with all of the students' private facts > That copies facts and puts privacy at risk.
+- Students, with one long list of course titles > A long list in one box is hard to search and fix.
+G Count people, not rows.
+E Orders come from: Al, Bo, Al, Cy. That is 4 orders. But it is only 3 people.
+T Tell the difference between orders and customers. Then write a query for a practice database that counts customers.
+A SELECT COUNT(DISTINCT customer_id) FROM orders; counts each customer once. COUNT(*) counts all the orders.
+Q A made-up query shows 15 orders. Some customers have more than one order, so their ID shows up again.
+
+How do you count the customers?
+- Count all of the rows that came back > That counts orders.
+- Count the letters in each customer's name > That has nothing to do with how many people there are.
+* Count each different customer ID once = Then no one is counted twice.
+- Count how many columns the table has > Columns are kinds of facts, not people.
+@industrial
+G Tell the three kinds of maintenance apart.
+E Check the belt each month: preventive. The belt broke, so put in a new one: corrective. The belt is getting hot, so plan to change it: predictive.
+T Sort three made-up work orders: a planned check, a broken motor, and a sensor that watches for shaking.
+A The planned check is preventive. The broken motor is corrective. Watching for shaking is predictive.
+Q Which one is preventive maintenance?
+- Fixing a machine after it breaks down > That is corrective.
+- A guess that no one has written down > That is not a kind of maintenance.
+* A check that is planned ahead of time = It is done before anything breaks.
+- Watching the shaking to see if it gets worse > That is predictive.
+G Know what a sensor, a controller and an actuator do.
+E It is 80 degrees. The sensor sends "80." The controller says, "Too hot." The fan turns on. The fan motor is the actuator.
+T Draw a made-up classroom that keeps itself at the right heat. Label the sensor, the controller and the part that acts.
+A An arrow goes from the sensor to the controller, then to the heater or fan. Another arrow goes back to the sensor, because the room changes.
+Q What does a sensor do?
+- It gives a worker permission to fix a machine > Permission comes from training and the workplace rules.
+- It keeps all of the records of past repairs > That is a job for a record system.
+- It takes the place of the safety parts > A sensor alone does not keep people safe.
+* It measures something and sends a signal = Then the controller can decide what to do.
+G Know what proves that a repair worked.
+E "Changed the belt. Ran it for 30 minutes with the supervisor there. No stops." That is proof. "Should be good now" is not.
+T Write a made-up work order. Then list questions to ask a school or an apprenticeship.
+A The work order has all five parts. Good questions are "Will I get paid?", "How much is hands-on?" and "Who teaches lockout?"
+Q What shows that a repair worked?
+* A test that was approved and written down = It shows how the machine really ran.
+- Taking the old problem reports out of the file > That hides what happened.
+- Trying something risky to see what happens > That could hurt someone.
+- A worker who says that it will be fine now > Words are not a test.
+G Keep a guess from turning into a fact.
+E Note 1: stopped at 2:10. Note 2: stopped at 4:30, "bad switch?" Two facts and one guess. Look for that question mark.
+T Make a table of the notes. Show what was seen, who said it, what is a guess and who should check it.
+A The times go under "seen." The bad switch goes under "guess." A trained person is named to check it.
+Q Two notes say a machine stops. No one has tested the cause they name. What do you write?
+- The notes are of no use, so throw them out > They still tell what people saw.
+* The cause has not been proved = It happened more than once, but no one knows why yet.
+- The machine is safe for people to use > The notes do not show that.
+- The part they named must be changed now > No one has tested it or okayed the work.
+G Say what a log shows and no more.
+E "9:00 to 9:15, planned check. 1:20 to 1:50, not planned, cause not known." That is a true line. Leave the cause open.
+T Make a table of the four stops. Show the proof and who will look into the one that was not planned.
+A Three rows say "planned." One says "not planned, cause not known." A person is named to look into it.
+Q A made-up log has three planned stops and one that was not planned.
+
+What do you know for sure?
+- A worker is the reason for all of the lost time > The log does not say that.
+* One of the stops was not planned = The log says so. It does not say why.
+- One certain repair will fix the problem for good > No one knows the cause yet.
+- A certain part of the machine must have broken > The log does not name a part.
+G Tell "I was there" from "I can do it."
+E Sign-in sheet: Kai came to 10 classes. Skill check: Kai did the task, and Ms. Ortiz watched and signed. Only the second shows skill.
+T Make a checklist for your training papers. Mark what is missing.
+A It has a space for safety training, classes and skill checks. Each skill check needs a name, a date and a signature.
+Q A made-up job asks for safety training, classes and proof of skill.
+
+What shows that you can do the work, and not just that you were there?
+* A written check of you doing the task = Someone watched and judged your work.
+- A note that says you are interested in this field > Interest is not skill.
+- A list of the topics printed in a class book > It shows what was in the book.
+- A record of how many minutes you were in class > It shows time, not skill.
+@it_support
+G Start with facts, not with a fix.
+E "My laptop won't get online." Does the phone? Yes. Do other sites load? No sites load. Now you know it is the laptop, and you have not changed a thing.
+T A made-up laptop has bad Wi-Fi, but a phone works fine. List safe checks. Tell what each one would show you.
+A Move closer to the router: is the signal weak? Turn Wi-Fi off and on: was it stuck? Try another network: is it this laptop everywhere? Each check can be undone.
+Q What is the best first step?
+- Say that the whole network must be broken > Another device may still work.
+- Put in new parts until the problem goes away > That costs a lot, and nothing was tested.
+- Wipe the computer and set it up again > You could lose files, and it is too soon.
+* Get the facts, and see what still works = The facts help you find where the trouble is.
+G Tell memory from storage.
+E You type a page and do not save it. The power goes out. The page was in memory, so it is gone. The one you saved is in storage. It is still there.
+T Make a list for two made-up computers. Show the memory, the storage, the operating system and the problem.
+A For example: "8 GB memory, 256 GB storage, Windows 11, slow with many tabs open." The problem is what the person sees, not a cause.
+Q Which part keeps your files when the computer is off?
+- The memory that holds what you are doing now > It is cleared when the power goes off.
+- The tiny spots inside the main chip > They hold a number for just a moment.
+* Storage = It keeps what you save.
+- The address the computer uses on a network > It helps other devices find the computer.
+G Write a ticket that helps the next person.
+E "Printer in room 4 shows 'paper jam.' No paper inside. Turned it off and on. Same message. Ten people cannot print." Anyone could pick this up.
+T Write a made-up ticket for a printer problem. Say when you would pass it to someone else.
+A It has the problem, who it affects, what you tried and what happened. For example: "If it is not fixed by noon, send it to the printer company."
+Q What belongs in a support ticket?
+- A guess about the cause, marked as proved > A guess is not a fact.
+- The person's password, in plain words > No one should ask for it or write it down.
+- Private files that are not about the problem > You do not need them.
+* The problem, what you did and what happened = The next person can follow your steps.
+G Use what works to find what does not.
+E Idea: the laptop is set to an old printer. Before: "Printer A." Change it to "Printer B." Print a page. It works. If it did not, change it back.
+T Write a ticket with two facts, one idea, a test you can undo and how you will know if it worked.
+A Facts: laptop 1 prints, laptop 2 does not. Idea: the wrong printer is picked. Test: pick the right one. Check: a page prints.
+Q One laptop cannot print, but another one can. What can you say?
+- Everyone must share the network password now > This has nothing to do with a password.
+- The printer itself is broken for sure > It printed from the other laptop.
+* The problem is on one laptop, not both = That is a fact, and it tells you where to look.
+- The laptop must be wiped and set up again > You have not tested anything yet.
+G Ask for the facts that help the most.
+E Not so good: "It gave me an error." Better: "Calendar app, 9:15, 'Cannot reach server.'" Now you have a place to start.
+T Write a made-up ticket about the app. Add one safe question that will not change anything.
+A It has the app's name, the exact error and the time. A safe question is "Does it open on another computer?"
+Q One made-up app will not open. Another one still works.
+
+What helps you the most?
+* The app's name and the exact error message = They help you find the problem fast.
+- A guess that the whole network has gone down > One app still works, so that is not likely.
+- A feeling that the computer is just too old > No fact here shows that.
+- The story of where the person grew up > It has nothing to do with the problem.
+G Write a fix that others can use.
+E "Problem: app opens to a blank page. Version 5.2. Fix: turn on setting X. Tested on two computers. To undo: turn X off."
+T Write an entry for a made-up problem that was fixed.
+A Someone who was not there could follow it. It has the problem, the version, the steps, the test and how to undo it. It has no secrets.
+Q A made-up problem was fixed with a change that was okayed.
+
+What makes your notes useful to others?
+- A picture of the screen that shows a password > That gives away a secret.
+- A promise that it will work on all computers > You have not tested all computers.
+- One line that says that it is all fixed now > No one could do it again from that.
+* What went wrong, and the fix that was tested = Others can match the problem and follow the steps.
+@networking
+G Know what DNS does.
+E You type the name, and nothing loads. You type the number, and the page opens. The road is fine. Only the phone book is broken.
+T In a made-up lab, a page opens by its number but not by its name. Tell what you would check first, and why.
+A Check DNS first. The number works, so the network and the page are okay. Only the name lookup is left.
+Q What turns a web name into a number?
+- The part that runs the screen > It shows pictures. It does not look up names.
+- The computer's memory > It holds what you are doing right now.
+* DNS = It looks up the number for the name.
+- The app that saves passwords > It helps you sign in. It does not find sites.
+G Tell a switch from a router.
+E Your laptop prints to the printer in your home. The data stays inside. Your laptop opens a website. The router sends that one out.
+T Draw two small home networks with a router between them. Put two devices on each one, and label them all.
+A Each side has its own set of numbers, such as 192.168.1 and 192.168.2. The router touches both sides.
+Q What links two different networks?
+- The last part of a file's name > It tells what kind of file it is.
+* A router = It passes data from one network to the other.
+- The screen on your desk > It only shows you things.
+- The app you write papers with > It works with words, not networks.
+G Get permission before you test.
+E "You may test the lab network on Friday from 1 to 3. Do not test the office." That is clear. You know what, when and what not to touch.
+T Write a made-up ticket about names that will not load. Show how it works on a good day, one test, and what comes next.
+A Good day: the name loads in a second. Test: try the number. It works. Next: ask the person who runs DNS to check it.
+Q What do you need before you test someone else's network?
+* Clear permission that says what you may test = It makes the work honest and legal.
+- A way to hide who you are from the owner > Hiding does not give you permission.
+- A feeling that the owner will not mind > You need a real yes.
+- A network that is open for people to use > You may use it. You may not test it.
+G Use one clue to choose what to check first.
+E Number: works. Name: does not. What is the only thing that changed? The name. So start there.
+T Draw the lab. Write your idea, one safe thing to check, and how you will know if you were right.
+A Idea: the name is not on the list. Check: look up the name and see what number comes back. If no number or a wrong one comes back, you were right.
+Q A page opens by its number but not by its name. What do you check first?
+* The name lookup = The name is the only thing that did not work.
+- How the screen draws its pictures > The page did open, so the screen is fine.
+- Which keys are on the keyboard > Nothing points to the keyboard.
+- How files are made smaller > That would not change with a name or a number.
+G Find the edge of a network on a map.
+E PC 1 and PC 2 go to the switch. The switch goes to the router. The router goes to "other network." The line past the router is the edge.
+T Draw the made-up lab and label each part. Write down one thing you had to guess.
+A Two computers, one switch and one router, with lines between them. A guess might be "I think both computers are on the same network."
+Q A made-up lab has two computers, a switch and a router.
+
+Which one is at the edge of the network?
+- The app for writing papers on one of the computers > An app is not part of the network's edge.
+* The router that links to the other network = Data goes through it to get out.
+- The name that is printed at the top of the class sheet > That is only a title.
+- The chair that is next to the switch in the lab > It is not part of the network.
+G Say only what a report shows.
+E Email: OK. Files: OK. Calendar: no answer. The true line is "Calendar did not answer at 10:05." The false one is "The network is down."
+T Make a table of ideas. Next to each one, write the proof you would need.
+A Idea: the service stopped. Proof: ask if it is running. Idea: its name lookup is wrong. Proof: try its number.
+Q A made-up tool shows that one service does not answer. Two others do.
+
+What can you say?
+* One service did not answer the check = That is just what the tool shows.
+- Every part of the network has stopped > Two services still work.
+- The internet company made this happen > Nothing here shows who or what did it.
+- The machine it runs on has been destroyed > It could be turned off, busy or fine.
+@project_management
+G Write a clear rule for "done."
+E Not clear: "Make the list better." Clear: "All 20 courses have a title, a price and a photo." Now you can check it.
+T A made-up team will redo a list of training courses. Write what is in the work, what is out, and how you will know it is done.
+A In: titles, prices and photos. Out: new courses. Done: all 20 courses have all three, and Ms. Lane has said yes.
+Q What are acceptance criteria?
+- A wish for the work to be better in some way > You cannot check a wish.
+* Clear rules that tell when work is done = Anyone can look and say yes or no.
+- The color that someone on the team likes best > It may have nothing to do with the work.
+- A cost that you do not tell people about > You should never hide a cost.
+G Tell a risk from an issue.
+E "It might rain on the day of the fair" is a risk. Plan for a tent. "It is raining, and the tent is wet" is an issue. Fix it now.
+T A made-up team will open a new course. Put four tasks in order. Then list two risks, with a plan and a person for each.
+A Order: write, check, load, open. A risk: the person who checks gets sick. Plan: train a second person. Name who will watch it.
+Q Which one is an issue, not a risk?
+* The test site is not working today = It has already happened.
+- Someone may ask for more work later on > It may not happen, so it is a risk.
+- The supplies might come late next month > It may not happen, so it is a risk.
+- The test site could stop working next week > It may not happen, so it is a risk.
+G Use tests to show that work is ready.
+E "All 10 links opened. The form saved. Sign-in failed 1 time out of 20." It is honest, and now the team knows what to fix.
+T Write a review for a made-up project. Show the tests that passed, risks that are left, what changed and what you learned.
+A Each test has a result. The risks that are left are named, not hidden. What you learned starts with "Next time, we will."
+Q What shows that a project is ready?
+- A list of all the things that were built > It does not show that they work.
+* Test results that were written down = You can see what works and what does not.
+- A good grade picked before any tests were done > It is not based on anything.
+- Someone who says there are no problems at all > Words are not a test.
+G Handle a request for more work.
+E "Room booking adds 3 weeks. If we say yes, we open in June, not May. Ms. Bell, what do you want to do?" She has the facts. She decides.
+T Write a change request for the room booking. Show the good it would do, what it would change, who decides and by when.
+A It tells why people want it. It shows the added time and work. It names what would have to wait. It has one person and one date for the choice.
+Q Someone asks for room booking. It was not part of the plan. What is the best next step?
+* See what it would change, and get a decision = The team knows the cost, and the right person decides.
+- Say no to every change that people ask for > Some changes are worth it.
+- Say the first project is done, with no review > It has not been checked yet.
+- Build it and do not tell the person in charge > It could make the whole project late.
+G Follow a late task down the line.
+E Design was due Monday. It is done Wednesday. Printing takes 3 days, so it is done by Saturday, not Thursday. Then ask if the truck can come later.
+T Draw the three steps with arrows. Then write a note about what changes if the design is two days late.
+A Design, printing, delivery. The note moves the last two dates. It asks the printer and the driver to say if the new dates work.
+Q In a made-up project, design must be done before printing. Printing must be done before delivery.
+
+Which task is waiting for the design?
+- The talk at the end about what we learned > It comes after all of the work.
+- Delivery, before any printing has started > It has to wait for the printing first.
+- The first plan, which was made before the design > It was already done.
+* Printing = It comes right after the design.
+G Turn "nice" into something you can test.
+E "Easy to read" is hard to test. "Four out of five new workers found the phone number in one minute" is easy to test.
+T Write three rules you can test for the guide. Name the person who will say yes.
+A For example: all 10 links open, each page has a date, and no page is longer than one screen. Mr. Cho says yes or no.
+Q A made-up team says its guide is done. Others do not agree.
+
+Which rule is the easiest to test?
+- The guide looks a little bit nicer than it did > People will not agree on "nicer."
+- The team feels good about how it came out > A feeling is not a test.
+- The whole thing seems to be really great > You cannot check "great."
+* All ten links open = Try each one. It opens, or it does not.
+@utility
+G Tell the two water systems apart.
+E River, then cleaning, then pipes, then your tap. That is drinking water. Your drain, then sewer pipes, then cleaning, then back to the river. That is wastewater.
+T Draw two simple pictures: water coming to a home, and used water leaving it. Do not show any settings.
+A Two paths, and they do not mix. Each one has a cleaning step. Arrows show which way the water goes.
+Q Why do we keep drinking water and wastewater apart in our minds?
+* They have different jobs and different steps = What is right for one may be wrong for the other.
+- So that no one needs a license to run them > Many of these jobs do need one.
+- So that a drawing can let you run the system > A drawing gives you no permission.
+- Because they work the same way in every town > Each place is different.
+G Write a number that others can use.
+E Weak: "40." Strong: "40 gallons a minute, pump 2, June 3, 8:00, read by Al." Now anyone can use it.
+T Read a made-up log that has numbers but no units. List what you need to ask.
+A Ask what the unit is, where it was read, when, and what the limit is. Do not fill in the unit yourself.
+Q What makes a number in a log useful?
+- A guess that the number is within the rules > You need to know the limit first.
+- The number by itself, with nothing else > No one can tell what it means.
+* The number, its unit, the time and the place = Others can read it and check it.
+- A number that was changed with no note about it > No one can trust it.
+G Find the rules for your own state.
+E Lou looks up his state's office. It says he needs a class, a test and time on the job. His cousin's state asks for something else.
+T Make a checklist for an operator license in your state. Show the state office, the test, the work time and the training it accepts.
+A It names the official office and the page you used. It has the date you checked. It shows how to renew.
+Q Where do you find the rules for a water operator?
+- On a certificate that you made for yourself > It means nothing to the state.
+- On the name of an online course that you like > Your state may not accept it.
+- From a friend who works in some other state > The rules there may be different.
+* The state office in charge where you will work = It writes the rules for that job.
+G Handle two maps that do not agree.
+E "Map A, 2024: valve 12. Map B, 2026: valve 21. Same corner. Please check." You did your part, and you did not guess.
+T Make a sheet for the two maps. Show the ID, the map, the date, what does not match and who must check it.
+A Both numbers are written just as they are. The sheet does not say which is right. It names the person who will check.
+Q Two made-up maps do not agree. What do you say first?
+- The newer map is the right one > New does not always mean right.
+- The older map is the right one > Old does not always mean right.
+- You may go and run the equipment > This lesson gives you no permission.
+* The right person must check the maps = You can see that they do not match, but not which one is right.
+G Say what a map shows and no more.
+E Good note: "Asset 3 has no number on this map." Not good: "Asset 3 is bad." The map never said that.
+T Add notes to the made-up map. Then write a question for the team that keeps the records.
+A The note points to the blank. The question is "What is the number for asset 3, and when was the map last checked?"
+Q A made-up map shows three assets. One has no reference number.
+
+What does the map show?
+- The system is not safe to use today > The map does not tell you that.
+* One reference number is missing = You can see the blank. That is all.
+- One of the parts has stopped working > A missing number does not show that.
+- Someone must go out and make a repair > No one knows of anything to repair.
+G Know what makes someone ready for field work.
+E Office ad: "Good with people and computers." Field ad: "Safety training, driver's license, state certificate." Read past the company name.
+T Use an employer's public job page. Make a chart for one office job and one field job.
+A Show the tasks, the training, the license and the dangers for each. Name the page and the date.
+Q Someone compares an office job with a field job at a utility.
+
+What shows that a person is ready for the field job?
+- A quick visit to a plant that is close by > Looking around is not training.
+- A badge for finishing one short reading > Reading does not check your skill.
+- Knowing some of the words that workers use > Words are only a start.
+* The training and skill check the job asks for = That is what keeps workers safe.
+@web_dev
+G Pick the right element for the job.
+E <button>Save</button> does something. <a href="/help">Help</a> goes somewhere. They can look the same, but they are not the same.
+T Make a page on your own computer. Give it a header, a main heading, a list of courses and a form with labels.
+A It has one h1. The courses are in a ul or ol list. Each box in the form has a label. You can get to all of it with the Tab key.
+Q Which element should you use for an action, such as Save?
+* A button = It works with a mouse, a finger and a keyboard.
+- A plain span that you made to look nice > A keyboard cannot use it unless you add more code.
+- A picture that is only there to look good > A picture does not do anything by itself.
+- A heading that does something when you click > People would not know that it is a button.
+G Make a page that fits any screen.
+E Wide screen: two boxes side by side. At 600 pixels or less, they stack: @media (max-width: 600px) { .row { flex-direction: column; } }
+T Make two columns that stack on a small screen. Then try some very long words in them.
+A On a phone, one box is on top of the other. You do not have to slide side to side. Long words wrap to the next line.
+Q What helps a page fit a small screen?
+- A box that is always 1500 pixels wide > It runs off the side of a phone.
+- Code that stops people from zooming in > Some people need to zoom to read.
+* Sizes that bend, and parts that stack = The page fits the space it has.
+- Very tiny words, so it can all fit > No one can read them.
+G Test more than the easy case.
+E Test 1: add "milk." It shows up. Test 2: add nothing. It says, "Type something first." Test 3: load the page again. Milk is still there.
+T Make a checklist page on your own computer. Let people add, check off and remove items. Test it with a keyboard, and load the page again.
+A All three actions work with Tab, Enter and the space bar. An empty item is not added. The list is still there after you load the page again.
+Q What is a good test of a page?
+- Only look to see if the page opens > It may open and still not work.
+* Try it, break it, and load it again = You see how it works for real people.
+- Use real private facts, since it is easy > Use made-up facts to keep people safe.
+- Hide the errors where no one will look > The problem is still there.
+G Make sure everyone can use your page.
+E Goal: open lesson 2. Way: keyboard only. Pass: press Tab to reach the link and Enter to open it. Result: fail. Now you know what to fix.
+T Write a table with three goals. For each one, show how the person does it and what counts as a pass.
+A One uses only a keyboard. One uses a small phone screen. Each has a real goal and a clear pass or fail.
+Q Part of a menu works only with a mouse. How do you fix it?
+- Make the background color much brighter > Color does not make it work.
+- Add one more thing that needs a mouse > That makes it worse.
+* Use a real button and test it with keys = Now people can use it without a mouse.
+- Take the name off of the button > Then it is harder for everyone.
+G Use real headings and real buttons.
+E Fake: <span class="big">Lessons</span>. Real: <h2>Lessons</h2>. They can look the same, but only one works like a heading.
+T Fix a small page on your own computer. Use a real heading and a real button. Then test it with a keyboard.
+A The span is now an h2. The text you click is now a button. Tab gets to the button, and Enter works.
+Q A made-up page has big text that looks like a heading. It also has text that you can click but cannot reach with a keyboard.
+
+How do you make a real heading?
+* Use a heading element, such as h2 = It tells every tool that this is a heading.
+- Make the plain text a little bit bigger > It still has no meaning to a screen reader.
+- Put the words inside of a pretty picture > Then a screen reader may not read them at all.
+- Change the color of the words to dark blue > Color does not make it a heading.
+G Tell people what is going on.
+E Loading: "Getting your courses." Empty: "You have no courses yet. Pick one." Failed: "We could not load your courses. Try again."
+T Draw the three screens. Then write a test for each one.
+A Each screen has its own words. To test the failed one, turn off the internet and open the page. You should see the message and a button.
+Q A made-up list of courses can be loading, empty or failed.
+
+What do you show when it fails but could work on the next try?
+- A blank screen that says nothing at all > People will think the app is broken.
+- "There are no courses," though you do not know > That may not be true.
+- All of the courses, marked as finished > That is false.
+* "Courses did not load," and a Try again button = It is honest, and it gives people a next step.
+@welding
+G Read a size and its tolerance.
+E The drawing says 50 mm, plus or minus 2. A part is 51. Okay. Another is 53. Not okay. It is 1 mm over the limit.
+T Look at a made-up drawing of a bracket in millimeters. Say what one tolerance means.
+A For example: "80 mm, plus or minus 1" means that any size from 79 to 81 is okay. You wrote the unit and the drawing's version.
+Q What does a tolerance tell you?
+- That each part will be just the same as the others > Small differences are allowed.
+* How far off a size may be and still pass = It sets the limits.
+- How much the worker gets paid for an hour > Pay is not on the drawing.
+- That you may now weld any kind of metal > A drawing does not give you permission.
+G Know who decides if a weld is good.
+E The weld has one tiny hole. A student says, "That's bad." The inspector checks the rules. A hole that small is okay for this job.
+T Compare two made-up inspection reports. Tell what rules you would need to see before you could judge them.
+A You need the name of the written rules, the size limits and the kind of test. Without them, you cannot say pass or fail.
+Q Who decides if a weld meets the rules?
+- Anyone, by how nice it looks on the outside > The problem may be on the inside.
+- The ad for the company that did the work > An ad is not a rule.
+- A student who has no teacher there > A student is still learning to judge.
+* A trained inspector who uses the written rules = That person knows what to look for.
+G Ask the right questions about training.
+E "Which processes do you teach? How many hours will I weld? Who tests me? Which shops hire your students?" Four good questions.
+T Use the U.S. Department of Labor's site, apprenticeship.gov, to look for programs. Compare two near you.
+A Show the pay, the length, the processes, the hands-on hours and the tests. If you find none near you, write down who to call.
+Q What should you check before you pick a program?
+- A promise of how much money you will make > Pay is different from job to job.
+* The hands-on training and what it leads to = It has to fit the job you want.
+- Only that you will get a badge from a website > A badge does not show that you can weld.
+- Only how long the ad for the program is > An ad does not tell you about the training.
+G Handle two sizes that do not match.
+E "Sheet 1, top view: 60 inches. Sheet 1, side view: 66 inches. Which is right? I will wait for your answer." Clear and short.
+T Draw a made-up frame with two sizes that do not match. Then write a note that asks which is right.
+A The note tells both sizes, where each one is and the drawing's version. It asks a clear question. It does not guess.
+Q Two sizes on a drawing do not match. What do you do?
+- Erase one of them so that the drawing looks right > You may erase the right one.
+* Ask the person in charge which one is right = You need the right answer before anyone uses it.
+- Go with the bigger one, just to be safe > Bigger may be wrong.
+- Start to weld, since you took this course > This course does not teach you to weld.
+G Tell what a drawing says from what you think.
+E On the drawing: "Length 12 in." Not on it: the kind of metal. So your note says, "What metal should be used?"
+T Take a made-up drawing. Mark what you know from it. Then write questions for a teacher.
+A What you know has a label you can point to. All the rest is a question, such as "What is the tolerance?"
+Q A made-up drawing has labels and sizes.
+
+Which one do you know from the drawing?
+* A size that is written on it = You can point to it.
+- How hot to set the welding machine > The drawing does not tell you that.
+- How far off the size may be, from your own guess > If it is not written, you must ask.
+- What metal it is made of, when it does not say > You would be filling in a blank.
+G Know what proves a hands-on skill.
+E Reading course: "Kim finished 6 lessons." Skill test: "Kim passed a flat weld. Checked by R. Diaz, June 3." A shop wants the second one.
+T Compare two ways to train. Show what each one can prove. Check the facts with an employer or the group that gives the certificate.
+A The reading course proves study. The hands-on one proves skill, if someone tests you and signs. Name where you checked.
+Q Someone compares a reading course with a program that tests your skill while a trained person watches.
+
+What backs up the words "I can weld"?
+* A signed skill test with a trained person there = Someone saw you do it and checked the work.
+- A photo of the machines at a shop > It does not show that you used them.
+- A certificate for watching study videos > Watching is not doing.
+- A few words about where you practiced > No one checked your work.
