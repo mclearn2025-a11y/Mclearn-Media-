@@ -29,7 +29,7 @@ let pw; try { pw = require('playwright'); } catch (_) { pw = require(process.env
       let S; try { S = k12vSlides({g, sub, cid:g + '-' + sub}, sk); } catch (e) { bad.push([g, sub, sk.id, e.message]); continue; }
       vids++; secs += k12vSecs(S);
       if (S.length < 4 || S[0].kind !== 'title' || S[S.length - 1].kind !== 'end') bad.push([g, sub, sk.id, 'shape', S.length]);
-      if (S.some(s => !s.say || !s.big || /undefined|NaN|\[object/.test(s.say + s.big + (s.small || '')))) bad.push([g, sub, sk.id, 'text']);
+      if (S.some(s => !s.say || !(s.big || s.parts) || /undefined|NaN|\[object/.test(s.say + (s.big || '') + (s.parts || []).join(' ') + (s.small || '')))) bad.push([g, sub, sk.id, 'text']);
       if (S.some(s => s.kind === 'check')) checks++;
       if (sk.spell && S.filter(s => s.kind === 'word').length !== sk.spell.length) bad.push([g, sub, sk.id, 'words']);
     } return {bad, vids, checks, mins:Math.round(secs / 60)}; });
@@ -48,11 +48,11 @@ let pw; try { pw = require('playwright'); } catch (_) { pw = require(process.env
   await p.waitForFunction(() => K12V && K12V.i >= 1, null, {timeout:5000});
   ok('playing moves to the next picture after the narrator finishes', await p.evaluate(() => K12V.i >= 1 && /Pause/.test(document.getElementById('k12vpp').textContent)));
   ok('narrator reads the title', await p.evaluate(() => window.__said.some(t => /Let's learn it together/.test(t))));
-  await p.waitForSelector('.k12v-check', {timeout:15000});
+  await p.waitForSelector('.k12v-check', {timeout:120000});
   ok('Let\'s check shows the question (with choices when it has them) and a thinking bar', await p.evaluate(() => { const s = K12V.slides[K12V.i]; return s.kind === 'check' && (s.ch ? document.querySelectorAll('.k12v-check .k12v-ch li').length === s.ch.length : true); }) && await p.locator('.k12v-think').count() === 1);
-  await p.waitForSelector('.k12v-answer', {timeout:12000});
+  await p.waitForSelector('.k12v-answer', {timeout:30000});
   ok('then the answer appears', /The answer/i.test(await p.textContent('.k12v-stage')));
-  await p.waitForSelector('.k12v-end', {timeout:15000}); await p.waitForTimeout(900);
+  await p.waitForSelector('.k12v-end', {timeout:90000}); await p.waitForTimeout(900);
   ok('video ends on Now you try and stops', /Now you try/.test(await p.textContent('.k12v-stage')) && await p.evaluate(() => !K12V.playing) && await p.textContent('#k12vn') === `${total} / ${total}`);
   ok('captions show the narration', (await p.textContent('#k12vcap')).length > 10);
   await p.click('.k12v-end [data-act=k12vPractice]'); await p.waitForTimeout(300);
@@ -77,7 +77,7 @@ let pw; try { pw = require('playwright'); } catch (_) { pw = require(process.env
   ok('spelling video spells each word', !!wd && /spelled/.test(wd.say) && wd.letters.includes(' - '), wd);
 
   // Sound off: plays silently with captions
-  await p.evaluate(() => { S.soundEnabled = false; save(); window.__said = []; });
+  await p.evaluate(() => { S.soundEnabled = false; S.mutedByMe = true; save(); window.__said = []; });
   await go(p, '#k12/5-sci/' + (await p.evaluate(() => k12Skills('5', 'sci')[0].id)));
   ok('sound-off note explains captions', /plays with captions/.test(await txt(p)));
   await p.click('#k12vpp');

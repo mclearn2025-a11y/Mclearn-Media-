@@ -181,3 +181,11 @@ teaching language, its entry in LG_LIST (set `ready:true`), and its code in LANG
 - A word sounds wrong? Add it to `WORDS` in `voice/say.py` and push. Only the sentences with that word are recorded again.
 - Not recorded, so read by the device's voice: practice questions, tutor chat, K-12 generated practice, languages, Spanish lessons and the "Original wording" text.
 - `tests/run39-voice.js` checks playback, fallback and the choice in a real browser.
+
+## Moving pictures and full math help (v730)
+- `math-help-1.txt` and `math-help-2.txt`: for each of the 128 math skills, the big idea, "Your job", the steps, two worked examples, what to watch out for and where it is used.
+- `math-viz.txt` + `viz.js`: the picture for each example. `vizSVG(spec, n, label)` draws it, `vizStep(svg, k)` moves it one step (`-1` = finished). Reduced motion and print show the finished picture.
+- `mathhelp.js`: the skill page, the math videos (`mhSlides`), the worked solution for each practice question (`mhSolve`) and the likely mistake (`mhWrong`).
+- `story.js` + `story-words.txt`: picture cards for every other lesson video, shown as each sentence is spoken.
+- `k12Script()` gives the voice recorder every K-12 sentence.
+- Test: `tests/run40-visuals.js` (all math skills, moving counting video, sample lesson videos).

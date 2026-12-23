@@ -15,6 +15,7 @@ const GUIDE = [
     'Open a course to see what it covers, how long it takes, its lessons and, for exam courses, how it maps to the real test.']],
   ['Learn', 'Study a lesson', [
     'Each lesson starts with a learning objective, then teaches the idea, shows a worked example and lists key terms.',
+    'The lesson videos use pictures that move with the words: watch them appear as the teacher talks. In math, press Show me on an example to see it worked out.',
     'Choose how you want to learn at the top of any lesson. Animated teacher talks you through moving slides. Text opens the lesson for reading. Switch any time; the app remembers your choice.',
     'Press Listen to this lesson to hear it in the recorded McLearn Voice. If a part is not recorded yet, your device\'s voice reads it. Your device\'s volume buttons, mute switch and headphones control the sound. Pause or stop at any time, and change the speed beside the button.',
     'Answer the quick check questions to see an explanation for each one.',

@@ -69,19 +69,22 @@ function playerHTML(){ const n = P.slides.length;
   <details style="padding:0 12px 10px"><summary>${P.lang === 'es' ? 'Transcripción' : 'Transcript'}</summary><ol class="small">${P.slides.map(s => `<li>${e(s.say)}</li>`).join('')}</ol></details>
   ${hasVoice() ? '' : `<p class="tiny muted" style="padding:0 12px 10px">${P.lang === 'es' ? 'Este dispositivo no tiene voz; las diapositivas avanzan a ritmo de lectura con subtítulos.' : 'This device has no reading voice, so the slides advance at a reading pace with captions.'}</p>`}</div>`; }
 function show(k){ const st = document.getElementById('svStage'); if (!st) return; P.reflected=false; P.k = Math.max(0, Math.min(P.slides.length - 1, k)); const s = P.slides[P.k];
-  st.className = 'sv-stage' + (s.light ? ' light' : ''); st.innerHTML = `<div class="sv-slide${reduce() ? '' : ' sv-fade'}">${s.html}</div><span class="sv-num" aria-hidden="true">${P.k + 1} / ${P.slides.length}</span><span class="sv-logo" aria-hidden="true">${LOGO}</span>`;
+  st.className = 'sv-stage' + (s.light ? ' light' : ''); const pic = P.lang === 'es' || s.kind === 'picture' && /<svg|<img/.test(s.html) ? '' : storySVG(sentences(s.say).map(x => x.trim()).filter(Boolean).map(x => x.replace(/^(Key (terms|idea)[^.:]*|Here is an example|Look at this picture)[.:]/i, m => ' '.repeat(m.length))), {max:s.kind === 'title' ? 3 : 5, also:P.c.lessons[P.i].title + '. ' + P.c.title, icon:({title:'📖', goal:'🎯', idea:'💡', example:'🔎', terms:'🔤', check:'🤔', apply:'🛠️', end:'🏁', talk:'💬'})[s.kind]});
+  st.innerHTML = `<div class="sv-slide${reduce() ? '' : ' sv-fade'}">${pic}${s.html}</div><span class="sv-num" aria-hidden="true">${P.k + 1} / ${P.slides.length}</span><span class="sv-logo" aria-hidden="true">${LOGO}</span>`;
   const pr = document.getElementById('svProg'); if (pr) { pr.setAttribute('aria-valuenow', P.k + 1); pr.querySelector('i').style.width = ((P.k + 1) / P.slides.length * 100) + '%'; }
   const ct = document.getElementById('svCount'); if (ct) ct.textContent = (P.k + 1) + ' / ' + P.slides.length;
-  const sel=root() && root().querySelector('[data-act="svSeek"]'); if(sel) sel.value=String(P.k); st.scrollTop=0; cap(s.say); }
+  const sel=root() && root().querySelector('[data-act="svSeek"]'); if(sel) sel.value=String(P.k); st.scrollTop=0; cap(s.say); vizStep(st.querySelector('.story'), -1); }
+/* Which sentence is being spoken: bring in its pictures. */
+const storyAt = k => { const v = document.querySelector('#svStage .story'); if (v) { if (!k) v.querySelectorAll('.vz').forEach(g => g.classList.remove('on', 'now')); vizStep(v, k); } };
 function cap(t){ const c = document.getElementById('svCap'); if (c) c.textContent = t; }
 function setBtn(){ const b = document.getElementById('svPlay'); if (b) b.textContent = P.playing ? (P.lang === 'es' ? 'Pausa' : 'Pause') : (P.lang === 'es' ? 'Reproducir' : 'Play'); }
 function speakSlide(){
   stopVoice(); const g = P.gen, s = P.slides[P.k]; if (!s) return;
   const next = () => { if (g !== P.gen || !P.playing) return; if (s.pause && !P.reflected) { P.reflected=true; P.playing=false; setBtn(); cap(s.say); return; } P.reflected=false; if (P.k >= P.slides.length - 1) { P.playing = false; setBtn(); return; } P.timer = setTimeout(() => { if (g !== P.gen || !P.playing) return; show(P.k + 1); speakSlide(); }, 700); };
-  if (!hasVoice() || !soundOn()) { P.timer = setTimeout(next, Math.max(3500, words(s.say) / 2.6 * 1000)); return; }
-  const parts = typeof sentences === 'function' ? sentences(s.say) : [s.say]; let n = 0;
+  if (!hasVoice() || !soundOn()) { const N = sentences(s.say).filter(x => x.trim()); let at = 0; N.forEach((t, k) => { setTimeout(() => { if (g === P.gen && P.playing) storyAt(k); }, at); at += words(t) / 2.6 * 1000; }); P.timer = setTimeout(next, Math.max(3500, words(s.say) / 2.6 * 1000)); return; }
+  const parts = sentences(s.say).filter(x => x.trim()); let n = 0;
   const one = () => { if (g !== P.gen || !P.playing) return; if (n >= parts.length) { next(); return; } const t = parts[n].trim(); if (!t) { n++; one(); return; }
-    cap(t); const u = mkSay(t);
+    cap(t); storyAt(n); const u = mkSay(t);
     speechConfig(u, P.lang === 'es' ? 'es-US' : 'en-US', P.rate); u.onend = () => { if (g !== P.gen) return; n++; one(); };
     u.onerror = ev => { if (g !== P.gen || /interrupted|canceled/.test(ev.error)) return; P.timer = setTimeout(() => { n++; one(); }, Math.max(1500, words(t) / 2.6 * 1000)); };
     if(!speechPlay(u))P.timer=setTimeout(next,Math.max(1500,words(t)/2.6*1000)); };

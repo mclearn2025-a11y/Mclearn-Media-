@@ -1,0 +1,544 @@
+@m6_ratio
+I A ratio compares two amounts. You can make both bigger or smaller as long as you do the same thing to each.
+J Find the missing number that keeps the ratio the same.
+S Write the two numbers you know as a pair. | Find what the first pair was multiplied by. | Multiply the other number by the same amount.
+X 2 cups of rice need 3 cups of water. How much water for 8 cups of rice? > 2 became 8. That is times 4. > Do the same to the water: 3 × 4 = 12. > 12 cups of water.
+X 5 red for every 2 blue. How many blue for 15 red? > 5 became 15. That is times 3. > 2 × 3 = 6. > 6 blue.
+M Multiply. Do not add the same amount to both.
+U Mixing paint or cooking for more people.
+@m6_rate
+I A unit rate tells the amount for just one.
+J Find how much for one item, one hour or one mile.
+S Find the total. | Find how many items or hours. | Divide the total by that number. | Say it with the word "per."
+X 6 pens cost $18. > Total $18, and 6 pens. > 18 ÷ 6 = 3. > $3 per pen.
+X A car goes 150 miles in 3 hours. > 150 ÷ 3 = 50. > 50 miles per hour.
+M Divide the money by the items. The other way around tells you items per dollar.
+U Finding the better buy at the store.
+@m6_pct
+I Percent means "out of 100." 25% means 25 out of every 100.
+J Find that percent of the number.
+S Find 10% first: divide the number by 10. | Build the percent you need from 10%, 5% and 1%. | Or change the percent to a decimal and multiply.
+X 20% of 60 > 10% of 60 is 6. > 20% is two of those: 6 × 2 = 12. > The answer is 12.
+X 15% of 40 > 10% of 40 is 4. > 5% is half of that: 2. > 4 + 2 = 6.
+M 20% of 60 is not 20. The percent is not the answer.
+U Tips, sales and taxes.
+@m6_fdiv
+I Dividing by a fraction is the same as multiplying by that fraction flipped over.
+J Divide the fractions and pick the answer.
+S Keep the first fraction. | Change ÷ to ×. | Flip the second fraction. | Multiply, then make it simpler.
+X 2/3 ÷ 1/6 = ? > Keep 2/3. Change to ×. Flip 1/6 to 6/1. > 2 × 6 = 12 and 3 × 1 = 3. > 12/3 = 4.
+X 5/8 ÷ 3/4 = ? > 5/8 × 4/3. > 5 × 4 = 20 and 8 × 3 = 24. > 20/24 = 5/6.
+M Flip only the second fraction.
+U Finding how many 1/6-pound servings are in 2/3 of a pound.
+@m6_gcf
+I The greatest common factor is the biggest number that goes into both. The least common multiple is the first number both can reach by counting.
+J Find the GCF or the LCM. The question tells you which one.
+S GCF: list the factors of each number. Pick the biggest one on both lists. | LCM: count by each number. Pick the first one on both lists.
+X GCF of 12 and 20 > Factors of 12: 1, 2, 3, 4, 6, 12. > Factors of 20: 1, 2, 4, 5, 10, 20. > The biggest on both lists is 4.
+X LCM of 6 and 8 > Count by 6: 6, 12, 18, 24. > Count by 8: 8, 16, 24. > The first on both lists is 24.
+M The GCF is never bigger than your numbers. The LCM is never smaller.
+U Packing equal bags, or finding when two buses arrive together.
+@m6_int
+I Numbers can go below zero. Absolute value tells how far a number is from zero.
+J Compare the numbers, or find the distance or the opposite.
+S Picture a number line with 0 in the middle. | Farther right is greater. | Absolute value: count the steps to 0. | Opposite: same distance, other side.
+X Which is greater, −3 or −8? > −3 is farther right on the line. > −3 is greater.
+X What is |−6|? > −6 is 6 steps from 0. > |−6| = 6.
+M −8 looks bigger than −3, but it is less. Think of cold weather.
+U Temperatures, and owing money.
+@m6_eval
+I A letter stands for a number. Put the number in and do the math.
+J Replace the letter and find the value.
+S Write the problem again with the number in place of the letter. | A number next to a letter means multiply. | Do ( ) first, then multiply, then add or subtract.
+X 5x + 2 when x = 4 > Put in 4: 5 × 4 + 2. > 20 + 2 = 22.
+X 3(x − 1) when x = 6 > Do the ( ) first: 6 − 1 = 5. > 3 × 5 = 15.
+M 5x with x = 4 is 5 × 4 = 20. It is not 54.
+U Finding pay: hours times your hourly rate.
+@m6_eq1
+I An equation is like a balanced scale. Do the same thing to both sides to keep it level.
+J Find the number the letter stands for.
+S See what is being done to the letter. | Do the opposite to both sides. | Check: put your answer back in.
+X x + 7 = 15 > 7 is added, so subtract 7 from both sides. > 15 − 7 = 8. > x = 8. Check: 8 + 7 = 15.
+X 4x = 36 > x is multiplied by 4, so divide both sides by 4. > 36 ÷ 4 = 9. > x = 9. Check: 4 × 9 = 36.
+M Do it to both sides, not just one.
+U Finding a missing price when you know the total.
+@m6_tri
+I A triangle is half of a box or slanted box with the same base and height.
+J Find the area. Answer in square units.
+S Find the base. | Find the height. It goes straight up from the base. | Multiply base × height. | For a triangle, take half.
+X A triangle has base 8 cm and height 5 cm. > 8 × 5 = 40. > Half of 40 is 20. > 20 square cm.
+X A parallelogram has base 9 ft and height 4 ft. > 9 × 4 = 36. > It is not a triangle, so do not take half. > 36 square ft.
+M Do not use the slanted side as the height.
+U Finding how much cloth a flag or sail needs.
+@m6_mean
+I The mean is the fair share if everyone got the same. The median is the one in the middle.
+J Find the mean or the median. The question tells you which one.
+S Mean: add all the numbers, then divide by how many there are. | Median: put them in order, then find the middle one.
+X Mean of 4, 6, 8, 2, 5 > Add: 4 + 6 + 8 + 2 + 5 = 25. > There are 5 numbers: 25 ÷ 5 = 5. > The mean is 5.
+X Median of 9, 3, 7, 1, 5 > In order: 1, 3, 5, 7, 9. > The middle one is 5. > The median is 5.
+M For the median, put the numbers in order first.
+U Finding your average test score.
+@m6_exp
+I An exponent is a short way to write a number times itself.
+J Find the value.
+S The big number is what you multiply. | The small number tells how many times to write it. | Multiply them all.
+X 2^3 > Write 2 three times: 2 × 2 × 2. > 2 × 2 = 4, and 4 × 2 = 8. > The answer is 8.
+X 10^4 > Write 10 four times: 10 × 10 × 10 × 10. > The answer is 10,000.
+M 2^3 is not 2 × 3.
+U Computer memory, and counting how fast news spreads.
+@m7_addint
+I Think of a number line. Adding a positive moves right. Adding a negative moves left.
+J Add or subtract, and type the answer with its sign.
+S Start at the first number. | Subtracting? Change it to adding the opposite. | Move right for positive, left for negative. | Read where you land.
+X −5 + 8 = ? > Start at −5. > Move right 8. > You land on 3.
+X 4 − (−6) = ? > Subtracting −6 is the same as adding 6. > 4 + 6 = 10.
+M Two minus signs side by side make a plus.
+U Bank balances and temperatures.
+@m7_mulint
+I Multiply or divide first. Then decide the sign.
+J Find the answer with the right sign.
+S Forget the signs and do the math. | Same signs: the answer is positive. | Different signs: the answer is negative.
+X −7 × 3 = ? > 7 × 3 = 21. > The signs are different, so it is negative. > −21.
+X −40 ÷ −8 = ? > 40 ÷ 8 = 5. > The signs are the same, so it is positive. > 5.
+M This rule is only for × and ÷. Adding has a different rule.
+U Losing $7 a day for 3 days is −$21.
+@m7_prop
+I Two amounts are proportional when one is always the same number of times the other.
+J Find that number, or the equation that uses it.
+S Pick a pair (x, y). | Divide y by x. That is k. | Check another pair. It should give the same k. | Write y = kx.
+X (2, 10), (3, 15), (4, 20) > 10 ÷ 2 = 5. > 15 ÷ 3 = 5. It matches. > k = 5, so y = 5x.
+X 3 pounds cost $12 > 12 ÷ 3 = 4. > The cost is $4 for each pound. > y = 4x.
+M Divide y by x, not x by y.
+U Pay by the hour, or price by the pound.
+@m7_pct
+I A discount takes some off. Tax and tips add some on.
+J Find the new price, the total or the percent of change.
+S Find the percent of the price. | Discount: subtract it. Tax or tip: add it. | Percent change: divide the change by the first price, then × 100.
+X A $50 bag is 20% off. > 20% of 50 is 10. > 50 − 10 = 40. > The sale price is $40.
+X A price goes from $20 to $25. > The change is $5. > 5 ÷ 20 = 0.25. > That is a 25% increase.
+M For percent change, always divide by the first price.
+U Shopping, and eating out.
+@m7_eq2
+I Undo the steps in backward order, like taking off shoes and then socks.
+J Find x.
+S Undo the adding or subtracting first. | Then undo the multiplying or dividing. | Do each one to both sides. | Check your answer.
+X 2x + 3 = 11 > Subtract 3 from both sides: 2x = 8. > Divide both sides by 2: x = 4. > Check: 2 × 4 + 3 = 11.
+X 5x − 4 = 21 > Add 4 to both sides: 5x = 25. > Divide both sides by 5: x = 5. > Check: 5 × 5 − 4 = 21.
+M Do not divide first. Undo the plus or minus first.
+U Finding how many games you can play after paying to get in.
+@m7_ineq
+I An inequality has many answers, not just one.
+J Find all the numbers that make it true.
+S Solve it like an equation. | If you multiply or divide by a negative number, flip the sign. | Test one number to check.
+X 2x + 1 < 9 > Subtract 1: 2x < 8. > Divide by 2: x < 4. > Test 3: 2 × 3 + 1 = 7, and 7 < 9. It works.
+X −3x ≥ 12 > Divide by −3 and flip the sign. > x ≤ −4. > Test −5: −3 × −5 = 15, and 15 ≥ 12. It works.
+M Flip only when you multiply or divide by a negative. Do not flip when you add or subtract.
+U Staying under a budget.
+@m7_circle
+I Circumference is the distance around a circle. Area is the space inside.
+J Find the distance around or the area. Use 3.14 for π.
+S Find the radius. If you have the diameter, cut it in half. | Around: 2 × 3.14 × radius. | Inside: 3.14 × radius × radius.
+X Radius 3 cm. How far around? > 2 × 3.14 × 3 = 18.84. > 18.84 cm.
+X Radius 4 cm. What is the area? > 4 × 4 = 16. > 3.14 × 16 = 50.24. > 50.24 square cm.
+M Check if you were given the radius or the diameter.
+U Pizza sizes and round tables.
+@m7_angles
+I Some angle pairs always fit a rule.
+J Find the missing angle.
+S Complementary: the two add to 90°. | Supplementary: the two add to 180°. | Vertical (across from each other): the two are equal.
+X What is the complement of 25°? > They add to 90. > 90 − 25 = 65. > 65°.
+X What is the supplement of 110°? > They add to 180. > 180 − 110 = 70. > 70°.
+M C is for corner (90). S is for straight (180).
+U Building, and cutting picture frames.
+@m7_prob
+I Probability tells how likely something is, from 0 (never) to 1 (always).
+J Write the chance as a fraction.
+S Count all the things that could happen. That is the bottom. | Count the ones you want. That is the top. | Make the fraction simpler.
+X A bag has 2 red and 6 blue marbles. What is the chance of red? > All: 2 + 6 = 8. > Red: 2. > 2/8 = 1/4.
+X Roll a die. What is the chance of more than 4? > All: 6. > More than 4: 5 and 6. That is 2. > 2/6 = 1/3.
+M The bottom counts everything, even the ones you want.
+U Weather, games and raffles.
+@m7_like
+I Like terms are the same kind of thing. You can add 3 apples and 2 apples, but not 3 apples and 2 books.
+J Put the same kinds together and make it shorter.
+S Find the terms with x. Add or subtract their numbers. | Find the plain numbers. Add or subtract them. | Write both parts.
+X 4x + 5 + 2x + 1 > x terms: 4x + 2x = 6x. > Numbers: 5 + 1 = 6. > 6x + 6.
+X 7x − 3 − 5x + 8 > x terms: 7x − 5x = 2x. > Numbers: −3 + 8 = 5. > 2x + 5.
+M Keep the sign in front of each term with it.
+U Adding up orders: 4 tacos and 2 tacos is 6 tacos.
+@m8_exprules
+I When the big numbers match, you work only with the small ones.
+J Make it into one short answer.
+S Multiplying: add the exponents. | Dividing: subtract them. | A power of a power: multiply them. | A negative exponent means 1 over that power.
+X x^4 · x^3 > Multiplying, so add: 4 + 3 = 7. > x^7.
+X (x^2)^5 > A power of a power, so multiply: 2 × 5 = 10. > x^10.
+M x^4 · x^3 is not x^12. You add when you multiply.
+U Science and computer work with very big numbers.
+@m8_sci
+I Scientific notation is a short way to write very big or very small numbers.
+J Write the number the short way.
+S Put the point after the first digit that is not 0. | Count how many places you moved it. | Big number: the exponent is positive. Small number: it is negative.
+X 53,000 > Put the point after the 5: 5.3. > You moved 4 places, and it is a big number. > 5.3 × 10^4.
+X 0.0071 > Put the point after the 7: 7.1. > You moved 3 places, and it is a small number. > 7.1 × 10^−3.
+M The first part must be at least 1 and less than 10.
+U Distances in space and the size of germs.
+@m8_roots
+I A square root undoes squaring. It asks, "What times itself makes this?"
+J Find the root.
+S Square root: find a number that times itself makes it. | Cube root: find a number used 3 times. | If it does not come out even, find the two whole numbers it sits between.
+X √64 > What times itself is 64? > 8 × 8 = 64. > √64 = 8.
+X √20 is between which whole numbers? > 4 × 4 = 16 and 5 × 5 = 25. > 20 is between 16 and 25. > √20 is between 4 and 5.
+M √64 is not 32. Do not cut it in half.
+U Finding the side of a square room from its area.
+@m8_eq
+I When x is on both sides, bring the x terms together first.
+J Find x.
+S Subtract the smaller x term from both sides. | Move the plain number to the other side. | Divide. | Check your answer in both sides.
+X 6x + 1 = 4x + 9 > Subtract 4x: 2x + 1 = 9. > Subtract 1: 2x = 8. > Divide by 2: x = 4.
+X 3x + 10 = 5x > Subtract 3x: 10 = 2x. > Divide by 2: x = 5.
+M Do each step to both sides.
+U Finding when two phone plans cost the same.
+@m8_slope
+I Slope tells how steep a line is.
+J Find the slope between two points.
+S Subtract the y numbers. That is the rise. | Subtract the x numbers in the same order. That is the run. | Divide rise by run.
+X (1, 1) and (3, 7) > Rise: 7 − 1 = 6. > Run: 3 − 1 = 2. > 6 ÷ 2 = 3.
+X (0, 5) and (4, 3) > Rise: 3 − 5 = −2. > Run: 4 − 0 = 4. > −2 ÷ 4 = −1/2. The line goes down.
+M Rise (y) goes on top.
+U Ramps, roofs and hills.
+@m8_pyth
+I In a triangle with a square corner, the two short sides tell you the long side.
+J Find the missing side.
+S Find the longest side. It is across from the square corner. | Missing the longest side: square both short sides, add, then take the root. | Missing a short side: square the longest, subtract, then take the root.
+X Short sides 3 and 4 > 3 × 3 = 9 and 4 × 4 = 16. > 9 + 16 = 25. > √25 = 5. The long side is 5.
+X Long side 13, short side 5 > 13 × 13 = 169 and 5 × 5 = 25. > 169 − 25 = 144. > √144 = 12.
+M Add to find the longest side. Subtract to find a short one.
+U Finding how long a ladder must be.
+@m8_sys
+I Two equations share the same x and y. Find the one pair that works in both.
+J Find (x, y).
+S Add the equations to make one letter disappear. | Solve for the letter that is left. | Put it back in to find the other letter. | Check both equations.
+X x + y = 9 and x − y = 1 > Add them: 2x = 10, so x = 5. > Put it back: 5 + y = 9, so y = 4. > (5, 4). Check: 5 − 4 = 1.
+X x + y = 6 and x − y = −2 > Add them: 2x = 4, so x = 2. > 2 + y = 6, so y = 4. > (2, 4).
+M The answer must work in both equations, not just one.
+U Finding two prices when you know two totals.
+@m8_func
+I A function is like a machine. Each number you put in gives exactly one number out.
+J Find the output, or find the set that breaks the rule.
+S To find f(3), put 3 in place of x and do the math. | To check a set, look for the same x with two different y values. That is not a function.
+X f(x) = 3x − 2. What is f(4)? > Put in 4: 3 × 4 − 2. > 12 − 2 = 10.
+X Is (1, 5), (2, 6), (1, 7) a function? > x = 1 is there two times. > It gives 5 and also 7. > No, it is not a function.
+M Two different x values may share the same y. That is fine.
+U A vending machine: one button gives one snack.
+@m8_vol
+I Find the area of the round bottom, then see how the shape grows from it.
+J Find the volume. Leave π in the answer.
+S Square the radius. | Cylinder: times the height. | Cone: times the height, then divide by 3. | Sphere: radius × radius × radius × 4/3.
+X A cylinder with radius 2 and height 6 > 2 × 2 = 4. > 4 × 6 = 24. > 24π cubic units.
+X A cone with radius 3 and height 4 > 3 × 3 = 9. > 9 × 4 = 36, and 36 ÷ 3 = 12. > 12π cubic units.
+M A cone holds one third of a cylinder the same size.
+U Cans, ice cream cones and balls.
+@m8_trans
+I You can slide, flip or turn a point. Each move has a rule.
+J Find where the point lands.
+S Find the kind of move. | Slide: add to x and y. | Flip over the x-axis: change the sign of y. Flip over the y-axis: change the sign of x. | Turn 180°: change both signs.
+X Flip (4, 3) over the x-axis. > The x-axis goes side to side, so up and down changes. > (4, −3).
+X Slide (2, 5) right 3 and down 1. > x: 2 + 3 = 5. > y: 5 − 1 = 4. > (5, 4).
+M Flipping over the x-axis changes y, not x.
+U Video games and design.
+@m9_lin
+I Clear the ( ) first. Then undo one thing at a time.
+J Find x.
+S Multiply to clear the ( ). | Put plain numbers together. | Undo the plus or minus. | Divide. Then check.
+X 3(x + 2) = 21 > 3x + 6 = 21. > Subtract 6: 3x = 15. > Divide by 3: x = 5.
+X 2(x − 4) + 5 = 11 > 2x − 8 + 5 = 11, so 2x − 3 = 11. > Add 3: 2x = 14. > x = 7.
+M Multiply everything inside the ( ), not just the first part.
+U Finding hours worked when a fee is added.
+@m9_slopeint
+I In y = mx + b, m tells how steep the line is and b tells where it starts on the y-axis.
+J Find the slope, the starting point or the equation.
+S m is the number next to x. | b is the number by itself. | Given two points: find the slope, then put one point in to find b.
+X y = 3x − 5 > The number next to x is 3. The slope is 3. > The number by itself is −5. The line crosses the y-axis at −5.
+X Through (1, 4) and (2, 6) > Slope: (6 − 4) ÷ (2 − 1) = 2. > 4 = 2 × 1 + b, so b = 2. > y = 2x + 2.
+M Keep the minus sign with the number.
+U A starting fee plus a price for each mile.
+@m9_sys
+I Make one letter cancel, and the problem gets easy.
+J Find (x, y).
+S Multiply an equation so one letter has opposite numbers. | Add the equations. | Solve for the letter that is left. | Put it back to find the other.
+X 2x + y = 8 and x − y = 1 > The y terms are already opposites. Add: 3x = 9. > x = 3. > 3 − y = 1, so y = 2. The answer is (3, 2).
+X x + 2y = 7 and 3x − 2y = 5 > Add: 4x = 12. > x = 3. > 3 + 2y = 7, so y = 2. The answer is (3, 2).
+M When you multiply an equation, multiply every part of it.
+U Finding the price of one adult and one child ticket.
+@m9_ineq
+I Solve it like an equation, and watch for a negative.
+J Find all the x values that work.
+S Move the x terms to one side. | Move the numbers to the other side. | Divide. Flip the sign if you divide by a negative. | Test a number.
+X 5x − 2 > 3x + 6 > Subtract 3x: 2x − 2 > 6. > Add 2: 2x > 8. > x > 4.
+X 2x + 9 ≤ 4x + 1 > Subtract 4x: −2x + 9 ≤ 1. > Subtract 9: −2x ≤ −8. > Divide by −2 and flip: x ≥ 4.
+M Forgetting to flip gives the exact opposite answer.
+U Finding how many sales you need to reach a goal.
+@m9_poly
+I Every part of the first ( ) multiplies every part of the second ( ).
+J Multiply and make it shorter.
+S First: multiply the first terms. | Outer: multiply the outside terms. | Inner: multiply the inside terms. | Last: multiply the last terms. Then put the x terms together.
+X (x + 2)(x + 5) > x·x = x^2. > Outer 5x and inner 2x make 7x. > Last: 2 × 5 = 10. So x^2 + 7x + 10.
+X (x − 3)(x + 4) > x·x = x^2. > 4x and −3x make x. > −3 × 4 = −12. So x^2 + x − 12.
+M Do not skip the middle. (x + 2)(x + 5) is not x^2 + 10.
+U Finding the area when both sides of a yard grow.
+@m9_factor
+I Factoring is multiplying backward. You look for the two parts that were multiplied.
+J Write it as two ( ).
+S Look at the last number. List pairs that multiply to it. | Find the pair that adds to the middle number. | Put the pair into (x + _)(x + _). | Check by multiplying.
+X x^2 + 5x + 6 > Pairs that make 6: 1 and 6, 2 and 3. > 2 + 3 = 5. > (x + 2)(x + 3).
+X x^2 − 2x − 15 > Pairs that make −15: 3 and −5. > 3 + (−5) = −2. > (x + 3)(x − 5).
+M Check the signs. Both the multiplying and the adding must work.
+U Finding the sides of a space from its area.
+@m9_quad
+I If two things multiply to 0, one of them has to be 0.
+J Find both x values.
+S Make one side 0. | Factor. | Set each ( ) equal to 0. | Solve both.
+X x^2 − 5x + 6 = 0 > (x − 2)(x − 3) = 0. > x − 2 = 0 gives x = 2. > x − 3 = 0 gives x = 3.
+X x^2 − 16 = 0 > (x − 4)(x + 4) = 0. > x = 4 or x = −4.
+M The sign flips. (x − 2) gives x = 2, not −2.
+U Finding when a thrown ball hits the ground.
+@m9_func
+I f(x) is a rule. Put a number in and the rule gives you a number back.
+J Find the output.
+S Put the number in ( ) everywhere you see x. | Do the exponent first. | Multiply. | Add or subtract.
+X f(x) = x^2 + 2x. What is f(3)? > 3^2 + 2 × 3. > 9 + 6 = 15.
+X f(x) = 2x^2 − 1. What is f(−2)? > (−2)^2 = 4. > 2 × 4 = 8. > 8 − 1 = 7.
+M A negative number squared is positive: (−2)^2 = 4.
+U Finding cost from the number of items.
+@m9_growth
+I Some patterns add the same amount. Others multiply by the same amount.
+J Find the next number, or name the pattern.
+S Subtract neighbors. Same answer each time? It is linear. | Divide neighbors. Same answer each time? It is exponential. | Use the rule on the last number.
+X 3, 7, 11, 15, ... > Each one is 4 more. It is linear. > 15 + 4 = 19.
+X 2, 6, 18, 54, ... > Each one is 3 times bigger. It is exponential. > 54 × 3 = 162.
+M Check more than one pair of neighbors.
+U Saving $4 a week, or a video that keeps getting shared.
+@m10_tri
+I The three corners of any triangle always add up to 180°.
+J Find the missing angle.
+S Add the angles you know. | Subtract from 180. | For an outside angle: add the two inside angles that do not touch it.
+X Angles 60° and 45° > 60 + 45 = 105. > 180 − 105 = 75. > 75°.
+X Outside angle, with far angles 40° and 85° > Add them: 40 + 85 = 125. > 125°.
+M For an outside angle, add. Do not subtract from 180.
+U Roof frames and bridges.
+@m10_par
+I When a line crosses two parallel lines, it makes the same angles at both places.
+J Find the matching angle.
+S Corresponding (same spot at each crossing): equal. | Alternate interior (inside, on opposite sides): equal. | Same-side interior (inside, on the same side): they add to 180°.
+X One angle is 70°. What is its alternate interior angle? > Alternate interior angles are equal. > 70°.
+X One angle is 70°. What is its same-side interior angle? > They add to 180. > 180 − 70 = 110. > 110°.
+M There are only two sizes of angle. A small one plus a big one makes 180°.
+U Streets crossing, and stair rails.
+@m10_sim
+I Similar shapes look the same but can be a different size.
+J Find the missing side.
+S Match a side you know on both triangles. | Divide the new one by the old one. That is the scale factor. | Multiply the other old side by it.
+X Sides 3, 4, 5. The new shortest side is 6. > 6 ÷ 3 = 2. The scale factor is 2. > The side matching 5 is 5 × 2 = 10.
+X Sides 5, 7, 9. The new shortest side is 15. > 15 ÷ 5 = 3. > The side matching 7 is 7 × 3 = 21.
+M Multiply by the scale factor. Do not add.
+U Maps, models and photo sizes.
+@m10_special
+I Two triangles come up so often that their sides follow a pattern.
+J Find the missing side.
+S 45-45-90: long side = leg × √2. | 30-60-90: longest side = short leg × 2. | 30-60-90: other leg = short leg × √3.
+X 45-45-90 with a leg of 6 > Long side = 6 × √2. > 6√2.
+X 30-60-90 with a short leg of 5 > Longest side = 5 × 2 = 10. > Other leg = 5√3.
+M Find out which triangle it is first. √2 goes with 45. √3 goes with 60.
+U Cutting a square corner to corner.
+@m10_trig
+I Sine, cosine and tangent are three ways to compare two sides of a right triangle.
+J Pick the fraction for sin, cos or tan.
+S Find the angle. Name the sides: opposite (across), adjacent (next to), hypotenuse (longest). | SOH: sin = opposite/hypotenuse. | CAH: cos = adjacent/hypotenuse. | TOA: tan = opposite/adjacent.
+X Opposite 6, adjacent 8, hypotenuse 10. What is sin A? > sin = opposite/hypotenuse. > 6/10 = 3/5.
+X The same triangle. What is tan A? > tan = opposite/adjacent. > 6/8 = 3/4.
+M Opposite and adjacent switch if you use the other angle.
+U Finding how tall a tree is from its shadow.
+@m10_arc
+I An arc is part of the edge. A sector is a slice. Both are a fraction of the whole circle.
+J Find the length of the arc or the area of the slice.
+S What part of the circle is it? Angle ÷ 360. | Arc: that part × 2πr. | Sector: that part × πr^2.
+X Radius 4, angle 90°. How long is the arc? > 90 ÷ 360 = 1/4. > 2 × π × 4 = 8π. > 1/4 of 8π is 2π.
+X Radius 6, angle 120°. What is the slice area? > 120 ÷ 360 = 1/3. > π × 6 × 6 = 36π. > 1/3 of 36π is 12π.
+M Edge uses 2πr. Inside uses πr^2.
+U The crust and the size of a pizza slice.
+@m10_vol
+I Volume is the area of the bottom times the height. Pointed shapes hold one third of that.
+J Find the volume.
+S Find the area of the bottom. | Multiply by the height. | Pyramid or cone: divide by 3.
+X A cylinder with diameter 6 and height 5 > Radius is half: 3. > 3 × 3 = 9, so the bottom is 9π. > 9 × 5 = 45. The volume is 45π.
+X A pyramid with a square bottom 6 by 6 and height 4 > Bottom: 6 × 6 = 36. > 36 × 4 = 144. > 144 ÷ 3 = 48 cubic units.
+M If you are given the diameter, cut it in half first.
+U Tanks, tents and packages.
+@m10_dist
+I The midpoint is the spot halfway between two points. Distance is how far apart they are.
+J Find the midpoint or the distance.
+S Midpoint: add the x values and cut in half. Do the same for y. | Distance: find how far apart the x values are, and the y values. | Square both, add, take the root.
+X Midpoint of (2, 4) and (8, 10) > x: (2 + 8) ÷ 2 = 5. > y: (4 + 10) ÷ 2 = 7. > (5, 7).
+X Distance from (1, 1) to (4, 5) > x is 3 apart. y is 4 apart. > 9 + 16 = 25. > √25 = 5.
+M Midpoint adds. Distance subtracts.
+U Meeting a friend halfway.
+@m10_dil
+I A dilation makes a shape bigger or smaller. A reflection flips it.
+J Find where the point lands.
+S Dilation: multiply both numbers by the scale factor. | Flip over y = x: trade the two numbers. | Flip over y = −x: trade them and change both signs.
+X Dilate (3, −2) by 4. > 3 × 4 = 12. > −2 × 4 = −8. > (12, −8).
+X Reflect (5, 1) over y = x. > Trade the numbers. > (1, 5).
+M A dilation multiplies both numbers, not just one.
+U Zooming in on a photo.
+@m10_circle
+I The equation of a circle tells you where its center is and how big it is.
+J Find the center or the radius.
+S Center: look inside each ( ) and flip the sign. | Radius: take the square root of the number on the right.
+X (x − 2)^2 + (y + 5)^2 = 9 > Flip the signs: 2 and −5. The center is (2, −5). > √9 = 3. The radius is 3.
+X (x + 1)^2 + (y − 4)^2 = 49 > Flip the signs: the center is (−1, 4). > √49 = 7. The radius is 7.
+M The number on the right is the radius squared, not the radius.
+U Finding how far a cell tower or sprinkler reaches.
+@m11_disc
+I The discriminant is a quick test. It tells how many answers a quadratic has before you solve it.
+J Count the real answers, or solve with the formula.
+S Find a, b and c. | Work out b^2 − 4ac. | Positive: two answers. Zero: one. Negative: no real answers. | To solve: x = (−b ± √(b^2 − 4ac)) ÷ 2a.
+X x^2 + 3x + 1 = 0. How many real answers? > a = 1, b = 3, c = 1. > 3^2 − 4 × 1 × 1 = 9 − 4 = 5. > 5 is positive, so there are two.
+X x^2 + 2x + 5 = 0. How many real answers? > 2^2 − 4 × 1 × 5 = 4 − 20 = −16. > It is negative, so there are no real answers.
+M Keep the minus signs. If c is negative, −4ac becomes positive.
+U Knowing if a ball will ever reach a certain height.
+@m11_cx
+I The letter i stands for the square root of −1. So i times i is −1.
+J Make it into one short answer.
+S Multiply every part by every part. | Change i^2 to −1. | Put the plain numbers together and the i terms together. | For i to a big power: divide by 4 and use the remainder.
+X (2 + i)(3 + i) > 6 + 2i + 3i + i^2. > i^2 is −1, so 6 − 1 = 5. > 2i + 3i = 5i. The answer is 5 + 5i.
+X i^10 > 10 ÷ 4 leaves 2. > i^2 = −1. > i^10 = −1.
+M i^2 is −1, not 1.
+U Electrical work and sound design.
+@m11_rad
+I A fraction exponent means take a root and then a power.
+J Find the value, or make the root simpler.
+S To simplify a root: find the biggest perfect square inside and pull it out. | For a fraction exponent: the bottom is the root. | The top is the power.
+X √48 > 48 = 16 × 3, and 16 is a perfect square. > √16 = 4. > 4√3.
+X 27^(2/3) > The bottom is 3: the cube root of 27 is 3. > The top is 2: 3 × 3 = 9. > 9.
+M 27^(2/3) does not mean 27 × 2/3.
+U Finding lengths in building and design.
+@m11_expo
+I Something that grows or shrinks by the same percent each time follows y = a times b to the x.
+J Decide if it grows or shrinks, and by what percent.
+S Find b, the number with the exponent. | More than 1: it grows. Less than 1: it shrinks. | How far is b from 1? Write that as a percent.
+X y = 300(1.06)^x > 1.06 is more than 1, so it grows. > 1.06 − 1 = 0.06. > It grows 6% each step.
+X y = 900(0.85)^x > 0.85 is less than 1, so it shrinks. > 1 − 0.85 = 0.15. > It shrinks 15% each step.
+M 0.85 does not mean it shrinks 85%. It means 85% is left.
+U Savings growing, or a car losing value.
+@m11_log
+I A log asks one question: "What power do I need?"
+J Find the power, or combine the logs.
+S Read log base 2 of 8 as "2 to what power is 8?" | Adding logs: multiply the numbers inside. | Subtracting logs: divide them.
+X log base 5 of 25 > 5 to what power is 25? > 5^2 = 25. > The answer is 2.
+X log 3 + log 4 (same base) > Adding logs means multiply inside. > 3 × 4 = 12. > log 12.
+M Adding logs does not add the numbers inside.
+U Measuring earthquakes and loudness.
+@m11_comp
+I Two machines in a row: what comes out of the first goes into the second. An inverse runs the machine backward.
+J Find the final output, or the backward rule.
+S f(g(x)): start with g, the inside one. | Put that answer into f. | Inverse: trade x and y, then solve for y.
+X f(x) = 2x, g(x) = x + 3. What is f(g(4))? > Inside first: g(4) = 4 + 3 = 7. > f(7) = 2 × 7 = 14.
+X Inverse of f(x) = 5x + 2 > Trade: x = 5y + 2. > Subtract 2, then divide by 5. > (x − 2)/5.
+M Work from the inside out.
+U Using a coupon, then adding tax.
+@m11_rem
+I You can find a remainder without doing the long division.
+J Find what is left over.
+S Look at what you divide by: (x − a). | Flip the sign to get a. | Put a in for x and work it out. That is the remainder.
+X x^2 + 3x + 4 divided by (x − 2) > Use x = 2. > 4 + 6 + 4 = 14. > The remainder is 14.
+X x^2 − 5 divided by (x + 3) > Use x = −3. > 9 − 5 = 4. > The remainder is 4.
+M For (x + 3), use −3.
+U Checking codes for errors.
+@m11_seq
+I A sequence follows a rule. It adds the same amount or multiplies by the same amount.
+J Find the term it asks for.
+S Find the rule: add or multiply? | You take one fewer step than the term number. | Add: first + steps × amount. Multiply: first × amount used that many times.
+X 4, 9, 14, ... Find term 10. > The rule is add 5. > Term 10 is 9 steps away. > 4 + 9 × 5 = 49.
+X 3, 6, 12, ... Find term 6. > The rule is multiply by 2. > Term 6 is 5 steps away. > 3 × 32 = 96.
+M Term 10 is 9 steps from the start, not 10.
+U Counting seats in rows of a theater.
+@m11_rat
+I You can cancel something that is multiplied on both the top and the bottom.
+J Make the fraction shorter.
+S Factor the top. | Find a part that matches the bottom. | Cancel it. | Write what is left.
+X (x^2 + 5x + 6) ÷ (x + 2) > The top is (x + 2)(x + 3). > Cancel (x + 2). > x + 3.
+X (x^2 − 16) ÷ (x − 4) > The top is (x − 4)(x + 4). > Cancel (x − 4). > x + 4.
+M Cancel whole ( ) parts only. Do not cross out single x's.
+U Making long formulas shorter.
+@m12_rad
+I Degrees and radians are two ways to measure a turn. Half a turn is 180° or π radians.
+J Change one to the other.
+S Degrees to radians: multiply by π/180 and simplify. | Radians to degrees: put 180 in place of π and work it out.
+X 90° to radians > 90/180 = 1/2. > π/2.
+X 2π/3 to degrees > Put 180 in place of π: 2 × 180 ÷ 3. > 360 ÷ 3 = 120. > 120°.
+M A full circle is 2π, not π.
+U Programming motors and game art.
+@m12_unit
+I On a circle with radius 1, cos is how far across you are and sin is how far up you are.
+J Find the exact value.
+S Find which quarter of the circle the angle is in. | Find the angle to the nearest side-to-side line. That is the reference angle. | Use the values for 30°, 45° and 60°. | Pick the sign: right or up is +, left or down is −.
+X sin 150° > It is in the top left. > 180 − 150 = 30, so use sin 30° = 1/2. > Up is positive: 1/2.
+X cos 180° > You are all the way to the left. > Left is negative. > cos 180° = −1.
+M cos is across. sin is up.
+U Sound waves and anything that spins.
+@m12_count
+I Ask one question first: does the order matter?
+J Count how many ways it can be done.
+S Different jobs or places? Order matters. Multiply, going down by 1 each time. | Just a group? Order does not matter. Do the same, then divide by the ways to mix up the group.
+X 5 runners. How many ways to give 1st and 2nd? > Order matters. > 5 choices, then 4. > 5 × 4 = 20.
+X Pick 2 friends out of 5. > Order does not matter. > 5 × 4 = 20. Each pair was counted 2 times. > 20 ÷ 2 = 10.
+M "Choose a group" means divide at the end.
+U Teams, passwords and schedules.
+@m12_prob
+I "And" means both happen. "Or" means at least one happens.
+J Find the chance.
+S "And," when one does not change the other: multiply. | "Or": add the chances, then subtract the part you counted twice.
+X Two coins. What is the chance of heads and heads? > Both, so multiply. > 1/2 × 1/2 = 1/4.
+X P(A) = 0.5, P(B) = 0.4, both = 0.2. What is A or B? > 0.5 + 0.4 = 0.9. > Take away the overlap: 0.9 − 0.2 = 0.7.
+M For "or," do not forget to take away the overlap.
+U Insurance, games and planning.
+@m12_z
+I A z-score tells how far a number is from the average, counted in standard deviations.
+J Find the z-score, or the percent in a range.
+S Subtract the mean. | Divide by the standard deviation. | For percent: within 1 is about 68%, within 2 is about 95%, within 3 is about 99.7%.
+X Mean 50, SD 10, score 70 > 70 − 50 = 20. > 20 ÷ 10 = 2. > z = 2.
+X Mean 100, SD 15. What percent is between 85 and 115? > 85 and 115 are each 15 away. That is 1 SD. > About 68%.
+M A score below the mean has a negative z-score.
+U Comparing scores from two different tests.
+@m12_interest
+I Compound interest means you earn money on your money, and then on that money too.
+J Find about how much is in the account.
+S Write the rate as a decimal. | Divide it by how many times a year it is added. Add 1. | Raise that to the number of times it is added in all. | Multiply by the starting amount.
+X $1,000 at 10%, once a year, for 2 years > 1 + 0.10 = 1.10. > 1.10 × 1.10 = 1.21. > 1,000 × 1.21 = $1,210.
+X $500 at 4%, once a year, for 2 years > 1.04 × 1.04 = 1.0816. > 500 × 1.0816 = $540.80.
+M 4% is 0.04, not 0.4.
+U Savings accounts, and credit card debt.
+@m12_expeq
+I When x is up in the exponent, make the big numbers match or turn the problem into a log.
+J Find x.
+S Write both sides with the same big number. | Set the small numbers equal. | Solve for x. | For a log: log base b of x = k means x = b^k.
+X 2^(x + 1) = 16 > 16 = 2^4. > The big numbers match, so x + 1 = 4. > x = 3.
+X log base 5 of x = 2 > Turn it around: x = 5^2. > x = 25.
+M You can set the exponents equal only when the big numbers match.
+U Finding how long it takes for savings to double.
+@m12_series
+I A series is the sum of a list that follows a rule.
+J Add up all the terms the fast way.
+S Adding the same amount each time: (first + last) × how many ÷ 2. | Multiplying each time: first × (1 − r^n) ÷ (1 − r). r is the multiplier and n is how many.
+X 2 + 4 + 6 + ... + 20 (10 terms) > First + last: 2 + 20 = 22. > 22 × 10 ÷ 2 = 110.
+X 1 + 2 + 4 + 8 + 16 > r = 2 and n = 5. 2^5 = 32. > (1 − 32) ÷ (1 − 2) = −31 ÷ −1 = 31.
+M Count the terms with care. It is easy to be off by one.
+U Adding up payments over many months.
+@m12_vec
+I A vector is an arrow. It tells how far and in what direction.
+J Find the length, or add or stretch the arrows.
+S Length: square both parts, add, take the root. | Adding: add the first parts, then the second parts. | A number in front: multiply both parts by it.
+X Length of ⟨6, 8⟩ > 6 × 6 = 36 and 8 × 8 = 64. > 36 + 64 = 100. > √100 = 10.
+X ⟨2, 3⟩ + ⟨5, −1⟩ > 2 + 5 = 7. > 3 + (−1) = 2. > ⟨7, 2⟩.
+M Do not add the two parts to get the length.
+U Wind, planes and video games.

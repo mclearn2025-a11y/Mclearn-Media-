@@ -1,0 +1,480 @@
+@mk_count
+I Counting tells how many things there are.
+J Count the pictures. Pick the number that tells how many.
+S Touch the first thing and say 1. | Touch the next thing and say the next number. | Stop when you have touched them all. | The last number you said is the answer.
+X 🍎🍎🍎🍎🍎 How many apples? > Touch and say 1, 2, 3, 4, 5. > The last number is 5. > There are 5 apples.
+X ⭐⭐⭐⭐⭐ ⭐⭐ How many stars? > Count the first group: 1, 2, 3, 4, 5. > Keep going: 6, 7. > There are 7 stars.
+M Do not skip one, and do not count the same one two times.
+U Counting plates for dinner or toys in a box.
+@mk_order
+I Numbers come in an order that never changes.
+J Find the number that comes next, before or after.
+S Say the numbers you see out loud. | "After" means one more. | "Before" means one less. | When you count by tens, add 10 each time.
+X What comes right after 8? > Count: 7, 8, 9. > You say 9 after 8. > The answer is 9.
+X What comes right before 5? > Count: 3, 4, 5. > You say 4 just before 5. > The answer is 4.
+M "Before" is the smaller number. "After" is the bigger number.
+U Finding a page in a book or a house on a street.
+@mk_compare
+I Some numbers are bigger than others. You say the bigger number later when you count.
+J Look at two numbers. Pick the one the question asks for: more or less.
+S Read the question. Does it want more or less? | Count from 1. | The number you say last is more. | The number you say first is less.
+X Which is greater, 6 or 2? > Greater means more. > When you count, you say 2 first and 6 later. > 6 is greater.
+X Which is less, 5 or 9? > Less means the smaller one. > You say 5 before 9. > 5 is less.
+M Read the word in the question two times. "Greater" and "less" ask for different numbers.
+U Seeing who has more grapes.
+@mk_add
+I Adding means putting groups together.
+J Put the two groups together and tell how many in all.
+S Count the first group. | Keep counting with the second group. | The last number you say is the answer.
+X 4 + 2 = ? > Start at 4. > Count 2 more: 5, 6. > 4 + 2 = 6.
+X Leo has 3 balls. He gets 4 more. How many now? > Start at 3. > Count 4 more: 4, 5, 6, 7. > 3 + 4 = 7 balls.
+M Do not count the first number again. Start with the number after it.
+U Putting two piles of blocks together.
+@mk_sub
+I Subtracting means taking some away.
+J Start with all of them, take some away, and tell how many are left.
+S Start with the big number. | Take away the number that goes away. | Count what is left.
+X 7 − 2 = ? > Start at 7. > Count back 2: 6, 5. > 7 − 2 = 5.
+X Mia has 6 cookies. She eats 4. How many are left? > Start with 6. > Take away 4: 5, 4, 3, 2. > 6 − 4 = 2 cookies.
+M The answer should be smaller than the number you started with.
+U Knowing how many crackers are left after a snack.
+@mk_ten
+I Ten is a special number. Two numbers can fit together to make 10.
+J Find how many more you need to get to 10.
+S Look at the number you have. | Count up until you say 10. | The number of steps you counted is the answer.
+X 6 and how many more make 10? > Start at 6. > Count up: 7, 8, 9, 10. That is 4 steps. > 6 + 4 = 10.
+X 9 and how many more make 10? > Start at 9. > Count up: 10. That is 1 step. > 9 + 1 = 10.
+M Count the steps, not the number you started on.
+U Your ten fingers. If 7 are up, 3 are down.
+@mk_teen
+I The numbers from 11 to 19 are one group of ten and some more.
+J Split the number into 10 and the extra ones, or put them together.
+S Make one group of 10. | Count the ones that are left over. | Say "ten and" the extra ones.
+X 15 is 10 and how many more? > Take out one group of 10. > 5 are left. > 15 = 10 + 5.
+X 10 + 2 = ? > Start at 10. > Count 2 more: 11, 12. > 10 + 2 = 12.
+M The 1 in 15 means one ten. It does not mean just one.
+U Counting a box of 10 crayons and a few loose ones.
+@mk_shapes
+I Shapes have names. You can tell a shape by its sides and corners.
+J Look at the shape or the thing, and pick its name.
+S Is it flat, like a drawing, or solid, like a box? | Count the straight sides. | Count the corners. | Match them to a name.
+X A shape has 3 straight sides. What is it? > Count the sides: 1, 2, 3. > A shape with 3 sides is a triangle.
+X What shape is a can of soup? > It is solid. You can hold it. > The top and bottom are circles and the side is round. > It is a cylinder.
+M A square has 4 sides that are all the same. A long box shape is a rectangle.
+U Road signs, windows, balls and boxes.
+@m1_add20
+I Adding is faster when you make a ten first.
+J Add the two numbers and pick the total.
+S Look at the bigger number. | How many more does it need to make 10? Take that from the other number. | Add what is left to 10.
+X 8 + 6 = ? > 8 needs 2 more to make 10. Take 2 from the 6. > 10 and 4 are left. > 10 + 4 = 14, so 8 + 6 = 14.
+X 7 + 8 = ? > Use a double: 7 + 7 = 14. > 8 is one more than 7, so add one more. > 14 + 1 = 15.
+M When you take some from the other number, that number gets smaller.
+U Adding up points in a game.
+@m1_sub20
+I Subtracting can be turned into adding. Ask, "What do I add to get there?"
+J Find how many are left, or how far apart the two numbers are.
+S Start at the smaller number. | Count up to the bigger number. | The number of steps is the answer. | Check by adding.
+X 14 − 9 = ? > Start at 9. Count up to 14: 10, 11, 12, 13, 14. > That is 5 steps. > 14 − 9 = 5. Check: 9 + 5 = 14.
+X 12 − 4 = ? > Ask: 4 plus what makes 12? > 4 + 8 = 12. > 12 − 4 = 8.
+M Count the steps between the numbers. Do not count the number you start on.
+U Finding how many more days until a party.
+@m1_missing
+I The ? is a hidden number. Both sides of the = sign must be worth the same.
+J Find the number that belongs in place of the ?.
+S Read the whole number sentence. | Ask what is missing: a part or the total? | Count up or subtract to find it. | Put your answer in and check.
+X 5 + ? = 11 > Count up from 5 to 11: 6, 7, 8, 9, 10, 11. > That is 6 steps. > ? = 6. Check: 5 + 6 = 11.
+X 13 − ? = 9 > Ask: what do I take from 13 to get 9? > 13 − 9 = 4. > ? = 4. Check: 13 − 4 = 9.
+M Do not just add the numbers you see. Check that your answer makes the sentence true.
+U Finding out how many more dollars you need.
+@m1_tens
+I In a number like 47, each digit has its own job. The left digit counts tens. The right digit counts ones.
+J Tell how many tens or ones, or build the number from its tens and ones.
+S Look at the left digit. That is the tens. | Look at the right digit. That is the ones. | One ten is worth 10.
+X How many tens are in 58? > The left digit is 5. > 58 has 5 tens. (The 8 is the ones.)
+X 3 tens and 6 ones make what number? > 3 tens is 30. > 30 + 6 = 36.
+M 25 and 52 use the same digits but are not the same number. The place matters.
+U Counting ten-dollar bills and one-dollar bills.
+@m1_compare
+I To compare two numbers, look at the tens first.
+J Pick the sign that goes between the numbers: >, < or =.
+S Compare the tens. More tens means a bigger number. | If the tens are the same, compare the ones. | Point the open side of the sign at the bigger number.
+X 64 ? 38 > 6 tens is more than 3 tens. > 64 is bigger, so the open side faces 64. > 64 > 38.
+X 52 ? 57 > The tens are the same: 5 and 5. > Compare the ones: 2 is less than 7. > 52 < 57.
+M Do not start with the ones. In 41 and 29, the 9 is big, but 41 is still greater.
+U Seeing who scored more points.
+@m1_ten_more
+I Adding 10 or taking away 10 changes only the tens digit.
+J Find the number that is 10 more or 10 less.
+S Find the tens digit. It is on the left. | For 10 more, make it 1 bigger. For 10 less, make it 1 smaller. | Keep the ones digit the same.
+X What is 10 more than 45? > The tens digit is 4. Make it 5. > The ones digit stays 5. > The answer is 55.
+X What is 10 less than 72? > The tens digit is 7. Make it 6. > The ones digit stays 2. > The answer is 62.
+M Do not change the ones digit. 10 more than 45 is not 46.
+U Counting dimes. Each one adds 10 cents.
+@m1_add100
+I Add the ones to the ones and the tens to the tens.
+J Add the two numbers.
+S Add the ones. | If you get 10 or more, trade 10 ones for 1 ten. | Add the tens, with the new ten if you made one.
+X 42 + 5 = ? > Ones: 2 + 5 = 7. > Tens: there are still 4 tens. > 42 + 5 = 47.
+X 28 + 6 = ? > Ones: 8 + 6 = 14. That is 1 ten and 4 ones. > Tens: 2 + 1 = 3. > 28 + 6 = 34.
+M Do not forget the new ten.
+U Adding up money you have saved.
+@m1_time
+I The short hand tells the hour. The long hand tells the minutes.
+J Look at the clock and pick the time.
+S Find the short hand. It shows the hour. | Find the long hand. | Long hand on 12 means "o'clock" (:00). Long hand on 6 means "half past" (:30).
+X Short hand on 4, long hand on 12. > The hour is 4. > Long hand on 12 means :00. > It is 4:00.
+X Short hand between 8 and 9, long hand on 6. > The short hand has passed 8, so the hour is 8. > Long hand on 6 means :30. > It is 8:30.
+M At half past, the short hand sits between two numbers. Use the one it already passed.
+U Knowing when school starts.
+@m1_story
+I A story problem hides a number sentence in the words.
+J Read the story, decide to add or subtract, and find the number it asks for.
+S Read the story two times. | Are things joining? Add. Are things going away, or are you comparing? Subtract. | Write the number sentence. | Say the answer in a full sentence.
+X Sam had 7 cars. He got 5 more. How many now? > More cars are joining, so add. > 7 + 5 = 12. > Sam has 12 cars.
+X Ana has 13 shells. Ben has 8. How many more does Ana have? > "How many more" compares, so subtract. > 13 − 8 = 5. > Ana has 5 more shells.
+M "How many more" does not mean add. It means find how far apart the numbers are.
+U Sharing toys, snacks and money.
+@m2_add100
+I Add the ones, then the tens. Ten ones can be traded for one ten.
+J Add the numbers and type the total.
+S Add the ones. | If you get 10 or more, write the ones digit and carry 1 ten. | Add the tens, and add the 1 you carried.
+X 34 + 25 = ? > Ones: 4 + 5 = 9. > Tens: 3 + 2 = 5. > 34 + 25 = 59.
+X 57 + 36 = ? > Ones: 7 + 6 = 13. Write 3 and carry 1 ten. > Tens: 5 + 3 + 1 = 9. > 57 + 36 = 93.
+M Always add the 1 you carried.
+U Adding the prices of two things.
+@m2_sub100
+I Subtract the ones, then the tens. If you do not have enough ones, trade one ten for 10 ones.
+J Subtract and type how much is left.
+S Look at the ones. Is the top digit big enough? | If not, take 1 ten and turn it into 10 ones. | Subtract the ones, then the tens. | Check by adding.
+X 68 − 25 = ? > Ones: 8 − 5 = 3. > Tens: 6 − 2 = 4. > 68 − 25 = 43.
+X 53 − 28 = ? > 3 is less than 8, so trade: 53 is 4 tens and 13 ones. > Ones: 13 − 8 = 5. Tens: 4 − 2 = 2. > 53 − 28 = 25. Check: 25 + 28 = 53.
+M Do not flip the ones around. In 53 − 28, you cannot do 8 − 3.
+U Finding how much change you should have.
+@m2_place
+I Where a digit sits tells what it is worth.
+J Find the value of a digit, or break the number into its parts.
+S Name the places from the right: ones, tens, hundreds. | Find the place of the digit. | Multiply the digit by 1, 10 or 100.
+X What is the value of the 6 in 364? > The 6 is in the tens place. > 6 tens is 60. > Its value is 60.
+X Write 725 in expanded form. > 7 hundreds is 700. 2 tens is 20. 5 ones is 5. > 725 = 700 + 20 + 5.
+M The digit is 6, but its value is 60. "Value" means what it is worth.
+U Reading prices and house numbers.
+@m2_skip
+I Skip counting means adding the same amount again and again.
+J Find the number that comes next.
+S Look at two numbers next to each other. | How much bigger is the second one? That is your skip. | Add the skip to the last number.
+X 20, 30, 40, ... > From 20 to 30 is 10 more. > 40 + 10 = 50. > Next is 50.
+X 45, 50, 55, ... > From 45 to 50 is 5 more. > 55 + 5 = 60. > Next is 60.
+M Find the skip first. Do not just add 1.
+U Counting nickels by 5 and dimes by 10.
+@m2_add1000
+I Work one column at a time, from the ones to the hundreds.
+J Add or subtract and type the answer.
+S Line up the ones, tens and hundreds. | Do the ones, then the tens, then the hundreds. | Adding: carry when you get 10 or more. | Subtracting: trade when the top digit is too small.
+X 268 + 157 = ? > Ones: 8 + 7 = 15. Write 5, carry 1. > Tens: 6 + 5 + 1 = 12. Write 2, carry 1. > Hundreds: 2 + 1 + 1 = 4. The answer is 425.
+X 503 − 241 = ? > Ones: 3 − 1 = 2. > Tens: 0 is less than 4, so trade 1 hundred for 10 tens. 10 − 4 = 6. > Hundreds: 4 − 2 = 2. The answer is 262.
+M Read the sign first. Is it + or −?
+U Adding miles on a trip.
+@m2_evenodd
+I Even numbers can be put in pairs with none left over. Odd numbers have one left over.
+J Decide if the number is even or odd.
+S Look only at the last digit. | 0, 2, 4, 6 or 8 means even. | 1, 3, 5, 7 or 9 means odd.
+X Is 18 even or odd? > The last digit is 8. > 8 is even. > 18 is even: 9 + 9 = 18.
+X Is 23 even or odd? > The last digit is 3. > 3 is odd. > 23 is odd. Pairs leave 1 over.
+M In 23, the 2 does not matter. Only the last digit does.
+U Making two fair teams.
+@m2_money
+I Each coin is worth a set number of cents. Its size does not tell you.
+J Add up the coins and tell how many cents.
+S Remember: quarter 25¢, dime 10¢, nickel 5¢, penny 1¢. | Start with the coins worth the most. | Count on from there.
+X 2 quarters and 1 dime > Quarters: 25, 50. > Dime: 60. > That is 60¢.
+X 1 quarter, 2 nickels and 3 pennies > Quarter: 25. > Nickels: 30, 35. > Pennies: 36, 37, 38. That is 38¢.
+M Do not count the coins. Count what they are worth. A dime is smaller than a nickel but worth more.
+U Paying at a store.
+@m2_time5
+I Each number on the clock is 5 minutes for the long hand.
+J Read the clock to the nearest 5 minutes.
+S Find the hour: the last number the short hand passed. | Find the number the long hand points to. | Count by 5s to that number. | Write hour : minutes.
+X Long hand on 3, short hand just past 7 > The hour is 7. > Count by 5s: 5, 10, 15. > It is 7:15.
+X Long hand on 9, short hand almost at 6 > The short hand has not reached 6, so the hour is 5. > 9 × 5 = 45 minutes. > It is 5:45.
+M When the long hand is past 6, the short hand is close to the next hour. The hour is still the one it passed.
+U Catching a bus on time.
+@m2_arrays
+I Rows that are the same size can be added again and again.
+J Find how many there are in all the rows.
+S Count the rows. | Count how many are in one row. | Add that number once for each row.
+X 3 rows with 5 in each row > There are 3 rows. > Add 5 three times: 5 + 5 + 5 = 15. > There are 15.
+X 4 rows with 2 in each row > There are 4 rows. > Add 2 four times: 2 + 2 + 2 + 2 = 8. > There are 8.
+M Do not add the two numbers. 3 rows of 5 is 15, not 8.
+U Counting eggs in a carton.
+@m2_story
+I Some stories need one step. Some need two.
+J Find what the question asks for and type the number.
+S Read it two times. What do you need to find? | What happens first? Do that math. | What happens next? Use your first answer. | Ask: does my answer make sense?
+X Nia had 35 stickers. She got 28 more. How many now? > More are joining, so add. > 35 + 28 = 63. > Nia has 63 stickers.
+X A bus has 42 people. 15 get off and 8 get on. How many now? > First, some get off: 42 − 15 = 27. > Then some get on: 27 + 8 = 35. > There are 35 people.
+M Do not stop after the first step. Read the question again.
+U Keeping track of money you earn and spend.
+@m3_mult
+I Multiplying is a fast way to add equal groups.
+J Multiply the two numbers and type the answer.
+S Read a × b as "a groups of b." | Start from a fact you know. | Add or take away one group to get to yours.
+X 6 × 8 = ? > Think 5 × 8 = 40. > Add one more 8: 40 + 8 = 48. > 6 × 8 = 48.
+X 9 × 4 = ? > Think 10 × 4 = 40. > Take away one 4: 40 − 4 = 36. > 9 × 4 = 36.
+M 6 × 8 is not 6 + 8. It is 6 groups of 8.
+U Finding the cost of 4 tickets at the same price.
+@m3_div
+I Dividing splits a total into equal groups. It undoes multiplying.
+J Divide and type the answer.
+S Read a ÷ b as "how many groups of b are in a?" | Turn it around: b times what makes a? | Use the multiplication fact you know.
+X 24 ÷ 6 = ? > Ask: 6 times what makes 24? > 6 × 4 = 24. > 24 ÷ 6 = 4.
+X 45 ÷ 9 = ? > Ask: 9 times what makes 45? > 9 × 5 = 45. > 45 ÷ 9 = 5.
+M The order matters. 24 ÷ 6 is not the same as 6 ÷ 24.
+U Sharing 24 cookies with 6 people.
+@m3_story
+I Equal groups tell you to multiply or divide.
+J Decide which one the story needs, then find the number.
+S Do you know the number of groups and how many are in each? Multiply. | Do you know the total and need to share it? Divide. | Write the number sentence and solve it. | Say what your number counts.
+X 7 boxes hold 6 markers each. How many markers? > You know the groups and the size, so multiply. > 7 × 6 = 42. > There are 42 markers.
+X 32 cards are shared by 4 friends. How many each? > You know the total, so divide. > 32 ÷ 4 = 8. > Each friend gets 8 cards.
+M When you share, each person gets less than the total. If your number is bigger, check it.
+U Packing lunches or setting tables.
+@m3_twostep
+I Some problems have a hidden first question.
+J Do two steps in order and type the last answer.
+S Find what you must know first. | Do step 1 and write the answer. | Use it in step 2. | Check that you answered the real question.
+X 3 bags have 8 oranges each. 5 are eaten. How many are left? > Step 1: 3 × 8 = 24 oranges. > Step 2: 24 − 5 = 19. > 19 oranges are left.
+X 20 pens go in 4 equal cups. Then 6 more go in one cup. How many in that cup? > Step 1: 20 ÷ 4 = 5 in each cup. > Step 2: 5 + 6 = 11. > That cup has 11 pens.
+M The answer to step 1 is not the final answer.
+U Shopping, then paying with a coupon.
+@m3_round
+I Rounding gives a number that is close and easier to use.
+J Round to the place the question names.
+S Find the place you are rounding to. | Look at the digit just to its right. | 5 or more: round up. 4 or less: keep it. | Change the digits after it to 0.
+X Round 263 to the nearest 10. > The tens digit is 6. Look right: 3. > 3 is less than 5, so keep the 6. > 263 rounds to 260.
+X Round 471 to the nearest 100. > The hundreds digit is 4. Look right: 7. > 7 is 5 or more, so round up. > 471 rounds to 500.
+M Look at only one digit: the one just to the right.
+U Guessing about how much groceries will cost.
+@m3_tens
+I To multiply by 30, multiply by 3 and then by 10.
+J Multiply and type the answer.
+S Cover the zero. | Multiply the digits. | Put the zero back. That makes it 10 times as big.
+X 6 × 40 = ? > Cover the zero: 6 × 4 = 24. > Put it back: 240. > 6 × 40 = 240.
+X 5 × 80 = ? > Cover the zero: 5 × 8 = 40. > Put it back: 400. > 5 × 80 = 400.
+M 5 × 8 already ends in 0. You still put one more zero at the end.
+U Finding the cost of 6 shirts at $40 each.
+@m3_frac
+I A fraction tells about equal parts of one whole thing.
+J Look at the bar and pick the fraction that is shaded.
+S Count all the equal parts. That is the bottom number. | Count the shaded parts. That is the top number. | Write top/bottom.
+X A bar has 6 equal parts and 5 are shaded. > All the parts: 6. That goes on the bottom. > Shaded parts: 5. That goes on top. > 5/6 is shaded.
+X A pizza has 8 equal slices and 3 are gone. What fraction is gone? > All the slices: 8. > Slices gone: 3. > 3/8 is gone.
+M The bottom counts all the parts, not only the ones that are not shaded.
+U Cutting a pizza or a sandwich.
+@m3_fcompare
+I You can compare fractions when the top or the bottom numbers match.
+J Pick >, < or = to make it true.
+S Same bottom number? The bigger top is the bigger fraction. | Same top number? The smaller bottom is the bigger fraction, because its pieces are bigger. | Point the open side of the sign at the bigger one.
+X 2/5 ? 4/5 > The bottoms match. The pieces are the same size. > 2 pieces is less than 4 pieces. > 2/5 < 4/5.
+X 3/4 ? 3/8 > The tops match. > Fourths are bigger pieces than eighths. > 3/4 > 3/8.
+M A bigger bottom number means smaller pieces.
+U Choosing the bigger piece of cake.
+@m3_area
+I Area is how much flat space is inside a shape.
+J Multiply to find the area. Give the answer in square units.
+S Find the length. | Find the width. | Multiply length × width. | Write "square units."
+X A rug is 5 feet long and 4 feet wide. > Length × width. > 5 × 4 = 20. > The area is 20 square feet.
+X A card is 7 units long and 2 units wide. > 7 × 2 = 14. > The area is 14 square units.
+M Area fills the inside, so multiply. Adding the sides gives the distance around.
+U Buying carpet or paint.
+@m3_perim
+I Perimeter is the distance all the way around the edge.
+J Add every side.
+S Write the length of each side. | A rectangle has 4 sides: two long and two short. | Add them all.
+X A rectangle is 8 cm long and 3 cm wide. > The sides are 8, 3, 8 and 3. > 8 + 3 + 8 + 3 = 22. > The perimeter is 22 cm.
+X A triangle has sides 6 m, 7 m and 9 m. > Add all three sides. > 6 + 7 + 9 = 22. > The perimeter is 22 m.
+M A rectangle has 4 sides, even if only 2 are labeled.
+U Putting a fence around a yard.
+@m3_elapsed
+I Elapsed time is how much time goes by.
+J Find the time something ends.
+S Start at the start time. | Jump to the next full hour. How many minutes was that? | Take those minutes from the total. | Add the minutes that are left.
+X Start 1:45. Add 40 minutes. > 1:45 to 2:00 is 15 minutes. > 40 − 15 = 25 minutes left. > 2:00 and 25 minutes is 2:25.
+X Start 5:20. Add 90 minutes. > 90 minutes is 1 hour and 30 minutes. > Add the hour: 6:20. > Add 30 minutes: 6:50.
+M An hour has 60 minutes, not 100.
+U Knowing when a movie will be over.
+@m4_mult
+I Break a big number into parts, multiply each part, and add.
+J Multiply and type the answer.
+S Split one number into ones, tens, hundreds. | Multiply each part. | Add the parts.
+X 34 × 12 = ? > Split 12 into 10 and 2. > 34 × 10 = 340 and 34 × 2 = 68. > 340 + 68 = 408.
+X 213 × 4 = ? > 200 × 4 = 800, 10 × 4 = 40 and 3 × 4 = 12. > 800 + 40 + 12 = 852. > 213 × 4 = 852.
+M The 1 in 12 is worth 10, not 1.
+U Finding the cost of 12 tickets.
+@m4_div
+I When things do not share evenly, some are left over. The leftover is the remainder.
+J Divide, and give the answer with its remainder (R).
+S Divide one digit at a time, from the left. | Multiply and subtract. | Bring down the next digit and repeat. | What is left at the end is R.
+X 47 ÷ 5 = ? > 5 × 9 = 45. > 47 − 45 = 2 left over. > 47 ÷ 5 = 9 R 2.
+X 125 ÷ 4 = ? > 12 ÷ 4 = 3, so there are 3 tens. > Bring down the 5: 4 goes into 5 once, with 1 left. > 125 ÷ 4 = 31 R 1.
+M The remainder must be smaller than the number you divide by.
+U Splitting 47 kids into teams of 5.
+@m4_equiv
+I Two fractions can look different and still be the same amount.
+J Find a fraction that is equal to the one shown.
+S Pick a number. | Multiply the top AND the bottom by it. | Or divide both by the same number.
+X 1/2 = ?/8 > 2 × 4 = 8. > Do the same to the top: 1 × 4 = 4. > 1/2 = 4/8.
+X 6/9 = ?/3 > 9 ÷ 3 = 3. > Do the same to the top: 6 ÷ 3 = 2. > 6/9 = 2/3.
+M Do not add the same number to the top and bottom. You must multiply or divide.
+U Using a 1/4 cup two times to get 1/2 cup.
+@m4_fadd
+I When the bottom numbers match, the pieces are the same size, so you just count pieces.
+J Add or subtract the fractions.
+S Check that the bottoms match. | Add or subtract the tops. | Keep the bottom the same.
+X 2/9 + 5/9 = ? > The bottoms match: ninths. > 2 + 5 = 7. > The answer is 7/9.
+X 7/10 − 4/10 = ? > The bottoms match: tenths. > 7 − 4 = 3. > The answer is 3/10.
+M Never add the bottom numbers. The size of the pieces does not change.
+U Adding cups of flour in a recipe.
+@m4_fwhole
+I A whole number times a fraction means that many copies of the fraction.
+J Multiply and pick the answer.
+S Multiply the whole number by the top. | Keep the bottom. | If the top is bigger than the bottom, the answer is more than 1.
+X 3 × 1/4 = ? > 3 copies of 1/4. > 3 × 1 = 3. Keep the 4. > The answer is 3/4.
+X 2 × 4/5 = ? > 2 × 4 = 8. Keep the 5. > The answer is 8/5, which is 1 whole and 3/5.
+M Do not multiply the bottom number too.
+U Making a recipe 3 times.
+@m4_decfrac
+I Decimals and fractions are two ways to write the same amount.
+J Change a fraction to a decimal, or a decimal to a fraction.
+S Count the places after the point. | 1 place means tenths (/10). | 2 places means hundredths (/100).
+X Write 0.9 as a fraction. > One place after the point: tenths. > 0.9 is 9 tenths. > 0.9 = 9/10.
+X Write 7/100 as a decimal. > Hundredths need two places. > Put a 0 to hold the tenths place. > 7/100 = 0.07.
+M 7/100 is 0.07, not 0.7.
+U Reading money: $0.07 is 7 cents out of 100.
+@m4_deccomp
+I Compare decimals one place at a time, from the left.
+J Pick >, < or =.
+S Line up the points. | Add a zero if one number is shorter. | Compare the tenths first, then the hundredths.
+X 0.6 ? 0.52 > Write 0.6 as 0.60. > 60 hundredths is more than 52 hundredths. > 0.6 > 0.52.
+X 0.08 ? 0.3 > Write 0.3 as 0.30. > 8 hundredths is less than 30 hundredths. > 0.08 < 0.3.
+M A longer decimal is not always bigger. 0.6 is bigger than 0.52.
+U Comparing prices or race times.
+@m4_factors
+I Factors are numbers you multiply to get another number. A prime number has only two factors: 1 and itself.
+J Find a factor, or decide if a number is prime or composite.
+S Try dividing by 2, 3, 5 and 7. | If it divides with nothing left over, that number is a factor. | If only 1 and the number itself work, it is prime. | If others work too, it is composite.
+X Is 6 a factor of 42? > 42 ÷ 6 = 7 with nothing left over. > Yes, 6 is a factor of 42.
+X Is 29 prime? > 29 ÷ 2, 3 and 5 all leave some over. > Only 1 and 29 work. > 29 is prime.
+M The number 1 is not prime. It has only one factor.
+U Splitting people into equal teams.
+@m4_roundbig
+I Rounding makes a big number easier to say and use.
+J Round to the place the question names.
+S Find the digit in that place. | Look one digit to the right. | 5 or more: add 1. 4 or less: keep it. | Make every digit after it 0.
+X Round 52,731 to the nearest thousand. > The thousands digit is 2. Look right: 7. > 7 is 5 or more, so 2 becomes 3. > 53,000.
+X Round 8,246 to the nearest hundred. > The hundreds digit is 2. Look right: 4. > 4 is less than 5, so keep it. > 8,200.
+M Do not change the digits to the left unless a 9 rounds up.
+U Talking about how many people live in a city.
+@m4_angles
+I Angles that fit together add up.
+J Find the missing angle.
+S Decide the total: a square corner is 90°, a straight line is 180°. | Subtract the angle you know. | The answer is what is left.
+X Two angles make a square corner. One is 35°. > The total is 90°. > 90 − 35 = 55. > The other angle is 55°.
+X Two angles make a straight line. One is 72°. > The total is 180°. > 180 − 72 = 108. > The other angle is 108°.
+M Check which total to use before you subtract.
+U Cutting wood or tile so the pieces fit.
+@m4_side
+I If you know the area or perimeter and one side, you can work backward to the other side.
+J Find the missing side.
+S Is it area or perimeter? | Area: divide the area by the side you know. | Perimeter: cut it in half, then subtract the side you know.
+X Area 54 square feet, length 9 feet. > Area, so divide. > 54 ÷ 9 = 6. > The width is 6 feet.
+X Perimeter 30 meters, length 8 meters. > Half of 30 is 15. That is one length and one width. > 15 − 8 = 7. > The width is 7 meters.
+M For perimeter, cut it in half first.
+U Planning a garden with a set amount of fence.
+@m5_mult
+I Multiply by the ones, multiply by the tens, then add.
+J Multiply and type the answer.
+S Multiply the top number by the ones digit. | Multiply the top number by the tens. | Add the two answers.
+X 143 × 25 = ? > 143 × 5 = 715. > 143 × 20 = 2,860. > 715 + 2,860 = 3,575.
+X 206 × 34 = ? > 206 × 4 = 824. > 206 × 30 = 6,180. > 824 + 6,180 = 7,004.
+M When you multiply by the tens digit, the answer ends in 0.
+U Finding pay for 34 hours of work.
+@m5_div
+I Dividing by a big number is easier when you guess with a round number first.
+J Divide and type the answer.
+S Round the number you divide by. | Guess how many times it fits. | Multiply and subtract. | Bring down the next digit and repeat.
+X 651 ÷ 21 = ? > 21 is close to 20. 21 fits in 65 three times: 21 × 3 = 63. > 65 − 63 = 2. Bring down the 1: 21. > 21 fits once. The answer is 31.
+X 1,104 ÷ 46 = ? > 46 is close to 50. 46 × 2 = 92 and 110 − 92 = 18. > Bring down the 4: 184. 46 × 4 = 184. > The answer is 24.
+M If you subtract and get more than the number you divide by, your guess was too small.
+U Finding the cost of one item in a big order.
+@m5_decadd
+I Line up the decimal points so you add tenths to tenths and hundredths to hundredths.
+J Add or subtract and type the answer.
+S Write the numbers with the points lined up. | Fill empty places with zeros. | Add or subtract like whole numbers. | Bring the point straight down.
+X 3.7 + 5.46 = ? > Write 3.7 as 3.70. > 3.70 + 5.46 = 9.16.
+X 8 − 2.35 = ? > Write 8 as 8.00. > 8.00 − 2.35 = 5.65.
+M Line up the points, not the last digits.
+U Adding prices or finding change.
+@m5_decmul
+I Multiply without the points. Then put the point back.
+J Multiply and pick the answer.
+S Cover the decimal points and multiply. | Count the decimal places in both numbers. | Put that many places in your answer. | Ask if the size makes sense.
+X 2.4 × 3 = ? > 24 × 3 = 72. > One decimal place in all. > 7.2. (2.4 is about 2, and 2 × 3 = 6, so 7.2 makes sense.)
+X 0.7 × 0.8 = ? > 7 × 8 = 56. > Two decimal places in all. > 0.56.
+M 0.7 × 0.8 is less than 1. Two parts multiplied make a smaller part.
+U Finding the price of 3 pounds of apples.
+@m5_fadd
+I You can only add pieces that are the same size. Change the fractions so the bottoms match.
+J Add or subtract the fractions.
+S Find a number both bottoms go into. | Change each fraction to that bottom number. | Add or subtract the tops. | Make it simpler if you can.
+X 1/4 + 2/3 = ? > 4 and 3 both go into 12. > 1/4 = 3/12 and 2/3 = 8/12. > 3 + 8 = 11, so 11/12.
+X 5/6 − 1/2 = ? > 6 and 2 both go into 6. > 1/2 = 3/6. > 5/6 − 3/6 = 2/6 = 1/3.
+M Do not add the bottoms. 1/4 + 2/3 is not 3/7.
+U Adding 1/2 cup and 1/3 cup in a recipe.
+@m5_fmul
+I Multiplying fractions finds a part of a part.
+J Multiply and pick the answer.
+S Multiply the tops. | Multiply the bottoms. | Make it simpler if you can.
+X 1/2 × 3/5 = ? > Tops: 1 × 3 = 3. > Bottoms: 2 × 5 = 10. > 3/10. That is half of 3/5.
+X 4/9 × 3/4 = ? > Tops: 4 × 3 = 12. Bottoms: 9 × 4 = 36. > 12/36 = 1/3.
+M You do not need matching bottoms to multiply.
+U Making half of a recipe.
+@m5_fdiv
+I Dividing by 1/4 asks how many fourths fit.
+J Divide and pick the answer.
+S A whole number ÷ 1/4: each whole has 4 fourths, so multiply by 4. | 1/4 ÷ a whole number: each piece is cut again, so multiply the bottom. | Ask: should the answer be big or small?
+X 6 ÷ 1/3 = ? > Each whole has 3 thirds. > 6 × 3 = 18. > 18 thirds fit in 6.
+X 1/5 ÷ 2 = ? > Cut 1/5 into 2 equal parts. > 5 × 2 = 10. > Each part is 1/10.
+M Dividing by a small piece gives a bigger answer.
+U Finding how many 1/4-pound burgers 3 pounds makes.
+@m5_volume
+I Volume is how much space is inside a box.
+J Multiply the three sides. Answer in cubic units.
+S Find the length, width and height. | Multiply length × width. That is one layer. | Multiply by the height. That stacks the layers.
+X A box is 5 in long, 3 in wide and 2 in tall. > One layer: 5 × 3 = 15. > 2 layers: 15 × 2 = 30. > 30 cubic inches.
+X A fish tank is 10 in by 6 in by 8 in. > 10 × 6 = 60. > 60 × 8 = 480. > 480 cubic inches.
+M Multiply all three numbers. Do not add them.
+U Knowing how much fits in a moving box.
+@m5_order
+I Everyone follows the same order, so everyone gets the same answer.
+J Work out the value in the right order.
+S Do what is inside ( ) first. | Then multiply and divide, left to right. | Then add and subtract, left to right.
+X 20 − 3 × 4 = ? > Multiply first: 3 × 4 = 12. > Then subtract: 20 − 12 = 8.
+X (9 + 3) ÷ 4 = ? > Do the ( ) first: 9 + 3 = 12. > Then divide: 12 ÷ 4 = 3.
+M Do not just go left to right. In 20 − 3 × 4, multiplying comes first.
+U Finding a total when some prices repeat.
+@m5_coord
+I Two numbers can name any spot on a grid.
+J Name the point, or find where it is.
+S Start at (0, 0), the corner. | The first number tells how far to go right. | The second number tells how far to go up.
+X Go right 3 and up 5. > Right is the first number: 3. > Up is the second number: 5. > The point is (3, 5).
+X Where is (6, 1)? > Go right 6. > Go up 1. > That spot is (6, 1).
+M (3, 5) and (5, 3) are different spots. Right comes first.
+U Reading a map or a game board.
+@m5_pow10
+I Multiplying by 10 makes each digit worth 10 times more. Dividing by 10 does the opposite.
+J Move the digits and pick the answer.
+S Count the zeros in 10, 100 or 1,000. | Multiplying: the number gets bigger. The point moves right that many places. | Dividing: the number gets smaller. The point moves left that many places.
+X 4.7 × 100 = ? > 100 has 2 zeros. > Move the point 2 places right: 4.70 becomes 470. > The answer is 470.
+X 32.5 ÷ 10 = ? > 10 has 1 zero. > Move the point 1 place left. > The answer is 3.25.
+M Fill any empty place with a zero.
+U Changing meters to centimeters.

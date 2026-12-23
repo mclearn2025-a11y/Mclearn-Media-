@@ -69,17 +69,14 @@ function k12TypedOK(it, v){
   return want.some(a => { const x = k12Val(a), y = k12Val(v); if (!isNaN(x) && !isNaN(y)) return Math.abs(x - y) < 1e-9 * Math.max(1, Math.abs(x)); return k12Norm(a) === k12Norm(v); });
 }
 /* Words a voice reads more naturally than symbols. */
-const k12Speak = s => k12Plain(s).replace(/×/g, ' times ').replace(/÷/g, ' divided by ').replace(/−/g, ' minus ').replace(/ - /g, ' minus ').replace(/=/g, ' equals ')
+const k12Speak = s => k12Plain(s).replace(/×/g, ' times ').replace(/÷/g, ' divided by ').replace(/−/g, ' minus ').replace(/ - /g, ' minus ').replace(/=\s*\?/g, ' equals what?').replace(/=/g, ' equals ')
   .replace(/≤/g, ' is less than or equal to ').replace(/≥/g, ' is greater than or equal to ').replace(/ < /g, ' is less than ').replace(/ > /g, ' is greater than ').replace(/≠/g, ' is not equal to ')
   .replace(/π/g, ' pi ').replace(/√/g, ' square root of ').replace(/°/g, ' degrees').replace(/(\d)\/(\d)/g, '$1 over $2').replace(/_{2,}/g, ' blank ').replace(/\s+/g, ' ').trim();
 function k12Say(text){
   if (typeof k12vStop === 'function') k12vStop();
-  if (!requireSound()) return;
-  if (!('speechSynthesis' in window) || typeof SpeechSynthesisUtterance === 'undefined') { toast('This device cannot read text aloud.'); return; }
-  startVoiceChannel();
-  const u = new SpeechSynthesisUtterance(text);
-  speechConfig(u, 'en-US', .9 * Math.max(.75, Math.min(1.5, +S.speechRate || 1)));
-  speechPlay(u);
+  wantSound(); if (!requireSound()) return;
+  startVoiceChannel(); rvUnlock(); const h = location.hash;
+  rvReady(...mhPack()).then(() => { if (location.hash !== h) return; const u = mkSay(text); speechConfig(u, 'en-US', .95 * Math.max(.75, Math.min(1.5, +S.speechRate || 1))); if (!speechPlay(u)) toast('This device cannot read text aloud.'); });
 }
 
 /* ---------- Building a practice set ---------- */
@@ -201,8 +198,8 @@ function k12SkillView(c, sk){
   return `<div class="k12" data-ct>${head}
   <header class="pagehead"><p class="small muted">Skill ${i + 1} of ${list.length} · ${esc(sk.std)}</p><h1 tabindex="-1">${esc(sk.t)}</h1></header>
   ${typeof k12VidBand === 'function' ? k12VidBand(c, sk) : ''}
-  <section class="band k12-learn" aria-labelledby="k12l"><div class="row" style="justify-content:space-between"><h2 id="k12l" class="h3">Learn it</h2><button class="btn sm quiet" data-act="k12Read" data-t="${esc(k12Speak(sk.learn + ' Example: ' + (sk.ex || '')))}">${ico('speaker')} Read aloud</button></div>
-    <p class="k12-big">${k12Html(sk.learn)}</p>${sk.ex ? `<div class="k12-ex"><b>Example</b><p>${k12Html(sk.ex)}</p></div>` : ''}${sk.act ? `<div class="k12-act"><b>🧪 Try it at home</b><p>${k12Html(sk.act)}</p><p class="tiny muted">Do hands-on activities with an adult nearby. Never taste, heat or mix things unless an adult says it is safe.</p></div>` : ''}</section>
+  ${mhLearn(sk) || `<section class="band k12-learn" aria-labelledby="k12l"><div class="row" style="justify-content:space-between"><h2 id="k12l" class="h3">Learn it</h2><button class="btn sm quiet" data-act="k12Read" data-t="${esc(k12ReadText(sk))}">${ico('speaker')} Read aloud</button></div>
+    <p class="k12-big">${k12Html(sk.learn)}</p>${sk.ex ? `<div class="k12-ex"><b>Example</b><p>${k12Html(sk.ex)}</p></div>` : ''}${sk.act ? `<div class="k12-act"><b>🧪 Try it at home</b><p>${k12Html(sk.act)}</p><p class="tiny muted">Do hands-on activities with an adult nearby. Never taste, heat or mix things unless an adult says it is safe.</p></div>` : ''}</section>`}
   <section class="band"><div class="row k12-go"><button class="btn st-big" data-act="k12Start" data-k="${esc(key)}">${ico('play')}<span>${r ? 'Practice again' : 'Start practice'}</span></button>
     ${r ? `<span class="small muted">Best ${r.best}% · ${r.tries} set${r.tries === 1 ? '' : 's'} done ${k12Stars(r.stars)}</span>` : `<span class="small muted">${sk.read ? 'Read a short passage and answer the questions' : '10 questions'}. Use a hint any time.</span>`}</div></section>
   <nav class="row k12-pn noprint" aria-label="Other skills">${i > 0 ? `<a class="btn quiet sm" href="#k12/${c.cid}/${list[i - 1].id}">← ${esc(list[i - 1].t)}</a>` : ''}${i < list.length - 1 ? `<a class="btn quiet sm" href="#k12/${c.cid}/${list[i + 1].id}">${esc(list[i + 1].t)} →</a>` : ''}</nav>
@@ -245,7 +242,7 @@ function k12Run(c, sk){
     ${sayQ ? `<button class="btn sm quiet k12-say" data-act="k12Read" data-t="${esc(sayQ)}">${ico('speaker')} Read the question aloud</button>` : ''}
     ${body}
     ${!ans ? `<div class="k12-hint">${T.hints[k] ? `<p class="fb k12-hinttext" role="status"><b>Hint:</b> ${k12Html(it.hint || 'Read the question again slowly. Cross out the choices you know are wrong.')}</p>` : `<button class="btn sm ghost" data-act="k12Hint">Show a hint</button>`}</div>` : ''}
-    ${ans ? `<div class="fb ${ok ? 'good' : 'bad'}" role="status"><b>${ok ? ['Correct!', 'Great job!', 'You got it!', 'Nice work!'][k % 4] : 'Not quite.'}</b> ${ok ? '' : `The answer is <b>${k12Html(rightTxt)}</b>${/[.!?]$/.test(rightTxt) ? '' : '.'}`}${it.why ? `<p style="margin:8px 0 0">${k12Html(it.why)}</p>` : ''}${typeof exK12 === 'function' ? exK12(it, sk, T.picks[k]) : ''}</div>` : ''}
+    ${ans ? `<div class="fb ${ok ? 'good' : 'bad'}" role="status"><b>${ok ? ['Correct!', 'Great job!', 'You got it!', 'Nice work!'][k % 4] : 'Not quite.'}</b> ${ok ? '' : `The answer is <b>${k12Html(rightTxt)}</b>${/[.!?]$/.test(rightTxt) ? '' : '.'}`}${mhAnswer(it, sk, T.picks[k], ok) || (it.why ? `<p style="margin:8px 0 0">${k12Html(it.why)}</p>` : '')}${typeof exK12 === 'function' ? exK12(it, sk, T.picks[k]) : ''}</div>` : ''}
     <div class="row k12-nav">
       <button type="button" class="btn quiet" data-act="k12Prev" data-qb="prev" ${k === 0 ? 'disabled' : ''}>Previous</button>
       ${ro ? `<button type="button" class="btn" data-act="k12Fwd" data-qb="next">${k + 1 >= (T.done ? n : T.i) ? (T.done ? 'Back to results' : 'Back to my question') : 'Next'}</button>`

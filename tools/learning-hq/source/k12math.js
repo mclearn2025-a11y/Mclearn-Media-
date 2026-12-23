@@ -15,6 +15,7 @@ const kfr = (n, d) => { if (d < 0) { n = -n; d = -d; } const g = kgcd(n, d) || 1
 const kN = n => Number(n).toLocaleString('en-US');
 const kNeg = n => n < 0 ? '−' + Math.abs(n) : String(n);           // print negatives with a real minus sign
 const kPar = n => n < 0 ? `(${kNeg(n)})` : String(n);
+const kOf = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
 const kSup = n => `<sup>${n}</sup>`;
 const kMoney = c => '$' + (c / 100).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2});
 const kDec = (n, p) => String(+(n / Math.pow(10, p)).toFixed(p));   // n hundredths, p = 2 -> "3.45"
@@ -87,7 +88,7 @@ K12M.K = [
     learn:'To subtract means to take some away. Count what is left. The − sign means take away.',
     ex:'🍪🍪🍪🍪🍪, eat 2: 3 are left. So 5 − 2 = 3.',
     gen(){ const a = KR(2, 10), b = KR(1, a - 1), e = KP(KEMO), r = a - b, n = kName();
-      const q = Math.random() < .5 ? `${a} − ${b} = ?` : `${n} has ${a} ${e[1]}. ${b} go away. How many are left?`;
+      const q = Math.random() < .5 ? `${a} − ${b} = ?` : `${n} has ${a} ${e[1]}. ${b} ${b === 1 ? 'goes' : 'go'} away. How many are left?`;
       return k12MC(q, r, kNear(r, 2, 0).concat([a + b]), 'Start with all of them. Cross out the ones taken away, then count what is left.', `${a} take away ${b} leaves ${r}. ${a} − ${b} = ${r}.`, {pic:`<div class="k12-pic" role="img" aria-label="${a} ${e[1]}; ${b} are crossed out">${kEm(e[0], r)}${kEm(e[0], b, 'k12-x')}</div>`}); }},
   {id:'mk_ten', t:'Make 10', std:'K.OA.4',
     learn:'A ten frame has 10 boxes. Count the empty boxes to find how many more you need to make 10. Pairs that make 10: 1 and 9, 2 and 8, 3 and 7, 4 and 6, 5 and 5.',
@@ -124,9 +125,9 @@ K12M['1'] = [
     learn:'In a two-digit number, the left digit tells how many tens and the right digit tells how many ones. 47 is 4 tens and 7 ones.',
     ex:'6 tens and 2 ones = 62.',
     gen(){ const n = KR(11, 99), t = Math.floor(n / 10), o = n % 10, k = KR(1, 3);
-      if (k === 1) return k12MC(`How many tens are in ${n}?`, t, [o, n, t + 1].concat(kNear(t, 2, 0)), 'The left digit tells the tens.', `${n} is ${t} tens and ${o} ones.`);
-      if (k === 2) return k12MC(`How many ones are in ${n}?`, o, [t, n, o + 1].concat(kNear(o, 2, 0)), 'The right digit tells the ones.', `${n} is ${t} tens and ${o} ones.`);
-      return k12MC(`${t} tens and ${o} ones make what number?`, n, [o * 10 + t, t + o, n + 10], 'Write the tens digit first, then the ones digit.', `${t} tens = ${t * 10}, plus ${o} ones = ${n}.`); }},
+      if (k === 1) return k12MC(`How many tens are in ${n}?`, t, [o, n, t + 1].concat(kNear(t, 2, 0)), 'The left digit tells the tens.', `${n} is ${kOf(t, 'ten')} and ${kOf(o, 'one')}.`);
+      if (k === 2) return k12MC(`How many ones are in ${n}?`, o, [t, n, o + 1].concat(kNear(o, 2, 0)), 'The right digit tells the ones.', `${n} is ${kOf(t, 'ten')} and ${kOf(o, 'one')}.`);
+      return k12MC(`${kOf(t, 'ten')} and ${kOf(o, 'one')} make what number?`, n, [o * 10 + t, t + o, n + 10], 'Write the tens digit first, then the ones digit.', `${kOf(t, 'ten')} is ${t * 10}. ${t * 10} + ${o} = ${n}.`); }},
   {id:'m1_compare', t:'Compare two-digit numbers', std:'1.NBT.3',
     learn:'Compare the tens first. The number with more tens is greater. If the tens are the same, compare the ones. > means greater than, < means less than, and = means equal. The open side faces the bigger number.',
     ex:'53 ? 49: 5 tens is more than 4 tens, so 53 > 49.',
@@ -246,7 +247,7 @@ K12M['3'] = [
   {id:'m3_frac', t:'Understand fractions', std:'3.NF.1',
     learn:'A fraction names equal parts of a whole. The bottom number (denominator) tells how many equal parts the whole is cut into. The top number (numerator) tells how many parts you are talking about.',
     ex:'A bar cut into 4 equal parts with 3 shaded shows 3/4.',
-    gen(){ const d = KP([2, 3, 4, 6, 8]), k = KR(1, d - 1); return k12MC('What fraction of the bar is shaded?', `${k}/${d}`, [`${d - k}/${d}`, `${d}/${k}`, `${k}/${d + 1}`, `1/${d}`], 'Count all the equal parts for the bottom number. Count the shaded parts for the top number.', `There are ${d} equal parts and ${k} are shaded, so ${k}/${d} is shaded.`, {pic:kBar(d, k)}); }},
+    gen(){ const d = KP([2, 3, 4, 6, 8]), k = KR(1, d - 1); return k12MC('What fraction of the bar is shaded?', `${k}/${d}`, [`${d - k}/${d}`, `${d}/${k}`, `${k}/${d + 1}`, `1/${d}`], 'Count all the equal parts for the bottom number. Count the shaded parts for the top number.', `There are ${d} equal parts and ${k} ${k === 1 ? 'is' : 'are'} shaded, so ${k}/${d} is shaded.`, {pic:kBar(d, k)}); }},
   {id:'m3_fcompare', t:'Compare fractions', std:'3.NF.3d',
     learn:'Same bottom number: more parts is bigger, so 5/8 > 3/8. Same top number: bigger pieces win, so 1/3 > 1/6 because cutting into fewer parts makes each part bigger.',
     ex:'2/4 ? 2/6: same top number; fourths are bigger than sixths, so 2/4 > 2/6.',
@@ -380,7 +381,7 @@ K12M['5'] = [
   {id:'m5_coord', t:'The coordinate plane', std:'5.G.1',
     learn:'A point is named by an ordered pair (x, y). Start at the origin (0, 0). The first number tells how far to move right along the x-axis. The second tells how far to move up along the y-axis.',
     ex:'(4, 2): move right 4, then up 2.',
-    gen(){ const x = KR(1, 9), y = KR(1, 9); if (x === y) return this.gen(); return k12MC(`Start at (0, 0). Move ${x} units right and ${y} units up. Which point are you at?`, `(${x}, ${y})`, [`(${y}, ${x})`, `(${x}, 0)`, `(${x + y}, ${y})`], 'The first number is how far right (x). The second is how far up (y).', `Right ${x} is x = ${x}; up ${y} is y = ${y}. The point is (${x}, ${y}).`); }},
+    gen(){ const x = KR(1, 9), y = KR(1, 9); if (x === y) return this.gen(); return k12MC(`Start at (0, 0). Move ${kOf(x, 'unit')} right and ${kOf(y, 'unit')} up. Which point are you at?`, `(${x}, ${y})`, [`(${y}, ${x})`, `(${x}, 0)`, `(${x + y}, ${y})`], 'The first number is how far right (x). The second is how far up (y).', `Right ${x} is x = ${x}; up ${y} is y = ${y}. The point is (${x}, ${y}).`); }},
   {id:'m5_pow10', t:'Multiply and divide by powers of 10', std:'5.NBT.2',
     learn:'Multiplying by 10, 100 or 1,000 moves each digit 1, 2 or 3 places to the left (the number gets bigger). Dividing moves digits to the right (smaller). 10' + kSup(2) + ' = 100 and 10' + kSup(3) + ' = 1,000.',
     ex:'3.42 × 100 = 342. 56 ÷ 1,000 = 0.056.',

@@ -380,7 +380,7 @@ K12M['11'] = [
 ];
 
 /* ===== Grade 12: Precalculus and Statistics ===== */
-const KUC = {0:[0, 1], 30:[1, 2], 45:[2, 2], 60:[3, 2], 90:[4, 0]};   // [sin index, cos index] into the value table
+const KUC = {0:[0, 4], 30:[1, 3], 45:[2, 2], 60:[3, 1], 90:[4, 0]};   // [sin index, cos index] into the value table
 const KUV = ['0', '1/2', '√2/2', '√3/2', '1'];
 K12M['12'] = [
   {id:'m12_rad', t:'Degrees and radians', std:'F-TF.1',

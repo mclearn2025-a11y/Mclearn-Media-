@@ -1,0 +1,223 @@
+👩🏽‍🏫 teacher,teachers,instructor,educator,educators
+🧑🏾‍🎓 student,students,learner,learners,pupil,pupils
+🏫 school,schools,classroom,campus
+👧🏽 child,children,kid,kids
+👨‍👩‍👧 family,families,parent,parents,household
+👶 baby,babies,infant,infants,newborn,birth
+👵🏾 grandmother,elderly,older adults,seniors
+👥 people,team,teams,group,groups,crew,staff,community,communities,audience,peers,population
+🧑🏽‍💼 manager,managers,supervisor,supervisors,boss,leader,leaders,principal,director
+👷🏽 worker,workers,employee,employees,contractor,contractors,builder,carpenter,laborer
+🏢 company,companies,business,businesses,employer,employers,office,agency,agencies,organization,organizations,corporation
+🤝 agreement,agree,partner,partners,partnership,cooperate,handshake,trust,relationship,relationships,collaboration,negotiate
+🧑🏽‍⚕️ nurse,nurses,nursing,technician,technicians,aide,aides,caregiver,clinician
+👨🏿‍⚕️ doctor,doctors,physician,physicians,surgeon,provider,providers
+🤒 patient,patients,sick,illness,fever
+🏥 hospital,hospitals,clinic,clinics
+💊 medicine,medicines,medication,medications,pill,pills,drug,drugs,dose,doses,prescription
+💉 needle,needles,injection,vaccine,vaccines,syringe
+🩸 blood,bleeding,bloodborne
+❤️ heart,cardiac,heartbeat
+🫁 lung,lungs,breathing,breath,oxygen,airway,respiratory
+🧠 brain,mind,memory,mental,cognitive,thinking,remember
+🦴 bone,bones,skeleton
+💪 muscle,muscles,strength,exercise
+🦷 tooth,teeth,dental,dentist
+👁️ eye,eyes,vision,observe,observation,watch
+👂 ear,ears,hear,hearing,listen,listening
+✋ hand,hands,touch
+🧴 skin,lotion,sanitizer
+🧼 wash,soap,clean,cleaning,sterile,hygiene,disinfect
+🧤 glove,gloves,ppe
+😷 mask,masks,infection,infections,germ,germs,virus,bacteria,disease,diseases
+🩺 vital,vitals,pulse,diagnosis,symptom,symptoms,pressure cuff
+🌡️ temperature,temperatures,thermometer,thermostat
+🩹 injury,injuries,wound,wounds,pain,hurt,burn,burns
+🚑 emergency,emergencies,ambulance,911,crisis
+🔬 lab,microscope,sample,samples,specimen,scientist,scientists,research,researcher
+🧬 dna,gene,genes,genetic
+🧪 test tube,chemical,chemicals,chemistry,experiment
+📋 form,forms,chart,checklist,list,plan,plans,record,records,procedure,procedures,assessment,evaluation,iep
+📝 write,writes,writing,written,note,notes,draft,essay,exam paper,document,documents,paragraph
+📄 paper,papers,page,pages,report,reports,contract,contracts,statement,resume,policy,policies,invoice
+✍️ signature,signed,author,authors,writer,writers
+📖 read,reads,reading,reader,readers,book,books,text,texts,passage,passages,story,stories,novel,chapter
+📚 library,sources,textbook,curriculum,literature,vocabulary,study,studies
+🔤 word,words,letter sounds,phonics,alphabet,spelling,vowel,vowels,consonant,syllable,syllables,phoneme,phonemes
+💬 speak,speaks,speaking,talk,talks,conversation,conversations,discussion,discuss,communicate,communication,dialogue,said,tell,tells
+❓ question,questions,ask,asks,asked,asking
+💡 idea,ideas,insight,creative,solution,solutions,innovation
+🎯 goal,goals,target,objective,objectives,purpose,aim
+🔍 find,finds,search,inspect,inspection,evidence,clue,clues,investigate,analyze,analysis,detail,details
+✅ correct,approved,right answer,complete,passed,verify,confirm,verified
+❌ wrong,mistake,mistakes,error,errors,incorrect,failed,denied
+⚠️ danger,dangerous,warning,hazard,hazards,risk,risks,unsafe,caution
+🛑 stop,stops,never,refuse
+🦺 safety,safe,safely,vest
+⛑️ helmet,hard hat,first aid
+⚖️ law,laws,legal,court,judge,rights,fair,fairness,justice,equal,ethics,ethical,civil rights
+🏛️ government,federal,congress,senate,president,constitution,capitol,irs,articles of confederation
+🗳️ vote,votes,voting,election,elections,ballot
+🇺🇸 american,america,united states,u.s.,citizen,citizens,citizenship
+📜 history,amendment,declaration,treaty,ancient
+⛓️ slavery,enslaved
+✊🏾 freedom,movement,protest,activist,activists
+🌍 world,africa,african,global,earth,country,countries,planet
+🗺️ maps,route,location,geography
+👑 king,kings,queen,kingdom,kingdoms,empire,pharaoh
+⛪ church,churches,ministry,pastor,sermon,worship,congregation
+🙏🏽 pray,prayer,faith,god
+✝️ bible,scripture,gospel,jesus
+💵 money,cash,dollar,dollars,pay,pays,paid,paying,payment,payments,cost,costs,price,prices,wage,wages,income,salary,paycheck,earn,earns,earnings,fee,fees
+🏦 bank,banks,account,accounts,deposit,deposits,savings,lender
+💳 credit,card,cards,debt,debts,loan,loans,borrow,borrowing
+🐖 save,saving,saved,emergency fund,fund,funds
+🧾 tax,taxes,receipt,receipts,bill,bills,deduction,deductions,withholding,expense,expenses,refund
+📈 grow,grows,growth,increase,increases,rise,rises,profit,profits,invest,investing,investment,investments,stocks,market,higher
+📉 decrease,decreases,drop,drops,loss,losses,lower,reduce,reduces,decline
+📊 data,graph,graphs,compare,compares,comparison,statistics,percentile,median,average,results,budget,budgets
+🧮 count,counting,calculate,add,total,number,numbers,math,equation,equations
+➗ divide,divided,fraction,fractions,ratio,percent sign
+📐 measure,measures,measured,measurement,measurements,angle,angles,geometry,layout
+📏 inch,inches,length,ruler,width,distance
+⏰ time,minute,minutes,hour,hours,clock,deadline,deadlines,late,schedule,schedules,early
+📅 day,days,week,weeks,month,months,year,years,date,dates,daily,weekly,monthly,annual,calendar
+🏠 home,homes,house,houses,housing,apartment,rent,property,resident,mortgage
+🚪 door,doors,exit,entry,entrance
+🪟 window,windows,glass
+🧱 wall,walls,brick,concrete,foundation,foundations,masonry
+🪵 wood,lumber,framing,stud,studs,plywood,joist,joists
+🔨 build,builds,building,built,hammer,construction,nails,install,installed
+🔧 fix,repair,repairs,tool,tools,wrench,tighten,mechanic,maintenance
+🪛 screw,screws,screwdriver,fasten
+🪚 cutting
+🪜 ladder,ladders,climb,roof,scaffold
+🏗️ jobsite,structure,trench
+⚙️ machine,machines,motor,motors,gear,equipment,system,systems,engine,mechanical,process,processes,compressor
+⚡ electricity,electric,electrical,voltage,volt,volts,amp,amps,shock,power,circuit,circuits,electrician
+🔌 wire,wires,wiring,plug,cable,cables,outlet,receptacle,conductor,conductors,cord,breaker,panel
+💡 lamp,bulb,lighting
+🔋 battery,batteries,energy
+🚰 pipe,pipes,plumbing,plumber,faucet,drain,drains,valve,valves,sewer
+💧 water,wet,leak,leaks,liquid,moisture,rain
+🔥 fire,flame,heat,hot,furnace,heating,weld,welding,torch
+❄️ cold,cooling,cool,refrigerant,freeze,ice,air conditioner,air conditioning
+💨 air,airflow,wind,vent,vents,ventilation,gas,exhaust,fumes
+🚗 car,cars,vehicle,vehicles,drive,drives,driving,driver,brake,brakes,tire,tires
+🚌 bus,transportation,travel
+✈️ airplane,plane,flight,trip
+🚢 ship,ships,shipping
+📦 boxes,package,packages,product,products,inventory,supplies,materials,material,deliver,delivery,storage
+🛒 store,shopping,buy,buys,buying,purchase,purchases,grocery,groceries,sale,sales,sell,sells,selling
+🧑🏻‍💻 computer,computers,laptop,software,program code,programmer,developer,coding,website
+💻 screen,online,app,apps,digital,technology,download,spreadsheet
+📱 phone,phones,text message,smartphone
+📧 email,emails,message,messages,inbox
+🌐 internet,network,networks,browser
+🔒 password,passwords,privacy,private,security,secure,protect,protects,protected,protection,encrypt,confidential,hipaa
+🔑 keys,unlock,permission,authorized
+🕵🏽 scam,scams,fraud,hacker,phishing,thief,identity theft
+🤖 ai,robot,artificial intelligence,automation,chatbot
+🗄️ database,databases,folder,folders,storage server
+📷 camera,photo,photos,picture,pictures,image,images,lens
+🎬 film,films,movie,movies,scene,scenes,director's,video,videos,filmmaker
+🎵 music,song,songs,melody,rhythm,chorus,lyrics,notes music,singer,artist,artists
+🎙️ microphone,recording,recorded,audio,vocal,vocals,podcast,voice
+🎹 piano,keyboard,chord,chords
+🎧 mixing,headphones,sound,sounds,noise
+🎨 color,colors,paint,painting,design,designs,designer
+🎭 character,characters,actor,actors,theater
+🏆 award,awards,success,achievement,champion,gifted,talent
+⭐ best,quality,excellent,skill,skills
+🎓 college,colleges,university,graduate,graduation,scholarship,scholarships,certificate,certification,fafsa,license,licensing
+💼 job,jobs,career,careers,interview,interviews,profession,professional,hire,hiring,hired
+🧩 autism,autistic,puzzle,piece,pieces,connect,connection,connections,match,matching
+🤲 help,helps,support,supports,care,caring,assist,service,services
+♿ disability,disabilities,wheelchair,accessible,accommodation,accommodations
+😊 happy,smile,positive,praise,calm
+😟 worried,worry,stress,anxiety,afraid,fear,upset
+😴 sleep,tired,fatigue
+🍎 food,apple,fruit,eat,eats,eating,lunch,meal,meals,nutrition,snack
+🥕 vegetable,vegetables,diet
+☀️ sun,sunlight,summer,solar
+🌱 plant,plants,seed,seeds,soil,garden
+🌳 tree,trees,forest,forests,nature
+🌊 ocean,sea,river,rivers
+⛰️ mountain,mountains,rock,rocks,volcano
+☁️ weather,storm,climate
+🌙 moon,night,stars
+🐶 dog,dogs,pet,pets
+🐟 fish
+🐝 bee,insect,insects
+🦁 animal,animals,habitat,predator
+🧲 magnet,magnets,magnetic,force,forces
+⬆️ raise,lift,lifting
+🔁 repeat,repeats,cycle,again,review,practice,practices,feedback
+🪜 step,steps,sequence
+🔀 choose,choice,choices,decide,decision,decisions,option,options,change,changes,different
+🧭 guide,direction,directions,leadership,vision statement
+📣 announce,marketing,advertise,advertising,promote,promotion,brand,campaign
+🏪 customer,customers,client,clients,shopper,service desk
+🚨 alarm,alert,police,incident
+🗑️ waste,trash,dispose,disposal,discard
+📌 important,main idea,topic,theme,focus,summary,fact,facts
+🔗 cause,causes,effect,effects,link
+🧑🏾‍🤝‍🧑🏻 friend,friends,together,culture,cultures,cultural,diversity
+🏋🏽 training,trainer,athlete,coach
+⚔️ war,battle,soldier,soldiers,army,military
+🕊️ peace
+🚂 railroad,train car,migration,escape
+🏭 factory,industry,industrial,manufacturing,pollution
+⛽ fuel,oil,gasoline
+🛠️ project,projects,skill trade,trade,trades,workshop
+🧯 extinguisher
+🔊 loud
+🪙 coin,coins
+🎁 gift,benefit,benefits,bonus,reward,rewards
+🧳 move,moves,moved
+🪪 identification,ssn,social security,passport,visa,uscis
+🛡️ insurance,coverage,insured,warranty,liability
+🏜️ desert,sahara
+🐪 egypt,egyptian,nubia,nile
+👉 push,pushes,point to
+🪢 pull,pulls,rope
+🔺 triangle,triangles,pyramid,pyramids
+🟦 square,squares,rectangle,rectangles
+⭕ circle,circles,cylinder,sphere
+🧊 cube,cubes
+🪨 stone,stones,mineral,minerals,fossil,fossils
+🌋 lava,erupt
+🦋 butterfly,life cycle,caterpillar
+🐸 frog,frogs
+🐦 bird,birds
+🐄 cow,cattle,herd,herders,livestock
+🌾 farm,farms,farmer,farmers,crop,crops,wheat,grain,rice
+🌽 corn,harvest
+🏺 pottery,artifact,artifacts,archaeologist,archaeologists,museum
+⛺ camp,settlement,settlers,village,villages
+🏙️ city,cities,town,towns,urban
+🛣️ road,roads,street,streets,highway
+🎤 speech,speeches,announcer,rap
+📰 news,newspaper
+🖊️ pen,pencil,pencils
+🖼️ portrait,mural,gallery
+📺 television,tv
+🍽️ kitchen,cook,cooking,chef,restaurant,recipe
+🚿 shower,bath,bathroom
+🛏️ bed,bedroom
+🧑🏽‍🦯 assistive,cane
+👮🏽 officer,officers,sheriff
+🧑🏿‍🚒 firefighter,firefighters
+🥽 goggles,eye protection,safety glasses
+🪫 low battery
+🌈 light waves,rainbow,spectrum
+🌗 season,seasons,rotate,rotation,orbit,orbits
+🍃 leaf,photosynthesis
+🦠 microbe,microbes,pathogen,pathogens
+⚛️ atom,atoms,molecule,molecules,particle,particles
+🧫 organism,organisms
+⏳ long ago
+🗣️ verb,verbs,noun,nouns,sentence,sentences,grammar
+📓 journal,notebook,diary
+🖨️ print,printed,publish,published,publishing,publisher
+📗 e-book,isbn,copyright

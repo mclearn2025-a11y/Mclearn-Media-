@@ -1,0 +1,128 @@
+mk_count | count 5 🍎 | count 7 ⭐
+mk_order | seq 7 8 ?9 | seq 3 ?4 5
+mk_compare | cmp 6 2 more | cmp 5 9 less
+mk_add | add 4 2 🐞 | add 3 4 ⚽
+mk_sub | sub 7 2 🎈 | sub 6 4 🍪
+mk_ten | ten 6 4 | ten 9 1
+mk_teen | ten 10 5 | ten 10 2
+mk_shapes | shape triangle | shape cylinder
+m1_add20 | ten 8 6 | ten 7 8
+m1_sub20 | hop 9 1 5 | hop 4 1 8
+m1_missing | hop 5 1 6 | sub 13 4 🍓
+m1_tens | blocks 0.5.8 | blocks 0.3.6
+m1_compare | cmp 64 38 | cmp 52 57
+m1_ten_more | hop 45 10 1 | hop 72 -10 1
+m1_add100 | blocks 0.4.2 0.0.5 | blocks 0.2.8 0.0.6
+m1_time | clock 4 0 | clock 8 30
+m1_story | add 7 5 🚗 | cmp 13 8 more
+m2_add100 | blocks 0.3.4 0.2.5 | col 57 + 36
+m2_sub100 | col 68 − 25 | col 53 − 28
+m2_place | blocks 3.6.4 | blocks 7.2.5
+m2_skip | seq 20 30 40 ?50 | seq 45 50 55 ?60
+m2_add1000 | col 268 + 157 | col 503 − 241
+m2_evenodd | pairs 18 🍒 | pairs 23 🍒
+m2_money | coins qqd | coins qnnppp
+m2_time5 | clock 7 15 x | clock 5 45 x
+m2_arrays | rows 3 5 🌸 | rows 4 2 🍪
+m2_story | col 35 + 28 | lines 42 people;42 − 15 = 27;27 + 8 = 35
+m3_mult | rows 6 8 ⭐ 6 × 8 = 48 | rows 9 4 🍪 9 × 4 = 36
+m3_div | groups 6 4 🍪 24 ÷ 6 = 4 | groups 9 5 ⭐ 45 ÷ 9 = 5
+m3_story | groups 7 6 ✏️ | groups 4 8 🃏 32 ÷ 4 = 8 each
+m3_twostep | groups 3 8 🍊 24 − 5 = 19 left | groups 4 5 🖊️ 5 + 6 = 11 in that cup
+m3_round | round 260 270 263 | round 400 500 471
+m3_tens | groups 6 4 🔟 24 tens = 240 | groups 5 8 🔟 40 tens = 400
+m3_frac | frac 5/6 =5/6 shaded | circ slice 8 135 3/8_gone
+m3_fcompare | frac 2/5 4/5 =2/5 < 4/5 | frac 3/4 3/8 =3/4 > 3/8
+m3_area | rect 5 4 in feet | rect 7 2 in units
+m3_perim | rect 8 3 around cm | trip 6 7 9 m
+m3_elapsed | time 1:45 15_min 2:00 25_min 2:25 | time 5:20 1_hour 6:20 30_min 6:50
+m4_mult | area 30,4 10,2 340 + 68 = 408 | area 200,10,3 4 800 + 40 + 12 = 852
+m4_div | groups 5 9 🟠 9 each, 2 left over: 9 R 2 | lines 125 ÷ 4;12 ÷ 4 = 3 tens;4 goes into 5 once, 1 left;31 R 1
+m4_equiv | frac 1/2 4/8 =1/2 = 4/8 | frac 6/9 2/3 =6/9 = 2/3
+m4_fadd | frac 2/9 5/9 7/9 =2/9 + 5/9 = 7/9 | frac 7/10 3/10 =7/10 − 4/10 = 3/10
+m4_fwhole | frac 1/4 1/4 1/4 =3 × 1/4 = 3/4 | frac 4/5 4/5 =2 × 4/5 = 8/5
+m4_decfrac | grid 90 ~0.9_=_9/10 | grid 7 ~0.07_=_7/100
+m4_deccomp | grid 60 52 ~0.6_>_0.52 | grid 8 30 ~0.08_<_0.3
+m4_factors | rows 6 7 🔵 6 × 7 = 42 | groups 5 5 🔵 29 ÷ 5 leaves 4 over, so 5 does not fit
+m4_roundbig | round 52,000 53,000 52,731 | round 8,200 8,300 8,246
+m4_angles | angle 35 90 | angle 72 180
+m4_side | rect 9 6 in feet 54 ÷ 9 = 6 feet | rect 8 7 around meters
+m5_mult | area 143 20,5 2,860 + 715 = 3,575 | area 206 30,4 6,180 + 824 = 7,004
+m5_div | lines 651 ÷ 21;21 × 3 = 63;65 − 63 = 2, bring down 1;31 | lines 1,104 ÷ 46;46 × 2 = 92, 110 − 92 = 18;46 × 4 = 184;24
+m5_decadd | col 3.70 + 5.46 | col 8.00 − 2.35
+m5_decmul | lines 2.4 × 3;24 × 3 = 72;1 decimal place;7.2 | grid 56 ~7_rows_×_8_columns_=_0.56
+m5_fadd | frac 3/12 8/12 11/12 =1/4 + 2/3 = 11/12 | frac 5/6 3/6 2/6 =5/6 − 3/6 = 2/6 = 1/3
+m5_fmul | frac 3/5 3/10 =1/2 of 3/5 = 3/10 | frac 12/36 1/3 =12/36 = 1/3
+m5_fdiv | groups 6 3 🧀 6 ÷ 1/3 = 18 pieces | frac 1/5 1/10 =1/5 cut in 2 is 1/10
+m5_volume | box 5 3 2 30 | box 10 6 8 480
+m5_order | lines 20 − 3 × 4;20 − 12;8 | lines (9 + 3) ÷ 4;12 ÷ 4;3
+m5_coord | plane 6 1 s2 0 0 3 0 right_3;2 s2 3 0 3 5 up_5;3 p 3 5 | plane 6 1 s2 0 0 6 0 right_6;2 s2 6 0 6 1;3 p 6 1
+m5_pow10 | dot 470 1 2 470 | dot 325 2 -1 3.25
+m6_ratio | ratio 2 3 4 🍚 💧 | ratio 5 2 3 🔴 🔵
+m6_rate | groups 6 3 💵 $3 per pen | hop 0 50 3
+m6_pct | pct 20 60 | pct 15 40
+m6_fdiv | frac 2/3 4/6 =4 sixths fit in 2/3 | lines 5/8 ÷ 3/4;5/8 × 4/3;20/24;5/6
+m6_gcf | venn 3,6,12 5,10,20 1,2,4 Biggest_shared:_4 | venn 6,12,18 8,16 24 First_shared:_24
+m6_int | hop 0 -1 3 x | hop 0 -1 6
+m6_eval | machine 4;5x + 2;22 | machine 6;3(x − 1);15
+m6_eq1 | scale x + 7 = 15 / x = 15 − 7 / x = 8 | scale 4x = 36 / x = 36 ÷ 4 / x = 9
+m6_tri | tria 8 5 1 20_square_cm | tria 9 4 0 36_square_ft
+m6_mean | level 4,6,8,2,5 | middle 9,3,7,1,5
+m6_exp | power 2 3 | power 10 4
+m7_addint | hop -5 1 8 | hop 4 6 1
+m7_mulint | hop 0 -7 3 | groups 5 1 ✅ −40 ÷ −8 = 5
+m7_prop | ratio 1 5 4 📦 🍎 | groups 3 4 💵 $4 per pound
+m7_pct | pct 20 50 $ 20% off: pay $40 | bars 20,25 +$5 $5 ÷ $20 = 25% more
+m7_eq2 | scale 2x + 3 = 11 / 2x = 8 / x = 4 | scale 5x − 4 = 21 / 5x = 25 / x = 5
+m7_ineq | ray < 4 2x + 1 < 9;2x < 8;x < 4 | ray ≤ −4 −3x ≥ 12;÷ −3, flip the sign;x ≤ −4
+m7_circle | circ around 3 18.84_cm | circ inside 4 50.24_cm²
+m7_angles | angle 25 90 | angle 110 180
+m7_prob | bag 2 6 1/4 | die 5,6 1/3
+m7_like | tiles 4 5 2 1 6x_+_6 | tiles 7 -3 -5 8 2x_+_5
+m8_exprules | lines x^4 · x^3;x·x·x·x · x·x·x;4 + 3 = 7;x^7 | lines (x^2)^5;x^2·x^2·x^2·x^2·x^2;2 × 5 = 10;x^10
+m8_sci | dot 53000 5 -4 5.3 × 10^4 | dot 00071 1 3 7.1 × 10^−3
+m8_roots | sqr 8 | lines √20 = ?;4 × 4 = 16 and 5 × 5 = 25;16 < 20 < 25;between 4 and 5
+m8_eq | scale 6x + 1 = 4x + 9 / 2x + 1 = 9 / 2x = 8 / x = 4 | scale 3x + 10 = 5x / 10 = 2x / 5 = x
+m8_slope | plane 8 0 p1 1 1 _;0 p1 3 7 (3,_7) L;1 s2 3 1 3 7 rise_6;2 s2 1 1 3 1 run_2;3 l1 3 -2 | plane 6 0 p1 0 5;0 p1 4 3 (4,_3) D;1 s2 4 5 4 3 −2;2 s2 0 5 4 5 4;3 l1 -0.5 5
+m8_pyth | tri 3 4 5 h √25_=_5 | tri 5 12 13 q √144_=_12
+m8_sys | plane 9 0 l1 -1 9;0 l2 1 -1;3 p 5 4 | plane 7 0 l1 -1 6;0 l2 1 2;3 p 2 4
+m8_func | machine 4;3x − 2;10 | plane 8 0 p1 2 6;1 p1 1 5 (1,_5) D;1 p1 1 7;2 s2 1 0 1 8
+m8_vol | solid cyl 2 6 24π | solid cone 3 4 12π
+m8_trans | plane 5 0 p1 4 3;1 s2 4 3 4 -3;2 p 4 -3 | plane 7 0 p1 2 5 (2,_5) L;1 s2 2 5 5 5 +3;2 s2 5 5 5 4 −1;3 p 5 4 (5,_4) D
+m9_lin | scale 3(x + 2) = 21 / 3x + 6 = 21 / 3x = 15 / x = 5 | scale 2(x − 4) + 5 = 11 / 2x − 3 = 11 / 2x = 14 / x = 7
+m9_slopeint | plane 6 0 l1 3 -5;1 s2 1 -2 2 -2;1 s2 2 -2 2 1 3;2 p 0 -5 | plane 7 0 p1 1 4 (1,_4) R;0 p1 2 6 (2,_6) R;1 s2 2 4 2 6;3 l1 2 2
+m9_sys | plane 8 0 l1 -2 8;0 l2 1 -1;3 p 3 2 | plane 7 0 l1 -0.5 3.5;0 l2 1.5 -2.5;3 p 3 2
+m9_ineq | ray > 4 5x − 2 > 3x + 6;2x − 2 > 6;2x > 8;x > 4 | ray ≥ 4 2x + 9 ≤ 4x + 1;−2x + 9 ≤ 1;−2x ≤ −8;x ≥ 4 (flip)
+m9_poly | foil x +2 x +5 x^2 2x 5x 10 x^2_+_7x_+_10 | foil x −3 x +4 x^2 −3x 4x −12 x^2_+_x_−_12
+m9_factor | foil x +2 x +3 x^2 2x 3x 6 (x_+_2)(x_+_3) | foil x +3 x −5 x^2 3x −5x −15 (x_+_3)(x_−_5)
+m9_quad | plane 6 0 q1 1 -5 6;2 p 2 0 x_=_2 L;3 p 3 0 x_=_3 R | plane 17 0 q1 1 0 -16;2 p 4 0 4;2 p -4 0 −4 L
+m9_func | machine 3;x² + 2x;15 | machine −2;2x² − 1;7
+m9_growth | bars 3,7,11,15,19 +4 15 + 4 = 19 | bars 2,6,18,54,162 ×3 54 × 3 = 162
+m10_tri | ext 60 45 75 in | ext 40 85 125 out
+m10_par | parl 70 70 alt | parl 70 110 same
+m10_sim | sim 3,4,5 6,8,10 2 | sim 5,7,9 15,21,27 3
+m10_special | tri 6 6 6√2 h 6_×_√2 | tri 5 5√3 10 h 5_×_2_=_10
+m10_trig | tri 6 8 10 0 sin_=_6/10_=_3/5 | tri 6 8 10 0 tan_=_6/8_=_3/4
+m10_arc | circ edge 4 90 arc_=_2π | circ slice 6 120 area_=_12π
+m10_vol | solid cyl 3 5 45π | solid pyr 6 4 48
+m10_dist | plane 11 0 p1 2 4 (2,_4) D;0 p1 8 10;1 s2 2 4 8 10;3 p 5 7 (5,_7) R | plane 6 0 p1 1 1 (1,_1) D;0 p1 4 5 (4,_5) L;1 s2 1 1 4 1 3;1 s2 4 1 4 5 4;3 s1 1 1 4 5 5
+m10_dil | plane 13 0 v1 0 0 3 -2;1 p1 3 -2 (3,_−2) R;3 v1 0 0 12 -8;3 p 12 -8 | plane 6 0 p1 5 1;0 l2 1 0;1 s2 5 1 1 5;2 p 1 5
+m10_circle | plane 9 0 c1 2 -5 3;1 p 2 -5 (2,_−5) L;2 s2 2 -5 5 -5 3 | plane 12 0 c1 -1 4 7;1 p -1 4 (−1,_4) L;2 s2 -1 4 6 4 7
+m11_disc | plane 5 0 q1 1 3 1;3 p -2.62 0 _;3 p -0.38 0 2_answers R | plane 9 0 q1 1 2 5;2 s2 -9 0 9 0 never_touches
+m11_cx | foil 2 +i 3 +i 6 3i 2i i^2 5_+_5i | turn 180 x i^10_=_−1 i^2
+m11_rad | lines √48;√(16 × 3);4 × √3;4√3 | lines 27^(2/3);cube root of 27 = 3;3 × 3;9
+m11_expo | plane 8 0 e1 3 1.06;1 p1 0 3 start_300;3 p 8 4.78 +6% L | plane 8 0 e1 6 0.85;1 p1 0 6 start_900;3 p 6 2.26 −15%
+m11_log | power 5 2 | lines log 3 + log 4;multiply inside;3 × 4 = 12;log 12
+m11_comp | machine 4;x + 3;7;2x;14 | machine x;− 2;x − 2;÷ 5;(x − 2)/5
+m11_rem | machine 2;x² + 3x + 4;14 | machine −3;x² − 5;4
+m11_seq | hop 4 5 9 x | bars 3,6,12,24,48,96 ×2 term 6 is 96
+m11_rat | lines x^2 + 5x + 6 over x + 2;(x + 2)(x + 3) over (x + 2);cancel (x + 2);x + 3 | lines x^2 − 16 over x − 4;(x − 4)(x + 4) over (x − 4);cancel (x − 4);x + 4
+m12_rad | turn 90 x 90°_=_π/2 | turn 120 x 2π/3_=_120° 2π/3
+m12_unit | turn 150 sin sin_150°_=_1/2 | turn 180 cos cos_180°_=_−1
+m12_count | slots 5,4 5 × 4 = 20 ways | slots 5,4 20 ÷ 2 = 10 pairs
+m12_prob | frac 1/2 1/4 =1/2 × 1/2 = 1/4 | venn 0.3 0.2 0.2 0.3_+_0.2_+_0.2_=_0.7
+m12_z | bell 0.01 20,30,40,50,60,70,80 z_=_2 2 | bell 1 55,70,85,100,115,130,145 68%
+m12_interest | bars 1000,1100,1210 ×1.1 $1,210 | bars 500,520,540.8 ×1.04 $540.80
+m12_expeq | lines 2^(x + 1) = 16;2^(x + 1) = 2^4;x + 1 = 4;x = 3 | lines log base 5 of x = 2;x = 5^2;x = 25
+m12_series | bars 2,4,6,8,10,12,14,16,18,20 + 22 × 10 ÷ 2 = 110 | bars 1,2,4,8,16 ×2 1 + 2 + 4 + 8 + 16 = 31
+m12_vec | plane 9 1 s2 0 0 6 0 6;1 s2 6 0 6 8 8;3 v1 0 0 6 8 | plane 8 0 v1 0 0 2 3;1 v1 2 3 7 2;2 v2 0 0 7 2

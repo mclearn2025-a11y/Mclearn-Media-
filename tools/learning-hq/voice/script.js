@@ -19,6 +19,7 @@ const [out, shard = 0, shards = 1] = process.argv.slice(2);
     }
     console.error(slug, Object.keys(res[slug]).length);
   }
+  if (+shard === 0) { const K = await p.evaluate(() => k12Script()); for (const c in K) res[c] = Object.fromEntries(K[c].entries()); console.error('k12', Object.keys(K).length); }
   if (+shard === 0) { await p.goto('http://localhost:8799/kids/index.html'); await p.waitForFunction(() => window.kidsScript); res.kids = Object.fromEntries((await p.evaluate(() => kidsScript())).entries()); console.error('kids', Object.keys(res.kids).length); }
   require('fs').writeFileSync(out, JSON.stringify(res)); await b.close();
 })();

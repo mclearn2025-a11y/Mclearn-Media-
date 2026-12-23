@@ -1,0 +1,20 @@
+/* viz.js: animated pictures */
+.viz{display:block;width:100%;height:auto;max-width:560px;margin:0 auto;background:#fffdf5;border-radius:12px;font-family:inherit}
+.viz .vz{opacity:0}.viz .vz.on{opacity:1}.viz .vz.gone{opacity:0!important;animation:none!important}
+.viz .vz>*{transform-box:fill-box;transform-origin:center}
+.viz .vz.now{animation:vzFade .35s var(--dl) both}
+.viz .vz-pop.now>*{animation:vzPop .45s var(--dl) both}.viz .vz-drop.now>*{animation:vzDrop .5s var(--dl) both}.viz .vz-slide.now>*{animation:vzSlide .55s var(--dl) both}
+.viz .vz-rise.now>*{transform-origin:bottom;animation:vzRise .7s var(--dl) both}.viz .vz-write.now>*{animation:vzWrite .8s var(--dl) both}
+.viz .vz-draw.now [pathLength]{stroke-dasharray:1;animation:vzDraw .8s var(--dl) both}
+.viz .vz-turn{opacity:1;transform:rotate(0)}.viz .vz-turn.on{transform:rotate(var(--a))}.viz .vz-turn.now{animation:vzTurn 1.6s both}
+.viz.still .vz,.viz.still .vz *{animation:none!important}
+@keyframes vzFade{from{opacity:0}}@keyframes vzPop{from{transform:scale(.2)}60%{transform:scale(1.18)}}@keyframes vzDrop{from{transform:translateY(-60px)}70%{transform:translateY(4px)}}@keyframes vzSlide{from{transform:translateX(70px)}}@keyframes vzRise{from{transform:scaleY(0)}}@keyframes vzWrite{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 -5% 0 0)}}@keyframes vzDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}@keyframes vzTurn{from{transform:rotate(0)}}
+@media (prefers-reduced-motion:reduce){.viz .vz,.viz .vz *{animation:none!important}}
+@media print{.viz .vz{opacity:1!important}.viz .vz.gone,.viz .vz-swap{opacity:0!important}}
+.mh-job,.mh-watch{border-radius:12px;padding:12px 14px;margin:12px 0;border:2px solid var(--brand)}.mh-watch{border-color:#b45309}.mh-job p,.mh-watch p{margin:4px 0 0;font-size:1.05rem}
+.mh-steps{margin:8px 0;padding-left:1.5em;font-size:1.05rem;line-height:1.6}.mh-steps li{margin:4px 0;padding:2px 6px;border-radius:6px}.mh-steps li.on{background:var(--brand);color:var(--brand-ink)}
+.mh-ex{margin-top:14px}.mh-ex .mh-q{font-size:1.15rem;font-weight:700;margin:6px 0 10px}.mh-ex .viz{margin:0 auto 8px}.mh-solve{margin-top:10px}.mh-why{margin:8px 0 0}.mh-more{margin-top:10px}
+.k12v-slide .viz{max-width:460px;max-height:46vh}.k12v-scene,.k12v-steps{justify-content:flex-start}.k12v-line{font-size:1.2rem;font-weight:700;min-height:2.6em;margin:8px 0 0}.k12v-list{text-align:left;font-size:1.05rem;margin:6px auto;padding-left:1.4em;max-width:42ch}.k12v-list li{opacity:.25;margin:6px 0;transition:opacity .3s}.k12v-list li.on{opacity:1}
+.k12v-stage:has(.viz),.k12v-stage:has(.k12v-list),.k12v-stage:has(.k12v-ch),.k12v-stage:has(.k12v-check){aspect-ratio:auto;max-height:none;min-height:200px;height:auto}.k12v-slide .viz{max-height:none}
+.viz.story{max-width:600px;margin-bottom:10px}.viz.story .vz-pop.now>*{animation:vzPop .5s var(--dl) both,vzNod 2.4s calc(var(--dl) + .6s) ease-in-out 2}
+@keyframes vzNod{50%{transform:translateY(-3px) rotate(1deg)}}.sv-stage .sv-slide .viz{flex:none}
