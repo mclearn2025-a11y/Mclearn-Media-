@@ -58,6 +58,29 @@ def word(m):
     if w not in LETTERS and w.lower() in COMMON and len(w) > 1 or len(w) > 6: return w.lower() + ("'s" if tail else '')
     return spell(w, tail)
 
+BIBLE = re.compile(r'\b(Genesis|Exodus|Leviticus|Numbers|Deuteronomy|Joshua|Judges|Ruth|Samuel|Kings|Chronicles|Ezra|Nehemiah|Esther|Job|Psalms?|Proverbs|Ecclesiastes|Isaiah|Jeremiah|Lamentations|Ezekiel|Daniel|Hosea|Joel|Amos|Obadiah|Jonah|Micah|Nahum|Habakkuk|Zephaniah|Haggai|Zechariah|Malachi|Matthew|Mark|Luke|John|Acts|Romans|Corinthians|Galatians|Ephesians|Philippians|Colossians|Thessalonians|Timothy|Titus|Philemon|Hebrews|James|Peter|Jude|Revelation) \d')
+ELEC = {'kVA': 'kilovolt amps', 'VA': 'volt amps', 'mA': 'milliamps', 'kV': 'kilovolts', 'V': 'volts', 'W': 'watts', 'A': 'amps'}
+def math(t):
+    """Formulas the way a math or shop teacher reads them: P(A or B), n!/(n - r)!, 7/x, 3:2, 0.0012, 120 V."""
+    eq = '=' in t
+    t = re.sub(r'(?<=[\d%)]) x (?=[\d$(.])', ' times ', t)
+    t = re.sub(r'\by/o\b', 'year old', t); t = re.sub(r'\bc/o\b', 'complaining of', t); t = re.sub(r'\bs/p\b', 'S P', t)
+    if eq: t = t.replace('·', ' times '); t = re.sub(r'(?<=[\w²³!)Ω]) / (?=[\w($])', ' divided by ', t)
+    t = re.sub(r'(?<=\)) / (?=\()', ' divided by ', t); t = re.sub(r'(?<![\w])([a-z]) - (?=[a-z\d]\b)', r'\1 minus ', t)
+    prob = re.search(r'\bP\([A-Z]\b|\bP\(not', t)
+    for _ in range(3):
+        t = re.sub(r'\b([fghpPCENV])\(([^()]{1,30})\)(?!!)', lambda m: f"{m[1]} times {m[2]}" if re.match(r'\d+\s?[+−-]', m[2]) else f"{m[1]} of {m[2]}", t)
+    t = re.sub(r'(?<![\w.])([a-z]|\d+)\((?=[^()]*\s[+−-]\s)', r'\1 times (', t)
+    t = re.sub(r'\b([nrkx]|\d+)!(?=[\s/)=,.×(]|$)(?! [A-Z])', r'\1 factorial', t); t = re.sub(r'factorial\(', 'factorial times (', t); t = re.sub(r'\)!', ') factorial', t)
+    t = re.sub(r'(?<=[)l])/(?=\()|(?<=factorial)/', ' over ', t); t = re.sub(r'(?<![\w/])((?!f/)[a-zπ]|\d+)/([a-z]|\d+|(?=\())(?![\w/])', lambda m: m[0] if m[1].isdigit() and m[2].isdigit() or not eq and not (m[1] + m[2]).strip('abcdefghijklmnopqrstuvwyz') else f'{m[1]} over {m[2]}', t)
+    if prob: t = re.sub(r'\bA\b', '[A](/ˈA/)', t).replace('[A](/ˈA/)', ' QZA ')
+    t = re.sub(r'(?<![\d:.])(?<![A-Z][a-z]{2} )(\d{1,3}):(\d)(?![\d:]|[-–,]\s?\d)', r'\1 to \2', t) if not BIBLE.search(t) else t
+    if not BIBLE.search(t) and re.search(r'\b([Rr]atio|slope|scale|dilut|[Pp]itch|[Aa]spect|proportion)', t): t = re.sub(r'(?<![\d:.])(\d{1,3}):(\d{1,4})(?![\d:]| ?[ap]\.?m)', r'\1 to \2', t)
+    if re.search(r'\b(volts?|voltage|amps?|amperes?|ampacity|breakers?|circuits?|ohms?|current|fuses?|conductors?|AWG|NEC|phase|watts?|GFCI|wire|load|motor)\b|\d\s?(VA|kVA|mA|kV)\b|Ω', t):
+        t = re.sub(r'(?<=\d)[\s-]?(kVA|VA|mA|kV|V|W|A)\b(?!-)', lambda m: ' ' + (ELEC[m[1]].rstrip('s') if m[0][0] == '-' or re.search(r'(?<![\d.,])1$', m.string[:m.start()]) else ELEC[m[1]]), t)
+    t = re.sub(r'(?<![\d$.])0?\.(0\d+)\b', lambda m: 'zero point ' + ' '.join(DIG[int(d)] for d in m[1]), t)
+    return t
+
 def say(t):
     keep = []
     def snd(m): keep.append(f"[sound](/{m[1].replace('ː', '').replace('ɒ', 'ɑ').replace('r', 'ɹ')}/)"); return f' QZ{len(keep) - 1}QZ '
@@ -66,7 +89,7 @@ def say(t):
     t = re.sub(r'https?://\S+', ' the web address shown ', t)
     t = re.sub(r'\b([a-z][\w-]*)\.(gov|com|org|edu|net)\b(/[\w/-]+)?', lambda m: f"{m[1]} dot {dict(gov='gov', com='com', org='org', edu='E D U', net='net')[m[2]]}", t, flags=re.I)
     for k, v in FRAC.items(): t = re.sub(r'(\d)' + k, r'\1 and ' + ('a half' if v == '1/2' else 'a quarter' if v == '1/4' else v), t).replace(k, v)
-    t = re.sub(r'\b([fghPCR])\(([a-z\d])\)', r'\1 of \2', t); t = re.sub(r'(?<=[A-Za-z])~(?=[A-Za-z])', ' ', t)
+    t = math(t); t = re.sub(r'(?<=[A-Za-z])~(?=[A-Za-z])', ' ', t)
     t = re.sub(r'_{2,}', ' blank ', t)
     t = re.sub(r'(\w)([⁰¹⁴⁵⁶⁷⁸⁹⁻ⁿ]+)', lambda m: f"{m[1]} to the power of {m[2].translate(SUPS).replace('-', 'negative ')}", t).translate(SUBS).translate(SUPS)
     t = re.sub(r'\^\(?(-?\w+)\)?', lambda m: {'2': ' squared', '3': ' cubed'}.get(m[1], ' to the power of ' + m[1].replace('-', 'negative ')), t)
@@ -93,11 +116,11 @@ def say(t):
     for k, v in MARK.items(): t = t.replace(k, v)
     t = re.sub(r'\b[Ee]\.g\.,?', 'for example,', t); t = re.sub(r'\b[Ii]ncl\.', 'including', t); t = re.sub(r'\b[Aa]pprox\.', 'about', t); t = re.sub(r'\b[Ii]\.e\.,?', 'that is,', t); t = re.sub(r'\bvs\.?(?=\s)', 'versus', t); t = re.sub(r'\betc\.', 'et cetera.', t)
     t = re.sub(r'\bw/(?=\s)', 'with', t); t = re.sub(r'(?<=[A-Za-z])/(?=[A-Za-z])', ' or ', t).replace('/', ' ')
-    t = re.sub(r'\bid\b', spell('ID'), t); t = re.sub(r'QZ(\d+)QZ', lambda m: keep[int(m[1])], t)
     t = re.sub(r'\b([Mm])c[Ll]earn\b', 'McLearn', t)
     t = re.sub(r'[\[\]{}<>*_#^`"]', ' ', t).replace('—', ', ').replace('–', ' to ')
     t = re.sub(r'\s+([,.;:!?])', r'\1', t); t = re.sub(r'([,:;?!])[,:;.]+', r'\1', t)
-    t = re.sub(r"\b(?!QZ\d)([A-Z][A-Z0-9]+)('?s)?\b", word, t)
+    t = re.sub(r"\b(?!QZ\d|QZA\b)([A-Z][A-Z0-9]+)('?s)?\b", word, t)
+    t = re.sub(r'\bid\b', spell('ID'), t); t = re.sub(r'\bQZA\b', '[A](/ˈA/)', t); t = re.sub(r'QZ(\d+)QZ', lambda m: keep[int(m[1])], t)
     return re.sub(r'\s+', ' ', t).strip()
 
 def clip_id(t):
