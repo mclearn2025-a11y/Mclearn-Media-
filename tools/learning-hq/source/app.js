@@ -165,7 +165,7 @@ const COURSE_VERSIONS = {
   web_dev:1,
   welding:1
 };
-const FULL = Object.fromEntries(Object.keys(COURSE_VERSIONS).filter(id => CATALOG[id]).map(id => [id, {file:CATALOG[id].file, version:COURSE_VERSIONS[id], lessons:CATALOG[id].lessons, questions:CATALOG[id].questions}]));
+const FULL = Object.fromEntries(Object.keys(COURSE_VERSIONS).filter(id => CATALOG[id]).map(id => [id, {file:CATALOG[id].file, steps:CATALOG[id].steps, version:COURSE_VERSIONS[id], lessons:CATALOG[id].lessons, questions:CATALOG[id].questions}]));
 const loading = {};
 function applyFull(c, d){
   c.units = d.units;
@@ -219,13 +219,17 @@ function plainPair(d, l, n, [g, e, t, a, q, ch]){
   pair(l.practice[0], {task:t, answer:a});
   [l.quiz[0], d.questions[n]].forEach(o => pair(o, {q, choices:ch.map(c => c[0]), explanation:ch[o.answer][1], whyNot:ch.filter((_, k) => k !== o.answer)}));
 }
+/* Worked steps for math questions (learn/steps/<id>.json, keyed by the question). Course files stay as they are. */
+function stepLayer([d, st]){ const go = o => { if (Array.isArray(o)) return o.forEach(go); if (!o || typeof o !== 'object') return;
+  if (o.q && o.choices) { if (st && st[o.q] && !(o.steps || []).length) o.steps = st[o.q]; if (o.explanation) o.explanation = o.explanation.replace(/, choice [A-E],/, ','); return; } Object.values(o).forEach(go); };
+  go([d.units, d.questions]); return d; }
 function setWording(d){ const w = S.fullWords ? 1 : 0, put = x => { if (x && x.two) Object.assign(x, x.two[w]); };
   d.units.flatMap(u => u.lessons).concat(d.lessons || []).forEach(l => { put(l); (l.practice || []).forEach(put); (l.quiz || []).forEach(put); });
   (d.questions || []).forEach(put); if (d.goals2) d.objectives = d.goals2[1 - w];
   if (d.projects) d.projects = d.lessons.filter(l => l.apply).map(l => ({title:l.title, prompt:l.apply})); }
 function ensureFull(c){
   if (!FULL[c.id] || c.full) return null;
-  if (!loading[c.id]) loading[c.id] = fetch(FULL[c.id].file).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(primerLayer)
+  if (!loading[c.id]) loading[c.id] = Promise.all([fetch(FULL[c.id].file).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }), FULL[c.id].steps ? fetch(FULL[c.id].steps).then(r => r.ok ? r.json() : null).catch(() => null) : null]).then(stepLayer).then(primerLayer)
     .then(d => typeof withLang === 'function' ? withLang(c, d) : d).then(d => applyFull(c, d)).catch(e => { loading[c.id] = null; throw e; });
   return loading[c.id];
 }

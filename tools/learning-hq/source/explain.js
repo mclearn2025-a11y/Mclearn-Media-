@@ -247,7 +247,7 @@ if (typeof solveHTML === 'function') { const _exSolve = solveHTML; solveHTML = (
 
 /* Test hook, used by tests/run34-explain.js only (?extest). */
 if (/[?&]extest\b/.test(location.search)) {
-  const T = {exWrap, exPlain, exSent, exReply, exLevel1, exLevel2, exK12, EXR, EXS, byId, redraw, PV:typeof PV !== 'undefined' ? PV : null, save};
+  const T = {solveHTML, exWrap, exPlain, exSent, exReply, exLevel1, exLevel2, exK12, EXR, EXS, byId, redraw, PV:typeof PV !== 'undefined' ? PV : null, save};
   Object.keys(T).forEach(k => { window[k] = T[k]; });
   Object.defineProperty(window, 'S', {get:() => S, configurable:true});
 }

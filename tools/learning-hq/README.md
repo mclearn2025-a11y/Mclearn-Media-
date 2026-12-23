@@ -189,3 +189,8 @@ teaching language, its entry in LG_LIST (set `ready:true`), and its code in LANG
 - `story.js` + `story-words.txt`: picture cards for every other lesson video, shown as each sentence is spoken.
 - `k12Script()` gives the voice recorder every K-12 sentence.
 - Test: `tests/run40-visuals.js` (all math skills, moving counting video, sample lesson videos).
+
+## Worked steps for adult math (v731)
+- `learn/steps/<course>.json`: `{question text: [step, step, ...]}`. Loaded with the course and shown, open, after the question is answered. The course files stay unchanged.
+- `tools/learning-hq/steps/solve.py` holds the rules that write steps for standard question types from the question's own numbers.
+- `tests/check_steps.py` re-does every calculation and checks that the steps reach the marked answer (also runs before each deploy). `tests/run41-steps.js` checks it in a browser.

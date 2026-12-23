@@ -119,6 +119,7 @@ def build(learn_dir, evidence=None):
             st['official'] = official
             st['evidence'] = ev
             st['status'] = status(st, ev, official)
+        if os.path.exists(os.path.join(learn_dir, 'steps', d['id'] + '.json')): st['steps'] = 'steps/%s.json' % d['id']
         out[d['id']] = st
     return out
 
@@ -129,7 +130,7 @@ def load_evidence(src_dir):
 
 def js(learn_dir, src_dir):
     ev = load_evidence(src_dir)
-    files = [{'file': os.path.relpath(f, learn_dir).replace(os.sep, '/'), 'bytes': os.path.getsize(f)} for group in ('courses', 'languages') for f in sorted(glob.glob(os.path.join(learn_dir, group, '*.json')))]
+    files = [{'file': os.path.relpath(f, learn_dir).replace(os.sep, '/'), 'bytes': os.path.getsize(f)} for group in ('courses', 'languages', 'steps') for f in sorted(glob.glob(os.path.join(learn_dir, group, '*.json')))]
     return ('const CATALOG = ' + json.dumps(build(learn_dir, ev), separators=(',', ':'), sort_keys=True, ensure_ascii=False) + ';\n'
             + 'const OFFLINE_CONTENT = ' + json.dumps(files, separators=(',', ':')) + ';\n'
             + 'const EVIDENCE_NEXT_MONTHS = %d;\n' % ev.get('defaultNextMonths', 6))

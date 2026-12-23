@@ -40,6 +40,7 @@ jobs:
           python3 -I tools/learning-hq/tests/check_build.py
           python3 -I tools/learning-hq/tests/check_content.py
           python3 -I tools/learning-hq/tests/check_append_only.py
+          python3 -I tools/learning-hq/tests/check_steps.py
           node tools/learning-hq/tests/voice-controls.test.cjs
           node tools/learning-hq/tests/excellence-runtime.test.cjs
           node tools/learning-hq/tests/excellence-sw.test.cjs
