@@ -67,6 +67,7 @@ def math(t):
     t = re.sub(r'\by/o\b', 'year old', t); t = re.sub(r'\bc/o\b', 'complaining of', t); t = re.sub(r'\bs/p\b', 'S P', t)
     if eq: t = t.replace('·', ' times '); t = re.sub(r'(?<=[\w²³!)Ω]) / (?=[\w($])', ' divided by ', t)
     t = re.sub(r'(?<=\)) / (?=\()', ' divided by ', t); t = re.sub(r'(?<![\w])([a-z]) - (?=[a-z\d]\b)', r'\1 minus ', t)
+    if eq: t = re.sub(r'(?<=\)) - (?=[A-Za-z]?\()', ' minus ', t)
     prob = re.search(r'\bP\([A-Z]\b|\bP\(not', t)
     for _ in range(3):
         t = re.sub(r'\b([fghpPCENV])\(([^()]{1,30})\)(?!!)', lambda m: f"{m[1]} times {m[2]}" if re.match(r'\d+\s?[+−-]', m[2]) else f"{m[1]} of {m[2]}", t)
