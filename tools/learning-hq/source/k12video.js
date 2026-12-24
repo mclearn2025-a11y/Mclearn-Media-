@@ -21,7 +21,7 @@ function k12vCheck(c, sk){
     let it = null; try { it = mnSeeded('video ' + c.cid + sk.id, () => k12Set(sk)).find(x => !x.passage && !x.hear && !x.spell && (x.typed || (x.ch && x.ch.length > 1))); } catch (_) {}
     if (it) {
       const q = k12Plain(it.q), ans = it.typed ? it.ans : it.ch[it.a];
-      S.push({kind:'check', emo:'🤔', head:"Let's check", big:q, pic:it.pic || '', ch:it.typed ? null : it.ch.map(k12Plain), say:`Let's check. ${k12Speak(q)}${it.typed ? '' : ' Is it ' + it.ch.map(x => k12Speak(x)).join(', or ') + '?'} Think about it.`, think:5});
+      S.push({kind:'check', emo:'🤔', head:"Let's check", big:q, pic:it.pic || '', ch:it.typed ? null : it.ch.map(k12Plain), a:it.typed ? null : it.a, say:`Let's check. ${k12Speak(q)}${it.typed ? '' : ' Is it ' + it.ch.map(x => k12Speak(x)).join(', or ') + '?'} Think about it.`, think:it.typed ? 6 : 10});
       const st = c.sub === 'math' && MH[sk.id] ? mhSolve(it) : null;
       if (st) S.push({kind:'answer', emo:'✅', head:'The answer', big:k12Plain(String(ans)), list:st, parts:[`The answer is ${k12Plain(String(ans))}.`].concat(st), say:`The answer is ${k12Speak(String(ans))}.`});
       else S.push({kind:'answer', emo:'✅', head:'The answer', big:k12Plain(String(ans)), small:it.why ? k12Plain(it.why) : '', say:`The answer is ${k12Speak(String(ans))}. ${it.why ? k12Speak(it.why) : ''}`});
@@ -46,29 +46,39 @@ function k12vSlides(c, sk){
 }
 function k12vSecs(S){ return Math.round(S.reduce((t, s) => t + (s.sayParts ? s.sayParts.join('  ') : s.say).length / 14 + 1.2 + (s.think || 0), 0)); }
 function k12vSlideHTML(s, i, n){
-  const ch = s.ch ? `<ol class="k12v-ch">${s.ch.map((x, j) => `<li><b>${'ABCD'[j]}</b> ${esc(x)}</li>`).join('')}</ol>` : '';
+  const ch = s.ch ? `<div class="k12v-ch" role="group" aria-label="Tap your answer">${s.ch.map((x, j) => `<button type="button" data-act="k12vPick" data-j="${j}" class="${K12V && K12V.pick && K12V.pick[i] != null ? (j === s.a ? 'right' : j === K12V.pick[i] ? 'wrong' : '') : ''}"><b>${'ABCD'[j]}</b> ${esc(x)}</button>`).join('')}</div>` : '';
   return `<div class="k12v-slide k12v-${s.kind}" data-i="${i}">
     ${s.emo && !s.story ? `<div class="k12v-emo" aria-hidden="true">${s.emo}</div>` : ''}
     ${s.head ? `<p class="k12v-head">${esc(s.head)}</p>` : ''}
     ${s.story ? storySVG([s.say], {max:4, also:s.big, icon:s.emo}) : ''}${s.viz ? vizSVG(s.viz, s.n, s.big || s.parts[0]) : ''}${s.parts && !s.list ? `<p class="k12v-line">${mhH(s.parts[0])}</p>` : ''}${s.list ? `<ol class="k12v-list">${s.list.map(x => `<li>${mhH(x)}</li>`).join('')}</ol>` : ''}
     ${s.pic ? `<div class="k12v-pic">${s.pic}</div>` : ''}
-    ${s.big ? `<p class="k12v-big">${s.viz || s.kind === 'learn' ? mhH(s.big) : esc(s.big)}</p>` : ''}${s.letters ? `<p class="k12v-letters">${esc(s.letters)}</p>` : ''}${ch}
+    ${s.big ? `<p class="k12v-big">${s.viz || s.kind === 'learn' ? mhH(k12vTidy(s.big)) : esc(k12vTidy(s.big))}</p>` : ''}${s.letters ? `<p class="k12v-letters">${esc(s.letters)}</p>` : ''}${ch}
     ${s.small ? `<p class="k12v-small">${esc(s.small)}</p>` : ''}
     ${s.kind === 'end' ? `<button class="btn" data-act="k12vPractice">${ico('play')} Start practice</button>` : ''}
     ${s.think ? `<div class="k12v-think" aria-hidden="true"><span></span></div>` : ''}
   </div>`;
 }
+/* Gives the avatar arms: one points at the board and moves while the teacher talks. */
+const rmArms = svg => { const O = (/<path d="M52 262[^>]*fill="(#\w+)"/.exec(svg) || [0, '#1f6f63'])[1], K = (/<path d="M88 126[^>]*fill="(#\w+)"/.exec(svg) || [0, '#8a5230'])[1];
+  return svg.replace('viewBox="30 0 140 215"', 'viewBox="18 0 176 215"').replace('</svg>', `<g class="rm-arm"><path d="M138 176Q160 176 172 142" fill="none" stroke="${O}" stroke-width="22" stroke-linecap="round"/><circle cx="174" cy="130" r="11" fill="${K}"/><path d="M174 126L184 104" stroke="${K}" stroke-width="8" stroke-linecap="round"/></g></svg>`); };
+/* The teacher the learner made (kids/#team) stands beside the board and speaks every line. */
+const k12vTidy = t => String(t).replace(/ +([.,?!])/g, '$1');
+const k12vTeacher = say => { const [nm, svg] = typeof rmAvatar === 'function' ? rmAvatar('teacher') : ['Your teacher', '']; return `<div class="k12v-class"><div class="sv-av k12v-tch" aria-hidden="true">${rmArms(svg)}</div><div class="k12v-bub"><b>${esc(nm)}</b><p class="k12v-cap" id="k12vcap" aria-live="polite">${say}</p></div></div>`; };
+A.k12vPick = b => { if (!K12V) return; const s = K12V.slides[K12V.i], j = +b.dataset.j; K12V.pick = K12V.pick || {}; if (K12V.pick[K12V.i] != null) return; K12V.pick[K12V.i] = j;
+  document.querySelectorAll('#k12vstage .k12v-ch button').forEach((x, k) => x.classList.add(k === s.a ? 'right' : k === j ? 'wrong' : 'dim')); const cap = document.getElementById('k12vcap'); if (cap) cap.textContent = j === s.a ? 'Yes! You got it. Let\'s see why.' : 'Good try. Let\'s look at it together.';
+  if (typeof chime === 'function') chime(j === s.a); K12V.gen++; clearTimeout(K12V.tm); hushVoice(); const g = K12V.gen, on = K12V.playing; K12V.tm = setTimeout(() => { if (!K12V || g !== K12V.gen) return; if (on) k12vNext(g); else { K12V.i++; k12vPaint(); } }, 1500); };
 function k12VidBand(c, sk){
   const key = c.cid + '/' + sk.id;
   if (!K12V || K12V.key !== key) { k12vStop(); K12V = {key, slides:k12vSlides(c, sk), i:0, playing:false, tm:0, gen:0}; }
   const S = K12V.slides, secs = k12vSecs(S), m = Math.max(1, Math.round(secs / 60));
-  return `<section class="band k12-vid noprint" aria-labelledby="k12vh"><div class="row" style="justify-content:space-between"><h2 id="k12vh" class="h3">▶ Watch it</h2><span class="small muted">About ${m} minute${m === 1 ? '' : 's'} · ${S.length} pictures</span></div>
+  return `<section class="band k12-vid noprint" aria-labelledby="k12vh"><div class="row" style="justify-content:space-between"><h2 id="k12vh" class="h3">▶ Video class</h2><span class="small muted">About ${m} minute${m === 1 ? '' : 's'} · ${S.length} pictures</span></div>
     <div class="k12v-stage" data-sub="${esc(c.sub)}" id="k12vstage">${k12vSlideHTML(S[K12V.i], K12V.i, S.length)}
       ${K12V.playing ? '' : `<button class="k12v-bigplay" data-act="k12vPlay" aria-label="Play the video">${ico('play')}</button>`}</div>
-    <p class="k12v-cap" id="k12vcap" aria-live="polite">${esc(S[K12V.i].say)}</p>
+    ${k12vTeacher(esc(k12vTidy(S[K12V.i].say)))}
     <div class="k12v-bar"><button class="btn sm quiet" data-act="k12vStep" data-d="-1" aria-label="Previous picture">⏮</button>
       <button class="btn sm" data-act="k12vPlay" id="k12vpp">${K12V.playing ? '⏸ Pause' : '▶ Play'}</button>
       <button class="btn sm quiet" data-act="k12vStep" data-d="1" aria-label="Next picture">⏭</button>
+      <button class="btn sm quiet" data-act="k12vFull" aria-label="Full screen">⛶</button>
       <div class="k12v-dots" aria-hidden="true">${S.map((_, j) => `<i class="${j === K12V.i ? 'on' : j < K12V.i ? 'done' : ''}"></i>`).join('')}</div>
       <span class="small muted" id="k12vn">${K12V.i + 1} / ${S.length}</span></div>
     <p class="tiny muted">${soundOn() ? 'Watch the pictures while the narrator talks.' : k12vMuted() ? 'Your sound is off, so this plays with captions and moving pictures.' : 'Press play to turn the sound on. Captions always show.'}</p>
@@ -78,7 +88,7 @@ function k12vPaint(){
   const st = document.getElementById('k12vstage'); if (!st || !K12V) return false;
   const S = K12V.slides, s = S[K12V.i];
   st.innerHTML = k12vSlideHTML(s, K12V.i, S.length) + (K12V.playing ? '' : `<button class="k12v-bigplay" data-act="k12vPlay" aria-label="Play the video">${ico('play')}</button>`);
-  const cap = document.getElementById('k12vcap'); if (cap) cap.textContent = s.say;
+  const cap = document.getElementById('k12vcap'); if (cap) cap.textContent = k12vTidy(s.say);
   const pp = document.getElementById('k12vpp'); if (pp) pp.textContent = K12V.playing ? '⏸ Pause' : '▶ Play';
   const n = document.getElementById('k12vn'); if (n) n.textContent = `${K12V.i + 1} / ${S.length}`;
   document.querySelectorAll('.k12v-dots i').forEach((d, j) => d.className = j === K12V.i ? 'on' : j < K12V.i ? 'done' : '');
@@ -103,7 +113,7 @@ function k12vShow(){
   const s = K12V.slides[K12V.i], gen = K12V.gen;
   if (s.sayParts) { const stage = document.getElementById('k12vstage'), vz = stage.querySelector('.viz'), li = [...stage.querySelectorAll('.k12v-list li')], line = stage.querySelector('.k12v-line'), cap = document.getElementById('k12vcap');
     const go = k => { if (!K12V || gen !== K12V.gen || !K12V.playing) return; if (k >= s.sayParts.length) { K12V.speaking = false; K12V.tm = setTimeout(() => k12vNext(gen), 900); return; }
-      K12V.part = k; K12V.speaking = true; if (vz) vizStep(vz, k); if (line) line.innerHTML = mhH(s.parts[k]); if (cap) cap.textContent = s.sayParts[k]; li.forEach((x, i) => x.classList.toggle('on', i < k)); const t0 = Date.now(), move = vizTime(vz, k); vSay(s.sayParts[k], () => { K12V && (K12V.tm = setTimeout(() => go(k + 1), Math.max(450, move - (Date.now() - t0)))); }); };
+      K12V.part = k; K12V.speaking = true; if (vz) vizStep(vz, k); if (line) line.innerHTML = mhH(s.parts[k]); if (cap) cap.textContent = k12vTidy(s.sayParts[k]); li.forEach((x, i) => x.classList.toggle('on', i < k)); const t0 = Date.now(), move = vizTime(vz, k); vSay(s.sayParts[k], () => { K12V && (K12V.tm = setTimeout(() => go(k + 1), Math.max(450, move - (Date.now() - t0)))); }); };
     go(0); return; }
   const after = 700 + (s.think || 0) * 1000;
   clearTimeout(K12V.tm);
@@ -126,6 +136,7 @@ A.k12vPlay = () => { if (!K12V) return;
 A.k12vStep = b => { if (!K12V) return; const was = K12V.playing; k12vStop();
   K12V.i = Math.max(0, Math.min(K12V.slides.length - 1, K12V.i + +b.dataset.d));
   if (was) { K12V.gen++; K12V.playing = true; k12vShow(); } else k12vPaint(); };
+A.k12vFull = b => { const e = b.closest('.k12-vid'); if (document.fullscreenElement) { document.exitFullscreen(); return; } if (e.requestFullscreen) e.requestFullscreen().catch(() => e.classList.toggle('k12v-fs')); else e.classList.toggle('k12v-fs'); };
 A.k12vPractice = () => { k12vStop(); const b = document.querySelector('[data-act=k12Start]'); if (b) b.click(); };
 window.addEventListener('hashchange', () => { if (K12V && K12V.playing) k12vStop(); });
 /* Test hook, used by tests/run35-k12video.js only (?k12test). */

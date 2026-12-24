@@ -199,3 +199,10 @@ teaching language, its entry in LG_LIST (set `ready:true`), and its code in LANG
 - Course text: `source/src2012/text/` (u1–u8, `bank.txt`, `more.txt`, `longer.txt`), turned into course data by `src2012/parse.py`. Build with `python3 merge.py 2012`.
 - `source/promptlab.js` / `promptlab.css`: `#promptlab`, six hands-on stations. Nothing typed there leaves the device.
 - `source/prompt-library.txt`: `course id | study prompt | real-life prompt | caution`. Every course needs a line; `tests/run42-promptlab.js` fails if one is missing.
+
+## Kids World and avatar video classes (v733)
+- `source/kidworld.js` / `kidworld.css`: `#kids` (kindergarten to grade 8 math and reading). Map, Climb score with camps, Level Check, Cheer Quest, story shelf, friends and room. It reads and writes the same K-12 skill records, so stars, certificates and reports agree. Learner data: `S.k12.p[who].kw`.
+- Friends are drawn by `kwFriend(seed)`; every skill has its own. No outside art or characters.
+- `source/k12video.js`: the learner's avatar teacher stands at the board; "Let's check" choices can be tapped.
+- `source/room.js`: counselor, professor and tutor avatars (`RM_HI`). `rmArms()` adds the pointing arm.
+- Test: `tests/run43-kidworld.js`.
