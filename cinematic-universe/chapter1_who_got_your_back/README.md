@@ -15,7 +15,8 @@ Excluded on purpose: `mp-who-got-your-back-story-full.mp4`, the October silhouet
 ## Build
 ```
 python wgyb_screening_story_v4.py                       # 9:16 master, about 11 min on 2 cores
-./make_16x9.sh MP_WGYB_Ch1_Screening_Story_v4_9x16.mp4 MP_WGYB_Ch1_Screening_Story_v4_16x9.mp4
+./make_16x9_scenefill.sh MP_WGYB_Ch1_Screening_Story_v4_9x16.mp4 MP_WGYB_Ch1_Screening_Story_v4_16x9_SceneFill.mp4 wide_assets   # preferred 16:9, about 20 min
+./make_16x9.sh MP_WGYB_Ch1_Screening_Story_v4_9x16.mp4 MP_WGYB_Ch1_Screening_Story_v4_16x9.mp4   # older blurred-fill 16:9, kept for the record
 python ../tools/chapter_bridge.py --prev MP_WGYB_Ch1_Screening_Story_v4_9x16.mp4 \
     --next <Who_Am_I_9x16.mp4> --number TWO --title "WHO AM I?" --line "Everyone has a guess." \
     --out MP_Bridge_Ch1_to_Ch2_9x16.mp4

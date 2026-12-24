@@ -78,3 +78,17 @@ DECISIONS WAITING ON MICHAEL:
 3. Accept the blurred-fill 16:9, or ask for a scene-filled widescreen redesign.
 
 STATUS: PARTIALLY COMPLETE. Chapter One masters are done and self-verified. The Chapter 2 link is blocked on the Who Am I? files.
+
+## Update 2026-12-24 (later): scene-filled 16:9 (approved by Michael: "Ok Do it")
+- New file `MP_WGYB_Ch1_Screening_Story_v4_16x9_SceneFill.mp4`: 168,675,702 B, 309.800 s, 1920x1080 h264/aac,
+  SHA-256 363652f5bfed04c63d81f95984f6da12da896ffdc53e65a2dc67874a77ffbb77.
+  Built with `chapter1_who_got_your_back/make_16x9_scenefill.sh` and `wide_assets/`.
+- Method: the full 9:16 picture stays centred and is never cropped or stretched. Each side extends that frame's
+  own edge colours, blended with a heavily blurred mirror of the nearby scene (blurred enough that mirrored text
+  can't be read), shaded toward the outer edge, and joined with a 28 px feather so there is no seam.
+- Tests actually run: ffprobe; SHA-256; blackdetect (0 black segments); audio stream copied from the 9:16 master;
+  frames checked at 4, 10, 28, 60, 110.5, 143, 150, 250, 300 and 301 s. Reviewed by Claude only:
+  NOT INDEPENDENTLY REVIEWED.
+- Grade: A− (up from B+ for the blurred fill). Deduction: the sides are an extension of the scene, not newly
+  drawn widescreen scenery.
+- The blurred-fill 16:9 is kept as an earlier version, not deleted.
