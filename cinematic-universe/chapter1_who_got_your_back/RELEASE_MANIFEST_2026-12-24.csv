@@ -1,0 +1,4 @@
+file,bytes,sha256,duration_sec,width,height,video_codec,audio_codec,status
+MP_Bridge_Ch1_to_Ch2_9x16_v1_TEST.mp4,2075728,1b5ae00a6de69c833cb78f9c4253d5673506120db056a7643d516192ca4dd6c0,7.200000,1080,1920,h264,aac,probed
+MP_WGYB_Ch1_Screening_Story_v4_16x9.mp4,163932436,9a6be46d07e29b7a4960e8e587712427a8eb4acdb98462fda6d1bb42d770b65b,309.800000,1920,1080,h264,aac,probed
+MP_WGYB_Ch1_Screening_Story_v4_9x16.mp4,239459883,ab553fc15306178c044c49ba5b4d3b956d7299a795cad0436fe666efdcc44dce,309.800000,1080,1920,h264,aac,probed
