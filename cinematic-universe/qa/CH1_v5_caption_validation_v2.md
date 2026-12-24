@@ -1,0 +1,17 @@
+# Caption validation: MP_WGYB_Ch1_v5_with_Ending_English_v2.srt
+- Cues: 48
+- First cue: 00:00:11,000 · last cue ends: 00:05:22,600
+- Video: 323.016 s at 30 fps = 9690 whole frames = 323.000 s
+- Issues: 11
+  - cue 2 (00:00:18,000): very long (8.40 s)
+  - cue 3 (00:00:26,700): very long (11.10 s)
+  - cue 16 (00:01:25,284): very long (14.57 s)
+  - cue 36 (00:03:01,130): very long (18.77 s)
+  - cue 38 (00:03:25,700): very long (13.20 s)
+  - cue 39 (00:03:39,000): very long (14.50 s)
+  - cue 40 (00:03:56,300): very long (10.50 s)
+  - cue 41 (00:04:06,900): very long (10.90 s)
+  - cue 42 (00:04:17,900): very long (11.60 s)
+  - cue 43 (00:04:33,700): very long (18.00 s)
+  - cue 45 (00:05:01,500): very long (8.30 s)
+- Not checked here: whether the words match the singing (needs listening).
