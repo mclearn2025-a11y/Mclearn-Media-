@@ -1,0 +1,401 @@
+#U Building a strong prompt | The six parts of a good prompt, one at a time: goal, facts, reader, shape, limits and check.
+
+#L Start with the goal | Write a one-sentence goal that says what you want done and why.
+V Goal | The result you want when you are finished.
+V Action word | A word that tells the AI what to do, such as list, explain, compare or fix.
+C:
+Most bad prompts fail before the first word is typed. The person has not decided what they want. They hope the AI will figure it out. So the first part of a strong prompt is the goal.
+
+Before you type, finish this sentence: "When this is done, I will be able to..." If you can finish it, you have a goal. If you cannot, stop and think for one minute. That minute will save you ten.
+
+Start your prompt with an action word. An action word tells the AI what kind of work to do. Here are some good ones:
+- List: give me items, one after another.
+- Explain: help me understand.
+- Compare: show me how two things are alike and different.
+- Summarize: make it shorter and keep the main points.
+- Rewrite: keep the meaning and change the words.
+- Fix: find and correct mistakes.
+- Plan: put steps in order.
+- Quiz: ask me questions and check my answers.
+- Pick: choose one and tell me why.
+
+Weak words hide the job. "Help me with my budget" could mean make one, check one, explain one or cut one. "Find three places I could cut $50 from this budget" leaves no doubt.
+
+Next, add the reason. Say why you need it or what will happen next. The reason helps the AI make a hundred small choices that you did not think to spell out. "Explain how a car battery works" is fine. "Explain how a car battery works so I can tell if the shop is being straight with me" is better. Now the AI knows to talk about signs of a bad battery, fair questions to ask and what a test looks like.
+
+Ask for one main thing at a time. If you ask for a poster, a speech, an email and a budget in one message, each one gets a little attention and none gets enough. Do the first one, get it right, then do the next.
+
+And say if you want action or advice. "Can you suggest changes to this letter?" will get you a list of ideas. "Rewrite this letter" will get you a new letter. Both are useful. Choose the one you want.
+D:
+What if you do not know your goal yet? That is fine. Make finding the goal your goal. Try, "I feel stuck about my job. Ask me five questions, one at a time, to help me figure out what I want. Do not give advice until you have asked all five." Now the AI is helping you think, and you still have a clear job for it.
+
+You can also test your goal with a stranger. Read your prompt out loud. If a stranger off the street could tell you what a good answer would look like, your goal is clear. If they would say, "What do you mean?" so will the AI, except the AI will not ask. It will guess.
+
+Watch for hidden goals. Sometimes what you ask for is not what you need. "Write me a tough letter to my landlord" might hide the real goal, which is "get the heat fixed by Friday." If you tell the AI the real goal, it may write a firm, polite letter with a date and the words of your lease. That may work better than a tough one.
+
+Try this three-part pattern when you are in a hurry: action, thing, reason. "List (action) five snacks (thing) my son can eat on the bus without making a mess (reason)." It takes ten seconds, and it beats most prompts people type.
+E:
+Weak: "My resume."
+
+Better: "Look at my resume."
+
+Strong: "Find the three weakest lines in my resume and rewrite them. I am applying to be a front desk clerk at a hotel. I want the manager to see that I am good with people."
+
+The strong one has an action (find and rewrite), a number (three), a target (front desk clerk) and a reason (show I am good with people).
+A: Write three prompts you could really use this week. Start each one with an action word and end each one with the reason.
+P Fix the goal: "Do something with these sales numbers." | One way: "Find the two best and two worst months in these sales numbers and explain what might be behind them, so I can plan what to order for spring."
+P What hidden goal might be behind "Write an angry text to my brother"? | Maybe "Get my brother to pay me back without ending our friendship." Telling the AI that goal will lead to a better text.
+Q Which prompt has the clearest goal? | *Compare these two phone plans so I can pick the cheaper one for a family of four | It has an action, a thing and a reason. || Phones | There is no action or reason. || Help me with phone stuff | Help how? || Tell me what you think | About what, and for what?
+Q Why should you add the reason to a prompt? | *It helps the AI make small choices you did not spell out | The reason guides many details. || It makes the prompt look longer | Length is not the point. || AI tools will not run without it | They will run. They will just guess more. || It proves you are honest | The reason is there to guide the answer.
+Q You type, "Can you suggest changes to my letter?" What will you most likely get? | *A list of ideas, not a new letter | You asked for suggestions. || A finished new letter | For that, say "rewrite my letter." || Nothing at all | You will get something. || A phone call | A chat tool will not call you.
+T:
+Have you ever walked into a room and forgotten why you came in? You stand there looking around, hoping something will remind you.
+
+A lot of prompts are like that. People open the app and start typing before they know what they came for. This lesson gives you one short sentence to finish first. After that, the prompt almost writes itself.
+X:
+Coach Reed types, "Basketball practice." He gets a page of history and rules. He tries again: "Plan a 60-minute practice for ten-year-olds who are new to the game. Goal: they can all dribble with either hand by the end of the month." Now he has a plan he can carry onto the court.
+K What is something you have been putting off, and what is the real goal behind it? | A strong answer states a result, not just a task, such as "feel ready for Monday" and not just "clean my desk."
+K Why is asking for four things at once a problem? | A strong answer says each part gets less attention and it is harder to check and fix.
+N You need a flyer, a budget and a speech for a fund-raiser. How should you start? | *Ask for one, get it right, then ask for the next | Put all three in one long message | Ask for the flyer and hope the rest appears | Wait until you feel inspired || One job at a time gets full attention and is easy to check.
+O You wrote three prompts that start with an action word | Each one ends with a reason
+R What do you usually do first: start typing, or decide what you want?
+W how to write clear AI prompts with a goal
+S ANT GOO
+
+#L Give the facts it needs | Choose the background facts an AI needs and leave out the ones it does not.
+V Background | Facts about your situation that help the AI fit its answer to you.
+V Source text | Words you paste in for the AI to use, such as notes, a letter or an article.
+C:
+AI knows a lot about the world and nothing about your Tuesday. The second part of a strong prompt is the facts only you have.
+
+Think about what a helper would need to know. These five questions catch most of it:
+- Who is involved? "My daughter is seven and just learned to swim."
+- What is the situation? "We have a small yard with no shade."
+- What have you tried already? "We tried a kiddie pool. She was bored in ten minutes."
+- What are the hard facts? Dates, prices, names, sizes, rules.
+- What matters most? "Safety first, then cost."
+
+You do not have to write full sentences. A short list of facts works well. AI reads a plain list just fine.
+
+If the answer must come from a certain paper, paste the paper. Then tell the AI what to do with it. "Use only the notes below. If the answer is not in the notes, say so." This one habit cuts down on made-up facts more than any other.
+
+Too few facts lead to a general answer. Too many facts can bury the one that matters. How do you know which to keep? Ask, "Would the answer change if this fact were different?" If yes, keep it. If no, leave it out. When you ask for a dinner idea, your child's peanut allergy changes the answer. The color of your kitchen does not.
+
+Say what you have already tried. This saves you from getting the same three ideas you already know. "I have turned it off and on, checked the plug and tried another outlet. The lamp still will not light." Now the AI can skip ahead.
+
+Some facts do not belong in a prompt at all. Leave out passwords, bank numbers, Social Security numbers and other people's private details. You can almost always get the same help with the names taken out. "A coworker" works as well as the person's full name. There is a full lesson on this later in the course.
+
+If you are not sure what facts it needs, ask. Add this line to the end of any prompt: "Before you answer, ask me any questions you need." You will be surprised how good the questions are.
+D:
+Tell the AI which facts are certain and which are guesses. "The party is Saturday. I think about 30 people will come." Now it can plan for 30 and suggest what to do if 45 show up.
+
+Tell it about limits in the real world. You have $40. You only have a microwave. The store closes at nine. Your grandmother cannot climb stairs. These facts shape the answer more than anything else, and people forget them because they seem so obvious. They are obvious to you. The AI has no way to know.
+
+Label your facts when there are a lot of them. Put a short name before each group:
+
+Family: two adults, a teen and a baby.
+Money: $200 for the week.
+Kitchen: stove, no oven.
+Need: five dinners.
+
+Labels make it easy for the AI to find things and easy for you to change one line next week.
+
+You can build a short "about me" note and use it again and again. Write five to eight lines about your work, your readers, your style and your limits. Save it on your phone. Paste it at the top when it helps. It might say, "I run a two-person cleaning business. My customers are mostly older people. I like short, warm messages. I do not use slang." With that note in place, even a quick prompt comes back sounding like you.
+
+Remember to update it. An old note with last year's prices will quietly put last year's prices in every answer.
+E:
+Weak: "Plan a birthday party."
+
+Strong: "Plan a birthday party for my son.
+He is turning nine and loves bugs.
+Guests: about 12 kids, 2 parents to help.
+Place: our backyard, no shade. It will be hot.
+Money: $75 for everything.
+One guest cannot have nuts.
+We did a pool party last year, so no pool.
+Give me a two-hour plan with times, a shopping list and one backup idea for rain."
+
+Every line changes the answer. Nothing extra is there.
+A: Write a short "about me" note with five to eight lines you could paste into many prompts. Leave out anything private.
+P You ask for a workout plan. Which facts change the answer: your knee hurts, you own two dumbbells, your shoes are blue, you have 20 minutes? | Keep the knee, the dumbbells and the 20 minutes. Your shoe color changes nothing. For real pain, also ask a doctor before you start.
+P Add one line that stops the AI from making up facts about a report you pasted. | "Use only the report below. If something is not in it, tell me it is not there."
+Q How can you tell if a fact belongs in your prompt? | *Ask if the answer would change if the fact were different | If it would, keep it. || Keep every fact you can think of | Too many facts can bury the important one. || Leave all facts out to save space | Then the AI has to guess. || Keep only the facts that make you look good | Leave out nothing that matters to the answer.
+Q What does "use only the text below" help with? | *It cuts down on made-up facts | The AI works from your paper, not from a guess. || It makes the answer rhyme | That line does not change style. || It makes the text private | It does not change who can see it. || It makes the AI faster at math | It has nothing to do with math.
+Q Which line should never be in a prompt? | *Your bank account number | It is private and is almost never needed. || Your budget for the party | That helps the AI plan. || The number of guests | That helps too. || What you tried last year | That saves you from repeats.
+T:
+Say you call a friend for directions. The first thing they ask is, "Where are you now?" They cannot help until they know.
+
+AI needs to know where you are, too. Not on a map, but in your life. This lesson shows you which facts to hand over, which to skip and which to keep to yourself.
+X:
+Mrs. Alvarez wants help with a letter to her son's school. First she writes only, "He is having trouble." Then she adds: "He is in 4th grade. He reads well but freezes on timed tests. His teacher is kind. I want to ask for a meeting, not blame anyone." The letter that comes back is one she is proud to send.
+K What fact about your life would change most of the answers you get from AI? | A strong answer names a real limit or need, such as time, money, health or who they care for, and says how it changes answers.
+K Why do people forget to tell AI the most obvious facts? | A strong answer says those facts feel so normal that we forget others cannot see them.
+N You want help writing about a problem with a coworker. What should you include? | *What happened, with no names | Their full name and home address | A photo of them | Private things you heard about them || The AI needs the situation, not the person's identity.
+O Your note has five to eight lines | It has nothing private in it
+R What do people always have to ask you before they can help you?
+W how to give context to AI
+S ANT OAI
+
+#L Name the reader and the voice | Tell the AI who will read the answer, how it should sound and what role to take.
+V Reader | The person who will read or use what the AI makes.
+V Tone | How the words feel, such as warm, firm, funny or formal.
+V Role | A job or point of view you give the AI, such as "act as a patient math tutor."
+C:
+A note to your boss and a note to your best friend can carry the same news and sound nothing alike. The third part of a strong prompt tells the AI who is on the other end.
+
+Name the reader. Say who they are, what they already know and what they care about. "For my grandmother, who has never used a smartphone." "For busy nurses reading between patients." "For a judge at the science fair." One line like that changes the words, the length and the examples.
+
+If the reader is you, say so, and say your level. "Explain it to me like I am new to this. I left school in tenth grade, and I learn best from examples." There is no shame in that. It gets you a better answer. If the answer is still too hard, say, "Simpler, please. Use everyday words and one example from a kitchen."
+
+Name the tone. Tone is how the words feel. "Warm but professional" is a start. It is even better to show what you mean. "Friendly, like a neighbor. Short sentences. No jokes." If you have a piece of writing you like, paste a few lines of your own and say, "Match this voice."
+
+Give the AI a role when it helps. A role is a job you ask it to play. "Act as a job interviewer for a grocery store." "Act as a strict editor." "Act as a customer who is upset about a late order." Roles are great for practice and for feedback, because they tell the AI which point of view to take.
+
+Know what a role cannot do. Telling the AI, "You are a doctor," does not make it one. It may change how it talks, but it does not add training, a license or any facts about your body. A role shapes the voice and the focus. It does not turn a guess into the truth.
+
+Put it together: "You are a patient tutor. My reader is my 11-year-old niece, who hates fractions. Be cheerful and use pizza. Two short paragraphs." In four short lines, you have set the role, the reader, the tone and the size.
+D:
+Tone words can mean different things to different people. "Professional" might mean stiff to one person and just polite to another. When the tone comes out wrong, do not only repeat the word. Say what is off. "This sounds stuffy. Use words people say out loud. Cut the word 'utilize.'" Or give two sides of a line: "Kind but not mushy. Clear but not cold."
+
+You can ask for the same message for several readers. "Write this news three ways: for the staff, for the customers and for the local paper." Then you can see how the facts stay the same while the words move.
+
+Roles are strongest when you name what the role cares about. "Act as an editor" is fine. "Act as an editor who cares most about cutting extra words" gives you sharper help. "Act as a hiring manager who has 60 seconds for each resume" gets you honest, useful notes.
+
+Use the reader to test a finished draft, too. Ask, "Read this as a tired parent at 9 p.m. What would confuse you? What would you skip?" That one question will often find more problems than a full spelling check.
+
+Be careful with asking AI to copy a living person's style or to speak as a real person. Asking for "short, plain sentences" is fine. Making it look like a real person said something they never said is not. It can mislead people and hurt someone.
+E:
+The news: the office will close at noon on Friday.
+
+To staff: "Good news. We are closing at noon this Friday. Please finish your time sheets before you go."
+
+To customers: "We will close early, at noon, this Friday. If you need us before the weekend, please call by 11 a.m. We open again Monday at 8."
+
+Same fact. Different reader. Each one tells that reader what they need to do.
+A: Pick one message you need to send. Ask an AI to write it for two different readers. Write down three things that changed.
+P Write one line that sets the reader and the tone for a note about a late payment from a good customer. | "The reader is a loyal customer of six years who missed one payment. Be warm and respectful, and make it easy for them to pay."
+P What is wrong with counting on "You are a lawyer" to make a contract safe? | The role changes the voice, not the facts. It does not know your state's law for sure or your case. A real lawyer should review it.
+Q What does naming the reader change? | *The words, the length and the examples | A good answer fits the person who will read it. || Only the greeting | It changes much more than hello. || The cost of the app | Price has nothing to do with it. || Nothing at all | It is one of the strongest parts of a prompt.
+Q What can a role NOT do? | *Give the AI a license or real facts about you | A role shapes the voice and focus only. || Change the point of view | It does that well. || Help you practice an interview | That is one of its best uses. || Set the tone | It often does.
+Q The tone came out too stiff. What is the best next step? | *Say what is off and give an example of words you like | Clear feedback works better than repeating a label. || Type the same prompt again | You will likely get the same stiffness. || Give up and use it anyway | One more line can fix it. || Ask for it in a new font | A font does not change tone.
+T:
+Think about how you talk to a baby, to a police officer and to your best friend. You do not plan it. You just know.
+
+AI does not know who is in the room. You have to tell it. In this lesson you will learn to say who is listening, how it should feel and what part the AI should play. That is when the writing starts to sound right.
+X:
+Terrance is nervous about a job interview. He types, "Act as the manager of a tire shop. Ask me one question at a time. After each answer, tell me one good thing and one thing to fix." Twenty minutes later he has answered eight questions and feels ready.
+K Whose voice do you admire in writing or speaking? What makes it sound that way? | A strong answer names clear features, such as short sentences, humor or calm, and not only "it is good."
+K When could giving AI a role mislead you? | A strong answer says a role can sound like an expert without being one, and gives an example such as health or law.
+N You want feedback on your speech. Which role helps most? | *A kind but honest listener who tells me where they got bored | A robot | The smartest person who ever lived | Someone who agrees with everything I say || You need honest notes from the point of view of a real listener.
+O You wrote one message for two readers | You listed three things that changed
+R Who is the hardest person for you to write to, and why?
+W how to set tone and audience in AI prompts
+S ANT GOO
+
+#L Shape the answer | Ask for the length, layout and order you want so the answer is ready to use.
+V Format | The shape of the answer, such as a list, a table, a letter or steps.
+V Outline | The main points of something, in order, before the full writing.
+C:
+You asked a good question. The answer is right. But it is six long paragraphs, and you needed something to stick on the fridge. The fourth part of a strong prompt is the shape.
+
+Tell the AI what the finished thing should look like. Some shapes to ask for:
+- a list with a set number of items
+- numbered steps, in order
+- a table, with the columns named
+- a short paragraph
+- an email with a subject line
+- a script with two speakers
+- a checklist
+- a calendar by day or by hour
+
+Give a size. AI tools often write more than you need. Say, "in three sentences," "under 100 words," "five bullets, one line each" or "fits on one page." Counting words is hard for AI, so it may miss by some. If the size must be exact, check it yourself or ask it to cut again.
+
+For a table, name the columns. "Make a table with these columns: Store, Price, Distance, Why I might pick it." If you do not name them, the AI will choose, and it may leave out the one you care about.
+
+Say what comes first. "Start with your answer, then give the reasons." This is one of the most helpful lines you can learn. It puts what you need at the top. For a message to a busy person, say, "Put the request in the first sentence."
+
+Say what to leave out, but say it as what to do when you can. "Write in plain paragraphs" works better than "do not use bullets." "Use words a 12-year-old knows" works better than "do not be complicated." Telling the AI what you do want gives it something to aim at.
+
+If you will copy the answer into something else, say where it is going. "This will go in a text message." "I will paste this into a spreadsheet." "This will be read out loud." Each of those changes the shape. Words that will be read out loud should not have symbols or long lists in them.
+
+Want to be sure? Give a blank form and ask the AI to fill it in. You will learn more about that in the lesson on templates.
+D:
+For anything longer than a page, ask for the outline first. "Give me an outline with five main points. Wait for me to approve it before you write." It is much easier to move a line in an outline than to rebuild a full draft. This one habit saves time and tokens.
+
+You can use layers. Ask for a short answer now and leave the door open: "Give me the answer in two sentences. Then list three things I could ask to go deeper." You get what you need fast, and you choose if you want more.
+
+Pick the shape that fits the job. Use a list when the items stand alone. Use numbers when order matters. Use a table when you are comparing two or more things on the same points. Use a paragraph when the ideas depend on each other. A table of feelings is silly, and a paragraph of prices is hard to read.
+
+Watch for shapes that fool you. A neat table can make shaky facts look solid. A numbered list can make it seem like number one is the best when the AI just listed them in any order. Ask, "Is this in order of importance? What is the order based on?"
+
+If a tool keeps giving you the wrong shape, show it one. Write the first item the way you want it, then say, "Continue in exactly this form until you have ten." It will usually follow your lead.
+E:
+Weak: "Compare these three used cars."
+
+Strong: "Compare these three used cars in a table. Columns: Car, Price, Miles, Good points, Worries. Under the table, tell me in two sentences which one you would look at first for a new driver, and why. Last, list three questions I should ask the seller."
+
+Now the answer can go straight from the screen to the car lot.
+A: Take one question you care about. Ask for the answer in three shapes: a list, a table and a short paragraph. Write which one helped you most and why.
+P You need chores for three kids for a week. Describe the shape you would ask for. | "Make a table. One row for each day, one column for each child. One chore in each box. Give no child the same chore two days in a row."
+P Rewrite as what to do: "Do not be long and boring." | "Answer in four short, lively sentences."
+Q When is a table the best shape? | *When you compare several things on the same points | Rows and columns line them up. || When you tell a story | A story flows better in paragraphs. || When there is one simple answer | One sentence will do. || When you write a love letter | Feelings do not fit in columns.
+Q Which line usually works better? | *Write in plain paragraphs | It tells the AI what to aim for. || Do not use any bullets | It says what to avoid, but not what to do. || Do not do it wrong | The AI cannot tell what wrong means to you. || No bad formatting | That is not clear.
+Q Why ask for an outline first on a long piece? | *It is easier to fix a line than a full draft | You save time and tokens. || Outlines are always free | They use tokens too, just fewer. || AI cannot write without one | It can, but you may not like the result. || It makes the writing longer | The point is to get it right, not longer.
+T:
+Picture buying a couch online. It is the right color and the right price. Then it will not fit through the door.
+
+A good answer in the wrong shape is like that. You still cannot use it. In this lesson you will learn to measure the door first. You will tell the AI how long, what layout and what order, so the answer fits right where you need it.
+X:
+Ms. Grant teaches third grade. She asks for "facts about frogs" and gets an essay. Then she asks, "Give me 12 frog facts, each under 10 words, one on each line. I will cut them into cards." She prints the page and hands out the scissors.
+K What shape helps you learn best: lists, tables, stories or pictures? How do you know? | A strong answer gives an example of a time that shape worked and how they would ask for it.
+K How can a neat table fool you? | A strong answer says a tidy look can hide weak or made-up facts, so the facts still need checking.
+N Your boss reads email on her phone while walking. How should you ask for the message? | *Three short sentences with the request first | A full page with headings | A table with nine columns | A long story with the request at the end || On a phone, short and first wins.
+O You asked for one answer in three shapes | You wrote which one helped most and why
+R Do you tend to get answers that are too long, too short or in the wrong shape?
+W how to ask AI for a table or list format
+S ANT GOO
+
+#L Set limits and show what done looks like | Add rules, limits and a finish line so the AI knows when the answer is good enough.
+V Limit | A rule the answer must stay inside, such as cost, time, words or topics.
+V Finish line | A clear description of what a good, finished answer must have.
+C:
+A builder needs two things before starting: what not to touch and what "finished" means. The fifth part of a strong prompt is the limits. The sixth is the finish line.
+
+Limits keep the answer inside the lines of your real life. Common limits:
+- Money: "Nothing over $25."
+- Time: "Each step must take under 10 minutes."
+- Tools: "I only have a phone."
+- Words: "No words my students would not know."
+- Topics: "Leave out politics."
+- Facts: "Do not add anything that is not in my notes."
+- Safety: "It must be safe for a child under three."
+
+Give the reason for a limit when it is not clear. "No loud steps, because the baby sleeps in the next room" lets the AI catch other loud things you did not think of. A reason does more work than a bare rule.
+
+Keep your limits few and clear. Fifteen rules are hard for anyone to follow. If you have a lot, mark the ones that matter most. "The first two rules are a must. The rest are nice to have."
+
+Check that your rules do not fight each other. "Cover every detail, in 50 words" cannot be done. "Be very formal and sound like a teenager" pulls two ways. When rules clash, the AI picks one, and you may not like which.
+
+Now the finish line. Say how you will judge the answer. Teachers do this with a grading sheet. You can do it in one or two lines:
+- "A good answer has three choices, a price for each and one clear pick."
+- "It is done when a new worker could follow it without asking me anything."
+- "Before you give it to me, check that every date is a weekday."
+
+That last kind is powerful. You ask the AI to check its own work against your list. It does not catch everything, but it catches a lot of plain slips. For some newer tools that already check themselves, one short check line is plenty.
+
+Last, tell the AI what to do when it gets stuck. "If you do not have enough information, ask me. Do not guess." Now it has a safe way out, and you get a question, not a made-up answer.
+D:
+You now have all six parts. Here they are in one place: goal, facts, reader, shape, limits, finish line. You will not need all six each time. A quick question may need only the goal. A job that matters may need every one.
+
+Here is how to decide. The more it matters, and the more it depends on your own life, the more parts you use. "What is a synonym for happy?" needs nothing more. "Write the letter that asks my landlord for more time" needs all six.
+
+Shouting does not help. Typing "IMPORTANT!!! YOU MUST!!!" was a common trick with older tools. Newer ones follow plain directions well, and too much force can make them overdo one rule and forget the rest. Say it once, clearly.
+
+There is a time to give fewer limits. When you want new ideas, too many rules can box the AI in. Start wide: "Give me 15 names for my food truck. Be bold. Some can be silly." Then tighten: "I like 3, 7 and 11. Give me ten more like those, two words or less, easy to spell." Wide first, then narrow, is a good rhythm for creative work.
+
+When you find limits you use again and again, save them. A saved list of house rules, such as "plain words, no long dashes, start with the answer," can go at the end of any prompt.
+E:
+"Write a lost dog post for our neighborhood page.
+Facts: brown and white beagle named Biscuit, red collar, lost Sunday near Oak Street Park, shy with strangers.
+Reader: neighbors who scroll fast.
+Shape: under 60 words, the most important fact first.
+Limits: do not include our home address. Ask people not to chase him.
+Finish line: someone who sees the dog should know his name, what he looks like and how to reach us."
+
+The limits protect the family and the dog. The finish line makes sure nothing is missing.
+A: Write a full prompt with all six parts for something you need. Label each part. Then cross out any part that does not change the answer.
+P Find the clash: "Give me a full history of jazz with every major player, in two sentences." | "Every major player" and "two sentences" cannot both be done. Pick one, or ask for the five most important players in five sentences.
+P Write a finish line for a recipe. | "It is done when a person who has never cooked could follow it, with every amount, every time and what it should look like at each step."
+Q What is a finish line in a prompt? | *A clear description of what a good answer must have | It tells the AI how you will judge the work. || The last word you type | It is about quality, not position. || A time limit on the app | That is a setting. || The end of the chat | It is part of your request.
+Q Why give a reason with a limit? | *The AI can apply the same idea to things you did not list | A reason stretches further than a bare rule. || Rules without reasons are not allowed | They are allowed. Reasons just help. || It makes the prompt polite | Manners are fine, but that is not why. || It uses up extra tokens | That would be a cost, not a benefit.
+Q What is wrong with "Cover every detail in 50 words"? | *The two rules fight each other | The AI must break one of them. || It is too polite | Politeness is not the problem. || It has no question mark | A command does not need one. || Fifty is an odd number | It is even, and that does not matter.
+T:
+If you tell a teenager, "Clean your room," you might find everything pushed under the bed. If you say, "Clean means the floor is clear, the bed is made and nothing is under it," you get a clean room.
+
+You just set limits and a finish line. AI needs them just as much. With this lesson you will have all six parts of a strong prompt.
+X:
+Nadia asks for a meal plan and gets salmon every night. She adds, "Limits: $60 for the week, no fish, nothing that takes over 30 minutes. Good means I can cook it while helping with homework." The next plan has tacos, soup and breakfast for dinner. She can live with that.
+K What is a rule in your life that would confuse a stranger until you gave the reason? | A strong answer gives the rule, the reason and another thing the reason would also cover.
+K When would fewer limits get you a better answer? | A strong answer says when you want lots of new ideas, and that you can add limits later to narrow them down.
+N Your prompt has 18 rules, and the AI keeps breaking some. What should you do? | *Keep the few that matter most and mark them | Add ten more rules about following rules | Write them all in capital letters | Blame the app and quit || Fewer, clearer rules are easier to follow and easier for you to check.
+O Your prompt has all six parts with labels | You crossed out any part that did not change the answer
+R Which of the six parts do you leave out most often?
+W prompt formula goal context audience format limits
+S ANT GOO
+
+#L Put it all together | Build a complete prompt with the six-part recipe and know when a short one is enough.
+V Recipe | A set of parts you can follow every time.
+V Draft | An early version that you plan to improve.
+C:
+You have learned the six parts one at a time. Now you will put them together until it feels natural. Here is the McLearn prompt recipe:
+
+1. Goal: what do you want done, and why?
+2. Facts: what does the AI need to know?
+3. Reader: who is it for, and how should it sound?
+4. Shape: how long, and what layout?
+5. Limits: what must it stay inside?
+6. Finish line: how will you know it is good?
+
+You do not need the labels, but they help while you learn. Some people keep the labels forever because they make a prompt easy to read and easy to change.
+
+Watch a prompt grow. We will start weak and add one part at a time.
+
+"Write something about our bake sale."
+
+Add the goal: "Write an announcement that gets people to come to our bake sale."
+
+Add the facts: "It is Saturday, 9 to noon, at Hope Church on Main Street. The money buys winter coats for kids."
+
+Add the reader: "The readers are church families and neighbors. Sound warm and cheerful."
+
+Add the shape: "Two versions: one of 30 words for the bulletin and one of 80 words for Facebook."
+
+Add the limits: "Do not promise a certain item. We do not know what people will bring."
+
+Add the finish line: "Each one must have the day, the time, the place and why it matters."
+
+Read it from the top. A stranger could write that announcement now. So can the AI.
+
+The order can change. The six parts do not have to go in line. If you have a long paper to paste in, put it first and your request last. If the job is short, put the goal first.
+
+You also do not need all six each time. Use the size of the job as your guide. For a small job, one or two parts will do: "Give me a synonym for 'tired' that fits a funny story." For a job that goes out into the world with your name on it, use all six.
+D:
+Here is a quick check before you press send. It takes 15 seconds.
+- Could a stranger do this job from what I wrote?
+- Did I give a number or a size?
+- Did I leave out anything that feels too obvious to say?
+- Did I put in anything private?
+- Is there one main thing I am asking for?
+
+If you can say yes to the first two, and you like your answers to the rest, send it.
+
+Do not wait for a perfect prompt. A good first try and one clear follow-up beats an hour of polishing. The first answer will show you what you forgot. That is normal. People who are great at this do not get it right every time. They get it close, look at the result and fix one thing.
+
+Save the ones that work. When a prompt gives you what you need, copy it into a note. Take out the details that change, such as the date or the name, and leave a blank. After a month you will have a small collection built for your own life. That collection is worth more than any list of "top 100 prompts" from the internet, because it was made for you and tested by you.
+
+In the Prompt Lab, you can fill in the six parts one box at a time and watch the full prompt come together. Use it until you do not need it.
+E:
+All six parts in one plain paragraph, with no labels:
+
+"Write a text to my son's teacher, Ms. Lee, asking for a phone call this week. He has been quiet at home and says lunch is hard. She is kind and busy, so be friendly and get to the point in under 60 words. Do not make it sound like I am blaming the school. It should be easy for her to answer with just a day and a time."
+
+Can you find each part? The goal is the call. The facts are the quiet and the lunch. The reader is Ms. Lee. The shape is a text under 60 words. The limit is no blame. The finish line is that she can answer with a day and a time.
+A: Use the Prompt Lab or a sheet of paper to build one full prompt you will really use. Send it. Then write one line about what you would change next time.
+P Name the missing part: "Write a 100-word note to my customers about our new hours, 8 to 6 starting Monday. Keep it friendly." | It has a goal, facts, reader, shape and tone. The finish line is missing. You could add, "They should know the hours, the start date and that weekends are the same."
+P Which parts do you need for "What is the plural of goose?" | Only the goal. It is a small, clear question.
+Q Which list has the six parts of the recipe? | *Goal, facts, reader, shape, limits, finish line | Those are the six you learned. || Who, what, when, where, why, how | Good questions, but not this recipe. || Hello, please, thanks, sorry, bye, again | Good manners, but they do not build a prompt. || Red, blue, green, big, small, loud | Those are just words.
+Q When do you need all six parts? | *When the job matters and depends on your own facts | A letter, a plan or anything with your name on it. || Every single time | A tiny question may need only one. || Only when you have a paid plan | The recipe works on any plan. || Only on Mondays | The day does not matter.
+Q What is a good thing to do with a prompt that worked? | *Save it with blanks for the parts that change | Then you can use it again in seconds. || Delete it so no one copies you | You would lose good work. || Never use it again | It may work well next time. || Make it twice as long | If it worked, leave it alone.
+T:
+Think about the first time you drove a car. Mirror, seat belt, brake, gear. You had to think about every step. Now you just get in and go.
+
+The six parts are like that. Today you may count them on your fingers. In a few weeks you will not think about them at all. You will just notice that your prompts work.
+X:
+Darnell keeps a card taped to his screen: Goal, Facts, Reader, Shape, Limits, Finish. When a prompt fails, he looks at the card and asks, "Which one did I skip?" Most of the time it is Facts. He adds two lines, and the second try is right.
+K Which part of the recipe will help you most, and why? | A strong answer picks one part and ties it to a real problem the person has had with AI answers.
+K Why is your own list of tested prompts better than one from the internet? | A strong answer says it fits the person's own facts, readers and limits, and they know it works.
+N You have two minutes before a meeting and need a prompt fast. What should you do? | *Write the goal, the key facts and a size, then send it | Skip the meeting to write a perfect prompt | Type one word and hope | Copy a random prompt from the web || Three parts in one minute gets you close. One follow-up can do the rest.
+O You built and sent a full prompt | You wrote one thing you would change next time
+R How did your prompts change from the start of this unit to now?
+W complete AI prompt example step by step
+S ANT GOO

@@ -1,0 +1,335 @@
+#U Fix a prompt that went wrong | How to find the cause of a bad answer, ask for the right change, check facts and test one version against another.
+
+#L Find out why it went wrong | Match a bad answer to the missing part of the prompt that caused it.
+V Diagnose | To find the cause of a problem.
+V Symptom | A sign that something is wrong.
+C:
+When a car will not start, a good mechanic does not replace every part. First comes the question: What is it doing? A click means one thing. Silence means another. Bad answers from AI give you clues in the same way. Read the clue, and you will know what to fix.
+
+Here is a guide.
+
+The answer is too general. It could be about anyone. The missing part is facts. Add details about your situation.
+
+The answer is too long or in the wrong layout. The missing part is shape. Give a size and a layout.
+
+It sounds wrong. It is stiff, childish or fake. The missing part is the reader and the voice. Say who it is for, and paste a sample you like.
+
+It answered a different question. The goal was not clear, or there were two goals. Put one goal in the first line with an action word.
+
+It left something out. The missing part is the finish line. List what must be in it.
+
+It made things up. There was no source, or no way to say "I do not know." Paste the source and tell it to use only that.
+
+It broke your rule. The rule was buried, or two rules fight each other. Cut the rules down. Put the important one near the end.
+
+It keeps giving you the same thing. The chat is stuck in a rut. Start a new chat, or give it an example of what you want.
+
+It said no. The tool may not be able to do that job, or it may think the request is unsafe. Read what it says. Often you can say what you really need and why.
+
+Notice that most of these are not the AI being "dumb." They are gaps in the prompt. That is good news, because gaps are easy to fill. Some of the time the tool really is the wrong one for the job. If you have fixed the prompt twice and it is still bad, try a different tool or do that part yourself.
+D:
+Use the one-change rule. When a prompt fails, change one thing and try again. If you change five things and it gets better, you will not know which one helped. If it gets worse, you will not know which one hurt. One change at a time teaches you what works.
+
+You can ask the AI to help find the problem. "This answer missed what I wanted. I wanted something a ten-year-old could follow. What in my prompt led you to write it this way? Rewrite my prompt so it would have worked." It often gives you a better prompt that you can save. Take its reasons with a grain of salt. It is guessing at the cause, just as you are. Judge by the new result.
+
+Check your own side, too. Read your prompt as if you had never seen it. Did you say "she" when there were two women in the story? Did you say "the last one" when there were three lists? Little words like it, that, she and this cause a lot of mix-ups. Use the name of the thing.
+
+Keep a small "went wrong" list. Write the symptom and what fixed it. After ten or twelve lines you will see that you tend to skip the same one or two parts. Almost everyone does. Once you know yours, you can catch it before you press send.
+E:
+Prompt: "Write a lesson about plants."
+
+Answer: four pages about leaf cells in college words.
+
+Clues: too long (shape), wrong level (reader), not what she needed (goal).
+
+Fixed: "Write a 20-minute lesson that helps second graders name the four main parts of a plant. Include one hands-on activity with things I can find outside. One page."
+
+Three clues, three small fixes, and the lesson is ready for Monday.
+A: Find a bad answer you have gotten from AI. Name the symptom. Match it to the missing part. Change only that one thing and try again. Write down what happened.
+P Symptom: "The email is fine, but it sounds like a robot." What is missing? | The reader and the voice. Say who will read it, and paste a few lines of your own writing to match.
+P Symptom: "It gave me five hotels, and two of them do not exist." What do you change? | Ask it to search, give links and leave out any it cannot confirm. Then open each link yourself.
+Q The answer could be about anyone. What is the most likely cause? | *You left out facts about your situation | Details make the answer fit. || You were too polite | Manners do not make answers general. || You used a phone | The device does not matter. || You asked in the morning | Time of day does not matter.
+Q What is the one-change rule? | *Change one thing, then try again | You learn what helped. || Only change your prompt once a day | There is no daily limit on fixing. || Change one word and quit | Keep going until it works. || Change everything at once | Then you cannot tell what helped.
+Q You have fixed the prompt twice, and it is still bad. What next? | *Try another tool or do that part yourself | Not every job fits every tool. || Send it 20 more times | You will likely get the same. || Blame the internet | That is probably not the cause. || Make it ten times longer | Longer is not the same as better.
+T:
+When a cake comes out flat, you can cry, or you can ask what happened. Did you forget the baking powder? Was the oven cold? A flat cake is telling you something.
+
+So is a bad answer. In this lesson you will learn to read the signs. Too long, too stiff, too general: each one points right to the thing you forgot to put in.
+X:
+Luke asks for a workout and gets one made for a pro athlete. He almost quits. Then he looks for the symptom: wrong level. He adds one line: "I am 58, I have not worked out in years, and I have a bad shoulder." The next plan starts with a ten-minute walk. He also checks it with his doctor.
+K Which part of the recipe do you skip the most? How do you know? | A strong answer names one part and points to the kind of bad answers the person often gets.
+K Why is it hard to change just one thing at a time? | A strong answer says we are in a hurry or annoyed, and explains why one change still teaches more.
+N The AI keeps mixing up your two sisters in a story. What is the best fix? | *Use their names every time, and do not say "she" | Make both sisters the same person | Write the story in all caps | Tell it to pay attention || Little words like "she" can point to either one. Names are clear.
+O You named the symptom and the missing part | You changed one thing and wrote down the result
+R When something goes wrong, do you look for the cause or start over?
+W how to fix a bad AI prompt
+S ANT GOO
+
+#L Give feedback that works | Write follow-up prompts that keep what is good and fix what is not.
+V Follow-up | A message that asks for a change to the last answer.
+V Feedback | Telling someone what worked and what to change.
+C:
+The first answer is a draft. The magic is in what you say next. Many people see a so-so answer and either give up or type, "Try again." Neither one tells the AI what to change. So it changes something at random, and that may be the part you liked.
+
+Good feedback has three parts:
+1. Keep: what is right and must not change.
+2. Change: what is wrong, and where.
+3. Into: what you want in its place.
+
+"Keep the first paragraph. The second one is too long and sounds like an ad. Make it three plain sentences about price and hours."
+
+That is all it takes. Point to the place. Say what is wrong with it. Say what good would look like.
+
+Here are weak follow-ups and stronger ones:
+- "Make it better." Stronger: "Make the opening line more surprising."
+- "Too long." Stronger: "Cut it to 100 words. Keep the date and the price."
+- "I don't like it." Stronger: "It sounds too formal. I want it to sound like I am talking to a neighbor."
+- "Wrong." Stronger: "The meeting is Tuesday, not Thursday. Fix that and anything that depends on it."
+
+Say what you like, too. "The second joke is perfect. Give me more like that one." This tells the AI which way to go. Praise in a prompt is not about being nice. It is a map.
+
+Protect the good parts. AI likes to rewrite everything when you ask for a small change. Say, "Change only the last line. Leave everything else exactly as it is." Then check that it did.
+
+You can also ask for choices. "Give me three different openings: one funny, one serious and one with a question." It is often easier to pick what you like than to describe it.
+
+If you have gone back and forth more than three or four times and it is getting worse, stop. Take what you learned, write one clean new prompt and start a new chat.
+D:
+Fix big things before small things. If the main idea is wrong, do not fix commas. Work in this order: Is it the right idea? Is it in the right order? Does it sound right? Is it the right length? Are the small details right? If you fix the commas first, you may throw that paragraph away five minutes later.
+
+Do not argue. When AI gets something wrong, it is easy to type a long, angry message. It will say it is sorry, and you will feel better for a second, but nothing gets fixed. Give the right fact and the change you want. "The store is on Pine Street. Update the flyer."
+
+Watch out for too much agreement. If you say, "Are you sure?" some tools will change a right answer just to please you. Ask in a neutral way. "Check that number again and show me how you got it" is better than "That's wrong, isn't it?"
+
+Ask it to be tough on its own work. "What are the two weakest parts of this draft? Do not fix them yet." Read its list. You may agree with one and not the other. Then say, "Fix the first one only."
+
+Keep your own hand in it. Sometimes the fastest fix is to change three words yourself. You do not need permission. Once you type your own words in, tell the AI, "Here is my edited version. Use this one from now on." If you do not, it may keep working from its old draft.
+E:
+Draft: a thank-you note that begins, "I am writing to express my sincere gratitude."
+
+Weak: "No. Again."
+
+Strong: "Keep the part about the soup. Change the first line. It sounds like a business letter. Start with something I would say out loud, like 'I still can't believe you drove an hour to bring us dinner.' Leave the ending alone."
+
+The new version keeps the soup, keeps the ending and sounds like a friend.
+A: Ask AI for a short piece of writing. Give feedback with all three parts: keep, change and into. Do this twice. Compare the first draft with the last one.
+P Improve this feedback: "This plan is bad." | "Keep the morning part. The afternoon has too much driving. Give me two stops that are less than 15 minutes apart."
+P You want only one sentence changed. What do you add? | "Change only that sentence. Leave everything else exactly as it is."
+Q What are the three parts of good feedback? | *Keep, change, into | What stays, what goes and what takes its place. || Stop, drop, roll | That is for fires. || Who, what, when | Those help with facts, not feedback. || Good, better, best | Those are just labels.
+Q Why say what you like? | *It shows the AI which way to go | It gives you more of the good part. || AI needs praise to feel good | It is a guide, not a gift. || It makes the chat longer | That is not a benefit. || It is the law | It is not.
+Q What should you fix first? | *The main idea | Small fixes are wasted if the idea changes. || The commas | Save those for the end. || The font | That comes last of all. || The title color | That does not change the message.
+T:
+Imagine you are getting a haircut. The barber holds up the mirror and says, "How's that?" You say, "Hmm. Fix it." What is the barber supposed to do?
+
+Now say, "The top is perfect. Take a little more off over the ears." That is feedback. This lesson teaches you to talk to AI the way you would talk to a good barber.
+X:
+Rosa asks for a logo idea and gets a plain fork and knife. She writes, "I like that it is simple. Change the fork and knife. My food truck is known for tamales my aunt taught me to make. Think corn husks and a warm hand." The next idea makes her aunt cry, in a good way.
+K Think of feedback that helped you get better at something. What made it work? | A strong answer says it was clear about what to change and what was already good.
+K Why might asking "Are you sure?" lead you the wrong way? | A strong answer says the AI may change a right answer just to agree with you.
+N The draft is worse after your sixth change. What should you do? | *Write one clean new prompt with what you learned and start a new chat | Keep going, because the seventh will be great | Go back to typing "again" | Send the draft anyway || Too many turns clutter the chat. A fresh start with a better prompt is faster.
+O You gave feedback twice with keep, change and into | You compared the first draft with the last
+R Are you better at saying what is wrong or what you want?
+W how to give feedback to AI follow up prompts
+S ANT GOO
+
+#L Check the facts | Test an AI answer against real sources before you use or share it.
+V Source | Where a fact comes from.
+V Primary source | The place a fact began, such as the law itself or the agency that made the rule.
+V Verify | To check that something is true.
+C:
+AI can write a false sentence as smoothly as a true one. There is no red light that blinks. So the last step before you use or share an answer is to check it. You do not need to check everything. You need to check the things that would matter if they were wrong.
+
+Go through the answer and circle these six things:
+- names of people and places
+- numbers, prices and percents
+- dates
+- quotes
+- laws, rules and medical facts
+- books, studies and links
+
+For each one, ask, "How would I know?" Then go look.
+
+Good places to look:
+- the group that made the rule, such as a state office, a school or a company's own site
+- websites that end in .gov for laws and government programs
+- your library, which has people trained to help you
+- a trained person, such as a doctor, a lawyer or a teacher
+- your own papers
+
+If AI gives you a link, open it. Do not just look at it. Links can be made up, or they can be real and say something different. Find the sentence that backs up the claim. If it is not there, the claim is not proven.
+
+Do not ask the same AI, "Is this true?" and stop there. It may say yes to its own mistake. A second AI tool can help you spot a problem, but two tools can share the same mistake. A real source settles it.
+
+There are signs that something may be made up. It is too perfect. It is a quote with no date. It is a study with no name. It is a very exact number, such as 73.4 percent, with nothing behind it. When you see one, slow down.
+
+If you cannot prove a fact, you have three choices. Leave it out. Say that you are not sure. Or write it in a way that is true, such as "Some people say." Never pass along a guess as a fact.
+D:
+You can lower the number of mistakes before they happen. Add lines like these to prompts where facts matter:
+- "Use only the paper I pasted."
+- "Search, and give me the link for each fact."
+- "Mark anything you are not sure of with a question mark."
+- "If you do not know, say so."
+- "List the facts I should check before I use this."
+
+That last line is a gift. It hands you a checklist.
+
+Ask for a table when there are many facts: Claim, Source, How sure. Then work down the list. The "how sure" column is only the AI's own guess, so use it to choose what to check first, not what to skip.
+
+How much checking is enough? Match it to the risk. For a joke at dinner, none. For a social media post, check the main fact. For a school paper, check each source. For anything about health, money, law or safety, check every fact and talk to someone trained.
+
+Keep track of what you checked. A small note such as "Hours checked on the store's site, Dec. 3" saves you from doing it twice and helps if someone asks.
+
+Be fair to people. If AI tells you something bad about a real person, treat it as a rumor until you have solid proof. A false claim can hurt someone's name and can get you in legal trouble. When in doubt, leave it out.
+E:
+AI writes, "Studies show that 68 percent of kids read better with music on."
+
+Circle it: a number and a study with no name. Ask, "Which study? Give me the link." The AI names a study. A search at the library finds nothing by that name.
+
+So the teacher takes the line out and writes, "Some of my students say music helps them focus. Let's test it in our class." That sentence is true, and it is a better lesson.
+A: Take an AI answer with at least five facts in it. Circle the facts. Check three of them in real sources. Write down what you found and where.
+P Which of these needs checking: "The sky often looks blue," "The fee is $35," "Dr. Ellen Marsh said..."? | The fee and the quote. Both are exact claims that could be wrong and could matter.
+P Write one line to add to a prompt that will help you check the answer later. | "At the end, list each fact I should check and the best place to check it."
+Q Which is the best source for a state law? | *The state's own website | It is where the law comes from. || The same AI chat | It may repeat its mistake. || A comment on social media | Anyone can write that. || A friend who sounds sure | Sounding sure is not proof.
+Q The AI gave you a link. What should you do? | *Open it and find the sentence that backs up the fact | A link alone proves nothing. || Trust it, because links are real | Links can be made up or misread. || Share it right away | Check first. || Count the letters in it | That will not help.
+Q What is a sign that a fact may be made up? | *An exact number with no named source | Real numbers come from somewhere. || A short sentence | Short can be true. || A common word | Words do not show truth. || A polite tone | Tone is not proof.
+T:
+Your neighbor leans over the fence and says, "Did you hear? The mall is closing." Do you call everyone you know? Or do you check first?
+
+AI is a very chatty neighbor. Most of what it says is fine. Some of it is not. In this lesson you will learn what to circle, where to look and how to sleep well after you press send.
+X:
+A son uses AI to write about his father for a funeral program. It adds that his father "won a medal in 1968." It sounds right. He asks his aunt. She says there was no medal, but he did teach 200 kids to swim. That true story goes in, and the whole church smiles.
+K What is something you believed and shared that turned out to be false? How could you have checked? | A strong answer names it and gives a real source that would have settled it.
+K Why is a very exact number not always a sign of truth? | A strong answer says exact numbers feel true, but they can be made up, so they still need a source.
+N AI says a local restaurant failed its health check. You are about to post it. What should you do? | *Look at the health office's own records first | Post it to warn people | Post it with a sad face | Ask the AI if it is really sure || A false claim could hurt real people and lead to legal trouble. Go to the source.
+O You circled at least five facts | You checked three in real sources and wrote where
+R What kind of claims do you find easiest to believe without checking?
+W how to fact check AI answers
+S NIST FTC
+
+#L Test one prompt against another | Compare two versions of a prompt fairly and keep the better one.
+V Test | A fair way to compare two things.
+V Score sheet | A list of what matters, with points for each.
+C:
+"I think this prompt is better" is a feeling. "This prompt got four out of five right, and the old one got two" is a fact. When you will use a prompt many times, it is worth ten minutes to find out.
+
+Here is a fair test in five steps.
+
+Step 1. Write down what good means before you look at any answers. Pick three to five things. For example: right facts, under 100 words, sounds friendly, has the phone number.
+
+Step 2. Pick real cases to try. Use at least three, and five is better. Include one easy one, a few normal ones and one hard one. If the prompt answers customer questions, use real questions with the names taken out.
+
+Step 3. Run both prompts on the same cases. Use the same tool and the same settings, and start a new chat for each. If you change two things at once, you will not know what made the difference.
+
+Step 4. Score them. Give one point for each thing on your list. Try not to look at which prompt made which answer while you score. You can have someone else mix them up for you. It is easy to be nice to the one you worked hardest on.
+
+Step 5. Keep the winner. Write down the date and why it won. Then change one thing and test again if you want to.
+
+Look closely at the misses. The total score tells you which one won. The misses tell you what to fix. If both prompts fail the hard case, your next change should be about that case.
+
+One try is not a test. AI answers change from run to run. A prompt can get lucky once. If a job matters, run each case two or three times.
+D:
+You do not need a test for everything. Use it for prompts that will be used by many people, sent to customers, used with students or run on their own. For a one-time letter, just read it.
+
+Build your set of test cases over time. Each time a prompt fails in real life, save that case. Soon you will have a list of tricky ones. When the AI tool gets an update, run your set again. Updates can make a prompt better, worse or just different, and you want to know before your customers do.
+
+You can ask AI to help score, but be careful. It can check simple things well, such as "Does it include a phone number?" It is weaker on "Is this kind?" or "Is this true?" Keep those for a person.
+
+Watch out for tests that fool you:
+- The cases are all easy, so everything passes.
+- You changed the prompt and the tool at the same time.
+- You kept testing until one lucky answer came out.
+- You fixed the prompt to pass your five cases, and it fails on the sixth.
+
+The cure for the last one is simple. Save two cases that you do not look at while you work. Use them only at the end.
+
+What about length? If two prompts score the same, keep the shorter one. It is faster, cheaper and easier to fix later.
+E:
+Mia answers messages for a shoe store. She has prompt A and prompt B. Her score sheet: answers the question, right policy, under 60 words, kind.
+
+She uses five real questions. A scores 15 out of 20. B scores 18. But B's two misses are both about returns after 30 days. She adds the return rule to B, tests again and gets 20. She also tries two questions she had saved. Both pass. B is now the store's prompt, dated and saved.
+A: Write two versions of a prompt you use a lot. Make a score sheet with four points. Test both on three cases. Write down the scores and what you will keep.
+P Why should you write the score sheet before you see the answers? | So you do not change your mind to fit the answer you like. It keeps the test fair.
+P Prompt A won once. Is that enough? | No. It may have been lucky. Use several cases, and run the important ones more than once.
+Q What should you do first in a fair test? | *Write down what good means | Then you can judge both the same way. || Pick your favorite | Then it is not a fair test. || Run one prompt once | One try is not enough. || Tell your friends who won | You do not know yet.
+Q Both prompts score the same. Which should you keep? | *The shorter one | It is faster, cheaper and easier to fix. || The longer one | Longer is not better by itself. || Neither one | One of them works, so use it. || The one with more hard words | Hard words do not help.
+Q Why save two cases until the end? | *To see if the prompt works on something new | It shows you did not just fix it for the cases you had. || To make the test shorter | It adds a step. || Because five is unlucky | Luck has nothing to do with it. || So no one can see them | They are for a fair check, not a secret.
+T:
+Grandma's chili or Uncle Ray's? Every family has that fight. The only way to settle it is two pots, two spoons, and nobody knows which is which.
+
+You can do that with prompts. In this lesson you will run a taste test. You will pick what matters first, try both on the same cases and let the score decide.
+X:
+A tutoring center has two prompts for making practice quizzes. Everyone likes the first, because it is funny. They test both on three subjects. The funny one has a wrong answer key two times out of three. The plain one is right each time. They keep the plain one and add one joke at the end.
+K Where in life have you picked something by feeling and later found out the facts were different? | A strong answer gives the choice, what they felt and what the facts showed.
+K Why is it hard to judge your own work fairly? | A strong answer says we favor what we worked hard on, so hiding which is which helps.
+N Your prompt passed five easy cases. Your boss wants to use it for all customers. What should you do first? | *Test it on hard and strange cases, too | Turn it on right now | Make the prompt longer | Pick five more easy cases || Real customers will send hard ones. Find the problems before they do.
+O You made a score sheet before you looked | You tested both prompts on three cases
+R When you compare things, what do you tend to be unfair about?
+W how to test and compare AI prompts
+S GOO NIST
+
+#L Bad prompt, good prompt: a workshop | Repair ten weak prompts from everyday life and name what was missing in each.
+V Before and after | Showing the old version and the new one side by side.
+V Repair | To fix something that does not work.
+C:
+You learn to fix engines by fixing engines. This lesson is a workshop. Here are ten prompts that people really type, what is missing in each and one way to repair it. Cover the repair with your hand and try it yourself first.
+
+1. "Write an essay." Missing: almost everything. Repair: "Help me plan a two-page essay on why our town needs a skate park. Ask me for my three best reasons first."
+
+2. "Is this good?" Missing: good for what? Repair: "Read this cover letter as a hiring manager for a pet store. Tell me the best line and the weakest line."
+
+3. "Make me a budget." Missing: facts. Repair: "I bring home $2,400 a month. Here are my bills. Show me what is left, and point out the two easiest places to cut."
+
+4. "Explain photosynthesis." Missing: the reader. Repair: "Explain how plants make food to a fourth grader, using a kitchen as the example."
+
+5. "Give me ideas." Missing: goal and limits. Repair: "Give me 12 low-cost ideas for a rainy Saturday with two kids under six."
+
+6. "Write a funny speech for my boss's retirement but serious and short and cover his whole career." Missing: one clear goal. The rules fight. Repair: "Write a warm two-minute retirement toast with two light jokes. Mention these three moments."
+
+7. "Fix my code." Missing: what is wrong. Repair: "This button should open a menu. It does nothing when I click it. Here is the code and the error message. Tell me the cause first, then the fix."
+
+8. "What should I do about my rash?" This one needs a person. Better: "Help me write down what to tell the nurse: when it started, where it is and what I have used."
+
+9. "Make a picture of a dog." Missing: the look. Repair: "A small brown dog asleep on a porch swing at sunset, soft light, painted like a storybook."
+
+10. "Do my homework." Missing: your own work. Repair: "Here is problem 4 and what I tried. Tell me where I went wrong and give me a hint, not the answer."
+D:
+Look back at the ten. Do you see how often the same few things were missing? Facts were missing in most of them. The reader was missing in several. Two of them needed a different kind of request, not a better one. Number 8 needed a nurse. Number 10 needed the student to do the thinking.
+
+That is an important lesson. Sometimes the repair is not more words. It is a better question. Ask yourself, "What am I really trying to get done?" The rash question is about getting care. The homework question is about learning. Once you see the real goal, the prompt changes on its own.
+
+Here is a quick repair kit you can use on any weak prompt:
+- Add a number. How many? How long? How much?
+- Add a person. Who is it for?
+- Add a place or a time. Where? By when?
+- Add a reason. So that what can happen?
+- Take out one thing that fights with another.
+
+Most prompts need only two of those.
+
+Practice on other people's prompts, too. When a friend says, "AI is useless. I asked it for help, and it gave me junk," ask to see what they typed. Repair it with them. Teaching someone else is the fastest way to get good at it yourself.
+
+In the Prompt Lab, the Fix It station gives you weak prompts one at a time. You choose what is missing, and it shows you the repaired version next to the old one.
+E:
+Weak: "Write about our church picnic."
+
+Use the kit. Add a number: 60 words. Add a person: new families who do not know anyone yet. Add a time and place: Sunday at 1, behind the fellowship hall. Add a reason: so they feel welcome and come.
+
+Repaired: "Write a 60-word invitation to our picnic, Sunday at 1 behind the fellowship hall. It is for new families who do not know anyone yet. I want them to feel welcome enough to come. Tell them there will be a table with name tags and lemonade."
+A: Collect three weak prompts, your own or a friend's. Repair each one with the kit. Write down which two things each one needed most.
+P Repair: "Help me with my garden." | "I have a sunny 4-by-8-foot bed in central Mississippi and an hour a week. Which four vegetables should a beginner plant this spring? Give one tip for each."
+P Why is "Is this good?" a weak question? | It does not say good for whom or for what. The answer will probably be a polite yes.
+Q What was missing in most of the weak prompts? | *Facts about the person's situation | Without them, the AI has to guess. || Big words | Hard words were not needed. || A longer hello | A greeting adds nothing. || The name of the app | The AI does not need it.
+Q Which question is a job for a nurse and not for AI alone? | *What should I do about my rash | A trained person needs to look at it. || How do I plan a two-page essay | AI can help with that. || What is a fun rainy day idea | AI is fine for that. || How do I say this more kindly | AI can help with tone.
+Q Which repair turns "Do my homework" into learning? | *Show me where I went wrong and give me a hint | You still do the work. || Do it faster | That is still cheating. || Do it, but add mistakes | That is still cheating, and it is hiding it. || Tell me I did well | That does not teach you anything.
+T:
+You have learned the parts, the tricks and the signs of trouble. Now roll up your sleeves. This is the garage.
+
+We are going to open the hood on ten prompts that did not run. Some need one small part. One or two need to be towed to a different shop. By the time you are done, you will be able to hear what is wrong just by reading it.
+X:
+Gloria's nephew says AI is a waste of time. He asked for "a good car" and got nonsense. She asks him three things: How much money? How many miles a day? Who rides with you? They type the answers in. Ten minutes later he has three cars to go see, and he asks her to teach him the rest.
+K Which of the ten sounds most like something you would type? Why? | A strong answer picks one and says what habit leads the person to leave out that part.
+K When is a better question more useful than a longer prompt? | A strong answer says when the real goal is different from what was asked, and gives an example.
+N A friend types, "Fix my marriage." What would you suggest? | *Use AI to get your thoughts in order, and talk to a trained counselor | Ask it three more times | Add more facts about your spouse | Let the AI text your spouse || This is about people and feelings. AI can help you prepare, but a trained person should help with the rest.
+O You repaired three weak prompts | You named the two things each one needed most
+R What has changed in how you see a weak prompt?
+W before and after AI prompt examples
+S ANT GOO

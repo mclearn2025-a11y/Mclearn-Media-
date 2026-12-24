@@ -1,0 +1,324 @@
+#U How AI reads your prompt | What a prompt is, how AI turns it into an answer, what tokens and the context window are, and what AI can and cannot do.
+
+#L What a prompt is | Explain what a prompt is and spot the difference between a weak prompt and a strong one.
+V Prompt | The words, files or pictures you give an AI to tell it what you want.
+V Output | What the AI gives back to you.
+V Prompting | The skill of asking in a way that gets a useful answer.
+C:
+A prompt is what you give an AI tool so it knows what to do. It can be one word, one question or two full pages. It can also include a photo, a file or a voice message. What comes back is called the output.
+
+Think of it like talking to a new helper on their first day. The helper is smart, fast and willing. But the helper has never met you. They do not know your job, your class, your family or your goal. If you say, "Write something for Friday," the helper has to guess. If you say, "Write a short text to remind the parents on my soccer team that practice moved to 5:30 on Friday," the helper can get it right the first time.
+
+That is the whole idea of prompting. You are not learning magic words. You are learning to say what you want so clearly that a helper who knows nothing about you can do it well.
+
+A weak prompt leaves out something the AI needs. "Tell me about dogs" is weak because dogs are a huge subject. The AI has to pick what to say, how long to go and who it is talking to. You may get something true that is no use to you.
+
+A strong prompt answers the questions a helper would ask:
+- What do you want done?
+- What is it for?
+- Who will read it or use it?
+- What facts should I use?
+- What should it look like when it is finished?
+
+Here is the same dog prompt made stronger: "I live in a small apartment and work eight hours a day. List five dog breeds that do well in that life. For each one, give one good point and one hard point. Keep it under 150 words." Now the AI knows your life, the number you want, what to say about each one and how long to go.
+
+Strong does not mean long. A strong prompt can be one sentence if that sentence says enough. A long prompt can still be weak if it rambles and never says what you want.
+
+Good prompting works in every tool. Chat tools, picture makers, video makers, music makers, code helpers and the AI built into email all start the same way. Someone tells the AI what they want. The better they tell it, the better it does.
+D:
+A prompt can do more than one kind of work. It helps to name the kind before you start, because each kind needs different details.
+
+- Ask: you want a fact or an explanation. "Why does bread rise?"
+- Make: you want something new. "Write a thank-you note."
+- Change: you have something and want it different. "Make this email shorter."
+- Judge: you want feedback. "What is unclear in this paragraph?"
+- Plan: you want steps or choices. "Help me plan a week of dinners."
+- Practice: you want the AI to work with you. "Quiz me on these ten words."
+
+Asking and making are the two people use most. The others are often more useful. Asking AI to change or judge your own work keeps your ideas at the center.
+
+One more thing to know: the same prompt can give different answers on different days. AI does not look up one saved answer. It builds a new one each time. So a good prompt is not a password that always opens the same door. It is a clear request that makes a good answer much more likely.
+E:
+Tanya runs a small hair salon. She types, "Write a post about my salon." The AI gives her a cheerful paragraph that could be about any salon in the world.
+
+She tries again: "Write a Facebook post for my hair salon in Pearl, Mississippi. Goal: fill open chairs this Thursday. Offer: $10 off a wash and style before noon. Readers: busy moms. Friendly, two short paragraphs, end by asking them to call."
+
+The second post names the place, the day, the deal and the next step. Same AI, same salon. The only thing that changed was the prompt.
+A: Find the last thing you asked an AI tool, or make one up. Write it down. Then write a stronger version that says what you want, what it is for, who it is for and what it should look like.
+P Turn this weak prompt into a strong one: "Help me with my speech." | One strong version: "I am giving a two-minute toast at my sister's wedding. She is a nurse, funny and always late. Write a warm toast with one light joke about being late and a sweet ending. No inside jokes. About 250 words."
+P Name the kind of prompt (ask, make, change, judge, plan or practice): "Tell me which part of my cover letter is weakest and why." | Judge. The person already has a letter and wants feedback on it.
+Q Which is the best description of a prompt? | *What you give an AI to tell it what you want | It can be words, a picture, a file or your voice. || A secret code that unlocks better answers | There are no secret codes. Clear requests work. || The answer the AI gives you | That is the output. || A setting inside the app | Settings are separate from what you ask.
+Q Why is "Tell me about dogs" a weak prompt? | *The AI has to guess what you need to know | It does not say the goal, the reader or the size. || It is too short to be read | Short prompts can be read fine. || AI tools do not know about dogs | They know a lot about dogs. That is part of the problem. || It is missing the word please | Being polite is nice, but it does not add facts.
+Q Which prompt is strongest? | *List three easy dinners for four people using chicken, rice and beans | It names the number, the people and the food. || Give me some good food ideas | Good for whom, and made from what? || Write a lot about cooking for me | A lot is not a goal. || Dinner | One word leaves everything to guess.
+T:
+Have you ever asked for help and gotten something that was not even close? Maybe you told a friend, "Grab me something from the store," and they came back with the wrong thing. They were not being mean. You just did not tell them enough.
+
+AI is like that friend. It will always come back with something. This course is about getting the right thing. A prompt is simply what you say to the AI. By the end of this lesson you will be able to look at a prompt and tell if it says enough.
+X:
+Marcus is fifteen and has a history quiz. He types, "Civil War." He gets a wall of text. Then he types, "I am in 9th grade. I have a quiz tomorrow on three causes of the Civil War. Explain each cause in two sentences, then ask me one question about each." Now he has something he can study from tonight.
+K Think of a time someone misunderstood what you asked for. What did you leave out? | A strong answer names one missing fact, such as the time, the size, the reason or the person it was for, and says how adding it would have helped.
+K Why might a short prompt sometimes beat a long one? | A strong answer says that what matters is whether the prompt says enough, and that extra words can hide the real request.
+N Your boss asks you to have AI write "something for the website." What should you do first? | *Ask your boss what page it is for and what readers should do next | Type exactly what your boss said into the AI | Write the longest prompt you can think of | Tell your boss that AI cannot do it || You cannot give the AI facts that you do not have. One quick question saves several bad drafts.
+O You wrote a weak prompt and a stronger one | Your stronger prompt says the goal, the reader and the finished shape
+R What do you ask for help with most often, and what do people usually have to ask you back?
+W what is a prompt for beginners AI chat
+S ANT GOO
+
+#L How AI builds an answer | Describe in plain words how a language model makes an answer and explain why it can be wrong.
+V Large language model | A computer program that learned from huge amounts of text and can write and answer in words. Often called an LLM.
+V Training | The time when the model learned patterns from text, before you ever used it.
+V Hallucination | When AI states something false as if it were true.
+C:
+Most chat tools run on a large language model. That name sounds hard, but the idea is simple. The model read a huge amount of text. While it read, it learned which words tend to go together and how ideas connect. That learning time is called training.
+
+When you send a prompt, the model builds an answer a small piece at a time. It looks at everything in front of it, picks a likely next piece, adds it, looks again and picks the next one. It does this very fast until the answer is done.
+
+This tells you three useful things.
+
+First, your words steer the answer. The model works from what is in front of it. If your prompt has clear facts, the answer leans on those facts. If your prompt is vague, the answer drifts toward what is most common, which is often plain and general.
+
+Second, AI can sound sure and still be wrong. The model is good at writing what sounds right. Sounding right and being right are not the same thing. When AI makes up a fact, a quote, a law or a book that does not exist, people call it a hallucination. It is not lying on purpose. It is filling a gap with something that fits the pattern.
+
+Third, the model does not know what happened after its training unless it can look it up. Some tools can search the web. Some cannot. If you ask about this week's news, today's price or a new law, you need a tool that can search, and you still need to check.
+
+So how should this change your prompts?
+- Give the facts you already have. Do not make the AI guess them.
+- Paste the text you want it to use, and tell it to use only that text.
+- Ask it to say "I am not sure" when it does not know.
+- Ask where a fact came from, then open the source yourself.
+
+People sometimes ask if the AI understands them. Experts still argue about what that word should mean for a machine. You do not need to settle it. For prompting, treat it as a fast writer with wide reading, no memory of your life and no feeling when it is wrong. That picture will lead you to good habits.
+D:
+Newer models can do extra work before they answer. Some tools call this thinking or reasoning. The model writes notes to itself, checks parts of the problem, and then gives you the answer. This helps with math, planning and hard questions. It also takes longer. For a quick thank-you note, you do not need it. For a budget with ten parts, it can help a lot.
+
+Some tools can also use other tools. They may search the web, run a calculation, read a file or look at a picture. When a tool can search or calculate, ask it to. "Search for the current rule and give me the link" is safer than "What is the rule?" "Calculate this, do not estimate" is safer than hoping.
+
+Why do you get a different answer when you ask the same thing twice? The model does not always pick the single most likely next piece. It often has several good choices and picks among them. That is why it can write ten different birthday poems. It is also why you should not treat one answer as final. If a question matters, ask it twice in different words. If the answers disagree, that is your sign to check a real source.
+E:
+Mr. Boyd asks a chat tool, "What year was our town library built?" It says 1962. He asks again in a new chat. It says 1958. Neither answer came with a source.
+
+He changes the prompt: "Search the web for the year the public library in our town opened. Give me the link. If you cannot find a reliable source, say so." The tool says it could not find one. That answer is less exciting, but it is honest, and it sends him to call the library.
+A: Ask an AI tool a question about something you know very well, such as your job, your town or a hobby. Write down one thing it got right and one thing that was wrong, missing or too general.
+P You need the current sales tax rate in your county. Write a prompt that lowers the chance of a made-up answer. | "Search for the current sales tax rate in [county, state]. Use the state's own tax website if you can. Give me the rate, the date on the page and the link. If you are not sure, tell me."
+P Why did two chats give Mr. Boyd two different years? | The model built a likely-sounding answer each time. With no source in front of it, it had nothing true to hold on to.
+Q How does a language model make an answer? | *It builds it a small piece at a time from patterns and your prompt | Each piece is picked from what is likely to come next. || It copies one saved page from the web | It builds a new answer each time. || A person types it very fast | No person is writing it. || It picks from a list of approved answers | There is no such list.
+Q What is a hallucination in AI? | *A false statement that sounds true | AI can fill a gap with something that fits the pattern. || A picture made by AI | Pictures are just another kind of output. || A slow answer | Speed has nothing to do with it. || A rude reply | Tone is a different problem.
+Q Which prompt lowers the chance of made-up facts? | *Use only the text I pasted, and say so if the answer is not there | It gives the facts and allows an honest no. || Be 100 percent right this time | Asking for perfection does not give it facts. || Answer as fast as you can | Speed does not help it be right. || Pretend you are a genius | A role does not add facts.
+T:
+You know that friend who always has an answer? Ask them anything and they will tell you, even when they are guessing. They are fun, and they are often right. But you would not let them fill out your taxes from memory.
+
+AI can be like that. In this lesson you will see why. Once you know how it builds an answer, you will know when to trust it, when to check it, and how to ask so it guesses less.
+X:
+A grandmother asks AI for the words her church choir sang in 1974. It gives her a lovely verse that nobody in the choir remembers. She tries, "I will paste the church bulletin. Tell me only what it says about the choir." Now the answer comes from her own paper, not from a guess.
+K What is one subject where you would notice right away if the AI was wrong? | A strong answer names something the person knows firsthand and gives an example of a mistake they would catch.
+K Why is "I am not sure" sometimes the best answer an AI can give? | A strong answer says it stops you from acting on a guess and sends you to a real source.
+N An AI gives you a great quote from a famous leader for your speech. What should you do? | *Look for the quote in a trusted source before you use it | Use it, because it sounds like that person | Ask the AI if it is sure and trust the reply | Change a few words so it is safe || AI can invent quotes. Asking "are you sure?" often gets a confident yes. A real source is the only proof.
+O You found one thing the AI got right and one it got wrong or missed | You can say in your own words why AI can sound sure and be wrong
+R When do you tend to believe something just because it sounds sure?
+W how large language models work simple explanation
+S ANT NIST
+
+#L Tokens: how AI measures words | Estimate the number of tokens in a piece of text and explain why tokens matter.
+V Token | A small piece of text that AI reads or writes. It can be a whole word, part of a word or a punctuation mark.
+V Input tokens | The pieces you send in.
+V Output tokens | The pieces the AI writes back.
+C:
+AI does not read words the way you do. It breaks text into small pieces called tokens. A short common word like "dog" is often one token. A long or unusual word may be split into two, three or more. A comma or a period can be its own token.
+
+You do not need an exact count. For everyday English, these rules of thumb are close enough:
+- 1 token is about 4 letters and spaces.
+- 1 token is about three-quarters of a word.
+- 100 tokens is about 75 words.
+- 750 words is about 1,000 tokens.
+
+So a one-page letter of 300 words is about 400 tokens. To estimate, take the number of words, divide by 3 and multiply by 4. For 300 words: 300 ÷ 3 = 100, and 100 × 4 = 400.
+
+Different AI models split text in different ways, so the same page can be a few more tokens in one tool and a few less in another. Other languages often use more tokens than English for the same idea. Treat your number as an estimate.
+
+Why should you care? Tokens control four things.
+
+Space. Every model can hold only so many tokens at one time. If you go over, something has to be left out.
+
+Time. The AI writes its answer one token at a time. A longer answer takes longer.
+
+Money. Businesses and people who build apps usually pay by the token. They pay for what goes in and for what comes out. Output often costs more than input.
+
+Limits. Many free and paid plans stop you after a certain amount of use. Long chats and big files can use up that amount faster.
+
+The tokens you send are input tokens. The tokens you get back are output tokens. Both count. A tiny prompt can create a giant answer. "Tell me everything about World War II" is only a few tokens in, but it can be thousands of tokens out.
+
+That is why the cheapest, fastest prompt is often not the shortest one. It is the one that gets the right answer the first time. Three quick tries that miss cost more than one clear prompt that hits.
+D:
+Some models also use tokens you never see. When a model stops to think before it answers, those hidden notes are made of tokens too. They take time, and in paid tools they can count toward the bill. If a job is easy, you can say, "Quick answer, please," or pick a faster model. If the job is hard, let it think.
+
+Pictures and files use tokens as well. A photo, a long PDF or a big spreadsheet can use far more tokens than the question you ask about it. If you only need page 12, send page 12.
+
+Here is a simple table to keep in your head:
+- A text message: about 20 to 40 tokens.
+- A short email of 150 words: about 200 tokens.
+- A full page of 500 words: about 670 tokens.
+- A 10-page report of 5,000 words: about 6,700 tokens.
+
+If you ever need an exact number, some AI companies offer a free counting tool. For almost everything you do in a chat app, the estimate is enough.
+E:
+Dana has a 1,500-word report and wants a summary. She does the math: 1,500 ÷ 3 = 500, and 500 × 4 = 2,000. So the report is about 2,000 tokens.
+
+She asks for a 150-word summary. That is about 200 tokens. The whole job is about 2,200 tokens. If she had asked for "a detailed summary" with no limit, she might have gotten 800 words back, which is over 1,000 tokens she did not need to read.
+A: Pick three things you might give an AI: a text message, an email and a longer page. Count or guess the words in each one. Then estimate the tokens with words ÷ 3 × 4.
+P About how many tokens is a 600-word essay? | 600 ÷ 3 = 200, and 200 × 4 = 800. It is about 800 tokens.
+P You ask for "everything about gardening." The prompt is five words. Why can it still use a lot of tokens? | The answer counts too. With no limit, the AI may write a very long reply, and every piece of it is an output token.
+Q About how many words is 100 tokens in English? | *75 words | One token is about three-quarters of a word. || 100 words | That would be one token for each word, which is a little high. || 25 words | That is far too low. || 400 words | That mixes up letters and words. 100 tokens is about 400 letters.
+Q Which one uses output tokens? | *The answer the AI writes back | Output means what comes out. || The question you type in | That is input. || The file you attach | That is input too. || The name of the app | That is not part of the text.
+Q A report has 900 words. About how many tokens is it? | *1,200 | 900 ÷ 3 = 300, and 300 × 4 = 1,200. || 900 | That treats each word as one token. || 675 | That goes the wrong way. Tokens are more than words. || 3,600 | That counts four tokens for each word.
+T:
+When you pay for gas, you do not pay by the trip. You pay by the gallon. AI has a gallon too. It is called a token.
+
+You do not have to become a math person for this lesson. You only need one small rule: words divided by 3, times 4. Once you can guess the size of a prompt, you will know why some chats feel slow, why some tools cut you off, and how to get more done with less.
+X:
+A pastor wants AI to help with a sermon. He pastes all 40 pages of his notes to ask about one Bible story. The tool is slow and mixes in other topics. Next time he pastes only the two pages about that story. The answer comes faster and stays on the subject.
+K Where in your life do you already pay by size or amount, and how does that help you understand tokens? | A strong answer compares tokens to something like gallons, minutes or pounds, and says that both what you send and what you get back count.
+K Why can one longer, clearer prompt use fewer tokens in the end than three short ones? | A strong answer says each try sends and gets more text, so getting it right the first time uses less overall.
+N Your free plan keeps cutting you off by lunch. What should you try first? | *Send only the pages you need and ask for shorter answers | Stop using periods and commas | Type everything in capital letters | Ask the same question many times || Big files and long answers use the most tokens. Cutting them helps far more than cutting a few commas.
+O You estimated the tokens for three pieces of text | You used words ÷ 3 × 4 each time
+R Which do you waste more of: words you send, or words you get back and never read?
+W what are tokens in AI explained simply
+S OAI GOO
+
+#L The context window: what AI can hold | Explain what a context window is and choose when to start a new chat.
+V Context | Everything the AI can see while it answers you.
+V Context window | The most text an AI can hold in view at one time, measured in tokens.
+V Memory | A feature in some apps that saves facts about you between chats.
+C:
+Picture a desk. Everything on the desk is in view. When the desk is full, something has to come off before you can add more. AI has a desk like that. It is called the context window.
+
+The context window holds everything the AI can see right now:
+- the hidden instructions from the app
+- your prompt
+- your files and pictures
+- everything both of you have said in this chat
+- the answer it is writing
+
+All of that has to fit. The size is measured in tokens. Some models have a small desk. Others can hold a whole book or more.
+
+Here is the part that surprises people. In most chat tools, the AI does not remember your chat the way a person would. Each time you send a message, the tool sends the earlier part of the chat along with it. So a long chat is a big pile of text, and it goes back on the desk every time you hit send. That is why long chats can get slower and use up your limits.
+
+What happens when a chat gets too long? It depends on the tool. Some tell you to start a new chat. Some quietly drop the oldest messages. Some make a short summary of the early part and keep only that. In all three cases, a detail from the start can be lost. If the AI seems to forget your rule from an hour ago, that may be why.
+
+What can you do?
+- Start a new chat for a new subject. Old talk about your car does not help with your resume, and it can confuse the answer.
+- Repeat the most important rules when a chat gets long. "Remember: under 200 words, no hard terms."
+- Ask for a recap. "Summarize what we decided in ten lines." Then paste the recap into a fresh chat and keep going.
+- Send only the parts of a file you need.
+
+Some apps also have a memory feature. It can save facts about you, such as your name or your job, and use them in later chats. That can save time. It can also bring in old facts that no longer fit. Look in the settings to see what is saved, fix what is wrong and turn it off if you do not want it.
+D:
+More space is not always better. When you fill the desk with ten papers, it gets harder to find the one line that matters. AI has a similar problem. In a very long chat, a small detail in the middle can get missed. A clean desk with the right three papers often beats a crowded one.
+
+Where you put things can matter too. When you give the AI a long document, put the document first and your question after it. Makers of these tools suggest this order for long inputs, because the question is then the last thing the model reads before it starts.
+
+A good habit is to keep your own notes outside the chat. Keep a file with the prompts that worked, the facts you use again and again, and the final answers you liked. Then no lost chat can hurt you.
+
+For a big project, think in rooms. One chat for research. One for the outline. One for each chapter. At the end of each one, ask for a short handoff note: what we decided, what is still open, what to do next. Paste that note at the top of the next chat.
+E:
+Luis is writing a grant for his youth center. After two hours in one chat, the AI starts calling the center by the wrong name.
+
+He types, "Write a handoff note for a new chat. Include the name of the center, the goal, the budget, the rules for the grant and what we finished. Keep it under 200 words." He checks the note, fixes one number, opens a new chat and pastes it in. The next draft uses the right name.
+A: Take a long chat you have had, or imagine one. Write a handoff note for it with four parts: the goal, the facts that must not be lost, what is finished and what comes next.
+P Your chat about a birthday party has turned into a chat about your taxes. What should you do and why? | Start a new chat for the taxes. The party talk takes up space and could confuse the answers.
+P You are giving the AI a 20-page policy and asking one question. What order should you use? | Paste the policy first, then ask the question at the end. Tell it to quote the lines it used.
+Q What is a context window? | *The most text an AI can hold in view at one time | It is measured in tokens. || The box where you type | That is only the place you enter words. || A list of websites | It may read websites, but that is not the window. || The time it takes to answer | That is speed, not space.
+Q Why can a long chat get slower? | *The earlier messages are sent along again each time | The pile of text keeps growing. || The AI gets tired | It does not get tired. || Your screen fills up | The screen is not the limit. || It is checking your grammar | That is not what slows it.
+Q The AI forgot a rule you gave an hour ago. What is a good fix? | *Repeat the rule, or start fresh with a short recap | That puts the rule back in view. || Type the rule in all capitals and get angry | Anger does not add space. || Give up on the project | One recap can fix it. || Send every old chat you have | That fills the desk even more.
+T:
+Look at your kitchen table. When it is clear, you can cook, pay bills or help with homework. When it is covered in mail, dishes and backpacks, you cannot find anything.
+
+AI has a table too. This lesson shows you how to keep it clear. You will learn why long chats go strange, and the one simple note that lets you start fresh without losing your work.
+X:
+A mother uses one chat for everything: recipes, spelling words, a letter to the landlord. One night she asks for a short letter, and the AI adds a line about chicken soup. She makes three chats instead: Food, School, House. The odd mix-ups stop.
+K What would you put in a handoff note for a project you are working on right now? | A strong answer includes the goal, the key facts or numbers, what is done and the next step.
+K What is one fact you would not want an AI app to remember about you, and why? | A strong answer names something private and says how to check or turn off saved memory.
+N You are 90 messages into a chat and the answers are getting worse. What is the best move? | *Ask for a short recap, check it, and start a new chat with it | Keep typing the same request again | Delete the app and install it again | Paste the full chat into itself || A checked recap keeps the good parts and clears the clutter.
+O Your handoff note has the goal, the facts, what is finished and what is next | You can say when to start a new chat
+R What clutter in your own workspace slows you down the most?
+W what is a context window in AI
+S ANT GOO
+
+#L What AI is good at, and where it slips | Sort tasks into good uses for AI, uses that need checking and uses to avoid.
+V Fact-check | To look something up in a trusted source to see if it is true.
+V Judgment | Deciding what is right or wise in a real situation.
+C:
+A good carpenter knows which tool to reach for. AI is one tool. It is great for some jobs, risky for others and wrong for a few. Knowing which is which will save you more time than any clever prompt.
+
+AI is usually good at:
+- giving you a first draft so you do not start from a blank page
+- explaining something in simpler words, or in a different way
+- making a long text shorter
+- changing tone, such as making an angry email calm
+- coming up with lots of ideas fast
+- turning messy notes into a list, a table or a plan
+- helping you practice, such as a mock interview or a quiz
+- finding mistakes in writing or code
+
+AI needs careful checking when it gives you:
+- facts, dates, names, quotes and book titles
+- numbers, unless it ran a real calculation
+- current things, such as prices, laws, scores and news
+- anything about your town, your school or your company
+- a count, such as how many words are in a paragraph
+
+AI should not have the final say on:
+- your health, your legal rights or your money
+- hiring, firing, grading or judging another person
+- anything where a mistake could hurt someone
+- choices about your faith, your family or your values
+
+This does not mean you can never use AI near those subjects. You can ask it to explain a medical word, list questions for your doctor or help you understand a letter. The person who decides should be you, with help from a trained person who knows your case.
+
+There is a simple test. Ask yourself two questions. If this is wrong, what happens? And would I be able to tell? If a mistake would be small and easy to see, go ahead. If a mistake would be big and hard to see, slow down and check every line.
+
+A birthday poem is low risk. You will know right away if it is bad. A dose of medicine is high risk, and you may not be able to tell if it is wrong. The first is a great job for AI. The second belongs to a pharmacist or a doctor.
+D:
+Here are the pros and cons in plain view.
+
+The pros:
+- It is fast and always awake.
+- It does not get tired of your questions.
+- It can explain the same thing ten ways.
+- It gives people who struggle with writing, reading or English a real boost.
+- It helps you get started, which is often the hardest part.
+
+The cons:
+- It can be wrong and sound right.
+- It can repeat unfair ideas that were in the text it learned from.
+- It can make your writing sound like everyone else's.
+- It can weaken a skill if you let it do all the work.
+- Some tools save what you type.
+
+You can keep the pros and shrink the cons with one habit: you start, AI helps, you finish. You start with your own goal and facts. AI helps with a draft, an idea or a check. You finish by reading every word, fixing what is wrong and making it yours.
+
+The skill you should protect most is your own judgment. If you are learning to write, write first and then ask for feedback. If you are learning math, try the problem first and then ask for a hint. A gym machine that lifts the weight for you does not make you strong.
+E:
+Keisha manages a small apartment building. She makes three lists.
+
+Good for AI: a friendly note about the pool hours. Check first: a letter that quotes the late fee, because the number has to match the lease. Not for AI: deciding which family to rent to.
+
+She uses AI for the first, checks every number on the second against the lease, and keeps the third for herself and the fair housing rules.
+A: Write down ten things you did this week. Mark each one G (good for AI), C (AI could help, but check it) or N (not for AI). Next to each N, write who should decide.
+P Sort these: a packing list, the date a tax form is due, whether to sign a loan. | Packing list: good for AI. Tax date: AI can help, but check the tax office's own site. Signing a loan: not for AI. Use it to explain the words, then talk to a trained person and decide yourself.
+P Use the two-question test on "Write a caption for my dog's picture." | If it is wrong, nothing bad happens. You can tell right away if you like it. Go ahead.
+Q Which job is AI usually best at? | *Turning messy notes into a clear list | It is strong at reshaping text you give it. || Knowing your company's newest rule | It cannot know that unless you paste it. || Deciding who gets hired | A person must make that choice. || Promising that a quote is real | Quotes must be checked.
+Q What are the two questions in the simple test? | *If this is wrong, what happens, and could I tell? | They show how much checking you need. || Is it free, and is it fast? | Those do not tell you about risk. || Is it long, and is it polite? | Those are about style. || Who made it, and when? | Good to know, but it is not the risk test.
+Q Which one needs a trained person to decide? | *How much medicine to take | A mistake could hurt you, and it is hard to spot. || Which joke to open with | You can judge that yourself. || What color to use on a flyer | Low risk and easy to change. || Which synonym fits best | Low risk and easy to see.
+T:
+You would not use a hammer to wash a window. It is not a bad tool. It is just the wrong one.
+
+AI is the same. Some days it will save you an hour. Some days it will hand you a mistake in a very nice voice. This lesson gives you a simple test, just two questions, so you always know which kind of day it is.
+X:
+Andre is studying for his driver's test. AI is great for quizzing him on road signs. But when he asks how long the wait is at his local office, it guesses. He uses AI for the quiz and calls the office for the wait time.
+K What skill do you want to keep strong, even if AI could do it for you? | A strong answer names a skill, says why it matters to the person and gives a way to practice it before asking AI.
+K Which of the cons worries you most, and what habit would shrink it? | A strong answer picks one con and matches it with a clear habit, such as checking facts or writing the first draft alone.
+N AI writes a perfect-looking contract for your side business. What should you do? | *Use it to learn the terms, then have a lawyer review it | Sign it, since it looks right | Ask the AI if it is legal and trust the answer | Change the font and send it || A mistake in a contract can be costly and hard to see. That fails the two-question test, so a trained person should check it.
+O You marked ten tasks G, C or N | You wrote who decides next to each N
+R What is one job you will hand to AI this week, and one you never will?
+W what AI is good at and bad at
+S NIST ANT

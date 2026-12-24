@@ -1,0 +1,539 @@
+#U Prompts for every kind of task | How to ask for writing, reading help, study, numbers, code, pictures, sound, plans and AI agents.
+
+#L Writing and editing | Write prompts that help you draft, edit and polish writing in your own voice.
+V Edit | To change writing to make it better.
+V Proofread | To look for small mistakes in spelling and grammar.
+C:
+Writing is the job people bring to AI the most. It is also where it is easiest to end up sounding like everyone else. The trick is to know which kind of help you need. Writing has stages, and each one wants a different prompt.
+
+Finding ideas: "Give me 15 topics for a church newsletter column. My readers are families. No topic that needs an expert." Ask for a lot, then pick.
+
+Finding your point: "Here are my messy notes. What are three main points I might be trying to make? Quote the line that made you think so."
+
+Making a plan: "Turn point 2 into an outline with an opening, three parts and an ending."
+
+Drafting: "Write a first draft from this outline. Use my stories and my facts only. Put [need example] where I should add one." Those brackets are gold. They show you where your own life goes.
+
+Editing for meaning: "Do not rewrite. Tell me where a reader would get lost or bored."
+
+Editing for style: "Make the sentences shorter. Keep my words when you can. Show me the changes in a list."
+
+Proofreading: "Fix only spelling, grammar and punctuation. Do not change my wording. List what you fixed."
+
+Do you see how different those are? If you type, "Fix my essay," the AI has to guess which one you mean. It will often rewrite the whole thing, and your voice will be gone.
+
+To keep your voice, give it a sample. Paste a paragraph you wrote and like. Say, "This is how I sound. Match it." Tell it what you never say. "I never say 'delighted' or 'leverage.'"
+
+Then read the result out loud. Your ear will catch what your eye misses. If you would not say it to a friend, change it.
+D:
+AI writing has habits. Once you know them, you will see them everywhere. Here are some to look for and cut:
+- An opening that says nothing: "In today's fast-paced world."
+- Three things in a row, over and over.
+- "It is not just this, it is that."
+- Big soft words, such as elevate, unlock, journey and vibrant.
+- An ending that repeats the beginning.
+- The same length for each sentence.
+
+You can ask it to avoid them. It is better to ask for what you want: "Start in the middle of the action. Use one real detail in each paragraph. Mix short and long sentences. End on a picture, not a lesson."
+
+Different kinds of writing need different facts.
+
+For an email: who it is to, what you want them to do and by when.
+For a letter of complaint: what happened, the dates, what you paid and what would make it right.
+For a story: who wants something, what is in the way and how it should feel.
+For a speech: how long, who is listening and one story only you can tell.
+For a post: where it will go, one point and what people should do next.
+For a poem: the feeling, a real object and if it should rhyme.
+
+Always do the last pass yourself. Check the names. Check the dates. Take out one sentence you do not need. Add one that only you could write. That last one is what people will remember.
+E:
+A dad wants to write to his daughter at college. He does not ask for a letter. He asks, "I want to tell my daughter I am proud of her, but I am bad at this. Ask me four questions." He answers. Then he says, "Use my answers to make a short plan for a letter: what to say first, next and last. Do not write it."
+
+He writes it by hand from the plan. It takes 20 minutes. She calls him that night.
+A: Take a paragraph you wrote. Ask for help three ways: meaning, style and proofreading. Use a new prompt for each. Write down which one helped the most.
+P You only want spelling fixed. What do you say? | "Fix only spelling, grammar and punctuation. Do not change my wording. List each fix."
+P Take the AI sound out of this: "In today's fast-paced world, our vibrant community comes together to unlock new possibilities." | "On Saturday, 30 neighbors will paint the old bus stop on Third Street. Bring a brush."
+Q Why is "Fix my essay" a weak prompt? | *It does not say which kind of fixing you want | Meaning, style and spelling are different jobs. || It has too many words | It has three. || Essays cannot be fixed | They can. || It is not polite | It is not rude, just unclear.
+Q How can you keep your own voice? | *Give a sample of your writing to match | Then the AI hears how you sound. || Ask for fancy words | That is how voices get lost. || Use the first draft as it is | It will sound like everyone's. || Write in capital letters | That is only louder.
+Q What does "[need example]" in a draft do for you? | *It shows where your own story should go | You fill it with something real. || It hides a mistake | It points to a gap on purpose. || It counts the words | It does not count. || It tells the reader to stop | You take it out before anyone reads it.
+T:
+You have a voice. Your friends could pick your texts out of a pile. Maybe you say "y'all." Maybe you never use a period. That is worth keeping.
+
+AI can help you write faster and clearer. It can also sand off everything that makes you sound like you. This lesson shows you how to get the first and avoid the second.
+X:
+Mrs. Hall, 81, is writing her life story. Her grandson sets up a prompt: "Fix only spelling. Keep how I talk." She writes, "We was poor but we ate good." It stays just like that. When the family reads it, they can hear her.
+K What word or phrase would tell a friend that you wrote something? | A strong answer gives a real example of the person's own way of talking.
+K Which stage of writing is hardest for you, and which prompt would help? | A strong answer names the stage and writes a prompt that fits it.
+N AI turned your warm letter into something smooth and cold. What should you do? | *Go back to yours and ask only for spelling help | Send the cold one, since it is correct | Ask for even fancier words | Give up on the letter || Correct is not the same as good. Your words carry the feeling.
+O You used three different prompts on one paragraph | You wrote which one helped the most
+R What do you want people to feel when they read your writing?
+W how to use AI to edit writing without losing your voice
+S ANT ED
+
+#L Reading, research and summaries | Write prompts that help you understand texts, compare sources and find what to read next.
+V Summary | A short version that keeps the main points.
+V Claim | Something a person says is true.
+V Evidence | Facts that support a claim.
+C:
+There is more to read than any of us will ever finish. AI can help you read better, not just less. The key is to ask for the kind of understanding you need.
+
+A plain "summarize this" gives you a bit of everything. Aim it:
+- "What are the three main points?"
+- "What does this mean for a renter?"
+- "What does the writer want me to do?"
+- "What changed from the old version?"
+- "What dates and amounts are in here? Quote each line."
+
+When a text is hard, ask for help at your level. "Explain this paragraph in everyday words. Then show me which part of the paragraph each idea came from." The second line keeps it honest.
+
+Good readers ask what holds a text up. Try this: "List each claim the writer makes. Next to it, put the evidence they give. Put 'none' if there is none." You will be amazed at how often the answer is none.
+
+For research, let AI help you plan the search, not just answer the question. "I want to know if my town should add speed bumps. What are the main questions I should look into? What words should I search for? What kinds of sources would know?" Now you have a map. Then you go to the sources.
+
+If your tool can search, ask for links and dates. "Find five sources from the last three years. For each, give the title, who wrote it, the date, the link and one sentence on what it says." Open each one. Cross off any that do not exist or do not say what the AI claimed.
+
+Look for the other side. "What would someone who disagrees say? What is their best evidence?" This keeps you from only finding what you already believe.
+D:
+Know the difference between three kinds of reading help.
+
+Before you read: "What should I know before I read this? Give me five words I will need." This wakes up your brain.
+
+While you read: "I am on page 4. What does 'net income' mean here?" Small questions keep you moving.
+
+After you read: "Quiz me on the main ideas. Then ask me what I think." This makes it stick.
+
+A summary is not the same as the text. It drops things. It may drop the one line that matters to you. For a news story, a summary may be enough. For a contract, a court paper, a poem or a holy text, read the real words. Use AI to help you with them, not to replace them.
+
+To compare two or more texts, use a table. "Compare these two articles. Rows: main claim, evidence, what each leaves out, tone." You will see in one look where they agree and where they fight.
+
+Watch for blending. When AI pulls from many sources, it can mix up who said what. Ask it to keep them apart: "Put the source after each fact." If two sources disagree, you want to see that. Say, "Do not smooth over differences. Point them out."
+
+Be honest about what you read. If you only read the summary, do not say that you read the book.
+E:
+Teresa gets a 12-page notice about her insurance. She pastes in the text and asks:
+
+"1. What do they want me to do? By what date? Quote the lines.
+2. What is changing in what I pay? Make a table: Item, Before, After.
+3. What is not clear? Write three questions I should ask when I call."
+
+She has a one-page plan. She calls with her three questions, and the woman on the phone says, "I wish everybody had these ready."
+A: Take an article you care about. Ask for a claim and evidence table. Check two rows yourself. Write down whether you agree with the writer now.
+P Aim this better: "Summarize this school handbook." | "From this handbook, list what parents have to do in the first two weeks of school, with dates. Quote the line for each one."
+P Why should you ask what the other side would say? | It keeps you from only seeing facts that fit what you already think, and it makes your own view stronger.
+Q Which question gets the most useful summary for a renter? | *What does this change mean for someone who rents | It is aimed at one need. || Summarize this | It gives a bit of everything. || Is this long | You can see that yourself. || Read this | That does not say what you want.
+Q What should you do with a list of sources from AI? | *Open each one and check what it says | Some may not exist or may say something else. || Copy it into your paper | You would be trusting a list you did not check. || Pick the ones with the best titles | Titles do not prove facts. || Ask the AI if they are good | It may say yes to its own mistakes.
+Q When is a summary not enough? | *When you are about to sign a contract | The one line it drops may matter most. || When you skim the sports news | A summary is fine there. || When you choose a movie | A short summary is what you want. || When you want a quick idea of a topic | A summary is good for that.
+T:
+Have you ever nodded along to something you did not understand? A form at the doctor's office. A letter with six kinds of "hereby." We have all signed something and hoped.
+
+You do not have to hope. With a few good questions, you can turn a wall of words into a short list of what matters. This lesson gives you the questions.
+X:
+Eighth grader Malik has to write about whether zoos are good. He asks for "the best argument for each side, with evidence." Then he goes to the library and finds two real articles. When his teacher asks why he believes what he wrote, he has an answer.
+K What kind of reading do you avoid? What question would make it easier to face? | A strong answer names a type of text and one clear, aimed question.
+K What can get lost when you read only a summary? | A strong answer says details, tone, doubt or the one line that applies to you.
+N Two articles disagree. The AI blended them into one smooth paragraph. What do you ask for? | *A table that shows where each one stands | A longer paragraph | Just the one it likes best | A nicer title || You need to see the disagreement, not hide it.
+O Your table has claims and evidence | You checked two rows yourself
+R When did you last change your mind because of something you read?
+W how to use AI for research and check sources
+S NIST ED
+
+#L Learning and studying | Turn AI into a tutor that asks, explains and quizzes, and does not do the work for you.
+V Tutor | A teacher who works with one person at a time.
+V Hint | A small clue that helps you find the answer yourself.
+V Spaced practice | Reviewing something again after some time has passed.
+C:
+A good tutor does not give you the answer. A good tutor gives you the next step. AI will be whichever kind of tutor you ask for, so ask for the good kind.
+
+Set the rules first. Here is a tutor prompt you can save:
+
+"Be my tutor for [subject]. I am in [grade or level]. Do not give me the answer. Ask me one question at a time. If I am wrong, give me a hint. If I miss it twice, show me a similar problem with the steps, then let me try mine again. Keep it friendly and short."
+
+Now you have a teacher, not an answer machine.
+
+Ask for the same idea in different ways. People learn differently. "Explain it with a story." "Explain it with a picture made of letters or a simple diagram." "Give me something to do with my hands." "Compare it to football." Keep going until one clicks.
+
+Check what you really know. Reading something twice feels like learning, but it fades. Testing yourself works better. "Give me 10 questions on this page. Mix easy and hard. Wait for my answer each time. At the end, tell me which two ideas to review."
+
+Teach it back. This may be the best trick of all. "I am going to explain how the heart works. Listen for mistakes. Tell me what I got right, what I got wrong and what I left out." When you can teach it, you know it.
+
+Come back to it later. "Make me a review plan: today, in two days, in a week and in two weeks. Ten minutes each time." Your brain holds on to what it sees again after a break.
+
+Give it your own class material. Paste your notes or your study guide. "Use only these notes for the quiz." Then you are studying what your teacher taught, not something else.
+D:
+Here are study prompts for different jobs.
+
+To start a new subject: "I know nothing about [topic]. What are the five ideas everything else rests on? Teach me the first one, then ask if I am ready."
+
+To fix a weak spot: "I keep mixing up [this] and [that]. Show me both side by side. Then test me with six quick ones."
+
+To get ready for a test: "Here is the list of what is on the test. Ask me one question from each part to find my weak areas. Then make a plan for the three days I have."
+
+To write a paper: "Do not write for me. Ask me questions until I can say my main point in one sentence."
+
+To learn a language: "Talk with me in easy Spanish about buying food. Fix one mistake at a time, in English."
+
+Remember that AI can teach something wrong. It may mix up steps in math or make up a rule in grammar. Check it against your textbook or your teacher. If the two do not match, trust the class and ask why.
+
+If you left school a long time ago, this tool is for you as much as for anyone. You can ask the question you were too shy to ask in class. You can ask it 20 times. Say, "I have been out of school for 30 years. Start at the beginning, and do not rush me." There is no bell, no grade and no one looking over your shoulder.
+
+And if you are a parent, sit with your child for the first few times. Show them how to ask for a hint. That habit will last them a lifetime.
+E:
+Tyrell, 44, is getting ready for his high school equivalency test. Fractions scare him.
+
+"Be my tutor. Teach me to add fractions like I am building a deck. One step at a time. Ask me to do each step before you go on. No answers unless I miss it twice."
+
+It starts with a board cut into four parts. He laughs, because he has cut a thousand boards. In 15 minutes he can add 1/4 and 3/8. He knew it all along. He just needed it in his own language.
+A: Fill in the tutor prompt for something you want to learn. Use it for ten minutes. Then close it and write down three things you can now explain without looking.
+P Change "What is the answer to number 7?" into a tutor prompt. | "Here is number 7 and what I tried. Do not tell me the answer. Ask me a question that will help me see my mistake."
+P Why is teaching it back so powerful? | You cannot explain what you do not understand. The gaps show up right away, and you know what to study.
+Q Which prompt makes AI act like a good tutor? | *Ask me one question at a time and give hints, not answers | You do the thinking. || Give me every answer fast | That is an answer machine. || Tell me I am smart | Nice, but it does not teach. || Do my worksheet | You will not learn from it.
+Q What helps you remember best? | *Testing yourself and coming back later | Pulling it from memory makes it stick. || Reading the page again and again | It feels like learning, but it fades. || Making the page look pretty | Looks do not help much. || Studying all night once | You will forget most of it.
+Q The AI's math does not match your textbook. What should you do? | *Check with the book and your teacher | AI can teach a wrong step. || Trust the AI | It can be wrong. || Skip math | You can sort this out. || Use the easier one | Easy is not the same as right.
+T:
+Did you ever have a teacher who made you feel dumb for asking? You stopped asking, right? A lot of us did.
+
+Here is your second chance. This tutor never sighs, never rolls its eyes and never runs out of time. But you have to set the rules, or it will just hand you the answers. In this lesson you will build a tutor that makes you stronger.
+X:
+A mother is studying to be a nurse. Her kids are asleep by nine. From nine to ten, AI quizzes her on bones. When she misses one, it gives her a silly way to remember it. When she passes her test, her son says, "Can it do my spelling words?"
+K What did you give up on learning? What would you ask a patient tutor first? | A strong answer names the subject and a first question that starts at the right level.
+K How can you tell if you are learning or just getting answers? | A strong answer says to close the tool and try to explain it or do a new problem alone.
+N Your child wants AI to finish his math so he can play. What is a good deal? | *He does each problem, and AI may give one hint for each | AI does half | You do it for him | He can skip it if he is nice || He still does the work, and he gets help when he is stuck.
+O You used the tutor prompt for ten minutes | You can explain three things without looking
+R What helps you learn: seeing it, hearing it, reading it or doing it?
+W how to use AI as a study tutor
+S ED ANT
+
+#L Numbers, data and spreadsheets | Write prompts for math, tables and spreadsheets that you can check.
+V Data | Facts and numbers collected in one place.
+V Formula | A rule in a spreadsheet that does math for you.
+V Column | An up-and-down line of boxes in a table.
+C:
+AI is a word machine first. It can talk about numbers very well and still add them wrong. Many tools can now run a real calculation or write a small program to do it. Your prompt should push it that way, and your eyes should do the final check.
+
+For any math that matters, use this line: "Use a calculator or code for the math. Show the steps." If your tool cannot do that, ask it for the formula and do the math yourself.
+
+Tell it what the numbers mean. A list like 40, 12, 7 means nothing. "Hours worked: 40. Pay for one hour: $12. Hours of overtime: 7" means a lot. Say what each column holds and what unit it uses: dollars, miles, minutes, percent.
+
+Ask a real question. Do not say, "Look at this data." Say, "Which day did we sell the most? Which item went down two months in a row? What would you check first?"
+
+Spreadsheets are one of the best uses of AI, because it can write the formula for you. "In my spreadsheet, column A is the date, column B is the item and column C is the price. Write a formula that adds up column C for all rows where column B says Shoes. I use Google Sheets." Always name the program, because formulas can be a little different. Ask it to explain the formula in plain words, so you know what you are pasting.
+
+Then test it on a small piece. Make three rows with easy numbers. Do the math in your head. If the formula matches, use it on the whole sheet.
+
+Look for numbers that make no sense. If your lemonade stand made $4 million, something is wrong. Ask yourself, "About what should this be?" before you look at the answer. That one habit will catch most mistakes.
+D:
+Clean data before you ask questions about it. "Here is my list of names and phone numbers. Find rows that are missing something, rows that are there twice and phone numbers that do not have ten digits. List them. Do not change anything yet." Fix those first. If you do not, each answer after that will be a little bit wrong. Take out private facts before you paste, or use only an approved tool.
+
+For charts, say what you want people to see. "Make a simple bar chart of sales by month. Title it with the main point. Start the side numbers at zero." A chart that does not start at zero can make a tiny change look huge.
+
+Be careful with why. AI may tell you that sales went up because of your new sign. Maybe. Or maybe it was warm that week, or school let out. Data can show that two things happened together. It does not prove that one caused the other. Ask, "What else could explain this?"
+
+Ask how sure it is. "How many sales is this based on?" Three sales on a Tuesday do not make a pattern.
+
+For money choices, such as a loan, taxes or an investment, use AI to learn the words and see the steps. Then check with a real calculator from a trusted site, or with a person who does this for a living. Keep your account numbers out of the chat.
+
+Percent questions fool people and machines. Say, "percent of what?" A price that goes up 50 percent and then down 50 percent does not end where it began. $100 goes up to $150, then down to $75. Ask it to show each step.
+E:
+Priya sells tamales at a market. She types:
+
+"Here are my sales for four Saturdays. Columns: Date, Made, Sold, Price for each ($2.50). 
+May 3: 120 made, 118 sold.
+May 10: 150, 121.
+May 17: 150, 150.
+May 24: 150, 96.
+For each day, use code to find the money I took in and how many were left. Then tell me one question I should ask about May 24."
+
+It shows May 24: 96 × $2.50 = $240, with 54 left. The question: "Was something different that day?" She remembers. It rained.
+A: Make a small table of real numbers, such as your spending for a week. Ask three questions about it. Check each answer by hand.
+P Improve this: "Add this up: 4, 7, 12." | "These are miles I walked on three days: 4, 7 and 12. Find the total and the average for each day. Show the steps."
+P Your formula works on three test rows. What is the next step? | Use it on the whole sheet. Then check one row in the middle and one at the end by hand.
+Q Why should you ask AI to use a calculator or code? | *It can make mistakes when it does math only with words | A real calculation is safer. || It looks more serious | Looks are not the point. || It makes the answer longer | It is about being right. || It hides the steps | You should ask to see them.
+Q What should you tell AI about a table? | *What each column means and what unit it uses | Then it knows what the numbers stand for. || Your favorite number | That does not help. || How long it took to type | That does not matter. || That it is very important | That adds no facts.
+Q Sales went up the same week you put up a new sign. What do you know? | *They happened together, but the sign may not be the cause | Something else may explain it. || The sign caused it | You cannot be sure yet. || Signs always work | One week does not prove that. || Nothing at all | You know they happened at the same time.
+T:
+Some people love numbers. Some people see a spreadsheet and need to lie down. Either way, you can do this.
+
+You do not have to be good at math to ask good questions about numbers. You have to say what they mean, ask one thing at a time and use your common sense. If your grocery bill says $4,000, you do not need a calculator to know something is wrong.
+X:
+The booster club has receipts in a shoe box. A parent types them into a sheet with three columns: date, item, amount. AI writes the formula and explains it. At the next meeting she can say, in one sentence, how much they made and where it went. Nobody argues.
+K What numbers in your life would you like to understand better? | A strong answer names them and writes one clear question.
+K Why is it smart to guess the answer before you look? | A strong answer says a guess helps you notice when a result makes no sense.
+N AI says your business grew 300 percent. You had one sale last week and four this week. What should you think? | *The math is right, but it is too few sales to mean much | You are rich | The AI is broken | You should hire ten people || One to four is up 300 percent. Four sales is still a tiny number.
+O You asked three questions about real numbers | You checked each answer by hand
+R How do you feel about numbers, and where did that feeling come from?
+W using AI for spreadsheets and formulas beginners
+S OAI NIST
+
+#L Code, websites and tech help | Ask for working code or tech help by giving the setup, the goal and the error, and test it safely.
+V Code | Directions written in a language a computer can follow.
+V Error message | The words a computer shows when something goes wrong.
+V Bug | A mistake in code.
+C:
+You do not have to be a programmer to need tech help. Your printer will not print. Your spreadsheet needs a button. Your club wants a simple web page. AI is good at all of these if you give it what a helper would need.
+
+For tech trouble, give five things:
+1. What you are using: "Windows laptop, HP printer, connected by Wi-Fi."
+2. What you want: "Print a two-page letter."
+3. What happened: "It says 'printer offline.'"
+4. The exact error words. Copy them. Do not describe them.
+5. What you tried: "I turned both off and on."
+
+Then add, "Give me one step at a time and wait for me." That keeps you from getting lost on step 9.
+
+For code, say:
+- what it should do, in plain words
+- where it will run: a web page, a phone, a spreadsheet
+- what goes in and what should come out, with an example
+- what it must not do
+
+"Make a simple web page in one file. It has a box where I type a number of guests. When I click a button, it shows how many pizzas to order. One pizza feeds three people. Round up. Big buttons, easy to read on a phone."
+
+That is a full request. It has the rule, the numbers and the look. A good example to include: "10 guests should show 4 pizzas."
+
+Ask it to explain. "Tell me what each part does in plain words." You will learn a little each time, and you will be able to change small things on your own.
+
+Then test it. Try normal numbers. Then try strange ones: 0, 1, 1,000 and a word where a number should be. Most bugs hide in the strange ones.
+D:
+When code breaks, do not say, "It doesn't work." Say three things: what you did, what you thought would happen and what happened. "I typed 10 and clicked the button. I expected 4. It showed 3.33." The AI can see right away that it forgot to round up.
+
+Ask for the cause before the fix. "Find out why this happens first. Tell me the cause in one sentence. Then fix only that." If you skip this, it may change ten things and hide the problem.
+
+Make small changes. Save a copy that works before each change. If the new one breaks, go back. People who write code for a living do this all day long.
+
+Stay safe:
+- Do not run code you do not understand on a computer you care about. Ask what it will change or delete.
+- Never paste passwords or secret keys into a chat or into code that others can see.
+- Be careful with commands that delete, format or "force" something.
+- For anything that takes payments, holds private facts or keeps people safe, have a trained person check it.
+
+AI may use an old way of doing things or make up a tool that does not exist. If it tells you to install something, look it up first. Get it from the official site. Scammers sometimes make fake tools with names that AI is likely to guess.
+
+If you want to learn to code, ask for that instead of finished code. "Teach me to make this page. Give me one small piece at a time and let me type it." You will be slow at first. Then you will not.
+E:
+"My tablet says 'Storage almost full.' It is an iPad. I mostly use it for photos and games. I have already deleted three games. I am 70 and new to this. Help me find what is using the most space. One step at a time. Wait until I say 'done.' Do not tell me to delete any photos until I have a copy."
+
+The first reply is one line: "Open Settings, the gray icon with gears. Tell me when you are there." She can do that. In six steps, she has space, and every photo is safe.
+A: Use the five things to describe a tech problem you have now or had before. Then ask for help one step at a time. Write down if anything was missing.
+P Improve this: "My website is broken." | "On my phone, the menu on my website does not open when I tap it. It works on my laptop. There is no error message. Here is the code for the menu. Tell me the cause first."
+P What strange inputs would you use to test an age box? | 0, 200, a negative number, a letter and an empty box.
+Q What should you copy exactly when you ask for tech help? | *The error message | Those words point to the cause. || Your Wi-Fi password | Never share that. || The serial number of everything | That is rarely needed. || Your last ten emails | Those are private and do not help.
+Q Why ask for the cause before the fix? | *So the AI fixes the real problem and nothing else | Guessing can hide the bug. || Because fixes cost extra | That is not why. || So you can blame someone | It is about finding the bug. || Because the fix takes longer | The order matters more than the time.
+Q What should you do before you run code from AI? | *Ask what it will change or delete | Know what it does first. || Close your eyes | Keep them open. || Run it on your work computer first | Try it where it can do no harm. || Paste your password in | Never do that.
+T:
+"It's not working." If you have ever fixed a computer for your family, you know those three words. You also know the next one: "What's not working?"
+
+Now you are the one asking. This lesson shows you how to give a helper what they need, so you get "Click here" and not "Have you tried turning it off and on?"
+X:
+The youth choir wants a page with songs and rehearsal times. The director asks for "one simple page, big text, three songs with links, a list of dates." She tests it on her phone, her mother's phone and the church computer. On one, a button is too small. She says so, and it is fixed.
+K What tech problem have you given up on? What facts would a helper need? | A strong answer covers the device, the goal, the exact message and what was tried.
+K Why do strange inputs matter when you test something? | A strong answer says real people type odd things, and that is where hidden mistakes show up.
+N AI gives you a command to "clean" your computer. You do not know what it does. What now? | *Ask what it will delete, and look it up before you run it | Run it to find out | Run it twice to be sure | Send it to your boss || Some commands cannot be undone. Know what will happen first.
+O You gave all five things | You asked for one step at a time
+R Are you more likely to click and hope, or stop and ask?
+W how to ask AI for tech help and code
+S ANT OWASP
+
+#L Pictures and design | Describe a picture so an image tool can make it, and fix it one change at a time.
+V Subject | The main thing in the picture.
+V Style | The look of a picture, such as photo, cartoon or watercolor.
+V Composition | How things are placed in the picture.
+C:
+A picture prompt is not a conversation. It is a description. You are telling a painter who cannot see what is in your head. Paint it with words.
+
+Use these six parts:
+1. Subject: who or what. "An old man and a small girl."
+2. Action: what is happening. "Fishing off a wooden dock."
+3. Place and time: "On a quiet lake at sunrise, mist on the water."
+4. Style: "Soft watercolor, like a children's book."
+5. Light and color: "Warm gold light, blue and green."
+6. View and shape: "Seen from behind, wide picture."
+
+Put them together: "An old man and a small girl fishing off a wooden dock on a quiet lake at sunrise, mist on the water. Soft watercolor, like a children's book. Warm gold light with blues and greens. Seen from behind, wide picture."
+
+Now compare that with "people fishing." Both will get you a picture. Only one will get you yours.
+
+Say what you want to see, not what you do not want. If you write "no hats," some tools will hear "hats." "Bare heads, hair blowing in the wind" works better.
+
+Tell it what the picture is for. "For the top of a web page, with empty sky on the left for words." "For a T-shirt, two colors, bold lines." "For a flyer, tall." Shape and empty space matter as much as the subject.
+
+Words inside pictures are tricky. Many tools have gotten much better at them, but they can still spell things wrong. Keep the words short and put them in quotes: "The sign says 'Open.'" Then check each letter. It is often easier to make the picture with no words and add them in another app.
+
+Count things. Hands, fingers, legs, wheels, candles. Look closely before you print 500 copies.
+D:
+Fix one thing at a time. "Keep everything the same, but make it evening." If your tool can edit part of a picture, use that. If it makes a new picture each time, change one part of your prompt and leave the rest word for word.
+
+Ask for choices early. "Give me four very different ideas for this logo." Pick one. Then ask for small changes to that one. Wide first, then narrow.
+
+Use a sample when you can. Many tools let you add a photo and say, "Use these colors" or "Keep this shape." Use your own pictures or ones you have the right to use.
+
+To design a whole page or a slide, think about the reader's eye. "One big headline, one picture, three short points, lots of empty space. The first thing people should see is the date." If you say what comes first, the design will have a center.
+
+Be fair and careful:
+- Do not make fake pictures of real people doing things they did not do.
+- Do not copy a cartoon character, a company's logo or a living artist's work to use as your own.
+- Tell people when a picture that looks real was made with AI, above all in news, ads for health or money, and school work.
+- Be careful with pictures of children. Do not upload a child's photo without thinking about where it may go.
+
+Make it work for everyone. Ask for strong contrast so the words are easy to read. Add a short description for people who cannot see it: "A man and a girl fishing at sunrise." Most websites have a box for that.
+E:
+First try: "a cake." It is a pretty wedding cake. Not what she needs.
+
+Second try: "A small chocolate cake with nine candles, all lit, on a blue plate on a kitchen table. A bit messy, homemade. Warm light from a window. Photo, close up. Empty space at the top for words. For a birthday invitation, tall."
+
+It has seven candles. She writes, "Keep everything the same, but show nine candles." She counts them. Nine. Now she adds the words herself.
+A: Write a picture prompt with all six parts for something you could really use. Make it, or describe what you think would come back. Then change just one part and compare.
+P Fix this: "a cool logo for my dog business, no cats." | "A simple logo for a dog walking business. A happy dog holding its own leash. Two colors, thick lines, plain white background, square."
+P What should you check before you print a poster made with AI? | The spelling, the number of fingers and other things you can count, the date and place, and that you have the right to use everything in it.
+Q What are you doing in a picture prompt? | *Describing a picture to someone who cannot see it | Words are your paint. || Having a chat about art | A description works better. || Asking a yes or no question | That will not make a picture. || Writing a story with an ending | One scene is enough.
+Q Which works better? | *Bare heads, hair blowing in the wind | It says what to show. || No hats | Some tools will add hats. || Do not mess up | It gives no detail. || Not ugly | It does not say what you want.
+Q The picture is great, but the sky is wrong. What do you say? | *Keep everything the same, but make the sky dark blue | One change at a time. || Do it over | You may lose what you liked. || Bad sky | It does not say what you want. || Make a new one about something else | Then you lose the good parts.
+T:
+Close your eyes and think of your grandmother's kitchen. You can see the curtains, the light, the pot on the stove. Now, how would you tell a painter who was never there?
+
+That is what this lesson is about. You will learn to say what you see, piece by piece, until the picture on the screen looks like the one in your mind.
+X:
+A fourth grade class writes a book about a turtle who is scared of water. Each child writes one picture prompt. "A little green turtle with big eyes, one toe in the puddle, looking worried. Crayon drawing." They vote, they fix, they print it. Every child can say how the pictures got made.
+K Describe a place you love with the six parts. What was hardest to put into words? | A strong answer includes subject, action, place, style, light and view, and names the hard part.
+K When should you tell people that a picture was made with AI? | A strong answer says when it looks real or when knowing would change what people think or do.
+N A friend wants a fake photo of a teacher doing something silly "as a joke." What do you say? | *No. It could hurt a real person | Yes, if it is funny | Only if we post it at night | Make two || A fake picture of a real person can hurt their name and get you in serious trouble.
+O Your prompt has all six parts | You changed just one part and compared
+R What picture do you carry in your mind that you wish others could see?
+W how to write prompts for AI images
+S GOO COPY
+
+#L Video, voice and music | Plan prompts for short videos, voice and songs with clear scenes, sound and rights.
+V Scene | One piece of a video that happens in one place.
+V Shot | What the camera shows, such as a close-up or a wide view.
+V Genre | A kind of music or story, such as gospel, country or comedy.
+V Tempo | How fast or slow music is.
+C:
+Video and music add something new: time. A picture shows one moment. A video or a song moves from a beginning to an end. So your prompt needs to say what happens first, next and last.
+
+For video, think in scenes. Most tools make short clips. Do not ask for a whole movie. Ask for one scene at a time, and say:
+- Who or what is in it, with a few details that stay the same
+- What they do, in one clear action
+- Where and when it is
+- The shot: close-up, wide view, from above
+- How the camera moves: still, slow push in, following along
+- The mood, the light and the sound
+
+"A baker with gray hair and a red apron slides a tray of bread out of a brick oven. Early morning, small shop, steam in the air. Close-up on her hands, then the camera slowly moves up to her smile. Warm light. Quiet, with the sound of a crackling fire."
+
+To keep a person looking the same from clip to clip, use the exact same description each time. "Gray hair, red apron, round glasses." Copy and paste it. Some tools also let you add a picture of the character.
+
+Write the plan first. A simple table works: Scene, What we see, What we hear, Seconds. This is called a storyboard. Fix the plan before you make any clips, because clips use up a lot of time and credits.
+
+For music, describe the sound:
+- Genre: gospel, hip-hop, country, jazz
+- Mood: hopeful, sad, bold
+- Tempo: slow, medium, fast, or beats per minute
+- Instruments: piano, drums, bass, choir
+- Voice: high or low, soft or strong, one singer or a group
+- Parts: verse, chorus, bridge
+
+"Slow gospel song, about 70 beats per minute. Piano and organ, a small choir on the chorus. A deep, warm lead voice. Hopeful. Starts quiet and builds."
+
+Write your own words for the song if you can. That is the part that makes it yours.
+D:
+For voice, write for the ear. Short sentences. No symbols. Spell out how to say a hard name: "Nguyen (say: win)." Tell the tool the speed and the feeling: "Calm, a little slower than normal, like reading to a child." Then listen to all of it. Voice tools can say a name or a number wrong.
+
+Respect voices and faces. Do not copy a real person's voice or face without clear permission. This is one of the most serious lines in this course. Some places have laws about it. It can also break a heart. Use your own voice, a voice the tool offers or the voice of someone who said yes in writing.
+
+Know your rights. Before you post or sell a song or a video, read the tool's rules. Who owns the result? Can you use it to make money? Is it different on a free plan? Rules change, so check the current page and save a copy. Do not ask for a song "just like" a hit by a living artist. Describe the sound you want.
+
+Keep a record of what you made yourself: your lyrics, your melody, your drawings, your edits. If you ever need to show what is yours, you will have it. The U.S. Copyright Office looks at what a human made.
+
+Make it easy for all to enjoy. Add captions to videos. Use a clear title. Avoid fast flashing lights, which can cause seizures in some people.
+
+Last, tell the truth. If a video looks real but is not, say so. A label such as "Made with AI" is simple and fair.
+E:
+A church wants a 20-second video for its food drive. The plan:
+
+Scene 1, 6 seconds: empty shelves in a small food pantry, gray light, quiet piano.
+Scene 2, 8 seconds: hands of many ages put cans on the shelves, one after another, warm light, music builds.
+Scene 3, 6 seconds: full shelves, a door opens, sun comes in. Words on screen: "Saturday, 9 to noon."
+
+Three short prompts, one plan. They film Scene 2 for real, with their own members. That is the scene everyone shares.
+A: Plan a 20-second video or a one-minute song. For a video, make a storyboard with three scenes. For a song, write the genre, mood, tempo, instruments and voice, plus four lines of your own words.
+P What is missing? "Make a video of a dog." | What the dog does, where, the shot, the light, the sound and how long. Try: "A brown puppy chases a leaf across a yard in fall. Low camera, close to the ground. Bright sun. Six seconds."
+P Describe a song sound without naming an artist. | "Upbeat funk, about 110 beats per minute, bass guitar up front, tight drums, horns on the chorus, playful group vocals."
+Q What does video add that a picture does not have? | *Time, with a first, next and last | So your prompt has to say what happens in order. || Color | Pictures have color, too. || A subject | Pictures have one, too. || Words | Either one can have words.
+Q How can you keep a character looking the same in each clip? | *Use the exact same description each time | Small changes in words change the person. || Hope for the best | It will likely change. || Use a new name each time | That will not help. || Make the clip darker | That only hides it.
+Q Whose voice may you copy with AI? | *Your own, or someone who gave clear permission | Anything else can hurt people and may break the law. || Any famous person | Fame is not permission. || Your boss, as a joke | A joke can do real harm. || Someone who has died, if you liked them | Their family has a say, and there may be laws.
+T:
+Think of your favorite movie. You remember one scene, right? Someone walks through a door. The music starts. You feel it in your chest.
+
+Someone planned that. They wrote down what you would see and what you would hear, second by second. In this lesson you get to be that person. It starts with a plan on paper, not with the button.
+X:
+A grandfather writes four lines about his late wife. "She sang to the bread while it rose." His niece helps him ask for slow country, one guitar, a gentle male voice. They play it at the family reunion. The words are his. That is why the whole porch goes quiet.
+K What song or scene has stayed with you for years? What made it work? | A strong answer names clear details of sound, light or action, not only a feeling.
+K Why is it wrong to copy a real person's voice without asking? | A strong answer says a voice belongs to a person, and a copy can trick or hurt them and others.
+N You used a tool to make a beat and want to sell the song. What should you do first? | *Read the tool's current rules on ownership and selling | Post it and see what happens | Say you played every part | Ask a friend if it sounds good || The rules decide what you can sell, and free plans may be different.
+O Your plan covers what happens first, next and last | You used no real person's voice, face or work without permission
+R If you could make one video that people would never forget, what would it show?
+W how to write prompts for AI video and music
+S GOO COPY
+
+#L Plans, choices and AI agents | Prompt for plans and decisions, and give safe directions to AI tools that can act for you.
+V Agent | An AI tool that can take steps on its own, such as searching, filling in forms or sending messages.
+V Permission | Saying yes before something is done.
+V Undo | To put something back the way it was.
+C:
+You have asked AI to write, explain and draw. It can also help you think and act. Both need a little extra care.
+
+For a plan, give it the real world: time, money, people, limits and the date it must be done. Then ask for more than a list. "Make a plan for moving to a new apartment by June 1. I have $600, one car and two friends who can help on a Saturday. Put the steps in order by week. Mark the three steps most likely to go wrong and what to do if they do."
+
+That last line turns a wish into a plan.
+
+For a choice, do not ask, "What should I do?" Ask it to help you see. "I am choosing between two jobs. Here are the facts on each. First, ask me what matters most. Then make a table. Then tell me what I would be giving up with each one." You decide. It lights up the road.
+
+Now, agents. Some AI tools can take action. They can search the web, use a browser, sort files, fill in a form or write and send an email. You give a goal, and they work through the steps. This can be a huge help. It also means a mistake is not just words on a screen. It is something that happened.
+
+Give an agent directions the way you would give them to a new worker on day one:
+- Goal: what done looks like.
+- Limits: where it may go and what it may use.
+- Stop points: "Ask me before you send, buy, delete, sign up or share."
+- When stuck: "If you are not sure, stop and ask."
+- Report: "At the end, tell me what you did, what you did not do and what I should check."
+
+Start small. Let it do one low-risk job while you watch. Give it more only after it has earned it.
+D:
+Sort actions by one question: Can I undo it? Moving a file can be undone. Sending an email to 200 people cannot. Reading is safe. Paying is not. For anything that cannot be undone, you press the button yourself.
+
+Be careful how you say yes. "Clean up my email" could mean many things. Do you want old mail deleted, sorted or just listed? Say, "Make a list of senders I have not opened in six months. Do not delete anything. I will tell you which ones to remove."
+
+Check the report. Agents can say that they finished when they did not. Open the file. Look at the calendar. Count the rows. "Show me proof" is a fair thing to ask: a link, a screenshot, a before and after.
+
+Keep the doors locked. Give an agent only the accounts it needs for this job. Take the access away when it is done. Never put a password in a prompt. Remember that web pages and emails can hold hidden directions, as you learned in Unit 6. A tool that reads strangers' messages should not also be able to spend your money.
+
+You can run a big project with more than one AI helper: one to find facts, one to write, one to look for mistakes. Give each a clear, separate job. Do not let the one who wrote it be the only one who checks it. And remember that someone has to be the boss. That is you.
+
+For plans about health, law, money or safety, use the AI's plan as a list of questions to take to a trained person.
+E:
+"Goal: a list of five summer camps for my 10-year-old within 20 miles.
+Use: search and read their public pages only.
+For each: name, dates, cost, link and one worry.
+Stop: do not fill in any form, make an account or give anyone my information.
+If a price is not on the page, write 'call.' Do not guess.
+At the end, tell me what you could not find."
+
+It comes back with five camps. Two say "call." She calls them. She signs up for the third one herself.
+A: Write directions for an agent to do a small job for you, with a goal, limits, stop points and a report. If you do not have an agent tool, give the directions to a friend and see what they ask.
+P Fix this: "Plan my vacation and book it." | "Plan three choices for a four-day trip in July for under $700. Show the full cost of each. Do not book or pay for anything. I will choose."
+P Which of these can you undo: naming a file, sending a text, buying a plane ticket? | You can undo the file name. You cannot unsend a text for sure, and a ticket may cost money to cancel. Do those two yourself.
+Q What makes an agent different from a chat tool? | *It can take actions, not just write words | So its mistakes can have real effects. || It is always right | It is not. || It is a real person | It is not a person. || It only draws pictures | It can do many kinds of steps.
+Q Which step should an agent always ask about first? | *Buying something | Money is hard to get back. || Reading a public web page | That is low risk. || Making a list | You can fix a list. || Counting files | That changes nothing.
+Q The agent says, "All done." What should you do? | *Check the result yourself | It may have missed something. || Believe it and log off | Look first. || Thank it and delete the files | Do not delete anything yet. || Give it more access | It has to earn that.
+T:
+Picture handing your car keys to a new driver. You would not say, "Go anywhere, buy whatever." You would say, "Go to the store, get milk, call me if anything is strange, and come right back."
+
+AI tools can hold the keys now. That can be wonderful. This lesson teaches you how to hand them over a little at a time, so you still know where your car is.
+X:
+A shop owner lets an agent answer simple questions, such as hours and address. Anything about money or a complaint comes to him. In the first week, he reads every reply. He finds one mistake, fixes the rule and reads fewer the next week. Trust grows at the speed of proof.
+K What job would you hand to an AI helper first? What would you never hand over? | A strong answer picks a low-risk job to start and gives a reason for keeping the other.
+K Why does "Can I undo it?" work so well as a test? | A strong answer says mistakes will happen, and if it can be undone, the harm is small.
+N Your agent is ready to send an email to all 300 customers. What do you do? | *Read it, send a test to yourself, then press send yourself | Let it send and check later | Send it to half | Turn off your phone || You cannot take it back from 300 people. Look first.
+O Your directions have a goal, limits, stop points and a report | You named what cannot be undone
+R Who do you trust to act for you, and how did they earn it?
+W what are AI agents explained simply
+S ANT OWASP

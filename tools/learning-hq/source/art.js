@@ -150,6 +150,13 @@ const COVERS = {
     let s = '<g stroke="#fff" stroke-width="1.5" opacity=".35">'; for (let i = 0; i < L.length - 1; i++) L[i].forEach(p => L[i + 1].forEach(q => { s += `<path d="M${p[0]} ${p[1]}L${q[0]} ${q[1]}"/>`; })); s += '</g>';
     return s + L.map((col, i) => col.map(([x, y], k) => `<circle cx="${x}" cy="${y}" r="${i === 3 ? 16 : 10}" ${i === 3 || (i + k) % 3 === 0 ? `fill="${a}"` : W}/>`).join('')).join('')
       + `<g ${W} opacity=".5"><rect x="26" y="40" width="30" height="6" rx="3"/><rect x="26" y="96" width="22" height="6" rx="3"/><rect x="26" y="146" width="30" height="6" rx="3"/></g>`; }},
+  prompting:{c:['#1a1147','#6a3fd1'], a:'#ffd36e', code:'McLearn Original', art:a => `
+    <rect x="46" y="40" width="190" height="62" rx="16" ${W} opacity=".92"/><path d="M76 102l-8 24 34-24z" ${W} opacity=".92"/>
+    <g fill="#6a3fd1"><rect x="66" y="58" width="108" height="9" rx="4.5"/><rect x="66" y="76" width="74" height="9" rx="4.5" opacity=".6"/></g>
+    <path d="M190 54v34" stroke="${a}" stroke-width="5" stroke-linecap="round"/>
+    <rect x="166" y="112" width="190" height="62" rx="16" fill="${a}"/><path d="M326 112l10-22-34 22z" fill="${a}"/>
+    <g fill="#1a1147" opacity=".8"><rect x="186" y="130" width="130" height="9" rx="4.5"/><rect x="186" y="148" width="92" height="9" rx="4.5" opacity=".7"/></g>
+    <path d="M300 34l6 15 15 6-15 6-6 15-6-15-15-6 15-6z" ${W}/><path d="M342 62l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" ${W} opacity=".7"/>`},
   black_history:{c:['#241208','#8a4a14'], a:'#f2c14e', code:'McLearn Original', art:a => `
     <circle cx="300" cy="58" r="30" fill="${a}" opacity=".9"/>
     <path d="M40 176 110 92l70 84z" ${W} opacity=".85"/><path d="M150 176l48-56 48 56z" ${W} opacity=".55"/>

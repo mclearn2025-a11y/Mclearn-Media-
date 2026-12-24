@@ -1,0 +1,478 @@
+#U Prompting for your field and your courses | How to use the recipe in test prep, teaching, health care, trades, business, public service, technology, creative work and home life.
+
+#L Test prep: ACT, SAT, Praxis, WorkKeys and more | Write prompts that find weak spots, build a study plan and practice for any exam.
+V Weak spot | A skill you miss more often than the others.
+V Timed practice | Practice with a clock, like the real test.
+C:
+Studying for a big test without a plan is like mopping a floor with the water still running. You work hard and get nowhere. AI can help you find where the water is coming from.
+
+Start with proof, not a feeling. Take a practice set in your course first. Then tell AI what you missed. "I am getting ready for [test]. I took 20 practice questions. I missed 2 on commas, 5 on ratios and 1 on main idea. Which skill should I work on first, and why? Make a plan for five days, 20 minutes a day."
+
+Now the plan is built on your misses.
+
+Learn the skill. "Teach me ratios with a cooking example. One step at a time. Ask me to do each step."
+
+Practice the skill. "Give me five ratio questions like the ones on a job skills test. Start easy. Wait for my answer. If I miss one, tell me which step went wrong."
+
+Learn from wrong choices. This is where scores go up. "Here is a question I missed. I picked B. The answer is D. Do not just explain D. Tell me why B looked right to me and how I can spot that trap next time."
+
+Mix it up. The real test will not put all the ratio questions together. "Give me eight questions that mix ratios, percents and reading a graph. Do not tell me which kind each one is."
+
+Add the clock last. First get it right. Then get it fast.
+
+Know the limits. AI does not have the real test. It should not claim to. Its practice questions can have mistakes, even a wrong answer key. So use your course and the test maker's own free practice first. Use AI to explain, plan and drill. If an AI answer does not match your course, check the course and the official guide.
+D:
+Here are prompts for different parts of a test.
+
+For reading: "Here is a passage. Ask me for the main idea before you show me any choices. Then tell me if my idea was too wide, too narrow or right."
+
+For grammar: "Give me five sentences with one mistake each. I will fix them. Tell me the rule in one line."
+
+For math: "Show me two ways to solve this. Which one is faster on a timed test?"
+
+For essays and written answers: "Here is the scoring guide. Here is my answer. Score it like a strict grader. Tell me which words in my answer earned points and what is missing."
+
+For teacher tests, such as Praxis or the National Board: "Give me a short classroom story about [topic]. Ask what the teacher should do next and why. Then challenge my answer."
+
+For job tests, such as WorkKeys or civil service: "Give me a problem from a real workplace, such as filling an order, reading a schedule or checking a list. Make me show my steps."
+
+For test-day nerves: "Help me make a plan for the night before and the morning of the test. I get nervous and I have to drive 40 minutes."
+
+Never put real test questions into AI, and never bring AI to a test. When you take an official exam, you agree to keep the questions private. Sharing them can get your score thrown out. In the end, the test shows what is in your own head. Everything here is meant to put it there.
+E:
+Alicia needs a higher WorkKeys score for a job at the plant. She does a practice set in her course and misses 6 of 10 on unit changes.
+
+"I keep missing questions where I change feet to inches or pounds to ounces. I do not know when to multiply and when to divide. Teach me one rule. Then give me six problems from a warehouse. Wait for each answer."
+
+The rule: going to a smaller unit, multiply. Going to a bigger one, divide. After three days of ten minutes each, she misses one out of ten.
+A: Take a practice set in one of your courses. Count your misses by skill. Use the plan prompt above, and do the first day of it.
+P Improve this: "Help me pass the ACT." | "I take the ACT in six weeks. On practice, my lowest part is science. I run out of time on graphs. Make a plan for 25 minutes a day, four days a week. Start with today."
+P Why should you ask why your wrong choice looked right? | Test makers build choices around common mistakes. When you know your trap, you can see it coming.
+Q What should you do before you ask AI for a study plan? | *Take a practice set and count your misses by skill | The plan will fit your real needs. || Guess what is hard | A guess may be wrong. || Study every part the same | That wastes time on what you know. || Buy three books | You may not need any.
+Q The AI's answer does not match your course. What now? | *Check the course and the official guide | AI practice questions can have mistakes. || Always trust the AI | It can be wrong. || Skip that skill | It may be on the test. || Pick the easier answer | Easy does not mean right.
+Q When should you add a clock? | *After you can get them right | First right, then fast. || On the very first day | You will only get faster at mistakes. || Never | The real test is timed. || Only on the test day | You need to practice it first.
+T:
+Remember studying until midnight and then seeing a question you had never thought about? Your stomach drops. You worked so hard, just on the wrong things.
+
+This lesson makes sure your hard work lands in the right place. You will let your own mistakes write the plan. It works for a college test, a teaching test or a test for a job.
+X:
+Two friends study for the Praxis. One rereads the whole book. The other does 20 questions, finds that she misses the ones on phonics and spends the week on phonics with a quiz each night. She studies half as long, and she walks in calm.
+K Which kind of question do you hope you do not see on your next test? | A strong answer names the skill and turns it into the first line of a study prompt.
+K Why is it wrong to share real test questions, even with an AI? | A strong answer says it breaks the promise you make to keep them private, and it is unfair to others.
+N It is the night before the test. What is the best prompt? | *Quiz me on my three weakest skills for 20 minutes, then help me plan the morning | Teach me the whole course tonight | Give me the real test | Tell me I will pass || A short review and good sleep beat an all-night cram.
+O You counted your misses by skill | You finished day one of your plan
+R What does "ready" feel like for you?
+W how to use AI to study for a test
+S ED ANT
+
+#L Teaching and education | Use prompts to plan lessons, meet different needs and give feedback while you protect students.
+V Standard | What students are expected to learn in a grade.
+V Accommodation | A change in how a student learns or shows learning, such as more time.
+V Rubric | A chart that shows how work will be scored.
+C:
+Teachers have more to do than hours to do it in. AI can take some of the weight off, so you have more time for the part only you can do: knowing your students.
+
+Lesson plans. Give the grade, the standard, the time, what students already know and what you have in the room. "Plan a 45-minute lesson for fourth grade on comparing fractions. Standard: [paste it]. They can already name fractions. I have paper strips and markers, no tablets. Start with a five-minute warm-up. End with a two-question check. List three mistakes students may make and what I should say."
+
+That last line is worth the whole prompt. It is where good teaching lives.
+
+One lesson, many learners. "Take this reading and make three versions: one for a student reading two grades below, one on grade level and one that goes deeper. Keep the same big idea in all three." Or, "This student is learning English. Add pictures I should find, five key words with simple meanings and sentence starters."
+
+Check the level yourself. AI is not exact about reading level.
+
+Questions. "Write six questions about this story. Two that are right there in the text, two where students must put clues together and two about what they think and why."
+
+Feedback. "Here is a piece of student writing with no name. Tell me one real strength, the one thing that would help most and a question I could ask. Do not rewrite it." You decide what to say. You know that this child wrote more today than in the past month. The AI does not.
+
+Rubrics. "Make a rubric with four levels for a science poster. Words a sixth grader can understand. Rows: clear question, right facts, labels, neat work."
+D:
+Protect your students. This is not a small thing. School records are private, and laws such as FERPA protect them. Do not put names, grades, behavior notes, health facts or an IEP into a tool your district has not approved. Even with no name, "the only fifth grader in our school who uses a wheelchair" tells everyone who it is.
+
+For a student with a disability, the plan is made by a team, and the family is part of it. AI can help you brainstorm: "What are ten ways a student who has trouble writing by hand could show what they know?" It cannot decide what is in the plan.
+
+AI should not grade alone. It can miss a clever answer, reward long ones and be unfair to children who write in a different way. If you use it to sort or suggest, you make the final call.
+
+Teach students how to use it, too. Show them a weak prompt and fix it together. Have them check an AI answer against the textbook and find the mistake. Say clearly what is allowed on each job: "No AI," "AI for ideas" or "AI for feedback." Children do better when the rule is plain.
+
+For letters home, say who the reader is. "Write a short note to families in plain words. Many read English as a second language. Tell them what is happening, when and what to send. No school jargon."
+
+For school leaders: "Here are my notes from three classroom visits, with no names. What themes do you see? What two questions should I bring to our next staff meeting?" The themes start the talk. The people in the room finish it.
+E:
+Mr. Alford teaches reading to second graders. "I have five students who mix up short e and short i. Plan four 10-minute sessions. Day 1: hear the difference. Day 2: read it. Day 3: spell it. Day 4: use it in a silly sentence. I have mirrors and letter tiles. Give me ten word pairs, such as pen and pin."
+
+In his part of Mississippi, "pen" and "pin" can sound the same. He knows that. The AI did not. He picks other pairs, such as bed and bid, checks them with his own students' speech and goes on. The plan is AI's. The wisdom is his.
+A: Use the lesson plan prompt for a real lesson. Mark one thing you kept, one thing you changed and one thing only you could have known.
+P Take out what should not be there: "Kayla Brown, my 3rd grader at Oak Hill with an IEP for reading, scored 14 on her last test. Help." | "A third grader reads well below grade level and gets upset when asked to read out loud. What are three ways to build confidence this week?"
+P Write one line that helps you catch problems before a lesson. | "List three mistakes students may make and what I should ask to help them see it."
+Q What should you never put in a tool your district has not approved? | *Student names and records | They are private and protected. || A state standard | Those are public. || The number of minutes you have | That helps the plan. || A list of classroom supplies | That is fine.
+Q Who should make the final choice on a grade? | *The teacher | The teacher knows the student and the work. || The AI | It can be unfair or miss a good answer. || Another student | That is not fair. || No one | Students need fair grades.
+Q What makes a lesson plan prompt strong? | *The grade, the standard, the time and what students already know | Then the plan fits your room. || The word "fun" | Fun for whom, and doing what? || A long list of praise | Praise adds no facts. || The school's phone number | That does not help plan a lesson.
+T:
+It is Sunday night. The kitchen table is covered. You have 24 papers, a lesson to plan and a note to write to a parent. If you have ever lived that night, this lesson is for you.
+
+AI can carry the boxes. It cannot be the teacher. You will learn how to hand it the heavy lifting and keep the heart of the work for yourself.
+X:
+A homeschool mom teaches three children at once: ages 6, 9 and 13. "One topic, volcanoes. One 20-minute talk for all of us. Then a job for each child at their level. One shared project with baking soda." For the first time all year, everyone is at the same table at the same time.
+K What part of teaching should never be handed to a machine? Why? | A strong answer names something about knowing, caring for or judging a real child.
+K How could you show students a mistake made by AI and turn it into a lesson? | A strong answer gives a subject, a likely mistake and how students would check it.
+N A tool offers to grade all 90 essays tonight. What is a wise way to use it? | *Read them yourself and use it only to help you word feedback, if it is approved | Let it grade them all | Upload them with names | Tell students a computer liked their work || Grades affect children. A teacher must read the work and make the call.
+O You marked what you kept and what you changed | You named one thing only you could have known
+R Which student came to mind during this lesson?
+W AI for teachers lesson plan prompts
+S ED NIST
+
+#L Health and care work | Use AI to study and explain health topics while you keep patients safe and private.
+V Scope of practice | What a worker is trained and allowed to do.
+V Protected health information | Facts about a patient's health that the law keeps private.
+V Policy | The written rules at the place where you work.
+C:
+Health care runs on trust. A mistake can hurt someone, and a careless word can share a secret. So AI has a place in your studies and almost none at the bedside, unless your workplace has approved a tool and trained you on it.
+
+Great uses while you learn:
+
+Words. "Break the word 'tachycardia' into parts. Tell me what each part means. Give me three more words that use 'cardi.' Then quiz me."
+
+How the body works. "Explain how the kidneys clean the blood like you are explaining a coffee filter. Then tell me where that comparison breaks down." That second line is a smart habit. Every comparison is wrong somewhere.
+
+Practice cases. "I am studying to be a nurse aide. Give me a short made-up case about a resident who refuses a bath. Ask me what I would do. Tell me if I protected her rights and stayed in my scope."
+
+Hard talks. "Play a worried son whose mother just had a stroke. I will practice what a medical assistant may say. Stop me if I promise something or give medical advice."
+
+Test review. "Quiz me on steps to stop the spread of germs. Ask me why each step matters, not just what it is."
+
+Never use AI to decide on care. Not a dose. Not a diagnosis. Not whether a cut needs stitches. Follow your training, your supervisor and the written policy. If someone is in danger, call for help. Do not stop to type.
+
+Never put patient facts into a tool that is not approved. A name is not the only thing that points to a person. A room number, a birth date, a photo of a wound or a rare illness can, too. Laws such as HIPAA protect these facts. Breaking the rule can cost you your job, and it can hurt someone who trusted you.
+D:
+AI can be wrong about health in ways that sound right. It may mix up two drugs with similar names. It may use old advice. It may leave out the one warning that matters. So check what you learn against your course, your textbook, the CDC, the drug label or your instructor.
+
+Use it to get ready for your real teachers. "I do not understand the difference between systolic and diastolic. Help me write two good questions for my instructor." You will get more out of class.
+
+If you work in billing and coding, use AI to learn how codes are built, not to pick the final code from a real chart in a tool that is not approved. Codes change each year. Use the current official code set.
+
+If you work in a lab, with images or with machines that clean tools, ask for the reason behind each step. "Why must this load be checked before anyone uses it?" When you know why, you are less likely to skip it on a busy day.
+
+If you care for someone at home, AI can help you write a list of questions for the doctor, understand a word on a form or plan a calm day. "My father has memory loss. Give me five quiet things we can do together after dinner, when he gets upset." Leave out his name. For medicine, always ask the pharmacist.
+
+If you are the patient: "Here is a word from my report. Tell me what it means in plain words and three questions to ask my doctor. Do not tell me what I have."
+
+And look after yourself. Care work is heavy. AI can help you plan rest. It cannot take the place of a friend, a counselor or, in a crisis, 988.
+E:
+Renee is in a phlebotomy class. She keeps mixing up the order of the tubes.
+
+"I am a student. Help me remember the order of draw that is in my textbook. Here it is: [she types the list from her book]. Make a silly sentence with the first letters. Then quiz me by asking which one comes next. Do not add or change anything on my list."
+
+She gave it the right list from her book. That matters. If she had asked the AI for the order, it might have been wrong, and she would have learned it wrong.
+A: Choose a health topic you are learning. Write a study prompt that uses your own course notes as the source. Then check three facts against your course.
+P Make this safe to ask: "Mrs. Lee in room 12 fell today and has a broken hip. What do I write?" | "Teach me how to write a clear note after a fall. Use a made-up example. Show the difference between facts and opinions." Then write the real note in the system at work.
+P Why ask, "Where does that comparison break down?" | It shows you the limits of the picture in your head, so you do not learn something false.
+Q Which is a safe use of AI for a nurse aide student? | *A made-up case to practice what to say | No real person is in it. || Deciding how much medicine to give | That is never yours or AI's to guess. || Typing in a real patient's name and illness | That breaks privacy rules. || Skipping the policy because AI said so | The policy comes first.
+Q Someone at work collapses. What do you do? | *Call for help and follow your training | Every second counts. || Ask AI what is wrong | There is no time for that. || Take a photo | That does not help and breaks privacy. || Wait for the next shift | They need help now.
+Q Why paste the right list from your textbook? | *So the AI helps you learn the true order, not a guess | You control the source. || Because AI cannot read lists | It can. || To make the prompt longer | The point is to be right. || So your teacher will not know | There is nothing to hide.
+T:
+Think of someone who took good care of you or someone you love. They knew when to act, when to call for help and when to just hold a hand.
+
+You are learning to be that person. AI can help you study at midnight. It can be a pretend patient who never gets tired. But it must never stand between you and the real person in the bed. This lesson shows you where the line is.
+X:
+A home health aide is learning English and health words at the same time. She asks, "Teach me ten words for pain in simple English. Use each one in a sentence a patient might say. Then speak like a patient, and I will write what I heard." The next week, a client says his foot is "throbbing," and she knows just what he means.
+K Why is a photo of a wound private, even with no name on it? | A strong answer says a tattoo, a room, a date or the injury itself could show who it is.
+K What part of care can never come from a machine? | A strong answer names touch, presence, judgment or trust, and gives an example.
+N A coworker uses a free chat app to write notes with patients' names because "it's faster." What should you do? | *Tell her it is not safe and report it the way your policy says | Do it, too | Say nothing, since it is not your job | Ask the app if it is okay || Patients did not agree to that. The policy tells you who to tell.
+O Your prompt used your own course notes | You checked three facts
+R Who has cared for you in a way you will never forget?
+W using AI to study nursing and medical terms safely
+S HHS NIST
+
+#L Skilled trades and safety | Use prompts to learn trade skills, plan jobs and practice for licenses without skipping code or safety.
+V Code | The legal rules for how building and trade work must be done.
+V Estimate | A careful guess at what a job will cost.
+V Lockout/tagout | Steps to shut off and lock power before you work on a machine.
+C:
+You cannot learn to weld by typing. You learn with your hands, next to someone who knows. But there is a lot in the trades that happens in your head and on paper: math, plans, parts lists, estimates, code books and tests. That is where AI helps.
+
+Math on the job. "I am a carpentry student. Teach me to find the length of a rafter with the 3-4-5 rule. Use a shed roof that rises 3 feet for every 4 feet across. One step at a time. Then give me two more to try."
+
+Reading plans. "Here is what I see on the plan: [describe the symbol or note]. What are the most common meanings? How can I be sure?" The last part sends you to the legend on the drawing.
+
+Finding a problem. "I am training in HVAC. A unit runs but does not cool. Do not give me the answer. Act as my lead tech and ask me what I would check first, second and third. Stop me if I skip a safety step."
+
+Materials and estimates. "Make a table for a deck, 12 by 16 feet: Item, How many, Waste to add. Show how you got each number. I will check prices at the store." Always check the count yourself. A wrong count means a second trip or a pile of wood you paid for.
+
+Talking to customers. "Write a short, honest text to tell a customer the job will take one more day because the part did not come. Do not blame anyone."
+
+License tests. "Quiz me on Ohm's law with five problems an apprentice would see."
+
+Now the hard line. AI does not know your local code. Codes change by city, county, state and year. It may give you a rule from the wrong place or make one up. Look it up in the code book your area uses, or ask your inspector. If the AI and the code book do not agree, the book wins.
+D:
+Safety comes before speed, and always before AI. Do not use a chat to decide if a wire is dead. Test it with the right tool. Do not ask if a trench is safe. Follow the rule and ask the trained person on site. Lock it, tag it and try it before you put your hands in it. A chat cannot see your ladder, smell gas or hear a motor that sounds wrong. You can.
+
+You can use AI to get ready for safety talks. "Give me a five-minute safety talk on ladders for a crew of six. Include one short made-up story, three rules and two questions to ask the crew. Tell me which rules I should check in OSHA's own guide." Then check them.
+
+Use it for the reason behind a rule. "Why do we slope the drain pipe, and what happens if it is too flat or too steep?" People follow rules they understand.
+
+Use photos with care. Some tools can look at a picture and tell you the name of a part. Good. Then check the number stamped on the part or the maker's website before you order.
+
+If you run your own shop, AI can write your ads, your estimates in plain words, your follow-up texts and your answers to reviews. Keep your customer list and your bids private.
+
+Learn it by hand first. If you let AI do all your layout math, what will you do on a roof with a dead phone? Do it by hand until you can do it in your sleep. Then use the tool to check yourself. The best tradespeople have both.
+E:
+Cole is in his first year of plumbing.
+
+"Quiz me on drain slope. I know the rule is a certain drop for each foot. Give me five pipe runs. I tell you the total drop. If I miss one, show me the math. I will check the slope my local code asks for with my boss."
+
+First one: 20 feet at 1/4 inch per foot. He says 5 inches. 20 × 1/4 = 5. Right. His boss hears him say it out loud on Monday and hands him the level.
+A: Pick a skill from your trade. Write a prompt that has AI act as a lead worker who asks you questions. At the end, list what you must check in the code book or with your boss.
+P Why is "Is it safe to work on this panel?" a bad question for AI? | It cannot see or test the panel. You need to shut it off, lock it out and test it with a meter, the way you were trained.
+P Improve this: "How much paint do I need?" | "I am painting four walls, 12 by 10 feet with 8-foot ceilings, two coats. One gallon covers 350 square feet. Show the math. I will subtract the door and windows myself."
+Q The AI and your local code book disagree. Which do you follow? | *The code book | It is the law where you work. || The AI | It may be from the wrong place or year. || Whichever is cheaper | Cheap can be dangerous. || Neither | You must follow the code.
+Q How do you know a wire is dead? | *Lock it out and test it with the right meter | You prove it each time. || Ask AI | It cannot test a wire. || Touch it quickly | That can kill you. || The light is off | A light can be off and the wire still live.
+Q What is a good use of AI in the trades? | *Practicing math and test questions | That is head work. || Deciding if a trench is safe | A trained person on site must do that. || Skipping the manual | The manual comes first. || Guessing the code | Look it up.
+T:
+Your hands know things that no computer will ever know. The feel of a bolt right before it strips. The sound of a saw that needs a new blade.
+
+But your hands are not the whole job. There is math, paper, customers and tests. This lesson puts AI where it belongs on a job site: in the truck, not on the ladder.
+X:
+A welder in training has trouble with metric. "Turn these ten sizes from inches to millimeters. Show me the rule. Then quiz me both ways." She tapes the rule inside her helmet box. By the end of the month, she does not look at it anymore.
+K What do you know with your hands that would be hard to put in a prompt? | A strong answer describes a feel, a sound or a look and how it was learned.
+K Why do people follow a safety rule better when they know the reason? | A strong answer says the reason makes the danger real and helps them act right in new situations.
+N AI says you can skip a permit for a small job. What should you do? | *Call your local building office and ask | Skip it and save time | Ask AI two more times | Do it at night || Only the local office can tell you. A missed permit can cost far more later.
+O The AI asked and you answered | You listed what to check in the code book or with your boss
+R Who taught you something with your hands? How did they do it?
+W using AI in construction and skilled trades
+S OSHA NIST
+
+#L Business, money and leadership | Use prompts to plan, price, sell and lead while you check numbers and keep people first.
+V Customer | A person who buys from you.
+V Margin | The part of the price that is left after the cost of the item.
+V Agenda | A list of what a meeting will cover.
+C:
+Small business owners do ten jobs a day. AI can help with most of the paperwork and a good part of the thinking. It should not have the checkbook.
+
+Know your customer. "I sell [thing] to [people]. Interview me about my best customer. Then write one paragraph that describes what they worry about and what would make them buy." Test it with real customers. AI's idea of your customer is only a guess.
+
+Set a price. "My cost for each candle is $4.20. I spend 15 minutes on each one. Show me what I earn for an hour at $12, $15 and $18. Show the math." You will see things you did not want to know, and you need to know them.
+
+Tell your story. "Write three short posts for this week. One shows how it is made, one answers a question I get a lot and one asks for the sale. Sound like me: [sample]. No fake claims."
+
+Check a plan. "Act as a careful banker. Read my plan. What are the three biggest holes?" A friend may not tell you. This will.
+
+Lead a team. "Write an agenda for a 30-minute meeting. Goal: decide who covers Saturdays. Give a time to each part. End with who does what by when."
+
+Have a hard talk. "I need to tell a good worker that he has been late four times this month. Help me say it in a way that is clear, kind and fair. Start with facts. Then play the worker so I can practice."
+
+Personal money works the same way. "I owe $800 at 22 percent and $2,000 at 9 percent. I can pay $200 a month. Show both ways to pay it off, step by step. Do not ask for my account numbers." Then check the math with a trusted calculator.
+D:
+Check every number twice. A wrong price on a flyer is a bad day. A wrong number in a loan paper is a bad year.
+
+Do not let AI make up proof. No fake reviews, no fake "as seen on," no numbers you cannot back up. In the United States, the Federal Trade Commission has rules about fake reviews and false ads. Honest is also just better business.
+
+Laws for hiring, pay, taxes and contracts change from state to state. Use AI to learn the words and to make a list of questions. Then ask your state's website, a lawyer or a tax person. For federal taxes, the IRS site has the current rules.
+
+AI cannot tell you which stock to buy or if a deal will work. If a post or an app says its AI can make you sure money, it is a scam. No one can promise that.
+
+Leaders, use it to prepare, not to hide. If you send your team an AI note about something that matters to their lives, they can tell. Use it to find the right order and the hard question you forgot. Then walk down the hall and say it yourself.
+
+Ask it to argue with you. "I want to open a second shop. Make the best case against it, using these numbers." The point is not to scare you off. It is to find the weak board before you step on it.
+
+Keep private things private: worker files, customer lists, bank details, prices you are planning and anything you signed a promise not to share.
+E:
+Lena has a cleaning business. She thinks she charges enough.
+
+"I charge $90 for a house. It takes two people two hours. I pay each person $16 an hour. Supplies are $6. Gas is $8. What is left? Show the math."
+
+Pay: 2 people × 2 hours × $16 = $64. $64 + $6 + $8 = $78. $90 − $78 = $12.
+
+Twelve dollars. That has to cover insurance, her own time and a broken vacuum. She does not need AI to tell her what to do next. She needs a new price.
+A: Use real or made-up numbers to find out what is left after costs on one thing you sell or could sell. Check the math by hand. Write one choice it helps you make.
+P Improve this: "Write an ad for my shop." | "Write a 40-word ad for my shoe repair shop. Readers: people who own boots they love. Point: we fix it in two days. End with our phone number: [number]. No claims I cannot prove."
+P An app says its AI doubles your money each month. What do you think? | It is a scam. No one can promise that. Do not send money. You can report it to the FTC.
+Q Which prompt helps you find holes in a plan? | *Read this like a careful banker and tell me the three biggest problems | It asks for honest, useful notes. || Tell me I am going to be rich | That is not feedback. || Make it sound better | That hides the holes. || Add more pages | More is not stronger.
+Q What should you never let AI do for your business? | *Write fake customer reviews | It is dishonest and can break the law. || Draft an agenda | That is a fine use. || Suggest names for a sale | That is fine, too. || Explain a tax word | Good. Then check it.
+Q Lena charges $90 and spends $78. What is left? | *$12 | $90 − $78 = $12. || $168 | That adds the two. || $78 | That is what she spends. || $90 | That is the price before costs.
+T:
+Owning a business can be lonely. You lie awake doing math in your head. You wonder if you are missing something and who you could even ask.
+
+AI will not run your business for you. But at 11 at night, it can be the calm person on the other side of the desk who says, "Show me the numbers." This lesson teaches you how to use that well, and when to call a real expert.
+X:
+A new manager has never led a meeting. She asks for an agenda and gets a neat page. Then she asks, "What could go wrong in this meeting?" It says two people may be upset about the new hours. She talks to both of them the day before. The meeting takes 20 minutes.
+K What number about your work or your home are you afraid to look at? | A strong answer names it and gives one small, clear question that would start to face it.
+K Why should a leader say hard things in person? | A strong answer says people deserve to ask questions, see a face and be treated with respect.
+N AI writes a great ad that says, "Voted best in the state." No one voted. What do you do? | *Take that line out and use something true | Keep it, since everyone does it | Change it to "best in the country" | Print it small || A false claim can cost you trust, and it can break the law.
+O You showed what is left after costs | You checked the math by hand
+R What would you do if you were not afraid to ask a "dumb" business question?
+W AI prompts for small business owners
+S FTC GOO
+
+#L Public service, jobs and community | Use prompts to find a job, prepare for public service, become a citizen and serve a community.
+V Resume | A short paper that shows your work, skills and school.
+V Interview | A talk where an employer decides if you fit the job.
+V Civics | How your government works and what your rights and duties are.
+C:
+Some of the best things you can do with AI are not about work products at all. They are about opening doors: a job, a license, a citizenship test, a stronger neighborhood.
+
+Finding a job. Start with what you have done, not with a form. "Interview me about my last job. Ask what I did on a normal day. Then turn my answers into five resume lines. Start each with an action word. Use only what I told you." That last sentence matters. AI likes to add things you never did. If it is on your resume, you must be able to talk about it.
+
+Fit it to the job. "Here is the job posting. Here is my resume. Which of my skills match? What is missing? Do not make anything up."
+
+Practice. "Act as the person hiring for this job. Ask me one question at a time. After each answer, tell me one thing to keep and one to fix."
+
+Public service tests. Many ask you to read rules and apply them. "Give me a short, made-up office rule and three cases. Ask me if the rule was followed. Make me point to the words that prove it."
+
+Citizenship. "Quiz me on civics for the U.S. citizenship test. Ask out loud, one at a time, in simple English. If I miss it, teach me the answer in one sentence." Use the current official study list from USCIS as your source. The test has changed before, so check their site. For your own case, talk to a lawyer or a group approved to give immigration help. Do not trust AI with a legal choice that big.
+
+Community work. "Write a short talk for our town meeting. We want a stop sign at Pine and Third. Two minutes. One true story, one number I can prove and one clear request."
+D:
+Know the limits in government life. For voting dates, places and rules, do not ask AI. Go to your state or county election office. A wrong date could cost you your vote. For benefits, such as food help or unemployment, use the agency's own site. Watch out for fake sites that charge you for free forms.
+
+Talking with neighbors who see it another way is part of public life. AI can help you get ready to listen. "I think the park should stay open late. Give me the best reasons on the other side, stated fairly, the way those neighbors would say it." You may still disagree. You will do it with more respect.
+
+For letters to leaders: who you are, what you want, why and one fact. "Write to my city council member in under 150 words. I live on Oak Street. The drain floods. It has happened three times since spring. Ask for a date when someone will look at it." Send it in your own name, and only once. Do not use AI to send a pile of letters that look like they are from many people. That is a lie about how many people care.
+
+Faith and service groups can use the same recipe. "Help me plan a meal train for a family with a new baby. Ten people, two weeks. Make a calendar and a short message to send."
+
+One more thing for job seekers. Scams are common. A real employer will not ask you to pay to get hired or send you a check to cash. If AI or a person online offers you a job you never applied for, slow down.
+E:
+Hector has worked in kitchens for 12 years. He says, "I don't have any skills." AI asks him about a normal day.
+
+He tells it that he starts at 5, orders the food, trains new people and once ran the whole line alone when two cooks were out.
+
+"Ordered food for a kitchen that served 200 meals a day.
+Trained nine new cooks.
+Ran the line alone during a busy lunch when two cooks were out."
+
+All true. All his. He had the skills. He just never had anyone ask.
+A: Let AI interview you about something you have done, paid or not. Turn it into five true resume lines. Cross out any word that is not true.
+P Improve this: "Write me a resume." | "Ask me ten questions about my work, one at a time. Then write a one-page resume for a school bus driver job. Use only facts I gave you."
+P Where should you check the date to vote? | Your state or county election office's own website, or call them. Do not rely on AI.
+Q AI adds "expert in Excel" to your resume, but you have used it twice. What do you do? | *Take it out | You must be able to back up each line. || Leave it, since they will not ask | They may. || Change it to "genius in Excel" | That is worse. || Learn it the night before | That is not being an expert.
+Q What is the best source for the citizenship civics test? | *The current study list from USCIS | They give the test. || An old book | The test may have changed. || AI's memory | It may be out of date. || A friend who took it ten years ago | It may be different now.
+Q Which is a sign of a job scam? | *They want you to pay before you start | Real jobs pay you. || They want to talk with you | That is normal. || They ask about your experience | That is normal. || They tell you the hours | That is normal.
+T:
+A lot of good people think they have nothing to offer. They raised children, fixed engines, fed a crowd, held a family together. Then they see a blank form, and their mind goes blank, too.
+
+You have more on your list than you think. This lesson uses AI like a good friend who keeps saying, "Wait, tell me more about that." Then it shows you how to use the same skill for your town.
+X:
+A woman from Honduras has her citizenship interview in a month. Each night her son runs the prompt: "Ask Mom five civics questions in slow, simple English." He corrects the AI once, because he checked the official list. On the big day, she answers each one. He cries before she does.
+K What have you done that you never thought of as a skill? | A strong answer names something real and turns it into one clear line that starts with an action word.
+K Why is it wrong to send many letters that look like they came from different people? | A strong answer says it tricks leaders about what people really think, and it makes honest voices count less.
+N You want to speak at the town meeting, but you get angry when you talk about it. What prompt would help? | *Help me say this in two minutes with one story, one fact and one request | Write something that will embarrass the mayor | Make it as long as you can | Speak for me so I can stay home || A calm story and a clear request are hard to ignore.
+O You have five resume lines, all true | You crossed out anything that was not
+R What door would you like to open next?
+W AI interview practice and resume prompts
+S USCIS FTC
+
+#L Technology, science and data careers | Use prompts to learn tech subjects, solve problems and explain technical ideas in plain words.
+V Troubleshoot | To find and fix a problem step by step.
+V Log | A record of what a computer did.
+V Test case | A sample used to check that something works.
+C:
+In tech, you will always have to learn the next thing. AI can be the fastest study partner you ever had, if you use it to understand and not just to copy.
+
+Learn an idea in layers. "Explain what an IP address is in one sentence for a child. Then in a paragraph for a new help desk worker. Then the way a network engineer would say it." You climb the ladder one step at a time and find your level.
+
+Learn by building. "I am learning databases. Give me a tiny table of books and people who borrowed them. Ask me to write a query to find who has a late book. Check my work, but let me fix it myself."
+
+Troubleshoot like a pro. "A user says the internet is down. Play the user. I will ask questions. Do not tell me what is wrong. At the end, tell me which question I should have asked sooner."
+
+Read an error. "Here is the log. I took out names and addresses. What happened first? What is a cause and what is just a result?" Fix the first thing, not the loudest.
+
+Explain it to people. This is the skill that gets you promoted. "Rewrite this for a store manager who does not care how it works. What broke, what we did and what she should do now. Four sentences."
+
+Science works the same way. "I think plants grow better with music. Help me plan a fair test with what I have at home. What must stay the same? How will I measure? What could fool me?" AI can help you plan. You still have to grow the plants. Never let it make up results.
+
+Data: "Here is what each column means. What are three questions this data can answer? What are two it cannot?" That second question will save you from a bad report.
+D:
+Take security seriously. Never paste passwords, secret keys, customer data or your company's private code into a tool that is not approved. If you study security, use practice labs made for it. Testing someone else's computer without written permission is a crime, even if you mean well. If a prompt sounds like "How do I get into," stop and ask who gave you permission.
+
+Watch for made-up tools. AI may name a command, a setting or a package that does not exist. Look it up in the official manual before you use it. Read each command and ask what it does. Try it first on a machine that does not matter.
+
+Ask for more than one way. "Give me two ways to solve this. What does each one cost in time, money and risk? When would I choose the second?" Real work is about trade-offs, not one right answer.
+
+Ask for tests. "Give me five test cases for this, with two that should fail." If a thing only works when everything goes right, it does not work.
+
+If you study for a tech certificate, get the maker's own list of topics. "Here is the official list. Quiz me on section 2. Mark any question where you are not sure." Then check the ones it marked, and spot check some it did not.
+
+Keep a log of what you solve. Problem, cause, fix, how I knew. Ask AI to help you write it in plain words. In a year you will have your own book of answers, and you will be the person others come to.
+E:
+Nia works a help desk. The ticket says, "Printer broken!!!"
+
+She practices first: "Play an upset office worker with a printer problem. Be a little rude. Let me calm you down and find the cause." She learns to ask, "Did it ever work today?" and "Is it just you or everyone?"
+
+The next real call takes four minutes. The printer was fine. Someone had unplugged the Wi-Fi box to charge a phone.
+A: Pick a tech or science idea you half understand. Ask for it in three layers. Then explain it back in your own words and ask what you left out.
+P Improve this: "Teach me coding." | "I want to make a page that shows my band's shows. I know nothing about code. Teach me the first tiny step, let me type it and check it before we go on."
+P Why ask what the data cannot answer? | It stops you from claiming something the numbers do not show.
+Q Which question helps most when you read a log? | *What happened first? | The first problem often causes the rest. || Which line is longest? | Length does not matter. || Which line has the most capital letters? | Loud is not the same as first. || Can I delete it? | You may need it.
+Q You want to test the security of a website you do not own. What do you need? | *Written permission from the owner | Without it, you may be breaking the law. || A strong password | That is not permission. || A good reason | A reason is not permission. || A fast computer | That does not make it legal.
+Q AI tells you to install a package you have never heard of. What do you do? | *Look it up in the official source first | It may not exist or may be a trap. || Install it right away | That can be dangerous. || Install it on the boss's computer | Even worse. || Rename it | That does not make it safe.
+T:
+Every expert you admire was once the person who did not know what the button did. The difference is that they kept asking.
+
+You now have something they did not: a place to ask the same question 30 ways at 2 in the morning. In this lesson you will use it to climb from "What is that?" to "Let me show you."
+X:
+A fifth grader wants to know why the sky is blue. She asks for "the kid answer," then "the teacher answer." Then she asks, "How could I see it myself?" With a glass of water, a little milk and a flashlight, she makes a tiny blue sky on the kitchen counter.
+K What technical thing do you pretend to understand? | A strong answer is honest and gives the first simple question to ask.
+K Why is explaining something in plain words such a strong skill? | A strong answer says it shows real understanding and helps people act on it.
+N Your science fair test did not work. AI offers to "clean up" the numbers. What do you do? | *Report what really happened and say what you would try next | Let it fix them | Use a friend's numbers | Say the dog ate them || A test that fails still teaches you something. Made-up numbers teach nothing and are dishonest.
+O You got the idea in three layers | You explained it back and found what was missing
+R What did you love to figure out when you were a kid?
+W using AI to learn IT and science
+S OWASP NIST
+
+#L Creative work, faith and everyday life | Use prompts for songs, stories, films, sermons, family and home while you keep your own voice and values.
+V Brainstorm | To come up with many ideas without judging them yet.
+V Voice | The way your own writing or art sounds and feels.
+V Values | What matters most to you in how you live.
+C:
+Your last lesson is about the part of life that matters most: what you make, what you believe and who you love. AI can help here, too. It should come in quietly and take its shoes off at the door.
+
+Songs. Bring your own line first. "I have one line: 'Mama kept the porch light on.' Do not write the song. Ask me what I saw, heard and smelled that night. Then list ten words that rhyme or almost rhyme with 'on.'" The memory is yours. The tool only holds the flashlight.
+
+Stories and scripts. "My main character is a bus driver who has not spoken to his son in six years. What does he want? What is he afraid of? Ask me. Then show me three ways the first scene could start." Use it to find choices. You make them.
+
+Film. "Turn this page into a shot list: shot, what we see, sound, why it matters." Then cut half of it.
+
+Sermons and lessons of faith. "I am preaching on Psalm 23 to people who have lost jobs this month. What questions might they bring with them? Give me the history of this passage and where scholars disagree. Do not write the sermon." Check each verse in your own Bible, because AI can misquote it. Then pray, study and write. People came to hear from you.
+
+Learning a language. "Talk with me in simple Spanish about my family. Fix one thing at a time. If I freeze, give me the first word."
+
+Family. "Plan a rainy Saturday with a toddler and a teen. One thing we can do together, one for each alone. Under $10." "Help me tell my kids we are moving. They are 6 and 11. What will each one worry about?"
+
+Home. "Here is what is in my kitchen. Give me three dinners. One child will not eat anything green."
+D:
+When you make art with AI, ask yourself one question: What part of this could only have come from me? If the answer is nothing, go back in. Add the name of the street. Add the wrong note your uncle always hit. Add the thing you have never told anyone. People do not fall in love with perfect. They fall in love with true.
+
+Give credit and get permission. Say who sang, who played, who shot it and where AI helped. If you want to sell it, read the tool's rules and keep notes on what you made by hand.
+
+For history and culture, take your time. "Tell me about the Great Migration, and then tell me whose voices are missing from what you just said." Go hear those voices in books, museums and people. AI can point down the road. It was not there. Your great-aunt may have been.
+
+For people on the autism spectrum or anyone who finds talking hard, AI can help you practice. "Play a cashier. I want to practice asking for a refund. Go slowly. Tell me what worked." For parents and helpers: ask for ideas, then follow the person in front of you. They are the expert on themselves.
+
+In grief, worry or anger, use it to sort your thoughts if that helps. "I am going to type for five minutes. Then tell me the three things I kept coming back to." Then take those three things to someone who loves you.
+
+You have finished the lessons. Here is the whole course in one line: Know what you want, say it clearly, check what comes back and keep the best parts human. Now go make something.
+E:
+MJ wants a song for her parents' 50th anniversary. She could type, "Write a love song." She does not.
+
+She writes, "Ask me about my parents. I want the small things." It asks, "What does he do every morning?" She types, "He warms up her car. Every winter morning. For 50 years." She stops and looks at the screen.
+
+She does not need any more help. She has the song.
+A: Make one thing for a person you love: a song, a letter, a picture, a plan for a day. Use AI only in the middle. Write down the part that could only have come from you.
+P Improve this: "Write a sermon about hope." | "I am preaching on hope to a small church that lost its building in a storm. Ask me five questions about what I have seen there this month. Then help me put my own thoughts in order."
+P What question should you ask about any art you make with AI? | "What part of this could only have come from me?"
+Q You want a song about your grandmother. What should you bring to the AI first? | *A real memory of her | That is what makes the song yours. || Nothing, so it can surprise you | It will give you a song about anyone's grandmother. || A famous singer's lyrics | Those belong to someone else. || A long list of rhymes | The memory comes first.
+Q AI quotes a Bible verse for your lesson. What do you do? | *Look it up in your own Bible | AI can misquote. || Trust it, since it is a holy text | It can still get the words wrong. || Change it to fit your point | That is not honest. || Read it in a deeper voice | That does not make it right.
+Q What is the whole course in one line? | *Know what you want, say it clearly, check it and keep the best parts human | That is the heart of it. || Use the longest prompt you can | Clear beats long. || Let AI do everything | You stay in charge. || Never use AI | It can help when you steer it.
+T:
+You made it to the last lesson. You started out typing one line and hoping. Now you know how to ask, how to steer, how to check and when to put it away.
+
+So let's end with what it is all for. Not faster emails. A song for your mother. A letter to your son. A Saturday that everybody remembers. AI can help you get there. But the reason you are going is yours.
+X:
+A barber writes a children's book about a boy's first haircut. AI helps him put the pages in order and find a drawing style. But the line everyone loves is the one his father said to him in the chair: "Hold still, son. You're becoming." He never asked a computer for that. He just finally wrote it down.
+K What story in your family will be lost if you do not write it down? | A strong answer names the story and one small detail only the person knows.
+K Where in your life do you want no AI at all? | A strong answer names a time or place and says what it protects.
+N You have ten minutes to write something for your mother's birthday. What is the best use of AI? | *Ask it for three questions about her, answer one and write the card yourself | Have it write the card and sign your name | Have it send a text for you | Skip it this year || One true answer in your own hand is worth more than ten perfect lines.
+O You made something for someone you love | You wrote down the part that could only come from you
+R Look back at your very first prompt. What would you tell that person now?
+W creative ways to use AI and keep your voice
+S COPY ANT

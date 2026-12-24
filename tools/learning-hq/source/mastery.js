@@ -47,6 +47,7 @@ const UNIT_CATS = {
   filmmaking:[['Story development'], ['Screenwriting'], ['Pre-production and producing'], ['Directing and cinematography'], ['Sound and production'], ['Post-production and distribution']],
   music:[['Music foundations'], ['Songwriting'], ['Recording'], ['Mixing and mastering'], ['Rights and royalties'], ['Release and career']],
   publishing:[['Storytelling craft'], ['Drafting and revision'], ['Drafting and revision'], ['Traditional publishing'], ['Self-publishing'], ['Author platform and marketing', 'Writing career and rights']],
+  prompting:[['How AI works'], ['Building a prompt'], ['Techniques'], ['Saving time and tokens'], ['Fixing prompts'], ['Safe and honest use'], ['Prompts for tasks'], ['Prompting in your field']],
   ai:[['Digital productivity'], ['Understanding AI'], ['Prompting'], ['AI at work and school'], ['Responsible AI'], ['Automation and workflows']],
   leadership:[['Leading yourself'], ['Communication'], ['Feedback and coaching'], ['Teams and trust'], ['Decisions and conflict'], ['Leading change and growth']],
   electrician:[['The trade, the path and safety first'], ['Electrical theory for the trade'], ['Materials, protection and the service'], ['Wiring practice: homes, businesses and equipment'], ['Testing, troubleshooting and modern systems'], ['Licensing exams, the business and your capstone']],

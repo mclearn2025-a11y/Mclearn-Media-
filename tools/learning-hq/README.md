@@ -194,3 +194,8 @@ teaching language, its entry in LG_LIST (set `ready:true`), and its code in LANG
 - `learn/steps/<course>.json`: `{question text: [step, step, ...]}`. Loaded with the course and shown, open, after the question is answered. The course files stay unchanged.
 - `tools/learning-hq/steps/solve.py` holds the rules that write steps for standard question types from the question's own numbers.
 - `tests/check_steps.py` re-does every calculation and checks that the steps reach the marked answer (also runs before each deploy). `tests/run41-steps.js` checks it in a browser.
+
+## Prompting course and Prompt Lab (v732)
+- Course text: `source/src2012/text/` (u1–u8, `bank.txt`, `more.txt`, `longer.txt`), turned into course data by `src2012/parse.py`. Build with `python3 merge.py 2012`.
+- `source/promptlab.js` / `promptlab.css`: `#promptlab`, six hands-on stations. Nothing typed there leaves the device.
+- `source/prompt-library.txt`: `course id | study prompt | real-life prompt | caution`. Every course needs a line; `tests/run42-promptlab.js` fails if one is missing.

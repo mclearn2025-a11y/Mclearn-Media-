@@ -2675,5 +2675,24 @@ courses.push(...[
       "objective": "Explain the difference between a visa, lawful permanent residence (a green card) and U.S. citizenship, name the main steps of naturalization, and describe what this course can and cannot do for you."
     }
   ]
-}
+},
+  {
+    id:"prompting",
+    division:"original",
+    category:"Technology",
+    title:"The Complete Guide to Prompting",
+    description:"A complete McLearn Media course on how to talk to AI and get what you need. Learn how AI reads your words, build strong prompts with a six-part recipe, save time, space and tokens, fix prompts that went wrong and stay safe and honest. Then use it all for writing, study, numbers, code, pictures, video, music and AI agents, and for every course in this app. You practice in the Prompt Lab, and you keep a library of ready-to-use prompts.",
+    level:"Beginner",
+    duration:24,
+    lessons:[
+      {title:"What a prompt is",content:"A prompt is what you give an AI tool so it knows what to do. It can be one word, one question or two full pages. It can also include a photo, a file or a voice message. What comes back is called the output.",objective:"Explain what a prompt is and spot the difference between a weak prompt and a strong one."},
+      {title:"Start with the goal",content:"Most bad prompts fail before the first word is typed. The person has not decided what they want. They hope the AI will figure it out. So the first part of a strong prompt is the goal.",objective:"Write a one-sentence goal that says what you want done and why."},
+      {title:"Show it an example",content:"Try to describe your favorite song to someone who has never heard it. Now just play it for them. Showing beats telling. It is the same with AI.",objective:"Use one or more examples to get the style and shape you want."},
+      {title:"Trim a prompt without losing meaning",content:"Many people talk to AI the way they talk to a stranger at the door: \"Hi there, I hope you are doing well today. I was just wondering if maybe you could possibly help me out with something, if it is not too much trouble.\" That is 30 words, and nothing has been asked yet.",objective:"Cut extra words from a prompt and keep every fact that changes the answer."},
+      {title:"Find out why it went wrong",content:"When a car will not start, a good mechanic does not replace every part. First comes the question: What is it doing? A click means one thing. Silence means another. Bad answers from AI give you clues in the same way. Read the clue, and you will know what to fix.",objective:"Match a bad answer to the missing part of the prompt that caused it."},
+      {title:"The do's and don'ts of prompting",content:"Here is the whole course so far on one page. Every rule has a reason, because a rule you understand is a rule you will use.",objective:"List the main do's and don'ts of prompting and explain the reason for each."},
+      {title:"Writing and editing",content:"Writing is the job people bring to AI the most. It is also where it is easiest to end up sounding like everyone else. The trick is to know which kind of help you need. Writing has stages, and each one wants a different prompt.",objective:"Write prompts that help you draft, edit and polish writing in your own voice."},
+      {title:"Test prep: ACT, SAT, Praxis, WorkKeys and more",content:"Studying for a big test without a plan is like mopping a floor with the water still running. You work hard and get nowhere. AI can help you find where the water is coming from.",objective:"Write prompts that find weak spots, build a study plan and practice for any exam."}
+    ]
+  }
 ]);

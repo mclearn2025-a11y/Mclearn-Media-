@@ -1,0 +1,310 @@
+#U Save space, time and tokens | How to say more with less: shorter prompts, tighter answers, smart use of files, faster work and knowing when to start fresh.
+
+#L Trim a prompt without losing meaning | Cut extra words from a prompt and keep every fact that changes the answer.
+V Filler | Words that take up room and add no meaning.
+V Trim | To cut away what is not needed.
+C:
+Many people talk to AI the way they talk to a stranger at the door: "Hi there, I hope you are doing well today. I was just wondering if maybe you could possibly help me out with something, if it is not too much trouble." That is 30 words, and nothing has been asked yet.
+
+You can be polite and still be brief. "Please" and "thank you" cost almost nothing. The waste is in the long warm-up, the repeats and the side stories.
+
+Look for these five kinds of filler:
+- Warm-up: "I was wondering if you could maybe..." Cut it. Start with the action word.
+- Repeats: saying the same rule three ways. Say it once, clearly.
+- Weak words: very, really, kind of, just, basically, in order to.
+- Empty praise or threats: "You are the best AI ever" or "I will be fired if you mess up." They add no facts.
+- Stories that do not change the answer.
+
+Here is a prompt before and after.
+
+Before, 61 words: "Hello! So basically I have this job interview that is coming up, and I am really kind of nervous about it, and I was wondering if you could maybe help me by coming up with some questions that they might possibly ask me at the interview, because it is at a bank, and the job is a teller job, so yeah."
+
+After, 18 words: "Give me 10 questions a bank might ask in a teller interview. This is my first bank job."
+
+Nothing important was lost. The short one is even better, because it gives a number and one useful new fact.
+
+But be careful. Short is not the goal. Clear is the goal. If you cut the reader, the reason or the limit, you will pay for it with a bad answer and a second try. Cut words, not facts. Use the test from Unit 2: "Would the answer change if this were gone?" If no, cut it. If yes, keep it.
+D:
+Turn sentences into lists. "The party is on Saturday and it will start at two in the afternoon, and there will be around twenty people there" becomes "Saturday, 2 p.m., about 20 people." AI reads both the same way. The list is one-third the size and easier for you to check.
+
+Use short labels in place of full phrases: Goal, Reader, Facts, Limits. One word does the work of a sentence.
+
+Do not use strange short forms to save a few tokens. "Wrt rdy 4 mtg" may confuse the AI, and odd spellings can break into more tokens than the real words. Normal words are best.
+
+Do not paste the same background each time in one chat. The AI can still see it above. Say, "Same facts as before. Now write the second letter."
+
+Ask the AI to help. "Here is my prompt. Cut it by half without losing any fact or rule. Then list anything you removed." Read the list. If something important is on it, put it back. This is a good way to clean up a template you will use a lot.
+
+How much does this matter? For one quick question, not at all. Do not spend five minutes trimming a prompt that you will use once. It matters when you use the same prompt many times, when you pay by the token or when you keep running into your limit. Trim the prompts you repeat. Leave the rest alone.
+E:
+Before: "I would like for you to please go ahead and write a summary for me of the article that I have pasted down below, and I want the summary to be a short one, not a long one, because I do not have very much time to read it."
+
+After: "Summarize the article below in 3 sentences."
+
+From 49 words to 7. The after version is also more exact, because "3 sentences" is clearer than "a short one, not a long one."
+A: Take the longest prompt you have used lately. Cut it by at least a third. List what you removed, and check that no fact or rule was lost.
+P Trim this: "Could you maybe give me some really good ideas for things that I could possibly make for dinner tonight, and I have chicken and rice at home?" | "Give me 5 dinner ideas using chicken and rice."
+P Which words in "Write a really very short poem, kind of about rain" can go? | "Really," "very" and "kind of." You could say, "Write a 4-line poem about rain."
+Q Which words are filler? | *I was just wondering if you could maybe | They ask nothing yet. || For readers who are new to this | That tells the AI who will read it. || Under 100 words | That is a limit. || Due on Friday | That is a fact.
+Q What should you never cut to save space? | *A fact that changes the answer | Losing it leads to a bad answer. || A long hello | You can cut that. || The same rule said three times | Say it once. || The words "kind of" | They add nothing.
+Q When is trimming worth your time? | *When you will use the prompt many times | The savings add up. || For a question you will ask once | It would take longer than it saves. || Never | It helps with templates and limits. || Only when you are bored | Use it when it saves real time.
+T:
+Think of a suitcase. The first time you travel, you pack for a month to be gone two days. You pay for the extra weight, and you wear the same three shirts.
+
+Prompts get overpacked, too. This lesson helps you unpack. You will take out what you never use and keep what gets you where you are going.
+X:
+Bev pays for an app that answers questions for her online shop. Her prompt has 900 words, and it is sent with every question, 200 times a day. She finds rules that repeat and stories no one needs. She cuts it to 400 words. The answers stay just as good, and she is sending 100,000 fewer words a day.
+K Where else in your life do you say more than you need to? | A strong answer names a place, such as emails or voice messages, and what could be cut without losing meaning.
+K How can cutting too much end up costing more? | A strong answer says a missing fact leads to a wrong answer and more tries.
+N You cut your prompt to four words, and the answer is useless. What should you do? | *Put back the facts that change the answer | Cut it to three words | Ask the same thing five more times | Decide that short prompts never work || You cut a fact, not filler. Add back what matters.
+O You cut at least a third of the words | You checked that no fact or rule was lost
+R What do you say out of habit that adds nothing?
+W how to shorten AI prompts
+S OAI ANT
+
+#L Ask for shorter answers | Control the size of an answer so you read, wait and pay for only what you need.
+V Output limit | A cap on how long the answer can be.
+V Summary first | Putting the main point at the top.
+C:
+Most of the tokens in a chat are not yours. They are in the answers. AI tools tend to be generous. Ask a small question, and you may get an opening, seven points, a warning and a closing. So the fastest way to save time and tokens is to control what comes back.
+
+Say the size in the prompt. Here are lines you can use word for word:
+- "Answer in one sentence."
+- "Under 75 words."
+- "Five bullets, no more than eight words each."
+- "Just the answer. No explanation."
+- "Give me the short version. I will ask if I want more."
+
+Tell it what to skip. "No introduction and no closing." "Do not repeat my question." "Only show the lines you changed." That last one is a big saver. If you ask AI to fix a five-page paper, it may send back all five pages. Say, "List only the changes, with the old words and the new words." You can see what changed, and you get one page, not five.
+
+Put the main point first. "Start with your answer. Then give two reasons." If the top line is enough, you can stop reading.
+
+Go in layers. First ask for the headings only. Pick the one you care about. Then say, "Go deeper on number 3." You read one page that matters and skip nine that do not.
+
+You can stop an answer. If you can tell in the first two lines that it went the wrong way, press stop. Fix the prompt and try again. You do not have to wait politely for it to finish.
+
+There is a cost to going too short. If you ask for one sentence about a hard choice, you lose the reasons and the warnings. For health, money, law and safety, ask for the short answer and then ask, "What am I missing because you kept it short?" That question brings back the important part.
+D:
+Match the size to the use.
+
+Quick fact: one line.
+Text message: two or three sentences.
+Email: under 150 words.
+Notes to study from: one page.
+Something to publish: as long as it needs, written in parts.
+
+If a tool keeps writing too much even when you ask for less, try these. Name a shape that is short by nature, such as "a text message" or "a sticky note." Give an example of the right length. Or ask for a cut after the fact: "Half as long. Keep the date and the price."
+
+AI is not good at counting its own words. If you ask for 100, you may get 85 or 130. If a form will only accept 500 letters, ask for a little less than the limit, then check with a real counter. Most writing apps have one.
+
+Turn off things you do not need. If your tool has a "thinking" mode or a deep research mode, use it for hard jobs only. For "What is another word for happy?" those modes make you wait and use up your limit for no gain.
+
+Batch small jobs. "Fix the spelling in these 12 captions. Return only the fixed captions, numbered" is faster than 12 separate chats. Keep the batch small enough to check. If the jobs are hard or very different, do them one at a time.
+E:
+Omar asks AI to check a six-page report for mistakes. The first time, it sends back all six pages. He cannot tell what changed.
+
+The second time he writes, "Find spelling and grammar mistakes. Do not rewrite the report. Give me a table: Page, Old words, New words. Skip anything that is only a matter of style." He gets nine rows. He agrees with eight, and the report is done in ten minutes.
+A: Ask one question three ways: with no limit, with "under 75 words" and with "one sentence." Write down which one you would really use and what the shorter ones left out.
+P You want feedback on a long essay but do not want it rewritten. What do you say? | "Do not rewrite it. Give me the three biggest problems, one sentence each, and tell me which paragraph each one is in."
+P When should you be careful about a very short answer? | When the subject is health, money, law or safety. Ask what was left out.
+Q What uses most of the tokens in many chats? | *The answers | AI often writes much more than you do. || The word please | It is tiny. || The name of the chat | It hardly counts. || Your spelling mistakes | They matter very little.
+Q You want to see only what changed in your paper. What should you ask for? | *A list of old words and new words | You get the changes and nothing else. || The full paper again | You would have to hunt for the changes. || A poem about the paper | Fun, but no help. || A longer version | That is the opposite.
+Q The answer is going the wrong way after two lines. What can you do? | *Press stop and fix the prompt | You do not have to wait. || Wait until it is done, to be polite | It does not mind being stopped. || Read it twice | It will still be wrong. || Say thank you and close the app | You would still have no answer.
+T:
+You ask someone what time it is, and they tell you how a clock is made. We all know somebody like that.
+
+AI can be that somebody. The good news is that it will not be hurt if you say, "Short version, please." This lesson gives you the exact words to use so you get the time and not the clock.
+X:
+A nurse has a two-minute break. She asks for ideas to help a tired coworker and gets a page. She types, "Three ideas, five words each." Back comes: "Bring her a cold drink. Take one of her calls. Tell her she matters." She does all three.
+K What do you usually skip when you read a long answer? How could you ask for less of it? | A strong answer names a part, such as the introduction, and gives the exact line that would remove it.
+K When has a short answer from someone left out something important? | A strong answer tells what was missing and what question would have brought it out.
+N You are asking about the side effects of a new medicine. Which request is best? | *Short list first, then tell me what you left out | One word only | Just say if it is fine | No warnings, please || Health needs the missing details. And a pharmacist should have the last word.
+O You asked one question three ways | You wrote what the shorter answers left out
+R How much of what AI writes for you do you really read?
+W how to get shorter answers from AI
+S OAI ANT
+
+#L Work with long papers and files | Give an AI long papers, files or pictures in a way that saves space and keeps the answer true to the source.
+V Excerpt | A part taken from a longer text.
+V Quote | The exact words from a source.
+C:
+AI is at its best when you hand it the real paper. A lease, a policy, a chapter, a long email chain: it can read it in seconds. But big files eat space, and sloppy requests lead to sloppy answers. Here is how to do it well.
+
+Send only what you need. If your question is about the pet rules, send the page with the pet rules. A 60-page lease can use tens of thousands of tokens. One page uses a few hundred. You will also get a better answer, because there is less to get lost in.
+
+If you do not know which page you need, ask in two steps. "Here is the table of contents. Which sections would talk about pets?" Then send only those.
+
+Put the paper first and the question last. For long papers, this order tends to give better answers. Label the paper so the AI knows what it is looking at.
+
+Ask for quotes. This is the most important habit in this lesson. "Answer from this lease only. For each point, quote the exact line and give the page." Now you can check in seconds. If it cannot find a line, the answer may be a guess.
+
+Give it a way to say no. "If the lease does not say, tell me it does not say." Without this, some tools will fill the gap with what leases usually say. That is not the same as what your lease says.
+
+With several papers, name each one. "Paper A is my old plan. Paper B is the new plan. Make a table of what changed. Say which paper each fact comes from."
+
+Check that it read all of it. Some tools read only the first part of a very long file. Ask, "What is the last section about?" If it cannot tell you, split the file into parts.
+D:
+For a very long paper, use the split and join method. Cut it into parts of a few pages each. For each part, ask for a short summary and any numbers or dates. Then paste all the summaries together and ask your big question. You use less space at one time, and you can go back to the part you need.
+
+Pictures count, too. A photo of a page can work, but clear text works better. If you take a photo, use good light, hold the phone flat and get the whole page. For handwriting, ask, "Type out what this says. Put [unclear] where you cannot read it." Then check names and numbers with your own eyes.
+
+Spreadsheets need special care. Say what each column means. "Column B is hours. Column C is pay for one hour." Ask the tool to calculate with code or a formula, not by eye. Then check one row by hand.
+
+Know what happens to your file. Before you upload anything, ask: Does this have private facts about me or other people? Does my job allow it? What does this tool do with files? If you are not sure, take out names and numbers, or type in only the part you need.
+
+When you are done, save the good stuff. Copy the summary and the quotes into your own notes. Next time, you can paste a half page of notes and skip the 60-page file.
+E:
+"Below is section 7 of my lease.
+---
+[pasted section]
+---
+Can I have a cat? What would it cost? Quote the exact line for each answer. If it is not in section 7, say so."
+
+The reply: "Yes, one cat. 'Tenant may keep one cat with written consent.' The section does not list a cost." Now she knows two things: she needs written consent, and she has to ask about the fee.
+A: Take a real paper of at least two pages with nothing private in it. Ask three questions about it, and ask for a quote each time. Find each quote in the paper yourself.
+P Your file has 80 pages, and you need to know about refunds. What do you do first? | Send the table of contents and ask which sections cover refunds. Then send only those pages.
+P What does it mean if the AI gives an answer but cannot give you a quote? | The answer may be a guess. Look in the paper yourself before you count on it.
+Q Why should you ask for exact quotes? | *You can check the answer against the paper | A real line proves it is there. || Quotes make it sound smart | Style is not the point. || AI cannot read without them | It can read. Quotes help you check. || They make the file smaller | They do not change the file.
+Q Where should a long paper go in your prompt? | *Before the question | Then your question is the last thing it reads. || After the question, always | For long papers, the other order tends to work better. || In a new chat with no question | Then there is nothing to answer. || It does not matter if you skip the question | You always need the question.
+Q What should you do before you upload a file from work? | *Check that you are allowed to and that it has no private facts | Some jobs have strict rules. || Rename it to something funny | That does not protect anyone. || Make it longer | More text is not safer. || Turn off your screen | That does not change what is sent.
+T:
+Have you ever gotten a letter so long that you put it on the counter and never looked at it again? Insurance papers. A lease. The rules for a school trip.
+
+AI can help you get through those, but only if you hand it over the right way. In this lesson you will learn to give it the page that matters, ask for the exact words and check them in seconds.
+X:
+Mr. Tran gets an eight-page letter about his water bill. He asks the AI, "What do they want me to do, and by what date? Quote the lines." It finds two lines: pay $41 by the 15th, or call to set up a plan. The other seven pages were just rules.
+K What long paper in your home do you wish you understood better? What would you ask about it? | A strong answer names the paper and two clear questions that could be answered with a quote.
+K What could go wrong if an AI fills a gap with what "most" papers say? | A strong answer says your paper may be different, and you could break a rule, miss a date or pay the wrong amount.
+N The AI says your policy covers a flood but gives no quote. What should you do? | *Look for the line yourself and call the company | Relax, you are covered | Ask it to promise | Tell your neighbors the good news || Without the words from your own policy, it is only a guess. Money and safety need the real source.
+O You asked three questions and got a quote for each | You found each quote in the paper yourself
+R Which papers in your life have you signed without reading?
+W how to use AI to understand long documents
+S ANT GOO
+
+#L Save time with a prompt system | Set up saved prompts, standing rules and batches so repeated work goes faster.
+V System | A set of steps you follow the same way each time.
+V Batch | A group of small jobs done together.
+C:
+You can save a few seconds on one prompt. You can save hours with a system. A system means you make a choice once and then use it over and over.
+
+Start by finding your repeats. For one week, make a mark each time you ask AI, or a person, for the same kind of thing. Most people find that five or six jobs come up again and again: a weekly update, a reminder, a social media post, a lesson plan, a grocery list.
+
+Make a saved prompt for each one. You learned how to make templates in Unit 3. Now give them a home. Use one note or folder. Name each one by the job, not the tool. "Monday update" is easy to find. "Good prompt 7" is not.
+
+Give your tool standing rules. If your app has a place for custom instructions or projects, put in your reader, your voice and your house rules. Then your daily prompts can be short, because the rest is already there.
+
+Batch small jobs. If you need 12 captions, ask for all 12 at once and number them. You read one set of directions, and the AI sees one set of directions. Check the first three with care. If they are right, the rest probably are, but look at them all.
+
+Work in the right order. Gather your facts before you open the app. People lose more time hunting for a date or a price in the middle of a chat than they ever save. Two minutes to line up your facts can cut the whole job in half.
+
+Know when to stop. AI makes it easy to keep polishing. The fifth version is often no better than the third. Decide your finish line first. When you reach it, stop.
+
+And know when not to use AI at all. If it takes longer to explain than to do, just do it. A two-line text to your sister does not need a prompt.
+D:
+Here is a simple weekly system you can copy.
+
+Monday: Open your "Weekly" note. Fill in the blanks of your planning template with this week's facts. Ask for a plan. Fix it once.
+
+Through the week: Use your saved prompts for the repeats. When one gives you a bad result, write down what went wrong right under it.
+
+Friday: Take ten minutes. Fix the prompt that gave you trouble. Delete one you never use. Add one new job that came up twice.
+
+In a month you will have a set of tools that fits your life like a good pair of shoes.
+
+Some tools can run a prompt on a schedule or connect to your calendar or email. That can save even more time. Go slowly. Start with something that only reads and reports, such as "Each morning, list my meetings." Do not start with something that sends, buys or deletes. If a report is wrong, you shrug. If a message goes to 300 people by mistake, you have a bad day.
+
+Measure once in a while. Time the job without AI. Time it with AI, and count the checking. If the total is not shorter or the result is not better, stop using AI for that job. The goal is not to use AI. The goal is to get your time back.
+E:
+Pastor Green sends out five messages each week: a reminder, a welcome, a thank-you, a prayer list and a youth update. Each one used to start from a blank page.
+
+He makes five templates. On Monday he writes down the facts for the week in one list. Then he sends one prompt: "Use my five templates with these facts. Number the results." He reads all five, adds a line of his own to each and is done before his coffee is cold.
+A: List five things you write or ask for over and over. Make a saved prompt for the one that takes the most time. Use it, and write down how many minutes it took.
+P Name three things to have ready before you open the app for a newsletter. | The dates and times, the names spelled right and the one thing you want readers to do.
+P How can you tell if AI is not saving you time on a job? | Time it both ways, and count the checking. If AI takes as long and the result is no better, skip it.
+Q What is the first step in building a prompt system? | *Find the jobs you repeat | You save the most where you repeat the most. || Buy the most costly plan | A plan does not find your repeats. || Copy 500 prompts from the web | Most will not fit you. || Learn to code | You do not need to.
+Q What kind of automatic task is the safest to start with? | *One that only reads and reports | A wrong report does little harm. || One that sends messages to everyone | A mistake goes to everyone. || One that pays your bills | A mistake costs money. || One that deletes old files | A mistake may not be fixable.
+Q When should you skip AI? | *When it takes longer to explain than to do | Just do it yourself. || When the job is long | Long jobs are often a good fit. || When you have a template | A template makes it faster. || On weekends | The day does not matter.
+T:
+Think about the last time you looked for your keys. You were not slow. You just did not have a hook by the door.
+
+A prompt system is a hook by the door. It is a place for your best prompts so you are not hunting for the right words each time. Set it up once, and every week gets a little lighter.
+X:
+Tasha runs a day care. She spends her Sunday nights writing notes to parents. She builds one template with blanks for the child's name, one good moment and one thing to work on. Now she jots the facts down each day at nap time. On Friday it takes 20 minutes, and her Sundays are free.
+K What would you do with an extra two hours a week? | A strong answer gives a real use for the time and one repeated job that could free it up.
+K What is a job in your life where AI would make things slower? | A strong answer names a short or personal task and says why explaining it takes longer than doing it.
+N You have fixed a flyer nine times, and it was fine at version three. What should you do? | *Use version three and decide on a finish line first next time | Make versions ten through twenty | Throw it all out | Ask 30 friends to vote || Decide what done looks like before you start. Then stop when you get there.
+O You listed five repeated jobs | You built and timed one saved prompt
+R Where do you spend time that you do not have to?
+W how to save time with AI prompt library
+S GOO OAI
+
+#L Start fresh, limits and choosing a tool | Decide when to start a new chat, how to handle limits and which kind of tool or mode fits a job.
+V Usage limit | The most you can use a tool in a certain time.
+V Mode | A setting that changes how the tool works, such as fast, thinking or research.
+C:
+Two people have the same AI plan. One runs out by lunch. The other never does. The difference is rarely how much they ask. It is how they ask.
+
+Long chats are the biggest drain. As you learned in Unit 1, each new message can send the earlier chat along with it. Message 60 carries messages 1 through 59. So a fresh chat is lighter and quicker. Start one when:
+- the subject changes
+- you finished a part of a project
+- the answers start to repeat or go off track
+- you pasted a big file you no longer need
+
+Take the good parts with you in a short recap.
+
+Edit instead of adding. If your prompt had a mistake and your tool lets you edit it, fix the first message and send it again. That way the wrong turn is not left in the chat. It is cleaner than "No, I meant..." five times.
+
+Pick the right size of tool. Many companies offer a small, fast model and a large, strong one. The fast one is fine for short messages, simple rewrites, lists and quick facts you can check. The strong one is worth it for long papers, hard math, code and work that has many parts. Using the strong one for "fix my spelling" is like renting a moving truck to carry a sandwich.
+
+Pick the right mode, too:
+- Quick or normal: most daily jobs.
+- Thinking or reasoning: math, planning, hard choices.
+- Search: news, prices, laws, anything that changes.
+- Research: a long report with sources. It may take several minutes.
+
+Not sure? Start with the quick one. If the answer is not good enough, move up.
+
+When you hit a limit, do not panic. Read the message. Many limits reset after a few hours. While you wait, gather facts for the next job, read what you have or write the prompt in your notes app so it is ready.
+D:
+Here is a list to fight waste. Pick the ones that fit you.
+- One subject for each chat.
+- Send the page, not the book.
+- Ask for the size you want.
+- Ask for changes only, not the full text again.
+- Fix the first prompt and do not pile on corrections.
+- Batch small jobs.
+- Save the prompts that work.
+- Turn off extra modes for easy jobs.
+
+And here are things people do to save tokens that do not help much:
+- Taking out "please." It is one small token.
+- Leaving out periods and spaces. It makes the prompt harder to read and can add tokens.
+- Writing in a made-up shorthand. It leads to wrong guesses.
+- Asking tiny questions one at a time in one huge chat. Each one drags the whole chat along.
+
+If you pay by the token, as many businesses do, look at the bill for a week. Find the one prompt that costs the most. It is often one job that sends a long file again and again. Fix that one first. Some companies charge less when the same long text is used again within a short time. Look for the word "caching" in their price page.
+
+Do not let saving become the job. Your time is worth more than a few tokens. If a longer prompt gets you a better answer in one try, use the longer prompt.
+E:
+Kevin is writing a cookbook in one giant chat. By recipe 20, the AI mixes up the steps and he hits his limit every day.
+
+He changes three things. He starts one chat for each chapter. He pastes a half-page style note at the top of each: how he lists ingredients, how he writes steps, how he measures. And he stops asking it to "show the full chapter again." He finishes in half the time and never hits the limit.
+A: Look at your last three chats. For each one, write down when you should have started a new one and which mode or size of tool would have been enough.
+P Match the job to a mode: today's gas prices, a birthday poem, a plan to pay off three cards. | Gas prices: search. Poem: quick or normal. Pay-off plan: thinking, and then check the math.
+P Your first prompt had the wrong date. What is cleaner than writing "No, I meant..." below it? | Edit the first message, fix the date and send it again, if your tool lets you.
+Q Why does a fresh chat save tokens? | *It does not carry the old messages along | There is less to send each time. || New chats are always free | They still use your limit. || The AI is more awake | It does not sleep. || It uses a smaller screen | The screen has nothing to do with it.
+Q Which job needs a search mode? | *Finding out if a store is open today | That can change, so it needs a fresh look. || Fixing a comma | No search is needed. || Making up a silly song | That is new writing. || Turning notes into a list | You already have the facts.
+Q Which trick saves the most? | *Sending one page and not the whole book | Big files use the most tokens. || Leaving out the word please | That saves one token. || Taking out all the spaces | That can make things worse. || Typing in all small letters | It makes almost no difference.
+T:
+Your phone battery dies fast some days and lasts all night on others. It is the same phone. What changed was how you used it.
+
+Your AI plan is the same way. A few small habits will make it last. You will also learn when to use the quick tool, when to use the strong one and when to close the chat and start clean.
+X:
+A student uses research mode to ask what year a movie came out. It takes six minutes and uses one of her three research runs for the day. Later she needs one for her science paper, and they are gone. Now she asks herself first, "Is this a sandwich or a sofa?" Sandwiches get the quick mode.
+K What is one habit that makes your phone, car or money last longer? How is it like saving tokens? | A strong answer names the habit and links it to a chat habit, such as sending less or starting fresh.
+K When is it worth using the slow, strong mode? | A strong answer gives a job where a mistake would matter or that has many parts.
+N You hit your limit in the middle of a project. What is the best use of the wait? | *Get your facts ready and write the next prompt in your notes | Send the same message until it works | Make five new accounts | Give up on the project || Waiting time is planning time. You will do more with the next hour.
+O You reviewed three chats | You wrote which mode or tool would have been enough
+R Are you more often wasting tokens, or wasting time trying to save them?
+W when to start a new AI chat
+S ANT OAI

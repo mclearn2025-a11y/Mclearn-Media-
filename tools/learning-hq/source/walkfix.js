@@ -37,6 +37,7 @@ const RELATED = {
   hvac:['electrician', 'plumbing', 'small_biz_money'],
   jobsite_safety:['carpentry', 'electrician', 'plumbing', 'hvac'],
   carpentry:['jobsite_safety', 'electrician', 'small_biz_money'],
+  prompting:['ai', 'publishing', 'entrepreneurship'], ai:['prompting', 'tech_plus', 'leadership'],
   black_history:['publishing', 'autism'], autism:['praxis5355', 'black_history'], citizenship:['black_history', 'civil_service', 'financial_literacy'], ministry:['black_history', 'leadership', 'autism'], cna:['medterm', 'workkeys', 'autism'], medterm:['cna', 'autism', 'workkeys'], civil_service:['workkeys', 'cna', 'electrician']
 };
 /* School of Education, grouped in the order teachers usually take the tests. */
@@ -73,6 +74,7 @@ const FORWHO = {
   filmmaking:['Writing, shooting and finishing short films.', 'Beginning filmmakers, screenwriters and content creators.', 'Beginning filmmakers', false],
   music:['Producing music and running a music career as a business.', 'Independent artists, producers and songwriters.', 'Independent artists and producers', false],
   publishing:['Writing a book and publishing it yourself.', 'New writers and anyone planning to self-publish.', 'New writers', false],
+  prompting:['How to ask AI for what you need, in any subject or job.', 'Students, workers, teachers, parents and business owners. No experience needed.', 'Beginners of any age from middle school up', false],
   ai:['Using AI and digital tools well at school and work.', 'Students and working adults who want to work faster and smarter with AI.', 'Students and working adults', false],
   leadership:['Leading people and communicating clearly.', 'New supervisors, team leads and anyone who leads a group.', 'New leaders and team leads', false],
   electrician:['Electrical theory, safety, the NEC and wiring practice, with preparation for state electrician licensing exams.', 'Future and new electricians, apprentices, career changers and anyone preparing for a journeyman exam. Licenses come from your state, not this course.', 'Future electricians and apprentices', true],

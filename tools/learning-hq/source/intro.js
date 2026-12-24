@@ -268,6 +268,18 @@ Así te ayuda: cada lección hace avanzar tu propio libro. Al final tendrás un 
 Cómo usarlo: avanza en orden y escribe un poco cada día, aunque sean quince minutos. Cada lección tiene un ejemplo resuelto, una comprobación rápida y una tarea de escritura. Usa las preguntas de práctica para recordar los términos de la industria editorial, termina el proyecto final con su rúbrica y haz el repaso final de 30 preguntas.
 Terminar este curso es un registro de aprendizaje de McLearn, no un título, una licencia ni crédito académico. Lo que te da es impulso, un borrador terminado y un camino hacia la publicación. ¡A escribir!`},
 
+  prompting:{en:`Welcome to The Complete Guide to Prompting, a McLearn Media original.
+A prompt is what you type or say to an AI. This course teaches you how to ask so that you get what you need. You do not need any tech skills.
+There are eight units. First, how AI reads your words. Then the six-part recipe for a strong prompt, techniques that lift your results, ways to save time and tokens, how to fix a prompt that went wrong, and how to stay safe and honest. The last two units show prompts for every kind of task and for every kind of course and job.
+You will learn by doing. Each lesson has examples, practice and a quick check. In the Prompt Lab, you build prompts, fix weak ones, trim long ones and decide what is safe to share. The library has ready-to-use prompts for every course in this app.
+How to use it: go in order, one or two lessons at a time. Keep your ten best prompts in your portfolio. That is your final project, your own Prompt Playbook. Then take the 40-question review.
+AI tools change often and can be wrong, so always check what matters. Finishing this course is a McLearn learning record, not a license or academic credit. Let's get started.`,
+    es:`Bienvenido a La guía completa de los prompts, un curso original de McLearn Media.
+Un prompt es lo que le escribes o le dices a una IA. Este curso te enseña a pedir las cosas para recibir lo que necesitas. No hace falta saber de tecnología.
+Hay ocho unidades: cómo lee la IA tus palabras, la receta de seis partes, técnicas que mejoran los resultados, cómo ahorrar tiempo y tokens, cómo arreglar un prompt que salió mal, cómo usar la IA con seguridad y honestidad, y prompts para cada tarea, curso y trabajo.
+Aprendes practicando. Cada lección tiene ejemplos, práctica y una comprobación rápida. En el Prompt Lab creas prompts, arreglas los débiles, recortas los largos y decides qué es seguro compartir. Las lecciones están en inglés.
+La IA puede equivocarse, así que revisa siempre lo importante. Terminar este curso es un registro de aprendizaje de McLearn, no una licencia ni crédito académico. ¡Empecemos!`},
+
   ai:{en:`Welcome to AI and Digital Productivity, a McLearn Media original.
 This course is for students, workers, business owners and anyone who wants to get more done with digital tools and artificial intelligence, safely and responsibly. No technical background is needed.
 Six units cover building a personal productivity system for your files, email and calendar, understanding how AI tools work and where they fail, writing prompts that get useful results, using AI for writing, research, data and creative work, using it responsibly, privately and securely, and automating routine tasks.

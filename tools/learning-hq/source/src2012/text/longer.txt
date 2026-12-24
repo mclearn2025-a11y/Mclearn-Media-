@@ -1,0 +1,115 @@
+Your boss asks you to have AI write => Write the longest prompt you can think of => Write the longest prompt you can and let the AI choose the page
+Why is "Tell me about dogs" => AI tools do not know about dogs => AI tools do not know much about dogs
+Which prompt is strongest? => Write a lot about cooking for me => Write a lot about cooking for me and make it really good this time
+How does a language model make => It copies one saved page from the web => It finds one saved page on the web and copies it word for word
+What is a hallucination in AI? => A picture made by AI => A strange picture made by AI
+Which prompt lowers the chance => Be 100 percent right this time => Be 100 percent right this time, and do not make any mistakes
+Your free plan keeps cutting => Ask the same question many times => Ask the same question again in a few new ways
+You are 90 messages into => Paste the full chat into itself => Paste the full chat back in so it can read it all again
+What is a context window? => The box where you type => The box on the screen where you type a prompt
+Why can a long chat get slower? => It is checking your grammar => It is checking the grammar in each message
+What are the two questions in the simple test? => Is it free, and is it fast? => Is the tool free, and will it answer me fast?
+Which prompt has the clearest goal? => Tell me what you think => Tell me everything you think I should know about phone plans these days
+Why should you add the reason => It makes the prompt look longer => It makes the prompt look longer and more serious
+You type, "Can you suggest => A finished new letter => A finished new letter, ready to go
+How can you tell if a fact belongs => Keep only the facts that make you look good => Keep only the facts that make you look good to others
+You want feedback on your speech => The smartest person who ever lived => The smartest person who ever lived, with every prize
+What does naming the reader change? => Only the greeting => Only the greeting at the very top
+What can a role NOT do? => Help you practice an interview => Help you practice for a hard interview
+The tone came out too stiff => Type the same prompt again => Type the same prompt again and hope it is better
+When is a table the best shape? => When there is one simple answer => When there is one simple answer to a question
+Why ask for an outline first => It makes the writing longer => It makes the final piece a lot longer
+What is a finish line in a prompt? => The last word you type => The last word you type before you press send
+Why give a reason with a limit? => Rules without reasons are not allowed => Most tools will not follow a rule without a reason
+What is wrong with "Cover every => It has no question mark => It has no question mark at all
+When do you need all six parts? => Only when you have a paid plan => When you use a paid plan and not a free one
+What is a good thing to do with a prompt => Make it twice as long => Make it twice as long before you use it again
+The AI copied your example => Never use examples again => Delete the example and never use one in a prompt again
+The AI gives you a loan payment => Trust it, since it is a computer => Trust it, since computers do not make math mistakes
+You are learning algebra. Which => Give me all the answers => Give me all the answers so I can copy them
+The AI wrote all five chapters => Keep all five to save time => Keep all five, since they are already written
+When is a chain better than one => When you want to use more words => When you want the answer to be longer
+What should you carry into a new chat => The whole old chat => The whole old chat, word for word
+The AI is on question 14 => Answer the same way each time => Answer "yes" to the rest of them so it goes faster
+What does an interview prompt do? => It makes the AI answer faster => It makes the AI answer you faster
+You keep getting answers that do not fit => Use bigger words => Use bigger words this time around
+You set a standing rule => Write "stop" in every chat => Write "stop" at the top of every chat you start
+What is the main job of a marker? => To make the text shorter => To make the text shorter so it uses fewer tokens
+Which one is a template? => Write a birthday note => Write a birthday note to Sam, who is ten
+What belongs in standing => Every rule you can think of => Every rule you can think of, just in case
+You are asking about the side effects => Just say if it is fine => Just say if it is fine for me to take it
+You want to see only what changed => The full paper again => The full paper again with a new title
+The AI says your policy covers => Relax, you are covered => Relax, since the AI has read the whole policy
+Why should you ask for exact quotes? => AI cannot read without them => AI cannot read a long paper without them
+What should you do before you upload => Rename it to something funny => Rename it and change the date so it looks like a new file
+You have fixed a flyer nine times => Make versions ten through twenty => Make a few more versions and see which one feels right
+When should you skip AI? => When you have a template => When you have a good template for it
+You hit your limit => Send the same message until it works => Send the same message over and over until it works
+Why does a fresh chat save tokens? => New chats are always free => New chats are free on most of the plans
+Which job needs a search mode? => Turning notes into a list => Turning your notes into a list
+Which trick saves the most? => Taking out all the spaces => Taking out the spaces between words
+The AI keeps mixing up your two => Write the story in all caps => Write the story in all caps so it is easy to read
+The answer could be about anyone => You used a phone => You used a phone and not a laptop
+You have fixed the prompt twice => Make it ten times longer => Make it ten times longer and send it again
+The draft is worse after your sixth => Go back to typing "again" => Keep the same chat open and ask for one more new version of it
+AI says a local restaurant => Ask the AI if it is really sure => Ask the AI if it is sure, then post it
+The AI gave you a link => Trust it, because links are real => Trust it, because an AI cannot make up a link
+What is a sign that a fact may => A short sentence => A short sentence with no long words
+Your prompt passed five easy cases => Pick five more easy cases => Run the same five easy cases again
+Why save two cases until the end? => To make the test shorter => To make the first part of the test shorter
+A friend types, "Fix my marriage." => Add more facts about your spouse => Add a lot more facts about your spouse and ask it who is right
+What was missing in most of the weak => A longer hello => A longer and more polite hello
+Which repair turns "Do my homework" => Do it, but add mistakes => Do it, but add a few mistakes so it looks real
+A video says, "Use this one secret => Use it for your taxes tonight => Use it tonight for something that matters
+What do most of the do's have => You make the prompt longer => You make the prompt a little longer
+Why is it better to give a reason => It makes the AI feel respected => It makes the AI feel respected, so it works harder
+What is a good way to think about a prompt? => Like a locked diary => Like a locked diary that no one can open
+You pasted a password by mistake => Ask the AI to forget it => Ask the AI to forget it now
+A friend asks you to run her essay => Do it, but only once => Do it, but only once, and ask her not to tell anyone
+What should you do first before using AI => Ask the AI if it is okay => Ask the AI if it is okay to use it
+Which prompt helps you learn? => Make it look like I wrote it => Write it so it looks like I wrote it
+Your report at work has a mistake => The person who read it => The person who read it and missed it
+Why can AI be unfair? => It dislikes people => It has feelings and dislikes some people
+What is the swap test? => Ask in two apps and pick the nicer one => Ask the same thing in two apps and pick the nicer one
+What is prompt injection? => Adding more words to your prompt => Adding many more words to a prompt you wrote
+When is it best to skip AI? => When you want a list of ideas => When you want a long list of new ideas
+A friend tells you he does not want => Tell him to chat with an AI => Tell him to chat with an AI until he feels better
+Why is "Fix my essay" a weak => It has too many words => It has too many words for the AI to read
+How can you keep your own voice? => Use the first draft as it is => Use the first draft the AI gives you
+What does "[need example]" => It tells the reader to stop => It tells the reader to stop there
+Two articles disagree => Just the one it likes best => Just the article that it likes best
+Which question gets the most useful => Summarize this => Summarize this whole thing for me, please
+Your child wants AI to finish => You do it for him => You sit down and do every problem for him
+Which prompt makes AI act like a good tutor? => Give me every answer fast => Give me every answer fast so I can finish and go
+The AI's math does not match => Use the easier one => Use the one that is easier to do
+AI says your business grew => You should hire ten people => You should hire ten people before next week starts
+Why should you ask AI to use a calculator => It looks more serious => It looks more serious when it uses a real tool
+What should you tell AI about a table? => How long it took to type => How long it took you to type it all in
+Sales went up the same week => The sign caused it => The sign caused it, since the timing is the same
+AI gives you a command => Run it to find out => Run it now, since the AI said it was safe to use
+Why ask for the cause before the fix? => Because the fix takes longer => Because the fix takes longer than the cause
+What are you doing in a picture prompt? => Writing a story with an ending => Writing a whole story with a clear ending
+Which works better? => Do not mess up => Please do not add any hats at all
+The picture is great, but the sky => Make a new one about something else => Make a new picture about something else now
+You used a tool to make a beat => Say you played every part => Say you played every part so no one asks about it
+What does video add => A subject => A main subject in the frame
+How can you keep a character looking => Use a new name each time => Use a new name for him in each clip
+Your agent is ready to send => Let it send and check later => Let it send them all and check the replies later
+What makes an agent different => It is a real person => It is a real person who types fast
+It is the night before the test => Teach me the whole course tonight => Teach me the whole course tonight, and keep going until the sun comes up
+What should you do before you ask AI for a study => Study every part the same => Study every part for the same amount of time
+The AI's answer does not match your course => Pick the easier answer => Pick the answer that is easier
+When should you add a clock? => Only on the test day => On the day of the test
+A tool offers to grade all 90 => Let it grade them all => Let it grade them all, then change any grade that a parent asks you about
+What makes a lesson plan prompt strong? => A long list of praise => A long list of praise so the AI will try harder for you
+A coworker uses a free chat app => Say nothing, since it is not your job => Say nothing, since her notes are not part of your job
+Someone at work collapses => Take a photo => Take a photo of it for the report
+Why paste the right list => To make the prompt longer => To make the prompt longer so it works better
+AI says you can skip a permit => Ask AI two more times => Ask the AI two more times to be sure
+How do you know a wire is dead? => The light is off => The light on that wire is turned off
+Which prompt helps you find holes => Make it sound better => Make this plan sound better so the bank will want to say yes
+You want to speak at the town => Write something that will embarrass the mayor => Write something strong that will embarrass the mayor in front of them
+Your science fair test => Use a friend's numbers => Use a friend's numbers, since hers came out right
+You want to test the security => A good reason => A good reason for doing the test
+You have ten minutes to write => Have it write the card and sign your name => Have it write a perfect card for her and sign your name at the end
+What is the whole course in one line? => Use the longest prompt you can => Use the longest prompt you can, and let the AI take care of all the rest
