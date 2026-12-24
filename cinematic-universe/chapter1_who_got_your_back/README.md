@@ -12,7 +12,13 @@ Exact hashes are in `SOURCE_INPUTS_MANIFEST_2026-12-24.csv`.
 
 Excluded on purpose: `mp-who-got-your-back-story-full.mp4`, the October silhouette edition, which is obsolete.
 
-## Build
+## Current masters (v5)
+- `MP_WGYB_Ch1_Screening_Story_v5_9x16.mp4`: `append_ending_9x16.sh v4_9x16 sting_9x16 out`
+- `MP_WGYB_Ch1_Screening_Room_v5_16x9.mp4`: `python wgyb_16x9_screening_room.py v4_9x16 sting_16x9 out` (about 17 min)
+- Ending stings: `python ch1_to_ch2_teaser.py 9x16|16x9 out.mp4` (about 10 s each)
+- Captions and release metadata: `captions/`
+
+## Build (v4 and earlier tools)
 ```
 python wgyb_screening_story_v4.py                       # 9:16 master, about 11 min on 2 cores
 ./make_16x9_scenefill.sh MP_WGYB_Ch1_Screening_Story_v4_9x16.mp4 MP_WGYB_Ch1_Screening_Story_v4_16x9_SceneFill.mp4 wide_assets   # preferred 16:9, about 20 min
