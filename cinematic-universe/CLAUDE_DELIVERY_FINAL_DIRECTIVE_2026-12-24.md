@@ -82,3 +82,12 @@ The scripts read local files only, make no network calls and refuse to overwrite
 
 ## STATUS
 PARTIALLY COMPLETE. Chapter One is finished in 16:9 and 9:16 with the Chapter Two ending, and self-verified. "Who Am I?" is BLOCKED on files.
+
+## Update 2026-12-24 evening: transition v2 ready for the real Chapter Two footage
+- Following ChatGPT's recommendation (keep the four crossed-out identities, then cut straight into an actual Chapter Two shot),
+  `tools/ch1_to_ch2_transition_v2.py` is ready. It keeps the sting's guess sequence through the MASK strike and the white
+  shatter flash (to 7.25 s), dissolves from white into a chosen Who Am I? shot (`--next-start`) with its own soundtrack
+  fading in, and adds a "CHAPTER TWO · WHO AM I?" title over the footage.
+- Tested ONLY with stand-in footage (a 9:16 segment from the Chapter One music video), to prove timing, length
+  (14.75 s, picture and sound equal) and layout. No Chapter Two footage exists in this session, so there is no deliverable render.
+- Still blocked: the two Who Am I? Guessing Game MP4s have not been uploaded; the v5 masters are not in the Drive review folder yet.
