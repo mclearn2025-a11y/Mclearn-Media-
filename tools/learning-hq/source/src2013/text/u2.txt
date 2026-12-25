@@ -1,0 +1,313 @@
+#U Patterns | Find the rule in numbers, letters, shapes and daily life, and test the rule before you trust it.
+
+#L Number patterns | Find the rule in a list of numbers and use it to give the next number.
+V Sequence | A list of things in a certain order.
+V Rule | What you do each time to get the next one.
+V Difference | How far apart two numbers are.
+C:
+Look at this list: 4, 7, 10, 13. What comes next? You may see it right away. If not, there is a method that works almost every time. Look at the gaps.
+
+From 4 to 7 is 3. From 7 to 10 is 3. From 10 to 13 is 3. The rule is "add 3." So the next number is 16.
+
+The gaps between numbers are called differences. Write them under the list. They are the first thing to try.
+
+What if the gaps are not the same? Try 2, 4, 8, 16. The gaps are 2, 4 and 8. They grow. When gaps grow that fast, ask, "Is each number a certain number of times the last one?" 2 × 2 = 4. 4 × 2 = 8. 8 × 2 = 16. The rule is "times 2." The next number is 32.
+
+Now try 1, 2, 4, 7, 11. The gaps are 1, 2, 3, 4. The gaps have a pattern of their own. The next gap is 5, so the next number is 16.
+
+And 20, 17, 14, 11? The list goes down. The rule is "take away 3." The next number is 8.
+
+So here are your steps.
+
+One: is the list going up, down or both ways?
+Two: write the gaps.
+Three: are the gaps the same? Then add or take away that number.
+Four: are the gaps changing? See if they have a pattern. Or try "times."
+Five: check your rule on every pair in the list, not just the first two.
+
+Step five is the one people skip. For 2, 4, 8, if you look at only the first two numbers, "add 2" works. The third number tells you that it is wrong. One pair can fool you. The whole list will not.
+D:
+Some lists braid two patterns together. Look at 1, 10, 2, 9, 3, 8. It goes up and down, and the gaps look wild. When that happens, look at every other number. The first, third and fifth are 1, 2, 3. The second, fourth and sixth are 10, 9, 8. Two simple lists are taking turns. The next number is 4, and then 7.
+
+Other lists build on themselves. In 1, 1, 2, 3, 5, 8, each number is the sum of the two before it. 1 + 1 = 2. 1 + 2 = 3. 2 + 3 = 5. 3 + 5 = 8. The next is 13. This one is famous and is often called the Fibonacci sequence. The number of petals on some flowers and the spirals on some pine cones match numbers in this list. Do not go too far with that, though. You will see claims online that it is hidden in everything. It is not.
+
+Now, a point that good thinkers know. A short list can fit more than one rule. Take 2, 4, 6. You would say 8. But someone could say, "My rule is any numbers that go up, so the next one is 50." They are not wrong. On a test, we look for the simplest rule that fits every number given. In real life, we get more numbers to be sure.
+
+Where do you use this? Everywhere money or time repeats. If the light bill was $80, $88, $96 and $104, it is going up by $8 each month. You can plan for $112 next month. You can also ask why. Is the heater running more? Is there a leak in a window?
+
+If you save $5 this week and add $5 more each week than the week before, you save 5, 10, 15, 20. In four weeks, you have $50. A pattern can tell you when you will have enough for the thing you want.
+
+If numbers make you nervous, use objects. Lay out 4 beans, then 7, then 10. You can see three more in each pile. The pattern was there before you wrote any number down.
+E:
+Find the next number: 3, 6, 12, 24.
+
+Going up. The gaps are 3, 6, 12. They are not the same. Each gap is twice the one before. Try "times 2." 3 × 2 = 6. 6 × 2 = 12. 12 × 2 = 24. It works for every pair. The next number is 24 × 2 = 48.
+A: Look at a bill, a step count or a gas price for the last four times. Write the numbers in order. Find the gaps. Is there a pattern?
+P What comes next: 50, 45, 40, 35? | 30. The rule is take away 5.
+P What comes next: 1, 3, 6, 10, 15? | 21. The gaps are 2, 3, 4, 5, so the next gap is 6.
+Q What comes next: 5, 9, 13, 17? | *21 | The rule is add 4. || 20 | That adds 3 to 17. || 22 | That adds 5 to 17. || 34 | That doubles 17, but the list does not double.
+Q What comes next: 1, 10, 2, 9, 3, 8? | *4 | Two lists take turns: 1, 2, 3, 4 and 10, 9, 8. || 7 | That comes after the 4. || 9 | The 9 has already been used in the second list. || 13 | The list never adds 5.
+Q Why should you check a rule on every pair? | *A wrong rule can fit the first two numbers | For 2, 4, 8, "add 2" fails on the third number. || It makes the list longer | Checking does not change the list. || The first two numbers are always wrong | They are fine, but they are not enough. || It is only needed for big numbers | It helps with every list.
+T:
+You know more about patterns than you think. If payday is every other Friday, you can tell me the next three without a calendar. If the baby has woken up at 1:00, 3:00 and 5:00, you know when to set your coffee.
+
+Numbers work the same way. They leave tracks. In this lesson, you will learn how to follow them, one gap at a time.
+X:
+A barber notes how many people come in after 5:00 each Friday: 6, 8, 10, 12. The gap is 2. He guesses 14 for next week and asks his cousin to help. Fifteen people come. His rule was not perfect, but it was close enough to be ready.
+K Where do numbers repeat or grow in your own life? | A strong answer names a real list, such as a bill, and says what the gap is.
+K What could make a good number pattern stop working in real life? | A strong answer gives a cause, such as a price change, a holiday or bad weather.
+N The list is 2, 4. What is the honest answer to "What comes next?" | *It could be 6 or 8, so I need more numbers | It must be 6, since the gap is 2 | It must be 8, since it doubles | It has no answer, since it is too short to be a list || Two numbers fit many rules. A third number would tell you more.
+O You wrote the gaps under a list | You checked your rule on every pair
+R How do you feel when you see a row of numbers? Has that changed at all today?
+W number patterns find the rule
+S IES16 IES1
+
+#L Letter and word patterns | Find the rule in letters and words by using order, sound and meaning.
+V Alphabet order | The order of letters from A to Z.
+V Analogy | Two pairs that go together in the same way.
+V Category | A group of things that share something.
+C:
+Letters can make patterns, too. They have an order, so you can count with them just like numbers.
+
+What comes next: A, C, E, G? Say the alphabet and tap a finger for each letter. A, skip B, C, skip D, E. The rule is "skip one." Next is I.
+
+It helps to write numbers under the letters. A is 1, B is 2, C is 3 and so on. Then A, C, E, G becomes 1, 3, 5, 7. Now it is a number pattern, and you know what to do. The next number is 9, and letter 9 is I.
+
+Try Z, Y, X, W. It goes backward by one. Next is V. Try AB, CD, EF. The letters go in pairs. Next is GH.
+
+Words can make patterns in more ways. They can match by meaning, by sound or by how they are built.
+
+Meaning: apple, pear, plum. All are fruit. Sound: cat, hat, bat. They rhyme. Build: sunlight, sunset, sunrise. All start with "sun."
+
+One kind of word pattern is called an analogy. It says that one pair is like another pair. "Glove is to hand as sock is to ____." The trick is to make a sentence with the first pair. "A glove goes on a hand." Now use the same sentence with the second pair. "A sock goes on a foot." The answer is foot.
+
+The sentence should be exact. For "puppy is to dog," you could say, "A puppy is a kind of dog." Better: "A puppy is a young dog." Now try "kitten is to ____." "A kitten is a young cat." The better your sentence, the easier the answer.
+
+The last kind is odd one out. Carrot, potato, apple, onion. Three grow under the ground. Apple grows on a tree, so apple does not belong. But look for the reason first. Then name the one that breaks it.
+D:
+Analogies can go together in many ways. Here are the ones you will see the most, with a sentence for each.
+
+Part and whole: a finger is part of a hand, as a toe is part of a foot. Tool and use: you use a broom to sweep, as you use a pen to write. Worker and place: a teacher works in a school, as a nurse works in a hospital. Opposites: hot is the opposite of cold, as up is the opposite of down. Cause and result: rain can cause a flood, as a spark can cause a fire. Less and more: warm is less than hot, as cool is less than cold.
+
+Order matters. "Finger is to hand" means part to whole. "Hand is to finger" means whole to part. If the first pair goes from part to whole, the second must, too. Many wrong choices on tests are the right words in the wrong order.
+
+With odd one out, there may be more than one fair answer. Look at whale, shark, dolphin, seal. A shark is a fish. The others are mammals, so shark is odd. But a seal can also come up on land, and the others cannot. When two answers seem fair, pick the one that uses the clearest and most important difference, and say your reason. In class or with friends, a good reason matters more than a match with the answer key.
+
+Why does any of this help in life? An analogy is one of the best teaching tools there is. "A router is like a mail carrier. It reads the address and sends each letter to the right house." You just learned something new with something old. When you need to explain a hard idea, ask, "What is this like?" Then ask, "Where does the match break down?" A router does not get chased by dogs.
+
+If you are learning English, some of these will be hard because of a word and not because of your thinking. Look up the word first. Then do the thinking part.
+
+Games help here. Play odd one out in the car. Name four things, and let a child tell you which one does not belong and why. Any answer with a true reason wins.
+E:
+"Oven is to bake as refrigerator is to ____." Choices: kitchen, chill, food, door.
+
+Make a sentence. "You use an oven to bake." So, "You use a refrigerator to ____." Chill fits. Kitchen is where it is. Food is what goes in it. Door is a part of it. Those words all go with a refrigerator, but not in the same way that bake goes with oven.
+A: Explain one thing from your job, your hobby or your home with "It is like..." Then tell where the match breaks down.
+P What comes next: B, D, F, H? | J. The rule is skip one letter.
+P Finish it: "Chapter is to book as scene is to ____." Give your sentence. | "A chapter is part of a book. A scene is part of a play or a movie."
+Q What comes next: A, D, G, J? | *M | Go forward three each time: 1, 4, 7, 10, 13. Letter 13 is M. || K | That goes forward only one. || L | That goes forward two. || N | That goes forward four.
+Q "Glove is to hand as hat is to" which word? | *Head | A glove goes on a hand. A hat goes on a head. || Coat | It is also something you wear, but it is not where a hat goes. || Wool | That is what a hat may be made of. || Winter | That is when you may wear one.
+Q Which one does not belong: hammer, saw, nail, wrench? | *Nail | The others are tools you hold. A nail is what gets used up. || Hammer | It is a tool, like the saw and the wrench. || Saw | It is a tool, too. || Wrench | It is a tool, too.
+T:
+Remember the first time someone explained something hard, and it just clicked? I would bet they said, "It's like..." and then used something you already knew.
+
+That is a word pattern at work. In this lesson, we will play with letters and words, and then use them for the most useful thing they can do: help one person understand another.
+X:
+A mechanic tells a customer that the brake fluid is old. She does not know what that means. He says, "It's like the oil in a frying pan. Use it too long, and it picks up water and junk, and it does not do its job." She nods and says, "Change it." One good match did what ten hard words could not.
+K What hard idea do you understand well? What is it like? | A strong answer makes a clear match and names one place where the match fails.
+K Why can two people pick different odd ones out and both be right? | A strong answer says there can be more than one true way to group the same things.
+N On a test, "wheel is to car as ____ is to house" has the choices room, street, car and paint. What should you do first? | *Say "A wheel is part of a car" and try it with each choice | Pick car, since the word is in the question | Pick street, since houses and cars are both on it | Choose the longest word, since tests do that often || The sentence shows that you need a part of a house. A room is part of a house.
+O You turned letters into numbers | You made an exact sentence for an analogy
+R Who explains things in a way you always understand? What do they do?
+W analogies word relationships practice
+S IES16 IES1
+
+#L Shape patterns and grids | Track one change at a time to complete a row of shapes or a three-by-three grid.
+V Rotate | To turn something around a point.
+V Grid | Boxes set in rows and columns.
+V Feature | One thing about a shape, such as its color or size.
+C:
+Some puzzles have no numbers or words at all. They show you shapes in a row or in a grid of nine boxes with one box empty. They can look scary. But there is a simple way in. Look at one feature at a time.
+
+A shape has only a few features that can change. Which shape is it? How many are there? How big is it? What color or shade is it? Which way does it point? Where does it sit in the box?
+
+Pick one feature and cover the rest in your mind. Follow it across the row. Say what you see. "One dot, two dots, three dots." That is one rule. Now pick the next feature. "White, gray, black." That is another rule.
+
+Here is a row in words. A small white circle. A medium gray circle. What comes next? Size: small, medium, so next is large. Shade: white, gray, so next is black. The shape does not change. The answer is a large black circle. You did not have to see it all at once. You found two easy rules and put them together.
+
+Turning is a common rule. An arrow points up, then right, then down. It turns a quarter turn to the right each time. Next, it points left. If turning is hard to see, turn the page, or draw an arrow on a sticky note and turn that.
+
+In a grid of nine, the rule works across the rows, down the columns or both. Do the first full row. Find its rule. Check that the second row follows the same rule. Then use it on the last row. If rows do not work, try columns.
+
+One rule shows up often. Each row has the same three things in a new order. Row one: circle, square, triangle. Row two: square, triangle, circle. Row three: triangle, circle, and a blank. What is missing? The square.
+D:
+Here is a whole grid done with words, so you can see how the parts add up.
+
+Row one: one white star, two white stars, three white stars.
+Row two: one gray star, two gray stars, three gray stars.
+Row three: one black star, two black stars, and a blank.
+
+Look across. The number goes 1, 2, 3. Look down. The shade goes white, gray, black. The blank is in the third column, so it has three stars. It is in the third row, so it is black. Three black stars. You used one rule from the row and one from the column.
+
+If you have choices to pick from, use them. Take one rule and cross out each choice that breaks it. "It must have three stars." Cross out the ones with two. "It must be black." Cross out the rest. This is faster than trying to picture the answer from nothing, and it shows you which rule you still need.
+
+Some puzzles add or take away. Box one has a line across. Box two has a line down. Box three has both, like a plus sign. The rule is "put the first two together." If box three has only the parts that the first two do not share, the rule is "take away what is the same." When nothing else works, try those two ideas.
+
+These puzzles are found on some job tests and school tests. Practice makes them feel less strange. It teaches you what kinds of rules to look for. That is a real skill, but remember what we said in Unit 1. Getting better at these grids shows that you got better at these grids.
+
+In daily life, the same habit helps you compare things. Two apartments look alike. Go one feature at a time: rent, rooms, distance, heat, noise. Two rows, five columns, and now you can see what is really different.
+
+If you cannot see the shapes well, or if you use a screen reader, every shape puzzle in this course has a description in words. Work from the words. You will use the same method: one feature at a time.
+E:
+Arrow puzzle. Box 1: a black arrow that points up. Box 2: a white arrow that points right. Box 3: a black arrow that points down. What is in box 4?
+
+Feature one, direction: up, right, down. It turns a quarter turn to the right. Next is left. Feature two, color: black, white, black. It takes turns. Next is white. Answer: a white arrow that points left.
+A: Pick two things you may buy or choose between. Make a small grid with one feature in each column. Fill it in and circle the biggest difference.
+P Row: one small square, two medium squares, three large squares. What are the rules? | The number goes up by one, and the size goes up one step. The shape stays the same.
+P Row one: sun, moon, star. Row two: moon, star, sun. Row three: star, sun, blank. What is missing? | Moon. Each row has the same three things in a new order.
+Q An arrow points up, then right, then down. Where does it point next? | *Left | It turns a quarter turn to the right each time. || Up | That would be a half turn from down. || Right | That would be turning back. || Down | It has to turn each time.
+Q What is the best first step in a shape puzzle? | *Follow one feature at a time | It turns one hard puzzle into a few easy ones. || Stare until the answer appears | That may work now and then, but a method is better. || Pick the choice with the most detail | Detail is not a rule. || Look only at the last box | You need the full rows to find the rule.
+Q Row one is 1, 2, 3 white stars. Row two is 1, 2, 3 gray stars. Row three is 1, 2 black stars and a blank. What goes in the blank? | *3 black stars | The count comes from the column, and the shade comes from the row. || 3 gray stars | Gray belongs to row two. || 2 black stars | The third column always has three. || 1 white star | It breaks both rules.
+T:
+You turn the page, and there it is. Nine boxes, odd little shapes and a blank. Your brain says, "Nope."
+
+Take a breath. That puzzle is only a few small rules wearing a costume. Today you will learn how to take the costume off, one piece at a time. And you will use the same trick to choose an apartment.
+X:
+A quilter wants to make a big quilt from memory. She does not try to hold the whole thing. "Row one, the triangles point left. Row two, right. The colors go red, blue, cream." Three small rules, and 80 squares fall into place.
+K Which feature do you notice first: color, shape, size or number? | A strong answer names one and says which feature is easy to miss.
+K When have you compared two things and later found that you missed a key difference? | A strong answer names the feature that a simple grid would have shown.
+N You found one rule in a grid, and two choices still fit. What now? | *Look for a second feature that changes | Pick the one on the left, since both fit | Start over and drop the rule you found | Choose the one that looks the nicest || One rule cut the list. A second feature will settle it.
+O You named at least five features a shape can have | You used a row rule and a column rule together
+R Where in your life would a simple grid make a choice clearer?
+W how to solve shape matrix puzzles step by step
+S IES16 APS
+
+#L Patterns in daily life | Keep a simple log to find a pattern in your own week and act on it.
+V Log | A short record of what happened and when.
+V Trigger | Something that often comes just before.
+V Trend | The way something moves over a long time.
+C:
+Not all patterns come in a neat row. The ones that matter most are hidden in the mess of a normal week. Why is there never enough money by the 25th? Why does your head hurt on some days and not on others? Why does the baby cry at 6:00?
+
+You cannot see these patterns by thinking hard. Your memory keeps the loud days and drops the quiet ones. So you write it down.
+
+A good log is tiny. If it takes more than a minute, you will stop. Pick one thing to track. Write the day, the time, what happened and what came just before. That is all.
+
+Monday, 3:00. Headache. No lunch.
+Tuesday. No headache.
+Wednesday, 4:00. Headache. No lunch, long meeting.
+Thursday. No headache.
+Friday, 3:30. Headache. Skipped lunch.
+
+Now look for what repeats. On all three headache days, lunch was missed. What about the days with no headache? She ate. That second question is the one people forget. To trust a pattern, look at the days when it did not happen, too.
+
+Does this prove that a missed lunch causes the headache? Not yet. But it gives her something good to test. Next week she eats lunch every day and keeps the log. If the headaches stop, she has a strong clue.
+
+So there are four steps. Log it for a week or two. Look for what repeats. Check the days when it did not happen. Change one thing and keep logging.
+
+Change just one thing. If she eats lunch, drinks more water and goes to bed early, she may feel better but will not know why.
+D:
+Two warnings will keep you honest.
+
+First, we are very good at seeing patterns that are not there. We see faces in clouds. We see a lucky shirt. If you flip a coin ten times, you will often get three or four heads in a row. That looks like a pattern, but it is only chance. The coin does not remember. So before you trust a pattern, ask, "How many times have I seen it? Could it be luck?" Two times is a hint. Ten times is much better.
+
+Second, two things can happen together without one causing the other. Ice cream sales go up in the summer. So do sunburns. Ice cream does not cause sunburn. The sun is behind both. When you find two things that go together, ask, "Could something else cause both?" We will spend more time on this in Unit 3.
+
+Here are logs that have helped people. Money: what I spent and how I felt. A lot of people find that they shop when they are tired or sad. Sleep: when I stopped looking at my phone, when I fell asleep. Work: which hour I got the most done. Child behavior: what happened just before the crying. Car: which gas station, how many miles.
+
+Teachers and caregivers use the same idea. They write what came before, what the person did and what came after. "Before: the music got loud. Then: he covered his ears and ran. After: he sat in the hall and calmed down." After five notes like that, no one says he is "acting up." They turn the music down.
+
+If your log is about your health, take it to your doctor or nurse. It is one of the best things you can bring. They can see in one minute what would take you ten to explain. Do not use it to stop or change a medicine by yourself.
+
+A trend is a slow pattern. One day on the scale tells you little. One month of bills tells you little. Look at the line over many months. Ask which way it is heading, not where it is today.
+E:
+Marcus runs out of money before the 25th each month. He logs every dollar for two weeks. He thinks the problem is rent.
+
+The log shows something else. On days he works late, he spends about $18 on food. On other days, about $5. He works late three days a week. That is $13 more each time, three times a week: $39 a week, or about $156 in four weeks.
+
+He tests one change. On Sunday he cooks and freezes five meals. The next month, he gets to the 30th with $90 left.
+A: Pick one thing that bothers you. Start a log tonight. Write the day, the time, what happened and what came just before. Look at it after seven days.
+P Your car would not start on Monday, Thursday and Saturday. What else should you write down to find a pattern? | The weather, how long the car sat, how much gas it had and what happened on the days it did start.
+P You wore a green shirt, and your team won twice. Is it a pattern? | It could easily be luck. Two times is only a hint, and there is no clear reason why a shirt would matter.
+Q What should you look at to trust a pattern? | *Days when it happened and days when it did not | The quiet days show if the clue really matters. || Only the days when it happened | You could blame something that is there every day. || Only the worst day | One day is not a pattern. || What a friend thinks | That is not from your log.
+Q Ice cream sales and sunburns both go up in July. Why? | *Hot, sunny weather is behind both | One thing can cause two others. || Ice cream burns your skin | It does not. || Sunburns make you buy ice cream | That is not the main cause. || It is a mistake in the count | The count can be right, and the reason can still be the sun.
+Q You want to test if coffee keeps you awake. What should you change? | *Only the coffee | If you change one thing, you know what made the difference. || Coffee, bedtime and your pillow | You would not know which one helped. || Nothing, just think about it | You need a test. || Your whole diet | That is too many changes.
+T:
+"This always happens to me." How many times have you said that? Always is a big word. Is it always, or is it mostly on Thursdays when you skip lunch?
+
+You are about to become a detective in your own life. Your only tool is a scrap of paper. You may be surprised by who did it.
+X:
+A teacher has a student who falls asleep in class. She is upset with him. Then she keeps a log. It is only on Tuesdays and Fridays. She asks him, gently. His mother works nights on Mondays and Thursdays, and he stays up with his baby sister. The log did not catch a lazy boy. It found a tired brother.
+K What would you like to understand about your own week? | A strong answer names one thing that can be written down in a few seconds.
+K How could a log help you be kinder to someone? | A strong answer says it can show a cause that you could not see.
+N You notice that your knee hurt on two rainy days. What is the best next step? | *Keep a log of the weather and your knee for a month | Tell everyone that rain is bad for knees | Stop all exercise when clouds appear | Move to a place where it never rains || Two days is a hint. A month of notes, with dry days, too, will tell you more.
+O Your log takes less than a minute | You will check the days when it does not happen
+R What pattern in your life are you proud of?
+W how to keep a habit log and find patterns
+S SEP APS
+
+#L Test your rule | Try to break your own rule with new examples before you trust it.
+V Test | A try that could show that you are wrong.
+V Counterexample | One case that breaks a rule.
+V Confirm | To find something that agrees with you.
+C:
+Here is a famous kind of puzzle. I have a secret rule for three numbers. I tell you that 2, 4, 6 fits my rule. You can try other sets of three, and I will say yes or no. Then you tell me the rule.
+
+Most people try 8, 10, 12. Yes. Then 20, 22, 24. Yes. "I know it," they say. "Even numbers that go up by two." And I say no.
+
+The rule was only "numbers that get bigger." 1, 2, 3 would have worked. So would 5, 90, 400.
+
+What went wrong? They tried only sets that fit their own idea. Each yes felt like proof. But a yes to 8, 10, 12 fits a hundred rules. The try that would have helped was one they thought would fail, such as 1, 2, 3. If they had heard yes to that, they would have learned their rule was too narrow.
+
+This is one of the most important habits in the whole course. Do not only look for things that agree with you. Try to break your own idea. If it will not break, you can trust it more.
+
+A case that breaks a rule is called a counterexample. You only need one. "All birds can fly." Penguin. Done. The rule is broken. You can fix it: "Most birds can fly."
+
+Here are the steps. Say your rule in one clear sentence. Ask, "What would I see if this were wrong?" Go and look for that. If you find it, fix the rule. If you look hard and cannot find it, keep the rule for now.
+
+Notice the words "for now." Even a very good rule may break one day. That is not weakness. That is how learning works.
+D:
+Why is this so hard? Because being right feels good, and we go where it feels good. If you believe that your sister never calls, you will notice each day the phone is quiet. The three times she did call will slip by. If you think a certain food makes you sick, you will recall the bad days and forget the ten times you ate it and felt fine.
+
+Try these questions to help you break your own rule.
+
+"What would change my mind?" If the answer is "nothing," then it is not a conclusion from facts. It may be a value or a feeling. Those matter, too, but call them by their name.
+
+"Who sees it the other way, and what have they seen that I have not?"
+
+"Does it work at the edges?" Test small, large, zero and strange cases. A rule for tips works for a $20 meal. Does it work for a $2 coffee?
+
+"Does it work for someone else?" It helped you sleep. Will it help your neighbor?
+
+Good workers do this each day. A baker does not write a new recipe on the wall after one good loaf. She tries it on a damp day and in the other oven. An engineer does not only ask, "Does the bridge hold ten trucks?" She asks, "How would it fall?" Then she makes sure that it cannot.
+
+When you help a child, ask for the breaker. "You think all big things sink? Can you find one big thing that floats?" A log. A boat. Watch their eyes. They will never look at a bathtub the same way.
+
+One warning. You do not have to test everything, and you should not test things that are dangerous. "I think this wire is dead" is not a rule to test with your hand. Use the right tool and the right training.
+
+Be gentle when you test other people's ideas. "What would show us that we are wrong?" works a lot better than "Prove it."
+E:
+Nia thinks, "The bus is always late when it rains." She could just wait for rainy days and nod. She tries to break it.
+
+She logs two weeks. Rainy days: late, late, on time, late. Dry days: on time, late, on time, on time, late, on time.
+
+Late on 3 of 4 rainy days. Late on 2 of 6 dry days. So "always" is broken. A better rule is, "The bus is late more often when it rains." It is less exciting, and it is more true. On rainy days, she leaves ten minutes early.
+A: Write down one thing you believe about your job, your family or yourself that has the word "always" or "never" in it. Try to find one case that breaks it. Then fix the sentence.
+P Break this rule: "If it is expensive, it is good." | One counterexample is enough, such as a costly phone case that broke in a week.
+P Your rule is "add 2," and the list is 2, 4. What number should you ask for to test it? | Ask for the third number. If it is 6, "add 2" still works. If it is 8, your rule is broken.
+Q You think the rule is "even numbers going up by two." Which test helps the most? | *Try 1, 2, 3, which should fail | A surprise yes would show that your rule is too narrow. || Try 10, 12, 14 | It fits many rules, so a yes teaches you little. || Try 4, 6, 8 | It is the same kind of test. || Stop testing, since you are sure | Feeling sure is not a test.
+Q How many counterexamples do you need to break "All dogs bark"? | *One | One dog that does not bark breaks the word "all." || Ten | One is enough. || Half of all dogs | That would be needed to break "most." || None can break it | One can.
+Q Someone says that nothing could ever change his mind. What does that tell you? | *His belief is not based on a test he would accept | If nothing could show it is wrong, he is not checking facts. || He must be right | Being sure is not proof. || He has seen all of the facts | No one has seen them all. || You should stop talking to him | You can still talk and listen.
+T:
+Think of a time you were completely sure and completely wrong. Not a little wrong. All the way wrong. It stings, doesn't it?
+
+Here is the good part. The people who are best at thinking are wrong a lot. They just find out sooner because they go looking for it. This lesson will teach you to poke your own ideas before life does it for you.
+X:
+A young cook thinks more salt always makes food better. The head chef hands him three bowls of soup: a little salt, some salt and a lot. He makes a face at the third one. "So what's your rule now?" she asks. "Salt helps until it doesn't," he says. She writes it on the wall.
+K What belief of yours would you be afraid to test? Why? | A strong answer is honest and names what it would cost to be wrong.
+K Why is one "no" sometimes worth more than ten "yes" answers? | A strong answer says a no can break a rule, while a yes may fit many rules.
+N You believe your new route to work is faster. What is the best test? | *Time both routes on several days and look for days when the old one wins | Take the new route for a year and enjoy it | Ask a friend who has never driven either one | Time the new route once on a holiday || A fair test compares both, more than once, and looks for proof against you.
+O You found a counterexample | You fixed a sentence that had "always" or "never" in it
+R Who in your life tells you the truth when you are wrong?
+W confirmation bias explained with examples
+S SEP IES16

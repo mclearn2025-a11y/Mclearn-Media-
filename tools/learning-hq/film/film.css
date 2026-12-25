@@ -1,0 +1,10 @@
+#film{position:fixed;inset:0;z-index:9999;overflow:hidden;background:#dff0f7;color:#14304a;font-family:inherit}
+.f-wall{position:absolute;inset:0 0 150px;background:linear-gradient(#cfe8f7,#eef7ea)}.f-floor{position:absolute;left:0;right:0;bottom:0;height:172px;background:linear-gradient(#d9b382,#c49a66);border-top:8px solid #fff}
+.f-top{position:absolute;left:26px;top:18px;width:290px;display:flex;flex-direction:column;gap:6px}.f-top b{font-size:25px;color:#14304a}.f-top span{align-self:flex-start;background:#ffd36e;color:#14304a;font-weight:800;font-size:19px;border-radius:99px;padding:5px 16px}
+.f-board{position:absolute;left:336px;top:18px;width:920px;height:540px;border:14px solid #7a5230;border-radius:20px;box-shadow:0 8px 0 #5a3b21;background:#7a5230;box-sizing:border-box}
+#film .k12v-stage{border:0;box-shadow:none;width:100%;height:100%;min-height:0;max-height:none;margin:0;border-radius:8px;display:flex;align-items:center;justify-content:center;overflow:hidden;box-sizing:border-box;padding:10px 22px}
+#film .k12v-slide{width:100%;max-width:none;margin:0}#film .viz{max-height:330px}
+#film .f-tch{position:absolute;left:14px;bottom:128px;width:330px;transform:none}.f-tch svg{overflow:visible;display:block;width:100%;height:auto}
+.f-name{position:absolute;left:92px;bottom:132px;background:#14304a;color:#fff;font-weight:800;font-size:18px;border-radius:99px;padding:5px 16px}
+.f-cap{position:absolute;left:26px;right:26px;bottom:18px;height:104px;background:#fffdf5;border:4px solid #14304a;border-radius:18px;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 26px;box-sizing:border-box}.f-cap p{margin:0;font-size:30px;line-height:1.25;font-weight:600;color:#14304a}
+.f-prog{position:absolute;left:0;right:0;bottom:0;height:7px;background:#14304a33}.f-prog i{display:block;height:100%;background:#c8562c}

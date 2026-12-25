@@ -1,0 +1,140 @@
+# Hand-chosen pictures for every kindergarten and grade 1 video line that is not a math model.
+# course/skill#slide | picture=label ; picture=label ...   A picture is an emoji, or "text in quotes" for a letter or word tile.
+# Each picture appears when its label (or the word after @) is spoken. > puts an arrow before a picture. x marks a wrong or "not" example.
+K-ela/ek_letters#1 | "A"=uppercase ; "a"=lowercase
+K-ela/ek_letters#2 | "C c"=look alike @C ; "S s"=look alike @S ; "A a"=different @A ; "G g"=different @G
+K-ela/ek_letters#3 | "b"=b ; "d"=d ; "p"=p ; "q"=q
+K-ela/ek_letters#4 | "B"=uppercase @form ; >"b"=lowercase @is ; "g"=lowercase @uppercase ; >"G"=uppercase @G
+K-ela/ek_begin#1 | 👄=Say it slowly @slowly ; 👂=Listen @listen ; "1st"=first sound @first
+K-ela/ek_begin#2 | ⚽=ball ; 🦇=bat ; 🚌=bus
+K-ela/ek_begin#3 | ☀️=sun ; 🧦=sock ; "s"=same sound @same
+K-ela/ek_rhyme#1 | 🐱=cat ; 🎩=hat ; 🦇=bat ; "-at"=same end @end
+K-ela/ek_rhyme#2 | 🐛=bug ; 🧶=rug ; 🤗=hug ; x👜=bag
+K-ela/ek_sight#1 | "the"=the @the" ; "and"=and @and" ; "said"=said
+K-ela/ek_sight#2 | 👀=know on sight @know
+K-ela/ek_sight#3 | 👂=Listen ; >🔎=find it @find
+K-ela/ek_sight#4 | 🐶=The dog can run @dog ; "the"=sight word @the ; "can"=sight word @can.
+K-ela/ek_syll#1 | 🐯=ti-ger @ti ; 👏=clap 1 @has ; 👏=clap 2 @claps
+K-ela/ek_syll#2 | 🍌=ba-na-na @Ba ; 👏=1 @Ba ; 👏=2 @na ; 👏=3 @has
+K-ela/ek_syll#3 | 🐘=el-e-phant @el ; 👏=1 @el ; 👏=2 @phant ; 👏=3 @3
+K-ela/ek_cvc#1 | "c"=consonant ; "a"=vowel ; "t"=consonant @t. ; >🐱=cat @t.
+K-ela/ek_cvc#2 | 🐱=cat ; 🛏️=cot ; ✂️=cut
+K-ela/ek_cvc#3 | "p"=/p/ @p ; "i"=/i/ @i ; "g"=/g/ @g ; >🐷=pig
+K-ela/ek_listen#1 | 🧒=who ; 🏡=where ; "1"=first ; "2"=next ; "3"=last
+K-ela/ek_listen#2 | 🙋=ask questions @Asking ; >🧠=remember
+K-ela/ek_listen#3 | 🧒=Who? @Who ; 🏡=Where? @Where ; 🎬=What happened? @What
+K-soc/ok_rules#1 | 🏠=home ; 🏫=school ; 🏙️=town ; 🤝=get along
+K-soc/ok_rules#2 | 🔁=takes turns @turns ; 🗣️=tells the truth @truth ; 🤝=helps others @helps ; 🧹=takes care @care
+K-soc/ok_rules#3 | 🧍=wait @Waiting ; 🧍🏽=in line @line ; 🛝=slide ; 👍=safe
+K-soc/ok_rules#6 | 📜=three family rules @poster ; 🖍️=draw why @Draw
+K-soc/ok_family#1 | 👨‍👩‍👧‍👦=many sizes @Families ; 👵🏽=grandparents @many ; 👩‍👦=and shapes @shapes
+K-soc/ok_family#2 | 🍎=food ; 💧=water ; 👕=clothing ; 🏠=shelter ; 🧸=toys ; 🎮=games
+K-soc/ok_family#3 | 🍎=need @Food ; 🧸=want @toy
+K-soc/ok_family#6 | ✂️=cut or draw @Cut ; >🍎=needs ; 🧸=wants
+K-soc/ok_map#1 | 🗺️=map ; 🌍=globe
+K-soc/ok_map#2 | 🟦=water ; 🟩=land @green ; 🟫=land @brown ; 🧭=find our way @find
+K-soc/ok_map#3 | 🗺️=map ; 🪑=desks ; 🚪=door
+K-soc/ok_map#6 | 🐦=from above @above ; 🛏️=bed @bed, ; 🚪=door ; 🪟=window
+K-soc/ok_symbols#1 | 🇺🇸=our country @country
+K-soc/ok_symbols#2 | 🇺🇸=American flag @flag ; "50"=stars @50 ; "13"=stripes @13
+K-soc/ok_symbols#3 | 🦅=bald eagle @eagle ; 🗽=Statue of Liberty @Statue
+K-soc/ok_symbols#4 | ✋=Pledge @Pledge ; >🇺🇸=flag
+K-soc/ok_symbols#7 | 🖍️=draw @Draw ; 🇺🇸=flag ; "13"=stripes @13
+K-soc/ok_helpers#1 | 🏠=live ; 💼=work ; 🛝=play
+K-soc/ok_helpers#2 | 🧑‍🚒=firefighter @firefighters ; 🧑🏾‍⚕️=doctor @doctors ; 👩🏽‍🏫=teacher @teachers ; 🧑‍🌾=farmer @farmers ; 📬=mail carrier @mail
+K-soc/ok_helpers#3 | 📦=goods ; 🤲=services
+K-soc/ok_helpers#4 | 🧑🏽‍🍳=baker ; >🍞=bread: a good @bread ; 💈=barber ; >✂️=haircut: a service @cuts
+K-soc/ok_helpers#7 | 🧑🏾=grown-up ; ❓=ask @Ask ; 🖍️=draw @Draw
+K-sci/sk_push#1 | 🧑‍🦽=push: away @push ; 🪢=pull: toward @pull
+K-sci/sk_push#2 | 👋=small push @push ; ⚽=slow @move ; 💪=bigger push @faster ; 💨=faster and farther @farther
+K-sci/sk_push#3 | 🛑=stop ; ↩️=change direction @change
+K-sci/sk_push#4 | 🦶=kick @Kicking ; >⚽=push @push ; 🗄️=drawer ; >🫳=pull @pull
+K-sci/sk_push#7 | ⚽=roll a ball @Roll ; 📏=how far? @farther ; 🧸=pull a toy @Pull ; ↩️=make it turn @turn
+K-sci/sk_sun#1 | ☀️=sunlight ; >🏖️=sand ; 🪨=rocks ; 💧=water ; 🌬️=air
+K-sci/sk_sun#2 | ☀️=sunlight ; >⛱️=shade: cooler @shade
+K-sci/sk_sun#3 | ☀️=in the sun: warm @sun ; 🌳=in the shade: cool @shade
+K-sci/sk_sun#6 | 🥤=cup in the sun @sun ; ☀️=sun ; 🥤=cup in the shade @shade ; 🌳=shade ; ✋=which is warmer? @Which
+K-sci/sk_needs#1 | 🐕=animals ; 🍖=food ; 💧=water ; 🌬️=air ; 🌱=plants ; ☀️=light
+K-sci/sk_needs#2 | 🐟=water @Living ; 🐻=forest @places ; 🐪=desert @need
+K-sci/sk_needs#3 | 🐟=fish ; >💧=water ; 🌻=sunflower ; >☀️=sunlight
+K-sci/sk_needs#6 | 🌱=plant two @Plant ; 💧=water both @Water ; 🌑=dark closet @dark ; 🪟=window
+K-sci/sk_weather#1 | ☀️=sunny ; ☁️=cloudy ; 🌧️=rainy ; ❄️=snowy ; 🌬️=windy
+K-sci/sk_weather#2 | 👀=watch ; 📅=each day @day ; 🔁=patterns
+K-sci/sk_weather#3 | ⛄=winter ; ☀️=summer
+K-sci/sk_weather#6 | 📅=a week @week ; ☀️=sun ; ☁️=cloud ; 🌧️=rain ; ❄️=snow
+K-sci/sk_earth#1 | 🏞️=land ; 💧=water ; 🌬️=air
+K-sci/sk_earth#2 | ⬇️=use less @less ; 🫙=reuse @reusing ; ♻️=recycle @recycling
+K-sci/sk_earth#3 | 🚰=refill it @refillable ; >♻️=less trash @less
+K-sci/sk_earth#6 | ♻️=recycle ; 🫙=reuse ; 🗑️=trash @trash"
+1-ela/e1_silente#1 | 🧢=cap ; "+ e"=silent e @silent ; >🦸=cape
+1-ela/e1_silente#2 | "e"=no sound of its own @makes ; 🤫=silent @sound
+1-ela/e1_silente#3 | "kit"=kit ; "+ e"=e @e ; >🪁=kite ; "hop"=hop ; >🤞=hope
+1-ela/e1_digraph#1 | 🚢=sh: ship @ship ; 🪑=ch: chair @chair ; 👍=th: thumb @thumb ; 🐋=wh: whale @whale
+1-ela/e1_digraph#2 | 🧀=ch: cheese @cheese ; 🐚=sh: shell @shell
+1-ela/e1_sight#1 | "could"=could ; "were"=were ; "when"=when ; "once"=once ; "know"=know
+1-ela/e1_sight#2 | 📖=practice @Practice ; >⭐=read each one @read
+1-ela/e1_sight#3 | 🏰=Once upon a time @Once
+1-ela/e1_nounverb#1 | 👧🏽=girl ; 🏞️=park ; ⚽=ball ; 🏃=run ; 🍽️=eat ; 🤸=jump
+1-ela/e1_nounverb#2 | 🤸=Can you DO it? @DO ; >"verb"=verb
+1-ela/e1_nounverb#3 | 🐦=bird: noun @bird ; 🎵=sings: verb @sings
+1-ela/e1_caps#1 | "The"=start @Start ; "I"=I @I, ; "Sam"=people @people ; "Texas"=places @places ; "Monday"=days @days
+1-ela/e1_caps#2 | "."=telling @telling ; "?"=question
+1-ela/e1_caps#3 | "!"=strong feeling @strong
+1-ela/e1_caps#4 | "Monday"=day @Monday ; "Sam"=name @Sam ; "I"=I @I ; 🦁=zoo
+1-ela/e1_plural#1 | 🐱=cat ; >🐱🐱=cats
+1-ela/e1_plural#2 | 📦=box ; >📦📦=boxes ; 🍽️=dish ; >🍽️🍽️=dishes
+1-ela/e1_plural#3 | 🦊=one fox @fox, ; >🦊🦊=two foxes @foxes ; 🥤=one cup @cup, ; >🥤🥤=two cups @cups
+1-ela/e1_read#1 | 📖=read ; 🔙=look back @back ; 🔎=find the answer @find
+1-ela/e1_read#2 | ❓=Where? @Where ; >🏖️=a place word @place
+1-sci/s1_sound#1 | 🥁=sound @Sound ; 〰️=vibrates ; ↔️=back and forth @back
+1-sci/s1_sound#2 | 🎸=guitar string @guitar ; 〰️=vibrates ; >🔊=sound @make
+1-sci/s1_sound#3 | ✋=touch your throat @Touch ; 🎵=hum ; 〰️=feel it vibrate @feel
+1-sci/s1_sound#6 | 📦=box and rubber band @box ; 🥁=drum ; 🍚=rice @tap
+1-sci/s1_light#1 | 💡=light: we see @light ; ⬛=dark: we cannot see @darkness
+1-sci/s1_light#2 | 🪟=lets light through @glass ; 📄=a little @wax ; 🪵=blocks light @wood
+1-sci/s1_light#3 | 🔦=flashlight ; >👀=see
+1-sci/s1_light#6 | 🔦=flashlight ; 🧴=clear plastic @plastic ; 📄=wax paper @wax ; 📕=book ; 👥=shadow
+1-sci/s1_parts#1 | 🌱=plants ; 🦁=animals ; 🥕=roots ; >💧=water
+1-sci/s1_parts#2 | 🍃=leaves ; ☀️=sunlight ; >🍽️=food @sunlight
+1-sci/s1_parts#3 | 🦅=moving: wings @wings ; 🐟=moving: fins @fins ; 🦷=eating: teeth @teeth ; 🐢=safe: shell @shells ; 🦔=safe: spines @spines
+1-sci/s1_parts#4 | 🐢=shell protects @shell ; 🐦=wings help it fly @wings
+1-sci/s1_parts#7 | 🔎=look close @Look ; 🍃=leaf ; 🥕=root ; 🌸=flower
+1-sci/s1_young#1 | 🌳=parent @parents ; 🌱=young plant @exactly ; 🐔=parent @not ; 🐥=young @same
+1-sci/s1_young#2 | 🐕=dog ; 🐶=puppy @smaller ; 🐈=cat @Kittens ; 🐈‍⬛=another color @colors
+1-sci/s1_young#3 | 🦆=mother ; 🐥=duckling
+1-sci/s1_young#6 | 📷=photos ; 👨‍👩‍👧=alike? @alike ; 🔀=different? @different
+1-sci/s1_sky#1 | 🌅=rises in the east @east ; >☀️=day @every ; >🌇=sets in the west @west
+1-sci/s1_sky#2 | 🌑=new moon @moon ; >🌓=half @shape ; >🌕=full @change ; >🌗=half @month
+1-sci/s1_sky#3 | 🌃=stars at night @night ; ☀️=closest star @closest ; 🏙️=day: stars hidden @hides
+1-sci/s1_sky#4 | 🌅=morning: low @morning ; >☀️=noon: high @noon
+1-sci/s1_sky#7 | 🌙=look @moon ; 🖍️=draw ; 📅=a month @month
+1-sci/s1_seasons#1 | ☀️=daylight ; 🔁=changes ; 📅=through the year @year
+1-sci/s1_seasons#2 | 🏖️=summer: long days @summer ; ⛄=winter: short days @winter
+1-sci/s1_seasons#3 | 🌇=summer 8 p.m.: light @8 ; 🌃=winter 5 p.m.: dark @5
+1-sci/s1_seasons#6 | 🌆=when is it dark? @dark ; 📝=write it down @week ; 📅=a month @month
+1-soc/o1_past#1 | 🕰️=past ; >🏙️=today
+1-soc/o1_past#2 | 🐎=horse and wagon @horse ; 🔥=cooked over fires @fires ; x💡=no electricity @electricity ; x🚗=no cars @cars ; x📱=no phones @phones
+1-soc/o1_past#3 | 📷=old photos @photos ; 🏺=objects ; 📖=stories
+1-soc/o1_past#4 | 🕰️=long ago: slates @slates ; >📝=today: paper @paper ; 📱=today: tablets @tablets
+1-soc/o1_past#7 | 👵🏽=ask @Ask ; 🏫=school ; "then"=then @then ; "now"=now
+1-soc/o1_directions#1 | ⬆️=north ; ⬇️=south ; ➡️=east ; ⬅️=west
+1-soc/o1_directions#2 | 🧭=compass rose @compass ; 🗝️=map key @key
+1-soc/o1_directions#3 | 🗺️=map @maps ; ⬆️=north at the top @north
+1-soc/o1_directions#6 | 🌅=east @east ; ⬅️=north: your left @north ; ➡️=south: your right @south ; 🔙=west: behind you @west
+1-soc/o1_goods#1 | 🧸=goods: make @make ; 🍎=goods: grow @grow ; 💇=services @Services
+1-soc/o1_goods#2 | 💵=money ; >🛒=goods ; 💇=services ; 🤔=make choices @choices
+1-soc/o1_goods#3 | 🍎=apples: goods @Apples ; 🚌=bus ride: service @bus
+1-soc/o1_goods#6 | 🏷️=prices ; 🪙=play coins @coins ; "10¢"=10 cents @10
+1-soc/o1_leaders#1 | 👥=group @groups ; 🏙️=mayor: town or city @mayor
+1-soc/o1_leaders#2 | 🗺️=governor: state @governor ; 🇺🇸=President: country @President
+1-soc/o1_leaders#3 | 🧑🏽=citizens ; >🗳️=vote ; >🧑🏾‍💼=leaders
+1-soc/o1_leaders#4 | 🏫=your class @class ; 🗳️=vote ; >🐹=class pet @pet
+1-soc/o1_leaders#7 | 🗳️=vote ; 🍝=dinner ; 🎲=game ; 🔢=count @Count
+1-soc/o1_holidays#1 | 📅=holidays ; 🎆=July 4 @July ; 🎂=nation's birthday @birthday
+1-soc/o1_holidays#2 | ✊🏾=worked for equal rights @worked ; ⚖️=equal rights @rights
+1-soc/o1_holidays#3 | 🇺🇸=presidents @presidents
+1-soc/o1_holidays#4 | "July 4"=July 4 @July ; >🎆=fireworks
+1-soc/o1_holidays#7 | 📅=calendar ; "3"=three holidays @three ; 📝=who or what? @Write
+spell#1 | 👂=hear the word @Hear ; 👄=say it slowly @slowly ; 👂=every sound @every
+spell#2 | 👀=look ; >🫣=cover ; >✏️=write ; >✅=check
+spell#3 | ✏️=spell each word @spell ; ✅=pick the right one @pick

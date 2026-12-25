@@ -17,7 +17,8 @@ const [out, shard = 0, shards = 1] = process.argv.slice(2);
         if (!document.querySelector('#main .teachme') || !document.querySelector('#main .vc-pane')) return 0; const v = window.voiceScript(); return v && v.i === i && v.slug === s ? v : c.lessons[i] && c.lessons[i].lang === 'es' ? 'skip' : 0; }, [slug, i], {timeout:20000}).then(h => h.jsonValue(), () => 'fail');
       if (r === 'end') break; if (r === 'fail') { console.error('FAIL', slug, i); if (i > 60) break; process.exitCode = 1; continue; } if (r !== 'skip') res[slug][i] = r.say;
     }
-    console.error(slug, Object.keys(res[slug]).length);
+    const Q = await p.evaluate(s => window.questionScript && window.questionScript(s), slug); if (Q && Object.keys(Q).length) res['q-' + slug] = Q; // questions, answers and reasons, 5 questions to a pack
+    console.error(slug, Object.keys(res[slug]).length, 'lessons,', Object.keys(Q || {}).length, 'question packs');
   }
   if (+shard === 0) { const K = await p.evaluate(() => k12Script()); for (const c in K) res[c] = Object.fromEntries(K[c].entries()); console.error('k12', Object.keys(K).length); }
   if (+shard === 0) { await p.goto('http://localhost:8799/kids/index.html'); await p.waitForFunction(() => window.kidsScript); res.kids = Object.fromEntries((await p.evaluate(() => kidsScript())).entries()); console.error('kids', Object.keys(res.kids).length); }

@@ -42,6 +42,7 @@ function k12vSlides(c, sk){
   if (sk.act) S.push({kind:'act', emo:'🧪', head:'Try it at home', big:k12Plain(sk.act), small:'Do it with an adult nearby.', say:'Try it at home, with an adult nearby. ' + k12Speak(sk.act)});
   S.push({kind:'end', emo:'🌟', big:'Now you try!', small:'Start practice when you are ready.', say:'Great watching! Now you try. Press Start practice when you are ready.'});
   S.forEach(s => { s.say = k12Speak(s.say); if (/^(learn|ex|act)$/.test(s.kind)) s.story = 1; });
+  S.forEach((s, i) => { const B = s.story && boardFor(c.cid, sk, i); if (B) s.board = B; });
   return S;
 }
 function k12vSecs(S){ return Math.round(S.reduce((t, s) => t + (s.sayParts ? s.sayParts.join('  ') : s.say).length / 14 + 1.2 + (s.think || 0), 0)); }
@@ -50,7 +51,7 @@ function k12vSlideHTML(s, i, n){
   return `<div class="k12v-slide k12v-${s.kind}" data-i="${i}">
     ${s.emo && !s.story ? `<div class="k12v-emo" aria-hidden="true">${s.emo}</div>` : ''}
     ${s.head ? `<p class="k12v-head">${esc(s.head)}</p>` : ''}
-    ${s.story ? storySVG([s.say], {max:4, also:s.big, icon:s.emo}) : ''}${s.viz ? vizSVG(s.viz, s.n, s.big || s.parts[0]) : ''}${s.parts && !s.list ? `<p class="k12v-line">${mhH(s.parts[0])}</p>` : ''}${s.list ? `<ol class="k12v-list">${s.list.map(x => `<li>${mhH(x)}</li>`).join('')}</ol>` : ''}
+    ${s.board ? boardSVG(s.say, s.board) : s.story ? storySVG([s.say], {max:4, also:s.big, icon:s.emo}) : ''}${s.viz ? vizSVG(s.viz, s.n, s.big || s.parts[0]) : ''}${s.parts && !s.list ? `<p class="k12v-line">${mhH(s.parts[0])}</p>` : ''}${s.list ? `<ol class="k12v-list">${s.list.map(x => `<li>${mhH(x)}</li>`).join('')}</ol>` : ''}
     ${s.pic ? `<div class="k12v-pic">${s.pic}</div>` : ''}
     ${s.big ? `<p class="k12v-big">${s.viz || s.kind === 'learn' ? mhH(k12vTidy(s.big)) : esc(k12vTidy(s.big))}</p>` : ''}${s.letters ? `<p class="k12v-letters">${esc(s.letters)}</p>` : ''}${ch}
     ${s.small ? `<p class="k12v-small">${esc(s.small)}</p>` : ''}

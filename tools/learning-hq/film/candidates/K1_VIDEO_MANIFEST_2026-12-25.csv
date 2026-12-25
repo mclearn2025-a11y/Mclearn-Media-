@@ -1,0 +1,63 @@
+file,title,grade,seconds,bytes,scenes,captions,peak dB,sha256,technical checks
+Grade_1_Math_01_Add_within_20.mp4,Add within 20,1,92.2,3095259,24,24,-0.9,86b397836fc4df62b551002cbdfc064f45f262c23a2acce039b42bb18c2ee5cc,PASS
+Grade_1_Math_02_Subtract_within_20.mp4,Subtract within 20,1,100.0,3294402,25,25,-0.9,1970f5bc975210b4c48d4a7b68e545736212c97f42683594d9ec098e2d8cf0c8,PASS
+Grade_1_Math_03_Find_the_missing_number.mp4,Find the missing number,1,94.4,3260972,23,23,-0.9,ad3b96f4bb177f398878ff36883dca788d572b8a97d34c86e3d240cd55a47576,PASS
+Grade_1_Math_04_Tens_and_ones.mp4,Tens and ones,1,87.8,3003309,20,20,-0.9,fee707428e82def72d0564758d7de037d51eb5bb983e8b253ed57f42f52c21d5,PASS
+Grade_1_Math_05_Compare_two_digit_numbers.mp4,Compare two-digit numbers,1,95.4,3150302,24,24,-0.9,e062b0773c841f4313815198408e2b7980a5772c8fd68b3392263e7d798594e7,PASS
+Grade_1_Math_06_10_more_and_10_less.mp4,10 more and 10 less,1,99.2,3297650,24,24,-0.9,4cca3c644e1ed3d1e59fc32f66c591ca80e9e3598dbf3873867ab484a2d9d54e,PASS
+Grade_1_Math_07_Add_tens_and_ones_within_100.mp4,Add tens and ones within 100,1,91.2,2880026,24,24,-0.9,06c6bcf5b1b26fec7be52b42f34ce66a94f41c22fc113672ab23a91d9e1a24c9,PASS
+Grade_1_Math_08_Tell_time_to_the_hour_and_half_hour.mp4,Tell time to the hour and half hour,1,99.4,3483025,23,23,-0.9,6565a2c54c592330f412c6949d62d0a98c1749963298b776da160765e732290a,PASS
+Grade_1_Math_09_Word_problems_within_20.mp4,Word problems within 20,1,100.0,3591994,24,24,-1.0,2f41b5f394d4da9744f4f9635274ef97db879ce0e7f7a79eee1ebc04f8f4b0f7,PASS
+Grade_1_Reading_01_Short_and_long_vowels_silent_e.mp4,Short and long vowels (silent e),1,50.1,2068204,8,8,-1.0,67361513f2a2d1d2e509b85a3850fc27f10e2f5313bd6a953ec7b70cb75bb479,PASS
+Grade_1_Reading_02_Letter_teams_sh_ch_th_wh.mp4,"Letter teams: sh, ch, th, wh",1,46.5,1833698,7,7,-1.1,d62f626c643a5a65dacba9c24074d1435bd69bd617528e2147104db2ef3daacc,PASS
+Grade_1_Reading_03_Sight_words_first_grade.mp4,Sight words (first grade),1,29.0,1247857,6,6,-1.0,99e398371336b68301a95df9ffc4899c10bc48efd97e3495a92af7a50714bde2,PASS
+Grade_1_Reading_04_Nouns_and_verbs.mp4,Nouns and verbs,1,49.1,1968363,8,8,-1.2,156f1b8acc5d876afdabfe17ddb1bdea8833ba070d718cb7886549dbf947d9da,PASS
+Grade_1_Reading_05_Capital_letters_and_end_marks.mp4,Capital letters and end marks,1,57.5,2446314,9,9,-1.3,e19de4a2d6925cdf8186609ee7d3d43cef7b33a0c19f1654aa499303eff137a3,PASS
+Grade_1_Reading_06_Plurals_with_s_and_es.mp4,Plurals with -s and -es,1,48.4,1976620,8,8,-1.3,3308aa0bf753e8f7ddbd23ef95c5642dc5c9da45e6bbf62b655c8951408f2363,PASS
+Grade_1_Reading_07_Read_and_answer.mp4,Read and answer,1,25.9,1136307,5,5,-1.1,ca3fced30c28983ce518d58e8291aa5529afd0a1ad45d1fbfafbd5d58e18f288,PASS
+Grade_1_Science_01_Sound_and_vibrations.mp4,Sound and vibrations,1,58.7,2616476,9,9,-1.3,55b79155915fcf60b915ec8933f131ce4426e1524a0f7c0bf5007dd0c8b6996c,PASS
+Grade_1_Science_02_Light_helps_us_see.mp4,Light helps us see,1,61.1,2698548,9,9,-0.9,dd0d55d7b88527688176e382afff5a2e25d27b4e7d5e751607648a45191021ea,PASS
+Grade_1_Science_03_Plant_and_animal_parts.mp4,Plant and animal parts,1,60.5,2616869,10,10,-0.9,ee0049b1e62b09bd353492b0333a9be8f9449f322740289e2ac533a66959d45c,PASS
+Grade_1_Science_04_Babies_and_parents.mp4,Babies and parents,1,58.2,2457655,9,9,-1.3,5b96a237df5d12d85c7879fafca924ad5931bf664a84c42c1f926afcf3b8c454,PASS
+Grade_1_Science_05_Sun_moon_and_stars.mp4,"Sun, moon and stars",1,60.2,2664815,10,10,-1.4,202bce3691d531c6cf9e58034292d4788edd1e5377af73db572e3986c7ffad38,PASS
+Grade_1_Science_06_Daylight_and_seasons.mp4,Daylight and seasons,1,54.3,2319907,9,9,-1.2,837dafe15b51304f7bd1a7fccd9633d7ff7e4fb42598dce8b61397d490005b69,PASS
+Grade_1_Social_Studies_01_Then_and_now.mp4,Then and now,1,63.1,2796842,10,10,-1.3,98c879efaa8544ec4e1c2ec7302155b419589596a7152eb3609343c7f0833fec,PASS
+Grade_1_Social_Studies_02_Directions_and_map_keys.mp4,Directions and map keys,1,55.1,2318102,9,9,-1.3,c8c74cc2cf16678400a4246027ba26db56f1022ec828bc77e6d310d91ef528c6,PASS
+Grade_1_Social_Studies_03_Goods_services_and_money.mp4,"Goods, services and money",1,61.3,2817039,9,9,-1.2,291d3e6e149ff663eb8de9d31858c9ae0d09130b082bc4810c1ff885a7a9915d,PASS
+Grade_1_Social_Studies_04_Leaders_and_voting.mp4,Leaders and voting,1,56.9,2546577,10,10,-1.4,f1d3b01f51f5629354b5e66310b937d04bf508cbd9d92d823d763bced3f97584,PASS
+Grade_1_Social_Studies_05_Holidays_and_heroes.mp4,Holidays and heroes,1,63.5,2835135,10,10,-1.1,afdda895dcdc1085d2e061bafd5398b7f939656d3581951b4a4bae48ac899304,PASS
+Grade_1_Spelling_01_List_1_cake_bike_home_rope_cute.mp4,"List 1: cake, bike, home, rope, cute",1,54.5,2224256,11,11,-1.4,71bf00f99c12b5cef9769c0a53f018c8aaa0de06d6f32f664409afdf0161b8ab,PASS
+Grade_1_Spelling_02_List_2_ship_fish_chin_that_when.mp4,"List 2: ship, fish, chin, that, when",1,54.0,2152965,11,11,-1.1,3939958999a79e568c64e7a8ff5336d384091c6e631a792b27162dcda645b0fd,PASS
+Grade_1_Spelling_03_List_3_frog_stop_clap_nest_jump.mp4,"List 3: frog, stop, clap, nest, jump",1,56.0,2285336,11,11,-1.0,13cb1d96071300c758dd6e3768342654b0e5f8b92b9a8f509bb45b76f9531b38,PASS
+Grade_1_Spelling_04_List_4_tree_rain_boat_play_green.mp4,"List 4: tree, rain, boat, play, green",1,55.4,2244681,11,11,-1.4,46b254343279d2f8da612a0c9db7be96569e6eb06121841a8738116cce8f47dc,PASS
+Grade_1_Spelling_05_List_5_said_were_they_what_come.mp4,"List 5: said, were, they, what, come",1,54.2,2209025,11,11,-1.3,8b37b48d6bbf7fc9774b4e5adcf82407336a2863c871ade874b65026bd8c2906,PASS
+Kindergarten_Math_01_Count_objects_to_20.mp4,Count objects to 20,K,86.9,3004698,24,24,-0.9,496d5a20dcd87f108d6c1a7e674520dfe77a032cf8f7a168998e49f93ff5f209,PASS
+Kindergarten_Math_02_Numbers_in_order.mp4,Numbers in order,K,83.0,2763253,24,24,-0.9,cc44be6441162d77b01cceb3041c0b2f4bbe00d18494c8fb1dc542af3a31cb0d,PASS
+Kindergarten_Math_03_Compare_numbers.mp4,Compare numbers,K,86.7,2943636,24,24,-0.9,7b13477d59d6d7c0229cb2150b1ae451dd1ebac80ec432fc09a51354f1b09053,PASS
+Kindergarten_Math_04_Add_within_10.mp4,Add within 10,K,85.8,2908664,24,24,-0.9,59133499f00442c228175a4e87b85f4f89ec77acd198738f144cddf2c13c5f64,PASS
+Kindergarten_Math_05_Subtract_within_10.mp4,Subtract within 10,K,86.1,2989301,23,23,-0.9,5cbbe5a0f0c723c7765b58be9d8d0bf030cc559845283cba91bfcaeea662708f,PASS
+Kindergarten_Math_06_Make_10.mp4,Make 10,K,84.3,2824985,23,23,-0.7,f340886904bebd7c09de1ae177200bfed1c833addec3bc7fb4ea3b48b95c1b20,PASS
+Kindergarten_Math_07_Teen_numbers_10_and_some_more.mp4,Teen numbers: 10 and some more,K,84.0,2870566,22,22,-1.0,a103049de5cba87b272b7e267c715015dd2db3a526340ac1c4e0c057ec222abd,PASS
+Kindergarten_Math_08_Shapes.mp4,Shapes,K,88.6,3078132,23,23,-0.8,5641691ec2ae9ee216d63da62b24874633595716eea90b375510646ace44eddc,PASS
+Kindergarten_Reading_01_Uppercase_and_lowercase_letters.mp4,Uppercase and lowercase letters,K,53.6,2303225,9,9,-1.4,e5d246f3f0b870247974d9195e2297f085f6fa48ac0242a9f54b1b6e260fae73,PASS
+Kindergarten_Reading_02_Beginning_sounds.mp4,Beginning sounds,K,45.2,1864158,8,8,-1.3,c364da29a8ad330e386456369f29c2d30f9831e75147762b574db4995d851fc7,PASS
+Kindergarten_Reading_03_Rhyming_words.mp4,Rhyming words,K,43.8,1786142,7,7,-1.3,e40589d99d484e5a4ac159f395b368ea7183ba524557d0193f9bc559be013173,PASS
+Kindergarten_Reading_04_Sight_words_pre_primer.mp4,Sight words (pre-primer),K,31.5,1363785,7,7,-1.4,50990c9529a2a02392736671a1659fe7c346367c2e488f5f702fced0656d00fa,PASS
+Kindergarten_Reading_05_Count_syllables.mp4,Count syllables,K,44.5,1840227,8,8,-1.3,cf253905fc451bcb82cad2756bdd1bc42ce41c822bb6f25ab9cbc77faaa611f8,PASS
+Kindergarten_Reading_06_Read_short_words.mp4,Read short words,K,44.7,1779593,8,8,-1.5,263d188eea9e1305ccd2a6ef0a1dbf98b7c9271bc42537e745b6d0892f3c13e9,PASS
+Kindergarten_Reading_07_Listen_to_a_story.mp4,Listen to a story,K,28.1,1213023,6,6,-1.1,c9d25d91566e55099824f55fdc5262c17d0eea00b097e060abbf3a0cf32ecf06,PASS
+Kindergarten_Science_01_Pushes_and_pulls.mp4,Pushes and pulls,K,61.0,2654957,10,10,-1.3,ef5061749be6c86f944984c0af1fdbbb17b4e5d81bcfb136b722e271d977f00c,PASS
+Kindergarten_Science_02_Sunlight_warms_the_Earth.mp4,Sunlight warms the Earth,K,60.0,2550356,9,9,-1.3,b4f3ac58dcd8483a6646f3aab06e6338f02e92766d53725df71864eb27def2e3,PASS
+Kindergarten_Science_03_What_living_things_need.mp4,What living things need,K,60.9,2674936,9,9,-1.5,ff4c09c1848a92e1867405cff93cce7a825580b8130716b75339e47843b00e74,PASS
+Kindergarten_Science_04_Weather.mp4,Weather,K,59.6,2536408,9,9,-1.1,0bdf63bd04e00ca4df631cdebd4f64660bbbcb8d9a754fdcba29bef852dbc413,PASS
+Kindergarten_Science_05_Taking_care_of_Earth.mp4,Taking care of Earth,K,60.5,2581036,9,9,-1.5,83f9423d745b8d6615e339f9b1bd2fdbac466f11435adcae997952ec8466d8c3,PASS
+Kindergarten_Social_Studies_01_Rules_and_being_a_good_citizen.mp4,Rules and being a good citizen,K,61.8,2769099,9,9,-1.2,747c78a2c83725ae6703f65156a51134563550f793d95aa4247cbd83464c9512,PASS
+Kindergarten_Social_Studies_02_Families_and_needs.mp4,Families and needs,K,54.1,2290384,9,9,-1.1,792e4c4cbd94022489fa5ff07bb0813b29fdf76c6b32d4637ca0d7d861c5c93b,PASS
+Kindergarten_Social_Studies_03_Maps_and_globes.mp4,Maps and globes,K,55.1,2367801,9,9,-1.2,5cf771bdb77b84dfc2e611701b2bef376934392d0daa8eeaea0a9eb7b9d09514,PASS
+Kindergarten_Social_Studies_04_American_symbols.mp4,American symbols,K,63.3,2843960,10,10,-1.4,bc8c2cf62075346436002de3bbb2b5d39bf0a30a079a3b742ab7c838cbdb866a,PASS
+Kindergarten_Social_Studies_05_Community_helpers_and_jobs.mp4,Community helpers and jobs,K,62.3,2797685,10,10,-1.3,7d3df5da6121c6414f853d1b1f16cfa7b5cdcd862a1f7eb177e5626df0c4194a,PASS
+Kindergarten_Spelling_01_List_1_cat_dog_sun_hat_bed.mp4,"List 1: cat, dog, sun, hat, bed",K,52.1,2146199,11,11,-1.3,390db7cf084f5ad0c7a6224365901d3646a3bf870cd60082be99147b84da276a,PASS
+Kindergarten_Spelling_02_List_2_pig_red_big_cup_map.mp4,"List 2: pig, red, big, cup, map",K,53.2,2179494,11,11,-1.2,ac9b0e914c769e99311860bdb762ed19e076f05359f250158d391679a295d684,PASS
+Kindergarten_Spelling_03_List_3_run_bug_hen_box_fan.mp4,"List 3: run, bug, hen, box, fan",K,53.0,2188069,11,11,-1.1,fe7fd5c4cdee62a2b54be37f19f438c239ef99da99e047621cffcd6426d3a307,PASS
+Kindergarten_Spelling_04_List_4_ten_bus_fox_van_net.mp4,"List 4: ten, bus, fox, van, net",K,53.5,2197596,11,11,-1.1,69431b0ab9245cea6fd4a0b29a3919d740e564abf38ceed281e0cfbb1a1f0e59,PASS
+Kindergarten_Spelling_05_List_5_the_and_see_is_can.mp4,"List 5: the, and, see, is, can",K,50.1,2004757,11,11,-1.2,f862b5dec3ae6efcfe45bb19f6ded8420a3f3dcb1a811952256bfd911dad7095,PASS

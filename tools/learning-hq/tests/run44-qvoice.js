@@ -1,0 +1,18 @@
+// Questions in the natural voice: the right clips play in the right order in lessons, practice and mastery checks. Needs PACKS=<folder> to test real recordings.
+let pw; try { pw = require('playwright'); } catch (_) { pw = require(process.env.PW || '/opt/npm-tools/node_modules/playwright'); }
+let bad = 0, n = 0; const ok = (c, m) => { n++; if (!c) { bad++; console.log('FAIL', m); } };
+(async () => {
+  const b = await pw.chromium.launch({executablePath:process.env.CHROME || '/usr/bin/google-chrome', args:['--no-sandbox']}), p = await b.newPage({viewport:{width:390, height:844}}), errs = []; p.on('pageerror', e => errs.push(e.message)); await p.route(u => !/^http:\/\/localhost/.test(u.href), r => r.abort());
+  await p.addInitScript(() => { localStorage.setItem('mclearn_tour_v1', '1'); window.SAID = []; SpeechSynthesis.prototype.speak = u => { SAID.push(u.text); setTimeout(() => u.onend && u.onend({}), 5); }; });
+  const U = 'http://localhost:8799/index.html?extest', settle = () => p.waitForFunction(() => !QV.on, null, {timeout:60000}), said = async () => { const s = await p.evaluate(() => SAID.splice(0)); return s; };
+  for (const id of (process.env.IDS || 'hipaa,prompting,act').split(',')) {
+    await p.goto(U + '#home'); await p.waitForFunction(() => window.qvAll); const slug = await p.evaluate(i => courses.find(c => c.id === i).slug, id);
+    await p.evaluate(s => { location.hash = `lesson-${s}-0`; }, slug); await p.waitForSelector('#qc .qv', {state:'attached', timeout:15000}); await p.evaluate(() => { document.querySelectorAll('#main [hidden]').forEach(e => e.hidden = false); });
+    ok(await p.locator('#qc .qv[data-w=ask]').count() === await p.locator('#qc .opts').count(), id + ': a Hear button on each quick check'); await p.evaluate(() => document.querySelector('#qc .qv').click()); await settle(); let s = await said(); const q = await p.evaluate(() => { const b = document.querySelector('#qc .qv'), q = qvAll(courses.find(c => c.id === b.dataset.c))[+b.dataset.n]; return q; });
+    ok(s.join(' ').includes(q.q.slice(0, 30)) && q.choices.every(c => s.join(' ').includes(c.slice(0, 20))) && s.filter(x => /^[A-E]\.$/.test(x)).join('') === 'A.B.C.D.E.'.slice(0, 2 * q.choices.length), id + ': question and choices in order ' + s.slice(0, 4));
+    ok(!s.join(' ').includes('The answer is'), id + ': does not give the answer away'); await p.evaluate(a => document.querySelectorAll('#qc .opts')[0].querySelectorAll('.opt')[(a + 1) % 3].click(), q.answer); await p.waitForSelector('#qc .qv[data-w=why]', {state:'attached'}); await said(); await p.evaluate(() => document.querySelector('#qc .qv[data-w=why]').click()); await settle(); s = (await said()).join(' ');
+    ok(s.startsWith('The answer is:') && s.includes(q.choices[q.answer].slice(0, 20)) && s.includes(q.explanation.slice(0, 25)) && (q.whyNot || []).every(w => s.includes(w[1].slice(0, 20))), id + ': answer, reason and every wrong choice');
+    const chk = await p.evaluate(i => { const c = courses.find(c => c.id === i), Q = questionScript(c.slug), A = qvAll(c); let miss = 0; A.forEach((q, n) => [...qvAsk(q), ...qvWhy(q)].forEach(x => { const t = x.t.replace(/[“”]/g, '"').replace(/[‘’]/g, "'").replace(/\s+/g, ' ').trim(); if (t && !Object.values(Q[Math.floor(n / 5)]).includes(t)) miss++; })); return [A.length, miss]; }, id); ok(chk[0] > 0 && !chk[1], `${id}: recorder script covers all ${chk[0]} questions, missing ${chk[1]}`);
+  }
+  ok(!errs.length, 'page errors ' + errs.slice(0, 2)); console.log(`${n - bad} of ${n} question voice checks passed`); await b.close(); process.exit(bad ? 1 : 0);
+})();

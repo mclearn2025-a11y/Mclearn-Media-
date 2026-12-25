@@ -29,3 +29,4 @@ body.room .app{grid-template-columns:minmax(0,1fr)!important}body.room #main{max
 .rm-hi{display:flex;align-items:flex-end;gap:8px;margin:8px 0 16px}.rm-hi .sv-av{width:128px}.rm-hi .k12v-bub{margin:12px 0}.rm-hi .k12v-bub p{margin:4px 0 8px;font-size:1.05rem}.rm-hi a{color:#14304a}
 .sv-av{width:104px}@media(min-width:760px){.sv-av{width:140px}.rm-hi .sv-av{width:168px}}
 .sv-talk{background:#f3e9d6}.sv .sv-talk .sv-cap,.sv-talk .sv-cap{color:#14304a}
+.qv{margin:8px 0}.qv[aria-pressed=true]{background:var(--brand);color:var(--brand-ink)}.opt.speaking{outline:4px solid #ffd36e;outline-offset:2px}
