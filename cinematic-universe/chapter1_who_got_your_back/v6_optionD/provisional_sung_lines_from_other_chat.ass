@@ -1,0 +1,31 @@
+[Script Info]
+PlayResX: 1620
+PlayResY: 1060
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV
+Style: S,Inter,24,&H0000FFFF,&H00000000,&H90000000,3,6,0,2,10,10,8
+
+[Events]
+Format: Layer, Start, End, Style, Text
+Dialogue: 0,0:00:05.10,0:00:06.30,S,SUNG (provisional ASR): So tell me…
+Dialogue: 0,0:00:06.30,0:00:10.00,S,SUNG (provisional ASR): When the lights go low, when the truth come out
+Dialogue: 0,0:00:10.00,0:00:13.80,S,SUNG (provisional ASR): When your whole world shake full of fear and doubt
+Dialogue: 0,0:00:13.80,0:00:19.70,S,SUNG (provisional ASR): When your voice break and nobody sound…
+Dialogue: 0,0:00:19.70,0:00:22.00,S,SUNG (provisional ASR): Who you calling now?
+Dialogue: 0,0:00:22.00,0:00:24.90,S,SUNG (provisional ASR): Who got your back when the night get cold?
+Dialogue: 0,0:00:24.90,0:00:28.70,S,SUNG (provisional ASR): Who stay solid when your heart feel broke?
+Dialogue: 0,0:00:28.70,0:00:32.80,S,SUNG (provisional ASR): When your world fall down and your friends let go
+Dialogue: 0,0:00:32.80,0:00:36.20,S,SUNG (provisional ASR): Who got your back when you out here alone?
+Dialogue: 0,0:00:36.20,0:00:39.80,S,SUNG (provisional ASR): When you lose your faith and your mind feel trapped
+Dialogue: 0,0:00:39.80,0:00:43.70,S,SUNG (provisional ASR): When it feel like life coming off the tracks
+Dialogue: 0,0:00:43.70,0:00:47.90,S,SUNG (provisional ASR): In your darkest moments, when the tears fall back…
+Dialogue: 0,0:00:47.90,0:00:49.80,S,SUNG (provisional ASR): Who got your back?
+Dialogue: 0,0:00:49.80,0:00:52.10,S,SUNG (provisional ASR): Who got your back?
+Dialogue: 0,0:00:52.10,0:00:54.30,S,SUNG (provisional ASR): Everybody cheers when you make that climb
+Dialogue: 0,0:00:54.30,0:00:56.60,S,SUNG (provisional ASR): Disappear soon as you lose that shine
+Dialogue: 0,0:00:56.60,0:00:59.30,S,SUNG (provisional ASR): Funny how love got conditions attached
+Dialogue: 0,0:00:59.30,0:01:02.90,S,SUNG (provisional ASR): When your life don’t look like a highlight match
+Dialogue: 0,0:01:02.90,0:01:05.70,S,SUNG (provisional ASR): You poured your heart in bottomless cups
+Dialogue: 0,0:01:05.70,0:01:08.90,S,SUNG (provisional ASR): Tryna save people who don’t want love
+Dialogue: 0,0:01:08.90,0:01:10.00,S,SUNG (provisional ASR): You learned too quick who real, who fake
