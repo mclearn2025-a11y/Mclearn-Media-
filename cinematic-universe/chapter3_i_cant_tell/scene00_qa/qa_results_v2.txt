@@ -1,0 +1,6 @@
+16x9: 360 frames | max error vs ideal zoom 0.30 px | rms 0.11 px | largest jerk 0.50 px
+   MICHAEL bubble on/off at s: [3.2, 6.2]
+   MP bubble on/off at s: [6.6, 9.8]
+9x16: 360 frames | max error vs ideal zoom 0.26 px | rms 0.10 px | largest jerk 0.28 px
+   MICHAEL bubble on/off at s: [3.2, 6.2]
+   MP bubble on/off at s: [6.6, 9.8]
