@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 """Non-destructive dual-aspect Scene 00 builder. Requires approved composite stills.
+v2.2 (Claude QA 2026-12-25): all-or-nothing. Each format renders to a hidden temp file and is validated;
+only when every requested format has passed are they renamed into place. Any failure deletes the temp files.
 v2.1 (Claude QA 2026-12-25): preflight checks all inputs and outputs before any render.
 v2 (Claude QA 2026-12-25): the slow zoom is rendered frame by frame with sub-pixel resampling
 (Pillow affine transform) instead of ffmpeg zoompan, which moved in whole-pixel jumps (it stood
 still on 322 of 359 frames and stepped backward 41-59 times in tests). Same inputs, outputs,
 timing, bubbles, checks and checksums as v1; bubble text uses Inter when it is installed."""
-import argparse, subprocess, json, hashlib, pathlib, sys
+import argparse, subprocess, json, hashlib, pathlib, sys, os
 from PIL import Image, ImageDraw, ImageFont
 ROOT=pathlib.Path(__file__).resolve().parent
 SPECS={'16x9':(1920,1080),'9x16':(1080,1920)}
@@ -61,7 +63,9 @@ def main():
             try: bubble_image(mode,who,txt)
             except ValueError as e: problems.append(str(e))
     if problems: raise RuntimeError('preflight failed, nothing rendered:\n  '+'\n  '.join(problems))
-    for mode,(w,h) in modes.items():
+    staged=[];results=[]
+    try:
+      for mode,(w,h) in modes.items():
         src=ROOT/'approved'/f'lexus_scene00_{mode}.png'
         if not src.exists():raise FileNotFoundError(f'Approved composite plate required: {src}')
         with Image.open(src) as im:
@@ -70,8 +74,11 @@ def main():
         for idx,(who,txt,start,end) in enumerate(DIALOGUE):
             path=ROOT/'masters'/f'.overlay_{mode}_{idx}.png';bubble_image(mode,who,txt).save(path)
             overlays.append((path,start,end))
-        output=ROOT/'masters'/f'Scene00_Lexus_Opening_{mode}.mp4'
-        if output.exists():raise FileExistsError(f'Refusing overwrite: {output}')
+        final=ROOT/'masters'/f'Scene00_Lexus_Opening_{mode}.mp4'
+        if final.exists():raise FileExistsError(f'Refusing overwrite: {final}')
+        output=ROOT/'masters'/f'.partial_Scene00_Lexus_Opening_{mode}.mp4'
+        output.unlink(missing_ok=True); staged.append((output,final))
+        if os.environ.get('SCENE00_TEST_FAIL')==mode: raise RuntimeError(f'injected test failure while rendering {mode}')
         # Smooth centred zoom 1.000 -> 1.054 over 360 frames, rendered with sub-pixel accuracy.
         (ROOT/'masters').mkdir(exist_ok=True)
         plate=Image.open(src).convert('RGB')
@@ -95,7 +102,15 @@ def main():
         probe=json.loads(run(['ffprobe','-v','error','-select_streams','v:0','-count_frames','-show_entries','stream=width,height,nb_read_frames,r_frame_rate,duration','-of','json',str(output)]))['streams'][0]
         if (probe['width'],probe['height'],int(probe['nb_read_frames']),probe['r_frame_rate'])!=(w,h,360,'30/1'):raise RuntimeError(f'Validation failed: {probe}')
         sha=hashlib.sha256(output.read_bytes()).hexdigest()
-        print(json.dumps({'file':str(output),'frames':360,'dimensions':f'{w}x{h}','sha256':sha,'audio':'none (visual plate only)'},indent=2))
+        results.append({'file':str(final),'frames':360,'dimensions':f'{w}x{h}','sha256':sha,'audio':'none (visual plate only)'})
+      for tmp,final in staged:
+          if final.exists(): raise FileExistsError(f'Refusing overwrite: {final}')
+      for tmp,final in staged: os.link(tmp,final); tmp.unlink()   # same folder: no cross-drive problem
+      for r in results: print(json.dumps(r,indent=2))
+    except BaseException:
+        for tmp,_ in staged: tmp.unlink(missing_ok=True)
+        for f in (ROOT/'masters').glob('.overlay_*.png'): f.unlink(missing_ok=True)
+        raise
 if __name__=='__main__':
     try:main()
     except Exception as e:print(f'ERROR: {e}',file=sys.stderr);sys.exit(1)

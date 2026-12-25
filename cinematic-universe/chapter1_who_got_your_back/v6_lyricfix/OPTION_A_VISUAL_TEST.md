@@ -35,3 +35,17 @@ Decision being tested: cover the late lyric line baked into the animated music v
 - **Chorus scenes:** the gold subline under "WHO GOT YOUR BACK?" (y ≈ 880–920) and the lower lyric/ad-lib boxes (y ≈ 1490) are a different layout. This script leaves them untouched, so a second band rule is needed.
 - **Full-length run:** needs the approved retimed SRT from the other Claude chat, shifted to the music-video clock (−6.625 s from v5 time).
 - Then rebuild v6 with `wgyb_screening_story_v4.py --main <FINAL_Vertical_LYRICFIX.mp4> --srt <approved song-clock SRT>`, the ending append, and the 16:9 room.
+
+## Clean-background reconstruction test (ChatGPT's requested experiment), 2026-12-25: FAIL
+- Script: `lyricfix_cleanplate.py` (SHA-256 af2a2a60…680c). It builds a per-scene clean plate from frames where no lyric covers each pixel, and replaces only the letter and shadow pixels.
+- Result on the same 15 s: the plate is full of smeared old letters ("mush"). Comparison: `MP_WGYB_Ch1_Repair_Compare_3way_TEST.mp4` (SHA-256 37b1a9c0…9679): original | patch (B+) | clean background (FAIL).
+- Root cause, measured over the whole animation (7,276 frames): the verse band is free of text in only **0.1%** of frames. The median gap between one lyric line and the next is **0.04 s** (one frame). Four unbroken text stretches cover 2.4–149.9 s, 152.8–161.5 s, 161.5–174.5 s and 174.5–303.2 s.
+- There is no clean background frame to borrow. The lyric box is never empty long enough, so this technique cannot reach A.
+
+## Consequence and recommendation
+- The patch method tops out around B+: any fill under the old text is invented, because the real background was never drawn without text.
+- Chorus scenes: if the speech-recognition timing is right, the chorus *layout itself* is late. At v5 2:12 the picture shows the "WHO GOT YOUR BACK?" chorus card while the vocal is reportedly verse 2 ("Everybody cheers…"). A text patch would put verse-2 words under a chorus title, so a chorus-specific text rule cannot fix that.
+- **Recommended, Option D:** re-edit the animation's *picture* against the approved retimed SRT.
+  - Cut, hold or slightly retime the original frames section by section, at scene changes, so each baked-in lyric line and each chorus card lands on its sung moment.
+  - No pixels are invented: rain, hearts, hands, light and text all stay original. The audio is untouched.
+  - Needs: the approved 79-cue SRT (matched line by line to the old 44-cue timing), and Michael's OK for small speed changes or holds where sections must stretch.
