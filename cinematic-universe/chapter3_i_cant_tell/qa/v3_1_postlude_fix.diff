@@ -1,0 +1,8 @@
+93a94,96
+>         # v3.1 (Claude QA 2026-12-24): the postlude audio fills exactly to the last video frame
+>         # (total frames/fps - prelude - real WAV length), so audio and picture end together.
+>         post_target=sum(frames)/fps-frames[0]/fps-duration
+95c98
+<             target=n/fps
+---
+>             target=post_target if j==2 else n/fps
