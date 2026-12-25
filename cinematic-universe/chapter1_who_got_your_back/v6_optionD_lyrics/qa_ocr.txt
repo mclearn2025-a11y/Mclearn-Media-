@@ -1,0 +1,1 @@
+OCR check (2 fps): the expected lyric was read on screen in 94 of 104 frames; not read at [100.5, 101.5, 114.5, 137.0, 137.5, 138.0, 138.5, 146.5, 148.0, 148.5]
