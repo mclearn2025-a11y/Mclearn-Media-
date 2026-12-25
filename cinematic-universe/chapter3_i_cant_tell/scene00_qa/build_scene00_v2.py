@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Non-destructive dual-aspect Scene 00 builder. Requires approved composite stills.
+v2.1 (Claude QA 2026-12-25): preflight checks all inputs and outputs before any render.
 v2 (Claude QA 2026-12-25): the slow zoom is rendered frame by frame with sub-pixel resampling
 (Pillow affine transform) instead of ffmpeg zoompan, which moved in whole-pixel jumps (it stood
 still on 322 of 359 frames and stepped backward 41-59 times in tests). Same inputs, outputs,
@@ -46,6 +47,20 @@ def bubble_image(mode,who,text):
 def main():
     a=argparse.ArgumentParser();a.add_argument('--mode',choices=['16x9','9x16','both'],default='both');args=a.parse_args()
     modes=SPECS if args.mode=='both' else {args.mode:SPECS[args.mode]}
+    # Preflight (v2.1): check every plate and every output before rendering anything, so a missing or
+    # wrong second image can never leave a half-finished two-format build.
+    problems=[]
+    for mode,(w,h) in modes.items():
+        src=ROOT/'approved'/f'lexus_scene00_{mode}.png'; out=ROOT/'masters'/f'Scene00_Lexus_Opening_{mode}.mp4'
+        if not src.exists(): problems.append(f'Approved composite plate required: {src}')
+        else:
+            with Image.open(src) as im:
+                if im.size!=(w,h): problems.append(f'{src.name}: expected {w}x{h}, got {im.size}')
+        if out.exists(): problems.append(f'Refusing overwrite: {out}')
+        for who,txt,_,_ in DIALOGUE:
+            try: bubble_image(mode,who,txt)
+            except ValueError as e: problems.append(str(e))
+    if problems: raise RuntimeError('preflight failed, nothing rendered:\n  '+'\n  '.join(problems))
     for mode,(w,h) in modes.items():
         src=ROOT/'approved'/f'lexus_scene00_{mode}.png'
         if not src.exists():raise FileNotFoundError(f'Approved composite plate required: {src}')

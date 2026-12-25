@@ -24,3 +24,9 @@ Test plates: synthetic 60 px grid images (not real composites); no approved Mich
 ## Not run
 - Any test with real approved composite plates (none supplied).
 - Audio: the kit makes silent plates by design; the WAV must start at 12.000 s in the final composition.
+
+## Update v2.1 (ChatGPT audit point)
+- Confirmed: the original kit, run with `--mode both` and the 9:16 plate missing, renders and leaves the 16:9 MP4 behind,
+  then fails (half-finished build).
+- v2.1 adds a preflight that checks every plate size, every output name and every bubble fit before rendering anything.
+  Tested: with the 9:16 plate missing it stops with "preflight failed, nothing rendered" and 0 files written.
