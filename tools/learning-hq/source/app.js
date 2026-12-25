@@ -234,7 +234,7 @@ function setWording(d){ const w = S.fullWords ? 1 : 0, put = x => { if (x && x.t
 function ensureFull(c){
   if (!FULL[c.id] || c.full) return null;
   if (!loading[c.id]) loading[c.id] = Promise.all([fetch(FULL[c.id].file).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }), FULL[c.id].steps ? fetch(FULL[c.id].steps).then(r => r.ok ? r.json() : null).catch(() => null) : null]).then(stepLayer).then(primerLayer)
-    .then(d => typeof withLang === 'function' ? withLang(c, d) : d).then(d => applyFull(c, d)).catch(e => { loading[c.id] = null; throw e; });
+    .then(d => typeof withLang === 'function' ? withLang(c, d) : d).then(d => withPlain(c, d)).then(d => applyFull(c, d)).catch(e => { loading[c.id] = null; throw e; });
   return loading[c.id];
 }
 const nLessons = c => c.full || !FULL[c.id] ? c.lessons.length : FULL[c.id].lessons;
@@ -615,6 +615,9 @@ function crosswalkView(c){
 }
 
 /* Lessons with a plain-words version open with it. The learner's choice of wording (S.fullWords) is kept for every lesson. */
+/* Full-length courses with a plain-words version of some lessons: steps/<id>.plain.json. If it cannot load, the original text shows. */
+const PLAIN_FULL = ['praxis_plt'];
+const withPlain = (c, d) => !PLAIN_FULL.includes(c.id) || d.lang === 'es' ? d : fetch('steps/' + c.id + '.plain.json').then(r => r.ok ? r.json() : null).then(o => { if (o) d.units.forEach(u => u.lessons.forEach(l => { if (o.lessons[l.title]) l.plain = o.lessons[l.title]; })); return d; }, () => d);
 const mainText = l => l.plain && !S.fullWords ? l.plain : l.content;
 const wordBar = l => !l.plain ? '' : `<div class="pw-bar noprint" role="group" aria-label="${tx('Choose the wording', 'Elige el texto')}">${[[0, tx('Plain words', 'Palabras sencillas')], [1, tx('Original wording', 'Texto original')]].map(([k, t]) => `<button type="button" data-act="wording" data-k="${k}" aria-pressed="${!!S.fullWords === !!k}">${t}</button>`).join('')}</div>`;
 V.lesson = (c, i) => {

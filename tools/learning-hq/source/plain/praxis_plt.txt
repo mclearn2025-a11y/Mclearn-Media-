@@ -1,0 +1,118 @@
+# Plain-words version of praxis_plt lessons, made 2026-12-25. The original text is kept; learners can switch. Terms the test uses are kept and explained.
+@Disabilities, IDEA, Section 504 and accommodations
+You will teach students with disabilities every day. The PLT wants to see that you know three laws and what your job is.
+
+IDEA stands for the Individuals with Disabilities Education Act. It promises each child who qualifies a free appropriate public education, called FAPE. The school must teach the child in the least restrictive environment, called LRE. That means with children who do not have disabilities as much as is right for the child.
+
+IDEA lists 13 kinds of disability: specific learning disability, other health impairment (many students with ADHD are here), autism, emotional disturbance, speech or language impairment, visual impairment including blindness, deafness, hearing impairment, deaf-blindness, orthopedic impairment, intellectual disability, traumatic brain injury and multiple disabilities. States may also use "developmental delay" for ages 3 through 9. Part B of the law is for ages 3 through 21. Part C is for babies and toddlers, from birth to age 3.
+
+Here are the main rules in IDEA.
+
+- Child find. Schools must look for children who may have a disability and test them.
+- Fair testing. The school must use more than one test or tool, in the child's own language.
+- An IEP. This is the Individualized Education Program, a written plan for one child.
+- LRE. A child leaves the regular class only when extra help and services there are not enough.
+- Parents take part.
+- Legal protections. Parents get notice in writing before changes. They must agree to certain steps. They can see records. If they disagree, they can use a neutral helper (mediation) or a hearing (due process).
+
+A team writes the IEP. It must have the parents, at least one of the child's general education teachers if the child is or may be in a regular class, a special education teacher, someone who speaks for the district and someone who can explain test results. The student joins when that makes sense.
+
+The IEP tells how the child is doing now. It sets goals for the year that can be measured. It says how progress will be checked and shared, what special teaching and services the child gets, what changes the child gets in class and on tests, and how much time the child spends with children who do not have disabilities. By age 16, or sooner in some states, it also plans for life after school. This part is called transition services. The team looks at the IEP at least once a year. The child is tested again at least every three years.
+
+What is your job as the general education teacher? Go to IEP meetings. Share what you see and the student's data. Do what the IEP says. Work with the special education teacher. Track progress and share it. You may not skip a change that the IEP requires.
+
+Section 504 is part of the Rehabilitation Act of 1973. It is a civil rights law. It says that a program that gets federal money may not treat people unfairly because of a disability. It covers more people than IDEA does. It covers anyone with a physical or mental condition that greatly limits a major life activity, such as learning, reading, focusing or breathing. Think of a student with diabetes, bad allergies or ADHD who does grade-level work but needs some changes. That student may have a 504 plan. The Americans with Disabilities Act, the ADA, gives much the same protection. In 2008, it was changed to cover more people.
+
+Know this difference well. An accommodation changes how a student learns or shows learning. The goal stays the same. Examples: more time, a seat near the front, text read out loud, large print, breaks, someone who writes the answers down, or a quiet room. A modification changes what the student is expected to learn. Examples: fewer or different goals, other work or work below grade level. You will mostly find modifications in IEPs. Students with the most severe cognitive disabilities may take a different state test, called an alternate assessment.
+
+Keep it private. Two laws, FERPA and IDEA, protect facts about a student's disability. Share them only with people at school who need them to do their jobs.
+
+On the test, be ready to say which law fits, what the general education teacher must do, how accommodations and modifications differ and what LRE looks like in a real school.
+@Teaching students with disabilities in the general classroom
+Most students with disabilities spend most of the day in a regular classroom. So you need to know the common disabilities and what helps.
+
+Specific learning disability, or SLD, is the largest group under IDEA. The brain has trouble with one or more of the steps used to understand or use language. It can show up in listening, thinking, speaking, reading, writing, spelling or math. You may hear these names: dyslexia for reading, dysgraphia for writing and dyscalculia for math. Many of these students are as smart as others or smarter, with a surprising weak spot. What helps: clear, step-by-step teaching, charts that sort ideas (graphic organizers), work cut into small parts, tools that read text out loud or type what you say, more time and more than one way to show learning.
+
+ADHD is attention-deficit/hyperactivity disorder. A student has long-lasting trouble with attention, with being very active or acting before thinking, or with both, and it gets in the way. These students may be served under Other Health Impairment in IDEA or under Section 504. What helps: short, clear directions, steps with a checklist, a seat near you and away from noise, breaks to move, the same routine each day, timers, quick feedback and lessons on how to stay organized.
+
+Autism spectrum disorder, or ASD, means lasting differences in how a person talks and connects with others. It also means repeated actions, strong interests or a need for sameness. Light, sound or touch may feel too strong. Autistic students are very different from one another. What helps: picture schedules, a warning before a change, teaching social rules out loud, clear words that mean just what they say, headphones or a calm space, and using the student's strong interests.
+
+Intellectual disability means strong limits in thinking and learning and in daily living skills (adaptive behavior). By one main definition, it starts before age 22. IDEA says it starts during the growing years. What helps: real objects and examples, breaking a skill into small steps (task analysis), lots of practice in real places, life skills and high hopes for growth.
+
+Emotional disturbance means strong problems with feelings or behavior over a long time that hurt the student's schoolwork. A student may not be able to make or keep friends. A student may act in ways that do not fit, feel sad most of the time or have fears about school. What helps: steady rules, praise and rewards for good behavior, a strong bond with you, teaching a better way to act and work with counselors. When needed, the team studies why the behavior happens (a functional behavioral assessment) and writes a behavior intervention plan.
+
+For a student who is deaf or hard of hearing, give a good seat, face the class when you talk, use captions and pictures, and support hearing devices or interpreters. For a student who is blind or has low vision, use large print, braille or sound, say what is on the board, and keep the room neat and the same each day. For a student with a physical disability, be sure the student can get to everything and use it.
+
+Speech or language impairment can mean trouble with speech sounds, stuttering, voice or language. Work with the speech-language pathologist. Give the student time to answer. Do not finish the student's words.
+
+In co-teaching, a general teacher and a special education teacher share a class. There are six common ways. In one teach, one observe, one leads and one watches and takes notes. In one teach, one assist, one leads and one helps. In station teaching, groups move from place to place. In parallel teaching, each teacher has half of the class and teaches the same thing. In alternative teaching, one teacher takes a small group that needs something special. In team teaching, both lead together. In all of them, both teachers plan, and both teach. The special education teacher is not a helper.
+
+Before or during a request for testing, schools give extra help in levels and check if it works. You may hear RTI (response to intervention) or MTSS (multi-tiered system of supports). Write down what you tried and the results. But know this: a parent or teacher can ask for an evaluation at any time. RTI may not be used to put it off.
+
+On the test, be ready to spot each disability from a story, pick help that works and know who to work with and when to ask for testing.
+@English learners and culturally responsive teaching
+Your students will come from many cultures and speak many languages. The PLT checks if you can help English learners, called ELs, and teach in a way that respects each student's culture.
+
+How do people learn a new language? Stephen Krashen had an idea that shaped a lot of teaching. He said that we pick up a language when we understand what we hear or read and it is just a little above our level. He called this "i + 1." The words you can understand are called comprehensible input. He also said that we learn better when we are not worried. He called worry the affective filter. A low filter is good.
+
+Many learners go through stages. First comes a silent time (preproduction). They listen and understand more than they can say. Next come answers of one or two words (early production). Then come simple sentences with more mistakes (speech emergence). Then comes strong speech (intermediate fluency), and last, speech close to that of other students (advanced fluency).
+
+Jim Cummins saw two kinds of language. Social language, or BICS, is for the playground and lunch. It may take about 1 to 3 years. School language, or CALP, is for textbooks and tests. It may take 5 to 7 years or more. So a student who chats with ease may still need help in science. He also showed that what you learn in your first language carries over to the second. Reading well at home in Spanish, for example, is a strength.
+
+What helps English learners? Make your words easy to understand. Use pictures, hand signs, real objects (realia), showing and charts. Use simpler words, but do not make the ideas smaller. Teach key words first. Point out cognates, words that look alike in two languages, such as "family" and "familia." Give students a safe way to talk, such as think-pair-share with a sentence starter: "I think ___ because ___." Teach school language on purpose in each subject. Let students use their home language when you can. Do not just ask, "Do you understand?" Ask them to show you. When a test is about math or science and not about English, let them use pictures or a word bank.
+
+SIOP, the Sheltered Instruction Observation Protocol, puts these ideas into eight parts: getting ready for the lesson, building background, clear input, strategies, talking together, practice, teaching the lesson, and review and testing. Schools also use different programs. In pull-out ESL, students leave class for lessons. In push-in ESL, the teacher comes to them. There are also sheltered classes, transitional bilingual programs and dual-language programs.
+
+Know the law. Title VI of the Civil Rights Act, the Equal Educational Opportunities Act and the court case Lau v. Nichols (1974) say that schools must take real steps so that English learners can take part in class. Plyler v. Doe (1982) says that a state may not keep a child out of free public school because of immigration status.
+
+Culturally responsive teaching uses who your students are to help them learn. Gloria Ladson-Billings named three goals: do well in school, value your own culture while learning about others, and look at what is unfair in the world. Geneva Gay said to use what students know and have lived. So learn about your students and their families. Use books by many kinds of people. Tie lessons to students' lives. Expect a lot from all of them. Look at your own beliefs, too.
+
+Watch for bias. What you expect of a student can change how that student does. Rosenthal and Jacobson called this the Pygmalion effect. Call on everyone. Give everyone the same time to think. Look at your grades and your discipline for patterns that are not fair.
+
+Cultures have different rules about eye contact, joining in, working together or competing, and family roles. A student who looks down may be showing respect. Learn about the person. Do not guess from the group.
+
+On the test, choose answers that make lessons easy to understand and get English learners talking. Choose answers that see what students bring, not only what they lack.
+@Gifted, advanced and twice-exceptional learners
+Some students already know what you plan to teach. They need work that makes them think, too. The PLT may ask how to do that in a regular class.
+
+Federal law says that gifted and talented students show signs that they can do very well in thinking, creating, art, leading or a school subject. It also says that they need services that a school does not normally give. No federal law makes schools serve them. States and districts make those rules. Joseph Renzulli says that giftedness is where three things meet: above-average ability, sticking with a task and being creative. This is called the three-ring idea.
+
+How should a school find these students? Use more than one tool: achievement tests, ability tests, creative work, notes from teachers and parents, and samples of work. Screen every student. This is called universal screening. If a school waits for a teacher or a parent to name a child, it tends to miss students from low-income families, English learners and students of color.
+
+You may see big words, quick learning, lots of questions, a strong memory, deep interests and a love of hard ideas. You may also see strong feelings and a need to be perfect. Some gifted students get poor grades. They may be bored, act out or be afraid to take a risk.
+
+Twice-exceptional students, called 2e, are gifted and have a disability, such as a learning disability, ADHD or autism. The strength can hide the disability. The disability can hide the strength. So schools often miss them. They need hard work where they are strong and help where they are not.
+
+There are three main ways to serve advanced students.
+
+Acceleration means moving faster or working with older students. Examples: skipping a grade, moving up in one subject, starting school early, or taking college classes in high school (dual enrollment). A Nation Empowered, a 2015 report that looked at many studies, found that this mostly helps students learn. It found little sign that it hurts them with friends when it is done with care. Curriculum compacting is one kind. You find out what the student knows, skip that part and use the time for harder work.
+
+Enrichment means going deeper or wider. Examples: a research project of the student's own, solving a real problem, a mentor or a contest.
+
+Differentiation means changing the work inside your class. Examples: tiered assignments (one idea at different levels of difficulty), learning contracts, groups that change, harder questions and tasks with more than one answer.
+
+Know the common mistakes. Do not give more of the same: "You are done? Do 20 more." Do not make gifted students teach the others all the time. Do not think that they will be fine with no help. And do not miss their feelings. A child's mind can be far ahead of the child's social skills or hands. This is called asynchronous development.
+
+On the test, pick the answer that gives the student harder work based on what a pretest or other proof shows. Be ready to spot a twice-exceptional student in a story.
+@Home, community and other influences on learning
+What happens outside school comes into your room with each child. The PLT wants you to see it, help with it and still expect good work.
+
+Money. On average, students from families with little money score lower. This is not about ability. It is about stress and what a family can get: doctors, food, a steady home, books and time with adults. What helps: strong teaching and high hopes, building background knowledge and words, and homework rules that bend, since not every home has a quiet place, the internet or supplies. Tell families about meals, clinics and other help. Do not guess about a family. Title I is federal money for schools with many low-income students.
+
+Moving and homelessness. Moving often makes it hard to learn. The McKinney-Vento Act protects students who do not have a steady home. That includes families who share a home because of money or who live in a motel or a shelter. The school must find these students and let them start right away, even with no records. It must give them a ride to the school they went to before when that is best for the child, and remove what keeps them out. Each district has a McKinney-Vento liaison, a person whose job is to help.
+
+Families. Some children live with two parents, one parent, grandparents, foster parents, a stepparent or two mothers or two fathers. Respect them all. Think ahead about work such as a family tree, and let students change it. Give families more than one way to take part.
+
+Trauma. Violence, abuse, neglect, loss or an unsafe home can hurt attention, behavior, memory and trust. Trauma-informed teachers make the room safe and the day steady. They build strong bonds, give choices and teach ways to calm down. They ask, "What happened?" and do not only punish. By law, teachers are mandated reporters. If you suspect abuse or neglect, you must report it.
+
+Health. Hunger, sickness, poor sleep, trouble with seeing or hearing, and mental health problems all get in the way of learning. Watch for a change in behavior, mood, attendance or looks. Send the student to the nurse, the counselor or the psychologist.
+
+Friends and neighbors. Friends have a big pull on teens. Bullying, in person or online, hurts the target, the ones who watch and the one who does it. Schools need clear rules, adults who watch, a kind climate and real help for the target. The community has gifts, too, such as museums, mentors and people who know the area.
+
+Gender and sexual orientation. Give every student a fair chance. Keep stereotypes out of your books and your words. Stop harassment. Title IX bans sex discrimination in schools that get federal money. How it is applied has changed in recent years because of rules and court decisions, so follow your district's current policy.
+
+Technology. Some students have no device or internet at home. This gap is called the digital divide. Plan another way to do the work, and use what the school has.
+
+Look for strengths. Luis Moll and others use the words funds of knowledge. They mean the skills that students learn at home and in the community: a second language, caring for others, a trade or a tradition. Build your lessons on them.
+
+On the test, you may read about a student whose work or behavior changes all at once. First find out more. Show that you care. Talk with the family. Bring in the right expert. Change your teaching. And keep your hopes high.

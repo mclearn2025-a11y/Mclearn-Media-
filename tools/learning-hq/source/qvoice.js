@@ -35,4 +35,4 @@ AFTER.push(() => { if (typeof uiLang === 'function' && document.querySelector('#
   const old = document.querySelector('#main .qread'); if (old && document.querySelector('#main .qv')) old.remove(); qvPaint(); });
 window.addEventListener('hashchange', qvStop);
 document.addEventListener('click', e => { const t = e.target.closest && e.target.closest('[data-act]'); if (QV.on && t && t.dataset.act !== 'qvSay') qvStop(); }, true);
-if (/[?&](ex|k12)test\b/.test(location.search)) Object.assign(window, {QV, qvAll, qvAsk, qvWhy});
+if (/[?&](ex|k12)test\b/.test(location.search)) Object.assign(window, {QV, qvAll, qvAsk, qvWhy, qvLoad, VREC, rvKey});

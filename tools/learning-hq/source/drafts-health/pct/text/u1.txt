@@ -1,0 +1,309 @@
+#U The job and the team | What a patient care technician does, what the job does not include and how to work with patients and the team.
+
+#L What a patient care technician does | Describe a normal shift and sort tasks into care, measuring, moving and reporting.
+V Patient care technician | A trained worker who gives basic care under the direction of a nurse. Often called a PCT.
+V Delegate | To give a task to someone who is allowed and trained to do it.
+V Unit | One part of a hospital, such as surgery or heart care.
+C:
+It is 6:45 in the morning. You walk onto the unit, wash your hands and find your nurse. She tells you about eight patients. One had surgery last night. One cannot hear well. One is going home. For the next 12 hours, you will see these people more than almost anyone else will.
+
+A patient care technician, or PCT, gives basic, hands-on care. The work falls into four groups.
+
+Care. You help people wash, dress, eat, use the bathroom and get clean sheets. This is not small work. It keeps skin healthy, prevents falls and helps a scared person feel human.
+
+Measure. You take vital signs: temperature, pulse, breathing, blood pressure and often oxygen level. You may weigh patients and write down what they drink and how much they pass.
+
+Move. You help people turn in bed, sit up, stand and walk. You take them to tests in a wheelchair or on a stretcher.
+
+Notice and report. You tell the nurse what you see. "Mr. Hall did not want his lunch, and he seems more tired than he did at 8:00." That one line can start the help that he needs.
+
+In some hospitals, a PCT also learns to draw blood or to put on the stickers for a heart tracing (an EKG). That takes extra training, and the hospital must allow it.
+
+You work under a nurse. The nurse decides what each patient needs and gives you tasks that you are trained and allowed to do. That is called delegating. If you have not been trained for a task, the right answer is, "I have not been checked off on that. Can you show me, or can someone else do it?" A good nurse will thank you.
+D:
+What do you need to get the job? It depends on the state and on the employer. Many hospitals want a high school diploma, a course for nursing assistants and a card that shows you can do CPR. Many want a certified nursing assistant, or CNA. Nursing assistants must usually finish a program that the state has approved and pass the state's test. Some employers also like a national PCT certificate from a private group. That is not a license. Before you pay for any program, call two places where you would like to work. Ask, "What do you ask for, and which programs do you accept?"
+
+This course helps you learn the words, the reasons and the thinking. It does not make you a PCT. You cannot learn to move a patient from a screen. You need a teacher beside you, real practice and someone who checks your skill.
+
+What is a day like? Most shifts are 8 or 12 hours. You are on your feet. You will see blood, tears and jokes at three in the morning. You may work nights, weekends and holidays, since people are sick on all of them. The work is hard on the back, so you will learn to use lifts and to ask for help.
+
+What kind of person does well? Someone who is kind when no one is looking. Someone who tells the truth, above all about mistakes. Someone who can stay calm, keep a list and ask for help. You do not have to be a genius. You do have to care about small things, such as a call light within reach.
+
+Where can it lead? Some people stay for 30 years and are the heart of the unit. Others use it as a first step to nursing, lab work or heart testing. You will learn if you like the work before you spend years in school.
+
+There is one more thing to know. People will remember you. A patient may forget the name of the medicine. She will not forget the person who warmed the washcloth.
+E:
+Sort Dana's tasks. She gives Mr. Lee a bath: care. She counts his pulse: measure. She helps him to the chair: move. She sees a red spot on his heel and tells the nurse: notice and report.
+
+The nurse asks her to change the rate on his IV pump. Dana says, "That is not a task that I can do." She is right. She did not guess, and she did not hide it.
+A: Call or look up two employers near you. Write what each one asks for in a PCT: school, tests, CPR and hours.
+P Sort these: feeding a patient, weighing a patient, telling the nurse that he is confused. | Care, measure, notice and report.
+P A nurse asks you to do a task that you have never been taught. What do you say? | "I have not been trained and checked off on that. Can you show me, or can someone else do it?"
+Q Who decides which tasks a PCT gets for a patient? | *The nurse, within what is allowed | The nurse delegates tasks that fit your training. || The patient's oldest child | Family can ask, but they do not assign care. || The PCT who has the most free time | Free time does not decide it. || The person at the front desk | That is not part of that job.
+Q Which one is "notice and report"? | *Telling the nurse that a patient is more confused | You saw a change and passed it on. || Helping a patient put on a clean gown | That is care. || Taking a patient to a test on a stretcher | That is moving. || Writing down a patient's weight | That is measuring.
+Q What does this course do for you? | *It teaches words, reasons and thinking | You still need hands-on training. || It gives you a state license | No online course here can do that. || It lets you skip a skills check | You still must be checked off. || It promises you a hospital job | No course can promise that.
+T:
+Think of the last time you or someone you love was in a hospital bed. Who do you remember? I would guess that it was not the person with the longest title.
+
+It may have been the one who brought the warm blanket and said, "I'm right here." That could be you. Let's look at what the job is, what it is not and what it asks of you.
+X:
+A PCT on nights notices that Mrs. Ruiz has pushed her call light four times for water. He could sigh. In place of that, he tells the nurse, "She is a lot more thirsty than she was last night." The nurse checks her blood sugar. It is very high. He did not find out what was wrong. He noticed, and he spoke up.
+K Which of the four groups of work do you think you would like the most? Why? | A strong answer picks one and gives a reason that is true for them.
+K Why is "I have not been trained for that" a sign of a good worker? | A strong answer says that it keeps the patient safe and shows honesty.
+N A patient's son asks you what the lab results mean. What is the best reply? | *That is one for the nurse. I will tell her you asked | They look fine to me, so I would not worry about it | I am not allowed to talk to you, so please do not ask | Let me look it up on my phone and tell you what I find || Explaining results is not your job, but helping him get an answer is.
+O You sorted tasks into four groups | You know what two employers ask for
+R Who took good care of you once? What did they do?
+W day in the life of a patient care technician
+S BLS CORE
+
+#L What you may and may not do | Decide if a task is inside your role by using five safety questions.
+V Scope of practice | The tasks that the law and your employer let you do.
+V Competency check | When a trained person watches you do a skill and signs that you can do it safely.
+V Policy | A written rule at your workplace.
+C:
+Every health worker has a line around the job. Inside the line are the tasks you may do. Outside are the ones you may not. For licensed people, this line is called scope of practice. For a PCT, it comes from state rules, your employer's policy, your job description and what you have been trained to do.
+
+The line is not the same in each place. In one hospital, PCTs draw blood. In the next one down the road, they do not. So "I did it at my old job" is not a good enough reason.
+
+Before you do a task, ask five questions.
+
+1. Is it allowed here for my job?
+2. Have I been trained, and did someone check me off?
+3. Did the nurse ask me to do it for this patient?
+4. Is this patient stable enough for me to do it now?
+5. Do I have what I need, and do I know who to call if it goes wrong?
+
+If any answer is no, stop and ask.
+
+There are things that a PCT does not do. You do not decide what is wrong with a patient. You do not choose a treatment. You do not explain test results. You do not give medicine, unless your state and your employer have a special role with its own training. You do not change oxygen or an IV pump on your own. You do not take orders from a doctor over the phone.
+
+What if someone pushes you? "Just this once. We are short." Say it calmly: "I want to help. That is outside of what I can do. I can take vitals on your other patients so that you can do it." You said no to the task and yes to the team.
+D:
+Why are the lines so strict? Because each task has hidden parts. Turning up the oxygen looks like turning a knob. But for some patients with lung disease, too much can do harm, and a sudden need for more oxygen can mean that something is very wrong. A nurse is trained to look at the whole picture. If you turn the knob, you may hide the warning.
+
+The lines protect you as well. If you do a task outside your role and a patient is hurt, you could lose your job and could face legal trouble. "The nurse told me to" may not protect you.
+
+There is a well-known way for nurses to think about giving out a task. It is called the five rights of delegation: the right task, the right circumstance, the right person, the right directions and communication, and the right supervision and evaluation. Your five questions are the other side of it. The nurse asks if it is right to give. You ask if it is right to take.
+
+Good directions are clear. "Keep an eye on him" is not clear. Ask, "What do you want me to look for? How often? What should make me come and get you?" Now it is, "Check his blood pressure every hour. Tell me right away if the top number is under 100." Repeat it back. Write it down.
+
+What about gray areas? A family member asks you to trim a patient's toenails. It sounds simple. But for a patient with diabetes, a small cut on the foot can lead to a serious wound. Many places do not let a PCT do it. When it sounds simple, still check the policy.
+
+If you made a mistake, tell the nurse at once. Do not wait. Do not fix it in secret. Say what happened, what you did and how the patient is now. Most harm comes from the time that is lost while someone is afraid to speak. You will also fill out a report. That report is there to make the system safer.
+
+And if you see someone else do something unsafe, speak up. Start with the person if you can. If not, go to the charge nurse. You are there for the patient first.
+E:
+The nurse says, "Can you take out his IV? He's going home."
+
+Kim asks the five questions. Allowed here? She thinks so, but she is not sure. Trained and checked off? No. That is a no, so she stops. "I have not been checked off on IVs. Could I watch you do it? Then I could get signed up for the class."
+
+The patient is safe, the nurse is not mad, and Kim has a plan to grow.
+A: Find a real PCT job posting. Make two lists: tasks that I would need extra training for and tasks that I do not see there but wonder about.
+P A nurse says, "Watch Mr. Gray." What do you ask? | "What should I look for, how often should I check, and what should make me come and get you?"
+P You did a skill for two years at another hospital. You start a new job. May you do it on day one? | Not until your new employer allows it and checks you off.
+Q Which one is outside a PCT's role? | *Telling a patient what his X-ray shows | Results come from the nurse or the doctor. || Taking a patient's temperature | That is a normal PCT task. || Helping a patient walk to a chair | That is a normal PCT task. || Telling the nurse about new pain | You should always report it.
+Q One of your five answers is no. What should you do? | *Stop and ask before you do the task | One no is enough to stop. || Do the task if four answers are yes | All five must be yes. || Do it fast before anyone can see | That puts the patient at risk. || Skip it and say nothing about it | The nurse needs to know that it was not done.
+Q You gave the wrong tray to a patient who has a food allergy. She has had one bite. What comes first? | *Take it away and get the nurse at once | Lost time can do harm. || Wait to see if she feels sick | A bad reaction can be fast. || Ask her not to tell anybody | Hiding it can hurt her. || Find out who mixed up the trays | That can wait. She cannot.
+T:
+Here is something that no one tells you. In health care, "no" can be a kind word. "No, I'm not trained for that" may be the kindest thing you say all day.
+
+It feels strange at first. You want to be helpful! In this lesson, you will learn how to stay inside your role and still be the person that everyone is glad to see.
+X:
+A PCT named Theo is asked to "just silence" a beeping pump. He knows how. He has seen it done a hundred times. He says, "I can't touch the pump, but I'll stand here with him while you come." The nurse walks in. The line has come loose. If he had pushed the button, no one would have known for an hour.
+K When is it hard for you to say no? What words could help? | A strong answer gives a real case and a line that offers other help.
+K Why does the same job title have different tasks in two hospitals? | A strong answer points to state rules, policy and training.
+N You are asked to do a task that you were trained for, but the patient now looks pale and sweaty. What should you do? | *Tell the nurse what you see before you start | Do the task, since you have been checked off on it | Do the task a bit faster than you normally would | Come back in an hour to see if he looks better || The patient has changed, so the answer to question four may now be no.
+O You can say the five questions | You have a kind way to say no
+R What would make you feel safe enough to report your own mistake?
+W five rights of delegation explained for nursing assistants
+S BLS CORE
+
+#L Talk so that people feel safe | Greet a patient, ask permission and check that you were understood.
+V Consent | When a person agrees to what you are about to do.
+V Open question | A question that cannot be answered with just yes or no.
+V Interpreter | A trained person who carries meaning from one language to another.
+C:
+You are about to touch a stranger who is wearing a thin gown and is worried. What you say in the first ten seconds matters.
+
+Use this simple order each time you go in.
+
+Knock, and wait a moment. It is the patient's room.
+Clean your hands where the patient can see.
+Say who you are. "Good morning. I'm Lena. I'm a patient care technician. I'm working with your nurse, Mr. Cole, today."
+Check who they are. Use two things, such as the full name and the date of birth, and match them to the wristband.
+Say what you want to do and ask. "I'd like to take your blood pressure. Is that all right?"
+Do it. Tell them what they will feel. "This will get tight for a few seconds."
+Before you go, ask, "What else can I do for you? I have time." Put the call light in reach.
+
+Asking for permission is not just good manners. An adult who can make choices has the right to say no, even to a bath. If a patient says no, do not argue and do not trick them. Ask why. Offer another time. Then tell the nurse.
+
+Use plain words. "I need to void" means nothing to most people. Say "use the bathroom" or "pee." Speak to the person, not to the chart and not over their head to a coworker.
+
+Then listen. Sit down if you can. Ask open questions, such as "How was your night?" and not only "Did you sleep?" Wait for the answer. You will learn more in that quiet moment than from ten quick questions.
+D:
+Many people will not hear or see you well. Face the person. Get at eye level. Turn down the TV. Speak clearly, but do not shout. Ask if they use hearing aids or glasses, and help them put those on first. A patient who seems confused may simply not have heard you.
+
+What if you do not speak the same language? Do not use a child or another patient to interpret, and do not guess with a phone app for anything that matters to care. Ask the nurse for a trained medical interpreter. It may be a person, a phone or a video screen. Look at the patient when you talk, not at the interpreter.
+
+With a person who has dementia, keep it simple and calm. Use the name. Say one thing at a time. "Let's sit up." Do not quiz them or say, "Don't you remember?" If they think that it is 1970, you do not need to win. Look for the feeling. "You miss your mother. Tell me about her."
+
+Check that you were understood. Do not ask, "Do you understand?" Nearly everyone says yes. Ask them to show you. "Can you show me how you would call me if you need to get up?" If they cannot, it is your words that need work, not them.
+
+People who are scared or in pain may be sharp with you. Try not to take it in. Say what you see: "You seem upset. I want to help. What is the worst part right now?" If someone threatens you or gets close to hitting, step back, keep your way to the door open and call for help. Your safety counts.
+
+Be careful with promises. "You'll be fine" may not be true. Say, "I'll stay with you until the nurse comes." That is a promise you can keep.
+
+Do not talk about other patients, your bad day or how short the staff is. Patients hear all of it, even through the curtain. It makes them feel less safe.
+
+Last, use the name that the person wants. Not "sweetie" or "Mr. Room 12." Ask, "What would you like me to call you?" It takes two seconds, and it tells a person, "You are still you in here."
+E:
+"Good morning, I'm Lena, a patient care technician. May I come in? Can you tell me your full name and your date of birth?" She looks at the wristband. "Thank you, Mrs. Ortiz. I'd like to help you wash up. Would now be a good time?"
+
+"No. Go away."
+
+"All right. Is something hurting?" "My stomach." "I'll let your nurse know right now. We can wash up later. Here is your call light." She did not get the bath done. She did her job very well.
+A: Practice the seven steps out loud with a friend or a mirror. Time yourself. It should take less than a minute.
+P Turn this into an open question: "Did you eat?" | "What were you able to eat this morning?"
+P A patient says no to a bath. Name three things to do. | Ask why, offer another time, and tell the nurse.
+Q How should you check who the patient is? | *Two facts matched to the wristband | Two facts help you catch a mix-up. || The number that is on the door | People can be moved. || Ask, "Are you Mr. Hall?" | A confused person may say yes. || The name on the lunch tray | Trays can be mixed up.
+Q A patient speaks only Vietnamese. Whom should you ask for? | *A trained medical interpreter | They know the words and keep it private. || The patient's ten-year-old son | A child should not carry this. || A visitor from the next room | That is not private. || A coworker who had one class | Small errors can do harm.
+Q What is the best way to see if a patient understood you? | *Ask him to show you or say it back | You will see what was clear. || Ask, "Do you understand?" | Most people say yes. || Say it again in a louder voice | Loud is not the same as clear. || Leave a paper by the bed | He may not be able to read it.
+T:
+Try something. Lie down flat on your back and have someone stand over you and talk. Feels different, doesn't it? You feel small.
+
+That is where your patients are all day. In this lesson, we will work on the first minute in the room: how to walk in, what to say and how to help a person feel safe with a stranger.
+X:
+A patient has refused care all week. The new PCT pulls up a chair. "Mr. Dunn, what would you like me to call you?" "Coach," he says. "I coached football for 31 years." "Well, Coach, what's the plan for this morning?" He thinks about it. "Teeth first. Then the bath." No one had asked him for a plan before.
+K What makes you feel safe when a stranger helps you? | A strong answer names words or actions, such as asking first.
+K Why is "You'll be fine" not a good promise? | A strong answer says it may not be true and can hurt trust.
+N A patient with dementia says that she has to go pick up her children from school. She is 88. What is best? | *Tell me about your children. What are their names? | Your children are all grown up now, remember? | You are in the hospital, and school is closed | There is no use in talking about that today || Meet the feeling. Proving her wrong will scare her and will not help.
+O You practiced the seven steps | You asked at least one open question
+R What would you want to be called if you were the patient?
+W how to introduce yourself to a patient nursing assistant
+S CORE HHS
+
+#L Keep it private | Tell what is private health information and choose the right way to handle it.
+V HIPAA | A U.S. law with rules to protect health information.
+V Protected health information | Facts about health or care that can be linked to a person. Also called PHI.
+V Need to know | You look only at what your job for that patient requires.
+C:
+You will know things about people that their own families do not know. Keeping that private is part of the care.
+
+In the United States, a law called HIPAA sets rules for health information. The facts that it protects are called protected health information, or PHI. It is any fact about a person's health, care or bills that can be linked to that person. A name with a room number. A photo of a wristband. "The mayor is on our floor." All of those count.
+
+There are three easy rules for each day.
+
+Look only at what you need. If you are caring for Mr. Hall, you may look at what you need for him. You may not look up your neighbor, your ex or a famous person because you are curious. Computers keep a record of who looks. People lose jobs over this.
+
+Say it only to people who need it for the patient's care. And watch where you say it. Not in the elevator. Not in the lunch line. Not at home, even with no name. "We had a man in today who..." In a small town, that is enough.
+
+Never post it. No photos at work with a screen, a board or a patient in the back. No "crazy night on 4 West" stories. Taking the name out does not always make it safe.
+
+Protect it, too. Log out when you step away. Do not share your password, not even with a friend who is "just checking one thing." Turn papers face down. Put them in the locked bin for shredding, not in the trash.
+
+If someone calls and asks how a patient is, do not answer, not even to say that the person is there. Say, "Let me get the nurse for you."
+D:
+HIPAA does not mean that you cannot talk at all. The care team may share what it needs to treat the patient. You can and should tell the nurse that Mrs. Ruiz fell last year, even though she told you while you were making her bed. If a patient says, "Don't tell anyone, but I want to hurt myself," you must tell the nurse right away. You can say, "I care about you, and I can't keep that to myself. I'm going to stay with you while we get help." Never promise to keep a secret before you know what it is.
+
+What about family? The patient decides. Some want their daughter to know it all. Some do not. Ask the nurse what the patient has agreed to. Being married to a patient or paying the bill does not, by itself, give a person the right to every fact.
+
+What if you break a rule by accident? You leave a list in the lunch room. Tell your boss right away. There are steps the employer has to take, and time matters. Hiding it makes it much worse.
+
+Some information has extra rules in some places, such as care for drug and alcohol use or notes from talk therapy. State law may be stricter than the federal law. Your job will train you. Ask when you are not sure.
+
+Privacy is also about the body. Close the door. Pull the curtain all the way. Keep the parts that you are not washing covered. Ask visitors to step out. Knock, even when the door is open. No law has to tell you to do that. You would want it for your mother.
+
+A good test is this: if the patient were standing behind you right now, would you say it? Would you type it? Would you open that chart?
+
+One more thing. Patients have rights to their own information. They can ask to see their records and to get a copy. You do not hand them the chart yourself. You tell the nurse, and the hospital has a way to do it.
+
+For the official rules, see the page of the U.S. Department of Health and Human Services that is listed with this lesson. Rules change, so go to the source.
+E:
+Rob is on break. His cousin texts: "Is it true that Coach Bell is in your hospital??"
+
+Rob writes back, "I can't talk about who is or isn't here. How's the new baby?" He did not say yes. He also did not say no, since "no, he's not here" would tell his cousin something the next time he does not say no.
+A: Look around a place where you work or get care. Find two spots where private talk could be heard. Write one fix for each.
+P Is this PHI? "The woman in bed 6 has the flu." | Yes. It links a health fact to a person who can be found.
+P You see that a coworker left a chart open on the screen and walked away. What do you do? | Close it or log it out, and let the coworker know. Do not read it.
+Q Your aunt is a patient on another unit. May you look at her chart? | *No, since you are not caring for her | Curious or worried is not need to know. || Yes, since she is in your family | Family does not give you the right. || Yes, if you do not tell anyone | The computer records it. || Yes, but only on your lunch break | The time does not matter.
+Q Which one is safe to say in the elevator? | *It looks like rain today | It has nothing to do with a patient. || The man in 12 went home | It can be linked to a person. || That lady with the broken hip is so sweet | People may know who she is. || We had two overdoses last night | In a small town, that can be enough.
+Q A patient tells you that she wants to hurt herself and asks you not to tell. What do you do? | *Stay with her and get the nurse right away | Safety comes before a secret. || Keep it to yourself, since you gave your word | It could cost her life. || Tell her that she does not really mean it | Take it seriously each time. || Write it down and report it next week | It cannot wait.
+T:
+Imagine that you are at the store, and you hear two people laughing about someone at the clinic. Then you know. It is you.
+
+Your face gets hot. You may never go back to that clinic. That is why this lesson matters. It is about a law, yes. But first, it is about not doing that to anyone, ever.
+X:
+A PCT takes a cute photo of the cupcakes her unit got for the holiday. She posts it. A friend zooms in. Behind the cupcakes is the white board, with six names on it. She takes the post down and calls her boss that night. It was a hard call. It was also the right one. Now she takes cupcake photos in the parking lot.
+K Why can a story with no name still break someone's privacy? | A strong answer says the time, the place or the odd fact can show who it is.
+K What would you say to a friend who asks about a patient? | A strong answer gives a short, kind line that shares nothing.
+N A man calls and says, "I'm her husband. I just want to know if she's okay." What is best? | *Let me get the nurse who can help you | She is fine, and she just ate her lunch | I do not think that you are her husband | There is no one here by that name || Do not confirm or deny. The nurse knows whom the patient wants told and how to check.
+O You can name three kinds of PHI | You have a line ready for people who ask
+R When did someone keep your secret well?
+W HIPAA basics for nursing assistants explained
+S HHS CORE
+
+#L Notice, report and write it down | Report a change with facts, and write down care in a clear and honest way.
+V Objective | What you can see, hear, feel, smell or measure.
+V Subjective | What the patient tells you about how he or she feels.
+V Baseline | What is normal for this person.
+C:
+You are the eyes and ears of the team. You see the patient at 6:00, 8:00 and 10:00. The doctor may see him for six minutes. So a small change may show itself to you first.
+
+To notice a change, you need to know what is normal for that person. That is the baseline. "He is always quiet" is very different from "He was joking at breakfast, and now he will not look at me."
+
+There are two kinds of facts. Objective facts are what you see, hear, feel, smell or measure. "His skin is cool and wet. His pulse is 118." Subjective facts are what the patient tells you. "He says that his chest feels tight." Use the patient's own words. Do not add what you think it means. "He is having a heart attack" is not yours to say. "He says his chest feels tight, and he is sweating" is.
+
+Tell the nurse right away, in person or by phone, if you see any of these: chest pain or trouble breathing, a face that droops, an arm that is weak or speech that is not clear, a new kind of confusion, a patient who is hard to wake, a fall, a lot of bleeding, a seizure, a vital sign that is outside the limits you were given, or a patient who says that he wants to hurt himself. If it looks like an emergency, call for help the way your workplace taught you, and stay with the patient.
+
+A good report is short. Say who, what changed, what you measured and what you have done.
+
+"Mr. Hall in 12. At 8:00 he was alert. Now he is confused about where he is. His blood pressure is 88 over 50. He is in bed with the rails as ordered, and I have someone with him. Can you come now?"
+D:
+Many places use a tool called SBAR. S is the situation: what is going on? B is the background: what should I know? A is the assessment: what do I see? R is the request: what do I need? For a PCT, the A part is facts, not a diagnosis. The report on Mr. Hall fits it well.
+
+What if the nurse is busy and says, "Okay, in a minute"? If you are worried, say so. "I'm concerned. His pressure has dropped since 8:00. Can you come now?" If no one comes, go to the charge nurse. Do not feel bad. No good nurse is angry that you spoke up twice for a patient who was in trouble.
+
+Now, writing it down. In health care, people say, "If it isn't written, it wasn't done." Your notes tell the next person what happened. Follow these rules.
+
+Write it soon after you do it, never before. If you chart a bath at 7:00 and the patient goes to a test at 7:05, you have written something false.
+
+Write only what you did and saw. Never chart for someone else.
+
+Use numbers. "Drank 240 mL of water" beats "drank well."
+
+Use the patient's words in quotation marks.
+
+Do not use short forms that your workplace does not allow. Some have caused deadly mix-ups.
+
+If you make a mistake on paper, do not scribble or use white tape. Draw one line through it, write the right thing, and add your initials and the date, or do as your policy says. In a computer, use the correction tool.
+
+Never make up a number. This happens when people are tired: "I'm sure it's about 98." A made-up vital sign can hide a patient who is in danger. If you did not take it, write that you did not, and tell the nurse. No one has ever been hurt by an honest blank. People have been hurt by a pretty lie.
+
+A pocket sheet helps. Write each patient's number, the baseline and the times that things are due. Do not leave it lying around. It is private. Put it in the shred bin at the end of the shift.
+
+At the end, give a report to the person who takes over. What is new? What is due? What are you worried about? Walk to the bedside together if you can.
+E:
+Weak: "Mrs. Kay is acting funny. I think she has an infection."
+
+Strong: "Mrs. Kay in 9. Yesterday she fed herself and knew my name. This morning she called me by her sister's name and could not hold the spoon. Temperature 101.4 at 7:40. She says that it burns when she pees. Can you see her?"
+
+The first one gives a guess. The second one gives the nurse what she needs.
+A: Watch a person or a pet for five minutes. Write five objective facts. Cross out any that are really guesses.
+P Objective or subjective: "Pulse 96." "My back hurts." "Red area on the left heel, the size of a dime." | Objective, subjective, objective.
+P You forgot to take a 10:00 temperature. It is 11:00. What do you write? | Take it now, write it with the true time, and tell the nurse that the 10:00 one was missed.
+Q Which one is objective? | *Breathing rate of 24 | You counted it. || Patient feels short of breath | He told you, so it is subjective. || Patient seems to be lazy today | That is a judgment. || Patient probably has the flu | That is a guess about a diagnosis.
+Q A patient was clear at breakfast and is now confused. What do you do? | *Tell the nurse right away | A new confusion can be a warning sign. || Write it in your note for the next shift | It cannot wait. || Let him nap and see how he is later | You could lose time that matters. || Tell him to try to think harder | It is not something he can control.
+Q You did not have time to take a blood pressure. What should you write? | *That it was not taken, and tell the nurse | An honest blank is safe. || The same number as the last time | That could hide a problem. || A number that is normal for his age | That is made up. || Nothing, and hope no one asks | The nurse needs to know.
+T:
+"I don't know, he just didn't look right to me." Nurses love to hear that. Really! Some of the best catches start with that feeling.
+
+But then they will ask, "What did you see?" In this lesson, we will turn that feeling into facts, so that people move when you speak.
+X:
+At 2:00 in the morning, a PCT sees that Mr. Fox, who hates the dark, has turned off his own light. It is odd. She goes in. His words are slurred, and he cannot lift his left arm. She hits the emergency button and notes the time. The doctor says later that the time she wrote down helped them choose the right care. It started with a light.
+K Think of someone you know well. What small change would tell you that something is wrong? | A strong answer names the baseline and the change.
+K Why might a tired worker be tempted to make up a number? | A strong answer talks about rush or fear and how an honest blank is safer.
+N The nurse says, "I'll be there in a while," but the patient is getting worse. What is best? | *Say, "I'm worried. He is worse now," and call the charge nurse if no one comes | Wait by the door, since you have done your part | Give him some water and tell him to relax | Write down the time that the nurse said it, and go on break || Speak up again, use facts, and go up the chain. The patient comes first.
+O You can tell objective from subjective | You can give a four-part report
+R When did you speak up, and it mattered?
+W SBAR for nursing assistants objective vs subjective
+S CORE BLS

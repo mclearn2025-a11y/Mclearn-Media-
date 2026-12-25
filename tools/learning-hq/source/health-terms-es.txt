@@ -1,0 +1,71 @@
+# English | Spanish | note | C = common use, R = needs a qualified bilingual health reviewer before use with patients. Drafted 2026-12-25.
+Patient Care Technician | Técnico en cuidado de pacientes | El título del puesto cambia según el empleador y el país | R
+Home health aide | Auxiliar de salud en el hogar | También «asistente de salud a domicilio». Usar un solo término en todo el curso | R
+Long-term care | Cuidado a largo plazo | También «cuidados prolongados» | R
+Medical assistant | Asistente médico | No confundir con «physician assistant» (asociado médico) | R
+Physician assistant | Asociado médico | Es otra profesión, con licencia. No confundir con asistente médico | R
+Phlebotomist | Flebotomista | | C
+EKG technician | Técnico en electrocardiogramas | EKG y ECG son lo mismo | R
+Scope of practice | Ámbito de práctica | Término legal. Cambia según el estado | R
+Supervision | Supervisión | | C
+Care plan | Plan de cuidados | | C
+Vital signs | Signos vitales | | C
+Blood pressure | Presión arterial | | C
+Pulse | Pulso | | C
+Breathing rate | Frecuencia respiratoria | | C
+Temperature | Temperatura | | C
+Oxygen level | Nivel de oxígeno | | C
+Hand hygiene | Higiene de las manos | | C
+Gloves | Guantes | | C
+Standard precautions | Precauciones estándar | Término de los CDC | C
+Personal protective equipment (PPE) | Equipo de protección personal (EPP) | | C
+Infection control | Control de infecciones | | C
+Bloodborne pathogen | Patógeno transmitido por la sangre | Término de OSHA | C
+Sharps container | Recipiente para objetos punzocortantes | Cambia según el país | R
+Needlestick injury | Pinchazo accidental con aguja | | R
+Fall risk | Riesgo de caídas | | C
+Gait belt | Cinturón de marcha | También «cinturón de transferencia» | R
+Transfer (move a person) | Traslado | No confundir con el traslado a otro centro | R
+Range of motion | Amplitud de movimiento | También «rango de movimiento» | R
+Bedsore, pressure injury | Úlcera por presión | También «lesión por presión» | R
+Activities of daily living | Actividades de la vida diaria | | C
+Bathing | Baño | | C
+Mouth care | Cuidado bucal | | C
+Incontinence | Incontinencia | | C
+Intake and output | Ingesta y excreción | Registro de líquidos. También «ingesta y eliminación» | R
+Swallowing trouble | Dificultad para tragar | | C
+Choking | Atragantamiento | | C
+Dementia | Demencia | | C
+Advance directive | Directiva anticipada | Término legal. Cambia según el estado | R
+Do not resuscitate (DNR) | No reanimar | Término legal y clínico. Nunca lo explique un estudiante | R
+Consent | Consentimiento | | C
+Informed consent | Consentimiento informado | Término legal | R
+Privacy | Privacidad | | C
+Protected health information (PHI) | Información médica protegida | También «información de salud protegida» | R
+Abuse | Maltrato | En contextos legales también «abuso» | R
+Neglect | Negligencia | En cuidado de personas también «abandono» o «descuido» | R
+Mandated reporter | Persona obligada por ley a informar | Término legal. Cambia según el estado | R
+Specimen | Muestra | | C
+Blood draw | Extracción de sangre | | C
+Venipuncture | Venopunción | También «punción venosa» | R
+Tourniquet | Torniquete | | C
+Order of draw | Orden de extracción | No confundir con una orden médica | R
+Lab tube | Tubo de laboratorio | | C
+Label | Etiqueta | | C
+Fasting | En ayunas | | C
+Fainting | Desmayo | | C
+Lead (EKG view) | Derivación | No confundir con el cable ni con el electrodo | R
+Electrode | Electrodo | | C
+Lead wire | Cable del electrodo | | R
+Artifact (EKG) | Artefacto | Señal que no viene del corazón | R
+Heart rhythm | Ritmo cardíaco | | C
+Chest pain | Dolor de pecho | | C
+Shortness of breath | Falta de aire | | C
+Dizziness | Mareo | | C
+Allergy | Alergia | | C
+Medicine, medication | Medicamento | Evite «droga» con pacientes | C
+Dose | Dosis | | C
+Once a day | Una vez al día | Ojo: «once» en inglés no es 11 | R
+Discharge (leave the hospital) | Alta | No confundir con «secreción» | R
+Discharge (fluid) | Secreción | No confundir con el alta | R
+Medical interpreter | Intérprete médico | Los familiares no sustituyen a un intérprete | C

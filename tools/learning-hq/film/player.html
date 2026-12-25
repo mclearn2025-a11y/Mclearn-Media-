@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>McLearn Media lesson player</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#0f1f3d;color:#fff;font:17px/1.5 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:0 0 32px}h1{font-size:1.25rem;margin:0;padding:14px 16px}
+.st{position:sticky;top:0;background:#000;z-index:2}video{display:block;width:100%;aspect-ratio:16/9;background:#000}#cc{min-height:3.6em;padding:10px 16px;background:#16305c;font-size:1.25rem;font-weight:600}.row{display:flex;flex-wrap:wrap;gap:10px;padding:12px 16px}
+button,select{font:inherit;min-height:48px;min-width:48px;padding:8px 14px;border-radius:12px;border:2px solid #f5c542;background:#fff;color:#0f1f3d;max-width:100%}button[aria-pressed=true]{background:#f5c542}:focus-visible{outline:4px solid #7fd1ff;outline-offset:2px}
+#tx{margin:0;padding:0 16px;list-style:none}#tx button{width:100%;text-align:left;margin:4px 0;border-color:transparent;background:#1c3a6e;color:#fff}#tx [aria-current=true]{background:#f5c542;color:#0f1f3d}label{display:block;width:100%}
+@media(min-width:900px){.two{display:grid;grid-template-columns:2fr 1fr;align-items:start}.two .side{max-height:80vh;overflow:auto}}</style></head><body><main><h1 id="t">McLearn Media lesson</h1>
+<div class="row"><label for="p">Pick a lesson</label><select id="p"></select></div>
+<div class="two"><div><div class="st"><video id="v" controls playsinline preload="metadata"></video><div id="cc"></div></div><div class="row"><button id="b">Back 10 seconds</button><button id="s" aria-pressed="false">Slower</button><button id="big" aria-pressed="false">Bigger words</button><button id="n">Next lesson</button></div></div>
+<div class="side"><h2 style="font-size:1.1rem;padding:0 16px">Words in this lesson</h2><ol id="tx"></ol></div></div></main>
+<script src="lessons.js"></script><script>
+// One 16:9 video for every screen. On a phone, the captions sit under the picture in large type, so no second (9:16) copy is needed.
+const $=i=>document.getElementById(i),v=$('v');let C=[],k=-1;
+LESSONS.forEach((l,i)=>$('p').add(new Option(l.title,i)));
+function open_(i){const l=LESSONS[i];$('p').value=i;$('t').textContent=l.title;v.src=l.video;C=l.cues;k=-1;$('cc').textContent='';$('tx').textContent='';C.forEach((c,j)=>{const li=document.createElement('li'),b=document.createElement('button');b.textContent=c[2];b.onclick=()=>{v.currentTime=c[0]+.01;v.play()};li.append(b);$('tx').append(li)});rate();try{history.replaceState(0,'','#'+i)}catch(e){}}
+const rate=()=>{v.playbackRate=$('s').getAttribute('aria-pressed')==='true'?.8:1};
+v.ontimeupdate=()=>{const t=v.currentTime,j=C.findIndex(c=>t>=c[0]&&t<c[1]);if(j===k)return;k=j;$('cc').textContent=j<0?'':C[j][2];[...$('tx').querySelectorAll('button')].forEach((b,x)=>b.setAttribute('aria-current',x===j))};
+$('p').onchange=e=>open_(+e.target.value);$('b').onclick=()=>v.currentTime=Math.max(0,v.currentTime-10);$('n').onclick=()=>open_((+$('p').value+1)%LESSONS.length);
+const tog=(i,f)=>$(i).onclick=e=>{const b=e.currentTarget;b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true');f(b.getAttribute('aria-pressed')==='true')};
+tog('s',rate);tog('big',x=>$('cc').style.fontSize=x?'1.9rem':'');open_(Math.min(LESSONS.length-1,+location.hash.slice(1)||0));
+</script></body></html>

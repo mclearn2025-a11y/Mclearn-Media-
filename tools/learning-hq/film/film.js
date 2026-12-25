@@ -50,7 +50,7 @@ const stamp = t => { const h = Math.floor(t / 3600), m = Math.floor(t / 60) % 60
     ff.stdin.end(); const code = await new Promise(r => ff.on('close', r)); fs.unlinkSync(tmp + '.wav'); if (code) { console.error('ffmpeg failed', name); process.exitCode = 1; continue; }
     /* 4. Captions and a record of what was made. */
     const cap = await p.evaluate(L => L.map(s => k12vTidy(s === '@hello' ? FILM_HI : s === '@bye' ? FILM_BYE : s)), segs.map(s => s.say));
-    fs.writeFileSync(path.join(OUT, name + '.vtt'), 'WEBVTT\n\n' + segs.map((s, i) => `${stamp(s.t0)} --> ${stamp(Math.min(s.t1 - .05, s.t0 + s.dur + .4))}\n${cap[i]}\n`).join('\n')); fs.renameSync(tmp + '.mp4', path.join(OUT, name + '.mp4'));
+    fs.writeFileSync(path.join(OUT, name + '.vtt'), 'WEBVTT\n\n' + segs.map((s, i) => `${stamp(s.t0)} --> ${stamp(Math.min(s.t1 - .05, s.t0 + s.dur + .4))}\n${String(cap[i]).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')}\n`).join('\n')); fs.renameSync(tmp + '.mp4', path.join(OUT, name + '.mp4'));
     const meta = await p.evaluate(() => FILM.S.map(s => ({kind:s.kind, viz:typeof s.viz === 'string' ? s.viz : s.viz ? s.viz.k || s.viz.type || 'yes' : null, pic:!!s.pic, story:!!s.story, big:s.big || '', ch:s.ch || null, a:s.a == null ? null : s.a, think:s.think || 0})));
     const alt = []; for (const s of segs) alt.push(await p.evaluate(({i, k}) => { filmSeg(FILM, i, k); return filmAlt(FILM, i, k); }, s));
     const words = segs.map((s, i) => ({s, i})), r3 = x => +x.toFixed(3);

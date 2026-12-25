@@ -21,6 +21,7 @@ def val(e):
 SKIP = ('× 3 = 18', '× 16 = 0')   # parts of an equation with a letter in it, such as 3x + 2 × 3 = 18
 errors, n, sums = [], 0, 0
 for f in sorted(glob.glob(os.path.join(LEARN, 'steps', '*.json'))):
+    if f.endswith('.plain.json'): continue  # plain-words lesson text, not worked steps
     cid = os.path.basename(f)[:-5]; qs = {}
     for o in walk(json.load(open(os.path.join(LEARN, 'courses', cid + '.json'), encoding='utf-8'))): qs.setdefault(o['q'], o)
     for q, st in json.load(open(f, encoding='utf-8')).items():

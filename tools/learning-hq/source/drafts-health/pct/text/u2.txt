@@ -1,0 +1,325 @@
+#U Stop the spread of germs | How germs move, how to clean your hands, when to wear gloves and gowns, and what to do about sharps and spills.
+
+#L How germs travel | Trace the path of a germ from one person to another and name a place to break it.
+V Germ | A tiny living thing or virus that can make people sick.
+V Healthcare-associated infection | An infection that a person gets while getting care.
+V Reservoir | A place where germs live and grow.
+C:
+A patient comes in with a broken leg. A week later, she has a bad infection that she did not have when she came in. How did it get there? Often, it came on someone's hands.
+
+A germ needs a path. You can think of it as a chain with six links.
+
+The germ. It may be a virus, a bacterium or a fungus.
+The place it lives. That could be a person, a sink, a bed rail or a sponge.
+The way out. A cough, a wound, blood, stool.
+The way it travels. Hands, droplets, air, food, or a thing such as a stethoscope.
+The way in. A cut, the mouth, the eyes, a tube.
+A person who can get sick. Older people, babies, and people with weak immune systems are at the most risk.
+
+Here is the good news. You only need to break one link. If the chain breaks, the germ stops.
+
+Clean your hands, and you break the travel link. Cover a wound, and you close the way in and the way out. Clean the rail, and you take away the place it lives. Get a vaccine, and it is harder for you to get sick.
+
+You are not only protecting your patient. You are protecting the next one, your coworkers and the people you hug when you get home.
+
+You cannot see germs, and you cannot tell by looking who has them. A person can feel fine and still carry them. So do not save your good habits for the patients who look sick. Use them with every patient, every time. That is the big idea behind Standard Precautions, which you will learn about in this unit.
+D:
+Let's look at how germs travel a bit more closely, since it tells you what to wear.
+
+Contact. Direct contact is skin to skin. Indirect contact is by way of a thing: the call button, the blood pressure cuff, your badge. This is the most common way in health care.
+
+Droplets. A cough or a sneeze sends out wet drops. The bigger ones do not go far. If you are close, they can land in your eyes, nose or mouth.
+
+Air. Some germs ride on very tiny bits that can hang in the air and move farther. Tuberculosis, measles and chickenpox can spread this way. These patients need a special room, and staff need a special mask that has been fitted.
+
+Other ways are blood, through a needle or a cut, and food or water.
+
+Some germs are tougher than others. One is C. diff, short for Clostridioides difficile. It causes bad diarrhea. It makes spores, which are like seeds with a hard shell. They can last a long time on a surface, and normal cleaners may not kill them. That is why the sign on the door matters: it tells the staff which gloves, gowns and cleaners to use.
+
+Some germs no longer die from common drugs. You may hear the name MRSA. The steps to stop them are the same ones you are learning now. They just matter even more.
+
+What makes a patient easier to infect? A cut from surgery. A tube in a vein or in the bladder. Weak skin. Poor food. Diabetes. Cancer drugs. Being very old or very new. In a hospital, you will find many of those in one room.
+
+You can be a link, too. Stay home when you have a fever, vomiting or diarrhea, as your policy says. Cover your cough with your elbow. Keep your nails short. Do not let your sleeves or your badge drag over the bed. Do not set clean sheets on the floor or on the next patient's chair, and do not hug dirty sheets to your chest.
+
+Ask yourself in each room, "Where could a germ get a ride in here?" The answer is often in your own hand: the pen, the phone, the glove that you forgot to take off.
+E:
+Mr. Vale has diarrhea from C. diff. A worker helps him, takes off one glove to answer her phone, and then moves the next patient's water cup.
+
+Find the chain. Germ: C. diff. Place: Mr. Vale and his bed. Way out: stool. Travel: her hand, her phone, the cup. Way in: the next patient's mouth. Person: an 80-year-old who has just had surgery.
+
+Where could it break? Gloves on until the job is done, gloves off, hands washed, no phone.
+A: Pick a room in your home. Name five things that many hands touch. Clean one. Notice how often it gets touched in the next hour.
+P Which link do you break when you cover a cut? | The way out and the way in.
+P Name two ways a germ could ride from one patient to the next on your things. | A pen, a phone, a badge, a stethoscope, a cuff or a sleeve.
+Q How do germs spread most often in health care? | *By contact, above all on hands | That is why hand cleaning matters so much. || Through the light from a lamp | Light does not carry germs. || By talking on the phone to a patient | A call carries no germs. || Only through the food trays | Food is one way, but not the main one.
+Q How many links must you break to stop a germ? | *Just one | The chain fails if any link breaks. || All six | One is enough. || At least three | One is enough. || None, since germs stop by themselves | They need to be stopped.
+Q Why should you use safe habits with patients who look healthy? | *A person can carry germs and feel fine | You cannot tell by looking. || Healthy people carry the most germs | That is not the reason. || It makes the work go much faster | Speed is not the point. || Only healthy people can catch things | Sick people are at more risk.
+T:
+If germs were glitter, you would clean your hands all day long. You would see it on the door, on the phone, on your nose. You would see a sparkly handprint on every patient you had touched.
+
+Keep that picture in your mind. In this lesson, we will follow the glitter from one person to the next, and you will find the spots where you can stop it.
+X:
+A nursing home has six people with a stomach bug in three days. The team draws the path on a board. All six play cards at the same table. The same deck. They throw out the cards, clean the table, set out hand gel and wait. No new cases. No one had to be blamed. They just had to find the link.
+K Where do you think your own hands pick up the most germs in a day? | A strong answer names a real thing that many people touch.
+K Why might a worker skip a step with a patient who "looks clean"? | A strong answer says that people trust their eyes, but germs cannot be seen.
+N You wake up with vomiting on a day when the unit is short of staff. What is best? | *Call in as your policy says and stay home | Go in, since the team needs you there | Go in, but tell your patients to be careful | Go in and wear two pairs of gloves all day || You would be the link. Sick workers can make very sick patients sicker.
+O You can name the six links | You found two ways to break the chain
+R Who at home are you protecting when you break the chain at work?
+W chain of infection explained simply
+S STD CORE
+
+#L Clean hands, every time | Decide when and how to clean your hands before, during and after care.
+V Hand hygiene | Cleaning your hands with sanitizer or with soap and water.
+V Alcohol-based hand sanitizer | A gel or foam with alcohol that kills many germs on skin.
+V Visibly dirty | You can see dirt, blood or body fluid.
+C:
+If you learn one thing in this course, let it be this one. Clean hands save lives.
+
+There are two ways to clean your hands.
+
+Hand sanitizer with alcohol. The CDC says that this is the better choice most of the time in health care, as long as your hands do not look dirty. It works well, it is quick, and it is easier on your skin.
+
+Soap and water. Use it when your hands look dirty or have blood or body fluid on them, before you eat and after you use the bathroom. Your workplace may also tell you to use soap and water at other times, such as when many people are sick with C. diff. Follow the sign and the policy.
+
+When should you do it? At these times:
+
+- Right before you touch a patient
+- Before a clean task, such as handling a tube or a device
+- Before you move from a dirty part of the body to a clean one on the same patient
+- After you touch a patient or the things around the patient
+- After you touch blood, body fluid or a dirty surface
+- Right after you take off your gloves
+
+Notice the last one. Gloves are not magic. They can have holes that you cannot see, and you can get germs on your hands as you take them off.
+
+How do you do it? With sanitizer, put enough in one palm to cover both hands. Rub it on every part: palms, backs, between the fingers, thumbs and fingertips. Keep on rubbing until your hands are dry. It should take about 20 seconds. Do not wave them or wipe them.
+
+With soap, wet your hands first. Put on soap. Rub all parts for at least 15 to 20 seconds. Rinse. Dry with a clean paper towel, and use the towel to turn off the water.
+D:
+Where do people miss? The thumbs, the fingertips and the space between the fingers. Think about it: what do you touch a patient with? Your fingertips. So give them extra time.
+
+Rings, long nails and fake nails are a place for germs to hide. Many hospitals do not allow fake nails for people who touch patients. Keep your nails short.
+
+Your skin matters. If you wash all day, it can crack, and cracks hurt and let germs in. Use the lotion that your workplace gives you, since some lotions can harm gloves. Use warm water, not hot. If you get a rash, tell the employee health office. Do not just stop cleaning your hands.
+
+It is easy to forget when you are busy. Tie it to the door. In: clean. Out: clean. Do it each time you go through, even if you "only" went in to turn off the TV, since the remote has been in many hands.
+
+Let the patient see you do it. Say, "I'm just cleaning my hands." It builds trust. Invite them to ask. "If you ever do not see me do it, please remind me." If a patient or a coworker reminds you, say, "Thank you," and do it. Do not explain.
+
+Help patients clean their hands, too: before they eat, after they use the bathroom, after they cough and before they touch a wound or a tube. A person who cannot get up may not have washed all day. Bring a warm cloth or the gel. If a patient has trouble with thinking, stay while the gel dries so that it does not go in the mouth.
+
+You may hear that hand gel makes germs stronger. The CDC says that alcohol sanitizer does not cause that kind of resistance. Alcohol kills germs in a different way than antibiotics do.
+
+What about the numbers? You may need to clean your hands many, many times in one shift. It sounds like a lot. But each time takes about as long as a deep breath or two. If you want to know how you are doing, ask a coworker to watch you for one hour and count. It is a brave thing to ask. You will learn more from that hour than from ten posters.
+E:
+Follow Ana into a room. She cleans her hands at the door. She fixes the pillow and helps Mr. Bell sit up. She puts on gloves to empty the urine bag. She takes the gloves off and cleans her hands. Now she pours his water. She cleans her hands as she leaves.
+
+That is three times in five minutes. If she had skipped the middle one, she would have gone from the urine bag to his cup.
+A: Clean your hands with gel or soap while you time it. Did you make it to 20 seconds? Did you do the thumbs and the fingertips?
+P You take off your gloves after a bath. What is the next step? | Clean your hands before you touch anything else.
+P You can see a spot of blood on your hand. Gel or soap? | Soap and water. Then report it, since blood on your skin may need follow-up, above all if you have a cut.
+Q Your hands do not look dirty. You are about to take a pulse. What should you use? | *Hand sanitizer with alcohol | The CDC says it is the better choice most of the time. || Nothing, since they look clean | Germs cannot be seen. || A dry paper towel | It does not kill germs. || Just warm water | Water alone is not enough.
+Q When must you clean your hands after wearing gloves? | *Every time you take them off | Gloves can leak, and hands touch the outside. || Only if the gloves were torn | You may not see a tear. || Only at the end of the shift | Germs would ride with you all day. || Never, since gloves kept them clean | Gloves are not perfect.
+Q Which parts are missed the most? | *Thumbs and fingertips | They also touch the patient the most. || The palms | Most people rub these well. || The wrists and elbows | Your elbows are not the main worry. || The backs of the arms | These are not the main spots.
+T:
+I know. You have been washing your hands since you were three. There may even have been a song.
+
+But stay with me, because this is the most powerful thing you will do all day, and you will do it dozens of times. No machine in the building does more good for the money. Let's get it right, thumbs and all.
+X:
+A daughter sits by her father's bed. A PCT comes in, reaches for his arm and then stops. "Oh! I just answered the phone in the hall." She goes back to the gel. The daughter had been scared to say something. Now she smiles. That night she tells the nurse, "That one. I trust that one."
+K What gets in the way of clean hands on a busy day? | A strong answer names a real barrier and a way around it.
+K How would you like a patient to remind you? | A strong answer gives a friendly line and a thankful reply.
+N A coworker is about to touch a patient right after she emptied the trash. What is best? | *Hold out the gel and say, "Here you go" | Say nothing, since she has been here longer | Tell the patient that she has dirty hands | Write her name down and report it next month || A quick, kind nudge protects the patient now and keeps the team strong.
+O You timed 20 seconds | You can name the six times
+R What small habit of yours keeps others safe?
+W hand hygiene for healthcare workers CDC steps
+S HAND STD
+
+#L Gloves, gowns, masks and eye wear | Choose protective gear by what you may touch and put it on and take it off in a safe order.
+V PPE | Personal protective equipment: gear that keeps germs off you.
+V Standard Precautions | Safe steps used with every patient, every time.
+V Contaminated | Has germs on it, or may have.
+C:
+How do you know what to wear? Do not ask, "Is this patient sick?" Ask, "What might I touch? What might splash on me?" That question is at the heart of Standard Precautions, the steps that the CDC says to use for all patient care.
+
+Gloves: when you may touch blood, body fluid, stool, urine, a wound, the inside of the mouth or skin that is not whole.
+
+Gown: when your clothes or your arms may get wet or dirty, such as when you clean up a patient who has had an accident in bed.
+
+Mask and eye wear, or a face shield: when something may splash or spray toward your face.
+
+Sometimes a sign on the door says that you need more. These are called Transmission-Based Precautions. They are added on top of the standard steps when a patient has, or may have, a certain germ. There are three main kinds: contact, droplet and airborne. Read the sign. Wear what it says each time you go in, even if it is only to bring a cup of ice.
+
+Order matters. A common way to put gear on is gown first, then the mask, then the eye wear and then the gloves, with the gloves over the cuffs.
+
+A common way to take it off is gloves first, since they are the dirtiest. Then the eye wear, then the gown, then the mask. Clean your hands. If your hands get dirty between steps, clean them right then.
+
+There is more than one safe way. Your workplace will show you its way. Do that one. You must practice it with a trained person who watches you.
+
+The rule for taking it off is easy to say: do not let the outside of the gear touch your skin or your clothes. Outside is dirty. Inside is clean.
+D:
+Most people get germs on themselves when they take gear off, not when they put it on. You are tired. You are hot. You want it off. So go slowly. Peel the first glove from the outside at the wrist. Hold it in your other hand. Slide a bare finger under the cuff of the second glove, and roll it down over the first. Now they are inside out in one ball. Drop it in the trash. Clean your hands.
+
+Here are the glove mistakes that people make all the time.
+
+They wear them in the hall. If your gloves are on, people do not know where they have been. Take them off before you leave the room, unless your policy has a reason not to.
+
+They wear one pair for two patients. Never. Change gloves between patients, each time.
+
+They do not change them on the same patient. If you go from a dirty job, such as cleaning stool, to a clean one, such as washing the face, change your gloves and clean your hands in between.
+
+They wash gloves or put gel on them. Don't. Throw them away and get a new pair.
+
+They touch the world. The bed rail, the phone, their own glasses. A glove is only as clean as the last thing it touched.
+
+They wear them for everything. You do not need gloves to hold a hand or take a pulse on healthy skin, unless a sign says so. A bare hand that is clean is a kind thing for a person who has been touched only by plastic for a week.
+
+Some people are allergic to latex. Ask patients. Tell your boss if your own hands itch, swell or get a rash. There are other kinds of gloves.
+
+If the mask on the airborne sign is a respirator, such as an N95, you must have a fit test first. A mask that leaks around the edges does not protect you. If you have not been fitted, do not go in. Tell the nurse.
+
+Your employer must give you the gear that you need for contact with blood at no cost to you. That is part of an OSHA rule. If the box is empty, say so and get more before you start. "We ran out" is not a safe reason to go in with bare hands.
+E:
+Jo needs to change a bed. The patient has loose stool, and some of it is on the rail. What might she touch? Stool. What might get on her clothes? Stool. Will it splash? Not likely.
+
+So she needs gloves and a gown. She reads the door, and there is a contact sign, too. She puts on the gown and then the gloves. After the dirty part, she changes gloves and cleans her hands before she puts on the fresh sheets.
+A: Put on a pair of gloves and dab a little washable paint or lotion on them. Take them off as you learned. Did any get on your skin?
+P You are going to help a patient brush his teeth. What do you wear? | Gloves, since you will touch the inside of the mouth. Add a mask and eye wear if it may splash.
+P You are going to take a walk down the hall with a healthy, dry patient. Gloves? | No, unless a sign says so. Clean your hands before and after.
+Q How should you choose your gear? | *By what you may touch or be splashed with | That is how Standard Precautions work. || By how sick the patient looks to you | You cannot tell by looking. || By what the last worker had on | The last task may have been different. || By which box is the closest one | Handy is not the same as right.
+Q What comes off first in the common order? | *The gloves | They are the dirtiest part. || The mask | It comes off last. || The gown | The gloves come before it. || It never matters | The order keeps germs off you.
+Q You just cleaned stool from a patient. Now you need to wash his face. What do you do first? | *Change gloves and clean your hands | You are going from dirty to clean. || Rinse the gloves in the sink | Gloves are not made to be washed. || Turn the gloves inside out | The germs would touch your skin. || Go on, since it is the same patient | You would move the germs to his face.
+T:
+There was a time when people thought that a doctor's coat with blood on it was a sign of a good doctor. It is true. We have come a long way.
+
+Today we know better, and we have better clothes for it. In this lesson, you will learn how to choose your gear in five seconds, and how to take it off without wearing your day's work home.
+X:
+A new PCT is so careful that she wears gloves all day. She walks down the hall in them, opens doors and types. An older worker asks, "What do you think is on those by now?" The young woman looks at her blue hands. She takes them off and never does it again. She had been so careful, and she had been the glitter.
+K Why do people make the most mistakes when they take gear off? | A strong answer says they are tired and rushed, and the outside is dirty.
+K How could you make a patient feel less alone when you have to wear a mask and a gown? | A strong answer names eyes, voice, name or time.
+N The sign says that you need a fitted N95. You have not been fit tested. What is best? | *Stay out and tell the nurse | Wear two plain masks in its place | Hold your breath and be quick about it | Borrow one from a friend who has been fitted || A mask that does not fit does not protect you. Someone who has been fitted can go in.
+O You took off gloves without touching the outside | You can match gear to a task
+R What do you do to feel like yourself again after a hard day?
+W how to put on and take off PPE CDC
+S STD CORE OSHA
+
+#L Sharps, blood and spills | State how to avoid a needle injury and list the first steps after contact with blood.
+V Sharp | Anything that can cut or poke the skin, such as a needle.
+V Sharps container | A hard, closed box for used sharps.
+V Exposure | When blood or body fluid gets into your eye, mouth, cut or under your skin.
+C:
+A used needle is a very small thing that can change a life. Some germs live in blood. The ones that people talk about the most are hepatitis B, hepatitis C and HIV. They are called bloodborne pathogens. A poke from a used needle can pass them on.
+
+Most of the time, it does not. But you should do all you can so that you never have to wonder.
+
+Here are the main rules.
+
+Know where it is. If someone near you has a sharp in hand, give that person room. Do not bump, rush or reach across.
+
+Never put the cap back on a used needle with two hands. Never bend it or break it.
+
+Put it in the sharps container right after it is used. Do not lay it on the bed or the tray. The person who uses it should throw it away.
+
+Look before you reach. Do not put your hand into a sharps container, a trash bag or a pile of sheets. Carry bags away from your legs. Needles hide in beds.
+
+Do not fill the container past the line. If it is full, tell someone and get a new one.
+
+If you find a loose needle, do not pick it up with your fingers. Follow your policy. That may mean tongs and a container brought right to the needle. Or it may mean that you guard the spot and call someone.
+
+Not all sharps are needles. Broken glass counts. So do small blades and the lancets used for a finger stick. Never pick up broken glass with your hands, even in gloves. Use a brush and a pan or tongs.
+D:
+What if it happens? You feel the poke. Do these things right away.
+
+One. Wash the spot with soap and water. If blood got in your eyes, rinse them with clean water or saline. If it got in your nose or mouth, flush with water. Do not squeeze it hard, cut it or put bleach on it.
+
+Two. Tell your boss or the charge nurse at once.
+
+Three. Get medical care right away. This is not a "see how I feel" thing. For HIV, there is medicine that can lower the chance of getting it, and it works best when it is started as soon as it can be, within hours. It is not started after 72 hours. For hepatitis B, there are steps to take as well.
+
+Four. Fill out the report. Note the time, the place, the kind of sharp and the patient.
+
+Do not feel ashamed, and do not hide it. It happens to very good workers. The report helps you get care, and it may help you if you get sick later. It also shows the workplace where the danger is.
+
+You have rights here. An OSHA rule for bloodborne pathogens says that employers must have a written plan to protect workers who may be in contact with blood. They must give you training and safety gear. They must offer the hepatitis B vaccine at no cost to workers who have this kind of risk. They must also give medical follow-up after an exposure. Take the vaccine if you can. Ask to see the plan. It is your right.
+
+What about spills? A small spill of blood on the floor is a slip risk and a germ risk. First, keep people away. Put on gloves, and more gear if it may splash. Soak it up with paper towels or a spill kit. Throw those in the right bag. Then use the cleaner that your workplace has chosen for blood, and leave it wet for the time on the label. That part is the one people skip. A cleaner needs time to work. Then clean your hands. If it is big, call the team that is trained for it.
+
+Bags and boxes have colors and signs for a reason. Red bags or a sign with three curved horns mean biohazard. Do not put normal trash in them, since it costs a lot to treat. Do not put bloody things in normal trash, since someone will pick up that bag.
+E:
+Sam is pulling the sheets off a bed. He feels a sting in his thumb. A lancet was in the folds.
+
+He stops. He goes to the sink and washes with soap and water. He tells the charge nurse, "I got stuck with a used lancet at 10:15, room 7." She sends him to be seen at once and calls for someone to cover. He fills out the report. That week, the unit starts to check each bed for sharps before anyone strips it.
+A: Find out where you would go, day and night, if you had an exposure at your job or school. Write the place and the phone number on a card.
+P Name the first two steps after a needle stick. | Wash with soap and water. Then tell your boss or the charge nurse right away so that you can get care.
+P The sharps box is full to the top, and you have a used lancet in your hand. What do you do? | Do not push it in. Find another container that has room, and report the full one.
+Q What should you do with a used needle? | *Put it straight in the sharps container | That takes away the chance of a poke. || Put the cap back on with both hands | Many pokes happen just that way. || Lay it on the tray for a minute | Someone could be hurt. || Drop it in the nearest trash can | It could poke the person who takes the bag.
+Q You get blood in your eye. What comes first? | *Rinse it with clean water or saline | Then report it and get care. || Finish the task and rinse it later | Time matters. || Rub it with a clean, dry towel | Rubbing can push it in. || Wait to see if it turns red | You cannot tell the risk by looking.
+Q How soon should you get care after a needle stick? | *Right away, within hours | Some medicine works best when it is started soon. || Within about a month | That is much too late for some care. || Only if the patient looked sick | You cannot tell by looking. || Only if the spot gets infected | The germs in question may show no sign.
+T:
+I want to talk to you about the smallest thing that scares people the most in this job. You are right to respect it. You do not need to be afraid of it.
+
+There are only a few rules. People who follow them can work for 30 years and never get stuck. And if it does happen, you will know just what to do. Let's go step by step.
+X:
+A cleaner at a clinic feels something sharp through a trash bag. It misses her leg by an inch. She sets the bag down, marks it and calls the manager. They find three needles in the normal trash. The manager does not ask, "Who did it?" She asks, "Where is the nearest sharps box?" It was two rooms away. By noon, there is one on that wall.
+K Why do people put off a report after a poke? | A strong answer names shame, rush or doubt, and says why fast care matters.
+K What would you say to a coworker who just got stuck? | A strong answer is calm and helps the person wash, report and go.
+N You see a used needle on the floor by a bed. What is best? | *Guard the spot and follow the policy to pick it up safely | Pick it up fast with your gloved fingers | Kick it under the bed so that no one steps on it | Leave a note on the door for the next shift || Gloves do not stop a needle. Keep people away and use the right tool or call for help.
+O You can name four sharps rules | You know where to go after an exposure
+R Whose example makes you want to be careful?
+W needlestick injury what to do first steps
+S OSHA CORE
+
+#L Clean and safe surroundings | Clean shared equipment and a patient's space in the right order and handle dirty sheets safely.
+V Clean | To remove dirt that you can see.
+V Disinfect | To kill many germs on a surface with a product made for it.
+V Contact time | How long a surface must stay wet for the product to work.
+C:
+Look around a hospital room. The bed rail. The call button. The tray table. The phone. The light switch. The bathroom handle. Many hands touch these each day. They are called high-touch surfaces, and germs can wait there for the next hand.
+
+Cleaning and disinfecting are two steps. Cleaning takes off the dirt. Disinfecting kills many of the germs that are left. If there is dirt on it, clean it first. A disinfectant does not work well through dirt.
+
+Read the label. It tells you what the product kills, what it is safe on, what gear to wear and how long the surface must stay wet. That time is called the contact time. It may be one minute, or it may be ten. If you wipe it and dry it right away, you have made it shiny, not safe.
+
+Things that go from patient to patient must be cleaned between each one: blood pressure cuffs, stethoscopes, thermometers, lifts, wheelchairs and scales. Clean it when you are done, not when you need it next. Then the next person can trust it.
+
+Work from clean to dirty and from top to bottom. Do the tray table before the toilet. Use a fresh wipe when one is dirty or dry. If you go back and forth, you just move the germs around.
+
+Keep clean and dirty apart. Clean things have a shelf or a room. Dirty things have another. Never set a clean sheet on the floor. Never bring a stack of extra sheets into one room and then carry the rest to the next.
+
+If something is made to be used once, use it once. Then throw it away.
+D:
+Dirty sheets carry germs and sometimes sharps. Wear gloves. Look for hidden things: needles, hearing aids, teeth, glasses. A lost hearing aid can cost a family a great deal. Roll the sheets inward, with the dirty part inside. Hold them away from your clothes. Do not shake them, since that sends germs into the air. Put them right in the bag in the room. Do not put them on the chair or the floor. Take off your gloves and clean your hands before you touch the fresh ones.
+
+A safe space is not only about germs. Each time you leave, take ten seconds and look. Is the bed low? Are the wheels locked? Is the call light in reach? Is there a clear path to the bathroom, with no cords or wet spots? Are the glasses, the water and the phone close? Ask, "Do you need to use the bathroom before I go?" Many falls happen when someone tries to get there alone.
+
+Cleaning products can hurt people. Never mix them. Bleach mixed with ammonia or with an acid makes a gas that can harm your lungs. Keep each product in its own bottle, with its label. Do not pour one into a water bottle. Keep them away from patients who may be confused. Each workplace has safety data sheets that tell you what to do if a product gets in your eyes or on your skin. Know where they are.
+
+You may share this work with the people who clean the building. They are part of the team that stops infections, and they are often left out. Learn their names. If they tell you that a room is not ready, it is not ready.
+
+Your own things count. Wipe down your phone, your pen and your badge. If you can, keep your work shoes at work. Wash your work clothes by themselves in warm or hot water, as your policy or the label says. Do not wear them to the store on the way home.
+
+When you are short on time, do the things that count the most: hands, high-touch surfaces and shared equipment. If you truly cannot get it done, say so. "I did not have time to clean the lift" is a sentence that keeps someone safe.
+E:
+Rae has just used a blood pressure cuff on Mr. Kim. She goes to the hall, takes a wipe and looks at the label: two minutes. She wipes the cuff, the tube and the screen until they are wet. She leaves them to air-dry while she writes down the numbers. She cleans her hands.
+
+It cost her no extra time. The next patient, who has a weak immune system, gets a safe cuff.
+A: Read the label on a cleaner at home. Find what it kills, the gear it calls for and the contact time. Have you been leaving it wet for long enough?
+P Put these in order: disinfect the tray table, clean up the spilled soup on it, let it stay wet for the time on the label. | Clean up the soup, disinfect it, let it stay wet.
+P Name four things to check before you leave a room. | Bed low, wheels locked, call light in reach, clear path. Glasses and water count, too.
+Q The label says "contact time 3 minutes." What does that mean? | *Keep the surface wet for 3 minutes | It needs that time to kill the germs. || Scrub hard for 3 minutes | It is about staying wet. || Wait 3 minutes before you wipe | You wipe first and leave it wet. || Use it up to 3 times a day | It does not say how often.
+Q When should you clean a shared blood pressure cuff? | *After each patient | Then it is ready and safe for the next one. || Once at the start of the shift | It will touch many arms after that. || When you can see dirt on it | Germs cannot be seen. || At the end of each week | Far too many people would share it.
+Q How should you handle dirty sheets? | *Roll them in, hold them away and bag them in the room | It keeps germs off you and out of the air. || Shake them out to find things that are lost | That spreads germs into the air. || Hug them to your chest so that none fall | Germs get on your clothes. || Set them on the floor until you have time | That spreads germs to the floor.
+T:
+You know that lemon smell that says "clean"? It is a nice smell. It does not prove a thing.
+
+Clean is not a smell or a shine. It is a few steps, done in order, with enough time for the product to work. In this lesson, you will learn how to make a space that is truly safe for the person who has to sleep there tonight.
+X:
+A unit has a lot of falls at about 5:00 in the morning. A PCT keeps a list. Most of the people were on their way to the bathroom, and in half of the rooms, the floor was still wet from cleaning. She talks to Mr. Ellis, who mops. "What if you did the floors at 6:00, and I took people to the bathroom at 4:30?" He nods. Falls drop that month. Two people talked. That was the whole plan.
+K Which high-touch surface do you think gets forgotten the most? | A strong answer picks one and says who touches it.
+K Why is it better to clean shared things right after you use them? | A strong answer says the next person can trust them, even in an emergency.
+N You want a stronger cleaner. A coworker says to mix bleach with the other one. What is best? | *Never mix them. Use one product as the label says | Mix a small amount in a bucket near a window | Mix them, but wear gloves and hold your breath | Mix them only for the bathroom floor || Some mixes make a gas that can hurt your lungs. One product, used right, does the job.
+O You found the contact time on a label | You can do the ten-second room check
+R What makes a room feel safe to you?
+W hospital room cleaning high touch surfaces steps for nursing assistants
+S CORE STD
