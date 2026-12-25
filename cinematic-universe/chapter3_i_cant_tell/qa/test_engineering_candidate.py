@@ -14,7 +14,7 @@ def py(s, *a): return subprocess.run([sys.executable, str(E / s), *map(str, a)],
 def raw(*a): return subprocess.run(["ffmpeg", "-v", "error", *map(str, a), "-"], capture_output=True).stdout
 def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()
 def refused(n, r): ok("refuses " + n, r.returncode != 0 and "Traceback" not in r.stderr, r.stderr.strip()[-120:])
-with tempfile.TemporaryDirectory(dir="/home/claude/ch3_tests") as t:
+with tempfile.TemporaryDirectory(dir=os.environ.get("MCLEARN_TMP") or None) as t:
     t = pathlib.Path(t)
     def slates(d, size, less=0):
         (t / d).mkdir()

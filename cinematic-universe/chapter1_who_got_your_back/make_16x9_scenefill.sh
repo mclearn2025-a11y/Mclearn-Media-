@@ -7,7 +7,8 @@
 set -e
 IN="$1"; OUT="$2"; A="${3:-$(dirname "$0")/wide_assets}"; shift 3 2>/dev/null || shift $#
 [ "$IN" = "$OUT" ] && { echo "refusing to overwrite input"; exit 1; }
-ffmpeg -y -v error -stats "$@" -i "$IN" \
+[ -e "$OUT" ] && { echo "refusing to overwrite: $OUT"; exit 1; }
+ffmpeg -n -nostdin -v error -stats "$@" -i "$IN" \
  -loop 1 -i "$A/shade_left.png" -loop 1 -i "$A/shade_right.png" -loop 1 -i "$A/feather.png" -filter_complex "\
 [0:v]scale=608:1080,setsar=1,format=gbrp,split=5[fg][le][re][lm][rm];\
 [le]crop=12:1080:0:0,scale=170:270,gblur=sigma=0.6:sigmaV=10,scale=680:1080[les];\

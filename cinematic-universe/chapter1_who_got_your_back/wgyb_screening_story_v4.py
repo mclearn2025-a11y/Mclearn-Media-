@@ -127,6 +127,7 @@ def main():
     ap.add_argument("--out", default=os.path.join(HERE, "MP_Who_Got_Your_Back_The_Screening_Story_v4.mp4"))
     ap.add_argument("--test", type=float, default=0, help="render only the first N seconds")
     a = ap.parse_args()
+    if os.path.exists(a.out): raise SystemExit(f"refusing to overwrite: {a.out}")
     dur = a.test or DUR
     tmp = os.path.join(HERE, "_build"); os.makedirs(tmp, exist_ok=True)
 
@@ -177,7 +178,7 @@ def main():
     f.append(f"[{km}:v]fps={FPS},format=yuv420p,setsar=1[m]")
     f.append(f"[{prev}][m]overlay=0:0:eof_action=pass:enable='not({cond})',format=yuv420p[vout]")
 
-    cmd = ["ffmpeg", "-y", "-v", "error", "-stats"] + inputs + [
+    cmd = ["ffmpeg", "-n", "-v", "error", "-stats"] + inputs + [
         "-filter_complex", ";".join(f), "-map", "[vout]", "-map", "0:a", "-c:a", "copy", "-t", str(dur),
         "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-maxrate", "10M", "-bufsize", "20M",
         "-profile:v", "high", "-pix_fmt", "yuv420p", "-color_primaries", "bt709", "-color_trc", "bt709",

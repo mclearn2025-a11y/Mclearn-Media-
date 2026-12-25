@@ -11,9 +11,9 @@ Fails if the public output contains source tools, plans, drafts, cloud-function 
 import fnmatch, os, shutil, subprocess, sys, tempfile
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..', '..'))
-FORBIDDEN_DIRS = ['tools', 'plan', 'drafts', 'functions', '.github', '.git', 'node_modules', 'source']
+FORBIDDEN_DIRS = ['tools', 'cinematic-universe', 'plan', 'drafts', 'functions', '.github', '.git', 'node_modules', 'source']
 FORBIDDEN_FILES = ['*.py', '*.md', '.env', '.env.*', '*.pem', '*.key', 'wrangler.toml', 'wrangler.jsonc', '.assetsignore', '.gitignore', '.dev.vars', 'evidence.json']
-MUST_IGNORE = ['tools', 'plan', 'functions', '.github', '.git', 'node_modules', '*.md']
+MUST_IGNORE = ['tools', 'cinematic-universe', 'plan', 'functions', '.github', '.git', 'node_modules', '*.md']
 
 def check(pub):
     errors = []

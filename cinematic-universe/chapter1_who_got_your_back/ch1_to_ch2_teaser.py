@@ -126,16 +126,18 @@ def audio(path):
     (st * 32767).astype("<i2").tofile(path)
 
 def main():
+    import os
+    if os.path.exists(OUT): raise SystemExit(f"refusing to overwrite: {OUT}")
     wav = OUT + ".pcm"; audio(wav)
-    p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+    p = subprocess.Popen(["ffmpeg", "-n", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                           "-r", str(FPS), "-i", "-", "-f", "s16le", "-ar", "48000", "-ac", "2", "-i", wav,
                           "-c:v", "libx264", "-preset", "medium", "-crf", "16", "-pix_fmt", "yuv420p",
                           "-c:a", "aac", "-b:a", "320k", "-shortest", "-movflags", "+faststart", OUT],
                          stdin=subprocess.PIPE)
     for k in range(int(DUR * FPS)):
         p.stdin.write(frame_at(k / FPS).tobytes())
-    p.stdin.close(); p.wait()
-    import os; os.remove(wav)
+    p.stdin.close(); code = p.wait(); os.remove(wav)
+    if code: raise SystemExit(f"ffmpeg failed ({code}); do not use {OUT}")
     print("done:", OUT)
 
 if __name__ == "__main__":

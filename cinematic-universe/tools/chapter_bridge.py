@@ -66,6 +66,7 @@ def main():
     for p in [a.prev, a.next]:
         if p and os.path.abspath(p) == os.path.abspath(a.out):
             raise SystemExit("refusing to overwrite an input master")
+    if os.path.exists(a.out): raise SystemExit(f"refusing to overwrite: {a.out}")
     w, h = map(int, a.size.split("x")); F = a.fade
     tmp = tempfile.mkdtemp(); png = os.path.join(tmp, "card.png"); card(png, w, h, a.number, a.title, a.line)
     fit = f"scale={w}:{h}:force_original_aspect_ratio=decrease,pad={w}:{h}:(ow-iw)/2:(oh-ih)/2:black,setsar=1,fps={a.fps},format=yuv420p"
@@ -86,7 +87,7 @@ def main():
               "[aa][sil][ba]concat=n=3:v=0:a=1[a]"]
     else:
         f += [f"[v1]fade=t=out:st={a.tail + a.card - F - 0.6}:d=0.6[v]", "[aa][sil]concat=n=2:v=0:a=1[a]"]
-    subprocess.run(["ffmpeg", "-y", "-v", "error", *inputs, "-filter_complex", ";".join(f),
+    subprocess.run(["ffmpeg", "-n", "-v", "error", *inputs, "-filter_complex", ";".join(f),
                     "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-crf", "18", "-preset", "medium",
                     "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "320k", "-movflags", "+faststart", a.out], check=True)
     print("done:", a.out)

@@ -52,6 +52,7 @@ def main():
     a = ap.parse_args()
     if os.path.abspath(a.out) in (os.path.abspath(a.sting), os.path.abspath(a.next)):
         raise SystemExit("refusing to overwrite an input")
+    if os.path.exists(a.out): raise SystemExit(f"refusing to overwrite: {a.out}")
     w, h = probe(a.sting)
     png = os.path.join(tempfile.mkdtemp(), "title.png"); title_png(png, w, h)
     fit = f"scale={w}:{h}:force_original_aspect_ratio=decrease,pad={w}:{h}:(ow-iw)/2:(oh-ih)/2:black,setsar=1,fps={a.fps},format=yuv420p"
@@ -65,7 +66,7 @@ def main():
          f"[1:a]aformat=sample_rates=48000:channel_layouts=stereo,afade=t=in:st=0:d=0.8[na]",
          f"[sa][na]acrossfade=d={XF}[a]"]
     total = CUT - XF + a.next_len
-    cmd = ["ffmpeg", "-y", "-v", "error", "-i", a.sting, "-ss", str(a.next_start), "-t", str(a.next_len), "-i", a.next,
+    cmd = ["ffmpeg", "-n", "-v", "error", "-i", a.sting, "-ss", str(a.next_start), "-t", str(a.next_len), "-i", a.next,
            "-loop", "1", "-framerate", str(a.fps), "-t", f"{total:.3f}", "-i", png,
            "-filter_complex", ";".join(f), "-map", "[v]", "-map", "[a]", "-t", f"{total:.3f}",
            "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-pix_fmt", "yuv420p",

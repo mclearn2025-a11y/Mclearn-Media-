@@ -129,6 +129,7 @@ def main():
         SECTIONS = [(max(0.0, t - off), n, ti) for i, (t, n, ti) in enumerate(SECTIONS) if i >= live]
     if os.path.abspath(out) in (os.path.abspath(master), os.path.abspath(sting)):
         raise SystemExit("refusing to overwrite an input")
+    if os.path.exists(out): raise SystemExit(f"refusing to overwrite: {out}")
     A = os.path.join(os.path.dirname(os.path.abspath(out)), "_room_assets"); os.makedirs(A, exist_ok=True)
     make_wall(f"{A}/wall.png"); make_frame(f"{A}/frame.png"); make_spill_mask(f"{A}/spill.png"); make_right(f"{A}/right.png")
     for i, (_, n, t) in enumerate(SECTIONS): make_section(f"{A}/sec{i}.png", n, t)
@@ -167,7 +168,7 @@ def main():
         f.append(f"[0:a]aformat=sample_rates=48000:channel_layouts=stereo,apad=whole_dur={MASTER_DUR}[ma]")
         f.append(f"[{ks}:a]aformat=sample_rates=48000:channel_layouts=stereo[sa]")
         f.append(f"[ma][sa]acrossfade=d={XF}[a]"); amap = "[a]"; tail = []
-    cmd = ["ffmpeg", "-y", "-v", "error", "-stats"] + inp + ["-filter_complex", ";".join(f), "-map", "[v]", "-map", amap] \
+    cmd = ["ffmpeg", "-n", "-v", "error", "-stats"] + inp + ["-filter_complex", ";".join(f), "-map", "[v]", "-map", amap] \
           + tail + ["-c:v", "libx264", "-preset", "medium", "-crf", "18", "-maxrate", "8M", "-bufsize", "16M",
                     "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "320k", "-movflags", "+faststart", out]
     subprocess.run(cmd, check=True); print("done:", out)
