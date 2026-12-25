@@ -1,0 +1,6 @@
+MP_WGYB_Ch1_D_plus_Lyrics_TEST_1m20-2m30.mp4  (25 frames)
+   cleaned pixels :  10.2 streaks/100k px, length 20.3, lift 43.9
+   untouched sky  :   3.7 streaks/100k px, length 19.8, lift 29.5
+MP_WGYB_Ch1_D_plus_Lyrics_TEST_v2_1m20-2m30.mp4  (25 frames)
+   cleaned pixels :   3.3 streaks/100k px, length 13.7, lift 25.7
+   untouched sky  :   3.4 streaks/100k px, length 19.8, lift 29.3

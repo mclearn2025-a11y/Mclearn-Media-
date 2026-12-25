@@ -1,0 +1,127 @@
+{
+ "status": "PROVISIONAL - start times from the other Claude chat's speech-recognition alignment (turn 45, list L); not yet verified by listening; ends = next line start - 0.08 s, max 5 s",
+ "clock": "v5",
+ "source_lyrics": "MP Lyrics — Who Got Your Back (Flow Mix · Remastered), Google Drive",
+ "cues": [
+  {
+   "start": 78.5,
+   "end": 81.92,
+   "text": "Now you walking alone in designer scars"
+  },
+  {
+   "start": 82,
+   "end": 85.02,
+   "text": "Still reaching for heaven from where you are"
+  },
+  {
+   "start": 85.1,
+   "end": 86.22,
+   "text": "So tell me…"
+  },
+  {
+   "start": 86.3,
+   "end": 89.92,
+   "text": "When the lights go low, when the truth come out"
+  },
+  {
+   "start": 90,
+   "end": 93.72,
+   "text": "When your whole world shake full of fear and doubt"
+  },
+  {
+   "start": 93.8,
+   "end": 98.8,
+   "text": "When your voice break and nobody sound…"
+  },
+  {
+   "start": 99.7,
+   "end": 101.92,
+   "text": "Who you calling now?"
+  },
+  {
+   "start": 102.0,
+   "end": 104.82,
+   "text": "Who got your back when the night get cold?"
+  },
+  {
+   "start": 104.9,
+   "end": 108.62,
+   "text": "Who stay solid when your heart feel broke?"
+  },
+  {
+   "start": 108.7,
+   "end": 112.72,
+   "text": "When your world fall down and your friends let go"
+  },
+  {
+   "start": 112.8,
+   "end": 116.12,
+   "text": "Who got your back when you out here alone?"
+  },
+  {
+   "start": 116.2,
+   "end": 119.72,
+   "text": "When you lose your faith and your mind feel trapped"
+  },
+  {
+   "start": 119.8,
+   "end": 123.62,
+   "text": "When it feel like life coming off the tracks"
+  },
+  {
+   "start": 123.7,
+   "end": 127.82,
+   "text": "In your darkest moments, when the tears fall back…"
+  },
+  {
+   "start": 127.9,
+   "end": 129.72,
+   "text": "Who got your back?"
+  },
+  {
+   "start": 129.8,
+   "end": 132.02,
+   "text": "Who got your back?"
+  },
+  {
+   "start": 132.1,
+   "end": 134.22,
+   "text": "Everybody cheers when you make that climb"
+  },
+  {
+   "start": 134.3,
+   "end": 136.52,
+   "text": "Disappear soon as you lose that shine"
+  },
+  {
+   "start": 136.6,
+   "end": 139.22,
+   "text": "Funny how love got conditions attached"
+  },
+  {
+   "start": 139.3,
+   "end": 142.82,
+   "text": "When your life don’t look like a highlight match"
+  },
+  {
+   "start": 142.9,
+   "end": 145.62,
+   "text": "You poured your heart in bottomless cups"
+  },
+  {
+   "start": 145.7,
+   "end": 148.82,
+   "text": "Tryna save people who don’t want love"
+  },
+  {
+   "start": 148.9,
+   "end": 151.12,
+   "text": "You learned too quick who real, who fake"
+  },
+  {
+   "start": 151.2,
+   "end": 154.12,
+   "text": "Who celebrate you and who just wait"
+  }
+ ]
+}

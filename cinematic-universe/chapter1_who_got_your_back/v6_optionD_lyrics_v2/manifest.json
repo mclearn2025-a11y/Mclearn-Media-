@@ -1,0 +1,144 @@
+{
+ "package": "MP_WGYB_Ch1_D_plus_Lyrics_TEST_v2",
+ "created": "2026-12-25",
+ "release": "HOLD",
+ "references_not_included": [
+  {
+   "file": "MP_WGYB_Ch1_Screening_Story_v5_9x16.mp4",
+   "sha256": "c739baf56e93f29963fb11c13fd89a74c8798725a6b14850e4aadaa69e3724e9",
+   "status": "v5 master, unchanged"
+  },
+  {
+   "file": "MP_WGYB_Ch1_Screening_Room_v5_16x9.mp4",
+   "sha256": "d16dac35583c09b26672534ad93547aa5e634283d85e43b7a180fa6011c75894",
+   "status": "v5 master, unchanged"
+  }
+ ],
+ "missing": [
+  "retimed 79-cue SRT (other chat)",
+  "Chapter 2 masters (Who Am I chat)",
+  "listening verification of cue times"
+ ],
+ "files": [
+  {
+   "file": "README.md",
+   "bytes": 1751,
+   "sha256": "bfc42a2fbd8f6915b5a4fe1858499a1ca35a042b71c615910ae5f61e3759d357",
+   "status": "verified file"
+  },
+  {
+   "file": "audio/AUDIO_SOURCE.md",
+   "bytes": 682,
+   "sha256": "a6f9424cd6a6ce0c2e7cc3a596c5e8e7c33376fd47d74877fb8125b6306f6f0b",
+   "status": "verified file"
+  },
+  {
+   "file": "captions/CUE_TIMING_TABLE_for_listening_check.csv",
+   "bytes": 3966,
+   "sha256": "718134cdf010261360789621644eceab34aa0129782cb11710400904f3e33045",
+   "status": "provisional (timing not verified by ear)"
+  },
+  {
+   "file": "captions/CUE_TIMING_TABLE_for_listening_check.md",
+   "bytes": 3474,
+   "sha256": "aa15f7d58109dd8ad52df5282815a2dae317046d8ce62b6817c227bbbb7c24ef",
+   "status": "provisional (timing not verified by ear)"
+  },
+  {
+   "file": "captions/ch1_cues_1m20-2m30_PROVISIONAL.json",
+   "bytes": 2667,
+   "sha256": "6e9ca2c931241007fb7c41f6b94b3ad2dc2861340aa541c71f7aa85f3a3d7e07",
+   "status": "provisional (timing not verified by ear)"
+  },
+  {
+   "file": "captions/ch1_cues_1m20-2m30_PROVISIONAL_testfileclock.srt",
+   "bytes": 1762,
+   "sha256": "24aa4047f4b049a5e90ecece23211081a1ce910ca9d13abba7c2e4495324b128",
+   "status": "provisional (timing not verified by ear)"
+  },
+  {
+   "file": "captions/ch1_cues_1m20-2m30_PROVISIONAL_v5clock.srt",
+   "bytes": 1762,
+   "sha256": "ce8b8d39231d217d1d10bed00c3dca62e89af9db7517aeb712b8f509fa951f82",
+   "status": "provisional (timing not verified by ear)"
+  },
+  {
+   "file": "images/contact_sheet_v2_15_moments.png",
+   "bytes": 1932213,
+   "sha256": "80f1b74f276275703020b04615b2ea97280c63d8a473b11d887f04649cb3a106",
+   "status": "verified file"
+  },
+  {
+   "file": "qa/MP_WGYB_Ch1_D_plus_Lyrics_TEST_v2_1m20-2m30_log.json",
+   "bytes": 138862,
+   "sha256": "58a0e394f5e2d7b8cfd4f24f9a28ddcff98172c5b297da3fb7da8d8bb5a02eef",
+   "status": "verified file"
+  },
+  {
+   "file": "qa/QA_REPORT.md",
+   "bytes": 5542,
+   "sha256": "5c3006c0706669e3c7460e8244e507dbe5815eef7cbb194d8b42aacc7483bedd",
+   "status": "verified file"
+  },
+  {
+   "file": "qa/qa_ocr_v2.txt",
+   "bytes": 143,
+   "sha256": "8e5ca42b833a185e91182d50ded7c425f2129f32ebc25283793645c3d69840ba",
+   "status": "verified file"
+  },
+  {
+   "file": "qa/qa_rain_v1_v2.txt",
+   "bytes": 383,
+   "sha256": "21d83842af8c240149f05a50424776ca59aeac6e832e0bccf00572ea6799e9e9",
+   "status": "verified file"
+  },
+  {
+   "file": "source/ch1_scene_lyric_rebuild.py",
+   "bytes": 19570,
+   "sha256": "8993c4a2f521afcc45e02842c31c71b06dc42ad66c9cdbbe54bb30b515dc23aa",
+   "status": "verified file"
+  },
+  {
+   "file": "source/preview_frames.py",
+   "bytes": 1523,
+   "sha256": "2c020a5e2990c5fe98cfa0ee9b6fcd11b6b7e41745ecda1699b451aa0e9deb97",
+   "status": "verified file"
+  },
+  {
+   "file": "source/qa_rain_match.py",
+   "bytes": 2302,
+   "sha256": "667e800aa8a1481b45f85e6672bdb57898b0748a54eb244693d1edeeb8510fc7",
+   "status": "verified file"
+  },
+  {
+   "file": "source/rain_stats.py",
+   "bytes": 808,
+   "sha256": "4d224a69cd0266e245322c603c7e319b8123c3987d3c21120bd5f168b9ad4769",
+   "status": "verified file"
+  },
+  {
+   "file": "source/wgyb_16x9_screening_room.py",
+   "bytes": 10861,
+   "sha256": "b59bba9ded4ab8592d5c4326a6b171f2e0d98fe2e9cb6d78d104c624ddbe5346",
+   "status": "verified file"
+  },
+  {
+   "file": "video/MP_WGYB_Ch1_D_plus_Lyrics_TEST_v2_16x9_1m20-2m30.mp4",
+   "bytes": 39562362,
+   "sha256": "48907b141f236c0ee7db37894b2511d5e921be3c74ea96bdda9b49ec76ea6087",
+   "status": "test candidate"
+  },
+  {
+   "file": "video/MP_WGYB_Ch1_D_plus_Lyrics_TEST_v2_1m20-2m30.mp4",
+   "bytes": 90492910,
+   "sha256": "72877c9cb2683f39e9343cdd003119c2c06ebbf9459d4c498157ac83ffb7fdad",
+   "status": "test candidate"
+  },
+  {
+   "file": "video/MP_WGYB_Ch1_D_plus_Lyrics_v2_SideBySide_1m20-2m30.mp4",
+   "bytes": 28841423,
+   "sha256": "e2fcb323d662b5b61e4c25cdbeb75e804528e8773322cced0e9f2b43c94a53b2",
+   "status": "test candidate"
+  }
+ ]
+}
