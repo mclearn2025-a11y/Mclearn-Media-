@@ -51,6 +51,7 @@ const HS_MAP = {
   filmmaking:['Fine arts', '9-12', 'Plan, shoot and edit short films.'],
   music:['Fine arts', '9-12', 'Music creation, recording and the music business.'],
   publishing:['English language arts', '9-12', 'Writing and publishing: drafting, editing and releasing a book. Fits a writing or composition elective.'],
+  thinking:['Study skills', '6-12', 'Patterns, logic, memory, planning and problem solving.'],
   prompting:['Technology', '6-12', 'Asking AI clear questions, checking answers and staying safe.'],
   ai:['Technology', '9-12', 'Using AI tools well and safely for school, work and projects.'],
   leadership:['Electives and life skills', '9-12', 'Leading yourself and others: goals, communication, teams and service.'],

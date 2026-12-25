@@ -9,7 +9,7 @@ const [out, shard = 0, shards = 1] = process.argv.slice(2);
   await p.addInitScript(() => localStorage.setItem('mclearn_tour_v1', '1'));
   await p.goto('http://localhost:8799/index.html#home'); await p.waitForFunction(() => window.voiceScript);
   const L = await p.evaluate(() => courses.map(c => c.slug)), res = {};
-  for (const slug of L.filter((_, k) => k % shards === +shard)) {
+  for (const slug of (process.env.SLUGS ? process.env.SLUGS.split(",") : L.filter((_, k) => k % shards === +shard))) {
     res[slug] = {};
     for (let i = 0; ; i++) {
       await p.evaluate(h => { document.querySelector('#main').innerHTML = ''; location.hash = h; }, `lesson-${slug}-${i}`);
@@ -20,7 +20,7 @@ const [out, shard = 0, shards = 1] = process.argv.slice(2);
     const Q = await p.evaluate(s => window.questionScript && window.questionScript(s), slug); if (Q && Object.keys(Q).length) res['q-' + slug] = Q; // questions, answers and reasons, 5 questions to a pack
     console.error(slug, Object.keys(res[slug]).length, 'lessons,', Object.keys(Q || {}).length, 'question packs');
   }
-  if (+shard === 0) { const K = await p.evaluate(() => k12Script()); for (const c in K) res[c] = Object.fromEntries(K[c].entries()); console.error('k12', Object.keys(K).length); }
-  if (+shard === 0) { await p.goto('http://localhost:8799/kids/index.html'); await p.waitForFunction(() => window.kidsScript); res.kids = Object.fromEntries((await p.evaluate(() => kidsScript())).entries()); console.error('kids', Object.keys(res.kids).length); }
+  if (+shard === 0 && !process.env.SLUGS) { const K = await p.evaluate(() => k12Script()); for (const c in K) res[c] = Object.fromEntries(K[c].entries()); console.error('k12', Object.keys(K).length); }
+  if (+shard === 0 && !process.env.SLUGS) { await p.goto('http://localhost:8799/kids/index.html'); await p.waitForFunction(() => window.kidsScript); res.kids = Object.fromEntries((await p.evaluate(() => kidsScript())).entries()); console.error('kids', Object.keys(res.kids).length); }
   require('fs').writeFileSync(out, JSON.stringify(res)); await b.close();
 })();

@@ -1,0 +1,316 @@
+#U Problem solving | Use a clear path to define a problem, try strategies, fix what is broken, decide and learn from the result.
+
+#L What is the real problem? | State a problem clearly by naming the goal, the facts, what is missing and what is in the way.
+V Problem | A gap between what you have and what you want.
+V Root cause | The deepest reason that something happens.
+V Given | A fact that you already have.
+C:
+A lot of hard work goes into solving the wrong problem. So before you fix it, find out what it is.
+
+A problem is a gap. Here is what I have. Here is what I want. Something is in the way.
+
+Use four short questions.
+
+What do I want? "I want to get to work on time."
+What do I know? "I have been late four times this month. The bus came at 7:40 each time, not 7:20."
+What do I not know? "Is it late each day or only on some days?"
+What is in the way? "The next bus is the only one I can catch."
+
+Now say the problem in one line: "The 7:20 bus often comes late, and I need a way to be at work by 8:00 even when it does." That is much better than "I am always late" or "The bus is awful." It does not blame, and it leaves room for more than one answer.
+
+Do not put an answer inside the problem. "I need a car" is an answer. Why do you need it? "To get to work on time." Now there are more ways: a ride with a coworker, an earlier bus, a bike or a new start time.
+
+To go deeper, ask why, more than once.
+
+The floor is wet. Why? The pipe drips. Why? The washer is worn out. Why? It is 20 years old, and no one checks them. If you only mop, you will mop each day. If you change the washer, it stops. If you check all of them once a year, it does not start again.
+
+Stop asking when you reach something that you can do something about. "Why? Because water flows down" is true, but it does not help you.
+D:
+In math class, the same four questions work on a word problem. What does it ask for? What numbers do I have? Is there anything here that I do not need? What is the link between them? Say the question in your own words before you touch a number. A good test: cover the numbers with your hand, and tell the story. If you can tell the story, you are ready.
+
+Extra facts are common. "Sam has 3 dogs. He buys 4 bags of food at $12 each. How much does he spend?" The dogs do not matter. 4 × 12 = $48. In real life, you have to sort out the extra facts every day.
+
+Missing facts are common, too. "How long will it take to drive there?" You need the distance and the speed. If one is missing, no amount of thinking will make it appear. Go and get it.
+
+Watch for problems that belong to more than one person. "The kids never clean up" may be one problem for you and a different one for them. Ask, "What gets in your way?" You may hear, "I do not know where things go." Now you need a box with a label, not a speech.
+
+Some problems are really feelings, and they do not want a fix. If a friend says, "My day was awful," ask, "Do you want ideas, or do you want me to listen?" You will save a lot of trouble with that line.
+
+Some problems are not yours to solve alone. Danger at home, thoughts of hurting yourself, a legal paper with a date on it, a lump that you just found. Naming the problem is still the first step. The next one is to call someone who is trained for it. In the United States, you can call or text 988 at any time if you or someone you know is in a crisis. Call 911 if there is danger right now.
+
+Write the problem down before you talk about answers. In a group, have each person write it, and then compare. You will often find that four people came to solve four different things. Fix that first, and the rest of the meeting will take half the time.
+E:
+"My phone is terrible. I need a new one." Is that the problem?
+
+Want: a phone that lasts all day. Know: it dies at 3:00. It is two years old. Do not know: is it the battery or an app? In the way: a new phone costs $500.
+
+Problem in one line: "My phone dies by 3:00, and I need it until 9:00." Now there are cheaper things to try: turn off the app that uses the most power, carry a charger or change the battery.
+A: Take one thing that bothers you. Write the four answers. Then write the problem in one line with no blame and no answer in it.
+P Fix this problem line: "We need to hire more people." | It has an answer in it. Better: "Orders go out two days late, and we want them out in one day."
+P Tom has 5 cousins. He drives 60 miles at 30 miles an hour. How long is the drive? Which fact is extra? | 60 ÷ 30 = 2 hours. The 5 cousins are extra.
+Q Which line states a problem without an answer in it? | *I get to work late when the bus is late | It names the gap and leaves room for ideas. || I need to buy a car this week | That is one answer. || I should quit this job right now | That is an answer, too. || We must get a new bus driver | That jumps to an answer.
+Q Why should you ask "why" more than once? | *To get to a cause that you can fix | Mopping will not stop the drip. || To find out who should be blamed | Blame does not fix the pipe. || To make the other person tired | That does not help anyone. || To use up time before you start | It saves time in the end.
+Q A trip problem gives the distance but not the speed. What should you do? | *Find the speed before you solve it | You cannot get the time without it. || Guess that the speed is zero | Then you would never arrive. || Use the distance as the answer | That is miles, not time. || Decide that it is a trick | A fact is missing, so go and get it.
+T:
+Someone once spent $80 on a new lamp because the old one "stopped working." It was the light bulb. All right, it was a friend of a friend. But we have all bought the lamp.
+
+It feels good to jump in and do something. In this lesson, you will learn to stop for two minutes first. They may be the best two minutes of your day.
+X:
+A diner gets bad reviews: "The food is slow." The owner wants to hire a second cook. His daughter stands by the kitchen with a watch. The food is cooked in nine minutes. Then it sits for eight, because the bell is broken and no one knows it is ready. They buy a $6 bell. The reviews change in a week.
+K What problem did you fix again and again before you found the real cause? | A strong answer names the surface fix and the root cause.
+K Why is it hard to say a problem without blame? | A strong answer says blame feels good or safe, but it closes off ideas and help.
+N Your sister says, "I am so stressed about this move." What is the best first reply? | *Do you want help with it, or do you want to talk? | You should have started packing weeks ago | Here is a list of six things to do first | Everyone gets stressed, so do not worry || Find out which kind of problem it is before you try to solve it.
+O You wrote the problem in one line | There is no blame and no answer in it
+R What problem have you been mopping?
+W how to define a problem root cause five whys
+S IES16 SEP
+
+#L A toolbox of strategies | Choose from six strategies when you do not know what to do next.
+V Strategy | A way to go at a problem.
+V Estimate | A smart guess at a number.
+V Simpler case | A smaller problem of the same kind.
+C:
+What do you do when you do not know what to do? Reach for a tool. Here are six that work on puzzles, on math and on real life.
+
+Draw it. You saw this in Unit 1. When there are parts and places, draw them.
+
+Make a list or a table. When there are many choices, write them in order so that you do not miss one. How many outfits can you make from 3 shirts and 2 pairs of pants? Shirt A with pants 1, A with 2, B with 1, B with 2, C with 1, C with 2. Six.
+
+Guess, check and fix. Two numbers add up to 20, and one is 4 more than the other. Try 10 and 10. The gap is 0. Too small. Try 11 and 9. The gap is 2. Try 12 and 8. The gap is 4. Done. Each guess tells you which way to go. This is not cheating. It is a real method, as long as you learn from each try.
+
+Work backward. You did this with plans. I have $5 left. I spent $8 on lunch, and before that I gave half of my money to my son. How much did I start with? Go back. 5 + 8 = 13. That was half. 13 × 2 = $26.
+
+Try a simpler case. Ten people are at a party, and each one shakes hands once with each other person. How many handshakes? Start small. Two people: 1. Three: 3. Four: 6. Five: 10. The gaps are 2, 3, 4. So six is 15, seven is 21, eight is 28, nine is 36, ten is 45.
+
+Look for a pattern, and use what you know. "Have I seen one like this before?" That is what you just did with the handshakes.
+
+Pick one tool. Give it a few minutes. If you are stuck, do not push harder with the same tool. Change tools.
+D:
+Before you start, estimate. A smart guess tells you if your answer makes sense. You buy 4 things at $19 each. That is close to 4 × 20 = $80. If your phone says $760, you hit a wrong key.
+
+After you finish, look back. This is the step that turns one solved problem into a skill. Ask three things. Does the answer fit all the facts? Is there another way to do it? Where could I use this again? It takes one minute, and most people never do it.
+
+A guide from the U.S. Department of Education for teaching problem solving says much the same: help people watch their own steps, use pictures and drawings, and learn more than one way to solve a problem. That is good advice at any age.
+
+What does it feel like to be stuck? For a lot of us, it feels like being dumb. It is not. Being stuck is what solving feels like from the inside. If you knew what to do right away, it would not be a problem. It would be a chore. So when you feel it, say, "Good. This is the thinking part." Then change tools.
+
+If two tools fail, take a break. Walk around. Wash the dishes. Many people find that an answer comes when they stop pushing. Set a time to come back, so that a break does not turn into quitting.
+
+Ask for help in a way that helps you grow. Do not say, "What is the answer?" Say, "Here is what I tried, and here is where I got stuck. What would you try next?" People love that question, and you keep the skill.
+
+If you are helping someone, do not take the pencil. Ask, "What do you know so far? Could you draw it? What if the numbers were smaller?" Then wait. The person who holds the pencil is the one who learns.
+
+One last tool is to turn the problem around. You want more people to come to your class. Ask, "How could I make sure that no one comes?" Hold it at a bad time. Tell no one. Make it dull. Now do the opposite of each one.
+E:
+A farm has chickens and goats: 8 heads and 22 legs. How many of each?
+
+Guess and check. If all 8 are chickens, there are 16 legs. We need 6 more. Each time we trade a chicken for a goat, we add 2 legs. 6 ÷ 2 = 3 trades. So 3 goats and 5 chickens. Check: 3 × 4 = 12, 5 × 2 = 10, and 12 + 10 = 22. Heads: 3 + 5 = 8. Yes.
+A: Take a problem that you are stuck on. Try two tools from the list. Write what each one showed you.
+P How many ways can you line up three books, A, B and C, on a shelf? Use a list. | Six: ABC, ACB, BAC, BCA, CAB, CBA.
+P You gave away half of your tickets and then 3 more. You have 7 left. How many did you start with? | Work backward. 7 + 3 = 10, and 10 × 2 = 20.
+Q How many outfits can you make with 4 shirts and 3 pairs of pants? | *12 | Each of the 4 shirts goes with 3 pairs: 4 × 3. || 7 | That adds 4 + 3. || 8 | That is 4 × 2, so one pair is left out. || 4 | That counts only the shirts.
+Q You have tried the same tool three times and are stuck. What now? | *Change to a different tool | A new view can open the way. || Use the same tool with more force | It has not worked three times. || Write down any number and move on | That does not solve it. || Decide that you are bad at this | Being stuck is a part of solving.
+Q Why estimate first? | *To see if your answer makes sense | You can catch a wrong key. || To skip doing the real problem | You still need to solve it. || To make the answer come out larger | It does not change the answer. || To show others that you are fast | It is a check, not a race.
+T:
+A carpenter with only a hammer has a very bad day when he meets a screw. He hits it. He hits it harder. He says some words.
+
+We do that with problems, too. One way, over and over, louder. In this lesson, you will put five more tools in the box. Then, when one does not work, you will reach for another and keep your temper.
+X:
+A teacher has to seat 24 people at round tables. Each table holds 5. She guesses 4 tables. That is 20 seats, which is not enough. She tries 5. That is 25 seats, with one left over. It works. Then she looks back: "What if two more people come?" She would need 6 tables. She asks for 6. Four more people come.
+K Which tool do you use the most? Which one do you never use? | A strong answer names both and a time when the second could help.
+K Why does it help to try a smaller case? | A strong answer says it is easy to see what is going on, and the pattern often holds.
+N A child is stuck on a problem and says, "Just tell me!" What is best? | *Say, "Show me what you have so far" | Tell him the answer so that he can go play | Tell him to sit there until he gets it | Take the pencil and do the first half for him || It keeps the thinking with him and shows you where he needs a small nudge.
+O You used two tools on one problem | You looked back at the end
+R When did an answer come to you after you stopped pushing?
+W problem solving strategies draw a picture guess and check work backward
+S IES16 IES1
+
+#L Find the fault: troubleshooting | Find why something stopped working by checking the easy things first and changing one thing at a time.
+V Troubleshoot | To find and fix the cause of a problem step by step.
+V Split in half | To test the middle to see which side has the fault.
+V Last change | What was different just before it broke.
+C:
+The lamp will not turn on. Do you buy a new one? Not yet. Troubleshooting is a way to find the fault without tearing the house apart.
+
+Make sure it is safe. If you see smoke, smell gas or see a bare wire, stop. Get away and call for help.
+
+See it for yourself. "It does not work" could mean ten things. What does it do? What should it do?
+
+Ask what changed. It worked yesterday. What is different today? Did someone move it, update it, clean it or plug in something new? The last change is the first suspect.
+
+Check the easy things first. Is it plugged in? Is it turned on? Is the battery dead? You may feel silly. Do it anyway. Experts do this first, because it is fast and because it is so often the answer.
+
+Split it in half. Power goes from the wall to the cord to the switch to the bulb. Test the middle. Plug a phone charger into the same outlet. Does it charge? Then the wall is fine, and the fault is in the lamp. You just ruled out half of the path with one test. Now try the bulb in another lamp.
+
+Change one thing at a time. If you change the bulb, the cord and the outlet all at once and it works, you will not know why. And you may have thrown out a good bulb.
+
+Write down what you tried. After ten minutes, you will not recall it.
+
+Test the fix. Turn it on and off a few times. Then ask, "Will this happen again? Can I stop it?"
+
+This works on a car, a computer, a recipe, a spreadsheet and a sales plan. Safe, look, what changed, easy first, split, one at a time, test.
+D:
+Let's look at splitting in half with a longer chain. You have a string of 16 lights, and one bad bulb turns them all off. You could test them one by one, and it might take 16 tries. With some kinds of strings, you could test at the middle and find which half has the fault. Now there are 8. Test the middle of those. Then 4, then 2, then 1. Four tests in place of 16. People who write code use the same trick to find a bad line in thousands.
+
+You can do it with time as well. The budget is off, and it was right in January. It is now December. Check July. Is it right? Then the mistake is after July. Check October. You will find the month in three or four looks.
+
+When a thing works sometimes and not others, you have a harder one. Keep a log, as you did in Unit 2. When did it fail? What else was going on? Hot days? Only with one user? Only after lunch? Look for what the bad times share and the good times do not.
+
+Be fair to people. When something goes wrong at work, "Who did it?" makes people hide things. "What happened, and what made it easy to go wrong?" helps them talk. Most mistakes are made by good people in a setup that made the mistake easy. Two bottles look the same. The button for "delete" sits next to "save." Fix the setup, and the next tired person will be safe.
+
+Know when to stop. If it needs a license, high voltage, gas, brakes or a look inside the body, call someone who is trained. Give them your notes. "It clicks, it started on Monday after the storm, and I have changed the battery." You will save them an hour and save yourself the money.
+
+When you talk to a help line, say three things: what you want to do, what happens in place of that and what you have tried. Read the words of the error message out loud, all of them. The answer is often in the part that people skip.
+
+After it is fixed, take one minute. Write the problem and the fix on a card, and tape it inside the door. The next time, you will have the answer in ten seconds, and people will think that you are a genius.
+E:
+The printer will not print. Safe? Yes. Look: the light is green, but nothing comes out. What changed? A new computer yesterday.
+
+Easy first: paper, yes. Plugged in, yes. Split: print a test page from the printer itself. It works! So the printer is fine. The fault is on the computer side. The new computer is set to a printer at the old office. She picks the right one. Done in six minutes, and no one bought a printer.
+A: Pick something small that does not work right. Write what it does, what it should do and the last change. Check three easy things. Write down each try.
+P A cake came out flat. It was fine last month. What do you ask first? | What changed? A new brand, old baking powder, a different oven or a different pan. Then change one thing.
+P You have 32 boxes in a row, and one part of a chain is broken. You can test the middle. About how many tests do you need? | Five. 32, 16, 8, 4, 2, 1. Each test cuts it in half.
+Q What should you check first? | *The easy things, such as the plug | It is fast and is often the answer. || The most costly part of the machine | It takes longer and is less likely. || The part that is hardest to reach | Save that for later. || The part that your friend's broke on | Yours may be different.
+Q Why should you change only one thing at a time? | *So you know which change fixed it | If you change three, you cannot tell. || So the job takes most of the day | It saves time in the end. || So you will not need to test it | You still need to test. || So no one can say you were wrong | It is about finding the cause.
+Q A coworker made a mistake with two bottles that look the same. What helps the most? | *Make the bottles look different | The next tired person will be safe, too. || Tell everyone what the coworker did | That makes people hide mistakes. || Tell her to be more careful from now on | The trap is still there. || Do nothing, since no one was hurt | It can happen again.
+T:
+"Have you tried turning it off and on again?" You roll your eyes. You do it. It works. You tell no one.
+
+There is a reason that they always ask. In this lesson, you will learn how the people who fix things think. It is not magic, and it is not genius. It is a short list, in a good order, done with a cool head.
+X:
+A church sound system hums each Sunday. Three people have three ideas, and they have spent $200. A 14-year-old asks, "When did it start?" They think back. It was the week that they got the new coffee maker, which is plugged into the same wall. She unplugs it. The hum stops. They move the coffee. She is now in charge of sound.
+K What do you do first when something breaks? What could you do in its place? | A strong answer compares the habit with one step from the list.
+K How does the question "Who did it?" change what people tell you? | A strong answer says people hide facts when they fear blame.
+N Your heater will not start, and you smell gas. What is the next step? | *Leave at once and call for help from outside | Check the plug and the switch, since easy comes first | Light a match to see where the smell comes from | Open the heater and change one part at a time || Safety comes before every other step. Do not touch switches. Get out, then call the gas company or 911.
+O You checked the easy things first | You wrote down each try
+R What did you replace that you could have fixed?
+W troubleshooting steps for beginners change one thing at a time
+S IES16 SEP
+
+#L Make a choice you can stand by | Compare choices with a simple score table, a look at risk and a check on how you feel.
+V Criteria | The things that matter most in a choice.
+V Risk | The chance that something bad will happen, and how bad it is.
+V Reversible | Able to be undone.
+C:
+Some choices are small. What to have for lunch does not need a chart. But a job, a home, a car or a school is worth a page of paper.
+
+First, how big is it? Ask if you can undo it. If you can, decide soon and learn from it. If you cannot, take your time.
+
+Next, list your choices. Try for at least three. When there are only two, we tend to fight about them. A third often shows up when you ask, "What if I could not do either one?"
+
+Then say what matters. These are your criteria. For an apartment: rent, distance, safety and room for the dog. Pick the three or four that matter most, and put them in order.
+
+Now make a table. Put the choices down the side and the criteria across the top. Give each box a score from 1 to 5. If one thing matters much more, count it twice.
+
+Apartment A: rent 5, distance 2, safety 4. If rent counts twice, that is 10 + 2 + 4 = 16.
+Apartment B: rent 3, distance 5, safety 4. That is 6 + 5 + 4 = 15.
+
+They are close. So look at the risk. What could go wrong with each? How likely is it, and how bad would it be? Could I live with it?
+
+Last, check your gut. Say, "I pick A," and see how you feel. If your heart sinks, ask why. You may have left something out of the table. Put it in.
+
+The table does not decide. You do. But it helps you see what you are trading, and it lets you tell someone else why.
+D:
+Here is a way to think about risk with numbers. A phone plan offers insurance for $8 a month. That is $96 a year. A new screen costs $150. If you break a screen about once in three years, that is about $50 a year. You would pay $96 to save about $50. Not a good deal for you, unless a sudden $150 bill would sink you. Then the peace of mind may be worth it. The numbers inform you. Your life decides.
+
+Insurance for things that could ruin you, such as a serious illness or a house fire, is a different matter. The chance is small, but the loss is huge. Look at both parts: how likely and how bad.
+
+Money you have already spent should not decide for you. You paid $40 for a class, and it is awful. "But I paid for it!" The $40 is gone if you stay and gone if you leave. The only question is what to do with the next ten hours. This is hard for everyone. Ask, "If I were starting fresh today, would I choose this?"
+
+Too many choices can freeze you. Set a rule: "I will look at five, then pick." For most things, good enough is good enough. People who must find the very best often end up less happy with what they get.
+
+Think about later. How will I feel about this in ten minutes, in ten months and in ten years? A mean text feels good for ten minutes. A class feels bad for ten minutes and good for ten years.
+
+Ask who else will feel it. A new shift may be great for your pay and hard on your children. Ask them. They may have an idea.
+
+When you have decided, write down why, in three lines, with the date. If it goes badly, you can see what you knew at the time. A good choice can have a bad result, since luck plays a part. A bad choice can turn out fine. Judge the choice by how you made it, not only by how it ended.
+
+For big matters of law, money or health, talk to someone who is trained and who does not earn more if you say yes. This lesson helps you ask them better questions.
+E:
+Lena has two job offers. What matters: pay (counts twice), hours and a chance to learn.
+
+Job 1: pay 4, hours 2, learn 5. 8 + 2 + 5 = 15. Job 2: pay 3, hours 5, learn 2. 6 + 5 + 2 = 13.
+
+Job 1 wins on paper. Risk: the late hours, and her mother needs help at night. She asks Job 1, "Could I have two early nights a week?" They say yes. The table did not pick for her. It showed her what to ask for.
+A: Take a real choice. List three choices and three things that matter. Score them. Then write the biggest risk for the winner and one way to make it smaller.
+P Car A: price 4, miles 3, safety 5. Car B: price 5, miles 4, safety 2. Safety counts twice. Which scores higher? | A: 4 + 3 + 10 = 17. B: 5 + 4 + 4 = 13. Car A.
+P You are 30 minutes into a bad movie that cost $12. Should you stay? | The $12 is gone either way. Ask what you would like to do with the next 90 minutes.
+Q Which choice should you take the most time on? | *One that you cannot undo | You will have to live with it. || One that you can change tomorrow | Decide soon and learn from it. || One that costs less than a dollar | Little is at stake. || One that no one else will notice | What matters is how it affects you.
+Q You paid $40 for a class that does not help you. What should guide your next step? | *What the next ten hours are worth to you | The $40 is gone either way. || How to get your full $40 worth of class | That can waste ten more hours. || How bad you feel that you signed up | That does not change what comes next. || How much your friend paid for her class | That has nothing to do with yours.
+Q What does a score table do for you? | *It shows what you gain and what you give up | You still make the choice. || It makes the choice so that you do not have to | You may see that something is missing. || It proves to others that they are wrong | It only shows your own reasons. || It takes all the risk out of a choice | Some risk is always there.
+T:
+Have you ever stood in the cereal aisle for ten minutes, picked one and then felt sure that you should have picked the other? It is cereal!
+
+Now think about the big ones. In this lesson, you will get a simple way to lay it all out on one page, so that you can choose and then sleep at night.
+X:
+A couple cannot agree on a town. He likes the hills. She likes to be near her sister. They each write three things that matter most and trade papers. He wrote "quiet." She wrote "help with the baby." Neither one wrote "hills" or "sister." So they look for a quiet street within 20 minutes of anyone who can help. There are four. They had been fighting about the wrong thing for a year.
+K What is a choice you made well that turned out badly? | A strong answer splits how the choice was made from how it ended.
+K What matters most to you in a job or a home? | A strong answer names two or three things and puts them in order.
+N You have looked at 14 phones and cannot decide. What is the best step? | *Pick your top three needs and take the first phone that meets them | Look at 14 more to be sure that you have not missed one | Ask people online to choose one for you | Buy the one with the highest price to be safe || Set what matters, set a stopping rule and move on. Good enough is good enough here.
+O You scored three choices | You named the biggest risk
+R Which past choice are you glad you made slowly?
+W decision matrix explained simply
+S SEP IES16
+
+#L Look back and get better | Review how you solved a problem, learn from mistakes and write your own thinking plan.
+V Review | A look back at what you did and how it went.
+V Transfer | Using a skill in a new place.
+V Habit | Something you do without having to decide.
+C:
+You solved it. Or you did not. Either way, there is one more step, and it is the one that makes you better: look back.
+
+It takes five minutes. Ask four things.
+
+What did I want to happen?
+What did happen?
+Why was there a gap?
+What will I keep, and what will I change next time?
+
+Notice what is not there: "Whose fault is it?" and "What is wrong with me?" You are looking at the steps, not the person.
+
+Sort your mistakes, since each kind has its own fix. A slip is when you knew what to do but did something else. You wrote 6 for 9. The fix is a check at the end. A gap is when you did not know something. The fix is to learn it. A wrong plan is when you did each step right, but the plan did not fit. The fix is a new strategy. A bad setup is when the room, the time or the tools made it easy to fail. The fix is to change the setup.
+
+"I will try harder" fixes none of them. It is too vague. "I will read the question twice and circle NOT" is something you can do.
+
+Do this when things go well, too. Why did it work? Was it the plan or luck? If you know, you can do it again.
+
+Now for the big word: transfer. That is when you take a skill from one place and use it in another. It does not happen by itself. You have to look for it. Say it out loud: "This is like..." Finding what changed on Tuesday works for a headache, a car and a child who will not sleep. When you finish a lesson, name one new place to use it. That one line may be the most useful thing you write.
+D:
+Let's look at how far you have come. You started by learning how attention works and when to slow down. You found rules in numbers, letters, shapes and your own days. You drew circles for all, some and none. You learned to ask, "What else could it be?" You packed long lists into bags and put eggs on your front door. You wrote steps that other people can follow. You found the real problem and picked a tool.
+
+Do you need all of it each day? No. Pick a few habits. A good thinking plan fits on a card. Here is one: "When I feel rushed, I stop. I say the problem in one line. I think of three ideas. I check one more way. I look back." Write yours in your own words. Tape it where you will see it.
+
+Tie each habit to a cue, as you did in Unit 4. "When I open a bill, I read it twice." "When I am mad, I wait an hour." "When I end a job, I write one line about it." One new habit at a time is plenty. When it feels normal, add another.
+
+Find people who think in a different way than you do. Ask them to poke holes in your plan. Thank them when they find one. If everyone around you always agrees, your thinking gets soft.
+
+Be ready to be wrong. "I changed my mind" is one of the strongest things a person can say. It means that you learned something.
+
+What about your scores in this course? Look at the change over time. Which unit is strong? Which one should you visit again? Go back to it in a week and then in a month. A score here is a note from today to help you plan tomorrow. It is not an IQ, and it is not a health check. If you are worried about your memory or your thinking, please talk to a doctor.
+
+Your last job is to teach someone. Pick the one lesson that helped you the most. Show it to a child, a friend or someone at work this week. Use a real problem of theirs. When you can explain it so that another person can use it, it is yours for good.
+E:
+Omar missed his bus and an important meeting.
+
+Wanted: to be there at 9:00. Happened: he got there at 9:40. Gap: he could not find his badge. What kind of mistake? He knew the way, and the plan was fine. It was the setup. The badge has no home.
+
+Keep: he had looked up the bus the night before. Change: a hook by the door for the badge. Transfer: "This is like my keys. They need a hook, too."
+A: Make your thinking card. Write four or five short lines that you will really use. Put it where you will see it. Then teach one lesson from this course to one person.
+P You know how to add, but you wrote 41 in place of 14. What kind of mistake is it, and what is the fix? | A slip. Check the numbers at the end or read them out loud.
+P Name a new place to use "change one thing at a time." | Many answers work: a recipe, a sleep problem, a slow computer or a garden.
+Q You did each step right, but the plan did not fit the problem. What is the fix? | *Try a different strategy | The plan was the trouble. || Check your adding again | The steps were already right. || Try harder with that plan | It still will not fit. || Buy better tools for it | The tools were not the trouble.
+Q What is transfer? | *Using a skill in a new place | You have to look for the chance. || Moving to a different school | That is another use of the word. || Copying another person's work | That is not your skill. || Forgetting an old skill | It is the other way around.
+Q Which line will help you the most next time? | *I will circle the word NOT before I answer | You can do it, and you can tell if you did. || I will try a whole lot harder than this time | Harder at what? || I will just stop making so many mistakes | It does not say how. || I will tell myself that it was not my fault | It does not change what you do.
+T:
+We are at the last lesson, and I want to say something to you. You showed up. You sat with hard things. You got some wrong and came back.
+
+That is what good thinkers do. They are not the ones who never miss. They are the ones who look back, smile a little and say, "All right. What did we learn?" So let's do that together, one more time.
+X:
+Every Friday, a kitchen crew takes five minutes. "What went well? What was hard? What is one thing we change on Monday?" One week it was, "Move the trash can closer to the sink." It saved 40 steps an hour. No one had to be smart. They just had to stop and look, once a week, with no one in trouble.
+K Which lesson in this course changed something you do? | A strong answer names the lesson, the habit and one real result.
+K Why is "try harder" a weak plan? | A strong answer says it does not name what to do in a different way.
+N You got a lower score today than last week on the same kind of puzzle. What is the wisest thought? | *I will look at which kind I missed and practice that | I must be getting less smart as time goes on | The course has to be broken in some way | I should stop here before it drops any more || One day's score goes up and down. The kind of miss tells you what to do next.
+O You wrote your thinking card | You taught one lesson to someone
+R What will you tell the person you were on the first day of this course?
+W how to learn from mistakes after action review simple
+S IES1 IES16

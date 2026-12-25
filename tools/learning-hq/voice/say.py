@@ -124,10 +124,10 @@ def say(t):
     t = re.sub(r'\bid\b', spell('ID'), t); t = re.sub(r'\bQZA\b', '[A](/ˈA/)', t); t = re.sub(r'QZ(\d+)QZ', lambda m: keep[int(m[1])], t)
     return re.sub(r'\s+', ' ', t).strip()
 
-def clip_id(t):
+def clip_id(t, voice='af_heart'):
     """Changes only when the spoken words change, so an unchanged sentence is never recorded twice."""
-    return hashlib.sha1(('af_heart 0.95 32 v1 ' + say(t)).encode()).hexdigest()[:5]
-def lesson_id(L): return hashlib.sha1(json.dumps([[k, clip_id(t)] for k, t in L.items()]).encode()).hexdigest()[:10]
+    return hashlib.sha1((voice + ' 0.95 32 v1 ' + say(t)).encode()).hexdigest()[:5]
+def lesson_id(L, voice='af_heart'): return hashlib.sha1(json.dumps([[k, clip_id(t, voice)] for k, t in L.items()]).encode()).hexdigest()[:10]
 
 if __name__ == '__main__':
     import sys

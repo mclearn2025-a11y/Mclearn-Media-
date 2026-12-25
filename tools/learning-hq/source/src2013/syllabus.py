@@ -1,0 +1,12 @@
+SYLLABUS = {'capstone': 'My Thinking Playbook: one real problem from your own life, worked from start to finish. Show the problem in one line, the clues or log you kept, the strategy you used, your plan with dates, your choice and why, and a short look back. Add your thinking card.',
+ 'assessment': [['Lesson quick checks', '20%', "Answer every lesson's quick check. Full credit for finishing all of them; retry any you miss."],
+                ['Applied tasks and Thinking Gym', '30%', 'Do the task at the end of each lesson and use each Thinking Gym station at least three times.'],
+                ['Final practice test', '20%', 'A 40-question mixed review of the whole course. The course standard is 80% or higher.'],
+                ['Capstone project', '30%', 'Scored with the rubric below. You can score yourself, or ask a teacher, mentor or friend to score it.']],
+ 'levels': ['4 Exemplary', '3 Proficient', '2 Developing', '1 Beginning'],
+ 'rubric': [['The problem', ['One clear line with what is, what you want and no blame', 'Clear, with one small gap', 'Too wide, or it holds an answer', 'Not stated']],
+            ['Evidence', ['Uses a log or facts and names two other ways to explain them', 'Uses facts and one other way', 'Uses one fact', 'Uses only opinion']],
+            ['Strategy and plan', ['Shows two strategies and a plan with dates and a step for today', 'One strategy and a dated plan', 'A plan with no dates', 'No plan']],
+            ['The choice', ['Compares three choices, names the risk and explains why', 'Compares two and explains why', 'Picks with a weak reason', 'No reason given']],
+            ['Look back', ['Names the kind of mistake, one change and one new place to use the skill', 'Names one change', 'Says only "try harder"', 'No look back']]],
+ 'note': 'This is a McLearn learning record. It is not an IQ score, a health check, a license or academic credit.'}

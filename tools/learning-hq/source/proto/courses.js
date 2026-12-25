@@ -2677,6 +2677,24 @@ courses.push(...[
   ]
 },
   {
+    id:"thinking",
+    division:"original",
+    category:"Personal development",
+    title:"Thinking Skills",
+    description:"A complete McLearn Media course in clear thinking for real life. Learn to pay attention, find patterns, reason from facts, remember what matters, put steps in order and solve problems. You practice with short, plain lessons and with the games in the Thinking Gym. This is instructional practice. It is not an official IQ test, and it is not a health or memory check.",
+    tagline:"Practice patterns, reasoning, memory, planning and problem solving.",
+    level:"Beginner",
+    duration:15,
+    lessons:[
+      {title:"What thinking skills are, and what this course is not",content:"You think all day long. You choose what to wear, guess how long a drive will take, and work out why the sink is leaking. This course takes four of those skills and makes them stronger with practice you can see.",objective:"Name four kinds of thinking skill and state what a practice score can and cannot show."},
+      {title:"Number patterns",content:"Look at this list: 4, 7, 10, 13. What comes next? You may see it right away. If not, there is a method that works almost every time. Look at the gaps.",objective:"Find the rule in a list of numbers and use it to give the next number."},
+      {title:"If-then thinking",content:"If it is raining, then the grass is wet. That is an if-then rule. It has two parts. The \"if\" part is the condition. The \"then\" part is what must follow.",objective:"Use an if-then rule in the right direction and spot two common mistakes."},
+      {title:"How memory works",content:"Memory has three jobs. Get it in. Keep it. Find it again. When you forget, one of the three broke down.",objective:"Describe how a memory is made, kept and found, and give a reason that people forget."},
+      {title:"What comes first",content:"You cannot put on your shoes and then your socks. Well, you can, but people will talk. Some steps must come before others. Finding those is the heart of putting things in order.",objective:"Put steps in order by finding what must happen before each one."},
+      {title:"What is the real problem?",content:"A lot of hard work goes into solving the wrong problem. So before you fix it, find out what it is.",objective:"State a problem clearly by naming the goal, the facts, what is missing and what is in the way."}
+    ]
+  },
+  {
     id:"prompting",
     division:"original",
     category:"Technology",

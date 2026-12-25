@@ -1,0 +1,325 @@
+#U Reasoning | Go from facts to a fair conclusion with if-then rules, groups, clues, causes and strong arguments.
+
+#L If-then thinking | Use an if-then rule in the right direction and spot two common mistakes.
+V If-then rule | A promise that when one thing is true, another is true, too.
+V Conclusion | What you decide after you look at the facts.
+V Valid | The conclusion must follow if the facts are true.
+C:
+If it is raining, then the grass is wet. That is an if-then rule. It has two parts. The "if" part is the condition. The "then" part is what must follow.
+
+There are two safe moves with a rule like this.
+
+Safe move one. The "if" part is true, so the "then" part is true. It is raining. So the grass is wet.
+
+Safe move two. The "then" part is false, so the "if" part is false. The grass is dry. So it is not raining.
+
+There are also two traps.
+
+Trap one. The grass is wet, so it must be raining. Not so fast. A sprinkler could have done it. The rule never said that rain is the only way to get wet grass.
+
+Trap two. It is not raining, so the grass must be dry. No. The sprinkler again.
+
+Here is an easy way to remember. You can go forward from "yes," and you can go backward from "no." You cannot go backward from "yes," and you cannot go forward from "no."
+
+Try it on a sign at a store. "If you spend $50, you get free shipping." Jo spent $60. Does she get free shipping? Yes. That is safe move one. Al paid for shipping. Did he spend $50? No, or it would have been free. That is safe move two. Bea got free shipping. Did she spend $50? You cannot tell. Maybe she had a coupon.
+
+The words "only if" change things. "You get free shipping only if you spend $50." Now free shipping tells you that the person spent $50. One small word turned the rule around. So read slowly, and look for the word "only."
+D:
+Rules do not always use the words "if" and "then." You have to find the parts yourself. "All dogs need water" means "If it is a dog, then it needs water." "No pets allowed" means "If it is a pet, then it is not allowed." "You need a ticket to get in" means "If you got in, then you had a ticket." When a rule confuses you, turn it into if-then on paper.
+
+You can also chain rules. If the bus is late, then I miss the train. If I miss the train, then I am late for work. So if the bus is late, I am late for work. A chain is only as strong as each link. If there is a second train, the chain breaks.
+
+A test for a rule is to look for the case that breaks it. To check "If a person is under 12, they pay half price," you should look at people under 12, and you should also look at people who paid full price. Those two groups could show that the rule was broken. People over 12 who paid half price do not break it. They may have had some other deal. Most people check the wrong group here, even smart people, so do not feel bad if this takes a minute.
+
+One more point. A conclusion can follow from the facts and still be false. "All birds can swim. A robin is a bird. So a robin can swim." The steps are fine. The first fact is not. So check two things each time: Are the facts true? Does the conclusion follow? You need both.
+
+At work, if-then thinking keeps people safe. "If the light on the machine is red, then do not open it." The light is not red. Does the rule say that it is safe to open? No. The rule says nothing about that. The bulb may be burned out. Ask or check before you act.
+
+You can practice this at home with signs, game rules and coupons. Read one a day and ask what it promises and what it does not say.
+E:
+A library card says, "If a book is late, you pay a fee." Rosa did not pay a fee. Was her book late?
+
+The "then" part is "you pay a fee." It is false for Rosa. Going backward from "no" is safe. So her book was not late.
+
+Sam paid a fee. Was his book late? Going backward from "yes" is a trap. He may have paid for a lost card. We cannot tell.
+A: Find one rule on a sign, a form or a game box. Write it as "If..., then..." Write one thing it does not promise.
+P Rule: "If the alarm is set, then the light is red." The light is not red. What do you know? | The alarm is not set. You can go backward from "no."
+P Turn this into an if-then rule: "All nurses here wear blue." | "If a person is a nurse here, then that person wears blue." A person in blue may not be a nurse.
+Q Rule: "If it rains, the game is off." The game is off. What do you know? | *It may or may not be raining | Something else could stop a game. || It must be raining right now | The game could be off for another reason. || It is certainly dry outside | Nothing here says that. || The rule must have been broken | The rule still holds.
+Q Rule: "If you have a ticket, you get a seat." Ed has a ticket. What follows? | *Ed gets a seat | You can go forward from "yes." || Ed may have to stand up | The rule promises a seat. || Only Ed gets a seat | Others can have tickets, too. || Ed paid a lot for it | The rule does not talk about price.
+Q Which words turn the rule around? | *Only if | It makes the second part a must. || As well as | It just adds something. || Now and then | It tells how often. || More or less | It means about.
+T:
+You hear if-then rules all day. "If you eat your peas, you can have dessert." Every child knows what comes next: "So if I don't eat them, I can't?" Well, that is what most parents mean. But is it what they said?
+
+In this lesson, we will slow down and look at what a rule really promises. It is a small skill that will save you from a lot of bad deals.
+X:
+A phone plan says, "If you add a line, you save $10." Nora thinks, "I did not add a line, so I cannot save $10." She asks anyway. There is a $10 deal for paying online. The rule never said that a new line was the only way.
+K Where have you heard a rule that people often read the wrong way? | A strong answer writes the rule and shows what it does not promise.
+K Why is "If the light is red, do not open it" not enough to say that a green light is safe? | A strong answer says the rule covers only the red light, and the light itself could be broken.
+N A sign says, "If you are sick, stay home." Your coworker is at home today. What is fair to say? | *I do not know why he is home | He is sick, since that is the rule | He is not sick, since he did not call me | He broke the rule by staying home || Sick people stay home, but not all people at home are sick.
+O You wrote a rule as if-then | You named one thing it does not promise
+R When did you jump to "so it must be" and turn out to be wrong?
+W if then statements logic explained simply
+S SEP IES16
+
+#L All, some and none | Use circles to test what follows from words like all, some and none.
+V Overlap | The part that two groups share.
+V Some | At least one, and maybe all.
+V Venn drawing | Circles that show how groups fit together.
+C:
+Three small words cause a lot of trouble: all, some and none. Circles can clear it up.
+
+"All roses are flowers." Draw a big circle for flowers. Put a small circle for roses all the way inside it. Every rose is in the flower circle. But look at the space that is left. There are flowers that are not roses. So you cannot flip it and say, "All flowers are roses."
+
+"No cats are dogs." Draw two circles that do not touch. This one you can flip. No dogs are cats.
+
+"Some nurses are men." Draw two circles that overlap. The part in the middle is people who are both. You can flip this one, too. Some men are nurses.
+
+In logic, "some" means at least one. It does not tell you how many. It does not even tell you that there are others outside. If I say, "Some of the milk is bad," I have not told you the rest is good.
+
+Now put two facts together. All poodles are dogs. All dogs are animals. Draw poodles inside dogs, and dogs inside animals. Are all poodles animals? Yes. You can see it.
+
+Try this one. All poodles are dogs. Some dogs are brown. Are some poodles brown? It feels like yes. But draw it. The brown circle overlaps the dog circle. It might touch the poodle circle, or it might not. You cannot tell from these facts. You happen to know that some poodles are brown. But you did not learn it from the two sentences.
+
+That is the skill: what must be true, not what could be true or what you already know.
+
+So the steps are these. Draw a circle for each group. Place them in a way that fits the facts. Then try to draw it another way that still fits. If you can draw it so the conclusion fails, it does not follow.
+D:
+Why does this matter outside a puzzle book? Because people use these words to win you over.
+
+"All of our top sellers use this program. So if you use it, you will be a top seller." Draw it. Top sellers are a small circle inside the people who use the program. There may be thousands of others who use it and sell very little. You just flipped an "all."
+
+"Some people got rich this way." Some means at least one. It could be one person out of a million. Ask, "How many tried?"
+
+"No one ever complained." Ask, "Were they asked?"
+
+These words also cause unfair ideas about people. Someone meets two rude people from a town and says, "They are all like that." That is a jump from some to all. You would need to know everyone in the town. One kind person from there breaks it. Be careful with "all," "always," "never" and "none" when you talk about groups of people. They are nearly always wrong, and they hurt.
+
+When you write, pick the word that fits what you know. "All," "most," "many," "some," "a few," "one that I know of." You will sound less dramatic. You will also be right more often, and people will learn that they can trust your words.
+
+Circles can count, too. In a class of 20, 12 take the bus and 10 buy lunch. That adds up to 22, which is more than 20. How? Some do both. At least 2 students are in the middle. If every student does at least one of the two, exactly 2 do both.
+
+If three groups make your head spin, use real things. Put string in a circle on the floor for each group, and drop in buttons or slips of paper with names. Move the string until every fact is true. Children love this, and it works for adults, too.
+E:
+All members get a discount. Pam got a discount. Is she a member?
+
+Draw a big circle for people who get a discount. Put members inside. Pam is in the big circle. She could be in the small one or outside it. So we cannot tell. She may have had a coupon.
+A: Listen for "all," "never," "always" or "none" today. Write one down. Then write a version that is more true.
+P All bakers get up early. Tim does not get up early. Is Tim a baker? | No. If he were, he would be inside the early circle.
+P 30 people: 18 like tea, 20 like coffee, and all like at least one. How many like both? | 18 + 20 = 38, and 38 - 30 = 8. Eight people like both.
+Q All ducks are birds. What must also be true? | *Some birds are ducks | The ducks sit inside the bird circle. || All birds are ducks | That flips the word "all." || No birds are ducks | Every duck is a bird. || Some ducks are not birds | All ducks are birds.
+Q In logic, what does "some" promise? | *At least one | It gives no exact number. || Fewer than half | It could be more. || Exactly two or three | No number is given. || More than half | That is "most."
+Q All poodles are dogs. Some dogs are brown. What follows about poodles? | *Nothing about their color | The brown dogs may not be poodles. || All of them are brown | The facts do not say so. || Some of them are brown | It is true in life, but it does not follow. || None of them are brown | The facts do not say that, either.
+T:
+"Nobody ever helps me around here!" Have you said that? I have a feeling that somebody took out the trash once.
+
+Big words like all and nobody feel good when we are mad. They are also how good people end up being unfair. Today you will draw a few circles, and you will hear those words in a new way.
+X:
+A shop owner says, "All thieves carry big bags, so watch people with big bags." His clerk, a mother of twins, carries a very big bag. She draws two circles on a napkin. Even if all thieves had big bags, most people with big bags are just shopping. He laughs and says he is sorry, and he moves the camera to face the door.
+K Which "all" or "never" do you hear most in your house? | A strong answer writes the line and a truer version of it.
+K When can one person show that an "all" is false? | A strong answer says that one clear case is enough to break it.
+N An ad says, "All of our winners bought a ticket each day." What should you think? | *Many who did not win may have done that, too | Buying a ticket each day will make me a winner | The winners must have been very smart people | I should buy two a day to be safe || Winners sit inside the circle of people who buy tickets. The rest of the circle is huge.
+O You drew circles for two groups | You changed one big word to a truer one
+R What group have you been put in that did not fit you?
+W venn diagram logic all some none
+S SEP IES16
+
+#L Clues and what they can prove | Rank clues by strength and state how sure you are.
+V Evidence | Facts that help show if something is true.
+V Inference | A smart guess built on clues.
+V Alternative | Another way to explain the same clues.
+C:
+You come home. There is water on the kitchen floor. What happened?
+
+You do not know yet. But you can make a smart guess from clues. That is called an inference. Doctors, mechanics, detectives and parents do it all day long.
+
+Good guessing has four steps.
+
+One: list the clues. Water by the sink. The dog's bowl is upside down. The floor by the refrigerator is dry.
+
+Two: think of more than one way to explain them. The dog knocked over the bowl. The sink leaks. Someone spilled a glass.
+
+Three: ask what else you would see if each one were true. If the dog did it, the water would be near the bowl. If the sink leaks, the cabinet under it would be wet.
+
+Four: go and look. The cabinet is dry. The water starts at the bowl. The dog looks guilty. Now one answer fits best.
+
+Step two is the one people skip. We grab the first idea and then see everything as proof of it. If you force yourself to name three ideas, you will look at the clues with fresh eyes.
+
+Not all clues are equal. Something you saw yourself, just now, is strong. Something you were told is weaker. Something a friend heard from a friend is weaker still. A clue is also stronger when it fits only one answer. A wet floor fits ten answers. A leaking pipe that you can see drip fits one.
+
+Last, say how sure you are. "I am sure." "It is likely." "It is possible." "I do not know." These words are honest, and they tell people how much to lean on what you say.
+D:
+Weather reports give a nice model. They do not say, "It will rain." They say, "There is a 70 percent chance." You can do the same, even in your head. Am I 50 percent sure? 90? What would make it go up or down? When you get a new clue, move your number. Do not dig in.
+
+Think about where a clue comes from. Ask three things. Who is telling me? How do they know? Do they gain if I believe it? A salesperson can be right, but he gains if you buy. A person who has nothing to gain and was there in the room is a better source.
+
+Two clues are not always two clues. If Ann heard it from Bob, and Carl heard it from Bob, you do not have three people who saw it. You have one, Bob, and he may have heard it on the bus. This happens online all the time. A hundred posts can all come from one bad one. Look for where it started.
+
+Missing clues matter, too. If a neighbor says there was a loud party last night, and you were home and heard nothing, that silence is a clue.
+
+With people, go gently. Your friend did not answer your text. Clue: no reply. Ideas: she is mad, she is asleep, her phone died, she is driving. Most of us jump to "She is mad." It hurts, so it feels true. But the other three are more common. Ask before you decide.
+
+And know when guessing is not good enough. If you smell gas, do not test ideas. Leave and call for help from outside. If a child may have swallowed something harmful, do not wait for more clues. Call Poison Control at 1-800-222-1222 in the United States or call 911. When being wrong could cost a life, act on the small chance.
+
+In school, reading questions often ask for an inference. The answer is not written in the text, but the clues are. A good answer is one you can put your finger on. "I think he is nervous because he keeps checking the door."
+E:
+Your car will not start. Clues: the lights are dim, it clicks, and it was very cold last night.
+
+Ideas: a weak battery, a bad starter or no gas. No gas would not make the lights dim. A bad starter can click, but the lights should be bright. A weak battery fits all three clues, and cold makes it worse.
+
+You say, "It is most likely the battery." You try a jump start. It works. You still have the battery tested, since one good start does not prove why it was weak.
+A: Pick a small mystery at home or work. List three clues and three ways to explain them. Write what you would check first.
+P You find a broken window and a ball on the floor. Name two ways to explain it and one thing to check. | A child threw the ball, or it broke in the storm and the ball was already there. Check where the glass fell.
+P Five friends tell you a store is closing. What should you ask? | Where did each one hear it? They may all have heard it from the same person.
+Q What should you do right after you list the clues? | *Think of more than one way to explain them | It keeps you from grabbing the first idea. || Pick the first idea that comes to mind | It may blind you to better ones. || Throw out any clue that seems strange | A strange clue may be the key. || Tell people what you have decided | You have not checked yet.
+Q Which clue is the strongest that the sink leaks? | *You see drops falling from the pipe | It fits one answer. || There is some water on the floor | Many things could cause that. || A friend says old sinks often leak | It is not about your sink. || The sink is the same age as you | Age is only a weak hint.
+Q Ann and Carl both heard a story from Bob. How many people is the story really from? | *One | It all goes back to Bob. || Two | Ann and Carl did not see it. || Three | Only Bob started it. || None | Bob did tell it.
+T:
+Some of the best detectives I know are parents. They can walk into a quiet room, look at one crayon and one small face, and know the whole story.
+
+They are reading clues. You do it, too. In this lesson, we will make that skill a little more careful, so you are right more often and unfair less often.
+X:
+A nurse's aide notices that Mr. Lee left his lunch. She could think, "He is being picky." In place of that, she lists ideas: he does not like it, he feels sick, his mouth hurts, or he cannot open the lid. She asks. It is the lid. She opens it, and she writes down that he needs help with lids. It took one question.
+K When did you jump to the wrong reason for what someone did? | A strong answer names the clue, the wrong guess and the real reason.
+K Why is "I do not know yet" sometimes the smartest thing to say? | A strong answer says it keeps you looking and is honest about how sure you are.
+N A post with 5,000 shares says a park is closed. What should you do before you tell your family? | *Check the park's own page or call | Share it, since 5,000 people cannot be wrong | Ignore it, since all posts are false | Ask a friend who also saw the post || Shares show how far a claim went, not where it came from. Go to the source.
+O You named three ways to explain one thing | You said how sure you are
+R Who in your life is good at asking before deciding?
+W making inferences from clues practice
+S SEP APS
+
+#L Cause or just together | Decide if one thing caused another or if they only happened at the same time.
+V Cause | What makes something happen.
+V Correlation | Two things that tend to go together.
+V Fair test | A try where only one thing is different.
+C:
+People who carry umbrellas get wet more often than people who do not. Do umbrellas make you wet? Of course not. Rain makes people carry umbrellas, and rain makes people wet.
+
+When two things tend to go together, that is called a correlation. It is a clue. It is not proof that one caused the other. There are four ways to explain it.
+
+The first caused the second. You skipped breakfast, and you got hungry.
+
+The second caused the first. You see more firefighters at bigger fires. They did not make the fire big. The big fire brought them.
+
+A third thing caused both. Ice cream sales and sunburns go up in July. The sun did both.
+
+It was luck. You wore red socks, and you won.
+
+So when you hear, "People who do X have more Y," run through the list. Is it X, or Y, or a third thing, or luck?
+
+How can you find a cause? The best tool is a fair test. Change one thing and keep the rest the same. You want to know if plant food helps. Get ten plants of the same kind. Give all ten the same light and water. Flip a coin for each to choose who gets the food. If the group with food grows more, the food is the best reason, because nothing else was different.
+
+The coin flip matters. If you gave food to the plants that looked the strongest, they might have grown more anyway.
+
+When you cannot do a test, look for other signs. Did the cause come first? Does more of the cause go with more of the result? Does it happen again and again, in many places? Can someone explain how it works? The more of these you have, the stronger the case.
+D:
+Health news is full of this trap. "People who drink green tea live longer." Maybe. But people who drink it may also walk more, smoke less or have more money for a doctor. Careful scientists try to make up for that, and they still use words such as "linked to" and "may." When you see "linked to," think, "together, but maybe not a cause."
+
+A good question to ask is, "Compared with what?" A company says, "Nine out of ten people who used our cream had better skin in a month." How many people get better skin in a month with no cream? Without that second group, the number means very little.
+
+People also get better by themselves. You take a pill for a cold, and in a week you feel fine. The pill gets the credit. But most colds go away in about that time anyway. That is why studies give some people a pill with no medicine in it and compare the two groups.
+
+Be careful the other way, too. Do not say, "It is only a correlation" to brush off strong proof. Smoking causes lung cancer. That is known from many kinds of evidence over many years, in many countries. One weak study is a hint. A mountain of studies that agree is knowledge.
+
+Do not test everything on yourself. It is fine to test if a walk helps you sleep. It is not fine to stop a medicine to see what happens. Talk to a doctor or a pharmacist first.
+
+At work, this skill saves money. Sales went up after a new sign. Was it the sign? Or was it payday, a holiday or the closed store next door? Take the sign down for a week and see, if you can. Or put it up in one store and not in another that is much like it.
+
+With children, use "What else changed?" It is a small question, and it opens a big door.
+E:
+A school buys tablets. Test scores go up. A leader says, "The tablets worked."
+
+What else changed? That same year, the school also added an hour of tutoring. So there are two possible causes. A school like it, with tutoring and no tablets, had the same rise. Now the tutoring looks like the better answer. No one lied. They just stopped looking too soon.
+A: Find a headline that says one thing causes another. Write a third thing that could explain it.
+P Towns with more churches have more crime. Give a third thing that could cause both. | The size of the town. Bigger towns have more of nearly everything.
+P You want to know if a new pillow helps you sleep. What should you keep the same? | Your bedtime, your coffee, the room and your phone habits. Change only the pillow, for several nights each way.
+Q Bigger fires have more firefighters. Why? | *The big fire brings them | The second thing caused the first. || They make the fire grow bigger | They come to put it out. || It is only by luck each time | It happens for a reason. || Sunshine brings both of them | Weather may matter, but the fire calls them.
+Q What makes a test fair? | *Only one thing is different | Then you know what made the change. || Everyone involved is polite | That is nice, but it does not show a cause. || It is over within an hour | Time does not make it fair. || You like how it came out | Your wish is not proof.
+Q "Linked to" in a news story most often means what? | *They go together, but it may not be a cause | It is a careful word for a clue. || One of them has been proved to cause the other | That would take stronger proof. || The two things have nothing to do with each other | Then no one would say "linked." || The writer has made up the whole story | It can be true and still not show a cause.
+T:
+"I wore my lucky hat, and we won!" It is fun to say. I would never take away your lucky hat.
+
+But when the same kind of thinking picks your medicine or spends your money, it is time to look closer. This lesson gives you one short question that does most of the work: "What else could it be?"
+X:
+A bakery's bread keeps falling flat on Mondays. The owner blames the Monday baker. The baker asks, "What else is different on Mondays?" They look. The flour comes on Monday, straight off a cold truck. They let it warm up for a few hours. The bread rises. The baker gets a raise and a pie.
+K What have you given the credit or the blame to that may not deserve it? | A strong answer names another cause that could fit.
+K Why flip a coin to choose who gets the treatment? | A strong answer says it keeps the groups alike so that the treatment is the main difference.
+N "I took this vitamin, and my cold was gone in a week." What is the best reply? | *How long do your colds last without it? | I will order six bottles for my family | That proves vitamins can cure a cold | You must have never had a cold at all || Most colds end in about a week or so. Without a comparison, we cannot credit the vitamin.
+O You named a third thing | You can say what makes a test fair
+R What is something you could test in a safe and fair way this month?
+W correlation versus causation explained simply
+S SEP APS
+
+#L Strong and weak arguments | Find the claim, the reason and the proof, and name three common tricks.
+V Claim | What someone wants you to believe.
+V Reason | Why they say you should believe it.
+V Fallacy | A bad reason that can sound good.
+C:
+In this lesson, an argument is not a fight. It is a claim with reasons. "We should leave early because there is road work." The claim is "leave early." The reason is the road work.
+
+To judge an argument, find three parts.
+
+The claim: what do they want me to believe or do?
+The reason: why?
+The proof: how do they know?
+
+Then ask two questions. Is the reason true? Does it really support the claim?
+
+"You should buy this truck because it is red." It may be true that it is red. But that does not support buying it, unless you only care about color.
+
+Some bad reasons are so common that they have names. They are called fallacies. Here are three to know first.
+
+Attack the person. "Do not listen to her idea about the budget. She cannot even keep her desk clean." Her desk has nothing to do with the numbers. Look at the idea, not the person.
+
+Only two choices. "You are with us, or you are against us." There are almost always more than two. Ask, "What else could we do?"
+
+Everybody does it. "Millions of people use it, so it must be good." Many people can be wrong at the same time. Being popular is a clue at best.
+
+Now for the hard part. Look for these in people you agree with, and in yourself. It is easy to see bad reasons on the other side. If you say, "That is a weak reason, even though I like the claim," you are thinking well.
+
+A bad reason does not prove that the claim is false. "The sky is blue because my dog likes it." A silly reason, and the sky is still blue. It only means that this reason does not help. Ask for a better one.
+D:
+Here are three more that you will meet.
+
+One story. "My uncle smoked and lived to be 95." One person cannot tell you about millions. Ask for the count.
+
+Going in a circle. "He is honest because he always tells the truth." The reason just says the claim again in other words. Nothing was added.
+
+The slide. "If we let them have one snack, soon they will eat nothing but candy." Maybe, but each step needs its own proof. Ask, "What makes you think that step will happen?"
+
+And one that is easy to miss: changing what the other person said. "You want to cut the party budget? So you hate fun." No one said that. The fair way is to repeat the other person's idea so well that they say, "Yes, that is what I mean." Then give your reply. Try this in your next family talk. It cools the room at once.
+
+A strong argument has a clear claim, true reasons, proof you can check and an honest word about what is not known. It also answers the best point on the other side. If someone tells you, "There is no other side," be careful.
+
+Feelings are not fallacies. "This matters to me because my son was hurt there" is a real reason to care. But if all you get is fear, anger or pity, and no facts, slow down. Someone may be steering you.
+
+You can use the same tools to build your own case. Say you want a raise. Claim: "I would like to earn $18 an hour." Reasons: "I now train new workers, and I run the desk alone on Sundays." Proof: "I have trained four people since May." Other side: "I know the budget is tight, so I am open to starting next month." That is short, true and hard to brush off.
+
+In writing for school, this same shape will carry you: claim, reason, proof, other side, reply. Teachers call it an argument essay. You can call it making sense.
+
+When a talk goes nowhere, ask kindly, "What would change your mind?" Then answer it yourself, out loud.
+E:
+"We should not hire Dan. He went to a small college, and everybody knows those are bad."
+
+Claim: do not hire Dan. Reason: his college. Proof: "everybody knows." That is the "everybody" trick, with no facts about Dan. A better way to judge: What does the job need? What has Dan done? What do the people he worked for say?
+
+It may turn out that Dan is not the best choice. But now we would know why.
+A: Take an ad, a post or a speech. Write the claim, the reason and the proof. If one is missing, write "missing."
+P Name the trick: "You are either early, or you do not care about this job." | Only two choices. A person can care and still be stuck in traffic.
+P Build an argument for a later bedtime on Fridays: one claim, two reasons, one answer to the other side. | Claim: 30 minutes later on Fridays. Reasons: no school on Saturday, and homework is done. Other side: "If I am cranky, we go back to the old time."
+Q "Do not trust his plan. He dresses badly." Which trick is that? | *Attack the person | His clothes have nothing to do with the plan. || Going in a circle | It does not repeat the claim. || Only two choices | No choices are given. || Everybody does it | It does not talk about a crowd.
+Q Someone gives a silly reason for a claim. What do you know about the claim? | *It still could be true or false | A bad reason does not settle it. || It has now been proved false | Only the reason failed. || It has now been proved true | The reason did not help it. || It should never be talked about | You can ask for a better reason.
+Q Which one is proof you can check? | *I trained four people since May, and here is the list | It has facts that someone can look up. || Trust me, I am the best worker they have ever had | That is just the claim again. || Everyone who works here thinks that I should get it | It leans on a crowd with no names. || You will feel sorry if you do not give this to me | It uses pity and not facts.
+T:
+Think about the last time you tried to change someone's mind. How did it go? If you are like most of us, both people got louder, and nobody moved.
+
+There is a better way, and it is calmer. In this lesson, you will learn how to look inside an argument and see what is holding it up. Sometimes it is steel. Sometimes it is string.
+X:
+At a town meeting, a man says, "If we put in a stop sign, next they will want one on every corner!" A woman stands up. "I hear that you do not want too many signs. I do not, either. This corner had six crashes last year. The next corner had none." She did not attack him. She showed that she heard him, and she brought a count. The sign went up.
+K Be honest: which trick works on you? | A strong answer names one and gives a time when it worked.
+K Why should you repeat the other person's idea before you answer? | A strong answer says it shows that you heard it and keeps you from fighting something they did not say.
+N A friend says, "You have to invest today. Everyone at my job is doing it." What is the best reply? | *Show me how it works and what could go wrong | Sure, since so many people cannot be wrong | No, because your job is not a good one | Only if we both put in the same amount || A crowd and a rush are not proof. Ask for facts and risks, and take your time.
+O You found a claim, a reason and the proof | You can name three tricks
+R What would change your mind about something you argue about often?
+W common logical fallacies explained with examples
+S SEP IES1

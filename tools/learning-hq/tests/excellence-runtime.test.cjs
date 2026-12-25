@@ -26,7 +26,7 @@ vm.createContext(ctx);
 vm.runInContext(js,ctx,{filename:file,timeout:15000});
 const H=ctx.hqTest;
 (async()=>{
- assert.equal(H.courses.length,85);assert.equal(Object.keys(H.FULL).length,85);assert.equal(H.courses.filter(c=>c.format==='career-primer').length,42);
+ assert.equal(H.courses.length,86);assert.equal(Object.keys(H.FULL).length,86);assert.equal(H.courses.filter(c=>c.format==='career-primer').length,42);
  const ids=new Set(H.courses.map(c=>c.id)); for(const p of H.PATHS)for(const id of p.steps)assert(ids.has(id),p.id+': '+id);
  for(const f of Object.values(H.CQ_FIELDS))for(const id of f.courses)assert(ids.has(id),id);
  for(const s of H.SCHOOLS)for(const id of s.ids)assert(ids.has(id),id);
@@ -34,7 +34,7 @@ const H=ctx.hqTest;
  const home=H.V.home(); assert(home.includes('Career foundations')&&home.includes('Explore your learning academies')&&home.includes('#careers'));
  const catalog=H.V.explore();assert(catalog.includes('Course type')&&catalog.includes('Clear filters'));
  H.UI.format='primer'; H.UI.allGoals=true;assert.equal(H.filtered().length,42);
- H.UI.format='full';assert.equal(H.filtered().length,43);H.UI.format='all';
+ H.UI.format='full';assert.equal(H.filtered().length,44);H.UI.format='all';
  assert(H.V.foundations().includes('Independent education')&&H.V.foundations().includes('#course-rn')&&H.V.foundations().includes('six focused lessons')&&H.V.foundations().includes('Career area'));
  assert(H.V.schools().includes('Technology and Digital Careers'));assert(H.V.careers().includes('Question 1'));
  const scores=H.cqScores([0,0,0,0,0,0]);assert(H.cqTop(scores).length===3);

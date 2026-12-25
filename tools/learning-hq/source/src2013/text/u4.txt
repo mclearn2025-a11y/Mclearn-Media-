@@ -1,0 +1,307 @@
+#U Memory | Learn how memory works and use grouping, pictures, stories, recall and good notes.
+
+#L How memory works | Describe how a memory is made, kept and found, and give a reason that people forget.
+V Encode | To take something in and turn it into a memory.
+V Store | To keep a memory over time.
+V Retrieve | To bring a memory back when you need it.
+C:
+Memory has three jobs. Get it in. Keep it. Find it again. When you forget, one of the three broke down.
+
+Get it in. You cannot store what you did not notice. You meet someone. She says her name. You are thinking about what to say next. Ten seconds later, the name is gone. It was not lost. It never got in. The fix is attention.
+
+Keep it. New memories are weak at first. Much of what you learn fades in the first few days if you do nothing with it. Each time you bring it back, it gets stronger. Sleep helps, too.
+
+Find it. Sometimes the memory is in there, but you cannot reach it. The word is on the tip of your tongue. Later, in the shower, there it is. The fix is a better path, such as a picture, a story or a link to something you know.
+
+There is also a small space where you hold what you are using right now. That is working memory, the workbench from Unit 1. Most people can hold about three to five things there. It is small for everyone. That is why you write down a long number.
+
+Long-term memory is different. No one has found its limit. You know thousands of words, faces, songs and roads. You will not run out of room by learning Spanish.
+
+So a good memory is not a gift that a few people are born with. A lot of it is what you do. In this unit, you will learn how to group things, make pictures, build stories, test yourself and take notes that work.
+
+And memory is not a video. Each time you recall something, you rebuild it. Small parts can change. Two honest people can recall the same day in two ways.
+D:
+That last point is worth a longer look. Because memory is rebuilt, being sure is not the same as being right. A person can feel certain about a face and still pick the wrong one. If a detail matters, write it down soon after it happens. Put the date on it. Take a picture of the meter, the parking spot or the scratch on the rental car.
+
+It also means that you should be kind in arguments about who said what. "I remember it another way" is a better line than "That is a lie."
+
+Here are some normal kinds of forgetting. You walk into a room and forget why. You lose a name and get it back later. You set your keys down while thinking about lunch. These happen to young and old.
+
+Some signs call for a talk with a doctor: getting lost in a place you know well, asking the same question again and again, trouble following steps you have done for years, or a sudden change. There can be many causes, and some can be treated, such as a problem with a medicine or a lack of sleep. This course cannot test your memory, and the games here are not a health check.
+
+A few things help memory for most people. Enough sleep. Moving your body. Time with other people. Care for health problems such as high blood pressure. Doing one thing at a time. None of these is magic, and no one can promise that they will prevent illness. They are good for you anyway.
+
+Stress makes it harder to get things in and to get them out. If your mind goes blank in a test, breathe out slowly, skip the question and start with one you know. The path often clears.
+
+Things that do not help much: reading the same page over and over, staying up all night, and telling yourself, "I have a bad memory." That last one does harm, since people who think they cannot do it stop trying.
+
+Try this small test on yourself. What did you eat for dinner last night? And eight nights ago? The first is easy. The second is gone unless something special happened. That is not a broken brain. It is a brain that lets go of what it does not need.
+E:
+Jen studies 20 words at 10 at night while she watches a show. The next day she knows four. She thinks, "I have a bad memory."
+
+Look at the three jobs. Get it in: the show took half of her attention. Keep it: she saw each word once. Find it: she made no links.
+
+She tries again. No show. She says each word, covers it and says it again. She does it once more the next day. Now she knows 15. Same brain, better use of it.
+A: Think of something you forgot this week. Was the problem getting it in, keeping it or finding it? Write one fix.
+P You forget where you parked. Which job broke down, and what could help? | Most likely it never got in. Stop, look at the sign and say it out loud: "Row C, by the red cart."
+P Two friends recall a trip in two ways. Is one lying? | Not at all. Memory is rebuilt each time, so details can change. Look at photos or notes.
+Q You forgot a name ten seconds after you heard it. What is the most likely reason? | *You were not paying attention | It never got in. || Your long-term memory is full | No one has found a limit like that. || You need to sleep first | Sleep helps to keep it, but it has to get in first. || Names cannot be remembered | People learn names every day.
+Q What happens when you recall something? | *You rebuild it, and small parts can change | That is why notes help. || You play it back like a perfect video | Memory does not work that way. || You use it up, so it gets weaker | Bringing it back makes it stronger. || You erase the memory next to it | That is not how it works.
+Q About how many things can most people hold in mind at once? | *Three to five | That is why we write things down. || Twenty to thirty | That is far too many for the workbench. || One hundred | No one holds that many at once. || There is no limit | Long-term memory is huge, but this space is small.
+T:
+You can sing every word of a song from when you were 12. And you cannot recall why you walked into the kitchen. What is going on in there?
+
+Your memory is not broken. It has three jobs, and each one can slip. Once you know which job slipped, you know what to fix. Let's take a look inside.
+X:
+A bus driver knows each stop on 11 routes, but he could never recall his grandson's phone number. He had driven the routes hundreds of times. He had dialed the number zero times, because his phone did it for him. He put the number on a card and dialed it by hand each Sunday. In a month, he had it.
+K What do you remember with no effort at all? Why do you think that is? | A strong answer points to practice, feeling or a link to something else.
+K Why might two honest people disagree about what was said? | A strong answer says each took in different parts and rebuilt it in a different way.
+N Your aunt lost her glasses twice this week and is worried. What is a kind and honest answer? | *Many people do that. If other changes worry you, see a doctor | You must have a serious illness and should be scared | It means nothing at all, and you should never bring it up | Play a memory game each day, and it will surely be cured || Losing glasses is common. A doctor is the right person for a real worry, and no game is a cure.
+O You named the three jobs of memory | You found which job slipped
+R What is a memory that you would like to write down before it changes?
+W how memory works encoding storage retrieval
+S COWAN IES1
+
+#L Group it: chunking | Turn a long list into a few groups that are easy to hold.
+V Chunk | A group of things that you treat as one.
+V Category | A group that shares something.
+V Acronym | A word made from the first letters of other words.
+C:
+Look at this for five seconds and then look away: 6 0 1 5 5 5 0 1 4 2. Hard. Now try it this way: 601-555-0142. Easier. It is the same ten digits. But now there are three groups in place of ten things.
+
+A group that you hold as one thing is called a chunk. Your workbench has room for only a few things. But each thing can be a bag with more inside.
+
+There are many ways to make chunks.
+
+By size. Break a long number into twos, threes or fours. A date can help: 1-9-4-5 is just "the year the war ended."
+
+By kind. Here is a list: milk, apples, soap, cheese, grapes, sponges, butter, pears. That is eight. Group them: dairy (milk, cheese, butter), fruit (apples, grapes, pears), cleaning (soap, sponges). Now you hold three kinds, and each has two or three things. It also matches the way the store is set up.
+
+By first letter. HOMES gives you the five Great Lakes: Huron, Ontario, Michigan, Erie, Superior. A word made from first letters is called an acronym. You can make your own. For keys, lunch, umbrella and badge, you get K, L, U, B. Move them around, and you have BULK. Before you leave: BULK.
+
+By rhythm. We learned the alphabet as a song. The song breaks it up into short lines.
+
+Count your groups. Aim for three to five, with no more than about four things in each. If one group gets too big, split it.
+
+Then practice the groups by name first. "Dairy, fruit, cleaning." Then open each bag. "Dairy: milk, cheese, butter." If you lose one, the name of the bag will help you find it.
+D:
+Experts chunk without trying. Show a strong chess player a board from a real game for a few seconds, and he can set up most of it from memory. Place the same pieces at random, and he does only a little better than anyone else. His memory is not super. He sees groups that he knows from years of play. A cook sees "the start of a soup" where you see six bowls. That is good news. As you learn a field, the bits turn into chunks, and it feels lighter.
+
+This is also a reason to be patient at the start of a new job. The first week feels like a flood because each thing stands alone. Ask for the big groups early. "What are the four main parts of a normal day here?" Then hang the details on them.
+
+If you teach, do it in groups. Do not give a new worker 15 rules. Give three kinds of rules: before, during and after. Do not give a child six steps to get ready for bed. Give three: wash, dress, read.
+
+A warning about acronyms. They help you recall the letters, but you must also know what each one stands for. If you know HOMES but not Huron, you have a word and no lake. Practice both ways.
+
+Phone numbers, PINs and passwords need care. Chunking helps you learn them, but do not leave them on a note by the computer, and do not use a birthday that anyone could guess. A password manager is a good tool for a long list.
+
+Try chunking on things you read, too. After each page, stop and name it in three or four words. "Why sleep matters." "What gets in the way." "What to try." At the end you will have five names in place of five pages, and each one will open up the rest.
+
+If you have trouble holding lists, chunk on paper. Boxes with titles work very well. There is no prize for doing it in your head. The goal is to have what you need when you need it.
+E:
+Learn this packing list: socks, charger, pills, shirts, toothbrush, tickets, pants, soap, ID card, headphones.
+
+Wear: socks, shirts, pants. Wash and health: toothbrush, soap, pills. Plug in: charger, headphones. Papers: tickets, ID card.
+
+Four bags. Now say only the names: wear, wash, plug in, papers. At the door, check each one. If "papers" feels empty, stop.
+A: Take a list from your real life with eight or more things. Put it into three to five groups. Name each group. Test yourself in an hour.
+P Group these: hammer, eggs, stamps, bread, nails, envelopes, screws, milk. | Tools: hammer, nails, screws. Food: eggs, bread, milk. Mail: stamps, envelopes.
+P Make a word from the first letters: phone, apron, name tag, towel, shoes. | PANTS. Phone, apron, name tag, towel, shoes.
+Q Why is 601-555-0142 easier than ten digits in a row? | *It is three chunks | You hold three things and not ten. || It has fewer digits | It has the same ten. || It has a line in it | The line only marks the groups. || It is a real number | That does not make it easier.
+Q How many groups should you aim for? | *Three to five | That fits on the workbench. || Ten to twelve | That is a new long list. || Just one big one | Then nothing is grouped. || One for each thing | Then you have not grouped at all.
+Q Why can a chess expert recall a real board so well? | *He sees groups that he knows | Years of play built those chunks. || He was born with a perfect memory | Random boards show that he was not. || He takes a photo with his phone | He looks for only a few seconds. || He counts each piece out loud | That would be far too slow.
+T:
+Try to carry 12 loose oranges across a parking lot. You will chase them all day. Now put them in three bags. Same oranges, no chasing.
+
+Your mind has the same two hands as everyone's. Today you will learn how to use bags.
+X:
+A new waitress has to learn 24 table numbers. Her first night is a mess. Then she asks the cook, who says, "Window, wall, bar, back." Four parts, six tables in each. On the second night she thinks "window three," not "table 17." By Friday she is training the next person.
+K What do you know so well that you see groups, not bits? | A strong answer names a skill and one chunk that a beginner would not see.
+K When would an acronym not be enough? | A strong answer says you also need to know what each letter means and how to use it.
+N Your boss gives you nine tasks at once. What is the best first move? | *Write them down and sort them into three groups | Try to hold all nine in your head and start fast | Do the last one first, since it is the freshest | Ask a coworker to remember half of them for you || Paper holds the list, and groups show you what goes together.
+O You made three to five groups | You named each group
+R Where does your life feel like loose oranges?
+W chunking memory technique examples
+S COWAN IES1
+
+#L Pictures and stories | Use a strong picture, a story or a familiar path to remember a list or a name.
+V Memory path | A place you know well, used to hold a list.
+V Association | A link between two things in your mind.
+V Vivid | So clear that you can almost see it.
+C:
+Which would you remember tomorrow: the word "shoe," or a giant red shoe full of soup on your bed? Your mind loves pictures, above all strange ones. You can use that.
+
+Make it a picture. You need to buy eggs. See eggs dancing on your car. Silly is good. Moving is good. Big is good. Add a smell or a sound.
+
+Link it in a story. Your list is bread, soap, stamps and a light bulb. "A loaf of bread takes a bath with soap. It dries off with a stamp the size of a towel. Then a light bulb goes on over its head." Each thing leads to the next. If you recall the first, you can walk to the last.
+
+Put it on a path. Think of a place you know very well, such as your home. Choose five spots in order: the front door, the chair, the sink, the refrigerator, your bed. Put one thing at each spot. Eggs smash on the front door. A giant bar of soap sits in your chair. Stamps pour out of the sink. To get the list back, walk through your home in your mind and look. This is a very old trick. Speakers in ancient Greece and Rome used it to give long talks with no notes.
+
+Use it for names. You meet Rose. She has red glasses. Picture a rose stuck in them. You meet Mr. Baker. Put a tall white hat on him. Then use the name out loud: "Good to meet you, Mr. Baker." Say it once more when you leave.
+
+The steps are the same each time. See it. Make it strange. Link it to something that will be there when you need it.
+D:
+Why does it work? You give the memory more than one handle. Now there is a word, a picture, a place and maybe a laugh. If one path is blocked, another may be open. Studies have found that teaching with words and pictures together helps many people more than words alone.
+
+A few tips will make your pictures better. Make your own. A picture that you make up works better than one that someone gives you, even if yours is strange. Keep it to one clear scene. Have the things touch or crash, not just sit side by side. And check it once: close your eyes and look for it a minute later.
+
+What about hard ideas that you cannot see, such as "justice" or "interest rate"? Find a stand-in. Justice can be a scale. Interest can be a snowball that rolls down a hill and grows. Teachers do this when they say, "The heart is a pump."
+
+Some people do not see pictures in their minds at all. If you try and there is nothing there, you are not broken. It is a normal difference between people. Use words, sounds, movement or a real drawing. You can walk a real path in your home and touch each spot as you say the thing.
+
+Know the limits. These tricks are great for lists, names, steps and speeches. They do not help you understand. You can learn the names of all the bones with silly pictures and still not know how a knee works. Learn what it means first. Then use a picture to hold on to it.
+
+And be careful with things that must be exact. A nurse should not trust a silly picture for a dose. She reads the order and checks the label each time. A pilot uses the checklist, even after 20 years. Use memory tricks for learning. Use written checks for safety.
+
+For kids, this is a game. "Tell me a story with a frog, a bus and a cake." Then ask for the three things at dinner. For older adults, it can be a good way to talk about the past. Walk through the first house you lived in, room by room. You may be surprised by what is still on the shelves.
+E:
+Ty has to give a short talk with four points: safety, schedule, food, cleanup.
+
+He uses his front path. At the gate stands a guard in a hard hat (safety). On the steps, a huge clock blocks the way (schedule). On the door hangs a pizza (food). Inside, a broom dances (cleanup).
+
+He gives the talk with no notes. When he gets stuck after the clock, he looks at the door and sees pizza. "Now, let's talk about lunch."
+A: Choose five spots in your home, in order. Put five things you need to do tomorrow on them. Tonight before bed, walk the path in your mind.
+P Make a picture for a man named Mr. Hill who sells boots. | Boots walking up a steep hill all by themselves. Yours may be different.
+P Make a one-line story with a key, a banana and a truck. | A banana uses a key to steal a truck. The stranger, the better.
+Q Which picture is easiest to remember? | *A cow driving your car | It is strange and it moves. || A cup on a table | It is too plain to stand out. || The word "milk" | It is only a word. || A white wall | There is nothing to hold.
+Q What is a memory path? | *A place you know well that holds your list | You walk through it to find each thing. || A map that you print and keep in the car | It is in your mind. || A row of games on your phone | It uses a real place that you know. || The shortest way to get to the store | It is not about travel.
+Q When should you use a written check and not a memory trick? | *When a mistake could hurt someone | Safety needs the exact words each time. || When you meet a person at a party | A picture works well for a name. || When you tell a story to a child | A slip there does no harm. || When you pick a snack for a trip | Nothing serious depends on it.
+T:
+I am going to ask you to be silly now. Really silly. Picture a purple elephant on a skateboard in your bathroom, brushing its teeth.
+
+There. You will not lose that one today. That is how your mind works, and there is no shame in using it. By the end of this lesson, you will have a grocery list walking around your house.
+X:
+A teacher has 28 new students. On the first day, she stands at the door. She asks each one, "What is your name, and what do you love?" "Marcus. Sharks." She sees Marcus riding a shark. "Lily. Drums." A lily plays the drums. The next morning, she greets 25 of them by name. Marcus tells his mother that she must be a wizard.
+K Would you use a picture, a story or a path for your next list? Why? | A strong answer picks one and links it to the kind of list.
+K What is the danger in learning only the trick? | A strong answer says you may recall words without knowing what they mean.
+N You try to picture a path, but you see nothing in your mind. What should you do? | *Use words, drawings or a real walk past each spot | Decide that you cannot learn to remember things | Keep staring at the dark until a picture shows up | Ask someone else to learn all your lists for you || People differ in how they picture things. The link matters, not the kind of link.
+O You made a strange picture | You got a list back without looking
+R Which place from your past can you still walk through in your mind?
+W method of loci memory palace for beginners
+S IES1 COWAN
+
+#L Pull it back: recall practice | Use self-testing on a spaced schedule to make learning last.
+V Recall practice | Bringing something back from memory without looking.
+V Flash card | A card with a question on one side and the answer on the other.
+V Spacing | Leaving time between practice sessions.
+C:
+Here is a question. You read a page about the heart. You have ten more minutes. Should you read it again, or close the book and write down what you recall?
+
+Most people read it again. It feels better. But closing the book works better for making it last. When you pull something out of memory, you make the path to it stronger. Reading again is like watching someone else lift weights.
+
+It will feel worse. You will write three things and know that there were eight. That is the point. Now open the book and look for the five you missed. You will notice them this time, because you were looking for them.
+
+Here are easy ways to do it.
+
+Blank page. Close the book. Write all you can. Check. Fix it in another color.
+
+Flash cards. A question on the front, the answer on the back. Say the answer before you flip. No peeking. If you got it right, move it to the back. If not, keep it near the front.
+
+Teach it. Tell a friend, a child or an empty chair. When you get stuck, you have found the hole.
+
+Questions in the margin. As you read, write a question for each part. Later, cover the text and answer them.
+
+Now add time. Do it once today, once tomorrow, again in three or four days, then in a week or two, then in a month. Each time you wait until it has faded a little and then pull it back, it lasts longer. If you forget it, no harm is done. Learn it again and shorten the gap.
+
+This works for driving rules, a new language, a part in a play, medical terms and the names of your in-laws.
+D:
+The U.S. Department of Education looked at the research on how to study. Two of the ideas it recommends are these: space learning over time, and use quizzes to bring key facts back. That is why this app gives you a quick check after each lesson and a review later on.
+
+Good flash cards take some care. Put one thing on each card. If the back has five lines, make five cards. Use your own words. Add a small drawing. Go both ways: see the word and say the meaning, then see the meaning and say the word. And mix the deck so that you do not learn the order in place of the facts.
+
+Do not throw a card out the first time you get it right. You may have just seen it. Wait until you have it right on three separate days.
+
+What about things that are not facts? You can recall steps, too. Cover the recipe and say the next step before you look. Close the manual and tell how to shut down the machine. Then check. For skills of the hand, there is no way around it: you need to do them, with someone who can correct you.
+
+Some people get nervous when they hear the word "test." Call it something else. "Let's see what stuck." No grade. No one is watching. A wrong answer here is a gift, since you found it now and not later. In fact, a wrong guess followed by the right answer can help you remember it.
+
+How long should a session be? Short. Ten to 20 minutes is fine. Stop before you are worn out. Sleep between sessions helps.
+
+Before an exam, make a plan that counts back. The test is on the 30th. Review on the 29th, 26th, 20th and 12th. Put them on a calendar. Four short reviews will beat one long night, and you will walk in rested.
+
+If you help a child, ask, "What do you remember?" and wait. Count to ten in your head. The wait is hard for you, and it is the exercise for them. Then say, "Let's look and see."
+E:
+Mia is learning ten road signs for her permit test.
+
+Monday: she makes ten cards and gets six. Tuesday: eight. Friday: seven, since three days went by. She learns the three again. The next Thursday: ten. Two weeks later: ten.
+
+She spent about eight minutes each time. On test day, the signs come to her at once.
+A: Take something you learned this week. Close everything. Write what you recall for three minutes. Check it. Mark two more dates to do it again.
+P Fix this flash card: front, "Heart"; back, a full page about the heart. | Make many cards with one thing on each, such as "How many main chambers does the heart have?" and "Four."
+P Your test is in two weeks. Name four days to review. | One good plan: today, day 3, day 8 and day 13. Any plan with growing gaps is fine.
+Q What should you do after you read a page once? | *Close it and write what you recall | Pulling it back makes it stick. || Read the page three more times | It feels easy, but it does less. || Color all of the lines yellow | That is not recall. || Move on and never look back | It will fade fast.
+Q You forgot three cards after a few days off. What does that mean? | *Learn them again and use a shorter gap | Some fading is a normal part of spacing. || Throw away the deck and start a new topic | The cards still work. || You should never take a day off again | Gaps help you learn. || You are not able to learn this kind of thing | A few misses do not show that.
+Q What makes a flash card strong? | *One question with one answer | You know at once if you got it. || Five facts packed on the back | You cannot tell which one you missed. || A long quote from the book | Your own words work better. || The answer shown on both sides | Then there is nothing to recall.
+T:
+You read the whole chapter. You nodded along. You thought, "I've got this." Then someone asked you one question, and your mind was as empty as a church on Monday.
+
+It has happened to all of us. The page felt easy because it was right in front of you. In this lesson, you will learn how to find out what you know before the big day.
+X:
+A hospital worker wants to learn 60 medical words. She keeps ten cards in her pocket. She does three while the elevator is slow, four at lunch and three at the bus stop. On Sunday she mixes in the old ones. In two months, the doctors stop slowing down when they talk to her. She has not once "sat down to study."
+K Why does the better way to study feel worse? | A strong answer says recall takes effort and shows your gaps, while rereading feels smooth.
+K Where in your day are there two empty minutes? | A strong answer names a real time and what could be practiced then.
+N Your test is tomorrow, and you have one hour. What is the best use of it? | *Quiz yourself, then fix what you miss and go to bed | Read every chapter again from the first page | Stay up all night with coffee and your notes | Skip it, since one hour cannot help at all || Quick recall shows you where to spend the hour, and sleep helps what you learned to stay.
+O You wrote what you recalled with the book closed | You set two more dates
+R How would school have been different if you had known this at ten?
+W active recall and spaced repetition for beginners
+S IES1 APS
+
+#L Notes, lists and reminders | Set up simple outside helpers so that your mind does not have to hold it all.
+V Cue | Something you see or hear that reminds you to act.
+V Checklist | A list of steps that you mark off as you go.
+V Routine | Something you do in the same way at the same time.
+C:
+The smartest memory trick is to not need your memory. Put it outside your head, in a place you will look.
+
+Think about two kinds of remembering. One is the past: "What did she say?" The other is the future: "I must call at 3:00." The second kind is where most of us slip. We remember the call at 5:00, in the car. For that, you need a cue that shows up at the right time and place.
+
+Use a place cue. Put the letter on the door handle. Put the pill box by the coffee pot. Put the bag in front of the door so that you trip on it.
+
+Use a time cue. Set an alarm, and give it a name. Not just a beep, but "Call the clinic, 601-555-0142."
+
+Use an after cue. Tie it to something you do each day. "After I brush my teeth, I fill in the log." This is strong because the first thing reminds you of the second.
+
+Use a checklist. For anything with more than three steps, or anything that would be bad to miss, make a list and mark it off. Pilots, surgeons and cooks do it. It is not a sign of a weak mind. It is a sign that the job matters.
+
+Use one home. Keys go in one bowl. Papers go in one folder. If it always has the same place, you do not have to recall it.
+
+For notes, less is more. Do not try to write every word. Listen, then write the main point in your own words. Put a star by what you must do. At the end, look back for one minute and write the one thing you need most. That minute is worth more than a full page that you never read.
+D:
+A good note answers three things: What is it about? What do I need to know? What do I need to do, and by when? Try this shape on a page. Draw a line down the left side. On the right, write your notes. On the left, write short questions or key words. At the bottom, write two lines that sum it up. Later, cover the right side and answer the questions. Now your notes are also a quiz.
+
+At a doctor's visit, notes matter a great deal, since people forget much of what they are told when they are worried. Bring your questions in writing. Bring a list of your medicines. Write down what you are told, or bring someone who can. Then say it back: "So I take one in the morning with food. Is that right?" That last step catches mistakes on both sides.
+
+If you use your phone, keep it simple. One calendar. One list. If you have four apps, you will not know where to look. Look at it at the same time each day, such as with your first coffee. A list you never open is just a place where tasks go to hide.
+
+Too many cues turn into noise. If your refrigerator has 30 notes on it, you see none of them. Take down the old ones. Move the ones that you stopped seeing.
+
+A checklist should be short, in order and in plain words, with one action per line. "Lock the back door," not "Security." Test it: give it to someone else and see if they can use it. Fix the line where they stopped.
+
+These tools help everyone. They can be a big support for people with ADHD, a brain injury, dyslexia or memory loss. Pictures can take the place of words. A family can share one board. Ask the person what works, and let them choose, since a tool that someone else forces on you does not get used.
+
+Will all this make your memory lazy? If you want to learn something, then practice recall, as you did in the last lesson. But if you only need it done, write it down and free your mind for better things.
+E:
+Carla kept missing her son's allergy pill. She tried to "just remember." It did not work.
+
+She moved the pills beside his cereal bowl (place). She set a 7:10 alarm that says "Pill, then bus" (time). She put a paper with seven boxes on the refrigerator (checklist).
+
+Now, if she asks herself, "Did I give it to him?" she does not have to guess. She looks at the box. That also keeps her from giving it twice.
+A: Pick one thing you keep forgetting. Give it one place cue or one time cue today. After three days, write if it worked.
+P You often leave your lunch in the refrigerator. Give a place cue. | Put your keys in the refrigerator on top of your lunch. You cannot leave without them.
+P Turn "Be ready for the trip" into a checklist with four lines. | Charge the phone. Pack the tickets. Water the plants. Lock the back door.
+Q Which cue is best for "call the clinic at 3:00"? | *An alarm at 3:00 that shows the number | It comes at the right time with what you need. || A promise to yourself in the morning | It will be gone by 3:00. || A note at home while you are at work | You will not see it in time. || A plan to call when you think of it | You may think of it at 5:00.
+Q Why do surgeons and pilots use checklists? | *The job is too important to trust to memory | Skilled people still miss steps. || They have not learned the job yet | Many have done it for years. || They want the work to take longer | A list often saves time. || The list does the work for them | People still do each step.
+Q What is the best way to take notes in a talk? | *Write the main points in your own words | It makes you think about the meaning. || Write each word just as it was said | You will fall behind and stop listening. || Write nothing and trust your memory | Much of it will fade. || Write only the name of the speaker | That will not help you later.
+T:
+You are in the car, halfway home, and it hits you. The milk. You went out for milk. You have gum, a candle and no milk.
+
+It is not you. It is the plan. "I'll remember" is not a plan. In this lesson, you will set up a few small helpers so that the right thing shows up at the right time.
+X:
+A man who looks after his mother hangs a white board by her chair. It has four lines: the day, who is coming, what is for lunch and "Your pills are done." He updates it each morning. She used to call him at work six times a day. Now she looks at the board. She calls once, just to talk.
+K What do you try to hold in your head that you could put on paper? | A strong answer names one thing and where the note should go.
+K When does a reminder stop working? | A strong answer says when there are too many, when it is in the wrong place or when you stop seeing it.
+N You keep forgetting to take the trash out on Tuesday night. What is most likely to work? | *Tie it to something you do each night, such as locking up | Tell yourself to try much harder each Tuesday | Put a note on a wall that is full of old notes | Hope that a neighbor will bang on your door || A cue tied to something you already do shows up at the right time.
+O You set one cue in the right place or time | You made a list with one action per line
+R What would you do with the room in your head?
+W how to use checklists and reminders to remember things
+S IES1 NLM

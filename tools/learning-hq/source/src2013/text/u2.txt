@@ -229,7 +229,7 @@ He tests one change. On Sunday he cooks and freezes five meals. The next month, 
 A: Pick one thing that bothers you. Start a log tonight. Write the day, the time, what happened and what came just before. Look at it after seven days.
 P Your car would not start on Monday, Thursday and Saturday. What else should you write down to find a pattern? | The weather, how long the car sat, how much gas it had and what happened on the days it did start.
 P You wore a green shirt, and your team won twice. Is it a pattern? | It could easily be luck. Two times is only a hint, and there is no clear reason why a shirt would matter.
-Q What should you look at to trust a pattern? | *Days when it happened and days when it did not | The quiet days show if the clue really matters. || Only the days when it happened | You could blame something that is there every day. || Only the worst day | One day is not a pattern. || What a friend thinks | That is not from your log.
+Q What should you look at to trust a pattern? | *Days when it did and did not happen | The quiet days show if the clue really matters. || Only the days on which it happened | You could blame something that is there every day. || Only the worst day | One day is not a pattern. || What a friend thinks | That is not from your log.
 Q Ice cream sales and sunburns both go up in July. Why? | *Hot, sunny weather is behind both | One thing can cause two others. || Ice cream burns your skin | It does not. || Sunburns make you buy ice cream | That is not the main cause. || It is a mistake in the count | The count can be right, and the reason can still be the sun.
 Q You want to test if coffee keeps you awake. What should you change? | *Only the coffee | If you change one thing, you know what made the difference. || Coffee, bedtime and your pillow | You would not know which one helped. || Nothing, just think about it | You need a test. || Your whole diet | That is too many changes.
 T:
@@ -297,7 +297,7 @@ P Break this rule: "If it is expensive, it is good." | One counterexample is eno
 P Your rule is "add 2," and the list is 2, 4. What number should you ask for to test it? | Ask for the third number. If it is 6, "add 2" still works. If it is 8, your rule is broken.
 Q You think the rule is "even numbers going up by two." Which test helps the most? | *Try 1, 2, 3, which should fail | A surprise yes would show that your rule is too narrow. || Try 10, 12, 14 | It fits many rules, so a yes teaches you little. || Try 4, 6, 8 | It is the same kind of test. || Stop testing, since you are sure | Feeling sure is not a test.
 Q How many counterexamples do you need to break "All dogs bark"? | *One | One dog that does not bark breaks the word "all." || Ten | One is enough. || Half of all dogs | That would be needed to break "most." || None can break it | One can.
-Q Someone says that nothing could ever change his mind. What does that tell you? | *His belief is not based on a test he would accept | If nothing could show it is wrong, he is not checking facts. || He must be right | Being sure is not proof. || He has seen all of the facts | No one has seen them all. || You should stop talking to him | You can still talk and listen.
+Q Someone says that nothing could ever change his mind. What does that tell you? | *His belief is not open to any test | If nothing could show it is wrong, he is not checking facts. || He must be right | Being sure is not proof. || He has seen all of the facts there are | No one has seen them all. || You should stop talking to him | You can still talk and listen.
 T:
 Think of a time you were completely sure and completely wrong. Not a little wrong. All the way wrong. It stings, doesn't it?
 
@@ -306,7 +306,7 @@ X:
 A young cook thinks more salt always makes food better. The head chef hands him three bowls of soup: a little salt, some salt and a lot. He makes a face at the third one. "So what's your rule now?" she asks. "Salt helps until it doesn't," he says. She writes it on the wall.
 K What belief of yours would you be afraid to test? Why? | A strong answer is honest and names what it would cost to be wrong.
 K Why is one "no" sometimes worth more than ten "yes" answers? | A strong answer says a no can break a rule, while a yes may fit many rules.
-N You believe your new route to work is faster. What is the best test? | *Time both routes on several days and look for days when the old one wins | Take the new route for a year and enjoy it | Ask a friend who has never driven either one | Time the new route once on a holiday || A fair test compares both, more than once, and looks for proof against you.
+N You believe your new route to work is faster. What is the best test? | *Time both routes on several days and look for days when the old one wins | Take the new route for a year and enjoy it | Ask a friend who has never driven on either one of the two | Time the new route once, early on a quiet holiday || A fair test compares both, more than once, and looks for proof against you.
 O You found a counterexample | You fixed a sentence that had "always" or "never" in it
 R Who in your life tells you the truth when you are wrong?
 W confirmation bias explained with examples

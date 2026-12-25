@@ -262,6 +262,7 @@ const ES_COURSES = {
   filmmaking:{title:'Cine y escritura de guion', tagline:'Desarrolla, escribe, filma, edita y comparte tu propio cortometraje.'},
   music:{title:'Producción musical y negocio creativo', tagline:'Escribe, graba, mezcla, lanza y sé dueño de tu música.'},
   publishing:{title:'Escritura, publicación y narración', tagline:'Desarrolla tu libro desde la primera idea hasta la obra publicada.'},
+  thinking:{title:'Habilidades de pensamiento', tagline:'Practica patrones, razonamiento, memoria, planificación y solución de problemas.'},
   prompting:{title:'La guía completa de los prompts', tagline:'Pídele a la IA lo que necesitas, para cualquier trabajo, clase o idea.'},
   ai:{title:'IA y productividad digital', tagline:'Usa la IA y las herramientas digitales bien, con seguridad y con responsabilidad.'},
   leadership:{title:'Liderazgo y comunicación', tagline:'Lidérate a ti mismo, comunícate con claridad y forma equipos sólidos.'},

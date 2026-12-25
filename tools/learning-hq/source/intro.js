@@ -268,6 +268,16 @@ Así te ayuda: cada lección hace avanzar tu propio libro. Al final tendrás un 
 Cómo usarlo: avanza en orden y escribe un poco cada día, aunque sean quince minutos. Cada lección tiene un ejemplo resuelto, una comprobación rápida y una tarea de escritura. Usa las preguntas de práctica para recordar los términos de la industria editorial, termina el proyecto final con su rúbrica y haz el repaso final de 30 preguntas.
 Terminar este curso es un registro de aprendizaje de McLearn, no un título, una licencia ni crédito académico. Lo que te da es impulso, un borrador terminado y un camino hacia la publicación. ¡A escribir!`},
 
+  thinking:{en:`Welcome to Thinking Skills, a McLearn Media original.
+This course helps you think things through, one clear step at a time. You will practice paying attention, finding patterns, reasoning from facts, remembering what matters, putting steps in order and solving problems.
+There are six units and 30 short lessons. Each one has a talk, a real example, something to try and a quick check. If you miss a question, you will see why your choice was wrong and why the right one works.
+You will also use the Thinking Gym. It has five stations with short games for patterns, logic, memory, order and finding a fault. There is no clock.
+This is practice. It is not an official IQ test, and it is not a memory or health check. No score here says how smart you are. It shows how you did today, and what to practice next.
+How to use it: do one or two lessons at a time, a few days a week. Try each problem before you read the answer. At the end, you will build your own Thinking Playbook. Let's get started.`,
+    es:`Bienvenido a Habilidades de pensamiento, un curso original de McLearn Media.
+Este curso te ayuda a pensar paso a paso: prestar atención, encontrar patrones, razonar con hechos, recordar lo importante, poner pasos en orden y resolver problemas.
+Hay seis unidades y 30 lecciones cortas. Cada una tiene un ejemplo, una práctica y una comprobación rápida que explica cada respuesta. En el Thinking Gym practicas con juegos cortos y sin reloj. Las lecciones están en inglés.
+Es práctica educativa. No es una prueba oficial de coeficiente intelectual ni un examen de memoria o de salud. ¡Empecemos!`},
   prompting:{en:`Welcome to The Complete Guide to Prompting, a McLearn Media original.
 A prompt is what you type or say to an AI. This course teaches you how to ask so that you get what you need. You do not need any tech skills.
 There are eight units. First, how AI reads your words. Then the six-part recipe for a strong prompt, techniques that lift your results, ways to save time and tokens, how to fix a prompt that went wrong, and how to stay safe and honest. The last two units show prompts for every kind of task and for every kind of course and job.

@@ -23,6 +23,7 @@ const EXTRA_DEFAULTS = {
   money_basics:{tags:['finance', 'personal finance', 'budgeting', 'saving', 'high school', 'homeschool', 'career']},
   workkeys:{tags:['career','workforce','math','reading'],refs:[['ACT WorkKeys assessments','https://www.act.org/content/act/en/products-and-services/act-workkeys/act-workkeys-assessments.html'],['ACT WorkKeys National Career Readiness Certificate','https://www.act.org/certificate/'],['CareerOneStop: find an American Job Center','https://www.careeronestop.org/']],
     projects:[{title:'Job posting match',prompt:'Find three job postings you want that mention WorkKeys or the NCRC. Write the level each asks for, your current practice estimate on each test, and the gap you will close first.'},{title:'Workplace math from a real project',prompt:'Plan a real task (painting a room, ordering supplies, a delivery route). Write a level 6 or 7 problem with two options and at least two unit conversions, solve it, and show every step.'},{title:'Read and apply a policy',prompt:'Take a real policy from work or school. Write three situations it does not describe directly and decide each one using its wording and purpose, as in Unit 6.'}]},
+  thinking:{tags:['thinking skills','logic','reasoning','patterns','memory','problem solving','critical thinking','puzzles','study skills']},
   prompting:{tags:['AI','prompting','prompt engineering','ChatGPT','Claude','Gemini','tokens','writing','productivity','career','study skills']},
   black_history:{tags:['history','social studies','high school','homeschool']},
   electrician:{tags:['electrician','electrical','skilled trades','NEC','apprenticeship','licensing exam','career','safety','OSHA']},
@@ -165,7 +166,8 @@ const COURSE_VERSIONS = {
   utility:1,
   web_dev:1,
   welding:1,
-  prompting:1
+  prompting:1,
+  thinking:1
 };
 const FULL = Object.fromEntries(Object.keys(COURSE_VERSIONS).filter(id => CATALOG[id]).map(id => [id, {file:CATALOG[id].file, steps:CATALOG[id].steps, version:COURSE_VERSIONS[id], lessons:CATALOG[id].lessons, questions:CATALOG[id].questions}]));
 const loading = {};
@@ -253,6 +255,7 @@ const PATHS = [
   {id:'storyteller', name:'Storyteller', who:'Writers and filmmakers developing their voice', steps:['publishing','filmmaking','entrepreneurship','leadership'], tags:['writing','film']},
   {id:'career-ready', name:'Career Ready (WorkKeys NCRC)', who:'Job seekers, career changers and students earning a National Career Readiness Certificate', steps:['workkeys','ai','leadership','entrepreneurship'], tags:['career','workforce']},
   {id:'public-service', name:'Public Service Careers', who:'Job seekers aiming for federal, Postal Service, state, county or city government jobs', steps:['civil_service','workkeys','leadership'], tags:['career','government']},
+  {id:'clear-thinker', name:'Clear Thinker', who:'Anyone who wants stronger patterns, reasoning, memory and problem solving', steps:['thinking','workkeys','prompting','leadership'], tags:['study skills','logic','career']},
   {id:'prompt-pro', name:'Prompt Pro', who:'Anyone who wants to get better answers from AI at school, at work or at home', steps:['prompting','ai','publishing','entrepreneurship'], tags:['technology','career','writing']},
   {id:'future-ready', name:'Future-Ready Professional', who:'Anyone building modern workplace skills', steps:['ai','prompting','leadership','entrepreneurship'], tags:['technology','leadership','business']}
 ];
@@ -989,7 +992,7 @@ document.addEventListener('keydown', e => {
 
 /* ===================== Boot ===================== */
 /* Five learner areas, then a separate instructor workspace (collapsed unless you are in it). */
-const NAVG = [['Home', ['home','enroll','schedule','coach','counselor','break','goodbye']], ['Learn', ['explore','academic','original','finance','languages','moneytools','aidfinder','pathway','mystate','homeschool','kids','k12','k12games','professor','packs','writing','manuals','promptlab']],
+const NAVG = [['Home', ['home','enroll','schedule','coach','counselor','break','goodbye']], ['Learn', ['explore','academic','original','finance','languages','moneytools','aidfinder','pathway','mystate','homeschool','kids','k12','k12games','professor','packs','writing','manuals','promptlab','thinkgym']],
   ['Practice', ['practice','games','reading','review','roadmap','tutor','insights','testday']], ['Jobs and careers', ['jobs','careermatch','jobsearch','resume','coverletter','jobtracker','careers','govjobs']], ['My progress', ['learning','record','portfolio','achievements','rewards','groups']],
   ['My account', ['account','plans','preferences','help','request','privacy','terms']]];
 const NAVX = ['Instructor workspace', ['instructor','studio','classkit','school']];

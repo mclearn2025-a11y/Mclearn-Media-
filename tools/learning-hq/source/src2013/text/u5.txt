@@ -1,0 +1,317 @@
+#U Sequencing and planning | Put steps in order, follow and write clear directions, plan backward and fit jobs into the time you have.
+
+#L What comes first | Put steps in order by finding what must happen before each one.
+V Sequence | The order in which things happen.
+V Must-come-first step | A step that has to be done before another can start.
+V Free step | A step that can be done at more than one time.
+C:
+You cannot put on your shoes and then your socks. Well, you can, but people will talk. Some steps must come before others. Finding those is the heart of putting things in order.
+
+For each step, ask one question: "What has to be done before I can do this?"
+
+Let's make tea. The steps, all mixed up: pour the water, drink it, boil the water, put the bag in the cup, fill the kettle.
+
+What must come before "pour the water"? It has to be boiled. What must come before "boil"? The kettle must be filled. What about the tea bag? It can go in the cup at any time before you pour. That is a free step. And you drink last.
+
+So: fill the kettle, boil the water, put the bag in the cup, pour, drink. The bag could also go in first. More than one order can be right. What matters is that no step comes before the thing it needs.
+
+Here is a way to do it on paper. Write each step on its own slip. Draw an arrow from each step to the step that needs it. Fill points to boil. Boil points to pour. Bag points to pour. Pour points to drink. Now start with a slip that has no arrow coming in. Do it, take it away and look for the next slip with no arrow coming in. Keep going until the slips are gone.
+
+This works for a recipe, a wedding or a new house. The walls wait for the floor. The paint waits for the walls. The couch waits for the paint.
+
+What if the arrows go in a circle? A needs B, and B needs A. "You need experience to get a job, and you need a job to get experience." Then you are stuck until you find a new way in, such as a class, a day of volunteer work or a friend's shop.
+D:
+Clue words tell you the order in what you read: first, next, then, before, after, until, while, finally. Watch out for "before" and "after," since they can flip a sentence. "Before you add the eggs, melt the butter." The eggs are named first, but the butter comes first. When you read directions, put a number over each step in the order you will do it.
+
+Stories do this, too. A story may start with a man in the rain and then tell you how he got there. To check that you follow it, tell it in the order that it happened. This is a common question on reading tests.
+
+When you know which steps are free, you can save time. While the water boils, put the bag in the cup and find the honey. Look for steps that wait by themselves, such as boiling, baking, drying or loading. Put your free steps there.
+
+There is often one long chain that sets how soon you can finish. For dinner, the chicken takes an hour. The rice takes 20 minutes. The salad takes ten. You cannot eat in less than an hour, however fast you make the salad. So start with the chicken. If you want to finish sooner, change the longest chain. Cut the chicken into small parts. Making the salad faster will not help at all.
+
+Some orders are about safety and must not be changed. Turn off the power before you touch the wires. Wash your hands before you touch food. Check the name before you give the medicine. When someone tells you to skip a step like that to save time, stop. Ask why the step is there.
+
+With children, use pictures. Take photos of each step of the morning: wake up, wash, dress, eat, teeth, shoes, bag. Print them. Let the child put them in order and then use them. It is a sorting game, and it is also a way for the child to run the morning and not you.
+E:
+Put these in order for mailing a gift: tape the box, buy the gift, take it to the post office, put the gift in the box, write the address.
+
+Buy comes first. The gift must go in before you tape. The address must be on before you go. It can go on before or after you tape. One good order: buy, put in, tape, address, post office.
+A: Write the steps for something you do each week on slips of paper. Mix them up. Ask someone else to put them in order. Where did they slow down?
+P Which step is free? Bake a cake: heat the oven, mix the batter, pour it in the pan, bake, find the plates. | Finding the plates. It can be done at any time before you serve.
+P Rice takes 20 minutes and fish takes 12. You want both done at 6:00. When do you start each one? | Start the rice at 5:40 and the fish at 5:48.
+Q What should you ask about each step? | *What must be done before this? | It shows you the order. || Which step do I like best? | That does not set the order. || Which step has the most words? | Length does not matter. || Who first thought of this step? | That does not help you do it.
+Q "Before you add the eggs, melt the butter." What do you do first? | *Melt the butter | The word "before" flips the order. || Add the eggs | They come second. || Mix the two | You need both first. || Heat the pan | It does not say that.
+Q Dinner: chicken takes 60 minutes, rice 20, salad 10. How can you eat sooner? | *Make the chicken cook faster | It is the longest chain. || Make the salad in five minutes | The chicken still takes an hour. || Start the rice at the same time | You would still wait for the chicken. || Set the table before you start | It does not change the longest part.
+T:
+Have you ever put together a shelf, stood back to admire it and then found one board still in the box? The right board. The one that goes in the middle.
+
+We have all been there. The steps were fine. The order was not. In this lesson, you will learn one question that would have saved you that whole evening.
+X:
+Two men are going to paint a room. One starts to paint. The other moves the couch, takes down the clock and tapes the edges. The first man is done in an hour, and there is paint on the couch, the clock and the floor. The second man says, "I was getting to that." Next time, they write the steps on the wall. They were going to paint it anyway.
+K What job do you do in a set order without thinking? What would happen if you swapped two steps? | A strong answer names the steps and shows which one needs the other.
+K Which steps in your day wait by themselves so that you could do something else? | A strong answer names a waiting step and a free step to pair with it.
+N You are told to skip the power-off step since "it only takes a second." What should you do? | *Say no and turn off the power first | Skip it this time, since you are in a hurry | Work fast so that less can go wrong | Ask the other person to do it with the power on || Some steps come first to keep you alive. No amount of saved time is worth it.
+O You found a step that must come first | You found a free step
+R When did doing things in the wrong order cost you?
+W sequencing steps in order activity
+S IES16 IES1
+
+#L Follow directions with care | Follow written or spoken directions with a read-first, mark-up and check method.
+V Direction | A step that tells you what to do.
+V Key word | A word that changes what you must do.
+V Say it back | To repeat what you heard in your own words.
+C:
+There is an old classroom joke. A test says at the top, "Read everything before you start." There are 20 odd tasks. Number 20 says, "Do only number 1 and turn in your paper." Half the class is on number 12 before someone laughs.
+
+Good direction-following has four moves.
+
+Read it all first. You find out what you need, how long it takes and if there is a surprise at the end.
+
+Mark the key words. Circle the action: cut, sign, turn, call. Underline the small words that change it: not, only, all, except, until, at least, before. "Do not remove until dry" is very different from "Remove until dry."
+
+Do one step at a time and mark it off. Put a check or your finger on the line. That way, if the phone rings, you know where you were.
+
+Check at the end. Look back at what was asked. Did you do all the parts? On a test, make sure you answered the question that was asked, not one like it.
+
+Spoken directions are harder, because they are gone in a second. So say it back. "Let me check. I go left at the light, pass two stops and look for a blue door. Is that right?" It takes ten seconds. It catches mistakes on both sides. In hospitals, on planes and on ships, saying it back is part of the job.
+
+If you did not catch it, ask. "Could you say the second part again?" Asking about one part is better than, "What?" It shows that you were listening, and it saves the other person time. No good boss was ever angry that someone asked before the mistake. They get angry after.
+
+If there are more than three steps, write them down. Your workbench is small, and that is true for everyone.
+D:
+Forms are directions, too. Before you fill one out, look for "for office use only," "check one" and "check all that apply." See if it wants the month or the day first. In many countries, 4/7 means the fourth of July. In the United States, it means April 7. Print if it says to print. If you do not have something it asks for, find out before you leave it blank.
+
+Medicine labels need the most care. "Take two tablets by mouth every six hours as needed. Do not take more than eight in 24 hours." There are four parts: how many, how, how often and the most you can take. Each one matters. If any part is not clear, call the pharmacist. It is free, and it is part of their job. Use the cup or the syringe that comes with a liquid, not a kitchen spoon.
+
+What if the directions are bad? It happens. A step is missing, or two steps do not agree. Do not guess on anything that costs money or could hurt someone. Look for a picture, a video from the maker or a phone number. Tell the person who wrote them. You will help the next reader.
+
+Sometimes the trouble is not the directions. It is the noise, the rush or the reading level. You have every right to say, "Can you show me?" or "Can you write that down?" or "Do you have this in Spanish?" For someone who is deaf or hard of hearing, for someone new to English, or for someone who takes in words slowly, seeing it done once is worth ten times of hearing it.
+
+When you give directions to a child, get close, say the name and give one or two steps, not six. "Maya. Shoes on, then come here." Then ask, "What are you going to do?" If she can say it, she can do it.
+
+On tests, watch for "Which of these is NOT true?" Three choices will be true. Your fast mind will grab the first true one. Put a T or an F beside each choice, and then look for the one that is different. The word NOT has cost more points than hard math ever has.
+E:
+A form says, "Print your full legal name, last name first. Sign at the bottom only if you are 18 or older."
+
+Key words: print, full, last name first, only if. Jo Ann Reed is 17. She prints "Reed, Jo Ann." She does not sign. She asks who should. Her mother does.
+
+Her cousin wrote "Jo Reed" in cursive and signed it. He had to come back the next day.
+A: Take a form, a recipe or a label. Circle each action. Underline each small word that changes it. Then follow it and check off each step.
+P Mark the key words: "Do not open until all lights are green." | Not, until, all. You wait for every light.
+P Someone gives you five steps over the phone. What do you do? | Write them down, then say them back and ask if they are right.
+Q What is the first move with written directions? | *Read all of them before you start | You will not be surprised at the end. || Start with the easiest step you see | It may need another step first. || Skip to the picture and guess | You may miss a warning. || Ask a friend to do it for you | Then you do not learn it.
+Q "Take no more than eight in 24 hours." What does that tell you? | *The most you may take in one day | It is a safety limit. || How many you must take each day | It is not a goal. || How long one tablet will last | It does not say that. || How many come in the bottle | That is on another line.
+Q A question asks which one is NOT true. What helps most? | *Mark each choice T or F first | Then the odd one stands out. || Pick the first true choice you see | That is the trap. || Choose the longest answer there | Length tells you nothing. || Answer it as if NOT were not there | You would get it backward.
+T:
+"I know how to do this. I don't need the directions." Three hours later, there are four screws left over, and the chair leans to the left.
+
+I say this with love, because I have done it, too, in my own way. Directions are someone else's mistakes, written down so that you do not have to make them. Let's learn how to use them well.
+X:
+A new worker at a laundry is told, "Hot for whites, cold for colors, and never put the red bags in with the rest." He says it back: "Whites hot, colors cold, red bags by themselves. What is in the red bags?" "Things with blood on them. You need gloves for those." No one had told him about the gloves. Saying it back got him the most important step.
+K What small word has tripped you up before? | A strong answer names the word and what it changed.
+K Why do people pretend that they understood? | A strong answer talks about shame or rush and names a kind way to ask.
+N Your boss gives you six steps in a loud room. You caught four. What should you say? | *I got the first four. Could you tell me the last two again? | Okay, got it, and then try to guess the last two steps | You talk too fast for anyone here to follow you | I will wait and see if someone else does it || It shows that you listened, and it asks for just what is missing.
+O You marked the key words | You said it back or checked it off
+R Who gives you the clearest directions? What do they do?
+W how to follow directions step by step tips
+S IES1 COWAN
+
+#L Write directions that work | Write steps that another person can follow with no help from you.
+V Audience | The person who will use what you write.
+V Assumption | Something you take for granted.
+V Test run | A try with a real person to see if it works.
+C:
+Tell someone how to make a peanut butter sandwich. Easy, right? "Put the peanut butter on the bread." So your friend sets the jar on top of the loaf. She did what you said.
+
+When you know something well, you skip steps without seeing it. The cure is to think of a person who has never done it, and then watch one try.
+
+Here is how to write steps that work.
+
+Say what it is and what you need. "How to restart the printer. You need the key from the desk."
+
+Use one action in each step. Start with the action word. "Open the tray." "Pull out the old paper." "Close the tray until it clicks."
+
+Put the steps in order, and number them.
+
+Put a warning before the step, not after it. "The bar inside is hot. Do not touch it. Now lift the lid." If the warning comes after, someone already has a burned hand.
+
+Say what they should see. "The light turns green." Now they know that it worked.
+
+Say what to do if it does not work. "If the light stays red, call Dee at 555-0142."
+
+Then do a test run. Hand it to someone who has not done it. Do not help. Do not say a word. This is hard! Watch where they stop, look around or do the wrong thing. That is not their fault. That is the line you need to fix.
+
+Fix it and try again with a new person. Two or three tries will make it far better than anything you could do alone at your desk.
+D:
+Use words that your reader knows. If you must use a special word, explain it the first time: "Pull the latch, the small silver bar on the left." Use the same word each time. If you call it a latch in step 2 and a lever in step 5, the reader will look for two things.
+
+Use real numbers. "Wait a bit" could mean ten seconds or an hour. "Wait two minutes" is clear. "Fill it to the line" is better than "Fill it most of the way."
+
+Pictures help a lot. A photo of the right button is worth a full paragraph. Draw an arrow. But add words, too, since a person who cannot see the picture needs them. On a phone or a computer, do not say only "Tap the green one." Some people cannot tell red from green. Say, "Tap the green Save button at the top."
+
+Keep it short. If you have more than about ten steps, break them into parts with titles: "Before you start," "Turn it on," "Clean up." If a step has the word "and," it may be two steps.
+
+Leave out the story of why, or put it at the end. In the middle of a job, people need to know what to do next. One short reason is fine if it stops someone from skipping: "Wait two minutes so that the glue can set."
+
+Think about where it will be used. Will the hands be wet? Will the light be low? Then use big type and a plastic cover. Will people read it in a hurry? Put the one thing that matters most at the top.
+
+This is a job skill that gets noticed. In every workplace, there is one thing that only one person knows how to do. When she is sick, the whole place stops. If you write it down well, you have given everyone a gift. You have also shown that you can think clearly, plan and teach.
+
+You can do it at home as well. How to feed the cat while you are away. How to get your mother's TV back to the right screen. Tape it to the wall. Watch how many phone calls you no longer get.
+E:
+First try: "Clean the coffee machine and make sure it's off."
+
+Better:
+You need: a wet cloth.
+1. Turn the switch to OFF. The red light goes out.
+2. Warning: the plate stays hot. Wait 15 minutes.
+3. Lift out the basket. Throw away the paper and the coffee.
+4. Rinse the basket in the sink.
+5. Wipe the plate with the wet cloth.
+6. Put the basket back.
+If the light will not go out, pull the plug.
+A: Write steps for one small job at your home or work, in ten lines or fewer. Give it to someone. Stay quiet and watch. Fix the line where they stopped.
+P Fix this step: "Heat it for a while and then take it out and be careful, it's hot." | "Heat it for 2 minutes. Warning: the bowl will be hot. Use a towel. Take out the bowl."
+P Your reader keeps stopping at step 4. What does that tell you? | Step 4 is missing something or is not clear. Fix the step, not the reader.
+Q Where should a warning go? | *Before the risky step | The reader sees it in time. || After the risky step | By then it is too late. || On the last page | No one will see it in time. || In very small print | It should stand out.
+Q What should you do in a test run? | *Watch quietly and see where they stop | That shows you which line to fix. || Help them each time they look confused | Then you will not see the gaps. || Tell them the steps out loud as they work | They need to use only the page. || Ask a coworker who already knows the job | An expert will fill the gaps without noticing.
+Q Which step is the clearest? | *Press the round blue button for three seconds | It has one action, one thing and a number. || Do the button thing and then wait for it | Which button, and wait for what? || Make sure that it has all been set up right | It does not say how. || Press it a bit, but not too long or too short | How long is that?
+T:
+You have had a call like this. "Okay, so how do I get back to the first screen?" "Just hit the thing." "What thing?" "The THING. You know. The thing."
+
+It is so clear in your own head! In this lesson, you will learn how to get it out of your head and into someone else's in one piece.
+X:
+A man who runs a food truck wrote, "Close up like normal." The new helper left the gas on. No one was hurt, but it scared him. That night he wrote nine lines, with "Turn the gas knob to OFF. Smell for gas." as line one. He had his teenage son try it. The boy asked, "Which knob?" So he painted it red. It has been right each night since.
+K What do you know how to do that no one else at home or work knows? | A strong answer names it and what would happen if you were away.
+K Why is it so hard to stay quiet in a test run? | A strong answer says you want to help or to defend your work, but silence shows the gaps.
+N Three people have made the same mistake with your directions. What is most likely? | *The directions need to be fixed | All three people were being careless | You should tell them to try much harder | You should take the directions down || When different people slip in the same place, look at the page.
+O Each step has one action | A real person tried it
+R What would you want your family to be able to do if you were away?
+W how to write clear step by step instructions
+S IES1 IES16
+
+#L Plan backward from the goal | Start from the finish and work back to what you do today.
+V Goal | What you want to be true at the end.
+V Deadline | The time when it must be done.
+V Buffer | Extra time in case something goes wrong.
+C:
+Most people plan forward. "First I will do this, then this," and they hope it ends in time. Try it the other way. Start at the end and walk back.
+
+You have to be at the airport at 9:00. What has to happen just before? A 40-minute drive. So leave at 8:20. Before that? Load the car: ten minutes. 8:10. Before that? Eat and dress: 50 minutes. 7:20. So you wake up at 7:20. Now add a buffer, some extra time in case of trouble. Give it 30 minutes. Set the alarm for 6:50.
+
+It works for big things, too. A goal needs to be clear. "Get healthy" is a wish. "Walk for 20 minutes, four days a week, by June 1" is a goal. You can tell if you did it.
+
+Then ask, "What must be true just before that?" Keep asking until you get to something you can do today.
+
+Goal: start nursing school in August. Just before: be accepted. Just before that: send the form by March 1. Before that: get two letters, take the entrance test and ask for my old school records. Before that: today, call the school and ask what they need.
+
+Look at that last line. A plan is only real when it ends in something small that you can do now. If your first step is "become a nurse," you will feel tired and turn on the TV. If it is "call the school at 10:00," you will do it.
+
+Write the dates on a calendar. Put the steps that depend on other people first, since you do not control how fast they are. Letters, records, permits and parts take longer than you think.
+
+Then look at the plan once a week. Move what needs to move. A plan is not a promise carved in stone. It is a map, and you may redraw it.
+D:
+We are all bad at guessing how long things take. We picture the day when all goes well. A good fix is to look back, not forward. How long did it take last time? Use that number. If you have never done it, ask someone who has, and add some more.
+
+Where will it go wrong? Try this. Pretend that it is the day after the deadline, and the plan failed. Ask, "What happened?" You will come up with answers at once: the printer broke, I got sick, she never called me back. Now go back and do something about the top two. Print it two days early. Call her on Monday, not Friday.
+
+Pick checkpoints. If your paper is due on the 30th, then have the notes by the 10th, the first draft by the 18th and a clean copy by the 27th. If you miss the 10th, you know right away and still have time. Without checkpoints, you find out on the 29th.
+
+Some goals are really someone else's. If you have moved a task from list to list for two months, ask, "Do I want this? Does it need to be done? Can someone else do it?" It is fine to cross it out. That is a decision, not a failure.
+
+Money goals work the same way. You need $600 by December 1, and there are 12 weeks. 600 ÷ 12 = 50. You need to save $50 a week. If you can only save $40, you have three choices: more weeks, a smaller goal or a new way to get $10. Better to know it now.
+
+For a group, put a name beside each step. "We should call the hall" means that no one will. "Tina will call the hall by Thursday" means that Tina will.
+
+For someone who feels swamped, or for a child, show only the next step. Put the rest of the map away. Finish one, cross it off, and then turn over the next card. Each small finish gives a bit of fuel for the one after it.
+E:
+Gloria wants a family dinner on the 24th for 14 people.
+
+Dinner at 5:00 on the 24th. Turkey in the oven by 1:00. Thaw it in the refrigerator for four days, so take it out by the 20th. Buy it by the 18th. Know how many people by the 16th. Send the message today, the 10th.
+
+Buffer: she buys it on the 17th. What could go wrong? The oven. She asks her sister next door if she can use hers.
+A: Choose one goal with a date. Write it at the bottom of a page. Work up the page: what must be true just before that? Stop when you get to something you can do today. Do it.
+P You must be at work at 8:00. The bus takes 35 minutes, the walk to the stop takes 10, and you need 45 to get ready. When do you wake up with a 10-minute buffer? | 35 + 10 + 45 + 10 = 100 minutes. 8:00 minus 1 hour 40 minutes is 6:20.
+P You need $450 in 9 weeks. How much is that each week? | 450 ÷ 9 = $50 a week.
+Q Which one is a clear goal? | *Save $300 by May 1 | You can tell if you did it. || Be better with money | Better by how much? || Try to save more | How much, and by when? || Stop wasting money | It has no number or date.
+Q What should the first step of a plan be? | *Something small that you can do today | It gets you moving. || The hardest part of the whole job | You may never start. || Telling everyone you know about it | That is not the work itself. || Something that must wait until next month | Then you cannot begin.
+Q Why do you add a buffer? | *Things often take longer than we think | It gives you room for trouble. || It lets you start the work later | It makes you start sooner. || It makes the goal bigger | The goal stays the same. || It means you do not need a plan | It is a part of the plan.
+T:
+"I've got plenty of time." Those may be the four most dangerous words in the English language.
+
+You are not lazy, and you are not alone. Nearly everyone guesses too short. In this lesson, we are going to turn the plan around, start at the finish and walk back until we bump into today.
+X:
+A young man wants to open a barber shop "someday." His aunt draws a line on a paper bag. At the right end she writes, "Open the door, September 1." She asks, "What do you need the day before?" "Chairs." "And before that?" "A lease." "And before that?" "My license." "And before that?" He is quiet. "I have to sign up for the test." "The office is open," she says. "Here is my phone."
+K What have you said you will do "someday"? What would be the first tiny step? | A strong answer names a step that takes less than 15 minutes.
+K How does it help to pretend that the plan has failed? | A strong answer says it helps you see problems while you can still fix them.
+N You planned to finish a draft by the 18th. It is the 18th, and you are half done. What is best? | *Find out why, then move the dates or cut the work | Say nothing and hope to catch up on the last night | Quit, since the plan has now failed | Start a brand-new plan with a brand-new goal || A checkpoint did its job. It told you early, while you can still change something.
+O Your goal has a number or a date | Your plan ends in a step for today
+R What would you be proud to have finished one year from now?
+W backward planning from a goal step by step
+S IES1 APS
+
+#L Fit it all in: schedules and limits | Build a schedule that obeys several rules at once and check it against each one.
+V Limit | A rule that your answer must obey.
+V Conflict | Two things that cannot both happen.
+V Trade-off | Giving up one thing to get another.
+C:
+Three children, one car, two practices and a dentist. This is a puzzle with limits. A limit is a rule that your answer must obey.
+
+Here is how to solve it.
+
+One: list the limits. All of them. "Ana's practice is at 4:00. Ben's dentist is at 4:30. The drive is 15 minutes. I get off work at 3:30."
+
+Two: draw a grid. Put the times down the side and the people or places across the top.
+
+Three: put in the things that cannot move. Dentist, 4:30. Practice, 4:00.
+
+Four: put in the tightest thing next. It is the one with the fewest choices. If something can only happen on Tuesday, place it before the thing that can happen on any day.
+
+Five: fill in the rest.
+
+Six: check your answer against each limit, one at a time. This is where most people slip. They check two and forget the third.
+
+Let's try one. Kim, Lou and Max each take one day off: Monday, Tuesday or Wednesday. Kim cannot take Monday. Lou must be off on Tuesday. Who gets which day?
+
+Start with the tightest. Lou is Tuesday. Kim cannot have Monday, and Tuesday is gone, so Kim is Wednesday. Max gets Monday. Check: Kim is not on Monday. Good. Lou is on Tuesday. Good. Each has one day. Good.
+
+If you had started with Max, you would have had to guess. Start where there is no choice.
+
+Sometimes there is no answer that obeys every rule. That is worth knowing, too. Then look at which rule can bend. Can Ana get a ride? Can the dentist move? Now you are not stuck. You are choosing.
+D:
+Puzzles like the one with Kim, Lou and Max are called logic grids. To do a bigger one, put names down the side and days across the top. Put an X for no and a check for yes. When you put in a check, put an X in the rest of that row and that column, since each person gets one day and each day goes to one person. Then look for a row with only one empty box. That box must be a check. It feels like magic, but it is only being careful.
+
+In a real week, not all tasks weigh the same. Ask two things. Does it matter? Is it due soon? Things that matter and are due soon go first. Things that matter but are not due soon, such as exercise, a call to your brother or that class, need a set time, or they will never happen. Things that are due soon but do not matter much can be made small or given to someone else. Things that are neither can go.
+
+Do not fill each minute. A schedule with no space breaks at the first red light. Leave some open time each day. If nothing goes wrong, you have a gift.
+
+Match the job to your energy. If you think best in the morning, do your bills then and fold clothes at night. If you are a night person, turn it around.
+
+Each yes is a no to something else. That is a trade-off. "If I take the extra shift, I miss the game." There may be no perfect answer. But if you say the trade out loud, you choose it with your eyes open, and you will be less bitter later.
+
+When a group plans, list the things that cannot move for each person first. "Who has something that cannot change?" That one question will save you 20 messages. Then give two or three choices, not a blank page.
+
+And look for the one thing that everything else is waiting for. It may be the car, the oven, the one person with a key or the only computer. Plan that one with care. The rest can bend around it.
+E:
+One oven. Pie: 60 minutes. Bread: 30 minutes. Chicken: 90 minutes, and it must be hot at 6:00. The pie and the bread can be served cool. Only one thing fits at a time.
+
+Tightest: the chicken, 4:30 to 6:00. Then the pie, 3:30 to 4:30. Then the bread, 3:00 to 3:30. Check: one at a time, yes. Chicken hot at 6:00, yes. All baked, yes. Start at 3:00.
+A: Draw a grid for your next two days. Put in what cannot move. Then put in the thing that matters most to you. Leave one open hour.
+P Red, blue and green shirts go to Al, Bo and Cy. Al does not wear red. Bo wears green. Who wears what? | Bo is green. Al cannot have red, so Al is blue. Cy is red.
+P You have 60 minutes. Tasks: email 15, report 40, call 10, lunch 20. The report and the call must be done today. What fits? | Report 40 + call 10 = 50. That leaves 10 minutes. Email (15) and lunch (20) do not fit in it, so move them.
+Q Where should you start in a schedule puzzle? | *With the thing that has the fewest choices | There is no need to guess. || With the thing you would most like to do | It may take a spot that something else needs. || With the last name on the list | Its place on the list means nothing. || With a guess for all of them | You would have to undo a lot.
+Q Lou must be off on Tuesday. Kim cannot be off on Monday. Three people, three days. Who is off on Wednesday? | *Kim | Tuesday is taken, and Monday is not allowed. || Lou | Lou is off on Tuesday. || Max | Max gets the day that is left, Monday. || No one | Each day goes to one person.
+Q You cannot find an answer that obeys all the rules. What should you do? | *Ask which rule can bend | Then you are making a choice. || Break a rule and hope no one sees | That can cause a bigger problem. || Decide that you are bad at puzzles | Some sets of rules have no answer. || Keep trying the same plan again | It will fail in the same way.
+T:
+It is Thursday. You need to be in two places at 4:00, the car is making a noise, and someone just told you that they need cupcakes for tomorrow. Tomorrow!
+
+You cannot make more hours. But you can stop trying to solve it in your head. Get a piece of paper. Let's see what can move.
+X:
+A nursing home has six workers and three shifts. Everyone wants Sunday off. The manager used to guess, and someone was always mad. Now she asks each one, "Which one day can you not work?" She puts those in first. Then she makes sure that no one gets two bad shifts in a row. It is not perfect. But they can all see how it was made, and the shouting has stopped.
+K What is the one thing in your week that everything else waits for? | A strong answer names it and how you could plan around it.
+K What did you say yes to this month, and what did it push out? | A strong answer names both sides of the trade.
+N You have two free hours. Which task should get a set time in your week? | *The class you keep putting off that would help you get a better job | The email that says URGENT but turns out to be an ad | The video that will still be there tomorrow | The drawer that no one has opened in years || Things that matter but are not due soon get lost unless you give them a time.
+O You put in what cannot move first | You checked every limit
+R What would you like to have more room for?
+W logic grid puzzle for beginners how to solve
+S IES16 COWAN

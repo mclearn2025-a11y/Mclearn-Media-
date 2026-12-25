@@ -150,6 +150,12 @@ const COVERS = {
     let s = '<g stroke="#fff" stroke-width="1.5" opacity=".35">'; for (let i = 0; i < L.length - 1; i++) L[i].forEach(p => L[i + 1].forEach(q => { s += `<path d="M${p[0]} ${p[1]}L${q[0]} ${q[1]}"/>`; })); s += '</g>';
     return s + L.map((col, i) => col.map(([x, y], k) => `<circle cx="${x}" cy="${y}" r="${i === 3 ? 16 : 10}" ${i === 3 || (i + k) % 3 === 0 ? `fill="${a}"` : W}/>`).join('')).join('')
       + `<g ${W} opacity=".5"><rect x="26" y="40" width="30" height="6" rx="3"/><rect x="26" y="96" width="22" height="6" rx="3"/><rect x="26" y="146" width="30" height="6" rx="3"/></g>`; }},
+  thinking:{c:['#0f3b4c','#1c8a8a'], a:'#ffd36e', code:'McLearn Original', art:a => `
+    <g ${W} opacity=".92"><rect x="52" y="44" width="54" height="54" rx="10"/><rect x="116" y="44" width="54" height="54" rx="10"/><rect x="52" y="108" width="54" height="54" rx="10"/></g>
+    <rect x="116" y="108" width="54" height="54" rx="10" fill="none" stroke="${a}" stroke-width="5" stroke-dasharray="9 7"/>
+    <g fill="#0f3b4c"><circle cx="79" cy="71" r="11"/><circle cx="133" cy="71" r="9"/><circle cx="153" cy="71" r="9"/><path d="M79 122l13 24H66z"/></g>
+    <path d="M136 142l7 8 14-18" fill="none" stroke="${a}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M286 40a50 50 0 0 0-30 90c7 6 9 12 9 20h42c0-8 2-14 9-20a50 50 0 0 0-30-90z" fill="${a}"/><path d="M268 160h36M272 172h28" stroke="#fff" stroke-width="7" stroke-linecap="round"/><path d="M270 96l12 12 22-26" fill="none" stroke="#0f3b4c" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>`},
   prompting:{c:['#1a1147','#6a3fd1'], a:'#ffd36e', code:'McLearn Original', art:a => `
     <rect x="46" y="40" width="190" height="62" rx="16" ${W} opacity=".92"/><path d="M76 102l-8 24 34-24z" ${W} opacity=".92"/>
     <g fill="#6a3fd1"><rect x="66" y="58" width="108" height="9" rx="4.5"/><rect x="66" y="76" width="74" height="9" rx="4.5" opacity=".6"/></g>

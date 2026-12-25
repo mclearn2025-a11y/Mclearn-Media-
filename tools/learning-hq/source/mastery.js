@@ -47,6 +47,7 @@ const UNIT_CATS = {
   filmmaking:[['Story development'], ['Screenwriting'], ['Pre-production and producing'], ['Directing and cinematography'], ['Sound and production'], ['Post-production and distribution']],
   music:[['Music foundations'], ['Songwriting'], ['Recording'], ['Mixing and mastering'], ['Rights and royalties'], ['Release and career']],
   publishing:[['Storytelling craft'], ['Drafting and revision'], ['Drafting and revision'], ['Traditional publishing'], ['Self-publishing'], ['Author platform and marketing', 'Writing career and rights']],
+  thinking:[['How thinking works'], ['Patterns'], ['Reasoning'], ['Memory'], ['Sequencing and planning'], ['Problem solving']],
   prompting:[['How AI works'], ['Building a prompt'], ['Techniques'], ['Saving time and tokens'], ['Fixing prompts'], ['Safe and honest use'], ['Prompts for tasks'], ['Prompting in your field']],
   ai:[['Digital productivity'], ['Understanding AI'], ['Prompting'], ['AI at work and school'], ['Responsible AI'], ['Automation and workflows']],
   leadership:[['Leading yourself'], ['Communication'], ['Feedback and coaching'], ['Teams and trust'], ['Decisions and conflict'], ['Leading change and growth']],
