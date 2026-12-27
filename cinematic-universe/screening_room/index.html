@@ -34,6 +34,9 @@
   main{padding:0 var(--pad) var(--pad);display:grid;gap:var(--pad);grid-template-columns:minmax(0,1fr)}
   @media (min-width:1000px){main{grid-template-columns:minmax(0,1fr) 360px;align-items:start}}
 
+  .fsExit{position:absolute;top:12px;right:12px;z-index:5;display:none;background:rgba(0,0,0,.55);backdrop-filter:blur(4px)}
+  .stage:fullscreen .fsExit{display:block}
+  .stage:fullscreen{aspect-ratio:auto;max-height:none;height:100%;width:100%;border-radius:0;border:0}
   .stage{position:relative;background:#000;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);display:grid;place-items:center}
   .stage.wide{aspect-ratio:16/9}
   .stage.tall{aspect-ratio:9/16;max-height:min(78vh,900px);width:auto;margin-inline:auto;justify-self:center}
@@ -96,6 +99,7 @@
   <section aria-label="Player">
     <div class="stage wide" id="stage">
       <video id="video" playsinline preload="metadata" controls></video>
+      <button class="chip fsExit" id="fsExit" aria-label="Exit full screen">✕ Exit full screen</button>
       <div class="overlay show" id="overlay" role="dialog" aria-live="polite">
         <div class="kicker" id="ovKicker">Welcome</div>
         <h2 id="ovTitle">The Screening Room</h2>
@@ -109,6 +113,8 @@
         <div class="meta" id="nowMeta"></div>
       </div>
       <div class="controls">
+        <button class="chip" id="playAllBtn" title="Play every chapter in order from Chapter 1">Play all</button>
+        <button class="chip" id="fsBtn" title="Full screen">Full screen</button>
         <button class="chip" id="prevBtn">◀ Prev</button>
         <button class="chip" id="nextBtn">Next ▶</button>
         <button class="chip" id="autoBtn" aria-pressed="true" title="Play the next chapter automatically">Continuous on</button>
@@ -286,6 +292,16 @@ $("autoBtn").onclick = () => { auto = !auto; store.set("sr.auto", auto); applyAu
 $("orientBtn").onclick = () => {
   orient = orient === "auto" ? "wide" : orient === "wide" ? "vertical" : "auto"; store.set("sr.orient", orient); applyOrientLabel(); relayout();
 };
+$("playAllBtn").onclick = () => { auto = true; store.set("sr.auto", true); applyAuto(); const f = firstPlayable(); store.set("sr.pos." + LIB.chapters[f].id, 0); playIndex(f, true); };
+$("fsBtn").onclick = () => {
+  const el = stage;
+  if (document.fullscreenElement || document.webkitFullscreenElement) { (document.exitFullscreen || document.webkitExitFullscreen).call(document); return; }
+  if (el.requestFullscreen) el.requestFullscreen().catch(() => {});
+  else if (el.webkitRequestFullscreen) el.webkitRequestFullscreen();
+  else if (video.webkitEnterFullscreen) video.webkitEnterFullscreen();     // iPhone: the video's own full screen
+};
+$("fsExit").onclick = () => { if (document.fullscreenElement) document.exitFullscreen(); };
+document.addEventListener("fullscreenchange", () => { $("fsBtn").textContent = document.fullscreenElement ? "Exit full screen" : "Full screen"; });
 $("prevBtn").onclick = () => { if (idx > 0) playIndex(idx - 1, true); };
 $("nextBtn").onclick = () => { const n = nextAny(idx); if (n >= 0) playIndex(n, true); };
 document.addEventListener("keydown", e => {
