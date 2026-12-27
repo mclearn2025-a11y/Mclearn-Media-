@@ -1,0 +1,406 @@
+{
+ "status": "PROVISIONAL: starts from software measurement of the vocal (2026-12-24); not yet confirmed by ear",
+ "clock": "v5",
+ "cues": [
+  {
+   "start": 19.2,
+   "end": 20.52,
+   "text": "Look at you…"
+  },
+  {
+   "start": 20.6,
+   "end": 25.6,
+   "text": "Late nights… cold world…"
+  },
+  {
+   "start": 32.3,
+   "end": 34.62,
+   "text": "Who got your back?"
+  },
+  {
+   "start": 34.7,
+   "end": 36.42,
+   "text": "Who got your back?"
+  },
+  {
+   "start": 36.5,
+   "end": 38.32,
+   "text": "Who got your back?"
+  },
+  {
+   "start": 38.4,
+   "end": 40.12,
+   "text": "Who got your back?"
+  },
+  {
+   "start": 40.2,
+   "end": 42.62,
+   "text": "Who got your back?"
+  },
+  {
+   "start": 42.7,
+   "end": 46.32,
+   "text": "You done watched the sunshine turn to rainy days"
+  },
+  {
+   "start": 46.4,
+   "end": 50.42,
+   "text": "Same ones yelling loyalty switched their ways"
+  },
+  {
+   "start": 50.5,
+   "end": 54.12,
+   "text": "You stood tall when they ran away"
+  },
+  {
+   "start": 54.2,
+   "end": 57.82,
+   "text": "Gave your whole heart, they gave you shade"
+  },
+  {
+   "start": 57.9,
+   "end": 61.42,
+   "text": "Late nights, no sleep, heavy thoughts in your head"
+  },
+  {
+   "start": 61.5,
+   "end": 64.42,
+   "text": "Bills on the table, hope barely fed"
+  },
+  {
+   "start": 64.5,
+   "end": 67.92,
+   "text": "When the crowd gone, that’s when you see"
+  },
+  {
+   "start": 68.0,
+   "end": 71.52,
+   "text": "Who love the throne and who love you for free"
+  },
+  {
+   "start": 71.6,
+   "end": 75.12,
+   "text": "You gave your loyalty, they sold it cheap"
+  },
+  {
+   "start": 75.2,
+   "end": 78.42,
+   "text": "Gave them your trust, they couldn’t keep"
+  },
+  {
+   "start": 78.5,
+   "end": 81.92,
+   "text": "Now you walking alone in designer scars"
+  },
+  {
+   "start": 82.0,
+   "end": 85.02,
+   "text": "Still reaching for heaven from where you are"
+  },
+  {
+   "start": 85.1,
+   "end": 86.22,
+   "text": "So tell me…"
+  },
+  {
+   "start": 86.3,
+   "end": 89.92,
+   "text": "When the lights go low, when the truth come out"
+  },
+  {
+   "start": 90.0,
+   "end": 93.72,
+   "text": "When your whole world shake full of fear and doubt"
+  },
+  {
+   "start": 93.8,
+   "end": 98.8,
+   "text": "When your voice break and nobody sound…"
+  },
+  {
+   "start": 99.7,
+   "end": 101.92,
+   "text": "Who you calling now?"
+  },
+  {
+   "start": 102.0,
+   "end": 104.82,
+   "text": "Who got your back when the night get cold?"
+  },
+  {
+   "start": 104.9,
+   "end": 108.62,
+   "text": "Who stay solid when your heart feel broke?"
+  },
+  {
+   "start": 108.7,
+   "end": 112.72,
+   "text": "When your world fall down and your friends let go"
+  },
+  {
+   "start": 112.8,
+   "end": 116.12,
+   "text": "Who got your back when you out here alone?"
+  },
+  {
+   "start": 116.2,
+   "end": 119.72,
+   "text": "When you lose your faith and your mind feel trapped"
+  },
+  {
+   "start": 119.8,
+   "end": 123.62,
+   "text": "When it feel like life coming off the tracks"
+  },
+  {
+   "start": 123.7,
+   "end": 127.82,
+   "text": "In your darkest moments, when the tears fall back…"
+  },
+  {
+   "start": 127.9,
+   "end": 129.72,
+   "text": "Who got your back?"
+  },
+  {
+   "start": 129.8,
+   "end": 132.02,
+   "text": "Who got your back?"
+  },
+  {
+   "start": 132.1,
+   "end": 134.22,
+   "text": "Everybody cheers when you make that climb"
+  },
+  {
+   "start": 134.3,
+   "end": 136.52,
+   "text": "Disappear soon as you lose that shine"
+  },
+  {
+   "start": 136.6,
+   "end": 139.22,
+   "text": "Funny how love got conditions attached"
+  },
+  {
+   "start": 139.3,
+   "end": 142.82,
+   "text": "When your life don’t look like a highlight match"
+  },
+  {
+   "start": 142.9,
+   "end": 145.62,
+   "text": "You poured your heart in bottomless cups"
+  },
+  {
+   "start": 145.7,
+   "end": 148.82,
+   "text": "Tryna save people who don’t want love"
+  },
+  {
+   "start": 148.9,
+   "end": 151.12,
+   "text": "You learned too quick who real, who fake"
+  },
+  {
+   "start": 151.2,
+   "end": 153.92,
+   "text": "Who celebrate you and who just wait"
+  },
+  {
+   "start": 154.0,
+   "end": 156.42,
+   "text": "Now you walking with a guarded soul"
+  },
+  {
+   "start": 156.5,
+   "end": 159.42,
+   "text": "Still believing when your world feel cold"
+  },
+  {
+   "start": 159.5,
+   "end": 161.92,
+   "text": "You done wore that strength like a tailored suit"
+  },
+  {
+   "start": 162.0,
+   "end": 163.92,
+   "text": "But they never ask what it cost you"
+  },
+  {
+   "start": 164.0,
+   "end": 165.92,
+   "text": "So when your back against the midnight wall"
+  },
+  {
+   "start": 166.0,
+   "end": 168.42,
+   "text": "And your prayers echo down empty halls…"
+  },
+  {
+   "start": 168.5,
+   "end": 171.92,
+   "text": "When the rain won’t stop, when your hope feel thin"
+  },
+  {
+   "start": 172.0,
+   "end": 174.82,
+   "text": "When you fight the world and the war within"
+  },
+  {
+   "start": 174.9,
+   "end": 179.42,
+   "text": "When your name ain’t safe on nobody lips…"
+  },
+  {
+   "start": 179.5,
+   "end": 181.42,
+   "text": "Who got your back?"
+  },
+  {
+   "start": 181.5,
+   "end": 183.32,
+   "text": "Who got your back?"
+  },
+  {
+   "start": 183.4,
+   "end": 186.92,
+   "text": "Who got your back?"
+  },
+  {
+   "start": 187.0,
+   "end": 190.72,
+   "text": "Who got your back?"
+  },
+  {
+   "start": 190.8,
+   "end": 194.52,
+   "text": "Who got your back when the night get cold?"
+  },
+  {
+   "start": 194.6,
+   "end": 198.02,
+   "text": "Who got your back when the night get cold?"
+  },
+  {
+   "start": 198.1,
+   "end": 201.72,
+   "text": "Who got your back when the night get cold?"
+  },
+  {
+   "start": 201.8,
+   "end": 203.52,
+   "text": "Who got your back?"
+  },
+  {
+   "start": 203.6,
+   "end": 208.6,
+   "text": "Who got your back?"
+  },
+  {
+   "start": 218.5,
+   "end": 223.5,
+   "text": "You ain’t asking for gold or a throne to hold"
+  },
+  {
+   "start": 223.7,
+   "end": 226.72,
+   "text": "Just somebody real when you feeling low"
+  },
+  {
+   "start": 226.8,
+   "end": 230.52,
+   "text": "When your knees get weak and your heart feel cracked"
+  },
+  {
+   "start": 230.6,
+   "end": 234.52,
+   "text": "You just wanna know one thing…"
+  },
+  {
+   "start": 234.6,
+   "end": 236.52,
+   "text": "Who got your back?"
+  },
+  {
+   "start": 236.6,
+   "end": 238.32,
+   "text": "Who got your back?"
+  },
+  {
+   "start": 238.4,
+   "end": 240.12,
+   "text": "Who got your back?"
+  },
+  {
+   "start": 240.2,
+   "end": 242.02,
+   "text": "Who got your back?"
+  },
+  {
+   "start": 242.1,
+   "end": 243.52,
+   "text": "Who got your back?"
+  },
+  {
+   "start": 243.6,
+   "end": 247.12,
+   "text": "If you vanished tonight, would they search for real?"
+  },
+  {
+   "start": 247.2,
+   "end": 251.02,
+   "text": "If you vanished tonight, would they search for real?"
+  },
+  {
+   "start": 251.1,
+   "end": 252.82,
+   "text": "Who got your back?"
+  },
+  {
+   "start": 252.9,
+   "end": 254.72,
+   "text": "Who got your back?"
+  },
+  {
+   "start": 254.8,
+   "end": 259.8,
+   "text": "Who got your back?"
+  },
+  {
+   "start": 264.0,
+   "end": 267.42,
+   "text": "Who got your back?"
+  },
+  {
+   "start": 267.5,
+   "end": 271.12,
+   "text": "Who got your back?"
+  },
+  {
+   "start": 271.2,
+   "end": 276.2,
+   "text": "Who got your back?"
+  },
+  {
+   "start": 276.5,
+   "end": 278.72,
+   "text": "Who got your back?"
+  },
+  {
+   "start": 278.8,
+   "end": 283.8,
+   "text": "Who got your back?"
+  },
+  {
+   "start": 293.0,
+   "end": 298.0,
+   "text": "Remember who stayed when it was dark…"
+  },
+  {
+   "start": 300.8,
+   "end": 305.42,
+   "text": "Remember who stayed when it was dark…"
+  }
+ ]
+}

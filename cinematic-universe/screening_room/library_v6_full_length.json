@@ -1,0 +1,50 @@
+{
+  "title": "The Screening Room",
+  "subtitle": "McLearn Media · Cinematic Universe",
+  "label": "McLearn Media",
+  "labelLine": "Music by MP",
+  "footer": "© McLearn Media. Written by Michael Shun McLaurin (BMI). Performed by MP. Internal review build. Not for public release.",
+  "welcomeKicker": "McLearn Media presents",
+  "welcomeText": "Watch the chapters in order, or pick one from the list. Your place is saved on this device.",
+  "autoAdvanceSeconds": 6,
+  "chapters": [
+    {
+      "id": "ch1-who-got-your-back",
+      "number": 1,
+      "title": "Who Got Your Back?",
+      "artist": "MP",
+      "status": "internal_test",
+      "note": "v6 full-length candidate (lyrics rebuilt; timing provisional)",
+      "duration": 323,
+      "sources": {
+        "wide": "media/ch1v6/ch1_wide.mp4",
+        "vertical": "media/ch1v6/ch1_vertical.mp4"
+      },
+      "lyricsInPicture": true
+    },
+    {
+      "id": "ch2-who-am-i",
+      "number": 2,
+      "title": "Who Am I? (Remastered)",
+      "artist": "MP",
+      "status": "coming_soon",
+      "teaser": "Chapter Two: the Guessing Game. Master files are awaiting recovery."
+    },
+    {
+      "id": "ch3-i-cant-tell",
+      "number": 3,
+      "title": "I Can't Tell (Remastered x2)",
+      "artist": "MP",
+      "status": "coming_soon",
+      "teaser": "Chapter Three is in production."
+    },
+    {
+      "id": "ch4-keep-the-receipt",
+      "number": 4,
+      "title": "Words Don't Weigh What Actions Owe (Keep the Receipt)",
+      "artist": "MP",
+      "status": "coming_soon",
+      "teaser": "Chapter Four is coming soon."
+    }
+  ]
+}

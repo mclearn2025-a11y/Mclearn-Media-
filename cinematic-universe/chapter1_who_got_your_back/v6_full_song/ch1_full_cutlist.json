@@ -1,0 +1,172 @@
+{
+ "segments": [
+  [
+   "intro + verse 1 (already on time in v5)",
+   6.625,
+   80.0,
+   6.625,
+   80.0
+  ],
+  [
+   "verse 1 end [test]",
+   80.0,
+   85.88,
+   80.0,
+   85.1
+  ],
+  [
+   "'So tell me' scene, continued [test]",
+   85.88,
+   93.38,
+   85.1,
+   92.6
+  ],
+  [
+   "pre-chorus 'III The Question' [test]",
+   100.38,
+   109.8,
+   92.6,
+   102.0
+  ],
+  [
+   "chorus 1 [test]",
+   109.8,
+   143.6,
+   102.0,
+   132.1
+  ],
+  [
+   "verse 2 [test]",
+   143.6,
+   161.5,
+   132.1,
+   150.0
+  ],
+  [
+   "verse 2 cont. (still believing / suit / never ask / midnight wall)",
+   161.5,
+   175.0,
+   150.0,
+   163.5
+  ],
+  [
+   "midnight wall cont.",
+   175.0,
+   177.5,
+   163.5,
+   166.0
+  ],
+  [
+   "prayers echo (scene trimmed from 18.5 s)",
+   181.1,
+   183.6,
+   166.0,
+   168.5
+  ],
+  [
+   "rain won't stop",
+   200.6,
+   204.1,
+   168.5,
+   172.0
+  ],
+  [
+   "war within / name ain't safe (prayers-scene tail: no title)",
+   192.0,
+   199.5,
+   172.0,
+   179.5
+  ],
+  [
+   "chorus 2: title (chorus-2 footage)",
+   222.1,
+   233.4,
+   179.5,
+   190.8
+  ],
+  [
+   "chorus 2: night get cold x3 (chorus-1 footage)",
+   110.1,
+   121.1,
+   190.8,
+   201.8
+  ],
+  [
+   "chorus 2 end + instrumental (chorus-1 footage)",
+   121.1,
+   137.8,
+   201.8,
+   218.5
+  ],
+  [
+   "bridge: gold or a throne",
+   236.6,
+   241.8,
+   218.5,
+   223.7
+  ],
+  [
+   "bridge: somebody real / knees weak / one thing",
+   247.1,
+   258.0,
+   223.7,
+   234.6
+  ],
+  [
+   "final hooks x5",
+   275.6,
+   284.6,
+   234.6,
+   243.6
+  ],
+  [
+   "if you vanished tonight x2",
+   258.1,
+   265.6,
+   243.6,
+   251.1
+  ],
+  [
+   "hooks (chorus-2 title footage)",
+   222.1,
+   235.5,
+   251.1,
+   264.5
+  ],
+  [
+   "hooks + outro 'Remember who stayed' (v5 timing)",
+   264.5,
+   309.8,
+   264.5,
+   309.8
+  ]
+ ],
+ "chorus_windows": [
+  [
+   30.0,
+   42.7
+  ],
+  [
+   102.0,
+   132.1
+  ],
+  [
+   179.5,
+   218.5
+  ],
+  [
+   234.6,
+   243.6
+  ],
+  [
+   251.1,
+   293.0
+  ]
+ ],
+ "strokes_only_windows": [
+  [
+   168.5,
+   172.0
+  ]
+ ]
+}

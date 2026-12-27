@@ -1,0 +1,164 @@
+{
+ "package": "McLearn_Order019_Ch1_v6_FullSong",
+ "created": "2026-12-27",
+ "release": "HOLD",
+ "sent_separately": [
+  {
+   "file": "MP_WGYB_Ch1_v6_FULL_9x16_CANDIDATE.mp4",
+   "bytes": 248586160,
+   "sha256": "0da4116cb6e196813b9876dacf13622eda83514d234e0b84a30f688116d54390"
+  },
+  {
+   "file": "MP_WGYB_Ch1_v6_FULL_16x9_CANDIDATE.mp4",
+   "bytes": 163649242,
+   "sha256": "0d9e50292be8ef4b308af3f27a459e3264ab592b3bb26b1a33f9f6388ff68b70"
+  }
+ ],
+ "files": [
+  {
+   "file": "QA_REPORT.md",
+   "bytes": 4446,
+   "sha256": "83f1c55e9014374d97ffb790e27a3ccff72e57238d1307e82e24bccd49c46b28"
+  },
+  {
+   "file": "README.md",
+   "bytes": 988,
+   "sha256": "37ff79ae16be7d3bde60072e538da3722d0bee450b08d67d87c312539a3a31e9"
+  },
+  {
+   "file": "captions/CH1_FULL_CUE_TIMING_TABLE_for_listening_check.csv",
+   "bytes": 9254,
+   "sha256": "c7e5fb653e2de5276d069a8a96ab70a26f45f71837a75bbb9913580a5d654ce2"
+  },
+  {
+   "file": "captions/MP_Who_Got_Your_Back_Timestamped_Lyric_Sheet.pdf",
+   "bytes": 59740,
+   "sha256": "cfb1ff1b92cb06696cabf1b33ee0170e681340ff110a48ea0b20bb3b908d60cf"
+  },
+  {
+   "file": "captions/ch1_cues_FULL_SONG_PROVISIONAL.json",
+   "bytes": 7579,
+   "sha256": "07bdc2432508b1531d9b5f023e8d6f06a2687f5ed567283f52a8f9c492d46610"
+  },
+  {
+   "file": "captions/sung_full.ass",
+   "bytes": 8396,
+   "sha256": "87092c3ff4419280a4b55a2707292fa5e26b334cefa2bb55ad2932e3b5c723c9"
+  },
+  {
+   "file": "images/CH1_v6_FULL_contact_sheet_28_moments.png",
+   "bytes": 2974576,
+   "sha256": "01148bbbc90de8a4ebeb32c5b1971d1239506295e01b16ddb706c2be147cf555"
+  },
+  {
+   "file": "images/cutlist_preview.png",
+   "bytes": 2061053,
+   "sha256": "775b0d665f02e63962ed4975e0a34b2b7a99ad1c5bfb36cbe688164d1acf7e1b"
+  },
+  {
+   "file": "images/player_v6_1440x900.png",
+   "bytes": 802274,
+   "sha256": "a403fed5f8d8ef1e658913d117604e9ad32e33bfe27e1bdebbcadd22f1d6a380"
+  },
+  {
+   "file": "images/player_v6_390x844.png",
+   "bytes": 287076,
+   "sha256": "43f835683dd4563743566c42b0345bec11c02f54fb9586f6caeae18a8d7c98d7"
+  },
+  {
+   "file": "qa/qa_ocr_full.txt",
+   "bytes": 358,
+   "sha256": "f5c8878d4c67e6b0c5cc5c5980a35d3c29e586bcd7b8449c52d3235aa3227025"
+  },
+  {
+   "file": "qa/render_logs/part_1_log.json",
+   "bytes": 118223,
+   "sha256": "7bc390d0b183c692002af78138230b18c3be37ea29c3ceaa5eb8f98c0431d6e7"
+  },
+  {
+   "file": "qa/render_logs/part_2_log.json",
+   "bytes": 141200,
+   "sha256": "c198c5aec994d896f2d2406556748b0aa352cf8f965d1af8b9c7c1300a9139ac"
+  },
+  {
+   "file": "qa/render_logs/part_3_log.json",
+   "bytes": 120194,
+   "sha256": "86fd27b590354f3ecf2ef2a06ed3b0cac1c0a0019a49a3c0cc8f46b11c1f7836"
+  },
+  {
+   "file": "qa/render_logs/part_4_log.json",
+   "bytes": 98012,
+   "sha256": "71522300237ef3639fda7940f706e3e80accaa1cbffab64f9462b4e9c619c207"
+  },
+  {
+   "file": "screening_room/index.html",
+   "bytes": 20981,
+   "sha256": "ab2c96ab10d91a178342f1870544a8187209d68d3c9ac253d013afd15d847f12"
+  },
+  {
+   "file": "screening_room/library_v6_full_length.json",
+   "bytes": 1596,
+   "sha256": "9fd5e97ad09f6d275e7cca1a679de1b47ee0bc8aeea74f42010c7edb43991d0e"
+  },
+  {
+   "file": "source/anim_runs.json",
+   "bytes": 3946,
+   "sha256": "d21d435f819c90527f3ef50ec8bb6343edec32a9e633a4fab6e84f6dd38da2a5"
+  },
+  {
+   "file": "source/append_ending_9x16.sh",
+   "bytes": 943,
+   "sha256": "c2934d75ac252d00b106e200b54f7d4b47c48483fd536fa4dadbf388baba8035"
+  },
+  {
+   "file": "source/build_editions.sh",
+   "bytes": 622,
+   "sha256": "02315bbbccf2f0b3034bd35745e7de1d51ff94865e0d663b1434ca7fc2ac95ee"
+  },
+  {
+   "file": "source/ch1_full_cutlist.json",
+   "bytes": 2003,
+   "sha256": "8455ccec1f96d7338389cc7ffeb76055d2ae37ec6ecec2c2fea2a64303f196c1"
+  },
+  {
+   "file": "source/ch1_scene_lyric_rebuild.py",
+   "bytes": 21695,
+   "sha256": "a8d01766d28280784a8187633c849509a5fa800f33279f9c5dea2f56b43cb4c0"
+  },
+  {
+   "file": "source/preview_frames.py",
+   "bytes": 1523,
+   "sha256": "2c020a5e2990c5fe98cfa0ee9b6fcd11b6b7e41745ecda1699b451aa0e9deb97"
+  },
+  {
+   "file": "source/qa_rain_match.py",
+   "bytes": 2302,
+   "sha256": "667e800aa8a1481b45f85e6672bdb57898b0748a54eb244693d1edeeb8510fc7"
+  },
+  {
+   "file": "source/rain_stats.py",
+   "bytes": 808,
+   "sha256": "4d224a69cd0266e245322c603c7e319b8123c3987d3c21120bd5f168b9ad4769"
+  },
+  {
+   "file": "source/render_13.sh",
+   "bytes": 367,
+   "sha256": "aaf981670fbef21fa1f7691f1717b9380874af76c4da2f4ed414c8b9dd91c787"
+  },
+  {
+   "file": "source/render_parts.sh",
+   "bytes": 399,
+   "sha256": "3fe5787758edb1e7ff16dc322db3c8a5a5ac2cdb132c27958298470b075943aa"
+  },
+  {
+   "file": "source/wgyb_16x9_screening_room.py",
+   "bytes": 10861,
+   "sha256": "b59bba9ded4ab8592d5c4326a6b171f2e0d98fe2e9cb6d78d104c624ddbe5346"
+  },
+  {
+   "file": "video/MP_WGYB_Ch1_v5_vs_v6_FULL_SideBySide.mp4",
+   "bytes": 87268784,
+   "sha256": "476ae95425bcc82b114867ab1bf51d623d2eca72ea8b731d1afba8cee6cadad6"
+  }
+ ]
+}
