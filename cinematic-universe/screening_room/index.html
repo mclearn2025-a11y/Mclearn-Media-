@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>McLearn Media — The Screening Room</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Ccircle cx=%2732%27 cy=%2732%27 r=%2730%27 fill=%27%230b0b0e%27 stroke=%27%23d8a640%27 stroke-width=%274%27/%3E%3Ctext x=%2732%27 y=%2743%27 font-family=%27Georgia%27 font-size=%2730%27 font-weight=%27700%27 fill=%27%23f0c96a%27 text-anchor=%27middle%27%3EM%3C/text%3E%3C/svg%3E">
+<meta name="description" content="The McLearn Media Cinematic Universe: watch every chapter in order or pick one.">
+<style>
+  :root{
+    --bg:#0b0b0e; --panel:#15151b; --line:#2a2a33; --ink:#f3efe6; --muted:#a39f97;
+    --gold:#d8a640; --gold-2:#f0c96a; --teal:#2bb3a6; --danger:#e0705a;
+    --r:14px; --pad:clamp(14px,3.2vw,28px);
+    --serif:Georgia,"Iowan Old Style","Times New Roman",serif;
+    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}
+  body{min-height:100vh;padding-bottom:env(safe-area-inset-bottom)}
+  a{color:var(--gold-2)}
+  button{font:inherit;color:inherit;cursor:pointer}
+  :focus-visible{outline:2px solid var(--gold-2);outline-offset:2px}
+
+  header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:var(--pad);padding-bottom:10px}
+  .brand{display:flex;align-items:center;gap:12px;min-width:0}
+  .mark{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--gold);display:grid;place-items:center;font-family:var(--serif);font-weight:700;color:var(--gold-2);flex:none}
+  .brand h1{margin:0;font-family:var(--serif);font-size:clamp(18px,2.6vw,26px);font-weight:700;letter-spacing:.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .brand p{margin:2px 0 0;color:var(--muted);font-size:12.5px;letter-spacing:.12em;text-transform:uppercase}
+  .tools{display:flex;gap:8px;flex:none}
+  @media (max-width:520px){header{flex-wrap:wrap}.brand{flex:1 1 100%}.brand h1{white-space:normal}.tools{flex:1 1 100%}.chip{padding:7px 11px}}
+  .chip{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:8px 12px;font-size:13px}
+  .chip[aria-pressed="true"]{border-color:var(--gold);color:var(--gold-2)}
+
+  main{padding:0 var(--pad) var(--pad);display:grid;gap:var(--pad);grid-template-columns:minmax(0,1fr)}
+  @media (min-width:1000px){main{grid-template-columns:minmax(0,1fr) 360px;align-items:start}}
+
+  .stage{position:relative;background:#000;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);display:grid;place-items:center}
+  .stage.wide{aspect-ratio:16/9}
+  .stage.tall{aspect-ratio:9/16;max-height:min(78vh,900px);width:auto;margin-inline:auto;justify-self:center}
+  @media (min-width:1000px){.stage.tall{height:min(78vh,900px)}}
+  video{width:100%;height:100%;display:block;background:#000}
+  .overlay{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:10px;padding:24px;
+    background:radial-gradient(ellipse at center,rgba(20,18,12,.86),rgba(0,0,0,.95))}
+  .overlay.show{display:flex}
+  .overlay .kicker{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+  .overlay h2{margin:0;font-family:var(--serif);font-size:clamp(22px,4vw,40px)}
+  .overlay p{margin:0;color:var(--muted);max-width:44ch;line-height:1.45}
+  .overlay .row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:8px}
+  .btn{border:1px solid var(--gold);background:transparent;color:var(--gold-2);border-radius:999px;padding:10px 18px;font-weight:600}
+  .btn.solid{background:var(--gold);color:#1a1405;border-color:var(--gold)}
+  .count{font-variant-numeric:tabular-nums;color:var(--ink)}
+
+  .now{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-top:12px}
+  .now h3{margin:0;font-family:var(--serif);font-size:clamp(18px,2.4vw,24px)}
+  .now .meta{color:var(--muted);font-size:13.5px;margin-top:4px}
+  .controls{display:flex;gap:8px;flex-wrap:wrap}
+  .label{font-size:12px;color:var(--muted);margin-top:8px}
+  .label b{color:var(--gold-2);font-weight:600}
+
+  aside h4{margin:0 0 10px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+  .list{display:grid;gap:10px}
+  @media (min-width:640px) and (max-width:999px){.list{grid-template-columns:1fr 1fr}}
+  .card{display:grid;grid-template-columns:56px 1fr;gap:12px;align-items:center;width:100%;text-align:left;
+    background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px}
+  .card[aria-current="true"]{border-color:var(--gold);box-shadow:0 0 0 1px var(--gold) inset}
+  .card .num{width:56px;height:56px;border-radius:10px;display:grid;place-items:center;font-family:var(--serif);font-size:22px;font-weight:700;
+    background:linear-gradient(160deg,#2a2112,#0f0d09);color:var(--gold-2);border:1px solid #3a2e17}
+  .card .t{font-weight:650;font-size:15px;line-height:1.25}
+  .card .s{font-size:12.5px;color:var(--muted);margin-top:3px}
+  .card .bar{height:3px;background:var(--line);border-radius:2px;margin-top:8px;overflow:hidden}
+  .card .bar i{display:block;height:100%;width:0;background:var(--gold)}
+  .badge{display:inline-block;font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;border-radius:999px;padding:2px 8px;margin-left:6px;vertical-align:2px}
+  .badge.soon{border:1px solid var(--teal);color:var(--teal)}
+  .badge.test{border:1px solid var(--danger);color:var(--danger)}
+  .card.locked{opacity:.78}
+  footer{padding:0 var(--pad) var(--pad);color:var(--muted);font-size:12.5px;line-height:1.5}
+  .err{color:var(--danger)}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <div class="mark" aria-hidden="true">M</div>
+    <div>
+      <h1 id="libTitle">The Screening Room</h1>
+      <p id="libSub">McLearn Media · Cinematic Universe</p>
+    </div>
+  </div>
+  <div class="tools">
+    <button class="chip" id="orientBtn" aria-pressed="false" title="Switch between widescreen and vertical">Auto view</button>
+    <button class="chip" id="ccBtn" aria-pressed="true" title="Lyrics on or off">Lyrics on</button>
+  </div>
+</header>
+
+<main>
+  <section aria-label="Player">
+    <div class="stage wide" id="stage">
+      <video id="video" playsinline preload="metadata" controls></video>
+      <div class="overlay show" id="overlay" role="dialog" aria-live="polite">
+        <div class="kicker" id="ovKicker">Welcome</div>
+        <h2 id="ovTitle">The Screening Room</h2>
+        <p id="ovText">Watch every chapter in order, or pick one from the list.</p>
+        <div class="row" id="ovRow"></div>
+      </div>
+    </div>
+    <div class="now">
+      <div>
+        <h3 id="nowTitle">Choose a chapter</h3>
+        <div class="meta" id="nowMeta"></div>
+      </div>
+      <div class="controls">
+        <button class="chip" id="prevBtn">◀ Prev</button>
+        <button class="chip" id="nextBtn">Next ▶</button>
+        <button class="chip" id="autoBtn" aria-pressed="true" title="Play the next chapter automatically">Continuous on</button>
+      </div>
+    </div>
+    <div class="label" id="labelLine">Released by <b>McLearn Media</b></div>
+  </section>
+
+  <aside aria-label="Chapters">
+    <h4>Chapters</h4>
+    <div class="list" id="list"></div>
+  </aside>
+</main>
+
+<footer id="foot"></footer>
+
+<!-- Fallback library: used only when library.json can't be read (for example when this page is opened straight from a folder). -->
+<script type="application/json" id="libraryFallback">
+{"title":"The Screening Room","subtitle":"McLearn Media · Cinematic Universe","label":"McLearn Media","chapters":[]}
+</script>
+
+<script>
+"use strict";
+/* ---------- tiny safe storage (resume points); works without storage too ---------- */
+const store = {
+  get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch (e) { return d; } },
+  set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+};
+const $ = id => document.getElementById(id);
+const video = $("video"), stage = $("stage"), overlay = $("overlay");
+let LIB = null, idx = -1, orient = store.get("sr.orient", "auto"), cc = store.get("sr.cc", true), auto = store.get("sr.auto", true);
+let countdown = null, lastSave = 0;
+
+/* ---------- library ---------- */
+async function loadLibrary() {
+  const url = new URLSearchParams(location.search).get("library") || "library.json";
+  try {
+    const r = await fetch(url, { cache: "no-store" });
+    if (!r.ok) throw new Error(r.status);
+    return await r.json();
+  } catch (e) {
+    const fb = JSON.parse($("libraryFallback").textContent);
+    fb._fallback = String(e);
+    return fb;
+  }
+}
+const playable = c => c && c.status !== "coming_soon" && c.sources && (c.sources.wide || c.sources.vertical);
+
+/* ---------- orientation: native file per screen shape, never stretched ---------- */
+function wantVertical() {
+  if (orient === "vertical") return true;
+  if (orient === "wide") return false;
+  return window.innerHeight > window.innerWidth * 1.15;
+}
+function pickSource(c) {
+  const v = wantVertical();
+  const src = v ? (c.sources.vertical || c.sources.wide) : (c.sources.wide || c.sources.vertical);
+  const isTall = src === c.sources.vertical && !!c.sources.vertical;
+  return { src, isTall, caps: isTall ? (c.captions && (c.captions.vertical || c.captions.wide)) : (c.captions && (c.captions.wide || c.captions.vertical)) };
+}
+
+/* ---------- list ---------- */
+function renderList() {
+  const list = $("list"); list.innerHTML = "";
+  LIB.chapters.forEach((c, i) => {
+    const b = document.createElement("button");
+    b.className = "card" + (playable(c) ? "" : " locked");
+    b.dataset.i = i;
+    b.setAttribute("aria-current", i === idx ? "true" : "false");
+    const pos = store.get("sr.pos." + c.id, 0), dur = c.duration || 0;
+    const pct = dur ? Math.min(100, Math.round(pos / dur * 100)) : 0;
+    const badge = c.status === "coming_soon" ? '<span class="badge soon">Coming soon</span>'
+               : c.status === "internal_test" ? '<span class="badge test">Internal test</span>' : "";
+    b.innerHTML = `<div class="num">${c.number ?? i + 1}</div>
+      <div><div class="t">${esc(c.title)}${badge}</div>
+      <div class="s">${esc(c.artist || "")}${c.duration ? " · " + fmt(c.duration) : ""}${c.note ? " · " + esc(c.note) : ""}</div>
+      ${playable(c) ? `<div class="bar"><i style="width:${pct}%"></i></div>` : ""}</div>`;
+    b.addEventListener("click", () => playIndex(i, true));
+    list.appendChild(b);
+  });
+}
+const esc = s => String(s ?? "").replace(/[&<>"]/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[ch]));
+const fmt = s => { s = Math.max(0, Math.round(s)); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); };
+
+/* ---------- overlay ---------- */
+function showOverlay(kicker, title, text, buttons) {
+  $("ovKicker").textContent = kicker; $("ovTitle").textContent = title; $("ovText").textContent = text;
+  const row = $("ovRow"); row.innerHTML = "";
+  (buttons || []).forEach(([label, fn, solid]) => { const b = document.createElement("button"); b.className = "btn" + (solid ? " solid" : ""); b.textContent = label; b.onclick = fn; row.appendChild(b); });
+  overlay.classList.add("show");
+}
+function hideOverlay() { overlay.classList.remove("show"); clearCountdown(); }
+function clearCountdown() { if (countdown) { clearInterval(countdown.t); countdown = null; } }
+
+/* ---------- playback ---------- */
+function setNow(c) {
+  $("nowTitle").textContent = (c.number ? "Chapter " + c.number + ": " : "") + c.title;
+  $("nowMeta").textContent = [c.artist, c.status === "internal_test" ? "internal test copy" : "", c.note].filter(Boolean).join(" · ");
+}
+function playIndex(i, user) {
+  const c = LIB.chapters[i]; if (!c) return;
+  clearCountdown();
+  idx = i; store.set("sr.last", c.id); renderList(); setNow(c);
+  if (!playable(c)) { showComingSoon(c); return; }
+  const { src, isTall, caps } = pickSource(c);
+  stage.classList.toggle("tall", isTall); stage.classList.toggle("wide", !isTall);
+  video.querySelectorAll("track").forEach(t => t.remove());
+  video.dataset.chapter = c.id; video.dataset.layout = isTall ? "vertical" : "wide";
+  video.src = src;
+  if (caps) { const t = document.createElement("track"); t.kind = "captions"; t.label = "Lyrics"; t.srclang = c.lang || "en"; t.src = caps; t.default = true; video.appendChild(t); }
+  const resumeAt = store.get("sr.pos." + c.id, 0);
+  video.addEventListener("loadedmetadata", function once() {
+    video.removeEventListener("loadedmetadata", once);
+    applyCC();
+    if (resumeAt > 3 && resumeAt < video.duration - 5) video.currentTime = resumeAt;
+    hideOverlay();
+    const p = video.play();
+    if (p && p.catch) p.catch(() => showOverlay("Ready", c.title, resumeAt > 3 ? "Resume from " + fmt(resumeAt) + "." : "Press play to start.",
+      [["Play", () => { hideOverlay(); video.play(); }, true]]));
+  });
+  video.load();
+}
+function nextPlayableFrom(i) { for (let j = i + 1; j < LIB.chapters.length; j++) if (playable(LIB.chapters[j])) return j; return -1; }
+function nextAny(i) { return i + 1 < LIB.chapters.length ? i + 1 : -1; }
+
+function showComingSoon(c) {
+  video.pause(); video.removeAttribute("src"); video.load();
+  stage.classList.add("wide"); stage.classList.remove("tall");
+  const n = nextPlayableFrom(idx);
+  showOverlay("Coming soon", (c.number ? "Chapter " + c.number + ": " : "") + c.title, c.teaser || "This chapter is in production.",
+    n >= 0 ? [["Watch " + LIB.chapters[n].title, () => playIndex(n, true), true]] : [["Back to the start", () => playIndex(firstPlayable(), true), true]]);
+}
+function firstPlayable() { const j = LIB.chapters.findIndex(playable); return j < 0 ? 0 : j; }
+
+video.addEventListener("timeupdate", () => {
+  const c = LIB && LIB.chapters[idx]; if (!c) return;
+  const now = performance.now();
+  if (now - lastSave > 2000) { lastSave = now; store.set("sr.pos." + c.id, video.currentTime); }
+});
+video.addEventListener("ended", () => {
+  const c = LIB.chapters[idx]; store.set("sr.pos." + c.id, 0); renderList();
+  const n = nextAny(idx);
+  if (!auto || n < 0) { showOverlay("The end", c.title, "Thanks for watching. McLearn Media.", [["Watch again", () => playIndex(idx, true), true], ["Choose a chapter", hideOverlay]]); return; }
+  const nc = LIB.chapters[n];
+  if (!playable(nc)) { idx = n; renderList(); setNow(nc); showComingSoon(nc); return; }
+  let s = LIB.autoAdvanceSeconds ?? 6;
+  const go = () => { clearCountdown(); playIndex(n, false); };
+  showOverlay("Up next", (nc.number ? "Chapter " + nc.number + ": " : "") + nc.title, "", [["Play now", go, true], ["Stay here", () => { clearCountdown(); hideOverlay(); }]]);
+  const t = () => { $("ovText").innerHTML = `Starts in <span class="count">${s}</span> seconds.`; if (s-- <= 0) go(); };
+  t(); countdown = { t: setInterval(t, 1000) };
+});
+video.addEventListener("error", () => {
+  const c = LIB.chapters[idx];
+  showOverlay("Can't play this file", c ? c.title : "", "The video file couldn't be loaded. Check its path in library.json.", [["Next chapter", () => { const n = nextPlayableFrom(idx); if (n >= 0) playIndex(n, true); }]]);
+});
+
+/* ---------- controls ---------- */
+// Chapters whose lyrics are already in the picture ("lyricsInPicture": true) keep captions off unless the viewer turns them on there.
+let ccOverride = {};
+function ccFor(c) { return c && c.lyricsInPicture ? !!ccOverride[c.id] : cc; }
+function applyCC() {
+  const c = LIB && LIB.chapters[idx], on = ccFor(c);
+  for (const t of video.textTracks) t.mode = on ? "showing" : "hidden";
+  $("ccBtn").textContent = c && c.lyricsInPicture ? (on ? "Captions on" : "Lyrics in picture") : (on ? "Lyrics on" : "Lyrics off");
+  $("ccBtn").setAttribute("aria-pressed", on);
+}
+function applyOrientLabel() { $("orientBtn").textContent = orient === "auto" ? "Auto view" : orient === "wide" ? "Widescreen" : "Vertical"; $("orientBtn").setAttribute("aria-pressed", orient !== "auto"); }
+function applyAuto() { $("autoBtn").textContent = auto ? "Continuous on" : "Continuous off"; $("autoBtn").setAttribute("aria-pressed", auto); }
+$("ccBtn").onclick = () => {
+  const c = LIB && LIB.chapters[idx];
+  if (c && c.lyricsInPicture) ccOverride[c.id] = !ccOverride[c.id]; else { cc = !cc; store.set("sr.cc", cc); }
+  applyCC();
+};
+$("autoBtn").onclick = () => { auto = !auto; store.set("sr.auto", auto); applyAuto(); };
+$("orientBtn").onclick = () => {
+  orient = orient === "auto" ? "wide" : orient === "wide" ? "vertical" : "auto"; store.set("sr.orient", orient); applyOrientLabel(); relayout();
+};
+$("prevBtn").onclick = () => { if (idx > 0) playIndex(idx - 1, true); };
+$("nextBtn").onclick = () => { const n = nextAny(idx); if (n >= 0) playIndex(n, true); };
+document.addEventListener("keydown", e => {
+  if (e.target.closest("button")) return;
+  if (e.key === " ") { e.preventDefault(); video.paused ? video.play() : video.pause(); }
+  if (e.key === "ArrowRight" && e.shiftKey) $("nextBtn").click();
+  if (e.key === "ArrowLeft" && e.shiftKey) $("prevBtn").click();
+});
+let rz; window.addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(relayout, 250); });
+function relayout() {   // switch to the other native file at the same moment when the screen shape changes
+  const c = LIB && LIB.chapters[idx]; if (!playable(c) || !video.src) return;
+  const { src } = pickSource(c); if (video.currentSrc && video.currentSrc.endsWith(encodeURI(src).replace(/^\.\//, ""))) return;
+  const t = video.currentTime, playing = !video.paused; store.set("sr.pos." + c.id, t);
+  playIndex(idx, false); if (!playing) video.addEventListener("playing", () => video.pause(), { once: true });
+}
+
+/* ---------- start ---------- */
+(async function start() {
+  LIB = await loadLibrary();
+  document.title = (LIB.title || "The Screening Room") + " — " + (LIB.label || "McLearn Media");
+  $("libTitle").textContent = LIB.title || "The Screening Room";
+  $("libSub").textContent = LIB.subtitle || "";
+  $("labelLine").innerHTML = "Released by <b>" + esc(LIB.label || "McLearn Media") + "</b>" + (LIB.labelLine ? " · " + esc(LIB.labelLine) : "");
+  $("foot").innerHTML = (LIB.footer ? esc(LIB.footer) : "© McLearn Media. All rights reserved.") + (LIB._fallback ? ' <span class="err">· library.json not found, so no chapters are listed.</span>' : "");
+  applyCC(); applyOrientLabel(); applyAuto(); renderList();
+  const last = store.get("sr.last", null), li = LIB.chapters.findIndex(c => c.id === last);
+  const first = firstPlayable();
+  const resumeIdx = li >= 0 && playable(LIB.chapters[li]) && store.get("sr.pos." + last, 0) > 3 ? li : -1;
+  const btns = [["Watch from Chapter 1", () => playIndex(first, true), true]];
+  if (resumeIdx >= 0) btns.unshift(["Resume " + LIB.chapters[resumeIdx].title + " at " + fmt(store.get("sr.pos." + last, 0)), () => playIndex(resumeIdx, true), true]), btns[1][2] = false;
+  if (!LIB.chapters.length) showOverlay("Library empty", "No chapters yet", "Add chapters to library.json.", []);
+  else showOverlay(LIB.welcomeKicker || "Welcome", LIB.title || "The Screening Room", LIB.welcomeText || "Watch every chapter in order, or pick one from the list.", btns);
+  window.__SR = { get idx() { return idx; }, get lib() { return LIB; }, playIndex };   // test hook
+})();
+</script>
+</body>
+</html>

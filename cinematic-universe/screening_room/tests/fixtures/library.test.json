@@ -1,0 +1,5 @@
+{"title":"Test Room","label":"McLearn Media","autoAdvanceSeconds":2,"chapters":[
+ {"id":"t1","number":1,"title":"Fixture One","artist":"MP","status":"approved","duration":4,"sources":{"wide":"tests/fixtures/clip1_wide.mp4","vertical":"tests/fixtures/clip1_vertical.mp4"},"captions":{"wide":"tests/fixtures/clip.vtt"}},
+ {"id":"t2","number":2,"title":"Fixture Two","artist":"MP","status":"approved","duration":4,"sources":{"wide":"tests/fixtures/clip2_wide.mp4","vertical":"tests/fixtures/clip2_vertical.mp4"}},
+ {"id":"t3","number":3,"title":"Fixture Soon","status":"coming_soon","teaser":"Fixture teaser"},
+ {"id":"t4","number":4,"title":"Fixture Missing","status":"approved","sources":{"wide":"tests/fixtures/missing.mp4"}}]}
