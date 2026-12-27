@@ -10,7 +10,7 @@ const assert=require('node:assert/strict');
  const browser=await chromium.launch({executablePath:process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE||undefined,headless:true,args:['--no-sandbox','--use-fake-device-for-media-stream','--use-fake-ui-for-media-stream']});
  const context=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,permissions:['microphone'],serviceWorkers:'block'});
  await context.addInitScript(()=>{
-  const voices=[{name:'Albert',lang:'en-US',localService:true,voiceURI:'albert'},{name:'Samantha (Enhanced)',lang:'en-US',localService:true,voiceURI:'samantha'},{name:'Microsoft Jenny Natural',lang:'en-US',localService:false,voiceURI:'jenny'},{name:'My Personal Voice',lang:'en-US',localService:true,voiceURI:'personal'},{name:'Spanish',lang:'es-US',localService:true,voiceURI:'es'}];
+  const voices=[{name:'Albert',lang:'en-US',localService:true,voiceURI:'albert'},{name:'Samantha (Enhanced)',lang:'en-US',localService:true,voiceURI:'samantha'},{name:'Microsoft Jenny Natural',lang:'en-US',localService:false,voiceURI:'jenny'},{name:'Zoe Premium',lang:'en-US',localService:true,voiceURI:'zoe'},{name:'My Personal Voice',lang:'en-US',localService:true,voiceURI:'personal'},{name:'Spanish',lang:'es-US',localService:true,voiceURI:'es'}];
   window.__spoken=[];const play=HTMLMediaElement.prototype.play;HTMLMediaElement.prototype.play=function(){return play.call(this).then(()=>{window.__sample=Math.max(window.__sample||0,this.duration);});};
   Object.defineProperty(window,'speechSynthesis',{value:{getVoices:()=>voices,speak:u=>window.__spoken.push({name:u.voice?.name,rate:u.rate,pitch:u.pitch,text:u.text}),cancel:()=>{},addEventListener:()=>{}}});
   Object.defineProperty(window,'SpeechSynthesisUtterance',{value:function(text){this.text=text;}});
@@ -21,11 +21,17 @@ const assert=require('node:assert/strict');
  await page.locator('#vc').waitFor();
  assert.equal(await page.locator('#soundBtn').getAttribute('aria-pressed'),'false');
  assert.match(await page.locator('#voiceResolved').innerText(),/Samantha \(Enhanced\)/);
- await page.locator('#vc').selectOption('@calm');
+ await page.locator('#vc').selectOption('');
  await page.locator('#soundBtn').click();
  await page.locator('[data-act=testVoice]').click();
  await page.waitForFunction(()=>window.__sample>1); // the McLearn Voice preview is a real recording, not the device voice
  assert.equal(await page.evaluate(()=>window.__spoken.length),0);
+ await page.locator('#vc').selectOption('@natural');await page.locator('[data-act=testVoice]').click();
+ assert.equal((await page.evaluate(()=>window.__spoken.at(-1))).name,'Samantha (Enhanced)');
+ await page.locator('#vc').selectOption('@calm');await page.locator('[data-act=testVoice]').click();
+ assert.equal((await page.evaluate(()=>window.__spoken.at(-1))).name,'Zoe Premium');
+ await page.locator('#vc').selectOption('@clear');await page.locator('[data-act=testVoice]').click();
+ assert.equal((await page.evaluate(()=>window.__spoken.at(-1))).name,'Microsoft Jenny Natural');
  await page.locator('#vc').selectOption('@offline');await page.locator('[data-act=testVoice]').click();
  assert.equal((await page.evaluate(()=>window.__spoken.at(-1))).rate,.94);
  await page.locator('#vc').selectOption('personal');
