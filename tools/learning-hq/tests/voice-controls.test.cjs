@@ -6,7 +6,7 @@ const file=fs.readFileSync(path.join(LEARN,'index.html'),'utf8').match(/<script 
 let js=fs.readFileSync(path.join(LEARN,file),'utf8');
 const boot='/* ===================== Boot ===================== */';
 assert(js.includes(boot));
-js=js.replace(boot,`globalThis.hqTest={fresh,normalize,voiceList,voiceOptions,speechConfig,speechPlay,soundOn,setSound,resolveVoice,applyState,retainDeviceAudio,getState:()=>S,STORAGE_KEY,A,lgVoiceChoices,lgStore,lgVoice,voiceQuality,voiceStudio};\n}`);
+js=js.replace(boot,`globalThis.hqTest={fresh,normalize,voiceList,voiceOptions,speechConfig,speechPlay,soundOn,setSound,resolveVoice,applyState,retainDeviceAudio,getState:()=>S,STORAGE_KEY,A,lgVoiceChoices,lgStore,lgVoice,voiceQuality,voiceStudio,rvOn,rvReady,rvStop,rvPlay,rvSample,VREC,rvKey,voiceMove,qvLoad};\n}`);
 js=js.slice(0,js.indexOf('globalThis.hqTest=')+js.slice(js.indexOf('globalThis.hqTest=')).indexOf('\n}')+2);
 const noop=()=>{};
 const style={setProperty:noop,removeProperty:noop};
@@ -73,6 +73,7 @@ voices=[
  {name:'Albert',lang:'en-US',voiceURI:'novelty',localService:true,default:true},
  {name:'Samantha (Enhanced)',lang:'en-US',voiceURI:'enhanced',localService:true},
  {name:'Microsoft Jenny Natural',lang:'en-US',voiceURI:'natural',localService:false},
+ {name:'Zoe Premium',lang:'en-US',voiceURI:'zoe',localService:true},
  {name:'My Personal Voice',lang:'en-US',voiceURI:'personal',localService:true},
  {name:'Spanish premium',lang:'es-US',voiceURI:'spanish',localService:true},
 ];
@@ -82,7 +83,15 @@ assert.equal(H.resolveVoice('en-US','@device').voiceURI,'novelty');
 assert.equal(H.resolveVoice('en-US','personal').voiceURI,'personal');
 assert.equal(H.resolveVoice('es-US','@calm').voiceURI,'spanish');
 assert.equal(H.speechConfig({},'en-US',1,'@calm').rate,.86);
-assert.equal(H.speechConfig({},'en-US',1,'@clear').pitch,1.02);
+assert.equal(H.speechConfig({},'en-US',1,'@clear').pitch,1);
+assert.equal(H.resolveVoice('en-US','@natural').voiceURI,'enhanced');
+assert.equal(H.resolveVoice('en-US','@calm').voiceURI,'zoe');
+assert.equal(H.resolveVoice('en-US','@clear').voiceURI,'natural');
+assert.equal(H.speechConfig({},'en-US',1,'@natural')._rv,0);
+assert.equal(H.speechConfig({},'en-US',1,'')._rv,1);
+assert.equal(H.speechConfig({},'en-US',1,'@calm')._rv,0);
+assert(H.voiceOptions().includes('Calm tutor · slower device voice — Zoe Premium'));
+H.getState().voice='personal';H.getState().rvSet=0;H.voiceMove();assert.equal(H.getState().voice,'personal');
 assert(H.voiceOptions().includes('McLearn Voice')&&H.voiceOptions().includes('Offline voice')&&H.voiceOptions().includes('My Personal Voice'));
 ctx.navigator.onLine=false;
 assert.equal(H.resolveVoice('en-US','natural').voiceURI,'enhanced');
@@ -95,4 +104,21 @@ assert.equal(H.voiceStudio.audioType({name:'voice.m4a',type:'audio/mp4'}),'audio
 assert.equal(H.voiceStudio.audioType({name:'script.html',type:'text/html'}),'');
 assert.equal(H.voiceStudio.audioType({name:'fake.mp3',type:'text/javascript'}),'');
 H.setSound(false);
+// A delayed voice fetch must never play after mute or overwrite a new choice.
+(async()=>{
+  const st=H.getState();st.voice='';ctx.navigator.onLine=true;H.setSound(true);
+  H.VREC.idx=Promise.resolve({courses:['rn'],v:'test'});
+  H.VREC.course.rn={lessons:{0:{f:'rn-test.mp3',k:{hello:[0,3]}}}};
+  let respond;ctx.fetch=()=>new Promise(r=>{respond=r;});
+  const pending=H.rvReady('rn',0);await new Promise(setImmediate);assert.equal(typeof respond,'function');
+  H.setSound(false);respond(new Response(new Uint8Array([1,2,3]),{status:200}));
+  assert.equal(await pending,false);assert.equal(H.VREC.clips,null);
+  assert.equal(H.rvPlay({text:'hello',lang:'en',_rv:1}),false);
+  H.setSound(true);st.voice='@natural';H.VREC.clips={buf:new ArrayBuffer(3),k:{}};
+  assert.equal(await H.qvLoad('rn',0),false);assert.equal(H.VREC.clips,null);
+  st.voice='';let plays=0;ctx.Audio=function(){this.paused=true;this.play=()=>{plays++;return Promise.resolve();};this.pause=()=>{this.paused=true;};};
+  const sample=H.rvSample();H.setSound(false);respond(new Response(new Uint8Array([1,2,3]),{status:200}));await sample;
+  assert.equal(plays,0);assert.equal(H.VREC.clips,null);
+  console.log('PASS shared choice, distinct available presets, no personal-voice auto reset, and mute during recording/sample fetch.');
+})().catch(e=>{console.error(e.stack||e);process.exitCode=1;});
 console.log('PASS quiet first launch and legacy migration; strict saved sound state; device default, standard selection, exact voice and language fallback; late/empty inventories; native media mute, pause and restore; current-device preferences retained across cloud sync; no automatic audio on re-enable or speech while muted.');
