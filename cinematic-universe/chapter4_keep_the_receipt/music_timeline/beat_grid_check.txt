@@ -1,0 +1,5 @@
+Beat-grid check (independent of the tracker): share of beats within 40 ms of a measured hit
+  A kick (<150 Hz): on grid 36%  vs  grid shifted half a beat 11%   (calibration applied +0.030s)
+  A snare/clap (1.5-5 kHz): on grid 37%  vs  grid shifted half a beat 13%   (calibration applied +0.030s)
+  B kick (<150 Hz): on grid 37%  vs  grid shifted half a beat 10%   (calibration applied +0.030s)
+  B snare/clap (1.5-5 kHz): on grid 39%  vs  grid shifted half a beat 15%   (calibration applied +0.030s)
