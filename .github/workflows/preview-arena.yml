@@ -1,0 +1,55 @@
+# Arena development previews. Runs only for develop/arena-* branches and deploys a
+# Cloudflare Pages PREVIEW (branch alias), never production. Production stays in
+# deploy-cloudflare.yml, which deploys main only.
+name: Arena preview (development branches)
+on:
+  push:
+    branches: ['develop/arena-*']
+  workflow_dispatch:
+concurrency:
+  group: arena-preview-${{ github.ref_name }}
+  cancel-in-progress: true
+jobs:
+  preview:
+    if: startsWith(github.ref_name, 'develop/arena-')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    env:
+      HAS_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN != '' }}
+      CF_ACCOUNT: ${{ secrets.CLOUDFLARE_ACCOUNT_ID || 'c3dfa72245ff9c14b946ae179e35fb72' }}
+      PROJECT: ${{ vars.PAGES_PROJECT || 'mclearn-media' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Arena syntax and logic tests
+        run: |
+          node --check arena/arena-v8.js
+          node --check arena/arena-v8-ui.js
+          node --check arena/sw.js
+          node tests/arena/logic.cjs
+      - name: Arena browser smoke test (real Chrome)
+        env:
+          PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: '1'
+          CHROME_BIN: /usr/bin/google-chrome
+        run: |
+          npm i --no-save --no-audit --no-fund playwright@1
+          (python3 -m http.server 8765 --bind 127.0.0.1 >/dev/null 2>&1 &)
+          sleep 2
+          node tests/arena/smoke.cjs
+      - name: Stage public files only
+        run: |
+          rm -rf node_modules
+          mkdir -p public
+          rsync -a --exclude-from=.assetsignore --exclude public ./ public/
+          test ! -e public/tests || { echo "::error::tests folder would be published"; exit 1; }
+          test -s public/arena/arena-v8.js
+      - name: Deploy preview (not production)
+        if: ${{ env.HAS_TOKEN == 'true' }}
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ env.CF_ACCOUNT }}
+          command: pages deploy public --project-name=${{ env.PROJECT }} --branch=${{ github.ref_name }} --commit-dirty=true
