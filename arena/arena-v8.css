@@ -129,3 +129,37 @@ body .v8-original.hidden{display:none}
 .v8-rhythm .beat-3{background:#57326b;color:#f9e7ff;border:2px solid #d09aeb}
 .v8-rhythm .beat-active,.v8-rhythm button:active{box-shadow:0 0 22px #f4d5a5;filter:brightness(1.6);outline:2px solid #fff}
 .v8-room-recommendation{color:#e8d7bf;margin:0 0 12px;font-size:14px}
+
+/* ---- Showtime layer (Claude, Order 003): race, clock, points, stars ---- */
+.sh-race{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:12px;margin:10px 0 6px;padding:10px 14px;border-radius:16px;background:linear-gradient(90deg,rgba(203,164,93,.16),rgba(255,255,255,.03) 50%,rgba(120,170,255,.14));border:1px solid rgba(203,164,93,.35)}
+.sh-side{display:flex;flex-direction:column;min-width:74px}.sh-side.them{text-align:right;align-items:flex-end}
+.sh-side small{font-size:11px;letter-spacing:.08em;text-transform:uppercase;opacity:.75}
+.sh-side b{font-size:22px;font-variant-numeric:tabular-nums;line-height:1.1}
+.sh-side em{font-style:normal;font-size:12px;font-weight:800;color:#ffb347;animation:shPulse 1s ease-in-out infinite}
+.sh-bar{height:12px;border-radius:99px;background:rgba(120,170,255,.45);overflow:hidden;box-shadow:inset 0 1px 3px rgba(0,0,0,.4)}
+.sh-bar i{display:block;height:100%;background:linear-gradient(90deg,#f3d27a,#cba45d);border-radius:99px;transition:width .6s cubic-bezier(.2,.9,.3,1)}
+.sh-clock{height:5px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden;margin:0 0 8px}
+.sh-clock i{display:block;height:100%;width:100%;background:linear-gradient(90deg,#5ad1a0,#f3d27a 60%,#ff7a59);transform-origin:left;animation:shClock linear forwards}
+@keyframes shClock{from{transform:scaleX(1)}to{transform:scaleX(0)}}
+@keyframes shPulse{50%{opacity:.55}}
+.sh-break{margin:14px auto;max-width:440px;padding:14px 16px;border-radius:18px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.12);text-align:left}
+.sh-break.hit{border-color:rgba(90,209,160,.55);box-shadow:0 0 0 1px rgba(90,209,160,.2),0 10px 30px rgba(90,209,160,.12)}
+.sh-break.miss{border-color:rgba(255,122,89,.5);animation:shShake .35s}
+.sh-gain{font-size:30px;font-weight:900;text-align:center;color:#f3d27a;animation:shPop .5s cubic-bezier(.2,1.5,.4,1)}
+.sh-break ul{list-style:none;margin:8px 0 6px;padding:0;display:grid;gap:4px}
+.sh-break li{display:flex;justify-content:space-between;gap:10px;font-size:14px}.sh-break li small{opacity:.6;margin-left:auto;padding-right:8px}
+.sh-rv{font-size:13px;opacity:.85;margin:6px 0 0;text-align:center}
+@keyframes shPop{from{transform:scale(.5);opacity:0}to{transform:none;opacity:1}}
+@keyframes shShake{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.sh-final{margin:8px 0 12px;text-align:center}
+.sh-stars{font-size:38px;letter-spacing:6px}.sh-stars span{color:rgba(255,255,255,.15)}.sh-stars span.on{color:#f3d27a;text-shadow:0 0 18px rgba(243,210,122,.6);animation:shPop .5s both}
+.sh-stars span.on:nth-child(2){animation-delay:.15s}.sh-stars span.on:nth-child(3){animation-delay:.3s}
+.sh-vs{display:flex;align-items:center;justify-content:center;gap:16px;margin:6px 0}
+.sh-vs span{display:flex;flex-direction:column;padding:10px 16px;border-radius:14px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.1);min-width:110px}
+.sh-vs span.win{border-color:#f3d27a;box-shadow:0 0 24px rgba(243,210,122,.25)}
+.sh-vs small{font-size:11px;text-transform:uppercase;letter-spacing:.08em;opacity:.75}.sh-vs b{font-size:26px;font-variant-numeric:tabular-nums}
+.sh-vs i{font-style:normal;opacity:.6;font-weight:800}
+.sh-best{display:inline-block;margin:6px 0;padding:6px 14px;border-radius:99px;background:linear-gradient(90deg,#f3d27a,#cba45d);color:#2a1720;font-weight:900;animation:shPop .6s .4s both}
+.sh-pb,.sh-meta{font-size:13px;opacity:.75}
+@media (max-width:480px){.sh-race{gap:8px;padding:8px 10px}.sh-side{min-width:60px}.sh-side b{font-size:18px}.sh-vs span{min-width:92px;padding:8px 10px}.sh-vs b{font-size:21px}}
+@media (prefers-reduced-motion:reduce){.sh-clock i,.sh-gain,.sh-stars span.on,.sh-best,.sh-break.miss,.sh-side em{animation:none!important}.sh-clock i{transform:none;opacity:.4}}

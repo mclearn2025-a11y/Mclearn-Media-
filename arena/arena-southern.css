@@ -51,3 +51,5 @@ body:not(.in-game) .topbar{background:#102123f5;border-bottom:1px solid #5f4935}
 @media (max-width:360px){.wm .title{font-size:11px;letter-spacing:.05em;max-width:62px}}
 @media (max-width:440px){header.topbar .brand{flex:0 0 auto}}
 @media (max-width:380px){#pc-chip > span:not(.lvl){display:none}#pc-chip{padding-right:6px}}
+/* Claude QA (Order 003): card tables never make the page scroll sideways on phones (opponents' mini fans and the deal animation) */
+@media (max-width:820px){#view-pluck,#view-spades,#view-dominoes,#view-bidwhist{overflow-x:clip}}

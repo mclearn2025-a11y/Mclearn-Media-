@@ -14791,6 +14791,7 @@ const pick = a => a[Math.floor(Math.random() * a.length)];
 const T = { open: false, off: !!LS.get('talk-off', false), lastSay: 0, lastSend: 0, view: 'lobby' };
 const fam = () => SH.family || {};
 function rival(v) {
+  if (SH.talkRival && SH.talkRival[v]) return SH.talkRival[v];
   const names = ['Cousin Dre', 'Miss Loretta', 'Uncle Ray'];
   if (v === 'pool') return 'Deacon Earl';
   let h = 0; for (const c of String(v)) h = (h * 31 + c.charCodeAt(0)) >>> 0;

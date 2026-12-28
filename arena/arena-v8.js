@@ -43,7 +43,37 @@ const topics=[
  ['What does an album’s liner note typically contain?',['Credits and recording information','A grocery receipt','A road map','A weather forecast'],0,'Liner notes identify contributors and context.'],
  ['What does a decade represent?',['Ten years','Five years','Twelve months','A century'],0,'A decade is ten years.'],
  ['What instrument is frequently associated with jazz musician Louis Armstrong?',['Trumpet','Harp','Tuba','Flute'],0,'Armstrong was a celebrated trumpet player.'],
- ['Which is a form of digital communication?',['Email','Stone carving','Smoke-free cooking','Handwritten postcard'],0,'Email sends electronic messages.']
+ ['Which is a form of digital communication?',['Email','Stone carving','Smoke-free cooking','Handwritten postcard'],0,'Email sends electronic messages.'],
+ ["What year did the first iPhone go on sale?", ["2007", "2001", "2012", "1998"], 0, "Apple released the first iPhone in June 2007."],
+ ["Which format replaced cassettes for many listeners in the 1980s and 1990s?", ["Compact disc (CD)", "Vinyl 78", "Wax cylinder", "Reel film"], 0, "CDs became the leading music format in the 1990s."],
+ ["What did people use to rewind a cassette when the player wasn’t handy?", ["A pencil", "A spoon", "A comb", "A stapler"], 0, "Turning the reel with a pencil saved batteries."],
+ ["Which Motown group sang “My Girl”?", ["The Temptations", "The Supremes", "The Jackson 5", "The Four Tops"], 0, "The Temptations released “My Girl” in 1964."],
+ ["Who was the lead singer of The Supremes?", ["Diana Ross", "Aretha Franklin", "Gladys Knight", "Patti LaBelle"], 0, "Diana Ross led The Supremes in the 1960s."],
+ ["Which city is known as the birthplace of Motown Records?", ["Detroit", "Memphis", "Atlanta", "Chicago"], 0, "Berry Gordy founded Motown in Detroit in 1959."],
+ ["Who is called the “Queen of Soul”?", ["Aretha Franklin", "Tina Turner", "Whitney Houston", "Mahalia Jackson"], 0, "Aretha Franklin earned the title in the 1960s."],
+ ["Which TV dance show hosted by Don Cornelius started in 1971?", ["Soul Train", "American Bandstand", "In Living Color", "Showtime at the Apollo"], 0, "Soul Train premiered in 1971."],
+ ["What did a pager do?", ["Showed a number to call back", "Played movies", "Took photos", "Printed letters"], 0, "Pagers displayed a callback number or short message."],
+ ["What sound did dial-up internet make when connecting?", ["Screeches and beeps", "Silence", "A song", "A doorbell"], 0, "Dial-up modems “talked” over phone lines with audible tones."],
+ ["Which game console did Nintendo release in North America in 1985?", ["Nintendo Entertainment System", "PlayStation", "Xbox", "Wii"], 0, "The NES launched in North America in 1985."],
+ ["What do you call a recorded mix of songs passed between friends on tape?", ["Mixtape", "Playlist file", "Podcast", "Ringtone"], 0, "Mixtapes were hand-made song collections."],
+ ["Which Mississippi city is the state capital?", ["Jackson", "Biloxi", "Tupelo", "Hattiesburg"], 0, "Jackson is the capital of Mississippi."],
+ ["Which Mississippi city is the birthplace of Elvis Presley?", ["Tupelo", "Natchez", "Oxford", "Meridian"], 0, "Elvis Presley was born in Tupelo in 1935."],
+ ["Which river forms much of Mississippi’s western border?", ["Mississippi River", "Ohio River", "Tennessee River", "Red River"], 0, "The Mississippi River runs along the state’s west side."],
+ ["What style of music grew from the Mississippi Delta?", ["Delta blues", "Polka", "Bluegrass only", "K-pop"], 0, "The Delta is widely called the birthplace of the blues."],
+ ["What is the “Juneteenth” holiday about?", ["The end of slavery in the United States", "The first Moon landing", "Independence from Britain", "Labor rights"], 0, "It marks June 19, 1865, when news of emancipation reached Galveston, Texas."],
+ ["Who gave the “I Have a Dream” speech?", ["Martin Luther King Jr.", "Malcolm X", "Frederick Douglass", "John Lewis"], 0, "Dr. King gave it at the 1963 March on Washington."],
+ ["Who refused to give up her bus seat in Montgomery in 1955?", ["Rosa Parks", "Harriet Tubman", "Coretta Scott King", "Fannie Lou Hamer"], 0, "Rosa Parks’ arrest sparked the Montgomery Bus Boycott."],
+ ["Fannie Lou Hamer was a civil rights leader from which state?", ["Mississippi", "Ohio", "Maine", "Oregon"], 0, "Hamer organized voters in the Mississippi Delta."],
+ ["What did people use before streaming to rent movies?", ["Video rental stores", "Libraries only", "Gas stations only", "Radio"], 0, "Video stores rented VHS tapes and later DVDs."],
+ ["Which phone feature lets you send short typed messages?", ["Text messaging", "Fax", "Telegraph", "Pager tone"], 0, "Text messages (SMS) spread widely in the 2000s."],
+ ["What does “HBCU” stand for?", ["Historically Black Colleges and Universities", "Higher Business College Union", "Home-Based College Unit", "Historic Building Conservation Unit"], 0, "HBCUs were founded mainly to educate Black Americans."],
+ ["Jackson State University is in which city?", ["Jackson, Mississippi", "Jackson, Tennessee", "Jacksonville, Florida", "Jackson Hole, Wyoming"], 0, "JSU is an HBCU in Jackson, Mississippi."],
+ ["Which instrument does a drummer use a “hi-hat” on?", ["Drum kit", "Guitar", "Piano", "Saxophone"], 0, "A hi-hat is a pair of cymbals on a drum kit."],
+ ["What do you call the low-pitched string instrument in a band, often four strings?", ["Bass guitar", "Ukulele", "Banjo", "Mandolin"], 0, "The bass guitar usually has four strings."],
+ ["What does a DJ use to blend two songs together?", ["A mixer", "A blender", "A stapler", "A typewriter"], 0, "A DJ mixer combines and fades between sources."],
+ ["How many years are in a century?", ["100", "10", "50", "1,000"], 0, "A century is 100 years."],
+ ["What did a “boombox” do?", ["Played radio and tapes loudly on the go", "Cooked food", "Measured rain", "Printed photos"], 0, "Portable stereos were popular in the 1980s."],
+ ["What app category lets you join video calls with family far away?", ["Video chat", "Calculator", "Flashlight", "Weather"], 0, "Video chat apps connect people face to face."]
 ];
 const sayings=[
  ['A stitch in time saves…',['nine','twenty','money','daylight'],0,'Fix a small problem early before it becomes bigger.'],
@@ -57,7 +87,37 @@ const sayings=[
  ['Don’t put all your eggs in one…',['basket','pan','box','cup'],0,'Avoid relying on a single option.'],
  ['Slow and steady wins the…',['race','raffle','game of chance','argument'],0,'Persistence can overcome haste.'],
  ['Two heads are better than…',['one','three','five','ten'],0,'Working together can improve decisions.'],
- ['Practice makes…',['perfect','a shortcut','a rule','a recipe'],0,'Repeated practice helps build skill.']
+ ['Practice makes…',['perfect','a shortcut','a rule','a recipe'],0,'Repeated practice helps build skill.'],
+ ["Don’t judge a book by its…", ["cover", "author", "price", "last page"], 0, "Look past first impressions."],
+ ["The apple doesn’t fall far from the…", ["tree", "basket", "table", "store"], 0, "Children often resemble their parents."],
+ ["You can lead a horse to water, but you can’t make it…", ["drink", "run", "sing", "sleep"], 0, "You can offer help, but people must choose to take it."],
+ ["If it ain’t broke, don’t…", ["fix it", "sell it", "paint it", "move it"], 0, "Leave working things alone."],
+ ["Every cloud has a silver…", ["lining", "spoon", "dollar", "edge"], 0, "Something good can come from hard times."],
+ ["Birds of a feather flock…", ["together", "south", "at dawn", "in silence"], 0, "People with similar interests tend to gather."],
+ ["Don’t cry over spilled…", ["milk", "tea", "water", "juice"], 0, "Don’t dwell on mistakes you can’t undo."],
+ ["When it rains, it…", ["pours", "clears", "freezes", "stops"], 0, "Troubles often come all at once."],
+ ["Kill them with…", ["kindness", "patience only", "silence", "money"], 0, "Answer rudeness with kindness."],
+ ["What goes around comes…", ["around", "back home", "to church", "too late"], 0, "Actions tend to come back to you."],
+ ["A closed mouth don’t get…", ["fed", "heard", "paid", "tired"], 0, "If you don’t ask, you won’t receive."],
+ ["Don’t let your mouth write a check your…", ["behind can’t cash", "wallet can’t hold", "bank won’t take", "hands can’t sign"], 0, "Don’t make claims you can’t back up."],
+ ["Every shut eye ain’t…", ["sleep", "closed", "resting", "dreaming"], 0, "Someone may be paying attention even if they look away."],
+ ["You made your bed, now…", ["lie in it", "make another", "wash the sheets", "sell it"], 0, "Accept the consequences of your choices."],
+ ["The squeaky wheel gets the…", ["grease", "road", "car", "repair bill"], 0, "Those who speak up get attention."],
+ ["Too many cooks spoil the…", ["broth", "dinner bell", "kitchen", "recipe card"], 0, "Too many people in charge can ruin the work."],
+ ["Bless your…", ["heart", "hands", "home", "plate"], 0, "A Southern phrase that can mean sympathy — or gentle shade."],
+ ["Don’t bite the hand that…", ["feeds you", "shakes yours", "writes", "waves"], 0, "Don’t hurt those who help you."],
+ ["Rome wasn’t built in a…", ["day", "week", "hurry", "storm"], 0, "Big things take time."],
+ ["Better late than…", ["never", "early", "sorry", "tomorrow"], 0, "Arriving late beats not coming at all."],
+ ["An ounce of prevention is worth a pound of…", ["cure", "gold", "sugar", "trouble"], 0, "Preventing a problem beats fixing it."],
+ ["Hard head makes a soft…", ["behind", "pillow", "heart", "landing"], 0, "Not listening leads to painful lessons."],
+ ["Can’t see the forest for the…", ["trees", "leaves", "fence", "fog"], 0, "Too focused on details to see the big picture."],
+ ["The proof is in the…", ["pudding", "paper", "pot", "pie crust"], 0, "Judge by results."],
+ ["You catch more flies with honey than with…", ["vinegar", "salt", "water", "sugar"], 0, "Kindness works better than harshness."],
+ ["It’s raining cats and…", ["dogs", "birds", "frogs", "mice"], 0, "It’s raining very hard."],
+ ["Let sleeping dogs…", ["lie", "eat", "bark", "run"], 0, "Don’t stir up old trouble."],
+ ["Fool me once, shame on you; fool me twice, shame on…", ["me", "them", "everybody", "the weather"], 0, "Learn from being tricked."],
+ ["Ain’t no use in crying over…", ["spilt milk", "burnt toast", "lost keys", "rain"], 0, "A Southern twist on letting go of mistakes."],
+ ["God don’t like…", ["ugly", "Mondays", "noise", "waiting"], 0, "Treat people right; bad behavior catches up with you."]
 ];
 const bible=[
  ['Who built the ark in Genesis?',['Noah','Moses','David','Solomon'],0,'Noah builds the ark in Genesis 6–9.'],
@@ -71,10 +131,40 @@ const bible=[
  ['Who was Ruth’s mother-in-law?',['Naomi','Sarah','Rebecca','Deborah'],0,'The book of Ruth recounts their relationship.'],
  ['Which disciple denied knowing Jesus three times?',['Peter','Thomas','John','Andrew'],0,'The denial appears in the Gospel accounts.'],
  ['Which biblical book contains many songs and prayers?',['Psalms','Numbers','Esther','Acts'],0,'Psalms is a collection of poetic texts.'],
- ['Who received a coat of many colors in a familiar translation?',['Joseph','Jacob','Isaac','Abraham'],0,'Genesis 37 recounts Joseph’s distinctive garment.']
+ ['Who received a coat of many colors in a familiar translation?',['Joseph','Jacob','Isaac','Abraham'],0,'Genesis 37 recounts Joseph’s distinctive garment.'],
+ ["Who was the first man in Genesis?", ["Adam", "Abel", "Seth", "Enoch"], 0, "Genesis 2 names Adam."],
+ ["Who were Adam and Eve’s first two sons?", ["Cain and Abel", "Jacob and Esau", "Moses and Aaron", "Peter and Andrew"], 0, "Genesis 4 tells of Cain and Abel."],
+ ["What sign did God set in the sky after the flood?", ["A rainbow", "A star", "A cloud of fire", "An eclipse"], 0, "Genesis 9 describes the rainbow covenant."],
+ ["Who was the father of Isaac?", ["Abraham", "Jacob", "Noah", "Lot"], 0, "Abraham and Sarah’s son was Isaac."],
+ ["Who had twelve sons who became the tribes of Israel?", ["Jacob", "Abraham", "David", "Joshua"], 0, "Jacob’s sons founded the twelve tribes."],
+ ["What did Moses see that was burning but not consumed?", ["A bush", "A tree", "A tent", "A chariot"], 0, "Exodus 3 recounts the burning bush."],
+ ["How many commandments did God give Moses?", ["Ten", "Seven", "Twelve", "Five"], 0, "The Ten Commandments are in Exodus 20."],
+ ["Whose walls fell after the Israelites marched around them?", ["Jericho", "Babylon", "Nineveh", "Rome"], 0, "Joshua 6 tells of Jericho."],
+ ["Which judge had great strength tied to his hair?", ["Samson", "Gideon", "Eli", "Samuel"], 0, "Judges 13–16 tells Samson’s story."],
+ ["Which queen risked her life to save her people?", ["Esther", "Jezebel", "Sheba", "Vashti"], 0, "The book of Esther recounts her courage."],
+ ["Who was the first king of Israel?", ["Saul", "David", "Solomon", "Samuel"], 0, "Samuel anointed Saul as the first king."],
+ ["Which prophet was taken up in a whirlwind?", ["Elijah", "Elisha", "Jeremiah", "Amos"], 0, "2 Kings 2 describes Elijah’s departure."],
+ ["In which town was Jesus born?", ["Bethlehem", "Nazareth", "Jerusalem", "Capernaum"], 0, "Matthew and Luke place the birth in Bethlehem."],
+ ["Who baptized Jesus in the Jordan River?", ["John the Baptist", "Peter", "Paul", "James"], 0, "All four Gospels describe John’s ministry."],
+ ["What was Jesus’ first miracle in the Gospel of John?", ["Turning water into wine", "Walking on water", "Feeding five thousand", "Healing a blind man"], 0, "John 2 tells of the wedding at Cana."],
+ ["How many disciples did Jesus choose as the Twelve?", ["12", "7", "10", "40"], 0, "The Gospels list twelve apostles."],
+ ["What did Jesus feed five thousand people with?", ["Five loaves and two fish", "Manna", "Ten loaves and honey", "Figs and grapes"], 0, "The feeding appears in all four Gospels."],
+ ["Who climbed a sycamore tree to see Jesus?", ["Zacchaeus", "Nicodemus", "Lazarus", "Bartimaeus"], 0, "Luke 19 tells this story."],
+ ["Whom did Jesus raise from the dead in Bethany?", ["Lazarus", "Jairus", "Stephen", "Timothy"], 0, "John 11 recounts Lazarus."],
+ ["Which parable tells of a son who returns home and is welcomed?", ["The prodigal son", "The sower", "The talents", "The mustard seed"], 0, "Luke 15 tells the parable."],
+ ["Which parable is about helping a stranger on the road?", ["The good Samaritan", "The lost coin", "The ten virgins", "The rich fool"], 0, "Luke 10 tells the parable."],
+ ["Who betrayed Jesus?", ["Judas Iscariot", "Thomas", "Matthew", "Philip"], 0, "The Gospels name Judas."],
+ ["Which disciple doubted until he saw Jesus’ wounds?", ["Thomas", "John", "Andrew", "Bartholomew"], 0, "John 20 tells of Thomas."],
+ ["On which day did the Holy Spirit come in Acts 2?", ["Pentecost", "Passover", "Sabbath", "Purim"], 0, "Acts 2 describes Pentecost."],
+ ["Who was blinded on the road to Damascus?", ["Saul (Paul)", "Peter", "Barnabas", "Silas"], 0, "Acts 9 tells of Saul’s conversion."],
+ ["Which book comes right after the four Gospels?", ["Acts", "Romans", "Revelation", "Hebrews"], 0, "Acts follows John."],
+ ["Which psalm begins “The Lord is my shepherd”?", ["Psalm 23", "Psalm 1", "Psalm 100", "Psalm 150"], 0, "Psalm 23 is among the best known."],
+ ["Who wrote many of the Psalms?", ["David", "Solomon", "Moses", "Isaiah"], 0, "Many psalms are attributed to David."],
+ ["What is the last book of the Bible?", ["Revelation", "Jude", "Malachi", "Acts"], 0, "Revelation closes the New Testament."],
+ ["Which chapter is often called the “love chapter”?", ["1 Corinthians 13", "John 3", "Genesis 1", "Psalm 91"], 0, "1 Corinthians 13 describes love."]
 ];
 const foods=['Ribs','Cornbread','Mac & cheese','Baked beans','Coleslaw','Corn','Greens','Sweet potato','Fruit salad','Lemonade'];
-const cooks=[['Mama Jean','yellow apron','pickle relish','green bowl'],['Uncle Ray','blue apron','dill','white bowl'],['Miss Loretta','yellow apron','mustard','blue bowl'],['Cousin Dre','blue apron','paprika','red bowl'],['Aunt Evelyn','red apron','pickle relish','white bowl'],['Brother Earl','green apron','dill','red bowl']];
+const cooks=[['Mama Jean','yellow apron','pickle relish','green bowl'],['Uncle Ray','blue apron','dill','white bowl'],['Miss Loretta','yellow apron','mustard','blue bowl'],['Cousin Dre','blue apron','paprika','red bowl'],['Aunt Evelyn','red apron','pickle relish','white bowl'],['Brother Earl','green apron','dill','red bowl'],["Aunt Pearl", "red apron", "paprika", "glass bowl"],["Cousin Tasha", "green apron", "mustard", "white bowl"],["Big Mike", "black apron", "pickle relish", "blue bowl"],["Grandma Lou", "yellow apron", "dill", "glass bowl"],["Deacon Earl", "blue apron", "paprika", "green bowl"],["Sister Bev", "red apron", "sweet relish", "white bowl"]];
 const cases=['Who gets the last piece of cornbread?','Should the cook control the playlist?','Is the best seat saved for Grandma?','Should a domino slam count as style points?','Who should pack the leftovers first?','Is a second plate before dessert acceptable?','Should kids choose the next family game?','Who gets to name the family reunion team?','Should the dessert table open early?','Should the cookout start with music or games?'];
 const modeText={standard:'Friendly defaults; play the regular game.',custom:'Choose difficulty and round count (and judge names in Court).',tournament:'Three equal-difficulty Intermediate heats; win by reaching the championship score. No money or external leaderboard.',trinity:'Three stages: Foundation, Focus and Mastery. Complete all three at rising difficulty; average 75 and score at least 60 in every stage.'};
 const levels=['Beginner','Intermediate','Expert'];
@@ -103,6 +193,13 @@ function renderGame(d){
  const stop=()=>{clearTimeout(memoryTimer);pending++;};
  const saved=L.get('v8-'+d.v+'-config',{}), cfg={mode:availableModes(d).some(([m])=>m===saved.mode)?saved.mode:'standard',level:clamp(+saved.level||0,0,2),rounds:clamp(+saved.rounds||5,3,10)};
  let active=false;
+ // ---- Showtime: clock, speed bonus, hot streaks and a live race against a Family Table rival (not in Cookout Court) ----
+ const RIVALS=['Cousin Dre','Miss Loretta','Uncle Ray'], SKILL={'Cousin Dre':.56,'Miss Loretta':.72,'Uncle Ray':.86};
+ const PAR={quiz:15,sayings:15,bible:15,detective:25,grill:20,aim:20,memory:25,plate:25,rhythm:25,change:15,route:30,lineup:40};
+ const showtime=()=>d.kind!=='court';
+ const fmt=n=>Math.round(n).toLocaleString();
+ function raceHTML(){if(!showtime()||!st)return'';const tot=Math.max(1,st.pts+st.rpts),you=Math.round(100*st.pts/tot);return `<div class="sh-race" aria-label="Score race"><div class="sh-side me"><small>You</small><b>${fmt(st.pts)}</b>${st.streak>=3?`<em>🔥 ×${st.streak>=5?2:1.5}</em>`:''}</div><div class="sh-bar"><i style="width:${st.pts+st.rpts?you:50}%"></i></div><div class="sh-side them"><small>${esc(st.rival)}</small><b>${fmt(st.rpts)}</b></div></div>`}
+ function rivalRound(){const k=SKILL[st.rival]||.7,r=Math.random();const acc=r<k?70+Math.random()*30:Math.random()*45;const spd=acc>=70?Math.random()*48*k:0;st.rstreak=acc>=70?st.rstreak+1:0;const m=st.rstreak>=5?2:st.rstreak>=3?1.5:1;const g=Math.round((acc+spd)*m*([1,1.25,1.5][difficulty()]||1));st.rpts+=g;return g}
  // keyboard players keep their place: after a redraw, move focus to the next sensible control (keyboard input only)
  function refocus(host,sel){if(Date.now()-(window.__v8key||0)>2000)return;const a=document.activeElement;if(a&&a!==document.body&&!root.contains(a))return;requestAnimationFrame(()=>{const t=host.querySelector(sel)||host.querySelector('button:not([disabled]),select,input');if(t)t.focus()})}
  function setup(){
@@ -123,7 +220,8 @@ function renderGame(d){
    host.querySelector('[data-start]').onclick=()=>{
      L.set('v8-'+d.v+'-config',cfg); active=true;
      const n=cfg.mode==='trinity'||cfg.mode==='tournament'?3:cfg.mode==='standard'?5:cfg.rounds;
-     st={mode:cfg.mode,level:cfg.level,n,round:0,scores:[],wins:[0,0],names:d.kind==='court'?[$('v8-a').value.trim()||'Team A',$('v8-b').value.trim()||'Team B']:[],used:[],phase:'',seq:[],answer:[]};
+     st={mode:cfg.mode,level:cfg.level,n,round:0,scores:[],wins:[0,0],names:d.kind==='court'?[$('v8-a').value.trim()||'Team A',$('v8-b').value.trim()||'Team B']:[],used:[],phase:'',seq:[],answer:[],pts:0,rpts:0,streak:0,rstreak:0,bestStreak:0,t0:0,rival:RIVALS[cfg.mode==='trinity'||cfg.mode==='tournament'?2:cfg.level]};
+     if(showtime()){S.talkRival=S.talkRival||{};S.talkRival[d.v]=st.rival;}
      next();
    };
  }
@@ -131,7 +229,8 @@ function renderGame(d){
  function stage(kind, inner, instruction){
    const host=root.querySelector('.v8-game');
    host.innerHTML=`<div class="v8-playing"><div><span class="v8-exclusive">McLearn Original</span><h1>${esc(d.title)}</h1></div><div class="v8-session"><span>${esc(st.mode==='trinity'?['Foundation','Focus','Mastery'][st.round]:st.mode==='tournament'?'Championship heat':levels[difficulty()])}</span><strong>Round ${st.round+1} / ${st.n}</strong><span aria-live="polite">Score ${d.kind==='court'?st.wins.join(' – '):st.scores.length?Math.round(st.scores.reduce((a,b)=>a+b,0)/st.scores.length):'—'}</span></div></div>
-   <div class="v8-stage"><p class="v8-instruction">${esc(instruction)}</p><div class="v8-playbody">${inner}</div></div><div class="v8-bottom"><button class="v8-secondary" data-exit>Exit to setup</button><button class="v8-secondary" data-htopen="${d.v}">Rules</button></div>`;
+   ${raceHTML()}${showtime()&&kind!=='result'?`<div class="sh-clock" aria-hidden="true"><i style="animation-duration:${PAR[kind]||20}s"></i></div>`:''}<div class="v8-stage"><p class="v8-instruction">${esc(instruction)}</p><div class="v8-playbody">${inner}</div></div><div class="v8-bottom"><button class="v8-secondary" data-exit>Exit to setup</button><button class="v8-secondary" data-htopen="${d.v}">Rules</button></div>`;
+   if(kind!=='result'){st.t0=performance.now();st.par=PAR[kind]||20;}
    host.querySelector('[data-exit]').onclick=()=>{if(confirm('End this round and return to setup?')) setup()};
    refocus(host,kind==='result'?'[data-next]':'.v8-playbody button:not([disabled]),.v8-playbody input,.v8-playbody select');
    return host.querySelector('.v8-playbody');
@@ -139,16 +238,29 @@ function renderGame(d){
  function result(score,msg){
    stop(); st.scores.push(clamp(Math.round(score),0,100));
    const last=st.round+1===st.n;
-   const b=stage('result',`<section class="v8-result"><div class="v8-score">${d.kind==='court'?'Vote recorded':st.scores.at(-1)+'/100'}</div><p>${esc(msg)}</p><button class="v8-action" data-next>${last?'See final result':'Next round'}</button></section>`,'Round complete');
+   let sh='';
+   if(showtime()){
+     const acc=st.scores.at(-1), secs=Math.max(0,(performance.now()-(st.t0||performance.now()))/1000);
+     const speed=acc>0?Math.round(50*clamp(1-secs/(st.par||20),0,1)*(acc/100)):0;
+     st.streak=acc>=70?st.streak+1:0; st.bestStreak=Math.max(st.bestStreak,st.streak);
+     const mult=st.streak>=5?2:st.streak>=3?1.5:1, lvx=[1,1.25,1.5][difficulty()]||1, gained=Math.round((acc+speed)*mult*lvx); st.pts+=gained;
+     const rg=rivalRound();
+     try{S.Sound?.play?.(acc>=70?'good':'bad')}catch(e){}
+     sh=`<div class="sh-break ${acc>=70?'hit':'miss'}"><div class="sh-gain" aria-live="polite">+${fmt(gained)} pts</div><ul><li>Accuracy <b>${acc}</b></li><li>Speed bonus <b>+${speed}</b> <small>${secs.toFixed(1)} s</small></li><li>${st.streak>=3?'🔥 Hot streak':'Streak'} <b>${mult>1?'×'+mult:st.streak+' in a row'}</b></li>${lvx>1?`<li>Difficulty bonus <b>×${lvx}</b></li>`:''}</ul><p class="sh-rv">${esc(st.rival)} scored <b>+${fmt(rg)}</b> this round · ${st.pts>=st.rpts?'you lead by '+fmt(st.pts-st.rpts):'you trail by '+fmt(st.rpts-st.pts)}</p></div>`;
+   }
+   const b=stage('result',`<section class="v8-result"><div class="v8-score">${d.kind==='court'?'Vote recorded':st.scores.at(-1)+'/100'}</div><p>${esc(msg)}</p>${sh}<button class="v8-action" data-next>${last?'See final result':'Next round'}</button></section>`,'Round complete');
    b.querySelector('[data-next]').onclick=()=>{st.round++;last?finish():next()};
  }
  function finish(){
    stop();active=false;
    const score=Math.round(st.scores.reduce((a,b)=>a+b,0)/st.n), target=st.mode==='trinity'?75:st.mode==='tournament'?80:[65,70,75][st.level];
    const won=score>=target&&(st.mode!=='trinity'||st.scores.every(x=>x>=60));
-   const verdict=d.kind==='court'?(st.wins[0]===st.wins[1]?'Shared verdict':st.names[st.wins[0]>st.wins[1]?0:1]+' wins the court'):(won?'Challenge complete!':'Keep practicing');
-   if(d.kind!=='court'){L.set('v8-'+d.v+'-best',Math.max(score,L.get('v8-'+d.v+'-best',0)));S.onResult?.(d.v,won?'w':'l',{score,pro:won&&st.mode==='trinity'});}else{S.family?._stamp?.(d.v,false);}
-   const host=root.querySelector('.v8-game');host.innerHTML=`<div class="v8-panel v8-finish"><span class="v8-exclusive">McLearn Original</span><h1>${esc(verdict)}</h1><div class="v8-score">${d.kind==='court'?st.wins.join(' – '):score+' / 100'}</div><p>${d.kind==='court'?'Your jury’s votes determined this result.':'Target: '+target+(st.mode==='trinity'?' · Each stage: 60+':'')+' · '+(won?'Goal achieved':'Try another round')}</p><div class="v8-heat">${st.scores.map((x,i)=>`<span>${st.mode==='trinity'?['Foundation','Focus','Mastery'][i]:'Round '+(i+1)}<b>${d.kind==='court'?'Vote':x}</b></span>`).join('')}</div><button data-replay class="v8-action">Play again</button><button class="v8-secondary" data-go="lobby">Back to Arena</button></div>`;host.querySelector('[data-replay]').onclick=setup;
+   const sht=showtime(), beat=sht&&st.pts>st.rpts, stars=score>=90?3:score>=75?2:score>=50?1:0;
+   const bestPts=sht?L.get('v8-'+d.v+'-pts',0):0, newBest=sht&&st.pts>bestPts; if(newBest)L.set('v8-'+d.v+'-pts',st.pts);
+   const verdict0=d.kind==='court'?(st.wins[0]===st.wins[1]?'Shared verdict':st.names[st.wins[0]>st.wins[1]?0:1]+' wins the court'):(won?'Challenge complete!':'Keep practicing');
+   const verdict=sht?(beat?'You beat '+st.rival+'!':st.pts===st.rpts?'Dead even with '+st.rival:st.rival+' takes this one'):verdict0;
+   if(d.kind!=='court'){L.set('v8-'+d.v+'-best',Math.max(score,L.get('v8-'+d.v+'-best',0)));S.onResult?.(d.v,beat?'w':'l',{score,vs:st.rival,pts:st.pts,goal:won,pro:won&&beat&&st.mode==='trinity'});try{S.Sound?.play?.(beat?'victory':'defeat');if(beat&&stars>=2)S.celebrate?.(stars===3)}catch(e){}}else{S.family?._stamp?.(d.v,false);}
+   const host=root.querySelector('.v8-game');host.innerHTML=`<div class="v8-panel v8-finish"><span class="v8-exclusive">McLearn Original</span><h1>${esc(verdict)}</h1>${sht?`<div class="sh-final"><div class="sh-stars" aria-label="${stars} of 3 stars">${[0,1,2].map(i=>`<span class="${i<stars?'on':''}">★</span>`).join('')}</div><div class="sh-vs"><span class="${beat?'win':''}"><small>You</small><b>${fmt(st.pts)}</b></span><i>vs</i><span class="${beat?'':'win'}"><small>${esc(st.rival)}</small><b>${fmt(st.rpts)}</b></span></div>${newBest?'<div class="sh-best">New personal best</div>':bestPts?`<div class="sh-pb">Your best: ${fmt(bestPts)} pts</div>`:''}<p class="sh-meta">Best streak ${st.bestStreak} · Beat your rival to win · Wins count toward this week’s Family Table series</p></div>`:''}<div class="v8-score">${d.kind==='court'?st.wins.join(' – '):score+' / 100'}</div><p>${d.kind==='court'?'Your jury’s votes determined this result.':'Target: '+target+(st.mode==='trinity'?' · Each stage: 60+':'')+' · '+(won?'Goal achieved':'Try another round')}</p><div class="v8-heat">${st.scores.map((x,i)=>`<span>${st.mode==='trinity'?['Foundation','Focus','Mastery'][i]:'Round '+(i+1)}<b>${d.kind==='court'?'Vote':x}</b></span>`).join('')}</div><button data-replay class="v8-action">Play again</button><button class="v8-secondary" data-go="lobby">Back to Arena</button></div>`;host.querySelector('[data-replay]').onclick=setup;
    refocus(root.querySelector('.v8-game'),'button');
  }
  function used(pool){let choices=pool.filter(x=>!st.used.includes(x));if(!choices.length){st.used=[];choices=pool}const item=pick(choices);st.used.push(item);return item}
