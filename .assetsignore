@@ -15,3 +15,5 @@ plan
 drafts
 .env*
 .dev.vars
+tests
+tests/*
