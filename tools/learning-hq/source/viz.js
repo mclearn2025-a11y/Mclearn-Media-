@@ -5,13 +5,13 @@
    Everything is drawn here (no downloads). With "reduce motion" on, or in print, the finished picture is shown still.
    Pictures are drawn on light paper, so their colors are fixed and do not follow the dark theme. */
 const VC1 = '#c2410c', VC2 = '#1d4ed8', VC3 = '#15803d', VC4 = '#a16207', VINK = '#1f2937', VLT = '#e5e7eb';
-const vA = (k, d, h, m) => `<g class="vz vz-${m || 'pop'}" data-at="${k}" style="--dl:${(+d || 0).toFixed(2)}s">${h}</g>`;
+const vA = (k, d, h, m) => `<g class="vz vz-${m || 'pop'}" data-at="${k}" style="--dl:${(+d || 0).toFixed(2)}s">${pxPivot(h)}</g>`;
 const vT = (x, y, t, z, c, w) => `<text x="${x}" y="${y}" font-size="${z || 16}" fill="${c || VINK}" text-anchor="middle" font-weight="${w || 700}">${esc(String(t)).replace(/\^\(([^)]*)\)|\^([−-]?\w+)/g, (_, a, b) => `<tspan dy="-${(z || 16) * .35}" font-size="${(z || 16) * .68}">${a || b}</tspan><tspan dy="${(z || 16) * .35}">&#8203;</tspan>`)}</text>`;
 const vR = (x, y, w, h, f, s, r) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r == null ? 3 : r}" fill="${f || 'none'}" stroke="${s || VINK}" stroke-width="2"/>`;
 const vL = (x1, y1, x2, y2, c, w) => `<path d="M${x1} ${y1}L${x2} ${y2}" pathLength="1" fill="none" stroke="${c || VINK}" stroke-width="${w || 2.5}" stroke-linecap="round"/>`;
 const vP = (d, c, w, f) => `<path d="${d}" pathLength="1" fill="${f || 'none'}" stroke="${c || VINK}" stroke-width="${w || 2.5}" stroke-linecap="round" stroke-linejoin="round"/>`;
 const vC = (x, y, r, f, s) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${f || 'none'}" stroke="${s || VINK}" stroke-width="2"/>`;
-const vE = (x, y, e, z) => `<text x="${x}" y="${y}" font-size="${z}" text-anchor="middle" class="vz-emo">${e}</text>`;
+const vE = (x, y, e, z) => pxAt(x, y, e, z) || `<text x="${x}" y="${y}" font-size="${z}" text-anchor="middle" class="vz-emo">${e}</text>`;
 const vNeg = n => n < 0 ? '−' + Math.abs(n) : String(n), vNum = s => +String(s).replace(/−/g, '-').replace(/,/g, '');
 const vEq = (n, t, c) => vA(n, .3, vT(160, 172, t, 19, c || VC3, 800));
 /* rows of things: positions for n items, five to a group */

@@ -1,7 +1,7 @@
 "use strict";
 // McLearn Learning HQ: scoped offline learning and safe release migration.
-const VERSION = "mclearn-hq-v735-2026-12-26-voice-choice";
-const CORE = ["./", "./index.html", "./welcome.html", "./app-38ec08909289.js", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "./icon.svg", "./fonts/inter-latin-wght-normal.woff2", "./fonts/fraunces-latin-wght-normal.woff2", "./media.json"];
+const VERSION = "mclearn-hq-v740-2026-12-27-teaching-pictures";
+const CORE = ["./", "./index.html", "./welcome.html", "./app-3b2ee007573a.js", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "./icon.svg", "./fonts/inter-latin-wght-normal.woff2", "./fonts/fraunces-latin-wght-normal.woff2", "./media.json"];
 const PREFIX = "mclearn-hq-";
 const SCOPE = new URL(self.registration.scope);
 const local = url => url.origin === SCOPE.origin && url.pathname.startsWith(SCOPE.pathname);
@@ -40,7 +40,7 @@ self.addEventListener("activate",event=>{
           const u=new URL(req.url);
           // Prefix is shared by versions; never delete a cache containing another scope's resources.
           if(!local(u)){hasForeign=true;continue;}
-          if(!courseData(u)||req.method!=="GET"||req.headers.has("authorization"))continue;
+          if((!courseData(u)&&!relative(u).startsWith("pics/"))||req.method!=="GET"||req.headers.has("authorization"))continue;
           if(await fresh.match(req)) continue;
           const response=await old.match(req);
           if(!response){safe=false;continue;}
@@ -84,5 +84,5 @@ self.addEventListener("fetch",event=>{
     event.respondWith(networkFirst(req,req)); return;
   }
   // Only known public static file types are cached; no origin-wide cache match, no API responses.
-  if(/^(?:app-[0-9a-f]+\.js|(?:apple-touch-icon|icon-[\w-]+)\.png|icon\.svg|(?:fonts|books\/covers|brand)\/[\w./-]+\.(?:woff2|png|jpg|jpeg|svg))$/.test(part)) event.respondWith(cacheFirst(req));
+  if(/^(?:app-[0-9a-f]+\.js|(?:apple-touch-icon|icon-[\w-]+)\.png|icon\.svg|(?:fonts|books\/covers|brand|pics)\/[\w./-]+\.(?:woff2|png|jpg|jpeg|svg|webp))$/.test(part)) event.respondWith(cacheFirst(req));
 });

@@ -88,7 +88,7 @@ function k12VidBand(c, sk){
 function k12vPaint(){
   const st = document.getElementById('k12vstage'); if (!st || !K12V) return false;
   const S = K12V.slides, s = S[K12V.i];
-  st.innerHTML = k12vSlideHTML(s, K12V.i, S.length) + (K12V.playing ? '' : `<button class="k12v-bigplay" data-act="k12vPlay" aria-label="Play the video">${ico('play')}</button>`);
+  st.innerHTML = k12vSlideHTML(s, K12V.i, S.length) + (K12V.playing ? '' : `<button class="k12v-bigplay" data-act="k12vPlay" aria-label="Play the video">${ico('play')}</button>`); st.classList.toggle('px-go', K12V.playing);
   const cap = document.getElementById('k12vcap'); if (cap) cap.textContent = k12vTidy(s.say);
   const pp = document.getElementById('k12vpp'); if (pp) pp.textContent = K12V.playing ? '⏸ Pause' : '▶ Play';
   const n = document.getElementById('k12vn'); if (n) n.textContent = `${K12V.i + 1} / ${S.length}`;

@@ -1,0 +1,17 @@
+<!doctype html><script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+<body style="margin:0"><canvas id=c width=256 height=256></canvas><script type="module">
+import * as T from 'three';import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';import {MeshoptDecoder} from 'three/addons/libs/meshopt_decoder.module.js';import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';import {RoundedBoxGeometry} from 'three/addons/geometries/RoundedBoxGeometry.js';
+window.T=T;window.RBG=RoundedBoxGeometry;
+const c=document.getElementById('c');const r=new T.WebGLRenderer({canvas:c,antialias:true,alpha:true,preserveDrawingBuffer:true});r.setPixelRatio(2);r.setSize(256,256,false);r.shadowMap.enabled=true;r.shadowMap.type=T.PCFShadowMap;r.toneMapping=T.NeutralToneMapping;r.toneMappingExposure=.8;
+const env=new T.PMREMGenerator(r).fromScene(new RoomEnvironment(),.04).texture;
+import('./shapes.js').then(m=>{window.SHAPES=m.default(T,RoundedBoxGeometry);window.ready=1});
+window.make=async(src,o={})=>{const s=new T.Scene();s.environment=env;s.environmentIntensity=.55;const k=new T.DirectionalLight(0xfff3df,2.6);k.position.set(3,6,4);k.castShadow=true;k.shadow.mapSize.set(1024,1024);k.shadow.radius=6;Object.assign(k.shadow.camera,{left:-2,right:2,top:2,bottom:-2});s.add(k);s.add(new T.HemisphereLight(0xdfefff,0xe6dccb,.7));
+let g;if(src.startsWith('shape:'))g=SHAPES[src.slice(6)]();else{const q=await new GLTFLoader().setMeshoptDecoder(MeshoptDecoder).loadAsync(src);g=q.scene}
+if(o.rx)g.rotation.x=o.rx;if(o.rz)g.rotation.z=o.rz;const box0=new T.Group();box0.add(g);box0.updateMatrixWorld(true);
+box0.traverse(m=>{if(m.isMesh){m.castShadow=m.receiveShadow=true;m.frustumCulled=false}});
+const b=new T.Box3().setFromObject(box0,true),z=b.getSize(new T.Vector3()),m=b.getCenter(new T.Vector3());box0.position.set(-m.x,-b.min.y,-m.z);const w=new T.Group();w.add(box0);const rad=Math.hypot(z.x,z.z)/2;const K=1.7/Math.max(z.y,rad*2*.92);w.scale.setScalar(K);const H=z.y*K;s.add(w);
+const f=new T.Mesh(new T.PlaneGeometry(8,8),new T.ShadowMaterial({opacity:.26}));f.rotation.x=-Math.PI/2;f.receiveShadow=true;s.add(f);
+const cam=new T.PerspectiveCamera(24,1,.1,50);const el=o.el??.32,d=5.0;cam.position.set(0,H/2+Math.sin(el)*d,Math.cos(el)*d);cam.lookAt(0,H/2,0);
+window.cur={s,cam,w,o};return [z.x,z.y,z.z].map(v=>+v.toFixed(2))};
+window.shot=(a)=>{const {s,cam,w,o}=cur;w.rotation.y=(o.y0||0)+a;w.updateMatrixWorld(true);r.setClearColor(0,0);r.render(s,cam);return c.toDataURL('image/png')};
+</script></body>
