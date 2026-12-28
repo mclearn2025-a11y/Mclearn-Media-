@@ -85,7 +85,7 @@ const fs = require('fs');
   ok('hint shows under the question too', !!(await p.$('#main .hintbox [role=status]')));
   await ask(p, 'What is the correct answer?');
   t = await lastAI(p);
-  ok('answer held back while unanswered', /keep the answer secret/.test(t), t);
+  ok('answer held back while unanswered', /never give the answer away|keep the answer secret/.test(t), t);
   const chat = await panel(p);
   ok('typing in the chat does not pick a choice', !(await p.$('#main .qbox .fb')));
   await p.click('#main .opt'); await p.waitForTimeout(700);

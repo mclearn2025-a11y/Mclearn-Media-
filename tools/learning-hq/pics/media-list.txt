@@ -1,0 +1,68 @@
+# Real photos and video clips to bring in from Wikimedia Commons. One line each:
+#   photo | name | emoji | Commons file name
+#   clip  | name | emoji and/or skill ids | Commons file name | start second | seconds | words a viewer sees
+# fetch_media.py checks the license of every file when it runs. It only keeps public domain, CC0 and CC BY files,
+# writes the credits, and skips (and reports) anything else. A person should look at the pictures before publishing.
+photo | apple | 🍎 | Beautiful red apple 01.jpg
+photo | dog | 🐶 🐕 | Labrador Lucy.jpg
+photo | fox | 🦊 | Red Fox (14539515839).jpg
+photo | pig | 🐷 🐖 | Baby piglets.jpg
+photo | bus | 🚌 | School-bus-Atlanta1.JPG
+photo | elephant | 🐘 | African bush elephant (Loxodonta africana), Masai Mara.jpg
+photo | hen | 🐔 | SH gelb Henne.jpg
+photo | frog | 🐸 | Red-eyed Leaf Frog (49661076226).jpg
+photo | bat | 🦇 | Big-eared-townsend-fledermaus.jpg
+photo | bee | 🐝 | Honey bee on flower; KSC.jpg
+photo | ladybug | 🐞 | Coccinella-septempunctata-15-fws.jpg
+photo | butterfly | 🦋 | Fesoj - Papilio machaon (by).jpg
+photo | mouse | 🐭 🐁 | Mouse white background.jpg
+photo | rabbit | 🐰 🐇 | Oryctolagus cuniculus Rcdo.jpg
+photo | sheep | 🐑 | Flock of sheep.jpg
+photo | cow | 🐄 | Cow with ear tag (20130911-OC-RBN-3760 (9733482279)).jpg
+photo | horse | 🐎 | Beautiful Brown Horse (198516275).jpeg
+photo | duck | 🦆 | Mallard Drake (40935385974).jpg
+photo | turtle | 🐢 | Sea turtle swimming (Unsplash).jpg
+photo | snake | 🐍 | Rough Green Snake (51496392322).jpg
+photo | eagle | 🦅 | Bald eagle about to fly in Alaska (2016).jpg
+photo | fish | 🐟 | NMSAS - Fish At Rose Atoll (28208114956).jpg
+photo | nest | 🪺 | Cardinal nest with eggs.jpg
+photo | web | 🕸️ | Dew-laden spider web (8048022526).jpg
+photo | sun | ☀️ | Sky Clouds Sun.jpg
+photo | moon | 🌙 | Full moon.jpeg
+photo | rain | 🌧️ | Hard rain on a roof.jpg
+photo | tree | 🌳 | Lone Tree (15421563365).jpg
+photo | earth | 🌍 🌎 | The Blue Marble (remastered).jpg
+photo | volcano | 🌋 | Augustine volcano Jan 24 2006 - Cyrus Read.jpg
+photo | mountain | 🏔️ | Mount Elbert and horses.jpg
+photo | river | 🏞️ | Efmo View from Fire Point.jpg
+photo | beach | 🏖️ | Race point (308191326).jpg
+photo | cookie | 🍪 | Choc-Chip-Cookie.jpg
+photo | cake | 🎂 | Delicious Birthday Cake (14346969741).jpg
+photo | milk | 🥛 | Glass of Milk (33657535532).jpg
+photo | pizza | 🍕 | Pizza-3007395.jpg
+photo | carrot | 🥕 | Vegetable-Carrot-Bundle-wStalks.jpg
+photo | candy | 🍭 🍬 | Candy in Damascus.jpg
+photo | balloon | 🎈 | Congrats bqt.jpg
+photo | kite | 🪁 | Kitesflying.jpg
+photo | bike | 🚲 | Left side of Flying Pigeon.jpg
+photo | canoe | 🛶 | Morris-canoe-600.jpg
+photo | ship | 🚢 | Container ship in Koper 2013.jpg
+photo | tractor | 🚜 | Ford 8N.jpg
+photo | train | 🚂 | WPYR Passenger train with steam locomotive 69 at Skagway, 2011, 2.jpg
+photo | firetruck | 🚒 | Alamogordo ladder truck fire engine.jpg
+photo | stop | 🛑 | STOP sign.jpg
+photo | books | 📚 | SanDiegoCityCollegeLearningResource - bookshelf.jpg
+photo | pencil | ✏️ | Pencils hb.jpg
+photo | crayon | 🖍️ | Crayones cera.jpg
+photo | sock | 🧦 | HandKnittedWhiteLaceSock.jpg
+photo | soap | 🧼 | Handmade soap cropped and simplified.jpg
+photo | flag | 🇺🇸 | Flag of the United States waving in Kent, WA (2025) - 0194.jpg
+photo | capitol | 🏛️ | United States Capitol - west front.jpg
+clip | moon-phases | s1_sky s6_space | Moon Phases 2021 – Northern Hemisphere – 4K.webm | 5 | 8 | The Moon's phases, from NASA
+clip | volcano-lava | 🌋 s2_land s6_plates s12_es_earth | Kilauea volcano eruption- Watch incredible footage of lava lake.webm | 5 | 8 | A lava lake at Kilauea volcano in Hawaii
+clip | earth-night | s5_sky s12_es_orbits | BlackMarble 2016 rotating globe at night.webm | 1 | 8 | Earth turning, with city lights at night
+clip | fox-pups | 🦊 s1_young | Red fox pups playing along Owens Bay Nature Trail (53369021529).webm | 2 | 8 | Young red foxes playing
+clip | duck-family | 🦆 | Mallard Drake With Young (18955798721).webm | 2 | 8 | A mallard duck with young ducks
+clip | monarch | 🦋 s2_seeds s3_life | Monarch Butterfly on Swamp Milkweed (29066537375).webm | 2 | 8 | A monarch butterfly on a milkweed flower
+clip | rocket-launch | 🚀 s11_ph_newton s8_motion | Launch of Antares Rocket on Return to Flight Cygnus.webm | 10 | 8 | A rocket launch, from NASA
+clip | bean-sprout | 🌱 sk_needs | Mung bean germination.ogv | 0 | 8 | Bean seeds sprouting, sped up

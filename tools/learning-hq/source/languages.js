@@ -104,6 +104,7 @@ function lgRefreshVoices(){document.querySelectorAll('[data-act=lgPickVoice]').f
 A.lgPickVoice=b=>{const s=lgStore();s.voice=s.voice||{};s.voice[b.dataset.id]=b.value;save();};
 const lgCanSpeak = () => 'speechSynthesis' in window;
 function lgSay(id, text, slow, done){
+  wantSound(); // the first tap on a listen button turns sound on, unless the learner muted it
   if (!soundOn()) {requireSound();return;}
   if (!lgCanSpeak()) { toast(lt('This device cannot read text aloud.', 'Este dispositivo no puede leer texto en voz alta.')); return; }
   startVoiceChannel();
@@ -111,7 +112,7 @@ function lgSay(id, text, slow, done){
   const pick=(lgStore().voice||{})[id]||S.voice;
   speechConfig(u, v ? v.lang : m.voice[0], (slow ? .62 : .95) * Math.max(.75, Math.min(1.5, +S.speechRate || 1)),isVoicePreset(pick)?pick:(v?v.voiceURI:pick));
   if (done) u.onend = done;
-  speechPlay(u);
+  if (!speechPlay(u)) { toast(lt('This device has no voice for this language yet. Add one in your phone or computer settings, then try again.', 'Este dispositivo aún no tiene una voz para este idioma. Agregue una en la configuración y vuelva a intentarlo.')); if (done) setTimeout(done, 1200); }
 }
 
 /* ---------- Speaking checks ---------- */
@@ -272,7 +273,7 @@ A.lgMe = b => { LS.me = b.dataset.w; redraw(); };
 A.lgSay = b => lgSay(lgStore().target, b.dataset.t, false);
 A.lgSlow = b => lgSay(lgStore().target, b.dataset.t, true);
 A.lgMic = b => lgSpeak(lgStore().target, b.dataset.t, b.dataset.out);
-A.lgPlayAll = () => { if(!requireSound())return;const epoch=soundEpoch;const id = lgStore().target, d = LGD[id], l = d && lgLessons(d).find(x => x.id === LS.lesson); if (!l) return; let k = 0;
+A.lgPlayAll = () => { wantSound(); if(!requireSound())return;const epoch=soundEpoch;const id = lgStore().target, d = LGD[id], l = d && lgLessons(d).find(x => x.id === LS.lesson); if (!l) return; let k = 0;
   const one = () => { document.querySelectorAll('.lg-line.now').forEach(x => x.classList.remove('now')); if (!soundOn()||epoch!==soundEpoch||k >= l.dialog.length || !location.hash.includes(l.id)) return; const li = document.querySelector(`[data-line="${k}"]`); if (li) li.classList.add('now'); lgSay(id, l.dialog[k][1], false, () => { k++; setTimeout(one, 350); }); };
   one(); };
 

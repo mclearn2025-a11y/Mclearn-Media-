@@ -13,7 +13,7 @@ const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/pla
       if (!sessionStorage.getItem('seeded')) { localStorage.clear(); localStorage.setItem('mclearn_tour_v1', '1'); sessionStorage.setItem('seeded', '1'); }
       // Headless Chrome has no voices: give it a Spanish and an English one and record what is spoken.
       window.__said = [];
-      const V = [{voiceURI:'es-test', name:'Test es', lang:'es-MX'}, {voiceURI:'en-test', name:'Test en', lang:'en-US'}];
+      const V = [{voiceURI:'es-test', name:'Test es', lang:'es-MX'}, {voiceURI:'en-test', name:'Test en', lang:'en-US'}, {voiceURI:'fr-test', name:'Test fr', lang:'fr-FR'}, {voiceURI:'pt-test', name:'Test pt', lang:'pt-BR'}];
       try { Object.defineProperty(window, 'speechSynthesis', {value:{getVoices:() => V, speak:u => { window.__said.push({t:u.text, lang:u.lang, rate:u.rate}); setTimeout(() => u.onend && u.onend(), 5); }, cancel(){}, pause(){}, resume(){}, addEventListener(){}}, configurable:true}); window.SpeechSynthesisUtterance = function(t){ this.text = t; }; } catch (e) { console.log('mockfail', e.message); }
     });
     await p.goto(U); await p.waitForTimeout(1200); await noTour(p); return p; };
@@ -125,6 +125,8 @@ const { chromium } = require(process.env.PW || '/opt/node-tools/node_modules/pla
   ok('Portuguese lesson with English meanings', /check/i.test(await p.$eval('.lg-cards', e => e.textContent)) && await p.$$eval('.lg-card .lg-big[lang=pt]', c => c.length) >= 12);
   await p.evaluate(() => window.__said = []); await p.click('.lg-card [data-act=lgSay]'); await p.waitForTimeout(50);
   ok('Brazilian voice asked for', (await p.evaluate(() => window.__said[0].lang)) === 'pt-BR' || /^pt/.test(await p.evaluate(() => window.__said[0].lang)));
+  await p.evaluate(() => { const V = speechSynthesis.getVoices(); V.splice(V.findIndex(v => v.lang === 'pt-BR'), 1); window.__said = []; }); await p.click('.lg-card [data-act=lgSay]'); await p.waitForTimeout(80);
+  ok('no voice for the language: says so instead of staying silent', !(await p.evaluate(() => window.__said.length)) && /no voice for this language/.test(await p.evaluate(() => document.body.textContent)));
   const badPt = await p.evaluate(async () => { let bad = []; for (const id of ['pt', 'de', 'zh', 'ar', 'ko', 'ja']) { const d = await __lg.lgLoad(id);
     for (let r = 0; r < 20; r++) d.units.forEach(u => u.lessons.forEach(l => __lg.lgMake(d, {id}, 'lesson', l).forEach(q => { if (q.choices && (q.choices.length !== 4 || new Set(q.choices.map(c => c.t)).size !== 4)) bad.push(id + ' ' + l.id + ':' + q.it.t); }))); }
     return [...new Set(bad)].slice(0, 10); });

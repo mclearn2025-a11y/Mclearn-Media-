@@ -1,3 +1,4 @@
+window.PX_NOCLIP = 1; /* real clips keep their own time, so movies use the other pictures */
 /* Runs inside the app page: draws the classroom, then holds every animation at an exact time. */
 window.FILM_HI = "Hi! I'm Ms. Joy. Welcome to McLearn Media."; window.FILM_BYE = 'Great work today! Now you try one on your own. See you next time!';
 window.filmSeg = (F, i, k, first, say) => {

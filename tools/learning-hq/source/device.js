@@ -109,14 +109,14 @@ function syncNativeSound(){
   if(!soundOn())document.querySelectorAll('.yt iframe').forEach(frame=>{const w=frame.closest('.yt');if(w&&w.dataset.hqPlayerFallback){w.innerHTML=w.dataset.hqPlayerFallback;delete w.dataset.hqPlayerFallback;}else frame.remove();});
 }
 function cancelVoiceQuiz(){if(typeof VQ!=='undefined'&&(VQ.on||VQ.rec)){VQ.on=false;VQ.gen++;if(VQ.rec)try{VQ.rec.abort();}catch(_){}const b=document.querySelector('[data-act=vqStop]');if(b){b.dataset.act='vqGo';b.textContent='Resume voice';}}}
-function startVoiceChannel(){if(typeof voiceStudio!=='undefined')voiceStudio.stopCapture();if(typeof window.stopLessonMedia==='function')window.stopLessonMedia();if(SPK.on)speakStop();if(typeof RRS!=='undefined'&&RRS.speaking)rrStop();if(typeof QV!=='undefined'&&QV.on)qvStop();cancelVoiceQuiz();hushVoice();VREC.clips=null;document.querySelectorAll('audio,video').forEach(el=>{if(!el.paused)el.pause();});}
+function startVoiceChannel(){if(typeof voiceStudio!=='undefined')voiceStudio.stopCapture();if(typeof window.stopLessonMedia==='function')window.stopLessonMedia();if(SPK.on)speakStop();if(typeof RRS!=='undefined'&&RRS.speaking)rrStop();if(typeof QV!=='undefined'&&QV.on)qvStop();cancelVoiceQuiz();hushVoice();VREC.clips=null;document.querySelectorAll('audio,video:not([data-clip])').forEach(el=>{if(!el.paused)el.pause();});}
 function setSound(on){
   S.soundEnabled=on===true;if(!soundOn())soundEpoch++;save();
   if(!soundOn()){if(SPK.on)speakStop();if(typeof RRS!=='undefined'&&RRS.speaking)rrStop();if(typeof QV!=='undefined'&&QV.on)qvStop();cancelVoiceQuiz();hushVoice();}
   if(typeof window.syncLessonSound==='function')window.syncLessonSound();
   syncNativeSound();syncSoundUI();if(typeof syncIntro==='function')syncIntro();
 }
-document.addEventListener('play',e=>{const m=e.target;if(!m||!['AUDIO','VIDEO'].includes(m.tagName))return;if(!soundOn()){if(!m.muted){m.dataset.hqSoundMuted='1';m.muted=true;}if(m.tagName==='AUDIO'){m.pause();requireSound();}}else{if(typeof voiceStudio!=='undefined')voiceStudio.stopCapture();if(typeof window.stopLessonMedia==='function')window.stopLessonMedia();if(SPK.on)speakStop();if(typeof RRS!=='undefined'&&RRS.speaking)rrStop();cancelVoiceQuiz();hushVoice();}},true);
+document.addEventListener('play',e=>{const m=e.target;if(!m||!['AUDIO','VIDEO'].includes(m.tagName)||m.dataset.clip!=null)return;if(!soundOn()){if(!m.muted){m.dataset.hqSoundMuted='1';m.muted=true;}if(m.tagName==='AUDIO'){m.pause();requireSound();}}else{if(typeof voiceStudio!=='undefined')voiceStudio.stopCapture();if(typeof window.stopLessonMedia==='function')window.stopLessonMedia();if(SPK.on)speakStop();if(typeof RRS!=='undefined'&&RRS.speaking)rrStop();cancelVoiceQuiz();hushVoice();}},true);
 document.addEventListener('volumechange',e=>{const m=e.target;if(!soundOn()&&m&&['AUDIO','VIDEO'].includes(m.tagName)&&!m.muted){m.dataset.hqSoundMuted='1';m.muted=true;}},true);
 const sentences = t => (String(t).replace(/\s+/g, ' ').trim().match(/\S.*?(?:[.!?;:]+["')\]”’]*(?=\s|$)|$)\s*/g) || [])
   .reduce((out, s) => { const last = out[out.length - 1]; if (last && (last + s).length < 220) out[out.length - 1] = last + s; else out.push(s); return out; }, []);

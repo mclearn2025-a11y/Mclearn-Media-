@@ -1,0 +1,35 @@
+# Official pages that match a K-12 skill. One line each: skills | page title | who runs it | address
+# Rule: only U.S. government science, history and data agencies, and only pages a person has opened or found in a live search.
+# The weekly GitHub link check reports any that stop working.
+s1_sky s6_space | What are the Moon's phases? | NASA | https://spaceplace.nasa.gov/moon-phases/en/
+sk_sun s5_sky | All about the Sun | NASA | https://spaceplace.nasa.gov/all-about-the-sun/en/
+s6_space s5_sky | Lunar and solar eclipses | NASA | https://spaceplace.nasa.gov/eclipses/en/
+s1_seasons s12_es_orbits | Why do we have seasons? | NOAA | https://www.noaa.gov/education/resource-collections/climate/changing-seasons
+s3_climate s6_climate | A guide to climate change for kids | NASA | https://science.nasa.gov/kids/earth/a-guide-to-climate-change/
+s6_climate s12_es_climate | What is climate change? | NASA | https://science.nasa.gov/climate-change/what-is-climate-change/
+sk_weather s6_weather | Free weather activities and posters | NOAA | https://www.noaa.gov/education/resource-collections/printable/weather-atmosphere
+s6_water s2_water s5_spheres | The water cycle | NOAA | https://www.noaa.gov/education/resource-collections/freshwater/water-cycle
+s2_water s6_water | Water Science School | USGS | https://www.usgs.gov/water-science-school
+s6_plates s12_es_earth | Plate tectonics lessons | USGS | https://www.usgs.gov/educational-resources/plate-tectonics
+s2_land s4_erosion | Moving rocks: weathering and erosion | National Park Service | https://home.nps.gov/teachers/classrooms/moving-rocks.htm
+s4_erosion s4_rocks | How Earth's features change | National Park Service | https://www.nps.gov/teachers/classrooms/physical-features-of-the-earth.htm
+s4_rocks | Exploring geology at the Grand Canyon | National Park Service | https://home.nps.gov/teachers/classrooms/on-demand-grand-canyon-geology-distance-learning.htm
+s5_food s7_eco s9_bio_eco | Ocean food webs | NOAA | https://www.noaa.gov/education/resource-collections/marine-life/aquatic-food-webs
+s4_energy s8_energy s11_ph_energy | Energy basics | U.S. Energy Information Administration | https://www.eia.gov/kids/what-is-energy/energy-basics.php
+s4_resources s12_es_resources o4_resources | Where energy comes from | U.S. Energy Information Administration | https://www.eia.gov/kids/energy-sources/
+s11_ph_elec | Electricity basics | U.S. Energy Information Administration | https://www.eia.gov/kids/energy-sources/electricity/
+s8_waves s11_ph_waves s4_waves | The electromagnetic spectrum | NASA | https://science.nasa.gov/ems/
+s7_cells s9_bio_cells | Inside the Cell (free booklet) | National Institutes of Health | https://publications.nigms.nih.gov/insidethecell
+s7_genes s9_bio_dna s9_bio_genetics | What is DNA? | National Human Genome Research Institute | https://www.genome.gov/about-genomics/fact-sheets/Deoxyribonucleic-Acid-Fact-Sheet
+s7_genes s9_bio_genetics | Chromosomes | National Human Genome Research Institute | https://www.genome.gov/genetics-glossary/Chromosome
+o3_branches o11_principles o11_exec | The three branches of government | USA.gov | https://www.usa.gov/branches-of-government
+o3_branches | The role of the House, for grade school | U.S. House of Representatives | https://history.house.gov/Education/Kids/Role-of-House-Elementary/
+o11_congress | How a bill becomes a law | U.S. House of Representatives | https://www.house.gov/the-house-explained/the-legislative-process
+o5_constitution o8_founding o11_principles | The Constitution, with the full text | National Archives | https://www.archives.gov/founding-docs/constitution
+o4_revolution o8_founding | The Declaration of Independence | National Archives | https://www.archives.gov/founding-docs/declaration
+o5_rights o11_rights | The Bill of Rights | National Archives | https://www.archives.gov/milestone-documents/bill-of-rights
+o5_civilwar o8_civilwar | The Emancipation Proclamation | National Archives | https://www.archives.gov/milestone-documents/emancipation-proclamation
+o8_recon o5_civilwar | The 13th Amendment | National Archives | https://www.archives.gov/milestone-documents/13th-amendment
+o5_west o10_civilrights o10_wars o10_power o8_jackson o10_coldwar | Milestone documents of American history | National Archives | https://www.archives.gov/milestone-documents/list
+o12_macro | Economic words explained for students | U.S. Bureau of Labor Statistics | https://www.bls.gov/k12/students/glossary/home.htm
+o12_money o3_econ | Money words explained | Consumer Financial Protection Bureau | https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/glossary/

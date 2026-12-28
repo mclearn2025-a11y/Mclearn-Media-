@@ -1,0 +1,57 @@
+# Makes the movie version (MP4 with captions) of the K-12 video classes, for any grade.
+# Start it by hand: Actions > Make lesson movies > Run workflow, then pick a grade. Movies are kept in the "movies-v1" release,
+# not in the code. When a grade is done, the site publishes itself again and the movies show inside their lessons.
+name: Make lesson movies
+on:
+  workflow_dispatch:
+    inputs:
+      grade:
+        description: Grade
+        type: choice
+        options: ['K', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12']
+        default: 'K'
+concurrency: { group: 'movies-${{ inputs.grade }}', cancel-in-progress: false }
+env: { GH_TOKEN: '${{ github.token }}', GRADE: '${{ inputs.grade }}' }
+jobs:
+  setup:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    steps:
+      - run: gh release view movies-v1 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1 || gh release create movies-v1 --repo "$GITHUB_REPOSITORY" --latest=false --title 'McLearn lesson movies' --notes 'Movie versions of the K-12 video classes, made by the "Make lesson movies" action.'
+  make:
+    needs: setup
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    permissions: { contents: write }
+    strategy: { fail-fast: false, matrix: { sub: [math, ela, spell, sci, soc] } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: Get the recorded voice
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          mkdir -p voice out; cp tools/learning-hq/film/lines/extra.* voice/
+          S="k12-$(echo "$GRADE" | tr A-Z a-z)-${{ matrix.sub }}"
+          gh release download voice-v1 --pattern "$S.zip" --dir . || { echo "::warning::No recorded voice for $S, so no movies"; exit 0; }
+          python3 -m zipfile -e "$S.zip" voice; echo "HAVE=1" >> "$GITHUB_ENV"
+      - name: Draw the movies
+        if: env.HAVE == '1'
+        run: |
+          npm install --no-save --prefix /tmp/pw playwright-core@1 >/dev/null
+          (cd learn && python3 -m http.server 8799 >/dev/null 2>&1 &); sleep 2
+          for s in 0 1 2 3; do PW=/tmp/pw/node_modules/playwright-core node tools/learning-hq/film/film.js voice out --courses "$GRADE-${{ matrix.sub }}" --shard $s --shards 4 & P="$P $!"; done
+          for p in $P; do wait $p; done
+          python3 tools/learning-hq/film/movies.py pack out "movies-$GRADE-${{ matrix.sub }}.zip"
+      - name: Keep them in the movies-v1 release
+        if: env.HAVE == '1'
+        run: for n in 1 2 3; do gh release upload movies-v1 "movies-$GRADE-${{ matrix.sub }}.zip" --clobber && exit 0; sleep 15; done; exit 1
+  publish:
+    needs: make
+    if: always() && needs.make.result != 'cancelled' && needs.make.result != 'skipped'
+    runs-on: ubuntu-latest
+    permissions: { actions: write }
+    steps: [{ run: 'gh workflow run deploy-cloudflare.yml --ref main --repo "$GITHUB_REPOSITORY"' }]

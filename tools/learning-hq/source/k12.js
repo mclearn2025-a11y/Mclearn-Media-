@@ -140,13 +140,13 @@ V.k12 = () => {
   <header class="pagehead"><h1 tabindex="-1">${ico('k12')} K-12 Practice</h1>
     <p class="lead muted">Math and reading practice for every grade, kindergarten to grade 12. Pick a grade, pick a skill, and practice with hints, pictures and read-aloud. Earn stars, master every skill, and finish the course for a certificate of completion.</p></header>
   <section class="band">${k12WhoBar()}</section>
+  ${typeof kpHub === 'function' ? kpHub() : ''}
   <section class="band" aria-labelledby="k12g"><h2 id="k12g" class="h3">${nm ? `Which grade is ${esc(nm)} in?` : 'Choose a grade'}</h2>
     <div class="k12-bands">${K12_BANDS.map(([label, gs]) => `<div class="k12-band"><span class="small muted">${label}</span><div class="k12-grades" role="radiogroup" aria-label="${label}">${gs.map(x => `<button class="k12-grade${x === g ? ' on' : ''}" role="radio" aria-checked="${x === g}" data-act="k12Grade" data-g="${x}" aria-label="${k12GName(x)}"><b>${k12Short(x)}</b><small>${x === 'K' ? 'Kinder' : 'Grade'}</small></button>`).join('')}</div></div>`).join('')}</div>
     <p class="small muted">Practice any grade at any time: go back to review, or move ahead for a challenge.</p></section>
   ${g ? `<section class="band" aria-labelledby="k12c"><h2 id="k12c" class="h3">${esc(k12GName(g))} courses</h2><div class="k12-courses">${k12Subs(g).map(sub => k12CourseCard(g, sub)).join('')}</div>
     </section>
-  <section class="band" aria-labelledby="k12gm"><div class="row" style="justify-content:space-between"><h2 id="k12gm" class="h3">🎮 Learning games for ${esc(k12GName(g))}</h2><a class="small" href="#k12games">All games</a></div>${typeof k12GamesBand === 'function' ? k12GamesBand(g) : ''}
-    <p class="small muted k12-soon">Coming next: spelling practice, science (NGSS) and social studies for every grade.</p></section>` : ''}
+  <section class="band" aria-labelledby="k12gm"><div class="row" style="justify-content:space-between"><h2 id="k12gm" class="h3">🎮 Learning games for ${esc(k12GName(g))}</h2><a class="small" href="#k12games">All games</a></div>${typeof k12GamesBand === 'function' ? k12GamesBand(g) : ''}</section>` : ''}
   ${started.length ? `<section class="band" aria-labelledby="k12o"><h2 id="k12o" class="h3">Other courses ${nm ? esc(nm) + ' has' : 'you have'} started</h2><div class="k12-courses">${started.map(([x, sub]) => k12CourseCard(x, sub)).join('')}</div></section>` : ''}
   <section class="band k12-parent" aria-labelledby="k12pv"><h2 id="k12pv" class="h3">For parents and teachers</h2>
     ${k12ParentTable()}
@@ -200,6 +200,7 @@ function k12SkillView(c, sk){
   ${typeof k12VidBand === 'function' ? k12VidBand(c, sk) : ''}
   ${mhLearn(sk) || `<section class="band k12-learn" aria-labelledby="k12l"><div class="row" style="justify-content:space-between"><h2 id="k12l" class="h3">Learn it</h2><button class="btn sm quiet" data-act="k12Read" data-t="${esc(k12ReadText(sk))}">${ico('speaker')} Read aloud</button></div>
     <p class="k12-big">${k12Html(sk.learn)}</p>${sk.ex ? `<div class="k12-ex"><b>Example</b><p>${k12Html(sk.ex)}</p></div>` : ''}${sk.act ? `<div class="k12-act"><b>🧪 Try it at home</b><p>${k12Html(sk.act)}</p><p class="tiny muted">Do hands-on activities with an adult nearby. Never taste, heat or mix things unless an adult says it is safe.</p></div>` : ''}</section>`}
+  ${typeof kpSkill === 'function' ? kpSkill(c, sk) : ''}
   <section class="band"><div class="row k12-go"><button class="btn st-big" data-act="k12Start" data-k="${esc(key)}">${ico('play')}<span>${r ? 'Practice again' : 'Start practice'}</span></button>
     ${r ? `<span class="small muted">Best ${r.best}% · ${r.tries} set${r.tries === 1 ? '' : 's'} done ${k12Stars(r.stars)}</span>` : `<span class="small muted">${sk.read ? 'Read a short passage and answer the questions' : '10 questions'}. Use a hint any time.</span>`}</div></section>
   <nav class="row k12-pn noprint" aria-label="Other skills">${i > 0 ? `<a class="btn quiet sm" href="#k12/${c.cid}/${list[i - 1].id}">← ${esc(list[i - 1].t)}</a>` : ''}${i < list.length - 1 ? `<a class="btn quiet sm" href="#k12/${c.cid}/${list[i + 1].id}">${esc(list[i + 1].t)} →</a>` : ''}</nav>
@@ -287,6 +288,7 @@ function k12Finish(){
   const was = r.best >= 80;
   P.sk[key] = {best:Math.max(r.best, p), stars:Math.max(r.stars, stars), tries:r.tries + 1, last:p, date:new Date().toISOString()};
   T.result = {p, sc, n, stars, newMaster:!was && p >= 80};
+  if (typeof kpSet === 'function') kpSet(T);
   const st = k12CourseStat(c.g, c.sub, w);
   if (st.m === st.n && !P.done[T.cid]) { P.done[T.cid] = new Date().toISOString(); T.result.cert = true;
     log(`Earned a McLearn Media certificate of completion: ${k12CName(c.g, c.sub)}${k12WhoName(w) ? ' (' + k12WhoName(w) + ')' : ''}`); }
@@ -344,5 +346,6 @@ if (/[?&]k12test\b/.test(location.search)) {
   Object.keys(T).forEach(k => { window[k] = T[k]; });
   Object.defineProperty(window, 'K12S', {get:() => K12S, set:v => { K12S = v; }, configurable:true});
   Object.defineProperty(window, 'S', {get:() => S, configurable:true});
+  window.__kpq = () => KPQ;
   window.__k12hook = true;
 }

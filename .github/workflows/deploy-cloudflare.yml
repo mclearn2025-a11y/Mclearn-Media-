@@ -54,6 +54,13 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: bash tools/learning-hq/voice/fetch.sh public/learn/voice
+      - name: Add the lesson movies (the site still publishes without them)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p /tmp/movies; gh release download movies-v1 --pattern 'movies-*.zip' --dir /tmp/movies || echo 'No lesson movies yet'
+          python3 -I tools/learning-hq/film/movies.py unpack /tmp/movies public/learn/movies
       - name: Pre-flight check
         run: |
           for f in index.html arena/index.html listen.html legal.html 404.html _headers _redirects; do

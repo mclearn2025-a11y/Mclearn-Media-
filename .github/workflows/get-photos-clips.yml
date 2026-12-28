@@ -1,0 +1,37 @@
+# Brings real photos and short video clips from Wikimedia Commons into the learning app.
+# Start it by hand: Actions > Get photos and clips > Run workflow. It never publishes. It puts the result on a branch
+# named "photos-and-clips" with a contact sheet, so a person can look before anything goes live.
+name: Get photos and clips
+on: { workflow_dispatch: {} }
+concurrency: { group: photos-and-clips, cancel-in-progress: false }
+jobs:
+  get:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    permissions: { contents: write }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg imagemagick && pip install -q pillow
+      - name: Get the files and check every license
+        run: |
+          set -o pipefail
+          python3 tools/learning-hq/pics/fetch_media.py | tee log.txt
+          { echo '### Photos and clips'; echo '```'; cat log.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Rebuild the app and check it
+        run: |
+          python3 tools/learning-hq/pics/build.py
+          cd tools/learning-hq/source && python3 plain_build.py && rm -f ../../../learn/app-*.js && python3 -I buildpage.py ../../../learn/index.html && cd ../../..
+          python3 -I tools/learning-hq/tests/check_build.py
+      - name: Make a contact sheet to look at
+        run: montage -label '%t' learn/pics/photo/*.jpg $(ls learn/clips/*.jpg 2>/dev/null) -geometry 180x180+6+6 -tile 8x contact-sheet.jpg
+      - uses: actions/upload-artifact@v4
+        with: { name: contact-sheet, path: contact-sheet.jpg }
+      - name: Save to the photos-and-clips branch
+        run: |
+          rm -f contact-sheet.jpg log.txt; git config user.name 'github-actions[bot]'; git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git checkout -B photos-and-clips; git add learn tools
+          git commit -qm 'Real photos and video clips from Wikimedia Commons (licenses checked, credits added)' && git push -f origin photos-and-clips

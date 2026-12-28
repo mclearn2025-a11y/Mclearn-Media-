@@ -10,7 +10,7 @@ URL = re.compile(r'https://[^\s"\'<>`\]\\…]+')
 links = set()
 for f in glob.glob(os.path.join(ROOT, 'learn', 'courses', '*.json')):
     links |= set(URL.findall(json.dumps(json.load(open(f, encoding='utf-8')), ensure_ascii=False)))
-for f in glob.glob(os.path.join(ROOT, 'tools', 'learning-hq', 'source', '*.js')):
+for f in glob.glob(os.path.join(ROOT, 'tools', 'learning-hq', 'source', '*.js')) + [os.path.join(ROOT, 'tools', 'learning-hq', 'source', 'trusted.txt')]:
     links |= set(URL.findall(open(f, encoding='utf-8').read()))
 skip = ('${', 'example.com', 'fonts.g', 'cdn.', 'api.', 'accounts.', 'claude.ai/new?q', 'perplexity.ai/search?q', 'chatgpt.com/?q', 'google.com/search?q', 'workers.dev')
 # ftc.gov answers 404 to automated checkers (GitHub runners) even for live pages, so it is checked by hand.

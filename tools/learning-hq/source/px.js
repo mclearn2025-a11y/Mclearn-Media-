@@ -22,6 +22,8 @@ const pxPivot = h => { const m = /<svg class="px[^>]*? x="([-\d.]+)" y="([-\d.]+
 function pxSet(e, name){
   const p = pxOf(e); if (!p) return e; const [m, n, , d, ph] = p, L = [];
   if (ph) L.push(['Photo', `<img src="${PX_BASE}photo/${ph}.jpg" alt="" decoding="async">`]);
+  const cl = typeof PX_CLIPS === 'object' && PX_CLIPS.emoji[e] || PX_CLIPS.emoji[e.replace(/\uFE0F/g, '')], still = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (cl && !window.PX_NOCLIP) L.push(['Real video', `<video data-clip muted loop playsinline ${still ? 'controls preload="none"' : 'autoplay'} poster="${PX_BASE}../clips/${cl}.jpg" src="${PX_BASE}../clips/${cl}.mp4"></video>`]);
   if (d) L.push(['3-D model', px(e, '3')]); if (m) L.push([n > 1 ? 'Moving' : 'Picture', px(e, 'm')]);
   return `<span class="px-set" role="img" aria-label="${name ? String(name).replace(/["<>&]/g, '') : 'Picture'}, shown ${L.length} way${L.length > 1 ? 's' : ''}">${L.map(x => `<span class="px-tile">${x[1]}<span class="px-lab">${x[0]}</span></span>`).join('')}</span>`;
 }
@@ -36,7 +38,8 @@ const PX_CSS = `.px{width:1.24em;height:1.24em;vertical-align:-.27em;overflow:hi
 .px-tile{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;background:#fffdf7;border:3px solid #14304a;border-radius:14px;padding:6px 6px 4px;box-sizing:border-box;flex:0 1 168px;min-width:0;color:#14304a}
 .k12v-stage:has(.px-set){aspect-ratio:auto;max-height:none;height:auto;min-height:200px}.k12v-emo:has(.px-set){animation:none}.k12v-stage:has(.px-set) .k12v-bigplay{top:auto;bottom:8px}
 @media(max-width:560px){.k12-pic .k12-gap{display:block;width:auto;height:6px}}
-.px-tile .px{width:100%;height:auto;aspect-ratio:1}.px-tile img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px;display:block}.px-lab{font-size:clamp(.68rem,2.6vw,.8rem);line-height:1.15;min-height:1.15em;font-weight:700;margin-top:3px}
+.px-tile .px{width:100%;height:auto;aspect-ratio:1}.px-set:has(.px-tile:nth-child(4)){flex-wrap:wrap}.px-set:has(.px-tile:nth-child(4)) .px-tile{flex-basis:clamp(84px,22%,150px)}@media(max-width:560px){.px-set:has(.px-tile:nth-child(4)) .px-tile{flex-basis:38%}}
+.px-tile img,.px-tile video{width:100%;aspect-ratio:1;object-fit:cover;border-radius:8px;display:block}.px-lab{font-size:clamp(.68rem,2.6vw,.8rem);line-height:1.15;min-height:1.15em;font-weight:700;margin-top:3px}
 @media (prefers-reduced-motion:reduce){.px .px-r,.px .px-c{animation:none!important}}@media print{.px .px-r,.px .px-c{animation:none!important}}`;
 /* Changes emoji in page text into pictures as the page is drawn. Lesson areas get moving ones, menus get small still ones. */
 const PX_NO = 'svg,script,style,textarea,input,select,option,title,noscript,code,pre,[contenteditable],[data-nopx],.pxw,.px-set';
