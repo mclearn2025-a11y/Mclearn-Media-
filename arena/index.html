@@ -14886,7 +14886,7 @@ function mount() {
 function onView(v) {
   if (v === T.view) return; T.view = v; close(); hookChat();
   document.getElementById('tt-rail').classList.toggle('on', v !== 'lobby');
-  if (v !== 'lobby' && !T.off && !live() && Math.random() < .5) { const who = rival(v), c = fam().CAST && fam().CAST[who]; setTimeout(() => say(who, c ? pick(c.fresh || ['Pull up a chair.']).replace(/[“”]/g, '') : 'Pull up a chair.', true), 1400); }
+  if (v !== 'lobby' && !T.off && !live() && Math.random() < .5) { const who = rival(v), c = fam().CAST && fam().CAST[who]; setTimeout(() => { if (T.view !== v || Date.now() - T.lastSay < 9000) return; say(who, c ? pick(c.fresh || ['Pull up a chair.']).replace(/[“”]/g, '') : 'Pull up a chair.', true); }, 1400); }
 }
 new MutationObserver(() => { try { onView(document.body.dataset.view || 'lobby'); } catch (e) { /* never block navigation */ } }).observe(document.body, { attributes: true, attributeFilter: ['data-view'] });
 mount(); hookChat(); T.view = ''; onView(document.body.dataset.view || 'lobby');

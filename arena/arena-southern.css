@@ -45,3 +45,9 @@ body:not(.in-game) .topbar{background:#102123f5;border-bottom:1px solid #5f4935}
 @media (max-width:360px){#view-lobby .v8-rooms{grid-template-columns:1fr}#view-lobby .v8-room{min-height:75px}.southern-route{gap:3px}.southern-route button{min-height:42px;font-size:11px}}
 @media (prefers-reduced-motion:reduce){#view-lobby .v8-room{transition:none}#view-lobby .v8-room:hover{transform:none}}
 @media (forced-colors:active){.southern-welcome,.southern-route button,#view-lobby .v8-room{border:2px solid ButtonText}.southern-route .current{border:3px solid Highlight}.southern-route button:not(:disabled){border:2px solid Highlight}}
+
+/* Claude QA (Order 002): keep the full McLEARN ARENA wordmark visible on phones (two short lines) */
+@media (max-width:440px){.wm{flex:0 0 auto}.wm .title{white-space:normal;line-height:1.08;font-size:12.5px;letter-spacing:.08em;max-width:72px}}
+@media (max-width:360px){.wm .title{font-size:11px;letter-spacing:.05em;max-width:62px}}
+@media (max-width:440px){header.topbar .brand{flex:0 0 auto}}
+@media (max-width:380px){#pc-chip > span:not(.lvl){display:none}#pc-chip{padding-right:6px}}

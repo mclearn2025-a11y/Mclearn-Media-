@@ -22,6 +22,8 @@ Status: development branch only. Production release on HOLD pending owner approv
 4. .github/workflows/preview-arena.yml (new) — develop/arena-* branches: syntax, logic and real-Chrome smoke tests, then a Cloudflare Pages PREVIEW deploy (branch alias). Never production.
 5. .github/workflows/deploy-cloudflare.yml — production pre-flight no longer requires the text "34 games"; it checks the hub and the V8/V9 files instead. No other production logic changed.
 6. .assetsignore — tests/ is never published.
+7. arena/index.html — Table Talk greeting (v7.2 code) no longer stacks when a player hops between tables quickly: it fires only if the player is still at that table and nobody spoke in the last 9 s. Verified: 1 bubble after rapid hopping (was 3).
+8. arena/arena-southern.css — full "McLEARN ARENA" wordmark on phones (two short lines; was cut to "McLEAR"); the player chip shows only the level number under 380 px. Verified at 320/360/390/430 px: not clipped, no overlap, no sideways scroll.
 
 ## Tests actually run (Claude session, headless Google Chrome, local server)
 | Test | Result |
@@ -37,6 +39,7 @@ Status: development branch only. Production release on HOLD pending owner approv
 | Tap targets in the three Originals | game-bar buttons Lobby 39x31 and Rules/Games 38x44 px are under 44 px (shared, pre-existing) |
 
 ## Not tested / pending (honest limits)
+- Header version tag still reads v7.0.
 - Real phones (iOS Safari, VoiceOver, Android TalkBack), PWA install prompt, app update and rollback on a real device.
 - Full playthrough of every legacy game to its end (only open/no-error regression for all 47 here; earlier sessions' per-game suites are not in this repo).
 - Contrast measurement (WCAG AA) of the new Southern palette; screen-reader announcement of round results.
@@ -48,4 +51,5 @@ Status: development branch only. Production release on HOLD pending owner approv
 2. Card games overflow sideways at 390 px during the deal (Spades, Pluck) — pre-existing; fix by clamping the hand fan width.
 3. Game-bar buttons under 44 px on phones — raise to 44 px minimum.
 4. "Exit to setup" uses a browser confirm() dialog — replace with an in-page confirm for consistency and screen readers.
-5. Contact footer in the ZIP's order documents lists 601-732-5049; the owner's correct business number is 601-808-9559.
+5. Lobby artwork (arena-v8-art*.webp) shows realistic people; its source and licence are not documented in the ZIP. Confirm provenance (generated vs stock, rights) before public release.
+6. Contact footer in the ZIP's order documents lists 601-732-5049; the owner's correct business number is 601-808-9559.
