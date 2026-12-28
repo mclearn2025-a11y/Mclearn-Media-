@@ -38,6 +38,8 @@ Status: development branch only. Production release on HOLD pending owner approv
 | Service worker: registers, offline reload works, a non-Arena cache (simulated Learning HQ) survives | pass |
 | Tap targets in the three Originals | game-bar buttons Lobby 39x31 and Rules/Games 38x44 px are under 44 px (shared, pre-existing) |
 
+## Order 003 (Showtime layer) — see SCORECARD.md and tests/arena/showtime.py, originals.cjs
+
 ## Not tested / pending (honest limits)
 - Header version tag still reads v7.0.
 - Real phones (iOS Safari, VoiceOver, Android TalkBack), PWA install prompt, app update and rollback on a real device.
