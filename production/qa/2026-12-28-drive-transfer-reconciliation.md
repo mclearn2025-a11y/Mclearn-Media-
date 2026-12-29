@@ -1,0 +1,3 @@
+# Order 021-C transfer reconciliation — 2026-12-28
+
+Drive folder 1A8mb2A4_ZuOBMPX3czEgRbdsdwCBX1I5 listing confirms two screening screenshots, two transition MP4s, two WAV beds and docs ZIP. Child folder 1BIawFvz7_aBMtvylOStR7K2DEEDE6PTC confirms eleven PNG character stills. All 13 newly reported image uploads are independently confirmed at metadata level; bytes and SHA-256 not yet checked. Screenshots reside in parent folder, not child. Four Chapter Two masters reported delivered in Claude chat; Drive filename search returned none. Gemini 021-G archive search returned none. Public release HOLD; no renders, overwrite or deployment. Business contact 601-808-9559. Prior branch tip f10c425389b743b85a58abc523dcb8623ad91132 was unchanged before this record.
