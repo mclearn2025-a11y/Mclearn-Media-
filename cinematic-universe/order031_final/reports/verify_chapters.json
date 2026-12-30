@@ -1,0 +1,641 @@
+[
+ {
+  "file": "MP_Ch1_Opening_24s_AFTER_dewhistled.mp4",
+  "bytes": 6587956,
+  "sha256": "87bbd65c3f5be94ea6a37dedad2f06a8463519dc1eee572b77a1cab5e260ccb3",
+  "duration_s": 24.0,
+  "video": {
+   "codec_name": "h264",
+   "profile": "High",
+   "width": 720,
+   "height": 1280,
+   "r_frame_rate": "30/1",
+   "nb_frames": "720"
+  },
+  "audio": {
+   "codec_name": "aac",
+   "profile": "LC",
+   "sample_rate": "48000",
+   "channels": 2,
+   "r_frame_rate": "0/0",
+   "nb_frames": "1126"
+  },
+  "decode_errors": 0,
+  "status": "PASS"
+ },
+ {
+  "file": "MP_Ch1_Opening_24s_AFTER_dewhistled_with_bed.mp4",
+  "bytes": 6589438,
+  "sha256": "b0ecbaba10ea5f8ff0ec0fe7101638fd880a3c9700b0cf6944b054e52851f63e",
+  "duration_s": 24.0,
+  "video": {
+   "codec_name": "h264",
+   "profile": "High",
+   "width": 720,
+   "height": 1280,
+   "r_frame_rate": "30/1",
+   "nb_frames": "720"
+  },
+  "audio": {
+   "codec_name": "aac",
+   "profile": "LC",
+   "sample_rate": "48000",
+   "channels": 2,
+   "r_frame_rate": "0/0",
+   "nb_frames": "1126"
+  },
+  "decode_errors": 0,
+  "status": "PASS"
+ },
+ {
+  "file": "MP_Ch1_Opening_24s_BEFORE_original.mp4",
+  "bytes": 6585093,
+  "sha256": "e77bfbbd6119bc3f6eef923543fcb7ea743f7cdb7220931f37bdc3769d45c473",
+  "duration_s": 24.0,
+  "video": {
+   "codec_name": "h264",
+   "profile": "High",
+   "width": 720,
+   "height": 1280,
+   "r_frame_rate": "30/1",
+   "nb_frames": "720"
+  },
+  "audio": {
+   "codec_name": "aac",
+   "profile": "LC",
+   "sample_rate": "48000",
+   "channels": 2,
+   "r_frame_rate": "0/0",
+   "nb_frames": "1126"
+  },
+  "decode_errors": 0,
+  "status": "PASS"
+ },
+ {
+  "file": "MP_Ch2_Who_Am_I_16x9_iPhone_720p.mp4",
+  "bytes": 39195101,
+  "sha256": "286596fbe259c2a3034e77d0678508a3772620e1a8ec7d473dee381ae09817ba",
+  "duration_s": 199.018,
+  "video": {
+   "codec_name": "h264",
+   "profile": "High",
+   "width": 1280,
+   "height": 720,
+   "r_frame_rate": "30/1",
+   "nb_frames": "5970"
+  },
+  "audio": {
+   "codec_name": "aac",
+   "profile": "LC",
+   "sample_rate": "48000",
+   "channels": 2,
+   "r_frame_rate": "0/0",
+   "nb_frames": "9330"
+  },
+  "decode_errors": 0,
+  "status": "PASS"
+ },
+ {
+  "file": "MP_Ch2_Who_Am_I_9x16_iPhone_720x1280.mp4",
+  "bytes": 30964702,
+  "sha256": "572c96973d12c741f3fd11cc3bd57097df17166331e19f874add54edb44d3ba7",
+  "duration_s": 199.018,
+  "video": {
+   "codec_name": "h264",
+   "profile": "High",
+   "width": 720,
+   "height": 1280,
+   "r_frame_rate": "30/1",
+   "nb_frames": "5970"
+  },
+  "audio": {
+   "codec_name": "aac",
+   "profile": "LC",
+   "sample_rate": "48000",
+   "channels": 2,
+   "r_frame_rate": "0/0",
+   "nb_frames": "9330"
+  },
+  "decode_errors": 0,
+  "status": "PASS"
+ },
+ {
+  "file": "MP_Ch2_Who_Am_I_Lyric_16x9_v2.mp4",
+  "bytes": 343489102,
+  "sha256": "4766137736cf941a520da6cba7980e7a9885d64ec4bac10daf931d8cf666e263",
+  "duration_s": 199.0,
+  "video": {
+   "codec_name": "h264",
+   "profile": "High",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "30/1",
+   "nb_frames": "5970"
+  },
+  "audio": {
+   "codec_name": "aac",
+   "profile": "LC",
+   "sample_rate": "48000",
+   "channels": 2,
+   "r_frame_rate": "0/0",
+   "nb_frames": "9330"
+  },
+  "decode_errors": 0,
+  "status": "PASS"
+ },
+ {
+  "file": "MP_Ch2_Who_Am_I_Lyric_9x16_v2.mp4",
+  "bytes": 110610809,
+  "sha256": "b540cda8034661e3b56158283ba2b5373be733d4341cc8bd2a3736360286424a",
+  "duration_s": 199.0,
+  "video": {
+   "codec_name": "h264",
+   "profile": "High",
+   "width": 1080,
+   "height": 1920,
+   "r_frame_rate": "30/1",
+   "nb_frames": "5970"
+  },
+  "audio": {
+   "codec_name": "aac",
+   "profile": "LC",
+   "sample_rate": "48000",
+   "channels": 2,
+   "r_frame_rate": "0/0",
+   "nb_frames": "9330"
+  },
+  "decode_errors": 0,
+  "status": "PASS"
+ },
+ {
+  "file": "MP_Ch2_to_Ch3_Transition_16x9.mp4",
+  "bytes": 1093329,
+  "sha256": "506891ecfa1e392f5b6c242f738b4b3c34fb73c04e80598932bb257b11d0ca1a",
+  "duration_s": 14.0,
+  "video": {
+   "codec_name": "h264",
+   "profile": "High",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "30/1",
+   "nb_frames": "420"
+  },
+  "audio": {
+   "codec_name": "aac",
+   "profile": "LC",
+   "sample_rate": "48000",
+   "channels": 2,
+   "r_frame_rate": "0/0",
+   "nb_frames": "658"
+  },
+  "decode_errors": 0,
+  "status": "PASS"
+ },
+ {
+  "file": "MP_Ch2_to_Ch3_Transition_9x16.mp4",
+  "bytes": 1049381,
+  "sha256": "8ed2e81759ffdd545f24c343d57815c7a4d2397c2c3b963b9d954baefb7d4863",
+  "duration_s": 14.0,
+  "video": {
+   "codec_name": "h264",
+   "profile": "High",
+   "width": 1080,
+   "height": 1920,
+   "r_frame_rate": "30/1",
+   "nb_frames": "420"
+  },
+  "audio": {
+   "codec_name": "aac",
+   "profile": "LC",
+   "sample_rate": "48000",
+   "channels": 2,
+   "r_frame_rate": "0/0",
+   "nb_frames": "658"
+  },
+  "decode_errors": 0,
+  "status": "PASS"
+ },
+ {
+  "file": "MP_Ch3_I_Cant_Tell_16x9_mobile_720p.mp4",
+  "bytes": 20440112,
+  "sha256": "9f735a057f71f28c52534494b933d3145c06234a3cf50e7f82541236e87a316d",
+  "duration_s": 243.776,
+  "video": {
+   "codec_name": "h264",
+   "profile": "High",
+   "width": 1280,
+   "height": 720,
+   "r_frame_rate": "30/1",
+   "nb_frames": "7313"
+  },
+  "audio": {
+   "codec_name": "aac",
+   "profile": "LC",
+   "sample_rate": "48000",
+   "channels": 2,
+   "r_frame_rate": "0/0",
+   "nb_frames": "11428"
+  },
+  "decode_errors": 0,
+  "sync_vs_master": [
+   {
+    "song_s": 20,
+    "offset_ms": 0,
+    "match": 0.839
+   },
+   {
+    "song_s": 80,
+    "offset_ms": 0,
+    "match": 0.791
+   },
+   {
+    "song_s": 140,
+    "offset_ms": 0,
+    "match": 0.89
+   },
+   {
+    "song_s": 190,
+    "offset_ms": 0,
+    "match": 0.688
+   }
+  ],
+  "sync_pass": true,
+  "status": "PASS"
+ },
+ {
+  "file": "MP_Ch3_I_Cant_Tell_71shot_CLEAN_16x9_1080p.mp4",
+  "bytes": 73597513,
+  "sha256": "9b1447e40b8dbc02b54e1e1455ebdf6c7e8ac03857aed6d91e86bf596107fd5e",
+  "duration_s": 243.767,
+  "video": {
+   "codec_name": "h264",
+   "profile": "Main",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "30/1",
+   "nb_frames": "7313"
+  },
+  "audio": {
+   "codec_name": "aac",
+   "profile": "LC",
+   "sample_rate": "48000",
+   "channels": 2,
+   "r_frame_rate": "0/0",
+   "nb_frames": "11428"
+  },
+  "decode_errors": 0,
+  "sync_vs_master": [
+   {
+    "song_s": 20,
+    "offset_ms": 0,
+    "match": 0.839
+   },
+   {
+    "song_s": 80,
+    "offset_ms": 0,
+    "match": 0.79
+   },
+   {
+    "song_s": 140,
+    "offset_ms": 0,
+    "match": 0.89
+   },
+   {
+    "song_s": 190,
+    "offset_ms": 0,
+    "match": 0.69
+   }
+  ],
+  "sync_pass": true,
+  "status": "PASS"
+ },
+ {
+  "file": "MP_Ch3_I_Cant_Tell_71shot_OFFICIAL_LYRICS_16x9_1080p.mp4",
+  "bytes": 76300999,
+  "sha256": "232760d7792e58b3db046dc663d50d5ba35031170dec696cc6db33e02fb4dfd5",
+  "duration_s": 243.767,
+  "video": {
+   "codec_name": "h264",
+   "profile": "Main",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "30/1",
+   "nb_frames": "7313"
+  },
+  "audio": {
+   "codec_name": "aac",
+   "profile": "LC",
+   "sample_rate": "48000",
+   "channels": 2,
+   "r_frame_rate": "0/0",
+   "nb_frames": "11428"
+  },
+  "decode_errors": 0,
+  "sync_vs_master": [
+   {
+    "song_s": 20,
+    "offset_ms": 0,
+    "match": 0.839
+   },
+   {
+    "song_s": 80,
+    "offset_ms": 0,
+    "match": 0.79
+   },
+   {
+    "song_s": 140,
+    "offset_ms": 0,
+    "match": 0.89
+   },
+   {
+    "song_s": 190,
+    "offset_ms": 0,
+    "match": 0.69
+   }
+  ],
+  "sync_pass": true,
+  "status": "PASS"
+ },
+ {
+  "file": "MP_Ch3_I_Cant_Tell_71shot_OFFICIAL_LYRICS_9x16_1080x1920_v3.mp4",
+  "bytes": 52616070,
+  "sha256": "152709908332663d5355a33b3815939ca282423c8a65667be18139dbc8e32e3f",
+  "duration_s": 243.767,
+  "video": {
+   "codec_name": "h264",
+   "profile": "High",
+   "width": 1080,
+   "height": 1920,
+   "r_frame_rate": "30/1",
+   "nb_frames": "7313"
+  },
+  "audio": {
+   "codec_name": "aac",
+   "profile": "LC",
+   "sample_rate": "48000",
+   "channels": 2,
+   "r_frame_rate": "0/0",
+   "nb_frames": "11428"
+  },
+  "decode_errors": 0,
+  "sync_vs_master": [
+   {
+    "song_s": 20,
+    "offset_ms": 0,
+    "match": 0.839
+   },
+   {
+    "song_s": 80,
+    "offset_ms": 0,
+    "match": 0.79
+   },
+   {
+    "song_s": 140,
+    "offset_ms": 0,
+    "match": 0.89
+   },
+   {
+    "song_s": 190,
+    "offset_ms": 0,
+    "match": 0.69
+   }
+  ],
+  "sync_pass": true,
+  "status": "PASS"
+ },
+ {
+  "file": "MP_Ch3_I_Cant_Tell_9x16_mobile_720x1280_v3.mp4",
+  "bytes": 17369793,
+  "sha256": "704f30ef980f6619366c5e1e93f019fce983678e38a1c723a7e1cd4aa546905c",
+  "duration_s": 243.776,
+  "video": {
+   "codec_name": "h264",
+   "profile": "High",
+   "width": 720,
+   "height": 1280,
+   "r_frame_rate": "30/1",
+   "nb_frames": "7313"
+  },
+  "audio": {
+   "codec_name": "aac",
+   "profile": "LC",
+   "sample_rate": "48000",
+   "channels": 2,
+   "r_frame_rate": "0/0",
+   "nb_frames": "11428"
+  },
+  "decode_errors": 0,
+  "sync_vs_master": [
+   {
+    "song_s": 20,
+    "offset_ms": 0,
+    "match": 0.839
+   },
+   {
+    "song_s": 80,
+    "offset_ms": 0,
+    "match": 0.791
+   },
+   {
+    "song_s": 140,
+    "offset_ms": 0,
+    "match": 0.89
+   },
+   {
+    "song_s": 190,
+    "offset_ms": 0,
+    "match": 0.688
+   }
+  ],
+  "sync_pass": true,
+  "status": "PASS"
+ },
+ {
+  "file": "MP_Ch4_Words_Dont_Weigh_16x9_mobile_720p.mp4",
+  "bytes": 46063530,
+  "sha256": "990ef99211d63ac45e51a0dc645bd1bb94f03b6128bfb4ae174b4dd37d6e7277",
+  "duration_s": 212.48,
+  "video": {
+   "codec_name": "h264",
+   "profile": "High",
+   "width": 1280,
+   "height": 720,
+   "r_frame_rate": "30/1",
+   "nb_frames": "6374"
+  },
+  "audio": {
+   "codec_name": "aac",
+   "profile": "LC",
+   "sample_rate": "48000",
+   "channels": 2,
+   "r_frame_rate": "0/0",
+   "nb_frames": "9961"
+  },
+  "decode_errors": 0,
+  "sync_vs_master": [
+   {
+    "song_s": 20,
+    "offset_ms": 0,
+    "match": 1.0
+   },
+   {
+    "song_s": 80,
+    "offset_ms": 0,
+    "match": 0.997
+   },
+   {
+    "song_s": 140,
+    "offset_ms": 0,
+    "match": 0.974
+   },
+   {
+    "song_s": 190,
+    "offset_ms": 0,
+    "match": 0.994
+   }
+  ],
+  "sync_pass": true,
+  "status": "PASS"
+ },
+ {
+  "file": "MP_Ch4_Words_Dont_Weigh_9x16_mobile_720x1280.mp4",
+  "bytes": 41210453,
+  "sha256": "f9d8031265b64b9859f5ec060dfbf0c1f53dfd4f7219e5b2b28a066f2b876687",
+  "duration_s": 212.48,
+  "video": {
+   "codec_name": "h264",
+   "profile": "High",
+   "width": 720,
+   "height": 1280,
+   "r_frame_rate": "30/1",
+   "nb_frames": "6374"
+  },
+  "audio": {
+   "codec_name": "aac",
+   "profile": "LC",
+   "sample_rate": "48000",
+   "channels": 2,
+   "r_frame_rate": "0/0",
+   "nb_frames": "9961"
+  },
+  "decode_errors": 0,
+  "sync_vs_master": [
+   {
+    "song_s": 20,
+    "offset_ms": 0,
+    "match": 1.0
+   },
+   {
+    "song_s": 80,
+    "offset_ms": 0,
+    "match": 0.997
+   },
+   {
+    "song_s": 140,
+    "offset_ms": 0,
+    "match": 0.974
+   },
+   {
+    "song_s": 190,
+    "offset_ms": 0,
+    "match": 0.994
+   }
+  ],
+  "sync_pass": true,
+  "status": "PASS"
+ },
+ {
+  "file": "MP_Ch4_Words_Dont_Weigh_OFFICIAL_LYRICS_16x9.mp4",
+  "bytes": 375214430,
+  "sha256": "4154d1d9eb57f2e76ca84882058685463d9dc7e58594ecaa207cca832407b156",
+  "duration_s": 212.48,
+  "video": {
+   "codec_name": "h264",
+   "profile": "High",
+   "width": 1920,
+   "height": 1080,
+   "r_frame_rate": "30/1",
+   "nb_frames": "6374"
+  },
+  "audio": {
+   "codec_name": "aac",
+   "profile": "LC",
+   "sample_rate": "48000",
+   "channels": 2,
+   "r_frame_rate": "0/0",
+   "nb_frames": "9961"
+  },
+  "decode_errors": 0,
+  "sync_vs_master": [
+   {
+    "song_s": 20,
+    "offset_ms": 0,
+    "match": 1.0
+   },
+   {
+    "song_s": 80,
+    "offset_ms": 0,
+    "match": 0.998
+   },
+   {
+    "song_s": 140,
+    "offset_ms": 0,
+    "match": 0.975
+   },
+   {
+    "song_s": 190,
+    "offset_ms": 0,
+    "match": 0.996
+   }
+  ],
+  "sync_pass": true,
+  "status": "PASS"
+ },
+ {
+  "file": "MP_Ch4_Words_Dont_Weigh_OFFICIAL_LYRICS_9x16.mp4",
+  "bytes": 381941835,
+  "sha256": "cb7accfba9ba5750c16c94ee381048ee6a050d8ade0ddff36ffc55e4baac2d7a",
+  "duration_s": 212.48,
+  "video": {
+   "codec_name": "h264",
+   "profile": "High",
+   "width": 1080,
+   "height": 1920,
+   "r_frame_rate": "30/1",
+   "nb_frames": "6374"
+  },
+  "audio": {
+   "codec_name": "aac",
+   "profile": "LC",
+   "sample_rate": "48000",
+   "channels": 2,
+   "r_frame_rate": "0/0",
+   "nb_frames": "9961"
+  },
+  "decode_errors": 0,
+  "sync_vs_master": [
+   {
+    "song_s": 20,
+    "offset_ms": 0,
+    "match": 1.0
+   },
+   {
+    "song_s": 80,
+    "offset_ms": 0,
+    "match": 0.998
+   },
+   {
+    "song_s": 140,
+    "offset_ms": 0,
+    "match": 0.975
+   },
+   {
+    "song_s": 190,
+    "offset_ms": 0,
+    "match": 0.996
+   }
+  ],
+  "sync_pass": true,
+  "status": "PASS"
+ }
+]

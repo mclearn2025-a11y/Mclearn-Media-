@@ -1,0 +1,59 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Lyric,Inter SemiBold,54,&H00D5E8F2,&H00D5E8F2,&H96000000,&H00000000,0,0,0,0,100,100,0.5,0,1,3,1,5,160,160,0,1
+Style: Hook,Anton,96,&H004AA2C9,&H004AA2C9,&H96000000,&H00000000,0,0,0,0,100,100,2,0,1,3,1,5,120,120,0,1
+Style: Brand,Inter SemiBold,24,&H804AA2C9,&H804AA2C9,&H00000000,&H00000000,0,0,0,0,100,100,6,0,1,0,0,7,0,0,0,1
+Style: Kicker,Inter SemiBold,32,&H004AA2C9,&H004AA2C9,&H00000000,&H00000000,0,0,0,0,100,100,8,0,1,0,0,5,0,0,0,1
+Style: Big,Anton,150,&H00F2F2F7,&H00F2F2F7,&H96000000,&H00000000,0,0,0,0,100,100,3,0,1,2,0,5,40,40,0,1
+Style: Sub,Lora,48,&H00C8C2B6,&H00C8C2B6,&H96000000,&H00000000,0,0,0,0,100,100,0.5,0,1,2,0,5,60,60,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.50,0:03:32.40,Brand,,0,0,0,,{\pos(56,48)\fad(800,800)}McLEARN MEDIA  ·  MP
+Dialogue: 1,0:00:00.80,0:00:13.40,Brand,,0,0,0,,{\an7\pos(211,162)\1c&H050506&\1a&H50&\blur40\fad(500,600)\p1}m 0 0 l 1498 0 1498 562 0 562{\p0}
+Dialogue: 2,0:00:00.80,0:00:13.40,Kicker,,0,0,0,,{\pos(960,284)\fad(600,600)}McLEARN MEDIA PRESENTS  ·  CHAPTER FOUR
+Dialogue: 2,0:00:01.20,0:00:13.40,Big,,0,0,0,,{\pos(960,454)\fad(700,600)}WORDS DON'T WEIGH WHAT ACTIONS OWE
+Dialogue: 2,0:00:01.80,0:00:13.40,Sub,,0,0,0,,{\pos(960,604)\fad(700,600)}Keep the receipt.
+Dialogue: 1,0:03:16.00,0:03:32.20,Brand,,0,0,0,,{\an7\pos(211,162)\1c&H050506&\1a&H50&\blur40\fad(500,600)\p1}m 0 0 l 1498 0 1498 562 0 562{\p0}
+Dialogue: 2,0:03:16.00,0:03:32.20,Kicker,,0,0,0,,{\pos(960,304)\fad(800,900)}MP  ·  THE WEIGHT OF TRUTH
+Dialogue: 2,0:03:16.50,0:03:32.20,Big,,0,0,0,,{\pos(960,464)\fs120\fad(800,900)}ACTIONS OVER WORDS
+Dialogue: 2,0:03:17.20,0:03:32.20,Sub,,0,0,0,,{\pos(960,604)\fad(800,900)}A McLearn Media Cinematic Series
+Dialogue: 1,0:00:14.02,0:00:19.68,Lyric,,0,0,0,,{\pos(960,930)\blur1.2\fad(140,200)}Keep the receipt, ‘cause the balance is low
+Dialogue: 1,0:00:25.48,0:00:28.68,Lyric,,0,0,0,,{\pos(960,930)\blur1.2\fad(140,200)}(Weigh it up! Weigh it up!)
+Dialogue: 1,0:00:29.92,0:00:33.48,Lyric,,0,0,0,,{\pos(960,930)\blur1.2\fad(140,200)}Talk is a breeze, but the debt’s gonna grow
+Dialogue: 1,0:00:33.72,0:00:38.06,Hook,,0,0,0,,{\pos(960,905)\blur1.2\fad(140,200)}Words don’t weigh what actions owe!
+Dialogue: 1,0:00:43.28,0:00:45.82,Lyric,,0,0,0,,{\pos(960,930)\blur1.2\fad(140,200)}You’re spinning a web, I’m watching it fold
+Dialogue: 1,0:00:45.86,0:00:48.80,Lyric,,0,0,0,,{\pos(960,930)\blur1.2\fad(140,200)}Silver tongue stories, but the truth is in gold
+Dialogue: 1,0:00:49.30,0:00:53.78,Lyric,,0,0,0,,{\pos(960,930)\blur1.2\fad(140,200)}Keep the receipt, let the whole world know:
+Dialogue: 1,0:00:54.34,0:00:57.74,Hook,,0,0,0,,{\pos(960,905)\blur1.2\fad(140,200)}Words don’t weigh what actions owe!
+Dialogue: 1,0:00:59.22,0:01:03.28,Lyric,,0,0,0,,{\pos(960,930)\blur1.2\fad(140,200)}My scale don’t lie, but your mouth is on a perjury
+Dialogue: 1,0:01:03.32,0:01:06.70,Lyric,,0,0,0,,{\pos(960,930)\blur1.2\fad(140,200)}I’m cutting through the talk, I’m performing tongue surgery.
+Dialogue: 1,0:01:06.74,0:01:10.12,Lyric,,0,0,0,,{\pos(960,930)\blur1.2\fad(140,200)}You say you’re "solid," that’s a heavy-metal statement
+Dialogue: 1,0:01:10.16,0:01:14.12,Lyric,,0,0,0,,{\pos(960,930)\blur1.2\fad(140,200)}But you’re light as a feather when you’re standing on the pavement.
+Dialogue: 1,0:01:14.34,0:01:17.86,Lyric,,0,0,0,,{\pos(960,930)\blur1.2\fad(140,200)}I’m a giant with the actions, I don’t speak the empty language
+Dialogue: 1,0:01:17.90,0:01:21.26,Lyric,,0,0,0,,{\pos(960,930)\blur1.2\fad(140,200)}You’re a sandwich short of a picnic, I’m eating on your baggage.
+Dialogue: 1,0:01:21.30,0:01:25.24,Lyric,,0,0,0,,{\pos(960,930)\blur1.2\fad(140,200)}The debt is getting bigger, and the interest is a beast
+Dialogue: 1,0:01:32.44,0:01:33.86,Lyric,,0,0,0,,{\pos(960,930)\blur1.2\fad(140,200)}I’m under pressure? (Never!)
+Dialogue: 1,0:01:33.90,0:01:38.04,Lyric,,0,0,0,,{\pos(960,930)\blur1.2\fad(140,200)}You talk a lot of talk but you don’t move like a stepper! (No!)
+Dialogue: 1,0:01:38.08,0:01:40.74,Lyric,,0,0,0,,{\pos(960,930)\blur1.2\fad(140,200)}Diamonds on my neck, they weigh more than your opinion
+Dialogue: 1,0:01:40.78,0:01:43.72,Lyric,,0,0,0,,{\pos(960,930)\blur1.2\fad(140,200)}I’m the king of the castle, you’re just a little minion! (Go!)
+Dialogue: 1,0:01:44.86,0:01:46.32,Lyric,,0,0,0,,{\pos(960,930)\blur1.2\fad(140,200)}Look at the stats
+Dialogue: 1,0:01:46.58,0:01:47.76,Lyric,,0,0,0,,{\pos(960,930)\blur1.2\fad(140,200)}Look at the facts
+Dialogue: 1,0:01:47.80,0:01:51.34,Lyric,,0,0,0,,{\pos(960,930)\blur1.2\fad(140,200)}You putting out a contract? I’m putting out the tax!
+Dialogue: 1,0:01:51.38,0:01:53.26,Lyric,,0,0,0,,{\pos(960,930)\blur1.2\fad(140,200)}You speak it, I do it
+Dialogue: 1,0:01:53.30,0:01:54.96,Lyric,,0,0,0,,{\pos(960,930)\blur1.2\fad(140,200)}You dream it, I knew it
+Dialogue: 1,0:01:55.00,0:01:59.48,Lyric,,0,0,0,,{\pos(960,930)\blur1.2\fad(140,200)}The debt is a mountain, I’m walking right through it!
+Dialogue: 1,0:01:59.52,0:02:01.22,Lyric,,0,0,0,,{\pos(960,930)\blur1.2\fad(140,200)}Don’t tell me that you love me (Don't tell me!)
+Dialogue: 1,0:02:01.26,0:02:05.08,Lyric,,0,0,0,,{\pos(960,930)\blur1.2\fad(140,200)}Just show me that you’re here (Show me!)
+Dialogue: 1,0:02:05.80,0:02:08.98,Lyric,,0,0,0,,{\pos(960,930)\blur1.2\fad(140,200)}‘Cause words are just like smoke...
+Dialogue: 1,0:02:10.86,0:02:15.58,Lyric,,0,0,0,,{\pos(960,930)\blur1.2\fad(140,200)}Yeah, the action is the price...
+Dialogue: 1,0:02:18.74,0:02:22.90,Lyric,,0,0,0,,{\pos(960,930)\blur1.2\fad(140,200)}Keep the receipt, ‘cause the balance is low
+Dialogue: 1,0:02:33.66,0:02:37.34,Lyric,,0,0,0,,{\pos(960,930)\blur1.2\fad(140,200)}Talk is a breeze, but the debt’s gonna grow
+Dialogue: 1,0:02:47.40,0:02:51.72,Lyric,,0,0,0,,{\pos(960,930)\blur1.2\fad(140,200)}Words are light... actions are the heavy lifting.
+Dialogue: 1,0:02:51.84,0:02:54.36,Lyric,,0,0,0,,{\pos(960,930)\blur1.2\fad(140,200)}You can’t build a house on a "maybe."
+Dialogue: 1,0:02:54.98,0:02:58.92,Lyric,,0,0,0,,{\pos(960,930)\blur1.2\fad(140,200)}You can’t pay a bill with a "promise."

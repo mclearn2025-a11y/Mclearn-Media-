@@ -1,0 +1,185 @@
+{
+ "ch3": {
+  "placed": 83,
+  "performed_repeats": 7,
+  "check_low_confidence": [
+   {
+    "t": 7.6,
+    "line": "Everybody got an opinion",
+    "conf": 0.43
+   },
+   {
+    "t": 45.34,
+    "line": "Whole world loud, everybody yell",
+    "conf": 0.41
+   }
+  ],
+  "unresolved_not_shown": [
+   {
+    "section": "Intro",
+    "line": "Yeah…"
+   },
+   {
+    "section": "Intro",
+    "line": "Uh…"
+   },
+   {
+    "section": "Verse 1",
+    "line": "Look—"
+   },
+   {
+    "section": "Verse 2",
+    "line": "Yeah…"
+   },
+   {
+    "section": "Verse 2",
+    "line": "But flinch when love get too damn near"
+   },
+   {
+    "section": "Verse 2",
+    "line": "Or sacrifice comfort for faith"
+   },
+   {
+    "section": "Verse 3",
+    "line": "This world loud, truth whispered low"
+   },
+   {
+    "section": "Hook",
+    "line": "(I can’t tell)"
+   },
+   {
+    "section": "Hook",
+    "line": "Whole world loud, everybody yell"
+   },
+   {
+    "section": "Hook",
+    "line": "I just nod like— I can’t tell"
+   },
+   {
+    "section": "Outro",
+    "line": "Everybody postin’…"
+   },
+   {
+    "section": "Outro",
+    "line": "Everybody knowin’…"
+   }
+  ],
+  "proposed_needs_listening": [],
+  "performed_not_on_sheet": [
+   {
+    "start": 130.28,
+    "end": 131.82,
+    "heard": "ups i got my feelings forever in"
+   },
+   {
+    "start": 136.58,
+    "end": 137.32,
+    "heard": "know where it's playing"
+   },
+   {
+    "start": 191.06,
+    "end": 193.24,
+    "heard": "underspilled whole lot of everybody here"
+   }
+  ]
+ },
+ "ch4": {
+  "placed": 34,
+  "performed_repeats": 0,
+  "check_low_confidence": [
+   {
+    "t": 104.86,
+    "line": "Look at the stats",
+    "conf": 0.31
+   },
+   {
+    "t": 130.86,
+    "line": "Yeah, the action is the price...",
+    "conf": 0.32
+   }
+  ],
+  "unresolved_not_shown": [
+   {
+    "section": "Hook",
+    "line": "Words don’t weigh what actions owe!"
+   },
+   {
+    "section": "Hook",
+    "line": "(Ad-lib: Pay up!)"
+   },
+   {
+    "section": "Verse 1",
+    "line": "Uh, okay—"
+   },
+   {
+    "section": "Verse 1",
+    "line": "You’re fasting on your promises, while I’m the one who feasts."
+   },
+   {
+    "section": "Verse 2",
+    "line": "Check the ledger (Check it!)"
+   },
+   {
+    "section": "Bridge",
+    "line": "(Watch 'em disappear!)"
+   },
+   {
+    "section": "Bridge",
+    "line": "(Pay it twice! Yeah!)"
+   },
+   {
+    "section": "Hook",
+    "line": "Words don’t weigh what actions owe!"
+   },
+   {
+    "section": "Hook",
+    "line": "Words don’t weigh what actions owe!"
+   },
+   {
+    "section": "Outro",
+    "line": "Balance the books. The truth is in the walk."
+   }
+  ],
+  "proposed_needs_listening": [
+   {
+    "start": 144.4,
+    "end": 147.8,
+    "line": "Words don’t weigh what actions owe!",
+    "evidence": "sound match 0.72/0.56 vs confirmed hook; phrase heard 144.4-147.8"
+   },
+   {
+    "start": 157.9,
+    "end": 161.4,
+    "line": "Words don’t weigh what actions owe!",
+    "evidence": "sound match 0.87 vs confirmed hook; phrase heard 157.9-161.4"
+   }
+  ],
+  "performed_not_on_sheet": [
+   {
+    "start": 21.38,
+    "end": 25.48,
+    "heard": "play with ancient soul wake"
+   },
+   {
+    "start": 38.52,
+    "end": 43.28,
+    "heard": "hey uh uh the"
+   },
+   {
+    "start": 86.86,
+    "end": 89.48,
+    "heard": "i don't want no fees"
+   },
+   {
+    "start": 103.22,
+    "end": 104.86,
+    "heard": "feel it on me yeah"
+   },
+   {
+    "start": 181.22,
+    "end": 195.22,
+    "heard": "both you giving a war"
+   }
+  ]
+ }
+}

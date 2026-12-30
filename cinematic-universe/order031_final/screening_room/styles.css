@@ -1,0 +1,45 @@
+[hidden]{display:none!important}
+:root{--bg:#090B0C;--panel:#111417;--line:#22282d;--cream:#F2E8D5;--gold:#C9A24A;--muted:#9aa0a6;--radius:14px}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--cream);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.top{padding:28px 20px 8px;max-width:1200px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;color:var(--gold);font-size:12px;letter-spacing:.3em;font-weight:600}
+.brand .rule{width:34px;height:2px;background:var(--gold)}
+h1{font-family:"DejaVu Serif",Georgia,serif;font-weight:400;font-size:clamp(26px,4vw,40px);margin:12px 0 4px}
+.sub{color:var(--muted);margin:0}
+main{max-width:1200px;margin:0 auto;padding:12px 20px 40px}
+.frame{position:relative;background:#000;border-radius:var(--radius);overflow:hidden;aspect-ratio:16/9;max-height:78vh;margin:0 auto;border:1px solid var(--line)}
+.frame.vertical{aspect-ratio:9/16;max-width:min(100%,46vh)}
+video{width:100%;height:100%;display:block;background:#000}
+video::cue{font-family:Inter,system-ui,sans-serif;background:rgba(0,0,0,.55)}
+.empty{position:absolute;inset:0;display:grid;place-items:center;color:var(--muted);text-align:center;padding:20px}
+.overlay{position:absolute;inset:0;background:rgba(9,11,12,.86);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px}
+.ov-kicker{color:var(--gold);letter-spacing:.25em;font-size:12px;margin:0}
+.ov-title{font-family:"DejaVu Serif",Georgia,serif;font-size:clamp(22px,3.4vw,34px);margin:10px 0}
+.ov-count{color:var(--muted);margin:0 0 14px}
+.ov-actions{display:flex;gap:10px}
+button,select{font:inherit;color:var(--cream);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px 14px;min-height:44px;cursor:pointer}
+button.primary{background:var(--gold);color:#111;border-color:var(--gold);font-weight:600}
+button.ghost{background:transparent}
+button[aria-pressed="false"]{opacity:.55}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:12px}
+.sel,.chk{display:flex;align-items:center;gap:6px;color:var(--muted);font-size:14px}
+.chk input{width:20px;height:20px;accent-color:var(--gold)}
+.now{color:var(--muted);min-height:1.4em;margin:8px 2px 0}
+h2{font-family:"DejaVu Serif",Georgia,serif;font-weight:400;margin:28px 0 12px}
+.grid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.card .poster{aspect-ratio:16/9;background:#1a1e22 center/cover no-repeat}
+.card .body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card .num{color:var(--gold);font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+.card .ttl{font-family:"DejaVu Serif",Georgia,serif;font-size:19px}
+.card .meta{color:var(--muted);font-size:13px}
+.card .bar{height:4px;background:#22282d;border-radius:2px;overflow:hidden}
+.card .bar i{display:block;height:100%;background:var(--gold)}
+.card button{margin-top:auto}
+.card.locked{opacity:.6}
+.card.playing{border-color:var(--gold)}
+footer{color:var(--muted);text-align:center;font-size:12px;padding:20px}
+@media (max-width:600px){.controls button,.controls select{flex:1 1 auto}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}

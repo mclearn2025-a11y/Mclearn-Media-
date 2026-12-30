@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>McLearn Media — Screening Room</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="rule"></span><span>McLEARN MEDIA</span></div>
+  <h1>The MP Cinematic Series</h1>
+  <p class="sub">Screening Room · Internal review</p>
+</header>
+
+<main>
+  <section class="stage" id="stage" aria-label="Player">
+    <div class="frame" id="frame">
+      <video id="video" playsinline preload="metadata" crossorigin="anonymous"></video>
+      <div class="overlay" id="overlay" hidden>
+        <p class="ov-kicker" id="ovKicker">Up next</p>
+        <p class="ov-title" id="ovTitle"></p>
+        <p class="ov-count" id="ovCount"></p>
+        <div class="ov-actions">
+          <button type="button" id="ovPlay">Play now</button>
+          <button type="button" id="ovCancel" class="ghost">Cancel</button>
+        </div>
+      </div>
+      <div class="empty" id="empty">
+        <p>Choose a chapter, or press <strong>Play All</strong>.</p>
+      </div>
+    </div>
+    <div class="controls" role="toolbar" aria-label="Player controls">
+      <button type="button" id="btnPlayAll" class="primary">▶ Play All</button>
+      <button type="button" id="btnPrev" aria-label="Previous">⏮</button>
+      <button type="button" id="btnNext" aria-label="Next">⏭</button>
+      <button type="button" id="btnCC" aria-pressed="true" aria-label="Captions">CC</button>
+      <label class="sel">Shape
+        <select id="selShape" aria-label="Picture shape">
+          <option value="auto">Auto</option>
+          <option value="wide">Widescreen</option>
+          <option value="vertical">Vertical</option>
+        </select>
+      </label>
+      <label class="chk"><input type="checkbox" id="chkSmall"> Data saver</label>
+      <label class="chk"><input type="checkbox" id="chkAuto" checked> Auto-next</label>
+      <button type="button" id="btnFS" aria-label="Fullscreen">⛶ Fullscreen</button>
+    </div>
+    <p class="now" id="now" aria-live="polite"></p>
+  </section>
+
+  <section aria-label="Chapters">
+    <h2>Chapters</h2>
+    <ol class="grid" id="grid"></ol>
+  </section>
+</main>
+
+<footer><p>© 2026 McLearn Media · Private review build · Not for public release</p></footer>
+
+<script src="player-core.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

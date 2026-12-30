@@ -1,0 +1,162 @@
+[
+ {
+  "output": "MP_Ch3_I_Cant_Tell_16x9_mobile_720p.mp4",
+  "bytes": 20440112,
+  "sha256": "9f735a057f71f28c52534494b933d3145c06234a3cf50e7f82541236e87a316d",
+  "parts": [
+   {
+    "zip": "MP_Ch3_I_Cant_Tell_16x9_mobile_720p.part01.zip",
+    "entry": "MP_Ch3_I_Cant_Tell_16x9_mobile_720p.part01.bin",
+    "bytes": 6400000,
+    "sha256": "0fd0560b30eeccdbd2fc479c841b9866e784dafb335c1af2c8eecb014b57b090"
+   },
+   {
+    "zip": "MP_Ch3_I_Cant_Tell_16x9_mobile_720p.part02.zip",
+    "entry": "MP_Ch3_I_Cant_Tell_16x9_mobile_720p.part02.bin",
+    "bytes": 6400000,
+    "sha256": "4cd62a086847b853f6ad6acc6084437840c28261e2e01cd14be020de5fb2f9db"
+   },
+   {
+    "zip": "MP_Ch3_I_Cant_Tell_16x9_mobile_720p.part03.zip",
+    "entry": "MP_Ch3_I_Cant_Tell_16x9_mobile_720p.part03.bin",
+    "bytes": 6400000,
+    "sha256": "a201172088f1966c8788508c4f03d841924a08af8836cafadc2426eec62fcab6"
+   },
+   {
+    "zip": "MP_Ch3_I_Cant_Tell_16x9_mobile_720p.part04.zip",
+    "entry": "MP_Ch3_I_Cant_Tell_16x9_mobile_720p.part04.bin",
+    "bytes": 1240112,
+    "sha256": "9f906453fbecc0c2d5294a403495644765631a08fb26ad9641ff9223a982e6d5"
+   }
+  ]
+ },
+ {
+  "output": "MP_Ch3_I_Cant_Tell_9x16_mobile_720x1280_v3.mp4",
+  "bytes": 17369793,
+  "sha256": "704f30ef980f6619366c5e1e93f019fce983678e38a1c723a7e1cd4aa546905c",
+  "parts": [
+   {
+    "zip": "MP_Ch3_I_Cant_Tell_9x16_mobile_720x1280_v3.part01.zip",
+    "entry": "MP_Ch3_I_Cant_Tell_9x16_mobile_720x1280_v3.part01.bin",
+    "bytes": 6400000,
+    "sha256": "ab3d18305d8ea9eb835536003fe9e9ef668f535ea984f0e7caf9a6020f3b716b"
+   },
+   {
+    "zip": "MP_Ch3_I_Cant_Tell_9x16_mobile_720x1280_v3.part02.zip",
+    "entry": "MP_Ch3_I_Cant_Tell_9x16_mobile_720x1280_v3.part02.bin",
+    "bytes": 6400000,
+    "sha256": "9bb383ac8f697416e4655e8942109ce3c8ce972af2bb30fe719a1dde8da39939"
+   },
+   {
+    "zip": "MP_Ch3_I_Cant_Tell_9x16_mobile_720x1280_v3.part03.zip",
+    "entry": "MP_Ch3_I_Cant_Tell_9x16_mobile_720x1280_v3.part03.bin",
+    "bytes": 4569793,
+    "sha256": "573e0e616688cca3e5316888a9f99b275e0a8d97faaf889d54dfcbb495448cf4"
+   }
+  ]
+ },
+ {
+  "output": "MP_Ch4_Words_Dont_Weigh_16x9_mobile_720p.mp4",
+  "bytes": 46063530,
+  "sha256": "990ef99211d63ac45e51a0dc645bd1bb94f03b6128bfb4ae174b4dd37d6e7277",
+  "parts": [
+   {
+    "zip": "MP_Ch4_Words_Dont_Weigh_16x9_mobile_720p.part01.zip",
+    "entry": "MP_Ch4_Words_Dont_Weigh_16x9_mobile_720p.part01.bin",
+    "bytes": 6400000,
+    "sha256": "f105fcc595b2793c05cdc9c18ebe64a75c62a6673d081151f0a9f15f92c4229c"
+   },
+   {
+    "zip": "MP_Ch4_Words_Dont_Weigh_16x9_mobile_720p.part02.zip",
+    "entry": "MP_Ch4_Words_Dont_Weigh_16x9_mobile_720p.part02.bin",
+    "bytes": 6400000,
+    "sha256": "73931ffcabe27e19875cf7a6d25147c550466a75b2cc1473b9dbd61bc90681ac"
+   },
+   {
+    "zip": "MP_Ch4_Words_Dont_Weigh_16x9_mobile_720p.part03.zip",
+    "entry": "MP_Ch4_Words_Dont_Weigh_16x9_mobile_720p.part03.bin",
+    "bytes": 6400000,
+    "sha256": "fd001423d52936623193bff47b92d01a118ec876b79a2054577012f82c98b2a4"
+   },
+   {
+    "zip": "MP_Ch4_Words_Dont_Weigh_16x9_mobile_720p.part04.zip",
+    "entry": "MP_Ch4_Words_Dont_Weigh_16x9_mobile_720p.part04.bin",
+    "bytes": 6400000,
+    "sha256": "897baa453cffe35418a2e2e41141037ffdea6c09d314912078fe0f2b8a3e882d"
+   },
+   {
+    "zip": "MP_Ch4_Words_Dont_Weigh_16x9_mobile_720p.part05.zip",
+    "entry": "MP_Ch4_Words_Dont_Weigh_16x9_mobile_720p.part05.bin",
+    "bytes": 6400000,
+    "sha256": "09e98c75e2c96329dda9847a6891ee483da91227b7689adff42e97fbdcff87ae"
+   },
+   {
+    "zip": "MP_Ch4_Words_Dont_Weigh_16x9_mobile_720p.part06.zip",
+    "entry": "MP_Ch4_Words_Dont_Weigh_16x9_mobile_720p.part06.bin",
+    "bytes": 6400000,
+    "sha256": "17e2313146468920ea2ab3bd5650a58764647a985c5b6e6005f470bdbd8f5dfd"
+   },
+   {
+    "zip": "MP_Ch4_Words_Dont_Weigh_16x9_mobile_720p.part07.zip",
+    "entry": "MP_Ch4_Words_Dont_Weigh_16x9_mobile_720p.part07.bin",
+    "bytes": 6400000,
+    "sha256": "29c3a9480c444f45d01991160c67b8f20e15f27ca91d45319a8610690e535122"
+   },
+   {
+    "zip": "MP_Ch4_Words_Dont_Weigh_16x9_mobile_720p.part08.zip",
+    "entry": "MP_Ch4_Words_Dont_Weigh_16x9_mobile_720p.part08.bin",
+    "bytes": 1263530,
+    "sha256": "2e4370de39232857bbca0668b43b90edd6f728a54e1c4189564bce6202b2373a"
+   }
+  ]
+ },
+ {
+  "output": "MP_Ch4_Words_Dont_Weigh_9x16_mobile_720x1280.mp4",
+  "bytes": 41210453,
+  "sha256": "f9d8031265b64b9859f5ec060dfbf0c1f53dfd4f7219e5b2b28a066f2b876687",
+  "parts": [
+   {
+    "zip": "MP_Ch4_Words_Dont_Weigh_9x16_mobile_720x1280.part01.zip",
+    "entry": "MP_Ch4_Words_Dont_Weigh_9x16_mobile_720x1280.part01.bin",
+    "bytes": 6400000,
+    "sha256": "3c0a8dca4fb4d87276cb634baaba4a90190ea6dd6730fef9fc0d2155756884f8"
+   },
+   {
+    "zip": "MP_Ch4_Words_Dont_Weigh_9x16_mobile_720x1280.part02.zip",
+    "entry": "MP_Ch4_Words_Dont_Weigh_9x16_mobile_720x1280.part02.bin",
+    "bytes": 6400000,
+    "sha256": "d3cbe578139a19ee20ec7fda379961f8be4045741f340abbdbcdb04710a655f8"
+   },
+   {
+    "zip": "MP_Ch4_Words_Dont_Weigh_9x16_mobile_720x1280.part03.zip",
+    "entry": "MP_Ch4_Words_Dont_Weigh_9x16_mobile_720x1280.part03.bin",
+    "bytes": 6400000,
+    "sha256": "68f123082e37509b647a7ac3317a4940e221163a3eef9977425e9e78caa50d89"
+   },
+   {
+    "zip": "MP_Ch4_Words_Dont_Weigh_9x16_mobile_720x1280.part04.zip",
+    "entry": "MP_Ch4_Words_Dont_Weigh_9x16_mobile_720x1280.part04.bin",
+    "bytes": 6400000,
+    "sha256": "74ac018a52fd8d75e309a7a50455138f6e18957cd6901dc5291f021f29c22daf"
+   },
+   {
+    "zip": "MP_Ch4_Words_Dont_Weigh_9x16_mobile_720x1280.part05.zip",
+    "entry": "MP_Ch4_Words_Dont_Weigh_9x16_mobile_720x1280.part05.bin",
+    "bytes": 6400000,
+    "sha256": "54370b997c64e23c339843f8bd375c49aaccbdd056a3017d86de36db290cf0d4"
+   },
+   {
+    "zip": "MP_Ch4_Words_Dont_Weigh_9x16_mobile_720x1280.part06.zip",
+    "entry": "MP_Ch4_Words_Dont_Weigh_9x16_mobile_720x1280.part06.bin",
+    "bytes": 6400000,
+    "sha256": "770a21468f67999074b9bf9dd968c46dde48280fd0a03d7daa19d2e051347631"
+   },
+   {
+    "zip": "MP_Ch4_Words_Dont_Weigh_9x16_mobile_720x1280.part07.zip",
+    "entry": "MP_Ch4_Words_Dont_Weigh_9x16_mobile_720x1280.part07.bin",
+    "bytes": 2810453,
+    "sha256": "f1c45b074aca99a7fbfc47c99c135ce9cd136a577c4e57045d77869346742acb"
+   }
+  ]
+ }
+]
