@@ -1,0 +1,57 @@
+{
+ "file": "MP_Weight_of_Truth_Ch2-Ch4_Connected_9x16_v4.mp4",
+ "bytes": 351874125,
+ "sha256": "ed737ce945f66edb59d3f91b6ef6dff5abfd2216ebda88de1a7649b5b755a1a4",
+ "duration_s": 669.233,
+ "streams": [
+  {
+   "codec_name": "h264",
+   "width": 1080,
+   "height": 1920,
+   "r_frame_rate": "30/1",
+   "nb_frames": "20077"
+  },
+  {
+   "codec_name": "aac",
+   "sample_rate": "48000",
+   "r_frame_rate": "0/0",
+   "nb_frames": "31372"
+  }
+ ],
+ "decode_errors": 0,
+ "ch3_sync": [
+  {
+   "song_s": 20,
+   "offset_ms": 0,
+   "match": 0.839
+  },
+  {
+   "song_s": 100,
+   "offset_ms": 0,
+   "match": 0.672
+  },
+  {
+   "song_s": 190,
+   "offset_ms": 0,
+   "match": 0.692
+  }
+ ],
+ "ch4_sync": [
+  {
+   "song_s": 20,
+   "offset_ms": 0,
+   "match": 1.0
+  },
+  {
+   "song_s": 100,
+   "offset_ms": 0,
+   "match": 0.998
+  },
+  {
+   "song_s": 190,
+   "offset_ms": 0,
+   "match": 0.995
+  }
+ ],
+ "status": "PASS"
+}
