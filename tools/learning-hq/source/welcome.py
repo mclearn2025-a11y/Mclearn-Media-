@@ -322,6 +322,9 @@ def build(out_path):
     courses = load_courses()
     schools, defaults = load_schools()
     price, asof, prep = load_prices()
+    import importlib.util  # the animated tour uses the same courses and schools
+    _s = importlib.util.spec_from_file_location('tour_page', os.path.join(HERE, 'tour_page.py')); _t = importlib.util.module_from_spec(_s); sys.path.insert(0, HERE); _s.loader.exec_module(_t)
+    _t.build(os.path.dirname(os.path.abspath(out_path)), LEARN, courses, schools, defaults)
     lessons = sum(len(c['_lessons']) for c in courses.values())
     questions = sum(len(c['questions']) for c in courses.values())
     explained = sum(1 for c in courses.values() for q in c['questions'] if full_rationale(q))
@@ -421,7 +424,7 @@ def build(out_path):
     <p class="eyebrow">McLearn Media · Learning Headquarters · Brandon, Mississippi</p>
     <h1 id="h1">{h1}</h1>
     <p class="lead">{e(sub)}</p>
-    <div class="cta"><a class="btn primary" href="./#enroll">{e(start_lbl)} {ico('arrow')}</a><a class="btn ghost" href="./#schools">Explore the schools</a><a class="btn ghost" href="./#careers">Find my career</a></div>
+    <div class="cta"><a class="btn primary" href="./#enroll">{e(start_lbl)} {ico('arrow')}</a><a class="btn ghost" href="./tour.html">Take the animated tour</a><a class="btn ghost" href="./#schools">Explore the schools</a><a class="btn ghost" href="./#careers">Find my career</a></div>
     {price_chip}
     <p class="back">Welcome back. <a href="./#home">Go to my dashboard</a></p>
   </div>
@@ -490,7 +493,7 @@ def build(out_path):
 </main>
 <footer><div class="wrap">
   <div><b>McLearn Media</b><p>Learning Headquarters · Brandon, Mississippi<br><a href="mailto:mclearn2025@gmail.com">mclearn2025@gmail.com</a></p></div>
-  <div><b>Learn</b><ul><li><a href="./#schools">Schools</a></li><li><a href="./#enroll">Start here</a></li><li><a href="./#studyhelp">Study help</a></li><li><a href="./#account">Sign in</a></li></ul></div>
+  <div><b>Learn</b><ul><li><a href="./tour.html">Animated campus tour</a></li><li><a href="./#schools">Schools</a></li><li><a href="./#enroll">Start here</a></li><li><a href="./#studyhelp">Study help</a></li><li><a href="./#account">Sign in</a></li></ul></div>
   <div><b>McLearn Media</b><ul><li><a href="/">McLearn Media Central</a></li><li><a href="/listen">Listen</a></li><li><a href="/privacy">Privacy and terms</a></li></ul></div>
   <p class="legal">© McLearn Media LLC. McLearn is an independent learning platform. It is not an accredited school or college and does not award academic credit or licenses. Exam courses are independent study materials, not affiliated with or endorsed by the testing companies; all trademarks belong to their owners. Course Completion Records show work completed in McLearn only.</p>
 </div></footer>

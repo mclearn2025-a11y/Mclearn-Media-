@@ -1,7 +1,7 @@
 "use strict";
 // McLearn Learning HQ: scoped offline learning and safe release migration.
-const VERSION = "mclearn-hq-v750-2026-12-28-learning-upgrades";
-const CORE = ["./", "./index.html", "./welcome.html", "./app-a9aaf983327d.js", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "./icon.svg", "./fonts/inter-latin-wght-normal.woff2", "./fonts/fraunces-latin-wght-normal.woff2", "./media.json"];
+const VERSION = "mclearn-hq-v760-2026-12-30-campus-tour";
+const CORE = ["./", "./index.html", "./welcome.html", "./tour.html", "./app-2094e4af43eb.js", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "./icon.svg", "./fonts/inter-latin-wght-normal.woff2", "./fonts/fraunces-latin-wght-normal.woff2", "./media.json"];
 const PREFIX = "mclearn-hq-";
 const SCOPE = new URL(self.registration.scope);
 const local = url => url.origin === SCOPE.origin && url.pathname.startsWith(SCOPE.pathname);
@@ -74,7 +74,7 @@ self.addEventListener("fetch",event=>{
   const u=new URL(req.url), part=relative(u);
   if(req.mode==="navigate"){
     // Only known app routes get HTML fallback. Unknown paths must not become a misleading dashboard.
-    const key=/^welcome(?:\.html)?\/?$/.test(part)?"./welcome.html":
+    const key=/^welcome(?:\.html)?\/?$/.test(part)?"./welcome.html":/^tour(?:\.html)?\/?$/.test(part)?"./tour.html":
       (/^(?:index(?:\.html)?\/?)?$/.test(part)?"./index.html":null);
     if(key)event.respondWith(networkFirst(req,key));
     return;
@@ -84,5 +84,5 @@ self.addEventListener("fetch",event=>{
     event.respondWith(networkFirst(req,req)); return;
   }
   // Only known public static file types are cached; no origin-wide cache match, no API responses.
-  if(/^(?:app-[0-9a-f]+\.js|(?:apple-touch-icon|icon-[\w-]+)\.png|icon\.svg|(?:fonts|books\/covers|brand|pics)\/[\w./-]+\.(?:woff2|png|jpg|jpeg|svg|webp))$/.test(part)) event.respondWith(cacheFirst(req));
+  if(/^(?:app-[0-9a-f]+\.js|(?:apple-touch-icon|icon-[\w-]+)\.png|icon\.svg|(?:fonts|books\/covers|brand|pics|tour)\/[\w./-]+\.(?:woff2|png|jpg|jpeg|svg|webp|mp3))$/.test(part)) event.respondWith(cacheFirst(req));
 });

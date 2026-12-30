@@ -1,0 +1,163 @@
+# The campus tour, spoken and on screen. Plain words only. Used by tour_page.py (page) and tour_voice.py (recordings).
+# "== id | title" starts a stop. Each line is one spoken sentence group. {course id|words} lights up that course when the words are said.
+# "~~ id | short name | what it teaches" is one course. tests/check_tour.py fails when a course is missing or a name is unknown.
+== intro | Welcome to campus
+Welcome to McLearn Media Learning Headquarters!
+I'm your guide. Hop on the bus, and let's ride across campus together.
+We have nine schools and more than eighty courses. Some are full courses. Others are short introductions to a career.
+Pause any time. Tap any course to hear what it teaches.
+Ready? Let's roll.
+== education | School of Education
+First stop: the School of Education. It's for teachers, and for people who want to teach.
+Start with {praxis5752|Praxis Core}, the reading, writing and math test that many teacher programs ask for.
+Want to teach elementary school? Prepare for {praxis5001|all four parts of Praxis 5001}. Then study how students learn in {praxis_plt|Principles of Learning and Teaching}.
+Reading teachers can get ready for {for890|Foundations of Reading} and {praxis5205|Praxis Teaching Reading}.
+There are courses in {praxis5355|special education}, {praxis5358|gifted education}, {praxis5362|teaching English learners} and {praxis5412|school leadership}.
+Already teaching? A three-part series helps you prepare for National Board Certification in gifted education: {nbpts_ens|the test}, {nbpts_ens_portfolio|the portfolio} and {nbpts_gifted|the knowledge behind both}.
+The testing company gives the real exam. We help you walk in ready.
+== prep | College and Career Prep
+Next stop: College and Career Prep. This is where you get ready for a big test.
+Headed to college? Build your skills for {act|the ACT}, or practice for {sat|the digital SAT}.
+Headed to work? {workkeys|WorkKeys} prepares you for the tests behind the National Career Readiness Certificate.
+And {civil_service|Civil Service Exam Prep} helps you study for federal, postal, state, county and city jobs.
+Learn how each test works. Practice. Then fix your weak spots before test day.
+== trades | School of Skilled Trades
+Put on your hard hat. This is the School of Skilled Trades.
+Safety comes first. {jobsite_safety|Jobsite Safety} covers the topics you meet in OSHA 10 and OSHA 30 construction classes.
+Then choose your trade. Frame and finish with {carpentry|carpentry}. Follow the power with {electrician|electrical}. Learn water and drains with {plumbing|plumbing}. Or keep buildings comfortable with {hvac|heating and air}.
+You can also take a short introduction to {automotive|automotive service}, {welding|welding}, {industrial|industrial maintenance} or {utility|water and utilities}.
+We teach the safety, the ideas and the code. Hands-on hours, cards and licenses come from approved trainers and your state.
+== business | School of Business and Money
+Now we're downtown, at the School of Business and Money.
+Have an idea? {entrepreneurship|Entrepreneurship} helps you test it and build a small business. {small_biz_money|Money for Small Business} shows you how to price, fund and protect it.
+Lead people well with {leadership|Leadership and Communication}, and go deeper with {management|Advanced Management}.
+Then take care of home. Learn to {money_basics|budget and save}, {credit_debt|build credit and get out of debt}, {college_pay|pay for college}, {investing_basics|invest for the long term} and {taxes101|understand your taxes}.
+Want it all in one place? Choose {financial_literacy|Financial Literacy}.
+These lessons teach how money works. They are not personal financial advice.
+== arts | School of Creative Arts
+Lights, camera, music! Welcome to the School of Creative Arts.
+In {filmmaking|Filmmaking and Screenwriting}, you shape a story, write the script and plan the shoot.
+In {music|Music Production and Creative Business}, you write, record and mix. You also learn who owns a song, and how to release it.
+In {publishing|Writing, Publishing and Storytelling}, you outline a book, revise it and get it ready for readers.
+Here, you learn by making something you can finish and share.
+== humanities | School of Humanities and Life
+This is the School of Humanities and Life. Here we study people, faith, history and ourselves.
+{black_history|Black History} begins long before slavery, with the first people in Africa, and follows the story to today.
+{autism|Understanding and Living with Autism} is for autistic people, families and anyone who wants to understand.
+{ministry|Ministry and Preaching} builds a foundation for people called to serve.
+{citizenship|Citizenship and Green Card Prep} covers the civics test, English and the forms.
+And {thinking|Thinking Skills} helps you focus, find patterns and solve problems in everyday life.
+== health | Healthcare and Nursing Academy
+Here is our biggest stop: the Healthcare and Nursing Academy.
+Begin with two full courses. {medterm|Medical Terminology} teaches the language of the human body. {cna|Nurse Aide Prep} gets you ready to study for the CNA exam.
+Then explore careers with short introductions. In nursing, look at {lpn|practical nursing}, {adn|the associate degree}, {rn|registered nursing}, {bsn|the bachelor's degree} and {rn_bsn|the RN-to-BSN bridge}.
+Like working with patients? See {medical_assistant|medical assistant}, {patient_care_tech|patient care}, {home_health|home health}, {long_term_care|long-term care}, {dental_assistant|dental assistant}, {mental_health|mental health} and {community_health|community health}.
+Interested in tests, tools and treatment? See {phlebotomy|phlebotomy}, {ekg|EKG}, {lab_tech|the lab}, {imaging|imaging}, {respiratory|respiratory care}, {surgical_tech|surgical technology}, {sterile_processing|sterile processing} and {pharmacy_tech|pharmacy}.
+There is also {pt|physical therapy}, {ot|occupational therapy}, {ems|emergency medical services} and {biomed_tech|medical equipment}.
+Prefer the office? Try {billing_coding|billing and coding} or {health_admin|health administration}.
+And everyone can learn {patient_safety|patient safety}, {bloodborne|bloodborne awareness}, {hipaa|privacy} and {patient_rights|patient rights}.
+These courses help you explore and prepare. Clinical training and licenses come from approved programs and your state.
+== technology | Technology and Digital Careers
+Next, plug in at Technology and Digital Careers.
+Start with {tech_plus|Computer and IT Fundamentals}, a full course that helps you prepare for CompTIA Tech+.
+Learn to work with AI in {ai|AI and Digital Productivity}, then go further with {prompting|The Complete Guide to Prompting}.
+Short introductions let you try {it_support|IT support}, {networking|networking}, {cybersecurity|cybersecurity} and {cloud_foundations|cloud computing}.
+Or explore {data_analytics|data analytics}, {database|databases}, {web_dev|web development} and {project_management|project management}.
+No experience? No problem. Start at the beginning and take one step at a time.
+== family | Family and Homeschool
+Our last stop feels like home. This is Family and Homeschool.
+Children can practice math, reading, spelling, science and social studies, with pictures, games and read-aloud, from kindergarten up.
+Parents can plan a homeschool year, keep records and look up the rules for their state.
+Families can also learn together. Good places to start are {money_basics|Money Basics}, {black_history|Black History}, {autism|Understanding Autism} and {publishing|Writing and Storytelling}.
+== finish | Pick your first class
+And that's our campus. Nine schools, and one of them has a seat for you.
+Tap any school to visit again, or open a course and begin your first lesson today.
+McLearn Media is not an accredited school, and our courses are not college credit. They are here to help you learn, prepare and move forward.
+Learn something. Build something. Move forward. I'll see you in class!
+
+~~ praxis5752 | Praxis Core (5752) | Practice the reading, writing and math skills tested on Praxis Core.
+~~ praxis5001 | Praxis 5001: Elementary | Prepare for all four subtests: reading and language arts, math, social studies and science.
+~~ praxis_plt | Learning and Teaching (PLT) | Study how children grow and learn, how to plan lessons, and how to run a classroom.
+~~ for890 | Foundations of Reading (890) | Learn how reading works, from the sounds in words to understanding a whole page.
+~~ praxis5205 | Teaching Reading (5205) | Prepare to teach reading in elementary school, using phonics, vocabulary and student data.
+~~ praxis5355 | Special Education (5355) | Learn the law, how a student's education plan works, and ways to support every learner.
+~~ praxis5358 | Gifted Education (5358) | Learn how to identify gifted students, and how to challenge and support them.
+~~ praxis5362 | ESOL (5362) | Learn how people pick up a new language, and how to teach students who are learning English.
+~~ praxis5412 | Educational Leadership (5412) | Prepare to lead a school: teaching, culture, law, budgets and programs.
+~~ nbpts_ens | National Board 1: The Test | Prepare for Component 1 of National Board Certification, including the written exercises.
+~~ nbpts_ens_portfolio | National Board 2: Portfolio | Go step by step through Components 2, 3 and 4, from student work to classroom video.
+~~ nbpts_gifted | National Board 3: Gifted Mastery | Build the deep knowledge of gifted education that the test and portfolio expect.
+~~ act | ACT Prep | Build English, math and reading skills for the ACT, with pacing habits and optional science.
+~~ sat | Digital SAT Prep | Practice reading, writing and math for the digital SAT, including how to use the graphing calculator.
+~~ workkeys | WorkKeys (NCRC) | Train for Applied Math, Graphic Literacy and Workplace Documents.
+~~ civil_service | Civil Service Exam Prep | Get ready for the written tests used to hire federal, postal, state, county and city workers.
+~~ jobsite_safety | Jobsite Safety | Learn the hazards and protections covered in OSHA 10 and 30 construction training.
+~~ carpentry | Carpentry | Learn tools, framing, finishing and how to start a career in construction.
+~~ electrician | Electrician | Learn electrical safety, how circuits work, the code, and how to prepare for a license.
+~~ plumbing | Plumbing | Learn water, drain and vent systems, the code, and how to prepare for a license.
+~~ hvac | HVAC | Learn heating, cooling and refrigeration, and prepare for the EPA 608 exam.
+~~ automotive | Automotive Service | A short introduction to vehicle systems and how technicians track down a problem.
+~~ industrial | Industrial Maintenance | A short introduction to keeping factory machines reliable, and to automation.
+~~ utility | Water and Utilities | A short introduction to the public water and utility systems a city depends on.
+~~ welding | Welding and Fabrication | A short introduction to reading shop drawings, checking quality and finding an apprenticeship.
+~~ entrepreneurship | Entrepreneurship | Find out what customers need, design an offer, and manage a small business day to day.
+~~ leadership | Leadership and Communication | Communicate clearly, make good decisions and settle conflict calmly.
+~~ financial_literacy | Financial Literacy | One complete course on building, managing and protecting your money.
+~~ money_basics | Money Basics | Learn to make a budget that works and start saving.
+~~ credit_debt | Credit and Debt | Learn how credit scores work, how to borrow wisely, and how to get out of debt.
+~~ college_pay | Paying for College | Find aid and scholarships, and borrow only what makes sense.
+~~ investing_basics | Investing Basics | Learn how long-term investing works, and what the risks are.
+~~ taxes101 | Taxes 101 | Learn what your tax forms mean, how filing works, and how to plan ahead.
+~~ small_biz_money | Money for Small Business | Learn to start, price, fund and protect a small business.
+~~ management | Advanced Management | Build stronger skills for leading teams and running an organization.
+~~ filmmaking | Filmmaking and Screenwriting | Develop a story, format a screenplay, and plan pictures, sound and production.
+~~ music | Music Production | Write, record, arrange and mix a song, then learn about rights and independent release.
+~~ publishing | Writing and Publishing | Build a writing routine, outline a book, revise it, and prepare it for publication.
+~~ black_history | Black History | Travel from the first people in Africa, through ancient kingdoms and freedom movements, to today.
+~~ autism | Understanding Autism | Learn what autism is, what daily life can be like, and how to give respectful support.
+~~ ministry | Ministry and Preaching | Learn the foundations of pastoral service, from preparing a message to caring for people.
+~~ citizenship | Citizenship and Green Card Prep | Study civics and English, and learn how Form N-400 and permanent residence work.
+~~ thinking | Thinking Skills | Pay attention, find patterns, reason from facts and solve problems, one short lesson at a time.
+~~ medterm | Medical Terminology | Learn the word parts and body systems that every healthcare worker uses.
+~~ cna | Nurse Aide (CNA) Prep | Study the knowledge a nurse aide needs, and get ready for the exam.
+~~ adn | Associate Degree Nursing | A short introduction to planning for a two-year nursing degree.
+~~ billing_coding | Billing and Coding | A short introduction to how a doctor's visit becomes a medical code and a bill.
+~~ biomed_tech | Biomedical Equipment | A short introduction to the people who keep medical machines working safely.
+~~ bloodborne | Bloodborne Awareness | A short introduction to how workplaces protect people from germs carried in blood.
+~~ bsn | Bachelor's in Nursing (BSN) | A short introduction to the reading, evidence and planning in a four-year nursing degree.
+~~ community_health | Community Health Worker | A short introduction to helping neighbors find care and services they can trust.
+~~ dental_assistant | Dental Assistant | A short introduction to how a dental office runs, and the assistant's role in it.
+~~ ekg | EKG Technician | A short introduction to the test that records the heart's electrical signal.
+~~ ems | Emergency Medical Services | A short introduction to what EMTs and paramedics do, and how they train.
+~~ health_admin | Health Administration | A short introduction to scheduling, records and running a medical office.
+~~ hipaa | HIPAA and Privacy | A short introduction to keeping health information private.
+~~ home_health | Home Health Aide | A short introduction to helping people live safely in their own homes.
+~~ imaging | Radiologic and Imaging Tech | A short introduction to X-rays, scans, and the people who make them.
+~~ lab_tech | Medical Laboratory Tech | A short introduction to how a lab tests samples and checks its results.
+~~ long_term_care | Long-Term Care | A short introduction to caring for older adults with dignity and teamwork.
+~~ lpn | Practical Nursing (LPN) | A short introduction to the practical nurse's job, and how to prepare for a program.
+~~ medical_assistant | Medical Assistant | A short introduction to the person who keeps a clinic visit moving.
+~~ mental_health | Behavioral Health Tech | A short introduction to supporting people in mental health care, with respect and clear limits.
+~~ ot | Occupational Therapy | A short introduction to helping people do the everyday activities that matter to them.
+~~ patient_care_tech | Patient Care Tech | A short introduction to hospital patient care, one step beyond the nurse aide role.
+~~ patient_rights | Patient Rights | A short introduction to consent, fair access and respectful communication.
+~~ patient_safety | Patient Safety | A short introduction to preventing infections and mistakes in healthcare.
+~~ pharmacy_tech | Pharmacy Technician | A short introduction to how a pharmacy fills orders accurately, with a pharmacist in charge.
+~~ phlebotomy | Phlebotomy | A short introduction to how blood samples are labeled, tracked and tested.
+~~ pt | Physical Therapy | A short introduction to how people regain strength and movement.
+~~ respiratory | Respiratory Therapy | A short introduction to the specialists who help people breathe.
+~~ rn | Registered Nursing (RN) | A short introduction to what registered nurses do, and how they think through care.
+~~ rn_bsn | RN to BSN Bridge | A short introduction for working nurses who want to finish a bachelor's degree.
+~~ sterile_processing | Sterile Processing | A short introduction to how surgical tools are cleaned, tracked and made ready.
+~~ surgical_tech | Surgical Technology | A short introduction to the operating room team and its tools.
+~~ tech_plus | Computer and IT Fundamentals | A full course on computers, software, networks and security that helps you prepare for CompTIA Tech+.
+~~ ai | AI and Digital Productivity | Learn to ask AI clear questions, check its answers and stay organized.
+~~ prompting | Complete Guide to Prompting | Learn a six-part recipe for telling AI exactly what you need.
+~~ it_support | IT Support | A short introduction to solving computer problems, one careful step at a time.
+~~ networking | Computer Networking | A short introduction to how computers find and talk to each other.
+~~ cybersecurity | Cybersecurity | A short introduction to protecting accounts, spotting phishing and responding to trouble.
+~~ cloud_foundations | Cloud Computing | A short introduction to running programs and storing files on someone else's computers.
+~~ data_analytics | Data Analytics | A short introduction to cleaning up data and showing it honestly.
+~~ database | Databases and SQL | A short introduction to storing information in tables and asking questions with SQL.
+~~ web_dev | Web Development | A short introduction to building your first web page.
+~~ project_management | Project Management | A short introduction to planning time, risks and teamwork for a project.

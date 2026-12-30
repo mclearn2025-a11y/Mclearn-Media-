@@ -1,0 +1,664 @@
+{
+"stops": {
+"intro": {
+"f": "intro.5dc0fbe9fe.mp3",
+"d": 20.45,
+"t": [
+[
+0.15,
+2.99
+],
+[
+3.41,
+7.27
+],
+[
+7.69,
+14.69
+],
+[
+15.11,
+18.28
+],
+[
+18.7,
+20.03
+]
+]
+},
+"education": {
+"f": "education.69287b37d9.mp3",
+"d": 47.93,
+"t": [
+[
+0.15,
+5.27
+],
+[
+5.69,
+11.28
+],
+[
+11.7,
+20.7
+],
+[
+21.12,
+25.84
+],
+[
+26.26,
+32.53
+],
+[
+32.95,
+43.21
+],
+[
+43.63,
+47.51
+]
+]
+},
+"prep": {
+"f": "prep.42402c8edc.mp3",
+"d": 28.45,
+"t": [
+[
+0.15,
+4.74
+],
+[
+5.16,
+10.47
+],
+[
+10.89,
+16.52
+],
+[
+16.94,
+22.72
+],
+[
+23.14,
+28.03
+]
+]
+},
+"trades": {
+"f": "trades.230d8d3c31.mp3",
+"d": 38.47,
+"t": [
+[
+0.15,
+3.33
+],
+[
+3.75,
+11.17
+],
+[
+11.59,
+22.37
+],
+[
+22.79,
+30.02
+],
+[
+30.44,
+38.05
+]
+]
+},
+"business": {
+"f": "business.1c95d5ca73.mp3",
+"d": 36.06,
+"t": [
+[
+0.15,
+3.18
+],
+[
+3.6,
+12.35
+],
+[
+12.77,
+17.91
+],
+[
+18.33,
+27.48
+],
+[
+27.9,
+31.01
+],
+[
+31.43,
+35.64
+]
+]
+},
+"arts": {
+"f": "arts.7e19a2366d.mp3",
+"d": 26.55,
+"t": [
+[
+0.15,
+3.84
+],
+[
+4.26,
+8.85
+],
+[
+9.27,
+16.56
+],
+[
+16.98,
+22.62
+],
+[
+23.04,
+26.13
+]
+]
+},
+"humanities": {
+"f": "humanities.974a1df03a.mp3",
+"d": 35.2,
+"t": [
+[
+0.15,
+5.89
+],
+[
+6.31,
+12.56
+],
+[
+12.98,
+19.57
+],
+[
+19.99,
+24.09
+],
+[
+24.51,
+29.16
+],
+[
+29.58,
+34.78
+]
+]
+},
+"health": {
+"f": "health.3c3b1b0ae5.mp3",
+"d": 69.68,
+"t": [
+[
+0.15,
+3.52
+],
+[
+3.94,
+13.35
+],
+[
+13.77,
+25.1
+],
+[
+25.52,
+34.33
+],
+[
+34.75,
+45.01
+],
+[
+45.43,
+51.85
+],
+[
+52.27,
+56.2
+],
+[
+56.62,
+61.71
+],
+[
+62.13,
+69.26
+]
+]
+},
+"technology": {
+"f": "technology.270b03c63e.mp3",
+"d": 33.9,
+"t": [
+[
+0.15,
+2.97
+],
+[
+3.39,
+9.51
+],
+[
+9.93,
+16.61
+],
+[
+17.03,
+22.74
+],
+[
+23.16,
+28.2
+],
+[
+28.62,
+33.48
+]
+]
+},
+"family": {
+"f": "family.988fec26d3.mp3",
+"d": 26.92,
+"t": [
+[
+0.15,
+3.76
+],
+[
+4.18,
+12.22
+],
+[
+12.64,
+17.18
+],
+[
+17.6,
+26.5
+]
+]
+},
+"finish": {
+"f": "finish.a17ce60fcb.mp3",
+"d": 22.44,
+"t": [
+[
+0.15,
+4.2
+],
+[
+4.62,
+9.36
+],
+[
+9.78,
+17.97
+],
+[
+18.39,
+22.02
+]
+]
+}
+},
+"courses": {
+"praxis5752": {
+"f": "c-praxis5752.6ddea53ab8.mp3",
+"d": 5.58
+},
+"praxis5001": {
+"f": "c-praxis5001.e3631e1d1b.mp3",
+"d": 8.38
+},
+"praxis_plt": {
+"f": "c-praxis_plt.f6bd7474d3.mp3",
+"d": 6.63
+},
+"for890": {
+"f": "c-for890.be87a2e722.mp3",
+"d": 6.37
+},
+"praxis5205": {
+"f": "c-praxis5205.14eb6b1f46.mp3",
+"d": 7.08
+},
+"praxis5355": {
+"f": "c-praxis5355.8ca918960a.mp3",
+"d": 6.84
+},
+"praxis5358": {
+"f": "c-praxis5358.afd4bfaed1.mp3",
+"d": 6.22
+},
+"praxis5362": {
+"f": "c-praxis5362.e64da56dcd.mp3",
+"d": 5.95
+},
+"praxis5412": {
+"f": "c-praxis5412.ae89771eaa.mp3",
+"d": 6.33
+},
+"nbpts_ens": {
+"f": "c-nbpts_ens.260a9565fc.mp3",
+"d": 7.78
+},
+"nbpts_ens_portfolio": {
+"f": "c-nbpts_ens_portfolio.96cfe8898d.mp3",
+"d": 8.0
+},
+"nbpts_gifted": {
+"f": "c-nbpts_gifted.87d5a5f633.mp3",
+"d": 7.87
+},
+"act": {
+"f": "c-act.018fc97492.mp3",
+"d": 7.31
+},
+"sat": {
+"f": "c-sat.3c42467581.mp3",
+"d": 8.23
+},
+"workkeys": {
+"f": "c-workkeys.5d8f760b16.mp3",
+"d": 5.33
+},
+"civil_service": {
+"f": "c-civil_service.6c491fb696.mp3",
+"d": 7.91
+},
+"jobsite_safety": {
+"f": "c-jobsite_safety.eca949fa44.mp3",
+"d": 6.78
+},
+"carpentry": {
+"f": "c-carpentry.64006c8d36.mp3",
+"d": 5.78
+},
+"electrician": {
+"f": "c-electrician.dc4d3678d0.mp3",
+"d": 6.65
+},
+"plumbing": {
+"f": "c-plumbing.9186c32b55.mp3",
+"d": 5.9
+},
+"hvac": {
+"f": "c-hvac.a376f83f41.mp3",
+"d": 7.08
+},
+"automotive": {
+"f": "c-automotive.488a540d0f.mp3",
+"d": 6.4
+},
+"industrial": {
+"f": "c-industrial.b444479165.mp3",
+"d": 6.63
+},
+"utility": {
+"f": "c-utility.555d8b931a.mp3",
+"d": 6.89
+},
+"welding": {
+"f": "c-welding.7b6a6d8d84.mp3",
+"d": 7.23
+},
+"entrepreneurship": {
+"f": "c-entrepreneurship.9b37df6bd3.mp3",
+"d": 6.65
+},
+"leadership": {
+"f": "c-leadership.b7b9368a3c.mp3",
+"d": 6.33
+},
+"financial_literacy": {
+"f": "c-financial_literacy.151e4ff969.mp3",
+"d": 5.61
+},
+"money_basics": {
+"f": "c-money_basics.3e2dae544e.mp3",
+"d": 4.16
+},
+"credit_debt": {
+"f": "c-credit_debt.e5adadb905.mp3",
+"d": 5.93
+},
+"college_pay": {
+"f": "c-college_pay.617ccbe076.mp3",
+"d": 5.09
+},
+"investing_basics": {
+"f": "c-investing_basics.a9a7d89698.mp3",
+"d": 5.07
+},
+"taxes101": {
+"f": "c-taxes101.793476e47a.mp3",
+"d": 5.95
+},
+"small_biz_money": {
+"f": "c-small_biz_money.4de2debaa8.mp3",
+"d": 5.5
+},
+"management": {
+"f": "c-management.1d86af467c.mp3",
+"d": 5.73
+},
+"filmmaking": {
+"f": "c-filmmaking.1fadf03366.mp3",
+"d": 6.72
+},
+"music": {
+"f": "c-music.e847110b2e.mp3",
+"d": 6.89
+},
+"publishing": {
+"f": "c-publishing.458a4bf141.mp3",
+"d": 6.67
+},
+"black_history": {
+"f": "c-black_history.ca67202445.mp3",
+"d": 6.82
+},
+"autism": {
+"f": "c-autism.7f35196db0.mp3",
+"d": 7.31
+},
+"ministry": {
+"f": "c-ministry.df7d79e8f6.mp3",
+"d": 7.01
+},
+"citizenship": {
+"f": "c-citizenship.02f69fcb7d.mp3",
+"d": 7.97
+},
+"thinking": {
+"f": "c-thinking.94b49ee7b0.mp3",
+"d": 7.72
+},
+"medterm": {
+"f": "c-medterm.a5f3a749c8.mp3",
+"d": 6.22
+},
+"cna": {
+"f": "c-cna.b40cc7af13.mp3",
+"d": 5.44
+},
+"adn": {
+"f": "c-adn.9533731687.mp3",
+"d": 5.44
+},
+"billing_coding": {
+"f": "c-billing_coding.81ae621dbd.mp3",
+"d": 6.54
+},
+"biomed_tech": {
+"f": "c-biomed_tech.84b0604354.mp3",
+"d": 6.14
+},
+"bloodborne": {
+"f": "c-bloodborne.c845a2fcf7.mp3",
+"d": 6.5
+},
+"bsn": {
+"f": "c-bsn.91c6fef574.mp3",
+"d": 6.97
+},
+"community_health": {
+"f": "c-community_health.9b4475d66d.mp3",
+"d": 6.54
+},
+"dental_assistant": {
+"f": "c-dental_assistant.1b85713d7a.mp3",
+"d": 6.27
+},
+"ekg": {
+"f": "c-ekg.75c0c5b469.mp3",
+"d": 5.93
+},
+"ems": {
+"f": "c-ems.e8cf859857.mp3",
+"d": 7.01
+},
+"health_admin": {
+"f": "c-health_admin.bc49e3e809.mp3",
+"d": 6.05
+},
+"hipaa": {
+"f": "c-hipaa.b1d4df220d.mp3",
+"d": 5.12
+},
+"home_health": {
+"f": "c-home_health.ecdf8107b0.mp3",
+"d": 5.54
+},
+"imaging": {
+"f": "c-imaging.4fb0868ded.mp3",
+"d": 6.52
+},
+"lab_tech": {
+"f": "c-lab_tech.ccfd042eef.mp3",
+"d": 6.27
+},
+"long_term_care": {
+"f": "c-long_term_care.84e2080ea9.mp3",
+"d": 5.88
+},
+"lpn": {
+"f": "c-lpn.6051b2e20e.mp3",
+"d": 6.5
+},
+"medical_assistant": {
+"f": "c-medical_assistant.42226e4067.mp3",
+"d": 5.37
+},
+"mental_health": {
+"f": "c-mental_health.91434a42f0.mp3",
+"d": 7.4
+},
+"ot": {
+"f": "c-ot.5da4477ab6.mp3",
+"d": 6.82
+},
+"patient_care_tech": {
+"f": "c-patient_care_tech.d8d0f20c0e.mp3",
+"d": 6.61
+},
+"patient_rights": {
+"f": "c-patient_rights.f876f3ce06.mp3",
+"d": 6.27
+},
+"patient_safety": {
+"f": "c-patient_safety.bae8a4922f.mp3",
+"d": 5.78
+},
+"pharmacy_tech": {
+"f": "c-pharmacy_tech.ebaaefbfbc.mp3",
+"d": 7.27
+},
+"phlebotomy": {
+"f": "c-phlebotomy.ad9d427961.mp3",
+"d": 5.67
+},
+"pt": {
+"f": "c-pt.164b611c9d.mp3",
+"d": 5.33
+},
+"respiratory": {
+"f": "c-respiratory.0044d984d2.mp3",
+"d": 5.09
+},
+"rn": {
+"f": "c-rn.f525256d13.mp3",
+"d": 6.16
+},
+"rn_bsn": {
+"f": "c-rn_bsn.ca62ac80ad.mp3",
+"d": 6.29
+},
+"sterile_processing": {
+"f": "c-sterile_processing.6c76f38663.mp3",
+"d": 6.25
+},
+"surgical_tech": {
+"f": "c-surgical_tech.e68a73c413.mp3",
+"d": 5.67
+},
+"tech_plus": {
+"f": "c-tech_plus.9c60091d5c.mp3",
+"d": 8.89
+},
+"ai": {
+"f": "c-ai.878bb032e3.mp3",
+"d": 6.95
+},
+"prompting": {
+"f": "c-prompting.69adaf0f52.mp3",
+"d": 5.9
+},
+"it_support": {
+"f": "c-it_support.0b498c3b15.mp3",
+"d": 6.33
+},
+"networking": {
+"f": "c-networking.d4ebe0177e.mp3",
+"d": 5.44
+},
+"cybersecurity": {
+"f": "c-cybersecurity.a9090f33d8.mp3",
+"d": 6.74
+},
+"cloud_foundations": {
+"f": "c-cloud_foundations.9c9f40655d.mp3",
+"d": 6.99
+},
+"data_analytics": {
+"f": "c-data_analytics.4f7c5ea9c6.mp3",
+"d": 5.41
+},
+"database": {
+"f": "c-database.896990c2e8.mp3",
+"d": 7.08
+},
+"web_dev": {
+"f": "c-web_dev.4427340af0.mp3",
+"d": 4.71
+},
+"project_management": {
+"f": "c-project_management.609f0da0b3.mp3",
+"d": 6.01
+}
+}
+}

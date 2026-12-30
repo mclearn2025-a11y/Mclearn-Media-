@@ -17,7 +17,7 @@ function roomHome(){
   const h = document.querySelector('#main .st-home'); if (!h || h.querySelector('.rm-six')) return;
   const next = h.querySelector('.st-next'), T = [['#learning', 'learning', tx('My courses', 'Mis cursos'), tx('Pick up where you stopped', 'Sigue donde quedaste')], ['#schools', 'schools', tx('Find a course', 'Buscar un curso'), tx('Look by school', 'Busca por escuela')], ['#practice', 'practice', tx('Practice', 'Practicar'), tx('Questions with reasons', 'Preguntas explicadas')], ['#writing', 'writing', tx('Writing center', 'Centro de escritura'), tx('Papers, books, emails', 'Trabajos, libros, correos')], ['kids/', 'family', tx('Elementary school', 'Escuela primaria'), tx('Kindergarten to grade 5', 'Kínder a 5.º grado')], ['#studyhelp', 'chat', tx('Get help', 'Pedir ayuda'), tx('Tutor and counselor', 'Tutor y consejero')]];
   const six = document.createElement('section'); six.className = 'st-sec rm-six'; six.innerHTML = `<h2 class="st-h">${esc(tx('What do you want to do?', '¿Qué quieres hacer?'))}</h2><nav class="st-grid" aria-label="${esc(tx('Main choices', 'Opciones principales'))}">${T.map(t => stTile(t)).join('')}</nav>`;
-  (next || h.firstElementChild).after(six);
+  (next || h.firstElementChild).after(six); six.insertAdjacentHTML('beforeend', tourLink());
   const all = [...h.children].filter(e => e !== six && e !== next && !e.matches('header,.st-anchor,.st-note,.rm-more') && !(e.querySelector('#stmine')));
   const mine = [...h.children].find(e => e.querySelector('#stmine')); if (mine) six.after(mine);
   all.forEach(e => { const id = (e.querySelector('h2') || {}).textContent || '';
