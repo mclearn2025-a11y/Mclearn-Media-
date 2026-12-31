@@ -185,6 +185,7 @@ function applyFull(c, d){
   c.crosswalk = d.crosswalk || null;
   c.syllabus = d.syllabus || null;
   c.finalTest = d.finalTest || null;
+  c.starterTerms = d.starterTerms || null;
   c.pacing = Array.isArray(d.pacing) ? d.pacing : null;
   c.written = d.written || null;
   c.writtenIntro = d.writtenIntro || null;
@@ -645,6 +646,7 @@ V.lesson = (c, i) => {
     ${l.apply ? `<section style="margin:22px 0"><h2>Apply it</h2><p>${esc(l.apply)}</p><label class="sr" for="ap">My work for this task</label><textarea id="ap" data-note="apply:${esc(key)}" maxlength="5000" placeholder="Write your work here. It saves on this device.">${esc(S.lessonNotes['apply:' + key] || '')}</textarea>
       ${typeof teachApply === 'function' ? teachApply(c, i) : ''}
       <div class="row" style="margin-top:8px"><button class="btn sm quiet" data-act="saveApply" data-c="${c.id}" data-i="${i}">Save to my portfolio</button></div></section>` : ''}
+    ${typeof lessonTestHTML === 'function' ? lessonTestHTML(c, i) : ''}
     ${typeof lessonAidsHTML === 'function' ? lessonAidsHTML(c, i) : ''}
     ${typeof lessonClearHTML === 'function' ? lessonClearHTML(c, i) : ''}
     ${l.sources && l.sources.length ? `<section style="margin:22px 0"><h2>Sources and further reading</h2><ul class="list small">${l.sources.map(s => `<li><a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a></li>`).join('')}</ul></section>` : ''}

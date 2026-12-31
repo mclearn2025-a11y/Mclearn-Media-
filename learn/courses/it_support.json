@@ -748,5 +748,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Hardware",
+      "d": "The parts of a computer you can touch."
+    },
+    {
+      "t": "Operating system",
+      "d": "The main software that runs a computer, such as Windows or macOS."
+    },
+    {
+      "t": "Ticket",
+      "d": "A record of one user's problem and what was done about it."
+    },
+    {
+      "t": "Troubleshooting",
+      "d": "Finding the cause of a problem one step at a time."
+    },
+    {
+      "t": "Escalation",
+      "d": "Passing a problem to someone with more skill or access."
+    },
+    {
+      "t": "Reproduce the problem",
+      "d": "Making the same error happen again so you can study it."
+    },
+    {
+      "t": "Knowledge base",
+      "d": "A shared library of known fixes."
+    },
+    {
+      "t": "Permission",
+      "d": "What an account is allowed to open or change."
+    }
+  ]
 }

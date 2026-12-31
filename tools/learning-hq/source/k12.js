@@ -187,7 +187,7 @@ function k12CourseView(c){
     <div class="row">${nx ? `<a class="btn" href="#k12/${c.cid}/${nx.id}">${st.tried ? 'Continue' : 'Start'}: ${esc(nx.t)}</a>` : `<a class="btn" href="#k12/${c.cid}/cert">${ico('star')} View your certificate</a>`}</div>
     ${nx ? `<p class="small muted">Master all ${st.n} skills to earn your McLearn Media certificate of completion.</p>` : ''}</div></div></section>
   <section class="band" aria-labelledby="k12sk"><h2 id="k12sk" class="h3">Skills</h2><ol class="k12-skills">${k12Skills(c.g, c.sub).map((x, i) => { const r = k12Rec(c.cid, x.id);
-    return `<li class="${r && r.best >= 80 ? 'ok' : ''}"><span class="k12-n" aria-hidden="true">${i + 1}</span><div class="k12-st"><a href="#k12/${c.cid}/${x.id}">${esc(x.t)}</a><small class="muted">${esc(x.std)}${r ? ` · best ${r.best}%` : ''}${r && r.best >= 80 ? ' · mastered' : ''}</small></div>${k12Stars(r ? r.stars : 0)}</li>`; }).join('')}</ol></section>
+    return `<li class="${r && r.best >= 80 ? 'ok' : ''}"><span class="k12-n" aria-hidden="true">${i + 1}</span><div class="k12-st"><a href="#k12/${c.cid}/${x.id}">${esc(x.t)}</a><small class="muted">${esc(x.std)}${r ? ` · best ${r.best}%` : ''}${r && r.best >= 90 ? ' · ★ mastered' : r && r.best >= 80 ? ' · ✓ passed' : ''}</small></div>${k12Stars(r ? r.stars : 0)}</li>`; }).join('')}</ol></section>
   <p class="small muted">Standards codes are ${c.sub === 'sci' ? 'Next Generation Science Standards (NGSS) performance expectations' : c.sub === 'soc' ? 'topics most state social studies standards cover (states write their own social studies standards)' : 'Common Core State Standards' + (c.sub === 'math' ? ' for Mathematics' : ' for English Language Arts')}. Your state may use its own standards. <a href="#mystate">My state</a></p>
   </div>`;
 }
@@ -297,8 +297,8 @@ function k12Finish(){
 }
 function k12Results(c, sk){
   const T = K12S, R = T.result || {p:0, sc:0, n:T.items.length, stars:1}, list = k12Skills(c.g, c.sub), nx = k12Next(c.g, c.sub);
-  const msg = R.p === 100 ? 'Perfect score! You mastered this skill.' : R.p >= 80 ? 'Great work! You mastered this skill.' : R.p >= 50 ? 'Good try. Look at the ones you missed, then practice again to reach 80%.' : 'Keep going. Read Learn it again, use the hints, and try another set.';
-  return `<div class="band qbox k12-res">${R.cert ? `<div class="k12-cert-note" role="status"><b>${ico('star')} You finished the whole course!</b> Every skill is mastered. <a class="btn sm" href="#k12/${c.cid}/cert">Get your certificate of completion</a></div>` : ''}
+  const msg = R.p === 100 ? 'Perfect score! You mastered this skill.' : R.p >= 90 ? 'Great work! You mastered this skill.' : R.p >= 80 ? 'Great work! You passed this skill. Score 90% or more to master it.' : R.p >= 50 ? 'Good try. Look at the ones you missed, then practice again to reach 80%.' : 'Keep going. Read Learn it again, use the hints, and try another set.';
+  return `<div class="band qbox k12-res">${R.cert ? `<div class="k12-cert-note" role="status"><b>${ico('star')} You finished the whole course!</b> You passed every skill. <a class="btn sm" href="#k12/${c.cid}/cert">Get your certificate of completion</a></div>` : ''}
     <h2>Practice set complete</h2><p class="muted">${esc(sk.t)}</p>
     <div class="k12-resrow"><div class="score">${R.sc}/${R.n}</div>${k12Stars(R.stars)}</div>
     <p>${R.p}% correct. ${msg}</p>

@@ -720,5 +720,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Phlebotomy",
+      "d": "Drawing blood for tests or donation."
+    },
+    {
+      "t": "Requisition",
+      "d": "The order form that lists the tests wanted."
+    },
+    {
+      "t": "Specimen label",
+      "d": "The tag that ties a sample to the right patient."
+    },
+    {
+      "t": "Traceability",
+      "d": "Being able to follow a sample back through every step."
+    },
+    {
+      "t": "Preanalytical error",
+      "d": "A mistake made before the sample is tested."
+    },
+    {
+      "t": "Sharps container",
+      "d": "A hard, closed box for used needles."
+    },
+    {
+      "t": "Supervised practice",
+      "d": "Doing a skill while a qualified person watches."
+    },
+    {
+      "t": "Hemolysis",
+      "d": "Red blood cells breaking open, which can spoil a sample."
+    }
+  ]
 }

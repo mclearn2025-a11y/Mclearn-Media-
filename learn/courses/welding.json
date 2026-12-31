@@ -748,5 +748,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Weld joint",
+      "d": "The place where two pieces of metal meet and are joined."
+    },
+    {
+      "t": "Filler metal",
+      "d": "Metal added while joining to help fill the gap."
+    },
+    {
+      "t": "Base metal",
+      "d": "The pieces being joined."
+    },
+    {
+      "t": "Welding symbol",
+      "d": "A mark on a drawing that tells the size and type of weld."
+    },
+    {
+      "t": "Tolerance",
+      "d": "How much a size may differ from the drawing."
+    },
+    {
+      "t": "Arc",
+      "d": "The hot electric spark that melts the metal."
+    },
+    {
+      "t": "Apprenticeship",
+      "d": "Paid training on the job with classroom learning."
+    },
+    {
+      "t": "Porosity",
+      "d": "Tiny gas holes trapped in a weld."
+    }
+  ]
 }

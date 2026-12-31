@@ -720,5 +720,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "X-ray",
+      "d": "A picture made with a small amount of ionizing radiation passing through the body."
+    },
+    {
+      "t": "Ultrasound",
+      "d": "A picture made with sound waves."
+    },
+    {
+      "t": "MRI",
+      "d": "A picture made with strong magnets and radio waves."
+    },
+    {
+      "t": "CT scan",
+      "d": "Many X-ray views joined by a computer into slices."
+    },
+    {
+      "t": "Modality",
+      "d": "One type of imaging."
+    },
+    {
+      "t": "Radiologist",
+      "d": "The physician who reads the pictures and writes the report."
+    },
+    {
+      "t": "Radiologic technologist",
+      "d": "The trained worker who takes the pictures."
+    },
+    {
+      "t": "Motion blur",
+      "d": "A fuzzy picture caused by movement."
+    }
+  ]
 }

@@ -720,5 +720,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Observation",
+      "d": "Something you saw, heard or measured."
+    },
+    {
+      "t": "Inference",
+      "d": "A guess about what something means."
+    },
+    {
+      "t": "Handoff",
+      "d": "Passing care and information to the next worker."
+    },
+    {
+      "t": "Reporting chain",
+      "d": "Who you tell first, next and after that."
+    },
+    {
+      "t": "Charge nurse",
+      "d": "The nurse in charge of a unit during a shift."
+    },
+    {
+      "t": "Intake and output",
+      "d": "What a patient drinks or is given, and the fluids that leave the body."
+    },
+    {
+      "t": "Assignment",
+      "d": "The patients and tasks given to you for a shift."
+    },
+    {
+      "t": "Timestamp",
+      "d": "The exact date and time written with a note."
+    }
+  ]
 }

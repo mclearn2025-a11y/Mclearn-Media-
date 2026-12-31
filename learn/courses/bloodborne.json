@@ -748,5 +748,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Bloodborne pathogen",
+      "d": "A germ carried in blood that can cause disease."
+    },
+    {
+      "t": "Exposure control plan",
+      "d": "An employer's written plan for lowering contact with blood."
+    },
+    {
+      "t": "Engineering control",
+      "d": "Equipment that removes or blocks a hazard, such as a sharps container."
+    },
+    {
+      "t": "Work-practice control",
+      "d": "A safer way of doing a task."
+    },
+    {
+      "t": "Personal protective equipment",
+      "d": "Gloves, gowns, masks and eyewear that shield the worker."
+    },
+    {
+      "t": "Exposure incident",
+      "d": "Contact with blood through the eyes, mouth, broken skin or a needlestick."
+    },
+    {
+      "t": "Standard precautions",
+      "d": "Treating all blood and most body fluids as if they could spread infection."
+    },
+    {
+      "t": "Sharps",
+      "d": "Needles, blades and other items that can cut or pierce skin."
+    }
+  ]
 }

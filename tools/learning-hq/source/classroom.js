@@ -33,7 +33,7 @@ function vcStepOf(el){
   if (cl.contains('voice-studio')) return 'notes';
   if (cl.contains('preview') || cl.contains('wf-prev') || id === 'watch' || cl.contains('watch') || cl.contains('goals') || cl.contains('objective') || cl.contains('mastery-banner') || cl.contains('mb')) return 'watch';
   if (el.tagName === 'FIGURE' || cl.contains('aids')) return 'see';
-  if (id === 'qc' || id === 'think' || /^(Practice exercises|Ejercicios de práctica|Quick check|Comprobación rápida)/i.test(h)) return 'check';
+  if (id === 'qc' || id === 'think' || id === 'lt' || /^(Practice exercises|Ejercicios de práctica|Quick check|Comprobación rápida)/i.test(h)) return 'check';
   if (/^(Apply it|Aplícalo)/i.test(h) || cl.contains('clear') || id === 'clear') return 'apply';
   if ((cl.contains('row') && el.querySelector('[data-act="toggleLesson"], [data-act="startSet"]')) || (el.tagName === 'P' && (cl.contains('tiny') || el.querySelector('[data-act*="eport"], [data-act*="Report"]')))) return 'apply';
   if (/^(Sources and further reading|Fuentes)/i.test(h)) return 'notes';

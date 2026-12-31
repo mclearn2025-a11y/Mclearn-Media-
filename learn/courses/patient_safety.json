@@ -748,5 +748,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Near miss",
+      "d": "A mistake that was caught before it hurt anyone."
+    },
+    {
+      "t": "Hand hygiene",
+      "d": "Washing or sanitizing hands at the right times."
+    },
+    {
+      "t": "Safety culture",
+      "d": "A workplace where people feel free to speak up about danger."
+    },
+    {
+      "t": "Contributing factor",
+      "d": "Something that helped a problem happen."
+    },
+    {
+      "t": "Incident report",
+      "d": "A factual record of something that went wrong or almost did."
+    },
+    {
+      "t": "Layered controls",
+      "d": "Using several protections together, in case one fails."
+    },
+    {
+      "t": "Process measure",
+      "d": "A check of whether the planned steps were done."
+    },
+    {
+      "t": "Just culture",
+      "d": "Fair treatment that looks at the system, not only at blame."
+    }
+  ]
 }

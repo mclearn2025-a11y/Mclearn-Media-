@@ -720,5 +720,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Perioperative",
+      "d": "The time before, during and after surgery."
+    },
+    {
+      "t": "Sterile field",
+      "d": "The germ-free area around the surgery."
+    },
+    {
+      "t": "Surgical technologist",
+      "d": "The team member who prepares and passes instruments."
+    },
+    {
+      "t": "Circulating nurse",
+      "d": "The registered nurse who manages the room outside the germ-free area."
+    },
+    {
+      "t": "Surgical count",
+      "d": "Checking that every sponge, needle and tool is accounted for."
+    },
+    {
+      "t": "Time-out",
+      "d": "A pause to confirm the right patient, procedure and place."
+    },
+    {
+      "t": "Program accreditation",
+      "d": "Outside approval that a school meets set standards."
+    },
+    {
+      "t": "Scrub",
+      "d": "Washing hands and arms in a set way before surgery."
+    }
+  ]
 }

@@ -720,5 +720,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Claim",
+      "d": "A request for payment sent to a health plan."
+    },
+    {
+      "t": "Payer",
+      "d": "The insurer or program that pays for care."
+    },
+    {
+      "t": "Diagnosis code",
+      "d": "A standard code for the patient's condition."
+    },
+    {
+      "t": "Procedure code",
+      "d": "A standard code for the service that was done."
+    },
+    {
+      "t": "Denial",
+      "d": "A payer's decision not to pay for a service."
+    },
+    {
+      "t": "Appeal",
+      "d": "A formal request to have a payment decision looked at again."
+    },
+    {
+      "t": "Audit trail",
+      "d": "A dated record of who did what and when."
+    },
+    {
+      "t": "Eligibility",
+      "d": "Whether a person is covered by a plan on a certain date."
+    }
+  ]
 }

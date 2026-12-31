@@ -748,5 +748,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Pharmacist",
+      "d": "The licensed professional who checks prescriptions and counsels patients."
+    },
+    {
+      "t": "Lot number",
+      "d": "A code that shows which batch a product came from."
+    },
+    {
+      "t": "Expiration date",
+      "d": "The day after which a product should not be used."
+    },
+    {
+      "t": "Strength",
+      "d": "How much drug is in each unit, such as one tablet."
+    },
+    {
+      "t": "Dosage form",
+      "d": "The shape a medicine comes in, such as a tablet or liquid."
+    },
+    {
+      "t": "Look-alike names",
+      "d": "Medicines that are easy to mix up because they are spelled nearly the same."
+    },
+    {
+      "t": "Inventory",
+      "d": "All the products on hand and the record of them."
+    },
+    {
+      "t": "State board of pharmacy",
+      "d": "The agency that sets the rules for pharmacy workers."
+    }
+  ]
 }

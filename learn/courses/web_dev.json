@@ -748,5 +748,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "HTML",
+      "d": "The language that gives a page its structure."
+    },
+    {
+      "t": "CSS",
+      "d": "The language that controls how a page looks."
+    },
+    {
+      "t": "JavaScript",
+      "d": "The language that makes a page respond to people."
+    },
+    {
+      "t": "Semantic tag",
+      "d": "A page element whose name tells its meaning, such as nav or button."
+    },
+    {
+      "t": "Responsive design",
+      "d": "Layouts that fit phones, tablets and computers."
+    },
+    {
+      "t": "Alt text",
+      "d": "Words that describe a picture for people who cannot see it."
+    },
+    {
+      "t": "Media query",
+      "d": "A rule that applies styles only at certain screen sizes."
+    },
+    {
+      "t": "Focus outline",
+      "d": "The visible ring that shows where the keyboard is on a page."
+    }
+  ]
 }

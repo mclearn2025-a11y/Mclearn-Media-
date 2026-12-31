@@ -91,7 +91,7 @@ function unitMasteryHTML(c, u){
   if (!c.full || !c.units) return '';
   const r = mRec(c, u);
   const st = !r ? tx('Not taken yet', 'Aún no la tomas') : r.best >= MASTER_PCT ? tx(`Mastered (${r.best}%)`, `Dominada (${r.best}%)`) : tx(`Best so far ${r.best}%. ${MASTER_PCT}% masters it.`, `Mejor resultado ${r.best}%. Con ${MASTER_PCT}% la dominas.`);
-  return `<div class="row mchk" style="margin:10px 0;align-items:center"><span class="small"><b>${tx('Unit mastery check', 'Prueba de dominio de la unidad')}:</b> ${esc(st)}</span><button class="btn sm ${r && r.best >= MASTER_PCT ? 'quiet' : ''}" data-act="mStart" data-c="${c.slug}" data-u="${u}">${r ? tx('Take it again', 'Tomarla de nuevo') : tx(`Take the Unit ${u + 1} check`, `Tomar la prueba de la unidad ${u + 1}`)}</button></div>`;
+  return `<div class="row mchk" style="margin:10px 0;align-items:center"><span class="small"><b>${tx('Unit mastery check', 'Prueba de dominio de la unidad')}:</b> ${esc(st)}</span><button class="btn sm ${r && r.best >= MASTER_PCT ? 'quiet' : ''}" data-act="mStart" data-c="${c.slug}" data-u="${u}">${r ? tx('Take it again', 'Tomarla de nuevo') : tx(`Take the Unit ${u + 1} check`, `Tomar la prueba de la unidad ${u + 1}`)}</button>${typeof ltPassed === 'function' ? (() => { const L = mUnitLessons(c, u).filter(i => ltReady(c, i)), n = L.filter(i => ltPassed(c, i)).length; return L.length ? `<span class="small muted">${tx(`Lesson tests passed: ${n} of ${L.length}`, `Pruebas de lección aprobadas: ${n} de ${L.length}`)}</span>` : ''; })() : ''}</div>`;
 }
 const masteryChip = (c, u) => c.full && mastered(c, u) ? ` <span class="pill small">${tx('Mastered', 'Dominada')}</span>` : '';
 

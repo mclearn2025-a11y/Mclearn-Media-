@@ -776,5 +776,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Asset",
+      "d": "Something of value that needs protection."
+    },
+    {
+      "t": "Threat",
+      "d": "Something that could cause harm."
+    },
+    {
+      "t": "Vulnerability",
+      "d": "A weakness that could be used to cause harm."
+    },
+    {
+      "t": "Least privilege",
+      "d": "Giving each person only the access the job needs."
+    },
+    {
+      "t": "Phishing",
+      "d": "Fake messages that try to trick you into giving up information."
+    },
+    {
+      "t": "Multifactor authentication",
+      "d": "Signing in with two or more kinds of proof."
+    },
+    {
+      "t": "Backup",
+      "d": "A spare copy of data kept in case the first is lost."
+    },
+    {
+      "t": "Incident report",
+      "d": "A prompt record of a suspected security problem sent to the right team."
+    }
+  ]
 }

@@ -748,5 +748,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Front office",
+      "d": "The part of a clinic that handles check-in, phones and scheduling."
+    },
+    {
+      "t": "Back office",
+      "d": "The part of a clinic where staff help with exams and care."
+    },
+    {
+      "t": "Patient identifiers",
+      "d": "Two facts, such as full name and birth date, used to match a person to a record."
+    },
+    {
+      "t": "Electronic health record",
+      "d": "A patient's chart kept on a computer."
+    },
+    {
+      "t": "Vital signs",
+      "d": "Temperature, pulse, breathing rate and blood pressure."
+    },
+    {
+      "t": "Intake",
+      "d": "Gathering a patient's information at the start of a visit."
+    },
+    {
+      "t": "Certification",
+      "d": "Proof from an issuer that you met its set standard."
+    },
+    {
+      "t": "Reconcile",
+      "d": "To compare two records and fix the differences through the right person."
+    }
+  ]
 }

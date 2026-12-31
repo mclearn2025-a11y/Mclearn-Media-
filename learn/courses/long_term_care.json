@@ -720,5 +720,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Nursing home",
+      "d": "A place that gives round-the-clock care and help."
+    },
+    {
+      "t": "Assisted living",
+      "d": "Housing with some help, for people who can do much for themselves."
+    },
+    {
+      "t": "Person-centered care",
+      "d": "Planning around what matters to the resident."
+    },
+    {
+      "t": "Continuity of care",
+      "d": "Steady care that carries on across shifts and staff."
+    },
+    {
+      "t": "Resident rights",
+      "d": "Protections such as privacy, choice and respect."
+    },
+    {
+      "t": "Care conference",
+      "d": "A meeting where staff, resident and family talk about the plan."
+    },
+    {
+      "t": "Ombudsman",
+      "d": "A person outside the home who helps settle residents' complaints."
+    },
+    {
+      "t": "Shift report",
+      "d": "Information passed from the staff leaving to the staff arriving."
+    }
+  ]
 }

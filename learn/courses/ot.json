@@ -720,5 +720,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Occupation",
+      "d": "Any daily activity that matters to a person, not only a job."
+    },
+    {
+      "t": "Adaptation",
+      "d": "Changing a task or tool so a person can do it."
+    },
+    {
+      "t": "Participation",
+      "d": "Taking part in home, school, work or community life."
+    },
+    {
+      "t": "Occupational therapist",
+      "d": "The licensed professional who evaluates and plans this therapy."
+    },
+    {
+      "t": "Occupational therapy assistant",
+      "d": "The professional who carries out treatment under a therapist's supervision."
+    },
+    {
+      "t": "Adaptive equipment",
+      "d": "Tools such as a long-handled reacher that make a task easier."
+    },
+    {
+      "t": "Fine motor skills",
+      "d": "Small movements of the hands and fingers."
+    },
+    {
+      "t": "Person-centered goal",
+      "d": "An aim the client chose because it matters to them."
+    }
+  ]
 }

@@ -720,5 +720,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Active listening",
+      "d": "Giving full attention and saying back what you heard."
+    },
+    {
+      "t": "Person-first language",
+      "d": "Naming the individual before the condition."
+    },
+    {
+      "t": "Stigma",
+      "d": "Unfair negative beliefs about a group or condition."
+    },
+    {
+      "t": "Peer support",
+      "d": "Help from someone who has been through something similar."
+    },
+    {
+      "t": "Supervision",
+      "d": "Regular guidance from a more experienced professional."
+    },
+    {
+      "t": "Confidentiality",
+      "d": "Keeping private what people share, within the limits of the law."
+    },
+    {
+      "t": "Boundary",
+      "d": "A clear limit that keeps a helping relationship safe."
+    },
+    {
+      "t": "Neutral language",
+      "d": "Words that describe without judging."
+    }
+  ]
 }

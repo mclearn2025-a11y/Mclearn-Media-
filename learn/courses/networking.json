@@ -748,5 +748,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "IP address",
+      "d": "A number that identifies a device on a network."
+    },
+    {
+      "t": "DNS",
+      "d": "The service that turns a website name into a number computers use."
+    },
+    {
+      "t": "Router",
+      "d": "The device that sends data between networks."
+    },
+    {
+      "t": "Switch",
+      "d": "The device that connects devices inside one local network."
+    },
+    {
+      "t": "LAN",
+      "d": "A network in one place, such as a home or office."
+    },
+    {
+      "t": "WAN",
+      "d": "A network that covers a wide area, such as many cities."
+    },
+    {
+      "t": "Bandwidth",
+      "d": "How much data can move in a set time."
+    },
+    {
+      "t": "Latency",
+      "d": "The delay before data arrives."
+    }
+  ]
 }

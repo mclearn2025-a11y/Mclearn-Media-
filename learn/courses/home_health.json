@@ -720,5 +720,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Home health aide",
+      "d": "A trained worker who helps clients with daily tasks where they live."
+    },
+    {
+      "t": "Care plan",
+      "d": "Written directions for the help a client should get."
+    },
+    {
+      "t": "Visit note",
+      "d": "A record of what was done and seen at one stop."
+    },
+    {
+      "t": "Client preference",
+      "d": "The way a person likes things to be done."
+    },
+    {
+      "t": "Professional boundary",
+      "d": "The line between helping on the job and getting too personally involved."
+    },
+    {
+      "t": "Activities of daily living",
+      "d": "Bathing, dressing, eating, using the toilet and moving around."
+    },
+    {
+      "t": "Supervising nurse",
+      "d": "The licensed person who oversees an aide's work."
+    },
+    {
+      "t": "Change in condition",
+      "d": "Something new or different about a client that must be reported."
+    }
+  ]
 }

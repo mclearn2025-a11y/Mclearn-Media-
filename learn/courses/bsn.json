@@ -776,5 +776,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Population",
+      "d": "The whole group a study wants to learn about."
+    },
+    {
+      "t": "Sample",
+      "d": "The smaller group that was actually studied."
+    },
+    {
+      "t": "Correlation",
+      "d": "Two things that change together, without proof that one causes the other."
+    },
+    {
+      "t": "Rate",
+      "d": "A count compared with the size of the group over a set time."
+    },
+    {
+      "t": "Peer review",
+      "d": "Experts checking a study before a journal publishes it."
+    },
+    {
+      "t": "Paraphrase",
+      "d": "Putting a source's idea fully into your own words, with credit."
+    },
+    {
+      "t": "Plagiarism",
+      "d": "Using someone else's words or ideas without giving credit."
+    },
+    {
+      "t": "Outcome",
+      "d": "The result a study measures."
+    }
+  ]
 }

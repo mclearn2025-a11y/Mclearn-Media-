@@ -748,5 +748,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Table",
+      "d": "Data kept in rows and columns."
+    },
+    {
+      "t": "Primary key",
+      "d": "A value that identifies one row and no other."
+    },
+    {
+      "t": "Foreign key",
+      "d": "A value that points to a row in another table."
+    },
+    {
+      "t": "Query",
+      "d": "A question you ask the data."
+    },
+    {
+      "t": "WHERE",
+      "d": "The part of an SQL statement that keeps only matching rows."
+    },
+    {
+      "t": "JOIN",
+      "d": "The part of an SQL statement that combines related tables."
+    },
+    {
+      "t": "Transaction",
+      "d": "A group of changes that all succeed or all fail."
+    },
+    {
+      "t": "Constraint",
+      "d": "A rule that keeps bad data out."
+    }
+  ]
 }

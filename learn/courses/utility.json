@@ -748,5 +748,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Water treatment",
+      "d": "Making water safe to drink."
+    },
+    {
+      "t": "Wastewater",
+      "d": "Used water that goes down drains and toilets."
+    },
+    {
+      "t": "Distribution system",
+      "d": "The pipes that carry clean water to homes."
+    },
+    {
+      "t": "Operator log",
+      "d": "A dated record of readings and work."
+    },
+    {
+      "t": "Trend",
+      "d": "A pattern seen across many readings."
+    },
+    {
+      "t": "Limit",
+      "d": "The highest or lowest value that is allowed."
+    },
+    {
+      "t": "Asset tag",
+      "d": "The number that names one piece of equipment."
+    },
+    {
+      "t": "Operator certification",
+      "d": "Proof that a worker met the state's rules to run a plant."
+    }
+  ]
 }

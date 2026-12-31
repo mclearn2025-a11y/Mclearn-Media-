@@ -720,5 +720,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Electrocardiogram",
+      "d": "A tracing of the heart's electrical activity over time."
+    },
+    {
+      "t": "Waveform",
+      "d": "The shape a signal makes on a tracing."
+    },
+    {
+      "t": "Artifact",
+      "d": "Unwanted marks on a tracing caused by movement or equipment."
+    },
+    {
+      "t": "Electrode",
+      "d": "A sticky pad on the skin that picks up the signal."
+    },
+    {
+      "t": "Interpretation",
+      "d": "Deciding what a tracing means, which is done by authorized professionals."
+    },
+    {
+      "t": "Signal quality",
+      "d": "How clear and steady a recording is."
+    },
+    {
+      "t": "Baseline",
+      "d": "The flat line on a tracing between beats."
+    },
+    {
+      "t": "Competency check",
+      "d": "Watching a trainee do a task to confirm it is done right."
+    }
+  ]
 }

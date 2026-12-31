@@ -748,5 +748,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Uptime",
+      "d": "Hours a machine is running as it should."
+    },
+    {
+      "t": "Downtime",
+      "d": "Hours a machine is not working."
+    },
+    {
+      "t": "Preventive maintenance",
+      "d": "Planned service done before a failure."
+    },
+    {
+      "t": "Work order",
+      "d": "A written request that tells what to fix, where and by whom."
+    },
+    {
+      "t": "Sensor",
+      "d": "A part that measures something such as heat or motion."
+    },
+    {
+      "t": "Lockout/tagout",
+      "d": "Shutting off and locking energy sources before service."
+    },
+    {
+      "t": "Root cause",
+      "d": "The deepest reason a failure happened."
+    },
+    {
+      "t": "Reliability",
+      "d": "How well a machine keeps working without failing."
+    }
+  ]
 }

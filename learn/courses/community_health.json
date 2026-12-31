@@ -720,5 +720,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Community health worker",
+      "d": "A trusted local person who helps neighbors find and use services."
+    },
+    {
+      "t": "Resource directory",
+      "d": "A checked list of services, contacts and who can use them."
+    },
+    {
+      "t": "Referral",
+      "d": "Connecting a person with another service."
+    },
+    {
+      "t": "Barrier to care",
+      "d": "Something that makes it hard to get help, such as no ride."
+    },
+    {
+      "t": "Qualified interpreter",
+      "d": "A trained person who turns speech from one language into another."
+    },
+    {
+      "t": "Outreach",
+      "d": "Going to where people are to share information."
+    },
+    {
+      "t": "Needs assessment",
+      "d": "Finding out what a community lacks and what it already has."
+    },
+    {
+      "t": "Follow-up",
+      "d": "Checking later to see whether the help worked."
+    }
+  ]
 }

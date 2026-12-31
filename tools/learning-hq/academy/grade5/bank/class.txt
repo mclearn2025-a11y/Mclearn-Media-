@@ -1,0 +1,288 @@
+# What each decimal place is worth
+m Match each digit to what it is worth in 3.627. | the 6 == 6 tenths | the 2 == 2 hundredths | the 7 == 7 thousandths | the 3 == 3 ones
+# Read and write decimals to thousandths
+m Match the words to the number. | four tenths == 0.4 | four hundredths == 0.04 | four thousandths == 0.004 | forty-four hundredths == 0.44
+# Compare and round decimals
+o Put these in order from least to greatest. | 0.07 | 0.3 | 0.305 | 0.35 | 0.5
+# A fraction is a division
+m Match each story to its fraction. | 3 pizzas shared by 4 friends == 3/4 of a pizza each | 4 pizzas shared by 3 friends == 1 1/3 pizzas each | 2 pizzas shared by 5 friends == 2/5 of a pizza each | 5 pizzas shared by 2 friends == 2 1/2 pizzas each
+# Add and subtract in stories
+o Put the steps for 1/2 + 1/3 in order. | See that the bottoms are different | Change to sixths: 3/6 and 2/6 | Add the tops: 3 + 2 | Write the answer: 5/6
+# Will the product grow or shrink?
+s Do not multiply. Will the answer be more or less than 12? | More than 12: 12 × 1 1/2; 12 × 5/4; 12 × 2 1/3 | Less than 12: 12 × 1/2; 12 × 3/4; 12 × 9/10
+# Multiply fractions in real problems
+m Match each problem to its answer. | half of 1/4 == 1/8 | half of 2/3 == 1/3 | 3/4 of 8 == 6 | 2/3 of 9/10 == 3/5
+# Divide in fraction stories
+m Match each story to its answer. | 1/2 pie shared by 3 people == 1/6 of a pie each | 3 pies cut into halves == 6 pieces | 1/4 pie shared by 2 people == 1/8 of a pie each | 2 pies cut into fourths == 8 pieces
+# Change measurement units
+m Match the amounts that are the same. | 3 feet == 36 inches | 2 pounds == 32 ounces | 3 meters == 300 centimeters | 2 liters == 2,000 milliliters
+# Line plots with fractions
+o Put the steps for making a line plot in order. | Measure each thing and write it down | Draw a number line with equal parts | Put an X above the line for each measure | Use the X marks to answer questions
+# What volume means
+s Which are measures of volume? | Volume: 24 cubic inches; how much a box holds; a stack of unit cubes | Not volume: 24 inches; 24 square inches; how heavy a box is
+# Volume of joined boxes
+o Put the steps in order. | Cut the shape into two boxes | Find the volume of the first box | Find the volume of the second box | Add the two volumes
+# Write and read expressions
+m Match the words to the expression. | add 2 and 3, then times 4 == (2 + 3) × 4 | 2 plus 3 times 4 == 2 + 3 × 4 | half of the sum of 6 and 4 == (6 + 4) ÷ 2 | 10 take away 2, then times 3 == (10 − 2) × 3
+# Patterns and graphs
+o Put the steps for plotting the point (3, 5) in order. | Start at the corner, (0, 0) | Go right 3 | Go up 5 | Mark the point
+# Divide decimals
+m Match each problem to its answer. | 0.8 ÷ 2 == 0.4 | 0.8 ÷ 0.2 == 4 | 8 ÷ 0.2 == 40 | 0.08 ÷ 2 == 0.04
+# Shape families
+s Which shapes always have 4 right angles? | Always 4 right angles: a square; a rectangle that is not a square | Not always: a rhombus; a trapezoid; a parallelogram
+# How plants make food
+s What goes into the leaf, and what comes out? | Goes in: water; carbon dioxide; light | Comes out: sugar; oxygen
+c Through which part does carbon dioxide get into a plant? | Tiny holes in the leaves | Hairs on the roots | Petals on the flowers | Rings in the trunk | Leaves have tiny holes that let air in and out.
+c A plant makes more sugar than it needs today. What can it do with the extra? | Store it for later | Turn it into sunlight | Send it back into the air | Change it into soil | Plants store extra food. Potatoes and carrots are full of it.
+c Which two things does a plant take in to make sugar? | Water and carbon dioxide | Oxygen and sugar | Soil and oxygen | Sugar and carbon dioxide | Water comes from the soil and carbon dioxide comes from the air.
+c You put black paper over one leaf for a week. What will happen in that leaf? | It will stop making sugar | It will make extra sugar | It will grow new roots | It will turn into a flower | No light reaches the leaf, so it cannot make sugar.
+c Why do animals need plants, even animals that eat only meat? | The animals they eat got energy from plants | Plants keep the animals from running away | Plants give the animals their body heat | The animals need plants to help them see | Plants catch the Sun's energy first. It moves on to every animal.
+# Ecosystems and food chains
+o Put this food chain in order. Start with the one that makes food. | Grass | Grasshopper | Frog | Snake | Hawk
+c What does an arrow in a food chain show? | Where the energy goes | Who runs faster | Which one is older | Where the water flows | The arrow points to the living thing that gets the energy.
+c A bear eats berries and fish. What is it called? | An omnivore | A herbivore | A producer | A decomposer | An omnivore eats both plants and animals.
+c Which one is a decomposer? | A worm in dead leaves | A hawk in a tree | A cow in a field | A rose in a garden | Decomposers break down dead things and put food for plants back in the soil.
+c Algae → small fish → heron. What would happen first if the algae died? | The small fish would run out of food | The heron would eat more algae | The small fish would eat the heron | The water would turn to ice | The small fish eat the algae, so they feel the change first.
+c Which list has only living parts of a pond? | Frogs, algae and fish | Mud, water and rocks | Frogs, sunlight and mud | Fish, air and stones | Living things grow, need energy and make more of their own kind.
+# When an ecosystem changes
+s Would this help or harm a creek? | Helps: planting trees on the bank; picking up trash; fixing an oil leak | Harms: pouring paint in the drain; cutting all the trees; letting soil wash in
+c A new snake that nothing eats gets into a forest. What may happen to the birds? | Their number may go down | They may turn into snakes | They may stop needing food | Their number cannot change | The snake eats birds and eggs, and nothing keeps its number low.
+c Too much fertilizer washes into a pond. What grows fast first? | Algae | Fish | Turtles | Snails | Fertilizer feeds algae just as it feeds crops.
+c Rabbits eat clover. Foxes eat rabbits. A dry year kills most of the clover. What happens to the foxes? | There is less food for them later | They start to eat the dry soil | They get more rabbits to eat | Nothing in their lives changes | Less clover means fewer rabbits, and fewer rabbits means less for foxes.
+c Which change to an ecosystem is caused by nature, not people? | Lightning starts a wildfire | A road is built through a marsh | Oil spills from a ship | A river is blocked by a dam | People do not cause lightning.
+c How can a fire help a pine forest in the long run? | It clears space so new plants can grow | It makes the soil turn into rock | It keeps all the animals away forever | It takes the sunlight out of the forest | Some forests need small fires. Light reaches the ground and new plants start.
+# Describe and sort materials
+s Sort by what it is at room temperature. | Solid: a coin; a brick; a cork | Liquid: milk; cooking oil | Gas: the air in a ball; helium
+c Which question would sort a pile into two clear groups? | Does a magnet pull it? | Is it kind of nice? | Do I like it best? | Is it sort of big? | A test with a yes or no answer sorts things the same way for everyone.
+c Why is copper used inside electric wires? | Electricity moves through it well | It floats on top of water | It is clear like window glass | Electricity cannot pass through it | Copper is a good conductor, so electricity moves through it well.
+c Why are the outsides of wires covered with plastic? | Plastic does not carry electricity well | Plastic pulls on the metal like a magnet | Plastic makes the electricity move faster | Plastic melts when it touches any metal | Plastic is an insulator. It keeps people safe.
+c Which tool measures mass? | A balance | A ruler | A clock | A measuring cup | A balance compares how much matter two things have.
+c You squeeze a sealed bag of air and it gets smaller. What does this tell you about a gas? | It can be pressed into less space | It has no mass of any kind | It always keeps its own shape | It turns solid when it is touched | Bits of gas are far apart, so they can be pushed closer.
+# Density: sink or float
+s Use the density. Will it sink or float in water? | Sinks: density 7.9; density 2.7; density 1.2 | Floats: density 0.9; density 0.5; density 0.2
+c The density of water is about what number? | 1 | 0 | 10 | 100 | One cubic centimeter of water has a mass of about 1 gram.
+c An ice cube floats in water. What does that tell you? | Ice is less dense than water | Ice has no mass at all | Ice is more dense than water | Ice is made of something else | Things that float are less dense than what they float in.
+c A clay ball is 60 grams and 30 cubic centimeters. What is its density? | 2 | 30 | 90 | 0.5 | 60 ÷ 30 = 2 grams for each cubic centimeter.
+c Two boxes are the same size. One holds feathers and one holds sand. Why is the sand box denser? | More mass is packed into the same space | Sand boxes always take up more space | Feathers have no mass of their own | The feather box is made of heavier stuff | Same volume, more mass: that means more density.
+c Oil floats on water. Which is true? | Oil is less dense than water | Oil weighs nothing at all | Water is less dense than oil | They have the same density | The less dense liquid goes on top.
+# Mixtures and solutions
+m Match each mixture to the best way to take it apart. | iron bits and sand == use a magnet | pebbles and sand == shake it in a sieve | salt and water == let the water dry up | mud and water == pour it through a filter
+c Kay stirs a spoon of salt into soup and it disappears. What happened to the salt? | It spread all through the soup | It left the bowl for good | It changed into more water | It turned into a gas on top | It is still there. She can taste it in every spoonful.
+c Which would make sugar dissolve faster? | Stirring it in warm water | Leaving it still in cold water | Using one large lump of it | Putting it in the freezer | Heat, stirring and small pieces all speed up dissolving.
+c Which one is a solution? | Salt water | Sand and rocks | Trail mix | A tossed salad | In a solution, one thing dissolves and spreads evenly in another.
+c 10 grams of salt dissolve in 100 grams of water. What is the mass of the salt water? | 110 grams | 100 grams | 90 grams | 10 grams | Nothing is lost when it dissolves. 100 + 10 = 110.
+c You want to weaken a strong solution of juice mix. What should you add? | More water | More juice mix | More sugar | A bigger spoon | More water spreads the same amount of mix through more liquid.
+# Physical and chemical changes
+s Is it still the same stuff, or did something new form? | Physical change: ice melting; paper being cut; a can being crushed | Chemical change: a nail rusting; wood burning; a cake baking
+c A bike left in the rain turns rusty. What happened? | Iron and oxygen made a new material | The paint turned into some water | The metal only changed its shape | The rain washed new metal onto it | Rust is a new material, so this is a chemical change.
+c Which change can you undo by cooling? | Melted butter | Burned toast | A fried egg | A baked cookie | Melting is a physical change. Cool butter turns solid again.
+c You mix two clear liquids and a white solid appears. What should you think? | A new material may have formed | The liquids were not really there | It must be a physical change | Nothing has happened to the liquids | A solid that forms from two liquids is a sign of a chemical change.
+c A glass bowl breaks into 20 pieces. Which is true? | Each piece is still glass | Each piece is a new material | The pieces have no mass | The glass turned into sand | Only the size and shape changed.
+c Wood burns in a closed jar with air. How does the mass inside the jar change? | It stays the same | It drops to zero | It doubles | It turns negative | Nothing got in or out, so the total mass is the same.
+# Gravity and predicting motion
+m Match the clues to the next spot. Each toy keeps its pattern. | at 0, 5, 10 == next at 15 | at 3, 6, 9 == next at 12 | at 0, 7, 14 == next at 21 | at 10, 20, 30 == next at 40
+c Which one needs gravity to work? | Water running down a slide | A magnet picking up a pin | A lamp shining on a desk | A bell making a sound | Gravity pulls the water down.
+c A swing goes back and forth in 2 seconds each time. How long will 5 trips take? | 10 seconds | 7 seconds | 5 seconds | 2 seconds | The pattern repeats: 5 × 2 = 10.
+c Which would help you best predict where a rolling ball will be next? | Where it was at each second | What color and size it is | Who rolled the ball | The day of the week | A pattern of places and times lets you predict.
+c Why do people in Australia not fall off Earth? | Gravity pulls them toward Earth's center | The air holds them down like a blanket | They wear shoes that grip the ground | Earth's spin pushes them into the ground | Down always means toward the center of Earth.
+c A walker goes 4 miles in 2 hours at a steady pace. How far will the walker go in 3 hours? | 6 miles | 5 miles | 8 miles | 12 miles | That is 2 miles each hour, and 3 × 2 = 6.
+# Balanced and unbalanced forces
+s Are the forces balanced or unbalanced? | Balanced: a lamp sitting on a desk; a tie in tug-of-war; a sign hanging still | Unbalanced: a ball starting to roll; a car slowing down; a kite shooting up
+c A cart is pushed right with 9 and left with 4. Which way does it start to go? | Right | Left | Up | It stays still | 9 is more than 4, so the forces are not balanced.
+c What does friction do to a sliding puck? | It slows the puck down | It speeds the puck up | It lifts the puck up | It makes the puck lighter | Friction works against motion.
+c The same push is given to an empty cart and a full cart. What happens? | The empty cart speeds up more | The full cart speeds up more | Neither cart can move at all | Both carts speed up the same | More mass is harder to get moving.
+c Which would help a sled slide farther? | Smooth ice | Dry sand | Thick grass | A rough rug | A smooth surface has less friction.
+c Two people push a box from opposite sides with the same force. What must change for it to move? | One push must get stronger | Both pushes must stop | The box must get heavier | Both must push harder by the same amount | The forces must become unbalanced.
+# The solar system and the stars
+o Put these planets in order. Start with the one closest to the Sun. | Mercury | Venus | Earth | Mars | Jupiter
+c What is a star? | A huge ball of hot, glowing gas | A small rock that reflects light | A planet with a ring around it | A moon that makes its own light | Stars make their own light. The Sun is one.
+c Why does the Sun look so much bigger than other stars? | It is much closer to us | It is the largest star of all | Other stars are really planets | Other stars are turned off by day | Near things look bigger and brighter.
+c Which planet is the largest in our solar system? | Jupiter | Earth | Mars | Venus | Jupiter is about 11 times as wide as Earth.
+c What keeps the planets moving around the Sun? | The pull of the Sun's gravity | A strong wind that blows in space | The heat of the planets | The light of other stars | Gravity bends each planet's path into a loop around the Sun.
+c Why can't we see other stars at noon? | The Sun lights up our sky | They stop shining in the day | They move behind the Moon | Clouds always cover them | They are still there, but the bright sky hides them.
+# Moon phases and eclipses
+o Put these Moon phases in order. Start with the new moon. | New moon | Thin sliver, growing | Half lit, growing | Full moon
+c How much of the Moon does the Sun light up at any time? | Half of it | None of it | All of it | One tenth of it | One half always faces the Sun. We just do not always see that half.
+c During a new moon, why does the Moon look dark? | Its lit side faces away from us | It has moved too far from Earth | It has gone inside Earth's shadow | The Sun has stopped shining on it | The lit half is turned toward the Sun and away from us.
+c What moves into Earth's shadow during a lunar eclipse? | The Moon | The Sun | Mars | A star | Earth blocks the sunlight that was going to the Moon.
+c You see a half-lit moon tonight, and more was lit last night. Which phase is coming? | A new moon | A full moon | A solar eclipse | A second Moon | The lit part is getting smaller, so a new moon is next.
+c Why is it never safe to look right at the Sun during a partial solar eclipse? | The light can hurt your eyes for good | The Moon gets too hot at that time | The Sun gets closer to Earth then | The sky turns dark for many hours | Even a thin bright edge can burn the eye. Use a pinhole viewer or eclipse glasses made for it.
+# Why we have seasons
+m Match the time of year in Mississippi to what is happening. | June == our half leans toward the Sun | December == our half leans away from the Sun | March == days are getting longer | September == days are getting shorter
+c How does Earth's lean change as it goes around the Sun? | It leans the same way all year | It leans a new way each day | It stands up straight in winter | It leans more in the summer | The lean stays the same. Only our place around the Sun changes.
+c Which place has about the same warm weather all year? | A place near the equator | A place near the North Pole | A place near the South Pole | A place halfway to the pole | Near the equator the Sun is high all year.
+c Why is a high Sun warmer than a low Sun? | Its light hits a smaller area | It is much closer to the ground | It has a different color of light | It shines on the whole planet at once | High sunlight is packed into a small spot. Low sunlight is spread out.
+c In December, what is true in Mississippi? | The nights are longer than the days | The days are longer than the nights | The Sun does not rise at all | The Sun is highest in the sky | Our half leans away, so we get fewer hours of light.
+c What causes day and night? | Earth spinning around | Earth going around the Sun | The Moon blocking the Sun | The Sun going around Earth | Earth spins once each day. The spin gives us day and night.
+# Protecting resources and people
+s Is it renewable or not? | Renewable: wind; sunlight; trees that are planted again | Not renewable: coal; oil; natural gas
+c Which one saves the most water? | Fixing a dripping faucet | Leaving the hose running | Washing one cup at a time | Letting the tub overflow | Drips add up to many gallons in a year.
+c A tornado warning sounds while you are at home. Where should you go? | A small inside room on the lowest floor | The front porch, so you can watch the sky | A large room with lots of windows | The top floor, near the roof | Stay low, stay inside and keep away from windows.
+c What does recycle mean? | To make used material into something new | To throw things into a deeper hole | To buy the newest thing in the store | To burn trash in the back yard | Old cans can become new cans.
+c Why do builders test a model first? | To find problems before building the real one | To use up all the extra tape and glue | To make sure that it never has to change | To prove that no one needs a real one | It is safer and cheaper to fix a model.
+c Why do people build a levee beside a river? | To hold back flood water | To make the river deeper | To keep the fish inside | To make the water warm | A levee is a raised bank that helps protect land and homes.
+# Maps of the world and North America
+m Match each place to where it is. | Appalachian Mountains == eastern United States | Rocky Mountains == western United States | Mississippi River == middle of the United States | Great Lakes == border with Canada
+c Which continent do we live on? | North America | South America | Europe | Africa | The United States, Canada and Mexico are in North America.
+c Which ocean is on the west coast of the United States? | The Pacific Ocean | The Atlantic Ocean | The Indian Ocean | The Arctic Ocean | California, Oregon and Washington touch the Pacific.
+c What does a compass rose on a map show? | Directions | The weather | Distances | City names | It points to north, south, east and west.
+c On a map, 1 inch stands for 50 miles. Two cities are 4 inches apart. How far is that? | 200 miles | 54 miles | 50 miles | 400 miles | 4 × 50 = 200.
+c In which mountains did the Inca build their cities? | The Andes | The Rockies | The Appalachians | The Alps | The Andes are in South America.
+# The first peoples of North America
+m Match each region to how many people there lived. | Plains == hunted bison and used tipis | Northwest coast == fished and built with cedar | Southwest == built with adobe and watered dry fields | Northeast == lived in longhouses near forests
+c Why did people in the dry Southwest dig ditches? | To bring water to their crops | To keep the bison away | To travel by boat to the sea | To hide their food in winter | Little rain falls there, so farmers led water to the fields.
+c What was a longhouse? | A long wooden home for several families | A small tent for one hunter | A boat for crossing wide rivers | A stone temple built on top of a hill | Haudenosaunee families shared these homes.
+c Who built large earth mounds in the Mississippi River valley? | Native peoples of the Southeast | Sailors who came from Spain | Settlers who came from England | Farmers who came from France | People built mounds for homes of leaders, worship and burial long before Europeans came.
+c Why did many nations trade with each other? | To get things their own land did not have | To make all of their languages the same | To keep from growing any of their own food | To pay taxes to one king over them all | Shells, copper and stone tools moved over long distances.
+c Which sentence is true today? | Native nations still live and govern here | All Native nations are gone from here | All Native nations share one language | Native people lived only on the Plains | The Mississippi Band of Choctaw Indians is one of many nations today.
+# Explorers and the Columbian Exchange
+s Which way did each one cross the ocean? | From the Americas to Europe: corn; potatoes; tomatoes | From Europe to the Americas: horses; wheat; smallpox
+c Who sailed for Spain and reached the Caribbean in 1492? | Christopher Columbus | Roger Williams | Robert de La Salle | John Smith | He was looking for a sea path to Asia.
+c Which explorer crossed what is now Mississippi in the 1540s looking for gold? | Hernando de Soto | Henry Hudson | Christopher Columbus | Jacques Cartier | De Soto's men also attacked Native towns and spread sickness.
+c Why did so many Native people die of smallpox? | Their bodies had never met the sickness | They ate too many new kinds of food | They sailed to Europe and caught it there | Their homes were too far from the sea | People with no past contact with a sickness can be hit very hard.
+c What does colony mean? | Land ruled by a country far away | A ship that carries many goods | A map of the ocean and its winds | A group of islands with no people | Spain, France and England all had colonies here.
+c Who was brought across the ocean by force to work without pay? | Enslaved Africans | Spanish soldiers | English farmers | French traders | Millions were taken from their homes. This was a great wrong.
+# Life in the thirteen colonies
+s Sort each fact by region. | New England: fishing and whaling; building ships | Middle Colonies: growing wheat; Philadelphia | Southern Colonies: growing rice and tobacco; very large farms
+c Which was the first English colony to last? | Virginia | Georgia | New York | Rhode Island | Jamestown, Virginia, began in 1607.
+c Why was farming hard in New England? | Rocky soil and long winters | Too much sun and dry sand | Too many large rivers | Land that was all swamp | So many people turned to fishing, trade and ships.
+c Who founded Pennsylvania as a place for Quakers and others? | William Penn | Roger Williams | John Smith | James Oglethorpe | Penn wanted people of many faiths to live in peace.
+c What was a town meeting in New England? | People gathered to vote on town matters | A yearly sale of ships and fish | A school day held in the open air | A meeting where the king gave orders | It was an early kind of self-rule, but women and many others could not vote.
+c What is a cash crop? | A crop grown mostly to sell | A crop that looks like money | A crop fed only to animals | A crop that grows with no water | Tobacco and rice were sold for money.
+# The road to revolution
+o Put these events in order. | The French and Indian War ends | The Stamp Act taxes paper | The Boston Massacre | The Boston Tea Party | Shots are fired at Lexington
+c Why did Britain want more money from the colonies after 1763? | To pay for a war it had just fought | To build new schools in Boston | To buy land from the king of Spain | To pay colonists back for their tea | The French and Indian War cost a great deal.
+c What did "No taxation without representation" mean? | Do not tax us if we have no vote | Do not tax us on Sundays | Tax only people who live in Britain | Tax everyone the same amount each year | Colonists had no one speaking for them in Parliament.
+c What did colonists do at the Boston Tea Party? | They threw tea into the harbor | They drank tea with the governor | They sold tea to the soldiers | They planted tea along the shore | They were protesting a tax on tea.
+c Who were the minutemen? | Colonists ready to fight on short notice | Soldiers the king sent from Britain | Clock makers who worked in Boston | Men who carried letters to the king | They could be ready in a minute.
+c Why did Paul Revere ride on the night of April 18, 1775? | To warn that British soldiers were coming | To ask the king to end the tea tax | To carry the Declaration to New York | To tell people that the war had ended | Other riders helped spread the news too.
+# Leaders and battles of the Revolution
+m Match each person to what he did. | George Washington == led the American army | Thomas Jefferson == wrote most of the Declaration | Benjamin Franklin == won help from France | King George III == ruled Britain
+c What made the winter at Valley Forge so hard? | Cold, hunger and sickness | Losing a battle every day | Too many French soldiers | Floods from the ocean | Many men died, but the army trained and grew stronger.
+c What agreement ended the war in 1783? | The Treaty of Paris | The Stamp Act | The Mayflower Compact | The Bill of Rights | Britain agreed that the United States was free.
+c How did the French navy help at Yorktown? | It kept the British from leaving by sea | It carried the British army back home | It brought tea to the American camp | It sank the American ships by mistake | The British were trapped between ships and soldiers.
+c Which was an American strength in the war? | They knew the land they fought on | They had the largest navy in the world | They had more money than Britain | They had more trained soldiers | Britain had more ships, money and trained men.
+c What did soldiers read or hear in 1776 that told why they were fighting? | The Declaration of Independence | The Articles of Confederation | The Treaty of Paris | The Northwest Ordinance | Washington had it read out loud to his army.
+# Everyone who helped
+s Whose side was each one on? | Patriots: Deborah Sampson; James Lafayette; the Oneida | Loyalists: people loyal to the king; colonists who moved to Canada
+c How did James Lafayette help win the war? | He spied on the British | He sewed the first flag | He led the French navy | He wrote the Constitution | He was an enslaved man who carried secret news to the Americans.
+c What does homespun mean? | Cloth made at home | A song sung at home | Tea grown at home | A letter sent home | Women made cloth so families did not have to buy it from Britain.
+c Why were spies useful to Washington? | They told him what the British planned | They paid all of the army's bills | They built the forts along the coast | They wrote the peace treaty in Paris | Knowing plans early could save an army.
+c Why did some Native nations side with Britain? | They hoped it would keep settlers off their land | They thought they had been British since 1492 | They wanted to pay the tax on tea | They were made to vote for the king | The king's order of 1763 had set limits on settling west.
+c How did Crispus Attucks become known? | He was killed in the Boston Massacre | He led the army at Yorktown | He sailed to America with Columbus | He signed the Treaty of Paris | He was a man of African and Native background and one of the first to die.
+# The first founding documents
+m Match each paper to its job. | Declaration of Independence == told why we were leaving Britain | Articles of Confederation == set up the first government | Northwest Ordinance == told how land could become states
+c Under the Articles, what could Congress NOT do? | Make people pay taxes | Meet in one place | Send people to talk with other lands | Write a letter | It could ask states for money, but it could not make them pay.
+c Why did farmers in Shays' Rebellion get angry? | They were losing farms over taxes and debts | They wanted Britain to rule them again | They had too much rain on their fields | They were told to grow only tobacco | It showed many leaders that the government was too weak.
+c What does independence mean here? | Being free from another country's rule | Having a very large army and navy | Owning more land than other countries | Being ruled by a king who lives nearby | The colonies became states that ruled themselves.
+c Whom did the Declaration blame for treating the colonies badly? | The king of Britain | The king of France | George Washington | The Choctaw Nation | Most of the paper is a list of complaints about the king.
+c How many votes did each state have in Congress under the Articles? | 1 | 2 | 13 | 0 | Big and small states each had one vote.
+# Making the Constitution
+s Whose idea was it? | Federalists: approve the Constitution; have a stronger national government | Anti-Federalists: add a list of rights first; keep more power in the states
+c What do we call the first ten amendments? | The Bill of Rights | The Great Compromise | The Preamble | The Articles | They were added in 1791 to protect people's rights.
+c How is the number of House members for a state decided? | By how many people live there | By how old the state is | By how much land it has | By how many cities it has | States with more people get more members.
+c Which man is often called the Father of the Constitution? | James Madison | Paul Revere | King George III | Roger Williams | He came with a plan and kept careful notes.
+c What are the first words of the Constitution? | We the People | Four score and seven | Give me liberty | Dear King George | The words say that power comes from the people.
+c What must happen before a change is added to the Constitution? | Most states must agree to it | The president must write it alone | Every single person must sign it | The king must give his approval | Three fourths of the states must approve an amendment.
+# Rights and the three branches
+s Which branch does the job? | Legislative: writes a bill; votes on a tax | Executive: carries out the laws; leads the armed forces | Judicial: decides what a law means; holds a trial
+c Who makes up the legislative branch? | The House and the Senate | The president and the cabinet | The judges and the courts | The governors and the mayors | Together they are called Congress.
+c Which right does the First Amendment protect? | Freedom of speech | The right to drive | The right to free food | The right to a house | It also protects religion, the press, peaceful meetings and asking the government for change.
+c Why is power split into three branches? | So no one part gets too much power | So laws can be kept secret from people | So the president can make all the laws | So the states have no work to do | Each branch can check the others.
+c What did the 15th Amendment say? | A man's race could not keep him from voting | Women in every one of the states could vote | A person must be 18 years old to vote | No one could vote without owning land | Many states still blocked Black voters for almost 100 years.
+c How can Congress pass a law after a veto? | With a yes vote by two thirds of each house | By asking the king of Britain to sign it | By having one judge say yes to it | By waiting for a new year to start | That is one way Congress checks the president.
+# Symbols, states and the map
+m Match each symbol to what it stands for. | 50 stars on the flag == the 50 states | 13 stripes on the flag == the first 13 colonies | Statue of Liberty == freedom and welcome | bald eagle == strength of the nation
+c What is the capital of the United States? | Washington, D.C. | New York City | Philadelphia | Boston | The president, Congress and Supreme Court work there.
+c What is the capital of Mississippi? | Jackson | Biloxi | Tupelo | Natchez | Jackson is on the Pearl River.
+c Which song is the national anthem? | The Star-Spangled Banner | Yankee Doodle | This Land Is Your Land | Home on the Range | Francis Scott Key wrote the words in 1814.
+c Which state touches Mississippi on the east? | Alabama | Texas | Arkansas | Kansas | Louisiana and Arkansas are to the west, and Tennessee is to the north.
+c Why do people stand quietly for the anthem? | To show respect | To win a prize | To hear the score | To vote on a law | It is a custom that shows respect for the country.
+# Quote a story and find its theme
+s Is it a topic or a theme? | Topic: friendship; a lost dog; courage | Theme: true friends tell the truth; being brave does not mean having no fear
+r Dana's cup won first prize at the fair. The judge smiled and asked how she had made it. Dana looked at the shelf where her brother Lee's cup sat, cracked and alone. "Lee showed me how," she said. "This ribbon is half his." She cut the ribbon in two and hung one piece on the cracked cup.
+c* What does Dana do that shows she is fair? | She shares the ribbon with Lee | She smiles back at the judge | She puts her cup on a high shelf | She breaks her cup so it matches | She gives credit to the person who helped her.
+c* Which quote best shows that Dana gives credit to others? | "This ribbon is half his." | "The judge smiled." | "First prize at the fair" | "Cracked and alone" | Her own words say that Lee earned part of the prize.
+c* What is the theme? | Share success with those who helped you | Never enter a contest with your family | Judges always choose the prettiest cup | Old cups should be thrown in the trash | Look at what Dana does at the end.
+c* What can you infer about Lee's cup? | It did not win a prize | It was made by the judge | It was better than Dana's | It was sold at the fair | It sits cracked and alone, with no ribbon until Dana adds one.
+c* Why is "cut the ribbon in two" important? | It shows Dana means what she said | It shows Dana is angry at the judge | It shows the ribbon was too long | It shows Lee did not want to come | Her action matches her words.
+# Compare characters, structure and versions
+m Match each part to where you find it. | stanza == poem | scene == play | chapter == novel | stage direction == play script
+r Two sisters missed the last bus. Rosa sat on the bench and began to cry. "We will never get home," she said. Tess read the sign, counted her coins and smiled. "The train is two blocks away," she said. "Race you."
+c* How are Rosa and Tess different? | Rosa gives up, and Tess looks for a way | Rosa is older, and Tess is a baby | Rosa has a map, and Tess has a bike | Rosa likes trains, and Tess hates them | They have the same problem but act in different ways.
+c* How are the sisters alike? | Both missed the bus | Both read the sign | Both began to cry | Both counted coins | The first sentence tells you.
+c* Which detail best shows how Tess thinks? | She reads the sign and counts her coins | She sits on the bench and starts to cry | She says they will never get home | She misses the very last bus | She gathers facts before she acts.
+c You read a story and then see the movie. Which is something only the movie can give you? | The sound of the character's voice | The words the writer chose | The names of all the characters | The order of the events | A movie adds sound and moving pictures.
+c Two poems are about rain. One calls it a gift. One calls it a thief. What is different? | How the poets feel about rain | The topic of the two poems | The kind of weather they describe | Whether they are really poems | They share a topic but not a point of view.
+# Figurative words
+m Match each phrase to its kind. | as quiet as a mouse == simile | the classroom was a zoo == metaphor | the sun smiled on us == personification | hold your horses == idiom
+c "His backpack was as heavy as a boulder." What does this tell you? | The backpack was very heavy | The backpack was made of stone | The backpack rolled down a hill | The backpack was round and gray | A simile compares two things using like or as.
+c "Time is a thief." What does this mean? | Time passes and takes things from us | A clock was stolen from the house | Thieves always work very fast | It is against the law to be late | It is a metaphor. It says one thing is another.
+c "Don't spill the beans about the party." What is the speaker asking? | Keep the party a secret | Do not make a mess | Bring beans to the party | Clean up the kitchen floor | To spill the beans means to tell a secret.
+c Which word is a synonym of brave? | Bold | Afraid | Tiny | Careless | Synonyms mean almost the same thing.
+c "The alarm clock screamed at me." Which is true? | The clock is given a human action | The clock is compared using like | A person was shouting in the room | The clock was broken and silent | Giving a thing human actions is called personification.
+# Main ideas and an author's reasons
+s Does the detail support this main idea: "Trees make a town better"? | Supports it: trees give shade in summer; trees clean the air; birds nest in trees | Does not support it: the town has two banks; my shirt is green
+r Community gardens do more than grow food. In Mill Creek, neighbors who had never met now plant side by side. An empty lot once filled with trash is full of beans and squash. Children learn how seeds turn into supper. Last summer the garden gave 900 pounds of vegetables to the food pantry.
+c* What is the main idea? | A garden can help a town in many ways | Beans and squash grow best in Mill Creek | Neighbors should never leave trash in a lot | Children like supper more than breakfast | Every detail tells one more way the garden helps.
+c* Which detail shows that the garden helps hungry people? | It gave 900 pounds of vegetables away | Neighbors plant side by side | The lot was once filled with trash | Children learn about seeds | The food pantry gives food to people who need it.
+c* How did the lot change? | From trash to a garden | From a garden to a store | From a school to a park | From a farm to a road | The third sentence tells you.
+c* Which reason supports the point that the garden brings people together? | People who had never met now work together | Seeds turn into food if they get water | The food pantry got a lot of vegetables | An empty lot had been full of trash | It tells about people meeting.
+c* Why does the author use the number 900? | To give a fact that backs up the point | To show that gardens are hard to count | To tell how many people live there | To make readers want to buy squash | Numbers are strong evidence.
+# How texts are built and who is telling
+m Match each sentence to how it is built. | First, wash it. Then dry it. == time order | The road iced over, so school closed. == cause and effect | Cats climb, but dogs dig. == compare and contrast | Trash piled up, so the class added bins to fix it. == problem and solution
+c Which words are clues for compare and contrast? | Both, but, unlike | First, next, last | Because, so, as a result | For example, such as | They show how things are alike or different.
+c Which one is a secondhand account of the first Moon landing? | A book written later by someone who read about it | A letter from an astronaut who walked on the Moon | A talk by an astronaut about standing on the Moon | A diary an astronaut wrote during the trip | A secondhand account is told by someone who was not there.
+c A text tells about a town with no clean water and then tells how a new well helped. How is it built? | Problem and solution | Time order only | Compare and contrast | A list of opinions | There is a trouble and then a fix.
+c Two people saw the same parade. One wrote about the music, and one wrote about the heat. Why are the accounts different? | Each person noticed different things | One of them must be telling a lie | They went on two different days | Only one of them was at the parade | Point of view changes what a person tells.
+c In which text would time order help readers most? | How a caterpillar becomes a butterfly | Why our town needs a new park | How frogs and toads are different | What kinds of rocks are in the river | The steps happen one after another.
+# Learning from more than one source
+s Where would you look? | Atlas or map: how far two cities are; where a river goes | Dictionary: what a word means; how to say a word | News story: what happened at the storm; who won the election
+r Source 1: Sea turtles hatch at night and crawl toward the brightest light. For millions of years, that was the Moon shining on the sea. Source 2: Beach towns have many lamps. In one town, people turned off their porch lights in summer. That year, more baby turtles reached the water.
+c* Why might porch lights be a problem for baby turtles? | The turtles may crawl the wrong way | The lights make the sand too hot | The turtles are afraid of the Moon | The lights wake them up too soon | You need Source 1 for what turtles do and Source 2 for the lamps.
+c* Which fact is only in Source 1? | Turtles hatch at night | Beach towns have lamps | People turned off lights | More turtles made it to the water | Source 2 does not say when they hatch.
+c* Which fact is only in Source 2? | People turned off their porch lights | Turtles crawl toward bright light | The Moon shines on the sea | Turtles have done this for a long time | Source 1 tells about turtles, not towns.
+c* Which sentence puts both sources together? | Dark beaches help turtles find the sea | Turtles hatch at night on the beach | One town has many lamps on porches | The Moon is very bright in summer | It uses what turtles do and what the town did.
+c* What else would you need to know to be more sure that the lights made the difference? | How many turtles reached the water before | What color the porches were painted | How many people came to the beach to swim | What the town was named long ago | You need numbers from before and after to compare.
+# Write an opinion
+o Build the opinion paragraph. Put the parts in order. | Our school should start later. | One reason is that kids need more sleep. | For example, many of us yawn all morning. | That is why a later start would help us learn.
+c Which one is a fact, not an opinion? | Our library opens at 9 o'clock | Our library is the best place in town | Everyone should love our library | Our library is more fun than a park | You can check a fact.
+c Which reason best supports "We should plant a school garden"? | We would learn how food grows | Gardens are on many TV shows | My favorite color is green | The school has a new door | A strong reason tells why the idea is good for the people reading.
+c Which word or phrase best adds one more reason? | Also | However | Long ago | Meanwhile | Also tells the reader that another reason is coming.
+c Which is the best last sentence for a paragraph about a longer recess? | A longer recess would help every student | Recess begins at ten in the morning | I also think that lunch is too short | My friend Joe has a red ball | It says the point again.
+c Why should a writer think about who will read the paper? | To choose reasons that matter to them | To make the paper as long as it can be | To hide what the paper is about | To use only words they do not know | A principal and a friend may care about different things.
+# Write a report from sources
+s What should you do with it in a report on owls? | Put it in the report: owls hunt at night; owls turn their heads far around | Leave it out: owls are cooler than hawks; my uncle has a truck
+c Which is the best research question? | How do owls hunt in the dark? | Do you like owls a lot? | What is every fact about birds? | Are owls the best birds ever? | It is clear, and facts can answer it.
+c Which source would you trust most for facts about owls? | A page from a wildlife agency | A cartoon with a talking owl | An ad that sells toy owls | A joke book about birds | Look at who wrote it and why.
+c You want to use a writer's exact words. What must you do? | Use quotation marks and tell who wrote it | Change one word and say that it is yours | Write the words in a bigger size | Put the words at the very end | Exact words always need quotation marks and credit.
+c What belongs in the first paragraph of a report? | What the report will be about | The list of all your sources | The smallest fact you found | A thank-you to your teacher | Tell readers the topic right away.
+c Why look in more than one source? | One source may leave something out or be wrong | It makes the report use more pages | It means you do not have to take any notes | The second source is always better | If two good sources agree, you can be more sure.
+# Write a story
+o Put the parts of this story in order. | Mia wants to win the kite contest. | The wind snaps her kite string. | She ties on her long hair ribbon. | Her kite flies higher than all the rest.
+c Which sentence uses the sense of smell? | Burned toast filled the kitchen air | The bell rang three times | The stone wall was rough and cold | The moon rose over the barn | Details from the five senses pull readers in.
+c What does dialogue mean? | The words that characters say | The place where a story happens | The problem in the story | The title of the story | Put it inside quotation marks.
+c Which verb makes this sentence stronger? The horse ___ over the fence. | leaped | went | was | got | A strong verb helps the reader see it.
+c Which is the setting? | A dusty barn at sunset | A girl named Pearl | A lost silver key | A race against time | The setting is where and when.
+c Which sentence shows that Ty is nervous and does not just tell it? | Ty twisted his cap and stared at the floor | Ty was a very nervous kind of person | Ty felt nervous on that day at school | Ty said that he was nervous about it | Show what the body does.
+# Commas and clear sentences
+s Is the comma right or wrong? | Right: Yes, I can help.; After lunch, we read. | Wrong: I like, apples.; The dog, ran home.
+c Which sentence is correct? | My dog, cat and fish are asleep. | My dog cat, and fish, are asleep. | My, dog cat and fish are asleep. | My dog cat and fish, are asleep. | Commas go between the things in a list.
+c Which sentence uses the right verb? | Yesterday we walked to the store. | Yesterday we walk to the store. | Yesterday we will walk to the store. | Yesterday we walks to the store. | Yesterday tells you the action is over.
+c Where does the comma go? "Before the game we ate." | After game | After Before | After we | After the | Pause after an opening group of words.
+c Which is a complete sentence? | The bell rang. | Under the old bridge. | Because it was late. | Running down the hall. | It has a subject and a verb and tells a whole thought.
+c Which best joins these? The road was wet. The car slid. | Because the road was wet, the car slid. | The road was wet, but the car slid it. | The road, was wet the car slid. | The road was wet or the car slid. | The word because shows the cause.
+# Work out long words
+m Match each word part to its meaning. | re- == again | un- == not | -less == without | tele- == far away
+c What does rewrite mean? | To write again | To write badly | To stop writing | To write first | Re- means again.
+c Tele- means far, and phone means sound. What does a telephone do? | Sends sound far away | Makes sound very soft | Writes words on paper | Turns light into heat | Put the two parts together.
+c Which word means not able to be broken? | Unbreakable | Breakable | Broken | Breaking | Un- means not, and -able means can be.
+c "The path was treacherous. One slip and you could fall." What does treacherous mean? | Full of danger | Easy to walk | Made of brick | Very short | The next sentence gives you the clue.
+c Which word has the same root as visible? | Vision | Village | Visitor | Vinegar | Vis means see. Vision is the act of seeing.
+# Speak and listen well
+s Is it good listening or not? | Good listening: looking at the speaker; asking about what was said | Not good listening: talking over someone; looking at a phone
+c You do not agree with a classmate. What is a kind way to say so? | "I see it another way, because..." | "That is just wrong, so stop." | "You never have good ideas." | "I will not listen to that." | Give a reason, and be kind to the person.
+c What is a good way to start a talk? | Tell what the talk is about | Tell everyone you are bored | Read the last page first | Say nothing for a minute | Listeners follow better when they know the topic.
+c A speaker says, "Everyone loves this drink." What should you ask? | How do you know that? | What color is the cup? | Can we go home now? | Who made your shirt? | Good listeners ask for the evidence.
+c Why might you add a picture to your talk? | To make an idea easier to see | To keep from having to speak | To cover the words on the wall | To make the talk last all day | A good picture helps people understand.
+c After a group talk, what shows that you listened? | Telling the main points others made | Telling only your own main point | Saying that the talk is over now | Asking if it is time for lunch yet | Good listeners can tell what others said.

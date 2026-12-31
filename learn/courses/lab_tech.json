@@ -748,5 +748,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Preanalytical phase",
+      "d": "Everything that happens to a sample before it is tested."
+    },
+    {
+      "t": "Analytical phase",
+      "d": "The time when the test itself is run."
+    },
+    {
+      "t": "Postanalytical phase",
+      "d": "Checking, reporting and storing results after the test."
+    },
+    {
+      "t": "Quality control sample",
+      "d": "A sample with a known value used to check the test."
+    },
+    {
+      "t": "Precision",
+      "d": "Getting nearly the same result each time."
+    },
+    {
+      "t": "Accuracy",
+      "d": "Getting a result close to the true value."
+    },
+    {
+      "t": "Reference range",
+      "d": "The values usually seen in healthy people."
+    },
+    {
+      "t": "Specimen",
+      "d": "A sample, such as blood or urine, taken for testing."
+    }
+  ]
 }

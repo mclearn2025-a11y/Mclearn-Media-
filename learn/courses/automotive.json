@@ -748,5 +748,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Powertrain",
+      "d": "The parts that make power and send it to the wheels."
+    },
+    {
+      "t": "Symptom",
+      "d": "What the driver notices, such as a noise or a warning light."
+    },
+    {
+      "t": "Trouble code",
+      "d": "A stored message from a car's computer that points to where to look."
+    },
+    {
+      "t": "Diagnosis",
+      "d": "Finding the cause of a problem by testing, not by guessing."
+    },
+    {
+      "t": "Service information",
+      "d": "The maker's official repair steps and specifications."
+    },
+    {
+      "t": "Customer authorization",
+      "d": "The owner's approval before repair work begins."
+    },
+    {
+      "t": "Intermittent fault",
+      "d": "A problem that comes and goes."
+    },
+    {
+      "t": "High-voltage system",
+      "d": "Wiring in hybrid and electric cars that only specially trained workers may service."
+    }
+  ]
 }

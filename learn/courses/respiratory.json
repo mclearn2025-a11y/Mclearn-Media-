@@ -720,5 +720,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Ventilation",
+      "d": "Moving air in and out of the lungs."
+    },
+    {
+      "t": "Gas exchange",
+      "d": "Oxygen entering the blood while carbon dioxide leaves it."
+    },
+    {
+      "t": "Alveoli",
+      "d": "Tiny air sacs in the lungs."
+    },
+    {
+      "t": "Respiratory therapist",
+      "d": "The licensed professional who helps patients breathe."
+    },
+    {
+      "t": "Oxygen saturation",
+      "d": "The share of hemoglobin in the blood that is carrying oxygen."
+    },
+    {
+      "t": "Trachea",
+      "d": "The windpipe that carries air to the lungs."
+    },
+    {
+      "t": "Diaphragm",
+      "d": "The large muscle under the lungs that drives breathing."
+    },
+    {
+      "t": "Unit of measure",
+      "d": "The label that tells what a number counts, such as liters."
+    }
+  ]
 }

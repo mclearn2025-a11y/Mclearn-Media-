@@ -776,5 +776,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Bridge program",
+      "d": "A shorter path that builds on nursing school you already finished."
+    },
+    {
+      "t": "Capstone",
+      "d": "A final project that shows what you learned."
+    },
+    {
+      "t": "Process measure",
+      "d": "A number that shows whether the planned steps were done."
+    },
+    {
+      "t": "Outcome measure",
+      "d": "A number that shows what happened as a result."
+    },
+    {
+      "t": "Portfolio",
+      "d": "A collection of your work that shows your learning."
+    },
+    {
+      "t": "Degree plan",
+      "d": "A written list of the courses you still need."
+    },
+    {
+      "t": "Quality improvement",
+      "d": "Small tested changes that make care better."
+    },
+    {
+      "t": "Reflection",
+      "d": "Thinking and writing about what an experience taught you."
+    }
+  ]
 }

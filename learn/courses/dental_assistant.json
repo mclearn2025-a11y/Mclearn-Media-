@@ -720,5 +720,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Dentist",
+      "d": "The licensed professional who diagnoses and treats teeth and gums."
+    },
+    {
+      "t": "Dental hygienist",
+      "d": "The licensed professional who cleans teeth and teaches home care."
+    },
+    {
+      "t": "Chairside support",
+      "d": "Helping the clinician during a visit."
+    },
+    {
+      "t": "Expanded functions",
+      "d": "Extra duties a state allows only after more training."
+    },
+    {
+      "t": "State dental board",
+      "d": "The agency that sets the rules for dental jobs."
+    },
+    {
+      "t": "Appointment record",
+      "d": "The entry that shows who is coming, when and why."
+    },
+    {
+      "t": "Discrepancy",
+      "d": "Two records that do not agree."
+    },
+    {
+      "t": "Infection control",
+      "d": "Steps that keep germs from spreading in the office."
+    }
+  ]
 }

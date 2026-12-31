@@ -720,5 +720,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Decontamination",
+      "d": "Making used items safe to handle by removing or killing germs."
+    },
+    {
+      "t": "Cleaning",
+      "d": "Removing soil and debris from an item."
+    },
+    {
+      "t": "Sterilization",
+      "d": "Destroying all forms of germs, including spores."
+    },
+    {
+      "t": "Disinfection",
+      "d": "Killing most germs, but not always spores."
+    },
+    {
+      "t": "Instrument tray",
+      "d": "A set of tools packed together for one procedure."
+    },
+    {
+      "t": "Biological indicator",
+      "d": "A test with living spores that shows whether the sterilizer worked."
+    },
+    {
+      "t": "One-way workflow",
+      "d": "Moving items from dirty to clean areas and never back."
+    },
+    {
+      "t": "Load record",
+      "d": "Details of what was processed, when and in which machine."
+    }
+  ]
 }

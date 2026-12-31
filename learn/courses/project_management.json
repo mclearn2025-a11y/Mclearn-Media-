@@ -748,5 +748,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Scope",
+      "d": "The work that is included and the work that is not."
+    },
+    {
+      "t": "Deliverable",
+      "d": "A finished item the project hands over."
+    },
+    {
+      "t": "Acceptance criteria",
+      "d": "What must be true before the work is approved."
+    },
+    {
+      "t": "Dependency",
+      "d": "One task that must wait for another."
+    },
+    {
+      "t": "Risk",
+      "d": "Something uncertain that could affect the project."
+    },
+    {
+      "t": "Issue",
+      "d": "A problem that is already happening."
+    },
+    {
+      "t": "Stakeholder",
+      "d": "Anyone who affects the project or is affected by it."
+    },
+    {
+      "t": "Retrospective",
+      "d": "A meeting to look back at what to keep and what to change."
+    }
+  ]
 }

@@ -1,0 +1,378 @@
+adn
+Prerequisite = A course you must finish before you may take a later one
+Corequisite = A course you take in the same term as another one
+Transfer credit = Earlier college work that a new school agrees to count
+Clinical placement = Supervised learning at an approved care site
+Licensure = Legal permission from a state board to practice a profession
+Time blocking = Setting aside fixed hours for study, work and rest
+Retrieval practice = Studying by recalling facts without looking at your notes
+Admission requirement = Something a college asks for before it accepts you into a program
+automotive
+Powertrain = The parts that make power and send it to the wheels
+Symptom = What the driver notices, such as a noise or a warning light
+Trouble code = A stored message from a car's computer that points to where to look
+Diagnosis = Finding the cause of a problem by testing, not by guessing
+Service information = The maker's official repair steps and specifications
+Customer authorization = The owner's approval before repair work begins
+Intermittent fault = A problem that comes and goes
+High-voltage system = Wiring in hybrid and electric cars that only specially trained workers may service
+billing_coding
+Claim = A request for payment sent to a health plan
+Payer = The insurer or program that pays for care
+Diagnosis code = A standard code for the patient's condition
+Procedure code = A standard code for the service that was done
+Denial = A payer's decision not to pay for a service
+Appeal = A formal request to have a payment decision looked at again
+Audit trail = A dated record of who did what and when
+Eligibility = Whether a person is covered by a plan on a certain date
+biomed_tech
+Asset inventory = A list of every device, with its own ID and location
+Preventive maintenance = Planned checks and service done before something breaks
+Fault report = A record of what was seen when a device did not work right
+Calibration = Comparing a device's reading with a known standard, and adjusting it if needed
+Service history = All past repairs and checks for one device
+Removed from service = Taken out of use until a qualified person clears it
+Equipment lifecycle = The stages of a device from buying it to retiring it
+Unique identifier = A number or tag that belongs to only one item
+bloodborne
+Bloodborne pathogen = A germ carried in blood that can cause disease
+Exposure control plan = An employer's written plan for lowering contact with blood
+Engineering control = Equipment that removes or blocks a hazard, such as a sharps container
+Work-practice control = A safer way of doing a task
+Personal protective equipment = Gloves, gowns, masks and eyewear that shield the worker
+Exposure incident = Contact with blood through the eyes, mouth, broken skin or a needlestick
+Standard precautions = Treating all blood and most body fluids as if they could spread infection
+Sharps = Needles, blades and other items that can cut or pierce skin
+bsn
+Population = The whole group a study wants to learn about
+Sample = The smaller group that was actually studied
+Correlation = Two things that change together, without proof that one causes the other
+Rate = A count compared with the size of the group over a set time
+Peer review = Experts checking a study before a journal publishes it
+Paraphrase = Putting a source's idea fully into your own words, with credit
+Plagiarism = Using someone else's words or ideas without giving credit
+Outcome = The result a study measures
+cloud_foundations
+Cloud computing = Using computers and storage over the internet instead of owning them
+Compute = The part of the service that runs programs
+Storage = The part of the service that keeps files and data
+Managed service = A service where the provider handles more of the upkeep
+Deployment = Moving a tested version into the place where people use it
+Rollback = Going back to the last version that worked
+Quota = A limit on how much of a service you may use
+Budget alert = A message sent when spending reaches a set amount
+community_health
+Community health worker = A trusted local person who helps neighbors find and use services
+Resource directory = A checked list of services, contacts and who can use them
+Referral = Connecting a person with another service
+Barrier to care = Something that makes it hard to get help, such as no ride
+Qualified interpreter = A trained person who turns speech from one language into another
+Outreach = Going to where people are to share information
+Needs assessment = Finding out what a community lacks and what it already has
+Follow-up = Checking later to see whether the help worked
+cybersecurity
+Asset = Something of value that needs protection
+Threat = Something that could cause harm
+Vulnerability = A weakness that could be used to cause harm
+Least privilege = Giving each person only the access the job needs
+Phishing = Fake messages that try to trick you into giving up information
+Multifactor authentication = Signing in with two or more kinds of proof
+Backup = A spare copy of data kept in case the first is lost
+Incident report = A prompt record of a suspected security problem sent to the right team
+data_analytics
+Mean = The total divided by how many values there are
+Median = The middle value when the numbers are in order
+Outlier = A value far away from the rest
+Variable = Something you measure that can be different for each record
+Missing value = A blank where an answer should be, which is not the same as zero
+Conversion rate = The share of visitors who take the action you want
+Bar chart = A picture that compares categories using lengths
+Line chart = A picture that shows change over time
+database
+Table = Data kept in rows and columns
+Primary key = A value that identifies one row and no other
+Foreign key = A value that points to a row in another table
+Query = A question you ask the data
+WHERE = The part of an SQL statement that keeps only matching rows
+JOIN = The part of an SQL statement that combines related tables
+Transaction = A group of changes that all succeed or all fail
+Constraint = A rule that keeps bad data out
+dental_assistant
+Dentist = The licensed professional who diagnoses and treats teeth and gums
+Dental hygienist = The licensed professional who cleans teeth and teaches home care
+Chairside support = Helping the clinician during a visit
+Expanded functions = Extra duties a state allows only after more training
+State dental board = The agency that sets the rules for dental jobs
+Appointment record = The entry that shows who is coming, when and why
+Discrepancy = Two records that do not agree
+Infection control = Steps that keep germs from spreading in the office
+ekg
+Electrocardiogram = A tracing of the heart's electrical activity over time
+Waveform = The shape a signal makes on a tracing
+Artifact = Unwanted marks on a tracing caused by movement or equipment
+Electrode = A sticky pad on the skin that picks up the signal
+Interpretation = Deciding what a tracing means, which is done by authorized professionals
+Signal quality = How clear and steady a recording is
+Baseline = The flat line on a tracing between beats
+Competency check = Watching a trainee do a task to confirm it is done right
+ems
+Emergency medical technician = A worker trained and certified to give basic emergency care
+Paramedic = A worker with more training who gives advanced emergency care
+Dispatcher = The person who takes the call and sends help
+Closed-loop communication = Repeating a message back so the sender knows it was heard right
+Scope of practice = What a worker is legally allowed to do
+Receiving facility = The hospital that takes over the patient's care
+Medical direction = A physician's oversight of emergency crews
+Recertification = Meeting set requirements to keep a credential current
+health_admin
+Scheduling = Matching patients, staff, rooms and time
+Triage = Deciding who needs care first, done only by trained staff
+Bottleneck = The step that slows everything behind it
+Turnaround time = How long a task takes from start to finish
+Balancing measure = A check that a change did not cause a new problem
+Access control = Rules for who may see or change a record
+Completion rate = Finished items divided by all scheduled items
+Backlog = Work that is waiting to be done
+hipaa
+Protected health information = Health facts that can be tied to a certain person
+Covered entity = A health plan, clearinghouse or provider that must follow the federal privacy rules
+Minimum necessary = Using or sharing only as much information as the task needs
+Authorization = A person's signed permission to share health information
+Disclosure = Sharing information outside the organization that holds it
+Breach = An improper use or release of private health information
+De-identified data = Records with the details that point to a person taken out
+Privacy officer = The person in an organization who handles privacy questions
+home_health
+Home health aide = A trained worker who helps clients with daily tasks where they live
+Care plan = Written directions for the help a client should get
+Visit note = A record of what was done and seen at one stop
+Client preference = The way a person likes things to be done
+Professional boundary = The line between helping on the job and getting too personally involved
+Activities of daily living = Bathing, dressing, eating, using the toilet and moving around
+Supervising nurse = The licensed person who oversees an aide's work
+Change in condition = Something new or different about a client that must be reported
+imaging
+X-ray = A picture made with a small amount of ionizing radiation passing through the body
+Ultrasound = A picture made with sound waves
+MRI = A picture made with strong magnets and radio waves
+CT scan = Many X-ray views joined by a computer into slices
+Modality = One type of imaging
+Radiologist = The physician who reads the pictures and writes the report
+Radiologic technologist = The trained worker who takes the pictures
+Motion blur = A fuzzy picture caused by movement
+industrial
+Uptime = Hours a machine is running as it should
+Downtime = Hours a machine is not working
+Preventive maintenance = Planned service done before a failure
+Work order = A written request that tells what to fix, where and by whom
+Sensor = A part that measures something such as heat or motion
+Lockout/tagout = Shutting off and locking energy sources before service
+Root cause = The deepest reason a failure happened
+Reliability = How well a machine keeps working without failing
+it_support
+Hardware = The parts of a computer you can touch
+Operating system = The main software that runs a computer, such as Windows or macOS
+Ticket = A record of one user's problem and what was done about it
+Troubleshooting = Finding the cause of a problem one step at a time
+Escalation = Passing a problem to someone with more skill or access
+Reproduce the problem = Making the same error happen again so you can study it
+Knowledge base = A shared library of known fixes
+Permission = What an account is allowed to open or change
+lab_tech
+Preanalytical phase = Everything that happens to a sample before it is tested
+Analytical phase = The time when the test itself is run
+Postanalytical phase = Checking, reporting and storing results after the test
+Quality control sample = A sample with a known value used to check the test
+Precision = Getting nearly the same result each time
+Accuracy = Getting a result close to the true value
+Reference range = The values usually seen in healthy people
+Specimen = A sample, such as blood or urine, taken for testing
+long_term_care
+Nursing home = A place that gives round-the-clock care and help
+Assisted living = Housing with some help, for people who can do much for themselves
+Person-centered care = Planning around what matters to the resident
+Continuity of care = Steady care that carries on across shifts and staff
+Resident rights = Protections such as privacy, choice and respect
+Care conference = A meeting where staff, resident and family talk about the plan
+Ombudsman = A person outside the home who helps settle residents' complaints
+Shift report = Information passed from the staff leaving to the staff arriving
+lpn
+Licensed practical nurse = A nurse who gives basic care under the direction of an RN or physician
+Scope of practice = The tasks a license legally allows
+NCLEX-PN = The national licensing exam for practical and vocational nurses
+Delegation = Giving a task to a trained person while staying responsible for it
+Objective information = Facts you can see or measure
+Subjective information = What the patient tells you about how they feel
+Board of nursing = The state agency that grants and oversees nursing licenses
+Chain of command = The order of people to contact when there is a concern
+medical_assistant
+Front office = The part of a clinic that handles check-in, phones and scheduling
+Back office = The part of a clinic where staff help with exams and care
+Patient identifiers = Two facts, such as full name and birth date, used to match a person to a record
+Electronic health record = A patient's chart kept on a computer
+Vital signs = Temperature, pulse, breathing rate and blood pressure
+Intake = Gathering a patient's information at the start of a visit
+Certification = Proof from an issuer that you met its set standard
+Reconcile = To compare two records and fix the differences through the right person
+mental_health
+Active listening = Giving full attention and saying back what you heard
+Person-first language = Naming the individual before the condition
+Stigma = Unfair negative beliefs about a group or condition
+Peer support = Help from someone who has been through something similar
+Supervision = Regular guidance from a more experienced professional
+Confidentiality = Keeping private what people share, within the limits of the law
+Boundary = A clear limit that keeps a helping relationship safe
+Neutral language = Words that describe without judging
+networking
+IP address = A number that identifies a device on a network
+DNS = The service that turns a website name into a number computers use
+Router = The device that sends data between networks
+Switch = The device that connects devices inside one local network
+LAN = A network in one place, such as a home or office
+WAN = A network that covers a wide area, such as many cities
+Bandwidth = How much data can move in a set time
+Latency = The delay before data arrives
+ot
+Occupation = Any daily activity that matters to a person, not only a job
+Adaptation = Changing a task or tool so a person can do it
+Participation = Taking part in home, school, work or community life
+Occupational therapist = The licensed professional who evaluates and plans this therapy
+Occupational therapy assistant = The professional who carries out treatment under a therapist's supervision
+Adaptive equipment = Tools such as a long-handled reacher that make a task easier
+Fine motor skills = Small movements of the hands and fingers
+Person-centered goal = An aim the client chose because it matters to them
+patient_care_tech
+Observation = Something you saw, heard or measured
+Inference = A guess about what something means
+Handoff = Passing care and information to the next worker
+Reporting chain = Who you tell first, next and after that
+Charge nurse = The nurse in charge of a unit during a shift
+Intake and output = What a patient drinks or is given, and the fluids that leave the body
+Assignment = The patients and tasks given to you for a shift
+Timestamp = The exact date and time written with a note
+patient_rights
+Informed consent = Agreeing to care after learning about its risks, benefits and choices
+Refusal = A patient's choice to say no to care
+Grievance = A formal complaint about care or service
+Interpreter service = Free language help so a patient can understand and be understood
+Advance directive = Written wishes for care if a person cannot speak for themselves
+Advocate = A person who speaks up for a patient's needs
+Privacy = Keeping a patient's body and information from being seen by others
+Teach-back = Asking a patient to explain the plan in their own words
+patient_safety
+Near miss = A mistake that was caught before it hurt anyone
+Hand hygiene = Washing or sanitizing hands at the right times
+Safety culture = A workplace where people feel free to speak up about danger
+Contributing factor = Something that helped a problem happen
+Incident report = A factual record of something that went wrong or almost did
+Layered controls = Using several protections together, in case one fails
+Process measure = A check of whether the planned steps were done
+Just culture = Fair treatment that looks at the system, not only at blame
+pharmacy_tech
+Pharmacist = The licensed professional who checks prescriptions and counsels patients
+Lot number = A code that shows which batch a product came from
+Expiration date = The day after which a product should not be used
+Strength = How much drug is in each unit, such as one tablet
+Dosage form = The shape a medicine comes in, such as a tablet or liquid
+Look-alike names = Medicines that are easy to mix up because they are spelled nearly the same
+Inventory = All the products on hand and the record of them
+State board of pharmacy = The agency that sets the rules for pharmacy workers
+phlebotomy
+Phlebotomy = Drawing blood for tests or donation
+Requisition = The order form that lists the tests wanted
+Specimen label = The tag that ties a sample to the right patient
+Traceability = Being able to follow a sample back through every step
+Preanalytical error = A mistake made before the sample is tested
+Sharps container = A hard, closed box for used needles
+Supervised practice = Doing a skill while a qualified person watches
+Hemolysis = Red blood cells breaking open, which can spoil a sample
+project_management
+Scope = The work that is included and the work that is not
+Deliverable = A finished item the project hands over
+Acceptance criteria = What must be true before the work is approved
+Dependency = One task that must wait for another
+Risk = Something uncertain that could affect the project
+Issue = A problem that is already happening
+Stakeholder = Anyone who affects the project or is affected by it
+Retrospective = A meeting to look back at what to keep and what to change
+pt
+Physical therapist = The licensed professional who evaluates movement and plans treatment
+Physical therapist assistant = The professional who gives planned treatment under a therapist's direction
+Range of motion = How far a joint can move
+Functional goal = An aim tied to a real-life task, such as climbing stairs
+Outcome measure = A test repeated over time to see change
+Mobility = The ability to move from place to place
+Gait = The way a person walks
+Rehabilitation = Care that helps a person regain skills after illness or injury
+respiratory
+Ventilation = Moving air in and out of the lungs
+Gas exchange = Oxygen entering the blood while carbon dioxide leaves it
+Alveoli = Tiny air sacs in the lungs
+Respiratory therapist = The licensed professional who helps patients breathe
+Oxygen saturation = The share of hemoglobin in the blood that is carrying oxygen
+Trachea = The windpipe that carries air to the lungs
+Diaphragm = The large muscle under the lungs that drives breathing
+Unit of measure = The label that tells what a number counts, such as liters
+rn
+Registered nurse = A licensed nurse who assesses patients and leads their nursing care
+Assessment = Gathering information about a patient
+Evaluation = Checking whether the plan worked
+Clinical reasoning = Thinking through information to decide what to do next
+SBAR = A handoff pattern: situation, background, assessment, recommendation
+NCLEX-RN = The national licensing exam for registered nurses
+Critical thinking = Questioning facts and assumptions before you decide
+Continuing education = Learning after you are licensed to keep skills current
+rn_bsn
+Bridge program = A shorter path that builds on nursing school you already finished
+Capstone = A final project that shows what you learned
+Process measure = A number that shows whether the planned steps were done
+Outcome measure = A number that shows what happened as a result
+Portfolio = A collection of your work that shows your learning
+Degree plan = A written list of the courses you still need
+Quality improvement = Small tested changes that make care better
+Reflection = Thinking and writing about what an experience taught you
+sterile_processing
+Decontamination = Making used items safe to handle by removing or killing germs
+Cleaning = Removing soil and debris from an item
+Sterilization = Destroying all forms of germs, including spores
+Disinfection = Killing most germs, but not always spores
+Instrument tray = A set of tools packed together for one procedure
+Biological indicator = A test with living spores that shows whether the sterilizer worked
+One-way workflow = Moving items from dirty to clean areas and never back
+Load record = Details of what was processed, when and in which machine
+surgical_tech
+Perioperative = The time before, during and after surgery
+Sterile field = The germ-free area around the surgery
+Surgical technologist = The team member who prepares and passes instruments
+Circulating nurse = The registered nurse who manages the room outside the germ-free area
+Surgical count = Checking that every sponge, needle and tool is accounted for
+Time-out = A pause to confirm the right patient, procedure and place
+Program accreditation = Outside approval that a school meets set standards
+Scrub = Washing hands and arms in a set way before surgery
+utility
+Water treatment = Making water safe to drink
+Wastewater = Used water that goes down drains and toilets
+Distribution system = The pipes that carry clean water to homes
+Operator log = A dated record of readings and work
+Trend = A pattern seen across many readings
+Limit = The highest or lowest value that is allowed
+Asset tag = The number that names one piece of equipment
+Operator certification = Proof that a worker met the state's rules to run a plant
+web_dev
+HTML = The language that gives a page its structure
+CSS = The language that controls how a page looks
+JavaScript = The language that makes a page respond to people
+Semantic tag = A page element whose name tells its meaning, such as nav or button
+Responsive design = Layouts that fit phones, tablets and computers
+Alt text = Words that describe a picture for people who cannot see it
+Media query = A rule that applies styles only at certain screen sizes
+Focus outline = The visible ring that shows where the keyboard is on a page
+welding
+Weld joint = The place where two pieces of metal meet and are joined
+Filler metal = Metal added while joining to help fill the gap
+Base metal = The pieces being joined
+Welding symbol = A mark on a drawing that tells the size and type of weld
+Tolerance = How much a size may differ from the drawing
+Arc = The hot electric spark that melts the metal
+Apprenticeship = Paid training on the job with classroom learning
+Porosity = Tiny gas holes trapped in a weld

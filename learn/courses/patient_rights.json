@@ -720,5 +720,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Informed consent",
+      "d": "Agreeing to care after learning about its risks, benefits and choices."
+    },
+    {
+      "t": "Refusal",
+      "d": "A patient's choice to say no to care."
+    },
+    {
+      "t": "Grievance",
+      "d": "A formal complaint about care or service."
+    },
+    {
+      "t": "Interpreter service",
+      "d": "Free language help so a patient can understand and be understood."
+    },
+    {
+      "t": "Advance directive",
+      "d": "Written wishes for care if a person cannot speak for themselves."
+    },
+    {
+      "t": "Advocate",
+      "d": "A person who speaks up for a patient's needs."
+    },
+    {
+      "t": "Privacy",
+      "d": "Keeping a patient's body and information from being seen by others."
+    },
+    {
+      "t": "Teach-back",
+      "d": "Asking a patient to explain the plan in their own words."
+    }
+  ]
 }

@@ -748,5 +748,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Mean",
+      "d": "The total divided by how many values there are."
+    },
+    {
+      "t": "Median",
+      "d": "The middle value when the numbers are in order."
+    },
+    {
+      "t": "Outlier",
+      "d": "A value far away from the rest."
+    },
+    {
+      "t": "Variable",
+      "d": "Something you measure that can be different for each record."
+    },
+    {
+      "t": "Missing value",
+      "d": "A blank where an answer should be, which is not the same as zero."
+    },
+    {
+      "t": "Conversion rate",
+      "d": "The share of visitors who take the action you want."
+    },
+    {
+      "t": "Bar chart",
+      "d": "A picture that compares categories using lengths."
+    },
+    {
+      "t": "Line chart",
+      "d": "A picture that shows change over time."
+    }
+  ]
 }

@@ -776,5 +776,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Registered nurse",
+      "d": "A licensed nurse who assesses patients and leads their nursing care."
+    },
+    {
+      "t": "Assessment",
+      "d": "Gathering information about a patient."
+    },
+    {
+      "t": "Evaluation",
+      "d": "Checking whether the plan worked."
+    },
+    {
+      "t": "Clinical reasoning",
+      "d": "Thinking through information to decide what to do next."
+    },
+    {
+      "t": "SBAR",
+      "d": "A handoff pattern: situation, background, assessment, recommendation."
+    },
+    {
+      "t": "NCLEX-RN",
+      "d": "The national licensing exam for registered nurses."
+    },
+    {
+      "t": "Critical thinking",
+      "d": "Questioning facts and assumptions before you decide."
+    },
+    {
+      "t": "Continuing education",
+      "d": "Learning after you are licensed to keep skills current."
+    }
+  ]
 }

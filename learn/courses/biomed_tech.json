@@ -720,5 +720,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Asset inventory",
+      "d": "A list of every device, with its own ID and location."
+    },
+    {
+      "t": "Preventive maintenance",
+      "d": "Planned checks and service done before something breaks."
+    },
+    {
+      "t": "Fault report",
+      "d": "A record of what was seen when a device did not work right."
+    },
+    {
+      "t": "Calibration",
+      "d": "Comparing a device's reading with a known standard, and adjusting it if needed."
+    },
+    {
+      "t": "Service history",
+      "d": "All past repairs and checks for one device."
+    },
+    {
+      "t": "Removed from service",
+      "d": "Taken out of use until a qualified person clears it."
+    },
+    {
+      "t": "Equipment lifecycle",
+      "d": "The stages of a device from buying it to retiring it."
+    },
+    {
+      "t": "Unique identifier",
+      "d": "A number or tag that belongs to only one item."
+    }
+  ]
 }

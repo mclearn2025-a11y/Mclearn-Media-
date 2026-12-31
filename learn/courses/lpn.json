@@ -776,5 +776,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Licensed practical nurse",
+      "d": "A nurse who gives basic care under the direction of an RN or physician."
+    },
+    {
+      "t": "Scope of practice",
+      "d": "The tasks a license legally allows."
+    },
+    {
+      "t": "NCLEX-PN",
+      "d": "The national licensing exam for practical and vocational nurses."
+    },
+    {
+      "t": "Delegation",
+      "d": "Giving a task to a trained person while staying responsible for it."
+    },
+    {
+      "t": "Objective information",
+      "d": "Facts you can see or measure."
+    },
+    {
+      "t": "Subjective information",
+      "d": "What the patient tells you about how they feel."
+    },
+    {
+      "t": "Board of nursing",
+      "d": "The state agency that grants and oversees nursing licenses."
+    },
+    {
+      "t": "Chain of command",
+      "d": "The order of people to contact when there is a concern."
+    }
+  ]
 }

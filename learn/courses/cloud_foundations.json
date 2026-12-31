@@ -748,5 +748,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Cloud computing",
+      "d": "Using computers and storage over the internet instead of owning them."
+    },
+    {
+      "t": "Compute",
+      "d": "The part of the service that runs programs."
+    },
+    {
+      "t": "Storage",
+      "d": "The part of the service that keeps files and data."
+    },
+    {
+      "t": "Managed service",
+      "d": "A service where the provider handles more of the upkeep."
+    },
+    {
+      "t": "Deployment",
+      "d": "Moving a tested version into the place where people use it."
+    },
+    {
+      "t": "Rollback",
+      "d": "Going back to the last version that worked."
+    },
+    {
+      "t": "Quota",
+      "d": "A limit on how much of a service you may use."
+    },
+    {
+      "t": "Budget alert",
+      "d": "A message sent when spending reaches a set amount."
+    }
+  ]
 }

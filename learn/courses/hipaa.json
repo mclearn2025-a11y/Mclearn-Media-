@@ -720,5 +720,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Protected health information",
+      "d": "Health facts that can be tied to a certain person."
+    },
+    {
+      "t": "Covered entity",
+      "d": "A health plan, clearinghouse or provider that must follow the federal privacy rules."
+    },
+    {
+      "t": "Minimum necessary",
+      "d": "Using or sharing only as much information as the task needs."
+    },
+    {
+      "t": "Authorization",
+      "d": "A person's signed permission to share health information."
+    },
+    {
+      "t": "Disclosure",
+      "d": "Sharing information outside the organization that holds it."
+    },
+    {
+      "t": "Breach",
+      "d": "An improper use or release of private health information."
+    },
+    {
+      "t": "De-identified data",
+      "d": "Records with the details that point to a person taken out."
+    },
+    {
+      "t": "Privacy officer",
+      "d": "The person in an organization who handles privacy questions."
+    }
+  ]
 }

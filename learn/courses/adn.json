@@ -776,5 +776,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Prerequisite",
+      "d": "A course you must finish before you may take a later one."
+    },
+    {
+      "t": "Corequisite",
+      "d": "A course you take in the same term as another one."
+    },
+    {
+      "t": "Transfer credit",
+      "d": "Earlier college work that a new school agrees to count."
+    },
+    {
+      "t": "Clinical placement",
+      "d": "Supervised learning at an approved care site."
+    },
+    {
+      "t": "Licensure",
+      "d": "Legal permission from a state board to practice a profession."
+    },
+    {
+      "t": "Time blocking",
+      "d": "Setting aside fixed hours for study, work and rest."
+    },
+    {
+      "t": "Retrieval practice",
+      "d": "Studying by recalling facts without looking at your notes."
+    },
+    {
+      "t": "Admission requirement",
+      "d": "Something a college asks for before it accepts you into a program."
+    }
+  ]
 }

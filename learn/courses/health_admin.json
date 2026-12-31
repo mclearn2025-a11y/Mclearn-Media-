@@ -720,5 +720,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Scheduling",
+      "d": "Matching patients, staff, rooms and time."
+    },
+    {
+      "t": "Triage",
+      "d": "Deciding who needs care first, done only by trained staff."
+    },
+    {
+      "t": "Bottleneck",
+      "d": "The step that slows everything behind it."
+    },
+    {
+      "t": "Turnaround time",
+      "d": "How long a task takes from start to finish."
+    },
+    {
+      "t": "Balancing measure",
+      "d": "A check that a change did not cause a new problem."
+    },
+    {
+      "t": "Access control",
+      "d": "Rules for who may see or change a record."
+    },
+    {
+      "t": "Completion rate",
+      "d": "Finished items divided by all scheduled items."
+    },
+    {
+      "t": "Backlog",
+      "d": "Work that is waiting to be done."
+    }
+  ]
 }

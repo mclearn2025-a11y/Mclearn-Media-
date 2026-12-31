@@ -748,5 +748,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Physical therapist",
+      "d": "The licensed professional who evaluates movement and plans treatment."
+    },
+    {
+      "t": "Physical therapist assistant",
+      "d": "The professional who gives planned treatment under a therapist's direction."
+    },
+    {
+      "t": "Range of motion",
+      "d": "How far a joint can move."
+    },
+    {
+      "t": "Functional goal",
+      "d": "An aim tied to a real-life task, such as climbing stairs."
+    },
+    {
+      "t": "Outcome measure",
+      "d": "A test repeated over time to see change."
+    },
+    {
+      "t": "Mobility",
+      "d": "The ability to move from place to place."
+    },
+    {
+      "t": "Gait",
+      "d": "The way a person walks."
+    },
+    {
+      "t": "Rehabilitation",
+      "d": "Care that helps a person regain skills after illness or injury."
+    }
+  ]
 }

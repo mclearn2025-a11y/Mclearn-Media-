@@ -720,5 +720,39 @@
     "previousLessons": 4,
     "addedLessons": 2,
     "addedBankItems": 2
-  }
+  },
+  "starterTerms": [
+    {
+      "t": "Emergency medical technician",
+      "d": "A worker trained and certified to give basic emergency care."
+    },
+    {
+      "t": "Paramedic",
+      "d": "A worker with more training who gives advanced emergency care."
+    },
+    {
+      "t": "Dispatcher",
+      "d": "The person who takes the call and sends help."
+    },
+    {
+      "t": "Closed-loop communication",
+      "d": "Repeating a message back so the sender knows it was heard right."
+    },
+    {
+      "t": "Scope of practice",
+      "d": "What a worker is legally allowed to do."
+    },
+    {
+      "t": "Receiving facility",
+      "d": "The hospital that takes over the patient's care."
+    },
+    {
+      "t": "Medical direction",
+      "d": "A physician's oversight of emergency crews."
+    },
+    {
+      "t": "Recertification",
+      "d": "Meeting set requirements to keep a credential current."
+    }
+  ]
 }
