@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#5a1426">
+<meta name="description" content="McLearn Learning Headquarters independent starter practice for driver, CDL, marine and aviation credential pathways.">
+<title>Licensing Prep • McLearn Learning HQ</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+@font-face{font-family:Inter;src:url(fonts/inter-latin-wght-normal.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light dark;--bg:#f8f4ef;--paper:#fff;--ink:#231d20;--muted:#574f50;--border:#d3c1bc;--brand:#5a1426;--gold:#f2c6b4;--soft:#f7e9e2;--focus:#034f9c;--good:#195b38;--bad:#952337;--note:#fff5df}
+@media(prefers-color-scheme:dark){:root{--bg:#21191c;--paper:#2d2327;--ink:#f9eee7;--muted:#d5c4bf;--border:#75616a;--brand:#421021;--soft:#48323c;--focus:#80c2ff;--good:#8ee0ab;--bad:#ffb9c3;--note:#413728}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;font:16px/1.6 Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+a{color:inherit;text-decoration-thickness:.08em;text-underline-offset:.16em}
+a:hover{text-decoration-thickness:.14em}
+button,select{font:inherit;color:inherit;min-height:46px}
+button{cursor:pointer}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.skip{position:absolute;top:-100px;left:12px;z-index:5;padding:12px;background:var(--paper);color:var(--ink)}
+.skip:focus{top:8px}
+header{background:#5a1426;color:#fff5f0;display:flex;gap:12px;justify-content:space-between;align-items:center;flex-wrap:wrap;padding:max(12px,env(safe-area-inset-top)) clamp(14px,4vw,48px) 12px}
+header strong{letter-spacing:.03em}
+header a{display:inline-flex;align-items:center;min-height:44px;padding:4px 12px;border-radius:10px;border:1px solid #d8a698;text-decoration:none}
+main{max-width:1160px;margin:auto;padding:clamp(12px,3vw,32px)}
+h1,h2,h3,h4{line-height:1.2;margin-top:0}
+h1{font-size:clamp(2rem,5vw,3.5rem);letter-spacing:-.035em;margin-bottom:14px}
+h2{font-size:clamp(1.4rem,3vw,2rem);letter-spacing:-.025em}
+h3{font-size:1.23rem}
+p{margin:0 0 1rem}p:last-child{margin-bottom:0}
+.eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.hero{position:relative;overflow:hidden;background:linear-gradient(125deg,#3c0d1b,#6f243d);color:#fff5ef;padding:clamp(22px,5vw,52px);border-radius:24px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,.7fr);gap:24px;align-items:center}
+.hero .eyebrow{color:#f6c8b5}.hero p{max-width:60ch;color:#ffdfd0}
+.hero svg{width:100%;max-width:290px;justify-self:center}
+.metrics{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.metric{background:#fff3;border:1px solid #ffffff60;padding:9px 13px;border-radius:12px;color:#fff}
+.metric strong{display:block;font-size:1.3rem}
+.metric small{font-size:.84rem}
+.notice{border-left:5px solid #c87955;background:var(--note);border-radius:10px;padding:16px;margin:18px 0}
+.section{background:var(--paper);padding:clamp(14px,3vw,24px);border:1px solid var(--border);border-radius:18px;margin:18px 0;min-width:0}
+label{font-weight:650}
+select{box-sizing:border-box;border:1px solid var(--border);border-radius:10px;padding:9px 12px;background:var(--paper);width:100%;max-width:34rem}
+.state-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.field{display:grid;gap:8px;align-content:start}
+.state-links ul,.sources{padding-left:1.3rem;margin-bottom:0}
+.state-links li,.sources li{padding:5px 0}
+.muted{color:var(--muted);font-size:.93rem}
+.workspace{display:grid;grid-template-columns:minmax(230px,1fr) minmax(0,2.2fr);gap:18px;align-items:start}
+.module-nav{background:var(--paper);border:1px solid var(--border);border-radius:18px;padding:16px}
+.module-nav h2{font-size:1.25rem;margin-bottom:12px}
+.module-list{display:grid;gap:8px}
+.module-btn{background:var(--paper);border:1px solid var(--border);border-radius:12px;text-align:left;padding:13px;display:grid;gap:4px;width:100%}
+.module-btn[aria-current="true"]{background:var(--soft);border:2px solid #a95f62;box-shadow:inset 4px 0 #a95f62}
+.module-btn .tag{text-transform:uppercase;font-size:.72rem;letter-spacing:.1em;color:var(--muted)}
+.module-btn strong{line-height:1.3}
+.module-btn small{font-weight:500;color:var(--muted)}
+#module-detail{margin:0}
+.badge{display:inline-block;border-radius:40px;border:1px solid var(--border);background:var(--soft);color:var(--ink);font-weight:700;font-size:.8rem;padding:.25rem .65rem;margin-bottom:.7rem}
+.card{border:1px solid var(--border);border-radius:12px;padding:16px;margin:12px 0}
+.card h4{margin:0 0 8px}
+.progress-row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+progress{height:16px;width:min(100%,220px);accent-color:#a95f62}
+fieldset{border:1px solid var(--border);border-radius:12px;margin:16px 0;padding:12px;min-inline-size:0}
+legend{font-weight:750;max-width:100%;padding:0 6px;overflow-wrap:anywhere}
+.option,.check-row{display:flex;gap:12px;align-items:flex-start;min-height:46px;padding:10px;border-radius:8px;line-height:1.45;cursor:pointer;font-weight:500}
+.option:hover,.check-row:hover{background:var(--soft)}
+.option input,.check-row input{flex:none;margin:.2rem 0 0;inline-size:1.25rem;block-size:1.25rem;accent-color:#a95f62}
+.option span,.check-row span{overflow-wrap:anywhere}
+fieldset.is-correct{border:2px solid var(--good)}
+fieldset.is-incorrect{border:2px solid var(--bad)}
+.answer{margin:8px 0 0;padding:12px;background:var(--soft);border-radius:10px}
+.answer strong{display:block}
+.good{color:var(--good)}.bad{color:var(--bad)}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0 12px}
+.primary,.secondary{border:1px solid var(--border);border-radius:10px;padding:10px 18px;font-weight:700}
+.primary{background:#5a1426;border-color:#5a1426;color:#fff7f2}
+.secondary{background:var(--paper);color:var(--ink)}
+.result{padding:14px;background:var(--soft);border-radius:12px;min-height:48px}
+.back{min-height:44px;display:inline-flex;align-items:center}
+footer{padding:24px;text-align:center;color:var(--muted);border-top:1px solid var(--border);font-size:.9rem}
+[hidden]{display:none!important}
+@media(max-width:720px){.hero{grid-template-columns:1fr}.hero svg{display:none}.state-row,.workspace{grid-template-columns:1fr}.module-list{grid-template-columns:repeat(2,minmax(0,1fr))}.module-btn{padding:12px}.module-btn strong{font-size:.96rem}}
+@media(max-width:420px){.module-list{grid-template-columns:1fr}.controls button{width:100%}.metrics{gap:6px}.metric{padding:8px}.metric small{font-size:.76rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{header,.hero svg,.module-nav,.state-row select,.controls,.skip,footer{display:none!important}.workspace,.hero,.state-row{display:block}.hero{background:#fff;color:#222;padding:16px;border:1px solid #ccc}.hero p,.hero .eyebrow,.metric{color:#222}.section,.card,fieldset{break-inside:avoid;box-shadow:none}body{background:#fff;color:#222}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><strong>McLearn Media • Learning HQ</strong><a href="./#schools">Back to schools</a></header>
+<main id="main">
+<section class="hero" aria-labelledby="hero-title">
+<div>
+<div class="eyebrow">Transportation &amp; professional readiness</div>
+<h1 id="hero-title">Licensing Prep Academy</h1>
+<p>Explore the path from the classroom to the road, water and air. Learn the requirements to investigate, practice core concepts and find your official issuing authority.</p>
+<div class="metrics">
+<div class="metric"><strong id="metric-states">51</strong><small>50 states + DC</small></div>
+<div class="metric"><strong id="metric-modules">7</strong><small>starter modules</small></div>
+<div class="metric"><strong id="metric-questions">30</strong><small>original practice items</small></div>
+</div>
+</div>
+<svg viewBox="0 0 300 250" role="img" aria-label="Illustration of road, water and air pathways">
+<rect x="12" y="12" width="276" height="226" rx="25" fill="#f5d6c3"/>
+<path d="M24 166h252v61H24z" fill="#2c3648"/>
+<path d="M24 198h252" stroke="#f7d98c" stroke-width="5" stroke-dasharray="20 12"/>
+<path d="M24 150q30-14 60 0t60 0 60 0 72 0v16H24z" fill="#37728a"/>
+<path d="M42 160h91l-15 18H60z" fill="#fff1d6" stroke="#552130" stroke-width="5"/>
+<path d="M83 159V117l39 42z" fill="#d48e70" stroke="#552130" stroke-width="4"/>
+<path d="M181 184h65l12 12v16h-88v-16z" fill="#b94055" stroke="#fff" stroke-width="3"/>
+<circle cx="192" cy="215" r="10" fill="#171e2c"/><circle cx="238" cy="215" r="10" fill="#171e2c"/>
+<path d="M62 75l61-2 26-35h13l-9 35 56 2 14-12h8l-5 21 4 18h-8l-13-10-57 2 10 35h-13l-26-34-61 1q-20-12 0-21z" fill="#5a1426"/>
+<circle cx="252" cy="49" r="16" fill="#c47b58"/>
+</svg>
+</section>
+<aside class="notice" aria-label="Important limitations"><strong>Independent starter study • not a licensing authority.</strong> These lessons and quizzes are introductory educational resources, not complete exam courses, official exams, approved driver education, ELDT, approved boater education, aviation ground/flight training, commercial maritime training or credentials. No operating authorization or official readiness score is issued. Current rules, approved training and actual skills tests must be confirmed with the relevant authority. Do not use this page while operating any vehicle, vessel or aircraft.</aside>
+<section class="section" aria-labelledby="state-title">
+<h2 id="state-title">Choose your state or district</h2>
+<div class="state-row">
+<div class="field"><label for="state">Where are you researching a license?</label><select id="state"></select><p class="muted">No names, license numbers or personal documents are requested. Module quiz scores and checklist progress are saved locally in this browser when storage is available. They are practice records only.</p></div>
+<div class="state-links" id="state-links" aria-live="polite"></div>
+</div>
+</section>
+<div class="workspace">
+<nav class="module-nav" aria-labelledby="modules-title">
+<h2 id="modules-title">Choose a module</h2>
+<div class="module-list" id="module-list"></div>
+</nav>
+<section class="section" id="module-detail" aria-labelledby="module-title" tabindex="-1">
+<noscript><h2>JavaScript required for practice</h2><p>The interactive modules use local browser JavaScript. You can still find official resources below.</p><ul><li><a href="https://www.usa.gov/state-motor-vehicle-services">State motor vehicle services</a></li><li><a href="https://www.fmcsa.dot.gov/registration/commercial-drivers-license/how-do-i-get-commercial-drivers-license">Commercial driver licensing</a></li><li><a href="https://uscgboating.org/regulations/state-boating-laws.php">State boating contacts</a></li><li><a href="https://www.faa.gov/licenses_certificates/airmen_certification">FAA airmen certification</a></li></ul></noscript>
+</section>
+</div>
+<section class="section" aria-labelledby="coverage-title">
+<h2 id="coverage-title">What is built and what remains</h2>
+<p>All selectable states and DC have official-directory starting points and the same general practice modules. Mississippi also has direct issuing-agency links. The other 50 jurisdictions have not had direct category-specific issuer links or requirements individually validated. The state selector does not imply a verified state course.</p>
+<ul>
+<li><strong>Ready for introductory practice:</strong> seven starter readings, research checklists and original explained quizzes.</li>
+<li><strong>Still to build:</strong> complete state handbooks and state-aligned lesson maps, motorcycle/special-class curricula, comprehensive practice banks and official test-format checks, CDL endorsements and approved hands-on routes, recreational boating/PWC categories and commercial maritime credentials, FAA certificate/rating/industry curriculum maps.</li>
+<li><strong>Release gate:</strong> current authority-source review, subject-matter and assessment review, complete lesson and exam coverage, actual device and accessibility verification. No A+ certification is claimed.</li>
+</ul>
+</section>
+</main>
+<footer>McLearn Media • <a href="mailto:Mclearn2025@gmail.com">Mclearn2025@gmail.com</a> • <a href="tel:+16018089559">601-808-9559</a><br>Non-accredited independent study materials. Sources reviewed December 30, 2026; recheck before applying.</footer>
+<script type="application/json" id="licensing-data">{"states":["Alabama","Alaska","Arizona","Arkansas","California","Colorado","Connecticut","Delaware","District of Columbia","Florida","Georgia","Hawaii","Idaho","Illinois","Indiana","Iowa","Kansas","Kentucky","Louisiana","Maine","Maryland","Massachusetts","Michigan","Minnesota","Mississippi","Missouri","Montana","Nebraska","Nevada","New Hampshire","New Jersey","New Mexico","New York","North Carolina","North Dakota","Ohio","Oklahoma","Oregon","Pennsylvania","Rhode Island","South Carolina","South Dakota","Tennessee","Texas","Utah","Vermont","Virginia","Washington","West Virginia","Wisconsin","Wyoming"],"sources":{"dmv":["USAGov state motor vehicle services","https://www.usa.gov/state-motor-vehicle-services"],"belt":["NHTSA seat belt safety","https://www.nhtsa.gov/vehicle-safety/seat-belts"],"distraction":["NHTSA distracted driving","https://www.nhtsa.gov/risky-driving/distracted-driving"],"cdl":["FMCSA: getting a CDL","https://www.fmcsa.dot.gov/registration/commercial-drivers-license/how-do-i-get-commercial-drivers-license"],"cdlstates":["FMCSA state driver license agencies","https://www.fmcsa.dot.gov/registration/commercial-drivers-license/state-resources-and-programs"],"eldt":["FMCSA: entry-level training applicability","https://tpr.fmcsa.dot.gov/Drivers/Applicability"],"provider":["FMCSA training provider registry","https://tpr.fmcsa.dot.gov/"],"boatstate":["Coast Guard state boating laws and contacts","https://uscgboating.org/regulations/state-boating-laws.php"],"lifejacket":["Coast Guard life jacket guidance","https://uscgboating.org/recreational-boaters/life-jacket-wear-wearing-your-life-jacket.php"],"boat":["Coast Guard recreational boating resources","https://www.uscgboating.org/recreational-boaters/"],"mariner":["USCG National Maritime Center: merchant mariner credential","https://www.dco.uscg.mil/nmc/merchant_mariner_credential/"],"aviation":["FAA airmen certification","https://www.faa.gov/licenses_certificates/airmen_certification"],"pilot":["FAA: become a pilot","https://www.faa.gov/pilots/become"],"pilottypes":["FAA pilot certificate types","https://www.faa.gov/faq/what-are-differences-types-pilot-licenses-certificates"],"mechanic":["FAA aviation mechanic certification","https://www.faa.gov/mechanics/become/test_requirements"],"mechanicexperience":["FAA mechanic experience pathways","https://www.faa.gov/mechanics/become/experience"],"dispatcher":["FAA dispatcher course guidance","https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_65-34.pdf"],"remote":["FAA remote pilot certification","https://www.faa.gov/uas/commercial_operators/become_a_drone_pilot"],"msdriver":["Mississippi Driver Service Bureau: Class R/D","https://www.driverservicebureau.dps.ms.gov/Drivers/ClassR"],"mscdl":["Mississippi Driver Service Bureau: CDL","https://www.driverservicebureau.dps.ms.gov/Drivers/Classes_A-D"],"msboat":["Mississippi MDWFP boater education","https://www.mdwfp.com/index.php/enforcement-education/boater-education"]},"modules":[{"id":"driver","title":"Standard driver & learner permit","tag":"Road","summary":"Prepare your study routine for a noncommercial license or permit.","lessons":[["Find your official requirements","Use the issuing state's official driver licensing agency, not an unofficial test website. Confirm the current handbook, license classification, minimum age, identity documents, supervised practice, exams and applicable appointment process."],["Protection and attention","Before starting a trip, use the vehicle's restraint systems and keep attention on driving. Air bags supplement rather than replace seat belts. Arrange a safe way to stop before handling messages."],["Motorcycle and special categories","Motorcycle permits, endorsements and state-specific noncommercial classifications are separate research targets. Read the current state handbook for the exact category and required supervised or approved training. This module does not teach vehicle control."]],"checklist":["Find the state-issued driver handbook and verify its edition.","Record the official age, permit, testing, vision and documentation requirements.","Check motorcycle or other noncommercial endorsements if applicable.","Arrange any required supervised practice and official instruction."],"questions":[{"prompt":"Which source should settle an uncertainty about permit eligibility?","options":["A social media clip","The current issuing state's driver licensing authority","A practice-score screenshot","A friend's old license"],"answer":1,"why":"The state licensing authority defines the applicable eligibility and test requirements. Unofficial summaries can be obsolete.","source":"dmv"},{"prompt":"A car has air bags. What should passengers do?","options":["Skip belts if they sit in the back","Only buckle in bad weather","Continue to wear seat belts","Replace a belt with a backpack"],"answer":2,"why":"Air bags and seat belts work together; air bags do not replace belts.","source":"belt"},{"prompt":"When a message comes in during a trip, which plan best protects attention?","options":["Arrange to stop safely before handling it","Read it at every intersection","Have the driver hold the phone below the window","Use a practice test app while moving"],"answer":0,"why":"Driving demands attention. Plan a safe stop rather than diverting attention to a message.","source":"distraction"},{"prompt":"You move to a new state. How should you check whether your motorcycle endorsement transfers?","options":["Assume all states use identical categories","Use the license from a friend","Treat it as part of the car exam without checking","Ask the new state's issuing authority"],"answer":3,"why":"Transfer rules and categories may differ; ask the receiving licensing agency.","source":"dmv"},{"prompt":"You score 100% on this starter quiz. What have you earned?","options":["An official driver's license","A record of study practice only","A substitute for supervised training","Permission to skip state tests"],"answer":1,"why":"This is independent practice and confers no official authorization.","source":"dmv"}],"sources":["dmv","belt","distraction"],"regional":true},{"id":"cdl","title":"Commercial driver licensing (CDL)","tag":"Road","summary":"Understand the credential route: classes A, B and C, specialized endorsements and approved training.","lessons":[["Understand the route","The state issues a CDL. Select the vehicle type and use the state CDL handbook with the federal overview to identify the class, endorsement and testing path. The commercial learner permit, applicable training and official skills tests have distinct purposes."],["Entry-level driver training (ELDT)","Federal ELDT applies to certain first-time classes and endorsements. Use FMCSA's applicability tool before relying on a checklist. For applicants who need it, the training must be completed through a provider registered with FMCSA before the applicable test. There may be additional state requirements."],["Endorsement research","Review endorsement pathways for passenger transport, school buses, tanks, hazardous materials and multiple trailers using the applicable state CDL manual. Medical and residency documentation can also apply. This course does not teach operating, loading or transporting hazardous materials."]],"checklist":["Obtain the state's current CDL manual and identify the correct class.","Check vehicle-specific endorsement and restriction requirements.","Confirm medical, residency, CLP and state testing requirements.","Check whether ELDT is required and locate a registered provider if applicable.","Schedule official training and testing with the appropriate agency/provider."],"questions":[{"prompt":"Who issues the CDL itself?","options":["McLearn Media","The state driver licensing agency","A training video service","A trucking forum"],"answer":1,"why":"States issue CDLs, with federal standards set by FMCSA.","source":"cdl"},{"prompt":"An applicant needs entry-level driver training. Where should they verify a provider?","options":["Any provider listed in an advertisement","A friend with a commercial vehicle","FMCSA's Training Provider Registry","The car dealership"],"answer":2,"why":"The federal registry identifies registered providers and records applicable training completion.","source":"provider"},{"prompt":"What is the role of a commercial learner permit?","options":["Conditional practice before qualification, subject to the applicable rules","A lifetime CDL","A substitute for the official skills test","Permission for unsupervised commercial driving"],"answer":0,"why":"A permit supports practice under the applicable supervision and other conditions; it is not the full CDL.","source":"cdl"},{"prompt":"Which checklist is appropriate before choosing a CDL class?","options":["Pick the one with the fewest questions","Always choose class C","Ignore endorsements","Identify intended vehicle and work, then verify class and endorsements in the official state manual"],"answer":3,"why":"The vehicle and the work determine applicable class and specialized requirements; official rules explain the categories.","source":"cdl"},{"prompt":"Which is true about state rules and federal ELDT?","options":["Federal guidance means every state has identical paperwork","A state may have additional requirements","This online lesson counts as ELDT","Anyone with a car license is exempt"],"answer":1,"why":"Federal requirements establish a baseline; state processes and extra requirements may apply.","source":"eldt"}],"sources":["cdl","cdlstates","eldt","provider"],"regional":true},{"id":"boating","title":"Recreational boating & PWC","tag":"Water","summary":"Read the state boater education route and build safety knowledge before approved instruction.","lessons":[["Know the issuing authority","Recreational boating education and operator rules can vary by jurisdiction, age, vessel and waterway. Coast Guard state contacts help you find the relevant authority. Some learners need an approved course and documentation; confirm that your provider qualifies."],["Choose flotation equipment","Learn to identify approved and appropriately sized flotation equipment. Read its label and intended use, inspect its condition, and consult official guidance for the vessel and activity. A flotation device is protective equipment, not proof of operator competence."],["Trip planning & readiness","The Coast Guard promotes sharing a float plan, understanding the weather, and avoiding operating under the influence. Plan ahead; keep emergency contacts and the intended route available to a trusted person on shore. Seek approved, hands-on boating instruction for operating skills."]],"checklist":["Check state age, vessel, PWC and waterway requirements.","Find an approved boater safety education provider and card process.","Confirm current equipment and registration requirements for the vessel.","Review float planning and weather guidance; obtain supervised instruction."],"questions":[{"prompt":"Which source should resolve a state's recreational boater education requirement?","options":["The state boating authority reached through official USCG contacts","An advertisement for an unverified course","A friend's old certificate","A general license quiz"],"answer":0,"why":"The relevant state authority determines applicable state education requirements; federal resources help locate it.","source":"boatstate"},{"prompt":"Which evidence helps determine an appropriate life jacket?","options":["Color alone","The manufacturer's approval/use, fit and condition information","Price alone","The number of passengers"],"answer":1,"why":"Read the approval and sizing information and inspect condition, then follow applicable guidance.","source":"lifejacket"},{"prompt":"Why share a float plan with a trusted person ashore?","options":["It replaces training","It permits boating in any weather","It can help others know where to look if a trip is overdue","It registers the boat"],"answer":2,"why":"A float plan records key trip information that can assist search efforts.","source":"boat"},{"prompt":"Does an online quiz in this app authorize you to operate a PWC?","options":["Yes, for anyone","Yes, after five correct answers","Yes, if printed","No; applicable state and training rules still govern"],"answer":3,"why":"State rules and approved education cannot be replaced by this starter exercise.","source":"boatstate"}],"sources":["boatstate","lifejacket","boat"],"regional":true},{"id":"mariner","title":"Commercial maritime careers","tag":"Water","summary":"Explore the U.S. Coast Guard credential route for professional vessel and merchant marine work.","lessons":[["Distinguish work and recreation","Commercial maritime credentials and recreational boating education are different. Start with the Coast Guard National Maritime Center credential checklist for the work, role and route you intend to pursue."],["Prepare the evidence","Credential applications may require identity documentation, training, assessments, medical qualification and documented experience. Exact requirements vary with endorsement. Use the current NMC checklist rather than a generic list."],["Choose a program","Find the official approval and credential requirements before spending money on a program. Confirm that the training and assessments fit your intended maritime credential. This module does not provide navigational, emergency or vessel-operating instruction."]],"checklist":["Identify intended maritime role, route, and credential.","Review the NMC checklist for that credential.","Verify any sea service, medical, identity, training and assessment requirements.","Confirm accepted training providers and submit through the official process when ready."],"questions":[{"prompt":"Which resource is the appropriate commercial maritime credential starting point?","options":["State noncommercial driver's handbook","USCG National Maritime Center","A recreational boating score","An airline applicant portal"],"answer":1,"why":"NMC administers the relevant Coast Guard merchant mariner credential route.","source":"mariner"},{"prompt":"A friend has a recreational boating education card. What does that prove about commercial credential eligibility?","options":["Everything necessary","No separate requirements exist","It is an automatic merchant mariner credential","Commercial eligibility must be verified separately"],"answer":3,"why":"A recreational education card does not substitute for the credential-specific NMC requirements.","source":"mariner"},{"prompt":"What should a learner check before paying for an assessment?","options":["Whether the official credential checklist accepts the specific training/assessment","Whether the logo is impressive","Whether a website guarantees employment","Whether a friend likes the course"],"answer":0,"why":"Verify the official pathway and acceptance of the training before paying.","source":"mariner"},{"prompt":"Why are the requirements in this module not a single checklist for every maritime job?","options":["All roles are identical","Paperwork never changes","Endorsement and credential requirements vary by role and route","The app can issue the credential itself"],"answer":2,"why":"The credential and work arrangement determine which eligibility and assessment requirements apply.","source":"mariner"}],"sources":["mariner"],"regional":false},{"id":"pilot","title":"Pilot & airline flight careers","tag":"Air","summary":"Understand the FAA certificate and rating pathways; plan formal ground and flight training.","lessons":[["A certificate is not a job offer","Pilot privileges vary by certificate and ratings. Explore student, sport, recreational, private, commercial and airline transport pathways through official FAA resources. Individual airline employment standards may differ from certification requirements."],["Formal training requirements","FAA resources explain eligibility, aeronautical knowledge, experience, training and practical testing by pathway. Verify current medical requirements with the FAA and qualified professionals; they vary by certificate and intended privileges."],["Keep an evidence trail","Use your qualified instructor and the official application process to check documents, records, endorsements and testing authorization. A private knowledge quiz cannot confer a certificate, rating or permission to fly."]],"checklist":["Use the FAA certificate type guide to choose a pathway.","Confirm current eligibility, medical and rating requirements.","Locate appropriate qualified flight/ground instruction and testing routes.","Check documentation, endorsements and the official application process."],"questions":[{"prompt":"Which authority issues U.S. pilot certificates?","options":["A general education app","An airline fan club","FAA","A local driver's license office"],"answer":2,"why":"The FAA administers U.S. airman certification, including pilot certificates.","source":"aviation"},{"prompt":"Why identify a pilot certificate and rating before training?","options":["Privileges, qualifications and requirements vary","All certificates have identical privileges","A rating is the same as an airline job","It guarantees employment"],"answer":0,"why":"Certificate and rating requirements depend on the intended activity and aircraft.","source":"pilottypes"},{"prompt":"Where should an applicant verify eligibility and testing requirements?","options":["A social media comment","An old quiz score","A travel booking site","Current FAA guidance and a qualified instructor"],"answer":3,"why":"Current FAA guidance and qualified training are the appropriate route for certification.","source":"pilot"},{"prompt":"What does passing this starter knowledge practice authorize?","options":["Solo flight","Nothing beyond a local practice record","An airline job","Automatic FAA certification"],"answer":1,"why":"This independent exercise is not an FAA examination, endorsement or flight authorization.","source":"aviation"}],"sources":["aviation","pilot","pilottypes"],"regional":false},{"id":"aviation-careers","title":"Aviation ground & airline careers","tag":"Air","summary":"Explore mechanic, dispatcher, cabin crew and air traffic credential pathways.","lessons":[["Aviation maintenance","The FAA identifies experience and approved-school routes for aviation mechanic testing; airframe and powerplant ratings have distinct qualifications. Verify the current requirements for the specific rating and approved or acceptable experience."],["Dispatcher and other roles","Aircraft dispatchers have a distinct FAA certification pathway. Flight attendants can have demonstrated-proficiency credentials tied to carrier training; control tower operators and other FAA airmen have separate processes. Consult the FAA's relevant certificate and application information rather than assuming that every airport or airline job has the same license."],["Build a role-specific plan","Compare the issuing body, experience requirements, approved school or employer training, required testing, documents and renewal/recency rules. For noncertificated jobs, verify the actual employer's hiring requirements. This page teaches career navigation, not aircraft maintenance or dispatch operations."]],"checklist":["Choose a particular aviation industry role.","Identify the relevant certificate/rating or employer qualification.","Check official training, experience and tests for that role.","Contact qualified school, employer or FAA office when requirements are unclear."],"questions":[{"prompt":"Which route should you investigate for an aviation mechanic rating?","options":["A commercial driver's permit","A recreational boating card","A passenger airline ticket","FAA's approved schooling or documented experience pathways"],"answer":3,"why":"FAA explains accepted school and experience routes to mechanic testing eligibility.","source":"mechanicexperience"},{"prompt":"How should a candidate identify the required mechanic tests?","options":["Use the current FAA rating-specific requirements","Assume a general pilot quiz is equivalent","Ask an unverified recruiter only","Use the state DMV manual"],"answer":0,"why":"The FAA publishes the mechanic testing requirements connected to the desired rating.","source":"mechanic"},{"prompt":"Are dispatcher and mechanic credentials interchangeable?","options":["Yes, they are both airport jobs","No, each has its own certification route","Yes, after a practice quiz","Yes, with a driver license"],"answer":1,"why":"Distinct aviation roles use different qualifications, application forms, and tests.","source":"aviation"},{"prompt":"Which is an appropriate starting step for a dispatcher candidate?","options":["Complete an unrelated driver education quiz","Assume no qualification requirements","Review the official FAA dispatcher guidance for an accepted route","Treat an airline booking as evidence"],"answer":2,"why":"FAA guidance explains the dispatcher qualification and course framework.","source":"dispatcher"},{"prompt":"How should an applicant verify flight attendant demonstrated proficiency requirements?","options":["By passing this module","By using a pilot license","By ordering a certificate online","By checking relevant FAA and carrier training information"],"answer":3,"why":"Consult the FAA airmen certification information and the carrier's approved qualification process.","source":"aviation"}],"sources":["aviation","mechanic","mechanicexperience","dispatcher"],"regional":false},{"id":"remote","title":"Remote pilot certificate pathway","tag":"Air","summary":"Explore lawful civilian certification requirements without operational flight instruction.","lessons":[["Understand the category","The FAA differentiates types of civilian drone flight. Use FAA guidance to determine which rules and certification requirements apply to the proposed civilian activity. This page does not grant flight permission."],["Find certification requirements","The FAA remote pilot page explains eligibility, application, testing and knowledge recency. Review current official requirements and accepted training rather than relying on advertisements or expired advice."],["Safety and limits","Respect official restrictions, applicable authorizations and other people's safety. Do not undertake flight on the basis of this starter module. Qualified instruction is necessary where appropriate."]],"checklist":["Identify which civilian flight category applies.","Read FAA's current certificate requirements and limitations.","Verify official application/testing and knowledge recency requirements.","Seek appropriate authorized training and guidance before flight."],"questions":[{"prompt":"Which source describes remote pilot certification requirements?","options":["The FAA remote pilot certification page","A seller's advertisement","A state CDL manual","A boating forum"],"answer":0,"why":"The FAA is the relevant authority for U.S. remote pilot certification.","source":"remote"},{"prompt":"What does this quiz provide?","options":["FAA flight approval","An official remote pilot certificate","Independent learning practice only","Permission to disregard restrictions"],"answer":2,"why":"The quiz is educational and confers no official skills endorsement or flight permission.","source":"remote"},{"prompt":"Why review official FAA information before choosing training?","options":["All training providers are automatically accepted","Requirements, categories and recency may differ","Regulations do not apply to civilian activity","It guarantees employment"],"answer":1,"why":"The FAA supplies current requirements for the relevant type of civilian operation and certificate.","source":"remote"}],"sources":["remote","aviation"],"regional":false}],"reviewed":"2026-12-30"}</script>
+<script>
+"use strict";
+const DATA=JSON.parse(document.getElementById("licensing-data").textContent);
+const $=id=>document.getElementById(id);
+const mk=(tag,text,cls)=>{const el=document.createElement(tag);if(text!==undefined)el.textContent=text;if(cls)el.className=cls;return el};
+const link=id=>{const [title,url]=DATA.sources[id],a=mk("a",title);a.href=url;return a};
+const key="mclearn_licensing_practice_v1";
+let memory={};
+try{const v=JSON.parse(localStorage.getItem(key)||"{}");if(v&&typeof v==="object"&&!Array.isArray(v))memory=v}catch(_){}
+function save(){try{localStorage.setItem(key,JSON.stringify(memory))}catch(_){/* ephemeral practice remains usable */}}
+let state=DATA.states.includes(memory.state)?memory.state:"Mississippi";
+let selected=DATA.modules.some(m=>m.id===location.hash.slice(1))?location.hash.slice(1):DATA.modules[0].id;
+const safeObj=v=>v&&typeof v==="object"&&!Array.isArray(v)?v:{};
+function storeKey(m){return m.regional?state+"|"+m.id:"Federal|"+m.id}
+function record(m){const all=safeObj(memory.records); memory.records=all; const k=storeKey(m);all[k]=safeObj(all[k]);return all[k]}
+const listLinks=ids=>{const ul=mk("ul");ids.forEach(id=>{const li=mk("li");li.append(link(id));ul.append(li)});return ul};
+$("metric-states").textContent=DATA.states.length;$("metric-modules").textContent=DATA.modules.length;$("metric-questions").textContent=DATA.modules.reduce((sum,m)=>sum+m.questions.length,0);
+DATA.states.forEach(s=>{const opt=mk("option",s);opt.value=s;$("state").append(opt)});
+$("state").value=state;
+function stateInfo(){
+ const container=$("state-links");
+ container.replaceChildren(mk("h3",state+" • official starting points"));
+ const ids=["dmv","cdlstates","boatstate"];
+ if(state==="Mississippi") ids.push("msdriver","mscdl","msboat");
+ container.append(listLinks(ids));
+ container.append(mk("p",state==="Mississippi"?"Mississippi direct agency pages located; individual eligibility and exam details still require current review.":"Select "+state+" in the relevant official directory. Individual state-specific issuer URLs, course alignment and regulatory details remain pending verification.","muted"));
+}
+function nav(){
+ const list=$("module-list");
+ list.replaceChildren();
+ DATA.modules.forEach(m=>{
+  const btn=mk("button",undefined,"module-btn");btn.type="button";btn.dataset.module=m.id;
+  if(selected===m.id)btn.setAttribute("aria-current","true");
+  const rec=record(m);btn.append(mk("span",m.tag+" • starter","tag"),mk("strong",m.title),mk("small",Number.isInteger(rec.best)?"Best practice "+rec.best+"/"+m.questions.length:"Not yet scored"));
+  btn.addEventListener("click",()=>{if(selected!==m.id){selected=m.id;try{history.replaceState(null,"","#"+selected)}catch(_){};render();$("module-detail").focus()}});
+  list.append(btn);
+ });
+}
+function render(){
+ const m=DATA.modules.find(x=>x.id===selected)||DATA.modules[0], rec=record(m), detail=$("module-detail");
+ const check=Array.isArray(rec.check)?rec.check.filter(i=>Number.isInteger(i)&&i>=0&&i<m.checklist.length):[];
+ const checked=new Set(check);
+ detail.replaceChildren();
+ const badge=mk("span","Starter module • draft coverage","badge");
+ const title=mk("h2",m.title);title.id="module-title";detail.append(badge,title,mk("p",m.summary),mk("p",m.regional?"Research jurisdiction: "+state+". No state-specific score is an official readiness result.":"Federal credential pathway; selected state does not change federal starter content.","muted"));
+ detail.append(mk("h3","Learn before you practice"));
+ m.lessons.forEach(([title,body],i)=>{const article=mk("article",undefined,"card");article.append(mk("h4",(i+1)+". "+title),mk("p",body));detail.append(article)});
+ detail.append(mk("h3","Your official-research checklist"),mk("p","Mark each research action as you complete it. This is a study planner, not verification of eligibility.","muted"));
+ const progRow=mk("div",undefined,"progress-row"),prog=mk("progress"),pct=mk("span");prog.max=m.checklist.length;prog.setAttribute("aria-label","Research checklist progress");
+ function progress(){prog.value=checked.size;pct.textContent=checked.size+" of "+m.checklist.length+" research actions marked";rec.check=[...checked];save()}
+ progRow.append(prog,pct);detail.append(progRow);
+ m.checklist.forEach((step,i)=>{
+  const row=mk("label",undefined,"check-row"),input=mk("input");input.type="checkbox";input.checked=checked.has(i);input.dataset.check=String(i);
+  input.addEventListener("change",()=>{if(input.checked)checked.add(i);else checked.delete(i);progress()});
+  row.append(input,mk("span",step));detail.append(row);
+ });progress();
+ detail.append(mk("h3","Official resources"),listLinks(m.sources),mk("p","Check current official rules before any real application. Source pages may require an internet connection.","muted"));
+ const form=mk("form");form.id="quiz";form.append(mk("h3","Knowledge practice"),mk("p",m.questions.length+" original study questions. Select one answer for each, then check your work. Explanations link to the reference source.","muted"));
+ const fields=[];
+ m.questions.forEach((question,i)=>{
+  const f=mk("fieldset");f.append(mk("legend",(i+1)+". "+question.prompt));
+  question.options.forEach((option,j)=>{const label=mk("label",undefined,"option"),r=mk("input");r.type="radio";r.name="q"+i;r.value=String(j);r.required=true;label.append(r,mk("span",option));f.append(label)});
+  fields.push(f);form.append(f);
+ });
+ const controls=mk("div",undefined,"controls"),submit=mk("button","Check answers","primary"),retry=mk("button","Try again","secondary");submit.type="submit";retry.type="button";retry.hidden=true;controls.append(submit,retry);
+ const result=mk("div",Number.isInteger(rec.best)?"Previous best practice: "+rec.best+"/"+m.questions.length+".":"No score yet.","result");result.id="quiz-result";result.setAttribute("role","status");result.setAttribute("aria-live","polite");result.tabIndex=-1;form.append(controls,result);detail.append(form);
+ form.addEventListener("submit",e=>{
+  e.preventDefault();if(!form.checkValidity())return;let correct=0;
+  m.questions.forEach((q,i)=>{const f=fields[i],chosen=f.querySelector("input:checked");const right=Number(chosen?.value)===q.answer;if(right)correct++;
+   f.classList.toggle("is-correct",right);f.classList.toggle("is-incorrect",!right);
+   f.querySelectorAll("input").forEach(input=>input.disabled=true);
+   const explanation=mk("div",undefined,"answer");explanation.append(mk("strong",right?"Correct":"Review this answer",right?"good":"bad"),mk("p","Best answer: "+q.options[q.answer]),mk("p",q.why),link(q.source));f.append(explanation);
+  });
+  rec.best=Math.max(Number.isInteger(rec.best)?rec.best:0,correct);save();nav();submit.disabled=true;retry.hidden=false;result.textContent="Practice score: "+correct+" of "+m.questions.length+". This is not an official exam result. Review every explanation, then retry if useful.";result.focus();
+ });
+ retry.addEventListener("click",()=>{render();$("quiz").querySelector("input").focus()});
+}
+$("state").addEventListener("change",()=>{state=$("state").value;memory.state=state;save();stateInfo();nav();render()});
+stateInfo();nav();render();
+</script>
+</body>
+</html>

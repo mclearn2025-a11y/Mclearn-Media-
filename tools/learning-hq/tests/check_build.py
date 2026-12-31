@@ -33,6 +33,8 @@ else:
         open(os.path.join(tempfile.gettempdir(), 'learnhq-app.js'), 'w', encoding='utf-8').write(js)
     if f'"./{src.group(1)}"' not in open(os.path.join(LEARN, 'sw.js'), encoding='utf-8').read(): errors.append(f'learn/sw.js does not list ./{src.group(1)} for offline use. ' + REBUILD)
 
+if open(os.path.join(tmp, 'trades-tour.html'), encoding='utf-8').read() != open(os.path.join(LEARN, 'trades-tour.html'), encoding='utf-8').read(): errors.append('learn/trades-tour.html does not match the sources. ' + REBUILD)
+if subprocess.run([sys.executable, os.path.join(SRC, '..', 'licensing', 'build.py'), '--check'], capture_output=True).returncode: errors.append('learn/licensing-prep.html does not match tools/learning-hq/licensing/build.py')
 # The animated campus tour (tour_page.py) stops the build when a course or school is not explained, or a recording is out of date.
 if open(os.path.join(tmp, 'tour.html'), encoding='utf-8').read() != open(os.path.join(LEARN, 'tour.html'), encoding='utf-8').read(): errors.append('learn/tour.html does not match the sources. ' + REBUILD)
 

@@ -11,7 +11,7 @@ from say import say
 import tour_script
 RATE = 24000; model = sys.argv[1]; out = os.path.join(sys.argv[2] if len(sys.argv) > 2 else os.path.join(HERE, '..', '..', '..', 'learn'), 'tour'); os.makedirs(out, exist_ok=True)
 g2p = en.G2P(trf=False, british=False, fallback=espeak.EspeakFallback(british=False)); kok = Kokoro(f'{model}/kokoro-v1.0.onnx', f'{model}/voices-v1.0.bin')
-SPOKEN = [('CompTIA', 'Comp teeah'), ('ESOL', 'Eesol'), ('Praxis 5001', 'Praxis fifty oh one'), ('Tech+', 'Tech Plus'), ('OSHA 10 and OSHA 30', 'OSHA ten and OSHA thirty'), ('OSHA 10 and 30', 'OSHA ten and thirty'), ('EPA 608', 'EPA six oh eight'), ('N-400', 'N four hundred'), ('RN-to-BSN', 'RN to BSN')]
+SPOKEN = [('P.E.', 'P E'), ('CompTIA', 'Comp teeah'), ('ESOL', 'Eesol'), ('Praxis 5001', 'Praxis fifty oh one'), ('Tech+', 'Tech Plus'), ('OSHA 10 and OSHA 30', 'OSHA ten and OSHA thirty'), ('OSHA 10 and 30', 'OSHA ten and thirty'), ('EPA 608', 'EPA six oh eight'), ('N-400', 'N four hundred'), ('RN-to-BSN', 'RN to BSN')]
 def wave(t):
     for a, b in SPOKEN: t = t.replace(a, b)
     a, _ = kok.create(g2p(say(t))[0].replace('❓', '').strip(), voice='af_heart', speed=.97, lang='en-us', is_phonemes=True)
@@ -20,7 +20,7 @@ def mp3(parts, name):
     a = np.concatenate(parts); e = lameenc.Encoder(); e.set_bit_rate(48); e.set_in_sample_rate(RATE); e.set_channels(1); e.set_quality(2); e.silence()
     open(os.path.join(out, name), 'wb').write(bytes(e.encode((np.clip(a, -1, 1) * 32767).astype(np.int16).tobytes()) + e.flush())); return round(len(a) / RATE, 2)
 J = os.path.join(HERE, 'tour-voice.json'); had = json.load(open(J)) if os.path.exists(J) else {'stops': {}, 'courses': {}}; new = {'stops': {}, 'courses': {}}
-stops, courses = tour_script.read(); gap = lambda s: np.zeros(int(RATE * s), np.float32)
+stops, courses = tour_script.read(); stops += tour_script.read(os.path.join(HERE, 'trades-script.txt'))[0]; gap = lambda s: np.zeros(int(RATE * s), np.float32)
 for s in stops:
     f = f"{s['id']}.{tour_script.key([l['t'] for l in s['lines']])}.mp3"; h = had['stops'].get(s['id'])
     if h and h['f'] == f and os.path.exists(os.path.join(out, f)): new['stops'][s['id']] = h; continue

@@ -1,0 +1,62 @@
+# The skilled trades loop: nine stops, one for each course in the School of Skilled Trades. Same rules as tour-script.txt.
+== loop-start | The skilled trades loop
+Welcome to the skilled trades loop!
+Hard hats on. This bus makes nine stops, one for every course in our School of Skilled Trades.
+Five are full courses with thirty lessons each. Four are short introductions that help you choose.
+Everything here is study and preparation. Hands-on training, cards and licenses come from approved trainers, employers and your state.
+All aboard. Let's go to work.
+== jobsite_safety | Jobsite Safety
+Stop one is {jobsite_safety|Jobsite Safety}, because everybody goes home safe.
+Learn your rights, and how to spot a hazard before it hurts someone.
+Study falls, ladders, scaffolds, trenches, electricity and heat.
+It covers topics you meet in OSHA 10 and OSHA 30 construction classes. The card itself comes from an authorized trainer.
+For your final project, you write a safety plan for a real kind of jobsite.
+== carpentry | Carpentry and Construction
+Stop two is {carpentry|Carpentry and Construction}. Smell that fresh lumber?
+Start with tools, tape-measure math and reading drawings.
+Then follow a building from the foundation to the floor, the walls, the stairs and the roof.
+You also study drywall, trim, bids, contracts and running an honest business.
+For your final project, you plan a backyard shed.
+== electrician | Electrician
+Stop three is {electrician|Electrician}. Safety comes first here, every single time.
+Learn how electricity hurts people, and how workers prove that a circuit is dead.
+Then study volts, amps, wire sizes, grounding, breakers and how the electrical code works.
+You'll see newer work too, like solar, batteries and car chargers.
+The last unit helps you prepare for a licensing exam.
+== plumbing | Plumbing
+Stop four is {plumbing|Plumbing}. Clean water comes in. Waste water goes out.
+Learn how pipes, valves and water heaters work, and how to keep drinking water safe.
+Then study drains, traps, vents, fixtures and fuel gas safety.
+You practice solving a service call step by step.
+Your final project is planning a complete bathroom addition.
+== hvac | Heating and Air
+Stop five is {hvac|Heating and Air}, the trade that keeps people comfortable.
+Learn how heat moves, and how one machine can cool a house in July and warm it in January.
+Study furnaces, heat pumps, ducts, wiring diagrams and carbon monoxide safety.
+A full unit helps you prepare for the EPA 608 exam, which technicians must pass before they handle refrigerants.
+Your final project is planning a heat pump replacement.
+== automotive | Automotive Service
+Stop six is {automotive|Automotive Service}, a short introduction.
+See how the main systems in a vehicle work together.
+Learn how technicians use evidence, not guesses, to find a problem.
+Then compare the training paths into the trade.
+== welding | Welding and Fabrication
+Stop seven is {welding|Welding and Fabrication}, another short introduction.
+Learn to read a shop drawing, and what good quality looks like.
+We don't teach you to weld on a screen. That takes a booth, safety gear and a qualified teacher beside you.
+We help you find an apprenticeship and know what to ask.
+== industrial | Industrial Maintenance
+Stop eight is {industrial|Industrial Maintenance}, a short introduction to the people who keep factories running.
+Learn the words for reliability, sensors and automation.
+Study work orders, and look for the pattern in a machine's breakdowns.
+Then compare technical training programs near you.
+== utility | Water and Utilities
+Stop nine is {utility|Water and Utilities}. Every city depends on these workers.
+See how pipes, pumps and plants fit together on one map.
+Learn why careful measurements and records matter.
+Then find out how water operators get certified where you live.
+== loop-finish | Pick your trade
+And that's the skilled trades loop.
+Not sure yet? Take a short introduction first. Ready to go deep? Choose a full course.
+Learn the ideas here. Then get your hands on the work with a trainer, an employer or an apprenticeship.
+Learn something. Build something. Move forward. See you on the job!

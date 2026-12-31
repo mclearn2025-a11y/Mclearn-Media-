@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#5a1426"><meta name="color-scheme" content="light dark"><meta name="format-detection" content="telephone=no">
-<title>McLearn campus tour</title>
+<title>@@NAME@@</title>
 <meta name="description" content="Ride the bus through all nine McLearn schools. An animated, narrated tour of every course.">
 <link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <style>
@@ -40,13 +40,16 @@ main{max-width:1320px;margin:0 auto;padding:12px 12px 40px;display:grid;gap:14px
 dialog{border:0;border-radius:22px;padding:22px;max-width:min(92vw,480px);background:var(--card);color:var(--ink)}dialog::backdrop{background:#0b1a27b0}dialog h2{margin:0 0 4px;font-size:1.45rem;line-height:1.2}dialog p{margin:8px 0}.kind{color:var(--soft);font-weight:600}.row{display:grid;gap:9px;margin-top:14px}.row a,.row button{min-height:50px;border-radius:14px;border:2px solid var(--line);background:none;font-weight:700;display:flex;align-items:center;justify-content:center;text-decoration:none;padding:0 14px;text-align:center}.row .go{background:var(--go);border-color:var(--go);color:#fff}
 details{background:var(--card);border-radius:16px;padding:4px 16px}summary{min-height:48px;display:flex;align-items:center;font-weight:700;cursor:pointer}summary::before{content:"+";margin-right:10px;font-size:1.3rem}details[open] summary::before{content:"\2212"}
 .fine{font-size:.92rem;color:var(--soft);margin:0}
-@media(min-width:960px){main{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);padding:18px 22px 40px;align-items:start}#stage{aspect-ratio:16/10;max-height:66vh}#side{grid-column:2;grid-row:1/span 6;max-height:calc(100vh - 100px);overflow:auto;padding:0 6px 6px;position:sticky;top:12px}#cap{min-height:4.4em}main>*{grid-column:1}.cs{grid-template-columns:1fr 1fr}}
+@media(min-width:960px){main{grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);padding:18px 22px 40px;align-items:start}#stage{aspect-ratio:16/10;max-height:66vh}#side{grid-column:2;grid-row:2/span 6;max-height:calc(100vh - 100px);overflow:auto;padding:0 6px 6px;position:sticky;top:12px}#cap{min-height:4.4em}main>*{grid-column:1}.cs{grid-template-columns:1fr 1fr}}
 @media(max-height:520px) and (orientation:landscape){#stage{max-height:74vh;aspect-ratio:16/8}}
 .wide h2{font-size:clamp(1.5rem,5vw,2.1rem);line-height:1.15;margin:14px 0 12px}#cards{list-style:none;margin:0;padding:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr))}
 .sc{display:flex;flex-direction:column;background:var(--card);border:2px solid var(--line);border-radius:20px;padding:18px}.sc.here{border-color:light-dark(#5a1426,#d89b87)}.sc p{margin:0}.sc>p:first-child{display:flex;justify-content:space-between;align-items:center}.sc b{font:700 1.5rem Georgia,serif;color:light-dark(#5a1426,#f0c4b5)}.sc i{font-style:normal;font-weight:600;font-size:.92rem;color:var(--soft)}.sc h3{font-size:1.2rem;line-height:1.2;margin:6px 0}.sc h3+p{flex:1;margin-bottom:14px;color:var(--soft)}
 .sc button,.sc a{min-height:48px;border-radius:13px;font-weight:700;display:flex;align-items:center;justify-content:center;text-decoration:none;padding:0 14px}.sc button{background:#5a1426;color:#f5eee0;border:2px solid light-dark(#5a1426,#d89b87)}.sc a{margin-top:6px;text-decoration:underline}
 .end{background:#5a1426;color:#f5eee0;border-radius:22px;padding:clamp(18px,4vw,36px)}.end h2{margin-top:0}.end p{max-width:60ch;margin:0 0 16px}.end p:last-child{margin:16px 0 0}.end p a{color:#f0c4b5;font-weight:600;display:inline-flex;align-items:center;min-height:44px}.end .ct{display:flex;flex-wrap:wrap;align-items:center;gap:0 22px;max-width:none}.end div{display:flex;flex-wrap:wrap;gap:10px}.end div a{min-height:52px;display:inline-flex;align-items:center;padding:0 22px;border-radius:14px;border:2px solid #f0bda9;font-weight:700;text-decoration:none}.end .a1{background:#f0bda9;color:#3c0d19}
-@media(min-width:960px){main>.wide,main>.fine{grid-column:1/-1}#cards{grid-template-columns:repeat(3,1fr)}}@media(max-width:560px){#play{flex:1 0 100%;order:-1}.ctl button:not(#play){flex:1 1 auto;padding:0 8px}}
+@media(min-width:960px){main>.pick,main>.wide,main>.fine{grid-column:1/-1}#cards{grid-template-columns:repeat(3,1fr)}}@media(max-width:560px){#play{flex:1 0 100%;order:-1}.ctl button:not(#play){flex:1 1 auto;padding:0 8px}}
+.pick{display:flex;gap:6px;background:var(--card);border:2px solid var(--line);border-radius:16px;padding:5px;grid-column:1/-1}.pick a{flex:1;min-height:44px;display:flex;align-items:center;justify-content:center;text-align:center;border-radius:11px;text-decoration:none;font-weight:700;padding:4px 8px;line-height:1.2}.pick [aria-current]{background:#5a1426;color:#f5eee0}
+.uh{font-size:1.05rem;margin:14px 0 6px}.us{margin:0 0 14px;padding-left:1.4em}.us li{padding:4px 0}.cs.one{grid-template-columns:1fr}
+.fl0{animation:fl0 .9s linear infinite}.belt{animation:belt 3s linear infinite}@keyframes fl0{to{stroke-dashoffset:-26}}@keyframes belt{to{transform:translateX(62px)}}
 /* moving parts */
 .sp,.bo,.bl,.sw,.gr,.wv,.fl,.pu,.ty,.fw,.wh,.mouth,.eye,.arm{transform-box:fill-box}
 .sp{animation:sp var(--t,8s) linear infinite;transform-origin:center}.bo{animation:bo var(--t,3s) ease-in-out infinite}.bl{animation:bl 1.4s calc(var(--k,0)*.22s) infinite}.sw{animation:sw var(--t,4s) ease-in-out infinite;transform-origin:50% 100%}
@@ -63,11 +66,12 @@ details{background:var(--card);border-radius:16px;padding:4px 16px}summary{min-h
 </style>
 </head>
 <body>
-<header><h1>McLearn campus tour</h1><a href="./#schools">All schools</a></header>
+<header><h1>@@NAME@@</h1>@@BACK@@</header>
 <main>
+<nav class="pick" aria-label="Choose a tour">@@SWITCH@@</nav>
 <div id="stage"><svg viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><g id="sun"><circle cx="110" cy="90" r="40" fill="#ffd34d"/><circle cx="110" cy="90" r="56" fill="#ffd34d55"/></g><g id="far"></g><g id="near"></g><g id="bus0"></g><g id="guide0"></g></svg>
 <div class="card" id="card" aria-hidden="true"></div>
-<div id="open"><h2>Ride through all nine schools</h2><p id="openp">An animated tour with a voice guide. About @@MIN@@ minutes, and you can jump to any school.</p><button class="big" id="start" type="button">Start the tour</button></div></div>
+<div id="open"><h2>@@OPEN@@</h2><p id="openp">An animated tour with a voice guide. About @@MIN@@ minutes, and you can jump to any stop.</p><button class="big" id="start" type="button">Start the tour</button></div></div>
 <div id="bar" aria-hidden="true"><i></i></div>
 <p class="stop"><b id="sb"></b><span id="sn"></span><em id="pc"></em></p>
 <p id="cap" class="cap"><span class="on">Press Start the tour. Turn your sound up, or read along here.</span></p>
@@ -75,7 +79,7 @@ details{background:var(--card);border-radius:16px;padding:4px 16px}summary{min-h
 <ul id="map" aria-label="Stops on the tour"></ul>
 <section id="side" aria-labelledby="sh"></section>
 <details><summary>Read the whole tour</summary><div id="script"></div></details>
-<section class="wide" aria-labelledby="nh"><h2 id="nh">All nine schools</h2><ul id="cards"></ul></section>
+<section class="wide" aria-labelledby="nh"><h2 id="nh">@@CARDS@@</h2><ul id="cards"></ul></section>
 <section class="wide end" aria-labelledby="eh"><h2 id="eh">Ready to take a seat?</h2><p>Begin a course on your own today. Bringing a class, a church or a team? Tell us what you need and we'll talk.</p><div><a class="a1" href="./#explore">Find my first course</a><a href="./#request">Request a class or group</a></div><p class="ct"><span>McLearn Media, Brandon, Mississippi</span><a href="tel:+16018089559">601-808-9559</a><a href="mailto:mclearn2025@gmail.com">mclearn2025@gmail.com</a></p></section>
 <p class="fine">The voice is computer-made. McLearn Media is not an accredited school. Courses are for learning and preparation; licenses, certifications and college credit come from the official organizations.</p>
 </main>
@@ -87,8 +91,7 @@ details{background:var(--card);border-radius:16px;padding:4px 16px}summary{min-h
 /*DATA*/
 /*ART*/
 const $ = s => document.querySelector(s), E = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;'}[c]));
-const LED = {intro:'ALL ABOARD', education:'EDUCATION', prep:'COLLEGE + CAREER', trades:'SKILLED TRADES', business:'BUSINESS', arts:'CREATIVE ARTS', humanities:'HUMANITIES', health:'HEALTHCARE', technology:'TECHNOLOGY', family:'HOMESCHOOL', finish:'PICK A CLASS'};
-const HOOK = {education:'Get ready for Praxis, Foundations of Reading and National Board.', prep:'Practice for the ACT, digital SAT, WorkKeys and government job tests.', trades:'Learn the safety, ideas and code behind electrical, plumbing, HVAC, carpentry and more.', business:'Start a business, lead people and take charge of your money.', arts:'Make a film, a song or a book you can finish and share.', humanities:'Study Black history, autism, ministry, citizenship and clear thinking.', health:'Learn medical terms, prepare for the CNA exam and explore 30 health careers.', technology:'Start with computer basics, then try AI, networks, data and web pages.', family:'Practice from kindergarten up, and tools for planning a homeschool year.'};
+const LED = T.cfg.led, HOOK = T.cfg.hook, LOOP = T.cfg.unit === 'course';
 const N = T.stops.length, W = 900, SKY = ['#bfe6f5', '#c6e9f7', '#cfeaf5', '#d9ecef', '#e3ecdf', '#f3e6cf', '#fbe0bd', '#f7d3b4', '#e9c3bf', '#c7b2d6', '#4a4a86'], still = matchMedia('(prefers-reduced-motion: reduce)');
 let at = -1, playing = false, begun = false, line = -1, hits = 0, ride = 0, silent = false, vt = 0, vlast = 0, spd = 1, wasOn = false;
 const au = new Audio(), one = new Audio(), blobs = {};
@@ -99,12 +102,13 @@ $('#bus0').innerHTML = BUS; $('#guide0').innerHTML = GUIDE;
 /* Only the stop on screen and its neighbors are drawn and loaded. */
 function near(i, wide){ document.querySelectorAll('.seg').forEach(g => { const d = Math.abs(g.dataset.i - i); g.style.display = d <= wide ? '' : 'none'; if (d <= 1) g.querySelectorAll('[data-h]').forEach(x => { x.setAttribute('href', x.dataset.h); x.removeAttribute('data-h'); }); }); }
 $('#map').innerHTML = T.stops.map((s, i) => `<li><button type="button" data-i="${i}">${E(s.short)}</button></li>`).join('');
-$('#cards').innerHTML = T.stops.filter(s => s.school).map((s, k) => { const i = T.stops.indexOf(s); return `<li class="sc" data-n="${i}"><p><b>${k + 1}</b><i>${s.id === 'family' ? 'K-12 and homeschool' : s.list.length + ' courses'}</i></p><h3>${E(s.title)}</h3><p>${E(HOOK[s.id])}</p><button type="button" data-i="${i}">Ride to this stop</button><a href="./#schools/${s.id}">Open the school<span class="sr">: ${E(s.title)}</span></a></li>`; }).join('');
+$('#cards').innerHTML = T.stops.filter(s => s.school).map((s, k) => { const i = T.stops.indexOf(s); return `<li class="sc" data-n="${i}"><p><b>${k + 1}</b><i>${LOOP ? (T.c[s.id].q ? 'Short introduction' : 'Full course') : s.id === 'family' ? 'K-12 and homeschool' : s.list.length + ' courses'}</i></p><h3>${E(s.title)}</h3><p>${E(LOOP ? T.c[s.id].s : HOOK[s.id])}</p><button type="button" data-i="${i}">Ride to this stop</button><a href="${LOOP ? s.href : './#schools/' + s.id}">Open the ${T.cfg.unit}<span class="sr">: ${E(s.title)}</span></a></li>`; }).join('');
 $('#script').innerHTML = T.stops.map(s => `<h3>${E(s.title)}</h3>${s.lines.map(l => `<p>${E(l.t)}</p>`).join('')}${s.list.length ? `<ul>${s.list.map(k => `<li><b>${E(T.c[k].n)}</b>: ${E(T.c[k].s)}</li>`).join('')}</ul>` : ''}`).join('');
 function side(){
   const s = T.stops[at], full = s.list.filter(k => !T.c[k].q).length, short = s.list.length - full, sc = T.stops.filter(x => x.school);
   const what = [full && `${full} full course${full > 1 ? 's' : ''}`, short && `${short} short introduction${short > 1 ? 's' : ''}`].filter(Boolean).join(' and ');
-  $('#side').innerHTML = `<h2 id="sh">${E(s.title)}</h2><p>${s.school ? (s.id === 'family' ? 'Good courses to take together. ' : what + '. ') + 'Tap one to hear about it.' : 'Tap a school to go there.'}</p><ul class="cs">${s.school ? s.list.map(k => `<li><button type="button" data-c="${k}" id="c-${k}">${E(T.c[k].n)}<small>${T.c[k].q ? 'Short introduction' : 'Full course'}</small></button></li>`).join('') : sc.map(x => `<li><button type="button" data-i="${T.stops.indexOf(x)}">${E(x.title)}<small>${x.id === 'family' ? 'K-12 practice and homeschool tools' : `${x.list.length} courses`}</small></button></li>`).join('')}</ul>${s.school ? `<a class="all" href="./#schools/${s.id}">Open this school</a>${s.id === 'family' ? '<br><a class="all" href="./#k12">Open K-12 practice</a>' : ''}` : '<a class="all" href="./#explore">See every course</a>'}`;
+  if (LOOP) { const k = s.list[0], c = T.c[k]; $('#side').innerHTML = `<h2 id="sh">${E(s.title)}</h2>` + (k ? `<p>${c.q ? 'Short introduction' : 'Full course'}. ${E(c.s)}</p><h3 class="uh">What you study</h3><ol class="us">${s.units.map(u => `<li>${E(u)}</li>`).join('')}</ol><ul class="cs one"><li><button type="button" data-c="${k}" id="c-${k}">Hear about this course<small>${E(c.n)}</small></button></li></ul><a class="all" href="${s.href}">Open this course</a>` : `<p>Tap a trade to go there.</p><ul class="cs">${sc.map(x => `<li><button type="button" data-i="${T.stops.indexOf(x)}">${E(x.title)}<small>${T.c[x.id].q ? 'Short introduction' : 'Full course'}</small></button></li>`).join('')}</ul><a class="all" href="./#schools/trades">Open the trades school</a>`); return; }
+  $('#side').innerHTML = `<h2 id="sh">${E(s.title)}</h2><p>${s.school ? (s.id === 'family' ? 'Good courses to take together. ' : what + '. ') + 'Tap one to hear about it.' : 'Tap a school to go there.'}</p><ul class="cs">${s.school ? s.list.map(k => `<li><button type="button" data-c="${k}" id="c-${k}">${E(T.c[k].n)}<small>${T.c[k].q ? 'Short introduction' : 'Full course'}</small></button></li>`).join('') : sc.map(x => `<li><button type="button" data-i="${T.stops.indexOf(x)}">${E(x.title)}<small>${x.id === 'family' ? 'K-12 practice and homeschool tools' : `${x.list.length} courses`}</small></button></li>`).join('')}</ul>${s.school ? `<a class="all" href="./#schools/${s.id}">Open this school</a>${s.id === 'prep' ? '<br><a class="all" href="ged-prep.html">Open the GED starter</a><br><a class="all" href="licensing-prep.html">Open the licensing guide</a>' : ''}${s.id === 'trades' ? '<br><a class="all" href="trades-tour.html">Ride the skilled trades loop</a>' : ''}${s.id === 'family' ? '<br><a class="all" href="./#schoolday">Start a School Day</a><br><a class="all" href="./#k12">Open K-12 practice</a>' : ''}` : '<a class="all" href="./#explore">See every course</a>'}`;
 }
 const src = i => T.stops[i].f, load = i => { const s = T.stops[i]; if (!s || blobs[i]) return; blobs[i] = 'wait'; fetch('tour/' + s.f).then(x => x.ok ? x.blob() : Promise.reject()).then(b => { blobs[i] = URL.createObjectURL(b); }, () => { delete blobs[i]; }); };
 const url = i => (blobs[i] && blobs[i] !== 'wait') ? blobs[i] : 'tour/' + src(i);

@@ -20,6 +20,8 @@ Next stop: College and Career Prep. This is where you get ready for a big test.
 Headed to college? Build your skills for {act|the ACT}, or practice for {sat|the digital SAT}.
 Headed to work? {workkeys|WorkKeys} prepares you for the tests behind the National Career Readiness Certificate.
 And {civil_service|Civil Service Exam Prep} helps you study for federal, postal, state, county and city jobs.
+Didn't finish high school? It's never too late. Our GED starter has beginning lessons in all four subjects.
+Need a license to drive, haul, sail or fly? The licensing guide shows the steps and the official office for your state.
 Learn how each test works. Practice. Then fix your weak spots before test day.
 == trades | School of Skilled Trades
 Put on your hard hat. This is the School of Skilled Trades.
@@ -27,6 +29,7 @@ Safety comes first. {jobsite_safety|Jobsite Safety} covers the topics you meet i
 Then choose your trade. Frame and finish with {carpentry|carpentry}. Follow the power with {electrician|electrical}. Learn water and drains with {plumbing|plumbing}. Or keep buildings comfortable with {hvac|heating and air}.
 You can also take a short introduction to {automotive|automotive service}, {welding|welding}, {industrial|industrial maintenance} or {utility|water and utilities}.
 We teach the safety, the ideas and the code. Hands-on hours, cards and licenses come from approved trainers and your state.
+Want more? The skilled trades loop is a second tour, with a stop for each of these nine courses.
 == business | School of Business and Money
 Now we're downtown, at the School of Business and Money.
 Have an idea? {entrepreneurship|Entrepreneurship} helps you test it and build a small business. {small_biz_money|Money for Small Business} shows you how to price, fund and protect it.
@@ -66,8 +69,9 @@ Or explore {data_analytics|data analytics}, {database|databases}, {web_dev|web d
 No experience? No problem. Start at the beginning and take one step at a time.
 == family | Family and Homeschool
 Our last stop feels like home. This is Family and Homeschool.
-Children can practice math, reading, spelling, science and social studies, with pictures, games and read-aloud, from kindergarten up.
-Parents can plan a homeschool year, keep records and look up the rules for their state.
+Every grade, from kindergarten to grade 12, has its own School Day. Children move through class periods, the way they do at school: reading, math, science, social studies, writing, art, music, P.E. and world languages.
+Need more time? Study Hall has a timer, a to-do list, and a second look at the skills that were hard.
+Homeschool parents can follow a year plan, save each day to their records and look up the rules for their state.
 Families can also learn together. Good places to start are {money_basics|Money Basics}, {black_history|Black History}, {autism|Understanding Autism} and {publishing|Writing and Storytelling}.
 == finish | Pick your first class
 And that's our campus. Nine schools, and one of them has a seat for you.

@@ -1,0 +1,131 @@
+# Hands-on class ideas for the School Day. "band | subject | title | what to do". Bands: a = K-2, b = 3-5, c = 6-8, d = 9-12.
+# Ordinary household things only. Nothing hot, sharp, toxic or costly without an adult. Broad aims follow the National Core Arts
+# Standards (create, perform, respond), the National Physical Education Standards and the National Health Education Standards.
+a | art | Shape animals | Draw a circle, a square and a triangle. Turn each one into an animal. Tell someone their names.
+a | art | Color mixing | Color a patch of yellow. Go over it with blue. What color did you make? Try two more pairs.
+a | art | Leaf rubbing | Put a leaf under paper. Rub a crayon on its side until the veins show. Label the stem and the edge.
+a | art | Self-portrait | Look in a mirror. Draw your face with eyes, nose, mouth, ears and hair. Use your real colors.
+a | art | Pattern strip | Make a paper strip with a repeating pattern of shapes and colors. Say the pattern out loud.
+a | art | Paper-plate weather | Draw today's weather. Add the clothes a person should wear outside.
+a | music | Clap the beat | Play a song you know. Clap with the beat. Then clap only the first beat of every four.
+a | music | Loud and soft | Sing one song three ways: soft, medium and loud. Musicians say piano for soft and forte for loud.
+a | music | Kitchen band | Tap a cup, a box and a spoon. Which is high? Which is low? Play them in a pattern.
+a | music | Echo singing | Have someone sing a short line. Sing it back the same way. Trade places.
+a | music | Move to it | Play fast music and move fast. Play slow music and move slow. Stop when it stops.
+a | music | Name that sound | Close your eyes for one minute. Name four sounds you hear. Which one was the longest?
+a | pe | Animal walks | Walk like a bear, hop like a frog, and step like a crab. Do each one across the room twice.
+a | pe | Balance time | Stand on one foot and count to 10. Switch feet. Try it with your arms out, then in.
+a | pe | Toss and catch | Toss a soft ball or a sock ball and catch it. Count how many you catch out of 10.
+a | pe | Follow the leader | Take turns leading: skip, march, tiptoe, gallop. Move for five minutes.
+a | pe | Freeze dance | Dance while the music plays. Freeze when it stops. Hold still like a statue.
+a | pe | Jump the river | Lay two strings on the floor. Jump over. Make the river a little wider each time.
+a | health | Clean hands | Wash with soap for 20 seconds. Get the backs, between the fingers and under the nails.
+a | health | Rainbow plate | Draw a plate. Put foods of at least three colors on it. Which one will you try?
+a | health | Name the feeling | Make a happy, sad, mad and scared face. Tell a grown-up what helps you with each one.
+a | health | Safe helpers | Name three adults you can go to if you feel unsafe. Practice saying your full name and a phone number.
+a | health | Sleep well | List what you do before bed. Which things help you calm down?
+a | tech | Robot steps | Give someone step-by-step directions to make a sandwich. They do only what you say. Fix the steps.
+a | tech | Library visit | Pick a book by its cover. Find the title, the author and the illustrator. Read or listen to it.
+a | tech | Real or pretend | Look at two pictures in a book. Which could really happen? Tell how you know.
+a | tech | Ask first | Practice this rule: before I click something new, I ask a grown-up. Tell why it matters.
+b | art | One-point street | Draw a dot in the middle of your paper. Draw a road and buildings that shrink toward the dot.
+b | art | Shadow drawing | Set a toy in the sun. Trace its shadow. Trace it again an hour later. What changed?
+b | art | Warm and cool | Paint or color the same picture twice: once in warm colors, once in cool colors. How does each one feel?
+b | art | Still life | Set out three objects. Draw their shapes first, then the details, then the shading.
+b | art | Collage story | Cut or tear scrap paper to show a scene from a book you are reading. Write a caption.
+b | art | Look at art | Find a painting in a book or museum website. Write what you see, what you think and what you wonder.
+b | music | Rhythm math | A whole note has 4 beats, a half note 2, a quarter note 1. Clap three patterns that each add up to 4.
+b | music | Verse and chorus | Listen to a song. Raise your hand every time the chorus comes back. How many times?
+b | music | Instrument families | Name one string, one woodwind, one brass and one percussion instrument. Find a recording of one.
+b | music | Write a jingle | Make up a four-line song about something you learned this week. Perform it.
+b | music | Tempo change | Sing the same song slow, medium and fast. Which fits the words best? Why?
+b | pe | Heart check | Count your pulse for 15 seconds and multiply by 4. Jog in place for a minute and count again.
+b | pe | Fitness circuit | Do 10 jumping jacks, 10 squats, 5 push-ups any way you can, and a 20-second plank. Repeat twice.
+b | pe | Dribble and pass | Dribble a ball with one hand, then the other. Pass to a partner or a wall 20 times.
+b | pe | Stretch it out | Hold five gentle stretches for 20 seconds each. Never bounce, and stop if it hurts.
+b | pe | Make a game | Invent a tag or ball game with three rules. Teach it and play it fairly.
+b | health | Read a label | Find a food label. What is the serving size? How much added sugar is in one serving?
+b | health | Water check | Track how many cups of water you drink today. When did you drink the most?
+b | health | Calm plan | Write three things that help you calm down. Try slow breathing: in for 4, out for 6, five times.
+b | health | Fire plan | With an adult, draw your home. Mark two ways out of each room and a place to meet outside.
+b | health | Good friend | Act out how to include someone who is left out. Act out how to get help when someone is being hurt.
+b | tech | Search smarter | With an adult, look up one question two ways. Which words gave a better answer? Which site do you trust?
+b | tech | Typing time | Type for 10 minutes with both hands on the home row. Go for correct, not fast.
+b | tech | Strong passwords | Make up a practice passphrase from four random words. Tell why it beats a name. Never share real ones.
+b | tech | Flowchart | Draw a flowchart for a morning routine. Use a diamond for each yes-or-no question.
+b | tech | Library detective | Use a book's table of contents, index and glossary to answer three questions.
+c | art | Value scale | Shade seven boxes from white to black. Then draw a ball using at least five of those values.
+c | art | Logo design | Design a logo for a made-up business. Use two colors at most. Explain what each choice says.
+c | art | Grid drawing | Draw a light grid over a photo copy and your paper. Copy it one square at a time.
+c | art | Photo story | Take or sketch five pictures that tell a story with no words. Use the rule of thirds in two of them.
+c | art | Art critique | Choose one artwork. Describe it, explain how it is arranged, say what it may mean, and give your opinion with reasons.
+c | music | Count the meter | Listen to three songs. Decide whether each is in 4 or in 3. How could you tell?
+c | music | Compare versions | Find two performances of the same song. Compare tempo, instruments and mood in a paragraph.
+c | music | Compose eight bars | Write or tap an eight-measure rhythm. Use at least three note lengths and one rest.
+c | music | Music and history | Pick a song tied to a time in history. Who made it, and what was happening then?
+c | pe | Interval training | Warm up 5 minutes. Then move hard 30 seconds and easy 60 seconds, eight times. Cool down.
+c | pe | Strength basics | Do three sets of 10 squats, 10 push-ups any style and 10 lunges. Keep good form over speed.
+c | pe | Goal setting | Set one fitness goal that has a number and a date. Write the first three steps.
+c | pe | Skill practice | Pick one sport skill. Practice it 15 minutes. Write one thing to fix next time.
+c | health | Stress map | List what causes you stress this week. Mark what you can control. Choose one step for it.
+c | health | Media check | Find an ad aimed at teens. What does it promise? What does it leave out?
+c | health | Say no and mean it | Write and practice three ways to say no to vaping, alcohol or a dare, and how to leave.
+c | health | Balanced day | Plan one day of meals with fruit, vegetables, grains, protein and dairy or a swap.
+c | health | Digital kindness | Rewrite three rude comments into honest, respectful ones. When should an adult step in?
+c | tech | Spreadsheet start | Make a table of five items with prices. Add a formula for the total and the average.
+c | tech | Check the source | Find one claim online. Who wrote it, when, and what proof do they give? Can you find it elsewhere?
+c | tech | Pseudocode | Write plain-English steps for a program that guesses a number from 1 to 100. Make it finish in 7 guesses or fewer.
+c | tech | Privacy tune-up | With a parent, review the privacy settings on one app. Write what you changed and why.
+d | art | Study in light | Set one lamp beside an object. Draw or photograph it three times with the light moved. Compare the mood.
+d | art | Poster with a purpose | Design a poster for a cause. Plan where the eye goes first, second and third.
+d | art | Artist research | Choose an artist from any culture. Explain one work, its time and place, and its influence.
+d | art | Portfolio piece | Work on one longer project for a week. Keep a page of notes on what you tried and changed.
+d | music | Song form | Map a song by section: intro, verse, chorus, bridge. Explain how the energy changes.
+d | music | Who gets paid | Learn the difference between a song's writer, performer and publisher. Explain it with one real song.
+d | music | Arrange it | Take a simple melody and change its rhythm, tempo or harmony. Perform or record it.
+d | pe | Weekly plan | Write a week with aerobic, strength and flexibility work. Health officials suggest 60 active minutes a day for teens.
+d | pe | Cardio session | Move at a steady pace for 25 minutes. Check that you can talk but not sing.
+d | pe | Mobility session | Spend 15 minutes on hips, shoulders and back. Move slowly and breathe.
+d | pe | Lifelong activity | Try something you could still do at 50: walking, swimming, dancing, cycling or yoga. Write about it.
+d | health | First aid basics | Learn when to call 911, how to treat a small burn and how to stop bleeding. Look for a certified CPR class.
+d | health | Sleep audit | Log your sleep for three days. Teens need about 8 to 10 hours. What gets in the way?
+d | health | Healthy relationships | List five signs of respect and five warning signs. Name two adults and one hotline you could turn to.
+d | health | Read a prescription label | With an adult, find the name, dose, times and warnings on a medicine label. Why does each one matter?
+d | health | Cost of a habit | Work out what a pack-a-day or daily-vape habit costs in a month and a year. What else could that buy?
+d | tech | Data story | Collect 20 numbers from daily life. Chart them. Write the one sentence the chart proves.
+d | tech | AI fact check | Ask an AI tool a question you know well. Mark what it got right, wrong and left out.
+d | tech | Résumé page | Build a one-page résumé. Lead every line with an action word. Ask an adult to review it.
+d | tech | Automate it | List a task you repeat. Write the steps a script or spreadsheet could do for you.
+a | write | My favorite place | Draw your favorite place. Write one or two sentences about it. Start with a capital letter.
+a | write | How to | Tell how to brush your teeth. Use the words first, next and last.
+a | write | If I were an animal | Finish this: If I were a ___, I would ___. Add one more sentence.
+a | write | Thank-you note | Write a thank-you note to someone. Say what they did.
+a | write | I like, because | Write: I like ___ because ___. Give a second reason if you can.
+a | write | Weekend news | Write what you did last weekend. Who was there? What happened?
+b | write | Small moment | Write about five minutes of your life with lots of detail. What did you see, hear and feel?
+b | write | Opinion with reasons | Should children have homework? Pick a side. Give three reasons and an ending.
+b | write | Explain it | Explain how something works to a younger child. Use a heading, two facts and an example.
+b | write | New ending | Write a new ending for a story you know. Keep the characters true to who they are.
+b | write | Compare two things | Compare two animals, places or books. Use the words both, but and unlike.
+b | write | Letter to a leader | Write a polite letter to a local leader about one thing you would improve.
+c | write | Argue a claim | Make a claim about phones at school. Give evidence, answer the other side and conclude.
+c | write | Show, don't tell | Write a scene where someone is nervous. Never use the word nervous.
+c | write | Summary | Summarize something you read today in four sentences. Leave out your opinion.
+c | write | Interview | Ask an older person three questions about their school days. Write it as a short article.
+c | write | Lab-style report | Test which paper airplane flies farthest. Write your question, steps, results and conclusion.
+d | write | Thesis workout | Write three possible thesis statements on one topic. Choose the strongest and outline three body paragraphs.
+d | write | Rhetorical analysis | Choose a famous speech. Explain how the speaker uses evidence, emotion and trust.
+d | write | Personal statement | Draft 250 words about a challenge and what you did next. Be specific.
+d | write | Professional email | Write an email asking for a job interview or a recommendation. Keep it under 150 words.
+d | write | Revise | Take an old piece. Cut 20 percent of the words and make every sentence clearer.
+a | lang | Hello and goodbye | Practice saying hello, goodbye, please and thank you in a language you are learning. Say each one to someone.
+a | lang | Count to ten | Learn the numbers 1 to 5, then 6 to 10, in another language. Count your steps out loud.
+a | lang | Three things | Point to three things in the room. Learn their names in a new language. Make a picture card for each.
+b | lang | Meet someone | Practice asking someone's name and telling yours. Act it out twice, using a made-up name.
+b | lang | Label the room | Make word cards for eight things at home in the language you are learning. Read them aloud each day.
+b | lang | Days and weather | Learn the days of the week and three weather words. Say today's day and weather.
+c | lang | Ask and answer | Write five questions with answers about food, family or school. Say them with a partner or out loud.
+c | lang | Tell the time | Practice telling the time and describing your daily schedule in six short sentences.
+c | lang | Culture note | Choose a country where the language is spoken. Compare one custom, food or holiday with your own.
+d | lang | Plan a trip | Write and practice a conversation: buy a ticket, ask for directions, and order a meal.
+d | lang | Listen and sum up | Listen to a short talk or song in the language. Write what you understood in four sentences.
