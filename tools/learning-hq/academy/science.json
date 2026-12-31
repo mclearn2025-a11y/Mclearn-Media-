@@ -1,0 +1,1889 @@
+[
+  {
+    "id": "biology",
+    "title": "Biology",
+    "subject": "Science",
+    "grades": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "summary": "Study living systems from cells to populations. Starter lessons cover cellular energy and inheritance; later units are the proposed full-course sequence.",
+    "prerequisites": [
+      "Middle-school life science",
+      "Ratios and simple probability"
+    ],
+    "units": [
+      {
+        "title": "Cell systems and energy",
+        "goal": "Model the relationship between cell structures, photosynthesis, respiration and homeostasis."
+      },
+      {
+        "title": "Inheritance and variation",
+        "goal": "Interpret Mendelian probability and distinguish simple inheritance from complex traits."
+      },
+      {
+        "title": "DNA and gene expression",
+        "goal": "Connect molecular information to proteins, cellular functions and genetic variation."
+      },
+      {
+        "title": "Ecology and carbon",
+        "goal": "Model food webs, nutrient cycling, population growth and carrying capacity."
+      },
+      {
+        "title": "Evolution and biodiversity",
+        "goal": "Evaluate evidence for shared ancestry, natural selection and changes in populations."
+      },
+      {
+        "title": "Human organ systems",
+        "goal": "Explain coordinated body systems, feedback and the roles of cells and tissues."
+      },
+      {
+        "title": "Investigation and stewardship",
+        "goal": "Evaluate biological evidence and design a safe, ethical conservation study."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi Department of Education — 2026 College- and Career-Readiness Standards for Science",
+        "url": "https://mdek12.org/wp-content/uploads/sites/38/2026/02/2026-MSCCRS-for-Science-Final.pdf"
+      },
+      {
+        "name": "NGSS High School Life Science storyline",
+        "url": "https://www.nextgenscience.org/sites/default/files/HS%20LS%20DCI%20Storyline%204%209%2013.pdf"
+      },
+      {
+        "name": "National Human Genome Research Institute — Genetics glossary",
+        "url": "https://www.genome.gov/genetics-glossary"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "Cells as energy-converting systems",
+        "objective": "Explain how photosynthesis and cellular respiration transfer energy and cycle matter.",
+        "body": [
+          "Cells need a steady supply of usable energy to maintain organization, grow and perform work. A plant cell has chloroplasts in which light energy supports the production of sugars from carbon dioxide and water. Oxygen is released in this overall process. Sugars contain chemical energy stored in their molecular arrangement. Plants, animals and many other organisms break down sugars through cellular respiration; in aerobic respiration oxygen is used and carbon dioxide and water are produced. Energy is transferred to ATP and released to the surroundings as heat.",
+          "Photosynthesis does not make energy from nothing, and respiration does not destroy energy. The chemical substances entering and leaving the system account for the atoms involved; energy enters as light or chemical energy and leaves in other usable or less usable forms. ATP is a short-term energy carrier that supports cellular work rather than a permanent energy store. Both plant and animal cells carry out cellular respiration. Leaf cells produce sugars in light but still need respiration when photosynthesis slows in darkness.",
+          "A cell model should distinguish structures involved, starting materials, products and energy transfers. A simple diagram with arrows labeled matter or energy avoids the common mistake of assuming a molecule such as carbon dioxide is an energy source by itself."
+        ],
+        "example": "A classroom model labels the light arrow entering a leaf as energy, arrows carrying water and carbon dioxide as matter, and arrows carrying sugars and oxygen as matter. Respiration is then shown in a separate box connected to the sugar and oxygen arrows; it transfers chemical energy to ATP and heat.",
+        "apply": "Draw two boxes for photosynthesis and aerobic respiration. Place the four material arrows in the correct direction and label an energy input or output on each box. Use only paper models, not biological cultures.",
+        "questions": [
+          {
+            "prompt": "Which process occurs in a growing leaf cell even when it is not illuminated?",
+            "choices": [
+              "Photosynthesis only",
+              "Cellular respiration",
+              "Creation of energy from nothing",
+              "Removal of all stored sugars instantly"
+            ],
+            "answer": 1,
+            "explanation": "Respiration transfers energy from organic molecules to usable cellular energy, including in darkness.",
+            "whyNot": [
+              "Photosynthesis needs light for its light-dependent reactions.",
+              "",
+              "Energy is transferred or transformed, not created.",
+              "Cells may use stored sugars over time; not all disappear instantly."
+            ],
+            "breakdown": [
+              "Identify the condition: light is absent in the growing leaf cell.",
+              "Without light, photosynthetic light-dependent reactions cannot supply fresh chemical energy from sunlight.",
+              "The cell still needs ATP, so respiration can transfer energy from stored organic molecules."
+            ],
+            "visual": "Two parallel boxes: light → photosynthesis (light arrow blocked in darkness); stored sugar and oxygen → respiration → ATP and heat. The respiration arrow remains active.",
+            "tutor": "Do not assume plants only photosynthesize. Ask which process supplies energy for cell work after sunset."
+          },
+          {
+            "prompt": "Which item is an energy input rather than a material reactant in photosynthesis?",
+            "choices": [
+              "Carbon dioxide",
+              "Water",
+              "Light",
+              "Oxygen"
+            ],
+            "answer": 2,
+            "explanation": "Light supplies energy; atoms in carbon dioxide and water are incorporated into products.",
+            "whyNot": [
+              "Carbon dioxide contributes matter.",
+              "Water contributes matter.",
+              "",
+              "Oxygen is an overall product of oxygenic photosynthesis."
+            ],
+            "breakdown": [
+              "List the matter inputs of oxygenic photosynthesis: water and carbon dioxide.",
+              "These substances contribute atoms to the overall products; oxygen is released.",
+              "Light supplies energy instead of adding atoms to the system."
+            ],
+            "visual": "Photosynthesis box with water and CO₂ matter arrows entering, a contrasting light arrow marked energy entering, and sugar/O₂ matter arrows leaving.",
+            "tutor": "Separate a substance from an energy transfer. Does a light beam supply carbon, oxygen or hydrogen atoms?"
+          },
+          {
+            "prompt": "What does an ATP model represent most accurately?",
+            "choices": [
+              "A short-term carrier used for cellular work",
+              "A permanent organelle that never changes",
+              "A source that creates matter",
+              "A molecule used only by animals"
+            ],
+            "answer": 0,
+            "explanation": "ATP transfers chemical energy for cellular work in many types of cells.",
+            "whyNot": [
+              "",
+              "ATP is a molecule, not a permanent organelle.",
+              "ATP does not create matter.",
+              "Plants and many other organisms use ATP too."
+            ],
+            "breakdown": [
+              "Recall that ATP is a molecule, not an organelle.",
+              "ATP participates in coupled energy-transfer reactions that support cellular work.",
+              "Because ATP is continually used and regenerated, it works as a short-term carrier rather than a permanent store."
+            ],
+            "visual": "Loop diagram: respiration transfers energy to ATP → cell work → ADP and phosphate → ATP regeneration. Energy arrows differ from material arrows.",
+            "tutor": "The ATP cycle does not create energy; it makes energy available for work, including in plant cells."
+          }
+        ]
+      },
+      {
+        "title": "Genetic probability and real-world traits",
+        "objective": "Build a one-gene probability model and recognize its limits.",
+        "body": [
+          "Genes are regions of DNA associated with biological functions. An allele is a variant at a genetic location. In a simplified diploid model, an organism has two alleles at a gene location, one inherited from each parent. The genotype refers to the variants present; the phenotype is the observed characteristic. Genotype, environment and interactions among genes can all influence phenotype.",
+          "For a fictional flower trait with complete dominance, write P for a dominant purple allele and p for a recessive white allele. A Pp parent can contribute P or p. Combining the two possible contributions from each Pp parent yields PP, Pp, pP and pp. The model predicts a 1/4 chance of pp and a 3/4 chance of at least one P for each offspring. Probabilities describe repeated outcomes, not a guarantee that every group of four has exactly three purple flowers.",
+          "Many real traits do not follow this simple pattern: multiple genes, environmental conditions and different expression patterns may matter. Never use a simplified classroom model to infer medical or personal traits about classmates."
+        ],
+        "example": "In the Pp × Pp model, two of the four genotype outcomes are heterozygous. The chance of a heterozygous offspring is 2/4 = 1/2, and the white phenotype is 1/4.",
+        "apply": "Make a 2 × 2 table on paper for Pp × pp. List genotype and phenotype probabilities for the fictional flower and explain why actual samples might not exactly match the expected ratio.",
+        "questions": [
+          {
+            "prompt": "For Pp × pp, what fraction of possible offspring are pp under the stated model?",
+            "choices": [
+              "0",
+              "1/4",
+              "1/2",
+              "1"
+            ],
+            "answer": 2,
+            "explanation": "The Pp parent contributes p half the time; the pp parent always contributes p.",
+            "whyNot": [
+              "The first parent can contribute p.",
+              "One-half applies here, not one-quarter.",
+              "",
+              "The first parent can contribute P."
+            ],
+            "breakdown": [
+              "The Pp parent can contribute either P or p with probability 1/2 each.",
+              "The pp parent can contribute only p; each combination pairs that p with the first parent's allele.",
+              "The possible outcomes Pp and pp are equally probable, so P(pp) = 1/2."
+            ],
+            "visual": "Two-column Punnett table with P and p across the top and p down both rows: Pp, pp; Pp, pp. Two of four boxes are pp.",
+            "tutor": "Do not reuse 1/4 from Pp × Pp. One parent here always contributes p."
+          },
+          {
+            "prompt": "A model predicts 25% white flowers. A group of four has none. What follows?",
+            "choices": [
+              "The model must be impossible because no white flowers appeared",
+              "Probabilities describe chances, not guaranteed small groups",
+              "Every future group must have four white flowers",
+              "Dominance means the recessive allele disappears"
+            ],
+            "answer": 1,
+            "explanation": "Small samples can deviate from long-run expected frequencies.",
+            "whyNot": [
+              "A small sample can differ by chance.",
+              "",
+              "Each offspring has its modeled probability; previous outcomes do not force this result.",
+              "Recessive alleles can persist in heterozygotes."
+            ],
+            "breakdown": [
+              "A predicted 25% frequency means each independent offspring has a one-in-four chance in the model.",
+              "In a group of four, there can be anywhere from zero to four white flowers by chance.",
+              "The chance of no white flowers in four independent trials is (3/4)⁴, greater than zero; one small sample does not force a model rejection."
+            ],
+            "visual": "Show four chance circles each divided into a 1/4 white sector and 3/4 purple sector, next to a possible outcome row of four purple flowers.",
+            "tutor": "Expected counts are averages, not guaranteed batches. A probability of 25% is not a quota of one in every four."
+          },
+          {
+            "prompt": "Which statement about phenotype is scientifically responsible?",
+            "choices": [
+              "Every trait depends on exactly one gene and nothing else",
+              "All environmental effects are genetic",
+              "A phenotype always identifies the genotype",
+              "Genes and environment can both influence a phenotype"
+            ],
+            "answer": 3,
+            "explanation": "Observed traits may reflect multiple genetic and environmental factors.",
+            "whyNot": [
+              "Many traits involve more than one gene.",
+              "Environment is not the same as inherited DNA.",
+              "Different genotypes may produce similar observed traits.",
+              ""
+            ],
+            "breakdown": [
+              "Define phenotype as an observed characteristic rather than a DNA sequence by itself.",
+              "Genetic variants can affect the characteristic, while environmental factors can influence how it develops.",
+              "A scientifically cautious model allows interactions among genes and environment instead of treating every trait as one-gene deterministic."
+            ],
+            "visual": "Two arrows labeled genotype and environment converge on a phenotype box; a note marks both inputs as possible influences.",
+            "tutor": "Avoid 'always' claims about inheritance. Can different conditions produce different outcomes in organisms with similar genotypes?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "physical-science",
+    "title": "Physical Science",
+    "subject": "Science",
+    "grades": [
+      "9",
+      "10"
+    ],
+    "summary": "An integrated bridge between chemistry and physics: matter, measurement, mechanics, energy and waves. Two starter lessons are ready for practice.",
+    "prerequisites": [
+      "Middle-school science",
+      "Pre-algebra"
+    ],
+    "units": [
+      {
+        "title": "Measurement and matter",
+        "goal": "Measure properties and distinguish mass, volume, density and particle states."
+      },
+      {
+        "title": "Motion and forces",
+        "goal": "Describe speed, velocity, acceleration and balanced or unbalanced forces."
+      },
+      {
+        "title": "Atomic structure and elements",
+        "goal": "Use particle models and periodic-table patterns."
+      },
+      {
+        "title": "Chemical changes",
+        "goal": "Track atoms and evidence of physical and chemical transformations."
+      },
+      {
+        "title": "Energy and heat",
+        "goal": "Explain energy forms, conservation and thermal transfer."
+      },
+      {
+        "title": "Waves and information",
+        "goal": "Relate wavelength, frequency and wave behavior to familiar technology."
+      },
+      {
+        "title": "Electric and magnetic interactions",
+        "goal": "Interpret simple fields and low-energy conceptual circuit models."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi Department of Education — 2026 College- and Career-Readiness Standards for Science",
+        "url": "https://mdek12.org/wp-content/uploads/sites/38/2026/02/2026-MSCCRS-for-Science-Final.pdf"
+      },
+      {
+        "name": "Next Generation Science Standards — High School topic arrangements",
+        "url": "https://www.nextgenscience.org/overview-topics"
+      },
+      {
+        "name": "NIST — International System of Units",
+        "url": "https://www.nist.gov/si-redefinition/definitions-si-base-units"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "Density and evidence",
+        "objective": "Calculate density and use units to compare materials.",
+        "body": [
+          "Mass describes how much matter an object has; volume describes the space it occupies. Density compares the two quantities: density equals mass divided by volume. In classroom measurements, grams and cubic centimeters are common units, and 1 milliliter equals 1 cubic centimeter. Density does not say which object is larger, because a large low-density object can have more mass than a small high-density object.",
+          "To compare two samples, use consistent units and the same temperature conditions when possible. A solid that is broken into smaller pieces keeps the same average density if the pieces have the same composition and internal structure. A material containing air pockets or several components, however, may have a bulk density different from its individual solid constituents. Measurements also have uncertainty; small density differences alone may not identify an unknown material.",
+          "Draw a graph of mass versus volume for equal-density samples. A line through the origin with slope equal to the density shows the relationship for the ideal case; points can deviate because of measurement error or varying composition."
+        ],
+        "example": "Sample X has mass 36 g and volume 12 cm³: density = 36 ÷ 12 = 3 g/cm³. A 6 cm³ piece of the same uniform material would have an expected mass of 18 g.",
+        "apply": "On paper graph the values (2 cm³, 6 g), (4 cm³, 12 g), (6 cm³, 18 g). Label both axes with units and use the line to predict the mass of 8 cm³.",
+        "questions": [
+          {
+            "prompt": "A sample has 50 g of mass and 20 cm³ of volume. Its density is:",
+            "choices": [
+              "2.5 g/cm³",
+              "0.4 g/cm³",
+              "1000 g/cm³",
+              "30 g/cm³"
+            ],
+            "answer": 0,
+            "explanation": "Divide mass by volume: 50/20 = 2.5.",
+            "whyNot": [
+              "",
+              "This reverses numerator and denominator.",
+              "This multiplies the quantities.",
+              "This subtracts rather than divides."
+            ],
+            "breakdown": [
+              "Write the density relation: mass divided by volume.",
+              "Substitute 50 g divided by 20 cm³.",
+              "50/20 = 2.5; keep the associated quotient unit g/cm³."
+            ],
+            "visual": "A ratio bar with 50 g numerator over 20 cm³ denominator, leading to 2.5 g/cm³.",
+            "tutor": "Density is not mass plus volume or volume divided by mass. Check the requested unit before choosing."
+          },
+          {
+            "prompt": "Which graph slope gives density directly?",
+            "choices": [
+              "Volume (vertical) versus time",
+              "Mass (vertical) versus volume",
+              "Temperature versus mass",
+              "Length versus speed"
+            ],
+            "answer": 1,
+            "explanation": "The slope is change in mass divided by change in volume.",
+            "whyNot": [
+              "This measures volume-change rate.",
+              "",
+              "Temperature/mass is not density.",
+              "Length/speed is a time-like ratio, not density."
+            ],
+            "breakdown": [
+              "Slope means rise divided by run.",
+              "On a graph with mass on the vertical axis and volume on the horizontal axis, rise/run equals change in mass divided by change in volume.",
+              "For uniform material, this slope is the density; higher slopes represent greater density in the same units."
+            ],
+            "visual": "Coordinate sketch: horizontal volume (cm³), vertical mass (g), line through origin from (0,0) to (2,6); slope 6/2 = 3 g/cm³.",
+            "tutor": "Swapping axes produces reciprocal density. Name the numerator and denominator of slope."
+          },
+          {
+            "prompt": "A 10 cm³ piece of a homogeneous material is cut into two equal pieces. Each has:",
+            "choices": [
+              "Twice the original density, because there are two pieces",
+              "Half the original density",
+              "Zero density",
+              "The original density, assuming no structural change"
+            ],
+            "answer": 3,
+            "explanation": "Mass and volume both halve, so their ratio stays constant.",
+            "whyNot": [
+              "Both numerator and denominator decrease.",
+              "Half mass accompanies half volume.",
+              "The pieces still have mass and volume.",
+              ""
+            ],
+            "breakdown": [
+              "Suppose the 10 cm³ piece has mass M and original density M/10.",
+              "Cutting it into equal homogeneous pieces halves volume and mass: each has M/2 and 5 cm³.",
+              "The new ratio (M/2)/5 is M/10, equal to the original density."
+            ],
+            "visual": "Two same-material rectangles of half the original size sit beside the original; label each mass M/2, volume 5 cm³ and unchanged mass-to-volume ratio.",
+            "tutor": "A smaller object does not necessarily have a lower density. Its mass and volume can shrink together."
+          }
+        ]
+      },
+      {
+        "title": "Motion stories and forces",
+        "objective": "Differentiate motion from acceleration and interpret net forces in one dimension.",
+        "body": [
+          "Speed measures distance traveled per time; velocity includes direction. Acceleration measures change in velocity per time, which can mean changing speed, direction or both. In a straight-line model, take motion to the right as positive and to the left as negative. A negative acceleration need not mean an object is moving left: it can slow an object moving right.",
+          "Several forces may act on a single object. Add their signed magnitudes in the chosen direction to find net force. Balanced forces give zero net force and no acceleration; an object can then remain at rest or continue at constant velocity. Unbalanced forces cause acceleration in the net-force direction. The mass of the object influences how much acceleration it has for a given net force.",
+          "Motion graphs connect descriptions and measurements. The slope of position versus time represents velocity, while the slope of velocity versus time represents acceleration. Flat position means stationary; flat velocity may instead represent steady movement."
+        ],
+        "example": "A book-shaped model experiences 8 N right and 5 N left in a drawing. Net force is +3 N (right). If its mass is 1.5 kg, the acceleration in the model is 2 m/s² right by the relation F = ma.",
+        "apply": "Sketch a position-time graph showing rest, constant positive velocity and rest again. Write one sentence for each interval. Then use arrows on paper to show a net force of 4 N left.",
+        "questions": [
+          {
+            "prompt": "An object's velocity changes from 2 to 8 m/s over 3 seconds in one direction. Its average acceleration is:",
+            "choices": [
+              "6 m/s²",
+              "3 m/s²",
+              "2 m/s²",
+              "24 m/s²"
+            ],
+            "answer": 2,
+            "explanation": "Acceleration = (8 − 2)/3 = 2 m/s².",
+            "whyNot": [
+              "This is change in velocity, not rate.",
+              "This is elapsed time.",
+              "",
+              "This multiplies the wrong quantities."
+            ],
+            "breakdown": [
+              "Find change in velocity: 8 − 2 = 6 m/s.",
+              "Average acceleration equals change in velocity divided by elapsed time.",
+              "Divide 6 m/s by 3 s to get 2 m/s²."
+            ],
+            "visual": "Velocity-time graph: line from (0 s, 2 m/s) to (3 s, 8 m/s); rise 6 m/s and run 3 s.",
+            "tutor": "6 m/s is the velocity change, not acceleration. Divide by elapsed time."
+          },
+          {
+            "prompt": "A moving box has balanced horizontal forces. Which motion fits the ideal model?",
+            "choices": [
+              "It must stop immediately",
+              "It can continue at constant velocity",
+              "It must accelerate to the left",
+              "The individual forces must all disappear"
+            ],
+            "answer": 1,
+            "explanation": "Zero net force means zero acceleration; velocity can remain nonzero.",
+            "whyNot": [
+              "Rest is not required.",
+              "",
+              "A left acceleration would require a left net force.",
+              "Individual forces can be nonzero while their sum is zero."
+            ],
+            "breakdown": [
+              "Balanced horizontal forces mean the vector sum of horizontal forces is zero.",
+              "Newton's second law gives zero horizontal acceleration for a finite mass.",
+              "If the box was already moving and net forces remain zero, it can maintain its original velocity."
+            ],
+            "visual": "Draw equal arrows left and right on the box; underneath, a flat velocity-time line above zero.",
+            "tutor": "Zero acceleration does not mean zero velocity. Imagine a motion model with a nonzero horizontal line on a velocity graph."
+          },
+          {
+            "prompt": "A 2 kg object experiences 5 N right and 9 N left. Which net force is correct?",
+            "choices": [
+              "4 N right",
+              "14 N left",
+              "7 N right",
+              "4 N left"
+            ],
+            "answer": 3,
+            "explanation": "With right positive, +5 − 9 = −4 N, or 4 N left.",
+            "whyNot": [
+              "The larger force points left.",
+              "This adds magnitudes without directions.",
+              "This is not the signed sum.",
+              ""
+            ],
+            "breakdown": [
+              "Choose right as positive and left as negative.",
+              "Represent the two horizontal forces as +5 N and −9 N.",
+              "Add them: +5 − 9 = −4 N; the negative sign indicates 4 N left."
+            ],
+            "visual": "Number-line arrows: travel 5 units right from zero, then 9 left from +5, ending at −4.",
+            "tutor": "Add signed forces, not just magnitudes. The larger leftward force determines the net direction."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chemistry",
+    "title": "Chemistry",
+    "subject": "Science",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "summary": "Build a quantitative chemistry foundation from atoms and periodicity to reactions and solutions. The first two units contain original practice; the remaining sequence is planned.",
+    "prerequisites": [
+      "Physical science",
+      "Algebra I; scientific notation"
+    ],
+    "units": [
+      {
+        "title": "Atomic identity and periodic patterns",
+        "goal": "Interpret atomic and mass numbers, isotopes and recurring chemical properties."
+      },
+      {
+        "title": "Counting particles and equations",
+        "goal": "Relate moles, molar mass and conservation of atoms."
+      },
+      {
+        "title": "Bonding and molecular structure",
+        "goal": "Compare ionic, covalent and metallic models and explain material properties."
+      },
+      {
+        "title": "Stoichiometry and reaction categories",
+        "goal": "Analyze theoretical quantitative relations using paper equations and safe data."
+      },
+      {
+        "title": "Gases, solutions and concentration",
+        "goal": "Model gas behavior and dissolved substances quantitatively."
+      },
+      {
+        "title": "Thermochemistry and kinetics",
+        "goal": "Interpret energy change, rate and reaction profile data."
+      },
+      {
+        "title": "Equilibrium, acids and bases",
+        "goal": "Use reversible-system and pH models; follow supervised lab safety requirements."
+      },
+      {
+        "title": "Chemistry investigation",
+        "goal": "Analyze data quality, uncertainty, evidence and safe chemical handling principles."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi Department of Education — 2026 College- and Career-Readiness Standards for Science",
+        "url": "https://mdek12.org/wp-content/uploads/sites/38/2026/02/2026-MSCCRS-for-Science-Final.pdf"
+      },
+      {
+        "name": "NGSS — High School structure and properties of matter",
+        "url": "https://www.nextgenscience.org/topic-arrangement/hsstructure-and-properties-matter"
+      },
+      {
+        "name": "NIST — Amount of substance",
+        "url": "https://www.nist.gov/pml/owm/si-units-amount-substance"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "Atomic identity, isotopes and patterns",
+        "objective": "Determine proton, neutron and electron counts and explain what the periodic table organizes.",
+        "body": [
+          "Atoms contain a nucleus of protons and neutrons surrounded by electrons. The atomic number Z equals the number of protons and determines the element. The mass number A is the total number of protons and neutrons for a particular isotope. The neutron number is A − Z. Isotopes share an atomic number but differ in their neutron count. A neutral atom has Z electrons; an ion has gained or lost electrons but retains its elemental identity.",
+          "The atomic mass listed on many periodic tables reflects the abundance-weighted mean of naturally occurring isotopes, not the mass number of a single atom. Groups often show similar chemical properties because of recurring patterns in outer-shell electronic structure. Periodic trends are models of relative behavior; exceptions and bonding contexts matter. Electron arrangements can help explain reactivity and chemical bonding but do not by themselves determine every material property.",
+          "Keep three distinctions clear: atomic number identifies an element, mass number identifies a specific isotope's nucleon count, and atomic mass is a measured mass reported in atomic mass units or a weighted average on the periodic table."
+        ],
+        "example": "For a neutral carbon-13 atom, Z = 6 and A = 13. It contains six protons, seven neutrons and six electrons. Carbon-12 differs by having six neutrons, not by being a different element.",
+        "apply": "Use a periodic table and a paper model to compare carbon-12 and carbon-13, then tabulate proton, neutron and electron counts for a neutral oxygen-16 atom. No substances or laboratory equipment are required.",
+        "questions": [
+          {
+            "prompt": "A neutral atom has atomic number 11 and mass number 23. How many neutrons?",
+            "choices": [
+              "11",
+              "12",
+              "23",
+              "34"
+            ],
+            "answer": 1,
+            "explanation": "A − Z = 23 − 11 = 12 neutrons.",
+            "whyNot": [
+              "This is the proton count.",
+              "",
+              "This is the combined proton and neutron count.",
+              "Adding A and Z double-counts protons."
+            ],
+            "breakdown": [
+              "Atomic number gives the number of protons: 11.",
+              "Mass number counts protons plus neutrons: 23.",
+              "Subtract proton count from the total: 23 − 11 = 12 neutrons."
+            ],
+            "visual": "A nucleus labeled 23 total nucleons split into a proton block of 11 and a neutron block of 12.",
+            "tutor": "Mass number includes the protons already; adding atomic number would count them twice."
+          },
+          {
+            "prompt": "Two isotopes of an element must have the same number of:",
+            "choices": [
+              "Neutrons",
+              "Total nucleons",
+              "Protons",
+              "All particles"
+            ],
+            "answer": 2,
+            "explanation": "Proton number determines elemental identity.",
+            "whyNot": [
+              "Isotopes differ in neutron number.",
+              "Different neutron numbers produce different mass numbers.",
+              "",
+              "Their neutron counts differ."
+            ],
+            "breakdown": [
+              "The element's identity is defined by its number of protons.",
+              "Isotopes of one element share that identity and differ in neutron count.",
+              "Therefore their proton numbers match even when their mass numbers differ."
+            ],
+            "visual": "Side-by-side carbon-12 and carbon-13 models: both show six protons, but neutron counts are six and seven.",
+            "tutor": "Different mass numbers do not imply different elements. Ask which particle count defines the element."
+          },
+          {
+            "prompt": "Why can the atomic mass printed on the table be non-integer?",
+            "choices": [
+              "It is often an abundance-weighted average of isotopic masses",
+              "Some atoms of the element contain fractions of a proton",
+              "Mass number equals charge",
+              "It represents the number of electrons only"
+            ],
+            "answer": 0,
+            "explanation": "The listed value commonly averages isotope masses according to abundance.",
+            "whyNot": [
+              "",
+              "A nucleus has a whole-number proton count.",
+              "Mass number counts nucleons, not charge.",
+              "Electrons are not the sole determinant."
+            ],
+            "breakdown": [
+              "Distinguish an individual isotope's whole-number mass number from measured isotopic mass.",
+              "A naturally occurring sample can contain several isotopes with different measured masses and abundances.",
+              "The printed standard atomic mass may summarize an abundance-weighted combination, which need not be an integer."
+            ],
+            "visual": "A hypothetical isotope mixture graph: 70% near mass 10 and 30% near mass 11 produces an illustrative average near 10.3.",
+            "tutor": "Fractional average mass does not mean any atom contains part of a proton. An average may lie between values."
+          }
+        ]
+      },
+      {
+        "title": "Moles and conservation of atoms",
+        "objective": "Convert mass to amount of substance and interpret balanced symbolic equations.",
+        "body": [
+          "A mole is a counting unit for particles. Exactly 6.02214076 × 10²³ specified entities make one mole. Molar mass gives the mass per mole, commonly in grams per mole. To find amount in moles, divide measured mass by molar mass: n = m/M. Always specify whether you are counting atoms, molecules or another type of entity.",
+          "A chemical equation models a rearrangement of atoms. Balanced coefficients represent relative amounts of reactants and products and satisfy conservation of each element. Coefficients multiply whole formula units; subscripts specify a substance's composition and should not be changed merely to balance a reaction. In a closed chemical system mass is approximately conserved at the precision of ordinary classroom measurements.",
+          "Symbolic calculations are not operating or laboratory instructions. Work only with paper formulas and hypothetical quantities in this starter lesson. Real chemical handling and lab procedures require qualified supervision, equipment and institutional safety practices."
+        ],
+        "example": "Water has a molar mass of about 18.02 g/mol. A hypothetical 36.04 g sample corresponds to 36.04/18.02 = 2.00 mol of water molecules. The symbolic equation 2H₂ + O₂ → 2H₂O counts four hydrogen atoms and two oxygen atoms on both sides; it is not an instruction to perform the reaction.",
+        "apply": "On paper calculate the moles represented by 9.01 g of hypothetical water and count the oxygen atoms on both sides of the balanced water equation. Do not mix or react substances.",
+        "questions": [
+          {
+            "prompt": "How many moles are represented by 45.05 g of a substance with molar mass 18.02 g/mol?",
+            "choices": [
+              "0.40 mol",
+              "2.50 mol",
+              "27.03 mol",
+              "811.8 mol"
+            ],
+            "answer": 1,
+            "explanation": "Amount equals mass divided by molar mass: 45.05/18.02 = 2.50 mol.",
+            "whyNot": [
+              "This inverts the calculation.",
+              "",
+              "This subtracts quantities with unlike units.",
+              "Multiplication yields incorrect units."
+            ],
+            "breakdown": [
+              "Use the amount-of-substance equation n = m/M.",
+              "Substitute 45.05 g ÷ 18.02 g/mol; grams cancel, leaving moles.",
+              "The quotient is 2.50 mol, consistent with the specified molar mass precision."
+            ],
+            "visual": "Conversion ladder: 45.05 g × (1 mol / 18.02 g) = 2.50 mol; visually cross out g.",
+            "tutor": "Check units: multiplying g by g/mol does not yield mol."
+          },
+          {
+            "prompt": "What does the coefficient 2 before H₂O mean in a symbolic equation?",
+            "choices": [
+              "There are two oxygen atoms in each single molecule",
+              "Each molecule has two extra protons",
+              "Two water molecules (or two moles on the molar scale)",
+              "The molecular composition changes"
+            ],
+            "answer": 2,
+            "explanation": "A coefficient scales the amount of the entire formula; H₂O remains H₂O.",
+            "whyNot": [
+              "The subscript, not coefficient, gives composition within a molecule.",
+              "It does not change nuclei.",
+              "",
+              "A coefficient leaves composition unchanged."
+            ],
+            "breakdown": [
+              "Read H₂O as two hydrogen atoms and one oxygen atom per molecule.",
+              "A leading coefficient multiplies the whole formula rather than changing either subscript.",
+              "Two units contain four hydrogen atoms and two oxygen atoms total; the same relative counting works in moles."
+            ],
+            "visual": "Draw two separate H–O–H symbols. Count H = 4 and O = 2; each symbol remains H₂O.",
+            "tutor": "Coefficients count whole entities. A leading number does not change the subscript of oxygen."
+          },
+          {
+            "prompt": "Which balancing method preserves the identities of substances?",
+            "choices": [
+              "Change only equation coefficients",
+              "Change formula subscripts",
+              "Remove atoms from the model",
+              "Replace atoms with different elements"
+            ],
+            "answer": 0,
+            "explanation": "Coefficients adjust relative amounts while retaining each chemical formula.",
+            "whyNot": [
+              "",
+              "Changing a subscript changes the represented substance.",
+              "Atoms must be accounted for.",
+              "A chemical equation does not change elemental identity."
+            ],
+            "breakdown": [
+              "A chemical formula's subscripts identify each substance's composition.",
+              "An equation balances when the count of each element agrees on both sides.",
+              "Vary coefficients to change the number of formula units while keeping all chemical identities intact."
+            ],
+            "visual": "Paper atom count model: two H₂O formula symbols correspond to four H tokens and two O tokens; only the number of complete symbols changes.",
+            "tutor": "Do not 'fix' a count by changing H₂O to H₂O₂; that changes the represented chemical identity."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "physics",
+    "title": "Physics",
+    "subject": "Science",
+    "grades": [
+      "11",
+      "12"
+    ],
+    "summary": "Study mathematical and conceptual physics from mechanics through energy, electromagnetism and modern topics. The first two units provide starter instruction.",
+    "prerequisites": [
+      "Algebra I and geometry",
+      "Physical science",
+      "Comfort rearranging formulas"
+    ],
+    "units": [
+      {
+        "title": "Kinematics and Newtonian mechanics",
+        "goal": "Represent motion with signed quantities, free-body diagrams and force laws."
+      },
+      {
+        "title": "Energy and conservation",
+        "goal": "Compute kinetic and gravitational potential energy; track transfers."
+      },
+      {
+        "title": "Momentum and impulse",
+        "goal": "Model conservation in isolated systems and analyze collisions with conceptual data."
+      },
+      {
+        "title": "Circular motion and gravitation",
+        "goal": "Explain orbital models, centripetal acceleration and the dependence of gravity on mass and distance."
+      },
+      {
+        "title": "Waves, sound and optics",
+        "goal": "Use wave relationships, reflection, refraction and interference models."
+      },
+      {
+        "title": "Electricity and magnetism",
+        "goal": "Interpret fields, circuit relationships and electromagnetic induction at conceptual and paper-calculation level."
+      },
+      {
+        "title": "Thermodynamics and modern physics",
+        "goal": "Connect energy, temperature, radiation and conceptual atomic physics."
+      },
+      {
+        "title": "Model validation",
+        "goal": "Analyze experimental uncertainty and test physics models against safe data."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi Department of Education — 2026 College- and Career-Readiness Standards for Science",
+        "url": "https://mdek12.org/wp-content/uploads/sites/38/2026/02/2026-MSCCRS-for-Science-Final.pdf"
+      },
+      {
+        "name": "NGSS — High School physical science topics",
+        "url": "https://www.nextgenscience.org/sites/default/files/HSTopic.pdf"
+      },
+      {
+        "name": "NIST — International System of Units",
+        "url": "https://www.nist.gov/si-redefinition/definitions-si-base-units"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "Free-body model and Newton's laws",
+        "objective": "Use net force and mass to solve one-dimensional acceleration and distinguish action-reaction pairs.",
+        "body": [
+          "A free-body diagram identifies an object and the forces acting on that object. The vector sum of forces is the net force. In an inertial frame with constant mass, Newton's second law relates force to acceleration: Fnet = ma. The force unit newton is equivalent to kg·m/s². The net force, not an individual force, determines acceleration; the velocity need not be in the same direction as acceleration.",
+          "Newton's first law describes the zero-net-force case: velocity remains constant in an inertial frame. Newton's third law describes interaction pairs: when object A exerts a force on object B, B exerts an equal-magnitude, opposite-direction force on A. These two forces act on different objects and therefore are not automatically a pair that cancels on a single object's free-body diagram.",
+          "Distinguish real forces from the mathematical result of their combination. In a drawing of a book on a horizontal desk, the desk's normal force and the book's weight can balance vertically, while a separate horizontal net force could still accelerate the book."
+        ],
+        "example": "A hypothetical 4 kg cart has forces +12 N and −4 N along a selected axis. Net force = +8 N, giving acceleration +2 m/s². If the cart starts at 1 m/s in the positive direction and acceleration remains constant for 3 s, its final velocity is 7 m/s.",
+        "apply": "Sketch a free-body diagram on paper for a hypothetical 3 kg object with forces 15 N right and 6 N left. Find net force and acceleration. Identify which object receives the third-law counterpart of each shown force.",
+        "questions": [
+          {
+            "prompt": "For a 3 kg object experiencing +15 N and −6 N horizontally, what is acceleration?",
+            "choices": [
+              "+7 m/s²",
+              "+3 m/s²",
+              "−3 m/s²",
+              "+9 m/s²"
+            ],
+            "answer": 1,
+            "explanation": "Fnet = 9 N, and a = 9/3 = +3 m/s².",
+            "whyNot": [
+              "This value divides the sum of magnitudes.",
+              "",
+              "Net force points positive.",
+              "9 N is the net force, not acceleration."
+            ],
+            "breakdown": [
+              "Sum the signed horizontal forces: +15 N + (−6 N) = +9 N.",
+              "Apply Newton's second law for constant mass: acceleration equals net force divided by mass.",
+              "Divide +9 N by 3 kg to obtain +3 m/s², positive along the chosen axis."
+            ],
+            "visual": "Free-body drawing: 15 N arrow right and 6 N left; reduced net arrow 9 N right. Equation below: a = 9/3.",
+            "tutor": "Use total net force, not the biggest individual force. Then divide by mass."
+          },
+          {
+            "prompt": "Which statement correctly describes a Newton's third-law pair?",
+            "choices": [
+              "Both forces act on the same object",
+              "They vanish if an object accelerates",
+              "They act on different interacting objects",
+              "One is larger when the masses differ"
+            ],
+            "answer": 2,
+            "explanation": "Each object exerts an equal and opposite force on the other; different accelerations can result.",
+            "whyNot": [
+              "Each acts on a different object.",
+              "The interaction pair exists during acceleration.",
+              "",
+              "Force magnitudes are equal, despite masses differing."
+            ],
+            "breakdown": [
+              "Identify two separate interacting objects A and B.",
+              "When A exerts a force on B, B simultaneously exerts a force of equal magnitude and opposite direction on A.",
+              "Since the two arrows belong on different free-body diagrams, they are not a pair that cancels on one object."
+            ],
+            "visual": "Two boxes touching; one arrow on box A points left, one arrow on box B points right. Label equal magnitude and opposite direction.",
+            "tutor": "Balanced forces on one object are not automatically a Newton's third-law pair. Name the receiver of each force."
+          },
+          {
+            "prompt": "If net force is zero, what follows for a constant-mass object in an inertial frame?",
+            "choices": [
+              "Acceleration is zero",
+              "It must be stationary",
+              "Its mass is zero",
+              "It must move at increasing speed"
+            ],
+            "answer": 0,
+            "explanation": "Newton's second law gives zero acceleration; velocity may be zero or nonzero.",
+            "whyNot": [
+              "",
+              "Zero acceleration allows constant nonzero velocity.",
+              "Net force does not determine mass.",
+              "Increasing speed would imply acceleration."
+            ],
+            "breakdown": [
+              "Newton's second law is Fnet = ma in the stated inertial-frame model.",
+              "For a finite constant mass and zero net force, divide zero by mass to get zero acceleration.",
+              "Zero acceleration means velocity is unchanged, which can include either rest or steady nonzero motion."
+            ],
+            "visual": "Two velocity-time graphs both flat: one at v=0 and one at v=5 m/s. Each has slope zero.",
+            "tutor": "If an object is moving, it does not need a force to keep its velocity constant in an ideal net-zero-force model."
+          }
+        ]
+      },
+      {
+        "title": "Conservation of mechanical energy",
+        "objective": "Quantitatively compare kinetic and gravitational potential energy and track losses from the mechanical model.",
+        "body": [
+          "Energy describes a system's capacity to undergo change or do work. In classical mechanics, kinetic energy is KE = ½mv². For an object near Earth's surface over a small height range, gravitational potential energy relative to a chosen reference is PE = mgh, where g ≈ 9.8 m/s². Changing the reference changes the absolute PE value, not the difference used in predictions.",
+          "When only conservative forces exchange these energy forms in an idealized system, total mechanical energy KE + PE stays constant. Friction or drag can transfer mechanical energy to thermal energy and other forms. The mechanical total can decrease even while energy is conserved in a more complete system that includes surroundings. Specify the boundary before declaring energy is lost.",
+          "Speed enters KE quadratically, so doubling speed quadruples kinetic energy for the same mass. The equations describe ideal data and models, not a requirement to perform demonstrations with moving or elevated objects."
+        ],
+        "example": "A 2 kg hypothetical object at height 3 m, initially at rest, has PE = 2 × 9.8 × 3 = 58.8 J. If it reaches reference height with no loss, KE = 58.8 J; speed is √(2 × 58.8/2) ≈ 7.67 m/s.",
+        "apply": "Use a paper table to compare KE for masses 1 kg and 2 kg at speeds 2 m/s and 4 m/s. Describe how mass and speed change KE. Work entirely from hypothetical values.",
+        "questions": [
+          {
+            "prompt": "What is the kinetic energy of a 2 kg object moving at 4 m/s?",
+            "choices": [
+              "4 J",
+              "8 J",
+              "16 J",
+              "32 J"
+            ],
+            "answer": 2,
+            "explanation": "KE = ½ × 2 × 4² = 16 J.",
+            "whyNot": [
+              "This does not square speed.",
+              "This uses 2 × 4 without the correct square and factor.",
+              "",
+              "This omits the one-half factor."
+            ],
+            "breakdown": [
+              "Write the classical kinetic energy equation KE = ½mv².",
+              "Square the speed: (4 m/s)² = 16 m²/s².",
+              "Multiply by half the mass: ½ × 2 kg × 16 m²/s² = 16 J."
+            ],
+            "visual": "Formula block with speed squared highlighted: 0.5 × 2 × 4² → 1 × 16 → 16 J.",
+            "tutor": "Remember both the square of speed and the factor of one-half. Missing either produces another option."
+          },
+          {
+            "prompt": "For the same mass, tripling speed changes kinetic energy by what factor?",
+            "choices": [
+              "3",
+              "6",
+              "1/3",
+              "9"
+            ],
+            "answer": 3,
+            "explanation": "Speed is squared in KE, so multiplying by 3 multiplies KE by 9.",
+            "whyNot": [
+              "This uses a linear relationship.",
+              "This doubles a linear factor.",
+              "KE increases as speed rises.",
+              ""
+            ],
+            "breakdown": [
+              "Hold mass constant in KE = ½mv².",
+              "Replace speed v with 3v, yielding ½m(3v)².",
+              "Squaring gives 9v²; the new KE is nine times the original."
+            ],
+            "visual": "Bar graphic: original speed v, new speed 3v; energy bars 1 unit and 9 units.",
+            "tutor": "The speed factor is squared, not simply multiplied by the original energy."
+          },
+          {
+            "prompt": "A mechanical model loses 6 J because of friction. What accounts for that energy?",
+            "choices": [
+              "The 6 J must have been completely destroyed",
+              "Energy can transfer to thermal and other forms",
+              "Mass necessarily decreases by 6 kg",
+              "The system created energy"
+            ],
+            "answer": 1,
+            "explanation": "Mechanical energy can be transformed or transferred; account for all forms and surroundings.",
+            "whyNot": [
+              "Total energy is conserved in an appropriately closed system.",
+              "",
+              "Mass is measured in kg, not J.",
+              "A decrease in mechanical energy is not creation."
+            ],
+            "breakdown": [
+              "Define the narrow mechanical model as kinetic and potential energy only.",
+              "Friction transfers mechanical energy to thermal energy and potentially other forms or the surroundings.",
+              "A decrease of 6 J in tracked mechanical energy is accounted for by these transfers; a more complete system conserves total energy."
+            ],
+            "visual": "Before/after energy bar: mechanical decreases by 6 J while thermal/other increases by 6 J in an appropriately closed model.",
+            "tutor": "Energy 'lost' from a mechanical category is not necessarily destroyed. Identify what the system model leaves out."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "advanced-chemistry",
+    "title": "Advanced Chemistry",
+    "subject": "Science",
+    "grades": [
+      "11",
+      "12"
+    ],
+    "summary": "Extend core chemistry with reversible systems, energy analysis, quantitative reasoning and evidence. This is not an AP or accredited laboratory course; the remaining units represent planned depth.",
+    "prerequisites": [
+      "Chemistry I",
+      "Algebra II or concurrent study",
+      "Comfort with exponents and logarithms"
+    ],
+    "units": [
+      {
+        "title": "Equilibrium models",
+        "goal": "Distinguish dynamic equilibrium, reaction quotient and equilibrium constant using abstract paper systems."
+      },
+      {
+        "title": "Reaction kinetics",
+        "goal": "Infer rate relationships from provided data and compare explanatory models."
+      },
+      {
+        "title": "Thermodynamic reasoning",
+        "goal": "Interpret enthalpy, entropy and qualitative free-energy relationships on paper."
+      },
+      {
+        "title": "Acid-base and solution equilibria",
+        "goal": "Analyze conceptual acid-base models and mathematical data without unsupervised experimentation."
+      },
+      {
+        "title": "Redox and electrochemistry",
+        "goal": "Track electron transfer conceptually and interpret supplied cell data."
+      },
+      {
+        "title": "Structure and spectroscopy",
+        "goal": "Compare bond geometry and evidence from spectra and material measurements."
+      },
+      {
+        "title": "Analytical methods and uncertainty",
+        "goal": "Use calibration curves, confidence and data evaluation with supplied datasets."
+      },
+      {
+        "title": "Advanced problem synthesis",
+        "goal": "Integrate quantitative evidence, clear units and scientific constraints in a safe portfolio."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi Department of Education — 2026 College- and Career-Readiness Standards for Science",
+        "url": "https://mdek12.org/wp-content/uploads/sites/38/2026/02/2026-MSCCRS-for-Science-Final.pdf"
+      },
+      {
+        "name": "NGSS — High School structure and properties of matter",
+        "url": "https://www.nextgenscience.org/topic-arrangement/hsstructure-and-properties-matter"
+      },
+      {
+        "name": "NIST — Amount of substance",
+        "url": "https://www.nist.gov/pml/owm/si-units-amount-substance"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "Dynamic equilibrium in an abstract model",
+        "objective": "Interpret equal forward/reverse rates and predict the direction of a reversible model from Q and K.",
+        "body": [
+          "In a reversible system, a forward process converts reactants toward products while the reverse process converts products toward reactants. At dynamic equilibrium the two rates are equal, so the macroscopic composition remains constant even though individual events continue. Equal rates do not imply equal reactant and product concentrations. An equilibrium mixture may contain mostly products or mostly reactants.",
+          "For an idealized model A ⇌ B with a common concentration reference, write Q = [B]/[A] as the current relative amount quotient. At a given temperature, K is the equilibrium value of Q. If Q < K, the net change tends toward B; if Q > K, it tends toward A. Q = K indicates no net change in composition. The simple expression is a classroom abstraction; rigorous equilibrium expressions use appropriate activities.",
+          "An intervention that changes composition can move the system away from equilibrium. Temperature can also change the equilibrium constant, whereas a catalyst may affect the time needed to achieve equilibrium without changing K at a given temperature. This lesson uses abstract symbols and hypothetical data, not chemical preparations."
+        ],
+        "example": "Assume K = 4.0 in the model. A = 0.50 and B = 1.0 in the same relative units, so Q = 1.0/0.50 = 2.0. Q < K, therefore the net direction initially favors B. This is not a prediction of how quickly the change occurs.",
+        "apply": "For a paper table with K = 3, compare Q values 1, 3 and 9. State the direction of net change, or no change in composition, and distinguish this from the speed of approach.",
+        "questions": [
+          {
+            "prompt": "If K = 5 and Q = 2 in the A ⇌ B model, what net direction is predicted?",
+            "choices": [
+              "Toward A",
+              "Toward B",
+              "No change because both numbers are positive",
+              "K immediately becomes 2"
+            ],
+            "answer": 1,
+            "explanation": "Q < K means the current model is relatively richer in reactant A and tends toward B.",
+            "whyNot": [
+              "Toward A would increase the mismatch.",
+              "",
+              "Positive values do not imply equality.",
+              "K is fixed for the model at the stated temperature."
+            ],
+            "breakdown": [
+              "Calculate the comparison rather than the difference in chemical identities: Q = 2 and K = 5.",
+              "For the stated A ⇌ B model, Q = relative B/A. Q below K means less B relative to A than at equilibrium.",
+              "The model predicts net conversion toward B until Q approaches K at the stated temperature."
+            ],
+            "visual": "Horizontal quotient scale with a marker at Q=2 left of K=5; arrow toward K labeled net direction toward B.",
+            "tutor": "Q is the present ratio, not the target. Movement toward larger B/A means increasing B in this example."
+          },
+          {
+            "prompt": "What is true at dynamic equilibrium?",
+            "choices": [
+              "All molecules stop changing",
+              "Concentrations of A and B must be equal",
+              "The opposing process rates are equal",
+              "The equilibrium constant always equals 1"
+            ],
+            "answer": 2,
+            "explanation": "Opposing rates match; macroscopic composition stays stable while molecular events continue.",
+            "whyNot": [
+              "Equilibrium is dynamic.",
+              "Composition need not be 1:1.",
+              "",
+              "K may have many possible values."
+            ],
+            "breakdown": [
+              "A reversible system includes both forward and reverse events.",
+              "At dynamic equilibrium these events continue at equal rates.",
+              "Their changes cancel in net composition over time, without requiring equal amounts of A and B."
+            ],
+            "visual": "Opposing arrows between A and B of equal thickness; the A and B containers may have unequal numbers of tokens.",
+            "tutor": "Equal rates do not imply equal amounts. Compare flow arrows, not the number of particles in each box."
+          },
+          {
+            "prompt": "Which conclusion about a catalyst in the reversible classroom model is valid at unchanged temperature?",
+            "choices": [
+              "It can change approach time without changing K",
+              "It always makes all of the products disappear",
+              "It guarantees Q = 0",
+              "It changes the identities of all atoms"
+            ],
+            "answer": 0,
+            "explanation": "A catalyst can speed attainment of equilibrium without changing the equilibrium constant.",
+            "whyNot": [
+              "",
+              "A catalyst does not require the equilibrium amount of B to vanish.",
+              "Q depends on composition.",
+              "Chemical transformations do not alter elemental identities."
+            ],
+            "breakdown": [
+              "K describes the equilibrium composition of the model at the specified temperature.",
+              "The catalyst alters the kinetic pathway, affecting how quickly opposing changes approach balance.",
+              "At unchanged temperature, the equilibrium ratio K is unchanged even if equilibrium is reached sooner."
+            ],
+            "visual": "Two conceptual time curves approach the same horizontal equilibrium line; the catalyzed curve reaches the line sooner.",
+            "tutor": "Rate and equilibrium composition are different concepts. A faster approach does not move the target equilibrium line."
+          }
+        ]
+      },
+      {
+        "title": "Reading kinetics tables",
+        "objective": "Infer a simple rate law from hypothetical initial-rate comparisons and distinguish rate from equilibrium.",
+        "body": [
+          "Kinetics asks how fast transformations occur. For a paper model with abstract quantities A and B, an empirical rate law can be written r = k[A]^m[B]^n. The exponents m and n are inferred from measurements and need not match coefficients of an overall symbolic equation. Hold other conditions fixed when comparing two trials. A doubled concentration and doubled rate suggest first-order dependence on that quantity in the model; doubled concentration with quadrupled rate suggests a second-order relation.",
+          "Rate units depend on how rate is expressed, and the units of k depend on the overall order. In a typical hypothetical concentration model, r has units of concentration per time. Comparing ratios of initial rates avoids assuming unavailable numerical values of k. When the data are noisy, check repeated trials, measurement uncertainty and whether a simple power model fits the range observed.",
+          "A high rate does not demonstrate that an equilibrium favors products. Kinetics describes the time course, while thermodynamics and equilibrium describe composition or energetic constraints. The following comparisons use only invented numerical data, no substances, mixing instructions or real experimental conditions."
+        ],
+        "example": "Hypothetical trials: A = 1, B = 1 gives r = 2; A = 2, B = 1 gives r = 4; A = 1, B = 2 gives r = 8. Holding B fixed, doubling A doubles rate, so m = 1. Holding A fixed, doubling B quadruples rate, so n = 2. The empirical proportionality is r ∝ A·B².",
+        "apply": "From the paper table, predict the relative rate when A = 2 and B = 2 compared with A = 1 and B = 1. Explain what additional repeated measurements would improve confidence in the inferred model.",
+        "questions": [
+          {
+            "prompt": "Using r ∝ A·B², doubling both A and B gives what rate factor?",
+            "choices": [
+              "2",
+              "4",
+              "6",
+              "8"
+            ],
+            "answer": 3,
+            "explanation": "The A factor is 2 and the B² factor is 4; together 2 × 4 = 8.",
+            "whyNot": [
+              "This counts only A.",
+              "This counts only B².",
+              "Factors multiply rather than add.",
+              ""
+            ],
+            "breakdown": [
+              "Write the abstract proportionality r ∝ A·B².",
+              "Doubling A produces factor 2; doubling B produces factor 2² = 4.",
+              "Both changes multiply: 2 × 4 = 8 times the original rate."
+            ],
+            "visual": "Factor diagram: A: ×2; B²: ×4; merge into rate: ×8. Numbers are abstract, not reaction instructions.",
+            "tutor": "Do not add the two factors. The model is a product, so combine by multiplication."
+          },
+          {
+            "prompt": "Why compare trials where one variable stays constant?",
+            "choices": [
+              "To remove the need for units",
+              "To isolate how the changing variable affects the observed rate",
+              "To guarantee that the resulting rate model is perfectly accurate",
+              "To force equilibrium constants to equal 1"
+            ],
+            "answer": 1,
+            "explanation": "Holding other variables constant helps isolate the relationship under study.",
+            "whyNot": [
+              "Units still matter.",
+              "",
+              "Measurement uncertainty and model limits remain.",
+              "Rate comparisons do not determine that equilibrium value."
+            ],
+            "breakdown": [
+              "Rate may depend on several variables at once.",
+              "Holding one variable fixed makes its contribution constant across the two comparisons.",
+              "Any observed change can then inform the relation with the variable being changed, within the model's other limitations."
+            ],
+            "visual": "Two hypothetical rows: A changes 1→2; B stays 1→1; compare corresponding rate values. Only one highlighted input changes.",
+            "tutor": "If both A and B vary together, a rate difference cannot be attributed to one uniquely from that comparison alone."
+          },
+          {
+            "prompt": "Which conclusion can be inferred from initial-rate data alone?",
+            "choices": [
+              "The exact equilibrium composition of every system",
+              "The identity of every molecular step",
+              "An empirical rate relationship over the sampled range",
+              "That all reactions have the same units of k"
+            ],
+            "answer": 2,
+            "explanation": "The data support a rate model over the observed range; further evidence is needed for broader claims.",
+            "whyNot": [
+              "Equilibrium is a different question.",
+              "Several mechanisms may fit the same empirical law.",
+              "",
+              "Units of k vary with overall reaction order."
+            ],
+            "breakdown": [
+              "Initial-rate measurements describe change near the beginning of each sampled trial.",
+              "Comparisons can support an empirical rate dependence over the tested range.",
+              "Different mechanisms may fit the same data, and equilibrium or behavior outside that range requires additional evidence."
+            ],
+            "visual": "Scatterplot of hypothetical sampled rates with a fitted curve only over the measured interval; dashed line beyond the interval labeled unverified.",
+            "tutor": "A fitting formula is not automatic proof of a molecular mechanism or universal behavior outside the data."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "advanced-science-research",
+    "title": "Advanced Science & Research",
+    "subject": "Science",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "summary": "An evidence-driven research pathway across science fields, with an authentic data-analysis starter portfolio rather than a credit or certification claim.",
+    "prerequisites": [
+      "At least one high-school science course",
+      "Algebra and graph reading",
+      "Basic source evaluation"
+    ],
+    "units": [
+      {
+        "title": "Research questions and controlled comparisons",
+        "goal": "Formulate measurable questions and identify confounders, comparison groups and ethical limits."
+      },
+      {
+        "title": "Data quality and inference",
+        "goal": "Compare samples, variation, sample limitations, and correlation versus causation."
+      },
+      {
+        "title": "Scientific literature",
+        "goal": "Differentiate empirical reports, reviews, primary data and interpretations; cite responsibly."
+      },
+      {
+        "title": "Model development",
+        "goal": "Specify system boundaries, testable predictions, uncertainty and model limitations."
+      },
+      {
+        "title": "Engineering design",
+        "goal": "Compare solutions under criteria, constraints, reliability, cost and accessibility."
+      },
+      {
+        "title": "Communicating science",
+        "goal": "Construct evidence-based arguments, graphics, reports and reproducible methods."
+      },
+      {
+        "title": "Research ethics",
+        "goal": "Protect privacy, avoid risky experiments, attribute sources and report null findings."
+      },
+      {
+        "title": "Capstone project",
+        "goal": "Complete a safe observational or public-data project with transparent documentation and peer feedback."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi Department of Education — 2026 College- and Career-Readiness Standards for Science",
+        "url": "https://mdek12.org/wp-content/uploads/sites/38/2026/02/2026-MSCCRS-for-Science-Final.pdf"
+      },
+      {
+        "name": "Next Generation Science Standards — High School topic arrangements",
+        "url": "https://www.nextgenscience.org/overview-topics"
+      },
+      {
+        "name": "NGSS — High School engineering design",
+        "url": "https://www.nextgenscience.org/search-standards?keys=&page=7&tid%5B0%5D=107"
+      },
+      {
+        "name": "NIST — International System of Units",
+        "url": "https://www.nist.gov/si-redefinition/definitions-si-base-units"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "Designing an informative comparison",
+        "objective": "Turn broad interests into testable questions and identify competing explanations.",
+        "body": [
+          "An investigable question specifies a variable to compare, an outcome that can be measured, a population or system, and a time frame. A hypothesis is a plausible, testable prediction that can be revised if evidence does not support it. A controlled comparison tries to keep important alternative influences similar while varying the factor of interest. The independent variable is the comparison factor; the dependent variable is the measured outcome.",
+          "Confounding occurs when another factor varies with the comparison factor and may influence the result. Random assignment, comparable conditions, repeated measures and a clear record of design can strengthen inference. In observational work, changes may be associated without proving one caused the other. Ethical and practical constraints determine what can be studied; never perform research involving hazardous materials, animals, people or sensitive data without appropriate review and approval.",
+          "A useful research plan explains how measurements will be taken, what outcome patterns would support or challenge the prediction, and what limitations remain. A result that fails to support the hypothesis is still informative if the process is documented honestly."
+        ],
+        "example": "A fictional dataset compares two groups of paper rectangles sorted by width, measuring area with the same ruler. If lengths also differ systematically between groups, length confounds the proposed width-area comparison. Use the same length in both groups to test width specifically.",
+        "apply": "Design a hypothetical comparison using paper rectangles of equal length and different widths. State the question, prediction, independent and dependent variables, one controlled factor, and one measurement limit. Do not collect personal information.",
+        "questions": [
+          {
+            "prompt": "In a controlled comparison of rectangle width and area at equal length, the dependent variable is:",
+            "choices": [
+              "The ruler",
+              "The measured area",
+              "The deliberately varied width",
+              "The fixed length"
+            ],
+            "answer": 1,
+            "explanation": "The dependent variable is the quantity measured as the outcome.",
+            "whyNot": [
+              "The ruler is a measurement tool.",
+              "",
+              "Width is the comparison factor.",
+              "Length is controlled."
+            ],
+            "breakdown": [
+              "A dependent variable is the measured outcome.",
+              "The experiment varies width while keeping length the same.",
+              "Area is calculated or measured as the resulting quantity, so it is the dependent variable."
+            ],
+            "visual": "Flow diagram: width (changed) → measured area; length shown as a fixed input.",
+            "tutor": "Do not confuse the variable you choose to change with what you observe afterward."
+          },
+          {
+            "prompt": "Which design change addresses a possible length confounder in this comparison?",
+            "choices": [
+              "Use different lengths for only the wide group",
+              "Hide inconvenient results",
+              "Keep length the same across groups",
+              "Remove measurement units"
+            ],
+            "answer": 2,
+            "explanation": "Holding length constant makes width a clearer comparison factor.",
+            "whyNot": [
+              "That introduces the confounder.",
+              "Selective reporting biases evidence.",
+              "",
+              "Units support interpretation."
+            ],
+            "breakdown": [
+              "Area depends on both a rectangle's length and width.",
+              "If groups differ in length as well as width, a change in area may reflect either factor.",
+              "Hold length fixed while changing width so the comparison better isolates width's influence."
+            ],
+            "visual": "Two paper rectangles of equal height (length) but different widths; highlight the shared length and varied width.",
+            "tutor": "Changing both dimensions at once confounds the comparison. Which dimension should remain constant?"
+          },
+          {
+            "prompt": "What should a researcher do if data do not support the prediction?",
+            "choices": [
+              "Document the result, limitations and a possible revised explanation",
+              "Alter the recorded values so that they match the original prediction",
+              "Discard all evidence without review",
+              "Claim the theory is universally proven"
+            ],
+            "answer": 0,
+            "explanation": "Honest reporting and revision are central to evidence-based inquiry.",
+            "whyNot": [
+              "",
+              "Altering data is misrepresentation.",
+              "Unexpected evidence deserves analysis.",
+              "A contrary result does not prove the prediction."
+            ],
+            "breakdown": [
+              "Compare observed evidence with the predicted result without changing the observations.",
+              "Record what actually happened, including uncertainty and design limitations.",
+              "Use the unexpected result to revise the hypothesis or plan further testing; report it transparently."
+            ],
+            "visual": "Three-step inquiry loop: prediction → observed data → evaluate/revise → further testing. Unexpected data remain in the record.",
+            "tutor": "A prediction is testable precisely because it can be unsupported. Honest negative results are useful."
+          }
+        ]
+      },
+      {
+        "title": "Interpreting sample data responsibly",
+        "objective": "Compare averages and spread and distinguish association from evidence of causation.",
+        "body": [
+          "A mean summarizes a set of numerical values by adding them and dividing by the count. Spread matters as well: a range is the maximum minus minimum. Two groups can have equal means but very different variability. Graphs, sample size, measurement precision and distributions provide context that one summary number cannot capture.",
+          "Correlation describes how values of two variables are associated. An observed association may arise from a causal relation, a shared cause, selection bias or chance. Establishing causation generally calls for additional evidence and suitable study design; an observational chart alone cannot prove a causal mechanism.",
+          "Research conclusions should be proportional to the evidence. Explain what population was sampled, describe uncertainty, distinguish exploratory patterns from confirmed findings, and identify specific additional data or replication that would make the conclusion more convincing."
+        ],
+        "example": "For fictional measurements 4, 6, 8, the mean is 18/3 = 6 and range is 8 − 4 = 4. For 5, 6, 7, the mean is also 6 but range is 2. Equal means do not imply identical datasets.",
+        "apply": "Draw two dot plots for the example datasets. Write a claim, evidence, and limitation. Then describe why a small sample is not sufficient to generalize to every population.",
+        "questions": [
+          {
+            "prompt": "Which set has a mean of 6 and range of 2?",
+            "choices": [
+              "4, 6, 8",
+              "5, 6, 7",
+              "2, 6, 10",
+              "6, 6, 6"
+            ],
+            "answer": 1,
+            "explanation": "The values sum to 18 and have range 7 − 5 = 2.",
+            "whyNot": [
+              "Range is 4.",
+              "",
+              "Range is 8.",
+              "Range is 0."
+            ],
+            "breakdown": [
+              "For each candidate, calculate mean by adding three values and dividing by three.",
+              "Then calculate range as largest value minus smallest value; both conditions must hold.",
+              "For 5, 6, 7, mean = 18/3 = 6 and range = 7 − 5 = 2."
+            ],
+            "visual": "Number-line dots at 5, 6 and 7, midpoint 6 and bracket width 2. Compare dots at 4,6,8, which have range 4.",
+            "tutor": "An equal mean is not enough; check spread independently."
+          },
+          {
+            "prompt": "Two variables rise together in an observational dataset. What is the strongest immediate conclusion?",
+            "choices": [
+              "One necessarily causes the other",
+              "They are completely unrelated",
+              "They show an observed positive association",
+              "Every sample will reproduce this exactly"
+            ],
+            "answer": 2,
+            "explanation": "The observation supports an association in the sample, not a causal conclusion.",
+            "whyNot": [
+              "Other explanations may exist.",
+              "The observed pattern is an association.",
+              "",
+              "Sampling variation and context may affect future results."
+            ],
+            "breakdown": [
+              "The dataset records an observed pattern: as one variable increases, the other tends to increase.",
+              "That is a positive association in the observed sample.",
+              "Causal claims would require further evidence because a shared cause, bias or chance might explain the association."
+            ],
+            "visual": "Scatterplot with points trending upward from lower left to upper right; label 'association' rather than a causal arrow.",
+            "tutor": "A graph's upward trend alone does not show which variable causes the other, or whether either does."
+          },
+          {
+            "prompt": "Which evidence presentation best supports a limited scientific claim?",
+            "choices": [
+              "Only a selected favorable data point",
+              "A large heading saying 'proven'",
+              "Averages without labels, units or any mention of sample size",
+              "Data distribution, sample size, units and a stated limitation"
+            ],
+            "answer": 3,
+            "explanation": "The complete context allows readers to judge evidence and limitations.",
+            "whyNot": [
+              "Selective points may mislead.",
+              "Confidence language is not evidence.",
+              "Without labels and sample context the result is hard to evaluate.",
+              ""
+            ],
+            "breakdown": [
+              "A claim needs enough evidence for a reader to evaluate what happened.",
+              "A distribution, units and sample size show spread, scale and quantity of observations rather than a selected result.",
+              "A stated limitation explains what the evidence cannot support, making the claim proportionate."
+            ],
+            "visual": "Example data display: labeled axis with units, all sample points, n label and note about sampling limitation.",
+            "tutor": "Averages alone can hide variability. Ask what information lets another reader judge reliability."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "astronomy",
+    "title": "Astronomy",
+    "subject": "Science",
+    "grades": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "summary": "Explore cosmic scale, observations, the solar system, stars, galaxies and scientific evidence. Starter lessons address distance and exoplanet detection.",
+    "prerequisites": [
+      "Middle-school earth and space science",
+      "Scientific notation and graph reading"
+    ],
+    "units": [
+      {
+        "title": "Cosmic scale and light",
+        "goal": "Distinguish distance and time and use light-travel models."
+      },
+      {
+        "title": "Observing exoplanets",
+        "goal": "Interpret basic transit light curves and uncertainty."
+      },
+      {
+        "title": "Solar system and orbits",
+        "goal": "Model gravity, planetary motion and Earth–Moon–Sun relationships."
+      },
+      {
+        "title": "Stars and stellar life cycles",
+        "goal": "Interpret stellar properties using evidence and broad classification."
+      },
+      {
+        "title": "Galaxies and cosmology",
+        "goal": "Explain observational evidence for galaxy diversity and cosmic expansion."
+      },
+      {
+        "title": "Telescopes and spectra",
+        "goal": "Compare observation wavelengths, resolution and evidence about celestial materials."
+      },
+      {
+        "title": "Astrobiology and planetary environments",
+        "goal": "Evaluate habitability evidence without confusing possibility and detection."
+      },
+      {
+        "title": "Astronomy data capstone",
+        "goal": "Analyze a publicly available astronomical dataset and communicate uncertainty safely."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi Department of Education — 2026 College- and Career-Readiness Standards for Science",
+        "url": "https://mdek12.org/wp-content/uploads/sites/38/2026/02/2026-MSCCRS-for-Science-Final.pdf"
+      },
+      {
+        "name": "NASA Science — Universe",
+        "url": "https://science.nasa.gov/universe/"
+      },
+      {
+        "name": "NASA Science — Exoplanet transits",
+        "url": "https://science.nasa.gov/exoplanets/whats-a-transit/"
+      },
+      {
+        "name": "Next Generation Science Standards — High School topic arrangements",
+        "url": "https://www.nextgenscience.org/overview-topics"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "Looking into the past with light",
+        "objective": "Use light-travel time to distinguish astronomical distance from time.",
+        "body": [
+          "Light travels at a finite speed: exactly 299,792,458 meters per second in vacuum. A light-year is the distance light travels in one year, about 9.46 trillion kilometers. It is a length unit, not a unit of time. Astronomers use light-travel relationships because everyday units become unwieldy across stars and galaxies.",
+          "Observing an object means receiving light emitted or reflected earlier. If a nearby star is four light-years away, light from it takes about four years to reach us; we see the star as it was then. For extremely distant galaxies the expansion of space requires more careful cosmological distance definitions, so the simple distance/speed calculation is most suitable for the nearby classroom model.",
+          "Astronomical instruments collect different wavelengths of light; different wavelengths reveal different information about temperature, motion and materials. Never look directly at the Sun or use binoculars, cameras or telescopes to view it without appropriate official eye-safety equipment and trained supervision. Use publicly available images instead."
+        ],
+        "example": "In a nearby-space idealization, a star 12 light-years away is seen by emitted light that traveled for approximately 12 years. At c ≈ 300,000 km/s, light travels about 600,000 km in 2 seconds.",
+        "apply": "Make a paper scale drawing where 1 centimeter represents 1 light-year. Plot fictional stars at 2, 5 and 9 light-years. Write the corresponding approximate light-travel times; no outdoor or solar observation is needed.",
+        "questions": [
+          {
+            "prompt": "A light-year is a unit of:",
+            "choices": [
+              "Time",
+              "Brightness",
+              "Distance",
+              "Mass"
+            ],
+            "answer": 2,
+            "explanation": "It measures the distance light travels through vacuum in one year.",
+            "whyNot": [
+              "The name contains year, but the quantity is length.",
+              "Brightness is measured differently.",
+              "",
+              "Mass is unrelated to the unit definition."
+            ],
+            "breakdown": [
+              "Light moves at a finite speed, so distance equals speed multiplied by time in the simple model.",
+              "A year is the chosen travel duration, but multiplying by light speed gives a length.",
+              "Thus a light-year names the amount of distance traveled, not elapsed time alone."
+            ],
+            "visual": "Unit cancellation diagram: km/s × number of seconds in a year = km. Label the endpoint one light-year away.",
+            "tutor": "The word 'year' is part of how distance is defined. Look at the final units after multiplying."
+          },
+          {
+            "prompt": "In a nearby-space model, a star 8 light-years away is observed as it was approximately:",
+            "choices": [
+              "8 minutes earlier",
+              "8 years earlier",
+              "At exactly the present instant",
+              "800 years earlier"
+            ],
+            "answer": 1,
+            "explanation": "Its light takes approximately eight years to reach us.",
+            "whyNot": [
+              "The distance uses light-years, not light-minutes.",
+              "",
+              "Light has finite travel time.",
+              "The given distance corresponds to about eight years."
+            ],
+            "breakdown": [
+              "A light-year represents the distance light travels in a year in vacuum.",
+              "For a nearby-space idealization, eight light-years correspond to a light journey of about eight years.",
+              "The received image therefore records the source as it was about eight years earlier."
+            ],
+            "visual": "Timeline with light emitted at year −8 and received today at year 0, connected by an 8-light-year path.",
+            "tutor": "Finite light speed means a distant image is not instantaneous. Convert the stated distance using the light-year definition."
+          },
+          {
+            "prompt": "Which activity is safe for the introductory astronomy lesson?",
+            "choices": [
+              "Analyze published NASA images and data",
+              "Look directly at the Sun through ordinary binoculars",
+              "Point a telescope at the Sun without specialized supervision",
+              "Test eyesight by staring at the Sun"
+            ],
+            "answer": 0,
+            "explanation": "Published data allow meaningful study without hazardous eye exposure.",
+            "whyNot": [
+              "",
+              "Ordinary binoculars do not provide safe solar protection.",
+              "Unsafe solar viewing can cause severe injury.",
+              "Direct solar viewing damages eyes."
+            ],
+            "breakdown": [
+              "The lesson can study astronomical evidence without looking directly at objects.",
+              "Published NASA images and datasets provide safe observational material.",
+              "Direct solar viewing or ordinary optical instruments pointed at the Sun can cause serious eye injury; use published data for this exercise."
+            ],
+            "visual": "Illustration of laptop displaying a NASA observation next to a warning symbol over direct solar viewing.",
+            "tutor": "Ordinary binoculars or telescopes do not make solar viewing safe. Choose data analysis, not a field observation."
+          }
+        ]
+      },
+      {
+        "title": "What a transit light curve tells us",
+        "objective": "Recognize recurring brightness dips and estimate the relative size of an exoplanet in a simplified model.",
+        "body": [
+          "Many planets are too faint to see directly beside their stars. When the orbit is oriented so a planet passes between a star and our viewpoint, the planet may block a small fraction of the star's light. A light curve plots measured brightness over time. A recurring small dip can provide evidence of a candidate transiting object; it is not alone definitive proof of a planet.",
+          "In a simplified model of a uniformly bright stellar disk and a fully transiting opaque planet, the fractional brightness depth is approximately the ratio of blocked area to stellar disk area: depth ≈ (planet radius/star radius)². A 1% dip corresponds to a radius ratio of √0.01 = 0.10 under these assumptions. Stellar brightness variation, background objects, geometry and instrumental noise can complicate the inference.",
+          "The time between recurring dips can suggest the orbital period in the simplest stable case. Researchers use additional measurements and models to test alternatives. The starter activity uses fictional brightness values and NASA data resources, not direct optical observations."
+        ],
+        "example": "A hypothetical light curve has baseline brightness 1.000, minimum 0.990 and return to baseline. Its fractional depth = 1.000 − 0.990 = 0.010, or 1%. In the simplified model, radius ratio ≈ 0.10. Dips on days 2, 7 and 12 suggest a period of 5 days.",
+        "apply": "Graph brightness values at days 0–6: 1.000, 1.000, 0.990, 1.000, 1.000, 0.990, 1.000. Mark dips and estimate a candidate period, then name a confirmation limitation.",
+        "questions": [
+          {
+            "prompt": "In the stated model, a dip depth of 0.04 suggests a radius ratio near:",
+            "choices": [
+              "0.04",
+              "0.20",
+              "0.40",
+              "4.0"
+            ],
+            "answer": 1,
+            "explanation": "The radius ratio is approximately √0.04 = 0.20.",
+            "whyNot": [
+              "This is depth, not radius ratio.",
+              "",
+              "This squared is 0.16, not 0.04.",
+              "This confuses fraction and percentage."
+            ],
+            "breakdown": [
+              "Use the stated idealized transit model depth ≈ (planet radius/star radius)².",
+              "A depth of 0.04 is the square of the radius ratio.",
+              "Take the square root: √0.04 = 0.20, or one-fifth of stellar radius under the assumptions."
+            ],
+            "visual": "Two disks: star radius 1 and planet radius 0.2; blocked-area fraction (0.2)² = 0.04.",
+            "tutor": "Area varies with squared radius, so the brightness fraction is not directly the radius fraction."
+          },
+          {
+            "prompt": "Dips recur on days 3, 11 and 19. Which candidate period is suggested?",
+            "choices": [
+              "3 days",
+              "11 days",
+              "8 days",
+              "19 days"
+            ],
+            "answer": 2,
+            "explanation": "Each interval is 8 days: 11−3 = 8 and 19−11 = 8.",
+            "whyNot": [
+              "The first date is not the interval.",
+              "This is a calendar value, not recurring interval.",
+              "",
+              "The last date does not give the interval."
+            ],
+            "breakdown": [
+              "A period is a time interval between corresponding repeating events.",
+              "Compute the intervals: 11−3 = 8 days and 19−11 = 8 days.",
+              "The equal spacing suggests an 8-day candidate period, subject to confirmation."
+            ],
+            "visual": "Timeline markers at days 3,11,19 with two brackets each labeled 8 days.",
+            "tutor": "Do not select the date of a single dip. Compare consecutive times instead."
+          },
+          {
+            "prompt": "Why seek independent evidence for a transit candidate?",
+            "choices": [
+              "Other effects can create brightness dips",
+              "A light curve has no numerical information",
+              "The planet's mass is measured exactly by a single dip",
+              "A transit proves all orbital orientations identical"
+            ],
+            "answer": 0,
+            "explanation": "Stellar activity, other objects and instrument effects can mimic or alter a dip.",
+            "whyNot": [
+              "",
+              "A light curve contains numerical brightness observations.",
+              "Dip depth alone does not measure exact mass.",
+              "Transits depend on viewing geometry."
+            ],
+            "breakdown": [
+              "A transit candidate is recognized from a measured dip in brightness.",
+              "Other sources, such as stellar variability, background objects or instrument effects, can also produce or alter dips.",
+              "Independent observations help rule out alternatives and increase confidence that the dip has the proposed cause."
+            ],
+            "visual": "One fictional light curve feeds two hypothesis boxes: planet transit or alternative brightness effect; additional evidence differentiates.",
+            "tutor": "A pattern can support a hypothesis without uniquely proving it. What else might explain the same pattern?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "earth-environmental-science",
+    "title": "Earth & Environmental Science",
+    "subject": "Science",
+    "grades": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "summary": "Connect geologic, water, atmospheric and biological systems to human decisions. Starter lessons focus on watershed balance and climate evidence.",
+    "prerequisites": [
+      "Middle-school earth and life science",
+      "Measurement and graphing"
+    ],
+    "units": [
+      {
+        "title": "Water systems and watersheds",
+        "goal": "Track storage, transfers, runoff, infiltration and simple water budgets."
+      },
+      {
+        "title": "Weather and climate evidence",
+        "goal": "Distinguish short-term atmospheric conditions from long-term patterns and evaluate time series."
+      },
+      {
+        "title": "Earth materials and plate tectonics",
+        "goal": "Explain rock processes, geologic time and evidence of Earth structure."
+      },
+      {
+        "title": "Atmosphere, ocean and energy",
+        "goal": "Model solar energy, circulation and interactions among Earth systems."
+      },
+      {
+        "title": "Ecosystems and resources",
+        "goal": "Analyze biodiversity, ecosystem services, energy and material use."
+      },
+      {
+        "title": "Human impacts and environmental quality",
+        "goal": "Assess pollution, land use, climate influences and trade-offs using sourced evidence."
+      },
+      {
+        "title": "Hazards and resilience",
+        "goal": "Interpret official hazard information and evaluate community preparedness at a conceptual level."
+      },
+      {
+        "title": "Environmental evidence capstone",
+        "goal": "Develop a safe public-data investigation and communicate evidence-supported solutions."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi Department of Education — 2026 College- and Career-Readiness Standards for Science",
+        "url": "https://mdek12.org/wp-content/uploads/sites/38/2026/02/2026-MSCCRS-for-Science-Final.pdf"
+      },
+      {
+        "name": "NGSS — High School Earth's Systems",
+        "url": "https://www.nextgenscience.org/topic-arrangement/hsearths-systems"
+      },
+      {
+        "name": "USGS Water Science School — Water cycle",
+        "url": "https://www.usgs.gov/water-science-school/water-cycle"
+      },
+      {
+        "name": "NOAA Education — Water cycle",
+        "url": "https://www.noaa.gov/education/resource-collections/freshwater/water-cycle"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "Watersheds and water budgets",
+        "objective": "Model water movement and compare inputs, outputs and changes in storage.",
+        "body": [
+          "A watershed is an area draining toward a common outlet, such as a river or lake. Water moves among atmosphere, soil, groundwater, surface water and living organisms. The Sun provides energy for evaporation, while gravity helps drive precipitation, runoff and groundwater flow. Infiltration transfers surface water into soil; transpiration returns water from plants to the atmosphere.",
+          "To account for a defined watershed and time interval, identify inputs such as precipitation, outputs such as streamflow and evapotranspiration, and changes in stored water. A simplified budget is change in storage = inputs − outputs. For meaningful comparison, use consistent units and the same area and time interval. In more complete models, groundwater crossing boundaries, withdrawals, return flows and measurement uncertainty may also matter.",
+          "Changes in land surface and soil conditions can affect how much water runs off or infiltrates. Paved surfaces often reduce infiltration compared with permeable soils, while rainfall intensity, soil saturation and slope change the response. A single observation cannot isolate every factor; use evidence from repeated and comparable conditions."
+        ],
+        "example": "A hypothetical watershed receives 100 mm equivalent water depth during a period, with 35 mm leaving as streamflow and 40 mm as evapotranspiration. In a simplified closed-side budget, storage change = 100 − 35 − 40 = +25 mm.",
+        "apply": "Create a paper budget for a fictional 80 mm precipitation period with 20 mm runoff and 50 mm evapotranspiration. Calculate storage change and list one missing transfer that could matter in a real watershed.",
+        "questions": [
+          {
+            "prompt": "A watershed receives 80 mm and outputs 20 mm runoff plus 50 mm evapotranspiration. Simplified storage change is:",
+            "choices": [
+              "−10 mm",
+              "+10 mm",
+              "+70 mm",
+              "+150 mm"
+            ],
+            "answer": 1,
+            "explanation": "80 − 20 − 50 = +10 mm.",
+            "whyNot": [
+              "Input exceeds identified outputs.",
+              "",
+              "70 mm is identified outputs, not storage change.",
+              "This adds all quantities without sign."
+            ],
+            "breakdown": [
+              "Use the simplified budget: storage change = inputs − outputs.",
+              "Add the two identified outputs: 20 + 50 = 70 mm.",
+              "Subtract 70 mm from the 80 mm input: +10 mm storage change for the specified interval."
+            ],
+            "visual": "Boundary box with incoming 80 mm precipitation arrow, outgoing 20 and 50 mm arrows and a +10 mm storage label.",
+            "tutor": "Runoff and evapotranspiration leave the system. Subtract both rather than adding them to the storage."
+          },
+          {
+            "prompt": "Water moving from the ground surface into soil is called:",
+            "choices": [
+              "Precipitation",
+              "Transpiration",
+              "Infiltration",
+              "Condensation"
+            ],
+            "answer": 2,
+            "explanation": "Infiltration is water entering soil from the surface.",
+            "whyNot": [
+              "Precipitation falls from the atmosphere.",
+              "Transpiration releases water vapor from plants.",
+              "",
+              "Condensation changes vapor into liquid."
+            ],
+            "breakdown": [
+              "Identify the starting location: water is on the ground surface.",
+              "Identify the destination: water enters soil.",
+              "This surface-to-soil transfer is infiltration, distinct from atmospheric falling or vapor transfers."
+            ],
+            "visual": "Ground cross-section with surface water and downward arrows into soil labeled infiltration; an upward vapor arrow is separate.",
+            "tutor": "Focus on direction and reservoirs: downward into soil, not from clouds or from leaves."
+          },
+          {
+            "prompt": "Why specify a watershed boundary before calculating a water budget?",
+            "choices": [
+              "So inputs, outputs and storage refer to the same system",
+              "To ensure precipitation becomes zero",
+              "Because groundwater never moves across boundaries",
+              "To avoid using units"
+            ],
+            "answer": 0,
+            "explanation": "A consistent system boundary lets the budget account for relevant transfers.",
+            "whyNot": [
+              "",
+              "Precipitation can enter the watershed.",
+              "Groundwater transfers can matter in real budgets.",
+              "Units and interval remain essential."
+            ],
+            "breakdown": [
+              "Choose the system whose stored water is being accounted for, such as a watershed.",
+              "Only count inputs, outputs and storage changes over the same area and time interval, including relevant boundary-crossing transfers.",
+              "With consistent boundaries and units, the budget is a meaningful conservation account."
+            ],
+            "visual": "Draw a watershed outline; arrows entering and leaving cross the same dashed boundary, while storage is pictured inside.",
+            "tutor": "A rainfall value from one watershed and streamflow from another do not represent the same budget."
+          }
+        ]
+      },
+      {
+        "title": "Weather, climate and evidence over time",
+        "objective": "Distinguish the categories and use appropriately scaled observations.",
+        "body": [
+          "Weather describes atmospheric conditions over short periods: temperature, precipitation, cloud cover, wind and other measurements. Climate describes statistical patterns over extended periods in a region or globally, such as typical values, variability and extremes. Climate evidence requires long records and appropriate comparisons; one unusual day can be consistent with many different climate patterns.",
+          "Graphs of annual and monthly measurements can show both variability and long-term tendencies. A moving average can help reveal a longer pattern by smoothing short fluctuations, although it does not remove uncertainty or establish causation by itself. Weather station changes, coverage of observations, instrument differences and data gaps are important when interpreting records.",
+          "Earth's climate is a coupled system involving atmosphere, water, ice, land, living organisms and energy transfers. Scientific explanations evaluate mechanisms and multiple lines of evidence. When making local decisions, use appropriate official weather and hazard information, not predictions from a classroom exercise."
+        ],
+        "example": "A fictional series of annual anomalies relative to a chosen baseline is −1, 0, +2, +1, +3 in a common unit. Its five-value mean is 1. A single negative anomaly does not rule out a higher mean over that sample, but a five-value toy sequence is too short to support a robust climate conclusion.",
+        "apply": "Plot the fictional anomaly values against years 1–5. Draw a line for the mean, identify variation around it, and explain why a longer record, geographic context and source metadata are needed.",
+        "questions": [
+          {
+            "prompt": "Which example is primarily a climate question?",
+            "choices": [
+              "Did more than an inch of rain fall in our town yesterday afternoon?",
+              "Will it be windy at 3 p.m.?",
+              "How have typical seasonal temperatures changed across many decades?",
+              "Is today's sky cloudy?"
+            ],
+            "answer": 2,
+            "explanation": "Climate addresses long-term distributions and patterns, while the other questions concern short-term weather.",
+            "whyNot": [
+              "This concerns a day.",
+              "This concerns a particular hour.",
+              "",
+              "This concerns current weather."
+            ],
+            "breakdown": [
+              "Weather questions usually refer to specific atmospheric conditions over hours or days.",
+              "Climate describes statistical patterns, variability and extremes over longer periods.",
+              "A multi-decade comparison of typical seasonal temperatures addresses that longer time scale."
+            ],
+            "visual": "Two timelines: a day with hour-by-hour rain/cloud icons versus decades with seasonal summary data points.",
+            "tutor": "A cold day or a single storm is not by itself a climate trend. Notice the time frame in each option."
+          },
+          {
+            "prompt": "What is the mean of the fictional anomaly series −1, 0, 2, 1, 3?",
+            "choices": [
+              "0",
+              "1",
+              "2",
+              "5"
+            ],
+            "answer": 1,
+            "explanation": "The sum is 5; divide by five values to get 1.",
+            "whyNot": [
+              "The sum is positive.",
+              "",
+              "This is one value, not the mean.",
+              "5 is the sum."
+            ],
+            "breakdown": [
+              "Add all five anomaly values, retaining the negative sign: −1 + 0 + 2 + 1 + 3 = 5.",
+              "Count all five observations, including the zero and negative values.",
+              "Divide the sum by the number of observations: 5/5 = 1."
+            ],
+            "visual": "Number-line contributions plus a sum box of 5; five equally counted observations lead to mean 1. Plot dots around a line at 1.",
+            "tutor": "Do not omit zero or −1; every observation counts in the mean."
+          },
+          {
+            "prompt": "Why include metadata about weather-station changes when analyzing long records?",
+            "choices": [
+              "It helps separate measurement changes from real environmental variation",
+              "It guarantees identical weather everywhere",
+              "It lets analysts remove every observation that looks unfavorable",
+              "It eliminates the need for time scales"
+            ],
+            "answer": 0,
+            "explanation": "Measurement context is important for distinguishing observed patterns from instrument or sampling changes.",
+            "whyNot": [
+              "",
+              "Local conditions differ.",
+              "Selective removal biases evidence.",
+              "Time scale is still fundamental."
+            ],
+            "breakdown": [
+              "Measurements depend on both the environmental phenomenon and how it is observed.",
+              "Station relocation, sensor changes or observation protocols can affect readings independently of environmental changes.",
+              "Metadata allows analysts to identify such transitions and assess whether an apparent pattern may partly reflect the measurement process."
+            ],
+            "visual": "Time series line with a vertical marker labeled instrument/station change; compare observations before and after, with a note that further checking is required.",
+            "tutor": "A jump in measured values is not automatically a real environmental shift. Ask whether the observation method changed."
+          }
+        ]
+      }
+    ]
+  }
+]

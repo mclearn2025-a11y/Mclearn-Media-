@@ -1,0 +1,543 @@
+@ grade5-reading-stories | Grade 5 English: Reading Stories and Poems | English | Quote a story, find its theme, compare characters and versions, and understand figurative words. | Retell a short story in order
+
+# Quote a story and find its theme
+S RL.5.1, RL.5.2
+O Use exact words from a story as proof and tell its theme in a short summary.
+B To quote means to copy the exact words and put quotation marks around them. A good quote proves your point. An inference is a smart guess based on what the story says.
+B The theme is the lesson about life in a story, such as be patient. It is not the topic. A summary tells only the main events, in order, in your own words. Leave out your opinion and the small details.
+R The Kite. Andre's kite would not stay up. Each time it fell, his cousin Tia laughed. "Just quit," she said. Andre did not answer. He tied a strip of cloth to the tail and ran again. The kite dipped, shook and climbed. By sunset it was a small red dot in the sky. Tia held out her hand. "Can you show me how?" she asked. Andre smiled and gave her the string.
+X Claim: Andre does not give up easily. Proof from the story: "He tied a strip of cloth to the tail and ran again."
+A Tell someone the story of a book or show you like in three sentences. Then say its theme in one sentence.
+? Which quote best proves that Andre is forgiving?
++ "Andre smiled and gave her the string."
+- "Andre's kite would not stay up." :: This tells his problem, not how he treats Tia.
+- "The kite dipped, shook and climbed." :: This tells about the kite.
+- "'Just quit,' she said." :: This is what Tia said to him.
+= She had laughed at him, but he still shared the kite with a smile.
+1 Forgiving means letting go of being upset. | Tia had laughed at him. | Giving her the string with a smile shows that he forgave her.
+T Which sentence shows how Andre acts toward Tia at the end?
+P flow Tia laughed > Andre kept trying > Andre shared the string
+? What is the theme of the story?
++ Keep trying, and be kind when you succeed.
+- A boy flies a red kite with his cousin. :: This is what happens, not the lesson.
+- Kites need a long tail to stay in the air. :: This is a fact about kites.
+- Kites, cousins and an afternoon outside. :: These are topics, not a lesson.
+= Andre keeps trying until it works, and then he shares.
+1 Look at what Andre does when things go wrong: he tries again. | Look at what he does at the end: he shares. | Put those together as a lesson about life.
+T What could you learn from Andre and use in your own life?
+P table Topic: kites; cousins | Theme: keep trying; be kind
+? Which is the best summary?
++ Andre's kite kept falling, but he fixed it, got it to fly and shared it with Tia.
+- The kite was red, the tail was cloth, and the sun was going down when it finally flew. :: These are small details. The problem is missing.
+- It was a great story, and I think Tia was very mean to laugh at him like that. :: This is an opinion. A summary leaves that out.
+- Tia asked Andre to show her how to fly a kite. :: This is only the ending.
+= It tells the problem, what he did and how it ended.
+1 Who and what problem? Andre's kite kept falling. | What did he do? He fixed it and tried again. | How did it end? It flew, and he shared it.
+T Did your summary tell the beginning, the middle and the end?
+P flow problem > what he did > how it ended
+? What can you infer about Tia at the end?
++ She has changed her mind about the kite.
+- She wants to break the string on purpose. :: She asks politely to learn. Nothing hints at harm.
+- She is bored and would like to go home. :: She asks to join in.
+- She has flown many kites before this one. :: She asks him to show her how.
+= First she says quit. At the end she asks to learn.
+1 At first she laughs and says, "Just quit." | At the end she asks, "Can you show me how?" | Her words show that she now thinks it is worth doing.
+T Compare her first words with her last words.
+P flow "Just quit" > sees it fly > "Can you show me how?"
+
+# Compare characters, structure and versions
+S RL.5.3, RL.5.5, RL.5.7, RL.5.9
+O Compare two characters or stories and explain how the parts fit together.
+B To compare, look at the same thing in both. How does each character act, speak and solve the problem? Use details from the story.
+B Stories are built from chapters, plays from scenes and poems from stanzas. A stanza is a group of lines. Each part builds on the one before. Pictures, sound and movement can add to a story's feeling. Two stories of the same kind, such as two mysteries, may share a theme but show it in different ways.
+R Two Sisters at the Lake. The bridge was out, and camp was on the other side. Rosa dropped her pack and began to stack logs. "We can build a raft by noon," she said. June sat on a rock and opened the map. "Wait," she said. "There may be a trail around the lake." Rosa kept stacking. June traced the line with her finger. An hour later the raft tipped over, and Rosa crawled out, soaked. June helped her up. "The trail is two miles," she said. Rosa laughed. "Next time, you talk louder, and I will listen sooner."
+X Rosa acts right away. June thinks first. We know because Rosa "dropped her pack and began to stack logs," while June "opened the map."
+A Watch a movie or show made from a book you know. What is the same? What did the movie add with music or pictures?
+? How are Rosa and June different?
++ Rosa acts fast, and June plans first.
+- Rosa is scared, and June is brave. :: Neither one acts scared.
+- Rosa reads maps, and June builds rafts. :: This is switched.
+- Rosa wants to go home, and June does not. :: Both want to reach camp.
+= Rosa starts stacking logs at once. June studies the map.
+1 Look at what each does first. | Rosa stacks logs. June opens the map. | So one acts fast and the other plans.
+T What does each girl do with her hands at the start?
+P table Rosa: acts fast; builds; gets wet | June: thinks first; reads the map; finds the trail
+? How does the end of the story build on the beginning?
++ It shows that Rosa learned from rushing.
+- It shows that the bridge was never out. :: The bridge being out is the problem from the start.
+- It starts a new problem with new people. :: The same two sisters solve the same problem.
+- It shows that June was wrong about the trail. :: There was a trail two miles long.
+= At first she would not wait. At the end she says she will listen sooner.
+1 In the beginning Rosa does not listen. | In the middle her raft tips over. | At the end she says she will listen sooner, so she has changed.
+T What does Rosa say at the end that she would not have said at the start?
+P flow rushes > raft tips over > learns to listen
+? A film of this story plays fast drums while Rosa stacks logs. What does the music add?
++ A feeling of hurry
+- A feeling of sleep :: Slow, soft music would do that.
+- Facts about the lake :: Music gives feelings, not facts.
+- The name of the camp :: Drums cannot tell a name.
+= Fast drums make us feel how much she is rushing.
+1 Think about how fast drums make you feel. | They match how Rosa works. | So the music makes the hurry stronger.
+T Would soft, slow music fit this part? Why not?
+P flow fast drums > feeling of hurry > fits Rosa
+? In another story, a boy hikes without checking the weather and gets caught in a storm. What theme do both stories share?
++ Stop and think before you act.
+- Never go outside in the woods. :: Neither story says to stay inside.
+- Sisters should always hike alone. :: This does not fit either story.
+- Rafts are better than trails. :: The raft did not work.
+= Both characters rush and then wish they had planned.
+1 In the first story, Rosa builds without checking the map. | In the second, the boy hikes without checking the weather. | Both show why it helps to think first.
+T What mistake do Rosa and the boy both make?
+P table Rosa: skips the map; gets wet | The boy: skips the weather; gets caught in a storm
+
+# Figurative words
+S RL.5.4, L.5.5
+O Tell what similes, metaphors and sayings mean, and use word relationships.
+B Figurative language does not mean exactly what it says. A simile compares two things with like or as: quiet as a mouse. A metaphor says one thing is another: the classroom was a zoo. An idiom is a saying, such as it is raining cats and dogs.
+B Synonyms are words that mean nearly the same thing, such as glad and happy. Antonyms are opposites, such as begin and end. Homographs are spelled the same but have different meanings, such as a baseball bat and a bat that flies.
+R Morning Bus, a poem. / The bus is a yellow whale / that swallows us one by one. / Its doors fold shut like tired wings. / We ride through a river of sun.
+X "The bus is a yellow whale" is a metaphor. A bus is not a whale. The poet means it is big, and that the children go inside it as if it swallows them.
+A Write two similes and one metaphor about your kitchen. Read them to someone. Can they picture it?
+? "Its doors fold shut like tired wings." What kind of figurative language is this?
++ A simile, because it compares with like
+- A metaphor, because it says doors are wings :: It says the doors are like wings. A metaphor does not use like.
+- An idiom, because it is an old family saying :: The poet made this up. It is not a common saying.
+- A fact, because bus doors do have real wings :: Doors do not have wings.
+= Like tells you it is a simile.
+1 Find what is compared: doors and tired wings. | Look for like or as. | The word like makes it a simile.
+T Which small word joins the two things?
+P flow doors > like > tired wings
+? What does "a river of sun" most likely mean?
++ Bright light pours over the road.
+- The bus drives into deep water. :: The poet is painting a picture with words. There is no water.
+- It is raining hard on the bus. :: The line is about sun, not rain.
+- The sun has a river on its top. :: This takes the words exactly. It is figurative.
+= Sunlight covers the road the way water fills a river.
+1 There is no real river in the poem. | Think of how a river looks: long, bright and flowing. | So the light seems to flow along the road.
+T How could sunlight look like a river?
+P table Exact words: a river made of sun | What it means: bright light all along the road
+? "Don't let the cat out of the bag," said Dad. What does he mean?
++ Do not tell the secret.
+- Do not open the pet's bag. :: This takes the words exactly. It is a saying.
+- Do not buy another cat. :: The saying is not about pets.
+- Do not carry a heavy bag. :: The saying is not about weight.
+= Letting the cat out of the bag means telling a secret.
+1 This is an idiom, so the words do not mean exactly what they say. | People say it about surprises and secrets. | Dad means keep it secret.
+T When might a parent say this? Think of a surprise party.
+P table Exact words: cat; bag | What it means: keep the secret
+? Which sentence uses bank to mean the side of a river?
++ We sat on the bank and fished.
+- Mom put the check in the bank. :: This is the place that keeps money.
+- You can bank on her to help you. :: Here bank on means count on.
+- The bank opens at nine o'clock. :: This is the place that keeps money.
+= Fishing tells us that this bank is by the water.
+1 Bank has more than one meaning. | Look for clues near it: sat and fished. | People fish by a river, so it means the river's side.
+T Which words near bank help you?
+P table Money bank: check; opens at nine | River bank: sat; fished
+
+@ grade5-reading-facts | Grade 5 English: Reading for Facts | English | Find main ideas, judge an author's reasons, compare how texts are built, and learn from more than one source. | Find a detail in a paragraph
+
+# Main ideas and an author's reasons
+S RI.5.1, RI.5.2, RI.5.3, RI.5.8
+O Find two main ideas, explain how things are connected, and match reasons to points.
+B A main idea is what a text is mostly about. Key details hold it up. A text can have more than one main idea.
+B Authors make points and back them up with reasons and evidence, such as facts and numbers. Ask: does this detail help prove that point? Words such as because, so and as a result show how one thing leads to another.
+R Why Towns Plant Trees. Trees cool a town. Their leaves block the sun, so sidewalks and roofs stay cooler. In one test, a shaded parking lot was 20 degrees cooler than one in full sun. Trees also help with rain. Roots soak up water, and leaves slow it down. As a result, less water rushes into the streets. Trees do cost money. Workers must water and trim them. Still, many towns say the shade and the drier streets are worth it. (This passage was made up for practice.)
+X Point: trees cool a town. Evidence: "a shaded parking lot was 20 degrees cooler." That number helps prove the point.
+A Read a short news story. Underline one point the writer makes. Circle the evidence for it. Is it enough to make you agree?
+? What are the two main ideas of the passage?
++ Trees cool a town, and they help with rain.
+- Trees cost money, and parking lots are hot. :: These are details, not what the text is mostly about.
+- Leaves are green, and roots grow under the soil. :: The text does not say these things.
+- Workers water trees, and workers trim trees. :: These are small details about cost.
+= Most of the sentences are about cooling or about rain.
+1 Group the sentences by what they are about. | Several are about shade and cooling. Several are about rain. | Those are the two main ideas.
+T If you gave the passage two headings, what would they be?
+P table Trees cool a town: shade; 20 degrees cooler | Trees help with rain: roots soak it up; leaves slow it
+? Which detail supports the point that trees help with rain?
++ "Roots soak up water, and leaves slow it down."
+- "Workers must water and trim them." :: This is about the cost of trees.
+- "Their leaves block the sun, so sidewalks and roofs stay cooler." :: This supports the point about cooling.
+- "Trees do cost money." :: This is the other side, not support.
+= It tells how trees keep rainwater out of the streets.
+1 The point is about rain. | Look for a detail about water. | Roots and leaves holding water is the proof.
+T Which sentence has both water and trees doing something helpful?
+P flow rain > roots and leaves hold it > less water in the streets
+? How are leaves and cooler sidewalks connected?
++ Leaves block the sun, so the sidewalks stay cooler.
+- Leaves fall on the sidewalks, so they get swept. :: The text does not say this.
+- Sidewalks make leaves, so the trees grow taller. :: The text does not say this.
+- Cool sidewalks make leaves turn toward the sun. :: This is backward and not in the text.
+= The word so shows cause and effect.
+1 Cause: the leaves block the sun. | The word so points to the effect. | Effect: sidewalks stay cooler.
+T Which came first, the shade or the cool sidewalk?
+P flow leaves block sun > shade > cooler sidewalks
+? Why does the author write that trees cost money?
++ To be fair and show the other side
+- To prove that towns should cut trees down :: The author ends by saying trees are worth it.
+- To show how trees keep the streets dry :: That is a different part of the text.
+- To tell readers what each tree costs :: No price is given.
+= A fair writer tells the problem and then answers it.
+1 The author likes trees. | But the author also tells a problem: cost. | Then the word still shows the author's answer: they are worth it.
+T What word comes right after the part about money?
+P table For trees: cooler; drier streets | Against: cost; care
+
+# How texts are built and who is telling
+S RI.5.5, RI.5.6
+O Name how a text is built and compare two accounts of the same event.
+B Writers build texts in different ways. Time order tells events from first to last. Cause and effect tells why something happened. Compare and contrast tells how things are alike and different. Problem and solution tells what was wrong and how it was fixed.
+B Two people can tell about the same event in different ways. One was there. The other read about it later. Ask who is telling, what they saw and what they care about.
+R Account 1, a player: "We were losing by 10. My legs hurt. Then Coach said, 'One play at a time.' We scored, and scored again. When the horn blew, I could not hear a thing over the crowd." Account 2, the town newspaper: "The Brandon Bears came back from 10 points down to win 48 to 46 on Friday. About 300 people watched. It was the team's sixth win this season." (Both were made up for practice.)
+X Account 1 uses I and we. It tells feelings. Account 2 uses facts and numbers. Both agree that the team was behind by 10 and then came back.
+A Ask two people about the same family event. Write what each one says. What matches? What is different? Why?
+? How is Account 1 different from Account 2?
++ It tells how the game felt to someone who played.
+- It gives the final score and the size of the crowd. :: Account 2 gives those facts.
+- It says that the team lost the game on Friday. :: Both show that the team came back.
+- It was written by a person who did not go. :: The player was in the game.
+= The player tells what the body and the heart felt.
+1 Look at who is telling: a player. | Look at the details: sore legs, a loud crowd. | These are feelings and things sensed, not only facts.
+T Which account uses the word my?
+P table Player: I and we; feelings | Newspaper: facts; numbers
+? Which fact is only in Account 2?
++ The score was 48 to 46.
+- The team was behind by 10. :: Both accounts tell this.
+- The coach talked to the team. :: Only Account 1 tells this.
+- The crowd was very loud. :: Only Account 1 tells this.
+= The newspaper gives the final score. The player does not.
+1 Check each fact in Account 1. | Then check it in Account 2. | The score appears only in the newspaper.
+T Put a finger on the fact in each account. Which one has only one finger?
+P table Only the player: sore legs; coach's words | Both: down by 10 | Only the paper: 48 to 46; 300 people
+? A text says, "The creek flooded each spring. The town dug a wider ditch. Now the streets stay dry." How is it built?
++ Problem and solution
+- Compare and contrast :: It does not tell how two things are alike or different.
+- A list of facts in ABC order :: The sentences are not in ABC order.
+- One opinion after another :: It tells what happened, not what someone thinks.
+= Flooding is the problem. The wider ditch is the solution.
+1 What was wrong? The creek flooded. | What did they do? They dug a wider ditch. | Did it work? The streets stay dry now.
+T Is something broken at the start and fixed at the end?
+P flow creek floods > wider ditch > dry streets
+? Which clue words tell you that a text compares and contrasts?
++ Both, but, unlike, in the same way
+- First, next, then, at last :: These show time order.
+- Because, so, as a result :: These show cause and effect.
+- The problem was, to fix it, solved :: These show problem and solution.
+= These words tell how things are alike or different.
+1 Compare means tell how things are alike: both, in the same way. | Contrast means tell how they are different: but, unlike. | Look for these words when you read.
+T Which words would help you write about cats and dogs?
+P table Alike: both; in the same way | Different: but; unlike
+
+# Learning from more than one source
+S RI.5.4, RI.5.7, RI.5.9
+O Work out subject words and put facts from several sources together.
+B When you meet a hard word, read the words around it. The writer may explain it, give an example or say the opposite. A glossary at the back of a book also tells what words mean.
+B Good readers use more than one source, such as a book, a map, a chart or a video. Each may have a piece of the answer. Put the facts together in your own words, and say where you found them.
+R Source 1, a book page: "Sea turtles migrate, or travel long distances, between where they feed and where they nest. Loggerheads often return to nest near the place where they hatched." Source 2, a sign at the beach: "Turtle nesting season: May to October. Please turn off porch lights at night. Baby turtles crawl toward the brightest light. They need the moon and stars over the sea to guide them."
+X Migrate is explained right after the word: travel long distances. Source 1 tells why turtles come to the beach. Source 2 tells how people can help.
+A Pick an animal. Find two facts in a book and two on a website that a grown-up says is good. Write one paragraph that uses all four, and name both sources.
+? What does migrate mean in Source 1?
++ To travel long distances
+- To lay eggs in the sand :: That is nesting.
+- To hatch from an egg :: This is how baby turtles are born.
+- To look for bright light :: Baby turtles do this. It is in Source 2.
+= The source tells the meaning right after the word.
+1 Find the word migrate. | Look right after it for or. | The words after or give the meaning: travel long distances.
+T What do the commas and the word or tell you?
+P flow migrate, > or travel long distances,
+? Why should people near the beach turn off porch lights?
++ Baby turtles may crawl the wrong way.
+- Grown turtles cannot sleep in the light. :: The sign talks about baby turtles crawling.
+- The lights make the sand far too hot. :: The sources do not say this.
+- Turtles only nest when there is no moon. :: The sources do not say this.
+= They crawl toward the brightest light. It should be the sky over the sea.
+1 Source 2 says baby turtles crawl toward the brightest light. | A porch light could be brighter than the sky over the sea. | Then they would crawl away from the water.
+T If the brightest light is a porch, where will the babies go?
+P flow porch light on > babies crawl to it > away from the sea
+? Which sentence uses facts from both sources?
++ Turtles travel far to nest, so people should keep beaches dark for the babies.
+- Turtles travel far between the places where they feed and where they lay eggs. :: This uses only Source 1.
+- Nesting season runs from May to October, so watch for signs at the beach. :: This uses only Source 2.
+- Turtles are my favorite animals, and I hope to see one at the beach. :: This is an opinion, not facts from the sources.
+= The travel is from Source 1. The dark beaches are from Source 2.
+1 Find a fact from Source 1: they travel far to nest. | Find a fact from Source 2: lights confuse the babies. | The right answer uses both.
+T For each part of the sentence ask: which source told me this?
+P flow Source 1: travel far + Source 2: dark beaches > one new sentence
+? You need to know how many miles a turtle swam. Which source would help most?
++ A map with its path and a scale of miles
+- A poem about a turtle under the bright moon :: A poem gives feelings, not miles.
+- A photo of a turtle resting on the sand :: A photo shows one moment and one place.
+- A story in which a turtle talks to a crab :: This is made up.
+= A map with a scale lets you measure distance.
+1 The question asks for a distance. | A scale shows how many miles each inch stands for. | So you can measure the path.
+T Which source has numbers and distance?
+P table Good for distance: map with a scale | Good for feelings: poem; story
+
+@ grade5-writing | Grade 5 English: Writing | English | Write opinions, reports and stories, and learn to plan, find sources and revise. | Write a complete sentence
+
+# Write an opinion
+S W.5.1, W.5.4, W.5.5
+O State an opinion, back it with reasons in a good order, and improve your draft.
+B Start by telling your opinion. Give reasons, and back each one with facts or examples. Link them with words such as because, for example and most of all. End by saying your point in a new way.
+B Good writing takes more than one try. Plan it, write it, then revise it, which means make the ideas better. Last, edit it, which means fix spelling and punctuation. Think about who will read it and what they need to know.
+R A student's draft: "Our school should start a garden. Gardens are good. We could grow food for the lunchroom. For example, last year Ms. Hill's class grew 30 pounds of tomatoes. Also, my dog likes to dig. Students would learn how plants grow because they would care for them every day." (Made up for practice.)
+X Weak: Gardens are good. Stronger: A garden would help us learn science outside, because we could watch plants grow every day.
+A Write one paragraph about a change you want at home or school. Give two reasons with an example for each. Read it aloud and fix one weak sentence.
+? Which sentence states the writer's opinion?
++ "Our school should start a garden."
+- "Last year Ms. Hill's class grew 30 pounds of tomatoes." :: This is a fact used as proof.
+- "Also, my dog likes to dig." :: This is off the topic.
+- "They would care for them every day." :: This is part of a reason.
+= The word should shows what the writer thinks is right.
+1 An opinion is what someone thinks or believes. | Look for words such as should, best or I think. | The first sentence tells what the school should do.
+T Which sentence could someone say no to?
+P flow opinion > reasons > examples > ending
+? Which sentence should be taken out?
++ "Also, my dog likes to dig."
+- "We could grow food for the lunchroom." :: This is a good reason for a garden.
+- "For example, last year Ms. Hill's class grew 30 pounds." :: This is an example that backs up a reason.
+- "Students would learn how plants grow." :: This is a good reason for a garden.
+= It does not help prove that the school should start a garden.
+1 Ask of each sentence: does this help prove the point? | The dog has nothing to do with a school garden. | Take it out.
+T What does the dog have to do with the school's garden?
+P table Keep: food for lunch; 30 pounds; learning | Take out: my dog likes to dig
+? "Gardens are good" is weak. Which revision is best?
++ "A garden would give us fresh food and a place to learn science."
+- "Gardens are really, really good, and everybody knows that it is true." :: It is longer, but it still gives no reason.
+- "Gardens are good, and gardens are nice, and gardens are also very fun." :: It says the same thing three times.
+- "gardens is good because they is good for the students at our school" :: It gives no new reason and has mistakes.
+= It tells how a garden is good, with two clear reasons.
+1 Good is too general. Good how? | Name real things: fresh food, learning science. | Now the reader has reasons to agree.
+T Ask the sentence: good for what?
+P flow good > good how? > fresh food + learning science
+? Which is the best last sentence for this paragraph?
++ "A garden would feed our bodies and our minds, so let's plant one this spring."
+- "My favorite food is pizza, so I hope that we get to eat some of it for lunch." :: This starts a new topic.
+- "That is the end of my paragraph about why our school should start a garden." :: This only says that it is over. It adds nothing.
+- "Ms. Hill's class grew 30 pounds of tomatoes last year, which is quite a lot." :: This repeats a detail and does not wrap up the point.
+= It says the main point again in a fresh way and tells what to do.
+1 The ending should match the opinion at the start. | It should pull the reasons together. | Food and learning are both in this sentence.
+T Which one would make a principal want to say yes?
+P flow opinion > reason 1: food > reason 2: learning > strong ending
+
+# Write a report from sources
+S W.5.2, W.5.6, W.5.7, W.5.8, W.5.9
+O Ask a question, find good sources, take notes in your own words and list where you looked.
+B A report gives facts about a topic. Start with a question you can answer, such as how do bees help farms? Look in more than one place. Take short notes in your own words. Write down the title and author of each source.
+B Group your facts. Give each group its own paragraph and a heading. Use exact words for the topic and explain hard ones. Leave out your opinion. Copying someone's words without saying so is called plagiarism, and it is not fair to the writer. Type your report, and save it as you go.
+X The book says: "A single honeybee may visit thousands of flowers in a day." A note in your own words: One bee can go to thousands of flowers daily (Bee Book, page 12).
+A Write one question about your town. Find the answer in two places. Write a five-sentence report and list both sources at the end.
+? Which question is best for a one-page report?
++ How do honeybees help fruit farms?
+- What is everything about all insects? :: This is far too big for one page.
+- Are bees nice or are they mean? :: This asks for an opinion, not facts.
+- How many legs does a honeybee have? :: The answer is one word, six. It is too small.
+= It is not too big or too small, and facts can answer it.
+1 Can facts answer it? Yes. | Does it fit on one page? Yes. | Does it need more than one word? Yes.
+T Try each question. Could you answer it in one page?
+P table Too big: all insects | Just right: bees and fruit farms | Too small: how many legs
+? The book says, "Bees carry pollen from one flower to another." Which note is in your own words?
++ Bees move pollen between flowers.
+- Bees carry pollen from one flower to another. :: This is copied word for word.
+- "Bees carry pollen" from one flower to another. :: Most of this is still copied.
+- Bees like flowers because they are pretty. :: The book does not say this.
+= It keeps the meaning but uses new words.
+1 Read the sentence, then look away. | Say it in your own words. | Check that the meaning is the same and the words are yours.
+T Close the book. How would you tell a friend?
+P flow read > look away > say it your way > check
+? Which source is best for facts about bees?
++ A page by bee scientists at a college
+- A comment on a video by someone unnamed :: You cannot tell who wrote it or whether it is true.
+- A cartoon in which bees drive tiny cars :: This is made up for fun.
+- An ad that wants you to buy its honey :: The ad wants to sell something, so it may leave facts out.
+= The writers study bees and give their names.
+1 Ask who wrote it. | Ask how they know. | Ask whether they are trying to sell you something.
+T Who would know the most about bees, and why would they tell you the truth?
+P flow who wrote it? > how do they know? > are they selling something?
+? Your report has facts about pollen, honey and danger to bees. What is the best way to set it up?
++ One paragraph for each group, with a heading
+- One long paragraph with all of the facts mixed :: The reader would get lost.
+- A list of facts in the order that you found them :: The order you found them may not make sense to a reader.
+- Only the part about honey, because it is sweet :: This leaves out important facts.
+= Groups and headings help the reader find each idea.
+1 Put facts about the same thing together. | Give each group its own paragraph. | Add a heading so the reader knows what is coming.
+T If each fact were on a card, how many piles would you make?
+P table Pollen: helps fruit grow | Honey: how it is made | Danger: loss of flowers
+
+# Write a story
+S W.5.3
+O Write a story with clear events, talking, details and an ending that fits.
+B Start by showing who is in the story, where they are and what is wrong. Tell events in an order that makes sense. Use words such as later, suddenly and by noon to show time.
+B Let characters talk. Put quotation marks around what they say. Show feelings with actions and senses. In place of she was scared, write her hands shook. End the story in a way that fits what happened.
+X Telling: The kitchen was a mess. Showing: Flour covered the floor, and an egg slid slowly down the wall.
+A Write a half-page story that starts with this line: The box on the porch was moving. Use one line of talking and two details from your senses.
+? Which sentence shows, and does not just tell, that Eli is nervous?
++ Eli tapped his foot and checked the clock again.
+- Eli was nervous about his turn, and he felt it. :: This tells the feeling. It does not show it.
+- Eli was the kind of boy who could get nervous. :: This also tells.
+- Eli wore a blue shirt and sat in the third row. :: This gives details, but not about being nervous.
+= His actions let us see how he feels.
+1 Picture someone who is nervous. | What does the body do? Foot tapping, clock checking. | Those actions show the feeling.
+T If this were a movie with no sound, how would you know?
+P table Telling: he was nervous | Showing: tapped his foot; checked the clock
+? Which sentence is written correctly?
++ "The box is moving," Kira whispered.
+- The box is moving, Kira whispered. :: The spoken words need quotation marks.
+- "The box is moving, Kira whispered." :: Only the spoken words go inside the marks.
+- "The box is moving" Kira whispered. :: A comma is needed after moving.
+= The marks go around the spoken words, with a comma inside.
+1 Find the spoken words: The box is moving. | Put quotation marks around only those words. | Put a comma before the last mark, then tell who spoke.
+T Which words came out of Kira's mouth?
+P flow open the marks: " > spoken words: The box is moving > comma, then close the marks: ," > who spoke: Kira whispered.
+? Put these in the best order for a story. 1. The puppy licked her hand. 2. A box shook on the porch. 3. Kira lifted the lid.
++ 2, 3, 1
+- 1, 2, 3 :: The puppy cannot lick her hand before she opens the box.
+- 3, 2, 1 :: She would notice the box before she lifted the lid.
+- 2, 1, 3 :: The puppy is inside until she lifts the lid.
+= She sees the box, opens it and meets the puppy.
+1 What starts the story? The box shakes. | What does she do? She lifts the lid. | What does she find? A puppy.
+T What has to happen before the puppy can reach her hand?
+P flow the box shakes > she lifts the lid > the puppy licks her hand
+? Which ending fits best?
++ Kira named him Boxer and found him a warm blanket.
+- Kira had spaghetti for dinner and went to a movie. :: This has nothing to do with the puppy.
+- Then a spaceship came, and all of them were gone. :: Nothing in the story leads to this.
+- Kira shut the lid and forgot what she had seen. :: She just met a friendly puppy. This does not fit.
+= It answers what happens to the puppy.
+1 What was the story about? A surprise puppy. | What will the reader want to know? What happens to him. | This ending tells us.
+T What question would you still have if the story stopped at the lid?
+P flow surprise box > friendly puppy > a new home
+
+@ grade5-language-speaking | Grade 5 English: Language and Speaking | English | Use commas and clear sentences, work out long words, and speak and listen well. | Know nouns, verbs and end marks
+
+# Commas and clear sentences
+S L.5.2, L.5.3
+O Use commas the right way and combine or change sentences to make them clear.
+B Use a comma between items in a list, after an opening word or phrase, around yes or no, and when you speak to someone by name: Yes, I can. After lunch, we ran. Tia, come here.
+B Underline or use italics for the title of a book. Put quotation marks around the title of a poem, song or short story. You can combine short sentences, make long ones shorter, or change words to fit your reader.
+X Two short sentences: The dog barked. It was hungry. Combined: The dog barked because it was hungry.
+A Take a page from something you wrote. Combine two short sentences and check every comma. Read it aloud. Does it sound better?
+? Which sentence uses commas correctly?
++ After the game, we ate pizza, salad and fruit.
+- After the game we ate, pizza salad and fruit. :: The comma belongs after game, and the list needs commas.
+- After, the game we ate pizza, salad, and fruit. :: The opening phrase is After the game. Do not split it.
+- After the game, we ate pizza salad and fruit. :: Without a comma, it sounds like one dish called pizza salad.
+= One comma goes after the opening phrase and one goes in the list.
+1 The opening phrase is After the game. Put a comma after it. | The list is pizza, salad and fruit. | Put a comma between the items. A comma before and is fine too, if you always use it.
+T Read it aloud. Where do you pause?
+P flow After the game, > we ate pizza, > salad and fruit.
+? Which sentence is written correctly?
++ Yes, Dad, I fed the cat.
+- Yes Dad I fed the cat. :: It needs commas after Yes and after Dad.
+- Yes Dad, I, fed the cat. :: Do not put a comma between I and fed.
+- Yes, Dad I fed, the cat. :: The comma belongs after Dad, not after fed.
+= Yes is set off with a comma, and so is the name of the person you speak to.
+1 Put a comma after yes. | Dad is the person being spoken to, so set off his name. | Yes, Dad, I fed the cat.
+T Take out Dad. Does the sentence still work? Then set it off with commas.
+P flow Yes, > Dad, > I fed the cat.
+? Which best combines these? The road was icy. The bus was late.
++ The bus was late because the road was icy.
+- The road was icy, the bus was late. :: Two whole sentences cannot be joined with only a comma.
+- The bus was late, but the road was icy. :: But shows a surprise. Here one thing caused the other.
+- The road was icy because the bus was late. :: This switches the cause and the effect.
+= Because shows that the ice made the bus late.
+1 Ask how the ideas are connected. | The ice caused the bus to be late. | Because joins an effect to its cause.
+T Which happened first and made the other one happen?
+P flow icy road > because > late bus
+? Which title is written the right way?
++ I read the poem "Morning Bus" in class.
+- I read the poem Morning Bus in class. :: The title of a poem needs quotation marks.
+- I read the poem morning bus in class. :: Titles need capital letters and marks.
+- I read the "poem Morning Bus" in class. :: Only the title goes inside the marks.
+= Poems, songs and short stories take quotation marks.
+1 Is it a whole book or a short work? A poem is short. | Short works get quotation marks. | Capital letters start the main words.
+T Would you find it alone on a shelf, or inside a bigger book?
+P table Underline or italics: books; movies | Quotation marks: poems; songs; short stories
+
+# Work out long words
+S RF.5.3, L.5.4, L.5.6
+O Break long words into parts and use the parts to read and understand them.
+B Many long words are made of parts. A prefix comes at the front, such as re-, which means again. A suffix comes at the end, such as -less, which means without. The root in the middle carries the main meaning. Port means carry. Graph means write.
+B To read a long word, find the parts you know, say each one, then put them together. Does it make sense in the sentence? Words such as however, although and in addition help show how ideas are linked.
+X Transportation: trans means across, port means carry, and -ation makes it a thing. It is the act of carrying across, or moving people and things.
+A Choose three long words from a science or history page. Split each into parts. Guess the meaning, then check a dictionary.
+? Tele means far, and graph means write. What did a telegraph do?
++ Sent written messages far away
+- Took pictures of far away stars :: That is a telescope with a camera. Scope means see.
+- Let people talk over long wires :: That is a telephone. Phone means sound.
+- Wrote people's names in a book :: This leaves out tele, which means far.
+= Far plus write means writing over a long distance.
+1 Split the word: tele and graph. | Tele means far. Graph means write. | Put them together: write far away.
+T Which other words start with tele? What do they have in common?
+P table tele (far): telephone; telescope | graph (write): autograph; paragraph
+? What does unbreakable mean?
++ Cannot be broken
+- Broken one more time :: That would use re-, which means again.
+- Easy to break apart :: The prefix un- means not.
+- Broken long ago :: Nothing in the word tells about time.
+= Un- means not, and -able means can be. Together: cannot be broken.
+1 Split it: un, break, able. | Un- means not. -able means can be. | So it means cannot be broken.
+T Say the parts one at a time. What does each one mean?
+P flow un (not) > break > able (can be) > cannot be broken
+? How would you split invisible into beats to read it?
++ in-vis-i-ble
+- inv-is-ib-le :: Each beat needs a vowel sound that you can say.
+- invi-sible :: This has only two parts. The word has four beats.
+- i-n-v-i-s-i-b-l-e :: These are letters, not beats.
+= It has four beats: in, vis, i, ble.
+1 Find the parts you know: in- and -ible. | Clap the beats as you say it: in, vis, i, ble. | In- means not and vis means see, so it means cannot be seen.
+T Put your hand under your chin. How many times does it drop?
+P flow in > vis > i > ble
+? Choose the word that fits: The hike was long. ______, the view was worth it.
++ However
+- Because :: This tells a reason. The hike being long is not why the view was good.
+- In addition :: This adds a similar idea. These two ideas go against each other.
+- For example :: This gives an example. The view is not an example of a long hike.
+= However shows that the second idea goes the other way.
+1 First idea: long hike. That sounds hard. | Second idea: great view. That sounds good. | The ideas go different ways, so use however.
+T Do the two ideas go the same way or different ways?
+P table Adds: in addition; also | Turns: however; although | Explains: because; for example
+
+# Speak and listen well
+S SL.5.1, SL.5.2, SL.5.3, SL.5.4, SL.5.5, SL.5.6
+O Take part in a talk, sum up what a speaker says, and give a clear report.
+B Come ready. Read first and bring notes. Take turns, ask questions, and build on what others say. You can say, I agree with Sam, and I want to add this. You can disagree politely with a reason.
+B When you listen, ask what the speaker's main point is and what proof was given. When you speak, go in order, speak clearly and not too fast, and look at people. Add a picture, chart or sound if it helps. Use formal English for a report. You can use everyday words with friends.
+R From a student's talk: "Our town should fix the park lights. First, two of the six lights are broken. Second, my neighbor fell there last month because she could not see the step. Also, the park has a nice slide." (Made up for practice.)
+X Main point: the town should fix the park lights. Reason 1: two of six are broken. Reason 2: someone fell in the dark.
+A Give a two-minute talk to your family about something you learned this week. Use notes and one picture. Ask a listener to tell you your main point.
+? Which part of the talk does not support the main point?
++ The park has a nice slide.
+- Two of the six lights are broken. :: This shows that there is a problem to fix.
+- A neighbor fell because of the dark. :: This shows why broken lights are a danger.
+- The step was too hard to see at night. :: This is part of the proof.
+= A nice slide has nothing to do with fixing the lights.
+1 The point is to fix the lights. | Broken lights and a fall both support it. | The slide does not.
+T Ask of each detail: is this a reason to fix the lights?
+P table Supports the point: 2 of 6 broken; neighbor fell | Does not: nice slide
+? Mia says, "I think we should read the longer book." You disagree. What is best to say?
++ "I see why, Mia, but we have only one week to read it."
+- "That is a silly idea, Mia, and no one here wants to do it." :: This is unkind and gives no reason.
+- "Whatever you all want to do is fine with me, I guess." :: This does not share what you think.
+- "I already said no, so we should talk about something else." :: This stops the talk and gives no reason.
+= It is polite, uses her name and gives a reason.
+1 Show that you heard her. | Give your reason. | Say it kindly, so the talk can go on.
+T How would you want someone to disagree with you?
+P flow I hear you > but > my reason
+? You are giving a report to your class about storms. What would help listeners the most?
++ A chart that shows how storms form, step by step
+- Loud music that plays the whole time you are talking :: Listeners would not be able to hear you.
+- Twenty slides filled with very small words to read :: Listeners cannot read and listen at the same time.
+- A photo of your dog, because it is a good picture :: It has nothing to do with storms.
+= A clear chart helps people see what you are telling them.
+1 What is the talk about? How storms form. | What is hard to follow with words alone? The steps. | A chart shows the steps.
+T Which one would help you understand if you were listening?
+P flow warm air rises > cloud grows > rain and wind
+? Which sentence is best for a report to the town council?
++ "The council should repair the two broken lights."
+- "Y'all gotta get them lights fixed up, like, now." :: This is fine with friends, but a report needs formal English.
+- "Lights bad. Fix soon. Thanks a bunch, you guys." :: These are not full sentences.
+- "So, um, there's this thing about, like, lights." :: This is not clear about what you want.
+= It is a full sentence, polite and clear.
+1 Who is listening? The town council. | A report to them calls for formal English. | Use a full sentence that says just what you want.
+T Would you talk to the mayor the way you talk to your best friend?
+P table Formal: reports; letters to leaders | Everyday: friends; family

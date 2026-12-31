@@ -1,0 +1,870 @@
+[
+  {
+    "id": "computer-science",
+    "title": "Computer Science Foundations",
+    "subject": "Technology",
+    "grades": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "summary": "Think computationally, design algorithms and evaluate data.",
+    "prerequisites": [
+      "Basic arithmetic and reading"
+    ],
+    "units": [
+      {
+        "title": "Algorithms and design",
+        "goal": "Represent tasks precisely."
+      },
+      {
+        "title": "Programming",
+        "goal": "Use sequence, conditions, repetition."
+      },
+      {
+        "title": "Data",
+        "goal": "Organize and analyze information."
+      },
+      {
+        "title": "Systems and networks",
+        "goal": "Explain computer components and communication."
+      },
+      {
+        "title": "Security and society",
+        "goal": "Protect data and evaluate technology."
+      },
+      {
+        "title": "Capstone",
+        "goal": "Build and test a project."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi computer science education",
+        "url": "https://www.mdek12.org/secondaryeducation/computerscience/"
+      },
+      {
+        "name": "Mississippi College- and Career-Readiness Standards",
+        "url": "https://mdek12.org/academiceducation/mississippi-college-and-career-readiness-standards/"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "An algorithm is a plan",
+        "objective": "Write and test ordered instructions.",
+        "body": [
+          "An algorithm is a finite sequence of actions for solving a problem. Each action must be clear enough that another person or a computer can perform it without guessing.",
+          "Algorithms can use decisions. A condition tests a property and selects the next action. Test ordinary cases, boundaries, and cases that should be rejected."
+        ],
+        "example": "To sort books, compare two titles alphabetically, swap them if out of order, and repeat comparisons until no changes are needed.",
+        "apply": "On paper, write a decision-based process for sorting fictional packages by size. Test small, medium and large cases.",
+        "questions": [
+          {
+            "prompt": "Which is the best algorithm instruction?",
+            "choices": [
+              "Do something smart",
+              "Sort the packages by how heavy they feel",
+              "If length is at least 20 cm, mark it large",
+              "Make everything better"
+            ],
+            "answer": 2,
+            "explanation": "A measurable condition makes the instruction precise.",
+            "whyNot": [
+              "This gives no rule.",
+              "Feelings are not a reproducible criterion.",
+              "",
+              "The action is vague."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Debugging with test cases",
+        "objective": "Find errors before releasing an algorithm.",
+        "body": [
+          "A defect is a mismatch between desired and actual behavior. A test states input, expected output and observed output.",
+          "Boundary values help reveal mistakes in comparisons. If a rule says at least 20, test 19, 20 and 21, not just 50."
+        ],
+        "example": "A program accepts ages 13 and over for a fictional activity. Testing 12, 13 and 14 can expose a mistaken greater-than sign.",
+        "apply": "Design a score-to-label algorithm using 80 as a boundary. Write three cases and predict outputs before testing.",
+        "questions": [
+          {
+            "prompt": "Which cases are most useful for a boundary at 80?",
+            "choices": [
+              "1, 2, 3",
+              "79, 80, 81",
+              "100, 100, 100",
+              "Only 90"
+            ],
+            "answer": 1,
+            "explanation": "Values directly around the boundary test both sides and equality.",
+            "whyNot": [
+              "They never approach the boundary.",
+              "",
+              "Repeats do not test equality.",
+              "One above-boundary case is not sufficient."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "digital-citizenship",
+    "title": "Digital Citizenship & Media Literacy",
+    "subject": "Technology",
+    "grades": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "summary": "Evaluate information and use digital systems responsibly.",
+    "prerequisites": [],
+    "units": [
+      {
+        "title": "Information credibility",
+        "goal": "Check claims and evidence."
+      },
+      {
+        "title": "Privacy and consent",
+        "goal": "Recognize personal data."
+      },
+      {
+        "title": "Digital communication",
+        "goal": "Communicate respectfully."
+      },
+      {
+        "title": "AI literacy",
+        "goal": "Verify machine-generated output."
+      },
+      {
+        "title": "Security",
+        "goal": "Practice protective habits."
+      },
+      {
+        "title": "Portfolio",
+        "goal": "Build a responsible media guide."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi computer science education",
+        "url": "https://www.mdek12.org/secondaryeducation/computerscience/"
+      },
+      {
+        "name": "Mississippi College- and Career-Readiness Standards",
+        "url": "https://mdek12.org/academiceducation/mississippi-college-and-career-readiness-standards/"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "Evidence before sharing",
+        "objective": "Compare a claim to independent evidence.",
+        "body": [
+          "A search result is not proof. Start by identifying the claim, the source, its date and the evidence offered.",
+          "Inspect whether independent primary sources support it. Images, screenshots and confident wording can be misleading. Correct mistakes rather than forwarding them."
+        ],
+        "example": "A post claims a school is closed. Check the current official district announcement before sharing.",
+        "apply": "Compare two fictional announcements and list what each lacks; then write what you would verify.",
+        "questions": [
+          {
+            "prompt": "What should you check first before sharing a school closure claim?",
+            "choices": [
+              "How many likes it has",
+              "Whether the post's font looks official",
+              "The current official school announcement",
+              "Whether it sounds exciting"
+            ],
+            "answer": 2,
+            "explanation": "An authorized announcement is the strongest starting evidence.",
+            "whyNot": [
+              "Popularity isn't evidence.",
+              "Appearance can be imitated.",
+              "",
+              "Excitement is unrelated to accuracy."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Privacy by design",
+        "objective": "Recognize unnecessary personal information.",
+        "body": [
+          "Data minimization means collecting only what is necessary. A study tool can often store a practice score without revealing a student's name or location.",
+          "Use strong unique credentials where accounts are necessary. Children should ask a trusted adult before submitting identifying information or opening unfamiliar links."
+        ],
+        "example": "A calculator can function without requesting your full name or home address.",
+        "apply": "Design a fictional online quiz that uses only question choices and progress. List three data fields it does not need.",
+        "questions": [
+          {
+            "prompt": "Which information is necessary for a simple practice calculator?",
+            "choices": [
+              "Home address",
+              "The numerical inputs",
+              "Date of birth",
+              "Parent phone number"
+            ],
+            "answer": 1,
+            "explanation": "The calculator needs numbers, not identity.",
+            "whyNot": [
+              "Unnecessary location data.",
+              "",
+              "Unnecessary identity data.",
+              "Unnecessary contact data."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "personal-finance-hs",
+    "title": "Personal Finance",
+    "subject": "Career & Life Skills",
+    "grades": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "summary": "Practice financial planning with fictional budgets and informed choices.",
+    "prerequisites": [
+      "Whole-number and decimal arithmetic"
+    ],
+    "units": [
+      {
+        "title": "Budgeting",
+        "goal": "Balance income and expenses."
+      },
+      {
+        "title": "Savings",
+        "goal": "Plan for goals and emergencies."
+      },
+      {
+        "title": "Credit",
+        "goal": "Compare borrowing costs."
+      },
+      {
+        "title": "Money decisions",
+        "goal": "Evaluate risks and trade-offs."
+      },
+      {
+        "title": "Consumer protection",
+        "goal": "Recognize reliable information."
+      },
+      {
+        "title": "Capstone",
+        "goal": "Build a fictional spending plan."
+      }
+    ],
+    "sources": [
+      {
+        "name": "CFPB youth financial education resources",
+        "url": "https://www.consumerfinance.gov/consumer-tools/educator-tools/youth-financial-education/teach/activities/"
+      },
+      {
+        "name": "Mississippi college and career readiness",
+        "url": "https://www.mdek12.org/secondaryeducation/college-and-career-readiness/"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "Designing a balanced budget",
+        "objective": "Calculate money remaining after expenses.",
+        "body": [
+          "A budget is a plan. Income is money available; expenses are money used. Savings can be a planned allocation rather than an afterthought.",
+          "A balanced plan assigns no more money than is available. Needs are essential costs; wants are optional. Compare alternatives before deciding."
+        ],
+        "example": "Fictional income $200. Allocate $80 to needs, $40 to wants and $30 to savings. $50 remains.",
+        "apply": "Reallocate a fictional $300 account after a $25 unexpected expense. Explain what you changed.",
+        "questions": [
+          {
+            "prompt": "A $150 weekly budget has $85 needs and $35 savings. How much remains?",
+            "choices": [
+              "$20",
+              "$30",
+              "$50",
+              "$120"
+            ],
+            "answer": 1,
+            "explanation": "150 − 85 − 35 = 30.",
+            "whyNot": [
+              "20 subtracts an extra 10.",
+              "",
+              "50 does not subtract both categories correctly.",
+              "120 is total allocated, not remaining."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Comparing total costs",
+        "objective": "Compare alternatives using the same time period.",
+        "body": [
+          "A recurring price can be misleading if one plan has additional fees. Convert plans to equal time periods before comparing.",
+          "Look at the total cost as well as usefulness and reliability. Avoid sharing personal financial data to practice calculations."
+        ],
+        "example": "Plan A costs $10 per month plus $20 setup; after three months total is $50. Plan B costs $17 monthly with no fee: $51.",
+        "apply": "Create two fictional six-month service plans with setup fees and compare totals.",
+        "questions": [
+          {
+            "prompt": "Which is cheaper over 4 months: $12/month plus $9 setup or $15/month no setup?",
+            "choices": [
+              "First: $57",
+              "Second: $60",
+              "Equal at $60",
+              "Cannot determine"
+            ],
+            "answer": 0,
+            "explanation": "First plan = 4×12+9 = 57; second = 60.",
+            "whyNot": [
+              "",
+              "60 is three dollars higher.",
+              "The totals are different.",
+              "All required numbers are provided."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "college-career-readiness",
+    "title": "College & Career Readiness",
+    "subject": "Career & Life Skills",
+    "grades": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "summary": "Build a research-based education and career plan.",
+    "prerequisites": [],
+    "units": [
+      {
+        "title": "Interests and skills",
+        "goal": "Identify interests without fixed labels."
+      },
+      {
+        "title": "Career research",
+        "goal": "Compare verified requirements."
+      },
+      {
+        "title": "Study planning",
+        "goal": "Set attainable goals."
+      },
+      {
+        "title": "College and training",
+        "goal": "Compare costs and pathways."
+      },
+      {
+        "title": "Workplace communication",
+        "goal": "Practice professional communication."
+      },
+      {
+        "title": "Portfolio",
+        "goal": "Present an evidence-based plan."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi college and career readiness",
+        "url": "https://www.mdek12.org/secondaryeducation/college-and-career-readiness/"
+      },
+      {
+        "name": "Mississippi College- and Career-Readiness Standards",
+        "url": "https://mdek12.org/academiceducation/mississippi-college-and-career-readiness-standards/"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "Find requirements, not promises",
+        "objective": "Distinguish job skills from official credentials.",
+        "body": [
+          "An academic course teaches knowledge. A license or certification may require a specific program, exam or practical experience.",
+          "Research the role through the issuing authority and official occupational resources. Identify what you know, what you need to learn, and which claims remain unverified."
+        ],
+        "example": "For a healthcare occupation, check official credential and training requirements rather than relying on a social media advertisement.",
+        "apply": "Pick a fictional career and draft a research checklist: role, education, training, exam, issuing organization.",
+        "questions": [
+          {
+            "prompt": "Who confirms whether a required professional license has been granted?",
+            "choices": [
+              "A study app",
+              "A training advertisement",
+              "A friend",
+              "The authorized issuing body"
+            ],
+            "answer": 3,
+            "explanation": "The issuing authority determines license status.",
+            "whyNot": [
+              "A prep app cannot issue the official license.",
+              "An ad is not official confirmation.",
+              "A friend is not the issuer.",
+              ""
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Set a measurable study goal",
+        "objective": "Break one goal into observable steps.",
+        "body": [
+          "A goal such as 'study more' is difficult to evaluate. Specify the skill, a task, a time to review progress and the evidence of success.",
+          "Check whether the task is realistic. If stuck, change the method or seek a teacher's help rather than treating a practice score as your worth."
+        ],
+        "example": "Complete five original practice problems, explain two mistakes, and review them on Friday.",
+        "apply": "Create a fictional two-week plan and describe how you will adjust it if an objective is not met.",
+        "questions": [
+          {
+            "prompt": "Which goal is easiest to check?",
+            "choices": [
+              "Become perfect",
+              "Learn everything about the subject this year",
+              "Complete and review five practice items by Friday",
+              "Never make mistakes"
+            ],
+            "answer": 2,
+            "explanation": "The task and time are observable.",
+            "whyNot": [
+              "No measurable action.",
+              "Too broad to assess.",
+              "",
+              "Mistakes are part of learning."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "visual-arts",
+    "title": "Visual Arts & Design",
+    "subject": "Arts",
+    "grades": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "summary": "Explore composition, visual storytelling and design decisions.",
+    "prerequisites": [],
+    "units": [
+      {
+        "title": "Elements of art",
+        "goal": "Use shape, line, form and texture."
+      },
+      {
+        "title": "Principles of design",
+        "goal": "Use contrast, emphasis and balance."
+      },
+      {
+        "title": "Materials and process",
+        "goal": "Experiment safely."
+      },
+      {
+        "title": "Visual storytelling",
+        "goal": "Create meaning with composition."
+      },
+      {
+        "title": "Art across cultures",
+        "goal": "Analyze with historical context."
+      },
+      {
+        "title": "Portfolio",
+        "goal": "Create and reflect."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi arts education",
+        "url": "https://www.mdek12.org/secondaryeducation/arts/"
+      },
+      {
+        "name": "Mississippi College- and Career-Readiness Standards",
+        "url": "https://mdek12.org/academiceducation/mississippi-college-and-career-readiness-standards/"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "Contrast directs attention",
+        "objective": "Use contrast and layout to establish hierarchy.",
+        "body": [
+          "Contrast is the visible difference between elements, such as light and dark or large and small. Strong contrast can guide a viewer toward important information.",
+          "Balance is the arrangement of visual weight. A composition may be symmetrical or intentionally asymmetrical."
+        ],
+        "example": "A dark headline on a light poster stands out when nearby text is smaller and less visually dominant.",
+        "apply": "Make two paper posters for a fictional event. Change only the headline size and contrast; compare which communicates sooner.",
+        "questions": [
+          {
+            "prompt": "Which design most clearly emphasizes a title?",
+            "choices": [
+              "All text equally tiny",
+              "A distinct large title with strong contrast",
+              "Overlapping title and body",
+              "Title text the same color as its background"
+            ],
+            "answer": 1,
+            "explanation": "Size and contrast establish visual hierarchy.",
+            "whyNot": [
+              "Equal tiny text has little hierarchy.",
+              "",
+              "Overlap can obscure words.",
+              "Low contrast harms readability."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "From sketch to critique",
+        "objective": "Revise an original design using feedback.",
+        "body": [
+          "A design intention describes what you want viewers to notice or understand. Sketch several possibilities before selecting one.",
+          "A critique describes evidence in the design and proposes a revision. It evaluates the work, not the worth of the artist."
+        ],
+        "example": "A poster's message is hard to read because its subtitle blends into the background. Revise contrast and spacing, then compare.",
+        "apply": "Draw an original symbol for a fictional club, explain its purpose, and revise after reviewing your design.",
+        "questions": [
+          {
+            "prompt": "Which feedback is specific and useful?",
+            "choices": [
+              "It's bad",
+              "I really don't like how this poster looks",
+              "Make the title darker so it is easier to read",
+              "Change everything"
+            ],
+            "answer": 2,
+            "explanation": "It identifies a visible issue and an actionable revision.",
+            "whyNot": [
+              "Not specific.",
+              "A preference without explanation.",
+              "",
+              "No particular direction."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "health-wellness",
+    "title": "Health & Wellness",
+    "subject": "Health & Physical Education",
+    "grades": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "summary": "Learn preventive habits, decision-making and when to seek help.",
+    "prerequisites": [],
+    "units": [
+      {
+        "title": "Wellness and routines",
+        "goal": "Compare balanced habits."
+      },
+      {
+        "title": "Safety",
+        "goal": "Identify safe choices and support."
+      },
+      {
+        "title": "Nutrition literacy",
+        "goal": "Read general information."
+      },
+      {
+        "title": "Emotional wellness",
+        "goal": "Know supportive resources."
+      },
+      {
+        "title": "Media literacy",
+        "goal": "Evaluate health claims."
+      },
+      {
+        "title": "Personal plan",
+        "goal": "Draft an adaptable wellness plan."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi College- and Career-Readiness Standards",
+        "url": "https://mdek12.org/academiceducation/mississippi-college-and-career-readiness-standards/"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "A balanced daily routine",
+        "objective": "Identify habits that support studying and wellbeing.",
+        "body": [
+          "Wellness includes regular rest, appropriate movement, nourishing meals and connections with trusted people. Needs vary with age, ability and circumstances.",
+          "A learning plan should allow breaks and adapt activities. For health concerns or physical limits, consult an appropriate adult or health professional."
+        ],
+        "example": "A fictional student schedules study, a comfortable movement break, time with family and a regular bedtime.",
+        "apply": "Compare two fictional study-day schedules and add realistic rest breaks.",
+        "questions": [
+          {
+            "prompt": "Which plan supports sustained study?",
+            "choices": [
+              "Skip every break",
+              "Allow rest and an adaptable movement break",
+              "Ignore discomfort",
+              "Stay awake all night to finish everything"
+            ],
+            "answer": 1,
+            "explanation": "A balanced plan accounts for rest and individual needs.",
+            "whyNot": [
+              "Continuous work may reduce focus.",
+              "",
+              "Discomfort should not be ignored.",
+              "Sleep is important."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Health information and trusted support",
+        "objective": "Choose credible sources and seek help appropriately.",
+        "body": [
+          "A health claim online may omit context or be advertising. Look for current, evidence-based guidance from qualified health professionals and public health agencies.",
+          "This learning module does not diagnose or prescribe treatment. If worried about a symptom, seek help from a trusted adult or qualified clinician."
+        ],
+        "example": "A dramatic social media post claims one food cures every illness. Verify with qualified health guidance rather than experimenting.",
+        "apply": "Write a fictional checklist for evaluating a health claim: source, date, evidence, limitations and safe next step.",
+        "questions": [
+          {
+            "prompt": "A learner has a concerning health question. What's the most appropriate source?",
+            "choices": [
+              "A random influencer who has a large number of health followers",
+              "A qualified health professional with a trusted adult when appropriate",
+              "A practice quiz score",
+              "An anonymous comment"
+            ],
+            "answer": 1,
+            "explanation": "Appropriate professional support can address individual health questions.",
+            "whyNot": [
+              "Not necessarily qualified.",
+              "",
+              "A learning score is not a diagnosis.",
+              "Anonymous advice may be unreliable."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "physical-education",
+    "title": "Physical Education & Movement",
+    "subject": "Health & Physical Education",
+    "grades": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "summary": "Explore movement principles and inclusive activity planning.",
+    "prerequisites": [],
+    "units": [
+      {
+        "title": "Movement skills",
+        "goal": "Identify adaptable movement choices."
+      },
+      {
+        "title": "Fitness concepts",
+        "goal": "Recognize components and recovery."
+      },
+      {
+        "title": "Cooperation",
+        "goal": "Practice fair and inclusive play."
+      },
+      {
+        "title": "Activity planning",
+        "goal": "Choose safe achievable goals."
+      },
+      {
+        "title": "Wellbeing",
+        "goal": "Reflect on effort and rest."
+      },
+      {
+        "title": "Portfolio",
+        "goal": "Design an inclusive activity."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi College- and Career-Readiness Standards",
+        "url": "https://mdek12.org/academiceducation/mississippi-college-and-career-readiness-standards/"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "Inclusive movement",
+        "objective": "Adapt activity to different needs and abilities.",
+        "body": [
+          "Physical education can include many forms of movement. Participation should be adaptable and appropriate for a learner's ability and setting.",
+          "A safe plan can include comfortable movement, rest and a trusted-adult check-in. Stop if an activity causes concerning discomfort and seek guidance."
+        ],
+        "example": "A group activity offers seated upper-body movements, gentle walking or a non-movement role such as scorekeeping.",
+        "apply": "Design a fictional inclusive school activity with two participation options and a rest option.",
+        "questions": [
+          {
+            "prompt": "Which approach encourages inclusive participation?",
+            "choices": [
+              "Require identical movement",
+              "Offer adaptable options and rest",
+              "Exclude learners who need modifications",
+              "Ignore individual limits"
+            ],
+            "answer": 1,
+            "explanation": "Flexible options support participation across abilities.",
+            "whyNot": [
+              "Not everyone can do the same action.",
+              "",
+              "Exclusion is not inclusive.",
+              "Safety and individual needs matter."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Feedback and fair play",
+        "objective": "Identify constructive participation practices.",
+        "body": [
+          "Fair play emphasizes clear rules, respect, safety and honest scoring. It does not require every learner to have the same skill level.",
+          "Practice feedback can describe an action and suggest a next step. Avoid ranking a person's value by their performance."
+        ],
+        "example": "In a fictional team game, students agree on boundaries, rotate roles and encourage each participant.",
+        "apply": "Write three fair-play rules for a fictional activity and one inclusive adaptation.",
+        "questions": [
+          {
+            "prompt": "Which is constructive feedback?",
+            "choices": [
+              "You are terrible at this game and should sit out today",
+              "Nobody should help",
+              "Try a comfortable variation and ask if you'd like support",
+              "Only winning matters"
+            ],
+            "answer": 2,
+            "explanation": "It offers an actionable option and respects the learner.",
+            "whyNot": [
+              "Insulting, not constructive.",
+              "Unhelpful.",
+              "",
+              "Learning and safety matter too."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "spanish-intro",
+    "title": "Spanish I Foundations",
+    "subject": "World Languages",
+    "grades": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "summary": "Practice basic communication and notice language patterns.",
+    "prerequisites": [],
+    "units": [
+      {
+        "title": "Greetings",
+        "goal": "Use simple greetings."
+      },
+      {
+        "title": "People and places",
+        "goal": "Describe familiar contexts."
+      },
+      {
+        "title": "Everyday routines",
+        "goal": "Ask and respond to basic questions."
+      },
+      {
+        "title": "Language patterns",
+        "goal": "Recognize common structures."
+      },
+      {
+        "title": "Culture",
+        "goal": "Compare respectful communication."
+      },
+      {
+        "title": "Projects",
+        "goal": "Create short dialogues."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi world languages framework",
+        "url": "https://www.mdek12.org/secondaryeducation/worldlanguages/"
+      },
+      {
+        "name": "Mississippi College- and Career-Readiness Standards",
+        "url": "https://mdek12.org/academiceducation/mississippi-college-and-career-readiness-standards/"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "Greetings and courtesy",
+        "objective": "Recognize common Spanish greetings and polite expressions.",
+        "body": [
+          "Hola means hello. Buenos días is a morning greeting, buenas tardes is used later in the day, and buenas noches can mean good evening or good night.",
+          "Gracias means thank you. Por favor means please. Notice that the greeting depends on the context, not a rigid rule for every region."
+        ],
+        "example": "A fictional morning classroom greeting: Buenos días. ¿Cómo estás? Bien, gracias.",
+        "apply": "Write a fictional two-line dialogue for greeting a friend, then practice reading it with a teacher or language resource.",
+        "questions": [
+          {
+            "prompt": "What does gracias mean?",
+            "choices": [
+              "Please",
+              "Good night",
+              "Thank you",
+              "Tomorrow"
+            ],
+            "answer": 2,
+            "explanation": "Gracias is an expression of thanks.",
+            "whyNot": [
+              "Please is por favor.",
+              "Good night is buenas noches.",
+              "",
+              "Tomorrow is mañana."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Asking and answering",
+        "objective": "Use basic question and answer patterns.",
+        "body": [
+          "¿Cómo estás? asks how a familiar person is doing. Estoy bien means I am fine; estoy cansado or cansada means I am tired, with form varying by speaker.",
+          "In formal contexts you may hear ¿Cómo está usted? Language varies by context and community. Learn respectfully and practice listening to reliable language speakers."
+        ],
+        "example": "Fictional exchange: Hola, ¿cómo estás? Estoy bien, gracias.",
+        "apply": "Create a short invented dialogue with a greeting, question, answer and farewell. Avoid sharing personal details.",
+        "questions": [
+          {
+            "prompt": "Which question asks how someone is doing in an informal context?",
+            "choices": [
+              "¿Cómo estás?",
+              "Gracias",
+              "Buenos días",
+              "Adiós"
+            ],
+            "answer": 0,
+            "explanation": "¿Cómo estás? asks how a familiar person is doing.",
+            "whyNot": [
+              "",
+              "Thanks.",
+              "Morning greeting.",
+              "Farewell."
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

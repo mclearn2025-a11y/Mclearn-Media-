@@ -493,7 +493,7 @@ def build(out_path):
 </main>
 <footer><div class="wrap">
   <div><b>McLearn Media</b><p>Learning Headquarters · Brandon, Mississippi<br><a href="mailto:mclearn2025@gmail.com">mclearn2025@gmail.com</a></p></div>
-  <div><b>Learn</b><ul><li><a href="./tour.html">Animated campus tour</a></li><li><a href="./#schoolday">K-12 School Day</a></li><li><a href="./ged-prep.html">GED starter</a></li><li><a href="./licensing-prep.html">Licensing guide</a></li><li><a href="./#schools">Schools</a></li><li><a href="./#enroll">Start here</a></li><li><a href="./#studyhelp">Study help</a></li><li><a href="./#account">Sign in</a></li></ul></div>
+  <div><b>Learn</b><ul><li><a href="./tour.html">Animated campus tour</a></li><li><a href="./#schoolday">K-12 School Day</a></li><li><a href="./academy.html">Academic Learning Studio</a></li><li><a href="./ged-prep.html">GED starter</a></li><li><a href="./licensing-prep.html">Licensing guide</a></li><li><a href="./#schools">Schools</a></li><li><a href="./#enroll">Start here</a></li><li><a href="./#studyhelp">Study help</a></li><li><a href="./#account">Sign in</a></li></ul></div>
   <div><b>McLearn Media</b><ul><li><a href="/">McLearn Media Central</a></li><li><a href="/listen">Listen</a></li><li><a href="/privacy">Privacy and terms</a></li></ul></div>
   <p class="legal">© McLearn Media LLC. McLearn is an independent learning platform. It is not an accredited school or college and does not award academic credit or licenses. Exam courses are independent study materials, not affiliated with or endorsed by the testing companies; all trademarks belong to their owners. Course Completion Records show work completed in McLearn only.</p>
 </div></footer>

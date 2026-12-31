@@ -1,0 +1,2614 @@
+[
+  {
+    "id": "academy-algebra-i",
+    "title": "Algebra I",
+    "subject": "Mathematics",
+    "grades": [
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "summary": "Learn the language of equations, functions and mathematical models. This independently accessible starter begins with linear reasoning; quadratics, exponentials and statistics are planned units, not completed lessons. Typical grade placement varies. Existing grade 9 math practice provides additional exercises; this course adds structured instruction and new questions.",
+    "prerequisites": [
+      "Arithmetic with signed numbers and fractions",
+      "Order of operations, ratios and coordinate grids"
+    ],
+    "units": [
+      {
+        "title": "Expressions and equations",
+        "goal": "Rewrite expressions, solve one-variable linear equations and inequalities, and justify each operation."
+      },
+      {
+        "title": "Linear functions and models",
+        "goal": "Interpret slope and intercept, connect tables and graphs, and compare rates in context."
+      },
+      {
+        "title": "Systems of equations and inequalities",
+        "goal": "Solve linear systems with graphing, substitution or elimination and interpret feasibility."
+      },
+      {
+        "title": "Exponents and exponential functions",
+        "goal": "Apply exponent rules, distinguish additive and multiplicative change and construct exponential models."
+      },
+      {
+        "title": "Polynomials and quadratics",
+        "goal": "Expand and factor polynomials, solve quadratic equations, interpret roots and vertex characteristics."
+      },
+      {
+        "title": "Data, residuals and modeling project",
+        "goal": "Summarize bivariate data, fit and assess a linear model, estimate results and explain limitations."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi Department of Education — 2025 CCR Mathematics standards (corrected PDF)",
+        "url": "https://mdek12.org/wp-content/uploads/sites/41/2026/12/Correct-Math-Standards.pdf"
+      },
+      {
+        "name": "OpenStax — Elementary Algebra 2e reference",
+        "url": "https://openstax.org/books/elementary-algebra-2e/pages/preface"
+      },
+      {
+        "name": "Illustrative Mathematics — high school curriculum overview",
+        "url": "https://illustrativemathematics.org/math-curriculum/9-12-math/"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "Balance an equation and check the result",
+        "objective": "Solve multistep linear equations and verify solutions by substitution.",
+        "body": [
+          "An equation states that two expressions have the same value. An unknown is not necessarily a mystery number forever: finding a solution means finding an input that makes both sides equal. An equivalent equation keeps exactly the same solutions.",
+          "First distribute a multiplication over every term inside parentheses. Combine terms only when they have the same variable power. Add or subtract the same expression from each side to collect variable terms on one side and constants on the other.",
+          "When the remaining coefficient of x is nonzero, divide both sides by that coefficient. Then substitute the result into the original equation, not only the last step. An equation like 4x = 4x + 1 has no solution; 4x = 4x is true for every real x.",
+          "A contextual problem also has a domain. A ticket count must be a whole nonnegative number even when an algebraic equation has a fractional solution. Explain a mismatch instead of rounding automatically."
+        ],
+        "example": "Solve 3(2x − 1) + 4 = 19. Expand to 6x − 3 + 4 = 19, so 6x + 1 = 19. Subtract 1 from both sides: 6x = 18. Divide by 6: x = 3. Check: 3(6 − 1) + 4 = 19.",
+        "apply": "A school club has $82 after selling tickets for $4 each and starting with $18. Write and solve 18 + 4t = 82. Check t = 16 in the original setting and explain why t cannot be a negative fraction.",
+        "questions": [
+          {
+            "prompt": "Solve 4x + 7 = 31.",
+            "choices": [
+              "x = 6",
+              "x = 9.5",
+              "x = 24",
+              "x = 8"
+            ],
+            "answer": 0,
+            "explanation": "Subtract 7, leaving 4x = 24. Divide by 4 to get x = 6.",
+            "whyNot": [
+              "",
+              "Adding 7 instead of subtracting would not undo +7.",
+              "You stopped after subtracting; divide by 4.",
+              "4(8)+7 = 39, not 31."
+            ],
+            "breakdown": [
+              "Begin with 4x + 7 = 31.",
+              "Subtract 7 from both sides: 4x = 24.",
+              "Divide both sides by 4: x = 6.",
+              "Check 4(6)+7=31."
+            ],
+            "visual": "Balance drawing: 4 identical x blocks and 7 counters balance 31 counters. Remove 7 counters from each side, then split 24 into four equal groups of 6.",
+            "tutor": "Undo the outermost operation first. If you stopped at 24, ask: is 24 the value of x or of four x blocks?"
+          },
+          {
+            "prompt": "Solve 2(3x − 5) = x + 15.",
+            "choices": [
+              "x = 4",
+              "x = 5",
+              "x = 25",
+              "x = −5"
+            ],
+            "answer": 1,
+            "explanation": "Expand 6x − 10 = x + 15; subtract x and add 10 to get 5x = 25.",
+            "whyNot": [
+              "This results from distributing 2 to 3x but not to the −5. The correct expansion is 6x − 10.",
+              "",
+              "Divide the resulting 5x = 25 by 5.",
+              "The signs in the equivalent equation give positive 25, not −25."
+            ],
+            "breakdown": [
+              "Distribute: 6x−10=x+15.",
+              "Subtract x from both sides: 5x−10=15.",
+              "Add 10: 5x=25.",
+              "Divide by 5: x=5.",
+              "Check: 2(15−5)=20, and 5+15=20."
+            ],
+            "visual": "Equation ladder: 2(3x−5) → 6x−10 → 5x−10=15 → 5x=25 → x=5. Show each identical operation on the left and right.",
+            "tutor": "Draw two copies of 3x−5. Both contain a subtraction of 5, so the combined constant is −10, not −5."
+          },
+          {
+            "prompt": "How many solutions does 3(x + 2) = 3x + 6 have?",
+            "choices": [
+              "Exactly one real solution",
+              "No real solutions at all",
+              "Infinitely many real solutions",
+              "Exactly two real solutions"
+            ],
+            "answer": 2,
+            "explanation": "Distributing yields 3x + 6 on both sides, so every real x satisfies the equation.",
+            "whyNot": [
+              "No variable constraint remains after simplification.",
+              "The equation simplifies to a true identity, not a contradiction.",
+              "",
+              "There is no quadratic or restriction producing two possible values."
+            ],
+            "breakdown": [
+              "Expand 3(x+2): 3x+6.",
+              "Both sides are identical: 3x+6=3x+6.",
+              "Subtract 3x+6 from each side: 0=0.",
+              "The statement holds for every real x, so there are infinitely many solutions."
+            ],
+            "visual": "Two graphs of y=3x+6 coincide. Table: x=−1, 0, 2 produces y=3, 6, 12 on both sides.",
+            "tutor": "Try x=0 and x=2. Both work, but two examples alone are not proof; identical expressions establish that every x works."
+          },
+          {
+            "prompt": "A fixed $12 fee plus $6 per item totals $42. How many items were purchased?",
+            "choices": [
+              "7",
+              "9",
+              "30",
+              "5"
+            ],
+            "answer": 3,
+            "explanation": "Set 12 + 6n = 42; n = (42 − 12)/6 = 5.",
+            "whyNot": [
+              "7 comes from treating the full 42 as the per-item total and ignoring the fee.",
+              "12 + 6(9) = 66.",
+              "30 is the cost of the items, not their quantity.",
+              ""
+            ],
+            "breakdown": [
+              "Represent item count by n: 12+6n=42.",
+              "Subtract the $12 fee: item cost is $30.",
+              "Divide by $6 per item: n=5.",
+              "Check: $12+5×$6=$42."
+            ],
+            "visual": "A $42 total bar has $12 fixed on the left and five $6 item blocks on the right; the item portion totals $30.",
+            "tutor": "Separate fixed fee from variable cost. Dividing all $42 by $6 incorrectly counts the fee as an item."
+          }
+        ]
+      },
+      {
+        "title": "Slope, intercept and a break-even point",
+        "objective": "Interpret slope-intercept models and solve the intersection of two linear cost models.",
+        "body": [
+          "A linear function has a constant rate of change. In y = mx + b, m is the slope and b is the y-intercept. The slope compares change in output with change in input, so it carries units: dollars per hour, for example, rather than simply dollars.",
+          "Calculate m = (y₂ − y₁)/(x₂ − x₁) using distinct x-values. A negative slope decreases as x increases. A zero slope is horizontal. A vertical line does not have a defined finite slope and is not a function of x.",
+          "A system of two linear equations can describe a break-even problem. Set the outputs equal and solve for the common input, then calculate the common output. Parallel lines with distinct intercepts never meet; identical lines share all their points.",
+          "Decide whether the predicted intersection lies within the meaningful domain. A model may fit only a certain range of time, and fixed fees or unit rates can change outside it."
+        ],
+        "example": "Two study-room options charge A(h) = 12 + 3h and B(h) = 4 + 5h. Set 12 + 3h = 4 + 5h; 8 = 2h, so h = 4. Both totals equal $24. Below 4 hours B is less expensive; above 4 hours A is less expensive.",
+        "apply": "Invent two simple rates for a fictional printing business (fixed fee plus cost per copy). Graph each using 0, 5 and 10 copies. Calculate their intersection and decide which is cheaper at 15 copies.",
+        "questions": [
+          {
+            "prompt": "What is the slope through (1, 4) and (5, 14)?",
+            "choices": [
+              "5/2",
+              "2/5",
+              "10",
+              "14/5"
+            ],
+            "answer": 0,
+            "explanation": "The rise is 14 − 4 = 10 and the run is 5 − 1 = 4. The slope is 10/4 = 5/2.",
+            "whyNot": [
+              "",
+              "This reverses run and rise.",
+              "This is rise alone, not rise divided by run.",
+              "Use differences between both points, not coordinates of just one."
+            ],
+            "breakdown": [
+              "Use slope m=(y₂−y₁)/(x₂−x₁).",
+              "Vertical change is 14−4=10.",
+              "Horizontal change is 5−1=4.",
+              "Divide rise by run: 10/4=5/2."
+            ],
+            "visual": "Mark (1,4) and (5,14) on a grid; draw a rightward run of 4 and upward rise of 10. The line rises 5 for every 2 units right.",
+            "tutor": "Read slope as vertical change per horizontal change. If you used 4/10, you reversed rise and run."
+          },
+          {
+            "prompt": "In C(n) = 8n + 20 dollars, what does 20 represent?",
+            "choices": [
+              "The cost in dollars for each item",
+              "The fixed cost in dollars",
+              "The number of items purchased",
+              "The slope of the cost line"
+            ],
+            "answer": 1,
+            "explanation": "When n = 0, C = 20; this is the cost before any per-item charges.",
+            "whyNot": [
+              "8 is the per-item rate.",
+              "",
+              "n represents number of items.",
+              "The slope is the coefficient of n, which is 8."
+            ],
+            "breakdown": [
+              "Identify C(n)=8n+20 as a linear cost model.",
+              "8n changes when item count n changes.",
+              "Set n=0: C(0)=8(0)+20=$20.",
+              "The $20 remaining at zero items is the fixed cost."
+            ],
+            "visual": "Cost table: n=0 → $20; n=1 → $28; n=2 → $36. Plot the line through (0,20), (1,28), and (2,36).",
+            "tutor": "The intercept is what remains at zero items. $8 is the increase for one extra item; $20 is present before buying any."
+          },
+          {
+            "prompt": "At what x do y = 2x + 9 and y = 5x − 3 intersect?",
+            "choices": [
+              "x = 6",
+              "x = 12",
+              "x = 4",
+              "x = −4"
+            ],
+            "answer": 2,
+            "explanation": "2x + 9 = 5x − 3 gives 12 = 3x, so x = 4; both y-values equal 17.",
+            "whyNot": [
+              "This does not satisfy both equations.",
+              "12 equals 3x, not x.",
+              "",
+              "The equal-output equation gives positive x."
+            ],
+            "breakdown": [
+              "Set outputs equal: 2x+9=5x−3.",
+              "Subtract 2x: 9=3x−3.",
+              "Add 3 and divide by 3: 12=3x, x=4.",
+              "Check both outputs: 2(4)+9=17 and 5(4)−3=17."
+            ],
+            "visual": "At x=0 the lines have y-values 9 and −3. At x=4 both pass through (4,17), their intersection.",
+            "tutor": "An intersection means one x gives the same y in both equations. Set the two expressions equal, solve, and check both."
+          },
+          {
+            "prompt": "What can be said about y = −3x + 4 and y = −3x − 1?",
+            "choices": [
+              "They intersect at (0, 4).",
+              "They have infinitely many intersections.",
+              "They are perpendicular.",
+              "They are parallel distinct lines."
+            ],
+            "answer": 3,
+            "explanation": "Both slopes are −3, but the intercepts differ, so they do not meet.",
+            "whyNot": [
+              "The second line has intercept −1.",
+              "Their intercepts differ; identical lines would share all points.",
+              "Perpendicular nonvertical lines have slopes whose product is −1, not 9.",
+              ""
+            ],
+            "breakdown": [
+              "Identify y=mx+b in both equations.",
+              "Both slopes are −3: the lines fall 3 units per 1 unit right.",
+              "The intercepts are 4 and −1, a difference of 5.",
+              "Equal rates and distinct intercepts mean parallel lines that never intersect."
+            ],
+            "visual": "First line passes through (0,4), (1,1); second passes through (0,−1), (1,−4). Both descend 3 per step and keep a vertical gap of 5.",
+            "tutor": "Equal slopes alone do not make lines identical; their intercepts must also be equal."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "academy-geometry",
+    "title": "Geometry",
+    "subject": "Mathematics",
+    "grades": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "summary": "Develop spatial reasoning with transformations, proof, similarity, measurement and coordinate geometry. Two completed starter lessons emphasize why rules work. The full unit roadmap is planned, not a completed credit-bearing course. Existing grade 10 math practice includes geometry skills; learners may open either route independently.",
+    "prerequisites": [
+      "Algebra I readiness: solving equations, fractions, graphing points",
+      "Basic angle and shape vocabulary"
+    ],
+    "units": [
+      {
+        "title": "Definitions, constructions and angle relationships",
+        "goal": "Use points, lines, angles and distance; construct figures and justify angle claims."
+      },
+      {
+        "title": "Rigid transformations and congruence",
+        "goal": "Map figures with translations, rotations and reflections; prove triangle congruence using SSS, SAS, ASA and related criteria."
+      },
+      {
+        "title": "Similarity and right triangle reasoning",
+        "goal": "Describe dilations and use proportional reasoning, triangle similarity and the Pythagorean theorem."
+      },
+      {
+        "title": "Coordinate proof, polygons and circles",
+        "goal": "Use midpoint, slope and distance; justify quadrilateral, circle and tangent properties."
+      },
+      {
+        "title": "Measurement and solid geometry",
+        "goal": "Apply area, surface area, volume and cross-section reasoning, including scale factors."
+      },
+      {
+        "title": "Geometric modeling and probability",
+        "goal": "Model a measured design; examine geometric and conditional probability; communicate a proof."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi Department of Education — 2025 CCR Mathematics standards (corrected PDF)",
+        "url": "https://mdek12.org/wp-content/uploads/sites/41/2026/12/Correct-Math-Standards.pdf"
+      },
+      {
+        "name": "Illustrative Mathematics — high school curriculum overview",
+        "url": "https://illustrativemathematics.org/math-curriculum/9-12-math/"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "Transform a figure without changing its size",
+        "objective": "Use coordinate rules for translations, reflections and rotations; explain congruence as preserved distance.",
+        "body": [
+          "Start with an ordered pair (x, y). A translation by a units horizontally and b vertically sends it to (x+a, y+b). Apply the same rule to every vertex of a figure. Positive horizontal movement is right; positive vertical movement is up.",
+          "A reflection across the x-axis maps (x, y) to (x, −y), while reflecting across the y-axis maps it to (−x, y). A counterclockwise quarter-turn about the origin maps (x, y) to (−y, x). Check each rule using a simple point on an axis.",
+          "Translations, reflections and rotations are rigid motions: corresponding lengths and angle measures stay the same. If a sequence of rigid motions maps one figure exactly onto another, the figures are congruent. A shape may appear reversed or turned but still be congruent.",
+          "A dilation with scale factor k > 0 is different: it multiplies all distances from the center by k. Unless k = 1, it does not preserve lengths. Congruence needs the same size as well as shape."
+        ],
+        "example": "Triangle A(1, 1), B(4, 1), C(1, 3) is translated by (−2, 3). Its image is A′(−1, 4), B′(2, 4), C′(−1, 6). AB and A′B′ both have length 3; AC and A′C′ both have length 2. A translation proves congruence, without measuring every angle.",
+        "apply": "On graph paper draw a triangle at (1, 1), (3, 1), (2, 4). Reflect it across the y-axis, then turn the original triangle 90° counterclockwise about the origin. Compare corresponding side lengths and state why both images are congruent.",
+        "questions": [
+          {
+            "prompt": "Translate P(−3, 5) by (4, −2).",
+            "choices": [
+              "(1, 3)",
+              "(−7, 7)",
+              "(3, 1)",
+              "(−5, 9)"
+            ],
+            "answer": 0,
+            "explanation": "Add 4 to −3 and −2 to 5.",
+            "whyNot": [
+              "",
+              "This subtracts the translation vector instead of adding.",
+              "This swaps the two coordinates of the correct image.",
+              "This adds −2 to x and 4 to y, exchanging the horizontal and vertical moves."
+            ],
+            "breakdown": [
+              "Translation (4,−2) adds 4 to x and −2 to y.",
+              "Start at x=−3, y=5.",
+              "Calculate x′=−3+4=1 and y′=5−2=3.",
+              "Write image point (1,3)."
+            ],
+            "visual": "On a grid draw an arrow from (−3,5) four units right to (1,5), then two units down to (1,3).",
+            "tutor": "The first component is horizontal and the second vertical. A negative vertical move is down, not left."
+          },
+          {
+            "prompt": "Reflect (4, −7) across the y-axis.",
+            "choices": [
+              "(4, 7)",
+              "(−4, −7)",
+              "(−4, 7)",
+              "(−7, 4)"
+            ],
+            "answer": 1,
+            "explanation": "Reflection across the y-axis negates x and keeps y.",
+            "whyNot": [
+              "This reflects across the x-axis.",
+              "",
+              "Negating both coordinates rotates 180° about the origin.",
+              "Swapping coordinates is not the y-axis reflection rule."
+            ],
+            "breakdown": [
+              "The y-axis is vertical mirror line x=0.",
+              "Reflecting across it preserves y and negates x.",
+              "For (4,−7), x′=−4 and y′=−7.",
+              "The image is (−4,−7), four units left of the axis."
+            ],
+            "visual": "Plot (4,−7) and (−4,−7) joined by a horizontal segment whose midpoint (0,−7) lies on the mirror line.",
+            "tutor": "Fold the paper along the y-axis: the point moves left or right but keeps its height. Negate x, not y."
+          },
+          {
+            "prompt": "Rotate (2, 5) counterclockwise 90° about the origin.",
+            "choices": [
+              "(5, −2)",
+              "(−2, −5)",
+              "(−5, 2)",
+              "(2, −5)"
+            ],
+            "answer": 2,
+            "explanation": "A counterclockwise quarter-turn maps (x, y) to (−y, x).",
+            "whyNot": [
+              "This is a clockwise quarter-turn.",
+              "This is a 180° turn.",
+              "",
+              "This reflects across the x-axis."
+            ],
+            "breakdown": [
+              "The center is the origin; turn 90° counterclockwise.",
+              "Use the quarter-turn rule (x,y)→(−y,x).",
+              "Substitute (2,5) to obtain (−5,2).",
+              "The image moves from Quadrant I to Quadrant II, preserving distance from the origin."
+            ],
+            "visual": "Draw vectors from (0,0) to (2,5) and (−5,2). Both have length √29, and the second is a quarter-turn counterclockwise.",
+            "tutor": "Test the rotation on (1,0): counterclockwise moves it to (0,1). This helps remember the correct signs and order."
+          },
+          {
+            "prompt": "Which transformation changes a 5-unit segment into a 10-unit segment?",
+            "choices": [
+              "Translation by 5 units right",
+              "Reflection across the x-axis",
+              "Rotation of 90° clockwise",
+              "Dilation by a factor of 2"
+            ],
+            "answer": 3,
+            "explanation": "A dilation scales lengths by its factor; 2 × 5 = 10.",
+            "whyNot": [
+              "A translation preserves length.",
+              "A reflection preserves length.",
+              "A rotation preserves length.",
+              ""
+            ],
+            "breakdown": [
+              "Compare original length 5 and desired length 10.",
+              "Find scale factor k=10/5=2.",
+              "A dilation multiplies lengths by its positive factor.",
+              "Translations, rotations and reflections preserve length, so factor-2 dilation uniquely achieves this."
+            ],
+            "visual": "A segment from (0,0) to (5,0) dilates about the origin to (0,0)–(10,0), twice its original length.",
+            "tutor": "If you move, turn or mirror a ruler, its length stays the same. To double its length, change the scale."
+          }
+        ]
+      },
+      {
+        "title": "Similar triangles, right triangles and scale",
+        "objective": "Use corresponding sides, triangle similarity and the Pythagorean theorem in geometric reasoning.",
+        "body": [
+          "Two similar triangles have matching angles and proportional matching sides. The order of letters in a similarity statement tells which vertices correspond. If two angle pairs match, the third pair must match because the interior angles of a triangle total 180°.",
+          "When two triangles are similar, select one pair of known matching sides to find the scale factor. Multiply all matching sides by that same factor. Never divide an unrelated side by another unless the ratio connects corresponding sides.",
+          "A right triangle has two legs that meet at 90° and a longest side opposite that right angle called the hypotenuse. With leg lengths a and b and hypotenuse c, the Pythagorean theorem says a² + b² = c². Take the nonnegative square root for a length.",
+          "Lengths scale linearly, areas by k², and volumes by k³ under positive scale factor k. A drawing scaled by 2 has twice its lengths, four times its area, and (for a scaled solid) eight times its volume."
+        ],
+        "example": "A 6-unit by 8-unit right triangle has hypotenuse √(36 + 64) = 10. A similar triangle with corresponding short leg 9 has scale factor 9/6 = 1.5. The second leg is 8(1.5) = 12 and its hypotenuse is 15.",
+        "apply": "Design a rectangular poster with diagonal reinforcement. Begin with 9 by 12 units, find its diagonal, then scale the entire design by 2/3. Explain how the lengths and area change.",
+        "questions": [
+          {
+            "prompt": "Triangle sides 4, 6 and 7 correspond to a similar triangle with first side 10. What is the second side?",
+            "choices": [
+              "15",
+              "12",
+              "8",
+              "2.4"
+            ],
+            "answer": 0,
+            "explanation": "Scale factor 10/4 = 2.5; second side 6 × 2.5 = 15.",
+            "whyNot": [
+              "",
+              "Doubling is not the correct scale factor.",
+              "Adding 2 to one side does not preserve proportionality.",
+              "Dividing 6 by 2.5 shrinks rather than enlarges."
+            ],
+            "breakdown": [
+              "Match corresponding first sides 4 and 10.",
+              "Scale factor is 10/4=2.5.",
+              "Multiply second side: 6×2.5=15.",
+              "Check ratio 15/6=10/4."
+            ],
+            "visual": "Correspondence table: original 4, 6, 7; scaled 10, 15, 17.5. Draw arrows labeled ×2.5 between matching pairs.",
+            "tutor": "Similar figures use one multiplier for all matching sides. Do not add 6 to every side just because the first side increased by 6."
+          },
+          {
+            "prompt": "A right triangle has legs 5 and 12. What is its hypotenuse?",
+            "choices": [
+              "17",
+              "13",
+              "169",
+              "7"
+            ],
+            "answer": 1,
+            "explanation": "√(25 + 144) = √169 = 13.",
+            "whyNot": [
+              "Adding the leg lengths is not the Pythagorean theorem.",
+              "",
+              "This is the square of the hypotenuse.",
+              "Subtracting leg lengths does not yield the hypotenuse."
+            ],
+            "breakdown": [
+              "Identify 5 and 12 as the legs touching the right angle.",
+              "Use a²+b²=c²: 25+144=169.",
+              "Take the positive square root: c=√169=13.",
+              "Check 13²=169 and that 13 is the longest side."
+            ],
+            "visual": "Right triangle: perpendicular legs 5 and 12, opposite diagonal 13. Adjoining squares have areas 25, 144 and 169.",
+            "tutor": "Do not simply add the leg lengths. Square both legs, add those squares and take the square root."
+          },
+          {
+            "prompt": "A figure is dilated by factor 3. Its original area is 8 square units. New area?",
+            "choices": [
+              "24 square units",
+              "216 square units",
+              "72 square units",
+              "11 square units"
+            ],
+            "answer": 2,
+            "explanation": "Area scales by 3² = 9, so 8 × 9 = 72.",
+            "whyNot": [
+              "This applies linear scaling to area.",
+              "This applies cubic scaling to area.",
+              "",
+              "Additive scaling is not appropriate."
+            ],
+            "breakdown": [
+              "A scale factor of 3 multiplies every length by 3.",
+              "Area has two dimensions, both scaled by 3.",
+              "Area multiplier is 3²=9.",
+              "New area equals 8×9=72 square units."
+            ],
+            "visual": "A 2-by-4 rectangle has area 8. Factor-3 dilation makes it 6-by-12, showing 72 unit squares.",
+            "tutor": "If lengths triple horizontally and vertically, the number of unit squares grows by 3×3, not just by 3."
+          },
+          {
+            "prompt": "Which fact alone establishes similarity for two triangles?",
+            "choices": [
+              "Both triangles have exactly the same area.",
+              "Both triangles have one side of equal length.",
+              "Both triangles have the same perimeter.",
+              "Two corresponding angle pairs are equal."
+            ],
+            "answer": 3,
+            "explanation": "Two equal angle pairs imply the third matches, so AA establishes similarity.",
+            "whyNot": [
+              "Equal area does not ensure equal angles or proportional sides.",
+              "One side does not constrain shape.",
+              "Different shapes can share a perimeter.",
+              ""
+            ],
+            "breakdown": [
+              "All angles in a Euclidean triangle sum to 180°.",
+              "When two corresponding angle pairs match, their third angles must also match.",
+              "AA similarity establishes equal shape and proportional corresponding sides.",
+              "An equal area, side or perimeter alone cannot force matching angles."
+            ],
+            "visual": "Draw different-sized triangles with both labeled 40°, 60°, and 80°. Corresponding angle arcs match although lengths differ.",
+            "tutor": "Choose facts that guarantee the same shape. Two matching angles do; shapes with the same perimeter can have different angles."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "academy-algebra-ii",
+    "title": "Algebra II",
+    "subject": "Mathematics",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "summary": "Extend Algebra I to nonlinear families: quadratic, polynomial, exponential, logarithmic, rational and more. Starter lessons address solving quadratic equations and modeling exponential change. The proposed unit plan and existing grade 11 math practice are distinct from completed instruction.",
+    "prerequisites": [
+      "Algebra I: equations, factoring foundations and linear functions",
+      "Comfort with exponent rules and graph interpretation"
+    ],
+    "units": [
+      {
+        "title": "Function families and operations",
+        "goal": "Analyze domain, range, transformations, composition and piecewise definitions."
+      },
+      {
+        "title": "Quadratics and complex numbers",
+        "goal": "Complete the square, factor, apply the quadratic formula, use complex roots and interpret graph features."
+      },
+      {
+        "title": "Polynomial functions",
+        "goal": "Analyze end behavior, zeros and multiplicity; divide polynomials and relate factors and roots."
+      },
+      {
+        "title": "Rational and radical functions",
+        "goal": "Solve equations with domain restrictions; identify removable holes and asymptotes; check extraneous roots."
+      },
+      {
+        "title": "Exponential and logarithmic functions",
+        "goal": "Model growth and decay, apply inverse relationships and solve exponential/log equations."
+      },
+      {
+        "title": "Sequences, probability and modeling project",
+        "goal": "Use arithmetic/geometric sequences, combinatorics and probability; compare models and justify predictions."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi Department of Education — 2025 CCR Mathematics standards (corrected PDF)",
+        "url": "https://mdek12.org/wp-content/uploads/sites/41/2026/12/Correct-Math-Standards.pdf"
+      },
+      {
+        "name": "OpenStax — Algebra and Trigonometry 2e reference",
+        "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/preface"
+      },
+      {
+        "name": "Illustrative Mathematics — high school curriculum overview",
+        "url": "https://illustrativemathematics.org/math-curriculum/9-12-math/"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "Find quadratic roots and interpret them",
+        "objective": "Factor quadratic expressions and apply the quadratic formula when factoring is difficult.",
+        "body": [
+          "A quadratic equation can be written ax² + bx + c = 0 with a ≠ 0. Roots are input values where the polynomial is zero; real roots are x-intercepts. If the expression equals a nonzero number, first subtract that number from both sides.",
+          "For a monic quadratic x² + bx + c, try two numbers whose product is c and sum is b. Factoring makes the zero-product property useful: if a product of real numbers is zero, at least one factor must be zero.",
+          "The quadratic formula x = (−b ± √(b² − 4ac))/(2a) works even when factoring over integers is impossible. The discriminant D = b² − 4ac predicts the real solution count: D > 0 gives two distinct real roots, D = 0 gives one repeated real root, and D < 0 gives no real roots.",
+          "Check any solution in the original equation; for a physical model, consider units and realistic input restrictions. A negative time may be an algebraic root but outside the intended domain."
+        ],
+        "example": "Solve 2x² − 3x − 2 = 0. Factor (2x + 1)(x − 2) = 0. Thus x = −1/2 or x = 2. The quadratic formula gives (3 ± √25)/4, the same pair.",
+        "apply": "A fictional model gives a ball height h(t) = −5t² + 15t + 20 meters for t ≥ 0. Solve h(t) = 0 by dividing by −5, factor t² − 3t − 4 = 0, and explain why only t = 4 seconds is in the model's physical domain.",
+        "questions": [
+          {
+            "prompt": "Solve x² − 7x + 10 = 0.",
+            "choices": [
+              "x = 2 or x = 5",
+              "x = −2 or −5",
+              "x = 7 or 10",
+              "x = 3 or 4"
+            ],
+            "answer": 0,
+            "explanation": "Factor (x − 2)(x − 5); each zero makes the product zero.",
+            "whyNot": [
+              "",
+              "These values would be roots of x² + 7x + 10.",
+              "Coefficients are not generally roots.",
+              "These have sum 7 but product 12, not 10."
+            ],
+            "breakdown": [
+              "Begin x²−7x+10=0.",
+              "Find factors of 10 whose sum is −7: −2 and −5.",
+              "Factor (x−2)(x−5)=0.",
+              "Set each factor to zero: x=2 or x=5.",
+              "Check: 4−14+10=0 and 25−35+10=0."
+            ],
+            "visual": "The upward parabola y=x²−7x+10 crosses the x-axis at (2,0) and (5,0), with symmetry axis x=3.5.",
+            "tutor": "The factor numbers are −2 and −5, but the roots are +2 and +5 because x−2 and x−5 must equal zero."
+          },
+          {
+            "prompt": "What is the discriminant of 3x² + 4x + 2 = 0?",
+            "choices": [
+              "8",
+              "−8",
+              "40",
+              "−24"
+            ],
+            "answer": 1,
+            "explanation": "D = 4² − 4(3)(2) = 16 − 24 = −8.",
+            "whyNot": [
+              "The subtraction order matters.",
+              "",
+              "The formula subtracts 4ac; it does not add.",
+              "This ignores b²."
+            ],
+            "breakdown": [
+              "Identify a=3, b=4, c=2.",
+              "Use discriminant D=b²−4ac.",
+              "Calculate 16−4(3)(2)=16−24.",
+              "Thus D=−8; a negative discriminant means no real roots."
+            ],
+            "visual": "Graph y=3x²+4x+2 opening upward, with minimum (−2/3,2/3) above the horizontal axis. No real x-intercepts.",
+            "tutor": "Subtract 4ac from b² in that order. Write 16−24 on its own line rather than reversing or adding."
+          },
+          {
+            "prompt": "How many distinct real roots does x² + 6x + 9 = 0 have?",
+            "choices": [
+              "None",
+              "Two",
+              "One",
+              "Infinitely many"
+            ],
+            "answer": 2,
+            "explanation": "(x + 3)² = 0 has repeated root −3; discriminant is zero.",
+            "whyNot": [
+              "A zero discriminant still gives a real root.",
+              "The two formula branches coincide.",
+              "",
+              "The equation is not an identity."
+            ],
+            "breakdown": [
+              "Factor x²+6x+9 as (x+3)².",
+              "Set this square equal to zero.",
+              "The only solution is x+3=0, so x=−3.",
+              "The factor repeats, but there is one distinct root."
+            ],
+            "visual": "The parabola y=(x+3)² touches the x-axis at its vertex (−3,0) and rises on both sides.",
+            "tutor": "A repeated root appears twice in factored notation; counting distinct roots means counting different numerical values."
+          },
+          {
+            "prompt": "Solve x² = 18 exactly.",
+            "choices": [
+              "x = 3√2 only",
+              "x = ±9",
+              "x = ±18",
+              "x = ±3√2"
+            ],
+            "answer": 3,
+            "explanation": "Taking square roots gives ±√18 = ±3√2.",
+            "whyNot": [
+              "Both positive and negative square to 18.",
+              "81 is not 18.",
+              "324 is not 18.",
+              ""
+            ],
+            "breakdown": [
+              "Start with x²=18.",
+              "Taking square roots gives x=±√18 because both signs square to 18.",
+              "Factor 18=9×2, so √18=3√2.",
+              "Both (+3√2)² and (−3√2)² are 18."
+            ],
+            "visual": "Graph y=x² and y=18, intersecting at x=−3√2 and x=3√2, symmetric about the y-axis.",
+            "tutor": "Remember ± when solving a squared variable equal to a positive number; the principal square root alone yields one positive magnitude."
+          }
+        ]
+      },
+      {
+        "title": "Exponential growth, decay and logarithmic reasoning",
+        "objective": "Build a multiplicative model and solve simple exponential equations.",
+        "body": [
+          "A quantity with a fixed percentage change per equal interval is exponential. The basic form A(t) = A₀bᵗ has starting amount A₀ and a positive base b. Growth uses b > 1, while 0 < b < 1 gives decay. A percentage increase p is represented by 1 + p as a decimal; a decrease p by 1 − p.",
+          "Do not confuse equal absolute change with equal percent change: adding 15 each year is linear, multiplying by 1.15 each year is exponential. Express the time unit consistently with the given growth factor.",
+          "Taking a logarithm answers the question: what exponent produces this positive result? If bˣ = c, then x = log_b(c), where b > 0, b ≠ 1 and c > 0. Change of base gives log_b(c) = ln(c)/ln(b).",
+          "A forecast is conditional on the model. Exponential growth cannot usually continue forever in a system with finite resources. State assumptions and do not imply certainty from a fitted model."
+        ],
+        "example": "A collection of 200 fictional downloads increases 20% each week. After three weeks A(3) = 200(1.2)³ = 345.6, about 346 downloads under the model. To find when the model reaches 400, solve 1.2ᵗ = 2; t = ln 2 / ln 1.2 ≈ 3.80 weeks.",
+        "apply": "Start with 500 units. Compare growth at 8% per year with an increase of 40 units per year over 0–5 years. Make a table, graph both, and describe where the models differ.",
+        "questions": [
+          {
+            "prompt": "A $500 quantity decreases by 10% each interval. Which expression models its value after t intervals?",
+            "choices": [
+              "500(0.90)ᵗ",
+              "500(0.10)ᵗ",
+              "500(1.10)ᵗ",
+              "500 − 10t"
+            ],
+            "answer": 0,
+            "explanation": "A 10% decrease leaves 90% of the preceding value each interval.",
+            "whyNot": [
+              "",
+              "This keeps only 10%, a 90% decrease.",
+              "This increases rather than decreases.",
+              "This subtracts 10 units, not 10% of the current value."
+            ],
+            "breakdown": [
+              "The initial amount is 500 at t=0.",
+              "A 10% decrease leaves 100%−10%=90% of each current amount.",
+              "Convert 90% to 0.90, repeated each interval.",
+              "The result after t intervals is 500(0.90)ᵗ."
+            ],
+            "visual": "Table: t=0 → 500, 1 → 450, 2 → 405, 3 → 364.5. The graph decreases by a shrinking absolute amount.",
+            "tutor": "The 10% is removed. A multiplier of 0.10 would keep the removed portion, not the remaining 90%."
+          },
+          {
+            "prompt": "What is the value of 150(1.10)²?",
+            "choices": [
+              "180",
+              "181.5",
+              "165",
+              "151.21"
+            ],
+            "answer": 1,
+            "explanation": "150 × 1.21 = 181.5.",
+            "whyNot": [
+              "This takes 10% of the original amount twice, ignoring compounding.",
+              "",
+              "This applies only one interval.",
+              "This adds the growth factor instead of multiplying."
+            ],
+            "breakdown": [
+              "Multiply 150 by 1.10 for the first interval: 165.",
+              "Multiply that new amount by 1.10 in the second interval.",
+              "Equivalently 1.10²=1.21; 150×1.21=181.5.",
+              "There are two compounding intervals."
+            ],
+            "visual": "Table: interval 0: 150; interval 1: 165 (+15); interval 2: 181.5 (+16.5). Both percentage increases are 10%.",
+            "tutor": "The second 10% uses 165 rather than the original 150. Update the amount after each multiplication."
+          },
+          {
+            "prompt": "Solve 3ˣ = 81.",
+            "choices": [
+              "x = 27",
+              "x = 3",
+              "x = 4",
+              "x = 9"
+            ],
+            "answer": 2,
+            "explanation": "3 × 3 × 3 × 3 = 81.",
+            "whyNot": [
+              "81/3 is not the exponent.",
+              "3³ = 27.",
+              "",
+              "3⁹ is far greater than 81."
+            ],
+            "breakdown": [
+              "Recognize 3ˣ=81 as an exponential equation.",
+              "Express 81 as 3×3×3×3=3⁴.",
+              "Equal powers of base 3 have equal exponents, so 3ˣ=3⁴ implies x=4.",
+              "Check 3⁴=81."
+            ],
+            "visual": "Table: x=1 → 3, 2 → 9, 3 → 27, 4 → 81. y=81 intersects the exponential graph at (4,81).",
+            "tutor": "An exponent counts repetitions of a base as a factor. Dividing 81 by 3 once produces 27, not the exponent."
+          },
+          {
+            "prompt": "Which is equivalent to log₂(32) = 5?",
+            "choices": [
+              "5² = 32",
+              "32² = 5",
+              "2 × 5 = 32",
+              "2⁵ = 32"
+            ],
+            "answer": 3,
+            "explanation": "Logarithmic notation identifies the exponent that gives the argument.",
+            "whyNot": [
+              "The base and exponent are incorrectly exchanged.",
+              "The argument is not the base.",
+              "Logarithms encode powers, not ordinary multiplication.",
+              ""
+            ],
+            "breakdown": [
+              "Identify base 2, argument 32, exponent 5 in log₂(32)=5.",
+              "By the logarithm definition, base raised to exponent gives the argument.",
+              "Write 2⁵=32.",
+              "Verify by multiplying five factors of 2."
+            ],
+            "visual": "Power table: 2¹=2, 2²=4, 2³=8, 2⁴=16, 2⁵=32. The log asks which power yields 32.",
+            "tutor": "Read the log aloud: “What power of 2 makes 32?” Keep base 2 and put the answer 5 in the exponent."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "academy-trigonometry",
+    "title": "Trigonometry",
+    "subject": "Mathematics",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "summary": "Study angles, triangle ratios and circular motion as an independent math subject. This starter covers right-triangle ratios and unit-circle/periodic-function foundations. It is a supplemental pathway, not a claim that Mississippi mandates a separate trigonometry course or that the listed planned units are fully developed.",
+    "prerequisites": [
+      "Geometry: similarity and right triangles",
+      "Algebra II readiness: equations, graphs and radicals"
+    ],
+    "units": [
+      {
+        "title": "Right-triangle ratios and angle measure",
+        "goal": "Connect similar triangles to sine, cosine and tangent; model distances and convert degrees/radians."
+      },
+      {
+        "title": "Unit circle and exact values",
+        "goal": "Define sine and cosine across all quadrants; use reference angles and coterminal angles."
+      },
+      {
+        "title": "Trigonometric graphs and models",
+        "goal": "Compare periodic functions, amplitude, period, shifts and rates in context."
+      },
+      {
+        "title": "Identities and equations",
+        "goal": "Use reciprocal, quotient and Pythagorean identities, verify transformations and solve equations on intervals."
+      },
+      {
+        "title": "Non-right triangles",
+        "goal": "Apply laws of sines and cosines, analyze ambiguous cases and compute area from sides and an included angle."
+      },
+      {
+        "title": "Applications, polar and vectors",
+        "goal": "Use periodic data, resolve vector components, interpret polar coordinates and complete a modeling task."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi Department of Education — 2025 CCR Mathematics standards (corrected PDF)",
+        "url": "https://mdek12.org/wp-content/uploads/sites/41/2026/12/Correct-Math-Standards.pdf"
+      },
+      {
+        "name": "OpenStax — Algebra and Trigonometry 2e reference",
+        "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/preface"
+      },
+      {
+        "name": "OpenStax — Precalculus 2e reference",
+        "url": "https://openstax.org/books/precalculus-2e/pages/preface"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "Right-triangle ratios and angle of a ramp",
+        "objective": "Choose sine, cosine or tangent by identifying sides relative to an acute angle.",
+        "body": [
+          "In a right triangle, name sides relative to a chosen acute angle θ: opposite faces it, adjacent touches it (but is not the hypotenuse), and the hypotenuse is opposite the 90° angle. If you change the chosen acute angle, opposite and adjacent may switch.",
+          "The ratios are sin θ = opposite/hypotenuse, cos θ = adjacent/hypotenuse, and tan θ = opposite/adjacent. Similar right triangles with the same angle have proportional corresponding sides, so these ratios depend on the angle, not the size of the triangle.",
+          "To find an unknown side, select the ratio containing one known side and the desired side; plug values into the equation and isolate the variable. To find an acute angle from a ratio, use the appropriate inverse trigonometric function on a calculator in the requested degree or radian mode.",
+          "Angle measurement in radians compares arc length with radius: θ = s/r. One full rotation is 2π radians = 360°, so multiply degrees by π/180 to convert to radians."
+        ],
+        "example": "A right triangle has opposite side 9 and adjacent side 12 relative to θ, giving hypotenuse 15. Then sin θ = 9/15 = 3/5, cos θ = 4/5, tan θ = 3/4. On a degree-mode calculator θ = arctan(3/4) ≈ 36.87°.",
+        "apply": "Draw a fictional triangular display with a horizontal run of 16 units and rise 12 units. Compute all three ratios for the base angle and estimate its measure with a calculator. This is a mathematical sketch, not a construction or safety specification.",
+        "questions": [
+          {
+            "prompt": "For an acute θ, opposite = 7, adjacent = 24, hypotenuse = 25. What is sin θ?",
+            "choices": [
+              "7/25",
+              "24/25",
+              "7/24",
+              "25/7"
+            ],
+            "answer": 0,
+            "explanation": "Sine is opposite over hypotenuse.",
+            "whyNot": [
+              "",
+              "That is cosine.",
+              "That is tangent.",
+              "That is the reciprocal of sine."
+            ],
+            "breakdown": [
+              "Identify opposite 7 and hypotenuse 25.",
+              "Recall sine=opposite/hypotenuse.",
+              "Substitute sin θ=7/25.",
+              "Adjacent length 24 is not used for sine."
+            ],
+            "visual": "Draw a 7–24–25 right triangle with θ opposite length 7 and longest side 25. Highlight ratio 7/25.",
+            "tutor": "Label the sides relative to θ first. Sine uses opposite and hypotenuse; cosine uses adjacent and hypotenuse."
+          },
+          {
+            "prompt": "An acute angle has tan θ = 3/8. Adjacent side = 16. What is the opposite side?",
+            "choices": [
+              "24",
+              "6",
+              "3/128",
+              "128/3"
+            ],
+            "answer": 1,
+            "explanation": "opposite/16 = 3/8, so opposite = 16 × 3/8 = 6.",
+            "whyNot": [
+              "This does not give opposite/adjacent = 3/8.",
+              "",
+              "Multiply the adjacent side by the ratio, rather than dividing the ratio by 16.",
+              "This uses the reciprocal ratio."
+            ],
+            "breakdown": [
+              "Recall tan θ=opposite/adjacent.",
+              "Let opposite be o: o/16=3/8.",
+              "Multiply by 16: o=16×3/8.",
+              "Simplify to 6; check 6/16=3/8."
+            ],
+            "visual": "Draw similar triangles with adjacent 8 and 16, and opposite 3 and 6. Both matching sides in the second are double.",
+            "tutor": "Think of 3/8 as opposite per adjacent. Doubling adjacent from 8 to 16 doubles opposite from 3 to 6."
+          },
+          {
+            "prompt": "Convert 150° to radians.",
+            "choices": [
+              "6π/5",
+              "5π/3",
+              "5π/6",
+              "π/6"
+            ],
+            "answer": 2,
+            "explanation": "150 × π/180 = 5π/6.",
+            "whyNot": [
+              "The fraction is inverted.",
+              "This equals 300°.",
+              "",
+              "This equals 30°."
+            ],
+            "breakdown": [
+              "A half-turn is 180°=π radians.",
+              "Use radians=degrees×π/180.",
+              "Apply 150π/180.",
+              "Reduce 150/180 by 30 to get 5π/6 radians."
+            ],
+            "visual": "Mark 150° on a unit circle, 30° before the half-turn. Five 30° steps each equal π/6, so their sum is 5π/6.",
+            "tutor": "Use π/180 for degrees to radians, not its reciprocal. Since 150°<180°, the result should be less than π."
+          },
+          {
+            "prompt": "If a circle has radius 4 and arc length 6, what angle in radians subtends the arc?",
+            "choices": [
+              "24",
+              "2/3",
+              "6π",
+              "1.5"
+            ],
+            "answer": 3,
+            "explanation": "θ = s/r = 6/4 = 1.5.",
+            "whyNot": [
+              "Multiply radius and angle to get arc length; here divide.",
+              "This reverses radius and arc length.",
+              "Radians are arc length divided by radius; π is not automatically needed.",
+              ""
+            ],
+            "breakdown": [
+              "Use the definition θ=s/r.",
+              "Here arc length is 6 and radius is 4.",
+              "Divide 6/4=1.5 radians.",
+              "Check arc length rθ=4×1.5=6."
+            ],
+            "visual": "Circle sector: radius 4, curved arc 6, central angle 1.5 radians. The arc is 1.5 radius-lengths long.",
+            "tutor": "Radians measure how many radius-lengths fit along an arc. Divide arc length by radius; do not multiply or reverse."
+          }
+        ]
+      },
+      {
+        "title": "Unit-circle values and periodic graphs",
+        "objective": "Determine exact values by reference angle and analyze amplitude and period of simple sinusoidal functions.",
+        "body": [
+          "On the radius-one circle, a point at angle θ measured from the positive x-axis has coordinates (cos θ, sin θ). Positive angles turn counterclockwise; one full turn adds 2π without changing the point. Sine is the y-coordinate and cosine is the x-coordinate.",
+          "Reference angles give familiar magnitudes. At 30° (π/6), sine is 1/2 and cosine is √3/2. At 45° (π/4), both are √2/2. At 60° (π/3), sine is √3/2 and cosine is 1/2. Use the quadrant signs: x negative on the left, y negative below the axis.",
+          "The graph y = A sin(Bx) + D has amplitude |A| and middle line y = D. For B ≠ 0 and x in radians its period is 2π/|B|. Its maximum and minimum are D + |A| and D − |A|. Increasing |B| makes cycles repeat more quickly; adding D shifts all values upward or downward.",
+          "Check your answers using a sketch and extremes. Tangent is sin θ/cos θ when cos θ ≠ 0; it is undefined at odd multiples of π/2 and repeats every π."
+        ],
+        "example": "At θ = 5π/6, the reference angle is π/6 in Quadrant II. Sine is positive 1/2 and cosine is negative −√3/2. For y = 4 sin(2x) + 1, amplitude is 4, period is π, midline is 1, and the range is −3 to 5.",
+        "apply": "Create a periodic model for a fictional rotating art display with vertical center 8 units, radius 3 units, and one turn every 10 seconds. Give a sine formula and calculate its minimum and maximum. Plot one cycle on graph paper.",
+        "questions": [
+          {
+            "prompt": "What is cos(2π/3)?",
+            "choices": [
+              "−1/2",
+              "1/2",
+              "√3/2",
+              "−√3/2"
+            ],
+            "answer": 0,
+            "explanation": "2π/3 is in Quadrant II with reference angle π/3; cosine is negative there.",
+            "whyNot": [
+              "",
+              "This is the magnitude but the quadrant sign is negative.",
+              "This is the positive sine value at that angle.",
+              "The reference-angle cosine is 1/2, not √3/2."
+            ],
+            "breakdown": [
+              "2π/3 equals 120°, in Quadrant II.",
+              "Reference angle is π−2π/3=π/3.",
+              "Reference cosine magnitude is cos(π/3)=1/2.",
+              "The x-coordinate is negative in Quadrant II, so cosine is −1/2."
+            ],
+            "visual": "Unit-circle ray at 120° ends at (−1/2,√3/2). Highlight the x-coordinate to the left of the vertical axis.",
+            "tutor": "Use the reference angle for magnitude, then quadrant for sign. Quadrant II has negative x (cosine) and positive y (sine)."
+          },
+          {
+            "prompt": "What is sin(7π/6)?",
+            "choices": [
+              "1/2",
+              "−1/2",
+              "−√3/2",
+              "0"
+            ],
+            "answer": 1,
+            "explanation": "7π/6 lies in Quadrant III with reference angle π/6; sine is negative.",
+            "whyNot": [
+              "The quadrant sign is negative.",
+              "",
+              "This is the cosine at that angle.",
+              "Sine is zero at integer multiples of π, not 7π/6."
+            ],
+            "breakdown": [
+              "7π/6 equals 210°, in Quadrant III.",
+              "Reference angle is 7π/6−π=π/6.",
+              "Reference sine magnitude is 1/2.",
+              "The y-coordinate is negative in Quadrant III, giving −1/2."
+            ],
+            "visual": "Unit-circle ray at 210° ends at (−√3/2,−1/2). Highlight the downward y-coordinate.",
+            "tutor": "Sine reads the vertical coordinate. Once you find the 30° reference angle, ask whether the ray is above or below the horizontal axis."
+          },
+          {
+            "prompt": "What is the period of y = 3 sin(4x) − 2, with x in radians?",
+            "choices": [
+              "3",
+              "8π",
+              "π/2",
+              "2π"
+            ],
+            "answer": 2,
+            "explanation": "The period is 2π/4 = π/2.",
+            "whyNot": [
+              "3 is the amplitude.",
+              "Divide rather than multiply 2π by 4.",
+              "",
+              "The 4 changes the period."
+            ],
+            "breakdown": [
+              "The basic sine function repeats after 2π radians.",
+              "Inside coefficient B=4.",
+              "Period formula T=2π/abs(B) gives 2π/4.",
+              "Simplify to π/2; adding π/2 to x adds 2π to 4x."
+            ],
+            "visual": "One cycle y=3sin(4x)−2: x=0 gives −2, π/8 gives 1, π/4 gives −2, 3π/8 gives −5, π/2 returns to −2.",
+            "tutor": "Amplitude 3 affects height, and −2 the midline. Only the 4 inside sine changes period; the wave cycle takes one fourth of 2π."
+          },
+          {
+            "prompt": "What is the range of y = −5 cos(x) + 2?",
+            "choices": [
+              "[−5, 5]",
+              "[−7, 3]",
+              "[2, 7]",
+              "[−3, 7]"
+            ],
+            "answer": 3,
+            "explanation": "The amplitude is |−5| = 5 and middle line is 2, giving [2−5, 2+5].",
+            "whyNot": [
+              "This ignores the upward shift of 2.",
+              "This corresponds to a downward shift by 2.",
+              "Cosine also attains negative values, so the range extends below the midline.",
+              ""
+            ],
+            "breakdown": [
+              "Cosine has range [−1,1].",
+              "Multiplying by −5 reflects and scales to [−5,5].",
+              "Adding 2 shifts both endpoints: −5+2=−3 and 5+2=7.",
+              "Both extremes occur, so range is the closed interval [−3,7]."
+            ],
+            "visual": "Plot y=−5cos(x)+2 with midline y=2, minimum (0,−3), maximum (π,7), and next minimum (2π,−3).",
+            "tutor": "Negative 5 flips the wave but the amplitude is positive 5. Move 5 up and down from the midline 2."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "academy-precalculus",
+    "title": "Precalculus",
+    "subject": "Mathematics",
+    "grades": [
+      "11",
+      "12"
+    ],
+    "summary": "Prepare for advanced function modeling and calculus. The starter covers polynomial/rational features and function composition/inverses. The listed units outline future work; not an authorized or comprehensive AP Precalculus course. Existing grade 12 math practice offers related skills independently.",
+    "prerequisites": [
+      "Completed or comparable Algebra II and geometry",
+      "Trigonometry readiness with radians and unit-circle definitions"
+    ],
+    "units": [
+      {
+        "title": "Function analysis and transformations",
+        "goal": "Use equations, graphs, tables and context; analyze domains, ranges, intercepts, continuity and rates."
+      },
+      {
+        "title": "Polynomial and rational models",
+        "goal": "Interpret zeros, multiplicity, end behavior, holes and asymptotes; solve contextual constraints."
+      },
+      {
+        "title": "Exponential and logarithmic models",
+        "goal": "Interpret growth, decay, inverse functions, transformations and model comparisons."
+      },
+      {
+        "title": "Trigonometric and polar models",
+        "goal": "Work with unit-circle functions, graphs, trigonometric equations and polar coordinates."
+      },
+      {
+        "title": "Compositions, inverses, vectors and parametric equations",
+        "goal": "Study combined functions, domain constraints, inverse restrictions and geometric representations."
+      },
+      {
+        "title": "Sequences and calculus readiness",
+        "goal": "Analyze arithmetic/geometric sequences, explore local behavior and prepare for limits through a capstone model."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi Department of Education — 2025 CCR Mathematics standards (corrected PDF)",
+        "url": "https://mdek12.org/wp-content/uploads/sites/41/2026/12/Correct-Math-Standards.pdf"
+      },
+      {
+        "name": "OpenStax — Precalculus 2e reference",
+        "url": "https://openstax.org/books/precalculus-2e/pages/preface"
+      },
+      {
+        "name": "College Board — AP Precalculus overview (reference only)",
+        "url": "https://apcentral.collegeboard.org/courses/ap-precalculus"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "Zeros, holes and vertical asymptotes",
+        "objective": "Analyze polynomial zeros and rational functions while preserving the original domain.",
+        "body": [
+          "A polynomial is a sum of constant multiples of nonnegative integer powers of x. The factored form shows zeros: if (x − a) appears as a factor then x = a is a zero. Its multiplicity is the exponent of the factor. Odd multiplicity crosses the horizontal axis; even multiplicity touches and turns in a neighborhood of the zero.",
+          "The leading term determines polynomial end behavior. For example, a polynomial with positive leading coefficient and even degree goes upward at both distant ends; a positive leading coefficient and odd degree goes downward on the left and upward on the right.",
+          "A rational function is a quotient of polynomials. Before canceling factors, note the x-values where the original denominator is zero; those values are permanently excluded from its domain. A canceled zero may leave a removable hole, while a zero remaining in the denominator after all common factors cancel yields a vertical asymptote.",
+          "Distinguish the original expression from a simplified rule with an explicitly restricted domain. A hole has a finite approaching height; an asymptote describes unbounded behavior on at least one side. Use factorization and a graph to verify."
+        ],
+        "example": "For R(x) = (x² − 9)/(x² − x − 6), factor to [(x − 3)(x + 3)]/[(x − 3)(x + 2)]. Exclude both 3 and −2. The simplified rule is (x + 3)/(x + 2), so x = 3 has a hole at y = 6/5, and x = −2 has a vertical asymptote.",
+        "apply": "Compare f(x) = (x − 4)²(x + 1) with g(x) = f(x)/(x − 4). Sketch both, mark zeros and their multiplicities, and explain why the simplified expression for g retains an excluded input at x = 4.",
+        "questions": [
+          {
+            "prompt": "What are the zeros of p(x) = (x − 2)²(x + 5)?",
+            "choices": [
+              "2 and −5",
+              "−2 and 5",
+              "2 only",
+              "−5 only"
+            ],
+            "answer": 0,
+            "explanation": "A product is zero when a factor is zero: x − 2 = 0 or x + 5 = 0.",
+            "whyNot": [
+              "",
+              "The signs of both zeros are reversed.",
+              "The factor x + 5 also has a zero.",
+              "The repeated factor still gives a zero at 2."
+            ],
+            "breakdown": [
+              "The function is factored as (x−2)²(x+5).",
+              "Set x−2=0: x=2, multiplicity two.",
+              "Set x+5=0: x=−5, multiplicity one.",
+              "Those two inputs make the product zero."
+            ],
+            "visual": "Graph y=(x−2)²(x+5): cross at (−5,0), touch and turn at (2,0); odd versus even multiplicity.",
+            "tutor": "Find the input making each parenthesis vanish. The sign printed inside a factor is not necessarily the sign of the root."
+          },
+          {
+            "prompt": "For f(x) = (x − 1)⁴(x + 3), what does the graph do near x = 1?",
+            "choices": [
+              "Crosses the x-axis.",
+              "Touches the x-axis and turns.",
+              "Has a vertical asymptote.",
+              "Has a hole."
+            ],
+            "answer": 1,
+            "explanation": "The multiplicity at 1 is even (4); the other factor is nonzero near 1.",
+            "whyNot": [
+              "Even multiplicity does not change sign near the zero.",
+              "",
+              "f is a polynomial and finite at x = 1.",
+              "Polynomials are defined at x = 1."
+            ],
+            "breakdown": [
+              "The factor (x−1)⁴ gives a zero at x=1 with even multiplicity 4.",
+              "The fourth power is positive on either side of x=1.",
+              "The other factor x+3 is positive close to 1.",
+              "The product is positive just left and right, zero at 1: it touches and turns."
+            ],
+            "visual": "Sketch positive values near x=0.9 and x=1.1 and zero at (1,0), a flattened touch, not a crossing.",
+            "tutor": "A power of 4 cannot change sign near its zero. Test an x just below and above 1 to observe the same positive sign."
+          },
+          {
+            "prompt": "For R(x) = (x² − 16)/(x − 4), what is true at x = 4?",
+            "choices": [
+              "R is defined there, with R(4) = 8.",
+              "R has a vertical asymptote at x = 4.",
+              "R is undefined with a hole at height 8.",
+              "R is defined there, with R(4) = 0."
+            ],
+            "answer": 2,
+            "explanation": "Factor and cancel x − 4 for x ≠ 4; x + 4 approaches 8 at 4 but R is originally undefined.",
+            "whyNot": [
+              "The simplified expression's limit is 8, but the original denominator is zero.",
+              "The denominator factor cancels; the limit is finite.",
+              "",
+              "0/0 is undefined, not zero."
+            ],
+            "breakdown": [
+              "Exclude x=4 because the original denominator x−4 is zero there.",
+              "Factor numerator (x−4)(x+4).",
+              "Cancel x−4 only for x≠4, giving nearby rule x+4.",
+              "As x approaches 4 the value approaches 8, but R(4) remains undefined."
+            ],
+            "visual": "Draw y=x+4 with an open circle at (4,8); the rest of the line remains.",
+            "tutor": "Write excluded inputs first. Canceling can reveal a finite limit, but cannot restore a point excluded by the original denominator."
+          },
+          {
+            "prompt": "What is the vertical asymptote of (x + 1)/(x² − 9)?",
+            "choices": [
+              "x = −1 only",
+              "x = 9 and x = −9",
+              "x = 3 only",
+              "x = −3 and x = 3"
+            ],
+            "answer": 3,
+            "explanation": "The denominator factors as (x−3)(x+3), and neither factor cancels with x+1.",
+            "whyNot": [
+              "This is a numerator zero, not an asymptote.",
+              "The equation x² − 9 = 0 has roots ±3.",
+              "x = −3 is also a noncanceled denominator zero.",
+              ""
+            ],
+            "breakdown": [
+              "Factor denominator x²−9=(x−3)(x+3).",
+              "Its excluded inputs are ±3.",
+              "Numerator x+1 is 4 at x=3 and −2 at x=−3, so neither factor cancels.",
+              "Both noncanceled zeros give vertical asymptotes."
+            ],
+            "visual": "Dotted vertical lines at x=−3 and x=3 mark asymptotes. The graph also has a separate numerator zero at (−1,0).",
+            "tutor": "Vertical asymptotes come from noncanceled denominator zeros, not numerator zeros. Factor and check cancellation."
+          }
+        ]
+      },
+      {
+        "title": "Compose functions and find inverse rules",
+        "objective": "Evaluate compositions, identify domain restrictions and solve inverse functions.",
+        "body": [
+          "If f maps x to an output and g acts on that output, then (g ∘ f)(x) = g(f(x)). Follow the order inside-out. The reversed combination f(g(x)) usually gives a different result even when both functions have simple formulas.",
+          "A composition's allowable inputs must be in the domain of the inner function, and the inner output must lie in the domain of the outer function. For real square-root expressions, require a nonnegative radicand; for real logarithms, require a positive argument.",
+          "An inverse function undoes a one-to-one function. Every output of the original function may correspond to only one input in the original domain. After writing y = f(x), solve the equation for x and then use x as the inverse input.",
+          "Verify both compositions f⁻¹(f(x)) = x and f(f⁻¹(y)) = y where defined. Domain and range exchange under inversion. A function like x² on all real numbers must be restricted to one side of zero to have a function inverse."
+        ],
+        "example": "Let f(x) = 2x + 5 and g(x) = √x. Then g(f(x)) = √(2x + 5) has domain x ≥ −5/2. The inverse of f is f⁻¹(x) = (x − 5)/2; plugging either rule into the other produces the input on its domain.",
+        "apply": "Define a fictional scale conversion f(x) = 3x − 7. Find and verify the inverse. Compose with g(x) = √x in both orders and compare the domains of the two compositions.",
+        "questions": [
+          {
+            "prompt": "For f(x) = x + 3 and g(x) = 2x², what is (g ∘ f)(1)?",
+            "choices": [
+              "32",
+              "5",
+              "8",
+              "16"
+            ],
+            "answer": 0,
+            "explanation": "f(1) = 4, then g(4) = 2 × 16 = 32.",
+            "whyNot": [
+              "",
+              "This is f(g(1)), the reversed order.",
+              "This multiplies 2 by 4 but forgets to square.",
+              "This omits the coefficient 2."
+            ],
+            "breakdown": [
+              "Read composition as g(f(1)); f acts first.",
+              "Compute f(1)=1+3=4.",
+              "Feed into g: g(4)=2×4².",
+              "Square before doubling: 2×16=32."
+            ],
+            "visual": "Function machines: input 1 → f adds 3 → 4 → g squares and doubles → 32.",
+            "tutor": "Read composition inside-out. Reversing the two machines gives 5, an answer to a different composition."
+          },
+          {
+            "prompt": "What is the real domain of √(5 − x)?",
+            "choices": [
+              "x ≥ 5",
+              "x ≤ 5",
+              "x < 5",
+              "All real numbers"
+            ],
+            "answer": 1,
+            "explanation": "Require 5 − x ≥ 0, so x ≤ 5.",
+            "whyNot": [
+              "Rearranging reverses the inequality when multiplying by −1.",
+              "",
+              "x = 5 gives √0, which is defined.",
+              "Inputs greater than 5 give a negative radicand."
+            ],
+            "breakdown": [
+              "Real square roots require nonnegative radicands.",
+              "Set 5−x≥0.",
+              "Subtract 5: −x≥−5; multiply by −1 and reverse sign: x≤5.",
+              "Input x=5 is included because √0 is defined."
+            ],
+            "visual": "Number line shades left from 5 with a solid dot at 5. x=4 gives 1; x=6 gives a negative radicand and no real root.",
+            "tutor": "Multiplying or dividing an inequality by a negative reverses its direction. Square root of zero is allowed at the endpoint."
+          },
+          {
+            "prompt": "Find the inverse of f(x) = 4x − 12.",
+            "choices": [
+              "f⁻¹(x) = 4x + 12",
+              "f⁻¹(x) = (x − 12)/4",
+              "f⁻¹(x) = (x + 12)/4",
+              "f⁻¹(x) = x/4 − 12"
+            ],
+            "answer": 2,
+            "explanation": "Write y = 4x − 12, add 12, and divide by 4: x = (y + 12)/4.",
+            "whyNot": [
+              "Undo multiplication by dividing by 4.",
+              "Undo subtraction of 12 by addition.",
+              "",
+              "Add 12 before the division."
+            ],
+            "breakdown": [
+              "Start y=4x−12.",
+              "Add 12 to both sides: y+12=4x.",
+              "Divide by 4, then rename inverse input x: f⁻¹(x)=(x+12)/4.",
+              "Verify f((x+12)/4)=x+12−12=x."
+            ],
+            "visual": "Function machine multiplies by 4 then subtracts 12. Its inverse undoes them backward: add 12 then divide by 4.",
+            "tutor": "Undo operations in reverse order. Since subtraction comes last, addition is undone first, followed by division."
+          },
+          {
+            "prompt": "Which restricted domain gives f(x) = x² an inverse on nonnegative outputs?",
+            "choices": [
+              "All real numbers",
+              "x ≠ 0",
+              "−1 ≤ x ≤ 1",
+              "x ≥ 0"
+            ],
+            "answer": 3,
+            "explanation": "The nonnegative branch is one-to-one with range y ≥ 0.",
+            "whyNot": [
+              "For example f(2) = f(−2), so it is not one-to-one.",
+              "Both positive and negative inputs still share outputs.",
+              "Both branches remain present in the interval.",
+              ""
+            ],
+            "breakdown": [
+              "On all real x, x² sends opposite inputs to one output, e.g. ±2 both map to 4.",
+              "An inverse requires one original input per output.",
+              "Restrict to x≥0; x² is one-to-one there and covers y≥0.",
+              "The inverse of this branch is √x for x≥0."
+            ],
+            "visual": "Graph y=x²; keep the right half, fade the left half. Reflect the kept branch across y=x to obtain y=√x.",
+            "tutor": "Use the horizontal line test. y=4 hits the full parabola twice, but the nonnegative branch once."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "academy-calculus",
+    "title": "Calculus",
+    "subject": "Mathematics",
+    "grades": [
+      "11",
+      "12"
+    ],
+    "summary": "Study local change and accumulation with limits, derivatives and integrals. Three completed original starter lessons introduce the main connections; the rest of the proposed course outline requires development. This is not AP authorization, AP prep certification or a college-credit course.",
+    "prerequisites": [
+      "Algebra II fluency including factoring, rational functions and exponents",
+      "Precalculus: function analysis, trigonometry in radians, logarithms and composition"
+    ],
+    "units": [
+      {
+        "title": "Limits and continuity",
+        "goal": "Estimate and evaluate finite, one-sided and infinite limits; reason about continuity and the intermediate value property."
+      },
+      {
+        "title": "Differentiation",
+        "goal": "Define the derivative with a limit, apply power, product, quotient and chain rules, differentiate implicit relationships."
+      },
+      {
+        "title": "Derivative applications",
+        "goal": "Analyze motion and relative rates, extrema, monotonic intervals and concavity; optimize with endpoint checks."
+      },
+      {
+        "title": "Integration and accumulation",
+        "goal": "Estimate accumulation using Riemann sums, apply antiderivatives and the Fundamental Theorem of Calculus."
+      },
+      {
+        "title": "Integration tools and contextual applications",
+        "goal": "Apply substitution and relevant techniques; interpret net change, area between curves, volume and average value."
+      },
+      {
+        "title": "Differential equations and capstone",
+        "goal": "Interpret slope fields, solve basic separable models, and communicate a rigorous model with limitations."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi Department of Education — 2025 CCR Mathematics standards (corrected PDF)",
+        "url": "https://mdek12.org/wp-content/uploads/sites/41/2026/12/Correct-Math-Standards.pdf"
+      },
+      {
+        "name": "OpenStax — Calculus Volume 1 reference",
+        "url": "https://openstax.org/books/calculus-volume-1/pages/preface"
+      },
+      {
+        "name": "College Board — AP Calculus AB overview (reference only)",
+        "url": "https://apcentral.collegeboard.org/courses/ap-calculus-ab"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "Limits and removable discontinuities",
+        "objective": "Find limits through direct substitution or algebraic simplification and distinguish limit from point value.",
+        "body": [
+          "The notation limₓ→a f(x) = L means function outputs can be made arbitrarily close to L by taking inputs sufficiently close to a (but not necessarily equal to a). The function does not need to be defined at a for the limit to exist.",
+          "If a function is continuous at the target point, direct substitution gives the limit. A polynomial is continuous at every real input, and a rational function is continuous wherever the denominator is nonzero. If substitution gives 0/0, do not treat that as the answer; try factoring or another valid rewrite for nearby allowed inputs.",
+          "Compare behavior from both sides. A two-sided finite limit exists only if the left-hand and right-hand limits both exist and agree. A jump, unrestricted oscillation or opposite unbounded directions can prevent a two-sided finite limit.",
+          "Continuity at a requires three facts: f(a) is defined, the finite limit exists, and the two are equal. A missing value or mismatched point value can create a removable discontinuity. A numerical table is evidence, not a proof by itself."
+        ],
+        "example": "Find limₓ→4 (x² − 16)/(x − 4). For x ≠ 4, factor the numerator to (x − 4)(x + 4) and cancel. The nearby rule is x + 4, whose limit is 8. The original expression remains undefined at x = 4.",
+        "apply": "Evaluate limₓ→2 (x² + x − 6)/(x − 2). Use a short table approaching 2 from each side, then factor to (x − 2)(x + 3) and confirm the limit is 5. Explain why the point itself is still absent from the original graph.",
+        "questions": [
+          {
+            "prompt": "Find limₓ→3 (x² + 2x − 1).",
+            "choices": [
+              "14",
+              "9",
+              "16",
+              "Undefined"
+            ],
+            "answer": 0,
+            "explanation": "A polynomial is continuous: 3² + 2(3) − 1 = 14.",
+            "whyNot": [
+              "",
+              "This includes only the squared term.",
+              "This uses +1 rather than −1.",
+              "The polynomial is defined and continuous at 3."
+            ],
+            "breakdown": [
+              "x²+2x−1 is polynomial and continuous at x=3.",
+              "Use substitution: 3²+2(3)−1.",
+              "Compute 9+6−1=14.",
+              "The approaching values match the function value 14."
+            ],
+            "visual": "Plot parabola with (3,14) marked. Table: x=2.9 → 13.21; x=3 → 14; x=3.1 → 14.81.",
+            "tutor": "When a continuous polynomial has no problematic denominator or discontinuity, direct substitution gives the limit. Keep all three terms."
+          },
+          {
+            "prompt": "Find limₓ→5 (x² − 25)/(x − 5).",
+            "choices": [
+              "0",
+              "10",
+              "Undefined because f(5) is undefined",
+              "5"
+            ],
+            "answer": 1,
+            "explanation": "For x ≠ 5 the quotient equals x + 5, approaching 10.",
+            "whyNot": [
+              "0/0 is indeterminate, not zero.",
+              "",
+              "The limit depends on nearby inputs, not the point value.",
+              "The simplified rule is x + 5, not x."
+            ],
+            "breakdown": [
+              "Direct substitution x=5 gives 0/0, an indeterminate form.",
+              "Factor x²−25=(x−5)(x+5).",
+              "For x≠5, cancel to get x+5.",
+              "As x approaches 5, x+5 approaches 10; the original point stays undefined."
+            ],
+            "visual": "Draw line y=x+5 with an open circle at (5,10). Table: x=4.9 → 9.9; x=5.1 → 10.1.",
+            "tutor": "0/0 does not equal zero. Simplify using nearby allowed inputs while keeping the original excluded point separate."
+          },
+          {
+            "prompt": "If the left-hand limit is 2 and the right-hand limit is 7, what is the two-sided finite limit?",
+            "choices": [
+              "It equals 4.5, the average.",
+              "It equals 2, the left value.",
+              "It does not exist.",
+              "It equals 7, the right value."
+            ],
+            "answer": 2,
+            "explanation": "Both one-sided limits must agree for a two-sided limit.",
+            "whyNot": [
+              "Averaging unequal one-sided limits is not valid.",
+              "The right-hand limit disagrees.",
+              "",
+              "The left-hand limit disagrees."
+            ],
+            "breakdown": [
+              "The left-hand limit is 2, approached from inputs below the target.",
+              "The right-hand limit is 7, approached from above.",
+              "A two-sided finite limit exists only when these limits agree.",
+              "2≠7, so there is no two-sided finite limit."
+            ],
+            "visual": "Step graph: left branch approaches open point y=2; right branch approaches open point y=7 at the same x=a. Draw arrows toward both sides.",
+            "tutor": "Do not average the two approached values. One two-sided limit requires a common value, not a compromise."
+          },
+          {
+            "prompt": "Which condition is necessary for continuity of f at x = 2?",
+            "choices": [
+              "f must be a polynomial on an interval around 2.",
+              "f(2) must be equal to zero.",
+              "The derivative f′(2) must be positive.",
+              "f(2) equals the finite two-sided limit at 2."
+            ],
+            "answer": 3,
+            "explanation": "Continuity requires existence of both the point value and the limit and their equality.",
+            "whyNot": [
+              "Many nonpolynomial functions are continuous.",
+              "Continuity permits any finite matching value.",
+              "Continuity does not require differentiability, and derivatives can be negative or zero.",
+              ""
+            ],
+            "breakdown": [
+              "Check f(2) is defined.",
+              "Check both one-sided limits agree at a finite number.",
+              "Compare the actual value at 2 with this common limit.",
+              "Continuity requires the equality f(2)=lim as x approaches 2."
+            ],
+            "visual": "Compare a connected curve through a filled point at x=2 with a hole or a mismatched filled point; only the connected curve meets continuity there.",
+            "tutor": "Continuity means the nearby curve joins the actual point. It does not require polynomial form or a positive derivative."
+          }
+        ]
+      },
+      {
+        "title": "The derivative: instantaneous rate",
+        "objective": "Use the difference quotient, power rule and interpretation of units to find rates of change.",
+        "body": [
+          "For two points on a graph, the average rate of change is [f(x+h) − f(x)]/h. If this quotient approaches a finite number as h approaches zero, the derivative f′(x) is the limiting rate. It gives the slope of the tangent line at that input.",
+          "The power rule says d(xⁿ)/dx = nxⁿ⁻¹ on intervals where the function and formula are meaningful. A constant's derivative is zero. Differentiate polynomial terms independently and keep constant multipliers.",
+          "For position in meters and time in seconds, the derivative of position with respect to time has units meters per second. A negative derivative indicates decreasing position, not necessarily decreasing speed; speed is the magnitude of velocity.",
+          "A tangent slope of zero is only a candidate for a local maximum or minimum; compare signs of f′ before and after the point. Some extrema occur at nondifferentiable points or domain endpoints, so check the whole relevant interval."
+        ],
+        "example": "Using the definition for f(x)=x²: [ (x+h)² − x² ]/h = (2xh + h²)/h = 2x + h. As h approaches zero the result approaches 2x. Thus f′(3)=6, and the tangent at (3,9) has equation y − 9 = 6(x − 3).",
+        "apply": "For fictional position s(t) = 2t³ − 3t² + 5t, calculate velocity v(t)=s′(t). Find v(2)=17 distance units per time unit, and explain what this instantaneous rate says compared with the position itself.",
+        "questions": [
+          {
+            "prompt": "Differentiate f(x) = 4x³ − 7x² + 9.",
+            "choices": [
+              "f′(x) = 12x² − 14x",
+              "f′(x) = 4x² − 7x",
+              "f′(x) = 12x³ − 14x²",
+              "f′(x) = 12x² − 14x + 9"
+            ],
+            "answer": 0,
+            "explanation": "Apply the power rule term by term; the derivative of 9 is zero.",
+            "whyNot": [
+              "",
+              "This reduces powers but omits multiplication by the original exponents.",
+              "Power rule reduces each exponent by one.",
+              "A constant derivative is zero."
+            ],
+            "breakdown": [
+              "Differentiate 4x³: 4×3x²=12x².",
+              "Differentiate −7x²: −7×2x=−14x.",
+              "The constant 9 has derivative zero.",
+              "Combine: f′(x)=12x²−14x."
+            ],
+            "visual": "Term table: 4x³ → 12x²; −7x² → −14x; 9 → 0. The derivative is quadratic rather than cubic.",
+            "tutor": "Power rule requires multiplying by the old exponent AND reducing the exponent by one. The derivative of a constant term is zero."
+          },
+          {
+            "prompt": "For f(x) = x² + 3x, what is f′(4)?",
+            "choices": [
+              "28",
+              "11",
+              "8",
+              "7"
+            ],
+            "answer": 1,
+            "explanation": "f′(x) = 2x + 3; substitute x=4 to get 8 + 3 = 11.",
+            "whyNot": [
+              "This is f(4), not the derivative.",
+              "",
+              "This ignores the derivative of 3x.",
+              "The derivative of x² is 2x, not x."
+            ],
+            "breakdown": [
+              "Original f(x)=x²+3x.",
+              "Differentiate first: f′(x)=2x+3.",
+              "Evaluate at x=4: 2(4)+3.",
+              "The tangent slope at x=4 is 11."
+            ],
+            "visual": "Plot y=x²+3x through (4,28) and tangent y−28=11(x−4). Height 28 differs from slope 11.",
+            "tutor": "You need the rate at 4 rather than f(4). Differentiate before substituting the input."
+          },
+          {
+            "prompt": "A position function uses meters and seconds. What are the units of its derivative?",
+            "choices": [
+              "meters squared",
+              "seconds per meter",
+              "meters per second",
+              "meters"
+            ],
+            "answer": 2,
+            "explanation": "A rate of change divides output units by input units.",
+            "whyNot": [
+              "The original position is not squared.",
+              "This reverses the ratio.",
+              "",
+              "That is the position's unit; the derivative is a rate."
+            ],
+            "breakdown": [
+              "Rate of change is change in position divided by change in time.",
+              "Position units are meters (m).",
+              "Time units are seconds (s).",
+              "Their ratio is m/s, the units of instantaneous velocity."
+            ],
+            "visual": "Position–time graph: x-axis seconds, y-axis meters. A secant rising 6 m over 2 s has slope 3 m/s; tangent uses the same units.",
+            "tutor": "The derivative divides the output units by the input units, not the reverse. Position per time is velocity."
+          },
+          {
+            "prompt": "If f′(a) = 0, what may you conclude without further evidence?",
+            "choices": [
+              "f always has a maximum at a.",
+              "f always has a minimum at a.",
+              "The function value f(a) is zero.",
+              "The tangent slope is zero at a."
+            ],
+            "answer": 3,
+            "explanation": "A zero derivative gives a horizontal tangent but does not decide whether an extremum exists.",
+            "whyNot": [
+              "For x³ at 0, the tangent is horizontal without a maximum.",
+              "A horizontal tangent could be a maximum, a minimum or neither.",
+              "The function value and its derivative are different quantities.",
+              ""
+            ],
+            "breakdown": [
+              "The derivative f′(a) gives the slope of the tangent there.",
+              "The given derivative equals zero, so the tangent is horizontal.",
+              "A horizontal tangent can occur at a maximum, minimum, or neither.",
+              "Classification needs more information about nearby behavior."
+            ],
+            "visual": "At x=0 compare y=x² (minimum), y=−x² (maximum) and y=x³ (neither). All have horizontal tangents at the origin.",
+            "tutor": "Zero derivative means horizontal tangent only. Check whether derivative changes sign around the point before classifying an extremum."
+          }
+        ]
+      },
+      {
+        "title": "Antiderivatives and accumulated change",
+        "objective": "Find simple antiderivatives, evaluate definite integrals and interpret net change.",
+        "body": [
+          "Integration reverses differentiation through antiderivatives. If F′(x) = f(x), then F is an antiderivative of f. For indefinite integrals, all antiderivatives on an interval differ by a constant; write + C.",
+          "For n ≠ −1, a power antiderivative of xⁿ is xⁿ⁺¹/(n+1) where valid. The exception x⁻¹ has antiderivative ln|x| on intervals not containing zero. Differentiate your answer to verify it.",
+          "A definite integral ∫ₐᵇ f(x) dx describes net signed accumulation. For a continuous f, the Fundamental Theorem of Calculus gives F(b) − F(a). Negative values can subtract from positive values: signed accumulation is not always geometric area.",
+          "For a rate r(t), integrating over time gives total net change in the quantity. If a rate is in litres per minute and time in minutes, accumulated change uses litres. To compute total distance instead of displacement, integrate the magnitude of velocity."
+        ],
+        "example": "Find ∫₁³ (2x + 4) dx. An antiderivative is x² + 4x. Evaluate at 3 to get 9 + 12 = 21 and at 1 to get 1 + 4 = 5. The difference is 16.",
+        "apply": "A fictional tank's net fill rate is r(t)=3t + 2 litres per minute for 0 ≤ t ≤ 4. Integrate to find net volume added: (3/2)(4²) + 2(4) = 32 litres. If the initial volume is 10 litres, it reaches 42 litres under the model.",
+        "questions": [
+          {
+            "prompt": "Find an antiderivative of 6x² + 4.",
+            "choices": [
+              "2x³ + 4x + C",
+              "6x³ + 4x + C",
+              "12x + C",
+              "2x³ + 4 + C"
+            ],
+            "answer": 0,
+            "explanation": "Differentiate: d(2x³)/dx = 6x², and d(4x)/dx = 4.",
+            "whyNot": [
+              "",
+              "The derivative of 6x³ is 18x², not 6x².",
+              "This differentiates the original function rather than integrating it.",
+              "The constant 4 integrates to 4x."
+            ],
+            "breakdown": [
+              "Raise the exponent of 6x² to 3; divide by 3 to obtain 2x³.",
+              "Integrate 4 as 4x.",
+              "Include arbitrary constant C.",
+              "Verify derivative: 6x²+4+0=6x²+4."
+            ],
+            "visual": "Integration table 6x² → 2x³ and 4 → 4x, then add C; differentiation arrows return to the original terms.",
+            "tutor": "Reverse the power rule: raise the exponent, divide by the new exponent, and include the integration constant."
+          },
+          {
+            "prompt": "Evaluate ∫₀² 3x² dx.",
+            "choices": [
+              "12",
+              "8",
+              "6",
+              "24"
+            ],
+            "answer": 1,
+            "explanation": "An antiderivative is x³; 2³ − 0³ = 8.",
+            "whyNot": [
+              "This is f(2), not the accumulated integral.",
+              "",
+              "This is neither the endpoint difference nor a correct accumulation.",
+              "This multiplies endpoint rate 12 by 2, incorrectly using a constant rate."
+            ],
+            "breakdown": [
+              "Find antiderivative of 3x²: F(x)=x³.",
+              "Apply the Fundamental Theorem: F(2)−F(0).",
+              "Calculate 2³−0³=8−0.",
+              "The integral equals 8."
+            ],
+            "visual": "Shade area under y=3x² between x=0 and x=2. Its area is 8, distinct from endpoint height 12.",
+            "tutor": "A definite integral is accumulation. Use the antiderivative at the upper and lower bounds, not the original rate at an endpoint."
+          },
+          {
+            "prompt": "A steady net rate of 5 units per minute continues for 4 minutes. What is the net change?",
+            "choices": [
+              "5 units",
+              "9 units",
+              "20 units",
+              "20 units per minute"
+            ],
+            "answer": 2,
+            "explanation": "Integral of a constant 5 over a time interval of length 4 equals 5 × 4 = 20.",
+            "whyNot": [
+              "This is the rate without its time duration.",
+              "Adding unlike units is not meaningful.",
+              "",
+              "Accumulation multiplies by time; the units are units, not units per minute."
+            ],
+            "breakdown": [
+              "Steady rate is 5 units per minute.",
+              "Elapsed time is 4 minutes.",
+              "Multiply 5×4=20.",
+              "The minutes cancel, leaving 20 units of net change."
+            ],
+            "visual": "Rate–time rectangle: height 5 units/minute, width 4 minutes, area 20 units.",
+            "tutor": "Multiply constant rate by duration. Keep units attached so minutes cancel and the result is a quantity, not a rate."
+          },
+          {
+            "prompt": "Which statement about ∫ₐᵇ f(x) dx is true when f changes sign?",
+            "choices": [
+              "It always measures positive geometric area.",
+              "It equals f(b) − f(a) for any f.",
+              "It must be zero.",
+              "The integral measures signed net accumulation."
+            ],
+            "answer": 3,
+            "explanation": "Positive and negative contributions offset; for geometric area use the integral of |f|.",
+            "whyNot": [
+              "Negative intervals subtract signed accumulation.",
+              "That endpoint difference applies to an integral of f′, or an antiderivative difference.",
+              "A sign change does not guarantee equal positive and negative areas.",
+              ""
+            ],
+            "breakdown": [
+              "A definite integral combines signed contributions on an interval.",
+              "Above the axis, contributions are positive.",
+              "Below the axis, contributions are negative.",
+              "Net accumulation is positive area minus negative area magnitude; it need not be zero."
+            ],
+            "visual": "Illustrate area +6 above x-axis and −4 below. Signed net area is +2, while geometric area is 10.",
+            "tutor": "If the question asks net change, preserve the sign. Total geometric area instead adds magnitudes or integrates the absolute value."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "academy-statistics",
+    "title": "Statistics",
+    "subject": "Mathematics",
+    "grades": [
+      "10",
+      "11",
+      "12"
+    ],
+    "summary": "Learn to describe data, reason about uncertainty and evaluate how evidence is collected. Three original starter lessons cover data summaries, study design and introductory probability. The proposed inference and regression units are not yet delivered. This is not an authorized AP Statistics course or official exam preparation certification.",
+    "prerequisites": [
+      "Arithmetic with fractions, percentages and decimals",
+      "Algebra I: equations, graphs and basic functions"
+    ],
+    "units": [
+      {
+        "title": "Data collection and single-variable descriptions",
+        "goal": "Identify variables and distributions; make plots; evaluate center, spread, shape and outliers."
+      },
+      {
+        "title": "Study design and association",
+        "goal": "Distinguish random samples from random assignment; identify bias, confounders and legitimate scopes of inference."
+      },
+      {
+        "title": "Probability and simulation",
+        "goal": "Use sample spaces, complements, conditional probability, independence and simulations to reason about chance."
+      },
+      {
+        "title": "Random variables and sampling distributions",
+        "goal": "Model discrete and continuous variables, means, variation, binomial/normal models and sample-to-sample variation."
+      },
+      {
+        "title": "Statistical inference",
+        "goal": "Estimate proportions and means with confidence intervals; formulate and test hypotheses with appropriate assumptions and limitations."
+      },
+      {
+        "title": "Bivariate models and capstone",
+        "goal": "Analyze scatterplots, regression, residuals and association; complete and communicate a study with uncertainty and ethics."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi Department of Education — 2025 CCR Mathematics standards (corrected PDF)",
+        "url": "https://mdek12.org/wp-content/uploads/sites/41/2026/12/Correct-Math-Standards.pdf"
+      },
+      {
+        "name": "OpenStax — Introductory Statistics 2e reference",
+        "url": "https://openstax.org/books/introductory-statistics-2e/pages/preface"
+      },
+      {
+        "name": "College Board — AP Statistics overview (reference only)",
+        "url": "https://apcentral.collegeboard.org/courses/ap-statistics"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "Describe the center and spread",
+        "objective": "Compute mean, median and range, recognize sensitivity to extreme values, and choose appropriate summaries.",
+        "body": [
+          "A data set is a collection of observations. Quantitative data are counts or measurements; categorical data are labels or groups. Choose representations that fit the type: a bar chart for categories, or a histogram or dot plot for numerical values.",
+          "The mean is the sum of observations divided by their count. The median is the middle of the sorted data (average the two middle observations for an even number). With skewed data or a strong outlier, the median often better represents a typical observation than the mean.",
+          "The range is maximum minus minimum; it describes only the distance between extremes. The interquartile range (IQR) is the third quartile minus the first quartile and describes the middle half. Standard deviation summarizes spread around the mean. Do not compare spreads without checking measurement units.",
+          "A larger spread does not imply a larger center. Read the shape, center, spread and notable features together, and describe conclusions in the context of the question."
+        ],
+        "example": "For the fictional waiting times 4, 5, 5, 7 and 19 minutes, the sum is 40, mean 8, median 5 and range 15. The 19-minute wait raises the mean, so the median 5 gives a more typical value for most of these observations.",
+        "apply": "Compare fictional scores A: 5, 6, 6, 6, 7 and B: 2, 4, 6, 8, 10. Both means and medians equal 6, but range A = 2 and range B = 8. Sketch dot plots and explain why both center and spread matter.",
+        "questions": [
+          {
+            "prompt": "Find the mean of 3, 7, 8, 10.",
+            "choices": [
+              "7",
+              "28",
+              "7.5",
+              "10"
+            ],
+            "answer": 0,
+            "explanation": "Sum 28 divided by 4 equals 7.",
+            "whyNot": [
+              "",
+              "This is the sum.",
+              "This is the median of the sorted data.",
+              "This is the maximum."
+            ],
+            "breakdown": [
+              "List observations: 3, 7, 8, 10.",
+              "Sum: 3+7+8+10=28.",
+              "Count four observations.",
+              "Divide 28/4=7."
+            ],
+            "visual": "Dot plot 3,7,8,10; their deviations from 7 (−4,0,1,3) sum to zero. Mark the balance point at 7.",
+            "tutor": "Mean is equal sharing of the total across all observations. Count how many values you are sharing among."
+          },
+          {
+            "prompt": "Find the median of 2, 4, 9, 12.",
+            "choices": [
+              "4",
+              "6.5",
+              "9",
+              "6.75"
+            ],
+            "answer": 1,
+            "explanation": "With four sorted observations average the middle values: (4+9)/2 = 6.5.",
+            "whyNot": [
+              "There are two middle values, not just one.",
+              "",
+              "Both middle values must be used.",
+              "This is the mean: 27/4 = 6.75."
+            ],
+            "breakdown": [
+              "Sort observations: 2,4,9,12.",
+              "There are four values, an even count.",
+              "The middle two positions are occupied by 4 and 9.",
+              "Average them: (4+9)/2=6.5."
+            ],
+            "visual": "Number line with dots 2,4,9,12; highlight central pair 4 and 9 and their midpoint 6.5.",
+            "tutor": "An even number of sorted observations has two middle positions. Average that pair rather than the entire data set."
+          },
+          {
+            "prompt": "Find the range of the observations 11, 15, 16, 29.",
+            "choices": [
+              "29",
+              "15.5",
+              "18",
+              "71"
+            ],
+            "answer": 2,
+            "explanation": "Subtract minimum 11 from maximum 29 to get 18.",
+            "whyNot": [
+              "This is the maximum alone.",
+              "This is the median.",
+              "",
+              "This is the sum, not the spread."
+            ],
+            "breakdown": [
+              "Minimum observation is 11.",
+              "Maximum observation is 29.",
+              "Range is maximum minus minimum.",
+              "29−11=18 in the original units."
+            ],
+            "visual": "Number line spans from lowest dot 11 to highest 29. Label the span 18; dots 15 and 16 do not determine the range.",
+            "tutor": "Range is the length of the span rather than the largest observation itself. Subtract the minimum from the maximum."
+          },
+          {
+            "prompt": "Which center is typically more resistant to one extremely large observation?",
+            "choices": [
+              "Mean",
+              "Range",
+              "Maximum",
+              "Median"
+            ],
+            "answer": 3,
+            "explanation": "An extreme observation can move the mean substantially; the median depends on middle order positions.",
+            "whyNot": [
+              "The mean uses every observed value directly.",
+              "Range is a measure of spread, not center.",
+              "Maximum is an extreme, not a resistant center.",
+              ""
+            ],
+            "breakdown": [
+              "The mean uses every value, including an extreme one.",
+              "Median depends on middle sorted position(s).",
+              "Making one largest value very extreme may leave the middle value unchanged.",
+              "Thus median is typically more resistant to strong outliers."
+            ],
+            "visual": "Compare 2,3,4 (mean 3, median 3) against 2,3,100 (mean 35, median 3); far-right dot moves without shifting the middle.",
+            "tutor": "Ask which center uses every numerical value and which depends on order. Mean shifts as extremes grow; the median may stay in place."
+          }
+        ]
+      },
+      {
+        "title": "Study design: samples, experiments and causation",
+        "objective": "Explain the different purposes of random sampling and random assignment and recognize bias.",
+        "body": [
+          "A population is the entire group we want to understand. A sample is the subset actually observed. A good sampling process makes the sample suitable for inference about the target population; a sample of convenient volunteers can overrepresent people with strong preferences.",
+          "Random sampling and random assignment serve different goals. Sampling randomly from an adequate population list helps support generalization to that population. Randomly assigning recruited participants to treatments helps separate a treatment effect from pre-existing differences, when design and measurements are otherwise sound.",
+          "An observational study records outcomes without assigning interventions; it can identify associations but cannot establish a cause merely because two variables move together. A confounder is linked with both the exposure and outcome and may explain an apparent relationship.",
+          "Study quality depends on measurement, response rates, ethical consent, missing data and honest reporting. With student practice, use fictional data, public aggregate data or nonidentifying counts. Never collect children's personal information without appropriate authorization."
+        ],
+        "example": "A school wants to learn whether students prefer early or late study hall. A poll of students who volunteer at one after-school club may omit others. A random sample from an appropriate student list, with safeguards and careful follow-up, would better address the target population.",
+        "apply": "Write two hypothetical studies about a fictional learning game: one random sample survey measuring preferences, and one randomized experiment comparing two study tools. Identify which could support a population preference estimate and which could address a causal treatment effect.",
+        "questions": [
+          {
+            "prompt": "Which design best addresses a school-wide opinion question when a complete student list is available?",
+            "choices": [
+              "A random sample from the student list with careful follow-up.",
+              "Ask only friends of the organizer.",
+              "Ask only students attending one club.",
+              "Publish an optional link and assume every response is representative."
+            ],
+            "answer": 0,
+            "explanation": "That design gives students a defined chance of inclusion and reduces some sampling bias, although nonresponse still matters.",
+            "whyNot": [
+              "",
+              "Friend groups may not represent the school.",
+              "Students outside the club are excluded.",
+              "Voluntary response can produce bias."
+            ],
+            "breakdown": [
+              "Target population is all students, not just club members.",
+              "A complete student list provides a frame covering that target.",
+              "Random selection gives a defined chance of inclusion.",
+              "Follow up carefully to reduce nonresponse and report remaining limitations."
+            ],
+            "visual": "Flow chart: all students → complete list → random selection → selected students → follow-up. Contrast with club volunteers only.",
+            "tutor": "Begin with the population your conclusion describes. Choose a sampling frame covering them and select randomly, not by convenience."
+          },
+          {
+            "prompt": "What is the main purpose of randomly assigning recruited participants to treatment groups?",
+            "choices": [
+              "To guarantee every member of the population is sampled.",
+              "To reduce systematic pre-existing differences between groups.",
+              "To guarantee zero variation in outcomes.",
+              "To increase response bias."
+            ],
+            "answer": 1,
+            "explanation": "Random assignment distributes covariates across treatments in expectation and supports causal comparisons under sound design.",
+            "whyNot": [
+              "Assignment happens after recruitment; this is a sampling question.",
+              "",
+              "Real outcomes can vary even with random assignment.",
+              "Random assignment is not meant to increase bias."
+            ],
+            "breakdown": [
+              "Assignment happens among recruited participants.",
+              "Random assignment prevents systematic allocation by pre-existing traits.",
+              "Across possible assignments, baseline factors tend to balance in expectation, but imperfect balance is possible.",
+              "This supports fair causal treatment comparison when the design is sound."
+            ],
+            "visual": "Illustrate recruited participant dots of two colors randomly distributed into treatment A and B; each group can include both colors.",
+            "tutor": "Sampling addresses who is recruited; assignment addresses which treatment each recruited participant receives. They solve different design problems."
+          },
+          {
+            "prompt": "A survey finds students spending more time in the library also have higher grades. Which conclusion is justified by that association alone?",
+            "choices": [
+              "More library time definitely causes higher grades.",
+              "Higher grades definitely cause students to use the library more.",
+              "Library time and grades are associated in the observed sample.",
+              "There cannot be a confounder affecting both variables."
+            ],
+            "answer": 2,
+            "explanation": "An observational association could reflect another factor, such as previous study habits.",
+            "whyNot": [
+              "The survey alone does not establish cause.",
+              "The reverse causal claim is also unsupported.",
+              "",
+              "Other variables may influence both."
+            ],
+            "breakdown": [
+              "The survey observes two variables without assigning library time.",
+              "The observed trend links more library time with higher grades.",
+              "Another factor, such as previous study habits, could influence both.",
+              "Only association in the observed sample is established by this evidence alone."
+            ],
+            "visual": "Upward-trending library-time/grade scatterplot; add box “study habits” with possible arrows to both variables, illustrating confounding.",
+            "tutor": "Two related variables may move together without one causing the other. Do not infer direction or causation from this association alone."
+          },
+          {
+            "prompt": "A poll about cafeteria meals is sent only to students who purchase lunch. What is a likely issue if the target is all students?",
+            "choices": [
+              "Perfect representativeness",
+              "Random assignment",
+              "Arithmetic error",
+              "Undercoverage"
+            ],
+            "answer": 3,
+            "explanation": "Students who do not purchase lunch have no chance to respond in this frame.",
+            "whyNot": [
+              "A part of the target population is omitted.",
+              "The poll does not assign treatments.",
+              "The issue is the sampling frame, not a calculation.",
+              ""
+            ],
+            "breakdown": [
+              "The target is all students.",
+              "Only students buying lunch are on the polling list.",
+              "Other students have no chance to respond through this frame.",
+              "Missing part of the target population is undercoverage."
+            ],
+            "visual": "Population rectangle divided into buys lunch (receives poll) and does not buy lunch (omitted). Undercoverage is the omitted region.",
+            "tutor": "Even if every lunch buyer answers, the sampling frame still excludes students who do not buy lunch. Check who gets a chance to respond."
+          }
+        ]
+      },
+      {
+        "title": "Probability, complements and independence",
+        "objective": "Compute simple probabilities, conditional probabilities and products for independent events.",
+        "body": [
+          "A sample space lists possible outcomes. For a finite experiment with equally likely outcomes, the probability of an event equals its favorable outcomes divided by all outcomes. If outcomes are not equally likely, count alone is insufficient.",
+          "The complement of an event A means A does not happen; P(not A)=1−P(A). This method often simplifies questions about at least one success. Probabilities must lie between zero and one.",
+          "Conditional probability P(A|B) asks about A within the cases where B occurs. If P(B)>0, compute P(A and B)/P(B). Events are independent when learning B does not change the probability of A. For independent events, P(A and B)=P(A)P(B).",
+          "Independence differs from mutually exclusive events (they cannot happen together). Two events with positive probabilities that cannot happen together are not independent. State assumptions, especially whether a selection is with replacement."
+        ],
+        "example": "A bag contains 3 yellow and 2 blue tokens. With replacement and independent draws, P(two blue)= (2/5)² = 4/25. P(at least one yellow)=1−P(two blue)=21/25. Without replacement, P(two blue) = (2/5)(1/4)=1/10.",
+        "apply": "Make a paper spinner with 6 equal sections: 3 green, 2 orange, 1 blue. Predict the probability of no green in two independent spins and compare with a simulation or repeated trials. The theoretical value is (1/2)² = 1/4; observed proportions can vary.",
+        "questions": [
+          {
+            "prompt": "A fair 8-sided die labeled 1 through 8 is rolled. What is P(roll greater than 5)?",
+            "choices": [
+              "3/8",
+              "5/8",
+              "1/8",
+              "3/5"
+            ],
+            "answer": 0,
+            "explanation": "Favorable outcomes are 6, 7 and 8; all 8 outcomes are equally likely.",
+            "whyNot": [
+              "",
+              "These are the outcomes 1 through 5, the complement.",
+              "There are three favorable outcomes.",
+              "The total count is 8, not 5."
+            ],
+            "breakdown": [
+              "Eight die outcomes 1 through 8 are equally likely.",
+              "Greater than 5 excludes 5 itself.",
+              "Favorable outcomes are 6,7,8: three values.",
+              "Divide favorable by total equally likely outcomes: 3/8."
+            ],
+            "visual": "Eight equal boxes labeled 1 through 8, shade only 6,7,8. Three of eight boxes are favorable.",
+            "tutor": "“Greater than 5” does not include 5. Count favorable outcomes and divide by all eight possibilities."
+          },
+          {
+            "prompt": "If P(A) = 0.35, find P(not A).",
+            "choices": [
+              "0.35",
+              "0.65",
+              "1.35",
+              "0"
+            ],
+            "answer": 1,
+            "explanation": "1 − 0.35 = 0.65.",
+            "whyNot": [
+              "That is P(A), not its complement.",
+              "",
+              "A probability cannot exceed 1.",
+              "The complement is not impossible."
+            ],
+            "breakdown": [
+              "A and not A are disjoint and cover all outcomes.",
+              "Their probabilities sum to 1.",
+              "Use P(not A)=1−P(A).",
+              "1−0.35=0.65; the two probabilities sum to 1."
+            ],
+            "visual": "A 100-cell strip with 35 cells shaded for A and 65 remaining for not A. The remainder is 0.65.",
+            "tutor": "Complement means everything outside the event. Start at 100% and remove the 35% belonging to A."
+          },
+          {
+            "prompt": "For independent events A and B with probabilities 0.4 and 0.25, what is P(A and B)?",
+            "choices": [
+              "0.65",
+              "0.15",
+              "0.10",
+              "0.40"
+            ],
+            "answer": 2,
+            "explanation": "Multiply 0.4 by 0.25 to obtain 0.10.",
+            "whyNot": [
+              "Adding probabilities does not give their intersection.",
+              "Subtracting probabilities does not give their intersection.",
+              "",
+              "This ignores the requirement that B occur."
+            ],
+            "breakdown": [
+              "A and B are stated independent.",
+              "Use P(A and B)=P(A)P(B).",
+              "Substitute 0.4×0.25.",
+              "The product is 0.10, or 10%."
+            ],
+            "visual": "Probability tree: A branch 0.4; on that branch B is 0.25 because of independence. Multiply along A then B for 0.10.",
+            "tutor": "For independent events, “and” means follow both branches and multiply. Adding answers a different kind of question."
+          },
+          {
+            "prompt": "Of 60 fictional library visitors, 24 borrow a book. Of those 24, 9 borrow a science book. What is P(science book | borrows a book)?",
+            "choices": [
+              "3/20",
+              "2/5",
+              "8/3",
+              "3/8"
+            ],
+            "answer": 3,
+            "explanation": "Condition on borrowers: 9/24 reduces to 3/8.",
+            "whyNot": [
+              "This is 9/60, the unconditional proportion.",
+              "This is 24/60, the probability of borrowing.",
+              "The numerator and denominator are reversed; the value exceeds one.",
+              ""
+            ],
+            "breakdown": [
+              "Condition on borrowers, reducing the relevant group to 24.",
+              "Of these borrowers, 9 took science books.",
+              "Divide 9 by 24, the number satisfying the given condition.",
+              "Reduce 9/24 by 3 to get 3/8 (0.375)."
+            ],
+            "visual": "Table: 60 visitors = 24 borrowers + 36 nonborrowers. Of 24 borrowers, 9 took science and 15 another book. Highlight 9 of 24.",
+            "tutor": "The conditional bar means “given.” The denominator is the 24 people satisfying the condition, not all 60 visitors."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "academy-general-math",
+    "title": "General Math",
+    "subject": "Mathematics",
+    "grades": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "summary": "Build confidence in number sense, arithmetic and everyday problem solving at any grade.",
+    "prerequisites": [
+      "Basic counting and place value"
+    ],
+    "units": [
+      {
+        "title": "Whole-number operations",
+        "goal": "Use place value and check estimates."
+      },
+      {
+        "title": "Fractions and decimals",
+        "goal": "Represent part-whole and compute accurately."
+      },
+      {
+        "title": "Ratios and percentages",
+        "goal": "Compare quantities and solve real problems."
+      },
+      {
+        "title": "Measurement and geometry",
+        "goal": "Use appropriate units and calculate basic measures."
+      },
+      {
+        "title": "Data and graphs",
+        "goal": "Interpret numerical information."
+      },
+      {
+        "title": "Applied reasoning",
+        "goal": "Solve and explain multistep situations."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi 2025 mathematics standards, corrected December 2026",
+        "url": "https://mdek12.org/wp-content/uploads/sites/41/2026/12/Correct-Math-Standards.pdf"
+      },
+      {
+        "name": "OpenStax K–12 math library",
+        "url": "https://openstax.org/k12/math"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "Whole-number sense and multiplication",
+        "objective": "Multiply whole numbers and estimate whether the result makes sense.",
+        "body": [
+          "Multiplication counts equal groups. Use place value to break a number into parts, multiply each part, and add the partial results. For example, 24 represents 20 + 4.",
+          "Estimation is a separate check, not the exact solution. Round the numbers to an easy nearby value and compare the size of the estimate to the computed answer."
+        ],
+        "example": "24 × 6 = (20 × 6) + (4 × 6) = 120 + 24 = 144. Estimating 20 × 6 = 120 confirms the correct scale.",
+        "apply": "Draw a grid or use counters for 17 × 5. Explain why decomposing 17 into 10 + 7 gives the same total.",
+        "questions": [
+          {
+            "prompt": "What is 32 × 4?",
+            "choices": [
+              "128",
+              "36",
+              "120",
+              "132"
+            ],
+            "answer": 0,
+            "explanation": "32 × 4 = 30×4 + 2×4 = 120+8=128.",
+            "whyNot": [
+              "",
+              "36 is addition, not multiplication.",
+              "120 omits the 2×4 part.",
+              "132 does not match the partial products."
+            ]
+          },
+          {
+            "prompt": "Which estimate is closest to 49 × 8?",
+            "choices": [
+              "50",
+              "80",
+              "400",
+              "800"
+            ],
+            "answer": 2,
+            "explanation": "Rounding 49 to 50 gives 50×8=400.",
+            "whyNot": [
+              "This estimates only one factor.",
+              "80 is too small for 49 groups of 8.",
+              "",
+              "800 doubles the approximate result."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Fractions and decimals",
+        "objective": "Represent equivalent fractions and decimals.",
+        "body": [
+          "A fraction tells how many equal parts are considered out of the total. The numerator counts the selected parts and the denominator tells how many equal parts make a whole.",
+          "Multiplying or dividing both parts by the same nonzero factor preserves value. Divide the numerator by the denominator to express a fraction as a decimal when suitable."
+        ],
+        "example": "3/4 = 75/100 = 0.75. Imagine three of four equal squares shaded; three quarters of the whole is seventy-five hundredths.",
+        "apply": "Use paper strips to compare 1/2, 2/4 and 4/8. Show why they are equal.",
+        "questions": [
+          {
+            "prompt": "Which decimal represents 1/4?",
+            "choices": [
+              "0.4",
+              "0.25",
+              "0.14",
+              "0.75"
+            ],
+            "answer": 1,
+            "explanation": "1 divided by 4 equals 0.25.",
+            "whyNot": [
+              "0.4 is four tenths.",
+              "",
+              "0.14 is fourteen hundredths.",
+              "0.75 is three quarters."
+            ]
+          },
+          {
+            "prompt": "Which fraction equals 2/3?",
+            "choices": [
+              "3/4",
+              "2/6",
+              "4/9",
+              "4/6"
+            ],
+            "answer": 3,
+            "explanation": "Multiplying numerator and denominator by 2 gives 4/6.",
+            "whyNot": [
+              "It changes the original ratio.",
+              "Only the denominator changes.",
+              "The numerator is doubled but denominator tripled.",
+              ""
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Percent in everyday decisions",
+        "objective": "Calculate a percentage of a quantity.",
+        "body": [
+          "A percent means a number per hundred. Convert percent to a fraction or decimal before calculating a percentage of a number.",
+          "When a price is reduced by a percent, subtract the discount amount from the original value. The discount is not the final price."
+        ],
+        "example": "A $60 fictional item has a 25% discount: 0.25×60=$15, so the sale price is $45.",
+        "apply": "Make a fictional $40 budget with 10% set aside; calculate the set-aside and remaining amount.",
+        "questions": [
+          {
+            "prompt": "What is 20% of 80?",
+            "choices": [
+              "16",
+              "20",
+              "40",
+              "64"
+            ],
+            "answer": 0,
+            "explanation": "0.20×80=16.",
+            "whyNot": [
+              "",
+              "20 is the percent, not the amount.",
+              "40 is half of 80.",
+              "64 is the amount remaining after subtracting 16."
+            ]
+          },
+          {
+            "prompt": "A $50 item is discounted 10%. What is the final price?",
+            "choices": [
+              "$5",
+              "$40",
+              "$45",
+              "$55"
+            ],
+            "answer": 2,
+            "explanation": "10% of $50=$5; subtract from $50 to get $45.",
+            "whyNot": [
+              "$5 is the discount only.",
+              "$40 subtracts $10 rather than 10%.",
+              "",
+              "$55 adds instead of subtracts."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "academy-pre-algebra",
+    "title": "Pre-Algebra",
+    "subject": "Mathematics",
+    "grades": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "summary": "Bridge arithmetic and algebra using integers, expressions, equations, ratios and introductory functions.",
+    "prerequisites": [
+      "Whole-number operations and basic fraction understanding"
+    ],
+    "units": [
+      {
+        "title": "Integers and number lines",
+        "goal": "Operate with signed numbers."
+      },
+      {
+        "title": "Expressions and properties",
+        "goal": "Use variables and equivalent expressions."
+      },
+      {
+        "title": "Equations and inequalities",
+        "goal": "Solve and check one- and two-step relationships."
+      },
+      {
+        "title": "Ratios and proportions",
+        "goal": "Reason about equivalent rates."
+      },
+      {
+        "title": "Coordinate plane",
+        "goal": "Plot points and interpret simple graphs."
+      },
+      {
+        "title": "Applied reasoning and review",
+        "goal": "Connect representations in original problems."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi 2025 mathematics standards, corrected December 2026",
+        "url": "https://mdek12.org/wp-content/uploads/sites/41/2026/12/Correct-Math-Standards.pdf"
+      },
+      {
+        "name": "OpenStax K–12 math library",
+        "url": "https://openstax.org/k12/math"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "Signed numbers on a number line",
+        "objective": "Add and subtract signed numbers by modeling direction.",
+        "body": [
+          "Positive numbers extend right of zero; negative numbers extend left. Adding a positive number moves right and adding a negative number moves left.",
+          "Subtracting a number is equivalent to adding its opposite. To subtract −3, add +3. Keep the operation and sign distinct."
+        ],
+        "example": "−4 + 7 = 3 by starting at −4 and moving seven units right. 2 − (−5) = 2+5=7.",
+        "apply": "Draw a number line and model −2+6, 4−7 and −3−(−2). Explain the direction in each.",
+        "questions": [
+          {
+            "prompt": "Evaluate −8+3.",
+            "choices": [
+              "−11",
+              "5",
+              "−5",
+              "11"
+            ],
+            "answer": 2,
+            "explanation": "Start at −8 and move three units right to −5.",
+            "whyNot": [
+              "This moves left instead.",
+              "This ignores the negative starting point.",
+              "",
+              "This adds absolute values and changes sign."
+            ]
+          },
+          {
+            "prompt": "Evaluate 6−(−2).",
+            "choices": [
+              "4",
+              "8",
+              "−8",
+              "−4"
+            ],
+            "answer": 1,
+            "explanation": "Subtract a negative by adding its opposite: 6+2=8.",
+            "whyNot": [
+              "This subtracts a positive.",
+              "",
+              "The result is positive.",
+              "This works out 2 − 6 instead, which reverses the order and loses a sign."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Variables and equivalent expressions",
+        "objective": "Translate language to an expression and simplify.",
+        "body": [
+          "A variable represents a number that can vary or is unknown. A coefficient multiplies the variable; constants are fixed numbers.",
+          "Like terms have the same variable part. Combine their coefficients, keeping constants separate. The distributive property lets us multiply every term inside parentheses."
+        ],
+        "example": "3(x+2)+2x = 3x+6+2x = 5x+6.",
+        "apply": "Model x as a box. Draw three identical groups containing x+2, then add two more boxes. Count all boxes and loose units.",
+        "questions": [
+          {
+            "prompt": "Simplify 4x + 3x.",
+            "choices": [
+              "7x",
+              "12x",
+              "7x²",
+              "4x+3"
+            ],
+            "answer": 0,
+            "explanation": "Add the coefficients of like terms: 4+3=7.",
+            "whyNot": [
+              "",
+              "This multiplies the coefficients.",
+              "Adding terms does not change the exponent.",
+              "The second term still includes x."
+            ]
+          },
+          {
+            "prompt": "Expand 2(x+5).",
+            "choices": [
+              "2x+5",
+              "x+10",
+              "2x+7",
+              "2x+10"
+            ],
+            "answer": 3,
+            "explanation": "Multiply both terms inside the parentheses by two.",
+            "whyNot": [
+              "This fails to multiply 5.",
+              "This fails to multiply x.",
+              "7 is not the product of 2 and 5.",
+              ""
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Solve and check equations",
+        "objective": "Use inverse operations to isolate an unknown.",
+        "body": [
+          "An equation states that two expressions have equal values. To maintain equality, do the same operation to both sides.",
+          "Undo operations around the unknown in reverse order. Check the solution by substituting it into the original equation; if the sides match, it is a valid solution."
+        ],
+        "example": "3x+4=19. Subtract 4 from both sides: 3x=15. Divide both sides by 3: x=5. Check 3×5+4=19.",
+        "apply": "Write an equation for three equal fictional packs plus two loose pencils totaling 17. Solve and check.",
+        "questions": [
+          {
+            "prompt": "Solve x+7=12.",
+            "choices": [
+              "19",
+              "5",
+              "7",
+              "−5"
+            ],
+            "answer": 1,
+            "explanation": "Subtract 7 from both sides: x=5.",
+            "whyNot": [
+              "This adds 7 instead.",
+              "",
+              "7 is a constant in the equation.",
+              "The correct difference is positive."
+            ]
+          },
+          {
+            "prompt": "Solve 2x−3=11.",
+            "choices": [
+              "4",
+              "7.5",
+              "7",
+              "14"
+            ],
+            "answer": 2,
+            "explanation": "Add 3 to both sides, then divide 14 by 2 to obtain x=7.",
+            "whyNot": [
+              "2×4−3=5, not 11.",
+              "2×7.5−3=12.",
+              "",
+              "14 is the value of 2x, not x."
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

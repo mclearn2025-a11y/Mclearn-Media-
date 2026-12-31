@@ -1,0 +1,1784 @@
+[
+  {
+    "id": "english-i",
+    "title": "English I",
+    "subject": "English",
+    "grades": [
+      "9"
+    ],
+    "summary": "Build grade 9 close reading, narrative analysis, vocabulary, structured writing and speaking. Original starter lessons; later units are an outlined curriculum.",
+    "prerequisites": [
+      "Middle school reading and paragraph writing"
+    ],
+    "units": [
+      {
+        "title": "Reading with evidence",
+        "goal": "Make inferences and distinguish theme from plot; support interpretations with details."
+      },
+      {
+        "title": "Genre and structure",
+        "goal": "Compare stories, poems, drama and nonfiction; analyze organization and figurative language."
+      },
+      {
+        "title": "Informative writing",
+        "goal": "Develop explanatory paragraphs, transitions and accurate paraphrases."
+      },
+      {
+        "title": "Argument and discussion",
+        "goal": "Defend a focused claim with relevant evidence and respond to alternatives."
+      },
+      {
+        "title": "Narrative and language",
+        "goal": "Create purposeful stories; strengthen syntax, grammar and vocabulary."
+      },
+      {
+        "title": "Research and presentation",
+        "goal": "Evaluate sources, cite them, revise a paper and deliver a concise presentation."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi Department of Education: 2025 English Language Arts Standards",
+        "url": "https://mdek12.org/wp-content/uploads/sites/38/2025/07/2025_MS_CCRS_for_ELA.pdf"
+      },
+      {
+        "name": "Library of Congress: Analyzing primary sources",
+        "url": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "Reading between the lines",
+        "objective": "Infer a character's motivation using details rather than assumptions.",
+        "body": [
+          "Close readers distinguish an explicit detail (something the text directly reports) from an inference (a conclusion supported by details). An inference should be plausible even if the author never states it directly. Strong interpretations account for multiple clues and avoid claiming more than the text can show.",
+          "When reading a narrative, identify what a character wants, what prevents that goal and what the character chooses to do. Compare what a character says with actions and reactions. A conflict can occur between characters, within a character or between a person and the surrounding situation.",
+          "Try writing a claim in one sentence. Underline two words or actions that support it. Then explain the relationship: do the details suggest fear, determination, doubt or a different motive? If another interpretation fits better, revise the claim."
+        ],
+        "example": "Original passage: Keisha stepped toward the microphone with a folded speech in her hand. When her name was called, she took a long breath and smiled at her younger brother. The notes were ready, but her hesitation suggests nervousness rather than lack of preparation.",
+        "apply": "Write a claim about Keisha's feelings; identify two details and explain why each supports the claim.",
+        "questions": [
+          {
+            "prompt": "Which inference is best supported by the original Keisha passage?",
+            "choices": [
+              "Keisha is nervous but intends to speak.",
+              "Keisha has never spoken in public before.",
+              "Keisha forgot the speech.",
+              "Keisha is angry at her brother."
+            ],
+            "answer": 0,
+            "explanation": "The long breath and movement toward the microphone suggest nerves combined with readiness.",
+            "whyNot": [
+              "",
+              "No prior speaking history is given.",
+              "She is holding a prepared speech.",
+              "A smile does not establish anger."
+            ],
+            "breakdown": [
+              "Find what Keisha does: she steps toward the microphone, holds a prepared speech and takes a long breath.",
+              "Separate the details from the interpretation: the breath suggests nerves, while moving forward with notes shows preparation and intent.",
+              "Choose the inference that accounts for both sets of clues without inventing a prior speaking history or anger."
+            ],
+            "visual": "Evidence A: long breath → possible nerves; Evidence B: speech in hand + moving forward → intent to speak. Combine the arrows into a supported inference.",
+            "tutor": "If you chose that she has never spoken before, ask yourself: where does the passage describe her prior experience? Inference still needs evidence."
+          },
+          {
+            "prompt": "Which statement is an explicit detail rather than an inference?",
+            "choices": [
+              "Keisha trusts the audience.",
+              "Keisha took a long breath.",
+              "Keisha wants to win a prize.",
+              "Keisha dislikes school."
+            ],
+            "answer": 1,
+            "explanation": "Taking a breath is directly described.",
+            "whyNot": [
+              "Trust is an inference not established.",
+              "",
+              "No prize is mentioned.",
+              "School preferences are not stated."
+            ],
+            "breakdown": [
+              "Locate the wording the narrator directly reports: Keisha takes a long breath.",
+              "Check each alternative for facts not reported, such as trust, a prize or school preferences.",
+              "Select the action directly stated rather than a guess about thoughts or circumstances."
+            ],
+            "visual": "Two-column chart: Direct detail = takes a breath; Inference = may be nervous. The first is stated and the second requires reasoning.",
+            "tutor": "An explicit detail is not what a reader thinks the event means; it is the event actually reported. Find the sentence, not the interpretation."
+          }
+        ]
+      },
+      {
+        "title": "From plot to theme",
+        "objective": "Form a defensible theme statement and connect it to a turning point.",
+        "body": [
+          "Plot describes what happens. Theme describes an idea a reader develops from recurring details, conflict and change. A topic such as courage is not yet a theme; a theme states an insight, such as the possibility of acting bravely while afraid.",
+          "Map a story's beginning, conflict, turning point and ending. Ask which decision changes the situation and how the ending develops or complicates the central idea. Do not force a single moral: different themes can be supported by different evidence.",
+          "Use a theme claim plus evidence plus explanation. Avoid universal statements such as everyone always behaves one way. A thoughtful interpretation is specific enough to be testable against the text."
+        ],
+        "example": "Original scene: A student hides a damaged art project, then admits the mistake to a partner. They repair the project together. A reasonable theme is that honesty can make cooperation possible; the admission creates the opportunity to repair it.",
+        "apply": "Create a three-event plot map and write a theme claim supported by the turning point.",
+        "questions": [
+          {
+            "prompt": "Which option expresses a theme rather than a topic or plot detail?",
+            "choices": [
+              "Art project",
+              "A student breaks an object.",
+              "Honesty can help rebuild trust.",
+              "The project was damaged."
+            ],
+            "answer": 2,
+            "explanation": "A theme expresses an insight; this statement connects truthfulness and trust.",
+            "whyNot": [
+              "This is simply a topic.",
+              "This reports an event.",
+              "",
+              "This reports a condition in the plot."
+            ],
+            "breakdown": [
+              "Separate the topic (an art project or honesty) from an event (damage or confession).",
+              "Consider what the characters' decisions suggest about how trust and cooperation work.",
+              "Choose the statement that expresses an insight, rather than merely naming the object or event."
+            ],
+            "visual": "Plot sequence: damage → confession → shared repair. Below: theme = honesty can help rebuild trust.",
+            "tutor": "If your answer simply names damage or artwork, ask: does this tell me what happened or what the story suggests about life?"
+          },
+          {
+            "prompt": "Which event best supports the theme in the original scene?",
+            "choices": [
+              "The student attends school and works on class assignments.",
+              "The project has a certain color.",
+              "The student goes home.",
+              "The student admits the mistake and both partners repair it."
+            ],
+            "answer": 3,
+            "explanation": "Admitting the mistake directly enables shared problem-solving.",
+            "whyNot": [
+              "School attendance is not evidence for the relationship.",
+              "Color does not explain the repair.",
+              "Going home is not in the passage.",
+              ""
+            ],
+            "breakdown": [
+              "Identify the theme claim: honesty can help rebuild trust.",
+              "Find the turning point: the student stops hiding the damage and admits it.",
+              "Connect that act of honesty to the partner's cooperation in repairing the project; the other actions do not establish this connection."
+            ],
+            "visual": "Three boxes: hides damage → admits mistake → repairs with partner. Highlight the second-to-third arrow as the evidence supporting the theme.",
+            "tutor": "A detail may be part of a story without supporting the specific theme. Which decision changes the relationship?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "english-ii",
+    "title": "English II",
+    "subject": "English",
+    "grades": [
+      "10"
+    ],
+    "summary": "Build grade 10 literary analysis, rhetorical reasoning, comparative reading, evidence-based writing and research. First unit is implemented; remaining units are plans.",
+    "prerequisites": [
+      "English I or equivalent reading and writing skills"
+    ],
+    "units": [
+      {
+        "title": "Comparative reading and argument",
+        "goal": "Compare how two texts develop ideas, claims and evidence."
+      },
+      {
+        "title": "Literary craft and perspective",
+        "goal": "Analyze tone, point of view, symbolism, dramatic structure and cultural contexts."
+      },
+      {
+        "title": "Informative synthesis",
+        "goal": "Explain a complex topic using multiple credible sources."
+      },
+      {
+        "title": "Argument and counterclaim",
+        "goal": "Write an evidence-based essay that addresses limitations and rebuttals."
+      },
+      {
+        "title": "Language and revision",
+        "goal": "Strengthen rhetorical choices, sentence variety, precision and conventions."
+      },
+      {
+        "title": "Research and communication",
+        "goal": "Produce a cited project and engage in structured discussion."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi Department of Education: 2025 English Language Arts Standards",
+        "url": "https://mdek12.org/wp-content/uploads/sites/38/2025/07/2025_MS_CCRS_for_ELA.pdf"
+      },
+      {
+        "name": "Library of Congress: Analyzing primary sources",
+        "url": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "Compare claims and evidence",
+        "objective": "Evaluate which of two arguments is better supported and why.",
+        "body": [
+          "A claim is what a writer wants the reader to accept. A reason explains why; evidence supplies examples, facts or observations. Sound reasoning connects evidence to the claim. A persuasive tone may attract attention, but rhetorical confidence does not establish a claim's truth.",
+          "Assess evidence for relevance, credibility and sufficiency. A relevant source answers the actual question, a credible source has a reliable basis for knowing, and sufficient evidence accounts for important alternatives. Distinguish a small anecdote from a systematic comparison.",
+          "Read two texts side by side. Identify areas of agreement, disagreement and unanswered questions. A strong comparison explains how the writers use evidence, rather than merely listing their positions."
+        ],
+        "example": "Original comparison: Text A recommends adding a late bus because a month-long school survey found 94 students could not attend tutoring due to transportation. Text B opposes the bus because its writer dislikes waiting after school. A is better supported for access, but route cost and survey representativeness remain unanswered.",
+        "apply": "Write a comparison paragraph using both texts. State one strength and one limitation of the stronger argument.",
+        "questions": [
+          {
+            "prompt": "Which evidence most directly supports improved tutoring access?",
+            "choices": [
+              "The writer of Text B dislikes having to wait after school each day.",
+              "The survey recorded 94 students unable to attend due to transportation.",
+              "The bus might be blue.",
+              "Tutoring happens at a school."
+            ],
+            "answer": 1,
+            "explanation": "The survey directly connects transportation barriers to tutoring participation.",
+            "whyNot": [
+              "A preference does not measure access.",
+              "",
+              "A color is irrelevant.",
+              "Location alone does not demonstrate a transportation barrier."
+            ],
+            "breakdown": [
+              "Identify the claim under discussion: the late bus may improve access to tutoring.",
+              "Find the evidence about the barrier: 94 students reported being unable to attend because of transportation.",
+              "Select the survey result because it connects the proposed solution to the stated problem; preferences and bus color do not."
+            ],
+            "visual": "Claim: improve tutoring access ← relevant evidence: 94 students report transport barriers. Unrelated: dislike of waiting or vehicle color.",
+            "tutor": "If you chose the bus color or preferences, ask what information actually measures the barrier to attending tutoring."
+          },
+          {
+            "prompt": "Which limitation is reasonable when evaluating Text A?",
+            "choices": [
+              "A survey can never provide useful evidence about student needs.",
+              "The writer's opinion invalidates every number.",
+              "The survey gives no route cost and may not represent all students.",
+              "The sample proves no students need tutoring."
+            ],
+            "answer": 2,
+            "explanation": "The survey is relevant but does not answer cost or representativeness questions.",
+            "whyNot": [
+              "Surveys can provide useful evidence.",
+              "Having a position does not automatically invalidate data.",
+              "",
+              "The data indicate students face barriers."
+            ],
+            "breakdown": [
+              "Recognize that the survey of 94 students gives relevant information about transportation needs.",
+              "List what the survey does not tell us: the cost of the route or whether its sample represents the whole school.",
+              "Select the qualified limitation, not an exaggerated claim that surveys are useless or that no students need tutoring."
+            ],
+            "visual": "Evidence box: 94 transport barriers. Missing-data boxes: route cost and sample representativeness. Together they show what further research is needed.",
+            "tutor": "Useful evidence can still be incomplete. Rather than throw away a survey, identify specifically what decision-relevant information it has not answered."
+          }
+        ]
+      },
+      {
+        "title": "Tone, structure and purpose",
+        "objective": "Explain how wording and organization shape audience response.",
+        "body": [
+          "Tone is the attitude conveyed by wording, emphasis and details. Formal, urgent, reflective or skeptical language can affect a reader even when the topic is unchanged. A narrator's tone may differ from the author's broader purpose.",
+          "A writer can structure a text chronologically, by cause and effect, by comparison or by problem and solution. Notice the opening, transitions and ending. Ask how the ordering helps the intended audience follow a point.",
+          "Distinguish evidence from rhetorical techniques. Repetition can emphasize an idea, a rhetorical question can invite reflection, and imagery can make a scene vivid. None of these devices automatically establishes factual accuracy."
+        ],
+        "example": "Original sentences: 'The pedestrian crossing lacks a visible signal.' and 'Children are crossing in darkness while drivers guess who has the right of way.' The second wording is more urgent and vivid; the first is comparatively neutral.",
+        "apply": "Rewrite a neutral public notice in an urgent but accurate tone. Explain two specific wording decisions.",
+        "questions": [
+          {
+            "prompt": "Which word choice most strongly conveys urgency in the second sentence?",
+            "choices": [
+              "right of way",
+              "while drivers",
+              "who has the right",
+              "crossing in darkness"
+            ],
+            "answer": 3,
+            "explanation": "The phrase highlights risk and immediacy.",
+            "whyNot": [
+              "This is an ordinary traffic phrase; it does not show danger.",
+              "This only links two things happening at the same time.",
+              "This names a question of rules, not the risk to the children.",
+              ""
+            ],
+            "breakdown": [
+              "Compare the neutral notice about a missing visible signal with the second sentence's description of children crossing in darkness.",
+              "Find the phrase that highlights danger and difficulty seeing rather than a routine connective or verb.",
+              "Choose 'crossing in darkness' because it makes the risk concrete and produces urgency."
+            ],
+            "visual": "Side-by-side wording: neutral = signal not visible; urgent = children crossing in darkness. Highlight the risk-bearing phrase.",
+            "tutor": "Look at what the phrase makes a reader picture. A common connector like 'while' does not by itself create urgency."
+          },
+          {
+            "prompt": "A writer describes a flooding problem, analyzes causes, and recommends drainage improvements. What is the dominant organizational pattern?",
+            "choices": [
+              "Problem and solution",
+              "Alphabetical order",
+              "Flashback",
+              "Rhyming couplets"
+            ],
+            "answer": 0,
+            "explanation": "The text introduces a problem and proposes a response.",
+            "whyNot": [
+              "",
+              "The topics are not ordered by letters.",
+              "Flashback shifts to a prior narrative event.",
+              "Poetic rhyme is unrelated to the stated structure."
+            ],
+            "breakdown": [
+              "Identify the first part as a problem: flooding.",
+              "Notice the second part investigates causes and the final part recommends drainage improvements.",
+              "Classify the overall structure as problem and solution, since the writer moves toward a remedy."
+            ],
+            "visual": "Flow chart: flooding problem → causes → recommended drainage improvement. The final arrow answers the initial problem.",
+            "tutor": "Cause-and-effect may occur within a problem–solution text. What does the entire sequence lead toward?"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "english-iii",
+    "title": "English III",
+    "subject": "English",
+    "grades": [
+      "11"
+    ],
+    "summary": "Advance toward postsecondary reading, rhetorical analysis, American literary contexts, research and analytical composition. First unit is available; other units are outlines.",
+    "prerequisites": [
+      "English II or equivalent literary and argument skills"
+    ],
+    "units": [
+      {
+        "title": "Rhetorical analysis and context",
+        "goal": "Explain how audience, occasion, claims and language choices shape meaning."
+      },
+      {
+        "title": "American literary traditions",
+        "goal": "Compare literature across historical periods, cultures and perspectives."
+      },
+      {
+        "title": "Research and synthesis",
+        "goal": "Evaluate primary and secondary sources, synthesize and document evidence."
+      },
+      {
+        "title": "Analytical composition",
+        "goal": "Develop nuanced theses and sustained evidence-driven paragraphs."
+      },
+      {
+        "title": "Style and editorial judgement",
+        "goal": "Adapt register, syntax, vocabulary and rhetorical choices for different tasks."
+      },
+      {
+        "title": "Presentation and portfolio",
+        "goal": "Deliver a researched argument and revise a portfolio for college or career."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi Department of Education: 2025 English Language Arts Standards",
+        "url": "https://mdek12.org/wp-content/uploads/sites/38/2025/07/2025_MS_CCRS_for_ELA.pdf"
+      },
+      {
+        "name": "Library of Congress: Analyzing primary sources",
+        "url": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/"
+      },
+      {
+        "name": "National Archives: Founding documents",
+        "url": "https://www.archives.gov/founding-docs"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "Rhetoric in context",
+        "objective": "Explain the relationship among rhetorical purpose, audience, and language.",
+        "body": [
+          "Rhetoric concerns the choices a speaker or writer makes to communicate in a particular situation. A rhetorical situation includes occasion, audience, purpose and constraints. A public speech and a private letter can address the same topic while using different vocabulary and evidence.",
+          "Rhetorical appeals often involve credibility, emotional response and reasoning. These may work together: a credible speaker can use quantitative evidence and vivid examples. The analysis should examine the actual language and its likely effect, not merely label an appeal.",
+          "Historical context matters because words respond to existing debates and institutions. Avoid treating a text as proof that every member of a society agreed with it. Ask whose perspectives the text includes and whose voices are missing."
+        ],
+        "example": "Original school-board address: 'Our after-school program served 120 learners last fall. Let us keep the doors open for the next group of students.' The count supports a factual appeal; the invitation to collective action encourages the audience to feel responsible.",
+        "apply": "Identify the intended audience and purpose. Explain how the count and the invitation serve that purpose in different ways.",
+        "questions": [
+          {
+            "prompt": "What is the strongest analysis of the number 120 in the sample address?",
+            "choices": [
+              "It guarantees the program is effective.",
+              "It proves that all students in the school participated last fall.",
+              "It supplies evidence of program reach to support continued operation.",
+              "It is a metaphor."
+            ],
+            "answer": 2,
+            "explanation": "The count establishes reported reach, not effectiveness or universal participation.",
+            "whyNot": [
+              "Reach is not a measure of learning outcomes.",
+              "The example says only 120 learners.",
+              "",
+              "A literal number is not metaphorical."
+            ],
+            "breakdown": [
+              "Read the speaker's number: the program served 120 learners last fall.",
+              "Identify what the number measures—participation or reach—not learning results, universal attendance or causation.",
+              "Connect this evidence of reach to the request for continued operation without overstating what it proves."
+            ],
+            "visual": "Data box: 120 learners served → supports program reach; separate dotted arrow to learning effectiveness marked 'not measured'.",
+            "tutor": "A number can be relevant without proving everything. Ask whether 120 is a count of participants or a test of program outcomes."
+          },
+          {
+            "prompt": "Why should a reader investigate the historical context of a public speech?",
+            "choices": [
+              "To determine whether the speaker rhymed.",
+              "To avoid interpreting the words.",
+              "To conclude that every listener agreed with the speaker's position.",
+              "To infer debates and audience assumptions that shape persuasive choices."
+            ],
+            "answer": 3,
+            "explanation": "Context informs how rhetorical choices relate to the speaker’s circumstances.",
+            "whyNot": [
+              "Rhyme is not the main purpose.",
+              "Context strengthens interpretation rather than replacing it.",
+              "Audience opinions cannot be assumed.",
+              ""
+            ],
+            "breakdown": [
+              "Identify the audience, occasion and persuasive goal of a public speech.",
+              "Consider what debates, institutions or audience assumptions existed when the speech was delivered.",
+              "Use this information to explain why particular words or evidence would matter; it does not prove that all listeners agreed."
+            ],
+            "visual": "Context → audience assumptions and current debates → rhetorical choices → intended effect. Distinguish intended effect from actual audience agreement.",
+            "tutor": "Do not treat historical context as a shortcut for guessing everyone’s opinion. It provides clues about why the speaker chose a particular approach."
+          }
+        ]
+      },
+      {
+        "title": "Synthesis and qualified interpretation",
+        "objective": "Combine multiple sources while retaining genuine differences and uncertainties.",
+        "body": [
+          "Synthesis differs from summary. A summary condenses one source. Synthesis brings several sources together around a question and shows how their evidence relates. Sources may reinforce, complicate or contradict one another.",
+          "Organize by ideas rather than mechanically giving one paragraph to each source. Attribute claims, paraphrase accurately and note limitations. Qualify the thesis when the evidence does not justify certainty. A nuanced claim can remain clear while acknowledging uncertainty.",
+          "To avoid plagiarism, indicate where borrowed ideas and words come from, even when paraphrased. A useful evidence table records author, source date, claim, evidence quality and relationship to the research question."
+        ],
+        "example": "Original reports: a librarian reports 1,200 annual loans; an anonymous poll reports that some students cannot reach the library after school. A synthesized claim could acknowledge substantial use while identifying possible access barriers. Neither source by itself proves the need for a particular solution.",
+        "apply": "Write a two-source synthesis paragraph with attribution, a qualified thesis, and one further research question.",
+        "questions": [
+          {
+            "prompt": "Which sentence best synthesizes both original reports?",
+            "choices": [
+              "The library is well used, yet some students may struggle to reach it after school.",
+              "The librarian reported 1,200 loans in a year, which shows the library is popular.",
+              "The anonymous poll proves the library is ineffective.",
+              "Both sources contain numbers."
+            ],
+            "answer": 0,
+            "explanation": "It relates the usage and access evidence into one qualified point.",
+            "whyNot": [
+              "",
+              "This summarizes one source only.",
+              "An anonymous report of access barriers does not prove overall ineffectiveness.",
+              "The poll statement as presented contains no specific number and the sentence lacks synthesis."
+            ],
+            "breakdown": [
+              "Extract one point from each report: 1,200 annual loans and some reported after-school access barriers.",
+              "Recognize that high usage and limited access for some learners can both be true.",
+              "Combine the two facts into a single qualified claim instead of reporting one, overstating failure or listing numbers."
+            ],
+            "visual": "Source 1: 1,200 loans → measurable usage. Source 2: reported after-school barriers → potential access issue. Converging arrows: usage alongside possible barriers.",
+            "tutor": "A synthesis must explain how the two sources relate. Ask whether your sentence would still work if you removed one of the sources."
+          },
+          {
+            "prompt": "What should a writer do when credible sources reach different conclusions?",
+            "choices": [
+              "Select whichever conclusion matches the writer's preference.",
+              "Compare methods and scope, explain the difference, and qualify the conclusion.",
+              "Hide the disagreement.",
+              "Average their conclusions into one result regardless of the methods used."
+            ],
+            "answer": 1,
+            "explanation": "Addressing the conflict improves the validity and transparency of the synthesis.",
+            "whyNot": [
+              "Preference is not evidence.",
+              "",
+              "Omitting disagreement can misrepresent evidence.",
+              "Averaging cannot resolve methodological differences."
+            ],
+            "breakdown": [
+              "When sources disagree, identify exactly which claims or results differ.",
+              "Compare dates, methods, populations or scope to find possible reasons for the difference.",
+              "Explain the remaining disagreement and narrow the conclusion to what the evidence supports."
+            ],
+            "visual": "Source A: method and scope; Source B: method and scope; comparison → explanation of difference → qualified conclusion.",
+            "tutor": "Averaging conclusions or selecting your favorite ignores methods. Examine the evidence that produced each result before drawing a narrower conclusion."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "english-iv",
+    "title": "English IV",
+    "subject": "English",
+    "grades": [
+      "12"
+    ],
+    "summary": "Prepare for independent advanced literary analysis, source evaluation, research, essays and professional communication. Starter unit plus future-course outline.",
+    "prerequisites": [
+      "English III or equivalent analytical and research writing"
+    ],
+    "units": [
+      {
+        "title": "Advanced interpretation and research questions",
+        "goal": "Develop defensible interpretations and precise researchable questions."
+      },
+      {
+        "title": "World literary and intellectual traditions",
+        "goal": "Compare genres and cultural contexts, including translation and interpretation."
+      },
+      {
+        "title": "Complex arguments",
+        "goal": "Examine warrants, assumptions, counterevidence and competing interpretations."
+      },
+      {
+        "title": "Research project",
+        "goal": "Plan, document and synthesize multiple credible sources ethically."
+      },
+      {
+        "title": "College and workplace writing",
+        "goal": "Adapt explanation, proposal and analytical writing for varied audiences."
+      },
+      {
+        "title": "Capstone presentation",
+        "goal": "Revise a research paper and defend conclusions with evidence."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi Department of Education: 2025 English Language Arts Standards",
+        "url": "https://mdek12.org/wp-content/uploads/sites/38/2025/07/2025_MS_CCRS_for_ELA.pdf"
+      },
+      {
+        "name": "Library of Congress: Analyzing primary sources",
+        "url": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "Competing interpretations",
+        "objective": "Adjudicate between plausible interpretations using close evidence.",
+        "body": [
+          "Advanced interpretation accepts that a literary work may reward more than one reading. A productive interpretation explains the relationship between form, content and context. The reader should point to details that support the claim and test it against details that appear inconsistent.",
+          "Distinguish an author's choice of narrative viewpoint from the reliability of a narrator. A narrator may omit information, misunderstand events or describe an incident from a narrow perspective. Uncertainty can be an intentional artistic effect.",
+          "A strong thesis is arguable and bounded. It makes a precise claim about the text, gives a reason, and acknowledges ambiguity where it matters. Avoid claiming that a symbol can have only one correct meaning without textual evidence."
+        ],
+        "example": "Original vignette: At dawn, Nia placed her late father's key on the windowsill. 'I should have thrown it out,' she told her sister, then returned to turn it toward the sunlight. The key can represent attachment even though Nia's speech suggests a desire to let go.",
+        "apply": "Develop two competing readings of the key. Evaluate which has stronger evidence in the vignette and what additional textual detail could change your conclusion.",
+        "questions": [
+          {
+            "prompt": "Which interpretation addresses the central tension in the vignette?",
+            "choices": [
+              "Nia has no feelings about her father.",
+              "The key must unlock an expensive safe.",
+              "Nia returned to the windowsill because the house is cold and she wants the sunlight.",
+              "The gesture suggests lingering attachment despite Nia's stated wish to discard the key."
+            ],
+            "answer": 3,
+            "explanation": "The contrast between her statement and careful return supports ambivalence about letting go.",
+            "whyNot": [
+              "Her attention to the key suggests the opposite.",
+              "No safe is mentioned.",
+              "Temperature is not described.",
+              ""
+            ],
+            "breakdown": [
+              "Identify Nia's statement that she should have thrown out the key.",
+              "Identify her contrasting action: she returns and turns it toward the sunlight.",
+              "Combine the speech and action into an interpretation of unresolved attachment rather than inventing an object or motive not in the passage."
+            ],
+            "visual": "Two arrows: speech = reject/discard; action = return/preserve. Joined arrows form tension or ambivalence about attachment.",
+            "tutor": "When dialogue and action conflict, look for an interpretation that explains both rather than making one of them disappear."
+          },
+          {
+            "prompt": "Which revision creates the strongest analytical thesis?",
+            "choices": [
+              "The key symbolizes conflicting impulses: she rejects it in speech but preserves it in action.",
+              "The key is a key.",
+              "Nia is a character.",
+              "All literary symbols, including the key, mean exactly one thing for every single reader."
+            ],
+            "answer": 0,
+            "explanation": "The thesis provides a bounded interpretation and identifies textual evidence.",
+            "whyNot": [
+              "",
+              "This is tautological.",
+              "This is merely a fact.",
+              "Literary symbols can support multiple plausible interpretations."
+            ],
+            "breakdown": [
+              "Check whether the proposed thesis says something arguable rather than repeating a fact.",
+              "Find evidence for the interpretation in the speech about throwing the key away and the action of keeping it.",
+              "Select the thesis that identifies the symbol's conflicting meanings and explains how the text develops them."
+            ],
+            "visual": "Thesis builder: symbol (key) + interpretive claim (conflicting impulses) + textual support (speech versus action).",
+            "tutor": "A sentence such as 'The key is a key' is true but not analytical. What insight can you defend using specific textual evidence?"
+          }
+        ]
+      },
+      {
+        "title": "Researchable questions and evaluating sources",
+        "objective": "Turn a broad topic into a focused inquiry with an evidence plan.",
+        "body": [
+          "A broad topic identifies an area of interest. A research question specifies what you want to investigate, including scope, relevant variables or context. A focused question can be answered using evidence rather than preference alone.",
+          "Evaluate sources according to who created them, their purpose, the quality and currency of evidence, and potential limitations. A primary source can show direct experience; a scholarly synthesis can compare multiple studies. A source's usefulness depends on the question.",
+          "Keep a source log containing author, title, date, access link, evidence notes and attribution. Avoid copying passages without quotation and citation. Revise a research question when the available evidence reveals a more useful boundary."
+        ],
+        "example": "Broad topic: school breakfast. Researchable example: What relationship appears between breakfast participation and first-period attendance in a specific school's fall term? Collect existing aggregate attendance and participation records only with appropriate permission; no student-identifying data are needed for the exercise.",
+        "apply": "Write a research question on a school or community issue and a plan that names two source types, limits and an ethical data handling practice.",
+        "questions": [
+          {
+            "prompt": "Which question is most focused and evidence-oriented?",
+            "choices": [
+              "Is school good?",
+              "How does a school's fall breakfast participation relate to aggregate first-period attendance?",
+              "Does everybody like breakfast?",
+              "What is the best food in the world for students to eat before a school day begins?"
+            ],
+            "answer": 1,
+            "explanation": "It specifies setting, timeframe and measurable variables.",
+            "whyNot": [
+              "Too broad.",
+              "",
+              "It implies an unrealistic universal survey.",
+              "This depends on subjective criteria."
+            ],
+            "breakdown": [
+              "Begin with the broad topic of breakfast and identify what is being measured: participation and first-period attendance.",
+              "Narrow the question to a specific school's fall term and aggregate evidence, avoiding private student-level information.",
+              "Select the question that could be investigated using actual records rather than a universal or subjective judgment."
+            ],
+            "visual": "Research funnel: broad topic → school setting → fall window → breakfast participation and aggregate attendance → researchable relationship.",
+            "tutor": "A good question needs a manageable scope and evidence. Check whether you can name a period, population and two measurable concepts."
+          },
+          {
+            "prompt": "A source provides a strong opinion but no method or supporting evidence. How should a researcher use it?",
+            "choices": [
+              "As definitive evidence that the claim it makes is correct.",
+              "Delete all conflicting sources.",
+              "As a viewpoint, with factual claims corroborated independently.",
+              "Assume it is fraudulent."
+            ],
+            "answer": 2,
+            "explanation": "The source can reveal perspective, but unsupported factual claims require verification.",
+            "whyNot": [
+              "Opinion without evidence is insufficient.",
+              "Research must consider relevant conflicting evidence.",
+              "",
+              "Weak evidence does not prove dishonesty."
+            ],
+            "breakdown": [
+              "Distinguish the source's stated opinion from its factual claims.",
+              "Notice that the passage describes no supporting method or data, so its factual assertions remain uncorroborated.",
+              "Use it to understand a viewpoint while independently checking factual claims; do not establish fraud or certainty from insufficient evidence."
+            ],
+            "visual": "Two-column source evaluation: viewpoint (usable with attribution) | factual claim (needs independent evidence).",
+            "tutor": "A source can be weak for one purpose and useful for another. Instead of calling it false automatically, identify what it can actually establish."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "world-history",
+    "title": "World History",
+    "subject": "Social Studies",
+    "grades": [
+      "9",
+      "10"
+    ],
+    "summary": "High-school pathway from the Age of Enlightenment to the present; earlier civilizations are background, not this high-school course's entire scope. Opening lessons plus later chronological outline.",
+    "prerequisites": [
+      "Basic world geography and early world history"
+    ],
+    "units": [
+      {
+        "title": "Enlightenment and revolutions",
+        "goal": "Compare political ideas, declarations of rights and their uneven application."
+      },
+      {
+        "title": "Industrialization and imperial expansion",
+        "goal": "Analyze technological change, labor, empire, resistance and migration."
+      },
+      {
+        "title": "World wars and global upheaval",
+        "goal": "Examine causes, consequences, peace settlements, genocide and displacement with historical evidence."
+      },
+      {
+        "title": "Cold War and decolonization",
+        "goal": "Trace competing systems, independence movements and global institutions."
+      },
+      {
+        "title": "Global interdependence",
+        "goal": "Investigate trade, technology, rights, environmental issues and regional tensions."
+      },
+      {
+        "title": "Historical research",
+        "goal": "Synthesize primary and secondary sources into a comparative argument."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi Department of Education: 2022 Social Studies Standards",
+        "url": "https://www.mdek12.org/sites/default/files/Offices/Secondary%20Ed/Social%20Studies/mde_ccrs_social_studies_standards_final_filing_jan_25_2023.pdf"
+      },
+      {
+        "name": "Library of Congress: Revolutionary Mind",
+        "url": "https://www.loc.gov/exhibitions/declarations-promise/revolutionary-mind/"
+      },
+      {
+        "name": "Library of Congress: 1789 French Declaration of the Rights of Man and of the Citizen",
+        "url": "https://www.loc.gov/resource/gdcwdl.wdl_14430/"
+      },
+      {
+        "name": "National Archives: Declaration of Independence",
+        "url": "https://www.archives.gov/founding-docs/declaration-transcript"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "The Enlightenment and political authority",
+        "objective": "Connect major political concepts to challenges to traditional authority.",
+        "body": [
+          "During the seventeenth and eighteenth centuries, Enlightenment thinkers debated how reason and observation could improve society and how political authority could be justified. Many questioned hereditary privilege or rule without accountability. Their views differed; the Enlightenment was not a single unified program.",
+          "John Locke argued that individuals possess rights and legitimate government depends on consent. Montesquieu examined ways of dividing power so that authority would be checked. These ideas later influenced political debates and revolutionary documents in different settings.",
+          "Political ideals did not immediately become universal practices. Many societies continued to exclude women, enslaved people, Indigenous peoples or people without property from political participation. Historical analysis compares declared principles with institutions and lived experience."
+        ],
+        "example": "The United States Declaration of Independence, adopted in 1776, linked political legitimacy with the consent of the governed. Compare this principle with the persistence of slavery in the new nation to distinguish an aspiration from its application.",
+        "apply": "Create a two-column table: Enlightenment principle and one historical question about implementation. Explain how further evidence could answer the question.",
+        "questions": [
+          {
+            "prompt": "Which approach best describes how Enlightenment ideas challenged unchecked political power?",
+            "choices": [
+              "They introduced questions about rights, consent and limits on authority.",
+              "They required all governments to adopt identical laws and leaders.",
+              "They rejected all investigation and reason.",
+              "They ended inequality immediately."
+            ],
+            "answer": 0,
+            "explanation": "Rights and consent were important challenges to inherited and unaccountable power.",
+            "whyNot": [
+              "",
+              "Enlightenment thinkers differed.",
+              "Reason was a core method for many thinkers.",
+              "Principles and actual institutions often differed."
+            ],
+            "breakdown": [
+              "Identify the political issue: unchecked authority based on inheritance or unrestricted power.",
+              "Connect the Enlightenment ideas described in the lesson: natural rights, consent, and divided powers to limit authority.",
+              "Choose the description about questioning legitimacy and limits; do not claim all thinkers agreed or inequalities ended immediately."
+            ],
+            "visual": "Concept map: consent + rights + limits on authority → challenge to unchecked power. Add a separate note: implementation varied.",
+            "tutor": "Do not confuse political ideals with immediate historical outcomes. Which option describes the ideas rather than an impossible universal result?"
+          },
+          {
+            "prompt": "Why compare rights declarations with lived experiences?",
+            "choices": [
+              "To prove that declarations had no influence.",
+              "To evaluate whether stated ideals reached different groups in practice.",
+              "To replace evidence with opinions.",
+              "To assume all people gained equal rights as soon as they were declared."
+            ],
+            "answer": 1,
+            "explanation": "Comparing ideals and institutions reveals where political reform changed society and where exclusions continued.",
+            "whyNot": [
+              "Influence can coexist with limitations.",
+              "",
+              "The comparison is evidence-based.",
+              "Historical exclusion contradicts the assumption."
+            ],
+            "breakdown": [
+              "Find the stated principle in a rights declaration.",
+              "Recognize that a declaration describes an ideal or aim, while people's access to rights depends on institutions and practice.",
+              "Compare different groups' experiences to judge which rights actually became accessible and which exclusions continued."
+            ],
+            "visual": "Two columns: principle stated in document | actual access among groups. A connecting question asks whether practice matched principle.",
+            "tutor": "Influence and inequality can coexist. Comparing ideals with evidence is not the same as saying their declarations were meaningless."
+          }
+        ]
+      },
+      {
+        "title": "Revolution and declarations of rights",
+        "objective": "Compare the American and French revolutionary documents without treating revolutions as identical.",
+        "body": [
+          "The American Revolution involved colonial independence from Britain. In France, financial crisis, social inequality and disputes over political authority contributed to the revolution of 1789. These events occurred in different societies and developed through different political struggles.",
+          "France's National Assembly adopted its Declaration of the Rights of Man and of the Citizen in August 1789. It articulated principles of political authority and rights. The American Declaration of Independence of 1776 announced and justified separation; the French declaration established principles for a reformed political order.",
+          "Compare authors, purpose, context and intended audience before comparing words. Revolutions can change governments while leaving inequalities or producing new conflicts. Primary documents help identify aims, but other evidence is needed to judge outcomes."
+        ],
+        "example": "Compare the dates and purpose of the two declarations: 1776 concerns colonial independence; 1789 concerns principles adopted during political revolution within France. Both express rights-related claims, but they are not the same legal document.",
+        "apply": "Research each linked document and summarize its purpose in your own words. Give one similarity, one difference, and one question about excluded groups.",
+        "questions": [
+          {
+            "prompt": "Which comparison accurately distinguishes the two documents?",
+            "choices": [
+              "Both ended every inequality.",
+              "They were written by the same assembly.",
+              "The 1776 document declared independence; the 1789 French one set out rights principles.",
+              "The French declaration was written before the American declaration was adopted."
+            ],
+            "answer": 2,
+            "explanation": "The documents emerged from different revolutionary contexts and purposes.",
+            "whyNot": [
+              "Neither achieved universal equality at once.",
+              "They came from different political bodies.",
+              "",
+              "1776 precedes 1789."
+            ],
+            "breakdown": [
+              "Place the American declaration in 1776 and the French declaration in 1789.",
+              "Connect the American document to announcing independence from Britain; connect the French document to rights principles in its revolutionary context.",
+              "Select the comparison that preserves both purposes and dates without claiming the documents or outcomes were identical."
+            ],
+            "visual": "Timeline: 1776 American independence declaration → 1789 French declaration of rights. Labels indicate distinct political purposes.",
+            "tutor": "Start with chronology and purpose. The fact that both address rights-related claims does not make them the same document."
+          },
+          {
+            "prompt": "A historian wants to judge whether rights declarations changed everyday life. What additional evidence would be valuable?",
+            "choices": [
+              "The documents' page counts.",
+              "Only a modern opinion about whether people should have rights at all today.",
+              "A list of unrelated dates.",
+              "Records of laws, elections, testimony and access to rights among different groups."
+            ],
+            "answer": 3,
+            "explanation": "Evidence of institutions and people's experiences can test implementation.",
+            "whyNot": [
+              "Length does not measure social effects.",
+              "Opinion alone is insufficient.",
+              "Chronology must be related to the question.",
+              ""
+            ],
+            "breakdown": [
+              "Define the question: whether written rights principles changed everyday life.",
+              "Identify evidence needed to evaluate implementation—laws, elections, testimony and actual access among groups.",
+              "Choose records that show institutions and lived experiences rather than superficial document details or unrelated history."
+            ],
+            "visual": "Evidence triangle: laws + participation records + testimony → evaluate access and everyday outcomes.",
+            "tutor": "A declaration tells us an aim. To assess actual change, ask what evidence would reveal whether people could exercise the rights."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "us-history",
+    "title": "U.S. History",
+    "subject": "Social Studies",
+    "grades": [
+      "10",
+      "11"
+    ],
+    "summary": "High-school U.S. history from 1877 to the present, with Reconstruction and founding context as background. Original starter lessons plus chronological outline.",
+    "prerequisites": [
+      "Earlier U.S. history through Reconstruction or equivalent"
+    ],
+    "units": [
+      {
+        "title": "Industrial America and the Gilded Age",
+        "goal": "Analyze economic transformation, migration, working conditions, urban growth and unequal power."
+      },
+      {
+        "title": "Progressivism and world affairs",
+        "goal": "Evaluate reform, imperial expansion, World War I and domestic change."
+      },
+      {
+        "title": "Depression and World War II",
+        "goal": "Explain economic crisis, New Deal, mobilization and wartime rights."
+      },
+      {
+        "title": "Cold War and civil rights",
+        "goal": "Compare foreign policy, civil rights struggles, political conflict and social change."
+      },
+      {
+        "title": "Contemporary United States",
+        "goal": "Explore changing economy, technology, migration, political debates and domestic institutions."
+      },
+      {
+        "title": "Historical investigation",
+        "goal": "Build a documented interpretation from evidence representing multiple perspectives."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi Department of Education: 2022 Social Studies Standards",
+        "url": "https://www.mdek12.org/sites/default/files/Offices/Secondary%20Ed/Social%20Studies/mde_ccrs_social_studies_standards_final_filing_jan_25_2023.pdf"
+      },
+      {
+        "name": "Library of Congress: Rise of Industrial America 1876 to 1900",
+        "url": "https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/rise-of-industrial-america-1876-1900/"
+      },
+      {
+        "name": "Library of Congress: Work in the late nineteenth century",
+        "url": "https://www.loc.gov/classroom-materials/united-states-history-primary-source-timeline/rise-of-industrial-america-1876-1900/work-in-late-19th-century/"
+      },
+      {
+        "name": "Library of Congress: Analyzing primary sources",
+        "url": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "Industrial growth after Reconstruction",
+        "objective": "Link technology, transportation, work and economic change in the late nineteenth century.",
+        "body": [
+          "After the Civil War, expanding factories, steel production, rail connections and new power technologies transformed the U.S. economy. Improved transport allowed raw materials and finished goods to move over greater distances; factories could produce large volumes for wide markets.",
+          "Industrialization created new opportunities for entrepreneurs, workers and consumers, but its benefits were uneven. Workers often faced difficult conditions and uncertain earnings. Cities expanded as immigrants and rural migrants sought employment. Railroad expansion also accelerated settlement that displaced Indigenous communities.",
+          "Historians compare evidence of productivity, prices, wages, hours, migration and working conditions. A rise in national output is not sufficient evidence that every individual was better off. Ask who gained, who bore costs and why."
+        ],
+        "example": "Original hypothetical data: a factory produces 1,000 goods weekly in one year and 1,600 after installing machinery, but workers' hours rise from 48 to 56. Production increased by 60%; the longer workweek raises a separate question about worker well-being.",
+        "apply": "Explain the link between railroad growth and factory markets using a cause-effect chain. Then identify a group whose experience may differ from industrial owners.",
+        "questions": [
+          {
+            "prompt": "How did rail expansion help industrial production?",
+            "choices": [
+              "It reduced the need for markets.",
+              "It allowed materials and goods to travel farther and connected producers with customers.",
+              "It ended all employment.",
+              "It prevented urban growth by keeping workers and their families on distant farms."
+            ],
+            "answer": 1,
+            "explanation": "Transportation expansion linked resources, factories and markets.",
+            "whyNot": [
+              "Industrial expansion often depended on broad markets.",
+              "",
+              "Rail expansion created and changed employment.",
+              "Growing industry attracted many city residents."
+            ],
+            "breakdown": [
+              "Identify the industrial need to move raw materials into factories and finished goods to buyers.",
+              "Recognize that expanded rail connections made transportation over longer distances more practical.",
+              "Explain that linking producers, resources and markets supported industrial production; it did not eliminate jobs or markets."
+            ],
+            "visual": "Flow diagram: raw materials → rail network → factory → rail network → customers. Transportation connects production and distribution.",
+            "tutor": "Think of a market as customers and producers, not just a local building. Which effect helps goods reach more buyers?"
+          },
+          {
+            "prompt": "Which conclusion follows from the hypothetical factory data?",
+            "choices": [
+              "All workers earned more.",
+              "Well-being definitely improved because the factory produced more goods.",
+              "Output increased, but more evidence is needed to evaluate workers' lives.",
+              "Output decreased."
+            ],
+            "answer": 2,
+            "explanation": "Production and working hours both rose; wages, safety and other evidence are missing.",
+            "whyNot": [
+              "No wage data are provided.",
+              "The longer hours complicate well-being.",
+              "",
+              "Output grew from 1,000 to 1,600."
+            ],
+            "breakdown": [
+              "Compare production: 1,000 to 1,600 goods, an increase of 600 or 60%.",
+              "Compare working hours: 48 to 56 weekly; no wage, safety or other worker well-being evidence is included.",
+              "Choose a conclusion that confirms output growth but does not assume workers' lives improved."
+            ],
+            "visual": "Two paired bars: Output 1,000→1,600; Hours 48→56. Separate blank wage/safety boxes indicate unanswered questions.",
+            "tutor": "Do not treat national or factory output as a direct measure of every worker's welfare. What data about pay and conditions are missing?"
+          }
+        ]
+      },
+      {
+        "title": "Gilded Age evidence and perspectives",
+        "objective": "Evaluate historical claims about industrial life using varied sources.",
+        "body": [
+          "The term Gilded Age conveys the contrast between visible wealth and less visible problems in late nineteenth-century America. Growing cities, corporate concentration and new consumer goods existed alongside unsafe workplaces, poverty, segregation and political inequality.",
+          "Labor organizations sought changes such as better pay, shorter hours or safer workplaces, though organizing faced employer resistance and sometimes government action. Experiences differed across industries, locations, immigrant communities, race and gender.",
+          "A newspaper editorial, worker letter, photograph and company report can provide different evidence. Look for date, authorship, audience and purpose. Ask whether one example represents a broader trend and corroborate where possible."
+        ],
+        "example": "Original case: a company report celebrates output while a worker's letter describes long shifts. The sources need not contradict each other: higher output can coexist with long working hours. Additional payroll records and other letters could strengthen the analysis.",
+        "apply": "Design a source comparison chart with columns for perspective, claim, evidence and limitation. Explain what further record would help evaluate the claims.",
+        "questions": [
+          {
+            "prompt": "Why could a worker letter and a factory output report both be accurate?",
+            "choices": [
+              "Factory records always lie.",
+              "Only workers know history.",
+              "Increased output prevents long shifts from happening.",
+              "The sources examine different aspects of the same workplace."
+            ],
+            "answer": 3,
+            "explanation": "Output and working conditions are distinct dimensions that can coexist.",
+            "whyNot": [
+              "Reporting can be reliable or unreliable depending on evidence.",
+              "Many source types contribute evidence.",
+              "Increased production can involve long shifts.",
+              ""
+            ],
+            "breakdown": [
+              "Identify the company report's focus: output and production.",
+              "Identify the worker's letter's focus: long shifts and personal conditions.",
+              "Recognize these can coexist because one measures production and the other describes workplace experience."
+            ],
+            "visual": "Parallel evidence lanes: company output report → production; worker letter → work hours. Both point to one workplace with different dimensions.",
+            "tutor": "Different perspectives are not automatically contradictory. Check whether both sources actually answer the same question."
+          },
+          {
+            "prompt": "Which evidence would best test a broad claim about employee working hours?",
+            "choices": [
+              "Time or payroll records from several relevant workplaces, plus worker accounts.",
+              "A single unrelated advertisement that a factory placed in a local newspaper.",
+              "A photograph of one wealthy owner's home.",
+              "A list of modern songs."
+            ],
+            "answer": 0,
+            "explanation": "Multiple relevant records offer corroboration and broader scope.",
+            "whyNot": [
+              "",
+              "The advertisement does not establish hours.",
+              "A house does not show hours.",
+              "Songs unrelated to the issue are insufficient."
+            ],
+            "breakdown": [
+              "Define the claim to test: broad working-hours patterns across employees.",
+              "Select sources that measure hours directly, such as time and payroll records, alongside workers' accounts.",
+              "Look for multiple relevant workplaces to avoid generalizing from a single unrelated object or anecdote."
+            ],
+            "visual": "Evidence collection: Workplace A records + Workplace B records + worker accounts → comparison of hours and variation.",
+            "tutor": "A picture of an owner's home may show wealth but does not measure employee hours. Choose evidence tied to the actual claim."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "geography",
+    "title": "Geography",
+    "subject": "Social Studies",
+    "grades": [
+      "8",
+      "9"
+    ],
+    "summary": "Geographic inquiry: coordinates, map skills, physical and human processes, regions and interdependence. Opening map-literacy lessons plus course outline.",
+    "prerequisites": [
+      "Basic map reading and measurement"
+    ],
+    "units": [
+      {
+        "title": "Map literacy and spatial patterns",
+        "goal": "Use coordinates, scale, projection, maps and location to compare patterns."
+      },
+      {
+        "title": "Physical geography",
+        "goal": "Explain landforms, climate, water systems, hazards and human adaptation."
+      },
+      {
+        "title": "Population and settlement",
+        "goal": "Analyze population density, migration, city growth and cultural diffusion."
+      },
+      {
+        "title": "Economic and political geography",
+        "goal": "Investigate trade, resources, boundaries, access and networks."
+      },
+      {
+        "title": "World regions",
+        "goal": "Compare regions without reducing them to stereotypes."
+      },
+      {
+        "title": "Regional investigation",
+        "goal": "Create a mapped, evidence-based explanation of a local or global geographic question."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi Department of Education: 2022 Social Studies Standards",
+        "url": "https://www.mdek12.org/sites/default/files/Offices/Secondary%20Ed/Social%20Studies/mde_ccrs_social_studies_standards_final_filing_jan_25_2023.pdf"
+      },
+      {
+        "name": "NOAA: Latitude",
+        "url": "https://oceanservice.noaa.gov/facts/latitude.html"
+      },
+      {
+        "name": "NOAA: Longitude",
+        "url": "https://oceanservice.noaa.gov/facts/longitude.html"
+      },
+      {
+        "name": "NOAA: Mapping concepts",
+        "url": "https://www.ngs.noaa.gov/FGCS/tech_pub/Guidebook.pdf"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "Coordinates, scale and spatial information",
+        "objective": "Use latitude, longitude and map scale to interpret location and distance.",
+        "body": [
+          "Latitude measures angular distance north or south of the equator; longitude measures angular distance east or west of a reference meridian. A coordinate pair identifies a position more precisely than describing a place as near a river. Latitude ranges from 0° to 90° north or south, while longitude conventionally ranges to 180° east or west.",
+          "A map scale relates a map distance to real distance. A scale labeled 1 cm = 5 km means three centimeters represent fifteen kilometers. Map distances may show straight-line separation rather than a road's travel distance.",
+          "Maps are designed for particular purposes. A road map emphasizes transport; an elevation map emphasizes landforms; a thematic map might display population density. Projections translate a curved Earth to a flat map, and no flat projection preserves every area, distance, and shape perfectly."
+        ],
+        "example": "A hypothetical place at 32° N, 90° W is north of the equator and west of the prime meridian. A map showing a 4 cm straight-line separation at 1 cm = 5 km represents 20 km of straight-line distance.",
+        "apply": "Draw a simple map of an imaginary town. Add a legend, north arrow and scale. Mark two places and calculate their map distance.",
+        "questions": [
+          {
+            "prompt": "A point is at 20° S, 45° E. Which description is correct?",
+            "choices": [
+              "North of equator, west of the prime meridian",
+              "North of equator, east of the prime meridian",
+              "South of equator, east of the prime meridian",
+              "On the equator"
+            ],
+            "answer": 2,
+            "explanation": "The S coordinate specifies south and E specifies east.",
+            "whyNot": [
+              "The directions are reversed.",
+              "The latitude is south.",
+              "",
+              "20° south is not 0°."
+            ],
+            "breakdown": [
+              "Read the first coordinate, 20° S: latitude describes north or south of the equator.",
+              "Read the second coordinate, 45° E: longitude describes east or west of the reference meridian.",
+              "Combine both directions: south of the equator, east of the prime meridian."
+            ],
+            "visual": "Coordinate cross: equator horizontal, prime meridian vertical; point labeled 20° S, 45° E in the southeast quadrant.",
+            "tutor": "Remember the coordinate letters give directions directly. S cannot mean north and E cannot mean west."
+          },
+          {
+            "prompt": "A map scale is 1 cm = 8 km. Two places are 3.5 cm apart. What is their straight-line distance?",
+            "choices": [
+              "11.5 km",
+              "22 km",
+              "80 km",
+              "28 km"
+            ],
+            "answer": 3,
+            "explanation": "Multiply 3.5 by 8 to get 28 km.",
+            "whyNot": [
+              "Adding scale and length is incorrect.",
+              "8 × 3.5 is 28.",
+              "80 would correspond to 10 cm.",
+              ""
+            ],
+            "breakdown": [
+              "Read the scale: each centimeter corresponds to 8 kilometers.",
+              "Multiply measured map distance 3.5 cm by 8 km per cm: 3 × 8 + 0.5 × 8 = 24 + 4.",
+              "State 28 kilometers as straight-line distance, not necessarily road distance."
+            ],
+            "visual": "Scale strip: 1 cm = 8 km; 3 full segments = 24 km; half segment = 4 km; total 28 km.",
+            "tutor": "Do not add 3.5 to 8; each centimeter adds eight kilometers. Think of the scale as a multiplication factor."
+          }
+        ]
+      },
+      {
+        "title": "Population density and spatial explanation",
+        "objective": "Compare places using rates while avoiding overstated causal claims.",
+        "body": [
+          "Population density is population divided by area, often people per square kilometer. Total population and density answer different questions. A large region can have many residents but still have lower density than a small region.",
+          "Population patterns reflect multiple factors such as landforms, climate, water, transportation, employment and policy. A map can reveal proximity between a road and a settlement, but co-location alone does not establish cause.",
+          "Compare quantitative information using consistent units and time periods. Some geographic statistics are averages that conceal local variation. For example a countywide density may not resemble the density in its urban center."
+        ],
+        "example": "Town A has 4,800 people in 12 km², or 400 people/km². Town B has 12,000 in 60 km², or 200 people/km². Town B has more residents while Town A is more densely populated.",
+        "apply": "Create two fictional regions, calculate density, and list two alternative explanations for any difference. Explain what evidence could help test the explanations.",
+        "questions": [
+          {
+            "prompt": "Which town in the example has the higher density?",
+            "choices": [
+              "Town A, at 400 people/km².",
+              "Town B because its population is larger.",
+              "Both at 200 people/km².",
+              "Neither can be calculated."
+            ],
+            "answer": 0,
+            "explanation": "Density is population divided by area, not total population alone.",
+            "whyNot": [
+              "",
+              "Population alone ignores area.",
+              "Town A is 400, Town B 200.",
+              "Both necessary measurements are supplied."
+            ],
+            "breakdown": [
+              "Compute Town A density: 4,800 ÷ 12 = 400 people/km².",
+              "Compute Town B density: 12,000 ÷ 60 = 200 people/km².",
+              "Compare 400 and 200 and select Town A, even though Town B has the larger total population."
+            ],
+            "visual": "Comparison bars: Town A 400 people/km²; Town B 200 people/km². A separate note shows B has more total residents.",
+            "tutor": "Population density compares people per unit area. Do not choose the larger population without dividing by area."
+          },
+          {
+            "prompt": "A map shows population clusters near rail lines. What is the strongest conclusion?",
+            "choices": [
+              "Rail lines caused every cluster, because people always settle where trains already run.",
+              "Clustering and rail proximity are associated; further evidence is needed to determine causes.",
+              "The patterns are unrelated by definition.",
+              "All people must travel by rail."
+            ],
+            "answer": 1,
+            "explanation": "Spatial association suggests questions but does not prove causation.",
+            "whyNot": [
+              "The map alone cannot establish every cause.",
+              "",
+              "Association can be present without proof of causality.",
+              "Mode of travel is not established."
+            ],
+            "breakdown": [
+              "Observe the geographic pattern: settlement clusters are close to rail lines.",
+              "Recognize that spatial co-location is an association, not proof of the direction or cause of the relationship.",
+              "Choose a qualified conclusion and identify the need for historical, transport, employment or other evidence."
+            ],
+            "visual": "Map concept: rail line plus nearby dot clusters. A dashed arrow labeled 'causal question' distinguishes observed association from untested explanation.",
+            "tutor": "Close together does not automatically mean one caused the other. Consider whether settlements attracted rail routes or whether another factor influenced both."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mississippi-history",
+    "title": "Mississippi Studies / State History",
+    "subject": "Social Studies",
+    "grades": [
+      "8",
+      "9"
+    ],
+    "summary": "Explore Mississippi's geography, Indigenous histories, state formation, slavery, Reconstruction, civil rights, cultural life and economy. Introductory first unit plus full-course outline.",
+    "prerequisites": [
+      "Basic U.S. history and geography"
+    ],
+    "units": [
+      {
+        "title": "Land, enduring cultures and statehood",
+        "goal": "Connect geography, Indigenous history, territorial government and state formation."
+      },
+      {
+        "title": "Antebellum economy and Civil War",
+        "goal": "Examine cotton, slavery, political decisions and wartime impacts."
+      },
+      {
+        "title": "Reconstruction and Jim Crow",
+        "goal": "Investigate emancipation, constitutional change, disfranchisement and community institutions."
+      },
+      {
+        "title": "Twentieth-century Mississippi and civil rights",
+        "goal": "Evaluate grassroots organizing, resistance, legal change and cultural contributions."
+      },
+      {
+        "title": "Culture, economy and geography",
+        "goal": "Connect literature, music, agriculture, industry, migration and environmental conditions."
+      },
+      {
+        "title": "State and local civic investigation",
+        "goal": "Analyze public records, historical evidence and contemporary state institutions."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi Department of Education: 2022 Social Studies Standards",
+        "url": "https://www.mdek12.org/sites/default/files/Offices/Secondary%20Ed/Social%20Studies/mde_ccrs_social_studies_standards_final_filing_jan_25_2023.pdf"
+      },
+      {
+        "name": "Museum of Mississippi History: Enduring cultures",
+        "url": "https://www.mmh.mdah.ms.gov/galleries/enduring-cultures"
+      },
+      {
+        "name": "Museum of Mississippi History: Joining the United States",
+        "url": "https://mmh.mdah.ms.gov/galleries/joining-united-states"
+      },
+      {
+        "name": "Mississippi Department of Archives and History: Territorial years",
+        "url": "https://mshistorynow.mdah.ms.gov/issue/mississippis-territorial-years-1798-1817"
+      },
+      {
+        "name": "Museum of Mississippi History: Reconstruction",
+        "url": "https://mmh.mdah.ms.gov/galleries/world-remade"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "Mississippi's land and enduring Indigenous cultures",
+        "objective": "Connect physical geography and Native sovereignty before and after state formation.",
+        "body": [
+          "The land now called Mississippi includes river valleys, productive floodplains, wooded uplands and a coastal region. These environments influenced settlement, communication, agriculture and trade, but no geographic feature alone determines a society's culture.",
+          "Native peoples lived in the region long before European colonization and U.S. statehood. Different nations developed their own governments, communities and relationships to land. Choctaw and Chickasaw histories are especially significant in Mississippi, along with Natchez and other peoples.",
+          "Native histories are not solely histories of the past. Federal removal policies and coerced land transfers displaced many people, but nations persisted, and present-day Native communities maintain sovereignty, language, cultural traditions and historical connections. Use sources from Native nations as well as archival and museum records."
+        ],
+        "example": "Emerald Mound near Natchez illustrates that people in the region organized substantial community projects before Mississippi became a U.S. state. The archaeological site is evidence of past human activity, not evidence that all Native people lived in exactly the same way.",
+        "apply": "Identify three ways a river could affect a community's decisions. Then use the museum's Enduring Cultures source to formulate one question about Native continuity.",
+        "questions": [
+          {
+            "prompt": "Which statement best describes Native American history in Mississippi?",
+            "choices": [
+              "It began after statehood.",
+              "All Native peoples lived in one identical community with the same customs and language.",
+              "Federal removal eliminated every Native nation.",
+              "Different Native nations lived here before statehood and keep their distinct histories today."
+            ],
+            "answer": 3,
+            "explanation": "Native peoples have distinct histories and continuing institutions despite displacement.",
+            "whyNot": [
+              "Statehood came much later.",
+              "Native nations and cultural practices are diverse.",
+              "Removal did not eliminate Native nations.",
+              ""
+            ],
+            "breakdown": [
+              "Identify the timeline: Native peoples lived in the region before European colonization and U.S. statehood.",
+              "Notice that distinct Native nations have different governments, histories and cultures; they are not one identical community.",
+              "Recognize continuity today despite forced removal and displacement, so select the answer that respects both history and persistence."
+            ],
+            "visual": "Timeline: pre-statehood Native nations → colonization, land dispossession and removal → continuing communities and nations.",
+            "tutor": "Do not treat Indigenous history as ending with statehood or removal. The lesson emphasizes continuity and distinct nations."
+          },
+          {
+            "prompt": "What does a large pre-statehood mound most directly provide evidence of?",
+            "choices": [
+              "Organized human activity and investment of labor before statehood.",
+              "That every community in the region lived in exactly the same way.",
+              "That no people lived in Mississippi.",
+              "That modern maps were already identical."
+            ],
+            "answer": 0,
+            "explanation": "Mound construction demonstrates sustained human activity and organization in the region.",
+            "whyNot": [
+              "",
+              "One site cannot establish identical practices.",
+              "The mound shows the opposite.",
+              "Modern boundaries and map forms are not established by a mound."
+            ],
+            "breakdown": [
+              "Identify the evidence: a large mound built by people before statehood.",
+              "Reason from the object's scale: construction required organized activity and coordinated labor.",
+              "Keep the conclusion limited; one mound cannot establish identical cultures, modern boundaries or absence of residents."
+            ],
+            "visual": "Artifact → construction evidence → inference of planning and labor. Separate crossed-out claims show conclusions the artifact alone cannot establish.",
+            "tutor": "A physical site supports specific inferences. Avoid generalizing one site to every community or making unrelated claims about modern geography."
+          }
+        ]
+      },
+      {
+        "title": "Territory, statehood and land dispossession",
+        "objective": "Explain how U.S. state formation intersected with migration, slavery and Indigenous land loss.",
+        "body": [
+          "The Mississippi Territory was organized in 1798 and included parts of what are now Mississippi and Alabama. Migration, demand for agricultural land and political debate shaped territorial development. Mississippi was admitted as a state in 1817.",
+          "The cotton economy increasingly relied on enslaved labor. Many settlers brought enslaved people into the territory; their forced labor contributed to wealth accumulation while denying them freedom and rights. State growth was therefore not simply a story of economic opportunity.",
+          "Statehood and settler expansion also placed pressure on Native homelands. Treaties and removal policies resulted in coerced transfers and displacement, especially in subsequent decades. To understand these changes, compare maps, treaties, legal documents and accounts from affected communities."
+        ],
+        "example": "A timeline marks 1798 territorial organization and 1817 statehood, then notes removal policy in the 1830s. Use the timeline to explain that political boundaries changed at statehood while land dispossession and expansion continued afterward.",
+        "apply": "Create a timeline that includes territorial organization, statehood, and subsequent forced removal. For each event, write a question about who was affected and what evidence could answer it.",
+        "questions": [
+          {
+            "prompt": "When did Mississippi become a U.S. state?",
+            "choices": [
+              "1789",
+              "1817",
+              "1798",
+              "1865"
+            ],
+            "answer": 1,
+            "explanation": "The territorial period began in 1798; statehood followed in 1817.",
+            "whyNot": [
+              "This is not Mississippi's admission year.",
+              "",
+              "1798 is the territorial organization year.",
+              "1865 marks the end of the Civil War era."
+            ],
+            "breakdown": [
+              "Locate territorial organization on the lesson timeline at 1798.",
+              "Locate the subsequent admission to the U.S. at 1817.",
+              "Select 1817 as statehood; distinguish it from territorial organization and the later Civil War era."
+            ],
+            "visual": "Timeline markers: 1798 Mississippi Territory → 1817 U.S. statehood → later 1830s removal policies.",
+            "tutor": "The common mix-up is selecting 1798. That date refers to the territory, not admission as a state."
+          },
+          {
+            "prompt": "Which explanation best accounts for the complexity of Mississippi's early growth?",
+            "choices": [
+              "It had no connection to slavery or to the taking of land from Native nations in the state.",
+              "It was caused by one weather event.",
+              "It involved migration, cotton wealth built on enslaved labor, and coerced transfer of Native land.",
+              "Only wealthy settlers experienced the changes."
+            ],
+            "answer": 2,
+            "explanation": "The historical processes affected different groups and involved both economic expansion and coercion.",
+            "whyNot": [
+              "The linked archival and museum accounts document those connections.",
+              "Many political and economic processes were involved.",
+              "",
+              "Enslaved people and Native nations were profoundly affected."
+            ],
+            "breakdown": [
+              "Identify the migration and demand for land that shaped early expansion.",
+              "Connect cotton wealth to forced labor by enslaved people and recognize Native land loss under coercive policies.",
+              "Select the multi-factor explanation that includes different affected groups rather than a single weather event or a story only about settlers."
+            ],
+            "visual": "Three linked branches—migration, cotton economy and enslavement, Native dispossession—combine into a historically complex account of state formation.",
+            "tutor": "A growth story is incomplete if it omits who was displaced and whose forced labor produced wealth. Compare these overlapping experiences."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "civics",
+    "title": "Civics / U.S. Government",
+    "subject": "Social Studies",
+    "grades": [
+      "11",
+      "12"
+    ],
+    "summary": "Examine constitutional government, rights, democratic institutions, federalism and civic participation. Introductory first unit and later-unit outline.",
+    "prerequisites": [
+      "Basic U.S. history and reading comprehension"
+    ],
+    "units": [
+      {
+        "title": "Constitutional principles and institutions",
+        "goal": "Explain rule of law, limited government, separated powers, checks and federalism."
+      },
+      {
+        "title": "Rights and liberties",
+        "goal": "Evaluate constitutional amendments, due process, equality and civic responsibilities."
+      },
+      {
+        "title": "Participation and public policy",
+        "goal": "Investigate elections, public deliberation, media evaluation and constructive action."
+      },
+      {
+        "title": "National and state institutions",
+        "goal": "Compare legislative, executive and judicial institutions and their jurisdiction."
+      },
+      {
+        "title": "Local government and public issues",
+        "goal": "Examine how local decisions are made and evaluate competing policy options."
+      },
+      {
+        "title": "Civic research project",
+        "goal": "Prepare an evidence-based, nonpartisan analysis of a public question."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi Department of Education: 2022 Social Studies Standards",
+        "url": "https://www.mdek12.org/sites/default/files/Offices/Secondary%20Ed/Social%20Studies/mde_ccrs_social_studies_standards_final_filing_jan_25_2023.pdf"
+      },
+      {
+        "name": "National Archives: Constitution transcript",
+        "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+      },
+      {
+        "name": "National Archives: Constitutional structure",
+        "url": "https://www.archives.gov/founding-docs/constitution/what-does-it-say"
+      },
+      {
+        "name": "National Archives: Bill of Rights transcript",
+        "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "Separated powers and checks",
+        "objective": "Distinguish the federal branches and explain checks on power.",
+        "body": [
+          "The Constitution establishes three federal branches. Congress makes laws through the legislative process, the executive branch carries out federal law, and federal courts decide cases under their jurisdiction. Separating powers reduces concentration of authority but does not mean the branches act independently of all checks.",
+          "Checks and balances allow one branch to constrain or review another under defined conditions. The President can veto legislation; Congress can override a veto with the constitutionally required vote. Courts may review whether laws and actions comply with the Constitution in cases they decide.",
+          "Rule of law means that public authority operates under law rather than arbitrary will. Institutions have defined powers and procedures, and people may challenge official decisions through appropriate legal processes. Civics requires distinguishing the roles institutions actually have from what one believes they should do."
+        ],
+        "example": "A fictional bill passes both houses of Congress. If the President vetoes it, Congress may seek an override using the constitutionally required two-thirds vote in each house; this is an institutional check, not judicial action.",
+        "apply": "Make a three-column chart of branches and powers. Explain one check involving two branches and why the requirement matters.",
+        "questions": [
+          {
+            "prompt": "Which statement illustrates a constitutional check on federal executive power?",
+            "choices": [
+              "Congress overrides a presidential veto with the required votes.",
+              "A private organization votes for a leader.",
+              "A school principal sets a schedule.",
+              "The President changes every federal law without Congress."
+            ],
+            "answer": 0,
+            "explanation": "The veto override is a constitutional legislative limit on executive rejection of a bill.",
+            "whyNot": [
+              "",
+              "Private organizational governance is not a constitutional branch check.",
+              "A school schedule is not federal lawmaking.",
+              "The President cannot unilaterally change every federal law."
+            ],
+            "breakdown": [
+              "Identify the President's veto as an executive check on a bill passed by Congress.",
+              "Recall that Congress may override a veto with the required two-thirds vote in each house.",
+              "Select the override as a legislative check on the executive, unlike private or school decisions."
+            ],
+            "visual": "Institutional flow: Congress passes bill → President vetoes → Congress may override with required vote.",
+            "tutor": "Identify the actual constitutional branches involved. A private organization voting or a school decision is not a federal separation-of-powers check."
+          },
+          {
+            "prompt": "Which branch decides cases in federal courts?",
+            "choices": [
+              "Executive",
+              "Judicial",
+              "Legislative",
+              "Private enterprise"
+            ],
+            "answer": 1,
+            "explanation": "Federal courts are part of the judicial branch.",
+            "whyNot": [
+              "The executive enforces and administers laws.",
+              "",
+              "Congress makes laws and performs other constitutional functions.",
+              "Private businesses are not a federal branch."
+            ],
+            "breakdown": [
+              "Identify the institution named in the question: federal courts.",
+              "Recall the distinct federal roles: Congress legislates, executive administers laws, and courts decide cases.",
+              "Match courts to the judicial branch rather than the executive or legislature."
+            ],
+            "visual": "Three columns: Legislative = Congress/makes laws; Executive = administers law; Judicial = federal courts/decides cases.",
+            "tutor": "When the question asks who decides cases, look for the court branch. Do not confuse carrying out a law with interpreting it in cases."
+          }
+        ]
+      },
+      {
+        "title": "Federalism and rights",
+        "objective": "Explain levels of government and the need to distinguish rights from policy disagreement.",
+        "body": [
+          "Federalism divides authority between national and state governments. Some powers are assigned to the federal government, some remain with states, and some functions are shared under legal rules. Local governments generally exercise authority granted under state law.",
+          "The Bill of Rights comprises the first ten amendments to the U.S. Constitution. They establish important protections including freedoms of speech and religion, limits on unreasonable searches, and procedures in criminal cases. Later amendments also reshape citizenship, equal protection and voting rights.",
+          "Constitutional analysis requires attention to context, applicable law and institutions. A person can oppose a policy without establishing that it violates a constitutional provision. Identify the governmental level, relevant right or power, and evidence before drawing a conclusion."
+        ],
+        "example": "A local government proposes changing park hours. A civic inquiry first identifies which public body has authority, reads the proposed rule, considers public safety and access evidence, and investigates any applicable constitutional or state-law issues.",
+        "apply": "Choose a fictional local policy issue and list two different stakeholder views, a public record needed, and which governmental body would likely address it.",
+        "questions": [
+          {
+            "prompt": "What does federalism describe?",
+            "choices": [
+              "Power divided only among private organizations.",
+              "Placement of all public authority in the hands of individual city governments.",
+              "Constitutional division of governmental authority between national and state levels.",
+              "The same structure as a market economy."
+            ],
+            "answer": 2,
+            "explanation": "Federalism concerns authority shared and divided across levels of government.",
+            "whyNot": [
+              "Private organizations are not the constitutional levels.",
+              "Federal and state governments also exercise authority.",
+              "",
+              "Markets involve economic arrangements, not this constitutional concept."
+            ],
+            "breakdown": [
+              "Identify the national and state governments as distinct levels in the constitutional structure.",
+              "Recognize that powers are divided or shared within legal rules; local governments also operate within state-law authority.",
+              "Choose federalism rather than private organizations, city-only government or market structure."
+            ],
+            "visual": "Layer diagram: national powers ↔ shared functions ↔ state powers; local government linked to state law.",
+            "tutor": "Federalism asks which level of government has authority. Separation of powers asks which branch within a government exercises it."
+          },
+          {
+            "prompt": "What is the best first step when evaluating a claim that a public rule violates rights?",
+            "choices": [
+              "Assume disliked rules are unconstitutional.",
+              "Ignore the rule's text.",
+              "Assume all policies are valid because government officials proposed them.",
+              "Identify the rule, governmental authority, relevant legal protection and evidence."
+            ],
+            "answer": 3,
+            "explanation": "The specific action and legal context must be examined before a constitutional conclusion.",
+            "whyNot": [
+              "Disagreement does not by itself prove a violation.",
+              "The text is central evidence.",
+              "Government actions can be legally challenged.",
+              ""
+            ],
+            "breakdown": [
+              "Read the rule and identify the government body responsible for it.",
+              "Identify the relevant legal protection and the evidence about the rule's actual application.",
+              "Evaluate the legal claim after examining the facts rather than assuming any disliked rule violates rights or all official acts are valid."
+            ],
+            "visual": "Inquiry flow: rule → authority → relevant right/law → evidence → reasoned evaluation.",
+            "tutor": "Your opinion of a policy is not by itself constitutional evidence. First find what was done, who did it and which legal principle matters."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "economics",
+    "title": "Economics",
+    "subject": "Social Studies",
+    "grades": [
+      "11",
+      "12"
+    ],
+    "summary": "Study choices, markets, economic systems, measurement, policy and trade. First unit contains original actual lessons; remaining units are outlines, not a complete course.",
+    "prerequisites": [
+      "Basic arithmetic, fractions, percentages and graph reading"
+    ],
+    "units": [
+      {
+        "title": "Scarcity, opportunity cost and markets",
+        "goal": "Explain trade-offs, marginal decisions, supply, demand and equilibrium."
+      },
+      {
+        "title": "Production, markets and incentives",
+        "goal": "Compare market structures, productivity, specialization and external costs."
+      },
+      {
+        "title": "Economic systems and measurement",
+        "goal": "Interpret GDP, inflation, unemployment and the limits of indicators."
+      },
+      {
+        "title": "Public policy and money",
+        "goal": "Explore fiscal policy, central banking and trade-offs using models and evidence."
+      },
+      {
+        "title": "International economics and personal choices",
+        "goal": "Analyze trade, exchange rates, budgeting, saving and risk."
+      },
+      {
+        "title": "Economic research project",
+        "goal": "Use reliable data and explain assumptions, alternatives and distributional effects."
+      }
+    ],
+    "sources": [
+      {
+        "name": "Mississippi Department of Education: 2022 Social Studies Standards",
+        "url": "https://www.mdek12.org/sites/default/files/Offices/Secondary%20Ed/Social%20Studies/mde_ccrs_social_studies_standards_final_filing_jan_25_2023.pdf"
+      },
+      {
+        "name": "Federal Reserve Education: Opportunity cost",
+        "url": "https://www.federalreserveeducation.org/teaching-resources/economics/scarcity/opportunity-cost"
+      },
+      {
+        "name": "Federal Reserve Education: Production possibilities",
+        "url": "https://www.federalreserveeducation.org/teaching-resources/economics/scarcity/production-possibilities-frontier-module"
+      },
+      {
+        "name": "Federal Reserve Education: Market equilibrium",
+        "url": "https://www.federalreserveeducation.org/teaching-resources/economics/markets/equilibrium"
+      }
+    ],
+    "lessons": [
+      {
+        "title": "Choices under scarcity",
+        "objective": "Identify opportunity cost and explain how a production possibilities model shows trade-offs.",
+        "body": [
+          "Scarcity exists because available resources such as time, labor, land and equipment cannot satisfy every desired use simultaneously. Choices prioritize some uses over others. Opportunity cost is the value of the next-best alternative forgone, not automatically the monetary cost or every alternative added together.",
+          "A production possibilities model shows feasible combinations of two outputs given resources and technology. Moving along a frontier illustrates trade-offs. A point inside the frontier can represent unused resources or inefficient production; a point outside is not feasible given the model's current assumptions.",
+          "Marginal thinking asks whether the added benefit of one more unit justifies its added cost. This is not a guarantee about what someone should choose; values, uncertainty and constraints matter."
+        ],
+        "example": "A student has two free hours and can attend a review session, earn $24 at a job, or watch a sports event. If the review ranks first and paid work is next, choosing review involves an opportunity cost of the forgone work benefit—not the sum of all alternatives.",
+        "apply": "List three possible uses for an imaginary afternoon. Rank them, choose one and identify the opportunity cost. Explain how choosing a different top option changes the trade-off.",
+        "questions": [
+          {
+            "prompt": "A student chooses a study session over a paid shift that was their next-best option. What is the opportunity cost?",
+            "choices": [
+              "All alternative activities combined.",
+              "The benefit of the forgone paid shift.",
+              "A fee unrelated to either activity.",
+              "Nothing because learning is useful."
+            ],
+            "answer": 1,
+            "explanation": "Opportunity cost is the benefit of the next-best alternative given up.",
+            "whyNot": [
+              "Costs are not automatically summed across every alternative.",
+              "",
+              "An unrelated fee does not define the forgone alternative.",
+              "Useful choices still involve trade-offs."
+            ],
+            "breakdown": [
+              "Identify the activity chosen: a study session.",
+              "Find the stated next-best alternative: the paid shift.",
+              "The benefit of that lost shift is the opportunity cost; do not total all alternatives or assume a valuable choice is costless."
+            ],
+            "visual": "Choice tree: study session (chosen) | paid shift (next best, opportunity cost) | other alternatives (not summed).",
+            "tutor": "Opportunity cost means next-best forgone benefit, not every possible alternative or only the price paid."
+          },
+          {
+            "prompt": "On a simplified production possibilities frontier, what does a point outside the frontier indicate?",
+            "choices": [
+              "A feasible choice that simply leaves some of the available resources idle.",
+              "Every resource is used.",
+              "The combination is not feasible with the assumed resources and technology.",
+              "The producer has no opportunity cost."
+            ],
+            "answer": 2,
+            "explanation": "An outside point exceeds the model's current productive limits.",
+            "whyNot": [
+              "Idle resources are usually represented inside the frontier.",
+              "An outside point is not attainable under assumptions.",
+              "",
+              "Production choices still face resource constraints."
+            ],
+            "breakdown": [
+              "Identify what the frontier shows: feasible maximum output combinations with specified resources and technology.",
+              "Recognize that points inside can be feasible, while a point on the frontier illustrates the current production limit.",
+              "A point outside exceeds that limit under the model's assumptions, so it is currently infeasible."
+            ],
+            "visual": "Production possibilities sketch: mark an inside point (feasible), a frontier point (limit) and an outside point (infeasible under assumptions).",
+            "tutor": "Distinguish inside and outside. To reach an outside point, the model's productive resources or technology would have to change."
+          }
+        ]
+      },
+      {
+        "title": "Supply, demand and market equilibrium",
+        "objective": "Use a simple table to identify a market equilibrium, shortage or surplus.",
+        "body": [
+          "Demand describes quantities buyers are willing and able to purchase across prices, other conditions held constant. Supply describes quantities sellers are willing and able to provide. A change in the price of the good typically changes quantities along curves; other factors such as income or production costs may shift demand or supply.",
+          "Market equilibrium is a price-quantity pair at which quantities demanded and supplied match in a simplified competitive model. Below the equilibrium price, quantity demanded may exceed quantity supplied, producing a shortage; above it, quantity supplied may exceed demand, creating a surplus.",
+          "The model is a tool, not a claim that all markets adjust immediately or fairly. Regulations, bargaining power, market structure, information and external effects can influence real-world outcomes. Always identify the assumptions before predicting changes."
+        ],
+        "example": "Original pencil-market table: at $1 demand 100 and supply 40; at $2 demand 70 and supply 70; at $3 demand 40 and supply 100. In this simplified model $2 and 70 pencils are the equilibrium. At $1 the shortage is 60 pencils.",
+        "apply": "Use the original price table to compute the surplus at $3. Describe one non-price factor that could change supply or demand.",
+        "questions": [
+          {
+            "prompt": "What price is the equilibrium in the original table?",
+            "choices": [
+              "$1",
+              "$3",
+              "$70",
+              "$2"
+            ],
+            "answer": 3,
+            "explanation": "At $2, quantity supplied equals quantity demanded at 70 pencils.",
+            "whyNot": [
+              "Demand exceeds supply at $1.",
+              "Supply exceeds demand at $3.",
+              "70 is a quantity, not a price.",
+              ""
+            ],
+            "breakdown": [
+              "At $1 compare quantities: demand 100 and supply 40; they differ.",
+              "At $2 compare demand 70 and supply 70; the quantities match.",
+              "Equilibrium occurs at the matching quantities, so select the price $2, not the quantity 70."
+            ],
+            "visual": "Price table: $1 D100/S40; $2 D70/S70; $3 D40/S100. Highlight the equal row at $2.",
+            "tutor": "Remember a price and a quantity are different units. Find the row where supply equals demand, then read the dollar value."
+          },
+          {
+            "prompt": "At $3, what market imbalance occurs in the original table?",
+            "choices": [
+              "A surplus of 60 pencils",
+              "A shortage of 60 pencils",
+              "No imbalance",
+              "A surplus of 100 pencils"
+            ],
+            "answer": 0,
+            "explanation": "Supply 100 minus demand 40 equals a surplus of 60.",
+            "whyNot": [
+              "",
+              "Supply exceeds demand, so this is a surplus.",
+              "Quantities differ.",
+              "Only the excess, not total supply, is surplus."
+            ],
+            "breakdown": [
+              "Find the $3 row: quantity supplied is 100 and quantity demanded is 40.",
+              "Subtract demand from supply: 100 − 40 = 60 pencils.",
+              "Because supply is greater than demand, the imbalance is a surplus of 60, not a shortage or the entire supply of 100."
+            ],
+            "visual": "Paired bars at $3: supply 100, demand 40, highlighted gap 60 labeled surplus.",
+            "tutor": "First compare which quantity is larger; then subtract. Supply greater than demand indicates unsold excess, not a shortage."
+          }
+        ]
+      }
+    ]
+  }
+]

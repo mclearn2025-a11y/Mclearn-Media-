@@ -1,7 +1,7 @@
 "use strict";
 // McLearn Learning HQ: scoped offline learning and safe release migration.
-const VERSION = "mclearn-hq-v770-2026-12-30-school-day";
-const CORE = ["./", "./index.html", "./welcome.html", "./tour.html", "./trades-tour.html", "./ged-prep.html", "./licensing-prep.html", "./app-9eacb5ecd0fa.js", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "./icon.svg", "./fonts/inter-latin-wght-normal.woff2", "./fonts/fraunces-latin-wght-normal.woff2", "./media.json"];
+const VERSION = "mclearn-hq-v780-2026-12-30-academy";
+const CORE = ["./", "./index.html", "./welcome.html", "./tour.html", "./trades-tour.html", "./ged-prep.html", "./academy.html", "./licensing-prep.html", "./app-dd9cba63bf77.js", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "./icon.svg", "./fonts/inter-latin-wght-normal.woff2", "./fonts/fraunces-latin-wght-normal.woff2", "./media.json"];
 const PREFIX = "mclearn-hq-";
 const SCOPE = new URL(self.registration.scope);
 const local = url => url.origin === SCOPE.origin && url.pathname.startsWith(SCOPE.pathname);
@@ -74,7 +74,7 @@ self.addEventListener("fetch",event=>{
   const u=new URL(req.url), part=relative(u);
   if(req.mode==="navigate"){
     // Only known app routes get HTML fallback. Unknown paths must not become a misleading dashboard.
-    const key=/^welcome(?:\.html)?\/?$/.test(part)?"./welcome.html":/^tour(?:\.html)?\/?$/.test(part)?"./tour.html":/^trades-tour(?:\.html)?\/?$/.test(part)?"./trades-tour.html":/^ged-prep(?:\.html)?\/?$/.test(part)?"./ged-prep.html":/^licensing-prep(?:\.html)?\/?$/.test(part)?"./licensing-prep.html":
+    const key=/^welcome(?:\.html)?\/?$/.test(part)?"./welcome.html":/^tour(?:\.html)?\/?$/.test(part)?"./tour.html":/^trades-tour(?:\.html)?\/?$/.test(part)?"./trades-tour.html":/^academy(?:\.html)?\/?$/.test(part)?"./academy.html":/^ged-prep(?:\.html)?\/?$/.test(part)?"./ged-prep.html":/^licensing-prep(?:\.html)?\/?$/.test(part)?"./licensing-prep.html":
       (/^(?:index(?:\.html)?\/?)?$/.test(part)?"./index.html":null);
     if(key)event.respondWith(networkFirst(req,key));
     return;

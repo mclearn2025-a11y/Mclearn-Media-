@@ -1,0 +1,489 @@
+@ grade5-early-america | Grade 5 Social Studies: Land and First Peoples | Social Studies | Find places on the map, learn about the first peoples of North America, and see what changed when Europeans came. | Use a map key and compass directions
+
+# Maps of the world and North America
+S 5.1.1, 5.1.2, 5.1.3
+O Find continents, oceans, main landforms and early American civilizations.
+B Earth has seven continents: Africa, Antarctica, Asia, Australia, Europe, North America and South America. It has five oceans: Arctic, Atlantic, Indian, Pacific and Southern.
+B In the United States, the Rocky Mountains are in the West and the Appalachian Mountains are in the East. The Mississippi River runs from Minnesota to the Gulf. The Great Lakes are on the border with Canada. Long before Europeans came, great civilizations grew in the Americas. The Maya lived in southern Mexico and Central America. The Aztec lived in central Mexico. The Inca lived along the Andes Mountains in South America.
+X A ship leaves Mississippi's coast. It sails across the Gulf and out past Florida. It is now in the Atlantic Ocean. If it keeps going east, it will reach Africa.
+A Draw a map of North America from memory. Add two mountain ranges, one river, the Great Lakes and three oceans. Then check it with an atlas and fix it.
+? Which ocean is on the west coast of North America?
++ The Pacific Ocean
+- The Atlantic Ocean :: The Atlantic is on the east coast.
+- The Indian Ocean :: It is between Africa, Asia and Australia.
+- The Southern Ocean :: It goes around Antarctica.
+= California, Oregon and Washington all touch the Pacific.
+1 West is on the left side of most maps. | Find the left edge of North America. | The ocean there is the Pacific.
+T Where does the sun set when you stand on a California beach?
+P flow Pacific Ocean > Rocky Mountains > Mississippi River > Appalachian Mountains > Atlantic Ocean
+? You travel from the Atlantic coast to the Pacific coast. Which do you cross first?
++ The Appalachian Mountains
+- The Rocky Mountains :: These are in the West, so you cross them later.
+- The Mississippi River :: You cross the Appalachians before you reach it.
+- The Andes Mountains :: These are in South America.
+= The Appalachians are in the East, nearest the Atlantic.
+1 Start on the east coast. | Going west, the first mountains are the Appalachians. | After that come the Mississippi River and then the Rockies.
+T Put your finger on the Atlantic coast and slide it to the left.
+P flow Atlantic coast > Appalachians > Mississippi River > Rockies > Pacific coast
+? Where was the Inca civilization?
++ Along the Andes in South America
+- In the central part of Mexico :: That was the Aztec.
+- In the forests of Central America :: That was the Maya.
+- Around the Great Lakes in the north :: Other nations lived there, such as the Ojibwe.
+= The Inca built roads and cities in the mountains of South America.
+1 Match each civilization to its place. | Maya: southern Mexico and Central America. Aztec: central Mexico. | Inca: the Andes in South America.
+T Which of the three was not in North America?
+P table Maya: southern Mexico; Central America | Aztec: central Mexico | Inca: Andes; South America
+? Which list has only continents?
++ Asia, Africa, Europe
+- Asia, Africa, Mexico :: Mexico is a country in North America.
+- Europe, Pacific, Asia :: The Pacific is an ocean.
+- Canada, Africa, Asia :: Canada is a country in North America.
+= Asia, Africa and Europe are three of the seven continents.
+1 Name the seven continents. | Check each list for a country or an ocean. | Only one list has none.
+T A country is part of a continent. Which names are countries?
+P table Continents: Asia; Africa; Europe | Not continents: Mexico; Canada; Pacific
+
+# The first peoples of North America
+S 5.2.1, 5.2.2, 5.2.3, 5.2.4
+O Name Native nations and where they lived, and explain how the land shaped their lives.
+B People lived in North America for many thousands of years before Europeans came. There were hundreds of nations, with different languages, homes and ways of life. The Choctaw, Chickasaw and Natchez lived in what is now Mississippi. The Haudenosaunee, also called the Iroquois, lived in the Northeast. The Lakota lived on the northern Plains. The Pueblo and later the Navajo lived in the Southwest. The Chinook lived along the Pacific Northwest coast.
+B People used what the land gave them. In the Southeast, warm weather and rich soil let families grow corn, beans and squash. On the Plains, people hunted bison for food, clothing and tipis. In the dry Southwest, Pueblo people built homes of stone or adobe, which is sun-dried clay. On the Northwest coast, people fished for salmon and built with cedar. Native nations are still here today. The Mississippi Band of Choctaw Indians has its own government in our state.
+X Why did many Plains hunters live in tipis? Bison herds moved, so people moved too. A tipi could be taken down, carried and set up again.
+A Choose two nations from different regions. Make a chart with their land, food, homes and clothing. What is the same? What is different? Why?
+? Which nations lived in what is now Mississippi?
++ Choctaw, Chickasaw and Natchez
+- Lakota, Cheyenne and Crow :: These nations lived on the Plains.
+- Chinook, Haida and Tlingit :: These nations lived on the Northwest coast.
+- Hopi, Zuni and Navajo :: These nations lived in the Southwest.
+= The Choctaw, Chickasaw and Natchez all had homelands here.
+1 Look for the Southeast nations. | The Choctaw and Chickasaw had large homelands in Mississippi. | The Natchez lived near the river, where the city of Natchez is now.
+T Which names do you know from towns, rivers or counties in Mississippi?
+P table Southeast: Choctaw; Chickasaw; Natchez | Plains: Lakota; Crow | Southwest: Hopi; Zuni
+? Why did Pueblo people build with stone and adobe?
++ Trees were few and the land was dry.
+- Their homes had to be moved every week. :: They were farmers who stayed in one place.
+- They needed to float when rivers flooded. :: Adobe is clay. It does not float.
+- Stone and clay were brought by Europeans. :: They built this way long before Europeans came.
+= They used what the dry land gave them: stone and clay.
+1 The Southwest is dry, with few large trees. | Stone and clay are easy to find there. | Thick walls also kept homes cool by day and warm at night.
+T What could you build with if there were almost no trees?
+P flow dry land > few trees > stone and clay > adobe homes
+? How were many Choctaw families and many Plains hunters different?
++ Choctaw families farmed in towns, and Plains hunters followed bison.
+- Choctaw families followed bison, and Plains hunters farmed in towns. :: This is switched.
+- Choctaw families had leaders, and Plains hunters had no leaders. :: Both had leaders and laws of their own.
+- Choctaw families spoke English, and Plains hunters did not speak it. :: Each nation had its own language. English came later.
+= Different land led to different ways of getting food.
+1 The Southeast has rich soil and rain, so farming worked well. | The Plains had huge herds of bison. | So one group stayed in towns and the other moved often.
+T What food was easiest to get in each place?
+P table Choctaw: farming; towns; corn | Plains hunters: bison; tipis; moving often
+? Which sentence is true?
++ Native nations are still here, with their own governments.
+- Native people lived here long ago, but none are left today. :: Millions of Native people live in the United States today.
+- All of the Native nations had one language and one leader. :: There were hundreds of nations and languages.
+- Native people came to North America after the Europeans. :: They were here many thousands of years earlier.
+= The Mississippi Band of Choctaw Indians is one of hundreds of nations today.
+1 Think about today, not only the past. | Many nations have their own land, leaders and laws. | One of them is here in Mississippi.
+T Can you name a Native nation that has a government today?
+P flow many thousands of years ago > 1492 > today: nations still here
+
+# Explorers and the Columbian Exchange
+S 5.3.1, 5.3.2, 5.3.3
+O Explain why Europeans explored and what moved between the two sides of the Atlantic.
+B Europeans explored to find riches, new trade routes to Asia, land and power for their kings and queens, and to spread Christianity. In 1492 Christopher Columbus sailed for Spain and reached islands in the Caribbean. Hernando de Soto traveled through the Southeast for Spain and reached the Mississippi River in 1541. In 1682 La Salle claimed the river's valley for France. Henry Hudson explored for the Dutch in 1609.
+B Early towns followed. Spain started St. Augustine in Florida in 1565. England started Jamestown in Virginia in 1607. France started Quebec in 1608. The Columbian Exchange is the movement of plants, animals, people, ideas and diseases across the Atlantic. Horses, pigs, wheat and sugar came to the Americas. Corn, potatoes, tomatoes and cacao went to Europe. Diseases such as smallpox came too. Native people had never had them, and huge numbers died.
+X Italian cooks did not have tomatoes until after 1492. Plains nations did not have horses until the Spanish brought them. Both came from the Columbian Exchange.
+A List everything in one meal you ate this week. Look up where each food first grew. Which ones crossed the Atlantic?
+? What was Columbus looking for in 1492?
++ A route to Asia by sailing west
+- A new home for English farmers :: He sailed for Spain, not England.
+- The start of the Mississippi River :: De Soto's group reached that river almost 50 years later.
+- Proof that North America was there :: He did not know it was there.
+= Spain wanted a shorter way to the riches of Asia.
+1 Spices and silk from Asia were worth a lot. | Columbus thought he could reach Asia by going west. | Instead he reached islands in the Caribbean.
+T Why did he call the people he met Indians?
+P flow Spain > sail west > hoped for Asia > reached the Caribbean
+? Which came to the Americas from Europe?
++ Horses, pigs and wheat
+- Corn, tomatoes and cacao :: These grew in the Americas first.
+- Potatoes, corn and squash :: These grew in the Americas first.
+- Turkeys, beans and corn :: These were in the Americas first.
+= Europeans brought horses, pigs and wheat across the Atlantic.
+1 Sort the items by where they started. | Corn, beans, squash, potatoes, tomatoes and turkeys started in the Americas. | Horses, pigs and wheat came from across the Atlantic.
+T Which side of the Atlantic had corn first?
+P table To the Americas: horses; pigs; wheat; smallpox | To Europe: corn; potatoes; tomatoes; cacao
+? What was the worst effect of the Columbian Exchange for Native people?
++ New diseases killed huge numbers of them.
+- They could no longer grow corn or beans. :: They still grew these crops.
+- They had to give all their horses to Spain. :: Horses came to the Americas from Spain.
+- The weather became too cold for farming. :: The exchange did not cause that.
+= Their bodies had never met these diseases, so they had no protection.
+1 Smallpox and measles were new in the Americas. | People there had no protection from them. | Whole towns lost most of their people.
+T Why were the diseases more deadly for Native people than for Europeans?
+P flow new diseases > no protection > huge losses > land and power lost
+? Which explorer led a group for Spain that reached the Mississippi River in 1541?
++ Hernando de Soto
+- Henry Hudson :: He explored for the Dutch in 1609.
+- La Salle :: He claimed the river's valley for France in 1682.
+- John Cabot :: He explored the north Atlantic coast for England in 1497.
+= De Soto's group crossed the Southeast and reached the river in 1541.
+1 Look for Spain and the year 1541. | La Salle came for France in 1682, much later. | De Soto fits. A county in Mississippi is named for him.
+T Which name is also a county in Mississippi?
+P flow 1492 Columbus > 1541 de Soto > 1609 Hudson > 1682 La Salle
+
+@ grade5-colonies-revolution | Grade 5 Social Studies: Colonies and Revolution | Social Studies | Compare the colonies, explain why war came, and see how the Americans won. | Know the first European settlements
+
+# Life in the thirteen colonies
+S 5.4.1, 5.4.2, 5.4.3, 5.4.4
+O Compare the colonies, name founders, and explain servitude, slavery and views of land.
+B People came to the colonies for land, work, and freedom to worship. John Smith helped lead Jamestown. The Pilgrims came to Plymouth in 1620, and William Bradford became their governor. John Winthrop led the Puritans in Massachusetts Bay. Roger Williams founded Rhode Island. William Penn founded Pennsylvania for the Quakers. James Oglethorpe founded Georgia.
+B New England had rocky soil, so people fished, built ships and traded. The Middle Colonies grew wheat. The Southern Colonies grew tobacco, rice and indigo on large farms. Indentured servants worked for a set number of years to pay for their trip, and then they were free. Slavery was different. African people were taken by force, bought and sold. They were not paid and were not free, and their children were enslaved too. In 1619 the first recorded Africans were brought to Virginia.
+X Many Native people believed land was for all to use and care for. Europeans thought a person could own land and keep others out. So a deal over land could mean two very different things to the two sides.
+A Make a chart of New England, the Middle Colonies and the Southern Colonies. For each, list the land, the main work and one founder.
+? Why did many people in New England fish and build ships?
++ The soil was rocky, but the sea and forests were close.
+- The land was flat and rich, so there was no farm work left. :: That describes parts of the Middle and Southern Colonies.
+- The king said that only New England could have boats. :: There was no such rule.
+- They grew so much tobacco that they had to sail it. :: Tobacco grew in the Southern Colonies.
+= Poor soil and short summers made large farms hard, so people used the sea.
+1 New England has rocky soil and cold winters. | It also has harbors and thick forests. | So fishing, shipbuilding and trade made sense.
+T What could you do for work if farming was hard but the sea was close?
+P table New England: fishing; ships; trade | Middle: wheat; trade | Southern: tobacco; rice; indigo
+? How was slavery different from being an indentured servant?
++ Enslaved people were never promised freedom, and their children were enslaved too.
+- Enslaved people worked for a few years and were then given land of their own. :: That is closer to what some servants were promised.
+- Enslaved people were paid each week, but indentured servants were not paid. :: Enslaved people were not paid.
+- Enslaved people chose to come to the colonies, but servants were forced. :: Enslaved people were taken by force.
+= A servant's work had an end date. Slavery was forced for life and passed on to children.
+1 A servant signed an agreement for a set number of years. | Enslaved people had no agreement, no pay and no end date. | The law even said their children were enslaved.
+T Which group could count down the years until they were free?
+P table Indentured servant: agreement; set years; then free | Enslaved person: taken by force; for life; children too
+? Who founded Pennsylvania as a safe place for Quakers?
++ William Penn
+- Roger Williams :: He founded Rhode Island.
+- John Winthrop :: He led the Puritans in Massachusetts Bay.
+- James Oglethorpe :: He founded Georgia.
+= Penn was a Quaker. Pennsylvania is named for his family.
+1 Look at the name of the colony. | Pennsylvania means Penn's woods. | William Penn started it in 1681.
+T Which founder's name is hidden inside the word Pennsylvania?
+P table Penn: Pennsylvania | Williams: Rhode Island | Oglethorpe: Georgia
+? A colonist buys land and builds a fence. Native hunters still cross it. What best explains the problem?
++ They had different ideas about owning land.
+- The hunters could not see the fence. :: The problem was about what the deal meant.
+- Neither side cared about the land. :: Both sides cared about it very much.
+- The land was far too poor to be of any use. :: They both wanted to use it.
+= One side thought of owning land. The other thought of sharing its use.
+1 The colonist believed buying meant keeping others out. | Many Native people believed land could be shared for use. | The same deal meant two different things.
+T What did each side think the deal meant?
+P table Many Native people: share the use | Many colonists: own it; keep others out
+
+# The road to revolution
+S 5.5.1, 5.5.2, 5.5.3
+O Explain how the French and Indian War and new taxes led to the Revolution.
+B From 1754 to 1763 Britain and France fought over land in North America. This was the French and Indian War. Native nations fought on both sides. Britain won land as far as the Mississippi River, but it had big debts. In 1763 the king told colonists not to settle west of the Appalachian Mountains.
+B To pay its debts, Britain taxed the colonies. The Stamp Act of 1765 taxed paper goods. Colonists had no one to vote for them in Parliament, Britain's lawmaking body. They said, no taxation without representation. In 1770 British soldiers killed five people in the Boston Massacre. In 1773 colonists dumped tea into the harbor in the Boston Tea Party. Britain closed the harbor and made harsh laws. In April 1775 the first shots were fired at Lexington and Concord.
+X Cause and effect: Britain needed money after the war. So it taxed the colonies. So the colonists refused to buy British goods. So Britain sent soldiers.
+A Make a chain of paper links. Write one event on each link, from 1754 to 1775. Read it aloud, saying because of this between the links.
+? How did the French and Indian War help lead to the Revolution?
++ Britain had debts and taxed the colonies to pay them.
+- France won the war and then taxed the colonies. :: Britain won the war.
+- The colonies won the war and became their own country. :: That came later, after the Revolution.
+- Britain gave the colonists all of the western land. :: The king told them not to settle there.
+= Winning cost a lot of money, and Britain wanted the colonies to help pay.
+1 Britain won in 1763 but owed a lot of money. | It placed new taxes on the colonies. | Colonists were angry, because they had no vote on it.
+T What did Britain need after the war?
+P flow war with France > big debts > new taxes > angry colonists
+? What did no taxation without representation mean?
++ We should not be taxed by lawmakers we did not elect.
+- We should never have to pay any tax to anyone. :: They were angry about having no vote, not about every tax.
+- Only the king himself should decide on our taxes. :: They did not want the king to decide alone.
+- Taxes should be paid in tea and paper, not in money. :: Those were things that were taxed.
+= Colonists had no one to vote for them in Parliament.
+1 Representation means having someone who speaks and votes for you. | The colonists had no one in Parliament. | So they said it was unfair for Parliament to tax them.
+T Would you feel it was fair if someone made a rule for you and you had no say?
+P flow Parliament makes a tax > colonists have no vote > they protest
+? What did Britain do after the Boston Tea Party?
++ It closed Boston's harbor and made harsh laws.
+- It said sorry and took away every tax. :: Britain wanted to punish Boston.
+- It gave the colonies seats in Parliament. :: The colonies never got seats.
+- It moved all of its soldiers back home. :: It sent more soldiers.
+= The colonists called these laws the Intolerable Acts.
+1 Colonists dumped the tea in December 1773. | Britain was angry about the lost tea. | In 1774 it closed the harbor until the tea was paid for.
+T How would a closed harbor hurt a town that lived by trade?
+P flow 1773 Tea Party > 1774 harbor closed > 1775 first shots
+? Which is the right order?
++ French and Indian War, Stamp Act, Boston Tea Party, Lexington
+- Stamp Act, French and Indian War, Lexington, Boston Tea Party :: The war came first, and Lexington came last.
+- Boston Tea Party, Stamp Act, Lexington, French and Indian War :: The war with France came first, not last.
+- Lexington, Boston Tea Party, Stamp Act, French and Indian War :: This goes from last to first.
+= The years are 1754 to 1763, then 1765, 1773 and 1775.
+1 The war with France ended in 1763. | The Stamp Act came in 1765, and the Tea Party in 1773. | The fighting at Lexington began in 1775.
+T The taxes were to pay for something. What had to come before them?
+P flow 1763 war ends > 1765 Stamp Act > 1773 Tea Party > 1775 Lexington
+
+# Leaders and battles of the Revolution
+S 5.6.1, 5.6.2, 5.6.5, 5.6.6
+O Name key leaders and battles and explain how the war was won.
+B George Washington led the Continental Army. Thomas Jefferson was the main writer of the Declaration of Independence. Benjamin Franklin went to France to get help. John Adams pushed for independence and later helped make peace. King George III ruled Britain.
+B In December 1776 Washington crossed the Delaware River and won at Trenton. In 1777 the Americans won at Saratoga in New York. That win helped bring France into the war on their side. In 1781 American and French troops trapped the British at Yorktown in Virginia. In 1783 the Treaty of Paris ended the war. Britain agreed that the United States was free, with land west to the Mississippi River.
+X Why is Saratoga called the turning point? Before it, France was not sure the Americans could win. After it, France sent soldiers, ships and money.
+A Make a trading card for one leader. Put a drawing on the front. On the back, write what the person did and why it mattered.
+? Why was Saratoga so important?
++ It helped bring France into the war.
+- It was the last big battle of the war. :: That was Yorktown, in 1781.
+- It was where the war's first shots were fired. :: That was Lexington, in 1775.
+- It was the only battle that Washington lost. :: Washington was not there, and he lost several others.
+= The win showed that the Americans could beat a British army.
+1 The Americans beat a British army in 1777. | France saw that they had a chance. | France then sent soldiers, ships and money.
+T Who joined the Americans after this win?
+P flow 1777 win at Saratoga > France joins > 1781 win at Yorktown
+? How did the French help win at Yorktown?
++ French ships kept the British from leaving by sea.
+- French writers asked the British king to give up. :: The help was soldiers and ships.
+- French farmers sent food to the British army. :: France was on the American side.
+- French leaders bought Yorktown from the British. :: No one bought the town.
+= Troops blocked the land and French ships blocked the water, so the British gave up.
+1 The British army was in Yorktown, next to the water. | American and French troops closed in on land. | French ships blocked the way out by sea.
+T If you were trapped by land, how would you try to leave? Who was in the way?
+P flow troops on land > British at Yorktown < French ships at sea
+? What did the Treaty of Paris of 1783 do?
++ It said the United States was free.
+- It made George Washington a king. :: The United States has never had a king.
+- It gave the colonies back to France. :: The new country was free of Britain and France.
+- It started the war with Great Britain. :: It ended the war.
+= Britain agreed to American independence and to land west to the Mississippi River.
+1 A treaty is an agreement between countries. | This one ended the Revolution. | Britain agreed that the United States was its own country.
+T What did the Americans want from the start of the war?
+P flow 1775 war begins > 1776 Declaration > 1781 Yorktown > 1783 Treaty of Paris
+? Which match is right?
++ Franklin got help from France.
+- Jefferson led the army at Trenton. :: Washington led the army there.
+- Washington wrote the Declaration. :: Jefferson was the main writer.
+- King George led the colonists. :: He ruled Britain, the other side.
+= Franklin went to France and helped win its support.
+1 Washington led the army. | Jefferson was the main writer of the Declaration. | Franklin worked in France to get help.
+T Match each name to one job: army, writing or France.
+P table Washington: led the army | Jefferson: wrote the Declaration | Franklin: help from France
+
+# Everyone who helped
+S 5.6.3, 5.6.4
+O Explain how ordinary people and groups helped, and who had to choose sides.
+B Many people took part. Women ran farms and shops, made cloth, raised money, nursed the wounded and sometimes fought. Deborah Sampson dressed as a man and served as a soldier. Free and enslaved Black Americans fought on both sides. Many enslaved people joined whichever side promised freedom. James Lafayette, often called James Armistead Lafayette, was enslaved when he spied for the Americans at Yorktown.
+B Groups worked for independence. The Sons of Liberty led protests against taxes. The Daughters of Liberty made cloth at home so people would not buy British cloth. Letter-writing groups, called Committees of Correspondence, spread news between colonies. People who wanted independence were called Patriots. People who stayed loyal to Britain were Loyalists. Many others did not take a side. Most Native nations that fought sided with Britain, hoping to protect their land. The Oneida helped the Patriots.
+X When women made cloth at home, British shops lost money. That is how a spinning wheel became a tool of protest.
+A Write a short diary page as a person living in 1777, such as a farmer, a nurse, a printer or a soldier. Tell what you did that day and why it mattered.
+? How did the Daughters of Liberty help the protest?
++ They made cloth so people would not buy it from Britain.
+- They sailed to France to ask the king for ships. :: Benjamin Franklin did that work in France.
+- They dumped tea in the harbor dressed as sailors. :: The Boston Tea Party was led by the Sons of Liberty.
+- They wrote the new laws for the thirteen states. :: Women could not serve as lawmakers then.
+= Buying less from Britain put pressure on its leaders.
+1 Britain made money by selling cloth to the colonies. | The Daughters of Liberty made their own. | Britain lost sales, so the protest worked without fighting.
+T How can not buying something be a protest?
+P flow make cloth at home > buy less from Britain > pressure on Britain
+? What was the difference between a Patriot and a Loyalist?
++ Patriots wanted independence, and Loyalists backed Britain.
+- Patriots were soldiers, and Loyalists were only farmers. :: Both sides had soldiers, farmers and many others.
+- Patriots backed the king, and Loyalists wanted independence. :: This is switched.
+- Patriots lived in the North, and Loyalists in the South. :: Both lived in every colony.
+= Loyalists stayed loyal to the king.
+1 Find the word loyal inside Loyalist. | They were loyal to Britain. | Patriots wanted a new country.
+T Loyal to whom?
+P table Patriots: wanted independence | Loyalists: stayed with Britain | Others: took no side
+? What did James Lafayette do?
++ He spied on the British for the Americans.
+- He led the French ships at Yorktown. :: A French admiral led the ships.
+- He wrote the Declaration of Independence. :: Thomas Jefferson was the main writer.
+- He founded the colony of Rhode Island. :: That was Roger Williams, long before.
+= He worked in the British camp and sent their plans to the Americans.
+1 He was enslaved in Virginia. | He worked in the British camp and listened. | He passed on what he heard, which helped at Yorktown. He later won his freedom.
+T How could someone who was not a soldier help win a battle?
+P flow in the British camp > listens > sends news > helps at Yorktown
+? Why did many Native nations side with Britain?
++ They hoped Britain would keep settlers off their land.
+- They had lived in Britain before the war had begun. :: Their homelands were in North America.
+- They wanted to pay more taxes to the British king. :: Taxes were not their reason.
+- They were told that the war was already over. :: The war was going on when they chose.
+= Britain had said in 1763 that colonists should stay east of the mountains.
+1 Settlers kept moving onto Native land. | Britain had told them to stop at the Appalachians. | Many nations thought Britain was the better hope for keeping their land.
+T What did these nations most want to protect?
+P flow settlers move west > Native land in danger > many side with Britain
+
+@ grade5-government-symbols | Grade 5 Social Studies: Founding a Government | Social Studies | Study the founding documents, the Constitution, American symbols and the map of the states. | Know why the Revolution was fought
+
+# The first founding documents
+S 5.7.1, 5.7.2, 5.7.3, 5.7.4
+O Explain the main ideas of the Declaration, the Articles and the Northwest Ordinance.
+B The Declaration of Independence was approved on July 4, 1776. It says that all people are created equal and have rights that no one may take away, including life, liberty and the pursuit of happiness. It says governments get their power from the people. In 1776 those rights were not given to everyone.
+B The Articles of Confederation were the first plan of government. They made the national government weak on purpose. Congress could not collect taxes, there was no president, and there were no national courts. The Northwest Ordinance of 1787 told how new states could join and banned slavery in the lands north of the Ohio River. That summer, leaders met in Philadelphia to fix the government. They included George Washington, James Madison, Benjamin Franklin and Alexander Hamilton.
+X Under the Articles, Congress could ask states for money but could not make them pay. So it could not pay soldiers what it owed them. That is a flaw in the plan.
+A With your family, write three rules for how decisions are made at home. Who has a say? How could a rule be changed if it is not fair?
+? What does the Declaration say about where a government gets its power?
++ From the people it governs
+- From the king and his family :: The Declaration was written to break away from a king.
+- From the size of its army :: It says power comes from the people's agreement.
+- From the richest landowners :: It does not say this.
+= It says governments get their fair powers from the agreement of the people.
+1 The Declaration explains why the colonies were leaving Britain. | It says that people have rights and governments should protect them. | The power comes from the people.
+T Who should be able to change a government that does not protect rights?
+P flow the people > give power to > the government > protects their rights
+? What was a big flaw in the Articles of Confederation?
++ Congress could not make the states pay taxes.
+- The president had far too much power over states. :: There was no president under the Articles.
+- The national courts could cancel any state law. :: There were no national courts.
+- It gave the king of Britain a vote in Congress. :: Britain had no part in it.
+= Without money, the national government could not do its job.
+1 Leaders were afraid of a strong government like the king's. | So they made the new one weak. | It was too weak. It could not collect taxes to pay its bills.
+T What can a government not do if it has no money?
+P table Congress could: ask for money; make treaties | Congress could not: collect taxes; enforce laws
+? What did the Northwest Ordinance do?
++ It gave steps for making new states.
+- It ended the war with Great Britain. :: The Treaty of Paris did that in 1783.
+- It gave women the right to vote. :: That came with the 19th Amendment in 1920.
+- It made Philadelphia a state. :: Philadelphia is a city in Pennsylvania.
+= It told how a place could grow into a state equal to the first ones.
+1 The country had new land north of the Ohio River. | It needed fair rules for that land. | The law said how it would be governed and how it could become states.
+T Why would settlers want to know the steps for becoming a state?
+P flow new land > enough people > becomes a state
+? Who led the meeting in Philadelphia in 1787?
++ George Washington
+- King George III :: He was Britain's king.
+- Thomas Jefferson :: He was working in France that summer.
+- Patrick Henry :: He was asked to come but would not go.
+= The others chose Washington to be president of the meeting.
+1 The meeting is called the Constitutional Convention. | The delegates trusted Washington. | They chose him to lead it.
+T Which general did nearly everyone trust after the war?
+P flow 1776 Declaration > 1781 Articles > 1787 Convention > 1789 new government
+
+# Making the Constitution
+S 5.8.1, 5.8.2, 5.8.3
+O Explain the deals behind the Constitution and the argument over approving it.
+B Big states and small states disagreed about votes in Congress. The Virginia Plan based votes on the number of people. The New Jersey Plan gave each state the same vote. The Great Compromise used both. The House of Representatives is based on population. The Senate has two members from each state. A compromise is a deal where each side gives up something.
+B Another deal, the Three-Fifths Compromise, counted three out of every five enslaved people when deciding how many House members a state got. It gave slave states more power, but it gave enslaved people no rights at all. When the plan was done, the states had to approve it. Federalists, such as Alexander Hamilton and James Madison, wanted it. Anti-Federalists, such as Patrick Henry and George Mason, feared it was too strong and had no list of rights.
+X Today Mississippi has 4 members in the House and 2 in the Senate. California has 52 in the House and also 2 in the Senate. That is the Great Compromise at work.
+A Hold a family vote on what to eat. First give each person one vote. Then give votes by age. Which way feels fair, and to whom? Can you find a compromise?
+? How did the Great Compromise please small states?
++ Each state got two senators, whatever its size.
+- Each state got the same number in the House. :: The House is based on population.
+- Small states got extra votes for president only. :: The deal was about Congress.
+- Big states had to be split into smaller ones. :: No state was split.
+= In the Senate, small states have the same vote as big ones.
+1 Small states feared that big states would always win. | The Senate gives each state two members. | So in the Senate every state is equal.
+T In which part of Congress is Mississippi equal to California?
+P table House: based on population; pleased big states | Senate: two for each state; pleased small states
+? What did the Three-Fifths Compromise do?
++ It gave slave states more seats without giving enslaved people rights.
+- It gave enslaved people three fifths of a vote in each election. :: They could not vote at all.
+- It freed three out of every five enslaved people in the South. :: It freed no one.
+- It gave each state three senators and five members of the House. :: Each state has two senators.
+= Enslaved people were counted in part for seats, but they had no vote and no freedom.
+1 House seats depend on how many people a state has. | Slave states wanted to count enslaved people, whom they gave no rights. | The deal counted three of every five, which gave those states more power.
+T Who gained from the count? Who gained nothing?
+P flow enslaved people counted in part > more House seats > no rights for them
+? What did Anti-Federalists worry about most?
++ The new government was too strong and had no list of rights.
+- The new government was too weak and could not collect taxes. :: That was the problem with the Articles.
+- The new government would give all of its power to the states. :: They feared the opposite.
+- The new government would make Alexander Hamilton a king. :: Their worry was about power and rights in general.
+= They wanted rights written down so the government could not take them away.
+1 They had just fought against a powerful king. | The new plan gave more power to the national government. | They asked for a list of rights to protect the people.
+T What was added later to answer their worry?
+P table Federalists: approve it; stronger government | Anti-Federalists: too strong; add a list of rights
+? Which two people were Federalists?
++ Hamilton and Madison
+- Henry and Mason :: They were Anti-Federalists.
+- Henry and Hamilton :: Henry was an Anti-Federalist.
+- Mason and Madison :: Mason was an Anti-Federalist.
+= Hamilton and Madison wrote essays asking people to approve the Constitution.
+1 Federalists wanted to approve the Constitution. | Hamilton and Madison wrote many of the Federalist Papers. | Henry and Mason spoke against it.
+T Who wrote essays for it, and who gave speeches against it?
+P table Federalists: Hamilton; Madison; Jay | Anti-Federalists: Henry; Mason
+
+# Rights and the three branches
+S 5.8.4, 5.8.5, 5.8.6
+O Explain the Bill of Rights, who was left out, and how the branches check each other.
+B The first ten amendments are called the Bill of Rights. They were approved in 1791. The First Amendment protects freedom of religion, speech and the press, and the rights to gather and to ask the government for change. Others protect people from unfair searches and promise a fair trial.
+B The government has three branches. The legislative branch, Congress, makes laws. The executive branch, led by the president, carries out laws. The judicial branch, the courts, decides what laws mean. Each branch can check the others. At first these rights did not reach everyone. Most Black Americans were enslaved. Women could not vote in most places. Native people were not treated as citizens. Later changes helped. The 13th Amendment ended slavery in 1865. The 19th gave women the vote in 1920. A 1924 law made all Native people born here citizens. The Voting Rights Act of 1965 protected Black voters.
+X Congress passes a bill. The president vetoes it, which means says no. Congress can still make it a law if two thirds of each house votes yes. That is one check on the president.
+A Find a news story about the government. Which branch is it about? What is that branch doing?
+? Which right is in the First Amendment?
++ Freedom of speech
+- The right to a fair trial :: This is in the Sixth Amendment.
+- Women's right to vote :: This is the 19th Amendment, from 1920.
+- The end of slavery :: This is the 13th Amendment, from 1865.
+= The First Amendment protects religion, speech, the press, gathering and asking for change.
+1 The First Amendment has five freedoms. | They are religion, speech, press, gathering and asking the government for change. | Speech is one of them.
+T Can you name all five freedoms on one hand?
+P table First Amendment: religion; speech; press; gathering; asking for change
+? Which branch decides if a law goes against the Constitution?
++ The judicial branch
+- The legislative branch :: Congress makes the laws.
+- The executive branch :: The president carries out the laws.
+- The state branch :: States have governments, but this is not one of the three branches.
+= Courts decide what the laws and the Constitution mean.
+1 Legislative makes laws. | Executive carries them out. | Judicial decides what they mean.
+T Judicial sounds like judge. Where do judges work?
+P table Legislative: Congress; makes laws | Executive: president; carries out laws | Judicial: courts; decides what laws mean
+? In 1791, who had the most rights under the new government?
++ White men who owned property
+- All adults, both men and women :: Women could not vote in most places.
+- Everyone who was born in the country :: Enslaved people and Native people were left out.
+- All men, whether free or enslaved :: Enslaved men had no rights under the law.
+= In most states, only white men with property could vote.
+1 The words said rights, but laws left many people out. | Women, enslaved people and Native people did not have equal rights. | It took many years and hard work to change that.
+T Who was allowed to vote in most states then?
+P flow 1791 Bill of Rights > 1865 slavery ends > 1920 women vote > 1924 Native citizenship > 1965 Voting Rights Act
+? Why are there three branches and not one?
++ So that no one group has all the power
+- So that laws can be made much faster :: Three branches can make things slower.
+- So that each region can have its own :: The branches are not based on regions.
+- So that the president can run all three :: The president leads only one.
+= Splitting the power lets each branch check the others.
+1 The founders had lived under a king with a lot of power. | They split the jobs into three parts. | Each part can stop the others from going too far.
+T What could go wrong if one person made the laws, ran them and judged them?
+P flow makes laws > carries out laws > judges laws > each checks the others
+
+# Symbols, states and the map
+S 5.9.1, 5.9.2, 5.9.3, 5.9.4, 5.10.1, 5.10.2
+O Explain American symbols and words, and use a map of the fifty states.
+B A symbol is something that stands for an idea. The flag has 50 stars for the states and 13 stripes for the first colonies. The bald eagle stands for strength and freedom. The Statue of Liberty welcomed many people who came by ship. States have symbols too. Mississippi's state flower is the magnolia. A custom is something people do again and again, such as fireworks on the Fourth of July.
+B The Pledge of Allegiance is a promise to be loyal. The national anthem is a patriotic song. The Preamble is the opening of the Constitution. It tells why the Constitution was written. People shape a country too. Martin Luther King Jr. led peaceful protests for equal rights. The United States is in North America, between Canada and Mexico. It has 50 states. Alaska and Hawaii do not touch the others. Tennessee, Alabama, Louisiana and Arkansas touch Mississippi.
+X Why 13 stripes and 50 stars? The stripes remember how the country began. The stars change when a state joins. The last star was added in 1960 for Hawaii.
+A Print or draw a blank map of the United States. Fill in every state you know. Learn five new ones each day until you can fill in all 50.
+? What do the 13 stripes on the flag stand for?
++ The first 13 colonies
+- The first 13 presidents :: The stripes were there before there was a president.
+- The 13 biggest states today :: The stripes stand for the past, not for size.
+- The 13 rights in the Bill of Rights :: The Bill of Rights has ten amendments.
+= The stripes remember the colonies that became the first states.
+1 The flag has stars and stripes. | The 50 stars are for today's states. | The 13 stripes are for the first colonies.
+T How many colonies broke away from Britain?
+P table Stars: 50 states today | Stripes: 13 first colonies
+? What does the Preamble do?
++ It tells why the Constitution was written.
+- It promises that people will be loyal to the flag. :: That is the Pledge of Allegiance.
+- It lists the ten amendments in the Bill of Rights. :: The amendments come at the end, not the start.
+- It is the song that is sung before ball games. :: That is the national anthem.
+= The Preamble opens the Constitution and gives its goals.
+1 Pre means before. | The Preamble comes before the main part. | It gives the reasons, such as justice and peace at home.
+T What does pre mean in preview?
+P table Pledge: a promise | Anthem: a song | Preamble: an opening that gives reasons
+? Which four states touch Mississippi?
++ Tennessee, Alabama, Louisiana, Arkansas
+- Tennessee, Georgia, Louisiana, Arkansas :: Alabama is between Mississippi and Georgia.
+- Texas, Alabama, Louisiana, Arkansas :: Louisiana and Arkansas are between Mississippi and Texas.
+- Kentucky, Alabama, Louisiana, Florida :: Kentucky and Florida do not touch Mississippi.
+= Tennessee is north, Alabama is east, and Louisiana and Arkansas are west.
+1 Go north: Tennessee. | Go east: Alabama. | Go west across the river: Arkansas and Louisiana.
+T Which states could you reach from Mississippi by crossing only one state line?
+P table North: Tennessee | East: Alabama | West: Arkansas; Louisiana
+? Which two states do not touch any other state?
++ Alaska and Hawaii
+- Maine and Florida :: Maine touches New Hampshire. Florida touches Georgia and Alabama.
+- Hawaii and Texas :: Texas touches four other states.
+- Alaska and Washington :: Washington touches Oregon and Idaho.
+= Canada is between Alaska and the other states. Hawaii is islands in the Pacific.
+1 48 states are joined together. | Alaska is far to the northwest, past part of Canada. | Hawaii is a group of islands in the Pacific Ocean.
+T To visit which states would you need to cross an ocean or another country?
+P table Joined together: 48 states | Apart: Alaska; Hawaii

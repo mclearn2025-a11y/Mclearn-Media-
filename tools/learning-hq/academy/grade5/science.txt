@@ -1,0 +1,582 @@
+@ grade5-living-things | Grade 5 Science: Plants and Ecosystems | Science | Learn how plants store light energy, how energy moves through food chains, and how people change ecosystems. | Living things need food, water and air
+
+# How plants make food
+S L.5.3A.1, L.5.3A.2
+O Explain how a plant uses light to make and store food, even without direct sun.
+B Plants make their own food. This is called photosynthesis. Leaves take in a gas called carbon dioxide from the air, and roots take in water. The plant uses light energy to turn them into sugar. It gives off oxygen.
+B The sugar stores energy the plant can use to live and grow. Light does not have to come straight from the sun. Plants in shade use light that bounces around. Plants indoors can use lamps. With no light at all, they cannot make food.
+X A fern grows under a tall tree. No sunbeam hits it, but it is not dark there. Its leaves catch the weaker light and still make sugar, only more slowly than in bright sun.
+A Put one bean plant by a window, one under a lamp and one in a dark closet. Water them the same. Draw each one after a week. What differs?
+? What does a plant take in to make sugar?
++ Water, carbon dioxide and light energy
+- Sugar, oxygen and light energy :: Sugar and oxygen are what comes out, not what goes in.
+- Soil, oxygen and heat from the ground :: Soil gives minerals, but the sugar is made from water and carbon dioxide.
+- Seeds, water and soil from the ground :: Seeds grow into plants. They are not used up to make sugar.
+= Leaves use light energy to turn water and carbon dioxide into sugar and oxygen.
+1 Water comes in through the roots. | Carbon dioxide comes in through the leaves. | Light gives the energy to turn them into sugar.
+T Sort them: which things go in and which come out?
+P flow water + carbon dioxide > light energy > sugar + oxygen
+? Where is the light energy after photosynthesis?
++ It is stored in the sugar the plant made.
+- It is gone, because energy gets used up. :: Energy does not disappear. It changes form.
+- It is stored in the soil around the roots. :: The soil did not take in the light. The leaves did.
+- It is stored in the oxygen that floats away. :: The plant keeps the energy in its sugar.
+= Light energy changes into energy stored in sugar.
+1 The leaf takes in light energy. | The plant uses it to build sugar. | The energy is now stored in the sugar, ready to use later.
+T Think of the sugar as a charged battery.
+P flow light energy > leaf > energy stored in sugar
+? A lettuce farm grows plants in a building with no windows. How can the plants make food?
++ Bright lamps give them the light they need.
+- The plants eat sugar out of the water. :: Plants make their own sugar.
+- They do not need light when kept indoors. :: Plants always need light to make food.
+- Warm air gives them the same energy as light. :: Heat cannot take the place of light here.
+= Plants can use light from lamps, not only from the sun.
+1 Photosynthesis needs light energy. | The light can come from the sun or from a lamp. | With bright lamps, the lettuce can make sugar.
+T Does the plant know where the light comes from?
+P flow lamp light > lettuce leaf > sugar
+? Which test shows best that a plant needs light?
++ Two matching plants, one in light and one in the dark
+- One plant in light, checked every day for a week :: There is nothing to compare it with.
+- A bean in light and a cactus kept in the dark :: The plants are different, so the test is not fair.
+- A watered plant in light and a dry one in the dark :: Two things changed, water and light. You cannot tell which one mattered.
+= A fair test changes only one thing. Here that is the light.
+1 Use two plants that match. | Keep water, soil and warmth the same. | Change only the light, then compare.
+T How many things should change in a fair test?
+P table Same: plant; water; soil | Changed: light
+
+# Ecosystems and food chains
+S L.5.3B.1, L.5.3B.2
+O Name the jobs of living things in an ecosystem and follow the energy.
+B An ecosystem is all the living things in a place, plus the nonliving things they need, such as water, light, air and soil. A pond, a forest, a desert and a salt marsh are ecosystems.
+B Producers, such as plants, make food. Consumers eat other living things. A herbivore eats plants, a carnivore eats animals, and an omnivore eats both. Decomposers, such as mushrooms and many bacteria, break down dead things. In a food chain, the arrow points to the one that gets the energy.
+X Grass → grasshopper → frog → snake. The grass is the producer. The grasshopper is a herbivore. The frog and the snake are carnivores. The energy started as sunlight.
+A Watch one spot outside for 10 minutes. List the living and nonliving things. Draw one food chain that could happen there.
+? In the chain algae → minnow → bass, what does the first arrow mean?
++ Energy moves from the algae to the minnow.
+- The algae eats the minnow for its energy. :: The arrow points to the eater. The minnow eats the algae.
+- The algae turns into a minnow as it grows. :: Living things do not change into other kinds.
+- The minnow makes food for the algae. :: Algae make their own food from light.
+= The arrow points to the living thing that gets the energy.
+1 Find who eats whom: the minnow eats algae. | Energy goes from the food to the eater. | So the arrow points from algae to minnow.
+T Read the arrow as gives energy to.
+P flow algae > minnow > bass
+? A raccoon eats berries, crayfish and eggs. What is it?
++ An omnivore
+- A producer :: Producers make their own food, as plants do.
+- A herbivore :: Herbivores eat only plants. Crayfish are animals.
+- A decomposer :: Decomposers break down dead things, as mushrooms do.
+= It eats both plants and animals, so it is an omnivore.
+1 Berries come from plants. | Crayfish are animals, and eggs come from animals. | Eating both makes it an omnivore.
+T Sort its food into plants and animals.
+P table From plants: berries | From animals: crayfish; eggs
+? What would happen in a forest with no decomposers?
++ Dead leaves and animals would pile up.
+- Plants would grow faster with more to eat. :: Plants need minerals that decomposers put back in the soil.
+- Nothing, because they are too small to matter. :: They are small, but they recycle everything that dies.
+- Animals would live forever without them. :: Decomposers do not decide how long animals live.
+= Decomposers break down dead things and return minerals to the soil.
+1 Decomposers include mushrooms and many bacteria. | They break dead things into simple parts that plants can use. | Without them, dead things pile up and the soil runs low on minerals.
+T What happens to a fallen log over many years? Who does that job?
+P flow dead leaves > decomposers > minerals in soil > new plants
+? Which list has only nonliving parts of a pond?
++ Water, sunlight, mud and rocks
+- Water, frogs, mud and rocks :: Frogs are living things.
+- Algae, sunlight, air and rocks :: Algae are living things.
+- Fish, turtles, frogs and reeds :: All of these are living things.
+= Water, sunlight, mud and rocks were never alive.
+1 Living things grow, use energy and make more of their kind. | Check each item on the list. | Only one list has no living things.
+T Look for one living thing in each list. Which list has none?
+P table Living: frogs; algae; reeds | Nonliving: water; sunlight; rocks
+
+# When an ecosystem changes
+S L.5.3B.3, L.5.3B.4
+O Predict what happens when a living thing is added or taken away, and explain how people affect food webs.
+B A food web is many food chains joined together. If one part changes, others change too. If a hunter disappears, the animals it ate may grow in number and eat too many plants.
+B A plant or animal brought to a new place can spread fast and crowd out others. This is called an invasive species. People are part of food webs. We eat plants and animals, and we change places by farming, building and polluting. We can also help by planting, cleaning up and protecting land and water.
+X Kudzu is a vine from Asia. People planted it in the American South in the 1930s to hold soil in place. It grows so fast that it covers trees and blocks their light.
+A Choose one thing your family does that affects nature, such as fishing, mowing or throwing away trash. Draw how it affects a food web. What is one change that would help?
+? Grass → rabbit → hawk. What will most likely happen first if the hawks disappear?
++ There will be more rabbits.
+- There will be fewer rabbits. :: The hawks were eating rabbits. Without hawks, more rabbits live.
+- There will be much more grass. :: More rabbits will eat more grass, so there will be less.
+- The rabbits will start to eat hawks. :: Rabbits eat plants.
+= Nothing in this chain hunts the rabbits now, so more of them live.
+1 The hawks eat rabbits. | With no hawks, more rabbits live and have young. | Later, all those rabbits may eat too much grass.
+T Who was keeping the number of rabbits down?
+P flow no hawks > more rabbits > less grass
+? Why can an invasive plant spread so fast in a new place?
++ Few animals there eat it.
+- It gets twice as much sun as other plants. :: All the plants there share the same sun.
+- New places have no other plants at all. :: There are other plants. It crowds them out.
+- It stops needing water when it moves. :: All plants need water.
+= In a new place, the animals and diseases that held it back may be missing.
+1 At home, animals eat the plant and keep it in check. | In the new place, few or none do. | So it grows and spreads with little to stop it.
+T What kept the plant from taking over in its first home?
+P table First home: animals eat it; it stays in check | New place: few eat it; it spreads fast
+? Too much fertilizer washes off lawns into a pond. Algae grow thick, die and rot. Why do fish die?
++ Rotting algae use up oxygen in the water.
+- Fish cannot see well enough to find food. :: The main problem is that they cannot get enough oxygen.
+- The algae start to hunt and eat the fish. :: Algae do not hunt. They make food from light.
+- Fertilizer makes the pond water too cold. :: Fertilizer does not cool the water.
+= Decomposers use oxygen as they break down the dead algae. Fish need that oxygen.
+1 Fertilizer feeds algae, so they grow fast. | The algae die and decomposers break them down. | The decomposers use up oxygen that the fish need.
+T Decomposers breathe too. What do they use up?
+P flow fertilizer > too many algae > algae rot > little oxygen left
+? Which action would best help a stream's food web?
++ Planting trees and grass along the banks
+- Taking out every plant and rock in the stream :: Living things use those plants and rocks for food and shelter.
+- Adding a fish from another country to the stream :: A new species may crowd out the ones that live there.
+- Letting soil wash in from a building site :: Muddy water blocks light and can smother eggs.
+= Plants hold the soil, keep the water clean and give food and shade.
+1 Roots hold the soil, so less mud washes in. | Leaves give shade and food. | Clean, cool water helps the whole food web.
+T Which choice keeps the water clean and gives food to living things?
+P flow trees on the bank > less mud > clean water > healthy food web
+
+@ grade5-matter | Grade 5 Science: Matter and Its Changes | Science | Describe materials, compare density, separate mixtures and tell physical changes from chemical ones. | Matter is made of tiny particles
+
+# Describe and sort materials
+S P.5.5A.2, P.5.5A.3
+O Use properties to compare solids, liquids and gases and to sort materials.
+B A property is something you can notice or measure, such as color, hardness, mass, volume, shininess, or whether a magnet pulls it. Mass is how much matter is in something. Volume is how much space it takes up.
+B A solid keeps its own shape. A liquid keeps its volume but takes the shape of its container. A gas spreads out to fill whatever holds it. Some materials let heat or electricity pass through easily. These are called conductors. Most metals are good ones.
+X A steel spoon and a wooden spoon look alike in shape. A magnet pulls the steel one. In hot soup the steel handle gets hot sooner. Those two properties tell them apart.
+A Collect 10 small things. Test each one: Does a magnet pull it? Is it shiny? Does it bend? Make a chart and sort them in two different ways.
+? Juice is poured from a tall glass into a wide bowl. What changes?
++ Its shape, but not its volume
+- Its volume, but not its shape :: It is the other way around. The amount of juice is the same.
+- Both its shape and its volume :: None was added or spilled, so the volume is the same.
+- Neither its shape nor its volume :: The juice now has the shape of the bowl.
+= A liquid takes the shape of its container but keeps its volume.
+1 The juice is a liquid. | It takes the shape of the bowl. | No juice was added or lost, so the volume stays the same.
+T If you pour it back, will the glass be as full as before?
+P table Changes: shape | Stays the same: volume; mass
+? Which test would tell an iron nail from an aluminum nail?
++ Hold a magnet near each one.
+- See which one is a solid. :: Both are solid at room temperature.
+- See which one is shiny. :: Both can be shiny.
+- See which one is a metal. :: Both are metals.
+= A magnet pulls iron but not aluminum.
+1 Look for a property that is different. | Both nails are shiny, solid metals. | Only the iron one is pulled by a magnet.
+T Which test would give two different answers?
+P table Iron: solid; shiny; magnet pulls it | Aluminum: solid; shiny; magnet does not
+? What happens when you let a little air into an empty bottle and close it?
++ The air spreads out to fill the bottle.
+- The air sinks and stays at the bottom. :: That is how a liquid acts. A gas fills the whole space.
+- The air keeps the shape it had before. :: Solids keep their shape. Gases do not.
+- The air disappears, because it is a gas. :: Air is matter. It is still there, even if you cannot see it.
+= A gas spreads out to fill its container.
+1 Air is a gas. | Its tiny particles move in every direction. | They spread out until they fill the bottle.
+T When someone bakes bread, why can you smell it across the room?
+P flow air goes in > particles spread > bottle is full of air
+? Why are most cooking pans metal but their handles wood or plastic?
++ Metal lets heat pass through easily, and wood does not.
+- Wood is much heavier than metal, so it holds steady. :: Metal is usually heavier. Heat is the reason here.
+- Metal cannot get hot, and wood can get very hot. :: Metal gets hot quickly. That is why it cooks well.
+- Wood is shinier than metal, so it is easier to see. :: Shine does not keep your hand safe.
+= Metal is a good conductor of heat. Wood and plastic are poor ones.
+1 The pan should pass heat to the food. | The handle should not pass heat to your hand. | So metal is good for the pan and wood is good for the handle.
+T Which part should heat move through? Which part should it not?
+P flow stove heat > metal pan > food cooks
+
+# Density: sink or float
+S P.5.5A.4, P.5.5A.5
+O Use density to predict what sinks or floats and to plan a boat that carries weight.
+B Density tells how much matter is packed into a space. Divide the mass by the volume. A block of 20 grams that takes up 10 cubic centimeters has a density of 2 grams for each cubic centimeter.
+B Water has a density of about 1 gram for each cubic centimeter. Things that are denser than water sink. Things that are less dense float. A steel ship floats because its shape holds a lot of air. Taken together, the steel and the air are less dense than water.
+X A 30-gram toy has a volume of 40 cubic centimeters. 30 ÷ 40 = 0.75. That is less than 1, so it floats.
+A Shape a square of foil into a boat. Guess how many pennies it can carry before it sinks. Test it, change the shape, and test again.
+? An object has a mass of 60 grams and a volume of 20 cubic centimeters. What will it do in water?
++ Sink, because its density is 3
+- Float, because its density is 3 :: Water's density is about 1. A bigger density sinks.
+- Float, because 20 is less than 60 :: Divide them. 60 ÷ 20 = 3, which is more than 1.
+- Sink, because it weighs over 50 grams :: Weight alone does not decide it. A heavy log can float.
+= 60 ÷ 20 = 3 grams for each cubic centimeter. That is more than 1, so it sinks.
+1 Density is mass ÷ volume. | 60 ÷ 20 = 3. | 3 is more than water's 1, so it sinks.
+T Find the density first. Then compare it with 1.
+P bars water=1 object=3
+V F(60,20)==3
+? A big log floats, but a tiny pebble sinks. Why?
++ The pebble is denser than water, and the log is not.
+- The pebble is heavier than the log, so it sinks. :: The log is much heavier. Density is what counts.
+- Big things always float, and small ones always sink. :: A big rock sinks and a small cork floats.
+- The log is wet, so the water holds it up. :: Everything in water gets wet, even things that sink.
+= Sinking depends on density, not on size or weight alone.
+1 The log has a lot of mass, but it also takes up a lot of space. | Its density is less than water's, so it floats. | The pebble's density is more than water's, so it sinks.
+T Would a tiny piece of the same log sink or float?
+P table Floats: log; cork; density under 1 | Sinks: pebble; coin; density over 1
+? A ball of clay sinks. You shape the same clay into a bowl and it floats. What changed?
++ The bowl takes up more space for the same mass.
+- The clay lost some of its mass when it was shaped. :: No clay was taken away.
+- The clay turned into a lighter material. :: It is still the same clay.
+- The water became denser under the bowl. :: The water did not change.
+= The bowl holds air, so the clay and air together are less dense than water.
+1 The mass of the clay is the same. | The bowl shape takes up more space because it holds air. | Same mass in more space means less density, so it floats.
+T What is inside the bowl that is not inside the ball?
+P flow same clay > bowl shape holds air > less dense > floats
+? Your foil boat sinks under 10 pennies. What is the best next step?
++ Change one thing, such as taller sides, and test again.
+- Change everything at once, then test it one time. :: You would not know which change helped.
+- Say it worked and skip the rest of the tests. :: Honest results help you improve.
+- Use the same boat with 10 more pennies on it. :: It already sinks with 10.
+= Good designers change one thing at a time and test again.
+1 Look at how it failed. Did water come over the sides? | Change one thing that could fix that. | Test with the same pennies and compare.
+T If you change three things and it floats, which one helped?
+P flow plan > build > test > improve > test again
+
+# Mixtures and solutions
+S P.5.5B.1, P.5.5B.2, P.5.5B.3, P.5.5B.4
+O Describe mixtures, compare how strong solutions are, and choose ways to separate them.
+B A mixture is two or more things put together that can be separated again. In trail mix, each part keeps its own properties. A solution is a mixture so even that you cannot see the parts, such as salt water. The salt dissolves. It is still there.
+B A solution with more salt in the same water is more concentrated, or stronger. Solids usually dissolve faster in warm water, when you stir, and when the pieces are small. To separate mixtures, use a magnet, a filter or a sieve, or let the water dry up and leave the solid behind.
+X Mix sand, salt and iron bits. A magnet lifts out the iron. Add water and the salt dissolves. A filter catches the sand. Let the water dry up and the salt is left.
+A Put 1 spoon of sugar in cold water and 1 spoon in warm water from the tap. Stir both the same way. Which one dissolves first?
+? You stir salt into water until you cannot see it. Where is the salt?
++ Spread out in the water in tiny bits
+- Gone, because it is no longer there :: Taste would show it is there, and it comes back when the water dries.
+- Changed into water by the stirring :: Salt does not turn into water.
+- Floating in the air above the cup :: The salt stays in the water.
+= The salt dissolved. It is still in the water, in bits too small to see.
+1 The salt breaks into bits too small to see. | The bits spread evenly through the water. | If the water dries up, the salt is left behind.
+T What would be left in the cup if all the water dried up?
+P flow salt + water > stir > salt water
+? Cup A has 2 spoons of sugar in 1 cup of water. Cup B has 3 spoons in 1 cup. Which is true?
++ B is more concentrated.
+- A is more concentrated. :: A has less sugar in the same amount of water.
+- They are the same strength. :: The water is the same but the sugar is not.
+- B has more water in it. :: Both have 1 cup of water.
+= B has more sugar in the same amount of water, so it is stronger.
+1 Compare the water: both have 1 cup. | Compare the sugar: 2 spoons and 3 spoons. | More sugar in the same water means more concentrated.
+T Which one would taste sweeter?
+P bars A=2 B=3 unit=spoons
+? Which would make a sugar cube dissolve fastest?
++ Crush it and stir it in warm water
+- Leave it whole in cold water :: Cold water and one big piece both slow it down.
+- Crush it but leave it in ice water :: Small pieces help, but cold water slows it down.
+- Leave it whole in warm water, unstirred :: Warm water helps, but crushing and stirring help too.
+= Small pieces, warm water and stirring all speed it up.
+1 Small pieces let water touch more of the sugar. | Warm water has faster particles. | Stirring brings fresh water to the sugar.
+T Count how many of the three helpers each choice uses.
+P flow small pieces > warm water > stirring > dissolves fast
+? How could you get the salt back out of salt water?
++ Let the water dry up and collect what is left.
+- Pour it through a filter and collect the salt. :: The salt bits are too small. They go through with the water.
+- Pick the salt out with a strong magnet. :: A magnet does not pull salt.
+- Shake the jar until the salt drops out. :: Shaking keeps it mixed.
+= The water goes into the air and the salt stays behind.
+1 The salt is dissolved, so a filter will not catch it. | When water dries up, it goes into the air. | The salt cannot do that, so it is left in the dish.
+T What do you see on your skin after you swim in the ocean and dry off?
+P flow salt water > water dries up > salt is left
+
+# Physical and chemical changes
+S P.5.5C.1, P.5.5C.2
+O Tell whether a change makes a new material.
+B In a physical change, something looks different but is still the same material. Cutting paper, melting ice and bending wire are physical changes. Some can be undone. Melted ice can freeze again.
+B In a chemical change, a new material forms. Signs are a new smell, a color change you did not expect, gas bubbles, light or heat. Burning wood, rusting iron and baking a cake are chemical changes. One sign alone is a clue, not proof. Boiling water bubbles, but it is still water.
+X Mix vinegar and baking soda. It fizzes because a new gas, carbon dioxide, forms. That is a chemical change.
+A With a grown-up, look around the kitchen while a meal is made. List five changes. Mark each one physical or chemical and give your reason.
+? Which one is a chemical change?
++ An iron nail turns to rust.
+- An ice cube melts in a glass. :: It is still water. It only changed from solid to liquid.
+- A sheet of paper is torn in half. :: Both halves are still paper.
+- Sugar is stirred into iced tea. :: The sugar dissolved. It is still sugar.
+= Rust is a new material. It forms when iron joins with oxygen and water.
+1 Ask if a new material formed. | Water, paper and sugar are still themselves. | Rust is not iron. It is a new material.
+T For each choice ask: is it still the same stuff?
+P table Physical: melt; tear; dissolve | Chemical: rust; burn; bake
+? Water boils and bubbles. Why is this not a chemical change?
++ The bubbles are still water, now as a gas.
+- Bubbles always mean that nothing has changed. :: Something did change. The liquid became a gas.
+- Heat can never cause a chemical change. :: It can. Baking and burning need heat.
+- The water turns into air when it boils. :: Water vapor is water, not air.
+= Boiling turns liquid water into water vapor. It is still water.
+1 The bubbles are made of water vapor. | Cool the vapor and it turns back to liquid water. | No new material formed, so it is a physical change.
+T If you catch the steam on a cold lid, what drips off?
+P flow liquid water > boils > water vapor > cools to water
+? Which change can be undone most easily?
++ Freezing juice into an ice pop
+- Baking cake batter into a cake :: You cannot turn a cake back into batter.
+- Burning a dry log into ash :: Ash cannot turn back into wood.
+- Frying an egg in a pan :: A cooked egg cannot become raw again.
+= Let it warm up and it is juice again.
+1 Freezing is a physical change. | The juice is still juice, only solid. | The others make new materials that will not change back.
+T Which one could you put on the counter and have it go back to what it was?
+P flow juice > freeze > ice pop > melt > juice
+? Mix two clear liquids and the mix turns cloudy, warm and smelly. What is most likely?
++ A new material formed.
+- The liquids simply dissolved. :: Dissolving does not usually bring heat, a new smell and cloudiness all at once.
+- Nothing at all happened. :: There are three clear signs that something changed.
+- The liquids both froze. :: Freezing makes a solid and needs cold.
+= Heat, a new smell and cloudiness together point to a chemical change.
+1 List the signs: cloudy, warm, new smell. | One sign may be a clue. Three together are strong evidence. | The best answer is that a new material formed.
+T How many signs of a chemical change can you count?
+P flow two clear liquids > heat, smell, cloudy > new material
+
+@ grade5-forces-motion | Grade 5 Science: Forces and Motion | Science | Use gravity, balanced forces, mass and friction to explain how things move. | A push or a pull can move things
+
+# Gravity and predicting motion
+S P.5.6A.1, P.5.6A.2
+O Describe what gravity does and use past data to predict where something will be.
+B Gravity is a force that pulls things toward each other. Earth is huge, so it pulls everything near it toward its center. That is why things fall down, wherever you stand on Earth.
+B To predict motion, look for a pattern in where something was, which way it went and how fast. Speed is how far something goes in a certain time. If a cart rolls 2 meters every second and nothing changes, it will be 2 meters farther after the next second.
+X A toy train is at 0 cm, then 15 cm, then 30 cm, one second apart. It moves 15 cm each second. If nothing changes, it will be at 45 cm next.
+A Drop a flat sheet of paper and a crumpled one from the same height. Which lands first? Air pushes on the flat one more. Try it three times.
+? A ball is thrown straight up. Why does it come back down?
++ Earth's gravity keeps pulling it down.
+- It runs out of gravity at the top. :: Gravity never stops pulling on it.
+- The air above pushes it back down. :: Air can slow it a little, but gravity brings it down.
+- Things that go up get heavier. :: Its mass does not change.
+= Gravity pulls the ball the whole time. It slows it, stops it and pulls it back.
+1 The throw sends the ball up. | Gravity pulls down the whole time, so the ball slows. | Then it falls faster and faster toward Earth.
+T Is there any moment when gravity is not pulling on the ball?
+P flow thrown up > slows > stops > falls
+? A person in Mississippi and a person in Australia each drop a ball. Which way do the balls fall?
++ Each falls toward the center of Earth.
+- The one in Australia falls up to the sky. :: Down means toward the center of Earth, everywhere.
+- Both fall toward the North Pole. :: Gravity pulls toward the center, not toward a pole.
+- The one in Australia floats in place. :: Gravity pulls there too.
+= Gravity pulls toward Earth's center from every side.
+1 Earth is shaped like a ball. | Gravity pulls toward its center. | So down is toward the center, wherever you are.
+T Draw Earth as a circle with two people on it. Draw an arrow from each ball to the ground.
+P flow ball in Mississippi > center of Earth < ball in Australia
+? A cart is at 4 m, 7 m and 10 m, one second apart. Where will it be one second later if nothing changes?
++ 13 meters
+- 11 meters :: This adds 1. The cart moves 3 meters each second.
+- 14 meters :: This adds the first number, 4. The pattern is + 3.
+- 20 meters :: This doubles 10. The cart moves the same amount each second.
+= It moves 3 meters each second. 10 + 3 = 13.
+1 From 4 to 7 is 3 meters. | From 7 to 10 is 3 meters. | Add 3 more: 10 + 3 = 13 meters.
+T How far did it go in each second?
+P line 4 13 3 4=1st 7=2nd 10=3rd 13=next
+V 10+3==13 and 7-4==10-7
+? What do you need to know to predict where a rolling ball will be next?
++ Where it is, how fast it goes and which way
+- What color it is and who it belongs to :: These do not change how it moves.
+- Only how big it is and what it is made of :: You also need its place, speed and direction.
+- Only where it started a long time ago :: Without speed and direction, you cannot tell where it went.
+= Position, speed and direction let you predict the next spot.
+1 Position tells where it is now. | Speed tells how far it goes each second. | Direction tells which way to count.
+T If a friend closed her eyes, what three things would you tell her so she could point to the ball?
+P table Need to know: place; speed; direction | Do not need: color; owner
+
+# Balanced and unbalanced forces
+S P.5.6A.3, P.5.6A.4, P.5.6A.5, P.5.6A.6
+O Predict how forces, mass and friction change the way something moves.
+B A force is a push or a pull. When forces on something are balanced, its motion does not change. If it is still, it stays still. When one side is stronger, the forces are unbalanced and the motion changes. It speeds up, slows down or turns.
+B A bigger push changes motion more. A bigger mass is harder to speed up or slow down. Friction is a force between things that rub. It slows them down. Rough surfaces make more friction than smooth ones. Sometimes we want more of it, as on shoes and brakes.
+X Two teams pull a rope with the same force. It does not move, because the forces are balanced. One player lets go. Now the forces are unbalanced and the rope moves toward the stronger team.
+A Roll a toy car down a ramp onto tile, then onto carpet, then onto a towel. Measure how far it goes each time. Which one makes the most friction?
+? Two people push on a box from opposite sides with the same force. The box is still. What happens?
++ It stays still, because the forces are balanced.
+- It moves, because two people are pushing on it. :: The pushes are equal and opposite, so they cancel.
+- It moves toward the taller of the two people. :: Height does not matter. The size of the push does.
+- It stays still, because there are no forces on it. :: There are forces. They are balanced.
+= Equal pushes from opposite sides cancel, so the motion does not change.
+1 One push goes left and one goes right. | They are the same size, so they cancel. | The box was still, so it stays still.
+T If one person pushes harder, which way will the box go?
+P flow push right 10 > box stays < push left 10
+? You push an empty cart and a full cart with the same force. What happens?
++ The empty cart speeds up more.
+- The full cart speeds up more. :: The full cart has more mass, so it is harder to move.
+- Both carts speed up the same. :: The push is the same but the mass is not.
+- Neither cart will move at all. :: A strong enough push will move both.
+= The same push changes the motion of a small mass more.
+1 The push is the same for both. | The full cart has more mass. | More mass is harder to speed up, so the empty cart speeds up more.
+T Which is easier to get going, an empty wagon or one full of bricks?
+P table Empty cart: small mass; speeds up more | Full cart: big mass; speeds up less
+? A puck slides far on ice but stops soon on a road. Why?
++ The road makes more friction than the ice.
+- The ice pushes the puck to keep it going. :: Ice does not push it. It only slows it less.
+- The puck weighs more on the road than on ice. :: Its weight is the same in both places.
+- Gravity is much weaker on ice than on a road. :: Gravity is the same in both places.
+= Friction slows things down. A rough road makes more of it.
+1 The puck rubs against what is under it. | Ice is smooth, so there is little friction. | The road is rough, so more friction stops the puck sooner.
+T What does the puck feel as it rubs on each surface?
+P table Ice: smooth; little friction; slides far | Road: rough; more friction; stops soon
+? A step is slippery when wet. Which change adds the most friction?
++ Stick rough strips on the step.
+- Paint the step with shiny paint. :: Shiny paint is smooth, so it makes less friction.
+- Wipe the step with cooking oil. :: Oil makes things slide more easily.
+- Polish the step until it is smooth. :: Smooth surfaces make less friction.
+= Rough surfaces grip better because they make more friction.
+1 Slipping means there is too little friction. | Rough surfaces make more friction. | So rough strips help shoes grip.
+T Why do sports shoes have bumps on the bottom?
+P table More friction: rough strips; rubber | Less friction: oil; polish; water
+
+@ grade5-earth-space | Grade 5 Science: Earth and Space | Science | Model the solar system, explain Moon phases, eclipses and seasons, and plan to protect people and resources. | Earth spins once each day
+
+# The solar system and the stars
+S E.5.8A.1, E.5.8A.2, E.5.8A.3, E.5.8A.4
+O Compare sizes and distances in space and explain why stars look the way they do.
+B The Sun is a star. Eight planets travel around it: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus and Neptune. A path around something is called an orbit. A scale model shrinks everything by the same amount so you can compare.
+B The Sun looks much brighter than other stars because it is much closer to us. Many stars give off more light than the Sun, but they are very far away. As Earth travels around the Sun, we face different parts of the night sky, so we see different star patterns in different seasons. For a very long time people have used stars to find their way.
+X In a model, Earth is a 1-inch ball. Jupiter is about 11 times as wide as Earth, so Jupiter would be a ball about 11 inches wide.
+A Use string to show how far planets are from the Sun. Let 4 inches stand for Earth's distance. Jupiter is about 5 times as far, so its string is about 20 inches. Where would you put Saturn, about 9 1/2 times as far as Earth?
+? Why does the Sun look so much brighter than other stars?
++ It is much closer to Earth.
+- It is the biggest star there is. :: Many stars are bigger than the Sun.
+- It is the only star that makes light. :: All stars make light.
+- It is on fire, and other stars are not. :: The Sun is not burning like wood, and all stars shine in much the same way.
+= A light that is close looks brighter than one that is far away.
+1 The Sun is a medium-sized star. | The other stars are much, much farther away. | So the Sun looks far brighter to us.
+T Compare a flashlight in your hand with one across a big field.
+P table Sun: close; looks very bright | Other stars: very far; look dim
+? In a model, Earth is 2 inches wide. Jupiter is about 11 times as wide. How wide should the model Jupiter be?
++ About 22 inches
+- About 13 inches :: This adds 2 and 11. Eleven times as wide means multiply.
+- About 11 inches :: This would be right if Earth were 1 inch wide.
+- About 9 inches :: This subtracts. Jupiter is wider than Earth.
+= 2 × 11 = 22 inches.
+1 The model Earth is 2 inches wide. | Jupiter is 11 times as wide. | 2 × 11 = 22 inches.
+T Everything in the model must shrink by the same amount.
+P bars Earth=2 Jupiter=22 unit=in
+V 2*11==22
+? You see the star pattern Orion on winter evenings but not on summer evenings. Why?
++ Earth has moved to the other side of the Sun.
+- Orion travels away from us in the summer. :: The stars hardly change place. Earth is what moves.
+- Summer clouds cover it up every night. :: Summer has many clear nights too.
+- Orion's stars burn out and light up again. :: Those stars keep shining all year.
+= As Earth orbits the Sun, our night side faces a different part of the sky.
+1 At night we look away from the Sun. | Earth moves around the Sun during the year. | So in summer our night side faces other stars. Orion is up in the daytime.
+T Walk around a lamp with your back to it. Do you always see the same wall?
+P table Winter evening: night side faces Orion | Summer evening: night side faces away
+? How did stars help sailors long before phones and maps?
++ The North Star showed which way was north.
+- The stars moved to point out dry land. :: Stars do not point to land.
+- The brightest star was always over their home. :: Stars seem to move across the sky as Earth turns.
+- The stars gave enough light to read by. :: Starlight is too dim for that.
+= The North Star stays almost straight above the North Pole, so it marks north.
+1 Most stars seem to move across the sky at night. | The North Star hardly seems to move. | People north of the equator can use it to find north.
+T If you know where north is, how can you find the other directions?
+P flow find the North Star > that way is north > choose your path
+
+# Moon phases and eclipses
+S E.5.8B.1, E.5.8B.2
+O Use the places of the Sun, Earth and Moon to explain phases and eclipses.
+B The Moon does not make its own light. We see it because sunlight bounces off it. The Moon travels around Earth in about a month. As it moves, we see more or less of its lit side. These shapes are called phases. The pattern repeats about every 29 1/2 days.
+B An eclipse happens when the Sun, Earth and Moon line up. If the Moon is between the Sun and Earth, its shadow falls on Earth. That is a solar eclipse. If Earth is between the Sun and the Moon, Earth's shadow falls on the Moon. That is a lunar eclipse. Never look straight at the Sun, even during an eclipse.
+X At full moon, Earth is between the Sun and the Moon, and we see the whole lit side. Two weeks later the Moon is on the Sun's side. Its lit side faces away from us. That is a new moon.
+A Hold a white ball at arm's length in a dark room with one lamp across the room. Turn slowly in a circle. Watch how the lit part of the ball changes.
+? What causes the phases of the Moon?
++ We see different amounts of its lit side.
+- Earth's shadow covers part of the Moon. :: That is a lunar eclipse. It happens only when the three line up.
+- Clouds block part of the Moon each night. :: The pattern happens on clear nights too.
+- The Moon makes more light on some nights. :: The Moon makes no light of its own.
+= Half the Moon is lit by the Sun. As it moves around Earth, we see more or less of that half.
+1 The Sun always lights half of the Moon. | The Moon travels around Earth. | From Earth, we see that lit half from different sides.
+T With the ball and lamp, does the lit half of the ball ever change size?
+P flow new moon > first quarter > full moon > last quarter > new moon
+? There is a full moon on May 1. When will the next full moon be?
++ About May 30 or 31
+- About May 15 or 16 :: That is about half of the pattern. It will be near a new moon.
+- About May 8 or 9 :: That is about one quarter of the pattern.
+- About July 1 or 2 :: That is about two full patterns later.
+= The pattern takes about 29 1/2 days, so count on about 30 days from May 1.
+1 The pattern takes about 29 1/2 days. | Count on from May 1. | That is May 30 or 31.
+T How long does the whole pattern take?
+P flow full moon May 1 > about 29 1/2 days > full moon May 30 or 31
+? What is the order in a solar eclipse?
++ Sun, Moon, Earth
+- Sun, Earth, Moon :: This order makes a lunar eclipse.
+- Moon, Sun, Earth :: The Sun is never between the Moon and Earth.
+- Earth, Sun, Moon :: The Moon stays near Earth, not across from the Sun.
+= The Moon is in the middle, so it blocks the Sun's light.
+1 In a solar eclipse, we cannot see all of the Sun. | Something must be in front of it. | The Moon is between the Sun and Earth.
+T Solar means Sun. What could block the Sun for us?
+P flow Sun > Moon > Earth
+? Why don't we have an eclipse every month?
++ The Moon's path is tilted, so they rarely line up.
+- The Moon goes around Earth only once each year. :: It goes around in about a month.
+- Earth stops turning for most of the year. :: Earth never stops turning.
+- The Sun turns off when the Moon is close by. :: The Sun always shines.
+= The Moon usually passes a little above or below the line between the Sun and Earth.
+1 An eclipse needs all three in a straight line. | The Moon's path is tilted a little. | So most months its shadow misses Earth, and it misses Earth's shadow.
+T Tip a plate a little. Does a ball rolling around the rim stay at one height?
+P table Most months: Moon is above or below the line | Eclipse: all three line up
+
+# Why we have seasons
+S E.5.8B.2, E.5.8B.3, E.5.8B.4
+O Explain how Earth's tilt causes seasons and how ideas about space changed.
+B Earth is tilted. It keeps leaning the same way as it travels around the Sun. In June the northern half leans toward the Sun. Sunlight hits it more directly and the days are longer. It is summer there. In December the northern half leans away, and it is winter.
+B Seasons are not caused by how close we are to the Sun. Earth is a little closer in January, during our winter. Long ago, many people thought the Sun went around Earth. Copernicus wrote in 1543 that Earth goes around the Sun. Later Galileo used a telescope and saw moons going around Jupiter. New evidence changed what people thought.
+X When it is summer in Mississippi, it is winter in Australia. Both are the same distance from the Sun. The difference is which half leans toward it.
+A Shine a flashlight straight down on paper and trace the bright spot. Then tip the flashlight and trace again. Which spot is smaller and brighter? That is like summer sunlight.
+? What causes the seasons?
++ Earth's tilt as it goes around the Sun
+- Earth's distance from the Sun changing a lot :: The distance changes only a little, and we are closest in January.
+- The Moon blocking some of the Sun's light :: That is a solar eclipse, and it lasts only a short time.
+- The Sun giving off more heat in some months :: The Sun gives off nearly the same energy all year.
+= The half that leans toward the Sun gets more direct light and longer days.
+1 Earth is tilted and keeps leaning the same way. | On one side of its path, the northern half leans toward the Sun. | That half gets more direct light and longer days, so it is summer.
+T If distance were the cause, could Australia have winter during our summer?
+P flow tilt > more direct light + longer days > summer
+? It is December. What season is it in the southern half of Earth?
++ Summer
+- Winter :: The northern half has winter in December.
+- Spring :: Spring in the southern half starts in September.
+- Fall :: Fall in the southern half starts in March.
+= In December the southern half leans toward the Sun.
+1 In December the northern half leans away from the Sun. | So the southern half leans toward it. | That half has summer.
+T The two halves always have opposite seasons.
+P table Northern half in December: leans away; winter | Southern half in December: leans toward; summer
+? Why is noon sunlight in summer stronger than in winter?
++ It hits the ground more directly.
+- It has less air to shine on in summer. :: The angle of the light is what matters most.
+- It comes from a closer Sun in summer. :: For us, Earth is a little farther from the Sun in summer.
+- It is brighter because the days are hot. :: That is backward. Strong light makes the days hot.
+= Direct light is packed into a smaller spot, so it heats the ground more.
+1 In summer the noon Sun is high in the sky. | Its light hits the ground almost straight on. | In winter it comes in at a slant and spreads out.
+T Which flashlight spot was brighter, the straight one or the tipped one?
+P table Summer: Sun is high; light is direct | Winter: Sun is low; light is spread out
+? Galileo saw moons going around Jupiter. Why did that matter?
++ It showed that not everything goes around Earth.
+- It showed that Jupiter goes around Earth. :: The moons go around Jupiter, and Jupiter goes around the Sun.
+- It showed that Earth has more than one moon. :: Earth has one moon. These belong to Jupiter.
+- It showed that telescopes cannot be trusted. :: Others looked and saw the same moons.
+= Many people thought everything circled Earth. These moons did not.
+1 The old idea said that everything circles Earth. | Galileo saw four moons circling Jupiter. | So the old idea could not be fully right.
+T What does one clear example do to a rule that says everything?
+P flow old idea > new evidence > better idea
+
+# Protecting resources and people
+S E.5.10A.1, E.5.10A.2
+O Plan ways to save Earth's resources and to get ready for a disaster.
+B A natural resource is something from Earth that people use. Some, such as sunlight and wind, will not run out. Trees and clean water can be renewed if we take care of them. Coal, oil and natural gas take millions of years to form, so they can run out. We conserve when we use less, use again and recycle.
+B Storms, floods, tornadoes and earthquakes can hurt people. We cannot stop them, but we can get ready. Engineers find the problem, plan, build, test and improve. Families can make a plan, pack supplies and listen to weather warnings.
+X A school floods in heavy rain. Students list the problem, then test three model roofs and gutters with a watering can. They change the best one to carry more water and test it again.
+A With your family, make a plan for a tornado: where to go, how to reach each other and what to pack. Practice it once.
+? Which resource can run out because it takes millions of years to form?
++ Oil
+- Wind :: Wind keeps blowing. Using it does not use it up.
+- Sunlight :: The Sun will shine for billions of years.
+- Trees :: New trees can grow in years, if we plant them.
+= Oil forms so slowly that we cannot make more in time.
+1 Ask how fast each one comes back. | Wind and sunlight are always coming. Trees grow back in years. | Oil takes millions of years.
+T Which one could you never replace in your lifetime?
+P table Can run out: oil; coal; natural gas | Keeps coming: wind; sunlight
+? Which plan saves the most water at home?
++ Fix leaks and take shorter showers
+- Leave the water on while you brush :: This wastes water.
+- Water the lawn at noon on hot days :: Much of the water dries up before the roots get it.
+- Wash one shirt at a time in the washer :: Full loads use less water for each piece of clothing.
+= Fixing leaks and using less both save water every day.
+1 Look for water that is wasted. | A leak runs all day and night. | Shorter showers use less each time.
+T Which choice uses less water without anyone going without?
+P flow find the waste > fix leaks > use less > save water
+? A tornado warning is given for your town. What should you do?
++ Go to an inside room on the lowest floor.
+- Go outside to look for the tornado. :: Flying things are the greatest danger.
+- Open all of the windows in the house. :: This does not help and puts you near glass.
+- Get in a car and drive out of town. :: Cars can be thrown. A sturdy building is safer.
+= An inside room on the lowest floor, away from windows, is safest.
+1 A warning means a tornado has been seen or is likely now. | Flying glass and other things hurt people. | Go low, go inside and stay away from windows.
+T Where in your home are you farthest from the outside walls and windows?
+P flow warning > lowest floor > inside room > cover your head
+? Students test a model wall made to hold back flood water. It leaks at the corner. What should they do next?
++ Fix the corner and test it again.
+- Throw out the wall and stop. :: A test that fails shows what to fix.
+- Use less water so it will not leak. :: A real flood will not use less water.
+- Say that it passed the test. :: That is not honest and could hurt people.
+= Testing shows weak spots. Improve, then test again the same way.
+1 The test showed where the wall is weak. | Change that part. | Test with the same amount of water to see if it is better.
+T What did the test teach them?
+P flow plan > build > test > improve

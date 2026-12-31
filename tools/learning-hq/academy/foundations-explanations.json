@@ -1,0 +1,254 @@
+{
+  "Which is the best algorithm instruction?": {
+    "breakdown": [
+      "Find the instruction that provides an action and an objective test.",
+      "Compare each option for a measurable condition rather than an ambiguous judgment.",
+      "The condition length ≥20 cm makes the output 'large' reproducible for all identical lengths."
+    ],
+    "visual": "Decision path: length → compare with 20 cm → yes: large; no: another category.",
+    "tutor": "A computer cannot interpret vague words like 'better' without a rule. Which option includes a measurable condition?"
+  },
+  "Which cases are most useful for a boundary at 80?": {
+    "breakdown": [
+      "Identify the threshold, 80.",
+      "Choose 79 (just below), 80 (exactly equal), and 81 (just above).",
+      "The three cases distinguish a strict greater-than rule from an at-least rule."
+    ],
+    "visual": "Number line: 79 | 80 | 81, with 80 marked as the threshold.",
+    "tutor": "A single above-boundary result can't reveal how equality is handled."
+  },
+  "What should you check first before sharing a school closure claim?": {
+    "breakdown": [
+      "Identify the claim: is the school closed now?",
+      "Look for current information from an authority responsible for the school.",
+      "Check date and school name; share only once the current official statement supports the claim."
+    ],
+    "visual": "Source-check diagram: online claim → dated district announcement → verify school and date → decision.",
+    "tutor": "Likes and fonts can be copied or misleading; the official school notice is the relevant evidence."
+  },
+  "Which information is necessary for a simple practice calculator?": {
+    "breakdown": [
+      "Identify what the calculator does: arithmetic on numerical values.",
+      "Ask which inputs are necessary for that operation.",
+      "Numbers suffice; addresses, dates of birth and phone numbers add avoidable privacy risk."
+    ],
+    "visual": "Data-minimization diagram: numbers → calculator → result; personal identifiers outside the flow.",
+    "tutor": "A tool does not need to know who's using it to perform arithmetic."
+  },
+  "A $150 weekly budget has $85 needs and $35 savings. How much remains?": {
+    "breakdown": [
+      "Start with $150.",
+      "Allocate $85 to needs and $35 to savings: $85+$35=$120.",
+      "Subtract $120 from $150: $30 remains."
+    ],
+    "visual": "Stacked bar of $150: $85 needs + $35 savings + $30 remaining.",
+    "tutor": "Add the allocations before subtracting; the total allocated is not the money left."
+  },
+  "Which is cheaper over 4 months: $12/month plus $9 setup or $15/month no setup?": {
+    "breakdown": [
+      "Plan 1: multiply $12×4=$48, then add setup $9=$57.",
+      "Plan 2: multiply $15×4=$60; there is no setup fee.",
+      "Compare $57 and $60. Plan 1 costs $3 less."
+    ],
+    "visual": "Two totals on equal four-month bars: $57 versus $60.",
+    "tutor": "Always include one-time fees before comparing monthly plans."
+  },
+  "Who confirms whether a required professional license has been granted?": {
+    "breakdown": [
+      "Differentiate learning from official licensure.",
+      "Study material helps someone prepare, but the licensing process has its own requirements.",
+      "The authorized issuing body verifies that a credential was granted."
+    ],
+    "visual": "Education → official requirements → authorized issuer → verified credential.",
+    "tutor": "Finishing a prep course is not the same as being issued a license."
+  },
+  "Which goal is easiest to check?": {
+    "breakdown": [
+      "Look for a concrete action.",
+      "Choose a goal with a quantity: five practice items.",
+      "Add a deadline: Friday; completion and review can then be observed."
+    ],
+    "visual": "Checklist: five practice items, review errors, Friday deadline.",
+    "tutor": "A measurable goal says what to do and when, not simply 'be perfect.'"
+  },
+  "Which design most clearly emphasizes a title?": {
+    "breakdown": [
+      "Identify the title as the most important text.",
+      "Use larger size and stronger contrast to distinguish it from supporting text.",
+      "Maintain readable spacing rather than hiding or overlapping text."
+    ],
+    "visual": "Visual hierarchy: LARGE title above smaller supporting copy; contrasting foreground and background.",
+    "tutor": "Contrast and scale guide attention. Equally tiny text has no clear hierarchy."
+  },
+  "Which feedback is specific and useful?": {
+    "breakdown": [
+      "Identify the issue affecting the design: title readability.",
+      "Name a particular visible property: contrast.",
+      "Suggest a practical change: darken the title and compare readability."
+    ],
+    "visual": "Critique map: issue (low contrast) → action (darken title) → outcome (improved legibility).",
+    "tutor": "A critique should name a feature and a change, rather than judge the creator."
+  },
+  "Which plan supports sustained study?": {
+    "breakdown": [
+      "Recognize that learners need rest and supportive routines.",
+      "Select a plan that permits breaks and adaptable activity.",
+      "Avoid plans that ignore discomfort or eliminate sleep."
+    ],
+    "visual": "Daily schedule: study block → rest/movement option → another study block.",
+    "tutor": "A learning plan should accommodate ability and wellbeing; continuous study without rest is not the goal."
+  },
+  "A learner has a concerning health question. What's the most appropriate source?": {
+    "breakdown": [
+      "Recognize that this is a health question, not an academic practice score.",
+      "Choose an appropriately qualified health professional; a trusted adult may help a child access care.",
+      "Avoid treating comments or online popularity as medical guidance."
+    ],
+    "visual": "Support path: concern → trusted adult when appropriate → qualified health professional.",
+    "tutor": "Our health lessons teach concepts, not individual diagnoses or prescriptions."
+  },
+  "Which approach encourages inclusive participation?": {
+    "breakdown": [
+      "Consider learners who have different abilities and comfort levels.",
+      "Choose alternatives that preserve safe involvement, including rest or adapted roles.",
+      "Respect each learner rather than requiring identical actions."
+    ],
+    "visual": "Three options from one activity: seated option, comfortable standing movement, rest/support role.",
+    "tutor": "A modification is a way to include someone, not a reason to exclude them."
+  },
+  "Which is constructive feedback?": {
+    "breakdown": [
+      "Identify feedback about an action rather than a person's worth.",
+      "Offer an achievable next step that respects comfort and safety.",
+      "Invite support rather than pressuring the learner to win."
+    ],
+    "visual": "Feedback loop: observe → suggest a flexible action → ask if support is wanted.",
+    "tutor": "Useful feedback describes an action and a way forward."
+  },
+  "What does gracias mean?": {
+    "breakdown": [
+      "Recognize the Spanish social expression gracias.",
+      "Match its everyday function: expressing thanks.",
+      "Distinguish it from por favor (please), buenas noches (good evening/night), and mañana (tomorrow)."
+    ],
+    "visual": "Two speech bubbles: Gracias → Thank you; Por favor → Please.",
+    "tutor": "Think of the expression someone says after receiving help."
+  },
+  "Which question asks how someone is doing in an informal context?": {
+    "breakdown": [
+      "Look for a question rather than a greeting or farewell.",
+      "¿Cómo translates approximately to 'how'; estás addresses a familiar person.",
+      "¿Cómo estás? asks how that person is doing."
+    ],
+    "visual": "Dialogue: Hola → ¿Cómo estás? → Estoy bien, gracias.",
+    "tutor": "A greeting begins a conversation; a question asks for a response."
+  },
+  "What is 32 × 4?": {
+    "breakdown": [
+      "Break 32 into 30+2 using place value.",
+      "Multiply each part by 4: 30×4=120; 2×4=8.",
+      "Add the partial products: 120+8=128."
+    ],
+    "visual": "Area model: 30×4 rectangle (120) plus 2×4 rectangle (8).",
+    "tutor": "Don't stop after the tens; include the two ones in each of the four groups."
+  },
+  "Which estimate is closest to 49 × 8?": {
+    "breakdown": [
+      "Round 49 to a nearby friendly number, 50.",
+      "Keep the other factor at 8.",
+      "50×8=400, close to the exact product 392."
+    ],
+    "visual": "Number line: exact value 392 near estimate 400.",
+    "tutor": "An estimate should be close in magnitude, not an estimate of just one factor."
+  },
+  "Which decimal represents 1/4?": {
+    "breakdown": [
+      "A fourth is one of four equal parts.",
+      "Express the same fraction in hundredths by multiplying top and bottom by 25: 25/100.",
+      "25 hundredths is written 0.25."
+    ],
+    "visual": "A hundred-square grid with 25 squares shaded; one quarter of the total.",
+    "tutor": "0.4 is four tenths, whereas 1/4 equals twenty-five hundredths."
+  },
+  "Which fraction equals 2/3?": {
+    "breakdown": [
+      "Start with 2 selected parts out of 3 equal parts.",
+      "Divide each third into two equal smaller pieces, giving 6 parts and 4 selected pieces.",
+      "Multiply both numerator and denominator by 2: 4/6."
+    ],
+    "visual": "Two equal bars: 2 of 3 segments shaded and 4 of 6 segments shaded; same length.",
+    "tutor": "Changing only the denominator changes the size of the fraction."
+  },
+  "What is 20% of 80?": {
+    "breakdown": [
+      "20% means 20 out of 100, or 0.20.",
+      "Multiply the whole by the decimal: 80×0.20.",
+      "The result is 16; 16 is one fifth of 80."
+    ],
+    "visual": "Bar of 80 divided into five equal sections of 16; shade one section.",
+    "tutor": "The percent is a rate; multiply it by the whole to find the amount."
+  },
+  "A $50 item is discounted 10%. What is the final price?": {
+    "breakdown": [
+      "Find the discount amount: 10% = 0.10.",
+      "Multiply $50×0.10=$5.",
+      "Subtract the discount from $50: $45."
+    ],
+    "visual": "Original $50 bar = $45 final price plus $5 removed.",
+    "tutor": "The question asks for sale price, not only the discount."
+  },
+  "Evaluate −8+3.": {
+    "breakdown": [
+      "Locate −8 on the number line.",
+      "Adding a positive 3 means move three units right.",
+      "Land at −5."
+    ],
+    "visual": "Number line: −8 → −7 → −6 → −5.",
+    "tutor": "Adding a positive number moves right, even if the starting value is negative."
+  },
+  "Evaluate 6−(−2).": {
+    "breakdown": [
+      "Identify the operation: subtract negative two.",
+      "Rewrite subtraction as addition of the opposite: 6+2.",
+      "Add to obtain 8."
+    ],
+    "visual": "Number line: 6 → 7 → 8; subtracting −2 moves right.",
+    "tutor": "Subtracting a negative is not the same as subtracting a positive."
+  },
+  "Simplify 4x + 3x.": {
+    "breakdown": [
+      "Identify the two terms: four copies of x and three copies of x.",
+      "The terms have the same variable part, so add coefficients.",
+      "4+3=7, producing 7x."
+    ],
+    "visual": "Four x boxes plus three x boxes become seven x boxes.",
+    "tutor": "Addition of like terms adds coefficients; it does not square the variable."
+  },
+  "Expand 2(x+5).": {
+    "breakdown": [
+      "The 2 multiplies the entire group x+5.",
+      "Use distribution: 2×x plus 2×5.",
+      "Simplify to 2x+10."
+    ],
+    "visual": "Two groups, each containing one x box and five counters; total two boxes and ten counters.",
+    "tutor": "Distribute the multiplier to every term, not just the first one."
+  },
+  "Solve x+7=12.": {
+    "breakdown": [
+      "The equation says x plus 7 equals 12.",
+      "Subtract 7 from both sides: x=12−7.",
+      "x=5; check 5+7=12."
+    ],
+    "visual": "Balanced scale: remove seven counters from both sides, leaving x and five counters.",
+    "tutor": "Undo addition by subtracting the same amount from both sides."
+  },
+  "Solve 2x−3=11.": {
+    "breakdown": [
+      "Add 3 to both sides: 2x=14.",
+      "Divide both sides by 2 to isolate x: x=7.",
+      "Check: 2×7−3=14−3=11."
+    ],
+    "visual": "Two equal x boxes balance fourteen counters; each box contains seven.",
+    "tutor": "Undo subtraction first, then divide by the coefficient."
+  }
+}

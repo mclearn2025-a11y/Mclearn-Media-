@@ -1,0 +1,627 @@
+@ grade5-fractions | Grade 5 Math: Fractions at Work | Mathematics | See fractions as division, solve fraction stories, and predict when a product grows or shrinks. | Add, subtract and multiply simple fractions
+
+# A fraction is a division
+S 5.NF.3
+O Use a fraction to show an equal sharing answer.
+B A fraction bar means divide. 3/4 is the same as 3 ÷ 4. If 4 friends share 3 pizzas equally, each friend gets 3/4 of a pizza.
+B Put the things being shared on top. Put the number of sharers on the bottom. If there is more than one whole for each person, write the answer as a mixed number too.
+X Five friends share 7 feet of ribbon. Each gets 7 ÷ 5 = 7/5 feet. 5 fifths make 1 whole, so 7/5 = 1 2/5 feet.
+A Cut 3 paper strips of the same length into 4 equal parts each. Share the parts among 4 people. How much of one strip does each person have?
+? 4 friends share 3 pizzas equally. How much pizza does each friend get?
++ 3/4 of a pizza
+- 4/3 of a pizza :: This flips the division. It is 4 pizzas shared by 3 friends.
+- 1/4 of a pizza :: This is one friend's share of just 1 pizza. There are 3 pizzas.
+- 7/12 of a pizza :: This mixes adding and multiplying. Sharing equally means divide.
+= 3 pizzas shared by 4 friends is 3 ÷ 4 = 3/4.
+1 The pizzas are being shared, so 3 goes on top. | There are 4 friends, so 4 goes on the bottom. | 3 ÷ 4 = 3/4 of a pizza each. Check: 4 × 3/4 = 3 pizzas.
+T Is each share more or less than 1 whole pizza? There are fewer pizzas than friends.
+P frac 1/4=from pizza 1 ; 1/4=from pizza 2 ; 1/4=from pizza 3
+V F(3,4)*4==3
+? Which division has the answer 5/8?
++ 5 ÷ 8
+- 8 ÷ 5 :: This equals 8/5, which is more than 1.
+- 5 × 8 :: This is multiplication and equals 40.
+- 8 − 5 :: This is subtraction and equals 3.
+= The top number is divided by the bottom number: 5/8 = 5 ÷ 8.
+1 Read the fraction bar as divided by. | The top is 5 and the bottom is 8. | So 5/8 means 5 ÷ 8.
+T Read it out loud from top to bottom and say divided by at the bar.
+P frac 5/8
+V F(5,8)==F(5)/8
+? A baker splits 17 pounds of flour equally into 5 bags. How much is in each bag?
++ 3 2/5 pounds
+- 2 3/5 pounds :: 5 bags of 2 3/5 pounds is only 13 pounds.
+- 5/17 pound :: This flips the division. Each bag holds more than 1 pound.
+- 3 2/17 pounds :: The leftover 2 pounds are split into 5 parts, not 17.
+= 17 ÷ 5 = 17/5. Fifteen fifths make 3 wholes, with 2 fifths left.
+1 Write the division as a fraction: 17/5. | 5 goes into 17 three times: 3 × 5 = 15. | 2 pounds are left. Split into 5 bags, that is 2/5 more. The answer is 3 2/5.
+T Give each bag 3 pounds first. How many pounds are left to split?
+P frac 5/5 ; 5/5 ; 5/5 ; 2/5
+V F(17,5)==3+F(2,5)
+? 17 ÷ 5 is between which two whole numbers?
++ 3 and 4
+- 2 and 3 :: 3 × 5 = 15 is still less than 17, so the answer is more than 3.
+- 4 and 5 :: 4 × 5 = 20 is more than 17, so the answer is less than 4.
+- 5 and 17 :: These are the numbers in the problem, not the answer.
+= 3 × 5 = 15 and 4 × 5 = 20. 17 is between 15 and 20.
+1 Count by 5: 5, 10, 15, 20. | 17 falls between 15 and 20. | So 17 ÷ 5 falls between 3 and 4.
+T Which multiples of 5 are just below and just above 17?
+P line 3 4 5 3.4=17÷5
+V 3<F(17,5)<4
+
+# Add and subtract in stories
+S 5.NF.2
+O Solve fraction stories and check that the answer makes sense.
+B Before you work, estimate with 0, 1/2 and 1. 5/12 is a little less than 1/2. 7/8 is close to 1.
+B To add or subtract, change both fractions so the bottom numbers match. Then compare your answer with your estimate. If they are far apart, look again.
+X Maya ran 3/4 mile and walked 1/6 mile. Estimate: a bit less than 1 mile. 3/4 = 9/12 and 1/6 = 2/12. 9/12 + 2/12 = 11/12 mile. That fits the estimate.
+A Find a recipe with two fraction amounts. Estimate the total first, then add them. Was your estimate close?
+? Leo drank 1/2 of a bottle of water and then 1/3 of the bottle. How much did he drink in all?
++ 5/6 of the bottle
+- 2/5 of the bottle :: This adds tops and bottoms. 2/5 is less than the 1/2 he drank first.
+- 1/6 of the bottle :: This subtracts. He drank more, so add.
+- 2/6 of the bottle :: This changes the bottom to 6 but forgets to change the tops.
+= 1/2 = 3/6 and 1/3 = 2/6. Together that is 5/6.
+1 6 works for both bottoms. | 1/2 = 3/6 and 1/3 = 2/6. | 3/6 + 2/6 = 5/6.
+T The answer must be more than 1/2, because he drank 1/2 and then more.
+P frac 3/6=1/2 ; 2/6=1/3 ; 5/6=total
+V F(1,2)+F(1,3)==F(5,6)
+? A board is 7/8 yard long. Nia cuts off 1/4 yard. How long is the board now?
++ 5/8 yard
+- 6/4 yard :: This subtracts tops and bottoms. The board cannot get longer.
+- 6/8 yard :: This takes away 1/8. 1/4 is 2/8.
+- 9/8 yard :: This adds. Cutting makes the board shorter.
+= 1/4 = 2/8, and 7/8 − 2/8 = 5/8.
+1 Change 1/4 to eighths: 2/8. | Subtract: 7/8 − 2/8 = 5/8. | Check: 5/8 is less than 7/8, which makes sense.
+T How many eighths are in 1/4?
+P frac 7/8 ; 2/8=cut off ; 5/8=left
+V F(7,8)-F(1,4)==F(5,8)
+? Sam says 2/5 + 1/2 = 3/7. How can you tell this is wrong without finding the answer?
++ 3/7 is less than 1/2, but he added to 1/2.
+- 3/7 has an odd number on the bottom, and sums must be even. :: Odd numbers can be on the bottom, as in 1/3.
+- 3/7 is more than 1 whole, which is too big for these. :: 3/7 is less than 1 whole.
+- You cannot add two fractions if the bottoms are different. :: You can. First change them so the bottoms match.
+= Adding to 1/2 must give more than 1/2. 3/7 is less than 1/2, so it cannot be right.
+1 Compare 3/7 with 1/2: half of 7 is 3 1/2, so 3/7 is below 1/2. | He started with 1/2 and added more. | A sum smaller than 1/2 cannot be right. The real answer is 9/10.
+T What is half of 7? Is 3 more or less than that?
+P line 0 1 2 0.428571=3/7 0.9=9/10 mid=1/2
+V F(3,7)<F(1,2) and F(2,5)+F(1,2)==F(9,10)
+? Which is the best estimate for 11/12 + 7/8?
++ About 2
+- About 1 :: Each fraction alone is close to 1. There are two of them.
+- About 1/2 :: Both fractions are much more than 1/2.
+- About 18 :: This adds the tops, 11 + 7. The fractions are each less than 1.
+= 11/12 is close to 1 and 7/8 is close to 1. 1 + 1 = 2.
+1 11/12 is only 1/12 less than 1. | 7/8 is only 1/8 less than 1. | So the sum is a little less than 2.
+T Is each fraction closest to 0, to 1/2 or to 1?
+P frac 11/12 ; 7/8
+V F(17,10)<F(11,12)+F(7,8)<2
+
+# Will the product grow or shrink?
+S 5.NF.5a, 5.NF.5b
+O Tell if a product will be bigger or smaller than the number you started with.
+B Multiplying does not always make a number bigger. Multiply by a number more than 1 and it grows. Multiply by a fraction less than 1 and it shrinks. Multiply by exactly 1 and it stays the same.
+B Fractions like 3/3 and 8/8 equal 1. That is why multiplying the top and bottom of a fraction by the same number does not change its size.
+X Compare 12 × 3/4 with 12. 3/4 is less than 1, so the product is less than 12. Check: 12 × 3/4 = 9.
+A Write 20 on a card. Make six cards with numbers such as 1/2, 5/4, 6/6 and 1 1/10. Sort them: which make 20 grow, shrink or stay the same?
+? Without multiplying, which product is less than 45?
++ 45 × 7/8
+- 45 × 8/7 :: 8/7 is more than 1, so the product is more than 45.
+- 45 × 1 1/9 :: 1 1/9 is more than 1, so the product is more than 45.
+- 45 × 6/6 :: 6/6 equals 1, so the product is exactly 45.
+= 7/8 is less than 1, so 45 shrinks.
+1 Compare each multiplier with 1. | 7/8 is less than 1. 8/7 and 1 1/9 are more. 6/6 is equal. | Only 7/8 makes 45 smaller.
+T You only need to ask one thing: is the second number more than 1, less than 1 or equal to 1?
+P line 0 2 4 0.875=7/8 1.142857=8/7 mid=1
+V F(7,8)*45<45 and F(8,7)*45>45 and F(10,9)*45>45
+? A photo is 6 inches wide. It is made 5/3 times as wide. What happens?
++ It gets wider, because 5/3 is more than 1.
+- It gets narrower, because 5/3 is a fraction. :: Some fractions are more than 1. 5/3 = 1 2/3.
+- It stays the same, because 5/3 has two numbers. :: Only multiplying by 1 keeps the size.
+- It gets 5 inches wider, because the top is 5. :: The new width is 10 inches, which is 4 inches more.
+= 5/3 = 1 2/3, which is more than 1. 6 × 5/3 = 10 inches.
+1 Compare 5/3 with 1: 3/3 is 1, so 5/3 is more. | Multiplying by more than 1 makes a number grow. | Check: 6 × 5/3 = 30/3 = 10 inches.
+T How many thirds make 1 whole? Does 5/3 have more than that?
+P bars before=6 after=10 unit=in
+V 6*F(5,3)==10
+? Why does 2/3 equal 8/12?
++ 2/3 was multiplied by 4/4, which is 1.
+- 2/3 was multiplied by 4, which is a whole. :: 2/3 × 4 = 8/3. Only the top would change.
+- 6 was added to the top and 9 to the bottom. :: Adding like this does not usually keep a fraction equal.
+- 12 is bigger than 3, so they must be equal. :: A bigger bottom number does not make two fractions equal.
+= 2/3 × 4/4 = 8/12. Multiplying by 4/4 is multiplying by 1.
+1 Multiply the top by 4: 2 × 4 = 8. | Multiply the bottom by 4: 3 × 4 = 12. | 4/4 = 1, so the size did not change.
+T What is 4/4 worth?
+P frac 2/3 ; 8/12
+V F(2,3)==F(8,12)
+? Which is 3 times as large as 1/4 × 20?
++ 3 × (1/4 × 20)
+- 3 + (1/4 × 20) :: This is 3 more, not 3 times as large.
+- (1/4 × 20) ÷ 3 :: This is 3 times smaller.
+- 1/4 × (20 + 3) :: This adds 3 to the 20 first. It is not 3 times as large.
+= 3 times as large means multiply the whole amount by 3.
+1 Think of 1/4 × 20 as one amount. | 3 times as large means 3 of that amount. | So write 3 × (1/4 × 20). It is 3 × 5 = 15.
+T Cover the part in parentheses and call it one box. How do you write 3 boxes?
+P bars one+box=5 three+boxes=15
+V 3*(F(1,4)*20)==15
+
+# Multiply fractions in real problems
+S 5.NF.4b, 5.NF.6
+O Solve real problems and find areas with fractions and mixed numbers.
+B The word of often means multiply. Half of 3/4 cup is 1/2 × 3/4 = 3/8 cup.
+B The area of a rectangle is length × width, even when the sides are fractions. Change a mixed number to a fraction first: 1 1/2 = 3/2.
+X A garden is 2 1/2 yards by 3/4 yard. 2 1/2 = 5/2. 5/2 × 3/4 = 15/8 = 1 7/8 square yards.
+A Measure a small rectangle, such as a phone or card, to the nearest 1/4 inch. Find its area by multiplying the two fractions.
+? A tile is 2/3 foot long and 1/2 foot wide. What is its area?
++ 1/3 square foot
+- 1 1/6 square feet :: This adds the sides. Area multiplies them.
+- 3/5 square foot :: This adds the tops and adds the bottoms.
+- 1/6 square foot :: The tops multiply to 2, not 1. 2/6 = 1/3.
+= 2/3 × 1/2 = 2/6 = 1/3 square foot.
+1 Area = length × width. | Multiply tops: 2 × 1 = 2. Multiply bottoms: 3 × 2 = 6. | 2/6 = 1/3 square foot.
+T Draw a square. Shade 2 of 3 columns, then keep only half of the height.
+P area 2 3 1 2
+V F(2,3)*F(1,2)==F(1,3)
+? Zoe has 3/4 of a pie left. She eats 1/3 of what is left. How much of the whole pie does she eat?
++ 1/4 of the pie
+- 5/12 of the pie :: This subtracts 1/3 from 3/4. She ate 1/3 of the part left.
+- 1 1/12 of the pie :: This adds. She cannot eat more than was left.
+- 1/3 of the pie :: This is 1/3 of a whole pie. Only 3/4 was left.
+= 1/3 of 3/4 is 1/3 × 3/4 = 3/12 = 1/4.
+1 Of what is left means multiply. | 1/3 × 3/4 = 3/12. | 3/12 = 1/4 of the pie.
+T 3/4 is three pieces of 1/4 each. What is one third of three pieces?
+P frac 3/4=left ; 1/4=eaten
+V F(1,3)*F(3,4)==F(1,4)
+? A recipe uses 2 1/4 cups of flour. How much flour is needed for 1/2 of the recipe?
++ 1 1/8 cups
+- 1 1/4 cups :: This cuts the 2 in half but not the 1/4.
+- 4 1/2 cups :: This doubles the recipe.
+- 1 3/4 cups :: This subtracts 1/2 cup. Half of the recipe means multiply by 1/2.
+= 2 1/4 = 9/4. 1/2 × 9/4 = 9/8 = 1 1/8 cups.
+1 Change 2 1/4 to 9/4. | Multiply: 1/2 × 9/4 = 9/8. | 8/8 is 1 cup, so 9/8 = 1 1/8 cups.
+T Half of 2 is easy. Now what is half of 1/4?
+P frac 4/4 ; 4/4 ; 1/4
+V F(1,2)*(2+F(1,4))==1+F(1,8)
+? A poster is 1 1/2 feet by 2 feet. What is its area?
++ 3 square feet
+- 3 1/2 square feet :: This adds 1 1/2 and 2.
+- 2 1/2 square feet :: This finds 1 × 2 and then adds 1/2. The 1/2 must also be multiplied by 2.
+- 7 square feet :: This is the distance around the poster, and that is in feet.
+= 1 1/2 × 2 = 3/2 × 2 = 3 square feet.
+1 Change 1 1/2 to 3/2. | 3/2 × 2 = 6/2. | 6/2 = 3 square feet.
+T Split the poster into a 1 by 2 part and a 1/2 by 2 part. Find both areas.
+P bars 1×2+part=2 1/2×2+part=1 unit=sq+ft
+V (1+F(1,2))*2==3
+
+# Divide in fraction stories
+S 5.NF.7c
+O Solve stories that divide a unit fraction or divide by one.
+B A unit fraction has 1 on top, such as 1/4. There are two kinds of stories. In one, a small piece is shared, so shares get smaller. In the other, you count how many pieces fit, so the answer is bigger.
+B 1/3 ÷ 2 means split one third into 2 equal parts. Each part is 1/6. 2 ÷ 1/3 means how many thirds fit in 2. The answer is 6.
+X How many 1/4-cup scoops fill a 3-cup jar? Each cup holds 4 scoops, so 3 ÷ 1/4 = 3 × 4 = 12 scoops.
+A Use a measuring cup and water. Predict how many 1/3-cup scoops fill 2 cups. Then try it.
+? A ribbon is 4 feet long. How many pieces 1/2 foot long can you cut from it?
++ 8 pieces
+- 2 pieces :: This is half of 4. Each foot makes 2 pieces, so there are more than 4.
+- 4 1/2 pieces :: This adds 4 and 1/2.
+- 6 pieces :: 6 pieces use only 3 feet of ribbon.
+= Each foot makes 2 pieces. 4 ÷ 1/2 = 4 × 2 = 8.
+1 The question asks how many halves fit in 4. | 1 foot holds 2 halves. | 4 feet hold 4 × 2 = 8 halves.
+T Draw 4 feet and cut each foot in half. Count the pieces.
+P parts 8 4+feet 8+pieces+of+1/2+foot
+V 4/F(1,2)==8
+? 3 friends share 1/2 of a pan of cornbread equally. How much of the pan does each get?
++ 1/6 of the pan
+- 1 1/2 of the pan :: This multiplies 3 × 1/2. A share cannot be more than the half they started with.
+- 1/5 of the pan :: This adds 2 + 3 on the bottom. Multiply instead.
+- 1/3 of the pan :: This shares a whole pan, but there is only half.
+= 1/2 ÷ 3 = 1/6.
+1 Start with 1/2 of the pan. | Split it into 3 equal parts. A whole pan would have 6 parts that size. | So each share is 1/6 of the pan.
+T If you cut the other half the same way, how many equal parts would the whole pan have?
+P frac 3/6=half ; 1/6=one share
+V F(1,2)/3==F(1,6)
+? Which story matches 6 ÷ 1/3?
++ How many 1/3-mile laps are in 6 miles?
+- What is 1/3 of a 6-mile walk? :: This is 6 × 1/3, which is 2.
+- 6 people share 1/3 of a cake. How much each? :: This is 1/3 ÷ 6.
+- You ran 6 miles and then 1/3 mile. How far? :: This is 6 + 1/3.
+= 6 ÷ 1/3 asks how many thirds fit in 6. The answer is 18.
+1 Divide by 1/3 means count how many thirds. | The laps are 1/3 mile each and the total is 6 miles. | 6 × 3 = 18 laps.
+T Say it in words: how many 1/3s are in 6?
+P flow 6 miles > cut each mile into 3 > 18 laps
+V 6/F(1,3)==18
+? A 1/4-pound bag of seeds is split equally into 5 packets. How much is in each packet?
++ 1/20 pound
+- 20 pounds :: This is 5 ÷ 1/4. A packet cannot weigh more than the bag.
+- 1/9 pound :: This adds 4 + 5 on the bottom. Multiply instead.
+- 5/4 pounds :: This multiplies 1/4 by 5. Splitting makes smaller amounts.
+= 1/4 ÷ 5 = 1/20 pound.
+1 Split 1/4 into 5 equal parts. | A whole pound has 4 fourths, so it has 4 × 5 = 20 of these parts. | Each packet is 1/20 pound.
+T Should each packet be more or less than 1/4 pound?
+P frac 5/20=1/4 ; 1/20=one packet
+V F(1,4)/5==F(1,20)
+
+@ grade5-measurement-volume | Grade 5 Math: Measurement and Volume | Mathematics | Change measurement units, read line plots with fractions, and find how much space a box holds. | Multiply and divide whole numbers; add fractions
+
+# Change measurement units
+S 5.MD.1
+O Change units in the same system and use them in problems with more than one step.
+B To change a big unit to a smaller one, multiply. You need more of the small ones. To change a small unit to a bigger one, divide.
+B Useful facts: 1 foot = 12 inches. 1 yard = 3 feet. 1 pound = 16 ounces. 1 gallon = 4 quarts. 1 quart = 2 pints. 1 pint = 2 cups. 1 meter = 100 centimeters. 1 kilometer = 1,000 meters. 1 kilogram = 1,000 grams. 1 liter = 1,000 milliliters.
+X How many inches are in 2 1/2 feet? Inches are smaller than feet, so multiply: 2 1/2 × 12 = 30 inches.
+A Measure your height in feet and inches. Change it all to inches. Then measure in centimeters and change that to meters.
+? How many centimeters are in 3.4 meters?
++ 340 centimeters
+- 34 centimeters :: This multiplies by 10. 1 meter is 100 centimeters.
+- 0.034 centimeters :: This divides by 100. Centimeters are smaller, so there are more of them.
+- 3,400 centimeters :: This multiplies by 1,000, which would give millimeters.
+= 3.4 × 100 = 340.
+1 1 meter = 100 centimeters. | Changing to a smaller unit means multiply. | 3.4 × 100 = 340 centimeters.
+T Will you need more centimeters than meters, or fewer?
+P flow 3.4 meters > × 100 > 340 centimeters
+V 340==F(34,10)*100
+? A pitcher holds 2 quarts. How many 1-cup glasses can it fill?
++ 8 glasses
+- 4 glasses :: 2 quarts is 4 pints. Each pint is 2 cups, so keep going.
+- 2 glasses :: This treats a quart and a cup as the same size.
+- 16 glasses :: This is how many cups are in 1 gallon, or 4 quarts.
+= 2 quarts = 4 pints = 8 cups.
+1 1 quart = 2 pints, so 2 quarts = 4 pints. | 1 pint = 2 cups. | 4 × 2 = 8 cups, so 8 glasses.
+T Go one step at a time: quarts to pints, then pints to cups.
+P flow 2 quarts > 4 pints > 8 cups
+V 2*2*2==8
+? A rope is 5 yards long. Ben cuts off 4 feet. How many feet are left?
++ 11 feet
+- 1 foot :: This subtracts 4 from 5 without changing yards to feet.
+- 15 feet :: This is the whole rope in feet before the cut.
+- 56 feet :: This changes 5 yards to 60 inches by mistake and subtracts 4.
+= 5 yards = 15 feet. 15 − 4 = 11 feet.
+1 1 yard = 3 feet. | 5 × 3 = 15 feet. | 15 − 4 = 11 feet left.
+T Both lengths must be in the same unit before you subtract.
+P bars rope=15 cut=4 left=11 unit=ft
+V 5*3-4==11
+? A bag of rice weighs 2 pounds. Mom uses 20 ounces. How many ounces are left?
++ 12 ounces
+- 18 ounces :: This takes 2 from 20. Change pounds to ounces first.
+- 4 ounces :: This uses 24 ounces for 2 pounds. It is 32.
+- 32 ounces :: This is the whole bag before any was used.
+= 2 pounds = 32 ounces. 32 − 20 = 12 ounces.
+1 1 pound = 16 ounces. | 2 × 16 = 32 ounces. | 32 − 20 = 12 ounces left.
+T How many ounces are in 1 pound? Double it.
+P bars bag=32 used=20 left=12 unit=oz
+V 2*16-20==12
+
+# Line plots with fractions
+S 5.MD.2
+O Read a line plot with fractions and use it to solve problems.
+B A line plot is a number line with a mark above it for each piece of data. Three marks above 1/4 mean three things measured 1/4.
+B To find a total, multiply each value by its number of marks, then add. To share evenly, divide the total by how many there are.
+X A plot shows 2 ribbons at 1/4 foot and 1 ribbon at 1/2 foot. Total: 1/4 + 1/4 + 1/2 = 1 foot.
+A Measure 8 pencils or crayons to the nearest 1/4 inch. Make a line plot. What is the difference between the longest and the shortest?
+R Seeds grew for a week. Their heights, in inches: 1/4 inch: 2 plants. 1/2 inch: 4 plants. 3/4 inch: 1 plant. 1 inch: 1 plant.
+P plot 0.25*2 0.5*4 0.75*1 1*1
+? How many plants were measured in all?
++ 8 plants
+- 4 plants :: This counts the four heights, not the marks above them.
+- 2 1/2 plants :: This adds the heights 1/4, 1/2, 3/4 and 1.
+- 6 plants :: This counts only the first two groups, 2 + 4.
+= 2 + 4 + 1 + 1 = 8.
+1 Each mark is one plant. | Count the marks above each height: 2, 4, 1 and 1. | Add: 2 + 4 + 1 + 1 = 8.
+T Point to every mark once and count out loud.
+P plot 0.25*2 0.5*4 0.75*1 1*1
+V 2+4+1+1==8
+? What is the total height of the four plants that are 1/2 inch tall?
++ 2 inches
+- 1/2 inch :: This is the height of just one of them.
+- 4 1/2 inches :: This adds 4 and 1/2. Multiply instead.
+- 4 inches :: This is the number of plants, not their height.
+= 4 × 1/2 = 2 inches.
+1 There are 4 marks above 1/2. | Each one is 1/2 inch. | 4 × 1/2 = 4/2 = 2 inches.
+T Add 1/2 four times. What do you get?
+P frac 1/2 ; 1/2 ; 1/2 ; 1/2
+V 4*F(1,2)==2
+? How much taller is the tallest plant than the shortest?
++ 3/4 inch
+- 1/4 inch :: This is the height of the shortest plant.
+- 1/2 inch :: This is the difference between 1 inch and 1/2 inch, but the shortest is 1/4 inch.
+- 1 1/4 inches :: This adds the two heights. How much taller means subtract.
+= 1 − 1/4 = 3/4 inch.
+1 The tallest is 1 inch. | The shortest is 1/4 inch. | 1 − 1/4 = 3/4 inch.
+T Find the mark farthest right and the one farthest left.
+P line 0 1 4 0.25=shortest 1=tallest
+V 1-F(1,4)==F(3,4)
+? The total height of all 8 plants is 4 1/4 inches. If all 8 were the same height, how tall would each be?
++ 17/32 inch
+- 4 1/4 inches :: This is the total for all 8 plants, not the height of one.
+- 34 inches :: This multiplies by 8. Sharing evenly means divide.
+- 17/12 inches :: This adds 4 + 8 on the bottom. Multiply the bottom by 8 instead.
+= 4 1/4 = 17/4. 17/4 ÷ 8 = 17/32 inch.
+1 Check the total: 2 × 1/4 + 4 × 1/2 + 3/4 + 1 = 4 1/4. | Change 4 1/4 to 17/4. | Divide by 8: 17/4 ÷ 8 = 17/32 inch, a little more than 1/2.
+T Is a fair share of about 4 inches among 8 plants close to 1/2 inch?
+P flow total 4 1/4 in > ÷ 8 plants > 17/32 in each
+V 2*F(1,4)+4*F(1,2)+F(3,4)+1==F(17,4) and F(17,4)/8==F(17,32)
+
+# What volume means
+S 5.MD.3a, 5.MD.3b, 5.MD.4, 5.MD.5a
+O Find volume by counting unit cubes in layers.
+B Volume is how much space a solid shape takes up. A cube with every side 1 unit long is a unit cube. It takes up 1 cubic unit.
+B Fill a box with unit cubes, leaving no gaps and no overlaps. The number of cubes is the volume. You do not need to count one at a time. Count one layer, then multiply by the number of layers.
+X A box holds 4 cubes along the front, 2 cubes back and 3 layers. One layer has 4 × 2 = 8 cubes. Three layers have 8 × 3 = 24 cubes. The volume is 24 cubic units.
+A Build a box shape from sugar cubes, blocks or dice. Count one layer. Predict the total, then count them all to check.
+? What does a volume of 12 cubic inches tell you?
++ 12 one-inch cubes fill the shape.
+- The shape is 12 inches long. :: Length is measured in inches, not cubic inches.
+- 12 one-inch squares cover it. :: Covering a surface is area, in square inches.
+- The shape weighs 12 ounces. :: Volume is about space, not weight.
+= Each unit cube takes up 1 cubic inch, so 12 of them fill the shape.
+1 A cubic inch is a cube 1 inch on every side. | 12 cubic inches means 12 of those cubes. | They fill the shape with no gaps and no overlaps.
+T Cubic is like cube. What are we counting?
+P cubes 3 2 2
+V 3*2*2==12
+? A box is 5 cubes long, 2 cubes wide and 3 cubes tall. How many cubes are in one layer?
++ 10 cubes
+- 7 cubes :: This adds 5 and 2. A layer is 2 rows of 5.
+- 30 cubes :: This is the whole box, with all 3 layers.
+- 15 cubes :: This is the front face, 5 × 3, not a flat layer.
+= One layer is 5 × 2 = 10 cubes.
+1 A layer lies flat, like the bottom of the box. | It is 5 cubes long and 2 cubes wide. | 5 × 2 = 10 cubes.
+T Look only at the bottom of the box. How many rows? How many in each row?
+P cubes 5 2 1
+V 5*2==10
+? That same box has 3 layers of 10 cubes. What is its volume?
++ 30 cubic units
+- 13 cubic units :: This adds 10 and 3. Each layer has 10, so multiply.
+- 30 square units :: Square units measure area. Volume uses cubic units.
+- 10 cubic units :: This is only one layer.
+= 3 layers × 10 cubes = 30 cubic units.
+1 One layer has 10 cubes. | There are 3 layers. | 10 × 3 = 30 cubic units, the same as 5 × 2 × 3.
+T Stack the layers and add: 10 + 10 + 10.
+P cubes 5 2 3
+V 5*2*3==30
+? Kim packs cubes in a box but leaves gaps. She counts 20 cubes. What is true?
++ The volume is more than 20 cubic units.
+- The volume is exactly 20 cubic units. :: That works only when there are no gaps.
+- The volume is less than 20 cubic units. :: All 20 cubes fit inside, so the box holds at least that much.
+- The box has no volume because of the gaps. :: Every solid box has volume.
+= The gaps are space too, so the box holds more than 20 cubes' worth.
+1 20 cubes take up 20 cubic units. | The gaps are extra space inside the box. | So the volume is more than 20 cubic units.
+T If she filled the gaps, would she need more cubes?
+P flow 20 cubes > + gaps > more than 20 cubic units
+V True
+
+# Volume of joined boxes
+S 5.MD.5c
+O Find the volume of a shape made of two boxes.
+B Some solid shapes are made of two boxes joined together, like a step or an L shape. Cut the shape into boxes that do not overlap.
+B Find the volume of each box with length × width × height. Then add the volumes.
+X A step has a bottom box 6 by 3 by 2 feet and a top box 3 by 3 by 2 feet. 6 × 3 × 2 = 36. 3 × 3 × 2 = 18. Total: 36 + 18 = 54 cubic feet.
+A Stack two boxes from your kitchen. Measure each one in centimeters. What volume do they have together?
+? Two boxes are joined. One is 4 × 2 × 3 feet. The other is 2 × 2 × 1 feet. What is the total volume?
++ 28 cubic feet
+- 96 cubic feet :: This multiplies the two volumes. Add them.
+- 14 cubic feet :: This adds all six side lengths.
+- 24 cubic feet :: This is the first box only.
+= 24 + 4 = 28 cubic feet.
+1 First box: 4 × 2 × 3 = 24. | Second box: 2 × 2 × 1 = 4. | Add: 24 + 4 = 28 cubic feet.
+T Work out each box on its own line, then put them together.
+P cubes 4 2 3 ; 2 2 1
+V 4*2*3+2*2*1==28
+? A planter shaped like an L is two boxes: 5 × 1 × 2 feet and 3 × 1 × 2 feet. How much soil fills it?
++ 16 cubic feet
+- 60 cubic feet :: This multiplies 10 and 6. Add the two volumes.
+- 10 cubic feet :: This is only the first part of the L.
+- 14 cubic feet :: This adds all six side lengths.
+= 10 + 6 = 16 cubic feet.
+1 First part: 5 × 1 × 2 = 10. | Second part: 3 × 1 × 2 = 6. | 10 + 6 = 16 cubic feet of soil.
+T Draw a line where the two boxes meet. Label the sides of each one.
+P cubes 5 1 2 ; 3 1 2
+V 5*1*2+3*1*2==16
+? A building block shape has a volume of 40 cubic inches. One of its two boxes is 5 × 2 × 3 inches. What is the volume of the other box?
++ 10 cubic inches
+- 30 cubic inches :: This is the box you already know.
+- 70 cubic inches :: This adds. The whole is 40, so take away the known part.
+- 4 cubic inches :: This divides 40 by the 10 inches you get by adding the sides.
+= 40 − 30 = 10 cubic inches.
+1 Known box: 5 × 2 × 3 = 30. | The two boxes together make 40. | 40 − 30 = 10 cubic inches.
+T Whole minus part gives the other part.
+P bars whole=40 known=30 other=10
+V 40-5*2*3==10
+? Why must the two boxes not overlap when you add their volumes?
++ The shared space would be counted twice.
+- The boxes would weigh too much to lift. :: Weight does not matter here. We are counting space.
+- Boxes that overlap have no volume at all. :: They still take up space.
+- You can only add boxes of the same size. :: Boxes of different sizes can be added.
+= Space that belongs to both boxes would be counted one time in each.
+1 Each volume counts all the space in its box. | If the boxes share some space, both counts include it. | Then the total is too big.
+T Picture two shapes drawn on top of each other. What happens to the part in the middle?
+P flow box A counts it > box B counts it again > total too big
+V True
+
+@ grade5-expressions-graphs-shapes | Grade 5 Math: Expressions, Graphs and Shapes | Mathematics | Write expressions, graph patterns, divide decimals, and sort shapes into families. | Order of operations; plot points; multiply decimals
+
+# Write and read expressions
+S 5.OA.2
+O Turn words into an expression and tell what an expression means without solving it.
+B An expression is a number sentence without an equal sign. Use parentheses for the part that happens first. Add 8 and 7, then multiply by 2 is written 2 × (8 + 7).
+B You can compare expressions without working them out. 3 × (184 + 92) is 3 times as large as 184 + 92, whatever that sum is.
+X Subtract 4 from 10, then divide by 3. The subtraction comes first, so it goes in parentheses: (10 − 4) ÷ 3.
+A Write directions for a math trick in words, such as pick a number and double it. Trade with someone and write each other's trick as an expression.
+? Which expression means add 6 and 9, then multiply by 4?
++ 4 × (6 + 9)
+- 4 × 6 + 9 :: Without parentheses, 4 × 6 happens first.
+- 6 + 9 × 4 :: Without parentheses, 9 × 4 happens first.
+- (4 + 6) × 9 :: This adds 4 and 6. The words say add 6 and 9.
+= The adding happens first, so it goes in parentheses.
+1 Write the first step: 6 + 9. | Put it in parentheses so it happens first: (6 + 9). | Multiply that by 4: 4 × (6 + 9).
+T Which step do the words say first? Put a fence around it.
+P flow 6 + 9 > then × 4 > 4 × (6 + 9)
+V 4*(6+9)!=4*6+9 and 4*(6+9)!=6+9*4
+? Without solving, how does 5 × (320 + 47) compare with 320 + 47?
++ It is 5 times as large.
+- It is 5 more than it. :: 5 more would be written (320 + 47) + 5.
+- It is exactly the same. :: Multiplying by 5 changes the size.
+- It is 5 times smaller. :: That would be divided by 5.
+= The parentheses hold 320 + 47. Multiplying by 5 makes 5 of them.
+1 Treat 320 + 47 as one amount. | 5 × means 5 of that amount. | So it is 5 times as large.
+T Cover 320 + 47 with your hand and call it one box. What does 5 × one box mean?
+P bars one+box=1 five+boxes=5
+V 5*(320+47)==5*367
+? Which words match (24 − 6) ÷ 3?
++ Take 6 from 24, then divide by 3.
+- Take 24 from 6, then divide by 3. :: This switches the order of the subtraction.
+- Divide 6 by 3, then take it from 24. :: This does the division first.
+- Divide 24 by 3, then take away 6. :: This does the division first.
+= The parentheses say do 24 − 6 first. Then divide by 3.
+1 Look inside the parentheses: 24 − 6. | That means take 6 from 24. | Then divide the result by 3.
+T Read what is inside the parentheses first.
+P flow 24 − 6 > then ÷ 3
+V F(24-6,3)==6
+? Tickets cost $8 and snacks cost $5. Which expression gives the cost for 4 people who each get both?
++ 4 × (8 + 5)
+- 4 × 8 + 5 :: This buys 4 tickets but only 1 snack.
+- 4 + 8 + 5 :: This adds the number of people to the prices.
+- 8 + 5 × 4 :: This buys 4 snacks but only 1 ticket.
+= One person pays 8 + 5. Four people pay 4 times that.
+1 Cost for one person: 8 + 5. | There are 4 people. | 4 × (8 + 5), which is $52.
+T What does one person pay? Now do that 4 times.
+P flow one person: 8 + 5 > 4 people > 4 × (8 + 5)
+V 4*(8+5)==52
+
+# Patterns and graphs
+S 5.OA.3, 5.G.2
+O Make two number patterns, see how they relate, and graph them as points.
+B Start at 0 and use a rule to make a pattern. The rule add 2 gives 0, 2, 4, 6. The rule add 6 gives 0, 6, 12, 18. Each number in the second pattern is 3 times the matching number in the first.
+B Match the numbers to make points: (0, 0), (2, 6), (4, 12), (6, 18). On a graph, the first number tells how far right and the second tells how far up. In real problems each point tells a story.
+X A plant grows 3 inches each week. Week 0 is 0 inches, week 1 is 3, week 2 is 6. The point (2, 6) means that after 2 weeks the plant is 6 inches tall.
+A Track something for 5 days, such as pages read in total. Graph the day and the total as points. What does each point tell you?
+? Pattern A is 0, 3, 6, 9. Pattern B is 0, 6, 12, 18. How does B compare with A?
++ Each number in B is 2 times the one in A.
+- Each number in B is 3 more than the one in A. :: That is true only for the second pair, 3 and 6.
+- Each number in B is 6 more than the one in A. :: Pattern B grows by 6 each step, but 6 − 3 is only 3.
+- Each number in B is half of the one in A. :: It is the other way around. A is half of B.
+= 3 × 2 = 6, 6 × 2 = 12 and 9 × 2 = 18.
+1 Line up the pairs: 3 and 6, 6 and 12, 9 and 18. | Ask what turns the first into the second. | Each time it is × 2.
+T Test your idea on every pair, not just the first one.
+P pts 0,0 3,6 6,12 9,18
+V all(b==2*a for a,b in [(0,0),(3,6),(6,12),(9,18)])
+? Pattern A starts at 0 and adds 1. Pattern B starts at 0 and adds 4. Which point is on the graph of A and B?
++ (3, 12)
+- (12, 3) :: This switches the numbers. The A number comes first.
+- (3, 7) :: This adds 4 to 3 once. After 3 steps, B is 4 + 4 + 4.
+- (4, 12) :: When A is 4, B is 16.
+= After 3 steps A is 3 and B is 12, so the point is (3, 12).
+1 Pattern A: 0, 1, 2, 3. | Pattern B: 0, 4, 8, 12. | The fourth pair is 3 and 12, so the point is (3, 12).
+T Write both patterns in a table, one under the other.
+P pts 0,0 1,4 2,8 3,12
+V 3*4==12
+? A graph shows hours worked across the bottom and dollars earned up the side. What does the point (4, 36) mean?
++ 4 hours of work earned $36.
+- 36 hours of work earned $4. :: This switches the numbers. Hours come first.
+- Each hour of work earns $36. :: $36 is the total for 4 hours.
+- After $4, work stops at 36 hours. :: The point pairs one time with one amount of money.
+= The first number is hours and the second is dollars.
+1 The bottom of the graph is hours, so 4 is hours. | The side is dollars, so 36 is dollars. | 4 hours earned $36. That is $9 an hour.
+T Read the label on the bottom first, then the label on the side.
+P pts 0,0 1,9 2,18 3,27 4,36
+V 36==4*9
+? A point sits right on the bottom axis, 5 units from 0. What are its numbers?
++ (5, 0)
+- (0, 5) :: This point is on the side axis, 5 units up.
+- (5, 5) :: This point is 5 to the right and also 5 up.
+- (0, 0) :: This is the corner where the axes meet.
+= It is 5 to the right and 0 up, so it is (5, 0).
+1 The first number is how far right: 5. | The point has not gone up at all: 0. | So it is (5, 0).
+T Start at the corner and walk along the bottom. Did you go up?
+P pts 5,0
+V True
+
+# Divide decimals
+S 5.NBT.7
+O Divide decimals to hundredths and check the answer.
+B Dividing a decimal by a whole number works like sharing. 8.4 ÷ 4 is 84 tenths shared by 4, which is 21 tenths, or 2.1.
+B To divide by a decimal, multiply both numbers by 10 or 100 until you divide by a whole number. 1.2 ÷ 0.3 is the same as 12 ÷ 3. The answer does not change, because both numbers grew the same way.
+X 4.5 ÷ 0.09: multiply both by 100 to get 450 ÷ 9 = 50. Check: 50 × 0.09 = 4.5.
+A Look at a price for a pack, such as 6 juice boxes for $3.30. Find the price for one. Check by multiplying.
+? 9.6 ÷ 3 = ?
++ 3.2
+- 0.32 :: This is 10 times too small. 3 × 0.32 is only 0.96.
+- 32 :: This drops the decimal point. 3 × 32 = 96.
+- 6.6 :: This subtracts 3 instead of dividing.
+= 96 tenths ÷ 3 = 32 tenths = 3.2.
+1 9.6 is 96 tenths. | 96 ÷ 3 = 32, so the answer is 32 tenths. | 32 tenths is 3.2. Check: 3 × 3.2 = 9.6.
+T Estimate first: 9 ÷ 3 is 3, so the answer should be close to 3.
+P bars total=9.6 one+share=3.2
+V F(96,10)/3==F(32,10)
+? 2.4 ÷ 0.4 = ?
++ 6
+- 0.6 :: This is 10 times too small. 0.6 × 0.4 is only 0.24.
+- 0.06 :: This is 100 times too small.
+- 60 :: This is 10 times too big. 60 × 0.4 = 24.
+= Multiply both by 10: 24 ÷ 4 = 6.
+1 Ask how many 4 tenths fit in 24 tenths. | 24 ÷ 4 = 6. | Check: 6 × 0.4 = 2.4.
+T How many jumps of 0.4 does it take to get to 2.4?
+P line 0 2.4 6 0.4=1st+jump 2.4=6th+jump
+V F(24,10)/F(4,10)==6
+? 5 notebooks cost $7.25 in all. Each costs the same. How much is one notebook?
++ $1.45
+- $1.25 :: 5 × $1.25 is only $6.25.
+- $14.50 :: This is the cost of 10 notebooks.
+- $36.25 :: This multiplies by 5. One costs less than all five.
+= $7.25 ÷ 5 = $1.45.
+1 7.25 is 725 hundredths. | 725 ÷ 5 = 145 hundredths. | 145 hundredths is 1.45, so one costs $1.45.
+T $5 would be $1 each. There is $2.25 more to share.
+P bars all+5=7.25 one=1.45 unit=dollars
+V F(725,100)/5==F(145,100)
+? Which has the same answer as 6.3 ÷ 0.07?
++ 630 ÷ 7
+- 63 ÷ 7 :: 6.3 was multiplied by 10 but 0.07 by 100. Do the same to both.
+- 6.3 ÷ 7 :: Only the second number was changed.
+- 630 ÷ 70 :: 6.3 was multiplied by 100 but 0.07 by 1,000.
+= Multiply both numbers by 100: 630 ÷ 7 = 90.
+1 0.07 becomes 7 when multiplied by 100. | Do the same to 6.3: 630. | 630 ÷ 7 = 90. Check: 90 × 0.07 = 6.3.
+T Whatever you do to one number, do to the other.
+P flow 6.3 ÷ 0.07 > × 100 to both > 630 ÷ 7 = 90
+V F(63,10)/F(7,100)==F(630,7)==90 and F(63,7)!=90 and F(630,70)!=90
+
+# Shape families
+S 5.G.3, 5.G.4
+O Sort flat shapes into families and use what is true for the whole family.
+B A quadrilateral has 4 sides. A parallelogram is a quadrilateral with 2 pairs of parallel sides. A rectangle is a parallelogram with 4 right angles. A rhombus is a parallelogram with 4 equal sides. A square is both a rectangle and a rhombus.
+B What is true for a family is true for everyone in it. All parallelograms have opposite sides that are equal. A square is a parallelogram, so its opposite sides are equal too. It does not work backward: not every rectangle is a square.
+X Is a square a rectangle? A rectangle needs 4 right angles and 2 pairs of parallel sides. A square has both. So yes, a square is a special rectangle.
+A Cut out paper shapes: a square, a rectangle, a rhombus, a parallelogram and a trapezoid. Make a family tree on the floor. Explain where each one goes.
+? All rectangles have 4 right angles. What does that tell you about squares?
++ Squares have 4 right angles, because they are rectangles.
+- Squares have no right angles, because they are not rectangles. :: A square is a rectangle with 4 equal sides.
+- Squares may have right angles, but we cannot be sure. :: Every rectangle has them, and every square is a rectangle.
+- Rectangles are all squares, because they have right angles. :: This goes backward. Many rectangles have two long sides.
+= A square is in the rectangle family, so it has everything all rectangles have.
+1 Is a square a rectangle? Yes. | All rectangles have 4 right angles. | So all squares have 4 right angles.
+T Think of a family rule. Does it cover every member?
+P polys square rectangle
+? Which shape is always both a rectangle and a rhombus?
++ A square
+- A trapezoid :: It does not have to have right angles or equal sides.
+- A parallelogram :: It may have no right angles and no equal sides next to each other.
+- A triangle :: It has only 3 sides.
+= A square has 4 right angles, like a rectangle, and 4 equal sides, like a rhombus.
+1 A rectangle needs 4 right angles. | A rhombus needs 4 equal sides. | Only a square always has both.
+T Which shape has square corners and all sides the same?
+P polys rectangle rhombus square
+? Which sentence is true?
++ Every rhombus is a parallelogram.
+- Every parallelogram is a rhombus. :: A parallelogram may have two long sides and two short sides.
+- Every rectangle is a square. :: A rectangle may have two long sides and two short sides.
+- Every quadrilateral is a rectangle. :: A quadrilateral only needs 4 sides, not right angles.
+= A rhombus has 2 pairs of parallel sides, so it is always a parallelogram.
+1 Check the rhombus: 4 equal sides and 2 pairs of parallel sides. | A parallelogram needs 2 pairs of parallel sides. | So a rhombus always fits.
+T Try to draw one that breaks the rule. If you can, the sentence is false.
+P polys parallelogram rhombus
+? Put these in order from the biggest family to the smallest.
++ Quadrilateral, parallelogram, rectangle, square
+- Square, rectangle, parallelogram, quadrilateral :: This goes from the smallest family to the biggest.
+- Parallelogram, quadrilateral, square, rectangle :: Quadrilateral is bigger than parallelogram.
+- Rectangle, square, parallelogram, quadrilateral :: Every rectangle is a parallelogram, so rectangle comes later.
+= Each family fits inside the one before it.
+1 Quadrilateral only needs 4 sides, so it is the biggest family. | Parallelogram adds parallel sides. Rectangle adds right angles. | Square adds equal sides, so it is the smallest.
+T The more rules a family has, the fewer shapes belong to it.
+P flow quadrilateral > parallelogram > rectangle > square
