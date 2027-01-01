@@ -9,7 +9,7 @@
   world.innerHTML=ids.slice(-2).concat(ids,ids.slice(0,4)).map(tile).join('');
   $('.far').innerHTML='<svg viewBox="0 0 4200 500" aria-hidden="true">'+Array.from({length:9},function(_,i){var x=i*520-200;return p('M'+x+' 500V420Q'+(x+190)+' '+(210-(i%3)*34)+' '+(x+420)+' 420V500z','#a63f58')+p('M'+(x+220)+' 500V430Q'+(x+420)+' '+(286+(i%2)*26)+' '+(x+660)+' 430V500z','#8a2f49')}).join('')+'</svg>';
   $('.busbox').innerHTML='<svg viewBox="20 20 610 180" aria-hidden="true">'+BUS.replace('scale(.47)','scale(1)')+'</svg>';
-  document.querySelectorAll('.stops .pic').forEach(function(a){a.innerHTML='<svg viewBox="108 50 580 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">'+ground+ART[a.dataset.k]()+'</svg>'});
+  document.querySelectorAll('.stops .pic,.news .pic').forEach(function(a){a.innerHTML='<svg viewBox="108 50 580 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true">'+ground+ART[a.dataset.k]()+'</svg>'});
   var led=$('#led'),line=$('#now'),pause=$('#pause'),say=$('#say'),audio=null,cur=-1,w=function(){return scene.offsetHeight*1.6};
   /* Position is counted in stops, so a turned phone or a new text size never loses its place. */
   var pos=0,last=0,run=false,held=false,talking=false,seen=true,wait=0;

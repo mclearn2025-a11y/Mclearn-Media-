@@ -445,8 +445,8 @@ def build(out_path):
 <a class="skip" href="#top">Skip to content</a>
 <header class="bar"><div class="wrap">
   <a class="logo" href="./welcome.html">{logo}<span><b>McLearn Media</b><small>Learning Headquarters</small></span></a>
-  <nav aria-label="On this page"><a href="#schools">Schools</a><a href="#made">Music, books and games</a><a href="#courses">Courses</a><a href="#value">What it costs</a></nav>
-  <div class="act"><a class="signin" href="./#account">Sign in</a></div>
+  <nav aria-label="On this page"><a href="#schools">Ten schools</a><a href="./#schools/wellness">Wellness and autism</a><a href="#made">Music, books and games</a><a href="#value">What it costs</a></nav>
+  <div class="act"><a class="signin" href="./#account">Sign in</a><a class="btn primary" href="./tour.html">Take the tour</a></div>
 </div></header>
 <main id="top">
 <section class="hero" aria-labelledby="h1"><div class="wrap">
@@ -458,6 +458,15 @@ def build(out_path):
   <div class="scene" role="img" aria-label="A drawing of the McLearn campus at sunrise. The McLearn Media tour bus drives past ten school buildings."><div class="sun"></div><div class="far"></div><div class="world"></div><div class="busbox"></div></div>
 </section>
 <div class="plate"><div class="wrap"><p id="now"><b>Welcome to campus.</b><br>Ten schools are just down the road.</p><button class="say" id="say" type="button">Hear the welcome</button><button id="pause" type="button">Stop the bus</button></div></div>
+
+<section class="s fresh" aria-labelledby="nh"><div class="wrap">
+  <div class="head"><h2 id="nh">What's new on campus</h2></div>
+  <ul class="news">
+    <li><div class="pic" data-k="intro" aria-hidden="true"></div><h3><a href="./tour.html">The ten-school bus tour</a></h3><p>A guide talks you through every school and course, with the words on the screen. About nine minutes.</p></li>
+    <li><div class="pic" data-k="wellness" aria-hidden="true"></div><h3><a href="./#schools/wellness">Mental health, autism and recovery</a></h3><p>How to cope, get help and help someone you love, including a class on living with both a mental illness and a substance problem. This is a preview: licensed professionals haven't reviewed it yet. It is education, not medical care.</p></li>
+    <li><div class="pic" data-k="family" aria-hidden="true"></div><h3><a href="./#schoolday">School days, K to 12</a></h3><p>A full school day for every grade, a study hall, and <a href="./electives.html">45 electives</a>. Grade 5 has its own <a href="./grade5.html">practice and tests</a>.</p></li>
+  </ul>
+</div></section>
 
 <section class="s" aria-labelledby="dh"><div class="wrap">
   <div class="head"><h2 id="dh">What did you come to do?</h2></div>
@@ -501,6 +510,8 @@ def build(out_path):
   <p class="fine">McLearn exam courses are independent study materials, not affiliated with or endorsed by ETS, Pearson, ACT or College Board, and they are not a replacement for an official test. Praxis is a registered trademark of ETS, ACT of ACT Education Corp. and SAT of College Board.</p>
 </div></section>
 
+<section class="trust" aria-label="Good to know"><div class="wrap"><p><b>Free, with no account needed.</b> Your progress stays on your own device unless you choose to sign in.</p><p><b>Made in Brandon, Mississippi.</b> An independent company with its own songs, books and classes.</p><p><b>Study here, get certified there.</b> McLearn is not an accredited school. Licenses, certificates and college credit come from the official organizations.</p></div></section>
+
 <section class="final" aria-labelledby="fh"><div class="wrap">
   <h2 id="fh">There's a seat on the bus for you.</h2>
   <p>Tell us your goal, and we'll show you where to begin.</p>
@@ -510,7 +521,7 @@ def build(out_path):
 <footer><div class="wrap">
   <div><b>McLearn Media</b><p>Learning Headquarters · Brandon, Mississippi<br><a href="tel:+16018089559">601-808-9559</a><br><a href="mailto:mclearn2025@gmail.com">mclearn2025@gmail.com</a></p></div>
   <div><b>Learn</b><ul><li><a href="./tour.html">Animated campus tour</a></li><li><a href="./#schoolday">K-12 School Day</a></li><li><a href="./academy.html">Academic Learning Studio</a></li><li><a href="./ged-prep.html">GED starter</a></li><li><a href="./licensing-prep.html">Licensing guide</a></li><li><a href="./#schools">Schools</a></li><li><a href="./#enroll">Start here</a></li><li><a href="./#studyhelp">Study help</a></li><li><a href="./#account">Sign in</a></li></ul></div>
-  <div><b>McLearn Media</b><ul><li><a href="/">McLearn Media Central</a></li><li><a href="/listen">Listen</a></li><li><a href="/privacy">Privacy and terms</a></li></ul></div>
+  <div><b>McLearn Media</b><ul><li><a href="/">McLearn Media Central</a></li><li><a href="/listen">Listen</a></li><li><a href="./#request">Request a class or group</a></li><li><a href="./trades-tour.html">Skilled trades tour</a></li><li><a href="/privacy">Privacy and terms</a></li></ul></div>
   <p class="legal">© McLearn Media LLC. McLearn is an independent learning platform. It is not an accredited school or college and does not award academic credit or licenses. Exam courses are independent study materials, not affiliated with or endorsed by the testing companies; all trademarks belong to their owners. Course Completion Records show work completed in McLearn only.</p>
 </div></footer>
 <script type="application/json" id="samples">{json.dumps(samples, ensure_ascii=False).replace('</', '<\\/')}</script>
