@@ -1316,7 +1316,7 @@ People trust leaders whose actions match their stated standards.`,
     title:"Black History: Before Adam, Beyond the Chains",
     description:"Worldwide Black history from the first humans to today: ancient kingdoms, the Bible, Black people in North America before 1619, the slave trade and its laws, Haiti and Ethiopia, the first Black presidents, freedom movements in every region and around the world, COVID-19, how we honor the dead, and a timeline of every century. Choose your own state or country to see its history. Big claims are labeled by how well they are proven. Built from the book by Michael Shun McLaurin.",
     level:"High school",
-    duration:42,
+    duration:43,
     lessons:[
       {
         title:"Africa, the cradle of humanity",

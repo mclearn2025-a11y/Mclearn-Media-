@@ -12,64 +12,112 @@ const BH_EV = {
 40:[['doc', 'Juan Garrido, a free African, was in Florida in 1513.'], ['doc', 'Enslaved Africans rebelled at San Miguel de Gualdape in 1526.'], ['spec', 'Africans lived in North America before Columbus or Leif Erikson.']], 41:[['myth', 'John Hanson, the "Continental president," was Black.'], ['doc', 'Vicente Guerrero was president of Mexico in 1829.'], ['doc', 'Barack Obama was the first Black president of the United States.'], ['spec', 'Earlier U.S. presidents hid Black ancestors.']],
 42:[['myth', 'The Willie Lynch letter was written in 1712.'], ['myth', 'The Irish were held in lifelong, inherited slavery in America.'], ['doc', 'Claudette Colvin was arrested nine months before Rosa Parks.']], 43:[['doc', 'Robert Smalls took the Planter to the Union in 1862.'], ['debate', 'Exactly how many cowboys were Black. One in four is an estimate.']], 44:[['doc', 'New England ships carried captives, and slavery was legal in the North.'], ['debate', 'How many people took part in the 1811 revolt in Louisiana.']], 45:[['doc', 'About 460,000 students stayed out of New York City schools on February 3, 1964.']],
 46:[['doc', 'Brazil was the last country in the Americas to end slavery, in 1888.'], ['oral', 'Much of the story of Palenque and Palmares was kept alive by families and song.']], 47:[['doc', 'The Supreme Court decided Louisiana v. Callais in April 2026.'], ['debate', 'What that ruling will do to Black voting power.']], 48:[['doc', 'From 2019 to 2021 life expectancy fell 4 years for Black people and 2.4 for white people.'], ['myth', 'Black people could not catch COVID-19.'], ['myth', 'The government gave the men at Tuskegee the disease.']], 49:[['doc', 'About 15,000 Africans were buried in Lower Manhattan.'], ['oral', 'Songs and customs at the graveside were handed down by families.'], ['faith', 'What happens to us after death.']],
-50:[['faith', 'Ebed-Melech the Cushite saved Jeremiah from a well.'], ['doc', 'Aksum put the cross on its coins in the 300s.'], ['spec', 'Anything about the 22nd and 23rd centuries. They have not happened.']], 51:[['oral', 'What elders in your town tell you. Write it down, then look for a second source.']]};
+50:[['faith', 'Ebed-Melech the Cushite saved Jeremiah from a well.'], ['doc', 'Aksum put the cross on its coins in the 300s.'], ['spec', 'Anything about the 22nd and 23rd centuries. They have not happened.']], 51:[['oral', 'What elders in your town tell you. Write it down, then look for a second source.']],
+52:[['doc', 'Four Habshi sultans ruled Bengal from about 1487 to 1493.'], ['doc', 'The army that entered Spain in 711 was mostly Berber.'], ['myth', 'Black people ruled all of Europe.'], ['spec', 'Africans ruled land in North or South America before Columbus.'], ['debate', 'What Hannibal, Septimius Severus and Augustine looked like.']],
+53:[['doc', 'Lewis Latimer patented a better light bulb thread in 1882.'], ['myth', 'Latimer invented the light bulb.'], ['myth', 'George Washington Carver invented peanut butter.'], ['myth', 'Garrett Morgan made the first traffic light.']],
+54:[['doc', "Freedom's Journal was first printed on March 16, 1827."], ['doc', 'The United Nations voted on slavery on March 25, 2026.'], ['debate', 'Who should pay for repair, who should receive it, and in what form.']]};
 /* [century number (negative = BC), when, where, what, label] — where: af Africa, am Americas and Caribbean, us United States, eu Europe, as Asia and Middle East, w world */
 const BH_TIME = [
-[-99, 'About 300,000 years ago', 'af', 'The oldest known fossils of our species, at Jebel Irhoud in Morocco.', 'doc'],
-[-98, 'About 20,000 years ago', 'af', 'Someone cuts groups of marks into the Ishango bone, in what is now the Democratic Republic of the Congo.', 'doc'],
-[-97, 'About 5000 BC', 'af', 'People set up a circle of stones at Nabta Playa that may have marked the summer sun.', 'debate'],
-[-25, 'About 2500 BC', 'af', 'Kerma, a powerful city of Nubia, begins to grow south of Egypt.', 'doc'],
-[-15, '1400s BC', 'af', 'Queen Hatshepsut of Egypt sends ships to Punt, a rich land in the Horn of Africa.', 'doc'],
-[-10, 'About 900s BC', 'af', 'The Bible tells of the Queen of Sheba, who visits Solomon. Ethiopia and Yemen both claim her.', 'faith'],
-[-8, 'About 747 BC', 'af', 'King Piye of Kush takes control of Egypt. His family rules it as the 25th Dynasty.', 'doc'],
-[-6, 'About 587 BC', 'as', 'Ebed-Melech, a Cushite at the court in Jerusalem, pulls the prophet Jeremiah out of a well.', 'faith'],
-[-5, 'About 500 BC', 'af', 'The Nok people of Nigeria make iron and large clay figures.', 'doc'],
-[-1, 'About 25 to 21 BC', 'af', 'Kandake Amanirenas of Kush fights Rome and wins a fair peace.', 'doc'],
-[1, 'About AD 30s', 'as', 'Simon of Cyrene, from North Africa, carries the cross of Jesus. An Ethiopian official is baptized by Philip.', 'faith'],
-[2, 'AD 197', 'eu', 'Septimius Severus, born in Libya, becomes emperor of Rome. He later leads an army in Britain.', 'doc'],
-[3, '200s', 'af', 'Aksum, in Ethiopia and Eritrea, makes its own coins. It is one of the great powers of its time.', 'doc'],
-[4, 'About 330', 'af', 'King Ezana of Aksum becomes a Christian.', 'doc'],
-[5, '400 to 430', 'af', 'Augustine, a North African bishop, writes books that shape Christianity. His color is not recorded.', 'doc'],
-[6, 'About 520', 'as', 'King Kaleb of Aksum crosses the Red Sea and takes control of Yemen.', 'doc'],
-[7, 'About 622', 'as', 'Bilal, a Black man who had been enslaved, gives the first call to prayer in Islam.', 'faith'],
-[8, '700s', 'af', 'Ghana, also called Wagadu, grows rich on the gold trade across the Sahara.', 'doc'],
-[9, '869 to 883', 'as', 'The Zanj, many of them enslaved East Africans, rise up in southern Iraq and hold land for 14 years.', 'doc'],
-[10, '900s', 'af', 'Igbo-Ukwu artists in Nigeria make some of the finest bronze work in the world.', 'doc'],
-[11, '1000s', 'af', 'Kilwa and other Swahili cities trade with Arabia, Persia and India.', 'doc'],
-[12, 'About 1200', 'af', 'Workers begin to carve the churches of Lalibela, Ethiopia, out of solid rock.', 'doc'],
-[13, '1235', 'af', 'Sundiata wins a great battle and founds the Mali Empire. Griots still sing about it.', 'oral'],
-[14, 'About 1311', 'af', 'The king before Mansa Musa, often called Abubakari II today, is said to have sailed into the Atlantic. No landing has been found.', 'spec'],
-[14, '1324', 'af', 'Mansa Musa of Mali travels to Mecca through Cairo with a great deal of gold.', 'doc'],
-[15, '1400s', 'af', 'Benin City has huge earth walls and master metal workers. Great Zimbabwe has passed its peak.', 'doc'],
-[15, '1441 to 1492', 'af', 'Portuguese ships begin to carry captives from West Africa. Columbus crosses the Atlantic.', 'doc'],
-[16, '1513', 'us', 'Juan Garrido, a free African, lands in Florida.', 'doc'],
-[16, '1526', 'us', 'Enslaved Africans rebel at San Miguel de Gualdape, on the coast of Georgia or South Carolina.', 'doc'],
-[16, '1570s', 'am', 'Gaspar Yanga escapes slavery in Mexico and leads a free town. Spain later has to recognize it.', 'doc'],
-[17, '1619', 'us', 'About 20 captives from Angola are brought to Virginia.', 'doc'],
-[17, '1624 to 1663', 'af', 'Queen Nzinga of Ndongo and Matamba holds off Portugal.', 'doc'],
-[17, '1690s', 'am', 'Palmares, a free Black nation in Brazil, falls after about 90 years. Zumbi is killed in 1695.', 'doc'],
-[18, '1738', 'us', 'Fort Mose, a free Black town, is founded in Spanish Florida.', 'doc'],
-[18, '1739', 'us', 'The Stono Rebellion in South Carolina.', 'doc'],
-[18, '1791', 'am', 'The Haitian Revolution begins.', 'doc'],
-[19, '1804', 'am', 'Haiti becomes the first free Black republic in the world.', 'doc'],
-[19, '1829', 'am', 'President Vicente Guerrero ends slavery in most of Mexico.', 'doc'],
-[19, '1865', 'us', 'The 13th Amendment ends legal slavery, except as punishment for a crime. June 19 becomes Juneteenth.', 'doc'],
-[19, '1870', 'us', 'Hiram Revels is the first Black U.S. senator. Joseph Rainey is the first Black member of the House.', 'doc'],
-[19, '1888', 'am', 'Brazil ends slavery.', 'doc'],
-[19, '1896', 'af', 'Ethiopia defeats Italy at Adwa.', 'doc'],
-[20, '1921', 'us', 'A mob destroys Black Wall Street in Tulsa.', 'doc'],
-[20, '1948', 'eu', 'The Empire Windrush brings Caribbean workers to Britain.', 'doc'],
-[20, '1957', 'af', 'Ghana becomes independent.', 'doc'],
-[20, '1963', 'us', 'About 250,000 people march on Washington.', 'doc'],
-[20, '1965', 'us', 'The Voting Rights Act becomes law.', 'doc'],
-[20, '1994', 'af', 'Nelson Mandela becomes president of South Africa.', 'doc'],
-[21, '2009', 'us', 'Barack Obama becomes the first Black president of the United States.', 'doc'],
-[21, '2019', 'am', 'Mexico adds Afro-Mexicans to its constitution.', 'doc'],
-[21, '2020', 'w', 'COVID-19. George Floyd is killed, and people march around the world.', 'doc'],
-[21, '2021', 'us', 'Juneteenth becomes a national holiday. Kamala Harris becomes vice president.', 'doc'],
-[21, '2026', 'us', 'The Supreme Court decides Louisiana v. Callais. San Miguel de Gualdape turns 500.', 'doc'],
-[22, '2101 to 2200', 'w', 'Not history yet. The United Nations expects Africa to have about 3.8 billion people by 2100. What will they build?', 'spec'],
-[23, '2201 to 2300', 'w', 'Not history yet. In 1966 Nichelle Nichols played an officer on a starship in this century. What will you put here?', 'spec']];
+[-99, "About 300,000 years ago", "af", "The oldest known fossils of our species, at Jebel Irhoud in Morocco.", "doc"],
+[-99, "About 3.3 million years ago", "af", "The oldest stone tools yet found are made at Lomekwi, Kenya, long before our own species.", "doc"],
+[-98, "About 20,000 years ago", "af", "Someone cuts groups of marks into the Ishango bone, in what is now the Democratic Republic of the Congo.", "doc"],
+[-98, "About 75,000 years ago", "af", "People at Blombos Cave in South Africa cut patterns into colored stone and make shell beads.", "doc"],
+[-97, "About 5000 BC", "af", "People set up a circle of stones at Nabta Playa that may have marked the summer sun.", "debate"],
+[-97, "About 9000 to 3000 BC", "af", "The Sahara is green, with lakes and grass. Rock art at Tassili in Algeria shows cattle and people.", "doc"],
+[-31, "About 3100 BC", "af", "King Narmer joins Upper and Lower Egypt.", "doc"],
+[-27, "About 2670 BC", "af", "Imhotep plans the first great stone pyramid in Egypt, for King Djoser.", "doc"],
+[-25, "About 2500 BC", "af", "Kerma, a powerful city of Nubia, begins to grow south of Egypt.", "doc"],
+[-20, "By about 2000 BC", "af", "People at Tichitt, in Mauritania, build some of the first stone towns in West Africa.", "doc"],
+[-15, "1400s BC", "af", "Queen Hatshepsut of Egypt sends ships to Punt, a rich land in the Horn of Africa.", "doc"],
+[-10, "From about 1000 BC", "af", "Speakers of Bantu languages keep spreading farming and language across central, eastern and southern Africa, over many centuries.", "doc"],
+[-10, "About 900s BC", "af", "The Bible tells of the Queen of Sheba, who visits Solomon. Ethiopia and Yemen both claim her.", "faith"],
+[-9, "814 BC", "af", "Phoenicians from the coast of Lebanon found Carthage, in Tunisia. This is the date told by ancient writers.", "debate"],
+[-8, "About 747 BC", "af", "King Piye of Kush takes control of Egypt. His family rules it as the 25th Dynasty.", "doc"],
+[-6, "About 587 BC", "as", "Ebed-Melech, a Cushite at the court in Jerusalem, pulls the prophet Jeremiah out of a well.", "faith"],
+[-5, "About 500 BC", "af", "The Nok people of Nigeria make iron and large clay figures.", "doc"],
+[-3, "218 BC", "eu", "Hannibal of Carthage crosses the Alps. We do not know what he looked like.", "doc"],
+[-2, "100s BC", "af", "Kush uses its own writing, called Meroitic. We can sound it out, but we still cannot read most of it.", "doc"],
+[-1, "About 25 to 21 BC", "af", "Kandake Amanirenas of Kush fights Rome and wins a fair peace.", "doc"],
+[1, "About AD 30s", "as", "Simon of Cyrene, from North Africa, carries the cross of Jesus. An Ethiopian official is baptized by Philip.", "faith"],
+[2, "AD 197", "eu", "Septimius Severus, born in Libya, becomes emperor of Rome. He later leads an army in Britain.", "doc"],
+[3, "200s", "af", "Aksum, in Ethiopia and Eritrea, makes its own coins. It is one of the great powers of its time.", "doc"],
+[4, "About 330", "af", "King Ezana of Aksum becomes a Christian.", "doc"],
+[5, "400 to 430", "af", "Augustine, a North African bishop, writes books that shape Christianity. His color is not recorded.", "doc"],
+[6, "500s", "af", "The Nubian kingdoms of Nobadia, Makuria and Alodia become Christian. Makuria lasts for centuries.", "doc"],
+[6, "About 520", "as", "King Kaleb of Aksum crosses the Red Sea and takes control of Yemen.", "doc"],
+[7, "About 615", "af", "Early Muslims in danger find safety with the king of Aksum.", "faith"],
+[7, "About 622", "as", "Bilal, a Black man who had been enslaved, gives the first call to prayer in Islam.", "faith"],
+[8, "700s", "af", "Ghana, also called Wagadu, grows rich on the gold trade across the Sahara.", "doc"],
+[8, "711", "eu", "A mostly Berber army from North Africa crosses into Spain. Some Black Africans are part of the world of the Moors.", "doc"],
+[9, "800s", "af", "The state of Kanem, later Kanem-Bornu, grows near Lake Chad. It lasts about 1,000 years.", "doc"],
+[9, "859", "af", "Fatima al-Fihri is said to have founded al-Qarawiyyin, a mosque and center of learning in Fez, Morocco.", "oral"],
+[9, "869 to 883", "as", "The Zanj, many of them enslaved East Africans, rise up in southern Iraq and hold land for 14 years.", "doc"],
+[10, "900s", "af", "Igbo-Ukwu artists in Nigeria make some of the finest bronze work in the world.", "doc"],
+[11, "1000s", "af", "Kilwa and other Swahili cities trade with Arabia, Persia and India.", "doc"],
+[12, "About 1200", "af", "Workers begin to carve the churches of Lalibela, Ethiopia, out of solid rock.", "doc"],
+[13, "1200s to 1400s", "af", "Artists of Ife, in Nigeria, make heads of metal and clay that look almost alive.", "doc"],
+[13, "1235", "af", "Sundiata wins a great battle and founds the Mali Empire. Griots still sing about it.", "oral"],
+[14, "About 1311", "af", "The king before Mansa Musa, often called Abubakari II today, is said to have sailed into the Atlantic. No landing has been found.", "spec"],
+[14, "1324", "af", "Mansa Musa of Mali travels to Mecca through Cairo with a great deal of gold.", "doc"],
+[15, "1400s", "af", "Benin City has huge earth walls and master metal workers. Great Zimbabwe has passed its peak.", "doc"],
+[15, "About 1440", "af", "Ewuare the Great begins to build up the kingdom of Benin.", "doc"],
+[15, "1441 to 1492", "af", "Portuguese ships begin to carry captives from West Africa. Columbus crosses the Atlantic.", "doc"],
+[15, "1487", "as", "Habshi sultans, of African family, begin to rule Bengal. Four rule in about seven years.", "doc"],
+[15, "1493", "af", "Askia Muhammad takes power and makes Songhai the largest empire in West Africa.", "doc"],
+[16, "Early 1500s", "af", "Queen Mother Idia helps her son, the king of Benin. Her ivory mask is famous today.", "doc"],
+[16, "1513", "us", "Juan Garrido, a free African, lands in Florida.", "doc"],
+[16, "1526", "us", "Enslaved Africans rebel at San Miguel de Gualdape, on the coast of Georgia or South Carolina.", "doc"],
+[16, "1526", "af", "King Afonso of Kongo writes to the king of Portugal to protest the slave trade.", "doc"],
+[16, "1570s", "am", "Gaspar Yanga escapes slavery in Mexico and leads a free town. Spain later has to recognize it.", "doc"],
+[17, "1600s", "af", "The Oyo Empire grows into the largest Yoruba kingdom.", "doc"],
+[17, "About 1607 to 1626", "as", "Malik Ambar, born in Ethiopia and once enslaved, leads a kingdom in India in war and peace.", "doc"],
+[17, "1619", "us", "About 20 captives from Angola are brought to Virginia.", "doc"],
+[17, "1624 to 1663", "af", "Queen Nzinga of Ndongo and Matamba holds off Portugal.", "doc"],
+[17, "1690s", "am", "Palmares, a free Black nation in Brazil, falls after about 90 years. Zumbi is killed in 1695.", "doc"],
+[18, "1701", "af", "Osei Tutu and the Asante win their freedom and build a strong nation around the Golden Stool.", "doc"],
+[18, "1721", "us", "Onesimus, an enslaved man in Boston, shares an African way to guard against smallpox.", "doc"],
+[18, "1738", "us", "Fort Mose, a free Black town, is founded in Spanish Florida.", "doc"],
+[18, "1739", "us", "The Stono Rebellion in South Carolina.", "doc"],
+[18, "1739 and 1740", "am", "The Maroons of Jamaica sign treaties with the British. They win land and freedom, and must return new runaways.", "doc"],
+[18, "1773", "us", "Phillis Wheatley publishes a book of poems while she is still enslaved.", "doc"],
+[18, "1790s", "us", "Benjamin Banneker, a free Black man who taught himself the stars, publishes almanacs.", "doc"],
+[18, "1791", "am", "The Haitian Revolution begins.", "doc"],
+[19, "March 16, 1827", "us", "Freedom's Journal, the first newspaper in the country owned by Black people, is printed in New York.", "doc"],
+[19, "1804", "am", "Haiti becomes the first free Black republic in the world.", "doc"],
+[19, "1816 to 1828", "af", "Shaka builds the Zulu kingdom.", "doc"],
+[19, "1821", "us", "Thomas Jennings is the first Black American known to receive a patent.", "doc"],
+[19, "1829", "am", "President Vicente Guerrero ends slavery in most of Mexico.", "doc"],
+[19, "1848", "af", "Joseph Jenkins Roberts, born free in Virginia, becomes the first president of Liberia.", "doc"],
+[19, "1865", "us", "The 13th Amendment ends legal slavery, except as punishment for a crime. June 19 becomes Juneteenth.", "doc"],
+[19, "1870", "us", "Hiram Revels is the first Black U.S. senator. Joseph Rainey is the first Black member of the House.", "doc"],
+[19, "1872 to 1887", "us", "Elijah McCoy, Lewis Latimer and Granville T. Woods receive patents for trains and electric light.", "doc"],
+[19, "1884 and 1885", "eu", "At the Berlin Conference, European countries set rules for taking African land. No African rulers are invited.", "doc"],
+[19, "1888", "am", "Brazil ends slavery.", "doc"],
+[19, "1896", "af", "Ethiopia defeats Italy at Adwa.", "doc"],
+[20, "1900", "af", "Yaa Asantewaa, a queen mother, leads the Asante in war against the British.", "doc"],
+[20, "1904 to 1908", "af", "German soldiers kill most of the Herero people and about half of the Nama in what is now Namibia.", "doc"],
+[20, "1921", "us", "A mob destroys Black Wall Street in Tulsa.", "doc"],
+[20, "1923", "us", "Garrett Morgan patents a traffic signal. It was not the first one.", "doc"],
+[20, "1948", "eu", "The Empire Windrush brings Caribbean workers to Britain.", "doc"],
+[20, "1957", "af", "Ghana becomes independent.", "doc"],
+[20, "1960", "af", "Seventeen African countries become independent in one year.", "doc"],
+[20, "1963", "us", "About 250,000 people march on Washington.", "doc"],
+[20, "1963", "af", "African countries form the Organisation of African Unity. In 2002 it becomes the African Union.", "doc"],
+[20, "1965", "us", "The Voting Rights Act becomes law.", "doc"],
+[20, "1968", "us", "Shirley Chisholm is elected the first Black woman in Congress. She runs for president in 1972.", "doc"],
+[20, "1983", "us", "Guion Bluford is the first Black American in space.", "doc"],
+[20, "1994", "af", "Nelson Mandela becomes president of South Africa.", "doc"],
+[21, "March 25, 2026", "w", "The United Nations votes 123 to 3 to call the slave trade the gravest crime against humanity. 52 countries do not take a side.", "doc"],
+[21, "2006", "af", "Ellen Johnson Sirleaf of Liberia takes office as the first woman elected president in Africa.", "doc"],
+[21, "2009", "us", "Barack Obama becomes the first Black president of the United States.", "doc"],
+[21, "2019", "am", "Mexico adds Afro-Mexicans to its constitution.", "doc"],
+[21, "2020", "w", "COVID-19. George Floyd is killed, and people march around the world.", "doc"],
+[21, "2020", "us", "Dr. Kizzmekia Corbett helps to lead the work behind a COVID-19 vaccine.", "doc"],
+[21, "2021", "us", "Juneteenth becomes a national holiday. Kamala Harris becomes vice president.", "doc"],
+[21, "2026", "us", "The Supreme Court decides Louisiana v. Callais. San Miguel de Gualdape turns 500.", "doc"],
+[21, "April 2026", "w", "Victor Glover pilots Artemis II and is the first Black astronaut to fly around the Moon.", "doc"],
+[22, "2101 to 2200", "w", "Not history yet. The United Nations expects Africa to have about 3.8 billion people by 2100. What will they build?", "spec"],
+[23, "2201 to 2300", "w", "Not history yet. In 1966 Nichelle Nichols played an officer on a starship in this century. What will you put here?", "spec"]];
 const BH_PLACES = {
 AL:['In 1860 the Clotilda, the last known U.S. slave ship, came to Mobile. Its survivors built Africatown, and the wreck was found in 2019.', 'Black riders in Montgomery stayed off the buses for 381 days in 1955 and 1956.', 'Marchers were beaten in Selma on March 7, 1965. The Voting Rights Act followed.'],
 AK:['In 1942 thousands of Black Army engineers helped to build the Alaska Highway.', 'In 1945 Alaska passed a law against discrimination, led by Elizabeth Peratrovich, a Tlingit woman. It protected Black people too.'],
@@ -143,16 +191,50 @@ const BH_WHERE = {all:'The whole world', af:'Africa', am:'Caribbean and Latin Am
 const bhIs = c => c && c.id === 'black_history';
 const bhTag = k => `<span class="bh-tag bh-${k}">${BH_LABEL[k][0]}</span>`;
 const BH_US = {AL:'Alabama',AK:'Alaska',AZ:'Arizona',AR:'Arkansas',CA:'California',CO:'Colorado',CT:'Connecticut',DE:'Delaware',DC:'Washington, D.C.',FL:'Florida',GA:'Georgia',HI:'Hawaii',ID:'Idaho',IL:'Illinois',IN:'Indiana',IA:'Iowa',KS:'Kansas',KY:'Kentucky',LA:'Louisiana',ME:'Maine',MD:'Maryland',MA:'Massachusetts',MI:'Michigan',MN:'Minnesota',MS:'Mississippi',MO:'Missouri',MT:'Montana',NE:'Nebraska',NV:'Nevada',NH:'New Hampshire',NJ:'New Jersey',NM:'New Mexico',NY:'New York',NC:'North Carolina',ND:'North Dakota',OH:'Ohio',OK:'Oklahoma',OR:'Oregon',PA:'Pennsylvania',RI:'Rhode Island',SC:'South Carolina',SD:'South Dakota',TN:'Tennessee',TX:'Texas',UT:'Utah',VT:'Vermont',VA:'Virginia',WA:'Washington',WV:'West Virginia',WI:'Wisconsin',WY:'Wyoming',PR:'Puerto Rico',VI:'U.S. Virgin Islands'};
+/* lesson number → a first-hand source to read closely: [what it is, what it says, what it does not say, question, answer, link] */
+const BH_SRC = {
+2:['The Bible, Genesis 9:25, King James Version', 'Noah wakes up angry and says, "Cursed be Canaan." Canaan is the son of Ham.', 'It does not curse Ham. It does not curse Cush or Africa. It does not say a word about skin color.', 'For hundreds of years people used this verse to defend slavery. What did they have to add to it?', 'They added skin color and Africa. Neither one is in the verse. The name "curse of Ham" is not in the Bible at all.', 'https://www.biblegateway.com/passage/?search=Genesis%209%3A18-27&version=KJV'],
+33:['The 15th Amendment, 1870', 'The right to vote "shall not be denied or abridged" because of "race, color, or previous condition of servitude."', 'It does not say that everyone can vote. Women are not named. Taxes and reading tests are not named.', 'How did states keep Black men from voting for 90 years without saying "because of race"?', 'They used the gaps: poll taxes, reading tests, and threats and killing that went unpunished.', 'https://www.archives.gov/milestone-documents/15th-amendment'],
+37:['The Voting Rights Act, August 6, 1965', 'It ended reading tests in many places, and sent federal workers to sign up voters where people had been kept out.', 'It did not change where district lines are drawn by itself. People still had to sign up, vote and go to court.', 'The 15th Amendment was already 95 years old. Why was a new law needed?', 'The amendment gave a right. The law gave a way to enforce it.', 'https://www.archives.gov/milestone-documents/voting-rights-act'],
+40:['Juan Garrido\'s letter to the king of Spain, September 27, 1538', 'He calls himself Black and a resident of Mexico City. He lists his years of service, and says that he was the first to plant wheat there.', 'He was asking for a reward, so he tells his best side. He does not say much about the Native people who were hurt.', 'Why is this letter stronger proof than a story told much later?', 'He was there, he signed it, it has a date, and it is still kept in Seville, Spain.', 'https://www.historyworkshop.org.uk/empire-decolonisation/the-story-of-juan-garrido/'],
+47:['Louisiana v. Callais, Supreme Court, April 29, 2026', 'By 6 to 3 the Court threw out a voting map with a second mostly Black district. It said that the Voting Rights Act did not require that district.', 'It did not strike down Section 2 of the Voting Rights Act. It did make those cases harder to win.', 'How did the two sides see it?', 'Justice Alito wrote that the map sorted people by race, which the Constitution does not allow here. Justice Kagan wrote that the ruling leaves Section 2 almost without power.', 'https://www.supremecourt.gov/opinions/25pdf/24-109_21o3.pdf']};
+const bhSource = i => { const r = BH_SRC[i]; return !r ? '' : `<section class="band bh-src" style="box-shadow:none;margin:22px 0"><h2>Look at the evidence</h2><p><b>${esc(r[0])}</b></p><dl><dt>What it says</dt><dd>${esc(r[1])}</dd><dt>What it does not say</dt><dd>${esc(r[2])}</dd><dt>Think</dt><dd>${esc(r[3])}</dd></dl><details><summary>Check your answer</summary><p>${esc(r[4])}</p></details><p class="small"><a href="${esc(r[5])}" target="_blank" rel="noopener">Read more about this source<span class="sr"> (opens in a new tab)</span></a></p></section>`; };
+/* [claim, label, why] */
+const BH_MYTH = [
+['John Hanson was a Black man and the first president.', 'myth', 'John Hanson of Maryland was white and led Congress in 1781. The photo is of a different man, a senator in Liberia.'],
+['Kings of Kush ruled Egypt.', 'doc', 'They were the 25th Dynasty, in the 700s and 600s BC.'],
+['A free African was in Florida in 1513.', 'doc', 'Juan Garrido wrote about it himself.'],
+['Africans reached America before Columbus.', 'spec', 'A story says ships left Mali. No African object or bone from that time has been found here.'],
+['The Bible curses Black people.', 'myth', 'Genesis 9 curses Canaan. It says nothing about skin color.'],
+['Lewis Latimer invented the light bulb.', 'myth', 'He patented a better way to make the thread that glows, in 1882.'],
+['Haiti had to pay France after it won its freedom.', 'doc', 'France sent warships in 1825 and demanded money.'],
+['Black people ruled all of Europe.', 'myth', 'Muslims ruled parts of Spain and Portugal. Most of the first soldiers were Berbers, and some were Black Africans.'],
+['Africans once ruled Bengal, in Asia.', 'doc', 'Four Habshi sultans ruled from about 1487 to 1493.'],
+['George Washington Carver invented peanut butter.', 'myth', 'He taught farmers to plant peanuts to heal the soil.'],
+['Victor Glover was the first Black astronaut.', 'myth', 'Guion Bluford was the first Black American in space, in 1983. Glover was the first Black astronaut to fly around the Moon, in 2026.'],
+['People who were enslaved did not fight back.', 'myth', 'They fought on ships, on farms and in court. In Haiti they won a country.']];
+const BH_PICK = [['doc', 'True'], ['myth', 'False'], ['spec', 'Not proven']];
+const bhMyths = () => `<details class="band bh-tl bh-game" style="margin:22px 0"><summary>Play: true, false or not proven?</summary><p class="small" id="bhScore" role="status">0 of ${BH_MYTH.length} answered</p><ol class="bh-list">${BH_MYTH.map(([c], n) => `<li data-bhq="${n}"><p id="bhq${n}">${esc(c)}</p><div class="row" role="group" aria-labelledby="bhq${n}">${BH_PICK.map(([k, t]) => `<button type="button" class="btn quiet sm" data-bha="${k}">${t}</button>`).join('')}</div><p class="bh-why" role="status"></p></li>`).join('')}</ol><button type="button" class="btn quiet sm" data-bhagain="1">Start over</button></details>`;
+document.addEventListener('click', e => {
+  const g = e.target.closest && e.target.closest('.bh-game'); if (!g) return;
+  if (e.target.closest('[data-bhagain]')) { const t = document.createElement('div'); t.innerHTML = bhMyths(); const n = t.firstElementChild; n.open = true; g.replaceWith(n); n.querySelector('summary').focus(); return; }
+  const b = e.target.closest('[data-bha]'); if (!b) return; const li = b.closest('[data-bhq]'); if (li.dataset.done) return;
+  const q = BH_MYTH[+li.dataset.bhq], ok = b.dataset.bha === q[1]; li.dataset.done = ok ? 'yes' : 'no'; b.setAttribute('aria-pressed', 'true');
+  li.querySelectorAll('[data-bha]').forEach(x => x.setAttribute('aria-disabled', 'true'));
+  li.querySelector('.bh-why').innerHTML = `<b>${ok ? 'Yes.' : 'Not quite.'}</b> ${bhTag(q[1])} ${esc(q[2])}`;
+  const all = g.querySelectorAll('[data-done]').length, r = g.querySelectorAll('[data-done=yes]').length; g.querySelector('#bhScore').textContent = `${all} of ${BH_MYTH.length} answered, ${r} right`; });
 const bhEvidence = i => { const E = BH_EV[i]; return !E ? '' : `<section class="band bh-ev" style="box-shadow:none;margin:22px 0"><h2>How sure are we?</h2><ul class="bh-list">${E.map(([k, t]) => `<li>${bhTag(k)}<span>${esc(t)}</span></li>`).join('')}</ul><details><summary>What the labels mean</summary><ul class="bh-list">${Object.keys(BH_LABEL).map(k => `<li>${bhTag(k)}<span>${esc(BH_LABEL[k][1])}</span></li>`).join('')}</ul></details></section>`; };
 const bhLens = i => { const n = [0, 3, 7].map(x => BH_LENS[(i + x) % BH_LENS.length]); return `<section class="bh-lens" style="margin:22px 0"><h2>Look at it another way</h2><ul class="bh-list">${n.map(([a, q]) => `<li><b>${esc(a)}</b><span>${esc(q)}</span></li>`).join('')}</ul></section>`; };
 const bhCent = n => n <= -97 ? 'Long before Christ' : n < 0 ? `${ordinal(-n)} century BC` : `${ordinal(n)} century`;
 const ordinal = n => n + (n % 100 > 10 && n % 100 < 14 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] || 'th');
-const bhRows = w => { const L = BH_TIME.filter(r => w === 'all' || r[2] === w || r[2] === 'w'), G = [...new Set(L.map(r => bhCent(r[0])))]; return G.map(g => `<li><h3>${g}</h3><ul>${L.filter(r => bhCent(r[0]) === g).map(r => `<li><b>${esc(r[1])}</b> · ${esc({...BH_WHERE, w:'World'}[r[2]])}<br>${esc(r[3])} ${bhTag(r[4])}</li>`).join('')}</ul></li>`).join(''); };
-const bhTimeline = () => `<section class="band bh-time" style="margin:22px 0"><h2>Timeline: every century</h2><label for="bhW">Show</label> <select id="bhW">${Object.keys(BH_WHERE).map(k => `<option value="${k}">${BH_WHERE[k]}</option>`).join('')}</select><ol class="bh-line" id="bhLine">${bhRows('all')}</ol></section>`;
+const bhRows = (w, q) => { const k = String(q || '').trim().toLowerCase(), L = BH_TIME.filter(r => (w === 'all' || r[2] === w || r[2] === 'w') && (!k || (bhCent(r[0]) + ' ' + r[1] + ' ' + r[3]).toLowerCase().includes(k))); if (!L.length) return '<li>No match. Try one name, place or year, such as Mali or 1804.</li>'; const G = [...new Set(L.map(r => bhCent(r[0])))]; return G.map(g => `<li><h3>${g}</h3><ul>${L.filter(r => bhCent(r[0]) === g).map(r => `<li><b>${esc(r[1])}</b> · ${esc({...BH_WHERE, w:'World'}[r[2]])}<br>${esc(r[3])} ${bhTag(r[4])}</li>`).join('')}</ul></li>`).join(''); };
+const bhTimeline = () => `<section class="band bh-time" style="margin:22px 0"><h2>Timeline: every century</h2><label for="bhW">Show</label> <select id="bhW">${Object.keys(BH_WHERE).map(k => `<option value="${k}">${BH_WHERE[k]}</option>`).join('')}</select> <label for="bhQ">Find a name, place or year</label> <input id="bhQ" type="search" autocomplete="off"><p class="small muted" id="bhN" role="status">${BH_TIME.length} events. Nobody can list them all.</p><ol class="bh-line" id="bhLine">${bhRows('all')}</ol></section>`;
 const bhMine = () => { const p = typeof myPlace === 'function' && myPlace(); return p && !p.out && BH_PLACES[p.code] ? p.code : ''; };
 const bhFacts = k => !k ? `<p>Choose a place to see its Black history. Nothing is chosen for you.</p>` : `<h3>${esc(BH_US[k] || k)}</h3><ul class="list">${BH_PLACES[k].map(t => `<li>${esc(t)}</li>`).join('')}</ul><p class="small muted">These are starting points. Use the steps in this lesson to find more, and check each one.</p>`;
 const bhPicker = () => { const m = bhMine(), K = Object.keys(BH_PLACES), o = k => `<option value="${esc(k)}"${k === m ? ' selected' : ''}>${esc(BH_US[k] || k)}</option>`; return `<section class="band bh-place" style="margin:22px 0"><h2>Black history where you live</h2><label for="bhP">State or country</label> <select id="bhP"><option value="">Choose a place</option><optgroup label="United States">${K.filter(k => BH_US[k]).map(o).join('')}</optgroup><optgroup label="Other countries">${K.filter(k => !BH_US[k]).map(o).join('')}</optgroup></select><div id="bhF" aria-live="polite">${bhFacts(m)}</div></section>`; };
-const bhLesson = (c, i) => !bhIs(c) ? '' : (i === 50 ? bhTimeline() : '') + (i === 51 || i === 44 ? bhPicker() : '') + bhEvidence(i) + bhLens(i);
+const bhLesson = (c, i) => !bhIs(c) ? '' : (i === 50 ? bhTimeline() : '') + (i === 51 || i === 44 ? bhPicker() : '') + bhEvidence(i) + bhSource(i) + bhLens(i);
 // On the course page both tools are open to everyone, with no lesson to pass first.
-const bhCourse = c => !bhIs(c) ? '' : bhPicker() + `<details class="band bh-tl" style="margin:22px 0"><summary>Open the timeline: every century, from before Christ to the 23rd</summary>${bhTimeline()}</details>`;
-document.addEventListener('change', e => { if (e.target.id === 'bhW') document.getElementById('bhLine').innerHTML = bhRows(e.target.value); if (e.target.id === 'bhP') document.getElementById('bhF').innerHTML = bhFacts(e.target.value); });
+const bhCourse = c => !bhIs(c) ? '' : `<p class="note small bh-tl"><b>Preview.</b> No historian or teacher has reviewed this course yet. Every big claim has a label that shows how sure we are.</p>` + bhPicker() + `<details class="band bh-tl" style="margin:22px 0"><summary>Open the timeline: every century, from before Christ to the 23rd</summary>${bhTimeline()}</details>` + bhMyths();
+document.addEventListener('change', e => { if (e.target.id === 'bhW') bhFind(); if (e.target.id === 'bhP') document.getElementById('bhF').innerHTML = bhFacts(e.target.value); });
+const bhFind = () => { const l = document.getElementById('bhLine'); if (!l) return; l.innerHTML = bhRows(document.getElementById('bhW').value, document.getElementById('bhQ').value); const n = l.querySelectorAll('ul > li').length; document.getElementById('bhN').textContent = n + (n === 1 ? ' event' : ' events'); };
+document.addEventListener('input', e => { if (e.target.id === 'bhQ') bhFind(); });

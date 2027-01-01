@@ -1,7 +1,7 @@
 "use strict";
 // McLearn Learning HQ: scoped offline learning and safe release migration.
 const VERSION = "mclearn-hq-v7130-2027-01-01-campus-classes";
-const CORE = ["./", "./index.html", "./welcome.html", "./tour.html", "./trades-tour.html", "./ged-prep.html", "./academy.html", "./grade5.html", "./electives.html", "./licensing-prep.html", "./wellness.html", "./access.js", "./brand/teacher.svg", "./campus.css", "./brand/open-book-gate.webp", "./brand/open-book-gate-phone.webp", "./app-9cff0c525aa4.js", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "./icon.svg", "./fonts/inter-latin-wght-normal.woff2", "./fonts/fraunces-latin-wght-normal.woff2", "./media.json", "./k12lessons.json"];
+const CORE = ["./", "./index.html", "./welcome.html", "./tour.html", "./trades-tour.html", "./ged-prep.html", "./academy.html", "./grade5.html", "./electives.html", "./licensing-prep.html", "./wellness.html", "./access.js", "./brand/teacher.svg", "./campus.css", "./brand/open-book-gate.webp", "./brand/open-book-gate-phone.webp", "./app-0c83e5f89f60.js", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "./icon.svg", "./fonts/inter-latin-wght-normal.woff2", "./fonts/fraunces-latin-wght-normal.woff2", "./media.json", "./k12lessons.json"];
 const PREFIX = "mclearn-hq-";
 const SCOPE = new URL(self.registration.scope);
 const local = url => url.origin === SCOPE.origin && url.pathname.startsWith(SCOPE.pathname);
