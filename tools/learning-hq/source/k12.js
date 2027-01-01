@@ -1,4 +1,4 @@
-/* ===================== K-12 Practice Center (k12.js) =====================
+/* ===================== Pre-K to 12 Practice Center (k12.js) =====================
    Grade-level practice for kindergarten to grade 12, inside the Family and Homeschool school.
    Content: k12math.js + k12math2.js (K12M, generated problems) and k12ela.js + k12ela2.js (K12E: generated
    items, banks and original reading passages). This file is the engine and the screens:
@@ -12,7 +12,7 @@
    placement or an official record. */
 I.k12 = '<path d="M4 19V6a2 2 0 0 1 2-2h12v13H6a2 2 0 0 0-2 2zm0 0a2 2 0 0 0 2 2h12"/><path d="M9 8h5M9 11h3"/><path d="M15.5 14.5l1 1 2-2"/>';
 I.star = I.star || '<path d="M12 3l2.6 5.6 6.1.7-4.5 4.1 1.2 6L12 16.4 6.6 19.4l1.2-6L3.3 9.3l6.1-.7z"/>';
-NAV.push(['k12', 'K-12 practice']);
+NAV.push(['k12', 'Pre-K to 12 practice']);
 
 const K12_GRADES = ['K', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12'];
 const K12_BANDS = [['Early grades', ['K', '1', '2']], ['Upper elementary', ['3', '4', '5']], ['Middle school', ['6', '7', '8']], ['High school', ['9', '10', '11', '12']]];
@@ -137,8 +137,8 @@ V.k12 = () => {
   const w = k12Who(), g = k12Grade(w), nm = k12WhoName(w);
   const started = K12_GRADES.flatMap(x => k12Subs(x).map(sub => [x, sub])).filter(([x, sub]) => x !== g && k12CourseStat(x, sub).tried);
   return `<div class="k12" data-ct>
-  <header class="pagehead"><h1 tabindex="-1">${ico('k12')} K-12 Practice</h1>
-    <p class="lead muted">Math and reading practice for every grade, kindergarten to grade 12. Pick a grade, pick a skill, and practice with hints, pictures and read-aloud. Earn stars, master every skill, and finish the course for a certificate of completion.</p></header>
+  <header class="pagehead"><h1 tabindex="-1">${ico('k12')} Pre-K to 12 Practice</h1>
+    <p class="lead muted">Math, reading, spelling, science and social studies for every grade. Little ones start in Pre-K. Pick a grade, pick a skill, and practice with hints, pictures and read-aloud. Earn stars, master every skill, and finish the course for a certificate of completion.</p></header>
   <section class="band">${k12WhoBar()}</section>
   ${typeof kpHub === 'function' ? kpHub() : ''}
   <section class="band" aria-labelledby="k12g"><h2 id="k12g" class="h3">${nm ? `Which grade is ${esc(nm)} in?` : 'Choose a grade'}</h2>
@@ -155,7 +155,7 @@ V.k12 = () => {
       <li><b>Homeschool.</b> Add each child once in <a href="#homeschool">Homeschool</a>, then pick them above. Each child keeps their own stars, mastery and certificates. Log practice time in the child's homeschool record.</li>
       <li><b>Mastery.</b> A skill is mastered at 80% or better on a practice set. Problems change every time, so practicing again is real practice, not memorizing.</li>
       <li><b>Certificates.</b> When every skill in a course is mastered, McLearn Media gives a printable certificate of completion. It shows the practice was finished; it is not school credit, a grade placement or an official record, and McLearn Media is not an accredited school.</li>
-      <li><b>Safe for kids.</b> No chat, no groups, no ads and no AI in K-12 Practice. Progress stays on this device (and your own account copy if you sync).</li>
+      <li><b>Safe for kids.</b> No chat, no groups, no ads and no AI in Pre-K to 12 Practice. Progress stays on this device (and your own account copy if you sync).</li>
     </ul></section>
   </div>`;
 };
@@ -180,7 +180,7 @@ PV.k12 = arg => {
 };
 function k12CourseView(c){
   const w = k12Who(), st = k12CourseStat(c.g, c.sub), nx = k12Next(c.g, c.sub), nm = k12WhoName(w);
-  return `<div class="k12" data-ct>${k12Back('#k12', 'K-12 Practice')}
+  return `<div class="k12" data-ct>${k12Back('#k12', 'Pre-K to 12 Practice')}
   <header class="pagehead"><h1 tabindex="-1">${esc(k12CName(c.g, c.sub))}</h1>
     <p class="lead muted">${st.n} skills${nm ? ` · practicing: <b>${esc(nm)}</b>` : ''}. Do each class in order: learn it, practice it, then pass its test with 80% or better to open the next one.</p></header>
   <section class="band k12-sum"><div class="k12-sumrow"><div>${typeof ring === 'function' ? ring(st.pct, 'passed') : ''}</div><div><p><b>${st.m} of ${st.n}</b> classes passed · <b>${st.st}</b> of ${st.n * 3} stars</p>${meter(st.pct)}
@@ -291,7 +291,7 @@ function k12Finish(){
   P.sk[key] = {best:Math.max(r.best, p), stars:Math.max(r.stars, stars), tries:r.tries + 1, last:p, date:new Date().toISOString()};
   T.result = {p, sc, n, stars, newMaster:!was && p >= 80};
   if (typeof kpSet === 'function') kpSet(T);
-  log(`K-12 practice: ${sk ? sk.t : T.sid} (${k12CName(c.g, c.sub)}) ${p}%`);
+  log(`Pre-K to 12 practice: ${sk ? sk.t : T.sid} (${k12CName(c.g, c.sub)}) ${p}%`);
   save();
 }
 function k12Results(c, sk){
@@ -326,11 +326,11 @@ function k12Cert(c){
       <h2 class="k12-cert-title">Certificate of Completion</h2>
       <p class="k12-cert-small">This certificate is presented to</p>
       <p class="k12-cert-name">${esc(nm || 'Learner')}</p>
-      <p class="k12-cert-small">for completing the McLearn K-12 Practice course</p>
+      <p class="k12-cert-small">for completing the McLearn Pre-K to 12 Practice course</p>
       <p class="k12-cert-course">${esc(k12CName(c.g, c.sub))}</p>
       <p class="k12-cert-small">by passing all ${st.n} classes with a score of 80% or better on each. Practice stars: ${st.st} of ${st.n * 3}.</p>
       <div class="k12-cert-foot"><div><b>${esc(date)}</b><small>Date completed</small></div><div><b>${esc(code)}</b><small>Certificate number</small></div><div><b>McLearn Media</b><small>Learning Headquarters</small></div></div>
-      <p class="k12-cert-disc">A record of finished practice in McLearn Media's K-12 Practice Center. It is not school credit, a grade placement, a report card or an official record, and McLearn Media is not an accredited school. Skills follow the Common Core State Standards as a reference.</p>
+      <p class="k12-cert-disc">A record of finished practice in McLearn Media's Pre-K to 12 Practice Center. It is not school credit, a grade placement, a report card or an official record, and McLearn Media is not an accredited school. Skills follow the Common Core State Standards as a reference.</p>
     </div></article>
   <section class="band noprint"><h2 class="h4">Classes passed</h2><ol class="k12-certlist">${k12Skills(c.g, c.sub).map(x => { const t = ktRec(c.cid, x.id, w), r = t && t.best >= 80 ? t : k12Rec(c.cid, x.id, w); return `<li>${esc(x.t)} <small class="muted">(${esc(x.std)}, best ${t && t.best >= 80 ? 'class test' : 'practice'} ${r ? r.best : 0}%)</small></li>`; }).join('')}</ol></section>
   </div>`;

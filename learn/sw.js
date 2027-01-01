@@ -1,7 +1,7 @@
 "use strict";
 // McLearn Learning HQ: scoped offline learning and safe release migration.
-const VERSION = "mclearn-hq-v7130-2027-01-01-campus-classes";
-const CORE = ["./", "./index.html", "./welcome.html", "./tour.html", "./trades-tour.html", "./ged-prep.html", "./academy.html", "./grade5.html", "./electives.html", "./licensing-prep.html", "./wellness.html", "./access.js", "./brand/teacher.svg", "./campus.css", "./brand/open-book-gate.webp", "./brand/open-book-gate-phone.webp", "./app-0c83e5f89f60.js", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "./icon.svg", "./fonts/inter-latin-wght-normal.woff2", "./fonts/fraunces-latin-wght-normal.woff2", "./media.json", "./k12lessons.json"];
+const VERSION = "mclearn-hq-v7140-2027-01-01-prek-12";
+const CORE = ["./", "./index.html", "./welcome.html", "./tour.html", "./trades-tour.html", "./ged-prep.html", "./academy.html", "./grade5.html", "./prek.html", "./credits.html", "./electives.html", "./licensing-prep.html", "./wellness.html", "./access.js", "./brand/teacher.svg", "./campus.css", "./brand/open-book-gate.webp", "./brand/open-book-gate-phone.webp", "./app-598cfc561e95.js", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "./icon.svg", "./fonts/inter-latin-wght-normal.woff2", "./fonts/fraunces-latin-wght-normal.woff2", "./media.json", "./k12lessons.json"];
 const PREFIX = "mclearn-hq-";
 const SCOPE = new URL(self.registration.scope);
 const local = url => url.origin === SCOPE.origin && url.pathname.startsWith(SCOPE.pathname);
@@ -74,7 +74,7 @@ self.addEventListener("fetch",event=>{
   const u=new URL(req.url), part=relative(u);
   if(req.mode==="navigate"){
     // Only known app routes get HTML fallback. Unknown paths must not become a misleading dashboard.
-    const key=/^welcome(?:\.html)?\/?$/.test(part)?"./welcome.html":/^tour(?:\.html)?\/?$/.test(part)?"./tour.html":/^trades-tour(?:\.html)?\/?$/.test(part)?"./trades-tour.html":/^grade5(?:\.html)?\/?$/.test(part)?"./grade5.html":/^electives(?:\.html)?\/?$/.test(part)?"./electives.html":/^academy(?:\.html)?\/?$/.test(part)?"./academy.html":/^ged-prep(?:\.html)?\/?$/.test(part)?"./ged-prep.html":/^licensing-prep(?:\.html)?\/?$/.test(part)?"./licensing-prep.html":/^wellness(?:\.html)?\/?$/.test(part)?"./wellness.html":
+    const key=/^welcome(?:\.html)?\/?$/.test(part)?"./welcome.html":/^tour(?:\.html)?\/?$/.test(part)?"./tour.html":/^trades-tour(?:\.html)?\/?$/.test(part)?"./trades-tour.html":/^grade5(?:\.html)?\/?$/.test(part)?"./grade5.html":/^(?:prek|credits|grade-(?:k|[1-9]|1[0-2]))(?:\.html)?\/?$/.test(part)?"./"+part.replace(/(?:\.html)?\/?$/,"")+".html":/^electives(?:\.html)?\/?$/.test(part)?"./electives.html":/^academy(?:\.html)?\/?$/.test(part)?"./academy.html":/^ged-prep(?:\.html)?\/?$/.test(part)?"./ged-prep.html":/^licensing-prep(?:\.html)?\/?$/.test(part)?"./licensing-prep.html":/^wellness(?:\.html)?\/?$/.test(part)?"./wellness.html":
       (/^(?:index(?:\.html)?\/?)?$/.test(part)?"./index.html":null);
     if(key)event.respondWith(networkFirst(req,key));
     return;

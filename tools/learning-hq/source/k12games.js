@@ -14,7 +14,7 @@ const K12_GAMES = [
   {id:'match', t:'Memory Match', e:'🃏', s:'all', d:'Flip two cards at a time to find the pairs. Use as few flips as you can.'}
 ];
 let KG = null, KG_T = null;
-NAV.push(['k12games', 'Learning games (K-12)']);
+NAV.push(['k12games', 'Learning games (Pre-K to 12)']);
 const k12gStop = () => { if (KG_T) { clearInterval(KG_T); KG_T = null; } };
 const k12gRec = (id, g) => k12P().gm && k12P().gm[id + ':' + g] || null;
 
@@ -66,9 +66,9 @@ const k12gCard = (gm, g) => { const r = k12gRec(gm.id, g);
 const k12gBestText = (id, r) => id === 'match' ? `${r.best} flips` : id === 'race' ? `${r.best} facts` : `${r.best} points`;
 function k12GamesBand(g){ return `<div class="k12g-grid">${K12_GAMES.map(gm => k12gCard(gm, g)).join('')}</div>`; }
 V.k12games = () => { const g = k12Grade() || '3', nm = k12WhoName(k12Who());
-  return `<div class="k12" data-ct>${k12Back('#k12', 'K-12 Practice')}
+  return `<div class="k12" data-ct>${k12Back('#k12', 'Pre-K to 12 Practice')}
   <header class="pagehead"><h1 tabindex="-1">🎮 Learning games</h1><p class="lead muted">Games that change with each grade. Play for fun, and the practice happens along the way.${nm ? ` Playing as <b>${esc(nm)}</b>.` : ''}</p></header>
-  <section class="band"><h2 class="h3">${esc(k12GName(g))}</h2><p class="small muted">Change the grade on the <a href="#k12">K-12 Practice</a> page, or pick a grade here:</p>
+  <section class="band"><h2 class="h3">${esc(k12GName(g))}</h2><p class="small muted">Change the grade on the <a href="#k12">Pre-K to 12 Practice</a> page, or pick a grade here:</p>
     <div class="k12-grades" role="group" aria-label="Grade">${K12_GRADES.map(x => `<button class="k12-grade sm${x === g ? ' on' : ''}" data-act="k12Grade" data-g="${x}" aria-pressed="${x === g}" aria-label="${k12GName(x)}"><b>${k12Short(x)}</b></button>`).join('')}</div>
     ${k12GamesBand(g)}</section></div>`;
 };
@@ -221,7 +221,7 @@ function k12gEnd(gm){
     <p class="k12g-score">${G.id === 'match' ? `${G.found.size} pairs in ${G.moves} flips` : G.id === 'race' ? `${G.score} math facts${G.clock ? ' in 60 seconds' : ` in ${Math.round((Date.now() - G.t0) / 1000)} seconds`}` : `${G.score} points${max ? ` of ${max}` : ''}`}</p>
     ${k12Stars(stars)}${G.newBest ? `<p class="k12g-newbest">New personal best!</p>` : ''}
     ${missed.length && G.id !== 'match' ? `<details class="k12g-miss"><summary>Practice these again (${missed.length})</summary><ul>${missed.map(x => `<li>${G.id === 'race' ? `${esc(x[0])} = <b>${esc(kNeg(x[1]))}</b>` : G.id === 'sort' ? `${esc(x[0])}: ${esc(x[1])}` : `<b>${esc(x[0])}</b>${x[1] && x[1] !== x[0] ? ` (you wrote ${esc(x[1])})` : ''}`}</li>`).join('')}</ul></details>` : ''}
-    <div class="row"><button class="btn" data-act="k12gAgain">Play again</button><a class="btn quiet" href="#k12games">More games</a><a class="btn ghost" href="#k12">K-12 Practice</a></div></section>`;
+    <div class="row"><button class="btn" data-act="k12gAgain">Play again</button><a class="btn quiet" href="#k12games">More games</a><a class="btn ghost" href="#k12">Pre-K to 12 Practice</a></div></section>`;
 }
 
 /* ---------- Typing ---------- */

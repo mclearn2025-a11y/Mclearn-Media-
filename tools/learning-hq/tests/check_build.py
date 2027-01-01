@@ -44,7 +44,7 @@ wellness = os.path.join(SRC, '..', 'wellness', 'build_academy.py')
 if subprocess.run([sys.executable, '-I', wellness, '--output', os.path.join(LEARN, 'wellness.html'), '--check'], capture_output=True).returncode:
     errors.append('learn/wellness.html does not match wellness source data, or a curriculum check failed')
 # Pages built by their own scripts must match their sources too.
-for rel in ('electives/build.py', 'academy/build.py', 'academy/grade5_page.py', 'source/k12lessons.py'):
+for rel in ('grades/build.py', 'electives/build.py', 'academy/build.py', 'academy/grade5_page.py', 'source/k12lessons.py'):
     r = subprocess.run([sys.executable, '-I', os.path.join(LEARN, '..', 'tools', 'learning-hq', rel), '--check'], capture_output=True, text=True)
     if r.returncode: errors.append(rel + ' --check failed: ' + (r.stderr.strip().splitlines() or ['?'])[-1][:200])
 # The animated campus tour (tour_page.py) stops the build when a course or school is not explained, or a recording is out of date.

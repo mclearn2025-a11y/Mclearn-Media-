@@ -9127,7 +9127,7 @@ V.homeschool = () => { const h = hsSet(), sc = h.school, lk = hsLocked();
   return `<h1 tabindex="-1">Homeschool</h1><p class="muted reading">Run your home school with McLearn: a weekly plan for each child, a quick daily log for attendance and hours, grades, work samples, printable worksheets with a parent-only answer key, report cards and a high school transcript. Free, and kept on this device.</p>
   <div class="note"><b>Not legal advice.</b> McLearn Media helps you plan and keep records. Home school rules are set by each state. ${sc.state === 'Mississippi' ? 'See <a href="#homelaw">Mississippi home school rules</a> for what the law asks, with official sources.' : 'Check your state\'s department of education for its current rules.'} McLearn Media is not a school, and its records are not accredited.</div>
   ${hsPinBox()}
-  ${V.k12 ? `<section class="sec band k12-hs"><h2>K-12 Practice</h2><p class="small">Math, reading, spelling, science and social studies for every grade, K to 12, with video classes, hints, read-aloud and a certificate of completion for each finished course. Each child you add below gets their own progress.</p><div class="row"><a class="btn" href="#k12">Open K-12 Practice</a><a class="btn quiet" href="academy.html">Learning studio</a><a class="btn quiet" href="grade5.html">Grade 5 practice and tests</a></div></section>` : ''}
+  ${V.k12 ? `<section class="sec band k12-hs"><h2>Pre-K to 12 Practice</h2><p class="small">Math, reading, spelling, science and social studies for every grade, kindergarten to 12, with video classes, hints, read-aloud and a certificate of completion for each finished course. Each child you add below gets their own progress.</p><div class="row"><a class="btn" href="#k12">Open Pre-K to 12 Practice</a><a class="btn quiet" href="academy.html">Learning studio</a><a class="btn quiet" href="grade5.html">Grade 5 practice and tests</a></div></section>` : ''}
   <section class="sec band"><div class="sech"><div><h2>Your children</h2><p class="small muted">Use a first name or nickname. No birth dates or addresses are needed here.</p></div></div>
   ${h.kids.length ? `<div class="grid">${h.kids.map(k => { const d = hsDays(k), avg = hsAvg(k);
     return `<article class="card"><h3><a href="#hs/${esc(k.id)}">${esc(k.name)}</a></h3><p class="small muted">${esc(hsGradeName(k.grade))} · ${k.subjects.length} subject${k.subjects.length === 1 ? '' : 's'}</p>
@@ -11857,7 +11857,7 @@ const SCHOOLS = [
   {id:'family', icon:'family', tint:'s-fam', name:['Family and Homeschool', 'Familia y educación en casa'],
     blurb:['Plan a homeschool year, keep records and choose courses for the whole family.', 'Planifica un año de educación en casa, lleva registros y elige cursos para toda la familia.'],
     ids:[], picks:['money_basics', 'black_history', 'autism', 'publishing'],
-    tools:[['k12', 'K-12 practice'], ['homeschool', 'Homeschool'], ['homelaw', 'Homeschool rules by state'], ['homecover', 'Homeschool subjects and gaps'], ['packs', 'Study packs']]}
+    tools:[['grades', 'Grades, Pre-K to 12'], ['k12', 'Pre-K to 12 practice'], ['homeschool', 'Homeschool'], ['homelaw', 'Homeschool rules by state'], ['homecover', 'Homeschool subjects and gaps'], ['packs', 'Study packs']]}
 ];
 const SCH_DEFAULT = {academic:'prep', original:'humanities', finance:'business'};
 const schName = s => tx(s.name[0], s.name[1]), schBlurb = s => tx(s.blurb[0], s.blurb[1]);
@@ -17722,7 +17722,7 @@ K12E['12'] = [
       ['How does the story\'s structure develop its theme?', 'By pairing Lina\'s childhood with the boy\'s, it shows how a past burden shapes her compassion now.', ['By listing medical facts in order, it teaches readers how clinics work.', 'By ending with a surprise twist, it reveals the grandmother was a nurse.', 'By telling the story only from the doctor\'s view, it hides Lina\'s feelings.'], 'The parallel scenes connect her past to her present choice.']]}]}
 ];
 
-/* ===================== K-12 Practice Center (k12.js) =====================
+/* ===================== Pre-K to 12 Practice Center (k12.js) =====================
    Grade-level practice for kindergarten to grade 12, inside the Family and Homeschool school.
    Content: k12math.js + k12math2.js (K12M, generated problems) and k12ela.js + k12ela2.js (K12E: generated
    items, banks and original reading passages). This file is the engine and the screens:
@@ -17736,7 +17736,7 @@ K12E['12'] = [
    placement or an official record. */
 I.k12 = '<path d="M4 19V6a2 2 0 0 1 2-2h12v13H6a2 2 0 0 0-2 2zm0 0a2 2 0 0 0 2 2h12"/><path d="M9 8h5M9 11h3"/><path d="M15.5 14.5l1 1 2-2"/>';
 I.star = I.star || '<path d="M12 3l2.6 5.6 6.1.7-4.5 4.1 1.2 6L12 16.4 6.6 19.4l1.2-6L3.3 9.3l6.1-.7z"/>';
-NAV.push(['k12', 'K-12 practice']);
+NAV.push(['k12', 'Pre-K to 12 practice']);
 
 const K12_GRADES = ['K', '1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12'];
 const K12_BANDS = [['Early grades', ['K', '1', '2']], ['Upper elementary', ['3', '4', '5']], ['Middle school', ['6', '7', '8']], ['High school', ['9', '10', '11', '12']]];
@@ -17861,8 +17861,8 @@ V.k12 = () => {
   const w = k12Who(), g = k12Grade(w), nm = k12WhoName(w);
   const started = K12_GRADES.flatMap(x => k12Subs(x).map(sub => [x, sub])).filter(([x, sub]) => x !== g && k12CourseStat(x, sub).tried);
   return `<div class="k12" data-ct>
-  <header class="pagehead"><h1 tabindex="-1">${ico('k12')} K-12 Practice</h1>
-    <p class="lead muted">Math and reading practice for every grade, kindergarten to grade 12. Pick a grade, pick a skill, and practice with hints, pictures and read-aloud. Earn stars, master every skill, and finish the course for a certificate of completion.</p></header>
+  <header class="pagehead"><h1 tabindex="-1">${ico('k12')} Pre-K to 12 Practice</h1>
+    <p class="lead muted">Math, reading, spelling, science and social studies for every grade. Little ones start in Pre-K. Pick a grade, pick a skill, and practice with hints, pictures and read-aloud. Earn stars, master every skill, and finish the course for a certificate of completion.</p></header>
   <section class="band">${k12WhoBar()}</section>
   ${typeof kpHub === 'function' ? kpHub() : ''}
   <section class="band" aria-labelledby="k12g"><h2 id="k12g" class="h3">${nm ? `Which grade is ${esc(nm)} in?` : 'Choose a grade'}</h2>
@@ -17879,7 +17879,7 @@ V.k12 = () => {
       <li><b>Homeschool.</b> Add each child once in <a href="#homeschool">Homeschool</a>, then pick them above. Each child keeps their own stars, mastery and certificates. Log practice time in the child's homeschool record.</li>
       <li><b>Mastery.</b> A skill is mastered at 80% or better on a practice set. Problems change every time, so practicing again is real practice, not memorizing.</li>
       <li><b>Certificates.</b> When every skill in a course is mastered, McLearn Media gives a printable certificate of completion. It shows the practice was finished; it is not school credit, a grade placement or an official record, and McLearn Media is not an accredited school.</li>
-      <li><b>Safe for kids.</b> No chat, no groups, no ads and no AI in K-12 Practice. Progress stays on this device (and your own account copy if you sync).</li>
+      <li><b>Safe for kids.</b> No chat, no groups, no ads and no AI in Pre-K to 12 Practice. Progress stays on this device (and your own account copy if you sync).</li>
     </ul></section>
   </div>`;
 };
@@ -17904,7 +17904,7 @@ PV.k12 = arg => {
 };
 function k12CourseView(c){
   const w = k12Who(), st = k12CourseStat(c.g, c.sub), nx = k12Next(c.g, c.sub), nm = k12WhoName(w);
-  return `<div class="k12" data-ct>${k12Back('#k12', 'K-12 Practice')}
+  return `<div class="k12" data-ct>${k12Back('#k12', 'Pre-K to 12 Practice')}
   <header class="pagehead"><h1 tabindex="-1">${esc(k12CName(c.g, c.sub))}</h1>
     <p class="lead muted">${st.n} skills${nm ? ` · practicing: <b>${esc(nm)}</b>` : ''}. Do each class in order: learn it, practice it, then pass its test with 80% or better to open the next one.</p></header>
   <section class="band k12-sum"><div class="k12-sumrow"><div>${typeof ring === 'function' ? ring(st.pct, 'passed') : ''}</div><div><p><b>${st.m} of ${st.n}</b> classes passed · <b>${st.st}</b> of ${st.n * 3} stars</p>${meter(st.pct)}
@@ -18015,7 +18015,7 @@ function k12Finish(){
   P.sk[key] = {best:Math.max(r.best, p), stars:Math.max(r.stars, stars), tries:r.tries + 1, last:p, date:new Date().toISOString()};
   T.result = {p, sc, n, stars, newMaster:!was && p >= 80};
   if (typeof kpSet === 'function') kpSet(T);
-  log(`K-12 practice: ${sk ? sk.t : T.sid} (${k12CName(c.g, c.sub)}) ${p}%`);
+  log(`Pre-K to 12 practice: ${sk ? sk.t : T.sid} (${k12CName(c.g, c.sub)}) ${p}%`);
   save();
 }
 function k12Results(c, sk){
@@ -18050,11 +18050,11 @@ function k12Cert(c){
       <h2 class="k12-cert-title">Certificate of Completion</h2>
       <p class="k12-cert-small">This certificate is presented to</p>
       <p class="k12-cert-name">${esc(nm || 'Learner')}</p>
-      <p class="k12-cert-small">for completing the McLearn K-12 Practice course</p>
+      <p class="k12-cert-small">for completing the McLearn Pre-K to 12 Practice course</p>
       <p class="k12-cert-course">${esc(k12CName(c.g, c.sub))}</p>
       <p class="k12-cert-small">by passing all ${st.n} classes with a score of 80% or better on each. Practice stars: ${st.st} of ${st.n * 3}.</p>
       <div class="k12-cert-foot"><div><b>${esc(date)}</b><small>Date completed</small></div><div><b>${esc(code)}</b><small>Certificate number</small></div><div><b>McLearn Media</b><small>Learning Headquarters</small></div></div>
-      <p class="k12-cert-disc">A record of finished practice in McLearn Media's K-12 Practice Center. It is not school credit, a grade placement, a report card or an official record, and McLearn Media is not an accredited school. Skills follow the Common Core State Standards as a reference.</p>
+      <p class="k12-cert-disc">A record of finished practice in McLearn Media's Pre-K to 12 Practice Center. It is not school credit, a grade placement, a report card or an official record, and McLearn Media is not an accredited school. Skills follow the Common Core State Standards as a reference.</p>
     </div></article>
   <section class="band noprint"><h2 class="h4">Classes passed</h2><ol class="k12-certlist">${k12Skills(c.g, c.sub).map(x => { const t = ktRec(c.cid, x.id, w), r = t && t.best >= 80 ? t : k12Rec(c.cid, x.id, w); return `<li>${esc(x.t)} <small class="muted">(${esc(x.std)}, best ${t && t.best >= 80 ? 'class test' : 'practice'} ${r ? r.best : 0}%)</small></li>`; }).join('')}</ol></section>
   </div>`;
@@ -18331,7 +18331,7 @@ function mhAnswer(it, sk, picked, ok){
      course itself (free, works offline). The learner can also send it to the AI tutor (after answering only, so the
      answer key never helps during a question) or save it as feedback for McLearn Media.
    Everything is built on the device from the course data (explanation, whyNot, steps, glossary, lessons): no paid
-   service. K-12 practice uses the same panel in kid mode: no AI and no email, the note is saved on the device for a
+   service. Pre-K to 12 practice uses the same panel in kid mode: no AI and no email, the note is saved on the device for a
    parent or teacher.
    Hooks: solveHTML(q, picked) in quality.js now ends with exWrap(q, picked); mastery.js, games.js and k12.js call
    exWrap directly. Styles in explain.css. Built in after k12.js (see buildpage.py). */
@@ -18532,7 +18532,7 @@ const exSay = z => { const w = document.querySelector(`[data-xw="${z.id}"] .exbo
 function exNote(z, text){
   const {q, picked} = z, kid = z.opt.kid, c = exCourse(q, z.opt);
   const where = [`Question: ${q.q}`, `Right answer: ${q.choices[q.answer]}`, picked != null && picked !== q.answer && q.choices[picked] ? `Learner chose: ${q.choices[picked]}` : ''].filter(Boolean).join('\n');
-  const r = {id:uid(), course:c ? c.title : (kid ? 'K-12 practice' : 'Practice'), kind:kid ? 'K-12 question I didn\'t understand' : 'Explanation feedback', note:String(text || '').trim(), where, page:location.hash || '#home', date:new Date().toISOString()};
+  const r = {id:uid(), course:c ? c.title : (kid ? 'Pre-K to 12 practice' : 'Practice'), kind:kid ? 'K-12 question I didn\'t understand' : 'Explanation feedback', note:String(text || '').trim(), where, page:location.hash || '#home', date:new Date().toISOString()};
   if (typeof reportList === 'function') { reportList().unshift(r); S.reports = S.reports.slice(0, 100); }
   log(kid ? 'Saved a note about a K-12 question' : 'Sent feedback on an explanation'); save();
   return r;
@@ -20547,11 +20547,11 @@ function kpBlock(g, sub){ const L = k12Shuf(k12Skills(g, sub)), out = []; for (c
 V.k12place = () => {
   const Q = KPQ && KPQ.mode === 'place' ? KPQ : null, w = k12Who(), nm = k12WhoName(w), P = k12P(w).place || {};
   if (Q && Q.done) return kpPlaceResult(Q);
-  if (Q) { const n = Q.hist.length * 4 + Q.i + 1; return `<div class="k12" data-ct>${k12Back('#k12', 'K-12 Practice')}<h1 class="h3">Find my starting point: ${KP_SUB[Q.sub]}</h1><div class="band qbox k12-q">
+  if (Q) { const n = Q.hist.length * 4 + Q.i + 1; return `<div class="k12" data-ct>${k12Back('#k12', 'Pre-K to 12 Practice')}<h1 class="h3">Find my starting point: ${KP_SUB[Q.sub]}</h1><div class="band qbox k12-q">
     <p class="muted small">Question ${n} · there is no grade, and no wrong place to start</p>
     ${kpAsk(Q.items[Q.i], 'kpPlacePick', `<div class="row"><button class="btn quiet" data-act="kpPlaceSkip">I don't know this yet</button><button class="btn ghost sm" data-act="kpQuit">Stop</button></div>`)}</div></div>`; }
   const g = k12Grade(w) || '4';
-  return `<div class="k12" data-ct>${k12Back('#k12', 'K-12 Practice')}<header class="pagehead"><h1 tabindex="-1">Find my starting point</h1>
+  return `<div class="k12" data-ct>${k12Back('#k12', 'Pre-K to 12 Practice')}<header class="pagehead"><h1 tabindex="-1">Find my starting point</h1>
     <p class="lead muted">Answer a few questions. They get harder when you know them and easier when you don't. Then we show you where to begin.</p></header>
     <section class="band">${k12WhoBar()}</section>
     <section class="band"><ol class="k12-notes"><li><b>Pick a subject</b> and the grade to begin with. If you are not sure, leave it where it is.</li><li><b>Answer 8 to 24 questions.</b> If you don't know one, press "I don't know this yet". That helps us place you well.</li><li><b>See your starting point</b> and the first skill to practice.</li></ol>
@@ -20579,7 +20579,7 @@ function kpPlaceEnd(){ const Q = KPQ, g = kpStartOf(Q.hist), w = k12Who(), P = k
   kpLogAdd(w, {k:'place', s:Q.sub, g}); const s = k12Store(); if (!s.grade[w]) s.grade[w] = g; save(); redraw(); kpFocus(); }
 function kpPlaceResult(Q){
   const g = Q.start, cid = g + '-' + Q.sub, sk = k12Skills(g, Q.sub), miss = Q.miss.filter(m => m.g === g), first = k12Next(g, Q.sub) || sk[0];
-  return `<div class="k12" data-ct>${k12Back('#k12', 'K-12 Practice')}<div class="band qbox k12-res"><p class="muted">${KP_SUB[Q.sub]}</p><h1 tabindex="-1">Begin at ${k12GName(g)}</h1>
+  return `<div class="k12" data-ct>${k12Back('#k12', 'Pre-K to 12 Practice')}<div class="band qbox k12-res"><p class="muted">${KP_SUB[Q.sub]}</p><h1 tabindex="-1">Begin at ${k12GName(g)}</h1>
     <p>${Q.hist.some(h => h.pass) ? `You showed you know a lot from ${Q.hist.filter(h => h.pass).map(h => k12GName(h.g)).sort((a, b) => kpGi(a.replace('Grade ', '').replace('Kindergarten', 'K')) - kpGi(b.replace('Grade ', '').replace('Kindergarten', 'K'))).join(', ')}.` : 'Beginning here gives you a strong base to build on.'} Everyone starts somewhere, and you can change grades any time.</p>
     <div class="row"><a class="btn" href="#k12/${cid}/${first.id}" data-act="kpQuit">Start: ${esc(first.t)}</a><a class="btn quiet" href="#k12/${cid}" data-act="kpQuit">See every skill</a><button class="btn ghost" data-act="kpAgain">Check another subject</button></div>
     ${miss.length ? `<h2 class="h4">Good skills to work on first</h2><ul>${miss.map(m => `<li><a href="#k12/${cid}/${m.sid}" data-act="kpQuit">${esc(m.t)}</a></li>`).join('')}</ul>` : ''}
@@ -20601,11 +20601,11 @@ function kpDue(w){
 V.k12warm = () => {
   const w = k12Who(), Q = KPQ && KPQ.mode === 'warm' ? KPQ : null, L = kpDue(w), due = L.filter(x => x.late >= 0);
   if (Q && !Q.done) { const q = Q.items[Q.i], it = q.it, a = Q.pick[Q.i]; const body = a == null ? kpAsk(q, 'kpWarmPick') : `<div class="fb ${Q.ok[Q.i] ? 'good' : 'bad'}" role="status"><b>${Q.ok[Q.i] ? 'You remembered!' : 'Not quite.'}</b> ${Q.ok[Q.i] ? '' : `The answer is <b>${k12Html(it.typed ? k12Minus(it.ans) : it.ch[it.a])}</b>. `}${it.why ? k12Html(it.why) : ''}</div><div class="row"><button class="btn" id="kpNext" data-act="kpWarmNext">${Q.i + 1 === Q.items.length ? 'Finish' : 'Next question'}</button>${Q.ok[Q.i] ? '' : `<a class="btn quiet" href="#k12/${q.g}-${q.sub}/${q.sid}" data-act="kpQuit">Learn it again</a>`}</div>`;
-    return `<div class="k12" data-ct>${k12Back('#k12', 'K-12 Practice')}<h1 class="h3">Daily warm-up</h1><div class="band qbox k12-q"><p class="muted small">${esc(q.t)} · ${Q.i + 1} of ${Q.items.length}</p>${a == null ? '' : `<h2 class="k12-qt" tabindex="-1">${k12Html(it.q)}</h2>`}${body}</div></div>`; }
-  if (Q) { const r = Q.ok.filter(Boolean).length; return `<div class="k12" data-ct>${k12Back('#k12', 'K-12 Practice')}<div class="band qbox k12-res"><h1 tabindex="-1">Warm-up done: ${r} of ${Q.items.length}</h1><p>Skills you remembered will come back later. Skills you missed will come back tomorrow.</p>
-    ${Q.ok.some(x => !x) ? `<h2 class="h4">Practice these again</h2><ul>${Q.items.filter((_, i) => !Q.ok[i]).map(q => `<li><a href="#k12/${q.g}-${q.sub}/${q.sid}" data-act="kpQuit">${esc(q.t)}</a></li>`).join('')}</ul>` : ''}<div class="row"><a class="btn" href="#k12" data-act="kpQuit">Back to K-12 Practice</a></div></div></div>`; }
+    return `<div class="k12" data-ct>${k12Back('#k12', 'Pre-K to 12 Practice')}<h1 class="h3">Daily warm-up</h1><div class="band qbox k12-q"><p class="muted small">${esc(q.t)} · ${Q.i + 1} of ${Q.items.length}</p>${a == null ? '' : `<h2 class="k12-qt" tabindex="-1">${k12Html(it.q)}</h2>`}${body}</div></div>`; }
+  if (Q) { const r = Q.ok.filter(Boolean).length; return `<div class="k12" data-ct>${k12Back('#k12', 'Pre-K to 12 Practice')}<div class="band qbox k12-res"><h1 tabindex="-1">Warm-up done: ${r} of ${Q.items.length}</h1><p>Skills you remembered will come back later. Skills you missed will come back tomorrow.</p>
+    ${Q.ok.some(x => !x) ? `<h2 class="h4">Practice these again</h2><ul>${Q.items.filter((_, i) => !Q.ok[i]).map(q => `<li><a href="#k12/${q.g}-${q.sub}/${q.sid}" data-act="kpQuit">${esc(q.t)}</a></li>`).join('')}</ul>` : ''}<div class="row"><a class="btn" href="#k12" data-act="kpQuit">Back to Pre-K to 12 Practice</a></div></div></div>`; }
   const next = L.length && !due.length ? -L[0].late : 0;
-  return `<div class="k12" data-ct>${k12Back('#k12', 'K-12 Practice')}<header class="pagehead"><h1 tabindex="-1">Daily warm-up</h1><p class="lead muted">Up to 8 quick questions from skills you practiced before. Coming back to a skill after a few days helps it stay with you.</p></header>
+  return `<div class="k12" data-ct>${k12Back('#k12', 'Pre-K to 12 Practice')}<header class="pagehead"><h1 tabindex="-1">Daily warm-up</h1><p class="lead muted">Up to 8 quick questions from skills you practiced before. Coming back to a skill after a few days helps it stay with you.</p></header>
     <section class="band">${k12WhoBar()}</section><section class="band">${due.length ? `<p><b>${due.length}</b> skill${due.length === 1 ? ' is' : 's are'} ready to review.</p><button class="btn st-big" data-act="kpWarmGo">${ico('play')}<span>Start the warm-up</span></button>` : L.length ? `<p><b>You are all caught up.</b> Your next review is ready in ${next} day${next === 1 ? '' : 's'}.</p><a class="btn" href="#k12">Practice something new</a>` : `<p>Finish one practice set first. Its skill will come back here the next day.</p><a class="btn" href="#k12">Choose a skill</a>`}</section></div>`;
 };
 A.kpWarmGo = () => { const items = kpDue(k12Who()).filter(x => x.late >= 0).slice(0, 8).map(x => { const q = kpItem(x.c.g, x.c.sub, x.sk); return q && Object.assign(q, {key:x.key}); }).filter(Boolean); if (!items.length) { toast('Nothing is ready to review right now.'); return; } KPQ = {mode:'warm', items, i:0, ok:[], pick:[]}; redraw(); kpFocus(); };
@@ -20645,10 +20645,10 @@ function kpLearner(w, name){
 }
 V.k12report = () => {
   const [a, b] = kpWeek(KPW), who = [['me', k12WhoName('me') || 'Me']].concat(k12Kids().map(k => [k.id, k.name])), L = who.filter(([w]) => w === k12Who() || (k12P(w).log || []).length);
-  return `<div class="k12 kp-report" data-ct><div class="noprint">${k12Back('#k12', 'K-12 Practice')}</div><header class="pagehead"><p class="small muted">McLearn Media · Learning Headquarters</p><h1 tabindex="-1">Weekly learning report</h1><p class="lead muted">${kpD(a)} to ${kpD(b)}, ${b.getFullYear()}</p></header>
+  return `<div class="k12 kp-report" data-ct><div class="noprint">${k12Back('#k12', 'Pre-K to 12 Practice')}</div><header class="pagehead"><p class="small muted">McLearn Media · Learning Headquarters</p><h1 tabindex="-1">Weekly learning report</h1><p class="lead muted">${kpD(a)} to ${kpD(b)}, ${b.getFullYear()}</p></header>
     <div class="row noprint"><button class="btn quiet sm" data-act="kpWk" data-d="1">← Week before</button><button class="btn quiet sm" data-act="kpWk" data-d="-1" ${KPW ? '' : 'disabled'}>Week after →</button><button class="btn sm" data-act="print">Print or save as PDF</button><button class="btn quiet sm" data-act="kpCopy">Copy as a message</button></div>
     ${L.map(([w, n]) => kpLearner(w, n)).join('')}
-    <p class="tiny muted">Covers K-12 Practice on this device since this report was added. It is a record of practice, not a report card, school credit or an official record.</p></div>`;
+    <p class="tiny muted">Covers Pre-K to 12 Practice on this device since this report was added. It is a record of practice, not a report card, school credit or an official record.</p></div>`;
 };
 A.kpWk = b => { KPW = Math.max(0, KPW + +b.dataset.d); redraw(); };
 A.kpCopy = () => { const [a, b] = kpWeek(KPW), t = [`Learning report, ${kpD(a)} to ${kpD(b)}`].concat([['me', k12WhoName('me') || 'Me']].concat(k12Kids().map(k => [k.id, k.name])).filter(([w]) => kpWeekData(w, KPW).L.length).map(([w, n]) => { const D = kpWeekData(w, KPW), need = D.skills.filter(x => x.last < 80).map(x => x.sk.t), good = D.skills.filter(x => x.best >= 80).map(x => x.sk.t), nx = kpNextFor(w, D)[0];
@@ -20795,7 +20795,7 @@ const K12_GAMES = [
   {id:'match', t:'Memory Match', e:'🃏', s:'all', d:'Flip two cards at a time to find the pairs. Use as few flips as you can.'}
 ];
 let KG = null, KG_T = null;
-NAV.push(['k12games', 'Learning games (K-12)']);
+NAV.push(['k12games', 'Learning games (Pre-K to 12)']);
 const k12gStop = () => { if (KG_T) { clearInterval(KG_T); KG_T = null; } };
 const k12gRec = (id, g) => k12P().gm && k12P().gm[id + ':' + g] || null;
 
@@ -20847,9 +20847,9 @@ const k12gCard = (gm, g) => { const r = k12gRec(gm.id, g);
 const k12gBestText = (id, r) => id === 'match' ? `${r.best} flips` : id === 'race' ? `${r.best} facts` : `${r.best} points`;
 function k12GamesBand(g){ return `<div class="k12g-grid">${K12_GAMES.map(gm => k12gCard(gm, g)).join('')}</div>`; }
 V.k12games = () => { const g = k12Grade() || '3', nm = k12WhoName(k12Who());
-  return `<div class="k12" data-ct>${k12Back('#k12', 'K-12 Practice')}
+  return `<div class="k12" data-ct>${k12Back('#k12', 'Pre-K to 12 Practice')}
   <header class="pagehead"><h1 tabindex="-1">🎮 Learning games</h1><p class="lead muted">Games that change with each grade. Play for fun, and the practice happens along the way.${nm ? ` Playing as <b>${esc(nm)}</b>.` : ''}</p></header>
-  <section class="band"><h2 class="h3">${esc(k12GName(g))}</h2><p class="small muted">Change the grade on the <a href="#k12">K-12 Practice</a> page, or pick a grade here:</p>
+  <section class="band"><h2 class="h3">${esc(k12GName(g))}</h2><p class="small muted">Change the grade on the <a href="#k12">Pre-K to 12 Practice</a> page, or pick a grade here:</p>
     <div class="k12-grades" role="group" aria-label="Grade">${K12_GRADES.map(x => `<button class="k12-grade sm${x === g ? ' on' : ''}" data-act="k12Grade" data-g="${x}" aria-pressed="${x === g}" aria-label="${k12GName(x)}"><b>${k12Short(x)}</b></button>`).join('')}</div>
     ${k12GamesBand(g)}</section></div>`;
 };
@@ -21002,7 +21002,7 @@ function k12gEnd(gm){
     <p class="k12g-score">${G.id === 'match' ? `${G.found.size} pairs in ${G.moves} flips` : G.id === 'race' ? `${G.score} math facts${G.clock ? ' in 60 seconds' : ` in ${Math.round((Date.now() - G.t0) / 1000)} seconds`}` : `${G.score} points${max ? ` of ${max}` : ''}`}</p>
     ${k12Stars(stars)}${G.newBest ? `<p class="k12g-newbest">New personal best!</p>` : ''}
     ${missed.length && G.id !== 'match' ? `<details class="k12g-miss"><summary>Practice these again (${missed.length})</summary><ul>${missed.map(x => `<li>${G.id === 'race' ? `${esc(x[0])} = <b>${esc(kNeg(x[1]))}</b>` : G.id === 'sort' ? `${esc(x[0])}: ${esc(x[1])}` : `<b>${esc(x[0])}</b>${x[1] && x[1] !== x[0] ? ` (you wrote ${esc(x[1])})` : ''}`}</li>`).join('')}</ul></details>` : ''}
-    <div class="row"><button class="btn" data-act="k12gAgain">Play again</button><a class="btn quiet" href="#k12games">More games</a><a class="btn ghost" href="#k12">K-12 Practice</a></div></section>`;
+    <div class="row"><button class="btn" data-act="k12gAgain">Play again</button><a class="btn quiet" href="#k12games">More games</a><a class="btn ghost" href="#k12">Pre-K to 12 Practice</a></div></section>`;
 }
 
 /* ---------- Typing ---------- */
@@ -21078,7 +21078,7 @@ const MLGate = (() => {
 })();
 
 /* ===================== K-12 tests for every grade (k12test.js) =====================
-   Built on the K-12 Practice engine (k12.js). Data: K12T in k12tests-data.js (k12tests.py), one hands-on activity and,
+   Built on the Pre-K to 12 Practice engine (k12.js). Data: K12T in k12tests-data.js (k12tests.py), one hands-on activity and,
    where the practice set is fixed, 5 questions that are not in practice.
    #k12t/<grade>                 tests for a grade: class tests, subject tests, quarter tests, final
    #k12t/<grade>-<sub>/<skill>   Test your knowledge: activity, then 5 questions
@@ -21090,7 +21090,10 @@ const MLGate = (() => {
 const KT_PASS = 80, KT_MASTER = 90, KT_DRAFT = 'mclearn_k12test_v1';
 let KT = null, KT_OPEN = false;
 const ktP = w => { const p = k12P(w); p.ct = p.ct || {}; p.gt = p.gt || {}; return p; };
-const ktRec = (cid, sid, w) => ktP(w).ct[cid + ':' + sid] || null, ktOK = r => !!r && r.best >= KT_PASS, ktActDone = K => !!K && (!K.act || (!!K.as && K.as.got.length === (K.act.k === 's' ? K.as.I.length : K.act.g.length)));
+/* A class passed on a grade's own page (grade-3.html and so on) counts here for the first learner. Read only. */
+let KT_PG = {at:0, m:{}};
+const ktPage = (cid, sid) => { const n = Date.now(), g = cid.split('-')[0].toLowerCase(); if (n - KT_PG.at > 1500) KT_PG = {at:n, m:{}}; if (!(g in KT_PG.m)) { let c = null; if (g !== '5') try { c = ((JSON.parse(localStorage.getItem('mclearn_grade' + g + '_v1') || 'null') || {}).k || {})['Learner 1'].c; } catch (e) {} KT_PG.m[g] = c || null; } const r = KT_PG.m[g] && KT_PG.m[g][cid + '/' + sid]; return r && r.b >= 80 ? {best:Math.min(100, r.b), n:r.n || 1, page:1} : null; };
+const ktRec = (cid, sid, w) => { const r = ktP(w).ct[cid + ':' + sid] || null; if ((r && r.best >= 80) || (w || k12Who()) !== 'me') return r; return ktPage(cid, sid) || r; }, ktOK = r => !!r && r.best >= KT_PASS, ktActDone = K => !!K && (!K.act || (!!K.as && K.as.got.length === (K.act.k === 's' ? K.as.I.length : K.act.g.length)));
 const ktBadge = r => !r || !r.n ? '' : r.best >= KT_PASS ? MLGate.badge(r.best) : `Not yet: ${r.best}%`;
 const ktAll = g => k12Subs(g).flatMap(sub => k12Skills(g, sub).map((sk, i, a) => ({sk, sub, cid:`${g}-${sub}`, q:1 + Math.floor(i * 4 / a.length)})));
 const ktTests = g => [...k12Subs(g).map(sub => ({id:sub, t:`${k12CName(g, sub)} test`, per:2, list:ktAll(g).filter(x => x.sub === sub)})),
@@ -21130,8 +21133,8 @@ const ktWrap = h => `<div class="k12 kt" data-ct>${h}</div>`;
 const ktRow = (href, t, st) => `<li><a href="${href}">${esc(t)}</a><span class="small muted">${esc(st)}</span></li>`;
 function ktHome(g){
   const P = ktP(), A2 = ktAll(g), n = A2.filter(x => ktMet(x.cid, x.sk.id)).length, nm = k12WhoName(k12Who()), T = ktTests(g), st = t => { const r = P.gt[g + ':' + t.id]; return ktDraft(g + '/' + t.id) ? 'Started' : r ? `${r.best}% best${r.best >= KT_PASS ? ' ✓' : ''}` : 'Not taken'; };
-  return ktWrap(`${k12Back('#k12', 'K-12 Practice')}<header class="pagehead"><h1 tabindex="-1">Tests for ${esc(g === 'K' ? 'Kindergarten' : 'Grade ' + g)}</h1><p class="lead muted">${nm ? `For <b>${esc(nm)}</b>. ` : ''}Pick a class. Do the activity, then answer 5 questions. ${KT_PASS}% passes and opens the next class. Try as many times as you like. <a href="#overrides">How passing works</a></p></header>
-  ${g === '5' ? `<section class="band"><h2 class="h3">Grade 5 has its own full set</h2><p>It has 54 lessons with practice, class tests, unit tests, quarter tests and a final.</p><a class="btn" href="grade5.html">Open Grade 5</a></section>` : ''}
+  return ktWrap(`${k12Back('#k12', 'Pre-K to 12 Practice')}<header class="pagehead"><h1 tabindex="-1">Tests for ${esc(g === 'K' ? 'Kindergarten' : 'Grade ' + g)}</h1><p class="lead muted">${nm ? `For <b>${esc(nm)}</b>. ` : ''}Pick a class. Do the activity, then answer 5 questions. ${KT_PASS}% passes and opens the next class. Try as many times as you like. <a href="#overrides">How passing works</a></p></header>
+  ${typeof grBand === 'function' ? grBand(g) : ''}
   <section class="band"><p><b>${n} of ${A2.length}</b> classes passed</p>${meter(Math.round(100 * n / A2.length))}</section>
   ${k12Subs(g).map(sub => `<section class="band"><h2 class="h3">${esc(k12CName(g, sub))}</h2><ul class="kt-list">${A2.filter(x => x.sub === sub).map(x => ktRow(`#k12t/${x.cid}/${x.sk.id}`, x.sk.t, ktBadge(ktRec(x.cid, x.sk.id)) || (ktWas(x.cid, x.sk.id) ? '✓ Finished earlier' : ktPre(x.cid, x.sk.id) ? 'Locked' : ktOpenBy(x.cid, x.sk.id) ? 'Opened by a grown-up' : 'Not taken'))).join('')}</ul><a class="btn sm" href="#k12t/${g}/${sub}">Take the whole subject test</a> <span class="small muted">${st(T.find(t => t.id === sub))}</span></section>`).join('')}
   <section class="band"><h2 class="h3">Bigger tests</h2><ul class="kt-list">${T.filter(t => /^q|final/.test(t.id)).map(t => ktRow(`#k12t/${g}/${t.id}`, t.t, st(t))).join('')}</ul></section>
@@ -23242,7 +23245,7 @@ function roomFold(el, title, sub, key){ if (!el || el.closest('.rm-more')) retur
   d.innerHTML = `<summary><span>${esc(title)}<small>${esc(sub)}</small></span></summary><div class="in"></div>`; el.before(d); d.querySelector('.in').appendChild(el); const h = el.querySelector('h2'); if (h) h.classList.add('sr'); return d; }
 function roomHome(){
   const h = document.querySelector('#main .st-home'); if (!h || h.querySelector('.rm-six')) return;
-  const next = h.querySelector('.st-next'), T = [['#learning', 'learning', tx('My courses', 'Mis cursos'), tx('Pick up where you stopped', 'Sigue donde quedaste')], ['#schools', 'schools', tx('Find a course', 'Buscar un curso'), tx('Look by school', 'Busca por escuela')], ['#practice', 'practice', tx('Practice', 'Practicar'), tx('Questions with reasons', 'Preguntas explicadas')], ['#writing', 'writing', tx('Writing center', 'Centro de escritura'), tx('Papers, books, emails', 'Trabajos, libros, correos')], ['kids/', 'family', tx('Elementary school', 'Escuela primaria'), tx('Kindergarten to grade 5', 'Kínder a 5.º grado')], ['#studyhelp', 'chat', tx('Get help', 'Pedir ayuda'), tx('Tutor and counselor', 'Tutor y consejero')]];
+  const next = h.querySelector('.st-next'), T = [['#learning', 'learning', tx('My courses', 'Mis cursos'), tx('Pick up where you stopped', 'Sigue donde quedaste')], ['#schools', 'schools', tx('Find a course', 'Buscar un curso'), tx('Look by school', 'Busca por escuela')], ['#practice', 'practice', tx('Practice', 'Practicar'), tx('Questions with reasons', 'Preguntas explicadas')], ['#writing', 'writing', tx('Writing center', 'Centro de escritura'), tx('Papers, books, emails', 'Trabajos, libros, correos')], ['#grades', 'family', tx('Pre-K to 12', 'Prekínder a 12.º'), tx('Every grade and its classes', 'Cada grado y sus clases')], ['#studyhelp', 'chat', tx('Get help', 'Pedir ayuda'), tx('Tutor and counselor', 'Tutor y consejero')]];
   const six = document.createElement('section'); six.className = 'st-sec rm-six'; six.innerHTML = `<h2 class="st-h">${esc(tx('What do you want to do?', '¿Qué quieres hacer?'))}</h2><nav class="st-grid" aria-label="${esc(tx('Main choices', 'Opciones principales'))}">${T.map(t => stTile(t)).join('')}</nav>`;
   (next || h.firstElementChild).after(six); six.insertAdjacentHTML('beforeend', tourLink());
   const all = [...h.children].filter(e => e !== six && e !== next && !e.matches('header,.st-anchor,.st-note,.rm-more') && !(e.querySelector('#stmine')));
@@ -23276,7 +23279,7 @@ const GUIDES = {
   games:['Games', ['Pick a game. Then pick a course.', 'The questions come from your courses, so you are learning while you play.']],
   jobs:['Jobs and careers', ['Take the match quiz to find jobs that may fit you.', 'Build a résumé and a cover letter. Then keep track of where you applied.', 'Always check job details on the employer’s own site. Never pay to get a job.']],
   explore:['Course catalog', ['Type a word in the search box, or use the filters.', 'Tap a course to read about it before you start.']],
-  k12:['K-12 practice', ['Pick a grade. Then pick a subject.', 'Each skill has a short lesson and a practice set. Stars show how well you know it.']],
+  k12:['Pre-K to 12 practice', ['Pick a grade. Then pick a subject.', 'Each skill has a short lesson and a practice set. Stars show how well you know it.']],
   homeschool:['Homeschool', ['Add each child with a first name or nickname only.', 'Make a plan, log the days, and print report cards.', 'Check your own state’s rules. They are not the same everywhere.']],
   instructor:['Instructor workspace', ['Make a course, edit one, or bring in a course file.', 'Classes let you assign lessons and see how students are doing.', 'Class kit prints handouts and answer keys.']]
 };
@@ -23605,7 +23608,7 @@ const kwMix = g => { const L = [], a = k12Skills(g, 'math').map(s => ['math', s]
 const kwNextStop = g => kwMix(g).find(([sub, s]) => !k12Mastered(kwCid(g, sub), s.id));
 const kwTile = (href, e, t, d, c, x = '') => `<a class="kw-tile" style="--c:${c}" href="${href}"><span class="kw-e" aria-hidden="true">${e}</span><b>${esc(t)}</b><small>${esc(d)}</small>${x}</a>`;
 V.kids = () => { const g = kwG(), p = kwP(), nm = k12WhoName(k12Who()), nx = kwNextStop(g), L = kwMix(g), dn = L.filter(([sub, s]) => kwLevel(kwCid(g, sub), s.id) >= 3).length, fr = Object.keys(p.fr);
-  return `<div class="kw" data-ct>${kwBar('#k12', 'All K-12 courses')}
+  return `<div class="kw" data-ct>${kwBar('#k12', 'All Pre-K to 12 courses')}
   <header class="kw-top"><div class="kw-hero">${kwMe()}</div><div><h1 tabindex="-1">Hi${nm ? ', ' + esc(nm) : ''}!</h1><p>What do you want to learn today?</p>${typeof k12WhoBar === 'function' && k12Kids().length ? k12WhoBar() : ''}</div>${fr.length ? `<div class="kw-pal">${kwFriend(fr.at(-1), 'happy')}</div>` : ''}</header>
   <div class="kw-grades" role="radiogroup" aria-label="My grade">${KW_G.map(x => `<button role="radio" aria-checked="${x === g}" data-act="k12Grade" data-g="${x}" aria-label="${esc(k12GName(x))}">${x}</button>`).join('')}</div>
   ${nx ? `<a class="kw-play" href="#k12/${kwCid(g, nx[0])}/${nx[1].id}"><span aria-hidden="true">▶</span><b>Play</b><small>Next: ${esc(nx[1].t)}</small></a>` : `<a class="kw-play" href="#kids/quest"><span aria-hidden="true">🏆</span><b>You finished ${esc(k12GName(g))}!</b><small>Play a quest or pick the next grade</small></a>`}
@@ -23621,7 +23624,7 @@ V.kids = () => { const g = kwG(), p = kwP(), nm = k12WhoName(k12Who()), nx = kwN
     ${kwTile('#kids/friends', '🐾', 'My friends', `${fr.length} met`, '#e8dccb')}
     ${kwTile('#kids/room', '🛋️', 'My room', 'Spend sparks', '#ffd9ec')}
   </div>
-  <details class="band kw-adult"><summary>For grown-ups</summary><p>Kids World uses the same skills, videos and standards as the <a href="#k12">K-12 courses</a>. A stop lights up when a practice set or a climb reaches 80. The next one opens after the class test is passed. Sparks come only from learning and cannot be bought. There are no ads and no chat.</p>${kwReport()}<p><a href="kids/">Elementary school lessons and avatar maker</a> · <a href="#classroom">Teacher tools</a></p></details></div>`; };
+  <details class="band kw-adult"><summary>For grown-ups</summary><p>Kids World uses the same skills, videos and standards as the <a href="#k12">Pre-K to 12 courses</a>. A stop lights up when a practice set or a climb reaches 80. The next one opens after the class test is passed. Sparks come only from learning and cannot be bought. There are no ads and no chat.</p>${kwReport()}<p><a href="kids/">Elementary school lessons and avatar maker</a> · <a href="#classroom">Teacher tools</a></p></details></div>`; };
 function kwReport(){ const p = kwP(), g = kwG(), rows = ['math', 'ela'].map(sub => { const cid = kwCid(g, sub), S = k12Skills(g, sub), n = [0, 0, 0, 0, 0]; S.forEach(s => n[kwLevel(cid, s.id)]++); return `<tr><th scope="row">${sub === 'math' ? 'Math' : 'Reading'}</th>${n.map(x => `<td>${x}</td>`).join('')}<td>${p.lv[sub] ? esc(k12GName(p.lv[sub].g)) : 'Not checked'}</td></tr>`; }).join('');
   return `<div class="k12-tablewrap"><table class="k12-table"><caption>${esc(k12GName(g))} skills</caption><thead><tr><th></th>${KW_ML.map(m => `<th scope="col">${m[0]}</th>`).join('')}<th scope="col">Level Check</th></tr></thead><tbody>${rows}</tbody></table></div>`; }
 const KW_LAND = [['Sunny Shore', '#bfe6f5', '🏖️ 🐚 ⛵'], ['Whisper Woods', '#cdeec4', '🌲 🍄 🌿'], ['Golden Hills', '#ffe6a6', '🌻 🐝 🏡'], ['Crystal Caves', '#ddd0f7', '💎 🔮 🪨'], ['Cloud Town', '#d8ecff', '☁️ 🎈 🌈'], ['Star Harbor', '#c9d3f5', '🌙 ⭐ 🚀']];
@@ -23827,12 +23830,33 @@ V.studyhall = () => {
   <section class="band" aria-labelledby="shh"><h2 id="shh" class="h3">Help shelf</h2><ul class="sh-next">${(kidly ? [['#kids/books', 'Story shelf', 'Read or listen to a story'], ['#k12t/' + g, 'Test your knowledge', 'One activity and 5 questions'], ['#k12games', 'Learning games', 'Math, spelling and sorting'], ['#k12place', 'Too easy or too hard?', 'Find my starting point'], ['#kids', 'Kids World', 'Map, quests and friends']] : [['#writing', 'Writing center', 'Plan, draft and check a paper'], ['#reading', 'Reading Room', 'Read or listen, then check yourself'], ['#thinkgym', 'Thinking Gym', 'Focus, memory and patterns'], ['#k12place', 'Too easy or too hard?', 'Find my starting point'], ['#k12t/' + g, 'Test your knowledge', 'Class tests, quarter tests and a final'], ['#k12games', 'Learning games', 'Quick practice']]).filter(([h]) => { const k = h.slice(1).split('/')[0]; return V[k] || PV[k]; }).map(([h, t, d]) => `<li><a href="${h}"><b>${t}</b><small>${d}</small></a></li>`).join('')}</ul></section></div>`;
 };
 /* ---------- Links from K-12, Homeschool and one child's page ---------- */
-const sdCard = () => `<section class="band sd-card noprint"><div><h2 class="h3">🏫 School Day</h2><p>Class periods for every grade, in the order schools run them, with a year plan and a study hall.</p></div><div class="row"><a class="btn" href="#schoolday">Start my School Day</a><a class="btn quiet" href="#studyhall">Study hall</a><a class="btn quiet" href="academy.html">Learning studio</a><a class="btn quiet" href="grade5.html">Grade 5 practice and tests</a></div></section>`;
+const sdCard = () => `<section class="band sd-card noprint"><div><h2 class="h3">🏫 School Day</h2><p>Class periods for every grade, in the order schools run them, with a year plan and a study hall.</p></div><div class="row"><a class="btn" href="#schoolday">Start my School Day</a><a class="btn quiet" href="#studyhall">Study hall</a><a class="btn quiet" href="academy.html">Learning studio</a><a class="btn quiet" href="#grades">Pre-K to 12 grade pages</a></div></section>`;
 { const k = V.k12; V.k12 = () => k().replace('<section class="band">', sdCard() + '<section class="band">'); const h = V.homeschool; V.homeschool = () => h().replace(/<section class="sec band k12-hs">/, sdCard().replace('<section class="band', '<section class="sec band') + '<section class="sec band k12-hs">');
   const c = PV.hs; PV.hs = id => { const html = c(id), kid = hsKid(id); if (!kid || !K12_GRADES.includes(String(kid.grade))) return html; const d = sdSet(kid.id).days, wk = Object.keys(d).sort().slice(-5).filter(x => Object.keys(d[x].done || {}).length);
     return html.replace('<section class="sec band"><h2>This week</h2>', `<section class="sec band sd-card noprint"><div><h2>${esc(kid.name)}'s School Day</h2><p>${esc(hsGradeName(kid.grade))} classes, hour by hour. At the end of the day, one tap saves the classes and minutes to this record.</p>${wk.length ? `<p class="small">Last school days: ${wk.map(x => esc(fmtDate(hsDate(x)))).join(', ')}</p>` : ''}</div><div class="row"><button class="btn" data-act="sdOpen" data-kid="${esc(id)}">Open today's classes</button><button class="btn quiet" data-act="sdOpen" data-kid="${esc(id)}" data-h="schoolday/year">Year plan</button><button class="btn quiet" data-act="sdSubjects" data-kid="${esc(id)}">Add all the grade's subjects</button></div></section><section class="sec band"><h2>This week</h2>`); }; }
 /* Test hook, used by tests/run52-schoolday.js only (?k12test). */
 if (/[?&]k12test\b/.test(location.search)) Object.assign(window, {k12Store, k12P, k12Who, k12Subs, k12Skills, redraw, sdPlan});
+
+/* Written by grades/build.py from grades/required.py. */
+const GR_REQ = {"6": [["English Language Arts", "", 1], ["Math", "", 1], ["Earth and Space Science", "", 1], ["Ancient Civilizations", "", 1], ["P.E. and health", "", 0], ["Art, music or band", "", 0]], "7": [["English Language Arts", "", 1], ["Math", "", 1], ["Life Science", "", 1], ["World History", "", 1], ["P.E. and health", "", 0], ["Art, music or band", "", 0]], "8": [["English Language Arts", "", 1], ["Math", "", 1], ["Physical Science", "", 1], ["U.S. History to 1877", "", 1], ["P.E. and health", "", 0], ["Art, music or band", "", 0], ["Ready for more? Algebra I", "1", 0], ["Ready for more? Mississippi Studies", "½", 0]], "9": [["English I", "1", 1], ["Algebra I", "1", 1], ["Biology", "1", 1], ["World History", "1", 1], ["State studies (Mississippi Studies)", "½", 1], ["Physical education", "½", 1], ["Technology or computer science", "1", 1]], "10": [["English II", "1", 1], ["Geometry", "1", 0], ["Chemistry or another science", "1", 0], ["U.S. History", "1", 1], ["Health", "½", 1], ["The arts", "1", 1]], "11": [["English III", "1", 0], ["Algebra II or another math", "1", 0], ["Physics or another science", "1", 0], ["U.S. Government", "½", 1], ["College and career readiness", "1", 1]], "12": [["English IV", "1", 0], ["A fourth math class", "1", 0], ["Economics", "½", 1], ["Electives you still need", "", 0]]};
+
+/* ===================== Every grade, Pre-K to 12 (grades.js) =====================
+   #grades   one door for each grade: its own page (grade-k.html ... grade-12.html, grade5.html, prek.html), with the required classes for
+   grades 6 to 12 and a link to the credits guide. GR_REQ is written by grades/build.py from grades/required.py, so the app and the pages agree. */
+NAV.push(['grades', 'Grades, Pre-K to 12']);
+I.grades = I.grades || '<path d="M3 20h18M5 20V10h4v10M10 20V6h4v14M15 20V3h4v17"/>';
+const grFile = g => g === 'PK' ? 'prek.html' : g === '5' ? 'grade5.html' : `grade-${String(g).toLowerCase()}.html`;
+const GR_BANDS = [['Little ones', ['PK', 'K', '1', '2'], 'Games, pictures, songs and short classes. A grown-up helps.'], ['Elementary', ['3', '4', '5'], 'Classes, practice, unit tests and a final.'], ['Junior high and middle school', ['6', '7', '8'], 'Required classes are listed first.'], ['High school', ['9', '10', '11', '12'], 'Required classes and credits for each year.']];
+const GR_SUB = {PK:'60 games and every letter', K:'Kindergarten', 9:'Freshman', 10:'Sophomore', 11:'Junior', 12:'Senior'};
+const grCard = g => { const n = g === 'PK' ? 0 : g === '5' ? 54 : ktAll(g).length, R = GR_REQ[g] || [], my = g !== 'PK' && k12Grade(k12Who()) === g;
+  return `<li class="gr-card${my ? ' me' : ''}"><a class="gr-go" href="${grFile(g)}"><b>${g === 'PK' ? 'Pre-K' : g === 'K' ? 'K' : g}</b><span>${esc(GR_SUB[g] || 'Grade ' + g)}<small>${my ? 'My grade · ' : ''}${g === 'PK' ? 'Ages 3 to 5' : n + ' classes, with tests'}</small></span></a>${R.length ? `<details><summary>Required classes${+g > 8 ? ' this year' : ''}</summary><ul>${R.map(r => `<li>${esc(r[0])}${r[1] ? ` <small>${esc(r[1])} credit</small>` : ''}${r[2] ? ' <span class="tag">Required</span>' : +g > 8 && r[1] ? ' <span class="tag">Required credit</span>' : ''}</li>`).join('')}</ul>${+g > 8 ? '<p class="tiny muted">Required means that exact class. Required credit means another class in that subject may count. This follows Mississippi\'s 24-credit diploma. Your school decides the year.</p>' : ''}<a class="small" href="${grFile(g)}#required">See them with the lessons</a></details>` : ''}</li>`; };
+V.grades = () => `<div class="grades"><header class="pagehead"><h1 tabindex="-1">Pre-K to 12</h1><p class="lead muted">Pick a grade. Each one has its own page with lessons, practice and tests.</p></header>
+  ${GR_BANDS.map(([t, L, d]) => `<section class="band"><h2 class="h3">${esc(t)}</h2><p class="small muted">${esc(d)}</p><ul class="gr-grid">${L.map(grCard).join('')}</ul></section>`).join('')}
+  <section class="band gr-cr"><div><h2 class="h3">Credits: what they are and why they matter</h2><p>High school credits and college hours in plain words. Count yours, see if you are on pace, and learn what to do if you fall behind. One version for students, one for parents.</p></div><div class="row"><a class="btn" href="credits.html#high-student">For students</a><a class="btn" href="credits.html#high-parent">For parents</a><a class="btn quiet" href="credits.html#college-student">College credits</a></div></section>
+  <section class="band"><h2 class="h3">More for school</h2><div class="row"><a class="btn quiet" href="#schoolday">School Day</a><a class="btn quiet" href="#k12">Practice by subject</a><a class="btn quiet" href="kids/">Kids Place, K to 5</a><a class="btn quiet" href="academy.html">Learning studio</a><a class="btn quiet" href="#homeschool">Homeschool</a></div><p class="tiny muted">For learning at home. McLearn Media is not an accredited school and gives no school credit. A teacher has not reviewed these pages yet.</p></section></div>`;
+/* The practice hub and a grade's tests page lead to that grade's own page. */
+const grBand = g => `<section class="band sd-card noprint gr-own"><div><h2 class="h3">${g ? esc(k12GName(g)) + ' has its own page' : 'Every grade has its own page'}</h2><p>${+g > 5 ? 'Required classes, lessons' : 'Lessons'}, practice, unit tests, quarter tests and a final.</p></div><div class="row">${g ? `<a class="btn" href="${grFile(g)}">Open ${esc(k12GName(g))}</a>` : ''}<a class="btn quiet" href="#grades">All grades</a><a class="btn quiet" href="prek.html">Pre-K</a>${+g > 7 ? '<a class="btn quiet" href="credits.html">How credits work</a>' : ''}</div></section>`;
+{ const k = V.k12; V.k12 = () => k().replace('<section class="band">', grBand(k12Grade(k12Who())) + '<section class="band">'); const s = V.schoolday; V.schoolday = () => s().replace(/<\/header>/, '</header><p class="noprint"><a href="prek.html">Have a little one? Open Pre-K</a> · <a href="#grades">All grades</a></p>'); }
 
 /* ===================== Questions in the natural voice (qvoice.js) =====================
    Every course question can be heard: the question and its choices before answering, and afterwards the right answer, the
@@ -24112,7 +24136,7 @@ palIndex=function(){const entries=introSearch();if(Array.isArray(entries))entrie
 
 /* ===================== Boot ===================== */
 /* Five learner areas, then a separate instructor workspace (collapsed unless you are in it). */
-const NAVG = [['Home', ['home','enroll','schedule','coach','counselor','break','goodbye']], ['Learn', ['explore','academic','original','finance','languages','moneytools','aidfinder','pathway','mystate','homeschool','kids','k12','k12games','professor','packs','writing','manuals','promptlab','thinkgym']],
+const NAVG = [['Home', ['home','enroll','schedule','coach','counselor','break','goodbye']], ['Learn', ['explore','academic','original','finance','languages','moneytools','aidfinder','pathway','mystate','homeschool','grades','kids','k12','k12games','professor','packs','writing','manuals','promptlab','thinkgym']],
   ['Practice', ['practice','games','reading','review','roadmap','tutor','insights','testday']], ['Jobs and careers', ['jobs','careermatch','jobsearch','resume','coverletter','jobtracker','careers','govjobs']], ['My progress', ['learning','record','portfolio','achievements','rewards','groups']],
   ['My account', ['account','plans','preferences','help','request','privacy','terms']]];
 const NAVX = ['Instructor workspace', ['instructor','studio','classkit','school']];

@@ -8,7 +8,7 @@
      course itself (free, works offline). The learner can also send it to the AI tutor (after answering only, so the
      answer key never helps during a question) or save it as feedback for McLearn Media.
    Everything is built on the device from the course data (explanation, whyNot, steps, glossary, lessons): no paid
-   service. K-12 practice uses the same panel in kid mode: no AI and no email, the note is saved on the device for a
+   service. Pre-K to 12 practice uses the same panel in kid mode: no AI and no email, the note is saved on the device for a
    parent or teacher.
    Hooks: solveHTML(q, picked) in quality.js now ends with exWrap(q, picked); mastery.js, games.js and k12.js call
    exWrap directly. Styles in explain.css. Built in after k12.js (see buildpage.py). */
@@ -209,7 +209,7 @@ const exSay = z => { const w = document.querySelector(`[data-xw="${z.id}"] .exbo
 function exNote(z, text){
   const {q, picked} = z, kid = z.opt.kid, c = exCourse(q, z.opt);
   const where = [`Question: ${q.q}`, `Right answer: ${q.choices[q.answer]}`, picked != null && picked !== q.answer && q.choices[picked] ? `Learner chose: ${q.choices[picked]}` : ''].filter(Boolean).join('\n');
-  const r = {id:uid(), course:c ? c.title : (kid ? 'K-12 practice' : 'Practice'), kind:kid ? 'K-12 question I didn\'t understand' : 'Explanation feedback', note:String(text || '').trim(), where, page:location.hash || '#home', date:new Date().toISOString()};
+  const r = {id:uid(), course:c ? c.title : (kid ? 'Pre-K to 12 practice' : 'Practice'), kind:kid ? 'K-12 question I didn\'t understand' : 'Explanation feedback', note:String(text || '').trim(), where, page:location.hash || '#home', date:new Date().toISOString()};
   if (typeof reportList === 'function') { reportList().unshift(r); S.reports = S.reports.slice(0, 100); }
   log(kid ? 'Saved a note about a K-12 question' : 'Sent feedback on an explanation'); save();
   return r;

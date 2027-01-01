@@ -1,5 +1,5 @@
 /* ===================== K-12 tests for every grade (k12test.js) =====================
-   Built on the K-12 Practice engine (k12.js). Data: K12T in k12tests-data.js (k12tests.py), one hands-on activity and,
+   Built on the Pre-K to 12 Practice engine (k12.js). Data: K12T in k12tests-data.js (k12tests.py), one hands-on activity and,
    where the practice set is fixed, 5 questions that are not in practice.
    #k12t/<grade>                 tests for a grade: class tests, subject tests, quarter tests, final
    #k12t/<grade>-<sub>/<skill>   Test your knowledge: activity, then 5 questions
@@ -11,7 +11,10 @@
 const KT_PASS = 80, KT_MASTER = 90, KT_DRAFT = 'mclearn_k12test_v1';
 let KT = null, KT_OPEN = false;
 const ktP = w => { const p = k12P(w); p.ct = p.ct || {}; p.gt = p.gt || {}; return p; };
-const ktRec = (cid, sid, w) => ktP(w).ct[cid + ':' + sid] || null, ktOK = r => !!r && r.best >= KT_PASS, ktActDone = K => !!K && (!K.act || (!!K.as && K.as.got.length === (K.act.k === 's' ? K.as.I.length : K.act.g.length)));
+/* A class passed on a grade's own page (grade-3.html and so on) counts here for the first learner. Read only. */
+let KT_PG = {at:0, m:{}};
+const ktPage = (cid, sid) => { const n = Date.now(), g = cid.split('-')[0].toLowerCase(); if (n - KT_PG.at > 1500) KT_PG = {at:n, m:{}}; if (!(g in KT_PG.m)) { let c = null; if (g !== '5') try { c = ((JSON.parse(localStorage.getItem('mclearn_grade' + g + '_v1') || 'null') || {}).k || {})['Learner 1'].c; } catch (e) {} KT_PG.m[g] = c || null; } const r = KT_PG.m[g] && KT_PG.m[g][cid + '/' + sid]; return r && r.b >= 80 ? {best:Math.min(100, r.b), n:r.n || 1, page:1} : null; };
+const ktRec = (cid, sid, w) => { const r = ktP(w).ct[cid + ':' + sid] || null; if ((r && r.best >= 80) || (w || k12Who()) !== 'me') return r; return ktPage(cid, sid) || r; }, ktOK = r => !!r && r.best >= KT_PASS, ktActDone = K => !!K && (!K.act || (!!K.as && K.as.got.length === (K.act.k === 's' ? K.as.I.length : K.act.g.length)));
 const ktBadge = r => !r || !r.n ? '' : r.best >= KT_PASS ? MLGate.badge(r.best) : `Not yet: ${r.best}%`;
 const ktAll = g => k12Subs(g).flatMap(sub => k12Skills(g, sub).map((sk, i, a) => ({sk, sub, cid:`${g}-${sub}`, q:1 + Math.floor(i * 4 / a.length)})));
 const ktTests = g => [...k12Subs(g).map(sub => ({id:sub, t:`${k12CName(g, sub)} test`, per:2, list:ktAll(g).filter(x => x.sub === sub)})),
@@ -51,8 +54,8 @@ const ktWrap = h => `<div class="k12 kt" data-ct>${h}</div>`;
 const ktRow = (href, t, st) => `<li><a href="${href}">${esc(t)}</a><span class="small muted">${esc(st)}</span></li>`;
 function ktHome(g){
   const P = ktP(), A2 = ktAll(g), n = A2.filter(x => ktMet(x.cid, x.sk.id)).length, nm = k12WhoName(k12Who()), T = ktTests(g), st = t => { const r = P.gt[g + ':' + t.id]; return ktDraft(g + '/' + t.id) ? 'Started' : r ? `${r.best}% best${r.best >= KT_PASS ? ' ✓' : ''}` : 'Not taken'; };
-  return ktWrap(`${k12Back('#k12', 'K-12 Practice')}<header class="pagehead"><h1 tabindex="-1">Tests for ${esc(g === 'K' ? 'Kindergarten' : 'Grade ' + g)}</h1><p class="lead muted">${nm ? `For <b>${esc(nm)}</b>. ` : ''}Pick a class. Do the activity, then answer 5 questions. ${KT_PASS}% passes and opens the next class. Try as many times as you like. <a href="#overrides">How passing works</a></p></header>
-  ${g === '5' ? `<section class="band"><h2 class="h3">Grade 5 has its own full set</h2><p>It has 54 lessons with practice, class tests, unit tests, quarter tests and a final.</p><a class="btn" href="grade5.html">Open Grade 5</a></section>` : ''}
+  return ktWrap(`${k12Back('#k12', 'Pre-K to 12 Practice')}<header class="pagehead"><h1 tabindex="-1">Tests for ${esc(g === 'K' ? 'Kindergarten' : 'Grade ' + g)}</h1><p class="lead muted">${nm ? `For <b>${esc(nm)}</b>. ` : ''}Pick a class. Do the activity, then answer 5 questions. ${KT_PASS}% passes and opens the next class. Try as many times as you like. <a href="#overrides">How passing works</a></p></header>
+  ${typeof grBand === 'function' ? grBand(g) : ''}
   <section class="band"><p><b>${n} of ${A2.length}</b> classes passed</p>${meter(Math.round(100 * n / A2.length))}</section>
   ${k12Subs(g).map(sub => `<section class="band"><h2 class="h3">${esc(k12CName(g, sub))}</h2><ul class="kt-list">${A2.filter(x => x.sub === sub).map(x => ktRow(`#k12t/${x.cid}/${x.sk.id}`, x.sk.t, ktBadge(ktRec(x.cid, x.sk.id)) || (ktWas(x.cid, x.sk.id) ? '✓ Finished earlier' : ktPre(x.cid, x.sk.id) ? 'Locked' : ktOpenBy(x.cid, x.sk.id) ? 'Opened by a grown-up' : 'Not taken'))).join('')}</ul><a class="btn sm" href="#k12t/${g}/${sub}">Take the whole subject test</a> <span class="small muted">${st(T.find(t => t.id === sub))}</span></section>`).join('')}
   <section class="band"><h2 class="h3">Bigger tests</h2><ul class="kt-list">${T.filter(t => /^q|final/.test(t.id)).map(t => ktRow(`#k12t/${g}/${t.id}`, t.t, st(t))).join('')}</ul></section>

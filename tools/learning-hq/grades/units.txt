@@ -1,0 +1,61 @@
+# grade-subject | unit title = number of classes | ...   In order. Every class belongs to one unit. (Grade 5 has its own set in academy/.)
+K-math | Counting and Comparing = 3 | Adding and Taking Away = 3 | Teens and Shapes = 2
+K-ela | Letters and Sounds = 3 | Words and Stories = 4
+K-spell | Spelling = 5
+K-sci | The World Around Me = 5
+K-soc | My Family and Community = 5
+1-math | Add and Subtract = 3 | Tens and Ones = 4 | Time and Story Problems = 2
+1-ela | Sounds and Words = 3 | Sentences and Stories = 4
+1-spell | Spelling = 5
+1-sci | Light, Life and Sky = 6
+1-soc | Our Community = 5
+2-math | Add, Subtract and Place Value = 5 | Groups, Money and Time = 5
+2-ela | Word Power = 3 | Grammar and Main Ideas = 4
+2-spell | Spelling = 5
+2-sci | Matter, Life and Land = 6
+2-soc | People and Places = 5
+3-math | Multiply and Divide = 6 | Fractions = 2 | Area, Perimeter and Time = 3
+3-ela | Words and Grammar = 5 | Reading = 1
+3-spell | Spelling = 5
+3-sci | Forces, Life and Weather = 5
+3-soc | Maps, Government and People = 5
+4-math | Big Numbers = 2 | Fractions and Decimals = 5 | Factors, Rounding and Angles = 4
+4-ela | Words and Sentences = 4 | Reading and Theme = 2
+4-spell | Spelling = 5
+4-sci | Energy, Waves and Earth = 6
+4-soc | My State and Early America = 5
+6-math | Ratios, Percents and Fractions = 5 | Expressions and Equations = 3 | Shapes, Data and Exponents = 3
+6-ela | Grammar and Word Meaning = 4 | Reading and Evidence = 2
+6-spell | Spelling = 5
+6-sci | Earth and Space Science = 5
+6-soc | Ancient Civilizations = 5
+7-math | Integers and Proportions = 4 | Equations, Circles and Angles = 4 | Chance and Expressions = 2
+7-ela | Sentences and Words = 3 | Tone, Roots and Stories = 3
+7-spell | Spelling = 5
+7-sci | Life Science = 5
+7-soc | World History = 5
+8-math | Numbers and Roots = 3 | Lines, Equations and Functions = 5 | Geometry = 2
+8-ela | Verbs and Voice = 3 | Irony, Arguments and Evidence = 3
+8-spell | Spelling = 5
+8-sci | Physical Science = 5
+8-soc | U.S. History to 1877 = 5
+9-math | Algebra I: Lines and Inequalities = 4 | Algebra I: Polynomials and Functions = 5
+9-ela | English I: Style and Language = 4 | English I: Reading and Persuasion = 2
+9-spell | Spelling = 5
+9-sci | Biology = 5
+9-soc | World Geography = 5
+10-math | Geometry: Angles and Triangles = 5 | Geometry: Circles, Solids and Coordinates = 5
+10-ela | English II: Clear Writing = 4 | English II: Poetry and Argument = 2
+10-spell | Spelling = 5
+10-sci | Chemistry = 5
+10-soc | U.S. History Since 1877 = 5
+11-math | Algebra II: Equations and Exponents = 5 | Algebra II: Functions and Series = 4
+11-ela | English III: Language and Style = 4 | English III: American Documents = 2
+11-spell | Spelling = 5
+11-sci | Physics = 5
+11-soc | U.S. Government and Civics = 5
+12-math | Angles, Counting and Chance = 5 | Money, Series and Vectors = 4
+12-ela | English IV: Research and Writing = 4 | English IV: Reading Complex Texts = 1
+12-spell | Spelling = 5
+12-sci | Earth and Space Science = 5
+12-soc | Economics = 5

@@ -35,11 +35,11 @@ function kpBlock(g, sub){ const L = k12Shuf(k12Skills(g, sub)), out = []; for (c
 V.k12place = () => {
   const Q = KPQ && KPQ.mode === 'place' ? KPQ : null, w = k12Who(), nm = k12WhoName(w), P = k12P(w).place || {};
   if (Q && Q.done) return kpPlaceResult(Q);
-  if (Q) { const n = Q.hist.length * 4 + Q.i + 1; return `<div class="k12" data-ct>${k12Back('#k12', 'K-12 Practice')}<h1 class="h3">Find my starting point: ${KP_SUB[Q.sub]}</h1><div class="band qbox k12-q">
+  if (Q) { const n = Q.hist.length * 4 + Q.i + 1; return `<div class="k12" data-ct>${k12Back('#k12', 'Pre-K to 12 Practice')}<h1 class="h3">Find my starting point: ${KP_SUB[Q.sub]}</h1><div class="band qbox k12-q">
     <p class="muted small">Question ${n} · there is no grade, and no wrong place to start</p>
     ${kpAsk(Q.items[Q.i], 'kpPlacePick', `<div class="row"><button class="btn quiet" data-act="kpPlaceSkip">I don't know this yet</button><button class="btn ghost sm" data-act="kpQuit">Stop</button></div>`)}</div></div>`; }
   const g = k12Grade(w) || '4';
-  return `<div class="k12" data-ct>${k12Back('#k12', 'K-12 Practice')}<header class="pagehead"><h1 tabindex="-1">Find my starting point</h1>
+  return `<div class="k12" data-ct>${k12Back('#k12', 'Pre-K to 12 Practice')}<header class="pagehead"><h1 tabindex="-1">Find my starting point</h1>
     <p class="lead muted">Answer a few questions. They get harder when you know them and easier when you don't. Then we show you where to begin.</p></header>
     <section class="band">${k12WhoBar()}</section>
     <section class="band"><ol class="k12-notes"><li><b>Pick a subject</b> and the grade to begin with. If you are not sure, leave it where it is.</li><li><b>Answer 8 to 24 questions.</b> If you don't know one, press "I don't know this yet". That helps us place you well.</li><li><b>See your starting point</b> and the first skill to practice.</li></ol>
@@ -67,7 +67,7 @@ function kpPlaceEnd(){ const Q = KPQ, g = kpStartOf(Q.hist), w = k12Who(), P = k
   kpLogAdd(w, {k:'place', s:Q.sub, g}); const s = k12Store(); if (!s.grade[w]) s.grade[w] = g; save(); redraw(); kpFocus(); }
 function kpPlaceResult(Q){
   const g = Q.start, cid = g + '-' + Q.sub, sk = k12Skills(g, Q.sub), miss = Q.miss.filter(m => m.g === g), first = k12Next(g, Q.sub) || sk[0];
-  return `<div class="k12" data-ct>${k12Back('#k12', 'K-12 Practice')}<div class="band qbox k12-res"><p class="muted">${KP_SUB[Q.sub]}</p><h1 tabindex="-1">Begin at ${k12GName(g)}</h1>
+  return `<div class="k12" data-ct>${k12Back('#k12', 'Pre-K to 12 Practice')}<div class="band qbox k12-res"><p class="muted">${KP_SUB[Q.sub]}</p><h1 tabindex="-1">Begin at ${k12GName(g)}</h1>
     <p>${Q.hist.some(h => h.pass) ? `You showed you know a lot from ${Q.hist.filter(h => h.pass).map(h => k12GName(h.g)).sort((a, b) => kpGi(a.replace('Grade ', '').replace('Kindergarten', 'K')) - kpGi(b.replace('Grade ', '').replace('Kindergarten', 'K'))).join(', ')}.` : 'Beginning here gives you a strong base to build on.'} Everyone starts somewhere, and you can change grades any time.</p>
     <div class="row"><a class="btn" href="#k12/${cid}/${first.id}" data-act="kpQuit">Start: ${esc(first.t)}</a><a class="btn quiet" href="#k12/${cid}" data-act="kpQuit">See every skill</a><button class="btn ghost" data-act="kpAgain">Check another subject</button></div>
     ${miss.length ? `<h2 class="h4">Good skills to work on first</h2><ul>${miss.map(m => `<li><a href="#k12/${cid}/${m.sid}" data-act="kpQuit">${esc(m.t)}</a></li>`).join('')}</ul>` : ''}
@@ -89,11 +89,11 @@ function kpDue(w){
 V.k12warm = () => {
   const w = k12Who(), Q = KPQ && KPQ.mode === 'warm' ? KPQ : null, L = kpDue(w), due = L.filter(x => x.late >= 0);
   if (Q && !Q.done) { const q = Q.items[Q.i], it = q.it, a = Q.pick[Q.i]; const body = a == null ? kpAsk(q, 'kpWarmPick') : `<div class="fb ${Q.ok[Q.i] ? 'good' : 'bad'}" role="status"><b>${Q.ok[Q.i] ? 'You remembered!' : 'Not quite.'}</b> ${Q.ok[Q.i] ? '' : `The answer is <b>${k12Html(it.typed ? k12Minus(it.ans) : it.ch[it.a])}</b>. `}${it.why ? k12Html(it.why) : ''}</div><div class="row"><button class="btn" id="kpNext" data-act="kpWarmNext">${Q.i + 1 === Q.items.length ? 'Finish' : 'Next question'}</button>${Q.ok[Q.i] ? '' : `<a class="btn quiet" href="#k12/${q.g}-${q.sub}/${q.sid}" data-act="kpQuit">Learn it again</a>`}</div>`;
-    return `<div class="k12" data-ct>${k12Back('#k12', 'K-12 Practice')}<h1 class="h3">Daily warm-up</h1><div class="band qbox k12-q"><p class="muted small">${esc(q.t)} · ${Q.i + 1} of ${Q.items.length}</p>${a == null ? '' : `<h2 class="k12-qt" tabindex="-1">${k12Html(it.q)}</h2>`}${body}</div></div>`; }
-  if (Q) { const r = Q.ok.filter(Boolean).length; return `<div class="k12" data-ct>${k12Back('#k12', 'K-12 Practice')}<div class="band qbox k12-res"><h1 tabindex="-1">Warm-up done: ${r} of ${Q.items.length}</h1><p>Skills you remembered will come back later. Skills you missed will come back tomorrow.</p>
-    ${Q.ok.some(x => !x) ? `<h2 class="h4">Practice these again</h2><ul>${Q.items.filter((_, i) => !Q.ok[i]).map(q => `<li><a href="#k12/${q.g}-${q.sub}/${q.sid}" data-act="kpQuit">${esc(q.t)}</a></li>`).join('')}</ul>` : ''}<div class="row"><a class="btn" href="#k12" data-act="kpQuit">Back to K-12 Practice</a></div></div></div>`; }
+    return `<div class="k12" data-ct>${k12Back('#k12', 'Pre-K to 12 Practice')}<h1 class="h3">Daily warm-up</h1><div class="band qbox k12-q"><p class="muted small">${esc(q.t)} · ${Q.i + 1} of ${Q.items.length}</p>${a == null ? '' : `<h2 class="k12-qt" tabindex="-1">${k12Html(it.q)}</h2>`}${body}</div></div>`; }
+  if (Q) { const r = Q.ok.filter(Boolean).length; return `<div class="k12" data-ct>${k12Back('#k12', 'Pre-K to 12 Practice')}<div class="band qbox k12-res"><h1 tabindex="-1">Warm-up done: ${r} of ${Q.items.length}</h1><p>Skills you remembered will come back later. Skills you missed will come back tomorrow.</p>
+    ${Q.ok.some(x => !x) ? `<h2 class="h4">Practice these again</h2><ul>${Q.items.filter((_, i) => !Q.ok[i]).map(q => `<li><a href="#k12/${q.g}-${q.sub}/${q.sid}" data-act="kpQuit">${esc(q.t)}</a></li>`).join('')}</ul>` : ''}<div class="row"><a class="btn" href="#k12" data-act="kpQuit">Back to Pre-K to 12 Practice</a></div></div></div>`; }
   const next = L.length && !due.length ? -L[0].late : 0;
-  return `<div class="k12" data-ct>${k12Back('#k12', 'K-12 Practice')}<header class="pagehead"><h1 tabindex="-1">Daily warm-up</h1><p class="lead muted">Up to 8 quick questions from skills you practiced before. Coming back to a skill after a few days helps it stay with you.</p></header>
+  return `<div class="k12" data-ct>${k12Back('#k12', 'Pre-K to 12 Practice')}<header class="pagehead"><h1 tabindex="-1">Daily warm-up</h1><p class="lead muted">Up to 8 quick questions from skills you practiced before. Coming back to a skill after a few days helps it stay with you.</p></header>
     <section class="band">${k12WhoBar()}</section><section class="band">${due.length ? `<p><b>${due.length}</b> skill${due.length === 1 ? ' is' : 's are'} ready to review.</p><button class="btn st-big" data-act="kpWarmGo">${ico('play')}<span>Start the warm-up</span></button>` : L.length ? `<p><b>You are all caught up.</b> Your next review is ready in ${next} day${next === 1 ? '' : 's'}.</p><a class="btn" href="#k12">Practice something new</a>` : `<p>Finish one practice set first. Its skill will come back here the next day.</p><a class="btn" href="#k12">Choose a skill</a>`}</section></div>`;
 };
 A.kpWarmGo = () => { const items = kpDue(k12Who()).filter(x => x.late >= 0).slice(0, 8).map(x => { const q = kpItem(x.c.g, x.c.sub, x.sk); return q && Object.assign(q, {key:x.key}); }).filter(Boolean); if (!items.length) { toast('Nothing is ready to review right now.'); return; } KPQ = {mode:'warm', items, i:0, ok:[], pick:[]}; redraw(); kpFocus(); };
@@ -133,10 +133,10 @@ function kpLearner(w, name){
 }
 V.k12report = () => {
   const [a, b] = kpWeek(KPW), who = [['me', k12WhoName('me') || 'Me']].concat(k12Kids().map(k => [k.id, k.name])), L = who.filter(([w]) => w === k12Who() || (k12P(w).log || []).length);
-  return `<div class="k12 kp-report" data-ct><div class="noprint">${k12Back('#k12', 'K-12 Practice')}</div><header class="pagehead"><p class="small muted">McLearn Media · Learning Headquarters</p><h1 tabindex="-1">Weekly learning report</h1><p class="lead muted">${kpD(a)} to ${kpD(b)}, ${b.getFullYear()}</p></header>
+  return `<div class="k12 kp-report" data-ct><div class="noprint">${k12Back('#k12', 'Pre-K to 12 Practice')}</div><header class="pagehead"><p class="small muted">McLearn Media · Learning Headquarters</p><h1 tabindex="-1">Weekly learning report</h1><p class="lead muted">${kpD(a)} to ${kpD(b)}, ${b.getFullYear()}</p></header>
     <div class="row noprint"><button class="btn quiet sm" data-act="kpWk" data-d="1">← Week before</button><button class="btn quiet sm" data-act="kpWk" data-d="-1" ${KPW ? '' : 'disabled'}>Week after →</button><button class="btn sm" data-act="print">Print or save as PDF</button><button class="btn quiet sm" data-act="kpCopy">Copy as a message</button></div>
     ${L.map(([w, n]) => kpLearner(w, n)).join('')}
-    <p class="tiny muted">Covers K-12 Practice on this device since this report was added. It is a record of practice, not a report card, school credit or an official record.</p></div>`;
+    <p class="tiny muted">Covers Pre-K to 12 Practice on this device since this report was added. It is a record of practice, not a report card, school credit or an official record.</p></div>`;
 };
 A.kpWk = b => { KPW = Math.max(0, KPW + +b.dataset.d); redraw(); };
 A.kpCopy = () => { const [a, b] = kpWeek(KPW), t = [`Learning report, ${kpD(a)} to ${kpD(b)}`].concat([['me', k12WhoName('me') || 'Me']].concat(k12Kids().map(k => [k.id, k.name])).filter(([w]) => kpWeekData(w, KPW).L.length).map(([w, n]) => { const D = kpWeekData(w, KPW), need = D.skills.filter(x => x.last < 80).map(x => x.sk.t), good = D.skills.filter(x => x.best >= 80).map(x => x.sk.t), nx = kpNextFor(w, D)[0];
