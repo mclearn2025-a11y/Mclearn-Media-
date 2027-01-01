@@ -53,6 +53,7 @@ ${H}dark svg text,${H}light svg text{paint-order:stroke}
 @media print{#mla-open,#mla-cap,#mla-rul,#mla-flash{display:none!important}}
 #mla :is(h2,h3,p,label,li){color:#111!important}
 .mla-fit{min-width:0!important;max-width:100%!important;white-space:normal!important;overflow-wrap:anywhere!important}.mla-fitw{flex-wrap:wrap!important}.mla-fit1{grid-template-columns:minmax(0,1fr)!important}.mla-fith{height:auto!important}
+#mla-open.mla-in{position:static;padding:0;width:48px;justify-content:center;border-color:#f2bda8;box-shadow:none}#mla-open.mla-in b{display:none}
 #mla[open]{display:flex;flex-direction:column;overflow:hidden}#mla .in{overflow:auto;flex:1 1 auto;min-height:0}#mla .x{flex:none;position:static}
 @media (max-width:640px){#mla-open b{display:none}#mla{border-radius:0;height:100dvh}#mla-cap{font-size:19px}}`;
   const st = doc.createElement('style'); st.id = 'mla-css'; st.textContent = css; doc.head.appendChild(st);
@@ -187,7 +188,9 @@ ${H}dark svg text,${H}light svg text{paint-order:stroke}
     /* data-above="selector": sit just above a bar that is fixed to the bottom, such as a music player. */
     const bar = me && me.dataset.above && doc.querySelector(me.dataset.above);
     if (bar) { const up = () => { const r = bar.getBoundingClientRect(); root.style.setProperty('--mla-b', (r.height && r.bottom >= innerHeight - 4 ? Math.max(0, Math.round(innerHeight - r.top)) : 0) + 14 + 'px'); }; up(); if (window.ResizeObserver) new ResizeObserver(up).observe(bar); addEventListener('resize', up); addEventListener('mclearn-access', () => setTimeout(up, 200)); }
-    doc.body.insertBefore(b, doc.body.firstChild); if (!doc.querySelector('.app')) doc.body.style.paddingBottom = 'calc(' + (parseFloat(getComputedStyle(doc.body).paddingBottom) || 0) + 'px + 76px)'; apply();
+    /* data-into="selector": sit inside the page's own top bar, where it covers nothing. */
+    const into = me && me.dataset.into && doc.querySelector(me.dataset.into); if (into) { b.className = 'mla-in'; into.appendChild(b); } else doc.body.insertBefore(b, doc.body.firstChild);
+    if (!into && !doc.querySelector('.app')) doc.body.style.paddingBottom = 'calc(' + (parseFloat(getComputedStyle(doc.body).paddingBottom) || 0) + 'px + 76px)'; apply();
     new MutationObserver(() => { if (!fitting && (P.size !== 100 || P.space || P.big) && over()) fitSoon(); }).observe(doc.body, {childList:true, subtree:true});
     new MutationObserver(m => { if (P.size !== 100 && m.some(x => [...x.addedNodes].some(n => n.nodeType === 1 && !/^mla/.test(n.id)))) apply(); }).observe(doc.body, {childList:true});
   }

@@ -24,7 +24,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 LEARN = os.path.join(HERE, '..', '..', '..', 'learn')
 
 HEADLINE = 'Learn something. Build something. Move forward.'
-LEAD = 'Ten schools, {full} full courses and {primers} career starters, with music, books and games from the same house. All from McLearn Media in Brandon, Mississippi.'
+LEAD = 'Ten schools and {total} courses, plus music, books and games. From McLearn Media in Brandon, Mississippi.'
 DOORS = [('Pass a big test', 'Praxis, ACT, SAT, GED, WorkKeys', './#enroll'), ('Learn a trade or a new career', 'Electrical, plumbing, healthcare, tech', './#careers'),
          ('Teach or homeschool my child', 'Real school days, kindergarten to grade 12', './#schools/family'), ('Start a business or fix my money', 'Plans, budgets, credit and taxes', './#schools/business'),
          ('Take care of my mind, or help someone', 'Mental health, recovery and autism', './#schools/wellness'), ('Make a song, a film or a book', 'From the first idea to a finished piece', './#schools/arts')]
@@ -411,7 +411,7 @@ def build(out_path):
     campus = [{'id': 'intro', 'name': 'Welcome', 'led': ledt['intro'], 'hook': ''}] + [{'id': s['id'], 'name': e(s['name']), 'led': ledt[s['id']], 'hook': e(hook[s['id']])} for s in schools]
     hello = {'f': intro['f'], 'tm': intro['tm'], 't': [x['t'] for x in intro['lines']]}
     js_data = lambda d: json.dumps(d, ensure_ascii=False).replace('</', '<\\/')
-    lead = LEAD.format(full=len(courses) - primers, primers=primers)
+    lead = LEAD.format(total=len(courses))
     doors = ''.join(f'<li><a href="{u}"><b>{e(a)}<small>{e(b)}</small></b>{ico("arrow")}</a></li>' for a, b, u in DOORS)
     stops = ''.join(f'<li><div class="pic" data-k="{s["id"]}" aria-hidden="true"></div><a class="over" href="./tour.html#{s["id"]}" aria-label="Ride to {e(s["name"])}"></a><h3>{e(s["name"])}</h3><p>{e(hook[s["id"]])}</p>'
                     f'<span class="two"><a href="./tour.html#{s["id"]}">Ride there<span class="sr">: {e(s["name"])}</span></a><a href="./#schools/{s["id"]}">Step inside<span class="sr">: {e(s["name"])}</span></a></span></li>' for s in schools)
@@ -445,8 +445,8 @@ def build(out_path):
 <a class="skip" href="#top">Skip to content</a>
 <header class="bar"><div class="wrap">
   <a class="logo" href="./welcome.html">{logo}<span><b>McLearn Media</b><small>Learning Headquarters</small></span></a>
-  <nav aria-label="On this page"><a href="#schools">Ten schools</a><a href="./#schools/wellness">Wellness and autism</a><a href="#made">Music, books and games</a><a href="#value">What it costs</a></nav>
-  <div class="act"><a class="signin" href="./#account">Sign in</a><a class="btn primary" href="./tour.html">Take the tour</a></div>
+  <nav aria-label="On this page"><a href="#schools">Ten schools</a><a href="./#schools/wellness">Wellness</a><a href="#made">Music, books and games</a><a href="#value">Cost</a></nav>
+  <div class="act"><a class="signin" href="./#account">Sign in</a><a class="btn primary" href="./tour.html">Take the tour</a><span id="tools"></span></div>
 </div></header>
 <main id="top">
 <section class="hero" aria-labelledby="h1"><div class="wrap">
@@ -455,9 +455,9 @@ def build(out_path):
     <div class="cta"><a class="btn primary" href="./tour.html">Ride the campus tour</a><a class="btn ghost" href="./#enroll">{e(start_lbl)}</a></div>
     <p class="back free">Welcome back. <a href="./#home">Go to my dashboard</a></p>
   </div>
-  <div class="scene" role="img" aria-label="A drawing of the McLearn campus at sunrise. The McLearn Media tour bus drives past ten school buildings."><div class="sun"></div><div class="far"></div><div class="world"></div><div class="busbox"></div></div>
+  <a class="gate" href="./tour.html"><picture><source media="(max-width:680px)" srcset="brand/open-book-gate-phone.webp" width="1027" height="811"><img src="brand/open-book-gate.webp" width="1939" height="811" fetchpriority="high" alt="Board the McLearn bus for the campus tour. A guide waves beside a burgundy McLearn Media bus, under a brick gate crowned with an open book and a gold star. Oaks, magnolias and school buildings glow at sunset."></picture></a>
 </section>
-<div class="plate"><div class="wrap"><p id="now"><b>Welcome to campus.</b><br>Ten schools are just down the road.</p><button class="say" id="say" type="button">Hear the welcome</button><button id="pause" type="button">Stop the bus</button></div></div>
+<div class="plate hi"><div class="wrap"><p id="hi"><b>Welcome to campus.</b><br>Your guide has a few words for you.</p><button class="say" id="say" type="button">Hear the welcome</button></div></div>
 
 <section class="s fresh" aria-labelledby="nh"><div class="wrap">
   <div class="head"><h2 id="nh">What's new on campus</h2></div>
@@ -475,6 +475,10 @@ def build(out_path):
 
 <section class="s ride" id="schools" aria-labelledby="sh"><div class="wrap">
   <div class="head"><h2 id="sh">Ten schools on one campus. Ride to any of them.</h2><p>Our guide tells you what each school teaches, out loud and in words on the screen. The whole ride takes about nine minutes, and you can hop off anywhere.</p></div>
+</div>
+  <div class="scene" role="img" aria-label="A drawing of the McLearn campus at sunrise. The McLearn Media tour bus drives past ten school buildings."><div class="sun"></div><div class="far"></div><div class="world"></div><div class="busbox"></div></div>
+<div class="plate"><div class="wrap"><p id="now"><b>All aboard.</b><br>Ten schools are just down the road.</p><button id="pause" type="button">Stop the bus</button></div></div>
+<div class="wrap">
   <ul class="stops">{stops}</ul>
   <div class="cta"><a class="btn primary" href="./tour.html">Start at the front gate</a><a class="btn ghost" href="./trades-tour.html">Tour the nine trades</a></div>
 </div></section>
@@ -529,7 +533,7 @@ def build(out_path):
 <script type="application/json" id="hello">{js_data(hello)}</script>
 <script>{fjs}</script>
 <script>{JS}</script>
-<script src="access.js" defer></script>
+<script src="access.js" data-into="#tools" defer></script>
 </body>
 </html>
 """

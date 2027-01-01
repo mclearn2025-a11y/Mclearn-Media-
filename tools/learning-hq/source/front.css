@@ -63,3 +63,19 @@ body{background:var(--night)}main{background:var(--bg);display:block}
 @media(max-width:900px){.news,.trust .wrap{grid-template-columns:minmax(0,1fr)}.news li{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);column-gap:18px;align-content:start}.news .pic{grid-row:1/3;align-self:start}.news h3{margin-top:0}}
 @media(max-width:680px){.bar .act{gap:2px}.bar .act .btn{padding:13px 15px;font-size:15px;white-space:nowrap}.news li{display:block}.news .pic{aspect-ratio:580/400}.news h3{margin-top:14px}}
 @media(max-width:430px){.bar .signin{display:none}}
+/* The Open Book Gate painting opens the page; the moving bus ride has its own place above the ten schools. */
+.hero{background:linear-gradient(#3c0d19,#6d1b35 45%,#a92d55);min-height:0}.hero h1{font-size:clamp(40px,min(4.3vw,7.4svh),72px);max-width:none}.hero .wrap{padding-top:clamp(18px,3svh,40px)}.hero p.lead{max-width:none;margin-bottom:18px}
+.gate{display:block;position:relative;overflow:hidden;margin-top:-8px;height:min(41.82vw,max(330px,calc(100svh - 278px)));-webkit-mask:linear-gradient(#0000,#000 9%);mask:linear-gradient(#0000,#000 9%)}.gate img{width:100%;height:100%;object-fit:cover;object-position:50% 58%;animation:arrive 5s cubic-bezier(.2,.7,.2,1) both;transform-origin:50% 62%}
+@keyframes arrive{from{transform:scale(1.09)}to{transform:none}}.gate:focus-visible{outline-offset:-8px;outline-width:5px}
+.ride .scene{margin:10px 0 0;--h:clamp(260px,46svh,460px);background:linear-gradient(#6d1b35,#b4455a 26%,#ee9178 54%,#ffd08a 78%)}.ride .scene{overflow:hidden}.ride .plate{margin-bottom:clamp(36px,5vw,64px)}.hero .back{margin:12px 0 0}
+#tools{display:inline-flex}
+@media(max-width:1200px){.hero p.lead{max-width:37em}}
+@media(max-width:680px){.hero h1{font-size:clamp(36px,10.6vw,46px)}.gate{height:clamp(300px,44svh,440px);margin-top:0}.gate img{object-position:46% 50%}.bar .act{gap:8px}.ride .scene{--h:clamp(230px,38svh,340px)}}
+@media(max-width:560px){.bar .act .btn{display:none}.bar .signin{display:inline-flex}}
+@media(prefers-reduced-motion:reduce){.gate img{transform:none}}
+.bar nav a,.signin,.bar .btn,.logo b{white-space:nowrap}.bar .wrap{gap:18px}
+.gate{height:min(40.6vw,84svh);-webkit-mask:linear-gradient(#0000,#000 5%);mask:linear-gradient(#0000,#000 5%)}.gate img{object-position:50% 40%}
+.news li{grid-template-rows:auto 1fr}
+@media(min-width:1101px){.hero h1{font-size:min(3.75vw,72px);white-space:nowrap}.hero .wrap{max-width:none}.hero p.lead{max-width:none}}
+@media(max-width:680px){.gate{height:clamp(300px,46svh,440px)}.gate img{object-position:46% 50%}}
+@media(max-width:380px){.logo b{font-size:17px}.logo{gap:8px}.logo svg{width:36px;height:36px}}
