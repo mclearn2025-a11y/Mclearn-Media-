@@ -1,6 +1,6 @@
 "use strict";
 // McLearn Learning HQ: scoped offline learning and safe release migration.
-const VERSION = "mclearn-hq-v7140-2027-01-01-prek-12";
+const VERSION = "mclearn-hq-v7141-2027-01-01-prek-12";
 const CORE = ["./", "./index.html", "./welcome.html", "./tour.html", "./trades-tour.html", "./ged-prep.html", "./academy.html", "./grade5.html", "./prek.html", "./credits.html", "./electives.html", "./licensing-prep.html", "./wellness.html", "./access.js", "./brand/teacher.svg", "./campus.css", "./brand/open-book-gate.webp", "./brand/open-book-gate-phone.webp", "./app-598cfc561e95.js", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "./icon.svg", "./fonts/inter-latin-wght-normal.woff2", "./fonts/fraunces-latin-wght-normal.woff2", "./media.json", "./k12lessons.json"];
 const PREFIX = "mclearn-hq-";
 const SCOPE = new URL(self.registration.scope);
