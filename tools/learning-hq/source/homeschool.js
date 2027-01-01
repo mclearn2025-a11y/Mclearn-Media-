@@ -141,6 +141,7 @@ V.homeschool = () => { const h = hsSet(), sc = h.school, lk = hsLocked();
   <div style="grid-column:1/-1"><button class="btn quiet">Save details</button></div></form>
   <p class="tiny muted">The school days goal is your own target. 180 days is the usual public school year, and a common guide is 120 to 180 hours of work for one high school credit. Choose what fits your family and your state's rules.</p>`}</section>
   <section class="sec band"><h2>More for home schools</h2><ul class="list">
+  <li><a href="#overrides"><b>Move-ahead history and passing rules</b></a><br><span class="small muted">See each class a grown-up opened early, by whom and why.</span></li>
   <li><a href="#homelaw"><b>Mississippi home school rules</b></a><br><span class="small muted">The certificate of enrollment, who must file and when, with official sources.</span></li>
   <li><a href="#homecover"><b>Subjects and grades McLearn covers</b></a><br><span class="small muted">Which courses fit which subjects, courses for the parent-teacher, and what to add from elsewhere.</span></li>
   <li><a href="#classkit"><b>Class kit printables</b></a><br><span class="small muted">Syllabi, lesson plans, handouts, rubrics and more for every course.</span></li>

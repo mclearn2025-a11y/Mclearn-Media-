@@ -42,11 +42,11 @@ function k12P(w){ const s = k12Store(); w = w || k12Who(); const p = s.p[w] = s.
 function k12Grade(w){ const s = k12Store(); w = w || k12Who(); if (s.grade[w] && K12_GRADES.includes(s.grade[w])) return s.grade[w];
   const k = k12Kids().find(x => x.id === w); return k && K12_GRADES.includes(String(k.grade)) ? String(k.grade) : ''; }
 const k12Rec = (cid, id, w) => k12P(w).sk[cid + ':' + id] || null;
-const k12Mastered = (cid, id, w) => { const r = k12Rec(cid, id, w); return !!(r && r.best >= 80); };
+const k12Mastered = (cid, id, w) => ktMet(cid, id, w); // passed its class test, or mastered before tests were added (gate.js)
 function k12CourseStat(g, sub, w){ const cid = `${g}-${sub}`, sk = k12Skills(g, sub); let m = 0, st = 0, tried = 0;
-  sk.forEach(x => { const r = k12Rec(cid, x.id, w); if (r) { tried++; st += r.stars || 0; if (r.best >= 80) m++; } });
+  sk.forEach(x => { const r = k12Rec(cid, x.id, w); if (r) { tried++; st += r.stars || 0; } if (k12Mastered(cid, x.id, w)) m++; });
   return {cid, n:sk.length, m, st, tried, pct:sk.length ? Math.round(100 * m / sk.length) : 0, done:k12P(w).done[cid] || ''}; }
-const k12Next = (g, sub, w) => { const cid = `${g}-${sub}`; return k12Skills(g, sub).find(x => !k12Mastered(cid, x.id, w)) || null; };
+const k12Next = (g, sub, w) => { const cid = `${g}-${sub}`; return ktNextIn(k12Skills(g, sub), cid, w); };
 const k12Stars = n => `<span class="k12-stars" role="img" aria-label="${n} of 3 stars">${[1, 2, 3].map(i => `<i class="${i <= n ? 'on' : ''}">${ico('star')}</i>`).join('')}</span>`;
 
 /* ---------- Text helpers ---------- */
@@ -145,7 +145,7 @@ V.k12 = () => {
     <div class="k12-bands">${K12_BANDS.map(([label, gs]) => `<div class="k12-band"><span class="small muted">${label}</span><div class="k12-grades" role="radiogroup" aria-label="${label}">${gs.map(x => `<button class="k12-grade${x === g ? ' on' : ''}" role="radio" aria-checked="${x === g}" data-act="k12Grade" data-g="${x}" aria-label="${k12GName(x)}"><b>${k12Short(x)}</b><small>${x === 'K' ? 'Kinder' : 'Grade'}</small></button>`).join('')}</div></div>`).join('')}</div>
     <p class="small muted">Practice any grade at any time: go back to review, or move ahead for a challenge.</p></section>
   ${g ? `<section class="band" aria-labelledby="k12c"><h2 id="k12c" class="h3">${esc(k12GName(g))} courses</h2><div class="k12-courses">${k12Subs(g).map(sub => k12CourseCard(g, sub)).join('')}</div>
-    </section>
+    ${typeof PV.k12t === 'function' ? `<div class="row" style="margin-top:14px"><a class="btn st-big" href="#k12t/${g}">${ico('star')}<span>Tests for ${esc(k12GName(g))}</span></a><span class="small muted">Class tests, quarter tests and a final</span></div>` : ''}</section>
   <section class="band" aria-labelledby="k12gm"><div class="row" style="justify-content:space-between"><h2 id="k12gm" class="h3">🎮 Learning games for ${esc(k12GName(g))}</h2><a class="small" href="#k12games">All games</a></div>${typeof k12GamesBand === 'function' ? k12GamesBand(g) : ''}</section>` : ''}
   ${started.length ? `<section class="band" aria-labelledby="k12o"><h2 id="k12o" class="h3">Other courses ${nm ? esc(nm) + ' has' : 'you have'} started</h2><div class="k12-courses">${started.map(([x, sub]) => k12CourseCard(x, sub)).join('')}</div></section>` : ''}
   <section class="band k12-parent" aria-labelledby="k12pv"><h2 id="k12pv" class="h3">For parents and teachers</h2>
@@ -162,32 +162,32 @@ V.k12 = () => {
 function k12ParentTable(){
   const who = [['me', k12WhoName('me') || 'Me']].concat(k12Kids().map(k => [k.id, k.name]));
   const rows = [];
-  who.forEach(([w, n]) => K12_GRADES.forEach(g => k12Subs(g).forEach(sub => { const st = k12CourseStat(g, sub, w); if (!st.tried) return;
-    const last = Object.entries(k12P(w).sk).filter(([k]) => k.startsWith(st.cid + ':')).map(([, r]) => r.date || '').sort().pop() || '';
+  who.forEach(([w, n]) => K12_GRADES.forEach(g => k12Subs(g).forEach(sub => { const st = k12CourseStat(g, sub, w), R = {...k12P(w).sk, ...(k12P(w).ct || {})}; if (!Object.keys(R).some(k => k.startsWith(st.cid + ':'))) return;
+    const last = [...Object.entries(k12P(w).sk), ...Object.entries(k12P(w).ct || {})].filter(([k]) => k.startsWith(st.cid + ':')).map(([, r]) => r.date || '').sort().pop() || '';
     rows.push(`<tr><td>${esc(n)}</td><td><a href="#k12/${st.cid}">${esc(k12CName(g, sub))}</a></td><td>${st.m} of ${st.n}</td><td>${last ? esc(new Date(last).toLocaleDateString()) : ''}</td><td>${st.done ? `<a href="#k12/${st.cid}/cert">Earned</a>` : ''}</td></tr>`); })));
-  return rows.length ? `<div class="k12-tablewrap"><table class="k12-table"><caption class="sr">Practice progress by learner</caption><thead><tr><th scope="col">Learner</th><th scope="col">Course</th><th scope="col">Skills mastered</th><th scope="col">Last practice</th><th scope="col">Certificate</th></tr></thead><tbody>${rows.join('')}</tbody></table></div>`
+  return rows.length ? `<div class="k12-tablewrap"><table class="k12-table"><caption class="sr">Practice progress by learner</caption><thead><tr><th scope="col">Learner</th><th scope="col">Course</th><th scope="col">Classes passed</th><th scope="col">Last worked on</th><th scope="col">Certificate</th></tr></thead><tbody>${rows.join('')}</tbody></table></div>`
     : `<p class="small muted">Progress for each learner shows here once they finish a practice set.</p>`;
 }
-A.k12Who = b => { k12Store().who = b.dataset.w; K12S = null; save(); redraw(); };
+A.k12Who = b => { k12Store().who = b.dataset.w; K12S = null; KT = null; KT_OPEN = false; KCG = null; save(); redraw(); };
 A.k12Grade = b => { const s = k12Store(); s.grade[k12Who()] = b.dataset.g; save(); redraw(); const c = $('#k12c'); if (c) c.scrollIntoView({block:'nearest'}); };
 
 PV.k12 = arg => {
   const [cid, sid] = String(arg).split('/'), c = k12Parse(cid);
   if (!c) return V.notFound('k12/' + arg);
   if (sid === 'cert') return k12Cert(c);
-  if (sid) { const sk = k12Skills(c.g, c.sub).find(x => x.id === sid); return sk ? k12SkillView(c, sk) : V.notFound('k12/' + arg); }
+  if (sid) { const sk = k12Skills(c.g, c.sub).find(x => x.id === sid); if (!sk) return V.notFound('k12/' + arg); const pr = ktPre(c.cid, sk.id); return pr ? ktLocked(c.cid, sk, pr) : k12SkillView(c, sk); }
   return k12CourseView(c);
 };
 function k12CourseView(c){
   const w = k12Who(), st = k12CourseStat(c.g, c.sub), nx = k12Next(c.g, c.sub), nm = k12WhoName(w);
   return `<div class="k12" data-ct>${k12Back('#k12', 'K-12 Practice')}
   <header class="pagehead"><h1 tabindex="-1">${esc(k12CName(c.g, c.sub))}</h1>
-    <p class="lead muted">${st.n} skills${nm ? ` · practicing: <b>${esc(nm)}</b>` : ''}. Learn each skill, then practice until you reach 80% or better to master it.</p></header>
-  <section class="band k12-sum"><div class="k12-sumrow"><div>${typeof ring === 'function' ? ring(st.pct, 'mastered') : ''}</div><div><p><b>${st.m} of ${st.n}</b> skills mastered · <b>${st.st}</b> of ${st.n * 3} stars</p>${meter(st.pct)}
-    <div class="row">${nx ? `<a class="btn" href="#k12/${c.cid}/${nx.id}">${st.tried ? 'Continue' : 'Start'}: ${esc(nx.t)}</a>` : `<a class="btn" href="#k12/${c.cid}/cert">${ico('star')} View your certificate</a>`}</div>
-    ${nx ? `<p class="small muted">Master all ${st.n} skills to earn your McLearn Media certificate of completion.</p>` : ''}</div></div></section>
+    <p class="lead muted">${st.n} skills${nm ? ` · practicing: <b>${esc(nm)}</b>` : ''}. Do each class in order: learn it, practice it, then pass its test with 80% or better to open the next one.</p></header>
+  <section class="band k12-sum"><div class="k12-sumrow"><div>${typeof ring === 'function' ? ring(st.pct, 'passed') : ''}</div><div><p><b>${st.m} of ${st.n}</b> classes passed · <b>${st.st}</b> of ${st.n * 3} stars</p>${meter(st.pct)}
+    <div class="row">${nx ? `<a class="btn" href="#k12/${c.cid}/${nx.id}">${st.tried ? 'Continue' : 'Start'}: ${esc(nx.t)}</a>` : `<a class="btn" href="#k12/${c.cid}/cert">${ico('star')} View your certificate</a>`}${typeof PV.k12t === 'function' ? `<a class="btn quiet" href="#k12t/${c.g}">Tests for this grade</a>` : ''}</div>
+    ${nx ? `<p class="small muted">Pass all ${st.n} classes to earn your McLearn Media certificate of completion.</p>` : ''}</div></div></section>
   <section class="band" aria-labelledby="k12sk"><h2 id="k12sk" class="h3">Skills</h2><ol class="k12-skills">${k12Skills(c.g, c.sub).map((x, i) => { const r = k12Rec(c.cid, x.id);
-    return `<li class="${r && r.best >= 80 ? 'ok' : ''}"><span class="k12-n" aria-hidden="true">${i + 1}</span><div class="k12-st"><a href="#k12/${c.cid}/${x.id}">${esc(x.t)}</a><small class="muted">${esc(x.std)}${r ? ` · best ${r.best}%` : ''}${r && r.best >= 90 ? ' · ★ mastered' : r && r.best >= 80 ? ' · ✓ passed' : ''}</small></div>${k12Stars(r ? r.stars : 0)}</li>`; }).join('')}</ol></section>
+    const shut = ktPre(c.cid, x.id); return `<li class="${ktMet(c.cid, x.id) ? 'ok' : ''}"><span class="k12-n" aria-hidden="true">${i + 1}</span><div class="k12-st"><a href="#k12/${c.cid}/${x.id}">${esc(x.t)}</a><small class="muted">${esc(x.std)}${shut ? ' · <b>Locked</b>' : ''}${r ? ` · best practice ${r.best}%` : ''}${ktRec(c.cid, x.id) ? ' · test: ' + esc(ktBadge(ktRec(c.cid, x.id))) : ktWas(c.cid, x.id) ? ' · ✓ finished earlier' : ktOpenBy(c.cid, x.id) ? ' · opened by a grown-up' : ''}</small></div>${k12Stars(r ? r.stars : 0)}</li>`; }).join('')}</ol></section>
   <p class="small muted">Standards codes are ${c.sub === 'sci' ? 'Next Generation Science Standards (NGSS) performance expectations' : c.sub === 'soc' ? 'topics most state social studies standards cover (states write their own social studies standards)' : 'Common Core State Standards' + (c.sub === 'math' ? ' for Mathematics' : ' for English Language Arts')}. Your state may use its own standards. <a href="#mystate">My state</a></p>
   </div>`;
 }
@@ -197,17 +197,19 @@ function k12SkillView(c, sk){
   if (K12S && K12S.key === key) return `<div class="k12" data-ct>${head}${k12Run(c, sk)}</div>`;
   return `<div class="k12" data-ct>${head}
   <header class="pagehead"><p class="small muted">Skill ${i + 1} of ${list.length} · ${esc(sk.std)}</p><h1 tabindex="-1">${esc(sk.t)}</h1></header>
+  ${kcSteps(c, sk)}${kcWarm(c, sk)}<div id="kc-learn">
   ${typeof k12VidBand === 'function' ? k12VidBand(c, sk) : ''}
   ${mhLearn(sk) || `<section class="band k12-learn" aria-labelledby="k12l"><div class="row" style="justify-content:space-between"><h2 id="k12l" class="h3">Learn it</h2><button class="btn sm quiet" data-act="k12Read" data-t="${esc(k12ReadText(sk))}">${ico('speaker')} Read aloud</button></div>
     <p class="k12-big">${k12Html(sk.learn)}</p>${sk.ex ? `<div class="k12-ex"><b>Example</b><p>${k12Html(sk.ex)}</p></div>` : ''}${sk.act ? `<div class="k12-act"><b>🧪 Try it at home</b><p>${k12Html(sk.act)}</p><p class="tiny muted">Do hands-on activities with an adult nearby. Never taste, heat or mix things unless an adult says it is safe.</p></div>` : ''}</section>`}
-  ${typeof kpSkill === 'function' ? kpSkill(c, sk) : ''}
-  <section class="band"><div class="row k12-go"><button class="btn st-big" data-act="k12Start" data-k="${esc(key)}">${ico('play')}<span>${r ? 'Practice again' : 'Start practice'}</span></button>
+  ${kcTeach(sk)}${typeof kpSkill === 'function' ? kpSkill(c, sk) : ''}</div>${kcGuide(c, sk)}
+  <section class="band" id="kc-prac"><h2 class="h3">Practice on your own</h2><div class="row k12-go"><button class="btn st-big" data-act="k12Start" data-k="${esc(key)}">${ico('play')}<span>${r ? 'Practice again' : 'Start practice'}</span></button>
     ${r ? `<span class="small muted">Best ${r.best}% · ${r.tries} set${r.tries === 1 ? '' : 's'} done ${k12Stars(r.stars)}</span>` : `<span class="small muted">${sk.read ? 'Read a short passage and answer the questions' : '10 questions'}. Use a hint any time.</span>`}</div></section>
+  ${kcHome(c, sk)}${typeof PV.k12t === 'function' ? `<section class="band" id="kc-test"><h2 class="h3">Test your knowledge</h2><p>${ktBadge(ktRec(c.cid, sk.id)) ? `<b>${esc(ktBadge(ktRec(c.cid, sk.id)))}</b> ` : ''}One activity, then 5 questions. 80% passes and opens the next class.</p><a class="btn" href="#k12t/${key}">Test your knowledge</a></section>` : ''}
   <nav class="row k12-pn noprint" aria-label="Other skills">${i > 0 ? `<a class="btn quiet sm" href="#k12/${c.cid}/${list[i - 1].id}">← ${esc(list[i - 1].t)}</a>` : ''}${i < list.length - 1 ? `<a class="btn quiet sm" href="#k12/${c.cid}/${list[i + 1].id}">${esc(list[i + 1].t)} →</a>` : ''}</nav>
   </div>`;
 }
 A.k12Read = b => k12Say(b.dataset.t);
-A.k12Start = b => { if (typeof k12vStop === 'function') k12vStop(); const [cid, sid] = b.dataset.k.split('/'), c = k12Parse(cid), sk = c && k12Skills(c.g, c.sub).find(x => x.id === sid); if (!sk) return;
+A.k12Start = b => { if (typeof k12vStop === 'function') k12vStop(); const [cid, sid] = b.dataset.k.split('/'), c = k12Parse(cid), sk = c && k12Skills(c.g, c.sub).find(x => x.id === sid); if (!sk || ktPre(cid, sid)) return;
   const items = k12Set(sk); if (!items.length) { toast('This practice set could not be made. Please try again.'); return; }
   K12S = {key:b.dataset.k, cid, sid, items, i:0, view:null, picks:[], ok:[], hints:[], typed:'', show:false, done:false};
   redraw(); k12Focus(); };
@@ -285,24 +287,21 @@ document.addEventListener('keydown', e => {
 function k12Finish(){
   const T = K12S, c = k12Parse(T.cid), sk = k12Skills(c.g, c.sub).find(x => x.id === T.sid), n = T.items.length, sc = T.ok.filter(Boolean).length, p = Math.round(100 * sc / n);
   const stars = p === 100 ? 3 : p >= 80 ? 2 : 1, w = k12Who(), P = k12P(w), key = T.cid + ':' + T.sid, r = P.sk[key] || {best:0, stars:0, tries:0};
-  const was = r.best >= 80;
+  const was = r.best >= 80; gtOld();
   P.sk[key] = {best:Math.max(r.best, p), stars:Math.max(r.stars, stars), tries:r.tries + 1, last:p, date:new Date().toISOString()};
   T.result = {p, sc, n, stars, newMaster:!was && p >= 80};
   if (typeof kpSet === 'function') kpSet(T);
-  const st = k12CourseStat(c.g, c.sub, w);
-  if (st.m === st.n && !P.done[T.cid]) { P.done[T.cid] = new Date().toISOString(); T.result.cert = true;
-    log(`Earned a McLearn Media certificate of completion: ${k12CName(c.g, c.sub)}${k12WhoName(w) ? ' (' + k12WhoName(w) + ')' : ''}`); }
-  else log(`K-12 practice: ${sk ? sk.t : T.sid} (${k12CName(c.g, c.sub)}) ${p}%`);
+  log(`K-12 practice: ${sk ? sk.t : T.sid} (${k12CName(c.g, c.sub)}) ${p}%`);
   save();
 }
 function k12Results(c, sk){
   const T = K12S, R = T.result || {p:0, sc:0, n:T.items.length, stars:1}, list = k12Skills(c.g, c.sub), nx = k12Next(c.g, c.sub);
-  const msg = R.p === 100 ? 'Perfect score! You mastered this skill.' : R.p >= 90 ? 'Great work! You mastered this skill.' : R.p >= 80 ? 'Great work! You passed this skill. Score 90% or more to master it.' : R.p >= 50 ? 'Good try. Look at the ones you missed, then practice again to reach 80%.' : 'Keep going. Read Learn it again, use the hints, and try another set.';
-  return `<div class="band qbox k12-res">${R.cert ? `<div class="k12-cert-note" role="status"><b>${ico('star')} You finished the whole course!</b> You passed every skill. <a class="btn sm" href="#k12/${c.cid}/cert">Get your certificate of completion</a></div>` : ''}
+  const msg = R.p === 100 ? 'Perfect practice! You are ready for the test.' : R.p >= 80 ? 'Great work! You are ready for the test.' : R.p >= 50 ? 'Good try. Look at the ones you missed, then practice again to reach 80%.' : 'Keep going. Read Learn it again, use the hints, and try another set.';
+  return `<div class="band qbox k12-res">
     <h2>Practice set complete</h2><p class="muted">${esc(sk.t)}</p>
     <div class="k12-resrow"><div class="score">${R.sc}/${R.n}</div>${k12Stars(R.stars)}</div>
     <p>${R.p}% correct. ${msg}</p>
-    <div class="row"><button class="btn${R.p >= 80 ? ' quiet' : ''}" data-act="k12Again">Practice again</button>${nx && nx.id !== sk.id ? `<a class="btn${R.p >= 80 ? '' : ' quiet'}" href="#k12/${c.cid}/${nx.id}" data-act="k12Quit">Next skill: ${esc(nx.t)}</a>` : ''}<a class="btn ghost" href="#k12/${c.cid}" data-act="k12Quit">Back to the course</a></div>
+    <div class="row"><button class="btn${R.p >= 80 ? ' quiet' : ''}" data-act="k12Again">Practice again</button>${R.p >= 80 && typeof PV.k12t === 'function' ? `<a class="btn" href="#k12t/${c.cid}/${sk.id}" data-act="k12Quit">Test your knowledge</a>` : ''}${nx && nx.id !== sk.id && !ktPre(c.cid, nx.id) ? `<a class="btn quiet" href="#k12/${c.cid}/${nx.id}" data-act="k12Quit">Next skill: ${esc(nx.t)}</a>` : ''}<a class="btn ghost" href="#k12/${c.cid}" data-act="k12Quit">Back to the course</a></div>
     <h3 class="h4" style="margin-top:18px">Go back through every question</h3>
     <ol class="k12-revlist">${T.items.map((it, k) => `<li class="${T.ok[k] ? 'ok' : 'no'}"><button class="linkbtn" data-act="k12Review" data-k="${k}"><span class="k12-mark" aria-hidden="true">${T.ok[k] ? '✓' : '✗'}</span> ${esc(k12Plain(it.hear ? 'Sight word: ' + it.hear : it.spell ? 'Spell: ' + it.spell.w : it.q).slice(0, 110))}</button> <span class="sr">${T.ok[k] ? 'correct' : 'missed'}</span></li>`).join('')}</ol>
   </div>`;
@@ -314,7 +313,7 @@ function k12Cert(c){
   if (!st.done) {
     const left = k12Skills(c.g, c.sub).filter(x => !k12Mastered(c.cid, x.id, w));
     return `<div class="k12" data-ct>${k12Back('#k12/' + c.cid, k12CName(c.g, c.sub))}<section class="band"><h1 tabindex="-1">Certificate of completion</h1>
-      <p>Master every skill in ${esc(k12CName(c.g, c.sub))} (80% or better) to earn your McLearn Media certificate of completion. ${st.m} of ${st.n} done, ${left.length} to go:</p>
+      <p>Pass every class in ${esc(k12CName(c.g, c.sub))} (80% or better) to earn your McLearn Media certificate of completion. ${st.m} of ${st.n} done, ${left.length} to go:</p>
       <ul>${left.map(x => `<li><a href="#k12/${c.cid}/${x.id}">${esc(x.t)}</a></li>`).join('')}</ul></section></div>`;
   }
   const d = new Date(st.done), date = d.toLocaleDateString('en-US', {year:'numeric', month:'long', day:'numeric'}), code = 'K12-' + c.cid.toUpperCase() + '-' + st.done.slice(0, 10).replace(/-/g, '');
@@ -329,11 +328,11 @@ function k12Cert(c){
       <p class="k12-cert-name">${esc(nm || 'Learner')}</p>
       <p class="k12-cert-small">for completing the McLearn K-12 Practice course</p>
       <p class="k12-cert-course">${esc(k12CName(c.g, c.sub))}</p>
-      <p class="k12-cert-small">by mastering all ${st.n} skills with a score of 80% or better on each, earning ${st.st} of ${st.n * 3} stars.</p>
+      <p class="k12-cert-small">by passing all ${st.n} classes with a score of 80% or better on each. Practice stars: ${st.st} of ${st.n * 3}.</p>
       <div class="k12-cert-foot"><div><b>${esc(date)}</b><small>Date completed</small></div><div><b>${esc(code)}</b><small>Certificate number</small></div><div><b>McLearn Media</b><small>Learning Headquarters</small></div></div>
       <p class="k12-cert-disc">A record of finished practice in McLearn Media's K-12 Practice Center. It is not school credit, a grade placement, a report card or an official record, and McLearn Media is not an accredited school. Skills follow the Common Core State Standards as a reference.</p>
     </div></article>
-  <section class="band noprint"><h2 class="h4">Skills mastered</h2><ol class="k12-certlist">${k12Skills(c.g, c.sub).map(x => { const r = k12Rec(c.cid, x.id, w); return `<li>${esc(x.t)} <small class="muted">(${esc(x.std)}, best ${r ? r.best : 0}%)</small></li>`; }).join('')}</ol></section>
+  <section class="band noprint"><h2 class="h4">Classes passed</h2><ol class="k12-certlist">${k12Skills(c.g, c.sub).map(x => { const t = ktRec(c.cid, x.id, w), r = t && t.best >= 80 ? t : k12Rec(c.cid, x.id, w); return `<li>${esc(x.t)} <small class="muted">(${esc(x.std)}, best ${t && t.best >= 80 ? 'class test' : 'practice'} ${r ? r.best : 0}%)</small></li>`; }).join('')}</ol></section>
   </div>`;
 }
 document.addEventListener('submit', e => {

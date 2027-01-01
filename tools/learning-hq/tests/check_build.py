@@ -39,6 +39,10 @@ if subprocess.run([sys.executable, os.path.join(SRC, '..', 'academy', 'grade5.py
 for f, args in (('grade5_bank.py', ['--check']), ('grade5_bank_check.py', []), ('grade5_page.py', ['--check'])):
     if subprocess.run([sys.executable, os.path.join(SRC, '..', 'academy', f), *args], capture_output=True).returncode: errors.append(f'Grade 5 practice and tests: {f} failed')
 if subprocess.run([sys.executable, os.path.join(SRC, '..', 'academy', 'build.py'), '--check'], capture_output=True).returncode: errors.append('learn/academy.html does not match tools/learning-hq/academy: run build.py there')
+# Pages built by their own scripts must match their sources too.
+for rel in ('electives/build.py', 'academy/build.py', 'academy/grade5_page.py', 'source/k12lessons.py'):
+    r = subprocess.run([sys.executable, '-I', os.path.join(LEARN, '..', 'tools', 'learning-hq', rel), '--check'], capture_output=True, text=True)
+    if r.returncode: errors.append(rel + ' --check failed: ' + (r.stderr.strip().splitlines() or ['?'])[-1][:200])
 # The animated campus tour (tour_page.py) stops the build when a course or school is not explained, or a recording is out of date.
 if open(os.path.join(tmp, 'tour.html'), encoding='utf-8').read() != open(os.path.join(LEARN, 'tour.html'), encoding='utf-8').read(): errors.append('learn/tour.html does not match the sources. ' + REBUILD)
 

@@ -1,7 +1,7 @@
 /* ===================== Test your knowledge (lessontest.js) =====================
    The last step of every lesson in a full course. A matching warm-up (key terms and meanings), then 5 questions.
-   80% passes and marks the lesson complete. 90% or more (all 5 of 5) earns Mastered. Retakes are unlimited and use new
-   questions first. Never a lock: learners may go on. Questions come only from the course itself, in this order:
+   80% passes and marks the lesson complete. 90% is Mastered, 100% Excellence. Retakes are unlimited and use new
+   questions first. Passing opens the next lesson (gate.js). Questions come only from the course itself, in this order:
      bank  course practice questions in this unit that use one of this lesson's key terms
      term  "Which term fits this meaning?" built from the lesson's own glossary
      quiz  the lesson's quick check, only to fill up to 5
@@ -41,19 +41,19 @@ function ltPick(c, i){
   return shuffle(list.slice(0, N)).map(x => ({...x, order:choiceOrder(ltQ(c, i, x))}));
 }
 const ltReady = (c, i) => { if (!c.full || (isPrimer(c) && (!ltStarter(c) || i !== c.lessons.length - 1))) return false; const P = ltPool(c, i); return P.bank.length + P.term.length + P.quiz.length >= ltSize(c); };
-const ltBadge = r => !r ? '' : r.best >= LT_MASTER ? `<span class="pill small">★ ${tx('Mastered', 'Dominada')}</span>` : r.best >= LT_PASS ? `<span class="pill small">✓ ${tx('Passed', 'Aprobada')}</span>` : `<span class="muted small">${tx(`Best so far ${r.best}%`, `Mejor resultado ${r.best}%`)}</span>`;
+const ltBadge = r => !r ? '' : r.best >= LT_PASS ? `<span class="pill small">${MLGate.badge(r.best, document.documentElement.lang === 'es')}</span>` : `<span class="muted small">${tx(`Best so far ${r.best}%`, `Mejor resultado ${r.best}%`)}</span>`;
 function lessonTestHTML(c, i){
   if (!ltReady(c, i)) return '';
   const l = ltSrc(c, i), N = ltSize(c), st = ltStarter(c), r = ltRec(c, i), on = LT && LT.key === ltKey(c, i), at = `data-c="${c.id}" data-i="${i}"`;
   const wrap = h => `<section class="lt" id="lt"><h2 tabindex="-1">${st ? tx('Test your knowledge: the whole starter course', 'Pon a prueba lo que sabes: todo el curso inicial') : tx('Test your knowledge', 'Pon a prueba lo que sabes')}</h2>${h}</section>`;
-  if (!on) return wrap(`<p>${tx(`${N} questions, no hints. ${LT_PASS}% passes this ${st ? 'starter course' : 'lesson'}. ${st ? 'Get 9 or 10 right' : 'Get all 5 right'} to master it. Take it as many times as you like.`, `${N} preguntas, sin pistas. Con ${LT_PASS}% apruebas ${st ? 'este curso inicial' : 'esta lección'}. Con ${st ? '9 o 10' : 'las 5'} correctas lo dominas. Puedes repetirla las veces que quieras.`)} ${ltBadge(r)}</p>
+  if (!on) return wrap(`<p>${tx(`${N} questions, no hints. ${LT_PASS}% passes this ${st ? 'starter course' : 'lesson'}. ${st ? '9 right is Mastered. All 10 is Excellence.' : 'All 5 right is Excellence.'} Take it as many times as you like.`, `${N} preguntas, sin pistas. Con ${LT_PASS}% apruebas ${st ? 'este curso inicial' : 'esta lección'}. ${st ? 'Con 9 correctas la dominas. Con las 10 logras Excelencia.' : 'Con las 5 correctas logras Excelencia.'} Puedes repetirla las veces que quieras.`)} ${ltBadge(r)}</p>
     <div class="row">${ltTerms(l).length >= 3 ? `<button class="btn" data-act="ltWarm" ${at}>${tx('Warm up: match it', 'Calentamiento: une los pares')}</button>` : ''}<button class="btn ${ltTerms(l).length >= 3 ? 'quiet' : ''}" data-act="ltStart" ${at}>${r ? tx('Take it again', 'Repetir la prueba') : tx(`Start the ${N} questions`, `Empezar las ${N} preguntas`)}</button></div>`);
   if (LT.mode === 'warm') { const m = LT.m, all = m.got.length === m.set.length;
     return wrap(`<p>${all ? tx('All matched. You are ready.', 'Todo listo. Ya puedes empezar.') : tx('Tap a term, then tap its meaning.', 'Toca un término y luego su significado.')}</p><div class="gm-match"><div role="group" aria-label="${tx('Terms', 'Términos')}">${m.L.map(k => `<button class="gm-cell term${m.sel === k ? ' on' : ''}${m.got.includes(k) ? ' done' : ''}" data-act="ltTerm" data-k="${k}" aria-pressed="${m.sel === k}" ${m.got.includes(k) ? 'disabled' : ''} data-ct>${esc(ltClean(m.set[k].t))}</button>`).join('')}</div>
       <div role="group" aria-label="${tx('Meanings', 'Significados')}">${m.R.map(k => `<button class="gm-cell def${m.got.includes(k) ? ' done' : ''}" data-act="ltDef" data-k="${k}" ${m.got.includes(k) ? 'disabled' : ''} data-ct>${esc(m.set[k].d)}</button>`).join('')}</div></div><p role="status" class="small">${esc(m.msg)}</p>
       <div class="row"><button class="btn ${all ? '' : 'quiet'}" data-act="ltStart" id="ltgo" ${at}>${tx(`Start the ${N} questions`, `Empezar las ${N} preguntas`)}</button></div>`); }
   if (LT.mode === 'done') { const p = LT.p, left = LT.safe.length, ok = p >= LT_PASS && !left, nx = i + 1 < c.lessons.length;
-    return wrap(`<div class="score">${LT.score}/${LT.list.length}</div><p><b>${!ok ? left && p >= LT_PASS ? tx('One step left: safety.', 'Falta un paso: seguridad.') : tx('Not yet.', 'Todavía no.') : p >= LT_MASTER ? tx('★ Mastered!', '★ ¡Dominada!') : tx('✓ You passed!', '✓ ¡Aprobaste!')}</b> ${ok ? tx('This lesson is marked complete.', 'Esta lección quedó marcada como completa.') : p < LT_PASS ? tx(`${LT_PASS}% passes. Read about what you missed below, look back at the lesson, then try again with new questions.`, `Se aprueba con ${LT_PASS}%. Lee abajo lo que fallaste, repasa la lección e inténtalo con preguntas nuevas.`) : tx('You missed a safety question. On the job a wrong answer could hurt someone, so answer it right before you pass.', 'Fallaste una pregunta de seguridad. En el trabajo, un error podría lastimar a alguien, así que respóndela bien antes de aprobar.')}</p>
+    return wrap(`<div class="score">${LT.score}/${LT.list.length}</div><p><b>${!ok ? left && p >= LT_PASS ? tx('One step left: safety.', 'Falta un paso: seguridad.') : tx('Review and retry.', 'Repasa e inténtalo otra vez.') : p === 100 ? tx('★★ Excellence!', '★★ ¡Excelencia!') : p >= LT_MASTER ? tx('★ Mastered!', '★ ¡Dominada!') : tx('✓ You passed!', '✓ ¡Aprobaste!')}</b> ${ok ? tx('This lesson is marked complete.', 'Esta lección quedó marcada como completa.') : p < LT_PASS ? tx(`${LT_PASS}% passes. Read about what you missed below, look back at the lesson, then try again with new questions.`, `Se aprueba con ${LT_PASS}%. Lee abajo lo que fallaste, repasa la lección e inténtalo con preguntas nuevas.`) : tx('You missed a safety question. On the job a wrong answer could hurt someone, so answer it right before you pass.', 'Fallaste una pregunta de seguridad. En el trabajo, un error podría lastimar a alguien, así que respóndela bien antes de aprobar.')}</p>
       ${LT.missed.map(x => { const q = ltQ(c, i, x); return `<details ${LT.missed.length < 3 ? 'open' : ''}><summary>${esc(q.q)}</summary><p style="margin-top:8px"><b>${tx('Answer', 'Respuesta')}:</b> ${esc(q.choices[q.answer])}</p><p>${esc(q.explanation)}</p></details>`; }).join('')}
       <div class="row" style="margin-top:12px">${left && p >= LT_PASS ? `<button class="btn" data-act="ltSafety" ${at}>${tx('Answer the safety question again', 'Responder de nuevo la pregunta de seguridad')}</button>` : ''}${ok && nx ? `<a class="btn" href="#lesson-${c.slug}-${i + 1}">${tx('Next lesson', 'Siguiente lección')}</a>` : ''}<button class="btn quiet" data-act="ltStart" ${at}>${tx('Try new questions', 'Probar preguntas nuevas')}</button></div>
       <p class="tiny muted">${tx('Practice result saved on this device. Not an official score.', 'Resultado de práctica guardado en este dispositivo. No es una calificación oficial.')}</p>`); }
@@ -65,14 +65,14 @@ function lessonTestHTML(c, i){
 const ltDraw = sel => { redraw(); setTimeout(() => { const e = document.querySelector(sel); if (e) { e.focus({preventScroll:true}); const r = document.getElementById('lt'); if (r && !/next|go$/.test(sel)) r.scrollIntoView({block:'start', behavior:'auto'}); } }, 30); };
 function ltSave(c, i, p){
   const all = mObj('lessonTests'), k = ltKey(c, i), r = all[k] || {best:0, n:0}, was = r.best >= LT_PASS;
-  all[k] = {best:Math.max(r.best, p), n:r.n + 1, at:new Date().toISOString()};
+  gtOld(); all[k] = {best:Math.max(r.best, p), n:r.n + 1, at:new Date().toISOString()};
   if (p >= LT_PASS && !was) { log(`Passed the lesson test: ${c.lessons[i].title} (${p}%)`); if (!done(c, i)) A.toggleLesson({dataset:{c:c.id, i:String(i)}}); }
   save();
 }
 /* A score that would pass counts only once every missed safety question has been answered right. */
 function ltFinish(c, i){
   if (LT.fix) { LT.safe = LT.missed.filter(x => ltSafe(c, ltQ(c, i, x))); LT.missed = [...LT.missed, ...LT.old.filter(x => !LT.missed.some(y => y.id === x.id))]; LT.list = LT.oldList; LT.score = LT.oldScore; LT.fix = false; }
-  else { LT.p = pct(LT.score, LT.list.length); LT.safe = LT.missed.filter(x => ltSafe(c, ltQ(c, i, x))); }
+  else { LT.p = MLGate.pct(LT.score, LT.list.length); LT.safe = LT.missed.filter(x => ltSafe(c, ltQ(c, i, x))); }
   LT.mode = 'done'; ltSave(c, i, LT.safe.length ? Math.min(LT.p, LT_PASS - 1) : LT.p);
 }
 Object.assign(A, {
@@ -81,7 +81,7 @@ Object.assign(A, {
   ltDef(b){ const m = LT.m, k = +b.dataset.k; if (m.sel === null) { m.msg = tx('Tap a term first.', 'Primero toca un término.'); redraw(); return; }
     if (m.sel === k) { m.got.push(k); m.sel = null; m.msg = tx('Yes, that is a match.', 'Sí, es correcto.'); } else m.msg = tx('Not that one. Try another meaning.', 'Ese no es. Prueba otro significado.');
     if (m.got.length === m.set.length) ltDraw('#ltgo'); else { redraw(); const e = document.querySelector(m.sel === null ? '#lt .term:not([disabled])' : `#lt .def[data-k="${k}"]`); if (e) e.focus({preventScroll:true}); } },
-  ltStart(b){ const c = byId(b.dataset.c), i = +b.dataset.i; LT = {key:ltKey(c, i), c:c.id, li:i, mode:'ask', list:ltPick(c, i), i:0, picked:null, score:0, missed:[], safe:[]}; ltDraw('#ltq'); },
+  ltStart(b){ const c = byId(b.dataset.c), i = +b.dataset.i; gtOld(); LT = {key:ltKey(c, i), c:c.id, li:i, mode:'ask', list:ltPick(c, i), i:0, picked:null, score:0, missed:[], safe:[]}; ltDraw('#ltq'); },
   ltAnswer(b){ if (!LT || LT.picked !== null) return; const c = byId(LT.c), x = LT.list[LT.i], q = ltQ(c, LT.li, x); LT.picked = +b.dataset.k; S.questionAttempts++; if (LT.picked === q.answer) { LT.score++; S.correctAnswers++; } else LT.missed.push(x); save(); ltDraw('#ltnext'); },
   ltNext(){ const c = byId(LT.c); if (LT.i + 1 < LT.list.length) { LT.i++; LT.picked = null; ltDraw('#ltq'); } else { ltFinish(c, LT.li); ltDraw('#lt h2'); } },
   ltSafety(){ const c = byId(LT.c); LT.oldList = LT.list; LT.oldScore = LT.score; LT.old = LT.missed; LT.list = LT.safe.map(x => ({...x, order:choiceOrder(ltQ(c, LT.li, x))})); LT.i = 0; LT.picked = null; LT.score = 0; LT.missed = []; LT.fix = true; LT.mode = 'ask'; ltDraw('#ltq'); }

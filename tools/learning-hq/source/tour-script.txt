@@ -4,7 +4,8 @@
 == intro | Welcome to campus
 Welcome to McLearn Media Learning Headquarters!
 I'm your guide. Hop on the bus, and let's ride across campus together.
-We have nine schools and more than eighty courses. Some are full courses. Others are short introductions to a career.
+We have nine schools and more than eighty courses. Some are full courses. Others are short introductions to a career, with three classes, a project and a final.
+Finish a lesson, then test your knowledge. Score 80 percent to pass and open the next one. Try as many times as you like. A perfect score earns Excellence.
 Pause any time. Tap any course to hear what it teaches.
 Ready? Let's roll.
 == education | School of Education
@@ -70,7 +71,11 @@ No experience? No problem. Start at the beginning and take one step at a time.
 == family | Family and Homeschool
 Our last stop feels like home. This is Family and Homeschool.
 Every grade, from kindergarten to grade 12, has its own School Day. Children move through class periods, the way they do at school: reading, math, science, social studies, writing, art, music, P.E. and world languages.
-Grade five has a full set of new lessons in math, science, social studies and English, with pictures and hands-on labs.
+Each class has a warm-up, a lesson, practice with help, practice on your own and homework.
+Then children test their knowledge. Four out of five right opens the next class. If they miss more, they learn it again and try new questions.
+Parents and teachers can open a class early with a PIN. Each time is saved in a history, with the reason.
+Every grade also has quarter tests and a final. Grown-ups can print the tests and the answer keys.
+Grade five has a full set of lessons in math, science, social studies and English, with pictures and hands-on labs.
 Need more time? Study Hall has a timer, a to-do list, and a second look at the skills that were hard.
 Homeschool parents can follow a year plan, save each day to their records and look up the rules for their state.
 Families can also learn together. Good places to start are {money_basics|Money Basics}, {black_history|Black History}, {autism|Understanding Autism} and {publishing|Writing and Storytelling}.

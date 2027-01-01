@@ -66,7 +66,7 @@ function kpPlaceEnd(){ const Q = KPQ, g = kpStartOf(Q.hist), w = k12Who(), P = k
   P.place = P.place && typeof P.place === 'object' ? P.place : {}; P.place[Q.sub] = {g, date:new Date().toISOString()};
   kpLogAdd(w, {k:'place', s:Q.sub, g}); const s = k12Store(); if (!s.grade[w]) s.grade[w] = g; save(); redraw(); kpFocus(); }
 function kpPlaceResult(Q){
-  const g = Q.start, cid = g + '-' + Q.sub, sk = k12Skills(g, Q.sub), miss = Q.miss.filter(m => m.g === g), first = (miss.map(m => sk.find(x => x.id === m.sid)).find(x => x && !k12Mastered(cid, x.id))) || k12Next(g, Q.sub) || sk[0];
+  const g = Q.start, cid = g + '-' + Q.sub, sk = k12Skills(g, Q.sub), miss = Q.miss.filter(m => m.g === g), first = k12Next(g, Q.sub) || sk[0];
   return `<div class="k12" data-ct>${k12Back('#k12', 'K-12 Practice')}<div class="band qbox k12-res"><p class="muted">${KP_SUB[Q.sub]}</p><h1 tabindex="-1">Begin at ${k12GName(g)}</h1>
     <p>${Q.hist.some(h => h.pass) ? `You showed you know a lot from ${Q.hist.filter(h => h.pass).map(h => k12GName(h.g)).sort((a, b) => kpGi(a.replace('Grade ', '').replace('Kindergarten', 'K')) - kpGi(b.replace('Grade ', '').replace('Kindergarten', 'K'))).join(', ')}.` : 'Beginning here gives you a strong base to build on.'} Everyone starts somewhere, and you can change grades any time.</p>
     <div class="row"><a class="btn" href="#k12/${cid}/${first.id}" data-act="kpQuit">Start: ${esc(first.t)}</a><a class="btn quiet" href="#k12/${cid}" data-act="kpQuit">See every skill</a><button class="btn ghost" data-act="kpAgain">Check another subject</button></div>

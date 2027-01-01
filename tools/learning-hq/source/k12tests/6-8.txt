@@ -1,0 +1,308 @@
+# s6_water
+o Follow one drop of water. Put the steps in order, starting at the ocean. | Sunlight turns it into vapor | It rises and cools into a cloud | It falls as rain | It flows in a river back to the sea
+Why do puddles dry faster on a hot, windy day? | Heat and wind speed evaporation | Wind turns water into soil | Hot air holds no water | Puddles freeze in the wind | More energy and moving air carry vapor away.
+What must happen to water vapor before a cloud can form? | It must cool | It must boil | It must sink into the soil | It must mix with salt | Cooling makes vapor condense.
+A town paves a large field. What happens to more of the rain? | It runs off instead of soaking in | It soaks in faster | It turns to ice before it lands | It stops falling | Water cannot soak through pavement.
+Where is most of Earth's fresh water stored? | In ice caps and glaciers | In rivers | In clouds | In rivers and small streams | Ice holds more fresh water than all rivers and lakes.
+Ocean water is salty, but rain is not. Why? | Salt stays behind when water evaporates | Clouds eat the salt | Rain comes only from lakes | Clouds are too cold for any salt to melt | Only the water turns into vapor.
+# s6_weather
+m Match the tool to what it measures. | barometer == air pressure | thermometer == temperature | anemometer == wind speed | rain gauge == rainfall
+The barometer has been dropping all day. What should you expect? | Clouds and storms | Clear, calm skies | No change at all | A drought | Falling pressure often comes before storms.
+Warm, wet air from the Gulf meets cold, dry air from Canada. What can form? | Strong thunderstorms | A calm, sunny week | An earthquake | A tide | The warm air is pushed up fast.
+Why does wind blow? | Air moves from high to low pressure | Air moves from cold places to the Moon | The Moon pulls the air | Clouds roll downhill | Uneven heating makes pressure differences.
+What gives a hurricane its energy? | Warm ocean water | Cold mountain air | Desert sand | Moonlight | Hurricanes weaken over land and cold water.
+The air is 90% humid. What does that mean? | It holds most of the water it can | It is 90 degrees | It will rain for 90 minutes | 90% of the sky is cloudy | This is relative humidity.
+# s6_plates
+m Match the plate motion to what it makes. | two continents collide == tall mountains | plates move apart in the ocean == new seafloor | plates slide past each other == earthquakes | one plate dives under another == volcanoes
+What makes the plates move? | Slow movement of hot rock in the mantle | Wind on the surface | Strong winds that push on the high mountains | The spin of the Moon | Heat inside Earth keeps the mantle moving.
+A plate moves 5 centimeters a year. How far does it go in 100 years? | 5 meters | 5 kilometers | 50 meters | 500 meters | 5 × 100 = 500 centimeters, which is 5 meters.
+Why do the coasts of South America and Africa look like puzzle pieces? | They were once joined | They were cut by people | Waves made them match | It is only a drawing mistake | They split as the plates moved.
+Where would you find the youngest rock on the seafloor? | At a mid-ocean ridge | Beside a continent | On a beach | Under a glacier | New rock forms at the ridge.
+What is the ring of volcanoes around the Pacific Ocean called? | The Ring of Fire | The Dust Bowl | The Mid-Atlantic Ridge | The Great Divide | Many plate edges meet there.
+# s6_space
+o Put these from smallest to largest. | The Moon | Earth | The Sun | The solar system | The Milky Way galaxy
+Why don't we have a solar eclipse every month? | The Moon's path is tilted | The Moon stops moving | The Sun moves away | Earth blocks the view | The three bodies do not line up most months.
+The Moon is between Earth and the Sun. Which phase is it? | New moon | Full moon | First quarter | Last quarter | The lit side faces away from us.
+What does Earth's spin cause? | Day and night | The seasons | Moon phases | Leap years | One spin takes about 24 hours.
+Why does the same side of the Moon always face us? | It spins once each time it goes around Earth | It stays in one spot while Earth goes around it | The Sun holds it still | Clouds hide the other side | Its spin and its trip take the same time.
+High tides come about how many times each day? | 2 | 1 | 6 | 24 | Most coasts have two high tides and two low tides a day.
+# s6_climate
+s Does it add or cut greenhouse gases? | Adds: burning coal; clearing forests; driving gas cars | Cuts: planting trees; using solar power; wasting less food
+What is the difference between the greenhouse effect and too much of it? | Some keeps Earth warm, but more makes it hotter | None of it is natural | It only happens in greenhouses | One comes from the Sun and one comes from the Moon | Without any, Earth would be frozen.
+Scientists pull a long tube of old ice from Antarctica. What is trapped inside? | Tiny bubbles of old air | Live fish | Pieces of old glass jars | Plastic | The bubbles show what the air was like long ago.
+Why is one cold day not proof that the climate is cooling? | Climate is a long-term pattern | Cold days are never real | Weather and climate are the same | Thermometers do not work in winter | You need many years of data.
+What happens to sea water as it gets warmer? | It takes up more space | It takes up less space | It turns fresh | It loses all its salt | Water expands when heated, so the sea rises.
+Which plan would help a coastal town adapt? | Building homes higher off the ground | Cutting down the marsh | Building closer to the water | Removing the dunes | Marshes and dunes also protect towns.
+# o6_meso
+m Match the word to its meaning. | cuneiform == wedge-shaped writing | ziggurat == stepped temple | irrigation == bringing water to crops | Hammurabi == king who posted laws
+Mesopotamia means "land between rivers." Why was that good for farming? | Rivers left rich soil and gave water | Rivers kept out all rain | Rivers kept every enemy far away | Rivers were full of gold | Good soil and water meant more food.
+Why was the wheel an important invention? | It made moving goods easier | It ended all wars | It made rain fall | It was used only for toys | Carts could carry heavy loads.
+Hammurabi's laws were carved on stone in public. What was good about that? | People could know the laws | Stone made the laws kinder | No one could read them | It kept them secret | Laws were no longer hidden.
+Why did the Sumerians first need writing? | To keep records of trade and grain | To write long letters to Rome and China | To write movie scripts | To label maps of America | Early tablets list goods.
+What allowed some people to become potters and priests, not farmers? | Extra food | A lack of food | Long winters | A new language | With a surplus, not everyone had to farm.
+# o6_egypt
+m Match the word to its meaning. | pharaoh == ruler of Egypt | papyrus == paper made from reeds | mummy == body kept for the afterlife | Nile == river that fed Egypt
+Why did Egyptians put food and tools in tombs? | They believed in life after death | They ran out of houses | Tombs were kitchens | They wanted to hide trash | They thought the dead would need them.
+Which way does the Nile flow? | From south to north | From north to south | From east to west | In a circle | It empties into the Mediterranean Sea in the north.
+How did deserts help Egypt? | They made it hard to attack | They gave rich soil | They brought rain | They gave shade to the farms | Enemies had to cross dry land.
+Hatshepsut was unusual as a pharaoh. Why? | She was a woman | She was from Rome | She was a child of six | She built nothing | Few women ruled as pharaoh.
+What powerful kingdom was just south of Egypt and once ruled it? | Kush | Greece | China | Maya | Kings from Kush, in Nubia, ruled Egypt for a time.
+# o6_greece
+s Is it more like Athens or Sparta? | Athens: voting on laws; plays and art | Sparta: boys training as soldiers; two kings and strict rules
+Why did Greece grow as many city-states and not one country? | Mountains and sea kept people apart | One king ruled all | A law from Rome kept the cities apart | They spoke no language | Each valley ran itself.
+Socrates taught by doing what? | Asking questions | Giving gifts | Building ships | Leading armies | It is called the Socratic method.
+Who could NOT vote in Athens? | Women and enslaved people | Adult male citizens | Male citizens who farmed | Male citizens who made pots | Only a small part of the people could vote.
+Alexander the Great spread Greek ideas. How? | By building a huge empire | By writing plays | By inventing paper | By sailing to America | Greek ways mixed with those of Egypt, Persia and India.
+What did the ancient Greeks use myths for? | To explain nature and the gods | To count money | To draw maps of Mars | To teach children how to add | Myths told why things happened.
+# o6_rome
+o Put these in order. | Rome is a republic | Julius Caesar takes power | Augustus becomes emperor | The Western Empire falls
+What did Roman roads make possible? | Fast travel for soldiers and trade | Trips across the Atlantic | A stop to all taxes | A way to walk from Rome to China | Good roads held the empire together.
+What was a plebeian? | A common citizen | An enemy king | A Greek god | A type of ship | Patricians were the rich families.
+How do we use Latin today? | Many English words come from it | It is the main language of Italy now | It is used only in China | It is not used at all | Spanish, French and Italian also grew from Latin.
+Which was one reason the Western Empire fell? | Attacks from outside and weak leaders | A flood that covered the whole empire | The invention of trains | A war with the Maya | High taxes and a split empire hurt too.
+Which religion began in the Roman province of Judea? | Christianity | Buddhism | Hinduism | Islam | It later spread through the empire.
+# o6_asia
+m Match the place or person to the fact. | Silk Road == linked China to the West | Confucius == taught respect and duty | Buddha == taught in India | Indus Valley == cities with planned streets
+Which goods moved along the Silk Road from China? | Silk and paper | Corn and potatoes | Coal and oil | Coffee and chocolate | China kept silk making a secret for many years.
+What was the caste system in ancient India? | Social groups people were born into | A kind of temple | A game that was played by the rich | A way to count | It shaped jobs and marriage.
+Who first joined China into one empire? | Qin Shi Huang | Confucius | Buddha | Alexander the Great | He is buried near the clay soldiers.
+What did Ashoka do after a bloody war in India? | Followed Buddhism and ruled with more peace | Moved his whole army to Egypt to rest | Built the Great Wall | Moved to Egypt | He put his ideas on stone pillars.
+What number idea came from ancient India? | Zero as a number | The abacus of Rome | The clock | The metric system | Our digits also trace back to India.
+# e6_pron
+s Which pronoun fits? | Subject, does the action: I; she; they | Object, gets the action: me; her; them
+Choose the pronoun: "Dad drove Lena and ___ home." | me | I | myself | we | Try it alone: Dad drove me home.
+Choose the pronoun: "Marcus and ___ wrote the song." | she | her | herself | hers | Try it alone: She wrote the song.
+Which sentence is clear? | When Ana met Bea, Ana was late. | When Ana met Bea, she was late. | She met her when she was late. | Ana met Bea, and it was she. | In the others, you cannot tell who was late.
+Choose the word: "Each player must bring ___ own water." | their | there | they're | them | Their shows belonging.
+Choose the pronoun: "The prize was split between Jon and ___." | him | he | himself | his | After between, use an object pronoun.
+# e6_frag
+s Is it a complete sentence? | Complete: Birds sang.; She slept late. | Fragment: Because it rained.; The boy in the red hat.
+Which is a complete sentence? | The lights went out. | When the lights went out. | Without any lights. | The lights in the hall. | It has a subject, a verb and a whole idea.
+Which best fixes this run-on? "Sam cooked Lee cleaned." | Sam cooked, and Lee cleaned. | Sam cooked, Lee cleaned. | Sam cooked Lee, cleaned. | Sam, cooked Lee cleaned. | Join two sentences with a comma and a joining word.
+Which one is a fragment? | Because the bus was late. | The bus was late. | We missed the bus. | Buses run each hour. | Because leaves you waiting for the rest.
+What is missing? "Ran down the street with a kite." | A subject | A verb | A period | A noun | We do not know who ran.
+Which best fixes the fragment "After we ate"? | After we ate, we washed the plates. | After we ate, and then the plates. | We ate after. And then. | After, we ate the. | Add the main idea.
+# e6_conn
+s Does the word feel kind or unkind? | Kind: slim; curious; confident | Unkind: scrawny; nosy; bossy
+"Cheap" and "inexpensive" both mean low in cost. Which feels better to a buyer? | inexpensive | cheap | both feel bad | neither has a meaning | Cheap can also hint at poor quality.
+What is a word's denotation? | Its dictionary meaning | The feeling it gives | How it is spelled | How long it is | Connotation is the feeling.
+Which word shows the most anger? | furious | annoyed | upset | bothered | The words have close meanings but different strength.
+A writer wants a character to seem sneaky. Which verb fits best? | slinked | walked | strolled | marched | Slinked hints that he does not want to be seen.
+Which sentence sounds most respectful? | The elderly woman crossed the road. | The old hag crossed the road. | The ancient lady crept along. | The worn-out woman crossed. | Elderly has a polite connotation.
+# e6_figur
+m Match each phrase to its kind. | buzz, pop, crash == onomatopoeia | busy bees baked bread == alliteration | I told you a million times == hyperbole | the wind whispered == personification
+"The city never sleeps." What does this mean? | It is busy day and night | It has no beds | People there are robots | It is always noon | A city cannot really sleep.
+Which is the best example of hyperbole? | I waited forever for the bus. | I waited ten minutes. | The bus was red. | I waited for the late bus. | Hyperbole is a big exaggeration.
+"Her words were a warm blanket." What does this show? | The words comforted the listener | The words were about beds | She spoke in winter | She sold blankets | It is a metaphor for comfort.
+Why might a poet repeat the s sound in a poem about snakes? | To sound like hissing | To save space | To make it rhyme | To hide the topic | Sound can match meaning.
+"Curiosity killed the cat" is used to warn someone to… | stop being too nosy | feed a pet | go to the vet | learn more | It is a saying, not a real event.
+# e6_claim
+s What is it? | Claim: We should start a book club. | Reason: Reading together builds friendships. | Evidence: In our survey, 45 students said they would join.
+Claim: "Our school needs a crosswalk." Which evidence is strongest? | Cars passed 60 walking students last week. | Crosswalks are painted white. | The street by our school has a pretty name. | Roads are long. | A number about safety supports the claim.
+Which sentence is an opinion? | Winter is the best season. | Winter begins in December. | Some states get snow. | Water freezes at 32 degrees Fahrenheit. | Best cannot be proved.
+A writer says, "Trust me, it works." What is missing? | Evidence | A title | A comma | A rhyme | Readers need proof.
+Which reason fits the claim "Kids should learn to swim"? | Swimming skills can save lives. | Many pools are open in the summer. | My cousin has a pool. | Fish can swim too. | It tells why the claim matters.
+What does it mean to cite a source? | Tell where a fact came from | Change a fact so it sounds good | Hide the author | Copy with no credit | Readers can then check it.
+# s7_cells
+m Match the cell part to its job. | nucleus == holds DNA | mitochondria == release energy | cell membrane == lets things in and out | chloroplast == makes sugar with light
+You see a cell with a wall and green parts. What is it from? | A plant | A dog | A human | A fish | Animal cells have no wall or chloroplasts.
+Why can plants stand tall without bones? | Stiff cell walls hold them up | They have tiny bones | Soil pushes them up | Hard shells grow on each leaf | Water pressure in cells helps too.
+Which has the levels in order? | cell, tissue, organ | organ, cell, tissue | tissue, cell, organ | organ, tissue, cell | Small parts build larger ones.
+Which tool do you need to see most cells? | A microscope | A telescope | A ruler | A thermometer | Most cells are too small for the eye.
+What must be true of every living thing? | It is made of one or more cells | It has a nucleus | It can move from place to place | It makes its own food | Bacteria have cells with no nucleus.
+# s7_body
+m Match the system to its job. | circulatory == moves blood | digestive == breaks down food | nervous == sends signals | skeletal == holds up the body
+You eat a sandwich. Which system gets its energy to your muscles after it is broken down? | Circulatory | Skeletal | Immune | Skin | Blood carries nutrients.
+Which two systems work together to bring in oxygen and deliver it? | Respiratory and circulatory | Skeletal and digestive | Immune and skeletal | Digestive and nervous | Lungs take it in and blood carries it.
+Why do you sweat? | To cool the body | To feed the skin | To make bones | To slow the heart | Sweat carries heat away as it dries.
+Where does oxygen pass into the blood? | Tiny air sacs in the lungs | The stomach | The kidneys | The large intestine | The sacs are called alveoli.
+What do the kidneys do? | Clean waste from the blood | Pump blood | Send signals to the brain | Make bones | They make urine.
+# s7_photo
+s Which process is it? | Photosynthesis: uses sunlight; makes oxygen | Cellular respiration: uses oxygen; releases carbon dioxide
+What does a plant do at night? | Carries out respiration only | Makes sugar with starlight | Stops being alive | Takes in light | Photosynthesis needs light.
+Why is a leaf green? | Chlorophyll reflects green light | It is full of paint | It takes in only green light | Water is green | We see the color that bounces off.
+You seal a plant and a snail in a jar with light. How could both live for a while? | Each gives off a gas the other uses | They eat the glass | The snail feeds the plant its shell | The snail makes light | The plant gives oxygen and the snail gives carbon dioxide.
+Which happens in the mitochondria? | Cellular respiration | Photosynthesis | Digestion of wood | Making a cell wall | It releases energy from sugar.
+What happens to photosynthesis if light gets very dim? | It slows down | It speeds up | It turns to respiration | It makes more oxygen | Light is the energy source.
+# s7_eco
+m Match the pair to the relationship. | bee and flower == both benefit | tick and dog == one is harmed | bird nest in a tree == one benefits, one is not harmed | two hawks and one mouse == competition
+A lake has fewer minnows this year. What will happen to the herons that eat them? | Their number may drop | Their number will double | They will eat rocks | Nothing can change | Less food supports fewer birds.
+Which is a biotic factor in a pond? | Algae | Water temperature | Sunlight | Mud | Biotic means living.
+What limits how many deer can live in a forest? | Food, water and space | The color of trees | The name of the forest | The number of clouds | This limit is the carrying capacity.
+What happens to matter, such as carbon, in an ecosystem? | It is used again and again | It is used once and lost | It turns into light | It leaves Earth each night | Matter cycles, but energy flows through.
+Removing one species harms many others. That species is called a… | keystone species | invasive species | fossil species | pet species | Sea otters are one example.
+# s7_genes
+s B is dominant for brown and b is for white. What color is it? | Brown: BB; Bb | White: bb
+A flower has one allele for red and one for white. It looks red. Which is dominant? | Red | White | Both | Neither | The dominant allele hides the other.
+In BB × bb, what will all the offspring have? | Bb | BB | bb | Half BB and half bb | Each gets one allele from each parent.
+Which kind of reproduction makes offspring just like the parent? | Asexual | Sexual | Cross-pollination | None | One parent copies its DNA.
+Are all mutations harmful? | No, some help or do nothing | Yes, always | No, because they never happen | Yes, and they are never passed on | A few give an advantage.
+Two brown-eyed parents have a blue-eyed child. How can this be? | Both carry a hidden allele | It is not possible | Eyes are learned | The child has no genes | Each passed on a recessive allele.
+# o7_middle
+o Put them in order from most power to least in feudalism. | King | Lord | Knight | Serf
+What did a serf get in return for work? | Protection and a place to live | A chance to become the next king | A castle | Gold each week | Serfs were tied to the lord's land.
+How did the Black Death change work in Europe? | Fewer workers could ask for more pay | There were too many workers | Machines did all the work | Work stopped forever | So many died that labor was scarce.
+Why were castles built with thick walls? | For defense | For warmth only | To hold books | To grow food | Lords fought each other often.
+What idea in the Magna Carta still matters today? | Even rulers must obey the law | Only kings can make new laws | Only knights may vote | Taxes are illegal | It is called the rule of law.
+Which people from the north raided and traded by ship? | Vikings | Aztecs | Romans | Mongols | They came from Scandinavia.
+# o7_islam
+m Match the place to the fact. | Mecca == holy city of Islam | Timbuktu == center of learning in Mali | Baghdad == House of Wisdom | Ghana == early gold trading empire
+Why was salt worth so much in West Africa? | It kept food from spoiling | It was used as light | It was made of gold | It made rain | People also need salt to live.
+What animal made trade across the Sahara possible? | The camel | The llama | The elephant | The ox | Camels go days without water.
+What did Muslim scholars do with old Greek books? | Kept, translated and added to them | Burned all of them | Banned people from reading them | Hid them in Mexico | Their work later helped Europe.
+Mansa Musa gave away so much gold in Egypt that… | gold lost some of its value | Egypt ran out of water | camels were banned | Mali fell in one day | More gold meant each piece was worth less.
+How many main duties, or pillars, does Islam have? | 5 | 1 | 10 | 50 | They include faith, prayer, giving, fasting and pilgrimage.
+# o7_americas
+s Which civilization is it? | Maya: ballcourts in the rain forest; glyph writing | Aztec: capital on a lake; Moctezuma | Inca: mountain roads; quipu cords
+How did the Inca farm steep mountains? | They built terraces | They used tractors | They dug canals to Asia | They did not farm | Terraces are flat steps cut in a hill.
+How did a small Spanish force defeat the Aztec Empire? | Disease, steel weapons and Native allies | Better corn | The Aztecs had no army or weapons at all | A treaty with China | Smallpox killed huge numbers of people.
+What did the Maya understand about numbers? | They used zero | They had no numbers | They counted only to ten | They used Roman numerals | They also tracked the planets.
+How did messages move through the Inca Empire? | Runners passed them along roads | By telephone | By horse | By ship across the ocean | Horses were not there before the Spanish.
+Do Maya people still live today? | Yes, millions do | No, they vanished | Only in stories | Only in Spain | Many speak Mayan languages in Mexico and Central America.
+# o7_renaissance
+m Match the person to the work. | Gutenberg == printing press | Leonardo == Mona Lisa | Michelangelo == Sistine Chapel ceiling | Luther == 95 Theses
+Why did the Renaissance start in Italian cities? | Trade made them rich | They had no churches | They were farms | A king ordered it | Wealthy families paid artists.
+What is humanism? | A focus on human ability and learning | A belief that art is bad | A rule that only priests can study | A type of ship | People looked back to Greek and Roman ideas.
+What did Copernicus claim? | Earth goes around the Sun | The Sun goes around Earth | Earth is flat | The Moon is a star | The idea upset many leaders.
+Why did Martin Luther post his complaints in 1517? | He objected to the sale of indulgences | He wanted to be king | He wanted the pope to rule all of Germany | He wanted to sail west | He thought the church was wrong to sell pardons.
+How did artists make paintings look deep and real? | They used perspective | They used cameras | They glued on rocks | They painted only flat shapes | Lines that meet at a point make depth.
+# o7_explore
+m Match the explorer to the trip. | Vasco da Gama == around Africa to India | Columbus == west to the Caribbean | Magellan's crew == around the world | Cortés == into Mexico
+What was the Middle Passage? | The forced trip of enslaved Africans across the Atlantic | A road through Rome | The path Spanish ships took to carry gold back home to Spain | A mountain path in Peru | Many people died in cruel conditions.
+Why did Europeans want colonies? | Wealth, land and power | To find cold weather | To learn to farm rice only | To avoid the sea | Nations raced one another for riches.
+How did potatoes change Europe? | They fed many more people | They caused the first war | They ended trade | They were used as money | They grow well in poor soil.
+Which ship improvement helped sailors go against the wind? | Triangle-shaped sails | Steam engines | Wheels under the ship | Glass bottoms | These are called lateen sails.
+What did mercantilism say a colony was for? | To make the home country rich | To govern itself | To be a park | To teach its neighbors | Colonies sent raw goods and bought finished ones.
+# e7_sent
+s Which kind of sentence is it? | Simple: Dogs bark. | Compound: I called, but no one came. | Complex: When it snows, we sled.
+"I will cook if you wash the dishes." What type of sentence is this? | complex | simple | compound | fragment | If you wash the dishes cannot stand alone.
+"Lou plays drums, and Kit sings." What type? | compound | simple | complex | fragment | Two full sentences are joined by and.
+Which joining word makes a complex sentence? | although | and | but | or | Although starts a dependent clause.
+"The tall man in the blue coat waved." What type? | simple | compound | complex | run-on | It has only one subject and one verb.
+Which best joins these to show cause? "The road flooded. School closed." | Because the road flooded, school closed. | The road flooded, but school closed. | The road flooded, or school closed. | School closed, yet the road flooded. | Because shows why.
+# e7_modif
+s Is the modifier clear or mixed up? | Clear: The boy with red shoes ran. | Mixed up: The dog chased the boy with a wagging tail.
+Which sentence is clear? | Wearing a hat, Jo fed the goat. | Jo fed the goat wearing a hat. | The goat, wearing a hat, was fed by Jo. | Fed by Jo wearing, the hat goat. | Jo is the one with the hat.
+What is wrong? "Walking home, the rain soaked us." | It sounds like the rain was walking | It has too many commas in the middle | It needs a question mark | Nothing is wrong | The first words should tell about us.
+Fix it: "I saw a deer on the way to school with big antlers." | On the way to school, I saw a deer with big antlers. | I saw a deer with a school on the way with antlers. | With big antlers, I saw a deer on the way to school. | On the way to school with antlers, I saw a deer. | Put with big antlers next to deer.
+Where should ONLY go to mean that no one but Kim ate? "___ Kim ate the pie." | At the start | After Kim | After ate | At the end | Only Kim ate the pie.
+Which sentence is clear? | She found her watch under the bed. | She found under the bed her watch lying down asleep. | Under the bed asleep, her watch was found. | Lying asleep, the watch was found by her. | It says plainly where the watch was.
+# e7_analogy
+m Match the pair to how the words are linked. | tall : short == opposites | wheel : car == part to whole | big : large == same meaning | chef : kitchen == worker to place
+fish : swim :: bird : ___ | fly | nest | feather | egg | It is how each one moves.
+page : book :: petal : ___ | flower | garden | bee | green | A petal is part of a flower.
+whisper : shout :: walk : ___ | run | sit | shoe | path | The second is stronger than the first.
+teacher : school :: judge : ___ | court | law | robe | jury | It is where each one works.
+glove : hand :: sock : ___ | foot | shoe | wool | pair | It covers that part.
+# e7_purpose
+s What is the author's purpose? | Inform: a report on whales; a bus schedule | Persuade: an ad for shoes; a speech asking for votes | Entertain: a funny poem; a mystery story
+"Hurry! This sale ends tonight!" What is the tone? | urgent | sad | calm | bored | Hurry and the time limit push the reader.
+Which word best tells the tone? "The old house waited, silent and dark." | mysterious | cheerful | silly | proud | Silent and dark set the mood.
+Why might an author use a joke in a serious speech? | To win over the listeners | To hide the topic | To make it longer | To show he does not care | A joke can relax a crowd.
+A pamphlet from a soda company says soda is healthy. What should you ask? | What does the company gain? | What color is it? | Who is the printer? | Is it on thick paper? | The company wants to sell soda.
+Which sentence has a neutral tone? | The bridge opened in 1932. | That awful bridge is an eyesore. | Our glorious bridge shines! | Sadly, the poor bridge still stands. | It gives only a fact.
+# s8_atoms
+s Is it an element or a compound? | Element: oxygen (O₂); gold (Au); iron (Fe) | Compound: water (H₂O); salt (NaCl); carbon dioxide (CO₂)
+An atom has 8 protons and 8 electrons. What is its charge? | Zero | +8 | −8 | +16 | The charges cancel.
+How many atoms in all are in one molecule of H₂O₂? | 4 | 2 | 3 | 22 | 2 hydrogen + 2 oxygen = 4.
+Where is almost all of an atom's mass? | In the nucleus | In the electrons | In the empty space | On its surface | Protons and neutrons are heavy.
+Two elements are in the same column of the periodic table. What is likely true? | They act in similar ways | They have the same mass | They are both gases | They have the same name | Columns group elements that react alike.
+What happens to particles when a solid is heated? | They move faster | They stop moving | They get larger | They disappear | More heat means more motion.
+# s8_react
+s What happens to the heat? | Gives off heat: a burning candle; a hand warmer | Takes in heat: an instant cold pack; baking soda in vinegar cooling
+In 2H₂ + O₂ → 2H₂O, how many hydrogen atoms are on each side? | 4 | 2 | 3 | 6 | 2 × 2 = 4 on both sides.
+You burn 10 grams of wood and get 1 gram of ash. Where did the rest go? | Into gases in the air | It was destroyed | It turned to light only | Into the match | Mass is conserved.
+What do we call the starting materials in a reaction? | Reactants | Products | Solutions | Isotopes | Products are what you end with.
+Which would speed up a reaction? | Crushing a tablet into powder | Putting the tablet in a dry jar | Using a bigger tablet | Adding less of it | More surface touches the liquid.
+Two clear liquids mix, and it turns cloudy with bits that sink. What are the bits? | A precipitate | A gas | An atom | A magnet | It is a new solid.
+# s8_motion
+m Match the event to Newton's law. | a ball keeps rolling on ice == first law | a heavier cart is harder to speed up == second law | a swimmer pushes water back and moves ahead == third law
+A 5 kg cart has a net force of 20 N. What is its acceleration? | 4 m/s² | 100 m/s² | 15 m/s² | 25 m/s² | 20 ÷ 5 = 4.
+A bus stops fast and you lean forward. Why? | Your body keeps moving | The seat pushes you ahead | Gravity gets stronger | The air pulls you | That is inertia.
+Two skaters push off each other. The lighter one… | speeds up more | does not move | moves less | pushes harder | Forces are equal, but less mass speeds up more.
+A car goes 60 km in 2 hours. What is its average speed? | 30 km/h | 120 km/h | 62 km/h | 58 km/h | 60 ÷ 2 = 30.
+A box is pushed with 10 N to the right and 10 N to the left. What is the net force? | 0 N | 20 N | 10 N | 100 N | The forces cancel.
+# s8_energy
+s Which kind of energy is it? | Kinetic: a rolling ball; a flying bird | Potential: a stretched spring; water behind a dam; a rock on a cliff
+A swing is at its highest point. What is true? | Potential energy is greatest | Kinetic energy is greatest | It has no energy | It is moving fastest | It stops for a moment at the top.
+A 2 kg ball and a 4 kg ball roll at the same speed. Which has more kinetic energy? | The 4 kg ball | The 2 kg ball | They are equal | Neither has any | Double the mass, double the energy.
+A bouncing ball goes less high each time. Why? | Some energy becomes heat and sound | The floor adds energy to the ball | Gravity gets weaker | The ball gains mass | Energy changes form.
+Which best stops heat from moving? | Foam | Copper | Steel | Aluminum | Foam is an insulator.
+Heat always moves on its own from… | hot to cold | cold to hot | low to high | solid to gas | An ice cube warms because heat flows into it.
+# s8_waves
+s What does the light do? | Bounces: a mirror; a calm lake showing trees | Bends: a straw looks broken in water; a lens in glasses | Is taken in: a black road
+You see lightning and hear thunder later. Why? | Light is faster than sound | Sound is faster than light | Thunder happens later | Light waits | Light reaches you almost at once.
+A wave has a longer wavelength at the same speed. Its frequency is… | lower | higher | the same | zero | Fewer waves pass each second.
+Why does a red apple look red? | It reflects red light | It takes in only red light | It makes red light | It blocks all light | Our eyes get the light that bounces off.
+Why can astronauts in space not hear a bell outside the ship? | There is no air to carry sound | Bells do not work in the cold | Light blocks it | Space is too bright | Sound needs matter to travel.
+Which is NOT an electromagnetic wave? | Sound | Radio | X-ray | Visible light | Sound needs a material.
+# o8_founding
+m Match the idea to its meaning. | federalism == national and state governments share power | checks and balances == each branch can limit the others | popular sovereignty == power comes from the people | republic == people elect leaders
+Why was Shays' Rebellion important? | It showed the national government was weak | It showed the national government was too strong | It started the Revolution | It made Shays president | Leaders then met to fix the government.
+What did Washington warn about in his Farewell Address? | Political parties and foreign ties | Too many schools | Free trade between the states | Moving west | He feared they would split the nation.
+What did Marbury v. Madison (1803) set up? | Courts can strike down laws | Women can vote | States can leave | The President can make laws | This is judicial review.
+Which plan was best for large states? | The Virginia Plan | The New Jersey Plan | The Mayflower Compact | The Stamp Act | It based votes on population.
+What did Hamilton want that Jefferson did not trust? | A national bank | Free schools | Small farms | A weak army | They read the Constitution in different ways.
+# o8_jackson
+o Put these in order. | Louisiana Purchase (1803) | War of 1812 begins | Indian Removal Act (1830) | Seneca Falls meeting (1848)
+What was the Trail of Tears? | The forced removal of Native nations west | A gold rush road | A road that gold miners used to reach the coast | A war in Mexico | Thousands of Cherokee, Choctaw and others died.
+Which nation was the first to be forced from Mississippi in 1831? | Choctaw | Navajo | Sioux | Apache | Some stayed, and their descendants still live in the state.
+What did the Louisiana Purchase do? | About doubled the size of the country | Gave Florida and Texas back to Spain | Ended the War of 1812 | Freed enslaved people | Jefferson bought the land from France.
+What did Horace Mann work for? | Free public schools | Prison farms | Whale hunting | A new flag | He is known as a leader of the common school movement.
+What did Manifest Destiny mean? | A belief that the U.S. should stretch to the Pacific | A treaty with Britain | A plan to end slavery | A plan to give the western lands back to Native nations | It was used to excuse taking land from others.
+# o8_civilwar
+s Which side? | Union: Abraham Lincoln; Ulysses S. Grant; more factories | Confederacy: Jefferson Davis; Robert E. Lee; Mississippi
+What did Mississippi's 1861 secession paper name as its main cause? | Slavery | Tea taxes | Weather | Railroads | It says the state's position was "thoroughly identified" with slavery.
+Why did the Union want Vicksburg, Mississippi? | It controlled the Mississippi River | It held the gold supply | It was where the first shots were fired | It was the capital | Its fall in July 1863 split the Confederacy.
+What did the Emancipation Proclamation (1863) declare? | Enslaved people in rebelling states were free | All states must vote again | Enslaved people had to stay with their owners | Women could vote | The 13th Amendment ended slavery everywhere.
+Why did Lincoln's election in 1860 lead states to leave? | They feared limits on slavery | He was from the South | They wanted him to lower the tax on tea | He closed the ports | He opposed slavery spreading to new lands.
+About how many Black soldiers served in the Union Army? | Nearly 180,000 | About 500 | About 5,000 | About 2 million | They helped win the war.
+# o8_recon
+m Match the amendment to what it did. | 13th == ended slavery | 14th == made citizenship and equal protection law | 15th == said race could not block voting
+What were Black Codes? | Laws that limited the freedom of freed people | Secret spy messages | Rules for railroads | Laws that gave freed people their own land | They were passed in the South after the war.
+How did many states keep Black citizens from voting? | Poll taxes and literacy tests | Letters asking them to come and vote | Longer hours to vote | More polling places | Threats and violence were also used.
+What did freed people work hard to build? | Schools and churches | Forts along the coast | Palaces | Submarines | Education was a top goal.
+What did Plessy v. Ferguson (1896) allow? | Separate but equal segregation | Women's voting | A third term | Equal pay for all workers | It stood until 1954.
+What happened when federal troops left the South in 1877? | Rights for Black citizens were rolled back | Slavery returned by law | The army moved in to protect Black voters | Every state joined the Union | Reconstruction had ended.
+# o8_geo
+m Match the place to why it mattered. | New Orleans == port at the mouth of the Mississippi | Oregon Trail == path for settlers going west | Erie Canal == water link to the Great Lakes | Cumberland Gap == pass through the Appalachians
+Why did cotton grow well in Mississippi? | Rich soil and a long warm season | Cold summers | Cool, rainy summers near the sea | Dry desert air | The Delta soil is very rich.
+Who paid the price for the growth of cotton? | Enslaved people forced to do the work | Factory owners | Ship owners who sold the cotton cloth | Bankers in London | Slavery spread as cotton spread.
+What drew thousands to California in 1849? | Gold | Cotton | Tea | Oil | They were called forty-niners.
+How did railroads change trade? | Goods moved faster and farther | Goods moved only by river | Trade stopped | Prices were set by horses | Trains linked farms and cities.
+What land did the U.S. gain after the Mexican-American War? | California and much of the Southwest | Florida | Florida and all of the Southeast | Hawaii | This is called the Mexican Cession.
+# e8_verbals
+s What is the verbal? | Gerund, acts as a noun: Swimming is fun. | Participle, describes: the broken cup | Infinitive, to + verb: I want to sing.
+"To win takes practice." What is "To win"? | infinitive | gerund | participle | adverb | It is to plus a verb.
+"The crying baby fell asleep." What does crying do? | describes baby | names an action as a noun | tells when | joins two ideas | It is a participle used as an adjective.
+"She is good at drawing." What is "drawing"? | gerund | infinitive | participle | main verb | It is a noun, the object of at.
+In which sentence is the -ing word the main verb? | He is running late. | Running is hard. | The running water is cold. | I like running. | Is running is the action.
+Which sentence uses a past participle as an adjective? | The torn page fell out. | He tore the page. | He will tear it. | Tearing paper is loud. | Torn describes page.
+# e8_voice
+s Is it active or passive? | Active: Kim threw the ball.; The dog ate it. | Passive: The ball was thrown.; It was eaten.
+Change to active: "The letter was written by Ann." | Ann wrote the letter. | The letter wrote Ann. | Ann was written the letter. | The letter was by Ann. | Put the doer first.
+Why do many writers choose active voice? | It is clear and direct | It is always longer | It hides the doer | It is only for poems | The reader knows who did it.
+"Mistakes were made." What does this passive sentence hide? | Who made the mistakes | What was made | That it is past | That there was more than one | Speakers may use it to avoid blame.
+Which sentence is passive? | The race was won by Troy. | Troy won the race. | Troy is a runner. | Troy has won before. | The race receives the action.
+In a lab report, "The water was heated to 80 °C" is passive. Why is that fine? | The action matters more than the person | It is a mistake | Reports have no verbs | The person who did it must stay a secret | Science writing often does this.
+# e8_mood
+m Match the sentence to its mood. | Close the door. == imperative | The door is open. == indicative | Is the door open? == interrogative | If I were you, I'd close it. == subjunctive
+Choose the correct form: "If she ___ taller, she could reach it." | were | was being | is | are | Use were for things that are not real.
+Which sentence gives a command? | Read page ten. | She read page ten. | Did you read page ten? | I might read page ten. | The subject you is understood.
+Choose the correct form: "I suggest that he ___ early." | arrive | arrives | arrived | arriving | Use the base verb after suggest that.
+"I would go if I had time." What does this mean? | I do not have time | I have time | I already went | I never want to go | The conditional tells about something not true now.
+Which sentence shifts mood by mistake? | Wash your hands, and you should dry them. | Wash your hands, and dry them. | You should wash and dry your hands. | Did you wash and dry your hands? | It goes from a command to a statement.
+# e8_irony
+m Match the example to its kind. | You say "Lovely weather" in a storm == verbal irony | The fire station burns down == situational irony | We know the killer is in the closet, but she does not == dramatic irony
+A swimming coach is afraid of water. What kind of irony is it? | situational | verbal | dramatic | no irony | It is the opposite of what we expect.
+"Oh great, another flat tire," said Mom. What does she mean? | She is not happy | She likes flat tires | She is proud | She did not notice | Her words are the opposite of her feelings.
+Which is NOT ironic? | It rained on a rainy day. | A pilot is afraid of heights. | A dentist has bad teeth. | A map maker gets lost. | Rain on a rainy day is expected.
+In a play, we see a man switch the cups, but the king does not. How do we feel when the king lifts his cup? | tense | bored | sleepy | confused about who he is | We know what he does not.
+How is irony different from a coincidence? | Irony goes against what is expected | Irony is always funny | A coincidence is planned | Irony is just another word for luck | A coincidence is just two things happening together.
+# e8_arg
+s Does the evidence fit this claim: "The park needs more lights"? | It fits: Three people fell there after dark.; 70% of walkers said it is too dark. | It does not fit: The park has a pond.; Lights come in many colors.
+"Two of my friends got sick, so that cafe is unsafe." What is weak? | Two people is too small a sample | Friends cannot get sick | The friends should have eaten at home | Cafes are always safe | You need more evidence.
+What is a counterclaim? | The other side's argument | A second title | A count of claims | The first reason in a list | Good writers answer it.
+Which source is best for facts on seat belts? | A government crash study | A car chat page | A movie | A letter from a car seller | It uses careful data.
+"If we allow phones at lunch, soon no one will ever learn." What is wrong? | It jumps to an extreme result | It has too many reasons in it | It quotes an expert | It is about lunch | This is a slippery slope.
+Which sentence answers a counterclaim? | Some say it costs too much, but it saves money in a year. | Everyone who has thought about it agrees that it is good. | Many people live here. | We should do it soon. | It names the other side and replies.

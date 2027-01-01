@@ -1,0 +1,378 @@
+# e9_parallel
+T Items that do the same job in a sentence should have the same form. It makes writing clear and gives it rhythm. Check lists, comparisons and pairs such as not only… but also.
+V parallel structure = matching forms for matching ideas | correlative conjunctions = pairs such as either/or
+X Fix: "She likes hiking, to swim and bikes." > Pick one form: -ing. > Change each item. > She likes hiking, swimming and biking.
+M Checking only the first two items. > The last one is most often off.
+W Write a 60-second speech for something at your school. Use parallel structure three times and read it aloud.
+# e9_semicolon
+T A semicolon joins two full sentences that belong together. A colon points ahead to a list or an explanation, and a full sentence must come before it. Semicolons also separate list items that already have commas.
+V semicolon = ; | colon = : | independent clause = a full sentence
+X "I packed: socks, a coat and food." What is wrong? > Cover what follows the colon: "I packed." > It is waiting for more. > Drop the colon.
+M Using a semicolon before a list. > That job belongs to a colon.
+W Revise one page of your own writing. Use two semicolons and one colon where they truly help.
+# e9_devices
+T Authors plan more than events. They plant hints, repeat images and borrow from other stories. Each device guides what you feel and expect. Your job is to say how.
+V foreshadowing = a hint of what will come | flashback = a scene from the past | symbol = a thing that stands for more | allusion = a nod to another work
+X A story opens with a cracked bridge and ends with a flood. What did the crack do? > It came early and seemed small. > Later it mattered. > It foreshadowed the disaster.
+M Calling everything a symbol. > Look for weight: does it repeat, or appear at key moments?
+W Choose a film. List three devices with the scene for each. Explain what one of them made you feel.
+# e9_vocab
+T You can work out many new words from the text around them. Look for a definition, a contrast, an example or a cause. Then test your guess in the sentence.
+V context clue = a hint in the text | nuance = a small difference in meaning | infer = to work out
+X "Far from being garrulous, Eli answered in one word." > Far from shows a contrast. > Eli says little. > Garrulous must mean talking a lot.
+M Stopping at the first sense you know. > "Grave" can be a place or a mood.
+W Collect ten new words from your reading this week. Write your guess, the clue and the dictionary meaning.
+# e9_rhet
+T Persuaders use three appeals. Ethos builds trust. Pathos stirs feeling. Logos uses reasons and facts. Strong arguments mix them. Weak ones lean on one to hide the lack of the others.
+V ethos = appeal to trust | pathos = appeal to emotion | logos = appeal to reason | rhetoric = the art of persuading
+X "As a mother and a nurse, I beg you to read these numbers." Which appeals? > Mother and nurse: trust. > Beg: feeling. > Numbers: reason. All three.
+M Treating pathos as cheating. > Feeling is fair when the facts support it.
+W Write three ads for the same pencil, one for each appeal. Ask people which works best on them and why.
+# e9_read
+T In a short story, every detail earns its place. Notice what a narrator hides, what an object gathers and where the tone shifts. Build a reading of the story and defend it with lines from it.
+V narrator = the voice telling the story | tone = the attitude in the words | theme = what the story says about life | subtext = what is meant but not said
+X A daughter says "I'm fine" while gripping the sink. What is the subtext? > Her words and hands disagree. > Gripping shows strain. > She is not fine, and she does not want to say so.
+M Writing "the author wanted to show" with no proof. > Quote first. Then explain.
+W Write a one-page analysis of a short story. Use one claim, three short quotes and your own explanation of each.
+# s9_bio_cells
+T Cells keep their insides steady while the outside changes. Small molecules drift from crowded to less crowded areas. Water does too. To move things the other way, a cell must spend energy.
+V diffusion = spreading from high to low concentration | osmosis = diffusion of water | active transport = moving against the flow with energy | homeostasis = staying steady inside
+X Why does salt keep meat from spoiling? > Salt pulls water out of bacteria. > They lose water by osmosis. > They cannot grow.
+M Saying salt moves to balance the cell. > The membrane blocks most of it. Water moves.
+W Soak a potato slice in salt water and another in plain water overnight. Compare the feel and size. Explain with osmosis.
+# s9_bio_dna
+T DNA stores instructions in the order of four bases. To use a gene, the cell copies it into mRNA. A ribosome reads the copy three bases at a time and builds a protein. Proteins do most of the work of life.
+V gene = a section of DNA that codes for a product | transcription = copying DNA to RNA | translation = building a protein from RNA | codon = three bases that name an amino acid
+X DNA template: TAC GGA. What is the mRNA? > T pairs with A, A with U, C with G, G with C. > TAC gives AUG. GGA gives CCU. > AUG CCU.
+M Putting T in RNA. > RNA uses U.
+W Use four colors of paper clips to model a gene, its mRNA and its protein. Change one clip. What changed in the protein?
+# s9_bio_genetics
+T Meiosis shuffles genes and halves chromosomes, so each egg or sperm is different. Simple traits follow dominant and recessive patterns. Others blend, show both forms or depend on the X chromosome.
+V meiosis = division that makes sex cells | gamete = an egg or sperm | genotype = the alleles | phenotype = the trait you see
+X Red (RR) and white (WW) flowers make pink. Cross two pinks. What do you expect? > Each is RW. > RR, RW, RW, WW. > 1 red, 2 pink, 1 white.
+M Saying three brown-eyed children mean the next will be blue. > Each child is a new roll of the dice.
+W Draw a family tree for a harmless trait, such as attached earlobes. Mark who shows it. What pattern do you see?
+# s9_bio_evo
+T Populations change over generations. Living things vary, and some of that is inherited. In a given place, some survive and leave more young. Their traits become more common. Fossils, DNA and body structures all support this.
+V natural selection = survival and reproduction of the better suited | adaptation = an inherited trait that helps | common ancestor = a shared past species | fitness = success at leaving young
+X Why must new antibiotics be found? > A few bacteria resist the drug. > The rest die, and those few multiply. > Soon most resist it.
+M Saying a giraffe stretched its neck and passed it on. > Changes in life do not enter the genes.
+W Scatter 50 green and 50 brown bits of yarn on grass. Give someone 30 seconds to pick them up. Count and graph what survives. Explain.
+# s9_bio_eco
+T Energy flows one way through an ecosystem, and most leaves as heat at each step. Only about a tenth moves up. Matter, such as carbon and nitrogen, goes around and around. People now move a great deal of carbon into the air.
+V trophic level = a step in a food chain | biomass = the mass of living things | carbon cycle = the path of carbon through life, air, water and rock | carrying capacity = the most a place can support
+X Why does eating beef use more land than eating beans? > Cows eat plants first. > Most of that energy is lost as heat. > It takes far more plants to make the same food.
+M Saying energy is recycled. > Matter cycles. Energy flows through and leaves.
+W List your meals for a day. Mark the trophic level of each food. How could one meal use less energy?
+# o9_tools
+T Geographers ask where things are, and why there. They use latitude and longitude, scale, projections and GIS. Every map leaves things out, so ask who made it and what it is for.
+V absolute location = an exact spot | projection = a way to flatten the globe | GIS = software that layers map data | distortion = a change in shape or size
+X Greenland looks as big as Africa on some maps. Is it? > That is a Mercator map, which stretches the poles. > Check areas: Africa is about 14 times larger. > No.
+M Trusting a map because it looks official. > Check its date, source and purpose.
+W Map your neighborhood in two ways: one for a delivery driver and one for a small child. What changed?
+# o9_population
+T People move for reasons that push them out and pull them in. Birth rates, death rates and movement shape every country. Most people now live in cities, which brings jobs and crowding.
+V push factor = a reason to leave | pull factor = a reason to come | birth rate = births per 1,000 people a year | urbanization = the growth of cities
+X A country has few children and many elders. What problems may come? > Fewer workers later. > More people need care. > It may need to change work rules, pensions or immigration.
+M Thinking migrants always want to leave. > Many are forced by war or hunger.
+W Interview someone who has moved. Sort their reasons into push and pull. Map the path.
+# o9_regions
+T Regions help us make sense of a large world, but no region is all one thing. Climate, landforms, history and trade shape how people live in each. Look for patterns and for exceptions.
+V region = an area with shared features | climate zone = an area with similar weather patterns | monsoon = winds that bring a rainy season | landlocked = having no coast
+X Why do most Egyptians live near the Nile? > Most of the land is desert. > The river gives water and farmland. > People settle where they can live.
+M Treating Africa as one place. > It has 54 countries and well over 1,000 languages.
+W Choose a country you know little about. Make a one-page profile with land, climate, languages, work and one surprise.
+# o9_culture
+T Culture is the way a group lives: language, belief, food, art and rules. It spreads by trade, migration and media, and it changes as it goes. Studying it means trying to understand before you judge.
+V culture = a group's way of life | diffusion = the spread of ideas | monotheism = belief in one god | ethnocentrism = judging others by your own culture
+X English has the words taco, pajamas and safari. What does that show? > They came from Spanish, Hindi and Swahili. > People met and traded. > Language spreads by contact.
+M Thinking everyone in a culture believes the same. > People within a group differ.
+W Trace one thing you use each day to where it began. Write how it reached you and how it changed.
+# o9_environment
+T People adapt to land and also change it. Dams, farms and cities bring gains and costs. Some costs fall on people far away or not yet born. Sustainable choices meet today's needs without ruining tomorrow's.
+V sustainable = able to last | deforestation = clearing forests | desertification = good land turning to desert | trade-off = giving up one thing for another
+X A dam will give power to a city but flood two villages. What should be weighed? > Who gains, and who loses? > Are there other choices? > A fair plan pays and includes those who lose.
+M Thinking technology fixes everything. > It often shifts the cost somewhere else.
+W Find a local change to the land. List three gains, three costs and who bears each. Write your view.
+# e10_clause
+T A phrase lacks a subject or a verb. A clause has both. Dependent clauses can act as nouns, adjectives or adverbs. Knowing this lets you build long sentences that stay clear.
+V phrase = words with no subject-verb pair | clause = words with a subject and a verb | adjective clause = describes a noun | adverb clause = tells when, why or how
+X "The man who called left his name." Find the clause and its job. > Who called has a subject and a verb. > It tells which man. > It is an adjective clause.
+M Thinking dependent clauses are always long. > "If so" is not one, but "if I go" is.
+W Write one 30-word sentence that is easy to follow. Label each clause and phrase.
+# e10_concise
+T Concise writing uses only the words it needs. Cut doubles such as "each and every." Change "made a decision" to "decided." Shorter is not the goal. Clear is.
+V concise = short and clear | redundant = saying the same thing twice | filler = words that add nothing
+X Trim: "It is my personal opinion that we should leave at an early time." > It is my personal opinion that: cut it. > At an early time: early. > We should leave early.
+M Cutting facts to save space. > Cut words, not meaning.
+W Take a 200-word paragraph you wrote and cut it to 120 with no fact lost. Compare the two.
+# e10_fallacy
+T A fallacy is an error in reasoning that can sound right. It attacks a person, offers only two choices or jumps from one case to all. Name it, and it loses its power.
+V fallacy = an error in reasoning | ad hominem = attacking the person | straw man = twisting a view to beat it | false cause = thinking first means caused
+X "My grandpa smoked and lived to 95, so smoking is safe." > It uses one case. > Large studies show harm. > It is a hasty generalization.
+M Thinking a fallacy proves the claim is false. > It shows the argument is weak. The claim may still be true.
+W Find three fallacies in ads, posts or debates. Name each and rewrite one as a fair argument.
+# e10_cite
+T Citing a source gives credit and lets readers check you. Quote when the words matter. Paraphrase when the idea matters. Cite both. Judge a source by its author, date, evidence and purpose.
+V cite = to credit a source | paraphrase = to put an idea in your own words | plagiarism = using work without credit | credible = worth trusting
+X Is a 2009 blog good for a paper on phone use today? > It is old for a fast topic. > Who wrote it, and with what data? > Find a newer, researched source.
+M Thinking a changed word or two is a paraphrase. > Look away from the source, then write it fresh.
+W Find four sources on one question. Write two sentences on each: what it adds and how far you trust it.
+# e10_poetry
+T Poets use sound, line and image to carry meaning. A line break can make you stop. A rhyme can close a thought or trap it. Read a poem aloud twice before you decide what it says.
+V stanza = a group of lines | meter = a pattern of beats | free verse = poetry without a set pattern | imagery = words that reach the senses
+X A poem about grief has very short lines. Why might that be? > Short lines leave gaps. > Gaps slow you down. > It can feel like someone struggling to speak.
+M Hunting for one hidden answer. > Offer a reading and support it with the lines.
+W Write a 12-line poem about a room. Then rewrite it with new line breaks. What changed?
+# e10_read
+T An argument is built. Find the claim, then the reasons, then the evidence and the hidden beliefs it depends on. See how the writer treats those who disagree. Then decide how well it stands.
+V claim = the main point | assumption = a belief taken for granted | concession = admitting the other side has a point | rebuttal = an answer to it
+X "We should ban cars downtown because air quality matters." What is assumed? > That cars are a main cause of bad air there. > That people have other ways to come. > Those need proof.
+M Summing up when asked to evaluate. > Say how well it works, and why.
+W Write a one-page review of an editorial. Praise one move, question one and suggest one better piece of evidence.
+# s10_ch_atom
+T Atoms differ by their protons. The periodic table puts them in order, and columns share the same outer electrons. That is why they react alike. Isotopes have the same protons but different neutrons.
+V valence electron = an outer electron | isotope = same element, different neutrons | group = a column of the table | period = a row
+X Why are sodium and potassium both violent in water? > Both are in Group 1. > Each has one outer electron and loses it easily. > Same outer electrons, same behavior.
+M Mixing up atomic number and mass. > Atomic number is protons only.
+W Choose an element. Make a card with its number, group, uses and one surprise. Predict one element that acts like it.
+# s10_ch_bond
+T Atoms bond to reach a stable set of outer electrons. Metals give them to nonmetals and form ions. Nonmetals share. The bond explains what a substance does: melts high or low, conducts or not, dissolves or not.
+V ion = a charged atom | ionic bond = attraction between ions | covalent bond = shared electrons | polar = having slightly charged ends
+X Why does salt water carry electricity but sugar water does not? > Salt splits into ions. > Sugar stays as whole molecules. > Only ions carry charge.
+M Calling NaCl a molecule. > It is a repeating crystal of ions.
+W With a grown-up, test what dissolves in water and in oil: salt, sugar, food color and butter. Explain with polar and nonpolar.
+# s10_ch_react
+T A balanced equation has the same atoms on both sides, because matter is not lost. Count each element, then adjust the big numbers. Most reactions fall into a few types you can learn to spot.
+V coefficient = the number in front of a formula | subscript = the small number in a formula | catalyst = speeds a reaction and is not used up | combustion = burning with oxygen
+X Balance: C₃H₈ + O₂ → CO₂ + H₂O > C: 3, so 3CO₂. H: 8, so 4H₂O. > O on the right: 6 + 4 = 10, so 5O₂. > C₃H₈ + 5O₂ → 3CO₂ + 4H₂O.
+M Balancing oxygen first. > Leave it for last when it appears in many places.
+W Write and balance the equation for one reaction in your home, such as burning natural gas (CH₄). Draw the atoms to prove it.
+# s10_ch_acid
+T Acids give off hydrogen ions in water. Bases take them up or give off hydroxide. The pH scale runs from about 0 to 14, and each step is ten times. An acid and a base together make salt and water.
+V acid = pH below 7 | base = pH above 7 | neutral = pH 7 | indicator = changes color with pH
+X Rain has pH 4 and clean rain has pH 5.6. How much more acidic is pH 4 than pH 5? > One step is ten times. > 5 to 4 is one step. > 10 times.
+M Thinking bases are safe. > Drain cleaner is a base and burns skin.
+W With a grown-up, boil red cabbage for a purple indicator. Test lemon juice, soapy water and baking soda in water. Put them in order. Never mix cleaners.
+# s10_ch_mole
+T Atoms are too small to count, so chemists count by weighing. One mole is 6.02 × 10²³ particles. Its mass in grams matches the number on the periodic table. Gases follow simple rules for pressure, volume and temperature.
+V mole = 6.02 × 10²³ particles | molar mass = grams in one mole | kelvin = temperature scale that starts at absolute zero | ideal gas = a simple model of a gas
+X How many molecules are in 9 g of water? > 9 ÷ 18 = 0.5 mole. > 0.5 × 6.02 × 10²³. > 3.01 × 10²³.
+M Using °C in gas problems. > Change to kelvin first: add 273.
+W Weigh 100 grains of rice. Use that to estimate the grains in the bag. How is this like the mole?
+# o10_industry
+T After the Civil War, railroads, steel and oil made huge fortunes. Millions moved to cities and from other lands for work. Hours were long and pay was low. Unions, reporters and reformers pushed for safer jobs and fair rules.
+V industrialization = the growth of factories | monopoly = control by one company | union = workers joined to bargain | progressive = a reformer of the early 1900s
+X Was Carnegie a hero or a robber baron? > He gave away most of his wealth and built libraries. > His workers had long days and low pay, and a strike was broken by force. > The evidence supports both, so weigh it.
+M Thinking laws came on their own. > People organized, and some died, before rules changed.
+W Look up the Triangle fire of 1911. Write a news report of 200 words with three facts and one quote from a source you cite.
+# o10_wars
+T Between 1914 and 1945, two world wars and a depression changed everything. Debt and anger after the first helped cause the second. The New Deal grew the government's role. The Holocaust showed how far hatred with power can go.
+V alliance = nations that agree to help each other | depression = a long, deep drop in the economy | genocide = the killing of a people | rationing = limits on what you can buy
+X How did the peace of 1919 help lead to war in 1939? > Germany had to pay and take the blame. > Its economy broke, and people were bitter. > Hitler used that anger.
+M Giving one cause for a war. > List several and say how they connect.
+W Ask an older relative about family stories of these years. Record them and check one fact against a source.
+# o10_civilrights
+T Black Americans had fought for equal rights since slavery. In the 1950s and 1960s, court cases, boycotts, sit-ins and marches forced change. Mississippi was at the center. Many were jailed or killed. New laws in 1964 and 1965 banned much of the legal discrimination.
+V boycott = refusing to buy or use something | civil disobedience = peacefully breaking an unjust law | desegregate = to end separation by race | discrimination = unfair treatment of a group
+X Why did the Montgomery boycott work? > Most bus riders were Black. > They stayed off for over a year. > The company lost money, and the Court ruled against segregation.
+M Thinking it was one leader's work. > Thousands of ordinary people planned, walked and paid the cost.
+W Find a civil rights site in Mississippi. Write a plaque for it in 75 words. Cite two sources.
+# o10_coldwar
+T After 1945, the United States and the Soviet Union faced each other with nuclear weapons but never fought directly. They competed through alliances, space and wars in Korea and Vietnam. It ended with the fall of the Soviet Union in 1991.
+V containment = stopping the spread of communism | communism = a system with state control of property | nuclear weapon = a bomb of enormous power | détente = an easing of tension
+X Why did neither side use nuclear weapons? > Each could destroy the other. > A first strike meant death for both. > Fear kept a tense peace.
+M Thinking "cold" meant no one died. > Millions died in Korea, Vietnam and elsewhere.
+W Interview someone who remembers the Cold War. Ask what they feared and what they thought of the other side.
+# o10_power
+T Around 1900, the United States became a world power. It won a war with Spain, took islands and dug the Panama Canal. Supporters spoke of trade and duty. Critics asked how a nation born in a fight for freedom could rule others.
+V imperialism = extending control over other lands | annex = to add land to a nation | isthmus = a narrow strip of land between seas | sphere of influence = an area one power controls
+X Should the U.S. have annexed Hawaii? > Who wanted it? Sugar planters and the navy. > Who did not? The queen and most Native Hawaiians. > Use those facts to argue a side.
+M Reading old cartoons as plain fact. > They argue a view. Ask whose.
+W Study a political cartoon from 1898 to 1905. Describe it, explain it and say who would have disagreed.
+# e11_usage
+T Some word pairs trip up even good writers. Who does the action. Whom receives it. Affect is usually a verb. Effect is usually a noun. Fewer counts. Less measures. Learn a quick test for each.
+V usage = the accepted way to use a word | agreement = subject and verb matching
+X "(Who, Whom) did the board choose?" > Answer with he or him: They chose him. > Him matches whom. > Whom did the board choose?
+M Using whom to sound formal. > "Whom is calling?" is wrong. He is calling, so use who.
+W Make a one-page guide to your own five most common mistakes. Include a test and an example for each.
+# e11_rhetdev
+T Speakers shape sentences so ideas stay with us. Repetition builds force. Opposites side by side sharpen a choice. A question with no answer pulls listeners in. Name the device, then explain its effect.
+V anaphora = repeating words at the start | antithesis = setting opposites side by side | rhetorical question = asked for effect | understatement = saying less than is meant
+X "We can wait, or we can lead." What does this do? > It sets two choices against each other. > Wait sounds weak. Lead sounds strong. > Antithesis pushes listeners to act.
+M Listing devices without effects. > Ask, "What would be lost if it were said plainly?"
+W Write a one-minute speech for a cause. Use three devices. Record it and note where your voice should rise.
+# e11_punct
+T Small marks do big jobs. Hyphens join words that act as one before a noun. Dashes set off or stress. Apostrophes show owning or missing letters. They never make a plain plural.
+V hyphen = - joins words | dash = — sets off words | apostrophe = ' shows owning or missing letters
+X "The (boys, boy's, boys') locker room." > More than one boy owns it. > Write boys, then add the mark. > The boys' locker room.
+M Writing "the 1990's" for a decade. > It is a plain plural: the 1990s.
+W Photograph or copy five signs with punctuation. Fix any mistakes and explain the rule.
+# e11_vocab
+T College texts use exact words. Learn a word by its meaning, its tone and the words it travels with. Use it in your own sentence three times and it will stay.
+V precise = exact | register = how formal language is | collocation = words that often go together
+X Which fits a lab report: "The results were (awesome, significant)"? > A report needs a formal, exact word. > Awesome is casual and vague. > Significant.
+M Using a big word where a small one is clearer. > Choose the right word, not the longest.
+W Pick 12 words from your reading. Make cards with a sentence, a synonym and a sketch. Review them over three days.
+# e11_found
+T The nation's founding texts made promises that it did not keep for everyone. Later writers held it to them. Read each as an argument: who speaks, to whom, what they claim and how.
+V founding document = a text that shaped the nation | grievance = a complaint about wrong treatment | preamble = an opening that states a purpose | natural rights = rights all people are born with
+X How did Douglass use the Declaration? > It says all are created equal. > Slavery broke that promise. > He used the nation's own words against its actions.
+M Quoting a line with no setting. > Say when it was written and what was happening.
+W Compare two texts, such as the Declaration and King's "Letter from Birmingham Jail." Write a page on one idea they share.
+# e11_read
+T An essay can argue without sounding like a debate. Watch for the image that carries the point, the turn where the writer gives ground and the last line that reframes it all.
+V thesis = the central claim | qualify = to limit a claim so it is fair | diction = word choice | syntax = sentence structure
+X A writer says "I have been wrong before." Why include it? > It admits a limit. > That makes the writer seem honest. > Readers listen more openly to what follows.
+M Treating style as decoration. > Tie each choice to the argument.
+W Write a 400-word essay that defends something people look down on. Admit one fair point against you.
+# s11_ph_motion
+T Motion is described by position, velocity and acceleration. Direction matters. Under steady acceleration, a few equations link them all. Draw the motion first, list what you know and then choose the equation.
+V velocity = speed with direction | acceleration = the rate velocity changes | displacement = straight-line change in position | vector = a quantity with direction
+X A car at 20 m/s stops in 4 s. What are its acceleration and distance? > a = (0 − 20) ÷ 4 = −5 m/s². > d = average speed × time = 10 × 4. > −5 m/s² and 40 m.
+M Saying zero velocity means zero acceleration. > A ball at its top has stopped, but gravity still acts.
+W Time a ball rolling down a gentle ramp at four marks. Graph distance and time. Is the line straight? What does that mean?
+# s11_ph_newton
+T Net force causes acceleration, not motion itself. Draw every force on the object, add them by direction and use F = ma. In collisions, total momentum stays the same when no outside force acts.
+V net force = the sum of all forces | momentum = mass times velocity | impulse = force times time | weight = the pull of gravity on a mass
+X A 60 kg skater pushes a 40 kg skater, who moves off at 3 m/s. How fast does the first move? > They start at rest, so total momentum is 0. > 40 × 3 = 120, so the other has −120. > 120 ÷ 60 = 2 m/s the other way.
+M Thinking action and reaction cancel. > They act on different objects.
+W Explain with physics why you bend your knees when you land. Use force, time and momentum. Add a labeled sketch.
+# s11_ph_energy
+T Work moves energy. It needs a force and a motion in the same direction. Energy is conserved, so you can often solve hard motion problems by comparing the start with the end.
+V work = force times distance | joule = the unit of energy | power = work per second | efficiency = useful output over input
+X A 50 kg skater starts from rest at the top of a 5 m ramp. How fast is the skater at the bottom? (g = 10, no friction) > mgh = ½mv², so mass cancels. > v² = 2 × 10 × 5 = 100. > 10 m/s.
+M Saying you do work when you hold a heavy bag still. > No distance, no work on the bag, even if you get tired.
+W Time yourself climbing stairs. Find your mass and the height. Work out your power in watts. Compare it to a light bulb.
+# s11_ph_elec
+T Charge flows when there is a voltage and a complete path. Ohm's law links them: V = IR. In series, current is the same and resistances add. In parallel, voltage is the same and total resistance drops.
+V current = the flow of charge | voltage = the push | resistance = what slows it | ohm = the unit of resistance
+X A 12 V battery runs 2 Ω and 4 Ω resistors in series. What is the voltage across the 4 Ω? > Total: 6 Ω. Current: 12 ÷ 6 = 2 A. > V = 2 × 4. > 8 V.
+M Thinking current is used up. > The same current returns. Energy is what is delivered.
+W List five devices at home and their watts. Work out the energy each uses in a week. Never open an outlet or a device.
+# s11_ph_waves
+T Wave speed equals frequency times wavelength. All electromagnetic waves travel at the same speed in empty space, from radio to gamma. Higher frequency means more energy. Waves can add, cancel, bend and spread.
+V frequency = waves per second, in hertz | wavelength = length of one wave | interference = waves adding or canceling | spectrum = the full range of waves
+X An FM station sends at 100 MHz. What is its wavelength? > 100 MHz is 1 × 10⁸ Hz. > λ = v ÷ f = 3 × 10⁸ ÷ 1 × 10⁸. > 3 m.
+M Calling radio a sound wave. > It is light you cannot see. Your radio turns it into sound.
+W Fill three glasses to different levels and tap them. Order them by pitch. Explain with frequency.
+# o11_principles
+T The Constitution limits power by spreading it. Three branches check each other. States and nation share it. The people are the source of it. Courts judge whether laws fit. It can be changed, but not easily.
+V popular sovereignty = power comes from the people | separation of powers = splitting jobs among branches | judicial review = courts can strike down laws | reserved powers = powers left to states
+X Can a city ban a newspaper? > The First Amendment protects the press. > The 14th applies it to states and cities. > No.
+M Thinking the Constitution controls private people and companies. > It mostly limits government.
+W Follow one current issue. Write which branch and level of government can act on it and what limits each one.
+# o11_congress
+T A bill is an idea until both houses pass the same words and the President signs. Most die in committee. The House is large, with strict rules and two-year terms. The Senate is slower by design.
+V bill = a proposed law | committee = a small group that studies bills | conference = a group that settles two versions | override = to pass a law over a veto
+X Why do so few bills become law? > Each must pass a committee, two votes and the President. > Any step can stop it. > The system was built to be slow.
+M Thinking your senator serves only your city. > Senators represent the whole state.
+W Find a bill now in Congress at congress.gov. Write what it would do, where it stands and one point for and against it.
+# o11_exec
+T The President enforces laws, leads the military and meets other nations. Federal courts settle cases and read the Constitution. Judges serve for life so that they can rule without fear of the next election.
+V executive order = a rule for the executive branch | appeal = asking a higher court to review | precedent = a past ruling that guides later ones | Electoral College = the system that elects the President
+X A candidate wins more votes but loses the election. How? > States cast electoral votes. > Most give all of theirs to the state winner. > Small wins in the right states can beat big wins elsewhere.
+M Saying the Court makes laws. > It decides cases. Its reading of the law guides others.
+W Choose one landmark case. Write its question, ruling, reason and effect in four short paragraphs.
+# o11_rights
+T Civil liberties protect you from the government. Civil rights protect you from unequal treatment. No right is without limits. Courts weigh the right against the harm.
+V civil liberty = a freedom the government may not take | civil right = a right to equal treatment | due process = fair steps in law | equal protection = the law must treat people alike
+X Can a school stop a silent armband protest? > Tinker says students keep their rights. > Did it disrupt learning? No. > Then the school may not.
+M Saying free speech means no one can respond. > It limits the government, not other people's replies.
+W Pick one amendment. Find a recent news story about it. Explain both sides and what a court would have to decide.
+# o11_participate
+T Voting is one way to take part. So are serving on a jury, speaking at meetings, writing to leaders and volunteering. All depend on good information. Learn to check a claim before you share it.
+V primary = an election to choose a party's candidate | interest group = people who push for a cause | poll = a survey of opinion | media literacy = judging what you read and see
+X A post says voting day has moved. What should you do? > Who posted it? > Check the official election office. > Do not share it until you know.
+M Thinking local elections do not matter. > They decide schools, roads and police.
+W Attend or watch one local meeting. Write what was decided, who spoke and one question you would have asked.
+# e12_lit
+T Advanced readers look at how a work is made and which lens they read it through. An unreliable narrator, a tragic flaw or a foil shapes what we believe. A critical lens asks different questions of the same page.
+V unreliable narrator = a teller we cannot fully trust | archetype = a pattern found in many stories | satire = humor that criticizes | critical lens = a way of reading
+X A narrator says, "Everyone agreed I was the victim." Why doubt him? > He speaks for everyone. > He gains from the claim. > Look for facts that do not fit.
+M Using a lens to prove what you already think. > Let the text push back.
+W Read one short story through two lenses. Write a page on what each showed and what each missed.
+# e12_research
+T Research begins with a question you cannot answer yet. Narrow it. Search with exact terms. Judge each source, take notes that separate their words from yours and look for where sources disagree.
+V synthesize = to combine sources into a new idea | peer review = experts checking a study | primary source = made at the time or by those involved | search operator = a word such as AND that narrows a search
+X "How does social media affect teens?" is too wide. Narrow it. > Which effect? Sleep. > Which teens, and when? > How does phone use after 10 p.m. affect the sleep of high school students?
+M Looking only for sources that agree. > A strong paper faces the best evidence against it.
+W Write a research plan with a question, five sources, why you trust each and one gap you still need to fill.
+# e12_essay
+T A strong essay makes one clear claim and proves it. Each paragraph has a point, evidence and your thinking. Transitions show how points connect. The end should leave readers somewhere new.
+V thesis = the claim the essay proves | topic sentence = the point of a paragraph | transition = a link between ideas | synthesis = bringing ideas together
+X Improve: "Social media is good and bad." > It takes no side. > Choose one and give a because. > Social media harms teens' sleep because it is built to keep them scrolling.
+M Dropping in a quote with no comment. > Use a rule: one line of evidence, two of thinking.
+W Write a 500-word essay. Mark the thesis, each topic sentence and your own thinking in three colors. Is one color missing?
+# e12_formal
+T In work and college, readers are busy. Say who you are, what you need and by when. Put the main point near the top. Use plain, polite words, strong verbs and numbers. Then check it once more.
+V audience = the reader | cover letter = a letter sent with a résumé | résumé = a one-page summary of your work and skills | tone = how you sound
+X Fix this subject line: "Hi" > It tells nothing. > What is it about, and what is needed? > Question about Friday's lab report, Period 3
+M Copying one cover letter for every job. > Name the job and match your facts to it.
+W Find a real job you might want. Write a cover letter and a one-page résumé for it. Ask someone to read both for 30 seconds and say what they remember.
+# e12_read
+T Hard texts reward slow reading. Note where the argument turns, what the writer grants and how one image does the work of many lines. Write a question in the margin for every paragraph.
+V complexity = having many layers | implication = what follows but is not said | paradox = something that seems to contradict itself but may be true | concession = giving ground
+X "The cure for doubt is not certainty." What might this mean? > Certainty would be the expected cure. > The writer rejects it. > Perhaps the cure is checking, or living with doubt.
+M Skipping what you do not understand. > Mark it. The hard line is often the key line.
+W Choose a difficult page. Write a paraphrase, a question and a response. Read it again the next day. What changed?
+# s12_es_universe
+T Stars are born in clouds of gas, shine by fusion and die. Small ones fade. Huge ones explode and scatter the elements that made our planet and our bodies. Light from far away is old, so a telescope looks into the past.
+V fusion = joining atoms to release energy | light-year = the distance light travels in a year | redshift = light stretched toward red | nebula = a cloud of gas and dust
+X How do we know what the Sun is made of? > We spread its light into colors. > Dark lines match certain elements. > They show mostly hydrogen and helium.
+M Using light-year as a time. > It is a distance, about 6 trillion miles.
+W Make a scale of the universe's history on a roll of paper: 1 cm for 100 million years. Mark the first stars, the Sun, the dinosaurs and people.
+# s12_es_earth
+T Earth formed about 4.5 billion years ago. Heavy metals sank and lighter rock rose. Rock layers, fossils and radioactive clocks tell its story. Earthquake waves let us see inside without digging.
+V half-life = the time for half of a material to decay | relative age = older or younger than | absolute age = age in years | seismic wave = a wave from an earthquake
+X A rock has 1/8 of its parent isotope left. The half-life is 700 million years. How old is it? > 1/8 is three halvings. > 3 × 700 million. > 2.1 billion years.
+M Thinking half-life means it is gone after two. > After two, one fourth is left.
+W Put 100 coins in a box. Shake, remove the heads and count. Repeat. Graph it. How is it like decay?
+# s12_es_climate
+T Climate is a system of air, ocean, ice, land and life. A change in one part can grow or shrink through feedback. Natural cycles are real, but the warming since the 1800s matches the rise in gases from burning fossil fuels.
+V albedo = how much light a surface reflects | feedback = a result that changes its own cause | model = a tool that stands in for a real system | carbon sink = something that stores carbon
+X Is thawing frozen soil a positive or a negative feedback? > Warming thaws it. > It lets out methane, which warms more. > Positive, because it adds to the change.
+M Reading "positive" as good. > It means the change is made stronger.
+W Get temperature data for your area from NOAA for 50 years. Graph it by decade. Describe the trend and its limits.
+# s12_es_orbits
+T Gravity holds the solar system together. Planets move in ellipses, faster when near the Sun. The pull drops with the square of distance. A satellite is always falling. It moves sideways fast enough to keep missing the ground.
+V ellipse = a stretched circle | gravity = the pull between masses | orbital period = the time for one trip around | eccentricity = how stretched an orbit is
+X Why are astronauts weightless at 250 miles up? > Gravity there is still about 90% as strong. > They fall along with the ship. > They float because they fall together.
+M Saying there is no gravity in space. > It is what keeps them in orbit.
+W Use two pins, a loop of string and a pencil to draw ellipses. Move the pins apart. What happens?
+# s12_es_resources
+T People depend on water, soil, minerals and energy. Each has a limit and a cost. Hazards such as floods and quakes cannot be stopped, but where and how we build decides how much harm they do.
+V sustainability = using resources so they last | aquifer = underground rock that holds water | hazard = a source of danger | mitigation = steps that reduce harm
+X A town must choose: a levee, or moving homes off the floodplain. What should it compare? > Cost now and over time. > What happens if the levee fails? > Who must move, and is it fair?
+M Blaming nature alone. > A flood in an empty field is not a disaster.
+W Find your home's main hazard on a FEMA map. Write a one-page plan with supplies, contacts and a meeting place.
+# o12_basics
+T Everything has a cost, because resources are limited. In a market, prices carry information. When many want a thing and few have it, the price rises. Buyers and sellers respond until they come near a balance.
+V scarcity = limited resources, endless wants | supply = what sellers offer | demand = what buyers want and can pay for | equilibrium = where supply and demand meet
+X A freeze kills half the orange crop. What happens to juice? > Supply falls. > Demand is about the same. > The price rises, and some people buy apple juice.
+M Saying demand rose because the price fell. > That is a move along the curve. Demand shifts when something besides price changes.
+W Track the price of one item at three stores for two weeks. Explain the differences with supply, demand and competition.
+# o12_macro
+T Macroeconomics looks at the whole economy. GDP measures output. Inflation measures rising prices. Unemployment counts those who want work and cannot find it. Congress uses taxes and spending. The Federal Reserve uses interest rates.
+V GDP = the value of new goods and services made in a year | inflation = a general rise in prices | recession = a drop in the economy that lasts months | interest rate = the price of borrowing
+X Prices are rising fast. What might the Fed do? > Raise interest rates. > Borrowing costs more, so people spend less. > Prices rise more slowly.
+M Thinking a person who has stopped looking counts as unemployed. > The main rate leaves them out.
+W Look up this month's unemployment and inflation rates at bls.gov. Write what each means for one family you imagine.
+# o12_money
+T Money choices add up. Know your take-home pay. Spend less than you bring in. Save for trouble before it comes. Interest can work for you in savings or against you in debt.
+V net pay = what you take home | compound interest = interest on interest | credit score = a number that rates how you handle debt | diversify = to spread your risk
+X You save $1,000 at 5% a year. What is it worth after 2 years? > Year 1: 1,000 × 1.05 = 1,050. > Year 2: 1,050 × 1.05. > $1,102.50.
+M Paying only the smallest amount due on a card. > Most of it goes to interest, and the debt can last for years.
+W Build a monthly budget for a first job that pays $2,400 after tax. Use real local prices for rent, food and a car.
+# o12_trade
+T Nations trade because each gives up less to make some things than others. Trade can lower prices and raise choice. It can also cost jobs in some towns. Tariffs and quotas protect some people and charge others.
+V import = a good bought from another country | export = a good sold to another country | tariff = a tax on imports | comparative advantage = making what costs you least to give up
+X A $10 imported shirt gets a 20% tariff. Who pays? > The importer pays $2 to the government. > Most of it is often passed on. > Shoppers usually pay more.
+M Thinking a trade deficit means a nation is losing. > It shows that it buys more goods than it sells. The effects depend on more.
+W Check the labels on 15 things at home. Map where they were made. Choose one and explain why it was made there.
+# o12_business
+T A business turns time, money and ideas into something people will pay for. Its form decides who owns it, who is taxed and who is at risk. Profit is what is left after every cost. Workers bring skills that grow with training.
+V revenue = money coming in | profit = revenue minus costs | liability = being responsible for debts | LLC = a business form that protects its owners' own property
+X You sell 80 plates at $12. Food costs $5 each, and the truck is $300 a day. What is the profit? > Revenue: 80 × 12 = 960. > Costs: 80 × 5 + 300 = 700. > $260.
+M Calling all the money you take in profit. > Take out every cost first, including your time.
+W Write a one-page plan for a small business: what it sells, to whom, its price, its costs and how many sales it needs to break even.

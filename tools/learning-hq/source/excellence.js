@@ -88,7 +88,7 @@ V.course=c=>{
   if(!isPrimer(c))return html;
   return html
     .replace('A worked example in every lesson','Guided applications and examples')
-    .replace(/(<h1 tabindex="-1">[\s\S]*?<\/h1>)/,'$1<div class="ex-mini-scope"><b>Career foundation · Preview</b><span>Independent learning only; not professional training or licensure.</span></div>');
+    .replace(/(<h1 tabindex="-1">[\s\S]*?<\/h1>)/,'$1<div class="ex-mini-scope"><b>Career foundation · Preview</b><span>Independent learning only; not professional training or licensure.</span></div><p><a class="btn" href="electives.html#'+c.id+'">'+tx('Take the full introductory class','Toma la clase de introducción completa')+'</a></p>');
 };
 const _exLesson=V.lesson;
 V.lesson=(c,i)=>{const h=_exLesson(c,i);return isPrimer(c)?h.replace(/(<h1[^>]*>[\s\S]*?<\/h1>)/,'$1<p class="ex-mini-scope">Career foundation · Educational orientation only. No clinical, licensed or safety-critical work is authorized by this material.</p>'):h;};

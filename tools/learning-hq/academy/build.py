@@ -46,7 +46,7 @@ for i,q in enumerate(ordered):
         q['answer']=target
 maps=json.loads((HERE/'maps.json').read_text(encoding='utf-8'))
 data={'maps':maps,'grades':GRADES,'courses':courses,'practice':practice,'source_review':'2026-12-31','status':'starter'}
-render=(HERE/'page.template.html').read_text(encoding='utf-8').replace('DATA_HERE',json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c'))
+render=(HERE/'page.template.html').read_text(encoding='utf-8').replace('/*GATEKIT*/',(HERE.parent/'source'/'gatekit.js').read_text(encoding='utf-8')).replace('DATA_HERE',json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c'))
 out=ROOT/'learn/academy.html'
 if '--check' in sys.argv:assert out.read_text(encoding='utf-8')==render,'academy.html differs from curriculum source'
 else:out.write_text(render,encoding='utf-8')

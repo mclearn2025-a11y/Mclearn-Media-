@@ -1,0 +1,202 @@
+# ek_letters
+m Match the big letter to the small letter. | A == a | B == b | D == d | G == g
+# ek_begin
+m Match the word to its first letter. | sun == s | ball == b | cat == c | moon == m
+# ek_rhyme
+m Match the words that rhyme. | cat == hat | dog == log | sun == run | bed == red
+# ek_sight
+s How many letters are in the word? | 2 letters: is; we; go | 3 letters: the; and; you
+# ek_syll
+s Clap the word. How many claps? | 1 clap: dog; hat; sun | 2 claps: apple; rabbit; pencil
+# ek_cvc
+m Match the word to what it is. | pig == a farm animal that says oink | cup == you drink from it | bed == you sleep in it | hat == you wear it on your head
+# ek_listen
+o Put a day in order. | Wake up | Eat lunch | Eat supper | Go to bed
+# e1_silente
+s Does the vowel say its name? | Yes, long vowel: cake; bike; home | No, short vowel: cat; pig; hop
+# e1_digraph
+m Match the word to its letter team. | ship == sh | chin == ch | bath == th | when == wh
+# e1_sight
+s Is it a short word or a longer word? | 3 letters: was; are; her | 4 letters: they; said; have
+# e1_nounverb
+s Is it a noun or a verb? | Noun, a person, place or thing: girl; park; book | Verb, something you do: run; eat; sing
+# e1_plural
+s How do you make it more than one? | Add -s: cat; tree; book | Add -es: box; dish; bus
+# e1_read
+o Put the story in order. | Pam finds a seed | She plants it | She waters it | A flower grows
+# e2_vteam
+s Which vowel sound do you hear? | Long a: rain; play; mail | Long e: tree; beach; feet | Long o: boat; snow; toad
+# e2_compound
+m Match the words to make one new word. | sun == flower | rain == coat | foot == ball | bed == room
+# e2_synant
+m Match each word to its opposite. | big == small | happy == sad | early == late | full == empty
+# e2_irrpl
+m Match one to more than one. | child == children | foot == feet | mouse == mice | tooth == teeth
+# e2_past
+m Match now to yesterday. | go == went | eat == ate | see == saw | run == ran
+# e2_contr
+m Match the two words to the short form. | do not == don't | I am == I'm | we will == we'll | she is == she's
+# e2_read
+s Is it the main idea or a detail? | Main idea: Bees help plants grow. | Detail: One bee visits many flowers.; Pollen sticks to its legs.
+# e3_affix
+m Match the word part to its meaning. | un- == not | re- == again | -ful == full of | -less == without
+# e3_abc
+o Put the words in ABC order. | apple | banana | bread | candle
+# e3_read
+s Is it in the text or a guess from clues? | In the text: "Mia wore a coat."; "It was 7 o'clock." | A guess from clues: Mia was cold.; It was time for school.
+# e4_roots
+m Match the root to its meaning. | tele == far | photo == light | bio == life | port == carry
+# e4_read
+o Put the steps for explaining an answer in order. | Read the question | Find proof in the text | Say what the proof shows | Write the answer in your own words
+# e6_read
+s Is it a central idea or a piece of evidence? | Central idea: City parks improve health. | Evidence: People near parks walk 20 more minutes a day.; Air tests found less dust by the trees.
+# e7_roots
+m Match the root to its meaning. | chron == time | spect == look | dict == say | rupt == break
+# e7_read
+m Match the story part to its job. | exposition == introduces people and place | rising action == trouble builds | climax == turning point | resolution == problem is settled
+# e8_read
+s What is the sentence doing? | States a claim: Night buses would help workers. | Gives evidence: In May, 300 people asked for one. | Answers the other side: Some fear the cost, but fares would cover it.
+# e9_read
+m Match the term to its meaning. | theme == message about life | setting == time and place | conflict == struggle | point of view == who tells it
+# e10_read
+o Put the steps for judging an argument in order. | Find the claim | List the reasons | Check the evidence | Decide how strong it is
+# e11_read
+m Match the part to its job. | thesis == main claim | counterargument == the other side | rebuttal == answer to the other side | call to action == what readers should do
+# e12_read
+s Is it stated or implied? | Stated in the text: "Rents doubled in ten years." | Implied by it: Some families may have had to move.
+# mk_count
+o Put the numbers in counting order. | 11 | 12 | 13 | 14 | 15
+# mk_compare
+s Is it more than 5 or less than 5? | More than 5: 6; 9; 10 | Less than 5: 1; 3; 4
+# mk_add
+m Match the problem to the answer. | 2 + 1 == 3 | 4 + 1 == 5 | 3 + 4 == 7 | 5 + 5 == 10
+# mk_sub
+m Match the problem to the answer. | 3 − 1 == 2 | 5 − 1 == 4 | 10 − 5 == 5 | 8 − 8 == 0
+# mk_ten
+m Match the numbers that make 10. | 9 == 1 | 7 == 3 | 6 == 4 | 8 == 2
+# mk_shapes
+m Match the shape to what it is like. | circle == round, no corners | triangle == 3 sides | square == 4 equal sides | hexagon == 6 sides
+# m1_compare
+s Is it more than 50 or less than 50? | More than 50: 61; 75; 90 | Less than 50: 19; 35; 48
+# m1_time
+m Match the time to the clock hands. | 3 o'clock == long hand on 12, short hand on 3 | 6 o'clock == hands make a straight line | 9 o'clock == long hand on 12, short hand on 9 | half past 1 == long hand on 6
+# m2_evenodd
+s Is it even or odd? | Even: 4; 10; 18 | Odd: 7; 13; 19
+# m2_money
+m Match the coins that are worth the same. | 5 pennies == 1 nickel | 2 nickels == 1 dime | 5 nickels == 1 quarter | 4 quarters == 1 dollar
+# m2_time5
+m The long hand points to this number. How many minutes? | 1 == 5 minutes | 3 == 15 minutes | 6 == 30 minutes | 9 == 45 minutes
+# m2_arrays
+m Match the rows to the total. | 2 rows of 3 == 6 | 3 rows of 3 == 9 | 2 rows of 5 == 10 | 4 rows of 3 == 12
+# m3_twostep
+o Sam has 3 bags of 4 apples and eats 2. Put the steps in order. | Read the story and see what it asks | Multiply: 3 × 4 = 12 | Subtract: 12 − 2 = 10 | Check: 10 apples makes sense
+# m3_frac
+m Match the words to the fraction. | one of two equal parts == 1/2 | one of four equal parts == 1/4 | three of four equal parts == 3/4 | two of three equal parts == 2/3
+# m3_fcompare
+o Put these in order from least to greatest. | 1/8 | 1/4 | 1/3 | 1/2
+# m3_area
+m Match the rectangle to its area. | 2 by 3 == 6 square units | 4 by 5 == 20 square units | 3 by 3 == 9 square units | 6 by 2 == 12 square units
+# m3_perim
+m Match the rectangle to the distance around it. | 2 by 3 == 10 units | 4 by 5 == 18 units | 3 by 3 == 12 units | 6 by 1 == 14 units
+# m3_elapsed
+m How much time went by? | 3:00 to 3:20 == 20 minutes | 4:30 to 5:00 == 30 minutes | 2:15 to 3:15 == 1 hour | 6:50 to 7:05 == 15 minutes
+# m4_deccomp
+o Put these in order from least to greatest. | 0.05 | 0.3 | 0.45 | 0.6
+# m4_angles
+s Which kind of angle is it? | Acute, less than 90°: 30°; 75° | Right: 90° | Obtuse, more than 90°: 120°; 165°
+# m4_side
+m Find the missing side. | area 12, one side 3 == 4 | area 35, one side 5 == 7 | area 18, one side 9 == 2 | area 40, one side 8 == 5
+# m5_volume
+m Match the box to its volume. | 2 × 3 × 4 == 24 cubic units | 5 × 2 × 1 == 10 cubic units | 3 × 3 × 3 == 27 cubic units | 4 × 2 × 2 == 16 cubic units
+# m5_coord
+m Match the point to how you get there from (0, 0). | (3, 1) == right 3, up 1 | (1, 3) == right 1, up 3 | (0, 4) == up 4 only | (4, 0) == right 4 only
+# e5_context
+m Use the clue to match the word. | The arid land had no rain. Arid == dry | She was famished and ate three plates. Famished == very hungry | The timid cat hid. Timid == shy | The vast sea had no end. Vast == huge
+# e5_idiom
+m Match the saying to its meaning. | break the ice == start talking | hit the hay == go to bed | under the weather == sick | in hot water == in trouble
+# e5_conj
+m Match the joining word to its job. | because == gives a reason | but == shows a difference | or == gives a choice | and == adds more
+# e5_tense
+m Match the sentence to its time. | I have eaten. == done, and it matters now | I had eaten. == done before another past event | I will have eaten. == done before a future time
+# e5_pov
+s Who is telling the story? | First person: I ran home.; We lost our map. | Third person: She ran home.; They lost their map.
+# e5_read
+s Does it compare or contrast? | Compare, how they are alike: Both texts tell about sharks. | Contrast, how they differ: Only one tells what sharks eat.; One is a story, but the other gives facts.
+# s5_matter
+s Is it matter? | Matter: air; milk; a rock | Not matter: light; sound; an idea
+# s5_mass
+m Match what goes in to what comes out. No matter gets away. | 100 g water + 5 g salt == 105 g salt water | 50 g ice melts == 50 g water | 20 g + 30 g of clay == a 50 g ball | 10 g paper cut in two == 10 g of pieces
+# s5_food
+o Put this food chain in order. | Sun | Grass | Rabbit | Fox
+# s5_sky
+m Match the time to the shadow. | early morning == long, points west | noon == very short | late afternoon == long, points east
+# s5_spheres
+m Match the part of Earth to its name. | rocks and soil == geosphere | water and ice == hydrosphere | air == atmosphere | living things == biosphere
+# o5_constitution
+m Match the part to what it does. | Preamble == tells why it was written | Article I == sets up Congress | Article II == sets up the President | Bill of Rights == protects people's rights
+# o5_west
+o Put these in order. | Louisiana Purchase | Lewis and Clark set out | California gold rush | Railroad joins the coasts
+# o5_civilwar
+o Put these in order. | Lincoln is elected | Fort Sumter is attacked | The Emancipation Proclamation | Lee gives up at Appomattox
+# o5_rights
+s Is it a right or a responsibility? | Right: free speech; a fair trial; choosing a religion | Responsibility: obeying laws; paying taxes; serving on a jury
+# o5_immig
+s Why did people come? | To leave something bad: war; hunger; unfair laws | To find something good: jobs; land; family already here
+# m6_ratio
+m Match the equal ratios. | 1 : 2 == 5 : 10 | 2 : 3 == 8 : 12 | 3 : 4 == 9 : 12 | 5 : 1 == 20 : 4
+# m6_tri
+m Match the shape to its area. | triangle, base 6, height 4 == 12 | parallelogram, base 6, height 4 == 24 | triangle, base 10, height 3 == 15 | parallelogram, base 5, height 4 == 20
+# m7_prop
+s Is it proportional? | Yes: y = 3x; $2 for each pound | No: y = 3x + 1; $5 to enter plus $2 a ride
+# m7_ineq
+m Match each to its solution. | x + 3 > 7 == x > 4 | 2x < 10 == x < 5 | −x > 2 == x < −2 | x − 1 ≥ 6 == x ≥ 7
+# m7_circle
+m Match the words to the formula. | circumference == 2πr | area == πr² | diameter == 2r | half of a circle's area == πr² ÷ 2
+# m7_angles
+m Match the angle to its partner. | 30° and its complement == 60° | 30° and its supplement == 150° | 45° and its complement == 45° | 100° and its supplement == 80°
+# m7_prob
+o Put these in order from least likely to most likely. | Rolling a 7 on one number cube | Rolling a 6 | Flipping heads | Rolling less than 7
+# m7_like
+m Match the equal expressions. | 2x + 3x == 5x | 5x − 2 + 4 == 5x + 2 | 2(x + 3) == 2x + 6 | x + x + 3 == 2x + 3
+# m8_sci
+m Match the equal numbers. | 3 × 10⁴ == 30,000 | 3 × 10² == 300 | 3 × 10⁻² == 0.03 | 3 × 10⁻³ == 0.003
+# m8_sys
+o Solve y = x + 1 and x + y = 7. Put the steps in order. | Put x + 1 in place of y | x + x + 1 = 7 | 2x = 6, so x = 3 | y = 3 + 1 = 4
+# m8_vol
+m Match the solid to its formula. | cylinder == πr²h | cone == ⅓πr²h | sphere == ⁴⁄₃πr³
+# m8_trans
+m Match the move to what it does. | translation == slides | reflection == flips | rotation == turns | dilation == changes size
+# m9_sys
+o Solve x + y = 10 and x − y = 4. Put the steps in order. | Add the two equations | 2x = 14 | x = 7 | 7 + y = 10, so y = 3
+# m9_ineq
+o Solve −2x + 3 < 11. Put the steps in order. | Take 3 from both sides | −2x < 8 | Divide by −2 and flip the sign | x > −4
+# m9_poly
+m Match the equal expressions. | (x + 1)(x + 2) == x² + 3x + 2 | (x + 3)² == x² + 6x + 9 | (x − 2)(x + 2) == x² − 4 | (2x + 1) + (x − 4) == 3x − 3
+# m9_factor
+m Match each to its factors. | x² + 5x + 6 == (x + 2)(x + 3) | x² − x − 6 == (x − 3)(x + 2) | x² − 9 == (x − 3)(x + 3) | x² + 7x + 6 == (x + 1)(x + 6)
+# m9_quad
+o Solve x² − 5x + 6 = 0. Put the steps in order. | Factor: (x − 2)(x − 3) = 0 | Set each factor equal to 0 | x − 2 = 0 or x − 3 = 0 | x = 2 or x = 3
+# m10_par
+s Two parallel lines are cut by a third line. How do the angles compare? | Equal: corresponding angles; alternate interior angles; vertical angles | Add to 180°: same-side interior angles; a linear pair
+# m10_sim
+o A 3 ft stick has a 4 ft shadow. A tree has a 20 ft shadow. Put the steps in order. | Set up 3/4 = x/20 | Cross multiply: 4x = 60 | Divide by 4 | The tree is 15 ft tall
+# m10_trig
+m Match the ratio to its sides. | sine == opposite ÷ hypotenuse | cosine == adjacent ÷ hypotenuse | tangent == opposite ÷ adjacent
+# m10_arc
+m Match the part to its share of the circle. | 90° sector == 1/4 | 180° sector == 1/2 | 60° sector == 1/6 | 120° sector == 1/3
+# m10_dist
+m Match the points to the distance between them. | (0, 0) and (3, 4) == 5 | (1, 1) and (1, 7) == 6 | (0, 0) and (6, 8) == 10 | (2, 0) and (5, 0) == 3
+# m10_dil
+m Where does (2, 3) go? | dilate by 2 == (4, 6) | reflect over the x-axis == (2, −3) | reflect over the y-axis == (−2, 3) | dilate by 1/2 == (1, 1.5)
+# m11_disc
+s Use b² − 4ac. How many real solutions? | Two: x² − 5x + 6 = 0; x² − 4 = 0 | One: x² − 6x + 9 = 0 | None: x² + 1 = 0; x² + x + 5 = 0
+# m11_expo
+s Is it growth or decay? | Growth: y = 2(1.05)ˣ; a savings account earning interest | Decay: y = 80(0.9)ˣ; a car losing value
+# m11_rat
+m Simplify. Match the equal expressions. | (x² − 4)/(x − 2) == x + 2 | (x² + 5x)/x == x + 5 | (x² − 9)/(x + 3) == x − 3
+# m12_rad
+m Match the degrees to radians. | 180° == π | 90° == π/2 | 60° == π/3 | 45° == π/4
+# m12_z
+m The mean is 50 and the standard deviation is 10. Match the score to its z-score. | 60 == 1 | 50 == 0 | 30 == −2 | 65 == 1.5
+# m12_interest
+o Find the value of $100 at 5% for 2 years. Put the steps in order. | Write 5% as 0.05 | Add 1 to get 1.05 | Square it to get 1.1025 | Multiply by 100 to get $110.25

@@ -81,14 +81,14 @@ let pw; try { pw = require('playwright'); } catch (_) { pw = require(process.env
       await p.click('[data-act=k12Fwd]'); await p.waitForTimeout(80); ok('back to my question', /Question 3 of 10/.test(await txt(p))); }
     await p.click('#k12next'); await p.waitForTimeout(80);
   }
-  ok('results 10/10 with 3 stars', /10\/10/.test(await txt(p)) && /Perfect score/.test(await txt(p)) && await p.locator('.k12-res .k12-stars i.on').count() === 3);
+  ok('results 10/10 with 3 stars', /10\/10/.test(await txt(p)) && /Perfect practice/.test(await txt(p)) && await p.locator('.k12-res .k12-stars i.on').count() === 3);
   const rec = await p.evaluate(f => S.k12.p.me.sk['3-math:' + f], first);
   ok('mastery saved', rec && rec.best === 100 && rec.stars === 3 && rec.tries === 1, rec);
   ok('a read-aloud spoke', said0 > 0);
   await p.click('.k12-revlist [data-act=k12Review]'); await p.waitForTimeout(80);
   ok('results list opens a question', /looking back/.test(await txt(p)));
   await go(p, '#k12/3-math');
-  ok('course page shows 1 mastered', /1 of \d+\b/.test(await txt(p)) && await p.locator('.k12-skills li.ok').count() === 1);
+  ok('practice alone does not pass the class; its test does', /0 of \d+\b/.test(await txt(p)) && /best practice 100%/.test(await txt(p)) && await p.locator('.k12-skills li.ok').count() === 0);
 
   // Wrong answer and typed answer with a hyphen minus
   const typedSkill = await p.evaluate(() => { for (const g of ['6', '7']) for (const sk of k12Skills(g, 'math')) for (let r = 0; r < 6; r++) { const q = sk.gen(); if (q.typed && /^-/.test(q.ans)) return [g, sk.id]; } return null; });
@@ -149,16 +149,15 @@ let pw; try { pw = require('playwright'); } catch (_) { pw = require(process.env
   ok('show the word fallback', (await p.textContent('.k12-hear')).includes(word));
 
   // Certificate of completion: master all but one Kindergarten reading skill, then finish the last one in the app.
-  await p.evaluate(() => { const sks = k12Skills('K', 'ela'), P = k12P('me'); sks.slice(1).forEach(x => P.sk['K-ela:' + x.id] = {best:90, stars:2, tries:1, date:new Date().toISOString()}); S.name = 'Jordan'; save(); });
+  await p.evaluate(() => { const sks = k12Skills('K', 'ela'), P = k12P('me'); sks.slice(1).forEach(x => (P.ct = P.ct || {})['K-ela:' + x.id] = {best:100, n:1, date:new Date().toISOString()}); S.name = 'Jordan'; save(); });
   await go(p, '#k12/K-ela/cert');
   ok('certificate locked until every skill is mastered', /to earn your McLearn Media certificate of completion/.test(await txt(p)));
   const k0 = await p.evaluate(() => k12Skills('K', 'ela')[0].id);
-  await go(p, '#k12/K-ela/' + k0); await p.click('[data-act=k12Start]'); await p.waitForTimeout(100);
-  const nQ = await p.evaluate(() => K12S.items.length);
-  for (let i = 0; i < nQ; i++) { const a = await p.evaluate(() => K12S.items[K12S.i].a); await p.click(`.k12-opts .opt[data-j="${a}"]`); await p.waitForTimeout(50); await p.click('#k12next'); await p.waitForTimeout(50); }
+  await go(p, '#k12t/K-ela/' + k0); await p.evaluate(() => { const K = __kt.cur(); if (K.act) K.as.got = (K.act.k === 's' ? K.as.I : K.act.g).map((_, i) => i); document.querySelector('#ktgo').disabled = false; });
+  await p.click('#ktgo'); await p.waitForTimeout(100); await p.evaluate(() => { const K = __kt.cur(); K.picks = K.items.map(x => x.typed ? String(x.ans) : x.a); K.i = 3; }); await p.click('[data-act=ktMove][data-d="1"]'); await p.waitForTimeout(60); await p.click('#ktnext'); await p.waitForTimeout(150);
   ok('finishing the course announces the certificate', /You finished the whole course/.test(await txt(p)));
   ok('activity log line', await p.evaluate(() => S.activity.some(a => /certificate of completion: Kindergarten Reading and English/.test(a.message))));
-  await p.click('.k12-cert-note a'); await p.waitForTimeout(400);
+  await p.click('.kt-end a[href$="/cert"]'); await p.waitForTimeout(400);
   const ct = await p.textContent('.k12-cert');
   ok('certificate shows title, name, course, date and number', /Certificate of Completion/.test(ct) && /Jordan/.test(ct) && /Kindergarten Reading and English/.test(ct) && /K12-K-ELA-\d{8}/.test(ct) && /McLearn Media/.test(ct));
   ok('certificate says it is not school credit or accredited', /not school credit/.test(ct) && /not an accredited school/.test(ct));

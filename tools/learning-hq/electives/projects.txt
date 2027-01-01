@@ -1,0 +1,42 @@
+automotive|A driver reports a hum only on turns.|The wheel bearing has failed.|a dated technician inspection report|a service intake note separating symptoms from possible causes
+industrial|A line stopped twice after a shift change.|The new team caused the stops.|a timestamped machine event log|a downtime timeline comparing shift and equipment events
+utility|A district water-use chart rises after July.|Every household used more water.|meter totals by account and billing period|a public briefing comparing district totals with household trends
+welding|Two training coupons have similar surfaces.|Both meet every specification.|the instructor’s inspection rubric and results|an inspection evidence sheet distinguishing appearance from acceptance
+adn|A college lists a science course as required.|An older course will transfer automatically.|a written transfer evaluation from the college|a prerequisite calendar with unresolved transfer decisions
+billing_coding|A fictional claim came back with a missing field.|The service is never covered.|the return code and current payer instructions|a claim correction log that distinguishes missing data from a denial
+biomed_tech|An inventory tag and a work order disagree.|The device has been serviced.|the equipment history matched by serial number|a discrepancy note for the equipment supervisor
+bloodborne|A training roster lists attendance at orientation.|All staff demonstrated every required skill.|the trainer’s dated competency record|a training evidence table separating attendance from demonstration
+bsn|A degree plan includes a community project.|A particular placement is guaranteed.|the program’s written placement policy|a term plan that distinguishes course requirements from placements
+community_health|An event roster shows fewer visitors this month.|Residents no longer want the service.|a voluntary access survey and event schedule|an outreach proposal addressing one potential participation barrier
+dental_assistant|The schedule has a gap after a cancellation.|The team can add any procedure to the gap.|the supervising office’s scheduling requirements|a scheduling request that notes time and staff constraints
+ekg|A training printout has no learner ID.|The nearest student produced it.|the instructor’s simulation assignment log|a trace identification checklist for a classroom exercise
+ems|A practice dispatch log lists an arrival time.|The entry also marks the end of the call.|the exercise timeline with separate event labels|a dispatch timeline distinguishing arrival and completion
+health_admin|A clinic has more bookings than last week.|More appointments were completed.|a de-identified attendance summary|a capacity report separating bookings and visits
+hipaa|A caller knows a fictional patient’s birth date.|The caller may receive all records.|the organization’s approved authorization procedure|a privacy escalation script that discloses no patient information
+home_health|A fictional visit record leaves a task blank.|The task was refused.|the assigned supervisor’s verified clarification|a factual service note that flags a missing entry
+imaging|Two mock imaging requests use similar names.|They must refer to one person.|the training coordinator’s case identifiers|a discrepancy report without making a clinical interpretation
+lab_tech|A mock sample log shows two identical codes.|Both entries are interchangeable.|the instructor’s specimen tracking record|a traceability map showing where the duplicate first appeared
+long_term_care|A resident skips a group activity once.|The resident dislikes all group activities.|the resident’s expressed preferences|an activity choice sheet with respectful alternatives
+lpn|A job posting lists supervised duties.|The same duties are allowed in every jurisdiction.|the relevant nursing board’s published scope guidance|a role comparison with questions for a program adviser
+medical_assistant|A callback ticket says a message was sent.|The intended person has received it.|the office’s communication confirmation log|a closed-loop communication checklist
+mental_health|A participant leaves a fictional group early.|The participant is hostile.|the participant’s own account if voluntarily offered|an observation note free of diagnostic labels
+ot|A learner completes a simulated task with a tool.|The learner can do it in every setting.|the educator’s observation notes for different settings|a participation comparison listing task and environment
+patient_care_tech|A classroom handoff lists a change in routine.|The next team has acknowledged it.|the simulation handoff acknowledgment|a handoff note with a named recipient and open question
+patient_rights|A relative answers a question directed to an adult.|The adult chose that relative as spokesperson.|the person’s stated communication preference|a respectful invitation for the person to express a choice
+patient_safety|Two near misses are logged this week.|The unit became less safe.|the reporting volume and comparable activity totals|a trend note distinguishing reporting changes from incident frequency
+pharmacy_tech|Two mock stock labels share a name.|Both labels represent the same stock item.|the supervising pharmacist’s approved inventory identifiers|a stock discrepancy notice for pharmacist review
+phlebotomy|A simulated collection record lacks a time.|A nearby timestamp must be correct.|the instructor’s original event record|a time reconciliation request without inventing an entry
+pt|A training log shows more repetitions today.|The learner now needs no assistance.|the supervising educator’s support-level observations|a progress comparison tracking repetitions and assistance separately
+respiratory|A simulation device displays an alert.|The alert alone identifies its cause.|the instructor’s scenario record and device guide|a simulation debrief separating a signal from its explanation
+rn|A mock handoff includes an unfinished follow-up.|The receiving team has accepted that task.|the documented handoff acknowledgment|a responsibility map with an owner and confirmation point
+rn_bsn|A bridge program advertises online coursework.|Every requirement can be met remotely.|the current fieldwork and attendance requirements|a bridge-program comparison for a working learner
+sterile_processing|A tray appears on a tracking dashboard.|Its release status is confirmed.|the authorized release record for that tray|a tracking exercise separating a location scan from approval
+surgical_tech|A practice inventory list has an unchecked line.|The item must be absent.|the instructor’s reconciled inventory record|a team communication exercise about an unresolved count
+it_support|A laptop works in one room but not another.|The laptop must be replaced.|a comparison of location and connectivity checks|a support ticket with reproducible conditions
+networking|Two rooms report slow connections at noon.|The internet provider is responsible.|time-matched local and upstream performance records|a network diagram with the affected segment marked
+cybersecurity|A login alert arrives at an unusual hour.|The account is definitely compromised.|the authorized security team’s sign-in review|a concise incident report that excludes credentials
+cloud_foundations|A service bill rose after a product launch.|The provider changed its prices.|an itemized comparison of usage and unit prices|a cost explanation separating usage from price
+data_analytics|Sales rose after a new display was installed.|The display caused the entire increase.|a comparable store trend and promotion calendar|a chart annotation distinguishing association from cause
+database|Two order rows have the same customer name.|One order must be a duplicate.|the unique order identifiers and order dates|a record-matching rule that retains legitimate repeat orders
+web_dev|A sign-up button works with a mouse.|Every visitor can use the form.|keyboard and screen-reader test results|an accessibility test report with expected and observed behavior
+project_management|A team delivered a prototype by Friday.|The client approved the final product.|the signed acceptance criteria and review record|a milestone report distinguishing delivery and approval

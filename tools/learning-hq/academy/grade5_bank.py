@@ -211,9 +211,9 @@ def build():
     assert sum(len(u['l']) for u in U)==52 and len(W)==15 and not A,A.keys()
     return U
 if __name__=='__main__':
-    U=build(); t=json.dumps(U,ensure_ascii=False,separators=(',',':'))+'\n'; o=H/'grade5-bank.json'
+    U=build(); t=json.dumps(U,ensure_ascii=False,separators=(',',':'))+'\n'; o=H/'grade5-bank-original.json'
     if '--check' in sys.argv: assert o.read_text(encoding='utf-8')==t
-    else: o.write_text(t,encoding='utf-8')
+    else: raise SystemExit('Raw historical generator is read-only; use --check. Canonical 54-class bank is preserved.')
     n={}
     for u in U:
         for l in u['l']:

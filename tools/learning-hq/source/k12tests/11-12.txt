@@ -1,0 +1,203 @@
+# s11_ph_motion
+s Is it a scalar or a vector? | Scalar, size only: speed; time; distance | Vector, size and direction: velocity; force; acceleration
+You walk 3 m east, then 4 m north. How far are you from the start? | 5 m | 7 m | 1 m | 12 m | Use the Pythagorean theorem: 3-4-5.
+A ball is dropped. How fast is it going after 2 s? (g = 10 m/s²) | 20 m/s | 10 m/s | 5 m/s | 12 m/s | v = gt = 10 × 2.
+A car starts at rest and speeds up at 2 m/s² for 5 s. How far does it go? | 25 m | 10 m | 50 m | 20 m | d = ½at² = ½ × 2 × 25.
+On a velocity-time graph, what does the area under the line give? | distance traveled | acceleration | force | time | Speed times time is distance.
+One ball is dropped and one is thrown sideways from the same height. Which lands first? | They land together | The dropped one | The thrown one | It depends on color | Gravity pulls both down the same way, if air is ignored.
+# s11_ph_newton
+m Match the quantity to its unit. | force == newton | mass == kilogram | momentum == kg·m/s | acceleration == m/s²
+A 1,000 kg car speeds up at 3 m/s². What net force is needed? | 3,000 N | 333 N | 1,003 N | 30 N | F = ma = 1,000 × 3.
+A 2 kg cart at 3 m/s hits and sticks to a 1 kg cart at rest. What is their speed after? | 2 m/s | 3 m/s | 1 m/s | 6 m/s | Momentum is 6, and 6 ÷ 3 kg = 2.
+A box slides at a steady speed with a 20 N push. How large is friction? | 20 N | 0 N | 40 N | 10 N | Steady speed means the forces balance.
+An elevator speeds up as it rises. How does the scale reading change? | It reads more than your weight | It reads less than your weight | It reads zero | It stays the same | The floor must push harder to speed you up.
+A 0.5 kg ball goes from 0 to 20 m/s in a kick. What is the impulse? | 10 N·s | 40 N·s | 20 N·s | 0.025 N·s | Impulse = change in momentum = 0.5 × 20.
+# s11_ph_energy
+m Match the quantity to its formula. | work == force × distance | kinetic energy == ½mv² | power == work ÷ time | gravitational potential energy == mgh
+A 4 kg rock falls 5 m. How much kinetic energy does it gain? (g = 10) | 200 J | 20 J | 100 J | 9 J | mgh = 4 × 10 × 5.
+A car doubles its speed. Its braking distance becomes about… | 4 times as long | 2 times as long | the same | half as long | Kinetic energy grows with the square of speed.
+A machine takes in 500 J and gives 400 J of useful work. What is its efficiency? | 80% | 125% | 20% | 100% | 400 ÷ 500 = 0.8.
+A 60 W bulb runs for 10 s. How much energy does it use? | 600 J | 6 J | 60 J | 70 J | Energy = power × time.
+A ramp lets you lift a box with less force. What is the trade? | You push over a longer distance | You do much less work in total | The box gets lighter | Energy is created | The work is about the same.
+# s11_ph_elec
+s Is it more like a series or a parallel circuit? | Series: one bulb out, all go out; same current everywhere | Parallel: one bulb out, others stay on; same voltage on each branch
+A 9 V battery pushes 3 A. What is the resistance? | 3 Ω | 27 Ω | 12 Ω | 6 Ω | R = V ÷ I = 9 ÷ 3.
+Two 6 Ω resistors are in parallel. What is the total? | 3 Ω | 12 Ω | 6 Ω | 36 Ω | Equal resistors in parallel give half.
+What happens when you add a resistor in series? | Current goes down | Current goes up | Voltage of the battery doubles | Nothing | Total resistance rises.
+Why does a circuit breaker shut off? | Too much current flows | The light is too dim | The voltage is zero | The wire is too long | It protects wires from overheating.
+Moving a magnet through a coil of wire makes… | an electric current | light only | static on the magnet | a battery | Generators work this way.
+# s11_ph_waves
+o Put these in order from longest wavelength to shortest. | Radio waves | Microwaves | Visible light | X-rays | Gamma rays
+A wave has a speed of 340 m/s and a frequency of 170 Hz. What is its wavelength? | 2 m | 0.5 m | 510 m | 57,800 m | 340 ÷ 170 = 2.
+An ambulance passes and its siren drops in pitch. Why? | The Doppler effect | Refraction | Resonance | The siren was turned down | Waves spread out as it moves away.
+Two waves meet crest to crest. What happens? | They add to make a taller wave | They cancel | They bounce back the way they came | They change color | This is constructive interference.
+What is the period of a wave with a frequency of 4 Hz? | 0.25 s | 4 s | 0.4 s | 40 s | Period = 1 ÷ frequency.
+What did the photoelectric effect show about light? | It can act like particles | It needs air | It is a type of sound | It has no energy | Einstein explained it with photons.
+# o11_principles
+m Match the principle to an example. | separation of powers == Congress writes laws, courts judge them | checks and balances == the Senate approves judges | federalism == states run schools, the nation runs the army | rule of law == even the President must obey laws
+What kind of power is held by both nation and states, such as taxing? | concurrent | reserved | expressed | denied | Both levels can tax.
+Which amendment leaves other powers to the states or people? | the 10th | the 1st | the 5th | the 13th | These are called reserved powers.
+What does the supremacy clause say? | Federal law beats state law when they conflict | States can ignore federal law | The President is supreme | State law beats federal law when they conflict | It is in Article VI.
+What does the "necessary and proper" clause give Congress? | Power to make laws needed to do its jobs | Power to make any law at all that it wants | Power to rule states | Power to end elections | It is also called the elastic clause.
+How can the Constitution change in meaning without an amendment? | Courts interpret it in new cases | The President rewrites it | Newspapers vote | It cannot | Rulings apply old words to new problems.
+# o11_congress
+o Put the steps for a bill in order. | A member introduces it | A committee studies it | The House and Senate vote | The President signs it
+What is a filibuster? | A long delay to block a vote in the Senate | A fast way to pass a bill with no debate at all | A House rule for new members | A court order | It usually takes 60 votes to end one.
+Which power belongs only to the House? | Bringing impeachment charges | Holding the impeachment trial | Approving treaties | Confirming judges | The Senate holds the trial.
+How is the number of House seats for a state changed? | By the census every 10 years | By the governor | By a vote each year | By a vote of the state senate | Seats follow population.
+What is gerrymandering? | Drawing districts to favor one side | Moving a voting place to a new town | Counting ballots by hand | Running with no party | District lines can shape who wins.
+What happens if the President does nothing for 10 days while Congress is meeting? | The bill becomes law | The bill dies | It goes to court | Congress must start over | If Congress has gone home, the bill dies. That is a pocket veto.
+# o11_exec
+s Whose power is it? | President: grants pardons; names ambassadors | Supreme Court: strikes down a law; decides Brown v. Board
+What is an executive order? | A rule from the President on how to run the executive branch | A law passed by Congress | A court ruling | A law that the President writes and the Supreme Court must sign | It must rest on the Constitution or a law.
+How does a case usually reach the Supreme Court? | The Court agrees to hear an appeal | The President sends it | The Court picks a crime to look into | Congress orders it | At least four justices must agree to take it.
+What is the main job of the lower federal trial courts? | To hear evidence and decide facts | To hear appeals from the high court | To make treaties | To run elections | They are called district courts.
+How many electoral votes does each state get? | House members plus 2 senators | One per state | One for each county in the state | One per county | Even the smallest state has 3.
+Who breaks a tie vote in the Senate? | The Vice President | The Speaker of the House | The Chief Justice | The Secretary of State | The Vice President is president of the Senate.
+# o11_rights
+m Match the amendment to the right. | 1st == speech, religion, press | 4th == no unreasonable searches | 5th == no forced confession | 6th == a lawyer and a speedy trial
+What did Gideon v. Wainwright (1963) decide? | People who cannot pay must be given a lawyer | Schools must be separate | Police need no warrant | People must pay for a lawyer before they get a trial | It applies to serious criminal cases.
+What does due process mean? | Fair steps before the government takes life, liberty or property | The right of the police to hold a person for as long as they want | A type of tax | A fast arrest | It is in the 5th and 14th Amendments.
+What did the Americans with Disabilities Act (1990) require? | Fair access to jobs and public places | A separate school for each disability | Longer school days | A new court | Ramps are one example.
+Which right is NOT in the First Amendment? | A trial by jury | Free press | Peaceful assembly | Freedom of religion | Jury trials are in the 6th and 7th.
+What did Loving v. Virginia (1967) strike down? | Bans on interracial marriage | Poll taxes | School prayer | Laws that set the voting age at 21 | The Court said such bans broke the 14th Amendment.
+# o11_participate
+s Is it a duty by law or a choice? | Duty by law: paying taxes; jury service; obeying laws | Choice: volunteering; voting; joining a party
+What does a poll with a margin of error of ±3 mean? | The true number is likely within 3 points | 3 people answered | It is 3% wrong for sure | Three percent of the people did not answer it | 48% could be about 45% to 51%.
+Why are news stories and opinion pieces marked differently? | One reports facts and one gives views | One is longer | One is always true and one is always false | They are the same | Readers should know which they are reading.
+What is a referendum? | A direct vote by the people on a law | A vote in the Senate | A vote by lawmakers to remove a judge | A party meeting | Not every state uses them the same way.
+What does a PAC do? | Raises and gives money for campaigns | Counts votes | Runs the courts | Decides who is allowed to vote each year | PAC stands for political action committee.
+Where should you check the voting rules in your state? | Your state or county election office | A friend's post | A TV ad | A post that many friends have shared | Rules and dates change, so use the official source.
+# e11_usage
+m Match the word to its use. | affect == to change something | effect == a result | fewer == things you can count | less == things you cannot count
+___ did you give the keys to? | Whom | Who | Whose | Who's | You gave the keys to him, so use whom.
+The committee and ___ will meet Friday. | I | me | myself | mine | Try it alone: I will meet.
+He did ___ on the test. | well | good | goodly | nice | Well tells how he did.
+Please divide the cake ___ the four of us. | among | between | through | within | Among is for more than two.
+Which sentence is correct? | It's lost its cover. | Its lost it's cover. | It's lost it's cover. | Its lost its cover. | It's means it has here, and its shows owning.
+# e11_rhetdev
+m Match the device to its meaning. | anaphora == same words start each line | antithesis == opposites side by side | rhetorical question == a question with no answer needed | hyperbole == big exaggeration
+"It was the best day; it was the worst day." What is this? | antithesis | a pun | understatement | an allusion | Best and worst are set side by side.
+"It's a bit warm," she said in the 110-degree heat. What is this? | understatement | hyperbole | anaphora | a simile | She makes it sound smaller than it is.
+Which one is a rhetorical question? | "Who doesn't want clean water?" | "What time is lunch?" | "What time does the game start?" | "How do you spell it?" | The speaker expects everyone to agree.
+Why might a speaker use a list of three? | It sounds complete and is easy to remember | It lets the speaker skip the hard part | It is required by law | It uses fewer words | This is called a tricolon.
+A speaker names a hero that everyone knows, to make a point. What is this? | an allusion | a statistic | an apology | a rebuttal | It calls up shared knowledge.
+# e11_punct
+s Is the apostrophe right? | Right: the dog's bowl; the girls' team; it's cold | Wrong: apple's for sale; the cat lost it's toy
+Which is correct? | a two-year-old child | a two year old-child | a two-year old child | a two year-old child | Join all the words that act as one adjective before the noun.
+Which is correct? | The child is two years old. | The child is two-years-old. | The child is two-years old. | The child is two years-old. | No hyphens when it comes after the noun.
+Which is correct? | the men's shoes | the mens' shoes | the mens shoes | the mens's shoes | Men is already plural, so add 's.
+What does a dash do in "Only one thing mattered—time"? | adds emphasis | joins two words | shows owning | ends a question | It makes the reader pause.
+Which is correct? | Sam and Jo's house (they share it) | Sam's and Jo's house (they share it) | Sam and Jos' house (they share it) | Sams and Jos house (they share it) | When two people share one thing, only the last name gets 's.
+# e11_vocab
+m Match the word to its meaning. | ambiguous == having more than one meaning | concise == short and clear | diligent == hard-working | skeptical == full of doubt
+"The rule was obsolete, since no one owned a horse now." Obsolete means… | out of date | strict | new | secret | It no longer fits the times.
+"Her plan was feasible, and we had it done in a week." Feasible means… | able to be done | too costly | funny | dangerous | They were able to do it.
+"He was indifferent to the score and never asked who won." Indifferent means… | not caring | excited | angry | unsure | He never asked.
+"The two reports corroborate each other, so we trust them." Corroborate means… | support | copy | argue with | replace | They agree, so trust grows.
+"The storm will exacerbate the flooding." Exacerbate means… | make worse | stop | measure | hide | A storm adds more water.
+# e11_found
+m Match the words or idea to the document. | "We the People" == the Constitution | "all men are created equal" == the Declaration of Independence | first ten amendments == the Bill of Rights | "government of the people" == the Gettysburg Address
+What did Martin Luther King Jr. explain in "Letter from Birmingham Jail"? | Why unjust laws should be broken peacefully | Why people in jail should be allowed to vote | Why to wait quietly | How to run for office | He wrote it in 1963 after being arrested.
+What did the Declaration of Sentiments (1848) copy in its form? | The Declaration of Independence | The Constitution | The Emancipation Proclamation | The Magna Carta | It said that all men and women are created equal.
+What is James Madison's worry in Federalist No. 10? | Groups that put their own interests first | Too few taxes | States that will not pay for a strong navy | Long speeches | He called these groups factions.
+What did Frederick Douglass argue in his 1852 July 4 speech? | The holiday was hollow while slavery existed | The holiday should be moved | Slavery was ending on its own | The Declaration was badly written | He held the nation to its own words.
+What did Lincoln say in 1863 that the war was testing? | Whether a nation built on equality could last | Whether Britain would send its army to help | Who should own the railroads | If states could trade | It is the central idea of the Gettysburg Address.
+# s12_es_universe
+o Put the life of a star like the Sun in order. | Cloud of gas and dust | Main sequence star | Red giant | White dwarf
+A star 100 light-years away explodes tonight. When will we see it? | In 100 years | Tonight | In 100 days | Never | Its light takes 100 years to reach us.
+What do dark lines in a star's spectrum tell us? | What elements it has | Its name | How many planets it has | Its shape | Each element absorbs its own colors.
+Two stars look equally bright. One is much farther away. Which gives off more light? | The farther one | The nearer one | They are the same | Neither gives off light | It must be brighter to look the same from farther off.
+What is left when a very massive star dies? | A neutron star or a black hole | A white dwarf | A red giant or a yellow star | A red giant | It depends on how much mass is left.
+What is evidence for the Big Bang? | Galaxies are moving apart | The Moon has craters | Stars twinkle | The Sun is yellow | Space itself is expanding.
+# s12_es_earth
+o Put Earth's layers in order from the outside in. | Crust | Mantle | Outer core | Inner core
+A rock has 25% of its parent isotope left. The half-life is 1 million years. How old is it? | 2 million years | 1 million years | 4 million years | 250,000 years | Two half-lives leave one fourth.
+What makes Earth's magnetic field? | Moving liquid iron in the outer core | The Moon's pull | Solid rock in the crust | Solid iron spinning in the mantle | Moving metal acts like a generator.
+S waves do not pass through the outer core. What does this show? | The outer core is liquid | The outer core is empty | The core is cold | S waves are light | S waves cannot move through liquid.
+A lava flow cuts across three rock layers. Which is youngest? | The lava | The bottom layer | The middle layer | The top layer | It had to come after the layers it cuts.
+What added most of the oxygen to Earth's early air? | Tiny living things doing photosynthesis | Volcanoes | Large plants growing in the first forests | Trees and flowers | Cyanobacteria came long before trees.
+# s12_es_climate
+s Does it speed warming up or slow it down? | Speeds it up: melting ice shows dark sea; thawing soil lets out methane | Slows it down: bright clouds reflect sunlight; growing forests take in CO₂
+Why is London milder in winter than places in Canada just as far north? | A warm ocean current heats the air | It is closer to the Sun | It has more people | Its tall buildings block the cold air | The Gulf Stream system carries heat northeast.
+What happens in an El Niño year? | Warm water spreads across the eastern Pacific | Cold water sinks along the coast of Africa | The Atlantic freezes | The Moon moves closer | Weather shifts around the world.
+What happens as the ocean takes in more CO₂? | It becomes more acidic | It becomes fresh | It cools quickly | It turns green | This can harm corals and shellfish.
+Which gas traps the most heat for each molecule? | Methane, more than CO₂ | CO₂, more than methane | Oxygen | Nitrogen | There is less methane, but it is stronger.
+Why do scientists use many climate models, not one? | To see where the results agree | To pick the one that people like most | Because none use data | To pick the scariest | Agreement gives more confidence.
+# s12_es_orbits
+o Put these planets in order from shortest year to longest. | Mercury | Earth | Jupiter | Neptune
+A planet is moved to twice its distance from the Sun. How does the pull of gravity change? | It is one fourth as strong | It is half as strong | It doubles | It stays the same | Force falls with the square of distance.
+What would happen if the Sun's gravity vanished? | Planets would fly off in straight lines | Planets would fall in | Planets would slowly fall into the Sun | Planets would spin faster | Nothing would bend their paths.
+Why are the inner planets rocky? | It was too hot there for ices to form | The Sun's light turned all their gas to rock | They have more moons | Gas is afraid of heat | Only rock and metal stayed solid near the Sun.
+Which best describes a comet? | Ice and dust with a tail near the Sun | Hot gas that glows with its own light | A moon of Jupiter | A rock in our air | The Sun's heat turns ice to gas.
+A planet is slowest in its orbit when it is… | farthest from the Sun | closest to the Sun | behind the Moon | full | Kepler's second law describes this.
+# s12_es_resources
+s Which step helps before, and which helps after? | Before a disaster: a building code; an evacuation plan; a warning siren | After a disaster: clearing roads; setting up shelters
+Farmers pump an aquifer faster than rain refills it. What happens? | Wells run dry and land may sink | The aquifer grows | The water turns salty at once everywhere | Rain increases | Water is taken out faster than it returns.
+What does a "100-year flood" mean? | A 1% chance of happening each year | It comes every 100 years exactly | It lasts 100 years | It is 100 feet deep | Two can happen a year apart.
+Which is a trade-off of nuclear power? | Low carbon, but waste must be stored safely | No waste, but much smoke | No waste, but it adds the most carbon of all | It works only at night | Every energy source has costs.
+Why can earthquakes not be predicted to the day? | Stress underground cannot be measured well enough | Earthquakes only happen when no one is watching | They are random magic | They never happen in the same place | Scientists can give chances, not dates.
+What does recycling aluminum save the most of? | Energy | Rain | Air | Salt | It uses about 95% less energy than making new metal.
+# o12_basics
+s What happens to the price? | Goes up: more buyers want it; a frost kills the crop | Goes down: a new way to make it cheaply; the item goes out of style
+The price of coffee jumps. What happens to the demand for tea, a substitute? | It rises | It falls | It stops | It does not change | Some coffee drinkers switch.
+Hot dogs and buns are used together. What are they? | Complements | Substitutes | Exports | Taxes | When one costs more, people buy less of both.
+A price floor is set above the market price. What happens? | A surplus | A shortage | Nothing | The good disappears | Sellers offer more than people buy.
+You have a free ticket worth $20 or can work and earn $50. What is the opportunity cost of using the ticket? | $50 | $0 | $20 | $70 | It is the value of what you give up.
+Gas prices rise, but people buy almost the same amount. Demand is… | inelastic | elastic | zero | a surplus | People still need to get to work.
+# o12_macro
+s Which kind of policy is it? | Fiscal, by Congress and the President: cutting taxes; building roads | Monetary, by the Fed: changing interest rates; buying bonds
+Prices rise 5% and your pay rises 2%. What happened to your buying power? | It fell | It rose | It doubled | It stayed the same | Your money buys less.
+What does the CPI measure? | Price changes in goods people buy | Company profits | The number of jobs | The number of goods sold overseas | CPI means Consumer Price Index.
+A factory worker is replaced by a robot. What kind of unemployment is it? | structural | seasonal | frictional | zero | The skills needed have changed.
+Which counts in U.S. GDP? | A new car built in Ohio | A used couch | A gift of cash | A car built in Japan | GDP counts new goods made here.
+What is the national debt? | All the money the government owes | One year of overspending | Money owed by banks | All the money people owe on their cars | One year's gap is the deficit.
+# o12_money
+o Put these in a smart order. | List your income | List your needs | Set money aside to save | Decide what is left for wants
+You earn $600 gross and $120 is taken out. What is your net pay? | $480 | $720 | $600 | $120 | 600 − 120 = 480.
+You owe $1,000 at 24% a year. About how much interest builds in one month? | $20 | $240 | $2 | $24 | 24% ÷ 12 = 2%, and 2% of 1,000 is 20.
+What does insurance do? | Shares the risk of a large loss | Keeps you from ever having a loss | Stops accidents | Pays your taxes | You pay a little to avoid a huge cost.
+Someone calls and says to pay a bill with gift cards. What is it? | A scam | A bank rule | A tax form | A good deal | Real agencies never ask for gift cards.
+Which helps savings grow most over 40 years? | Starting early | Waiting for a big raise | Checking it daily | Keeping it in a drawer | Interest has more time to build.
+# o12_trade
+s Who is helped by a tariff on foreign shoes, and who is hurt? | Often helped: shoe makers at home | Often hurt: shoppers; stores that sell foreign shoes
+The dollar gets stronger. What happens to foreign goods for Americans? | They cost less | They cost more | They are banned | No change | Each dollar buys more foreign money.
+What is a quota? | A limit on how much can be imported | A tax on imports | A free trade deal | A tax that is added to each imported good | A tariff is a tax.
+Country A gives up 2 cars per ton of rice. Country B gives up 5. Who should grow rice? | Country A | Country B | Both the same | Neither | A gives up less.
+What is outsourcing? | Hiring people elsewhere to do work | Selling at a loss | Closing a border | Moving workers into a bigger office | Firms may do it to cut costs.
+What is an embargo? | A ban on trade with a country | A loan from one country to another | A lower tax | A trade fair | It is used to put pressure on a government.
+# o12_business
+m Match the business to the fact. | sole proprietorship == one owner, who takes all the risk | partnership == two or more owners | corporation == owners hold stock | franchise == pays to use a known brand
+A bakery's rent is $1,000 whether it bakes or not. What kind of cost is it? | fixed | variable | sunk by law | free | Flour is a variable cost.
+You sell cups for $5 that cost $3 to make. Fixed costs are $200. How many must you sell to break even? | 100 | 40 | 67 | 200 | $200 ÷ $2 = 100.
+What is collective bargaining? | Workers as a group agree on pay and rules with the boss | One worker asking the boss for more pay without anyone else | A type of loan | A stock trade | Unions do this.
+What does a company sell when it issues a bond? | A promise to pay back a loan with interest | A share of ownership | A product | A share of ownership that pays out each year | A stock is a share of ownership.
+Why do workers with more training often earn more? | Their skills are worth more to employers | They work fewer days by law | They are the only ones allowed to get raises | They are always older | Training builds human capital.
+# e12_lit
+m Match the term to its meaning. | satire == uses humor to criticize | soliloquy == speech alone on stage | foil == a contrasting character | catharsis == release of strong feeling
+A child tells a story and does not understand what the adults are doing. What is he? | a naive narrator | an all-knowing narrator | a villain | a chorus | The reader knows more than he does.
+What is an allegory? | A story in which people and things stand for bigger ideas | A story told in letters | A true account | A story that is told only through letters and diary pages | Animal Farm is one example.
+A novel is told by "she," and we know only her thoughts. What point of view is it? | third person limited | first person | second person | third person omniscient | We see inside one mind only.
+What does juxtaposition do? | Puts two things side by side to show contrast | Gives human actions to an object or an animal | Repeats a sound | Hides a clue | A feast beside a hungry child is one example.
+A critic asks how a novel treats rich and poor. Which lens is it? | class or Marxist | feminist | archetypal | historical weather | It looks at money and power.
+# e12_research
+s Is it a primary or secondary source? | Primary: a diary; raw survey data; a 1920 photo | Secondary: a biography; a review of studies; a textbook
+Which question is best for a 5-page paper? | How did the 1927 flood change life in Greenville, Mississippi? | What are all of the floods that have ever happened in the world? | Are floods bad? | What happened in history? | It is narrow and can be researched.
+What is an annotated bibliography? | A source list with notes about each source | A list of definitions | A list of every word that is hard to spell | An outline | The notes tell what each one adds.
+A study was paid for by the company that sells the product. What should you do? | Use care and look for independent studies | Trust it, since the company knows it best | Ignore all studies | Hide that fact | Money can lead to bias.
+A fact appears on ten websites that all copy one page. How many sources is that? | one | ten | five | none | They all trace back to the same place.
+What does it mean if a finding was replicated? | Others repeated the study and got the same result | It was copied without credit | The authors printed the same study two different times | It was printed twice | It gives us more trust.
+# e12_essay
+o Put the parts of a strong body paragraph in order. | Topic sentence | Evidence | Explanation of the evidence | Link back to the thesis
+Which is the strongest thesis? | Later start times would improve teens' health and grades. | This essay is about school. | In this essay I will tell you some things about our school. | Many students go to school. | It takes a side and gives reasons.
+Where does a counterclaim work best? | Before your reply to it | In the title | After the Works Cited | Nowhere in an essay | Name the other side, then answer it.
+Which transition shows a result? | therefore | similarly | for example | meanwhile | Therefore means as a result.
+A paragraph has three quotes and none of your own words. What is missing? | Analysis | More quotes | A title | A joke | Explain what the quotes prove.
+Which conclusion is strongest? | One that shows why the idea matters | One that adds a new topic | One that says sorry | One that copies the introduction | Leave readers with the larger meaning.
+# e12_formal
+s Is it right for a work email? | Right: Thank you for your time.; Please find my résumé attached. | Not right: hey whats up; lol ok thx
+Which sentence is best in a cover letter? | I led a team of five and cut wait times by half. | I am the best ever. | I am a hard worker, and I really hope you will pick me. | I guess I could do this job. | It gives proof.
+How should you ask a teacher for a recommendation letter? | Ask politely and give at least two weeks | Tell them the letter is due by tomorrow | Send only a form with no note | Tell them they have to | Give them time and helpful facts.
+Which résumé bullet is strongest? | Raised $1,200 for the band trip | Was in the band | Did stuff for the trip | Was one of the people on the trip | Use a strong verb and a number.
+What should you do before you send an important email? | Reread it and check names and files | Send it twice | Send it fast so that you seem eager | Write it in all capitals | Small mistakes can hurt your message.
+After an interview, what is a good step? | Send a short thank-you note the same day | Call every hour | Post about it online | Call them every hour until they answer | It shows respect and interest.

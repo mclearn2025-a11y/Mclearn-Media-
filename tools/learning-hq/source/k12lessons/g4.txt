@@ -1,0 +1,136 @@
+# e4_roots
+T Long words are often built from small parts that have traveled a long way. Many come from Greek and Latin, two very old languages. If you know one root, you hold the key to a whole family of words.
+T Look for the root first. Then look at what is added to the front or the back. Put the meanings together and check that your guess makes sense in the sentence.
+V root = the main part of a word that carries its meaning | prefix = a part added to the front | suffix = a part added to the end
+X What does "transport" mean in "Trains transport coal"? > Find the root: port means carry. > Find the front part: trans- means across. > Put them together: carry across. > Transport means to carry from one place to another.
+X Which word means "a written record of someone's life"? > Bio means life. > Graph means write. > A biography is writing about a life.
+M Seeing a root where there is none, like port in "sport." > Check that the meaning fits. Sport has nothing to do with carrying.
+W Make a root tree. Write one root on the trunk, such as tele, port or graph. Add five words that use it on the branches. Write what each one means.
+# e4_figur
+T Writers compare things to help you see and feel them. A simile uses like or as. A metaphor does not. It says one thing is another thing.
+T Do not take the words as plain fact. Ask what the two things share. That shared idea is what the writer wants you to notice.
+V simile = a comparison that uses like or as | metaphor = a comparison that says one thing is another | literal = meaning exactly what it says
+X "The classroom was a beehive." What does this mean? > There is no like or as, so it is a metaphor. > Bees in a hive are busy and noisy. > The classroom was busy and noisy.
+X "Her voice was as smooth as honey." What is being compared? > As tells you it is a simile. > A voice is compared to honey. > Honey is smooth and sweet, so her voice was pleasant.
+M Calling every sentence with "like" a simile. > "I like pizza" compares nothing. Look for two things being compared.
+W Write about a storm in four sentences. Use one simile and one metaphor. Underline each and tell a grown-up what it means.
+# e4_comma
+T A comma tells a reader to pause. It keeps words from running together. One small mark can change what a sentence means.
+T Use a comma between things in a list, after opening words, before and, but or so when they join two full sentences, and around the name of a person you are talking to. Use one to set off a speaker's exact words.
+V series = a list of three or more things | compound sentence = two full sentences joined together | quotation = the exact words someone said
+X Fix this: "After dinner we played cards." > "After dinner" comes before the main sentence. > Pause after it. > After dinner, we played cards.
+X Fix this: "Let's eat Grandma!" > You are talking to Grandma. > Set off her name. > Let's eat, Grandma!
+M Putting a comma every time you take a breath. > Use a rule, not a breath. Ask which job the comma is doing.
+W Write a letter to a friend about your week. Use a comma in a list, after an opening phrase and in the greeting. Circle each one.
+# e4_relpron
+T A relative pronoun joins extra facts to a noun. It lets you turn two short sentences into one smooth one.
+T Choose it by what it describes. Use who for people, which or that for things, whose to show belonging, where for places and when for times.
+V noun = a word for a person, place or thing | relative pronoun = who, whose, which or that, joining a fact to a noun | clause = a group of words with a subject and a verb
+X Join these: "The dog is brown. The dog bit my shoe." > Both sentences are about the dog. > A dog can take that. > The dog that bit my shoe is brown.
+X Fill in the blank: "The girl ___ coat is red is my sister." > The coat belongs to the girl. > Use the word that shows belonging. > The girl whose coat is red is my sister.
+M Writing "who's" for "whose." > Who's means who is. Whose shows belonging.
+W Write five pairs of short sentences about your home. Join each pair with who, which, that, whose, where or when.
+# e4_theme
+T A topic is what a story is about, such as friendship. A theme is what the story says about it, such as "Good friends tell each other the truth." A theme is a full sentence, and it can fit more than one story.
+T To find it, watch the main character. What does the person want? What goes wrong? What does the person learn by the end? That lesson is often the theme.
+V theme = the message about life in a story | topic = what a story is about, in a word or two | character = a person or animal in a story
+X Ben hides a broken lamp and feels sick for days. He tells his dad and feels better. What is the theme? > What did Ben do wrong? He hid the truth. > What changed? He told and felt better. > Theme: Telling the truth brings relief.
+X Is "honesty" a theme? > It is one word, not a message. > It tells only what the story is about. > It is a topic. A theme would be "Honesty takes courage."
+M Retelling what happened. > A theme does not use names from the story. Ask what anyone could learn from it.
+W Read a story or watch a short show. Write its topic in one word and its theme in one sentence. Give two details that prove it.
+# e4_read
+T Good readers do more than find facts. They explain how they know. That means going back to the text and pointing to the words that prove an answer.
+T Use three steps: answer, prove, explain. Say your answer. Copy or retell the part that proves it. Then tell how that part supports what you said.
+V evidence = words or facts from the text that prove an idea | main idea = what a text is mostly about | explain = make clear how or why
+X The text says, "Ants leave a trail of scent that other ants follow." How do ants find food others have found? > Answer: They follow a smell. > Prove: The text says ants leave a trail of scent. > Explain: Other ants can smell the trail, so it leads them to the food.
+X What is the main idea if every paragraph tells how trees help a city? > Look for what the details share. > Each one is a way trees help. > Main idea: Trees help a city in many ways.
+M Answering from what you already know. > The question asks about this text. Find the line that proves it.
+W Read one page of a true book. Write its main idea and two details. For each detail, explain how it supports the main idea.
+# s4_energy
+T Energy makes things move, glow, heat up or make sound. You cannot make it from nothing, and it does not vanish. It moves from place to place and changes form.
+T When a rolling ball hits a still one, energy moves between them. In a circuit, electric current carries energy from a battery to a bulb. The bulb changes it to light and heat. The path must be a full loop, or the current stops.
+V energy = what makes things move, heat up, light up or make sound | circuit = a full loop that electric current follows | conductor = material that lets electricity pass easily | insulator = material that does not
+X A phone gets warm while you play a video. Where did the heat come from? > Energy was stored in the battery. > It changed to light, sound and heat. > The heat came from the battery's energy.
+X A bulb will not light. The battery is new. What should you check first? > Current needs a full loop. > Look for a gap, such as a loose wire or an open switch. > Close the gap, and the bulb can light.
+M Saying energy gets "used up." > It changes form. Much of it ends as heat that spreads out.
+W Walk through your home with a grown-up. List six things that change energy. For each, write what goes in and what comes out, such as "toaster: electricity to heat."
+# s4_waves
+T A wave is a pattern of motion that carries energy from one place to another. Waves in water move across the surface, but the water mostly goes up and down.
+T Two measurements describe a wave. Amplitude is how tall it is. Wavelength is the distance from one crest to the next. Louder sounds have bigger amplitude. Higher sounds have shorter wavelengths.
+V crest = the top of a wave | trough = the bottom of a wave | amplitude = how far a wave rises from its rest line | wavelength = the distance from crest to crest
+X Waves rock a boat harder than they did before. What changed? > The boat rises and falls farther. > That is how tall the waves are. > The amplitude grew, so the waves carry more energy.
+X A picture shows crests 2 meters apart. What is the wavelength? > Wavelength runs from crest to crest. > The distance is given. > It is 2 meters.
+M Thinking the water travels along with the wave. > A leaf on a pond bobs but stays near its spot. The energy is what moves on.
+W Tie a rope to a door handle. Make slow waves, then fast ones. Draw both. Label a crest, a trough, the amplitude and the wavelength.
+# s4_body
+T Living things have parts that do jobs. Some parts are outside, such as claws, thorns and shells. Some are inside, such as hearts, lungs and roots' tiny tubes. Each helps the living thing grow, stay safe, sense or have young.
+T Parts also work as a system. Your eye takes in light. Nerves carry the message. Your brain decides what it means, and your muscles act.
+V structure = a part of a living thing | function = the job a part does | system = parts that work together | sense = to take in information
+X A cactus has a thick, waxy skin. What is its function? > Where does it live? In a dry place. > What does a desert plant need to keep? Water. > The waxy skin keeps water inside.
+X A ball flies at you and you duck. Put the parts in order. > Your eyes see the ball. > Nerves send the message to your brain. > Your brain tells your muscles to move.
+M Saying "it has wings so it can fly" and stopping there. > Tell how: wings push against air and lift the bird.
+W Pick an animal near your home. Draw it. Label three outside parts and two inside parts. Write the job of each.
+# s4_rocks
+T Mud and sand settle in flat layers. Over a very long time, the layers press into rock. New layers form on top, so in most places the oldest rock is at the bottom.
+T Sometimes a living thing is buried before it rots. Its shape can turn to stone. These fossils show what lived there and what the land was like. Sea shells on a hill mean the hill was once under water.
+V fossil = the remains or trace of a living thing from long ago | sedimentary rock = rock made from layers pressed together | layer = one sheet of rock in a stack
+X Layer A is on the bottom and has fish fossils. Layer C is on top and has tree fossils. How did the place change? > The bottom is oldest, so start there. > Fish lived there first, so it was water. > Later, trees grew. The place went from water to land.
+X Two fossils are found. One is in the third layer and one is in the sixth layer down. Which is older? > Deeper layers formed first. > The sixth is deeper. > The one in the sixth layer is older.
+M Thinking fossils are only dinosaur bones. > Footprints, leaves, shells and even burrows can be fossils.
+W Make a layer model in a clear cup with sand, soil and gravel. Hide a shell or a leaf in one layer. Ask someone to explain which layer is oldest.
+# s4_erosion
+T Land looks still, but it is always changing. First, weathering breaks rock into bits. Water, ice, wind and roots can all do it. Next, erosion carries the bits away. Last, deposition drops them in a new place.
+T These changes can be slow, like a river cutting a canyon. They can also be fast, like a mudslide after hard rain. Plants slow erosion because their roots hold soil.
+V weathering = breaking rock into smaller pieces | erosion = carrying pieces of rock and soil away | deposition = dropping them in a new place | sediment = bits of rock, sand and soil
+X A road has small cracks. After a freezing winter, they are wide. What happened? > Water got into the cracks. > Water takes up more space when it freezes. > The ice pushed the cracks wider. This is weathering.
+X A river is brown after a storm. Later, mud covers a field downstream. Name each step. > The brown water is carrying soil: erosion. > The river slows on the field. > The mud drops: deposition.
+M Mixing up weathering and erosion. > Weathering breaks it. Erosion takes it.
+W Build two small hills of soil in a pan. Cover one with leaves or grass. Pour the same amount of water on each. Write what happened and why.
+# s4_resources
+T People use energy to heat homes, run cars and light rooms. That energy comes from natural resources. Some, such as wind and sunlight, will not run out. We call them renewable. Others, such as coal, oil and gas, took millions of years to form. We can use them up.
+T Every source has good points and problems. Coal works day and night but makes air pollution. Solar panels make no smoke but need sunlight. People choose by weighing both sides.
+V natural resource = something useful that comes from Earth | renewable = will not run out as we use it | fossil fuel = coal, oil or gas made from living things of long ago | pollution = harmful material in air, water or land
+X A town is windy most days. Should it think about wind power? > What does wind power need? Steady wind. > Does the town have it? Yes. > It is a good fit, but the town needs a plan for calm days.
+X Is wood renewable? > New trees can grow. > But that takes many years. > It is renewable if people plant as fast as they cut.
+M Thinking renewable means perfect. > Dams can block fish, and turbines need space. Every choice has a cost.
+W Keep an energy list for one day. Write each time your family uses electricity or gas. Pick three ways to use less, and try one for a week.
+# o4_state
+T Your state has its own government. A governor leads it. A legislature makes its laws, and courts decide what those laws mean. It runs state roads, parks and driver's licenses, and it sets rules for schools.
+T The national government does other jobs, such as printing money and running the army. Some jobs are shared, such as collecting taxes. Splitting power this way is called federalism.
+V governor = the leader of a state | legislature = the group that makes laws | capital = the city where government meets | federalism = power shared by nation and states
+X Who should you write to about a broken state highway? > Who takes care of state roads? The state. > Who leads the state or speaks for your area? The governor or your state lawmaker. > Write to your state lawmaker or the state road office.
+X Can Mississippi print its own money? > Who has that job? The national government. > States may not do it. > No, only the national government can.
+M Mixing up capital and capitol. > The capital is the city. The capitol is the building.
+W Make a fact page for your state. Include its capital, governor, two neighbors, one river, one crop and one law you think helps people.
+# o4_explore
+T In the late 1400s, European rulers paid for voyages to find a sea path to Asia's spices and silk. In 1492, Columbus reached islands in the Caribbean. Millions of people already lived in the Americas, in hundreds of nations.
+T What came next changed the world. Horses, wheat and metal tools came west. Corn and potatoes went east. But the newcomers also took land and made people work by force. Diseases such as smallpox killed huge numbers of Native people.
+V voyage = a long trip by ship | trade route = a path used to buy and sell goods | Columbian Exchange = plants, animals, people and diseases crossing the ocean | colony = land ruled by a country far away
+X Why did Spain pay for Columbus's trip? > What did rulers want? Wealth from trade. > What did Columbus promise? A short sea path to Asia. > Spain hoped to grow rich.
+X Was the Columbian Exchange good or bad? > Good for some: new foods fed many people. > Terrible for others: disease, lost land and slavery. > It was both, and it depends on whose story you tell.
+M Saying Columbus "discovered" an empty land. > Many nations already lived there. He was new to them.
+W Look in your kitchen. List ten foods. Find out which came first from the Americas and which came from Europe, Asia or Africa. Show it on a simple map.
+# o4_colonies
+T By 1733, Britain had thirteen colonies along the Atlantic coast. The land shaped how people lived. New England had thin soil and good harbors, so people fished, traded and built ships. The Middle Colonies had rich soil and grew wheat. The Southern Colonies had a long growing season for tobacco, rice and indigo.
+T People came for many reasons: to worship freely, to own land or to pay off a debt. Others had no choice. Enslaved Africans were brought by force, sold and made to work with no pay. Native nations were pushed off their land.
+V colonist = a person who lives in a colony | harbor = a safe place for ships | plantation = a large farm that grew crops to sell | enslaved = forced to work with no pay or freedom
+X Why did New England have many ship builders? > What did the land offer? Forests and harbors. > What was hard? Farming in rocky soil. > People used the wood and the sea to earn a living.
+X Who had the least freedom on a rice farm? > The owner could choose. > A paid worker could leave. > The enslaved people could not leave, were not paid and could be sold.
+M Saying everyone came to be free. > Many came by force. Say who you mean.
+W Pretend you run a shop in one region. Make a sign that shows four things you sell. Write why each makes sense for that region.
+# o4_revolution
+T After a costly war with France, Britain taxed its American colonies on paper, tea and more. Colonists had no vote in Parliament, so they said the taxes were unfair. They refused to buy British goods. In 1773, some dumped tea into Boston Harbor. Britain closed the port.
+T Fighting began in 1775. In 1776, the Declaration of Independence told the world why the colonies were leaving. The war was long and hard. With help from France, the Americans won at Yorktown in 1781. A treaty ended the war in 1783.
+V tax = money people must pay a government | Parliament = the group that makes laws in Britain | boycott = to refuse to buy something as a protest | independence = freedom from another country's rule
+X Why did colonists say "no taxation without representation"? > Who made the tax? Parliament. > Did colonists have a vote there? No. > They thought it was unfair to be taxed with no voice.
+X Put these in order: Yorktown, Boston Tea Party, Declaration. > The tea was dumped in 1773. > The Declaration came in 1776. > Yorktown was in 1781. That is the order.
+M Thinking the war ended on July 4, 1776. > That was the Declaration. Fighting went on for years.
+W Make a timeline with six events from 1763 to 1783. Draw a small picture for each and write one sentence about why it mattered.
+# o4_resources
+T People use what their land gives them. Mississippi has rich soil, rivers, forests and a coast, so it has farms, catfish ponds, timber and ports. A state does the work it can do well and trades for the rest.
+T This is called specialization. When each place makes what it is good at, there is more to share. Trade links states together. It also means trouble in one place, such as a flood, can raise prices in another.
+V economy = how people make, buy and sell things | specialize = to focus on what you do best | tourism = earning money from visitors | manufacture = to make goods in a factory
+X Why does Florida sell oranges and buy apples? > Oranges need warm weather, and Florida has it. > Most apples need cold winters. > Each place grows what suits it, and they trade.
+X A storm damages Gulf shrimp boats. What may happen to the price of shrimp? > There are fewer shrimp to sell. > People still want them. > The price will likely go up.
+M Thinking resources are only things like gold. > Workers, rivers and good weather are resources too.
+W Find five things at home and read where each was made or grown. Mark the places on a map. Write why one of them may have come from there.

@@ -1,0 +1,128 @@
+# e5_context
+T When you meet a new word, the words around it often help. They are called context clues. Look in the same sentence, then in the one before and the one after.
+T A clue may give the meaning, an example, a word that means the same or a word that means the opposite. Words like but and unlike point to an opposite.
+V context = the words around a word | synonym = a word that means about the same | antonym = a word that means the opposite
+X "The arid land got only two inches of rain all year." What does arid mean? > Look for a clue: only two inches of rain. > Land with so little rain is very dry. > Put dry in the sentence. It makes sense. > Arid means very dry.
+X "Unlike her timid brother, Mia spoke up right away." What does timid mean? > Unlike tells you he is the opposite of Mia. > Mia spoke up right away, so she is bold. > Timid means shy or easily scared.
+M Picking a meaning because the word looks like one you know. > Put your meaning back in the sentence and see if it still makes sense.
+W Find three new words in a book. For each one, write the sentence, the clue that helped and what you think it means. Then check a dictionary.
+# e5_idiom
+T An idiom is a group of words with a special meaning. The words do not mean just what they say. "Break the ice" has nothing to do with ice. It means to help people relax when they first meet.
+T A proverb is a short, old saying that gives advice, such as "Look before you leap." To find the meaning, look at what is happening in the story when someone says it.
+V idiom = words that mean something different from what they say | proverb = a short saying that gives advice | literal = meaning exactly what the words say
+X "The test was a piece of cake," said Leo with a smile. What does he mean? > Could a test really be cake? No. > Leo is smiling, so it went well. > A piece of cake means very easy.
+X Dad said, "Don't count your chickens before they hatch." What is his advice? > Eggs might not all hatch. > So do not count on them too soon. > He means, do not plan on something until it really happens.
+M Taking an idiom word for word. > Ask, "Could that really happen here?" If not, look at the story for the real meaning.
+W Ask two grown-ups for an old saying they know. Write each one, draw what the words say and then write what it really means.
+# e5_conj
+T A conjunction joins words or ideas. And adds. But shows a difference. Or gives a choice. So shows a result. Because gives a reason.
+T Some work in pairs: either and or, neither and nor, both and and. An interjection shows feeling, such as "Wow!" or "Oh." Use an exclamation point for a strong feeling and a comma for a mild one.
+V conjunction = a word that joins words or ideas | interjection = a word that shows feeling | pair = two words that work together, such as either and or
+X Join these: "I was tired. I finished my work." > The second idea is a surprise, since tired people often stop. > Use but to show the difference. > I was tired, but I finished my work.
+X Fill in the blank: "Neither Sam ___ Ana was late." > Neither needs its partner. > The partner of neither is nor. > Neither Sam nor Ana was late.
+M Writing "neither ... or." > Keep the pairs together: either with or, neither with nor.
+W Write six sentences about your day. Use and, but, or, so, because and one pair. Circle each joining word. Add one interjection.
+# e5_tense
+T Perfect tenses show when one thing happened compared with another. They use a form of have plus a past form of the verb.
+T Use has or have for something that began before now and still matters: "I have finished." Use had for what came first in the past: "She had eaten before we came." Use will have for what will be done by a later time: "By Friday I will have read it."
+V tense = the form of a verb that shows time | helping verb = a verb that helps the main verb, such as have or had | past participle = the verb form used with have, such as eaten or gone
+X Which is right: "By noon, we ___ ten miles"? It is morning now. > Noon is still ahead. > It will be done by that time. > Use will have. > By noon, we will have walked ten miles.
+X "The bus ___ before I got there." > Two things happened in the past. > The bus left first. > Use had. > The bus had left before I got there.
+M Writing "I have went" or "she had ate." > Use the form that goes with have: I have gone, she had eaten.
+W Make a time line of your day with five things. Write three sentences about it, one with have, one with had and one with will have.
+# e5_pov
+T Point of view is who tells the story. In first person, someone in the story tells it and says I or we. In third person, someone outside tells it and says he, she or they.
+T The teller changes what you know. A person in the story shares only what that person sees, thinks and feels. Ask, "How would this sound if someone else told it?"
+V point of view = who tells the story | narrator = the one telling the story | first person = told by someone in the story who says I
+X "I hid the broken vase before Mom walked in." Who is telling it? > Look for the words I, me or we. > The teller says I. > It is first person. We know the teller's secret, but Mom does not.
+X A dog and a cat both tell about bath day. Why are the stories different? > The dog likes water. > The cat hates it. > Each teller shares its own feelings, so the same day sounds different.
+M Calling a story first person because a character says "I" inside quotation marks. > Look at the words outside the quotation marks. They belong to the narrator.
+W Think of a time you and someone else did not agree. Write five sentences as yourself. Then write five about the same thing as the other person.
+# e5_read
+T A summary tells the main ideas in a few of your own words. Leave out small details and what you think about it. Ask, "What would someone need to know if they never read this?"
+T To compare two texts, find what both say. Then find what only one says. Two authors may write about the same event and choose different facts.
+V main idea = what the text is mostly about | key detail = a fact that supports the main idea | compare = to tell how things are alike and different
+X A page says bees spread pollen, help grow food and are in danger from poisons. Sum it up. > Find what the facts share: bees are important and in trouble. > Use your own words. > Bees help our food grow, but poisons are hurting them.
+X Text A tells how a dam gives power. Text B tells how it hurt fish. How do they compare? > Both are about the same dam. > A tells what is good about it. > B tells what is bad about it. > They share a topic but make different points.
+M Copying sentences from the text. > Close the book, say it out loud, then write what you said.
+W Read two short articles about the same topic. Draw two circles that overlap. Write what both say in the middle. Then write a three-sentence summary of one of them.
+# s5_matter
+T Matter is anything that takes up space and has mass. It is made of tiny particles, far too small to see. Air is matter too, even though it looks like nothing is there.
+T We know the particles are there because of what they do. Air fills a balloon. Sugar stirred in water seems to vanish, but the water tastes sweet. The pieces spread out. They did not go away.
+V matter = anything that takes up space and has mass | particle = a tiny piece of matter | dissolve = to break into pieces too small to see and spread through a liquid
+X You push an upside-down cup straight down into water. A dry paper towel is stuffed in the bottom. It stays dry. Why? > The cup was not empty. > Air was inside and took up space. > The air kept the water out.
+X Salt is stirred into water until it is gone from sight. How can you tell it is still there, without tasting? > Let the water dry up. > Look at what is left. > White salt is left in the dish, so it was there all along.
+M Saying air is nothing. > Blow up a balloon. The air takes up space and adds a tiny bit of mass.
+W With a grown-up, stir a spoon of salt into a little warm water. Leave it in a flat dish for a few days. Draw it each day. Write what you think happened to the salt and the water.
+# s5_mass
+T Mass is how much matter something has. When you heat, cool or mix things, the total mass stays the same, as long as nothing gets in or out.
+T Ice that melts in a closed jar has the same mass as water. When two things mix and make a gas, the gas has mass too. If it floats away, the scale goes down, but the mass is still out in the air.
+V mass = how much matter is in something | conserved = kept the same in total | closed system = a place where nothing gets in or out
+X You mix 100 grams of water and 10 grams of salt. What is the mass? > Nothing left the cup. > Add: 100 + 10. > The mass is 110 grams.
+X Vinegar and baking soda weigh 60 grams before you mix them in an open cup. After, the cup weighs 58 grams. Where did 2 grams go? > Bubbles formed, so a gas was made. > The cup was open, so gas got out. > The missing 2 grams are gas in the air.
+M Saying melted ice weighs less. > The pieces moved around, but none were lost. The mass is the same.
+W Put a few ice cubes in a jar with a tight lid. Weigh it if you have a kitchen scale. Weigh it again after the ice melts. Write what you found and why.
+# s5_food
+T Nearly all food energy starts with the sun. Plants use sunlight, air and water to make food. Animals get that energy when they eat plants or eat other animals.
+T A food web shows many paths of who eats what. The arrow points to the one that gets the energy. Decomposers, such as mushrooms and bacteria, break down dead things and put matter back into the soil for plants.
+V producer = a living thing that makes its own food, such as a plant | consumer = a living thing that eats others | decomposer = a living thing that breaks down dead matter
+X Put these in order: hawk, grass, mouse. > Grass makes food from sunlight, so it is first. > The mouse eats grass. > The hawk eats the mouse. > Grass, then mouse, then hawk.
+X What might happen if all the frogs in a pond died? > Frogs eat insects, so there may be more insects. > Herons eat frogs, so they have less food. > One change can spread through the web.
+M Drawing the arrow toward what is eaten. > The arrow shows where the energy goes. It points to the eater.
+W List what you ate for one meal. Trace each food back to a plant and then to the sun. Draw it with arrows.
+# s5_sky
+T The sun is a star. It looks much bigger and brighter than other stars because it is much closer. Some far stars are larger than the sun.
+T Earth spins once a day. That makes the sun seem to move across the sky and makes shadows change. Shadows are long in the morning, short near the middle of the day and long again later. Earth also goes around the sun once a year, so we see different stars in different seasons.
+V rotate = to spin | orbit = to travel around something | shadow = a dark shape made when something blocks light
+X A pole's shadow is 6 feet at 9 a.m. and 2 feet at noon. What might it be at 3 p.m.? > The sun is high near noon, so the shadow is short. > After noon the sun gets lower. > The shadow gets long again, so it will be more than 2 feet.
+X Why does the sun look so much brighter than other stars? > Is it the biggest star? No. > It is the closest star to Earth. > Close lights look brighter than far ones.
+M Saying the sun moves around Earth each day. > Earth spins. That makes the sun look like it is moving.
+W On a sunny day, stand a stick in the ground. Mark the end of its shadow every hour for four hours. Measure each one. Never look right at the sun. Write what changed.
+# s5_spheres
+T Earth has four big systems. The geosphere is rock and soil. The hydrosphere is water. The atmosphere is air. The biosphere is living things.
+T They work on each other all the time. Rain (water) falls from the air and wears down rock. Roots (life) hold soil in place. When you study a place, ask which systems are at work and what each one does to the others.
+V geosphere = Earth's rock, soil and land | hydrosphere = Earth's water and ice | atmosphere = the air around Earth | biosphere = all living things
+X A river carves a canyon. Which systems are at work? > The river is water: hydrosphere. > The canyon is rock: geosphere. > The water is changing the rock.
+X Trees are cut from a hill, and mud slides down in a storm. Explain it. > Trees are in the biosphere, and their roots held soil. > Rain came from the atmosphere. > With no roots, water moved the soil of the geosphere.
+M Thinking each system works alone. > Look for how one changes another. Nearly everything in nature involves two or more.
+W Look out a window for five minutes. List something from each of the four systems. Write two sentences about how one is changing another.
+# o5_constitution
+T The Constitution is the plan for the United States government. It was written in 1787. It splits power among three branches so that no one person or group gets too much.
+T Congress makes laws. The president carries them out. The courts decide what laws mean. Each branch can check the others. The first ten amendments, the Bill of Rights, protect freedoms such as speech and religion.
+V branch = one of the three parts of the government | amendment = a change or addition to the Constitution | veto = when the president says no to a bill
+X The president vetoes a bill. Is it dead? > Congress can vote again. > If two-thirds of each house says yes, it becomes law. > So the veto is a check, but not the end.
+X Why are there three branches? > The writers had lived under a king. > They did not want one person to have all the power. > They split the power and let each part check the others.
+M Saying the president makes the laws. > Congress makes laws. The president signs them or vetoes them.
+W Make up rules for a club. Say who makes the rules, who carries them out and who settles fights. Add two rights that every member has. Explain how your plan keeps one person from taking over.
+# o5_west
+T In the 1800s the United States grew from the Mississippi River to the Pacific. The Louisiana Purchase of 1803 about doubled its size. Settlers went west for land, gold and a new start on trails such as the Oregon Trail.
+T Native nations already lived there. Many were pushed from their homes by force and by broken treaties. On the Trail of Tears, thousands of Cherokee people and others died. To understand this time, look at what it meant for each group.
+V expansion = growing larger | territory = land that belongs to a country but is not yet a state | treaty = an agreement between nations
+X Why did so many people rush to California in 1849? > Gold was found in 1848. > News spread. > People hoped to get rich. > This is called the Gold Rush.
+X A settler called the land empty. What is wrong with that? > Who lived there? Native nations did. > They had towns, farms and hunting grounds. > The land was not empty. The writer left people out.
+M Telling the story from only one side. > Ask who gained, who lost and whose voice is missing.
+W Write two short diary entries about the same day in the 1840s. One is by a child on a wagon train. One is by a Native child who sees the wagons come. Use facts you learned.
+# o5_civilwar
+T The Civil War was fought from 1861 to 1865 between the North (the Union) and the South (the Confederacy). Slavery was the main cause. Southern states left the Union because they wanted to keep it.
+T In 1863 President Lincoln issued the Emancipation Proclamation. It said that enslaved people in the rebelling states were free. About 180,000 Black soldiers fought for the Union army. After the war, the 13th Amendment ended slavery in the whole country.
+V secede = to leave a country or group | emancipation = being set free | Union = the United States, the side of the North in the war
+X Put these in order: the 13th Amendment, Southern states secede, the Emancipation Proclamation. > States seceded in 1860 and 1861. > The Proclamation was in 1863. > The 13th Amendment was in 1865.
+X Did the Emancipation Proclamation end slavery everywhere? > It covered only the states in rebellion. > Some Union states still had slavery. > No. The 13th Amendment ended it across the country.
+M Saying the war was only about "states' rights." > Ask, "The right to do what?" The states' own papers say they left to protect slavery.
+W Make a time line with five events from 1860 to 1865. Add a sentence to each one about why it mattered. Put a star by the one you think mattered most and say why.
+# o5_rights
+T A right is a freedom that the law protects, such as speaking your mind or having a fair trial. A responsibility is something you should do as part of a community. Some are required by law, such as paying taxes, obeying laws and serving on a jury.
+T Others are a choice, such as voting, helping neighbors and learning about issues. Rights have limits. Your freedom to speak does not let you put others in danger.
+V right = a freedom the law protects | responsibility = something you should do for others or the community | jury = a group of citizens who decide a court case
+X Is voting a right or a law you must follow? > Citizens 18 and older have the right to vote. > In the United States no one is punished for not voting. > It is a right, and many see it as a responsibility too.
+X A student says free speech lets her yell in the library. Is she right? > She has freedom of speech. > Others have a need to study, and the library has rules. > Rights have limits, so she must follow the rule.
+M Mixing up rights and responsibilities. > A right is what you may do or have. A responsibility is what you should do.
+W Make a chart with two columns. List five rights and a responsibility that goes with each, such as the right to an education and doing your own work.
+# o5_immig
+T Immigrants are people who move to a new country to live. People left home because of war, hunger, unfair treatment or too few jobs. These are called push reasons. Safety, work, land and family drew them. These are pull reasons.
+T From 1892 to 1954, about 12 million people came through Ellis Island in New York. Many Asian immigrants came through Angel Island in California, where some were held for weeks or more. Not all came by choice. Millions of Africans were brought by force and enslaved.
+V immigrant = a person who moves to a new country to live | push reason = something that makes people leave | pull reason = something that draws people to a place
+X In the 1840s a potato disease caused hunger in Ireland. Was that a push or a pull? > It happened in the place they left. > It made people go. > It was a push reason.
+X A family hears that there are factory jobs in Chicago. Push or pull? > It is about the new place. > It draws them in. > It is a pull reason.
+M Saying all people came to America for a better life. > Enslaved Africans were forced here, and Native people were already here.
+W Ask a family member or neighbor why someone they know moved from one place to another. Write the push reasons and the pull reasons. Share only what they say is all right to share.

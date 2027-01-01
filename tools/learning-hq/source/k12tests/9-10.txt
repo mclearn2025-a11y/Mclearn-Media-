@@ -1,0 +1,210 @@
+# s9_bio_cells
+s Does it need energy from the cell? | Needs energy: active transport; a pump moving ions uphill | No energy needed: osmosis; diffusion; oxygen crossing the membrane
+A red blood cell is put in pure water. What happens? | Water moves in and it swells | It loses water and shrinks | Nothing changes | It divides in two | Water moves toward the side with more dissolved material.
+Which cell would you expect to have the most mitochondria? | A heart muscle cell | A skin cell on the surface | A dead bark cell | A red blood cell | Heart muscle uses energy all the time.
+Which part would a cell need most to digest worn-out pieces? | Lysosome | Ribosome | Chloroplast | Cell wall | Lysosomes hold enzymes that break things down.
+Which statement fits both plant and bacteria cells? | Both have a cell membrane | Both have a nucleus | Both have chloroplasts | Both have mitochondria | Every cell has a membrane.
+Why are most cells small? | Materials can move in and out fast enough | Small cells have no DNA | Large cells are illegal in nature | Small cells need no food | A small cell has more surface for its volume.
+# s9_bio_dna
+o Put the path from gene to protein in order. | DNA in the nucleus | mRNA is copied from it | mRNA goes to a ribosome | Amino acids are joined | The protein folds
+An mRNA strand reads AUG. Which DNA template made it? | TAC | AUG | UAC | TUC | A pairs with T, U with A, and G with C.
+How many amino acids can 12 mRNA bases code for at most? | 4 | 3 | 12 | 36 | Three bases make one codon: 12 ÷ 3 = 4.
+Which part of DNA carries the code? | The order of the bases | The sugar | The number of twists | The phosphate | The sides are the same along the strand.
+Why does each new DNA molecule match the old one? | Each old strand is a pattern for a new one | The bases pair at random | Ribosomes check each cell | The bases join in any order they happen to meet | This is semiconservative replication.
+One base is changed, but the protein stays the same. How? | More than one codon can mean the same amino acid | Proteins are made from sugar, not from any code | Proteins ignore codons | The base changed back | The code has backups built in.
+# s9_bio_genetics
+s Is it mitosis or meiosis? | Mitosis: heals a cut; makes 2 matching cells | Meiosis: makes egg and sperm; makes 4 different cells
+Two parents are both Aa. What is the chance a child is aa? | 25% | 50% | 75% | 0% | One of the four boxes in the square is aa.
+A human egg has how many chromosomes? | 23 | 46 | 92 | 2 | Meiosis cuts the number in half.
+A man has a gene on his X chromosome. Who can get it from him? | His daughters only | His sons only | All of his children | None of them | Sons get his Y chromosome.
+Type A (genotype AO) and type B (genotype BO) parents have children. Which types are possible? | A, B, AB and O | A and B only | AB only | O only | Each parent can pass on O.
+Why do brothers and sisters differ even with the same parents? | Chromosomes are sorted at random | They get different numbers of genes | Mitosis mixes them up | DNA is made from food | Crossing over adds even more variety.
+# s9_bio_evo
+o Put the steps of natural selection in order. | Individuals differ | More are born than can survive | Those with helpful traits live to have young | The helpful trait becomes more common
+After a drought, only birds with thick beaks could crack the hard seeds. What will the next generation look like? | More thick beaks | More thin beaks | No beaks | The same as before | Survivors passed on their beaks.
+Which is a common mistake about evolution? | Animals change because they want to | Traits can be inherited | Populations change over time | Some traits help survival | Wanting does not change genes.
+What do vestigial parts, such as hip bones in whales, suggest? | Whales came from animals with legs | Whales will grow legs | Whales are fish | Bones form by chance each year | They are leftovers from ancestors.
+Two squirrel groups split by a canyon become two species. What caused it first? | Separation | A mutation in one day | Too much food | Learning new tricks | Isolation stops the groups from mixing genes.
+Peppered moths became darker when trees were black with soot. Why? | Birds ate the light moths more | Soot painted the moths | Moths chose to be dark | Dark moths ate the light ones | Light moths stood out on dark bark.
+# s9_bio_eco
+o Put these energy levels in order from most energy to least. | Grass | Grasshoppers | Shrews | Owls
+Plants store 50,000 kJ. About how much reaches the animals that eat the plant eaters? | 500 kJ | 5,000 kJ | 50 kJ | 45,000 kJ | 10% of 50,000 is 5,000, and 10% of that is 500.
+What happens after a volcano covers land with bare rock? | Primary succession | Secondary succession | Carrying capacity | Photosynthesis stops for good | Lichens come first and help make soil.
+A population grows fast, then levels off. What does the level part show? | Carrying capacity | Extinction | Migration | Mutation | Resources limit its size.
+Fertilizer runs into a bay. Why do fish die? | Rotting algae use up the oxygen | Fertilizer blocks the sun forever | Fish eat the fertilizer and grow too big | The water turns to salt | Bacteria use oxygen as they break down algae.
+Which removes carbon from the air and stores it for years? | A growing forest | A car engine | A forest fire | Rotting leaves | Trees build wood from carbon dioxide.
+# o9_tools
+m Match the term to its meaning. | latitude == lines north and south of the equator | longitude == lines east and west of the prime meridian | scale == map distance to real distance | projection == way to show a round Earth on flat paper
+A map says 1:100,000. What does 1 cm stand for? | 1 km | 10 km | 100 m | 100 km | 100,000 cm is 1 km.
+Which map would show where most people live? | A population density map | A road map | A weather map | A topographic map | It shades areas by people per unit of land.
+Contour lines that are close together show… | steep land | flat land | a lake | a road | Height changes quickly there.
+Which gives a relative location? | Two blocks past the school | 32° N, 90° W | 20 Oak Street | GPS point 45.2, 12.1 | It tells where something is compared with another place.
+Why might a city use GIS to plan a clinic? | To layer maps of people, roads and need | To see which clinic has the nicest doctors | To predict earthquakes | To choose paint | GIS combines many kinds of map data.
+# o9_population
+s Is it a push or a pull? | Push: war; no jobs; drought | Pull: good schools; safe streets; family nearby
+A country has a wide base on its population pyramid. What does it have? | Many children | Many old people | More men only | No births | The base shows the youngest ages.
+What do we call people who must flee their country for safety? | Refugees | Tourists | Commuters | Consumers | They cross a border to escape danger.
+Country A has 1,000,000 people on 5,000 square miles. What is its density? | 200 per square mile | 5,000 per square mile | 50 per square mile | 2,000 per square mile | 1,000,000 ÷ 5,000 = 200.
+What often happens as girls get more years of school? | Birth rates fall | Birth rates rise fast | Cities disappear | People live shorter lives | This pattern is seen in many countries.
+What was the Great Migration in U.S. history? | Black Americans moving from the South to the North and West | Farm families moving from Mexico to California to look for gold | Pilgrims sailing to Plymouth | Gold seekers going to Alaska | Millions left between about 1910 and 1970.
+# o9_regions
+s Which continent is it in? | Africa: Kenya; Nigeria | Asia: India; Vietnam | South America: Brazil; Peru
+Which sea lies between Europe and Africa? | The Mediterranean Sea | The Caribbean Sea | The Coral Sea | The Bering Sea | It links to the Atlantic at Gibraltar.
+What climate would you expect on the equator in lowlands? | Hot and wet all year | Cold and dry | Four equal seasons | Snow in July | The Sun is high all year.
+Which canal lets ships skip the trip around Africa? | The Suez Canal | The Panama Canal | The Erie Canal | The Grand Canal | It links the Mediterranean and Red Seas.
+Why do few people live in Siberia? | It is very cold | It is under water | It has no land | It is too hot | The ground stays frozen in much of it.
+What do monsoons bring to South Asia in summer? | Heavy rain | Snow | Drought every year | Sandstorms only | Farmers depend on them.
+# o9_culture
+m Match the faith to a holy place or text. | Islam == Mecca | Judaism == Torah | Christianity == Bible | Hinduism == Vedas
+Pizza is eaten in Japan with corn on top. What does this show? | Cultural diffusion with a local change | A lack of culture | The loss of a culture to a new religion | A law about food | Ideas spread and people adapt them.
+Which is an example of material culture? | A clay pot | A belief | A language | A value | It is something you can touch.
+How do religions often shape a place? | Holidays, food and buildings | The height of mountains | The number of oceans | The speed of rivers | Look for temples, churches and mosques.
+What is a lingua franca? | A shared language used between groups | A dead language | A language that only one small town uses | A type of map | English is often used this way in business.
+Judging a custom by its own culture's ideas is called… | cultural relativism | ethnocentrism | globalization | urbanization | It means trying to see from the inside.
+# o9_environment
+s Is it adapting to nature or changing it? | Adapting: wearing light clothes in heat; houses on stilts | Changing: building a dam; draining a swamp; blasting a tunnel
+A factory saves money by dumping waste in a river. Who pays the cost? | People and wildlife downstream | Only the factory | People who live far upstream | People upstream | This is called an external cost.
+What can cause a dust bowl? | Plowing dry land and a long drought | Too much rain | Planting trees | Planting trees along dry riverbanks | It happened on the Great Plains in the 1930s.
+Why do many cities build sea walls? | To hold back rising water and storms | To keep fish in | To make waves | To make the beach wider for visitors | They may also cause erosion nearby.
+Which is a cost of cutting down rain forest for farms? | Loss of plants and animals | More rain | Cooler air | Richer soil for many years | Rain forest soil wears out fast.
+What does a water footprint measure? | Water used to make what you use | The size of a puddle | Depth of a river | The amount of rain in one storm | Even a cotton shirt takes much water to make.
+# e9_parallel
+s Is it parallel? | Parallel: to read and to write; fast, quiet and cheap | Not parallel: to read and writing; fast, quiet and it is cheap
+Which sentence has parallel structure? | He came, he saw and he left. | He came, was seeing and left. | He came, he saw and leaving. | Coming, he saw and to leave. | Each part has the same form.
+Finish it: "She is known for her honesty, her kindness and ___." | her courage | being brave | she is brave | to be brave | Use her plus a noun.
+Fix it: "The job is hard, dirty and pays little." | The job is hard, dirty and low-paying. | The job is hard, dirt and pays little. | The job is hardly, dirty and paying. | The job, hard and dirty, pay little. | Use three adjectives.
+Which is parallel? | It is better to give than to receive. | It is better giving than to receive. | It is better to give than receiving. | To give is better than receiving it. | To give matches to receive.
+Why do speakers use parallel structure? | It is easy to follow and remember | It hides the point | It makes sentences longer | It avoids verbs | The rhythm helps listeners.
+# e9_semicolon
+s Which mark goes in the blank? | Semicolon: It rained ___ we stayed in. | Colon: Bring these ___ a pen, a map and water.
+Which sentence is correct? | Ty plays guitar; Bo plays drums. | Ty plays guitar; and drums. | Ty; plays guitar and drums. | Ty plays; guitar, Bo plays drums. | A full sentence goes on each side.
+Which sentence is correct? | We need three things: time, money and help. | We need: time, money and help. | We need three: things time, money and help. | We: need time, money and help. | A full sentence comes before the colon.
+Which is correct? | I was tired; however, I kept working. | I was tired, however; I kept working. | I was tired however, I; kept working. | I was; tired however I kept working. | Put the semicolon before however and a comma after.
+Where does the colon go? "He had one fear spiders." | after fear | after He | after had | after one | Spiders explains the fear.
+Which list needs semicolons? | Jackson, Mississippi; Mobile, Alabama; and Macon, Georgia | red, white and blue | cats, dogs and birds | my two brothers, three cousins, one aunt and four old friends | The items already have commas.
+# e9_devices
+m Match the device to the example. | flashback == a scene from ten years ago | foreshadowing == dark clouds before bad news | symbol == a dove for peace | allusion == "He has the strength of Hercules"
+What is a motif? | Something that repeats and adds meaning | A problem that is never solved at the end | The main character's enemy | The place of a story | Mirrors might appear again and again.
+"The silence was deafening." What is this? | an oxymoron or paradox | a flashback to childhood | an allusion | foreshadowing | It joins two ideas that seem opposite.
+A story opens in the middle of a car chase. What is this called? | in medias res | epilogue | denouement | soliloquy | It is Latin for in the middle of things.
+What is the mood of a story? | The feeling it gives the reader | The moral | The number of characters | The author's age | Tone is the author's attitude.
+A character learns he was wrong and changes. What kind of character is he? | dynamic | static | flat | minor | Static characters stay the same.
+# e9_vocab
+m Match the word to its meaning. | candid == honest and open | frugal == careful with money | reluctant == not wanting to | novice == beginner
+"The evidence was scant; only one witness came." Scant means… | not enough | strong | strange | hidden | One witness is very little.
+"Unlike her verbose brother, Tia uses few words." Verbose means… | wordy | quiet | angry | tall | Unlike signals the opposite of few words.
+"The team was elated after the win." Elated means… | very happy | tired | upset | confused | Winning gives the clue.
+"He tried to placate the crying baby with a toy." Placate means… | calm | wake | feed | scold | The toy is meant to stop the crying.
+"The old bridge was precarious, so we walked one at a time." Precarious means… | not safe | very wide | new | crowded | They were being careful.
+# e9_rhet
+s Which appeal is it? | Ethos, trust: As your doctor of 20 years… | Pathos, feeling: Think of the lost children. | Logos, logic: Costs fell by 30%.
+An ad shows a sad dog and slow music. Which appeal is it? | pathos | logos | ethos | none | It aims at feelings.
+"Nine studies agree on this point." Which appeal? | logos | pathos | ethos | none | It uses facts.
+A famous athlete praises a shoe. What does the ad hope? | You will trust the athlete | You will count the shoes | You will feel sad | You will read a study | It borrows the athlete's good name.
+Which speech would likely be weakest? | One with feelings but no facts | One with facts and a clear story | One by an expert with data | One that uses all three appeals | Feelings alone do not prove a point.
+What should a speaker think about first? | Who the audience is | How to use long words | The color of the room | How to end early | The best appeal depends on the listeners.
+# s10_ch_atom
+m Match the particle or number to the fact. | proton == positive charge | neutron == no charge | electron == negative charge | atomic number == count of protons
+An ion has 11 protons and 10 electrons. What is its charge? | +1 | −1 | 0 | +21 | One more proton than electrons.
+Chlorine-37 has 17 protons. How many neutrons does it have? | 20 | 17 | 37 | 54 | 37 − 17 = 20.
+Which element is most like magnesium (Mg, Group 2)? | Calcium, Group 2 | Sodium, Group 1 | Chlorine, Group 17 | Neon, Group 18 | Same group, same valence electrons.
+What did Rutherford's gold foil test show? | Atoms are mostly empty space with a tiny center | Atoms cannot be hit | Electrons are heavy | Atoms are solid all the way through, like a marble | A few particles bounced straight back.
+As you go down a group, atoms get… | larger | smaller | lighter | less stable for all | Each row adds an energy level.
+# s10_ch_bond
+s Is it mostly ionic or covalent? | Ionic: NaCl; MgO; KBr | Covalent: H₂O; CO₂; CH₄
+Magnesium forms Mg²⁺ and chlorine forms Cl⁻. What is the formula? | MgCl₂ | MgCl | Mg₂Cl | Mg₂Cl₂ | Two Cl⁻ balance one Mg²⁺.
+What is the formula for sodium oxide? (Na⁺ and O²⁻) | Na₂O | NaO | NaO₂ | Na₂O₂ | Two Na⁺ balance one O²⁻.
+Why does ice float on water? | Hydrogen bonds hold molecules farther apart | Ice has more mass | Air gets trapped inside of the water molecules | Water is not a liquid | Ice is less dense.
+Which substance most likely has a very high melting point? | Table salt | Sugar | Candle wax | Ice | Ionic bonds are strong.
+Which will NOT dissolve well in water? | Oil | Salt | Sugar | Vinegar | Oil is not polar.
+# s10_ch_react
+m Match the equation to the type. | 2Na + Cl₂ → 2NaCl == synthesis | 2H₂O → 2H₂ + O₂ == decomposition | Fe + CuSO₄ → FeSO₄ + Cu == single replacement | CH₄ + 2O₂ → CO₂ + 2H₂O == combustion
+Balance: N₂ + __H₂ → 2NH₃ | 3 | 1 | 2 | 6 | 2NH₃ has 6 hydrogens, so 3H₂.
+Balance: 4Fe + __O₂ → 2Fe₂O₃ | 3 | 2 | 4 | 6 | 2Fe₂O₃ has 6 oxygens, so 3O₂.
+Why can you not change a subscript to balance an equation? | It would make a different substance | It is too small to read | It would change the state of the matter | Subscripts are always 2 | H₂O and H₂O₂ are not the same.
+What does a catalyst do? | Speeds up a reaction and is not used up | Stops a reaction | Slows a reaction so that it is safer | Becomes a product | It lowers the energy needed to start.
+Which would make a reaction go slower? | Lower temperature | Higher concentration | Smaller pieces | Adding a catalyst | Cold particles hit less often and less hard.
+# s10_ch_acid
+s Is it an acid or a base? | Acid: lemon juice; vinegar; pH 2 | Base: soapy water; bleach; pH 12
+Blue litmus paper turns red. What did it touch? | An acid | A base | Pure water | Oil | Acids turn blue litmus red.
+You add a base to an acid a little at a time. What does the pH do? | Rises toward 7 and past it | Falls toward 0 | Stays the same | Falls slowly toward zero | The base uses up H⁺ ions.
+Which has more H⁺ ions: pH 5 or pH 8? | pH 5, by 1,000 times | pH 8, by 1,000 times | pH 5, by 3 times | They are equal | Each step is 10 times: 10 × 10 × 10.
+HCl + NaOH → ? | NaCl + H₂O | NaH + ClOH | Na + HClO | H₂ + NaClO | Acid plus base makes a salt and water.
+What should you never mix with bleach? | Ammonia or other cleaners | Cold water | A clean cloth | A little more tap water | It can make a toxic gas. Never try it.
+# s10_ch_mole
+m Match the amount to its value. | 1 mole == 6.02 × 10²³ particles | molar mass of water == 18 g/mol | 0 °C == 273 K | 1 mole of gas at STP == about 22.4 L
+How many grams are in 3 moles of CO₂? (44 g/mol) | 132 g | 47 g | 14.7 g | 41 g | 3 × 44 = 132.
+How many moles are in 90 g of water? (18 g/mol) | 5 | 72 | 1,620 | 0.2 | 90 ÷ 18 = 5.
+2H₂ + O₂ → 2H₂O. How many moles of water form from 4 moles of H₂? | 4 | 2 | 8 | 1 | The ratio of H₂ to H₂O is 1 to 1.
+A gas is 4 L at 1 atm. What is its volume at 2 atm, same temperature? | 2 L | 8 L | 4 L | 6 L | Double the pressure, half the volume.
+What is the molar mass of CH₄? (C 12, H 1) | 16 g/mol | 13 g/mol | 48 g/mol | 12 g/mol | 12 + 4 × 1 = 16.
+# o10_industry
+m Match the person to the work. | Jane Addams == Hull House for immigrants | Ida B. Wells == reported on lynching | Upton Sinclair == wrote about meat plants | Henry Ford == assembly line for cars
+Why did many immigrants live in crowded tenements? | Rent was low and near factory jobs | They wanted views | Farms were full | The city gave each family a free house | Buildings were often unsafe.
+What was the Chinese Exclusion Act of 1882? | A law that barred Chinese workers from coming | A law that gave land to workers from China | A railroad plan | A school for miners | It was the first big limit based on nationality.
+What did the 17th Amendment (1913) change? | Voters elect senators directly | Alcohol was banned | Women could vote | Income could not be taxed | State legislatures had picked them before.
+What did muckrakers do? | Wrote about corruption and unsafe work | Cleaned streets | Ran big trusts | Gave speeches to help big business grow | Their stories led to new laws.
+Why did the government break up some trusts? | They blocked competition | They paid too well | They were too small | They were owned by states | The Sherman Antitrust Act was used.
+# o10_wars
+o Put these in order. | World War I ends | The stock market crashes | The attack on Pearl Harbor | D-Day | Atomic bombs end the war with Japan
+What did the Harlem Renaissance celebrate? | Black art, music and writing | Italian painting | New farm tools | New rules for baseball games | Langston Hughes was one of its writers.
+Why were Japanese Americans sent to camps in 1942? | Fear and racism after Pearl Harbor | They had broken laws | They asked to go | They had asked to live apart from others | In 1988 the U.S. government said it was wrong and paid survivors.
+What did the CCC do in the Depression? | Gave young men jobs planting trees and building parks | Closed all banks | Sent young men to Europe to train as soldiers and spies | Trained pilots | It was part of the New Deal.
+Who were the Tuskegee Airmen? | Black pilots who served in World War II | German spies | White officers who ran the Navy's submarines | Women who built planes | They trained in Alabama.
+What did the Treaty of Versailles do to Germany? | Blamed it and made it pay | Gave it more land | Made it a U.S. state | Ended its language | Anger over it helped Hitler rise.
+# o10_civilrights
+o Put these in order. | Brown v. Board of Education | Montgomery bus boycott | March on Washington | Voting Rights Act
+What happened to Emmett Till in Mississippi in 1955? | He was murdered, and the case stirred the movement | He was elected as the first Black mayor in the state | He became a judge | He wrote a law | He was 14. His mother held an open funeral so people would see.
+What was Freedom Summer in 1964? | Volunteers helped Black Mississippians register to vote | Students stayed home from college to protest high costs | A summer camp for judges | A baseball season | Three workers were murdered near Philadelphia, Mississippi.
+What did James Meredith do in 1962? | Became the first Black student at the University of Mississippi | Became the first Black person to be elected governor of a state | Led a bus boycott | Joined the Supreme Court | Federal troops were sent to protect him.
+What did Medgar Evers do? | Led the NAACP's work in Mississippi | Ran the school board in Birmingham | Wrote the Constitution | Owned a railroad | He was killed at his home in Jackson in 1963.
+Why did leaders choose nonviolent protest? | To show injustice and win support | To avoid being seen | It was the only legal way to walk | To start a war | Pictures of peaceful people being attacked moved the nation.
+# o10_coldwar
+m Match the event to the fact. | Marshall Plan == rebuilt Western Europe | Berlin Airlift == flew in food | Korean War == ended with the country still split | Watergate == led Nixon to resign
+What was the arms race? | The U.S. and Soviets building more weapons | A track event | A race to the Moon only | The U.S. and Soviets selling food to Europe | Both sides feared falling behind.
+Why did many Americans protest the Vietnam War? | They saw it as costly and wrong | The U.S. won quickly | It was fought at home | The U.S. had already won it by 1965 | Television brought the war into homes.
+What did McCarthyism do in the 1950s? | Accused people of being communists with little proof | Ended segregation | Built highways | Helped communists get jobs in the federal government | Many lost their jobs.
+What did the Interstate Highway Act of 1956 lead to? | More suburbs and car travel | The return of steam trains | The end of trucks | More canals | Cities spread out.
+What law did Congress pass soon after the September 11 attacks to fight terrorism? | The Patriot Act | The Homestead Act | The Stamp Act | The New Deal | People still debate how it affects privacy.
+# o10_power
+s Which reason did people give? | For taking new lands: more trade; places for navy bases | Against it: people should rule themselves; it costs too much
+What was yellow journalism? | News stories that stretched the truth to sell papers | Papers printed in gold | News stories that were checked by three different editors | Free school papers | It stirred up feelings before the 1898 war.
+What sank in Havana harbor in 1898? | The USS Maine | The Titanic | The Lusitania | The Mayflower | "Remember the Maine" became a cry for war.
+Who was the last queen of Hawaii? | Liliʻuokalani | Elizabeth | Victoria | Cleopatra | U.S. business owners helped overthrow her in 1893.
+What did the Roosevelt Corollary claim? | The U.S. could step in to Latin American affairs | Europe could rule Cuba | The canal was free to all | The U.S. would never send troops to another country | It added to the Monroe Doctrine.
+Why did the U.S. want the Panama Canal? | To move ships between oceans fast | To water farms | To mark a border | To bring fresh water to the desert | It cut thousands of miles from the trip.
+# e10_clause
+s Is it a phrase or a clause? | Phrase, no subject and verb: under the old bridge; running fast | Clause, has both: when she sings; he left
+"We know who called." What kind of clause is "who called"? | noun clause | adverb clause | adjective clause | main clause | It is the thing we know.
+"The book that you lent me is great." What does "that you lent me" describe? | book | you | me | great | It is an adjective clause.
+"Because he was ill, Dan stayed home." What does the clause tell? | why | where | who | which one | It is an adverb clause.
+Which is a participial phrase? | Shaking with cold, | she shook | because it was cold | the cold wind blew | It starts with a verb form and describes someone.
+Which sentence has two independent clauses? | The bell rang, and the doors opened. | When the bell rang, we left. | The loud bell rang twice. | After the bell, we left. | Each side can stand alone.
+# e10_concise
+m Match the wordy phrase to one word. | at this point in time == now | in the event that == if | in spite of the fact that == although | a large number of == many
+Which is most concise? | She ran quickly. | She ran in a quick manner. | She was running in a way that was quick. | It was she who ran quickly. | It says the same in fewest words.
+Which word can be cut? "He nodded his head yes." | his head yes | He | nodded | nothing | People nod only their heads, and a nod means yes.
+Which phrase is redundant? | free gift | red car | long road | cold lake | A gift is already free.
+Which is the best revision? "There are many people who like tea." | Many people like tea. | There are people, many, who like tea. | People who like tea are many there. | Tea is a thing that many people like. | Cut there are and who.
+Why should a writer cut extra words? | Readers get the point faster | Short papers get no grade | Long words are wrong | To hide facts | Clear writing respects the reader's time.
+# e10_fallacy
+m Match the example to the fallacy. | "Everyone's doing it" == bandwagon | "You're ugly, so you're wrong" == ad hominem | "You're with us or against us" == false dilemma | "I wore red and we won, so red wins games" == false cause
+"It's true because the book says so, and the book is true." What is this? | circular reasoning | straw man | bandwagon | hasty generalization | It proves itself with itself.
+"A movie star says this pill works." What is weak? | The star is not a medical expert | Stars cannot read | The pill costs more than others do | It gives too many facts | This is a false appeal to authority.
+"He says cut the budget a little. So he wants to close every school!" What is this? | straw man | ad hominem | false cause | circular reasoning | It twists what he said.
+Which question best tests a claim of cause? | Could something else have caused it? | Did the first event happen on a Monday? | Is it a popular idea? | Is it written in ink? | Two events in a row may not be linked.
+"We've always done it this way" is an appeal to… | tradition | fear | pity | science | Age does not prove an idea is good.
+# e10_cite
+s Do you need to cite it? | Cite it: a quote from a book; a statistic; someone's idea in your words | No need: your own opinion; water freezes at 0 °C
+Which in-text citation is correct MLA style? | (Morrison 45) | (Morrison, page 45) | (p. 45, Morrison, Toni) | [Morrison: 45] | Use the last name and the page number, with no comma.
+You change a few words of a sentence and do not cite it. What is this? | plagiarism | a good paraphrase | a summary | common knowledge | A paraphrase needs new wording and a citation.
+Which is a primary source on the 1960s? | A 1963 letter from a marcher | A 2020 textbook | An online encyclopedia | A movie made in 2014 | It was made at the time by someone there.
+In what order do entries go on a Works Cited page? | alphabetical by last name | by date you found them | longest first | in the order used | Readers can then find them easily.
+Two good sources disagree. What should you do? | Look for more evidence and explain the difference | Pick the one you like | Leave the topic out and hope that no one asks | Average them | Show readers both views.
+# e10_poetry
+m Match the term to its meaning. | stanza == group of lines | couplet == two lines that rhyme | alliteration == same first sounds | enjambment == a line that runs on to the next
+What does rhyme scheme ABBA tell you? | Lines 1 and 4 rhyme, and 2 and 3 rhyme | All lines rhyme | Lines 1 and 2 rhyme, and 3 and 4 rhyme | Lines 1 and 2 rhyme | Same letters rhyme.
+How many syllables are in a haiku's three lines, as taught in English? | 5, 7, 5 | 7, 5, 7 | 10, 10, 10 | 3, 5, 3 | That is 17 in all.
+Who is the speaker of a poem? | The voice telling it, not always the poet | Always the poet | The person who reads the poem out loud | The publisher | A poet can write as someone else.
+A poem compares life to a river from start to end. What is this? | an extended metaphor | a couplet | a rhyming couplet | an epic | The comparison goes through the whole poem.
+What type of poem mourns someone who has died? | an elegy | a limerick | an ode to joy | a ballad of war | Elegies are sad and thoughtful.

@@ -193,7 +193,7 @@ function wfLessonPage(c, i){
   const n = c.lessons.length, d = done(c, i), last = i + 1 >= n, nx = last ? nextCourse(c) : null;
   const next = !last ? `<a class="btn sm" href="#lesson-${c.slug}-${i + 1}">${esc(tx('Next lesson', 'Siguiente lección'))}</a>` : nx && d ? upNextHTML(nx, 'sm') : `<a class="btn sm${d ? '' : ' quiet'}" href="#practice-${c.slug}">${esc(tx('Practice this course', 'Practicar este curso'))}</a>`;
   main.insertAdjacentHTML('beforeend', `<div class="wf-lbar noprint" role="region" aria-label="${esc(tx('Lesson controls', 'Controles de la lección'))}"><span class="small wf-pos">${esc(tx(`Lesson ${i + 1} of ${n}`, `Lección ${i + 1} de ${n}`))}</span>
-    <button class="btn sm ${d ? 'quiet' : ''}" data-act="toggleLesson" data-c="${c.id}" data-i="${i}" aria-pressed="${d}">${d ? esc(tx('✓ Completed', '✓ Completada')) : esc(tx('Mark complete', 'Marcar completa'))}</button>${next}</div>`);
+    <button class="btn sm ${d ? 'quiet' : ''}" data-act="toggleLesson" data-c="${c.id}" data-i="${i}" aria-pressed="${d}" ${d || ltMayMark(c, i) ? '' : 'hidden'}>${d ? esc(tx('✓ Completed', '✓ Completada')) : esc(tx('Mark complete', 'Marcar completa'))}</button>${next}</div>`);
   document.body.classList.add('wf-lesson');
   /* Last lesson of a course with a next part: say so in the Next step bar and the lesson navigation. */
   if (last && nx) {

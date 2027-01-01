@@ -1,0 +1,288 @@
+# e6_pron
+T Pronouns change form with their job. The one doing the action is a subject: I, he, she, we, they. The one receiving it is an object: me, him, her, us, them. Two people in a sentence do not change the rule.
+V subject pronoun = does the action | object pronoun = receives the action | antecedent = the noun a pronoun stands for
+X "Coach gave Lee and (I, me) a ride." > Take out Lee: "Coach gave ___ a ride." > You would say me. > Coach gave Lee and me a ride.
+M Using "I" to sound polite. > "Between you and I" is wrong. After between, use me.
+W Write a short scene with four characters. Read it aloud. Fix any pronoun when a listener cannot tell who you mean.
+# e6_frag
+T A sentence needs a subject, a verb and a complete thought. A fragment is missing one. A run-on pushes two sentences together with no proper join. Both make readers stop and guess.
+V fragment = an incomplete sentence | run-on = sentences joined with no proper mark or word | comma splice = two sentences joined by only a comma
+X Fix: "The power went out we lit candles." > Find the two sentences. > Pick a join: period, comma with and, or because. > The power went out, so we lit candles.
+M Thinking a long sentence is a run-on. > Length does not matter. The join does.
+W Take a page you wrote this week. Mark each sentence's subject and verb. Fix every fragment and run-on you find.
+# e6_conn
+T Two words can share a dictionary meaning but feel different. Thrifty and cheap both mean spending little. One praises, and one insults. Writers pick words for the feeling as much as the meaning.
+V denotation = the dictionary meaning | connotation = the feeling a word carries | neutral = with no strong feeling
+X Which fits a kind review: "The room was (cramped, cozy)"? > Both mean small. > Cramped feels bad. Cozy feels warm. > Use cozy.
+M Using a thesaurus word without checking its feel. > "Her famous smell" and "her famous scent" are not equal.
+W Describe the same meal twice. Make readers want it the first time and refuse it the second. Change only the word choices.
+# e6_figur
+T Figurative language says more than the plain words. Personification gives human actions to things. Hyperbole exaggerates. Alliteration repeats first sounds. Onomatopoeia sounds like what it names.
+V personification = giving a thing human traits | hyperbole = a huge exaggeration | onomatopoeia = a word that sounds like its meaning
+X "The stairs groaned under his boots." What is it and why use it? > Stairs cannot groan like people. > It is personification, and groan also sounds like the noise. > It makes the house feel old and uneasy.
+M Naming the device and stopping. > Say what it does for the reader.
+W Write eight lines about your street at night. Use three kinds of figurative language and label them.
+# e6_claim
+T An argument has parts. The claim says what you believe. Reasons say why. Evidence is the facts that hold the reasons up. Without evidence, a claim is only an opinion.
+V claim = what the writer wants you to believe | reason = why | evidence = facts, data or examples | relevant = connected to the point
+X Claim: "Our town needs a bike lane." Is "I love my bike" good evidence? > Does it prove a need? No. > What would? Counts of riders or crashes. > Use those.
+M Giving a reason twice in new words and calling it evidence. > Evidence can be checked by someone else.
+W Write a one-paragraph argument about a rule at home. Ask a family member to find the weakest piece of evidence. Replace it.
+# e6_read
+T The central idea is what the whole text is about, stated in a sentence. To find it, ask what most of the details have in common. Then cite the lines that prove it.
+V central idea = the main point of a text | cite = to point to or quote a source | summary = a short retelling with no opinion
+X A text describes schools that added gardens, test scores that rose and children who ate more greens. What is the central idea? > Each detail shows a result of gardens. > Results are good. > School gardens can help students learn and eat well.
+M Writing a topic and not an idea. > "Gardens" is a topic. Say what the text claims about them.
+W Summarize a news article in three sentences. Underline the sentence in the article that best proves its central idea.
+# s6_water
+T Water is never used up. The sun turns liquid into vapor. Vapor rises, cools and condenses into clouds. It falls as rain or snow. Gravity pulls it downhill to rivers, soil and sea, and it starts again.
+V evaporation = liquid turning to gas | condensation = gas turning to liquid | transpiration = water leaving plant leaves | runoff = water that flows over land
+X Why does a cold glass "sweat"? > The water is not coming through the glass. > Air holds vapor. The glass cools it. > The vapor condenses into drops.
+M Thinking clouds are vapor. > Vapor cannot be seen. Clouds are tiny drops or ice.
+W Put a small cup in a large bowl of salt water. Cover the bowl with clear wrap and set a pebble over the cup. Leave it in the sun. Explain what collects in the cup.
+# s6_weather
+T Air masses take on the heat and moisture of the place they form. When two meet, the boundary is a front. Warm air is pushed up, cools and makes clouds. Falling air pressure often means a storm is coming. Rising pressure means clearing.
+V air mass = a large body of air with the same temperature and moisture | front = where two air masses meet | pressure = the weight of air pushing down | humidity = water vapor in the air
+X The wind shifts, the pressure drops and tall clouds build in the west. What should you expect? > Dropping pressure means rising air. > Tall clouds hold a lot of water. > Expect storms soon.
+M Thinking cold fronts bring only cold. > They often bring storms first.
+W Record temperature, pressure and sky for seven days from a weather site. Predict the eighth day. How close were you?
+# s6_plates
+T Earth's shell is cracked into plates that float on hot, slowly moving rock. They move about as fast as fingernails grow. Where they collide, mountains rise. Where they spread, new crust forms. Where they scrape past each other, earthquakes strike.
+V plate = a huge slab of Earth's shell | boundary = the edge where plates meet | mantle = hot rock below the crust | convection = motion caused by heating and cooling
+X The same fossil of a land reptile is found in Brazil and West Africa. What explains it? > It could not swim an ocean. > The coasts fit together. > The lands were once joined.
+M Thinking continents float on the sea. > They are part of plates that also carry the sea floor.
+W Mark 15 recent earthquakes from the U.S. Geological Survey site on a world map. What line do they make?
+# s6_space
+T Half of the Moon is always lit by the sun. As it goes around us, we see more or less of that half. That makes phases. An eclipse needs all three in a line. Seasons come from Earth's tilt, not its distance.
+V phase = how much of the Moon's lit side we see | orbit = the path around another body | axis = the line Earth spins around | eclipse = one body blocking light from another
+X You see a full moon. Where are the sun, Earth and Moon? > The whole lit side faces us. > So the sun must be behind us. > Earth is between the sun and the Moon.
+M Saying Earth's shadow makes the phases. > That is a lunar eclipse. Phases happen all month.
+W Use a lamp and a ball on a stick. Walk in a circle and find all eight phases. Draw what you see.
+# s6_climate
+T Gases such as carbon dioxide let sunlight in and slow heat from leaving. Some of this keeps Earth livable. Burning coal, oil and gas has raised carbon dioxide by about half since the 1800s, and the planet has warmed. Scientists use thermometers, satellites and old ice to track it.
+V greenhouse gas = a gas that traps heat | fossil fuel = coal, oil or gas | emissions = gases released into the air | adapt = to change to fit new conditions
+X Why does melting sea ice raise the temperature more? > Ice is bright and reflects sun. > Dark water absorbs it. > Less ice means more heat is taken in.
+M Mixing up the ozone hole and warming. > They are different problems with different causes.
+W List how your home uses energy in a day. Pick one change your family could make. Estimate how often it would save energy in a month.
+# o6_meso
+T Between the Tigris and Euphrates, people learned to control water for crops. Extra food let some become builders, priests and scribes. Cities grew, and so did laws, trade and writing. This is how one of the first civilizations began.
+V civilization = a society with cities, government and writing | surplus = more than you need | scribe = a person trained to write | irrigation = bringing water to fields
+X Why did writing begin with grain lists and not stories? > What problem did cities have? Keeping track of food and taxes. > Memory was not enough. > They needed records first.
+M Calling Hammurabi's Code fair to all. > Punishments changed with a person's rank.
+W Press symbols into clay or dough to record five things in your kitchen. Can someone else read your record?
+# o6_egypt
+T The Nile flooded each year and left dark, rich soil. Egypt's whole life followed it. Pharaohs ruled as both kings and gods. Belief in life after death led to mummies and tombs. Workers, farmers and artists built what we still see today.
+V pharaoh = ruler of ancient Egypt | hieroglyphics = Egyptian picture writing | delta = land built up at a river's mouth | dynasty = a ruling family
+X Why was Egypt called "the gift of the Nile"? > What was around it? Desert. > What did the river give? Water, soil and a road. > Without it, few could live there.
+M Saying enslaved people alone built the pyramids. > Evidence shows many were paid or fed workers who lived in a nearby town.
+W Design a wall panel that tells about your life in ten symbols. Write a key on the back.
+# o6_greece
+T Mountains and sea split Greece into city-states. Athens tried a new idea: citizens voting on laws. But women, enslaved people and foreigners had no vote. Sparta trained for war. Greek thinkers asked big questions about nature, truth and how to live.
+V city-state = a city that rules itself | democracy = rule by the people | philosopher = a person who studies big questions | myth = a story told to explain the world
+X Was Athens a democracy? > Citizens voted directly. > Most people were not citizens. > It was a limited one.
+M Thinking all Greeks were alike. > A Spartan and an Athenian lived very different lives.
+W Hold a debate with someone: Would you rather live in Athens or Sparta? Give three reasons backed by facts.
+# o6_rome
+T Rome began as a small town and became an empire around the Mediterranean. As a republic, it had elected leaders and a Senate. Later, emperors ruled. Roads, laws, aqueducts and Latin spread across its lands. The West fell in 476. The East lasted almost 1,000 years more.
+V republic = a government with elected leaders | senate = a group that makes laws | aqueduct = a channel that carries water | emperor = a ruler of an empire
+X What in the United States looks like Rome? > We have a Senate. > We elect leaders and write laws down. > We borrowed the idea of a republic.
+M Saying Rome fell in a day. > It weakened over many years for many reasons.
+W Find ten English words with Latin roots. Make a chart of the root, the meaning and the word.
+# o6_asia
+T India and China built great civilizations along rivers. India gave the world Hinduism, Buddhism and the number zero. China gave paper, silk and the compass. The Silk Road linked them with lands to the west and carried ideas as well as goods.
+V dynasty = a line of rulers from one family | philosophy = a set of ideas about how to live | Silk Road = a web of trade routes | caste = a social group a person is born into
+X Why did goods cost more at the end of the Silk Road? > They passed through many hands. > Each trader added to the price. > The trip was long and risky.
+M Thinking one merchant walked the whole way. > Most traded over short parts of it.
+W Write a page in the diary of a Silk Road trader. Use three true facts about goods, land or danger.
+# e7_sent
+T Good writers mix sentence types. A simple sentence has one main idea. A compound has two joined equally. A complex sentence has one main idea and one that leans on it. The type shows how ideas relate.
+V independent clause = can stand alone | dependent clause = cannot stand alone | conjunction = a joining word
+X Combine to show time: "The bell rang. We ran." > Which came first? The bell. > Put when before it. > When the bell rang, we ran.
+M Joining everything with and. > Ask how the ideas connect: cause, time or contrast.
+W Copy a paragraph from a book you like. Label each sentence type. Write your own paragraph with the same pattern.
+# e7_modif
+T A modifier describes something. Put it close to what it describes, or the sentence can turn silly. "I saw a dog driving to school" puts the dog behind the wheel.
+V modifier = words that describe | misplaced = in the wrong spot | dangling = describing something not in the sentence
+X Fix: "Walking in, the lights were bright." > Who walked in? It does not say. > Add the person. > Walking in, I noticed the bright lights.
+M Fixing it by adding a comma. > Move or add words. A comma will not help.
+W Write five silly sentences with misplaced modifiers. Trade with someone and fix each other's.
+# e7_analogy
+T An analogy compares two pairs of words. The link between the first two must match the link in the second two. Say the link as a sentence, and the answer often appears.
+V analogy = a comparison of two relationships | relationship = how two things are linked
+X seed : plant :: egg : ___ > Say it: a seed grows into a plant. > An egg grows into a… > Bird.
+M Picking a word that only goes with the third one. > Egg goes with shell, but the link is "grows into."
+W Write ten analogies with one blank each. Use at least four kinds of links. Test your family.
+# e7_purpose
+T Authors write to inform, persuade, entertain or explain. Tone is the attitude you hear in the words. Spotting both helps you decide how much to trust a text.
+V purpose = why an author writes | tone = the author's attitude | audience = the people it is for | bias = leaning to one side
+X "Our amazing cream melts wrinkles away!" What is the purpose? > Amazing and melts are big claims. > Who gains? The seller. > It is to persuade you to buy.
+M Thinking facts mean there is no bias. > Ask which facts were left out.
+W Find an ad, a news story and a comic. Write the purpose and tone of each, with the words that show it.
+# e7_roots
+T Many school words come from Greek and Latin. Learn one root and you unlock many: spect means look, so inspect, spectator and perspective all involve looking.
+V root = the part that carries the meaning | Latin = the language of ancient Rome | word family = words with the same root
+X What is a "chronological" list? > Chron means time. > Logical here means in order. > It is a list in time order.
+M Guessing from a part that only looks like a root. > Check a dictionary for where the word came from.
+W Choose one root. Find eight words that use it. Draw a web with the meanings.
+# e7_read
+T To analyze a story, look at how its parts work together. How does the setting push the character? What does a choice reveal? Good readers ask why the author put that detail there.
+V analyze = to study how parts work together | conflict = the struggle in a story | symbol = a thing that stands for an idea | infer = to work out from clues
+X A man keeps a broken watch on his wrist. What might it show? > It does not tell time, so it has another use. > He keeps it close. > It may stand for someone or some time he cannot let go of.
+M Retelling the plot and calling it analysis. > Add because. Say why it matters.
+W Choose one object in a story you know. Write a paragraph on what it shows about a character. Quote the story twice.
+# s7_cells
+T All living things are made of cells. Some have just one. Each part has a job: the nucleus stores instructions, mitochondria release energy and the membrane controls what goes in and out. Plants also have walls and chloroplasts.
+V cell = the smallest unit of life | nucleus = holds DNA | membrane = the outer layer that controls entry | chloroplast = where plants make sugar
+X Which part is like a factory's power room? > Power rooms supply energy. > Mitochondria release energy from food. > It is the mitochondria.
+M Thinking plants have no mitochondria. > They need energy at night too, so they have both.
+W Build a cell model from food or scraps. Add a label for each part and compare it to something in a town.
+# s7_body
+T Your body is organized: cells form tissues, tissues form organs and organs form systems. No system works alone. Running uses muscles, bones, lungs, heart and nerves all at once.
+V tissue = a group of similar cells | organ = tissues working together | system = organs working together | nutrient = something in food the body needs
+X Why does your heart beat faster when you climb stairs? > Muscles need more energy. > That takes more oxygen. > The heart pumps blood faster to bring it.
+M Thinking oxygen goes straight to the muscles from the lungs. > Blood has to carry it.
+W Count your pulse for 30 seconds at rest, after walking and after running in place. Graph it. Explain the change.
+# s7_photo
+T Plants catch light and use it to build sugar from water and carbon dioxide. Oxygen is left over. Living things, plants included, then break down sugar to release energy. One process stores energy. The other lets it go.
+V photosynthesis = making sugar with light | respiration = releasing energy from sugar | chlorophyll = the green material that catches light | glucose = a simple sugar
+X A tree weighs hundreds of pounds. Where did most of that come from? > Not mostly the soil. > Leaves took in carbon dioxide. > Its wood was built mostly from carbon in the air, along with water.
+M Saying plants breathe in carbon dioxide and animals breathe oxygen, and that is all. > Plants also use oxygen all day and night.
+W Cover part of a leaf with foil for five days. Compare it with the rest. Explain what you see.
+# s7_eco
+T Living things in a place depend on each other and on water, soil and light. They compete, eat, help and hide. A change to one part spreads through the rest. Populations rise and fall with food, space and disease.
+V population = all of one species in a place | biotic = living | abiotic = not living | limiting factor = something that holds a population down
+X Farmers remove all the snakes. What may happen? > Snakes eat mice. > Fewer snakes means more mice. > More mice eat more grain.
+M Thinking a bigger population is always healthier. > Too many can use up their food.
+W Study one square meter outside. List biotic and abiotic parts. Predict what would happen if one was removed.
+# s7_genes
+T Genes are instructions in DNA. You get one copy from each parent. A dominant allele shows even if there is only one. A recessive one shows only when there are two. A Punnett square shows the chances.
+V gene = instructions for a trait | allele = a version of a gene | dominant = shows with one copy | recessive = shows only with two copies
+X Parents are Tt and tt. What share of the young could be tt? > Draw the square: Tt, Tt, tt, tt. > Count tt: 2 of 4. > One half.
+M Thinking dominant means common or better. > It only means it shows with one copy.
+W Flip two coins 40 times to stand for two Bb parents. Count BB, Bb and bb. How close are you to 1/4, 1/2 and 1/4?
+# o7_middle
+T After Rome fell in the West, people looked to local lords for safety. Under feudalism, land was traded for loyalty and labor. The Church shaped daily life. Later, trade, towns and the Black Death shook the old order.
+V feudalism = land given in return for service | serf = a farm worker tied to the land | manor = a lord's estate | plague = a deadly disease that spreads
+X Why could workers ask for more after the plague? > About a third of people died. > Fields still needed work. > Fewer workers meant each was worth more.
+M Calling it only the "Dark Ages." > People also built universities, cathedrals and new tools.
+W Draw a manor. Label the castle, fields, village and church. Write what each person there owed and got.
+# o7_islam
+T Islam began in Arabia in the 600s with the prophet Muhammad. It spread across three continents through belief, trade and conquest. Scholars saved and built on old knowledge in math and medicine. In West Africa, Ghana, Mali and Songhai grew rich on gold and salt.
+V caliph = a leader of the Muslim community | mosque = a Muslim house of worship | caravan = a group that travels together | scholar = a person who studies deeply
+X Why did Timbuktu become a center of learning? > It sat on trade routes. > Trade brought money and visitors. > Rulers paid for mosques, schools and books.
+M Thinking Africa had no great empires. > Mali was among the richest in the world in the 1300s.
+W Map the gold and salt trade. Write a short ad for one of the goods and explain why people far away wanted it.
+# o7_americas
+T Long before Columbus, great civilizations rose in the Americas. The Maya charted the sky and used zero. The Aztec built a city on a lake. The Inca ran a mountain empire with roads and knotted records. Disease and war brought by the Spanish broke their power, but their descendants live on.
+V empire = many lands under one ruler | terrace = a flat step cut into a hill | quipu = knotted cords used to keep records | conquistador = a Spanish soldier and conqueror
+X How could the Inca rule without writing? > They needed to count and remember. > Knots stood for numbers. > Trained keepers read the cords, and runners carried them.
+M Mixing up the three. > Maya: Central America. Aztec: Mexico. Inca: Andes.
+W Make a quipu from string. Use knots to record your family's ages or chores. Teach someone to read it.
+# o7_renaissance
+T In the 1300s, Italian cities grew rich from trade and paid for art and learning. People studied Greek and Roman ideas and looked closely at the real world. The printing press spread books fast. Some used those ideas to question the Church, and the Reformation split it.
+V Renaissance = a rebirth of art and learning | patron = a person who pays an artist | Reformation = the movement that split the Western Church | movable type = letters that can be reused for printing
+X Why did the printing press matter more than one great book? > It made every book cheaper. > More people could read and compare ideas. > New ideas could not be stopped easily.
+M Thinking everyone's life changed at once. > Most people were still farmers who could not read.
+W Draw a hallway twice, first flat and then with lines meeting at one point. Which looks real? Explain why.
+# o7_explore
+T New ships and tools let Europeans cross oceans. They wanted spices, land and converts. The world became linked, and the cost was terrible. Empires in the Americas fell, and more than 12 million Africans were forced onto slave ships.
+V navigation = finding your way at sea | colony = land ruled from far away | triangular trade = trade linking Europe, Africa and the Americas | mercantilism = the idea that colonies exist to make a nation rich
+X Why did sugar increase the slave trade? > Sugar sold for high prices. > The work was deadly, and owners wanted more workers. > They bought more enslaved people to grow it.
+M Calling it only an age of discovery. > It was also an age of conquest. Ask, "Discovery for whom?"
+W Follow one good, such as sugar or silver, across the map. Write who gained and who was harmed at each stop.
+# e8_verbals
+T A verbal looks like a verb but does another job. A gerund acts as a noun: Running is fun. A participle describes: a broken chair. An infinitive is to plus a verb: I love to read.
+V gerund = an -ing form used as a noun | participle = a verb form that describes | infinitive = to plus a verb
+X "Swimming laps makes her strong." What is swimming? > Ask what makes her strong: swimming laps. > It is the subject, so it is a noun. > It is a gerund.
+M Calling every -ing word a gerund. > In "the sleeping cat," it describes, so it is a participle.
+W Write a paragraph about a hobby with two gerunds, two participles and two infinitives. Label each.
+# e8_voice
+T In active voice, the subject acts: Mia fixed the bike. In passive voice, the subject receives: The bike was fixed by Mia. Active is usually clearer. Passive helps when the doer is unknown or not important.
+V active voice = the subject does the action | passive voice = the subject receives it
+X Make active: "The window was broken by the storm." > Who did it? The storm. > Put it first. > The storm broke the window.
+M Calling any sentence with was passive. > "She was late" has no action, so it is not passive.
+W Find three passive sentences in a news story. Rewrite each. Decide which version is better and why.
+# e8_mood
+T Mood shows how a speaker means a sentence. Indicative states. Imperative commands. Interrogative asks. Conditional says what would happen. Subjunctive tells of wishes and things that are not true.
+V mood = the way a verb shows intent | subjunctive = the form for wishes and unreal things | conditional = says what would happen if
+X "If I (was, were) taller, I would play center." > Is the speaker taller? No, it is not real. > Use the subjunctive. > If I were taller.
+M Shifting mood in directions. > "Open the box, then you should read it" mixes two. Say "Open the box, then read it."
+W Write the same idea in five moods, such as about cleaning a room. How does each feel?
+# e8_irony
+T Irony is a gap between what seems and what is. In verbal irony, words mean the opposite. In situational irony, events go against what we expect. In dramatic irony, we know what a character does not.
+V irony = a gap between what is expected and what is true | sarcasm = verbal irony meant to sting
+X A safety inspector trips on his own warning sign. Which kind? > What would you expect? He would be careful. > The opposite happened. > Situational.
+M Calling bad luck ironic. > Rain at a picnic is unlucky. Rain on a weather reporter's picnic is ironic.
+W Write a short scene where the reader knows something the character does not. Let the tension build.
+# e8_arg
+T To judge an argument, test each part. Is the claim clear? Is the evidence relevant, from a good source and enough? Does the writer answer the other side? One weak link can break the chain.
+V counterclaim = the other side's point | rebuttal = an answer to it | credible = able to be trusted | sufficient = enough
+X "Nine of ten people love our juice." What should you ask? > Which people, and how many? > Who paid for the survey? > Without that, the number means little.
+M Judging an argument by whether you agree. > A claim you like can still be badly argued.
+W Find an opinion piece. Mark its claim, evidence and answer to the other side. Grade each part and explain.
+# e8_read
+T Informational texts have a shape. Authors choose how to order ideas, which words to use and what to leave out. When you see the shape, you can judge the point and not just repeat it.
+V structure = how a text is organized | central idea = the main point | technical term = a word with a special meaning in a field
+X A paragraph opens with "Even so." What does that tell you? > It signals a turn. > A limit came before. > Now the author returns to the strength of the idea.
+M Trusting the title to give the main point. > Read the ending. Authors often state it there.
+W Outline an article in five lines, one for each part. Write what each part does, not only what it says.
+# s8_atoms
+T Everything is made of atoms. Atoms have protons and neutrons in the center and electrons around it. The number of protons tells which element it is. Atoms join to make molecules and compounds, with properties unlike the parts.
+V atom = the smallest bit of an element | element = one kind of atom | molecule = atoms joined together | compound = two or more elements joined
+X Sodium burns in water and chlorine is poison. Why is salt safe to eat? > They have joined. > A compound has new properties. > Salt is not like either one alone.
+M Mixing up compound and mixture. > You can sort a mixture. A compound needs a chemical change to split.
+W Read five food or cleaner labels. Choose three chemical names and find out what elements are in them.
+# s8_react
+T In a reaction, atoms let go of old partners and join new ones. None are made or lost, so mass stays the same. Look for clues: gas, a new color, a solid, light or heat.
+V reactant = what you start with | product = what you end with | conservation of mass = matter is not made or destroyed | exothermic = gives off heat
+X Balance: __H₂ + O₂ → 2H₂O > Right side: 4 H and 2 O. > Left needs 4 H. > Put 2 in front of H₂.
+M Changing the little numbers to balance. > That makes a new substance. Change only the big numbers.
+W With a grown-up, mix vinegar and baking soda in a bag and close it. Describe every clue you see and feel. Weigh the bag before and after if you can.
+# s8_motion
+T Newton gave three laws. Things keep doing what they are doing unless a force acts. More force means more acceleration, and more mass means less. Every push has an equal push back.
+V inertia = resistance to a change in motion | acceleration = a change in speed or direction | net force = all forces added together | mass = how much matter
+X A 4 kg sled is pulled with 20 N, and friction is 8 N. What is its acceleration? > Net force: 20 − 8 = 12 N. > a = F ÷ m = 12 ÷ 4. > 3 m/s².
+M Thinking a moving thing needs a force to keep moving. > It needs one to change.
+W Put a coin on a card on a cup. Flick the card. Explain what the coin did with the word inertia.
+# s8_energy
+T Moving things have kinetic energy. Raised, stretched or chemical things store potential energy. Energy changes form but the total stays the same. Speed matters most: twice as fast means four times the kinetic energy.
+V kinetic = energy of motion | potential = stored energy | conservation of energy = energy is not made or destroyed | transfer = to move from one thing to another
+X Why does a roller coaster's first hill have to be the tallest? > Height is stored energy. > It pays for all the hills after. > Some is lost to heat, so later hills must be lower.
+M Saying energy is lost. > It turned to heat and sound.
+W Drop a ball from three heights. Measure each bounce. Graph it and explain where the energy went.
+# s8_waves
+T Waves carry energy and information. Sound needs matter to travel in. Light does not. Waves can reflect, bend or be absorbed. Frequency sets pitch or color. Amplitude sets loudness or brightness.
+V frequency = waves each second | amplitude = the size of a wave | reflect = to bounce | refract = to bend | absorb = to take in
+X Why does a pool look less deep than it is? > Light leaves the water. > It bends at the surface. > Your eye follows a straight line, so the bottom seems higher.
+M Thinking louder sound travels faster. > Loudness does not change its speed.
+W Put a pencil in a glass of water. Look from the side and the top. Draw both and explain.
+# o8_founding
+T The first national government was too weak to tax or keep order. In 1787, delegates wrote a new plan. They fought over power, states and slavery, and made deals. Critics demanded a Bill of Rights, and it was added in 1791.
+V ratify = to approve | compromise = a deal where each side gives something | federalist = a supporter of the Constitution | amendment = a change to the Constitution
+X Why did small states fear the Virginia Plan? > It gave votes by population. > Large states would always win. > They wanted equal votes, so the Senate gives two to each.
+M Calling the Three-Fifths Compromise a partial right. > Enslaved people gained nothing. Slaveholders gained power.
+W Write a letter to a newspaper in 1788 for or against the Constitution. Answer one point from the other side.
+# o8_jackson
+T The nation doubled in size in 1803 and kept pushing west. Ordinary white men gained the vote. Native nations were forced from their lands. At the same time, reformers fought slavery, built schools and called for women's rights.
+V expansion = growing larger | removal = forcing people from their land | reform = a change to make things better | abolition = ending slavery
+X How could this be called both an age of democracy and of injustice? > Who gained? White men without land could vote. > Who lost? Native nations and enslaved people. > It depends on who you look at.
+M Saying the Choctaw simply moved. > They were pressed into a treaty, and many died on the way.
+W Read a short part of a speech by Frederick Douglass or Sojourner Truth. Write its claim and the line that hit you hardest.
+# o8_civilwar
+T Slavery split the nation. Each new territory raised the same question: slave or free? Compromises failed. When Lincoln won in 1860, Southern states left. The war killed about 700,000 people, saved the Union and ended slavery.
+V secede = to leave a nation | Confederacy = the states that left | emancipation = being set free | Union = the states that stayed
+X Was the war about states' rights? > A right to do what? > Secession papers name slavery. > The right they fought for was to keep people enslaved.
+M Thinking the Emancipation Proclamation freed everyone. > It covered areas in rebellion. The 13th Amendment ended slavery.
+W Read part of Mississippi's 1861 declaration of secession. Quote one line that states its reason. Explain it.
+# o8_recon
+T After the war, three amendments ended slavery, made citizens and protected the vote. Black Mississippians voted, held office and built schools. Then violence, Black Codes and unfair laws took those rights back. Federal troops left in 1877.
+V Reconstruction = the years of rebuilding after the war | citizen = a full member of a nation | segregation = keeping races apart by law | sharecropping = farming land for a share of the crop
+X Why did sharecroppers stay in debt? > They borrowed for seed and food. > Prices and interest were set by the owner. > The crop rarely covered it, so they owed more each year.
+M Saying Reconstruction failed because of Black leaders. > It was overthrown by violence and a loss of federal support.
+W Research Hiram Revels or Blanche K. Bruce. Write a one-page biography with two sources.
+# o8_geo
+T Land and water shaped the young nation. Rivers and canals moved goods. The cotton gin made cotton pay, and slavery spread across the South. Factories rose in the North. Gold, land and war pulled the nation to the Pacific.
+V canal = a waterway people dig | territory = land ruled by a nation but not yet a state | cotton gin = a machine that removes seeds from cotton | migration = people moving to a new place
+X The cotton gin saved labor. Why did slavery grow? > Cleaning was faster, so cotton made more money. > Owners planted more land. > They forced more people to pick it.
+M Calling the West empty. > Native nations and Mexicans lived there.
+W Draw a map of the U.S. in 1850. Add two rivers, a canal, a trail and a cotton region. Write why each mattered.

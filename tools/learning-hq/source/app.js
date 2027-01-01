@@ -561,7 +561,7 @@ V.course = c => {
   <section class="sec band" id="lessons"><h2>${c.units ? 'Course outline' : 'Lessons'}</h2>${c.units ? (() => { let n = -1; return c.units.map((u, ui) => { const idx = u.lessons.map(() => ++n), ud = idx.filter(i => done(c, i)).length;
     const nx = nextLesson(c); return `<details ${nx !== null && idx.includes(nx) ? 'open' : ''}><summary>Unit ${ui + 1}: ${esc(u.title)} <span class="muted small">· ${ud}/${idx.length} lessons</span>${typeof masteryChip === 'function' ? masteryChip(c, ui) : ''}</summary>
     <p class="muted small" style="margin:10px 0">${esc(u.summary || '')}</p><ol class="lessons">${u.lessons.map((l, k) => { const i = idx[k]; return `<li class="${done(c, i) ? 'done' : ''}"><span class="n" aria-hidden="true">${done(c, i) ? '✓' : i + 1}</span>
-      <div><a href="#lesson-${c.slug}-${i}">${esc(l.title)}</a><small>${esc(l.objective)}</small></div><span class="tiny muted">${l.min} min</span></li>`; }).join('')}</ol>${typeof unitMasteryHTML === 'function' ? unitMasteryHTML(c, ui) : ''}${typeof aidsHTML === 'function' ? aidsHTML(c, u, ui, false) : ''}</details>`; }).join(''); })()
+      <div><a href="#lesson-${c.slug}-${i}">${esc(l.title)}</a><small>${esc(l.objective)}</small></div><span class="tiny muted">${ltBlocked(c, i) >= 0 ? tx('Locked', 'Bloqueada') : l.min + ' min'}</span></li>`; }).join('')}</ol>${typeof unitMasteryHTML === 'function' ? unitMasteryHTML(c, ui) : ''}${typeof aidsHTML === 'function' ? aidsHTML(c, u, ui, false) : ''}</details>`; }).join(''); })()
     : `<ol class="lessons">${c.lessons.map((l, i) => `<li class="${done(c, i) ? 'done' : ''}"><span class="n" aria-hidden="true">${done(c, i) ? '✓' : i + 1}</span>
     <div><a href="#lesson-${c.slug}-${i}">${esc(l.title)}</a><small>${esc(l.objective)}</small></div><span class="tiny muted">${done(c, i) ? 'Completed' : 'Not started'}</span></li>`).join('')}</ol>`}</section>
   ${EXAMS[c.id] ? readinessView(c) + writtenView(c) + planView(c) : c.finalTest ? `<section class="sec band"><h2>Final practice test</h2><p>${esc(c.finalTest.note)}</p><button class="btn" data-act="startSet" data-k="${c.slug}" data-n="${c.finalTest.count}">Start the ${c.finalTest.count}-question practice test</button></section>` : ''}
@@ -650,7 +650,7 @@ V.lesson = (c, i) => {
     ${typeof lessonAidsHTML === 'function' ? lessonAidsHTML(c, i) : ''}
     ${typeof lessonClearHTML === 'function' ? lessonClearHTML(c, i) : ''}
     ${l.sources && l.sources.length ? `<section style="margin:22px 0"><h2>Sources and further reading</h2><ul class="list small">${l.sources.map(s => `<li><a href="${esc(s[1])}" target="_blank" rel="noopener">${esc(s[0])}</a></li>`).join('')}</ul></section>` : ''}
-    <div class="row" style="margin-top:18px"><button class="btn ${d ? 'quiet' : ''}" data-act="toggleLesson" data-c="${c.id}" data-i="${i}" aria-pressed="${d}">${d ? '✓ Completed (undo)' : 'Mark lesson complete'}</button>
+    <div class="row" style="margin-top:18px"><button class="btn ${d ? 'quiet' : ''}" data-act="toggleLesson" data-c="${c.id}" data-i="${i}" aria-pressed="${d}" ${d || ltMayMark(c, i) ? '' : 'disabled title="Pass Test your knowledge first"'}>${d ? '✓ Completed (undo)' : ltMayMark(c, i) ? 'Mark lesson complete' : 'Pass the test to complete this lesson'}</button>
     ${l.quiz && l.quiz.length ? '' : `<button class="btn ghost" data-act="startSet" data-k="${c.slug}" data-n="3">Quick check: 3 questions</button>`}</div>
     <p class="tiny muted" style="margin-top:8px">You record your own progress. This does not verify attendance or mastery.${l.quiz && l.quiz.length ? '' : ' The quick check draws from this course\'s question bank.'}</p></article>
   <section class="band reading"><h2>My notes</h2><label class="sr" for="ln">Notes for this lesson</label><textarea id="ln" data-note="${esc(key)}" maxlength="5000" placeholder="Write what you want to remember. Notes save automatically on this device.">${esc(S.lessonNotes[key] || '')}</textarea></section>
@@ -776,6 +776,7 @@ V.preferences = () => `<h1 tabindex="-1">Settings and backup</h1>
   <section class="band"><h2>Profile and appearance</h2><form data-form="name" class="form"><div><label for="sn">Your name</label><input id="sn" name="name" maxlength="40" value="${esc(S.name)}" autocomplete="given-name"></div><div style="align-self:end"><button class="btn quiet">Save name</button></div></form>
   <div style="margin-top:14px;max-width:320px"><label for="th">Appearance</label><select id="th" data-act="theme">${opt('system', S.theme, 'Match my device')}${opt('light', S.theme, 'Light')}${opt('dark', S.theme, 'Dark')}</select></div></section>
   ${deviceSettings()}
+  <section class="band"><h2>Passing and moving ahead</h2><p>Pass each class with 80% to open the next. A parent or instructor can open one early.</p><a class="btn quiet" href="#overrides">Rules and move-ahead history</a></section>
   <section class="band"><h2>Back up your progress</h2><p>Your progress lives only in this browser on this device. Clearing browser data, or not visiting for a while on iPhone and iPad, can erase it. Keep a backup file, especially before switching devices.</p>
   <p class="muted small">Last backup: ${S.lastBackup ? esc(fmtDate(S.lastBackup)) : 'never'}</p>
   <div class="row"><button class="btn" data-act="exportDl">Download backup file</button><button class="btn quiet" data-act="exportCopy">Copy backup text</button></div>
@@ -831,10 +832,10 @@ function renderScreen(){
     const requestedHash = location.hash; const p = ensureFull(c); if (p) p.then(() => { if (location.hash === requestedHash) render(); }, () => { if (location.hash !== requestedHash) return; $('#main').innerHTML = `<div class="band"><h1 tabindex="-1">${esc(c.title)}</h1><p class="note">This course could not be loaded. Check your connection and try again.</p><div class="row"><button class="btn" onclick="location.reload()">Try again</button><a class="btn quiet" href="#explore">Back to courses</a></div></div>`; });
   }
   else if ((m = h.match(/^course-(.+)$/)) && bySlug(m[1])) { const c = bySlug(m[1]); html = V.course(c); nav = c.division; title = c.title; }
-  else if ((m = h.match(/^lesson-(.+)-(\d+)$/)) && bySlug(m[1]) && bySlug(m[1]).lessons[+m[2]]) { const c = bySlug(m[1]); startCourse(c); html = V.lesson(c, +m[2]); nav = c.division; title = c.title; }
+  else if ((m = h.match(/^lesson-(.+)-(\d+)$/)) && bySlug(m[1]) && bySlug(m[1]).lessons[+m[2]]) { const c = bySlug(m[1]), i = +m[2], b = ltBlocked(c, i); if (b < 0) startCourse(c); html = b < 0 ? V.lesson(c, i) : ltLockedHTML(c, i, b); nav = c.division; title = c.title; }
   else if ((m = h.match(/^practice-(.+)$/)) && (m[1] === 'mixed' || bySlug(m[1]))) { html = V.practice(m[1]); nav = 'practice'; }
   else if ((m = h.match(/^([a-z]+)-(.+)$/)) && CV[m[1]] && bySlug(m[2])) { const c = bySlug(m[2]); html = CV[m[1]](c); nav = m[1] === 'manual' ? 'manuals' : m[1] === 'professor' ? 'professor' : ['tutor','voicequiz'].includes(m[1]) ? 'tutor' : 'coach'; title = c.title; }
-  else if ((m = h.match(/^([a-z][a-z0-9]*)\/(.+)$/)) && PV[m[1]]) { html = PV[m[1]](m[2]); nav = ({group:'groups', join:'groups', org:'school', orgjoin:'school', cert:'achievements', bonus:'rewards', schools:'schools', p:'portfolio', instructor:'instructor', hs:'homeschool', read:'reading', lang:'languages', kids:'kids', k12:'k12', k12play:'k12games', write:'writing', manuals:'manuals'})[m[1]] || 'home'; }
+  else if ((m = h.match(/^([a-z][a-z0-9]*)\/(.+)$/)) && PV[m[1]]) { html = PV[m[1]](m[2]); nav = ({group:'groups', join:'groups', org:'school', orgjoin:'school', cert:'achievements', bonus:'rewards', schools:'schools', p:'portfolio', instructor:'instructor', hs:'homeschool', read:'reading', lang:'languages', kids:'kids', k12:'k12', k12play:'k12games', k12t:'k12', write:'writing', manuals:'manuals'})[m[1]] || 'home'; }
   else if (((m = h.match(/^([a-z]+)-./)) && (['course','lesson','practice'].includes(m[1]) || CV[m[1]])) || ((m = h.match(/^([a-z][a-z0-9]*)\//)) && PV[m[1]])) { html = V.notFound(h); nav = ''; title = 'Page not found'; }
   else { html = V.home(); nav = 'home'; }
   const main = $('#main'); main.innerHTML = html;
@@ -874,12 +875,12 @@ function closeMenu(){ $('#side').classList.remove('open'); $('#scrim').classList
 
 /* ===================== Backup ===================== */
 const catalogJSON = () => JSON.stringify({application:APP_NAME, kind:'course-catalog', schema:1, exportedAt:new Date().toISOString(), courses:courses.map(({slug, readMin, ...c}) => ({...c, lessons:c.lessons.map(({min, ...l}) => l)}))}, null, 2);
-const backupJSON = () => JSON.stringify({application:APP_NAME, version:2, exportedAt:new Date().toISOString(), data:S}, null, 2);
+const backupJSON = () => JSON.stringify({application:APP_NAME, version:2, exportedAt:new Date().toISOString(), moveAhead:MLGate.list(), data:S}, null, 2);
 function restoreFrom(text){
   let parsed; try { parsed = JSON.parse(text); } catch (e) { toast('That is not valid backup text.'); return; }
   const d = parsed && (parsed.data || parsed);
   if (!d || typeof d !== 'object' || typeof d.progress !== 'object' || !Array.isArray(d.completedLessons)) { toast('This does not look like a McLearn learning backup.'); return; }
-  ask('Restoring replaces the progress saved in this browser.', () => { S = normalize(retainDeviceAudio(d)); save(); applyTheme(); applyTextSize(); redraw(); toast('Backup restored.'); }, 'Restore backup');
+  ask('Restoring replaces the progress saved in this browser.', () => { S = normalize(retainDeviceAudio(d)); save(); gtOld(); MLGate.merge(parsed.moveAhead); applyTheme(); applyTextSize(); redraw(); toast('Backup restored.'); }, 'Restore backup');
 }
 
 /* ===================== Actions ===================== */
@@ -892,6 +893,7 @@ const A = {
   delgoal(b){ const g = S.goals.find(x => String(x.id) === b.dataset.id); ask(`Remove the goal "${g ? g.text : ''}"?`, () => { S.goals = S.goals.filter(x => String(x.id) !== b.dataset.id); save(); redraw(); }, 'Remove goal'); },
   toggleLesson(b){ const c = byId(b.dataset.c), i = +b.dataset.i, p = prog(c.id), key = c.id + ':' + i;
     if (p.completed.includes(i)) { p.completed = p.completed.filter(x => x !== i); S.completedLessons = S.completedLessons.filter(x => x !== key); delete S.lessonDates[key]; toast('Marked not complete.'); }
+    else if (!ltMayMark(c, i)) { toast(tx('Pass Test your knowledge with 80% first.', 'Primero aprueba la prueba con 80%.')); return; }
     else { p.completed.push(i); if (!S.completedLessons.includes(key)) S.completedLessons.push(key); S.lessonDates[key] = new Date().toISOString(); log('Completed lesson: ' + c.lessons[i].title);
       if (isDone(c)) { log('Finished all lessons in ' + c.title); toast('Course lessons complete. A record was added to your portfolio.'); } else toast('Lesson recorded complete.'); }
     S.progress[c.id] = p; save(); redraw(); },

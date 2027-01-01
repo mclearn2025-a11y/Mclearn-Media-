@@ -1,0 +1,27 @@
+@email
+Subject line|The short title a reader sees before opening a message.
+BCC|A field that copies people without showing their addresses to others.
+Attachment|A file sent along with a message.
+Reply all|An answer that goes to every person on the message.
+Follow-up|A later message that asks about something still open.
+Tone|The feeling a reader gets from your words.
+Call to action|The one thing you want the reader to do.
+Thread|A chain of messages on the same subject.
+@sheets
+Cell|One box in the grid, named by its column and row, such as B2.
+Formula|An instruction that starts with an equal sign and works out a value.
+Range|A group of cells next to each other, such as D2:D5.
+Locked reference|A cell address with dollar signs that stays the same when copied.
+Filter|A tool that hides rows that do not match what you ask for.
+Sort|To put rows in order by the values in one column.
+Header row|The top line that names what each column holds.
+Line chart|A picture that shows how a number changes over time.
+@media
+Claim|A statement that can be checked against evidence.
+Opinion|A statement of what someone thinks or likes.
+Original source|The first place where a fact or quotation was published.
+Sample|The group of people a survey really asked.
+Lateral reading|Opening other sites to learn about the one you are on.
+Bias|A lean toward one side that shapes what is said or left out.
+Altered media|A picture, voice or video changed to look real.
+Correction|A notice from a publisher that fixes an earlier mistake.
