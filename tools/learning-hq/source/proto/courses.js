@@ -1314,9 +1314,9 @@ People trust leaders whose actions match their stated standards.`,
     division:"original",
     category:"History",
     title:"Black History: Before Adam, Beyond the Chains",
-    description:"The story of African peoples and the diaspora from human origins in Africa to today: ancient Nile kingdoms, African science, empires, Africans in Europe and the Americas, the slave trade and its laws, Maroons, Haiti and Adwa, Reconstruction and Mississippi, and Pan-Africanism. Built from the book by Michael Shun McLaurin, fact-checked, with debated claims labeled.",
+    description:"Worldwide Black history from the first humans to today: ancient kingdoms, the Bible, Black people in North America before 1619, the slave trade and its laws, Haiti and Ethiopia, the first Black presidents, freedom movements in every region and around the world, COVID-19, how we honor the dead, and a timeline of every century. Choose your own state or country to see its history. Big claims are labeled by how well they are proven. Built from the book by Michael Shun McLaurin.",
     level:"High school",
-    duration:36,
+    duration:42,
     lessons:[
       {
         title:"Africa, the cradle of humanity",

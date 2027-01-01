@@ -144,6 +144,7 @@ function chArea(el){
   if (el.querySelector('.crumblink') || el.matches('.wf-series') || el.matches('.chead')) return 'top';
   if (id === 'lessons' || id === 'examples') return 'lessons';
   if (id === 'exam' || id === 'written' || inner.querySelector('[data-act=startSet][data-n]') && /practice test/i.test(inner.textContent.slice(0, 120))) return 'exam';
+  if (el.matches('.bh-place,.bh-tl')) return 'home';
   if (id === 'plan') return 'progress';
   if (cl.contains('tools') || id === 'projects') return 'tools';
   if (el.matches('p.note.small') && !inner.querySelector('h2')) return 'home';

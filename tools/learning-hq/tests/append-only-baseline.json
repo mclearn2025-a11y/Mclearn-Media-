@@ -50,7 +50,12 @@
       "units": 4
     },
     "learn/courses/black_history.json": {
-      "sha256": "a22f4d1795840732333c4a23e17c78dcbdc2813f17f23691d7991d36e2bc7c4a"
+      "id": "black_history",
+      "units": 10,
+      "questions": 80,
+      "unitPrefix": "8543002f5331c54b2e658ea77c9aeda406eae1c02f21440b534cb692ab72189a",
+      "bankPrefix": "13b39206ce26e94397ef9f2da3deb2dab3f844a45e28ba7d84a79d3ca913f98a",
+      "note": "Jan 1, 2027: owner asked for worldwide wording; lesson and question order unchanged."
     },
     "learn/courses/bloodborne.json": {
       "bankPrefix": "6d2cc532336eb4ad6e8adb005e0eb5d2e123f1d53d74e998dbceda0766a026e1",
