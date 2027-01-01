@@ -61,7 +61,7 @@ ${H}dark svg text,${H}light svg text{paint-order:stroke}
   /* Larger text must not push a page sideways. Anything that sticks out is allowed to wrap, grids become one column, and only
      if that is still not enough does the size step down, never below 120%. */
   let fitT = 0, fitting = false;
-  const zoomTo = z => { for (const c of doc.body.children) if (!/^mla/.test(c.id) && !/^(SCRIPT|STYLE|DIALOG)$/.test(c.tagName)) c.style.zoom = z === 100 ? '' : String(z / 100); };
+  const zoomTo = z => { root.style.setProperty('--mla-z', z / 100); for (const c of doc.body.children) if (!/^mla/.test(c.id) && !/^(SCRIPT|STYLE|DIALOG)$/.test(c.tagName)) c.style.zoom = z === 100 ? '' : String(z / 100); };
   const over = () => root.scrollWidth > innerWidth + 1;
   function fit(){
     fitting = true; try {
@@ -80,7 +80,7 @@ ${H}dark svg text,${H}light svg text{paint-order:stroke}
     for (const k of ['font', 'space', 'links', 'calm', 'big', 'focus']) root.classList.toggle('mla-' + k, !!P[k]);
     root.classList.toggle('mla-lg', P.size >= 150);
     root.classList.toggle('mla-dark', P.contrast === 'dark'); root.classList.toggle('mla-light', P.contrast === 'light');
-    for (const c of doc.body.children) if (!/^mla/.test(c.id) && !/^(SCRIPT|STYLE|DIALOG)$/.test(c.tagName)) c.style.zoom = P.size === 100 ? '' : String(P.size / 100);
+    zoomTo(P.size);
     if (P.ruler && !rul) { rul = doc.createElement('div'); rul.id = 'mla-rul'; rul.setAttribute('aria-hidden', 'true'); rul.style.top = '40vh'; doc.body.appendChild(rul); }
     if (!P.ruler && rul) { rul.remove(); rul = null; }
     if (P.calm) doc.querySelectorAll('video[autoplay]').forEach(v => { try { v.pause(); } catch (e) {} });
@@ -184,6 +184,9 @@ ${H}dark svg text,${H}light svg text{paint-order:stroke}
     const b = doc.createElement('button'); b.id = 'mla-open'; b.type = 'button'; b.setAttribute('aria-haspopup', 'dialog'); b.setAttribute('aria-label', t('Accessibility: choose how you use this', 'Accesibilidad: elige cómo usar esto'));
     b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4" r="1.6" fill="currentColor"/><path d="M4 8.5l8 1.5 8-1.5M12 10v4l-3.5 7M12 14l3.5 7"/></svg><b>' + t('Accessibility', 'Accesibilidad') + '</b>';
     b.onclick = open; const low = me && me.dataset.bottom; if (low) root.style.setProperty('--mla-b', low);
+    /* data-above="selector": sit just above a bar that is fixed to the bottom, such as a music player. */
+    const bar = me && me.dataset.above && doc.querySelector(me.dataset.above);
+    if (bar) { const up = () => { const r = bar.getBoundingClientRect(); root.style.setProperty('--mla-b', (r.height && r.bottom >= innerHeight - 4 ? Math.max(0, Math.round(innerHeight - r.top)) : 0) + 14 + 'px'); }; up(); if (window.ResizeObserver) new ResizeObserver(up).observe(bar); addEventListener('resize', up); addEventListener('mclearn-access', () => setTimeout(up, 200)); }
     doc.body.insertBefore(b, doc.body.firstChild); if (!doc.querySelector('.app')) doc.body.style.paddingBottom = 'calc(' + (parseFloat(getComputedStyle(doc.body).paddingBottom) || 0) + 'px + 76px)'; apply();
     new MutationObserver(() => { if (!fitting && (P.size !== 100 || P.space || P.big) && over()) fitSoon(); }).observe(doc.body, {childList:true, subtree:true});
     new MutationObserver(m => { if (P.size !== 100 && m.some(x => [...x.addedNodes].some(n => n.nodeType === 1 && !/^mla/.test(n.id)))) apply(); }).observe(doc.body, {childList:true});

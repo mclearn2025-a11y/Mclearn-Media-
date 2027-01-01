@@ -14,3 +14,4 @@ html.mla-lg .top{position:static;flex-wrap:wrap;height:auto}html.mla-lg .top .to
 html.mla-lg .tabs{zoom:.62}html.mla-lg .schoollink{display:block;padding-right:12px}html.mla-lg main{min-width:0;overflow-wrap:anywhere}html.mla-lg .schoollink,html.mla-lg .btn{white-space:normal;flex-wrap:wrap;max-width:100%;width:auto}html.mla-lg .schoollink *{min-width:0}html.mla-lg main :is(b,span){overflow-wrap:anywhere}html.mla-lg main h1{font-size:clamp(1.5rem,6vw,2.2rem)}
 html.mla-lg .st-course{min-width:0;width:auto;flex-wrap:wrap}html.mla-lg main :is(div,ul,section):has(> .st-course){grid-template-columns:minmax(0,1fr)}html.mla-lg .chead{grid-template-columns:minmax(0,1fr);flex-wrap:wrap}html.mla-lg .chead>*{min-width:0;max-width:100%}
 html.mla-lg .ch-head{flex-direction:column;align-items:stretch}html.mla-lg .ch-ht{width:100%;flex:none}
+html.mla-lg .side{height:calc(100dvh / var(--mla-z,1))}

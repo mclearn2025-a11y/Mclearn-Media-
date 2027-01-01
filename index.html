@@ -112,7 +112,7 @@
 
     /* ---------- Shell ---------- */
     .mc-shell {
-      display: grid; height: 100vh; min-height: 100vh; overflow: hidden;
+      display: grid; height: calc(100vh / var(--mla-z, 1)); height: calc(100dvh / var(--mla-z, 1)); overflow: hidden;
       grid-template-columns: 276px minmax(0, 1fr);
       grid-template-rows: calc(66px + var(--mc-safe-top)) minmax(0, 1fr) calc(84px + var(--mc-safe-bottom));
       grid-template-areas: "sidebar topbar" "sidebar stage" "dock dock";
@@ -568,7 +568,7 @@
 
     @media (max-width: 920px) {
       .mc-shell {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         grid-template-rows: calc(66px + var(--mc-safe-top)) minmax(0,1fr) calc(136px + var(--mc-safe-bottom));
         grid-template-areas: "topbar" "stage" "dock";
       }
@@ -594,6 +594,9 @@
       .mc-palette-cat { display: none; }
     }
     @media (max-width: 620px) {
+      .mc-topbar > * { min-width: 0; }
+      .mc-topbar > .mc-iconbtn { flex: none; }
+      .mc-topbar span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
       .mc-h2 { font-size: 2rem; }
       .mc-welcome, .mc-formcard, .mc-scenario, .mc-night { padding: 20px; }
       .mc-welcome-top { flex-direction: column; }
@@ -788,7 +791,7 @@
           <span class="mc-arena-text">
             <span class="mc-card-eyebrow">New &middot; Learning HQ <span class="mc-badge mc-badge--live" style="margin-left:6px">Live</span></span>
             <span class="mc-card-title">Study at the McLearn Media Learning Headquarters</span>
-            <span class="mc-card-body">Complete Praxis prep courses with timed practice exams in the real test format, a readiness check and an eight-week study plan &mdash; free, with progress saved in your browser. More courses are being added.</span>
+            <span class="mc-card-body">Ten schools with 46 full courses and 42 career starters: Praxis and college prep, trades, business, technology, healthcare, wellness and more, plus K&ndash;12 lessons. Free, with progress saved in your browser.</span>
           </span>
           <span class="mc-btn mc-btn--primary">Start learning &rarr;</span>
         </a>
@@ -1321,7 +1324,7 @@
     { room:'buildlog',   name:'Build Log',          state:'progress', note:'Structure ready. First entries pending.' },
     { room:'apphouse',   name:'App House',          state:'planned',  note:'Four tools specified. Nothing licensed yet.' },
     { room:null, href:'/podcast/', name:'Podcast Network', state:'live', note:'Plan shows, record episodes and export an RSS feed. Drafts stay in your browser.' },
-    { room:null, href:'/learn/', name:'Learning HQ', state:'live', note:'Two complete Praxis courses with timed practice exams. More courses being written.' },
+    { room:null, href:'/learn/', name:'Learning HQ', state:'live', note:'Ten schools, 46 full courses, 42 career starters and K-12 lessons.' },
     { room:null,         name:'McLearn Hub',        state:'planned',  note:'Member accounts are specified and deliberately not built. The campus stays open.' }
   ];
 
@@ -2628,6 +2631,6 @@ function mcQRSvg(text, px) {
   }
 })();
 </script>
-<script src="/learn/access.js" defer></script>
+<script src="/learn/access.js" data-above="[aria-label='Studio player']" defer></script>
 </body>
 </html>
