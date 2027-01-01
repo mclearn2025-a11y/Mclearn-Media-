@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "trades",
   "division": "original",
-  "title": "Welding and Fabrication Career Foundations",
+  "title": "Introduction to Welding and Fabrication",
   "tagline": "Explore fabrication drawings, quality concepts and apprenticeship readiness without operational welding instructions.",
-  "description": "Explore fabrication drawings, quality concepts and apprenticeship readiness without operational welding instructions. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally.",
+  "description": "Explore fabrication drawings, quality concepts and apprenticeship readiness without operational welding instructions. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally.",
   "objectives": [
     "Explain drawings and measurement and apply the key distinction to a fictional or authorized study example.",
     "Explain quality and safety culture and apply the key distinction to a fictional or authorized study example.",
     "Explain apprenticeship and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Name four common welding processes and say one thing that makes each different.",
+    "Figure out how many pieces you can cut from one bar, counting the metal the cut removes.",
+    "Put the steps of a fabrication job in order."
   ],
   "refs": [
     [
@@ -26,7 +29,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Drawings and measurement",
@@ -574,6 +577,207 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "Four common welding processes",
+          "objective": "Name four common welding processes and say one thing that makes each different.",
+          "content": "Most beginner programs teach four arc processes. In each one, electricity makes an arc, which is a very hot spark that melts metal.\n\nStick welding (SMAW) uses a short metal rod with a coating. The coating burns and protects the melted metal. It works outdoors, even in some wind. MIG welding (GMAW) feeds a wire from a spool while a gas protects the weld. It is fast and common in shops.\n\nFlux-cored welding (FCAW) also feeds a wire, but the wire has protection inside it. TIG welding (GTAW) uses a tungsten tip and a separate filler rod. It is slow and very neat, so it is used on thin metal and pipe.\n\nAll four need training in person. Arc light can burn eyes and skin, and fumes can harm your lungs.",
+          "example": "A farm needs a broken steel gate fixed outside on a windy day. Gas for MIG could blow away. A stick welder carries its own protection in the rod coating, so a trained welder may pick stick.",
+          "apply": "Make a four-row chart. List each process, what protects the weld, and one job it fits.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Arc",
+              "d": "A very hot electric spark that melts metal."
+            },
+            {
+              "t": "Shielding",
+              "d": "What keeps air away from melted metal, such as gas or a rod coating."
+            },
+            {
+              "t": "Filler metal",
+              "d": "Metal added to fill the joint."
+            }
+          ],
+          "teach": {
+            "talk": "Ask ten people what welding is and most will say \"melting metal together.\" That is right. But shops do it in several ways, and each way fits a different job."
+          },
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Make a four-row chart. List each process, what protects the weld, and one job it fits.",
+              "answer": "Stick: rod coating, outdoor repair. MIG: gas, shop work. Flux-cored: material inside the wire, thicker steel. TIG: gas, thin or neat work."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which process uses a coated rod and can work outdoors in some wind?",
+              "choices": [
+                "TIG welding (GTAW)",
+                "MIG welding (GMAW)",
+                "Stick welding (SMAW)"
+              ],
+              "answer": 2,
+              "explanation": "The rod's coating makes its own protection as it burns.",
+              "whyNot": [
+                [
+                  "TIG welding (GTAW)",
+                  "TIG needs gas around the weld, and wind can blow the gas away."
+                ],
+                [
+                  "MIG welding (GMAW)",
+                  "MIG uses gas from a tank, and wind can blow that away too."
+                ]
+              ],
+              "category": "Four common welding processes"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Shop math: cutting a bar",
+          "objective": "Figure out how many pieces you can cut from one bar, counting the metal the cut removes.",
+          "content": "The strip of metal a saw turns into dust is called the kerf. If the kerf is 1/8 inch, every cut uses up 1/8 inch of your bar.\n\nTo plan, add the kerf to the length of each piece. Then see how many of those fit in the bar.\n\nThe last piece may not need a cut after it, so always check the final piece by adding up what you used.\n\nMeasure twice before you cut. Metal you cut too short costs money and time.",
+          "example": "A bar is 120 inches. Each piece is 20 inches, and the kerf is 1/8 inch. Five pieces and five cuts use 5 × 20 1/8 = 100 5/8 inches. That leaves 19 3/8 inches, which is too short for a sixth piece. You get five.",
+          "apply": "A bar is 96 inches. You need 12-inch pieces and the kerf is 1/8 inch. How many whole pieces can you get?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Kerf",
+              "d": "The width of metal a cut removes."
+            },
+            {
+              "t": "Stock",
+              "d": "The full-length metal you start with."
+            },
+            {
+              "t": "Drop",
+              "d": "The leftover piece after cutting."
+            }
+          ],
+          "teach": {
+            "talk": "You have a 120-inch bar. You need 20-inch pieces. Six pieces, right? Not quite. The saw eats some metal every time it cuts."
+          },
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "A bar is 96 inches. You need 12-inch pieces and the kerf is 1/8 inch. How many whole pieces can you get?",
+              "answer": "Seven. Seven pieces and seven cuts use 7 × 12 1/8 = 84 7/8 inches. That leaves 11 1/8 inches, which is too short for an eighth piece."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "A 60-inch bar is cut into 20-inch pieces with a 1/8-inch kerf. How many full 20-inch pieces do you get?",
+              "choices": [
+                "Two",
+                "Three",
+                "Four"
+              ],
+              "answer": 0,
+              "explanation": "Two pieces and two cuts use 40 1/4 inches, leaving 19 3/4 inches. That is too short for a third.",
+              "whyNot": [
+                [
+                  "Three",
+                  "Three pieces would need 60 inches plus the metal lost to cuts."
+                ],
+                [
+                  "Four",
+                  "Four pieces would need 80 inches of metal."
+                ]
+              ],
+              "category": "Shop math: cutting a bar"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "From drawing to finished part",
+          "objective": "Put the steps of a fabrication job in order.",
+          "content": "Shops follow about the same path for most jobs. First, read the drawing and the order. Look for sizes, material and welding symbols. Ask about anything unclear.\n\nNext, pick and check the material, then measure, mark and cut. Clean the edges, because rust, oil and paint can ruin a weld.\n\nThen fit the parts. Small welds called tacks hold them in place. Check that corners are square before going on, because fixing a tack is easy and fixing a full weld is not.\n\nTrained welders finish the joints. Last, the part is cleaned, measured and inspected, and the results are written down.",
+          "example": "A table frame is tacked together. Before the full welds, Rosa measures both diagonals. One is 50 inches and one is 50 1/2. They should match in a square frame. She breaks one tack and fixes it in two minutes.",
+          "apply": "Put these in order: inspect, cut, read the drawing, tack, finish weld, clean the edges.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Fit-up",
+              "d": "Putting parts in place before welding."
+            },
+            {
+              "t": "Tack weld",
+              "d": "A small weld that holds parts for now."
+            },
+            {
+              "t": "Square",
+              "d": "Having true 90-degree corners."
+            }
+          ],
+          "teach": {
+            "talk": "A customer hands over a drawing of a steel table. What happens first? Not welding. Welding comes near the middle."
+          },
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Put these in order: inspect, cut, read the drawing, tack, finish weld, clean the edges.",
+              "answer": "Read the drawing, cut, clean the edges, tack, finish weld, inspect."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why check that a frame is square right after tacking?",
+              "choices": [
+                "Square frames do not need inspection",
+                "A small tack is easy to undo",
+                "The drawing is no longer needed"
+              ],
+              "answer": 1,
+              "explanation": "Problems are cheap to fix before the full welds go in.",
+              "whyNot": [
+                [
+                  "Square frames do not need inspection",
+                  "Every finished part still gets checked."
+                ],
+                [
+                  "The drawing is no longer needed",
+                  "The drawing guides every step, even the last check."
+                ]
+              ],
+              "category": "From drawing to finished part"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -732,22 +936,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "Which process uses a coated rod and can work outdoors in some wind?",
+      "choices": [
+        "TIG welding (GTAW)",
+        "MIG welding (GMAW)",
+        "Stick welding (SMAW)"
+      ],
+      "answer": 2,
+      "explanation": "The rod's coating makes its own protection as it burns.",
+      "whyNot": [
+        [
+          "TIG welding (GTAW)",
+          "TIG needs gas around the weld, and wind can blow the gas away."
+        ],
+        [
+          "MIG welding (GMAW)",
+          "MIG uses gas from a tank, and wind can blow that away too."
+        ]
+      ],
+      "category": "Four common welding processes"
+    },
+    {
+      "q": "A 60-inch bar is cut into 20-inch pieces with a 1/8-inch kerf. How many full 20-inch pieces do you get?",
+      "choices": [
+        "Two",
+        "Three",
+        "Four"
+      ],
+      "answer": 0,
+      "explanation": "Two pieces and two cuts use 40 1/4 inches, leaving 19 3/4 inches. That is too short for a third.",
+      "whyNot": [
+        [
+          "Three",
+          "Three pieces would need 60 inches plus the metal lost to cuts."
+        ],
+        [
+          "Four",
+          "Four pieces would need 80 inches of metal."
+        ]
+      ],
+      "category": "Shop math: cutting a bar"
+    },
+    {
+      "q": "Why check that a frame is square right after tacking?",
+      "choices": [
+        "Square frames do not need inspection",
+        "A small tack is easy to undo",
+        "The drawing is no longer needed"
+      ],
+      "answer": 1,
+      "explanation": "Problems are cheap to fix before the full welds go in.",
+      "whyNot": [
+        [
+          "Square frames do not need inspection",
+          "Every finished part still gets checked."
+        ],
+        [
+          "The drawing is no longer needed",
+          "The drawing guides every step, even the last check."
+        ]
+      ],
+      "category": "From drawing to finished part"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

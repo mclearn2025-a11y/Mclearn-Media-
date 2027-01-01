@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "health",
   "division": "original",
-  "title": "Practical Nursing (LPN/LVN) Foundations",
+  "title": "Introduction to Practical Nursing (LPN/LVN)",
   "tagline": "Explore practical nursing, scope, clear documentation and preparation for an approved program.",
-  "description": "Explore practical nursing, scope, clear documentation and preparation for an approved program. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "description": "Explore practical nursing, scope, clear documentation and preparation for an approved program. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
   "objectives": [
     "Explain role and scope and apply the key distinction to a fictional or authorized study example.",
     "Explain documentation literacy and apply the key distinction to a fictional or authorized study example.",
     "Explain program readiness and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Describe an LPN's role and who they work with.",
+    "Give a clear report using four parts.",
+    "Compare the LPN path with two other health jobs."
   ],
   "refs": [
     [
@@ -30,7 +33,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Role and scope",
@@ -602,6 +605,219 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "What an LPN does",
+          "objective": "Describe an LPN's role and who they work with.",
+          "content": "LPN means licensed practical nurse. In Texas and California the name is LVN. They give basic nursing care and work under a registered nurse, a doctor or another licensed leader.\n\nThey check on patients, help with daily care, give many medicines when the law and training allow, and report changes.\n\nEach state writes its own rules about what an LPN may do. This is called scope of practice.\n\nMost programs take about a year. Then comes a national test, the NCLEX-PN. Many LPNs work in long-term care, clinics and home care.",
+          "example": "An LPN sees that Mr. Hall is more sleepy than yesterday and did not eat. She does not guess the cause. She checks him, writes down what she sees and calls the RN right away.",
+          "apply": "Look at the story of Mr. Hall. Which facts would you report?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "LPN",
+              "d": "A licensed practical nurse."
+            },
+            {
+              "t": "Scope of practice",
+              "d": "What your license lets you do."
+            },
+            {
+              "t": "NCLEX-PN",
+              "d": "The national test to become a practical nurse."
+            }
+          ],
+          "teach": {
+            "talk": "In a nursing home at 7 a.m., one nurse knows every resident by name. Very often, that nurse is an LPN."
+          },
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Look at the story of Mr. Hall. Which facts would you report?",
+              "answer": "He is more sleepy than yesterday and did not eat breakfast. Add the time and what you checked."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Who decides what an LPN may do in your state?",
+              "choices": [
+                "The newest worker",
+                "The state, through its nursing law and board",
+                "Each patient"
+              ],
+              "answer": 1,
+              "explanation": "Each state sets its own scope.",
+              "whyNot": [
+                [
+                  "The newest worker",
+                  "Scope does not come from coworkers."
+                ],
+                [
+                  "Each patient",
+                  "A patient can say no to care but cannot change the law."
+                ]
+              ],
+              "category": "What an LPN does"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "A report that keeps people safe",
+          "objective": "Give a clear report using four parts.",
+          "content": "Many teams use SBAR. Situation: what is happening now? Background: what should they know about this person? Assessment: what did you see or measure? Recommendation: what do you need?\n\nKeep it short. Have the chart open. Say numbers with their units.\n\nThen have the other person repeat the key facts. That catches mistakes.\n\nIf you are worried and no one listens, go up the chain. Speaking up is part of the job.",
+          "example": "\"This is Kay on Hall B. Mr. Hall is very sleepy this morning. He is 82 and had a fall on Monday. His pulse is 104, and yesterday it was 76. He did not eat. I would like you to come see him now.\"",
+          "apply": "Turn this into SBAR: Mrs. Ortiz, 70, had knee surgery yesterday. Her pain went from 3 to 8 in an hour.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "SBAR",
+              "d": "Situation, background, assessment, recommendation."
+            },
+            {
+              "t": "Read back",
+              "d": "Repeating what you heard to check it."
+            },
+            {
+              "t": "Chain of command",
+              "d": "Who to call next when you need help."
+            }
+          ],
+          "teach": {
+            "talk": "\"He's just not himself.\" That is a real worry, but the nurse on the phone needs more. Here is a shape for it."
+          },
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Turn this into SBAR: Mrs. Ortiz, 70, had knee surgery yesterday. Her pain went from 3 to 8 in an hour.",
+              "answer": "S: Pain jumped from 3 to 8 in an hour. B: 70, knee surgery yesterday. A: Pain is 8 out of 10 now. R: Please come and check her."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which part of SBAR says what you need?",
+              "choices": [
+                "Background",
+                "Situation",
+                "Recommendation"
+              ],
+              "answer": 2,
+              "explanation": "It asks for a clear next step.",
+              "whyNot": [
+                [
+                  "Background",
+                  "That is the history."
+                ],
+                [
+                  "Situation",
+                  "That says what is happening now."
+                ]
+              ],
+              "category": "A report that keeps people safe"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Is this path right for me?",
+          "objective": "Compare the LPN path with two other health jobs.",
+          "content": "A nurse aide trains for weeks and helps with bathing, eating and moving. An LPN studies for about a year and gives basic nursing care. An RN studies for two to four years, plans care and leads.\n\nMany people climb. An aide becomes an LPN. An LPN takes a bridge program and becomes an RN.\n\nBefore you pay, check three things. Is the program approved by your state's board of nursing? What is the full cost? Do its credits count later if you go on?",
+          "example": "Program A costs $6,000 but is not approved by the state board. Its graduates could not take the license test. Program B costs $9,000 and is approved. The cheaper one is worth nothing for this goal.",
+          "apply": "Write one question to ask a program about each of these: approval, cost and credits.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Approved program",
+              "d": "One the state board accepts."
+            },
+            {
+              "t": "Bridge program",
+              "d": "A shorter path from one license to the next."
+            },
+            {
+              "t": "Credits",
+              "d": "Units of college work that may count at another school."
+            }
+          ],
+          "teach": {
+            "talk": "A year of school sounds good. But what comes after? Look at the whole road before you step on it."
+          },
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write one question to ask a program about each of these: approval, cost and credits.",
+              "answer": "Are you approved by the state board of nursing? What is the full cost with books and fees? Which colleges accept your credits?"
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should you check first about a program?",
+              "choices": [
+                "That the state board approves it",
+                "That its website is pretty",
+                "That it has no homework"
+              ],
+              "answer": 0,
+              "explanation": "Without that, you may not be able to take the test.",
+              "whyNot": [
+                [
+                  "That its website is pretty",
+                  "Looks tell you nothing about the license."
+                ],
+                [
+                  "That it has no homework",
+                  "Nursing takes study."
+                ]
+              ],
+              "category": "Is this path right for me?"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -760,22 +976,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "Who decides what an LPN may do in your state?",
+      "choices": [
+        "The newest worker",
+        "The state, through its nursing law and board",
+        "Each patient"
+      ],
+      "answer": 1,
+      "explanation": "Each state sets its own scope.",
+      "whyNot": [
+        [
+          "The newest worker",
+          "Scope does not come from coworkers."
+        ],
+        [
+          "Each patient",
+          "A patient can say no to care but cannot change the law."
+        ]
+      ],
+      "category": "What an LPN does"
+    },
+    {
+      "q": "Which part of SBAR says what you need?",
+      "choices": [
+        "Background",
+        "Situation",
+        "Recommendation"
+      ],
+      "answer": 2,
+      "explanation": "It asks for a clear next step.",
+      "whyNot": [
+        [
+          "Background",
+          "That is the history."
+        ],
+        [
+          "Situation",
+          "That says what is happening now."
+        ]
+      ],
+      "category": "A report that keeps people safe"
+    },
+    {
+      "q": "What should you check first about a program?",
+      "choices": [
+        "That the state board approves it",
+        "That its website is pretty",
+        "That it has no homework"
+      ],
+      "answer": 0,
+      "explanation": "Without that, you may not be able to take the test.",
+      "whyNot": [
+        [
+          "That its website is pretty",
+          "Looks tell you nothing about the license."
+        ],
+        [
+          "That it has no homework",
+          "Nursing takes study."
+        ]
+      ],
+      "category": "Is this path right for me?"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

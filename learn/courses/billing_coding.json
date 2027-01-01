@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "health",
   "division": "original",
-  "title": "Medical Billing and Coding Foundations",
+  "title": "Introduction to Medical Billing and Coding",
   "tagline": "Learn the distinction between clinical documentation, code systems, billing workflow and ethical review.",
-  "description": "Learn the distinction between clinical documentation, code systems, billing workflow and ethical review. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "description": "Learn the distinction between clinical documentation, code systems, billing workflow and ethical review. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
   "objectives": [
     "Explain claims and code systems and apply the key distinction to a fictional or authorized study example.",
     "Explain denials and corrections and apply the key distinction to a fictional or authorized study example.",
     "Explain confidentiality and credentials and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Explain what the two main kinds of medical codes say.",
+    "Work out a patient's share of a bill.",
+    "Follow a claim from the visit to the payment, and fix one that is denied."
   ],
   "refs": [
     [
@@ -22,7 +25,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Claims and code systems",
@@ -546,6 +549,195 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "Turning care into codes",
+          "objective": "Explain what the two main kinds of medical codes say.",
+          "content": "Two kinds of codes do most of the work. Diagnosis codes, called ICD-10-CM, say why the person came. Procedure codes, called CPT, say what was done. A third set, HCPCS Level II, covers supplies, drugs and some services.\n\nThe two must fit together. A cast code with a diagnosis of \"sore throat\" makes no sense, and the claim will be turned down.\n\nCode only what is written in the record. If it is not written, you cannot code it. If it is not clear, ask the provider. Never guess.",
+          "example": "The record says: fell on ice, broken left wrist, cast put on. The diagnosis code says broken wrist, left side. The procedure code says cast. Together they tell one clear story.",
+          "apply": "Why or what? \"Strep throat.\" \"Throat swab test.\" \"Sprained ankle.\"\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "ICD-10-CM",
+              "d": "Codes for why the person came."
+            },
+            {
+              "t": "CPT",
+              "d": "Codes for what was done."
+            },
+            {
+              "t": "Claim",
+              "d": "The bill sent to an insurance company."
+            }
+          ],
+          "teach": {
+            "talk": "A doctor writes, \"Broken wrist. Put on a cast.\" An insurance company wants numbers. Someone has to turn one into the other."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Why or what? \"Strep throat.\" \"Throat swab test.\" \"Sprained ankle.\"",
+              "answer": "Why. What. Why."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "The record is not clear about which arm was hurt. What should a coder do?",
+              "choices": [
+                "Pick the right arm",
+                "Leave the claim blank",
+                "Ask the provider"
+              ],
+              "answer": 2,
+              "explanation": "Codes must come from the record.",
+              "whyNot": [
+                [
+                  "Pick the right arm",
+                  "A guess can be wrong, and it is not allowed."
+                ],
+                [
+                  "Leave the claim blank",
+                  "A blank claim will not be paid."
+                ]
+              ],
+              "category": "Turning care into codes"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Who pays what?",
+          "objective": "Work out a patient's share of a bill.",
+          "content": "The charge is the provider's full price. The allowed amount is what the insurance plan has agreed to. When the provider is in the plan, the difference is usually written off. Nobody pays it.\n\nThen the patient's share: a deductible is what they pay first each year. Coinsurance is a percent they pay after that. A copay is a set amount for a visit.\n\nThe letter that explains this is an EOB, an explanation of benefits. It is not a bill.\n\nExplain it kindly. People are often scared of these numbers.",
+          "example": "Charge: $400. Allowed: $200. Write-off: $200. The deductible is already met. Coinsurance is 20%: 0.20 × $200 = $40. Insurance pays $160, and the patient pays $40.",
+          "apply": "The allowed amount is $150, the deductible is met and coinsurance is 10%. What does the patient owe?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Allowed amount",
+              "d": "The price the plan agreed to."
+            },
+            {
+              "t": "Deductible",
+              "d": "What you pay first each year before the plan pays."
+            },
+            {
+              "t": "Coinsurance",
+              "d": "The percent you pay after that."
+            }
+          ],
+          "teach": {
+            "talk": "The bill says $400. Insurance paid $160. The patient owes $40. Where did the other $200 go?"
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "The allowed amount is $150, the deductible is met and coinsurance is 10%. What does the patient owe?",
+              "answer": "0.10 × $150 = $15."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "The allowed amount is $300, and coinsurance is 20%. What does the patient owe if the deductible is met?",
+              "choices": [
+                "$60",
+                "$300",
+                "$20"
+              ],
+              "answer": 0,
+              "explanation": "0.20 × $300 = $60.",
+              "whyNot": [
+                [
+                  "$300",
+                  "That is the whole allowed amount."
+                ],
+                [
+                  "$20",
+                  "20 is the percent, not the dollars."
+                ]
+              ],
+              "category": "Who pays what?"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "A claim's life",
+          "objective": "Follow a claim from the visit to the payment, and fix one that is denied.",
+          "content": "It starts at the front desk with the right name, birth date and insurance number. After the visit, the record is coded. A claim is checked by a computer and sent. The plan pays it, denies it or asks for more.\n\nIf it is denied, read the reason. Common ones: wrong ID number, sent too late, missing approval, or codes that do not fit. Fix the true problem and send it again, or appeal.\n\nNever change a code just to get paid. That is fraud, even if someone tells you to.\n\nTrack the reasons. If half are ID errors, fix the front desk, not the claims.",
+          "example": "Of 40 denials, 18 had a wrong ID number. That is 45%. The office began asking to see the card at each visit. The next month there were only 6.",
+          "apply": "A claim is denied because the birth date is wrong. What do you do?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Denial",
+              "d": "When the plan says it will not pay."
+            },
+            {
+              "t": "Appeal",
+              "d": "Asking the plan to look again."
+            },
+            {
+              "t": "Fraud",
+              "d": "Lying to get money."
+            }
+          ],
+          "teach": {
+            "talk": "\"Denied.\" It sounds final. Often it is a typo."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "A claim is denied because the birth date is wrong. What do you do?",
+              "answer": "Check the right date with the patient, fix it and send the claim again."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Your boss says to use a different code so the plan will pay more. The record does not support it. What is true?",
+              "choices": [
+                "Codes do not matter",
+                "It would be fraud",
+                "It is fine if the boss says so"
+              ],
+              "answer": 1,
+              "explanation": "A code must match what really happened.",
+              "whyNot": [
+                [
+                  "Codes do not matter",
+                  "They decide payment and become part of the record."
+                ],
+                [
+                  "It is fine if the boss says so",
+                  "You can be held responsible too."
+                ]
+              ],
+              "category": "A claim's life"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -704,22 +896,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "The record is not clear about which arm was hurt. What should a coder do?",
+      "choices": [
+        "Pick the right arm",
+        "Leave the claim blank",
+        "Ask the provider"
+      ],
+      "answer": 2,
+      "explanation": "Codes must come from the record.",
+      "whyNot": [
+        [
+          "Pick the right arm",
+          "A guess can be wrong, and it is not allowed."
+        ],
+        [
+          "Leave the claim blank",
+          "A blank claim will not be paid."
+        ]
+      ],
+      "category": "Turning care into codes"
+    },
+    {
+      "q": "The allowed amount is $300, and coinsurance is 20%. What does the patient owe if the deductible is met?",
+      "choices": [
+        "$60",
+        "$300",
+        "$20"
+      ],
+      "answer": 0,
+      "explanation": "0.20 × $300 = $60.",
+      "whyNot": [
+        [
+          "$300",
+          "That is the whole allowed amount."
+        ],
+        [
+          "$20",
+          "20 is the percent, not the dollars."
+        ]
+      ],
+      "category": "Who pays what?"
+    },
+    {
+      "q": "Your boss says to use a different code so the plan will pay more. The record does not support it. What is true?",
+      "choices": [
+        "Codes do not matter",
+        "It would be fraud",
+        "It is fine if the boss says so"
+      ],
+      "answer": 1,
+      "explanation": "A code must match what really happened.",
+      "whyNot": [
+        [
+          "Codes do not matter",
+          "They decide payment and become part of the record."
+        ],
+        [
+          "It is fine if the boss says so",
+          "You can be held responsible too."
+        ]
+      ],
+      "category": "A claim's life"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

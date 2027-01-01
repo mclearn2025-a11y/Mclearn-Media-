@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "health",
   "division": "original",
-  "title": "Sterile Processing Foundations",
+  "title": "Introduction to Sterile Processing",
   "tagline": "Study instrument flow, traceability and quality systems; supervised processing and credential-specific preparation are separate.",
-  "description": "Study instrument flow, traceability and quality systems; supervised processing and credential-specific preparation are separate. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "description": "Study instrument flow, traceability and quality systems; supervised processing and credential-specific preparation are separate. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
   "objectives": [
     "Explain contamination and flow and apply the key distinction to a fictional or authorized study example.",
     "Explain tracking and quality and apply the key distinction to a fictional or authorized study example.",
     "Explain cRCST and CBSPD pathway and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Tell the difference between clean, disinfected and sterile.",
+    "Explain why tools move one way from dirty to clean.",
+    "Explain how workers prove that a load is sterile."
   ],
   "refs": [
     [
@@ -22,7 +25,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Contamination and flow",
@@ -546,6 +549,195 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "Clean, disinfected, sterile",
+          "objective": "Tell the difference between clean, disinfected and sterile.",
+          "content": "Cleaning takes off dirt you can see, such as food or blood. Disinfecting kills most germs. Sterilizing kills all of them, even tough ones called spores.\n\nThe order matters. You cannot sterilize something that is still dirty, because germs can hide under the dirt.\n\nHow clean something must be depends on where it goes. Things that touch healthy skin need less. Things that go inside the body must be sterile.\n\nSterile processing workers do this for every tool in surgery. Patients never meet them, but they trust them with their lives.",
+          "example": "A blood pressure cuff touches skin, so it is cleaned and disinfected. A surgeon's clamp goes inside the body, so it must be sterilized. Same hospital, different rules.",
+          "apply": "Which needs to be sterile: a bedside table, a surgical scissors, a stethoscope?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Disinfect",
+              "d": "Kill most germs on a surface."
+            },
+            {
+              "t": "Sterile",
+              "d": "Free of all living germs."
+            },
+            {
+              "t": "Spore",
+              "d": "A tough form of some germs that is hard to kill."
+            }
+          ],
+          "teach": {
+            "talk": "Your kitchen looks clean. Would you have surgery with a fork from your drawer? Here is why not."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Which needs to be sterile: a bedside table, a surgical scissors, a stethoscope?",
+              "answer": "The surgical scissors, because they go inside the body."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why must a tool be cleaned before it is sterilized?",
+              "choices": [
+                "It does not need to be",
+                "Dirt can hide germs from the process",
+                "To make it shine"
+              ],
+              "answer": 1,
+              "explanation": "Steam or gas may not reach them.",
+              "whyNot": [
+                [
+                  "It does not need to be",
+                  "Skipping it can leave germs alive."
+                ],
+                [
+                  "To make it shine",
+                  "Shine does not matter to germs."
+                ]
+              ],
+              "category": "Clean, disinfected, sterile"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "One way only",
+          "objective": "Explain why tools move one way from dirty to clean.",
+          "content": "Used tools come into the dirty area, called decontamination. Workers there wear heavy protection. They take tools apart, clean them and check them.\n\nThe tools pass through to the clean side. Workers look at each one under light and a magnifier. Does it open? Is it sharp? Is anything stuck in it? Then they build the set from a list and wrap it.\n\nIt goes into the sterilizer. After that it is stored with care until it is needed.\n\nOne way in, one way out. That is how clean things stay clean.",
+          "example": "On the clean side, a worker sees a tiny brown spot in a hinge. She does not wipe it and go on. The whole tool goes back to the dirty side to start again.",
+          "apply": "Put these in order: sterilize, take apart and clean, store, inspect and pack.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Decontamination",
+              "d": "Cleaning used tools so they are safe to handle."
+            },
+            {
+              "t": "Tray",
+              "d": "A set of tools packed together."
+            },
+            {
+              "t": "Sterilizer",
+              "d": "A machine that kills all germs."
+            }
+          ],
+          "teach": {
+            "talk": "There is a wall down the middle of the department. Dirty on one side. Clean on the other. Nobody carries a tool backward."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Put these in order: sterilize, take apart and clean, store, inspect and pack.",
+              "answer": "Take apart and clean, inspect and pack, sterilize, store."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "A worker finds a spot of dirt on a tool on the clean side. What should happen?",
+              "choices": [
+                "Wipe it with a cloth",
+                "Put it at the bottom of the tray",
+                "Send it back to the start"
+              ],
+              "answer": 2,
+              "explanation": "It must be fully cleaned before it goes on.",
+              "whyNot": [
+                [
+                  "Wipe it with a cloth",
+                  "That is not real cleaning."
+                ],
+                [
+                  "Put it at the bottom of the tray",
+                  "That hides a danger to a patient."
+                ]
+              ],
+              "category": "One way only"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Prove it",
+          "objective": "Explain how workers prove that a load is sterile.",
+          "content": "First, the machine prints the time, heat and pressure. Second, special tape or strips change color when they meet the right conditions. Third, a test holds real, very tough spores. If they die, everything else should be dead too.\n\nEach tray gets a number. The number links it to the day, the machine, the worker and the patient.\n\nIf a test fails, that number lets the hospital find every tray from that load and pull it back.\n\nSo the writing is not extra. It is part of keeping people safe.",
+          "example": "A spore test from load 14 fails. The records show six trays came from load 14. Four are on the shelf, and two are in surgery rooms, not opened yet. All six come back in 15 minutes.",
+          "apply": "Why is color-changing tape alone not enough proof?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Indicator",
+              "d": "Tape or a strip that changes color."
+            },
+            {
+              "t": "Biological test",
+              "d": "A test with real spores to prove the machine works."
+            },
+            {
+              "t": "Recall",
+              "d": "Pulling items back because they may not be safe."
+            }
+          ],
+          "teach": {
+            "talk": "You cannot see germs. So how do you know the machine worked? You need proof, and more than one kind."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Why is color-changing tape alone not enough proof?",
+              "answer": "It shows the outside met the heat. It does not prove that every germ inside was killed."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "A test shows that a load failed. What makes it possible to find every tray?",
+              "choices": [
+                "The load number in the records",
+                "The worker's good memory",
+                "The color of the shelf"
+              ],
+              "answer": 0,
+              "explanation": "It links each tray to that load.",
+              "whyNot": [
+                [
+                  "The worker's good memory",
+                  "People forget. Records do not."
+                ],
+                [
+                  "The color of the shelf",
+                  "Shelves do not track loads."
+                ]
+              ],
+              "category": "Prove it"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -704,22 +896,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "Why must a tool be cleaned before it is sterilized?",
+      "choices": [
+        "It does not need to be",
+        "Dirt can hide germs from the process",
+        "To make it shine"
+      ],
+      "answer": 1,
+      "explanation": "Steam or gas may not reach them.",
+      "whyNot": [
+        [
+          "It does not need to be",
+          "Skipping it can leave germs alive."
+        ],
+        [
+          "To make it shine",
+          "Shine does not matter to germs."
+        ]
+      ],
+      "category": "Clean, disinfected, sterile"
+    },
+    {
+      "q": "A worker finds a spot of dirt on a tool on the clean side. What should happen?",
+      "choices": [
+        "Wipe it with a cloth",
+        "Put it at the bottom of the tray",
+        "Send it back to the start"
+      ],
+      "answer": 2,
+      "explanation": "It must be fully cleaned before it goes on.",
+      "whyNot": [
+        [
+          "Wipe it with a cloth",
+          "That is not real cleaning."
+        ],
+        [
+          "Put it at the bottom of the tray",
+          "That hides a danger to a patient."
+        ]
+      ],
+      "category": "One way only"
+    },
+    {
+      "q": "A test shows that a load failed. What makes it possible to find every tray?",
+      "choices": [
+        "The load number in the records",
+        "The worker's good memory",
+        "The color of the shelf"
+      ],
+      "answer": 0,
+      "explanation": "It links each tray to that load.",
+      "whyNot": [
+        [
+          "The worker's good memory",
+          "People forget. Records do not."
+        ],
+        [
+          "The color of the shelf",
+          "Shelves do not track loads."
+        ]
+      ],
+      "category": "Prove it"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

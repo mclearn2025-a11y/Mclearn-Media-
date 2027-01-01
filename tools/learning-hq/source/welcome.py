@@ -31,7 +31,7 @@ DOORS = [('Pass a big test', 'Praxis, ACT, SAT, GED, WorkKeys', './#enroll'), ('
 CLIPS = [('These Regrets', 'Southern soul', 'these-regrets.mp3'), ('Who Got Your Back', 'Soul and rap', 'who-got-your-back.mp3'), ('Thank You (Remix)', 'Trap-soul duet', 'thank-you-remix.mp3')]
 COVERS = [('mclearn-media', 'McLearn Media'), ('the-accidental-executive', 'The Accidental Executive'), ('the-highway-80-ledger', 'The Highway 80 Ledger'), ('the-masters-hand', "The Master's Hand"), ('before-i-knew-your-name', 'Before I Knew Your Name'), ('the-silent-tithe', 'The Silent Tithe')]
 SUBHEAD = ('Prepare for your teacher exam. Build ACT readiness. Start the business. Finish the album. '
-           'McLearn Media brings together {full} extended courses, {primers} short career foundations, {lessons} lessons and {questions} practice questions '
+           'McLearn Media brings together {full} extended courses, {primers} introductory classes, {lessons} lessons and {questions} practice questions '
            'in one place, on any phone, tablet, Chromebook or computer.')
 FEATURED = ['praxis5001', 'act', 'sat', 'financial_literacy', 'music', 'black_history']
 SAMPLE_FROM = ['praxis5205', 'act', 'financial_literacy', 'sat', 'workkeys', 'entrepreneurship', 'black_history', 'praxis_plt']
@@ -399,7 +399,7 @@ def build(out_path):
     head_words = HEADLINE.split('. ')
     parts = [w if w.endswith('.') else w + '.' for w in head_words]
     h1 = ''.join(f'<span>{e(w)}</span>' for w in parts[:-1]) + f'<span><em>{e(parts[-1])}</em></span>' if len(parts) > 1 else e(HEADLINE)
-    desc = f'McLearn Media: {len(courses)} courses and career foundations, from Praxis, ACT and SAT prep to business, money, music and film. {num(questions)} practice questions with every answer explained.'
+    desc = f'McLearn Media: {len(courses)} courses and introductory classes, from Praxis, ACT and SAT prep to business, money, music and film. {num(questions)} practice questions with every answer explained.'
 
     # The front page scene and sections (front.css, front.js, tour-art.js)
     fcss = open(os.path.join(HERE, 'front.css'), encoding='utf-8').read()
@@ -501,7 +501,7 @@ def build(out_path):
 
 <section class="s" id="courses" aria-labelledby="ch"><div class="wrap">
   <div class="head"><h2 id="ch">{num(lessons)} lessons, and no wrong answer goes unexplained.</h2>
-  <p>Full courses run from the first idea to a final test. Career starters are short, with six lessons each. {explained_line}</p></div>
+  <p>Full courses run from the first idea to a final test. Introductory career classes have nine lessons, a project and a final test. {explained_line}</p></div>
   <div class="cards">{''.join(course_card(i) for i in FEATURED)}</div>
   <div class="allc"><a class="btn dark" href="./#schools">See all {len(courses)} courses {ico('arrow')}</a></div>
   <div class="inside" id="how">{ins}</div>

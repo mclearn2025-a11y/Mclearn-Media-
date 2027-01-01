@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "health",
   "division": "original",
-  "title": "Bloodborne Pathogens Awareness",
+  "title": "Introduction to Bloodborne Pathogens",
   "tagline": "Learn occupational exposure-control concepts and why employer-specific safety training is necessary.",
-  "description": "Learn occupational exposure-control concepts and why employer-specific safety training is necessary. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "description": "Learn occupational exposure-control concepts and why employer-specific safety training is necessary. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
   "objectives": [
     "Explain exposure control and apply the key distinction to a fictional or authorized study example.",
     "Explain control hierarchy and apply the key distinction to a fictional or authorized study example.",
     "Explain exposure reporting and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Name three bloodborne germs and how they do and do not spread.",
+    "Explain universal precautions and protective gear.",
+    "List what to do right after an exposure."
   ],
   "refs": [
     [
@@ -26,7 +29,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Exposure control",
@@ -574,6 +577,207 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "Three germs to know",
+          "objective": "Name three bloodborne germs and how they do and do not spread.",
+          "content": "Bloodborne pathogens are germs carried in blood and some other body fluids. The three that matter most at work are hepatitis B, hepatitis C and HIV. The first two harm the liver. HIV attacks the body's defenses.\n\nAt work they spread when infected blood gets in through a needle stick, a cut, broken skin, or the eyes, nose or mouth.\n\nThey do not spread by hugging, shaking hands, or sharing a toilet or a table.\n\nThere is a vaccine for hepatitis B. Hepatitis C can be cured with medicine in most people. HIV can be controlled with medicine.",
+          "example": "A coworker is afraid to sit by someone who has hepatitis C. You can say, \"It spreads through blood, not by sitting together.\" Facts are kinder than fear.",
+          "apply": "Risky or not? A needle stick. A handshake. Blood in the eye. Sharing a table.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Pathogen",
+              "d": "A germ that can make you sick."
+            },
+            {
+              "t": "Hepatitis",
+              "d": "A disease that harms the liver."
+            },
+            {
+              "t": "HIV",
+              "d": "A virus that attacks the body's defenses."
+            }
+          ],
+          "teach": {
+            "talk": "You can hug a person who has HIV. You can share a lunch table. So how does it spread? Let's clear it up."
+          },
+          "sources": [
+            [
+              "OSHA — Bloodborne Pathogens",
+              "https://www.osha.gov/bloodborne-pathogens"
+            ],
+            [
+              "OSHA — Bloodborne Pathogens quick reference",
+              "https://www.osha.gov/bloodborne-pathogens/quick-reference"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Risky or not? A needle stick. A handshake. Blood in the eye. Sharing a table.",
+              "answer": "Risky. Not. Risky. Not."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "How can a bloodborne germ get into a worker's body?",
+              "choices": [
+                "By sitting nearby",
+                "Through a needle stick",
+                "By shaking hands"
+              ],
+              "answer": 1,
+              "explanation": "It puts blood straight under the skin.",
+              "whyNot": [
+                [
+                  "By sitting nearby",
+                  "It does not float through the air from sitting near someone."
+                ],
+                [
+                  "By shaking hands",
+                  "Whole, healthy skin keeps it out."
+                ]
+              ],
+              "category": "Three germs to know"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Treat all blood the same way",
+          "objective": "Explain universal precautions and protective gear.",
+          "content": "You cannot tell who carries a germ by looking. Many people do not know it themselves. So treat all blood as if it could infect you. That is called universal precautions.\n\nWear the right gear: gloves for blood, and eye and face protection if it could splash. Your employer has to give it to you for free.\n\nNever bend or put a cap back on a used needle with two hands. Drop it in a sharps box close by. Do not overfill the box.\n\nDo not eat, drink or put on lip balm where blood may be. Clean your hands after you take off gloves.",
+          "example": "A sharps box is filled past the line. A worker tries to push one more in, and a needle pokes out. The right step is to close it, swap it for a new one and never push.",
+          "apply": "There is a small puddle of blood in the hall. What should you do first?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Universal precautions",
+              "d": "Treat all blood as if it could infect you."
+            },
+            {
+              "t": "PPE",
+              "d": "Gear that protects you, such as gloves and eye shields."
+            },
+            {
+              "t": "Sharps container",
+              "d": "A hard box for needles and blades."
+            }
+          ],
+          "teach": {
+            "talk": "He looks healthy. She looks sick. Which blood is safe to touch? Neither one."
+          },
+          "sources": [
+            [
+              "OSHA — Bloodborne Pathogens",
+              "https://www.osha.gov/bloodborne-pathogens"
+            ],
+            [
+              "OSHA — Bloodborne Pathogens quick reference",
+              "https://www.osha.gov/bloodborne-pathogens/quick-reference"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "There is a small puddle of blood in the hall. What should you do first?",
+              "answer": "Keep people away and put on gloves, or call the trained person. Then follow your workplace's clean-up steps."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why treat all blood as risky?",
+              "choices": [
+                "It is always infected",
+                "It stains clothes",
+                "You cannot tell by looking"
+              ],
+              "answer": 2,
+              "explanation": "Many people do not know they are infected.",
+              "whyNot": [
+                [
+                  "It is always infected",
+                  "It usually is not, but you cannot know."
+                ],
+                [
+                  "It stains clothes",
+                  "Stains are not the main danger."
+                ]
+              ],
+              "category": "Treat all blood the same way"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "If it happens to you",
+          "objective": "List what to do right after an exposure.",
+          "content": "Wash a stick or a cut with soap and water. If it splashed in your nose, mouth or skin, flush with water. If it got in your eyes, rinse with clean water or saline. Do not use bleach on yourself.\n\nTell your supervisor right away. Do not wait until the end of the day.\n\nGet medical care at once. There is medicine that can help prevent HIV if you start it very soon, best within hours and no later than 72 hours. For hepatitis B there is treatment too.\n\nWrite down what happened. Your employer must offer a free, private check-up after an exposure.\n\nThis class helps you learn. It does not replace the yearly training your job must give you.",
+          "example": "Kim is stuck at 2 p.m. She feels silly and thinks about waiting until morning. She washes, tells her boss at 2:05 and is seen by 3:00. She has given herself the best chance.",
+          "apply": "Put these in order: get medical care, wash, tell your supervisor.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Exposure",
+              "d": "When blood may have gotten into your body."
+            },
+            {
+              "t": "PEP",
+              "d": "Medicine after an exposure to help prevent HIV."
+            },
+            {
+              "t": "Incident report",
+              "d": "A written record of what happened."
+            }
+          ],
+          "teach": {
+            "talk": "Ouch. You got stuck by a used needle. What you do in the next few minutes really matters."
+          },
+          "sources": [
+            [
+              "OSHA — Bloodborne Pathogens",
+              "https://www.osha.gov/bloodborne-pathogens"
+            ],
+            [
+              "OSHA — Bloodborne Pathogens quick reference",
+              "https://www.osha.gov/bloodborne-pathogens/quick-reference"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Put these in order: get medical care, wash, tell your supervisor.",
+              "answer": "Wash, tell your supervisor, get medical care. All of it right away."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "A worker is stuck by a used needle. What should she do first?",
+              "choices": [
+                "Wash the spot with soap and water",
+                "Finish her shift",
+                "Pour bleach on it"
+              ],
+              "answer": 0,
+              "explanation": "Then tell the supervisor and get care right away.",
+              "whyNot": [
+                [
+                  "Finish her shift",
+                  "Waiting can lower the chance that medicine works."
+                ],
+                [
+                  "Pour bleach on it",
+                  "Bleach can hurt the skin and does not help."
+                ]
+              ],
+              "category": "If it happens to you"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -732,22 +936,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "How can a bloodborne germ get into a worker's body?",
+      "choices": [
+        "By sitting nearby",
+        "Through a needle stick",
+        "By shaking hands"
+      ],
+      "answer": 1,
+      "explanation": "It puts blood straight under the skin.",
+      "whyNot": [
+        [
+          "By sitting nearby",
+          "It does not float through the air from sitting near someone."
+        ],
+        [
+          "By shaking hands",
+          "Whole, healthy skin keeps it out."
+        ]
+      ],
+      "category": "Three germs to know"
+    },
+    {
+      "q": "Why treat all blood as risky?",
+      "choices": [
+        "It is always infected",
+        "It stains clothes",
+        "You cannot tell by looking"
+      ],
+      "answer": 2,
+      "explanation": "Many people do not know they are infected.",
+      "whyNot": [
+        [
+          "It is always infected",
+          "It usually is not, but you cannot know."
+        ],
+        [
+          "It stains clothes",
+          "Stains are not the main danger."
+        ]
+      ],
+      "category": "Treat all blood the same way"
+    },
+    {
+      "q": "A worker is stuck by a used needle. What should she do first?",
+      "choices": [
+        "Wash the spot with soap and water",
+        "Finish her shift",
+        "Pour bleach on it"
+      ],
+      "answer": 0,
+      "explanation": "Then tell the supervisor and get care right away.",
+      "whyNot": [
+        [
+          "Finish her shift",
+          "Waiting can lower the chance that medicine works."
+        ],
+        [
+          "Pour bleach on it",
+          "Bleach can hurt the skin and does not help."
+        ]
+      ],
+      "category": "If it happens to you"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

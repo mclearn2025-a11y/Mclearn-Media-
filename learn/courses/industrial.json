@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "trades",
   "division": "original",
-  "title": "Industrial Maintenance and Automation Foundations",
+  "title": "Introduction to Industrial Maintenance and Automation",
   "tagline": "Learn maintenance reliability, documentation and automation concepts without servicing energized machinery.",
-  "description": "Learn maintenance reliability, documentation and automation concepts without servicing energized machinery. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally.",
+  "description": "Learn maintenance reliability, documentation and automation concepts without servicing energized machinery. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally.",
   "objectives": [
     "Explain reliability vocabulary and apply the key distinction to a fictional or authorized study example.",
     "Explain automation literacy and apply the key distinction to a fictional or authorized study example.",
     "Explain work orders and training and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Name five common machine parts and say what each does.",
+    "Work out a machine's uptime as a percent.",
+    "Explain in plain words why workers lock out a machine before service."
   ],
   "refs": [
     [
@@ -26,7 +29,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Reliability vocabulary",
@@ -574,6 +577,207 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "The parts inside most machines",
+          "objective": "Name five common machine parts and say what each does.",
+          "content": "A motor turns electricity into motion. A gearbox changes speed and turning force. Belts and chains carry motion from one place to another.\n\nBearings let shafts spin smoothly. They need the right grease in the right amount. Sensors notice things, such as \"a box is here\" or \"this is too hot.\"\n\nA controller, often called a PLC, reads the sensors and decides what to turn on or off.\n\nWhen you know what each part does, you can describe a problem clearly, even before you learn to repair it.",
+          "example": "A conveyor motor hums but the belt does not move. The motor has power. So the trouble may be between the motor and the belt, such as a broken belt or a jammed roller. That tells the trained technician where to look first.",
+          "apply": "Pick a machine at home, such as a washer. List what moves, what makes it move and what senses something.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Bearing",
+              "d": "A part that lets a shaft spin smoothly."
+            },
+            {
+              "t": "Sensor",
+              "d": "A part that notices something, such as heat or a box."
+            },
+            {
+              "t": "PLC",
+              "d": "A small, tough computer that runs a machine."
+            }
+          ],
+          "teach": {
+            "talk": "A bottling line, a conveyor and a car wash look nothing alike. Open them up and you will see many of the same parts."
+          },
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Pick a machine at home, such as a washer. List what moves, what makes it move and what senses something.",
+              "answer": "Washer: the drum moves, a motor moves it, and sensors notice the water level and whether the lid is closed."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which part decides when to turn a motor on, based on what the sensors report?",
+              "choices": [
+                "The controller (PLC)",
+                "The bearing",
+                "The belt"
+              ],
+              "answer": 0,
+              "explanation": "It reads the sensors and switches outputs on and off.",
+              "whyNot": [
+                [
+                  "The bearing",
+                  "A bearing only helps a shaft spin smoothly."
+                ],
+                [
+                  "The belt",
+                  "A belt carries motion. It does not decide anything."
+                ]
+              ],
+              "category": "The parts inside most machines"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Uptime: the number every plant watches",
+          "objective": "Work out a machine's uptime as a percent.",
+          "content": "Uptime is the share of planned time that a machine really ran. Divide the hours it ran by the hours it was supposed to run. Multiply by 100 to get a percent.\n\nTwo more numbers help. Mean time between failures is running hours divided by the number of breakdowns. Mean time to repair is total repair hours divided by the number of breakdowns.\n\nIf failures come often, look at the cause. If repairs take long, look at parts, tools and training.",
+          "example": "Line 2 was planned for 80 hours. It was down for 8. It ran 72 hours. 72 ÷ 80 = 0.90, so uptime was 90%. It broke down 4 times, so it averaged 72 ÷ 4 = 18 hours between failures and 2 hours per repair.",
+          "apply": "A press was planned for 40 hours and was down for 6. What was its uptime?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Uptime",
+              "d": "The share of planned time a machine ran."
+            },
+            {
+              "t": "Downtime",
+              "d": "Planned time when the machine was not running."
+            },
+            {
+              "t": "Breakdown",
+              "d": "When a machine stops and should not have."
+            }
+          ],
+          "teach": {
+            "talk": "A boss asks, \"How did Line 2 do this week?\" You could say \"pretty good.\" Or you could give a number."
+          },
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "A press was planned for 40 hours and was down for 6. What was its uptime?",
+              "answer": "It ran 34 hours. 34 ÷ 40 = 0.85, so uptime was 85%."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "A machine was planned for 50 hours and ran 45. What was its uptime?",
+              "choices": [
+                "95%",
+                "90%",
+                "45%"
+              ],
+              "answer": 1,
+              "explanation": "45 ÷ 50 = 0.90.",
+              "whyNot": [
+                [
+                  "95%",
+                  "It was down 5 hours, but 5 of 50 hours is 10%, not 5%."
+                ],
+                [
+                  "45%",
+                  "45 is the number of hours, not the percent."
+                ]
+              ],
+              "category": "Uptime: the number every plant watches"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Lockout/tagout: why it exists",
+          "objective": "Explain in plain words why workers lock out a machine before service.",
+          "content": "Lockout/tagout is a safety system. Before service, trained workers shut a machine down, cut off its power and put a lock on the switch. A tag says who locked it.\n\nEach worker has a personal lock. Only that person should remove it. No one else can start the machine.\n\nElectricity is not the only danger. Springs, air pressure, hot parts and raised loads can hold stored energy. That must be made safe too. Then the worker tries to start the machine, to prove it is really off.\n\nThis lesson explains the idea. Your employer must train you before you ever do it.",
+          "example": "Two people work on one mixer. Each puts on a lock. Dee finishes and takes off her lock. The mixer still cannot start, because Al's lock is still on. That is the system working.",
+          "apply": "Name two kinds of stored energy a machine could hold after it is unplugged.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Lockout",
+              "d": "Putting a lock on a switch so a machine cannot start."
+            },
+            {
+              "t": "Tagout",
+              "d": "A tag that says who shut it off and why."
+            },
+            {
+              "t": "Stored energy",
+              "d": "Energy still inside after power is off."
+            }
+          ],
+          "teach": {
+            "talk": "A worker reaches in to clear a jam. Across the room, someone who cannot see him presses Start. This has killed people."
+          },
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Name two kinds of stored energy a machine could hold after it is unplugged.",
+              "answer": "Examples: air pressure in a hose, a squeezed spring, a raised part that could fall, heat, or charge in an electrical part."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why does each worker put on a personal lock?",
+              "choices": [
+                "To show who owns the tools",
+                "So the boss can restart it faster",
+                "The machine stays off until every person is clear"
+              ],
+              "answer": 2,
+              "explanation": "It cannot start while any worker's lock is still on.",
+              "whyNot": [
+                [
+                  "To show who owns the tools",
+                  "The lock is about safety, not property."
+                ],
+                [
+                  "So the boss can restart it faster",
+                  "The lock is there to stop a restart while people are in danger."
+                ]
+              ],
+              "category": "Lockout/tagout: why it exists"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -732,22 +936,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "Which part decides when to turn a motor on, based on what the sensors report?",
+      "choices": [
+        "The controller (PLC)",
+        "The bearing",
+        "The belt"
+      ],
+      "answer": 0,
+      "explanation": "It reads the sensors and switches outputs on and off.",
+      "whyNot": [
+        [
+          "The bearing",
+          "A bearing only helps a shaft spin smoothly."
+        ],
+        [
+          "The belt",
+          "A belt carries motion. It does not decide anything."
+        ]
+      ],
+      "category": "The parts inside most machines"
+    },
+    {
+      "q": "A machine was planned for 50 hours and ran 45. What was its uptime?",
+      "choices": [
+        "95%",
+        "90%",
+        "45%"
+      ],
+      "answer": 1,
+      "explanation": "45 ÷ 50 = 0.90.",
+      "whyNot": [
+        [
+          "95%",
+          "It was down 5 hours, but 5 of 50 hours is 10%, not 5%."
+        ],
+        [
+          "45%",
+          "45 is the number of hours, not the percent."
+        ]
+      ],
+      "category": "Uptime: the number every plant watches"
+    },
+    {
+      "q": "Why does each worker put on a personal lock?",
+      "choices": [
+        "To show who owns the tools",
+        "So the boss can restart it faster",
+        "The machine stays off until every person is clear"
+      ],
+      "answer": 2,
+      "explanation": "It cannot start while any worker's lock is still on.",
+      "whyNot": [
+        [
+          "To show who owns the tools",
+          "The lock is about safety, not property."
+        ],
+        [
+          "So the boss can restart it faster",
+          "The lock is there to stop a restart while people are in danger."
+        ]
+      ],
+      "category": "Lockout/tagout: why it exists"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

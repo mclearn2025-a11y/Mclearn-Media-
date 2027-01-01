@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "health",
   "division": "original",
-  "title": "Phlebotomy Foundations",
+  "title": "Introduction to Phlebotomy",
   "tagline": "Understand specimen workflow, terminology, traceability and training requirements; no hands-on collection instructions.",
-  "description": "Understand specimen workflow, terminology, traceability and training requirements; no hands-on collection instructions. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "description": "Understand specimen workflow, terminology, traceability and training requirements; no hands-on collection instructions. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
   "objectives": [
     "Explain specimen journey and apply the key distinction to a fictional or authorized study example.",
     "Explain preanalytical quality and apply the key distinction to a fictional or authorized study example.",
     "Explain training and safety and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Explain what blood is made of and why labs test it.",
+    "Explain how labels prevent deadly mistakes.",
+    "Describe how phlebotomists are trained."
   ],
   "refs": [
     [
@@ -22,7 +25,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Specimen journey",
@@ -546,6 +549,195 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "What a blood test can tell us",
+          "objective": "Explain what blood is made of and why labs test it.",
+          "content": "Blood goes everywhere in the body, so it carries news from everywhere. About half is a yellowish liquid called plasma. The rest is cells.\n\nRed cells carry oxygen. White cells fight germs. Platelets help stop bleeding.\n\nLabs count the cells, measure things in the liquid and look for germs.\n\nA phlebotomist is the person trained to collect the blood. They do not explain results. Their job is to get the right sample from the right person in the right way, and to be kind about it.",
+          "example": "A doctor thinks a tired patient may be low on iron. One test counts red cells. If the tube belongs to someone else, the whole answer is wrong, no matter how good the machine is.",
+          "apply": "Match: carries oxygen, fights germs, helps stop bleeding.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Plasma",
+              "d": "The liquid part of blood."
+            },
+            {
+              "t": "Platelets",
+              "d": "Tiny pieces that help stop bleeding."
+            },
+            {
+              "t": "Specimen",
+              "d": "A sample, such as a tube of blood."
+            }
+          ],
+          "teach": {
+            "talk": "A few small tubes can show an infection, a tired thyroid or too much sugar. How does blood know so much?"
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Match: carries oxygen, fights germs, helps stop bleeding.",
+              "answer": "Red cells. White cells. Platelets."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which part of blood fights germs?",
+              "choices": [
+                "Plasma",
+                "White cells",
+                "Red cells"
+              ],
+              "answer": 1,
+              "explanation": "They protect the body from infection.",
+              "whyNot": [
+                [
+                  "Plasma",
+                  "It is the liquid that carries everything."
+                ],
+                [
+                  "Red cells",
+                  "They carry oxygen."
+                ]
+              ],
+              "category": "What a blood test can tell us"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Right person, right label",
+          "objective": "Explain how labels prevent deadly mistakes.",
+          "content": "Before collecting, the worker asks the person to say their full name and birth date. Then the worker matches that to the order and the wristband. Do not ask, \"Are you Mr. Smith?\" A sick or sleepy person may say yes to anything.\n\nLabel the tube right there, beside the person, after the blood is drawn. Never label ahead of time, and never carry blank tubes away.\n\nWrite the date, the time and who collected it.\n\nA mix-up can lead to the wrong treatment, or to the wrong blood being given.",
+          "example": "A worker asks, \"Are you Ann Hill?\" The woman nods. Her wristband says Ann Hall. Because the worker checked, the mistake stopped right there.",
+          "apply": "Write the question you would ask to check who someone is. It should not give away the answer.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Identifier",
+              "d": "A fact that proves who someone is."
+            },
+            {
+              "t": "Label",
+              "d": "The sticker that says whose sample it is."
+            },
+            {
+              "t": "Order",
+              "d": "The request that says which tests to do."
+            }
+          ],
+          "teach": {
+            "talk": "Two tubes. Same color top. No label on either one. Which is which? No one can know. Both must be thrown away."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write the question you would ask to check who someone is. It should not give away the answer.",
+              "answer": "\"Can you please tell me your full name and your date of birth?\""
+            }
+          ],
+          "quiz": [
+            {
+              "q": "When should a tube be labeled?",
+              "choices": [
+                "Back at the desk",
+                "The night before",
+                "Right after the draw, beside the patient"
+              ],
+              "answer": 2,
+              "explanation": "No chance to mix it up with another.",
+              "whyNot": [
+                [
+                  "Back at the desk",
+                  "By then it could be switched."
+                ],
+                [
+                  "The night before",
+                  "The wrong person might be in the bed."
+                ]
+              ],
+              "category": "Right person, right label"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Learning the job",
+          "objective": "Describe how phlebotomists are trained.",
+          "content": "Programs often take a few weeks to a few months. You learn safety, the body, tubes and how to talk with nervous people. You practice on a model arm. Then, with a teacher beside you, you practice on real people.\n\nMany jobs want a national certificate. A few states require a license.\n\nPeople who are good at it stay calm and steady. They notice when someone turns pale. They know when to stop and ask for help.\n\nNeedles can spread disease, so safety rules come first every single time.",
+          "example": "A man says, \"I faint when I see needles.\" The phlebotomist thanks him for saying so, tells the nurse and has him lie down, as her clinic's rules say. He looks at a picture on the wall. Nobody gets hurt.",
+          "apply": "A nervous person sits down. Write two kind sentences you could say.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Certificate",
+              "d": "Proof that you passed a program or test."
+            },
+            {
+              "t": "Sharps",
+              "d": "Needles and other things that can cut or poke."
+            },
+            {
+              "t": "Faint",
+              "d": "To pass out for a short time."
+            }
+          ],
+          "teach": {
+            "talk": "You cannot learn to draw blood from a screen. So what can you learn here? More than you think."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "A nervous person sits down. Write two kind sentences you could say.",
+              "answer": "Sample: \"Lots of people feel this way. Tell me what helps you, and let me know if you feel dizzy.\""
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is the first place a student should practice?",
+              "choices": [
+                "On a model arm, with a teacher",
+                "On a friend at home",
+                "On the sickest patient"
+              ],
+              "answer": 0,
+              "explanation": "It is safe to make mistakes there.",
+              "whyNot": [
+                [
+                  "On a friend at home",
+                  "That is unsafe and not allowed."
+                ],
+                [
+                  "On the sickest patient",
+                  "Students begin with models."
+                ]
+              ],
+              "category": "Learning the job"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -704,22 +896,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "Which part of blood fights germs?",
+      "choices": [
+        "Plasma",
+        "White cells",
+        "Red cells"
+      ],
+      "answer": 1,
+      "explanation": "They protect the body from infection.",
+      "whyNot": [
+        [
+          "Plasma",
+          "It is the liquid that carries everything."
+        ],
+        [
+          "Red cells",
+          "They carry oxygen."
+        ]
+      ],
+      "category": "What a blood test can tell us"
+    },
+    {
+      "q": "When should a tube be labeled?",
+      "choices": [
+        "Back at the desk",
+        "The night before",
+        "Right after the draw, beside the patient"
+      ],
+      "answer": 2,
+      "explanation": "No chance to mix it up with another.",
+      "whyNot": [
+        [
+          "Back at the desk",
+          "By then it could be switched."
+        ],
+        [
+          "The night before",
+          "The wrong person might be in the bed."
+        ]
+      ],
+      "category": "Right person, right label"
+    },
+    {
+      "q": "What is the first place a student should practice?",
+      "choices": [
+        "On a model arm, with a teacher",
+        "On a friend at home",
+        "On the sickest patient"
+      ],
+      "answer": 0,
+      "explanation": "It is safe to make mistakes there.",
+      "whyNot": [
+        [
+          "On a friend at home",
+          "That is unsafe and not allowed."
+        ],
+        [
+          "On the sickest patient",
+          "Students begin with models."
+        ]
+      ],
+      "category": "Learning the job"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

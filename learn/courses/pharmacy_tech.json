@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "health",
   "division": "original",
-  "title": "Pharmacy Technician Foundations",
+  "title": "Introduction to Pharmacy Technician Work",
   "tagline": "Explore medication information literacy, inventory accuracy and pharmacist-supervised workflow; no dosing advice.",
-  "description": "Explore medication information literacy, inventory accuracy and pharmacist-supervised workflow; no dosing advice. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "description": "Explore medication information literacy, inventory accuracy and pharmacist-supervised workflow; no dosing advice. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
   "objectives": [
     "Explain role boundaries and apply the key distinction to a fictional or authorized study example.",
     "Explain inventory and identifiers and apply the key distinction to a fictional or authorized study example.",
     "Explain credentials and preparation and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Sort pharmacy tasks between the technician and the pharmacist.",
+    "Work out how many pills fill an order and how many days it lasts.",
+    "Explain how pharmacies stop mix-ups."
   ],
   "refs": [
     [
@@ -26,7 +29,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Role boundaries",
@@ -574,6 +577,207 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "Both sides of the counter",
+          "objective": "Sort pharmacy tasks between the technician and the pharmacist.",
+          "content": "Technicians take in prescriptions, type them, count and label medicine, manage insurance and stock the shelves. They work under a pharmacist.\n\nThe pharmacist checks every order, looks for dangerous mixes and answers questions about medicine.\n\nSo if someone asks, \"Can I take this with my other pill?\" the technician says, \"Let me get the pharmacist for you.\" Every time. Even if you think you know.\n\nStates set the rules. Many require a license or registration, and some require a national certificate.",
+          "example": "A man asks which cold medicine is okay with his blood pressure pills. It is on shelf 3, and the technician knows that. But some cold medicines can raise blood pressure. She gets the pharmacist.",
+          "apply": "Who should answer? \"Where are the bandages?\" \"Is this safe while I'm pregnant?\" \"Is my order ready?\"\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Prescription",
+              "d": "A provider's order for medicine."
+            },
+            {
+              "t": "Pharmacist",
+              "d": "The licensed expert who checks and explains medicine."
+            },
+            {
+              "t": "Interaction",
+              "d": "When one medicine changes how another works."
+            }
+          ],
+          "teach": {
+            "talk": "Someone in a white coat hands you a bag. Was that the pharmacist? Maybe not. It matters who does what."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Pharmacy technicians",
+              "https://www.bls.gov/ooh/healthcare/pharmacy-technicians.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Who should answer? \"Where are the bandages?\" \"Is this safe while I'm pregnant?\" \"Is my order ready?\"",
+              "answer": "Technician. Pharmacist. Technician."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "A customer asks if two medicines are safe together. What should a technician do?",
+              "choices": [
+                "Get the pharmacist",
+                "Say \"probably\"",
+                "Tell them to read the box"
+              ],
+              "answer": 0,
+              "explanation": "Only the pharmacist should answer that.",
+              "whyNot": [
+                [
+                  "Say \"probably\"",
+                  "A guess could hurt someone."
+                ],
+                [
+                  "Tell them to read the box",
+                  "They asked for help from an expert."
+                ]
+              ],
+              "category": "Both sides of the counter"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "How many will it take?",
+          "objective": "Work out how many pills fill an order and how many days it lasts.",
+          "content": "Multiply how many at a time, by how many times a day, by how many days. That is the quantity.\n\nTurn it around to find days' supply. Divide the quantity by how many are used each day. Insurance uses that number to decide when a refill can be paid for.\n\nCount by fives on a tray. Count again. Check the code number on the bottle against the order.\n\nThe pharmacist still checks it. This is made-up practice, not advice about any medicine.",
+          "example": "One tablet, 3 times a day, for 7 days: 1 × 3 × 7 = 21 tablets. A bottle of 60 used 2 a day lasts 60 ÷ 2 = 30 days.",
+          "apply": "The order is 2 tablets, 2 times a day, for 14 days. How many tablets?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Quantity",
+              "d": "How many are in the order."
+            },
+            {
+              "t": "Days' supply",
+              "d": "How many days it will last."
+            },
+            {
+              "t": "Refill",
+              "d": "Getting more of the same order."
+            }
+          ],
+          "teach": {
+            "talk": "\"Take one, two times a day, for ten days.\" How many go in the bottle? Get it wrong, and someone runs out."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Pharmacy technicians",
+              "https://www.bls.gov/ooh/healthcare/pharmacy-technicians.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "The order is 2 tablets, 2 times a day, for 14 days. How many tablets?",
+              "answer": "2 × 2 × 14 = 56 tablets."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "A bottle has 90 tablets. The person takes 3 a day. How many days will it last?",
+              "choices": [
+                "87",
+                "30",
+                "270"
+              ],
+              "answer": 1,
+              "explanation": "90 ÷ 3 = 30.",
+              "whyNot": [
+                [
+                  "87",
+                  "That subtracts only one day."
+                ],
+                [
+                  "270",
+                  "That multiplies. You need to divide."
+                ]
+              ],
+              "category": "How many will it take?"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Names that look the same",
+          "objective": "Explain how pharmacies stop mix-ups.",
+          "content": "Some medicine names look or sound alike. Pharmacies keep them apart and print part of the name in CAPITAL letters so your eye catches the difference.\n\nScanners match the bottle to the order. People match too. Read the label three times: when you take it down, when you count and when you put it back.\n\nCheck the person at pickup: name and birth date.\n\nIf you catch a mistake, say so. Write it down. The point is to fix the system, not to blame. A close call today can stop real harm tomorrow.",
+          "example": "The scanner beeps. Wrong bottle. The names differ by two letters. The technician puts it back and tells the pharmacist. They move the two apart that afternoon.",
+          "apply": "Two customers are both named James Brown. What do you ask at pickup?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Look-alike",
+              "d": "Names or boxes that are easy to mix up."
+            },
+            {
+              "t": "Barcode",
+              "d": "Lines a scanner can read."
+            },
+            {
+              "t": "Near miss",
+              "d": "A mistake caught before it hurt anyone."
+            }
+          ],
+          "teach": {
+            "talk": "Two medicines. Almost the same name. Side by side on the shelf. What could go wrong?"
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Pharmacy technicians",
+              "https://www.bls.gov/ooh/healthcare/pharmacy-technicians.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Two customers are both named James Brown. What do you ask at pickup?",
+              "answer": "\"Can you tell me your date of birth?\" You could also check the address."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "You catch a mistake before it reaches the customer. What should you do?",
+              "choices": [
+                "Keep quiet",
+                "Blame the last shift",
+                "Report it so the cause can be fixed"
+              ],
+              "answer": 2,
+              "explanation": "A near miss teaches the whole team.",
+              "whyNot": [
+                [
+                  "Keep quiet",
+                  "The same thing could happen again."
+                ],
+                [
+                  "Blame the last shift",
+                  "Blame does not fix the shelf."
+                ]
+              ],
+              "category": "Names that look the same"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -732,22 +936,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "A customer asks if two medicines are safe together. What should a technician do?",
+      "choices": [
+        "Get the pharmacist",
+        "Say \"probably\"",
+        "Tell them to read the box"
+      ],
+      "answer": 0,
+      "explanation": "Only the pharmacist should answer that.",
+      "whyNot": [
+        [
+          "Say \"probably\"",
+          "A guess could hurt someone."
+        ],
+        [
+          "Tell them to read the box",
+          "They asked for help from an expert."
+        ]
+      ],
+      "category": "Both sides of the counter"
+    },
+    {
+      "q": "A bottle has 90 tablets. The person takes 3 a day. How many days will it last?",
+      "choices": [
+        "87",
+        "30",
+        "270"
+      ],
+      "answer": 1,
+      "explanation": "90 ÷ 3 = 30.",
+      "whyNot": [
+        [
+          "87",
+          "That subtracts only one day."
+        ],
+        [
+          "270",
+          "That multiplies. You need to divide."
+        ]
+      ],
+      "category": "How many will it take?"
+    },
+    {
+      "q": "You catch a mistake before it reaches the customer. What should you do?",
+      "choices": [
+        "Keep quiet",
+        "Blame the last shift",
+        "Report it so the cause can be fixed"
+      ],
+      "answer": 2,
+      "explanation": "A near miss teaches the whole team.",
+      "whyNot": [
+        [
+          "Keep quiet",
+          "The same thing could happen again."
+        ],
+        [
+          "Blame the last shift",
+          "Blame does not fix the shelf."
+        ]
+      ],
+      "category": "Names that look the same"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

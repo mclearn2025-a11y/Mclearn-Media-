@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "health",
   "division": "original",
-  "title": "Behavioral and Mental Health Technician Foundations",
+  "title": "Introduction to Behavioral Health Support",
   "tagline": "Explore support roles, respectful communication, boundaries and escalation; no diagnosis, therapy or crisis-management certification.",
-  "description": "Explore support roles, respectful communication, boundaries and escalation; no diagnosis, therapy or crisis-management certification. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "description": "Explore support roles, respectful communication, boundaries and escalation; no diagnosis, therapy or crisis-management certification. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
   "objectives": [
     "Explain support without diagnosis and apply the key distinction to a fictional or authorized study example.",
     "Explain listening and boundaries and apply the key distinction to a fictional or authorized study example.",
     "Explain training and supervision and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Explain mental health in plain words and why labels can hurt.",
+    "Use three listening skills in a hard conversation.",
+    "List steps that help lower tension."
   ],
   "refs": [
     [
@@ -22,7 +25,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Support without diagnosis",
@@ -546,6 +549,195 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "What mental health is",
+          "objective": "Explain mental health in plain words and why labels can hurt.",
+          "content": "Mental health is how we feel, think and get along. It is not the same as mental illness. A person can have an illness and be doing well, and a person with no illness can be having a hard time.\n\nMental health conditions are common and can be treated. They are not weakness or bad character.\n\nWords matter. Say \"a person who has schizophrenia,\" not \"a schizophrenic.\" The person comes first.\n\nSupport workers listen, help with daily steps and watch for changes. They do not diagnose.",
+          "example": "Two workers talk about a client. One says, \"He's crazy.\" The other says, \"He is hearing voices today and is scared.\" The second one tells us how to help.",
+          "apply": "Change this to person-first words: \"She's a bipolar.\"\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Mental health",
+              "d": "How we feel, think and get along."
+            },
+            {
+              "t": "Stigma",
+              "d": "Shame or unfair ideas about a group of people."
+            },
+            {
+              "t": "Person-first",
+              "d": "Naming the person before the condition."
+            }
+          ],
+          "teach": {
+            "talk": "Everybody has a body. Everybody has a mind. Both can have good days, bad days and times when they need help."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Change this to person-first words: \"She's a bipolar.\"",
+              "answer": "\"She has bipolar disorder.\" Or use her name, if the condition does not matter right now."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which sentence puts the person first?",
+              "choices": [
+                "A man who has depression",
+                "A depressive",
+                "One of those people"
+              ],
+              "answer": 0,
+              "explanation": "It names the person, then the condition.",
+              "whyNot": [
+                [
+                  "A depressive",
+                  "It makes the illness the whole person."
+                ],
+                [
+                  "One of those people",
+                  "It pushes the person away."
+                ]
+              ],
+              "category": "What mental health is"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Listening that helps",
+          "objective": "Use three listening skills in a hard conversation.",
+          "content": "Give your full attention. Put the phone down. Sit at their level.\n\nSay back what you heard in your own words: \"It sounds like today was too much.\" That shows you understand, and they can correct you.\n\nAsk open questions, the kind that cannot be answered yes or no: \"What was that like?\" Let it be quiet. Silence gives people room.\n\nStay away from \"calm down\" and \"at least.\" Do not promise to keep a secret about safety. If someone may be in danger, get your supervisor right away. In the United States, anyone can call or text 988 for help in a crisis.",
+          "example": "Client: \"Nobody cares if I come or not.\" Worker: \"You feel like no one would notice. I notice. What happened today?\" She named the feeling, answered it and asked an open question.",
+          "apply": "Turn these into open questions: \"Are you mad?\" \"Did you have a good day?\"\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Open question",
+              "d": "A question that needs more than yes or no."
+            },
+            {
+              "t": "Reflect",
+              "d": "Say back what you heard in your own words."
+            },
+            {
+              "t": "Supervisor",
+              "d": "The person who guides your work and helps with hard cases."
+            }
+          ],
+          "teach": {
+            "talk": "Someone is upset. You want to fix it. Wait. First, they need to know you heard them."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Turn these into open questions: \"Are you mad?\" \"Did you have a good day?\"",
+              "answer": "\"How are you feeling about it?\" \"What was your day like?\""
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Someone tells you they may be in danger and asks you to keep it secret. What should you do?",
+              "choices": [
+                "Wait until next week",
+                "Say kindly that you must get help, and tell your supervisor now",
+                "Promise to keep it"
+              ],
+              "answer": 1,
+              "explanation": "Safety comes before a secret.",
+              "whyNot": [
+                [
+                  "Wait until next week",
+                  "Danger cannot wait."
+                ],
+                [
+                  "Promise to keep it",
+                  "You could not help keep them safe."
+                ]
+              ],
+              "category": "Listening that helps"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Calm a tense moment",
+          "objective": "List steps that help lower tension.",
+          "content": "Start with yourself. Breathe slowly. Lower your voice. Stand to the side, not face to face, and leave space. Keep a clear way out for both of you.\n\nUse short, simple words. Say what you can do: \"I can sit with you, or we can walk.\" Two choices give back some control.\n\nDo not argue, point or crowd. Do not touch without asking.\n\nGet help early. If you feel unsafe, leave and call for the team. Later, talk about what happened, so the next time goes better. Your workplace should train you for this.",
+          "example": "A client shouts that his ride is late. The worker stands back and says, \"You have been waiting a long time. That's hard. I can call the driver now, or you can call with me.\" He sits down.",
+          "apply": "Write one sentence that names a feeling, and one that gives two choices.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "De-escalate",
+              "d": "Help a tense moment cool down."
+            },
+            {
+              "t": "Personal space",
+              "d": "The room a person needs around them to feel safe."
+            },
+            {
+              "t": "Debrief",
+              "d": "Talking afterward about what happened."
+            }
+          ],
+          "teach": {
+            "talk": "Voices get loud. Your heart races. What you do in the next minute can turn it down, or up."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write one sentence that names a feeling, and one that gives two choices.",
+              "answer": "Sample: \"You sound frustrated.\" \"We can talk here, or we can step outside where it is quiet.\""
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which action helps calm things down?",
+              "choices": [
+                "Step closer and point",
+                "Say \"calm down!\" loudly",
+                "Give space and speak softly"
+              ],
+              "answer": 2,
+              "explanation": "It feels less like a threat.",
+              "whyNot": [
+                [
+                  "Step closer and point",
+                  "That can feel like an attack."
+                ],
+                [
+                  "Say \"calm down!\" loudly",
+                  "It often makes people more upset."
+                ]
+              ],
+              "category": "Calm a tense moment"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -704,22 +896,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "Which sentence puts the person first?",
+      "choices": [
+        "A man who has depression",
+        "A depressive",
+        "One of those people"
+      ],
+      "answer": 0,
+      "explanation": "It names the person, then the condition.",
+      "whyNot": [
+        [
+          "A depressive",
+          "It makes the illness the whole person."
+        ],
+        [
+          "One of those people",
+          "It pushes the person away."
+        ]
+      ],
+      "category": "What mental health is"
+    },
+    {
+      "q": "Someone tells you they may be in danger and asks you to keep it secret. What should you do?",
+      "choices": [
+        "Wait until next week",
+        "Say kindly that you must get help, and tell your supervisor now",
+        "Promise to keep it"
+      ],
+      "answer": 1,
+      "explanation": "Safety comes before a secret.",
+      "whyNot": [
+        [
+          "Wait until next week",
+          "Danger cannot wait."
+        ],
+        [
+          "Promise to keep it",
+          "You could not help keep them safe."
+        ]
+      ],
+      "category": "Listening that helps"
+    },
+    {
+      "q": "Which action helps calm things down?",
+      "choices": [
+        "Step closer and point",
+        "Say \"calm down!\" loudly",
+        "Give space and speak softly"
+      ],
+      "answer": 2,
+      "explanation": "It feels less like a threat.",
+      "whyNot": [
+        [
+          "Step closer and point",
+          "That can feel like an attack."
+        ],
+        [
+          "Say \"calm down!\" loudly",
+          "It often makes people more upset."
+        ]
+      ],
+      "category": "Calm a tense moment"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

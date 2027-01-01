@@ -9,7 +9,7 @@
       "11",
       "12"
     ],
-    "summary": "Study living systems from cells to populations. Starter lessons cover cellular energy and inheritance; later units are the proposed full-course sequence.",
+    "summary": "Study living systems from cells to populations. Introductory lessons cover cellular energy and inheritance; later units are the proposed full-course sequence.",
     "prerequisites": [
       "Middle-school life science",
       "Ratios and simple probability"
@@ -239,7 +239,7 @@
       "9",
       "10"
     ],
-    "summary": "An integrated bridge between chemistry and physics: matter, measurement, mechanics, energy and waves. Two starter lessons are ready for practice.",
+    "summary": "An integrated bridge between chemistry and physics: matter, measurement, mechanics, energy and waves. Two introductory lessons are ready for practice.",
     "prerequisites": [
       "Middle-school science",
       "Pre-algebra"
@@ -615,7 +615,7 @@
         "body": [
           "A mole is a counting unit for particles. Exactly 6.02214076 × 10²³ specified entities make one mole. Molar mass gives the mass per mole, commonly in grams per mole. To find amount in moles, divide measured mass by molar mass: n = m/M. Always specify whether you are counting atoms, molecules or another type of entity.",
           "A chemical equation models a rearrangement of atoms. Balanced coefficients represent relative amounts of reactants and products and satisfy conservation of each element. Coefficients multiply whole formula units; subscripts specify a substance's composition and should not be changed merely to balance a reaction. In a closed chemical system mass is approximately conserved at the precision of ordinary classroom measurements.",
-          "Symbolic calculations are not operating or laboratory instructions. Work only with paper formulas and hypothetical quantities in this starter lesson. Real chemical handling and lab procedures require qualified supervision, equipment and institutional safety practices."
+          "Symbolic calculations are not operating or laboratory instructions. Work only with paper formulas and hypothetical quantities in this introductory lesson. Real chemical handling and lab procedures require qualified supervision, equipment and institutional safety practices."
         ],
         "example": "Water has a molar mass of about 18.02 g/mol. A hypothetical 36.04 g sample corresponds to 36.04/18.02 = 2.00 mol of water molecules. The symbolic equation 2H₂ + O₂ → 2H₂O counts four hydrogen atoms and two oxygen atoms on both sides; it is not an instruction to perform the reaction.",
         "apply": "On paper calculate the moles represented by 9.01 g of hypothetical water and count the oxygen atoms on both sides of the balanced water equation. Do not mix or react substances.",
@@ -704,7 +704,7 @@
       "11",
       "12"
     ],
-    "summary": "Study mathematical and conceptual physics from mechanics through energy, electromagnetism and modern topics. The first two units provide starter instruction.",
+    "summary": "Study mathematical and conceptual physics from mechanics through energy, electromagnetism and modern topics. The first two units provide introductory instruction.",
     "prerequisites": [
       "Algebra I and geometry",
       "Physical science",
@@ -1416,7 +1416,7 @@
       "11",
       "12"
     ],
-    "summary": "Explore cosmic scale, observations, the solar system, stars, galaxies and scientific evidence. Starter lessons address distance and exoplanet detection.",
+    "summary": "Explore cosmic scale, observations, the solar system, stars, galaxies and scientific evidence. Introductory lessons address distance and exoplanet detection.",
     "prerequisites": [
       "Middle-school earth and space science",
       "Scientific notation and graph reading"
@@ -1656,7 +1656,7 @@
       "11",
       "12"
     ],
-    "summary": "Connect geologic, water, atmospheric and biological systems to human decisions. Starter lessons focus on watershed balance and climate evidence.",
+    "summary": "Connect geologic, water, atmospheric and biological systems to human decisions. Introductory lessons focus on watershed balance and climate evidence.",
     "prerequisites": [
       "Middle-school earth and life science",
       "Measurement and graphing"

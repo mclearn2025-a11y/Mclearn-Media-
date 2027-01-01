@@ -18,17 +18,17 @@
   /* ---------- Styles ---------- */
   const H = 'html.mla-', N = ':not(#mla *):not(#mla)';
   const css = `
-#mla-open{position:fixed;left:max(10px,env(safe-area-inset-left));bottom:calc(var(--mla-b,14px) + env(safe-area-inset-bottom));z-index:2147483000;min-width:48px;height:48px;padding:0 12px;border-radius:24px;border:3px solid #fff;background:#0b3d91;color:#fff;font:700 15px/1 system-ui,sans-serif;display:flex;align-items:center;gap:8px;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.45)}
+#mla-open{position:fixed;left:max(10px,env(safe-area-inset-left));bottom:calc(var(--mla-b,14px) + env(safe-area-inset-bottom));z-index:2147483000;min-width:48px;height:48px;padding:0 12px;border-radius:24px;border:3px solid #fff;background:#7a1f38;color:#fff;font:700 15px/1 system-ui,sans-serif;display:flex;align-items:center;gap:8px;cursor:pointer;box-shadow:0 2px 10px rgba(0,0,0,.45)}
 #mla-open svg{width:24px;height:24px;flex:none}#mla-open:focus-visible{outline:4px solid #ffbf00;outline-offset:3px}
 .mla-sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 #mla{position:fixed;inset:0;margin:auto;width:min(720px,100%);max-width:100%;height:fit-content;max-height:100dvh;overflow:auto;border:0;border-radius:18px;padding:0;background:#fff;color:#111;font:400 18px/1.5 system-ui,Segoe UI,Roboto,sans-serif;text-align:left;z-index:2147483001}
 #mla::backdrop{background:rgba(0,0,0,.65)}#mla .in{padding:20px}#mla h2{font:700 26px/1.25 system-ui,sans-serif;margin:0 0 6px;color:#111}#mla h3{font:700 20px/1.3 system-ui,sans-serif;margin:22px 0 8px;color:#111}
 #mla p{margin:0 0 10px;color:#222;font-size:17px}#mla .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:10px}
-#mla button,#mla select{font:600 17px/1.3 system-ui,sans-serif;min-height:52px;border:2px solid #0b3d91;border-radius:12px;background:#fff;color:#0b3d91;padding:10px 14px;text-align:left;cursor:pointer;width:100%;box-sizing:border-box;margin:0}
-#mla button small{display:block;font-weight:400;font-size:15px;color:#333;margin-top:2px}#mla button[aria-pressed=true]{background:#0b3d91;color:#fff}#mla button[aria-pressed=true] small{color:#fff}
+#mla button,#mla select{font:600 17px/1.3 system-ui,sans-serif;min-height:52px;border:2px solid #7a1f38;border-radius:12px;background:#fff;color:#7a1f38;padding:10px 14px;text-align:left;cursor:pointer;width:100%;box-sizing:border-box;margin:0}
+#mla button small{display:block;font-weight:400;font-size:15px;color:#333;margin-top:2px}#mla button[aria-pressed=true]{background:#7a1f38;color:#fff}#mla button[aria-pressed=true] small{color:#fff}
 #mla button[aria-pressed=true]::before{content:"✓ "}#mla .bar{display:flex;gap:10px;flex-wrap:wrap}#mla .bar button{width:auto;text-align:center;flex:1 1 130px}
-#mla .x{position:sticky;bottom:0;background:#fff;padding:12px 20px;border-top:1px solid #bbb}#mla .x button{background:#0b3d91;color:#fff;text-align:center}
-#mla :focus-visible{outline:4px solid #b35c00;outline-offset:2px}#mla label{display:block;font-weight:600;margin:10px 0 6px;color:#111}#mla a{color:#0b3d91;text-decoration:underline}#mla ul{margin:0 0 10px;padding-left:22px}#mla li{margin:4px 0;color:#222;font-size:17px}
+#mla .x{position:sticky;bottom:0;background:#fff;padding:12px 20px;border-top:1px solid #bbb}#mla .x button{background:#7a1f38;color:#fff;text-align:center}
+#mla :focus-visible{outline:4px solid #b35c00;outline-offset:2px}#mla label{display:block;font-weight:600;margin:10px 0 6px;color:#111}#mla a{color:#7a1f38;text-decoration:underline}#mla ul{margin:0 0 10px;padding-left:22px}#mla li{margin:4px 0;color:#222;font-size:17px}
 #mla-cap{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(76px + env(safe-area-inset-bottom));width:min(760px,calc(100% - 20px));z-index:2147482999;background:#000;color:#fff;border:2px solid #fff;border-radius:12px;padding:12px 52px 12px 16px;box-sizing:border-box;font:600 21px/1.45 system-ui,sans-serif;max-height:36vh;overflow:auto}
 #mla-cap[hidden]{display:none}#mla-cap button{position:absolute;right:4px;top:4px;width:44px;height:44px;border:0;background:transparent;color:#fff;font-size:24px;cursor:pointer}
 #mla-rul{position:fixed;left:0;right:0;height:64px;border-top:4px solid #b35c00;border-bottom:4px solid #b35c00;background:rgba(255,220,90,.16);pointer-events:none;z-index:2147482990}
@@ -46,7 +46,7 @@ ${H}focus :focus-visible{outline:5px solid #b35c00!important;outline-offset:3px!
 ${H}dark body,${H}dark body *${N}:not(svg):not(svg *):not(img):not(video):not(canvas):not(#mla-cap):not(#mla-open):not(#mla-open *){background-color:#000!important;background-image:none!important;color:#fff!important;border-color:#fff!important;text-shadow:none!important;box-shadow:none!important;transition:none!important}
 ${H}dark a${N},${H}dark a *${N}{color:#ffe600!important}${H}dark button${N},${H}dark .btn,${H}dark input,${H}dark select,${H}dark textarea{border:2px solid #fff!important}
 ${H}light body,${H}light body *${N}:not(svg):not(svg *):not(img):not(video):not(canvas):not(#mla-cap):not(#mla-cap *):not(#mla-open):not(#mla-open *){background-color:#fff!important;background-image:none!important;color:#000!important;border-color:#000!important;text-shadow:none!important;box-shadow:none!important;transition:none!important}
-${H}light a${N},${H}light a *${N}{color:#00309c!important}${H}light button${N},${H}light .btn,${H}light input,${H}light select,${H}light textarea{border:2px solid #000!important}
+${H}light a${N},${H}light a *${N}{color:#7a1f38!important}${H}light button${N},${H}light .btn,${H}light input,${H}light select,${H}light textarea{border:2px solid #000!important}
 ${H}dark [aria-pressed=true]${N},${H}dark [aria-current]${N},${H}dark [aria-selected=true]${N},${H}light [aria-pressed=true]${N},${H}light [aria-current]${N},${H}light [aria-selected=true]${N}{outline:4px solid currentColor!important}
 ${H}dark svg text,${H}light svg text{paint-order:stroke}
 @media (forced-colors:active){#mla-open,#mla button{border:2px solid ButtonText}#mla button[aria-pressed=true]{background:Highlight;color:HighlightText;forced-color-adjust:none}}

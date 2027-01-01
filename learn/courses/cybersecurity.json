@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "technology",
   "division": "original",
-  "title": "Cybersecurity and Digital Trust Foundations",
+  "title": "Introduction to Cybersecurity",
   "tagline": "Build defensive security literacy: assets, access control, phishing and incident response.",
-  "description": "Build defensive security literacy: assets, access control, phishing and incident response. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
+  "description": "Build defensive security literacy: assets, access control, phishing and incident response. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
   "objectives": [
     "Explain risk and least privilege and apply the key distinction to a fictional or authorized study example.",
     "Explain phishing and account protection and apply the key distinction to a fictional or authorized study example.",
     "Explain incident response and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Tell whether a problem hurts secrecy, correctness or access.",
+    "Explain why long passphrases and a second step stop most break-ins.",
+    "Describe a normal day for someone who protects computers."
   ],
   "refs": [
     [
@@ -30,7 +33,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Risk and least privilege",
@@ -602,6 +605,219 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "The three goals: secret, correct, ready",
+          "objective": "Tell whether a problem hurts secrecy, correctness or access.",
+          "content": "Security has three goals. Keep private things private. That is confidentiality. Keep information correct. That is integrity. Keep systems ready when people need them. That is availability.\n\nMost problems break one of the three. A stolen list breaks the first. A changed grade breaks the second. A crashed website breaks the third.\n\nThe goals can pull against each other. A file locked so well that the nurse cannot open it is private, but it is not ready. Good security finds the balance.",
+          "example": "A clinic's computers are locked by criminals who want money. Staff cannot see the schedule. That hurts availability. If the criminals also copied the files, it hurts confidentiality too.",
+          "apply": "Name the goal that is hurt: someone changes a bank balance; a website is down; a letter goes to the wrong person.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Confidentiality",
+              "d": "Keeping private things private."
+            },
+            {
+              "t": "Integrity",
+              "d": "Keeping information correct and unchanged."
+            },
+            {
+              "t": "Availability",
+              "d": "Keeping systems ready when people need them."
+            }
+          ],
+          "teach": {
+            "talk": "A hacker steals files. A worker types a wrong number. A storm cuts the power. All three are security problems. Here is why."
+          },
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ],
+            [
+              "BLS — Information security analysts",
+              "https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Name the goal that is hurt: someone changes a bank balance; a website is down; a letter goes to the wrong person.",
+              "answer": "Changed balance: integrity. Website down: availability. Wrong person: confidentiality."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "A student secretly changes a grade in the school's system. Which goal is hurt most?",
+              "choices": [
+                "Availability",
+                "Electricity",
+                "Integrity"
+              ],
+              "answer": 2,
+              "explanation": "The information is no longer correct.",
+              "whyNot": [
+                [
+                  "Availability",
+                  "The system still works. The information in it is wrong."
+                ],
+                [
+                  "Electricity",
+                  "Power is not one of the three goals."
+                ]
+              ],
+              "category": "The three goals: secret, correct, ready"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Strong sign-ins",
+          "objective": "Explain why long passphrases and a second step stop most break-ins.",
+          "content": "Length beats tricks. Four or five random words are long, and you can remember them. Each extra letter makes guessing much harder.\n\nUse a different password for every account. When one site is broken into, crooks try the same password everywhere. A password manager remembers them for you.\n\nTurn on a second step, called multi-factor sign-in. Even with your password, a crook still needs your phone or key. An app or a key is stronger than a text, but a text is better than nothing.\n\nPasskeys go further. Your device proves it is you, and there is no password to steal.",
+          "example": "An eight-letter password using only small letters has 26 × 26 … eight times, about 209 billion choices. That sounds big, but fast computers can try billions each second. Twelve letters gives about 95 quadrillion choices.",
+          "apply": "Which account of yours matters most, and what is one step to make it stronger today? Do not write the password.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Passphrase",
+              "d": "A password made of several words."
+            },
+            {
+              "t": "Multi-factor",
+              "d": "A sign-in that needs more than a password."
+            },
+            {
+              "t": "Password manager",
+              "d": "An app that stores your passwords safely."
+            }
+          ],
+          "teach": {
+            "talk": "\"P@ssw0rd1\" looks clever. A computer guesses it right away. What works better is longer and easier to remember."
+          },
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ],
+            [
+              "BLS — Information security analysts",
+              "https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Which account of yours matters most, and what is one step to make it stronger today? Do not write the password.",
+              "answer": "Often it is email, because it can reset the others. Turn on the second step."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why should your email have the strongest sign-in?",
+              "choices": [
+                "It can reset your other accounts",
+                "It holds the most photos",
+                "Email cannot be backed up"
+              ],
+              "answer": 0,
+              "explanation": "Whoever controls your email can often get into the rest.",
+              "whyNot": [
+                [
+                  "It holds the most photos",
+                  "Some do, but the bigger danger is resets."
+                ],
+                [
+                  "Email cannot be backed up",
+                  "Email can be backed up. That is not the reason."
+                ]
+              ],
+              "category": "Strong sign-ins"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "What a defender does all day",
+          "objective": "Describe a normal day for someone who protects computers.",
+          "content": "A security analyst starts with alerts. Most are harmless. The skill is telling normal from strange. Is this sign-in at 3 a.m. from another country, or is it a worker on a trip?\n\nThey check that updates are done, because many break-ins use old, known holes. They check who has access, and take it away when people leave.\n\nThey teach. One worker who reports a strange email fast can save a company.\n\nThey write everything down. And they work only on systems they have permission to touch. Without permission, the same actions can be a crime.",
+          "example": "An alert says 200 failed sign-ins in five minutes on one account, then one success. That pattern is not a forgetful worker. The analyst locks the account, calls the owner on a known number and writes the times down.",
+          "apply": "Write two questions you would ask about a sign-in from a new city.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Alert",
+              "d": "A message that something may be wrong."
+            },
+            {
+              "t": "Patch",
+              "d": "An update that closes a security hole."
+            },
+            {
+              "t": "Permission",
+              "d": "A clear yes from the owner, in writing when it is work."
+            }
+          ],
+          "teach": {
+            "talk": "Movies show hackers typing fast in the dark. Real defenders mostly read, check, write and talk to people."
+          },
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ],
+            [
+              "BLS — Information security analysts",
+              "https://www.bls.gov/ooh/computer-and-information-technology/information-security-analysts.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write two questions you would ask about a sign-in from a new city.",
+              "answer": "Is the person traveling? Did they also pass the second step? You could also ask whether they know this device."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which pattern looks most like an attack?",
+              "choices": [
+                "A sign-in from the usual desk at 9 a.m.",
+                "200 failed tries in five minutes, then a success",
+                "One failed try, then a success"
+              ],
+              "answer": 1,
+              "explanation": "People do not type that fast. A program may be guessing.",
+              "whyNot": [
+                [
+                  "A sign-in from the usual desk at 9 a.m.",
+                  "That is what normal looks like."
+                ],
+                [
+                  "One failed try, then a success",
+                  "That looks like a normal typing mistake."
+                ]
+              ],
+              "category": "What a defender does all day"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -760,22 +976,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "A student secretly changes a grade in the school's system. Which goal is hurt most?",
+      "choices": [
+        "Availability",
+        "Electricity",
+        "Integrity"
+      ],
+      "answer": 2,
+      "explanation": "The information is no longer correct.",
+      "whyNot": [
+        [
+          "Availability",
+          "The system still works. The information in it is wrong."
+        ],
+        [
+          "Electricity",
+          "Power is not one of the three goals."
+        ]
+      ],
+      "category": "The three goals: secret, correct, ready"
+    },
+    {
+      "q": "Why should your email have the strongest sign-in?",
+      "choices": [
+        "It can reset your other accounts",
+        "It holds the most photos",
+        "Email cannot be backed up"
+      ],
+      "answer": 0,
+      "explanation": "Whoever controls your email can often get into the rest.",
+      "whyNot": [
+        [
+          "It holds the most photos",
+          "Some do, but the bigger danger is resets."
+        ],
+        [
+          "Email cannot be backed up",
+          "Email can be backed up. That is not the reason."
+        ]
+      ],
+      "category": "Strong sign-ins"
+    },
+    {
+      "q": "Which pattern looks most like an attack?",
+      "choices": [
+        "A sign-in from the usual desk at 9 a.m.",
+        "200 failed tries in five minutes, then a success",
+        "One failed try, then a success"
+      ],
+      "answer": 1,
+      "explanation": "People do not type that fast. A program may be guessing.",
+      "whyNot": [
+        [
+          "A sign-in from the usual desk at 9 a.m.",
+          "That is what normal looks like."
+        ],
+        [
+          "One failed try, then a success",
+          "That looks like a normal typing mistake."
+        ]
+      ],
+      "category": "What a defender does all day"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

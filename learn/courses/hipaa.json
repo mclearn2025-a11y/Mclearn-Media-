@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "health",
   "division": "original",
-  "title": "HIPAA and Health Information Privacy Foundations",
+  "title": "Introduction to HIPAA and Health Privacy",
   "tagline": "Introduce privacy concepts, responsible access and incident escalation; not legal advice or employer compliance certification.",
-  "description": "Introduce privacy concepts, responsible access and incident escalation; not legal advice or employer compliance certification. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "description": "Introduce privacy concepts, responsible access and incident escalation; not legal advice or employer compliance certification. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
   "objectives": [
     "Explain protected information and apply the key distinction to a fictional or authorized study example.",
     "Explain access and disclosure and apply the key distinction to a fictional or authorized study example.",
     "Explain incident response literacy and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Tell who must follow HIPAA and who does not.",
+    "Use the minimum necessary rule in everyday cases.",
+    "Name four rights HIPAA gives patients."
   ],
   "refs": [
     [
@@ -22,7 +25,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Protected information",
@@ -546,6 +549,195 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "Who has to follow HIPAA?",
+          "objective": "Tell who must follow HIPAA and who does not.",
+          "content": "HIPAA covers three groups: health care providers who send bills by computer, health insurance plans, and clearinghouses, which move that data. It also covers companies that handle health facts for them. Those are called business associates.\n\nIt does not cover your friend, most employers as employers, or many health apps. Other laws may cover those.\n\nThe facts it protects are called PHI, protected health information. That is health information tied to a person: a name, a date, a photo, a room number.\n\nTake away everything that could point to a person, by the rules, and it is no longer PHI.",
+          "example": "A step-counter app you downloaded is likely not covered. Your clinic's online chart is covered. They may look alike on your phone. Read an app's privacy page before you share.",
+          "apply": "Covered or not? A hospital. Your cousin. A health insurance company.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "PHI",
+              "d": "Health information that points to a person."
+            },
+            {
+              "t": "Covered entity",
+              "d": "A provider, plan or clearinghouse that must follow HIPAA."
+            },
+            {
+              "t": "Business associate",
+              "d": "A company that handles PHI for them."
+            }
+          ],
+          "teach": {
+            "talk": "Your friend posts about your surgery. Is that against HIPAA? Most people say yes. The answer is no."
+          },
+          "sources": [
+            [
+              "HHS — HIPAA Privacy Rule",
+              "https://www.hhs.gov/hipaa/for-professionals/privacy/index.html"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Covered or not? A hospital. Your cousin. A health insurance company.",
+              "answer": "Covered. Not covered. Covered."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Who must follow HIPAA?",
+              "choices": [
+                "A clinic that bills insurance by computer",
+                "A neighbor who gossips",
+                "Everyone in the country"
+              ],
+              "answer": 0,
+              "explanation": "It is a health care provider that sends electronic claims.",
+              "whyNot": [
+                [
+                  "A neighbor who gossips",
+                  "It is unkind, but HIPAA does not cover it."
+                ],
+                [
+                  "Everyone in the country",
+                  "It covers certain groups only."
+                ]
+              ],
+              "category": "Who has to follow HIPAA?"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Share only what is needed",
+          "objective": "Use the minimum necessary rule in everyday cases.",
+          "content": "Workers may share PHI for treatment, payment and running the clinic without asking each time. For most other uses, such as selling or advertising, the patient has to sign.\n\nEven when sharing is allowed, share the least that does the job. That is called minimum necessary. Sharing between providers who are treating the patient is an exception, because they may need the full story.\n\nA few laws require sharing, such as reporting child abuse or some diseases.\n\nWhen you are not sure, stop and ask your privacy officer.",
+          "example": "A school asks a clinic for a shot record. A worker almost sends the whole chart. She stops, and sends only the shot record, after checking that she is allowed to. Same help, less risk.",
+          "apply": "A lawyer's office asks for \"everything\" on a patient. What do you do?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Minimum necessary",
+              "d": "Share only what the job needs."
+            },
+            {
+              "t": "Authorization",
+              "d": "The patient's signed okay."
+            },
+            {
+              "t": "Privacy officer",
+              "d": "The person in charge of privacy rules at work."
+            }
+          ],
+          "teach": {
+            "talk": "Billing needs to know a cast was put on. Does billing need to know about the patient's counseling? No."
+          },
+          "sources": [
+            [
+              "HHS — HIPAA Privacy Rule",
+              "https://www.hhs.gov/hipaa/for-professionals/privacy/index.html"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "A lawyer's office asks for \"everything\" on a patient. What do you do?",
+              "answer": "Do not send it. Check whether there is a signed okay or a legal order, and give it to the privacy officer."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "A billing worker needs to send a claim for a cast. What should she look at?",
+              "choices": [
+                "The records of the whole family",
+                "Only what the claim needs",
+                "The patient's whole life story"
+              ],
+              "answer": 1,
+              "explanation": "That is minimum necessary.",
+              "whyNot": [
+                [
+                  "The records of the whole family",
+                  "They are not part of this claim."
+                ],
+                [
+                  "The patient's whole life story",
+                  "Most of it has nothing to do with the bill."
+                ]
+              ],
+              "category": "Share only what is needed"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "What patients can ask for",
+          "objective": "Name four rights HIPAA gives patients.",
+          "content": "You can see and get a copy of your records. The office usually has 30 days and may charge a fair fee for copies.\n\nYou can ask them to fix a mistake. They may say no, but they must tell you why, and you can add your own note.\n\nYou can ask for a list of some of the times your facts were shared. You can ask to be contacted a certain way, such as at a different address.\n\nIf you think your rights were broken, you can complain to the office or to the U.S. Department of Health and Human Services. They may not punish you for it.",
+          "example": "Ms. Park's chart says she smokes. She never has. She asks in writing for it to be fixed. The clinic checks and corrects it. That wrong line could have raised her insurance cost.",
+          "apply": "Write a one-sentence request for a copy of your own records.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Amend",
+              "d": "To correct or add to a record."
+            },
+            {
+              "t": "Complaint",
+              "d": "Telling someone in charge that a rule was broken."
+            },
+            {
+              "t": "Access",
+              "d": "The right to see and copy your own record."
+            }
+          ],
+          "teach": {
+            "talk": "\"Can I see my own chart?\" Yes. It is about you. And there is more you can ask for."
+          },
+          "sources": [
+            [
+              "HHS — HIPAA Privacy Rule",
+              "https://www.hhs.gov/hipaa/for-professionals/privacy/index.html"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write a one-sentence request for a copy of your own records.",
+              "answer": "Sample: \"I would like a copy of my medical records from January to June, sent to me by email, please.\""
+            }
+          ],
+          "quiz": [
+            {
+              "q": "A patient finds a mistake in her chart. What can she do?",
+              "choices": [
+                "Nothing",
+                "Change it herself in the computer",
+                "Ask the office to fix it"
+              ],
+              "answer": 2,
+              "explanation": "HIPAA gives her the right to ask.",
+              "whyNot": [
+                [
+                  "Nothing",
+                  "Patients have a right to ask for changes."
+                ],
+                [
+                  "Change it herself in the computer",
+                  "Only staff may change the record."
+                ]
+              ],
+              "category": "What patients can ask for"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -704,22 +896,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "Who must follow HIPAA?",
+      "choices": [
+        "A clinic that bills insurance by computer",
+        "A neighbor who gossips",
+        "Everyone in the country"
+      ],
+      "answer": 0,
+      "explanation": "It is a health care provider that sends electronic claims.",
+      "whyNot": [
+        [
+          "A neighbor who gossips",
+          "It is unkind, but HIPAA does not cover it."
+        ],
+        [
+          "Everyone in the country",
+          "It covers certain groups only."
+        ]
+      ],
+      "category": "Who has to follow HIPAA?"
+    },
+    {
+      "q": "A billing worker needs to send a claim for a cast. What should she look at?",
+      "choices": [
+        "The records of the whole family",
+        "Only what the claim needs",
+        "The patient's whole life story"
+      ],
+      "answer": 1,
+      "explanation": "That is minimum necessary.",
+      "whyNot": [
+        [
+          "The records of the whole family",
+          "They are not part of this claim."
+        ],
+        [
+          "The patient's whole life story",
+          "Most of it has nothing to do with the bill."
+        ]
+      ],
+      "category": "Share only what is needed"
+    },
+    {
+      "q": "A patient finds a mistake in her chart. What can she do?",
+      "choices": [
+        "Nothing",
+        "Change it herself in the computer",
+        "Ask the office to fix it"
+      ],
+      "answer": 2,
+      "explanation": "HIPAA gives her the right to ask.",
+      "whyNot": [
+        [
+          "Nothing",
+          "Patients have a right to ask for changes."
+        ],
+        [
+          "Change it herself in the computer",
+          "Only staff may change the record."
+        ]
+      ],
+      "category": "What patients can ask for"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

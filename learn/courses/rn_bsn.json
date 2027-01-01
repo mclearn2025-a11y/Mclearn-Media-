@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "health",
   "division": "original",
-  "title": "RN-to-BSN Bridge Readiness",
+  "title": "Introduction to the RN-to-BSN Bridge",
   "tagline": "Explore degree-completion planning, professional reflection and quality improvement for licensed RNs.",
-  "description": "Explore degree-completion planning, professional reflection and quality improvement for licensed RNs. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "description": "Explore degree-completion planning, professional reflection and quality improvement for licensed RNs. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
   "objectives": [
     "Explain bridge comparison and apply the key distinction to a fictional or authorized study example.",
     "Explain quality improvement literacy and apply the key distinction to a fictional or authorized study example.",
     "Explain professional portfolio and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Explain how a working nurse can finish a bachelor's degree.",
+    "Use Plan, Do, Study, Act to improve one thing at work.",
+    "Write a paragraph that states a point and backs it up."
   ],
   "refs": [
     [
@@ -30,7 +33,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Bridge comparison",
@@ -602,6 +605,219 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "How a bridge program works",
+          "objective": "Explain how a working nurse can finish a bachelor's degree.",
+          "content": "A bridge program counts what you already earned. Your nursing courses and license often give you a block of credits. You take the missing general classes and the upper-level nursing classes.\n\nMany programs are online and built for people who work. Some take a year at full speed. Others let you take one class at a time.\n\nAsk the school to look at your old credits before you enroll, and get the answer in writing.\n\nCheck that it is accredited. Ask your employer about help with the cost.",
+          "example": "A degree needs 120 credits. Ana has 70 that count. She needs 50 more. At 10 credits each term, that is 5 terms.",
+          "apply": "A degree needs 120 credits, and a school accepts 84 of yours. How many are left, and how many terms is that at 9 a term?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Bridge program",
+              "d": "A shorter path for people who already have a license."
+            },
+            {
+              "t": "Transfer credit",
+              "d": "Old class credits a new school accepts."
+            },
+            {
+              "t": "Accredited",
+              "d": "Checked and approved by a trusted outside group."
+            }
+          ],
+          "teach": {
+            "talk": "You passed the big test. You work nights. Now a hospital wants a BSN. Do you have to start over? No."
+          },
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "A degree needs 120 credits, and a school accepts 84 of yours. How many are left, and how many terms is that at 9 a term?",
+              "answer": "120 − 84 = 36. 36 ÷ 9 = 4 terms."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should you get in writing before you enroll?",
+              "choices": [
+                "Which of your old credits will count",
+                "Which seat you will have",
+                "A promise of a promotion"
+              ],
+              "answer": 0,
+              "explanation": "That decides your time and your cost.",
+              "whyNot": [
+                [
+                  "Which seat you will have",
+                  "Many programs are online, and seats do not change the cost."
+                ],
+                [
+                  "A promise of a promotion",
+                  "A school cannot promise that."
+                ]
+              ],
+              "category": "How a bridge program works"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Small tests of change",
+          "objective": "Use Plan, Do, Study, Act to improve one thing at work.",
+          "content": "Plan: pick one problem and one change. Say what you will measure. Do: try it small, with one shift or one hall. Study: look at the numbers. Act: keep it, change it or drop it.\n\nSmall is the secret. A small test that fails costs little and teaches a lot.\n\nMeasure before and after. If you do not know where you started, you cannot show that you moved.\n\nAsk the people who do the work. They know why the old way exists.",
+          "example": "Call lights took 9 minutes to answer. For one week, one hall tried checking on patients every hour. The time fell to 5 minutes. That is a drop of 4 minutes, or about 44%. They tried it on two more halls.",
+          "apply": "Pick something slow at your work or home. Write one small change and one number to watch.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "PDSA",
+              "d": "Plan, Do, Study, Act."
+            },
+            {
+              "t": "Baseline",
+              "d": "The number before you change anything."
+            },
+            {
+              "t": "Measure",
+              "d": "A number that shows if it worked."
+            }
+          ],
+          "teach": {
+            "talk": "\"We have always done it that way.\" Maybe. Or maybe there is a better way, and you can find out in one week."
+          },
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Pick something slow at your work or home. Write one small change and one number to watch.",
+              "answer": "Sample: Shoes are lost every morning. Put a basket by the door. Count late mornings for a week before and a week after."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why test a change on one hall first?",
+              "choices": [
+                "So no one finds out",
+                "If it fails, little is lost",
+                "Other halls do not matter"
+              ],
+              "answer": 1,
+              "explanation": "Small tests are safe and quick.",
+              "whyNot": [
+                [
+                  "So no one finds out",
+                  "Share the results, good or bad."
+                ],
+                [
+                  "Other halls do not matter",
+                  "They come next if it works."
+                ]
+              ],
+              "category": "Small tests of change"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Write like a professional",
+          "objective": "Write a paragraph that states a point and backs it up.",
+          "content": "Start with one clear point. Then give evidence: a study, a number or a guideline. Then say what it means for patients.\n\nTell the reader where facts came from. That is citing. In nursing school you will likely use APA style.\n\nPut ideas in your own words. If you copy words without quotation marks, or use an idea without credit, that is plagiarism.\n\nWrite a messy draft first. Fix it later. Read it out loud, and your ear will catch what your eyes miss.",
+          "example": "Weak: \"Falls are bad.\" Better: \"Checking on patients every hour may lower falls. On our unit, falls went from 6 to 3 in two months after we began. We should keep going and watch the number for a year.\"",
+          "apply": "Write three sentences on a change you would like at work: the point, the evidence and what it means.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Cite",
+              "d": "Say where a fact came from."
+            },
+            {
+              "t": "Plagiarism",
+              "d": "Using someone's words or ideas without credit."
+            },
+            {
+              "t": "Draft",
+              "d": "A first, rough version."
+            }
+          ],
+          "teach": {
+            "talk": "You can run a busy unit. Now a teacher wants five pages with sources. It is a skill, just like the others."
+          },
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write three sentences on a change you would like at work: the point, the evidence and what it means.",
+              "answer": "Check that each sentence does one job. If your evidence is only \"I think,\" look for a number or a source."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which sentence gives evidence?",
+              "choices": [
+                "Falls are terrible",
+                "Everyone knows this",
+                "Falls went from 6 to 3 in two months"
+              ],
+              "answer": 2,
+              "explanation": "It is a fact someone can check.",
+              "whyNot": [
+                [
+                  "Falls are terrible",
+                  "That is an opinion."
+                ],
+                [
+                  "Everyone knows this",
+                  "That gives no proof."
+                ]
+              ],
+              "category": "Write like a professional"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -760,22 +976,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "What should you get in writing before you enroll?",
+      "choices": [
+        "Which of your old credits will count",
+        "Which seat you will have",
+        "A promise of a promotion"
+      ],
+      "answer": 0,
+      "explanation": "That decides your time and your cost.",
+      "whyNot": [
+        [
+          "Which seat you will have",
+          "Many programs are online, and seats do not change the cost."
+        ],
+        [
+          "A promise of a promotion",
+          "A school cannot promise that."
+        ]
+      ],
+      "category": "How a bridge program works"
+    },
+    {
+      "q": "Why test a change on one hall first?",
+      "choices": [
+        "So no one finds out",
+        "If it fails, little is lost",
+        "Other halls do not matter"
+      ],
+      "answer": 1,
+      "explanation": "Small tests are safe and quick.",
+      "whyNot": [
+        [
+          "So no one finds out",
+          "Share the results, good or bad."
+        ],
+        [
+          "Other halls do not matter",
+          "They come next if it works."
+        ]
+      ],
+      "category": "Small tests of change"
+    },
+    {
+      "q": "Which sentence gives evidence?",
+      "choices": [
+        "Falls are terrible",
+        "Everyone knows this",
+        "Falls went from 6 to 3 in two months"
+      ],
+      "answer": 2,
+      "explanation": "It is a fact someone can check.",
+      "whyNot": [
+        [
+          "Falls are terrible",
+          "That is an opinion."
+        ],
+        [
+          "Everyone knows this",
+          "That gives no proof."
+        ]
+      ],
+      "category": "Write like a professional"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

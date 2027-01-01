@@ -1,0 +1,259 @@
+@billing_coding|Introduction to Medical Billing and Coding
+L Turning care into codes
+G explain what the two main kinds of medical codes say
+O A doctor writes, "Broken wrist. Put on a cast." An insurance company wants numbers. Someone has to turn one into the other.
+C Two kinds of codes do most of the work. Diagnosis codes, called ICD-10-CM, say why the person came. Procedure codes, called CPT, say what was done. A third set, HCPCS Level II, covers supplies, drugs and some services. / The two must fit together. A cast code with a diagnosis of "sore throat" makes no sense, and the claim will be turned down. / Code only what is written in the record. If it is not written, you cannot code it. If it is not clear, ask the provider. Never guess.
+E The record says: fell on ice, broken left wrist, cast put on. The diagnosis code says broken wrist, left side. The procedure code says cast. Together they tell one clear story.
+W ICD-10-CM: Codes for why the person came.|CPT: Codes for what was done.|Claim: The bill sent to an insurance company.
+T Why or what? "Strep throat." "Throat swab test." "Sprained ankle."
+A Why. What. Why.
+Q The record is not clear about which arm was hurt. What should a coder do?
+* Ask the provider = Codes must come from the record.
+- Pick the right arm > A guess can be wrong, and it is not allowed.
+- Leave the claim blank > A blank claim will not be paid.
+L Who pays what?
+G work out a patient's share of a bill
+O The bill says $400. Insurance paid $160. The patient owes $40. Where did the other $200 go?
+C The charge is the provider's full price. The allowed amount is what the insurance plan has agreed to. When the provider is in the plan, the difference is usually written off. Nobody pays it. / Then the patient's share: a deductible is what they pay first each year. Coinsurance is a percent they pay after that. A copay is a set amount for a visit. / The letter that explains this is an EOB, an explanation of benefits. It is not a bill. / Explain it kindly. People are often scared of these numbers.
+E Charge: $400. Allowed: $200. Write-off: $200. The deductible is already met. Coinsurance is 20%: 0.20 × $200 = $40. Insurance pays $160, and the patient pays $40.
+W Allowed amount: The price the plan agreed to.|Deductible: What you pay first each year before the plan pays.|Coinsurance: The percent you pay after that.
+T The allowed amount is $150, the deductible is met and coinsurance is 10%. What does the patient owe?
+A 0.10 × $150 = $15.
+Q The allowed amount is $300, and coinsurance is 20%. What does the patient owe if the deductible is met?
+* $60 = 0.20 × $300 = $60.
+- $300 > That is the whole allowed amount.
+- $20 > 20 is the percent, not the dollars.
+L A claim's life
+G follow a claim from the visit to the payment, and fix one that is denied
+O "Denied." It sounds final. Often it is a typo.
+C It starts at the front desk with the right name, birth date and insurance number. After the visit, the record is coded. A claim is checked by a computer and sent. The plan pays it, denies it or asks for more. / If it is denied, read the reason. Common ones: wrong ID number, sent too late, missing approval, or codes that do not fit. Fix the true problem and send it again, or appeal. / Never change a code just to get paid. That is fraud, even if someone tells you to. / Track the reasons. If half are ID errors, fix the front desk, not the claims.
+E Of 40 denials, 18 had a wrong ID number. That is 45%. The office began asking to see the card at each visit. The next month there were only 6.
+W Denial: When the plan says it will not pay.|Appeal: Asking the plan to look again.|Fraud: Lying to get money.
+T A claim is denied because the birth date is wrong. What do you do?
+A Check the right date with the patient, fix it and send the claim again.
+Q Your boss says to use a different code so the plan will pay more. The record does not support it. What is true?
+* It would be fraud = A code must match what really happened.
+- It is fine if the boss says so > You can be held responsible too.
+- Codes do not matter > They decide payment and become part of the record.
+@health_admin|Introduction to Medical Office and Health Administration
+L What keeps a clinic running
+G name the main jobs in a medical office and how they connect
+O The doctor is brilliant. But the phone rings 20 times, the chart is missing and the bill is wrong. Will you go back?
+C Health administration is everything that lets care happen. The front desk greets people and sets visits. Records keeps charts right and private. Billing gets the clinic paid. The office manager handles staff, supplies and schedules. / In a hospital there are more: finance, quality, safety, people and buildings. / One weak link hurts the rest. A wrong phone number at the desk means a missed call about a test result. / The best people here think about both: the numbers and the person in the chair.
+E Patients keep missing visits. The manager looks and finds that reminder calls go out at 10 a.m., when people are at work. She changes them to evening texts. Missed visits drop from 20 a week to 11.
+W Administration: The work of running a place.|No-show: A person who misses a visit without calling.|Workflow: The steps a job goes through.
+T Trace one wrong digit in a phone number. What could go wrong later?
+A Reminders fail, the visit is missed, a test result cannot be given, and the bill goes unpaid.
+Q Why does a small front-desk mistake matter?
+* Every later step uses that fact = Errors travel down the line.
+- It does not > It can cause missed care and unpaid bills.
+- Only the desk uses it > Records, billing and nurses use it too.
+L Build a schedule that works
+G plan appointments so people do not wait too long
+O It is 10:30. Your visit was at 9:45. Everybody in the room is angry. This was decided last week, on the schedule.
+C Begin with the time. How many minutes does each kind of visit really take? Measure it. Do not guess. / Count how many minutes the provider has. Leave some open spots each day for sick people who call that morning. / Put long visits where a delay hurts least. Do not book everyone at 9:00. / If you fall behind, tell people. "We are 20 minutes late. Would you like to wait or come back?" Honesty is worth more than a magazine.
+E A doctor has 4 hours, or 240 minutes, in the morning. New visits take 40 minutes, and follow-ups take 20. Two new visits use 80. That leaves 160 minutes, which is 8 follow-ups. Keep 2 of those open for sick calls, and book 6.
+W Slot: A block of time for one visit.|Same-day visit: A visit for someone who calls that day.|Capacity: How much you can handle.
+T A nurse has 180 minutes. Each visit takes 15. How many visits fit if you keep 30 minutes open?
+A 180 − 30 = 150. 150 ÷ 15 = 10 visits.
+Q Why leave a few spots open each day?
+* For people who get sick that day = Without them, the whole day runs late.
+- So staff can go home > They are for patients.
+- The computer needs rest > It does not.
+L Private means private
+G protect patient information at the front desk
+O "Mrs. Diaz, your pregnancy test is ready!" Twelve people heard that. One of them was her boss.
+C Health facts belong to the patient. In the United States, a law called HIPAA protects them. / At the desk, use a low voice. Turn your screen away. Do not leave charts out. Lock your computer when you stand up. / Look only at records you need for your work. Looking up a neighbor can cost you your job. / Before you tell someone on the phone anything, check who they are and whether they are allowed to know. Even a husband or a parent of an adult child may not be. / If you make a mistake, report it right away.
+E A man calls: "I'm her husband. What did the doctor say?" The worker says, "I can't talk about any patient without their okay. I can take your number and let her know you called." She did not even say whether his wife is a patient.
+W HIPAA: The U.S. law that protects health information.|Need to know: Looking only at what your job requires.|Breach: When private facts get to the wrong person.
+T Rewrite this so it is private: "Mr. Cole, are you here about your HIV test?"
+A "Mr. Cole? Please come with me." Talk about it in a closed room.
+Q A coworker asks you to look up her cousin's record. What should you do?
+* Say no = She has no work reason to see it.
+- Look, but do not tell anyone > Looking is already wrong.
+- Print it for her > That makes the breach worse.
+@hipaa|Introduction to HIPAA and Health Privacy
+L Who has to follow HIPAA?
+G tell who must follow HIPAA and who does not
+O Your friend posts about your surgery. Is that against HIPAA? Most people say yes. The answer is no.
+C HIPAA covers three groups: health care providers who send bills by computer, health insurance plans, and clearinghouses, which move that data. It also covers companies that handle health facts for them. Those are called business associates. / It does not cover your friend, most employers as employers, or many health apps. Other laws may cover those. / The facts it protects are called PHI, protected health information. That is health information tied to a person: a name, a date, a photo, a room number. / Take away everything that could point to a person, by the rules, and it is no longer PHI.
+E A step-counter app you downloaded is likely not covered. Your clinic's online chart is covered. They may look alike on your phone. Read an app's privacy page before you share.
+W PHI: Health information that points to a person.|Covered entity: A provider, plan or clearinghouse that must follow HIPAA.|Business associate: A company that handles PHI for them.
+T Covered or not? A hospital. Your cousin. A health insurance company.
+A Covered. Not covered. Covered.
+Q Who must follow HIPAA?
+* A clinic that bills insurance by computer = It is a health care provider that sends electronic claims.
+- A neighbor who gossips > It is unkind, but HIPAA does not cover it.
+- Everyone in the country > It covers certain groups only.
+L Share only what is needed
+G use the minimum necessary rule in everyday cases
+O Billing needs to know a cast was put on. Does billing need to know about the patient's counseling? No.
+C Workers may share PHI for treatment, payment and running the clinic without asking each time. For most other uses, such as selling or advertising, the patient has to sign. / Even when sharing is allowed, share the least that does the job. That is called minimum necessary. Sharing between providers who are treating the patient is an exception, because they may need the full story. / A few laws require sharing, such as reporting child abuse or some diseases. / When you are not sure, stop and ask your privacy officer.
+E A school asks a clinic for a shot record. A worker almost sends the whole chart. She stops, and sends only the shot record, after checking that she is allowed to. Same help, less risk.
+W Minimum necessary: Share only what the job needs.|Authorization: The patient's signed okay.|Privacy officer: The person in charge of privacy rules at work.
+T A lawyer's office asks for "everything" on a patient. What do you do?
+A Do not send it. Check whether there is a signed okay or a legal order, and give it to the privacy officer.
+Q A billing worker needs to send a claim for a cast. What should she look at?
+* Only what the claim needs = That is minimum necessary.
+- The patient's whole life story > Most of it has nothing to do with the bill.
+- The records of the whole family > They are not part of this claim.
+L What patients can ask for
+G name four rights HIPAA gives patients
+O "Can I see my own chart?" Yes. It is about you. And there is more you can ask for.
+C You can see and get a copy of your records. The office usually has 30 days and may charge a fair fee for copies. / You can ask them to fix a mistake. They may say no, but they must tell you why, and you can add your own note. / You can ask for a list of some of the times your facts were shared. You can ask to be contacted a certain way, such as at a different address. / If you think your rights were broken, you can complain to the office or to the U.S. Department of Health and Human Services. They may not punish you for it.
+E Ms. Park's chart says she smokes. She never has. She asks in writing for it to be fixed. The clinic checks and corrects it. That wrong line could have raised her insurance cost.
+W Amend: To correct or add to a record.|Complaint: Telling someone in charge that a rule was broken.|Access: The right to see and copy your own record.
+T Write a one-sentence request for a copy of your own records.
+A Sample: "I would like a copy of my medical records from January to June, sent to me by email, please."
+Q A patient finds a mistake in her chart. What can she do?
+* Ask the office to fix it = HIPAA gives her the right to ask.
+- Nothing > Patients have a right to ask for changes.
+- Change it herself in the computer > Only staff may change the record.
+@patient_safety|Introduction to Patient Safety and Infection Prevention
+L How germs travel
+G name the links in the chain of infection and ways to break it
+O A germ needs a ride. Take away the ride, and it goes nowhere.
+C Think of a chain. There is a germ. It lives somewhere, such as a person or a sink. It finds a way out, such as a cough. It travels, often on hands. It finds a way in, such as the mouth or a cut. Then it finds a person whose body cannot fight it well. / Break any link, and the chain stops. Cover a cough. Clean a table. Wash your hands. Get vaccinated. Cover a wound. / Hands are the most common ride. That is why clean hands are the simplest way to stop infections.
+E A nurse helps Mr. A, then goes to Mrs. B without cleaning her hands. Germs ride along. Clean hands between the two would have taken away the ride.
+W Infection: When germs get into the body and grow.|Chain of infection: The steps a germ takes to spread.|Transmission: How a germ gets from one place to another.
+T Which link does each one break? Cleaning hands. Covering a wound.
+A Cleaning hands stops the ride. Covering a wound closes the way in.
+Q What is the most common way germs travel in a hospital?
+* On hands = Hands touch people and things all day.
+- Through the phone line > Germs do not travel by wire.
+- On sunshine > Sunlight does not carry germs to people.
+L Clean hands, the right way
+G explain when and how to clean your hands
+O You washed your hands this morning. When did you last do it well?
+C Wet your hands, add soap and rub for at least 20 seconds. Get the backs, between the fingers, the thumbs and under the nails. Rinse and dry. / Hand rub with at least 60 percent alcohol works well when hands are not dirty. Rub until dry. Use soap and water when hands look dirty, after the bathroom, and for some germs that alcohol does not kill, such as C. diff. / In health care, clean your hands before you touch a patient, before a clean task, after body fluids, after you touch a patient and after you touch their things. Gloves do not replace this.
+E A worker takes off his gloves and goes to lunch. Gloves can have tiny holes, and hands can get dirty as gloves come off. He cleans his hands first. That is the habit.
+W Hand hygiene: Cleaning your hands with soap or hand rub.|C. diff: A germ that causes bad diarrhea and is not killed by alcohol rub.|Friction: Rubbing, which lifts germs off.
+T Your hands look dirty. Soap or hand rub?
+A Soap and water. Hand rub does not work well on dirty hands.
+Q When should a worker clean his hands after wearing gloves?
+* Every time, right after taking them off = Gloves can leak, and hands can get dirty.
+- Never, gloves are enough > Gloves do not replace clean hands.
+- Once a day > Germs move all day long.
+L Why smart people make mistakes
+G explain how systems can stop mistakes before they hurt someone
+O A good nurse gave the wrong medicine. Fire her? Or ask why two boxes looked exactly alike?
+C People make mistakes, even careful ones. Tired people make more. So safe places build layers: checklists, scanners, two people checking, clear labels. / Think of slices of cheese with holes. Each layer has holes. Stack enough of them, and a mistake rarely gets all the way through. / When something goes wrong, or almost does, report it. Ask "How did this happen?" before "Who did it?" Then fix the cause. / That does not mean anything goes. Someone who breaks safety rules on purpose still has to answer for it.
+E Five falls happened by the same bathroom. The first idea was to remind staff to be careful. Then someone looked at the light. It was out. They fixed a bulb, and the falls stopped.
+W System: The way people, tools and steps work together.|Near miss: A mistake that was caught in time.|Root cause: The real reason something went wrong.
+T Think of a mistake you made lately. What in the place or the steps made it easy to happen?
+A Sample: I left my lunch at home, because I pack it in the kitchen and leave by the side door. I could hang my bag by that door.
+Q A worker almost gives the wrong medicine but catches it. What should happen next?
+* Report it and look for the cause = Next time someone may not catch it.
+- Forget it, no one was hurt > The same trap is still there.
+- Punish the worker > She caught it. Fix what made it easy.
+@patient_rights|Introduction to Patient Rights and Respectful Care
+L What informed consent means
+G name the facts a patient needs before saying yes
+O She signed the form. But no one told her what it was for. Is that consent? No. It is a signature.
+C Informed consent is a talk, not a paper. The person should hear what it is, why it may help, what could go wrong, what else they could do, and what may happen if they do nothing. / They need time, plain words and a chance to ask. They must be able to understand and choose freely. / The provider who will do it has to explain it. Other staff can notice confusion and get the provider back. / An adult who understands can say no, even to something that would help. They can also change their mind.
+E A man is about to sign. He asks the aide, "So this is just a picture, right?" It is surgery. The aide does not explain it herself. She stops and gets the surgeon.
+W Informed consent: Saying yes after you understand.|Risk: Something bad that could happen.|Capacity: Being able to understand and choose.
+T Write three questions a patient could ask before saying yes to a treatment.
+A What are the risks? What else could I do? What happens if I wait?
+Q A patient seems confused about the form he is about to sign. What should an aide do?
+* Stop and get the provider = The provider must explain it.
+- Tell him to sign, it is routine > That is pressure, not consent.
+- Explain the surgery herself > That is not her role.
+L Language is not a small thing
+G explain why trained interpreters are used in health care
+O A 9-year-old is asked to tell her mother she has cancer. No child should carry that.
+C People who do not speak English well, and people who are Deaf, have a right to understand their care. Places that get federal money generally have to give free language help. / Use a trained interpreter, in person, by phone or by video. They know the medical words and keep things private. Family members may leave things out to protect someone. Children should not be used, except in an emergency when there is no other way. / Talk to the patient, not the interpreter. Use short sentences. Stop often. Check that they understood.
+E The word "once" in English means eleven in Spanish. A label that said "once a day" could be read as eleven times a day. A trained interpreter knows that trap.
+W Interpreter: A trained person who changes spoken or signed words.|Translation: Changing written words into another language.|Deaf: Not able to hear. Many Deaf people use sign language.
+T Fix this: A worker looks at the interpreter and says, "Ask her if she hurts."
+A Look at the patient and say, "Do you have any pain?"
+Q Who should interpret at a doctor's visit?
+* A trained interpreter = They know the words and keep it private.
+- The patient's young child > It is unfair, and mistakes are likely.
+- Nobody, just speak louder > Loud is not the same as clear.
+L Ask, don't assume
+G use respectful questions to learn what matters to a patient
+O "They all eat that." "They never come on time." When you hear "they all," stop. You are about to be wrong about someone.
+C Cultural humility means knowing that you do not know. Each person is the expert on their own life. / So ask. "What name do you like to be called?" "Is there anything about your faith or your family that we should know to care for you well?" "Who do you want here when we talk?" / Notice your own quick guesses. Everyone has them. What counts is what you do next. / If you hurt someone by accident, say sorry, learn and go on. And if you see someone treated badly, say something.
+E A woman does not look the doctor in the eye. He thinks she is hiding something. A coworker asks her gently. In her family, looking down shows respect. A question fixed what a guess broke.
+W Cultural humility: Knowing you have things to learn from each person.|Bias: A quick, unfair guess about a person or a group.|Assumption: Something you think is true but have not checked.
+T Turn this guess into a question: "He won't want a woman doctor."
+A "Do you have any wishes about who takes care of you?"
+Q What is the best way to learn what a patient needs?
+* Ask the patient = They know their own life best.
+- Look at their last name > A name cannot tell you what someone wants.
+- Ask what "those people" like > People in one group are not all the same.
+@bloodborne|Introduction to Bloodborne Pathogens
+L Three germs to know
+G name three bloodborne germs and how they do and do not spread
+O You can hug a person who has HIV. You can share a lunch table. So how does it spread? Let's clear it up.
+C Bloodborne pathogens are germs carried in blood and some other body fluids. The three that matter most at work are hepatitis B, hepatitis C and HIV. The first two harm the liver. HIV attacks the body's defenses. / At work they spread when infected blood gets in through a needle stick, a cut, broken skin, or the eyes, nose or mouth. / They do not spread by hugging, shaking hands, or sharing a toilet or a table. / There is a vaccine for hepatitis B. Hepatitis C can be cured with medicine in most people. HIV can be controlled with medicine.
+E A coworker is afraid to sit by someone who has hepatitis C. You can say, "It spreads through blood, not by sitting together." Facts are kinder than fear.
+W Pathogen: A germ that can make you sick.|Hepatitis: A disease that harms the liver.|HIV: A virus that attacks the body's defenses.
+T Risky or not? A needle stick. A handshake. Blood in the eye. Sharing a table.
+A Risky. Not. Risky. Not.
+Q How can a bloodborne germ get into a worker's body?
+* Through a needle stick = It puts blood straight under the skin.
+- By shaking hands > Whole, healthy skin keeps it out.
+- By sitting nearby > It does not float through the air from sitting near someone.
+L Treat all blood the same way
+G explain universal precautions and protective gear
+O He looks healthy. She looks sick. Which blood is safe to touch? Neither one.
+C You cannot tell who carries a germ by looking. Many people do not know it themselves. So treat all blood as if it could infect you. That is called universal precautions. / Wear the right gear: gloves for blood, and eye and face protection if it could splash. Your employer has to give it to you for free. / Never bend or put a cap back on a used needle with two hands. Drop it in a sharps box close by. Do not overfill the box. / Do not eat, drink or put on lip balm where blood may be. Clean your hands after you take off gloves.
+E A sharps box is filled past the line. A worker tries to push one more in, and a needle pokes out. The right step is to close it, swap it for a new one and never push.
+W Universal precautions: Treat all blood as if it could infect you.|PPE: Gear that protects you, such as gloves and eye shields.|Sharps container: A hard box for needles and blades.
+T There is a small puddle of blood in the hall. What should you do first?
+A Keep people away and put on gloves, or call the trained person. Then follow your workplace's clean-up steps.
+Q Why treat all blood as risky?
+* You cannot tell by looking = Many people do not know they are infected.
+- It is always infected > It usually is not, but you cannot know.
+- It stains clothes > Stains are not the main danger.
+L If it happens to you
+G list what to do right after an exposure
+O Ouch. You got stuck by a used needle. What you do in the next few minutes really matters.
+C Wash a stick or a cut with soap and water. If it splashed in your nose, mouth or skin, flush with water. If it got in your eyes, rinse with clean water or saline. Do not use bleach on yourself. / Tell your supervisor right away. Do not wait until the end of the day. / Get medical care at once. There is medicine that can help prevent HIV if you start it very soon, best within hours and no later than 72 hours. For hepatitis B there is treatment too. / Write down what happened. Your employer must offer a free, private check-up after an exposure. / This class helps you learn. It does not replace the yearly training your job must give you.
+E Kim is stuck at 2 p.m. She feels silly and thinks about waiting until morning. She washes, tells her boss at 2:05 and is seen by 3:00. She has given herself the best chance.
+W Exposure: When blood may have gotten into your body.|PEP: Medicine after an exposure to help prevent HIV.|Incident report: A written record of what happened.
+T Put these in order: get medical care, wash, tell your supervisor.
+A Wash, tell your supervisor, get medical care. All of it right away.
+Q A worker is stuck by a used needle. What should she do first?
+* Wash the spot with soap and water = Then tell the supervisor and get care right away.
+- Finish her shift > Waiting can lower the chance that medicine works.
+- Pour bleach on it > Bleach can hurt the skin and does not help.
+@biomed_tech|Introduction to Biomedical Equipment Technology
+L The machines behind the care
+G name common medical machines and how risky it is if each one fails
+O A heart monitor goes dark. A bed will not go up. A TV is broken. You have one pair of hands. What do you fix first?
+C Biomedical equipment technicians keep medical machines safe and working. They test new ones, do regular checks, find problems and teach staff. / Think about what happens if a machine fails. Life support: ventilators, defibrillators. Someone could die. Watching: heart monitors. A problem could be missed. Treatment: pumps. The wrong amount could be given. Comfort: beds, lamps. It is a bother, but usually not a danger. / The more a failure could hurt, the more often it is checked and the sooner it is fixed.
+E Three tickets come in: a ventilator alarm, a bed that squeaks and a broken clock. The ventilator is pulled, and a spare goes in within minutes. The bed is next. The clock can wait.
+W Ventilator: A machine that helps a person breathe.|Defibrillator: A machine that gives the heart a shock.|Infusion pump: A machine that gives fluid or medicine at a set speed.
+T Sort from most to least risk: a hospital bed, a ventilator, a heart monitor.
+A Ventilator, heart monitor, bed.
+Q Which machine should be fixed first?
+* A ventilator = A person may not be able to breathe without it.
+- A wall clock > It is not a danger to a patient.
+- A waiting room TV > It is about comfort.
+L Is it giving the right number?
+G check whether a machine is within its limits
+O The pump says it gave 100. Did it? There is only one way to know. Measure.
+C Technicians test a machine against a trusted tool. They compare what the machine says with what it really did. / Find the error: take the difference, divide by the true or set number and multiply by 100. That gives a percent. / The maker sets a limit. If the error is inside it, pass. If not, take the machine out of use, put a tag on it and fix it. / Setting a machine back to the right number is called calibration. Write down the before, the after, the date and the tool you used.
+E A pump is set for 100 mL an hour. In one hour it gives 96. The difference is 4. 4 ÷ 100 = 4%. The maker allows 5%, so it passes. If it gave 92, the error would be 8%, and it would fail.
+W Calibration: Setting a machine so it gives the right number.|Tolerance: How far off it may be and still pass.|Out of service: Not to be used until fixed.
+T A pump is set for 50 mL and gives 53. The limit is 5%. Does it pass?
+A The difference is 3. 3 ÷ 50 = 6%. That is over 5%, so it fails.
+Q A scale is tested with a 200-pound weight and reads 202. What is the error?
+* 1% = 2 ÷ 200 = 0.01, or 1%.
+- 2% > The difference is 2 pounds, not 2 percent.
+- 202% > That is the reading, not the error.
+L A call from the floor
+G describe the steps of a repair from the call to the record
+O "It's broken." "What did it do?" "It just beeped." Your job starts with better questions.
+C First, make sure the patient is safe and a spare is in place. Then ask: What did it do? What did the screen say? What was it being used for? Save the error code. / If someone was hurt, do not change or clean anything. Keep the machine as it is and tell your boss. There are legal steps. / Find the cause. Is it the machine, the battery, a cable or how it was used? Many calls are a loose plug or a dead battery. / Fix it, run the safety test and write it up. Look back: is this the third time? Then the real problem is somewhere else.
+E The same monitor fails three times in a month. Each time, a new battery "fixed" it. The records show the charger was never checked. It was dead. One charger ended all the calls.
+W Error code: A number or word that says what went wrong.|Work order: A record of one repair.|Preventive maintenance: Checks done on a schedule before anything breaks.
+T Write three questions to ask when a nurse says, "The pump stopped."
+A Is the patient okay, and do you have another pump? What did the screen say? Was it plugged in or on battery?
+Q A machine may have hurt a patient. What should the technician do?
+* Keep it as it is and report it = People need to find out what really happened.
+- Fix it fast and put it back > That could erase the cause and hurt someone else.
+- Throw it out > The proof would be gone.

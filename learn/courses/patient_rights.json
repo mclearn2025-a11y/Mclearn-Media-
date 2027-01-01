@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "health",
   "division": "original",
-  "title": "Patient Rights, Consent and Cultural Humility",
+  "title": "Introduction to Patient Rights and Respectful Care",
   "tagline": "Explore respectful communication, consent literacy and equitable access without legal or clinical advice.",
-  "description": "Explore respectful communication, consent literacy and equitable access without legal or clinical advice. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "description": "Explore respectful communication, consent literacy and equitable access without legal or clinical advice. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
   "objectives": [
     "Explain respect and choice and apply the key distinction to a fictional or authorized study example.",
     "Explain communication access and apply the key distinction to a fictional or authorized study example.",
     "Explain escalate uncertainty and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Name the facts a patient needs before saying yes.",
+    "Explain why trained interpreters are used in health care.",
+    "Use respectful questions to learn what matters to a patient."
   ],
   "refs": [
     [
@@ -22,7 +25,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Respect and choice",
@@ -546,6 +549,195 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "What informed consent means",
+          "objective": "Name the facts a patient needs before saying yes.",
+          "content": "Informed consent is a talk, not a paper. The person should hear what it is, why it may help, what could go wrong, what else they could do, and what may happen if they do nothing.\n\nThey need time, plain words and a chance to ask. They must be able to understand and choose freely.\n\nThe provider who will do it has to explain it. Other staff can notice confusion and get the provider back.\n\nAn adult who understands can say no, even to something that would help. They can also change their mind.",
+          "example": "A man is about to sign. He asks the aide, \"So this is just a picture, right?\" It is surgery. The aide does not explain it herself. She stops and gets the surgeon.",
+          "apply": "Write three questions a patient could ask before saying yes to a treatment.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Informed consent",
+              "d": "Saying yes after you understand."
+            },
+            {
+              "t": "Risk",
+              "d": "Something bad that could happen."
+            },
+            {
+              "t": "Capacity",
+              "d": "Being able to understand and choose."
+            }
+          ],
+          "teach": {
+            "talk": "She signed the form. But no one told her what it was for. Is that consent? No. It is a signature."
+          },
+          "sources": [
+            [
+              "HHS — HIPAA Privacy Rule",
+              "https://www.hhs.gov/hipaa/for-professionals/privacy/index.html"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write three questions a patient could ask before saying yes to a treatment.",
+              "answer": "What are the risks? What else could I do? What happens if I wait?"
+            }
+          ],
+          "quiz": [
+            {
+              "q": "A patient seems confused about the form he is about to sign. What should an aide do?",
+              "choices": [
+                "Explain the surgery herself",
+                "Stop and get the provider",
+                "Tell him to sign, it is routine"
+              ],
+              "answer": 1,
+              "explanation": "The provider must explain it.",
+              "whyNot": [
+                [
+                  "Explain the surgery herself",
+                  "That is not her role."
+                ],
+                [
+                  "Tell him to sign, it is routine",
+                  "That is pressure, not consent."
+                ]
+              ],
+              "category": "What informed consent means"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Language is not a small thing",
+          "objective": "Explain why trained interpreters are used in health care.",
+          "content": "People who do not speak English well, and people who are Deaf, have a right to understand their care. Places that get federal money generally have to give free language help.\n\nUse a trained interpreter, in person, by phone or by video. They know the medical words and keep things private. Family members may leave things out to protect someone. Children should not be used, except in an emergency when there is no other way.\n\nTalk to the patient, not the interpreter. Use short sentences. Stop often. Check that they understood.",
+          "example": "The word \"once\" in English means eleven in Spanish. A label that said \"once a day\" could be read as eleven times a day. A trained interpreter knows that trap.",
+          "apply": "Fix this: A worker looks at the interpreter and says, \"Ask her if she hurts.\"\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Interpreter",
+              "d": "A trained person who changes spoken or signed words."
+            },
+            {
+              "t": "Translation",
+              "d": "Changing written words into another language."
+            },
+            {
+              "t": "Deaf",
+              "d": "Not able to hear. Many Deaf people use sign language."
+            }
+          ],
+          "teach": {
+            "talk": "A 9-year-old is asked to tell her mother she has cancer. No child should carry that."
+          },
+          "sources": [
+            [
+              "HHS — HIPAA Privacy Rule",
+              "https://www.hhs.gov/hipaa/for-professionals/privacy/index.html"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Fix this: A worker looks at the interpreter and says, \"Ask her if she hurts.\"",
+              "answer": "Look at the patient and say, \"Do you have any pain?\""
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Who should interpret at a doctor's visit?",
+              "choices": [
+                "The patient's young child",
+                "Nobody, just speak louder",
+                "A trained interpreter"
+              ],
+              "answer": 2,
+              "explanation": "They know the words and keep it private.",
+              "whyNot": [
+                [
+                  "The patient's young child",
+                  "It is unfair, and mistakes are likely."
+                ],
+                [
+                  "Nobody, just speak louder",
+                  "Loud is not the same as clear."
+                ]
+              ],
+              "category": "Language is not a small thing"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Ask, don't assume",
+          "objective": "Use respectful questions to learn what matters to a patient.",
+          "content": "Cultural humility means knowing that you do not know. Each person is the expert on their own life.\n\nSo ask. \"What name do you like to be called?\" \"Is there anything about your faith or your family that we should know to care for you well?\" \"Who do you want here when we talk?\"\n\nNotice your own quick guesses. Everyone has them. What counts is what you do next.\n\nIf you hurt someone by accident, say sorry, learn and go on. And if you see someone treated badly, say something.",
+          "example": "A woman does not look the doctor in the eye. He thinks she is hiding something. A coworker asks her gently. In her family, looking down shows respect. A question fixed what a guess broke.",
+          "apply": "Turn this guess into a question: \"He won't want a woman doctor.\"\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Cultural humility",
+              "d": "Knowing you have things to learn from each person."
+            },
+            {
+              "t": "Bias",
+              "d": "A quick, unfair guess about a person or a group."
+            },
+            {
+              "t": "Assumption",
+              "d": "Something you think is true but have not checked."
+            }
+          ],
+          "teach": {
+            "talk": "\"They all eat that.\" \"They never come on time.\" When you hear \"they all,\" stop. You are about to be wrong about someone."
+          },
+          "sources": [
+            [
+              "HHS — HIPAA Privacy Rule",
+              "https://www.hhs.gov/hipaa/for-professionals/privacy/index.html"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Turn this guess into a question: \"He won't want a woman doctor.\"",
+              "answer": "\"Do you have any wishes about who takes care of you?\""
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is the best way to learn what a patient needs?",
+              "choices": [
+                "Ask the patient",
+                "Look at their last name",
+                "Ask what \"those people\" like"
+              ],
+              "answer": 0,
+              "explanation": "They know their own life best.",
+              "whyNot": [
+                [
+                  "Look at their last name",
+                  "A name cannot tell you what someone wants."
+                ],
+                [
+                  "Ask what \"those people\" like",
+                  "People in one group are not all the same."
+                ]
+              ],
+              "category": "Ask, don't assume"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -704,22 +896,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "A patient seems confused about the form he is about to sign. What should an aide do?",
+      "choices": [
+        "Explain the surgery herself",
+        "Stop and get the provider",
+        "Tell him to sign, it is routine"
+      ],
+      "answer": 1,
+      "explanation": "The provider must explain it.",
+      "whyNot": [
+        [
+          "Explain the surgery herself",
+          "That is not her role."
+        ],
+        [
+          "Tell him to sign, it is routine",
+          "That is pressure, not consent."
+        ]
+      ],
+      "category": "What informed consent means"
+    },
+    {
+      "q": "Who should interpret at a doctor's visit?",
+      "choices": [
+        "The patient's young child",
+        "Nobody, just speak louder",
+        "A trained interpreter"
+      ],
+      "answer": 2,
+      "explanation": "They know the words and keep it private.",
+      "whyNot": [
+        [
+          "The patient's young child",
+          "It is unfair, and mistakes are likely."
+        ],
+        [
+          "Nobody, just speak louder",
+          "Loud is not the same as clear."
+        ]
+      ],
+      "category": "Language is not a small thing"
+    },
+    {
+      "q": "What is the best way to learn what a patient needs?",
+      "choices": [
+        "Ask the patient",
+        "Look at their last name",
+        "Ask what \"those people\" like"
+      ],
+      "answer": 0,
+      "explanation": "They know their own life best.",
+      "whyNot": [
+        [
+          "Look at their last name",
+          "A name cannot tell you what someone wants."
+        ],
+        [
+          "Ask what \"those people\" like",
+          "People in one group are not all the same."
+        ]
+      ],
+      "category": "Ask, don't assume"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

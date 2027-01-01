@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "health",
   "division": "original",
-  "title": "Long-Term Care Foundations",
+  "title": "Introduction to Long-Term Care",
   "tagline": "Study dignity, continuity, aging-service settings and teamwork for long-term care career exploration.",
-  "description": "Study dignity, continuity, aging-service settings and teamwork for long-term care career exploration. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "description": "Study dignity, continuity, aging-service settings and teamwork for long-term care career exploration. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
   "objectives": [
     "Explain care settings and apply the key distinction to a fictional or authorized study example.",
     "Explain continuity and choice and apply the key distinction to a fictional or authorized study example.",
     "Explain workforce growth and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Tell apart four kinds of long-term care.",
+    "Use a person's life story to give better care.",
+    "Give a handoff that keeps care steady."
   ],
   "refs": [
     [
@@ -22,7 +25,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Care settings",
@@ -546,6 +549,195 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "Different places, different needs",
+          "objective": "Tell apart four kinds of long-term care.",
+          "content": "Home care brings help to the person. Adult day centers give care and company during the day.\n\nAssisted living gives a person their own room or apartment, with meals and help with things like bathing. Nursing homes, also called skilled nursing facilities, have nurses day and night for people who need more care.\n\nSome people go to a nursing home for a few weeks to heal, then go home. Others live there.\n\nThe right choice depends on needs, wishes, money and family. Needs change, so the choice can change too.",
+          "example": "Mr. Ito can dress himself but forgets to eat and misses having people around. He sleeps well at home with his daughter, who works days. An adult day center may fit better than a nursing home.",
+          "apply": "Mrs. Poe broke her hip and needs nursing care and therapy for six weeks. Which place may fit?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Assisted living",
+              "d": "A home with meals and some daily help."
+            },
+            {
+              "t": "Skilled nursing facility",
+              "d": "A place with nurses day and night."
+            },
+            {
+              "t": "Adult day center",
+              "d": "Care and company during the day."
+            }
+          ],
+          "teach": {
+            "talk": "\"We put Grandpa in a home.\" Which kind? There are several, and they are not the same."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Mrs. Poe broke her hip and needs nursing care and therapy for six weeks. Which place may fit?",
+              "answer": "A skilled nursing facility for a short stay, and then home."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which place has nurses day and night?",
+              "choices": [
+                "A nursing home",
+                "An adult day center",
+                "A regular apartment"
+              ],
+              "answer": 0,
+              "explanation": "It is for people who need more care.",
+              "whyNot": [
+                [
+                  "An adult day center",
+                  "It is open only during the day."
+                ],
+                [
+                  "A regular apartment",
+                  "It does not come with nursing care."
+                ]
+              ],
+              "category": "Different places, different needs"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Know the person, not just the task",
+          "objective": "Use a person's life story to give better care.",
+          "content": "Good care begins with who someone is. What did they do for work? What music do they love? Do they bathe at night or in the morning? What name do they like?\n\nWith memory loss, actions often have a reason. Look for the need behind it: pain, hunger, boredom, fear or an old habit.\n\nDo not argue about what is real to them. Listen, comfort and gently turn to something else.\n\nResidents keep their rights: privacy, respect, a say in their care, and the right to complain without being punished.",
+          "example": "Staff gave Mr. Cruz a flashlight and a walk down the hall at 9 each night to \"check the doors.\" After that he went to bed calm. The behavior was a job he still wanted to do.",
+          "apply": "Write five questions you would ask to get to know a new resident.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Dementia",
+              "d": "A loss of memory and thinking that gets in the way of daily life."
+            },
+            {
+              "t": "Resident",
+              "d": "A person who lives in a care home."
+            },
+            {
+              "t": "Person-centered care",
+              "d": "Care built around who the person is."
+            }
+          ],
+          "teach": {
+            "talk": "Every night at 9, Mr. Cruz tries to leave the building. Staff call it \"wandering.\" His wife says, \"He was a night guard for 30 years.\""
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write five questions you would ask to get to know a new resident.",
+              "answer": "Work, family, music, food, daily habits, faith and favorite name are all good places to start."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "A woman with dementia asks for her mother, who died long ago. What is a kind first step?",
+              "choices": [
+                "Walk away",
+                "Say, \"Tell me about your mother\"",
+                "Tell her over and over that her mother is dead"
+              ],
+              "answer": 1,
+              "explanation": "It comforts her and lets her share.",
+              "whyNot": [
+                [
+                  "Walk away",
+                  "That leaves her alone with her worry."
+                ],
+                [
+                  "Tell her over and over that her mother is dead",
+                  "She may feel the loss as new each time."
+                ]
+              ],
+              "category": "Know the person, not just the task"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Handing off at shift change",
+          "objective": "Give a handoff that keeps care steady.",
+          "content": "The handoff is when one shift tells the next. Share what changed, what is due soon and what to watch. Do it where others cannot hear.\n\nWalk past each room if you can. Two people looking together catch more.\n\nUse the same order each time, so nothing is left out. Let the next person ask questions.\n\nWrite it down too. Memory fails at the end of a long shift.",
+          "example": "Weak: \"Everybody's fine.\" Better: \"Mrs. Bell needed two people to stand today, and that is new. The nurse knows. She ate half of lunch. Please check on her at 4.\"",
+          "apply": "Write a two-sentence handoff about someone who did not sleep well and has a family visit at 2.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Shift",
+              "d": "A set block of work hours."
+            },
+            {
+              "t": "Handoff",
+              "d": "Passing facts to the next person."
+            },
+            {
+              "t": "Continuity",
+              "d": "Care that stays steady from person to person."
+            }
+          ],
+          "teach": {
+            "talk": "Three shifts a day. Seven days a week. How does everyone know that Mrs. Bell likes two pillows and now needs help to stand?"
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write a two-sentence handoff about someone who did not sleep well and has a family visit at 2.",
+              "answer": "Sample: \"Mr. Lane was awake from 1 to 4 and is tired today. His son comes at 2, so please help him get ready by 1:30.\""
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What matters most in a handoff?",
+              "choices": [
+                "What you had for lunch",
+                "\"Same as always\"",
+                "What changed and what is due next"
+              ],
+              "answer": 2,
+              "explanation": "The next person can act on it.",
+              "whyNot": [
+                [
+                  "What you had for lunch",
+                  "That does not help the resident."
+                ],
+                [
+                  "\"Same as always\"",
+                  "It hides changes."
+                ]
+              ],
+              "category": "Handing off at shift change"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -704,22 +896,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "Which place has nurses day and night?",
+      "choices": [
+        "A nursing home",
+        "An adult day center",
+        "A regular apartment"
+      ],
+      "answer": 0,
+      "explanation": "It is for people who need more care.",
+      "whyNot": [
+        [
+          "An adult day center",
+          "It is open only during the day."
+        ],
+        [
+          "A regular apartment",
+          "It does not come with nursing care."
+        ]
+      ],
+      "category": "Different places, different needs"
+    },
+    {
+      "q": "A woman with dementia asks for her mother, who died long ago. What is a kind first step?",
+      "choices": [
+        "Walk away",
+        "Say, \"Tell me about your mother\"",
+        "Tell her over and over that her mother is dead"
+      ],
+      "answer": 1,
+      "explanation": "It comforts her and lets her share.",
+      "whyNot": [
+        [
+          "Walk away",
+          "That leaves her alone with her worry."
+        ],
+        [
+          "Tell her over and over that her mother is dead",
+          "She may feel the loss as new each time."
+        ]
+      ],
+      "category": "Know the person, not just the task"
+    },
+    {
+      "q": "What matters most in a handoff?",
+      "choices": [
+        "What you had for lunch",
+        "\"Same as always\"",
+        "What changed and what is due next"
+      ],
+      "answer": 2,
+      "explanation": "The next person can act on it.",
+      "whyNot": [
+        [
+          "What you had for lunch",
+          "That does not help the resident."
+        ],
+        [
+          "\"Same as always\"",
+          "It hides changes."
+        ]
+      ],
+      "category": "Handing off at shift change"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

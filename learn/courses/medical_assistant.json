@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "health",
   "division": "original",
-  "title": "Medical Assistant Foundations",
+  "title": "Introduction to Medical Assisting",
   "tagline": "Learn ambulatory workflow, administrative support and role boundaries.",
-  "description": "Learn ambulatory workflow, administrative support and role boundaries. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "description": "Learn ambulatory workflow, administrative support and role boundaries. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
   "objectives": [
     "Explain clinic flow and apply the key distinction to a fictional or authorized study example.",
     "Explain identity and records and apply the key distinction to a fictional or authorized study example.",
     "Explain career plan and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Sort a medical assistant's work into front office and back office.",
+    "Name five common vital signs and their units.",
+    "List the steps of a clinic visit in order."
   ],
   "refs": [
     [
@@ -26,7 +29,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Clinic flow",
@@ -574,6 +577,207 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "Two jobs in one",
+          "objective": "Sort a medical assistant's work into front office and back office.",
+          "content": "Medical assistants work mostly in clinics. The front office side is phones, appointments, check-in and insurance. The back office side is getting rooms ready, measuring vital signs, updating records and helping the provider.\n\nWhat you may do in the back depends on your state, your training and the provider in charge.\n\nYou do not decide what is wrong with a patient or tell them what to take. You gather facts, pass them on and make people feel welcome.\n\nMany assistants earn a certificate. Some employers require it.",
+          "example": "A patient asks, \"Is my blood pressure bad?\" The assistant says, \"It was 150 over 92. I'll make sure the doctor sees it, and she will talk with you about what it means.\" Honest, kind and inside the role.",
+          "apply": "Sort these: make an appointment, take a temperature, check an insurance card, get an exam room ready.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Front office",
+              "d": "The desk side, such as phones and check-in."
+            },
+            {
+              "t": "Back office",
+              "d": "The patient care side."
+            },
+            {
+              "t": "Vital signs",
+              "d": "Basic body measures, such as pulse and temperature."
+            }
+          ],
+          "teach": {
+            "talk": "At 8:00 you answer phones. At 9:15 you walk a patient to a room. At 10:00 you are cleaning an exam table. Same job."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Medical assistants",
+              "https://www.bls.gov/ooh/healthcare/medical-assistants.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Sort these: make an appointment, take a temperature, check an insurance card, get an exam room ready.",
+              "answer": "Front: make an appointment, check the insurance card. Back: take a temperature, get the room ready."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "A patient asks what her test result means. What should an assistant do?",
+              "choices": [
+                "Guess to make her feel better",
+                "Tell her to look online",
+                "Say the provider will explain it, and pass the question on"
+              ],
+              "answer": 2,
+              "explanation": "Explaining results is the provider's job.",
+              "whyNot": [
+                [
+                  "Guess to make her feel better",
+                  "A wrong guess can hurt her."
+                ],
+                [
+                  "Tell her to look online",
+                  "She should hear it from her own provider."
+                ]
+              ],
+              "category": "Two jobs in one"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Vital signs: what they are",
+          "objective": "Name five common vital signs and their units.",
+          "content": "Temperature is in degrees. Pulse is heartbeats in one minute. Breathing rate is breaths in one minute. Blood pressure has two numbers, written like 120/80, in millimeters of mercury. Oxygen level is a percent.\n\nThe top blood pressure number is the push when the heart squeezes. The bottom is the push when it rests.\n\nOne number alone can mislead. A person who ran up the stairs will have a fast pulse. So let people rest, and compare with last time.\n\nWrite the number down right away. Report anything outside the limits your clinic gave you.",
+          "example": "You count 19 beats in 15 seconds. There are four 15s in a minute, so 19 × 4 = 76 beats per minute.",
+          "apply": "You count 21 beats in 15 seconds. What is the pulse for one minute?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Pulse",
+              "d": "How many times the heart beats in a minute."
+            },
+            {
+              "t": "Blood pressure",
+              "d": "How hard blood pushes on the vessel walls."
+            },
+            {
+              "t": "Oxygen level",
+              "d": "How much oxygen the blood carries, as a percent."
+            }
+          ],
+          "teach": {
+            "talk": "Before the doctor says a word, five numbers are already telling a story."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Medical assistants",
+              "https://www.bls.gov/ooh/healthcare/medical-assistants.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "You count 21 beats in 15 seconds. What is the pulse for one minute?",
+              "answer": "21 × 4 = 84 beats per minute."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why let a patient sit and rest before you check the pulse?",
+              "choices": [
+                "Moving around makes it faster",
+                "To fill time",
+                "Because the watch needs to warm up"
+              ],
+              "answer": 0,
+              "explanation": "A resting number is easier to compare.",
+              "whyNot": [
+                [
+                  "To fill time",
+                  "Rest changes the number, so it has a purpose."
+                ],
+                [
+                  "Because the watch needs to warm up",
+                  "A watch does not need that."
+                ]
+              ],
+              "category": "Vital signs: what they are"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "One patient, door to door",
+          "objective": "List the steps of a clinic visit in order.",
+          "content": "Greet the person by name. Check who they are in two ways, such as full name and birth date. Update the phone number, address and insurance.\n\nWalk them back. Ask why they came, and write it in their own words. Take vital signs. Go over the list of medicines and allergies.\n\nTell the provider what matters most. Help if asked.\n\nAfter the visit, make sure the patient knows the next step. Book the next appointment. Clean the room for the next person.",
+          "example": "Two patients named Maria Lopez are in the waiting room. The assistant calls the name, and one stands. He asks for her birth date. It does not match. He just kept the wrong person from getting the wrong care.",
+          "apply": "Write how you would ask for two identifiers in a friendly way.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Chief complaint",
+              "d": "The main reason the person came, in their words."
+            },
+            {
+              "t": "Two identifiers",
+              "d": "Two facts that prove who someone is."
+            },
+            {
+              "t": "Allergy",
+              "d": "When the body reacts badly to something."
+            }
+          ],
+          "teach": {
+            "talk": "A visit takes 40 minutes. The doctor is in the room for 12. What happens in the other 28?"
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Medical assistants",
+              "https://www.bls.gov/ooh/healthcare/medical-assistants.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write how you would ask for two identifiers in a friendly way.",
+              "answer": "Sample: \"Just to be safe, can you tell me your full name and your date of birth?\""
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which pair is a good way to check who someone is?",
+              "choices": [
+                "Room number only",
+                "Full name and date of birth",
+                "Hair color and shirt"
+              ],
+              "answer": 1,
+              "explanation": "Two facts together are hard to mix up.",
+              "whyNot": [
+                [
+                  "Room number only",
+                  "People move, and rooms get mixed up."
+                ],
+                [
+                  "Hair color and shirt",
+                  "Many people match, and both can change."
+                ]
+              ],
+              "category": "One patient, door to door"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -732,22 +936,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "A patient asks what her test result means. What should an assistant do?",
+      "choices": [
+        "Guess to make her feel better",
+        "Tell her to look online",
+        "Say the provider will explain it, and pass the question on"
+      ],
+      "answer": 2,
+      "explanation": "Explaining results is the provider's job.",
+      "whyNot": [
+        [
+          "Guess to make her feel better",
+          "A wrong guess can hurt her."
+        ],
+        [
+          "Tell her to look online",
+          "She should hear it from her own provider."
+        ]
+      ],
+      "category": "Two jobs in one"
+    },
+    {
+      "q": "Why let a patient sit and rest before you check the pulse?",
+      "choices": [
+        "Moving around makes it faster",
+        "To fill time",
+        "Because the watch needs to warm up"
+      ],
+      "answer": 0,
+      "explanation": "A resting number is easier to compare.",
+      "whyNot": [
+        [
+          "To fill time",
+          "Rest changes the number, so it has a purpose."
+        ],
+        [
+          "Because the watch needs to warm up",
+          "A watch does not need that."
+        ]
+      ],
+      "category": "Vital signs: what they are"
+    },
+    {
+      "q": "Which pair is a good way to check who someone is?",
+      "choices": [
+        "Room number only",
+        "Full name and date of birth",
+        "Hair color and shirt"
+      ],
+      "answer": 1,
+      "explanation": "Two facts together are hard to mix up.",
+      "whyNot": [
+        [
+          "Room number only",
+          "People move, and rooms get mixed up."
+        ],
+        [
+          "Hair color and shirt",
+          "Many people match, and both can change."
+        ]
+      ],
+      "category": "One patient, door to door"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

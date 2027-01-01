@@ -131,7 +131,7 @@
 ⭐ best,quality,excellent,skill,skills
 🎓 college,colleges,university,graduate,graduation,scholarship,scholarships,certificate,certification,fafsa,license,licensing
 💼 job,jobs,career,careers,interview,interviews,profession,professional,hire,hiring,hired
-🧩 puzzle,piece,pieces,connect,connection,connections,match,matching
+🧩 puzzle,connect,connection,connections,match,matching
 🤲 help,helps,support,supports,care,caring,assist,service,services
 ♿ disability,disabilities,wheelchair,accessible,accommodation,accommodations
 😊 happy,smile,positive,praise,calm

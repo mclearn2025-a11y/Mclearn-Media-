@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "health",
   "division": "original",
-  "title": "Community Health Worker Foundations",
+  "title": "Introduction to Community Health Work",
   "tagline": "Learn resource navigation, communication, community trust and referral boundaries.",
-  "description": "Learn resource navigation, communication, community trust and referral boundaries. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "description": "Learn resource navigation, communication, community trust and referral boundaries. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
   "objectives": [
     "Explain resource navigation and apply the key distinction to a fictional or authorized study example.",
     "Explain trust and communication and apply the key distinction to a fictional or authorized study example.",
     "Explain referral follow-up and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Explain what a community health worker does.",
+    "Rewrite health words in plain language and check understanding.",
+    "Follow a referral until the person gets help."
   ],
   "refs": [
     [
@@ -22,7 +25,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Resource navigation",
@@ -546,6 +549,195 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "The bridge person",
+          "objective": "Explain what a community health worker does.",
+          "content": "Community health workers, or CHWs, often come from the community they serve. They know the language, the streets and the worries.\n\nThey help people find care, food, housing and rides. They explain things in plain words. They go with people to hard appointments. They tell clinics what is not working.\n\nThey do not diagnose or treat. Their power is trust.\n\nTrust grows slowly and breaks fast. Do what you said you would do. Keep private things private. Say \"I don't know, but I'll find out.\"",
+          "example": "Mr. Vo missed three visits. The clinic wrote \"does not care.\" The CHW learned that the bus stopped running on his street. She set up a ride. He has not missed a visit since.",
+          "apply": "Name three reasons a person might miss a clinic visit that have nothing to do with caring.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "CHW",
+              "d": "Community health worker."
+            },
+            {
+              "t": "Resource",
+              "d": "Something that can help, such as a food pantry."
+            },
+            {
+              "t": "Trust",
+              "d": "Believing someone will do right by you."
+            }
+          ],
+          "teach": {
+            "talk": "The clinic has the medicine. The neighborhood has the people. Someone has to connect them. That is you."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Name three reasons a person might miss a clinic visit that have nothing to do with caring.",
+              "answer": "No ride, no child care, cannot miss work, worry about cost, or no one there speaks their language."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a CHW's special strength?",
+              "choices": [
+                "They know every answer",
+                "People in the community trust them",
+                "They can write prescriptions"
+              ],
+              "answer": 1,
+              "explanation": "Trust opens doors that a letter cannot.",
+              "whyNot": [
+                [
+                  "They know every answer",
+                  "Good CHWs say \"I'll find out.\""
+                ],
+                [
+                  "They can write prescriptions",
+                  "Only licensed providers can do that."
+                ]
+              ],
+              "category": "The bridge person"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Say it so people understand",
+          "objective": "Rewrite health words in plain language and check understanding.",
+          "content": "Many people struggle with health words, even people with a lot of school. So use short words. Say \"high blood pressure,\" not \"hypertension.\"\n\nGive the two or three things that matter most. Show a picture. Write it down.\n\nThen use teach-back: \"I want to be sure I said that clearly. Can you tell me how you will do this at home?\" It is a check on you, not a test of them.\n\nIf someone speaks another language, use a trained interpreter, not a child.",
+          "example": "Before: \"Monitor for adverse reactions.\" After: \"Watch for a rash or trouble breathing. If you have trouble breathing, call 911.\"",
+          "apply": "Rewrite in plain words: \"Ambulate three times daily.\"\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Plain language",
+              "d": "Words people understand the first time."
+            },
+            {
+              "t": "Teach-back",
+              "d": "Asking someone to explain it in their own words."
+            },
+            {
+              "t": "Interpreter",
+              "d": "A trained person who changes spoken words into another language."
+            }
+          ],
+          "teach": {
+            "talk": "\"Take on an empty stomach.\" Simple, right? One man thought it meant to skip food all day."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Rewrite in plain words: \"Ambulate three times daily.\"",
+              "answer": "\"Walk three times a day.\""
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is a good teach-back question?",
+              "choices": [
+                "Do you understand?",
+                "Did you pay attention?",
+                "Can you show me how you will do this at home?"
+              ],
+              "answer": 2,
+              "explanation": "It lets you see what was clear.",
+              "whyNot": [
+                [
+                  "Do you understand?",
+                  "People often say yes just to be polite."
+                ],
+                [
+                  "Did you pay attention?",
+                  "That sounds like blame."
+                ]
+              ],
+              "category": "Say it so people understand"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Close the loop",
+          "objective": "Follow a referral until the person gets help.",
+          "content": "A referral sends someone to a service. But half a referral helps no one. Lines are busy. Offices close. Forms are confusing.\n\nBefore you send someone, call and check. Is it open? Who can use it? What should they bring? Does it cost anything?\n\nCall together if they want. Write down the date and the name. Then check back in a few days: \"Did you get what you needed?\"\n\nIf not, try again or try another place. Write down what went wrong, so the list gets better for the next person.",
+          "example": "A CHW made 20 referrals in May. She checked back on all of them. Twelve people got help, and eight did not. That is 60%. Five of the eight had called a pantry that had moved. She fixed the list.",
+          "apply": "List four facts to check before you send someone to a food pantry.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Referral",
+              "d": "Sending someone to another service."
+            },
+            {
+              "t": "Follow-up",
+              "d": "Checking back later."
+            },
+            {
+              "t": "Eligible",
+              "d": "Allowed to use a service."
+            }
+          ],
+          "teach": {
+            "talk": "You gave her the phone number. Job done? Not yet. Did anyone pick up?"
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "List four facts to check before you send someone to a food pantry.",
+              "answer": "The hours, the address, who can use it, and what to bring. Cost and language help are good to ask about too."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "When is a referral finished?",
+              "choices": [
+                "When the person got the help they needed",
+                "When you hand over the phone number",
+                "When the form is filed"
+              ],
+              "answer": 0,
+              "explanation": "Giving a number is only the start.",
+              "whyNot": [
+                [
+                  "When you hand over the phone number",
+                  "They may never get through."
+                ],
+                [
+                  "When the form is filed",
+                  "Paper does not feed a family."
+                ]
+              ],
+              "category": "Close the loop"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -704,22 +896,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "What is a CHW's special strength?",
+      "choices": [
+        "They know every answer",
+        "People in the community trust them",
+        "They can write prescriptions"
+      ],
+      "answer": 1,
+      "explanation": "Trust opens doors that a letter cannot.",
+      "whyNot": [
+        [
+          "They know every answer",
+          "Good CHWs say \"I'll find out.\""
+        ],
+        [
+          "They can write prescriptions",
+          "Only licensed providers can do that."
+        ]
+      ],
+      "category": "The bridge person"
+    },
+    {
+      "q": "What is a good teach-back question?",
+      "choices": [
+        "Do you understand?",
+        "Did you pay attention?",
+        "Can you show me how you will do this at home?"
+      ],
+      "answer": 2,
+      "explanation": "It lets you see what was clear.",
+      "whyNot": [
+        [
+          "Do you understand?",
+          "People often say yes just to be polite."
+        ],
+        [
+          "Did you pay attention?",
+          "That sounds like blame."
+        ]
+      ],
+      "category": "Say it so people understand"
+    },
+    {
+      "q": "When is a referral finished?",
+      "choices": [
+        "When the person got the help they needed",
+        "When you hand over the phone number",
+        "When the form is filed"
+      ],
+      "answer": 0,
+      "explanation": "Giving a number is only the start.",
+      "whyNot": [
+        [
+          "When you hand over the phone number",
+          "They may never get through."
+        ],
+        [
+          "When the form is filed",
+          "Paper does not feed a family."
+        ]
+      ],
+      "category": "Close the loop"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

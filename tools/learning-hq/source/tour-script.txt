@@ -4,7 +4,7 @@
 == intro | Welcome to campus
 Welcome to McLearn Media Learning Headquarters!
 I'm your guide. Hop on the bus, and let's ride across campus together.
-We have ten schools and more than eighty courses. Some are full courses. Others are short introductions to a career, with three classes, a project and a final.
+We have ten schools and more than eighty courses. Some are full courses. Others are introductory classes for a career, with nine lessons, a project and a final.
 Finish a lesson, then test your knowledge. Score 80 percent to pass and open the next one. Try as many times as you like. A perfect score earns Excellence.
 Pause any time. Tap any course to hear what it teaches.
 Ready? Let's roll.
@@ -28,7 +28,7 @@ Learn how each test works. Practice. Then fix your weak spots before test day.
 Put on your hard hat. This is the School of Skilled Trades.
 Safety comes first. {jobsite_safety|Jobsite Safety} covers the topics you meet in OSHA 10 and OSHA 30 construction classes.
 Then choose your trade. Frame and finish with {carpentry|carpentry}. Follow the power with {electrician|electrical}. Learn water and drains with {plumbing|plumbing}. Or keep buildings comfortable with {hvac|heating and air}.
-You can also take a short introduction to {automotive|automotive service}, {welding|welding}, {industrial|industrial maintenance} or {utility|water and utilities}.
+You can also take an introductory class in {automotive|automotive service}, {welding|welding}, {industrial|industrial maintenance} or {utility|water and utilities}.
 We teach the safety, the ideas and the code. Hands-on hours, cards and licenses come from approved trainers and your state.
 Want more? The skilled trades loop is a second tour, with a stop for each of these nine courses.
 == business | School of Business and Money
@@ -53,7 +53,7 @@ And {thinking|Thinking Skills} helps you focus, find patterns and solve problems
 == health | Healthcare and Nursing Academy
 Here is our biggest stop: the Healthcare and Nursing Academy.
 Begin with two full courses. {medterm|Medical Terminology} teaches the language of the human body. {cna|Nurse Aide Prep} gets you ready to study for the CNA exam.
-Then explore careers with short introductions. In nursing, look at {lpn|practical nursing}, {adn|the associate degree}, {rn|registered nursing}, {bsn|the bachelor's degree} and {rn_bsn|the RN-to-BSN bridge}.
+Then explore careers with introductory classes. In nursing, look at {lpn|practical nursing}, {adn|the associate degree}, {rn|registered nursing}, {bsn|the bachelor's degree} and {rn_bsn|the RN-to-BSN bridge}.
 Like working with patients? See {medical_assistant|medical assistant}, {patient_care_tech|patient care}, {home_health|home health}, {long_term_care|long-term care}, {dental_assistant|dental assistant}, {mental_health|mental health} and {community_health|community health}.
 Interested in tests, tools and treatment? See {phlebotomy|phlebotomy}, {ekg|EKG}, {lab_tech|the lab}, {imaging|imaging}, {respiratory|respiratory care}, {surgical_tech|surgical technology}, {sterile_processing|sterile processing} and {pharmacy_tech|pharmacy}.
 There is also {pt|physical therapy}, {ot|occupational therapy}, {ems|emergency medical services} and {biomed_tech|medical equipment}.
@@ -113,10 +113,10 @@ Learn something. Build something. Move forward. I'll see you in class!
 ~~ electrician | Electrician | Learn electrical safety, how circuits work, the code, and how to prepare for a license.
 ~~ plumbing | Plumbing | Learn water, drain and vent systems, the code, and how to prepare for a license.
 ~~ hvac | HVAC | Learn heating, cooling and refrigeration, and prepare for the EPA 608 exam.
-~~ automotive | Automotive Service | A short introduction to vehicle systems and how technicians track down a problem.
-~~ industrial | Industrial Maintenance | A short introduction to keeping factory machines reliable, and to automation.
-~~ utility | Water and Utilities | A short introduction to the public water and utility systems a city depends on.
-~~ welding | Welding and Fabrication | A short introduction to reading shop drawings, checking quality and finding an apprenticeship.
+~~ automotive | Automotive Service | An introductory class about vehicle systems and how technicians track down a problem.
+~~ industrial | Industrial Maintenance | An introductory class about keeping factory machines reliable, and to automation.
+~~ utility | Water and Utilities | An introductory class about the public water and utility systems a city depends on.
+~~ welding | Welding and Fabrication | An introductory class about reading shop drawings, checking quality and finding an apprenticeship.
 ~~ entrepreneurship | Entrepreneurship | Find out what customers need, design an offer, and manage a small business day to day.
 ~~ leadership | Leadership and Communication | Communicate clearly, make good decisions and settle conflict calmly.
 ~~ financial_literacy | Financial Literacy | One complete course on building, managing and protecting your money.
@@ -139,44 +139,44 @@ Learn something. Build something. Move forward. I'll see you in class!
 ~~ thinking | Thinking Skills | Pay attention, find patterns, reason from facts and solve problems, one short lesson at a time.
 ~~ medterm | Medical Terminology | Learn the word parts and body systems that every healthcare worker uses.
 ~~ cna | Nurse Aide (CNA) Prep | Study the knowledge a nurse aide needs, and get ready for the exam.
-~~ adn | Associate Degree Nursing | A short introduction to planning for a two-year nursing degree.
-~~ billing_coding | Billing and Coding | A short introduction to how a doctor's visit becomes a medical code and a bill.
-~~ biomed_tech | Biomedical Equipment | A short introduction to the people who keep medical machines working safely.
-~~ bloodborne | Bloodborne Awareness | A short introduction to how workplaces protect people from germs carried in blood.
-~~ bsn | Bachelor's in Nursing (BSN) | A short introduction to the reading, evidence and planning in a four-year nursing degree.
-~~ community_health | Community Health Worker | A short introduction to helping neighbors find care and services they can trust.
-~~ dental_assistant | Dental Assistant | A short introduction to how a dental office runs, and the assistant's role in it.
-~~ ekg | EKG Technician | A short introduction to the test that records the heart's electrical signal.
-~~ ems | Emergency Medical Services | A short introduction to what EMTs and paramedics do, and how they train.
-~~ health_admin | Health Administration | A short introduction to scheduling, records and running a medical office.
-~~ hipaa | HIPAA and Privacy | A short introduction to keeping health information private.
-~~ home_health | Home Health Aide | A short introduction to helping people live safely in their own homes.
-~~ imaging | Radiologic and Imaging Tech | A short introduction to X-rays, scans, and the people who make them.
-~~ lab_tech | Medical Laboratory Tech | A short introduction to how a lab tests samples and checks its results.
-~~ long_term_care | Long-Term Care | A short introduction to caring for older adults with dignity and teamwork.
-~~ lpn | Practical Nursing (LPN) | A short introduction to the practical nurse's job, and how to prepare for a program.
-~~ medical_assistant | Medical Assistant | A short introduction to the person who keeps a clinic visit moving.
-~~ mental_health | Behavioral Health Tech | A short introduction to supporting people in mental health care, with respect and clear limits.
-~~ ot | Occupational Therapy | A short introduction to helping people do the everyday activities that matter to them.
-~~ patient_care_tech | Patient Care Tech | A short introduction to hospital patient care, one step beyond the nurse aide role.
-~~ patient_rights | Patient Rights | A short introduction to consent, fair access and respectful communication.
-~~ patient_safety | Patient Safety | A short introduction to preventing infections and mistakes in healthcare.
-~~ pharmacy_tech | Pharmacy Technician | A short introduction to how a pharmacy fills orders accurately, with a pharmacist in charge.
-~~ phlebotomy | Phlebotomy | A short introduction to how blood samples are labeled, tracked and tested.
-~~ pt | Physical Therapy | A short introduction to how people regain strength and movement.
-~~ respiratory | Respiratory Therapy | A short introduction to the specialists who help people breathe.
-~~ rn | Registered Nursing (RN) | A short introduction to what registered nurses do, and how they think through care.
-~~ rn_bsn | RN to BSN Bridge | A short introduction for working nurses who want to finish a bachelor's degree.
-~~ sterile_processing | Sterile Processing | A short introduction to how surgical tools are cleaned, tracked and made ready.
-~~ surgical_tech | Surgical Technology | A short introduction to the operating room team and its tools.
+~~ adn | Associate Degree Nursing | An introductory class about planning for a two-year nursing degree.
+~~ billing_coding | Billing and Coding | An introductory class about how a doctor's visit becomes a medical code and a bill.
+~~ biomed_tech | Biomedical Equipment | An introductory class about the people who keep medical machines working safely.
+~~ bloodborne | Bloodborne Awareness | An introductory class about how workplaces protect people from germs carried in blood.
+~~ bsn | Bachelor's in Nursing (BSN) | An introductory class about the reading, evidence and planning in a four-year nursing degree.
+~~ community_health | Community Health Worker | An introductory class about helping neighbors find care and services they can trust.
+~~ dental_assistant | Dental Assistant | An introductory class about how a dental office runs, and the assistant's role in it.
+~~ ekg | EKG Technician | An introductory class about the test that records the heart's electrical signal.
+~~ ems | Emergency Medical Services | An introductory class about what EMTs and paramedics do, and how they train.
+~~ health_admin | Health Administration | An introductory class about scheduling, records and running a medical office.
+~~ hipaa | HIPAA and Privacy | An introductory class about keeping health information private.
+~~ home_health | Home Health Aide | An introductory class about helping people live safely in their own homes.
+~~ imaging | Radiologic and Imaging Tech | An introductory class about X-rays, scans, and the people who make them.
+~~ lab_tech | Medical Laboratory Tech | An introductory class about how a lab tests samples and checks its results.
+~~ long_term_care | Long-Term Care | An introductory class about caring for older adults with dignity and teamwork.
+~~ lpn | Practical Nursing (LPN) | An introductory class about the practical nurse's job, and how to prepare for a program.
+~~ medical_assistant | Medical Assistant | An introductory class about the person who keeps a clinic visit moving.
+~~ mental_health | Behavioral Health Tech | An introductory class about supporting people in mental health care, with respect and clear limits.
+~~ ot | Occupational Therapy | An introductory class about helping people do the everyday activities that matter to them.
+~~ patient_care_tech | Patient Care Tech | An introductory class about hospital patient care, one step beyond the nurse aide role.
+~~ patient_rights | Patient Rights | An introductory class about consent, fair access and respectful communication.
+~~ patient_safety | Patient Safety | An introductory class about preventing infections and mistakes in healthcare.
+~~ pharmacy_tech | Pharmacy Technician | An introductory class about how a pharmacy fills orders accurately, with a pharmacist in charge.
+~~ phlebotomy | Phlebotomy | An introductory class about how blood samples are labeled, tracked and tested.
+~~ pt | Physical Therapy | An introductory class about how people regain strength and movement.
+~~ respiratory | Respiratory Therapy | An introductory class about the specialists who help people breathe.
+~~ rn | Registered Nursing (RN) | An introductory class about what registered nurses do, and how they think through care.
+~~ rn_bsn | RN to BSN Bridge | An introductory class for working nurses who want to finish a bachelor's degree.
+~~ sterile_processing | Sterile Processing | An introductory class about how surgical tools are cleaned, tracked and made ready.
+~~ surgical_tech | Surgical Technology | An introductory class about the operating room team and its tools.
 ~~ tech_plus | Computer and IT Fundamentals | A full course on computers, software, networks and security that helps you prepare for CompTIA Tech+.
 ~~ ai | AI and Digital Productivity | Learn to ask AI clear questions, check its answers and stay organized.
 ~~ prompting | Complete Guide to Prompting | Learn a six-part recipe for telling AI exactly what you need.
-~~ it_support | IT Support | A short introduction to solving computer problems, one careful step at a time.
-~~ networking | Computer Networking | A short introduction to how computers find and talk to each other.
-~~ cybersecurity | Cybersecurity | A short introduction to protecting accounts, spotting phishing and responding to trouble.
-~~ cloud_foundations | Cloud Computing | A short introduction to running programs and storing files on someone else's computers.
-~~ data_analytics | Data Analytics | A short introduction to cleaning up data and showing it honestly.
-~~ database | Databases and SQL | A short introduction to storing information in tables and asking questions with SQL.
-~~ web_dev | Web Development | A short introduction to building your first web page.
-~~ project_management | Project Management | A short introduction to planning time, risks and teamwork for a project.
+~~ it_support | IT Support | An introductory class about solving computer problems, one careful step at a time.
+~~ networking | Computer Networking | An introductory class about how computers find and talk to each other.
+~~ cybersecurity | Cybersecurity | An introductory class about protecting accounts, spotting phishing and responding to trouble.
+~~ cloud_foundations | Cloud Computing | An introductory class about running programs and storing files on someone else's computers.
+~~ data_analytics | Data Analytics | An introductory class about cleaning up data and showing it honestly.
+~~ database | Databases and SQL | An introductory class about storing information in tables and asking questions with SQL.
+~~ web_dev | Web Development | An introductory class about building your first web page.
+~~ project_management | Project Management | An introductory class about planning time, risks and teamwork for a project.

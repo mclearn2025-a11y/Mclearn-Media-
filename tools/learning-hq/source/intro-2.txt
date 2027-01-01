@@ -1,0 +1,407 @@
+@adn|Introduction to the Associate Degree in Nursing (ADN)
+L What nurses learn first
+G name the main subjects in an ADN program and why each one matters
+O People picture nursing school as giving shots. The first year is mostly science, safety and learning how to think.
+C Before the nursing classes, most programs want anatomy, microbiology, English and math. Anatomy tells you how a healthy body works. Microbiology explains germs. / Then come nursing basics: safety, communication, checking on a patient and writing it down. Later classes cover adults, children, mothers and babies, and mental health. / Alongside class come skills lab and clinicals. In lab you practice on models. In clinicals you care for real people while a teacher watches. / An ADN takes about two years after the early classes. Graduates of approved programs may apply to take the NCLEX-RN, the test to become a registered nurse.
+E Maya wants to skip anatomy. Later, a teacher asks why a patient with a weak heart has swollen ankles. The answer comes from anatomy: when the heart pumps poorly, fluid can back up.
+W Clinicals: Learning with real patients while a teacher watches.|Skills lab: A practice room with models and tools.|NCLEX-RN: The national test to become a registered nurse.
+T Match each subject to a question it answers: anatomy, microbiology, communication.
+A Anatomy: How does the body work? Microbiology: How do germs spread? Communication: How do I explain this so the patient understands?
+Q Where does a nursing student first practice a new skill?
+* In the skills lab, on models = Practice comes before real patients.
+- Alone at home on family > Skills are learned with a teacher watching.
+- On the NCLEX > That test comes after the program.
+L The math nurses use
+G change between common metric units
+O A cup is a cup at home. In a hospital, tiny differences matter. So nurses use one system: metric.
+C In the metric system, units change by 10s and 1,000s. One gram is 1,000 milligrams. One liter is 1,000 milliliters. One kilogram is about 2.2 pounds. / Going from a big unit to a small one, multiply. Going from small to big, divide. / Always write the unit beside the number. "5" means nothing. "5 mL" means something. Write 0.5, not .5, because the dot is easy to miss. / This is practice for class. Real medicine doses are worked out and double-checked by licensed people who follow an order.
+E How many milliliters are in 1.5 liters? Liters are bigger, so multiply: 1.5 × 1,000 = 1,500 mL. How many kilograms is 154 pounds? 154 ÷ 2.2 = 70 kg.
+W Milligram: One thousandth of a gram.|Milliliter: One thousandth of a liter.|Kilogram: 1,000 grams, about 2.2 pounds.
+T Change 2,500 milliliters to liters. Change 110 pounds to kilograms.
+A 2,500 ÷ 1,000 = 2.5 liters. 110 ÷ 2.2 = 50 kilograms.
+Q How many milligrams are in 0.25 grams?
+* 250 = 0.25 × 1,000 = 250.
+- 25 > That multiplies by 100, not 1,000.
+- 2,500 > That multiplies by 10,000.
+L A student's week
+G plan a week that fits class, study, work and sleep
+O Two students have the same grades on day one. By month three, one is failing. Often the difference is the calendar.
+C A common rule is two to three hours of study for each hour of class. A 12-hour class load can mean 24 or more hours of study. / Put the things that cannot move on the calendar first: class, clinicals, work and sleep. Then see how many hours are left. If the number is too small, change the plan now, not in week six. / Study in short blocks. Test yourself instead of reading again. Say it out loud to a friend. / Ask for help early. Most schools have tutors, and using them is what strong students do.
+E A week has 168 hours. Sleep takes 56. Class and clinicals take 18. Work takes 24. Driving and meals take 21. Study needs 36. Total: 155. That leaves 13 hours for family and rest. It fits, but barely.
+W Credit hour: A way schools count how much class time a course has.|Self-test: Asking yourself questions from memory.|Tutor: A person who helps you learn a subject.
+T Write your own week. How many hours are left for study after class, work, sleep and family?
+A Start with 168 and subtract each one. If less than your study need is left, name one thing that could change.
+Q A student has 10 class hours a week. About how many study hours should she plan?
+* 20 to 30 = Two to three hours for each class hour.
+- 5 > That is only half an hour for each class hour.
+- 100 > That would leave no time for sleep.
+@bsn|Introduction to the Bachelor of Science in Nursing (BSN)
+L What the extra two years add
+G explain how a BSN differs from an ADN
+O Both can lead to the same nursing license. So why would anyone study longer?
+C An ADN is usually about two years. A BSN is usually four. Graduates of both may take the same test, the NCLEX-RN. / The BSN adds courses in research, leadership, community health and policy. These help a nurse see past one patient to the whole unit or town. / Some hospitals prefer or ask for a BSN. Many graduate nursing programs want one. Some nurses start with an ADN, work, and finish a BSN later. / Neither path is "better" for everyone. Look at cost, time, jobs near you and where you want to go.
+E Lee needs to earn sooner and has two children. He picks an ADN and plans a bridge program later. Kim wants to teach nursing one day. She picks a BSN now. Both plans make sense.
+W BSN: A four-year college degree in nursing.|Policy: A rule or plan for a group of people.|Graduate program: School after a four-year degree.
+T List two questions to ask a school before you choose its program.
+A Is the nursing program approved by the state board? What share of graduates pass the NCLEX-RN the first time? Total cost is another good one.
+Q What do ADN and BSN graduates have in common?
+* They can take the same RN license test = Both paths may lead to the NCLEX-RN.
+- They take the same number of years > A BSN usually takes longer.
+- They take exactly the same classes > A BSN adds research, leadership and community health.
+L Reading a study without getting lost
+G find the question, the group and the result in a short study summary
+O A headline says, "Coffee saves lives!" A nurse asks, "Who did they study, and how?"
+C Ask four things. What was the question? Who was in it, and how many? What did they compare? What did they find? / Then ask what it cannot tell you. If people who drink coffee live longer, coffee may not be the reason. Maybe they also have more money or better care. Two things that go together do not always cause each other. / Studies that put people into groups by chance are stronger for showing cause. A big group is usually better than a tiny one. / One study is a clue. Many good studies that agree are evidence.
+E Two hundred patients were put by chance into two groups. One got a phone call after going home. In that group, 10 of 100 came back to the hospital. In the other, 18 of 100 did. The drop is 8 out of 100.
+W Random: By chance, like a coin flip.|Sample: The people who were studied.|Correlation: When two things rise or fall together.
+T A survey finds that kids with bigger shoes read better. Does shoe size cause reading? What else could explain it?
+A No. Older kids have bigger feet and more years of school. Age explains both.
+Q Why put people into groups by chance?
+* To make the groups alike at the start = Then a difference at the end is more likely from the treatment.
+- To finish sooner > It does not save time.
+- To pick the healthiest people > Chance does not pick anyone on purpose.
+L From one patient to a whole town
+G explain how a nurse looks at the health of a community
+O Six children from one street come in with asthma attacks in the same month. Treat each child. Then ask about the street.
+C Community nursing looks at patterns. Where do people get sick? What is around them: air, housing, food, jobs, buses? / There are three chances to help. Keep people from getting sick, such as with clean air or vaccines. Catch problems early, such as with screening. Help people who are already sick live better. / Ask the people who live there. They know what works. A clinic that closes at 5 does not help someone who works until 6. / Then measure. Did the number of visits go down?
+E The nurse learns the six children live in buildings with mold. She works with the city and the landlords. The next spring, two children come in instead of six.
+W Screening: A check to find a problem early.|Prevention: Stopping a problem before it starts.|Community: People who share a place or something in common.
+T Name one health problem in your area and one thing that could prevent it.
+A Sample: Many people fall in winter. Better lights and salt on steps could prevent some falls.
+Q Which one is meant to stop a problem before it starts?
+* Cleaning up mold in homes = It removes the cause before more children get sick.
+- Treating an asthma attack > That helps after the problem has begun.
+- Counting last year's visits > Counting shows the problem. It does not stop it.
+@lpn|Introduction to Practical Nursing (LPN/LVN)
+L What an LPN does
+G describe an LPN's role and who they work with
+O In a nursing home at 7 a.m., one nurse knows every resident by name. Very often, that nurse is an LPN.
+C LPN means licensed practical nurse. In Texas and California the name is LVN. They give basic nursing care and work under a registered nurse, a doctor or another licensed leader. / They check on patients, help with daily care, give many medicines when the law and training allow, and report changes. / Each state writes its own rules about what an LPN may do. This is called scope of practice. / Most programs take about a year. Then comes a national test, the NCLEX-PN. Many LPNs work in long-term care, clinics and home care.
+E An LPN sees that Mr. Hall is more sleepy than yesterday and did not eat. She does not guess the cause. She checks him, writes down what she sees and calls the RN right away.
+W LPN: A licensed practical nurse.|Scope of practice: What your license lets you do.|NCLEX-PN: The national test to become a practical nurse.
+T Look at the story of Mr. Hall. Which facts would you report?
+A He is more sleepy than yesterday and did not eat breakfast. Add the time and what you checked.
+Q Who decides what an LPN may do in your state?
+* The state, through its nursing law and board = Each state sets its own scope.
+- Each patient > A patient can say no to care but cannot change the law.
+- The newest worker > Scope does not come from coworkers.
+L A report that keeps people safe
+G give a clear report using four parts
+O "He's just not himself." That is a real worry, but the nurse on the phone needs more. Here is a shape for it.
+C Many teams use SBAR. Situation: what is happening now? Background: what should they know about this person? Assessment: what did you see or measure? Recommendation: what do you need? / Keep it short. Have the chart open. Say numbers with their units. / Then have the other person repeat the key facts. That catches mistakes. / If you are worried and no one listens, go up the chain. Speaking up is part of the job.
+E "This is Kay on Hall B. Mr. Hall is very sleepy this morning. He is 82 and had a fall on Monday. His pulse is 104, and yesterday it was 76. He did not eat. I would like you to come see him now."
+W SBAR: Situation, background, assessment, recommendation.|Read back: Repeating what you heard to check it.|Chain of command: Who to call next when you need help.
+T Turn this into SBAR: Mrs. Ortiz, 70, had knee surgery yesterday. Her pain went from 3 to 8 in an hour.
+A S: Pain jumped from 3 to 8 in an hour. B: 70, knee surgery yesterday. A: Pain is 8 out of 10 now. R: Please come and check her.
+Q Which part of SBAR says what you need?
+* Recommendation = It asks for a clear next step.
+- Background > That is the history.
+- Situation > That says what is happening now.
+L Is this path right for me?
+G compare the LPN path with two other health jobs
+O A year of school sounds good. But what comes after? Look at the whole road before you step on it.
+C A nurse aide trains for weeks and helps with bathing, eating and moving. An LPN studies for about a year and gives basic nursing care. An RN studies for two to four years, plans care and leads. / Many people climb. An aide becomes an LPN. An LPN takes a bridge program and becomes an RN. / Before you pay, check three things. Is the program approved by your state's board of nursing? What is the full cost? Do its credits count later if you go on?
+E Program A costs $6,000 but is not approved by the state board. Its graduates could not take the license test. Program B costs $9,000 and is approved. The cheaper one is worth nothing for this goal.
+W Approved program: One the state board accepts.|Bridge program: A shorter path from one license to the next.|Credits: Units of college work that may count at another school.
+T Write one question to ask a program about each of these: approval, cost and credits.
+A Are you approved by the state board of nursing? What is the full cost with books and fees? Which colleges accept your credits?
+Q What should you check first about a program?
+* That the state board approves it = Without that, you may not be able to take the test.
+- That its website is pretty > Looks tell you nothing about the license.
+- That it has no homework > Nursing takes study.
+@rn|Introduction to Registered Nursing (RN)
+L How nurses think: five steps
+G name the five steps of the nursing process
+O Two nurses walk into the same room. One sees a man in a bed. The other sees he is breathing faster than an hour ago. That second nurse is using a process.
+C Nurses use five steps. Assess: gather facts by looking, listening, asking and measuring. Diagnose: name the patient's needs. This is a nursing diagnosis, not a doctor's. / Plan: set a goal with the patient. Act: carry out the care. Evaluate: see if it worked. / Then it starts again. It is a circle, not a line, because people change. / The step people skip is the last one. If you help someone with pain, go back and ask.
+E Mrs. Reed is unsteady when she stands. Assess: she holds the wall. Need: she could fall. Plan: no falls this shift. Act: call light in reach, non-slip socks, help to the bathroom. Evaluate: no falls, and she used the light twice.
+W Assess: Gather facts about a patient.|Evaluate: Check whether the plan worked.|Nursing diagnosis: A nurse's name for a patient's need.
+T A patient says he cannot sleep because of noise. Write one line for plan, act and evaluate.
+A Plan: he sleeps five hours tonight. Act: close the door and dim the lights. Evaluate: ask him in the morning how long he slept.
+Q Which step asks, "Did it work?"
+* Evaluate = It compares the result to the goal.
+- Assess > That gathers facts at the start.
+- Plan > That sets the goal.
+L Who needs you first?
+G use a simple rule to choose which patient to see first
+O Four call lights are on. You have two feet. Who is first?
+C Nurses think about what keeps a person alive: an open airway, breathing, then circulation, which means blood flow. Trouble there comes before everything else. / Next, compare new to old, and changing to steady. A new, sudden problem usually comes before one the person has had for years. / Then think about safety, such as a person about to climb out of bed. Comfort matters too, but it can wait a few minutes. / Ask for help. Other people on your team can answer a light.
+E Lights: Room 1 wants water. Room 2 suddenly cannot catch her breath. Room 3 asks when the doctor will come. Room 4 has had a sore knee for ten years. Room 2 is first, and it is not close.
+W Airway: The path air takes to the lungs.|Circulation: Blood moving through the body.|Priority: What must come first.
+T Put these in order: a man wants an extra blanket; a man with new chest pain; a woman asks for her glasses, and she often tries to get up alone.
+A New chest pain first. Then the woman, because she could fall. Then the blanket.
+Q Who should be seen first?
+* The patient who suddenly cannot breathe well = Breathing comes before the rest.
+- The patient who pressed the call light first > The order of calls is not the order of danger.
+- The patient who sounds the most angry > Listen to them soon, but breathing comes first.
+L A day on the floor
+G describe the main parts of a hospital nurse's shift
+O It is 6:45 a.m. The night nurse is tired and full of facts you need. The next 15 minutes shape your whole day.
+C It begins with handoff. The night nurse tells you about each patient, often at the bedside. You look at each person early, before the rush. / Then come rounds with the doctors, medicines on a schedule, teaching, phone calls, family questions and a lot of charting. Plans change. A new patient comes. Another goes home. / Good nurses write things down as they go, ask for help early and take their break. Tired people make mistakes. / At the end, you hand off to the next nurse. The circle closes.
+E Jo has five patients. She makes a small grid: names across the top, hours down the side. Each task gets a box. When a new patient comes at 11, she can see right away which tasks can move.
+W Handoff: Giving your patients' facts to the next nurse.|Rounds: When the team visits patients together.|Charting: Writing down care in the record.
+T Name three facts you would want in a handoff.
+A Why the person is here, what changed this shift, and what must be done next.
+Q Why look at every patient early in the shift?
+* To know how each one is before things get busy = It gives you a starting point to compare with later.
+- To finish the work sooner and go home early > The shift ends at a set time.
+- Because charting is not needed after that > Charting is always needed.
+@rn_bsn|Introduction to the RN-to-BSN Bridge
+L How a bridge program works
+G explain how a working nurse can finish a bachelor's degree
+O You passed the big test. You work nights. Now a hospital wants a BSN. Do you have to start over? No.
+C A bridge program counts what you already earned. Your nursing courses and license often give you a block of credits. You take the missing general classes and the upper-level nursing classes. / Many programs are online and built for people who work. Some take a year at full speed. Others let you take one class at a time. / Ask the school to look at your old credits before you enroll, and get the answer in writing. / Check that it is accredited. Ask your employer about help with the cost.
+E A degree needs 120 credits. Ana has 70 that count. She needs 50 more. At 10 credits each term, that is 5 terms.
+W Bridge program: A shorter path for people who already have a license.|Transfer credit: Old class credits a new school accepts.|Accredited: Checked and approved by a trusted outside group.
+T A degree needs 120 credits, and a school accepts 84 of yours. How many are left, and how many terms is that at 9 a term?
+A 120 − 84 = 36. 36 ÷ 9 = 4 terms.
+Q What should you get in writing before you enroll?
+* Which of your old credits will count = That decides your time and your cost.
+- Which seat you will have > Many programs are online, and seats do not change the cost.
+- A promise of a promotion > A school cannot promise that.
+L Small tests of change
+G use Plan, Do, Study, Act to improve one thing at work
+O "We have always done it that way." Maybe. Or maybe there is a better way, and you can find out in one week.
+C Plan: pick one problem and one change. Say what you will measure. Do: try it small, with one shift or one hall. Study: look at the numbers. Act: keep it, change it or drop it. / Small is the secret. A small test that fails costs little and teaches a lot. / Measure before and after. If you do not know where you started, you cannot show that you moved. / Ask the people who do the work. They know why the old way exists.
+E Call lights took 9 minutes to answer. For one week, one hall tried checking on patients every hour. The time fell to 5 minutes. That is a drop of 4 minutes, or about 44%. They tried it on two more halls.
+W PDSA: Plan, Do, Study, Act.|Baseline: The number before you change anything.|Measure: A number that shows if it worked.
+T Pick something slow at your work or home. Write one small change and one number to watch.
+A Sample: Shoes are lost every morning. Put a basket by the door. Count late mornings for a week before and a week after.
+Q Why test a change on one hall first?
+* If it fails, little is lost = Small tests are safe and quick.
+- Other halls do not matter > They come next if it works.
+- So no one finds out > Share the results, good or bad.
+L Write like a professional
+G write a paragraph that states a point and backs it up
+O You can run a busy unit. Now a teacher wants five pages with sources. It is a skill, just like the others.
+C Start with one clear point. Then give evidence: a study, a number or a guideline. Then say what it means for patients. / Tell the reader where facts came from. That is citing. In nursing school you will likely use APA style. / Put ideas in your own words. If you copy words without quotation marks, or use an idea without credit, that is plagiarism. / Write a messy draft first. Fix it later. Read it out loud, and your ear will catch what your eyes miss.
+E Weak: "Falls are bad." Better: "Checking on patients every hour may lower falls. On our unit, falls went from 6 to 3 in two months after we began. We should keep going and watch the number for a year."
+W Cite: Say where a fact came from.|Plagiarism: Using someone's words or ideas without credit.|Draft: A first, rough version.
+T Write three sentences on a change you would like at work: the point, the evidence and what it means.
+A Check that each sentence does one job. If your evidence is only "I think," look for a number or a source.
+Q Which sentence gives evidence?
+* Falls went from 6 to 3 in two months = It is a fact someone can check.
+- Falls are terrible > That is an opinion.
+- Everyone knows this > That gives no proof.
+@medical_assistant|Introduction to Medical Assisting
+L Two jobs in one
+G sort a medical assistant's work into front office and back office
+O At 8:00 you answer phones. At 9:15 you walk a patient to a room. At 10:00 you are cleaning an exam table. Same job.
+C Medical assistants work mostly in clinics. The front office side is phones, appointments, check-in and insurance. The back office side is getting rooms ready, measuring vital signs, updating records and helping the provider. / What you may do in the back depends on your state, your training and the provider in charge. / You do not decide what is wrong with a patient or tell them what to take. You gather facts, pass them on and make people feel welcome. / Many assistants earn a certificate. Some employers require it.
+E A patient asks, "Is my blood pressure bad?" The assistant says, "It was 150 over 92. I'll make sure the doctor sees it, and she will talk with you about what it means." Honest, kind and inside the role.
+W Front office: The desk side, such as phones and check-in.|Back office: The patient care side.|Vital signs: Basic body measures, such as pulse and temperature.
+T Sort these: make an appointment, take a temperature, check an insurance card, get an exam room ready.
+A Front: make an appointment, check the insurance card. Back: take a temperature, get the room ready.
+Q A patient asks what her test result means. What should an assistant do?
+* Say the provider will explain it, and pass the question on = Explaining results is the provider's job.
+- Guess to make her feel better > A wrong guess can hurt her.
+- Tell her to look online > She should hear it from her own provider.
+L Vital signs: what they are
+G name five common vital signs and their units
+O Before the doctor says a word, five numbers are already telling a story.
+C Temperature is in degrees. Pulse is heartbeats in one minute. Breathing rate is breaths in one minute. Blood pressure has two numbers, written like 120/80, in millimeters of mercury. Oxygen level is a percent. / The top blood pressure number is the push when the heart squeezes. The bottom is the push when it rests. / One number alone can mislead. A person who ran up the stairs will have a fast pulse. So let people rest, and compare with last time. / Write the number down right away. Report anything outside the limits your clinic gave you.
+E You count 19 beats in 15 seconds. There are four 15s in a minute, so 19 × 4 = 76 beats per minute.
+W Pulse: How many times the heart beats in a minute.|Blood pressure: How hard blood pushes on the vessel walls.|Oxygen level: How much oxygen the blood carries, as a percent.
+T You count 21 beats in 15 seconds. What is the pulse for one minute?
+A 21 × 4 = 84 beats per minute.
+Q Why let a patient sit and rest before you check the pulse?
+* Moving around makes it faster = A resting number is easier to compare.
+- To fill time > Rest changes the number, so it has a purpose.
+- Because the watch needs to warm up > A watch does not need that.
+L One patient, door to door
+G list the steps of a clinic visit in order
+O A visit takes 40 minutes. The doctor is in the room for 12. What happens in the other 28?
+C Greet the person by name. Check who they are in two ways, such as full name and birth date. Update the phone number, address and insurance. / Walk them back. Ask why they came, and write it in their own words. Take vital signs. Go over the list of medicines and allergies. / Tell the provider what matters most. Help if asked. / After the visit, make sure the patient knows the next step. Book the next appointment. Clean the room for the next person.
+E Two patients named Maria Lopez are in the waiting room. The assistant calls the name, and one stands. He asks for her birth date. It does not match. He just kept the wrong person from getting the wrong care.
+W Chief complaint: The main reason the person came, in their words.|Two identifiers: Two facts that prove who someone is.|Allergy: When the body reacts badly to something.
+T Write how you would ask for two identifiers in a friendly way.
+A Sample: "Just to be safe, can you tell me your full name and your date of birth?"
+Q Which pair is a good way to check who someone is?
+* Full name and date of birth = Two facts together are hard to mix up.
+- Hair color and shirt > Many people match, and both can change.
+- Room number only > People move, and rooms get mixed up.
+@patient_care_tech|Introduction to Patient Care Technician Work
+L The extra hands and eyes
+G describe what a patient care technician does and who they report to
+O A nurse may have five patients. A technician may see each of them every hour. Guess who notices a change first.
+C Patient care technicians, or PCTs, work mostly in hospitals. They help people wash, eat, walk and use the bathroom. They measure vital signs and keep rooms safe. / Some have training for other tasks, such as drawing blood or placing heart-monitor stickers. What is allowed depends on the state and the hospital. / They work under a nurse. They do not decide on treatment. But what they notice, and how fast they say it, can save a life. / Many PCTs are nursing students learning the work.
+E A PCT brings lunch. Mr. Bell ate all his breakfast but now cannot hold his fork in his left hand. She does not finish passing out trays. She calls for the nurse at once. Sudden weakness on one side can be a stroke.
+W PCT: Patient care technician.|Delegate: When a nurse gives you a task you are trained to do.|Monitor: To watch for changes.
+T List three changes you might notice while helping someone eat.
+A Trouble swallowing, not being hungry, confusion, one weak hand, or a change in how they talk.
+Q A patient suddenly cannot use one hand. What should a PCT do?
+* Call the nurse right away = A sudden change can be an emergency.
+- Write it down and tell the next shift > Waiting could cause lasting harm.
+- Tell him to rest it > That hides a danger sign.
+L Seeing and guessing are different
+G write what you observe without adding a guess
+O "He was drunk." "He smelled of alcohol and his words were slurred." One is a guess. One is what you saw.
+C An observation is what you see, hear, smell, feel or measure. A guess adds a cause. Slurred words can come from alcohol, low blood sugar or a stroke. If you write "drunk," people may stop looking. / Use numbers when you can. "Ate half of lunch" beats "ate okay." Use the person's own words in quotation marks. / Write the time. Sign your name. Never write something before it happens. / If you make a mistake, follow the rule for fixing it. Do not hide it.
+E Weak: "Patient was rude and did not want a bath." Better: "10:15. Offered bath. Patient said, 'Leave me alone, my back hurts.' Told nurse K. Lane at 10:20."
+W Observation: What you see, hear, smell, feel or measure.|Opinion: What you think about it.|Objective: Based on facts, not feelings.
+T Rewrite this as facts: "She was acting crazy all night."
+A Sample: "11:30 p.m. Got out of bed four times. Called for her sister, who is not here. Said she was on a train. Nurse told at 11:35."
+Q Which one is an observation?
+* Ate half of her lunch = You can see and measure it.
+- She is lazy today > That is an opinion.
+- He must be lonely > That is a guess about a feeling.
+L Keep your back and your patient safe
+G explain why lifts and teamwork are used to move people
+O Strong people get hurt moving patients every day. It is not about being strong.
+C People are heavy, they move and they have no handles. Lifting by yourself can hurt your back and drop the patient. / So hospitals use tools: lifts, slide sheets, gait belts and beds that go up and down. They use teams too. Your employer must train you on each one before you use it. / Before any move, know the plan. Check the care instructions. Tell the patient what will happen. Clear the floor. Lock the wheels. / If something feels wrong, stop. You can always start again.
+E A PCT could save three minutes by moving Mrs. Cole alone. The plan says two people. He waits. Halfway through the move, her knees give out. Two people can lower her to the chair. One could not.
+W Gait belt: A belt that helps a trained worker steady someone who is walking.|Mechanical lift: A machine that lifts a person safely.|Care plan: Written instructions for one person's care.
+T List four things to check before a move.
+A The care plan, enough trained people, locked wheels and a clear floor. Telling the patient the plan is another.
+Q The plan says two people, but everyone is busy. What should you do?
+* Wait for a second trained person = The plan is there to protect both of you.
+- Do it fast by yourself > Speed does not make it safer.
+- Ask a visitor to help > Visitors are not trained and could be hurt.
+@home_health|Introduction to Home Health and Personal Care
+L Work in someone else's home
+G name the ways home care differs from hospital care
+O In a hospital, patients visit your workplace. In home care, you visit their life. Wipe your feet.
+C Home care workers help people stay in their own homes. They help with bathing, dressing, meals, light cleaning and getting around. A nurse or agency often makes the plan. / You are alone much of the time. There is no one down the hall. So you need to know who to call and when. / It is their home, with their rules, their pets and their way of folding towels. Ask first. / Keep clear lines. Do not take gifts of money, borrow things or share your own troubles. Kind and professional go together.
+E Mrs. Gray keeps her tea on the top shelf. Moving it lower would be safer. The aide does not just move it. She says, "Would it help if we put the tea where you can reach it without the stool?" Mrs. Gray says yes.
+W Agency: The company that sends home care workers.|Boundary: A clear line between work and personal life.|Independence: Doing things for yourself.
+T A client offers you $20 for being so sweet. What would you say?
+A Sample: "That is so kind. I'm not allowed to take money, but thank you. I like being here." Then tell your supervisor.
+Q What should you do before you change something in a client's home?
+* Ask the client = It is their home and their choice.
+- Change it while they sleep > That takes away their choice.
+- Ask a neighbor > The neighbor does not live there.
+L Spot the hazards
+G walk through a home and find common dangers
+O A loose rug looks harmless. For an older person, it can mean a broken hip.
+C Falls are a leading cause of injury for older adults. Look at the floor first: loose rugs, cords, clutter and wet spots. Then look at the light. Can they see the way to the bathroom at night? / In the bathroom, look for a place to hold on. In the kitchen, look for things kept too high and for burners left on. / Check for smoke alarms that work. Look for old food and medicine lying loose. / Do not fix everything in one day. Tell the client and your supervisor, and start with the worst one.
+E An aide finds a rug at the top of the stairs, a dark hallway and an expired can of soup. She starts with the rug, because a fall down stairs is the worst risk. Then she asks about a night light.
+W Hazard: Something that could hurt someone.|Grab bar: A strong bar on the wall to hold on to.|Night light: A small light that stays on in the dark.
+T Walk through one room where you live. Write down three hazards and which one you would fix first.
+A Put the one most likely to cause a bad injury first, such as a cord across a walkway.
+Q Which hazard should be fixed first?
+* A loose rug at the top of the stairs = A fall there could be very serious.
+- A dusty shelf > Dust is not likely to cause a bad injury today.
+- A faded curtain > That is about looks, not safety.
+L When to call, and who
+G choose between calling 911, the nurse or the office
+O It is just you and the client. Something is wrong. Who do you call?
+C Call 911 for danger to life: trouble breathing, chest pain, sudden weakness or trouble talking, bleeding that will not stop, or a person you cannot wake. Call first. Then call your agency. / Call the nurse for changes that are not an emergency but are new: a new sore, not eating, new confusion or a fall, even if they say they are fine. / Call the office for schedule or supply problems. / Keep the numbers where you can see them. Know the street address. On a cell phone, you may have to say it.
+E Mr. Dean fell, but he says, "I'm fine, don't tell anyone." He can walk and has no pain. It is not a 911 call unless something changes. But the aide still tells the nurse, because a fall must be reported. She tells him so, kindly.
+W Emergency: Danger that needs help right now.|Report: Telling the right person what happened.|Agency nurse: The nurse who guides the plan of care.
+T Who would you call? A client has not eaten since yesterday. A client cannot catch her breath. You will be 20 minutes late.
+A The nurse. 911. The office.
+Q A client suddenly has trouble talking, and one side of her face droops. Who do you call first?
+* 911 = These are signs of a stroke, and minutes matter.
+- The office > Call them after 911.
+- Her son > Call him later. She needs help right now.
+@long_term_care|Introduction to Long-Term Care
+L Different places, different needs
+G tell apart four kinds of long-term care
+O "We put Grandpa in a home." Which kind? There are several, and they are not the same.
+C Home care brings help to the person. Adult day centers give care and company during the day. / Assisted living gives a person their own room or apartment, with meals and help with things like bathing. Nursing homes, also called skilled nursing facilities, have nurses day and night for people who need more care. / Some people go to a nursing home for a few weeks to heal, then go home. Others live there. / The right choice depends on needs, wishes, money and family. Needs change, so the choice can change too.
+E Mr. Ito can dress himself but forgets to eat and misses having people around. He sleeps well at home with his daughter, who works days. An adult day center may fit better than a nursing home.
+W Assisted living: A home with meals and some daily help.|Skilled nursing facility: A place with nurses day and night.|Adult day center: Care and company during the day.
+T Mrs. Poe broke her hip and needs nursing care and therapy for six weeks. Which place may fit?
+A A skilled nursing facility for a short stay, and then home.
+Q Which place has nurses day and night?
+* A nursing home = It is for people who need more care.
+- An adult day center > It is open only during the day.
+- A regular apartment > It does not come with nursing care.
+L Know the person, not just the task
+G use a person's life story to give better care
+O Every night at 9, Mr. Cruz tries to leave the building. Staff call it "wandering." His wife says, "He was a night guard for 30 years."
+C Good care begins with who someone is. What did they do for work? What music do they love? Do they bathe at night or in the morning? What name do they like? / With memory loss, actions often have a reason. Look for the need behind it: pain, hunger, boredom, fear or an old habit. / Do not argue about what is real to them. Listen, comfort and gently turn to something else. / Residents keep their rights: privacy, respect, a say in their care, and the right to complain without being punished.
+E Staff gave Mr. Cruz a flashlight and a walk down the hall at 9 each night to "check the doors." After that he went to bed calm. The behavior was a job he still wanted to do.
+W Dementia: A loss of memory and thinking that gets in the way of daily life.|Resident: A person who lives in a care home.|Person-centered care: Care built around who the person is.
+T Write five questions you would ask to get to know a new resident.
+A Work, family, music, food, daily habits, faith and favorite name are all good places to start.
+Q A woman with dementia asks for her mother, who died long ago. What is a kind first step?
+* Say, "Tell me about your mother" = It comforts her and lets her share.
+- Tell her over and over that her mother is dead > She may feel the loss as new each time.
+- Walk away > That leaves her alone with her worry.
+L Handing off at shift change
+G give a handoff that keeps care steady
+O Three shifts a day. Seven days a week. How does everyone know that Mrs. Bell likes two pillows and now needs help to stand?
+C The handoff is when one shift tells the next. Share what changed, what is due soon and what to watch. Do it where others cannot hear. / Walk past each room if you can. Two people looking together catch more. / Use the same order each time, so nothing is left out. Let the next person ask questions. / Write it down too. Memory fails at the end of a long shift.
+E Weak: "Everybody's fine." Better: "Mrs. Bell needed two people to stand today, and that is new. The nurse knows. She ate half of lunch. Please check on her at 4."
+W Shift: A set block of work hours.|Handoff: Passing facts to the next person.|Continuity: Care that stays steady from person to person.
+T Write a two-sentence handoff about someone who did not sleep well and has a family visit at 2.
+A Sample: "Mr. Lane was awake from 1 to 4 and is tired today. His son comes at 2, so please help him get ready by 1:30."
+Q What matters most in a handoff?
+* What changed and what is due next = The next person can act on it.
+- What you had for lunch > That does not help the resident.
+- "Same as always" > It hides changes.
+@mental_health|Introduction to Behavioral Health Support
+L What mental health is
+G explain mental health in plain words and why labels can hurt
+O Everybody has a body. Everybody has a mind. Both can have good days, bad days and times when they need help.
+C Mental health is how we feel, think and get along. It is not the same as mental illness. A person can have an illness and be doing well, and a person with no illness can be having a hard time. / Mental health conditions are common and can be treated. They are not weakness or bad character. / Words matter. Say "a person who has schizophrenia," not "a schizophrenic." The person comes first. / Support workers listen, help with daily steps and watch for changes. They do not diagnose.
+E Two workers talk about a client. One says, "He's crazy." The other says, "He is hearing voices today and is scared." The second one tells us how to help.
+W Mental health: How we feel, think and get along.|Stigma: Shame or unfair ideas about a group of people.|Person-first: Naming the person before the condition.
+T Change this to person-first words: "She's a bipolar."
+A "She has bipolar disorder." Or use her name, if the condition does not matter right now.
+Q Which sentence puts the person first?
+* A man who has depression = It names the person, then the condition.
+- A depressive > It makes the illness the whole person.
+- One of those people > It pushes the person away.
+L Listening that helps
+G use three listening skills in a hard conversation
+O Someone is upset. You want to fix it. Wait. First, they need to know you heard them.
+C Give your full attention. Put the phone down. Sit at their level. / Say back what you heard in your own words: "It sounds like today was too much." That shows you understand, and they can correct you. / Ask open questions, the kind that cannot be answered yes or no: "What was that like?" Let it be quiet. Silence gives people room. / Stay away from "calm down" and "at least." Do not promise to keep a secret about safety. If someone may be in danger, get your supervisor right away. In the United States, anyone can call or text 988 for help in a crisis.
+E Client: "Nobody cares if I come or not." Worker: "You feel like no one would notice. I notice. What happened today?" She named the feeling, answered it and asked an open question.
+W Open question: A question that needs more than yes or no.|Reflect: Say back what you heard in your own words.|Supervisor: The person who guides your work and helps with hard cases.
+T Turn these into open questions: "Are you mad?" "Did you have a good day?"
+A "How are you feeling about it?" "What was your day like?"
+Q Someone tells you they may be in danger and asks you to keep it secret. What should you do?
+* Say kindly that you must get help, and tell your supervisor now = Safety comes before a secret.
+- Promise to keep it > You could not help keep them safe.
+- Wait until next week > Danger cannot wait.
+L Calm a tense moment
+G list steps that help lower tension
+O Voices get loud. Your heart races. What you do in the next minute can turn it down, or up.
+C Start with yourself. Breathe slowly. Lower your voice. Stand to the side, not face to face, and leave space. Keep a clear way out for both of you. / Use short, simple words. Say what you can do: "I can sit with you, or we can walk." Two choices give back some control. / Do not argue, point or crowd. Do not touch without asking. / Get help early. If you feel unsafe, leave and call for the team. Later, talk about what happened, so the next time goes better. Your workplace should train you for this.
+E A client shouts that his ride is late. The worker stands back and says, "You have been waiting a long time. That's hard. I can call the driver now, or you can call with me." He sits down.
+W De-escalate: Help a tense moment cool down.|Personal space: The room a person needs around them to feel safe.|Debrief: Talking afterward about what happened.
+T Write one sentence that names a feeling, and one that gives two choices.
+A Sample: "You sound frustrated." "We can talk here, or we can step outside where it is quiet."
+Q Which action helps calm things down?
+* Give space and speak softly = It feels less like a threat.
+- Step closer and point > That can feel like an attack.
+- Say "calm down!" loudly > It often makes people more upset.
+@community_health|Introduction to Community Health Work
+L The bridge person
+G explain what a community health worker does
+O The clinic has the medicine. The neighborhood has the people. Someone has to connect them. That is you.
+C Community health workers, or CHWs, often come from the community they serve. They know the language, the streets and the worries. / They help people find care, food, housing and rides. They explain things in plain words. They go with people to hard appointments. They tell clinics what is not working. / They do not diagnose or treat. Their power is trust. / Trust grows slowly and breaks fast. Do what you said you would do. Keep private things private. Say "I don't know, but I'll find out."
+E Mr. Vo missed three visits. The clinic wrote "does not care." The CHW learned that the bus stopped running on his street. She set up a ride. He has not missed a visit since.
+W CHW: Community health worker.|Resource: Something that can help, such as a food pantry.|Trust: Believing someone will do right by you.
+T Name three reasons a person might miss a clinic visit that have nothing to do with caring.
+A No ride, no child care, cannot miss work, worry about cost, or no one there speaks their language.
+Q What is a CHW's special strength?
+* People in the community trust them = Trust opens doors that a letter cannot.
+- They can write prescriptions > Only licensed providers can do that.
+- They know every answer > Good CHWs say "I'll find out."
+L Say it so people understand
+G rewrite health words in plain language and check understanding
+O "Take on an empty stomach." Simple, right? One man thought it meant to skip food all day.
+C Many people struggle with health words, even people with a lot of school. So use short words. Say "high blood pressure," not "hypertension." / Give the two or three things that matter most. Show a picture. Write it down. / Then use teach-back: "I want to be sure I said that clearly. Can you tell me how you will do this at home?" It is a check on you, not a test of them. / If someone speaks another language, use a trained interpreter, not a child.
+E Before: "Monitor for adverse reactions." After: "Watch for a rash or trouble breathing. If you have trouble breathing, call 911."
+W Plain language: Words people understand the first time.|Teach-back: Asking someone to explain it in their own words.|Interpreter: A trained person who changes spoken words into another language.
+T Rewrite in plain words: "Ambulate three times daily."
+A "Walk three times a day."
+Q What is a good teach-back question?
+* Can you show me how you will do this at home? = It lets you see what was clear.
+- Do you understand? > People often say yes just to be polite.
+- Did you pay attention? > That sounds like blame.
+L Close the loop
+G follow a referral until the person gets help
+O You gave her the phone number. Job done? Not yet. Did anyone pick up?
+C A referral sends someone to a service. But half a referral helps no one. Lines are busy. Offices close. Forms are confusing. / Before you send someone, call and check. Is it open? Who can use it? What should they bring? Does it cost anything? / Call together if they want. Write down the date and the name. Then check back in a few days: "Did you get what you needed?" / If not, try again or try another place. Write down what went wrong, so the list gets better for the next person.
+E A CHW made 20 referrals in May. She checked back on all of them. Twelve people got help, and eight did not. That is 60%. Five of the eight had called a pantry that had moved. She fixed the list.
+W Referral: Sending someone to another service.|Follow-up: Checking back later.|Eligible: Allowed to use a service.
+T List four facts to check before you send someone to a food pantry.
+A The hours, the address, who can use it, and what to bring. Cost and language help are good to ask about too.
+Q When is a referral finished?
+* When the person got the help they needed = Giving a number is only the start.
+- When you hand over the phone number > They may never get through.
+- When the form is filed > Paper does not feed a family.

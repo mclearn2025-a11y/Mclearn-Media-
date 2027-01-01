@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "technology",
   "division": "original",
-  "title": "Cloud Computing and Systems Foundations",
+  "title": "Introduction to Cloud Computing",
   "tagline": "Explore deployment, storage, compute, permissions and cost controls in sandbox environments.",
-  "description": "Explore deployment, storage, compute, permissions and cost controls in sandbox environments. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
+  "description": "Explore deployment, storage, compute, permissions and cost controls in sandbox environments. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
   "objectives": [
     "Explain service models and apply the key distinction to a fictional or authorized study example.",
     "Explain deployment and rollback and apply the key distinction to a fictional or authorized study example.",
     "Explain access and cost boundaries and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Explain the cloud in plain words and name three kinds of service.",
+    "Estimate a monthly cloud bill.",
+    "Sort security jobs between the cloud company and you."
   ],
   "refs": [
     [
@@ -26,7 +29,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Service models",
@@ -574,6 +577,207 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "What the cloud really is",
+          "objective": "Explain the cloud in plain words and name three kinds of service.",
+          "content": "Companies such as Amazon, Microsoft and Google run huge buildings full of computers called data centers. You reach them over the internet and pay for what you use.\n\nThere are three main kinds. Infrastructure: you rent the bare computer and take care of the rest. Platform: you bring your program and they run it. Software: you just sign in and use it, like web email.\n\nThink of pizza. Infrastructure is renting a kitchen. Platform is take-and-bake. Software is delivery.\n\nRenting means no big purchase up front and room to grow. It also means a bill every month and a need for the internet.",
+          "example": "A small church wants to share files. It could buy a server, or pay a few dollars a month for file storage. With no computer expert on staff, ready-made software fits best.",
+          "apply": "Name one cloud service you use and say which of the three kinds it is.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Data center",
+              "d": "A building full of computers."
+            },
+            {
+              "t": "Server",
+              "d": "A computer that gives files or services to others."
+            },
+            {
+              "t": "SaaS",
+              "d": "Ready-to-use software you reach online."
+            }
+          ],
+          "teach": {
+            "talk": "The cloud is not in the sky. It is someone else's computer, in a very large building, and you rent a piece of it."
+          },
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Name one cloud service you use and say which of the three kinds it is.",
+              "answer": "Sample: Web email. It is software, because I just sign in and use it."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "You sign in to a website to write documents. Which kind of cloud service is that?",
+              "choices": [
+                "Software as a service",
+                "Infrastructure as a service",
+                "No cloud at all"
+              ],
+              "answer": 0,
+              "explanation": "It is ready to use, and the company runs all of it.",
+              "whyNot": [
+                [
+                  "Infrastructure as a service",
+                  "That is renting a bare computer."
+                ],
+                [
+                  "No cloud at all",
+                  "The documents live on the company's computers, so it is the cloud."
+                ]
+              ],
+              "category": "What the cloud really is"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "What will it cost?",
+          "objective": "Estimate a monthly cloud bill.",
+          "content": "Cloud services charge for time, storage and data sent out. Small numbers grow because they never stop.\n\nA month is about 730 hours. Multiply the hourly price by 730 to see what \"always on\" costs.\n\nTurn things off when no one is using them. A test computer that runs only 40 hours a week costs much less.\n\nSet a budget alert on the first day. It sends a message when spending passes a number you choose. An alert does not always stop the spending, so still check. The prices in this lesson are made up for practice.",
+          "example": "A server costs $0.10 an hour. Always on: 730 × $0.10 = $73 a month. If it runs only 160 work hours: 160 × $0.10 = $16. Turning it off at night saves $57.",
+          "apply": "A server costs $0.05 an hour. What does it cost for 730 hours?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Usage",
+              "d": "How much of a service you used."
+            },
+            {
+              "t": "Budget alert",
+              "d": "A message when spending passes a limit."
+            },
+            {
+              "t": "Idle",
+              "d": "On, but not doing anything useful."
+            }
+          ],
+          "teach": {
+            "talk": "It is only 10 cents an hour. That is cheap, right? Leave it on all month and see."
+          },
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "A server costs $0.05 an hour. What does it cost for 730 hours?",
+              "answer": "730 × $0.05 = $36.50."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "A server costs $0.20 an hour and runs 100 hours. What is the bill?",
+              "choices": [
+                "$120",
+                "$20",
+                "$2"
+              ],
+              "answer": 1,
+              "explanation": "100 × $0.20 = $20.",
+              "whyNot": [
+                [
+                  "$120",
+                  "You multiply hours by price. You do not add them."
+                ],
+                [
+                  "$2",
+                  "That is 10 hours."
+                ]
+              ],
+              "category": "What will it cost?"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Who is responsible for what?",
+          "objective": "Sort security jobs between the cloud company and you.",
+          "content": "Cloud safety is shared. The company guards the buildings, the machines and the network. You guard your passwords, your settings and who can see your files.\n\nThe more the company runs, the less you have to do. But your accounts and your data are always your job.\n\nThree habits cover a lot. Turn on a second sign-in step. Give each person only the access they need. Check that storage is not open to the public.\n\nKeep a backup in a second place, and test that you can get files back.",
+          "example": "A storage folder is set to \"public\" so one partner can see one file. Now anyone with the link can see all of it. The better choice is to share that one file with that one person.",
+          "apply": "Who is responsible: a fire in the data center; a weak password; an old account of a worker who left?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Shared responsibility",
+              "d": "The company and the customer each have safety jobs."
+            },
+            {
+              "t": "Least privilege",
+              "d": "Give only the access that is needed."
+            },
+            {
+              "t": "Public",
+              "d": "Open for anyone to see."
+            }
+          ],
+          "teach": {
+            "talk": "A company's files leaked online. \"But they were in the cloud!\" The cloud worked fine. The door was left open by the customer."
+          },
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Who is responsible: a fire in the data center; a weak password; an old account of a worker who left?",
+              "answer": "The cloud company handles the fire. The customer handles the password and the old account."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Who decides which people can open your cloud files?",
+              "choices": [
+                "The electric company",
+                "No one",
+                "You, the customer"
+              ],
+              "answer": 2,
+              "explanation": "Access settings are always the customer's job.",
+              "whyNot": [
+                [
+                  "The electric company",
+                  "It only sends power."
+                ],
+                [
+                  "No one",
+                  "Someone must set it, and that is you."
+                ]
+              ],
+              "category": "Who is responsible for what?"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -732,22 +936,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "You sign in to a website to write documents. Which kind of cloud service is that?",
+      "choices": [
+        "Software as a service",
+        "Infrastructure as a service",
+        "No cloud at all"
+      ],
+      "answer": 0,
+      "explanation": "It is ready to use, and the company runs all of it.",
+      "whyNot": [
+        [
+          "Infrastructure as a service",
+          "That is renting a bare computer."
+        ],
+        [
+          "No cloud at all",
+          "The documents live on the company's computers, so it is the cloud."
+        ]
+      ],
+      "category": "What the cloud really is"
+    },
+    {
+      "q": "A server costs $0.20 an hour and runs 100 hours. What is the bill?",
+      "choices": [
+        "$120",
+        "$20",
+        "$2"
+      ],
+      "answer": 1,
+      "explanation": "100 × $0.20 = $20.",
+      "whyNot": [
+        [
+          "$120",
+          "You multiply hours by price. You do not add them."
+        ],
+        [
+          "$2",
+          "That is 10 hours."
+        ]
+      ],
+      "category": "What will it cost?"
+    },
+    {
+      "q": "Who decides which people can open your cloud files?",
+      "choices": [
+        "The electric company",
+        "No one",
+        "You, the customer"
+      ],
+      "answer": 2,
+      "explanation": "Access settings are always the customer's job.",
+      "whyNot": [
+        [
+          "The electric company",
+          "It only sends power."
+        ],
+        [
+          "No one",
+          "Someone must set it, and that is you."
+        ]
+      ],
+      "category": "Who is responsible for what?"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

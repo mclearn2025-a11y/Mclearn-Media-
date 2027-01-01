@@ -50,4 +50,4 @@ render=(HERE/'page.template.html').read_text(encoding='utf-8').replace('/*GATEKI
 out=ROOT/'learn/academy.html'
 if '--check' in sys.argv:assert out.read_text(encoding='utf-8')==render,'academy.html differs from curriculum source'
 else:out.write_text(render,encoding='utf-8')
-print(f'Academy: {len(GRADES)} grades, {len(practice)} grade practice routes, {len(courses)} starter courses, {lcount} original lessons, {qcount} original explained questions, {explained} layered reviews')
+print(f'Academy: {len(GRADES)} grades, {len(practice)} grade practice routes, {len(courses)} introductory classes, {lcount} original lessons, {qcount} original explained questions, {explained} layered reviews')

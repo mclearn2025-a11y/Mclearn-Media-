@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "health",
   "division": "original",
-  "title": "Medical Laboratory Technician Foundations",
+  "title": "Introduction to Medical Laboratory Work",
   "tagline": "Explore specimen workflow, measurement quality, laboratory roles and credential pathways.",
-  "description": "Explore specimen workflow, measurement quality, laboratory roles and credential pathways. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "description": "Explore specimen workflow, measurement quality, laboratory roles and credential pathways. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
   "objectives": [
     "Explain laboratory phases and apply the key distinction to a fictional or authorized study example.",
     "Explain quality controls and apply the key distinction to a fictional or authorized study example.",
     "Explain education and roles and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Name the main areas of a medical lab and what each one tests.",
+    "Use a control sample to decide whether a machine is working right.",
+    "Follow a sample from the patient to the report."
   ],
   "refs": [
     [
@@ -26,7 +29,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Laboratory phases",
@@ -574,6 +577,207 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "The rooms behind the door",
+          "objective": "Name the main areas of a medical lab and what each one tests.",
+          "content": "A hospital lab has departments. Hematology counts blood cells. Chemistry measures things such as sugar and salt. Microbiology grows germs to find out which one is making someone sick.\n\nThe blood bank matches blood for patients who need it. Urinalysis studies urine.\n\nA technician runs tests and checks the machines. A technologist, or lab scientist, usually has a four-year degree and handles harder problems.\n\nNobody in the lab tells the patient what it means. They send a true number to the person who will.",
+          "example": "A patient has a fever. Hematology finds many white cells, so the body is fighting something. Microbiology grows the germ and tests which medicines stop it. Two rooms, one answer.",
+          "apply": "Which area would you send it to? A count of red cells. A sore throat swab. A blood sugar test.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Hematology",
+              "d": "The study of blood cells."
+            },
+            {
+              "t": "Microbiology",
+              "d": "The study of germs."
+            },
+            {
+              "t": "Blood bank",
+              "d": "The place that stores and matches blood."
+            }
+          ],
+          "teach": {
+            "talk": "You never see them. But a lot of what your doctor decides starts with the people behind the lab door."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Clinical laboratory technologists and technicians",
+              "https://www.bls.gov/OOH/healthcare/clinical-laboratory-technologists-and-technicians.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Which area would you send it to? A count of red cells. A sore throat swab. A blood sugar test.",
+              "answer": "Hematology. Microbiology. Chemistry."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which area finds out which germ is making someone sick?",
+              "choices": [
+                "Chemistry",
+                "The blood bank",
+                "Microbiology"
+              ],
+              "answer": 2,
+              "explanation": "It grows and names germs.",
+              "whyNot": [
+                [
+                  "Chemistry",
+                  "It measures things like sugar and salt."
+                ],
+                [
+                  "The blood bank",
+                  "It stores and matches blood."
+                ]
+              ],
+              "category": "The rooms behind the door"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Can we trust this number?",
+          "objective": "Use a control sample to decide whether a machine is working right.",
+          "content": "A control is a sample with a known answer. If the control should be between 95 and 105, and the machine says 101, good. If it says 120, stop. Do not send out patient results. Find the problem first.\n\nTwo words sound alike. Accurate means close to the true number. Precise means the same again and again. A scale that always reads 5 pounds too high is precise but not accurate.\n\nLabs run controls every day and keep a chart. A slow drift on the chart warns you before anything fails.",
+          "example": "The control should be 100, give or take 5. Monday 101, Tuesday 102, Wednesday 103, Thursday 104. Each one passes. But the line keeps climbing. A sharp worker checks the machine before Friday.",
+          "apply": "A control should be 50, give or take 2. Today it reads 55. What do you do?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Control",
+              "d": "A sample with a known answer."
+            },
+            {
+              "t": "Accurate",
+              "d": "Close to the true number."
+            },
+            {
+              "t": "Precise",
+              "d": "Giving nearly the same number each time."
+            }
+          ],
+          "teach": {
+            "talk": "The machine says 250. Is the patient sick, or is the machine wrong? You need a way to know before the phone rings."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Clinical laboratory technologists and technicians",
+              "https://www.bls.gov/OOH/healthcare/clinical-laboratory-technologists-and-technicians.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "A control should be 50, give or take 2. Today it reads 55. What do you do?",
+              "answer": "Stop. Hold the patient results, find out why, fix it and run the control again."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "A scale reads exactly 3 pounds too high every time. What is it?",
+              "choices": [
+                "Precise but not accurate",
+                "Accurate but not precise",
+                "Both"
+              ],
+              "answer": 0,
+              "explanation": "It repeats well, but it is wrong.",
+              "whyNot": [
+                [
+                  "Accurate but not precise",
+                  "It is never near the true weight."
+                ],
+                [
+                  "Both",
+                  "It misses the true weight every time."
+                ]
+              ],
+              "category": "Can we trust this number?"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "The trip of one sample",
+          "objective": "Follow a sample from the patient to the report.",
+          "content": "There are three parts. Before the test: the order, the right person, the draw, the label, the trip. During: the machine, the controls. After: checking, reporting, storing.\n\nMany lab mistakes happen before the test ever starts, such as a wrong label or a sample that sat too long.\n\nWhen the sample comes in, someone checks the label, the time and how it looks. A bad sample gets rejected. That is annoying, but a wrong answer is worse.\n\nIf a result is dangerous, the lab calls right away. The person on the phone repeats it back.",
+          "example": "A tube arrives with a label that says Hill and an order that says Hall. The tech does not guess. She rejects it and calls the floor. It takes ten more minutes, and the right person gets the right care.",
+          "apply": "Sort these into before, during and after: run the control, label the tube, call the doctor.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Critical value",
+              "d": "A result so far off that someone must be told now."
+            },
+            {
+              "t": "Reject",
+              "d": "Refuse a sample that cannot be trusted."
+            },
+            {
+              "t": "Turnaround time",
+              "d": "How long it takes from order to answer."
+            }
+          ],
+          "teach": {
+            "talk": "A tube leaves a patient's room at 9:02. At 9:47 a doctor reads the result. What happened in those 45 minutes?"
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Clinical laboratory technologists and technicians",
+              "https://www.bls.gov/OOH/healthcare/clinical-laboratory-technologists-and-technicians.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Sort these into before, during and after: run the control, label the tube, call the doctor.",
+              "answer": "Label the tube: before. Run the control: during. Call the doctor: after."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "The label and the order do not match. What should the lab do?",
+              "choices": [
+                "Run it and hope",
+                "Reject the sample and call",
+                "Fix the label and go on"
+              ],
+              "answer": 1,
+              "explanation": "A wrong match can hurt someone.",
+              "whyNot": [
+                [
+                  "Run it and hope",
+                  "Hope is not a check."
+                ],
+                [
+                  "Fix the label and go on",
+                  "The lab cannot know which one is right."
+                ]
+              ],
+              "category": "The trip of one sample"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -732,22 +936,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "Which area finds out which germ is making someone sick?",
+      "choices": [
+        "Chemistry",
+        "The blood bank",
+        "Microbiology"
+      ],
+      "answer": 2,
+      "explanation": "It grows and names germs.",
+      "whyNot": [
+        [
+          "Chemistry",
+          "It measures things like sugar and salt."
+        ],
+        [
+          "The blood bank",
+          "It stores and matches blood."
+        ]
+      ],
+      "category": "The rooms behind the door"
+    },
+    {
+      "q": "A scale reads exactly 3 pounds too high every time. What is it?",
+      "choices": [
+        "Precise but not accurate",
+        "Accurate but not precise",
+        "Both"
+      ],
+      "answer": 0,
+      "explanation": "It repeats well, but it is wrong.",
+      "whyNot": [
+        [
+          "Accurate but not precise",
+          "It is never near the true weight."
+        ],
+        [
+          "Both",
+          "It misses the true weight every time."
+        ]
+      ],
+      "category": "Can we trust this number?"
+    },
+    {
+      "q": "The label and the order do not match. What should the lab do?",
+      "choices": [
+        "Run it and hope",
+        "Reject the sample and call",
+        "Fix the label and go on"
+      ],
+      "answer": 1,
+      "explanation": "A wrong match can hurt someone.",
+      "whyNot": [
+        [
+          "Run it and hope",
+          "Hope is not a check."
+        ],
+        [
+          "Fix the label and go on",
+          "The lab cannot know which one is right."
+        ]
+      ],
+      "category": "The trip of one sample"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "health",
   "division": "original",
-  "title": "Respiratory Therapy Foundations",
+  "title": "Introduction to Respiratory Therapy",
   "tagline": "Understand the profession, respiratory vocabulary and measurement literacy without treatment directions.",
-  "description": "Understand the profession, respiratory vocabulary and measurement literacy without treatment directions. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "description": "Understand the profession, respiratory vocabulary and measurement literacy without treatment directions. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
   "objectives": [
     "Explain respiration concepts and apply the key distinction to a fictional or authorized study example.",
     "Explain measurement quality and apply the key distinction to a fictional or authorized study example.",
     "Explain education and licensure and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Trace the path of air into the lungs and back out.",
+    "Read a breathing rate and an oxygen level.",
+    "Describe the job and the path into it."
   ],
   "refs": [
     [
@@ -22,7 +25,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Respiration concepts",
@@ -546,6 +549,195 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "How breathing works",
+          "objective": "Trace the path of air into the lungs and back out.",
+          "content": "Air comes in through the nose or mouth and goes down the windpipe. It splits into two large tubes, then smaller and smaller ones, like a tree upside down.\n\nAt the ends are tiny air sacs called alveoli, hundreds of millions of them. Oxygen passes from the sacs into the blood. Carbon dioxide, a waste gas, passes out.\n\nA muscle under the lungs, the diaphragm, does most of the work. It pulls down and air comes in. It relaxes and air goes out.\n\nIf the tubes get tight, or the sacs fill with fluid, breathing gets hard.",
+          "example": "In asthma, the small tubes swell and tighten. Air has trouble getting out, so you may hear a whistle called a wheeze. In pneumonia, some sacs fill with fluid. Different problem, different place.",
+          "apply": "Put these in order: air sacs, nose, small tubes, windpipe.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Alveoli",
+              "d": "Tiny air sacs in the lungs."
+            },
+            {
+              "t": "Diaphragm",
+              "d": "The main muscle for breathing."
+            },
+            {
+              "t": "Carbon dioxide",
+              "d": "The waste gas we breathe out."
+            }
+          ],
+          "teach": {
+            "talk": "Take a breath. You just moved about two cups of air, and you did not have to think about it."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Put these in order: air sacs, nose, small tubes, windpipe.",
+              "answer": "Nose, windpipe, small tubes, air sacs."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Where does oxygen move into the blood?",
+              "choices": [
+                "In the nose",
+                "In the air sacs (alveoli)",
+                "In the windpipe"
+              ],
+              "answer": 1,
+              "explanation": "Their walls are thin enough for oxygen to pass.",
+              "whyNot": [
+                [
+                  "In the nose",
+                  "It warms and cleans the air."
+                ],
+                [
+                  "In the windpipe",
+                  "It only carries air."
+                ]
+              ],
+              "category": "How breathing works"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Numbers that tell about breathing",
+          "objective": "Read a breathing rate and an oxygen level.",
+          "content": "Breathing rate is breaths in one minute. Most resting adults take about 12 to 20. Children breathe faster.\n\nA clip on the finger estimates how much oxygen the blood carries. For many healthy people it is about 95 to 100 percent. Some people with lung disease have a different goal set by their doctor.\n\nThe clip can be fooled by cold hands, nail polish or movement. Studies also show it can read too high on darker skin. So look at the person too. Are they blue, sleepy or struggling to talk?\n\nTrust the person, then check the machine.",
+          "example": "A clip reads 84%. The man is pink, chatting and has ice-cold hands. The therapist warms his hand and tries again: 97%. If he had been gray and gasping, she would have called for help first.",
+          "apply": "You count 9 breaths in 30 seconds. What is the rate for a full minute?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Breathing rate",
+              "d": "How many breaths in one minute."
+            },
+            {
+              "t": "Pulse oximeter",
+              "d": "A clip that estimates oxygen in the blood."
+            },
+            {
+              "t": "Wheeze",
+              "d": "A whistling sound from tight airways."
+            }
+          ],
+          "teach": {
+            "talk": "She says she is fine. Her numbers say something else. Good therapists listen to both."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "You count 9 breaths in 30 seconds. What is the rate for a full minute?",
+              "answer": "9 × 2 = 18 breaths per minute."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "An oxygen clip reads very low, but the person looks well. What is a good next step?",
+              "choices": [
+                "Ignore it and leave",
+                "Throw away the clip",
+                "Check the person and the clip, then measure again"
+              ],
+              "answer": 2,
+              "explanation": "Cold hands or movement can fool it.",
+              "whyNot": [
+                [
+                  "Ignore it and leave",
+                  "It might be real, so you must check."
+                ],
+                [
+                  "Throw away the clip",
+                  "It may be fine once the hand is warm."
+                ]
+              ],
+              "category": "Numbers that tell about breathing"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Where respiratory therapists work",
+          "objective": "Describe the job and the path into it.",
+          "content": "Respiratory therapists help people breathe. They give breathing treatments, run breathing machines called ventilators, test how lungs work and teach people how to live with lung disease. They come running when someone stops breathing.\n\nThey work in emergency rooms, intensive care, sleep labs, clinics and homes.\n\nYou need at least a two-year degree from an accredited program. Then you take national tests. Almost every state requires a license.\n\nIt takes science, calm hands and patience for teaching.",
+          "example": "Tia has asthma and keeps going to the emergency room. A therapist watches her use the inhaler. Most of the medicine hits her tongue. He works on it with her, as her care plan says. She does not come back that winter.",
+          "apply": "Write three questions to ask a respiratory therapist about the job.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Ventilator",
+              "d": "A machine that helps a person breathe."
+            },
+            {
+              "t": "Inhaler",
+              "d": "A small device that sends medicine to the lungs."
+            },
+            {
+              "t": "Intensive care",
+              "d": "The unit for the sickest patients."
+            }
+          ],
+          "teach": {
+            "talk": "A baby born too soon. A man after surgery. A girl learning to use her inhaler. One kind of worker helps all three."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write three questions to ask a respiratory therapist about the job.",
+              "answer": "What is the hardest part? What did you wish you had studied more? How did you pick your school?"
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does nearly every state require to work as a respiratory therapist?",
+              "choices": [
+                "A license",
+                "Only a strong voice",
+                "Ten years as a doctor"
+              ],
+              "answer": 0,
+              "explanation": "You earn it after an accredited degree and national tests.",
+              "whyNot": [
+                [
+                  "Only a strong voice",
+                  "A voice alone does not meet the rules."
+                ],
+                [
+                  "Ten years as a doctor",
+                  "It is a separate career."
+                ]
+              ],
+              "category": "Where respiratory therapists work"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -704,22 +896,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "Where does oxygen move into the blood?",
+      "choices": [
+        "In the nose",
+        "In the air sacs (alveoli)",
+        "In the windpipe"
+      ],
+      "answer": 1,
+      "explanation": "Their walls are thin enough for oxygen to pass.",
+      "whyNot": [
+        [
+          "In the nose",
+          "It warms and cleans the air."
+        ],
+        [
+          "In the windpipe",
+          "It only carries air."
+        ]
+      ],
+      "category": "How breathing works"
+    },
+    {
+      "q": "An oxygen clip reads very low, but the person looks well. What is a good next step?",
+      "choices": [
+        "Ignore it and leave",
+        "Throw away the clip",
+        "Check the person and the clip, then measure again"
+      ],
+      "answer": 2,
+      "explanation": "Cold hands or movement can fool it.",
+      "whyNot": [
+        [
+          "Ignore it and leave",
+          "It might be real, so you must check."
+        ],
+        [
+          "Throw away the clip",
+          "It may be fine once the hand is warm."
+        ]
+      ],
+      "category": "Numbers that tell about breathing"
+    },
+    {
+      "q": "What does nearly every state require to work as a respiratory therapist?",
+      "choices": [
+        "A license",
+        "Only a strong voice",
+        "Ten years as a doctor"
+      ],
+      "answer": 0,
+      "explanation": "You earn it after an accredited degree and national tests.",
+      "whyNot": [
+        [
+          "Only a strong voice",
+          "A voice alone does not meet the rules."
+        ],
+        [
+          "Ten years as a doctor",
+          "It is a separate career."
+        ]
+      ],
+      "category": "Where respiratory therapists work"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

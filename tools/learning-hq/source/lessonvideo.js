@@ -73,7 +73,7 @@ function playerHTML(){ const n = P.slides.length;
   return `<div class="sv" id="sv" role="region" aria-roledescription="video player" aria-label="${e(P.lang === 'es' ? 'Video de diapositivas narrado' : 'Narrated slide video')}: ${e(P.c.lessons[P.i].title)}" tabindex="-1">
   <div class="sv-set" style="--view:url(brand/sets/${setOf(P.c)}.svg)"><div class="sv-room" aria-hidden="true"><i class="sv-window"></i><i class="sv-shelf"></i></div>
   <div class="sv-stage" id="svStage" aria-live="off"></div>
-  <div class="sv-talk"><div class="sv-av" aria-hidden="true">${typeof rmAvatar === 'function' ? rmArms(rmAvatar('teacher')[1]) : ''}</div><div class="sv-cap" id="svCap" aria-live="polite"${P.cc ? '' : ' hidden'}></div></div></div>
+  <div class="sv-talk"><div class="sv-av" aria-hidden="true">${typeof rmAvatar === 'function' ? rmArms(rmAvatar('teacher')[1]) : ''}</div><div class="sv-cap" id="svCap" tabindex="0" role="group" aria-label="Captions" aria-live="polite"${P.cc ? '' : ' hidden'}></div></div></div>
   <div class="sv-bar"><button class="btn sm" data-act="svToggle" id="svPlay" aria-keyshortcuts="Space">${P.lang === 'es' ? 'Reproducir' : 'Play'}</button>
   <button class="btn sm quiet" data-act="svPrev" aria-label="${P.lang === 'es' ? 'Diapositiva anterior' : 'Previous slide'}" aria-keyshortcuts="ArrowLeft">‹</button><button class="btn sm quiet" data-act="svNext" aria-label="${P.lang === 'es' ? 'Siguiente diapositiva' : 'Next slide'}" aria-keyshortcuts="ArrowRight">›</button>
   <div class="sv-prog" role="progressbar" aria-label="${P.lang === 'es' ? 'Progreso' : 'Video progress'}" aria-valuemin="1" aria-valuemax="${n}" aria-valuenow="1" id="svProg"><i></i></div><span class="tiny muted" id="svCount">1 / ${n}</span>

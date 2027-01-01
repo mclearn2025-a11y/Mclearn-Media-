@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "technology",
   "division": "original",
-  "title": "Data Analytics Foundations",
+  "title": "Introduction to Data Analytics",
   "tagline": "Study tidy data, measures, descriptive analysis and honest visualization.",
-  "description": "Study tidy data, measures, descriptive analysis and honest visualization. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
+  "description": "Study tidy data, measures, descriptive analysis and honest visualization. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
   "objectives": [
     "Explain data structure and apply the key distinction to a fictional or authorized study example.",
     "Explain measures and comparisons and apply the key distinction to a fictional or authorized study example.",
     "Explain charts and evidence and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Turn a fuzzy question into one that numbers can answer.",
+    "Find the mean and the median and pick the fairer one.",
+    "Find four common problems in messy data."
   ],
   "refs": [
     [
@@ -26,7 +29,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Data structure",
@@ -574,6 +577,207 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "Ask a question data can answer",
+          "objective": "Turn a fuzzy question into one that numbers can answer.",
+          "content": "Good questions name what, who, when and compared to what. Fuzzy: \"Do people like our app?\" Clear: \"What share of new users came back within seven days in May, compared to April?\"\n\nNext, ask what you need to know. Is it already collected? Is it fair to use? Does it leave people out?\n\nWrite the question down before you look at the numbers. If you look first, it is easy to find a pattern and make up a question to fit it.",
+          "example": "A church asks, \"Is the food pantry working?\" The team changes it to, \"How many families came at least twice this fall, compared to last fall?\" The sign-in sheet can answer that.",
+          "apply": "Make this clear: \"Is our tutoring good?\"\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Variable",
+              "d": "Something you measure that can change."
+            },
+            {
+              "t": "Metric",
+              "d": "A number you choose to watch."
+            },
+            {
+              "t": "Baseline",
+              "d": "The number you compare to."
+            }
+          ],
+          "teach": {
+            "talk": "\"How is the store doing?\" Nobody can answer that with a number. \"Did Saturday sales go up after we opened earlier?\" Now we have something."
+          },
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Make this clear: \"Is our tutoring good?\"",
+              "answer": "Sample: \"What share of students who came to four or more sessions raised their math grade this term, compared to last term?\""
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which question can data answer best?",
+              "choices": [
+                "Did weekday visits rise from May to June?",
+                "Is our store the best?",
+                "Why are people like that?"
+              ],
+              "answer": 0,
+              "explanation": "It names what, when and a comparison.",
+              "whyNot": [
+                [
+                  "Is our store the best?",
+                  "\"Best\" is not something you can count."
+                ],
+                [
+                  "Why are people like that?",
+                  "It does not say what to measure."
+                ]
+              ],
+              "category": "Ask a question data can answer"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Average or middle?",
+          "objective": "Find the mean and the median and pick the fairer one.",
+          "content": "The mean is what most people call the average. Add all the numbers and divide by how many there are.\n\nThe median is the middle number when you line them up in order. With an even count, take the middle two and find the number halfway between.\n\nOne very big or very small number can pull the mean a long way. The median hardly moves. So for pay and house prices, the median is often fairer.\n\nSay which one you used. \"Average\" alone can fool people, even by accident.",
+          "example": "Tips for five nights: $20, $25, $30, $35 and $190. The mean is $300 ÷ 5 = $60. The median is $30. Most nights were near $30, so the median tells the truer story.",
+          "apply": "Find the mean and median: 4, 6, 7, 9, 24.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Mean",
+              "d": "The total divided by how many."
+            },
+            {
+              "t": "Median",
+              "d": "The middle number in order."
+            },
+            {
+              "t": "Outlier",
+              "d": "A number far from the rest."
+            }
+          ],
+          "teach": {
+            "talk": "Five friends earn $30,000 each. A millionaire walks in. Now the \"average\" person in the room is rich. Or are they?"
+          },
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Find the mean and median: 4, 6, 7, 9, 24.",
+              "answer": "The mean is 50 ÷ 5 = 10. The median is 7."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Find the median: 3, 5, 8, 10, 99.",
+              "choices": [
+                "99",
+                "8",
+                "25"
+              ],
+              "answer": 1,
+              "explanation": "It is in the middle when they are in order.",
+              "whyNot": [
+                [
+                  "99",
+                  "That is the largest number."
+                ],
+                [
+                  "25",
+                  "That is the mean. The 99 pulls it up."
+                ]
+              ],
+              "category": "Average or middle?"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Clean first, then count",
+          "objective": "Find four common problems in messy data.",
+          "content": "Real data is messy. Look for four things. Repeats: the same person twice. Blanks: missing answers. Mixed styles: \"MS,\" \"Miss.\" and \"Mississippi.\" Impossible values: an age of 214.\n\nKeep the original file. Work on a copy. Write down each change, so someone else could do the same thing.\n\nDo not fill a blank with a guess. A blank means \"we do not know,\" and that is not the same as zero.\n\nMost of the job is this step. Clean data with a simple chart beats messy data with a fancy one.",
+          "example": "A survey has five scores: 8, 9, blank, 7, 8. If you treat the blank as 0, the mean is 32 ÷ 5 = 6.4. If you leave it out, it is 32 ÷ 4 = 8. One blank changed the story.",
+          "apply": "What is wrong with this list of ages: 34, 41, 41, blank, 530?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Duplicate",
+              "d": "The same record more than once."
+            },
+            {
+              "t": "Missing value",
+              "d": "A blank where an answer should be."
+            },
+            {
+              "t": "Clean data",
+              "d": "Data that has been checked and made consistent."
+            }
+          ],
+          "teach": {
+            "talk": "Your list says you have 120 customers. Then you spot \"J. Smith,\" \"John Smith\" and \"john smith.\" You may have 118."
+          },
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "What is wrong with this list of ages: 34, 41, 41, blank, 530?",
+              "answer": "530 is impossible. One age is missing. 41 shows up twice, which might be a repeat or two people, so check."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "A score is blank. What should you do first?",
+              "choices": [
+                "Change it to zero",
+                "Make up a close number",
+                "Mark it as missing"
+              ],
+              "answer": 2,
+              "explanation": "We do not know the answer, so say so.",
+              "whyNot": [
+                [
+                  "Change it to zero",
+                  "Zero is a real score. It would pull the mean down."
+                ],
+                [
+                  "Make up a close number",
+                  "A guess is not data."
+                ]
+              ],
+              "category": "Clean first, then count"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -732,22 +936,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "Which question can data answer best?",
+      "choices": [
+        "Did weekday visits rise from May to June?",
+        "Is our store the best?",
+        "Why are people like that?"
+      ],
+      "answer": 0,
+      "explanation": "It names what, when and a comparison.",
+      "whyNot": [
+        [
+          "Is our store the best?",
+          "\"Best\" is not something you can count."
+        ],
+        [
+          "Why are people like that?",
+          "It does not say what to measure."
+        ]
+      ],
+      "category": "Ask a question data can answer"
+    },
+    {
+      "q": "Find the median: 3, 5, 8, 10, 99.",
+      "choices": [
+        "99",
+        "8",
+        "25"
+      ],
+      "answer": 1,
+      "explanation": "It is in the middle when they are in order.",
+      "whyNot": [
+        [
+          "99",
+          "That is the largest number."
+        ],
+        [
+          "25",
+          "That is the mean. The 99 pulls it up."
+        ]
+      ],
+      "category": "Average or middle?"
+    },
+    {
+      "q": "A score is blank. What should you do first?",
+      "choices": [
+        "Change it to zero",
+        "Make up a close number",
+        "Mark it as missing"
+      ],
+      "answer": 2,
+      "explanation": "We do not know the answer, so say so.",
+      "whyNot": [
+        [
+          "Change it to zero",
+          "Zero is a real score. It would pull the mean down."
+        ],
+        [
+          "Make up a close number",
+          "A guess is not data."
+        ]
+      ],
+      "category": "Clean first, then count"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

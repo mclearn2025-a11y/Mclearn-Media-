@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "technology",
   "division": "original",
-  "title": "Web and Application Development Foundations",
+  "title": "Introduction to Web Development",
   "tagline": "Build semantic HTML, responsive layout, accessible interactions and a first tested web project.",
-  "description": "Build semantic HTML, responsive layout, accessible interactions and a first tested web project. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
+  "description": "Build semantic HTML, responsive layout, accessible interactions and a first tested web project. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
   "objectives": [
     "Explain structure and apply the key distinction to a fictional or authorized study example.",
     "Explain responsive CSS and apply the key distinction to a fictional or authorized study example.",
     "Explain javaScript and testing and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Write a small web page with a heading, a paragraph and a link.",
+    "Change color, size and space with simple CSS rules.",
+    "Read a short piece of JavaScript and say what it does."
   ],
   "refs": [
     [
@@ -26,7 +29,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Structure",
@@ -574,6 +577,207 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "Build your first page",
+          "objective": "Write a small web page with a heading, a paragraph and a link.",
+          "content": "A web page is a text file. HTML tags tell the browser what each piece is. Most tags come in pairs: an opening tag and a closing tag with a slash.\n\nh1 is the main heading. p is a paragraph. a is a link, and it needs href to say where to go. img is a picture, and it needs alt text for people who cannot see it.\n\nOpen any text editor. Type your tags and save the file as index.html. Open it in a browser. You made a page.\n\nChoose tags by meaning, not by looks. A screen reader uses headings to move around the page.",
+          "example": "This makes a small page: <h1>Joy's Cakes</h1> then <p>Fresh cakes every Friday.</p> then <a href=\"menu.html\">See the menu</a>. The browser shows a big title, a line of text and a link.",
+          "apply": "Write three lines of HTML for a page about your favorite food: a heading, a paragraph and a link.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Tag",
+              "d": "A mark that tells the browser what something is."
+            },
+            {
+              "t": "Link",
+              "d": "Text you can tap to go to another page."
+            },
+            {
+              "t": "Alt text",
+              "d": "Words that describe a picture for people who cannot see it."
+            }
+          ],
+          "teach": {
+            "talk": "Every site you use, even the biggest, starts with tags like the ones you will write in the next few minutes."
+          },
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write three lines of HTML for a page about your favorite food: a heading, a paragraph and a link.",
+              "answer": "Sample: <h1>Gumbo</h1> <p>My family makes it every winter.</p> <a href=\"recipe.html\">Get the recipe</a>"
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which tag makes a link?",
+              "choices": [
+                "<h1>",
+                "<a>",
+                "<p>"
+              ],
+              "answer": 1,
+              "explanation": "It uses href to say where the link goes.",
+              "whyNot": [
+                [
+                  "<h1>",
+                  "This one makes the main heading."
+                ],
+                [
+                  "<p>",
+                  "This one makes a paragraph."
+                ]
+              ],
+              "category": "Build your first page"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Style it with CSS",
+          "objective": "Change color, size and space with simple CSS rules.",
+          "content": "A CSS rule has two parts: what to change, and how. In h1 { color: navy; } the h1 is what to change, and the color is how.\n\nThe box model explains space. Every item is a box. Padding is space inside the box. Border is its edge. Margin is space outside it.\n\nMake text easy to read. Use dark text on a light background or the other way around. Keep lines fairly short. Size text in rem, so it grows when a person asks for bigger text.\n\nSmall, steady changes look better than ten fonts and eight colors.",
+          "example": "A button has text 100 pixels wide, padding of 20 on each side and a border of 2 on each side. Its full width is 100 + 40 + 4 = 144 pixels.",
+          "apply": "A box has 200 pixels of content, padding of 10 on each side and no border. How wide is it?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "CSS",
+              "d": "The language that sets how a page looks."
+            },
+            {
+              "t": "Padding",
+              "d": "Space inside a box."
+            },
+            {
+              "t": "Margin",
+              "d": "Space outside a box."
+            }
+          ],
+          "teach": {
+            "talk": "Your page works, but it looks like 1995. CSS is how you dress it up."
+          },
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "A box has 200 pixels of content, padding of 10 on each side and no border. How wide is it?",
+              "answer": "200 + 10 + 10 = 220 pixels."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "You want more space between two boxes. What do you change?",
+              "choices": [
+                "Padding",
+                "Color",
+                "Margin"
+              ],
+              "answer": 2,
+              "explanation": "Margin is the space outside a box.",
+              "whyNot": [
+                [
+                  "Padding",
+                  "Padding adds space inside the box."
+                ],
+                [
+                  "Color",
+                  "Color does not change space."
+                ]
+              ],
+              "category": "Style it with CSS"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Make it do something",
+          "objective": "Read a short piece of JavaScript and say what it does.",
+          "content": "JavaScript lets a page react. You pick an item, wait for something to happen, then change the page.\n\nA variable is a named box that holds a value. A function is a set of steps with a name. An event is something that happens, such as a tap.\n\nWrite the steps in plain words first: \"When the button is tapped, add 1 to the count and show it.\" Then turn each part into code.\n\nWhen it breaks, and it will, open the browser's console and read the error. It usually tells you the line.",
+          "example": "let count = 0; then button.onclick = () => { count = count + 1; label.textContent = count; }; Each tap adds 1 and shows the new number. After three taps the label shows 3.",
+          "apply": "In plain words, write the steps for a button that turns a light picture on and off.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Variable",
+              "d": "A named box that holds a value."
+            },
+            {
+              "t": "Function",
+              "d": "A named set of steps."
+            },
+            {
+              "t": "Event",
+              "d": "Something that happens, such as a tap."
+            }
+          ],
+          "teach": {
+            "talk": "HTML is the bones. CSS is the clothes. JavaScript is the muscles."
+          },
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "In plain words, write the steps for a button that turns a light picture on and off.",
+              "answer": "When the button is tapped, check whether the light is on. If it is on, show the off picture. If it is off, show the on picture."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "count starts at 5. The code runs count = count + 1 two times. What is count now?",
+              "choices": [
+                "7",
+                "6",
+                "52"
+              ],
+              "answer": 0,
+              "explanation": "5 + 1 = 6, and 6 + 1 = 7.",
+              "whyNot": [
+                [
+                  "6",
+                  "That is after one time, not two."
+                ],
+                [
+                  "52",
+                  "The code adds numbers. It does not put them side by side."
+                ]
+              ],
+              "category": "Make it do something"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -732,22 +936,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "Which tag makes a link?",
+      "choices": [
+        "<h1>",
+        "<a>",
+        "<p>"
+      ],
+      "answer": 1,
+      "explanation": "It uses href to say where the link goes.",
+      "whyNot": [
+        [
+          "<h1>",
+          "This one makes the main heading."
+        ],
+        [
+          "<p>",
+          "This one makes a paragraph."
+        ]
+      ],
+      "category": "Build your first page"
+    },
+    {
+      "q": "You want more space between two boxes. What do you change?",
+      "choices": [
+        "Padding",
+        "Color",
+        "Margin"
+      ],
+      "answer": 2,
+      "explanation": "Margin is the space outside a box.",
+      "whyNot": [
+        [
+          "Padding",
+          "Padding adds space inside the box."
+        ],
+        [
+          "Color",
+          "Color does not change space."
+        ]
+      ],
+      "category": "Style it with CSS"
+    },
+    {
+      "q": "count starts at 5. The code runs count = count + 1 two times. What is count now?",
+      "choices": [
+        "7",
+        "6",
+        "52"
+      ],
+      "answer": 0,
+      "explanation": "5 + 1 = 6, and 6 + 1 = 7.",
+      "whyNot": [
+        [
+          "6",
+          "That is after one time, not two."
+        ],
+        [
+          "52",
+          "The code adds numbers. It does not put them side by side."
+        ]
+      ],
+      "category": "Make it do something"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

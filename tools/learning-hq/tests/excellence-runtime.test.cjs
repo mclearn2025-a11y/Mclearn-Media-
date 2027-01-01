@@ -31,11 +31,11 @@ const H=ctx.hqTest;
  for(const f of Object.values(H.CQ_FIELDS))for(const id of f.courses)assert(ids.has(id),id);
  for(const s of H.SCHOOLS)for(const id of s.ids)assert(ids.has(id),id);
  const grouped=H.exGroups.flatMap(x=>x[2]);assert.equal(grouped.length,42);assert.equal(new Set(grouped).size,42);
- const home=H.V.home(); assert(home.includes('Career foundations')&&home.includes('Explore your learning academies')&&home.includes('#careers'));
+ const home=H.V.home(); assert(home.includes('Introductory career classes')&&home.includes('Explore your learning academies')&&home.includes('#careers'));
  const catalog=H.V.explore();assert(catalog.includes('Course type')&&catalog.includes('Clear filters'));
  H.UI.format='primer'; H.UI.allGoals=true;assert.equal(H.filtered().length,42);
  H.UI.format='full';assert.equal(H.filtered().length,46);H.UI.format='all';
- assert(H.V.foundations().includes('Independent education')&&H.V.foundations().includes('#course-rn')&&H.V.foundations().includes('six focused lessons')&&H.V.foundations().includes('Career area'));
+ assert(H.V.foundations().includes('Independent education')&&H.V.foundations().includes('#course-rn')&&H.V.foundations().includes('nine lessons')&&H.V.foundations().includes('Career area'));
  assert(H.V.schools().includes('Technology and Digital Careers'));assert(H.V.careers().includes('Question 1'));
  const scores=H.cqScores([0,0,0,0,0,0]);assert(H.cqTop(scores).length===3);
  H.S.courseVersion.praxis5358=H.FULL.praxis5358.version; H.S.progress.praxis5358={started:true,completed:[0],startedAt:'2026-12-01T00:00:00Z'}; H.S.completedLessons=['praxis5358:0'];
@@ -48,7 +48,7 @@ const H=ctx.hqTest;
  assert.equal(H.S.progress.management.completed.length,24);assert(H.S.completedLessons.includes('management:23'));
  for(let i=24;i<30;i++){const h=H.V.lesson(management,i);assert(h.includes('Quick check')&&h.includes('Think it through'),i)}
  assert.equal(H.S.progress.rn.completed.length,3);assert(H.S.completedLessons.includes('rn:2'));
- const rn=H.courses.find(c=>c.id==='rn'); assert.equal(rn.lessons.length,6);assert.equal(rn.questions.length,6);
+ const rn=H.courses.find(c=>c.id==='rn'); assert.equal(rn.lessons.length,9);assert.equal(rn.questions.length,9);
  for(const c of H.courses.filter(c=>c.extension?.kind==='applied-mastery')) {
    assert.equal(c.lessons.length,30);
    for(let i=c.extension.previousLessons;i<c.lessons.length;i++){const h=H.V.lesson(c,i);assert(h.includes('Quick check')&&h.includes('Think it through'),c.id+' '+i);}
@@ -58,9 +58,9 @@ const H=ctx.hqTest;
    H.mergeEs(d,o);assert.equal(d.units[0].lessons[0].lang,'es');assert.notEqual(d.units.at(-1).lessons[0].lang,'es');
    assert.equal(d.questions[0].lang,'es');assert.notEqual(d.questions.at(-1).lang,'es');
  }
- const course=H.V.course(rn);assert(course.includes('Registered Nursing')&&course.includes('Career foundation'));
+ const course=H.V.course(rn);assert(course.includes('Registered Nursing')&&course.includes('Introductory class'));
  const lesson=H.V.lesson(rn,0);assert(lesson.includes('Quick check')&&lesson.includes('Clinical reasoning'));
- const set=H.newSession(rn.slug,null,20);assert.equal(set.list.length,6);assert(set.list.every(i=>i.order.length===4));
+ const set=H.newSession(rn.slug,null,20);assert.equal(set.list.length,9);assert(set.list.every(i=>i.order.length>=3));
  const existing=H.courses.find(c=>c.id==='praxis5358');assert(existing.lessons.length>=30);assert(H.V.course(existing).includes('Praxis'));
  assert.equal(JSON.parse(H.backupJSON()).data.courseVersion.praxis5358,H.FULL.praxis5358.version);
  console.log('PASS: compiled views, 88-course load, all catalog IDs, pathways, career quiz, 42-foundation grouping, course types, practice session, exact original storage key.');

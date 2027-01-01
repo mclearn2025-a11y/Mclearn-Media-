@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "technology",
   "division": "original",
-  "title": "Computer Networking Foundations",
+  "title": "Introduction to Computer Networking",
   "tagline": "Understand addressing, name resolution, packet flow and network troubleshooting.",
-  "description": "Understand addressing, name resolution, packet flow and network troubleshooting. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
+  "description": "Understand addressing, name resolution, packet flow and network troubleshooting. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
   "objectives": [
     "Explain address and name and apply the key distinction to a fictional or authorized study example.",
     "Explain local and remote networks and apply the key distinction to a fictional or authorized study example.",
     "Explain safe troubleshooting and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Follow the trip of a web page from a server to your screen.",
+    "Work out about how long a download takes.",
+    "Test a network from the near end to the far end."
   ],
   "refs": [
     [
@@ -26,7 +29,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Address and name",
@@ -574,6 +577,207 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "How a web page finds you",
+          "objective": "Follow the trip of a web page from a server to your screen.",
+          "content": "Your device has an address, called an IP address. The website's computer, called a server, has one too.\n\nPeople remember names, but computers use numbers. DNS works like a contact list. It turns a name into an IP address.\n\nYour request goes to your router, which is the door between your home and the rest of the world. Other routers pass it along.\n\nData travels in small pieces called packets. They may take different roads. Your device puts them back in order.",
+          "example": "Ty can open a site by its number but not by its name. The road works. The contact list does not. That points to DNS.",
+          "apply": "Explain DNS to a friend in one sentence, with no computer words.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "IP address",
+              "d": "A number that tells data where to go."
+            },
+            {
+              "t": "DNS",
+              "d": "The system that turns names into IP addresses."
+            },
+            {
+              "t": "Packet",
+              "d": "A small piece of data sent over a network."
+            }
+          ],
+          "teach": {
+            "talk": "You type a name. Less than a second later, a page shows up. It may have come from another state. How did it find you?"
+          },
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Explain DNS to a friend in one sentence, with no computer words.",
+              "answer": "Sample: \"It is like a phone's contact list: you tap a name, and it finds the number.\""
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does DNS do?",
+              "choices": [
+                "Makes your screen brighter",
+                "Turns a name into an IP address",
+                "Blocks all viruses"
+              ],
+              "answer": 1,
+              "explanation": "People use names. Computers need numbers.",
+              "whyNot": [
+                [
+                  "Makes your screen brighter",
+                  "Screens have nothing to do with DNS."
+                ],
+                [
+                  "Blocks all viruses",
+                  "DNS looks up addresses. Stopping viruses is a different job."
+                ]
+              ],
+              "category": "How a web page finds you"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Network speed math",
+          "objective": "Work out about how long a download takes.",
+          "content": "Internet speed is measured in megabits per second, written Mbps. Files are measured in megabytes, written MB. One byte is 8 bits.\n\nSo divide the speed by 8 to get megabytes per second. 100 Mbps is about 12.5 MB each second.\n\nThen divide the file size by that number to get seconds.\n\nReal life is a little slower. Wi-Fi, other people on the network and a busy website all take a share. Delay, called latency, matters too. It is how long one small message takes, and it is what makes video calls lag.",
+          "example": "A 500 MB file on a 100 Mbps plan: 100 ÷ 8 = 12.5 MB per second. 500 ÷ 12.5 = 40 seconds at best.",
+          "apply": "How long would a 1,000 MB file take at 200 Mbps, at best?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Bit",
+              "d": "The smallest piece of computer data."
+            },
+            {
+              "t": "Byte",
+              "d": "Eight bits."
+            },
+            {
+              "t": "Latency",
+              "d": "The delay before data starts to arrive."
+            }
+          ],
+          "teach": {
+            "talk": "Your plan says 100 megabits. Your file is 500 megabytes. Those words look the same. They are not."
+          },
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "How long would a 1,000 MB file take at 200 Mbps, at best?",
+              "answer": "200 ÷ 8 = 25 MB per second. 1,000 ÷ 25 = 40 seconds."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "A plan is 80 Mbps. About how many megabytes can it move each second?",
+              "choices": [
+                "80",
+                "640",
+                "10"
+              ],
+              "answer": 2,
+              "explanation": "80 ÷ 8 = 10, because a byte is 8 bits.",
+              "whyNot": [
+                [
+                  "80",
+                  "That is megabits, not megabytes."
+                ],
+                [
+                  "640",
+                  "That multiplies by 8. You need to divide."
+                ]
+              ],
+              "category": "Network speed math"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Find the broken link",
+          "objective": "Test a network from the near end to the far end.",
+          "content": "Begin near you. Is Wi-Fi on? Is airplane mode off? Is the cable pushed in?\n\nNext, can other devices get online? If all of them fail, the trouble is the router, the modem or the company. If only yours fails, it is your device.\n\nThen look farther. Does one website fail or all of them? Check the company's outage page on your phone's data.\n\nRestart the modem first and wait for its lights. Then restart the router. Only work on networks you own or have permission to fix.",
+          "example": "Every device in the house is offline. The router's internet light is red. A neighbor is offline too. That points to the company, not the house. The family saves an hour of pressing buttons.",
+          "apply": "Your phone is online, but your laptop is not. What does that tell you?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Router",
+              "d": "The box that connects your devices to the internet."
+            },
+            {
+              "t": "Modem",
+              "d": "The box that connects your home to the internet company."
+            },
+            {
+              "t": "Outage",
+              "d": "When a service is down for many people."
+            }
+          ],
+          "teach": {
+            "talk": "The Wi-Fi sign is on. Nothing loads. Where do you look first? Close to you, then farther away."
+          },
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Your phone is online, but your laptop is not. What does that tell you?",
+              "answer": "The router and the company are working. Look at the laptop's own Wi-Fi settings first."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Every device in the house is offline. Where is the trouble most likely?",
+              "choices": [
+                "The router, the modem or the company",
+                "One laptop's settings",
+                "The website you tried"
+              ],
+              "answer": 0,
+              "explanation": "All the devices share those.",
+              "whyNot": [
+                [
+                  "One laptop's settings",
+                  "One laptop's settings cannot stop the other devices."
+                ],
+                [
+                  "The website you tried",
+                  "One website cannot take every device offline."
+                ]
+              ],
+              "category": "Find the broken link"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -732,22 +936,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "What does DNS do?",
+      "choices": [
+        "Makes your screen brighter",
+        "Turns a name into an IP address",
+        "Blocks all viruses"
+      ],
+      "answer": 1,
+      "explanation": "People use names. Computers need numbers.",
+      "whyNot": [
+        [
+          "Makes your screen brighter",
+          "Screens have nothing to do with DNS."
+        ],
+        [
+          "Blocks all viruses",
+          "DNS looks up addresses. Stopping viruses is a different job."
+        ]
+      ],
+      "category": "How a web page finds you"
+    },
+    {
+      "q": "A plan is 80 Mbps. About how many megabytes can it move each second?",
+      "choices": [
+        "80",
+        "640",
+        "10"
+      ],
+      "answer": 2,
+      "explanation": "80 ÷ 8 = 10, because a byte is 8 bits.",
+      "whyNot": [
+        [
+          "80",
+          "That is megabits, not megabytes."
+        ],
+        [
+          "640",
+          "That multiplies by 8. You need to divide."
+        ]
+      ],
+      "category": "Network speed math"
+    },
+    {
+      "q": "Every device in the house is offline. Where is the trouble most likely?",
+      "choices": [
+        "The router, the modem or the company",
+        "One laptop's settings",
+        "The website you tried"
+      ],
+      "answer": 0,
+      "explanation": "All the devices share those.",
+      "whyNot": [
+        [
+          "One laptop's settings",
+          "One laptop's settings cannot stop the other devices."
+        ],
+        [
+          "The website you tried",
+          "One website cannot take every device offline."
+        ]
+      ],
+      "category": "Find the broken link"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

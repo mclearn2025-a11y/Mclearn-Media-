@@ -32,3 +32,4 @@
 .sv-expanded .sv-set,.sv:fullscreen .sv-set{min-height:calc(100dvh - 190px)}.sv:fullscreen{overflow:auto}.sv:fullscreen .sv-stage,.sv-expanded .sv-stage{width:auto!important;max-width:none!important;max-height:72dvh}
 @media(prefers-reduced-motion:reduce){.sv-set *{animation:none!important}}
 @media(forced-colors:active){.sv-set,.sv-stage,.sv-cap{background:Canvas!important;color:CanvasText!important}}
+.sv-set .sv-cap:focus-visible{outline:3px solid #ffc93c;outline-offset:2px}

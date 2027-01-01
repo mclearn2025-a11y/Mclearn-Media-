@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "health",
   "division": "original",
-  "title": "Medical Office and Health Administration Foundations",
+  "title": "Introduction to Medical Office and Health Administration",
   "tagline": "Develop scheduling, records, workflow and quality vocabulary for healthcare administration.",
-  "description": "Develop scheduling, records, workflow and quality vocabulary for healthcare administration. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "description": "Develop scheduling, records, workflow and quality vocabulary for healthcare administration. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
   "objectives": [
     "Explain scheduling and access and apply the key distinction to a fictional or authorized study example.",
     "Explain records and access rights and apply the key distinction to a fictional or authorized study example.",
     "Explain workflow improvement and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Name the main jobs in a medical office and how they connect.",
+    "Plan appointments so people do not wait too long.",
+    "Protect patient information at the front desk."
   ],
   "refs": [
     [
@@ -22,7 +25,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Scheduling and access",
@@ -546,6 +549,195 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "What keeps a clinic running",
+          "objective": "Name the main jobs in a medical office and how they connect.",
+          "content": "Health administration is everything that lets care happen. The front desk greets people and sets visits. Records keeps charts right and private. Billing gets the clinic paid. The office manager handles staff, supplies and schedules.\n\nIn a hospital there are more: finance, quality, safety, people and buildings.\n\nOne weak link hurts the rest. A wrong phone number at the desk means a missed call about a test result.\n\nThe best people here think about both: the numbers and the person in the chair.",
+          "example": "Patients keep missing visits. The manager looks and finds that reminder calls go out at 10 a.m., when people are at work. She changes them to evening texts. Missed visits drop from 20 a week to 11.",
+          "apply": "Trace one wrong digit in a phone number. What could go wrong later?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Administration",
+              "d": "The work of running a place."
+            },
+            {
+              "t": "No-show",
+              "d": "A person who misses a visit without calling."
+            },
+            {
+              "t": "Workflow",
+              "d": "The steps a job goes through."
+            }
+          ],
+          "teach": {
+            "talk": "The doctor is brilliant. But the phone rings 20 times, the chart is missing and the bill is wrong. Will you go back?"
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Trace one wrong digit in a phone number. What could go wrong later?",
+              "answer": "Reminders fail, the visit is missed, a test result cannot be given, and the bill goes unpaid."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why does a small front-desk mistake matter?",
+              "choices": [
+                "It does not",
+                "Only the desk uses it",
+                "Every later step uses that fact"
+              ],
+              "answer": 2,
+              "explanation": "Errors travel down the line.",
+              "whyNot": [
+                [
+                  "It does not",
+                  "It can cause missed care and unpaid bills."
+                ],
+                [
+                  "Only the desk uses it",
+                  "Records, billing and nurses use it too."
+                ]
+              ],
+              "category": "What keeps a clinic running"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Build a schedule that works",
+          "objective": "Plan appointments so people do not wait too long.",
+          "content": "Begin with the time. How many minutes does each kind of visit really take? Measure it. Do not guess.\n\nCount how many minutes the provider has. Leave some open spots each day for sick people who call that morning.\n\nPut long visits where a delay hurts least. Do not book everyone at 9:00.\n\nIf you fall behind, tell people. \"We are 20 minutes late. Would you like to wait or come back?\" Honesty is worth more than a magazine.",
+          "example": "A doctor has 4 hours, or 240 minutes, in the morning. New visits take 40 minutes, and follow-ups take 20. Two new visits use 80. That leaves 160 minutes, which is 8 follow-ups. Keep 2 of those open for sick calls, and book 6.",
+          "apply": "A nurse has 180 minutes. Each visit takes 15. How many visits fit if you keep 30 minutes open?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Slot",
+              "d": "A block of time for one visit."
+            },
+            {
+              "t": "Same-day visit",
+              "d": "A visit for someone who calls that day."
+            },
+            {
+              "t": "Capacity",
+              "d": "How much you can handle."
+            }
+          ],
+          "teach": {
+            "talk": "It is 10:30. Your visit was at 9:45. Everybody in the room is angry. This was decided last week, on the schedule."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "A nurse has 180 minutes. Each visit takes 15. How many visits fit if you keep 30 minutes open?",
+              "answer": "180 − 30 = 150. 150 ÷ 15 = 10 visits."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why leave a few spots open each day?",
+              "choices": [
+                "For people who get sick that day",
+                "So staff can go home",
+                "The computer needs rest"
+              ],
+              "answer": 0,
+              "explanation": "Without them, the whole day runs late.",
+              "whyNot": [
+                [
+                  "So staff can go home",
+                  "They are for patients."
+                ],
+                [
+                  "The computer needs rest",
+                  "It does not."
+                ]
+              ],
+              "category": "Build a schedule that works"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Private means private",
+          "objective": "Protect patient information at the front desk.",
+          "content": "Health facts belong to the patient. In the United States, a law called HIPAA protects them.\n\nAt the desk, use a low voice. Turn your screen away. Do not leave charts out. Lock your computer when you stand up.\n\nLook only at records you need for your work. Looking up a neighbor can cost you your job.\n\nBefore you tell someone on the phone anything, check who they are and whether they are allowed to know. Even a husband or a parent of an adult child may not be.\n\nIf you make a mistake, report it right away.",
+          "example": "A man calls: \"I'm her husband. What did the doctor say?\" The worker says, \"I can't talk about any patient without their okay. I can take your number and let her know you called.\" She did not even say whether his wife is a patient.",
+          "apply": "Rewrite this so it is private: \"Mr. Cole, are you here about your HIV test?\"\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "HIPAA",
+              "d": "The U.S. law that protects health information."
+            },
+            {
+              "t": "Need to know",
+              "d": "Looking only at what your job requires."
+            },
+            {
+              "t": "Breach",
+              "d": "When private facts get to the wrong person."
+            }
+          ],
+          "teach": {
+            "talk": "\"Mrs. Diaz, your pregnancy test is ready!\" Twelve people heard that. One of them was her boss."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Rewrite this so it is private: \"Mr. Cole, are you here about your HIV test?\"",
+              "answer": "\"Mr. Cole? Please come with me.\" Talk about it in a closed room."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "A coworker asks you to look up her cousin's record. What should you do?",
+              "choices": [
+                "Print it for her",
+                "Say no",
+                "Look, but do not tell anyone"
+              ],
+              "answer": 1,
+              "explanation": "She has no work reason to see it.",
+              "whyNot": [
+                [
+                  "Print it for her",
+                  "That makes the breach worse."
+                ],
+                [
+                  "Look, but do not tell anyone",
+                  "Looking is already wrong."
+                ]
+              ],
+              "category": "Private means private"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -704,22 +896,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "Why does a small front-desk mistake matter?",
+      "choices": [
+        "It does not",
+        "Only the desk uses it",
+        "Every later step uses that fact"
+      ],
+      "answer": 2,
+      "explanation": "Errors travel down the line.",
+      "whyNot": [
+        [
+          "It does not",
+          "It can cause missed care and unpaid bills."
+        ],
+        [
+          "Only the desk uses it",
+          "Records, billing and nurses use it too."
+        ]
+      ],
+      "category": "What keeps a clinic running"
+    },
+    {
+      "q": "Why leave a few spots open each day?",
+      "choices": [
+        "For people who get sick that day",
+        "So staff can go home",
+        "The computer needs rest"
+      ],
+      "answer": 0,
+      "explanation": "Without them, the whole day runs late.",
+      "whyNot": [
+        [
+          "So staff can go home",
+          "They are for patients."
+        ],
+        [
+          "The computer needs rest",
+          "It does not."
+        ]
+      ],
+      "category": "Build a schedule that works"
+    },
+    {
+      "q": "A coworker asks you to look up her cousin's record. What should you do?",
+      "choices": [
+        "Print it for her",
+        "Say no",
+        "Look, but do not tell anyone"
+      ],
+      "answer": 1,
+      "explanation": "She has no work reason to see it.",
+      "whyNot": [
+        [
+          "Print it for her",
+          "That makes the breach worse."
+        ],
+        [
+          "Look, but do not tell anyone",
+          "Looking is already wrong."
+        ]
+      ],
+      "category": "Private means private"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

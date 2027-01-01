@@ -24,7 +24,7 @@ def load(here, learn):
             out[cur].append([talk, T])
     for k, v in out.items():
         d = json.load(open(os.path.join(learn, 'courses', k + '.json'), encoding='utf-8'))
-        L = [l for u in d['units'] for l in u['lessons']]
+        L = [l for u in d['units'] for l in u['lessons'] if not l.get('intro')]
         assert len(L) == len(v), '%s has %d lessons but %d openers' % (k, len(L), len(v))
         assert not any(l.get('terms') or l.get('teach') for l in L), k + ' already has its own openers or key words'
     for f in sorted(glob.glob(os.path.join(here, 'plain-*.txt'))):
@@ -43,7 +43,7 @@ def load(here, learn):
     for f in sorted(glob.glob(os.path.join(here, 'qa-*.txt'))):
         for k, v in load_qa(f).items():
             d = json.load(open(os.path.join(learn, 'courses', k + '.json'), encoding='utf-8'))
-            L = [l for u in d['units'] for l in u['lessons']]; assert len(v) == len(L) == len(d['questions']) == len(out[k]), k
+            L = [l for u in d['units'] for l in u['lessons'] if not l.get('intro')]; assert len(v) == len(L) == len(out[k]) and len(d['questions']) == 9, k
             for i, (x, l, q) in enumerate(zip(v, L, d['questions'])):
                 at = '%s lesson %d' % (k, i); assert len(l['quiz']) == 1 and len(l['practice']) == 1 and l['quiz'][0]['q'] == q['q'], at
                 assert [j for j, c in enumerate(x['c']) if c[0]] == [q['answer']] == [l['quiz'][0]['answer']] and len(x['c']) == len(q['choices']), 'right answer moved: ' + at

@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "health",
   "division": "original",
-  "title": "Biomedical Equipment Technology Foundations",
+  "title": "Introduction to Biomedical Equipment Technology",
   "tagline": "Explore medical equipment maintenance concepts, service records and safe escalation without servicing live equipment.",
-  "description": "Explore medical equipment maintenance concepts, service records and safe escalation without servicing live equipment. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "description": "Explore medical equipment maintenance concepts, service records and safe escalation without servicing live equipment. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
   "objectives": [
     "Explain asset lifecycle and apply the key distinction to a fictional or authorized study example.",
     "Explain fault records and apply the key distinction to a fictional or authorized study example.",
     "Explain career development and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Name common medical machines and how risky it is if each one fails.",
+    "Check whether a machine is within its limits.",
+    "Describe the steps of a repair from the call to the record."
   ],
   "refs": [
     [
@@ -22,7 +25,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Asset lifecycle",
@@ -546,6 +549,195 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "The machines behind the care",
+          "objective": "Name common medical machines and how risky it is if each one fails.",
+          "content": "Biomedical equipment technicians keep medical machines safe and working. They test new ones, do regular checks, find problems and teach staff.\n\nThink about what happens if a machine fails. Life support: ventilators, defibrillators. Someone could die. Watching: heart monitors. A problem could be missed. Treatment: pumps. The wrong amount could be given. Comfort: beds, lamps. It is a bother, but usually not a danger.\n\nThe more a failure could hurt, the more often it is checked and the sooner it is fixed.",
+          "example": "Three tickets come in: a ventilator alarm, a bed that squeaks and a broken clock. The ventilator is pulled, and a spare goes in within minutes. The bed is next. The clock can wait.",
+          "apply": "Sort from most to least risk: a hospital bed, a ventilator, a heart monitor.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Ventilator",
+              "d": "A machine that helps a person breathe."
+            },
+            {
+              "t": "Defibrillator",
+              "d": "A machine that gives the heart a shock."
+            },
+            {
+              "t": "Infusion pump",
+              "d": "A machine that gives fluid or medicine at a set speed."
+            }
+          ],
+          "teach": {
+            "talk": "A heart monitor goes dark. A bed will not go up. A TV is broken. You have one pair of hands. What do you fix first?"
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Sort from most to least risk: a hospital bed, a ventilator, a heart monitor.",
+              "answer": "Ventilator, heart monitor, bed."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which machine should be fixed first?",
+              "choices": [
+                "A ventilator",
+                "A wall clock",
+                "A waiting room TV"
+              ],
+              "answer": 0,
+              "explanation": "A person may not be able to breathe without it.",
+              "whyNot": [
+                [
+                  "A wall clock",
+                  "It is not a danger to a patient."
+                ],
+                [
+                  "A waiting room TV",
+                  "It is about comfort."
+                ]
+              ],
+              "category": "The machines behind the care"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Is it giving the right number?",
+          "objective": "Check whether a machine is within its limits.",
+          "content": "Technicians test a machine against a trusted tool. They compare what the machine says with what it really did.\n\nFind the error: take the difference, divide by the true or set number and multiply by 100. That gives a percent.\n\nThe maker sets a limit. If the error is inside it, pass. If not, take the machine out of use, put a tag on it and fix it.\n\nSetting a machine back to the right number is called calibration. Write down the before, the after, the date and the tool you used.",
+          "example": "A pump is set for 100 mL an hour. In one hour it gives 96. The difference is 4. 4 ÷ 100 = 4%. The maker allows 5%, so it passes. If it gave 92, the error would be 8%, and it would fail.",
+          "apply": "A pump is set for 50 mL and gives 53. The limit is 5%. Does it pass?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Calibration",
+              "d": "Setting a machine so it gives the right number."
+            },
+            {
+              "t": "Tolerance",
+              "d": "How far off it may be and still pass."
+            },
+            {
+              "t": "Out of service",
+              "d": "Not to be used until fixed."
+            }
+          ],
+          "teach": {
+            "talk": "The pump says it gave 100. Did it? There is only one way to know. Measure."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "A pump is set for 50 mL and gives 53. The limit is 5%. Does it pass?",
+              "answer": "The difference is 3. 3 ÷ 50 = 6%. That is over 5%, so it fails."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "A scale is tested with a 200-pound weight and reads 202. What is the error?",
+              "choices": [
+                "202%",
+                "1%",
+                "2%"
+              ],
+              "answer": 1,
+              "explanation": "2 ÷ 200 = 0.01, or 1%.",
+              "whyNot": [
+                [
+                  "202%",
+                  "That is the reading, not the error."
+                ],
+                [
+                  "2%",
+                  "The difference is 2 pounds, not 2 percent."
+                ]
+              ],
+              "category": "Is it giving the right number?"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "A call from the floor",
+          "objective": "Describe the steps of a repair from the call to the record.",
+          "content": "First, make sure the patient is safe and a spare is in place. Then ask: What did it do? What did the screen say? What was it being used for? Save the error code.\n\nIf someone was hurt, do not change or clean anything. Keep the machine as it is and tell your boss. There are legal steps.\n\nFind the cause. Is it the machine, the battery, a cable or how it was used? Many calls are a loose plug or a dead battery.\n\nFix it, run the safety test and write it up. Look back: is this the third time? Then the real problem is somewhere else.",
+          "example": "The same monitor fails three times in a month. Each time, a new battery \"fixed\" it. The records show the charger was never checked. It was dead. One charger ended all the calls.",
+          "apply": "Write three questions to ask when a nurse says, \"The pump stopped.\"\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Error code",
+              "d": "A number or word that says what went wrong."
+            },
+            {
+              "t": "Work order",
+              "d": "A record of one repair."
+            },
+            {
+              "t": "Preventive maintenance",
+              "d": "Checks done on a schedule before anything breaks."
+            }
+          ],
+          "teach": {
+            "talk": "\"It's broken.\" \"What did it do?\" \"It just beeped.\" Your job starts with better questions."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write three questions to ask when a nurse says, \"The pump stopped.\"",
+              "answer": "Is the patient okay, and do you have another pump? What did the screen say? Was it plugged in or on battery?"
+            }
+          ],
+          "quiz": [
+            {
+              "q": "A machine may have hurt a patient. What should the technician do?",
+              "choices": [
+                "Fix it fast and put it back",
+                "Throw it out",
+                "Keep it as it is and report it"
+              ],
+              "answer": 2,
+              "explanation": "People need to find out what really happened.",
+              "whyNot": [
+                [
+                  "Fix it fast and put it back",
+                  "That could erase the cause and hurt someone else."
+                ],
+                [
+                  "Throw it out",
+                  "The proof would be gone."
+                ]
+              ],
+              "category": "A call from the floor"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -704,22 +896,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "Which machine should be fixed first?",
+      "choices": [
+        "A ventilator",
+        "A wall clock",
+        "A waiting room TV"
+      ],
+      "answer": 0,
+      "explanation": "A person may not be able to breathe without it.",
+      "whyNot": [
+        [
+          "A wall clock",
+          "It is not a danger to a patient."
+        ],
+        [
+          "A waiting room TV",
+          "It is about comfort."
+        ]
+      ],
+      "category": "The machines behind the care"
+    },
+    {
+      "q": "A scale is tested with a 200-pound weight and reads 202. What is the error?",
+      "choices": [
+        "202%",
+        "1%",
+        "2%"
+      ],
+      "answer": 1,
+      "explanation": "2 ÷ 200 = 0.01, or 1%.",
+      "whyNot": [
+        [
+          "202%",
+          "That is the reading, not the error."
+        ],
+        [
+          "2%",
+          "The difference is 2 pounds, not 2 percent."
+        ]
+      ],
+      "category": "Is it giving the right number?"
+    },
+    {
+      "q": "A machine may have hurt a patient. What should the technician do?",
+      "choices": [
+        "Fix it fast and put it back",
+        "Throw it out",
+        "Keep it as it is and report it"
+      ],
+      "answer": 2,
+      "explanation": "People need to find out what really happened.",
+      "whyNot": [
+        [
+          "Fix it fast and put it back",
+          "That could erase the cause and hurt someone else."
+        ],
+        [
+          "Throw it out",
+          "The proof would be gone."
+        ]
+      ],
+      "category": "A call from the floor"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

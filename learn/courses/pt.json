@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "health",
   "division": "original",
-  "title": "Physical Therapy and PTA Foundations",
+  "title": "Introduction to Physical Therapy and PTA Careers",
   "tagline": "Understand rehabilitation roles, function, measurement and education pathways; no exercise prescription.",
-  "description": "Understand rehabilitation roles, function, measurement and education pathways; no exercise prescription. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "description": "Understand rehabilitation roles, function, measurement and education pathways; no exercise prescription. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
   "objectives": [
     "Explain movement and function and apply the key distinction to a fictional or authorized study example.",
     "Explain measurement and progress and apply the key distinction to a fictional or authorized study example.",
     "Explain training route and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Explain how muscles and joints work together.",
+    "Use numbers to show whether a patient is getting better.",
+    "Compare the two jobs and the school each one takes."
   ],
   "refs": [
     [
@@ -26,7 +29,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Movement and function",
@@ -574,6 +577,207 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "Muscles, joints and moving",
+          "objective": "Explain how muscles and joints work together.",
+          "content": "A joint is where two bones meet. Ligaments tie bone to bone. Tendons tie muscle to bone.\n\nMuscles can only pull. They cannot push. So they work in pairs. To bend your elbow, the biceps in front pulls while the triceps in back relaxes. To straighten it, they trade jobs.\n\nAfter an injury, people move less. Muscles get weak, and joints get stiff. That makes moving harder, so people move even less.\n\nPhysical therapy helps break that circle.",
+          "example": "Mr. Yu hurt his knee and sat for six weeks. The knee healed, but his thigh is weak. Now stairs are hard. The problem is not the old injury. It is the weeks of sitting.",
+          "apply": "Straighten your arm. Which muscle pulls, the front or the back of the upper arm?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Joint",
+              "d": "Where two bones meet."
+            },
+            {
+              "t": "Tendon",
+              "d": "It ties muscle to bone."
+            },
+            {
+              "t": "Ligament",
+              "d": "It ties bone to bone."
+            }
+          ],
+          "teach": {
+            "talk": "Bend your elbow. One muscle pulled. Another one let go. You cannot move without both."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Physical therapists",
+              "https://www.bls.gov/ooh/healthcare/physical-therapists.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Straighten your arm. Which muscle pulls, the front or the back of the upper arm?",
+              "answer": "The back one, the triceps."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why do muscles work in pairs?",
+              "choices": [
+                "They can only pull, not push",
+                "Each one needs a partner for company",
+                "One of the two is always asleep"
+              ],
+              "answer": 0,
+              "explanation": "One bends, and the other straightens.",
+              "whyNot": [
+                [
+                  "Each one needs a partner for company",
+                  "It is about how they work."
+                ],
+                [
+                  "One of the two is always asleep",
+                  "They take turns pulling."
+                ]
+              ],
+              "category": "Muscles, joints and moving"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Measure it",
+          "objective": "Use numbers to show whether a patient is getting better.",
+          "content": "Therapists measure things. How far can the knee bend, in degrees? How far can she walk in six minutes? How long to stand up and sit down five times?\n\nMeasure the same way each time, or the numbers cannot be compared.\n\nGood goals are about life. \"Bend the knee 110 degrees\" is a number. \"Climb the 12 stairs to her own bedroom\" is a reason. Use both.\n\nIf the numbers stop moving, the therapist changes the plan.",
+          "example": "A knee bent 70 degrees in week 1, 85 in week 2 and 95 in week 3. That is 25 degrees better in two weeks. Sitting in a chair takes about 90, so now she can sit at the table.",
+          "apply": "A man walked 600 feet in six minutes last month and 780 today. How much farther is that?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Range of motion",
+              "d": "How far a joint can move."
+            },
+            {
+              "t": "Degrees",
+              "d": "Units for measuring an angle."
+            },
+            {
+              "t": "Goal",
+              "d": "What the person wants to be able to do."
+            }
+          ],
+          "teach": {
+            "talk": "\"I think he's doing better.\" How much better? At what? Let's find out."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Physical therapists",
+              "https://www.bls.gov/ooh/healthcare/physical-therapists.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "A man walked 600 feet in six minutes last month and 780 today. How much farther is that?",
+              "answer": "780 − 600 = 180 feet farther."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which goal is best for a patient?",
+              "choices": [
+                "Be stronger than the physical therapist",
+                "Walk to the mailbox and back alone by June 1",
+                "Get better and feel like himself again"
+              ],
+              "answer": 1,
+              "explanation": "It is clear, matters to them and has a date.",
+              "whyNot": [
+                [
+                  "Be stronger than the physical therapist",
+                  "It is not about the patient's life."
+                ],
+                [
+                  "Get better and feel like himself again",
+                  "No one can tell when that is done."
+                ]
+              ],
+              "category": "Measure it"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "PT or PTA?",
+          "objective": "Compare the two jobs and the school each one takes.",
+          "content": "A physical therapist, or PT, checks the patient, finds the problem and makes the plan. New PTs in the United States earn a doctorate. That is about three years after college.\n\nA physical therapist assistant, or PTA, carries out parts of that plan with the patient, watches how it goes and reports back. It takes a two-year degree from an accredited program.\n\nBoth need to pass a national test and get a license or certificate from their state.\n\nAides help set up and clean. They learn on the job.",
+          "example": "During a visit, a patient says his leg went numb last night. That is new. The PTA stops and tells the PT, who checks him again. The PTA does not change the plan alone.",
+          "apply": "Who does each? Makes the plan. Helps the patient practice stairs under the plan. Cleans the tables.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "PT",
+              "d": "Physical therapist. Checks the patient and makes the plan."
+            },
+            {
+              "t": "PTA",
+              "d": "Physical therapist assistant. Carries out parts of the plan."
+            },
+            {
+              "t": "Doctorate",
+              "d": "The highest level of college degree."
+            }
+          ],
+          "teach": {
+            "talk": "Same clinic. Same patient. One has a doctorate, and one has a two-year degree. What does each do?"
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ],
+            [
+              "BLS — Physical therapists",
+              "https://www.bls.gov/ooh/healthcare/physical-therapists.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Who does each? Makes the plan. Helps the patient practice stairs under the plan. Cleans the tables.",
+              "answer": "PT. PTA. Aide."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "A patient tells the PTA about a new problem. What should the PTA do?",
+              "choices": [
+                "Write a new plan alone",
+                "Say that it will pass",
+                "Stop and tell the PT"
+              ],
+              "answer": 2,
+              "explanation": "The PT checks new problems.",
+              "whyNot": [
+                [
+                  "Write a new plan alone",
+                  "Planning is the PT's job."
+                ],
+                [
+                  "Say that it will pass",
+                  "New numbness can be serious."
+                ]
+              ],
+              "category": "PT or PTA?"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -732,22 +936,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "Why do muscles work in pairs?",
+      "choices": [
+        "They can only pull, not push",
+        "Each one needs a partner for company",
+        "One of the two is always asleep"
+      ],
+      "answer": 0,
+      "explanation": "One bends, and the other straightens.",
+      "whyNot": [
+        [
+          "Each one needs a partner for company",
+          "It is about how they work."
+        ],
+        [
+          "One of the two is always asleep",
+          "They take turns pulling."
+        ]
+      ],
+      "category": "Muscles, joints and moving"
+    },
+    {
+      "q": "Which goal is best for a patient?",
+      "choices": [
+        "Be stronger than the physical therapist",
+        "Walk to the mailbox and back alone by June 1",
+        "Get better and feel like himself again"
+      ],
+      "answer": 1,
+      "explanation": "It is clear, matters to them and has a date.",
+      "whyNot": [
+        [
+          "Be stronger than the physical therapist",
+          "It is not about the patient's life."
+        ],
+        [
+          "Get better and feel like himself again",
+          "No one can tell when that is done."
+        ]
+      ],
+      "category": "Measure it"
+    },
+    {
+      "q": "A patient tells the PTA about a new problem. What should the PTA do?",
+      "choices": [
+        "Write a new plan alone",
+        "Say that it will pass",
+        "Stop and tell the PT"
+      ],
+      "answer": 2,
+      "explanation": "The PT checks new problems.",
+      "whyNot": [
+        [
+          "Write a new plan alone",
+          "Planning is the PT's job."
+        ],
+        [
+          "Say that it will pass",
+          "New numbness can be serious."
+        ]
+      ],
+      "category": "PT or PTA?"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

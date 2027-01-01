@@ -14,11 +14,11 @@ const COURSES = path.join(__dirname, '../../../learn/courses');
   const p = await ctx.newPage();
   p.on('pageerror', e => fail('pageerror: ' + e.message)); p.on('console', m => { if (m.type() === 'error' && !/404|\/api\//.test(m.text())) fail('console: ' + m.text()); });
   // every course with a teaching layer: check one lesson
-  const taught = fs.readdirSync(COURSES).filter(f => /^[a-z0-9_]+\.json$/.test(f)).map(f => JSON.parse(fs.readFileSync(path.join(COURSES, f)))).filter(c => c.units && c.units.some(u => u.lessons.some(l => l.teach)));
+  const taught = fs.readdirSync(COURSES).filter(f => /^[a-z0-9_]+\.json$/.test(f)).map(f => JSON.parse(fs.readFileSync(path.join(COURSES, f)))).filter(c => c.units && c.units.some(u => u.lessons.some(l => l.teach && l.teach.decide)));
   console.log('courses with a teaching layer:', taught.map(c => c.id).join(', '));
   if (!taught.length) fail('no course has a teaching layer');
   for (const c of taught) {
-    const L = c.units.flatMap(u => u.lessons), i = L.findIndex(l => l.teach), slug = c.id.replace(/_/g, '-'), d = L[i].teach;
+    const L = c.units.flatMap(u => u.lessons), i = L.findIndex(l => l.teach && l.teach.decide), slug = c.id.replace(/_/g, '-'), d = L[i].teach;
     await p.goto(`http://127.0.0.1:8765/index.html#lesson-${slug}-${i}`); await p.waitForTimeout(900);
     // Virtual Classroom: show the whole lesson on one page (saved), so every teaching section is on screen
     if (await p.$('[data-act=vcAll]') && await p.$('.vc-pane[hidden]')) { await p.click('[data-act=vcAll]'); await p.waitForTimeout(400); }

@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "health",
   "division": "original",
-  "title": "Registered Nursing (RN) Foundations",
+  "title": "Introduction to Registered Nursing (RN)",
   "tagline": "Study the RN role, clinical reasoning vocabulary and professional teamwork before or alongside approved nursing education.",
-  "description": "Study the RN role, clinical reasoning vocabulary and professional teamwork before or alongside approved nursing education. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "description": "Study the RN role, clinical reasoning vocabulary and professional teamwork before or alongside approved nursing education. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
   "objectives": [
     "Explain the reasoning cycle and apply the key distinction to a fictional or authorized study example.",
     "Explain continuity across teams and apply the key distinction to a fictional or authorized study example.",
     "Explain licensure and continuing learning and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Name the five steps of the nursing process.",
+    "Use a simple rule to choose which patient to see first.",
+    "Describe the main parts of a hospital nurse's shift."
   ],
   "refs": [
     [
@@ -30,7 +33,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "The reasoning cycle",
@@ -602,6 +605,219 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "How nurses think: five steps",
+          "objective": "Name the five steps of the nursing process.",
+          "content": "Nurses use five steps. Assess: gather facts by looking, listening, asking and measuring. Diagnose: name the patient's needs. This is a nursing diagnosis, not a doctor's.\n\nPlan: set a goal with the patient. Act: carry out the care. Evaluate: see if it worked.\n\nThen it starts again. It is a circle, not a line, because people change.\n\nThe step people skip is the last one. If you help someone with pain, go back and ask.",
+          "example": "Mrs. Reed is unsteady when she stands. Assess: she holds the wall. Need: she could fall. Plan: no falls this shift. Act: call light in reach, non-slip socks, help to the bathroom. Evaluate: no falls, and she used the light twice.",
+          "apply": "A patient says he cannot sleep because of noise. Write one line for plan, act and evaluate.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Assess",
+              "d": "Gather facts about a patient."
+            },
+            {
+              "t": "Evaluate",
+              "d": "Check whether the plan worked."
+            },
+            {
+              "t": "Nursing diagnosis",
+              "d": "A nurse's name for a patient's need."
+            }
+          ],
+          "teach": {
+            "talk": "Two nurses walk into the same room. One sees a man in a bed. The other sees he is breathing faster than an hour ago. That second nurse is using a process."
+          },
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "A patient says he cannot sleep because of noise. Write one line for plan, act and evaluate.",
+              "answer": "Plan: he sleeps five hours tonight. Act: close the door and dim the lights. Evaluate: ask him in the morning how long he slept."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which step asks, \"Did it work?\"",
+              "choices": [
+                "Assess",
+                "Plan",
+                "Evaluate"
+              ],
+              "answer": 2,
+              "explanation": "It compares the result to the goal.",
+              "whyNot": [
+                [
+                  "Assess",
+                  "That gathers facts at the start."
+                ],
+                [
+                  "Plan",
+                  "That sets the goal."
+                ]
+              ],
+              "category": "How nurses think: five steps"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Who needs you first?",
+          "objective": "Use a simple rule to choose which patient to see first.",
+          "content": "Nurses think about what keeps a person alive: an open airway, breathing, then circulation, which means blood flow. Trouble there comes before everything else.\n\nNext, compare new to old, and changing to steady. A new, sudden problem usually comes before one the person has had for years.\n\nThen think about safety, such as a person about to climb out of bed. Comfort matters too, but it can wait a few minutes.\n\nAsk for help. Other people on your team can answer a light.",
+          "example": "Lights: Room 1 wants water. Room 2 suddenly cannot catch her breath. Room 3 asks when the doctor will come. Room 4 has had a sore knee for ten years. Room 2 is first, and it is not close.",
+          "apply": "Put these in order: a man wants an extra blanket; a man with new chest pain; a woman asks for her glasses, and she often tries to get up alone.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Airway",
+              "d": "The path air takes to the lungs."
+            },
+            {
+              "t": "Circulation",
+              "d": "Blood moving through the body."
+            },
+            {
+              "t": "Priority",
+              "d": "What must come first."
+            }
+          ],
+          "teach": {
+            "talk": "Four call lights are on. You have two feet. Who is first?"
+          },
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Put these in order: a man wants an extra blanket; a man with new chest pain; a woman asks for her glasses, and she often tries to get up alone.",
+              "answer": "New chest pain first. Then the woman, because she could fall. Then the blanket."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Who should be seen first?",
+              "choices": [
+                "The patient who suddenly cannot breathe well",
+                "The patient who pressed the call light first",
+                "The patient who sounds the most angry"
+              ],
+              "answer": 0,
+              "explanation": "Breathing comes before the rest.",
+              "whyNot": [
+                [
+                  "The patient who pressed the call light first",
+                  "The order of calls is not the order of danger."
+                ],
+                [
+                  "The patient who sounds the most angry",
+                  "Listen to them soon, but breathing comes first."
+                ]
+              ],
+              "category": "Who needs you first?"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "A day on the floor",
+          "objective": "Describe the main parts of a hospital nurse's shift.",
+          "content": "It begins with handoff. The night nurse tells you about each patient, often at the bedside. You look at each person early, before the rush.\n\nThen come rounds with the doctors, medicines on a schedule, teaching, phone calls, family questions and a lot of charting. Plans change. A new patient comes. Another goes home.\n\nGood nurses write things down as they go, ask for help early and take their break. Tired people make mistakes.\n\nAt the end, you hand off to the next nurse. The circle closes.",
+          "example": "Jo has five patients. She makes a small grid: names across the top, hours down the side. Each task gets a box. When a new patient comes at 11, she can see right away which tasks can move.",
+          "apply": "Name three facts you would want in a handoff.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Handoff",
+              "d": "Giving your patients' facts to the next nurse."
+            },
+            {
+              "t": "Rounds",
+              "d": "When the team visits patients together."
+            },
+            {
+              "t": "Charting",
+              "d": "Writing down care in the record."
+            }
+          ],
+          "teach": {
+            "talk": "It is 6:45 a.m. The night nurse is tired and full of facts you need. The next 15 minutes shape your whole day."
+          },
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Name three facts you would want in a handoff.",
+              "answer": "Why the person is here, what changed this shift, and what must be done next."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why look at every patient early in the shift?",
+              "choices": [
+                "Because charting is not needed after that",
+                "To know how each one is before things get busy",
+                "To finish the work sooner and go home early"
+              ],
+              "answer": 1,
+              "explanation": "It gives you a starting point to compare with later.",
+              "whyNot": [
+                [
+                  "Because charting is not needed after that",
+                  "Charting is always needed."
+                ],
+                [
+                  "To finish the work sooner and go home early",
+                  "The shift ends at a set time."
+                ]
+              ],
+              "category": "A day on the floor"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -760,22 +976,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "Which step asks, \"Did it work?\"",
+      "choices": [
+        "Assess",
+        "Plan",
+        "Evaluate"
+      ],
+      "answer": 2,
+      "explanation": "It compares the result to the goal.",
+      "whyNot": [
+        [
+          "Assess",
+          "That gathers facts at the start."
+        ],
+        [
+          "Plan",
+          "That sets the goal."
+        ]
+      ],
+      "category": "How nurses think: five steps"
+    },
+    {
+      "q": "Who should be seen first?",
+      "choices": [
+        "The patient who suddenly cannot breathe well",
+        "The patient who pressed the call light first",
+        "The patient who sounds the most angry"
+      ],
+      "answer": 0,
+      "explanation": "Breathing comes before the rest.",
+      "whyNot": [
+        [
+          "The patient who pressed the call light first",
+          "The order of calls is not the order of danger."
+        ],
+        [
+          "The patient who sounds the most angry",
+          "Listen to them soon, but breathing comes first."
+        ]
+      ],
+      "category": "Who needs you first?"
+    },
+    {
+      "q": "Why look at every patient early in the shift?",
+      "choices": [
+        "Because charting is not needed after that",
+        "To know how each one is before things get busy",
+        "To finish the work sooner and go home early"
+      ],
+      "answer": 1,
+      "explanation": "It gives you a starting point to compare with later.",
+      "whyNot": [
+        [
+          "Because charting is not needed after that",
+          "Charting is always needed."
+        ],
+        [
+          "To finish the work sooner and go home early",
+          "The shift ends at a set time."
+        ]
+      ],
+      "category": "A day on the floor"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

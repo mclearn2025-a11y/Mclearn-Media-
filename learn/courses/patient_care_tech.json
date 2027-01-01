@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "health",
   "division": "original",
-  "title": "Patient Care Technician Foundations",
+  "title": "Introduction to Patient Care Technician Work",
   "tagline": "Explore patient-care support, reporting and teamwork beyond the CNA starting point.",
-  "description": "Explore patient-care support, reporting and teamwork beyond the CNA starting point. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "description": "Explore patient-care support, reporting and teamwork beyond the CNA starting point. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
   "objectives": [
     "Explain team assignments and apply the key distinction to a fictional or authorized study example.",
     "Explain observation and handoff and apply the key distinction to a fictional or authorized study example.",
     "Explain training evidence and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Describe what a patient care technician does and who they report to.",
+    "Write what you observe without adding a guess.",
+    "Explain why lifts and teamwork are used to move people."
   ],
   "refs": [
     [
@@ -22,7 +25,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Team assignments",
@@ -546,6 +549,195 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "The extra hands and eyes",
+          "objective": "Describe what a patient care technician does and who they report to.",
+          "content": "Patient care technicians, or PCTs, work mostly in hospitals. They help people wash, eat, walk and use the bathroom. They measure vital signs and keep rooms safe.\n\nSome have training for other tasks, such as drawing blood or placing heart-monitor stickers. What is allowed depends on the state and the hospital.\n\nThey work under a nurse. They do not decide on treatment. But what they notice, and how fast they say it, can save a life.\n\nMany PCTs are nursing students learning the work.",
+          "example": "A PCT brings lunch. Mr. Bell ate all his breakfast but now cannot hold his fork in his left hand. She does not finish passing out trays. She calls for the nurse at once. Sudden weakness on one side can be a stroke.",
+          "apply": "List three changes you might notice while helping someone eat.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "PCT",
+              "d": "Patient care technician."
+            },
+            {
+              "t": "Delegate",
+              "d": "When a nurse gives you a task you are trained to do."
+            },
+            {
+              "t": "Monitor",
+              "d": "To watch for changes."
+            }
+          ],
+          "teach": {
+            "talk": "A nurse may have five patients. A technician may see each of them every hour. Guess who notices a change first."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "List three changes you might notice while helping someone eat.",
+              "answer": "Trouble swallowing, not being hungry, confusion, one weak hand, or a change in how they talk."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "A patient suddenly cannot use one hand. What should a PCT do?",
+              "choices": [
+                "Call the nurse right away",
+                "Write it down and tell the next shift",
+                "Tell him to rest it"
+              ],
+              "answer": 0,
+              "explanation": "A sudden change can be an emergency.",
+              "whyNot": [
+                [
+                  "Write it down and tell the next shift",
+                  "Waiting could cause lasting harm."
+                ],
+                [
+                  "Tell him to rest it",
+                  "That hides a danger sign."
+                ]
+              ],
+              "category": "The extra hands and eyes"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Seeing and guessing are different",
+          "objective": "Write what you observe without adding a guess.",
+          "content": "An observation is what you see, hear, smell, feel or measure. A guess adds a cause. Slurred words can come from alcohol, low blood sugar or a stroke. If you write \"drunk,\" people may stop looking.\n\nUse numbers when you can. \"Ate half of lunch\" beats \"ate okay.\" Use the person's own words in quotation marks.\n\nWrite the time. Sign your name. Never write something before it happens.\n\nIf you make a mistake, follow the rule for fixing it. Do not hide it.",
+          "example": "Weak: \"Patient was rude and did not want a bath.\" Better: \"10:15. Offered bath. Patient said, 'Leave me alone, my back hurts.' Told nurse K. Lane at 10:20.\"",
+          "apply": "Rewrite this as facts: \"She was acting crazy all night.\"\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Observation",
+              "d": "What you see, hear, smell, feel or measure."
+            },
+            {
+              "t": "Opinion",
+              "d": "What you think about it."
+            },
+            {
+              "t": "Objective",
+              "d": "Based on facts, not feelings."
+            }
+          ],
+          "teach": {
+            "talk": "\"He was drunk.\" \"He smelled of alcohol and his words were slurred.\" One is a guess. One is what you saw."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Rewrite this as facts: \"She was acting crazy all night.\"",
+              "answer": "Sample: \"11:30 p.m. Got out of bed four times. Called for her sister, who is not here. Said she was on a train. Nurse told at 11:35.\""
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which one is an observation?",
+              "choices": [
+                "He must be lonely",
+                "Ate half of her lunch",
+                "She is lazy today"
+              ],
+              "answer": 1,
+              "explanation": "You can see and measure it.",
+              "whyNot": [
+                [
+                  "He must be lonely",
+                  "That is a guess about a feeling."
+                ],
+                [
+                  "She is lazy today",
+                  "That is an opinion."
+                ]
+              ],
+              "category": "Seeing and guessing are different"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Keep your back and your patient safe",
+          "objective": "Explain why lifts and teamwork are used to move people.",
+          "content": "People are heavy, they move and they have no handles. Lifting by yourself can hurt your back and drop the patient.\n\nSo hospitals use tools: lifts, slide sheets, gait belts and beds that go up and down. They use teams too. Your employer must train you on each one before you use it.\n\nBefore any move, know the plan. Check the care instructions. Tell the patient what will happen. Clear the floor. Lock the wheels.\n\nIf something feels wrong, stop. You can always start again.",
+          "example": "A PCT could save three minutes by moving Mrs. Cole alone. The plan says two people. He waits. Halfway through the move, her knees give out. Two people can lower her to the chair. One could not.",
+          "apply": "List four things to check before a move.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Gait belt",
+              "d": "A belt that helps a trained worker steady someone who is walking."
+            },
+            {
+              "t": "Mechanical lift",
+              "d": "A machine that lifts a person safely."
+            },
+            {
+              "t": "Care plan",
+              "d": "Written instructions for one person's care."
+            }
+          ],
+          "teach": {
+            "talk": "Strong people get hurt moving patients every day. It is not about being strong."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "List four things to check before a move.",
+              "answer": "The care plan, enough trained people, locked wheels and a clear floor. Telling the patient the plan is another."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "The plan says two people, but everyone is busy. What should you do?",
+              "choices": [
+                "Do it fast by yourself",
+                "Ask a visitor to help",
+                "Wait for a second trained person"
+              ],
+              "answer": 2,
+              "explanation": "The plan is there to protect both of you.",
+              "whyNot": [
+                [
+                  "Do it fast by yourself",
+                  "Speed does not make it safer."
+                ],
+                [
+                  "Ask a visitor to help",
+                  "Visitors are not trained and could be hurt."
+                ]
+              ],
+              "category": "Keep your back and your patient safe"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -704,22 +896,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "A patient suddenly cannot use one hand. What should a PCT do?",
+      "choices": [
+        "Call the nurse right away",
+        "Write it down and tell the next shift",
+        "Tell him to rest it"
+      ],
+      "answer": 0,
+      "explanation": "A sudden change can be an emergency.",
+      "whyNot": [
+        [
+          "Write it down and tell the next shift",
+          "Waiting could cause lasting harm."
+        ],
+        [
+          "Tell him to rest it",
+          "That hides a danger sign."
+        ]
+      ],
+      "category": "The extra hands and eyes"
+    },
+    {
+      "q": "Which one is an observation?",
+      "choices": [
+        "He must be lonely",
+        "Ate half of her lunch",
+        "She is lazy today"
+      ],
+      "answer": 1,
+      "explanation": "You can see and measure it.",
+      "whyNot": [
+        [
+          "He must be lonely",
+          "That is a guess about a feeling."
+        ],
+        [
+          "She is lazy today",
+          "That is an opinion."
+        ]
+      ],
+      "category": "Seeing and guessing are different"
+    },
+    {
+      "q": "The plan says two people, but everyone is busy. What should you do?",
+      "choices": [
+        "Do it fast by yourself",
+        "Ask a visitor to help",
+        "Wait for a second trained person"
+      ],
+      "answer": 2,
+      "explanation": "The plan is there to protect both of you.",
+      "whyNot": [
+        [
+          "Do it fast by yourself",
+          "Speed does not make it safer."
+        ],
+        [
+          "Ask a visitor to help",
+          "Visitors are not trained and could be hurt."
+        ]
+      ],
+      "category": "Keep your back and your patient safe"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

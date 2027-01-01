@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "technology",
   "division": "original",
-  "title": "Project Management Foundations",
+  "title": "Introduction to Project Management",
   "tagline": "Plan scope, schedule, risks and stakeholder communication using a practical fictional project.",
-  "description": "Plan scope, schedule, risks and stakeholder communication using a practical fictional project. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
+  "description": "Plan scope, schedule, risks and stakeholder communication using a practical fictional project. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
   "objectives": [
     "Explain scope and deliverables and apply the key distinction to a fictional or authorized study example.",
     "Explain dependencies and risk and apply the key distinction to a fictional or authorized study example.",
     "Explain review and learning and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Split a project into small tasks with a clear finish.",
+    "Find the shortest time a project can take.",
+    "Write a short status update that tells the truth."
   ],
   "refs": [
     [
@@ -26,7 +29,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Scope and deliverables",
@@ -574,6 +577,207 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "Break it into pieces",
+          "objective": "Split a project into small tasks with a clear finish.",
+          "content": "A project has a beginning, an end and a result. Begin with the result: what will be true when we are done?\n\nBreak that into big parts, then into tasks. A good task can be done by one person in a few days or less, and you can tell when it is finished.\n\nPut a name and a date on each one. A task with no name on it belongs to nobody.\n\nWrite down what is not included too. That saves arguments later.",
+          "example": "Result: a reunion for 60 people on June 12. Parts: place, food, invitations, games. Food breaks into: count guests, pick a menu, ask five cooks, buy drinks. \"Buy drinks for 60 by June 10 — Marcus\" is a good task.",
+          "apply": "Break \"start a school garden\" into four tasks. Give each an owner and a date.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Scope",
+              "d": "What is and is not included."
+            },
+            {
+              "t": "Deliverable",
+              "d": "Something finished that you hand over."
+            },
+            {
+              "t": "Owner",
+              "d": "The one person who makes sure it gets done."
+            }
+          ],
+          "teach": {
+            "talk": "\"Plan the family reunion.\" That is too big to start. \"Ask Aunt Dee if we can use her yard by Friday.\" That you can do."
+          },
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Break \"start a school garden\" into four tasks. Give each an owner and a date.",
+              "answer": "Sample: Get the principal's okay (Ms. Lee, March 1). Choose a sunny spot (Ty, March 5). Buy soil and seeds (Ana, March 15). Planting day (everyone, March 20)."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which task is written best?",
+              "choices": [
+                "Food",
+                "Somebody should think about food soon",
+                "Call three caterers for prices by Tuesday — Kim"
+              ],
+              "answer": 2,
+              "explanation": "It has an action, a finish, a date and an owner.",
+              "whyNot": [
+                [
+                  "Food",
+                  "That is a topic, not a task."
+                ],
+                [
+                  "Somebody should think about food soon",
+                  "No owner, no date and no clear finish."
+                ]
+              ],
+              "category": "Break it into pieces"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "The longest path",
+          "objective": "Find the shortest time a project can take.",
+          "content": "Some tasks must wait for others. You cannot frost a cake before you bake it. That is a dependency. Other tasks can happen at the same time.\n\nDraw the tasks with arrows. Add up the days along each path. The longest path is called the critical path. It sets the shortest time the project can take.\n\nIf a task on that path is late, the whole project is late. A task off that path may have some extra room.\n\nSo when time is tight, watch the longest path first.",
+          "example": "Path A: design 3 days, then print 4 days, is 7 days. Path B: book the room, 2 days. Both can start today. The project takes 7 days. If booking takes 4 days, it is still 7. If printing takes 6, it becomes 9.",
+          "apply": "Path 1 is 2 + 5 days. Path 2 is 3 + 3 days. They run at the same time. How long is the project?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Dependency",
+              "d": "A task that must wait for another."
+            },
+            {
+              "t": "Critical path",
+              "d": "The longest chain of tasks."
+            },
+            {
+              "t": "Slack",
+              "d": "Extra time a task has before it makes the project late."
+            }
+          ],
+          "teach": {
+            "talk": "Three friends help paint a room. Can they finish in one hour instead of three? Not if the paint needs two hours to dry."
+          },
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Path 1 is 2 + 5 days. Path 2 is 3 + 3 days. They run at the same time. How long is the project?",
+              "answer": "Path 1 is 7 days and Path 2 is 6. The project takes 7 days."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Two paths run at the same time. One takes 8 days and one takes 5. How long is the project?",
+              "choices": [
+                "8 days",
+                "13 days",
+                "5 days"
+              ],
+              "answer": 0,
+              "explanation": "The longest path sets the time.",
+              "whyNot": [
+                [
+                  "13 days",
+                  "You would add them only if one had to wait for the other."
+                ],
+                [
+                  "5 days",
+                  "The longer path would not be done yet."
+                ]
+              ],
+              "category": "The longest path"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Keep it moving",
+          "objective": "Write a short status update that tells the truth.",
+          "content": "A good update takes one minute. What is done? What is next? What is in the way? Do we still think we will finish on time?\n\nUse three colors if your team likes them. Green: on track. Yellow: there is a problem, and we have a plan. Red: we need help.\n\nBring bad news early. A problem told on Monday has five days of answers. The same problem told on Friday has none.\n\nWhen it is over, ask the team three things: What worked? What did not? What will we do differently?",
+          "example": "\"Yellow. Invitations are done. The room is booked. The caterer canceled today. Kim is calling two others and will know by Wednesday. The date is still okay.\" Anyone can read that and know what to do.",
+          "apply": "Write a one-minute update for something you are working on now.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Status update",
+              "d": "A short report on how a project is going."
+            },
+            {
+              "t": "Risk",
+              "d": "Something that might go wrong."
+            },
+            {
+              "t": "Blocker",
+              "d": "Something that stops the work right now."
+            }
+          ],
+          "teach": {
+            "talk": "\"How is it going?\" \"Good!\" Two weeks later, it is late, and everyone is surprised. Here is a better answer."
+          },
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write a one-minute update for something you are working on now.",
+              "answer": "It should say what is done, what is next, what is in the way, and whether the date still holds."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "When should you share a problem with the team?",
+              "choices": [
+                "Only if someone asks",
+                "As soon as you know",
+                "On the last day"
+              ],
+              "answer": 1,
+              "explanation": "Early news leaves time to fix it.",
+              "whyNot": [
+                [
+                  "Only if someone asks",
+                  "They may not know to ask."
+                ],
+                [
+                  "On the last day",
+                  "By then there is no time left."
+                ]
+              ],
+              "category": "Keep it moving"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -732,22 +936,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "Which task is written best?",
+      "choices": [
+        "Food",
+        "Somebody should think about food soon",
+        "Call three caterers for prices by Tuesday — Kim"
+      ],
+      "answer": 2,
+      "explanation": "It has an action, a finish, a date and an owner.",
+      "whyNot": [
+        [
+          "Food",
+          "That is a topic, not a task."
+        ],
+        [
+          "Somebody should think about food soon",
+          "No owner, no date and no clear finish."
+        ]
+      ],
+      "category": "Break it into pieces"
+    },
+    {
+      "q": "Two paths run at the same time. One takes 8 days and one takes 5. How long is the project?",
+      "choices": [
+        "8 days",
+        "13 days",
+        "5 days"
+      ],
+      "answer": 0,
+      "explanation": "The longest path sets the time.",
+      "whyNot": [
+        [
+          "13 days",
+          "You would add them only if one had to wait for the other."
+        ],
+        [
+          "5 days",
+          "The longer path would not be done yet."
+        ]
+      ],
+      "category": "The longest path"
+    },
+    {
+      "q": "When should you share a problem with the team?",
+      "choices": [
+        "Only if someone asks",
+        "As soon as you know",
+        "On the last day"
+      ],
+      "answer": 1,
+      "explanation": "Early news leaves time to fix it.",
+      "whyNot": [
+        [
+          "Only if someone asks",
+          "They may not know to ask."
+        ],
+        [
+          "On the last day",
+          "By then there is no time left."
+        ]
+      ],
+      "category": "Keep it moving"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

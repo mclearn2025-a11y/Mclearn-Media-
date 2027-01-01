@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "health",
   "division": "original",
-  "title": "Bachelor of Science in Nursing (BSN) Readiness",
+  "title": "Introduction to the Bachelor of Science in Nursing (BSN)",
   "tagline": "Prepare for bachelor's-level reading, evidence interpretation and population-focused academic work.",
-  "description": "Prepare for bachelor's-level reading, evidence interpretation and population-focused academic work. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "description": "Prepare for bachelor's-level reading, evidence interpretation and population-focused academic work. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
   "objectives": [
     "Explain from question to evidence and apply the key distinction to a fictional or authorized study example.",
     "Explain population and systems and apply the key distinction to a fictional or authorized study example.",
     "Explain academic integrity and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Explain how a BSN differs from an ADN.",
+    "Find the question, the group and the result in a short study summary.",
+    "Explain how a nurse looks at the health of a community."
   ],
   "refs": [
     [
@@ -30,7 +33,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "From question to evidence",
@@ -602,6 +605,219 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "What the extra two years add",
+          "objective": "Explain how a BSN differs from an ADN.",
+          "content": "An ADN is usually about two years. A BSN is usually four. Graduates of both may take the same test, the NCLEX-RN.\n\nThe BSN adds courses in research, leadership, community health and policy. These help a nurse see past one patient to the whole unit or town.\n\nSome hospitals prefer or ask for a BSN. Many graduate nursing programs want one. Some nurses start with an ADN, work, and finish a BSN later.\n\nNeither path is \"better\" for everyone. Look at cost, time, jobs near you and where you want to go.",
+          "example": "Lee needs to earn sooner and has two children. He picks an ADN and plans a bridge program later. Kim wants to teach nursing one day. She picks a BSN now. Both plans make sense.",
+          "apply": "List two questions to ask a school before you choose its program.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "BSN",
+              "d": "A four-year college degree in nursing."
+            },
+            {
+              "t": "Policy",
+              "d": "A rule or plan for a group of people."
+            },
+            {
+              "t": "Graduate program",
+              "d": "School after a four-year degree."
+            }
+          ],
+          "teach": {
+            "talk": "Both can lead to the same nursing license. So why would anyone study longer?"
+          },
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "List two questions to ask a school before you choose its program.",
+              "answer": "Is the nursing program approved by the state board? What share of graduates pass the NCLEX-RN the first time? Total cost is another good one."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What do ADN and BSN graduates have in common?",
+              "choices": [
+                "They take the same number of years",
+                "They take exactly the same classes",
+                "They can take the same RN license test"
+              ],
+              "answer": 2,
+              "explanation": "Both paths may lead to the NCLEX-RN.",
+              "whyNot": [
+                [
+                  "They take the same number of years",
+                  "A BSN usually takes longer."
+                ],
+                [
+                  "They take exactly the same classes",
+                  "A BSN adds research, leadership and community health."
+                ]
+              ],
+              "category": "What the extra two years add"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Reading a study without getting lost",
+          "objective": "Find the question, the group and the result in a short study summary.",
+          "content": "Ask four things. What was the question? Who was in it, and how many? What did they compare? What did they find?\n\nThen ask what it cannot tell you. If people who drink coffee live longer, coffee may not be the reason. Maybe they also have more money or better care. Two things that go together do not always cause each other.\n\nStudies that put people into groups by chance are stronger for showing cause. A big group is usually better than a tiny one.\n\nOne study is a clue. Many good studies that agree are evidence.",
+          "example": "Two hundred patients were put by chance into two groups. One got a phone call after going home. In that group, 10 of 100 came back to the hospital. In the other, 18 of 100 did. The drop is 8 out of 100.",
+          "apply": "A survey finds that kids with bigger shoes read better. Does shoe size cause reading? What else could explain it?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Random",
+              "d": "By chance, like a coin flip."
+            },
+            {
+              "t": "Sample",
+              "d": "The people who were studied."
+            },
+            {
+              "t": "Correlation",
+              "d": "When two things rise or fall together."
+            }
+          ],
+          "teach": {
+            "talk": "A headline says, \"Coffee saves lives!\" A nurse asks, \"Who did they study, and how?\""
+          },
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "A survey finds that kids with bigger shoes read better. Does shoe size cause reading? What else could explain it?",
+              "answer": "No. Older kids have bigger feet and more years of school. Age explains both."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why put people into groups by chance?",
+              "choices": [
+                "To make the groups alike at the start",
+                "To finish sooner",
+                "To pick the healthiest people"
+              ],
+              "answer": 0,
+              "explanation": "Then a difference at the end is more likely from the treatment.",
+              "whyNot": [
+                [
+                  "To finish sooner",
+                  "It does not save time."
+                ],
+                [
+                  "To pick the healthiest people",
+                  "Chance does not pick anyone on purpose."
+                ]
+              ],
+              "category": "Reading a study without getting lost"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "From one patient to a whole town",
+          "objective": "Explain how a nurse looks at the health of a community.",
+          "content": "Community nursing looks at patterns. Where do people get sick? What is around them: air, housing, food, jobs, buses?\n\nThere are three chances to help. Keep people from getting sick, such as with clean air or vaccines. Catch problems early, such as with screening. Help people who are already sick live better.\n\nAsk the people who live there. They know what works. A clinic that closes at 5 does not help someone who works until 6.\n\nThen measure. Did the number of visits go down?",
+          "example": "The nurse learns the six children live in buildings with mold. She works with the city and the landlords. The next spring, two children come in instead of six.",
+          "apply": "Name one health problem in your area and one thing that could prevent it.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Screening",
+              "d": "A check to find a problem early."
+            },
+            {
+              "t": "Prevention",
+              "d": "Stopping a problem before it starts."
+            },
+            {
+              "t": "Community",
+              "d": "People who share a place or something in common."
+            }
+          ],
+          "teach": {
+            "talk": "Six children from one street come in with asthma attacks in the same month. Treat each child. Then ask about the street."
+          },
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Name one health problem in your area and one thing that could prevent it.",
+              "answer": "Sample: Many people fall in winter. Better lights and salt on steps could prevent some falls."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which one is meant to stop a problem before it starts?",
+              "choices": [
+                "Counting last year's visits",
+                "Cleaning up mold in homes",
+                "Treating an asthma attack"
+              ],
+              "answer": 1,
+              "explanation": "It removes the cause before more children get sick.",
+              "whyNot": [
+                [
+                  "Counting last year's visits",
+                  "Counting shows the problem. It does not stop it."
+                ],
+                [
+                  "Treating an asthma attack",
+                  "That helps after the problem has begun."
+                ]
+              ],
+              "category": "From one patient to a whole town"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -760,22 +976,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "What do ADN and BSN graduates have in common?",
+      "choices": [
+        "They take the same number of years",
+        "They take exactly the same classes",
+        "They can take the same RN license test"
+      ],
+      "answer": 2,
+      "explanation": "Both paths may lead to the NCLEX-RN.",
+      "whyNot": [
+        [
+          "They take the same number of years",
+          "A BSN usually takes longer."
+        ],
+        [
+          "They take exactly the same classes",
+          "A BSN adds research, leadership and community health."
+        ]
+      ],
+      "category": "What the extra two years add"
+    },
+    {
+      "q": "Why put people into groups by chance?",
+      "choices": [
+        "To make the groups alike at the start",
+        "To finish sooner",
+        "To pick the healthiest people"
+      ],
+      "answer": 0,
+      "explanation": "Then a difference at the end is more likely from the treatment.",
+      "whyNot": [
+        [
+          "To finish sooner",
+          "It does not save time."
+        ],
+        [
+          "To pick the healthiest people",
+          "Chance does not pick anyone on purpose."
+        ]
+      ],
+      "category": "Reading a study without getting lost"
+    },
+    {
+      "q": "Which one is meant to stop a problem before it starts?",
+      "choices": [
+        "Counting last year's visits",
+        "Cleaning up mold in homes",
+        "Treating an asthma attack"
+      ],
+      "answer": 1,
+      "explanation": "It removes the cause before more children get sick.",
+      "whyNot": [
+        [
+          "Counting last year's visits",
+          "Counting shows the problem. It does not stop it."
+        ],
+        [
+          "Treating an asthma attack",
+          "That helps after the problem has begun."
+        ]
+      ],
+      "category": "From one patient to a whole town"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

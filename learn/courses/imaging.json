@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "health",
   "division": "original",
-  "title": "Radiologic and Imaging Technology Foundations",
+  "title": "Introduction to Medical Imaging",
   "tagline": "Explore imaging modalities, image quality, privacy and education pathways without performing imaging.",
-  "description": "Explore imaging modalities, image quality, privacy and education pathways without performing imaging. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "description": "Explore imaging modalities, image quality, privacy and education pathways without performing imaging. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
   "objectives": [
     "Explain modalities and apply the key distinction to a fictional or authorized study example.",
     "Explain image quality and privacy and apply the key distinction to a fictional or authorized study example.",
     "Explain career routes and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Tell apart X-ray, CT, MRI and ultrasound.",
+    "Explain three ways to lower radiation.",
+    "Describe how a technologist prepares a patient."
   ],
   "refs": [
     [
@@ -22,7 +25,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Modalities",
@@ -546,6 +549,195 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "Four ways to see inside",
+          "objective": "Tell apart X-ray, CT, MRI and ultrasound.",
+          "content": "An X-ray sends a small amount of radiation through the body. Bones block it and look white. It is quick and good for broken bones.\n\nA CT scan takes many X-rays from around the body and builds slices. It shows more, and it uses more radiation.\n\nAn MRI uses a strong magnet and radio waves, with no X-rays. It is good for soft parts, such as the brain and knees.\n\nUltrasound uses sound waves that bounce back. It is used for babies before birth, hearts and more. It uses no radiation.",
+          "example": "A boy falls off his bike, and his arm is bent. An X-ray comes first because it is fast and shows bone. If his knee still hurts weeks later, a doctor may want an MRI to see the soft parts.",
+          "apply": "Which one uses a magnet? Which one uses sound? Which two use X-rays?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Radiation",
+              "d": "Energy that can pass through the body."
+            },
+            {
+              "t": "MRI",
+              "d": "Pictures made with a magnet and radio waves."
+            },
+            {
+              "t": "Ultrasound",
+              "d": "Pictures made with sound waves."
+            }
+          ],
+          "teach": {
+            "talk": "One machine hums. One bangs. One uses jelly. They all take pictures of the inside. Why so many?"
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Which one uses a magnet? Which one uses sound? Which two use X-rays?",
+              "answer": "MRI. Ultrasound. X-ray and CT."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which one makes pictures with sound waves?",
+              "choices": [
+                "CT",
+                "MRI",
+                "Ultrasound"
+              ],
+              "answer": 2,
+              "explanation": "Sound goes in and bounces back to make a picture.",
+              "whyNot": [
+                [
+                  "CT",
+                  "It uses many X-rays."
+                ],
+                [
+                  "MRI",
+                  "It uses a magnet and radio waves."
+                ]
+              ],
+              "category": "Four ways to see inside"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Use as little as you need",
+          "objective": "Explain three ways to lower radiation.",
+          "content": "The goal is ALARA: as low as reasonably achievable. Use enough to get a clear picture and no more.\n\nThree things help. Time: be near the beam for less time. Distance: step back. When you double the distance from the source, it drops to about one fourth. Shielding: stand behind a wall or lead.\n\nWorkers wear a badge that tracks how much they get.\n\nAsk every patient who could be pregnant. A picture taken well the first time means no repeat, and no extra radiation.",
+          "example": "At 2 feet, a meter reads 80 units. At 4 feet, twice as far, it reads 80 ÷ 4 = 20. At 8 feet it reads 5. A few steps back makes a big difference.",
+          "apply": "A meter reads 40 at 3 feet. About what will it read at 6 feet?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "ALARA",
+              "d": "As low as reasonably achievable."
+            },
+            {
+              "t": "Shielding",
+              "d": "A wall or lead that blocks radiation."
+            },
+            {
+              "t": "Badge",
+              "d": "A small device that tracks a worker's radiation."
+            }
+          ],
+          "teach": {
+            "talk": "X-rays help people every day. Too many, for no reason, can add risk. So how do workers stay safe doing this for 30 years?"
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "A meter reads 40 at 3 feet. About what will it read at 6 feet?",
+              "answer": "Twice as far means one fourth. 40 ÷ 4 = 10."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "A worker doubles her distance from the source. What happens to the radiation?",
+              "choices": [
+                "It drops to about one fourth",
+                "It stays the same",
+                "It doubles"
+              ],
+              "answer": 0,
+              "explanation": "Distance helps a lot, and fast.",
+              "whyNot": [
+                [
+                  "It stays the same",
+                  "It spreads out as you move away."
+                ],
+                [
+                  "It doubles",
+                  "Moving away lowers it."
+                ]
+              ],
+              "category": "Use as little as you need"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "A good picture starts with a good talk",
+          "objective": "Describe how a technologist prepares a patient.",
+          "content": "First, check the person in two ways, and check the order. Right person, right body part, right side.\n\nNext, explain it in plain words: what you will do, how long it takes, what they will hear and what you need from them. For an MRI, ask about metal. Pacemakers, clips and even some jewelry can be very dangerous near the magnet.\n\nHelp them get in place. Mark left or right. Take the picture and look at it.\n\nA radiologist, a doctor trained for this, reads it. If the patient asks what it shows, say the doctor will go over it.",
+          "example": "The order says left wrist. The patient is holding her right wrist. The technologist stops and calls the clinic. The order was wrong. One question saved a useless X-ray.",
+          "apply": "Write two sentences to help a nervous person before an MRI.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Radiologist",
+              "d": "A doctor who reads medical pictures."
+            },
+            {
+              "t": "Technologist",
+              "d": "The trained person who takes the pictures."
+            },
+            {
+              "t": "Marker",
+              "d": "A small letter that shows left or right."
+            }
+          ],
+          "teach": {
+            "talk": "\"Hold still.\" That is easy to say. It is hard to do when you hurt, you are cold and you have no idea what that noise is."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write two sentences to help a nervous person before an MRI.",
+              "answer": "Sample: \"It is loud, but it will not touch you. You will have a button to squeeze if you want me at any time.\""
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why ask about metal before an MRI?",
+              "choices": [
+                "To charge more",
+                "The magnet can pull or heat metal",
+                "Metal looks ugly in pictures"
+              ],
+              "answer": 1,
+              "explanation": "It can badly hurt someone.",
+              "whyNot": [
+                [
+                  "To charge more",
+                  "Cost has nothing to do with it."
+                ],
+                [
+                  "Metal looks ugly in pictures",
+                  "Safety is the main reason."
+                ]
+              ],
+              "category": "A good picture starts with a good talk"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -704,22 +896,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "Which one makes pictures with sound waves?",
+      "choices": [
+        "CT",
+        "MRI",
+        "Ultrasound"
+      ],
+      "answer": 2,
+      "explanation": "Sound goes in and bounces back to make a picture.",
+      "whyNot": [
+        [
+          "CT",
+          "It uses many X-rays."
+        ],
+        [
+          "MRI",
+          "It uses a magnet and radio waves."
+        ]
+      ],
+      "category": "Four ways to see inside"
+    },
+    {
+      "q": "A worker doubles her distance from the source. What happens to the radiation?",
+      "choices": [
+        "It drops to about one fourth",
+        "It stays the same",
+        "It doubles"
+      ],
+      "answer": 0,
+      "explanation": "Distance helps a lot, and fast.",
+      "whyNot": [
+        [
+          "It stays the same",
+          "It spreads out as you move away."
+        ],
+        [
+          "It doubles",
+          "Moving away lowers it."
+        ]
+      ],
+      "category": "Use as little as you need"
+    },
+    {
+      "q": "Why ask about metal before an MRI?",
+      "choices": [
+        "To charge more",
+        "The magnet can pull or heat metal",
+        "Metal looks ugly in pictures"
+      ],
+      "answer": 1,
+      "explanation": "It can badly hurt someone.",
+      "whyNot": [
+        [
+          "To charge more",
+          "Cost has nothing to do with it."
+        ],
+        [
+          "Metal looks ugly in pictures",
+          "Safety is the main reason."
+        ]
+      ],
+      "category": "A good picture starts with a good talk"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "trades",
   "division": "original",
-  "title": "Water, Utilities and Infrastructure Foundations",
+  "title": "Introduction to Water, Utilities and Infrastructure",
   "tagline": "Study public infrastructure systems, record quality and operator qualification pathways.",
-  "description": "Study public infrastructure systems, record quality and operator qualification pathways. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally.",
+  "description": "Study public infrastructure systems, record quality and operator qualification pathways. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally.",
   "objectives": [
     "Explain infrastructure map and apply the key distinction to a fictional or authorized study example.",
     "Explain measurement and records and apply the key distinction to a fictional or authorized study example.",
     "Explain operator pathways and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Trace drinking water from its source to a faucet.",
+    "Use two meter readings to find how much water was used.",
+    "Describe how a utility crew responds to a broken water main."
   ],
   "refs": [
     [
@@ -26,7 +29,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Infrastructure map",
@@ -574,6 +577,207 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "How water gets to your faucet",
+          "objective": "Trace drinking water from its source to a faucet.",
+          "content": "Water starts at a source: a river, a lake or a well. At a treatment plant, particles are made to stick together and sink. Filters catch what is left. A disinfectant kills germs.\n\nClean water is pumped into storage tanks, often high on a tower. Height gives pressure, so water can flow even during a short power loss.\n\nLarge pipes called mains carry it under the streets. A smaller service line brings it to your building. Workers test the water along the way.\n\nUsed water goes the other direction, through sewers to a wastewater plant.",
+          "example": "A tower's water level is 115 feet above a house. Every 2.31 feet of height gives about 1 pound per square inch of pressure. 115 ÷ 2.31 is about 50 psi, which is plenty for a shower.",
+          "apply": "Put these in order: main, source, storage tank, faucet, treatment plant.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Main",
+              "d": "A large pipe under the street."
+            },
+            {
+              "t": "Service line",
+              "d": "The smaller pipe to one building."
+            },
+            {
+              "t": "Disinfectant",
+              "d": "Something that kills germs in water."
+            }
+          ],
+          "teach": {
+            "talk": "You turn a handle and clean water comes out. A whole system worked to make that happen."
+          },
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Put these in order: main, source, storage tank, faucet, treatment plant.",
+              "answer": "Source, treatment plant, storage tank, main, faucet."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why are many water tanks built up high?",
+              "choices": [
+                "Height gives the water pressure",
+                "It keeps the water warm",
+                "Rain can fill them up there"
+              ],
+              "answer": 0,
+              "explanation": "Gravity pushes the water down and through the pipes.",
+              "whyNot": [
+                [
+                  "It keeps the water warm",
+                  "Height does not heat water."
+                ],
+                [
+                  "Rain can fill them up there",
+                  "Tanks hold treated water. They are closed to rain."
+                ]
+              ],
+              "category": "How water gets to your faucet"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Reading a meter and finding a leak",
+          "objective": "Use two meter readings to find how much water was used.",
+          "content": "A water meter counts every gallon, like a car's mileage counter. Subtract the old reading from the new one. That is the use.\n\nTo check for a leak, turn off every faucet and machine. Write down the reading. Wait one hour without using water. Read it again. If the number went up, water is going somewhere.\n\nA running toilet is a very common cause. A little water, all day long, adds up to a lot.\n\nSome meters count in cubic feet. One cubic foot is about 7.48 gallons.",
+          "example": "Last month the meter read 41,200 gallons. Now it reads 47,500. The family used 6,300 gallons. In the one-hour test, the number rose by 10 gallons with everything off. That is 240 gallons a day lost to a leak.",
+          "apply": "A meter went from 12,000 to 16,500 gallons in 30 days. How much was used, and about how much each day?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Meter",
+              "d": "A device that counts how much is used."
+            },
+            {
+              "t": "Reading",
+              "d": "The number on the meter at one time."
+            },
+            {
+              "t": "Cubic foot",
+              "d": "A box of space 1 foot on each side, about 7.48 gallons."
+            }
+          ],
+          "teach": {
+            "talk": "A family's bill doubled. Nobody filled a pool. Two readings can tell the story."
+          },
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "A meter went from 12,000 to 16,500 gallons in 30 days. How much was used, and about how much each day?",
+              "answer": "4,500 gallons in all. 4,500 ÷ 30 = 150 gallons a day."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Everything is turned off for one hour, and the meter still goes up. What does that suggest?",
+              "choices": [
+                "The bill has been paid",
+                "Water is leaking somewhere",
+                "The meter needs to rest"
+              ],
+              "answer": 1,
+              "explanation": "The meter only counts water that is moving.",
+              "whyNot": [
+                [
+                  "The bill has been paid",
+                  "Payment does not change what a meter counts."
+                ],
+                [
+                  "The meter needs to rest",
+                  "A meter that is moving is counting water."
+                ]
+              ],
+              "category": "Reading a meter and finding a leak"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "When a pipe breaks: who does what",
+          "objective": "Describe how a utility crew responds to a broken water main.",
+          "content": "A dispatcher takes the call and writes down the place, the time and what the caller sees. A crew goes out. Their first job is safety: cones, lights and keeping people away.\n\nBefore digging, the crew has other buried lines marked, such as gas and electric. In the United States, anyone who digs calls 811 first. Emergencies have their own fast steps.\n\nTrained workers close valves to slow the water, make the repair, flush the pipe and test the water. The utility tells people if they should boil water until tests are clear.\n\nLast comes the record: where it broke, the pipe's age and what was done. Good records show which pipes to replace next.",
+          "example": "Three breaks in two years happened on the same block. Each repair looked small. Side by side, the records show an old pipe that needs to be replaced, not patched again.",
+          "apply": "Write the three facts a dispatcher needs most from a caller.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Dispatcher",
+              "d": "The person who takes calls and sends crews."
+            },
+            {
+              "t": "Valve",
+              "d": "A part that opens or shuts off flow."
+            },
+            {
+              "t": "811",
+              "d": "The number to call before you dig in the United States."
+            }
+          ],
+          "teach": {
+            "talk": "It is 2 in the morning. Water is pouring up through a street. The phone rings at the utility."
+          },
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write the three facts a dispatcher needs most from a caller.",
+              "answer": "Where it is, when it started, and what the caller sees, such as how much water and whether anyone is in danger."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why do utilities keep records of every break?",
+              "choices": [
+                "To put off fixing the small leaks",
+                "To guess what the weather will do",
+                "To see which pipes need to be replaced"
+              ],
+              "answer": 2,
+              "explanation": "Patterns show up when the records are side by side.",
+              "whyNot": [
+                [
+                  "To put off fixing the small leaks",
+                  "Records help plan repairs. They do not replace them."
+                ],
+                [
+                  "To guess what the weather will do",
+                  "Break records are about pipes, not forecasts."
+                ]
+              ],
+              "category": "When a pipe breaks: who does what"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -732,22 +936,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "Why are many water tanks built up high?",
+      "choices": [
+        "Height gives the water pressure",
+        "It keeps the water warm",
+        "Rain can fill them up there"
+      ],
+      "answer": 0,
+      "explanation": "Gravity pushes the water down and through the pipes.",
+      "whyNot": [
+        [
+          "It keeps the water warm",
+          "Height does not heat water."
+        ],
+        [
+          "Rain can fill them up there",
+          "Tanks hold treated water. They are closed to rain."
+        ]
+      ],
+      "category": "How water gets to your faucet"
+    },
+    {
+      "q": "Everything is turned off for one hour, and the meter still goes up. What does that suggest?",
+      "choices": [
+        "The bill has been paid",
+        "Water is leaking somewhere",
+        "The meter needs to rest"
+      ],
+      "answer": 1,
+      "explanation": "The meter only counts water that is moving.",
+      "whyNot": [
+        [
+          "The bill has been paid",
+          "Payment does not change what a meter counts."
+        ],
+        [
+          "The meter needs to rest",
+          "A meter that is moving is counting water."
+        ]
+      ],
+      "category": "Reading a meter and finding a leak"
+    },
+    {
+      "q": "Why do utilities keep records of every break?",
+      "choices": [
+        "To put off fixing the small leaks",
+        "To guess what the weather will do",
+        "To see which pipes need to be replaced"
+      ],
+      "answer": 2,
+      "explanation": "Patterns show up when the records are side by side.",
+      "whyNot": [
+        [
+          "To put off fixing the small leaks",
+          "Records help plan repairs. They do not replace them."
+        ],
+        [
+          "To guess what the weather will do",
+          "Break records are about pipes, not forecasts."
+        ]
+      ],
+      "category": "When a pipe breaks: who does what"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

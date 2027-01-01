@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "health",
   "division": "original",
-  "title": "Associate Degree Nursing (ADN) Readiness",
+  "title": "Introduction to the Associate Degree in Nursing (ADN)",
   "tagline": "Plan prerequisite study, academic workload and supervised clinical education for an associate nursing route.",
-  "description": "Plan prerequisite study, academic workload and supervised clinical education for an associate nursing route. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "description": "Plan prerequisite study, academic workload and supervised clinical education for an associate nursing route. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
   "objectives": [
     "Explain prerequisite map and apply the key distinction to a fictional or authorized study example.",
     "Explain study workload and apply the key distinction to a fictional or authorized study example.",
     "Explain clinical preparation and transfer and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Name the main subjects in an ADN program and why each one matters.",
+    "Change between common metric units.",
+    "Plan a week that fits class, study, work and sleep."
   ],
   "refs": [
     [
@@ -30,7 +33,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Prerequisite map",
@@ -602,6 +605,219 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "What nurses learn first",
+          "objective": "Name the main subjects in an ADN program and why each one matters.",
+          "content": "Before the nursing classes, most programs want anatomy, microbiology, English and math. Anatomy tells you how a healthy body works. Microbiology explains germs.\n\nThen come nursing basics: safety, communication, checking on a patient and writing it down. Later classes cover adults, children, mothers and babies, and mental health.\n\nAlongside class come skills lab and clinicals. In lab you practice on models. In clinicals you care for real people while a teacher watches.\n\nAn ADN takes about two years after the early classes. Graduates of approved programs may apply to take the NCLEX-RN, the test to become a registered nurse.",
+          "example": "Maya wants to skip anatomy. Later, a teacher asks why a patient with a weak heart has swollen ankles. The answer comes from anatomy: when the heart pumps poorly, fluid can back up.",
+          "apply": "Match each subject to a question it answers: anatomy, microbiology, communication.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Clinicals",
+              "d": "Learning with real patients while a teacher watches."
+            },
+            {
+              "t": "Skills lab",
+              "d": "A practice room with models and tools."
+            },
+            {
+              "t": "NCLEX-RN",
+              "d": "The national test to become a registered nurse."
+            }
+          ],
+          "teach": {
+            "talk": "People picture nursing school as giving shots. The first year is mostly science, safety and learning how to think."
+          },
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Match each subject to a question it answers: anatomy, microbiology, communication.",
+              "answer": "Anatomy: How does the body work? Microbiology: How do germs spread? Communication: How do I explain this so the patient understands?"
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Where does a nursing student first practice a new skill?",
+              "choices": [
+                "In the skills lab, on models",
+                "Alone at home on family",
+                "On the NCLEX"
+              ],
+              "answer": 0,
+              "explanation": "Practice comes before real patients.",
+              "whyNot": [
+                [
+                  "Alone at home on family",
+                  "Skills are learned with a teacher watching."
+                ],
+                [
+                  "On the NCLEX",
+                  "That test comes after the program."
+                ]
+              ],
+              "category": "What nurses learn first"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "The math nurses use",
+          "objective": "Change between common metric units.",
+          "content": "In the metric system, units change by 10s and 1,000s. One gram is 1,000 milligrams. One liter is 1,000 milliliters. One kilogram is about 2.2 pounds.\n\nGoing from a big unit to a small one, multiply. Going from small to big, divide.\n\nAlways write the unit beside the number. \"5\" means nothing. \"5 mL\" means something. Write 0.5, not .5, because the dot is easy to miss.\n\nThis is practice for class. Real medicine doses are worked out and double-checked by licensed people who follow an order.",
+          "example": "How many milliliters are in 1.5 liters? Liters are bigger, so multiply: 1.5 × 1,000 = 1,500 mL. How many kilograms is 154 pounds? 154 ÷ 2.2 = 70 kg.",
+          "apply": "Change 2,500 milliliters to liters. Change 110 pounds to kilograms.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Milligram",
+              "d": "One thousandth of a gram."
+            },
+            {
+              "t": "Milliliter",
+              "d": "One thousandth of a liter."
+            },
+            {
+              "t": "Kilogram",
+              "d": "1,000 grams, about 2.2 pounds."
+            }
+          ],
+          "teach": {
+            "talk": "A cup is a cup at home. In a hospital, tiny differences matter. So nurses use one system: metric."
+          },
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Change 2,500 milliliters to liters. Change 110 pounds to kilograms.",
+              "answer": "2,500 ÷ 1,000 = 2.5 liters. 110 ÷ 2.2 = 50 kilograms."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "How many milligrams are in 0.25 grams?",
+              "choices": [
+                "2,500",
+                "250",
+                "25"
+              ],
+              "answer": 1,
+              "explanation": "0.25 × 1,000 = 250.",
+              "whyNot": [
+                [
+                  "2,500",
+                  "That multiplies by 10,000."
+                ],
+                [
+                  "25",
+                  "That multiplies by 100, not 1,000."
+                ]
+              ],
+              "category": "The math nurses use"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "A student's week",
+          "objective": "Plan a week that fits class, study, work and sleep.",
+          "content": "A common rule is two to three hours of study for each hour of class. A 12-hour class load can mean 24 or more hours of study.\n\nPut the things that cannot move on the calendar first: class, clinicals, work and sleep. Then see how many hours are left. If the number is too small, change the plan now, not in week six.\n\nStudy in short blocks. Test yourself instead of reading again. Say it out loud to a friend.\n\nAsk for help early. Most schools have tutors, and using them is what strong students do.",
+          "example": "A week has 168 hours. Sleep takes 56. Class and clinicals take 18. Work takes 24. Driving and meals take 21. Study needs 36. Total: 155. That leaves 13 hours for family and rest. It fits, but barely.",
+          "apply": "Write your own week. How many hours are left for study after class, work, sleep and family?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Credit hour",
+              "d": "A way schools count how much class time a course has."
+            },
+            {
+              "t": "Self-test",
+              "d": "Asking yourself questions from memory."
+            },
+            {
+              "t": "Tutor",
+              "d": "A person who helps you learn a subject."
+            }
+          ],
+          "teach": {
+            "talk": "Two students have the same grades on day one. By month three, one is failing. Often the difference is the calendar."
+          },
+          "sources": [
+            [
+              "NCSBN — nursing licensure",
+              "https://ncsbn.org/nursing-regulation/licensure.page"
+            ],
+            [
+              "NCSBN — regulatory bodies",
+              "https://www.ncsbn.org/nursing-regulation/about-nursing-regulatory-bodies.page"
+            ],
+            [
+              "BLS — registered nurses",
+              "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write your own week. How many hours are left for study after class, work, sleep and family?",
+              "answer": "Start with 168 and subtract each one. If less than your study need is left, name one thing that could change."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "A student has 10 class hours a week. About how many study hours should she plan?",
+              "choices": [
+                "5",
+                "100",
+                "20 to 30"
+              ],
+              "answer": 2,
+              "explanation": "Two to three hours for each class hour.",
+              "whyNot": [
+                [
+                  "5",
+                  "That is only half an hour for each class hour."
+                ],
+                [
+                  "100",
+                  "That would leave no time for sleep."
+                ]
+              ],
+              "category": "A student's week"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -760,22 +976,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "Where does a nursing student first practice a new skill?",
+      "choices": [
+        "In the skills lab, on models",
+        "Alone at home on family",
+        "On the NCLEX"
+      ],
+      "answer": 0,
+      "explanation": "Practice comes before real patients.",
+      "whyNot": [
+        [
+          "Alone at home on family",
+          "Skills are learned with a teacher watching."
+        ],
+        [
+          "On the NCLEX",
+          "That test comes after the program."
+        ]
+      ],
+      "category": "What nurses learn first"
+    },
+    {
+      "q": "How many milligrams are in 0.25 grams?",
+      "choices": [
+        "2,500",
+        "250",
+        "25"
+      ],
+      "answer": 1,
+      "explanation": "0.25 × 1,000 = 250.",
+      "whyNot": [
+        [
+          "2,500",
+          "That multiplies by 10,000."
+        ],
+        [
+          "25",
+          "That multiplies by 100, not 1,000."
+        ]
+      ],
+      "category": "The math nurses use"
+    },
+    {
+      "q": "A student has 10 class hours a week. About how many study hours should she plan?",
+      "choices": [
+        "5",
+        "100",
+        "20 to 30"
+      ],
+      "answer": 2,
+      "explanation": "Two to three hours for each class hour.",
+      "whyNot": [
+        [
+          "5",
+          "That is only half an hour for each class hour."
+        ],
+        [
+          "100",
+          "That would leave no time for sleep."
+        ]
+      ],
+      "category": "A student's week"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

@@ -2600,6 +2600,17 @@ h1,h2,main h3{font-family:var(--serif);font-weight:600;letter-spacing:-.018em;te
 @media(max-width:700px){.st-next{background:linear-gradient(0deg,#3c0d19 50%,#3c0d19b0 57%,#3c0d1900 68%),#3c0d19 url(brand/open-book-gate-phone.webp) 44% 0/auto 60% no-repeat!important;padding-top:210px}}
 .top #searchBtn.searchbtn{background:#5a1426!important;border-color:#8a3a4e!important;color:#fff4ea!important}
 
+/* K-12 "Watch it" videos: the same classroom board as every other lesson */
+.k12v-stage,.k12v-stage[data-sub]{background:#fffaf1;color:#3c0d19;border:12px solid #c98f4e;border-radius:18px;box-shadow:0 0 0 12px #7a2440,0 14px 26px #2b051055,inset 0 0 0 3px #a56f36;margin:12px}
+@media(max-width:600px){.k12v-stage,.k12v-stage[data-sub]{border-width:9px;box-shadow:0 0 0 8px #7a2440,inset 0 0 0 2px #a56f36;margin:8px}}
+/* Clock pictures in K-12 practice: a light face, sized to fit */
+.k12-pic{text-align:center}.k12-clock{width:min(210px,70%);height:auto;color:#3c0d19}.k12-face{fill:#fffaf1}
+/* Ten frames, fraction bars, shapes and rows: these pictures had no colors, so they could not be read */
+.k12-tenf{display:inline-grid;grid-template-columns:repeat(5,44px);border:3px solid #3c0d19;border-radius:8px;overflow:hidden;background:#fffaf1;max-width:100%}.k12-tf{width:44px;height:44px;border:1.5px solid #3c0d19;box-sizing:border-box;display:grid;place-items:center}.k12-tf.on::after{content:"";width:28px;height:28px;border-radius:50%;background:#c2410c}
+.k12-bar{width:min(340px,100%)}.k12-sh{fill:#c2410c;stroke:#3c0d19;stroke-width:1.5}.k12-un{fill:#fffaf1;stroke:#3c0d19;stroke-width:1.5}
+.k12-shape{width:130px}.k12-shape>*{fill:#f0b429;stroke:#3c0d19;stroke-width:3;stroke-linejoin:round}.k12-em{display:inline-block;margin:0 3px}.k12-gap{display:inline-block;width:16px}.k12-row{line-height:1.25;white-space:nowrap}
+@media print{.k12-tf.on::after,.k12-sh,.k12-un,.k12-shape>*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}@media(forced-colors:active){.k12-tf.on::after{background:CanvasText}}
+
 /* ===== The animated lesson scene (scene.css): a classroom at sunset, a big board, and the teacher ===== */
 .sv{border-radius:22px;overflow:hidden;border:0;background:var(--paper);box-shadow:var(--elev2)}
 .sv-set{position:relative;container-type:inline-size;padding:18px 18px 0;background:linear-gradient(#6d1b35,#8a2c46 62%,#5a3322 62%,#74452d);overflow:hidden}
@@ -2625,8 +2636,8 @@ h1,h2,main h3{font-family:var(--serif);font-weight:600;letter-spacing:-.018em;te
 /* the teacher stands in the room and speaks in a caption card */
 .sv-set{display:grid;grid-template-columns:27% 1fr;column-gap:18px;grid-template-rows:auto auto}.sv-set .sv-stage,.sv-set .sv-stage.light{grid-area:1/2;margin:0}.sv-set .sv-talk{display:contents}
 .sv-set .sv-av{position:relative;grid-area:1/1/3/2;align-self:end;width:100%;max-width:none;filter:drop-shadow(0 6px 10px #0005)}.sv-set .sv-av svg{width:100%;height:auto;display:block}
-.sv-set .sv-cap{position:relative;grid-area:2/2;min-height:4.7em;max-height:7.6em;overflow:auto;margin:16px 0 18px;padding:12px 18px;border-radius:16px;background:#2b0610;color:#fff;font-size:clamp(1.02rem,2.1cqi,1.3rem);line-height:1.45}
-@media(max-width:760px){.sv-set{padding:12px 12px 0;column-gap:8px;grid-template-columns:28% 1fr;background:linear-gradient(#6d1b35,#8a2c46 78%,#5a3322 78%,#74452d)}.sv-window{display:none}.sv-set .sv-stage,.sv-set .sv-stage.light{grid-area:1/1/2/3;aspect-ratio:1/1.02;border-width:9px}.sv-set .sv-av{grid-area:2/1}.sv-set .sv-cap{margin:14px 0 12px;padding:10px 13px;min-height:7.3em;max-height:8.8em}.bt-pics{gap:2cqi}.bt-pics.n3 figure{flex-basis:31cqi}.bt{inset:12cqi 3cqi 13cqi}.sv-set .sv-slide{padding:6cqi 6cqi 14cqi}}
+.sv-set .sv-cap{position:relative;grid-area:2/2;min-height:6em;max-height:10.5em;overflow:auto;margin:16px 0 18px;padding:12px 18px;border-radius:16px;background:#2b0610;color:#fff;font-size:clamp(1.02rem,2.1cqi,1.3rem);line-height:1.45}
+@media(max-width:760px){.sv-set{padding:12px 12px 0;column-gap:8px;grid-template-columns:28% 1fr;background:linear-gradient(#6d1b35,#8a2c46 78%,#5a3322 78%,#74452d)}.sv-window{display:none}.sv-set .sv-stage,.sv-set .sv-stage.light{grid-area:1/1/2/3;aspect-ratio:1/1.02;border-width:9px}.sv-set .sv-av{grid-area:2/1}.sv-set .sv-cap{margin:14px 0 12px;padding:10px 13px;min-height:8.8em;max-height:13.5em}.bt-pics{gap:2cqi}.bt-pics.n3 figure{flex-basis:31cqi}.bt{inset:12cqi 3cqi 13cqi}.sv-set .sv-slide{padding:6cqi 6cqi 14cqi}}
 .bt-pics.n3 figcaption{font-size:clamp(.92rem,3cqi,1.4rem);white-space:nowrap}.sv-set :is(.k-title,.k-end) .sv-open{aspect-ratio:580/250;flex:none}.sv-set :is(.k-title,.k-end) .sv-logo{display:none}.sv-set :is(.k-title,.k-end) .sv-slide h3{font-size:clamp(1.2rem,4.4cqi,2.2rem)}.sv-set .k-title .sv-slide p:last-of-type{font-size:1rem!important}.sv-set .k-title .sv-num{display:none}
 .sv-set .sv-cap{color:#fff!important;opacity:1}.sv-set .sv-beats p{line-height:1.2;max-width:none}.bt:not(.wordsonly) .bt-line{font-size:clamp(1.05rem,4cqi,1.9rem)}.sv-set .sv-num{pointer-events:none}
 .sv-set :is(.k-title,.k-end) .sv-slide{min-height:0;height:100%;padding-bottom:4cqi;overflow:hidden}.sv-set :is(.k-title,.k-end) .sv-open{flex:1 1 0;min-height:30%;aspect-ratio:auto}.sv-set :is(.k-title,.k-end) .sv-slide :is(h3,p){flex:none;margin:0;line-height:1.2}.sv-set :is(.k-title,.k-end) .sv-kicker{font-size:.98rem!important}
@@ -2634,6 +2645,7 @@ h1,h2,main h3{font-family:var(--serif);font-weight:600;letter-spacing:-.018em;te
 .sv-expanded .sv-set,.sv:fullscreen .sv-set{min-height:calc(100dvh - 190px)}.sv:fullscreen{overflow:auto}.sv:fullscreen .sv-stage,.sv-expanded .sv-stage{width:auto!important;max-width:none!important;max-height:72dvh}
 @media(prefers-reduced-motion:reduce){.sv-set *{animation:none!important}}
 @media(forced-colors:active){.sv-set,.sv-stage,.sv-cap{background:Canvas!important;color:CanvasText!important}}
+.sv-set .sv-cap:focus-visible{outline:3px solid #ffc93c;outline-offset:2px}
 
 /* ===== ACCESSIBILITY (WCAG 2.2 AA) — quality.js. Keep this block last so it wins. ===== */
 :root{--field:#8f8072}
@@ -2714,7 +2726,7 @@ label.chk{display:flex;gap:10px;align-items:flex-start;font-weight:normal}label.
 </div>
 </div>
 <nav class="tabs" id="tabs" aria-label="Quick navigation"></nav>
-<script src="app-4095e38b933a.js"></script>
+<script src="app-90aa4b9d9350.js"></script>
 <script src="access.js" defer></script>
 </body>
 </html>

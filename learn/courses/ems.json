@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "health",
   "division": "original",
-  "title": "Emergency Medical Services Career Foundations",
+  "title": "Introduction to Emergency Medical Services (EMS)",
   "tagline": "Explore EMT and paramedic roles, system communication and training pathways without emergency-response instructions.",
-  "description": "Explore EMT and paramedic roles, system communication and training pathways without emergency-response instructions. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "description": "Explore EMT and paramedic roles, system communication and training pathways without emergency-response instructions. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
   "objectives": [
     "Explain eMS systems and apply the key distinction to a fictional or authorized study example.",
     "Explain communication and readiness and apply the key distinction to a fictional or authorized study example.",
     "Explain credential planning and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Name the levels of EMS workers and what sets them apart.",
+    "Explain why rescuers check the scene before they help.",
+    "List the steps to become an EMT and the hard parts of the job."
   ],
   "refs": [
     [
@@ -22,7 +25,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "EMS systems",
@@ -546,6 +549,195 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "Who comes when you call 911",
+          "objective": "Name the levels of EMS workers and what sets them apart.",
+          "content": "In the United States there are four main levels. Emergency medical responders give first help until others come. EMTs give basic life support and take people to the hospital.\n\nAdvanced EMTs have more training and can do a few more things. Paramedics have the most. They can give many medicines and read heart rhythms.\n\nEach state sets its own rules. Most use tests from the National Registry.\n\nDispatchers are part of the team too. Their calm questions start the help before the wheels turn.",
+          "example": "A caller says, \"My dad fell and won't answer me.\" The dispatcher asks for the address first. If the call drops, help can still come. Then she asks if he is breathing and tells the caller what to do.",
+          "apply": "Write the first three things you would tell a 911 dispatcher.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "EMT",
+              "d": "Emergency medical technician."
+            },
+            {
+              "t": "Paramedic",
+              "d": "The EMS worker with the most training."
+            },
+            {
+              "t": "Dispatcher",
+              "d": "The person who answers the call and sends help."
+            }
+          ],
+          "teach": {
+            "talk": "The ambulance door opens, and two people step out. They may have very different training."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write the first three things you would tell a 911 dispatcher.",
+              "answer": "Where you are, what happened, and whether the person is awake and breathing."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why does a dispatcher ask for the address first?",
+              "choices": [
+                "To fill time",
+                "Help can still come if the call drops",
+                "To send a bill"
+              ],
+              "answer": 1,
+              "explanation": "The place is the one fact they must have.",
+              "whyNot": [
+                [
+                  "To fill time",
+                  "Every question has a purpose."
+                ],
+                [
+                  "To send a bill",
+                  "A bill is not the reason."
+                ]
+              ],
+              "category": "Who comes when you call 911"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Is it safe to go in?",
+          "objective": "Explain why rescuers check the scene before they help.",
+          "content": "The first question is always, \"Is it safe?\" Look for traffic, fire, wires, smoke, water, weapons and angry people. If it is not safe, wait for the right team.\n\nNext: How many people are hurt? Do we need more help? What happened here? A bent steering wheel or a tall ladder tells a story.\n\nRescuers put on gloves, and more if needed.\n\nThis feels slow. It takes a few seconds. It keeps the helpers able to help.",
+          "example": "A crew arrives at a crash and sees one hurt driver. They look again and see a child's seat in the back, empty, with the door open. Looking twice helps them find the child near the trees.",
+          "apply": "You find someone on a kitchen floor and smell gas. What is the danger, and what should you do?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Scene safety",
+              "d": "Checking for danger before you go in."
+            },
+            {
+              "t": "Protective gear",
+              "d": "Gloves, masks and other things that protect you."
+            },
+            {
+              "t": "Clue",
+              "d": "Something at the scene that tells what happened."
+            }
+          ],
+          "teach": {
+            "talk": "A man is lying next to a downed wire. You want to run to him. If you do, there may be two people lying there."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "You find someone on a kitchen floor and smell gas. What is the danger, and what should you do?",
+              "answer": "Gas can explode or poison you too. Get outside, move others away if it is safe, and call 911 from outside. Do not flip switches."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should a rescuer do before anything else?",
+              "choices": [
+                "Run to the person",
+                "Take a photo",
+                "Make sure the scene is safe"
+              ],
+              "answer": 2,
+              "explanation": "A hurt rescuer cannot help anyone.",
+              "whyNot": [
+                [
+                  "Run to the person",
+                  "That may add another victim."
+                ],
+                [
+                  "Take a photo",
+                  "That helps no one right now."
+                ]
+              ],
+              "category": "Is it safe to go in?"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "What the job asks of you",
+          "objective": "List the steps to become an EMT and the hard parts of the job.",
+          "content": "Most EMT courses take a few months. You learn in class, in a lab and on ride-alongs. Then you take a thinking test and a skills test, and apply to your state.\n\nYou will need CPR training, a driver's license, a background check and a body that can lift and carry.\n\nThe hours are long. You will see sad things. Strong people talk about it. Good crews look out for each other, and many services have people to talk to.\n\nSome stay EMTs. Others go on to be paramedics, nurses or firefighters.",
+          "example": "Dre compares two courses. One costs $1,200 and is approved by the state. The other costs $700, and its website does not say. He calls the state EMS office. The cheaper one is not approved, so he would not be allowed to test.",
+          "apply": "Look up your state's EMS office. Write one question you would ask them.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "CPR",
+              "d": "Pushing on the chest to keep blood moving when a heart has stopped."
+            },
+            {
+              "t": "Ride-along",
+              "d": "Going out with a real crew to learn."
+            },
+            {
+              "t": "Approved course",
+              "d": "One your state accepts."
+            }
+          ],
+          "teach": {
+            "talk": "Lights and sirens are about ten percent of it. The rest is driving, cleaning, lifting, writing and being kind at 4 a.m."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Look up your state's EMS office. Write one question you would ask them.",
+              "answer": "Sample: \"Is this course approved, and what do I need before I can take the test?\""
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should you check before you pay for an EMT course?",
+              "choices": [
+                "That the state approves it",
+                "That it has a fast ambulance",
+                "That it has no skills test"
+              ],
+              "answer": 0,
+              "explanation": "If not, you may not be able to test.",
+              "whyNot": [
+                [
+                  "That it has a fast ambulance",
+                  "That does not make the course count."
+                ],
+                [
+                  "That it has no skills test",
+                  "Skills tests are part of the job."
+                ]
+              ],
+              "category": "What the job asks of you"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -704,22 +896,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "Why does a dispatcher ask for the address first?",
+      "choices": [
+        "To fill time",
+        "Help can still come if the call drops",
+        "To send a bill"
+      ],
+      "answer": 1,
+      "explanation": "The place is the one fact they must have.",
+      "whyNot": [
+        [
+          "To fill time",
+          "Every question has a purpose."
+        ],
+        [
+          "To send a bill",
+          "A bill is not the reason."
+        ]
+      ],
+      "category": "Who comes when you call 911"
+    },
+    {
+      "q": "What should a rescuer do before anything else?",
+      "choices": [
+        "Run to the person",
+        "Take a photo",
+        "Make sure the scene is safe"
+      ],
+      "answer": 2,
+      "explanation": "A hurt rescuer cannot help anyone.",
+      "whyNot": [
+        [
+          "Run to the person",
+          "That may add another victim."
+        ],
+        [
+          "Take a photo",
+          "That helps no one right now."
+        ]
+      ],
+      "category": "Is it safe to go in?"
+    },
+    {
+      "q": "What should you check before you pay for an EMT course?",
+      "choices": [
+        "That the state approves it",
+        "That it has a fast ambulance",
+        "That it has no skills test"
+      ],
+      "answer": 0,
+      "explanation": "If not, you may not be able to test.",
+      "whyNot": [
+        [
+          "That it has a fast ambulance",
+          "That does not make the course count."
+        ],
+        [
+          "That it has no skills test",
+          "Skills tests are part of the job."
+        ]
+      ],
+      "category": "What the job asks of you"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

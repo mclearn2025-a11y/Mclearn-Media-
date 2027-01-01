@@ -2,7 +2,7 @@
 == loop-start | The skilled trades loop
 Welcome to the skilled trades loop!
 Hard hats on. This bus makes nine stops, one for every course in our School of Skilled Trades.
-Five are full courses with thirty lessons each. Four are short introductions that help you choose.
+Five are full courses with thirty lessons each. Four are introductory classes that help you choose.
 Everything here is study and preparation. Hands-on training, cards and licenses come from approved trainers, employers and your state.
 All aboard. Let's go to work.
 == jobsite_safety | Jobsite Safety
@@ -36,17 +36,17 @@ Study furnaces, heat pumps, ducts, wiring diagrams and carbon monoxide safety.
 A full unit helps you prepare for the EPA 608 exam, which technicians must pass before they handle refrigerants.
 Your final project is planning a heat pump replacement.
 == automotive | Automotive Service
-Stop six is {automotive|Automotive Service}, a short introduction.
+Stop six is {automotive|Automotive Service}, an introductory class.
 See how the main systems in a vehicle work together.
 Learn how technicians use evidence, not guesses, to find a problem.
 Then compare the training paths into the trade.
 == welding | Welding and Fabrication
-Stop seven is {welding|Welding and Fabrication}, another short introduction.
+Stop seven is {welding|Welding and Fabrication}, another introductory class.
 Learn to read a shop drawing, and what good quality looks like.
 We don't teach you to weld on a screen. That takes a booth, safety gear and a qualified teacher beside you.
 We help you find an apprenticeship and know what to ask.
 == industrial | Industrial Maintenance
-Stop eight is {industrial|Industrial Maintenance}, a short introduction to the people who keep factories running.
+Stop eight is {industrial|Industrial Maintenance}, an introductory class about the people who keep factories running.
 Learn the words for reliability, sensors and automation.
 Study work orders, and look for the pattern in a machine's breakdowns.
 Then compare technical training programs near you.
@@ -57,6 +57,6 @@ Learn why careful measurements and records matter.
 Then find out how water operators get certified where you live.
 == loop-finish | Pick your trade
 And that's the skilled trades loop.
-Not sure yet? Take a short introduction first. Ready to go deep? Choose a full course.
+Not sure yet? Take an introductory class first. Ready to go deep? Choose a full course.
 Learn the ideas here. Then get your hands on the work with a trainer, an employer or an apprenticeship.
 Learn something. Build something. Move forward. See you on the job!

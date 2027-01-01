@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "health",
   "division": "original",
-  "title": "Patient Safety and Infection Prevention Foundations",
+  "title": "Introduction to Patient Safety and Infection Prevention",
   "tagline": "Understand patient safety culture, infection prevention concepts and reporting boundaries.",
-  "description": "Understand patient safety culture, infection prevention concepts and reporting boundaries. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "description": "Understand patient safety culture, infection prevention concepts and reporting boundaries. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
   "objectives": [
     "Explain safety culture and apply the key distinction to a fictional or authorized study example.",
     "Explain infection prevention concepts and apply the key distinction to a fictional or authorized study example.",
     "Explain learning from incidents and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Name the links in the chain of infection and ways to break it.",
+    "Explain when and how to clean your hands.",
+    "Explain how systems can stop mistakes before they hurt someone."
   ],
   "refs": [
     [
@@ -26,7 +29,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Safety culture",
@@ -574,6 +577,207 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "How germs travel",
+          "objective": "Name the links in the chain of infection and ways to break it.",
+          "content": "Think of a chain. There is a germ. It lives somewhere, such as a person or a sink. It finds a way out, such as a cough. It travels, often on hands. It finds a way in, such as the mouth or a cut. Then it finds a person whose body cannot fight it well.\n\nBreak any link, and the chain stops. Cover a cough. Clean a table. Wash your hands. Get vaccinated. Cover a wound.\n\nHands are the most common ride. That is why clean hands are the simplest way to stop infections.",
+          "example": "A nurse helps Mr. A, then goes to Mrs. B without cleaning her hands. Germs ride along. Clean hands between the two would have taken away the ride.",
+          "apply": "Which link does each one break? Cleaning hands. Covering a wound.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Infection",
+              "d": "When germs get into the body and grow."
+            },
+            {
+              "t": "Chain of infection",
+              "d": "The steps a germ takes to spread."
+            },
+            {
+              "t": "Transmission",
+              "d": "How a germ gets from one place to another."
+            }
+          ],
+          "teach": {
+            "talk": "A germ needs a ride. Take away the ride, and it goes nowhere."
+          },
+          "sources": [
+            [
+              "OSHA — bloodborne pathogens and workplace safeguards",
+              "https://www.osha.gov/bloodborne-pathogens/general"
+            ],
+            [
+              "BLS — healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Which link does each one break? Cleaning hands. Covering a wound.",
+              "answer": "Cleaning hands stops the ride. Covering a wound closes the way in."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What is the most common way germs travel in a hospital?",
+              "choices": [
+                "Through the phone line",
+                "On sunshine",
+                "On hands"
+              ],
+              "answer": 2,
+              "explanation": "Hands touch people and things all day.",
+              "whyNot": [
+                [
+                  "Through the phone line",
+                  "Germs do not travel by wire."
+                ],
+                [
+                  "On sunshine",
+                  "Sunlight does not carry germs to people."
+                ]
+              ],
+              "category": "How germs travel"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Clean hands, the right way",
+          "objective": "Explain when and how to clean your hands.",
+          "content": "Wet your hands, add soap and rub for at least 20 seconds. Get the backs, between the fingers, the thumbs and under the nails. Rinse and dry.\n\nHand rub with at least 60 percent alcohol works well when hands are not dirty. Rub until dry. Use soap and water when hands look dirty, after the bathroom, and for some germs that alcohol does not kill, such as C. diff.\n\nIn health care, clean your hands before you touch a patient, before a clean task, after body fluids, after you touch a patient and after you touch their things. Gloves do not replace this.",
+          "example": "A worker takes off his gloves and goes to lunch. Gloves can have tiny holes, and hands can get dirty as gloves come off. He cleans his hands first. That is the habit.",
+          "apply": "Your hands look dirty. Soap or hand rub?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Hand hygiene",
+              "d": "Cleaning your hands with soap or hand rub."
+            },
+            {
+              "t": "C. diff",
+              "d": "A germ that causes bad diarrhea and is not killed by alcohol rub."
+            },
+            {
+              "t": "Friction",
+              "d": "Rubbing, which lifts germs off."
+            }
+          ],
+          "teach": {
+            "talk": "You washed your hands this morning. When did you last do it well?"
+          },
+          "sources": [
+            [
+              "OSHA — bloodborne pathogens and workplace safeguards",
+              "https://www.osha.gov/bloodborne-pathogens/general"
+            ],
+            [
+              "BLS — healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Your hands look dirty. Soap or hand rub?",
+              "answer": "Soap and water. Hand rub does not work well on dirty hands."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "When should a worker clean his hands after wearing gloves?",
+              "choices": [
+                "Every time, right after taking them off",
+                "Never, gloves are enough",
+                "Once a day"
+              ],
+              "answer": 0,
+              "explanation": "Gloves can leak, and hands can get dirty.",
+              "whyNot": [
+                [
+                  "Never, gloves are enough",
+                  "Gloves do not replace clean hands."
+                ],
+                [
+                  "Once a day",
+                  "Germs move all day long."
+                ]
+              ],
+              "category": "Clean hands, the right way"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Why smart people make mistakes",
+          "objective": "Explain how systems can stop mistakes before they hurt someone.",
+          "content": "People make mistakes, even careful ones. Tired people make more. So safe places build layers: checklists, scanners, two people checking, clear labels.\n\nThink of slices of cheese with holes. Each layer has holes. Stack enough of them, and a mistake rarely gets all the way through.\n\nWhen something goes wrong, or almost does, report it. Ask \"How did this happen?\" before \"Who did it?\" Then fix the cause.\n\nThat does not mean anything goes. Someone who breaks safety rules on purpose still has to answer for it.",
+          "example": "Five falls happened by the same bathroom. The first idea was to remind staff to be careful. Then someone looked at the light. It was out. They fixed a bulb, and the falls stopped.",
+          "apply": "Think of a mistake you made lately. What in the place or the steps made it easy to happen?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "System",
+              "d": "The way people, tools and steps work together."
+            },
+            {
+              "t": "Near miss",
+              "d": "A mistake that was caught in time."
+            },
+            {
+              "t": "Root cause",
+              "d": "The real reason something went wrong."
+            }
+          ],
+          "teach": {
+            "talk": "A good nurse gave the wrong medicine. Fire her? Or ask why two boxes looked exactly alike?"
+          },
+          "sources": [
+            [
+              "OSHA — bloodborne pathogens and workplace safeguards",
+              "https://www.osha.gov/bloodborne-pathogens/general"
+            ],
+            [
+              "BLS — healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Think of a mistake you made lately. What in the place or the steps made it easy to happen?",
+              "answer": "Sample: I left my lunch at home, because I pack it in the kitchen and leave by the side door. I could hang my bag by that door."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "A worker almost gives the wrong medicine but catches it. What should happen next?",
+              "choices": [
+                "Punish the worker",
+                "Report it and look for the cause",
+                "Forget it, no one was hurt"
+              ],
+              "answer": 1,
+              "explanation": "Next time someone may not catch it.",
+              "whyNot": [
+                [
+                  "Punish the worker",
+                  "She caught it. Fix what made it easy."
+                ],
+                [
+                  "Forget it, no one was hurt",
+                  "The same trap is still there."
+                ]
+              ],
+              "category": "Why smart people make mistakes"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -732,22 +936,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "What is the most common way germs travel in a hospital?",
+      "choices": [
+        "Through the phone line",
+        "On sunshine",
+        "On hands"
+      ],
+      "answer": 2,
+      "explanation": "Hands touch people and things all day.",
+      "whyNot": [
+        [
+          "Through the phone line",
+          "Germs do not travel by wire."
+        ],
+        [
+          "On sunshine",
+          "Sunlight does not carry germs to people."
+        ]
+      ],
+      "category": "How germs travel"
+    },
+    {
+      "q": "When should a worker clean his hands after wearing gloves?",
+      "choices": [
+        "Every time, right after taking them off",
+        "Never, gloves are enough",
+        "Once a day"
+      ],
+      "answer": 0,
+      "explanation": "Gloves can leak, and hands can get dirty.",
+      "whyNot": [
+        [
+          "Never, gloves are enough",
+          "Gloves do not replace clean hands."
+        ],
+        [
+          "Once a day",
+          "Germs move all day long."
+        ]
+      ],
+      "category": "Clean hands, the right way"
+    },
+    {
+      "q": "A worker almost gives the wrong medicine but catches it. What should happen next?",
+      "choices": [
+        "Punish the worker",
+        "Report it and look for the cause",
+        "Forget it, no one was hurt"
+      ],
+      "answer": 1,
+      "explanation": "Next time someone may not catch it.",
+      "whyNot": [
+        [
+          "Punish the worker",
+          "She caught it. Fix what made it easy."
+        ],
+        [
+          "Forget it, no one was hurt",
+          "The same trap is still there."
+        ]
+      ],
+      "category": "Why smart people make mistakes"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

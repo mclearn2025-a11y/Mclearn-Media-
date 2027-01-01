@@ -1,8 +1,8 @@
 {
 "stops": {
 "intro": {
-"f": "intro.31245f6dfd.mp3",
-"d": 33.67,
+"f": "intro.8f077d1706.mp3",
+"d": 33.88,
 "t": [
 [
 0.15,
@@ -14,19 +14,19 @@
 ],
 [
 7.69,
-17.59
+17.8
 ],
 [
-18.01,
-27.91
+18.22,
+28.12
 ],
 [
-28.33,
-31.5
+28.54,
+31.72
 ],
 [
-31.92,
-33.25
+32.14,
+33.46
 ]
 ]
 },
@@ -99,8 +99,8 @@
 ]
 },
 "trades": {
-"f": "trades.97b7f86a28.mp3",
-"d": 44.27,
+"f": "trades.a6ce827d47.mp3",
+"d": 44.4,
 "t": [
 [
 0.15,
@@ -116,15 +116,15 @@
 ],
 [
 22.79,
-30.02
+30.15
 ],
 [
-30.44,
-38.05
+30.57,
+38.18
 ],
 [
-38.47,
-43.85
+38.6,
+43.98
 ]
 ]
 },
@@ -211,8 +211,8 @@
 ]
 },
 "health": {
-"f": "health.3c3b1b0ae5.mp3",
-"d": 69.68,
+"f": "health.eea55713f6.mp3",
+"d": 69.96,
 "t": [
 [
 0.15,
@@ -224,31 +224,31 @@
 ],
 [
 13.77,
-25.1
+25.37
 ],
 [
-25.52,
-34.33
+25.79,
+34.6
 ],
 [
-34.75,
-45.01
+35.02,
+45.29
 ],
 [
-45.43,
-51.85
+45.71,
+52.13
 ],
 [
-52.27,
-56.2
+52.55,
+56.47
 ],
 [
-56.62,
-61.71
+56.89,
+61.99
 ],
 [
-62.13,
-69.26
+62.41,
+69.54
 ]
 ]
 },
@@ -385,8 +385,8 @@
 ]
 },
 "loop-start": {
-"f": "loop-start.23453ed582.mp3",
-"d": 25.76,
+"f": "loop-start.0e5212065e.mp3",
+"d": 25.91,
 "t": [
 [
 0.15,
@@ -398,15 +398,15 @@
 ],
 [
 8.52,
-14.32
+14.47
 ],
 [
-14.74,
-23.15
+14.89,
+23.3
 ],
 [
-23.57,
-25.34
+23.72,
+25.49
 ]
 ]
 },
@@ -541,68 +541,68 @@
 ]
 },
 "automotive": {
-"f": "automotive.e844a2a03b.mp3",
-"d": 14.44,
+"f": "automotive.b8b8a32897.mp3",
+"d": 14.54,
 "t": [
 [
 0.15,
-3.5
+3.61
 ],
 [
-3.92,
-6.71
+4.03,
+6.82
 ],
 [
-7.13,
-11.32
+7.24,
+11.42
 ],
 [
-11.74,
-14.02
+11.84,
+14.12
 ]
 ]
 },
 "welding": {
-"f": "welding.623fe492de.mp3",
-"d": 18.17,
+"f": "welding.902dd90afa.mp3",
+"d": 18.3,
 "t": [
 [
 0.15,
-4.4
+4.52
 ],
 [
-4.82,
-8.06
+4.94,
+8.19
 ],
 [
-8.48,
-14.39
+8.61,
+14.52
 ],
 [
-14.81,
-17.75
+14.94,
+17.88
 ]
 ]
 },
 "industrial": {
-"f": "industrial.81c24d34e0.mp3",
-"d": 17.38,
+"f": "industrial.1a96ac6480.mp3",
+"d": 17.7,
 "t": [
 [
 0.15,
-5.85
+6.17
 ],
 [
-6.27,
-9.64
+6.59,
+9.96
 ],
 [
-10.06,
-13.88
+10.38,
+14.2
 ],
 [
-14.3,
-16.96
+14.62,
+17.28
 ]
 ]
 },
@@ -629,8 +629,8 @@
 ]
 },
 "loop-finish": {
-"f": "loop-finish.8390bd7c44.mp3",
-"d": 17.66,
+"f": "loop-finish.666bd73037.mp3",
+"d": 17.74,
 "t": [
 [
 0.15,
@@ -638,15 +638,15 @@
 ],
 [
 2.26,
-7.18
+7.27
 ],
 [
-7.6,
-13.26
+7.69,
+13.34
 ],
 [
-13.68,
-17.24
+13.76,
+17.32
 ]
 ]
 }
@@ -737,20 +737,20 @@
 "d": 7.08
 },
 "automotive": {
-"f": "c-automotive.488a540d0f.mp3",
-"d": 6.4
+"f": "c-automotive.8fb5710017.mp3",
+"d": 6.76
 },
 "industrial": {
-"f": "c-industrial.b444479165.mp3",
-"d": 6.63
-},
-"utility": {
-"f": "c-utility.555d8b931a.mp3",
+"f": "c-industrial.95d308d7cf.mp3",
 "d": 6.89
 },
+"utility": {
+"f": "c-utility.2944d814a3.mp3",
+"d": 7.16
+},
 "welding": {
-"f": "c-welding.7b6a6d8d84.mp3",
-"d": 7.23
+"f": "c-welding.99d5e2e5f9.mp3",
+"d": 7.63
 },
 "entrepreneurship": {
 "f": "c-entrepreneurship.9b37df6bd3.mp3",
@@ -841,124 +841,124 @@
 "d": 5.44
 },
 "adn": {
-"f": "c-adn.9533731687.mp3",
-"d": 5.44
+"f": "c-adn.2021ad758d.mp3",
+"d": 5.73
 },
 "billing_coding": {
-"f": "c-billing_coding.81ae621dbd.mp3",
-"d": 6.54
+"f": "c-billing_coding.ff4c96a4d3.mp3",
+"d": 6.78
 },
 "biomed_tech": {
-"f": "c-biomed_tech.84b0604354.mp3",
-"d": 6.14
+"f": "c-biomed_tech.7834c05e6c.mp3",
+"d": 6.57
 },
 "bloodborne": {
-"f": "c-bloodborne.c845a2fcf7.mp3",
-"d": 6.5
+"f": "c-bloodborne.3152c3a18b.mp3",
+"d": 6.8
 },
 "bsn": {
-"f": "c-bsn.91c6fef574.mp3",
-"d": 6.97
+"f": "c-bsn.79c5391919.mp3",
+"d": 7.23
 },
 "community_health": {
-"f": "c-community_health.9b4475d66d.mp3",
-"d": 6.54
+"f": "c-community_health.44c0fe56bb.mp3",
+"d": 6.93
 },
 "dental_assistant": {
-"f": "c-dental_assistant.1b85713d7a.mp3",
-"d": 6.27
+"f": "c-dental_assistant.0ca38fcfd1.mp3",
+"d": 6.59
 },
 "ekg": {
-"f": "c-ekg.75c0c5b469.mp3",
-"d": 5.93
+"f": "c-ekg.fa4dbb10ef.mp3",
+"d": 6.42
 },
 "ems": {
-"f": "c-ems.e8cf859857.mp3",
-"d": 7.01
+"f": "c-ems.1f01279f2f.mp3",
+"d": 7.36
 },
 "health_admin": {
-"f": "c-health_admin.bc49e3e809.mp3",
-"d": 6.05
-},
-"hipaa": {
-"f": "c-hipaa.b1d4df220d.mp3",
-"d": 5.12
-},
-"home_health": {
-"f": "c-home_health.ecdf8107b0.mp3",
-"d": 5.54
-},
-"imaging": {
-"f": "c-imaging.4fb0868ded.mp3",
-"d": 6.52
-},
-"lab_tech": {
-"f": "c-lab_tech.ccfd042eef.mp3",
-"d": 6.27
-},
-"long_term_care": {
-"f": "c-long_term_care.84e2080ea9.mp3",
-"d": 5.88
-},
-"lpn": {
-"f": "c-lpn.6051b2e20e.mp3",
-"d": 6.5
-},
-"medical_assistant": {
-"f": "c-medical_assistant.42226e4067.mp3",
-"d": 5.37
-},
-"mental_health": {
-"f": "c-mental_health.91434a42f0.mp3",
-"d": 7.4
-},
-"ot": {
-"f": "c-ot.5da4477ab6.mp3",
-"d": 6.82
-},
-"patient_care_tech": {
-"f": "c-patient_care_tech.d8d0f20c0e.mp3",
+"f": "c-health_admin.202228d127.mp3",
 "d": 6.61
 },
+"hipaa": {
+"f": "c-hipaa.9302fa0b4b.mp3",
+"d": 5.39
+},
+"home_health": {
+"f": "c-home_health.a37d7bfa59.mp3",
+"d": 5.84
+},
+"imaging": {
+"f": "c-imaging.289f7d40cc.mp3",
+"d": 6.82
+},
+"lab_tech": {
+"f": "c-lab_tech.9bc7f3ab90.mp3",
+"d": 6.63
+},
+"long_term_care": {
+"f": "c-long_term_care.a2bca3588c.mp3",
+"d": 6.2
+},
+"lpn": {
+"f": "c-lpn.fd084da860.mp3",
+"d": 6.8
+},
+"medical_assistant": {
+"f": "c-medical_assistant.fa5f4e63d3.mp3",
+"d": 5.82
+},
+"mental_health": {
+"f": "c-mental_health.e9210e1ee5.mp3",
+"d": 7.72
+},
+"ot": {
+"f": "c-ot.e6c5633636.mp3",
+"d": 7.21
+},
+"patient_care_tech": {
+"f": "c-patient_care_tech.ae6d284b53.mp3",
+"d": 7.1
+},
 "patient_rights": {
-"f": "c-patient_rights.f876f3ce06.mp3",
-"d": 6.27
+"f": "c-patient_rights.b741b60f65.mp3",
+"d": 6.61
 },
 "patient_safety": {
-"f": "c-patient_safety.bae8a4922f.mp3",
-"d": 5.78
+"f": "c-patient_safety.3e5909fe06.mp3",
+"d": 6.14
 },
 "pharmacy_tech": {
-"f": "c-pharmacy_tech.ebaaefbfbc.mp3",
-"d": 7.27
+"f": "c-pharmacy_tech.3f1f209611.mp3",
+"d": 7.55
 },
 "phlebotomy": {
-"f": "c-phlebotomy.ad9d427961.mp3",
-"d": 5.67
+"f": "c-phlebotomy.57c628be9d.mp3",
+"d": 5.99
 },
 "pt": {
-"f": "c-pt.164b611c9d.mp3",
-"d": 5.33
+"f": "c-pt.4717337e34.mp3",
+"d": 5.65
 },
 "respiratory": {
-"f": "c-respiratory.0044d984d2.mp3",
-"d": 5.09
+"f": "c-respiratory.349b23b98d.mp3",
+"d": 5.54
 },
 "rn": {
-"f": "c-rn.f525256d13.mp3",
-"d": 6.16
+"f": "c-rn.b5e35a71ec.mp3",
+"d": 6.46
 },
 "rn_bsn": {
-"f": "c-rn_bsn.ca62ac80ad.mp3",
-"d": 6.29
+"f": "c-rn_bsn.24d7d0840c.mp3",
+"d": 6.61
 },
 "sterile_processing": {
-"f": "c-sterile_processing.6c76f38663.mp3",
-"d": 6.25
+"f": "c-sterile_processing.c09ae839ad.mp3",
+"d": 6.59
 },
 "surgical_tech": {
-"f": "c-surgical_tech.e68a73c413.mp3",
-"d": 5.67
+"f": "c-surgical_tech.3527c1f6b9.mp3",
+"d": 5.93
 },
 "tech_plus": {
 "f": "c-tech_plus.9c60091d5c.mp3",
@@ -973,36 +973,36 @@
 "d": 5.9
 },
 "it_support": {
-"f": "c-it_support.0b498c3b15.mp3",
-"d": 6.33
+"f": "c-it_support.7aef886957.mp3",
+"d": 6.67
 },
 "networking": {
-"f": "c-networking.d4ebe0177e.mp3",
-"d": 5.44
+"f": "c-networking.bb16bdd688.mp3",
+"d": 5.78
 },
 "cybersecurity": {
-"f": "c-cybersecurity.a9090f33d8.mp3",
-"d": 6.74
-},
-"cloud_foundations": {
-"f": "c-cloud_foundations.9c9f40655d.mp3",
-"d": 6.99
-},
-"data_analytics": {
-"f": "c-data_analytics.4f7c5ea9c6.mp3",
-"d": 5.41
-},
-"database": {
-"f": "c-database.896990c2e8.mp3",
+"f": "c-cybersecurity.77e31888bf.mp3",
 "d": 7.08
 },
+"cloud_foundations": {
+"f": "c-cloud_foundations.fa0b2ea0c0.mp3",
+"d": 7.36
+},
+"data_analytics": {
+"f": "c-data_analytics.44c91210c3.mp3",
+"d": 5.76
+},
+"database": {
+"f": "c-database.0cc1e7fa70.mp3",
+"d": 7.55
+},
 "web_dev": {
-"f": "c-web_dev.4427340af0.mp3",
-"d": 4.71
+"f": "c-web_dev.943966cc71.mp3",
+"d": 5.05
 },
 "project_management": {
-"f": "c-project_management.609f0da0b3.mp3",
-"d": 6.01
+"f": "c-project_management.b94d271bbe.mp3",
+"d": 6.29
 }
 }
 }

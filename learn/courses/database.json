@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "technology",
   "division": "original",
-  "title": "Database and SQL Foundations",
+  "title": "Introduction to Databases and SQL",
   "tagline": "Learn tables, constraints, SQL queries, safe updates and backups with local synthetic records.",
-  "description": "Learn tables, constraints, SQL queries, safe updates and backups with local synthetic records. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
+  "description": "Learn tables, constraints, SQL queries, safe updates and backups with local synthetic records. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
   "objectives": [
     "Explain tables and keys and apply the key distinction to a fictional or authorized study example.",
     "Explain read queries and apply the key distinction to a fictional or authorized study example.",
     "Explain updates and recovery and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Explain how tables and keys keep information from being repeated.",
+    "Read and write a simple SELECT question in SQL.",
+    "List three habits that protect data before you change it."
   ],
   "refs": [
     [
@@ -26,7 +29,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Tables and keys",
@@ -574,6 +577,207 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "Why not just use a spreadsheet?",
+          "objective": "Explain how tables and keys keep information from being repeated.",
+          "content": "A database splits information into tables. One table holds customers. Another holds orders. Each fact lives in one place.\n\nEvery customer gets an ID that never repeats. That is the primary key. Each order stores the customer's ID. That is a foreign key. It points back to the right person.\n\nChange the phone once, and every order is right.\n\nDatabases also let many people work at the same time and can refuse bad entries. Spreadsheets are still great for small, quick jobs.",
+          "example": "Customers: 7, Ana, 555-0100. Orders: 101, customer 7, $20; 102, customer 7, $35. Ana's phone is stored one time, and both orders still find it through the number 7.",
+          "apply": "A library has books and members. What two tables would you make, and what third table would record who has which book?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Table",
+              "d": "Rows and columns about one kind of thing."
+            },
+            {
+              "t": "Primary key",
+              "d": "An ID that never repeats in its table."
+            },
+            {
+              "t": "Foreign key",
+              "d": "An ID that points to a row in another table."
+            }
+          ],
+          "teach": {
+            "talk": "A shop lists a customer's phone on 40 orders. She gets a new phone. Now someone has to change it 40 times and not miss one."
+          },
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "A library has books and members. What two tables would you make, and what third table would record who has which book?",
+              "answer": "Books, Members and Loans. Loans stores a book ID, a member ID and dates."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Ana has 40 orders. In a good database, how many times is her phone number stored?",
+              "choices": [
+                "Never",
+                "Once",
+                "40 times"
+              ],
+              "answer": 1,
+              "explanation": "Orders point to her record by ID.",
+              "whyNot": [
+                [
+                  "Never",
+                  "The phone is stored, just in one place."
+                ],
+                [
+                  "40 times",
+                  "That is the repeating a database helps you avoid."
+                ]
+              ],
+              "category": "Why not just use a spreadsheet?"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Ask the database a question",
+          "objective": "Read and write a simple SELECT question in SQL.",
+          "content": "SQL is the language for talking to databases. SELECT says which columns. FROM says which table. WHERE says which rows. ORDER BY says how to sort.\n\nSELECT name, city FROM customers WHERE city = 'Brandon' ORDER BY name; gives a sorted list of people in Brandon.\n\nCOUNT counts rows. SUM adds them. GROUP BY makes one line for each group, such as sales for each month.\n\nSELECT only reads. It does not change anything, so it is the safest place to start.",
+          "example": "Orders has amounts 20, 35 and 45. SELECT SUM(amount) FROM orders WHERE amount > 30; skips the 20 and adds 35 + 45. The answer is 80.",
+          "apply": "Write a query that lists the title of every book with more than 300 pages. The table is books, with columns title and pages.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Query",
+              "d": "A question you ask a database."
+            },
+            {
+              "t": "WHERE",
+              "d": "The part that picks which rows."
+            },
+            {
+              "t": "COUNT",
+              "d": "Tells how many rows match."
+            }
+          ],
+          "teach": {
+            "talk": "SQL sounds scary. But read this out loud: \"Select name from customers where city is Brandon.\" You just read SQL."
+          },
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write a query that lists the title of every book with more than 300 pages. The table is books, with columns title and pages.",
+              "answer": "SELECT title FROM books WHERE pages > 300;"
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which part of a query picks only some of the rows?",
+              "choices": [
+                "FROM",
+                "ORDER BY",
+                "WHERE"
+              ],
+              "answer": 2,
+              "explanation": "It keeps the rows that match your rule.",
+              "whyNot": [
+                [
+                  "FROM",
+                  "It names the table."
+                ],
+                [
+                  "ORDER BY",
+                  "It sorts the rows. It does not pick them."
+                ]
+              ],
+              "category": "Ask the database a question"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Change data without breaking it",
+          "objective": "List three habits that protect data before you change it.",
+          "content": "UPDATE changes rows. DELETE removes them. Without a WHERE, they touch every row in the table.\n\nFirst habit: run a SELECT with the same WHERE and look at the rows you are about to change. Second: have a fresh backup, and know that it can be restored. Third: use a transaction, which lets you undo before you commit.\n\nPractice on a test copy, never on the real thing. Give each person only the access they need.\n\nIf something goes wrong, stop and tell someone right away. Quick honesty saves data.",
+          "example": "You plan to raise one price. SELECT * FROM items WHERE id = 12; shows one row. Good. Now UPDATE items SET price = 9 WHERE id = 12; changes one row. If the SELECT had shown 4,000 rows, you would have stopped.",
+          "apply": "What should you do before running DELETE FROM orders WHERE year = 2019?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "UPDATE",
+              "d": "Changes rows that are already there."
+            },
+            {
+              "t": "Backup",
+              "d": "A safe copy you can go back to."
+            },
+            {
+              "t": "Transaction",
+              "d": "A group of changes you can undo until you save them."
+            }
+          ],
+          "teach": {
+            "talk": "Someone forgot one word, WHERE, and changed every price in the store to $5. It happens to smart people. Habits stop it."
+          },
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "What should you do before running DELETE FROM orders WHERE year = 2019?",
+              "answer": "Run SELECT with the same WHERE to see the rows, check that there is a working backup, and make sure you have permission."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does UPDATE items SET price = 5; do?",
+              "choices": [
+                "Changes every price to 5",
+                "Changes one price",
+                "Only shows the prices"
+              ],
+              "answer": 0,
+              "explanation": "There is no WHERE, so it touches every row.",
+              "whyNot": [
+                [
+                  "Changes one price",
+                  "Without WHERE, nothing limits it to one row."
+                ],
+                [
+                  "Only shows the prices",
+                  "SELECT shows. UPDATE changes."
+                ]
+              ],
+              "category": "Change data without breaking it"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -732,22 +936,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "Ana has 40 orders. In a good database, how many times is her phone number stored?",
+      "choices": [
+        "Never",
+        "Once",
+        "40 times"
+      ],
+      "answer": 1,
+      "explanation": "Orders point to her record by ID.",
+      "whyNot": [
+        [
+          "Never",
+          "The phone is stored, just in one place."
+        ],
+        [
+          "40 times",
+          "That is the repeating a database helps you avoid."
+        ]
+      ],
+      "category": "Why not just use a spreadsheet?"
+    },
+    {
+      "q": "Which part of a query picks only some of the rows?",
+      "choices": [
+        "FROM",
+        "ORDER BY",
+        "WHERE"
+      ],
+      "answer": 2,
+      "explanation": "It keeps the rows that match your rule.",
+      "whyNot": [
+        [
+          "FROM",
+          "It names the table."
+        ],
+        [
+          "ORDER BY",
+          "It sorts the rows. It does not pick them."
+        ]
+      ],
+      "category": "Ask the database a question"
+    },
+    {
+      "q": "What does UPDATE items SET price = 5; do?",
+      "choices": [
+        "Changes every price to 5",
+        "Changes one price",
+        "Only shows the prices"
+      ],
+      "answer": 0,
+      "explanation": "There is no WHERE, so it touches every row.",
+      "whyNot": [
+        [
+          "Changes one price",
+          "Without WHERE, nothing limits it to one row."
+        ],
+        [
+          "Only shows the prices",
+          "SELECT shows. UPDATE changes."
+        ]
+      ],
+      "category": "Change data without breaking it"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

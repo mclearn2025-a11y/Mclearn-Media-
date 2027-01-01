@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "technology",
   "division": "original",
-  "title": "IT Support and Computer Technician Foundations",
+  "title": "Introduction to IT Support",
   "tagline": "Learn reproducible troubleshooting, hardware and software vocabulary, tickets and basic secure support.",
-  "description": "Learn reproducible troubleshooting, hardware and software vocabulary, tickets and basic secure support. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
+  "description": "Learn reproducible troubleshooting, hardware and software vocabulary, tickets and basic secure support. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee.",
   "objectives": [
     "Explain troubleshooting sequence and apply the key distinction to a fictional or authorized study example.",
     "Explain hardware and operating systems and apply the key distinction to a fictional or authorized study example.",
     "Explain support tickets and permissions and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Name the main parts of a computer and what each does.",
+    "Use a simple set of steps to solve a computer problem.",
+    "Sort help requests by how urgent they are."
   ],
   "refs": [
     [
@@ -26,7 +29,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Troubleshooting sequence",
@@ -574,6 +577,207 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "What is inside a computer",
+          "objective": "Name the main parts of a computer and what each does.",
+          "content": "The processor, or CPU, does the work. Memory, or RAM, holds what you are using right now. It is emptied when the power goes off.\n\nStorage, such as an SSD, keeps your files when the power is off. The motherboard connects everything. The power supply feeds it.\n\nThink of a kitchen. The CPU is the cook. RAM is the counter space. Storage is the pantry. With a tiny counter, even a great cook slows down.\n\nThe operating system, such as Windows or macOS, is the manager that lets programs share these parts.",
+          "example": "A laptop crawls when 30 browser tabs are open, but it is quick with two. The counter is full. That points to memory, not to a virus. Closing tabs is a free test before anyone buys parts.",
+          "apply": "Your computer says \"storage almost full.\" Which part is that, and what is one safe thing to try?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "CPU",
+              "d": "The part that does the computer's work."
+            },
+            {
+              "t": "RAM",
+              "d": "Short-term space for what you are using now."
+            },
+            {
+              "t": "SSD",
+              "d": "Storage that keeps files when the power is off."
+            }
+          ],
+          "teach": {
+            "talk": "A slow computer is a mystery until you know what is inside. Then it becomes a short list of suspects."
+          },
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Your computer says \"storage almost full.\" Which part is that, and what is one safe thing to try?",
+              "answer": "It is the SSD or hard drive. Empty the trash, or move old videos to a backup after checking that the copy opens."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which part is emptied when the power goes off?",
+              "choices": [
+                "The motherboard",
+                "RAM",
+                "The SSD"
+              ],
+              "answer": 1,
+              "explanation": "Memory only holds what is in use right now.",
+              "whyNot": [
+                [
+                  "The motherboard",
+                  "It connects the parts. It does not hold your open work."
+                ],
+                [
+                  "The SSD",
+                  "Storage keeps files even with no power."
+                ]
+              ],
+              "category": "What is inside a computer"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Ask, test, fix, prove",
+          "objective": "Use a simple set of steps to solve a computer problem.",
+          "content": "Start by asking: What did you expect? What happened? When did it last work? What changed?\n\nNext, find the edges of the problem. Does it happen on another device? On another website? With a cable in place of Wi-Fi? Each answer cuts the list of causes.\n\nChange one thing at a time. If you change three, you will not know which one helped. Begin with what is quick and safe to undo, such as a restart.\n\nWhen it works, prove it. Ask the person to do the same task while you watch. Then write down the cause and the fix.",
+          "example": "A printer \"does not work\" for Ana. Her coworker can print. So the printer is fine. Ana can print a test page but not from one program. Now the problem is down to one program, found in two minutes with two questions.",
+          "apply": "A tablet will not open one website. Write two tests that would narrow it down.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Troubleshoot",
+              "d": "Find the cause of a problem step by step."
+            },
+            {
+              "t": "Isolate",
+              "d": "Narrow a problem down to one place."
+            },
+            {
+              "t": "Restart",
+              "d": "Turn off and on again to begin fresh."
+            }
+          ],
+          "teach": {
+            "talk": "\"The internet is broken!\" Is it? Or is it one laptop, one website or one cable?"
+          },
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "A tablet will not open one website. Write two tests that would narrow it down.",
+              "answer": "Try another website on the tablet. Try the same website on a phone."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why change only one thing at a time?",
+              "choices": [
+                "It makes the work look longer",
+                "Computers allow one change a day",
+                "So you know what fixed it"
+              ],
+              "answer": 2,
+              "explanation": "With one change, the result tells you the cause.",
+              "whyNot": [
+                [
+                  "It makes the work look longer",
+                  "The point is to learn the cause, not to fill time."
+                ],
+                [
+                  "Computers allow one change a day",
+                  "There is no such rule."
+                ]
+              ],
+              "category": "Ask, test, fix, prove"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "A day at the help desk",
+          "objective": "Sort help requests by how urgent they are.",
+          "content": "Help desks sort by two things: how many people are hurt by the problem, and how badly work is stopped. That is called priority.\n\nWrite a ticket for each one: who, what, when and what you tried. Tell people when to expect you. A short, honest update calms people more than silence.\n\nNever ask for a password. Check who the person is before you reset one, because crooks call help desks too.\n\nKnow when to hand a problem to someone with more skill. That is good work, not failure.",
+          "example": "The charts come first, because patient care is stopped. The register is next, because sales are stopped. Then the password, which takes two minutes. The bigger screen can wait until tomorrow, and you tell the person so.",
+          "apply": "Sort these: one person's mouse is broken; email is down for everyone; someone wants new wallpaper.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Ticket",
+              "d": "A record of one help request."
+            },
+            {
+              "t": "Priority",
+              "d": "How soon something must be done."
+            },
+            {
+              "t": "Escalate",
+              "d": "Pass a problem to someone with more skill or power."
+            }
+          ],
+          "teach": {
+            "talk": "It is 8:05. You have four requests. One person forgot a password. A cash register is down. Someone wants a bigger screen. A nurse cannot open patient charts. Who is first?"
+          },
+          "sources": [
+            [
+              "BLS — computer and information technology occupations",
+              "https://www.bls.gov/ooh/computer-and-information-technology/home.htm"
+            ],
+            [
+              "MDN — Learn web development",
+              "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Sort these: one person's mouse is broken; email is down for everyone; someone wants new wallpaper.",
+              "answer": "Email for everyone, then the mouse, then the wallpaper."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "A caller asks you to reset a password. What comes first?",
+              "choices": [
+                "Check who the caller is",
+                "Ask for the old password",
+                "Reset it right away"
+              ],
+              "answer": 0,
+              "explanation": "Crooks pretend to be workers to get in.",
+              "whyNot": [
+                [
+                  "Ask for the old password",
+                  "Help desks should never ask for a password."
+                ],
+                [
+                  "Reset it right away",
+                  "That could give a stranger the account."
+                ]
+              ],
+              "category": "A day at the help desk"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -732,22 +936,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "Which part is emptied when the power goes off?",
+      "choices": [
+        "The motherboard",
+        "RAM",
+        "The SSD"
+      ],
+      "answer": 1,
+      "explanation": "Memory only holds what is in use right now.",
+      "whyNot": [
+        [
+          "The motherboard",
+          "It connects the parts. It does not hold your open work."
+        ],
+        [
+          "The SSD",
+          "Storage keeps files even with no power."
+        ]
+      ],
+      "category": "What is inside a computer"
+    },
+    {
+      "q": "Why change only one thing at a time?",
+      "choices": [
+        "It makes the work look longer",
+        "Computers allow one change a day",
+        "So you know what fixed it"
+      ],
+      "answer": 2,
+      "explanation": "With one change, the result tells you the cause.",
+      "whyNot": [
+        [
+          "It makes the work look longer",
+          "The point is to learn the cause, not to fill time."
+        ],
+        [
+          "Computers allow one change a day",
+          "There is no such rule."
+        ]
+      ],
+      "category": "Ask, test, fix, prove"
+    },
+    {
+      "q": "A caller asks you to reset a password. What comes first?",
+      "choices": [
+        "Check who the caller is",
+        "Ask for the old password",
+        "Reset it right away"
+      ],
+      "answer": 0,
+      "explanation": "Crooks pretend to be workers to get in.",
+      "whyNot": [
+        [
+          "Ask for the old password",
+          "Help desks should never ask for a password."
+        ],
+        [
+          "Reset it right away",
+          "That could give a stranger the account."
+        ]
+      ],
+      "category": "A day at the help desk"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent technology education. Practise only on your own or expressly authorized synthetic systems. Not an industry certification or employment guarantee."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

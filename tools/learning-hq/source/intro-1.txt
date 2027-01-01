@@ -1,0 +1,444 @@
+@welding|Introduction to Welding and Fabrication
+L Four common welding processes
+G name four common welding processes and say one thing that makes each different
+O Ask ten people what welding is and most will say "melting metal together." That is right. But shops do it in several ways, and each way fits a different job.
+C Most beginner programs teach four arc processes. In each one, electricity makes an arc, which is a very hot spark that melts metal. / Stick welding (SMAW) uses a short metal rod with a coating. The coating burns and protects the melted metal. It works outdoors, even in some wind. MIG welding (GMAW) feeds a wire from a spool while a gas protects the weld. It is fast and common in shops. / Flux-cored welding (FCAW) also feeds a wire, but the wire has protection inside it. TIG welding (GTAW) uses a tungsten tip and a separate filler rod. It is slow and very neat, so it is used on thin metal and pipe. / All four need training in person. Arc light can burn eyes and skin, and fumes can harm your lungs.
+E A farm needs a broken steel gate fixed outside on a windy day. Gas for MIG could blow away. A stick welder carries its own protection in the rod coating, so a trained welder may pick stick.
+W Arc: A very hot electric spark that melts metal.|Shielding: What keeps air away from melted metal, such as gas or a rod coating.|Filler metal: Metal added to fill the joint.
+T Make a four-row chart. List each process, what protects the weld, and one job it fits.
+A Stick: rod coating, outdoor repair. MIG: gas, shop work. Flux-cored: material inside the wire, thicker steel. TIG: gas, thin or neat work.
+Q Which process uses a coated rod and can work outdoors in some wind?
+* Stick welding (SMAW) = The rod's coating makes its own protection as it burns.
+- TIG welding (GTAW) > TIG needs gas around the weld, and wind can blow the gas away.
+- MIG welding (GMAW) > MIG uses gas from a tank, and wind can blow that away too.
+L Shop math: cutting a bar
+G figure out how many pieces you can cut from one bar, counting the metal the cut removes
+O You have a 120-inch bar. You need 20-inch pieces. Six pieces, right? Not quite. The saw eats some metal every time it cuts.
+C The strip of metal a saw turns into dust is called the kerf. If the kerf is 1/8 inch, every cut uses up 1/8 inch of your bar. / To plan, add the kerf to the length of each piece. Then see how many of those fit in the bar. / The last piece may not need a cut after it, so always check the final piece by adding up what you used. / Measure twice before you cut. Metal you cut too short costs money and time.
+E A bar is 120 inches. Each piece is 20 inches, and the kerf is 1/8 inch. Five pieces and five cuts use 5 × 20 1/8 = 100 5/8 inches. That leaves 19 3/8 inches, which is too short for a sixth piece. You get five.
+W Kerf: The width of metal a cut removes.|Stock: The full-length metal you start with.|Drop: The leftover piece after cutting.
+T A bar is 96 inches. You need 12-inch pieces and the kerf is 1/8 inch. How many whole pieces can you get?
+A Seven. Seven pieces and seven cuts use 7 × 12 1/8 = 84 7/8 inches. That leaves 11 1/8 inches, which is too short for an eighth piece.
+Q A 60-inch bar is cut into 20-inch pieces with a 1/8-inch kerf. How many full 20-inch pieces do you get?
+* Two = Two pieces and two cuts use 40 1/4 inches, leaving 19 3/4 inches. That is too short for a third.
+- Three > Three pieces would need 60 inches plus the metal lost to cuts.
+- Four > Four pieces would need 80 inches of metal.
+L From drawing to finished part
+G put the steps of a fabrication job in order
+O A customer hands over a drawing of a steel table. What happens first? Not welding. Welding comes near the middle.
+C Shops follow about the same path for most jobs. First, read the drawing and the order. Look for sizes, material and welding symbols. Ask about anything unclear. / Next, pick and check the material, then measure, mark and cut. Clean the edges, because rust, oil and paint can ruin a weld. / Then fit the parts. Small welds called tacks hold them in place. Check that corners are square before going on, because fixing a tack is easy and fixing a full weld is not. / Trained welders finish the joints. Last, the part is cleaned, measured and inspected, and the results are written down.
+E A table frame is tacked together. Before the full welds, Rosa measures both diagonals. One is 50 inches and one is 50 1/2. They should match in a square frame. She breaks one tack and fixes it in two minutes.
+W Fit-up: Putting parts in place before welding.|Tack weld: A small weld that holds parts for now.|Square: Having true 90-degree corners.
+T Put these in order: inspect, cut, read the drawing, tack, finish weld, clean the edges.
+A Read the drawing, cut, clean the edges, tack, finish weld, inspect.
+Q Why check that a frame is square right after tacking?
+* A small tack is easy to undo = Problems are cheap to fix before the full welds go in.
+- The drawing is no longer needed > The drawing guides every step, even the last check.
+- Square frames do not need inspection > Every finished part still gets checked.
+@industrial|Introduction to Industrial Maintenance and Automation
+L The parts inside most machines
+G name five common machine parts and say what each does
+O A bottling line, a conveyor and a car wash look nothing alike. Open them up and you will see many of the same parts.
+C A motor turns electricity into motion. A gearbox changes speed and turning force. Belts and chains carry motion from one place to another. / Bearings let shafts spin smoothly. They need the right grease in the right amount. Sensors notice things, such as "a box is here" or "this is too hot." / A controller, often called a PLC, reads the sensors and decides what to turn on or off. / When you know what each part does, you can describe a problem clearly, even before you learn to repair it.
+E A conveyor motor hums but the belt does not move. The motor has power. So the trouble may be between the motor and the belt, such as a broken belt or a jammed roller. That tells the trained technician where to look first.
+W Bearing: A part that lets a shaft spin smoothly.|Sensor: A part that notices something, such as heat or a box.|PLC: A small, tough computer that runs a machine.
+T Pick a machine at home, such as a washer. List what moves, what makes it move and what senses something.
+A Washer: the drum moves, a motor moves it, and sensors notice the water level and whether the lid is closed.
+Q Which part decides when to turn a motor on, based on what the sensors report?
+* The controller (PLC) = It reads the sensors and switches outputs on and off.
+- The bearing > A bearing only helps a shaft spin smoothly.
+- The belt > A belt carries motion. It does not decide anything.
+L Uptime: the number every plant watches
+G work out a machine's uptime as a percent
+O A boss asks, "How did Line 2 do this week?" You could say "pretty good." Or you could give a number.
+C Uptime is the share of planned time that a machine really ran. Divide the hours it ran by the hours it was supposed to run. Multiply by 100 to get a percent. / Two more numbers help. Mean time between failures is running hours divided by the number of breakdowns. Mean time to repair is total repair hours divided by the number of breakdowns. / If failures come often, look at the cause. If repairs take long, look at parts, tools and training.
+E Line 2 was planned for 80 hours. It was down for 8. It ran 72 hours. 72 ÷ 80 = 0.90, so uptime was 90%. It broke down 4 times, so it averaged 72 ÷ 4 = 18 hours between failures and 2 hours per repair.
+W Uptime: The share of planned time a machine ran.|Downtime: Planned time when the machine was not running.|Breakdown: When a machine stops and should not have.
+T A press was planned for 40 hours and was down for 6. What was its uptime?
+A It ran 34 hours. 34 ÷ 40 = 0.85, so uptime was 85%.
+Q A machine was planned for 50 hours and ran 45. What was its uptime?
+* 90% = 45 ÷ 50 = 0.90.
+- 45% > 45 is the number of hours, not the percent.
+- 95% > It was down 5 hours, but 5 of 50 hours is 10%, not 5%.
+L Lockout/tagout: why it exists
+G explain in plain words why workers lock out a machine before service
+O A worker reaches in to clear a jam. Across the room, someone who cannot see him presses Start. This has killed people.
+C Lockout/tagout is a safety system. Before service, trained workers shut a machine down, cut off its power and put a lock on the switch. A tag says who locked it. / Each worker has a personal lock. Only that person should remove it. No one else can start the machine. / Electricity is not the only danger. Springs, air pressure, hot parts and raised loads can hold stored energy. That must be made safe too. Then the worker tries to start the machine, to prove it is really off. / This lesson explains the idea. Your employer must train you before you ever do it.
+E Two people work on one mixer. Each puts on a lock. Dee finishes and takes off her lock. The mixer still cannot start, because Al's lock is still on. That is the system working.
+W Lockout: Putting a lock on a switch so a machine cannot start.|Tagout: A tag that says who shut it off and why.|Stored energy: Energy still inside after power is off.
+T Name two kinds of stored energy a machine could hold after it is unplugged.
+A Examples: air pressure in a hose, a squeezed spring, a raised part that could fall, heat, or charge in an electrical part.
+Q Why does each worker put on a personal lock?
+* The machine stays off until every person is clear = It cannot start while any worker's lock is still on.
+- To show who owns the tools > The lock is about safety, not property.
+- So the boss can restart it faster > The lock is there to stop a restart while people are in danger.
+@automotive|Introduction to Automotive Service
+L The systems in a car
+G name six systems in a car and what each one does
+O A car has thousands of parts. Nobody starts by learning them one by one. You learn the systems first.
+C The engine, or the motor and battery in an electric car, makes the power. The drivetrain carries that power to the wheels. / The brakes slow the car. The steering and suspension point it and smooth the ride. The cooling system carries away heat. The electrical system starts the car and runs lights, computers and sensors. / Technicians think in systems because a clue often points to one. A shake only when braking points toward the brakes. A temperature gauge that climbs points toward cooling.
+E A driver says, "The car pulls to the right when I let go of the wheel." That points to tires, steering or suspension. A technician checks tire pressure first, because it is quick and a low tire is a common cause.
+W Drivetrain: The parts that carry power to the wheels.|Suspension: The springs and shocks that smooth the ride.|Cooling system: The parts that carry heat away from the engine.
+T Match each clue to a system: squeal when stopping, dim headlights, temperature gauge in the red.
+A Squeal when stopping: brakes. Dim headlights: electrical. Gauge in the red: cooling.
+Q A car shakes only when the driver brakes. Which system should be checked first?
+* The brakes = The clue happens only when that system is working.
+- The cooling system > Cooling problems show up as heat, not as shaking when you brake.
+- The radio > The radio has nothing to do with shaking.
+L Reading an estimate
+G work out the cost of a repair from labor, parts and tax
+O "Why does a $60 part cost $210 to put in?" A good service worker can answer that kindly and clearly.
+C An estimate has a few parts. Labor is the hours times the shop's hourly rate. Parts are listed one by one. There may be shop fees and tax. / Many shops use a labor guide that says how long a job should take. That makes the price fair and steady, even if the worker is fast or slow. / Get the customer's okay before doing the work. If you find something new, stop and ask again. Surprise charges break trust, and many states have rules about approval.
+E Brake pads cost $60. The job takes 1.5 hours at $100 an hour, so labor is $150. Parts and labor come to $210. If tax is 7% on the parts only, tax is $4.20. The total is $214.20.
+W Labor rate: What a shop charges for one hour of work.|Labor guide: A book or program that says how long jobs take.|Estimate: The expected price, given before the work.
+T A job takes 2 hours at $90 an hour. Parts cost $75. What is the total before tax?
+A Labor is 2 × $90 = $180. $180 + $75 = $255.
+Q Labor is 3 hours at $80 an hour and parts are $50. What is the total before tax?
+* $290 = 3 × $80 = $240, and $240 + $50 = $290.
+- $130 > That adds only one hour of labor.
+- $240 > That is the labor alone. The parts still need to be added.
+L A repair visit from start to finish
+G list the steps of a repair visit in order
+O A car rolls in at 8 in the morning. By 5 it rolls out. What happened in between?
+C First someone listens. They write the customer's words, when it happens and how often. Next comes the check-in: mileage, warning lights and any damage already there. / The technician repeats the problem, looks for service notices from the maker and tests before replacing anything. Then the shop calls with findings, choices and prices. / After the customer says yes, the work is done. Then comes the step people skip: test again to prove the problem is gone. Last, explain the work in plain words and write down what the car will need later.
+E A noise happens only on cold mornings. The technician keeps the car overnight and starts it at 7 a.m. Now he hears it. If he had tested it warm at noon, he would have said, "Could not find a problem."
+W Check-in: Writing down the car's condition when it arrives.|Verify: Make sure something is true by testing it.|Service notice: A note from the car maker about a known problem.
+T What should happen between the repair and giving back the keys?
+A Test the car the same way the problem first showed up, to prove the repair worked.
+Q What should a technician do right after finishing a repair?
+* Test that the problem is gone = A repair is not finished until it is proven.
+- Order more parts > More parts are not needed unless a test shows a problem.
+- Close the ticket without testing > The customer may come right back with the same problem.
+@utility|Introduction to Water, Utilities and Infrastructure
+L How water gets to your faucet
+G trace drinking water from its source to a faucet
+O You turn a handle and clean water comes out. A whole system worked to make that happen.
+C Water starts at a source: a river, a lake or a well. At a treatment plant, particles are made to stick together and sink. Filters catch what is left. A disinfectant kills germs. / Clean water is pumped into storage tanks, often high on a tower. Height gives pressure, so water can flow even during a short power loss. / Large pipes called mains carry it under the streets. A smaller service line brings it to your building. Workers test the water along the way. / Used water goes the other direction, through sewers to a wastewater plant.
+E A tower's water level is 115 feet above a house. Every 2.31 feet of height gives about 1 pound per square inch of pressure. 115 ÷ 2.31 is about 50 psi, which is plenty for a shower.
+W Main: A large pipe under the street.|Service line: The smaller pipe to one building.|Disinfectant: Something that kills germs in water.
+T Put these in order: main, source, storage tank, faucet, treatment plant.
+A Source, treatment plant, storage tank, main, faucet.
+Q Why are many water tanks built up high?
+* Height gives the water pressure = Gravity pushes the water down and through the pipes.
+- It keeps the water warm > Height does not heat water.
+- Rain can fill them up there > Tanks hold treated water. They are closed to rain.
+L Reading a meter and finding a leak
+G use two meter readings to find how much water was used
+O A family's bill doubled. Nobody filled a pool. Two readings can tell the story.
+C A water meter counts every gallon, like a car's mileage counter. Subtract the old reading from the new one. That is the use. / To check for a leak, turn off every faucet and machine. Write down the reading. Wait one hour without using water. Read it again. If the number went up, water is going somewhere. / A running toilet is a very common cause. A little water, all day long, adds up to a lot. / Some meters count in cubic feet. One cubic foot is about 7.48 gallons.
+E Last month the meter read 41,200 gallons. Now it reads 47,500. The family used 6,300 gallons. In the one-hour test, the number rose by 10 gallons with everything off. That is 240 gallons a day lost to a leak.
+W Meter: A device that counts how much is used.|Reading: The number on the meter at one time.|Cubic foot: A box of space 1 foot on each side, about 7.48 gallons.
+T A meter went from 12,000 to 16,500 gallons in 30 days. How much was used, and about how much each day?
+A 4,500 gallons in all. 4,500 ÷ 30 = 150 gallons a day.
+Q Everything is turned off for one hour, and the meter still goes up. What does that suggest?
+* Water is leaking somewhere = The meter only counts water that is moving.
+- The meter needs to rest > A meter that is moving is counting water.
+- The bill has been paid > Payment does not change what a meter counts.
+L When a pipe breaks: who does what
+G describe how a utility crew responds to a broken water main
+O It is 2 in the morning. Water is pouring up through a street. The phone rings at the utility.
+C A dispatcher takes the call and writes down the place, the time and what the caller sees. A crew goes out. Their first job is safety: cones, lights and keeping people away. / Before digging, the crew has other buried lines marked, such as gas and electric. In the United States, anyone who digs calls 811 first. Emergencies have their own fast steps. / Trained workers close valves to slow the water, make the repair, flush the pipe and test the water. The utility tells people if they should boil water until tests are clear. / Last comes the record: where it broke, the pipe's age and what was done. Good records show which pipes to replace next.
+E Three breaks in two years happened on the same block. Each repair looked small. Side by side, the records show an old pipe that needs to be replaced, not patched again.
+W Dispatcher: The person who takes calls and sends crews.|Valve: A part that opens or shuts off flow.|811: The number to call before you dig in the United States.
+T Write the three facts a dispatcher needs most from a caller.
+A Where it is, when it started, and what the caller sees, such as how much water and whether anyone is in danger.
+Q Why do utilities keep records of every break?
+* To see which pipes need to be replaced = Patterns show up when the records are side by side.
+- To put off fixing the small leaks > Records help plan repairs. They do not replace them.
+- To guess what the weather will do > Break records are about pipes, not forecasts.
+@it_support|Introduction to IT Support
+L What is inside a computer
+G name the main parts of a computer and what each does
+O A slow computer is a mystery until you know what is inside. Then it becomes a short list of suspects.
+C The processor, or CPU, does the work. Memory, or RAM, holds what you are using right now. It is emptied when the power goes off. / Storage, such as an SSD, keeps your files when the power is off. The motherboard connects everything. The power supply feeds it. / Think of a kitchen. The CPU is the cook. RAM is the counter space. Storage is the pantry. With a tiny counter, even a great cook slows down. / The operating system, such as Windows or macOS, is the manager that lets programs share these parts.
+E A laptop crawls when 30 browser tabs are open, but it is quick with two. The counter is full. That points to memory, not to a virus. Closing tabs is a free test before anyone buys parts.
+W CPU: The part that does the computer's work.|RAM: Short-term space for what you are using now.|SSD: Storage that keeps files when the power is off.
+T Your computer says "storage almost full." Which part is that, and what is one safe thing to try?
+A It is the SSD or hard drive. Empty the trash, or move old videos to a backup after checking that the copy opens.
+Q Which part is emptied when the power goes off?
+* RAM = Memory only holds what is in use right now.
+- The SSD > Storage keeps files even with no power.
+- The motherboard > It connects the parts. It does not hold your open work.
+L Ask, test, fix, prove
+G use a simple set of steps to solve a computer problem
+O "The internet is broken!" Is it? Or is it one laptop, one website or one cable?
+C Start by asking: What did you expect? What happened? When did it last work? What changed? / Next, find the edges of the problem. Does it happen on another device? On another website? With a cable in place of Wi-Fi? Each answer cuts the list of causes. / Change one thing at a time. If you change three, you will not know which one helped. Begin with what is quick and safe to undo, such as a restart. / When it works, prove it. Ask the person to do the same task while you watch. Then write down the cause and the fix.
+E A printer "does not work" for Ana. Her coworker can print. So the printer is fine. Ana can print a test page but not from one program. Now the problem is down to one program, found in two minutes with two questions.
+W Troubleshoot: Find the cause of a problem step by step.|Isolate: Narrow a problem down to one place.|Restart: Turn off and on again to begin fresh.
+T A tablet will not open one website. Write two tests that would narrow it down.
+A Try another website on the tablet. Try the same website on a phone.
+Q Why change only one thing at a time?
+* So you know what fixed it = With one change, the result tells you the cause.
+- It makes the work look longer > The point is to learn the cause, not to fill time.
+- Computers allow one change a day > There is no such rule.
+L A day at the help desk
+G sort help requests by how urgent they are
+O It is 8:05. You have four requests. One person forgot a password. A cash register is down. Someone wants a bigger screen. A nurse cannot open patient charts. Who is first?
+C Help desks sort by two things: how many people are hurt by the problem, and how badly work is stopped. That is called priority. / Write a ticket for each one: who, what, when and what you tried. Tell people when to expect you. A short, honest update calms people more than silence. / Never ask for a password. Check who the person is before you reset one, because crooks call help desks too. / Know when to hand a problem to someone with more skill. That is good work, not failure.
+E The charts come first, because patient care is stopped. The register is next, because sales are stopped. Then the password, which takes two minutes. The bigger screen can wait until tomorrow, and you tell the person so.
+W Ticket: A record of one help request.|Priority: How soon something must be done.|Escalate: Pass a problem to someone with more skill or power.
+T Sort these: one person's mouse is broken; email is down for everyone; someone wants new wallpaper.
+A Email for everyone, then the mouse, then the wallpaper.
+Q A caller asks you to reset a password. What comes first?
+* Check who the caller is = Crooks pretend to be workers to get in.
+- Ask for the old password > Help desks should never ask for a password.
+- Reset it right away > That could give a stranger the account.
+@networking|Introduction to Computer Networking
+L How a web page finds you
+G follow the trip of a web page from a server to your screen
+O You type a name. Less than a second later, a page shows up. It may have come from another state. How did it find you?
+C Your device has an address, called an IP address. The website's computer, called a server, has one too. / People remember names, but computers use numbers. DNS works like a contact list. It turns a name into an IP address. / Your request goes to your router, which is the door between your home and the rest of the world. Other routers pass it along. / Data travels in small pieces called packets. They may take different roads. Your device puts them back in order.
+E Ty can open a site by its number but not by its name. The road works. The contact list does not. That points to DNS.
+W IP address: A number that tells data where to go.|DNS: The system that turns names into IP addresses.|Packet: A small piece of data sent over a network.
+T Explain DNS to a friend in one sentence, with no computer words.
+A Sample: "It is like a phone's contact list: you tap a name, and it finds the number."
+Q What does DNS do?
+* Turns a name into an IP address = People use names. Computers need numbers.
+- Blocks all viruses > DNS looks up addresses. Stopping viruses is a different job.
+- Makes your screen brighter > Screens have nothing to do with DNS.
+L Network speed math
+G work out about how long a download takes
+O Your plan says 100 megabits. Your file is 500 megabytes. Those words look the same. They are not.
+C Internet speed is measured in megabits per second, written Mbps. Files are measured in megabytes, written MB. One byte is 8 bits. / So divide the speed by 8 to get megabytes per second. 100 Mbps is about 12.5 MB each second. / Then divide the file size by that number to get seconds. / Real life is a little slower. Wi-Fi, other people on the network and a busy website all take a share. Delay, called latency, matters too. It is how long one small message takes, and it is what makes video calls lag.
+E A 500 MB file on a 100 Mbps plan: 100 ÷ 8 = 12.5 MB per second. 500 ÷ 12.5 = 40 seconds at best.
+W Bit: The smallest piece of computer data.|Byte: Eight bits.|Latency: The delay before data starts to arrive.
+T How long would a 1,000 MB file take at 200 Mbps, at best?
+A 200 ÷ 8 = 25 MB per second. 1,000 ÷ 25 = 40 seconds.
+Q A plan is 80 Mbps. About how many megabytes can it move each second?
+* 10 = 80 ÷ 8 = 10, because a byte is 8 bits.
+- 80 > That is megabits, not megabytes.
+- 640 > That multiplies by 8. You need to divide.
+L Find the broken link
+G test a network from the near end to the far end
+O The Wi-Fi sign is on. Nothing loads. Where do you look first? Close to you, then farther away.
+C Begin near you. Is Wi-Fi on? Is airplane mode off? Is the cable pushed in? / Next, can other devices get online? If all of them fail, the trouble is the router, the modem or the company. If only yours fails, it is your device. / Then look farther. Does one website fail or all of them? Check the company's outage page on your phone's data. / Restart the modem first and wait for its lights. Then restart the router. Only work on networks you own or have permission to fix.
+E Every device in the house is offline. The router's internet light is red. A neighbor is offline too. That points to the company, not the house. The family saves an hour of pressing buttons.
+W Router: The box that connects your devices to the internet.|Modem: The box that connects your home to the internet company.|Outage: When a service is down for many people.
+T Your phone is online, but your laptop is not. What does that tell you?
+A The router and the company are working. Look at the laptop's own Wi-Fi settings first.
+Q Every device in the house is offline. Where is the trouble most likely?
+* The router, the modem or the company = All the devices share those.
+- One laptop's settings > One laptop's settings cannot stop the other devices.
+- The website you tried > One website cannot take every device offline.
+@cybersecurity|Introduction to Cybersecurity
+L The three goals: secret, correct, ready
+G tell whether a problem hurts secrecy, correctness or access
+O A hacker steals files. A worker types a wrong number. A storm cuts the power. All three are security problems. Here is why.
+C Security has three goals. Keep private things private. That is confidentiality. Keep information correct. That is integrity. Keep systems ready when people need them. That is availability. / Most problems break one of the three. A stolen list breaks the first. A changed grade breaks the second. A crashed website breaks the third. / The goals can pull against each other. A file locked so well that the nurse cannot open it is private, but it is not ready. Good security finds the balance.
+E A clinic's computers are locked by criminals who want money. Staff cannot see the schedule. That hurts availability. If the criminals also copied the files, it hurts confidentiality too.
+W Confidentiality: Keeping private things private.|Integrity: Keeping information correct and unchanged.|Availability: Keeping systems ready when people need them.
+T Name the goal that is hurt: someone changes a bank balance; a website is down; a letter goes to the wrong person.
+A Changed balance: integrity. Website down: availability. Wrong person: confidentiality.
+Q A student secretly changes a grade in the school's system. Which goal is hurt most?
+* Integrity = The information is no longer correct.
+- Availability > The system still works. The information in it is wrong.
+- Electricity > Power is not one of the three goals.
+L Strong sign-ins
+G explain why long passphrases and a second step stop most break-ins
+O "P@ssw0rd1" looks clever. A computer guesses it right away. What works better is longer and easier to remember.
+C Length beats tricks. Four or five random words are long, and you can remember them. Each extra letter makes guessing much harder. / Use a different password for every account. When one site is broken into, crooks try the same password everywhere. A password manager remembers them for you. / Turn on a second step, called multi-factor sign-in. Even with your password, a crook still needs your phone or key. An app or a key is stronger than a text, but a text is better than nothing. / Passkeys go further. Your device proves it is you, and there is no password to steal.
+E An eight-letter password using only small letters has 26 × 26 … eight times, about 209 billion choices. That sounds big, but fast computers can try billions each second. Twelve letters gives about 95 quadrillion choices.
+W Passphrase: A password made of several words.|Multi-factor: A sign-in that needs more than a password.|Password manager: An app that stores your passwords safely.
+T Which account of yours matters most, and what is one step to make it stronger today? Do not write the password.
+A Often it is email, because it can reset the others. Turn on the second step.
+Q Why should your email have the strongest sign-in?
+* It can reset your other accounts = Whoever controls your email can often get into the rest.
+- It holds the most photos > Some do, but the bigger danger is resets.
+- Email cannot be backed up > Email can be backed up. That is not the reason.
+L What a defender does all day
+G describe a normal day for someone who protects computers
+O Movies show hackers typing fast in the dark. Real defenders mostly read, check, write and talk to people.
+C A security analyst starts with alerts. Most are harmless. The skill is telling normal from strange. Is this sign-in at 3 a.m. from another country, or is it a worker on a trip? / They check that updates are done, because many break-ins use old, known holes. They check who has access, and take it away when people leave. / They teach. One worker who reports a strange email fast can save a company. / They write everything down. And they work only on systems they have permission to touch. Without permission, the same actions can be a crime.
+E An alert says 200 failed sign-ins in five minutes on one account, then one success. That pattern is not a forgetful worker. The analyst locks the account, calls the owner on a known number and writes the times down.
+W Alert: A message that something may be wrong.|Patch: An update that closes a security hole.|Permission: A clear yes from the owner, in writing when it is work.
+T Write two questions you would ask about a sign-in from a new city.
+A Is the person traveling? Did they also pass the second step? You could also ask whether they know this device.
+Q Which pattern looks most like an attack?
+* 200 failed tries in five minutes, then a success = People do not type that fast. A program may be guessing.
+- One failed try, then a success > That looks like a normal typing mistake.
+- A sign-in from the usual desk at 9 a.m. > That is what normal looks like.
+@web_dev|Introduction to Web Development
+L Build your first page
+G write a small web page with a heading, a paragraph and a link
+O Every site you use, even the biggest, starts with tags like the ones you will write in the next few minutes.
+C A web page is a text file. HTML tags tell the browser what each piece is. Most tags come in pairs: an opening tag and a closing tag with a slash. / h1 is the main heading. p is a paragraph. a is a link, and it needs href to say where to go. img is a picture, and it needs alt text for people who cannot see it. / Open any text editor. Type your tags and save the file as index.html. Open it in a browser. You made a page. / Choose tags by meaning, not by looks. A screen reader uses headings to move around the page.
+E This makes a small page: <h1>Joy's Cakes</h1> then <p>Fresh cakes every Friday.</p> then <a href="menu.html">See the menu</a>. The browser shows a big title, a line of text and a link.
+W Tag: A mark that tells the browser what something is.|Link: Text you can tap to go to another page.|Alt text: Words that describe a picture for people who cannot see it.
+T Write three lines of HTML for a page about your favorite food: a heading, a paragraph and a link.
+A Sample: <h1>Gumbo</h1> <p>My family makes it every winter.</p> <a href="recipe.html">Get the recipe</a>
+Q Which tag makes a link?
+* <a> = It uses href to say where the link goes.
+- <p> > This one makes a paragraph.
+- <h1> > This one makes the main heading.
+L Style it with CSS
+G change color, size and space with simple CSS rules
+O Your page works, but it looks like 1995. CSS is how you dress it up.
+C A CSS rule has two parts: what to change, and how. In h1 { color: navy; } the h1 is what to change, and the color is how. / The box model explains space. Every item is a box. Padding is space inside the box. Border is its edge. Margin is space outside it. / Make text easy to read. Use dark text on a light background or the other way around. Keep lines fairly short. Size text in rem, so it grows when a person asks for bigger text. / Small, steady changes look better than ten fonts and eight colors.
+E A button has text 100 pixels wide, padding of 20 on each side and a border of 2 on each side. Its full width is 100 + 40 + 4 = 144 pixels.
+W CSS: The language that sets how a page looks.|Padding: Space inside a box.|Margin: Space outside a box.
+T A box has 200 pixels of content, padding of 10 on each side and no border. How wide is it?
+A 200 + 10 + 10 = 220 pixels.
+Q You want more space between two boxes. What do you change?
+* Margin = Margin is the space outside a box.
+- Padding > Padding adds space inside the box.
+- Color > Color does not change space.
+L Make it do something
+G read a short piece of JavaScript and say what it does
+O HTML is the bones. CSS is the clothes. JavaScript is the muscles.
+C JavaScript lets a page react. You pick an item, wait for something to happen, then change the page. / A variable is a named box that holds a value. A function is a set of steps with a name. An event is something that happens, such as a tap. / Write the steps in plain words first: "When the button is tapped, add 1 to the count and show it." Then turn each part into code. / When it breaks, and it will, open the browser's console and read the error. It usually tells you the line.
+E let count = 0; then button.onclick = () => { count = count + 1; label.textContent = count; }; Each tap adds 1 and shows the new number. After three taps the label shows 3.
+W Variable: A named box that holds a value.|Function: A named set of steps.|Event: Something that happens, such as a tap.
+T In plain words, write the steps for a button that turns a light picture on and off.
+A When the button is tapped, check whether the light is on. If it is on, show the off picture. If it is off, show the on picture.
+Q count starts at 5. The code runs count = count + 1 two times. What is count now?
+* 7 = 5 + 1 = 6, and 6 + 1 = 7.
+- 6 > That is after one time, not two.
+- 52 > The code adds numbers. It does not put them side by side.
+@data_analytics|Introduction to Data Analytics
+L Ask a question data can answer
+G turn a fuzzy question into one that numbers can answer
+O "How is the store doing?" Nobody can answer that with a number. "Did Saturday sales go up after we opened earlier?" Now we have something.
+C Good questions name what, who, when and compared to what. Fuzzy: "Do people like our app?" Clear: "What share of new users came back within seven days in May, compared to April?" / Next, ask what you need to know. Is it already collected? Is it fair to use? Does it leave people out? / Write the question down before you look at the numbers. If you look first, it is easy to find a pattern and make up a question to fit it.
+E A church asks, "Is the food pantry working?" The team changes it to, "How many families came at least twice this fall, compared to last fall?" The sign-in sheet can answer that.
+W Variable: Something you measure that can change.|Metric: A number you choose to watch.|Baseline: The number you compare to.
+T Make this clear: "Is our tutoring good?"
+A Sample: "What share of students who came to four or more sessions raised their math grade this term, compared to last term?"
+Q Which question can data answer best?
+* Did weekday visits rise from May to June? = It names what, when and a comparison.
+- Is our store the best? > "Best" is not something you can count.
+- Why are people like that? > It does not say what to measure.
+L Average or middle?
+G find the mean and the median and pick the fairer one
+O Five friends earn $30,000 each. A millionaire walks in. Now the "average" person in the room is rich. Or are they?
+C The mean is what most people call the average. Add all the numbers and divide by how many there are. / The median is the middle number when you line them up in order. With an even count, take the middle two and find the number halfway between. / One very big or very small number can pull the mean a long way. The median hardly moves. So for pay and house prices, the median is often fairer. / Say which one you used. "Average" alone can fool people, even by accident.
+E Tips for five nights: $20, $25, $30, $35 and $190. The mean is $300 ÷ 5 = $60. The median is $30. Most nights were near $30, so the median tells the truer story.
+W Mean: The total divided by how many.|Median: The middle number in order.|Outlier: A number far from the rest.
+T Find the mean and median: 4, 6, 7, 9, 24.
+A The mean is 50 ÷ 5 = 10. The median is 7.
+Q Find the median: 3, 5, 8, 10, 99.
+* 8 = It is in the middle when they are in order.
+- 25 > That is the mean. The 99 pulls it up.
+- 99 > That is the largest number.
+L Clean first, then count
+G find four common problems in messy data
+O Your list says you have 120 customers. Then you spot "J. Smith," "John Smith" and "john smith." You may have 118.
+C Real data is messy. Look for four things. Repeats: the same person twice. Blanks: missing answers. Mixed styles: "MS," "Miss." and "Mississippi." Impossible values: an age of 214. / Keep the original file. Work on a copy. Write down each change, so someone else could do the same thing. / Do not fill a blank with a guess. A blank means "we do not know," and that is not the same as zero. / Most of the job is this step. Clean data with a simple chart beats messy data with a fancy one.
+E A survey has five scores: 8, 9, blank, 7, 8. If you treat the blank as 0, the mean is 32 ÷ 5 = 6.4. If you leave it out, it is 32 ÷ 4 = 8. One blank changed the story.
+W Duplicate: The same record more than once.|Missing value: A blank where an answer should be.|Clean data: Data that has been checked and made consistent.
+T What is wrong with this list of ages: 34, 41, 41, blank, 530?
+A 530 is impossible. One age is missing. 41 shows up twice, which might be a repeat or two people, so check.
+Q A score is blank. What should you do first?
+* Mark it as missing = We do not know the answer, so say so.
+- Change it to zero > Zero is a real score. It would pull the mean down.
+- Make up a close number > A guess is not data.
+@database|Introduction to Databases and SQL
+L Why not just use a spreadsheet?
+G explain how tables and keys keep information from being repeated
+O A shop lists a customer's phone on 40 orders. She gets a new phone. Now someone has to change it 40 times and not miss one.
+C A database splits information into tables. One table holds customers. Another holds orders. Each fact lives in one place. / Every customer gets an ID that never repeats. That is the primary key. Each order stores the customer's ID. That is a foreign key. It points back to the right person. / Change the phone once, and every order is right. / Databases also let many people work at the same time and can refuse bad entries. Spreadsheets are still great for small, quick jobs.
+E Customers: 7, Ana, 555-0100. Orders: 101, customer 7, $20; 102, customer 7, $35. Ana's phone is stored one time, and both orders still find it through the number 7.
+W Table: Rows and columns about one kind of thing.|Primary key: An ID that never repeats in its table.|Foreign key: An ID that points to a row in another table.
+T A library has books and members. What two tables would you make, and what third table would record who has which book?
+A Books, Members and Loans. Loans stores a book ID, a member ID and dates.
+Q Ana has 40 orders. In a good database, how many times is her phone number stored?
+* Once = Orders point to her record by ID.
+- 40 times > That is the repeating a database helps you avoid.
+- Never > The phone is stored, just in one place.
+L Ask the database a question
+G read and write a simple SELECT question in SQL
+O SQL sounds scary. But read this out loud: "Select name from customers where city is Brandon." You just read SQL.
+C SQL is the language for talking to databases. SELECT says which columns. FROM says which table. WHERE says which rows. ORDER BY says how to sort. / SELECT name, city FROM customers WHERE city = 'Brandon' ORDER BY name; gives a sorted list of people in Brandon. / COUNT counts rows. SUM adds them. GROUP BY makes one line for each group, such as sales for each month. / SELECT only reads. It does not change anything, so it is the safest place to start.
+E Orders has amounts 20, 35 and 45. SELECT SUM(amount) FROM orders WHERE amount > 30; skips the 20 and adds 35 + 45. The answer is 80.
+W Query: A question you ask a database.|WHERE: The part that picks which rows.|COUNT: Tells how many rows match.
+T Write a query that lists the title of every book with more than 300 pages. The table is books, with columns title and pages.
+A SELECT title FROM books WHERE pages > 300;
+Q Which part of a query picks only some of the rows?
+* WHERE = It keeps the rows that match your rule.
+- FROM > It names the table.
+- ORDER BY > It sorts the rows. It does not pick them.
+L Change data without breaking it
+G list three habits that protect data before you change it
+O Someone forgot one word, WHERE, and changed every price in the store to $5. It happens to smart people. Habits stop it.
+C UPDATE changes rows. DELETE removes them. Without a WHERE, they touch every row in the table. / First habit: run a SELECT with the same WHERE and look at the rows you are about to change. Second: have a fresh backup, and know that it can be restored. Third: use a transaction, which lets you undo before you commit. / Practice on a test copy, never on the real thing. Give each person only the access they need. / If something goes wrong, stop and tell someone right away. Quick honesty saves data.
+E You plan to raise one price. SELECT * FROM items WHERE id = 12; shows one row. Good. Now UPDATE items SET price = 9 WHERE id = 12; changes one row. If the SELECT had shown 4,000 rows, you would have stopped.
+W UPDATE: Changes rows that are already there.|Backup: A safe copy you can go back to.|Transaction: A group of changes you can undo until you save them.
+T What should you do before running DELETE FROM orders WHERE year = 2019?
+A Run SELECT with the same WHERE to see the rows, check that there is a working backup, and make sure you have permission.
+Q What does UPDATE items SET price = 5; do?
+* Changes every price to 5 = There is no WHERE, so it touches every row.
+- Changes one price > Without WHERE, nothing limits it to one row.
+- Only shows the prices > SELECT shows. UPDATE changes.
+@cloud_foundations|Introduction to Cloud Computing
+L What the cloud really is
+G explain the cloud in plain words and name three kinds of service
+O The cloud is not in the sky. It is someone else's computer, in a very large building, and you rent a piece of it.
+C Companies such as Amazon, Microsoft and Google run huge buildings full of computers called data centers. You reach them over the internet and pay for what you use. / There are three main kinds. Infrastructure: you rent the bare computer and take care of the rest. Platform: you bring your program and they run it. Software: you just sign in and use it, like web email. / Think of pizza. Infrastructure is renting a kitchen. Platform is take-and-bake. Software is delivery. / Renting means no big purchase up front and room to grow. It also means a bill every month and a need for the internet.
+E A small church wants to share files. It could buy a server, or pay a few dollars a month for file storage. With no computer expert on staff, ready-made software fits best.
+W Data center: A building full of computers.|Server: A computer that gives files or services to others.|SaaS: Ready-to-use software you reach online.
+T Name one cloud service you use and say which of the three kinds it is.
+A Sample: Web email. It is software, because I just sign in and use it.
+Q You sign in to a website to write documents. Which kind of cloud service is that?
+* Software as a service = It is ready to use, and the company runs all of it.
+- Infrastructure as a service > That is renting a bare computer.
+- No cloud at all > The documents live on the company's computers, so it is the cloud.
+L What will it cost?
+G estimate a monthly cloud bill
+O It is only 10 cents an hour. That is cheap, right? Leave it on all month and see.
+C Cloud services charge for time, storage and data sent out. Small numbers grow because they never stop. / A month is about 730 hours. Multiply the hourly price by 730 to see what "always on" costs. / Turn things off when no one is using them. A test computer that runs only 40 hours a week costs much less. / Set a budget alert on the first day. It sends a message when spending passes a number you choose. An alert does not always stop the spending, so still check. The prices in this lesson are made up for practice.
+E A server costs $0.10 an hour. Always on: 730 × $0.10 = $73 a month. If it runs only 160 work hours: 160 × $0.10 = $16. Turning it off at night saves $57.
+W Usage: How much of a service you used.|Budget alert: A message when spending passes a limit.|Idle: On, but not doing anything useful.
+T A server costs $0.05 an hour. What does it cost for 730 hours?
+A 730 × $0.05 = $36.50.
+Q A server costs $0.20 an hour and runs 100 hours. What is the bill?
+* $20 = 100 × $0.20 = $20.
+- $2 > That is 10 hours.
+- $120 > You multiply hours by price. You do not add them.
+L Who is responsible for what?
+G sort security jobs between the cloud company and you
+O A company's files leaked online. "But they were in the cloud!" The cloud worked fine. The door was left open by the customer.
+C Cloud safety is shared. The company guards the buildings, the machines and the network. You guard your passwords, your settings and who can see your files. / The more the company runs, the less you have to do. But your accounts and your data are always your job. / Three habits cover a lot. Turn on a second sign-in step. Give each person only the access they need. Check that storage is not open to the public. / Keep a backup in a second place, and test that you can get files back.
+E A storage folder is set to "public" so one partner can see one file. Now anyone with the link can see all of it. The better choice is to share that one file with that one person.
+W Shared responsibility: The company and the customer each have safety jobs.|Least privilege: Give only the access that is needed.|Public: Open for anyone to see.
+T Who is responsible: a fire in the data center; a weak password; an old account of a worker who left?
+A The cloud company handles the fire. The customer handles the password and the old account.
+Q Who decides which people can open your cloud files?
+* You, the customer = Access settings are always the customer's job.
+- The electric company > It only sends power.
+- No one > Someone must set it, and that is you.
+@project_management|Introduction to Project Management
+L Break it into pieces
+G split a project into small tasks with a clear finish
+O "Plan the family reunion." That is too big to start. "Ask Aunt Dee if we can use her yard by Friday." That you can do.
+C A project has a beginning, an end and a result. Begin with the result: what will be true when we are done? / Break that into big parts, then into tasks. A good task can be done by one person in a few days or less, and you can tell when it is finished. / Put a name and a date on each one. A task with no name on it belongs to nobody. / Write down what is not included too. That saves arguments later.
+E Result: a reunion for 60 people on June 12. Parts: place, food, invitations, games. Food breaks into: count guests, pick a menu, ask five cooks, buy drinks. "Buy drinks for 60 by June 10 — Marcus" is a good task.
+W Scope: What is and is not included.|Deliverable: Something finished that you hand over.|Owner: The one person who makes sure it gets done.
+T Break "start a school garden" into four tasks. Give each an owner and a date.
+A Sample: Get the principal's okay (Ms. Lee, March 1). Choose a sunny spot (Ty, March 5). Buy soil and seeds (Ana, March 15). Planting day (everyone, March 20).
+Q Which task is written best?
+* Call three caterers for prices by Tuesday — Kim = It has an action, a finish, a date and an owner.
+- Food > That is a topic, not a task.
+- Somebody should think about food soon > No owner, no date and no clear finish.
+L The longest path
+G find the shortest time a project can take
+O Three friends help paint a room. Can they finish in one hour instead of three? Not if the paint needs two hours to dry.
+C Some tasks must wait for others. You cannot frost a cake before you bake it. That is a dependency. Other tasks can happen at the same time. / Draw the tasks with arrows. Add up the days along each path. The longest path is called the critical path. It sets the shortest time the project can take. / If a task on that path is late, the whole project is late. A task off that path may have some extra room. / So when time is tight, watch the longest path first.
+E Path A: design 3 days, then print 4 days, is 7 days. Path B: book the room, 2 days. Both can start today. The project takes 7 days. If booking takes 4 days, it is still 7. If printing takes 6, it becomes 9.
+W Dependency: A task that must wait for another.|Critical path: The longest chain of tasks.|Slack: Extra time a task has before it makes the project late.
+T Path 1 is 2 + 5 days. Path 2 is 3 + 3 days. They run at the same time. How long is the project?
+A Path 1 is 7 days and Path 2 is 6. The project takes 7 days.
+Q Two paths run at the same time. One takes 8 days and one takes 5. How long is the project?
+* 8 days = The longest path sets the time.
+- 13 days > You would add them only if one had to wait for the other.
+- 5 days > The longer path would not be done yet.
+L Keep it moving
+G write a short status update that tells the truth
+O "How is it going?" "Good!" Two weeks later, it is late, and everyone is surprised. Here is a better answer.
+C A good update takes one minute. What is done? What is next? What is in the way? Do we still think we will finish on time? / Use three colors if your team likes them. Green: on track. Yellow: there is a problem, and we have a plan. Red: we need help. / Bring bad news early. A problem told on Monday has five days of answers. The same problem told on Friday has none. / When it is over, ask the team three things: What worked? What did not? What will we do differently?
+E "Yellow. Invitations are done. The room is booked. The caterer canceled today. Kim is calling two others and will know by Wednesday. The date is still okay." Anyone can read that and know what to do.
+W Status update: A short report on how a project is going.|Risk: Something that might go wrong.|Blocker: Something that stops the work right now.
+T Write a one-minute update for something you are working on now.
+A It should say what is done, what is next, what is in the way, and whether the date still holds.
+Q When should you share a problem with the team?
+* As soon as you know = Early news leaves time to fix it.
+- On the last day > By then there is no time left.
+- Only if someone asks > They may not know to ask.

@@ -10,7 +10,7 @@
       "11",
       "12"
     ],
-    "summary": "Learn the language of equations, functions and mathematical models. This independently accessible starter begins with linear reasoning; quadratics, exponentials and statistics are planned units, not completed lessons. Typical grade placement varies. Existing grade 9 math practice provides additional exercises; this course adds structured instruction and new questions.",
+    "summary": "Learn the language of equations, functions and mathematical models. This independently accessible introductory class begins with linear reasoning; quadratics, exponentials and statistics are planned units, not completed lessons. Typical grade placement varies. Existing grade 9 math practice provides additional exercises; this course adds structured instruction and new questions.",
     "prerequisites": [
       "Arithmetic with signed numbers and fractions",
       "Order of operations, ratios and coordinate grids"
@@ -297,7 +297,7 @@
       "11",
       "12"
     ],
-    "summary": "Develop spatial reasoning with transformations, proof, similarity, measurement and coordinate geometry. Two completed starter lessons emphasize why rules work. The full unit roadmap is planned, not a completed credit-bearing course. Existing grade 10 math practice includes geometry skills; learners may open either route independently.",
+    "summary": "Develop spatial reasoning with transformations, proof, similarity, measurement and coordinate geometry. Two completed introductory lessons emphasize why rules work. The full unit roadmap is planned, not a completed credit-bearing course. Existing grade 10 math practice includes geometry skills; learners may open either route independently.",
     "prerequisites": [
       "Algebra I readiness: solving equations, fractions, graphing points",
       "Basic angle and shape vocabulary"
@@ -578,7 +578,7 @@
       "11",
       "12"
     ],
-    "summary": "Extend Algebra I to nonlinear families: quadratic, polynomial, exponential, logarithmic, rational and more. Starter lessons address solving quadratic equations and modeling exponential change. The proposed unit plan and existing grade 11 math practice are distinct from completed instruction.",
+    "summary": "Extend Algebra I to nonlinear families: quadratic, polynomial, exponential, logarithmic, rational and more. Introductory lessons address solving quadratic equations and modeling exponential change. The proposed unit plan and existing grade 11 math practice are distinct from completed instruction.",
     "prerequisites": [
       "Algebra I: equations, factoring foundations and linear functions",
       "Comfort with exponent rules and graph interpretation"
@@ -864,7 +864,7 @@
       "11",
       "12"
     ],
-    "summary": "Study angles, triangle ratios and circular motion as an independent math subject. This starter covers right-triangle ratios and unit-circle/periodic-function foundations. It is a supplemental pathway, not a claim that Mississippi mandates a separate trigonometry course or that the listed planned units are fully developed.",
+    "summary": "Study angles, triangle ratios and circular motion as an independent math subject. This introductory class covers right-triangle ratios and unit-circle/periodic-function foundations. It is a supplemental pathway, not a claim that Mississippi mandates a separate trigonometry course or that the listed planned units are fully developed.",
     "prerequisites": [
       "Geometry: similarity and right triangles",
       "Algebra II readiness: equations, graphs and radicals"
@@ -1148,7 +1148,7 @@
       "11",
       "12"
     ],
-    "summary": "Prepare for advanced function modeling and calculus. The starter covers polynomial/rational features and function composition/inverses. The listed units outline future work; not an authorized or comprehensive AP Precalculus course. Existing grade 12 math practice offers related skills independently.",
+    "summary": "Prepare for advanced function modeling and calculus. The introductory class covers polynomial/rational features and function composition/inverses. The listed units outline future work; not an authorized or comprehensive AP Precalculus course. Existing grade 12 math practice offers related skills independently.",
     "prerequisites": [
       "Completed or comparable Algebra II and geometry",
       "Trigonometry readiness with radians and unit-circle definitions"
@@ -1432,7 +1432,7 @@
       "11",
       "12"
     ],
-    "summary": "Study local change and accumulation with limits, derivatives and integrals. Three completed original starter lessons introduce the main connections; the rest of the proposed course outline requires development. This is not AP authorization, AP prep certification or a college-credit course.",
+    "summary": "Study local change and accumulation with limits, derivatives and integrals. Three completed original introductory lessons introduce the main connections; the rest of the proposed course outline requires development. This is not AP authorization, AP prep certification or a college-credit course.",
     "prerequisites": [
       "Algebra II fluency including factoring, rational functions and exponents",
       "Precalculus: function analysis, trigonometry in radians, logarithms and composition"
@@ -1831,7 +1831,7 @@
       "11",
       "12"
     ],
-    "summary": "Learn to describe data, reason about uncertainty and evaluate how evidence is collected. Three original starter lessons cover data summaries, study design and introductory probability. The proposed inference and regression units are not yet delivered. This is not an authorized AP Statistics course or official exam preparation certification.",
+    "summary": "Learn to describe data, reason about uncertainty and evaluate how evidence is collected. Three original introductory lessons cover data summaries, study design and introductory probability. The proposed inference and regression units are not yet delivered. This is not an authorized AP Statistics course or official exam preparation certification.",
     "prerequisites": [
       "Arithmetic with fractions, percentages and decimals",
       "Algebra I: equations, graphs and basic functions"

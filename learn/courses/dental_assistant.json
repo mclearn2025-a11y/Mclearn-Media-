@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "health",
   "division": "original",
-  "title": "Dental Assistant Foundations",
+  "title": "Introduction to Dental Assisting",
   "tagline": "Explore dental-office workflow, infection prevention awareness, documentation and career readiness.",
-  "description": "Explore dental-office workflow, infection prevention awareness, documentation and career readiness. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "description": "Explore dental-office workflow, infection prevention awareness, documentation and career readiness. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
   "objectives": [
     "Explain team roles and apply the key distinction to a fictional or authorized study example.",
     "Explain workflow and records and apply the key distinction to a fictional or authorized study example.",
     "Explain training route and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Name the parts of a tooth and how a cavity grows.",
+    "List what a dental assistant does before, during and after a visit.",
+    "Explain how a dental office stops germs."
   ],
   "refs": [
     [
@@ -22,7 +25,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Team roles",
@@ -546,6 +549,195 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "Teeth from the outside in",
+          "objective": "Name the parts of a tooth and how a cavity grows.",
+          "content": "The outside of a tooth is enamel, the hardest thing in your body. Under it is dentin, which is softer. In the center is the pulp, where the nerve and blood live. Roots hold the tooth in the jaw.\n\nGerms in your mouth eat sugar and make acid. Acid slowly wears away enamel. That is a cavity. While it is in the enamel, you may feel nothing. When it gets to the dentin, cold may hurt. At the pulp, it hurts a lot.\n\nAdults usually have 32 teeth, counting wisdom teeth. Children have 20 baby teeth.",
+          "example": "A girl sips soda all day. Her brother drinks one can with lunch. It is the same soda, but her teeth sit in acid for hours. How often matters as much as how much.",
+          "apply": "Put these in order from outside to inside: pulp, enamel, dentin.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Enamel",
+              "d": "The hard outside of a tooth."
+            },
+            {
+              "t": "Dentin",
+              "d": "The softer layer under the enamel."
+            },
+            {
+              "t": "Pulp",
+              "d": "The center, with the nerve and blood."
+            }
+          ],
+          "teach": {
+            "talk": "A tiny brown spot does not hurt. Three years later it does. What happened in between?"
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Put these in order from outside to inside: pulp, enamel, dentin.",
+              "answer": "Enamel, dentin, pulp."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why might a small cavity not hurt?",
+              "choices": [
+                "Small cavities are good for you",
+                "Teeth never hurt",
+                "It is still in the enamel, which has no nerve"
+              ],
+              "answer": 2,
+              "explanation": "Pain comes when it goes deeper.",
+              "whyNot": [
+                [
+                  "Small cavities are good for you",
+                  "They keep growing."
+                ],
+                [
+                  "Teeth never hurt",
+                  "They hurt when the nerve is bothered."
+                ]
+              ],
+              "category": "Teeth from the outside in"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Setting up for a patient",
+          "objective": "List what a dental assistant does before, during and after a visit.",
+          "content": "Before: clean the room, lay out the right tools, pull up the chart and greet the patient.\n\nDuring: hand over tools, keep the area dry and bright, and watch the patient. Sometimes you are the one who sees a hand grip the chair.\n\nAfter: explain what the dentist said, clean up and get the tools ready to be sterilized.\n\nSome tasks, such as taking X-rays, need special training or a permit. Each state has its own list of what assistants may do.",
+          "example": "A boy's hands are tight on the chair. The assistant quietly tells the dentist, who stops. \"Raise your hand any time, and I will stop,\" he says. The boy's hands relax.",
+          "apply": "Name two signs that a patient is scared but has not said so.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Chart",
+              "d": "The record of a patient's teeth and care."
+            },
+            {
+              "t": "Chairside",
+              "d": "Working next to the dentist and the patient."
+            },
+            {
+              "t": "Permit",
+              "d": "Official okay to do a certain task."
+            }
+          ],
+          "teach": {
+            "talk": "The dentist sits down, and everything is right there. That was not luck. You were there 15 minutes ago."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Name two signs that a patient is scared but has not said so.",
+              "answer": "Tight hands, holding their breath, sweating, going very quiet, or making jokes that do not stop."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Who decides whether assistants may take X-rays?",
+              "choices": [
+                "The state",
+                "The patient",
+                "The newest assistant"
+              ],
+              "answer": 0,
+              "explanation": "Each state has its own rules for training and permits.",
+              "whyNot": [
+                [
+                  "The patient",
+                  "They can say no, but they do not set the rules."
+                ],
+                [
+                  "The newest assistant",
+                  "It is not up to one person."
+                ]
+              ],
+              "category": "Setting up for a patient"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Nothing goes from mouth to mouth",
+          "objective": "Explain how a dental office stops germs.",
+          "content": "Act as if every mouth could carry germs. That way you are never wrong. It is called standard precautions.\n\nWash your hands. Wear gloves, a mask and eye protection. Change gloves for every patient.\n\nTools that go in the mouth are cleaned and then sterilized, or used one time and thrown away. Surfaces get covered or wiped with the right product, left wet for the time on the label.\n\nNeedles and other sharp things go straight into a hard box. Shots can protect workers from hepatitis B. Ask your employer.",
+          "example": "A wipe says \"leave wet for 2 minutes.\" A worker dries the chair after 10 seconds because people are waiting. It looks clean, but the germs may still be alive. The time on the label is part of the job.",
+          "apply": "A cleaner's label says 3 minutes. You wiped the chair at 9:10. When may you dry it?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Standard precautions",
+              "d": "Treating everyone as if they could carry germs."
+            },
+            {
+              "t": "Contact time",
+              "d": "How long a cleaner must stay wet to work."
+            },
+            {
+              "t": "Sharps box",
+              "d": "A hard box for needles and blades."
+            }
+          ],
+          "teach": {
+            "talk": "Hundreds of mouths each week. One chair. How does it stay safe?"
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "A cleaner's label says 3 minutes. You wiped the chair at 9:10. When may you dry it?",
+              "answer": "At 9:13 or later."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Why use the same safety steps for every patient?",
+              "choices": [
+                "Only sick people get cleaned tools",
+                "You cannot tell who carries germs by looking",
+                "It is a way to be polite"
+              ],
+              "answer": 1,
+              "explanation": "Many people do not know themselves.",
+              "whyNot": [
+                [
+                  "Only sick people get cleaned tools",
+                  "Everyone gets clean tools."
+                ],
+                [
+                  "It is a way to be polite",
+                  "It is about safety."
+                ]
+              ],
+              "category": "Nothing goes from mouth to mouth"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -704,22 +896,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "Why might a small cavity not hurt?",
+      "choices": [
+        "Small cavities are good for you",
+        "Teeth never hurt",
+        "It is still in the enamel, which has no nerve"
+      ],
+      "answer": 2,
+      "explanation": "Pain comes when it goes deeper.",
+      "whyNot": [
+        [
+          "Small cavities are good for you",
+          "They keep growing."
+        ],
+        [
+          "Teeth never hurt",
+          "They hurt when the nerve is bothered."
+        ]
+      ],
+      "category": "Teeth from the outside in"
+    },
+    {
+      "q": "Who decides whether assistants may take X-rays?",
+      "choices": [
+        "The state",
+        "The patient",
+        "The newest assistant"
+      ],
+      "answer": 0,
+      "explanation": "Each state has its own rules for training and permits.",
+      "whyNot": [
+        [
+          "The patient",
+          "They can say no, but they do not set the rules."
+        ],
+        [
+          "The newest assistant",
+          "It is not up to one person."
+        ]
+      ],
+      "category": "Setting up for a patient"
+    },
+    {
+      "q": "Why use the same safety steps for every patient?",
+      "choices": [
+        "Only sick people get cleaned tools",
+        "You cannot tell who carries germs by looking",
+        "It is a way to be polite"
+      ],
+      "answer": 1,
+      "explanation": "Many people do not know themselves.",
+      "whyNot": [
+        [
+          "Only sick people get cleaned tools",
+          "Everyone gets clean tools."
+        ],
+        [
+          "It is a way to be polite",
+          "It is about safety."
+        ]
+      ],
+      "category": "Nothing goes from mouth to mouth"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

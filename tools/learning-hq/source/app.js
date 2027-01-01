@@ -216,7 +216,7 @@ function applyFull(c, d){
 function primerLayer(d){
   const L = typeof PRIMER_LAYER === 'object' && PRIMER_LAYER[d.id]; if (!L) return d; let i = 0;
   d.units.forEach(u => u.lessons.forEach(l => { const x = L[i++]; if (!x) return; if (!l.teach) l.teach = {talk:x[0]}; if (!(l.terms || []).length) l.terms = x[1].map(([t, m]) => ({t, d:m})); if (x[2]) l.plain = x[2]; if (x[3]) plainPair(d, l, i - 1, x[3]); }));
-  if (L.every(x => x[3])) d.goals2 = [d.objectives, L.map(x => x[3][0])];
+  if (L.every(x => x[3])) d.goals2 = [d.objectives, L.map(x => x[3][0]).concat(d.objectives.slice(L.length))];
   setWording(d); return d;
 }
 /* The plain-words set for a whole lesson: goal, example, task, sample answer, question, choices and reasons. Both wordings are kept
@@ -456,7 +456,7 @@ const HQ = `<svg viewBox="0 0 420 260" role="img" aria-label="Drawing of the McL
 function card(c){
   const p = cpct(c), st = prog(c.id).started;
   return `<article class="card"><div>${divTag(c)}<span class="tag">${esc(c.category)}</span></div>
-  <h3>${esc(c.title)}</h3><p>${esc(c.tagline || c.description)}</p>${FULL[c.id] ? '<span class="tag orig">' + (c.format === 'career-primer' ? 'Career foundation' : 'Extended course') + '</span>' + statusBadge(c) : ''}${meter(p)}
+  <h3>${esc(c.title)}</h3><p>${esc(c.tagline || c.description)}</p>${FULL[c.id] ? '<span class="tag orig">' + (c.format === 'career-primer' ? 'Introductory class' : 'Extended course') + '</span>' + statusBadge(c) : ''}${meter(p)}
   <div class="meta"><span>${nLessons(c)} lessons · ${nQuestions(c)} questions</span><span>${p}%</span></div>
   <a class="btn ${st ? '' : 'quiet'}" href="#course-${c.slug}" aria-label="${isDone(c) ? 'Review course' : st ? 'Continue' : 'View course'}: ${esc(c.title)}">${isDone(c) ? 'Review course' : st ? 'Continue' : 'View course'}</a></article>`;
 }

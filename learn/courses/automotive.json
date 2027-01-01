@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "trades",
   "division": "original",
-  "title": "Automotive Service Career Foundations",
+  "title": "Introduction to Automotive Service",
   "tagline": "Explore vehicle systems, diagnostic thinking and supervised training requirements.",
-  "description": "Explore vehicle systems, diagnostic thinking and supervised training requirements. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally.",
+  "description": "Explore vehicle systems, diagnostic thinking and supervised training requirements. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally.",
   "objectives": [
     "Explain systems overview and apply the key distinction to a fictional or authorized study example.",
     "Explain diagnostic evidence and apply the key distinction to a fictional or authorized study example.",
     "Explain certification and education and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Name six systems in a car and what each one does.",
+    "Work out the cost of a repair from labor, parts and tax.",
+    "List the steps of a repair visit in order."
   ],
   "refs": [
     [
@@ -26,7 +29,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Systems overview",
@@ -574,6 +577,207 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "The systems in a car",
+          "objective": "Name six systems in a car and what each one does.",
+          "content": "The engine, or the motor and battery in an electric car, makes the power. The drivetrain carries that power to the wheels.\n\nThe brakes slow the car. The steering and suspension point it and smooth the ride. The cooling system carries away heat. The electrical system starts the car and runs lights, computers and sensors.\n\nTechnicians think in systems because a clue often points to one. A shake only when braking points toward the brakes. A temperature gauge that climbs points toward cooling.",
+          "example": "A driver says, \"The car pulls to the right when I let go of the wheel.\" That points to tires, steering or suspension. A technician checks tire pressure first, because it is quick and a low tire is a common cause.",
+          "apply": "Match each clue to a system: squeal when stopping, dim headlights, temperature gauge in the red.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Drivetrain",
+              "d": "The parts that carry power to the wheels."
+            },
+            {
+              "t": "Suspension",
+              "d": "The springs and shocks that smooth the ride."
+            },
+            {
+              "t": "Cooling system",
+              "d": "The parts that carry heat away from the engine."
+            }
+          ],
+          "teach": {
+            "talk": "A car has thousands of parts. Nobody starts by learning them one by one. You learn the systems first."
+          },
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Match each clue to a system: squeal when stopping, dim headlights, temperature gauge in the red.",
+              "answer": "Squeal when stopping: brakes. Dim headlights: electrical. Gauge in the red: cooling."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "A car shakes only when the driver brakes. Which system should be checked first?",
+              "choices": [
+                "The radio",
+                "The brakes",
+                "The cooling system"
+              ],
+              "answer": 1,
+              "explanation": "The clue happens only when that system is working.",
+              "whyNot": [
+                [
+                  "The radio",
+                  "The radio has nothing to do with shaking."
+                ],
+                [
+                  "The cooling system",
+                  "Cooling problems show up as heat, not as shaking when you brake."
+                ]
+              ],
+              "category": "The systems in a car"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Reading an estimate",
+          "objective": "Work out the cost of a repair from labor, parts and tax.",
+          "content": "An estimate has a few parts. Labor is the hours times the shop's hourly rate. Parts are listed one by one. There may be shop fees and tax.\n\nMany shops use a labor guide that says how long a job should take. That makes the price fair and steady, even if the worker is fast or slow.\n\nGet the customer's okay before doing the work. If you find something new, stop and ask again. Surprise charges break trust, and many states have rules about approval.",
+          "example": "Brake pads cost $60. The job takes 1.5 hours at $100 an hour, so labor is $150. Parts and labor come to $210. If tax is 7% on the parts only, tax is $4.20. The total is $214.20.",
+          "apply": "A job takes 2 hours at $90 an hour. Parts cost $75. What is the total before tax?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Labor rate",
+              "d": "What a shop charges for one hour of work."
+            },
+            {
+              "t": "Labor guide",
+              "d": "A book or program that says how long jobs take."
+            },
+            {
+              "t": "Estimate",
+              "d": "The expected price, given before the work."
+            }
+          ],
+          "teach": {
+            "talk": "\"Why does a $60 part cost $210 to put in?\" A good service worker can answer that kindly and clearly."
+          },
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "A job takes 2 hours at $90 an hour. Parts cost $75. What is the total before tax?",
+              "answer": "Labor is 2 × $90 = $180. $180 + $75 = $255."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Labor is 3 hours at $80 an hour and parts are $50. What is the total before tax?",
+              "choices": [
+                "$130",
+                "$240",
+                "$290"
+              ],
+              "answer": 2,
+              "explanation": "3 × $80 = $240, and $240 + $50 = $290.",
+              "whyNot": [
+                [
+                  "$130",
+                  "That adds only one hour of labor."
+                ],
+                [
+                  "$240",
+                  "That is the labor alone. The parts still need to be added."
+                ]
+              ],
+              "category": "Reading an estimate"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "A repair visit from start to finish",
+          "objective": "List the steps of a repair visit in order.",
+          "content": "First someone listens. They write the customer's words, when it happens and how often. Next comes the check-in: mileage, warning lights and any damage already there.\n\nThe technician repeats the problem, looks for service notices from the maker and tests before replacing anything. Then the shop calls with findings, choices and prices.\n\nAfter the customer says yes, the work is done. Then comes the step people skip: test again to prove the problem is gone. Last, explain the work in plain words and write down what the car will need later.",
+          "example": "A noise happens only on cold mornings. The technician keeps the car overnight and starts it at 7 a.m. Now he hears it. If he had tested it warm at noon, he would have said, \"Could not find a problem.\"",
+          "apply": "What should happen between the repair and giving back the keys?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Check-in",
+              "d": "Writing down the car's condition when it arrives."
+            },
+            {
+              "t": "Verify",
+              "d": "Make sure something is true by testing it."
+            },
+            {
+              "t": "Service notice",
+              "d": "A note from the car maker about a known problem."
+            }
+          ],
+          "teach": {
+            "talk": "A car rolls in at 8 in the morning. By 5 it rolls out. What happened in between?"
+          },
+          "sources": [
+            [
+              "U.S. Department of Labor — apprenticeship finder",
+              "https://www.apprenticeship.gov/apprenticeship-job-finder"
+            ],
+            [
+              "U.S. Department of Labor — career seekers",
+              "https://www.apprenticeship.gov/career-seekers"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "What should happen between the repair and giving back the keys?",
+              "answer": "Test the car the same way the problem first showed up, to prove the repair worked."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should a technician do right after finishing a repair?",
+              "choices": [
+                "Test that the problem is gone",
+                "Order more parts",
+                "Close the ticket without testing"
+              ],
+              "answer": 0,
+              "explanation": "A repair is not finished until it is proven.",
+              "whyNot": [
+                [
+                  "Order more parts",
+                  "More parts are not needed unless a test shows a problem."
+                ],
+                [
+                  "Close the ticket without testing",
+                  "The customer may come right back with the same problem."
+                ]
+              ],
+              "category": "A repair visit from start to finish"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -732,22 +936,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "A car shakes only when the driver brakes. Which system should be checked first?",
+      "choices": [
+        "The radio",
+        "The brakes",
+        "The cooling system"
+      ],
+      "answer": 1,
+      "explanation": "The clue happens only when that system is working.",
+      "whyNot": [
+        [
+          "The radio",
+          "The radio has nothing to do with shaking."
+        ],
+        [
+          "The cooling system",
+          "Cooling problems show up as heat, not as shaking when you brake."
+        ]
+      ],
+      "category": "The systems in a car"
+    },
+    {
+      "q": "Labor is 3 hours at $80 an hour and parts are $50. What is the total before tax?",
+      "choices": [
+        "$130",
+        "$240",
+        "$290"
+      ],
+      "answer": 2,
+      "explanation": "3 × $80 = $240, and $240 + $50 = $290.",
+      "whyNot": [
+        [
+          "$130",
+          "That adds only one hour of labor."
+        ],
+        [
+          "$240",
+          "That is the labor alone. The parts still need to be added."
+        ]
+      ],
+      "category": "Reading an estimate"
+    },
+    {
+      "q": "What should a technician do right after finishing a repair?",
+      "choices": [
+        "Test that the problem is gone",
+        "Order more parts",
+        "Close the ticket without testing"
+      ],
+      "answer": 0,
+      "explanation": "A repair is not finished until it is proven.",
+      "whyNot": [
+        [
+          "Order more parts",
+          "More parts are not needed unless a test shows a problem."
+        ],
+        [
+          "Close the ticket without testing",
+          "The customer may come right back with the same problem."
+        ]
+      ],
+      "category": "A repair visit from start to finish"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent trade career orientation, not operating instructions, apprenticeship hours, OSHA training, approved hands-on instruction or a trade license. Verify training and legal requirements locally."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

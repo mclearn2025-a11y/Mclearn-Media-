@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "health",
   "division": "original",
-  "title": "Occupational Therapy and OTA Foundations",
+  "title": "Introduction to Occupational Therapy and OTA Careers",
   "tagline": "Learn occupation-centered practice, participation, adaptation and differences among OT, OTA and aide roles.",
-  "description": "Learn occupation-centered practice, participation, adaptation and differences among OT, OTA and aide roles. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "description": "Learn occupation-centered practice, participation, adaptation and differences among OT, OTA and aide roles. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
   "objectives": [
     "Explain occupation and participation and apply the key distinction to a fictional or authorized study example.",
     "Explain person-centered goals and apply the key distinction to a fictional or authorized study example.",
     "Explain credential boundaries and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Explain what \"occupation\" means in occupational therapy.",
+    "Find three ways to make a task easier.",
+    "Compare the two careers and their training."
   ],
   "refs": [
     [
@@ -22,7 +25,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Occupation and participation",
@@ -546,6 +549,195 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "It is not about jobs",
+          "objective": "Explain what \"occupation\" means in occupational therapy.",
+          "content": "Here, occupation means anything that fills your day and matters to you: getting dressed, cooking, playing, praying, fixing a car.\n\nOccupational therapy helps people do those things again, or in a new way. Sometimes the person gets stronger. Sometimes the task changes. Sometimes the room changes.\n\nPhysical therapy often works on moving. Occupational therapy often works on doing. They overlap, and they work together.\n\nOTs help babies, children in school, workers who were hurt and older people at home.",
+          "example": "After a stroke, Ms. Fay can use only one hand. She wants to cook again. Her OT shows her a board that holds the food still while she cuts. She makes dinner for her family that week.",
+          "apply": "List three occupations of a 5-year-old.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Occupation",
+              "d": "Anything you do that fills your day and matters to you."
+            },
+            {
+              "t": "Adapt",
+              "d": "Change something so it works for a person."
+            },
+            {
+              "t": "Daily living",
+              "d": "Basic things like dressing, bathing and eating."
+            }
+          ],
+          "teach": {
+            "talk": "\"But I'm retired. Why do I need occupational therapy?\" It is a good question. The word has a second meaning."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "List three occupations of a 5-year-old.",
+              "answer": "Playing, getting dressed, eating lunch, drawing and going to school."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "In occupational therapy, what does \"occupation\" mean?",
+              "choices": [
+                "Only a paid job",
+                "A hobby shop",
+                "Any daily activity that matters to you"
+              ],
+              "answer": 2,
+              "explanation": "Paid work is only one kind.",
+              "whyNot": [
+                [
+                  "Only a paid job",
+                  "Children and retired people have occupations too."
+                ],
+                [
+                  "A hobby shop",
+                  "That is a place, not the meaning."
+                ]
+              ],
+              "category": "It is not about jobs"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Change the task, not just the person",
+          "objective": "Find three ways to make a task easier.",
+          "content": "Look at any task in three parts: the person, the task and the place.\n\nPerson: build strength, or practice. Task: change the steps, or use a tool. Place: change the room.\n\nBreak the task into small steps, and watch where it goes wrong. Making toast has more than ten steps. Maybe only one is hard.\n\nAsk what they want. The best tool in the world is no good if it stays in a drawer.",
+          "example": "Task: put on socks. Person: cannot bend far. Ideas: stretch (person), use a sock aid (tool), sit on a higher chair (place). He tries all three and likes the chair.",
+          "apply": "A girl drops her pencil because it is too thin to hold. Think of one change to the tool and one to the task.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Task analysis",
+              "d": "Breaking an activity into small steps."
+            },
+            {
+              "t": "Adaptive tool",
+              "d": "Something made to make a task easier."
+            },
+            {
+              "t": "Environment",
+              "d": "The place around a person."
+            }
+          ],
+          "teach": {
+            "talk": "He cannot button his shirt. You could practice buttons for months. Or you could ask, \"Who says it has to have buttons?\""
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "A girl drops her pencil because it is too thin to hold. Think of one change to the tool and one to the task.",
+              "answer": "Tool: a thick grip on the pencil. Task: she types or says her answer for long work."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Raising a low chair so it is easier to stand up changes which part?",
+              "choices": [
+                "The place",
+                "The person",
+                "Nothing"
+              ],
+              "answer": 0,
+              "explanation": "The person and the task stay the same.",
+              "whyNot": [
+                [
+                  "The person",
+                  "Nothing about the person changed."
+                ],
+                [
+                  "Nothing",
+                  "The chair is now easier to get out of."
+                ]
+              ],
+              "category": "Change the task, not just the person"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "OT or OTA?",
+          "objective": "Compare the two careers and their training.",
+          "content": "An occupational therapist, or OT, checks the person and writes the plan. OTs need a master's degree or a doctorate.\n\nAn occupational therapy assistant, or OTA, works with people on the plan and reports how it goes. Most OTAs have a two-year degree.\n\nBoth study the body, the mind and daily life. Both do supervised practice called fieldwork. Both take a national test and need state approval.\n\nBefore you choose a school, check that it is accredited by ACOTE, the group that reviews OT and OTA programs.",
+          "example": "Sam loves working with kids and wants to begin soon. He picks an OTA program close to home. In five years he may take a bridge program to become an OT. He checks now which ones take OTA credits.",
+          "apply": "Write two reasons someone might pick OTA first, and one reason to go straight to OT.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "OTA",
+              "d": "Occupational therapy assistant."
+            },
+            {
+              "t": "Fieldwork",
+              "d": "Practice with real people while a teacher guides you."
+            },
+            {
+              "t": "ACOTE",
+              "d": "The group that reviews OT and OTA schools."
+            }
+          ],
+          "teach": {
+            "talk": "You want to help people do what they love. Do you want to plan it, or be there every step? Both are needed."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Write two reasons someone might pick OTA first, and one reason to go straight to OT.",
+              "answer": "OTA: less time and lower cost. OT: a wish to check patients and write the plan."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Who writes the plan of care?",
+              "choices": [
+                "The newest OTA",
+                "The OT",
+                "The patient's neighbor"
+              ],
+              "answer": 1,
+              "explanation": "The OTA helps carry it out.",
+              "whyNot": [
+                [
+                  "The newest OTA",
+                  "OTAs work from the OT's plan."
+                ],
+                [
+                  "The patient's neighbor",
+                  "They are not part of the care team."
+                ]
+              ],
+              "category": "OT or OTA?"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -704,22 +896,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "In occupational therapy, what does \"occupation\" mean?",
+      "choices": [
+        "Only a paid job",
+        "A hobby shop",
+        "Any daily activity that matters to you"
+      ],
+      "answer": 2,
+      "explanation": "Paid work is only one kind.",
+      "whyNot": [
+        [
+          "Only a paid job",
+          "Children and retired people have occupations too."
+        ],
+        [
+          "A hobby shop",
+          "That is a place, not the meaning."
+        ]
+      ],
+      "category": "It is not about jobs"
+    },
+    {
+      "q": "Raising a low chair so it is easier to stand up changes which part?",
+      "choices": [
+        "The place",
+        "The person",
+        "Nothing"
+      ],
+      "answer": 0,
+      "explanation": "The person and the task stay the same.",
+      "whyNot": [
+        [
+          "The person",
+          "Nothing about the person changed."
+        ],
+        [
+          "Nothing",
+          "The chair is now easier to get out of."
+        ]
+      ],
+      "category": "Change the task, not just the person"
+    },
+    {
+      "q": "Who writes the plan of care?",
+      "choices": [
+        "The newest OTA",
+        "The OT",
+        "The patient's neighbor"
+      ],
+      "answer": 1,
+      "explanation": "The OTA helps carry it out.",
+      "whyNot": [
+        [
+          "The newest OTA",
+          "OTAs work from the OT's plan."
+        ],
+        [
+          "The patient's neighbor",
+          "They are not part of the care team."
+        ]
+      ],
+      "category": "OT or OTA?"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "health",
   "division": "original",
-  "title": "Home Health and Personal Care Foundations",
+  "title": "Introduction to Home Health and Personal Care",
   "tagline": "Explore home health aide and personal care assistant roles, boundaries and documentation.",
-  "description": "Explore home health aide and personal care assistant roles, boundaries and documentation. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "description": "Explore home health aide and personal care assistant roles, boundaries and documentation. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
   "objectives": [
     "Explain home versus facility and apply the key distinction to a fictional or authorized study example.",
     "Explain visit records and apply the key distinction to a fictional or authorized study example.",
     "Explain pathways and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Name the ways home care differs from hospital care.",
+    "Walk through a home and find common dangers.",
+    "Choose between calling 911, the nurse or the office."
   ],
   "refs": [
     [
@@ -22,7 +25,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Home versus facility",
@@ -546,6 +549,195 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "Work in someone else's home",
+          "objective": "Name the ways home care differs from hospital care.",
+          "content": "Home care workers help people stay in their own homes. They help with bathing, dressing, meals, light cleaning and getting around. A nurse or agency often makes the plan.\n\nYou are alone much of the time. There is no one down the hall. So you need to know who to call and when.\n\nIt is their home, with their rules, their pets and their way of folding towels. Ask first.\n\nKeep clear lines. Do not take gifts of money, borrow things or share your own troubles. Kind and professional go together.",
+          "example": "Mrs. Gray keeps her tea on the top shelf. Moving it lower would be safer. The aide does not just move it. She says, \"Would it help if we put the tea where you can reach it without the stool?\" Mrs. Gray says yes.",
+          "apply": "A client offers you $20 for being so sweet. What would you say?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Agency",
+              "d": "The company that sends home care workers."
+            },
+            {
+              "t": "Boundary",
+              "d": "A clear line between work and personal life."
+            },
+            {
+              "t": "Independence",
+              "d": "Doing things for yourself."
+            }
+          ],
+          "teach": {
+            "talk": "In a hospital, patients visit your workplace. In home care, you visit their life. Wipe your feet."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "A client offers you $20 for being so sweet. What would you say?",
+              "answer": "Sample: \"That is so kind. I'm not allowed to take money, but thank you. I like being here.\" Then tell your supervisor."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What should you do before you change something in a client's home?",
+              "choices": [
+                "Ask a neighbor",
+                "Ask the client",
+                "Change it while they sleep"
+              ],
+              "answer": 1,
+              "explanation": "It is their home and their choice.",
+              "whyNot": [
+                [
+                  "Ask a neighbor",
+                  "The neighbor does not live there."
+                ],
+                [
+                  "Change it while they sleep",
+                  "That takes away their choice."
+                ]
+              ],
+              "category": "Work in someone else's home"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Spot the hazards",
+          "objective": "Walk through a home and find common dangers.",
+          "content": "Falls are a leading cause of injury for older adults. Look at the floor first: loose rugs, cords, clutter and wet spots. Then look at the light. Can they see the way to the bathroom at night?\n\nIn the bathroom, look for a place to hold on. In the kitchen, look for things kept too high and for burners left on.\n\nCheck for smoke alarms that work. Look for old food and medicine lying loose.\n\nDo not fix everything in one day. Tell the client and your supervisor, and start with the worst one.",
+          "example": "An aide finds a rug at the top of the stairs, a dark hallway and an expired can of soup. She starts with the rug, because a fall down stairs is the worst risk. Then she asks about a night light.",
+          "apply": "Walk through one room where you live. Write down three hazards and which one you would fix first.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Hazard",
+              "d": "Something that could hurt someone."
+            },
+            {
+              "t": "Grab bar",
+              "d": "A strong bar on the wall to hold on to."
+            },
+            {
+              "t": "Night light",
+              "d": "A small light that stays on in the dark."
+            }
+          ],
+          "teach": {
+            "talk": "A loose rug looks harmless. For an older person, it can mean a broken hip."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Walk through one room where you live. Write down three hazards and which one you would fix first.",
+              "answer": "Put the one most likely to cause a bad injury first, such as a cord across a walkway."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Which hazard should be fixed first?",
+              "choices": [
+                "A dusty shelf",
+                "A faded curtain",
+                "A loose rug at the top of the stairs"
+              ],
+              "answer": 2,
+              "explanation": "A fall there could be very serious.",
+              "whyNot": [
+                [
+                  "A dusty shelf",
+                  "Dust is not likely to cause a bad injury today."
+                ],
+                [
+                  "A faded curtain",
+                  "That is about looks, not safety."
+                ]
+              ],
+              "category": "Spot the hazards"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "When to call, and who",
+          "objective": "Choose between calling 911, the nurse or the office.",
+          "content": "Call 911 for danger to life: trouble breathing, chest pain, sudden weakness or trouble talking, bleeding that will not stop, or a person you cannot wake. Call first. Then call your agency.\n\nCall the nurse for changes that are not an emergency but are new: a new sore, not eating, new confusion or a fall, even if they say they are fine.\n\nCall the office for schedule or supply problems.\n\nKeep the numbers where you can see them. Know the street address. On a cell phone, you may have to say it.",
+          "example": "Mr. Dean fell, but he says, \"I'm fine, don't tell anyone.\" He can walk and has no pain. It is not a 911 call unless something changes. But the aide still tells the nurse, because a fall must be reported. She tells him so, kindly.",
+          "apply": "Who would you call? A client has not eaten since yesterday. A client cannot catch her breath. You will be 20 minutes late.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Emergency",
+              "d": "Danger that needs help right now."
+            },
+            {
+              "t": "Report",
+              "d": "Telling the right person what happened."
+            },
+            {
+              "t": "Agency nurse",
+              "d": "The nurse who guides the plan of care."
+            }
+          ],
+          "teach": {
+            "talk": "It is just you and the client. Something is wrong. Who do you call?"
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Who would you call? A client has not eaten since yesterday. A client cannot catch her breath. You will be 20 minutes late.",
+              "answer": "The nurse. 911. The office."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "A client suddenly has trouble talking, and one side of her face droops. Who do you call first?",
+              "choices": [
+                "911",
+                "The office",
+                "Her son"
+              ],
+              "answer": 0,
+              "explanation": "These are signs of a stroke, and minutes matter.",
+              "whyNot": [
+                [
+                  "The office",
+                  "Call them after 911."
+                ],
+                [
+                  "Her son",
+                  "Call him later. She needs help right now."
+                ]
+              ],
+              "category": "When to call, and who"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -704,22 +896,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "What should you do before you change something in a client's home?",
+      "choices": [
+        "Ask a neighbor",
+        "Ask the client",
+        "Change it while they sleep"
+      ],
+      "answer": 1,
+      "explanation": "It is their home and their choice.",
+      "whyNot": [
+        [
+          "Ask a neighbor",
+          "The neighbor does not live there."
+        ],
+        [
+          "Change it while they sleep",
+          "That takes away their choice."
+        ]
+      ],
+      "category": "Work in someone else's home"
+    },
+    {
+      "q": "Which hazard should be fixed first?",
+      "choices": [
+        "A dusty shelf",
+        "A faded curtain",
+        "A loose rug at the top of the stairs"
+      ],
+      "answer": 2,
+      "explanation": "A fall there could be very serious.",
+      "whyNot": [
+        [
+          "A dusty shelf",
+          "Dust is not likely to cause a bad injury today."
+        ],
+        [
+          "A faded curtain",
+          "That is about looks, not safety."
+        ]
+      ],
+      "category": "Spot the hazards"
+    },
+    {
+      "q": "A client suddenly has trouble talking, and one side of her face droops. Who do you call first?",
+      "choices": [
+        "911",
+        "The office",
+        "Her son"
+      ],
+      "answer": 0,
+      "explanation": "These are signs of a stroke, and minutes matter.",
+      "whyNot": [
+        [
+          "The office",
+          "Call them after 911."
+        ],
+        [
+          "Her son",
+          "Call him later. She needs help right now."
+        ]
+      ],
+      "category": "When to call, and who"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

@@ -1,6 +1,6 @@
 """Builds learn/electives.html: 45 introductory classes. Nothing is downloaded.
 teach.txt         3 taught passages and 3 questions for each elective (McLearn original)
-learn/courses/*   the 42 starter courses already in the app: lessons, examples, key terms, references
+learn/courses/*   the 42 introductory career classes in the app: 9 lessons each (a new one closes each part), examples, key terms, references
 new-courses.txt   6 short lessons each for the 3 electives that are not starter courses; new-terms.txt their key terms
 projects.txt      the case and final project for each elective (from the ChatGPT review package)"""
 import json, re, sys
@@ -21,17 +21,17 @@ for k, lines in T.items():
     for x in lines:
         if x.startswith('q '): q, r, *w, y = x[2:].split('|'); assert len(w) == 3 and len({r, *w}) == 4, x; mine.append({'q': q, 'c': [r, *w], 'y': y})
     if k in N:
-        title, ls = N[k]; area = 'everyday'; d = DESC[k]; refs = []; note = ''
+        title, ls = N[k]; area = 'everyday'; d = DESC[k]; refs = []; note = ''; new = []
         les = [{'t': l['t'], 'c': l['c'], 'x': l['x'], 'w': 'Make up your own example of this. Tell someone how it works.', 'q': [{'q': l['q'], 'c': [l['r'], l['w1'], l['w2']], 'y': l['c']}]} for l in ls]; terms = [x.split('|') for x in NT[k]]
     else:
         c = json.loads((L / 'courses' / f'{k}.json').read_text(encoding='utf-8')); title, area, d, refs, note = c['title'], c['academy'], c['tagline'], c['refs'], c['legalNotice']['text']
-        les = []
+        les = []; new = []
         for l in (l for u in c['units'] for l in u['lessons']):
-            les.append({'t': l['title'], 'c': l['content'], 'x': '' if l.get('example', '').startswith('Apply the concept in a fictional') else l.get('example', ''), 'w': l['apply'], 'q': [{'q': q['q'], 'c': [q['choices'][q['answer']]] + [x for i, x in enumerate(q['choices']) if i != q['answer']], 'y': q['explanation']} for q in l['quiz']]})
+            (new if l.get('intro') else les).append({'t': l['title'], 'c': (l['teach']['talk'] + '\n\n' if l.get('intro') else '') + l['content'], 'x': '' if l.get('example', '').startswith('Apply the concept in a fictional') else l.get('example', ''), 'w': l['apply'], **({'a': l['practice'][0]['answer']} if l.get('intro') else {}), 'q': [{'q': q['q'], 'c': [q['choices'][q['answer']]] + [x for i, x in enumerate(q['choices']) if i != q['answer']], 'y': q['explanation']} for q in l['quiz']]})
         terms = [[t['t'], t['d']] for t in c['starterTerms']]
-    assert len(les) == 6 and len(terms) == 8, (k, len(les), len(terms))
+    assert len(les) == 6 and len(new) in (0, 3) and len(terms) == 8, (k, len(les), len(new), len(terms))
     o, g, rec, task = P[k]
-    out.append({'id': k, 't': title, 'a': area, 'd': d, 's': k in SAFE, 'n': note, 'r': [r for r in refs if r[1].startswith('https://')], 'm': terms, 'p': [o, g, rec, task], 'u': [{'say': say[j], 'q': mine[j], 'l': les[2 * j:2 * j + 2]} for j in range(3)]})
+    out.append({'id': k, 't': title, 'a': area, 'd': d, 's': k in SAFE, 'n': note, 'r': [r for r in refs if r[1].startswith('https://')], 'm': terms, 'p': [o, g, rec, task], 'u': [{'say': say[j], 'q': mine[j], 'l': les[2 * j:2 * j + 2] + new[j:j + 1]} for j in range(3)]})
 assert len(out) == 45
 page = (H / 'page.template.html').read_text(encoding='utf-8').replace('/*GATEKIT*/', (H.parent / 'source' / 'gatekit.js').read_text(encoding='utf-8')).replace('DATA_HERE', json.dumps(out, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c'))
 o = L / 'electives.html'

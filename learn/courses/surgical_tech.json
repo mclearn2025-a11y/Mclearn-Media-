@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "health",
   "division": "original",
-  "title": "Surgical Technology Foundations",
+  "title": "Introduction to Surgical Technology",
   "tagline": "Explore perioperative team roles, terminology, inventory awareness and approved training.",
-  "description": "Explore perioperative team roles, terminology, inventory awareness and approved training. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "description": "Explore perioperative team roles, terminology, inventory awareness and approved training. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
   "objectives": [
     "Explain perioperative team and apply the key distinction to a fictional or authorized study example.",
     "Explain counts and discrepancies and apply the key distinction to a fictional or authorized study example.",
     "Explain pathway verification and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Name the people on a surgical team and what each does.",
+    "Explain the rules that keep a sterile area sterile.",
+    "Explain why surgical teams count tools and sponges."
   ],
   "refs": [
     [
@@ -22,7 +25,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Perioperative team",
@@ -546,6 +549,195 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "Who is in the room",
+          "objective": "Name the people on a surgical team and what each does.",
+          "content": "The surgeon does the operation. The anesthesia provider keeps the patient asleep and safe. They watch breathing and heartbeat every second.\n\nThe surgical technologist, sometimes called the scrub tech, sets up the sterile tools and hands them over. The circulating nurse moves around the room, gets supplies and speaks up for the patient.\n\nThere may be an assistant, and students too.\n\nPeople who are scrubbed in may touch only sterile things. The circulator does not touch sterile things. Together they can reach everything.",
+          "example": "The surgeon needs one more clamp. The scrub tech cannot walk to the shelf, because it is not sterile. The circulating nurse opens the package so the tech can lift the clamp out without touching the outside.",
+          "apply": "Who would do each? Watch the patient's breathing. Hand over scissors. Open a package.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Scrub tech",
+              "d": "The person who sets up and hands over sterile tools."
+            },
+            {
+              "t": "Circulating nurse",
+              "d": "The nurse who moves around and gets what is needed."
+            },
+            {
+              "t": "Anesthesia",
+              "d": "Medicine that keeps a patient from feeling surgery."
+            }
+          ],
+          "teach": {
+            "talk": "Six people in masks. You can only see their eyes. Who is who?"
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Who would do each? Watch the patient's breathing. Hand over scissors. Open a package.",
+              "answer": "Anesthesia provider. Scrub tech. Circulating nurse."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "Who sets up the sterile tools?",
+              "choices": [
+                "The patient's family",
+                "The anesthesia provider",
+                "The surgical technologist"
+              ],
+              "answer": 2,
+              "explanation": "It is the center of the job.",
+              "whyNot": [
+                [
+                  "The patient's family",
+                  "They wait outside."
+                ],
+                [
+                  "The anesthesia provider",
+                  "They watch over the patient's breathing and sleep."
+                ]
+              ],
+              "category": "Who is in the room"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "The sterile field",
+          "objective": "Explain the rules that keep a sterile area sterile.",
+          "content": "The sterile field is the area around the operation and the tools. Sterile touches only sterile. If a sterile glove brushes a regular sleeve, the glove is no longer sterile.\n\nGowns are sterile only in front, from the chest to the table, and on the arms. Backs are not. So people pass back to back or front to front.\n\nKeep hands where you can see them. Do not reach over the field if you are not scrubbed. Keep talking and moving to a minimum.\n\nIf something is contaminated, say so right away, even if it is your fault.",
+          "example": "A student's sleeve touches the edge of the tray. Nobody saw. She says, \"I touched it.\" They change the setup. It costs five minutes. The surgeon says, \"Thank you for telling us.\"",
+          "apply": "You see a coworker's sterile glove touch his mask. What would you say?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Sterile field",
+              "d": "The area where everything is germ-free."
+            },
+            {
+              "t": "Contaminated",
+              "d": "No longer sterile."
+            },
+            {
+              "t": "Scrub",
+              "d": "A special way to wash and dress before surgery."
+            }
+          ],
+          "teach": {
+            "talk": "Blue drapes. Bright lights. A table no one may lean over. That table has rules, and the first is: if you are not sure, it is not sterile."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "You see a coworker's sterile glove touch his mask. What would you say?",
+              "answer": "Sample: \"Your right glove touched your mask. Let's change it.\" Calm, clear and right away."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "You are not sure if a tool is still sterile. What should you do?",
+              "choices": [
+                "Treat it as not sterile",
+                "Use it and watch closely",
+                "Ask the patient"
+              ],
+              "answer": 0,
+              "explanation": "Doubt means it gets replaced.",
+              "whyNot": [
+                [
+                  "Use it and watch closely",
+                  "By then it may have caused an infection."
+                ],
+                [
+                  "Ask the patient",
+                  "The patient cannot know."
+                ]
+              ],
+              "category": "The sterile field"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Count everything",
+          "objective": "Explain why surgical teams count tools and sponges.",
+          "content": "Teams count sponges, needles and tools out loud, two people together. They count before the surgery, before closing, and at the end.\n\nIf the numbers match, they go on. If not, they say so. They look again, check the floor and the trash, and may take an X-ray.\n\nBefore they start, the team also takes a time-out. Everyone stops and agrees: right patient, right surgery, right place.\n\nThese steps feel slow on a busy day. They exist because of real people who were hurt.",
+          "example": "The start count was 20 sponges. They opened a pack of 10 more, so there should be 30. At the end they count 29. They stop. The last one is stuck under a drape. The count is 30, and they close.",
+          "apply": "A team starts with 10 needles and adds 6 during surgery. They find 15 at the end. What now?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Count",
+              "d": "Checking the number of items out loud, together."
+            },
+            {
+              "t": "Time-out",
+              "d": "A stop before surgery to agree on the plan."
+            },
+            {
+              "t": "Close",
+              "d": "To sew up the patient at the end."
+            }
+          ],
+          "teach": {
+            "talk": "After surgery, one sponge is missing. Is it on the floor, or is it in the patient? No one leaves until they know."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "A team starts with 10 needles and adds 6 during surgery. They find 15 at the end. What now?",
+              "answer": "There should be 16. One is missing. Stop, say so and search before closing."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "The final count is one short. What should the team do?",
+              "choices": [
+                "Look for it tomorrow",
+                "Stop, tell everyone and search",
+                "Write down the number they expected"
+              ],
+              "answer": 1,
+              "explanation": "The item could be inside the patient.",
+              "whyNot": [
+                [
+                  "Look for it tomorrow",
+                  "The patient could be harmed by then."
+                ],
+                [
+                  "Write down the number they expected",
+                  "That hides a serious danger."
+                ]
+              ],
+              "category": "Count everything"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -704,22 +896,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "Who sets up the sterile tools?",
+      "choices": [
+        "The patient's family",
+        "The anesthesia provider",
+        "The surgical technologist"
+      ],
+      "answer": 2,
+      "explanation": "It is the center of the job.",
+      "whyNot": [
+        [
+          "The patient's family",
+          "They wait outside."
+        ],
+        [
+          "The anesthesia provider",
+          "They watch over the patient's breathing and sleep."
+        ]
+      ],
+      "category": "Who is in the room"
+    },
+    {
+      "q": "You are not sure if a tool is still sterile. What should you do?",
+      "choices": [
+        "Treat it as not sterile",
+        "Use it and watch closely",
+        "Ask the patient"
+      ],
+      "answer": 0,
+      "explanation": "Doubt means it gets replaced.",
+      "whyNot": [
+        [
+          "Use it and watch closely",
+          "By then it may have caused an infection."
+        ],
+        [
+          "Ask the patient",
+          "The patient cannot know."
+        ]
+      ],
+      "category": "The sterile field"
+    },
+    {
+      "q": "The final count is one short. What should the team do?",
+      "choices": [
+        "Look for it tomorrow",
+        "Stop, tell everyone and search",
+        "Write down the number they expected"
+      ],
+      "answer": 1,
+      "explanation": "The item could be inside the patient.",
+      "whyNot": [
+        [
+          "Look for it tomorrow",
+          "The patient could be harmed by then."
+        ],
+        [
+          "Write down the number they expected",
+          "That hides a serious danger."
+        ]
+      ],
+      "category": "Count everything"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {

@@ -4,16 +4,19 @@
   "format": "career-primer",
   "academy": "health",
   "division": "original",
-  "title": "EKG Technician Foundations",
+  "title": "Introduction to EKG Technician Work",
   "tagline": "Understand ECG terminology, signal quality and scope, without diagnosing rhythms or performing procedures.",
-  "description": "Understand ECG terminology, signal quality and scope, without diagnosing rhythms or performing procedures. Six focused orientation lessons, including three applied cases, guided work products and a short formative self-check. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
+  "description": "Understand ECG terminology, signal quality and scope, without diagnosing rhythms or performing procedures. An introductory class with nine lessons, three case studies, worked examples, practice tasks, a class project and a final test. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs.",
   "objectives": [
     "Explain electrical signals and apply the key distinction to a fictional or authorized study example.",
     "Explain artifact and quality and apply the key distinction to a fictional or authorized study example.",
     "Explain career entry and apply the key distinction to a fictional or authorized study example.",
     "Apply the key distinction in this fictional case and explain the evidence needed before a conclusion.",
     "Analyze the fictional scenario and complete the documented task using relevant evidence.",
-    "Analyze the fictional scenario and complete the documented task using relevant evidence."
+    "Analyze the fictional scenario and complete the documented task using relevant evidence.",
+    "Explain how electricity makes the heart pump.",
+    "Work out a heart rate from an EKG strip.",
+    "List what an EKG technician does before, during and after a test."
   ],
   "refs": [
     [
@@ -22,7 +25,7 @@
     ]
   ],
   "reviewed": "2026-12-17",
-  "reviewStatus": "New original short career foundation (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review.",
+  "reviewStatus": "Original introductory class (Preview). Source-linked conceptual orientation, not independently reviewed or full exam alignment. Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs. Added an original applied career case on December 18, 2026; independent review remains pending. Two additional original fictional career applications added December 18, 2026. This remains a short foundation, not professional training or independent subject review. Three skill lessons added January 1, 2027; not yet independently reviewed.",
   "units": [
     {
       "title": "Electrical signals",
@@ -546,6 +549,195 @@
         ],
         "videos": []
       }
+    },
+    {
+      "title": "Skills and a look at the work",
+      "summary": "Learn how it works, practice a real skill with a worked example, and follow the work from start to finish.",
+      "lessons": [
+        {
+          "title": "The heart's electric beat",
+          "objective": "Explain how electricity makes the heart pump.",
+          "content": "The heart has four rooms. The two on top are the atria. The two on the bottom are the ventricles.\n\nA tiny spot in the top right, the SA node, sends out a signal. The top rooms squeeze. The signal waits for a moment, then runs down to the bottom rooms. They squeeze hard and push blood to the lungs and the body.\n\nAn EKG draws that signal as a line. Each bump stands for one step.\n\nThe EKG shows electricity, not blood. A heart can have a signal and still pump poorly.",
+          "example": "The first small bump, the P wave, is the top rooms getting the signal. The tall spike, called the QRS, is the bottom rooms. The last bump, the T wave, is the bottom rooms getting ready for the next beat.",
+          "apply": "Put these in order: bottom rooms squeeze, SA node fires, top rooms squeeze.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Atria",
+              "d": "The two top rooms of the heart."
+            },
+            {
+              "t": "Ventricles",
+              "d": "The two bottom rooms of the heart."
+            },
+            {
+              "t": "SA node",
+              "d": "The heart's natural starter."
+            }
+          ],
+          "teach": {
+            "talk": "Your heart has its own spark. It fires about 100,000 times a day, and you never plugged it in."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Put these in order: bottom rooms squeeze, SA node fires, top rooms squeeze.",
+              "answer": "The SA node fires, the top rooms squeeze, the bottom rooms squeeze."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "What does an EKG draw?",
+              "choices": [
+                "The heart's electric signal",
+                "The sound of the heart",
+                "The amount of blood pumped"
+              ],
+              "answer": 0,
+              "explanation": "Each bump shows one step of the signal.",
+              "whyNot": [
+                [
+                  "The sound of the heart",
+                  "You hear that with a stethoscope."
+                ],
+                [
+                  "The amount of blood pumped",
+                  "Other tests measure that."
+                ]
+              ],
+              "category": "The heart's electric beat"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "Count a heart rate from the paper",
+          "objective": "Work out a heart rate from an EKG strip.",
+          "content": "EKG paper usually moves at 25 millimeters each second. One small box is 0.04 seconds. One large box has five small ones, so it is 0.20 seconds.\n\nFive large boxes make one second. Thirty make six seconds.\n\nFor a quick count, count the tall spikes in six seconds and multiply by 10. This works even if the beat is uneven.\n\nIf the beat is steady, you can divide 300 by the number of large boxes between two spikes.\n\nYou count and record. A licensed person decides what it means.",
+          "example": "There are 7 spikes in six seconds. 7 × 10 = 70 beats a minute. On another steady strip there are 4 large boxes between spikes: 300 ÷ 4 = 75.",
+          "apply": "A strip has 9 spikes in six seconds. What is the rate?\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Large box",
+              "d": "0.20 seconds on EKG paper."
+            },
+            {
+              "t": "Strip",
+              "d": "A piece of paper with the heart's line on it."
+            },
+            {
+              "t": "Heart rate",
+              "d": "How many beats in one minute."
+            }
+          ],
+          "teach": {
+            "talk": "The line goes by in tiny boxes. Those boxes are a clock. Once you know that, you can count."
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "A strip has 9 spikes in six seconds. What is the rate?",
+              "answer": "9 × 10 = 90 beats per minute."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "A steady strip has 5 large boxes between spikes. What is the rate?",
+              "choices": [
+                "300",
+                "60",
+                "50"
+              ],
+              "answer": 1,
+              "explanation": "300 ÷ 5 = 60.",
+              "whyNot": [
+                [
+                  "300",
+                  "That would be one large box between spikes."
+                ],
+                [
+                  "50",
+                  "That multiplies by 10. Here you divide 300 by the boxes."
+                ]
+              ],
+              "category": "Count a heart rate from the paper"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        },
+        {
+          "title": "A clear picture, a calm person",
+          "objective": "List what an EKG technician does before, during and after a test.",
+          "content": "Before: check the name and birth date. Explain that the machine only listens. It does not send a shock. Give privacy and a cover.\n\nDuring: trained technicians place small sticky pads in set spots. The patient lies still and breathes normally. Shivering, talking or a loose pad can blur the line. That blur is called artifact. Fix the cause and try again.\n\nAfter: check that the name is right and the line is clean. Get it to the provider. If the person has chest pain or looks ill, call for help at once. Do not wait for the paper.",
+          "example": "The line is fuzzy. The technician does not call it \"abnormal.\" She sees goosebumps. She brings a warm blanket, waits a minute and runs it again. The line is clean.",
+          "apply": "Name three things that can make the line blurry.\n\nUse only made-up facts, or facts that anyone may look up.",
+          "terms": [
+            {
+              "t": "Artifact",
+              "d": "A mark on the line that did not come from the heart."
+            },
+            {
+              "t": "Electrode",
+              "d": "A sticky pad that picks up the signal."
+            },
+            {
+              "t": "Provider",
+              "d": "A doctor or other licensed person who reads the test."
+            }
+          ],
+          "teach": {
+            "talk": "The line is shaking all over the place. Is it the heart, or is she just cold?"
+          },
+          "sources": [
+            [
+              "BLS Occupational Outlook Handbook — Healthcare occupations",
+              "https://www.bls.gov/ooh/healthcare/"
+            ]
+          ],
+          "practice": [
+            {
+              "task": "Name three things that can make the line blurry.",
+              "answer": "Shivering, talking or moving, a loose or dry pad, or a nearby machine."
+            }
+          ],
+          "quiz": [
+            {
+              "q": "The line is shaky, and the patient is shivering. What should you do?",
+              "choices": [
+                "Tell him his heart is bad",
+                "Draw a better line by hand",
+                "Warm the person and run it again"
+              ],
+              "answer": 2,
+              "explanation": "The blur is likely from the shivering.",
+              "whyNot": [
+                [
+                  "Tell him his heart is bad",
+                  "You cannot know that, and it is not your role."
+                ],
+                [
+                  "Draw a better line by hand",
+                  "Never change a record."
+                ]
+              ],
+              "category": "A clear picture, a calm person"
+            }
+          ],
+          "min": 20,
+          "intro": true
+        }
+      ]
     }
   ],
   "questions": [
@@ -704,22 +896,85 @@
         ]
       ],
       "category": "Career application"
+    },
+    {
+      "q": "What does an EKG draw?",
+      "choices": [
+        "The heart's electric signal",
+        "The sound of the heart",
+        "The amount of blood pumped"
+      ],
+      "answer": 0,
+      "explanation": "Each bump shows one step of the signal.",
+      "whyNot": [
+        [
+          "The sound of the heart",
+          "You hear that with a stethoscope."
+        ],
+        [
+          "The amount of blood pumped",
+          "Other tests measure that."
+        ]
+      ],
+      "category": "The heart's electric beat"
+    },
+    {
+      "q": "A steady strip has 5 large boxes between spikes. What is the rate?",
+      "choices": [
+        "300",
+        "60",
+        "50"
+      ],
+      "answer": 1,
+      "explanation": "300 ÷ 5 = 60.",
+      "whyNot": [
+        [
+          "300",
+          "That would be one large box between spikes."
+        ],
+        [
+          "50",
+          "That multiplies by 10. Here you divide 300 by the boxes."
+        ]
+      ],
+      "category": "Count a heart rate from the paper"
+    },
+    {
+      "q": "The line is shaky, and the patient is shivering. What should you do?",
+      "choices": [
+        "Tell him his heart is bad",
+        "Draw a better line by hand",
+        "Warm the person and run it again"
+      ],
+      "answer": 2,
+      "explanation": "The blur is likely from the shivering.",
+      "whyNot": [
+        [
+          "Tell him his heart is bad",
+          "You cannot know that, and it is not your role."
+        ],
+        [
+          "Draw a better line by hand",
+          "Never change a record."
+        ]
+      ],
+      "category": "A clear picture, a calm person"
     }
   ],
   "finalTest": {
-    "count": 6,
-    "note": "A six-item formative recap of the lesson checks, not a separate or full-length examination. Revisit the lessons behind missed questions."
+    "count": 9,
+    "note": "Nine questions, one from each lesson. 80 percent passes, 90 is mastery and 100 is excellence. Try as many times as you like, and go back to the lessons behind any you miss."
   },
-  "duration": 1,
+  "duration": 4,
   "legalNotice": {
     "date": "December 17, 2026",
     "text": "Independent career and academic orientation only. Not a clinical skills course, medical advice, state-approved training, accredited degree, exam eligibility, clinical hours, employer-required compliance training, certification or license. Verify local rules and approved programs."
   },
   "extension": {
-    "kind": "career-application",
-    "previousLessons": 4,
-    "addedLessons": 2,
-    "addedBankItems": 2
+    "kind": "introductory-class",
+    "previousLessons": 6,
+    "addedLessons": 3,
+    "addedBankItems": 3
   },
   "starterTerms": [
     {
