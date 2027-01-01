@@ -1,0 +1,23 @@
+PASS valid tracker: zero errors
+PASS valid tracker without owner record: release_gate is False
+PASS release_gate is a real Boolean
+PASS valid tracker + matching owner record: release_gate True
+PASS owner record with decision HOLD keeps gate closed
+PASS tracker edited after owner signed: gate closes (hash mismatch)
+PASS boolean "yes" rejected
+PASS boolean "True" rejected
+PASS approved without owner approval
+PASS reviewer equals producer
+PASS missing reviewer
+PASS checksum mismatch
+PASS missing deliverable file
+PASS path escape
+PASS reversed frame range
+PASS duplicate shot id
+PASS malformed sha256
+PASS unknown status
+PASS verified without technical check
+PASS reported-not-verified listed, gate closed
+PASS real 032-D tracker: legacy mode, release_gate False
+  real tracker errors: 0 []
+21 passed, 0 failed

@@ -16,3 +16,8 @@ ffmpeg `afftdn` outputs audio 1,200 samples late at 48 kHz (25.0 ms, measured by
 - `qa/chatgpt_r2_validator.log`: ChatGPT R2 validator, 22/22 tests PASS. The validator checks schema and hashes only; it is not release approval.
 
 Public release: HOLD. No merge, force-push or deploy.
+
+## Final Finishing Directive additions
+- `tools/validate_tracker_032.py`: corrected tracker validator. Requires exact `true`/`false` Booleans, a real deliverable file with a matching SHA-256, an independent reviewer who is not the producer, and an owner approval reference on APPROVED rows. The release gate opens only with an owner release record that signs this tracker's exact SHA-256. Tests: `tests/test_validate_tracker_032.py` (21/21 PASS, 13 deliberately defective cases).
+- `tools/ch2_prereveal_face_scan.py`: scans every pre-reveal frame with the official OpenCV Haar frontal and profile models and writes a contact sheet of every hit for a human look.
+- `tools/build_closing_credits.py`: editable end credits, 16x9 and 9x16. Before rendering, it renders the text layer through libass and refuses if any glyph enters the outer 5% of the frame.
