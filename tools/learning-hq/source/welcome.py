@@ -24,6 +24,12 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 LEARN = os.path.join(HERE, '..', '..', '..', 'learn')
 
 HEADLINE = 'Learn something. Build something. Move forward.'
+LEAD = 'Ten schools, {full} full courses and {primers} career starters, with music, books and games from the same house. All from McLearn Media in Brandon, Mississippi.'
+DOORS = [('Pass a big test', 'Praxis, ACT, SAT, GED, WorkKeys', './#enroll'), ('Learn a trade or a new career', 'Electrical, plumbing, healthcare, tech', './#careers'),
+         ('Teach or homeschool my child', 'Real school days, kindergarten to grade 12', './#schools/family'), ('Start a business or fix my money', 'Plans, budgets, credit and taxes', './#schools/business'),
+         ('Take care of my mind, or help someone', 'Mental health, recovery and autism', './#schools/wellness'), ('Make a song, a film or a book', 'From the first idea to a finished piece', './#schools/arts')]
+CLIPS = [('These Regrets', 'Southern soul', 'these-regrets.mp3'), ('Who Got Your Back', 'Soul and rap', 'who-got-your-back.mp3'), ('Thank You (Remix)', 'Trap-soul duet', 'thank-you-remix.mp3')]
+COVERS = [('mclearn-media', 'McLearn Media'), ('the-accidental-executive', 'The Accidental Executive'), ('the-highway-80-ledger', 'The Highway 80 Ledger'), ('the-masters-hand', "The Master's Hand"), ('before-i-knew-your-name', 'Before I Knew Your Name'), ('the-silent-tithe', 'The Silent Tithe')]
 SUBHEAD = ('Prepare for your teacher exam. Build ACT readiness. Start the business. Finish the album. '
            'McLearn Media brings together {full} extended courses, {primers} short career foundations, {lessons} lessons and {questions} practice questions '
            'in one place, on any phone, tablet, Chromebook or computer.')
@@ -395,6 +401,29 @@ def build(out_path):
     h1 = ''.join(f'<span>{e(w)}</span>' for w in parts[:-1]) + f'<span><em>{e(parts[-1])}</em></span>' if len(parts) > 1 else e(HEADLINE)
     desc = f'McLearn Media: {len(courses)} courses and career foundations, from Praxis, ACT and SAT prep to business, money, music and film. {num(questions)} practice questions with every answer explained.'
 
+    # The front page scene and sections (front.css, front.js, tour-art.js)
+    fcss = open(os.path.join(HERE, 'front.css'), encoding='utf-8').read()
+    art = open(os.path.join(HERE, 'tour-art.js'), encoding='utf-8').read()
+    art = re.sub(r'^const d3 = .*$', "const d3 = () => '';", art, flags=re.M); art = re.sub(r'^finish:.*$', '', art, flags=re.M); art = re.sub(r'^const HILLS = .*$', '', art, flags=re.M)
+    fjs = open(os.path.join(HERE, 'front.js'), encoding='utf-8').read().replace('__ART__', art)
+    tour = json.loads(re.search(r'^const T = (.*);$', open(os.path.join(os.path.dirname(os.path.abspath(out_path)), 'tour.html'), encoding='utf-8').read(), re.M)[1].replace('<\\/', '</'))
+    hook, ledt, intro = tour['cfg']['hook'], tour['cfg']['led'], tour['stops'][0]
+    campus = [{'id': 'intro', 'name': 'Welcome', 'led': ledt['intro'], 'hook': ''}] + [{'id': s['id'], 'name': e(s['name']), 'led': ledt[s['id']], 'hook': e(hook[s['id']])} for s in schools]
+    hello = {'f': intro['f'], 'tm': intro['tm'], 't': [x['t'] for x in intro['lines']]}
+    js_data = lambda d: json.dumps(d, ensure_ascii=False).replace('</', '<\\/')
+    lead = LEAD.format(full=len(courses) - primers, primers=primers)
+    doors = ''.join(f'<li><a href="{u}"><b>{e(a)}<small>{e(b)}</small></b>{ico("arrow")}</a></li>' for a, b, u in DOORS)
+    stops = ''.join(f'<li><div class="pic" data-k="{s["id"]}" aria-hidden="true"></div><a class="over" href="./tour.html#{s["id"]}" aria-label="Ride to {e(s["name"])}"></a><h3>{e(s["name"])}</h3><p>{e(hook[s["id"]])}</p>'
+                    f'<span class="two"><a href="./tour.html#{s["id"]}">Ride there<span class="sr">: {e(s["name"])}</span></a><a href="./#schools/{s["id"]}">Step inside<span class="sr">: {e(s["name"])}</span></a></span></li>' for s in schools)
+    clips = ''.join(f'<li><button class="clip" type="button" data-src="../{f}" aria-pressed="false"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg></i><span><b>{e(t)}</b><small>{e(g)}, 45-second clip</small><span class="bar2"><em></em></span></span></button></li>' for t, g, f in CLIPS)
+    covers = ''.join(f'<img src="books/covers/{f}.jpg" alt="Book cover: {e(t)}" loading="lazy" width="200" height="300">' for f, t in COVERS)
+    songs_url, books_url = MADE_BY_MCLEARN[0][2], MADE_BY_MCLEARN[1][2]
+    also = ''.join(f'<li><a href="{e(u)}"><b>{e(n)}</b><span>{e(t)}</span></a></li>' for n, t, u in [('McLearn Media Central', 'The front door to the whole company: library, studio and executive suite.', '/'), ('Podcast Network', 'Plan a show, record it and share it.', '/podcast/')] + [(n, t, u) for n, t, u, i in MADE_BY_MCLEARN[2:]])
+    sq = ''.join(f'<path d="M{150 + (i - j) * 17} {24 + (i + j) * 9}l17 9l-17 9l-17 -9z" fill="{"#f2e3c6" if (i + j) % 2 == 0 else "#a8455a"}"/>' for i in range(8) for j in range(8))
+    def piece(x, y, k, f, d): return f'<g transform="translate({x} {y}) scale({k})"><ellipse cy="2" rx="17" ry="6" fill="#0004"/><path d="{d}" fill="{f}"/><path d="M-13 0q13 7 26 0l-2 -7h-22z" fill="{f}"/><path d="M2 -44q6 20 7 38h4q-1 -20 -6 -38z" fill="#fff3"/></g>'
+    KING, PAWN = 'M-10 -6q6 -18 3 -32q-9 -4 -7 -13h11v-5h-5v-5h5v-6h6v6h5v5h-5v5h11q2 9 -7 13q-3 14 3 32z', 'M-9 -6q7 -10 5 -18a10 10 0 1 1 8 0q-2 8 5 18z'
+    board = f'<svg class="board" viewBox="0 -28 300 214" aria-hidden="true"><path d="M14 96v14l136 72l136 -72v-14l-136 72z" fill="#0c272d"/>{sq}{piece(150, 74, 1.15, "#ffd36e", KING)}{piece(99, 106, .9, "#ffd36e", PAWN)}{piece(133, 124, .9, "#ffd36e", PAWN)}{piece(218, 92, 1.05, "#2b1119", KING)}{piece(184, 130, .9, "#2b1119", PAWN)}</svg>'
+
     page = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -402,7 +431,7 @@ def build(out_path):
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>McLearn Media: Learn something. Build something. Move forward.</title>
 <meta name="description" content="{e(desc)}">
-<meta name="theme-color" content="#102b3d">
+<meta name="theme-color" content="#3c0d19">
 <meta property="og:type" content="website"><meta property="og:site_name" content="McLearn Media">
 <meta property="og:title" content="McLearn Media Learning Headquarters"><meta property="og:description" content="{e(desc)}">
 <meta property="og:image" content="https://mclearn-media.pages.dev/learn/brand/mclearn-ad-1200x630.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
@@ -410,95 +439,84 @@ def build(out_path):
 <link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preload" href="fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<style>{CSS}.sr{{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}</style>
+<style>{CSS}{fcss}.sr{{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}</style>
 </head>
 <body>
 <a class="skip" href="#top">Skip to content</a>
 <header class="bar"><div class="wrap">
-  <a class="logo" href="./welcome.html" aria-label="McLearn Media, front page">{logo}<span><b>McLearn Media</b><small>Learning Headquarters</small></span></a>
-  <nav aria-label="On this page"><a href="#schools">Schools</a><a href="#courses">Courses</a><a href="#how">How it works</a><a href="#value">What it costs</a><a href="#made">Made by McLearn</a></nav>
-  <div class="act"><a class="signin" href="./#account">Sign in</a><a class="btn primary" href="./#enroll">{e(start_lbl)}</a></div>
+  <a class="logo" href="./welcome.html">{logo}<span><b>McLearn Media</b><small>Learning Headquarters</small></span></a>
+  <nav aria-label="On this page"><a href="#schools">Schools</a><a href="#made">Music, books and games</a><a href="#courses">Courses</a><a href="#value">What it costs</a></nav>
+  <div class="act"><a class="signin" href="./#account">Sign in</a></div>
 </div></header>
 <main id="top">
 <section class="hero" aria-labelledby="h1"><div class="wrap">
-  <div>
-    <p class="eyebrow">McLearn Media · Learning Headquarters · Brandon, Mississippi</p>
-    <h1 id="h1">{h1}</h1>
-    <p class="lead">{e(sub)}</p>
-    <div class="cta"><a class="btn primary" href="./#enroll">{e(start_lbl)} {ico('arrow')}</a><a class="btn ghost" href="./tour.html">Take the animated tour</a><a class="btn ghost" href="./#schools">Explore the schools</a><a class="btn ghost" href="./#careers">Find my career</a></div>
-    {price_chip}
-    <p class="back">Welcome back. <a href="./#home">Go to my dashboard</a></p>
+    <h1 id="h1">{' '.join(f'<span>{e(w)}</span>' for w in parts)}</h1>
+    <p class="lead">{e(lead)}</p>
+    <div class="cta"><a class="btn primary" href="./tour.html">Ride the campus tour</a><a class="btn ghost" href="./#enroll">{e(start_lbl)}</a></div>
+    <p class="back free">Welcome back. <a href="./#home">Go to my dashboard</a></p>
   </div>
-  <nav class="pick" aria-labelledby="pickh"><p class="eyebrow" id="pickh">Where do you want to start?</p>
-    <div class="pickgrid">{''.join(pick_tile(s) for s in schools)}</div>
-    <a class="pickall" href="./#home">Open my dashboard {ico('arrow')}</a></nav>
+  <div class="scene" role="img" aria-label="A drawing of the McLearn campus at sunrise. The McLearn Media tour bus drives past ten school buildings."><div class="sun"></div><div class="far"></div><div class="world"></div><div class="busbox"></div></div>
+</section>
+<div class="plate"><div class="wrap"><p id="now"><b>Welcome to campus.</b><br>Ten schools are just down the road.</p><button class="say" id="say" type="button">Hear the welcome</button><button id="pause" type="button">Stop the bus</button></div></div>
+
+<section class="s" aria-labelledby="dh"><div class="wrap">
+  <div class="head"><h2 id="dh">What did you come to do?</h2></div>
+  <ul class="doors">{doors}</ul>
 </div></section>
-<div class="ribbon" aria-hidden="true"><div class="track">{ribbon}{ribbon}</div></div>
-<section class="stats" aria-label="McLearn by the numbers"><div class="wrap">{stat_html}</div></section>
+
+<section class="s ride" id="schools" aria-labelledby="sh"><div class="wrap">
+  <div class="head"><h2 id="sh">Ten schools on one campus. Ride to any of them.</h2><p>Our guide tells you what each school teaches, out loud and in words on the screen. The whole ride takes about nine minutes, and you can hop off anywhere.</p></div>
+  <ul class="stops">{stops}</ul>
+  <div class="cta"><a class="btn primary" href="./tour.html">Start at the front gate</a><a class="btn ghost" href="./trades-tour.html">Tour the nine trades</a></div>
+</div></section>
+
+<section class="s house" id="made" aria-labelledby="mh"><div class="wrap">
+  <div class="head"><h2 id="mh">McLearn Media makes more than classes.</h2><p>The same house that built these schools also writes songs, publishes books and runs a game room. Come in and look around.</p></div>
+  <div class="hgrid">
+    <div class="room listen"><h3>Listen</h3><p>Southern soul, gospel blues and trap-soul by MP. Tap a song.</p><ul>{clips}</ul><a class="more" href="{e(songs_url)}">Hear more music</a></div>
+    <div class="room play"><h3>Play</h3><p>3-D chess, Spades, Dominoes, Pool and more in the McLearn Arena. Free, with a coach to help you.</p>{board}<a class="more" href="/arena/">Enter the Arena</a></div>
+    <div class="room read"><div><h3>Read</h3><p>Novels by Michael Shun McLaurin about family, faith and who really owns the work.</p><a class="more" href="{e(books_url)}">See the books</a></div><div class="covers">{covers}</div></div>
+  </div>
+  <ul class="also">{also}</ul>
+</div></section>
 
 <section class="s tryit" aria-labelledby="tryh"><div class="wrap">
-  <div class="head"><div><p class="eyebrow">Try it now</p><h2 id="tryh">Answer a real practice question.</h2></div>
-  <p>Every question in McLearn explains the right answer and why the others are wrong.</p></div>
-  <div class="try" id="tryq" aria-label="Try a real practice question"><p>Loading a practice question…</p><noscript><p>Turn on JavaScript to try a practice question.</p></noscript></div>
+  <div class="head"><h2 id="tryh">Try one. Nobody is grading you.</h2>
+  <p>This is a real practice question. Pick an answer, and we'll tell you why it's right or what went wrong.</p></div>
+  <div class="try" id="tryq" role="group" aria-label="Try a real practice question"><p>Loading a practice question…</p><noscript><p>Turn on JavaScript to try a practice question.</p></noscript></div>
 </div></section>
 
-<section class="s" id="schools" aria-labelledby="sh"><div class="wrap">
-  <div class="head"><div><p class="eyebrow">Ten schools and academies, one campus</p><h2 id="sh">Whatever you are working toward, there is a school for it.</h2></div>
-  <p>McLearn is organized like a campus. Pick the school that fits your goal, and every course, tool and practice test you need is already inside.</p></div>
-  <div class="schools">{''.join(school_card(s) for s in schools)}</div>
-</div></section>
-
-<section class="s feat" id="courses" aria-labelledby="ch"><div class="wrap">
-  <div class="head"><div><p class="eyebrow">Featured courses</p><h2 id="ch">Full courses, plus quick career starters.</h2></div>
-  <p>Extended courses run from the first idea to a final test. Career foundations are short starters with 6 lessons each. Exam courses follow the official test outline, with timed practice exams in the real format. {explained_line}</p></div>
+<section class="s" id="courses" aria-labelledby="ch"><div class="wrap">
+  <div class="head"><h2 id="ch">{num(lessons)} lessons, and no wrong answer goes unexplained.</h2>
+  <p>Full courses run from the first idea to a final test. Career starters are short, with six lessons each. {explained_line}</p></div>
   <div class="cards">{''.join(course_card(i) for i in FEATURED)}</div>
   <div class="allc"><a class="btn dark" href="./#schools">See all {len(courses)} courses {ico('arrow')}</a></div>
-</div></section>
-
-<section class="s" id="how" aria-labelledby="hh"><div class="wrap">
-  <div class="head"><div><p class="eyebrow">How it works</p><h2 id="hh">A learning cycle that keeps you moving.</h2></div>
-  <p>Seven simple steps, and your dashboard always shows the next one. No guessing what to study tonight.</p></div>
-  <div class="cycle">{cyc}</div>
-  <div style="height:80px"></div>
-  <div class="head"><div><p class="eyebrow">Inside every course</p><h2>Built to be understood.</h2></div><p>Everything a learner needs is on the same screen, on any device.</p></div>
-  <div class="inside">{ins}</div>
+  <div class="inside" id="how">{ins}</div>
 </div></section>
 
 <section class="s value" id="value" aria-labelledby="vh"><div class="wrap">
-  <div class="head"><div><p class="eyebrow">What it costs</p><h2 id="vh">Serious prep, without the serious price tag.</h2></div>
-  <p>Here is what paid exam prep typically costs, next to McLearn. Typical prices were checked in {e(asof)} from publicly listed prices.</p></div>
+  <div class="head"><h2 id="vh">{'Test prep usually costs hundreds. This is free.' if free else 'What it costs'}</h2>
+  <p>{'No credit card. Your progress saves on your device, and a free account can sync it. ' if free else ''}Typical prices were checked in {e(asof)} from publicly listed prices.</p></div>
   <div class="compare">{cmp_html}</div>
   <p class="fine">McLearn exam courses are independent study materials, not affiliated with or endorsed by ETS, Pearson, ACT or College Board, and they are not a replacement for an official test. Praxis is a registered trademark of ETS, ACT of ACT Education Corp. and SAT of College Board.</p>
 </div></section>
 
-<section class="s" aria-labelledby="wh"><div class="wrap">
-  <div class="head"><div><p class="eyebrow">Who it is for</p><h2 id="wh">Learners, teachers and families.</h2></div><p>One campus, three ways in.</p></div>
-  <div class="who">
-    <div class="wh a"><h3>Learners</h3><p>Students, career changers and future teachers. Start with a goal, follow your roadmap and practice until the test feels familiar.</p><a href="./#enroll">Start here &rarr;</a></div>
-    <div class="wh b"><h3>Teachers and schools</h3><p>Run classes, share assignments, answer student questions and print ready-made class kits.</p><a href="./#schools/education">For educators &rarr;</a></div>
-    <div class="wh c"><h3>Families and homeschool</h3><p>Plan a homeschool year for each child, keep logs and grades, and print report cards and transcripts.</p><a href="./#schools/family">For families &rarr;</a> <a href="./kids/">Elementary school, K to 5 &rarr;</a></div>
-  </div>
-</div></section>
-
-<section class="s feat" id="made" aria-labelledby="mh"><div class="wrap">
-  <div class="head"><div><p class="eyebrow">Made by McLearn</p><h2 id="mh">More from McLearn Media.</h2></div>
-  <p>McLearn Media also makes music, books and apps. Several of them show up inside our courses as real examples of how creative work gets made and shared.</p></div>
-  <div class="made">{made}</div>
-</div></section>
-
 <section class="final" aria-labelledby="fh"><div class="wrap">
-  <p class="eyebrow">Your next step</p><h2 id="fh">{h1.replace("</span><span>", "</span> <span>")}</h2>
-  <p>Choose a goal, take your first lesson and see where you stand in minutes.</p>
-  <div class="cta"><a class="btn dark" href="./#enroll">{e(start_lbl)} {ico('arrow')}</a><a class="btn quiet" href="./#account">Sign in</a></div>
+  <h2 id="fh">There's a seat on the bus for you.</h2>
+  <p>Tell us your goal, and we'll show you where to begin.</p>
+  <div class="cta"><a class="btn dark" href="./#enroll">{e(start_lbl)}</a><a class="btn quiet" href="./tour.html">Ride the campus tour</a></div>
 </div></section>
 </main>
 <footer><div class="wrap">
-  <div><b>McLearn Media</b><p>Learning Headquarters · Brandon, Mississippi<br><a href="mailto:mclearn2025@gmail.com">mclearn2025@gmail.com</a></p></div>
+  <div><b>McLearn Media</b><p>Learning Headquarters · Brandon, Mississippi<br><a href="tel:+16018089559">601-808-9559</a><br><a href="mailto:mclearn2025@gmail.com">mclearn2025@gmail.com</a></p></div>
   <div><b>Learn</b><ul><li><a href="./tour.html">Animated campus tour</a></li><li><a href="./#schoolday">K-12 School Day</a></li><li><a href="./academy.html">Academic Learning Studio</a></li><li><a href="./ged-prep.html">GED starter</a></li><li><a href="./licensing-prep.html">Licensing guide</a></li><li><a href="./#schools">Schools</a></li><li><a href="./#enroll">Start here</a></li><li><a href="./#studyhelp">Study help</a></li><li><a href="./#account">Sign in</a></li></ul></div>
   <div><b>McLearn Media</b><ul><li><a href="/">McLearn Media Central</a></li><li><a href="/listen">Listen</a></li><li><a href="/privacy">Privacy and terms</a></li></ul></div>
   <p class="legal">© McLearn Media LLC. McLearn is an independent learning platform. It is not an accredited school or college and does not award academic credit or licenses. Exam courses are independent study materials, not affiliated with or endorsed by the testing companies; all trademarks belong to their owners. Course Completion Records show work completed in McLearn only.</p>
 </div></footer>
 <script type="application/json" id="samples">{json.dumps(samples, ensure_ascii=False).replace('</', '<\\/')}</script>
+<script type="application/json" id="campus">{js_data(campus)}</script>
+<script type="application/json" id="hello">{js_data(hello)}</script>
+<script>{fjs}</script>
 <script>{JS}</script>
 <script src="access.js" defer></script>
 </body>
