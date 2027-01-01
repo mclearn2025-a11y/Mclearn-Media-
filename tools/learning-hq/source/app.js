@@ -873,7 +873,7 @@ document.addEventListener('keydown', e => { if (e.key !== 'Tab') return; const d
 function applyTheme(){
   const dark = S.theme === 'dark' || (S.theme === 'system' && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
   document.documentElement.dataset.theme = dark ? 'dark' : 'light';
-  const mc = document.querySelector('meta[name=theme-color]'); if (mc) mc.content = dark ? '#0e1a23' : '#f4f6f7';
+  const mc = document.querySelector('meta[name=theme-color]'); if (mc) mc.content = '#3c0d19';
 }
 function closeMenu(){ $('#side').classList.remove('open'); $('#scrim').classList.remove('open'); $('#menuBtn').setAttribute('aria-expanded', 'false'); }
 

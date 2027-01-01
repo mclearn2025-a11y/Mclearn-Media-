@@ -1,0 +1,32 @@
+/* ===== The campus look (campus.css, loaded last): the Open Book Gate colours on every screen of the app =====
+   Burgundy, gold, sunset and warm paper. Green still means right, red still means wrong. */
+:root{
+ --bg:#fbf8f2;--paper:#fff;--ink:#2b1119;--muted:#664850;--line:#e6d0c6;--hair:#f0dfd6;--clay:#f7ebe3;
+ --brand:#7a1f38;--brand-ink:#fff;--brand-soft:#fbe7df;--brand-deep:#5a1426;
+ --ink-hero:#3c0d19;--ink-hero2:#7a1f38;--ex-gold:#ffd36e;--peach:#f2bda8;
+ --elev1:0 2px 12px rgba(90,20,38,.06);--elev2:0 12px 35px rgba(90,20,38,.15);--shadow:var(--elev1);--shadow-lift:var(--elev2)}
+:root[data-theme=dark]{
+ --bg:#1b090e;--paper:#2c1018;--ink:#fbeee6;--muted:#dcbdb2;--line:#5c2d39;--hair:#47202b;--clay:#3a1821;
+ --brand:#f2bda8;--brand-ink:#3c0d19;--brand-soft:#4d1c29;--brand-deep:#ffd9c8;--ex-gold:#ffd36e}
+:root[data-accent=ocean]{--brand:#1f5f8b;--brand-soft:#e0edf6;--brand-deep:#154466}:root[data-accent=forest]{--brand:#2e6b3f;--brand-soft:#e2efe5;--brand-deep:#1f4d2c}:root[data-accent=plum]{--brand:#7a2f6e;--brand-soft:#f3e3ef;--brand-deep:#5a2151}
+:root[data-theme=dark][data-accent=ocean]{--brand:#6db3e6;--brand-ink:#0d1a24;--brand-soft:#1c2a35;--brand-deep:#a9d4f2}:root[data-theme=dark][data-accent=forest]{--brand:#77c28d;--brand-ink:#0d1a12;--brand-soft:#1d2e22;--brand-deep:#a9dcb8}:root[data-theme=dark][data-accent=plum]{--brand:#d690c8;--brand-ink:#1f0d1b;--brand-soft:#33202f;--brand-deep:#ecc0e2}
+h1,h2,main h3{font-family:var(--serif);font-weight:600;letter-spacing:-.018em;text-wrap:balance}h1{line-height:1.08}.crumb,.brand b{font-family:var(--serif)!important;letter-spacing:-.01em!important}
+/* top bar and side menu: the burgundy of the front page */
+.top,:root[data-theme=dark] .top{background:#3c0d19;border-bottom:0;color:#fff4ea;backdrop-filter:none}.top .crumb{color:#fff4ea;font-size:1.08rem}
+.top .ibtn,.top .searchbtn,.top .brk,.top a.ibtn{background:#5a1426;border-color:#8a3a4e;color:#fff4ea}.top .ibtn:hover,.top .searchbtn:hover{background:#7a1f38;border-color:#f2bda8}.top .searchbtn .sb-t{color:#f0cdbf}.top .kbd{background:#3c0d19;border-color:#8a3a4e;color:#f0cdbf}.top .ibtn[aria-pressed=true]{background:#ffd36e;border-color:#ffd36e;color:#3c0d19}
+.top .who,.top .who span{color:#fff4ea}.top .av,.side .av{background:#ffd36e;color:#3c0d19}.top :focus-visible,.side :focus-visible{outline-color:#ffd36e}
+.side,:root[data-theme=dark] .side{background:#3c0d19;border-right-color:#5a1426}.side .nav a[aria-current=page],.nav a[aria-current=page]{background:#7a1f38;color:#fff}.nav a[aria-current=page]::after{background:#ffd36e}.nav a[aria-current=page] svg{color:#ffd36e}.side .nav a:hover{background:#5a1426}
+.tabs a[aria-current=page]{background:var(--brand-soft);color:var(--brand-deep)}
+.btn{border-radius:999px}.st-next .btn.st-big,.st-next .btn.quiet,.st-next .btn.ghost{border-radius:999px}
+/* the first thing on Home: the gate */
+.st-next{background:linear-gradient(90deg,#3c0d19 8%,#3c0d19e6 40%,#3c0d1966 68%,#3c0d1900),#3c0d19 url(brand/open-book-gate.webp) 72% 34%/auto 165% no-repeat!important;min-height:250px}.st-next::before{content:none!important}.st-next .st-cov{display:none}
+.st-next .eyebrow,.st-next .st-sub{color:#ffe3b0}.st-next .btn.st-big{background:#ffd36e!important;border-color:#ffd36e!important;color:#3c0d19!important}.st-next .btn.quiet,.st-next .btn.ghost{background:#3c0d19cc;border-color:#f2bda8!important}
+@media(max-width:700px){.st-next{background:linear-gradient(0deg,#3c0d19 58%,#3c0d19cc 66%,#3c0d1900 84%),#3c0d19 url(brand/open-book-gate-phone.webp) 50% 0/auto 62% no-repeat!important;padding-top:170px}}
+.campustour{background:linear-gradient(90deg,#5a1426,#7a1f38)}
+.st-ico{background:var(--brand-soft);color:var(--brand)}.hdfab,.hdfab:hover{background:#7a1f38;color:#fff}
+.eyebrow{letter-spacing:.02em;text-transform:none;font-size:.95rem;color:var(--brand)}
+@media(prefers-contrast:more){:root{--muted:#3d1f28;--line:#8f6a62}}
+@media(forced-colors:active){.top,.side{background:Canvas;color:CanvasText}}
+.top #searchBtn.searchbtn{background:#5a1426;border-color:#8a3a4e;color:#fff4ea}.top #searchBtn.searchbtn:hover{background:#7a1f38}
+@media(max-width:700px){.st-next{background:linear-gradient(0deg,#3c0d19 50%,#3c0d19b0 57%,#3c0d1900 68%),#3c0d19 url(brand/open-book-gate-phone.webp) 44% 0/auto 60% no-repeat!important;padding-top:210px}}
+.top #searchBtn.searchbtn{background:#5a1426!important;border-color:#8a3a4e!important;color:#fff4ea!important}

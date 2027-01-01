@@ -47,6 +47,20 @@ function buildSlides(c, i){
 const words = t => String(t || '').split(/\s+/).filter(Boolean).length;
 const minutes = sl => Math.max(1, Math.round(sl.reduce((a, s) => a + words(s.say), 0) / 150 + sl.length * 0.03));
 window.lessonVideoSlides = buildSlides;
+
+/* ---------- The animated scene: one idea at a time ----------
+   While the teacher speaks, the board shows a large picture or number for the sentence being said and a short line of words.
+   Everything said is in the captions and the transcript. When the video is paused, the board shows the full slide to read. */
+const shortLine = t => { const abbr = /\b(?:U\.S|[ap]\.m|e\.g|etc)\.$/.test(t.trim()); t = plain(t).replace(/^By the end of this lesson, you will be able to (\w)/, (_, x) => x.toUpperCase()).replace(/^(?:Here is an example|Here is another example from everyday life|Key term)[.:]\s*/, '').replace(/\s+/g, ' ').trim().replace(/[.;:,]+$/, '') + (abbr ? '.' : ''); const W = t.split(' '); if (W.length <= 13) return t;
+  const m = t.match(/^((?:\S+ ){3,11}\S+?)(?:[,;:]| (?:because|which|while|although) )/); if (m && !/\b(?:unless|except|only|but|until|if|not)\b/i.test(t.slice(m[1].length)) && !/\b(?:a|an|the|of|to|and|or|for|with|in|on|at|by|is|are|if|that|not|only|never)$/i.test(m[1]) && !/^(?:if|when|because|although|while|after|before|in|for|as|since|once)\b/i.test(m[1])) return m[1]; return ''; };
+const bigPic = x => { if (x.e === 'pie') { const v = Math.min(100, parseFloat(x.w)); return `<svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="46" fill="none" stroke="#f2dccd" stroke-width="18"/><circle class="ring" cx="60" cy="60" r="46" fill="none" stroke="#7a1f38" stroke-width="18" pathLength="100" stroke-dasharray="${v} 100" transform="rotate(-90 60 60)"/><text x="60" y="70" text-anchor="middle" font-size="27" font-weight="800" fill="#3c0d19">${e(x.w)}</text></svg>`; }
+  if (x.num) return `<span class="bt-num">${e(x.w)}</span>`; return `<svg viewBox="0 0 120 120">${vE(60, 98, x.e, 100)}</svg>`; };
+function beats(s, c, i){ const parts = sentences(s.say).map(x => x.trim()).filter(Boolean); let head = ''; const used = new Set();
+  return parts.map((t, k) => { const isHead = /:$/.test(t) && words(t) <= 7, L = storyPick([t], 3).filter(x => x.num || x.s > 1).filter(x => !(/^(substance_recovery|mental_wellness|mental_health)$/.test(c.id) && /💊|💉|🩸|⛓/.test(x.e))), show = L.slice(0, 3); if (isHead) head = t.replace(/:$/, '');
+    const full = isHead ? head : shortLine(t), line = show.length && words(full) > 8 ? '' : full, cap = x => x.num ? '' : `<figcaption>${e(x.w)}</figcaption>`;
+    const pics = show.length ? `<div class="bt-pics n${show.length}">${show.map((x, j) => `<figure style="--dl:${(j ? Math.min(3.2, Math.max(j * .5, x.d - show[0].d + .1)) : .08).toFixed(2)}s;--tilt:${[-2, 1.5, -1][j]}deg">${bigPic(x)}${cap(x)}</figure>`).join('')}</div>` : '';
+    return `<div class="bt${pics ? '' : ' wordsonly'}" data-k="${k}">${!isHead && head && line !== head ? `<p class="bt-head">${e(head)}</p>` : ''}${pics}${line ? `<p class="bt-line">${e(line)}</p>` : pics ? '' : `<p class="bt-line">${e(clip(t, 90))}</p>`}</div>`; }).join(''); }
+const setOf = c => { try { return schoolOf(c).id || 'intro'; } catch (_) { return 'intro'; } };
 window.stopLessonMedia = () => { if(P.playing && root()) pause(); };
 
 /* ---------- Player ---------- */
@@ -57,8 +71,9 @@ const hasVoice = () => typeof DEV !== 'undefined' && (DEV.speech || !!VREC.clips
 function stopVoice(){ P.gen++; clearTimeout(P.timer); hushVoice(); }
 function playerHTML(){ const n = P.slides.length;
   return `<div class="sv" id="sv" role="region" aria-roledescription="video player" aria-label="${e(P.lang === 'es' ? 'Video de diapositivas narrado' : 'Narrated slide video')}: ${e(P.c.lessons[P.i].title)}" tabindex="-1">
+  <div class="sv-set" style="--view:url(brand/sets/${setOf(P.c)}.svg)"><div class="sv-room" aria-hidden="true"><i class="sv-window"></i><i class="sv-shelf"></i></div>
   <div class="sv-stage" id="svStage" aria-live="off"></div>
-  <div class="sv-talk"><div class="sv-av" aria-hidden="true">${typeof rmAvatar === 'function' ? rmArms(rmAvatar('teacher')[1]) : ''}</div><div class="sv-cap" id="svCap" aria-live="polite"${P.cc ? '' : ' hidden'}></div></div>
+  <div class="sv-talk"><div class="sv-av" aria-hidden="true">${typeof rmAvatar === 'function' ? rmArms(rmAvatar('teacher')[1]) : ''}</div><div class="sv-cap" id="svCap" aria-live="polite"${P.cc ? '' : ' hidden'}></div></div></div>
   <div class="sv-bar"><button class="btn sm" data-act="svToggle" id="svPlay" aria-keyshortcuts="Space">${P.lang === 'es' ? 'Reproducir' : 'Play'}</button>
   <button class="btn sm quiet" data-act="svPrev" aria-label="${P.lang === 'es' ? 'Diapositiva anterior' : 'Previous slide'}" aria-keyshortcuts="ArrowLeft">‹</button><button class="btn sm quiet" data-act="svNext" aria-label="${P.lang === 'es' ? 'Siguiente diapositiva' : 'Next slide'}" aria-keyshortcuts="ArrowRight">›</button>
   <div class="sv-prog" role="progressbar" aria-label="${P.lang === 'es' ? 'Progreso' : 'Video progress'}" aria-valuemin="1" aria-valuemax="${n}" aria-valuenow="1" id="svProg"><i></i></div><span class="tiny muted" id="svCount">1 / ${n}</span>
@@ -69,19 +84,21 @@ function playerHTML(){ const n = P.slides.length;
   <details style="padding:0 12px 10px"><summary>${P.lang === 'es' ? 'Transcripción' : 'Transcript'}</summary><ol class="small">${P.slides.map(s => `<li>${e(s.say)}</li>`).join('')}</ol></details>
   ${hasVoice() ? '' : `<p class="tiny muted" style="padding:0 12px 10px">${P.lang === 'es' ? 'Este dispositivo no tiene voz; las diapositivas avanzan a ritmo de lectura con subtítulos.' : 'This device has no reading voice, so the slides advance at a reading pace with captions.'}</p>`}</div>`; }
 function show(k){ const st = document.getElementById('svStage'); if (!st) return; P.reflected=false; P.k = Math.max(0, Math.min(P.slides.length - 1, k)); const s = P.slides[P.k];
-  st.className = 'sv-stage' + (s.light ? ' light' : ''); const pic = P.lang === 'es' || s.kind === 'picture' && /<svg|<img/.test(s.html) ? '' : storySVG(sentences(s.say).map(x => x.trim()).filter(Boolean).map(x => x.replace(/^(Key (terms|idea)[^.:]*|Here is an example|Look at this picture)[.:]/i, m => ' '.repeat(m.length))), {max:s.kind === 'title' ? 3 : 5, also:P.c.lessons[P.i].title + '. ' + P.c.title, icon:({title:'📖', goal:'🎯', idea:'💡', example:'🔎', terms:'🔤', check:'🤔', apply:'🛠️', end:'🏁', talk:'💬'})[s.kind]});
-  st.innerHTML = `<div class="sv-slide${reduce() ? '' : ' sv-fade'}">${pic}${s.html}</div><span class="sv-num" aria-hidden="true">${P.k + 1} / ${P.slides.length}</span><span class="sv-logo" aria-hidden="true">${LOGO}</span>`;
+  const moving = P.lang !== 'es' && !/^(picture|check|title|end)$/.test(s.kind);
+  st.className = 'sv-stage k-' + s.kind + (s.light ? ' light' : '') + (moving ? ' moving' : '');
+  const kick = (s.html.match(/<p class="sv-kicker"[^>]*>([\s\S]*?)<\/p>/) || [])[1] || '';
+  st.innerHTML = (moving ? `<div class="sv-beats" aria-hidden="true"><p class="sv-kicker">${kick}</p>${beats(s, P.c, P.i)}</div>` : '') + `<div class="sv-slide${reduce() ? '' : ' sv-fade'}">${s.kind === 'title' || s.kind === 'end' ? `<img class="sv-open" src="brand/sets/${setOf(P.c)}.svg" alt="">` : ''}${s.html}</div><span class="sv-num" aria-hidden="true">${P.k + 1} / ${P.slides.length}</span><span class="sv-logo" aria-hidden="true">${LOGO}</span>`;
   const pr = document.getElementById('svProg'); if (pr) { pr.setAttribute('aria-valuenow', P.k + 1); pr.querySelector('i').style.width = ((P.k + 1) / P.slides.length * 100) + '%'; }
   const ct = document.getElementById('svCount'); if (ct) ct.textContent = (P.k + 1) + ' / ' + P.slides.length;
-  const sel=root() && root().querySelector('[data-act="svSeek"]'); if(sel) sel.value=String(P.k); st.scrollTop=0; cap(s.say); vizStep(st.querySelector('.story'), -1); }
+  const sel=root() && root().querySelector('[data-act="svSeek"]'); if(sel) sel.value=String(P.k); st.scrollTop=0; cap(s.say); storyAt(0); }
 /* Which sentence is being spoken: bring in its pictures. */
-const storyAt = k => { const v = document.querySelector('#svStage .story'); if (v) { if (!k) v.querySelectorAll('.vz').forEach(g => g.classList.remove('on', 'now')); vizStep(v, k); } };
+const storyAt = k => { document.querySelectorAll('#svStage .bt').forEach(b => b.classList.toggle('on', +b.dataset.k === k)); };
 function cap(t){ const c = document.getElementById('svCap'); if (c) c.textContent = t; }
-function setBtn(){ const b = document.getElementById('svPlay'); if (b) b.textContent = P.playing ? (P.lang === 'es' ? 'Pausa' : 'Pause') : (P.lang === 'es' ? 'Reproducir' : 'Play'); }
+function setBtn(){ const live = root(); if (live) live.classList.toggle('live', P.playing); const b = document.getElementById('svPlay'); if (b) b.textContent = P.playing ? (P.lang === 'es' ? 'Pausa' : 'Pause') : (P.lang === 'es' ? 'Reproducir' : 'Play'); }
 function speakSlide(){
   stopVoice(); const g = P.gen, s = P.slides[P.k]; if (!s) return;
   const next = () => { if (g !== P.gen || !P.playing) return; if (s.pause && !P.reflected) { P.reflected=true; P.playing=false; setBtn(); cap(s.say); return; } P.reflected=false; if (P.k >= P.slides.length - 1) { P.playing = false; setBtn(); return; } P.timer = setTimeout(() => { if (g !== P.gen || !P.playing) return; show(P.k + 1); speakSlide(); }, 700); };
-  if (!hasVoice() || !soundOn()) { const N = sentences(s.say).filter(x => x.trim()); let at = 0; N.forEach((t, k) => { setTimeout(() => { if (g === P.gen && P.playing) storyAt(k); }, at); at += words(t) / 2.6 * 1000; }); P.timer = setTimeout(next, Math.max(3500, words(s.say) / 2.6 * 1000)); return; }
+  if (!hasVoice() || !soundOn()) { const N = sentences(s.say).filter(x => x.trim()); let at = 0; N.forEach((t, k) => { setTimeout(() => { if (g === P.gen && P.playing) { storyAt(k); cap(t.trim()); } }, at); at += words(t) / 2.6 * 1000; }); P.timer = setTimeout(next, Math.max(3500, words(s.say) / 2.6 * 1000)); return; }
   const parts = sentences(s.say).filter(x => x.trim()); let n = 0;
   const one = () => { if (g !== P.gen || !P.playing) return; if (n >= parts.length) { next(); return; } const t = parts[n].trim(); if (!t) { n++; one(); return; }
     cap(t); storyAt(n); const u = mkSay(t);

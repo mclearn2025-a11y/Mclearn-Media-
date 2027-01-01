@@ -1,4 +1,4 @@
-👩🏽‍🏫 teacher,teachers,instructor,educator,educators
+👩🏽‍🏫 training,trainer,coach,teacher,teachers,instructor,educator,educators
 🧑🏾‍🎓 student,students,learner,learners,pupil,pupils
 🏫 school,schools,classroom,campus
 👧🏽 child,children,kid,kids
@@ -87,7 +87,7 @@
 🪟 window,windows,glass
 🧱 wall,walls,brick,concrete,foundation,foundations,masonry
 🪵 wood,lumber,framing,stud,studs,plywood,joist,joists
-🔨 build,builds,building,built,hammer,construction,nails,install,installed
+🔨 build,builds,built,hammer,construction,nails,install,installed
 🔧 fix,repair,repairs,tool,tools,wrench,tighten,mechanic,maintenance
 🪛 screw,screws,screwdriver,fasten
 🪚 cutting
@@ -119,7 +119,7 @@
 🕵🏽 scam,scams,fraud,hacker,phishing,thief,identity theft
 🤖 ai,robot,artificial intelligence,automation,chatbot
 🗄️ database,databases,folder,folders,storage server
-📷 camera,photo,photos,picture,pictures,image,images,lens
+📷 camera,photo,photos,photograph,lens
 🎬 film,films,movie,movies,scene,scenes,director's,video,videos,filmmaker
 🎵 music,song,songs,melody,rhythm,chorus,lyrics,notes music,singer,artist,artists
 🎙️ microphone,recording,recorded,audio,vocal,vocals,podcast,voice
@@ -131,7 +131,7 @@
 ⭐ best,quality,excellent,skill,skills
 🎓 college,colleges,university,graduate,graduation,scholarship,scholarships,certificate,certification,fafsa,license,licensing
 💼 job,jobs,career,careers,interview,interviews,profession,professional,hire,hiring,hired
-🧩 autism,autistic,puzzle,piece,pieces,connect,connection,connections,match,matching
+🧩 puzzle,piece,pieces,connect,connection,connections,match,matching
 🤲 help,helps,support,supports,care,caring,assist,service,services
 ♿ disability,disabilities,wheelchair,accessible,accommodation,accommodations
 😊 happy,smile,positive,praise,calm
@@ -151,7 +151,6 @@
 🐝 bee,insect,insects
 🦁 animal,animals,habitat,predator
 🧲 magnet,magnets,magnetic,force,forces
-⬆️ raise,lift,lifting
 🔁 repeat,repeats,cycle,again,review,practice,practices,feedback
 🪜 step,steps,sequence
 🔀 choose,choice,choices,decide,decision,decisions,option,options,change,changes,different
@@ -163,7 +162,7 @@
 📌 important,main idea,topic,theme,focus,summary,fact,facts
 🔗 cause,causes,effect,effects,link
 🧑🏾‍🤝‍🧑🏻 friend,friends,together,culture,cultures,cultural,diversity
-🏋🏽 training,trainer,athlete,coach
+🏋🏽 athlete,workout
 ⚔️ war,battle,soldier,soldiers,army,military
 🕊️ peace
 🚂 railroad,train car,migration,escape
@@ -174,7 +173,6 @@
 🔊 loud
 🪙 coin,coins
 🎁 gift,benefit,benefits,bonus,reward,rewards
-🧳 move,moves,moved
 🪪 identification,ssn,social security,passport,visa,uscis
 🛡️ insurance,coverage,insured,warranty,liability
 🏜️ desert,sahara

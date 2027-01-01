@@ -23,7 +23,7 @@ const PL_GROW = [
   ['Finish line', 'A parent should see when and where in five seconds.', 'Last, the finish line. A parent should find the time and the place in five seconds. Now we have a card we can use.']
 ];
 function plCard(n){
-  const T = (y, s, z, o = '') => `<text x="150" y="${y}" text-anchor="middle" font-size="${z}" font-weight="800" fill="${n >= 3 ? '#14304a' : '#444'}" ${o}>${s}</text>`;
+  const T = (y, s, z, o = '') => `<text x="150" y="${y}" text-anchor="middle" font-size="${z}" font-weight="800" fill="${n >= 3 ? '#3c0d19' : '#444'}" ${o}>${s}</text>`;
   const bal = (x, y, c, d) => `<g class="pl-float" style="--d:${d}s"><path d="M${x} ${y + 18}q6 20-2 42" fill="none" stroke="#888" stroke-width="1.5"/><ellipse cx="${x}" cy="${y}" rx="15" ry="19" fill="${c}"/><ellipse cx="${x - 5}" cy="${y - 6}" rx="3" ry="5" fill="#fff" opacity=".6"/></g>`;
   return `<svg viewBox="0 0 300 250" class="pl-card" role="img" aria-label="${esc(n < 1 ? 'A plain gray card that says Party' : `A birthday card with ${PL_GROW.slice(1, n + 1).map(x => x[0].toLowerCase()).join(', ')} added`)}">
     <rect x="22" y="14" width="256" height="222" rx="${n >= 3 ? 20 : 4}" fill="${n >= 3 ? '#fff6d8' : n >= 1 ? '#fff' : '#d9d9d9'}" stroke="${n >= 3 ? '#e8543f' : '#999'}" stroke-width="${n >= 3 ? 5 : 2}"/>
@@ -32,7 +32,7 @@ function plCard(n){
     ${n === 1 ? T(118, 'BIRTHDAY PARTY', 22) + T(146, 'Please come!', 16) : ''}
     ${n === 2 ? T(84, 'Birthday party for Leo, who will be', 11) + T(102, '7, on Saturday, May 9, at 2:00', 11) + T(120, 'in the afternoon at Pine Park.', 11) + T(138, 'We hope that you can attend.', 11) : ''}
     ${n === 3 ? T(94, 'Leo is 7!', 26) + T(124, 'Come and play on Saturday,', 13) + T(142, 'May 9, at 2:00 at Pine Park!', 13) : ''}
-    ${n >= 4 ? T(76, 'Leo is 7!', 32) + T(108, 'Come and play!', 18) + (n >= 6 ? '<rect x="58" y="120" width="184" height="62" rx="12" fill="#14304a" class="pl-pop"/>' : '') + T(145, 'Saturday, May 9, 2:00', 16, n >= 6 ? 'style="fill:#ffd36e"' : '') + T(170, 'Pine Park', 18, n >= 6 ? 'style="fill:#fff"' : '') : ''}
+    ${n >= 4 ? T(76, 'Leo is 7!', 32) + T(108, 'Come and play!', 18) + (n >= 6 ? '<rect x="58" y="120" width="184" height="62" rx="12" fill="#3c0d19" class="pl-pop"/>' : '') + T(145, 'Saturday, May 9, 2:00', 16, n >= 6 ? 'style="fill:#ffd36e"' : '') + T(170, 'Pine Park', 18, n >= 6 ? 'style="fill:#fff"' : '') : ''}
     ${n >= 5 ? T(210, 'No gifts, please. Just you!', 14) : ''}
   </svg>`;
 }

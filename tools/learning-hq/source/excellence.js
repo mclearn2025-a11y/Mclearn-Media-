@@ -70,7 +70,7 @@ card=c=>{
 const _exCover=coverFor;
 coverFor=c=>{
   if(!isPrimer(c))return _exCover(c);
-  const palette={health:['#163b43','#22636a'],technology:['#142b44','#285478'],trades:['#463725','#80613b']}[c.academy]||['#142b44','#285478'];
+  const palette={health:['#163b43','#22636a'],technology:['#3c0d19','#7a1f38'],trades:['#463725','#80613b']}[c.academy]||['#3c0d19','#7a1f38'];
   // A consistent, compact course type graphic; existing course illustrations are kept.
   return {c:palette,a:'#f2c98b',code:tx('Career foundation','Fundamentos'),art:a=>`<circle cx="290" cy="95" r="75" fill="none" stroke="${a}" stroke-width="1" opacity=".5"/><circle cx="290" cy="95" r="55" fill="none" stroke="${a}" stroke-width="1" opacity=".6"/><path d="M258 95h64M290 63v64" stroke="${a}" stroke-width="2"/><circle cx="290" cy="95" r="22" fill="${a}" opacity=".95"/><path d="M284 95l4 4 9-10" fill="none" stroke="#153442" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`};
 };

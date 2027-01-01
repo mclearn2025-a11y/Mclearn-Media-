@@ -60,7 +60,7 @@ function k12vSlideHTML(s, i, n){
   </div>`;
 }
 /* Gives the avatar arms: one points at the board and moves while the teacher talks. */
-const rmArms = svg => { const O = (/<path d="M52 262[^>]*fill="(#\w+)"/.exec(svg) || [0, '#1f6f63'])[1], K = (/<path d="M88 126[^>]*fill="(#\w+)"/.exec(svg) || [0, '#8a5230'])[1];
+const rmArms = svg => { const O = (/<path d="M52 262[^>]*fill="(#\w+)"/.exec(svg) || [0, '#7a1f38'])[1], K = (/<path d="M88 126[^>]*fill="(#\w+)"/.exec(svg) || [0, '#8a5230'])[1];
   return svg.replace('viewBox="30 0 140 215"', 'viewBox="18 0 176 215"').replace('</svg>', `<g class="rm-arm"><path d="M138 176Q160 176 172 142" fill="none" stroke="${O}" stroke-width="22" stroke-linecap="round"/><circle cx="174" cy="130" r="11" fill="${K}"/><path d="M174 126L184 104" stroke="${K}" stroke-width="8" stroke-linecap="round"/></g></svg>`); };
 /* The teacher the learner made (kids/#team) stands beside the board and speaks every line. */
 const k12vTidy = t => String(t).replace(/ +([.,?!])/g, '$1');

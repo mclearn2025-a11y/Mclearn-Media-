@@ -1,5 +1,5 @@
 .kp-hub{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
 .kp-nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin:10px 0}.kp-nums div{border:1px solid var(--line,#cdd6de);border-radius:12px;padding:10px;text-align:center}.kp-nums b{display:block;font-size:1.5rem}.kp-nums span{font-size:.85rem}
-.kp-video{width:100%;max-width:760px;aspect-ratio:16/9;background:#14304a;border-radius:12px;display:block;margin-bottom:8px}
+.kp-video{width:100%;max-width:760px;aspect-ratio:16/9;background:#3c0d19;border-radius:12px;display:block;margin-bottom:8px}
 .kp-note{display:none}@media print{.kp-note{display:block;margin-top:14px}.kp-note span{display:block;border-bottom:1px solid #999;height:1.6em}.kp-learner{break-inside:avoid;border:0}}
 .kp-report .row{margin-bottom:12px}.k12 .row>label+select{max-width:260px}

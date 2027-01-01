@@ -1,7 +1,7 @@
 "use strict";
 // McLearn Learning HQ: scoped offline learning and safe release migration.
-const VERSION = "mclearn-hq-v7121-2027-01-01-small-fixes";
-const CORE = ["./", "./index.html", "./welcome.html", "./tour.html", "./trades-tour.html", "./ged-prep.html", "./academy.html", "./grade5.html", "./electives.html", "./licensing-prep.html", "./wellness.html", "./access.js", "./app-8dd946857a8c.js", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "./icon.svg", "./fonts/inter-latin-wght-normal.woff2", "./fonts/fraunces-latin-wght-normal.woff2", "./media.json", "./k12lessons.json"];
+const VERSION = "mclearn-hq-v7130-2027-01-01-campus-look";
+const CORE = ["./", "./index.html", "./welcome.html", "./tour.html", "./trades-tour.html", "./ged-prep.html", "./academy.html", "./grade5.html", "./electives.html", "./licensing-prep.html", "./wellness.html", "./access.js", "./campus.css", "./brand/open-book-gate.webp", "./brand/open-book-gate-phone.webp", "./app-4095e38b933a.js", "./manifest.json", "./icon-192.png", "./icon-512.png", "./icon-maskable-512.png", "./apple-touch-icon.png", "./icon.svg", "./fonts/inter-latin-wght-normal.woff2", "./fonts/fraunces-latin-wght-normal.woff2", "./media.json", "./k12lessons.json"];
 const PREFIX = "mclearn-hq-";
 const SCOPE = new URL(self.registration.scope);
 const local = url => url.origin === SCOPE.origin && url.pathname.startsWith(SCOPE.pathname);
@@ -74,13 +74,13 @@ self.addEventListener("fetch",event=>{
   const u=new URL(req.url), part=relative(u);
   if(req.mode==="navigate"){
     // Only known app routes get HTML fallback. Unknown paths must not become a misleading dashboard.
-    const key=/^welcome(?:\.html)?\/?$/.test(part)?"./welcome.html":/^tour(?:\.html)?\/?$/.test(part)?"./tour.html":/^trades-tour(?:\.html)?\/?$/.test(part)?"./trades-tour.html":/^grade5(?:\.html)?\/?$/.test(part)?"./grade5.html":/^electives(?:\.html)?\/?$/.test(part)?"./electives.html":/^academy(?:\.html)?\/?$/.test(part)?"./academy.html":/^ged-prep(?:\.html)?\/?$/.test(part)?"./ged-prep.html":/^licensing-prep(?:\.html)?\/?$/.test(part)?"./licensing-prep.html":
+    const key=/^welcome(?:\.html)?\/?$/.test(part)?"./welcome.html":/^tour(?:\.html)?\/?$/.test(part)?"./tour.html":/^trades-tour(?:\.html)?\/?$/.test(part)?"./trades-tour.html":/^grade5(?:\.html)?\/?$/.test(part)?"./grade5.html":/^electives(?:\.html)?\/?$/.test(part)?"./electives.html":/^academy(?:\.html)?\/?$/.test(part)?"./academy.html":/^ged-prep(?:\.html)?\/?$/.test(part)?"./ged-prep.html":/^licensing-prep(?:\.html)?\/?$/.test(part)?"./licensing-prep.html":/^wellness(?:\.html)?\/?$/.test(part)?"./wellness.html":
       (/^(?:index(?:\.html)?\/?)?$/.test(part)?"./index.html":null);
     if(key)event.respondWith(networkFirst(req,key));
     return;
   }
   // Mutable course data and language files refresh when connected; a migrated cached copy works offline.
-  if(courseData(u)||part==="media.json"||part==="manifest.json"){
+  if(courseData(u)||part==="media.json"||part==="manifest.json"||part==="access.js"||part==="campus.css"){
     event.respondWith(networkFirst(req,req)); return;
   }
   // Only known public static file types are cached; no origin-wide cache match, no API responses.

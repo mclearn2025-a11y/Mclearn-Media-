@@ -1,0 +1,18 @@
+/* The campus look for McLearn's separate learning pages: same lettering, top bar, buttons and gate picture as the app and the front page. */
+@font-face{font-family:Fraunces;src:url(fonts/fraunces-latin-wght-normal.woff2) format('woff2');font-weight:300 900;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter-latin-wght-normal.woff2) format('woff2');font-weight:300 900;font-display:swap}
+html body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+html body :is(h1,h2,h3){font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.018em;text-wrap:balance}html body h1{line-height:1.06}
+html body>header{background:#3c0d19;color:#fff4ea;border:0;box-shadow:none}
+html body>header :is(strong,b,.brand){font-family:Fraunces,Georgia,serif;font-weight:600;font-size:1.2rem;letter-spacing:-.01em;color:#fff4ea;text-transform:none}
+html body>header>strong:first-child::before,html body>header>div>:is(strong,b):first-child::before{content:"";display:inline-block;width:38px;height:38px;margin-right:12px;vertical-align:middle;background:url(icon.svg) center/contain no-repeat}
+html body>header :is(nav a,nav button,a:not(.brand),a.toplink){color:#fff4ea;background:#5a1426;border:1px solid #8a3a4e;border-radius:999px;text-decoration:none;padding:10px 18px;min-height:44px;display:inline-flex;align-items:center;font-weight:600;font-size:1rem}
+html body>header :is(nav a,nav button,a:not(.brand)):hover{background:#7a1f38;color:#fff;text-decoration:underline}html body>header :focus-visible{outline:3px solid #ffd36e;outline-offset:3px}
+html body .eyebrow,html body .tag{letter-spacing:.01em;text-transform:none;font-size:1rem}
+/* the opening panel: words on burgundy, the gate beside them */
+html body .hero.gatehero{display:block;position:relative;overflow:hidden;border:0;border-radius:24px;color:#fff4ea;min-height:330px;padding:clamp(24px,4vw,52px) 46% clamp(24px,4vw,52px) clamp(22px,4vw,52px);background:linear-gradient(90deg,#3c0d19 46%,#3c0d19d9 56%,#3c0d1900 78%),#3c0d19 url(brand/open-book-gate-phone.webp) 100% 34%/auto 128% no-repeat}
+html body .gatehero :is(h1,h1 span,p,.eyebrow,.lead){color:#fff4ea}html body .gatehero .eyebrow{color:#ffd36e}html body .gatehero :is(.tag){background:#ffd36e;color:#3c0d19}html body .gatehero :is(svg,.hero-art,::before,::after){display:none}html body .gatehero::before,html body .gatehero::after{content:none}
+@media(max-width:760px){html body .hero.gatehero{padding:230px 22px 26px;background:linear-gradient(0deg,#3c0d19 54%,#3c0d19c0 62%,#3c0d1900 74%),#3c0d19 url(brand/open-book-gate-phone.webp) 46% 0/auto 300px no-repeat;background-size:100% 300px,auto 300px;background-position:0 0,46% 0;background-repeat:no-repeat;background-color:#3c0d19;background-image:linear-gradient(0deg,#3c0d19 2%,#3c0d19c0 16%,#3c0d1900 40%),url(brand/open-book-gate-phone.webp)}html body>header{gap:10px}}
+@media(max-width:520px){html body>header :is(nav a,nav button,a:not(.brand)){padding:9px 14px;font-size:.96rem}}
+@media(forced-colors:active){html body>header{background:Canvas;color:CanvasText}}
+@media print{html body>header{display:none}html body .hero.gatehero{background:none;color:#000;padding:0;min-height:0}html body .gatehero *{color:#000!important}}
