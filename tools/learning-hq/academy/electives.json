@@ -9,7 +9,7 @@
       "11",
       "12"
     ],
-    "summary": "Think computationally, design algorithms and evaluate data.",
+    "summary": "Think computationally, design algorithms and evaluate data. Introductory class; full-length curriculum remains under development.",
     "prerequisites": [
       "Basic arithmetic and reading"
     ],
@@ -47,6 +47,10 @@
       {
         "name": "Mississippi College- and Career-Readiness Standards",
         "url": "https://mdek12.org/academiceducation/mississippi-college-and-career-readiness-standards/"
+      },
+      {
+        "name": "MDN JavaScript reference: for statement",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for"
       }
     ],
     "lessons": [
@@ -107,6 +111,166 @@
             ]
           }
         ]
+      },
+      {
+        "title": "Loops, counters and conditions",
+        "objective": "Trace a fixed-count loop, identify its stopping rule, and test boundary inputs.",
+        "body": [
+          "Repeating instructions by hand makes programs longer and more error-prone. A loop repeats a block of instructions. In a JavaScript-style counted loop, start with a counter, test a condition before running the body, perform the body only if the test is true, and then update the counter. Repeat the test. A loop may execute zero times if the first test is false.",
+          "A counter tracks which repetition is taking place; an accumulator stores a growing result. Initialize both before a loop, update the right one inside the loop, and test what happens at the stopping condition. A loop over three numbered items can count from 0 through 2, although the first item is numbered 0. Mixing '<' and '<=' with the same start and limit changes the number of repetitions by one.",
+          "Use a trace table to follow values instead of guessing. Make one row for each successful condition test and include the final value that fails the test. An update that never moves the counter toward the stopping condition may cause a nonterminating loop. Test an empty input, a one-item input, and a typical input; each needs an expected result."
+        ],
+        "example": "Start total at 0. For i = 1; i <= 3; i = i + 1, add i to total. At i = 1, total becomes 1; at i = 2, total becomes 3; at i = 3, total becomes 6. The next counter is 4, and 4 <= 3 is false. The final answer is 6, not 10.",
+        "apply": "On paper, trace an original loop that adds 2 to a score on each of four turns. Make columns for counter, condition, and score. Then change the limit to zero and confirm the final score for both versions without executing code.",
+        "questions": [
+          {
+            "prompt": "Starting at i = 0, a loop runs while i < 4 and adds 1 to i after each body. How many times does its body run?",
+            "choices": [
+              "4 times",
+              "3 times",
+              "5 times",
+              "0 times"
+            ],
+            "answer": 0,
+            "explanation": "The body runs with i equal to 0, 1, 2 and 3, and the condition is false at 4.",
+            "whyNot": [
+              "",
+              "This omits the successful test at i = 0.",
+              "The test at i = 4 fails, so the body does not run then.",
+              "The starting value 0 is less than 4, so the first test succeeds."
+            ],
+            "breakdown": [
+              "List the starting counter, i = 0, and the condition i < 4.",
+              "After each successful test add one to i, producing 1, 2, 3, and then 4.",
+              "Count the successful tests at 0 through 3; there are four."
+            ],
+            "visual": "Trace the four successful counter values followed by a stopping test at 4.",
+            "tutor": "Count the actual body executions rather than the number written after the less-than sign.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "i=0,1,2,3: run",
+                "i=4: stop",
+                "4 body runs"
+              ]
+            }
+          },
+          {
+            "prompt": "Set total = 5. Repeat three times: add 2 to total. What is total after the loop?",
+            "choices": [
+              "9",
+              "11",
+              "8",
+              "15"
+            ],
+            "answer": 1,
+            "explanation": "Three additions of two give 6; the starting 5 plus 6 equals 11.",
+            "whyNot": [
+              "This corresponds to only two additions.",
+              "",
+              "This adds one per turn instead of two.",
+              "This multiplies the starting value by the number of turns rather than adding 2 each time."
+            ],
+            "breakdown": [
+              "Record the initial total as 5 before any turn.",
+              "After turn one total is 7, after turn two it is 9.",
+              "After the third addition total is 11."
+            ],
+            "visual": "A trace table shows the total growing by the same amount at each turn.",
+            "tutor": "Keep the starting value. How many copies of 2 should be added to it?",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "Turn",
+                "Total"
+              ],
+              "rows": [
+                [
+                  "0",
+                  "5"
+                ],
+                [
+                  "1",
+                  "7"
+                ],
+                [
+                  "2",
+                  "9"
+                ],
+                [
+                  "3",
+                  "11"
+                ]
+              ]
+            }
+          },
+          {
+            "prompt": "Start i = 3 and execute a loop while i < 2; increase i by 1 after each body. What happens?",
+            "choices": [
+              "The body runs once.",
+              "The body runs twice.",
+              "The body never runs.",
+              "The body runs forever."
+            ],
+            "answer": 2,
+            "explanation": "The initial check 3 < 2 is false, so neither the body nor its update executes.",
+            "whyNot": [
+              "A condition-controlled loop checks before running its body.",
+              "The condition fails before the first repetition.",
+              "",
+              "The loop exits at the first false test, so there is no endless repetition."
+            ],
+            "breakdown": [
+              "Substitute the initial i = 3 in the test before entering.",
+              "Compare 3 against 2; three is not less than two.",
+              "Skip the body and continue after the loop immediately."
+            ],
+            "visual": "The first test goes directly to exit; the update is never reached.",
+            "tutor": "Do not assume that every loop must run at least once.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Start: i=3",
+                "Test 3 < 2: false",
+                "Skip body",
+                "Exit"
+              ]
+            }
+          },
+          {
+            "prompt": "Start n = 1 and repeat while n < 6. Which update makes this loop reach its stopping condition?",
+            "choices": [
+              "n = n - 1 each turn",
+              "n = n + 0 each turn",
+              "n = 1 each turn",
+              "n = n + 1 each turn"
+            ],
+            "answer": 3,
+            "explanation": "Adding one moves the counter toward 6, where the less-than test fails.",
+            "whyNot": [
+              "Subtracting one moves this counter away from 6.",
+              "Adding zero leaves n at 1, so the test remains true.",
+              "Resetting to 1 keeps the stopping test from becoming false.",
+              ""
+            ],
+            "breakdown": [
+              "The true condition n < 6 becomes false at n = 6 or greater.",
+              "Select an update that grows n instead of resetting or decreasing it.",
+              "The sequence 1, 2, 3, 4, 5, 6 reaches the failed test."
+            ],
+            "visual": "A number sequence ends exactly where the condition fails.",
+            "tutor": "Ask which update changes the value in the direction needed to make the test false.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Start n=1",
+                "n=2,3,4,5",
+                "n=6: false",
+                "Exit loop"
+              ]
+            }
+          }
+        ]
       }
     ]
   },
@@ -120,7 +284,7 @@
       "11",
       "12"
     ],
-    "summary": "Evaluate information and use digital systems responsibly.",
+    "summary": "Evaluate information and use digital systems responsibly. Introductory class; full-length curriculum remains under development.",
     "prerequisites": [],
     "units": [
       {
@@ -156,6 +320,10 @@
       {
         "name": "Mississippi College- and Career-Readiness Standards",
         "url": "https://mdek12.org/academiceducation/mississippi-college-and-career-readiness-standards/"
+      },
+      {
+        "name": "StopBullying.gov: report cyberbullying",
+        "url": "https://www.stopbullying.gov/cyberbullying/how-to-report"
       }
     ],
     "lessons": [
@@ -216,6 +384,150 @@
             ]
           }
         ]
+      },
+      {
+        "title": "Communicate clearly and respond to harmful messages",
+        "objective": "Distinguish a constructive reply from escalation and choose safe reporting actions.",
+        "body": [
+          "A digital message lacks many cues available in a face-to-face conversation: tone of voice, gestures, and immediate clarification. A constructive reply describes the observed issue, checks what the sender means, and asks for a specific next action. Disagree with an idea or claim without insulting the person.",
+          "A group message may be forwarded beyond its original audience. Before posting an image, quote, or private message, consider who is shown, whether permission was granted for this audience and purpose, and whether a smaller amount of information would meet the goal. A private conversation is not permission to publish it.",
+          "If a message is harmful or repeated harassment, you do not have to engage. StopBullying.gov recommends not responding to or forwarding cyberbullying messages, recording relevant evidence and reporting the behavior. Ask a trusted adult or school contact for support. If evidence involves sexual imagery of a minor, do not save or forward it; seek adult help with reporting. For immediate danger get help right away."
+        ],
+        "example": "In a fictional class chat someone says, 'You deleted our work!' Rather than accusing them back, Mina replies, 'I see that the shared file is missing. Did the title change? Let's check the version history with our teacher.' Her response identifies an observation, offers a plausible alternative, and names a next step.",
+        "apply": "Write two fictional replies to a group project misunderstanding, one that escalates and one that clarifies. Underline the evidence and the request in the constructive reply. Use invented names and do not post either message online.",
+        "questions": [
+          {
+            "prompt": "A teammate says, 'You ignored my edit.' Which reply best clarifies the issue and invites a useful next step?",
+            "choices": [
+              "I saw your comment late. Which change should we review together?",
+              "Everyone knows you complain. Stop blaming me for your edits.",
+              "Fine, delete my work too. We can start the whole project over.",
+              "I will post this conversation and let other people decide."
+            ],
+            "answer": 0,
+            "explanation": "The reply gives relevant context, asks for clarification, and offers a cooperative way to resolve the disagreement.",
+            "whyNot": [
+              "",
+              "This attacks the teammate rather than addressing the missing edit.",
+              "Deleting work is an escalation and does not identify the intended change.",
+              "Sharing the exchange expands the audience without solving the misunderstanding."
+            ],
+            "breakdown": [
+              "Identify the missing information: which edit may have been missed.",
+              "Avoid making a judgment about the teammate's character.",
+              "Name a concrete action that both teammates can take."
+            ],
+            "visual": "A constructive response moves from observation to clarification to cooperation.",
+            "tutor": "Test whether the reply makes the next productive action easier.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Describe observation",
+                "Ask what changed",
+                "Review together"
+              ]
+            }
+          },
+          {
+            "prompt": "A classmate sends an embarrassing photo of another student to a private chat. What is the best next action before using it in a slide deck?",
+            "choices": [
+              "Forward it to the entire class to decide.",
+              "Ask permission; omit it without consent.",
+              "Use it but remove the sender's display name.",
+              "Post it only if the photo looks amusing."
+            ],
+            "answer": 1,
+            "explanation": "Private receipt does not authorize a wider use; ask the depicted person for consent for the particular use and audience, and leave the image out if consent is not given.",
+            "whyNot": [
+              "Forwarding further spreads the image without the depicted person's permission.",
+              "",
+              "Removing the sender's name does not establish the depicted person's consent.",
+              "Whether a photo seems funny is irrelevant to permission."
+            ],
+            "breakdown": [
+              "Notice that the original audience was private.",
+              "A slide deck would use the image for a different audience and purpose.",
+              "Do not use it without the depicted person's informed permission."
+            ],
+            "visual": "The diagram distinguishes receiving an image from being authorized to publish it.",
+            "tutor": "Whose privacy is affected by use in the new context?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Private photo received",
+                "Check use and audience",
+                "Ask depicted person",
+                "No consent: omit"
+              ]
+            }
+          },
+          {
+            "prompt": "A fictional learner receives repeated insulting chat messages. What is a safe response?",
+            "choices": [
+              "Reply with insults to demonstrate confidence.",
+              "Forward the messages to friends for entertainment.",
+              "Do not retaliate; seek trusted help and report.",
+              "Delete another student's files to make it stop."
+            ],
+            "answer": 2,
+            "explanation": "Stopping engagement, seeking appropriate help and reporting the behavior reduces the chance of further escalation.",
+            "whyNot": [
+              "Retaliatory insults can intensify the harassment.",
+              "Forwarding harmful messages increases their audience and may harm the target.",
+              "",
+              "Damaging files is retaliation, not a reporting or support strategy."
+            ],
+            "breakdown": [
+              "Recognize repeated harmful messages as a reason to seek support.",
+              "Do not retaliate or amplify the messages.",
+              "Ask a trusted adult for help using the relevant reporting channel."
+            ],
+            "visual": "A three-step response places safety and reporting ahead of retaliation.",
+            "tutor": "Which action reduces exposure to harm and lets an appropriate person respond?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Harmful messages",
+                "No retaliation",
+                "Trusted adult",
+                "Report safely"
+              ]
+            }
+          },
+          {
+            "prompt": "A group chat argument began because 'sure.' sounded angry in one student's typed reply. Which observation is most justified?",
+            "choices": [
+              "A short reply proves the sender dislikes everybody.",
+              "The sender should be punished for using punctuation.",
+              "The message establishes the sender's intent with certainty.",
+              "Tone is uncertain; ask a neutral question before judging."
+            ],
+            "answer": 3,
+            "explanation": "Text may not communicate tone clearly, so checking intent with a neutral question avoids treating a guess as a fact.",
+            "whyNot": [
+              "Length alone reveals little about a person's actual feelings.",
+              "Punctuation does not establish misconduct or intent.",
+              "A few typed characters do not provide certain evidence of intent.",
+              ""
+            ],
+            "breakdown": [
+              "Separate the exact words from your interpretation of their tone.",
+              "Recognize that there might be several explanations.",
+              "Use a neutral question to clarify before responding emotionally."
+            ],
+            "visual": "The literal message and several possible interpretations are separated before a clarification step.",
+            "tutor": "What do the words show directly, and what are you merely inferring?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Read the words",
+                "Possible tones differ",
+                "Ask for clarification",
+                "Respond to facts"
+              ]
+            }
+          }
+        ]
       }
     ]
   },
@@ -229,7 +541,7 @@
       "11",
       "12"
     ],
-    "summary": "Practice financial planning with fictional budgets and informed choices.",
+    "summary": "Practice financial planning with fictional budgets and informed choices. Introductory class; full-length curriculum remains under development.",
     "prerequisites": [
       "Whole-number and decimal arithmetic"
     ],
@@ -267,6 +579,10 @@
       {
         "name": "Mississippi college and career readiness",
         "url": "https://www.mdek12.org/secondaryeducation/college-and-career-readiness/"
+      },
+      {
+        "name": "CFPB Money as You Grow: planning for teenagers",
+        "url": "https://www.consumerfinance.gov/consumer-tools/money-as-you-grow/teen-young-adult/explore-planning/"
       }
     ],
     "lessons": [
@@ -327,6 +643,194 @@
             ]
           }
         ]
+      },
+      {
+        "title": "Plan a savings goal and track progress",
+        "objective": "Calculate a fictional savings gap, contribution schedule and response to a missed contribution.",
+        "body": [
+          "A savings goal identifies a target amount, money already set aside, and a time frame. The difference between the target and current savings is the amount still needed. In this simple model we assume no interest, fees or price changes; a real-life plan may need different assumptions.",
+          "If fictional contributions are equal, divide the remaining amount by the number of planned deposits. If a fixed contribution does not divide evenly into the goal, round the number of deposits up to reach the target and recognize that the last deposit may exceed the remainder. The new balance equals the old balance plus the contribution.",
+          "A written plan is not a promise of what income will be available. Compare the plan to real constraints by adjusting fictional spending, contribution amounts or time. Essentials and emergency savings may need to be protected before a nonessential purchase. Use hypothetical figures in class and do not collect a learner's personal account information."
+        ],
+        "example": "A fictional student wants a $150 art kit and has $30 set aside. The remaining amount is $120. Saving $15 at each planned deposit would take eight deposits in this no-interest example. After three deposits, the balance is $75 and the remaining amount is also $75.",
+        "apply": "Draw a progress bar for a fictional $90 goal with $18 saved already. Choose six equal deposits, calculate the amount per deposit, and make a schedule showing cumulative balances. Then skip the second deposit and recalculate the gap. Do not move or open a real account.",
+        "questions": [
+          {
+            "prompt": "A fictional goal costs $95. The starting balance is $35. What amount still needs to be saved?",
+            "choices": [
+              "$60",
+              "$130",
+              "$35",
+              "$95"
+            ],
+            "answer": 0,
+            "explanation": "The remaining goal is the target less the amount already saved: $95 - $35 = $60.",
+            "whyNot": [
+              "",
+              "Adding target and balance does not determine the gap.",
+              "This is the amount already saved.",
+              "This ignores savings already available."
+            ],
+            "breakdown": [
+              "Write the target amount as $95.",
+              "Subtract the current $35 from the target.",
+              "The remaining amount is $60."
+            ],
+            "visual": "The target is split into money already saved and the gap remaining.",
+            "tutor": "Which part of the target is already covered?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Target: $95",
+                "Less saved: $35",
+                "Gap: $60"
+              ]
+            }
+          },
+          {
+            "prompt": "A fictional student needs $84 more and plans six equal deposits. With no interest or fees, how much is each deposit?",
+            "choices": [
+              "$12",
+              "$14",
+              "$18",
+              "$84"
+            ],
+            "answer": 1,
+            "explanation": "The remaining $84 is split into six equal amounts: 84 ÷ 6 = 14.",
+            "whyNot": [
+              "Six deposits of $12 total only $72.",
+              "",
+              "Six deposits of $18 total $108, exceeding the equal-split target.",
+              "This places the full gap into each of six deposits."
+            ],
+            "breakdown": [
+              "Identify the remaining amount, $84.",
+              "Divide that amount equally among six deposits.",
+              "Check that 6 × $14 equals $84."
+            ],
+            "visual": "A table compares the balance after one, three and six equal deposits.",
+            "tutor": "What amount multiplied by six gives eighty-four?",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "Deposits",
+                "Amount"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "$14"
+                ],
+                [
+                  "3",
+                  "$42"
+                ],
+                [
+                  "6",
+                  "$84"
+                ]
+              ]
+            }
+          },
+          {
+            "prompt": "A fictional learner needs $52 and plans deposits of $15 each. How many full $15 deposits first reach or exceed $52?",
+            "choices": [
+              "2 deposits",
+              "3 deposits",
+              "4 deposits",
+              "5 deposits"
+            ],
+            "answer": 2,
+            "explanation": "Three deposits yield $45, still below the goal; four yield $60, which reaches it.",
+            "whyNot": [
+              "Two deposits yield $30, below $52.",
+              "Three deposits yield $45, below $52.",
+              "",
+              "Five deposits yield $75, but the goal was already reached after four."
+            ],
+            "breakdown": [
+              "Multiply 15 by 3 to get $45.",
+              "Compare that total with $52; $45 falls short.",
+              "Add another $15 to reach $60, so four deposits suffice."
+            ],
+            "visual": "The first cumulative balance that reaches the target is highlighted by its position in the trace.",
+            "tutor": "The question asks when the target is first reached, not the nearest number of deposits.",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "Deposits",
+                "Balance"
+              ],
+              "rows": [
+                [
+                  "2",
+                  "$30"
+                ],
+                [
+                  "3",
+                  "$45"
+                ],
+                [
+                  "4",
+                  "$60"
+                ],
+                [
+                  "5",
+                  "$75"
+                ]
+              ]
+            }
+          },
+          {
+            "prompt": "A fictional goal of $100 has $40 saved. Two planned $20 deposits remain, but the first is missed. After the second is made, how much is still needed?",
+            "choices": [
+              "$20",
+              "$0",
+              "$60",
+              "$40"
+            ],
+            "answer": 3,
+            "explanation": "Only one of the two planned deposits occurs. The balance becomes $40 + $20 = $60, leaving $100 - $60 = $40.",
+            "whyNot": [
+              "This would be the gap if both deposits occurred.",
+              "The goal has not been met even with two planned deposits.",
+              "This ignores the one deposit actually made.",
+              ""
+            ],
+            "breakdown": [
+              "Begin with the actual balance of $40.",
+              "Add only the second deposit of $20; the missed deposit adds zero.",
+              "Subtract the new $60 balance from $100 to find $40 remaining."
+            ],
+            "visual": "The missed deposit leaves the balance unchanged before the second deposit.",
+            "tutor": "Separate planned deposits from deposits that really occurred.",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "Event",
+                "Balance"
+              ],
+              "rows": [
+                [
+                  "Start",
+                  "$40"
+                ],
+                [
+                  "Missed",
+                  "$40"
+                ],
+                [
+                  "Made",
+                  "$60"
+                ],
+                [
+                  "Gap",
+                  "$40"
+                ]
+              ]
+            }
+          }
+        ]
       }
     ]
   },
@@ -340,7 +844,7 @@
       "11",
       "12"
     ],
-    "summary": "Build a research-based education and career plan.",
+    "summary": "Build a research-based education and career plan. Introductory class; full-length curriculum remains under development.",
     "prerequisites": [],
     "units": [
       {
@@ -376,6 +880,10 @@
       {
         "name": "Mississippi College- and Career-Readiness Standards",
         "url": "https://mdek12.org/academiceducation/mississippi-college-and-career-readiness-standards/"
+      },
+      {
+        "name": "Federal Student Aid: financial aid dictionary",
+        "url": "https://studentaid.gov/articles/financial-aid-dictionary/"
       }
     ],
     "lessons": [
@@ -436,6 +944,172 @@
             ]
           }
         ]
+      },
+      {
+        "title": "Compare education and training pathways on equal terms",
+        "objective": "Use a decision matrix for fictional programs, including timeframe, net price, requirements and verified outcomes.",
+        "body": [
+          "A pathway comparison starts with the same goal: a skill, a credential or a job requirement. Confirm the current program's prerequisites, program length, delivery format and what completion actually earns. Two programs offering similar instruction may lead to different credentials; training is not the same as licensure.",
+          "For a hypothetical school comparison, cost of attendance can include tuition, fees, supplies, and living or transportation expenses for the stated period. Estimated net price subtracts grants and scholarships that do not have to be repaid under the applicable conditions. Borrowed money is not a price reduction; it is another way to cover costs. Verify the current aid document before making an actual decision.",
+          "Build a decision matrix with rows for programs and columns for attributes that matter. Compare like periods (whole program to whole program, or one year to one year). Mark an unknown value as unknown, rather than assuming it is zero. A low price does not alone establish quality or that a program meets an official career requirement."
+        ],
+        "example": "Two fictional one-year pathways teach the same skill. Program A lists $6,000 total cost and $2,000 in fictional grants, leaving $4,000 net price. Program B lists $5,000 and $500 in grants, leaving $4,500. If both cover the same cost items and year, A has the lower estimated net price. We still need to check the credential and learning support.",
+        "apply": "Make a fictional two-program matrix with columns for total cost for the entire program, grants, remaining cost, length and credential awarded. Choose an invented goal and explain which information would need independent verification; leave unknown fields explicitly marked.",
+        "questions": [
+          {
+            "prompt": "A fictional program costs $8,000 for one year and offers a $3,000 grant for that same year. What is its estimated net price in this example?",
+            "choices": [
+              "$5,000",
+              "$11,000",
+              "$3,000",
+              "$8,000"
+            ],
+            "answer": 0,
+            "explanation": "Subtract the grant from the stated total cost for the matching period: $8,000 − $3,000 = $5,000.",
+            "whyNot": [
+              "",
+              "Adding the grant to the cost reverses the calculation.",
+              "This is the grant amount, not the remaining cost.",
+              "This ignores the grant."
+            ],
+            "breakdown": [
+              "Match both figures to the same one-year period.",
+              "Subtract the fictional grant, which is not borrowed money.",
+              "The remainder estimates $5,000 in cost."
+            ],
+            "visual": "The diagram separates the full cost, grant aid and remaining net price.",
+            "tutor": "Is this amount part of the original cost or a reduction from it?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Cost: $8,000",
+                "Less grant: $3,000",
+                "Net: $5,000"
+              ]
+            }
+          },
+          {
+            "prompt": "Fictional Program A costs $4,000 for one year and lasts two years. Program B costs $7,000 for its entire program. Assuming no change in annual cost or aid, which whole-program total is smaller?",
+            "choices": [
+              "A: $4,000, because one year is enough for comparison.",
+              "B: $7,000, compared with A's $8,000 whole total.",
+              "A: $4,000, compared with B's $14,000 whole total.",
+              "Both: $7,000, because length does not matter."
+            ],
+            "answer": 1,
+            "explanation": "With no cost change or aid, A costs $4,000 × 2 = $8,000 over two years, while B costs $7,000 for the entire program.",
+            "whyNot": [
+              "This compares one year to an entire program.",
+              "",
+              "B's cost was already stated for the whole program, so multiplying it by two is unjustified.",
+              "The totals are not equal; duration matters to converting annual cost."
+            ],
+            "breakdown": [
+              "Identify the time period represented by each amount.",
+              "Convert A's annual figure into a two-year total: 2 × $4,000.",
+              "Compare A's $8,000 whole total with B's $7,000 whole total."
+            ],
+            "visual": "The matrix normalizes both listed prices to whole-program cost.",
+            "tutor": "Make each number describe the same stage of completion before comparing.",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "Path",
+                "Period",
+                "Whole cost"
+              ],
+              "rows": [
+                [
+                  "A",
+                  "2 years",
+                  "$8,000"
+                ],
+                [
+                  "B",
+                  "All",
+                  "$7,000"
+                ]
+              ]
+            }
+          },
+          {
+            "prompt": "A program advertisement says 'career-ready,' but does not state which license it qualifies learners to pursue. What is the strongest next step?",
+            "choices": [
+              "Assume it leads to every relevant license.",
+              "Choose it because the advertisement sounds confident.",
+              "Verify current requirements and ask what completion earns.",
+              "Treat its enrollment receipt as the required license."
+            ],
+            "answer": 2,
+            "explanation": "A general promotional phrase is not proof that the program satisfies a particular credential requirement; verify the issuing authority and the program's actual outcome.",
+            "whyNot": [
+              "General readiness does not demonstrate eligibility for every license.",
+              "Promotional confidence is not verification.",
+              "",
+              "Proof of enrollment is not proof of an issued professional license."
+            ],
+            "breakdown": [
+              "Identify the specific credential or career requirement.",
+              "Consult the relevant current official issuing authority.",
+              "Compare that requirement with the program's documented completion outcome."
+            ],
+            "visual": "The decision path distinguishes advertising, verified requirements and evidence of completion.",
+            "tutor": "Who has authority to issue or recognize the particular credential?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Define target credential",
+                "Check issuing authority",
+                "Verify program outcome",
+                "Compare requirements"
+              ]
+            }
+          },
+          {
+            "prompt": "A fictional decision matrix does not state Program C's textbook cost. What is the most accurate way to record that cell?",
+            "choices": [
+              "$0, because unlisted costs never apply.",
+              "Match Program A, because fees are always identical.",
+              "$100, because that seems like a reasonable guess.",
+              "Unknown; request the figure before judging total cost."
+            ],
+            "answer": 3,
+            "explanation": "A missing value is not the same as zero, a copied estimate or an invented amount; leave it unknown and seek the missing information.",
+            "whyNot": [
+              "An omitted price does not establish that something is free.",
+              "Costs vary, and the other program's value is not evidence for C.",
+              "A guess presented as a fact misrepresents the comparison.",
+              ""
+            ],
+            "breakdown": [
+              "Recognize that the matrix lacks the textbook cost.",
+              "Mark the cost unknown rather than making up a value.",
+              "Compare totals only after obtaining comparable information."
+            ],
+            "visual": "An unknown cost remains visibly unresolved in the matrix.",
+            "tutor": "What is known directly from the source and what remains unresolved?",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "Path",
+                "Books",
+                "Status"
+              ],
+              "rows": [
+                [
+                  "A",
+                  "$120",
+                  "Known"
+                ],
+                [
+                  "C",
+                  "?",
+                  "Unknown"
+                ]
+              ]
+            }
+          }
+        ]
       }
     ]
   },
@@ -449,7 +1123,7 @@
       "11",
       "12"
     ],
-    "summary": "Explore composition, visual storytelling and design decisions.",
+    "summary": "Explore composition, visual storytelling and design decisions. Introductory class; full-length curriculum remains under development.",
     "prerequisites": [],
     "units": [
       {
@@ -485,6 +1159,10 @@
       {
         "name": "Mississippi College- and Career-Readiness Standards",
         "url": "https://mdek12.org/academiceducation/mississippi-college-and-career-readiness-standards/"
+      },
+      {
+        "name": "J. Paul Getty Museum: vocabulary for describing artwork",
+        "url": "https://www.getty.edu/education/k-12-learning/describe-listen-draw/vocabulary-for-describing-an-artwork/"
       }
     ],
     "lessons": [
@@ -545,6 +1223,159 @@
             ]
           }
         ]
+      },
+      {
+        "title": "Shape, space and visual storytelling",
+        "objective": "Use shape, negative space and directional lines to communicate an intentional focal point.",
+        "body": [
+          "In visual art, a shape occupies a two-dimensional area, while a form has or suggests depth. The outlined parts of a drawing may be geometric or irregular. Positive space is occupied by the main visual objects; negative space is the nearby area around or between those objects. Both contribute to the design.",
+          "An illustration can suggest depth without physically becoming three-dimensional. Placing one shape in front of another creates overlap. A repeated shape at different sizes may suggest relative distance when the viewer understands the visual context. Lines can guide attention: their angle and direction can support movement through a composition.",
+          "Composition is how the artist organizes elements. To tell a story, decide what the audience should notice first, then arrange supporting forms and open space to reinforce the idea. A critique should describe specific visible evidence rather than declare that all unusual or asymmetric designs are wrong. A designer can intentionally compare different alternatives."
+        ],
+        "example": "Draw a small lantern on the left side of a page and leave open space around it. Draw a diagonal trail of three irregular stepping stones toward it. The stones can guide the viewer toward the lantern, which becomes the focal point through spacing and position. A second version with evenly crowded objects may change which area attracts attention.",
+        "apply": "Using scrap paper, make two original thumbnail sketches of the same fictional town square. In one, crowd the objects together; in the other, reserve space around the main object. Label positive and negative areas, show where the eye moves, and explain which arrangement best supports your intended story.",
+        "questions": [
+          {
+            "prompt": "A two-dimensional sketch contains a black leaf on white paper. Which area is negative space when the leaf is the main object?",
+            "choices": [
+              "The white area surrounding the leaf.",
+              "The black silhouette of the leaf.",
+              "The dark outline enclosing the leaf.",
+              "The veins drawn within the leaf."
+            ],
+            "answer": 0,
+            "explanation": "Negative space surrounds the main figure, whose silhouette occupies the positive space.",
+            "whyNot": [
+              "",
+              "The leaf itself is the main figure: positive space.",
+              "A contour belongs to the outlined figure rather than the surrounding area.",
+              "These marks are details inside the figure."
+            ],
+            "breakdown": [
+              "Locate the object the sketch emphasizes: the leaf.",
+              "Separate the leaf's occupied silhouette from the open area around it.",
+              "Identify the white surrounding area as negative space."
+            ],
+            "visual": "A simple labeled comparison distinguishes the subject and its surrounding area.",
+            "tutor": "Look around the main object, not inside it.",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "Region",
+                "Role"
+              ],
+              "rows": [
+                [
+                  "Black leaf",
+                  "Positive space"
+                ],
+                [
+                  "White surround",
+                  "Negative space"
+                ]
+              ]
+            }
+          },
+          {
+            "prompt": "Which change most directly suggests that one illustrated cup stands in front of another?",
+            "choices": [
+              "Make both cups the same color everywhere.",
+              "Let the front cup partially cover the rear cup.",
+              "Give both cups identical outlines on separate pages.",
+              "Place the two cups on opposite edges without overlap."
+            ],
+            "answer": 1,
+            "explanation": "Covering part of one shape with another gives a visual cue about which appears closer within the scene.",
+            "whyNot": [
+              "Shared color establishes a property but does not establish front-to-back order.",
+              "",
+              "Separate pages provide no overlap cue.",
+              "Opposite edges separate the subjects and do not specify which is nearer."
+            ],
+            "breakdown": [
+              "Imagine drawing both silhouettes on one page.",
+              "Interrupt the rear silhouette at the edge of the front silhouette.",
+              "The visible occlusion suggests the overlapping shape is in front."
+            ],
+            "visual": "The sequence shows two shapes followed by one silhouette interrupting the other.",
+            "tutor": "Which alteration indicates an actual foreground/background relationship?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Two cup shapes",
+                "Front overlaps rear",
+                "Rear edge hidden",
+                "Depth suggested"
+              ]
+            }
+          },
+          {
+            "prompt": "A poster puts a small title among many equally large and equally dark shapes. The designer wants the title noticed first. Which revision best fits that goal?",
+            "choices": [
+              "Make all shapes and the title equally small.",
+              "Add more dark elements around the crowded title.",
+              "Increase title prominence and separate it with open space.",
+              "Remove every element except the smallest decorative mark."
+            ],
+            "answer": 2,
+            "explanation": "A clearer contrast in visual prominence and nearby open space helps distinguish the title from equally competing shapes.",
+            "whyNot": [
+              "Equal reduction does not establish a new hierarchy.",
+              "Additional competing marks worsen crowding.",
+              "",
+              "Removing the stated title undermines the poster's goal."
+            ],
+            "breakdown": [
+              "Identify the intended focal point: the title.",
+              "Reduce nearby competition so that the title stands apart.",
+              "Use controlled size or contrast to distinguish the title from supporting objects."
+            ],
+            "visual": "The comparison links a crowded arrangement to a revised focal point.",
+            "tutor": "Which revision makes the intended focal point easier to find without guessing?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Crowded title",
+                "Open space around it",
+                "Increase prominence",
+                "Clearer focal point"
+              ]
+            }
+          },
+          {
+            "prompt": "Which critique of an original illustration gives specific evidence the artist can use?",
+            "choices": [
+              "The picture is weird, so you should stop drawing.",
+              "Every asymmetric drawing must be fixed.",
+              "This art is good because I personally like everything.",
+              "The diagonal lines lead my eye away from the character."
+            ],
+            "answer": 3,
+            "explanation": "The last critique identifies a specific formal element, the viewer's observed response and the design concern the artist could test.",
+            "whyNot": [
+              "A personal insult gives no actionable evidence.",
+              "Symmetry is not a universal requirement for effective design.",
+              "Personal approval alone does not identify an element or a possible improvement.",
+              ""
+            ],
+            "breakdown": [
+              "Name a visible feature: diagonal lines.",
+              "Describe a specific visual effect: movement of the viewer's eye.",
+              "Connect that effect to the character, the likely visual focus."
+            ],
+            "visual": "Useful critique follows observation, observed effect and a potential design decision.",
+            "tutor": "Can the artist locate and test the feature being described?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Observe diagonal lines",
+                "Describe eye movement",
+                "Compare intended focus",
+                "Revise and test"
+              ]
+            }
+          }
+        ]
       }
     ]
   },
@@ -558,7 +1389,7 @@
       "11",
       "12"
     ],
-    "summary": "Learn preventive habits, decision-making and when to seek help.",
+    "summary": "Learn preventive habits, decision-making and when to seek help. Introductory class; full-length curriculum remains under development.",
     "prerequisites": [],
     "units": [
       {
@@ -590,6 +1421,10 @@
       {
         "name": "Mississippi College- and Career-Readiness Standards",
         "url": "https://mdek12.org/academiceducation/mississippi-college-and-career-readiness-standards/"
+      },
+      {
+        "name": "FDA: serving size on the Nutrition Facts label",
+        "url": "https://www.fda.gov/food/nutrition-facts-label/serving-size-nutrition-facts-label"
       }
     ],
     "lessons": [
@@ -650,6 +1485,169 @@
             ]
           }
         ]
+      },
+      {
+        "title": "Read food label entries and compare serving amounts",
+        "objective": "Locate serving size and servings per container, calculate listed amounts in hypothetical portions, and compare equal amounts.",
+        "body": [
+          "The Nutrition Facts panel reports information such as nutrients and calories, typically using a stated serving size. Read the serving size and number of servings near the top before interpreting nutrient amounts. A serving size is a labeling reference, not a recommendation of what a particular person should eat.",
+          "If a simple hypothetical label shows a nutrient amount for one serving and the container has two servings, double that amount to obtain the nutrient amount for two servings. Some real labels display another column for the entire package; in that case use the column appropriate to the amount. Unit symbols matter: a gram (g) is not a milligram (mg).",
+          "Comparing two foods requires comparing the same amount of food, not simply smaller-looking numbers per serving when the servings differ. Food choices depend on context and individual needs; this class studies arithmetic and information literacy rather than giving a diet or personal medical recommendation."
+        ],
+        "example": "A fictional cereal label lists 30 g per serving and 4 servings per box, with 2 g of fiber per serving. Two servings correspond to 60 g of cereal and 4 g of fiber according to this label. The computation tells us what the label says for that amount; it does not tell anyone how much to eat.",
+        "apply": "Draw two invented labels on paper with different serving sizes but the same nutrient unit. Convert both to 50 g of food using simple multiplication or division, compare the amounts and explain why the original per-serving numbers were not directly comparable. Do not change anyone's meals.",
+        "questions": [
+          {
+            "prompt": "A fictional label lists 6 g of a nutrient per serving. A package contains two identical servings. What is the listed amount in the whole package?",
+            "choices": [
+              "12 g",
+              "6 g",
+              "3 g",
+              "8 g"
+            ],
+            "answer": 0,
+            "explanation": "For two servings, multiply the listed per-serving amount by 2: 6 g × 2 = 12 g.",
+            "whyNot": [
+              "",
+              "This is only the amount in one serving.",
+              "Dividing by two would represent half a serving, not two servings.",
+              "Adding two rather than multiplying by two ignores the nutrient amount per serving."
+            ],
+            "breakdown": [
+              "Read the nutrient amount for one serving: 6 g.",
+              "Identify the number of equal servings in the package: 2.",
+              "Multiply 6 by 2, keeping the grams unit."
+            ],
+            "visual": "The package is represented by two equal portions of 6 g each.",
+            "tutor": "Are you finding less than one serving or more than one serving?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Serving 1: 6 g",
+                "Serving 2: 6 g",
+                "Package: 12 g"
+              ]
+            }
+          },
+          {
+            "prompt": "A fictional food A lists 3 g of a nutrient per 25 g of food. Food B lists 5 g of the same nutrient per 50 g. Which statement correctly compares equal 50 g amounts?",
+            "choices": [
+              "A has 3 g and B has 5 g.",
+              "A has 6 g and B has 5 g.",
+              "Both have 5 g for that amount.",
+              "A has 3 g and B has 10 g."
+            ],
+            "answer": 1,
+            "explanation": "To compare 50 g, double A's 25 g serving and leave B's already-50 g serving unchanged: A has 6 g and B has 5 g.",
+            "whyNot": [
+              "A's 3 g figure represents only 25 g of food.",
+              "",
+              "The two equal-amount figures differ: 6 g versus 5 g.",
+              "This doubles B unnecessarily and leaves A at an unequal amount."
+            ],
+            "breakdown": [
+              "Notice that A's serving is half the target comparison amount.",
+              "Multiply A's nutrient amount by 2, giving 6 g for 50 g.",
+              "B already uses a 50 g serving, so retain its 5 g figure."
+            ],
+            "visual": "A small table shows each equal-food comparison after adjusting serving size.",
+            "tutor": "Ensure the amount of food is the same before comparing the nutrient amounts.",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "Food",
+                "For 50 g",
+                "Nutrient"
+              ],
+              "rows": [
+                [
+                  "A",
+                  "2 × 25 g",
+                  "6 g"
+                ],
+                [
+                  "B",
+                  "1 × 50 g",
+                  "5 g"
+                ]
+              ]
+            }
+          },
+          {
+            "prompt": "A label prints 'Serving size: 30 g.' Which interpretation is accurate?",
+            "choices": [
+              "Every person needs to eat exactly 30 g.",
+              "Anyone who eats less is making an unhealthy choice.",
+              "It is a reference amount for the label information.",
+              "It tells a person how many total meals they need."
+            ],
+            "answer": 2,
+            "explanation": "Serving size is the amount to which the label entries refer; it is not an individual dietary instruction.",
+            "whyNot": [
+              "A label reference is not a fixed portion rule for everyone.",
+              "The label alone cannot evaluate an individual's choice.",
+              "",
+              "Serving size does not establish daily meal frequency."
+            ],
+            "breakdown": [
+              "Find the serving size at the top of the hypothetical panel.",
+              "Relate nutrient quantities to that reference amount.",
+              "Do not interpret the reference quantity as personalized nutrition advice."
+            ],
+            "visual": "The label's reference amount determines the scope of its printed nutrient data.",
+            "tutor": "What information does the label actually provide about that amount?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Serving size: 30 g",
+                "Reference amount",
+                "Read listed nutrients",
+                "Not a personal rule"
+              ]
+            }
+          },
+          {
+            "prompt": "One fictional label reports 1 g of a nutrient; another gives 500 mg of the same nutrient for the same food amount. Which comparison is correct?",
+            "choices": [
+              "500 mg exceeds 1 g because 500 exceeds 1.",
+              "They are equal because both use mass units.",
+              "1 g equals 500 mg after conversion.",
+              "1 g is 1,000 mg, so it is larger."
+            ],
+            "answer": 3,
+            "explanation": "One gram equals 1,000 milligrams. When the food amount matches, 1,000 mg exceeds 500 mg.",
+            "whyNot": [
+              "The numeric values use different units and cannot be compared directly.",
+              "Gram and milligram are different sized mass units.",
+              "A gram equals 1,000 mg, not 500 mg.",
+              ""
+            ],
+            "breakdown": [
+              "Convert the first nutrient value to milligrams.",
+              "Multiply 1 g by 1,000 mg per gram.",
+              "Compare the common units: 1,000 mg > 500 mg."
+            ],
+            "visual": "The comparison table converts both values to the same unit.",
+            "tutor": "Bring the two amounts into a common unit before comparing their sizes.",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "Label",
+                "Common unit"
+              ],
+              "rows": [
+                [
+                  "1 g",
+                  "1,000 mg"
+                ],
+                [
+                  "500 mg",
+                  "500 mg"
+                ]
+              ]
+            }
+          }
+        ]
       }
     ]
   },
@@ -663,7 +1661,7 @@
       "11",
       "12"
     ],
-    "summary": "Explore movement principles and inclusive activity planning.",
+    "summary": "Explore movement principles and inclusive activity planning. Introductory class; full-length curriculum remains under development.",
     "prerequisites": [],
     "units": [
       {
@@ -695,6 +1693,10 @@
       {
         "name": "Mississippi College- and Career-Readiness Standards",
         "url": "https://mdek12.org/academiceducation/mississippi-college-and-career-readiness-standards/"
+      },
+      {
+        "name": "CDC: What Counts for Children and Teens",
+        "url": "https://www.cdc.gov/physical-activity-basics/adding-children-adolescents/what-counts.html"
       }
     ],
     "lessons": [
@@ -755,6 +1757,163 @@
             ]
           }
         ]
+      },
+      {
+        "title": "Movement types, fitness concepts and safe adaptation",
+        "objective": "Classify activities by their main movement demand and explain why safe modifications and rest matter.",
+        "body": [
+          "Movement can serve different purposes. Aerobic movement involves sustained rhythmic work such as dancing or brisk walking. Muscle-strengthening activities challenge muscles against resistance, including body weight. Bone-strengthening activities load the bones, as in activities with impact such as jumping. These categories can overlap, depending on how an activity is performed.",
+          "Fitness includes muscular and cardiorespiratory capacity as well as movement quality and other skills. A particular activity's category depends on the movement demand, not competitive ranking. Two people can participate safely at different paces or with adapted equipment while learning the same movement concept.",
+          "A safe activity plan considers the space, appropriate support, equipment, and a way to pause or stop. A recovery break allows a participant to rest; it is not a failure. Seek help from a trusted adult and an appropriate professional if you are uncertain about safe movement. These examples describe concepts, not a required workout or a medical plan."
+        ],
+        "example": "A fictional activity includes rhythmic seated arm movement, a supported light-resistance task approved by the instructor, and a rest station. The first may serve aerobic movement depending on duration and effort; the second emphasizes muscle work; the last is a planned chance to recover. Students choose the adaptations that allow safe participation.",
+        "apply": "On paper, design three stations using invented participants: one sustained rhythmic movement, one supported resistance activity and one rest or observation station. Describe an adaptation for each and a safety rule. No equipment or actual physical exertion is required to complete this assignment.",
+        "questions": [
+          {
+            "prompt": "Which fictional movement most directly exemplifies aerobic activity?",
+            "choices": [
+              "Several minutes of continuous rhythmic dancing.",
+              "One brief still pose before the lesson begins.",
+              "One short resistance push against a padded wall.",
+              "A quiet seated observation of somebody else's movement."
+            ],
+            "answer": 0,
+            "explanation": "Sustained rhythmic movement such as dancing can emphasize the aerobic system, unlike a still observation or one isolated resistance effort.",
+            "whyNot": [
+              "",
+              "A brief still pose is not sustained rhythmic movement.",
+              "A single brief resisted movement primarily illustrates resistance.",
+              "Observation alone does not require the ongoing movement being classified."
+            ],
+            "breakdown": [
+              "Identify the defining movement demand: repeated rhythmic motion.",
+              "Check whether the activity continues for a sustained period.",
+              "Choose the dancing example rather than a motionless or brief single effort."
+            ],
+            "visual": "The table compares motion pattern and main demand for the example.",
+            "tutor": "Which option describes sustained rhythmic movement rather than an isolated action?",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "Activity",
+                "Main demand"
+              ],
+              "rows": [
+                [
+                  "Rhythmic dance",
+                  "Aerobic"
+                ],
+                [
+                  "One wall push",
+                  "Resistance"
+                ],
+                [
+                  "Observation",
+                  "No exertion"
+                ]
+              ]
+            }
+          },
+          {
+            "prompt": "Which statement about movement categories is correct?",
+            "choices": [
+              "Each movement can belong to exactly one category.",
+              "A movement may combine aerobic and bone loading.",
+              "Every still activity is aerobic if done in a team.",
+              "All movement categories require the same equipment."
+            ],
+            "answer": 1,
+            "explanation": "Some activities can combine different demands, such as continuous running with repeated impact.",
+            "whyNot": [
+              "Movement demands can overlap within an activity.",
+              "",
+              "Being on a team does not turn a still task into aerobic movement.",
+              "Different movements may need different equipment or no equipment."
+            ],
+            "breakdown": [
+              "Identify the two demands in the example: sustained movement and repeated loading.",
+              "Recognize that an activity can meet more than one category.",
+              "Avoid treating the categories as mutually exclusive."
+            ],
+            "visual": "Running can show both rhythmic movement and impact in one activity.",
+            "tutor": "Can one movement have more than one physical effect?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Continuous running",
+                "Rhythmic motion",
+                "Repeated bone loading",
+                "Two overlapping types"
+              ]
+            }
+          },
+          {
+            "prompt": "A fictional learner needs to pause during a supervised game. Which plan best preserves the lesson's inclusive participation goal?",
+            "choices": [
+              "Require the learner to match the fastest pace.",
+              "Remove all opportunities for the learner to take part.",
+              "Offer a break and an accessible way to rejoin.",
+              "Move the learner to harder equipment immediately."
+            ],
+            "answer": 2,
+            "explanation": "Offering recovery and an adapted opportunity to participate maintains safety and an inclusive learning goal.",
+            "whyNot": [
+              "Matching a competitor's pace is not necessary for the learning goal and may be unsafe.",
+              "Exclusion ignores the possibility of adapted participation.",
+              "",
+              "Increasing difficulty before understanding why rest is needed could be unsafe."
+            ],
+            "breakdown": [
+              "Recognize pausing as a valid safety and recovery choice.",
+              "Offer a safe adapted role and appropriate support.",
+              "Allow the learner to rejoin the suitable activity when ready."
+            ],
+            "visual": "A simple activity path includes a pause and an adapted return rather than forced competition.",
+            "tutor": "Which choice respects the need to stop and makes participation possible later?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Needs a pause",
+                "Rest or observe",
+                "Adapt support",
+                "Rejoin when ready"
+              ]
+            }
+          },
+          {
+            "prompt": "Which observation belongs in a reflection on movement quality rather than a ranking of students?",
+            "choices": [
+              "I beat the slowest person in the room.",
+              "My group defeated every other class.",
+              "I scored more points than two classmates.",
+              "I improved control in my own task."
+            ],
+            "answer": 3,
+            "explanation": "A personal observation about control directly reflects movement quality and compares progress to the learner's own work.",
+            "whyNot": [
+              "This compares speed with another person's speed, not control.",
+              "Team outcome is a competition result, not a specific movement observation.",
+              "A point ranking does not describe the quality of one's own movement.",
+              ""
+            ],
+            "breakdown": [
+              "Identify the stated learning goal: control of movement.",
+              "Choose evidence from the learner's own performance.",
+              "Describe how the movement changed without ranking other students."
+            ],
+            "visual": "Personal reflection follows a goal, observable movement evidence and an individual improvement.",
+            "tutor": "Which option describes a change in the person's own technique?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Set control goal",
+                "Observe own movement",
+                "Notice improvement",
+                "Reflect"
+              ]
+            }
+          }
+        ]
       }
     ]
   },
@@ -768,7 +1927,7 @@
       "11",
       "12"
     ],
-    "summary": "Practice basic communication and notice language patterns.",
+    "summary": "Practice basic communication and notice language patterns. Introductory class; full-length curriculum remains under development.",
     "prerequisites": [],
     "units": [
       {
@@ -804,6 +1963,10 @@
       {
         "name": "Mississippi College- and Career-Readiness Standards",
         "url": "https://mdek12.org/academiceducation/mississippi-college-and-career-readiness-standards/"
+      },
+      {
+        "name": "Instituto Cervantes: A1 teaching reference, hay and está",
+        "url": "https://cvc.cervantes.es/ensenanza/actividades_ave/niveli/ficha_13.htm"
       }
     ],
     "lessons": [
@@ -862,6 +2025,179 @@
               "Morning greeting.",
               "Farewell."
             ]
+          }
+        ]
+      },
+      {
+        "title": "Describe familiar places with hay and estar",
+        "objective": "Distinguish introducing something that exists from locating an identified place; form basic location questions.",
+        "body": [
+          "To introduce something in a familiar setting, use hay, meaning 'there is' or 'there are.' For example, Hay una plaza means 'There is a square.' Hay dos tiendas means 'There are two stores.' In these simple present-tense examples, hay stays the same with one or several things.",
+          "To locate a particular person, object or place, use an appropriate form of estar. La plaza está aquí means 'The square is here.' Las tiendas están allí means 'The stores are over there.' The singular está and plural están match the subject. A useful distinction in these beginner examples is introducing a place with hay and saying where a known place is using está or están.",
+          "Location words help connect places: cerca de means 'near,' al lado de means 'next to,' and enfrente de means 'across from/in front of,' depending on context. Ask ¿Dónde está ...? about a particular singular place and answer with a location phrase. Spanish uses both opening and closing question marks in a direct written question."
+        ],
+        "example": "Imagine a fictional street. Hay una biblioteca y una cafetería. (There is a library and a café.) La biblioteca está al lado de la cafetería. (The library is next to the café.) In the first sentence we introduce two places; in the second we locate the identified library.",
+        "apply": "Draw a fictional map with a square, a school and two stores. Write two sentences using hay and two using está or están. Then write one location question and an answer using al lado de or cerca de. Do not use a real home address.",
+        "questions": [
+          {
+            "prompt": "Which sentence introduces the existence of two stores in a fictional town?",
+            "choices": [
+              "Hay dos tiendas.",
+              "Está dos tiendas.",
+              "Hay una tienda aquí.",
+              "Las dos tiendas está."
+            ],
+            "answer": 0,
+            "explanation": "Hay dos tiendas introduces two stores; present-tense hay stays unchanged when the number of things introduced changes.",
+            "whyNot": [
+              "",
+              "Está is a singular form of estar and does not introduce this plural existence statement.",
+              "This introduces only one store, rather than two.",
+              "The singular verb está does not agree with las dos tiendas and does not introduce their existence."
+            ],
+            "breakdown": [
+              "The target meaning is 'There are two stores.'",
+              "Choose hay to introduce the stores' existence.",
+              "Use dos tiendas for two stores; hay remains unchanged."
+            ],
+            "visual": "The diagram compares existence statements with singular and plural nouns.",
+            "tutor": "Are we introducing something new or locating an already identified place?",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "Number",
+                "Spanish"
+              ],
+              "rows": [
+                [
+                  "One",
+                  "Hay una tienda"
+                ],
+                [
+                  "Two",
+                  "Hay dos tiendas"
+                ]
+              ]
+            }
+          },
+          {
+            "prompt": "Which sentence means 'The libraries are next to the school'?",
+            "choices": [
+              "La biblioteca está cerca de la escuela.",
+              "Las bibliotecas están al lado de la escuela.",
+              "Hay una escuela al lado de la biblioteca.",
+              "Las bibliotecas está al lado de la escuela."
+            ],
+            "answer": 1,
+            "explanation": "Las bibliotecas is plural, so the verb is están; al lado de communicates 'next to.'",
+            "whyNot": [
+              "This describes one library and means near rather than next to.",
+              "",
+              "This introduces one school rather than locating the plural libraries.",
+              "Está is singular and does not agree with las bibliotecas."
+            ],
+            "breakdown": [
+              "Identify the plural subject: las bibliotecas.",
+              "Use the plural location verb están.",
+              "Match 'next to' with al lado de la escuela."
+            ],
+            "visual": "The table distinguishes the verb used for one place from the verb used for multiple places.",
+            "tutor": "Check both subject number and the selected location phrase.",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "Subject",
+                "Verb"
+              ],
+              "rows": [
+                [
+                  "La biblioteca",
+                  "está"
+                ],
+                [
+                  "Las bibliotecas",
+                  "están"
+                ]
+              ]
+            }
+          },
+          {
+            "prompt": "Which Spanish question asks 'Where is the park?'",
+            "choices": [
+              "¿Qué hay en el parque?",
+              "¿Dónde están los parques?",
+              "¿Dónde está el parque?",
+              "¿Dónde está la escuela?"
+            ],
+            "answer": 2,
+            "explanation": "Dónde asks where; está agrees with the singular el parque and the full sentence asks the location of that park.",
+            "whyNot": [
+              "This asks what is in the park.",
+              "This asks where the parks are, using a plural subject.",
+              "",
+              "This asks where the school is rather than the park."
+            ],
+            "breakdown": [
+              "Use dónde for the requested location question.",
+              "Select está for a singular identified subject.",
+              "Add el parque and both question marks."
+            ],
+            "visual": "The phrase is assembled from question word, singular verb and named place.",
+            "tutor": "Which noun means the park, and does the verb agree with its number?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "¿Dónde",
+                "está",
+                "el parque?",
+                "Where is the park?"
+              ]
+            }
+          },
+          {
+            "prompt": "In a fictional map the café is near the square, not across from it. Which sentence gives the stated location?",
+            "choices": [
+              "La cafetería está enfrente de la plaza.",
+              "La plaza está lejos de la cafetería.",
+              "Hay dos cafeterías en la plaza.",
+              "La cafetería está cerca de la plaza."
+            ],
+            "answer": 3,
+            "explanation": "Cerca de means near; the identified singular café takes está and the sentence names the square as the reference point.",
+            "whyNot": [
+              "Enfrente de means across from or in front of, not the stated near relationship.",
+              "Lejos de means far from, reversing the stated meaning.",
+              "Hay dos cafeterías introduces two cafés, which the question does not describe.",
+              ""
+            ],
+            "breakdown": [
+              "Identify the object being located: la cafetería.",
+              "Select está because the object is singular and identified.",
+              "Use cerca de la plaza for 'near the square.'"
+            ],
+            "visual": "Three location expressions are contrasted to map the intended near relationship.",
+            "tutor": "Translate the location phrase first; avoid choosing an attractive but different map relationship.",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "Phrase",
+                "Meaning"
+              ],
+              "rows": [
+                [
+                  "cerca de",
+                  "near"
+                ],
+                [
+                  "enfrente de",
+                  "across from"
+                ],
+                [
+                  "lejos de",
+                  "far from"
+                ]
+              ]
+            }
           }
         ]
       }

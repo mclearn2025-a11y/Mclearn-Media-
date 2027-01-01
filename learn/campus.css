@@ -16,3 +16,6 @@ html body .gatehero :is(h1,h1 span,p,.eyebrow,.lead){color:#fff4ea}html body .ga
 @media(max-width:520px){html body>header :is(nav a,nav button,a:not(.brand)){padding:9px 14px;font-size:.96rem}}
 @media(forced-colors:active){html body>header{background:Canvas;color:CanvasText}}
 @media print{html body>header{display:none}html body .hero.gatehero{background:none;color:#000;padding:0;min-height:0}html body .gatehero *{color:#000!important}}
+
+/* "Start with an introductory class" panel, shared by the separate pages */
+.intro-prior-special{border:1px solid #e3c9bb;border-left:6px solid #c98f4e;border-radius:14px;padding:16px 18px;margin:18px 0}.intro-prior-special h2{font-size:1.3rem;margin:0 0 .3em}.ips-links{display:flex;flex-wrap:wrap;gap:10px}.ips-links a{display:inline-flex;align-items:center;min-height:44px;padding:6px 14px;border:1px solid currentColor;border-radius:999px;font-weight:650;text-decoration:none}

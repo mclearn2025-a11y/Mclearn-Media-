@@ -99,7 +99,7 @@ footer{padding:24px;text-align:center;color:var(--muted);border-top:1px solid va
 <p>Explore the path from the classroom to the road, water and air. Learn the requirements to investigate, practice core concepts and find your official issuing authority.</p>
 <div class="metrics">
 <div class="metric"><strong id="metric-states">51</strong><small>50 states + DC</small></div>
-<div class="metric"><strong id="metric-modules">7</strong><small>starter modules</small></div>
+<div class="metric"><strong id="metric-modules">7</strong><small>introductory classes</small></div>
 <div class="metric"><strong id="metric-questions">30</strong><small>original practice items</small></div>
 </div>
 </div>
@@ -116,7 +116,8 @@ footer{padding:24px;text-align:center;color:var(--muted);border-top:1px solid va
 <circle cx="252" cy="49" r="16" fill="#c47b58"/>
 </svg>
 </section>
-<aside class="notice" aria-label="Important limitations"><strong>Independent starter study • not a licensing authority.</strong> These lessons and quizzes are introductory educational resources, not complete exam courses, official exams, approved driver education, ELDT, approved boater education, aviation ground/flight training, commercial maritime training or credentials. No operating authorization or official readiness score is issued. Current rules, approved training and actual skills tests must be confirmed with the relevant authority. Do not use this page while operating any vehicle, vessel or aircraft.</aside>
+<section aria-label="Introductory learning before licensing prep" class="intro-prior-special"><h2>Introductory learning before licensing prep</h2><p>Choose the relevant introductory class first. This is educational preparation only, not driver training or an official licensing requirement.</p><div class="ips-links"><a href="electives.html#automotive">Automotive foundations →</a><a href="electives.html#industrial">Industrial foundations →</a><a href="electives.html#media">Checking official information →</a></div></section>
+<aside class="notice" aria-label="Important limitations"><strong>Independent introductory study • not a licensing authority.</strong> These lessons and quizzes are introductory educational resources, not complete exam courses, official exams, approved driver education, ELDT, approved boater education, aviation ground/flight training, commercial maritime training or credentials. No operating authorization or official readiness score is issued. Current rules, approved training and actual skills tests must be confirmed with the relevant authority. Do not use this page while operating any vehicle, vessel or aircraft.</aside>
 <section class="section" aria-labelledby="state-title">
 <h2 id="state-title">Choose your state or district</h2>
 <div class="state-row">
@@ -137,7 +138,7 @@ footer{padding:24px;text-align:center;color:var(--muted);border-top:1px solid va
 <h2 id="coverage-title">What is built and what remains</h2>
 <p>All selectable states and DC have official-directory starting points and the same general practice modules. Mississippi also has direct issuing-agency links. The other 50 jurisdictions have not had direct category-specific issuer links or requirements individually validated. The state selector does not imply a verified state course.</p>
 <ul>
-<li><strong>Ready for introductory practice:</strong> seven starter readings, research checklists and original explained quizzes.</li>
+<li><strong>Ready for introductory practice:</strong> seven introductory classes with teaching, research checklists and original explained quizzes.</li>
 <li><strong>Still to build:</strong> complete state handbooks and state-aligned lesson maps, motorcycle/special-class curricula, comprehensive practice banks and official test-format checks, CDL endorsements and approved hands-on routes, recreational boating/PWC categories and commercial maritime credentials, FAA certificate/rating/industry curriculum maps.</li>
 <li><strong>Release gate:</strong> current authority-source review, subject-matter and assessment review, complete lesson and exam coverage, actual device and accessibility verification. No A+ certification is claimed.</li>
 </ul>
@@ -178,7 +179,7 @@ function nav(){
  DATA.modules.forEach(m=>{
   const btn=mk("button",undefined,"module-btn");btn.type="button";btn.dataset.module=m.id;
   if(selected===m.id)btn.setAttribute("aria-current","true");
-  const rec=record(m);btn.append(mk("span",m.tag+" • starter","tag"),mk("strong",m.title),mk("small",Number.isInteger(rec.best)?"Best practice "+rec.best+"/"+m.questions.length:"Not yet scored"));
+  const rec=record(m);btn.append(mk("span",m.tag+" • introductory class","tag"),mk("strong",m.title),mk("small",Number.isInteger(rec.bestIntro)?"Best class score "+rec.bestIntro+"/"+m.questions.length:"Not yet class-scored"));
   btn.addEventListener("click",()=>{if(selected!==m.id){selected=m.id;try{history.replaceState(null,"","#"+selected)}catch(_){};render();$("module-detail").focus()}});
   list.append(btn);
  });
@@ -188,10 +189,11 @@ function render(){
  const check=Array.isArray(rec.check)?rec.check.filter(i=>Number.isInteger(i)&&i>=0&&i<m.checklist.length):[];
  const checked=new Set(check);
  detail.replaceChildren();
- const badge=mk("span","Starter module • draft coverage","badge");
+ const badge=mk("span","Introductory class • Preview","badge");
  const title=mk("h2",m.title);title.id="module-title";detail.append(badge,title,mk("p",m.summary),mk("p",m.regional?"Research jurisdiction: "+state+". No state-specific score is an official readiness result.":"Federal credential pathway; selected state does not change federal starter content.","muted"));
  detail.append(mk("h3","Learn before you practice"));
  m.lessons.forEach(([title,body],i)=>{const article=mk("article",undefined,"card");article.append(mk("h4",(i+1)+". "+title),mk("p",body));detail.append(article)});
+ const caseCard=mk("article",undefined,"card");caseCard.append(mk("h3","Instructor-led research case"),mk("p",m.introClass.objective),mk("p",m.introClass.case),mk("h4","Paper activity"),mk("p",m.introClass.activity));const model=mk("details");model.append(mk("summary","Show the model reasoning"),mk("p",m.introClass.model));caseCard.append(model);detail.append(caseCard);
  detail.append(mk("h3","Your official-research checklist"),mk("p","Mark each research action as you complete it. This is a study planner, not verification of eligibility.","muted"));
  const progRow=mk("div",undefined,"progress-row"),prog=mk("progress"),pct=mk("span");prog.max=m.checklist.length;prog.setAttribute("aria-label","Research checklist progress");
  function progress(){prog.value=checked.size;pct.textContent=checked.size+" of "+m.checklist.length+" research actions marked";rec.check=[...checked];save()}
@@ -203,6 +205,7 @@ function render(){
  });progress();
  detail.append(mk("h3","Official resources"),listLinks(m.sources),mk("p","Check current official rules before any real application. Source pages may require an internet connection.","muted"));
  const form=mk("form");form.id="quiz";form.append(mk("h3","Knowledge practice"),mk("p",m.questions.length+" original study questions. Select one answer for each, then check your work. Explanations link to the reference source.","muted"));
+ const applied=mk("input");applied.type="checkbox";applied.required=true;const applyLabel=mk("label",undefined,"check-row");applyLabel.append(applied,mk("span","I completed the fictional research case on paper (self-check, not a credential)."));form.append(applyLabel);
  const fields=[];
  m.questions.forEach((question,i)=>{
   const f=mk("fieldset");f.append(mk("legend",(i+1)+". "+question.prompt));
@@ -210,15 +213,15 @@ function render(){
   fields.push(f);form.append(f);
  });
  const controls=mk("div",undefined,"controls"),submit=mk("button","Check answers","primary"),retry=mk("button","Try again","secondary");submit.type="submit";retry.type="button";retry.hidden=true;controls.append(submit,retry);
- const result=mk("div",Number.isInteger(rec.best)?"Previous best practice: "+rec.best+"/"+m.questions.length+".":"No score yet.","result");result.id="quiz-result";result.setAttribute("role","status");result.setAttribute("aria-live","polite");result.tabIndex=-1;form.append(controls,result);detail.append(form);
+ const result=mk("div",Number.isInteger(rec.bestIntro)?"Previous class best: "+rec.bestIntro+"/"+m.questions.length+".":Number.isInteger(rec.best)?"Previous starter score preserved separately.":"No class score yet.","result");result.id="quiz-result";result.setAttribute("role","status");result.setAttribute("aria-live","polite");result.tabIndex=-1;form.append(controls,result);detail.append(form);
  form.addEventListener("submit",e=>{
   e.preventDefault();if(!form.checkValidity())return;let correct=0;
   m.questions.forEach((q,i)=>{const f=fields[i],chosen=f.querySelector("input:checked");const right=Number(chosen?.value)===q.answer;if(right)correct++;
    f.classList.toggle("is-correct",right);f.classList.toggle("is-incorrect",!right);
    f.querySelectorAll("input").forEach(input=>input.disabled=true);
-   const explanation=mk("div",undefined,"answer");explanation.append(mk("strong",right?"Correct":"Review this answer",right?"good":"bad"),mk("p","Best answer: "+q.options[q.answer]),mk("p",q.why),link(q.source));f.append(explanation);
+   const explanation=mk("div",undefined,"answer");explanation.append(mk("strong",right?"Correct":"Review this answer",right?"good":"bad"),mk("p","Best answer: "+q.options[q.answer]),mk("p",q.why),link(q.source));if(q.whyNot){const ul=mk("ul");q.whyNot.forEach((reason,j)=>{if(reason)ul.append(mk("li",q.options[j]+": "+reason))});explanation.append(ul)}f.append(explanation);
   });
-  rec.best=Math.max(Number.isInteger(rec.best)?rec.best:0,correct);save();nav();submit.disabled=true;retry.hidden=false;result.textContent="Practice score: "+correct+" of "+m.questions.length+". This is not an official exam result. Review every explanation, then retry if useful.";result.focus();
+  rec.bestIntro=Math.max(Number.isInteger(rec.bestIntro)?rec.bestIntro:0,correct);save();nav();applied.disabled=true;submit.disabled=true;retry.hidden=false;const pct=Math.floor(100*correct/m.questions.length);result.textContent="Introductory class score: "+correct+" of "+m.questions.length+" ("+pct+"%). "+(pct>=80?"Class knowledge check passed.":"Review and retry.")+" Not an official examination or approval.";result.focus();
  });
  retry.addEventListener("click",()=>{render();$("quiz").querySelector("input").focus()});
 }

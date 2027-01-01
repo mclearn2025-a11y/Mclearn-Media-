@@ -6,7 +6,7 @@
     "grades": [
       "9"
     ],
-    "summary": "Build grade 9 close reading, narrative analysis, vocabulary, structured writing and speaking. Original introductory lessons; later units are an outlined curriculum.",
+    "summary": "Build close reading, narrative analysis, vocabulary and evidence-based writing in an introductory English I class. The wider curriculum roadmap remains planned, not completed grade-level or credit-bearing coverage.",
     "prerequisites": [
       "Middle school reading and paragraph writing"
     ],
@@ -168,6 +168,115 @@
             "tutor": "A detail may be part of a story without supporting the specific theme. Which decision changes the relationship?"
           }
         ]
+      },
+      {
+        "title": "Sequence, flashback and imagery",
+        "objective": "Analyze structural shifts and the effects of figurative language.",
+        "body": [
+          "A writer can organize events chronologically or interrupt the present to recall an earlier event. A flashback often explains a present action. Locate explicit time markers and distinguish the sequence of narration from the order in which events occur.",
+          "A simile compares two things explicitly; a metaphor describes one thing in terms of another. Name the shared quality and use nearby details to support an interpretation, instead of merely identifying the literary device.",
+          "Original practice scene: The gym was bright, but Imani walked slowly toward the door. In her pocket, the invitation felt like a stone. Last month, her teammates had laughed when she missed the final shot. Today she unfolded the card and heard her name called. Her hesitation is observable, but her exact thoughts are not stated."
+        ],
+        "example": "The earlier laughter appears between two present actions. The comparison to a heavy object makes an ordinary invitation seem emotionally burdensome. Together these details invite an inference about hesitation without proving what Imani will do next.",
+        "apply": "Write a 100-word original scene with a flashback and a simile. Mark the time of each action, underline the comparison, and explain its effect. Rewrite in chronological order and compare the effect.",
+        "questions": [
+          {
+            "prompt": "Which detail in Imani's scene is a flashback?",
+            "choices": [
+              "Her teammates laughed at the missed shot.",
+              "Imani slowly approaches the gym door.",
+              "Imani unfolds her invitation card.",
+              "Imani hears someone call her name."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "This begins the present scene.",
+              "This occurs today.",
+              "This occurs at the end of today's scene."
+            ],
+            "explanation": "Last month introduces the earlier memory; it helps explain her present hesitation.",
+            "breakdown": [
+              "Locate the time marker.",
+              "Match the action to last month.",
+              "Relate the remembered laughter to today's hesitation."
+            ],
+            "visual": "The story briefly moves from today to an earlier event and back.",
+            "tutor": "Trace the time markers in the text.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Today: door",
+                "Last month: laughter",
+                "Today: name called"
+              ]
+            }
+          },
+          {
+            "prompt": "What does the comparison of the invitation to a stone suggest?",
+            "choices": [
+              "The card feels burdensome.",
+              "The invitation is made of rock.",
+              "The gym is built from stone.",
+              "Imani has already won the next game."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "The wording signals a comparison, not a literal material.",
+              "The comparison describes the invitation, not the building.",
+              "No future game result is provided."
+            ],
+            "explanation": "The weight associated with a stone suggests pressure or anxiety around an otherwise ordinary card.",
+            "breakdown": [
+              "Name the two things compared.",
+              "Identify their suggested shared quality.",
+              "Use the memory and slow walk to infer pressure."
+            ],
+            "visual": "The light card and imagined heavy stone portray an emotional burden.",
+            "tutor": "What quality of a stone matters in this scene?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Invitation",
+                "Stone: heavy",
+                "Emotional pressure"
+              ]
+            }
+          },
+          {
+            "prompt": "Which rewrite places the three events in strict chronological order?",
+            "choices": [
+              "Last month the team laughed; today Imani approached and heard her name.",
+              "Today she approached; last month they laughed; today she heard her name.",
+              "Today she heard her name; today she approached; last month they laughed.",
+              "A stone is heavy; the gym is bright."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "This retains an interruption of chronology.",
+              "This reverses the chronological sequence.",
+              "These descriptions omit the relevant events."
+            ],
+            "explanation": "Chronological order starts with last month and then describes today's approach and name call.",
+            "breakdown": [
+              "Identify the date of each event.",
+              "Place the older event first.",
+              "Keep the approach before hearing her name."
+            ],
+            "visual": "The actions are arranged from earliest to latest.",
+            "tutor": "Place the events on a timeline.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Last month: laughter",
+                "Today: approach",
+                "Today: name call"
+              ]
+            }
+          }
+        ]
       }
     ]
   },
@@ -178,7 +287,7 @@
     "grades": [
       "10"
     ],
-    "summary": "Build grade 10 literary analysis, rhetorical reasoning, comparative reading, evidence-based writing and research. First unit is implemented; remaining units are plans.",
+    "summary": "Practice literary analysis, rhetorical reasoning, comparative reading and evidence-based writing in an introductory English II class. The wider curriculum roadmap remains planned, not completed grade-level or credit-bearing coverage.",
     "prerequisites": [
       "English I or equivalent reading and writing skills"
     ],
@@ -340,6 +449,115 @@
             "tutor": "Cause-and-effect may occur within a problem–solution text. What does the entire sequence lead toward?"
           }
         ]
+      },
+      {
+        "title": "Perspective and limited knowledge",
+        "objective": "Compare what two accounts reveal and distinguish observed events from inferred thoughts.",
+        "body": [
+          "First-person narration gives readers the perspective of a participant, not access to everyone else's thoughts. External narration reports observable actions. A third-person limited narrator can follow one central character's interior perspective.",
+          "Original account A: I watched Marisol put our poster face down. She must be embarrassed about my drawing, I thought, so I packed my markers. The bell rang before she spoke.",
+          "Original account B: Marisol turned the poster face down as rain blew through the window. She slid it under a dry notebook. Across the table, another student packed some markers. Account B offers additional circumstances, but neither passage confirms Marisol's private feelings."
+        ],
+        "example": "Account A includes a private suspicion. Account B describes rain and a dry notebook; these suggest protection as an alternative explanation. A comparison can be persuasive without presenting a possible motive as a proven fact.",
+        "apply": "Write two 80-word accounts of an original classroom event, first in a participant's voice and then using observable details alone. Underline one unsupported inference and add evidence that would clarify it.",
+        "questions": [
+          {
+            "prompt": "Which detail in account A is an inference rather than an observation?",
+            "choices": [
+              "Marisol must be embarrassed.",
+              "Marisol turns the poster face down.",
+              "The narrator packs markers.",
+              "The bell rings."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "The narrator reports seeing this movement.",
+              "This is an observable action.",
+              "This is an observable event."
+            ],
+            "explanation": "The claim about Marisol's private feelings is the narrator's belief, not confirmed information.",
+            "breakdown": [
+              "Separate actions from opinions.",
+              "Locate the claim about a private feeling.",
+              "Ask whether the action proves that feeling."
+            ],
+            "visual": "An observed action can generate more than one plausible inference.",
+            "tutor": "What could Marisol contradict if she explained her action?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Poster face down",
+                "Narrator suspects",
+                "Feeling unconfirmed"
+              ]
+            }
+          },
+          {
+            "prompt": "What does account B add that most directly challenges the conclusion in A?",
+            "choices": [
+              "Rain and dry storage suggest protection.",
+              "Marisol says she is embarrassed.",
+              "The drawing wins a contest.",
+              "The other student is not in the room."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "There is no such statement in B.",
+              "No contest result appears.",
+              "The passage places that student at the table."
+            ],
+            "explanation": "The rain and notebook provide an alternative explanation for moving the poster, without proving intent.",
+            "breakdown": [
+              "Identify the overlapping action.",
+              "Find information supplied only in B.",
+              "Recognize a plausible alternative motive."
+            ],
+            "visual": "Rain and a dry notebook make protection plausible.",
+            "tutor": "Look before and after the poster is moved.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Rain enters",
+                "Poster moved",
+                "Dry notebook"
+              ]
+            }
+          },
+          {
+            "prompt": "Which conclusion respects the limits of both accounts?",
+            "choices": [
+              "A suspects; B suggests another motive.",
+              "A proves embarrassment and B proves deceit.",
+              "The accounts must describe unrelated events.",
+              "B reveals all characters' private thoughts."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "Neither private motive is proven.",
+              "Their overlapping actions could belong to the same event.",
+              "B reports observable behavior instead."
+            ],
+            "explanation": "The evidence permits comparison, not certainty about a private motive.",
+            "breakdown": [
+              "Identify whose thoughts are supplied.",
+              "Compare the observable details.",
+              "Choose a qualified interpretation."
+            ],
+            "visual": "Different perspectives emphasize different evidence.",
+            "tutor": "Avoid claiming access to another person's unreported thoughts.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "A: private belief",
+                "B: external details",
+                "Qualified inference"
+              ]
+            }
+          }
+        ]
       }
     ]
   },
@@ -350,7 +568,7 @@
     "grades": [
       "11"
     ],
-    "summary": "Advance toward postsecondary reading, rhetorical analysis, American literary contexts, research and analytical composition. First unit is available; other units are outlines.",
+    "summary": "Practice rhetorical analysis, American literary contexts, research and analytical composition in an introductory English III class. The wider curriculum roadmap remains planned, not completed grade-level or credit-bearing coverage.",
     "prerequisites": [
       "English II or equivalent literary and argument skills"
     ],
@@ -516,6 +734,227 @@
             "tutor": "Averaging conclusions or selecting your favorite ignores methods. Examine the evidence that produced each result before drawing a narrower conclusion."
           }
         ]
+      },
+      {
+        "title": "American literary voices: compare a shared theme",
+        "objective": "Explain how imagery and form develop a common theme in two original texts.",
+        "body": [
+          "Compare literary works across genres and perspectives without assuming that one speaker represents an entire culture. A theme is a general, qualified insight supported by a text, not merely a subject.",
+          "Original prose: After a week of extra shifts, Ezra finally bought a train ticket. The station lights looked like windows into a future he could not yet name. In his bag lay the envelope his sister had written to remind him that leaving did not mean forgetting.",
+          "Original poem: A platform full of borrowed dawn / A suitcase holding home / Each mile redraws the map I knew / Yet roots are carried, not outgrown.",
+          "The prose develops a particular situation and object. The poem concentrates meaning through symbolic images. Both texts explore departure and connection, but they approach the idea through different techniques."
+        ],
+        "example": "The envelope represents an enduring family connection; the carried roots symbolize identity. Both images support an interpretation that changes in location need not erase belonging. A comparative thesis explains both that shared insight and how the two forms communicate it.",
+        "apply": "Draft a four-line poem and a 90-word prose scene about starting school or moving. Write a comparative paragraph citing one image from each original piece and explaining their different methods.",
+        "questions": [
+          {
+            "prompt": "Which thematic claim finds support in both original excerpts?",
+            "choices": [
+              "Leaving home need not erase connections.",
+              "Travel necessarily requires forgetting one's past.",
+              "Everyone should make the same career choice.",
+              "Train stations ensure financial success."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "Both texts show continued ties to the past.",
+              "Neither describes a universal career recommendation.",
+              "There is no guaranteed financial outcome."
+            ],
+            "explanation": "The letter and the carried roots show connection continuing through change.",
+            "breakdown": [
+              "Find the prose image linked to home.",
+              "Find the poem's image of retained roots.",
+              "State the theme without making an absolute claim."
+            ],
+            "visual": "Two different literary images support enduring connections.",
+            "tutor": "Compare the last significant image in each passage.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Envelope: family",
+                "Roots: identity",
+                "Connection continues"
+              ]
+            }
+          },
+          {
+            "prompt": "Which comparison identifies a meaningful difference in form and effect?",
+            "choices": [
+              "Prose builds a scene; poetry condenses imagery.",
+              "Prose consists of four lines and poetry explains wages.",
+              "Both are reports supported by statistics.",
+              "Both specify exact geographic routes."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "The genres and details are reversed.",
+              "Neither is a data report.",
+              "Neither supplies an itinerary."
+            ],
+            "explanation": "The prose presents a scene and character; the poem concentrates ideas through a short sequence of images.",
+            "breakdown": [
+              "Identify the more developed narrative scene.",
+              "Identify the short poetic image sequence.",
+              "Explain how the techniques differ."
+            ],
+            "visual": "Two forms approach the shared theme differently.",
+            "tutor": "Look at how much narrative context each text provides.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Prose: scene",
+                "Poem: images",
+                "Different methods"
+              ]
+            }
+          },
+          {
+            "prompt": "Which pair of details best supports continuing belonging despite departure?",
+            "choices": [
+              "The sister’s envelope and carried roots.",
+              "Station lights and borrowed dawn.",
+              "The extra shifts and packed suitcase.",
+              "Train ticket and changing map."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "These suggest departure or possibility, not continuing ties as directly.",
+              "These describe preparations rather than a continuing connection.",
+              "These represent movement more directly than belonging."
+            ],
+            "explanation": "The selected details are the clearest links to enduring family or identity.",
+            "breakdown": [
+              "Name the theme's focus on connection.",
+              "Locate the family-linked object.",
+              "Match it to the poem's image of retained identity."
+            ],
+            "visual": "Connection remains visible despite changes in setting.",
+            "tutor": "Prioritize evidence of belonging rather than travel alone.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Envelope",
+                "Carried roots",
+                "Enduring belonging"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "title": "Source synthesis and qualified claims",
+        "objective": "Combine mock research findings with attribution while avoiding unsupported causal conclusions.",
+        "body": [
+          "A quotation preserves exact language and attributes it; a paraphrase restates an idea in original phrasing and still requires attribution. Synthesis combines evidence from more than one source while keeping their findings and limitations distinct.",
+          "Mock source A: a librarian records 120 visits during one week, then 156 visits during a week after introducing a quiet reading corner. These count visits, not distinct visitors; the counts do not identify the cause.",
+          "Mock source B: 18 of 24 volunteers favor a quiet place. This survey records stated preferences, not actual visits, and volunteers might differ from the broader student body. Both sources are fictional exercises, not real research.",
+          "A qualified claim states the scope of its evidence. When evidence cannot establish causation, suggest a hypothesis or further test instead of claiming proof."
+        ],
+        "example": "The mock visit count rose by 36, or 30% relative to 120. In the survey most volunteers preferred a quiet space. Together the findings suggest trying a larger controlled comparison, not that the corner necessarily caused the increase.",
+        "apply": "Create a two-source evidence log with method, finding, limitation and attribution. Write one paragraph synthesizing the two fictional findings, then propose a testable follow-up.",
+        "questions": [
+          {
+            "prompt": "Which synthesis respects the limitations of both mock sources?",
+            "choices": [
+              "More visits and stated preferences warrant testing.",
+              "The quiet corner caused every student to visit more.",
+              "Both sources counted 156 unique students.",
+              "The survey proves all other activities should end."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "Neither source establishes cause or generalizes to every student.",
+              "A counts visits; B surveys 24 volunteers.",
+              "A small preference survey does not establish that policy."
+            ],
+            "explanation": "The strongest synthesis reports both findings and qualifies the conclusion.",
+            "breakdown": [
+              "Identify the visit-count finding.",
+              "Identify the survey's different measure.",
+              "State a provisional conclusion that fits both."
+            ],
+            "visual": "Two kinds of evidence inform a hypothesis without establishing causation.",
+            "tutor": "Avoid the word proves if neither method isolates a cause.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "A: visit count",
+                "B: preferences",
+                "Further testing"
+              ]
+            }
+          },
+          {
+            "prompt": "What change does the mock visit count show?",
+            "choices": [
+              "36 more visits, up 30% from 120.",
+              "36 more unique students.",
+              "36% more visits relative to 120.",
+              "23% relative to the initial count."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "The count records visits, not distinct people.",
+              "The difference is 36, but percentage uses a denominator.",
+              "36 divided by 156 uses the later count instead."
+            ],
+            "explanation": "The difference is 156 minus 120, which is 36. Relative increase is 36 divided by 120 or 30%.",
+            "breakdown": [
+              "Calculate the difference.",
+              "Divide 36 by the original 120.",
+              "Convert the resulting 0.30 to percent."
+            ],
+            "visual": "The original count is the denominator.",
+            "tutor": "Subtract, then divide by the starting value.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "120 to 156",
+                "Difference: 36",
+                "36 ÷ 120",
+                "30% increase"
+              ]
+            }
+          },
+          {
+            "prompt": "What is the strongest next step for testing the corner's effect on visits?",
+            "choices": [
+              "Track comparable periods and relevant changes.",
+              "Repeat only the preference survey and call it proof.",
+              "Select the highest-visit day only.",
+              "Remove all source labels from the report."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "Preference is not a direct count of visits.",
+              "Selecting favorable data can bias conclusions.",
+              "Attribution helps trace evidence and does not fix study design."
+            ],
+            "explanation": "A planned comparison with documented conditions can better investigate possible causation, though confounding may remain.",
+            "breakdown": [
+              "State the causal question.",
+              "Recognize uncontrolled factors in the first record.",
+              "Collect comparable results and log other changes."
+            ],
+            "visual": "Comparable measurements are more useful than selected highlights.",
+            "tutor": "Which method compares like with like?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Comparable baseline",
+                "Document other changes",
+                "Track outcomes"
+              ]
+            }
+          }
+        ]
       }
     ]
   },
@@ -526,7 +965,7 @@
     "grades": [
       "12"
     ],
-    "summary": "Prepare for independent advanced literary analysis, source evaluation, research, essays and professional communication. Introductory unit plus future-course outline.",
+    "summary": "Prepare for independent literary analysis, source evaluation, research and writing in an introductory English IV class. The wider curriculum roadmap remains planned, not completed grade-level or credit-bearing coverage.",
     "prerequisites": [
       "English III or equivalent analytical and research writing"
     ],
@@ -688,6 +1127,116 @@
             "tutor": "A source can be weak for one purpose and useful for another. Instead of calling it false automatically, identify what it can actually establish."
           }
         ]
+      },
+      {
+        "title": "Argument warrants and counterevidence",
+        "objective": "Identify assumptions connecting evidence to a thesis and revise claims according to limitations.",
+        "body": [
+          "A claim states what the writer asks an audience to accept. Evidence offers observations or reasons. A warrant is the general principle or assumption that connects evidence to a claim. It may be unstated.",
+          "Original case: a committee extends a practice room's Tuesday hours for one month. Average check-ins rise from eight to fourteen. The committee argues that the facility should open every evening. Several Thursday users report having no transport after 6 p.m.",
+          "The inference assumes Tuesday demand represents other days. Counterevidence does not necessarily defeat the whole proposal; it can reveal where the conclusion needs qualification. Distinguish a plausible challenge from a proven alternative.",
+          "A well-revised thesis retains what the evidence supports, narrows unsupported generalizations, and identifies the further information needed."
+        ],
+        "example": "The pilot supports Tuesday demand under the pilot's conditions. A stronger conclusion is to continue the Tuesday trial and evaluate access and use on other evenings before recommending broader expansion.",
+        "apply": "Choose a fictional school proposal and write a claim, evidence and explicit warrant. Add one credible counterexample, revise the claim, and explain what record would best resolve the uncertainty.",
+        "questions": [
+          {
+            "prompt": "Which assumption directly connects the Tuesday pilot to opening every evening?",
+            "choices": [
+              "Tuesday demand represents demand on every evening.",
+              "The room is definitely open in the mornings.",
+              "The room has a particular paint color.",
+              "Fourteen equals eight plus six."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "No such detail is stated or required.",
+              "Color does not support the claim about demand.",
+              "True arithmetic does not establish representative demand."
+            ],
+            "explanation": "The proposal generalizes from one day to all days, requiring an unproven assumption about other evenings.",
+            "breakdown": [
+              "Identify the evidence from Tuesday.",
+              "Identify the broader conclusion.",
+              "Name the assumption bridging the gap."
+            ],
+            "visual": "One weekday does not automatically establish demand on others.",
+            "tutor": "What must be true about other days for the conclusion to follow?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Tuesday data",
+                "Assume days alike",
+                "Every evening"
+              ]
+            }
+          },
+          {
+            "prompt": "Which revised claim responds best to the transport barrier?",
+            "choices": [
+              "Continue Tuesday and assess access first.",
+              "Keep the broad claim because criticism is irrelevant.",
+              "Close the room permanently.",
+              "Claim every student lacks transport."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "Transport could affect attendance.",
+              "The evidence does not establish lack of all demand.",
+              "Only several Thursday users reported that barrier."
+            ],
+            "explanation": "The revision preserves supported Tuesday demand while addressing other-day uncertainty and access.",
+            "breakdown": [
+              "Separate supported from unsupported claims.",
+              "Locate the specific barrier.",
+              "Narrow the proposal and gather evidence."
+            ],
+            "visual": "A supported trial and an identified constraint suggest a qualified recommendation.",
+            "tutor": "What can the current evidence justify without ignoring the barrier?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Tuesday demand",
+                "Thursday barrier",
+                "Narrow trial"
+              ]
+            }
+          },
+          {
+            "prompt": "Which additional record most directly tests the warrant?",
+            "choices": [
+              "Weekday check-ins in matched trials.",
+              "The committee's favorite paint color.",
+              "One more Tuesday count under matched conditions only.",
+              "A list of unrelated morning events."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "It does not measure demand.",
+              "It provides no comparison with other days.",
+              "Morning use does not test extended evening demand."
+            ],
+            "explanation": "Comparable weekday check-ins directly investigate whether demand differs across days.",
+            "breakdown": [
+              "State the claim about other weekdays.",
+              "Choose a relevant outcome measure.",
+              "Compare it across like trial conditions."
+            ],
+            "visual": "Measure the outcome across the population to which the claim extends.",
+            "tutor": "Choose a record that measures demand on different days.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Matched trial hours",
+                "Count by weekday",
+                "Compare patterns"
+              ]
+            }
+          }
+        ]
       }
     ]
   },
@@ -699,7 +1248,7 @@
       "9",
       "10"
     ],
-    "summary": "High-school pathway from the Age of Enlightenment to the present; earlier civilizations are background, not this high-school course's entire scope. Opening lessons plus later chronological outline.",
+    "summary": "Study selected world-history topics using introductory historical reasoning and chronology lessons, not a complete chronological curriculum. The wider curriculum roadmap remains planned, not completed grade-level or credit-bearing coverage.",
     "prerequisites": [
       "Basic world geography and early world history"
     ],
@@ -745,6 +1294,14 @@
       {
         "name": "National Archives: Declaration of Independence",
         "url": "https://www.archives.gov/founding-docs/declaration-transcript"
+      },
+      {
+        "name": "Library of Congress: Industrial Revolution",
+        "url": "https://www.loc.gov/classroom-materials/industrial-revolution-in-the-united-states/"
+      },
+      {
+        "name": "MDAH: Cotton in a Global Economy",
+        "url": "https://mshistorynow.mdah.ms.gov/issue/cotton-in-a-global-economy-mississippi-1800-1860"
       }
     ],
     "lessons": [
@@ -869,6 +1426,115 @@
             "tutor": "A declaration tells us an aim. To assess actual change, ask what evidence would reveal whether people could exercise the rights."
           }
         ]
+      },
+      {
+        "title": "Industrial production and unequal gains",
+        "objective": "Explain links among mechanization, labor, trade and distribution of benefits.",
+        "body": [
+          "Industrialization involved mechanized manufacturing, changing production organization and expanding transport. It did not occur everywhere at the same time. Output could rise while work conditions or benefits remained unequal.",
+          "Factories organized labor and time differently from many workshops. Growing industrial towns increased demand for housing, infrastructure and public services. Historical evidence about productivity, wages, hours and living conditions measures different outcomes.",
+          "Industrial trade linked raw materials to manufacturers. British textile factories relied heavily on imported cotton; antebellum Mississippi cotton production relied on the forced labor of enslaved people. Economic growth alone does not establish individual freedom or welfare."
+        ],
+        "example": "In a fictional classroom model a workshop makes 40 cloth rolls in ten days while a factory makes 100 in ten days. Daily output rises from four to ten rolls. No wages or worker-hours are supplied, so we cannot calculate worker productivity or prove improved working conditions.",
+        "apply": "Draw a supply chain linking cotton fields, shipping, factories and consumers. Annotate who performs labor, who controls decisions, who receives revenue, and which evidence is needed to evaluate each connection.",
+        "questions": [
+          {
+            "prompt": "What does the fictional production record establish?",
+            "choices": [
+              "Daily output rose from four to ten rolls.",
+              "Each worker's wages doubled.",
+              "Every worker's home improved.",
+              "The old workshop produced more per day."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "No wage data is provided.",
+              "Housing is not measured.",
+              "Four rolls per day is less than ten."
+            ],
+            "explanation": "The figures measure output per day, not worker earnings or living conditions.",
+            "breakdown": [
+              "Divide 40 by ten days.",
+              "Divide 100 by ten days.",
+              "Compare the resulting four and ten rolls per day."
+            ],
+            "visual": "Two production outputs share a common time denominator.",
+            "tutor": "Calculate production per day first.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Workshop: 4/day",
+                "Factory: 10/day",
+                "Higher output"
+              ]
+            }
+          },
+          {
+            "prompt": "Which historically grounded supply-chain connection is accurate?",
+            "choices": [
+              "Enslaved labor produced Southern cotton used by textile mills overseas.",
+              "Machines eliminated all need for raw materials.",
+              "All Mississippi cotton labor was freely employed before emancipation.",
+              "Trade automatically equalized labor rights."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "Textile mills still required cotton and other inputs.",
+              "Enslaved people were forced to work.",
+              "Trading did not ensure equal rights."
+            ],
+            "explanation": "Cotton produced through slavery in the U.S. South entered markets supplying textile manufacturing abroad.",
+            "breakdown": [
+              "Identify the raw material.",
+              "Recognize its labor conditions.",
+              "Connect trade shipments with manufacturing."
+            ],
+            "visual": "Trade connected cotton-producing regions to textile factories.",
+            "tutor": "Ask who produced the raw input and under what conditions.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Forced cotton labor",
+                "Trade and shipping",
+                "Textile mills"
+              ]
+            }
+          },
+          {
+            "prompt": "Which evidence best tests whether working conditions improved?",
+            "choices": [
+              "Comparable hours, pay and injury records.",
+              "Factory sales and revenue totals without labor records.",
+              "A count of factory buildings only.",
+              "A coast map without labor data."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "Revenue alone does not measure working conditions.",
+              "Building count measures expansion, not labor conditions.",
+              "It does not describe worker outcomes."
+            ],
+            "explanation": "Multiple worker-centered records provide a stronger basis for evaluating work conditions than output alone.",
+            "breakdown": [
+              "Define relevant worker outcomes.",
+              "Choose records that measure those outcomes.",
+              "Compare similar measures across time."
+            ],
+            "visual": "Different sources report different dimensions of work.",
+            "tutor": "Would the source tell you about the people who did the work?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Time logs: hours",
+                "Pay records: wages",
+                "Testimony: experience"
+              ]
+            }
+          }
+        ]
       }
     ]
   },
@@ -880,7 +1546,7 @@
       "10",
       "11"
     ],
-    "summary": "High-school U.S. history from 1877 to the present, with Reconstruction and founding context as background. Original introductory lessons plus chronological outline.",
+    "summary": "Study selected U.S. history topics through Reconstruction and later historical evidence. Not comprehensive chronological coverage. The wider curriculum roadmap remains planned, not completed grade-level or credit-bearing coverage.",
     "prerequisites": [
       "Earlier U.S. history through Reconstruction or equivalent"
     ],
@@ -926,6 +1592,14 @@
       {
         "name": "Library of Congress: Analyzing primary sources",
         "url": "https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/"
+      },
+      {
+        "name": "National Archives: Nineteenth Amendment",
+        "url": "https://www.archives.gov/milestone-documents/19th-amendment"
+      },
+      {
+        "name": "Library of Congress: Progressive Era Reforms",
+        "url": "https://www.loc.gov/classroom-materials/progressive-era-reforms/"
       }
     ],
     "lessons": [
@@ -1050,6 +1724,116 @@
             "tutor": "A picture of an owner's home may show wealth but does not measure employee hours. Choose evidence tied to the actual claim."
           }
         ]
+      },
+      {
+        "title": "Progressive reform and democratic participation",
+        "objective": "Connect industrial-era problems, reform proposals and constitutional changes to historical evidence.",
+        "body": [
+          "During the late nineteenth and early twentieth centuries, rapid economic growth, crowded cities, concentrated business power and political exclusion prompted varied reform campaigns. Reformers used investigations, organizing, public advocacy and legislation. They did not all agree or benefit everyone equally.",
+          "The Nineteenth Amendment was proposed by Congress in 1919 and ratified in 1920. It prohibits denying or abridging a citizen's voting rights based on sex. Other discriminatory barriers continued to obstruct many eligible voters, particularly women of color. A legal change is not identical to practical access.",
+          "Historical inquiry distinguishes the problem, reform action and actual effect. A newspaper shows advocacy, a law establishes a formal rule, and implementation records help evaluate results."
+        ],
+        "example": "Fictional example: a newspaper reports poor trash collection; meeting minutes record a vote to extend routes. To test the effect, compare actual service coverage and resident observations before and after the routes change.",
+        "apply": "Choose one source in the LOC Progressive Era set. Describe author, audience, action urged and evidence. Find a second relevant record and state a question about implementation that remains unanswered.",
+        "questions": [
+          {
+            "prompt": "What particular voting restriction did the Nineteenth Amendment prohibit?",
+            "choices": [
+              "Denial of voting rights based on sex.",
+              "Every possible voting regulation.",
+              "Direct election of senators.",
+              "All local election administration."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "It addresses a specified basis of restriction, not every eligibility rule.",
+              "It does not prohibit direct Senate election.",
+              "It does not eliminate election procedures."
+            ],
+            "explanation": "The amendment prohibits the United States or states from denying or abridging citizens' voting rights on account of sex.",
+            "breakdown": [
+              "Identify the constitutional amendment.",
+              "Locate the basis of exclusion it names.",
+              "Distinguish that protection from ending every barrier."
+            ],
+            "visual": "Legal protection removes a specified ground for denial.",
+            "tutor": "What particular ground does the text identify?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "1920 ratification",
+                "Sex-based denial",
+                "Prohibited"
+              ]
+            }
+          },
+          {
+            "prompt": "What evidence best tests whether the newly approved fictional service actually reached residents?",
+            "choices": [
+              "Service records and testimony before and after.",
+              "A newspaper endorsement before the vote.",
+              "The city vote showing the service budget was approved.",
+              "A century-old state map."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "Advocacy does not report actual delivery.",
+              "Approval does not demonstrate implementation.",
+              "It does not measure the service."
+            ],
+            "explanation": "The inquiry asks about implementation, requiring relevant observations after the change compared with a baseline.",
+            "breakdown": [
+              "Identify the intended public outcome.",
+              "Distinguish a vote from delivered service.",
+              "Compare before-and-after evidence."
+            ],
+            "visual": "Approval and outcome are separate historical questions.",
+            "tutor": "Look for evidence actually recorded after the program began.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Proposal",
+                "Council vote",
+                "Service records",
+                "Observed outcome"
+              ]
+            }
+          },
+          {
+            "prompt": "Why did ratification not make voting equally accessible to all immediately?",
+            "choices": [
+              "Other discriminatory barriers still remained.",
+              "The amendment did not prohibit sex-based exclusion.",
+              "The amendment never went beyond Congress.",
+              "It expired after the first election."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "That prohibition is its central legal effect.",
+              "It was ratified in 1920.",
+              "The amendment did not expire in that way."
+            ],
+            "explanation": "The formal protection expanded, but discriminatory practices and intimidation remained.",
+            "breakdown": [
+              "Recognize the legal change.",
+              "Recognize continuing obstacles.",
+              "Distinguish legal rights from practical access."
+            ],
+            "visual": "Formal protection expands without automatically ending all barriers.",
+            "tutor": "Is a right on paper identical to an unobstructed ability to use it?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Formal protection",
+                "Remaining barriers",
+                "Uneven access"
+              ]
+            }
+          }
+        ]
       }
     ]
   },
@@ -1061,7 +1845,7 @@
       "8",
       "9"
     ],
-    "summary": "Geographic inquiry: coordinates, map skills, physical and human processes, regions and interdependence. Opening map-literacy lessons plus course outline.",
+    "summary": "Explore geographic inquiry: coordinates, maps, physical and human processes, regions and interdependence through introductory lessons. The wider curriculum roadmap remains planned, not completed grade-level or credit-bearing coverage.",
     "prerequisites": [
       "Basic map reading and measurement"
     ],
@@ -1107,6 +1891,14 @@
       {
         "name": "NOAA: Mapping concepts",
         "url": "https://www.ngs.noaa.gov/FGCS/tech_pub/Guidebook.pdf"
+      },
+      {
+        "name": "USGS: Watersheds and Drainage Basins",
+        "url": "https://www.usgs.gov/water-science-school/science/watersheds-and-drainage-basins"
+      },
+      {
+        "name": "USGS: Surface Runoff",
+        "url": "https://www.usgs.gov/water-science-school/science/surface-runoff-and-water-cycle"
       }
     ],
     "lessons": [
@@ -1231,6 +2023,115 @@
             "tutor": "Close together does not automatically mean one caused the other. Consider whether settlements attracted rail routes or whether another factor influenced both."
           }
         ]
+      },
+      {
+        "title": "Watersheds and human settlement",
+        "objective": "Use a watershed model to analyze terrain, land cover and community relationships.",
+        "body": [
+          "A watershed is land draining to a common outlet. Ridges often separate drainage areas. Surface water generally moves downhill, but infiltration, storage, evaporation and drainage infrastructure affect its pathway and speed.",
+          "Pavement generally limits infiltration compared with many vegetated surfaces. With equivalent rainfall and initial soil conditions, runoff may travel faster over pavement. Slope, saturated soil, rainfall intensity and drainage design can change outcomes.",
+          "Watersheds often cross county and city boundaries, so upstream decisions can affect downstream water quality and flow. Maps identify possible pathways; field observations and measurements are needed to test actual conditions."
+        ],
+        "example": "Imagine equally sized paved and vegetated catchments receiving the same rain with similar initial soil conditions. The paved catchment will likely show quicker runoff. If conditions differ, such as saturated vegetated soil, reconsider that prediction.",
+        "apply": "Draw a ridge, two slopes, a stream and two settlements on paper. Label catchment boundaries and paved areas, then trace water downhill. Explain how an upstream decision could affect a neighboring community and list measurements you would need.",
+        "questions": [
+          {
+            "prompt": "What most directly determines a water drop's surface route on a slope?",
+            "choices": [
+              "The downhill direction toward an outlet.",
+              "The nearest county line regardless of slope.",
+              "The alphabetical river name.",
+              "The direction up to the highest ridge."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "Political boundaries do not determine physical drainage.",
+              "Names do not influence water flow.",
+              "Surface water generally flows down slope."
+            ],
+            "explanation": "Terrain directs runoff from higher land toward low ground and drainage channels.",
+            "breakdown": [
+              "Locate the slope.",
+              "Follow its downhill path.",
+              "Identify the common outlet."
+            ],
+            "visual": "Runoff moves from higher terrain toward channels and an outlet.",
+            "tutor": "Trace a downhill arrow from a ridge.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "High slope",
+                "Small channel",
+                "Shared outlet"
+              ]
+            }
+          },
+          {
+            "prompt": "Under similar rainfall and soil conditions, what effect does more paving tend to have?",
+            "choices": [
+              "Reduced infiltration and quicker surface runoff.",
+              "Paving always absorbs more water than soil.",
+              "Human land use cannot affect runoff.",
+              "Vegetation prevents every flood."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "Many paved surfaces restrict infiltration.",
+              "Land cover modifies water pathways.",
+              "Rainfall, saturation and slope still matter."
+            ],
+            "explanation": "More impervious cover generally limits infiltration and accelerates surface flow when other factors are comparable.",
+            "breakdown": [
+              "Compare surface permeability.",
+              "Consider where water can enter soil.",
+              "Retain the condition of comparable factors."
+            ],
+            "visual": "Less infiltration leaves more water moving over the surface.",
+            "tutor": "Where can rainfall enter the ground?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "More paving",
+                "Less infiltration",
+                "Quicker runoff"
+              ]
+            }
+          },
+          {
+            "prompt": "Why might two counties coordinate water management?",
+            "choices": [
+              "A shared watershed carries upstream effects downstream.",
+              "Each county necessarily contains its own whole watershed.",
+              "Water stops at political boundaries.",
+              "Only tides influence inland streams."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "Watersheds can cross county lines.",
+              "A line on a map does not stop physical flow.",
+              "Rainfall, terrain and land use also affect streams."
+            ],
+            "explanation": "Communities sharing a basin can influence one another's water conditions.",
+            "breakdown": [
+              "Identify an upstream activity.",
+              "Trace a possible downstream pathway.",
+              "Recognize the crossing of a political boundary."
+            ],
+            "visual": "The water path can cross jurisdictions.",
+            "tutor": "Imagine a stream flowing into a neighboring county.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Upstream county",
+                "River pathway",
+                "Downstream county"
+              ]
+            }
+          }
+        ]
       }
     ]
   },
@@ -1242,7 +2143,7 @@
       "8",
       "9"
     ],
-    "summary": "Explore Mississippi's geography, Indigenous histories, state formation, slavery, Reconstruction, civil rights, cultural life and economy. Introductory first unit plus full-course outline.",
+    "summary": "Explore selected Mississippi history, geography and civic contexts through introductory lessons. The wider curriculum roadmap remains planned, not completed grade-level or credit-bearing coverage.",
     "prerequisites": [
       "Basic U.S. history and geography"
     ],
@@ -1292,6 +2193,14 @@
       {
         "name": "Museum of Mississippi History: Reconstruction",
         "url": "https://mmh.mdah.ms.gov/galleries/world-remade"
+      },
+      {
+        "name": "MDAH: Cotton in a Global Economy",
+        "url": "https://mshistorynow.mdah.ms.gov/issue/cotton-in-a-global-economy-mississippi-1800-1860"
+      },
+      {
+        "name": "Museum of Mississippi History: Cotton Kingdom",
+        "url": "https://www.mmh.mdah.ms.gov/galleries/cotton-kingdom"
       }
     ],
     "lessons": [
@@ -1416,6 +2325,115 @@
             "tutor": "A growth story is incomplete if it omits who was displaced and whose forced labor produced wealth. Compare these overlapping experiences."
           }
         ]
+      },
+      {
+        "title": "Cotton, forced labor and Mississippi’s antebellum economy",
+        "objective": "Explain links among land, coerced labor, cotton trade and unequal economic benefits.",
+        "body": [
+          "In the first half of the nineteenth century Mississippi became a major cotton producer. The industry depended on agricultural land, changing technology, commercial credit and shipping. Indigenous dispossession opened land for white settlement and plantation agriculture, harming Native communities.",
+          "Enslaved people were forced to work within a system denying basic rights. Owners' cotton wealth cannot be treated as wealth shared by the people forced to produce it. Enslaved people's families, communities, resistance and testimony are central to the history.",
+          "Cotton markets connected Mississippi to port merchants and manufacturers overseas. Growing dependence on the crop exposed the region to commodity markets. In 1861 Mississippi political leaders chose secession to preserve slavery; the Civil War and emancipation transformed the labor system."
+        ],
+        "example": "A historical shipping ledger might describe the price and quantity of cotton, while firsthand testimony reveals forced labor's effects on people. Together these records illuminate the economic system and human consequences that either record alone could omit.",
+        "apply": "Compare the MDAH Cotton in a Global Economy article with the Museum of Mississippi History Cotton Kingdom gallery. Record one economic detail, one human impact and one inquiry question. Write a paragraph connecting cotton wealth to exploitation.",
+        "questions": [
+          {
+            "prompt": "Why are cotton exports insufficient proof that all Mississippians prospered?",
+            "choices": [
+              "Cotton revenue relied on coerced labor.",
+              "Every worker received equal cotton profits.",
+              "No Mississippi cotton entered commercial markets.",
+              "Sales measure everyone's welfare equally."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "Slavery denied workers freedom and control of earnings.",
+              "Cotton entered major domestic and overseas markets.",
+              "Sales alone do not measure distribution or welfare."
+            ],
+            "explanation": "Cotton revenue captures trade and profit, not the rights or well-being of enslaved people.",
+            "breakdown": [
+              "Identify what exports measure.",
+              "Identify the forced labor behind production.",
+              "Distinguish output from the distribution of benefits."
+            ],
+            "visual": "A commercial transaction does not reveal equal prosperity.",
+            "tutor": "Who performed the work and who received the proceeds?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Forced labor",
+                "Cotton sold",
+                "Unequal proceeds"
+              ]
+            }
+          },
+          {
+            "prompt": "Which pair best illuminates both cotton trade and the lives of enslaved people?",
+            "choices": [
+              "A shipping ledger and firsthand account of slavery.",
+              "Two records listing only the volume of cotton exported.",
+              "A modern road map and weather forecast.",
+              "Two lists of political officeholders."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "These do not describe lived experience directly.",
+              "These do not document the historical topics.",
+              "These do not directly show trade or labor experience."
+            ],
+            "explanation": "A shipping ledger records commerce; firsthand testimony supplies a distinct perspective on lived experience.",
+            "breakdown": [
+              "Identify the commercial question.",
+              "Identify the human experience question.",
+              "Choose a source suited to each."
+            ],
+            "visual": "Two complementary records reveal different aspects of one system.",
+            "tutor": "Choose sources answering different questions.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Shipping ledger",
+                "Firsthand account",
+                "Wider evidence"
+              ]
+            }
+          },
+          {
+            "prompt": "Which sequence models Mississippi's connection to textile manufacturing?",
+            "choices": [
+              "Cotton production, shipping through trade, manufacturing cloth.",
+              "Cloth making, creation of land, cotton planting.",
+              "Cotton planting, immediate elimination of slavery, imports only.",
+              "Secession, invention of all shipping, creation of cotton."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "This reverses the product flow.",
+              "Cotton production relied on coerced labor before emancipation.",
+              "This does not reflect the supply chain or historical chronology."
+            ],
+            "explanation": "Raw cotton moved through trade networks to textile manufacturers.",
+            "breakdown": [
+              "Identify the raw material.",
+              "Follow the movement through trade.",
+              "Identify the industry using it."
+            ],
+            "visual": "The supply chain connects Mississippi's production to distant markets.",
+            "tutor": "Think from field to finished cloth.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Cotton fields",
+                "Port and trade",
+                "Textile production"
+              ]
+            }
+          }
+        ]
       }
     ]
   },
@@ -1427,7 +2445,7 @@
       "11",
       "12"
     ],
-    "summary": "Examine constitutional government, rights, democratic institutions, federalism and civic participation. Introductory first unit and later-unit outline.",
+    "summary": "Study introductory constitutional government, rights, democratic institutions, federalism and civic participation. The wider curriculum roadmap remains planned, not completed grade-level or credit-bearing coverage.",
     "prerequisites": [
       "Basic U.S. history and reading comprehension"
     ],
@@ -1473,6 +2491,10 @@
       {
         "name": "National Archives: Bill of Rights transcript",
         "url": "https://www.archives.gov/founding-docs/bill-of-rights-transcript"
+      },
+      {
+        "name": "National Archives: Amendments 11–27",
+        "url": "https://www.archives.gov/founding-docs/amendments-11-27"
       }
     ],
     "lessons": [
@@ -1597,6 +2619,226 @@
             "tutor": "Your opinion of a policy is not by itself constitutional evidence. First find what was done, who did it and which legal principle matters."
           }
         ]
+      },
+      {
+        "title": "Rights and liberties: identify the protection",
+        "objective": "Distinguish constitutional safeguards and analyze hypothetical government actions without claiming definite legal outcomes.",
+        "body": [
+          "The Bill of Rights contains ten amendments ratified in 1791. Constitutional protections limit government power; real cases depend on details, applicable law and precedent.",
+          "The First Amendment addresses religion, speech, press, peaceful assembly and petition. The Fourth Amendment addresses unreasonable government searches and seizures, with protections for warrants. Not every search requires a warrant, and exceptions depend on facts.",
+          "The Fifth Amendment includes federal due process and protection against compelled self-incrimination in criminal cases. The Sixth Amendment establishes several protections during criminal prosecutions, including assistance of counsel. The Fourteenth Amendment limits states through due process and equal protection.",
+          "In a hypothetical rights question identify the government actor, action and closest constitutional text. Recognizing an amendment does not by itself prove a violation."
+        ],
+        "example": "A government restriction targeting criticism of the city council raises First Amendment questions. A government search of belongings involves Fourth Amendment questions. Further facts are needed to evaluate legality.",
+        "apply": "Prepare a table for three fictional government actions. Label the actor, action, constitutional provision and at least one further fact needed. Use the National Archives text rather than assuming outcomes.",
+        "questions": [
+          {
+            "prompt": "Which amendment most directly addresses a city rule targeting criticism of its government?",
+            "choices": [
+              "The First Amendment's speech protection.",
+              "The Third Amendment concerning quartering.",
+              "The Fourth Amendment concerning searches.",
+              "The Seventh Amendment concerning civil juries."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "The stated issue does not involve soldiers in homes.",
+              "This describes expression, not searching.",
+              "No civil trial is described."
+            ],
+            "explanation": "A government restriction targeting criticism implicates speech; its legal outcome is fact-dependent.",
+            "breakdown": [
+              "Identify the government actor.",
+              "Identify the expression targeted.",
+              "Match to the speech protection."
+            ],
+            "visual": "A government restriction on criticism raises a question about speech.",
+            "tutor": "Which right deals with communicating criticism?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "City government",
+                "Criticism restricted",
+                "First Amendment"
+              ]
+            }
+          },
+          {
+            "prompt": "Which amendment directly addresses unreasonable government searches of belongings?",
+            "choices": [
+              "The Fourth Amendment.",
+              "The First Amendment.",
+              "The Third Amendment.",
+              "The Seventh Amendment."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "The hypothetical concerns a search, not expression.",
+              "There is no quartering of soldiers.",
+              "This does not concern a civil jury."
+            ],
+            "explanation": "The Fourth Amendment addresses unreasonable searches and seizures; more facts are needed to assess reasonableness.",
+            "breakdown": [
+              "Identify the type of government action.",
+              "Match searching with the relevant protection.",
+              "Avoid deciding legality without context."
+            ],
+            "visual": "Search of belongings invokes the specific search protection.",
+            "tutor": "Which government action is described?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Government search",
+                "Belongings examined",
+                "Fourth Amendment"
+              ]
+            }
+          },
+          {
+            "prompt": "Which provision expressly limits states through equal protection and due process?",
+            "choices": [
+              "The Fourteenth Amendment.",
+              "The Third Amendment.",
+              "The Eighth Amendment.",
+              "The Twenty-Second Amendment."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "It addresses quartering.",
+              "It addresses bail, fines and punishments rather than the named state provision.",
+              "It concerns presidential term restrictions."
+            ],
+            "explanation": "The Fourteenth Amendment's first section expressly protects equal protection and due process against state action.",
+            "breakdown": [
+              "Identify the actor as a state.",
+              "Locate both safeguards in the constitutional text.",
+              "Select the Fourteenth Amendment."
+            ],
+            "visual": "State action engages the safeguards named in the constitutional text.",
+            "tutor": "Look for the provision directly addressing states.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "State action",
+                "Equal protection",
+                "Fourteenth Amendment"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "title": "Public policy and civic participation",
+        "objective": "Evaluate a local policy proposal with evidence and identify the body that has authority within a hypothetical scenario.",
+        "body": [
+          "Civic participation can include attending public meetings, contacting representatives, peaceful assembly, providing public comment and voting when eligible. Participation communicates priorities; it does not guarantee a particular outcome.",
+          "Government institutions have different jurisdiction. Identify who may recommend, who may decide, and which procedure applies. Local charters and state laws vary, so do not assume every locality uses the same process.",
+          "A balanced policy analysis compares intended outcomes, cost, access and potential impacts. Distinguish an opinion about priorities from a factual claim. Consider missing perspectives.",
+          "Hypothetical case: a city committee may recommend extra hours or more study spaces, but the elected city council approves the budget. This is a fictional example, not a claim about any particular city's procedures."
+        ],
+        "example": "Identify limited quiet study space as the problem, compare extending hours with adding space, and gather cost, use and access data. The committee recommendation goes to the elected council for final approval in this scenario.",
+        "apply": "Write a one-page nonpartisan brief for a fictional issue, including two options, evidence needs, decision-maker, trade-offs and a 60-second respectful public comment.",
+        "questions": [
+          {
+            "prompt": "In the hypothetical case, who adopts the final spending decision?",
+            "choices": [
+              "The elected city council that approves the budget.",
+              "The committee merely because it recommends spending.",
+              "A resident who provides public comment.",
+              "An unspecified national court."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "The scenario gives the committee only recommending authority.",
+              "Comment informs deliberations but does not adopt spending.",
+              "The scenario identifies the local council as the authority."
+            ],
+            "explanation": "The assigned institutional roles distinguish recommending from formally approving.",
+            "breakdown": [
+              "Read the two institutional roles.",
+              "Separate recommendation from adoption.",
+              "Select the council as the approval body."
+            ],
+            "visual": "The committee's recommendation informs the council's budget vote.",
+            "tutor": "Which sentence specifies final authority?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Public proposal",
+                "Committee recommends",
+                "Council approves"
+              ]
+            }
+          },
+          {
+            "prompt": "Which evidence best helps compare extended hours with added study spaces?",
+            "choices": [
+              "Costs, use and access for both options.",
+              "An unrelated national election result.",
+              "A single supporter view without data.",
+              "Only one option's cost with no expected benefit."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "It does not measure the relevant trade-offs.",
+              "A view shows a preference, not enough comparative evidence.",
+              "This omits a comparison of outcomes."
+            ],
+            "explanation": "Equivalent evidence on cost, use and access enables a fairer comparison.",
+            "breakdown": [
+              "Define both options.",
+              "Use the same comparison criteria.",
+              "Assess trade-offs using collected evidence."
+            ],
+            "visual": "Common criteria make the alternatives comparable.",
+            "tutor": "Which choice measures both options with like criteria?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Extend hours",
+                "Add space",
+                "Compare cost and access"
+              ]
+            }
+          },
+          {
+            "prompt": "What makes a public comment constructive in this activity?",
+            "choices": [
+              "Evidence, trade-offs and a specific request.",
+              "Personal attacks on everyone who disagrees.",
+              "Invented numbers to make a stronger case.",
+              "Assuming a comment itself adopts a budget."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "Attacks do not explain the proposal or evaluate evidence.",
+              "Fabrication undermines the evidence.",
+              "Participation informs authorized decision-makers."
+            ],
+            "explanation": "Evidence-based, respectful comment offers a clear concern and feasible next action.",
+            "breakdown": [
+              "State the issue and evidence.",
+              "Acknowledge competing priorities.",
+              "Suggest a specific decision or next step."
+            ],
+            "visual": "A constructive statement distinguishes evidence and request.",
+            "tutor": "What information might a decision-maker use?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Supported concern",
+                "Trade-offs",
+                "Specific request"
+              ]
+            }
+          }
+        ]
       }
     ]
   },
@@ -1608,7 +2850,7 @@
       "11",
       "12"
     ],
-    "summary": "Study choices, markets, economic systems, measurement, policy and trade. First unit contains original actual lessons; remaining units are outlines, not a complete course.",
+    "summary": "Study introductory economic choices, markets, measurement, policy and trade. The wider curriculum roadmap remains planned, not completed grade-level or credit-bearing coverage.",
     "prerequisites": [
       "Basic arithmetic, fractions, percentages and graph reading"
     ],
@@ -1654,6 +2896,10 @@
       {
         "name": "Federal Reserve Education: Market equilibrium",
         "url": "https://www.federalreserveeducation.org/teaching-resources/economics/markets/equilibrium"
+      },
+      {
+        "name": "Federal Reserve Bank of St. Louis: Global Economy and comparative advantage",
+        "url": "https://www.stlouisfed.org/publications/page-one-economics/2013/11/01/the-global-economy-its-a-small-world-after-all/"
       }
     ],
     "lessons": [
@@ -1776,6 +3022,115 @@
             ],
             "visual": "Paired bars at $3: supply 100, demand 40, highlighted gap 60 labeled surplus.",
             "tutor": "First compare which quantity is larger; then subtract. Supply greater than demand indicates unsold excess, not a shortage."
+          }
+        ]
+      },
+      {
+        "title": "Specialization and comparative advantage",
+        "objective": "Calculate opportunity costs and distinguish relative from absolute advantage using a two-output model.",
+        "body": [
+          "Absolute advantage means higher output for equal inputs. Comparative advantage means lower opportunity cost, measured in units of the alternative forgone. Always preserve the units; the ratio reverses when the product changes.",
+          "In an original constant-cost classroom model Ava can produce 12 notebooks or 6 cases per hour. Ben can produce 8 notebooks or 8 cases per hour. Ava's opportunity cost per notebook is 6 divided by 12, or half a case; Ben's is 8 divided by 8, or one case.",
+          "Ava's cost per case is two notebooks and Ben's is one. Under the model assumptions, specializing in the lower-opportunity-cost product may allow mutually beneficial exchange. Actual outcomes depend on bargaining, demand, trade costs and other conditions."
+        ],
+        "example": "Ben has comparative advantage in cases, Ava in notebooks. At a trade rate of 0.75 case per notebook, Ava obtains more than her 0.5-case opportunity cost while Ben pays less than his 1-case cost of making the notebook himself.",
+        "apply": "Create a two-student paper-token production game with fixed per-hour output for two goods. Calculate both opportunity costs, propose an exchange rate between those costs, and name one omitted real-world condition.",
+        "questions": [
+          {
+            "prompt": "What is Ava's opportunity cost for one notebook?",
+            "choices": [
+              "0.5 case per notebook.",
+              "2 cases per notebook.",
+              "6 cases per notebook.",
+              "12 notebooks per notebook."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "The inverse trade-off uses notebooks per case, not cases per notebook.",
+              "Six is the total alternative output, not the unit cost.",
+              "Opportunity cost uses the alternative good as its unit."
+            ],
+            "explanation": "Ava forgoes six cases to make twelve notebooks, or half a case per notebook.",
+            "breakdown": [
+              "Identify alternative output of six cases.",
+              "Divide by the twelve notebooks.",
+              "Keep units as cases per notebook."
+            ],
+            "visual": "Ava's two production choices imply a half-case trade-off.",
+            "tutor": "Which product is being given up?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "6 cases forgone",
+                "12 notebooks made",
+                "0.5 case/notebook"
+              ]
+            }
+          },
+          {
+            "prompt": "Which producer has comparative advantage in cases?",
+            "choices": [
+              "Ben: one notebook forgone versus two.",
+              "Ava, because she makes more notebooks per hour.",
+              "Ava, because six is an even number.",
+              "Neither, because both can make cases."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "Absolute notebook output does not determine case opportunity cost.",
+              "Evenness is irrelevant to forgone output.",
+              "Comparative advantage compares costs, not unique capability."
+            ],
+            "explanation": "A case costs Ava two notebooks and Ben one notebook. Ben's opportunity cost is lower.",
+            "breakdown": [
+              "Calculate Ava's 12 divided by 6.",
+              "Calculate Ben's 8 divided by 8.",
+              "Compare two notebooks with one notebook."
+            ],
+            "visual": "Ben gives up fewer notebooks to produce a case.",
+            "tutor": "Compare what each producer would sacrifice.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Ava: 2 notebooks",
+                "Ben: 1 notebook",
+                "Ben lower cost"
+              ]
+            }
+          },
+          {
+            "prompt": "Which exchange could benefit both producers under these model assumptions?",
+            "choices": [
+              "One notebook for 0.75 case.",
+              "One notebook for 0.25 case.",
+              "One notebook for 1.25 cases.",
+              "One notebook for two cases."
+            ],
+            "answer": 0,
+            "whyNot": [
+              "",
+              "Ava receives less than her 0.5-case cost.",
+              "Ben pays more than his one-case cost of producing one himself.",
+              "Ben pays even more than his own opportunity cost."
+            ],
+            "explanation": "0.75 case per notebook lies strictly above Ava's 0.5 and below Ben's 1.0.",
+            "breakdown": [
+              "Write Ava's threshold above 0.5 case.",
+              "Write Ben's threshold below 1 case.",
+              "Verify that 0.75 is between them."
+            ],
+            "visual": "A potential exchange rate lies between the producers' opportunity costs.",
+            "tutor": "Find a value greater than 0.5 and less than one.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Ava cost: 0.5",
+                "Trade: 0.75",
+                "Ben cost: 1.0"
+              ]
+            }
           }
         ]
       }

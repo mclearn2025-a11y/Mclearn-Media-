@@ -6,7 +6,7 @@ const file=fs.readFileSync(path.join(LEARN,'index.html'),'utf8').match(/<script 
 let js=fs.readFileSync(path.join(LEARN,file),'utf8');
 const boot='/* ===================== Boot ===================== */';
 assert(js.includes(boot));
-js=js.replace(boot,`globalThis.hqTest={courses,FULL,CATALOG,OFFLINE_CONTENT,V,PV,SCHOOLS,PATHS,UI,filtered,card,applyFull,ensureFull,S,prog,courseStatus,newSession,nLessons,nQuestions,CQ_FIELDS,CQ_QUESTIONS,cqScores,cqTop,exGroups,restoreFrom,backupJSON,mergeEs};\n}`);
+js=js.replace(boot,`globalThis.hqTest={courses,FULL,CATALOG,OFFLINE_CONTENT,V,PV,SCHOOLS,PATHS,UI,filtered,card,applyFull,ensureFull,S,prog,courseStatus,newSession,nLessons,nQuestions,CQ_FIELDS,CQ_QUESTIONS,cqScores,cqTop,exGroups,restoreFrom,backupJSON,mergeEs,INTRO_PATHWAYS,introPrior,introRecord};\n}`);
 js=js.slice(0,js.indexOf('globalThis.hqTest=')+js.slice(js.indexOf('globalThis.hqTest=')).indexOf('\n}')+2);
 const noop=()=>{};
 const style={setProperty:noop,removeProperty:noop};
@@ -35,7 +35,7 @@ const H=ctx.hqTest;
  const catalog=H.V.explore();assert(catalog.includes('Course type')&&catalog.includes('Clear filters'));
  H.UI.format='primer'; H.UI.allGoals=true;assert.equal(H.filtered().length,42);
  H.UI.format='full';assert.equal(H.filtered().length,46);H.UI.format='all';
- assert(H.V.foundations().includes('Independent education')&&H.V.foundations().includes('#course-rn')&&H.V.foundations().includes('nine lessons')&&H.V.foundations().includes('Career area'));
+ assert(H.V.foundations().includes('Independent education')&&H.V.foundations().includes('electives.html#rn')&&H.V.foundations().includes('three taught units')&&H.V.foundations().includes('Career area'));
  assert(H.V.schools().includes('Technology and Digital Careers'));assert(H.V.careers().includes('Question 1'));
  const scores=H.cqScores([0,0,0,0,0,0]);assert(H.cqTop(scores).length===3);
  H.S.courseVersion.praxis5358=H.FULL.praxis5358.version; H.S.progress.praxis5358={started:true,completed:[0],startedAt:'2026-12-01T00:00:00Z'}; H.S.completedLessons=['praxis5358:0'];
@@ -59,6 +59,7 @@ const H=ctx.hqTest;
    assert.equal(d.questions[0].lang,'es');assert.notEqual(d.questions.at(-1).lang,'es');
  }
  const course=H.V.course(rn);assert(course.includes('Registered Nursing')&&course.includes('Introductory class'));
+ assert.equal(Object.keys(H.INTRO_PATHWAYS.before).length,46);assert.equal(Object.keys(H.INTRO_PATHWAYS.names).length,45);for(const id of Object.keys(H.INTRO_PATHWAYS.before)){const view=H.introPrior(id);assert(view.includes('Start here before this course')&&H.INTRO_PATHWAYS.before[id].every(k=>view.includes('electives.html#'+k)),id)};assert(H.card(rn).includes('electives.html#rn'));assert(!H.introRecord('rn'));
  const lesson=H.V.lesson(rn,0);assert(lesson.includes('Quick check')&&lesson.includes('Clinical reasoning'));
  const set=H.newSession(rn.slug,null,20);assert.equal(set.list.length,9);assert(set.list.every(i=>i.order.length>=3));
  const existing=H.courses.find(c=>c.id==='praxis5358');assert(existing.lessons.length>=30);assert(H.V.course(existing).includes('Praxis'));

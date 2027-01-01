@@ -1,0 +1,11 @@
+/* Picks the pictures for the animated "Watch the lesson" board on the introductory class page, with the app's own word-to-picture list.
+   Run with the site served: PW=<playwright> CHROME=<chrome> node pictures_build.js http://127.0.0.1:8099/learn/ */
+const fs = require('fs'), path = require('path'), pw = require(process.env.PW); (async () => {
+  const E = JSON.parse(fs.readFileSync(path.join(__dirname, 'enrichment.json'))), has = new Set(fs.readdirSync(path.join(__dirname, '../../../learn/pics/m')).map(f => f.replace('.webp', ''))), b = await pw.chromium.launch({executablePath:process.env.CHROME, args:['--no-sandbox']}), p = await b.newPage();
+  await p.goto(process.argv[2] + 'index.html'); await p.waitForFunction(() => window.storyPick);
+  const T = []; for (const k in E) E[k].units.forEach((u, i) => { const S = (u.teaching.match(/\S.*?(?:[.!?]+(?=\s|$)|$)/g) || []).map(x => x.trim()).filter(Boolean); S.concat(u.visual).forEach((t, n) => T.push([k, i, n, t])); });
+  const R = await p.evaluate(T => T.map(([,,, t]) => storyPick([t], 3).filter(x => x.num || x.s > 1).map(x => x.num ? ['#', x.w] : [[...x.e].map(c => c.codePointAt(0).toString(16)).filter(c => c !== 'fe0f').join('-'), x.w])), T);
+  const SKIP = /^(designs?|exercises?|movement|artifacts?|samples?|loans?|entry|deliver(?:y|s|ed)?|accounts?|add|credit|cards?|curriculum|charge|stop|paper|page|materials?)$/i; /* words that mean something else in these classes */
+  const O = {}; T.forEach(([k, i, n], j) => { ((O[k] = O[k] || [[], [], []])[i])[n] = R[j].filter(([c]) => c === '#' || has.has(c)).filter(([, w]) => !SKIP.test(w)).slice(0, 2); });
+  fs.writeFileSync(path.join(__dirname, 'pictures.json'), JSON.stringify(O)); await p.goto(process.argv[2] + 'index.html#lesson-electrician-0'); await p.reload(); await p.locator('[data-act=svOpen]').first().click(); await p.waitForTimeout(800); const V = await p.evaluate(() => { const v = document.querySelector('.sv-av svg').cloneNode(true); v.setAttribute('xmlns', 'http://www.w3.org/2000/svg'); return v.outerHTML; }); fs.writeFileSync(path.join(__dirname, '../../../learn/brand/teacher.svg'), V);
+  const a = R.filter(x => x.length).length; console.log(T.length, 'lines,', a, 'with a picture;', R.flat().filter(([c]) => c !== '#' && !has.has(c)).length, 'pictures missing'); await b.close(); })();

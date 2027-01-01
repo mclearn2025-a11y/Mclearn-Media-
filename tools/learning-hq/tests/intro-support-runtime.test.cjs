@@ -1,0 +1,17 @@
+'use strict';
+const fs=require('fs'),vm=require('vm'),assert=require('assert/strict'),path=require('path');
+const dir=path.resolve(__dirname,'../../../learn');
+class N{constructor(tag){this.tag=tag;this.children=[];this.checked=false;this.value='';this.hidden=false;this.disabled=false;this.textContent='';this.handlers={};this.dataset={};this.classList={toggle(){}}}append(...x){this.children.push(...x)}replaceChildren(...x){this.children=x}setAttribute(){}addEventListener(k,f){this.handlers[k]=f}focus(){}querySelectorAll(sel){let out=[];const walk=n=>{if(n instanceof N){if(sel==='input'&&n.tag==='input'||sel==='fieldset'&&n.tag==='fieldset'||sel==='input:checked'&&n.tag==='input'&&n.checked)out.push(n);for(const c of n.children)walk(c)}};walk(this);return out}querySelector(sel){return this.querySelectorAll(sel)[0]||null}checkValidity(){const inputs=this.querySelectorAll('input');if(inputs.some(i=>i.required&&i.type==='checkbox'&&!i.checked))return false;const radio=inputs.filter(i=>i.type==='radio');return [...new Set(radio.map(i=>i.name))].every(n=>radio.some(i=>i.name===n&&i.checked))}}
+let nodes=new Map, store=new Map;
+let html=fs.readFileSync(path.join(dir,'licensing-prep.html'),'utf8');const data=JSON.parse(html.match(/<script type="application\/json" id="licensing-data">(.*?)<\/script>/s)[1]);const src=html.match(/<script>(.*?)<\/script>/s)[1].replace('stateInfo();nav();render();\n','stateInfo();nav();render();\n');
+let get=id=>{if(id==='licensing-data')return {textContent:JSON.stringify(data)};if(!nodes.has(id))nodes.set(id,new N('div'));return nodes.get(id)};
+const ctx={document:{getElementById:get,createElement:t=>new N(t)},localStorage:{getItem:k=>store.get(k)||null,setItem:(k,v)=>store.set(k,v)},history:{replaceState(){}},location:{hash:''},console};vm.createContext(ctx);vm.runInContext(src+'\nglobalThis.test={DATA,record,render,select:(id)=>{selected=id;render()}};',ctx);
+let checks=0;
+for(const m of data.modules){ctx.test.select(m.id);const f=get('module-detail').children.find(n=>n.id==='quiz');assert(f);let inputs=f.querySelectorAll('input'),ap=inputs.find(i=>i.type==='checkbox');const radios=inputs.filter(i=>i.type==='radio');for(let i=0;i<m.questions.length;i++)radios.find(x=>x.name==='q'+i&&+x.value===m.questions[i].answer).checked=true;
+ f.handlers.submit({preventDefault(){}});assert(!ctx.test.record(m).bestIntro,'activity gate');ap.checked=true;f.handlers.submit({preventDefault(){}});assert.equal(ctx.test.record(m).bestIntro,m.questions.length);checks+=3;}
+html=fs.readFileSync(path.join(dir,'ged-prep.html'),'utf8');
+const ged=html.match(/<script>(.*?)<\/script>/s)[1];const gd=ged.slice(0,ged.indexOf('function renderSubject'));
+nodes=new Map;store=new Map;get=id=>{if(!nodes.has(id))nodes.set(id,new N('div'));return nodes.get(id)};
+const ctx2={document:{getElementById:get,createElement:t=>new N(t)},localStorage:{getItem:k=>store.get(k)||null,setItem:(k,v)=>store.set(k,v)},console};vm.createContext(ctx2);vm.runInContext(gd+';globalThis.t={subjects,state,update};',ctx2);
+for(const s of ctx2.t.subjects){s.questions.forEach((q,i)=>ctx2.t.state.done[s.id+'-'+i]=q.a);ctx2.t.update();assert(!ctx2.t.state.introBest[s.id]);ctx2.t.state.classWork[s.id]=true;ctx2.t.update();assert(ctx2.t.state.introBest[s.id]);assert(get('score-'+s.id).textContent.includes('passed'));checks+=3;}
+console.log('PASS '+checks+' source runtime assertions for 7 licensing and 4 GED introductory class activity/score gates.');

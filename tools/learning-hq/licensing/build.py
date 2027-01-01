@@ -127,6 +127,25 @@ q("What does this quiz provide?",["FAA flight approval","An official remote pilo
 q("Why review official FAA information before choosing training?",["All training providers are automatically accepted","Requirements, categories and recency may differ","Regulations do not apply to civilian activity","It guarantees employment"],1,"The FAA supplies current requirements for the relevant type of civilian operation and certificate.","remote")
 ],["remote","aviation"])
 ]
+from intro_cases import CASES
+RATIONALES={
+"driver":["A recollection about another state cannot establish current destination rules.","Commercial material is not the issuing agency’s rule.","Vehicle price has no bearing on credential transfer."],
+"cdl":["A flyer cannot confirm the remaining licensing requirements.","Endorsements have separate applicability requirements.","Private study is not a CDL."],
+"boating":["The question concerns state requirements, not another country.","Equipment and vessel-category rules matter.","A research worksheet cannot authorize vessel operation."],
+"mariner":["A logo or photograph provides no credential evidence.","The quiz cannot create an official credential.","Recreational boating is not proof of commercial eligibility."],
+"pilot":["Design quality is not FAA eligibility evidence.","An employment promise is not a certification requirement.","A partner cannot replace the issuing authority."],
+"aviation-careers":["Different roles may have different tests and requirements.","A class cannot guarantee employment.","Issuing authority requirements must still be checked."],
+"remote":["Marketing visuals do not establish legal scope.","A photograph provides no certification evidence.","Unrelated prices cannot establish a regulatory requirement."],
+"remote-2":["No worksheet grants operational authorization.","McLearn does not issue FAA pilot certificates.","Training and eligibility must be verified separately."]}
+for mi,m in enumerate(MODULES):
+    objective,case,activity,model,extra=CASES[m["id"]]
+    m["introClass"]={"objective":objective,"case":case,"activity":activity,"model":model}
+    for qi,row in enumerate(extra):
+        item=q(*row);why=[""]+RATIONALES[m["id"]+("-2" if qi else "")];right=(mi+qi)%4
+        item["options"][0],item["options"][right]=item["options"][right],item["options"][0]
+        why[0],why[right]=why[right],why[0];item["answer"]=right;item["whyNot"]=why
+        m["questions"].append(item)
+    assert len(m["questions"])>=5
 DATA = {"states":STATES,"sources":SOURCES,"modules":MODULES,"reviewed":"2026-12-30"}
 template=(HERE/"page.template.html").read_text()
 payload=json.dumps(DATA,ensure_ascii=False,separators=(",",":")).replace("<","\\u003c")

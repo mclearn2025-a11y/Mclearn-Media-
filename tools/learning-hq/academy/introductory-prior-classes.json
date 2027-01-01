@@ -1,0 +1,108 @@
+{
+  "academy-pre-algebra": [
+    "academy-general-math"
+  ],
+  "academy-algebra-i": [
+    "academy-general-math",
+    "academy-pre-algebra"
+  ],
+  "academy-geometry": [
+    "academy-algebra-i"
+  ],
+  "academy-algebra-ii": [
+    "academy-algebra-i",
+    "academy-geometry"
+  ],
+  "academy-trigonometry": [
+    "academy-geometry",
+    "academy-algebra-ii"
+  ],
+  "academy-precalculus": [
+    "academy-algebra-ii",
+    "academy-trigonometry"
+  ],
+  "academy-calculus": [
+    "academy-precalculus",
+    "academy-trigonometry"
+  ],
+  "academy-statistics": [
+    "academy-general-math",
+    "academy-algebra-i"
+  ],
+  "biology": [
+    "academy-general-math",
+    "academy-pre-algebra"
+  ],
+  "physical-science": [
+    "academy-pre-algebra"
+  ],
+  "chemistry": [
+    "physical-science",
+    "academy-algebra-i"
+  ],
+  "physics": [
+    "physical-science",
+    "academy-algebra-i",
+    "academy-geometry"
+  ],
+  "advanced-chemistry": [
+    "chemistry",
+    "academy-algebra-ii"
+  ],
+  "advanced-science-research": [
+    "biology",
+    "chemistry",
+    "academy-statistics",
+    "digital-citizenship"
+  ],
+  "astronomy": [
+    "academy-pre-algebra"
+  ],
+  "earth-environmental-science": [
+    "biology",
+    "physical-science"
+  ],
+  "english-ii": [
+    "english-i"
+  ],
+  "english-iii": [
+    "english-ii"
+  ],
+  "english-iv": [
+    "english-iii",
+    "digital-citizenship"
+  ],
+  "world-history": [
+    "geography",
+    "digital-citizenship"
+  ],
+  "us-history": [
+    "geography",
+    "civics"
+  ],
+  "mississippi-history": [
+    "geography",
+    "us-history"
+  ],
+  "civics": [
+    "digital-citizenship"
+  ],
+  "economics": [
+    "academy-general-math",
+    "civics"
+  ],
+  "computer-science": [
+    "digital-citizenship",
+    "academy-pre-algebra"
+  ],
+  "personal-finance-hs": [
+    "academy-general-math"
+  ],
+  "college-career-readiness": [
+    "digital-citizenship",
+    "personal-finance-hs"
+  ],
+  "physical-education": [
+    "health-wellness"
+  ]
+}

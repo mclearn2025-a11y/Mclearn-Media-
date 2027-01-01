@@ -9,14 +9,14 @@ const exText = (en,es) => esc(tx(en,es));
 const exTile = (href,icoName,title,desc,theme='')=>`<a href="${href}" class="ex-action ${theme}"><span class="ex-action-icon" aria-hidden="true">${ico(icoName)}</span><span><b>${esc(title)}</b><small>${esc(desc)}</small></span><span class="ex-arrow" aria-hidden="true">${ico('next')}</span></a>`;
 
 PATHS.push(
-  {id:'nursing-foundation',name:'Nursing Academic Foundations',who:'Explore approved CNA, LPN/LVN, ADN and RN education routes',steps:['medterm','cna','lpn','adn','rn','bsn','rn_bsn','patient_safety','hipaa'],tags:['healthcare','career','nursing']},
-  {id:'hospital-tech',name:'Healthcare Technology and Diagnostics',who:'Explore medical support, diagnostic and hospital technician roles',steps:['medterm','patient_safety','phlebotomy','ekg','lab_tech','imaging','sterile_processing','biomed_tech'],tags:['healthcare','career']},
-  {id:'therapy-support',name:'Rehabilitation and Community Support',who:'Explore occupational, physical and behavioral health support',steps:['medterm','pt','ot','mental_health','community_health','home_health','patient_rights'],tags:['healthcare','career']},
+  {id:'nursing-foundation',name:'Nursing Academic Foundations',who:'Explore approved CNA, LPN/LVN, ADN and RN education routes',steps:['patient_rights','patient_safety','hipaa','medterm','cna','lpn','adn','rn','bsn','rn_bsn'],tags:['healthcare','career','nursing']},
+  {id:'hospital-tech',name:'Healthcare Technology and Diagnostics',who:'Explore medical support, diagnostic and hospital technician roles',steps:['patient_safety','patient_rights','medterm','phlebotomy','ekg','lab_tech','imaging','sterile_processing','biomed_tech'],tags:['healthcare','career']},
+  {id:'therapy-support',name:'Rehabilitation and Community Support',who:'Explore occupational, physical and behavioral health support',steps:['patient_rights','community_health','mental_health','medterm','pt','ot','home_health'],tags:['healthcare','career']},
   {id:'it-foundation',name:'IT and Cybersecurity Foundations',who:'Build technical vocabulary and safe practice projects',steps:['it_support','networking','cybersecurity','cloud_foundations','database','web_dev','data_analytics','ai'],tags:['technology','career']},
-  {id:'trade-foundation',name:'Industrial and Skilled Trades',who:'Explore trades and compare supervised apprenticeship routes',steps:['jobsite_safety','carpentry','electrician','plumbing','hvac','welding','industrial','automotive','utility'],tags:['trades','career']}
+  {id:'trade-foundation',name:'Industrial and Skilled Trades',who:'Explore trades and compare supervised apprenticeship routes',steps:['industrial','welding','utility','jobsite_safety','carpentry','electrician','plumbing','hvac','automotive'],tags:['trades','career']}
 );
 INTERESTS.push(['healthcare','Explore healthcare and nursing'],['trades','Explore skilled trades'],['career','Explore a new career']);
-Object.assign(ES_NAV,{'Career finder':'Buscador de carreras','Career foundations':'Fundamentos profesionales'});
+Object.assign(ES_NAV,{'Career finder':'Buscador de carreras','Introductory classes':'Fundamentos profesionales'});
 const _exPrevHome=V.home;
 V.home=()=>{
   const html=_exPrevHome();
@@ -42,7 +42,7 @@ V.home=()=>{
   out=out.replace(marker,(mine?mine[0]:'')+updates+academy+marker);
   return out.replace('class="st-home"','class="st-home ex-dashboard"');
 };
-NAV.push(['foundations','Career foundations']);
+NAV.push(['foundations','Introductory classes']);
 I.foundations=I.compass;
 const exGroups=[
   ['Nursing and degree readiness','Preparación de enfermería',['lpn','rn','adn','bsn','rn_bsn']],
@@ -55,7 +55,7 @@ const exGroups=[
 let exFoundationGroup='all';
 const foundationGroups=()=>exGroups.filter((g,i)=>exFoundationGroup==='all'||String(i)===exFoundationGroup);
 A.exFoundationGroup=(t)=>{exFoundationGroup=['all',...exGroups.map((_,i)=>String(i))].includes(t.value)?t.value:'all';redraw();};
-V.foundations=()=>`<header class="pagehead ex-page"><p class="eyebrow">McLearn Media</p><h1 tabindex="-1">${exText('Introductory Career Classes','Clases de introducción')}</h1><p class="lead muted">${exText('Explore a career before investing in a degree or training program. Each introductory class has nine lessons, three case studies, practice with sample answers, a class project and a final test.','Explora una carrera antes de invertir en un programa. Cada clase de introducción incluye nueve lecciones, tres casos prácticos, práctica, un proyecto y un examen final.')}</p><div class="row"><a class="btn" href="#careers">${exText('Take career finder','Descubre tu carrera')}</a><a class="btn quiet" href="#explore">${exText('Browse catalog','Ver catálogo')}</a></div></header>
+V.foundations=()=>`<header class="pagehead ex-page"><p class="eyebrow">McLearn Media</p><h1 tabindex="-1">${exText('Introductory Career Classes','Clases de introducción')}</h1><p class="lead muted">${exText('Explore a career before investing in a degree or training program. Start with a real introductory class before advanced study. Each class has three taught units, twelve lessons, worked examples, practice with sample answers, a project and a final.','Explora una carrera antes de invertir en un programa. Cada clase de introducción incluye tres unidades, doce lecciones, práctica, un proyecto y un examen final (en inglés).')}</p><div class="row"><a class="btn" href="#careers">${exText('Take career finder','Descubre tu carrera')}</a><a class="btn quiet" href="#explore">${exText('Browse catalog','Ver catálogo')}</a></div></header>
   <aside class="ex-scope"><b>${exText('Independent education · Preview','Educación independiente · Vista previa')}</b><p>${exText('Introductory classes are not approved professional training, licensure, accredited credits, clinical hours or full-length exam preparation. For regulated careers, verify requirements with the appropriate authority and approved program.','Los fundamentos no son formación profesional aprobada, licencias, créditos, horas clínicas ni cursos completos de preparación para exámenes. Verifica los requisitos oficiales.')}</p></aside>
   <div class="ex-group-filter"><label for="ex-foundation-group">${exText('Career area','Área profesional')}</label><select id="ex-foundation-group" data-act="exFoundationGroup">${opt('all',exFoundationGroup,tx('Show all career areas','Todas las áreas'))}${exGroups.map(([en,es,ids],i)=>opt(String(i),exFoundationGroup,tx(en,es)+' · '+ids.length)).join('')}</select><span role="status" class="muted small">${foundationGroups().reduce((n,g)=>n+g[2].length,0)} ${exText('classes shown','clases visibles')}</span></div>
   ${foundationGroups().map(([en,es,ids])=>{const list=ids.map(byId).filter(Boolean);return list.length?`<section class="sec"><div class="ex-section-heading"><h2>${exText(en,es)}</h2><span class="muted small">${list.length} ${exText('introductory classes','clases de introducción')}</span></div><div class="grid">${list.map(card).join('')}</div></section>`:''}).join('')}`;
@@ -64,7 +64,7 @@ card=c=>{
   let h=_exCard(c),status=courseStatus(c);
   // Cards used to hide Preview. Status matters when deciding how much to trust a course.
   if(status && !h.includes('status-'+status.level.split(' ')[0].toLowerCase())) h=h.replace(/(<h3[^>]*>[\s\S]*?<\/h3>)/,'$1<div class="ex-card-status">'+statusBadge(c)+'</div>');
-  if(isPrimer(c))h=h.replace('class="card has-cover"','class="card has-cover ex-primer"');
+  if(isPrimer(c))h=h.replace('class="card has-cover"','class="card has-cover ex-primer"').replaceAll('href="#course-'+c.slug+'"','href="electives.html#'+c.id+'"').replace(/View course|Review course/g,'Open introductory class');
   return h;
 };
 const _exCover=coverFor;
@@ -72,7 +72,7 @@ coverFor=c=>{
   if(!isPrimer(c))return _exCover(c);
   const palette={health:['#163b43','#22636a'],technology:['#3c0d19','#7a1f38'],trades:['#463725','#80613b']}[c.academy]||['#3c0d19','#7a1f38'];
   // A consistent, compact course type graphic; existing course illustrations are kept.
-  return {c:palette,a:'#f2c98b',code:tx('Career foundation','Fundamentos'),art:a=>`<circle cx="290" cy="95" r="75" fill="none" stroke="${a}" stroke-width="1" opacity=".5"/><circle cx="290" cy="95" r="55" fill="none" stroke="${a}" stroke-width="1" opacity=".6"/><path d="M258 95h64M290 63v64" stroke="${a}" stroke-width="2"/><circle cx="290" cy="95" r="22" fill="${a}" opacity=".95"/><path d="M284 95l4 4 9-10" fill="none" stroke="#153442" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`};
+  return {c:palette,a:'#f2c98b',code:tx('Introductory class','Fundamentos'),art:a=>`<circle cx="290" cy="95" r="75" fill="none" stroke="${a}" stroke-width="1" opacity=".5"/><circle cx="290" cy="95" r="55" fill="none" stroke="${a}" stroke-width="1" opacity=".6"/><path d="M258 95h64M290 63v64" stroke="${a}" stroke-width="2"/><circle cx="290" cy="95" r="22" fill="${a}" opacity=".95"/><path d="M284 95l4 4 9-10" fill="none" stroke="#153442" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`};
 };
 const _exFiltered=filtered;
 UI.format='all';
@@ -88,7 +88,7 @@ V.course=c=>{
   if(!isPrimer(c))return html;
   return html
     .replace('A worked example in every lesson','Guided applications and examples')
-    .replace(/(<h1 tabindex="-1">[\s\S]*?<\/h1>)/,'$1<div class="ex-mini-scope"><b>Introductory class · Preview</b><span>Independent learning only; not professional training or licensure.</span></div><p><a class="btn" href="electives.html#'+c.id+'">'+tx('Take the full introductory class','Toma la clase de introducción completa')+'</a></p>');
+    .replace(/(<h1 tabindex="-1">[\s\S]*?<\/h1>)/,'$1<div class="ex-mini-scope"><b>Introductory class · Preview</b><span>Independent learning only; not professional training or licensure.</span></div><p><a class="btn" href="electives.html#'+c.id+'">'+tx('Start the introductory class first','Toma la clase de introducción completa')+'</a></p>');
 };
 const _exLesson=V.lesson;
 V.lesson=(c,i)=>{const h=_exLesson(c,i);return isPrimer(c)?h.replace(/(<h1[^>]*>[\s\S]*?<\/h1>)/,'$1<p class="ex-mini-scope">Introductory class · Educational orientation only. No clinical, licensed or safety-critical work is authorized by this material.</p>'):h;};

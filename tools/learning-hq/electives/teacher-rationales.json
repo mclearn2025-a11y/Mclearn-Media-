@@ -1,0 +1,2297 @@
+{
+  "What does finishing an ADN program allow you to do?": {
+    "choices": [
+      "Apply to take the licensing exam",
+      "Start work as a nurse the same day",
+      "Skip the state board",
+      "Teach nursing at a university"
+    ],
+    "whyNot": [
+      "",
+      "Graduation does not itself grant a nursing license.",
+      "The state nursing regulator still determines eligibility and issues a license.",
+      "Teaching nursing has additional qualification requirements."
+    ],
+    "explanation": "A degree is one step. The state board grants the license.",
+    "course": "adn",
+    "unit": 1
+  },
+  "Which plan is most likely to help you remember for a test?": {
+    "choices": [
+      "One hour a day for six days",
+      "Six hours the night before",
+      "Reading the chapter once",
+      "Copying a friend's notes"
+    ],
+    "whyNot": [
+      "",
+      "Cramming compresses retrieval practice.",
+      "One viewing omits repeated recall.",
+      "Copying doesn't require the learner to recall."
+    ],
+    "explanation": "Spreading study out helps memory last.",
+    "course": "adn",
+    "unit": 2
+  },
+  "Before you enroll, what should you confirm first?": {
+    "choices": [
+      "State board approval",
+      "Evening schedule",
+      "Lowest published tuition in town",
+      "The school's hospital affiliation"
+    ],
+    "whyNot": [
+      "",
+      "Scheduling does not establish exam eligibility.",
+      "Low tuition does not establish program approval.",
+      "A hospital affiliation alone does not establish approval."
+    ],
+    "explanation": "Without approval, you may not be able to take the licensing exam.",
+    "course": "adn",
+    "unit": 3
+  },
+  "Which part keeps the battery charged while a gas engine runs?": {
+    "choices": [
+      "The alternator",
+      "The radiator",
+      "The muffler",
+      "The brake pads"
+    ],
+    "whyNot": [
+      "",
+      "The radiator removes engine heat.",
+      "The muffler reduces exhaust noise.",
+      "Brake pads provide friction during braking."
+    ],
+    "explanation": "The alternator turns engine motion into electricity.",
+    "course": "automotive",
+    "unit": 1
+  },
+  "A scan tool shows a misfire in cylinder 1. What should come next?": {
+    "choices": [
+      "Test to find the cause",
+      "Replace the engine",
+      "Clear the code and stop",
+      "Sell the customer a battery"
+    ],
+    "whyNot": [
+      "",
+      "A cylinder-specific misfire does not establish that the entire engine needs replacement.",
+      "Clearing the code erases an indicator without locating the cause.",
+      "The scan result does not establish a battery fault."
+    ],
+    "explanation": "A code points to where to look, not to the failed part.",
+    "course": "automotive",
+    "unit": 2
+  },
+  "Why must only trained workers service a hybrid's high-voltage system?": {
+    "choices": [
+      "It can kill a person",
+      "It is painted orange",
+      "It uses more gas",
+      "It is hard to reach"
+    ],
+    "whyNot": [
+      "",
+      "Color can identify a hazard, but paint is not the source of the injury risk.",
+      "Fuel use is unrelated to whether high-voltage service is safe.",
+      "Access difficulty is secondary to potentially lethal voltage."
+    ],
+    "explanation": "Hybrid systems can carry hundreds of volts.",
+    "course": "automotive",
+    "unit": 3
+  },
+  "Which code set tells why a patient was seen?": {
+    "choices": [
+      "ICD-10-CM",
+      "CPT, level I",
+      "HCPCS level II",
+      "A ZIP code"
+    ],
+    "whyNot": [
+      "",
+      "CPT describes procedures and services provided.",
+      "HCPCS Level II describes items and services, not diagnosis codes.",
+      "ZIP codes identify geographic postal areas."
+    ],
+    "explanation": "ICD-10-CM holds diagnosis codes.",
+    "course": "billing_coding",
+    "unit": 1
+  },
+  "A claim is denied for a wrong birth date. What is the best next step?": {
+    "choices": [
+      "Correct it and resend under office rules",
+      "Send the full bill to the patient",
+      "Change the diagnosis and resend it",
+      "Write off the visit as a loss"
+    ],
+    "whyNot": [
+      "",
+      "Billing a patient does not resolve a correctable record issue.",
+      "A diagnosis change does not fix a birth-date discrepancy.",
+      "A write-off bypasses the appropriate correction process."
+    ],
+    "explanation": "A simple data error can often be corrected and sent again.",
+    "course": "billing_coding",
+    "unit": 2
+  },
+  "What is choosing a higher-paying code than the record supports?": {
+    "choices": [
+      "Upcoding, a form of fraud",
+      "Appealing, a payer's right",
+      "A denial, sent by a payer",
+      "Scrubbing, a claim check"
+    ],
+    "whyNot": [
+      "",
+      "An appeal contests a payer decision through appropriate channels.",
+      "A denial is a payer decision not to pay a claim as submitted.",
+      "Claim scrubbing checks for errors; it does not justify unsupported codes."
+    ],
+    "explanation": "The code must match the record, whatever it pays.",
+    "course": "billing_coding",
+    "unit": 3
+  },
+  "Why would a ventilator be checked more often than a bed scale?": {
+    "choices": [
+      "A failure could cause more harm",
+      "It costs more than most scales",
+      "It is used by fewer patients",
+      "It is checked only when it breaks"
+    ],
+    "whyNot": [
+      "",
+      "Purchase price alone does not determine safety-related maintenance needs.",
+      "The number of patients using a device is not the main reason in this example.",
+      "Waiting until failure defeats preventive maintenance on critical equipment."
+    ],
+    "explanation": "Risk sets how often a device is checked.",
+    "course": "biomed_tech",
+    "unit": 1
+  },
+  "Which note helps most?": {
+    "choices": [
+      "Screen goes dark after two minutes on battery",
+      "Monitor is broken again, please fix it soon",
+      "Nurse was upset and wants a new monitor",
+      "Something is wrong with the display or wires"
+    ],
+    "whyNot": [
+      "",
+      "A replacement request is not an observed symptom.",
+      "It omits the observed behavior and circumstances.",
+      "It proposes unconfirmed causes rather than documenting the symptom."
+    ],
+    "explanation": "It tells what happens and when.",
+    "course": "biomed_tech",
+    "unit": 2
+  },
+  "Why do equipment technicians now need network skills?": {
+    "choices": [
+      "Devices often exchange network data",
+      "Networks give devices their power",
+      "Nursing staff no longer use connected devices",
+      "Network access eliminates routine equipment testing"
+    ],
+    "whyNot": [
+      "",
+      "Network connectivity does not necessarily supply device power.",
+      "Staff continue using devices in care.",
+      "Networks do not eliminate equipment tests or maintenance."
+    ],
+    "explanation": "Connected devices must work safely with hospital systems.",
+    "course": "biomed_tech",
+    "unit": 3
+  },
+  "Under OSHA’s bloodborne pathogens standard, which vaccine is offered at no cost to eligible occupationally exposed employees?": {
+    "choices": [
+      "Hepatitis B",
+      "HIV",
+      "Hepatitis C",
+      "All three"
+    ],
+    "whyNot": [
+      "",
+      "There is no approved HIV vaccine for this purpose.",
+      "There is no approved hepatitis C vaccine for this purpose.",
+      "The three conditions do not all have available vaccines; the standard specifies hepatitis B."
+    ],
+    "explanation": "Only hepatitis B has a vaccine of the three.",
+    "course": "bloodborne",
+    "unit": 1
+  },
+  "Which control is strongest?": {
+    "choices": [
+      "A needleless system",
+      "Double gloves",
+      "A sign warning staff about sharps",
+      "A face shield and protective gown"
+    ],
+    "whyNot": [
+      "",
+      "Gloves protect the worker but retain the hazard.",
+      "A warning does not remove the needle.",
+      "PPE adds a barrier but leaves the needle hazard."
+    ],
+    "explanation": "Removing the hazard beats blocking it.",
+    "course": "bloodborne",
+    "unit": 2
+  },
+  "After a needlestick, why should a worker report it at once?": {
+    "choices": [
+      "Prompt access to evaluation and care",
+      "The tool must be sent back in a day",
+      "The supervisor must immediately assign blame",
+      "A documented report replaces medical evaluation"
+    ],
+    "whyNot": [
+      "",
+      "Equipment return is not the reason for urgent medical follow-up.",
+      "Reporting enables care, not blame.",
+      "A report alone is not medical evaluation or treatment."
+    ],
+    "explanation": "Early care can lower the chance of infection.",
+    "course": "bloodborne",
+    "unit": 3
+  },
+  "How does the licensing exam differ for ADN and BSN graduates?": {
+    "choices": [
+      "It does not. Both take the NCLEX-RN",
+      "BSN graduates skip it",
+      "ADN graduates take a shorter one",
+      "Each college writes its own"
+    ],
+    "whyNot": [
+      "",
+      "BSN graduation does not replace nursing licensure exams.",
+      "The NCLEX-RN is not a different shorter exam for ADN graduates.",
+      "An approved school is not the licensing examination provider."
+    ],
+    "explanation": "The license exam is the same.",
+    "course": "bsn",
+    "unit": 1
+  },
+  "Which is the strongest evidence that a treatment works?": {
+    "choices": [
+      "A review of many good trials",
+      "One patient's detailed story",
+      "A survey of a hundred nurses",
+      "An expert's strong opinion"
+    ],
+    "whyNot": [
+      "",
+      "One patient story cannot establish a reliable treatment effect across patients.",
+      "A survey of nurses describes their responses, not necessarily clinical treatment effects.",
+      "Expert opinion alone is weaker than a high-quality synthesis of controlled evidence."
+    ],
+    "explanation": "Many well-run studies together are hard to fool.",
+    "course": "bsn",
+    "unit": 2
+  },
+  "Which action works \"upstream\"?": {
+    "choices": [
+      "Fixing moldy housing",
+      "Giving an inhaler",
+      "Calling an ambulance",
+      "Writing a bill"
+    ],
+    "whyNot": [
+      "",
+      "An inhaler treats symptoms rather than removing the mold exposure.",
+      "Emergency transport responds after danger has developed.",
+      "Billing documents costs, not the environmental source of illness."
+    ],
+    "explanation": "It prevents the illness before it starts.",
+    "course": "bsn",
+    "unit": 3
+  },
+  "Web-based email is an example of what?": {
+    "choices": [
+      "Software as a service",
+      "Infrastructure as a service",
+      "A local server",
+      "A hard drive"
+    ],
+    "whyNot": [
+      "",
+      "Infrastructure service supplies computing resources rather than a finished email application.",
+      "A local server is a computing device or host, not the service model being described.",
+      "A hard drive stores data but is not an online application."
+    ],
+    "explanation": "You use finished software through a browser.",
+    "course": "cloud_foundations",
+    "unit": 1
+  },
+  "When do you know that a backup works?": {
+    "choices": [
+      "After you restore it in a test",
+      "As soon as the copy finishes",
+      "When the file has today's date",
+      "When the provider says it ran"
+    ],
+    "whyNot": [
+      "",
+      "A completed copy does not establish that the data can be restored.",
+      "A date indicates recency, not integrity or recoverability.",
+      "A provider's success message does not replace a restore test."
+    ],
+    "explanation": "An untested backup may be empty or broken.",
+    "course": "cloud_foundations",
+    "unit": 2
+  },
+  "What should a worker do when asked which pill to take?": {
+    "choices": [
+      "Refer to a nurse or pharmacist",
+      "Offer a neighbor’s pill",
+      "Select the apparently safer pill online",
+      "Suggest taking both until the next appointment"
+    ],
+    "whyNot": [
+      "",
+      "A neighbor's experience is not medication guidance.",
+      "Selecting medicine is outside an introductory support role.",
+      "Combining medicines without authorization may be dangerous."
+    ],
+    "explanation": "Medicine advice is outside the role.",
+    "course": "community_health",
+    "unit": 1
+  },
+  "Which note is best?": {
+    "choices": [
+      "Missed two visits; bus route ended.",
+      "Does not seem to care about health",
+      "Hard to work with and missed recent visits.",
+      "Probably forgot because they lack motivation."
+    ],
+    "whyNot": [
+      "",
+      "It assigns an unsupported motivation.",
+      "It labels the person rather than describing the problem.",
+      "The note guesses rather than records the stated barrier."
+    ],
+    "explanation": "It states facts that point to a fix.",
+    "course": "community_health",
+    "unit": 2
+  },
+  "What does it mean to \"close the loop\" on a referral?": {
+    "choices": [
+      "Check that the person got the service",
+      "Hand over a second phone number",
+      "Remove the person from your list",
+      "Write down that you made the referral"
+    ],
+    "whyNot": [
+      "",
+      "Providing another contact does not confirm that the original need was met.",
+      "Removing a name without checking the outcome can hide an unmet need.",
+      "Recording the referral confirms the request, not receipt of care."
+    ],
+    "explanation": "Follow-up shows if the help arrived.",
+    "course": "community_health",
+    "unit": 3
+  },
+  "Ransomware locks a clinic's files. Which goal is hit most directly?": {
+    "choices": [
+      "Availability",
+      "Confidentiality",
+      "Color",
+      "Speed"
+    ],
+    "whyNot": [
+      "",
+      "Confidentiality concerns unauthorized disclosure. Encryption by an attacker directly prevents access here.",
+      "Color is unrelated to the security property lost.",
+      "The primary problem is inability to access files, not merely slower processing."
+    ],
+    "explanation": "The files are there, but no one can use them.",
+    "course": "cybersecurity",
+    "unit": 1
+  },
+  "An email says your bank account will close in one hour. What is safest?": {
+    "choices": [
+      "Call the number on your bank card",
+      "Use the link, but type slowly and check",
+      "Reply and ask if the message is real",
+      "Call the phone number in the email"
+    ],
+    "whyNot": [
+      "",
+      "A convincing link can lead to a fraudulent website even if entered carefully.",
+      "Replying uses the possibly fraudulent sender, not an independently trusted channel.",
+      "The phone number in a suspicious message may be part of the scam."
+    ],
+    "explanation": "Use a contact you already trust.",
+    "course": "cybersecurity",
+    "unit": 2
+  },
+  "You clicked a bad link at work. What should you do?": {
+    "choices": [
+      "Report it right away",
+      "Hide it",
+      "Wait to see what happens",
+      "Delete your email account"
+    ],
+    "whyNot": [
+      "",
+      "Hiding the event delays the organization's response.",
+      "Waiting leaves potential exposure unaddressed.",
+      "Deleting an account does not substitute for reporting and may destroy useful incident evidence."
+    ],
+    "explanation": "Early reports limit the damage.",
+    "course": "cybersecurity",
+    "unit": 3
+  },
+  "A column mixes pounds and kilograms. What should you do before averaging?": {
+    "choices": [
+      "Change all values to one unit",
+      "Average them just as they are",
+      "Delete the rows in kilograms",
+      "Sort them from low to high"
+    ],
+    "whyNot": [
+      "",
+      "Raw numbers in different units are not directly comparable.",
+      "Discarding valid kilogram records can bias the result.",
+      "Sorting does not resolve incompatible measurement units."
+    ],
+    "explanation": "Mixed units make the average meaningless.",
+    "course": "data_analytics",
+    "unit": 1
+  },
+  "Which number best describes a typical worker in that shop?": {
+    "choices": [
+      "$30,000, the median",
+      "Mean: $125,000",
+      "Maximum: $600,000",
+      "Range: $570,000"
+    ],
+    "whyNot": [
+      "",
+      "The owner's high income pulls the mean upward.",
+      "The maximum describes the owner rather than a typical worker.",
+      "The range measures spread, not the typical salary."
+    ],
+    "explanation": "One very high value pulls the mean up.",
+    "course": "data_analytics",
+    "unit": 2
+  },
+  "Ice cream sales and drownings rise together. What is the best reason?": {
+    "choices": [
+      "Hot weather raises both",
+      "Ice cream causes drowning",
+      "Drowning sells ice cream",
+      "Nothing ever links them"
+    ],
+    "whyNot": [
+      "",
+      "Correlation does not establish that ice cream causes drowning.",
+      "The observations do not establish that drowning drives ice cream sales.",
+      "A shared factor, such as hot weather, can link the patterns."
+    ],
+    "explanation": "A third factor can drive both.",
+    "course": "data_analytics",
+    "unit": 3
+  },
+  "Why keep customers and orders in separate tables?": {
+    "choices": [
+      "So each fact is stored once",
+      "So the tables take more space",
+      "So customers stay hidden",
+      "So orders can be deleted"
+    ],
+    "whyNot": [
+      "",
+      "Avoiding repeated customer records can reduce redundancy; extra storage is not the design goal.",
+      "Separate tables do not automatically make data confidential.",
+      "Deletion permission and behavior are separate from relational design."
+    ],
+    "explanation": "One copy means one place to fix.",
+    "course": "database",
+    "unit": 1
+  },
+  "Which join lists every customer, even those with no orders?": {
+    "choices": [
+      "LEFT JOIN from customers",
+      "INNER JOIN on customer number",
+      "ORDER BY customer name",
+      "COUNT of all orders"
+    ],
+    "whyNot": [
+      "",
+      "An inner join omits customers without matching orders.",
+      "ORDER BY sorts records already selected; it does not retain unmatched customers.",
+      "COUNT summarizes records rather than listing every customer."
+    ],
+    "explanation": "A left join keeps all rows from the first table.",
+    "course": "database",
+    "unit": 2
+  },
+  "What happens if you run DELETE FROM orders with no WHERE?": {
+    "choices": [
+      "Every row in orders is deleted",
+      "Nothing happens until you save",
+      "Only the newest row is deleted",
+      "The table asks which row you mean"
+    ],
+    "whyNot": [
+      "",
+      "Execution can change the rows immediately or within a transaction; it does not wait for a generic save button.",
+      "Without a WHERE condition, the query does not target only the newest row.",
+      "SQL does not automatically ask the user which row to delete."
+    ],
+    "explanation": "With no condition, it applies to all rows.",
+    "course": "database",
+    "unit": 3
+  },
+  "How are adult teeth named in most U.S. charts?": {
+    "choices": [
+      "By numbers 1 to 32",
+      "By letters A to Z",
+      "By size, large to small",
+      "By the order they came in"
+    ],
+    "whyNot": [
+      "",
+      "The U.S. universal primary-tooth chart uses letters A–T, not A–Z for adult teeth.",
+      "Size is not the numbering method.",
+      "Eruption order is not how permanent teeth are numbered in the universal system."
+    ],
+    "explanation": "The numbering system makes notes exact.",
+    "course": "dental_assistant",
+    "unit": 1
+  },
+  "A tray has no record that its sterilizer cycle passed. What should happen?": {
+    "choices": [
+      "Hold the tray pending verification",
+      "Use it on the next patient",
+      "Wipe the instruments and use them as scheduled",
+      "Return it to storage without resolving the missing record"
+    ],
+    "whyNot": [
+      "",
+      "Appearance does not establish safe processing.",
+      "Wiping does not validate processing.",
+      "Storage leaves the unresolved processing discrepancy."
+    ],
+    "explanation": "No proof of sterility means it is not used.",
+    "course": "dental_assistant",
+    "unit": 2
+  },
+  "Who decides what a dental assistant may legally do?": {
+    "choices": [
+      "The state dental board",
+      "The dental supply company",
+      "The school that trained you",
+      "The patient in the chair"
+    ],
+    "whyNot": [
+      "",
+      "Suppliers sell materials; they do not set legal scope of practice.",
+      "Training can prepare learners, but a school cannot expand legal duties beyond state rules.",
+      "Patient preference cannot authorize work outside legally permitted duties."
+    ],
+    "explanation": "State rules set the duties.",
+    "course": "dental_assistant",
+    "unit": 3
+  },
+  "What does the QRS part of the pattern show?": {
+    "choices": [
+      "Ventricular activation",
+      "Airflow through the lower airways",
+      "Identification of the person being tested",
+      "The machine turning on"
+    ],
+    "whyNot": [
+      "",
+      "An ECG records electrical activity, not breathing.",
+      "The trace pattern is not a person's identifying information.",
+      "QRS is a cardiac complex, not a power indicator."
+    ],
+    "explanation": "QRS marks the signal through the ventricles.",
+    "course": "ekg",
+    "unit": 1
+  },
+  "The line is fuzzy all along. What should be checked first?": {
+    "choices": [
+      "Movement and electrode contact",
+      "Medical diagnosis",
+      "The color and size of the recording paper",
+      "The bill and insurance details for the test"
+    ],
+    "whyNot": [
+      "",
+      "The observed noise has plausible recording-artifact causes; diagnosis requires a clinician.",
+      "Paper color is not a likely explanation for the recording artifact.",
+      "Billing details do not explain the tracing quality."
+    ],
+    "explanation": "Shivering and poor contact are common causes.",
+    "course": "ekg",
+    "unit": 2
+  },
+  "During a test, a patient says, \"My chest hurts.\" What comes first?": {
+    "choices": [
+      "Get help right away",
+      "Finish the tracing",
+      "Change the paper",
+      "Ask them to hold still"
+    ],
+    "whyNot": [
+      "",
+      "Completing a tracing must not delay urgent clinical assistance for chest pain.",
+      "Replacing paper does not address the patient's symptoms.",
+      "Requesting stillness focuses on test quality instead of immediate patient safety."
+    ],
+    "explanation": "The patient comes before the test.",
+    "course": "ekg",
+    "unit": 3
+  },
+  "Who has the most advanced training of these?": {
+    "choices": [
+      "A paramedic",
+      "An EMT",
+      "A first responder",
+      "A dispatcher"
+    ],
+    "whyNot": [
+      "",
+      "EMTs train for an essential but generally less advanced scope than paramedics.",
+      "First responders generally provide initial emergency assistance.",
+      "Dispatchers coordinate aid remotely; this is not the advanced paramedic clinical role."
+    ],
+    "explanation": "Paramedics train the longest and may do the most.",
+    "course": "ems",
+    "unit": 1
+  },
+  "What should a crew check before reaching the patient?": {
+    "choices": [
+      "Scene safety",
+      "The patient's current occupation",
+      "The long-range weather forecast",
+      "The bill"
+    ],
+    "whyNot": [
+      "",
+      "Occupation is not the first concern when entering a scene.",
+      "Future weather does not establish current hazards.",
+      "Billing cannot take priority over scene safety."
+    ],
+    "explanation": "A hurt rescuer cannot help.",
+    "course": "ems",
+    "unit": 2
+  },
+  "Why do crews talk about hard calls afterward?": {
+    "choices": [
+      "Support recovery and well-being",
+      "To decide who made a mistake",
+      "Teach the public by posting the patient's story",
+      "Replace the required medical documentation afterward"
+    ],
+    "whyNot": [
+      "",
+      "Blame is not supportive peer discussion.",
+      "Public sharing can compromise privacy.",
+      "Peer support does not replace care documentation."
+    ],
+    "explanation": "Support protects the people who do this work.",
+    "course": "ems",
+    "unit": 3
+  },
+  "Why check insurance at every visit?": {
+    "choices": [
+      "Coverage can change, and errors cause denials",
+      "Insurance cards expire after each visit",
+      "Patients like to be asked about it",
+      "It is the law to copy the card each time"
+    ],
+    "whyNot": [
+      "",
+      "An insurance card does not automatically expire each time.",
+      "Patient expectations do not establish current eligibility.",
+      "There is no universal card-copying requirement established here."
+    ],
+    "explanation": "Old details lead to unpaid claims.",
+    "course": "health_admin",
+    "unit": 1
+  },
+  "Of 50 booked visits, 10 did not show. What is the no-show rate?": {
+    "choices": [
+      "20%",
+      "10%",
+      "40%",
+      "80%"
+    ],
+    "whyNot": [
+      "",
+      "Ten percent would represent five of the 50 booked visits.",
+      "Forty percent would represent 20 missed visits.",
+      "Eighty percent corresponds to 40 attended visits, not the missed visits."
+    ],
+    "explanation": "10 ÷ 50 = 0.20.",
+    "course": "health_admin",
+    "unit": 2
+  },
+  "A coworker asks to use your login \"just once.\" What should you do?": {
+    "choices": [
+      "Say no and help them reach support",
+      "Log in for them and watch them work",
+      "Share it, then change it tomorrow",
+      "Let them use it if they are a friend"
+    ],
+    "whyNot": [
+      "",
+      "Actions under your account would still be recorded as yours.",
+      "Changing the password later does not undo unauthorized access now.",
+      "Friendship does not replace individual authorization and auditability."
+    ],
+    "explanation": "Each login shows who did what.",
+    "course": "health_admin",
+    "unit": 3
+  },
+  "Which one must follow HIPAA?": {
+    "choices": [
+      "A hospital",
+      "A neighbor",
+      "A newspaper",
+      "A hair salon"
+    ],
+    "whyNot": [
+      "",
+      "A private neighbor is not a covered entity simply because they know personal information.",
+      "A newspaper is not ordinarily a HIPAA-covered entity in its publishing role.",
+      "A hair salon is not ordinarily a HIPAA-covered healthcare entity."
+    ],
+    "explanation": "It applies to covered entities and their business associates.",
+    "course": "hipaa",
+    "unit": 1
+  },
+  "A clerk needs a visit date to bill. How much should the clerk open?": {
+    "choices": [
+      "Only what the task needs",
+      "The full chart",
+      "The whole family's charts",
+      "Everything, to be safe"
+    ],
+    "whyNot": [
+      "",
+      "The entire chart exceeds the information needed for this specific billing task.",
+      "Other family members' records are unrelated to this visit-date request.",
+      "Opening everything creates avoidable exposure rather than protecting privacy."
+    ],
+    "explanation": "This is the minimum necessary idea.",
+    "course": "hipaa",
+    "unit": 2
+  },
+  "You emailed a record to the wrong person. What should you do first?": {
+    "choices": [
+      "Notify the privacy officer",
+      "Delete the sent copy and hope it is resolved",
+      "Ask the person to keep it",
+      "Post an apology about the mistake to social media"
+    ],
+    "whyNot": [
+      "",
+      "Deletion alone cannot address the disclosure.",
+      "An informal request does not replace the reporting process.",
+      "Public disclosure could expose additional information."
+    ],
+    "explanation": "Quick reports limit harm and meet the rules.",
+    "course": "hipaa",
+    "unit": 3
+  },
+  "What tells an aide which tasks to do?": {
+    "choices": [
+      "The written care plan",
+      "A neighbor's advice",
+      "What the last aide did",
+      "The aide's own judgment"
+    ],
+    "whyNot": [
+      "",
+      "A neighbor cannot authorize a new care task.",
+      "An earlier aide's actions may not match the current care plan.",
+      "Aides must work within their assigned duties rather than independently changing care."
+    ],
+    "explanation": "The plan is set by the nurse and agency.",
+    "course": "home_health",
+    "unit": 1
+  },
+  "In a fictional non-emergency, a client needs noticeably more assistance today. What should the aide do?": {
+    "choices": [
+      "Call the supervising nurse now",
+      "Wait and see if it passes by Friday",
+      "Give an extra dose of pain medicine",
+      "Help the client walk until it gets better"
+    ],
+    "whyNot": [
+      "",
+      "Delaying notification could miss a significant change in condition.",
+      "The aide cannot independently increase a medication dose.",
+      "Extra walking is not a substitute for reporting the change to the supervising nurse."
+    ],
+    "explanation": "A sudden change must be reported.",
+    "course": "home_health",
+    "unit": 2
+  },
+  "A client offers you $100 as a gift. What is best?": {
+    "choices": [
+      "Decline and follow agency policy",
+      "Split the gift",
+      "Keep it if no one else is able to see",
+      "Ask the person to send it after the shift ends"
+    ],
+    "whyNot": [
+      "",
+      "Sharing the gift doesn't resolve the boundary.",
+      "Privacy of an exchange does not make it appropriate.",
+      "Changing the timing does not resolve the conflict."
+    ],
+    "explanation": "Gifts can harm the client and your job.",
+    "course": "home_health",
+    "unit": 3
+  },
+  "Which one uses no ionizing radiation?": {
+    "choices": [
+      "Ultrasound",
+      "X-ray",
+      "CT",
+      "All of them use it"
+    ],
+    "whyNot": [
+      "",
+      "X-rays use ionizing radiation.",
+      "CT uses X-ray measurements to construct images.",
+      "Ultrasound uses sound waves rather than ionizing radiation."
+    ],
+    "explanation": "Ultrasound uses sound waves.",
+    "course": "imaging",
+    "unit": 1
+  },
+  "Why are people checked for metal before an MRI?": {
+    "choices": [
+      "The magnet can pull or heat it",
+      "Metal makes the pictures too bright",
+      "Metal slows the magnet down",
+      "Metal raises the cost of the test"
+    ],
+    "whyNot": [
+      "",
+      "Image artifacts can occur, but safety screening addresses physical hazards first.",
+      "Metal exposure is dangerous even without a change in magnet speed.",
+      "The cost of a test does not determine metal-related safety hazards."
+    ],
+    "explanation": "Metal objects can become dangerous near the magnet.",
+    "course": "imaging",
+    "unit": 2
+  },
+  "Who reads the pictures and writes the medical report?": {
+    "choices": [
+      "A radiologist",
+      "The technologist",
+      "The front desk",
+      "The patient"
+    ],
+    "whyNot": [
+      "",
+      "Technologists generally acquire images; physician radiologists ordinarily interpret and report them.",
+      "Front-desk staff handle administrative tasks.",
+      "Patients describe symptoms and consent to care; they do not issue the clinical image report."
+    ],
+    "explanation": "A radiologist is a physician.",
+    "course": "imaging",
+    "unit": 3
+  },
+  "A sensor shows a bearing getting hotter each week. What is that called?": {
+    "choices": [
+      "A predictive-maintenance signal",
+      "Normal heating",
+      "Proof that the maintenance job is already complete",
+      "Proof the temperature sensor is still too new"
+    ],
+    "whyNot": [
+      "",
+      "An increasing temperature can justify qualified evaluation.",
+      "A rising trend is not evidence of completed repair.",
+      "A trend alone does not prove a faulty or new sensor."
+    ],
+    "explanation": "Rising heat can warn of a coming failure.",
+    "course": "industrial",
+    "unit": 1
+  },
+  "A machine stopped and its start button does not work. Is that proof every hazard is gone?": {
+    "choices": [
+      "No; authorized workers verify isolation.",
+      "Yes, the start button is enough.",
+      "Yes, stationary equipment is always safe to enter",
+      "Yes, normal controls isolate all sources of energy"
+    ],
+    "whyNot": [
+      "",
+      "A normal control cannot establish all stored energy is safe.",
+      "Movement stopping does not guarantee isolation.",
+      "Control-circuit devices do not physically isolate hazardous energy."
+    ],
+    "explanation": "Stopped controls alone are not evidence that all hazardous energy is isolated.",
+    "course": "industrial",
+    "unit": 2
+  },
+  "Downtime: jams 50 hours, sensors 30, belts 5, other 5. Where do you start?": {
+    "choices": [
+      "Jams",
+      "Belts",
+      "Other",
+      "All at once"
+    ],
+    "whyNot": [
+      "",
+      "Belts account for only five lost hours in the example.",
+      "Other causes account for five lost hours, not the largest share.",
+      "The Pareto approach prioritizes the greatest contributor first."
+    ],
+    "explanation": "Jams cause the most lost time.",
+    "course": "industrial",
+    "unit": 3
+  },
+  "Why change one thing at a time?": {
+    "choices": [
+      "So you know what fixed it",
+      "So the ticket stays open",
+      "So the user sees you work",
+      "So you can bill for more time"
+    ],
+    "whyNot": [
+      "",
+      "The goal is reliable diagnosis, not a longer unresolved ticket.",
+      "Showing effort is not the reason to isolate variables.",
+      "Changing one variable is an evidence-building method, not a billing tactic."
+    ],
+    "explanation": "If two changes are made, you cannot tell which worked.",
+    "course": "it_support",
+    "unit": 1
+  },
+  "Which ticket note is best?": {
+    "choices": [
+      "Error 0x80070005 when saving to drive H since 9 a.m.",
+      "Computer acting up again and the user is very mad",
+      "Drive H does not work right, needs to be looked at",
+      "Tried some things, still broken, please call the user"
+    ],
+    "whyNot": [
+      "",
+      "This describes frustration but lacks a specific reproducible error.",
+      "This names the drive but omits the actual error and timing.",
+      "This omits the attempted actions and the exact failure."
+    ],
+    "explanation": "It gives the exact error, place and time.",
+    "course": "it_support",
+    "unit": 2
+  },
+  "A caller wants a password reset. What comes first?": {
+    "choices": [
+      "Confirm who they are",
+      "Reset it fast",
+      "Ask for the old one",
+      "Email it to everyone"
+    ],
+    "whyNot": [
+      "",
+      "Speed must not bypass identity verification.",
+      "Staff should not ask users to reveal their existing passwords.",
+      "Broadcasting a password exposes the account rather than securing it."
+    ],
+    "explanation": "Attackers often pretend to be users.",
+    "course": "it_support",
+    "unit": 3
+  },
+  "In which phase do most lab errors happen?": {
+    "choices": [
+      "Before the test is run",
+      "During the test itself",
+      "While results are printed",
+      "After the report is sent"
+    ],
+    "whyNot": [
+      "",
+      "Analytical errors occur, but the preanalytical collection and handling stage is a major source of errors.",
+      "Printing is a postanalytical task, not the most frequent stage described.",
+      "Report delivery is postanalytical, after the specimen handling and collection steps."
+    ],
+    "explanation": "Labeling and handling errors are most common.",
+    "course": "lab_tech",
+    "unit": 1
+  },
+  "A fictional control has an acceptable range of 95–105 and reads 130. What happens to patient results?": {
+    "choices": [
+      "They are held until it is fixed",
+      "They are sent with a short note",
+      "They are lowered by 30 points",
+      "They are rounded and sent"
+    ],
+    "whyNot": [
+      "",
+      "A disclaimer does not validate patient results from an unacceptable control run.",
+      "Arbitrarily subtracting a value does not correct the cause of a failed quality control.",
+      "Rounding cannot establish measurement reliability."
+    ],
+    "explanation": "A failed control means results cannot be trusted.",
+    "course": "lab_tech",
+    "unit": 2
+  },
+  "Which worker usually needs a bachelor's degree?": {
+    "choices": [
+      "Medical laboratory scientist",
+      "Medical laboratory technician",
+      "Specimen collection assistant",
+      "Laboratory supply courier"
+    ],
+    "whyNot": [
+      "",
+      "Technician roles commonly have associate-level or equivalent qualification pathways.",
+      "Collection assistants focus on specimen acquisition, not bachelor's-level scientist duties.",
+      "A transport role does not have the scientist's educational requirements."
+    ],
+    "explanation": "The scientist role asks for more schooling.",
+    "course": "lab_tech",
+    "unit": 3
+  },
+  "Which place gives nursing care at all hours?": {
+    "choices": [
+      "A nursing home",
+      "An adult day center",
+      "An apartment",
+      "A senior club"
+    ],
+    "whyNot": [
+      "",
+      "Adult day centers provide daytime services, not continuous nursing care.",
+      "An ordinary apartment does not itself provide round-the-clock nursing staff.",
+      "A senior club provides social programming rather than continuous nursing care."
+    ],
+    "explanation": "Nursing homes have staff day and night.",
+    "course": "long_term_care",
+    "unit": 1
+  },
+  "A resident wants to sleep until ten. What is best?": {
+    "choices": [
+      "Honor the choice and adjust the plan",
+      "Wake the resident at six with the others",
+      "Skip breakfast to teach a routine",
+      "Ask the family to decide each morning"
+    ],
+    "whyNot": [
+      "",
+      "A fixed facility routine does not automatically override the resident's preferences.",
+      "Withholding food to force behavior is inappropriate.",
+      "Family input may help, but the resident's own choice should be respected within the care plan."
+    ],
+    "explanation": "Residents have a right to choose their schedule.",
+    "course": "long_term_care",
+    "unit": 2
+  },
+  "Who can a resident call, outside the home, for help with a complaint?": {
+    "choices": [
+      "The ombudsman",
+      "The cook",
+      "The supply company",
+      "No one"
+    ],
+    "whyNot": [
+      "",
+      "The cook is an employee of the facility, not an external resident advocate.",
+      "A vendor provides supplies, not independent rights advocacy.",
+      "Long-term care residents do have an external advocacy resource."
+    ],
+    "explanation": "The ombudsman is an advocate for residents.",
+    "course": "long_term_care",
+    "unit": 3
+  },
+  "Who sets what an LPN may do in your state?": {
+    "choices": [
+      "The state board of nursing",
+      "The patient's own family",
+      "The nearest nursing school",
+      "The oldest nurse on duty"
+    ],
+    "whyNot": [
+      "",
+      "Family preferences cannot change the legal scope of nursing practice.",
+      "Schools teach nursing but do not determine legal authorization.",
+      "Seniority does not establish state nursing rules."
+    ],
+    "explanation": "The board writes the scope of practice.",
+    "course": "lpn",
+    "unit": 1
+  },
+  "Which charting is strongest?": {
+    "choices": [
+      "Patient: “My side hurts,” 2:10 p.m.",
+      "Seems to be in some pain today",
+      "Probably slept on the painful side last night",
+      "The patient's side is fine and they seem tired"
+    ],
+    "whyNot": [
+      "",
+      "It is vague and omits exact words and time.",
+      "It speculates about the cause.",
+      "It states an unsupported conclusion and omits the complaint."
+    ],
+    "explanation": "It gives the patient's words and the time.",
+    "course": "lpn",
+    "unit": 2
+  },
+  "Which exam do practical nurse graduates take?": {
+    "choices": [
+      "NCLEX-PN",
+      "NCLEX-RN",
+      "CPC",
+      "SAT"
+    ],
+    "whyNot": [
+      "",
+      "NCLEX-RN is the registered nurse exam, not the practical nurse exam.",
+      "CPC is a medical coding credential.",
+      "SAT is an academic admissions assessment."
+    ],
+    "explanation": "PN stands for practical nurse.",
+    "course": "lpn",
+    "unit": 3
+  },
+  "A patient asks, \"Is this lump cancer?\" What should the assistant say?": {
+    "choices": [
+      "I'll let the provider know.",
+      "It is probably fine.",
+      "It looks like one I saw on a previous patient.",
+      "You can look up the symptoms yourself after the visit."
+    ],
+    "whyNot": [
+      "",
+      "Reassurance without evaluation exceeds the assistant's role.",
+      "Comparing appearance to another case is not a diagnosis.",
+      "Sending the person away does not convey their concern to the provider."
+    ],
+    "explanation": "Only the provider can diagnose.",
+    "course": "medical_assistant",
+    "unit": 1
+  },
+  "What is the safest way to check who someone is?": {
+    "choices": [
+      "Ask for full name and date of birth.",
+      "Ask if the patient is the name on the chart.",
+      "Check the room number twice",
+      "Call out the chart name and accept a yes or no."
+    ],
+    "whyNot": [
+      "",
+      "A prompted yes does not establish two identifiers.",
+      "A room is not a person-specific identifier.",
+      "A response to one prompted name is not sufficient."
+    ],
+    "explanation": "Open questions and two facts catch mix-ups.",
+    "course": "medical_assistant",
+    "unit": 2
+  },
+  "What should you ask a school before you pay?": {
+    "choices": [
+      "Which exams graduates qualify for?",
+      "How many students attend each training session?",
+      "How soon the next class will begin",
+      "What additional classes does the school offer?"
+    ],
+    "whyNot": [
+      "",
+      "Class size does not establish credential eligibility.",
+      "A start date cannot establish exam eligibility.",
+      "Other course offerings do not establish the targeted pathway."
+    ],
+    "explanation": "Not every program qualifies you for every exam.",
+    "course": "medical_assistant",
+    "unit": 3
+  },
+  "Which wording puts the person first?": {
+    "choices": [
+      "A person with schizophrenia",
+      "A schizophrenic who needs professional support.",
+      "A mentally ill schizophrenic receiving services.",
+      "A victim of schizophrenia"
+    ],
+    "whyNot": [
+      "",
+      "It labels the person by the diagnosis.",
+      "It puts diagnostic labels before the person.",
+      "It assigns victimhood rather than describing a person living with a condition."
+    ],
+    "explanation": "The person comes before the condition.",
+    "course": "mental_health",
+    "unit": 1
+  },
+  "Which reply shows active listening?": {
+    "choices": [
+      "Nights sound especially hard.",
+      "I know just how you feel right now.",
+      "Think happier thoughts.",
+      "You should get more sleep at night."
+    ],
+    "whyNot": [
+      "",
+      "It assumes another person's experience.",
+      "It directs away from the disclosed concern.",
+      "It gives an unsolicited solution rather than reflecting the statement."
+    ],
+    "explanation": "It reflects what the person said.",
+    "course": "mental_health",
+    "unit": 2
+  },
+  "When should you explain that some things must be reported?": {
+    "choices": [
+      "At the start",
+      "Never",
+      "After they tell you",
+      "Only if asked"
+    ],
+    "whyNot": [
+      "",
+      "Keeping limits secret prevents informed disclosure.",
+      "Explaining limits only afterward denies the person a chance to decide what to disclose.",
+      "Confidentiality limits should be explained proactively, not only when asked."
+    ],
+    "explanation": "People deserve to know the limits before they share.",
+    "course": "mental_health",
+    "unit": 3
+  },
+  "A site opens by its number but not its name. What should you suspect?": {
+    "choices": [
+      "DNS",
+      "The screen",
+      "The keyboard",
+      "The power supply"
+    ],
+    "whyNot": [
+      "",
+      "A display fault would not selectively prevent a name from resolving to an address.",
+      "Keyboard failure does not explain why a numeric address still works.",
+      "The power supply does not translate domain names into network addresses."
+    ],
+    "explanation": "DNS turns names into addresses.",
+    "course": "networking",
+    "unit": 1
+  },
+  "A laptop shows 169.254.10.3. What does that suggest?": {
+    "choices": [
+      "Automatic link-local addressing",
+      "A remote site outage",
+      "A fully working connection at its normal speed",
+      "A permanent address assigned by the network server"
+    ],
+    "whyNot": [
+      "",
+      "The local address alone cannot establish an external outage.",
+      "Link-local addressing does not demonstrate internet connectivity.",
+      "An IPv4 link-local address is not proof of a permanent network assignment."
+    ],
+    "explanation": "That range is self-assigned when no server answers.",
+    "course": "networking",
+    "unit": 2
+  },
+  "Why put guests on a separate network?": {
+    "choices": [
+      "To keep them away from private devices",
+      "To give guests a faster signal",
+      "To save power on the router",
+      "To hide the network's name"
+    ],
+    "whyNot": [
+      "",
+      "Guest segmentation primarily restricts reachability, not speed.",
+      "Separating access does not primarily save electricity.",
+      "Network names are not necessarily hidden by segmentation."
+    ],
+    "explanation": "It limits what a visitor's device can reach.",
+    "course": "networking",
+    "unit": 3
+  },
+  "In occupational therapy, which of these is an occupation?": {
+    "choices": [
+      "Cooking supper",
+      "Only a paid job",
+      "Only exercise",
+      "A diagnosis"
+    ],
+    "whyNot": [
+      "",
+      "Occupational therapy includes meaningful paid and unpaid daily activities.",
+      "Exercise may be an activity, but occupation includes much more than exercise.",
+      "A diagnosis identifies a condition, not the meaningful daily activity being practiced."
+    ],
+    "explanation": "It means any daily activity that matters.",
+    "course": "ot",
+    "unit": 1
+  },
+  "Which goal can be measured?": {
+    "choices": [
+      "Button a shirt alone in five minutes",
+      "Get much better at getting dressed",
+      "Feel good about his hands again",
+      "Try hard at buttons every day"
+    ],
+    "whyNot": [
+      "",
+      "It does not specify an observable performance target.",
+      "It describes a feeling rather than a measured task.",
+      "Effort alone is not a defined performance outcome."
+    ],
+    "explanation": "It names the task, the help and the time.",
+    "course": "ot",
+    "unit": 2
+  },
+  "What degree do new occupational therapists need?": {
+    "choices": [
+      "A graduate degree",
+      "A high school diploma",
+      "No degree",
+      "A six-week course"
+    ],
+    "whyNot": [
+      "",
+      "High school completion is not sufficient for entry-level occupational therapist qualification.",
+      "Occupational therapists require professional graduate-level preparation.",
+      "Short courses cannot replace required professional education."
+    ],
+    "explanation": "Therapists train at the master's or doctoral level.",
+    "course": "ot",
+    "unit": 3
+  },
+  "A nurse asks you to do a task you never learned. What should you do?": {
+    "choices": [
+      "Say you are not trained in it",
+      "Try it and report how it went",
+      "Ask the patient how it is done",
+      "Wait and hope someone else does it"
+    ],
+    "whyNot": [
+      "",
+      "Attempting an unfamiliar task can endanger a patient.",
+      "Patient instruction does not provide the worker with authorized competency training.",
+      "Silence delays care; telling the nurse allows a qualified worker to take over."
+    ],
+    "explanation": "Speaking up keeps the patient safe.",
+    "course": "patient_care_tech",
+    "unit": 1
+  },
+  "Which one is an observation?": {
+    "choices": [
+      "The left heel is red and warm",
+      "The left heel is infected",
+      "The patient is not eating enough",
+      "The heel sore will heal soon"
+    ],
+    "whyNot": [
+      "",
+      "Infection is a clinical interpretation that cannot be established solely by the observation.",
+      "Enough food is an interpretation unless supported by specific measured intake.",
+      "A predicted healing outcome is not a current physical observation."
+    ],
+    "explanation": "It says only what can be seen and felt.",
+    "course": "patient_care_tech",
+    "unit": 2
+  },
+  "What makes a handoff safer?": {
+    "choices": [
+      "The receiver repeats the key points",
+      "The speaker talks faster to save time",
+      "The team skips what has not changed",
+      "The notes are left on the next desk"
+    ],
+    "whyNot": [
+      "",
+      "Faster speech can make critical details easier to miss.",
+      "Unchanged but safety-relevant information still matters at handoff.",
+      "Leaving notes without confirmed receipt does not establish shared understanding."
+    ],
+    "explanation": "Repeating back catches mistakes.",
+    "course": "patient_care_tech",
+    "unit": 3
+  },
+  "What makes consent \"informed\"?": {
+    "choices": [
+      "Understand risks, benefits and choices",
+      "Sign the form.",
+      "Have a close relative approve the provider's proposed plan",
+      "Hear a staff member read the title of the consent form"
+    ],
+    "whyNot": [
+      "",
+      "Signature alone does not establish understanding.",
+      "A relative's agreement does not establish the capable adult patient's informed choice.",
+      "Reading a form title does not communicate the treatment or choices."
+    ],
+    "explanation": "Understanding comes before the signature.",
+    "course": "patient_rights",
+    "unit": 1
+  },
+  "In routine care, when language assistance is needed, who should interpret medical information?": {
+    "choices": [
+      "A qualified medical interpreter",
+      "Her bilingual ten-year-old son",
+      "A visitor who speaks some of it",
+      "Any staff member who is free"
+    ],
+    "whyNot": [
+      "",
+      "A minor should not routinely carry the responsibility of medical interpretation.",
+      "A visitor's conversational fluency does not establish qualified interpretation.",
+      "Availability alone does not establish accurate, confidential medical interpretation."
+    ],
+    "explanation": "Trained interpreters protect accuracy and privacy.",
+    "course": "patient_rights",
+    "unit": 2
+  },
+  "What is an advance directive?": {
+    "choices": [
+      "Documented wishes for future care",
+      "A medication order",
+      "A list of people permitted to visit the hospital",
+      "An agreement to pay the surgical bill before treatment"
+    ],
+    "whyNot": [
+      "",
+      "An ordinary medication order is not an advance directive.",
+      "Visitor permissions do not record future health care wishes.",
+      "Billing agreements do not record preferences for future care."
+    ],
+    "explanation": "It guides care when a person cannot talk.",
+    "course": "patient_rights",
+    "unit": 3
+  },
+  "In the Swiss cheese idea, when does harm reach a patient?": {
+    "choices": [
+      "When gaps in several steps line up",
+      "When one careless person is at work",
+      "When a single step has a small gap",
+      "When there are too many safety steps"
+    ],
+    "whyNot": [
+      "",
+      "The model emphasizes multiple system defenses rather than assuming one person is the entire problem.",
+      "One gap may still be intercepted by another defense.",
+      "Multiple defenses help prevent harm when they are functional."
+    ],
+    "explanation": "Each layer catches what others miss.",
+    "course": "patient_safety",
+    "unit": 1
+  },
+  "Which situation clearly requires soap and water under routine CDC healthcare guidance?": {
+    "choices": [
+      "Hands are visibly soiled",
+      "Hands are visibly clean before routine care",
+      "A phone was used with no visible soil",
+      "Gloves are clean and ready to put on"
+    ],
+    "whyNot": [
+      "",
+      "CDC generally prefers alcohol-based hand sanitizer in routine care when hands are not visibly soiled.",
+      "Phone contact may warrant hand hygiene, but by itself does not establish visibly soiled hands.",
+      "Gloves do not replace hand hygiene; clean gloves alone do not require soap rather than sanitizer."
+    ],
+    "explanation": "Soap and water are recommended when hands are visibly soiled; follow infection-control policy.",
+    "course": "patient_safety",
+    "unit": 2
+  },
+  "Which fix is strongest?": {
+    "choices": [
+      "A label redesign that prevents mix-ups",
+      "A meeting to remind staff to slow down",
+      "A poster reminding workers to read labels carefully",
+      "A new rule requiring workers to check every label"
+    ],
+    "whyNot": [
+      "",
+      "Reminders depend on attention without changing the design.",
+      "A poster does not remove the confusing label.",
+      "A requirement alone is weaker than resolving the design hazard."
+    ],
+    "explanation": "Changing the system works better than asking people to try harder.",
+    "course": "patient_safety",
+    "unit": 3
+  },
+  "A customer asks if two medicines are safe together. What does the tech do?": {
+    "choices": [
+      "Get the pharmacist",
+      "Read the label aloud",
+      "Say it is usually fine",
+      "Look it up and tell them"
+    ],
+    "whyNot": [
+      "",
+      "Label reading does not establish interaction safety.",
+      "Reassurance without pharmacist review can miss a serious interaction.",
+      "Looking up information does not authorize a technician to provide independent clinical counseling."
+    ],
+    "explanation": "Counseling is the pharmacist's job.",
+    "course": "pharmacy_tech",
+    "unit": 1
+  },
+  "Why do labels print hydrOXYzine with big letters?": {
+    "choices": [
+      "Differentiate look-alike drug names",
+      "Indicate dose strength",
+      "Distinguish the medication that costs more to dispense",
+      "Identify the brand-name product instead of a generic"
+    ],
+    "whyNot": [
+      "",
+      "Tall-man letters do not encode dose strength.",
+      "The typography does not communicate price.",
+      "They distinguish confusing names, not brand status."
+    ],
+    "explanation": "Tall letters help prevent mix-ups.",
+    "course": "pharmacy_tech",
+    "unit": 2
+  },
+  "The count of a controlled drug is two tablets short. What should happen?": {
+    "choices": [
+      "Report it and follow the policy",
+      "Change the number to match",
+      "Wait for the next monthly count",
+      "Assume a customer was given extra"
+    ],
+    "whyNot": [
+      "",
+      "Changing a record conceals a discrepancy rather than resolving it.",
+      "Waiting delays investigation of a controlled-drug discrepancy.",
+      "Speculation cannot replace documented reporting and reconciliation."
+    ],
+    "explanation": "Shortages of controlled drugs must be looked into.",
+    "course": "pharmacy_tech",
+    "unit": 3
+  },
+  "When should a tube be labeled?": {
+    "choices": [
+      "At the patient's side after collection",
+      "Before meeting the patient to save time",
+      "At the end of the shift with the other samples",
+      "In the lab, by the person who tests it"
+    ],
+    "whyNot": [
+      "",
+      "Preparing labels in advance and applying them without verification risks mismatches.",
+      "Delayed labeling increases identification risk.",
+      "The collection site's identity record must accompany the specimen."
+    ],
+    "explanation": "This prevents mixing up patients.",
+    "course": "phlebotomy",
+    "unit": 1
+  },
+  "Why are tubes filled in a set order?": {
+    "choices": [
+      "To keep additives from mixing between tubes",
+      "To match the order on the supply shelf",
+      "To use the smallest tubes before large ones",
+      "To make the blood flow faster each time"
+    ],
+    "whyNot": [
+      "",
+      "Shelf arrangement does not establish the standardized collection sequence.",
+      "Tube size is not the reason for the order of draw.",
+      "The purpose is reducing additive carryover, not increasing flow speed."
+    ],
+    "explanation": "Carryover can change results.",
+    "course": "phlebotomy",
+    "unit": 2
+  },
+  "What question about a program matters most?": {
+    "choices": [
+      "How many supervised draws will I do?",
+      "How many students are in each class?",
+      "How long has the school been open?",
+      "How soon can I get my name badge?"
+    ],
+    "whyNot": [
+      "",
+      "Class size may affect instruction but does not measure supervised collection experience.",
+      "School age does not show how much practice the student receives.",
+      "A badge does not establish competence in specimen collection."
+    ],
+    "explanation": "Skill comes from supervised practice.",
+    "course": "phlebotomy",
+    "unit": 3
+  },
+  "The client adds two features but keeps the same date. What must likely change?": {
+    "choices": [
+      "The cost or the other work",
+      "The name of the project",
+      "The client's main contact",
+      "Nothing has to change"
+    ],
+    "whyNot": [
+      "",
+      "Changing a name does not address added work.",
+      "A contact change does not resolve a resource constraint.",
+      "Additional work under a fixed deadline needs a trade-off."
+    ],
+    "explanation": "Scope, time and cost are linked.",
+    "course": "project_management",
+    "unit": 1
+  },
+  "A task on the critical path is two days late. What happens?": {
+    "choices": [
+      "The finish date slips two days unless time is made up",
+      "Nothing changes, since other tasks have extra time",
+      "The project ends two days early to make up for it",
+      "The cost drops because less work was done"
+    ],
+    "whyNot": [
+      "",
+      "Float on unrelated tasks does not automatically offset a critical delay.",
+      "A late critical task cannot by itself shorten the project.",
+      "Delay does not establish a corresponding saving."
+    ],
+    "explanation": "The critical path sets the finish date.",
+    "course": "project_management",
+    "unit": 2
+  },
+  "Which shows that work is done?": {
+    "choices": [
+      "The form works on a phone and sends a receipt",
+      "The form looks nice and the team is proud of it",
+      "The form is almost there and needs a last look",
+      "The team worked on the form for three full weeks"
+    ],
+    "whyNot": [
+      "",
+      "Appearance and team pride do not establish whether the specified feature works.",
+      "Saying it is nearly finished acknowledges that acceptance is incomplete.",
+      "Time spent is an effort measure, not evidence of a working deliverable."
+    ],
+    "explanation": "It can be tested with a yes or no.",
+    "course": "project_management",
+    "unit": 3
+  },
+  "Who examines the patient and sets the plan?": {
+    "choices": [
+      "The physical therapist",
+      "The therapist assistant",
+      "The physical therapy aide",
+      "The patient's employer"
+    ],
+    "whyNot": [
+      "",
+      "Assistants provide treatment under the therapist's plan; they do not independently establish that plan.",
+      "Aides provide support tasks, not independent examination and care planning.",
+      "An employer may supply work context but does not prescribe the patient's clinical plan."
+    ],
+    "explanation": "Planning care is the therapist's role.",
+    "course": "pt",
+    "unit": 1
+  },
+  "Why measure the same way at each visit?": {
+    "choices": [
+      "Compare like with like",
+      "Save appointment time",
+      "Make the clinical form easier to read for billing staff",
+      "Ensure that the patient's score improves at every visit"
+    ],
+    "whyNot": [
+      "",
+      "Standardizing measurement is about comparability, not speed.",
+      "A neat form is not the intended purpose.",
+      "Consistent measurement does not guarantee improvement."
+    ],
+    "explanation": "Different methods can look like change.",
+    "course": "pt",
+    "unit": 2
+  },
+  "Which role needs a doctoral degree?": {
+    "choices": [
+      "Physical therapist",
+      "Physical therapist assistant",
+      "Aide",
+      "Receptionist"
+    ],
+    "whyNot": [
+      "",
+      "Physical therapist assistants typically enter through a different educational pathway.",
+      "Aides do not need the DPT degree to perform their support role.",
+      "Receptionists perform administrative work, not licensed physical therapy."
+    ],
+    "explanation": "The DPT is the entry degree for new therapists.",
+    "course": "pt",
+    "unit": 3
+  },
+  "Where does oxygen pass into the blood?": {
+    "choices": [
+      "The alveoli",
+      "The trachea",
+      "The nasal lining above the throat",
+      "The breathing muscle below the lungs"
+    ],
+    "whyNot": [
+      "",
+      "The trachea primarily conducts air.",
+      "The nose is not the location of alveolar gas exchange.",
+      "The diaphragm moves air but does not exchange oxygen with blood."
+    ],
+    "explanation": "The alveoli have very thin walls.",
+    "course": "respiratory",
+    "unit": 1
+  },
+  "A sensor reads low, but the patient looks well and has cold hands. What is wise?": {
+    "choices": [
+      "Report both and have the reading checked",
+      "Ignore it, since the patient looks well",
+      "Write down the number you expected to see",
+      "Turn the patient's oxygen up and wait"
+    ],
+    "whyNot": [
+      "",
+      "A patient who looks well may still have a clinically significant reading; it needs evaluation.",
+      "Recording an expected rather than observed number creates an inaccurate record.",
+      "A learner or unqualified worker should not independently change prescribed oxygen based on a questionable reading."
+    ],
+    "explanation": "Cold hands can cause false readings, and it still needs a check.",
+    "course": "respiratory",
+    "unit": 2
+  },
+  "Why can't a helper just turn up a patient's oxygen?": {
+    "choices": [
+      "Oxygen requires authorized direction.",
+      "It makes the room too cold",
+      "Oxygen treatment only works when a person is asleep.",
+      "Oxygen equipment is too physically difficult to move."
+    ],
+    "whyNot": [
+      "",
+      "Room temperature is not the safety reason for authorization.",
+      "Oxygen is not limited to use while asleep.",
+      "Equipment weight does not determine authority to change prescribed oxygen."
+    ],
+    "explanation": "Too much can harm some patients.",
+    "course": "respiratory",
+    "unit": 3
+  },
+  "What does a nurse do after carrying out a plan?": {
+    "choices": [
+      "Evaluate whether it worked",
+      "Go home",
+      "Erase the plan",
+      "Skip to the next patient for good"
+    ],
+    "whyNot": [
+      "",
+      "The care process requires checking the patient's response, not simply leaving.",
+      "The plan needs to be evaluated and revised where necessary, not erased.",
+      "Moving on without checking leaves the intervention's effect unknown."
+    ],
+    "explanation": "The cycle ends by checking and then begins again.",
+    "course": "rn",
+    "unit": 1
+  },
+  "In SBAR, \"Please come now\" belongs to which part?": {
+    "choices": [
+      "Recommendation",
+      "Background, part two",
+      "Situation, part one",
+      "Assessment, part three"
+    ],
+    "whyNot": [
+      "",
+      "Background provides relevant history, not the requested action.",
+      "Situation states the immediate problem.",
+      "Assessment communicates findings or clinical concerns; the quoted phrase requests action."
+    ],
+    "explanation": "It says what you want to happen.",
+    "course": "rn",
+    "unit": 2
+  },
+  "What do all RN paths have in common?": {
+    "choices": [
+      "The NCLEX-RN exam",
+      "A four-year degree",
+      "The same school",
+      "No clinical time"
+    ],
+    "whyNot": [
+      "",
+      "Associate and other qualifying RN education routes can exist without a four-year degree.",
+      "Different approved programs can lead to the same exam.",
+      "Qualifying initial nursing education includes clinical preparation."
+    ],
+    "explanation": "Every path leads to the same licensing exam.",
+    "course": "rn",
+    "unit": 3
+  },
+  "What should you get in writing before you enroll?": {
+    "choices": [
+      "How many of your credits will count",
+      "How many students finished last year",
+      "What the classroom will look like",
+      "Which books past students liked"
+    ],
+    "whyNot": [
+      "",
+      "Graduation outcomes are useful, but do not determine how much of your previous study will transfer.",
+      "Classroom appearance does not establish the credits required to finish.",
+      "Book preferences do not establish transfer credit or remaining tuition."
+    ],
+    "explanation": "Transfer credit changes cost and time.",
+    "course": "rn_bsn",
+    "unit": 1
+  },
+  "Staff used the new checklist 90% of the time. What kind of measure is that?": {
+    "choices": [
+      "Process",
+      "Outcome",
+      "Balancing",
+      "Opinion"
+    ],
+    "whyNot": [
+      "",
+      "An outcome measure would describe the effect on patients or another result, not checklist use.",
+      "A balancing measure checks unintended consequences of the change.",
+      "Checklist completion is an observed implementation measure, not an opinion."
+    ],
+    "explanation": "It tells if the steps were done.",
+    "course": "rn_bsn",
+    "unit": 2
+  },
+  "What must never go in your portfolio?": {
+    "choices": [
+      "Patient names or identifying details",
+      "A plan for a small project",
+      "Your own reflections",
+      "Your list of work skills"
+    ],
+    "whyNot": [
+      "",
+      "A project plan can be included if it contains no unauthorized patient identifiers.",
+      "Personal professional reflection is appropriate if privacy is preserved.",
+      "A list of professional skills need not identify patients."
+    ],
+    "explanation": "Patient privacy applies to schoolwork too.",
+    "course": "rn_bsn",
+    "unit": 3
+  },
+  "Why must tools be cleaned before they are sterilized?": {
+    "choices": [
+      "Soil shields microorganisms.",
+      "Reduce tray space",
+      "Steam can only sterilize a highly polished surface.",
+      "Residual soil makes the sterilizer operate faster."
+    ],
+    "whyNot": [
+      "",
+      "The issue is microbial protection, not workspace.",
+      "Sterilization is not limited to shiny surfaces.",
+      "Soil can impede processing, not validly speed it up."
+    ],
+    "explanation": "Sterilizers cannot reach through debris.",
+    "course": "sterile_processing",
+    "unit": 1
+  },
+  "A biological indicator is positive. What should a learner do?": {
+    "choices": [
+      "Hold suspect items and notify the supervisor.",
+      "Release only the trays that look clean and complete.",
+      "Wait until the next routine check before reporting.",
+      "Wash the trays in a sink"
+    ],
+    "whyNot": [
+      "",
+      "Clean appearance does not determine release eligibility.",
+      "A positive indicator needs prompt escalation.",
+      "An unapproved wash does not establish the required reprocessing or release."
+    ],
+    "explanation": "Qualified personnel determine recall and follow-up under the facility protocol.",
+    "course": "sterile_processing",
+    "unit": 2
+  },
+  "Before choosing a sterile processing credential, what should a learner check?": {
+    "choices": [
+      "Issuer rules and employer requirements",
+      "The training program's advertising and tuition only",
+      "The degree requirements for an unrelated occupation",
+      "A coworker’s undocumented claim"
+    ],
+    "whyNot": [
+      "",
+      "Program advertising alone does not establish current credential eligibility.",
+      "An unrelated degree is not evidence of this credential's criteria.",
+      "Current issuing-organization and employer requirements take precedence over hearsay."
+    ],
+    "explanation": "Requirements vary by credential, employer and state; confirm current official rules.",
+    "course": "sterile_processing",
+    "unit": 3
+  },
+  "You may have brushed your glove on a cart. What should you do?": {
+    "choices": [
+      "Say so and change it",
+      "Wipe it with gauze",
+      "Keep going if no one saw",
+      "Hold that hand away"
+    ],
+    "whyNot": [
+      "",
+      "Wiping the glove with gauze does not restore sterility.",
+      "A possible contamination must be reported even if nobody else saw it.",
+      "Avoiding contact does not establish that a contaminated glove is safe; follow the sterile-field protocol."
+    ],
+    "explanation": "If in doubt, it is not sterile.",
+    "course": "surgical_tech",
+    "unit": 1
+  },
+  "The last count is one sponge short. What comes first?": {
+    "choices": [
+      "Notify the leader; follow count protocol.",
+      "Finish the procedure and recount after the patient leaves.",
+      "Write in the right number",
+      "Focus on who counted first rather than reporting it."
+    ],
+    "whyNot": [
+      "",
+      "A count discrepancy needs prompt escalation, not postponement.",
+      "Changing the record conceals the discrepancy.",
+      "Assigning responsibility does not address the potential retained item."
+    ],
+    "explanation": "Promptly notify the team leader and follow the documented count-discrepancy protocol; qualified clinicians decide the next steps.",
+    "course": "surgical_tech",
+    "unit": 2
+  },
+  "What is the time-out for?": {
+    "choices": [
+      "To confirm the patient, site and procedure",
+      "To let the surgeon rest before the first cut",
+      "To give the patient's family an update",
+      "To finish cleaning the room and the tools"
+    ],
+    "whyNot": [
+      "",
+      "A procedural time-out is a safety check, not a rest break.",
+      "Family communication does not establish the operative team has confirmed the procedure.",
+      "Room and tool cleaning are distinct from verifying the patient, procedure and site."
+    ],
+    "explanation": "It prevents surgery on the wrong person or place.",
+    "course": "surgical_tech",
+    "unit": 3
+  },
+  "In a wastewater plant, what eats much of the waste?": {
+    "choices": [
+      "Bacteria",
+      "Fish",
+      "Chlorine",
+      "Sand"
+    ],
+    "whyNot": [
+      "",
+      "Fish are not the principal biological organisms used for this wastewater treatment process.",
+      "Chlorine is typically used for disinfection, not to eat organic waste.",
+      "Sand can physically filter material but is not the biological agent breaking it down."
+    ],
+    "explanation": "Helpful bacteria break down waste.",
+    "course": "utility",
+    "unit": 1
+  },
+  "Fictional chlorine readings are 1.2, 1.0, then 0.8 mg/L. What do the values establish?": {
+    "choices": [
+      "A decreasing trend",
+      "A confirmed violation of a drinking-water rule",
+      "No trend",
+      "Evidence the monitoring meter must be replaced"
+    ],
+    "whyNot": [
+      "",
+      "The values alone do not establish applicable compliance criteria.",
+      "Their ordering shows a decrease over time.",
+      "A decreasing series alone does not diagnose an instrument fault."
+    ],
+    "explanation": "The trend can be described; determining compliance requires the applicable monitoring requirements.",
+    "course": "utility",
+    "unit": 2
+  },
+  "Why may replacement job openings arise in water operations?": {
+    "choices": [
+      "Workers transfer or retire",
+      "Towns stop using water",
+      "The job no longer requires any operator qualifications",
+      "All treatment plants are being closed permanently"
+    ],
+    "whyNot": [
+      "",
+      "Water services are still necessary.",
+      "Qualification requirements vary by jurisdiction; they have not all disappeared.",
+      "Automation and staffing changes do not imply that every treatment plant closes."
+    ],
+    "explanation": "Replacement openings can occur as workers move to other jobs or leave the labor force.",
+    "course": "utility",
+    "unit": 3
+  },
+  "What should you use for something people click to send a form?": {
+    "choices": [
+      "A button tag",
+      "A bold word",
+      "A picture of a button",
+      "A heading"
+    ],
+    "whyNot": [
+      "",
+      "Bold text by itself has no standard button behavior or semantics.",
+      "A picture alone cannot provide the expected keyboard and accessible button behavior.",
+      "A heading groups content; it should not be substituted for a form submit control."
+    ],
+    "explanation": "A real button works with keys and screen readers.",
+    "course": "web_dev",
+    "unit": 1
+  },
+  "Which is best for a button on a phone?": {
+    "choices": [
+      "At least 44 pixels tall",
+      "About 20 pixels tall",
+      "As small as will fit",
+      "Pale gray on a white page"
+    ],
+    "whyNot": [
+      "",
+      "A 20-pixel target offers little room for touch and may fail applicable target-size requirements.",
+      "Packing a target into the smallest available space makes it harder to activate.",
+      "Color alone neither ensures sufficient touch area nor establishes adequate contrast."
+    ],
+    "explanation": "Fingers need room.",
+    "course": "web_dev",
+    "unit": 2
+  },
+  "Why not put a user's text on a page as raw HTML?": {
+    "choices": [
+      "It could run an attacker's script",
+      "It could make the text look plain",
+      "It could slow the page down a lot",
+      "It could use up the user's data"
+    ],
+    "whyNot": [
+      "",
+      "Plain appearance is a styling issue rather than the central security hazard.",
+      "Speed is not the core threat when untrusted text is interpreted as executable markup.",
+      "Data usage is not the principal issue; malicious code execution is."
+    ],
+    "explanation": "This attack is called cross-site scripting.",
+    "course": "web_dev",
+    "unit": 3
+  },
+  "Which process is usually easiest for beginners?": {
+    "choices": [
+      "MIG",
+      "TIG",
+      "Underwater",
+      "Laser"
+    ],
+    "whyNot": [
+      "",
+      "TIG generally requires coordinated manual filler and heat control, making it more demanding for beginners.",
+      "Underwater welding is specialized hazardous work, not beginner practice.",
+      "Laser welding requires specialized equipment, procedures and safety controls."
+    ],
+    "explanation": "MIG feeds the wire for you.",
+    "course": "welding",
+    "unit": 1
+  },
+  "Why must people nearby not look at the arc?": {
+    "choices": [
+      "It can burn their eyes",
+      "It can slow the welder down",
+      "It can make the weld crack",
+      "It can only harm the welder"
+    ],
+    "whyNot": [
+      "",
+      "Looking at the arc risks eye injury, regardless of welder speed.",
+      "A nearby observer's gaze does not cause cracking in the weld.",
+      "Arc radiation can also harm unprotected bystanders."
+    ],
+    "explanation": "The arc gives off strong ultraviolet light.",
+    "course": "welding",
+    "unit": 2
+  },
+  "How does a welder usually earn an AWS certification?": {
+    "choices": [
+      "Pass the required weld test.",
+      "By paying a fee only",
+      "Watch videos and submit a record of completion.",
+      "Reach the age threshold without completing a test."
+    ],
+    "whyNot": [
+      "",
+      "Payment alone is not the performance evidence.",
+      "Viewing videos does not demonstrate welding competence.",
+      "Age alone does not satisfy a performance test requirement."
+    ],
+    "explanation": "The sample weld is tested.",
+    "course": "welding",
+    "unit": 3
+  },
+  "Where should your main request go?": {
+    "choices": [
+      "Near the top",
+      "In the last line",
+      "In an attachment",
+      "In a second email"
+    ],
+    "whyNot": [
+      "",
+      "A request at the very end is easy to miss.",
+      "An attachment may supply detail, but should not hide the action in a separate file.",
+      "Sending another email adds an unnecessary step when the request can be stated in the first message."
+    ],
+    "explanation": "Many people read only the start.",
+    "course": "email",
+    "unit": 1
+  },
+  "You are angry as you write. What is wisest?": {
+    "choices": [
+      "Wait and reread it before sending",
+      "Send it fast, then explain later",
+      "Copy the whole office on it",
+      "Use capitals so it is clear"
+    ],
+    "whyNot": [
+      "",
+      "Sending immediately may escalate the conflict.",
+      "Adding recipients does not resolve the message's tone.",
+      "Capitalization can sound aggressive rather than clarify."
+    ],
+    "explanation": "A pause prevents regret.",
+    "course": "email",
+    "unit": 2
+  },
+  "You email 60 parents who do not know each other. Where do their addresses go?": {
+    "choices": [
+      "BCC",
+      "To",
+      "CC",
+      "The subject line"
+    ],
+    "whyNot": [
+      "",
+      "To normally exposes each recipient's address to other recipients.",
+      "CC normally exposes recipients' addresses to others as well.",
+      "The subject line is a message heading, not an address field."
+    ],
+    "explanation": "BCC keeps addresses private.",
+    "course": "email",
+    "unit": 3
+  },
+  "What should one row hold?": {
+    "choices": [
+      "One record, such as one sale",
+      "All the sales in one month",
+      "The title of each column",
+      "The total of the whole sheet"
+    ],
+    "whyNot": [
+      "",
+      "Combining all monthly sales in one row can lose individual transaction detail.",
+      "Column titles belong in header cells, not ordinary data-record rows.",
+      "A total is a summary rather than an individual record."
+    ],
+    "explanation": "One row for each record keeps data usable.",
+    "course": "sheets",
+    "unit": 1
+  },
+  "You copy =B2*$F$1 down one row. What does it become?": {
+    "choices": [
+      "=B3*$F$1",
+      "=B3*$F$2",
+      "=B2*$F$1",
+      "=C2*$F$1"
+    ],
+    "whyNot": [
+      "",
+      "The absolute reference $F$1 does not move to F2 when copied down.",
+      "The relative B2 reference must move to B3 when copied down one row.",
+      "Copying vertically does not move B to C, and the relative row must advance."
+    ],
+    "explanation": "The dollar signs lock F1.",
+    "course": "sheets",
+    "unit": 2
+  },
+  "Which chart best shows sales over 12 months?": {
+    "choices": [
+      "A line chart",
+      "A pie chart",
+      "A list of colors",
+      "A map of a room"
+    ],
+    "whyNot": [
+      "",
+      "A pie chart shows parts of a total rather than a time sequence.",
+      "Colors alone do not show quantities or monthly changes.",
+      "A room map represents a physical layout, not a 12-month trend."
+    ],
+    "explanation": "Lines show change over time.",
+    "course": "sheets",
+    "unit": 3
+  },
+  "When should you be most careful about sharing?": {
+    "choices": [
+      "When a post evokes strong emotion",
+      "When it includes numbers",
+      "When a post has a recognizable news outlet's logo",
+      "When the post includes an author and a publication date"
+    ],
+    "whyNot": [
+      "",
+      "Numbers do not make a claim reliable, but strong emotion specifically increases sharing risk.",
+      "A familiar logo does not establish accuracy; emotional urgency remains the cue taught here.",
+      "An author and date help verification but are not enough by themselves."
+    ],
+    "explanation": "Strong feelings make us skip checking.",
+    "course": "media",
+    "unit": 1
+  },
+  "A site you never heard of makes a big claim. What should you do first?": {
+    "choices": [
+      "Look up the site in other sources",
+      "Read its About page and trust it",
+      "Count its ads",
+      "Share it and ask"
+    ],
+    "whyNot": [
+      "",
+      "A site's own claims are not independent corroboration.",
+      "Ad counts do not establish factual reliability.",
+      "Sharing before verifying risks spreading an unsupported claim."
+    ],
+    "explanation": "Others can tell you who is behind it.",
+    "course": "media",
+    "unit": 2
+  },
+  "A video shows a mayor saying something shocking. What is the best check?": {
+    "choices": [
+      "Check trusted, independent confirmation.",
+      "Inspect apparent visual flaws.",
+      "Ask whether the mayor's voice sounds convincing to friends.",
+      "Count how many accounts have already shared the video."
+    ],
+    "whyNot": [
+      "",
+      "Visual flaws alone are unreliable evidence of authenticity.",
+      "A familiar-sounding voice can be synthesized or edited.",
+      "Popularity is not a verification method."
+    ],
+    "explanation": "The source matters more than spotting flaws.",
+    "course": "media",
+    "unit": 3
+  },
+  "A customer-controlled cloud storage folder was mistakenly made public. Who should correct the access setting?": {
+    "choices": [
+      "The customer's",
+      "The power company's",
+      "The provider's alone",
+      "No one's"
+    ],
+    "whyNot": [
+      "",
+      "The power company does not manage the customer's storage permissions.",
+      "The provider has infrastructure responsibilities, but this customer-controlled visibility setting is not its responsibility alone.",
+      "Someone must own and review data-access permissions."
+    ],
+    "explanation": "Authorized customer administrators are responsible for the settings assigned to them.",
+    "course": "cloud_foundations",
+    "unit": 3
+  }
+}

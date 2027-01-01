@@ -715,7 +715,7 @@
         {
           "title": "Lockout/tagout: why it exists",
           "objective": "Explain in plain words why workers lock out a machine before service.",
-          "content": "Lockout/tagout is a safety system. Before service, trained workers shut a machine down, cut off its power and put a lock on the switch. A tag says who locked it.\n\nEach worker has a personal lock. Only that person should remove it. No one else can start the machine.\n\nElectricity is not the only danger. Springs, air pressure, hot parts and raised loads can hold stored energy. That must be made safe too. Then the worker tries to start the machine, to prove it is really off.\n\nThis lesson explains the idea. Your employer must train you before you ever do it.",
+          "content": "Lockout/tagout is a safety system. Before service, trained workers shut a machine down, cut off its power and put a lock on the switch. A tag says who locked it.\n\nEach worker has a personal lock. Only that person should remove it. No one else can start the machine.\n\nElectricity is not the only danger. Springs, air pressure, hot parts and raised loads can hold stored energy. That must be made safe too. Then trained workers test that no energy is left. Pressing Start and seeing nothing happen is not enough proof by itself.\n\nThis lesson explains the idea. Your employer must train you before you ever do it.",
           "example": "Two people work on one mixer. Each puts on a lock. Dee finishes and takes off her lock. The mixer still cannot start, because Al's lock is still on. That is the system working.",
           "apply": "Name two kinds of stored energy a machine could hold after it is unplugged.\n\nUse only made-up facts, or facts that anyone may look up.",
           "terms": [

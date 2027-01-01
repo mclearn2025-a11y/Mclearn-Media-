@@ -501,7 +501,7 @@ def build(out_path):
 
 <section class="s" id="courses" aria-labelledby="ch"><div class="wrap">
   <div class="head"><h2 id="ch">{num(lessons)} lessons, and no wrong answer goes unexplained.</h2>
-  <p>Full courses run from the first idea to a final test. Introductory career classes have nine lessons, a project and a final test. {explained_line}</p></div>
+  <p>Full courses run from the first idea to a final test. Introductory classes have three units of taught lessons, worked examples, a project and a final. {explained_line}</p></div>
   <div class="cards">{''.join(course_card(i) for i in FEATURED)}</div>
   <div class="allc"><a class="btn dark" href="./#schools">See all {len(courses)} courses {ico('arrow')}</a></div>
   <div class="inside" id="how">{ins}</div>
@@ -524,7 +524,7 @@ def build(out_path):
 </main>
 <footer><div class="wrap">
   <div><b>McLearn Media</b><p>Learning Headquarters · Brandon, Mississippi<br><a href="tel:+16018089559">601-808-9559</a><br><a href="mailto:mclearn2025@gmail.com">mclearn2025@gmail.com</a></p></div>
-  <div><b>Learn</b><ul><li><a href="./tour.html">Animated campus tour</a></li><li><a href="./#schoolday">K-12 School Day</a></li><li><a href="./academy.html">Academic Learning Studio</a></li><li><a href="./ged-prep.html">GED starter</a></li><li><a href="./licensing-prep.html">Licensing guide</a></li><li><a href="./#schools">Schools</a></li><li><a href="./#enroll">Start here</a></li><li><a href="./#studyhelp">Study help</a></li><li><a href="./#account">Sign in</a></li></ul></div>
+  <div><b>Learn</b><ul><li><a href="./tour.html">Animated campus tour</a></li><li><a href="./#schoolday">K-12 School Day</a></li><li><a href="./electives.html">Introductory classes</a></li><li><a href="./academy.html">Academic Learning Studio</a></li><li><a href="./ged-prep.html">GED starter</a></li><li><a href="./licensing-prep.html">Licensing guide</a></li><li><a href="./#schools">Schools</a></li><li><a href="./#enroll">Start here</a></li><li><a href="./#studyhelp">Study help</a></li><li><a href="./#account">Sign in</a></li></ul></div>
   <div><b>McLearn Media</b><ul><li><a href="/">McLearn Media Central</a></li><li><a href="/listen">Listen</a></li><li><a href="./#request">Request a class or group</a></li><li><a href="./trades-tour.html">Skilled trades tour</a></li><li><a href="/privacy">Privacy and terms</a></li></ul></div>
   <p class="legal">© McLearn Media LLC. McLearn is an independent learning platform. It is not an accredited school or college and does not award academic credit or licenses. Exam courses are independent study materials, not affiliated with or endorsed by the testing companies; all trademarks belong to their owners. Course Completion Records show work completed in McLearn only.</p>
 </div></footer>
