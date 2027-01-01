@@ -1,0 +1,1660 @@
+{
+  "before": {
+    "medterm": [
+      "patient_rights",
+      "patient_safety",
+      "medical_assistant"
+    ],
+    "cna": [
+      "patient_rights",
+      "patient_safety",
+      "home_health",
+      "patient_care_tech"
+    ],
+    "autism": [
+      "patient_rights",
+      "community_health"
+    ],
+    "mental_wellness": [
+      "mental_health",
+      "patient_rights",
+      "community_health"
+    ],
+    "substance_recovery": [
+      "mental_health",
+      "community_health",
+      "patient_rights"
+    ],
+    "tech_plus": [
+      "it_support",
+      "networking",
+      "cybersecurity"
+    ],
+    "ai": [
+      "media",
+      "data_analytics",
+      "cybersecurity"
+    ],
+    "prompting": [
+      "media",
+      "email",
+      "it_support"
+    ],
+    "jobsite_safety": [
+      "industrial",
+      "welding",
+      "utility"
+    ],
+    "electrician": [
+      "industrial",
+      "utility"
+    ],
+    "hvac": [
+      "industrial",
+      "utility"
+    ],
+    "carpentry": [
+      "industrial",
+      "project_management"
+    ],
+    "plumbing": [
+      "utility",
+      "industrial"
+    ],
+    "leadership": [
+      "email",
+      "project_management",
+      "media"
+    ],
+    "management": [
+      "project_management",
+      "sheets",
+      "email"
+    ],
+    "entrepreneurship": [
+      "email",
+      "sheets",
+      "project_management"
+    ],
+    "financial_literacy": [
+      "sheets",
+      "media"
+    ],
+    "money_basics": [
+      "sheets"
+    ],
+    "credit_debt": [
+      "sheets",
+      "media"
+    ],
+    "college_pay": [
+      "sheets",
+      "media"
+    ],
+    "small_biz_money": [
+      "sheets",
+      "email",
+      "project_management"
+    ],
+    "taxes101": [
+      "sheets",
+      "media"
+    ],
+    "investing_basics": [
+      "sheets",
+      "media"
+    ],
+    "civil_service": [
+      "email",
+      "sheets",
+      "media"
+    ],
+    "workkeys": [
+      "sheets",
+      "email",
+      "media"
+    ],
+    "thinking": [
+      "media",
+      "sheets"
+    ],
+    "filmmaking": [
+      "project_management",
+      "media",
+      "email"
+    ],
+    "music": [
+      "project_management",
+      "media"
+    ],
+    "publishing": [
+      "media",
+      "email"
+    ],
+    "ministry": [
+      "email",
+      "media",
+      "mental_health"
+    ],
+    "citizenship": [
+      "media",
+      "email"
+    ],
+    "black_history": [
+      "media"
+    ],
+    "praxis5001": [
+      "media",
+      "sheets"
+    ],
+    "praxis5752": [
+      "media",
+      "sheets"
+    ],
+    "praxis5205": [
+      "media"
+    ],
+    "praxis5355": [
+      "mental_health",
+      "patient_rights",
+      "media"
+    ],
+    "praxis5358": [
+      "media"
+    ],
+    "praxis5362": [
+      "email",
+      "media"
+    ],
+    "praxis5412": [
+      "project_management",
+      "email",
+      "sheets"
+    ],
+    "praxis_plt": [
+      "email",
+      "media"
+    ],
+    "for890": [
+      "media"
+    ],
+    "nbpts_ens": [
+      "media"
+    ],
+    "nbpts_ens_portfolio": [
+      "email",
+      "media"
+    ],
+    "nbpts_gifted": [
+      "media"
+    ],
+    "act": [
+      "sheets",
+      "media"
+    ],
+    "sat": [
+      "sheets",
+      "media"
+    ]
+  },
+  "special": {
+    "wellness.html": [
+      "mental_health",
+      "patient_rights",
+      "community_health"
+    ],
+    "wellness.html#cod_dual_diagnosis": [
+      "mental_health",
+      "patient_rights",
+      "community_health"
+    ],
+    "academy.html": [
+      "media",
+      "sheets",
+      "email"
+    ],
+    "licensing-prep.html": [
+      "automotive",
+      "industrial",
+      "media"
+    ],
+    "ged-prep.html": [
+      "sheets",
+      "media"
+    ]
+  },
+  "next": {
+    "adn": [
+      {
+        "id": "rn",
+        "title": "Registered Nursing (RN) Foundations",
+        "href": "electives.html#rn"
+      },
+      {
+        "id": "bsn",
+        "title": "Bachelor of Science in Nursing (BSN) Readiness",
+        "href": "electives.html#bsn"
+      },
+      {
+        "id": "patient_safety",
+        "title": "Patient Safety and Infection Prevention Foundations",
+        "href": "electives.html#patient_safety"
+      }
+    ],
+    "bsn": [
+      {
+        "id": "rn",
+        "title": "Registered Nursing (RN) Foundations",
+        "href": "electives.html#rn"
+      },
+      {
+        "id": "rn_bsn",
+        "title": "RN-to-BSN Bridge Readiness",
+        "href": "electives.html#rn_bsn"
+      },
+      {
+        "id": "patient_safety",
+        "title": "Patient Safety and Infection Prevention Foundations",
+        "href": "electives.html#patient_safety"
+      },
+      {
+        "id": "community_health",
+        "title": "Community Health Worker Foundations",
+        "href": "electives.html#community_health"
+      }
+    ],
+    "rn": [
+      {
+        "id": "patient_safety",
+        "title": "Patient Safety and Infection Prevention Foundations",
+        "href": "electives.html#patient_safety"
+      },
+      {
+        "id": "patient_rights",
+        "title": "Patient Rights, Consent and Cultural Humility",
+        "href": "electives.html#patient_rights"
+      },
+      {
+        "id": "mental_health",
+        "title": "Behavioral and Mental Health Technician Foundations",
+        "href": "electives.html#mental_health"
+      },
+      {
+        "id": "rn_bsn",
+        "title": "RN-to-BSN Bridge Readiness",
+        "href": "electives.html#rn_bsn"
+      }
+    ],
+    "rn_bsn": [
+      {
+        "id": "bsn",
+        "title": "Bachelor of Science in Nursing (BSN) Readiness",
+        "href": "electives.html#bsn"
+      },
+      {
+        "id": "rn",
+        "title": "Registered Nursing (RN) Foundations",
+        "href": "electives.html#rn"
+      },
+      {
+        "id": "project_management",
+        "title": "Project Management Foundations",
+        "href": "electives.html#project_management"
+      },
+      {
+        "id": "data_analytics",
+        "title": "Data Analytics Foundations",
+        "href": "electives.html#data_analytics"
+      }
+    ],
+    "lpn": [
+      {
+        "id": "rn",
+        "title": "Registered Nursing (RN) Foundations",
+        "href": "electives.html#rn"
+      },
+      {
+        "id": "adn",
+        "title": "Associate Degree Nursing (ADN) Readiness",
+        "href": "electives.html#adn"
+      },
+      {
+        "id": "patient_safety",
+        "title": "Patient Safety and Infection Prevention Foundations",
+        "href": "electives.html#patient_safety"
+      },
+      {
+        "id": "patient_rights",
+        "title": "Patient Rights, Consent and Cultural Humility",
+        "href": "electives.html#patient_rights"
+      }
+    ],
+    "patient_care_tech": [
+      {
+        "id": "cna",
+        "title": "Nurse Aide (CNA) Exam and Career Prep",
+        "href": "./#course-cna"
+      },
+      {
+        "id": "patient_safety",
+        "title": "Patient Safety and Infection Prevention Foundations",
+        "href": "electives.html#patient_safety"
+      },
+      {
+        "id": "patient_rights",
+        "title": "Patient Rights, Consent and Cultural Humility",
+        "href": "electives.html#patient_rights"
+      },
+      {
+        "id": "home_health",
+        "title": "Home Health and Personal Care Foundations",
+        "href": "electives.html#home_health"
+      }
+    ],
+    "medical_assistant": [
+      {
+        "id": "medterm",
+        "title": "Medical Terminology and the Human Body",
+        "href": "./#course-medterm"
+      },
+      {
+        "id": "health_admin",
+        "title": "Medical Office and Health Administration Foundations",
+        "href": "electives.html#health_admin"
+      },
+      {
+        "id": "billing_coding",
+        "title": "Medical Billing and Coding Foundations",
+        "href": "electives.html#billing_coding"
+      },
+      {
+        "id": "hipaa",
+        "title": "HIPAA and Health Information Privacy Foundations",
+        "href": "electives.html#hipaa"
+      },
+      {
+        "id": "patient_rights",
+        "title": "Patient Rights, Consent and Cultural Humility",
+        "href": "electives.html#patient_rights"
+      }
+    ],
+    "home_health": [
+      {
+        "id": "cna",
+        "title": "Nurse Aide (CNA) Exam and Career Prep",
+        "href": "./#course-cna"
+      },
+      {
+        "id": "patient_rights",
+        "title": "Patient Rights, Consent and Cultural Humility",
+        "href": "electives.html#patient_rights"
+      },
+      {
+        "id": "long_term_care",
+        "title": "Long-Term Care Foundations",
+        "href": "electives.html#long_term_care"
+      },
+      {
+        "id": "patient_safety",
+        "title": "Patient Safety and Infection Prevention Foundations",
+        "href": "electives.html#patient_safety"
+      }
+    ],
+    "long_term_care": [
+      {
+        "id": "cna",
+        "title": "Nurse Aide (CNA) Exam and Career Prep",
+        "href": "./#course-cna"
+      },
+      {
+        "id": "home_health",
+        "title": "Home Health and Personal Care Foundations",
+        "href": "electives.html#home_health"
+      },
+      {
+        "id": "patient_rights",
+        "title": "Patient Rights, Consent and Cultural Humility",
+        "href": "electives.html#patient_rights"
+      },
+      {
+        "id": "patient_safety",
+        "title": "Patient Safety and Infection Prevention Foundations",
+        "href": "electives.html#patient_safety"
+      }
+    ],
+    "patient_rights": [
+      {
+        "id": "medterm",
+        "title": "Medical Terminology and the Human Body",
+        "href": "./#course-medterm"
+      },
+      {
+        "id": "cna",
+        "title": "Nurse Aide (CNA) Exam and Career Prep",
+        "href": "./#course-cna"
+      },
+      {
+        "id": "autism",
+        "title": "Understanding and Living with Autism",
+        "href": "./#course-autism"
+      },
+      {
+        "id": "mental_wellness",
+        "title": "Mental Health and Wellness",
+        "href": "./#course-mental-wellness"
+      },
+      {
+        "id": "substance_recovery",
+        "title": "Substance Use, Addiction and Recovery",
+        "href": "./#course-substance-recovery"
+      },
+      {
+        "id": "praxis5355",
+        "title": "Praxis 5355: Special Education Foundational Knowledge",
+        "href": "./#course-praxis5355"
+      },
+      {
+        "id": "@wellness.html",
+        "title": "Mental Health, Wellness & Neurodiversity (Preview)",
+        "href": "wellness.html"
+      },
+      {
+        "id": "@wellness.html#cod_dual_diagnosis",
+        "title": "Co-Occurring Disorders (Preview)",
+        "href": "wellness.html#cod_dual_diagnosis"
+      },
+      {
+        "id": "hipaa",
+        "title": "HIPAA and Health Information Privacy Foundations",
+        "href": "electives.html#hipaa"
+      },
+      {
+        "id": "patient_safety",
+        "title": "Patient Safety and Infection Prevention Foundations",
+        "href": "electives.html#patient_safety"
+      },
+      {
+        "id": "medical_assistant",
+        "title": "Medical Assistant Foundations",
+        "href": "electives.html#medical_assistant"
+      },
+      {
+        "id": "long_term_care",
+        "title": "Long-Term Care Foundations",
+        "href": "electives.html#long_term_care"
+      }
+    ],
+    "billing_coding": [
+      {
+        "id": "medterm",
+        "title": "Medical Terminology and the Human Body",
+        "href": "./#course-medterm"
+      },
+      {
+        "id": "health_admin",
+        "title": "Medical Office and Health Administration Foundations",
+        "href": "electives.html#health_admin"
+      },
+      {
+        "id": "hipaa",
+        "title": "HIPAA and Health Information Privacy Foundations",
+        "href": "electives.html#hipaa"
+      }
+    ],
+    "biomed_tech": [
+      {
+        "id": "tech_plus",
+        "title": "Computer and IT Fundamentals (CompTIA Tech+ Prep)",
+        "href": "./#course-tech-plus"
+      },
+      {
+        "id": "it_support",
+        "title": "IT Support and Computer Technician Foundations",
+        "href": "electives.html#it_support"
+      },
+      {
+        "id": "industrial",
+        "title": "Industrial Maintenance and Automation Foundations",
+        "href": "electives.html#industrial"
+      }
+    ],
+    "bloodborne": [
+      {
+        "id": "cna",
+        "title": "Nurse Aide (CNA) Exam and Career Prep",
+        "href": "./#course-cna"
+      },
+      {
+        "id": "patient_safety",
+        "title": "Patient Safety and Infection Prevention Foundations",
+        "href": "electives.html#patient_safety"
+      },
+      {
+        "id": "surgical_tech",
+        "title": "Surgical Technology Foundations",
+        "href": "electives.html#surgical_tech"
+      }
+    ],
+    "dental_assistant": [
+      {
+        "id": "medterm",
+        "title": "Medical Terminology and the Human Body",
+        "href": "./#course-medterm"
+      },
+      {
+        "id": "bloodborne",
+        "title": "Bloodborne Pathogens Awareness",
+        "href": "electives.html#bloodborne"
+      },
+      {
+        "id": "patient_safety",
+        "title": "Patient Safety and Infection Prevention Foundations",
+        "href": "electives.html#patient_safety"
+      }
+    ],
+    "ekg": [
+      {
+        "id": "medterm",
+        "title": "Medical Terminology and the Human Body",
+        "href": "./#course-medterm"
+      },
+      {
+        "id": "patient_safety",
+        "title": "Patient Safety and Infection Prevention Foundations",
+        "href": "electives.html#patient_safety"
+      },
+      {
+        "id": "patient_care_tech",
+        "title": "Patient Care Technician Foundations",
+        "href": "electives.html#patient_care_tech"
+      }
+    ],
+    "ems": [
+      {
+        "id": "medterm",
+        "title": "Medical Terminology and the Human Body",
+        "href": "./#course-medterm"
+      },
+      {
+        "id": "patient_safety",
+        "title": "Patient Safety and Infection Prevention Foundations",
+        "href": "electives.html#patient_safety"
+      },
+      {
+        "id": "bloodborne",
+        "title": "Bloodborne Pathogens Awareness",
+        "href": "electives.html#bloodborne"
+      }
+    ],
+    "health_admin": [
+      {
+        "id": "management",
+        "title": "Advanced Management Accelerator",
+        "href": "./#course-management"
+      },
+      {
+        "id": "leadership",
+        "title": "Leadership and Communication",
+        "href": "./#course-leadership"
+      },
+      {
+        "id": "financial_literacy",
+        "title": "Financial Literacy: Build, Manage and Protect Your Money",
+        "href": "./#course-financial-literacy"
+      }
+    ],
+    "hipaa": [
+      {
+        "id": "billing_coding",
+        "title": "Medical Billing and Coding Foundations",
+        "href": "electives.html#billing_coding"
+      },
+      {
+        "id": "health_admin",
+        "title": "Medical Office and Health Administration Foundations",
+        "href": "electives.html#health_admin"
+      },
+      {
+        "id": "patient_rights",
+        "title": "Patient Rights, Consent and Cultural Humility",
+        "href": "electives.html#patient_rights"
+      }
+    ],
+    "imaging": [
+      {
+        "id": "medterm",
+        "title": "Medical Terminology and the Human Body",
+        "href": "./#course-medterm"
+      },
+      {
+        "id": "biomed_tech",
+        "title": "Biomedical Equipment Technology Foundations",
+        "href": "electives.html#biomed_tech"
+      },
+      {
+        "id": "patient_safety",
+        "title": "Patient Safety and Infection Prevention Foundations",
+        "href": "electives.html#patient_safety"
+      }
+    ],
+    "lab_tech": [
+      {
+        "id": "medterm",
+        "title": "Medical Terminology and the Human Body",
+        "href": "./#course-medterm"
+      },
+      {
+        "id": "patient_safety",
+        "title": "Patient Safety and Infection Prevention Foundations",
+        "href": "electives.html#patient_safety"
+      },
+      {
+        "id": "bloodborne",
+        "title": "Bloodborne Pathogens Awareness",
+        "href": "electives.html#bloodborne"
+      }
+    ],
+    "patient_safety": [
+      {
+        "id": "cna",
+        "title": "Nurse Aide (CNA) Exam and Career Prep",
+        "href": "./#course-cna"
+      },
+      {
+        "id": "medterm",
+        "title": "Medical Terminology and the Human Body",
+        "href": "./#course-medterm"
+      },
+      {
+        "id": "rn",
+        "title": "Registered Nursing (RN) Foundations",
+        "href": "electives.html#rn"
+      },
+      {
+        "id": "patient_care_tech",
+        "title": "Patient Care Technician Foundations",
+        "href": "electives.html#patient_care_tech"
+      }
+    ],
+    "community_health": [
+      {
+        "id": "mental_wellness",
+        "title": "Mental Health and Wellness",
+        "href": "./#course-mental-wellness"
+      },
+      {
+        "id": "autism",
+        "title": "Understanding and Living with Autism",
+        "href": "./#course-autism"
+      },
+      {
+        "id": "substance_recovery",
+        "title": "Substance Use, Addiction and Recovery",
+        "href": "./#course-substance-recovery"
+      },
+      {
+        "id": "@wellness.html",
+        "title": "Mental Health, Wellness & Neurodiversity (Preview)",
+        "href": "wellness.html"
+      },
+      {
+        "id": "@wellness.html#cod_dual_diagnosis",
+        "title": "Co-Occurring Disorders (Preview)",
+        "href": "wellness.html#cod_dual_diagnosis"
+      },
+      {
+        "id": "patient_rights",
+        "title": "Patient Rights, Consent and Cultural Humility",
+        "href": "electives.html#patient_rights"
+      },
+      {
+        "id": "health_admin",
+        "title": "Medical Office and Health Administration Foundations",
+        "href": "electives.html#health_admin"
+      }
+    ],
+    "mental_health": [
+      {
+        "id": "mental_wellness",
+        "title": "Mental Health and Wellness",
+        "href": "./#course-mental-wellness"
+      },
+      {
+        "id": "substance_recovery",
+        "title": "Substance Use, Addiction and Recovery",
+        "href": "./#course-substance-recovery"
+      },
+      {
+        "id": "autism",
+        "title": "Understanding and Living with Autism",
+        "href": "./#course-autism"
+      },
+      {
+        "id": "ministry",
+        "title": "Ministry and Preaching: Foundations for Pastoral Service",
+        "href": "./#course-ministry"
+      },
+      {
+        "id": "praxis5355",
+        "title": "Praxis 5355: Special Education Foundational Knowledge",
+        "href": "./#course-praxis5355"
+      },
+      {
+        "id": "@wellness.html",
+        "title": "Mental Health, Wellness & Neurodiversity (Preview)",
+        "href": "wellness.html"
+      },
+      {
+        "id": "@wellness.html#cod_dual_diagnosis",
+        "title": "Co-Occurring Disorders (Preview)",
+        "href": "wellness.html#cod_dual_diagnosis"
+      },
+      {
+        "id": "patient_rights",
+        "title": "Patient Rights, Consent and Cultural Humility",
+        "href": "electives.html#patient_rights"
+      }
+    ],
+    "ot": [
+      {
+        "id": "patient_rights",
+        "title": "Patient Rights, Consent and Cultural Humility",
+        "href": "electives.html#patient_rights"
+      },
+      {
+        "id": "patient_care_tech",
+        "title": "Patient Care Technician Foundations",
+        "href": "electives.html#patient_care_tech"
+      },
+      {
+        "id": "pt",
+        "title": "Physical Therapy and PTA Foundations",
+        "href": "electives.html#pt"
+      },
+      {
+        "id": "home_health",
+        "title": "Home Health and Personal Care Foundations",
+        "href": "electives.html#home_health"
+      }
+    ],
+    "pharmacy_tech": [
+      {
+        "id": "medterm",
+        "title": "Medical Terminology and the Human Body",
+        "href": "./#course-medterm"
+      },
+      {
+        "id": "patient_safety",
+        "title": "Patient Safety and Infection Prevention Foundations",
+        "href": "electives.html#patient_safety"
+      },
+      {
+        "id": "hipaa",
+        "title": "HIPAA and Health Information Privacy Foundations",
+        "href": "electives.html#hipaa"
+      },
+      {
+        "id": "health_admin",
+        "title": "Medical Office and Health Administration Foundations",
+        "href": "electives.html#health_admin"
+      }
+    ],
+    "phlebotomy": [
+      {
+        "id": "medterm",
+        "title": "Medical Terminology and the Human Body",
+        "href": "./#course-medterm"
+      },
+      {
+        "id": "bloodborne",
+        "title": "Bloodborne Pathogens Awareness",
+        "href": "electives.html#bloodborne"
+      },
+      {
+        "id": "patient_safety",
+        "title": "Patient Safety and Infection Prevention Foundations",
+        "href": "electives.html#patient_safety"
+      },
+      {
+        "id": "lab_tech",
+        "title": "Medical Laboratory Technician Foundations",
+        "href": "electives.html#lab_tech"
+      }
+    ],
+    "pt": [
+      {
+        "id": "medterm",
+        "title": "Medical Terminology and the Human Body",
+        "href": "./#course-medterm"
+      },
+      {
+        "id": "ot",
+        "title": "Occupational Therapy and OTA Foundations",
+        "href": "electives.html#ot"
+      },
+      {
+        "id": "patient_care_tech",
+        "title": "Patient Care Technician Foundations",
+        "href": "electives.html#patient_care_tech"
+      },
+      {
+        "id": "patient_rights",
+        "title": "Patient Rights, Consent and Cultural Humility",
+        "href": "electives.html#patient_rights"
+      }
+    ],
+    "respiratory": [
+      {
+        "id": "medterm",
+        "title": "Medical Terminology and the Human Body",
+        "href": "./#course-medterm"
+      },
+      {
+        "id": "patient_safety",
+        "title": "Patient Safety and Infection Prevention Foundations",
+        "href": "electives.html#patient_safety"
+      },
+      {
+        "id": "patient_care_tech",
+        "title": "Patient Care Technician Foundations",
+        "href": "electives.html#patient_care_tech"
+      },
+      {
+        "id": "biomed_tech",
+        "title": "Biomedical Equipment Technology Foundations",
+        "href": "electives.html#biomed_tech"
+      }
+    ],
+    "sterile_processing": [
+      {
+        "id": "patient_safety",
+        "title": "Patient Safety and Infection Prevention Foundations",
+        "href": "electives.html#patient_safety"
+      },
+      {
+        "id": "bloodborne",
+        "title": "Bloodborne Pathogens Awareness",
+        "href": "electives.html#bloodborne"
+      },
+      {
+        "id": "surgical_tech",
+        "title": "Surgical Technology Foundations",
+        "href": "electives.html#surgical_tech"
+      },
+      {
+        "id": "biomed_tech",
+        "title": "Biomedical Equipment Technology Foundations",
+        "href": "electives.html#biomed_tech"
+      }
+    ],
+    "surgical_tech": [
+      {
+        "id": "medterm",
+        "title": "Medical Terminology and the Human Body",
+        "href": "./#course-medterm"
+      },
+      {
+        "id": "sterile_processing",
+        "title": "Sterile Processing Foundations",
+        "href": "electives.html#sterile_processing"
+      },
+      {
+        "id": "patient_safety",
+        "title": "Patient Safety and Infection Prevention Foundations",
+        "href": "electives.html#patient_safety"
+      },
+      {
+        "id": "bloodborne",
+        "title": "Bloodborne Pathogens Awareness",
+        "href": "electives.html#bloodborne"
+      },
+      {
+        "id": "patient_rights",
+        "title": "Patient Rights, Consent and Cultural Humility",
+        "href": "electives.html#patient_rights"
+      }
+    ],
+    "cloud_foundations": [
+      {
+        "id": "tech_plus",
+        "title": "Computer and IT Fundamentals (CompTIA Tech+ Prep)",
+        "href": "./#course-tech-plus"
+      },
+      {
+        "id": "networking",
+        "title": "Computer Networking Foundations",
+        "href": "electives.html#networking"
+      },
+      {
+        "id": "cybersecurity",
+        "title": "Cybersecurity and Digital Trust Foundations",
+        "href": "electives.html#cybersecurity"
+      },
+      {
+        "id": "web_dev",
+        "title": "Web and Application Development Foundations",
+        "href": "electives.html#web_dev"
+      }
+    ],
+    "cybersecurity": [
+      {
+        "id": "tech_plus",
+        "title": "Computer and IT Fundamentals (CompTIA Tech+ Prep)",
+        "href": "./#course-tech-plus"
+      },
+      {
+        "id": "ai",
+        "title": "AI and Digital Productivity",
+        "href": "./#course-ai"
+      },
+      {
+        "id": "networking",
+        "title": "Computer Networking Foundations",
+        "href": "electives.html#networking"
+      },
+      {
+        "id": "it_support",
+        "title": "IT Support and Computer Technician Foundations",
+        "href": "electives.html#it_support"
+      },
+      {
+        "id": "cloud_foundations",
+        "title": "Cloud Computing and Systems Foundations",
+        "href": "electives.html#cloud_foundations"
+      }
+    ],
+    "data_analytics": [
+      {
+        "id": "tech_plus",
+        "title": "Computer and IT Fundamentals (CompTIA Tech+ Prep)",
+        "href": "./#course-tech-plus"
+      },
+      {
+        "id": "ai",
+        "title": "AI and Digital Productivity",
+        "href": "./#course-ai"
+      },
+      {
+        "id": "database",
+        "title": "Database and SQL Foundations",
+        "href": "electives.html#database"
+      },
+      {
+        "id": "project_management",
+        "title": "Project Management Foundations",
+        "href": "electives.html#project_management"
+      }
+    ],
+    "database": [
+      {
+        "id": "tech_plus",
+        "title": "Computer and IT Fundamentals (CompTIA Tech+ Prep)",
+        "href": "./#course-tech-plus"
+      },
+      {
+        "id": "data_analytics",
+        "title": "Data Analytics Foundations",
+        "href": "electives.html#data_analytics"
+      },
+      {
+        "id": "web_dev",
+        "title": "Web and Application Development Foundations",
+        "href": "electives.html#web_dev"
+      }
+    ],
+    "it_support": [
+      {
+        "id": "tech_plus",
+        "title": "Computer and IT Fundamentals (CompTIA Tech+ Prep)",
+        "href": "./#course-tech-plus"
+      },
+      {
+        "id": "prompting",
+        "title": "The Complete Guide to Prompting",
+        "href": "./#course-prompting"
+      },
+      {
+        "id": "networking",
+        "title": "Computer Networking Foundations",
+        "href": "electives.html#networking"
+      },
+      {
+        "id": "cybersecurity",
+        "title": "Cybersecurity and Digital Trust Foundations",
+        "href": "electives.html#cybersecurity"
+      },
+      {
+        "id": "cloud_foundations",
+        "title": "Cloud Computing and Systems Foundations",
+        "href": "electives.html#cloud_foundations"
+      }
+    ],
+    "networking": [
+      {
+        "id": "tech_plus",
+        "title": "Computer and IT Fundamentals (CompTIA Tech+ Prep)",
+        "href": "./#course-tech-plus"
+      },
+      {
+        "id": "it_support",
+        "title": "IT Support and Computer Technician Foundations",
+        "href": "electives.html#it_support"
+      },
+      {
+        "id": "cybersecurity",
+        "title": "Cybersecurity and Digital Trust Foundations",
+        "href": "electives.html#cybersecurity"
+      },
+      {
+        "id": "cloud_foundations",
+        "title": "Cloud Computing and Systems Foundations",
+        "href": "electives.html#cloud_foundations"
+      }
+    ],
+    "project_management": [
+      {
+        "id": "management",
+        "title": "Advanced Management Accelerator",
+        "href": "./#course-management"
+      },
+      {
+        "id": "leadership",
+        "title": "Leadership and Communication",
+        "href": "./#course-leadership"
+      },
+      {
+        "id": "entrepreneurship",
+        "title": "Entrepreneurship and Small Business",
+        "href": "./#course-entrepreneurship"
+      },
+      {
+        "id": "carpentry",
+        "title": "Carpentry and Construction Training: Tools, Framing, Finishing and Career Prep",
+        "href": "./#course-carpentry"
+      },
+      {
+        "id": "small_biz_money",
+        "title": "Money for Small Business: Start, Price, Fund and Protect",
+        "href": "./#course-small-biz-money"
+      },
+      {
+        "id": "filmmaking",
+        "title": "Filmmaking and Screenwriting",
+        "href": "./#course-filmmaking"
+      },
+      {
+        "id": "music",
+        "title": "Music Production and Creative Business",
+        "href": "./#course-music"
+      },
+      {
+        "id": "praxis5412",
+        "title": "Praxis 5412: Educational Leadership",
+        "href": "./#course-praxis5412"
+      },
+      {
+        "id": "web_dev",
+        "title": "Web and Application Development Foundations",
+        "href": "electives.html#web_dev"
+      }
+    ],
+    "web_dev": [
+      {
+        "id": "tech_plus",
+        "title": "Computer and IT Fundamentals (CompTIA Tech+ Prep)",
+        "href": "./#course-tech-plus"
+      },
+      {
+        "id": "it_support",
+        "title": "IT Support and Computer Technician Foundations",
+        "href": "electives.html#it_support"
+      },
+      {
+        "id": "database",
+        "title": "Database and SQL Foundations",
+        "href": "electives.html#database"
+      },
+      {
+        "id": "cloud_foundations",
+        "title": "Cloud Computing and Systems Foundations",
+        "href": "electives.html#cloud_foundations"
+      }
+    ],
+    "automotive": [
+      {
+        "id": "jobsite_safety",
+        "title": "Jobsite Safety: OSHA 10 and 30 Construction Prep",
+        "href": "./#course-jobsite-safety"
+      },
+      {
+        "id": "electrician",
+        "title": "Electrician Training: Safety, Theory, Code and Licensing Prep",
+        "href": "./#course-electrician"
+      },
+      {
+        "id": "@licensing-prep.html",
+        "title": "Licensing Preparation Academy",
+        "href": "licensing-prep.html"
+      },
+      {
+        "id": "industrial",
+        "title": "Industrial Maintenance and Automation Foundations",
+        "href": "electives.html#industrial"
+      }
+    ],
+    "industrial": [
+      {
+        "id": "jobsite_safety",
+        "title": "Jobsite Safety: OSHA 10 and 30 Construction Prep",
+        "href": "./#course-jobsite-safety"
+      },
+      {
+        "id": "electrician",
+        "title": "Electrician Training: Safety, Theory, Code and Licensing Prep",
+        "href": "./#course-electrician"
+      },
+      {
+        "id": "hvac",
+        "title": "HVAC Training: Heating, Air Conditioning, Refrigeration and EPA 608 Prep",
+        "href": "./#course-hvac"
+      },
+      {
+        "id": "carpentry",
+        "title": "Carpentry and Construction Training: Tools, Framing, Finishing and Career Prep",
+        "href": "./#course-carpentry"
+      },
+      {
+        "id": "plumbing",
+        "title": "Plumbing Training: Safety, Systems, Code and Licensing Prep",
+        "href": "./#course-plumbing"
+      },
+      {
+        "id": "@licensing-prep.html",
+        "title": "Licensing Preparation Academy",
+        "href": "licensing-prep.html"
+      },
+      {
+        "id": "project_management",
+        "title": "Project Management Foundations",
+        "href": "electives.html#project_management"
+      }
+    ],
+    "utility": [
+      {
+        "id": "jobsite_safety",
+        "title": "Jobsite Safety: OSHA 10 and 30 Construction Prep",
+        "href": "./#course-jobsite-safety"
+      },
+      {
+        "id": "plumbing",
+        "title": "Plumbing Training: Safety, Systems, Code and Licensing Prep",
+        "href": "./#course-plumbing"
+      },
+      {
+        "id": "electrician",
+        "title": "Electrician Training: Safety, Theory, Code and Licensing Prep",
+        "href": "./#course-electrician"
+      },
+      {
+        "id": "hvac",
+        "title": "HVAC Training: Heating, Air Conditioning, Refrigeration and EPA 608 Prep",
+        "href": "./#course-hvac"
+      },
+      {
+        "id": "@licensing-prep.html",
+        "title": "Licensing Preparation Academy",
+        "href": "licensing-prep.html"
+      },
+      {
+        "id": "industrial",
+        "title": "Industrial Maintenance and Automation Foundations",
+        "href": "electives.html#industrial"
+      },
+      {
+        "id": "data_analytics",
+        "title": "Data Analytics Foundations",
+        "href": "electives.html#data_analytics"
+      }
+    ],
+    "welding": [
+      {
+        "id": "jobsite_safety",
+        "title": "Jobsite Safety: OSHA 10 and 30 Construction Prep",
+        "href": "./#course-jobsite-safety"
+      },
+      {
+        "id": "carpentry",
+        "title": "Carpentry and Construction Training: Tools, Framing, Finishing and Career Prep",
+        "href": "./#course-carpentry"
+      },
+      {
+        "id": "@licensing-prep.html",
+        "title": "Licensing Preparation Academy",
+        "href": "licensing-prep.html"
+      },
+      {
+        "id": "industrial",
+        "title": "Industrial Maintenance and Automation Foundations",
+        "href": "electives.html#industrial"
+      }
+    ],
+    "email": [
+      {
+        "id": "leadership",
+        "title": "Leadership and Communication",
+        "href": "./#course-leadership"
+      },
+      {
+        "id": "management",
+        "title": "Advanced Management Accelerator",
+        "href": "./#course-management"
+      },
+      {
+        "id": "entrepreneurship",
+        "title": "Entrepreneurship and Small Business",
+        "href": "./#course-entrepreneurship"
+      },
+      {
+        "id": "prompting",
+        "title": "The Complete Guide to Prompting",
+        "href": "./#course-prompting"
+      },
+      {
+        "id": "small_biz_money",
+        "title": "Money for Small Business: Start, Price, Fund and Protect",
+        "href": "./#course-small-biz-money"
+      },
+      {
+        "id": "civil_service",
+        "title": "Civil Service Exam Prep: Federal, State and Local Government Jobs",
+        "href": "./#course-civil-service"
+      },
+      {
+        "id": "workkeys",
+        "title": "ACT WorkKeys Trainer: NCRC Applied Math, Graphic Literacy and Workplace Documents",
+        "href": "./#course-workkeys"
+      },
+      {
+        "id": "filmmaking",
+        "title": "Filmmaking and Screenwriting",
+        "href": "./#course-filmmaking"
+      },
+      {
+        "id": "publishing",
+        "title": "Writing, Publishing and Storytelling",
+        "href": "./#course-publishing"
+      },
+      {
+        "id": "ministry",
+        "title": "Ministry and Preaching: Foundations for Pastoral Service",
+        "href": "./#course-ministry"
+      },
+      {
+        "id": "citizenship",
+        "title": "U.S. Citizenship and Green Card Prep: Civics, English, the N-400 and Permanent Residence",
+        "href": "./#course-citizenship"
+      },
+      {
+        "id": "praxis5362",
+        "title": "Praxis 5362: English to Speakers of Other Languages",
+        "href": "./#course-praxis5362"
+      },
+      {
+        "id": "praxis5412",
+        "title": "Praxis 5412: Educational Leadership",
+        "href": "./#course-praxis5412"
+      },
+      {
+        "id": "praxis_plt",
+        "title": "Praxis Principles of Learning and Teaching (PLT)",
+        "href": "./#course-praxis-plt"
+      },
+      {
+        "id": "nbpts_ens_portfolio",
+        "title": "National Board for Gifted, Part 2: The Portfolio (Components 2 to 4)",
+        "href": "./#course-nbpts-ens-portfolio"
+      },
+      {
+        "id": "@academy.html",
+        "title": "Academic Learning Studio",
+        "href": "academy.html"
+      },
+      {
+        "id": "@ged-prep.html",
+        "title": "GED Preparation",
+        "href": "ged-prep.html"
+      },
+      {
+        "id": "project_management",
+        "title": "Project Management Foundations",
+        "href": "electives.html#project_management"
+      },
+      {
+        "id": "cybersecurity",
+        "title": "Cybersecurity and Digital Trust Foundations",
+        "href": "electives.html#cybersecurity"
+      }
+    ],
+    "sheets": [
+      {
+        "id": "financial_literacy",
+        "title": "Financial Literacy: Build, Manage and Protect Your Money",
+        "href": "./#course-financial-literacy"
+      },
+      {
+        "id": "small_biz_money",
+        "title": "Money for Small Business: Start, Price, Fund and Protect",
+        "href": "./#course-small-biz-money"
+      },
+      {
+        "id": "management",
+        "title": "Advanced Management Accelerator",
+        "href": "./#course-management"
+      },
+      {
+        "id": "entrepreneurship",
+        "title": "Entrepreneurship and Small Business",
+        "href": "./#course-entrepreneurship"
+      },
+      {
+        "id": "money_basics",
+        "title": "Money Basics: Budgeting and Saving",
+        "href": "./#course-money-basics"
+      },
+      {
+        "id": "credit_debt",
+        "title": "Credit and Debt: Build Credit, Borrow Wisely, Get Out of Debt",
+        "href": "./#course-credit-debt"
+      },
+      {
+        "id": "college_pay",
+        "title": "Paying for College: Aid, Scholarships and Smart Borrowing",
+        "href": "./#course-college-pay"
+      },
+      {
+        "id": "taxes101",
+        "title": "Taxes 101: Understand, File and Plan Your Taxes",
+        "href": "./#course-taxes101"
+      },
+      {
+        "id": "investing_basics",
+        "title": "Investing Basics: Grow Your Money for the Long Term",
+        "href": "./#course-investing-basics"
+      },
+      {
+        "id": "civil_service",
+        "title": "Civil Service Exam Prep: Federal, State and Local Government Jobs",
+        "href": "./#course-civil-service"
+      },
+      {
+        "id": "workkeys",
+        "title": "ACT WorkKeys Trainer: NCRC Applied Math, Graphic Literacy and Workplace Documents",
+        "href": "./#course-workkeys"
+      },
+      {
+        "id": "thinking",
+        "title": "Thinking Skills",
+        "href": "./#course-thinking"
+      },
+      {
+        "id": "praxis5001",
+        "title": "Praxis Elementary Education: Multiple Subjects (5001)",
+        "href": "./#course-praxis5001"
+      },
+      {
+        "id": "praxis5752",
+        "title": "Praxis Core Academic Skills for Educators (5752: Reading, Writing and Math)",
+        "href": "./#course-praxis5752"
+      },
+      {
+        "id": "praxis5412",
+        "title": "Praxis 5412: Educational Leadership",
+        "href": "./#course-praxis5412"
+      },
+      {
+        "id": "act",
+        "title": "ACT Preparation: English, Math, Reading and Science",
+        "href": "./#course-act"
+      },
+      {
+        "id": "sat",
+        "title": "Digital SAT Preparation: Reading and Writing and Math",
+        "href": "./#course-sat"
+      },
+      {
+        "id": "@academy.html",
+        "title": "Academic Learning Studio",
+        "href": "academy.html"
+      },
+      {
+        "id": "@ged-prep.html",
+        "title": "GED Preparation",
+        "href": "ged-prep.html"
+      },
+      {
+        "id": "data_analytics",
+        "title": "Data Analytics Foundations",
+        "href": "electives.html#data_analytics"
+      },
+      {
+        "id": "database",
+        "title": "Database and SQL Foundations",
+        "href": "electives.html#database"
+      },
+      {
+        "id": "project_management",
+        "title": "Project Management Foundations",
+        "href": "electives.html#project_management"
+      }
+    ],
+    "media": [
+      {
+        "id": "thinking",
+        "title": "Thinking Skills",
+        "href": "./#course-thinking"
+      },
+      {
+        "id": "ai",
+        "title": "AI and Digital Productivity",
+        "href": "./#course-ai"
+      },
+      {
+        "id": "prompting",
+        "title": "The Complete Guide to Prompting",
+        "href": "./#course-prompting"
+      },
+      {
+        "id": "citizenship",
+        "title": "U.S. Citizenship and Green Card Prep: Civics, English, the N-400 and Permanent Residence",
+        "href": "./#course-citizenship"
+      },
+      {
+        "id": "black_history",
+        "title": "Black History: Before Adam, Beyond the Chains",
+        "href": "./#course-black-history"
+      },
+      {
+        "id": "leadership",
+        "title": "Leadership and Communication",
+        "href": "./#course-leadership"
+      },
+      {
+        "id": "financial_literacy",
+        "title": "Financial Literacy: Build, Manage and Protect Your Money",
+        "href": "./#course-financial-literacy"
+      },
+      {
+        "id": "credit_debt",
+        "title": "Credit and Debt: Build Credit, Borrow Wisely, Get Out of Debt",
+        "href": "./#course-credit-debt"
+      },
+      {
+        "id": "college_pay",
+        "title": "Paying for College: Aid, Scholarships and Smart Borrowing",
+        "href": "./#course-college-pay"
+      },
+      {
+        "id": "taxes101",
+        "title": "Taxes 101: Understand, File and Plan Your Taxes",
+        "href": "./#course-taxes101"
+      },
+      {
+        "id": "investing_basics",
+        "title": "Investing Basics: Grow Your Money for the Long Term",
+        "href": "./#course-investing-basics"
+      },
+      {
+        "id": "civil_service",
+        "title": "Civil Service Exam Prep: Federal, State and Local Government Jobs",
+        "href": "./#course-civil-service"
+      },
+      {
+        "id": "workkeys",
+        "title": "ACT WorkKeys Trainer: NCRC Applied Math, Graphic Literacy and Workplace Documents",
+        "href": "./#course-workkeys"
+      },
+      {
+        "id": "filmmaking",
+        "title": "Filmmaking and Screenwriting",
+        "href": "./#course-filmmaking"
+      },
+      {
+        "id": "music",
+        "title": "Music Production and Creative Business",
+        "href": "./#course-music"
+      },
+      {
+        "id": "publishing",
+        "title": "Writing, Publishing and Storytelling",
+        "href": "./#course-publishing"
+      },
+      {
+        "id": "ministry",
+        "title": "Ministry and Preaching: Foundations for Pastoral Service",
+        "href": "./#course-ministry"
+      },
+      {
+        "id": "praxis5001",
+        "title": "Praxis Elementary Education: Multiple Subjects (5001)",
+        "href": "./#course-praxis5001"
+      },
+      {
+        "id": "praxis5752",
+        "title": "Praxis Core Academic Skills for Educators (5752: Reading, Writing and Math)",
+        "href": "./#course-praxis5752"
+      },
+      {
+        "id": "praxis5205",
+        "title": "Praxis Teaching Reading: Elementary (5205)",
+        "href": "./#course-praxis5205"
+      },
+      {
+        "id": "praxis5355",
+        "title": "Praxis 5355: Special Education Foundational Knowledge",
+        "href": "./#course-praxis5355"
+      },
+      {
+        "id": "praxis5358",
+        "title": "Praxis 5358: Gifted Education",
+        "href": "./#course-praxis5358"
+      },
+      {
+        "id": "praxis5362",
+        "title": "Praxis 5362: English to Speakers of Other Languages",
+        "href": "./#course-praxis5362"
+      },
+      {
+        "id": "praxis_plt",
+        "title": "Praxis Principles of Learning and Teaching (PLT)",
+        "href": "./#course-praxis-plt"
+      },
+      {
+        "id": "for890",
+        "title": "Foundations of Reading (890)",
+        "href": "./#course-for890"
+      },
+      {
+        "id": "nbpts_ens",
+        "title": "National Board for Gifted, Part 1: The Component 1 Test",
+        "href": "./#course-nbpts-ens"
+      },
+      {
+        "id": "nbpts_ens_portfolio",
+        "title": "National Board for Gifted, Part 2: The Portfolio (Components 2 to 4)",
+        "href": "./#course-nbpts-ens-portfolio"
+      },
+      {
+        "id": "nbpts_gifted",
+        "title": "National Board for Gifted, Part 3: Gifted Education Mastery",
+        "href": "./#course-nbpts-gifted"
+      },
+      {
+        "id": "act",
+        "title": "ACT Preparation: English, Math, Reading and Science",
+        "href": "./#course-act"
+      },
+      {
+        "id": "sat",
+        "title": "Digital SAT Preparation: Reading and Writing and Math",
+        "href": "./#course-sat"
+      },
+      {
+        "id": "@academy.html",
+        "title": "Academic Learning Studio",
+        "href": "academy.html"
+      },
+      {
+        "id": "@ged-prep.html",
+        "title": "GED Preparation",
+        "href": "ged-prep.html"
+      }
+    ]
+  },
+  "names": {
+    "adn": "Associate Degree Nursing (ADN) Readiness",
+    "automotive": "Automotive Service Career Foundations",
+    "billing_coding": "Medical Billing and Coding Foundations",
+    "biomed_tech": "Biomedical Equipment Technology Foundations",
+    "bloodborne": "Bloodborne Pathogens Awareness",
+    "bsn": "Bachelor of Science in Nursing (BSN) Readiness",
+    "cloud_foundations": "Cloud Computing and Systems Foundations",
+    "community_health": "Community Health Worker Foundations",
+    "cybersecurity": "Cybersecurity and Digital Trust Foundations",
+    "data_analytics": "Data Analytics Foundations",
+    "database": "Database and SQL Foundations",
+    "dental_assistant": "Dental Assistant Foundations",
+    "ekg": "EKG Technician Foundations",
+    "email": "Workplace Email and Follow-up",
+    "ems": "Emergency Medical Services Career Foundations",
+    "health_admin": "Medical Office and Health Administration Foundations",
+    "hipaa": "HIPAA and Health Information Privacy Foundations",
+    "home_health": "Home Health and Personal Care Foundations",
+    "imaging": "Radiologic and Imaging Technology Foundations",
+    "industrial": "Industrial Maintenance and Automation Foundations",
+    "it_support": "IT Support and Computer Technician Foundations",
+    "lab_tech": "Medical Laboratory Technician Foundations",
+    "long_term_care": "Long-Term Care Foundations",
+    "lpn": "Practical Nursing (LPN/LVN) Foundations",
+    "media": "Checking Claims and Online Sources",
+    "medical_assistant": "Medical Assistant Foundations",
+    "mental_health": "Behavioral and Mental Health Technician Foundations",
+    "networking": "Computer Networking Foundations",
+    "ot": "Occupational Therapy and OTA Foundations",
+    "patient_care_tech": "Patient Care Technician Foundations",
+    "patient_rights": "Patient Rights, Consent and Cultural Humility",
+    "patient_safety": "Patient Safety and Infection Prevention Foundations",
+    "pharmacy_tech": "Pharmacy Technician Foundations",
+    "phlebotomy": "Phlebotomy Foundations",
+    "project_management": "Project Management Foundations",
+    "pt": "Physical Therapy and PTA Foundations",
+    "respiratory": "Respiratory Therapy Foundations",
+    "rn": "Registered Nursing (RN) Foundations",
+    "rn_bsn": "RN-to-BSN Bridge Readiness",
+    "sheets": "Spreadsheets for Everyday Decisions",
+    "sterile_processing": "Sterile Processing Foundations",
+    "surgical_tech": "Surgical Technology Foundations",
+    "utility": "Water, Utilities and Infrastructure Foundations",
+    "web_dev": "Web and Application Development Foundations",
+    "welding": "Welding and Fabrication Career Foundations"
+  }
+}

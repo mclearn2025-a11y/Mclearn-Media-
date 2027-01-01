@@ -10,7 +10,7 @@
       "11",
       "12"
     ],
-    "summary": "Learn the language of equations, functions and mathematical models. This independently accessible starter begins with linear reasoning; quadratics, exponentials and statistics are planned units, not completed lessons. Typical grade placement varies. Existing grade 9 math practice provides additional exercises; this course adds structured instruction and new questions.",
+    "summary": "Learn equations, functions, mathematical models and two-variable systems in an introductory Algebra I class. The wider curriculum roadmap remains planned, not completed grade-level or credit-bearing coverage.",
     "prerequisites": [
       "Arithmetic with signed numbers and fractions",
       "Order of operations, ratios and coordinate grids"
@@ -284,6 +284,140 @@
             "tutor": "Equal slopes alone do not make lines identical; their intercepts must also be equal."
           }
         ]
+      },
+      {
+        "title": "Two constraints, one solution: linear systems",
+        "objective": "Solve systems by substitution or elimination and interpret the feasible ordered pair.",
+        "body": [
+          "A system asks for a pair of values that makes both equations true at once. On a coordinate graph, each linear equation describes a line: crossing lines have exactly one solution, parallel distinct lines have none, and coincident lines have infinitely many.",
+          "Use substitution when an equation already isolates one variable. Replace that variable in the other equation with its equal expression; solve, substitute back and check BOTH original equations. In elimination, combine equivalent equations so one variable cancels. The remaining equation gives the other variable.",
+          "A mathematical solution can be inadmissible in a real problem: counts must be nonnegative whole numbers and measurements must obey constraints. State units and interpret the ordered pair in the order the variables were defined."
+        ],
+        "example": "At a school sale, adult tickets cost $8 and child tickets $5. Twelve visitors pay $81. Define a=adults and c=children. a+c=12, 8a+5c=81. Since c=12−a, substitute: 8a+5(12−a)=81; 3a=21, a=7, c=5. Check: 7+5=12 and 56+25=81. The solution is 7 adults and 5 children.",
+        "apply": "Create two ticket prices and a realistic total count. Choose actual adult and child counts privately, compute revenue, then hand your two givens to a partner. Solve their system, compare answers and graph the two lines.",
+        "questions": [
+          {
+            "prompt": "Solve y=2x+1 and x+y=13. Which ordered pair (x,y) satisfies both?",
+            "choices": [
+              "(6, 7)",
+              "(4, 9)",
+              "(9, 4)",
+              "(5, 8)"
+            ],
+            "answer": 1,
+            "explanation": "Substitute y=2x+1 into x+y=13: 3x+1=13. Thus x=4 and y=9; both checks work.",
+            "whyNot": [
+              "The sum is 13 but y must equal 13 when x=6.",
+              "",
+              "The variables are reversed; y should equal 19 when x=9.",
+              "The sum is 13 but y must equal 11 when x=5."
+            ],
+            "breakdown": [
+              "Replace y in x+y=13 with 2x+1.",
+              "Subtract 1 and divide by 3: x=4.",
+              "Calculate y=9 and check 4+9=13."
+            ],
+            "visual": "The lines cross at (4,9); the point is on both lines.",
+            "tutor": "Can you replace y in the second equation without changing its value?",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "x",
+                "2x+1",
+                "x+y"
+              ],
+              "rows": [
+                [
+                  "3",
+                  "7",
+                  "10"
+                ],
+                [
+                  "4",
+                  "9",
+                  "13"
+                ],
+                [
+                  "5",
+                  "11",
+                  "16"
+                ]
+              ]
+            }
+          },
+          {
+            "prompt": "Solve 3x+2y=22 and 3x−2y=2.",
+            "choices": [
+              "(4, 10)",
+              "(5, 4)",
+              "(8, 1)",
+              "(4, 5)"
+            ],
+            "answer": 3,
+            "explanation": "Adding equations cancels y: 6x=24, x=4; 12+2y=22 gives y=5.",
+            "whyNot": [
+              "The coefficient 2 must divide the value remaining for y.",
+              "3(5)+2(4)=23, not 22.",
+              "3(8)+2(1)=26, not 22.",
+              ""
+            ],
+            "breakdown": [
+              "Add equations so +2y and −2y cancel.",
+              "Solve 6x=24 to obtain x=4.",
+              "Substitute x=4, solve y=5, and check the second equation."
+            ],
+            "visual": "Stack equations; their y terms cancel and the remaining x terms sum to 6x.",
+            "tutor": "What disappears when you add the left-hand sides?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "3x+2y=22",
+                "3x−2y=2",
+                "6x=24",
+                "(4, 5)"
+              ]
+            }
+          },
+          {
+            "prompt": "At a craft stall, 10 bags cost $38. Small bags are $3 and large ones are $5. How many large bags were sold?",
+            "choices": [
+              "4 large bags",
+              "6 large bags",
+              "2 large bags",
+              "8 large bags"
+            ],
+            "answer": 0,
+            "explanation": "If L is the large-bag count, the small count is 10−L. Then 5L+3(10−L)=38, so 2L=8 and L=4.",
+            "whyNot": [
+              "",
+              "Six large and four small would cost $42.",
+              "Two large and eight small would cost $34.",
+              "Eight large and two small would cost $46."
+            ],
+            "breakdown": [
+              "Set S+L=10 and 3S+5L=38.",
+              "Substitute S=10−L into the revenue equation.",
+              "Solve L=4 and verify 6 small bags cost $18 and 4 large cost $20."
+            ],
+            "visual": "Imagine ten small bags costing $30, then exchange four for large bags at $2 extra each.",
+            "tutor": "Start by imagining every bag is the less expensive one.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "10 small: $30",
+                "Extra: $38−$30",
+                "$2 per upgrade",
+                "4 large bags"
+              ]
+            }
+          }
+        ],
+        "sources": [
+          {
+            "name": "OpenStax Elementary Algebra 2e, 5.2–5.4 (concept references)",
+            "url": "https://openstax.org/books/elementary-algebra-2e/pages/5-2-solving-systems-of-equations-by-substitution"
+          }
+        ]
       }
     ]
   },
@@ -297,7 +431,7 @@
       "11",
       "12"
     ],
-    "summary": "Develop spatial reasoning with transformations, proof, similarity, measurement and coordinate geometry. Two completed starter lessons emphasize why rules work. The full unit roadmap is planned, not a completed credit-bearing course. Existing grade 10 math practice includes geometry skills; learners may open either route independently.",
+    "summary": "Develop spatial reasoning through transformations, proof, similarity, measurement and coordinate geometry in the available introductory lessons. The wider curriculum roadmap remains planned, not completed grade-level or credit-bearing coverage.",
     "prerequisites": [
       "Algebra I readiness: solving equations, fractions, graphing points",
       "Basic angle and shape vocabulary"
@@ -566,6 +700,133 @@
             "tutor": "Choose facts that guarantee the same shape. Two matching angles do; shapes with the same perimeter can have different angles."
           }
         ]
+      },
+      {
+        "title": "Coordinates: proving with midpoints and gradients",
+        "objective": "Use midpoint, slope and distance to justify segment and quadrilateral properties.",
+        "body": [
+          "A midpoint divides a segment into two equally long pieces. Average the two x coordinates and the two y coordinates separately. Distance between (x₁,y₁) and (x₂,y₂) is the hypotenuse of a right triangle with leg lengths |Δx| and |Δy|.",
+          "Slope is vertical change divided by horizontal change. Two nonvertical distinct lines are parallel when their slopes agree. Perpendicular nonvertical lines have slope product −1; a vertical line is perpendicular to a horizontal line.",
+          "A proof needs more than a picture that looks right. Compute properties exactly and state the theorem you use. A quadrilateral whose diagonals have a common midpoint is a parallelogram."
+        ],
+        "example": "Plot A(0,0), B(6,0), C(8,4), D(2,4). AC has midpoint ((0+8)/2,(0+4)/2)=(4,2). BD has midpoint ((6+2)/2,(0+4)/2)=(4,2). Both diagonals bisect each other, so ABCD is a parallelogram. AB is horizontal of length 6, and DC is horizontal of length 6.",
+        "apply": "Mark four corners on graph paper. Create a nonrectangular parallelogram, draw its diagonals and compute their midpoints; use exact distances to investigate whether it is also a rhombus.",
+        "questions": [
+          {
+            "prompt": "Find the midpoint of the segment from (−3, 8) to (7, −2).",
+            "choices": [
+              "(5, 5)",
+              "(2, 3)",
+              "(4, 6)",
+              "(−2, 3)"
+            ],
+            "answer": 1,
+            "explanation": "Average x: (−3+7)/2=2. Average y: (8−2)/2=3.",
+            "whyNot": [
+              "These are half absolute differences, not averages.",
+              "",
+              "These are coordinate sums without dividing by two.",
+              "The sum of x coordinates is positive 4."
+            ],
+            "breakdown": [
+              "Write the midpoint formula using two coordinate averages.",
+              "Calculate x=(−3+7)/2=2.",
+              "Calculate y=(8−2)/2=3."
+            ],
+            "visual": "A point halfway along the segment has both coordinates halfway between the endpoints.",
+            "tutor": "Which numbers should you average to obtain the x coordinate?",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "Point",
+                "x",
+                "y"
+              ],
+              "rows": [
+                [
+                  "Start",
+                  "−3",
+                  "8"
+                ],
+                [
+                  "End",
+                  "7",
+                  "−2"
+                ],
+                [
+                  "Mid",
+                  "2",
+                  "3"
+                ]
+              ]
+            }
+          },
+          {
+            "prompt": "A line has slope 2/3. What is the slope of a line perpendicular to it?",
+            "choices": [
+              "3/2",
+              "−3/2",
+              "−2/3",
+              "2/3"
+            ],
+            "answer": 1,
+            "explanation": "Perpendicular nonvertical slopes multiply to −1; (2/3)(−3/2)=−1.",
+            "whyNot": [
+              "The reciprocal alone is positive and has product 1.",
+              "",
+              "Changing the sign alone yields product −4/9.",
+              "Equal slopes describe parallel nonvertical lines."
+            ],
+            "breakdown": [
+              "Recall the product condition m₁m₂=−1.",
+              "Solve (2/3)m₂=−1.",
+              "Multiply by 3/2 to obtain −3/2."
+            ],
+            "visual": "One slope rises two per run three; the perpendicular goes down three per run two.",
+            "tutor": "What must the product of the slopes equal?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "m₁ = 2/3",
+                "m₁m₂ = −1",
+                "m₂ = −3/2"
+              ]
+            }
+          },
+          {
+            "prompt": "A quadrilateral has diagonals AC and BD with identical midpoints. Which conclusion must follow?",
+            "choices": [
+              "It is a parallelogram.",
+              "It is a square.",
+              "It is a rectangle.",
+              "It is a rhombus."
+            ],
+            "answer": 0,
+            "explanation": "If the diagonals of a quadrilateral bisect each other, then it is a parallelogram. Extra measurements are needed for more specific classifications.",
+            "whyNot": [
+              "",
+              "Right angles and equal sides have not been established.",
+              "Diagonals that bisect each other do not guarantee right angles.",
+              "All four side lengths need not be equal."
+            ],
+            "breakdown": [
+              "Identify the common midpoint of both diagonals.",
+              "This means each diagonal bisects the other.",
+              "Apply the parallelogram diagonal criterion."
+            ],
+            "visual": "Both diagonal segments cross at their shared center; no right-angle or equal-side markings are given.",
+            "tutor": "Which theorem requires only the diagonals to bisect each other?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Midpoint AC = M",
+                "Midpoint BD = M",
+                "Both bisect each other",
+                "Parallelogram"
+              ]
+            }
+          }
+        ]
       }
     ]
   },
@@ -578,7 +839,7 @@
       "11",
       "12"
     ],
-    "summary": "Extend Algebra I to nonlinear families: quadratic, polynomial, exponential, logarithmic, rational and more. Starter lessons address solving quadratic equations and modeling exponential change. The proposed unit plan and existing grade 11 math practice are distinct from completed instruction.",
+    "summary": "Extend Algebra I with nonlinear relationships and foundations for quadratic and exponential models. The wider curriculum roadmap remains planned, not completed grade-level or credit-bearing coverage.",
     "prerequisites": [
       "Algebra I: equations, factoring foundations and linear functions",
       "Comfort with exponent rules and graph interpretation"
@@ -852,6 +1113,135 @@
             "tutor": "Read the log aloud: “What power of 2 makes 32?” Keep base 2 and put the answer 5 in the exponent."
           }
         ]
+      },
+      {
+        "title": "Polynomial zeros and multiplicity",
+        "objective": "Use a polynomial’s factored form to connect zeros, multiplicity and graph behavior.",
+        "body": [
+          "For a product of factors to equal zero, at least one factor must be zero. The multiplicity of a root counts how many times its linear factor appears.",
+          "At a real zero with odd multiplicity the sign changes and the graph crosses the horizontal axis; with even multiplicity it does not change sign and the graph touches and turns. A higher multiplicity can flatten the graph near the zero.",
+          "For large |x|, the highest-degree term dominates. An even-degree polynomial has both ends in the same vertical direction, and an odd degree has opposite ends. The leading coefficient fixes which way the right end goes."
+        ],
+        "example": "For p(x)=−2(x−3)²(x+1), the zeros are x=3 (multiplicity 2) and x=−1 (multiplicity 1). It touches at 3 and crosses at −1. Degree 3 and leading coefficient −2 imply left end up and right end down. At x=0, p(0)=−18, giving a check point.",
+        "apply": "Construct a factored cubic with one crossing and one touching zero. Predict its end behavior; make an input/output table on both sides of each zero to confirm your prediction.",
+        "questions": [
+          {
+            "prompt": "For f(x)=(x+2)³(x−4)², which zero is a touching zero?",
+            "choices": [
+              "x=−2",
+              "x=4",
+              "x=2",
+              "x=−4"
+            ],
+            "answer": 1,
+            "explanation": "The factor (x−4)² has even multiplicity 2, so the function keeps its sign across x=4.",
+            "whyNot": [
+              "The exponent 3 is odd, so the graph crosses there.",
+              "",
+              "The factor x+2 vanishes at −2, not 2.",
+              "The factor x−4 vanishes at 4, not −4."
+            ],
+            "breakdown": [
+              "Read both zeros from the factors.",
+              "Find the multiplicity of each zero.",
+              "Choose the even-multiplicity zero, x=4."
+            ],
+            "visual": "At −2, the curve crosses; at 4, it turns at the axis.",
+            "tutor": "Does an even power change sign when its base changes sign?",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "Zero",
+                "Power",
+                "Behavior"
+              ],
+              "rows": [
+                [
+                  "−2",
+                  "3",
+                  "Cross"
+                ],
+                [
+                  "4",
+                  "2",
+                  "Touch"
+                ]
+              ]
+            }
+          },
+          {
+            "prompt": "A polynomial has leading term −5x⁴. What happens to its graph at both far ends?",
+            "choices": [
+              "Left down, right up.",
+              "Both ends go upward.",
+              "Both ends go downward.",
+              "Left up, right down."
+            ],
+            "answer": 2,
+            "explanation": "The fourth power is positive for large positive or negative x; multiplying by −5 makes the dominant term negative at both ends.",
+            "whyNot": [
+              "That describes a positive odd-degree leading term.",
+              "That would fit a positive even-power leading coefficient.",
+              "",
+              "That describes a negative odd-degree leading term."
+            ],
+            "breakdown": [
+              "Identify the leading coefficient as −5.",
+              "Recognize that degree 4 is even.",
+              "Both positive and negative large x give a large negative leading term."
+            ],
+            "visual": "The x⁴ term has matching ends; a negative multiplier reflects both downward.",
+            "tutor": "What is the sign of x⁴ when x is very negative?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Degree 4: even",
+                "Leading coefficient −5",
+                "Left end ↓",
+                "Right end ↓"
+              ]
+            }
+          },
+          {
+            "prompt": "Which polynomial has a simple zero at −1 and a double zero at 3?",
+            "choices": [
+              "(x−1)²(x−3)",
+              "(x−1)(x+3)²",
+              "(x+1)²(x−3)",
+              "(x+1)(x−3)²"
+            ],
+            "answer": 3,
+            "explanation": "A zero r corresponds to factor x−r; a double zero repeats that factor twice.",
+            "whyNot": [
+              "It has a double zero at 1 and a simple zero at 3.",
+              "Its zeros are 1 and −3.",
+              "Its root multiplicities are reversed.",
+              ""
+            ],
+            "breakdown": [
+              "Write x−(−1)=x+1 for the simple zero.",
+              "Write (x−3)² for the double zero.",
+              "Multiply the two factors; the result is cubic."
+            ],
+            "visual": "Root cards connect −1 to one copy of x+1 and 3 to two copies of x−3.",
+            "tutor": "For zero r, which linear factor vanishes?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "−1 → x+1",
+                "3 → x−3",
+                "Repeat x−3 twice",
+                "(x+1)(x−3)²"
+              ]
+            }
+          }
+        ],
+        "sources": [
+          {
+            "name": "OpenStax Algebra and Trigonometry 2e, polynomial graphs",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/5-3-graphs-of-polynomial-functions"
+          }
+        ]
       }
     ]
   },
@@ -864,7 +1254,7 @@
       "11",
       "12"
     ],
-    "summary": "Study angles, triangle ratios and circular motion as an independent math subject. This starter covers right-triangle ratios and unit-circle/periodic-function foundations. It is a supplemental pathway, not a claim that Mississippi mandates a separate trigonometry course or that the listed planned units are fully developed.",
+    "summary": "Study right-triangle ratios, radians, circular motion and trigonometric functions in a supplemental introductory class. The wider curriculum roadmap remains planned, not completed grade-level or credit-bearing coverage.",
     "prerequisites": [
       "Geometry: similarity and right triangles",
       "Algebra II readiness: equations, graphs and radicals"
@@ -1137,6 +1527,140 @@
             "tutor": "Negative 5 flips the wave but the amplitude is positive 5. Move 5 up and down from the midline 2."
           }
         ]
+      },
+      {
+        "title": "Modeling a repeating wave with sine and cosine",
+        "objective": "Determine amplitude, midline, period and extrema of sinusoidal models.",
+        "body": [
+          "For y=A sin(Bx)+D or y=A cos(Bx)+D with nonzero B and x in radians, amplitude is |A|, midline is y=D, and period is 2π/|B|. The range is [D−|A|,D+|A|].",
+          "A model of a repeating quantity often starts with the measured high and low. Their average is the midline; half the high-low difference is the amplitude. Choose the period from the measured repeat time.",
+          "Phase determines the starting position. Positive cosine starts at the maximum when the phase is zero; positive sine starts at the midline moving upward. State time and measurement units."
+        ],
+        "example": "A rotating ride varies from 2 m to 18 m and completes a turn every 24 seconds. Amplitude=(18−2)/2=8, midline=(18+2)/2=10, B=2π/24=π/12. Starting at the highest point, h(t)=10+8 cos(πt/12). At t=12 s, h=10−8=2 m; at t=6 s, h=10 m.",
+        "apply": "Wave a ribbon or observe a safe repeating animation. Record time at a high, midline and low point. Sketch one period; calculate amplitude and midline, then explain the limitations of the sinusoid.",
+        "questions": [
+          {
+            "prompt": "For y=3 sin(2x)−1 with x in radians, what are amplitude and period?",
+            "choices": [
+              "Amplitude 1; period π",
+              "Amplitude 2; period 3π",
+              "Amplitude 3; period 2π",
+              "Amplitude 3; period π"
+            ],
+            "answer": 3,
+            "explanation": "A=3 so amplitude 3. B=2 so period 2π/2=π.",
+            "whyNot": [
+              "The −1 shifts the midline; it does not set amplitude.",
+              "The 2 controls the period, not the amplitude.",
+              "The factor 2 halves the ordinary sine period.",
+              ""
+            ],
+            "breakdown": [
+              "Read coefficient A=3.",
+              "Read frequency coefficient B=2.",
+              "Use |A|=3 and 2π/|B|=π."
+            ],
+            "visual": "A sine wave spans one repeat over π units and moves 3 above and below −1.",
+            "tutor": "Which coefficient changes the wave’s horizontal stretch?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "A = 3",
+                "B = 2",
+                "2π / 2 = π",
+                "Amplitude 3, period π"
+              ]
+            }
+          },
+          {
+            "prompt": "A water-level model has maximum 12 cm and minimum 4 cm. Find its midline and amplitude.",
+            "choices": [
+              "Midline 4 cm; amplitude 8 cm",
+              "Midline 8 cm; amplitude 4 cm",
+              "Midline 8 cm; amplitude 8 cm",
+              "Midline 12 cm; amplitude 4 cm"
+            ],
+            "answer": 1,
+            "explanation": "The center is (12+4)/2=8 cm, and half the difference is (12−4)/2=4 cm.",
+            "whyNot": [
+              "The low value is not the center, and the full span is not amplitude.",
+              "",
+              "The amplitude is half the peak-to-trough distance.",
+              "The maximum is not the average of maximum and minimum."
+            ],
+            "breakdown": [
+              "Average the peak and trough: 16/2=8.",
+              "Subtract to find the full vertical span: 8.",
+              "Divide the span by 2 to find amplitude 4."
+            ],
+            "visual": "The midpoint line sits exactly halfway from 4 to 12 cm.",
+            "tutor": "Draw the high and low as two horizontal lines. Where is their center?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "High 12 cm",
+                "Center 8 cm",
+                "Low 4 cm",
+                "Half span 4 cm"
+              ]
+            }
+          },
+          {
+            "prompt": "For h(t)=6+2 cos(πt/5), t in seconds, when is the first minimum for t≥0?",
+            "choices": [
+              "10 seconds",
+              "0 seconds",
+              "2.5 seconds",
+              "5 seconds"
+            ],
+            "answer": 3,
+            "explanation": "Period is 2π/(π/5)=10 s. Positive cosine reaches its minimum halfway through the first period, at 5 s.",
+            "whyNot": [
+              "A full period returns to the maximum.",
+              "Cosine starts at 1, giving the maximum.",
+              "At a quarter period cosine is 0 and height is on its midline.",
+              ""
+            ],
+            "breakdown": [
+              "Compute the period 10 s.",
+              "Recognize cosine starts at its maximum.",
+              "Half of the period is 5 s; cos(π)=−1."
+            ],
+            "visual": "The heights at t=0,2.5,5,10 seconds are 8,6,4,8.",
+            "tutor": "When does positive cosine first reach −1?",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "t (s)",
+                "h"
+              ],
+              "rows": [
+                [
+                  "0",
+                  "8"
+                ],
+                [
+                  "2.5",
+                  "6"
+                ],
+                [
+                  "5",
+                  "4"
+                ],
+                [
+                  "10",
+                  "8"
+                ]
+              ]
+            }
+          }
+        ],
+        "sources": [
+          {
+            "name": "OpenStax Algebra and Trigonometry 2e, chapter 8 key concepts",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/8-key-concepts"
+          }
+        ]
       }
     ]
   },
@@ -1148,7 +1672,7 @@
       "11",
       "12"
     ],
-    "summary": "Prepare for advanced function modeling and calculus. The starter covers polynomial/rational features and function composition/inverses. The listed units outline future work; not an authorized or comprehensive AP Precalculus course. Existing grade 12 math practice offers related skills independently.",
+    "summary": "Prepare for advanced function modeling and calculus through introductory practice with function families and composition. The wider curriculum roadmap remains planned, not completed grade-level or credit-bearing coverage.",
     "prerequisites": [
       "Completed or comparable Algebra II and geometry",
       "Trigonometry readiness with radians and unit-circle definitions"
@@ -1421,6 +1945,140 @@
             "tutor": "Use the horizontal line test. y=4 hits the full parabola twice, but the nonnegative branch once."
           }
         ]
+      },
+      {
+        "title": "Exponential decay and inverse logarithms",
+        "objective": "Build an exponential model from a repeated percentage and use logarithms to solve a target time.",
+        "body": [
+          "An exponential model y=a bᵗ changes by the same multiplicative factor b per unit of t. The initial quantity is a. A fractional factor 0<b<1 represents decay; a factor b>1 represents growth.",
+          "Percent changes act on the CURRENT quantity, not the original quantity each time. A decrease of r% has factor 1−r/100; an increase has factor 1+r/100.",
+          "Logarithms invert exponential functions. For target T>0, solve a bᵗ=T as t=ln(T/a)/ln(b), provided a>0, b>0 and b≠1. A continuous-model time may need rounding UP to the first whole time interval at which a threshold is crossed."
+        ],
+        "example": "A hypothetical rechargeable device’s charge decreases 15% each hour of a repeated test. Starting at 100 units, C(t)=100(0.85)ᵗ. After two hours: C(2)=72.25. To reach 50 units, t=ln(0.50)/ln(0.85)≈4.265 hours. The first whole-hour reading at or below 50 is hour 5. This fixed-factor model is an approximation, not a battery guarantee.",
+        "apply": "Choose a starting quantity and decay factor. Make a four-row table and solve an independent half-life prediction with a logarithm. Compare the predicted and table values; distinguish continuous time from scheduled whole-hour checks.",
+        "questions": [
+          {
+            "prompt": "An account in a hypothetical model grows by 8% per year from $250. What expression describes the value after t years?",
+            "choices": [
+              "250(1.08)ᵗ",
+              "250+0.08t",
+              "250(0.08)ᵗ",
+              "250(1.8)ᵗ"
+            ],
+            "answer": 0,
+            "explanation": "The starting value is 250; adding 8% gives a yearly factor 1.08.",
+            "whyNot": [
+              "",
+              "That adds $0.08 each year instead of multiplying.",
+              "That retains only 8% each year, not adds 8%.",
+              "A factor 1.8 represents growth of 80%."
+            ],
+            "breakdown": [
+              "Identify a=250.",
+              "Convert 8% to 0.08 and add 1.",
+              "Apply the same multiplier t times."
+            ],
+            "visual": "The next value is always 1.08 times the one before.",
+            "tutor": "What percentage is kept plus added each year?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Start $250",
+                "Multiply by 1.08",
+                "Repeat each year",
+                "250(1.08)ᵗ"
+              ]
+            }
+          },
+          {
+            "prompt": "A model A(t)=80(1/2)ᵗ halves every day. When does A(t) first equal 10?",
+            "choices": [
+              "3 days",
+              "2 days",
+              "4 days",
+              "8 days"
+            ],
+            "answer": 0,
+            "explanation": "80→40→20→10 requires three equal time steps.",
+            "whyNot": [
+              "",
+              "Two halvings leave 20.",
+              "Four halvings leave 5; it reached 10 earlier.",
+              "Eight is the initial-to-target ratio, not the number of halvings."
+            ],
+            "breakdown": [
+              "Set (1/2)ᵗ=10/80=1/8.",
+              "Write (1/2)³=1/8.",
+              "The exponents match, so t=3 days."
+            ],
+            "visual": "The table shows the repeated halving process.",
+            "tutor": "Try counting steps rather than subtracting a constant amount.",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "Days",
+                "A"
+              ],
+              "rows": [
+                [
+                  "0",
+                  "80"
+                ],
+                [
+                  "1",
+                  "40"
+                ],
+                [
+                  "2",
+                  "20"
+                ],
+                [
+                  "3",
+                  "10"
+                ]
+              ]
+            }
+          },
+          {
+            "prompt": "Solve 7(1.4)ᵗ=21 for t. Which expression is exact?",
+            "choices": [
+              "ln(21)/ln(1.4)",
+              "ln(3)/ln(1.4)",
+              "ln(1.4)/ln(3)",
+              "ln(3)−ln(1.4)"
+            ],
+            "answer": 1,
+            "explanation": "Divide by 7 to get 1.4ᵗ=3. Taking logs yields t ln(1.4)=ln(3), so divide.",
+            "whyNot": [
+              "The initial coefficient must first be divided out.",
+              "",
+              "This reverses numerator and denominator.",
+              "The power rule leads to division, not subtraction."
+            ],
+            "breakdown": [
+              "Isolate 1.4ᵗ=3.",
+              "Take natural logs of both sides.",
+              "Divide by ln(1.4) to solve t."
+            ],
+            "visual": "The inverse logarithm unlocks the exponent after the initial factor is removed.",
+            "tutor": "What must you do before applying the logarithm?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "7(1.4)ᵗ=21",
+                "1.4ᵗ=3",
+                "t ln(1.4)=ln(3)",
+                "ln(3)/ln(1.4)"
+              ]
+            }
+          }
+        ],
+        "sources": [
+          {
+            "name": "OpenStax Algebra and Trigonometry 2e, logarithmic functions",
+            "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/6-4-graphs-of-logarithmic-functions"
+          }
+        ]
       }
     ]
   },
@@ -1432,7 +2090,7 @@
       "11",
       "12"
     ],
-    "summary": "Study local change and accumulation with limits, derivatives and integrals. Three completed original starter lessons introduce the main connections; the rest of the proposed course outline requires development. This is not AP authorization, AP prep certification or a college-credit course.",
+    "summary": "Study introductory ideas about local change, limits, derivatives and accumulation; this is not an AP-authorized or college-credit course. The wider curriculum roadmap remains planned, not completed grade-level or credit-bearing coverage.",
     "prerequisites": [
       "Algebra II fluency including factoring, rational functions and exponents",
       "Precalculus: function analysis, trigonometry in radians, logarithms and composition"
@@ -1819,6 +2477,136 @@
             "tutor": "If the question asks net change, preserve the sign. Total geometric area instead adds magnitudes or integrates the absolute value."
           }
         ]
+      },
+      {
+        "title": "Optimization: compare critical points and endpoints",
+        "objective": "Construct a one-variable model and locate its absolute extrema on a specified closed interval.",
+        "body": [
+          "For a continuous function on a closed finite interval, absolute extrema occur at endpoints or interior critical points. A critical point is an interior point where the derivative is zero or undefined; it is a candidate, not a guarantee of an extremum.",
+          "For a differentiable objective, derive the function using the constraint, identify the feasible interval, find critical points and compare objective values at all valid candidates. A first derivative sign change shows a local extremum; it does not substitute for global endpoint comparison.",
+          "Optimization answers must address the original situation with units and constraints. If an endpoint represents a physically impossible degenerate case, state that limitation; if the interval is open, an extremum might not be attained."
+        ],
+        "example": "A garden borders a wall. Twenty-four meters of fence cover two widths x and one length y, so y=24−2x. Area A(x)=x(24−2x) on [0,12], including degenerate mathematical endpoints. A′=24−4x=0 gives x=6. Compare A(0)=0, A(6)=72 m², A(12)=0. The usable maximum is width 6 m and length 12 m.",
+        "apply": "With 30 units of fence, model a rectangle against a wall. Find derivative, domain and all candidate values. Use graph paper to compare three nearby dimensions and explain why the exact maximum beats them.",
+        "questions": [
+          {
+            "prompt": "On [0,6], f(x)=−x²+8x. Where does its absolute maximum occur?",
+            "choices": [
+              "x=0",
+              "x=4",
+              "x=6",
+              "x=8"
+            ],
+            "answer": 1,
+            "explanation": "Set f′=−2x+8=0 at x=4. Compare f(0)=0, f(4)=16, f(6)=12.",
+            "whyNot": [
+              "The value there is 0, not the largest comparison value.",
+              "",
+              "Its value 12 is smaller than f(4)=16.",
+              "This lies outside the specified domain."
+            ],
+            "breakdown": [
+              "Find the interior critical point x=4.",
+              "Evaluate both endpoints and that critical point.",
+              "Select the candidate yielding the largest value."
+            ],
+            "visual": "A downward-opening parabola peaks at the interior critical point.",
+            "tutor": "Have you checked both endpoints as well as the derivative zero?",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "x",
+                "f(x)"
+              ],
+              "rows": [
+                [
+                  "0",
+                  "0"
+                ],
+                [
+                  "4",
+                  "16"
+                ],
+                [
+                  "6",
+                  "12"
+                ]
+              ]
+            }
+          },
+          {
+            "prompt": "A rectangle has perimeter 36 m. If its width is x and length is 18−x, which width gives maximum area?",
+            "choices": [
+              "9 m",
+              "18 m",
+              "6 m",
+              "12 m"
+            ],
+            "answer": 0,
+            "explanation": "A=x(18−x), A′=18−2x. The critical point x=9 yields area 81 m²; both degenerate endpoints give zero.",
+            "whyNot": [
+              "",
+              "The length would be zero and area zero.",
+              "The area would be 72 m², smaller than 81 m² at 9 m.",
+              "It has area 72 m² and does not maximize it."
+            ],
+            "breakdown": [
+              "Write A(x)=18x−x² for 0≤x≤18.",
+              "Set 18−2x=0: x=9.",
+              "Compare A(9)=81 with the endpoint areas 0."
+            ],
+            "visual": "A square uses the fixed perimeter to maximize the rectangle’s area.",
+            "tutor": "Express area using x only before differentiating.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "A=x(18−x)",
+                "A′=18−2x",
+                "x=9, length 9",
+                "Area 81 m²"
+              ]
+            }
+          },
+          {
+            "prompt": "Why must endpoints also be compared when optimizing a continuous function on a closed interval?",
+            "choices": [
+              "Critical points never give extrema.",
+              "Every endpoint has zero derivative.",
+              "Every endpoint is the global minimum.",
+              "A global extremum may occur there."
+            ],
+            "answer": 3,
+            "explanation": "The extreme value theorem ensures maxima and minima on a closed interval for a continuous function, but they can occur at boundaries or interior candidates.",
+            "whyNot": [
+              "Many extrema occur at interior critical points.",
+              "Endpoint derivatives need not be zero.",
+              "Endpoints can instead be maxima or neither.",
+              ""
+            ],
+            "breakdown": [
+              "List permitted endpoint values.",
+              "Find valid interior critical points.",
+              "Compare all their objective values rather than derivative values."
+            ],
+            "visual": "An increasing function reaches its maximum at the right endpoint even with no interior derivative zero.",
+            "tutor": "Consider f(x)=x on [1,3]. Where is the largest value?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Closed interval",
+                "Interior candidates",
+                "Two endpoints",
+                "Compare values"
+              ]
+            }
+          }
+        ],
+        "sources": [
+          {
+            "name": "OpenStax Calculus Volume 1, applied optimization",
+            "url": "https://openstax.org/books/calculus-volume-1/pages/4-7-applied-optimization-problems"
+          }
+        ]
       }
     ]
   },
@@ -1831,7 +2619,7 @@
       "11",
       "12"
     ],
-    "summary": "Learn to describe data, reason about uncertainty and evaluate how evidence is collected. Three original starter lessons cover data summaries, study design and introductory probability. The proposed inference and regression units are not yet delivered. This is not an authorized AP Statistics course or official exam preparation certification.",
+    "summary": "Practice describing data, uncertainty and evidence in an introductory statistics class. Full inference and regression coverage remains under development. The wider curriculum roadmap remains planned, not completed grade-level or credit-bearing coverage.",
     "prerequisites": [
       "Arithmetic with fractions, percentages and decimals",
       "Algebra I: equations, graphs and basic functions"
@@ -2218,6 +3006,139 @@
             "tutor": "The conditional bar means “given.” The denominator is the 24 people satisfying the condition, not all 60 visitors."
           }
         ]
+      },
+      {
+        "title": "Expected value for discrete random variables",
+        "objective": "Check a discrete probability distribution and interpret its weighted long-run mean.",
+        "body": [
+          "A discrete random variable assigns a numerical value to each outcome of an experiment; its probability distribution lists possible values and their probabilities. Every probability is at least zero and the probabilities sum to one.",
+          "Expected value E(X)=ΣxP(X=x) weights each possible value by its probability. It is the distribution’s mean, not a prediction that one observation equals the mean.",
+          "Expected value describes what repeated comparable trials average toward if conditions are stable; actual short-run results vary. Choosing a model requires transparent assumptions and good data."
+        ],
+        "example": "A hypothetical call center receives 0, 1 or 2 calls in a short window with probabilities 0.2, 0.5 and 0.3. The probabilities sum to one. E(X)=0(0.2)+1(0.5)+2(0.3)=1.1 calls. The number 1.1 is a long-run mean, not a possible exact count in one window.",
+        "apply": "Put ten slips in a cup: two marked 0, five marked 1, three marked 2. Calculate the theoretical mean from counts. Draw a slip, record and replace it 30 times. Compare your observed average with the expectation and discuss sampling variation.",
+        "questions": [
+          {
+            "prompt": "X takes values 0, 1, 3 with probabilities 0.4, 0.4, 0.2. What is E(X)?",
+            "choices": [
+              "0.6",
+              "1.33",
+              "1.0",
+              "1.4"
+            ],
+            "answer": 2,
+            "explanation": "E(X)=0(0.4)+1(0.4)+3(0.2)=0+0.4+0.6=1.0.",
+            "whyNot": [
+              "That counts only the contribution of X=3.",
+              "That is the unweighted mean of 0,1,3.",
+              "",
+              "That does not correctly multiply each outcome by its probability."
+            ],
+            "breakdown": [
+              "Multiply each value by its probability.",
+              "The contributions are 0, 0.4, 0.6.",
+              "Add the contributions to obtain 1.0."
+            ],
+            "visual": "Each row includes its probability-weighted amount.",
+            "tutor": "What is the weighted contribution when X=3?",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "x",
+                "P(x)",
+                "xP(x)"
+              ],
+              "rows": [
+                [
+                  "0",
+                  "0.4",
+                  "0"
+                ],
+                [
+                  "1",
+                  "0.4",
+                  "0.4"
+                ],
+                [
+                  "3",
+                  "0.2",
+                  "0.6"
+                ]
+              ]
+            }
+          },
+          {
+            "prompt": "A proposed probability table lists 0.15, 0.45 and p for the only three outcomes. What must p equal?",
+            "choices": [
+              "0.30",
+              "0.60",
+              "0.40",
+              "0.55"
+            ],
+            "answer": 2,
+            "explanation": "Probabilities must sum to 1. Thus p=1−0.15−0.45=0.40.",
+            "whyNot": [
+              "The three probabilities would total 0.90.",
+              "That is the combined probability of the first two outcomes.",
+              "",
+              "The three probabilities would total 1.15."
+            ],
+            "breakdown": [
+              "Add the known probabilities: 0.60.",
+              "Subtract the sum from 1.",
+              "Verify all probabilities are nonnegative and total 1."
+            ],
+            "visual": "The full probability mass is one; the remaining share is forty hundredths.",
+            "tutor": "What portion is already accounted for?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Total = 1",
+                "Known = 0.60",
+                "Remaining = 0.40"
+              ]
+            }
+          },
+          {
+            "prompt": "If a distribution has E(X)=2.7 children per family, what does that mean?",
+            "choices": [
+              "Every family has 2.7 children.",
+              "The weighted mean is 2.7 children.",
+              "Most families have 3 children.",
+              "Exactly 70% have 3 children."
+            ],
+            "answer": 1,
+            "explanation": "Expected value is a weighted mean across possible outcomes; it need not be a possible individual outcome or identify the mode.",
+            "whyNot": [
+              "Individual child counts are whole numbers.",
+              "",
+              "The mean alone does not identify the most common count.",
+              "Many different distributions can have the same mean."
+            ],
+            "breakdown": [
+              "Identify the statistic as a probability-weighted mean.",
+              "Distinguish the single-observation counts from the mean.",
+              "Do not infer the shape or mode from the mean alone."
+            ],
+            "visual": "Many integer counts can produce a fractional average.",
+            "tutor": "Can the mean of two whole-number counts be a fraction?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Individual whole counts",
+                "Weight by probability",
+                "Mean may be fractional",
+                "Mean ≠ mode"
+              ]
+            }
+          }
+        ],
+        "sources": [
+          {
+            "name": "OpenStax Introductory Statistics 2e, expected value",
+            "url": "https://openstax.org/books/introductory-statistics-2e/pages/4-2-mean-or-expected-value-and-standard-deviation"
+          }
+        ]
       }
     ]
   },
@@ -2235,7 +3156,7 @@
       "11",
       "12"
     ],
-    "summary": "Build confidence in number sense, arithmetic and everyday problem solving at any grade.",
+    "summary": "Build confidence in number sense, arithmetic and everyday problem solving in an introductory class. The wider curriculum roadmap remains planned, not completed grade-level or credit-bearing coverage.",
     "prerequisites": [
       "Basic counting and place value"
     ],
@@ -2413,6 +3334,251 @@
             ]
           }
         ]
+      },
+      {
+        "title": "Measure length, perimeter and area",
+        "objective": "Distinguish perimeter from area and calculate them using compatible units.",
+        "body": [
+          "Perimeter measures the distance around a flat shape; area measures the amount of surface inside its boundary. A rectangle has perimeter 2(length+width) and area length×width.",
+          "Length and perimeter use ordinary units (cm, m, ft); area uses square units (cm², m², ft²). Convert all lengths to the same unit before multiplying or adding.",
+          "Estimate first and label answers. A change of scale affects perimeter and area differently: doubling both side lengths doubles perimeter but multiplies area by four."
+        ],
+        "example": "A noticeboard is 120 cm long and 80 cm tall. P=2(120+80)=400 cm=4 m; A=120×80=9600 cm². If converting to metres first, A=1.2×0.8=0.96 m². The two area values agree because 1 m²=10,000 cm².",
+        "apply": "Measure a rectangular book or table. Record length and width in cm, calculate edging needed and surface area, then repeat after converting both sides to metres. Verify with a ruler or square-grid drawing.",
+        "questions": [
+          {
+            "prompt": "A rectangular mat is 9 ft long and 4 ft wide. What is its perimeter?",
+            "choices": [
+              "26 ft",
+              "36 ft",
+              "13 ft",
+              "18 ft"
+            ],
+            "answer": 0,
+            "explanation": "Two 9-foot sides and two 4-foot sides give 2(9+4)=26 feet.",
+            "whyNot": [
+              "",
+              "That is the product of the sides, used for area.",
+              "That counts only one length and one width.",
+              "That counts the two long sides but omits the short ones."
+            ],
+            "breakdown": [
+              "Identify both pairs of opposite sides.",
+              "Add 9+4=13 for one length-width pair.",
+              "Double 13 for all four sides, including the unit."
+            ],
+            "visual": "Walk around a rectangle: 9+4+9+4 feet.",
+            "tutor": "Which calculation describes the edge, not the inside?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "9 ft + 4 ft",
+                "One pair = 13 ft",
+                "Two pairs = 26 ft"
+              ]
+            }
+          },
+          {
+            "prompt": "A rectangle is 2 m wide and 150 cm long. What is its area in square metres?",
+            "choices": [
+              "3 m²",
+              "300 m²",
+              "3.5 m²",
+              "0.3 m²"
+            ],
+            "answer": 0,
+            "explanation": "150 cm=1.5 m, so multiply 2 m×1.5 m=3 m².",
+            "whyNot": [
+              "",
+              "This uses centimetres as though they were metres.",
+              "Adding dimensions does not find area.",
+              "150 cm is 1.5 m, not 0.15 m."
+            ],
+            "breakdown": [
+              "Convert 150 cm to 1.5 m.",
+              "Multiply compatible lengths: 2×1.5.",
+              "Label the area in square metres."
+            ],
+            "visual": "Two metre-wide strips each measure 1.5 square metres.",
+            "tutor": "How many centimetres make one metre?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "150 cm = 1.5 m",
+                "Width 2 m",
+                "2 × 1.5",
+                "Area 3 m²"
+              ]
+            }
+          },
+          {
+            "prompt": "A 5 cm by 3 cm rectangle is enlarged to 10 cm by 6 cm. How does its area change?",
+            "choices": [
+              "It becomes four times as large.",
+              "It becomes twice as large.",
+              "It becomes three times as large.",
+              "It stays the same."
+            ],
+            "answer": 0,
+            "explanation": "Original area is 5×3=15 cm². New area is 10×6=60 cm²; 60/15=4.",
+            "whyNot": [
+              "",
+              "Doubling both dimensions doubles perimeter, not area.",
+              "The areas are 15 and 60, whose ratio is 4.",
+              "The surface grows when both dimensions are doubled."
+            ],
+            "breakdown": [
+              "Calculate original area 15.",
+              "Calculate enlarged area 60.",
+              "Divide 60 by 15 to find scale factor 4."
+            ],
+            "visual": "A doubled rectangle contains four copies of the original rectangle.",
+            "tutor": "Both dimensions are doubled. What happens to their product?",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "Size",
+                "Area"
+              ],
+              "rows": [
+                [
+                  "5 × 3",
+                  "15"
+                ],
+                [
+                  "10 × 6",
+                  "60"
+                ],
+                [
+                  "60 ÷ 15",
+                  "4 times"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "title": "Read data and compare with median, mean and range",
+        "objective": "Read a small numerical data set, compute summaries and explain the effect of a large or small observation.",
+        "body": [
+          "Data are collected observations. Sort numerical values to see the center and spread. The mean is total divided by the number of observations. The median is the middle value when sorted, or the average of the two middle values for an even count.",
+          "Range is the difference between largest and smallest values. The mode is the value appearing most often, but not every data set has a unique mode. Mark the units and choose a useful summary for the question being asked.",
+          "A very large or small value can stretch the range and change the mean more than the median. Do not remove a value just because it is surprising; check whether it was recorded correctly and report any limitations."
+        ],
+        "example": "Five classmates read 10, 12, 12, 16 and 30 minutes. Total=80, mean=16 minutes, median=12, unique mode=12, range=20. If the last observation were recorded as 50 minutes instead, the mean would become 20 and range 40, but median would stay 12.",
+        "apply": "Ask five volunteers for a nonprivate numerical quantity, such as how many letters are in a chosen fruit name. Sort the counts, find mean, median and range, and show them in a simple dot plot. Change one high count and compare summaries.",
+        "questions": [
+          {
+            "prompt": "The daily step totals in hundreds are 4, 7, 5, 6, 8. What is the mean in hundreds?",
+            "choices": [
+              "6 hundreds",
+              "5 hundreds",
+              "30 hundreds",
+              "4 hundreds"
+            ],
+            "answer": 0,
+            "explanation": "The sum is 30 hundreds, divided by 5 days gives 6 hundreds.",
+            "whyNot": [
+              "",
+              "This is a data value but not total divided by count.",
+              "That is the sum before dividing by the five days.",
+              "That is the smallest value, not the average."
+            ],
+            "breakdown": [
+              "Add 4+7+5+6+8=30.",
+              "Count five observations.",
+              "Divide 30 by 5 to get 6 hundreds."
+            ],
+            "visual": "Five observations share a total of 30 hundreds equally as 6 per observation.",
+            "tutor": "What must you divide the total by?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Total 30 hundreds",
+                "Five observations",
+                "30 ÷ 5 = 6"
+              ]
+            }
+          },
+          {
+            "prompt": "What is the median of 6, 12, 1, 7, 9, 3?",
+            "choices": [
+              "7",
+              "6.5",
+              "6",
+              "9"
+            ],
+            "answer": 1,
+            "explanation": "Sort the values: 1,3,6,7,9,12. Average the third and fourth values: (6+7)/2=6.5.",
+            "whyNot": [
+              "Seven is one middle value of the sorted list, but not the average of both.",
+              "",
+              "Six is the other middle value; the count is even.",
+              "Nine is outside the two middle positions of the sorted list."
+            ],
+            "breakdown": [
+              "Sort the values in increasing order.",
+              "Count six values and choose positions 3 and 4.",
+              "Average 6 and 7 to obtain 6.5."
+            ],
+            "visual": "The center lies halfway between 6 and 7 rather than at a single observed value.",
+            "tutor": "Six values have two middle positions. Which positions are they?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "1, 3, 6, 7, 9, 12",
+                "Middle: 6 and 7",
+                "(6+7) ÷ 2",
+                "Median 6.5"
+              ]
+            }
+          },
+          {
+            "prompt": "The numbers are 3, 5, 7, 9, 11. Replace 11 with 31. Which statement is true?",
+            "choices": [
+              "Both median and range stay the same.",
+              "The median grows to 9; the range stays the same.",
+              "The median stays 7; the range grows.",
+              "The median falls to 5; the range shrinks."
+            ],
+            "answer": 2,
+            "explanation": "After replacement, the sorted list is 3,5,7,9,31. Middle stays 7, while range changes from 11−3=8 to 31−3=28.",
+            "whyNot": [
+              "The maximum rises from 11 to 31, so the range grows.",
+              "The middle observation is still 7 and the maximum changes.",
+              "",
+              "The order is preserved except for the larger final number."
+            ],
+            "breakdown": [
+              "Sort original and modified lists.",
+              "Identify the third value in both as 7.",
+              "Compare ranges 8 and 28."
+            ],
+            "visual": "The middle observation stays in place while the upper endpoint moves far away.",
+            "tutor": "Which summary uses only the middle position, and which uses both ends?",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "Metric",
+                "Before",
+                "After"
+              ],
+              "rows": [
+                [
+                  "Median",
+                  "7",
+                  "7"
+                ],
+                [
+                  "Range",
+                  "8",
+                  "28"
+                ]
+              ]
+            }
+          }
+        ]
       }
     ]
   },
@@ -2430,7 +3596,7 @@
       "11",
       "12"
     ],
-    "summary": "Bridge arithmetic and algebra using integers, expressions, equations, ratios and introductory functions.",
+    "summary": "Bridge arithmetic and algebra through integers, expressions, equations, ratios and introductory functions. The wider curriculum roadmap remains planned, not completed grade-level or credit-bearing coverage.",
     "prerequisites": [
       "Whole-number operations and basic fraction understanding"
     ],
@@ -2606,6 +3772,285 @@
               "",
               "14 is the value of 2x, not x."
             ]
+          }
+        ]
+      },
+      {
+        "title": "Equivalent ratios and proportional reasoning",
+        "objective": "Find unit rates and use them to solve proportional problems.",
+        "body": [
+          "A ratio compares two quantities in a specified order. Equivalent ratios multiply or divide both quantities by the same nonzero factor. A unit rate compares a quantity with one unit of another quantity.",
+          "A proportional relationship has constant y/x for positive x and can be written y=kx. When x is zero, y is zero. A fixed starting fee makes total cost nonproportional even when each added unit costs the same.",
+          "Use a ratio table, unit-rate calculation or equation. Keep the quantities in the same order and label units so you can tell whether the rate means dollars per item or items per dollar."
+        ],
+        "example": "Three identical notebooks cost $6.75, so one costs 6.75÷3=$2.25. At the same rate eight cost 8×2.25=$18. A table pairs 3→6.75, 1→2.25, 8→18. The rate is $2.25 per notebook, not 2.25 notebooks per dollar.",
+        "apply": "Use an actual or invented store label with the same price per item. Create a ratio table for 1, 3, 5 and 10 items; graph the ordered pairs. Then add a $2 delivery fee and explain why the second graph is not proportional.",
+        "questions": [
+          {
+            "prompt": "A recipe uses 4 cups of flour for 10 servings. At the same ratio, how much flour is needed for 15 servings?",
+            "choices": [
+              "8 cups",
+              "4.5 cups",
+              "9 cups",
+              "6 cups"
+            ],
+            "answer": 3,
+            "explanation": "The servings multiplier is 15/10=1.5. Multiply 4 cups by 1.5 to get 6 cups.",
+            "whyNot": [
+              "Doubling the flour would correspond to 20 servings.",
+              "That does not apply the same scale factor to the flour.",
+              "Adding 5 cups because servings rise by 5 ignores the ratio.",
+              ""
+            ],
+            "breakdown": [
+              "Write the given ratio as 4 cups to 10 servings.",
+              "Find that servings are multiplied by 1.5.",
+              "Multiply cups by 1.5 to obtain 6."
+            ],
+            "visual": "A ratio table scales both quantities by the same factor.",
+            "tutor": "What number multiplies 10 to make 15?",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "Servings",
+                "Cups"
+              ],
+              "rows": [
+                [
+                  "10",
+                  "4"
+                ],
+                [
+                  "5",
+                  "2"
+                ],
+                [
+                  "15",
+                  "6"
+                ]
+              ]
+            }
+          },
+          {
+            "prompt": "A cyclist travels 18 miles in 1.5 hours at a constant speed. What is the unit rate?",
+            "choices": [
+              "12 miles per hour",
+              "27 miles per hour",
+              "0.083 miles per hour",
+              "18 miles per hour"
+            ],
+            "answer": 0,
+            "explanation": "Divide distance by time: 18÷1.5=12 miles per hour.",
+            "whyNot": [
+              "",
+              "This multiplies distance by hours instead of dividing.",
+              "This reverses the requested ratio.",
+              "That ignores the elapsed 1.5 hours."
+            ],
+            "breakdown": [
+              "Identify distance 18 miles and time 1.5 h.",
+              "Divide miles by hours, 18÷1.5.",
+              "State speed as 12 miles per hour."
+            ],
+            "visual": "One hour at this rate covers 12 miles; half an hour adds 6.",
+            "tutor": "Which quantity belongs in the denominator of miles per hour?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "18 miles",
+                "÷ 1.5 hours",
+                "12 miles per hour"
+              ]
+            }
+          },
+          {
+            "prompt": "Which rule represents a proportional relationship between x and y?",
+            "choices": [
+              "y=4x+2",
+              "y=4x",
+              "y=x²",
+              "y=4−x"
+            ],
+            "answer": 1,
+            "explanation": "The rule y=4x has constant y/x=4 for x≠0 and passes through (0,0).",
+            "whyNot": [
+              "The fixed starting value 2 means the rule does not pass through the origin.",
+              "",
+              "For positive x, y/x=x varies.",
+              "The ratio y/x varies and the intercept is 4."
+            ],
+            "breakdown": [
+              "Check whether y=kx with a constant multiplier.",
+              "For y=4x, divide y by x to obtain 4.",
+              "At x=0, y=0, which confirms the origin condition."
+            ],
+            "visual": "Inputs and outputs are 1→4, 2→8, 3→12, with the same ratio 4.",
+            "tutor": "What is y when x is zero?",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "x",
+                "y",
+                "y/x"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "4",
+                  "4"
+                ],
+                [
+                  "2",
+                  "8",
+                  "4"
+                ],
+                [
+                  "3",
+                  "12",
+                  "4"
+                ]
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "title": "Coordinates, patterns and a rule on the graph",
+        "objective": "Plot ordered pairs, compare changes and connect a table to an equation.",
+        "body": [
+          "The coordinate plane has a horizontal x-axis and vertical y-axis. In an ordered pair (x,y), move along x first, then along y; negative coordinates are to the left or below zero.",
+          "A table lists input x and output y. A function assigns exactly one output to each input. To graph a rule, calculate several pairs and plot them. A linear pattern changes by a constant difference in y for equal steps in x.",
+          "For y=mx+b, b is the y-intercept where x=0, and m is the change in y per unit increase of x. To test whether a point belongs to the graph, substitute its x value and compare the computed y."
+        ],
+        "example": "A library club starts with 3 members and gains 2 each week in an illustrative constant-rate model. Let w=weeks, N=members. N=2w+3. At weeks 0,1,2,3 the values are 3,5,7,9; points (0,3),(1,5),(2,7),(3,9) belong to the line. The starting value is 3, the weekly change is 2.",
+        "apply": "Draw axes on grid paper and plot (−2,1), (0,3) and (2,5). Then graph y=x+3 for x=−2 through x=2. Compare with a partner’s different rule and explain the intercept and slope.",
+        "questions": [
+          {
+            "prompt": "To plot (−3, 2), where do you move from the origin?",
+            "choices": [
+              "Right 3, up 2",
+              "Left 3, up 2",
+              "Left 2, up 3",
+              "Left 3, down 2"
+            ],
+            "answer": 1,
+            "explanation": "Ordered pairs use x first, y second. Negative x means left, positive y means up.",
+            "whyNot": [
+              "The x-value is negative, so it moves left.",
+              "",
+              "This swaps the order and sizes of the coordinates.",
+              "The y-value is positive, so it moves up."
+            ],
+            "breakdown": [
+              "Read x=−3 and y=2.",
+              "Move three units left along x.",
+              "Move two units up to reach the point."
+            ],
+            "visual": "The point lies in the upper-left quadrant.",
+            "tutor": "What does a minus sign on the x coordinate tell you?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Origin (0,0)",
+                "Left 3 units",
+                "Up 2 units",
+                "Point (−3,2)"
+              ]
+            }
+          },
+          {
+            "prompt": "Which pair belongs to the graph y=3x−2?",
+            "choices": [
+              "(2, 8)",
+              "(4, 14)",
+              "(4, 10)",
+              "(0, 2)"
+            ],
+            "answer": 2,
+            "explanation": "Substitute x=4: 3(4)−2=12−2=10.",
+            "whyNot": [
+              "3(2)−2 equals 4, not 8.",
+              "Adding 2 instead of subtracting gives 14.",
+              "",
+              "When x=0 the output is −2, not 2."
+            ],
+            "breakdown": [
+              "Replace x with 4 in the rule.",
+              "Multiply 3×4=12.",
+              "Subtract 2 and compare to y=10."
+            ],
+            "visual": "An input/output table confirms 4 leads to 10.",
+            "tutor": "Substitute each candidate x into the rule before accepting its y.",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "x",
+                "3x−2"
+              ],
+              "rows": [
+                [
+                  "0",
+                  "−2"
+                ],
+                [
+                  "2",
+                  "4"
+                ],
+                [
+                  "4",
+                  "10"
+                ]
+              ]
+            }
+          },
+          {
+            "prompt": "A table has x=0,1,2,3 and y=5,9,13,17. Which rule fits it?",
+            "choices": [
+              "y=5x+4",
+              "y=4x+5",
+              "y=4x",
+              "y=x+5"
+            ],
+            "answer": 1,
+            "explanation": "The starting y at x=0 is 5; every increase of x by one adds 4 to y. Thus y=4x+5.",
+            "whyNot": [
+              "At x=0, that rule gives 4 instead of 5.",
+              "",
+              "It omits the starting value 5.",
+              "That rises by 1 per x step instead of 4."
+            ],
+            "breakdown": [
+              "Read starting value y=5 at x=0.",
+              "Find successive y differences 4,4,4.",
+              "Combine slope 4 and intercept 5."
+            ],
+            "visual": "All four pairs fit a line that starts at (0,5) and rises four per unit.",
+            "tutor": "How much does y increase when x increases by one?",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "x",
+                "y"
+              ],
+              "rows": [
+                [
+                  "0",
+                  "5"
+                ],
+                [
+                  "1",
+                  "9"
+                ],
+                [
+                  "2",
+                  "13"
+                ],
+                [
+                  "3",
+                  "17"
+                ]
+              ]
+            }
           }
         ]
       }

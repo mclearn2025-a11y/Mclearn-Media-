@@ -1,0 +1,272 @@
+{
+  "Which subject helps a reader prioritize?": {
+    "choices": [
+      "Approve meeting agenda by noon",
+      "Some important news",
+      "A quick message"
+    ],
+    "whyNot": [
+      "",
+      "The reader cannot tell what action or deadline is involved.",
+      "This identifies neither the subject nor the requested priority."
+    ],
+    "explanation": "A subject line names the action and topic. Add the date when timing matters.",
+    "course": "email",
+    "unit": 1
+  },
+  "Who should get a request to approve a room?": {
+    "choices": [
+      "The assigned coordinator",
+      "All attendees equally",
+      "Only the guest speaker"
+    ],
+    "whyNot": [
+      "",
+      "Sending the approval request to every attendee obscures which person has responsibility.",
+      "The guest speaker is not the assigned room approver in this scenario."
+    ],
+    "explanation": "Decide what the recipient can act on. A reader who only needs context can receive a summary.",
+    "course": "email",
+    "unit": 1
+  },
+  "Which is an actionable request?": {
+    "choices": [
+      "Confirm the final headcount",
+      "The room looks nice",
+      "There are many possibilities"
+    ],
+    "whyNot": [
+      "",
+      "This expresses an opinion about the room without asking for a decision.",
+      "This suggests alternatives without assigning an action to a reader."
+    ],
+    "explanation": "Separate background from a request. Put the action near the beginning and identify the decision needed.",
+    "course": "email",
+    "unit": 2
+  },
+  "Which sentence reports a fact?": {
+    "choices": [
+      "I haven’t received the draft.",
+      "You forgot the assignment.",
+      "You dislike the proposal."
+    ],
+    "whyNot": [
+      "",
+      "The sender may know a file is missing, but not why it has not arrived.",
+      "A missing draft does not establish the recipient's personal opinion."
+    ],
+    "explanation": "Neutral language describes what happened without claiming to know someone’s motives.",
+    "course": "email",
+    "unit": 2
+  },
+  "What should accompany a May summary?": {
+    "choices": [
+      "The reviewed May file",
+      "An unsorted archive",
+      "An earlier April draft"
+    ],
+    "whyNot": [
+      "",
+      "An unsorted archive leaves the reader to locate and identify the correct file.",
+      "The April draft is a different month and may contain outdated information."
+    ],
+    "explanation": "Reference each file by name and check its version. A message may reach the right person with the wrong attachment.",
+    "course": "email",
+    "unit": 3
+  },
+  "Which ending clarifies responsibility?": {
+    "choices": [
+      "Please confirm by Friday.",
+      "Someone may respond.",
+      "We have discussed this."
+    ],
+    "whyNot": [
+      "",
+      "This leaves both the responder and expected timing unclear.",
+      "This states that a discussion happened but gives no next step."
+    ],
+    "explanation": "A useful follow-up states the earlier request, what remains open and a reasonable next step.",
+    "course": "email",
+    "unit": 3
+  },
+  "Which column contains the number ordered?": {
+    "choices": [
+      "Quantity",
+      "Item name",
+      "Unit price"
+    ],
+    "whyNot": [
+      "",
+      "The item name describes what is ordered rather than the count.",
+      "The unit price is the cost per item, which is separate from quantity."
+    ],
+    "explanation": "Keep one record per row. A column holds one type of information so that comparisons use the same field.",
+    "course": "sheets",
+    "unit": 1
+  },
+  "How many pens are in four packs of six?": {
+    "choices": [
+      "24",
+      "10",
+      "46"
+    ],
+    "whyNot": [
+      "",
+      "Adding four and six does not count six pens in each of four packs.",
+      "Joining the digits as 46 does not calculate a total quantity."
+    ],
+    "explanation": "Do not mix packs and individual items in a total without converting to a shared unit.",
+    "course": "sheets",
+    "unit": 1
+  },
+  "Which formula finds the total cost?": {
+    "choices": [
+      "=B2*C2",
+      "=B2+C2",
+      "=C2-B2"
+    ],
+    "whyNot": [
+      "",
+      "Adding the two fields does not calculate quantity times unit cost.",
+      "Subtracting price and quantity does not represent total cost."
+    ],
+    "explanation": "A formula can refer to cells instead of typing the same numbers twice. Multiplication connects quantity and cost per unit.",
+    "course": "sheets",
+    "unit": 2
+  },
+  "How many cells are in B3:B7?": {
+    "choices": [
+      "5",
+      "4",
+      "7"
+    ],
+    "whyNot": [
+      "",
+      "Counting the gaps between row 3 and row 7 yields four, but the range includes both endpoints.",
+      "Seven is the final row number, not the count of rows starting at row three."
+    ],
+    "explanation": "A range identifies consecutive cells. Check the first and last rows so the total includes every intended record once.",
+    "course": "sheets",
+    "unit": 2
+  },
+  "How should an unknown count be treated?": {
+    "choices": [
+      "Flag it for confirmation",
+      "Replace it with zero",
+      "Copy yesterday’s count"
+    ],
+    "whyNot": [
+      "",
+      "A blank is not evidence that the measured count was zero.",
+      "Copying yesterday creates a made-up value for today's unknown count."
+    ],
+    "explanation": "Zero records a measured absence. A blank may mean no one entered the value. Confirm the meaning before averaging.",
+    "course": "sheets",
+    "unit": 3
+  },
+  "Which display compares three supply categories?": {
+    "choices": [
+      "A labeled bar chart",
+      "An unlabeled time line",
+      "A paragraph of guesses"
+    ],
+    "whyNot": [
+      "",
+      "A time line is intended for chronological change; missing labels also obscure the units and categories.",
+      "Guesses do not supply evidence for comparing actual quantities or costs."
+    ],
+    "explanation": "Compare categories with bars. A line can show change across regular time intervals. Label quantities and units.",
+    "course": "sheets",
+    "unit": 3
+  },
+  "Which claim is checkable?": {
+    "choices": [
+      "The library opened in 1998.",
+      "The library is charming.",
+      "Reading is the best hobby."
+    ],
+    "whyNot": [
+      "",
+      "Charming is a subjective judgment about the library's qualities.",
+      "Best is a personal preference rather than a factual opening date."
+    ],
+    "explanation": "A checkable claim names something that evidence could confirm or contradict. A preference expresses an opinion.",
+    "course": "media",
+    "unit": 1
+  },
+  "What reveals who was surveyed?": {
+    "choices": [
+      "The original survey methods",
+      "The number of shares",
+      "The headline design"
+    ],
+    "whyNot": [
+      "",
+      "Shares show how a claim circulated, not the survey's sample.",
+      "Headline typography does not reveal the survey methods or participants."
+    ],
+    "explanation": "Follow quotations and statistics back to the original report. Check whether the summary left out a key qualification.",
+    "course": "media",
+    "unit": 1
+  },
+  "Which item helps verify today’s hours?": {
+    "choices": [
+      "The current dated schedule",
+      "Last year’s comment",
+      "A picture without a date"
+    ],
+    "whyNot": [
+      "",
+      "Last year's comment may no longer reflect the current opening hours.",
+      "An undated picture does not establish today's schedule."
+    ],
+    "explanation": "Separate the date of an event from the date someone reshared it. A true old announcement can mislead today.",
+    "course": "media",
+    "unit": 2
+  },
+  "How many original sources support five copies of one memo?": {
+    "choices": [
+      "One",
+      "Five",
+      "Six"
+    ],
+    "whyNot": [
+      "",
+      "Five copies of one memo are still based on the same original evidence.",
+      "The memo and its copies do not create six independent original sources."
+    ],
+    "explanation": "Two reports are not independent if one copies the other. Trace each report to its evidence.",
+    "course": "media",
+    "unit": 2
+  },
+  "Who does a ten-member club survey directly describe?": {
+    "choices": [
+      "The respondents",
+      "Every local family",
+      "All students nationwide"
+    ],
+    "whyNot": [
+      "",
+      "Ten club members do not necessarily represent all local families.",
+      "A small club sample does not establish conclusions about all students across the country."
+    ],
+    "explanation": "A percentage is a share of a total. Compare the sample size and the group surveyed before generalizing.",
+    "course": "media",
+    "unit": 3
+  },
+  "What does a one-day notice establish?": {
+    "choices": [
+      "The specified closure date",
+      "All future opening dates",
+      "The cause of every closure"
+    ],
+    "whyNot": [
+      "",
+      "A one-day closure notice does not establish the schedule for other dates.",
+      "One notice does not necessarily explain the causes of other closures."
+    ],
+    "explanation": "A careful summary says what is supported, what remains unknown and what would settle the question.",
+    "course": "media",
+    "unit": 3
+  }
+}

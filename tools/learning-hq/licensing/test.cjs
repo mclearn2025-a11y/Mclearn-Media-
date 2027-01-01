@@ -25,9 +25,9 @@ const test=async()=>{
   await page.goto(base);await page.waitForSelector("#quiz");
   const data=await page.evaluate(()=>JSON.parse(document.getElementById("licensing-data").textContent));
   eq(data.states.length,51);eq(new Set(data.states).size,51);eq(data.modules.length,7);
-  eq(data.modules.reduce((sum,m)=>sum+m.questions.length,0),30);
+  eq(data.modules.reduce((sum,m)=>sum+m.questions.length,0),38);
   for(const m of data.modules){
-   assert(m.lessons.length>=3&&m.checklist.length>=4&&m.questions.length>=3);
+   assert(m.lessons.length>=3&&m.checklist.length>=4&&m.questions.length>=5&&m.introClass.objective);
    for(const id of m.sources)assert(data.sources[id]&&new URL(data.sources[id][1]).protocol==="https:");
    for(const q of m.questions)assert(q.why.length>20&&q.answer>=0&&q.answer<q.options.length&&new Set(q.options).size===q.options.length&&data.sources[q.source]);
   }
@@ -47,6 +47,7 @@ const test=async()=>{
   for(const m of data.modules){
    await page.locator('[data-module="'+m.id+'"]').click();
    eq(await page.locator("#module-title").innerText(),m.title);
+   await page.locator("#quiz input[type=checkbox]").check();
    for(let i=0;i<m.questions.length;i++) await page.locator(`input[name="q${i}"][value="${m.questions[i].answer}"]`).check();
    await page.getByRole("button",{name:"Check answers"}).click();
    assert((await page.locator("#quiz-result").innerText()).includes(m.questions.length+" of "+m.questions.length));checks++;
@@ -55,16 +56,17 @@ const test=async()=>{
    eq(await page.locator("input[type=radio]:disabled").count(),m.questions.reduce((a,q)=>a+q.options.length,0));
    await page.getByRole("button",{name:"Try again"}).click();
    eq(await page.locator("input[type=radio]:checked").count(),0);
-   assert((await page.locator("#quiz-result").innerText()).includes("Previous best"));checks++;
+   assert((await page.locator("#quiz-result").innerText()).includes("Previous class best"));checks++;
   }
   await page.locator('[data-module="driver"]').click();
+  await page.locator("#quiz input[type=checkbox]").check();
   for(let i=0;i<data.modules[0].questions.length;i++)await page.locator(`input[name="q${i}"][value="${(data.modules[0].questions[i].answer+1)%4}"]`).check();
   await page.getByRole("button",{name:"Check answers"}).click();
-  eq(await page.locator("fieldset.is-incorrect").count(),5);
-  assert((await page.locator("#quiz-result").innerText()).includes("0 of 5"));checks++;
+  eq(await page.locator("fieldset.is-incorrect").count(),data.modules[0].questions.length);
+  assert((await page.locator("#quiz-result").innerText()).includes("0 of "+data.modules[0].questions.length));checks++;
   await page.reload();await page.waitForSelector("#quiz");
   eq(await page.locator("#state").inputValue(),"District of Columbia");
-  assert((await page.locator("#quiz-result").innerText()).includes("Previous best practice: 5/5"));checks++;
+  assert((await page.locator("#quiz-result").innerText()).includes("Previous class best: "+data.modules[0].questions.length+"/"+data.modules[0].questions.length));checks++;
   await page.locator('[data-module="pilot"]').click();await page.locator("input[type=checkbox]").first().check();
   await page.locator("#state").selectOption("California");
   eq(await page.locator("progress").getAttribute("value"),"1");

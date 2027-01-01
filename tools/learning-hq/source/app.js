@@ -456,7 +456,7 @@ const HQ = `<svg viewBox="0 0 420 260" role="img" aria-label="Drawing of the McL
 function card(c){
   const p = cpct(c), st = prog(c.id).started;
   return `<article class="card"><div>${divTag(c)}<span class="tag">${esc(c.category)}</span></div>
-  <h3>${esc(c.title)}</h3><p>${esc(c.tagline || c.description)}</p>${FULL[c.id] ? '<span class="tag orig">' + (c.format === 'career-primer' ? 'Career foundation' : 'Extended course') + '</span>' + statusBadge(c) : ''}${meter(p)}
+  <h3>${esc(c.title)}</h3><p>${esc(c.tagline || c.description)}</p>${FULL[c.id] ? '<span class="tag orig">' + (c.format === 'career-primer' ? 'Introductory class' : 'Extended course') + '</span>' + statusBadge(c) : ''}${meter(p)}
   <div class="meta"><span>${nLessons(c)} lessons · ${nQuestions(c)} questions</span><span>${p}%</span></div>
   <a class="btn ${st ? '' : 'quiet'}" href="#course-${c.slug}" aria-label="${isDone(c) ? 'Review course' : st ? 'Continue' : 'View course'}: ${esc(c.title)}">${isDone(c) ? 'Review course' : st ? 'Continue' : 'View course'}</a></article>`;
 }

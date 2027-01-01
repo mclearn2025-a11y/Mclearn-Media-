@@ -37,17 +37,37 @@ for c in courses:
    explained+=1
 assert matched==set(supplement), 'Unmatched foundation explanation'
 # Stable per-build option order: balance correct answer slots without altering the source rationale/answer pair.
-ordered=sorted((q for c in courses for l in c['lessons'] for q in l['questions']),key=lambda q:hashlib.sha256(q['prompt'].encode()).digest())
-for i,q in enumerate(ordered):
-    old=q['answer']; target=i%4
+prior_order=json.loads((HERE/'prior-question-order.json').read_text(encoding='utf-8'))
+seen_prior=set()
+new_questions=[]
+def order_question(q,target):
+    old=q['answer']
     if old!=target:
         q['choices'][old],q['choices'][target]=q['choices'][target],q['choices'][old]
         q['whyNot'][old],q['whyNot'][target]=q['whyNot'][target],q['whyNot'][old]
         q['answer']=target
+for c in courses:
+    for li,l in enumerate(c['lessons']):
+        for qi,q in enumerate(l['questions']):
+            key=f"{c['id']}/{li}/{qi}"
+            prior=prior_order.get(key)
+            if prior:
+                assert prior['prompt']==hashlib.sha256(q['prompt'].encode()).hexdigest(), 'Prior question identity changed: '+key
+                order_question(q,prior['answer'])
+                assert prior['sha256']==hashlib.sha256(json.dumps(q,sort_keys=True,separators=(',',':'),ensure_ascii=False).encode()).hexdigest(), 'Prior emitted question changed: '+key
+                seen_prior.add(key)
+            else:new_questions.append(q)
+assert seen_prior==set(prior_order), 'Prior question removed'
+for i,q in enumerate(sorted(new_questions,key=lambda q:hashlib.sha256(q['prompt'].encode()).digest())):
+    order_question(q,i%4)
 maps=json.loads((HERE/'maps.json').read_text(encoding='utf-8'))
-data={'maps':maps,'grades':GRADES,'courses':courses,'practice':practice,'source_review':'2026-12-31','status':'starter'}
+prior_links=json.loads((HERE/'introductory-prior-classes.json').read_text(encoding='utf-8'))
+intro_ids={c['id'] for c in courses if not c['id'].startswith('grade5-')}
+assert set(prior_links)<=intro_ids and all(set(v)<=intro_ids for v in prior_links.values())
+assert all(len({q['prompt'] for l in c['lessons'] for q in l['questions']})>=5 for c in courses if c['id'] in intro_ids)
+data={'maps':maps,'grades':GRADES,'courses':courses,'practice':practice,'source_review':'2026-12-31','status':'preview','introductoryIds':sorted(intro_ids),'introductoryPrior':prior_links}
 render=(HERE/'page.template.html').read_text(encoding='utf-8').replace('/*GATEKIT*/',(HERE.parent/'source'/'gatekit.js').read_text(encoding='utf-8')).replace('DATA_HERE',json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('<','\\u003c'))
 out=ROOT/'learn/academy.html'
 if '--check' in sys.argv:assert out.read_text(encoding='utf-8')==render,'academy.html differs from curriculum source'
 else:out.write_text(render,encoding='utf-8')
-print(f'Academy: {len(GRADES)} grades, {len(practice)} grade practice routes, {len(courses)} starter courses, {lcount} original lessons, {qcount} original explained questions, {explained} layered reviews')
+print(f'Academy: {len(GRADES)} grades, {len(practice)} grade practice routes, {len(intro_ids)} introductory classes, {len(courses)-len(intro_ids)} Grade 5 study units, {lcount} original lessons, {qcount} original explained questions, {explained} layered reviews')

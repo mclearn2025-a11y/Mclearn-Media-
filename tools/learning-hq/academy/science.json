@@ -9,7 +9,7 @@
       "11",
       "12"
     ],
-    "summary": "Study living systems from cells to populations. Starter lessons cover cellular energy and inheritance; later units are the proposed full-course sequence.",
+    "summary": "Study living systems through introductory lessons on cellular energy, inheritance, and relationships among organisms and their environment. The wider curriculum roadmap remains planned, not completed grade-level or credit-bearing coverage.",
     "prerequisites": [
       "Middle-school life science",
       "Ratios and simple probability"
@@ -56,6 +56,18 @@
       {
         "name": "National Human Genome Research Institute — Genetics glossary",
         "url": "https://www.genome.gov/genetics-glossary"
+      },
+      {
+        "name": "NGSS HS-LS1-1 structure/function",
+        "url": "https://www.nextgenscience.org/topic-arrangement/hsstructure-and-function"
+      },
+      {
+        "name": "MDE MAAP — current assessment standards",
+        "url": "https://mdek12.org/studentassessment/maap/"
+      },
+      {
+        "name": "NGSS HS-LS2-4 — matter cycling and energy flow",
+        "url": "https://www.nextgenscience.org/pe/hs-ls2-4-ecosystems-interactions-energy-and-dynamics"
       }
     ],
     "lessons": [
@@ -228,6 +240,251 @@
             "tutor": "Avoid 'always' claims about inheritance. Can different conditions produce different outcomes in organisms with similar genotypes?"
           }
         ]
+      },
+      {
+        "title": "From a gene to a protein",
+        "unit": "DNA and gene expression",
+        "objective": "Explain DNA, RNA and protein roles; interpret a coding substitution without assuming a trait outcome.",
+        "body": [
+          "Chromosomes contain DNA; genes are regions of DNA with information used to make functional products. Cells with the same DNA can use different genes at different times. Gene expression helps explain how specialized cells acquire different features.",
+          "During transcription, RNA is assembled using a DNA template. In a eukaryotic cell this usually begins in the nucleus. In translation, a ribosome reads messenger RNA in groups of three bases called codons. Transfer RNAs deliver amino acids, and the ribosome links them into a chain. Folding and cellular context affect how the product functions.",
+          "A substitution can change a codon without changing its amino acid because the genetic code is redundant. Other substitutions may change an amino acid or create a stop. A protein change does not automatically determine a trait; environment, other genes and regulation can matter. DNA does not physically turn into RNA and RNA does not physically turn into a protein; new molecules are assembled using the information. Some genes produce functional RNA rather than proteins.",
+          "MDE publishes 2026 science curriculum standards; its MAAP assessment page currently states that science tests use the 2018 standards. This course contributes foundational instruction, not full state test preparation."
+        ],
+        "example": "For a hypothetical messenger RNA, GAA and GAG both specify glutamate. GAA → GAG changes the base sequence but not the encoded amino acid at that position. GAA → GUA specifies valine rather than glutamate. Predicting how a protein works would require further evidence about the protein structure and cell context.",
+        "apply": "Make paper cards labeled GAA/glutamate, GAG/glutamate and GUA/valine. Rearrange cards to model a changed versus unchanged amino acid. Sketch DNA and RNA copying in a nucleus and amino acid assembly at a ribosome. This is a symbolic paper model, not laboratory DNA work.",
+        "questions": [
+          {
+            "prompt": "Which sequence describes the usual information flow for a protein-coding gene?",
+            "choices": [
+              "DNA → RNA → protein",
+              "RNA → protein → DNA",
+              "Protein → DNA → RNA",
+              "DNA → protein → RNA"
+            ],
+            "answer": 0,
+            "explanation": "DNA guides RNA synthesis and messenger RNA guides amino acid assembly.",
+            "whyNot": [
+              "",
+              "DNA information comes before transcription.",
+              "Proteins do not supply the template in this model.",
+              "Translation uses RNA directly, rather than DNA."
+            ],
+            "breakdown": [
+              "Start with stored DNA information.",
+              "Transcription creates an RNA transcript.",
+              "Translation reads the transcript to assemble a protein."
+            ],
+            "visual": "The labeled boxes follow the direction of information.",
+            "tutor": "Which molecule is read by a ribosome?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "DNA information",
+                "RNA transcript",
+                "Protein chain"
+              ]
+            }
+          },
+          {
+            "prompt": "GAA changes to GAG. Both codons specify glutamate. What happens to the encoded amino acid at this position?",
+            "choices": [
+              "It becomes a valine.",
+              "It remains glutamate.",
+              "It must become a stop.",
+              "It must disappear."
+            ],
+            "answer": 1,
+            "explanation": "The provided codon mapping makes this a synonymous coding change.",
+            "whyNot": [
+              "The given mapping does not specify valine.",
+              "",
+              "The new codon names an amino acid, not a stop.",
+              "Both codons encode an amino acid."
+            ],
+            "breakdown": [
+              "Read the GAA assignment.",
+              "Read the GAG assignment.",
+              "Both assign glutamate, so the amino acid is unchanged."
+            ],
+            "visual": "Compare the two codon rows.",
+            "tutor": "Read the mapping before assuming a sequence change alters the product.",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "RNA codon",
+                "Amino acid"
+              ],
+              "rows": [
+                [
+                  "GAA",
+                  "Glutamate"
+                ],
+                [
+                  "GAG",
+                  "Glutamate"
+                ]
+              ]
+            }
+          },
+          {
+            "prompt": "A skin cell and a nerve cell have identical DNA in a region but produce different amounts of its protein. What is plausible?",
+            "choices": [
+              "Different total numbers of protons.",
+              "Both cells stop producing any protein.",
+              "Different control of gene expression.",
+              "Ribosomes replace all chromosomes."
+            ],
+            "answer": 2,
+            "explanation": "Cells can vary expression without changing a DNA sequence.",
+            "whyNot": [
+              "Proton number describes elemental identity, not this gene regulation question.",
+              "The observations specify different amounts, not a total stop.",
+              "",
+              "Ribosomes assemble proteins, not chromosomes."
+            ],
+            "breakdown": [
+              "The region has the same DNA sequence.",
+              "The amount of protein differs.",
+              "Different transcription or translation regulation can explain the difference."
+            ],
+            "visual": "Shared DNA feeds separate regulatory settings.",
+            "tutor": "Ask how one set of instructions can be used at different rates.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Shared DNA",
+                "Expression control",
+                "Protein amount"
+              ]
+            }
+          }
+        ],
+        "sources": [
+          {
+            "name": "NGSS HS-LS1-1 structure/function",
+            "url": "https://www.nextgenscience.org/topic-arrangement/hsstructure-and-function"
+          }
+        ],
+        "standards_note": "Supports introductory DNA-to-protein modeling; partial HS-LS1-1 evidence only."
+      },
+      {
+        "title": "Follow carbon and energy through ecosystems",
+        "unit": "Ecology and carbon",
+        "objective": "Trace matter through food webs and calculate energy transfers with explicitly stated efficiencies.",
+        "body": [
+          "A food web connects feeding relationships. In a conventional food-web representation, an arrow points from the food source to its consumer because matter and energy are transferred in that direction. Producers use light or other energy sources to build organic material; consumers acquire organic matter by feeding.",
+          "The chemical elements in organisms cycle. Photosynthetic organisms take up carbon dioxide and use its carbon to build organic compounds. Respiration can return carbon as carbon dioxide; decomposers transform dead material, transferring carbon through the ecosystem. Carbon may also be stored in organisms, sediment and other reservoirs.",
+          "Energy transfer is different from cycling matter. The stored chemical energy in biomass is transferred through feeding interactions. Some becomes energy in the consumer’s tissue and some is transferred to the surroundings as heat or remains in material not consumed or assimilated. The fraction transferred to new consumer biomass varies; a given efficiency is a model assumption, not a universal constant.",
+          "There can be multiple paths through a food web, not just a straight chain. An arithmetic energy calculation must define the time interval, efficiency, and energy measure. A decrease in energy stored in successive consumer biomass can constrain the amount of biomass or number of individuals supported, but does not alone determine all population sizes."
+        ],
+        "example": "In a hypothetical diagram of production over a specified interval, plant biomass contains 2,000 kJ of new stored energy. Assume 20% of that amount becomes new herbivore biomass: 400 kJ. Assume 15% of herbivore production becomes new predator biomass: 60 kJ. The model transfers sequentially rather than using both percentages on the original 2,000 kJ. Carbon atoms can still move among organisms, atmosphere and soil regardless of the energy pathway.",
+        "apply": "Draw a model food web containing grass, a grasshopper, a rabbit, a frog and decomposers. Trace arrows from food to consumers and distinguish a carbon pathway from an energy transfer. On paper, calculate 20% of 2,000 and 15% of 400; label untransferred energy separately without claiming it has vanished. No animal collection or handling is needed.",
+        "questions": [
+          {
+            "prompt": "Plant production is 800 kJ during a given interval. If a model assigns 25% transfer into new herbivore biomass, how much is stored in new herbivore biomass?",
+            "choices": [
+              "25 kJ",
+              "600 kJ",
+              "200 kJ",
+              "1,000 kJ"
+            ],
+            "answer": 2,
+            "explanation": "The stipulated fraction is 0.25, so 800×0.25=200 kJ.",
+            "whyNot": [
+              "25 is the percentage number, not the product with 800.",
+              "600 represents the remaining 75% of the supplied quantity.",
+              "",
+              "Adding the transferred fraction would exceed the original quantity."
+            ],
+            "breakdown": [
+              "Identify plant production: 800 kJ.",
+              "Convert 25 percent to 0.25.",
+              "Multiply 800 by 0.25 for 200 kJ."
+            ],
+            "visual": "Producer production enters a transfer model with stated efficiency.",
+            "tutor": "Use only the explicitly supplied efficiency, not a universal 10% rule.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Plants 800 kJ",
+                "Transfer 25%",
+                "Herbivores 200 kJ"
+              ]
+            }
+          },
+          {
+            "prompt": "What does an arrow from a plant to an herbivore normally mean in a feeding-energy model?",
+            "choices": [
+              "The plant obtains all its carbon by eating the herbivore.",
+              "The arrow means neither organism exchanges matter.",
+              "The herbivore creates all its energy from nothing.",
+              "The herbivore obtains matter and energy from the plant."
+            ],
+            "answer": 3,
+            "explanation": "The arrow follows the transfer from the food source to its consumer.",
+            "whyNot": [
+              "The arrow shows the transfer toward the consumer.",
+              "Feeding transfers organic matter.",
+              "Energy is transferred and transformed rather than created.",
+              ""
+            ],
+            "breakdown": [
+              "Find the food source at the arrow tail.",
+              "Find the consumer at the arrow head.",
+              "Matter and energy are transferred toward the consumer."
+            ],
+            "visual": "A plant-to-herbivore arrow points toward the organism that feeds.",
+            "tutor": "Follow the direction of transfer, not the direction of the consumer looking for food.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Plant food source",
+                "Feeding transfer",
+                "Herbivore"
+              ]
+            }
+          },
+          {
+            "prompt": "What process can return carbon from organic matter to atmospheric carbon dioxide?",
+            "choices": [
+              "Cellular respiration.",
+              "Light capture by photosynthesis only.",
+              "Energy conversion without any matter flow.",
+              "Formation of sugars by photosynthesis."
+            ],
+            "answer": 0,
+            "explanation": "Respiration breaks down organic matter and can release carbon dioxide.",
+            "whyNot": [
+              "",
+              "Photosynthesis usually takes up carbon dioxide to build organic matter.",
+              "Carbon return explicitly requires a transfer of matter.",
+              "Carbon is incorporated rather than returned during sugar formation."
+            ],
+            "breakdown": [
+              "Carbon atoms are present in organic matter.",
+              "During respiration organic molecules are transformed.",
+              "Carbon dioxide can then enter an atmospheric reservoir."
+            ],
+            "visual": "Carbon atoms move from organic matter to carbon dioxide by respiration.",
+            "tutor": "Distinguish the carbon input of photosynthesis from the return pathway.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Organic carbon",
+                "Respiration",
+                "CO₂ reservoir"
+              ]
+            }
+          }
+        ],
+        "sources": [
+          {
+            "name": "NGSS HS-LS2-4 — matter cycling and energy flow",
+            "url": "https://www.nextgenscience.org/pe/hs-ls2-4-ecosystems-interactions-energy-and-dynamics"
+          }
+        ],
+        "standards_note": "Supports partial proportional-energy reasoning and carbon cycling corresponding to HS-LS2-4; full model evidence pending."
       }
     ]
   },
@@ -239,7 +496,7 @@
       "9",
       "10"
     ],
-    "summary": "An integrated bridge between chemistry and physics: matter, measurement, mechanics, energy and waves. Two starter lessons are ready for practice.",
+    "summary": "Build an introductory bridge between chemistry and physics: matter, measurement, mechanics, energy and waves. The wider curriculum roadmap remains planned, not completed grade-level or credit-bearing coverage.",
     "prerequisites": [
       "Middle-school science",
       "Pre-algebra"
@@ -286,6 +543,10 @@
       {
         "name": "NIST — International System of Units",
         "url": "https://www.nist.gov/si-redefinition/definitions-si-base-units"
+      },
+      {
+        "name": "NGSS HS-PS1-1 periodic patterns",
+        "url": "https://www.nextgenscience.org/search-standards?keys=HS-PS1-1"
       }
     ],
     "lessons": [
@@ -458,6 +719,152 @@
             "tutor": "Add signed forces, not just magnitudes. The larger leftward force determines the net direction."
           }
         ]
+      },
+      {
+        "title": "Particle evidence and periodic patterns",
+        "unit": "Atomic structure and elements",
+        "objective": "Use atomic and mass numbers to distinguish isotopes, ions and neutral atoms.",
+        "body": [
+          "Atoms contain a nucleus with positive protons and neutral neutrons, surrounded by negative electrons. The atomic number Z equals proton count and fixes elemental identity. Mass number A counts protons and neutrons for one isotope. An atomic mass listed as a decimal on a periodic table is typically an isotopic average, not a single isotope mass number.",
+          "Atoms with the same proton number and different neutron numbers are isotopes. Equal numbers of protons and electrons give a neutral atom. Removing an electron leaves net positive charge; gaining an electron makes the ion negative. Neither change alone alters proton count.",
+          "Periodic table columns group many elements with related outer-electron arrangements and properties, particularly among main-group elements. Rows are periods. These patterns support predictions, not a guarantee of identical properties across a group. Modern electron models describe probability regions rather than tiny planetary tracks."
+        ],
+        "example": "Carbon-14 contains 6 protons and 14 − 6 = 8 neutrons; neutral carbon-14 also has 6 electrons. Carbon-12 still has 6 protons but has 6 neutrons. A carbon model with six protons and seven electrons has charge −1 in elementary-charge units. Isotope and ion labels answer different questions.",
+        "apply": "Draw a nucleus with eight labeled protons and eight neutrons, then eight electrons around it. Make a second diagram changing only the neutron number to ten. Explain the isotope relationship. Draw a ninth electron in the second model and calculate the net charge. Use drawings only.",
+        "questions": [
+          {
+            "prompt": "Two nuclei contain 8 protons each, but 8 and 10 neutrons respectively. Which description is correct?",
+            "choices": [
+              "Different elements of equal mass.",
+              "Identical isotopes of one element.",
+              "Ions with opposite known charges.",
+              "Different isotopes of one element."
+            ],
+            "answer": 3,
+            "explanation": "Proton counts match, but neutron counts do not.",
+            "whyNot": [
+              "Equal proton numbers indicate the same element, and nucleon counts differ.",
+              "Different neutron counts distinguish isotopes.",
+              "Electron counts are needed to identify charge.",
+              ""
+            ],
+            "breakdown": [
+              "Compare proton counts; both are 8.",
+              "Compare neutron counts; 8 differs from 10.",
+              "Same element, distinct neutron numbers: isotopes."
+            ],
+            "visual": "The table shows unchanged proton number and changed neutron number.",
+            "tutor": "Which number fixes the element?",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "Nucleus",
+                "Protons",
+                "Neutrons"
+              ],
+              "rows": [
+                [
+                  "A",
+                  "8",
+                  "8"
+                ],
+                [
+                  "B",
+                  "8",
+                  "10"
+                ]
+              ]
+            }
+          },
+          {
+            "prompt": "An isotope has atomic number 13 and mass number 27. Its neutron count is:",
+            "choices": [
+              "14",
+              "13",
+              "27",
+              "40"
+            ],
+            "answer": 0,
+            "explanation": "Neutron count = A − Z = 27 − 13 = 14.",
+            "whyNot": [
+              "",
+              "13 counts the protons.",
+              "27 counts protons and neutrons together.",
+              "Adding these values double-counts protons."
+            ],
+            "breakdown": [
+              "Mass number A is 27 nucleons.",
+              "Z gives 13 protons.",
+              "Subtract protons from nucleons: 14 neutrons."
+            ],
+            "visual": "Split the nucleus into proton and neutron counts.",
+            "tutor": "Use subtraction: mass number includes protons.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Nucleons 27",
+                "Remove 13 protons",
+                "14 neutrons"
+              ]
+            }
+          },
+          {
+            "prompt": "A neutral atom has eleven protons and loses one electron. What is its net charge?",
+            "choices": [
+              "−1, same element",
+              "+1, same element",
+              "0, different element",
+              "+11, different element"
+            ],
+            "answer": 1,
+            "explanation": "Eleven protons and ten electrons give +1.",
+            "whyNot": [
+              "Losing negative charge leaves a positive net charge.",
+              "",
+              "Electron loss does not preserve neutrality or change the element.",
+              "Remaining electrons offset most positive charge."
+            ],
+            "breakdown": [
+              "Initially protons and electrons each number eleven.",
+              "One electron leaves; ten electrons remain.",
+              "Calculate +11−10 = +1, with proton count unchanged."
+            ],
+            "visual": "Track positive and negative particle counts.",
+            "tutor": "Subtract electron count from proton count.",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "Particle",
+                "Before",
+                "After"
+              ],
+              "rows": [
+                [
+                  "Protons",
+                  "11",
+                  "11"
+                ],
+                [
+                  "Electrons",
+                  "11",
+                  "10"
+                ],
+                [
+                  "Net",
+                  "0",
+                  "+1"
+                ]
+              ]
+            }
+          }
+        ],
+        "sources": [
+          {
+            "name": "NGSS HS-PS1-1 periodic patterns",
+            "url": "https://www.nextgenscience.org/search-standards?keys=HS-PS1-1"
+          }
+        ],
+        "standards_note": "Partial conceptual foundations for HS-PS1-1; full trend prediction not assessed."
       }
     ]
   },
@@ -470,7 +877,7 @@
       "11",
       "12"
     ],
-    "summary": "Build a quantitative chemistry foundation from atoms and periodicity to reactions and solutions. The first two units contain original practice; the remaining sequence is planned.",
+    "summary": "Build a quantitative chemistry foundation from atoms and periodicity to reactions and solutions in an introductory class. The wider curriculum roadmap remains planned, not completed grade-level or credit-bearing coverage.",
     "prerequisites": [
       "Physical science",
       "Algebra I; scientific notation"
@@ -521,6 +928,14 @@
       {
         "name": "NIST — Amount of substance",
         "url": "https://www.nist.gov/pml/owm/si-units-amount-substance"
+      },
+      {
+        "name": "NGSS HS-PS1-3 particle structure",
+        "url": "https://www.nextgenscience.org/pe/hs-ps1-3-matter-and-its-interactions"
+      },
+      {
+        "name": "NGSS HS-PS1-7 atom conservation and mole ratios",
+        "url": "https://www.nextgenscience.org/pe/hs-ps1-7-matter-and-its-interactions"
       }
     ],
     "lessons": [
@@ -693,6 +1108,293 @@
             "tutor": "Do not 'fix' a count by changing H₂O to H₂O₂; that changes the represented chemical identity."
           }
         ]
+      },
+      {
+        "title": "Bonding and conductivity",
+        "unit": "Bonding and molecular structure",
+        "objective": "Connect mobile charge carriers to material properties; compare ionic, covalent and metallic models.",
+        "body": [
+          "Ionic solids can be modeled as orderly arrays of positive and negative ions held by electrical attraction. Covalent bonding involves shared electron density. Covalent structures may be discrete molecules or extensive networks. Metals are modeled with atom cores and mobile electron density.",
+          "Charge transport requires mobile charged particles. Typical solid ionic lattices have ions fixed in place; melting or dissolving and dissociating an ionic compound can allow ions to travel. Many metals conduct through mobile electrons in the solid. Molecular substances often conduct poorly, but not all covalent materials behave alike; graphite is an important exception.",
+          "Forces within molecules differ from forces between molecules. Observable properties can support a model without uniquely identifying a material; conditions and phase matter. For an ionic formula, total positive and negative charge must balance. One Mg²⁺ plus two Cl⁻ yields MgCl₂; the formula records a ratio, not a picture of discrete molecules."
+        ],
+        "example": "In a fictional dataset X conducts in solid phase; Y fails in solid phase but conducts in liquid phase; Z conducts poorly in both. The evidence is consistent with a metallic model for X, ionic model for Y, and simple molecular model for Z, respectively. Explain X conduction with electrons and molten Y conduction with mobile ions. No single observation identifies an exact substance.",
+        "apply": "On paper sketch an alternating plus/minus ion lattice, neutral paired molecules, and metal cores with electron symbols. Show where charge carriers could move in each model, then redraw melted ionic material. Do not test electricity, melt chemicals, or use household mixtures.",
+        "questions": [
+          {
+            "prompt": "A substance does not conduct in solid form but conducts after melting. What model best explains the observation?",
+            "choices": [
+              "Ions lose all charges in the liquid.",
+              "Nuclei change into electrons on melting.",
+              "Ions become mobile in the liquid.",
+              "All charged particles become immobile."
+            ],
+            "answer": 2,
+            "explanation": "The melt can contain mobile charged ions while the solid lattice cannot transport ions freely.",
+            "whyNot": [
+              "Losing charges would remove charge carriers.",
+              "Melting does not change atomic nuclei into electrons.",
+              "",
+              "Immobility would not explain new conduction."
+            ],
+            "breakdown": [
+              "Observe the absence of solid conduction.",
+              "In a molten ionic model ions can move.",
+              "Mobile charges explain increased liquid conduction."
+            ],
+            "visual": "A fixed lattice becomes a liquid with carriers able to move.",
+            "tutor": "Conduction requires charge and mobility.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Rigid ionic lattice",
+                "Molten mobile ions",
+                "Charge transport"
+              ]
+            }
+          },
+          {
+            "prompt": "Which formula is electrically neutral for Mg²⁺ and Cl⁻?",
+            "choices": [
+              "MgCl",
+              "Mg₂Cl",
+              "Mg₂Cl₂",
+              "MgCl₂"
+            ],
+            "answer": 3,
+            "explanation": "One magnesium ion and two chloride ions balance +2 and −2.",
+            "whyNot": [
+              "+2−1=+1.",
+              "+4−1=+3.",
+              "+4−2=+2.",
+              ""
+            ],
+            "breakdown": [
+              "Write the ion charges.",
+              "Use two −1 charges to balance one +2.",
+              "The smallest neutral ratio is 1:2, MgCl₂."
+            ],
+            "visual": "The charge ledger sums to zero.",
+            "tutor": "Balance total electric charge, not number of ion types.",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "Ion count",
+                "Charge"
+              ],
+              "rows": [
+                [
+                  "1 Mg²⁺",
+                  "+2"
+                ],
+                [
+                  "2 Cl⁻",
+                  "−2"
+                ],
+                [
+                  "Sum",
+                  "0"
+                ]
+              ]
+            }
+          },
+          {
+            "prompt": "Which mobile carriers explain why many solid metals conduct?",
+            "choices": [
+              "Mobile electrons in the material.",
+              "Whole nuclei leaving the material.",
+              "Neutral atoms becoming new elements.",
+              "All shared electrons becoming fixed."
+            ],
+            "answer": 0,
+            "explanation": "Metallic bonding models include mobile electron density.",
+            "whyNot": [
+              "",
+              "Conduction does not require nuclei to leave.",
+              "An element changes only if nuclear proton count changes.",
+              "Electrons must be mobile to carry charge."
+            ],
+            "breakdown": [
+              "Conduction means moving charge.",
+              "Some electrons in the metallic model move through the lattice.",
+              "Atom cores mostly retain their positions."
+            ],
+            "visual": "The model distinguishes metal cores from mobile electrons.",
+            "tutor": "What moves while the solid remains intact?",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Metal core array",
+                "Mobile electrons",
+                "Charge transport"
+              ]
+            }
+          }
+        ],
+        "sources": [
+          {
+            "name": "NGSS HS-PS1-3 particle structure",
+            "url": "https://www.nextgenscience.org/pe/hs-ps1-3-matter-and-its-interactions"
+          }
+        ],
+        "standards_note": "Partial property-to-particle reasoning for HS-PS1-3, not a full investigation."
+      },
+      {
+        "title": "Quantitative reaction ratios and limiting quantities",
+        "unit": "Stoichiometry and reaction categories",
+        "objective": "Use conservation of symbolic atoms and mole ratios to identify a limiting component and theoretical output on paper.",
+        "body": [
+          "Chemical equations use formulas to indicate composition, coefficients to indicate relative amounts. Balancing changes coefficients, never subscripts, because changing subscripts changes the substances being represented. Counting each kind of atom before and after provides a check.",
+          "For the abstract equation A + 2B → AB₂, one unit of A corresponds to two units of B and yields one unit of AB₂. A mole-ratio calculation uses these coefficients on amounts of substance. A subscript within a formula is not an equation coefficient.",
+          "The limiting component runs out first in the idealized reaction model. Compare each available amount divided by its coefficient; the minimum is the maximum number of reaction-equivalent units under the model. Multiplying that minimum by a product coefficient gives its theoretical amount. Excess component amounts are determined by what is consumed, not by total starting amounts alone.",
+          "Theoretical yield is an ideal maximum under stated assumptions, not a measured output. In real investigations other processes, losses, equilibrium and uncertainty can affect results. A sealed-model mass balance can track all material, including gases; material leaving an open boundary is not atom destruction. All calculations here use symbolic A and B, not a chemical recipe."
+        ],
+        "example": "In the abstract equation A + 2B → AB₂, suppose available amounts are 3 mol A and 4 mol B. A supports 3 reaction-equivalents and B supports 4/2=2. B is limiting, so theoretical AB₂ is 2 mol. Consumed A is 2 mol and 1 mol A remains. Consumed B is 4 mol. The atom ledger has 2 A and 4 B in the product molecules plus 1 A remaining, matching the initial symbolic amounts.",
+        "apply": "Draw three separate circles labeled A and four separate circles labeled B. Arrange them into AB₂ groups of one A and two B. Count two complete groups and one A left. Repeat with other small symbolic counts and check conservation. Only use drawings or paper cards, not actual substances.",
+        "questions": [
+          {
+            "prompt": "For A + 2B → AB₂, how many mole-equivalents of B correspond to 3 mol A consumed in this symbolic model?",
+            "choices": [
+              "1.5 mol B",
+              "6 mol B",
+              "3 mol B",
+              "9 mol B"
+            ],
+            "answer": 1,
+            "explanation": "Three A units require 3×2=6 B units.",
+            "whyNot": [
+              "This reverses the required 2:1 ratio.",
+              "",
+              "The model consumes two B per A.",
+              "The coefficient for B is two, not three."
+            ],
+            "breakdown": [
+              "Identify the equation coefficients: A 1, B 2.",
+              "For each unit of A, count two B units.",
+              "Three times two equals six moles of B."
+            ],
+            "visual": "A ratio table keeps one A paired with two B.",
+            "tutor": "Use the balanced coefficient ratio.",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "A (mol)",
+                "B (mol)"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "2"
+                ],
+                [
+                  "2",
+                  "4"
+                ],
+                [
+                  "3",
+                  "6"
+                ]
+              ]
+            }
+          },
+          {
+            "prompt": "For A + 2B → AB₂, there are 5 mol A and 6 mol B. Which is limiting and how much AB₂ is theoretical?",
+            "choices": [
+              "A; 5 mol AB₂.",
+              "B; 6 mol AB₂.",
+              "B; 3 mol AB₂.",
+              "A; 2 mol AB₂."
+            ],
+            "answer": 2,
+            "explanation": "A supplies 5 reaction equivalents; B supplies 6/2=3, so B limits output to three.",
+            "whyNot": [
+              "Five A would require ten B, which is unavailable.",
+              "B coefficients require two per product unit.",
+              "",
+              "A can support five reaction units and is not limiting."
+            ],
+            "breakdown": [
+              "Divide available A by its coefficient: 5.",
+              "Divide available B by its coefficient: 3.",
+              "Choose the smaller capacity and multiply by product coefficient 1."
+            ],
+            "visual": "Compare each component’s maximum reaction units.",
+            "tutor": "Do not compare total moles alone; divide by coefficients.",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "Component",
+                "Available",
+                "Units"
+              ],
+              "rows": [
+                [
+                  "A",
+                  "5 mol",
+                  "5"
+                ],
+                [
+                  "B",
+                  "6 mol",
+                  "3"
+                ],
+                [
+                  "Product",
+                  "—",
+                  "3 mol"
+                ]
+              ]
+            }
+          },
+          {
+            "prompt": "A learner balances an equation by changing a subscript inside a chemical formula. Why is this incorrect?",
+            "choices": [
+              "A changed subscript only changes amount of a substance.",
+              "Subscripts count coefficients across an entire equation.",
+              "Atoms must disappear whenever an equation is balanced.",
+              "A changed subscript changes the represented composition."
+            ],
+            "answer": 3,
+            "explanation": "Changing a formula’s subscript changes the composition, not merely the amount; balance using coefficients.",
+            "whyNot": [
+              "Coefficients change the relative amount; subscripts define composition.",
+              "Formula subscripts refer to its constituent atoms, not coefficients.",
+              "Balancing enforces atom conservation.",
+              ""
+            ],
+            "breakdown": [
+              "Identify formulas as descriptions of composition.",
+              "Changing a subscript changes that composition.",
+              "Adjust coefficients instead to balance atom counts."
+            ],
+            "visual": "Two copies of AB₂ preserve its formula; AB₃ represents a different composition.",
+            "tutor": "Change the number of formula units, not the formula itself.",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "Notation",
+                "Meaning"
+              ],
+              "rows": [
+                [
+                  "2AB₂",
+                  "Two formula units"
+                ],
+                [
+                  "AB₃",
+                  "Different formula"
+                ]
+              ]
+            }
+          }
+        ],
+        "sources": [
+          {
+            "name": "NGSS HS-PS1-7 atom conservation and mole ratios",
+            "url": "https://www.nextgenscience.org/pe/hs-ps1-7-matter-and-its-interactions"
+          }
+        ],
+        "standards_note": "Supports partial mathematical conservation modeling for HS-PS1-7, contextual symbolic limiting-component exercise."
       }
     ]
   },
@@ -704,7 +1406,7 @@
       "11",
       "12"
     ],
-    "summary": "Study mathematical and conceptual physics from mechanics through energy, electromagnetism and modern topics. The first two units provide starter instruction.",
+    "summary": "Study mathematical and conceptual physics through the available introductory mechanics and energy lessons. The wider curriculum roadmap remains planned, not completed grade-level or credit-bearing coverage.",
     "prerequisites": [
       "Algebra I and geometry",
       "Physical science",
@@ -756,6 +1458,10 @@
       {
         "name": "NIST — International System of Units",
         "url": "https://www.nist.gov/si-redefinition/definitions-si-base-units"
+      },
+      {
+        "name": "NGSS HS Forces and Interactions",
+        "url": "https://www.nextgenscience.org/topic-arrangement/hsforces-and-interactions"
       }
     ],
     "lessons": [
@@ -928,6 +1634,141 @@
             "tutor": "Energy 'lost' from a mechanical category is not necessarily destroyed. Identify what the system model leaves out."
           }
         ]
+      },
+      {
+        "title": "Momentum, impulse and shared motion",
+        "unit": "Momentum and impulse",
+        "objective": "Calculate signed momentum and impulse, and use negligible external impulse to predict a two-object system.",
+        "body": [
+          "Momentum p=mv is a vector. Choose a positive coordinate direction before using one-dimensional signed quantities. Mass is positive and velocity can be positive, zero or negative. The SI momentum unit is kg·m/s.",
+          "Impulse J equals change in momentum. For a nearly constant net force, J=FΔt in N·s, equivalent to kg·m/s. The signed area under a force-versus-time graph represents impulse. The same momentum change over a longer time implies smaller average net force.",
+          "For an interacting pair, each object may change momentum even while total system momentum remains fixed if the external impulse is negligible. If the objects stick, their combined mass times common velocity gives final system momentum. Kinetic energy need not be conserved when objects stick, even when total momentum is.",
+          "Models must state system boundary and external impulses, such as friction. A short idealized interval can be useful but should not be mistaken for a claim that external forces never exist."
+        ],
+        "example": "Cart A: 2 kg at +3 m/s, so +6 kg·m/s. Cart B: 1 kg at −1 m/s, so −1 kg·m/s. Total momentum is +5. If they stick with negligible external impulse, 3 kg times common velocity equals +5. The velocity is +5/3, about +1.67 m/s. Individual momenta and kinetic energy may change.",
+        "apply": "On paper create symbolic cart masses and signed velocities. Compute total momentum for both carts, solve the shared velocity if they stick, and compare with the initial total. Repeat after reversing both velocities. No physical collision experiments are needed.",
+        "questions": [
+          {
+            "prompt": "A 3 kg object moves left at 2 m/s, with right defined positive. What is its momentum?",
+            "choices": [
+              "+6 kg·m/s",
+              "−6 kg·m/s",
+              "−1.5 kg·m/s",
+              "+1.5 kg·m/s"
+            ],
+            "answer": 1,
+            "explanation": "p=3×(−2)=−6 kg·m/s.",
+            "whyNot": [
+              "This omits the direction sign.",
+              "",
+              "This is not mass times velocity.",
+              "The quotient and sign are both incorrect."
+            ],
+            "breakdown": [
+              "Use p=mv.",
+              "Velocity is negative in this sign convention.",
+              "Multiply 3 by −2."
+            ],
+            "visual": "The sign convention determines the sign of velocity and momentum.",
+            "tutor": "Mass is positive; direction belongs to velocity.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Right positive",
+                "v = −2 m/s",
+                "p = −6 kg·m/s"
+              ]
+            }
+          },
+          {
+            "prompt": "A constant net force of +4 N acts for 3 s. What impulse is delivered?",
+            "choices": [
+              "+7 N·s",
+              "+1.33 N·s",
+              "+12 N·s",
+              "−12 N·s"
+            ],
+            "answer": 2,
+            "explanation": "J=FΔt=+4×3=+12 N·s.",
+            "whyNot": [
+              "Add is not the impulse relation.",
+              "Dividing force by time gives the wrong relation.",
+              "",
+              "The net force has a positive sign."
+            ],
+            "breakdown": [
+              "Use constant-force impulse.",
+              "Substitute 4 N and 3 s.",
+              "Multiply for +12 N·s."
+            ],
+            "visual": "Area of a rectangle on the force-time graph is force times time.",
+            "tutor": "Multiply rather than add force and time.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Force +4 N",
+                "Time 3 s",
+                "Impulse +12 N·s"
+              ]
+            }
+          },
+          {
+            "prompt": "A 2 kg cart at +4 m/s joins a 2 kg cart at rest with negligible external impulse. Final common velocity?",
+            "choices": [
+              "+4 m/s",
+              "+8 m/s",
+              "0 m/s",
+              "+2 m/s"
+            ],
+            "answer": 3,
+            "explanation": "Total initial momentum +8 kg·m/s divided by combined mass 4 kg gives +2 m/s.",
+            "whyNot": [
+              "That velocity gives twice the initial total momentum.",
+              "8 is the initial momentum value rather than a velocity.",
+              "Initial total momentum is not zero.",
+              ""
+            ],
+            "breakdown": [
+              "Initial system momentum = 2×4+2×0=+8.",
+              "Combined mass is 4 kg.",
+              "Set final total equal to +8 and divide: +2 m/s."
+            ],
+            "visual": "Before-and-after total momentum is unchanged.",
+            "tutor": "Use total momentum and total mass together.",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "Stage",
+                "Mass",
+                "p kg·m/s"
+              ],
+              "rows": [
+                [
+                  "A before",
+                  "2 kg",
+                  "+8"
+                ],
+                [
+                  "B before",
+                  "2 kg",
+                  "0"
+                ],
+                [
+                  "Together",
+                  "4 kg",
+                  "+8"
+                ]
+              ]
+            }
+          }
+        ],
+        "sources": [
+          {
+            "name": "NGSS HS Forces and Interactions",
+            "url": "https://www.nextgenscience.org/topic-arrangement/hsforces-and-interactions"
+          }
+        ],
+        "standards_note": "Partial one-dimensional conservation modeling for HS-PS2-2."
       }
     ]
   },
@@ -939,7 +1780,7 @@
       "11",
       "12"
     ],
-    "summary": "Extend core chemistry with reversible systems, energy analysis, quantitative reasoning and evidence. This is not an AP or accredited laboratory course; the remaining units represent planned depth.",
+    "summary": "Extend core chemistry with reversible systems, energy analysis and quantitative reasoning. Not an AP or accredited laboratory course. The wider curriculum roadmap remains planned, not completed grade-level or credit-bearing coverage.",
     "prerequisites": [
       "Chemistry I",
       "Algebra II or concurrent study",
@@ -991,6 +1832,10 @@
       {
         "name": "NIST — Amount of substance",
         "url": "https://www.nist.gov/pml/owm/si-units-amount-substance"
+      },
+      {
+        "name": "NGSS — Chemical Reactions",
+        "url": "https://www.nextgenscience.org/topic-arrangement/hschemical-reactions"
       }
     ],
     "lessons": [
@@ -1163,6 +2008,150 @@
             "tutor": "A fitting formula is not automatic proof of a molecular mechanism or universal behavior outside the data."
           }
         ]
+      },
+      {
+        "title": "Energy profiles and thermodynamic reasoning",
+        "unit": "Thermodynamic reasoning",
+        "objective": "Distinguish reaction enthalpy from activation barrier and interpret free energy at specified conditions.",
+        "body": [
+          "A reaction profile illustrates energy changes along a simplified pathway. Under the usual constant-pressure assumption with pressure-volume work only, ΔH equals the heat transferred into the system. A negative ΔH describes enthalpy release, while positive ΔH describes absorption. The difference between final and initial energy is not the peak height.",
+          "Activation energy concerns a barrier between starting material and the transition region. A catalyst provides a pathway with a smaller effective barrier and can speed forward and reverse reactions without changing ΔH or equilibrium composition at fixed conditions.",
+          "Entropy S describes the number and weighting of accessible microscopic arrangements and energy distributions, not merely disorder. At constant temperature and pressure ΔG = ΔH − TΔS. A negative ΔG at the specified state indicates thermodynamic favorability of the forward process; zero indicates equilibrium. A favorable process can be slow when the kinetic barrier is high.",
+          "T must use absolute kelvin temperature, and TΔS must have energy units matching ΔH. These are fictional abstract calculations, not chemical procedure parameters."
+        ],
+        "example": "For a fictional process, ΔH = +12 kJ/mol and ΔS = +0.050 kJ/(mol·K) at 300 K. Compute TΔS=15 kJ/mol, then ΔG=12−15=−3 kJ/mol. Forward change is favorable under the stated conditions, but this is not a reaction speed prediction.",
+        "apply": "Draw two energy profiles with common endpoints and different peak heights. Label ΔH and forward activation barrier separately. Compare fictional positive and negative TΔS contributions on paper. Do not heat, melt or combine chemicals.",
+        "questions": [
+          {
+            "prompt": "A hypothetical enthalpy profile begins at 70 kJ and ends at 40 kJ. What is ΔH?",
+            "choices": [
+              "−30 kJ",
+              "+30 kJ",
+              "−110 kJ",
+              "+110 kJ"
+            ],
+            "answer": 0,
+            "explanation": "ΔH=40−70=−30 kJ.",
+            "whyNot": [
+              "",
+              "Products minus reactants is negative.",
+              "Subtract the two values rather than adding.",
+              "The quantities are not added."
+            ],
+            "breakdown": [
+              "Find the initial enthalpy of 70 kJ.",
+              "Find the final enthalpy of 40 kJ.",
+              "Subtract initial from final to get −30 kJ."
+            ],
+            "visual": "The endpoint table shows why ΔH is negative.",
+            "tutor": "Calculate ending minus starting.",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "State",
+                "Enthalpy"
+              ],
+              "rows": [
+                [
+                  "Reactants",
+                  "70 kJ"
+                ],
+                [
+                  "Products",
+                  "40 kJ"
+                ],
+                [
+                  "Difference",
+                  "−30 kJ"
+                ]
+              ]
+            }
+          },
+          {
+            "prompt": "A fictional process has ΔH=20 kJ/mol and TΔS=25 kJ/mol. What is ΔG?",
+            "choices": [
+              "+5 kJ/mol",
+              "−5 kJ/mol",
+              "+45 kJ/mol",
+              "−45 kJ/mol"
+            ],
+            "answer": 1,
+            "explanation": "ΔG=20−25=−5 kJ/mol.",
+            "whyNot": [
+              "The larger term is subtracted.",
+              "",
+              "This is a sum instead of a difference.",
+              "This negates the sum of both terms."
+            ],
+            "breakdown": [
+              "Write ΔG=ΔH−TΔS.",
+              "Both quantities have the same units.",
+              "Subtract 25 from 20 to obtain −5."
+            ],
+            "visual": "Energy ledger compares two terms.",
+            "tutor": "Do not infer favorability from ΔH alone.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "ΔH +20",
+                "TΔS +25",
+                "ΔG −5 kJ/mol"
+              ]
+            }
+          },
+          {
+            "prompt": "A catalyst changes the pathway but not reactant and product enthalpies. Which quantity changes?",
+            "choices": [
+              "Overall enthalpy difference.",
+              "All thermodynamic state values.",
+              "Effective activation barrier.",
+              "Equilibrium constant at fixed T."
+            ],
+            "answer": 2,
+            "explanation": "A catalyst changes kinetics through a different pathway; overall state difference is unchanged.",
+            "whyNot": [
+              "The endpoints remain unchanged.",
+              "A catalyst does not necessarily change state values.",
+              "",
+              "A catalyst does not alter the constant at fixed temperature."
+            ],
+            "breakdown": [
+              "Locate the unchanged profile endpoints.",
+              "Compare the changed peak heights.",
+              "Only the effective barrier changes in this model."
+            ],
+            "visual": "Compare catalyst and uncatalyzed paths with common endpoints.",
+            "tutor": "Which part represents the climb along the path?",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "Quantity",
+                "Effect"
+              ],
+              "rows": [
+                [
+                  "Endpoints",
+                  "Same"
+                ],
+                [
+                  "Barrier",
+                  "Changed"
+                ],
+                [
+                  "ΔH",
+                  "Same"
+                ]
+              ]
+            }
+          }
+        ],
+        "sources": [
+          {
+            "name": "NGSS — Chemical Reactions",
+            "url": "https://www.nextgenscience.org/topic-arrangement/hschemical-reactions"
+          }
+        ],
+        "standards_note": "Partial energy-profile approach HS-PS1-4; Gibbs energy is advanced enrichment."
       }
     ]
   },
@@ -1175,7 +2164,7 @@
       "11",
       "12"
     ],
-    "summary": "An evidence-driven research pathway across science fields, with an authentic data-analysis starter portfolio rather than a credit or certification claim.",
+    "summary": "Practice evidence-driven science inquiry and data analysis in an introductory research class. This is not a credit or certification claim. The wider curriculum roadmap remains planned, not completed grade-level or credit-bearing coverage.",
     "prerequisites": [
       "At least one high-school science course",
       "Algebra and graph reading",
@@ -1231,6 +2220,10 @@
       {
         "name": "NIST — International System of Units",
         "url": "https://www.nist.gov/si-redefinition/definitions-si-base-units"
+      },
+      {
+        "name": "NLM PubMed Help — publication types and database scope",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/help/"
       }
     ],
     "lessons": [
@@ -1403,6 +2396,137 @@
             "tutor": "Averages alone can hide variability. Ask what information lets another reader judge reliability."
           }
         ]
+      },
+      {
+        "title": "Separate observations, evidence and synthesis",
+        "unit": "Scientific literature",
+        "objective": "Compare original research and reviews; trace claims to method and results without overstating evidence.",
+        "body": [
+          "A primary research article reports new observations or experiments, normally with a question, methods, results and interpretation. A review evaluates prior research; systematic reviews use explicit search and selection methods. Each can offer evidence for different questions. A publication label alone is not a quality guarantee.",
+          "When evaluating a claim, record what was measured, study design, sample and comparison, units, uncertainty, and whether the conclusion matches those results. Methods help readers evaluate reproducibility. Evidence from one study answers a restricted question, not necessarily one about all environments or populations.",
+          "An abstract supports relevance screening but may not describe how groups were assigned. Read accessible full methods and compare results with limitations. PubMed indexes many biomedical publication types; inclusion does not guarantee validity.",
+          "Separate what was measured from what is inferred. Cite an original source for its data, use reviews to understand research patterns, and report conflicting findings honestly."
+        ],
+        "example": "Fictional paper A measures 10 seedlings in each of two matched groups for 14 days. The reported means are 6 and 5 cm. Fictional review B compares seven plant studies across different species. A supports a narrow observation about its own groups; B may help characterize consistency across studies. Neither proves every species responds alike.",
+        "apply": "Create a paper evidence card for each fictional report. Record question, design, result, limit and next question. Read an accessible official science publication and identify study type; write one original paraphrase and source link. Do not collect information about people.",
+        "questions": [
+          {
+            "prompt": "A report describes one newly conducted experiment, including its own methods and measurements. Which type of publication is it most directly?",
+            "choices": [
+              "Review of existing reports.",
+              "An unannotated bibliography.",
+              "Editorial without new data.",
+              "Original research report."
+            ],
+            "answer": 3,
+            "explanation": "The key feature is that the report presents newly collected data from its own investigation.",
+            "whyNot": [
+              "A review synthesizes earlier work.",
+              "A bibliography lists publications, not original data.",
+              "The report contains new measurements.",
+              ""
+            ],
+            "breakdown": [
+              "Find the study question and method.",
+              "Identify the newly measured results.",
+              "Classify the original investigation as primary research."
+            ],
+            "visual": "The question leads to a method and original results.",
+            "tutor": "Identify new data rather than summarized older work.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Study question",
+                "Original measurement",
+                "Primary research"
+              ]
+            }
+          },
+          {
+            "prompt": "To evaluate whether two groups were comparable before a study treatment, what section is normally most useful first?",
+            "choices": [
+              "Methods and study design.",
+              "Author name and affiliation.",
+              "Title and running head.",
+              "Acknowledgments and keywords."
+            ],
+            "answer": 0,
+            "explanation": "Methods describe sampling, grouping and controls.",
+            "whyNot": [
+              "",
+              "Affiliation does not specify group comparisons.",
+              "Titles rarely explain group assignment.",
+              "These sections do not normally report comparison procedures."
+            ],
+            "breakdown": [
+              "Identify the information wanted: comparability.",
+              "Find where sampling and grouping are described.",
+              "Evaluate the methods rather than relying on the title."
+            ],
+            "visual": "Method records connect group assignment with comparison quality.",
+            "tutor": "Look for how the investigators performed the study.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Methods",
+                "Group assignment",
+                "Comparability check"
+              ]
+            }
+          },
+          {
+            "prompt": "A small study of one plant species observed group means of 6 and 5 cm. Which statement is supported?",
+            "choices": [
+              "Every species grows one cm more.",
+              "The observed group means differ.",
+              "Any treatment is proven effective.",
+              "Further replication is unnecessary."
+            ],
+            "answer": 1,
+            "explanation": "The difference applies to the observed groups; universal or causal claims are not established.",
+            "whyNot": [
+              "Only the studied species and groups were measured.",
+              "",
+              "The design and uncertainty determine what causal claims are justified.",
+              "Replication is useful for testing consistency."
+            ],
+            "breakdown": [
+              "Read the two reported sample means.",
+              "Notice the limited scope and missing uncertainty information.",
+              "State the observed difference without generalizing."
+            ],
+            "visual": "Compare the recorded group means.",
+            "tutor": "Do not confuse observed sample differences with universal effects.",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "Group",
+                "Mean"
+              ],
+              "rows": [
+                [
+                  "A",
+                  "6 cm"
+                ],
+                [
+                  "B",
+                  "5 cm"
+                ],
+                [
+                  "Difference",
+                  "1 cm"
+                ]
+              ]
+            }
+          }
+        ],
+        "sources": [
+          {
+            "name": "NLM PubMed Help — publication types and database scope",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/help/"
+          }
+        ],
+        "standards_note": "Conceptual enrichment; full course standards coverage pending."
       }
     ]
   },
@@ -1416,7 +2540,7 @@
       "11",
       "12"
     ],
-    "summary": "Explore cosmic scale, observations, the solar system, stars, galaxies and scientific evidence. Starter lessons address distance and exoplanet detection.",
+    "summary": "Explore cosmic scale, observations and scientific evidence through introductory distance and exoplanet lessons. The wider curriculum roadmap remains planned, not completed grade-level or credit-bearing coverage.",
     "prerequisites": [
       "Middle-school earth and space science",
       "Scientific notation and graph reading"
@@ -1471,6 +2595,14 @@
       {
         "name": "Next Generation Science Standards — High School topic arrangements",
         "url": "https://www.nextgenscience.org/overview-topics"
+      },
+      {
+        "name": "NASA Science — Orbits and Kepler’s Laws",
+        "url": "https://science.nasa.gov/solar-system/orbits-and-keplers-laws/"
+      },
+      {
+        "name": "NGSS HS-ESS1-4 orbit representations",
+        "url": "https://www.nextgenscience.org/pe/hs-ess1-4-earths-place-universe"
       }
     ],
     "lessons": [
@@ -1643,6 +2775,146 @@
             "tutor": "A pattern can support a hypothesis without uniquely proving it. What else might explain the same pattern?"
           }
         ]
+      },
+      {
+        "title": "Model elliptical orbits with Kepler’s laws",
+        "unit": "Solar system and orbits",
+        "objective": "Explain orbital focus and areal speed, and calculate period ratios around the same dominant central body.",
+        "body": [
+          "Gravity continuously changes an orbiting body’s velocity. A bound two-body planetary orbit can be modeled by an ellipse with the dominant central mass at a focus, not necessarily at the center. Other masses may perturb real systems.",
+          "Kepler’s second law describes equal swept areas in equal time intervals for a line from the central mass to the planet. Near closest approach the planet moves faster than near its farthest point. Equal areas in equal times are not equal angular increments for an ellipse.",
+          "For small companions of the same dominant central mass, the square of orbital period is proportional to the cube of semi-major axis. Thus T₂/T₁=(a₂/a₁)^(3/2). The relation assumes a simple model with comparable central mass, not arbitrary pairs of different stars.",
+          "Use consistent axes and periods. For approximate comparisons around the Sun, astronomical units and Earth years can be convenient."
+        ],
+        "example": "Suppose two small planets orbit the same star. If the first has a=1 unit and T=1 year, the second at a=4 units has period ratio 4^(3/2)=8. Its approximate orbital period is 8 years. This is not linear scaling of period with distance.",
+        "apply": "Sketch an ellipse and an off-center focus. Mark near/far equal-area wedges for equal time intervals. On paper, make a table of semi-major axis ratios 1, 4 and 9 and period ratios 1, 8 and 27. Never look at the Sun or aim optical instruments toward it.",
+        "questions": [
+          {
+            "prompt": "In the simplified two-body elliptical planetary orbit, where is the dominant central mass located?",
+            "choices": [
+              "Always at the geometric center.",
+              "Always on the ellipse perimeter.",
+              "At one focus of the ellipse.",
+              "At both foci simultaneously."
+            ],
+            "answer": 2,
+            "explanation": "The elliptical path has its central mass at one focus.",
+            "whyNot": [
+              "The focus is distinct from the center for an eccentric ellipse.",
+              "The companion moves on the path in this model.",
+              "",
+              "One central mass occupies one focus in the approximation."
+            ],
+            "breakdown": [
+              "Draw the two foci of an ellipse.",
+              "Identify the off-center central mass position.",
+              "The orbiting planet follows the ellipse path."
+            ],
+            "visual": "The ellipse center and its foci are different unless the orbit is circular.",
+            "tutor": "Distinguish a focus from a geometric center.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Ellipse model",
+                "Two foci",
+                "One dominant mass"
+              ]
+            }
+          },
+          {
+            "prompt": "In an elliptical orbit, where does the planet move faster: closest or farthest from the star?",
+            "choices": [
+              "Farthest from the star.",
+              "Same speed at both.",
+              "Only outside the orbit.",
+              "Closest to the star."
+            ],
+            "answer": 3,
+            "explanation": "A smaller radius requires more rapid along-path travel for equal swept areas.",
+            "whyNot": [
+              "In this model speed is lower at the farthest point.",
+              "Equal area per unit time does not imply equal speed.",
+              "The planet moves along the orbit path.",
+              ""
+            ],
+            "breakdown": [
+              "Compare the closest and farthest points.",
+              "The swept areas in equal time intervals are the same.",
+              "The near point therefore has faster speed."
+            ],
+            "visual": "At the near point more along-path motion occurs in the equal-time interval.",
+            "tutor": "Equal area does not mean equal arc length.",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "Location",
+                "Speed"
+              ],
+              "rows": [
+                [
+                  "Near star",
+                  "Faster"
+                ],
+                [
+                  "Far star",
+                  "Slower"
+                ]
+              ]
+            }
+          },
+          {
+            "prompt": "For two small planets orbiting the same dominant star, one has 4 times the semi-major axis. What is the period ratio?",
+            "choices": [
+              "8",
+              "2",
+              "4",
+              "16"
+            ],
+            "answer": 0,
+            "explanation": "T₂/T₁=4^(3/2)=8.",
+            "whyNot": [
+              "",
+              "This is only the square root of 4.",
+              "The relationship is not direct proportionality.",
+              "This squares 4 rather than using exponent 3/2."
+            ],
+            "breakdown": [
+              "Identify the semi-major axis ratio of 4.",
+              "Cube that ratio: 64 equals the squared period ratio.",
+              "Take its positive square root: 8."
+            ],
+            "visual": "Axis and period ratios are nonlinear.",
+            "tutor": "Cube the axis ratio and take the square root.",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "Axis ratio",
+                "Period ratio"
+              ],
+              "rows": [
+                [
+                  "1",
+                  "1"
+                ],
+                [
+                  "4",
+                  "8"
+                ],
+                [
+                  "9",
+                  "27"
+                ]
+              ]
+            }
+          }
+        ],
+        "sources": [
+          {
+            "name": "NASA Science — Orbits and Kepler’s Laws",
+            "url": "https://science.nasa.gov/solar-system/orbits-and-keplers-laws/"
+          }
+        ],
+        "standards_note": "Partial two-body mathematics for NGSS HS-ESS1-4; not complete computational model."
       }
     ]
   },
@@ -1656,7 +2928,7 @@
       "11",
       "12"
     ],
-    "summary": "Connect geologic, water, atmospheric and biological systems to human decisions. Starter lessons focus on watershed balance and climate evidence.",
+    "summary": "Connect geologic, water, atmospheric and biological systems through introductory watershed, climate and Earth-system lessons. The wider curriculum roadmap remains planned, not completed grade-level or credit-bearing coverage.",
     "prerequisites": [
       "Middle-school earth and life science",
       "Measurement and graphing"
@@ -1711,6 +2983,14 @@
       {
         "name": "NOAA Education — Water cycle",
         "url": "https://www.noaa.gov/education/resource-collections/freshwater/water-cycle"
+      },
+      {
+        "name": "USGS — Understanding Plate Motions",
+        "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html"
+      },
+      {
+        "name": "NGSS HS-ESS2-1 Earth system modeling",
+        "url": "https://www.nextgenscience.org/hs-ess2-1-earths-systems"
       }
     ],
     "lessons": [
@@ -1883,6 +3163,136 @@
             "tutor": "A jump in measured values is not automatically a real environmental shift. Ask whether the observation method changed."
           }
         ]
+      },
+      {
+        "title": "Plate boundaries and seafloor evidence",
+        "unit": "Earth materials and plate tectonics",
+        "objective": "Distinguish divergent, convergent and transform boundaries using relative motion and evidence patterns.",
+        "body": [
+          "Earth’s rigid outer layer consists of moving lithospheric plates, containing crust and rigid uppermost mantle. Scientists infer past and present motions from seafloor age, magnetic patterns, earthquake and volcano distributions, and satellite measurements.",
+          "At divergent boundaries plates move apart, and new oceanic material forms at many spreading ridges. In an idealized model the youngest floor is near the ridge and generally becomes older away from it. Other geological processes can alter simple patterns.",
+          "At convergent boundaries plates approach. Oceanic lithosphere may descend beneath another plate in a subduction zone with trenches and earthquake patterns. Continental collisions may uplift mountains. At transform boundaries plates slide past one another. Earthquakes occur along all boundary types.",
+          "Relative motions classify boundaries, not the exact timing of hazards. Use multiple lines of evidence rather than one earthquake or volcano to interpret a geological setting. Erosion, weathering and deposition also contribute to features."
+        ],
+        "example": "A fictional seafloor transect finds 2-million-year-old rock near a ridge, then 15-million-year-old rock farther left and 16-million-year-old rock farther right. The young central rocks and older outward samples support a spreading model. If GPS indicates outward movement, this independent evidence reinforces divergence. More samples would be needed for precise rate and history.",
+        "apply": "Draw adjacent paper plates with arrows moving apart, toward one another and sliding past. Label a seafloor transect of 2, 8 and 16 million years away from a ridge. Describe what additional observations could support the model. Use paper only.",
+        "questions": [
+          {
+            "prompt": "A ridge has young rock near its center and older rock farther out on both sides. Which model best explains the pattern?",
+            "choices": [
+              "Newest rock forms only at outer margins.",
+              "New material forms at spreading ridge.",
+              "Two plates have no relative motion.",
+              "All ocean rock forms simultaneously."
+            ],
+            "answer": 1,
+            "explanation": "Spreading ridges can produce younger material that moves outward as new rock forms.",
+            "whyNot": [
+              "The observed youngest rock is central.",
+              "",
+              "A fixed model does not explain the outward age progression.",
+              "The samples have different ages."
+            ],
+            "breakdown": [
+              "Locate the youngest samples at the ridge.",
+              "Compare the older samples farther away on each side.",
+              "This matches production and outward motion of ocean floor."
+            ],
+            "visual": "A transect compares ages on the left, center and right.",
+            "tutor": "Locate the youngest rock first.",
+            "pic": {
+              "k": "table",
+              "headers": [
+                "Left",
+                "Center",
+                "Right"
+              ],
+              "rows": [
+                [
+                  "16 Ma",
+                  "2 Ma",
+                  "15 Ma"
+                ],
+                [
+                  "Older",
+                  "Younger",
+                  "Older"
+                ]
+              ]
+            }
+          },
+          {
+            "prompt": "Which relative motion defines a transform plate boundary?",
+            "choices": [
+              "Plates move away from each other.",
+              "Plates directly approach each other.",
+              "Plates slide past one another.",
+              "Plates have no relative movement."
+            ],
+            "answer": 2,
+            "explanation": "Transform motion is sliding along a boundary.",
+            "whyNot": [
+              "Moving apart is divergence.",
+              "Approach is convergence.",
+              "",
+              "Transform boundaries involve relative motion."
+            ],
+            "breakdown": [
+              "Identify the adjacent plate boundary.",
+              "Compare arrows parallel to the boundary.",
+              "Sliding past is the transform classification."
+            ],
+            "visual": "Two neighboring plates slide parallel to the boundary.",
+            "tutor": "Classify the relative directions rather than the presence of earthquakes alone.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Adjacent plates",
+                "Parallel sliding",
+                "Transform boundary"
+              ]
+            }
+          },
+          {
+            "prompt": "Oceanic lithosphere descends beneath another plate at a trench. What model describes this?",
+            "choices": [
+              "Divergent spreading center.",
+              "Transform-only plate sliding.",
+              "Motionless oceanic lithosphere.",
+              "Convergence with subduction."
+            ],
+            "answer": 3,
+            "explanation": "At many convergent boundaries one plate descends beneath another.",
+            "whyNot": [
+              "Plates move apart at spreading centers.",
+              "The described descent occurs during convergence.",
+              "The model specifies movement.",
+              ""
+            ],
+            "breakdown": [
+              "Observe that two plates approach.",
+              "Locate the oceanic slab descending beneath its neighbor.",
+              "Approach plus descent supports subduction."
+            ],
+            "visual": "An oceanic plate descends at a trench.",
+            "tutor": "Look for approaching plates and downward motion.",
+            "pic": {
+              "k": "flow",
+              "nodes": [
+                "Plates approach",
+                "Ocean slab descends",
+                "Trench and quakes"
+              ]
+            }
+          }
+        ],
+        "sources": [
+          {
+            "name": "USGS — Understanding Plate Motions",
+            "url": "https://pubs.usgs.gov/gip/dynamic/understanding.html"
+          }
+        ],
+        "standards_note": "Partial plate-motion model corresponding to NGSS HS-ESS2-1; not full feature-formation modeling."
       }
     ]
   }

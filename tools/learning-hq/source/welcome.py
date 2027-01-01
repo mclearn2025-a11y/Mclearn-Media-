@@ -25,7 +25,7 @@ LEARN = os.path.join(HERE, '..', '..', '..', 'learn')
 
 HEADLINE = 'Learn something. Build something. Move forward.'
 SUBHEAD = ('Prepare for your teacher exam. Build ACT readiness. Start the business. Finish the album. '
-           'McLearn Media brings together {full} extended courses, {primers} short career foundations, {lessons} lessons and {questions} practice questions '
+           'McLearn Media brings together {full} extended courses, {primers} introductory career classes, {lessons} lessons and {questions} practice questions '
            'in one place, on any phone, tablet, Chromebook or computer.')
 FEATURED = ['praxis5001', 'act', 'sat', 'financial_literacy', 'music', 'black_history']
 SAMPLE_FROM = ['praxis5205', 'act', 'financial_literacy', 'sat', 'workkeys', 'entrepreneurship', 'black_history', 'praxis_plt']
@@ -393,7 +393,7 @@ def build(out_path):
     head_words = HEADLINE.split('. ')
     parts = [w if w.endswith('.') else w + '.' for w in head_words]
     h1 = ''.join(f'<span>{e(w)}</span>' for w in parts[:-1]) + f'<span><em>{e(parts[-1])}</em></span>' if len(parts) > 1 else e(HEADLINE)
-    desc = f'McLearn Media: {len(courses)} courses and career foundations, from Praxis, ACT and SAT prep to business, money, music and film. {num(questions)} practice questions with every answer explained.'
+    desc = f'McLearn Media: {len(courses)} courses and introductory classes, from Praxis, ACT and SAT prep to business, money, music and film. {num(questions)} practice questions with every answer explained.'
 
     page = f"""<!DOCTYPE html>
 <html lang="en">
@@ -449,8 +449,8 @@ def build(out_path):
 </div></section>
 
 <section class="s feat" id="courses" aria-labelledby="ch"><div class="wrap">
-  <div class="head"><div><p class="eyebrow">Featured courses</p><h2 id="ch">Full courses, plus quick career starters.</h2></div>
-  <p>Extended courses run from the first idea to a final test. Career foundations are short starters with 6 lessons each. Exam courses follow the official test outline, with timed practice exams in the real format. {explained_line}</p></div>
+  <div class="head"><div><p class="eyebrow">Featured courses</p><h2 id="ch">Extended courses and introductory career classes.</h2></div>
+  <p>Extended courses run from the first idea to a final test. Introductory classes provide guided teaching, practice, a project and mastery checks before related advanced study. Exam courses follow the official test outline, with timed practice exams in the real format. {explained_line}</p></div>
   <div class="cards">{''.join(course_card(i) for i in FEATURED)}</div>
   <div class="allc"><a class="btn dark" href="./#schools">See all {len(courses)} courses {ico('arrow')}</a></div>
 </div></section>
@@ -494,7 +494,7 @@ def build(out_path):
 </main>
 <footer><div class="wrap">
   <div><b>McLearn Media</b><p>Learning Headquarters · Brandon, Mississippi<br><a href="mailto:mclearn2025@gmail.com">mclearn2025@gmail.com</a></p></div>
-  <div><b>Learn</b><ul><li><a href="./tour.html">Animated campus tour</a></li><li><a href="./#schoolday">K-12 School Day</a></li><li><a href="./academy.html">Academic Learning Studio</a></li><li><a href="./ged-prep.html">GED starter</a></li><li><a href="./licensing-prep.html">Licensing guide</a></li><li><a href="./#schools">Schools</a></li><li><a href="./#enroll">Start here</a></li><li><a href="./#studyhelp">Study help</a></li><li><a href="./#account">Sign in</a></li></ul></div>
+  <div><b>Learn</b><ul><li><a href="./tour.html">Animated campus tour</a></li><li><a href="./#schoolday">K-12 School Day</a></li><li><a href="./electives.html">Introductory classes</a></li><li><a href="./academy.html">Academic Learning Studio</a></li><li><a href="./ged-prep.html">GED starter</a></li><li><a href="./licensing-prep.html">Licensing guide</a></li><li><a href="./#schools">Schools</a></li><li><a href="./#enroll">Start here</a></li><li><a href="./#studyhelp">Study help</a></li><li><a href="./#account">Sign in</a></li></ul></div>
   <div><b>McLearn Media</b><ul><li><a href="/">McLearn Media Central</a></li><li><a href="/listen">Listen</a></li><li><a href="/privacy">Privacy and terms</a></li></ul></div>
   <p class="legal">© McLearn Media LLC. McLearn is an independent learning platform. It is not an accredited school or college and does not award academic credit or licenses. Exam courses are independent study materials, not affiliated with or endorsed by the testing companies; all trademarks belong to their owners. Course Completion Records show work completed in McLearn only.</p>
 </div></footer>
