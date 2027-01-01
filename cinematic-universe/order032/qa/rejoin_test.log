@@ -1,0 +1,6 @@
+### rejoin_by_hash.py test: 17 parts, names shuffled, ChatGPT manifest
+PASS 141806397 552f4e92abcb1ae0070cdd26b04c4a293b1b631d4f7ff931a3861a9f2c5e9689
+exit=0
+### refusal test (output exists)
+REFUSED: /tmp/rj/out.mp4 exists
+exit=1

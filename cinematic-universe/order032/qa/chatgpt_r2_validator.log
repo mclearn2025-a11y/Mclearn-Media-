@@ -1,0 +1,46 @@
+## ChatGPT Order 031-G R2 tools (Drive 1xhwnrVoZo5xm4zgIpaG1-6RWhhVo2mcy), run by Claude 2027-01-01T00:06:03Z
+./HANDOFF_ORDER_031G.md: OK
+./HANDOFF_ORDER_031G_R2.md: OK
+./SHA256_SOURCES.txt: OK
+./drive-transfer-receipts.json: OK
+./master_lock.json: OK
+./master_lock_r2.json: OK
+./rejoin_ch1_inputs.py: OK
+./rejoin_restaurant_exact.py: OK
+./render_shot_v3.sh: OK
+./render_shot_v4.sh: OK
+./restaurant_source_manifest.json: OK
+./run_tests.py: OK
+./shot-tracker-validation.json: OK
+./shot_status.csv: OK
+./shot_status_r2.csv: OK
+./technical-tests.log: OK
+./test_order031g_r2.py: OK
+./validate_order031g.py: OK
+./validate_order031g_r2.py: OK
+### validate_order031g_r2.py .
+result PASS | errors 0 | warnings 32 | ready 0
+### test_order031g_r2.py
+PASS 16x9 exact shot renders
+PASS 16x9 frame decodes
+PASS 16x9 retains full original border
+PASS 9x16 exact shot renders
+PASS 9x16 frame decodes
+PASS 9x16 retains full original border
+PASS never overwrite
+PASS reject invalid frame count
+PASS exact silent technical pair passes
+PASS technical pass cannot imply visual approval
+PASS explicit visual evidence accepted
+PASS source bytes must match
+PASS output hash must match
+PASS source path confinement
+PASS output path confinement
+PASS exact frame count
+PASS past active review end
+PASS aspect pair timing mismatch
+PASS overlap rejected
+PASS cross-chapter source reuse
+PASS wrong FPS rejected
+PASS audio stream rejected, even if silent content
+22 checks passed

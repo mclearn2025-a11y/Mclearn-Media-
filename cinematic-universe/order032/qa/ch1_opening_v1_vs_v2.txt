@@ -1,0 +1,9 @@
+reference: exact restaurant source (SHA 552f4e92...), first 24 s
+MP_Ch1_Opening_24s_AFTER_dewhistled.mp4: dialogue sync -1200 samples, music sync (16-24 s) 0 samples; whistle 4.5-11 kHz in dialogue -4.5 dB; speech -0.1 dB; clipped 0
+MP_Ch1_Opening_24s_AFTER_dewhistled_with_bed.mp4: dialogue sync -1200 samples, music sync (16-24 s) 0 samples; whistle 4.5-11 kHz in dialogue -2.8 dB; speech -0.0 dB; clipped 0
+MP_Ch1_Opening_24s_v2_dialogue_dewhistled.mp4: dialogue sync 0 samples, music sync (16-24 s) 0 samples; whistle 4.5-11 kHz in dialogue -4.5 dB; speech -0.1 dB; clipped 0
+MP_Ch1_Opening_24s_v2_with_bed_mix.mp4: dialogue sync 0 samples, music sync (16-24 s) 0 samples; whistle 4.5-11 kHz in dialogue -2.8 dB; speech -0.0 dB; clipped 0
+MP_Ch1_Opening_24s_v2_dialogue_dewhistled.wav |  I: -17.3 LUFS  Peak: -2.2 dBFS  | decode errors 0 | 24.000000 s
+MP_Ch1_Opening_24s_v2_with_bed_mix.wav |  I: -17.5 LUFS  Peak: -2.2 dBFS  | decode errors 0 | 24.000000 s
+MP_Ch1_Opening_24s_v2_dialogue_dewhistled.mp4 |  I: -17.3 LUFS  Peak: -2.2 dBFS  | decode errors 0 | 24.000000 s
+MP_Ch1_Opening_24s_v2_with_bed_mix.mp4 |  I: -17.5 LUFS  Peak: -2.2 dBFS  | decode errors 0 | 24.000000 s

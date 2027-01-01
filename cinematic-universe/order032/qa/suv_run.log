@@ -1,0 +1,4 @@
+SUV_DONE
+run1 exit=0
+REFUSED: /home/claude/o32/suvrun/SUV_ORIGINAL_dialogue.mp4 exists; choose a new output folder
+run2 (must refuse) exit=3

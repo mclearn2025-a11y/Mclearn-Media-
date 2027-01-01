@@ -1,0 +1,6 @@
+## ch1_dewhistle_v2.py run
+{"dialogue_region_s": [0, 15.7], "chain": "deesser=i=0.7:m=0.9:f=0.45:s=o,deesser=i=0.5:m=0.7:f=0.6:s=o,afftdn=nr=10:nf=-50:tn=1,highshelf=f=9000:g=-4", "whistle_band_4500_11000Hz_change_dB": -4.5, "speech_band_300_3400Hz_change_dB": -0.1, "music_region_after_dialogue_change_dB": 0.0, "samples_in": 1152000, "samples_out": 1152000, "filter_delay_removed_samples": 1200}
+exit=0
+## rerun must refuse
+REFUSED: MP_Ch1_Opening_24s_v2_dialogue_dewhistled.wav exists
+exit=1
